@@ -1,0 +1,36 @@
+{
+  "title": "Vom Hinterhalt zur Passhöhe (C: erklärend)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "frage",
+      "text": "Warum verliert Hannibal am Aufstieg so viele Pferde und Lasttiere?",
+      "see": "On the ascent of the dashed route ('one possible route: Col Clapier'), the column climbs; a row of horse and pack-animal icons, without any number, appears beside it",
+      "facts": ["ground-killed-more"]
+    },
+    {
+      "id": "angriff",
+      "text": "Allobroger greifen die lange Kolonne an, an mehreren Stellen.",
+      "see": "Allobrogian marks come down from the heights and strike the long column at several points",
+      "facts": ["column-attacked"]
+    },
+    {
+      "id": "pfad",
+      "text": "Der Pfad ist schmal und steil. Verwundete Pferde scheuen und drängen Lasttiere in den Abgrund.",
+      "see": "Close on the narrow path: wounded horse marks turn back into the pack-animals, and pack-animal marks are pushed over the edge and vanish; the row of icons thins",
+      "facts": ["animals-over-the-edge"]
+    },
+    {
+      "id": "antwort",
+      "text": "Polybius' Antwort: Nicht der Feind tötet die meisten Tiere, sondern der Berg.",
+      "see": "The Allobrogian marks are gone, but animal marks keep falling from the path; the row keeps thinning",
+      "facts": ["ground-killed-more"]
+    },
+    {
+      "id": "passhoehe",
+      "text": "Am neunten Tag: die Passhöhe. Dort finden versprengte Tiere von selbst zurück – sie folgen der Spur des Heeres.",
+      "see": "The column reaches the top of the dashed route, where snow lies. Single animal marks come up the route behind it, along its trail, and join the camp; a few icons return to the row",
+      "facts": ["nine-days-up", "strays-return", "snow-lying-on-summit"]
+    }
+  ]
+}

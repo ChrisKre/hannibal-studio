@@ -1,0 +1,36 @@
+{
+  "title": "Vom Hinterhalt zur Passhöhe (B: Olivenzweige)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "zweige",
+      "text": "Nahe am Pass kommen Hannibal Einheimische entgegen. Mit Olivenzweigen und Kränzen – Zeichen der Freundschaft.",
+      "see": "On the ascent of the dashed route ('one possible route: Col Clapier'), a group of local marks walks down to meet the column, carrying green branch emblems",
+      "facts": ["envoys-with-branches"]
+    },
+    {
+      "id": "geiseln",
+      "text": "Hannibal misstraut ihnen. Doch er nimmt Geiseln – und lässt sich von ihnen führen.",
+      "see": "A few hostage marks and a herd of cattle pass into the Carthaginian column; the locals' marks move to its head as guides",
+      "facts": ["hostages-and-guides"]
+    },
+    {
+      "id": "schlucht",
+      "text": "Zwei Tage später, in einer steilen Schlucht, greifen dieselben Leute an. Felsen rollen von oben herab.",
+      "see": "The column enters a narrow gorge; the same marks reappear on the slopes above and rocks roll down onto the column",
+      "facts": ["gorge-ambush", "rocks-rolled"]
+    },
+    {
+      "id": "nacht",
+      "text": "Hannibal verbringt die Nacht an einem weißen Felsen, abgeschnitten von Pferden und Tross.",
+      "see": "Night. Hannibal's half of the army halts at a white rock; the horses and pack-train are cut off further down the gorge, a gap between them",
+      "facts": ["night-at-the-white-rock"]
+    },
+    {
+      "id": "passhoehe",
+      "text": "Am neunten Tag: die Passhöhe. Dort liegt schon Schnee.",
+      "see": "The reunited column reaches the top of the dashed route, and the ground there turns white with lying snow (no falling snow, no storm). A day counter reads 9",
+      "facts": ["nine-days-up", "snow-lying-on-summit"]
+    }
+  ]
+}

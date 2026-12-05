@@ -1,0 +1,53 @@
+{
+  "title": "Vom Hinterhalt zur Passhöhe (A: der Berg)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "sperre",
+      "text": "Allobroger sperren den Aufstieg. Nachts ziehen sie ab – und Hannibal besetzt ihre Posten.",
+      "see": "On the ascent of the dashed route ('one possible route: Col Clapier'), Allobrogian marks hold the heights by day. Night falls: their marks withdraw to a town, camp fires stay lit in the valley, and a small Carthaginian group climbs into the empty posts",
+      "facts": [
+        "allobroges-hold-the-road",
+        "posts-empty-at-night",
+        "heights-taken-at-night"
+      ]
+    },
+    {
+      "id": "angriff",
+      "text": "Noch in der Nacht greifen sie an. Verwundete Pferde scheuen, Lasttiere stürzen in die Tiefe.",
+      "see": "Daylight. The long column of pack-animals and horsemen winds up the narrow path; Allobrogian marks strike it at several points, and animal marks tip over the edge of the path and vanish",
+      "facts": [
+        "column-attacked",
+        "animals-over-the-edge"
+      ]
+    },
+    {
+      "id": "berg",
+      "text": "Die meisten Männer tötet nicht der Feind, sagt Polybius. Sondern der Berg.",
+      "see": "The fighting stops, but animal marks keep falling from the path, one after another, while the Allobrogian marks are already gone",
+      "facts": [
+        "ground-killed-more"
+      ]
+    },
+    {
+      "id": "passhoehe",
+      "text": "Es folgt ein zweiter Überfall. Am neunten Tag dann: die Passhöhe. Dort tobt ein Schneesturm.",
+      "see": "A short flash of a second attack in a gorge higher up; then the column reaches the top of the dashed route, and the ground there turns white with lying snow (no falling snow, no storm). A day counter reads 9",
+      "facts": [
+        "gorge-ambush",
+        "nine-days-up",
+        "snow-lying-on-summit"
+      ]
+    },
+    {
+      "id": "poebene",
+      "text": "Hannibal zeigt den Männern die Poebene. So Polybius – bei Livius erst am nächsten Morgen.",
+      "see": "Beyond the pass the plain of the Po lights up below; an arrow from the summit points down at it. A small caption: 'Polybius: auf der Passhöhe · Livius: am nächsten Morgen'",
+      "facts": [
+        "view-of-italy",
+        "livy-view-on-the-march"
+      ],
+      "says_disputed": true
+    }
+  ]
+}

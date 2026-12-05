@@ -11,6 +11,8 @@
     "compare": "node src/cli/studio.ts compare",
     "packet": "node src/cli/studio.ts packet",
     "verdict": "node src/cli/studio.ts verdict",
+    "script-packet": "node src/cli/studio.ts script-packet",
+    "review": "node src/cli/studio.ts review",
     "sources": "node src/cli/studio.ts sources",
     "library": "node src/cli/studio.ts library",
     "sign": "node src/cli/studio.ts sign",

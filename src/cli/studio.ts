@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
-import { checkFact, checkProject, type Fact, type Issue, Project, type Source } from "../check/content.ts";
+import { beatSources, checkFact, checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 
@@ -54,6 +54,16 @@ function status(): number {
   const checked = facts.filter((id) => p.isChecked(id)).length;
   console.log(`\nFacts: ${facts.length}, verified: ${by.get("verified")?.length ?? 0}, checked by the owner: ${checked}`);
   for (const [s, ids] of by) if (s !== "verified") console.log(`  ${s}: ${ids.length}${ids.length <= 12 ? ` (${ids.join(", ")})` : ""}`);
+  const scripts = p.ids("scripts");
+  if (scripts.length) {
+    console.log(`\nScripts:`);
+    for (const id of scripts) {
+      const r = p.read<Review>("reviews", id);
+      const current = r && r.hash === scriptHash(p, p.read<Script>("scripts", id)!);
+      const n = (v: string) => r!.sentences.filter((x) => x.verdict === v).length;
+      console.log(`  ${id}: ${!r ? "not reviewed by the fact-checker" : !current ? "review has lapsed" : `reviewed, ${n("supported")} sentences supported, ${n("partly")} partly, ${n("unsupported")} unsupported`}`);
+    }
+  }
   const missing = p.ids("sources").filter((id) => p.passageText(id) === undefined);
   if (missing.length) console.log(`Sources without their text: ${missing.join(", ")}`);
   const errors = checkProject(ROOT).filter((i) => i.level === "error").length;
@@ -119,6 +129,59 @@ function verdict(file: string | undefined): number {
     console.log(`${v.fact}: ${v.verdict}`);
   }
   return code;
+}
+
+/**
+ * `script-packet SCRIPT|FILE`: what the fact-checker gets for one script, as JSON. Each beat's sentences and the full text of
+ * the passages its facts rest on, but not the facts' claims, not the quoted words and not the script's name or title:
+ * the checker must find the support in the passages, and cannot tell a test copy from the real script.
+ */
+function scriptPacket(arg: string | undefined): number {
+  if (!arg) return fail("Usage: script-packet SCRIPT (an id in content/scripts) or FILE (a script file elsewhere)");
+  const p = new Project(ROOT);
+  const s = arg.endsWith(".json") && existsSync(arg) ? (JSON.parse(readFileSync(arg, "utf8")) as Script) : p.read<Script>("scripts", arg);
+  if (!s) return fail(`There is no script called "${arg}".`);
+  const hash = scriptHash(p, s);
+  if (!hash) return fail("A fact this script names is missing, or one of its passages has no text: there is nothing to check against.");
+  const passages: Record<string, { document: string; passage: string; language: string; text: string }> = {};
+  const beats = s.beats.map((b) => {
+    const ids = beatSources(p, b);
+    for (const id of ids) {
+      const src = p.read<Source>("sources", id)!;
+      const meta = JSON.parse(readFileSync(join(ROOT, "library", "free", src.document, "meta.json"), "utf8")) as { language?: string };
+      passages[id] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", text: p.passageText(id)! };
+    }
+    return { beat: b.id, rests_on: b.without_fact ? `nothing: it is a ${b.without_fact}` : "facts", sentences: sentences(b.text).map((text, i) => ({ n: i + 1, text })), passages: ids };
+  });
+  console.log(JSON.stringify({ hash, language: s.language ?? "de", beats, passages }, null, 1));
+  return 0;
+}
+
+/**
+ * `review FILE`: records the fact-checker's report on a script, { hash, sentences: [{ beat, n, verdict, reason }] }.
+ * The script is found by its hash; a report for a script that has changed, or one that skips a sentence, is refused.
+ */
+function review(file: string | undefined): number {
+  if (!file || !existsSync(file)) return fail("Usage: review FILE (the fact-checker's JSON report)");
+  const p = new Project(ROOT);
+  const r = JSON.parse(readFileSync(file, "utf8")) as { hash: string; sentences: { beat: string; n: number; verdict: string; reason: string }[] };
+  const id = p.ids("scripts").find((id) => scriptHash(p, p.read<Script>("scripts", id)!) === r.hash);
+  if (!id) return fail("Refused: no script in content/scripts has this hash. The script changed since the checker read it, or the report is for a copy.");
+  const s = p.read<Script>("scripts", id)!;
+  const out: Review["sentences"] = [];
+  for (const b of s.beats) {
+    for (const [i, text] of sentences(b.text).entries()) {
+      const v = (r.sentences ?? []).find((x) => x.beat === b.id && Number(x.n) === i + 1);
+      if (!v) return fail(`Refused: the report does not judge ${b.id} #${i + 1} ("${text}").`);
+      if (!(VERDICTS as readonly string[]).includes(v.verdict) || !v.reason?.trim()) return fail(`Refused: ${b.id} #${i + 1} needs "verdict" (${VERDICTS.join(", ")}) and a "reason".`);
+      out.push({ beat: b.id, n: i + 1, text, verdict: v.verdict as Review["sentences"][number]["verdict"], reason: v.reason.trim() });
+    }
+  }
+  mkdirSync(join(ROOT, "content", "reviews"), { recursive: true });
+  const rec: Review = { script: id, hash: r.hash, by: "fact-checker", date: new Date().toISOString().slice(0, 10), sentences: out };
+  writeFileSync(join(ROOT, "content", "reviews", `${id}.json`), `${JSON.stringify(rec, null, 2)}\n`);
+  for (const x of out) console.log(`${x.beat} #${x.n}: ${x.verdict}${x.verdict === "supported" ? "" : `: ${x.reason}`}`);
+  return 0;
 }
 
 async function sign(id: string | undefined): Promise<number> {
@@ -243,6 +306,8 @@ const code =
   : cmd === "sources" ? sources()
   : cmd === "packet" ? packet(rest)
   : cmd === "verdict" ? verdict(rest[0])
+  : cmd === "script-packet" ? scriptPacket(rest[0])
+  : cmd === "review" ? review(rest[0])
   : cmd === "size" ? size()
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, sign FACT, library rebuild [DOC…], size < FILES.json");
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], size < FILES.json");
 process.exit(code);

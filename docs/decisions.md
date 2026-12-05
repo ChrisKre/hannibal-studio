@@ -22,6 +22,15 @@ Settled by the owner, from options with a recommendation.
 | **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
 | **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
 
+## 5 December 2026: step 1.2b approved, the tone of the narration
+
+Settled by the owner, from options with a recommendation.
+
+| Decision | Why |
+|---|---|
+| **Step 1.2b is approved** | 33/33 facts verified, 4 of 4 planted errors caught, both routines switched on |
+| **Tone: dramatic, with a few explaining lines** where the sources disagree or a reason needs saying | Short, tense sentences hold the viewer; an explaining line is where the honesty goes ("so Polybius, bei Livius …") |
+
 ## 5 December 2026: facts verified by an agent, routines in the cloud
 
 Settled by the owner, from options with a recommendation. These **replace** two earlier decisions: "Only a person sets `checked`" stays true, but a person no longer checks every fact; and "No scheduled agents for now" is reversed.
