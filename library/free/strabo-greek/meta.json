@@ -1,0 +1,22 @@
+{
+  "author": "Strabo",
+  "title": "Geographica, Book 4, chapter 6",
+  "translator": "none (Greek text)",
+  "edition": "ed. August Meineke, Teubner, Leipzig, 1877. Perseus Digital Library, canonical-greekLit tlg0099.tlg001.perseus-grc2",
+  "language": "grc",
+  "licence": "Greek text of 1877: public domain. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/6d5136fa5a7b50578a054e2217be0cab6badc935/data/tlg0099/tlg001/tlg0099.tlg001.perseus-grc2.xml",
+    "sha256": "5c44c39ccfb0c2fbd096354987b39195edbd1cb63c03339c61f70fc7e8e2032d",
+    "format": "perseus-tei",
+    "book": 4,
+    "chapters": [
+      6,
+      6
+    ]
+  },
+  "notes": [
+    "Meineke's text. Whether 'which Hannibal crossed' in 4.6.12 is Polybius's or Strabo's, and how editors read the passage, needs a modern commentary."
+  ]
+}

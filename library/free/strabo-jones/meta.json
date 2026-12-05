@@ -1,0 +1,22 @@
+{
+  "author": "Strabo",
+  "title": "Geography, Book 4, chapter 6",
+  "translator": "H. L. Jones",
+  "edition": "Loeb Classical Library, vol. II (Books 3–5), Harvard University Press / Heinemann, 1923. Transcribed by Bill Thayer, LacusCurtius",
+  "language": "en",
+  "licence": "Public domain. US: LacusCurtius states the Loeb Strabo is in the public domain (lapsed or not renewed), and marks this page as public domain (one asterisk in the URL). EU/Germany: Jones died on 31 Oct 1954 (Wikidata), so public domain since 1 Jan 2025.",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4F*.html",
+  "download": {
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/4F*.html",
+    "sha256": "47dea67dc6687c2861c155dd0cd197d83a8b0f25b73613e112e15751dcd2d89a",
+    "format": "lacuscurtius",
+    "book": 4,
+    "chapters": [
+      6,
+      6
+    ]
+  },
+  "notes": [
+    "Needed for 4.6.12: Strabo reports which passes Polybius named. A rival to 'Polybius never names the pass', not a source for the half minute."
+  ]
+}

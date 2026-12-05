@@ -5,11 +5,12 @@
  *   node src/cli/studio.ts status          current step, open questions, what is not yet checked
  *   node src/cli/studio.ts sign FACT       the owner marks a fact as checked (needs a terminal)
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
 import { checkProject, type Fact, type Issue, Project, type Source } from "../check/content.ts";
+import { rebuild } from "../library/fetch.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -85,10 +86,31 @@ function fail(text: string): number {
   return 1;
 }
 
+/** `library rebuild [DOC…] [--offline]`: passages of free documents, again from their recorded downloads. */
+async function library(args: string[]): Promise<number> {
+  const [sub, ...more] = args;
+  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline]");
+  const offline = more.includes("--offline");
+  const free = join(ROOT, "library", "free");
+  const docs = more.filter((a) => !a.startsWith("--"));
+  const all = existsSync(free) ? readdirSync(free, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name) : [];
+  let code = 0;
+  for (const doc of docs.length ? docs : all) {
+    try {
+      console.log(await rebuild(ROOT, doc, { offline }));
+    } catch (e) {
+      console.error((e as Error).message);
+      code = 1;
+    }
+  }
+  return code;
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const code =
   cmd === "check" ? report(checkProject(ROOT, rest.length ? rest : undefined))
   : cmd === "status" ? status()
   : cmd === "sign" ? await sign(rest[0])
-  : fail("Commands: check [FILE…], status, sign FACT");
+  : cmd === "library" ? await library(rest)
+  : fail("Commands: check [FILE…], status, sign FACT, library rebuild [DOC…]");
 process.exit(code);

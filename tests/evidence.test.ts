@@ -51,6 +51,12 @@ test("compared stores a hash of claim, words and passage, and lapses when any ch
   const f = fact({ status: "compared" });
   put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
   assert.deepEqual(errors(root), []);
+  // Windows line endings in a passage do not lapse it.
+  put("library/free/fictus/3.54.txt", `${PASSAGE}\nSecond line.\n`);
+  const lf = hashOf(root, f);
+  put("library/free/fictus/3.54.txt", `${PASSAGE}\r\nSecond line.\r\n`);
+  assert.equal(hashOf(root, f), lf);
+  put("library/free/fictus/3.54.txt", PASSAGE);
   put("content/facts/a.json", { ...f, claim: "Fictus crossed with 9,000 sheep", compared: { hash: hashOf(root, f) } });
   assert.match(errors(root).join("\n"), /compared has lapsed/);
   put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });

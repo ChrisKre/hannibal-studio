@@ -8,7 +8,9 @@ A whole book, article or edition.
 
 - **Free** (public domain, or a licence that allows passing it on): `library/free/DOC/`, in git. It needs `meta.json` with `author`, `title`, `translator`, `edition`, `licence` and `url`, plus `sha256` of the download where there is one.
 - **Private** (under copyright): the folder named by the environment variable `HANNIBAL_LIBRARY`, outside the repository, laid out the same way. Its words never enter git.
-- A passage is a plain text file in the document's folder, named after how it is cited: `3.54.txt`, or `p12-15.txt` for pages.
+- A passage is a plain text file in the document's folder, named after how it is cited: `3.54.txt`, or `p12-15.txt` for pages. Sections inside it are marked `[1]`, `[2]` …
+- A free document downloaded from the web records it in `meta.json` under `download`: `url` (pinned to a commit where possible), `sha256`, `format` (`lacuscurtius` or `perseus-tei`), `book` and `chapters`. `npm run library -- rebuild` downloads into `data/cache/`, refuses a download whose hash has changed, and writes only the author's or translator's words. Web editors' notes, conversions, headings and page numbers are dropped. Never edit a passage by hand.
+- `notes` in `meta.json` record what the text itself does not say: emendations, numbering that differs between editions.
 
 ## Sources: `content/sources/ID.json`
 

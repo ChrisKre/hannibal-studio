@@ -1,0 +1,22 @@
+{
+  "author": "Livy",
+  "title": "Ab Urbe Condita, Book 21",
+  "translator": "none (Latin text)",
+  "edition": "Latin text of the Loeb edition by B. O. Foster, 1929. Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-lat4",
+  "language": "la",
+  "licence": "Public domain, on the same grounds as Foster's translation. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/d1df36d4099e9fd1500ec3b1821e6c2e0ebfd24b/data/phi0914/phi001/phi0914.phi001.perseus-lat4.xml",
+    "sha256": "63b5ea80d84292a042923a2df2b94c54ed2dbb27082456584706c1c4463d44b1",
+    "format": "perseus-tei",
+    "book": 21,
+    "chapters": [
+      31,
+      38
+    ]
+  },
+  "notes": [
+    "The arbiter for Livy when translations differ."
+  ]
+}

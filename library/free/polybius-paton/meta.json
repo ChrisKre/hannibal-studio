@@ -1,0 +1,23 @@
+{
+  "author": "Polybius",
+  "title": "The Histories, Book 3",
+  "translator": "W. R. Paton",
+  "edition": "Loeb Classical Library, vol. II (Books 3–4), Harvard University Press / Heinemann, 1922. Transcribed by Bill Thayer, LacusCurtius",
+  "language": "en",
+  "licence": "Public domain. US: LacusCurtius states the Loeb Polybius is in the public domain (earlier volumes lapsed, later ones not renewed), and marks this page as public domain (one asterisk in the URL). EU/Germany: Paton died in 1921 (Wikidata, Wikipedia), so the 70-year term ended in 1991. Only Paton's words are kept; Thayer's notes, conversions and page numbers are dropped.",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+  "download": {
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+    "sha256": "98e00cdd55a0a51b63bbd05fc6629056933121711118f42e53ea4750ecbca630",
+    "format": "lacuscurtius",
+    "book": 3,
+    "chapters": [
+      50,
+      56
+    ]
+  },
+  "notes": [
+    "3.50.1: Paton's 'along the bank of the Isère' is an editor's emendation. The Greek says only παρὰ τὸν ποταμόν, 'along the river' (LacusCurtius note 7). Never cite this passage for the Isère.",
+    "Section numbers follow the Loeb. At 3.50 the Loeb has sections 8 and 9 where the Perseus Greek has one section 8."
+  ]
+}

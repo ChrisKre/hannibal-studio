@@ -4,28 +4,39 @@ Rewritten at the end of every session. Last: 5 Dec 2026.
 
 ## Where things stand
 
-Step 0 is approved and its harness is built. Step 1 has not started. See [plan.md](plan.md).
+Step 1.1 (texts) is done. Next is 1.2 (facts). See [plan.md](plan.md).
 
-**Exists:** the docs, the harness (`npm run check | status | sign`, `npm test`, Claude Code hooks, git pre-commit), the content formats ([content.md](content.md)), and the surviving old files in [history/](history/).
+**Exists:**
+- The harness: `npm run check | status | sign | library`, `npm test` (14 tests), Claude Code hooks, git pre-commit.
+- Seven free documents in `library/free/`, 37 passages, each rebuilt from a pinned, hashed download recorded in its `meta.json`:
+  - Polybius 3.50–56: `polybius-paton` (the one to cite), `polybius-shuckburgh` (a second English), `polybius-greek` (Büttner-Wobst, the arbiter).
+  - Strabo 4.6: `strabo-jones`, `strabo-greek` (Meineke).
+  - Livy 21.31–38: `livy-foster`, `livy-latin`.
+- Every licence has been checked and written down: public domain in the US and the EU. The Perseus encodings are CC BY-SA 4.0 and need a credit.
 
-**Does not exist:** any text, fact, script, scene, map or renderer. `content/` and `library/` are empty.
+**Does not exist:** any source entry, fact, script, scene, map or renderer.
 
-**Git:** `main`, pushed to a private GitHub repository. Pre-commit hooks are active through `core.hooksPath = .githooks`.
+**Git:** `main` on private GitHub (`ChrisKre/hannibal-studio`). The library work is not committed yet.
 
-## Lost from the old build
+## What the texts already showed
 
-- `provenance.json`: the surviving file was a copy of `travel.rs` and was removed. Data origins must be recorded again from scratch.
-- `handover.md`, `README.md` (credits and the publishing checklist), and every mock-up picture. Only their recipes survive in `history/mockups/`. `cannae.py` can redraw the ground and troops. `moods.py` cannot run without its input films.
+- **"Along the Isère" (Paton 3.50.1) is not Polybius.** The Greek says παρὰ τὸν ποταμόν, "along the river"; Shuckburgh also has "along the river bank". An editor's emendation favours one family of routes. Cite the Greek here.
+- **"Polybius never names the pass" is wrong as it stood.** Strabo 4.6.12 reports that Polybius names four passes, one "through the Taurini, which Hannibal crossed" (ἣν Ἀννίβας διῆλθεν, in Meineke's Greek too). Whether the clause is Polybius's or Strabo's needs a modern commentary. It is a disputed fact or an open question, never a plain one.
+- **The date on the pass** is in Polybius only as "close on the setting of the Pleiads" (3.54.1). A calendar date needs either a calculation (proposed: compute it for 218 BC at the Alps' latitude) or a cited scholar.
+- **Livy 21.38** records a disagreement about the pass (Poenine vs. Cremo) and Cincius Alimentus's figure, from Hannibal's own mouth, of 36,000 lost after the Rhône. Both are useful in step 2.
+- **Section numbers differ between editions** (Paton 3.50.8/9 against one Greek 3.50.8; Foster 21.31 has 11 sections, the Latin 12). Facts cite Paton's and Foster's numbering.
+- My step-0 report gave Jones's death as 1932. It was 1954, so his Strabo has been free in the EU only since 2025. Corrected in the report.
 
 ## Machine
 
-Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 3.14. No Rust. TypeScript runs directly in Node (type stripping), so nothing needs installing yet.
+Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 3.14. No Rust. TypeScript runs directly in Node. Downloads are cached in `data/cache/downloads` (ignored by git).
 
 ## Known traps
 
-- `content/checks/` is the owner's. The guard blocks edits and shell commands that touch it, and `sign` refuses to run without a terminal. A determined agent could still fake one, so before publishing those commits will be signed with the owner's key.
-- Do not trust anything in `history/content/`: all of it is from memory. Known flaws are listed in [step-0-report.md](step-0-report.md#2-contradictions).
-- The old docs say downloads are impossible. They are possible now.
+- `content/checks/` is the owner's. The guards block edits and shell commands that touch it, even a command that only mentions the path.
+- Do not trust `history/content/`: it was all written from memory.
+- Never write code through escaped template strings in a shell heredoc: the backslashes get lost. Use the Write tool.
+- Passage hashes ignore line endings (`.gitattributes` keeps LF as well).
 
 ## Open questions
 
@@ -33,4 +44,4 @@ Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 
 
 ## Next
 
-Step 1.1: download Paton's Polybius 3.50–56 (and Strabo 4.6.12 and Livy 21.38 as rivals), record each in `meta.json`, and confirm the licence of each translation before using it.
+Step 1.2: source entries for Polybius 3.50–56, then the facts for the ambush-to-summit half minute, each `compared` against Paton with the Greek consulted, plus rivals from Livy and Strabo. After the facts are done once by hand, the `research` skill gets written.

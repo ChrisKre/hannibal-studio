@@ -13,6 +13,7 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
 | `npm run status` | Current step, open questions, what is not checked |
 | `npm test` | Quick tests (temporary folders, free ports) |
+| `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 
 ## Evidence rules

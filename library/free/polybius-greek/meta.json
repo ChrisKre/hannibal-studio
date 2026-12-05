@@ -1,0 +1,23 @@
+{
+  "author": "Polybius",
+  "title": "Historiae, Book 3",
+  "translator": "none (Greek text)",
+  "edition": "ed. Theodor Büttner-Wobst, Teubner, Leipzig, 1893. Perseus Digital Library, canonical-greekLit tlg0543.tlg001.perseus-grc2",
+  "language": "grc",
+  "licence": "Greek text of 1893: public domain. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0543/tlg001/tlg0543.tlg001.perseus-grc2.xml",
+    "sha256": "cacc37c4f83cb7b4a7164e9088abb1c8fa9937d4cc1c834446d3c33f688fb6b9",
+    "format": "perseus-tei",
+    "book": 3,
+    "chapters": [
+      50,
+      56
+    ]
+  },
+  "notes": [
+    "The arbiter when the translations differ.",
+    "At 3.50 this edition has one section 8 where the Loeb (Paton) has sections 8 and 9."
+  ]
+}

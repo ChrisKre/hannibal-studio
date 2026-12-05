@@ -1,0 +1,81 @@
+/**
+ * Passages out of editions, and their rebuilding from recorded downloads. The markup imitates the real sites;
+ * the words are invented and must never reach library/.
+ */
+import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { afterEach, test } from "node:test";
+import { lacusCurtius, perseusTei } from "../src/library/extract.ts";
+import { cachePath, rebuild } from "../src/library/fetch.ts";
+
+const made: string[] = [];
+afterEach(() => {
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
+});
+
+const LACUS = `<P CLASS="justify">
+<A CLASS="chapter" NAME="7">7</A>
+<A CLASS="sec" NAME="7.1">1</A> Fictus marched <A CLASS="conversion"
+onMouseOver="return Ebox('9 km',WIDTH,72)" onMouseOut="nd();">•</A>fifty stades along the Invented&#8288;<A CLASS="ref" ID="ref3" HREF="#note3">3</A> river.
+<A CLASS="sec" NAME="7.2">2</A> The sheep were
+</P><P CLASS="justify"><A ID="p12"><SPAN CLASS="pagenum"> p12 </SPAN></A>cold.</P>
+<P CLASS="justify"><A CLASS="chapter" NAME="8">8</A>
+<A CLASS="sec" NAME="8.1">1</A> Then came the snow&nbsp;and the end.</P>
+<A CLASS="note" ID="note3">3</A> The editor says the book has only "the river".`;
+
+test("LacusCurtius: only the translator's words, with section numbers, and no editor's additions", () => {
+  const c = lacusCurtius(LACUS, 7, 8);
+  assert.equal(c.get(7), "[1] Fictus marched fifty stades along the Invented river. [2] The sheep were cold.\n");
+  assert.equal(c.get(8), "[1] Then came the snow and the end.\n");
+  assert.equal(lacusCurtius(LACUS, 8, 8).size, 1);
+  // A page that is one chapter, with sections only (as in Strabo).
+  const page = `<P><A CLASS="sec" NAME="6.1">1</A> One. <A CLASS="Tsec" NAME="T201a">C201</A><A CLASS="sec" NAME="6.2">2</A> Two.</P><HR>notes`;
+  assert.equal(lacusCurtius(page, 6, 6).get(6), "[1] One. [2] Two.\n");
+});
+
+const TEI = `<text><body>
+<div n="2" subtype="book" type="textpart"><div n="1" subtype="chapter" type="textpart"><p>Not this book.</p></div></div>
+<div type="textpart" subtype="book" n="3">
+ <div n="7" type="textpart" subtype="chapter"><head>A title an editor added</head>
+  <div type="textpart" subtype="section" n="1"><p>Fictus marched<note>A translator's aside.</note> on.</p></div>
+  <div subtype="section" n="2" type="textpart"><p>The sheep
+  were cold.</p></div>
+ </div>
+ <div type="textpart" subtype="chapter" n="8"><p>No sections here.</p><p>A second paragraph<pb n="5"/>, cut by a page.</p></div>
+</div></body></text>`;
+
+test("Perseus TEI: book, chapter and section in any attribute order; notes and editors' titles dropped", () => {
+  const c = perseusTei(TEI, 3, 7, 8);
+  assert.equal(c.get(7), "[1] Fictus marched on. [2] The sheep were cold.\n");
+  assert.equal(c.get(8), "No sections here.\n\nA second paragraph, cut by a page.\n");
+  assert.equal(perseusTei(TEI, 4, 1, 9).size, 0);
+});
+
+test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {
+  const root = mkdtempSync(join(tmpdir(), "hannibal-lib-"));
+  made.push(root);
+  const url = "https://example.invalid/fictus.xml";
+  const put = (p: string, s: string) => {
+    mkdirSync(dirname(p), { recursive: true });
+    writeFileSync(p, s);
+  };
+  put(cachePath(root, url), TEI);
+  const meta = (sha256?: string) =>
+    put(join(root, "library/free/fictus/meta.json"), JSON.stringify({ download: { url, sha256, format: "perseus-tei", book: 3, chapters: [7, 8] } }));
+  meta();
+  put(join(root, "library/free/fictus/3.99.txt"), "left over");
+  const said = await rebuild(root, "fictus", { offline: true });
+  assert.match(said, /2 passages, 3.7–3.8\n {2}record in meta.json: "sha256": "[0-9a-f]{64}"/);
+  assert.equal(readFileSync(join(root, "library/free/fictus/3.7.txt"), "utf8"), "[1] Fictus marched on. [2] The sheep were cold.\n");
+  assert.throws(() => readFileSync(join(root, "library/free/fictus/3.99.txt")), /ENOENT/);
+  const hash = said.match(/"sha256": "(\w+)"/)![1]!;
+  meta(hash);
+  assert.match(await rebuild(root, "fictus", { offline: true }), /^fictus: 2 passages/);
+  put(cachePath(root, url), TEI.replace("cold", "warm"));
+  await assert.rejects(rebuild(root, "fictus", { offline: true }), /the download has changed since it was recorded/);
+  meta(undefined);
+  put(join(root, "library/free/fictus/meta.json"), JSON.stringify({ download: { url, format: "perseus-tei", book: 3, chapters: [7, 9] } }));
+  await assert.rejects(rebuild(root, "fictus", { offline: true }), /chapters 9 were not found/);
+});

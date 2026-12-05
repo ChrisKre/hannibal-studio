@@ -1,0 +1,23 @@
+{
+  "author": "Livy",
+  "title": "History of Rome, Book 21",
+  "translator": "B. O. Foster",
+  "edition": "Loeb Classical Library, vol. V (Books 21–22), Harvard University Press / Heinemann, 1929. Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-eng1",
+  "language": "en",
+  "licence": "Public domain. US: published 1929, so public domain since 1 Jan 2025. EU/Germany: Foster died on 22 Jun 1938 (Wikidata), so public domain since 1 Jan 2009. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/9009a9eaed85c8402778cc01109f745633e15135/data/phi0914/phi001/phi0914.phi001.perseus-eng1.xml",
+    "sha256": "c78f717d8abe60fa825b21173a91c6d17fe1c93beeedf420d1ca40dc98a5d93c",
+    "format": "perseus-tei",
+    "book": 21,
+    "chapters": [
+      31,
+      38
+    ]
+  },
+  "notes": [
+    "Livy's own account of the crossing (21.31–38), for rivals and disagreements. Step 1 rests on Polybius only.",
+    "At 21.31 this translation has 11 sections where the Latin has 12."
+  ]
+}

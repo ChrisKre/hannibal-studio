@@ -97,7 +97,8 @@ export class Project {
     if (!place) return undefined;
     const base = place === "free" ? join(this.root, "library", "free") : privateLibrary()!;
     const p = join(base, s.document, `${s.passage}.txt`);
-    return existsSync(p) ? readFileSync(p, "utf8") : undefined;
+    // Line endings differ between systems and must not lapse a hash.
+    return existsSync(p) ? readFileSync(p, "utf8").replace(/\r\n?/g, "\n") : undefined;
   }
 
   /**

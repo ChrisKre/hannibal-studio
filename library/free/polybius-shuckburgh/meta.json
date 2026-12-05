@@ -1,0 +1,23 @@
+{
+  "author": "Polybius",
+  "title": "The Histories, Book 3",
+  "translator": "Evelyn S. Shuckburgh",
+  "edition": "Macmillan, London and New York, 1889. Perseus Digital Library, canonical-greekLit tlg0543.tlg001.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain: published 1889, Shuckburgh died in 1906 (Wikidata). Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0543/tlg001/tlg0543.tlg001.perseus-eng2.xml",
+    "sha256": "eccbc4ffab728d25833a7205a97f81b5d067850c8c4b30c336734010d60539c9",
+    "format": "perseus-tei",
+    "book": 3,
+    "chapters": [
+      50,
+      56
+    ]
+  },
+  "notes": [
+    "A second English witness, to see where a translator has chosen. No section numbers: cite by chapter, and find the section in Paton or the Greek.",
+    "Shuckburgh's notes and the chapter titles added by editors are dropped."
+  ]
+}
