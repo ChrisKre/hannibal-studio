@@ -1,0 +1,26 @@
+{
+  "claim": "Hannibal led the men from the heights to the head of the column and charged from higher ground; losses were heavy on both sides",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "took with him the men who had occupied the heights at night and hastened to render assistance to the head of the marching column"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "as he was charging from higher ground"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "the loss was equally heavy among his own troops"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "He inflicted great loss on the Allobroges"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "b09682da9cb2f4117183e49a509b5b99f7f4205ed6091b0ff41e954a705809a5"
+  }
+}

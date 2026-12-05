@@ -58,6 +58,18 @@ Written only by the owner's `npm run sign -- ID`, never by hand or by an assista
 
 A check whose hash no longer matches has lapsed: a warning, and the fact counts as unchecked.
 
+## Verdicts: `content/verdicts/ID.json`
+
+Written only by `npm run verdict FILE`, from the fact-verifier's report. Never by hand.
+
+```json
+{ "fact": "ID", "hash": "…", "verdict": "supported", "reason": "3.53.9 says so.", "by": "fact-verifier", "date": "2026-12-05" }
+```
+
+- `npm run packet -- --unverified` (or `-- FACT…`) gives the verifier each fact's claim, hook and the full text of its passages, but not the quoted words.
+- The hash covers the claim, the quoted words, the passages and the hook. If any changes, the verdict lapses (a warning), and the fact is no longer `verified`.
+- `unsupported` is an error until the fact changes. `partly` is a warning.
+
 ## Scripts: `content/scripts/ID.json`
 
 ```json

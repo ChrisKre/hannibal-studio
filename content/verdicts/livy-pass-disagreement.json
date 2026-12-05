@@ -1,0 +1,8 @@
+{
+  "fact": "livy-pass-disagreement",
+  "hash": "33552544e32e157063f09d2e37a1220c8c6bec1f14c91e5c155a395877b4b011",
+  "verdict": "supported",
+  "reason": "Livy 21.38 [6]-[7] (Latin 'miror ambigi', 'volgo credere Poenino ... transgressum, Coelium per Cremonis iugum') records the disagreement, the commonly held Poenine view and Coelius' Cremo ridge. He rejects both because they would have brought Hannibal down 'non in Taurinos sed per Salassos Montanos ad Libuos Gallos', while all agree the Taurini were the first people he met ([5]-[6]). The hook matches 'eo magis miror ambigi, quanam Alpes transierit'.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

@@ -1,0 +1,26 @@
+{
+  "claim": "Next day the army was reunited and went on to the summit, harried only now and then by small raids",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "he joined the cavalry and pack-animals and advanced to the summit of the pass, encountering no longer any massed force of barbarians"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "molested from time to time and in certain places"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "Next day, the enemy having taken their departure"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "who took advantage of the ground to attack him either from the rear or from the front and carry off some of the pack-animals"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "f6edd57ee9d6b329179dcfc2b4e0a911100c93e9bf8ae01db8b30c80a1738965"
+  }
+}

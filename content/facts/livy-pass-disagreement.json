@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says that writers disagreed about Hannibal's route: many held he crossed by the Poenine pass, Coelius said by the ridge of Cremo; Livy rejects both, because Hannibal came down among the Taurini",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-foster-21-38",
+      "words": "I am the more astonished at the difference of opinion in regard to his route over the Alps"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "commonly held that he crossed by the Poenine Pass"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "that Coelius should state that he crossed by the ridge of Cremo"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "The Taurine Gauls were the first people he encountered on descending into Italy"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "eo magis miror ambigi, quanam Alpes transient"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "both these passes would have brought him down, not amongst the Taurini"
+    }
+  ],
+  "status": "compared",
+  "hook": "Even Livy found the route over the Alps disputed",
+  "compared": {
+    "hash": "66b3a13a59152b4a65981f4a8ee39b87c513d2c5f70088f3e9c76f3ee6f79c74"
+  }
+}

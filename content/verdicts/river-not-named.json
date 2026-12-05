@@ -1,0 +1,8 @@
+{
+  "fact": "river-not-named",
+  "hash": "680cb54ebcf8583a1c8ace6c3778048a23bac25604563c8b8740a6a3ffc18b5d",
+  "verdict": "supported",
+  "reason": "Greek 3.50 [1] has 'ἐν ἡμέραις δέκα πορευθεὶς παρὰ τὸν ποταμὸν εἰς ὀκτακοσίους σταδίους' and names no river. Paton's English adds 'the Isère'.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

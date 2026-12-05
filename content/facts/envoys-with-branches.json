@@ -1,0 +1,30 @@
+{
+  "claim": "On the fourth day after he marched on from the town, the people near the pass came to meet him with olive branches and wreaths, tokens of friendship, meaning to deceive him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "after a stay of one day resumed his march"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "on the fourth day he was again placed in great danger"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "came out to meet him with treacherous intentions, holding olive-branches and wreaths"
+    },
+    {
+      "source": "polybius-greek-3-52",
+      "words": "θαλλοὺς ἔχοντες καὶ στεφάνους"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "which nearly all the barbarians use as tokens of friendship"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "a1566a62fe93ea248680d4f9de375a9e05e096f294c6de8ed235e624bb1b389a"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "During the two days many horses and pack-animals that had run off came back into the camp, following the army's track",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "a good many of the horses which had broken away in terror and a number of those sumpter-animals which had thrown off their packs returned strangely enough, having followed the track of the march"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "During this interval"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "6a318b4d9d1cfb88dc41426d1b84a226b1f302e95446fbe128563ff3d5cdc4d8"
+  }
+}

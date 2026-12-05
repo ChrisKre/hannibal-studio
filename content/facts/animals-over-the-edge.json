@@ -1,0 +1,26 @@
+{
+  "claim": "On the narrow, precipitous path, wounded horses panicked, and many pack-animals were pushed over the precipice with their loads",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "the road up the pass being not only narrow and uneven but precipitous"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "It was chiefly the horses on being wounded which caused the disturbance"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "caused many of the animals to be pushed over the precipice with their packs"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "terrified by the pain"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "cba684e6f6b8b296ca73dce8eee492a064a4165d35d1c223ab969713d2c6b4a7"
+  }
+}

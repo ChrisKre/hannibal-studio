@@ -1,0 +1,25 @@
+{
+  "claim": "On the summit Hannibal called the men together, showed them the plain of the Po, reminded them that the Gauls there were friendly, and pointed out where Rome lay",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "he summoned them to a meeting"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "Showing them, therefore, the plain of the Po, and reminding them of the friendly feelings of the Gauls inhabiting it"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "pointing out the situation of Rome itself"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-view-on-the-march"
+  ],
+  "compared": {
+    "hash": "7b17bb43016a31498a237e19fbf9152e874441adf66114c00f3665c39d2be77e"
+  }
+}

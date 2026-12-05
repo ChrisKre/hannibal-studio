@@ -1,0 +1,19 @@
+{
+  "claim": "The Carthaginians suffered great loss, above all in horses and pack-animals, less from the enemy than from the ground",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "suffered great loss chiefly in horses and sumpter-mules, not so much at the hands of the barbarians as owing to the ground"
+    },
+    {
+      "source": "polybius-greek-3-51",
+      "words": "οὐχ οὕτως ὑπὸ τῶν ἀνδρῶν ὡς ὑπὸ τῶν τόπων"
+    }
+  ],
+  "status": "compared",
+  "hook": "The mountain killed more than the Allobroges did",
+  "compared": {
+    "hash": "fa55149e921b05efa997a970cb50163bf39da2acd75800057c745d29d9b8dc26"
+  }
+}

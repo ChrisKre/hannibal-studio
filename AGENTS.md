@@ -13,6 +13,10 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
 | `npm run status` | Current step, open questions, what is not checked |
 | `npm test` | Quick tests (temporary folders, free ports) |
+| `npm run compare -- FACT…` | Marks facts compared: refused without the texts, or if a quoted word is not in its passage |
+| `npm run packet -- --unverified` | What the fact-verifier gets: claims, hooks, full passages, no quoted words |
+| `npm run verdict -- FILE` | Records the fact-verifier's report |
+| `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 
@@ -22,6 +26,8 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 - A fact names its passage and the words that support it. Words from texts under copyright stay in the private library (`HANNIBAL_LIBRARY`), outside git.
 - `compared` and `checked` are refused without a source text. Both store a hash of claim, words and passage, and lapse when any changes.
 - **Only the owner sets `checked`.** Never write `content/checks/`, never run `sign`, never set a status to `checked`.
+- **Only the `fact-verifier` agent judges facts** (`verified`). It gets `npm run packet` and nothing else; its report goes in through `npm run verdict`. Never write a verdict yourself, never verify a fact you wrote in the same context.
+- Fix what agents can fix (narrow, research again, write a rival). Raise to the owner **only contradictions**: sources that disagree on something a video needs, or a dispute the agents cannot settle. Raise them as GitHub issues labelled `contradiction`, quoting both passages.
 - Warn when a script uses a disputed fact without saying so.
 - **Never invent a quotation or a citation.** If a source is missing, stop and ask the owner.
 - Never change an object marked `"locked": true`.
@@ -45,7 +51,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Task | Read |
 |---|---|
 | Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding) |
-| Research, facts, sources | [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
+| Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
 | Scripts | [storytelling](docs/storytelling.md) (binding) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map look and moods | `docs/history/code/style.ts.txt`, `moods.ts.txt` (approved look, match it) |

@@ -1,0 +1,26 @@
+{
+  "claim": "At night Hannibal had the camp fires lit, left most of the army behind, and with picked, lightly equipped men took the posts the enemy had left",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-50",
+      "words": "he ordered the fires to be lit"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "leaving the greater part of his forces there, took the men most fitted for the enterprise, whom he had lightened of their accoutrements"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "occupied the posts abandoned by the enemy"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "As soon as it was night"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "a722c86be8849fe4697962b85e205192ba660a0a939c013876f12396c39310f6"
+  }
+}

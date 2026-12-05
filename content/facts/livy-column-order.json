@@ -1,0 +1,25 @@
+{
+  "claim": "Livy puts the elephants and cavalry at the head of the column, with Hannibal and the main body of infantry behind them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-foster-21-34",
+      "words": "The van was made up of elephants and cavalry"
+    },
+    {
+      "source": "livy-latin-21-34",
+      "words": "primum agmen elephanti et equites erant"
+    },
+    {
+      "source": "livy-latin-21-34",
+      "words": "ipse post cum robore peditum"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "baggage-in-front"
+  ],
+  "compared": {
+    "hash": "eb6d0680a9c92b9024289be1e79bc275ee0e58252edc6ab9f4abe742e3b5176c"
+  }
+}

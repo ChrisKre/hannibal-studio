@@ -1,0 +1,33 @@
+{
+  "claim": "Livy places it later: after the army left the summit at dawn, Hannibal halted it on a promontory with a wide view and pointed out Italy and the plains of the Po",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-35",
+      "words": "in promunturio quodam, unde longe ac late prospectus erat"
+    },
+    {
+      "source": "livy-latin-21-35",
+      "words": "Italiam ostentat subiectosque Alpinis montibus circumpadanos campos"
+    },
+    {
+      "source": "livy-foster-21-35",
+      "words": "made the army halt on a certain promontory which commanded an extensive prospect"
+    },
+    {
+      "source": "livy-latin-21-35",
+      "words": "signis prima luce motis"
+    },
+    {
+      "source": "livy-foster-21-35",
+      "words": "when at dawn they began to march"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "view-of-italy"
+  ],
+  "compared": {
+    "hash": "be7f529e81c8480b5c1105c52d49a0f3674b5db538cb050b24bcf8903e348ac1"
+  }
+}

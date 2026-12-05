@@ -5,11 +5,12 @@
  *   node src/cli/studio.ts status          current step, open questions, what is not yet checked
  *   node src/cli/studio.ts sign FACT       the owner marks a fact as checked (needs a terminal)
  */
+import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
-import { checkProject, type Fact, type Issue, Project, type Source } from "../check/content.ts";
+import { checkFact, checkProject, type Fact, type Issue, Project, type Source } from "../check/content.ts";
 import { rebuild } from "../library/fetch.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -41,20 +42,82 @@ function status(): number {
   console.log(`\nOpen questions:\n${open ?? "(none listed in docs/handover.md)"}`);
   const p = new Project(ROOT);
   const facts = p.ids("facts");
+  // Each fact once, by the furthest it has come: verified, or the verifier's doubt, or its own status.
   const by = new Map<string, string[]>();
   for (const id of facts) {
     const f = p.read<Fact>("facts", id)!;
-    const s = p.isChecked(id) ? "checked" : String(f.status);
+    const v = p.verdictOf(id)?.verdict;
+    const s = v === "supported" ? "verified" : v ? `compared, verifier says ${v}` : f.status === "compared" ? "compared, not yet verified" : String(f.status);
     by.set(s, [...(by.get(s) ?? []), id]);
   }
-  const unchecked = facts.filter((id) => !p.isChecked(id));
-  console.log(`\nFacts: ${facts.length}, checked by the owner: ${facts.length - unchecked.length}`);
-  for (const [s, ids] of by) if (s !== "checked") console.log(`  ${s}: ${ids.length}${ids.length <= 12 ? ` (${ids.join(", ")})` : ""}`);
+  const checked = facts.filter((id) => p.isChecked(id)).length;
+  console.log(`\nFacts: ${facts.length}, verified: ${by.get("verified")?.length ?? 0}, checked by the owner: ${checked}`);
+  for (const [s, ids] of by) if (s !== "verified") console.log(`  ${s}: ${ids.length}${ids.length <= 12 ? ` (${ids.join(", ")})` : ""}`);
   const missing = p.ids("sources").filter((id) => p.passageText(id) === undefined);
   if (missing.length) console.log(`Sources without their text: ${missing.join(", ")}`);
   const errors = checkProject(ROOT).filter((i) => i.level === "error").length;
   if (errors) console.log(`\n${errors} errors in content. Run: npm run check`);
+  // Contradictions wait for the owner as GitHub issues. Without git or gh, say nothing rather than fail.
+  if (existsSync(join(ROOT, ".git"))) {
+    const r = spawnSync("gh", ["issue", "list", "--label", "contradiction", "--state", "open", "--json", "number,title", "--jq", '.[] | "  #\\(.number) \\(.title)"'], { cwd: ROOT, encoding: "utf8", timeout: 8000 });
+    if (r.status === 0) console.log(`\nContradictions waiting for the owner:\n${r.stdout.trim() || "  none"}`);
+  }
   return 0;
+}
+
+/**
+ * `packet FACT…|--unverified`: what the fact-verifier gets, as JSON. Each fact's claim and hook, and the full text of
+ * its passages, but not the words the researcher quoted, so the verifier must find the support itself.
+ */
+function packet(args: string[]): number {
+  const p = new Project(ROOT);
+  const ids = args.includes("--unverified") ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : args;
+  const passages: Record<string, { document: string; passage: string; language: string; text: string }> = {};
+  const facts = [];
+  for (const id of ids) {
+    const f = p.read<Fact>("facts", id);
+    if (!f) return fail(`There is no fact called "${id}".`);
+    const hash = p.verdictHash(f);
+    if (!hash || f.status !== "compared") return fail(`${id} is not compared, so there is nothing to verify yet.`);
+    const sources = [...new Set((f.sources ?? []).map((s) => s.source))];
+    for (const s of sources) {
+      const src = p.read<Source>("sources", s)!;
+      const meta = JSON.parse(readFileSync(join(ROOT, "library", "free", src.document, "meta.json"), "utf8")) as { language?: string };
+      passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", text: p.passageText(s)! };
+    }
+    facts.push({ fact: id, hash, claim: f.claim, hook: f.hook ?? null, kind: f.kind, passages: sources });
+  }
+  console.log(JSON.stringify({ facts, passages }, null, 1));
+  return 0;
+}
+
+/**
+ * `verdict FILE`: records the fact-verifier's report, a JSON list of { fact, hash, verdict, reason }.
+ * A verdict whose hash no longer matches the fact is refused: the verifier judged something else.
+ */
+function verdict(file: string | undefined): number {
+  if (!file || !existsSync(file)) return fail("Usage: verdict FILE (the fact-verifier's JSON report)");
+  const p = new Project(ROOT);
+  const list = JSON.parse(readFileSync(file, "utf8")) as { fact: string; hash: string; verdict: string; reason: string }[];
+  let code = 0;
+  mkdirSync(join(ROOT, "content", "verdicts"), { recursive: true });
+  for (const v of list) {
+    const f = p.read<Fact>("facts", v.fact);
+    if (!f || p.verdictHash(f) !== v.hash) {
+      console.error(`${v.fact}: refused, the fact has changed since the verifier saw it, or does not exist`);
+      code = 1;
+      continue;
+    }
+    if (!["supported", "partly", "unsupported"].includes(v.verdict) || !v.reason?.trim()) {
+      console.error(`${v.fact}: refused, a verdict needs "verdict" (supported, partly, unsupported) and a "reason"`);
+      code = 1;
+      continue;
+    }
+    const out = { fact: v.fact, hash: v.hash, verdict: v.verdict, reason: v.reason.trim(), by: "fact-verifier", date: new Date().toISOString().slice(0, 10) };
+    writeFileSync(join(ROOT, "content", "verdicts", `${v.fact}.json`), `${JSON.stringify(out, null, 2)}\n`);
+    console.log(`${v.fact}: ${v.verdict}`);
+  }
+  return code;
 }
 
 async function sign(id: string | undefined): Promise<number> {
@@ -86,6 +149,57 @@ function fail(text: string): number {
   return 1;
 }
 
+/**
+ * `compare FACT…`: the assistant states that it compared each fact with its passages. Refused unless every passage
+ * is in the library and every quoted word stands in it. Writes status "compared" and the hash.
+ */
+function compare(ids: string[]): number {
+  if (!ids.length) return fail("Name the facts: compare FACT…");
+  const p = new Project(ROOT);
+  let code = 0;
+  for (const id of ids) {
+    const f = p.read<Fact>("facts", id);
+    if (!f) {
+      console.error(`${id}: there is no such fact`);
+      code = 1;
+      continue;
+    }
+    const draft: Fact = { ...f, status: "compared" };
+    const hash = p.factHash(draft);
+    const problems = checkFact(p, id, { ...draft, compared: hash ? { hash } : undefined }).filter((i) => i.level === "error");
+    if (!hash || problems.length) {
+      console.error(`${id}: not compared\n${problems.map((i) => `  ${i.text}`).join("\n") || "  a source text is missing"}`);
+      code = 1;
+      continue;
+    }
+    const { compared: _, ...rest } = f;
+    const out = { ...rest, status: "compared", compared: { hash } };
+    writeFileSync(join(ROOT, "content", "facts", `${id}.json`), `${JSON.stringify(out, null, 2)}\n`);
+    console.log(`${id}: compared`);
+  }
+  return code;
+}
+
+/** `sources`: a source entry for every passage in the free library that has none yet. */
+function sources(): number {
+  const free = join(ROOT, "library", "free");
+  if (!existsSync(free)) return 0;
+  const p = new Project(ROOT);
+  let made = 0;
+  for (const doc of readdirSync(free, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)) {
+    for (const f of readdirSync(join(free, doc)).filter((f) => f.endsWith(".txt"))) {
+      const passage = f.slice(0, -4);
+      const id = `${doc}-${passage.replace(/\./g, "-")}`;
+      if (p.read("sources", id)) continue;
+      mkdirSync(join(ROOT, "content", "sources"), { recursive: true });
+      writeFileSync(join(ROOT, "content", "sources", `${id}.json`), `${JSON.stringify({ document: doc, passage }, null, 2)}\n`);
+      made++;
+    }
+  }
+  console.log(`${made} source entries made`);
+  return 0;
+}
+
 /** `library rebuild [DOC…] [--offline]`: passages of free documents, again from their recorded downloads. */
 async function library(args: string[]): Promise<number> {
   const [sub, ...more] = args;
@@ -112,5 +226,9 @@ const code =
   : cmd === "status" ? status()
   : cmd === "sign" ? await sign(rest[0])
   : cmd === "library" ? await library(rest)
-  : fail("Commands: check [FILE…], status, sign FACT, library rebuild [DOC…]");
+  : cmd === "compare" ? compare(rest)
+  : cmd === "sources" ? sources()
+  : cmd === "packet" ? packet(rest)
+  : cmd === "verdict" ? verdict(rest[0])
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, sign FACT, library rebuild [DOC…]");
 process.exit(code);

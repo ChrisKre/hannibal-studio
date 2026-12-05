@@ -1,0 +1,30 @@
+{
+  "claim": "At daylight the Allobroges saw what had happened and at first held back; afterwards, seeing the long, slow column of pack-animals and horsemen on the narrow path, they attacked it at several points",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "the long string of sumpter-animals and horsemen slowly and with difficulty winding up the narrow path"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "attacking at several different points"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "At daylight the enemy observed what had happened"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "at first desisted from their project"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "but afterwards on seeing"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "2bd3dcb873a82590798ca9b6d1d674a27d27d1bb539e54a4f463a2ca41b8a8a3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "Two days later the same people followed the army and attacked it in a difficult, precipitous gorge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "after two days march these same barbarians collecting and following on the heels of the Carthaginians, attacked them as they were traversing a certain difficult and precipitous gorge"
+    },
+    {
+      "source": "polybius-greek-3-52",
+      "words": "φάραγγά τινα δύσβατον καὶ κρημνώδη"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "e4b97b8c8470c0d6de766764f1cb73c838590a909a6193ac337a6055042afb73"
+  }
+}

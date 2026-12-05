@@ -2,6 +2,20 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 5 December 2026: facts verified by an agent, routines in the cloud
+
+Settled by the owner, from options with a recommendation. These **replace** two earlier decisions: "Only a person sets `checked`" stays true, but a person no longer checks every fact; and "No scheduled agents for now" is reversed.
+
+| Decision | Why |
+|---|---|
+| **A new status, `verified`**, between `compared` and `checked`. Only a separate **fact-verifier** agent gives it, from the claim, the hook and the full passages, without the researcher's quoted words or reasoning. It lapses like `compared` | Whoever wrote a fact tends to confirm it. A reader who sees only the sources does not, and the owner's time goes to the story |
+| **The owner resolves only contradictions**, plus a **random sample of about 10 facts per video**, which they sign as `checked` | The sample measures how often the verifier is wrong. A verifier is independent of the writer, but not of the model |
+| **Contradictions are GitHub issues** labelled `contradiction`, with both passages quoted. `npm run status` lists the open ones | Notifications, a thread to answer in, and closed when resolved |
+| **What is not a contradiction is fixed by the agents**: an unsupported fact is narrowed, researched again or withdrawn; a rival with a source is written as a rival | Only what needs the owner's judgement reaches the owner |
+| **Scheduled routines run as cloud agents** on the GitHub repository. Each run works on a branch and opens a pull request labelled `routine` | They run whether the owner's PC is on or not |
+| **A routine's pull request merges itself** when the check and tests pass in GitHub Actions and it carries no `contradiction` label | Findings must not pile up. Every change stays in git history |
+| **Routines grow the knowledge base for the videos on the plan**, not at large | "No feature without a video that needs it" holds for facts too |
+
 ## 5 December 2026: starting fresh
 
 The project is rebuilt from its docs and a few surviving files. The owner accepted these recommendations from the step 0 report ([step-0-report.md](step-0-report.md)).

@@ -175,6 +175,24 @@ test("the editing hook blocks what the guard refuses, and reports what the check
   assert.equal(hook("before-bash", { tool_name: "Bash", tool_input: { command: "rm content/checks/a.json" } }).status, 2);
 });
 
+test("compare refuses words that are not in the passage, and writes the hash when they are", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ claim: "Ten thousand elephants reached London", sources: [{ source: "fictus-3-54", words: "ten thousand elephants reached London" }] }));
+  let r = run(["src/cli/studio.ts", "compare", "a"], { HANNIBAL_ROOT: root });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /a: not compared\n {2}sources\/1: the words "ten thousand elephants reached London" are not in fictus 3.54/);
+  put("content/facts/b.json", fact({ sources: [{ source: "missing", words: "x" }] }));
+  r = run(["src/cli/studio.ts", "compare", "b"], { HANNIBAL_ROOT: root });
+  assert.equal(r.status, 1);
+  put("content/facts/c.json", fact());
+  r = run(["src/cli/studio.ts", "compare", "c"], { HANNIBAL_ROOT: root });
+  assert.equal(r.status, 0, r.stderr);
+  const c = new Project(root).read<Fact>("facts", "c")!;
+  assert.equal(c.status, "compared");
+  assert.equal(c.compared!.hash, hashOf(root, c));
+  assert.deepEqual(errors(root).filter((e) => e.startsWith("facts/c")), []);
+});
+
 test("sign refuses to run without the owner's terminal", () => {
   const { root, put } = project();
   put("content/facts/a.json", fact());
@@ -193,7 +211,37 @@ test("status prints the current step, open questions and what is not checked", (
   assert.match(r.stdout, /Current step: 1, a test/);
   assert.match(r.stdout, /- Which pass\?/);
   assert.doesNotMatch(r.stdout, /## Next/);
-  assert.match(r.stdout, /Facts: 1, checked by the owner: 0/);
+  assert.match(r.stdout, /Facts: 1, verified: 0, checked by the owner: 0/);
   assert.match(r.stdout, /from memory: 1 \(a\)/);
   assert.match(r.stdout, /Sources without their text: missing/);
+});
+
+test("verdicts come only from the verifier's report, lapse with the fact, and an unsupported one blocks", () => {
+  const { root, put } = project();
+  const f = fact({ status: "compared", hook: "Sheep matter" });
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  const p = new Project(root);
+  const said = JSON.parse(run(["src/cli/studio.ts", "packet", "--unverified"], { HANNIBAL_ROOT: root }).stdout);
+  assert.equal(said.facts[0].fact, "a");
+  assert.equal(said.facts[0].hook, "Sheep matter");
+  assert.equal(said.passages["fictus-3-54"].text, PASSAGE);
+  assert.equal("sources" in said.facts[0], false, "the verifier gets the passages, but not the quoted words");
+  const report = (verdict: string, hash = said.facts[0].hash) => {
+    put("report.json", [{ fact: "a", hash, verdict, reason: "The passage says so." }]);
+    return run(["src/cli/studio.ts", "verdict", join(root, "report.json")], { HANNIBAL_ROOT: root });
+  };
+  assert.equal(report("supported", "stale").status, 1);
+  assert.equal(p.isVerified("a"), false);
+  assert.equal(report("supported").status, 0);
+  assert.equal(p.isVerified("a"), true);
+  assert.equal(run(["src/cli/studio.ts", "packet", "--unverified"], { HANNIBAL_ROOT: root }).stdout.includes('"fact": "a"'), false);
+  // A new hook is a new claim: the verdict lapses.
+  put("content/facts/a.json", { ...f, hook: "Sheep matter a lot", compared: { hash: hashOf(root, f) } });
+  assert.equal(p.isVerified("a"), false);
+  assert.match(warnings(root).join("\n"), /verdict has lapsed/);
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  assert.equal(report("unsupported").status, 0);
+  assert.match(errors(root).join("\n"), /verdicts\/a: the verifier found the fact unsupported/);
+  assert.match(refuseEdit(["content", "verdicts", "a.json"].join("/"), undefined, "{}")!, /Only `npm run verdict`/);
+  assert.match(refuseCommand(`echo x > ${["content", "verdicts", "a.json"].join("/")}`)!, /npm run verdict/);
 });

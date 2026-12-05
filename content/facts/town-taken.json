@@ -1,0 +1,26 @@
+{
+  "claim": "Hannibal took the nearly empty town the attackers had come from, recovered animals and captured men, and found corn and cattle for two or three days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "attacked the town from which the enemy had issued"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "He found it nearly deserted"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "he recover a number of pack-animals and horses and the men who had been captured together with them"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "a supply of corn and cattle amply sufficient for two or three days"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "80a743f7682f12baf40b236c85e37abecd2f317f8cdc56ff20269dbeb6d59b62"
+  }
+}

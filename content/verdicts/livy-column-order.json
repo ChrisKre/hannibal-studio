@@ -1,0 +1,8 @@
+{
+  "fact": "livy-column-order",
+  "hash": "e30507095b7af253d16a551511e2a18629163b5447a643ed66737567568ed972",
+  "verdict": "supported",
+  "reason": "Livy 21.34 [4]-[5]: 'primum agmen elephanti et equites erant; ipse post cum robore peditum'.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

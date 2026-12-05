@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius dates the stay on the summit only by the setting of the Pleiades, which was close",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "As it was now close on the setting of the Pleiads"
+    },
+    {
+      "source": "polybius-greek-3-54",
+      "words": "διὰ τὸ συνάπτειν τὴν τῆς Πλειάδος δύσιν"
+    },
+    {
+      "source": "livy-latin-21-35",
+      "words": "occidente iam sidere Vergiliarum"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "cee3e025674a986f6b9cae0d94a840cdcf8d315a4392544856fca3af679a6177"
+  }
+}

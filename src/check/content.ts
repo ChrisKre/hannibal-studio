@@ -124,6 +124,49 @@ export class Project {
     const h = this.factHash(f);
     return h !== undefined && h === c.hash;
   }
+
+  /** What a verdict covers: everything `compared` covers, and the hook, which the verifier judges too. */
+  verdictHash(f: Fact): string | undefined {
+    const h = this.factHash(f);
+    return h === undefined ? undefined : sha256(`${h}\n${typeof f.hook === "string" ? f.hook : ""}`);
+  }
+
+  /** The verifier's current verdict on a fact, or undefined if there is none or it has lapsed. */
+  verdictOf(id: string): Verdict | undefined {
+    const f = this.read<Fact>("facts", id);
+    const v = this.read<Verdict>("verdicts", id);
+    if (!f || !v || f.status !== "compared") return undefined;
+    return this.verdictHash(f) === v.hash ? v : undefined;
+  }
+
+  /** Verified: compared by the researcher, and found supported by the independent verifier, for the fact as it is now. */
+  isVerified(id: string): boolean {
+    return this.verdictOf(id)?.verdict === "supported";
+  }
+}
+
+export const VERDICTS = ["supported", "partly", "unsupported"] as const;
+/** Written only by `npm run verdict`, from the fact-verifier agent's report. */
+export interface Verdict {
+  fact: string;
+  hash: string;
+  verdict: (typeof VERDICTS)[number];
+  reason: string;
+  by: string;
+  date: string;
+}
+
+export function checkVerdict(p: Project, id: string, v: Verdict): Issue[] {
+  const where = `verdicts/${id}`;
+  const f = p.read<Fact>("facts", id);
+  if (!f) return [{ level: "error", where, text: `there is no fact called "${id}"` }];
+  if (!VERDICTS.includes(v.verdict)) return [{ level: "error", where, text: `"verdict" must be one of: ${VERDICTS.join(", ")}` }];
+  if (!v.reason?.trim()) return [{ level: "error", where, text: 'needs a "reason"' }];
+  if (p.verdictHash(f) !== v.hash || f.status !== "compared")
+    return [{ level: "warning", where, text: "verdict has lapsed: the fact or its passages changed. The verifier must judge it again" }];
+  if (v.verdict === "unsupported") return [{ level: "error", where, text: `the verifier found the fact unsupported: ${v.reason} Narrow the claim, research again, or withdraw it` }];
+  if (v.verdict === "partly") return [{ level: "warning", where, text: `the verifier found the fact only partly supported: ${v.reason}` }];
+  return [];
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -223,6 +266,7 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
         continue;
       }
       if (f.status !== "compared") out.push({ level: "warning", where: w, text: `rests on "${fid}", which is ${f.status}, not compared` });
+      else if (!p.isVerified(fid)) out.push({ level: "warning", where: w, text: `rests on "${fid}", which the verifier has not found supported yet` });
       if ((f.disputed_by ?? []).length && !b.says_disputed)
         out.push({ level: "warning", where: w, text: `uses the disputed fact "${fid}" without saying so. Say it, then set "says_disputed": true` });
     }
@@ -237,7 +281,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   const wanted = only?.map((f) => relative(root, join(root, f)).split(sep).join("/"));
   // A changed fact can lapse its check, so checking a fact also checks its check.
   const want = (kind: string, id: string) =>
-    !wanted || wanted.some((w) => w === `content/${kind}/${id}.json` || w.startsWith("library/") || (kind === "checks" && w === `content/facts/${id}.json`));
+    !wanted || wanted.some((w) => w === `content/${kind}/${id}.json` || w.startsWith("library/") || ((kind === "checks" || kind === "verdicts") && w === `content/facts/${id}.json`));
   const each = <T>(kind: string, fn: (id: string, v: T) => Issue[]) => {
     for (const id of p.ids(kind)) {
       if (!want(kind, id)) continue;
@@ -260,6 +304,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   });
   each<Fact>("facts", (id, f) => checkFact(p, id, f));
   each<Check>("checks", (id, c) => checkCheck(p, id, c));
+  each<Verdict>("verdicts", (id, v) => checkVerdict(p, id, v));
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
   // Every free document says where it came from and who allows what.
   const free = join(root, "library", "free");

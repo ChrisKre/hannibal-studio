@@ -1,0 +1,8 @@
+{
+  "fact": "livy-snowfall-on-summit",
+  "hash": "6e98281e60086269b16ffbb20b78dfc7847de3b0b43eda1a307d50d572294b08",
+  "verdict": "supported",
+  "reason": "Latin 21.35 [5]-[6] puts the two-day camp on the ridge ('biduum in iugo stativa habita'), then 'nivis etiam casus occidente iam sidere Vergiliarum', before the march at dawn in [7]. The hook is right: the Latin says 'nivis casus' (a fall of snow), and Foster [6] renders it 'a snow-storm'.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

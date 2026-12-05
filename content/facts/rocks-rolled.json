@@ -1,0 +1,18 @@
+{
+  "claim": "From the slopes above, the enemy rolled rocks down onto the column and threw stones by hand",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "the enemy being on higher ground skirted along the slopes and either by rolling rocks down or by hurling stones from the hand"
+    },
+    {
+      "source": "polybius-greek-3-53",
+      "words": "τὰς πέτρας ἐπικυλίοντες"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "59a42c7d996198f07187548e94631d318671c1500319bae9a3999096601f5d94"
+  }
+}

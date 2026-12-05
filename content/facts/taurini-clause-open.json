@@ -1,0 +1,14 @@
+{
+  "claim": "Whether 'which Hannibal crossed' in Strabo 4.6.12 is Polybius's own statement or Strabo's addition cannot be decided from the text alone",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "strabo-greek-4-6",
+      "words": "τὴν διὰ Ταυρίνων ἣν Ἀννίβας διῆλθεν"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "7bbbc23711ff230ba692152e141926f50bf769d2d6aeb4e1b6bae2f093bd36c6"
+  }
+}

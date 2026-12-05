@@ -1,0 +1,18 @@
+{
+  "claim": "Hannibal killed most of the Allobroges and put the rest to flight; only then did the pack-train get slowly over the dangerous part",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-51",
+      "words": "put the greater part of the Allobroges to the sword and compelled the rest to take to flight"
+    },
+    {
+      "source": "polybius-paton-3-51",
+      "words": "got slowly and with great difficulty over the dangerous part"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "6f11c41a2fd5b2ba5f6dd77718343d48b3c13077c505a7ca5cbb3255074efb0d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "When the army began to climb into difficult country, the chiefs of the Allobroges occupied strong positions on the road it had to take",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-50",
+      "words": "the Allobrogian chieftains got together a considerable force and occupied advantageous positions on the road by which the Carthaginians would be obliged to ascend"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "Hannibal's troops began to advance into the difficult region"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "382317215bba832024cf03e4c2c3e8b5090ca781abb1c25f42acf58de111b6b8"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "taurini-clause-open",
+  "hash": "d771e9cd17c0008c577584ae095f2a6f1ddf600481aacfa0219e2f165b673b60",
+  "verdict": "supported",
+  "reason": "In Strabo 4.6.12 the relative clause 'ἣν Ἀννίβας διῆλθεν' sits inside a report of what Polybius names. The Greek does not show whether it is Polybius's own words or Strabo's gloss.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

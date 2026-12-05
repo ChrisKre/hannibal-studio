@@ -1,0 +1,19 @@
+{
+  "claim": "Before the climb, Polybius has Hannibal march ten days and 800 stades 'along the river', without naming the river",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-greek-3-50",
+      "words": "παρὰ τὸν ποταμὸν εἰς ὀκτακοσίους σταδίους"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "After a ten days' march of eight hundred stades along the bank of the Isère"
+    }
+  ],
+  "status": "compared",
+  "hook": "Paton's English writes 'the Isère' here. Polybius did not",
+  "compared": {
+    "hash": "5890f17ba76e23474f204fffb6ba6c2733fe883801d336269fe34c693344c137"
+  }
+}

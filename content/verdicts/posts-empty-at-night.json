@@ -1,0 +1,8 @@
+{
+  "fact": "posts-empty-at-night",
+  "hash": "a2d112926ece4b24a25be08a479bfd804b8d91327b5fc7d0f1ca44981f1e05be",
+  "verdict": "supported",
+  "reason": "Paton 3.50 [6]-[7]: the Gaulish guides sent to reconnoitre learned that the enemy kept strictly to their post by day but withdrew at night to a neighbouring township. Livy 21.32 [10] agrees on day and night but says they dispersed 'every man to his own home', not to a town.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

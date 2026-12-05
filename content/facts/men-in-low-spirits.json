@@ -1,0 +1,14 @@
+{
+  "claim": "Hannibal saw that the men were in low spirits after what they had suffered and still expected",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "noticing that the men were in bad spirits owing to all they had suffered up to now and expected to suffer"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "e040282270150a2333eea40ef92788592a8ded3c70edb02a118ae30eaf56b949"
+  }
+}

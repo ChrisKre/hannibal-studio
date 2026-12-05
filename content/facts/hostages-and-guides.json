@@ -1,0 +1,22 @@
+{
+  "claim": "Hannibal distrusted them, but accepted hostages and cattle and used them as guides for the next difficult stretch",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "he for long hesitated, distrusting their word"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "delivering the hostages and providing him with cattle in abundance"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "employ them as guides for the next difficult part of the road"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "35a9d46c754a04673538a22cd4991eaf325bbb10dac0b7266500c35c18e714ac"
+  }
+}

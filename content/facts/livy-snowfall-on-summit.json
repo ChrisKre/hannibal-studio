@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that snow fell while the army lay on the summit, as the Pleiades were setting",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-35",
+      "words": "nivis etiam casus occidente iam sidere Vergiliarum"
+    },
+    {
+      "source": "livy-foster-21-35",
+      "words": "a snow-storm"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy's Latin says 'a fall of snow'; Foster's English makes it 'a snow-storm'",
+  "compared": {
+    "hash": "f2de25faa99f934e28045737d780f5785e8a1373f6d774669d60ec251ee8a2f0"
+  }
+}

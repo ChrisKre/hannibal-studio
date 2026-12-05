@@ -1,0 +1,8 @@
+{
+  "fact": "ground-killed-more",
+  "hash": "256c0692b41d166b257ad90dfe85b22edb0b835e3eb06beedb8b631d3f265be0",
+  "verdict": "supported",
+  "reason": "Polybius 3.51 [3]: there was great loss, chiefly in horses and pack-animals, caused not so much by the men as by the ground (οὐχ οὕτως ὑπὸ τῶν ἀνδρῶν ὡς ὑπὸ τῶν τόπων). The hook restates this for this attack.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Expecting an attack, Hannibal had put the pack-train and cavalry at the head of the column and the heavy infantry at the rear, which took the brunt of it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "placed the pack-train and cavalry at the head of the column and the heavy infantry in the rear"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "the infantry meeting the brunt of the attack"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-column-order"
+  ],
+  "compared": {
+    "hash": "0687dcab510e344ab96ba28f4300232188baa788496cfe6619290f09fb8ebf75"
+  }
+}

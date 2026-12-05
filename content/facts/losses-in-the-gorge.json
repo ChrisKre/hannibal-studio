@@ -1,0 +1,14 @@
+{
+  "claim": "In the gorge a great many men, pack-animals and horses were lost",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "a great many men, pack-animals, and horses were lost"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "5f23799f01a036394b46721c4bfedaa346ce183da1a531288b08605e855899d2"
+  }
+}

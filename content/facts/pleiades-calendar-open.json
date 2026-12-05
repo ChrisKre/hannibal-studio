@@ -1,0 +1,14 @@
+{
+  "claim": "Which days of 218 BC 'close on the setting of the Pleiades' means is not said by Polybius or Livy; it must be calculated or taken from a named scholar",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "close on the setting of the Pleiads"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "d62c156cadf68209b686b49bbbed81879dbdde736f37b7918e5d29084558c386"
+  }
+}

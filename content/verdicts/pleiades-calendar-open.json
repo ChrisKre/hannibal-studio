@@ -1,0 +1,8 @@
+{
+  "fact": "pleiades-calendar-open",
+  "hash": "dc6031089f987e4d880f350a0416ea9c7c144d1b26c9d33426002e94b2213ec8",
+  "verdict": "supported",
+  "reason": "Polybius 3.54 [1] says only that the setting of the Pleiades was close. The cited passage gives no calendar days, so the question is open.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

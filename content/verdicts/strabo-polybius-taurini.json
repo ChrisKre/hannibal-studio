@@ -1,0 +1,8 @@
+{
+  "fact": "strabo-polybius-taurini",
+  "hash": "1085a26ba323e4fa4c1488cdc1f7dc3b8c4b43bf6e7291a0a2f3ad1ec99a85f6",
+  "verdict": "supported",
+  "reason": "Strabo 4.6.12: 'τέτταρας δʼ ὑπερβάσεις ὀνομάζει μόνον ... τὴν διὰ Ταυρίνων ἣν Ἀννίβας διῆλθεν'. On this report Polybius names the pass, which supports the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-05"
+}

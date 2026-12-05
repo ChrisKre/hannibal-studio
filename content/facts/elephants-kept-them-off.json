@@ -1,0 +1,18 @@
+{
+  "claim": "The attackers never dared to come near the part of the column where the elephants were, frightened by their strangeness",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "the enemy never dared to approach that part of the column in which these animals were, being terrified by the strangeness of their appearance"
+    },
+    {
+      "source": "livy-foster-21-35",
+      "words": "who were unaccustomed to the beasts and afraid of venturing too near them"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "5fe2e5b13f9aec820c93d739cd6ef0b79691ab2911ef668c4c6987623cbe41cd"
+  }
+}

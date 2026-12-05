@@ -4,44 +4,56 @@ Rewritten at the end of every session. Last: 5 Dec 2026.
 
 ## Where things stand
 
-Step 1.1 (texts) is done. Next is 1.2 (facts). See [plan.md](plan.md).
+Steps 1.1 (texts) and 1.2 (facts) are done. **1.2b (verification and routines) is half done**: the verifier works, the routines are written but not switched on. Next, after the owner's go-ahead: switch on the routines, then 1.3 (the German script for the half minute). See [plan.md](plan.md).
 
 **Exists:**
-- The harness: `npm run check | status | sign | library`, `npm test` (14 tests), Claude Code hooks, git pre-commit.
-- Seven free documents in `library/free/`, 37 passages, each rebuilt from a pinned, hashed download recorded in its `meta.json`:
-  - Polybius 3.50–56: `polybius-paton` (the one to cite), `polybius-shuckburgh` (a second English), `polybius-greek` (Büttner-Wobst, the arbiter).
-  - Strabo 4.6: `strabo-jones`, `strabo-greek` (Meineke).
-  - Livy 21.31–38: `livy-foster`, `livy-latin`.
-- Every licence has been checked and written down: public domain in the US and the EU. The Perseus encodings are CC BY-SA 4.0 and need a credit.
+- The harness: `npm run check | status | compare | packet | verdict | sources | library | sign`, `npm test` (16 tests), Claude Code hooks, git pre-commit, GitHub Actions (check, tests, auto-merge for `routine` pull requests without `contradiction`). Labels `routine` and `contradiction` exist.
+- Seven free documents in `library/free/` with 39 source entries: Polybius 3.50–56 (Paton, Shuckburgh, Greek), Strabo 4.6 (Jones, Greek), Livy 21.31–38 (Foster, Latin).
+- **33 facts**, all `compared`; `verified` status shown by `npm run status`. None `checked` yet.
+  - Rival pairs: `view-of-italy` vs `livy-view-on-the-march`; `baggage-in-front` vs `livy-column-order`.
+  - Open questions: `pleiades-calendar-open`, `taurini-clause-open`.
+- The `research` skill, the `fact-verifier` agent (`.claude/agents/`), the routines described in [routines.md](routines.md).
 
-**Does not exist:** any source entry, fact, script, scene, map or renderer.
+**Does not exist:** the scheduled cloud routines (not created), the owner's sample command, script, scene, map, renderer, script fact-checker.
 
-**Git:** `main` on private GitHub (`ChrisKre/hannibal-studio`). The library work is not committed yet.
+**Git:** `main` on private GitHub. Everything from step 1.2 on is not committed yet.
 
-## What the texts already showed
+## The verifier's first runs
 
-- **"Along the Isère" (Paton 3.50.1) is not Polybius.** The Greek says παρὰ τὸν ποταμόν, "along the river"; Shuckburgh also has "along the river bank". An editor's emendation favours one family of routes. Cite the Greek here.
-- **"Polybius never names the pass" is wrong as it stood.** Strabo 4.6.12 reports that Polybius names four passes, one "through the Taurini, which Hannibal crossed" (ἣν Ἀννίβας διῆλθεν, in Meineke's Greek too). Whether the clause is Polybius's or Strabo's needs a modern commentary. It is a disputed fact or an open question, never a plain one.
-- **The date on the pass** is in Polybius only as "close on the setting of the Pleiads" (3.54.1). A calendar date needs either a calculation (proposed: compute it for 218 BC at the Alps' latitude) or a cited scholar.
-- **Livy 21.38** records a disagreement about the pass (Poenine vs. Cremo) and Cincius Alimentus's figure, from Hannibal's own mouth, of 36,000 lost after the Rhône. Both are useful in step 2.
-- **Section numbers differ between editions** (Paton 3.50.8/9 against one Greek 3.50.8; Foster 21.31 has 11 sections, the Latin 12). Facts cite Paton's and Foster's numbering.
-- My step-0 report gave Jones's death as 1932. It was 1954, so his Strabo has been free in the EU only since 2025. Corrected in the report.
+- Run 1: 33 real facts, anonymised, plus 4 planted errors. **All 4 planted errors judged unsupported.** 28 real facts supported, 5 partly, all fair: a merged order of events (`column-attacked`) and four hooks that said more than their passages. One miscopied hash was refused by `npm run verdict`, as designed.
+- Fixed: claims narrowed, hooks softened, missing quotes added; re-compared. Run 2 (fresh verifier): 5 of 6 supported; `livy-pass-disagreement`'s hook still overstated (*volgo* is common belief, not "most writers"). Narrowed again; run 3: supported. **All 33 facts are now verified.**
+- The verifier also noticed that in 3.53.5 it is the animals (ταῦτα) that get out of the ravine over the night. The claim's "they" is vague; a script must not say Hannibal's men struggled all night.
+
+## What the facts changed
+
+- **The "storm" on the summit is in neither writer.** Polybius has snow already lying on the summit, and a fresh fall on the way down (3.54.8). Livy has a fall of snow (*nivis casus*), which Foster's English inflates to a "snow-storm". A storm mood there needs `without_fact` or to say "Livius", and should show snow, not a tempest.
+- **The white rock** (λευκόπετρον, 3.53.5) is a landmark Polybius names; Paton hides it as "bare rocks".
+- **Polybius and Livy put the view of Italy in different places**: Polybius on the summit, at a gathering; Livy on a promontory the next morning. A script using it must say whose version.
+- **The column order differs**: Polybius has pack-train and cavalry in front, the infantry behind; Livy has elephants and cavalry in front.
+- **The Allobroges first held back at daylight**, and attacked only afterwards (3.51.1–2).
+- Polybius 3.54.4: the descent cost nearly as many as the ascent. "Along the Isère" is not in the Greek. Strabo reports Polybius naming a pass through the Taurini.
 
 ## Machine
 
-Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 3.14. No Rust. TypeScript runs directly in Node. Downloads are cached in `data/cache/downloads` (ignored by git).
+Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 3.14. No Rust. Downloads are cached in `data/cache/downloads`.
 
 ## Known traps
 
-- `content/checks/` is the owner's. The guards block edits and shell commands that touch it, even a command that only mentions the path.
+- `content/checks/` and `content/verdicts/` are guarded. The guards block edits and shell commands that even mention those paths.
+- The `fact-verifier` agent type may not be loaded in a session that started before the file existed. Then give a general-purpose agent the file's instructions verbatim, and the packet path only.
+- Verifiers miscopy hashes now and then; `npm run verdict` refuses those. Re-run that fact.
 - Do not trust `history/content/`: it was all written from memory.
-- Never write code through escaped template strings in a shell heredoc: the backslashes get lost. Use the Write tool.
-- Passage hashes ignore line endings (`.gitattributes` keeps LF as well).
+- Never write code through escaped strings in a shell heredoc: backslashes get lost. Use the Write tool.
+- Changing a fact's quotes or hook lapses `compared` and its verdict (as intended). Run `npm run compare -- FACT`, then verify again.
+- Facts written by a Node script bypass the editing hooks. Always run `npm run check` afterwards; the pre-commit hook does too.
 
 ## Open questions
 
-- Which text-to-speech voice (step 2): engine, voice, and a licence that allows monetised videos
+- Switch on the routines: Verify daily, Grow weekly, as in [routines.md](routines.md)? Each run costs cloud agent usage.
+- Which text-to-speech voice (step 2): engine, voice, and a licence that allows monetised videos.
+- The owner's sample: about 10 facts per video. Proposed for now: the facts the 1.3 script uses.
 
 ## Next
 
-Step 1.2: source entries for Polybius 3.50–56, then the facts for the ambush-to-summit half minute, each `compared` against Paton with the Greek consulted, plus rivals from Livy and Strabo. After the facts are done once by hand, the `research` skill gets written.
+1. Owner: approve the routines' cadence; then create them with the `schedule` skill and watch the first run's pull request.
+2. Step 1.3: a German script of about 65 words in 4 to 6 beats, from the ambush to the summit, resting only on verified facts, each beat with something visible. The owner approves it. Then 1.4.

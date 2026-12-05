@@ -1,0 +1,23 @@
+{
+  "claim": "Snow had already gathered on the summit",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "snow had already gathered on the summit"
+    },
+    {
+      "source": "polybius-greek-3-54",
+      "words": "τῆς δὲ χιόνος ἤδη περὶ τοὺς ἄκρους ἁθροιζομένης"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "a fresh fall of snow made progress impossible"
+    }
+  ],
+  "status": "compared",
+  "hook": "Snow already lay on the heights when they reached the summit; on the way down, Polybius adds a fresh fall of snow",
+  "compared": {
+    "hash": "e0ca15a19c2072c3d129d6c234e1c4a34fbb5d9330d2ef0bcc7da603a1274c7e"
+  }
+}

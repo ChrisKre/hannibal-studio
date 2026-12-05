@@ -1,0 +1,22 @@
+{
+  "claim": "Hannibal's Gaulish scouts found that the enemy held their posts by day but went back to a nearby town at night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-50",
+      "words": "sent on in advance some of his Gaulish guides"
+    },
+    {
+      "source": "polybius-paton-3-50",
+      "words": "remained most strictly at their post during the day-time but retired at night to a neighbouring township"
+    },
+    {
+      "source": "livy-foster-21-32",
+      "words": "guarded the pass only by day, and at night dispersed"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "737c3b68d8c3fcd37942ee8935e6dbe449451c878e37958c8129b884b0626c85"
+  }
+}

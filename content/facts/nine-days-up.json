@@ -1,0 +1,26 @@
+{
+  "claim": "Hannibal reached the summit on the ninth day of the ascent and camped there for two days, to rest the men and wait for stragglers",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "After an ascent of nine days Hannibal reached the summit"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "remained for two days to rest the survivors of his army and wait for stragglers"
+    },
+    {
+      "source": "polybius-greek-3-53",
+      "words": "ἐναταῖος"
+    },
+    {
+      "source": "livy-latin-21-35",
+      "words": "nono die in iugum Alpium perventum est"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "e69dfd57f52e61cca83551533d2503a4fd9c424afc6e51676b8cb85a8514bd70"
+  }
+}

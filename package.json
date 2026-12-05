@@ -8,8 +8,12 @@
   "scripts": {
     "check": "node src/cli/studio.ts check",
     "status": "node src/cli/studio.ts status",
+    "compare": "node src/cli/studio.ts compare",
+    "packet": "node src/cli/studio.ts packet",
+    "verdict": "node src/cli/studio.ts verdict",
+    "sources": "node src/cli/studio.ts sources",
+    "library": "node src/cli/studio.ts library",
     "sign": "node src/cli/studio.ts sign",
-    "test": "node --test \"tests/**/*.test.ts\"",
-    "library": "node src/cli/studio.ts library"
+    "test": "node --test \"tests/**/*.test.ts\""
   }
 }

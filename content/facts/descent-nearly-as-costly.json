@@ -1,0 +1,18 @@
+{
+  "claim": "On the way down, Hannibal lost nearly as many as on the way up, to the ground and the snow rather than to enemies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "owing to the difficulties of the ground and the snow his losses were nearly as heavy as on the ascent"
+    },
+    {
+      "source": "polybius-greek-3-54",
+      "words": "οὐ πολλῷ λείποντας ἀπέβαλε τῶν κατὰ τὴν ἀνάβασιν φθαρέντων"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "1c04a460976c52c5d39122259d6f28fea80425c1cea9713882a7b0fd0324c059"
+  }
+}

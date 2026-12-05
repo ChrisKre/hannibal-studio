@@ -28,6 +28,7 @@ const CHECKED = /"status"\s*:\s*"checked"/g;
 /** Why this edit must not happen, or undefined if it may. `before` is undefined for a new file. */
 export function refuseEdit(rel: string, before: string | undefined, after: string): string | undefined {
   if (isChecksPath(rel)) return "content/checks/ belongs to the owner. Only `npm run sign` writes there, from the owner's own terminal.";
+  if (/^content\/verdicts(\/|$)/.test(rel)) return "content/verdicts/ holds the fact-verifier's judgements. Only `npm run verdict` writes there, from the verifier's own report.";
   if (!rel.startsWith("content/")) return undefined;
   if (count(after, CHECKED) > count(before ?? "", CHECKED)) return 'Only the owner sets "checked", with `npm run sign`. Never set it for them.';
   if (before === undefined) return undefined;
@@ -55,6 +56,7 @@ export function refuseEdit(rel: string, before: string | undefined, after: strin
 /** Shell commands that reach for the owner's checks. This is a speed bump; the real guard is `sign`'s terminal and the hash. */
 export function refuseCommand(command: string): string | undefined {
   if (/content[\\/]+checks/.test(command)) return "content/checks/ belongs to the owner. Do not write there through the shell.";
+  if (/content[\\/]+verdicts/.test(command)) return "content/verdicts/ is written only by `npm run verdict`, from the fact-verifier's report.";
   if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
   if (/--no-verify\b/.test(command)) return "Do not skip the commit checks.";
   return undefined;

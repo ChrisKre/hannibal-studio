@@ -10,7 +10,10 @@ How the project says how sure it is. Three things are kept apart: whether an ent
 | `from memory` | Written without a source to hand, and not checked |
 | `imported` | Taken from a dataset by `./studio import`, and not compared with a source by a person |
 | `compared` | An assistant has compared it with a text in the project, and names the passage and the words that support it. It stores a hash of the claim, the words and the passage, and lapses when any of them changes. This is refused while the text is missing |
+| `verified` | The separate fact-verifier agent has judged it supported by its passages, seeing only the claim, the hook and the full passages. Recorded in `content/verdicts/`, it lapses like `compared` |
 | `checked` | A person has compared it with a source |
+
+`verified` is not written into the fact: `npm run verdict` records the verifier's report, and nothing else writes `content/verdicts/`. A verdict of `unsupported` blocks a commit until the fact is narrowed, researched again or withdrawn. The owner checks a random sample of each video's facts, and resolves contradictions raised as GitHub issues ([decisions](decisions.md)).
 
 Only a person may set `checked`. It is not written into the fact: the owner runs `npm run sign -- FACT` in their own terminal, which shows the claim beside its passages and writes `content/checks/FACT.json` with the same hash. A check lapses like `compared` does. `npm run check`, the editing hooks and the pre-commit hook all enforce this. The formats are in [content.md](content.md).
 

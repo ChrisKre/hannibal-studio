@@ -1,0 +1,38 @@
+# The same rules as the local pre-commit hook, for every push and pull request.
+# A pull request labelled "routine" merges itself when everything passes, unless it is also labelled "contradiction":
+# then it waits for the owner.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - run: npm test
+      - run: npm run check
+
+  automerge:
+    needs: check
+    if: >-
+      github.event_name == 'pull_request' &&
+      contains(github.event.pull_request.labels.*.name, 'routine') &&
+      !contains(github.event.pull_request.labels.*.name, 'contradiction')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge the routine's pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge "${{ github.event.pull_request.number }}" --repo "${{ github.repository }}" --squash --delete-branch

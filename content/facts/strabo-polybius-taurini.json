@@ -1,0 +1,27 @@
+{
+  "claim": "Strabo says that Polybius named only four passes over the Alps, one of them 'through the Taurini, which Hannibal crossed'",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "strabo-jones-4-6",
+      "words": "But he only names four passes over the mountains"
+    },
+    {
+      "source": "strabo-jones-4-6",
+      "words": "then that through the Taurini, which Hannibal crossed"
+    },
+    {
+      "source": "strabo-greek-4-6",
+      "words": "τέτταρας δʼ ὑπερβάσεις ὀνομάζει μόνον"
+    },
+    {
+      "source": "strabo-greek-4-6",
+      "words": "τὴν διὰ Ταυρίνων ἣν Ἀννίβας διῆλθεν"
+    }
+  ],
+  "status": "compared",
+  "hook": "'Polybius never names the pass' is too strong: Strabo read him differently",
+  "compared": {
+    "hash": "2c12717792083996df153ffb722ef87ffbdb7b575cf709fc36fe6c9340ab6bce"
+  }
+}

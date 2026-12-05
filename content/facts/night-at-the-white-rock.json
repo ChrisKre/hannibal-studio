@@ -1,0 +1,27 @@
+{
+  "claim": "Hannibal spent the night with half his force by a 'white rock' that gave protection, cut off from his horses and pack-train, until after a whole night's struggle they got out of the gorge",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-greek-3-53",
+      "words": "μετὰ τῆς ἡμισείας δυνάμεως νυκτερεῦσαι περί τι λευκόπετρον ὀχυρὸν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-53",
+      "words": "near a certain white rock, which afforded them protection"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "with half his force at a certain place defended by bare rocks and separated from his horses and pack-train"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "after a whole night's labour they managed to extricate themselves from the defile"
+    }
+  ],
+  "status": "compared",
+  "hook": "A landmark Polybius names, and Paton's English turns it into 'bare rocks'",
+  "compared": {
+    "hash": "5a9bbb554516f2ad05f264e78e220959fce8a17452fd2c3a8f5b3d27b3513ecd"
+  }
+}
