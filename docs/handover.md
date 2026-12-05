@@ -4,7 +4,7 @@ Rewritten at the end of every session. Last: 5 Dec 2026.
 
 ## Where things stand
 
-Steps 1.1 (texts) and 1.2 (facts) are done. **1.2b (verification and routines) is half done**: the verifier works, the routines are written but not switched on. Next, after the owner's go-ahead: switch on the routines, then 1.3 (the German script for the half minute). See [plan.md](plan.md).
+Steps 1.1 (texts) and 1.2 (facts) are done. **1.2b (verification and routines) is done, waiting for the owner's approval**: 33/33 facts verified, and both routines are switched on. Next: 1.3 (the German script for the half minute). See [plan.md](plan.md).
 
 **Exists:**
 - The harness: `npm run check | status | compare | packet | verdict | sources | library | sign`, `npm test` (16 tests), Claude Code hooks, git pre-commit, GitHub Actions (check, tests, auto-merge for `routine` pull requests without `contradiction`). Labels `routine` and `contradiction` exist.
@@ -14,9 +14,11 @@ Steps 1.1 (texts) and 1.2 (facts) are done. **1.2b (verification and routines) i
   - Open questions: `pleiades-calendar-open`, `taurini-clause-open`.
 - The `research` skill, the `fact-verifier` agent (`.claude/agents/`), the routines described in [routines.md](routines.md).
 
-**Does not exist:** the scheduled cloud routines (not created), the owner's sample command, script, scene, map, renderer, script fact-checker.
+**Routines (cloud scheduled tasks, Opus, no connectors):** Verify daily 06:00 Berlin (https://claude.ai/code/routines/trig_013VJdBtxPSvNdaUq3MDka52), Grow Mondays 03:00 Berlin (https://claude.ai/code/routines/trig_01KN4QGgLaP7najBYyXQeLcK). Their prompts repeat docs/routines.md; change both together. Debug a run with RemoteTrigger list_runs and get_run_log.
 
-**Git:** `main` on private GitHub. Everything from step 1.2 on is not committed yet.
+**Does not exist:** the owner's sample command, script, scene, map, renderer, script fact-checker.
+
+**Git:** `main` on private GitHub. Committed and pushed up to 1.2b (64d9e29).
 
 ## The verifier's first runs
 
@@ -49,11 +51,10 @@ Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 
 
 ## Open questions
 
-- Switch on the routines: Verify daily, Grow weekly, as in [routines.md](routines.md)? Each run costs cloud agent usage.
 - Which text-to-speech voice (step 2): engine, voice, and a licence that allows monetised videos.
 - The owner's sample: about 10 facts per video. Proposed for now: the facts the 1.3 script uses.
 
 ## Next
 
-1. Owner: approve the routines' cadence; then create them with the `schedule` skill and watch the first run's pull request.
+1. Read the first routine pull requests: are the summaries readable, are the fixes sound?
 2. Step 1.3: a German script of about 65 words in 4 to 6 beats, from the ambush to the summit, resting only on verified facts, each beat with something visible. The owner approves it. Then 1.4.
