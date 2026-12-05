@@ -6,7 +6,7 @@
 
 ## Commands
 
-Node 22.18 or later runs the TypeScript directly. There is nothing to install yet.
+Node 22.18 or later runs the TypeScript directly. There is nothing to install yet. Stills and films need Google Chrome (or `CHROME` set to its path).
 
 | Command | Does |
 |---|---|
@@ -20,6 +20,7 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run review -- FILE` | Records the fact-checker's report on a script |
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
+| `npm run map -- fetch\|build\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, stills from headless Chrome ([map](docs/map.md)) |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 | `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
 
@@ -69,6 +70,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
 | Scripts | [storytelling](docs/storytelling.md) (binding) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
+| Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
 | Map look and moods | `docs/history/code/style.ts.txt`, `moods.ts.txt` (approved look, match it) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [history/](docs/history/) |

@@ -1,0 +1,107 @@
+{
+  "about": "Every input of the map: where it came from, its sha256 and its licence. Raw files live in data/cache/dem (outside git); `npm run map -- fetch` downloads them again and refuses changed bytes.",
+  "datasets": {
+    "copernicus-glo30": {
+      "name": "Copernicus DEM GLO-30 Public (COP-DEM_GLO-30-DGED), as Cloud Optimized GeoTIFFs in the AWS Open Data bucket copernicus-dem-30m",
+      "about": "A Digital Surface Model (buildings, infrastructure and vegetation included) at 1 arc second. In the bucket the shared east and south row and column of each tile are removed (readme: https://copernicus-dem-30m.s3.amazonaws.com/readme.html). DEFLATE with the floating point predictor (3), 1024-pixel tiles. WBM is the Water Body Mask of the same tile.",
+      "licence": {
+        "name": "Licence for Copernicus DEM instance COP-DEM-GLO-30-F Global 30m Full, Free & Open (Licence for the use of the Copernicus WorldDEM-30)",
+        "file": "licence/copernicus-glo30"
+      },
+      "attribution": [
+        "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+        "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30"
+      ],
+      "notes": [
+        "Both notices are copied from the licence PDF (licence/copernicus-glo30), Article 6 (b) and (c). (b) applies because the map adapts the data; (c) is required in any notice covering distribution to the public. Article 6 (d): do not suggest endorsement by the provider or the Copernicus programme.",
+        "Water Body Mask values, from the Product Handbook 5.0 (doc/copernicus-dem-handbook-5.0), Table 8, p. 21: 0 no water, 1 ocean, 2 lake, 3 river. Page 8: the DEM 'is derived from an edited DSM named WorldDEM, i.e. flattening of water bodies and consistent flow of rivers has been included'. So heights on water pixels are edited surfaces, not ground: under a reservoir the ancient valley floor is unknown.",
+        "Article 4 grants reproduction, distribution, communication to the public, and adaptation, free of charge (Article 5), without limit in time. Nothing in it excludes commercial use."
+      ],
+      "files": [
+        {
+          "id": "licence/copernicus-glo30",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/INFO/eula_F.pdf",
+          "sha256": "32049914c37f14e7d53b48d13d74a49e77c030236e2acc7a0df426f9344feba2",
+          "bytes": 117522
+        },
+        {
+          "id": "doc/copernicus-dem-handbook-5.0",
+          "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-06/geo1988-copernicusdem-spe-002_producthandbook_i5.0.pdf",
+          "sha256": "b5a0b027bddef7122e39de368dba9cf10adce8631a2e3026d246b4be98c3f0c4",
+          "bytes": 3541026
+        },
+        {
+          "id": "dem/N44_00_E006_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E006_00_DEM/Copernicus_DSM_COG_10_N44_00_E006_00_DEM.tif",
+          "sha256": "f5281ba7e3f3482b351716be32ec91a350004a8c1abee05f6eff08bdc6ad59a3",
+          "bytes": 42181091
+        },
+        {
+          "id": "dem/N44_00_E007_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E007_00_DEM/Copernicus_DSM_COG_10_N44_00_E007_00_DEM.tif",
+          "sha256": "46c935ca378cb9b0e78b98c7232d9552b6d37248de6ce123ba187abb3954e352",
+          "bytes": 42478536
+        },
+        {
+          "id": "dem/N45_00_E006_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif",
+          "sha256": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+          "bytes": 42310635
+        },
+        {
+          "id": "dem/N45_00_E007_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+          "sha256": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+          "bytes": 42594792
+        },
+        {
+          "id": "wbm/N44_00_E006_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E006_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N44_00_E006_00_WBM.tif",
+          "sha256": "01e6c2534b92d280c6168debe3c5ef010914ae834601ab57a69a6d857c9a5849",
+          "bytes": 40828
+        },
+        {
+          "id": "wbm/N44_00_E007_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N44_00_E007_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N44_00_E007_00_WBM.tif",
+          "sha256": "81d8d3a511a9e4c3f5574c67238e325eb3de568c5cb7396be4cdf64d9ac3a871",
+          "bytes": 48369
+        },
+        {
+          "id": "wbm/N45_00_E006_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N45_00_E006_00_WBM.tif",
+          "sha256": "c76a5df65b7595aa11a06ebae2c836e8b98b7b3aede942c58659945b6c505bf3",
+          "bytes": 52687
+        },
+        {
+          "id": "wbm/N45_00_E007_00",
+          "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/AUXFILES/Copernicus_DSM_COG_10_N45_00_E007_00_WBM.tif",
+          "sha256": "e397b4bba57725a096f3c2b131d8af299c01707c41873a00f317ee07dee08daa",
+          "bytes": 58120
+        }
+      ]
+    },
+    "osm-col-clapier": {
+      "name": "OpenStreetMap node 1409452160, version 11 (\"Col Clapier / Colle Clapier\", natural=saddle), changeset 176955751, 2026-01-07",
+      "about": "Used only as the start of the search for the saddle in the elevation data, and its ele tag (2482) only as an unverified comparison afterwards. Nothing in the map is fitted to it.",
+      "licence": {
+        "name": "Open Database License 1.0",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+      },
+      "attribution": [
+        "OpenStreetMap and contributors, under the Open Database License (https://www.openstreetmap.org/copyright)"
+      ],
+      "notes": [
+        "The wording is the API response's own copyright attribute (\"OpenStreetMap and contributors\"); https://www.openstreetmap.org/copyright asks to credit \"OpenStreetMap and its contributors\" and to make clear that the data is under the ODbL, by linking that page. Its exact form for a video is in the attribution guidelines there, not yet read. Nothing visible on the map comes from OSM so far, only the search start.",
+        "Found through Nominatim (search \"Col Clapier\", bounded to 6.6–7.3 E, 45.0–45.5 N): one result."
+      ],
+      "files": [
+        {
+          "id": "osm/node-1409452160-v11",
+          "url": "https://api.openstreetmap.org/api/0.6/node/1409452160/11",
+          "sha256": "8c91ef9fb2b1e5b8d978248c50813153aa6e361135d1ab8bf025d99f77e765e7",
+          "bytes": 966
+        }
+      ]
+    }
+  }
+}

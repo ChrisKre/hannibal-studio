@@ -1,0 +1,42 @@
+{
+  "about": "The stage for the half minute (step 1): the ascent on the Col Clapier theory's route, the pass, and the plain of the Po beyond. Every number here is a choice, not a measurement; the build records what came out in alps.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 7.2,
+    "lat0": 45.12,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.006 % on the stage and 0.012 % at the far corners of the water domain. Shapes and directions stay true for a flat camera."
+  },
+  "stage": {
+    "west": -45000,
+    "east": 45000,
+    "south": -25310,
+    "north": 25310,
+    "cell": 20,
+    "why": "90 by 50.6 km, 16:9: the Arc valley in the west (where the ascent starts on this theory), the saddle, the valley of Susa, and the plain of the Po to the east. At 720 units on the short side the whole stage is about 70 m a unit; the cell of 20 m keeps a close view of the pass sharp down to about 20 m a unit."
+  },
+  "water": {
+    "west": -92000,
+    "east": 61000,
+    "south": -123500,
+    "north": 97500,
+    "cell": 40,
+    "riverKm2": 20,
+    "plain": { "radius": 1000, "relief": 60, "km2": 250 },
+    "why": "Rivers need their whole catchment, so water is computed on the four tiles (6–8 E, 44–46 N), which hold the sources of the Arc, the Dora Riparia and the upper Po. A cell with at least riverKm2 of land above it is drawn as a river: about the size of the side valleys a viewer can make out on the whole stage. On the plain (land within plain.radius varying by less than plain.relief metres) the surface model cannot tell where water runs, and rivers there have moved since 218 BC, so only rivers with plain.km2 or more are drawn there."
+  },
+  "tiles": ["N44_00_E006_00", "N44_00_E007_00", "N45_00_E006_00", "N45_00_E007_00"],
+  "saddle": {
+    "start": "osm/node-1409452160-v11",
+    "radius": 3000,
+    "minDepth": 50,
+    "why": "The pass is not taken from any list: it is the saddle in the measured heights nearest the start among those whose two sides both fall at least minDepth metres within radius metres. (First tried: the most pronounced saddle within 1500 m. That picked a notch in a ridge at 2871 m on the edge of the disk, because the col's northern side, a high basin, falls only 49 m within 1500 m.)"
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 4000,
+    "why": "Light from the north-west, as on most relief maps, so that valleys read as valleys. flat is the light byte of level ground; heights are stored as the square root of height/top, as in the old relief tiles."
+  }
+}

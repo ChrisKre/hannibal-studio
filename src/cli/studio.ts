@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { beatSources, checkFact, checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
+import { map } from "../map/command.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -309,5 +310,6 @@ const code =
   : cmd === "script-packet" ? scriptPacket(rest[0])
   : cmd === "review" ? review(rest[0])
   : cmd === "size" ? size()
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], size < FILES.json");
+  : cmd === "map" ? await map(ROOT, rest)
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], map fetch|build|stills, size < FILES.json");
 process.exit(code);
