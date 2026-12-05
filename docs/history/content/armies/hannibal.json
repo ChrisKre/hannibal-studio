@@ -1,0 +1,412 @@
+{
+  "name": "Hannibal",
+  "commander": "Hannibal Barca",
+  "side": "carthage",
+  "track": [
+    {
+      "id": "new-carthage",
+      "date": "Mar 218 BC",
+      "until": "15 May 218 BC",
+      "place": "New Carthage",
+      "at": [-0.99, 37.605],
+      "foot": 90000,
+      "horse": 12000,
+      "evidence": "attested",
+      "sources": ["polybius-3-33"],
+      "note": "Polybius's numbers"
+    },
+    {
+      "id": "ebro",
+      "date": "15 Jun 218 BC",
+      "until": "20 Jun 218 BC",
+      "place": "The Ebro",
+      "at": [0.52, 40.81],
+      "by": "h01-new-carthage-to-ebro",
+      "evidence": "probable",
+      "sources": ["polybius-3-33"]
+    },
+    {
+      "id": "iliberris",
+      "date": "20 Aug 218 BC",
+      "until": "25 Aug 218 BC",
+      "place": "Iliberris",
+      "at": [2.965, 42.6],
+      "by": "h02-ebro-to-pyrenees",
+      "foot": 50000,
+      "horse": 9000,
+      "evidence": "attested",
+      "sources": ["polybius-3-33", "livy-21-21"],
+      "note": "After leaving men behind and sending others home"
+    },
+    {
+      "id": "rhone",
+      "date": "14 Sep 218 BC",
+      "until": "19 Sep 218 BC",
+      "place": "The Rhône",
+      "at": [4.76, 44.05],
+      "by": "h03-pyrenees-to-rhone",
+      "foot": 38000,
+      "horse": 8000,
+      "elephants": 37,
+      "evidence": "disputed",
+      "sources": ["polybius-3-42"],
+      "note": "The place of the crossing is uncertain"
+    },
+    {
+      "id": "top-of-the-pass",
+      "date": "18 Oct 218 BC",
+      "until": "20 Oct 218 BC",
+      "place": "Top of the pass",
+      "at": [6.93, 45.157],
+      "by": "alps-clapier",
+      "evidence": "disputed",
+      "sources": ["polybius-3-50", "livy-21-31"],
+      "note": "Which pass is disputed"
+    },
+    {
+      "id": "taurini",
+      "date": "27 Oct 218 BC",
+      "until": "15 Nov 218 BC",
+      "place": "The Taurini",
+      "at": [7.687, 45.07],
+      "by": "alps-clapier-descent",
+      "foot": 20000,
+      "horse": 6000,
+      "evidence": "attested",
+      "sources": ["polybius-3-50"],
+      "note": "Polybius takes these numbers from Hannibal's own inscription"
+    },
+    {
+      "id": "near-the-ticinus",
+      "date": "25 Nov 218 BC",
+      "until": "28 Nov 218 BC",
+      "place": "Near the Ticinus",
+      "at": [8.9, 45.2],
+      "by": "h06-taurini-to-ticinus",
+      "evidence": "probable",
+      "sources": ["polybius-3-65"]
+    },
+    {
+      "id": "trebia",
+      "date": "8 Dec 218 BC",
+      "until": "Mar 217 BC",
+      "place": "The Trebia",
+      "at": [9.56, 45.02],
+      "by": "h07-ticinus-to-trebia",
+      "evidence": "probable",
+      "sources": ["polybius-3-71"]
+    },
+    {
+      "id": "faesulae",
+      "date": "May 217 BC",
+      "until": "1 Jun 217 BC",
+      "place": "Faesulae",
+      "at": [11.292, 43.807],
+      "by": "h08-over-the-apennines",
+      "evidence": "attested",
+      "sources": ["polybius-3-77"],
+      "note": "After days in the marshes. Hannibal lost an eye on the way"
+    },
+    {
+      "id": "lake-trasimene",
+      "date": "19 Jun 217 BC",
+      "until": "23 Jun 217 BC",
+      "place": "Lake Trasimene",
+      "at": [12.07, 43.205],
+      "by": "h09-faesulae-to-trasimene",
+      "evidence": "attested",
+      "sources": ["polybius-3-82", "livy-22-4"]
+    },
+    {
+      "id": "adriatic-coast",
+      "date": "4 Jul 217 BC",
+      "until": "25 Jul 217 BC",
+      "place": "The Adriatic coast",
+      "at": [13.98, 42.6],
+      "by": "h10-trasimene-to-adriatic",
+      "evidence": "attested",
+      "sources": ["polybius-3-86"]
+    },
+    {
+      "id": "luceria",
+      "date": "8 Aug 217 BC",
+      "until": "16 Aug 217 BC",
+      "place": "Luceria",
+      "at": [15.334, 41.508],
+      "by": "h11-adriatic-to-apulia",
+      "evidence": "attested",
+      "sources": ["polybius-3-86"]
+    },
+    {
+      "id": "falernian-plain",
+      "date": "1 Sep 217 BC",
+      "until": "25 Sep 217 BC",
+      "place": "The Falernian plain",
+      "at": [14.08, 41.13],
+      "by": "h12-apulia-to-campania",
+      "evidence": "attested",
+      "sources": ["polybius-3-86", "livy-22-12"]
+    },
+    {
+      "id": "gerunium",
+      "date": "15 Oct 217 BC",
+      "until": "5 Jun 216 BC",
+      "place": "Gerunium",
+      "at": [14.85, 41.74],
+      "by": "h13-campania-to-gerunium",
+      "evidence": "attested",
+      "sources": ["polybius-3-100"],
+      "note": "Winter quarters. The town is named; its position is approximate"
+    },
+    {
+      "id": "cannae",
+      "date": "18 Jun 216 BC",
+      "until": "10 Aug 216 BC",
+      "place": "Cannae",
+      "at": [16.14, 41.295],
+      "by": "h14-gerunium-to-cannae",
+      "foot": 40000,
+      "horse": 10000,
+      "evidence": "attested",
+      "sources": ["polybius-3-107", "livy-22-44"]
+    },
+    {
+      "id": "compsa",
+      "date": "18 Aug 216 BC",
+      "until": "22 Aug 216 BC",
+      "place": "Compsa",
+      "at": [15.33, 40.87],
+      "by": "h15-cannae-to-compsa",
+      "evidence": "attested",
+      "sources": ["livy-23-1"]
+    },
+    {
+      "id": "before-neapolis",
+      "date": "1 Sep 216 BC",
+      "until": "10 Sep 216 BC",
+      "place": "Before Neapolis",
+      "at": [14.27, 40.875],
+      "by": "h16-compsa-to-neapolis",
+      "evidence": "attested",
+      "sources": ["livy-23-1"]
+    },
+    {
+      "id": "capua",
+      "date": "autumn 216 BC",
+      "until": "Oct 215 BC",
+      "place": "Capua",
+      "at": [14.25, 41.083],
+      "by": "h17-neapolis-to-capua",
+      "evidence": "attested",
+      "sources": ["livy-23-1"],
+      "note": "The winter, and the next summer in camp on Mount Tifata above the city"
+    },
+    {
+      "id": "arpi",
+      "date": "Nov 215 BC",
+      "until": "Apr 214 BC",
+      "place": "Arpi",
+      "at": [15.53, 41.53],
+      "by": "h18-capua-to-arpi",
+      "evidence": "attested",
+      "note": "Winter quarters"
+    },
+    {
+      "id": "salapia",
+      "date": "Nov 214 BC",
+      "until": "May 213 BC",
+      "place": "Salapia",
+      "at": [15.91, 41.38],
+      "by": "h19-arpi-to-salapia",
+      "evidence": "attested",
+      "sources": ["livy-24-20"],
+      "note": "Winter quarters"
+    },
+    {
+      "id": "tarentum",
+      "date": "Jul 213 BC",
+      "until": "Apr 212 BC",
+      "place": "Tarentum",
+      "at": [17.23, 40.49],
+      "by": "h20-salapia-to-tarentum",
+      "evidence": "attested",
+      "sources": ["livy-25-7"],
+      "note": "Waiting in its lands until the city was betrayed to him. The year is uncertain"
+    },
+    {
+      "id": "capua-2",
+      "date": "Jun 212 BC",
+      "until": "Jul 212 BC",
+      "place": "Capua",
+      "at": [14.25, 41.083],
+      "by": "h21-tarentum-to-capua",
+      "evidence": "attested"
+    },
+    {
+      "id": "bruttium",
+      "date": "Oct 212 BC",
+      "until": "Jan 211 BC",
+      "place": "Bruttium",
+      "at": [17.09, 39.07],
+      "by": "h22-capua-to-bruttium",
+      "evidence": "probable",
+      "note": "Winter quarters"
+    },
+    {
+      "id": "siege-of-capua",
+      "date": "Mar 211 BC",
+      "until": "20 Mar 211 BC",
+      "place": "The siege of Capua",
+      "at": [14.25, 41.083],
+      "by": "h23-bruttium-to-capua",
+      "evidence": "attested",
+      "sources": ["polybius-9-3"]
+    },
+    {
+      "id": "before-rome",
+      "date": "8 Apr 211 BC",
+      "until": "13 Apr 211 BC",
+      "place": "Before Rome",
+      "at": [12.53, 41.92],
+      "by": "rome-by-samnium",
+      "evidence": "attested",
+      "sources": ["polybius-9-3", "livy-26-7"]
+    },
+    {
+      "id": "rhegium",
+      "date": "Jun 211 BC",
+      "until": "Apr 210 BC",
+      "place": "Rhegium",
+      "at": [15.66, 38.13],
+      "by": "h25-rome-to-rhegium",
+      "evidence": "attested",
+      "sources": ["polybius-9-3"]
+    },
+    {
+      "id": "herdonea",
+      "date": "Jul 210 BC",
+      "place": "Herdonea",
+      "at": [15.63, 41.32],
+      "by": "h26-rhegium-to-herdonea",
+      "evidence": "attested",
+      "sources": ["livy-27-1"]
+    },
+    {
+      "id": "numistro",
+      "date": "Aug 210 BC",
+      "place": "Numistro",
+      "at": [15.49, 40.75],
+      "by": "h27-herdonea-to-numistro",
+      "evidence": "attested",
+      "sources": ["livy-27-1"]
+    },
+    {
+      "id": "canusium",
+      "date": "May 209 BC",
+      "until": "Jun 209 BC",
+      "place": "Canusium",
+      "at": [16.066, 41.222],
+      "by": "h28-numistro-to-canusium",
+      "evidence": "attested",
+      "sources": ["livy-27-12"]
+    },
+    {
+      "id": "tarentum-2",
+      "date": "10 Jul 209 BC",
+      "until": "15 Jul 209 BC",
+      "place": "Tarentum",
+      "at": [17.23, 40.49],
+      "by": "h29-canusium-to-tarentum",
+      "evidence": "attested",
+      "sources": ["livy-27-12"]
+    },
+    {
+      "id": "metapontum",
+      "date": "20 Jul 209 BC",
+      "until": "Apr 208 BC",
+      "place": "Metapontum",
+      "at": [16.8, 40.385],
+      "by": "h30-tarentum-to-metapontum",
+      "evidence": "attested",
+      "sources": ["livy-27-12"]
+    },
+    {
+      "id": "near-venusia",
+      "date": "Jun 208 BC",
+      "until": "Jul 208 BC",
+      "place": "Near Venusia",
+      "at": [15.95, 40.9],
+      "by": "h31-metapontum-to-venusia",
+      "evidence": "attested",
+      "sources": ["livy-27-25"],
+      "note": "The consul Marcellus is killed in an ambush"
+    },
+    {
+      "id": "locri",
+      "date": "10 Aug 208 BC",
+      "until": "Apr 207 BC",
+      "place": "Locri",
+      "at": [16.23, 38.225],
+      "by": "h32-venusia-to-locri",
+      "evidence": "attested",
+      "sources": ["livy-27-25"]
+    },
+    {
+      "id": "grumentum",
+      "date": "20 May 207 BC",
+      "until": "24 May 207 BC",
+      "place": "Grumentum",
+      "at": [15.895, 40.285],
+      "by": "h33-locri-to-grumentum",
+      "evidence": "attested",
+      "sources": ["livy-27-41"]
+    },
+    {
+      "id": "canusium-2",
+      "date": "18 Jun 207 BC",
+      "until": "10 Jul 207 BC",
+      "place": "Canusium",
+      "at": [16.066, 41.222],
+      "by": "h34-grumentum-to-canusium",
+      "evidence": "attested",
+      "sources": ["livy-27-41"]
+    },
+    {
+      "id": "bruttium-2",
+      "date": "Aug 207 BC",
+      "until": "Aug 203 BC",
+      "place": "Bruttium",
+      "at": [17.09, 39.07],
+      "by": "h35-canusium-to-bruttium",
+      "evidence": "attested",
+      "note": "Held in the toe of Italy for four years"
+    },
+    {
+      "id": "hadrumetum",
+      "date": "autumn 203 BC",
+      "until": "Aug 202 BC",
+      "place": "Hadrumetum",
+      "at": [10.62, 35.826],
+      "by": "h36-bruttium-to-africa",
+      "evidence": "attested",
+      "sources": ["livy-30-20"]
+    },
+    {
+      "id": "zama",
+      "date": "Oct 202 BC",
+      "place": "Zama",
+      "at": [9.45, 36.3],
+      "by": "h37-hadrumetum-to-zama",
+      "foot": 36000,
+      "horse": 4000,
+      "elephants": 80,
+      "evidence": "disputed",
+      "sources": ["polybius-15-9", "livy-30-29"],
+      "note": "The site is disputed"
+    }
+  ],
+  "end": "stays",
+  "note": "Days between the well-known dates are estimates that give the army a believable pace.",
+  "status": "from memory",
+  "sources": ["polybius-3-33", "polybius-3-50", "polybius-3-107"]
+}

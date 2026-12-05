@@ -1,0 +1,193 @@
+/**
+ * The evidence rules and the guards. Every test builds its own project in a temporary folder.
+ * The texts are invented and must never reach content/ or library/.
+ */
+import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { afterEach, test } from "node:test";
+import { fileURLToPath } from "node:url";
+import { checkProject, Project, type Fact } from "../src/check/content.ts";
+import { refuseCommand, refuseEdit } from "../src/check/guard.ts";
+
+const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const made: string[] = [];
+afterEach(() => {
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
+});
+
+const PASSAGE = "Fictus, king of nowhere, crossed the invented river with nine hundred sheep, and lost forty to the cold.";
+
+function project(): { root: string; put: (rel: string, data: unknown) => void } {
+  const root = mkdtempSync(join(tmpdir(), "hannibal-test-"));
+  made.push(root);
+  const put = (rel: string, data: unknown) => {
+    const p = join(root, rel);
+    mkdirSync(dirname(p), { recursive: true });
+    writeFileSync(p, typeof data === "string" ? data : JSON.stringify(data, null, 2));
+  };
+  put("library/free/fictus/meta.json", { author: "Nobody", title: "Fictus", translator: "Nobody", edition: "none", licence: "invented", url: "about:blank" });
+  put("library/free/fictus/3.54.txt", PASSAGE);
+  put("content/sources/fictus-3-54.json", { document: "fictus", passage: "3.54" });
+  put("content/sources/missing.json", { document: "lost-book", passage: "1.1" });
+  return { root, put };
+}
+
+const errors = (root: string) => checkProject(root).filter((i) => i.level === "error").map((i) => `${i.where}: ${i.text}`);
+const warnings = (root: string) => checkProject(root).filter((i) => i.level === "warning").map((i) => `${i.where}: ${i.text}`);
+const fact = (over: Partial<Fact> = {}): Fact => ({ claim: "Fictus crossed the river with 900 sheep", kind: "number", sources: [{ source: "fictus-3-54", words: "crossed the invented river with nine hundred sheep" }], status: "from memory", ...over });
+const hashOf = (root: string, f: Fact) => new Project(root).factHash(f)!;
+
+test("compared is refused without a source text", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ status: "compared", sources: [{ source: "missing", words: "x" }] }));
+  assert.match(errors(root).join("\n"), /"compared" is refused: the text of source "missing" is not in the library/);
+});
+
+test("compared stores a hash of claim, words and passage, and lapses when any changes", () => {
+  const { root, put } = project();
+  const f = fact({ status: "compared" });
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  assert.deepEqual(errors(root), []);
+  put("content/facts/a.json", { ...f, claim: "Fictus crossed with 9,000 sheep", compared: { hash: hashOf(root, f) } });
+  assert.match(errors(root).join("\n"), /compared has lapsed/);
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  put("library/free/fictus/3.54.txt", PASSAGE.replace("forty", "fifty"));
+  assert.match(errors(root).join("\n"), /compared has lapsed/);
+  put("content/facts/a.json", f);
+  assert.match(errors(root).join("\n"), /"compared" needs "compared": \{ "hash"/);
+});
+
+test("supporting words must stand in the passage", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ claim: "Ten thousand elephants reached London", sources: [{ source: "fictus-3-54", words: "ten thousand elephants reached London" }] }));
+  assert.match(errors(root).join("\n"), /the words "ten thousand elephants reached London" are not in fictus 3.54/);
+  // Line breaks, case and curly quotes do not matter.
+  put("content/facts/a.json", fact({ sources: [{ source: "fictus-3-54", words: "Crossed the invented\n river" }] }));
+  assert.deepEqual(errors(root), []);
+  const f = fact({ status: "compared", sources: [{ source: "fictus-3-54" }] });
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  assert.match(errors(root).join("\n"), /"compared" needs the supporting "words"/);
+});
+
+test("checked is never a status, only a signed check with a current hash", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ status: "checked" }));
+  assert.match(errors(root).join("\n"), /"checked" is not a status/);
+  const f = fact();
+  put("content/facts/a.json", f);
+  put("content/checks/a.json", { fact: "a", hash: hashOf(root, f), date: "2026-12-05" });
+  assert.equal(new Project(root).isChecked("a"), true);
+  assert.doesNotMatch(warnings(root).join("\n"), /checks\/a/);
+  put("content/facts/a.json", { ...f, claim: "Fictus crossed with many sheep" });
+  assert.equal(new Project(root).isChecked("a"), false);
+  assert.match(warnings(root).join("\n"), /check has lapsed/);
+  put("content/facts/b.json", fact({ sources: [{ source: "missing" }] }));
+  put("content/checks/b.json", { fact: "b", hash: "0", date: "2026-12-05" });
+  assert.match(errors(root).join("\n"), /checks\/b: a check without a source text is refused/);
+});
+
+test("words from a private document stay out of content", () => {
+  const { root, put } = project();
+  const lib = mkdtempSync(join(tmpdir(), "hannibal-private-"));
+  made.push(lib);
+  mkdirSync(join(lib, "modern"));
+  writeFileSync(join(lib, "modern", "p12.txt"), "Invented modern words.");
+  put("content/sources/modern-p12.json", { document: "modern", passage: "p12" });
+  put("content/facts/a.json", fact({ sources: [{ source: "modern-p12", words: "Invented modern words" }] }));
+  process.env.HANNIBAL_LIBRARY = lib;
+  try {
+    assert.match(errors(root).join("\n"), /"modern" is private, so its words stay in the private library/);
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+});
+
+test("rivals name each other, and every free document says where it came from", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ disputed_by: ["b"] }));
+  put("content/facts/b.json", fact({ kind: "disagreement" }));
+  put("library/free/bare/1.txt", "x");
+  const e = errors(root).join("\n");
+  assert.match(e, /disputed_by names "b", which does not name this fact back/);
+  assert.match(e, /library\/free\/bare: needs meta.json/);
+});
+
+test("a script rests on facts, shows something, and says when a fact is disputed", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact({ disputed_by: ["b"] }));
+  put("content/facts/b.json", fact({ kind: "disagreement", disputed_by: ["a"] }));
+  const script = (beats: object[]) => put("content/scripts/s.json", { title: "S", language: "de", beats });
+  script([{ id: "one", text: "Er zieht über den Fluss.", see: "The flock crosses the river", facts: ["a"], says_disputed: true }]);
+  assert.deepEqual(errors(root), []);
+  assert.match(warnings(root).join("\n"), /rests on "a", which is from memory, not compared/);
+  script([{ id: "one", text: "Er zieht über den Fluss.", see: "The flock crosses the river", facts: ["a"] }]);
+  assert.match(warnings(root).join("\n"), /uses the disputed fact "a" without saying so/);
+  script([{ id: "one", text: "…", see: "", facts: ["ghost"] }, { id: "two", text: "…", see: "x" }]);
+  const e = errors(root).join("\n");
+  assert.match(e, /one: needs "see"/);
+  assert.match(e, /no fact called "ghost"/);
+  assert.match(e, /two: rests on nothing/);
+});
+
+test("an assistant may not touch checks, set checked, or change locked objects", () => {
+  assert.match(refuseEdit("content/checks/a.json", undefined, "{}")!, /belongs to the owner/);
+  assert.match(refuseEdit("content/facts/a.json", '{"status":"compared"}', '{"status": "checked"}')!, /Only the owner sets "checked"/);
+  assert.equal(refuseEdit("content/facts/a.json", '{"status":"from memory"}', '{"status":"compared"}'), undefined);
+  const scene = (x: number, locked = true) => JSON.stringify({ buildings: [{ id: "farm", at: [x, 0], locked }, { id: "barn", at: [x, 5] }] });
+  assert.equal(refuseEdit("content/scenes/s.json", scene(1), scene(1).replace('"barn","at":[1,5]', '"barn","at":[9,9]')), undefined);
+  assert.match(refuseEdit("content/scenes/s.json", scene(1), scene(2))!, /locked object id:farm would change/);
+  assert.match(refuseEdit("content/scenes/s.json", scene(1), scene(1, false))!, /removed or unlocked/);
+  assert.match(refuseEdit("content/scenes/s.json", scene(1), "{ broken")!, /unreadable/);
+  assert.equal(refuseEdit("docs/plan.md", "a", '"status": "checked"'), undefined);
+  assert.match(refuseCommand("echo {} > content/checks/a.json")!, /owner/);
+  assert.match(refuseCommand("npm run sign -- a")!, /owner's command/);
+  assert.match(refuseCommand("git commit --no-verify -m x")!, /Do not skip/);
+  assert.equal(refuseCommand("npm run check"), undefined);
+});
+
+const run = (args: string[], env: Record<string, string>, input = "") =>
+  spawnSync(process.execPath, args, { cwd: REPO, input, encoding: "utf8", env: { ...process.env, ...env } });
+
+test("the editing hook blocks what the guard refuses, and reports what the check finds", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact());
+  const hook = (mode: string, tool: object) => run([".claude/hooks/hook.ts", mode], { CLAUDE_PROJECT_DIR: root }, JSON.stringify(tool));
+  const write = (file: string, content: string) => ({ tool_name: "Write", tool_input: { file_path: join(root, file), content } });
+  let r = hook("before-edit", write("content/checks/a.json", "{}"));
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /belongs to the owner/);
+  r = hook("before-edit", { tool_name: "Edit", tool_input: { file_path: join(root, "content/facts/a.json"), old_string: '"from memory"', new_string: '"checked"' } });
+  assert.equal(r.status, 2);
+  assert.equal(hook("before-edit", write("content/facts/b.json", JSON.stringify(fact()))).status, 0);
+  put("content/facts/a.json", fact({ status: "compared" }));
+  r = hook("after-edit", write("content/facts/a.json", ""));
+  assert.equal(r.status, 2);
+  assert.match(r.stderr, /needs "compared"/);
+  assert.equal(hook("before-bash", { tool_name: "Bash", tool_input: { command: "rm content/checks/a.json" } }).status, 2);
+});
+
+test("sign refuses to run without the owner's terminal", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact());
+  const r = run(["src/cli/studio.ts", "sign", "a"], { HANNIBAL_ROOT: root }, "a\n");
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /needs the owner's own terminal/);
+});
+
+test("status prints the current step, open questions and what is not checked", () => {
+  const { root, put } = project();
+  put("docs/plan.md", "# Plan\n\n**Current step:** 1, a test\n");
+  put("docs/handover.md", "# Handover\n\n## Open questions\n\n- Which pass?\n\n## Next\n");
+  put("content/facts/a.json", fact());
+  const r = run(["src/cli/studio.ts", "status"], { HANNIBAL_ROOT: root });
+  assert.equal(r.status, 0);
+  assert.match(r.stdout, /Current step: 1, a test/);
+  assert.match(r.stdout, /- Which pass\?/);
+  assert.doesNotMatch(r.stdout, /## Next/);
+  assert.match(r.stdout, /Facts: 1, checked by the owner: 0/);
+  assert.match(r.stdout, /from memory: 1 \(a\)/);
+  assert.match(r.stdout, /Sources without their text: missing/);
+});

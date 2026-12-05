@@ -1,0 +1,5 @@
+#!/bin/sh
+# Full check and quick tests before every commit. The same rules as the editing hooks, which can be bypassed.
+cd "$(git rev-parse --show-toplevel)" || exit 1
+node src/cli/studio.ts check || { echo "pre-commit: content check failed" >&2; exit 1; }
+node --test "tests/**/*.test.ts" >/dev/null || { echo "pre-commit: quick tests failed (run: npm test)" >&2; exit 1; }

@@ -1,0 +1,74 @@
+# Decisions
+
+What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
+
+## 5 December 2026: starting fresh
+
+The project is rebuilt from its docs and a few surviving files. The owner accepted these recommendations from the step 0 report ([step-0-report.md](step-0-report.md)).
+
+| Decision | Why |
+|---|---|
+| **Narration in German**, for German-speaking viewers 35+. Facts stay in English with their passages; scripts are German | The channel's audience prefers complex analysis in their own language |
+| **The Alps video aims at 8 to 10 minutes** | Long enough for the genre, short enough that every sentence can be compared and checked |
+| **One language: TypeScript on Node.** Rust only if a measurement asks for it: routing every march over 30 s, building the terrain over 5 min, or the simulation returns | Drawing must stay in the browser. Measured terrain removes most of what Rust did |
+| **`travel.rs` is ported with its numbers unchanged**, when a video needs routes (step 2) | The costs were tuned |
+| **Measured elevation: Copernicus GLO-30** | Free, with a credit line, including for videos that earn money |
+| **The assistant may download public-domain texts** (Paton's Polybius, Jones's Strabo, Foster's Livy), recording where each came from | No evidence ever arrived last time |
+| **The half minute in step 1 shows one theory's route** (Col Clapier), dashed and labelled as one possible route. The ambush is placed only "on the ascent" | Readable without sound, and honest about the place |
+| **`checked` is signed by the owner** in their own terminal and stored as a hash in `content/checks/`. Before publishing, commits there are signed with a key only the owner holds | No check in a shared shell can tell the owner from an assistant |
+| **Films are rendered on this PC with the graphics card off** | Byte-identical films need the same rasteriser. Graphics drivers change |
+| **Old docs are history** (`docs/history/`). The four binding docs, scenes and routes stay | Learn from them without copying their status |
+| **The owner reviews 8 hours a week** | Work is batched to fit it |
+| **The narration voice is made by the studio** (German text-to-speech), not recorded by the owner. Chosen in step 2; step 1 is judged without sound | The owner asked for it. The voice's licence must allow videos that earn money |
+| **Private GitHub remote** | Backup and history; nothing under copyright is ever pushed |
+
+## 5 December 2026: voice, troops, moods and facts
+
+Settled by the owner after seeing mock-ups. The pictures are in [mockups](history/mockups).
+
+| Decision | Why |
+|---|---|
+| **The videos have a voice**, the owner's or a voice actor's | Captions alone cannot carry tension. Lengths come from the recording |
+| **The voice comes later,** and is left out of step 3.5 | The owner wants to reach the second video first, with the steps in order |
+| **Troops are tiles**, each worth a fixed number of men. Probably flatter than in the mock-up, to be refined together | Viewers can count them, and a tile that disappears shows a loss |
+| **A crowd of small painted soldiers is a second style**, to be tried beside the tiles | Up close it feels like an army. Looks are settings, so both can exist |
+| **Four moods are made here:** unknown, danger, storm, relief | They must know where the army is and what the story says. The mock-up told the story without words |
+| **Facts have the form shown in the plan.** A number that the map uses stays in the army file, and the fact points to it. A number that the map does not use stays in its fact | Each number has one home, and rival numbers have a place too |
+| **Sources can be PDFs and other documents,** not only translated books | That is how most research comes |
+
+Proposed by an assistant, and the owner did not object:
+
+| Decision | Why |
+|---|---|
+| **The finish stays in the video editor:** final colour, grain, glow, transitions, sound | It has to match across the whole video, footage included |
+| **Documents under copyright stay outside git and outside anything published** | They may be used for research, but not passed on |
+| **Moods come right after scripts** | They are set for a part of the story, and that needs beats |
+| **Scenery is a blend of mock-ups A and B,** with more detail | The owner liked both, and wanted more detail. A fits the map, B has the better ground |
+
+## 5 December 2026: from map studio to video studio
+
+The owner asked for research, script writing and a knowledge base to become part of the project. The decisions below were proposed by an assistant, and taken over when the owner asked for this documentation.
+
+| Decision | Why |
+|---|---|
+| **The knowledge base comes before any agents** | Agents without shared facts would each work from memory, and nothing in the content is checked yet |
+| **One assistant with skills, not an agent for each craft** | Scene and camera are in the same file, and framing depends on what stands where. Each handover between agents loses information |
+| **The fact checker is a separate agent** | Whoever wrote a script tends to confirm it. A reader who knows only the script and the sources does not |
+| **What can be calculated is checked by code** | It is cheaper, gives the same answer every time, and runs after every change |
+| **Facts, script and scene are three layers** | One fact serves many videos. Mixed with camera angles it could not be used again |
+| **Facts are small JSON files, without a database** | The editor, history and checks work on such files already, and a few thousand are few |
+| **A status `compared`, below `checked`** | Otherwise every single fact waits for the owner. This way the owner checks only what a video uses |
+| **Scripts are made of beats, and scenes can take their times from them** | With fixed seconds, one longer sentence means moving everything after it by hand |
+| **No scheduled agents for now** | Findings would pile up faster than one person can review them |
+| **The simulation is parked** until about three videos are out | It is the largest part of the old plan, and no planned video needs it |
+| **Final cutting stays outside** | Good video editors exist. The studio delivers shots, subtitles and a rough cut |
+
+## Earlier
+
+| Decision | Why |
+|---|---|
+| **Videos before simulation** | Armies already follow dated routes, so videos of the march need no simulation |
+| **The first video has a flat camera** | A tilted one needs a 3D renderer, which is tried out on its own first |
+| **No modern roads for ancient marches** | They say nothing about 218 BC. Ways are found over the land, between places that the sources name |
+| **No geospatial MCP server** | General ones offer geometry that the project already has, and map services give modern roads. An assistant is helped most by tools that know this map, which is what `./studio` is. It can itself be offered as an MCP server later |
+| **Only a person sets `checked`** | Otherwise the word would mean nothing |

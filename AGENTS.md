@@ -1,0 +1,52 @@
+# Hannibal studio
+
+**Goal.** Animated map videos about the Second Punic War for a German-language YouTube channel, entertaining and true. The promise: every sentence can be traced to a source, or is openly marked as a guess. The channel is the product; the studio serves it.
+
+**Where we are:** `npm run status`, then [docs/plan.md](docs/plan.md) and [docs/handover.md](docs/handover.md).
+
+## Commands
+
+Node 22.18 or later runs the TypeScript directly. There is nothing to install yet.
+
+| Command | Does |
+|---|---|
+| `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
+| `npm run status` | Current step, open questions, what is not checked |
+| `npm test` | Quick tests (temporary folders, free ports) |
+| `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
+
+## Evidence rules
+
+- Work in this order: source text, fact, script, scene. If a script needs more than a fact says, go back to the source. Never widen a fact to fit.
+- A fact names its passage and the words that support it. Words from texts under copyright stay in the private library (`HANNIBAL_LIBRARY`), outside git.
+- `compared` and `checked` are refused without a source text. Both store a hash of claim, words and passage, and lapse when any changes.
+- **Only the owner sets `checked`.** Never write `content/checks/`, never run `sign`, never set a status to `checked`.
+- Warn when a script uses a disputed fact without saying so.
+- **Never invent a quotation or a citation.** If a source is missing, stop and ask the owner.
+- Never change an object marked `"locked": true`.
+
+## Building rules
+
+- Thinnest path to a finished film, then widen it. No feature without a video that needs it now.
+- One language: TypeScript. A second one needs a measurement ([decisions](docs/decisions.md)).
+- A frame follows from the scene file and its second alone. The same input gives the same map and the same film on the same setup.
+- Every beat names something visible that happens. A camera move alone does not count.
+- Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
+- Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off; frames leave the browser as Blobs.
+- Never skip hooks (`--no-verify`). Commit only when the owner asks.
+
+## Done
+
+A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop after each step. At the end of every session, rewrite [docs/handover.md](docs/handover.md). Say plainly what is unverified, what failed and what was skipped.
+
+## Read before
+
+| Task | Read |
+|---|---|
+| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding) |
+| Research, facts, sources | [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
+| Scripts | [storytelling](docs/storytelling.md) (binding) |
+| Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
+| Map look and moods | `docs/history/code/style.ts.txt`, `moods.ts.txt` (approved look, match it) |
+| Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
+| Why the last build failed | [step-0-report](docs/step-0-report.md), [history/](docs/history/) |

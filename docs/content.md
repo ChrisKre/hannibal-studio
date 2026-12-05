@@ -1,0 +1,81 @@
+# Content formats
+
+What exists now, and what `npm run check` enforces. Each entry is one JSON file named after its id. Formats grow only when a video needs more. [evidence.md](evidence.md) says why the rules are what they are.
+
+## Documents: `library/`
+
+A whole book, article or edition.
+
+- **Free** (public domain, or a licence that allows passing it on): `library/free/DOC/`, in git. It needs `meta.json` with `author`, `title`, `translator`, `edition`, `licence` and `url`, plus `sha256` of the download where there is one.
+- **Private** (under copyright): the folder named by the environment variable `HANNIBAL_LIBRARY`, outside the repository, laid out the same way. Its words never enter git.
+- A passage is a plain text file in the document's folder, named after how it is cited: `3.54.txt`, or `p12-15.txt` for pages.
+
+## Sources: `content/sources/ID.json`
+
+One passage of one document.
+
+```json
+{ "document": "polybius-paton", "passage": "3.54" }
+```
+
+## Facts: `content/facts/ID.json`
+
+One claim.
+
+```json
+{
+  "claim": "Hannibal showed his men the plain of the Po from the top of the pass",
+  "kind": "event",
+  "sources": [{ "source": "polybius-3-54", "words": "the exact words in the passage" }],
+  "status": "compared",
+  "compared": { "hash": "…" },
+  "disputed_by": [],
+  "when": "late Oct or early Nov 218 BC",
+  "hook": "Why a viewer would care, as true as the claim"
+}
+```
+
+| Rule | Checked |
+|---|---|
+| `kind` is one of `number`, `event`, `date`, `place`, `person`, `disagreement`, `open question` | yes |
+| `status` is one of `placeholder`, `from memory`, `imported`, `compared`. Never `checked` | yes |
+| `words` must stand in the passage (spacing, case and curly quotes ignored) | yes, for free documents |
+| A private document's `words` are not written here | yes |
+| `compared` needs every passage's text, `words` from each free source, and `compared.hash` equal to the current hash | yes. The check prints the hash to use |
+| `disputed_by` names facts that name this one back | yes |
+
+The hash covers the claim, each source's id and words, and each passage's full text. Change any of them and `compared` lapses, which is an error until the fact is compared again or set back.
+
+## Checks: `content/checks/ID.json`
+
+Written only by the owner's `npm run sign -- ID`, never by hand or by an assistant.
+
+```json
+{ "fact": "ID", "hash": "…", "date": "2026-12-05" }
+```
+
+A check whose hash no longer matches has lapsed: a warning, and the fact counts as unchecked.
+
+## Scripts: `content/scripts/ID.json`
+
+```json
+{
+  "title": "Über die Alpen",
+  "language": "de",
+  "beats": [
+    { "id": "ambush", "text": "…", "see": "What the viewer sees happen", "facts": ["…"], "says_disputed": false },
+    { "id": "bridge", "text": "…", "see": "…", "without_fact": "transition" }
+  ]
+}
+```
+
+| Rule | Checked |
+|---|---|
+| Every beat has its own `id` and a `see`: something visible that happens. A camera move alone does not count | `see` must exist. Whether it is an event is judged by the owner and the test viewer |
+| A beat names `facts`, or `without_fact`: `guess`, `question`, `transition` or `label` | yes |
+| A fact that is not `compared` gives a warning | yes |
+| A disputed fact gives a warning unless the beat says so and sets `says_disputed` | yes |
+
+## Locked objects
+
+Any object in `content/` with `"locked": true` belongs to the owner. The editing hook refuses to change or remove it, matching it by its `id`.

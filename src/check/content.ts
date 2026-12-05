@@ -1,0 +1,278 @@
+/**
+ * The evidence rules, in one place. `studio check`, the editing hooks and the pre-commit hook all call these,
+ * so a rule cannot be bypassed by editing through the shell instead of the editor.
+ *
+ * Formats are described in docs/content.md.
+ */
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join, relative, sep } from "node:path";
+
+export type Level = "error" | "warning";
+export interface Issue {
+  level: Level;
+  where: string;
+  text: string;
+}
+
+export const STATUSES = ["placeholder", "from memory", "imported", "compared"] as const;
+export const KINDS = ["number", "event", "date", "place", "person", "disagreement", "open question"] as const;
+export const WITHOUT_FACT = ["guess", "question", "transition", "label"] as const;
+
+export interface SourceRef {
+  source: string;
+  words?: string;
+}
+export interface Fact {
+  claim: string;
+  kind: string;
+  sources?: SourceRef[];
+  status: string;
+  compared?: { hash: string };
+  disputed_by?: string[];
+  [k: string]: unknown;
+}
+export interface Source {
+  document: string;
+  passage: string;
+}
+export interface Check {
+  fact: string;
+  hash: string;
+  date: string;
+}
+
+/** Where private documents live: never inside the repository. */
+export const privateLibrary = (): string | undefined => process.env.HANNIBAL_LIBRARY || undefined;
+
+export const sha256 = (s: string): string => createHash("sha256").update(s, "utf8").digest("hex");
+
+/** Same words, whatever the line breaks, spacing, case or typographic quotes. */
+export const normal = (s: string): string =>
+  s
+    .replace(/[‘’]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+
+export class Project {
+  readonly root: string;
+  constructor(root: string) {
+    this.root = root;
+  }
+
+  private dir(kind: string): string {
+    return join(this.root, "content", kind);
+  }
+
+  ids(kind: string): string[] {
+    const d = this.dir(kind);
+    if (!existsSync(d)) return [];
+    return readdirSync(d)
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => f.slice(0, -5))
+      .sort();
+  }
+
+  read<T>(kind: string, id: string): T | undefined {
+    const p = join(this.dir(kind), `${id}.json`);
+    if (!existsSync(p)) return undefined;
+    return JSON.parse(readFileSync(p, "utf8")) as T;
+  }
+
+  /** Is the document free (in git) or private (outside it)? undefined if it is in neither. */
+  documentPlace(doc: string): "free" | "private" | undefined {
+    if (existsSync(join(this.root, "library", "free", doc))) return "free";
+    const lib = privateLibrary();
+    if (lib && existsSync(join(lib, doc))) return "private";
+    return undefined;
+  }
+
+  /** The words of a passage, or undefined while the text is missing. */
+  passageText(sourceId: string): string | undefined {
+    const s = this.read<Source>("sources", sourceId);
+    if (!s) return undefined;
+    const place = this.documentPlace(s.document);
+    if (!place) return undefined;
+    const base = place === "free" ? join(this.root, "library", "free") : privateLibrary()!;
+    const p = join(base, s.document, `${s.passage}.txt`);
+    return existsSync(p) ? readFileSync(p, "utf8") : undefined;
+  }
+
+  /**
+   * The hash that `compared` and a check store: the claim, each source's supporting words, and each passage's text.
+   * undefined while any text is missing, which is why neither can be set without one.
+   */
+  factHash(f: Fact): string | undefined {
+    const parts = [f.claim];
+    for (const s of f.sources ?? []) {
+      const text = this.passageText(s.source);
+      if (text === undefined) return undefined;
+      parts.push(s.source, s.words ?? "", text);
+    }
+    if (parts.length === 1) return undefined;
+    return sha256(parts.join("\n\u0000\n"));
+  }
+
+  /** A fact is checked only while a check file holds its current hash. */
+  isChecked(id: string): boolean {
+    const f = this.read<Fact>("facts", id);
+    const c = this.read<Check>("checks", id);
+    if (!f || !c) return false;
+    const h = this.factHash(f);
+    return h !== undefined && h === c.hash;
+  }
+}
+
+const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
+
+export function checkFact(p: Project, id: string, f: Fact): Issue[] {
+  const out: Issue[] = [];
+  const where = `facts/${id}`;
+  const err = (text: string) => out.push({ level: "error", where, text });
+  const warn = (text: string) => out.push({ level: "warning", where, text });
+  if (typeof f.claim !== "string" || !f.claim.trim()) err('needs a "claim": one sentence');
+  if (!KINDS.includes(f.kind as never)) err(`"kind" must be one of: ${KINDS.join(", ")}`);
+  if ((f.status as string) === "checked") err('"checked" is not a status. Only the owner sets it, with `npm run sign`, which writes content/checks/');
+  else if (!STATUSES.includes(f.status as never)) err(`"status" must be one of: ${STATUSES.join(", ")}`);
+  const sources = f.sources ?? [];
+  if (!Array.isArray(sources)) err('"sources" must be a list');
+  for (const [i, s] of sources.entries()) {
+    if (!isObj(s) || typeof s.source !== "string") {
+      err(`sources/${i + 1} needs "source"`);
+      continue;
+    }
+    const src = p.read<Source>("sources", s.source);
+    if (!src) {
+      err(`there is no source called "${s.source}"`);
+      continue;
+    }
+    const place = p.documentPlace(src.document);
+    if (place === "private" && s.words !== undefined)
+      err(`sources/${i + 1}: "${src.document}" is private, so its words stay in the private library and not in content/`);
+    const text = p.passageText(s.source);
+    if (text !== undefined && place === "free" && typeof s.words === "string" && !normal(text).includes(normal(s.words)))
+      err(`sources/${i + 1}: the words "${s.words}" are not in ${src.document} ${src.passage}`);
+  }
+  if (f.status === "compared") {
+    if (!sources.length) err('"compared" needs at least one source');
+    for (const s of sources) {
+      if (!isObj(s) || typeof s.source !== "string") continue;
+      if (p.passageText(s.source) === undefined) err(`"compared" is refused: the text of source "${s.source}" is not in the library`);
+      const src = p.read<Source>("sources", s.source);
+      if (src && p.documentPlace(src.document) === "free" && !s.words) err(`"compared" needs the supporting "words" from source "${s.source}"`);
+    }
+    const h = p.factHash(f);
+    if (h !== undefined) {
+      if (!f.compared?.hash) err(`"compared" needs "compared": { "hash": "${h}" }`);
+      else if (f.compared.hash !== h) err("compared has lapsed: the claim, its words or its passage changed since. Compare again, or set the status back");
+    }
+  } else if (f.compared) warn('has a "compared" hash but its status is not "compared"');
+  for (const r of f.disputed_by ?? []) {
+    const other = p.read<Fact>("facts", r);
+    if (!other) err(`disputed_by names "${r}", which does not exist`);
+    else if (!(other.disputed_by ?? []).includes(id)) err(`disputed_by names "${r}", which does not name this fact back`);
+  }
+  return out;
+}
+
+export function checkCheck(p: Project, id: string, c: Check): Issue[] {
+  const where = `checks/${id}`;
+  const f = p.read<Fact>("facts", id);
+  if (!f) return [{ level: "error", where, text: `there is no fact called "${id}"` }];
+  if (c.fact !== id) return [{ level: "error", where, text: `names fact "${c.fact}" but is the file for "${id}"` }];
+  const h = p.factHash(f);
+  if (h === undefined) return [{ level: "error", where, text: "a check without a source text is refused" }];
+  if (h !== c.hash) return [{ level: "warning", where, text: "check has lapsed: the claim, its words or its passage changed. The owner must check it again" }];
+  return [];
+}
+
+interface Beat {
+  id: string;
+  text?: string;
+  see?: string;
+  facts?: string[];
+  without_fact?: string;
+  says_disputed?: boolean;
+}
+interface Script {
+  title: string;
+  language?: string;
+  beats: Beat[];
+}
+
+export function checkScript(p: Project, id: string, s: Script): Issue[] {
+  const out: Issue[] = [];
+  const at = (b: string) => `scripts/${id}/${b}`;
+  if (!Array.isArray(s.beats) || !s.beats.length) return [{ level: "error", where: `scripts/${id}`, text: "needs at least one beat" }];
+  const seen = new Set<string>();
+  for (const b of s.beats) {
+    const w = at(b.id ?? "?");
+    if (!b.id || seen.has(b.id)) out.push({ level: "error", where: w, text: "every beat needs its own id" });
+    seen.add(b.id);
+    if (!b.see?.trim()) out.push({ level: "error", where: w, text: 'needs "see": something visible that happens. A camera move alone does not count' });
+    const facts = b.facts ?? [];
+    if (!facts.length && !WITHOUT_FACT.includes(b.without_fact as never))
+      out.push({ level: "error", where: w, text: `rests on nothing: name its "facts", or set "without_fact" to ${WITHOUT_FACT.join(", ")}` });
+    for (const fid of facts) {
+      const f = p.read<Fact>("facts", fid);
+      if (!f) {
+        out.push({ level: "error", where: w, text: `there is no fact called "${fid}"` });
+        continue;
+      }
+      if (f.status !== "compared") out.push({ level: "warning", where: w, text: `rests on "${fid}", which is ${f.status}, not compared` });
+      if ((f.disputed_by ?? []).length && !b.says_disputed)
+        out.push({ level: "warning", where: w, text: `uses the disputed fact "${fid}" without saying so. Say it, then set "says_disputed": true` });
+    }
+  }
+  return out;
+}
+
+/** Every content file, or the given ones. Paths may be absolute or relative to the root. */
+export function checkProject(root: string, only?: string[]): Issue[] {
+  const p = new Project(root);
+  const out: Issue[] = [];
+  const wanted = only?.map((f) => relative(root, join(root, f)).split(sep).join("/"));
+  // A changed fact can lapse its check, so checking a fact also checks its check.
+  const want = (kind: string, id: string) =>
+    !wanted || wanted.some((w) => w === `content/${kind}/${id}.json` || w.startsWith("library/") || (kind === "checks" && w === `content/facts/${id}.json`));
+  const each = <T>(kind: string, fn: (id: string, v: T) => Issue[]) => {
+    for (const id of p.ids(kind)) {
+      if (!want(kind, id)) continue;
+      let v: T;
+      try {
+        v = p.read<T>(kind, id)!;
+      } catch (e) {
+        out.push({ level: "error", where: `${kind}/${id}`, text: `is not valid JSON: ${(e as Error).message}` });
+        continue;
+      }
+      out.push(...fn(id, v));
+    }
+  };
+  each<Source>("sources", (id, s) => {
+    const o: Issue[] = [];
+    if (!s.document || !s.passage) o.push({ level: "error", where: `sources/${id}`, text: 'needs "document" and "passage"' });
+    else if (!p.documentPlace(s.document)) o.push({ level: "warning", where: `sources/${id}`, text: `document "${s.document}" is not in the library yet` });
+    else if (p.passageText(id) === undefined) o.push({ level: "warning", where: `sources/${id}`, text: `passage ${s.passage} is not in ${s.document} yet` });
+    return o;
+  });
+  each<Fact>("facts", (id, f) => checkFact(p, id, f));
+  each<Check>("checks", (id, c) => checkCheck(p, id, c));
+  each<Script>("scripts", (id, s) => checkScript(p, id, s));
+  // Every free document says where it came from and who allows what.
+  const free = join(root, "library", "free");
+  if (existsSync(free) && (!wanted || wanted.some((w) => w.startsWith("library/")))) {
+    for (const d of readdirSync(free, { withFileTypes: true }).filter((e) => e.isDirectory())) {
+      const meta = join(free, d.name, "meta.json");
+      if (!existsSync(meta)) {
+        out.push({ level: "error", where: `library/free/${d.name}`, text: "needs meta.json: author, title, translator, edition, licence, url" });
+        continue;
+      }
+      const m = JSON.parse(readFileSync(meta, "utf8")) as Record<string, unknown>;
+      for (const k of ["author", "title", "translator", "edition", "licence", "url"])
+        if (!m[k]) out.push({ level: "error", where: `library/free/${d.name}`, text: `meta.json needs "${k}"` });
+    }
+  }
+  return out;
+}

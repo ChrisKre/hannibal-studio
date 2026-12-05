@@ -1,0 +1,688 @@
+import { expect, test } from "@playwright/test";
+import { execFileSync } from "node:child_process";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, symlinkSync, writeFileSync } from "node:fs";
+import { checkStory, claimsOf } from "../../viewer/src/model/claims.ts";
+import { claimOf, findFacts, passageIn, passageOf, usersOf } from "../../viewer/src/model/facts.ts";
+import { addDocument, books, numeral, paragraphs, passage, plain, search, sectionsOf, tidy } from "../../tools/library.ts";
+import { anchor, anchorsOf, beatsOf, checkScript, editScene, lengthOf, linesOf, pieces, renamed, secondOf, spokenWords, subtitles } from "../../viewer/src/model/script.ts";
+import { withMove, withView } from "../../viewer/src/model/moves.ts";
+import { retimed } from "../../viewer/src/ui/tracks.ts";
+import { armiesOn, CARD_ROWS, cardRows } from "../../viewer/src/model/campaign.ts";
+import { checkEntry, type Doc, judgeMarch, lookFor, march, type Route, type Survey, whereabouts } from "../../viewer/src/model/content.ts";
+import { formatDay, parseDate } from "../../viewer/src/model/dates.ts";
+import { asFile } from "../../viewer/src/model/format.ts";
+import { cameraAt, checkScene, layersOf, momentOf, plantSpots, readScene, Stage, type World } from "../../viewer/src/model/scene.ts";
+import { Projection } from "../../viewer/src/projection.ts";
+import { readPaste } from "../../viewer/src/ui/paste.ts";
+
+const project = new URL("../../", import.meta.url);
+const studio = (...args: string[]) => execFileSync("./studio", args, { cwd: project, encoding: "utf8" });
+
+test("dates are read as people write them", () => {
+  const day = (t: string) => parseDate(t)?.day;
+  expect(formatDay(day("2 Aug 216 BC")!)).toBe("2 Aug 216 BC");
+  expect(formatDay(day("2 august 216 bc")!)).toBe("2 Aug 216 BC");
+  expect(formatDay(day("14 Oct 1066")!)).toBe("14 Oct 1066");
+  expect(day("1 Jan 1")! - day("31 Dec 1 BC")!).toBe(1);
+  expect(day("Dec 218 BC")!).toBeLessThan(day("Jan 217 BC")!);
+  expect(parseDate("autumn 218 BC")).toMatchObject({ precision: "season" });
+  expect(parseDate("late Oct 218 BC")).toEqual({ day: day("26 Oct 218 BC"), from: day("21 Oct 218 BC"), to: day("31 Oct 218 BC"), precision: "part" });
+  expect(parseDate("mid-October 218 BC")).toMatchObject({ from: day("11 Oct 218 BC"), to: day("20 Oct 218 BC") });
+  expect(["2", "12", "28"].map((d) => formatDay(day(`${d} Feb 218 BC`)!, "part"))).toEqual(["early Feb 218 BC", "mid Feb 218 BC", "late Feb 218 BC"]);
+  for (const bad of ["late 218 BC", "late 3 Oct 218 BC", "early autumn 218 BC", "late"]) expect(parseDate(bad), bad).toBeUndefined();
+  expect(formatDay(parseDate("winter 218 BC")!.to)).toBe("1 Mar 217 BC");
+  for (const bad of ["", "soon", "30 Feb 216 BC", "216 BC Aug", "5 216 BC", "0 BC", "5 autumn 218 BC"]) expect(parseDate(bad), bad).toBeUndefined();
+});
+
+test("an army waits at its stops and shares its march out by distance", () => {
+  const m = march(
+    [
+      { date: "1 Jan 218 BC", until: "11 Jan 218 BC", at: [0, 40] },
+      { date: "31 Jan 218 BC", at: [2, 40], by: "r" },
+    ],
+    () => ({ name: "R", mode: "land", evidence: "probable", path: [[0, 41], [2, 41]] }) satisfies Route,
+  );
+  const on = (t: string, end = "leaves") => whereabouts(m, parseDate(t)!.day, end);
+  expect(on("31 Dec 219 BC")).toBeUndefined();
+  expect(on("5 Jan 218 BC")).toMatchObject({ at: [0, 40], moving: false });
+  const half = on("21 Jan 218 BC")!;
+  expect(half.moving).toBe(true);
+  expect(half.at[0]).toBeCloseTo(1, 1);
+  expect(half.at[1]).toBeCloseTo(41, 5);
+  expect(on("1 Mar 218 BC")).toBeUndefined();
+  expect(half.trail.map((t) => t.evidence)).toEqual(["probable"]);
+  expect(on("1 Mar 218 BC", "stays")).toMatchObject({ at: [2, 40] });
+});
+
+test("marches that no army could have made are named", () => {
+  const fine: Survey = { km: 100, water_km: 0, land_km: 100, highest_m: 500, climb_m: 300, steep_km: 0, straight_km: 8 };
+  const judge = (over: Partial<Survey>, days = 10, by: string | undefined = "r", mode: "land" | "sea" = "land") => {
+    const m = march(
+      [{ date: "1 Jan 218 BC", at: [0, 40] }, { date: `${1 + days} Jan 218 BC`, at: [1, 40], place: "X", ...(by && { by }) }],
+      () => ({ name: "R", mode, evidence: "probable", path: [[0, 40], [0.5, 40.1], [1, 40]] }),
+    );
+    return judgeMarch(m, [{ ...fine, ...over }]).map((i) => i.text).join("\n");
+  };
+  expect(judge({})).toBe("");
+  expect(judge({ water_km: 7, water_at: [0.5, 40] })).toBe("the way to X crosses 7.0 km of water near 40.00° N, 0.50° E");
+  expect(judge({ steep_km: 12 })).toContain("12 km too steep");
+  expect(judge({ straight_km: 45 })).toContain("dead straight for 45 km");
+  expect(judge({}, 2)).toContain("50 km a day");
+  expect(judge({}, 10, "")).toContain("straight line of 100 km; give it a route");
+  expect(judge({ land_km: 60 }, 10, "r", "sea")).toContain("crosses 60 km of land");
+});
+
+test("mistakes in entries are explained", () => {
+  const say = (data: unknown, folder: "places" | "armies" = "places") => checkEntry(folder, data, () => false).map((i) => `${i.where} ${i.text}`).join("\n");
+  const good = { name: "X", kind: "city", at: [1, 40], rank: 2, status: "checked" };
+  expect(say(good)).toBe("");
+  expect(say({ ...good, kind: "citty" })).toContain("must be one of: city");
+  expect(say({ ...good, nmae: "Y" })).toContain('"nmae" is not a known field');
+  expect(say({ ...good, at: [200, 40] })).toContain("not a longitude and latitude");
+  expect(say({ ...good, sources: ["nothing"] })).toContain('no source called "nothing"');
+  const army = (track: unknown[]) => say({ name: "A", side: "rome", status: "checked", track }, "armies");
+  expect(army([{ date: "Aug 217 BC", at: [1, 40] }, { date: "Aug 218 BC", at: [1, 41] }])).toContain("stop 2 arrives (Aug 218 BC) before");
+  expect(army([])).toContain("at least one stop");
+});
+
+test("rows from a spreadsheet become entries, and bad rows say why", () => {
+  const none = () => false;
+  const tabs = readPaste("title\tdate\tlat\tlon\nNola\t216 BC\t40,93\t14.53\nBad\tsometime\t40\t14", "events", none);
+  expect(tabs.entries.map((e) => [e.id, e.issues.length])).toEqual([["nola", 0], ["bad", 1]]);
+  expect(tabs.entries[0]!.data).toMatchObject({ title: "Nola", at: [14.53, 40.93], kind: "other", status: "placeholder" });
+  const quoted = readPaste('author,work,text\nLivy,History,"One, ""two""\nthree"', "sources", none);
+  expect(quoted.entries[0]!.data.text).toBe('One, "two"\nthree');
+  expect(readPaste("title\tcolour\nx\ty", "events", none).problem).toContain("“colour”");
+});
+
+const base = {
+  format: 1, title: "Test", map: "western-mediterranean", seconds: 20, status: "checked",
+  stage: { centre: [16, 41], size_m: [1000, 800] },
+  ground: [{ id: "river", kind: "river", width_m: 20, path: [[-600, 0], [600, 0]] }],
+  units: [{ id: "a", side: "rome", kind: "infantry", men: 500, at: [0, -200], facing: 0, front_m: 100, depth_m: 20 }],
+};
+const dry: World = { height: () => 50, surface: () => "land" };
+const problems = (over: object) => {
+  const { scene, issues } = readScene({ ...base, ...over });
+  return [...issues, ...(scene ? checkScene(scene, dry) : [])].filter((i) => i.level !== "note").map((i) => `${i.where}: ${i.text}`).join("\n");
+};
+
+test("a scene that is wrong on the ground, in time or for the viewer is caught", () => {
+  expect(problems({})).toBe("");
+  expect(problems({ plants: [{ id: "t", kind: "oak", at: [0, 3] }] })).toContain('plants/t: stands in the river "river"');
+  expect(problems({ buildings: [{ id: "h", kind: "house", at: [10, 5] }] })).toContain("buildings/h: stands in the river");
+  expect(problems({ events: [{ at: 0, what: "a", do: "move", path: [[0, -50]], seconds: 3 }] })).toContain("infantry can charge at about 3.5");
+  expect(problems({ units: [...base.units, { ...base.units[0], id: "b", at: [5, -202] }] })).toMatch(/stands \d+% on top of/);
+  expect(problems({ camera: [{ at: 0, look_at: "a", width_m: 4000 }, { at: 2, look_at: "a", width_m: 100 }] })).toContain("zooms very fast");
+  expect(problems({ camera: [{ at: 0, look_at: "a", width_m: 400, tilt: 50 }] })).toContain("3D camera");
+  expect(problems({ captions: [{ at: 0, seconds: 1, text: "Far too many words for one short second" }] })).toContain("allow about 3 s");
+  expect(problems({ events: [{ at: 0, what: "ghost", do: "move", path: [[0, 0]] }] })).toContain('names "ghost"');
+  expect(problems({ events: [{ at: 0, what: "a", do: "become", state: "burning" }] })).toContain("can only become: ready");
+});
+
+test("any second of a scene follows from the file alone", () => {
+  const { scene } = readScene({
+    ...base,
+    plants: [{ id: "wood", kind: "oak", area: [[-300, 100], [300, 100], [300, 350], [-300, 350]], spacing_m: 20, except: [[0, 200]] }],
+    buildings: [{ id: "h", kind: "house", at: [100, -100] }],
+    events: [
+      { at: 2, what: "a", do: "move", path: [[100, -200]], seconds: 10, keep_facing: true },
+      { at: 5, what: "h", do: "become", state: "burning", seconds: 4 },
+      { at: 14, what: "h", do: "become", state: "ruined" },
+    ],
+  });
+  const s = scene!;
+  const a = (t: number) => momentOf(s, t).units[0]!;
+  expect(a(0).at).toEqual([0, -200]);
+  expect(a(7).at[0]).toBeCloseTo(50, 5);
+  expect(a(7).facing).toBe(0);
+  expect(a(20).at).toEqual([100, -200]);
+  const h = (t: number) => momentOf(s, t).states.get("h")!;
+  expect([h(1).state, h(7).state, h(7).change, h(15).state]).toEqual(["whole", "burning", 0.5, "ruined"]);
+  const spots = plantSpots(s, s.plants[0]!);
+  expect(spots.length).toBeGreaterThan(250);
+  expect(plantSpots(s, s.plants[0]!)).toEqual(spots);
+  // The exception removes one tree and leaves every other where it was.
+  const all = plantSpots(s, { ...s.plants[0]!, except: [] });
+  expect(all.length).toBe(spots.length + 1);
+  expect(spots.every((p) => all.some((q) => q[0] === p[0] && q[1] === p[1]))).toBe(true);
+});
+
+test("notes and layers are checked, and layers keep their usual order", () => {
+  const note = (n: object, more: object = {}) => problems({ notes: [{ id: "n", ...n }], ...more });
+  expect(note({ kind: "text", text: "Hello", screen: [0.5, 0.5] })).toBe("");
+  expect(note({ kind: "text", text: "Hello" })).toContain('needs exactly one of "at"');
+  expect(note({ kind: "text", text: "Hello", at: [0, 0], screen: [0, 0] })).toContain("exactly one");
+  expect(note({ kind: "card", army: "hannibal", screen: [0, 0] })).toContain('not in the scene\'s "armies"');
+  expect(note({ kind: "text", text: "x", on: "ghost" })).toContain('neither in this scene nor written like "armies/hannibal"');
+  expect(note({ kind: "picture", file: "../secret.png", screen: [0, 0] })).toContain("the name of a picture");
+  expect(note({ kind: "text", text: "A long sentence that nobody can read so fast", screen: [0.5, 0.5], from: 1, to: 2 })).toContain("allow about 3 s");
+  expect(note({ kind: "text", text: "x", screen: [0.5, 0.5], colour: "red" })).toContain('a colour is written like "#8f1f14"');
+  expect(note({ kind: "text", text: "x", screen: [0.5, 0.5], layer: "mine" })).toContain('"layer" names "mine"');
+  expect(note({ kind: "text", text: "x", screen: [0.5, 0.5], layer: "mine" }, { layers: [{ id: "mine" }] })).toBe("");
+  const order = (layers: object[]) => layersOf(readScene({ ...base, layers }).scene!).map((l) => l.id).join(" ");
+  expect(order([])).toBe("ground highlights routes scenery moods troops names notes captions");
+  expect(order([{ id: "troops" }, { id: "mine" }, { id: "scenery" }])).toBe("ground highlights routes moods troops names notes captions mine scenery");
+});
+
+test("a card's numbers fall between known ones, and say that they are guesses", () => {
+  const doc = (data: object) => ({ folder: "armies" as const, id: "a", rev: "", data: { name: "A", side: "rome", commander: "C", ...data } });
+  const army = doc({ track: [{ date: "1 Jan 218 BC", at: [0, 40], foot: 10000, horse: 1000 }, { date: "11 Jan 218 BC", at: [1, 40], place: "X", foot: 5000, horse: 1000 }] });
+  const rows = (t: string) => {
+    const day = parseDate(t)!.day;
+    return Object.fromEntries(cardRows(armiesOn(day, [army], () => undefined)[0]!, day, CARD_ROWS));
+  };
+  expect(rows("1 Jan 218 BC")).toMatchObject({ Men: "11,000", Commander: "C" });
+  expect(rows("1 Jan 218 BC")["Since setting out"]).toBeUndefined();
+  expect(rows("6 Jan 218 BC")).toMatchObject({ Men: "about 8,500", "Since setting out": "23% fewer", "On the way to": "X", "On the march": "5 days", Marched: "40 km" });
+  expect(rows("11 Jan 218 BC")).toMatchObject({ Men: "6,000", At: "X" });
+  // Elephants are never worked out between two counts.
+  const beasts = doc({ track: [{ date: "1 Jan 218 BC", at: [0, 40], elephants: 37 }, { date: "1 Jan 202 BC", at: [1, 40], elephants: 80 }] });
+  const count = (t: string) => cardRows(armiesOn(parseDate(t)!.day, [beasts], () => undefined)[0]!, parseDate(t)!.day, ["elephants"])[0]![1];
+  expect([count("1 Jan 218 BC"), count("1 Jan 210 BC"), count("1 Jan 202 BC")]).toEqual(["37", "37 in Jan 218 BC", "80"]);
+});
+
+test("a look comes from the unit, its kind, its side, or the map style", () => {
+  const look = (id: string, data: object) => ({ folder: "looks" as const, id, rev: "", data: { name: id, ...data } });
+  const looks = [look("side", { side: "rome", colour: "#111111", emblem: "eagle" }), look("horse", { side: "rome", troops: "cavalry", colour: "#222222" }), look("own", { colour: "#333333" })];
+  expect(lookFor(looks, undefined, "rome", "infantry")).toMatchObject({ colour: "#111111", emblem: "eagle" });
+  expect(lookFor(looks, undefined, "rome", "cavalry")).toMatchObject({ colour: "#222222", emblem: "eagle" });
+  expect(lookFor(looks, "own", "rome", "cavalry")).toMatchObject({ colour: "#333333", emblem: "eagle" });
+  expect(lookFor(looks, undefined, "carthage").colour).toBeUndefined();
+});
+
+test("ready-made camera moves become plain keyframes that leave the rest alone", () => {
+  const s = readScene({ ...base, seconds: 20, camera: [{ at: 0, look_at: [0, 0], width_m: 1000 }, { at: 4, look_at: [100, 0], width_m: 500 }] }).scene!;
+  expect(withMove(s, "push-in", 4, 4, undefined)).toEqual([...s.camera, { at: 8, look_at: [100, 0], width_m: 275 }]);
+  expect(withMove(s, "hold", 4, 3, undefined).at(-1)).toEqual({ at: 7, look_at: [100, 0], width_m: 500 });
+  // In the middle of a movement, the camera first stays where it is.
+  const mid = withMove(s, "fly-to", 2, 6, { look_at: [900, 0], width_m: 500 });
+  expect(mid.map((k) => k.at)).toEqual([0, 2, 8]);
+  expect(mid[1]).toMatchObject({ look_at: [50, 0], width_m: 707 });
+  expect(mid[2]).toMatchObject({ look_at: [900, 0], ease: "fly" });
+  expect(withMove(s, "cut-to", 10, 0, { look_at: [1, 1], width_m: 300 }).at(-1)).toEqual({ at: 10, look_at: [1, 1], width_m: 300, ease: "cut" });
+  // A move cannot run past the end.
+  expect(withMove(s, "pull-back", 18, 4, undefined).at(-1)!.at).toBe(20);
+  expect(withView(s, 4.04, { look_at: [7, 7], width_m: 123.4 })).toEqual([s.camera[0], { at: 4, look_at: [7, 7], width_m: 123 }]);
+});
+
+test("flying goes out, over and in, and ends exactly where it should", () => {
+  const keys = [{ at: 0, look_at: [0, 0], width_m: 1000 }, { at: 10, look_at: [20000, 0], width_m: 500, ease: "fly" }];
+  const s = readScene({ ...base, seconds: 10, stage: { ...base.stage, size_m: [60000, 60000] }, camera: keys }).scene!;
+  expect(cameraAt(s, 0).width).toBeCloseTo(1000);
+  expect(cameraAt(s, 9.9999).width).toBeCloseTo(500, 0);
+  expect(cameraAt(s, 9.9999).at[0]).toBeCloseTo(20000, 0);
+  expect(cameraAt(s, 5).width).toBeGreaterThan(5000);
+  let last = -1;
+  for (let t = 0; t <= 10; t += 0.5) expect(cameraAt(s, t).at[0]).toBeGreaterThan(last === -1 ? -1e-6 : last), (last = cameraAt(s, t).at[0]);
+});
+
+test("a camera that follows an army starts and stops more gently than the army", () => {
+  const walk = (_: string, t: number): [number, number] => [Math.min(10, Math.max(5, t)) * 1000, 0];
+  const s = readScene({ ...base, camera: [{ at: 0, look_at: "armies/x", width_m: 5000 }] }).scene!;
+  const speed = (t: number) => (cameraAt(s, t + 0.05, walk).at[0] - cameraAt(s, t - 0.05, walk).at[0]) / 0.1;
+  expect(speed(3)).toBeCloseTo(0);
+  expect(speed(7.5)).toBeCloseTo(1000);
+  expect(speed(5)).toBeCloseTo(500, -1);
+  for (let t = 3; t < 12; t += 0.1) expect(Math.abs(speed(t + 0.1) - speed(t))).toBeLessThan(130);
+});
+
+test("dragging on the time bar keeps lists in order and lengths intact", () => {
+  const data = { seconds: 20, captions: [{ at: 1, seconds: 3, text: "a" }, { at: 6, seconds: 2, text: "b" }], notes: [{ id: "n", kind: "text", text: "x" }] };
+  const moved = retimed(data, "captions", 0, 10.04, 13.04);
+  expect(moved.index).toBe(1);
+  expect(moved.data.captions).toEqual([{ at: 6, seconds: 2, text: "b" }, { at: 10, seconds: 3, text: "a" }]);
+  expect(retimed(data, "notes", 0, 2, 20).data.notes).toEqual([{ id: "n", kind: "text", text: "x", from: 2 }]);
+  expect(retimed(data, "notes", 0, 0, 9).data.notes).toEqual([{ id: "n", kind: "text", text: "x", to: 9 }]);
+});
+
+test("stage metres and map positions agree, with north to the north", () => {
+  const m = JSON.parse(readFileSync(new URL("data/build/manifest.json", project), "utf8"));
+  const p = new Projection(m.projection);
+  const stage = new Stage(p, [16.15, 41.295]);
+  const back = stage.fromMap(stage.toMap([1234, -567]));
+  expect(back[0]).toBeCloseTo(1234, 6);
+  expect(back[1]).toBeCloseTo(-567, 6);
+  const [lon, lat] = stage.toLonLat([0, 1112]);
+  expect(lon).toBeCloseTo(16.15, 4);
+  expect(lat - 41.295).toBeCloseTo(0.01, 3);
+});
+
+test("the project's own content is sound and in the standard layout", () => {
+  expect(studio("check")).toMatch(/ 0 errors, 0 warnings\n$/);
+  for (const folder of readdirSync(new URL("content/", project)).filter((f) => !f.startsWith(".") && f !== "roads" && f !== "pictures")) {
+    for (const f of readdirSync(new URL(`content/${folder}/`, project))) {
+      const text = readFileSync(new URL(`content/${folder}/${f}`, project), "utf8");
+      expect(text, `${folder}/${f}: run ./studio tidy`).toBe(asFile(JSON.parse(text)));
+    }
+  }
+});
+
+test("the command line finds ways that an army could take", () => {
+  const way = JSON.parse(studio("way", "45.19,5.72", "45.138,7.045"));
+  expect(way.water_km).toBe(0);
+  expect(way.path.length).toBeGreaterThan(10);
+  expect(way.km).toBeGreaterThan(130);
+  expect(way.highest_m).toBeLessThan(2900);
+  const sea = JSON.parse(studio("way", "43.3,5.37", "41.125,1.245", "--sea"));
+  expect(sea.land_km).toBeLessThan(12);
+  expect(() => studio("way", "45,5", "45,60")).toThrow(/point 2 is not on the map/);
+});
+
+test("every disputed way names its rivals or its doubts", () => {
+  const routes = readdirSync(new URL("content/routes/", project)).map((f) => JSON.parse(readFileSync(new URL(`content/routes/${f}`, project), "utf8")));
+  for (const r of routes.filter((r) => r.evidence === "disputed")) expect(r.note.length, r.name).toBeGreaterThan(40);
+  expect(routes.filter((r) => r.rivals).length).toBeGreaterThan(2);
+});
+
+test("places and roads are imported from files, without replacing what a person entered", async ({}, info) => {
+  const root = info.outputPath("root");
+  for (const d of ["content/places", "tools", "target/release"]) mkdirSync(`${root}/${d}`, { recursive: true });
+  const { importPlaces, importRoads } = await import("../../tools/import.ts");
+  writeFileSync(`${root}/p.json`, JSON.stringify({ type: "FeatureCollection", features: [
+    { properties: { title: "Testum" }, geometry: { type: "Point", coordinates: [12.123456, 42] } },
+    { properties: { title: "Roma" }, geometry: { type: "Point", coordinates: [0, 40] } },
+    { properties: { title: "Londinium" }, geometry: { type: "Point", coordinates: [-0.1, 51.5] } },
+  ] }));
+  expect(importPlaces(root, `${root}/p.json`, "A test, no licence", (_, id) => id === "roma")).toMatch(/^1 places added, 1 left out because there is already.*, 1 left out/);
+  expect(JSON.parse(readFileSync(`${root}/content/places/testum.json`, "utf8"))).toMatchObject({ at: [12.1235, 42], status: "imported", note: "From A test, no licence" });
+  writeFileSync(`${root}/t.csv`, "title,reprLat,reprLong\nAltera,41.5,13\n");
+  expect(importPlaces(root, `${root}/t.csv`, "x", () => false)).toMatch(/^1 places added/);
+  writeFileSync(`${root}/r.json`, JSON.stringify({ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: [[[12, 42], [12.0001, 42], [12.5, 42.5]], [[60, 10], [61, 10]]] } }));
+  expect(importRoads(root, `${root}/r.json`, "x")).toContain("1 stretches");
+  expect(JSON.parse(readFileSync(`${root}/content/roads/r.json`, "utf8")).lines).toEqual([[[12, 42], [12.5, 42.5]]]);
+});
+
+test("the command line answers questions about a scene", () => {
+  const d = JSON.parse(studio("describe", "farm-at-cannae", "--at", "22"));
+  expect(d.buildings.find((b: { id: string }) => b.id === "barn").state).toBe("burning");
+  expect(d.real_rivers.length).toBe(1);
+  expect(d.stage.heights_m.flat().every((h: number) => h > 20 && h < 80)).toBe(true);
+  const p = JSON.parse(studio("probe", "farm-at-cannae", "-542,232"));
+  expect(p.nearest[0]).toEqual({ id: "river", metres_away: 0 });
+  const line = JSON.parse(studio("probe", "farm-at-cannae", "-100,0", "300,0"));
+  expect(line.metres).toBe(400);
+  const [, , day] = JSON.parse(readFileSync(new URL("content/scenes/alps-crossing.json", project), "utf8")).dates;
+  const alps = JSON.parse(studio("describe", "alps-crossing", "--at", String(day.at)));
+  expect(alps.campaign_day).toBe(day.date);
+  expect(alps.armies[0]).toMatchObject({ id: "hannibal" });
+  expect(JSON.parse(studio("probe", "alps-crossing", "45.157N,6.93E")).height_m).toBeGreaterThan(2000);
+  expect(() => studio("describe", "nowhere")).toThrow(/There are: alps-crossing, cannae, farm-at-cannae, over-the-alps/);
+});
+
+test("the same scene gives the same film, byte for byte", () => {
+  test.setTimeout(180_000);
+  const made = ["one.mp4", "two.mp4"].map((name) => {
+    const said = studio("film", "alps-crossing", "--size", "640x360", "--fps", "10", "--from", "24", "--to", "27", "--out", `tests/e2e/results/film/${name}`);
+    expect(said).toContain("640 x 360, 30 frames at 10 a second");
+    return /sha256 (\w{64})/.exec(said)![1];
+  });
+  expect(made[0]).toBe(made[1]);
+  // Snow and fog, too.
+  const storm = ["storm.mp4", "storm2.mp4"].map((name) => /sha256 (\w{64})/.exec(studio("film", "over-the-alps", "--size", "640x360", "--fps", "10", "--from", "top +1", "--to", "top +3", "--out", `tests/e2e/results/film/${name}`))![1]);
+  expect(storm[0]).toBe(storm[1]);
+  expect(() => studio("film", "alps-crossing", "--size", "641x360")).toThrow(/even numbers/);
+  expect(() => studio("film", "alps-crossing", "--to", "600")).toThrow(/must lie within the scene/);
+});
+
+// ---- Facts ----------------------------------------------------------------
+
+const doc = (ref: string, data: object): Doc => ({ folder: ref.split("/")[0] as Doc["folder"], id: ref.split("/")[1]!, rev: "", data: data as Doc["data"] & object });
+const library = (...docs: Doc[]) => {
+  const get = (f: string, id: string) => docs.find((d) => d.folder === f && d.id === id)?.data;
+  return { docs, get, exists: (f: string, id: string) => get(f, id) !== undefined };
+};
+const small = (...more: Doc[]) =>
+  library(
+    doc("armies/a", { name: "A", side: "rome", status: "checked", track: [{ id: "start", date: "1 May 218 BC", until: "5 May 218 BC", at: [10, 40], foot: 1000, horse: 200 }, { id: "end", date: "1 Jun 218 BC", at: [11, 40], foot: 700, horse: 100, elephants: 3 }] }),
+    doc("places/p", { name: "P", at: [10.1, 40] }),
+    doc("sources/s", { author: "S", work: "W", passage: "3.50-56", text: "" }),
+    ...more,
+  );
+
+test("passages are read as people cite them", () => {
+  expect(passageOf("3.50-56")).toEqual({ book: 3, from: 50, to: 56 });
+  expect(passageOf("3.50–3.56")).toEqual({ book: 3, from: 50, to: 56 });
+  expect(passageOf("3.60.5-8")).toEqual({ book: 3, from: 60, to: 60 });
+  expect(passageOf("page 12")).toBeUndefined();
+  expect([passageIn("3.56", "3.50-56"), passageIn("3.57", "3.50-56"), passageIn("21.54", "3.50-56"), passageIn("p. 3", "3.50-56")]).toEqual([true, false, false, undefined]);
+});
+
+test("a fact takes its number from an army's stop, and says when something does not fit", () => {
+  const { docs, get, exists } = small();
+  const fact = { claim: "They came with {foot} foot, {men} men in all", kind: "number", number_from: "armies/a/end", when: "Jun 218 BC", sources: [{ source: "s", passage: "3.56" }], status: "from memory" };
+  expect(claimOf(fact, get)).toBe("They came with 700 foot, 800 men in all");
+  const say = (over: object) => checkEntry("facts", { ...fact, ...over }, exists, get, "f").map((i) => i.text).join("\n");
+  expect(say({})).toBe("");
+  expect(say({ number_from: "armies/a/nowhere" })).toContain("there is no such stop");
+  expect(say({ number_from: undefined })).toContain('{foot} needs "number_from"');
+  expect(say({ claim: "{elephants} came", number_from: "armies/a/start", when: "May 218 BC" })).toContain("{elephants} is not known");
+  expect(say({ when: "Oct 218 BC" })).toContain("but the army was at that stop");
+  expect(say({ sources: [{ source: "s", passage: "3.57" }] })).toContain("cites 3.57, which is not part of S W 3.50-56");
+  expect(say({ sources: [{ source: "nobody" }] })).toContain('no source called "nobody"');
+  expect(say({ sources: [] })).toContain("names no source");
+  expect(say({ where: ["scenes/x"] })).toContain("can only belong to");
+  expect(say({ where: ["places/nowhere"] })).toContain("does not exist");
+  // "Compared" must mean that there was something to compare with.
+  expect(say({ status: "compared" })).toContain("the text of s is not in the project");
+  const withText = library(...docs.map((d) => (d.folder === "sources" ? { ...d, data: { ...d.data, text: "Words." } } : d)));
+  expect(checkEntry("facts", { ...fact, status: "compared" }, withText.exists, withText.get, "f")).toEqual([]);
+  expect(checkEntry("facts", { ...fact, status: "compared", sources: [{ source: "s" }] }, withText.exists, withText.get, "f").map((i) => i.text).join()).toContain("does not say which passage");
+  // Rival facts name each other.
+  const rival = small(doc("facts/g", { claim: "No", kind: "disagreement", status: "from memory" }));
+  expect(checkEntry("facts", { ...fact, disputed_by: ["g"] }, rival.exists, rival.get, "f").map((i) => i.text).join()).toContain("g does not name it in return");
+});
+
+test("facts are found by words, place and time", () => {
+  const { docs, get } = small(
+    doc("facts/early", { claim: "First", kind: "event", when: "May 218 BC", where: ["places/p"], hook: "A river", status: "from memory" }),
+    doc("facts/late", { claim: "{foot} arrived", kind: "number", number_from: "armies/a/end", when: "late May 218 BC", until: "early Jun 218 BC", status: "checked" }),
+    doc("facts/far", { claim: "Elsewhere", kind: "place", at: [20, 40], within_km: 30, status: "from memory" }),
+  );
+  const ids = (q: object) => findFacts(docs, q, get).map((f) => f.id).join(" ");
+  expect(ids({})).toBe("early late far");
+  expect(ids({ words: "RIVER" })).toBe("early");
+  expect(ids({ words: "700" })).toBe("late");
+  expect(ids({ near: [10, 40] })).toBe("early");
+  expect(ids({ near: [10, 40], within: 100 })).toBe("early late");
+  expect(ids({ near: [20.3, 40], within: 0 })).toBe("far");
+  expect(ids({ when: [parseDate("Jun 218 BC")!.from, parseDate("Jun 218 BC")!.to] })).toBe("late");
+  expect(ids({ status: "checked", kind: "number" })).toBe("late");
+  expect(usersOf(docs, "armies/a").map((d) => d.id)).toEqual(["late"]);
+  expect(usersOf(docs, "armies/a/start")).toEqual([]);
+  expect(usersOf(docs, "places/p").map((d) => d.id)).toEqual(["early"]);
+});
+
+test("a scene says what its words and numbers rest on, and what does not fit", () => {
+  const world = small(
+    doc("facts/start", { claim: "{men} left", kind: "number", number_from: "armies/a/start", when: "May 218 BC", sources: [{ source: "s", passage: "3.50" }], status: "from memory" }),
+    doc("facts/end", { claim: "They arrived", kind: "event", when: "Jun 218 BC", status: "from memory" }),
+    doc("facts/winter", { claim: "Snow", kind: "event", when: "Dec 218 BC", status: "from memory" }),
+    doc("events/fight", { title: "Fight", kind: "battle", date: "1 Jun 218 BC", at: [11.05, 40], scene: "test" }),
+  );
+  const scene = (over: object) => readScene({ ...base, ground: [], units: [], ...over }).scene!;
+  const story = (over: object) => checkStory("test", scene(over), world.docs, world.get).map((i) => `${i.level} ${i.where}: ${i.text}`).join("\n");
+  const said = (at: number, over: object) => ({ at, seconds: 3, text: "Words", ...over });
+  const march = { armies: ["a"], dates: [{ at: 0, date: "1 May 218 BC" }, { at: 20, date: "1 Jun 218 BC" }] };
+
+  const s = scene({ ...march, captions: [said(1, { facts: ["start"] }), said(5, {}), said(9, { without_fact: "question" })], notes: [{ id: "card", kind: "card", army: "a", screen: [0, 0], show: ["men", "distance"] }] });
+  expect(claimsOf(s, world.docs, world.get).map((c) => `${c.where} ${c.state}`)).toEqual(["notes/card fact", "notes/card missing", "notes/card calculated", "captions/1 fact", "captions/2 missing", "captions/3 question"]);
+  expect(claimsOf(s, world.docs, world.get).find((c) => c.state === "missing")!.text).toBe("Card: 700 foot, 100 horse at end");
+
+  expect(story({ captions: [said(1, { facts: ["start"] }), said(5, { facts: ["end"] })] })).toBe("");
+  expect(story({ captions: [said(1, { facts: ["end"] }), said(5, { facts: ["start"] })] })).toContain("tells of May 218 BC after Jun 218 BC");
+  expect(story({ captions: [said(1, { facts: ["end"] }), said(5, { facts: ["start"], out_of_time: true })] })).toBe("");
+  expect(story({ captions: [said(1, { facts: ["ghost"] })] })).toContain('error captions/1: there is no fact called "ghost"');
+  expect(story({ ...march, captions: [said(1, { facts: ["winter"] })] })).toContain("is shown in early May 218 BC, but winter happened in Dec 218 BC");
+  expect(story({ captions: [said(1, { facts: ["end"], wrong: "No" })] })).toContain("note captions/1: known to be wrong: No");
+
+  // The men on the field against the army that day.
+  const units = (men: number) => [{ ...base.units[0]!, men }];
+  expect(story({ units: units(800) })).toBe("");
+  expect(story({ units: units(500) })).toContain("rome has 500 men here, but A had 800 in early Jun 218 BC");
+  expect(story({ units: units(500), men_differ: { rome: "The rest slept" } })).toBe("");
+  expect(story({ units: units(800), men_differ: { rome: "The rest slept" } })).toContain("but the numbers agree");
+  expect(problems({ men_differ: { nobody: "x" } })).toContain("must give a reason for a side");
+});
+
+test("the Alps video rests on facts, and its mistakes are written down", () => {
+  const all = JSON.parse(studio("claims", "alps-crossing", "--json")) as { state: string; facts: { status: string }[] }[];
+  expect(all.filter((c) => c.state === "missing")).toEqual([]);
+  expect(all.filter((c) => c.state === "fact").length).toBeGreaterThan(10);
+  expect(studio("facts", "--near", "taurini", "--when", "Oct 218 BC")).toContain("20,000 foot and 6,000 horse");
+  expect(JSON.parse(studio("facts", "elephants", "--json"))[0]).toMatchObject({ id: "elephants-at-the-rhone", sources: [{ source: "polybius-3-42" }] });
+  expect(() => studio("facts", "--near", "atlantis")).toThrow(/I do not know where/);
+  expect(studio("todo")).toContain("Graded attested, but the words of the source are not here");
+});
+
+// ---- Documents -------------------------------------------------------------
+
+// Nobody ever wrote this. It must never get into content/ or library/.
+const chapter = (n: number, more = "") => `${n}. In chapter ${n} of this invented book, the invented king Fictus counted his invented sheep. ${more}`;
+const invented = ["THE HISTORY OF FICTUS", "Contents", "Book II", "Book III", "Preface. In 1912 somebody invented this.", "BOOK II", chapter(1), chapter(2), "BOOK III", chapter(1), chapter(2, "He had 17. Then he lost 4."), "3 of the sheep were black, which is not a chapter.", chapter(3), chapter(4)];
+
+test("chapters are found in the ways that books number them", () => {
+  expect(["iii", "XXI", "21", "third", "Twenty-First", "mdx"].map(numeral)).toEqual([3, 21, 21, 3, 21, undefined]);
+  const refs = (pages: string[], book?: number) => sectionsOf(pages, book).map((s) => `${s.book}.${s.chapter}p${s.page}`).join(" ");
+  expect(refs([invented.join("\n\n")])).toBe("2.1p1 2.2p1 3.1p1 3.2p1 3.3p1 3.4p1");
+  expect(refs(["THE TWENTY-FIRST BOOK\n\nCHAPTER I. One\n\nII. Two", "[3] Three\n\n1912 was a year"])).toBe("21.1p1 21.2p1 21.3p2");
+  expect(refs(["1. One\n\n2. Two"])).toBe("");
+  expect(refs(["1. One\n\n2. Two"], 5)).toBe("5.1p1 5.2p1");
+  expect(plain("<head><title>x</title></head><p>A &amp; B&#8217;s</p><script>evil()</script><p>C<br/>D</p>")).toBe("A & B’s\n\nC\nD\n\n");
+  expect(tidy("A bro-\nken word\nand  line.\n\n\n Next")).toBe("A broken word and line.\n\nNext");
+});
+
+test("lines of a page become paragraphs again", () => {
+  const l = (text: string, x0: number, y0: number, x1 = 300) => ({ text, x0, x1, y0, y1: y0 + 10 });
+  expect(paragraphs([[l("One begins", 0, 0), l("and ends.", 0, 12, 60), l("Two is indented", 12, 24), l("and goes on", 0, 36), l("after a gap", 0, 60)], [l("BOOK IV", 100, 80, 200), l("12. Twelve", 0, 92)]])).toBe("One begins\nand ends.\n\nTwo is indented\nand goes on\n\nafter a gap\n\nBOOK IV\n\n12. Twelve");
+  expect(paragraphs([[l("In the year", 0, 0), l("17. Not a chapter", 0, 12)]])).toBe("In the year\n17. Not a chapter");
+});
+
+test("documents are taken in, cited by passage or page, and kept out of git unless they are free", async ({ page }, info) => {
+  const at = info.outputPath("documents");
+  const root = info.outputPath("root");
+  mkdirSync(at, { recursive: true });
+  const about = { author: "Fictus", title: "History", licence: "Invented for a test", free: false, scans: false };
+  const html = invented.map((p) => `<p>${p}</p>`).join("");
+  await page.setContent(`<body style="font: 16px serif">${html.replace("<p>3. In chapter 3", '<p style="break-before: page">3. In chapter 3')}</body>`);
+  await page.pdf({ path: `${at}/book.pdf`, format: "A5", displayHeaderFooter: true, margin: { top: "60px", bottom: "60px" }, headerTemplate: '<span style="font-size: 9px; margin-left: 90px">The flock of Fictus</span>', footerTemplate: '<span style="font-size: 9px; margin-left: 90px" class="pageNumber"></span>' });
+  const pdf = addDocument(root, `${at}/book.pdf`, about);
+  expect(pdf.id).toBe("fictus-history");
+  expect(pdf.dir).toContain("library/private/");
+  expect(pdf.pages.length).toBeGreaterThan(1);
+  const p = passage(pdf, "3.2-3")!;
+  expect(p.text).toMatch(/^2\. In chapter 2.*lost 4\.\n\n3 of the sheep.*\n\n3\. In chapter 3 [^\n]*$/s);
+  expect(p.to).toBe(p.from + 1);
+  // What is printed on every page is not part of a passage.
+  expect(pdf.pages[1]).not.toMatch(/flock|2$/);
+  expect(passage(pdf, "3.4-6")!.missing).toEqual([5, 6]);
+  expect(passage(pdf, "9.1")).toBeUndefined();
+  expect(passage(pdf, "p1")!.text).toContain("HISTORY OF FICTUS");
+  expect(passage(pdf, "p99")).toBeUndefined();
+  expect(search([pdf], "lost sheep 17")[0]).toMatchObject({ id: "fictus-history", passage: "3.2" });
+
+  writeFileSync(`${at}/book.txt`, invented.join("\n\n"));
+  const txt = addDocument(root, `${at}/book.txt`, { ...about, free: true, name: "as-text" });
+  expect(txt.dir).toContain("library/free/");
+  expect(passage(txt, "2.2")!.text).toBe(chapter(2).trim());
+  expect(() => addDocument(root, `${at}/book.txt`, { ...about, name: "as-text" })).toThrow(/already a document called/);
+
+  mkdirSync(`${at}/e/META-INF`, { recursive: true });
+  writeFileSync(`${at}/e/META-INF/container.xml`, '<container><rootfiles><rootfile full-path="in/b.opf"/></rootfiles></container>');
+  mkdirSync(`${at}/e/in`);
+  writeFileSync(`${at}/e/in/b.opf`, '<package><manifest><item id="two" href="2.xhtml"/><item id="one" href="1.xhtml"/></manifest><spine><itemref idref="one"/><itemref idref="two"/></spine></package>');
+  writeFileSync(`${at}/e/in/1.xhtml`, `<html><body><h1>BOOK II</h1><p>${chapter(1)}</p></body></html>`);
+  writeFileSync(`${at}/e/in/2.xhtml`, `<html><body><p>${chapter(2)}</p></body></html>`);
+  execFileSync("python3", ["-I", "-m", "zipfile", "-c", `${at}/book.epub`, "META-INF/", "in/"], { cwd: `${at}/e` });
+  expect(addDocument(root, `${at}/book.epub`, { ...about, name: "as-e-book" }).sections.map((s) => s.page)).toEqual([1, 2]);
+
+  // A page that is only a picture.
+  await page.setContent(`<body style="font: 30px serif; margin: 60px">${chapter(1)}</body>`);
+  const picture = (await page.screenshot()).toString("base64");
+  await page.setContent(`<img style="width: 100%" src="data:image/png;base64,${picture}">`);
+  await page.pdf({ path: `${at}/scan.pdf` });
+  expect(() => addDocument(root, `${at}/scan.pdf`, { ...about, name: "scan" })).toThrow(/only pictures; add --scans/);
+  const scan = addDocument(root, `${at}/scan.pdf`, { ...about, name: "scan", scans: true, book: 7 });
+  expect(scan.about.scanned).toEqual([1]);
+  expect(passage(scan, "7.1")).toMatchObject({ scanned: true, text: expect.stringContaining("invented king Fictus") });
+  expect(existsSync(`${scan.dir}/scans/1.jpg`)).toBe(true);
+
+  writeFileSync(`${at}/broken.pdf`, "not a pdf");
+  expect(() => addDocument(root, `${at}/broken.pdf`, { ...about, name: "broken" })).toThrow(/broken\.pdf: pdfinfo could not read the file/);
+  expect(() => addDocument(root, `${at}/e/in/b.opf`, about)).toThrow(/cannot be read; give a/);
+  expect(books(root).map((b) => b.id)).toEqual(["as-text", "as-e-book", "fictus-history", "scan"]);
+  expect(execFileSync("git", ["check-ignore", "library/private/x/original.pdf"], { cwd: project, encoding: "utf8" })).toContain("private");
+});
+
+test("sources take their passages from the library, and private words stay there", ({}, info) => {
+  // A copy of the tools, with sources of its own.
+  const root = info.outputPath("copy");
+  for (const d of ["tools", "viewer/src"]) cpSync(new URL(`${d}/`, project), `${root}/${d}`, { recursive: true });
+  symlinkSync(new URL("node_modules/", project), `${root}/node_modules`);
+  writeFileSync(`${root}/package.json`, '{ "type": "module" }');
+  const put = (path: string, data: object) => (mkdirSync(`${root}/content/${path.split("/")[0]}`, { recursive: true }), writeFileSync(`${root}/content/${path}.json`, asFile(data)));
+  const read = (path: string) => JSON.parse(readFileSync(`${root}/content/${path}.json`, "utf8"));
+  const run = (...args: string[]) => execFileSync("node", ["--no-warnings", "tools/studio.ts", ...args], { cwd: root, encoding: "utf8" });
+  const source = { author: "Fictus", work: "History", passage: "3.2-3", text: "", status: "placeholder" };
+  put("sources/f-3-2", source);
+  put("sources/f-3-9", { ...source, passage: "3.9" });
+  put("facts/sheep", { claim: "He lost four", kind: "event", sources: [{ source: "f-3-2", passage: "3.2" }], status: "compared" });
+  expect(() => run("check", "facts/sheep")).toThrow(/f-3-2 is not in the project|Command failed/);
+  writeFileSync(`${root}/book.txt`, invented.join("\n\n"));
+
+  run("library", "add", "book.txt", "--author", "fictus", "--title", "History", "--licence", "under copyright", "--name", "closed");
+  expect(run("library", "fill")).toContain("1 of 2 sources filled");
+  expect(read("sources/f-3-2")).toMatchObject({ text: "", document: "closed", pages: "1", status: "imported" });
+  expect(run("check", "facts/sheep")).toContain("0 errors, 0 warnings");
+
+  run("library", "add", "book.txt", "--author", "Fictus", "--title", "History", "--edition", "Nobody, 1900", "--licence", "Invented", "--free", "--name", "open");
+  expect(run("library", "fill", "f-3-2")).toContain("choose one with --from");
+  expect(run("library", "fill", "f-3-2", "--from", "open")).toContain("letters from open");
+  expect(read("sources/f-3-2")).toMatchObject({ document: "open", credit: "Nobody, 1900. Invented", text: expect.stringContaining("Then he lost 4.") });
+  expect(read("sources/f-3-9")).toEqual({ ...source, passage: "3.9" });
+  expect(run("library", "find", "lost", "sheep", "--in", "open")).toContain("open p1, 3.2: ");
+  expect(run("library")).toContain("chapters found in book 2, 3: 6");
+});
+
+// ---- Scripts ----------------------------------------------------------------
+
+const beat = (id: string, over: object = {}) => ({ id, text: "Ten words are spoken here, and every one counts.", without_fact: "guess", ...over });
+const script = (...beats: object[]) => ({ title: "T", status: "from memory", beats });
+
+test("the length of a beat follows from its words, unless it is set by hand", () => {
+  expect(spokenWords("In 218 BC he had 102,000 men.")).toBe(1 + 3 + 2 + 1 + 1 + 5 + 1);
+  const at = (...beats: object[]) => beatsOf(script(...beats)).map((b) => [b.id, b.from, b.to]);
+  const [one, two] = at(beat("a"), beat("b"));
+  expect(one).toEqual(["a", 0, 4.2]);
+  expect(two).toEqual(["b", 4.2, 8.4]);
+  expect(at(beat("a", { seconds: 3 }), beat("b", { pause: 2 }))).toEqual([["a", 0, 3], ["b", 3, 8.6]]);
+  expect(lengthOf(beatsOf({ ...script(beat("a", { text: "word ".repeat(100), pause: 0 })), words_per_minute: 100 }))).toBe(59.8);
+  expect(lengthOf(beatsOf(undefined))).toBe(0);
+});
+
+test("what is said is cut into lines that can be read, and becomes subtitles", () => {
+  const long = "In a narrow pass, the Allobroges strike from the heights, and frightened animals push one another over the edge.";
+  expect(pieces(long).every((p) => p.length <= 62)).toBe(true);
+  expect(pieces(long).join(" ")).toBe(long);
+  expect(pieces("218 BC. Rome plans to fight in Spain and in Africa.")).toHaveLength(1);
+  expect(pieces("One thing is said here, in a sentence of its own. And then there is another sentence of the same length.")).toEqual(["One thing is said here, in a sentence of its own.", "And then there is another sentence of the same length."]);
+  const beats = beatsOf(script(beat("a", { text: long }), { id: "b", seconds: 2 }, beat("c")));
+  const lines = linesOf(beats);
+  expect(lines.map((l) => l.beat)).toEqual([...lines.slice(0, -1).map(() => "a"), "c"]);
+  lines.slice(1).forEach((l, i) => expect(l.from).toBeGreaterThanOrEqual(lines[i]!.to - 1e-9));
+  const srt = subtitles(beats);
+  expect(srt).toMatch(/^1\n00:00:00,000 --> 00:00:0\d,\d{3}\nIn a narrow pass/);
+  // A film of only a part has only the words of that part, and begins at zero.
+  expect(subtitles(beats, beats[2]!.from)).toMatch(/^1\n00:00:00,000 --> [^\n]+\nTen words/);
+});
+
+test("times count from beats, and everything after a longer sentence moves by itself", () => {
+  const s = script(beat("a"), beat("b-2"), beat("c"));
+  const beats = beatsOf(s);
+  expect(["a", "b-2", "b-2 +1.5", "b-2 - 1", "b-2.end", "c.end +9", "a -3"].map((t) => secondOf(t, beats))).toEqual([0, 4.2, 5.7, 3.2, 8.4, 12.6, 0]);
+  expect([secondOf("d", beats), secondOf("b -2 +1", beats), secondOf("5", beats)]).toEqual([undefined, undefined, undefined]);
+  expect([0, 4.2, 5, 12.6].map((t) => anchor(t, beats))).toEqual(["a", "b-2", "b-2 +0.8", "c.end"]);
+
+  const { seconds: _, ...plain } = base;
+  const scene = { ...plain, ground: [], units: [], script: "s", camera: [{ at: "a", look_at: [0, 0], width_m: 500 }, { at: "c +1", look_at: [9, 9], width_m: 400 }], notes: [{ id: "n", kind: "text", text: "x", screen: [0, 0], from: "b-2", to: "c" }], captions: [{ at: "c", seconds: 2, text: "Own", without_fact: "label" }] };
+  const world = (x: object) => (f: string, id: string) => (f === "scripts" && id === "s" ? (x as Doc["data"]) : undefined);
+  const short = readScene(scene, world(s));
+  expect(short.issues).toEqual([]);
+  expect(short.scene!.seconds).toBe(12.6);
+  expect(short.scene!.camera[1]!.at).toBe(9.4);
+  expect(short.scene!.notes[0]).toMatchObject({ from: 4.2, to: 8.4 });
+  // The scene's own captions come first, and keep their numbers.
+  expect(short.scene!.captions.map((c) => c.beat)).toEqual([undefined, "a", "b-2", "c"]);
+  expect(readScene({ ...scene, speech: "none" }, world(s)).scene!.captions).toHaveLength(1);
+  const longer = readScene(scene, world(script(beat("a", { seconds: 10 }), beat("b-2"), beat("c")))).scene!;
+  expect([longer.seconds, longer.camera[1]!.at, longer.notes[0]!.from]).toEqual([18.4, 15.2, 10]);
+
+  const why = (over: object, x: object = s) => readScene({ ...scene, ...over }, world(x)).issues.map((i) => `${i.level} ${i.where}: ${i.text}`).join("\n");
+  expect(why({ camera: [{ at: "nowhere", look_at: [0, 0], width_m: 500 }] })).toContain('"at" is "nowhere", which is not a time');
+  expect(why({ seconds: 5 })).toContain("must be left out");
+  expect(why({ script: "ghost" })).toContain('no script called "ghost"');
+  // A beat that became too short pushes a keyframe on, instead of breaking the scene.
+  const tight = { camera: [{ at: "a +3", look_at: [0, 0], width_m: 500 }, { at: "b-2", look_at: [0, 0], width_m: 500 }] };
+  expect(why(tight)).toBe("");
+  expect(why(tight, script(beat("a", { seconds: 2 }), beat("b-2")))).toContain("was moved to 3.1");
+});
+
+test("editing in seconds writes distances to beats, and leaves the others as they were", () => {
+  const s = script(beat("a"), beat("b"), beat("c"));
+  const get = (f: string) => (f === "scripts" ? (s as unknown as Doc["data"]) : undefined);
+  const raw = { title: "x", script: "s", camera: [{ at: "a" }, { at: "b.end -1" }], notes: [{ id: "n", from: "b +0.3" }] };
+  expect(editScene(raw, get, (now) => now)).toEqual(raw);
+  expect(editScene(raw, get, (now) => ({ ...now, notes: [...(now.notes as object[]), { id: "m", from: 9, to: 12.6 }] })).notes).toEqual([{ id: "n", from: "b +0.3" }, { id: "m", from: "c +0.6", to: "c.end" }]);
+  const moved = editScene(raw, get, (now) => ({ ...now, camera: (now.camera as { at: number }[]).map((k, i) => (i ? { at: 5.2 } : k)) }));
+  expect(moved.camera).toEqual([{ at: "a" }, { at: "b +1" }]);
+  expect("seconds" in moved).toBe(false);
+  expect(anchorsOf(raw)).toEqual(["a", "b"]);
+  expect(renamed(raw, "b", "bee")).toMatchObject({ camera: [{ at: "a" }, { at: "bee.end -1" }], notes: [{ from: "bee +0.3" }] });
+  // Without a script, seconds stay seconds.
+  expect(editScene({ camera: [{ at: 1 }] }, get, () => ({ camera: [{ at: 2 }] }))).toEqual({ camera: [{ at: 2 }] });
+});
+
+test("a script is checked against its facts", () => {
+  const world = small(doc("facts/start", { claim: "{foot} foot and {horse} horse left", kind: "number", number_from: "armies/a/start", note: "2,500 of them young", status: "from memory" }));
+  const say = (...beats: object[]) => checkScript(script(...beats), world.exists, world.get).map((i) => `${i.level} ${i.where}: ${i.text}`).join("\n");
+  expect(say(beat("a"))).toBe("");
+  expect(say()).toContain("at least one beat");
+  expect(say(beat("a"), beat("a"))).toContain("already has this name");
+  expect(say(beat("A b"))).toContain("other signs than");
+  expect(say({ id: "a" })).toContain('says nothing, so it needs "seconds"');
+  expect(say(beat("a", { facts: ["ghost"], without_fact: undefined }))).toContain('no fact called "ghost"');
+  expect(say(beat("a", { text: "word ".repeat(60) }))).toContain("a beat is one thought");
+  expect(say(beat("a", { seconds: 1 }))).toContain("too fast for any speaker");
+  const number = (text: string) => say({ id: "a", text, facts: ["start"] });
+  expect(number("1,000 foot, or 1,200 men in all, 2,500 of them young.")).toBe("");
+  expect(number("1,900 men left.")).toContain("says 1,900, which does not follow from its facts");
+});
+
+test("the new Alps video takes its words and times from its script", () => {
+  const all = JSON.parse(studio("claims", "over-the-alps", "--json")) as { state: string; where: string; wrong?: string }[];
+  expect(all.filter((c) => c.state === "missing" || c.wrong)).toEqual([]);
+  expect(all.filter((c) => c.where.startsWith("beats/")).length).toBeGreaterThan(10);
+  const { beats } = JSON.parse(studio("script", "over-the-alps", "--json"));
+  const d = JSON.parse(studio("describe", "over-the-alps", "--at", "top +1"));
+  expect(d.showing_second).toBeCloseTo(beats.find((b: { id: string }) => b.id === "top").from + 1);
+  expect(d.beats.find((b: { showing: boolean }) => b.showing).id).toBe("top");
+  expect(studio("subtitles", "over-the-alps")).toContain("-->");
+  expect(() => studio("describe", "over-the-alps", "--at", "bottom")).toThrow(/is not a time in this scene/);
+  expect(() => studio("subtitles", "cannae")).toThrow(/has no script/);
+});
+
+// ---- Moods ------------------------------------------------------------------
+
+test("moods come, give way to each other and go, and count from beats like everything else", () => {
+  const scene = (moods: object[], more: object = {}) => readScene({ ...base, ground: [], units: [], moods, ...more }).scene!;
+  const s = scene([{ mood: "danger", from: 2, to: 8, fade: 2 }, { mood: "storm", from: 6, fade: 2, strength: 0.8, at: [5, 6] }]);
+  const at = (t: number) => momentOf(s, t).moods.map((q) => [q.mood, Number(q.strength.toFixed(2))]);
+  expect(at(1)).toEqual([]);
+  expect(at(3)).toEqual([["danger", 0.5]]);
+  expect(at(5)).toEqual([["danger", 1]]);
+  expect(at(7)).toEqual([["danger", 0.5], ["storm", 0.4]]);
+  expect(at(15)).toEqual([["storm", 0.8]]);
+  expect(momentOf(s, 15).moods[0]!.at).toEqual([5, 6]);
+  // Without a spot of its own, the middle of the picture stays clear, and with "on" whatever it follows.
+  const camera = [{ at: 0, look_at: [100, 50], width_m: 400 }];
+  expect(momentOf(scene([{ mood: "unknown" }], { camera }), 3).moods[0]).toMatchObject({ at: [100, 50], strength: 1, width: 400 });
+  expect(momentOf(scene([{ mood: "unknown", on: "armies/x" }], { camera }), 3, () => [7, 8]).moods[0]!.at[0]).toBeCloseTo(7);
+  expect(problems({ moods: [{ mood: "gloomy" }] })).toContain("must be one of: unknown, danger, storm, relief");
+  expect(problems({ moods: [{ mood: "storm", from: 5, to: 4 }] })).toContain('"to" must come after "from"');
+  expect(problems({ moods: [{ mood: "storm", at: [0, 0], on: "a" }] })).toContain("only one place");
+  expect(problems({ moods: [{ mood: "storm", on: "ghost" }] })).toContain('"on" names "ghost"');
+
+  const beats = beatsOf(script(beat("a"), beat("b")));
+  const raw = { script: "s", moods: [{ mood: "storm", from: "b", to: "b.end" }] };
+  expect(editScene(raw, () => script(beat("a"), beat("b")) as unknown as Doc["data"], (now) => retimed(now, "moods", 0, 5.2, 8.4).data)).toEqual({ script: "s", moods: [{ mood: "storm", from: "b +1", to: "b.end" }] });
+  expect(beats).toHaveLength(2);
+});
+
+test("light claims nothing, but weather needs a fact", () => {
+  const world = small(doc("facts/snow", { claim: "It snowed", kind: "event", status: "from memory" }));
+  const states = (moods: object[]) => claimsOf(readScene({ ...base, ground: [], units: [], moods }).scene!, world.docs, world.get).map((c) => `${c.where} ${c.state}`);
+  expect(states([{ mood: "danger" }, { mood: "relief" }, { mood: "unknown" }])).toEqual([]);
+  expect(states([{ mood: "danger" }, { mood: "storm" }])).toEqual(["moods/2 missing"]);
+  expect(states([{ mood: "storm", facts: ["snow"] }])).toEqual(["moods/1 fact"]);
+  expect(states([{ mood: "storm", without_fact: "guess" }])).toEqual(["moods/1 guess"]);
+});

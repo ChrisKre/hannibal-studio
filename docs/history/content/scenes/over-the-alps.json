@@ -1,0 +1,237 @@
+{
+  "format": 1,
+  "title": "Over the Alps, from the script",
+  "map": "western-mediterranean",
+  "style": "fresco",
+  "script": "over-the-alps",
+  "status": "from memory",
+  "map_labels": true,
+  "note": "The first video again, with a script of its own. All times count from its beats.",
+  "sources": ["polybius-3-33", "polybius-3-50", "livy-21-31"],
+  "stage": { "centre": [6.3, 44.9], "size_m": [900000, 700000] },
+  "armies": ["hannibal"],
+  "dates": [
+    { "at": "opening", "date": "15 May 218 BC" },
+    { "at": "army +0.5", "date": "15 May 218 BC" },
+    { "at": "fewer +1.5", "date": "14 Sep 218 BC" },
+    { "at": "late", "date": "19 Sep 218 BC" },
+    { "at": "theory.end", "date": "23 Sep 218 BC" },
+    { "at": "ambush.end", "date": "9 Oct 218 BC" },
+    { "at": "top", "date": "18 Oct 218 BC" },
+    { "at": "down", "date": "20 Oct 218 BC" },
+    { "at": "arrive +1", "date": "27 Oct 218 BC" },
+    { "at": "end.end", "date": "29 Oct 218 BC" }
+  ],
+  "notes": [
+    {
+      "id": "question",
+      "kind": "area",
+      "area": [
+        [56000, -105000], [0, -78000], [-36000, -33000], [-55000, 22000], [-31000, 78000], [-8000, 120000],
+        [46000, 139000], [101000, 129000], [113000, 81000], [94000, 56000], [75000, 23000], [71000, -11000],
+        [79000, -44000], [100000, -71000], [100000, -99000]
+      ],
+      "text": "?",
+      "size": 4,
+      "dim": true,
+      "to": "rome",
+      "without_fact": "question"
+    },
+    {
+      "id": "plan-arrow",
+      "kind": "arrow",
+      "path": [[-602000, -708000], [-506500, -459500], [-279000, -261000], [-120000, -76500], [47000, 22500], [236500, 15000]],
+      "from": "plan +0.5",
+      "to": "army +0.5",
+      "grow": 3,
+      "facts": ["hannibal-sets-out"]
+    },
+    {
+      "id": "way-bernard",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 12000], [-78000, 25000], [-59000, 42000],
+        [-46500, 32000], [-36500, 37000], [-21500, 63000], [4000, 81500], [18000, 65000], [55500, 96000],
+        [66000, 90000], [103000, 92000], [119000, 74500], [124500, 51000], [109000, 20000]
+      ],
+      "from": "which +1.5",
+      "to": "theory +1",
+      "grow": 2,
+      "colour": "#3f5a78",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "way-montgenevre",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 4500], [-102000, -15000], [-84500, -21000],
+        [-73500, -16000], [-66500, -32500], [-34000, -61500], [-16500, -44000], [-5000, -47000], [15500, -37500],
+        [27000, 500], [56000, 26000], [109000, 20000]
+      ],
+      "from": "which +3",
+      "to": "theory +1",
+      "grow": 2,
+      "colour": "#6b5a2e",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "way-traversette",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 4500], [-102000, -15000], [-84500, -21000],
+        [-73500, -16000], [-66500, -32500], [-34000, -61500], [-16500, -44000], [-5000, -47000], [15500, -37500],
+        [26000, -21500], [79500, -22000], [109000, 20000]
+      ],
+      "from": "which +4.5",
+      "to": "theory +1",
+      "grow": 2,
+      "colour": "#4f6b3a",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "way-clapier",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 12000], [-78000, 25000], [-59000, 42000],
+        [-46500, 32000], [-36500, 37000], [-7500, 73000], [1500, 62000], [0, 48000], [14000, 34000], [42500, 37000],
+        [53500, 26000], [109000, 20000]
+      ],
+      "from": "which +6",
+      "to": "theory +2.5",
+      "grow": 2,
+      "colour": "#8f1f14",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "name-bernard",
+      "kind": "text",
+      "text": "Little St Bernard",
+      "at": [45000, 112000],
+      "from": "which +2.5",
+      "to": "theory +1",
+      "colour": "#3f5a78",
+      "size": 1.2,
+      "without_fact": "label"
+    },
+    {
+      "id": "name-montgenevre",
+      "kind": "text",
+      "text": "Montgenèvre",
+      "at": [2000, -14000],
+      "from": "which +4",
+      "to": "theory +1",
+      "colour": "#6b5a2e",
+      "size": 1.2,
+      "without_fact": "label"
+    },
+    {
+      "id": "name-traversette",
+      "kind": "text",
+      "text": "Traversette",
+      "at": [92000, -30000],
+      "from": "which +5.5",
+      "to": "theory +1",
+      "colour": "#4f6b3a",
+      "size": 1.2,
+      "without_fact": "label"
+    },
+    {
+      "id": "name-clapier",
+      "kind": "text",
+      "text": "Col Clapier",
+      "at": [20000, 43000],
+      "from": "which +6",
+      "to": "theory +2.5",
+      "colour": "#8f1f14",
+      "size": 1.2,
+      "without_fact": "label"
+    },
+    {
+      "id": "end-bernard",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 12000], [-78000, 25000], [-59000, 42000],
+        [-46500, 32000], [-36500, 37000], [-21500, 63000], [4000, 81500], [18000, 65000], [55500, 96000],
+        [66000, 90000], [103000, 92000], [119000, 74500], [124500, 51000], [109000, 20000]
+      ],
+      "from": "end +3.5",
+      "grow": 2,
+      "colour": "#3f5a78",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "end-montgenevre",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 4500], [-102000, -15000], [-84500, -21000],
+        [-73500, -16000], [-66500, -32500], [-34000, -61500], [-16500, -44000], [-5000, -47000], [15500, -37500],
+        [27000, 500], [56000, 26000], [109000, 20000]
+      ],
+      "from": "end +3.5",
+      "grow": 2,
+      "colour": "#6b5a2e",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "end-traversette",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 4500], [-102000, -15000], [-84500, -21000],
+        [-73500, -16000], [-66500, -32500], [-34000, -61500], [-16500, -44000], [-5000, -47000], [15500, -37500],
+        [26000, -21500], [79500, -22000], [109000, 20000]
+      ],
+      "from": "end +3.5",
+      "grow": 2,
+      "colour": "#4f6b3a",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "end-clapier",
+      "kind": "arrow",
+      "path": [
+        [-123500, -93500], [-118500, -83500], [-129500, -57000], [-110500, 12000], [-78000, 25000], [-59000, 42000],
+        [-46500, 32000], [-36500, 37000], [-7500, 73000], [1500, 62000], [0, 48000], [14000, 34000], [42500, 37000],
+        [53500, 26000], [109000, 20000]
+      ],
+      "from": "end +3.5",
+      "grow": 2,
+      "colour": "#8f1f14",
+      "facts": ["pass-unknown"]
+    },
+    { "id": "army-card", "kind": "card", "screen": [0.97, 0.06], "army": "hannibal", "show": ["men", "elephants", "distance"], "from": "army +0.5" }
+  ],
+  "moods": [
+    { "mood": "unknown", "from": "which +0.5", "to": "theory +2", "fade": 2, "strength": 0.8, "at": [40000, 20000], "radius_m": 105000 },
+    { "mood": "danger", "from": "ambush -0.5", "to": "top +0.5", "fade": 2, "on": "armies/hannibal" },
+    {
+      "mood": "storm",
+      "from": "top -1",
+      "to": "arrive -0.5",
+      "fade": 2.2,
+      "on": "armies/hannibal",
+      "facts": ["late-in-the-year", "losses-on-the-descent"]
+    },
+    { "mood": "relief", "from": "top +2.5", "to": "down +1.5", "fade": 2.5, "strength": 0.9, "facing": 80 },
+    { "mood": "relief", "from": "arrive -2", "to": "end +3", "fade": 2.5 }
+  ],
+  "camera": [
+    { "at": "opening", "look_at": [40000, 5000], "width_m": 520000 },
+    { "at": "opening.end", "look_at": [40000, 5000], "width_m": 430000 },
+    { "at": "rome +3", "look_at": [-60000, -370000], "width_m": 1750000, "ease": "fly" },
+    { "at": "plan.end", "look_at": [-60000, -370000], "width_m": 1640000 },
+    { "at": "army +3", "look_at": "armies/hannibal", "width_m": 760000 },
+    { "at": "fewer +1.5", "look_at": "armies/hannibal", "width_m": 430000 },
+    { "at": "late", "look_at": "armies/hannibal", "width_m": 390000 },
+    { "at": "late.end", "look_at": [40000, 28000], "width_m": 450000 },
+    { "at": "theory", "look_at": [40000, 28000], "width_m": 430000 },
+    { "at": "theory.end", "look_at": "armies/hannibal", "width_m": 240000 },
+    { "at": "ambush +4", "look_at": "armies/hannibal", "width_m": 130000 },
+    { "at": "stones", "look_at": "armies/hannibal", "width_m": 110000 },
+    { "at": "top", "look_at": "armies/hannibal", "width_m": 90000 },
+    { "at": "top.end", "look_at": "armies/hannibal", "width_m": 84000 },
+    { "at": "down.end", "look_at": "armies/hannibal", "width_m": 130000 },
+    { "at": "share", "look_at": "armies/hannibal", "width_m": 160000 },
+    { "at": "share.end", "look_at": "armies/hannibal", "width_m": 190000 },
+    { "at": "end.end", "look_at": [40000, 5000], "width_m": 520000 }
+  ]
+}

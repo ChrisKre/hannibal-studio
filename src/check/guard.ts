@@ -1,0 +1,61 @@
+/**
+ * What an assistant may not change: the owner's checks, and objects the owner locked.
+ * The editing hook asks this before an edit is made. `studio check` and the pre-commit hook repeat what can be
+ * repeated without knowing who made a change.
+ */
+
+/** Paths relative to the project root, with forward slashes. */
+export const isChecksPath = (rel: string): boolean => /^content\/checks(\/|$)/.test(rel);
+
+/** Every object marked `"locked": true`, by its id, or by where it sits if it has none. */
+export function lockedObjects(doc: unknown): Map<string, string> {
+  const out = new Map<string, string>();
+  const walk = (v: unknown, path: string) => {
+    if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${path}/${i}`));
+    else if (v && typeof v === "object") {
+      const o = v as Record<string, unknown>;
+      if (o.locked === true) out.set(typeof o.id === "string" ? `id:${o.id}` : path, JSON.stringify(o));
+      for (const [k, x] of Object.entries(o)) walk(x, `${path}/${k}`);
+    }
+  };
+  walk(doc, "");
+  return out;
+}
+
+const count = (s: string, re: RegExp) => (s.match(re) ?? []).length;
+const CHECKED = /"status"\s*:\s*"checked"/g;
+
+/** Why this edit must not happen, or undefined if it may. `before` is undefined for a new file. */
+export function refuseEdit(rel: string, before: string | undefined, after: string): string | undefined {
+  if (isChecksPath(rel)) return "content/checks/ belongs to the owner. Only `npm run sign` writes there, from the owner's own terminal.";
+  if (!rel.startsWith("content/")) return undefined;
+  if (count(after, CHECKED) > count(before ?? "", CHECKED)) return 'Only the owner sets "checked", with `npm run sign`. Never set it for them.';
+  if (before === undefined) return undefined;
+  let a: unknown, b: unknown;
+  try {
+    b = JSON.parse(before);
+  } catch {
+    return undefined;
+  }
+  try {
+    a = JSON.parse(after);
+  } catch {
+    // A broken file is caught by the check after the edit. But a locked object must not be lost on the way.
+    return lockedObjects(b).size ? "This file holds locked objects, and the edit would leave it unreadable." : undefined;
+  }
+  const was = lockedObjects(b);
+  const now = lockedObjects(a);
+  for (const [key, value] of was) {
+    if (!now.has(key)) return `The locked object ${key} would be removed or unlocked. Locked objects belong to the owner.`;
+    if (now.get(key) !== value) return `The locked object ${key} would change. Locked objects belong to the owner.`;
+  }
+  return undefined;
+}
+
+/** Shell commands that reach for the owner's checks. This is a speed bump; the real guard is `sign`'s terminal and the hash. */
+export function refuseCommand(command: string): string | undefined {
+  if (/content[\\/]+checks/.test(command)) return "content/checks/ belongs to the owner. Do not write there through the shell.";
+  if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
+  if (/--no-verify\b/.test(command)) return "Do not skip the commit checks.";
+  return undefined;
+}

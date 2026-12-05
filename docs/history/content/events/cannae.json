@@ -1,0 +1,11 @@
+{
+  "title": "Cannae",
+  "kind": "battle",
+  "date": "2 Aug 216 BC",
+  "at": [16.132, 41.306],
+  "rank": 1,
+  "text": "Hannibal's weaker centre gives way while his wings and cavalry close around a much larger army.",
+  "scene": "cannae",
+  "status": "from memory",
+  "sources": ["polybius-3-107", "livy-22-44"]
+}

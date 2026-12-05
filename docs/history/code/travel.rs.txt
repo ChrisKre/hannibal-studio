@@ -1,0 +1,797 @@
+//! Ways across the land: finds the easiest march between points, and measures any line drawn on the map.
+//!
+//! Costs are for an army with animals and baggage. They prefer gentle ground, keep to valleys that are known to be
+//! real (because a river or a town lies in them), and charge for crossing rivers on the plain. They know nothing of
+//! history: a found path is a reconstruction, to be pinned down by points that the sources name.
+
+use crate::field::{noise, Field, Shape};
+use crate::geo::{Lcc, LonLat, Xy};
+use crate::grid::{surface, Ring, LAKE, LAND, SEA};
+use crate::shape::simplify;
+use crate::source::{to_units, Town, HEIGHT_UNIT};
+use anyhow::{ensure, Result};
+use hannibal_core::container::{
+    f64_bytes, f64_vec, i16_bytes, i16_vec, u32_bytes, u32_vec, Kind, Reader, Writer,
+};
+use rayon::prelude::*;
+use serde::{Deserialize, Serialize};
+use std::cmp::Reverse;
+use std::collections::BinaryHeap;
+
+pub const RES: f64 = 500.0;
+const SURFACE: u8 = 3;
+const RIVER: u8 = 4;
+/// A river, a town or a known pass is close, so the valley here is real and not calculated.
+const KNOWN: u8 = 8;
+const RUGGED: u8 = 16;
+const ROAD: u8 = 32;
+
+pub struct Travel {
+    s: Shape,
+    height: Vec<i16>,
+    kind: Vec<u8>,
+    proj: Lcc,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "lowercase")]
+pub enum Mode {
+    Land,
+    Sea,
+}
+
+#[derive(Deserialize)]
+#[serde(tag = "op", rename_all = "lowercase")]
+pub enum Request {
+    /// The easiest way through all the points.
+    Find { mode: Mode, via: Vec<LonLat> },
+    /// Facts about a line as it is drawn.
+    Survey { path: Vec<LonLat> },
+}
+
+#[derive(Serialize)]
+#[serde(untagged)]
+pub enum Answer {
+    Path { path: Vec<LonLat> },
+    Survey(Survey),
+    Error { error: String },
+}
+
+#[derive(Debug, Default, Serialize)]
+pub struct Survey {
+    pub km: f64,
+    pub water_km: f64,
+    /// Where the longest stretch over water lies.
+    pub water_at: Option<LonLat>,
+    pub land_km: f64,
+    pub highest_m: f64,
+    pub climb_m: f64,
+    /// Kilometres that rise or fall by more than a fifth of their length, and the steepest of them.
+    pub steep_km: f64,
+    pub steep_at: Option<LonLat>,
+    /// The longest stretch without any bend.
+    pub straight_km: f64,
+    pub straight_at: Option<LonLat>,
+}
+
+/// Marks cells within `reach` of a point.
+fn mark(kind: &mut [u8], s: &Shape, p: Xy, reach: f64, bit: u8) {
+    let (c, r) = s.locate(p);
+    let n = libm::ceil(reach / s.res) as i64;
+    let (c, r) = (libm::round(c) as i64, libm::round(r) as i64);
+    for y in (r - n).max(0)..=(r + n).min(s.rows as i64 - 1) {
+        for x in (c - n).max(0)..=(c + n).min(s.cols as i64 - 1) {
+            if ((x - c) * (x - c) + (y - r) * (y - r)) as f64 * s.res * s.res <= reach * reach {
+                kind[y as usize * s.cols + x as usize] |= bit;
+            }
+        }
+    }
+}
+
+fn mark_line(kind: &mut [u8], s: &Shape, line: &[Xy], reach: f64, bit: u8) {
+    for w in line.windows(2) {
+        let (dx, dy) = (w[1][0] - w[0][0], w[1][1] - w[0][1]);
+        let n = libm::ceil(libm::sqrt(dx * dx + dy * dy) / (s.res * 0.7)).max(1.0);
+        for i in 0..=n as usize {
+            let t = i as f64 / n;
+            mark(kind, s, [w[0][0] + t * dx, w[0][1] + t * dy], reach, bit);
+        }
+    }
+}
+
+/// One part of the map at the spacing a search needs.
+struct Window {
+    c0: i64,
+    r0: i64,
+    cols: i64,
+    rows: i64,
+    /// How many cells of the travel grid make one cell here.
+    n: i64,
+    height: Vec<f32>,
+    kind: Vec<u8>,
+    /// Kilometres to the nearest land, for ships.
+    offshore: Vec<f32>,
+}
+
+impl Travel {
+    pub fn build(
+        half_km: &Field,
+        rings: &[Ring],
+        rivers: &[Vec<Xy>],
+        towns: &[Town],
+        passes: &[Xy],
+        proj: Lcc,
+    ) -> Travel {
+        let s = half_km.s;
+        let mut kind = surface(rings, &s);
+        for line in rivers {
+            mark_line(&mut kind, &s, line, 200.0, RIVER);
+            mark_line(&mut kind, &s, line, 1500.0, KNOWN);
+        }
+        for t in towns {
+            mark(&mut kind, &s, proj.forward(t.at), 1600.0, KNOWN);
+        }
+        for p in passes {
+            mark(&mut kind, &s, *p, 2000.0, KNOWN);
+        }
+        // Rugged where the ground varies by more than 250 m within a kilometre or so.
+        let rugged: Vec<bool> = (0..s.len())
+            .into_par_iter()
+            .map(|i| {
+                let (c, r) = ((i % s.cols) as i64, (i / s.cols) as i64);
+                let (mut lo, mut hi) = (f32::INFINITY, f32::NEG_INFINITY);
+                for y in -3..=3 {
+                    for x in -3..=3 {
+                        let h = half_km.at(c + x, r + y);
+                        (lo, hi) = (lo.min(h), hi.max(h));
+                    }
+                }
+                hi - lo > 250.0
+            })
+            .collect();
+        for (k, r) in kind.iter_mut().zip(rugged) {
+            if r {
+                *k |= RUGGED;
+            }
+        }
+        Travel {
+            s,
+            height: half_km.v.iter().map(|h| to_units(f64::from(*h))).collect(),
+            kind,
+            proj,
+        }
+    }
+
+    pub fn encode(&self) -> Vec<u8> {
+        let mut w = Writer::new(Kind::Travel);
+        w.chunk(b"GEOM", &f64_bytes(&[self.s.x0, self.s.y1, self.s.res]));
+        w.chunk(
+            b"SIZE",
+            &u32_bytes(&[self.s.cols as u32, self.s.rows as u32]),
+        );
+        w.chunk(b"HGT ", &i16_bytes(&self.height))
+            .chunk(b"KIND", &self.kind);
+        w.finish()
+    }
+
+    pub fn decode(bytes: &[u8]) -> Result<Travel> {
+        let r = Reader::new(bytes, Kind::Travel)?;
+        let (g, n) = (f64_vec(r.get(b"GEOM")?)?, u32_vec(r.get(b"SIZE")?)?);
+        ensure!(g.len() == 3 && n.len() == 2, "bad travel grid");
+        let s = Shape {
+            x0: g[0],
+            y1: g[1],
+            res: g[2],
+            cols: n[0] as usize,
+            rows: n[1] as usize,
+        };
+        let (height, kind) = (i16_vec(r.get(b"HGT ")?)?, r.get(b"KIND")?.to_vec());
+        ensure!(
+            height.len() == s.len() && kind.len() == s.len(),
+            "travel grid size mismatch"
+        );
+        Ok(Travel {
+            s,
+            height,
+            kind,
+            proj: Lcc::theatre(),
+        })
+    }
+
+    /// Roads from a dataset. They only make ground cheaper, so they attract a path without forcing it.
+    pub fn add_road(&mut self, line: &[LonLat]) {
+        let line: Vec<Xy> = line.iter().map(|p| self.proj.forward(*p)).collect();
+        mark_line(&mut self.kind, &self.s, &line, 260.0, ROAD | KNOWN);
+    }
+
+    fn at(&self, p: Xy) -> Option<(f64, u8)> {
+        let i = self.s.cell(p)?;
+        Some((f64::from(self.height[i]) * HEIGHT_UNIT, self.kind[i]))
+    }
+
+    pub fn answer(&self, q: &Request) -> Answer {
+        let result = match q {
+            Request::Find { mode, via } => self.find(*mode, via).map(|path| Answer::Path { path }),
+            Request::Survey { path } => self.survey(path).map(Answer::Survey),
+        };
+        result.unwrap_or_else(|error| Answer::Error { error })
+    }
+
+    fn window(&self, a: Xy, b: Xy, mode: Mode) -> Window {
+        let n = if mode == Mode::Sea { 4 } else { 1 };
+        let res = self.s.res * n as f64;
+        let d = libm::sqrt((a[0] - b[0]) * (a[0] - b[0]) + (a[1] - b[1]) * (a[1] - b[1]));
+        let margin = if mode == Mode::Sea {
+            0.7 * d + 120_000.0
+        } else {
+            0.4 * d + 30_000.0
+        };
+        let across = self.s.cols as i64 / n;
+        let down = self.s.rows as i64 / n;
+        let col = |x: f64| libm::floor((x - self.s.x0) / res) as i64;
+        let row = |y: f64| libm::floor((self.s.y1 - y) / res) as i64;
+        let (c0, c1) = (
+            col(a[0].min(b[0]) - margin).max(0),
+            col(a[0].max(b[0]) + margin).min(across - 1),
+        );
+        let (r0, r1) = (
+            row(a[1].max(b[1]) + margin).max(0),
+            row(a[1].min(b[1]) - margin).min(down - 1),
+        );
+        let (cols, rows) = (c1 - c0 + 1, r1 - r0 + 1);
+        let cells: Vec<(f32, u8)> = (0..cols * rows)
+            .into_par_iter()
+            .map(|i| {
+                let (c, r) = ((c0 + i % cols) * n, (r0 + i / cols) * n);
+                let middle = ((r + n / 2) * self.s.cols as i64 + c + n / 2) as usize;
+                (
+                    f32::from(self.height[middle]) * HEIGHT_UNIT as f32,
+                    self.kind[middle],
+                )
+            })
+            .collect();
+        let kind: Vec<u8> = cells.iter().map(|c| c.1).collect();
+        let offshore = if mode == Mode::Sea {
+            offshore(&kind, cols as usize, (res / 1000.0) as f32)
+        } else {
+            vec![]
+        };
+        Window {
+            c0,
+            r0,
+            cols,
+            rows,
+            n,
+            height: cells.iter().map(|c| c.0).collect(),
+            kind,
+            offshore,
+        }
+    }
+
+    pub fn find(&self, mode: Mode, via: &[LonLat]) -> Result<Vec<LonLat>, String> {
+        if via.len() < 2 {
+            return Err("a path needs at least two points".into());
+        }
+        let pts: Vec<Xy> = via.iter().map(|p| self.proj.forward(*p)).collect();
+        if let Some(i) = pts.iter().position(|p| self.s.cell(*p).is_none()) {
+            return Err(format!("point {} is not on the map", i + 1));
+        }
+        let mut legs: Vec<Vec<Xy>> = pts
+            .windows(2)
+            .enumerate()
+            .map(|(i, w)| {
+                self.leg(mode, w[0], w[1]).ok_or_else(|| {
+                    let kind = if mode == Mode::Sea {
+                        "by sea"
+                    } else {
+                        "over land"
+                    };
+                    format!(
+                        "there is no way {kind} from point {} to point {}",
+                        i + 1,
+                        i + 2
+                    )
+                })
+            })
+            .collect::<Result<_, String>>()?;
+        for i in 1..legs.len() {
+            let (before, after) = legs.split_at_mut(i);
+            cut_spur(&mut before[i - 1], &mut after[0]);
+        }
+        let mut out: Vec<Xy> = vec![pts[0]];
+        for raw in legs.into_iter().filter(|l| l.len() > 1) {
+            // As few points as the ground allows: a bend may not be cut across water.
+            let wet = |line: &[Xy]| {
+                self.measure(line).map_or(0.0, |s| {
+                    if mode == Mode::Sea {
+                        s.land_km
+                    } else {
+                        s.water_km
+                    }
+                })
+            };
+            let before = wet(&raw);
+            let full = if mode == Mode::Sea { 1800.0 } else { 300.0 };
+            let line = [full, full / 2.0, full / 4.0]
+                .into_iter()
+                .map(|tol| simplify(&raw, tol))
+                .find(|l| wet(l) <= before + 0.01)
+                .unwrap_or(raw);
+            out.extend_from_slice(&self.wander(&line, mode)[1..]);
+        }
+        let tidy = |v: f64| libm::round(v * 1e4) / 1e4;
+        let mut path: Vec<LonLat> = out
+            .iter()
+            .map(|p| self.proj.inverse(*p).map(tidy))
+            .collect();
+        // The given points are kept exactly as they were given.
+        (path[0], *path.last_mut().expect("not empty")) = (via[0], via[via.len() - 1]);
+        path.dedup();
+        Ok(path)
+    }
+
+    /// Gives long even stretches on open ground a gentle bend, always the same one. It moves a march by no
+    /// more than about a kilometre, and keeps a stretch as it was if the bend would meet water or a slope.
+    fn wander(&self, line: &[Xy], mode: Mode) -> Vec<Xy> {
+        // Ships swing wider than marching columns.
+        let (long, step, wide, wave) = match mode {
+            Mode::Land => (9000.0, 4500.0, 1500.0, 11_000.0),
+            Mode::Sea => (24_000.0, 12_000.0, 9000.0, 60_000.0),
+        };
+        let mut out = vec![line[0]];
+        for w in line.windows(2) {
+            let (dx, dy) = (w[1][0] - w[0][0], w[1][1] - w[0][1]);
+            let len = libm::sqrt(dx * dx + dy * dy);
+            if len > long {
+                let n = libm::ceil(len / step) as usize;
+                let bent: Vec<Xy> = (1..n)
+                    .map(|i| {
+                        let t = i as f64 / n as f64;
+                        let p = [w[0][0] + t * dx, w[0][1] + t * dy];
+                        let off =
+                            wide * f64::from(noise(p, wave, 53)) * (t * (1.0 - t) * 8.0).min(1.0);
+                        [p[0] - dy / len * off, p[1] + dx / len * off]
+                    })
+                    .collect();
+                let whole: Vec<Xy> = [&w[..1], &bent, &w[1..]].concat();
+                let fine = |l: &[Xy]| {
+                    self.measure(l)
+                        .map_or((9e9, 9e9), |s| (s.water_km, s.steep_km))
+                };
+                let (a, b) = (fine(w), fine(&whole));
+                if b.0 <= a.0 && b.1 <= a.1 {
+                    out.extend(bent);
+                }
+            }
+            out.push(w[1]);
+        }
+        out
+    }
+
+    /// One search from a to b (A* on a grid with sixteen directions).
+    fn leg(&self, mode: Mode, a: Xy, b: Xy) -> Option<Vec<Xy>> {
+        const STEPS: [(i64, i64); 16] = [
+            (1, 0),
+            (-1, 0),
+            (0, 1),
+            (0, -1),
+            (1, 1),
+            (1, -1),
+            (-1, 1),
+            (-1, -1),
+            (2, 1),
+            (2, -1),
+            (-2, 1),
+            (-2, -1),
+            (1, 2),
+            (1, -2),
+            (-1, 2),
+            (-1, -2),
+        ];
+        let w = self.window(a, b, mode);
+        let res = self.s.res * w.n as f64;
+        let cell = |p: Xy| -> (i64, i64) {
+            (
+                (libm::floor((p[0] - self.s.x0) / res) as i64 - w.c0).clamp(0, w.cols - 1),
+                (libm::floor((self.s.y1 - p[1]) / res) as i64 - w.r0).clamp(0, w.rows - 1),
+            )
+        };
+        let (start, goal) = (cell(a), cell(b));
+        let index = |(c, r): (i64, i64)| (r * w.cols + c) as usize;
+        // Harbours lie on cells of either kind, and some, like Rome, a day up a river. So the ends are forgiving, at a price.
+        let near_end = |(c, r): (i64, i64)| {
+            let d = |(x, y): (i64, i64)| {
+                libm::sqrt(((c - x) * (c - x) + (r - y) * (r - y)) as f64) * res
+            };
+            d(start).min(d(goal)) < if mode == Mode::Sea { 30_000.0 } else { 2500.0 }
+        };
+        let price = |from: usize, to: usize, at: (i64, i64), run: f64| -> f64 {
+            let k = w.kind[to];
+            let dry = k & SURFACE == LAND;
+            if mode == Mode::Sea {
+                if k & SURFACE != SEA {
+                    return if near_end(at) { 8.0 } else { f64::INFINITY };
+                }
+                // Ships kept the coast in sight, but clear of it.
+                return match f64::from(w.offshore[to]) {
+                    d if d < 4.0 => 2.0,
+                    d if d < 45.0 => 1.0,
+                    d => 1.0 + ((d - 45.0) / 60.0).min(1.5),
+                };
+            }
+            if !dry {
+                return if near_end(at) { 12.0 } else { f64::INFINITY };
+            }
+            let h = f64::from(w.height[to]);
+            let slope = (h - f64::from(w.height[from])) / run;
+            let mut f = libm::exp(3.5 * (libm::fabs(slope + 0.03) - 0.03));
+            if slope.abs() > 0.14 {
+                f *= 1.0 + (slope.abs() - 0.14) * 30.0;
+            }
+            if k & RUGGED != 0 && k & KNOWN == 0 {
+                f *= 2.5;
+            }
+            if k & RIVER != 0 && k & RUGGED == 0 {
+                f *= 2.5;
+            }
+            if h > 1900.0 {
+                f *= 1.0 + (h - 1900.0) / 1200.0;
+            }
+            if k & RUGGED == 0 {
+                // On open ground people go from settlement to settlement, and along streams. Where there is nothing
+                // at all, the way wanders a little: a ruled line would look like knowledge that nobody has.
+                if k & KNOWN != 0 {
+                    f *= 0.86;
+                }
+                let p = [
+                    self.s.x0 + (at.0 + w.c0) as f64 * res,
+                    self.s.y1 - (at.1 + w.r0) as f64 * res,
+                ];
+                f *= 1.0
+                    + 0.3 * f64::from(noise(p, 12_000.0, 51))
+                    + 0.12 * f64::from(noise(p, 4000.0, 52));
+            }
+            if k & ROAD != 0 {
+                f *= 0.6;
+            }
+            f
+        };
+        // No step can cost less than this for each metre.
+        let least = if mode == Mode::Sea { 1.0 } else { 0.29 };
+        let guess = |(c, r): (i64, i64)| {
+            libm::sqrt(((c - goal.0) * (c - goal.0) + (r - goal.1) * (r - goal.1)) as f64)
+                * res
+                * least
+        };
+        let mut cost = vec![f64::INFINITY; (w.cols * w.rows) as usize];
+        let mut came = vec![u32::MAX; cost.len()];
+        let mut open = BinaryHeap::new();
+        let key = |v: f64, i: usize| Reverse(((v * 16.0) as u64, i as u32));
+        cost[index(start)] = 0.0;
+        open.push(key(guess(start), index(start)));
+        while let Some(Reverse((k, i))) = open.pop() {
+            let i = i as usize;
+            let here = (i as i64 % w.cols, i as i64 / w.cols);
+            if here == goal {
+                break;
+            }
+            if k > ((cost[i] + guess(here)) * 16.0) as u64 {
+                continue; // a cheaper way here was found since
+            }
+            for (dc, dr) in STEPS {
+                let to = (here.0 + dc, here.1 + dr);
+                if to.0 < 0 || to.1 < 0 || to.0 >= w.cols || to.1 >= w.rows {
+                    continue;
+                }
+                let (j, run) = (index(to), libm::sqrt((dc * dc + dr * dr) as f64) * res);
+                let mut p = price(i, j, to, run);
+                // A long step must not jump over a cell that could not be entered.
+                if dc.abs() + dr.abs() == 3 {
+                    let (hc, hr) = (dc / 2, dr / 2);
+                    for mid in [(here.0 + hc, here.1 + hr), (to.0 - hc, to.1 - hr)] {
+                        p = p.max(price(i, index(mid), mid, run));
+                    }
+                }
+                let c = cost[i] + p * run;
+                if c < cost[j] {
+                    cost[j] = c;
+                    came[j] = i as u32;
+                    open.push(key(c + guess(to), j));
+                }
+            }
+        }
+        if !cost[index(goal)].is_finite() {
+            return None;
+        }
+        let mut path = vec![b];
+        let mut i = index(goal);
+        while came[i] != u32::MAX {
+            i = came[i] as usize;
+            let (c, r) = (i as i64 % w.cols + w.c0, i as i64 / w.cols + w.r0);
+            path.push([
+                self.s.x0 + (c as f64 + 0.5) * res,
+                self.s.y1 - (r as f64 + 0.5) * res,
+            ]);
+        }
+        *path.last_mut()? = a;
+        path.reverse();
+        Some(path)
+    }
+
+    pub fn survey(&self, path: &[LonLat]) -> Result<Survey, String> {
+        let pts: Vec<Xy> = path.iter().map(|p| self.proj.forward(*p)).collect();
+        self.measure(&pts)
+            .ok_or_else(|| "part of this line is not on the map".into())
+    }
+
+    fn measure(&self, pts: &[Xy]) -> Option<Survey> {
+        let mut s = Survey::default();
+        if pts.len() < 2 {
+            return Some(s);
+        }
+        let place = |p: Xy| Some(self.proj.inverse(p).map(|v| libm::round(v * 1e4) / 1e4));
+        let step = self.s.res / 2.0;
+        // Evenly spaced samples along the whole line: position, height, surface.
+        let mut walk: Vec<(Xy, f64, u8)> = Vec::new();
+        let mut straight = (0.0, pts[0]);
+        for w in pts.windows(2) {
+            let (dx, dy) = (w[1][0] - w[0][0], w[1][1] - w[0][1]);
+            let len = libm::sqrt(dx * dx + dy * dy);
+            let true_len = len / self.proj.scale(self.proj.inverse(w[0])[1]);
+            s.km += true_len / 1000.0;
+            if true_len > straight.0 {
+                straight = (true_len, [w[0][0] + dx / 2.0, w[0][1] + dy / 2.0]);
+            }
+            let n = libm::ceil(len / step).max(1.0);
+            for i in 0..n as usize {
+                let p = [w[0][0] + dx * i as f64 / n, w[0][1] + dy * i as f64 / n];
+                let (h, k) = self.at(p)?;
+                walk.push((p, h, k & SURFACE));
+            }
+        }
+        let (h, k) = self.at(pts[pts.len() - 1])?;
+        walk.push((pts[pts.len() - 1], h, k & SURFACE));
+        (s.straight_km, s.straight_at) = (straight.0 / 1000.0, place(straight.1));
+        let each = s.km / walk.len() as f64;
+        let (mut run, mut longest) = (0usize, (0usize, 0usize));
+        for (i, (_, h, k)) in walk.iter().enumerate() {
+            s.highest_m = s.highest_m.max(*h);
+            if *k == LAND {
+                s.land_km += each;
+                run = 0;
+            } else {
+                s.water_km += each;
+                run += 1;
+                if run > longest.0 {
+                    longest = (run, i - run / 2);
+                }
+            }
+            debug_assert!(*k == SEA || *k == LAND || *k == LAKE);
+        }
+        if longest.0 > 0 {
+            s.water_at = place(walk[longest.1].0);
+        }
+        // Heights over a kilometre at a time, because the grid itself is half a kilometre wide.
+        let km = libm::round(1.0 / each.max(1e-6)).max(1.0) as usize;
+        let mut worst = 0.0;
+        for i in (0..walk.len().saturating_sub(km)).step_by(km) {
+            let (a, b) = (&walk[i], &walk[i + km]);
+            let rise = b.1 - a.1;
+            s.climb_m += rise.max(0.0);
+            if a.2 == LAND && b.2 == LAND && rise.abs() > 200.0 {
+                s.steep_km += 1.0;
+                if rise.abs() > worst {
+                    worst = rise.abs();
+                    s.steep_at = place(a.0);
+                }
+            }
+        }
+        Some(s)
+    }
+}
+
+/// A named town may lie a little way off the road. Going there and back would draw a blind spur, so the line
+/// passes by instead. Where the way back is long, it was a real visit, and stays.
+fn cut_spur(before: &mut Vec<Xy>, after: &mut Vec<Xy>) {
+    const LONGEST: f64 = 13_000.0;
+    let d =
+        |a: Xy, b: Xy| libm::sqrt((a[0] - b[0]) * (a[0] - b[0]) + (a[1] - b[1]) * (a[1] - b[1]));
+    let via = after[0];
+    let near = |l: &mut dyn Iterator<Item = Xy>| l.take_while(|p| d(*p, via) < LONGEST).count();
+    let (n, m) = (
+        near(&mut before.iter().rev().copied()),
+        near(&mut after.iter().copied()),
+    );
+    // The pair of points on the two ways that are side by side, and farthest from the town.
+    let mut best = (1500.0, 0, 0);
+    for i in 0..n {
+        for (j, q) in after.iter().enumerate().take(m) {
+            let p = before[before.len() - 1 - i];
+            if d(p, *q) < 750.0 && d(p, via) > best.0 {
+                best = (d(p, via), i, j);
+            }
+        }
+    }
+    if best.1 > 0 {
+        before.truncate(before.len() - best.1);
+        after.drain(..best.2);
+        after.insert(0, before[before.len() - 1]);
+    }
+}
+
+/// Distance in kilometres from each cell to the nearest land.
+fn offshore(kind: &[u8], cols: usize, cell_km: f32) -> Vec<f32> {
+    let rows = kind.len() / cols;
+    let mut d: Vec<f32> = kind
+        .iter()
+        .map(|k| {
+            if k & SURFACE == SEA {
+                f32::INFINITY
+            } else {
+                0.0
+            }
+        })
+        .collect();
+    let at = |d: &[f32], c: i64, r: i64| -> f32 {
+        if c < 0 || r < 0 || c >= cols as i64 || r >= rows as i64 {
+            f32::INFINITY
+        } else {
+            d[r as usize * cols + c as usize]
+        }
+    };
+    // Two sweeps, each passing distances on to the cells after it.
+    for forward in [true, false] {
+        for k in 0..kind.len() {
+            let i = if forward { k } else { kind.len() - 1 - k };
+            let (c, r) = ((i % cols) as i64, (i / cols) as i64);
+            let s = if forward { -1 } else { 1 };
+            let best = [(s, 0, 1.0), (0, s, 1.0), (s, s, 1.414), (-s, s, 1.414)]
+                .iter()
+                .map(|(dc, dr, w)| at(&d, c + dc, r + dr) + w * cell_km)
+                .fold(d[i], f32::min);
+            d[i] = best;
+        }
+    }
+    d
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A plain 60 km wide with a ridge across it. The ridge has one low gap, near its northern end, and a lake lies in the south.
+    fn land() -> Travel {
+        let (cols, rows) = (120, 120);
+        let s = Shape {
+            x0: 0.0,
+            y1: 60_000.0,
+            res: RES,
+            cols,
+            rows,
+        };
+        let (mut height, mut kind) = (vec![to_units(100.0); cols * rows], vec![LAND; cols * rows]);
+        for r in 0..rows {
+            for c in 0..cols {
+                let i = r * cols + c;
+                let off = (c as f64 - 60.0).abs();
+                let gap = (18..24).contains(&r);
+                if off < 8.0 && !gap {
+                    height[i] = to_units(100.0 + (8.0 - off) * 160.0);
+                    kind[i] |= RUGGED;
+                }
+                if r > 80 && (20..40).contains(&c) {
+                    kind[i] = LAKE;
+                }
+            }
+        }
+        Travel {
+            s,
+            height,
+            kind,
+            proj: Lcc::theatre(),
+        }
+    }
+
+    fn ll(t: &Travel, x: f64, y: f64) -> LonLat {
+        t.proj.inverse([x, y])
+    }
+
+    #[test]
+    fn a_march_goes_round_by_the_gap_and_round_the_lake() {
+        let t = land();
+        let path = t
+            .find(
+                Mode::Land,
+                &[ll(&t, 10_000.0, 30_000.0), ll(&t, 50_000.0, 30_000.0)],
+            )
+            .unwrap();
+        let s = t.survey(&path).unwrap();
+        assert!(s.highest_m < 250.0 && s.steep_km == 0.0, "{s:?}");
+        let direct = t.survey(&[path[0], path[path.len() - 1]]).unwrap();
+        assert!(
+            direct.highest_m > 1000.0 && direct.steep_km > 3.0,
+            "{direct:?}"
+        );
+        let round = t
+            .find(
+                Mode::Land,
+                &[ll(&t, 5000.0, 12_000.0), ll(&t, 25_000.0, 12_000.0)],
+            )
+            .unwrap();
+        assert_eq!(t.survey(&round).unwrap().water_km, 0.0);
+        assert!(
+            t.survey(&[round[0], round[round.len() - 1]])
+                .unwrap()
+                .water_km
+                > 8.0
+        );
+    }
+
+    #[test]
+    fn a_road_attracts_a_march_and_a_bad_request_is_explained() {
+        let mut t = land();
+        let ends = [ll(&t, 3000.0, 55_000.0), ll(&t, 22_000.0, 55_000.0)];
+        let road = [ends[0], ll(&t, 12_000.0, 50_000.0), ends[1]];
+        let low = |t: &Travel| {
+            t.find(Mode::Land, &ends)
+                .unwrap()
+                .iter()
+                .map(|p| t.proj.forward(*p)[1])
+                .fold(f64::MAX, f64::min)
+        };
+        assert!(low(&t) > 52_000.0);
+        t.add_road(&road);
+        assert!(low(&t) < 51_000.0);
+        assert!(t
+            .find(Mode::Land, &ends[..1])
+            .unwrap_err()
+            .contains("two points"));
+        assert!(t
+            .find(Mode::Land, &[ends[0], [60.0, 10.0]])
+            .unwrap_err()
+            .contains("point 2 is not on the map"));
+        let far = [ll(&t, 2000.0, 2000.0), ll(&t, 58_000.0, 58_000.0)];
+        assert!(t
+            .find(Mode::Sea, &far)
+            .unwrap_err()
+            .contains("no way by sea"));
+    }
+
+    #[test]
+    fn a_town_beside_the_way_does_not_leave_a_spur() {
+        let t = land();
+        let (a, b) = (ll(&t, 3000.0, 30_000.0), ll(&t, 27_000.0, 30_000.0));
+        let far = |town: LonLat| {
+            let path = t.find(Mode::Land, &[a, town, b]).unwrap();
+            path.iter()
+                .map(|p| t.proj.forward(*p)[1])
+                .fold(f64::MIN, f64::max)
+        };
+        // Steep ground on both sides of a narrow way up to the town would force the same road back.
+        let mut t2 = land();
+        for r in 40..59 {
+            for c in 0..120 {
+                if c != 30 {
+                    t2.kind[r * 120 + c] = LAKE;
+                }
+            }
+        }
+        let path = t2
+            .find(Mode::Land, &[a, ll(&t2, 15_250.0, 38_000.0), b])
+            .unwrap();
+        let top = path
+            .iter()
+            .map(|p| t2.proj.forward(*p)[1])
+            .fold(f64::MIN, f64::max);
+        assert!(top < 33_500.0, "went up the spur to {top}");
+        // An open detour that does not come back the same way is kept.
+        assert!(far(ll(&t, 15_000.0, 50_000.0)) > 48_000.0);
+    }
+
+    #[test]
+    fn the_grid_survives_being_written_and_read() {
+        let t = land();
+        let u = Travel::decode(&t.encode()).unwrap();
+        assert!(t.s == u.s && t.height == u.height && t.kind == u.kind);
+    }
+}

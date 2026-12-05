@@ -1,0 +1,272 @@
+/** Map styles. The relief tiles hold only light, height and contours, so a style is just the data below. */
+
+export type StyleId = "fresco" | "staff" | "command";
+type Rgb = [number, number, number];
+
+export interface Lettering {
+  /** Font family for towns and battles, and for regions, rivers and seas. */
+  place: string;
+  area: string;
+  /** Small text on the map: heights and degrees. */
+  small: string;
+  upper: boolean;
+  /** Enlarges or shrinks all lettering, because these families differ in size. */
+  size: number;
+}
+
+export interface MapStyle {
+  name: string;
+  sea: string;
+  /** Land without relief, and the surround beyond the sheet. */
+  land: string;
+  outside: string;
+  shore: string;
+  shoreWidth: number;
+  /** Colours of the lines that follow the shore on the water side, nearest first; or a soft glow. */
+  water: { lines: string[] } | { glow: string };
+  river: string;
+  ink: string;
+  halo: string;
+  seaHalo: string;
+  seaText: string;
+  riverText: string;
+  regionText: string;
+  heightText: string;
+  battle: string;
+  town: string;
+  /** Land colour by height in metres. */
+  tints: [number, string][];
+  /** How strongly slopes are darkened and lightened, and the colour of deep shadow. */
+  shadow: number;
+  light: number;
+  shade: Rgb;
+  contour: { colour: Rgb; alpha: number } | undefined;
+  graticule: string;
+  /** A square grid every so many kilometres, in place of curved degree lines. */
+  kilometres: boolean;
+  /** Uneven plaster. */
+  plaster: boolean;
+  text: Lettering;
+  /** Army colours by side, and the outline that lifts blocks off the map. */
+  sides: Record<string, string>;
+  blockEdge: string;
+  blockText: string;
+  /** Ground of information cards. */
+  card: string;
+  /** Colours for what stands on a stage. */
+  paint: Paint;
+}
+
+export interface Paint {
+  leaf: string;
+  leafLit: string;
+  leafDark: string;
+  olive: string;
+  oliveLit: string;
+  trunk: string;
+  reed: string;
+  shadow: string;
+  field: string;
+  furrow: string;
+  track: string;
+  water: string;
+  wall: string;
+  wallDark: string;
+  roof: string;
+  roofDark: string;
+  canvas: string;
+  smoke: string;
+  burnt: string;
+}
+
+export const STYLES: Record<StyleId, MapStyle> = {
+  fresco: {
+    name: "Roman fresco",
+    sea: "#8fa99c",
+    land: "#dcc08a",
+    outside: "#4a2a1d",
+    shore: "#43251a",
+    shoreWidth: 1.5,
+    water: { lines: ["#6c8b80", "#789589", "#839e92"] },
+    river: "#42706f",
+    ink: "#321911",
+    halo: "rgba(240, 222, 178, 0.85)",
+    seaHalo: "rgba(143, 169, 156, 0.7)",
+    seaText: "#28504b",
+    riverText: "#245653",
+    regionText: "#6b2011",
+    heightText: "#4a2416",
+    battle: "#8c1b12",
+    town: "#f6e6bd",
+    tints: [[0, "#d8c291"], [250, "#dcbc82"], [700, "#d2a86c"], [1300, "#bf8c58"], [2000, "#a57049"], [2700, "#c0a07a"], [3500, "#f1e5c8"]],
+    shadow: 0.78,
+    light: 0.62,
+    shade: [52, 22, 14],
+    contour: undefined,
+    graticule: "rgba(74, 34, 20, 0.3)",
+    kilometres: false,
+    plaster: true,
+    text: { place: "Cinzel", area: "Cinzel", small: '"Alegreya Sans"', upper: false, size: 0.93 },
+    sides: { carthage: "#8f1f14", rome: "#23506b", other: "#6d5a2c" },
+    blockEdge: "#f4e6c4",
+    blockText: "#f8ecd0",
+    card: "#f3e6c6",
+    paint: { leaf: "#6f7a3e", leafLit: "#939a56", leafDark: "#4c5a30", olive: "#87905f", oliveLit: "#a9ad7c", trunk: "#5a3822", reed: "#8b8a45", shadow: "rgba(58, 28, 16, 0.3)", field: "#cfa75a", furrow: "rgba(120, 78, 34, 0.35)", track: "#ead3a0", water: "#7f9f95", wall: "#e8d3a6", wallDark: "#b9925f", roof: "#b0502f", roofDark: "#84351f", canvas: "#efe0b8", smoke: "70, 48, 38", burnt: "#3f2a20" },
+  },
+  staff: {
+    name: "Staff map",
+    sea: "#cfdbe0",
+    land: "#ebe9df",
+    outside: "#59666c",
+    shore: "#2b3a42",
+    shoreWidth: 1,
+    water: { lines: ["#a3b7c1", "#b4c5cd", "#c2d0d6"] },
+    river: "#5585a2",
+    ink: "#191b1c",
+    halo: "rgba(244, 243, 236, 0.9)",
+    seaHalo: "rgba(207, 219, 224, 0.7)",
+    seaText: "#3f6274",
+    riverText: "#2f6484",
+    regionText: "rgba(52, 52, 48, 0.85)",
+    heightText: "#5a3c22",
+    battle: "#a81e16",
+    town: "#ffffff",
+    tints: [[0, "#eeece2"], [600, "#e7e3d5"], [1500, "#dad3c1"], [2500, "#d3cbbb"], [3500, "#f2f0ea"]],
+    shadow: 0.62,
+    light: 0.6,
+    shade: [58, 52, 50],
+    contour: { colour: [138, 98, 62], alpha: 0.42 },
+    graticule: "rgba(30, 40, 46, 0.3)",
+    kilometres: false,
+    plaster: false,
+    text: { place: '"Old Standard TT"', area: '"Old Standard TT"', small: '"Old Standard TT"', upper: false, size: 1.02 },
+    sides: { carthage: "#b3261e", rome: "#1f4e8c", other: "#5d5d55" },
+    blockEdge: "#ffffff",
+    blockText: "#ffffff",
+    card: "#f6f5ef",
+    paint: { leaf: "#7f9a78", leafLit: "#a3b89a", leafDark: "#5c7658", olive: "#95a68c", oliveLit: "#b6c2ad", trunk: "#5f5348", reed: "#8d9c6b", shadow: "rgba(40, 40, 40, 0.2)", field: "#e2dcbe", furrow: "rgba(120, 110, 80, 0.35)", track: "#ffffff", water: "#b3cad6", wall: "#f5f3ea", wallDark: "#b5b0a2", roof: "#6b6b68", roofDark: "#454543", canvas: "#ffffff", smoke: "70, 70, 70", burnt: "#3a3a38" },
+  },
+  command: {
+    name: "Command table",
+    sea: "#101a20",
+    land: "#2c383b",
+    outside: "#080d10",
+    shore: "#7fa0ad",
+    shoreWidth: 1,
+    water: { glow: "rgba(96, 140, 158, 0.13)" },
+    river: "#41697d",
+    ink: "#eaefed",
+    halo: "rgba(12, 20, 25, 0.88)",
+    seaHalo: "rgba(16, 26, 32, 0.7)",
+    seaText: "#6b8f9e",
+    riverText: "#7fb0c6",
+    regionText: "rgba(190, 202, 200, 0.72)",
+    heightText: "#d9c9a8",
+    battle: "#ffcf47",
+    town: "#101a20",
+    tints: [[0, "#28353a"], [500, "#323f41"], [1400, "#4b5050"], [2600, "#73726f"], [3500, "#a3a19b"]],
+    shadow: 0.95,
+    light: 0.34,
+    shade: [6, 10, 14],
+    contour: { colour: [140, 160, 160], alpha: 0.13 },
+    graticule: "rgba(122, 160, 174, 0.26)",
+    kilometres: true,
+    plaster: false,
+    text: { place: '"Barlow Condensed"', area: '"Barlow Condensed"', small: '"Barlow Condensed"', upper: true, size: 1.03 },
+    sides: { carthage: "#e5432c", rome: "#3d97dd", other: "#a79a63" },
+    blockEdge: "#0b1115",
+    blockText: "#ffffff",
+    card: "#16222a",
+    paint: { leaf: "#33524a", leafLit: "#47695d", leafDark: "#223a35", olive: "#455c54", oliveLit: "#5b736a", trunk: "#2b2a26", reed: "#4d5f48", shadow: "rgba(0, 0, 0, 0.4)", field: "#3c4339", furrow: "rgba(150, 160, 130, 0.18)", track: "#5b6466", water: "#1c3a4a", wall: "#7f8a8a", wallDark: "#4d5858", roof: "#59504a", roofDark: "#3a3430", canvas: "#8d979a", smoke: "150, 160, 165", burnt: "#1c1a19" },
+  },
+};
+
+export const rgb = (hex: string): Rgb => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)) as Rgb;
+
+/** Every font a style draws with, so they can be loaded before the first picture. */
+export function fonts(t: Lettering): string[] {
+  return [`500 16px ${t.place}`, `700 16px ${t.place}`, `700 16px ${t.area}`, `500 13px ${t.small}`, "italic 16px Alegreya"];
+}
+
+/** Colours for every pair of light and height, as packed RGBA. */
+function palette(s: MapStyle, flat: number, top: number): Uint32Array {
+  const out = new Uint32Array(65536);
+  const stops = s.tints.map(([h, c]) => [h, rgb(c)] as const);
+  for (let g = 0; g < 256; g++) {
+    const h = (g / 255) ** 2 * top;
+    let k = stops.findIndex((t) => t[0] > h);
+    if (k < 0) k = stops.length - 1;
+    const [h0, c0] = stops[Math.max(0, k - 1)]!;
+    const [h1, c1] = stops[k]!;
+    const f = h1 > h0 ? Math.min(1, Math.max(0, (h - h0) / (h1 - h0))) : 0;
+    const base = c0.map((v, i) => v + f * (c1[i]! - v));
+    for (let r = 0; r < 256; r++) {
+      const lit = r / flat;
+      const dark = lit < 1 ? Math.min(1, (1 - lit) * s.shadow) : 0;
+      const bright = lit > 1 ? Math.min(0.75, (lit - 1) * 1.6 * s.light) : 0;
+      const [a, b, c] = base.map((v, i) => Math.round(dark ? v + (s.shade[i]! - v) * dark : v + (255 - v) * bright));
+      out[(g << 8) | r] = (255 << 24) | (c! << 16) | (b! << 8) | a!;
+    }
+  }
+  return out;
+}
+
+/** Paints one neutral relief tile in a style. */
+export function painter(s: MapStyle, flat: number, top: number): (tile: ImageBitmap) => Promise<ImageBitmap> {
+  const colours = palette(s, flat, top);
+  const canvas = document.createElement("canvas");
+  const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
+  return (tile) => {
+    canvas.width = tile.width;
+    canvas.height = tile.height;
+    ctx.drawImage(tile, 0, 0);
+    const image = ctx.getImageData(0, 0, tile.width, tile.height);
+    const px = new Uint32Array(image.data.buffer);
+    for (let i = 0; i < px.length; i++) {
+      const v = px[i]!;
+      let c = colours[v & 0xffff]!;
+      const line = (v >>> 16) & 0xff;
+      if (line && s.contour) {
+        const a = (line / 255) * s.contour.alpha;
+        const [r, g, b] = s.contour.colour;
+        const mix = (from: number, to: number) => Math.round(from + (to - from) * a);
+        c = (255 << 24) | (mix((c >>> 16) & 255, b) << 16) | (mix((c >>> 8) & 255, g) << 8) | mix(c & 255, r);
+      }
+      px[i] = c;
+    }
+    return createImageBitmap(image, { colorSpaceConversion: "none" });
+  };
+}
+
+/** A repeating square of blotchy, slightly speckled plaster, drawn over the map by multiplication. */
+export function plaster(): HTMLCanvasElement {
+  const n = 512;
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = n;
+  const ctx = canvas.getContext("2d")!;
+  const image = ctx.createImageData(n, n);
+  const hash = (x: number, y: number, k: number) => {
+    let h = Math.imul(x, 0x9e3779b1) ^ Math.imul(y, 0x85ebca77) ^ Math.imul(k, 0xc2b2ae3d);
+    h = Math.imul(h ^ (h >>> 15), 0x2c1b3c6d);
+    h = Math.imul(h ^ (h >>> 12), 0x297a2d39);
+    return ((h ^ (h >>> 15)) >>> 0) / 2 ** 32;
+  };
+  const blur = (x: number, y: number, cells: number, k: number) => {
+    const [u, v] = [(x / n) * cells, (y / n) * cells];
+    const [c, r] = [Math.floor(u), Math.floor(v)];
+    const ease = (t: number) => t * t * (3 - 2 * t);
+    const [a, b] = [ease(u - c), ease(v - r)];
+    const at = (i: number, j: number) => hash((c + i) % cells, (r + j) % cells, k);
+    return (at(0, 0) * (1 - a) + at(1, 0) * a) * (1 - b) + (at(0, 1) * (1 - a) + at(1, 1) * a) * b;
+  };
+  for (let y = 0; y < n; y++) {
+    for (let x = 0; x < n; x++) {
+      const v = 0.5 * blur(x, y, 5, 1) + 0.3 * blur(x, y, 14, 2) + 0.2 * blur(x, y, 48, 3);
+      const speck = hash(x, y, 4) > 0.992 ? 0.06 : 0;
+      const lightness = 1 - 0.2 * Math.max(0, 0.62 - v) - speck - 0.025 * hash(x, y, 5);
+      image.data.set([255 * lightness, 253 * lightness, 248 * lightness, 255], (y * n + x) * 4);
+    }
+  }
+  ctx.putImageData(image, 0, 0);
+  return canvas;
+}

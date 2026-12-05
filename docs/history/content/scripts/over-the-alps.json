@@ -1,0 +1,107 @@
+{
+  "title": "Over the Alps",
+  "tone": "dramatic",
+  "words_per_minute": 150,
+  "beats": [
+    {
+      "id": "opening",
+      "text": "It is one of the most famous marches in history. And nobody knows which way it went.",
+      "see": "Only the Alps, with everything around them dark. A question mark",
+      "facts": ["pass-unknown"],
+      "pause": 1
+    },
+    {
+      "id": "rome",
+      "text": "218 BC. Rome plans to fight in Spain and in Africa.",
+      "see": "The whole western sea, from Spain to Rome",
+      "facts": ["rome-plans"]
+    },
+    {
+      "id": "plan",
+      "text": "Hannibal takes the war to Italy instead, by land.",
+      "see": "An arrow draws itself along the coast and over the mountains",
+      "facts": ["hannibal-sets-out"]
+    },
+    {
+      "id": "army",
+      "text": "Polybius gives him 102,000 men. Many he leaves in Spain, or sends home.",
+      "see": "Close to Hannibal, as he sets out. The number on the card begins to fall",
+      "facts": ["army-at-the-start", "men-left-in-spain"]
+    },
+    {
+      "id": "fewer",
+      "text": "At the Rhône, about 46,000 are left, and 37 elephants.",
+      "see": "The river, and the army waiting at it",
+      "facts": ["army-at-the-rhone", "elephants-at-the-rhone"]
+    },
+    {
+      "id": "late",
+      "text": "It is late in the year, and the Alps are still ahead.",
+      "see": "The camera lifts its eyes from the river to the mountains",
+      "facts": ["late-in-the-year"],
+      "pause": 1
+    },
+    {
+      "id": "which",
+      "text": "But where did he cross? Polybius never names the pass. Livy says that writers argued about it.",
+      "see": "One way after another draws itself over the mountains",
+      "facts": ["pass-unknown"]
+    },
+    {
+      "id": "theory",
+      "text": "We follow one of four theories, over the Col Clapier.",
+      "see": "One way stays, and the others fade",
+      "without_fact": "guess"
+    },
+    {
+      "id": "ambush",
+      "text": "In a narrow pass, the Allobroges strike from the heights. Frightened animals push one another over the edge.",
+      "see": "Danger. Close, and the valley walls close in",
+      "facts": ["allobroges-attack"]
+    },
+    {
+      "id": "stones",
+      "text": "Higher up, men who came as friends roll stones onto the column.",
+      "see": "Closer still",
+      "facts": ["stones-from-above"],
+      "pause": 1
+    },
+    {
+      "id": "top",
+      "text": "At the top lies snow. Hannibal shows his men the plain below, and points towards Rome.",
+      "see": "Storm, then a first light from the side of Italy",
+      "facts": ["late-in-the-year", "italy-from-the-top"],
+      "pause": 1.2
+    },
+    {
+      "id": "down",
+      "text": "The way down costs almost as many men as the way up. The enemy now is the ground, and the snow.",
+      "see": "The number on the card goes on falling",
+      "facts": ["losses-on-the-descent"]
+    },
+    {
+      "id": "arrive",
+      "text": "26,000 reach the plain. Hannibal himself left us that number.",
+      "see": "Relief. The wide, warm plain",
+      "facts": ["hannibal-arrives"]
+    },
+    {
+      "id": "share",
+      "text": "Of ten men who crossed the Rhône, not quite six are left.",
+      "see": "The army, small in the plain",
+      "facts": ["army-at-the-rhone", "hannibal-arrives"],
+      "out_of_time": true,
+      "pause": 1.2
+    },
+    {
+      "id": "end",
+      "text": "Before the year is out, they beat a Roman army. And we still cannot say which way they came.",
+      "see": "Back up, until all of the Alps are in view, and the four ways with them",
+      "facts": ["trebia-won", "pass-unknown"],
+      "out_of_time": true,
+      "pause": 2
+    }
+  ],
+  "note": "Rewritten from the facts. Everything is from memory until the sources are here.",
+  "status": "from memory"
+}

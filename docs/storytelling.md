@@ -1,0 +1,65 @@
+# Storytelling
+
+How a video is told. These are guidelines, to be corrected after each video.
+
+## What keeps viewers watching
+
+- Open with a question or a danger, not with a map of everything.
+- Show one new thing at a time, and let something change every few seconds.
+- Move the camera for a reason: to follow, to reveal, to compare.
+- Give numbers a picture. "One man in three" says more than a figure.
+- Let light and weather say what words need not. [The plan](history/plan.md#36-moods) lists the moods. Use one at a time, and let most of a video do without, or they wear out.
+- Say openly what nobody knows. The argument about the pass is a story in itself.
+
+## Script first
+
+Write what is said before building what is seen. The owner approves the script, then the storyboard, then the scene.
+
+A script is a row of **beats**. A beat is one thought: one or two sentences, and one thing to look at. For each, write down:
+
+1. **What is said.**
+2. **What it rests on:** the facts, or that it is a guess, a question or a transition.
+3. **What the viewer should see or feel.** How the camera does it is decided in the scene.
+
+The videos are narrated in German. German words are longer, so assume about 130 spoken words a minute until the owner's own recording gives the real pace. A minute of video then has room for roughly 100 to 130 words. (Spoken English runs at about 150.)
+
+## Voice and words on screen
+
+The videos will have a voice, so write for the ear, although for now captions show the script: short sentences, one thought each, and names that can be said aloud. Read every script aloud before it is recorded.
+
+- The voice tells the story. Words on screen only hold what the eye needs: a date, a place, a number, a name.
+- Once there is a voice, never write on screen what is being said at that moment. Subtitles are a separate file, for those who want them.
+- Leave pauses. A picture that changes in silence can be the strongest moment.
+
+The files are described in [scenes.md](scenes.md#scripts-and-times). Write a script in the editor with *Add… → Script*, or as a file. Read it with `./studio script NAME`.
+
+## Tones
+
+The tone changes words, rhythm and what is left out. It never changes a fact, a number or how sure we are.
+
+| Tone | Sounds like | Beware of |
+|---|---|---|
+| **Dramatic** | Short sentences, one person's choice and what it may cost. The outcome is held back | Invented feelings, thoughts and speeches |
+| **Explaining** | A question, the answer step by step, comparisons with things people know | Lists, and too many names at once |
+
+These two are first drafts. A paragraph written by the owner is a better guide than any description, and belongs here as soon as there is one.
+
+## Honest pictures
+
+Pictures claim things too.
+
+- **Weather is a claim.** Snow on the pass needs a fact, as a sentence would. Cold light or dark edges are only a mood, and claim nothing.
+- **A day is a claim.** Show "late October" when nobody recorded the day.
+- **A falling number looks like deaths.** Say when men were sent home or left behind.
+- **An arrow is a plan.** Let it end where the army meant to go, as far as we know.
+
+## Honest wording
+
+| How sure we are | Say something like |
+|---|---|
+| One writer says so | "Polybius says…" |
+| Writers disagree | Give both, or say that they disagree |
+| It is our reconstruction | "He probably…", "The easiest way leads…" |
+| Nobody knows | "Nobody knows…" |
+
+Never put words into someone's mouth. A speech in Livy is Livy's speech.

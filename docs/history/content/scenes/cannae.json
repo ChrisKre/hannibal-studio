@@ -1,0 +1,215 @@
+{
+  "format": 1,
+  "title": "Cannae",
+  "map": "western-mediterranean",
+  "style": "fresco",
+  "seconds": 76,
+  "pace": 60,
+  "status": "from memory",
+  "note": "A staged illustration, not a simulation. The order of events follows the usual reading of Polybius. The side of the river, the frontages and the timings are choices made for this picture. One second shows about one minute.",
+  "sources": ["polybius-3-107", "livy-22-44"],
+  "stage": { "centre": [16.15, 41.295], "size_m": [5200, 4600] },
+  "ground": [
+    {
+      "id": "aufidus",
+      "name": "Aufidus",
+      "kind": "river",
+      "width_m": 45,
+      "path": [
+        [-2649, -306],
+        [-2231, -249],
+        [-1998, -524],
+        [-1793, -463],
+        [-1069, 865],
+        [-556, 1360],
+        [368, 1912],
+        [1118, 2156],
+        [1537, 2220],
+        [1865, 2375]
+      ]
+    },
+    { "id": "road", "kind": "track", "width_m": 8, "path": [[-1500, -2300], [-700, -1350], [500, -1150], [1500, -1250], [2600, -900]] },
+    { "id": "barley", "kind": "field", "area": [[1250, -1150], [1900, -1150], [1950, -760], [1300, -740]] },
+    { "id": "stubble", "kind": "field", "area": [[-250, -1620], [380, -1580], [360, -1240], [-230, -1300]] }
+  ],
+  "plants": [
+    { "id": "reeds", "kind": "reeds", "along": "aufidus", "within_m": 22, "spacing_m": 26 },
+    { "id": "river-oaks", "kind": "oak", "along": "aufidus", "within_m": 130, "spacing_m": 150 },
+    {
+      "id": "olive-grove",
+      "kind": "olive",
+      "area": [[1650, -1900], [2350, -1850], [2300, -1380], [1700, -1400]],
+      "spacing_m": 55,
+      "keep_clear": ["road", "farm"]
+    },
+    {
+      "id": "south-wood",
+      "kind": "oak",
+      "area": [[-2500, -1900], [-1750, -2200], [-1500, -1500], [-2200, -1150]],
+      "spacing_m": 60,
+      "keep_clear": ["road"]
+    },
+    { "id": "east-pines", "kind": "pine", "area": [[2150, 250], [2560, 150], [2560, 800], [2250, 850]], "spacing_m": 70 },
+    {
+      "id": "scrub",
+      "kind": "bush",
+      "area": [[-1500, -1000], [2400, -1050], [2400, -700], [-1500, -650]],
+      "spacing_m": 170,
+      "keep_clear": ["road", "barley"]
+    }
+  ],
+  "buildings": [
+    { "id": "roman-camp", "name": "Roman camp", "kind": "camp", "at": [2050, 1650], "size_m": [620, 620], "facing": 200, "basis": "typical" },
+    { "id": "punic-camp", "name": "Hannibal's camp", "kind": "camp", "at": [-950, -1900], "size_m": [560, 460], "facing": 10, "basis": "typical" },
+    { "id": "farm", "kind": "farmhouse", "at": [1480, -1420], "facing": 20, "basis": "invented" },
+    { "id": "barn", "kind": "house", "at": [1400, -1350], "facing": 110, "basis": "invented" }
+  ],
+  "units": [
+    {
+      "id": "roman-horse",
+      "name": "Roman cavalry",
+      "side": "rome",
+      "kind": "cavalry",
+      "men": 2400,
+      "at": [-780, 720],
+      "facing": 180,
+      "front_m": 480,
+      "depth_m": 45
+    },
+    {
+      "id": "legions",
+      "look": "legion-shields",
+      "name": "Legions and allies",
+      "side": "rome",
+      "kind": "infantry",
+      "men": 70000,
+      "at": [350, 740],
+      "facing": 180,
+      "front_m": 1550,
+      "depth_m": 150
+    },
+    {
+      "id": "allied-horse",
+      "name": "Allied cavalry",
+      "side": "rome",
+      "kind": "cavalry",
+      "men": 3600,
+      "at": [1580, 720],
+      "facing": 180,
+      "front_m": 620,
+      "depth_m": 50
+    },
+    {
+      "id": "hasdrubal",
+      "name": "Hasdrubal's horse",
+      "side": "carthage",
+      "kind": "cavalry",
+      "men": 6500,
+      "at": [-800, -300],
+      "facing": 0,
+      "front_m": 480,
+      "depth_m": 110
+    },
+    {
+      "id": "centre",
+      "name": "Gauls and Spaniards",
+      "side": "carthage",
+      "kind": "infantry",
+      "men": 24000,
+      "at": [350, -330],
+      "facing": 0,
+      "front_m": 1050,
+      "depth_m": 75,
+      "bow_m": 230
+    },
+    {
+      "id": "africans-left",
+      "name": "Africans",
+      "side": "carthage",
+      "kind": "infantry",
+      "men": 5000,
+      "at": [-330, -480],
+      "facing": 0,
+      "front_m": 230,
+      "depth_m": 95
+    },
+    {
+      "id": "africans-right",
+      "name": "Africans",
+      "side": "carthage",
+      "kind": "infantry",
+      "men": 5000,
+      "at": [1030, -480],
+      "facing": 0,
+      "front_m": 230,
+      "depth_m": 95
+    },
+    {
+      "id": "numidians",
+      "name": "Numidians",
+      "side": "carthage",
+      "kind": "light-cavalry",
+      "men": 3500,
+      "at": [1580, -300],
+      "facing": 0,
+      "front_m": 620,
+      "depth_m": 85
+    }
+  ],
+  "events": [
+    { "at": 6, "what": "centre", "do": "move", "path": [[350, 60]], "seconds": 13 },
+    { "at": 6, "what": "legions", "do": "move", "path": [[350, 300]], "seconds": 13 },
+    { "at": 18, "what": "centre", "do": "become", "state": "fighting" },
+    { "at": 18, "what": "legions", "do": "become", "state": "fighting" },
+    { "at": 11, "what": "hasdrubal", "do": "move", "path": [[-790, 590]], "seconds": 9 },
+    { "at": 19, "what": "hasdrubal", "do": "become", "state": "fighting" },
+    { "at": 19, "what": "roman-horse", "do": "become", "state": "fighting" },
+    { "at": 24, "what": "roman-horse", "do": "become", "state": "routed" },
+    { "at": 24, "what": "roman-horse", "do": "move", "path": [[-420, 1180], [300, 1600], [950, 1850]], "seconds": 13 },
+    { "at": 35, "what": "roman-horse", "do": "become", "state": "gone", "seconds": 3 },
+    { "at": 14, "what": "numidians", "do": "move", "path": [[1580, 560]], "seconds": 14 },
+    { "at": 27, "what": "numidians", "do": "become", "state": "fighting" },
+    { "at": 27, "what": "allied-horse", "do": "become", "state": "fighting" },
+    { "at": 22, "what": "centre", "do": "form", "bow_m": -260, "front_m": 900, "seconds": 23 },
+    { "at": 22, "what": "centre", "do": "move", "path": [[350, -190]], "keep_facing": true, "seconds": 23 },
+    { "at": 24, "what": "legions", "do": "form", "front_m": 760, "depth_m": 300, "bow_m": 200, "seconds": 21 },
+    { "at": 24, "what": "legions", "do": "move", "path": [[350, 0]], "seconds": 21 },
+    { "at": 28, "what": "hasdrubal", "do": "move", "path": [[-420, 1000], [500, 1120], [1500, 860]], "facing": 180, "seconds": 14 },
+    { "at": 42, "what": "allied-horse", "do": "become", "state": "routed" },
+    { "at": 42, "what": "allied-horse", "do": "move", "path": [[2050, 640], [2480, 1020]], "seconds": 11 },
+    { "at": 50, "what": "allied-horse", "do": "become", "state": "gone", "seconds": 3 },
+    { "at": 45, "what": "numidians", "do": "move", "path": [[2000, 620], [2350, 900]], "seconds": 12 },
+    { "at": 40, "what": "africans-left", "do": "move", "path": [[-260, -200], [-140, -60]], "facing": 90, "seconds": 10 },
+    { "at": 40, "what": "africans-left", "do": "form", "front_m": 330, "depth_m": 70, "seconds": 10 },
+    { "at": 40, "what": "africans-right", "do": "move", "path": [[960, -200], [840, -60]], "facing": 270, "seconds": 10 },
+    { "at": 40, "what": "africans-right", "do": "form", "front_m": 330, "depth_m": 70, "seconds": 10 },
+    { "at": 50, "what": "africans-left", "do": "become", "state": "fighting" },
+    { "at": 50, "what": "africans-right", "do": "become", "state": "fighting" },
+    { "at": 48, "what": "hasdrubal", "do": "form", "front_m": 720, "depth_m": 75, "bow_m": 150, "seconds": 9 },
+    { "at": 48, "what": "hasdrubal", "do": "move", "path": [[900, 620], [350, 205]], "facing": 180, "seconds": 11 },
+    { "at": 59, "what": "hasdrubal", "do": "become", "state": "fighting" },
+    { "at": 60, "what": "legions", "do": "become", "state": "wavering" }
+  ],
+  "camera": [
+    { "at": 0, "look_at": [350, 150], "width_m": 4300 },
+    { "at": 9, "look_at": [300, 150], "width_m": 3300 },
+    { "at": 20, "look_at": "hasdrubal", "width_m": 1900 },
+    { "at": 34, "look_at": [350, 250], "width_m": 2900 },
+    { "at": 47, "look_at": "centre", "width_m": 2200 },
+    { "at": 62, "look_at": [350, 0], "width_m": 1900 },
+    { "at": 76, "look_at": [350, 100], "width_m": 3600 }
+  ],
+  "captions": [
+    { "at": 1, "seconds": 5, "text": "Cannae, 2 August 216 BC" },
+    { "at": 8, "seconds": 7, "text": "Hannibal's centre bends forward to meet the legions" },
+    { "at": 18, "seconds": 7, "text": "By the river, Hasdrubal breaks the Roman cavalry" },
+    { "at": 30, "seconds": 8, "text": "The centre gives ground, and the legions press into the gap" },
+    { "at": 41, "seconds": 7, "text": "The Africans turn inwards from both sides" },
+    { "at": 52, "seconds": 7, "text": "Hasdrubal strikes from behind" },
+    { "at": 63, "seconds": 6, "text": "The ring is closed" }
+  ],
+  "men_differ": {
+    "rome": "From memory, not compared: about 10,000 Romans were not in the battle line (Polybius 3.117).",
+    "carthage": "From memory, not compared: the light troops, about 6,000 men here, are not shown as a unit."
+  }
+}

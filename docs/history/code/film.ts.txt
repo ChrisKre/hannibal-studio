@@ -1,0 +1,143 @@
+/**
+ * The map as a film needs it: every frame is worked out from the view alone, and nothing jumps by a whole pixel.
+ *
+ * The ground is painted on sheets at fixed scales and fixed spots, and slid under the view at fractions of a pixel.
+ * Between two scales the sheets are blended. Names are drawn afresh in each frame, and fade in and out.
+ */
+import { drawPlaced, type Placed, placeLabels, render, type Sources } from "./render.ts";
+import { STYLES } from "./style.ts";
+import type { Size, View } from "./view.ts";
+
+declare global {
+  interface Window {
+    /** Draws the open scene at a second, once everything it needs has arrived. `./studio film` calls this. */
+    filmFrame(t: number): Promise<HTMLCanvasElement>;
+  }
+}
+
+/** Each scale is this much coarser than the one before. */
+const STEP = 1.25;
+/** Sheets start at multiples of this many of their own pixels, so that a small move needs no new sheet. */
+const GRID = 256;
+/** Enough for a blend of two scales, and for the pair after that. */
+const KEEP = 4;
+/** A name that stops fitting fades over this many seconds, half of them before the moment. */
+const FADE = 0.5;
+const SAMPLES = 9;
+
+/** Chrome moves text up and down by whole pixels only, unless the page leans. This leans it by a third of a pixel at the edges. */
+export const LEAN = 0.0005;
+
+interface Sheet {
+  canvas: HTMLCanvasElement;
+  x: number;
+  y: number;
+  /** Metres per device pixel of the sheet. */
+  res: number;
+}
+
+export class Film {
+  private readonly sheets = new Map<string, Sheet>();
+  private readonly layouts = new Map<string, Placed[]>();
+  private readonly src: Sources;
+  /** Sheets painted so far, to see what a film costs. */
+  painted = 0;
+
+  constructor(src: Sources) {
+    this.src = src;
+  }
+
+  /** Names and places have changed. */
+  forget(): void {
+    this.layouts.clear();
+  }
+
+  /** Paints the ground. Says whether everything it needs is there. */
+  ground(ctx: CanvasRenderingContext2D, view: View, size: Size, dpr: number): boolean {
+    const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+    const e = Math.log(view.mpp) / Math.log(STEP);
+    const k = Math.floor(e);
+    const part = e - k;
+    const w = part * part * (3 - 2 * part);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    // Sheets shrink by a third at most, for which the quick way is good enough, and it is three times as quick.
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "low";
+    let complete = true;
+    // Both sheets are at least as fine as the picture, so nothing is ever enlarged.
+    for (const [scale, alpha] of [[k - 1, 1], [k, w]] as const) {
+      if (alpha < 0.004 || (scale < k && w > 0.996)) continue;
+      const s = this.sheet(scale, view, W, H, dpr);
+      if (!s) {
+        complete = false;
+        continue;
+      }
+      const f = (s.res * dpr) / view.mpp;
+      const x = ((s.x - view.x) / view.mpp) * dpr + W / 2 - (s.canvas.width / 2) * f;
+      const y = ((view.y - s.y) / view.mpp) * dpr + H / 2 - (s.canvas.height / 2) * f;
+      ctx.globalAlpha = alpha;
+      ctx.drawImage(s.canvas, x, y, s.canvas.width * f, s.canvas.height * f);
+    }
+    ctx.globalAlpha = 1;
+    ctx.setTransform(dpr, LEAN * dpr, 0, dpr, 0, -LEAN * dpr * (size.w / 2));
+    return complete;
+  }
+
+  private sheet(k: number, view: View, W: number, H: number, dpr: number): Sheet | undefined {
+    const mpp = STEP ** k;
+    const res = mpp / dpr;
+    const [i, j] = [Math.round(view.x / res / GRID), Math.round(view.y / res / GRID)];
+    const key = [k, i, j, W, H, view.style, [...view.hidden].sort()].join("/");
+    const known = this.sheets.get(key);
+    if (known) {
+      // Keep the ones in use youngest.
+      this.sheets.delete(key);
+      this.sheets.set(key, known);
+      return known;
+    }
+    const even = (v: number) => 2 * Math.ceil((v * STEP * STEP + GRID) / 2 + 2);
+    const old = this.sheets.size >= KEEP ? [...this.sheets.keys()][0]! : undefined;
+    const canvas = (old && this.sheets.get(old)!.canvas) || document.createElement("canvas");
+    if (old) this.sheets.delete(old);
+    [canvas.width, canvas.height] = [even(W), even(H)];
+    const s: Sheet = { canvas, x: i * GRID * res, y: j * GRID * res, res };
+    const c = canvas.getContext("2d")!;
+    const complete = render(c, { ...view, x: s.x, y: s.y, mpp }, { w: canvas.width / dpr, h: canvas.height / dpr }, dpr, this.src);
+    this.painted++;
+    if (!complete) return undefined;
+    this.sheets.set(key, s);
+    return s;
+  }
+
+  /** `mppAt` gives the view's scale some seconds from now, so that fading needs no memory of earlier frames. */
+  names(ctx: CanvasRenderingContext2D, view: View, size: Size, mppAt: (later: number) => number, alpha = 1): void {
+    const shown = new Map<string, { p: Placed; symbol: number; text: number }>();
+    const add = (key: string, p: Placed, what: "symbol" | "text") => {
+      let s = shown.get(key);
+      if (!s) shown.set(key, (s = { p, symbol: 0, text: 0 }));
+      s[what] += 1 / SAMPLES;
+    };
+    for (let n = 0; n < SAMPLES; n++) {
+      for (const p of this.layout(view, mppAt((n / (SAMPLES - 1) - 0.5) * FADE))) {
+        // A name that moves to another side of its sign fades there, while the sign stays.
+        if (p.symbol) add(p.id, p, "symbol");
+        if (p.text) add(`${p.id} ${p.text.dx} ${p.text.dy}`, p, "text");
+      }
+    }
+    const look = STYLES[view.style];
+    for (const { p, symbol, text } of shown.values()) {
+      const [x, y] = [(p.x - view.x) / view.mpp + size.w / 2, (view.y - p.y) / view.mpp + size.h / 2];
+      if (x < -400 || y < -100 || x > size.w + 400 || y > size.h + 100) continue;
+      drawPlaced(ctx, p, x, y, look, { symbol: Math.min(1, symbol) * alpha, text: Math.min(1, text) * alpha });
+    }
+  }
+
+  /** Which names fit, tried at the coarser of the two scales around this one, so that they never touch. */
+  private layout(view: View, mpp: number): Placed[] {
+    const k = Math.ceil(Math.log(mpp) / Math.log(STEP) - 1e-9);
+    const key = [k, view.style, view.modern, [...view.hidden].sort()].join("/");
+    let l = this.layouts.get(key);
+    if (!l) this.layouts.set(key, (l = placeLabels(document.createElement("canvas").getContext("2d")!, { ...view, mpp: STEP ** k }, undefined, this.src.labels)));
+    return l;
+  }
+}

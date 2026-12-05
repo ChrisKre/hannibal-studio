@@ -1,0 +1,267 @@
+/**
+ * Moods: light, weather and focus that tell part of the story. docs/scenes.md describes them.
+ *
+ * Everything follows from the second alone. There is no graphics card to rely on, so the expensive parts are done small:
+ * blur by halving the picture, and clouds and fog at a quarter of its size.
+ */
+import { chance, type MoodNow, type Moment } from "../model/scene.ts";
+import type { Pair } from "../model/schema.ts";
+import type { Place } from "./scene.ts";
+
+type Ctx = CanvasRenderingContext2D;
+
+const scratch: Record<string, Ctx> = {};
+/** A canvas that is kept for the next frame, empty and of this size. */
+function sheet(name: string, w: number, h: number): Ctx {
+  const c = (scratch[name] ??= document.createElement("canvas").getContext("2d")!);
+  if (c.canvas.width !== w || c.canvas.height !== h) [c.canvas.width, c.canvas.height] = [w, h];
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  c.globalCompositeOperation = "source-over";
+  c.globalAlpha = 1;
+  c.clearRect(0, 0, w, h);
+  return c;
+}
+
+const clamp = (t: number) => Math.min(1, Math.max(0, t));
+
+/** A radial gradient whose strength at each distance is a function. The radius counts in pixels. */
+function around(c: Ctx, [x, y]: Pair, reach: number, rgb: string, strength: (r: number) => number): CanvasGradient {
+  const g = c.createRadialGradient(x, y, 0, x, y, reach);
+  const n = 14;
+  for (let i = 0; i <= n; i++) g.addColorStop(i / n, `rgba(${rgb}, ${clamp(strength((i / n) * reach)).toFixed(4)})`);
+  return g;
+}
+
+/** Fills the whole picture in one way of blending. */
+function wash(c: Ctx, how: GlobalCompositeOperation, fill: string, alpha = 1): void {
+  if (alpha <= 0.003) return;
+  c.globalCompositeOperation = how;
+  c.globalAlpha = alpha;
+  c.fillStyle = fill;
+  c.fillRect(0, 0, c.canvas.width, c.canvas.height);
+  c.globalCompositeOperation = "source-over";
+  c.globalAlpha = 1;
+}
+
+/** Soft things are painted at a quarter of the size, and stretched over the picture. */
+const SMALL = 4;
+function small(c: Ctx, how: GlobalCompositeOperation, alpha: number, paint: (s: Ctx, w: number, h: number) => void): void {
+  if (alpha <= 0.003) return;
+  const [w, h] = [Math.ceil(c.canvas.width / SMALL), Math.ceil(c.canvas.height / SMALL)];
+  const s = sheet("small", w, h);
+  s.save();
+  paint(s, w, h);
+  s.restore();
+  c.globalCompositeOperation = how;
+  c.globalAlpha = alpha;
+  c.drawImage(s.canvas, 0, 0, w * SMALL, h * SMALL);
+  c.globalCompositeOperation = "source-over";
+  c.globalAlpha = 1;
+}
+
+/** A round glow or shade, measured in pixels of the picture. */
+const round = (c: Ctx, how: GlobalCompositeOperation, alpha: number, [x, y]: Pair, reach: number, rgb: string, strength: (r: number) => number): void =>
+  small(c, how, alpha, (s, w, h) => {
+    s.fillStyle = around(s, [x / SMALL, y / SMALL], reach / SMALL, rgb, (r) => strength(r * SMALL));
+    s.fillRect(0, 0, w, h);
+  });
+
+/** Darker towards the corners, in the shape of the picture. */
+const vignette = (c: Ctx, alpha: number, rgb: string, strength: (r: number) => number): void =>
+  small(c, "source-over", alpha, (s, w, h) => {
+    // A circle of radius 1 becomes an ellipse that touches the edges.
+    s.setTransform(w / 2, 0, 0, h / 2, w / 2, h / 2);
+    s.fillStyle = around(s, [0, 0], 1.42, rgb, strength);
+    s.fillRect(-1, -1, 2, 2);
+  });
+
+/** Blurs the picture where the strength is high. */
+function blur(c: Ctx, levels: 2 | 3, alpha: number, [x, y]: Pair, reach: number, strength: (r: number) => number): void {
+  if (alpha <= 0.003) return;
+  const [w, h] = [c.canvas.width, c.canvas.height];
+  const steps = Array.from({ length: levels }, (_, i) => sheet(`blur${i}`, Math.max(1, Math.ceil(w / 2 ** (i + 1))), Math.max(1, Math.ceil(h / 2 ** (i + 1)))));
+  // Halving exactly takes the mean of four pixels each time, so nothing flickers when the picture moves.
+  steps.forEach((s, i) => s.drawImage(i ? steps[i - 1]!.canvas : c.canvas, 0, 0, w / 2 ** (i + 1), h / 2 ** (i + 1)));
+  const s = steps[1]!;
+  if (levels === 3) s.drawImage(steps[2]!.canvas, 0, 0, w / 4, h / 4);
+  s.globalCompositeOperation = "destination-in";
+  s.fillStyle = around(s, [x / 4, y / 4], reach / 4, "0, 0, 0", (r) => strength(r * 4));
+  s.fillRect(0, 0, s.canvas.width, s.canvas.height);
+  c.globalAlpha = alpha;
+  c.drawImage(s.canvas, 0, 0, s.canvas.width * 4, s.canvas.height * 4);
+  c.globalAlpha = 1;
+}
+
+// ---- Clouds and fog ------------------------------------------------------
+
+const TILE = 256;
+const tiles = new Map<string, HTMLCanvasElement>();
+
+/** Seamless clouds: clear below `from`, and as thick as `most` above `to`. */
+function clouds(name: string, rgb: Pair | [number, number, number], from: number, to: number, most: number): HTMLCanvasElement {
+  let tile = tiles.get(name);
+  if (tile) return tile;
+  tile = document.createElement("canvas");
+  tile.width = tile.height = TILE;
+  const c = tile.getContext("2d")!;
+  const image = c.createImageData(TILE, TILE);
+  const ease = (t: number) => t * t * (3 - 2 * t);
+  const noise = (x: number, y: number, cells: number, k: number) => {
+    const [u, v] = [(x / TILE) * cells, (y / TILE) * cells];
+    const [i, j] = [Math.floor(u), Math.floor(v)];
+    const [a, b] = [ease(u - i), ease(v - j)];
+    const at = (p: number, q: number) => chance(name, (i + p) % cells, (j + q) % cells, k);
+    return (at(0, 0) * (1 - a) + at(1, 0) * a) * (1 - b) + (at(0, 1) * (1 - a) + at(1, 1) * a) * b;
+  };
+  for (let y = 0; y < TILE; y++) {
+    for (let x = 0; x < TILE; x++) {
+      let [v, w, sum] = [0, 1, 0];
+      for (let o = 0; o < 5; o++) [v, sum, w] = [v + w * noise(x, y, 3 * 2 ** o, o), sum + w, w * 0.52];
+      const i = 4 * (y * TILE + x);
+      image.data.set(rgb, i);
+      image.data[i + 3] = Math.round(255 * most * ease(clamp((v / sum - from) / (to - from))));
+    }
+  }
+  c.putImageData(image, 0, 0);
+  tiles.set(name, tile);
+  return tile;
+}
+
+/** Lays clouds over the land. They belong to the map, and drift over it. */
+function drift(c: Ctx, tile: HTMLCanvasElement, m: MoodNow, at: Place, dpr: number, size: number, wind: Pair, t: number): void {
+  const px = (m.width * size * at.scale * dpr) / SMALL / TILE;
+  const [x, y] = at.toPx([m.width * wind[0] * t, m.width * wind[1] * t]);
+  const p = c.createPattern(tile, "repeat")!;
+  p.setTransform(new DOMMatrix([px, 0, 0, px, (x * dpr) / SMALL, (y * dpr) / SMALL]));
+  c.fillStyle = p;
+  c.fillRect(0, 0, c.canvas.width, c.canvas.height);
+}
+
+// ---- The moods -----------------------------------------------------------
+
+/** How far names of the map step back, so that they do not shine through the dark. */
+export const NAMES: Record<MoodNow["mood"], number> = { unknown: 0.7, danger: 0.6, storm: 0.5, relief: 0 };
+
+/** The same at half the size, for playing in the editor: less sharp, and several times as quick. */
+export function drawMoodsQuickly(ctx: Ctx, m: Moment, at: Place): void {
+  if (!m.moods.length) return;
+  const [w, h] = [Math.ceil(ctx.canvas.width / 2), Math.ceil(ctx.canvas.height / 2)];
+  const half = sheet("half", w, h);
+  half.drawImage(ctx.canvas, 0, 0, w, h);
+  drawMoods(half, m, at);
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.drawImage(half.canvas, 0, 0, w * 2, h * 2);
+  ctx.restore();
+}
+
+/** What lies between the land and the armies. */
+export function drawMoods(ctx: Ctx, m: Moment, at: Place): void {
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const dpr = W / at.w;
+  for (const q of m.moods) {
+    const k = q.strength;
+    if (k <= 0.003) continue;
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    const spot = at.toPx(q.at).map((v) => v * dpr) as Pair;
+    /** Half the picture's width, as a measure for distances. */
+    const half = W / 2;
+    const reach = Math.hypot(Math.max(spot[0], W - spot[0]), Math.max(spot[1], H - spot[1]));
+    /** From 0 inside to 1 outside a soft circle around the spot. */
+    const outside = (r0: number, soft: number) => (r: number) => clamp((r - r0) / soft) ** 2 * (3 - 2 * clamp((r - r0) / soft));
+    if (q.mood === "unknown") {
+      const r0 = q.radius === undefined ? half * 0.3 : q.radius * at.scale * dpr;
+      const f = outside(r0 * 0.82, r0 * 0.18 + half * 0.26);
+      blur(ctx, 2, k, spot, reach, f);
+      round(ctx, "saturation", 0.8 * k, spot, reach, "128, 128, 128", f);
+      round(ctx, "multiply", k, spot, reach, "92, 104, 140", f);
+    } else if (q.mood === "danger") {
+      const r0 = q.radius === undefined ? half * 0.3 : q.radius * at.scale * dpr;
+      blur(ctx, 3, k, spot, reach, outside(r0, half * 0.36));
+      wash(ctx, "saturation", "#808080", 0.42 * k);
+      wash(ctx, "multiply", "#ffe9da", k);
+      // It breathes, hardly visibly.
+      const breath = 1 + 0.03 * Math.sin(m.t * 4.2);
+      vignette(ctx, k, "22, 10, 4", (r) => 0.92 * Math.max(0, r * breath - 0.3) ** 1.15);
+    } else if (q.mood === "storm") {
+      wash(ctx, "saturation", "#808080", 0.62 * k);
+      wash(ctx, "multiply", "#8fa9d4", k);
+      small(ctx, "source-over", k, (s) => drift(s, clouds("shadow", [10, 16, 30], 0.44, 0.66, 0.55), q, at, dpr, 0.85, [0.034, -0.013], m.t));
+      small(ctx, "source-over", k, (s, w, h) => {
+        drift(s, clouds("fog", [200, 212, 224], 0.47, 0.72, 0.62), q, at, dpr, 0.62, [0.052, -0.02], m.t);
+        drift(s, clouds("wisps", [214, 224, 234], 0.52, 0.78, 0.5), q, at, dpr, 0.33, [0.083, -0.03], m.t);
+        // It is thinner where the viewer should look.
+        s.globalCompositeOperation = "destination-out";
+        s.fillStyle = around(s, [spot[0] / SMALL, spot[1] / SMALL], half / SMALL, "0, 0, 0", (r) => 0.85 * (1 - clamp((r * SMALL) / (half * 0.5)) ** 2));
+        s.fillRect(0, 0, w, h);
+      });
+      vignette(ctx, k, "8, 14, 28", (r) => 0.5 * Math.max(0, r - 0.45));
+    } else {
+      wash(ctx, "multiply", "#fff3d2", k);
+      const a = (q.facing * Math.PI) / 180;
+      const sun: Pair = [W / 2 + Math.sin(a) * W * 0.52, H / 2 - Math.cos(a) * H * 0.6];
+      round(ctx, "soft-light", k, sun, W * 1.15, "255, 214, 120", (r) => 0.62 * (1 - clamp(r / (W * 1.05))));
+      round(ctx, "screen", k, sun, W * 0.8, "255, 176, 64", (r) => 0.3 * (1 - clamp(r / (W * 0.78))) ** 2);
+      vignette(ctx, k, "60, 28, 6", (r) => 0.34 * Math.max(0, r - 0.6));
+    }
+    ctx.restore();
+  }
+}
+
+/** Near flakes are few, large and fast. */
+const FLAKES = [
+  { many: 430, speed: 64, size: 2.2, alpha: 0.62 },
+  { many: 240, speed: 120, size: 3.6, alpha: 0.78 },
+  { many: 80, speed: 215, size: 6.5, alpha: 0.8 },
+];
+/** The way they fall: 1 down, and this much to the left. */
+const SLANT = 1.2;
+
+/** A soft flake, a little stretched along its way, drawn once for each size. */
+function flake(size: number): HTMLCanvasElement {
+  const name = `flake ${size.toFixed(2)}`;
+  let tile = tiles.get(name);
+  if (tile) return tile;
+  tile = document.createElement("canvas");
+  const r = Math.ceil(size * 2) + 1;
+  tile.width = tile.height = 2 * r;
+  const c = tile.getContext("2d")!;
+  c.translate(r, r);
+  c.rotate(Math.atan2(1, -SLANT));
+  c.scale(size * 1.7, size);
+  const g = c.createRadialGradient(0, 0, 0, 0, 0, 1);
+  for (const [at, a] of [[0, 1], [0.35, 0.8], [0.7, 0.24], [1, 0]] as const) g.addColorStop(at, `rgba(246, 250, 255, ${a})`);
+  c.fillStyle = g;
+  c.fillRect(-1, -1, 2, 2);
+  tiles.set(name, tile);
+  return tile;
+}
+
+/** What falls in front of the armies. */
+export function drawWeather(ctx: Ctx, m: Moment, at: Place): void {
+  const storm = m.moods.reduce((k, q) => Math.max(k, q.mood === "storm" ? q.strength : 0), 0);
+  if (storm <= 0.003) return;
+  const dpr = ctx.canvas.width / at.w;
+  // The picture is laid out for a width of 1280, like the lettering. An upright one gets flakes of the same size.
+  const u = (Math.max(at.w, at.h) / 1280) * dpr;
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const [w, h] = [W * 1.2, H * 1.2];
+  const wrap = (p: number, size: number) => ((p % size) + size) % size;
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  FLAKES.forEach((f, n) => {
+    const stamp = flake(f.size * u);
+    const r = stamp.width / 2;
+    ctx.globalAlpha = f.alpha * storm;
+    const count = Math.round((f.many * W * H) / (1280 * 720 * u * u));
+    for (let i = 0; i < count; i++) {
+      const c = (k: number) => chance("snow", i, n, k);
+      const v = f.speed * u * (0.8 + 0.4 * c(3));
+      const x = wrap(c(1) * w - SLANT * v * m.t + 12 * u * Math.sin(m.t * 1.3 + 6 * c(4)), w) - W * 0.1;
+      const y = wrap(c(2) * h + v * m.t, h) - H * 0.1;
+      ctx.drawImage(stamp, x - r, y - r);
+    }
+  });
+  ctx.restore();
+}
