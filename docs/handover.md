@@ -67,11 +67,12 @@ Windows 11, RTX 3080 (off for rendering), 24 logical cores, Node 22.20, Chrome 1
 
 ## Open questions
 
-- Snow on the pass: `passhoehe` #3 is only partly supported (Polybius 3.54.1: snow "around the heights"); on the peaks only, or reword (owner).
+- The speech in Livy: `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"); reword as proposed in #42, or leave it as a warning (owner).
+- Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s); accept for step 1, or cut words (owner, #43).
 - Which text-to-speech voice (step 2): engine, voice, and a licence that allows monetised videos.
 - The owner's sample: about 10 facts per video. Proposed for now: the facts script A uses (11 facts).
 
 ## Next
 
-1. The owner decides the snow question (`passhoehe` #3).
-2. Step 1.6: one scene file with times from beats, the route over the derived saddle dashed as one theory, the danger mood (`moods.ts.txt`), a preview page with a time slider. The ground is drawn by `src/web/still.ts`'s `draw`; the film's fixed-scale sheets (`film.ts.txt`) come with it.
+1. The owner watches the preview (`npm run map -- build`, then `npm run preview`) and decides gate G4 (#14), `poebene` #2 and the length.
+2. Step 1.7, the film, once G4 is approved. Snow is settled (6 Dec): on the peaks only.
