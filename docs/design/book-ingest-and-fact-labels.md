@@ -1,6 +1,6 @@
 # Design topic: bringing the owner's books in, and labels on facts
 
-**Status: open.** Nothing here is decided. This page holds the survey of the owner's first books, a first proposal for how books become passages, and the questions the owner has raised about fact labels and web sources. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Tracked by the discussion issue [#49](https://github.com/ChrisKre/hannibal-studio/issues/49). Related: [fact-sources-and-enrichment](fact-sources-and-enrichment.md) (#46) decides *which* sources count; this page is about *how* they come in and are found.
+**Status: decided on 6 December 2026** (see [decisions.md](../decisions.md), #49). The process sections below are the starting design for the Library stories, not rules; the decisions are. This page holds the survey of the owner's first books, a first proposal for how books become passages, and the questions the owner has raised about fact labels and web sources. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Tracked by the discussion issue [#49](https://github.com/ChrisKre/hannibal-studio/issues/49). Related: [fact-sources-and-enrichment](fact-sources-and-enrichment.md) (#46) decides *which* sources count; this page is about *how* they come in and are found.
 
 **Until then nothing changes:** [evidence.md](../evidence.md) and [content.md](../content.md) apply as they are. The Library stories #22-#25 stay as written; this page may change their criteria once decided.
 
@@ -146,12 +146,12 @@ Raised by the owner on 6 December 2026, with four map links and a page that show
 ## Open questions for the owner
 
 1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
-2. Should the studio use packages for reading PDFs and recognising text (`pdfjs-dist`, `tesseract.js`)? [decisions.md](../decisions.md) asks for TypeScript only; it does not forbid packages, but the studio has none so far.
-3. Topic labels on facts: yes or no, and is the start list right?
-4. Is *Mastering the West* available in print, for page numbers?
-5. Is the thesis open access, and where is its PDF?
-6. Images and maps: read them as above, and which kinds first?
-7. Which book first? Suggestion: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
+2. ~~Packages?~~ Decided: yes, `pdfjs-dist` and `tesseract.js` ([decisions](../decisions.md)).
+3. ~~Topic labels?~~ Decided: yes, a fixed list, with `who` and `where` as fields ([decisions](../decisions.md)).
+4. ~~Print pages?~~ Decided: printed page where known, else chapter and section.
+5. ~~The thesis?~~ In copyright, educational use permitted: private library. PDF still to come.
+6. ~~Images first?~~ Decided: later, after G6 on *The Punic Wars*.
+7. ~~Which book first?~~ Decided: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
 
 ## How to work on it
 
