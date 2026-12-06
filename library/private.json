@@ -1,0 +1,29 @@
+{
+  "documents": {
+    "goldsworthy-fall-of-carthage-2003": {
+      "author": "Adrian Goldsworthy",
+      "title": "The Fall of Carthage",
+      "year": 2003
+    },
+    "goldsworthy-punic-wars-2000": {
+      "author": "Adrian Goldsworthy",
+      "title": "The Punic Wars",
+      "year": 2000
+    },
+    "goldsworthy-roman-warfare-2000": {
+      "author": "Adrian Goldsworthy",
+      "title": "Roman Warfare",
+      "year": 2000
+    },
+    "hoyos-hannibals-dynasty-2003": {
+      "author": "Dexter Hoyos",
+      "title": "Hannibal's Dynasty",
+      "year": 2003
+    },
+    "hoyos-mastering-the-west-2015": {
+      "author": "Dexter Hoyos",
+      "title": "Mastering the West",
+      "year": 2015
+    }
+  }
+}

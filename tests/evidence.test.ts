@@ -281,3 +281,59 @@ test("verdicts come only from the verifier's report, lapse with the fact, and an
   assert.match(refuseEdit(["content", "verdicts", "a.json"].join("/"), undefined, "{}")!, /Only `npm run verdict`/);
   assert.match(refuseCommand(`echo x > ${["content", "verdicts", "a.json"].join("/")}`)!, /npm run verdict/);
 });
+
+/** A fact from one of the owner's books, compared where the library is, then checked where it is not (GitHub). */
+function privateFact(): { root: string; put: (rel: string, data: unknown) => void; lib: string; f: Fact } {
+  const { root, put } = project();
+  const lib = mkdtempSync(join(tmpdir(), "hannibal-private-"));
+  made.push(lib);
+  mkdirSync(join(lib, "modern"));
+  writeFileSync(join(lib, "modern", "meta.json"), "{}");
+  writeFileSync(join(lib, "modern", "p12.txt"), "Invented modern words about nine hundred sheep.");
+  put("library/private.json", { documents: { modern: { author: "Ada Invented", title: "Modern", year: 2001 } } });
+  put("content/sources/modern-p12.json", { document: "modern", passage: "p12" });
+  const f = fact({ status: "compared", sources: [{ source: "modern-p12" }] });
+  process.env.HANNIBAL_LIBRARY = lib;
+  try {
+    put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+  return { root, put, lib, f };
+}
+
+test("without the private library, a compared fact from a registered book is reported, not refused", () => {
+  const { root, put } = privateFact();
+  put("content/verdicts/a.json", { fact: "a", hash: "made where the library is", verdict: "supported", reason: "Invented.", by: "fact-verifier", date: "2026-12-06" });
+  put("content/checks/a.json", { fact: "a", hash: "made where the library is", date: "2026-12-06" });
+  assert.deepEqual(errors(root), []);
+  const w = warnings(root).join("\n");
+  assert.match(w, /facts\/a: comparable only where the private library is \(HANNIBAL_LIBRARY\): modern-p12\. Not checked here/);
+  assert.doesNotMatch(w, /lapsed|"modern" is not in the library/);
+});
+
+test("with the private library, the same fact gets the full check", () => {
+  const { root, put, lib, f } = privateFact();
+  process.env.HANNIBAL_LIBRARY = lib;
+  try {
+    assert.deepEqual(errors(root), []);
+    assert.doesNotMatch(warnings(root).join("\n"), /comparable only/);
+    // A changed page lapses it, as for any fact.
+    writeFileSync(join(lib, "modern", "p12.txt"), "Other words.");
+    assert.match(errors(root).join("\n"), /compared has lapsed/);
+    put("content/facts/a.json", { ...f, compared: { hash: "0".repeat(64) } });
+    assert.match(errors(root).join("\n"), /compared has lapsed/);
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+});
+
+test("a book that is not registered, or words quoted from a registered one, are still refused without the library", () => {
+  const { root, put } = privateFact();
+  put("content/sources/unknown-p1.json", { document: "unknown-book", passage: "p1" });
+  put("content/facts/b.json", fact({ status: "compared", sources: [{ source: "unknown-p1" }], compared: { hash: "x" } }));
+  put("content/facts/c.json", fact({ sources: [{ source: "modern-p12", words: "Invented modern words" }] }));
+  const e = errors(root).join("\n");
+  assert.match(e, /facts\/b: "compared" is refused: the text of source "unknown-p1" is not in the library/);
+  assert.match(e, /facts\/c: sources\/1: "modern" is private, so its words stay in the private library/);
+});

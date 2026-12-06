@@ -82,22 +82,48 @@ export class Project {
     return JSON.parse(readFileSync(p, "utf8")) as T;
   }
 
-  /** Is the document free (in git) or private (outside it)? undefined if it is in neither. */
-  documentPlace(doc: string): "free" | "private" | undefined {
+  /**
+   * The owner's registered books, by id: `library/private.json`, written by `library add`. Names only, never words.
+   * It lets a check without the private library (GitHub's) tell a book it cannot see from a book that does not exist.
+   */
+  privateDocuments(): Record<string, { author?: string; title?: string; year?: number }> {
+    const f = join(this.root, "library", "private.json");
+    return existsSync(f) ? ((JSON.parse(readFileSync(f, "utf8")) as { documents?: Record<string, { author?: string; title?: string; year?: number }> }).documents ?? {}) : {};
+  }
+
+  /**
+   * Is the document free (in git) or private (outside it)? "elsewhere" is a registered private book whose library
+   * this check cannot see; undefined is a document that is in neither.
+   */
+  documentPlace(doc: string): "free" | "private" | "elsewhere" | undefined {
     if (existsSync(join(this.root, "library", "free", doc))) return "free";
     const lib = privateLibrary();
     if (lib && existsSync(join(lib, doc))) return "private";
+    if (Object.hasOwn(this.privateDocuments(), doc)) return "elsewhere";
     return undefined;
+  }
+
+  /** The folder a document's passages and meta.json are in, where this check can see it. */
+  documentDir(doc: string): string | undefined {
+    const place = this.documentPlace(doc);
+    return place === "free" ? join(this.root, "library", "free", doc) : place === "private" ? join(privateLibrary()!, doc) : undefined;
+  }
+
+  /** Sources whose text lies in a private library this check cannot see: they are compared only where it is. */
+  unseen(sourceIds: string[]): string[] {
+    return sourceIds.filter((id) => {
+      const s = this.read<Source>("sources", id);
+      return s !== undefined && this.documentPlace(s.document) === "elsewhere";
+    });
   }
 
   /** The words of a passage, or undefined while the text is missing. */
   passageText(sourceId: string): string | undefined {
     const s = this.read<Source>("sources", sourceId);
     if (!s) return undefined;
-    const place = this.documentPlace(s.document);
-    if (!place) return undefined;
-    const base = place === "free" ? join(this.root, "library", "free") : privateLibrary()!;
-    const p = join(base, s.document, `${s.passage}.txt`);
+    const dir = this.documentDir(s.document);
+    if (!dir) return undefined;
+    const p = join(dir, `${s.passage}.txt`);
     // Line endings differ between systems and must not lapse a hash.
     return existsSync(p) ? readFileSync(p, "utf8").replace(/\r\n?/g, "\n") : undefined;
   }
@@ -163,7 +189,8 @@ export function checkVerdict(p: Project, id: string, v: Verdict): Issue[] {
   if (!f) return [{ level: "error", where, text: `there is no fact called "${id}"` }];
   if (!VERDICTS.includes(v.verdict)) return [{ level: "error", where, text: `"verdict" must be one of: ${VERDICTS.join(", ")}` }];
   if (!v.reason?.trim()) return [{ level: "error", where, text: 'needs a "reason"' }];
-  if (p.verdictHash(f) !== v.hash || f.status !== "compared")
+  const seen = !p.unseen((f.sources ?? []).map((s) => s.source)).length;
+  if (seen && (p.verdictHash(f) !== v.hash || f.status !== "compared"))
     return [{ level: "warning", where, text: "verdict has lapsed: the fact or its passages changed. The verifier must judge it again" }];
   if (v.verdict === "unsupported") return [{ level: "error", where, text: `the verifier found the fact unsupported: ${v.reason} Narrow the claim, research again, or withdraw it` }];
   if (v.verdict === "partly") return [{ level: "warning", where, text: `the verifier found the fact only partly supported: ${v.reason}` }];
@@ -194,13 +221,17 @@ export function checkFact(p: Project, id: string, f: Fact): Issue[] {
       continue;
     }
     const place = p.documentPlace(src.document);
-    if (place === "private" && s.words !== undefined)
+    if ((place === "private" || place === "elsewhere") && s.words !== undefined)
       err(`sources/${i + 1}: "${src.document}" is private, so its words stay in the private library and not in content/`);
     const text = p.passageText(s.source);
     if (text !== undefined && place === "free" && typeof s.words === "string" && !normal(text).includes(normal(s.words)))
       err(`sources/${i + 1}: the words "${s.words}" are not in ${src.document} ${src.passage}`);
   }
-  if (f.status === "compared") {
+  const unseen = p.unseen(sources.filter((s) => isObj(s) && typeof s.source === "string").map((s) => s.source));
+  if (f.status === "compared" && unseen.length) {
+    // GitHub cannot see the owner's books. The full check runs where the library is: in the owner's sessions and hooks.
+    warn(`comparable only where the private library is (HANNIBAL_LIBRARY): ${unseen.join(", ")}. Not checked here`);
+  } else if (f.status === "compared") {
     if (!sources.length) err('"compared" needs at least one source');
     for (const s of sources) {
       if (!isObj(s) || typeof s.source !== "string") continue;
@@ -227,6 +258,7 @@ export function checkCheck(p: Project, id: string, c: Check): Issue[] {
   const f = p.read<Fact>("facts", id);
   if (!f) return [{ level: "error", where, text: `there is no fact called "${id}"` }];
   if (c.fact !== id) return [{ level: "error", where, text: `names fact "${c.fact}" but is the file for "${id}"` }];
+  if (p.unseen((f.sources ?? []).map((s) => s.source)).length) return [];
   const h = p.factHash(f);
   if (h === undefined) return [{ level: "error", where, text: "a check without a source text is refused" }];
   if (h !== c.hash) return [{ level: "warning", where, text: "check has lapsed: the claim, its words or its passage changed. The owner must check it again" }];
@@ -292,7 +324,8 @@ export function checkReview(p: Project, id: string, r: Review): Issue[] {
   const where = `reviews/${id}`;
   const s = p.read<Script>("scripts", id);
   if (!s) return [{ level: "error", where, text: `there is no script called "${id}"` }];
-  if (scriptHash(p, s) !== r.hash) return [{ level: "warning", where, text: "review has lapsed: the script or its passages changed. The fact-checker must read it again" }];
+  const seen = !(s.beats ?? []).some((b) => p.unseen(beatSources(p, b)).length);
+  if (seen && scriptHash(p, s) !== r.hash) return [{ level: "warning", where, text: "review has lapsed: the script or its passages changed. The fact-checker must read it again" }];
   const out: Issue[] = [];
   for (const x of r.sentences ?? []) {
     const at = `${where}/${x.beat}#${x.n}`;
@@ -361,6 +394,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Source>("sources", (id, s) => {
     const o: Issue[] = [];
     if (!s.document || !s.passage) o.push({ level: "error", where: `sources/${id}`, text: 'needs "document" and "passage"' });
+    else if (p.documentPlace(s.document) === "elsewhere") return o;
     else if (!p.documentPlace(s.document)) o.push({ level: "warning", where: `sources/${id}`, text: `document "${s.document}" is not in the library yet` });
     else if (p.passageText(id) === undefined) o.push({ level: "warning", where: `sources/${id}`, text: `passage ${s.passage} is not in ${s.document} yet` });
     return o;
