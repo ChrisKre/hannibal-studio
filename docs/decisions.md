@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: parallel lanes, GitHub workflow, video length, editor
+
+Settled by the owner, from options with a recommendation.
+
+| Decision | Why |
+|---|---|
+| **Work is split into lanes** (Research, Script, Map, Scene, Studio app, Export, Harness), one per thread, each owning its folders ([lanes](lanes.md)) | Threads and routines can run in parallel without editing the same files |
+| **Work is asked for in GitHub issues** (story, bug, contradiction, chore; epics for themes), and milestones are the plan's steps | One place to ask, track and close work. A milestone closes only when the owner approves its step |
+| **Threads and routines branch and open pull requests; only the owner merges**, except `routine` pull requests. This replaces "commit only when the owner asks" | Work does not wait for a go-ahead to commit, and nothing reaches `main` unseen |
+| **The repo stays the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file | An agent with only a clone must have everything it needs |
+| **Shared files have one writer.** `handover.md` and plan's "Built" are rewritten by the pull request that ends a step; every other pull request carries a Handover section | Every parallel session rewriting `handover.md` would collide |
+| **The Alps video stays at 8 to 10 minutes. Later videos aim at 20 to 40 minutes**, once the owner's review time per minute is measured on the Alps video | The owner's 8 hours a week set the pace; longer videos are planned from a real number |
+| **A studio app is where videos are assembled**: scene list, play button, timeline, inspector for labels, popups, captions and camera. Clips, subtitles and a timeline file go to DaVinci for the final cut | The owner's wish: an After Effects with GeoLayers, but simple. The final cut stays outside, as before |
+| **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
+| **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
+
 ## 5 December 2026: facts verified by an agent, routines in the cloud
 
 Settled by the owner, from options with a recommendation. These **replace** two earlier decisions: "Only a person sets `checked`" stays true, but a person no longer checks every fact; and "No scheduled agents for now" is reversed.

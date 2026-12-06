@@ -1,0 +1,66 @@
+# Lanes
+
+How work is split so that several threads and routines can run at once without getting in each other's way. Decided on 6 December 2026 ([decisions](decisions.md)). Work is asked for in GitHub issues and arrives as pull requests; see [Workflow](#workflow).
+
+## Who owns what
+
+One lane per thread. A thread stays inside its lane's folders, and asks the owning lane (through an issue) for anything else.
+
+| Lane | Owns and delivers | Does not own | Hands to |
+|---|---|---|---|
+| Research | `library/`, `content/sources/`, `content/facts/`; rivals, open questions, `contradiction` issues | Wording for viewers, where things sit on the map | Script: verified facts. Scene: places and dates as facts |
+| Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
+| Map | Elevation data and `data/provenance.json`, relief, rivers from heights, coastlines, the fresco look; campaign map and stages; stills | What moves, camera, moods, timing, labels and popups placed in a scene | Scene: the ground and the look |
+| Scene | `content/scenes/` and their drawing: armies, troops, routes, moods, camera, labels, popups, captions, timing from beats | The ground (Map), what is true (Research), the editing interface (Studio app) | Studio app: what can be drawn and changed. Export: a scene that plays |
+| Studio app | The page the owner works in: play button and timeline, scene list, inspector for labels, popups, captions and camera; saving to the scene files | What a scene can hold (Scene), fact text (Research) | The owner |
+| Export | Frames from Chrome, ffmpeg, identical renders, `.srt`, transparent layers, the DaVinci hand-off (clips and a timeline file), description with sources and credits | Anything shown in a frame | The owner and DaVinci for the final cut |
+| Harness | `npm run` commands, `src/check/`, hooks, `.github/`, routines, templates | Content of any kind | Every lane: the checks they run |
+
+Final cutting, colour, voice and music stay in DaVinci ([vision](vision.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
+
+## Roles
+
+Each craft is a skill of the one assistant; only independent checks are separate agents ([decisions](decisions.md)). A skill is written after its work has been done once by hand ([plan](plan.md)).
+
+| Lane | Craft | Skill or agent | When |
+|---|---|---|---|
+| Research | Historian reading Greek and Latin | `research` skill | Exists |
+| Research, check | Independent fact checker | `fact-verifier` agent | Exists |
+| Script | German documentary writer | `script` skill | After 1.3 |
+| Script, check | Script fact checker | `fact-checker` agent | Step 1.4 |
+| Map | Cartographer, graphics developer | `map` skill | After 1.5 |
+| Scene | Motion designer | `scene` skill; see [agent-scene-authoring](design/agent-scene-authoring.md) | After 1.6 |
+| Studio app | Front-end developer, interaction designer | `app` skill | Step 2 |
+| Export | Render engineer | Commands and tests | Step 1.7 |
+| Export, check | A first-time viewer | `film-review` skill, and a real person | After the first draft film |
+
+Taste (the look, the tone, the final wording) stays with the owner.
+
+## Workflow
+
+- **Issues** are of four kinds, each with a template: `story`, `bug`, `contradiction`, `chore`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
+- **Milestones** are the steps of [plan.md](plan.md). A milestone closes only when the owner approves its step.
+- **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; only the owner merges, except `routine` pull requests, which merge themselves when the check passes.
+- **The repo is the source of truth.** An issue that decides or teaches something closes only through a merged pull request that writes the outcome into a file:
+
+| Kind | Lives in | Written by |
+|---|---|---|
+| Decisions | [decisions.md](decisions.md), with the issue link | The PR that closes the `decision` issue |
+| Status of steps | [plan.md](plan.md), `npm run status` | The PR that ends a step |
+| Lessons and surprises | Facts' hooks; `docs/findings/VIDEO.md` | The PR that learned them |
+| Resolved contradictions | Facts (rival or open question), with the issue link | The resolving PR |
+| Bugs | A test that failed before the fix | The fixing PR |
+| Open design topics | `docs/design/` | Any PR that learns something about them |
+| What is next | GitHub issues and milestones | The owner |
+
+## Shared files
+
+Each shared file has one writer, so parallel work does not collide.
+
+| File | Written by | Everyone else |
+|---|---|---|
+| [handover.md](handover.md) | The PR that ends a plan step, or a PR the owner asks for (later: the weekly Audit routine) | Writes the **Handover** section of their pull request |
+| [plan.md](plan.md) "Built" and "Current step" | The PR that ends a plan step | Leaves it alone |
+| [plan.md](plan.md) steps, "Waiting for the owner" | The owner, or a PR they asked for | Proposes in the pull request |
+| `content/sources/` | The PR that adds a library document (`npm run sources`) | Merges `main` before opening a PR |
+| `content/verdicts/` | `npm run verdict` only | — |

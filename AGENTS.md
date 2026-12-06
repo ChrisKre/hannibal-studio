@@ -40,17 +40,28 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 - Every beat names something visible that happens. A camera move alone does not count.
 - Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
 - Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off; frames leave the browser as Blobs.
-- Never skip hooks (`--no-verify`). Commit only when the owner asks.
+- Never skip hooks (`--no-verify`).
+
+## Working in parallel
+
+Details in [lanes](docs/lanes.md).
+
+- **One lane per thread** (Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
+- **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready` in the open milestone. Milestones are the steps of the plan.
+- **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge: only the owner merges, except `routine` pull requests, which merge themselves when the check passes.
+- **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
+- **Shared files have one writer** ([lanes](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.
 
 ## Done
 
-A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop after each step. At the end of every session, rewrite [docs/handover.md](docs/handover.md). Say plainly what is unverified, what failed and what was skipped.
+A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop after each step. At the end of every session, write the **Handover** section of your pull request; [docs/handover.md](docs/handover.md) is rewritten by the pull request that ends a step. Say plainly what is unverified, what failed and what was skipped.
 
 ## Read before
 
 | Task | Read |
 |---|---|
-| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding) |
+| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [lanes](docs/lanes.md) |
+| Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
 | Scripts | [storytelling](docs/storytelling.md) (binding) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |

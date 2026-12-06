@@ -16,6 +16,7 @@ As of 5 Dec 2026:
 - **Agents and skills:** the `research` skill; the `fact-verifier` agent, which sees only `npm run packet`.
 - **Routines:** two cloud scheduled tasks on the GitHub repository, described in [routines.md](routines.md): Verify daily at 06:00 and Grow on Mondays at 03:00 (Berlin). Their pull requests are labelled `routine` and merge themselves when the check passes and no `contradiction` is raised.
 - **Formats** in [content.md](content.md): documents, sources, facts, checks, verdicts, scripts.
+- **Workflow** (6 Dec): lanes and shared-file owners in [lanes.md](lanes.md); GitHub issue templates (story, bug, contradiction, chore), labels, one milestone per step, a pull request template.
 
 There is no script, no script fact-checker, no map, no scene and no renderer.
 
@@ -33,7 +34,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.3 Script | German beats, each with something visible. Read aloud. **Owner approves** |
 | 1.4 Fact checker | `.claude/agents/fact-checker.md`. It sees only the script and the passages. It must find no unsupported sentence in the real script, and catch three errors planted in a copy |
 | 1.5 Map | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills** |
-| 1.6 Scene and preview | One scene file with times from beats, the route dashed as one theory, the danger mood. A preview page with a time slider |
+| 1.6 Scene and preview | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet |
 | 1.7 Film | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes |
 | 1.8 Silent test | Someone watches without sound and says what happened |
 
@@ -42,6 +43,10 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 ### 2. The whole Alps video
 
 8 to 10 minutes, from New Carthage to the Po. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
+
+It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; and the hand-off to DaVinci (clips, subtitles, a timeline file). Before the editor is built, the open questions in [agent-scene-authoring](design/agent-scene-authoring.md) are settled with the owner, because what the editor is for depends on how much of a scene an agent makes.
+
+Later videos aim at 20 to 40 minutes, planned from the owner's review time per minute measured on this one ([decisions](decisions.md)).
 
 **Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, all data licences are cleared, the description lists sources and credits, and five people who do not know the project have watched it. Their reactions decide what is built next.
 
@@ -54,12 +59,12 @@ Troops as tiles, scenery, the battle. Its choreography (`history/content/scenes/
 ## Rules that decide later work
 
 - **Rust** comes in only on a measurement: routing every march takes over 30 s, building the terrain over 5 min, or the simulation returns.
-- **An editor** is proposed only when the owner's corrections show what it must do.
+- **The editor** comes in step 2 and is shaped by the owner's corrections to the step 1 preview, not designed ahead of them.
 - **Skills** (`research`, `script`, `scene`, `film-review`) are written only after their work has been done once by hand. The first three after step 1, `film-review` after the first draft film.
 
 ## Left out until a video needs it
 
-The editor and time bar. The staff and command styles. Calculated terrain and erosion. PDF, scan and e-book ingest. Imports of places and roads. Scenery, troop tiles and crowds. 3D, simulation, shorts, transparent films, rough cuts. An MCP server. The owner's sample command (`npm run sample`), needed before step 2 is done.
+The staff and command styles. Calculated terrain and erosion. PDF, scan and e-book ingest. Imports of places and roads. Scenery, troop tiles and crowds. 3D, simulation, shorts, transparent films. An MCP server. The owner's sample command (`npm run sample`), needed before step 2 is done.
 
 ## Waiting for the owner
 
@@ -69,3 +74,5 @@ The editor and time bar. The staff and command styles. Calculated terrain and er
 | Approval of step 1.2b | — | Before 1.3 |
 | The tone of the narration | The two style samples in [step-0-report.md](step-0-report.md) | 1.3 |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |
+| Scenes made by an agent: what the editor is for, which commands and skills the agent gets ([agent-scene-authoring](design/agent-scene-authoring.md)) | Open; findings collected from step 1.6 | Before the editor in step 2 |
+| GitHub Pro, so `main` can be protected and reviews required | Free plan; agents are told never to push to `main` or merge | Before a routine merges code |

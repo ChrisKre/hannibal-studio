@@ -1,0 +1,22 @@
+name: Chore
+description: Tooling or docs work that no video asks for directly.
+labels: [chore]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why now
+      description: Which video or step is slowed down without it? ("No feature without a video that needs it now.")
+    validations:
+      required: true
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      options: [Research, Script, Map, Scene, Studio app, Export, Harness]
