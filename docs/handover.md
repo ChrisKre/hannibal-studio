@@ -1,10 +1,10 @@
 # Handover
 
-Rewritten at the end of every step. Last: 6 Dec 2026, at the end of step 1.5 (the map).
+Rewritten at the end of every step. Last: 6 Dec 2026, at the end of step 1.6 (scene and preview, gate G4 approved).
 
 ## Where things stand
 
-Steps 1.1, 1.2, 1.2b and **1.3 are done and approved** by the owner (5 Dec). Tone: **dramatic, with a few explaining lines** ([decisions](decisions.md)). The owner took **draft A as written** and kept B and C. **Step 1.4 (fact checker) is done and approved** (6 Dec), with the owner's two rewordings of script A (5 Dec; reviewed again: 10 supported, 1 partly). **Step 1.5 (map) is done and approved** (5 Dec): the owner took all four recommendations below and the reader without a package ([decisions](decisions.md)). Next: 1.6 (scene and preview). See [plan.md](plan.md).
+Steps 1.1, 1.2, 1.2b and **1.3 are done and approved** by the owner (5 Dec). Tone: **dramatic, with a few explaining lines** ([decisions](decisions.md)). The owner took **draft A as written** and kept B and C. **Step 1.4 (fact checker) is done and approved** (6 Dec), with the owner's two rewordings of script A (5 Dec; reviewed again: 10 supported, 1 partly). **Step 1.5 (map) is done and approved** (5 Dec): the owner took all four recommendations below and the reader without a package ([decisions](decisions.md)). **Step 1.6 (scene and preview) is done and approved** (6 Dec, gate G4): `content/scenes/alpen-30s-a.json`, `npm run scene`, `npm run preview`. Gates G1 to G4 are closed on GitHub. Next: 1.7 (the film, Export lane). See [plan.md](plan.md).
 
 **Exists:**
 - The harness: `npm run check | status | compare | packet | verdict | script-packet | review | sources | library | map | sign`, `npm test` (27 tests), Claude Code hooks, git pre-commit, GitHub Actions. Labels `routine` and `contradiction`.
@@ -12,7 +12,7 @@ Steps 1.1, 1.2, 1.2b and **1.3 are done and approved** by the owner (5 Dec). Ton
 - Agents `fact-verifier` and `fact-checker`, the `research` skill, the routines ([routines.md](routines.md)): Verify daily 06:00 Berlin (https://claude.ai/code/routines/trig_013VJdBtxPSvNdaUq3MDka52), Grow Mondays 03:00 (https://claude.ai/code/routines/trig_01KN4QGgLaP7najBYyXQeLcK).
 - **The map** ([map.md](map.md)): `src/map/` (provenance, GeoTIFF reader, projection, hydrology, build, stills), `src/web/` (fresco palette and plaster, the still page), `data/provenance.json`, `data/map/alps.json` (choices) and `alps.build.json` (results). Raw tiles in `data/cache/dem`, built stage in `data/cache/map/alps`, both rebuildable (`npm run map -- fetch`, `build`).
 
-**Git:** steps 1.3 to 1.5 reach `main` through the lane pull requests `lane/script-1.3-1.4` and `lane/map-1.5`. Step 1.6 follows in three stacked pull requests (snow reword, Scene, Studio app), each carrying its own Handover section. `a.md` (empty, untracked, origin unknown) is left alone.
+**Git:** steps 1.3 to 1.6 are on `main` (pull requests #40 to #45). Stacked pull requests merged into their base branches, not `main`, once: delete the base or retarget to `main` before merging the next. `a.md` (empty, untracked, origin unknown) is left alone.
 
 ## Step 1.5: the map
 
@@ -74,5 +74,6 @@ Windows 11, RTX 3080 (off for rendering), 24 logical cores, Node 22.20, Chrome 1
 
 ## Next
 
-1. The owner watches the preview (`npm run map -- build`, then `npm run preview`) and decides gate G4 (#14), `poebene` #2 and the length.
-2. Step 1.7, the film, once G4 is approved. Snow is settled (6 Dec): on the peaks only.
+1. Step 1.7, the film (Export lane, #15): frames from Chrome as Blobs, ffmpeg with fixed threads, two renders with the same bytes (gate G5).
+2. The owner decides `poebene` #2 and the length of the half minute before the silent test (1.8, #17).
+3. Library lane: the owner's book list (#21), then ingest of Word, PDF and scans (#22 to #25), built on invented books first.

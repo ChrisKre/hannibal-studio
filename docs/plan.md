@@ -2,9 +2,9 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker) and 1.5 (map) done and approved. Next 1.6 (scene and preview).
+**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker), 1.5 (map) and 1.6 (scene and preview) done and approved; gates G1 to G4 closed by the owner (6 Dec). Next 1.7 (film).
 
-Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, **at most three active at once**: now **Script, Library and Map** ([lanes](lanes.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
+Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, **at most three active at once**: now **Library, Map and Export** since 6 Dec ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
 
 | Gate | Lane that waits | Waits for |
 |---|---|---|
@@ -35,7 +35,9 @@ As of 5 Dec 2026:
 
 - **Map (step 1.5, approved):** `npm run map -- fetch | build | stills` ([map.md](map.md)). Eight GLO-30 files (heights and water masks for 6–8 E, 44–46 N), the licence and the product handbook, recorded with hashes in `data/provenance.json`. A GeoTIFF reader on `node:zlib` (no packages). The Alps stage (`data/map/alps.json`): 90 × 50.6 km, transverse Mercator, relief at 20 m, rivers from the heights, the saddle at Col Clapier found in the heights. Builds in about 40 s; two builds and two renders are identical. 27 tests.
 
-There is no scene and no film renderer yet.
+- **Scene and preview (step 1.6, approved 6 Dec, gate G4):** `npm run map -- route` finds the route as a least-cost path over the measured heights (Bramans to the derived saddle at Col Clapier), labelled as one theory. `content/scenes/alpen-30s-a.json` takes its times from the beats of script A; the danger, relief and night moods; `npm run scene -- times | stills`. `npm run preview` serves a read-only page: the stage with pan and zoom, a time slider, play, the beats, stills of any second. 37 tests.
+
+There is no film renderer yet.
 
 ## Steps
 
@@ -51,7 +53,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.3 Script ✔ | German beats, each with something visible. Read aloud. **Owner approves**. Draft A (`content/scripts/alpen-30s-a.json`), 5 beats, 68 words, about 31–35 s; B and C kept unused |
 | 1.4 Fact checker ✔ | `.claude/agents/fact-checker.md`. It sees only the script and the passages. It must find no unsupported sentence in the real script, and catch three errors planted in a copy. Result: real script 0 unsupported (9 supported, 2 partly); planted copy: all three flagged, the night attack and men-for-animals as unsupported, the snow-storm only as partly. After the owner's rewording: 10 supported, 1 partly (the snow) |
 | 1.5 Map ✔ | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills**. Four stills in `renders/map/alps` (overview with notes, stage, ascent, pass); the owner took every recommendation ([decisions](decisions.md)) |
-| 1.6 Scene and preview | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet |
+| 1.6 Scene and preview ✔ | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet. Approved by the owner (gate G4, 6 Dec) |
 | 1.7 Film | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes |
 | 1.8 Silent test | Someone watches without sound and says what happened |
 
@@ -87,6 +89,8 @@ The staff and command styles. Calculated terrain and erosion. E-book ingest. Imp
 
 | Question | Assumed for now | Needed by |
 |---|---|---|
+| `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"): reword, or keep as a warning | Kept as a warning | Step 1.8 |
+| Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | Step 1.8 |
 | Which German voice the studio speaks with (text-to-speech engine, voice, licence) | Chosen in step 2, shown to the owner as samples | Step 2 |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |
 | Scenes made by an agent: what the editor is for, which commands and skills the agent gets ([agent-scene-authoring](design/agent-scene-authoring.md)) | Open; findings collected from step 1.6 | Before the editor in step 2 |

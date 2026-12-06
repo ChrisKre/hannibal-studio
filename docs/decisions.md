@@ -2,6 +2,16 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: step 1.6 approved; Library, Map and Export active
+
+Settled by the owner (gate G4, [#14](https://github.com/ChrisKre/hannibal-studio/issues/14), closed 6 Dec). Gates G1 ([#5](https://github.com/ChrisKre/hannibal-studio/issues/5)), G2 ([#7](https://github.com/ChrisKre/hannibal-studio/issues/7)) and G3 ([#11](https://github.com/ChrisKre/hannibal-studio/issues/11)) were closed the same day; their decisions are recorded below (steps 1.2b, 1.3 and 1.5).
+
+| Decision | Why |
+|---|---|
+| **Step 1.6 is approved**: the scene `content/scenes/alpen-30s-a.json` with the route as one theory, and the read-only preview (`npm run preview`) | The owner watched the preview and closed gate G4. Export (step 1.7) may start |
+| **Active lanes are now Library, Map and Export** (owner, 6 Dec). Script pauses; Research waits | Script has nothing to do until the Alps facts are ready (G7); the film (1.7) is the last build step of step 1; facts from the owner's books need gate G6 first |
+| **Still open, not settled by the gate:** `poebene` #2 (partly supported) and the length of the half minute (39.1 s) | Kept under open questions in [plan](plan.md#waiting-for-the-owner) until the owner decides them |
+
 ## 6 December 2026: the route's label
 
 Settled by the owner, from options with a recommendation (step 1.6a, [#12](https://github.com/ChrisKre/hannibal-studio/issues/12)).
