@@ -2,7 +2,7 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker), 1.5 (map) and 1.6 (scene and preview) done and approved; gates G1 to G4 closed by the owner (6 Dec). Next 1.7 (film).
+**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker), 1.5 (map) and 1.6 (scene and preview) done and approved; gates G1 to G4 closed by the owner (6 Dec). Next 1.7 (film). Gate G6 (book ingest trusted) closed by the owner on 6 Dec: Research may use the owner's books.
 
 Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, **at most three active at once**: now **Library, Map and Export** since 6 Dec ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
 

@@ -9,6 +9,7 @@ Settled by the owner (gate G4, [#14](https://github.com/ChrisKre/hannibal-studio
 | Decision | Why |
 |---|---|
 | **Step 1.6 is approved**: the scene `content/scenes/alpen-30s-a.json` with the route as one theory, and the read-only preview (`npm run preview`) | The owner watched the preview and closed gate G4. Export (step 1.7) may start |
+| **Gate G6 is approved: book ingest is trusted** (owner, 6 Dec, [#26](https://github.com/ChrisKre/hannibal-studio/issues/26)). The owner compared the ten pages of the G6 page (*The Punic Wars* against *The Fall of Carthage*) and found the body text read correctly | Research may write facts on the owner's books. What failed is text read from maps and plans inside pages (p201, the Cannae plan): kept out of passages by [#62](https://github.com/ChrisKre/hannibal-studio/issues/62); reading the plans themselves is [#77](https://github.com/ChrisKre/hannibal-studio/issues/77) |
 | **Active lanes are now Library, Map and Export** (owner, 6 Dec). Script pauses; Research waits | Script has nothing to do until the Alps facts are ready (G7); the film (1.7) is the last build step of step 1; facts from the owner's books need gate G6 first |
 | **Still open, not settled by the gate:** `poebene` #2 (partly supported) and the length of the half minute (39.1 s) | Kept under open questions in [plan](plan.md#waiting-for-the-owner) until the owner decides them |
 
