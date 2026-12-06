@@ -46,6 +46,8 @@ Open points in the process:
 
 ## Where the books live
 
+**Decided by the owner on 6 December 2026: A and B combined** — the project's cloud folder, plus a copy on the PC. Recorded in [decisions.md](../decisions.md). The table stays as the reasoning.
+
 | Option | Who can read them | Against |
 |---|---|---|
 | **A. The owner's PC only** (`HANNIBAL_LIBRARY`), as decided on 6 December | Sessions on the PC (Remote Control) | Cloud threads cannot read the books; research on them waits for the PC |
@@ -81,7 +83,7 @@ Today every fact has a `kind`: `number`, `event`, `date`, `place`, `person`, `di
 
 ## Open questions for the owner
 
-1. Where do the books live: A, B, or both?
+1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
 2. Should the studio use packages for reading PDFs and recognising text (`pdfjs-dist`, `tesseract.js`)? [decisions.md](../decisions.md) asks for TypeScript only; it does not forbid packages, but the studio has none so far.
 3. Topic labels on facts: yes or no, and is the start list right?
 4. Is *Mastering the West* available in print, for page numbers?
