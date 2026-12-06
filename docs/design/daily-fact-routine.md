@@ -1,8 +1,8 @@
 # Design topic: a daily routine that turns the library into facts
 
-**Status: open.** Nothing here is decided except the one row marked *decided*, which is recorded in [decisions.md](../decisions.md). This page collects the owner's idea, how it meets what is already built, a first proposal, and what has to be settled. Tracked by the discussion issue [#79](https://github.com/ChrisKre/hannibal-studio/issues/79). Related: [fact-sources-and-enrichment](fact-sources-and-enrichment.md) (#46, which sources count), [book-ingest-and-fact-labels](book-ingest-and-fact-labels.md) (#49, how books come in).
+**Status: decided on 6 December 2026** ([decisions.md](../decisions.md), #79): the owner followed every recommendation in the table below. The routine is written in [routines.md](../routines.md) as "Read: daily" and is switched on after #81, #82 and #88. The proposal and findings below stay as the reasoning.
 
-**Until then nothing changes:** [routines.md](../routines.md) (Verify daily, Grow weekly, Build not switched on), the size rule and story #29 apply as they are. Nothing is scheduled and no facts are extracted for this page. Agents add findings here; they do not build on the idea or decide it.
+
 
 ## The idea
 
@@ -18,7 +18,8 @@ Three wishes, then:
 
 | Decision | Recorded |
 |---|---|
-| **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses.** What counts as questionable is still open (below) | [decisions.md](../decisions.md), 6 Dec 2026 |
+| **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses** | [decisions.md](../decisions.md), 6 Dec 2026 |
+| **The six open questions for the owner** (background reading, questionable facts, facts a day, self-merging book facts, historians' views, a gate per book): each as first suggested in the table below | [decisions.md](../decisions.md), 6 Dec 2026 |
 
 ## What exists today
 
@@ -143,7 +144,9 @@ Before release, a command lists the facts a video uses that are verified but que
 3. The two Harness fixes the run found: no book words in verdicts, and compare checking book words in the private library. Then a one-off scheduled task in this project, to see whether it can read the library.
 4. Only then is the routine scheduled, beside Verify, replacing Grow. Build stays as it is.
 
-## Open questions
+## Open questions (answered 6 Dec)
+
+The owner took every first suggestion that was his to settle. Those marked Harness or Research are settled by the stories (#88).
 
 | Question | Options to weigh | First suggestion (not decided) | Settled by |
 |---|---|---|---|

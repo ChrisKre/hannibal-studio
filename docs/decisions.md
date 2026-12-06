@@ -2,13 +2,27 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: a daily routine reads the library
+
+Settled by the owner, who followed every recommendation ([#79](https://github.com/ChrisKre/hannibal-studio/issues/79), [design](design/daily-fact-routine.md), after one hand run). These **replace** "Routines grow the knowledge base for the videos on the plan, not at large" (5 Dec) for the owner's library.
+
+| Decision | Why |
+|---|---|
+| **A daily Read routine turns the library into facts from a queue the owner orders**: `now` (the video in production), `next` (the next video or campaign), `background` (every page not yet read). It replaces Grow once switched on; Verify stays. It is switched on only after [#81](https://github.com/ChrisKre/hannibal-studio/issues/81), [#82](https://github.com/ChrisKre/hannibal-studio/issues/82) and a test that a scheduled run can read the library ([#88](https://github.com/ChrisKre/hannibal-studio/issues/88)) | The owner wants a knowledge base that grows over time and across campaigns, with his priorities first |
+| **Background reading is allowed, but only while no `now` or `next` pages wait** | The video being made is never starved by reading for later |
+| **Questionable facts**, which the owner signs before a video is released: those with a rival (`disputed_by`), those resting on one modern book alone, those the verifier ever found `partly` or `unsupported`, those read by text recognition, and interpretations. Every other fact a video uses is covered by the random sample of about 10 | His review goes where an error is likeliest |
+| **About 30 facts a run**, the size rule's limit, so a day's pull request merges itself. Raised only if the verifier's reports stay readable | No change to the size rule; one pull request a day |
+| **Facts from the owner's books may merge themselves** when the run's own full check in the library is pasted into the pull request, and Verify judges them again the next day where the library is | GitHub cannot read the books; two checks in the library stand in for it |
+| **A modern historian's own view is written as his reading** ("Goldsworthy argues…"), naming the ancient passage where his endnote gives one; a page that only retells an ancient text already in the library adds no fact. Interim, until [#46](https://github.com/ChrisKre/hannibal-studio/issues/46) settles the canon | The hand run: 20 of about 35 statements on three pages were already facts from Polybius |
+| **Each book is read only after its own gate**: about 10 pages compared with their images, as G6 was for *The Punic Wars* ([#84](https://github.com/ChrisKre/hannibal-studio/issues/84)–[#87](https://github.com/ChrisKre/hannibal-studio/issues/87)) | Text layers and recognition differ from book to book |
+
 ## 6 December 2026: verified facts in drafts, the owner's approval before release
 
 Settled by the owner, while discussing a daily routine that turns the library into facts ([#79](https://github.com/ChrisKre/hannibal-studio/issues/79), [design page](design/daily-fact-routine.md), open). The routine itself is not decided.
 
 | Decision | Why |
 |---|---|
-| **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses** (signs it `checked`), besides the random sample of about 10 | The knowledge base can grow faster than the owner can review it; his time goes to the facts a published video actually rests on and could get wrong. Which facts count as questionable is still open on the design page |
+| **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses** (signs it `checked`), besides the random sample of about 10 | The knowledge base can grow faster than the owner can review it; his time goes to the facts a published video actually rests on and could get wrong. Which facts count as questionable was settled the same day (above) |
 | **Interim: Polybius rules on the snow at the pass.** Goldsworthy's snow building up on the path (`goldsworthy-snow-on-path`) is kept as a rival reading of `snow-lying-on-summit`; the scripts keep Polybius (snow around the heights, [#39](https://github.com/ChrisKre/hannibal-studio/issues/39)). Only this case: which source rules in general stays open in [#46](https://github.com/ChrisKre/hannibal-studio/issues/46) | The owner, after the hand run found the difference. Polybius is the ancient witness; Goldsworthy retells him and goes further. Until a script can record a ruling, the three Alps scripts warn that they use a disputed fact without saying so |
 
 ## 6 December 2026: step 1.6 approved; Library, Map and Export active, then G6 and Research for Export

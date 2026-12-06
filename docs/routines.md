@@ -15,7 +15,7 @@ The issue quotes both passages with their references, says which facts and scrip
 
 Each video also gets a **random sample of about 10 of its facts** for the owner to sign (`checked`), and before release the owner signs every questionable fact it uses ([decisions](decisions.md)). If the owner disagrees with a verified fact, that is a verifier error: it is recorded in the issue tracker, and the verifier's instructions are corrected.
 
-A daily routine that reads the whole library from a priority queue, replacing Grow, is an open design topic: [daily-fact-routine](design/daily-fact-routine.md) (#79). Until it is decided, Verify and Grow run as below.
+
 
 ## Verify: daily
 
@@ -27,12 +27,25 @@ A daily routine that reads the whole library from a priority queue, replacing Gr
 
 ## Grow: weekly
 
+Until Read is switched on.
+
 1. Read [plan.md](plan.md): which video comes next, and which passages it needs that the library lacks. Today: the whole Alps video (Polybius 3.33–3.60, Livy 21.21–21.38), then Cannae (Polybius 3.107–3.118, Livy 22.40–22.52).
 2. Bring in one well-bounded range per run, with the `research` skill: three witnesses, rivals, licences checked for the US and the EU.
 3. Write its facts, compare them, then run **Verify** on them in the same run.
 4. Open the pull request with what was added, what surprised, and what is still missing.
 
 A run adds at most about 30 facts, so that the verifier's work stays readable.
+
+## Read: daily (decided, not switched on)
+
+Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)). Replaces Grow when switched on, which waits for #81, #82 and a test that a scheduled run can read the library (#88).
+
+1. Read [AGENTS.md](../AGENTS.md). **Stop** if the library cannot be read, its manifest does not match, or the last Read pull request is still open.
+2. Take the first unread entries of the queue (`now`, then `next`, then `background`; background only while the other two are empty), from books whose gate is approved.
+3. For each page: read its endnotes first. What only retells an ancient passage already in the library is recorded as covered, not written again; a missing ancient passage goes into the queue. Write the historian's own views as his reading, naming the ancient passage where the note gives it. Look for an existing fact before writing one: the same claim from another source is added to it, a different one becomes a rival.
+4. **Hooks say only what the passages say.** At most about 30 facts.
+5. `npm run compare`, then Verify on them, as below. The run **stops** if more than one in five **claims** (not hooks) is `partly` or `unsupported` after the fix.
+6. Update the reading log. `npm run check` and `npm test` with the library; paste the check's output into the pull request, whose body is the daily digest: pages read, facts added, rivals, withdrawn, rejections by book, coverage, what is next.
 
 ## Build: twice a week (defined, not switched on)
 
