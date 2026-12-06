@@ -57,6 +57,33 @@ export const normal = (s: string): string =>
     .trim()
     .toLowerCase();
 
+/**
+ * The first run of `n` or more words that `said` copies from `text`, or undefined. Case and punctuation are ignored.
+ * Used to keep the words of the owner's books out of git: a verifier's reason may name a page, not quote it.
+ */
+export function copiedRun(said: string, text: string, n = 10): string | undefined {
+  const words = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}\s]+/gu, " ").split(/\s+/).filter(Boolean);
+  const t = words(text);
+  const runs = new Set<string>();
+  for (let i = 0; i + n <= t.length; i++) runs.add(t.slice(i, i + n).join(" "));
+  const w = words(said);
+  for (let i = 0; i + n <= w.length; i++) if (runs.has(w.slice(i, i + n).join(" "))) return w.slice(i, i + n).join(" ");
+  return undefined;
+}
+
+/** The private passages of a fact that a reason copies ten or more words in a row from, as "source: words". */
+export function copiedFromPrivate(p: Project, f: Fact, reason: string): string[] {
+  const out: string[] = [];
+  for (const id of new Set((f.sources ?? []).map((s) => s.source))) {
+    const src = p.read<Source>("sources", id);
+    if (!src || p.documentPlace(src.document) !== "private") continue;
+    const text = p.passageText(id);
+    const run = text === undefined ? undefined : copiedRun(reason, text);
+    if (run) out.push(`${id}: "${run}"`);
+  }
+  return out;
+}
+
 export class Project {
   readonly root: string;
   constructor(root: string) {
@@ -192,6 +219,8 @@ export function checkVerdict(p: Project, id: string, v: Verdict): Issue[] {
   const seen = !p.unseen((f.sources ?? []).map((s) => s.source)).length;
   if (seen && (p.verdictHash(f) !== v.hash || f.status !== "compared"))
     return [{ level: "warning", where, text: "verdict has lapsed: the fact or its passages changed. The verifier must judge it again" }];
+  const copied = copiedFromPrivate(p, f, v.reason);
+  if (copied.length) return [{ level: "error", where, text: `the reason quotes the owner's book, whose words stay out of git: ${copied.join("; ")}. Run the verifier again; it must name the page and paraphrase` }];
   if (v.verdict === "unsupported") return [{ level: "error", where, text: `the verifier found the fact unsupported: ${v.reason} Narrow the claim, research again, or withdraw it` }];
   if (v.verdict === "partly") return [{ level: "warning", where, text: `the verifier found the fact only partly supported: ${v.reason}` }];
   return [];

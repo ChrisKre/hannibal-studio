@@ -2,7 +2,7 @@
   "fact": "goldsworthy-island-four-days",
   "hash": "b97d37af6a72f1b1cfec158552b84f18239bea926b7443df6f8127a89198f3c7",
   "verdict": "supported",
-  "reason": "Goldsworthy p163 says Hannibal followed the Rhone for four days to the place called 'The Island'. Livy 21.31.2-3: 'he advanced up the Rhone ... The fourth day's march brought him to the Island.' So the two agree on the four days.",
+  "reason": "Goldsworthy p163 says Hannibal followed the Rhone for four days and then reached an area called 'The Island'. Livy 21.31 [2]-[3] says he 'advanced up the Rhone' and 'The fourth day's march brought him to the Island', so both writers give the four days and the hook holds.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }
