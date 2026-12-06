@@ -22,6 +22,7 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run map -- fetch\|build\|route\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, routes as least-cost paths, stills from headless Chrome ([map](docs/map.md)) |
 | `npm run scene -- times\|stills SCENE` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)) |
+| `npm run preview [-- SCENE]` | The read-only preview page on a free port: the stage with pan and zoom, a time slider, play, the beats, stills of any second |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 | `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
 

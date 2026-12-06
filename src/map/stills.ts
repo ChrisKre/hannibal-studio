@@ -1,7 +1,7 @@
 /**
  * Stills for the owner, drawn by the same browser code the film will use: a tiny server on a free port, headless Chrome
  * with the GPU off, and each picture sent back from the page as a Blob. Pictures go to renders/map/STAGE (outside git).
- * Scene pages (src/scene/) are served the same way.
+ * The preview page (src/scene/preview.ts) serves its pages the same way.
  */
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
