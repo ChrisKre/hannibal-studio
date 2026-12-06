@@ -115,12 +115,12 @@ Raised by the owner on 6 December 2026, with two modern maps of 218 BC (a refere
 ## Open questions for the owner
 
 1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
-2. Should the studio use packages for reading PDFs and recognising text (`pdfjs-dist`, `tesseract.js`)? [decisions.md](../decisions.md) asks for TypeScript only; it does not forbid packages, but the studio has none so far.
-3. Topic labels on facts: yes or no, and is the start list right?
+2. ~~Packages?~~ Decided: yes, `pdfjs-dist` and `tesseract.js` ([decisions](../decisions.md)).
+3. ~~Topic labels?~~ Decided: yes, a fixed list, with `who` and `where` as fields ([decisions](../decisions.md)).
 4. Is *Mastering the West* available in print, for page numbers?
 5. Is the thesis open access, and where is its PDF?
 6. Images and maps: read them as above, and which kinds first?
-7. Which book first? Suggestion: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
+7. ~~Which book first?~~ Decided: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
 
 ## How to work on it
 
