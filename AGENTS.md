@@ -6,7 +6,7 @@
 
 ## Commands
 
-Node 22.18 or later runs the TypeScript directly. `npm ci` installs the one package (`pdfjs-dist`, for reading books); every command but `library add` and `library pages` runs without it. Stills and films need Google Chrome (or `CHROME` set to its path).
+Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages for reading books (`pdfjs-dist`; `tesseract.js` with its English model for text recognition); every command but `library add` and `library pages` runs without them. Stills and films need Google Chrome (or `CHROME` set to its path).
 
 | Command | Does |
 |---|---|
@@ -21,7 +21,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the one pack
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run library -- add DOC INFO.json` | Registers one of the owner's books in `HANNIBAL_LIBRARY`: details, every file hashed, printed pages, splits and duplicates ([content](docs/content.md#documents-library)) |
-| `npm run library -- pages DOC` | A registered book's text layer as one passage per printed page (`p162.txt`), raw pages beside them, and a quality report |
+| `npm run library -- pages DOC [--ocr]` | A registered book's text layer as one passage per printed page (`p162.txt`), raw pages beside them, and a quality report; `--ocr` reads pages without a text layer by text recognition |
 | `npm run map -- fetch\|build\|route\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, routes as least-cost paths, stills from headless Chrome ([map](docs/map.md)) |
 | `npm run scene -- times\|stills SCENE` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)) |
 | `npm run preview [-- SCENE]` | The read-only preview page on a free port: the stage with pan and zoom, a time slider, play, the beats, stills of any second |
