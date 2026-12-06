@@ -112,6 +112,37 @@ Raised by the owner on 6 December 2026, with two modern maps of 218 BC (a refere
 
 **Open points.** Licences differ per image and must be recorded before anything is read; an AI model reading a map needs the same independent check as any fact; the studio has no image reading in TypeScript yet (PNG decoding can use `node:zlib`, as the GeoTIFF reader does; JPEG needs a package).
 
+## Images inside books
+
+Raised by the owner on 6 December 2026: the books hold maps, plans and pictures too.
+
+1. **Find them.** The book's own list of maps and figures (Goldsworthy has one in the front matter; Hoyos numbers "MAP 9", "FIGURE 8.1") gives the inventory with pages. Pages with little text and a large picture are flagged as well, so nothing unlisted is missed.
+2. **Take them out.** From born-digital PDFs the embedded image is taken as it is; from scans the page is rendered at full resolution and the figure cropped. The caption is read from the text layer (or by recognition) and kept with it.
+3. **Cite them like a page.** A figure is a passage of the book: `fig-map9` with its page, caption and crop. The book's `meta.json` covers author and licence; nothing new to register.
+4. **Read them** as in "Images and maps" above: fitted to the earth if it is a map, colours and symbols read, compared with other maps.
+5. **Weight.** A book's map is the historian's own reading, and the text and notes around it often say what it rests on ("after Polybius 3.56"). That makes it a better lead than a web map, but still a reading: the fact rests on the ancient passage the book names.
+
+## Web pages around images
+
+Raised by the owner on 6 December 2026, with four map links and a page that shows maps among its text (a miniatures maker's blog on the Punic Wars).
+
+**What such a page holds:** the image, its caption, alt text and credit, a link to where the image came from, and the page's own text with claims. The blog page credits one of its maps to the Department of History, United States Military Academy, by way of Wikimedia Commons.
+
+**A process, for discussion.**
+
+1. **Keep the page.** A saved copy with address, date read and `sha256`, like any web document; author and date if the page gives them.
+2. **Take each image with its context:** caption, alt text, credit, and the link to its origin.
+3. **Go to the origin.** A reseller or blog copy is replaced by the original (Commons, the atlas, the museum), which usually states author, date and licence. The original is what gets registered and read.
+4. **The page's text gives leads, not facts.** Each claim is a pointer to the ancient passage that would support it. Example from the blog (as read by the page tool on 6 December, to be checked against the saved copy): Hannibal reaches Italy with a single elephant. Polybius (3.74) says that all the elephants but one died after the Trebia, in the winter of 218/217, and Livy (22.2) has Hannibal riding the one survivor through the marshes in spring 217. The blog seems to fold two moments into one, which is exactly why a popular page is never the support.
+5. **Licences.** Recorded per image before anything is read. The World History Encyclopedia map (by Simeon Netchev, 31 May 2022) states no licence on its page; Commons files carry theirs. We read and compare; we never show their images.
+
+**Access from the cloud (tested 6 December).** Direct downloads from these hosts (Wikimedia, worldhistory.org, the shop CDNs, the university's PDF server) are refused by the cloud environment's network rules. The page-reading tool can read text pages (it read the blog and the World History Encyclopedia image page) but not images or PDFs. Until the network rules allow those hosts, the owner downloads images and PDFs and drops them into the library's `inbox/`.
+
+## Answers so far (6 December 2026)
+
+- **Print pages:** cite by printed page where the print edition is known; otherwise by chapter and section, never by the PDF's own page number.
+- **The thesis** is published by the University of Idaho library (Amish Smith, MA in History, December 2023), labelled "In Copyright – Educational Use Permitted" (rightsstatements.org InC-EDU). So it belongs in the private library, not `library/free/`. Its PDF is at the library's ETD server (`objects.lib.uidaho.edu/etd/pdf/Smith_idaho_0089N_12746.pdf`); the owner downloads it, because the cloud cannot.
+
 ## Open questions for the owner
 
 1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
