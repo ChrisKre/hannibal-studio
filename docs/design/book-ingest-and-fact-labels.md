@@ -143,6 +143,25 @@ Raised by the owner on 6 December 2026, with four map links and a page that show
 - **Print pages:** cite by printed page where the print edition is known; otherwise by chapter and section, never by the PDF's own page number.
 - **The thesis** is published by the University of Idaho library (Amish Smith, MA in History, December 2023), labelled "In Copyright – Educational Use Permitted" (rightsstatements.org InC-EDU). So it belongs in the private library, not `library/free/`. Its PDF is at the library's ETD server (`objects.lib.uidaho.edu/etd/pdf/Smith_idaho_0089N_12746.pdf`); the owner downloads it, because the cloud cannot.
 
+## Findings from the first runs (6 December 2026)
+
+All five books registered with `library add`; passages written with `library pages` where the book allows. In the cloud library (`/mnt/project-files/library`).
+
+| Book | Registered | Passages | What it showed |
+|---|---|---|---|
+| *The Punic Wars* (2000) | 7 files, splits found | 395 (printed 9-412) | Clean body text. Maps inside text pages are read as text: printed page 201 starts with the Cannae plan's labels ("SERVUJUS GEMINUS", "LS3"). En dashes come out as hyphens |
+| *Roman Warfare* (2000) | 1 file | 186 (printed 10-224), 29 pages without text | Battle plans, tables and captions sit among the text and are read into it (p100: the Pharsalus plan's unit labels; p196: a table of provinces); a note mark was even set inside a plan. Drop capitals split words ("I N 418"). A misread running head ("ROMA WARFARE") stays. Quality median 0.954, so 77 pages fall below 0.95: the line has to differ per book, or the measure has to ignore plan and table text |
+| *The Fall of Carthage* (2003) | 1 file, images only | none | Needs text recognition (#25). It reported "printed pages undefined-undefined" before the fix in this pull request |
+| *Hannibal's Dynasty* (2003) | 2 PDF parts (1-111) and 2 text extractions | none | No printed page numbers anywhere: neither on the pages nor as PDF page labels. Pages 112-335 exist only as text without page breaks. Needs passages by chapter and section, and the PDF of 112-335 |
+| *Mastering the West* (2015) | 3 PDF parts, 1 text extraction | none | The same: an e-book without printed pages. Chapters are marked by a number alone on a page ("7", "8"), maps as "MAP 9", figures as "FIGURE A.2" |
+
+What follows from them, as stories to write:
+
+1. **Plans, maps and tables apart from the text.** On text pages, lines that belong to a figure (short, scattered, small type, or below a "MAP"/"FIGURE" caption) go into their own file per page, not into the passage. pdfjs gives each piece of text its position and size, which is enough to tell them apart. Without this, a fact can quote a map label as if the author had written it.
+2. **Passages by chapter and section for e-books**, as decided: `c7.3` for chapter 7, section 3, with the PDF page kept as a pointer only.
+3. **A quality line per book**, or a measure that leaves plan and table text out.
+4. Owner: the PDF of *Hannibal's Dynasty* pages 112-335, added to the project's files rather than attached in chat.
+
 ## Open questions for the owner
 
 1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
