@@ -2,7 +2,7 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
-## 6 December 2026: step 1.6 approved; Library, Map and Export active
+## 6 December 2026: step 1.6 approved; Library, Map and Export active, then G6 and Research for Export
 
 Settled by the owner (gate G4, [#14](https://github.com/ChrisKre/hannibal-studio/issues/14), closed 6 Dec). Gates G1 ([#5](https://github.com/ChrisKre/hannibal-studio/issues/5)), G2 ([#7](https://github.com/ChrisKre/hannibal-studio/issues/7)) and G3 ([#11](https://github.com/ChrisKre/hannibal-studio/issues/11)) were closed the same day; their decisions are recorded below (steps 1.2b, 1.3 and 1.5).
 
@@ -10,6 +10,7 @@ Settled by the owner (gate G4, [#14](https://github.com/ChrisKre/hannibal-studio
 |---|---|
 | **Step 1.6 is approved**: the scene `content/scenes/alpen-30s-a.json` with the route as one theory, and the read-only preview (`npm run preview`) | The owner watched the preview and closed gate G4. Export (step 1.7) may start |
 | **Gate G6 is approved: book ingest is trusted** (owner, 6 Dec, [#26](https://github.com/ChrisKre/hannibal-studio/issues/26)). The owner compared the ten pages of the G6 page (*The Punic Wars* against *The Fall of Carthage*) and found the body text read correctly | Research may write facts on the owner's books. What failed is text read from maps and plans inside pages (p201, the Cannae plan): kept out of passages by [#62](https://github.com/ChrisKre/hannibal-studio/issues/62); reading the plans themselves is [#77](https://github.com/ChrisKre/hannibal-studio/issues/77) |
+| **Active lanes are now Library, Map and Research** (owner, 6 Dec, after G6). Export pauses | Facts from the owner's books (#29) can start; no thread was working on Export, and the film (1.7) follows once there are facts to show |
 | **Active lanes are now Library, Map and Export** (owner, 6 Dec). Script pauses; Research waits | Script has nothing to do until the Alps facts are ready (G7); the film (1.7) is the last build step of step 1; facts from the owner's books need gate G6 first |
 | **Still open, not settled by the gate:** `poebene` #2 (partly supported) and the length of the half minute (39.1 s) | Kept under open questions in [plan](plan.md#waiting-for-the-owner) until the owner decides them |
 
