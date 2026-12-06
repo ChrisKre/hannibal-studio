@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: the route's label
+
+Settled by the owner, from options with a recommendation (step 1.6a, [#12](https://github.com/ChrisKre/hannibal-studio/issues/12)).
+
+| Decision | Why |
+|---|---|
+| **The route's label on screen: "eine mögliche Route: Col Clapier"** | Says plainly that it is one of several; the pass's name names the theory, not a source |
+
+## 6 December 2026: snow on the peaks, not on the pass
+
+Settled by the owner, from options with a recommendation ([#39](https://github.com/ChrisKre/hannibal-studio/issues/39)).
+
+| Decision | Why |
+|---|---|
+| **`passhoehe` #3 is reworded** to "Auf den Gipfeln ringsum liegt schon Schnee.", and **snow is painted only on the peaks around the pass**, never on the saddle | Polybius 3.54.1 has snow gathering περὶ τοὺς ἄκρους, "around the heights" (Shuckburgh: "on the heights"); Paton's "on the summit" narrows it. The fact `snow-lying-on-summit` was narrowed to the Greek and verified again; a fresh fact-checker found the new sentence supported |
+
 ## 6 December 2026: step 1.4 approved, script A reworded
 
 Settled by the owner, from options with a recommendation (gate G2, [#7](https://github.com/ChrisKre/hannibal-studio/issues/7); step 1.4, [#8](https://github.com/ChrisKre/hannibal-studio/issues/8)).
@@ -30,6 +46,18 @@ Settled by the owner, from options with a recommendation.
 | **A studio app is where videos are assembled**: scene list, play button, timeline, inspector for labels, popups, captions and camera. Clips, subtitles and a timeline file go to DaVinci for the final cut | The owner's wish: an After Effects with GeoLayers, but simple. The final cut stays outside, as before |
 | **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
 | **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
+
+## 5 December 2026: step 1.5 approved, the map
+
+Settled by the owner, who followed every recommendation ([map](map.md)).
+
+| Decision | Why |
+|---|---|
+| **Step 1.5 is approved**: the Alps stage as in `renders/map/alps/overview.png`, 90 × 50.6 km, from the Arc valley over Col Clapier to the plain of the Po | It holds the ascent, the pass and the plain in one 16:9 picture |
+| **Lakes and reservoirs are painted as level ground, never as water**, natural ones included | The ground under a reservoir (Mont-Cenis) is unknown, and the water body mask cannot tell a reservoir from a natural lake. Showing a lake as water would need a source that it existed then |
+| **Rivers: at least 20 km² of land above them; on the plain only 250 km² or more** | Legible on the whole stage; on the plain the surface model cannot route water, and courses have moved since 218 BC |
+| **The pass is framed no closer than about 15 km across** | The data is 30 m; closer views turn soft |
+| **No GeoTIFF package**: the studio's own reader on `node:zlib` | Same bytes as `geotiff` 3.0.5 on real tiles, quicker, and no further dependencies |
 
 ## 5 December 2026: step 1.2b approved, the tone of the narration
 

@@ -1,0 +1,312 @@
+{
+  "stage": {
+    "width": 4500,
+    "height": 2531,
+    "cell": 20,
+    "heights": {
+      "min": 190,
+      "max": 3742.2
+    }
+  },
+  "config": "b08e6a47997049b3d042f9efd2d40e1504caa7a90d0fa527e4864da590289914",
+  "inputs": {
+    "dem/N44_00_E006_00": "f5281ba7e3f3482b351716be32ec91a350004a8c1abee05f6eff08bdc6ad59a3",
+    "wbm/N44_00_E006_00": "01e6c2534b92d280c6168debe3c5ef010914ae834601ab57a69a6d857c9a5849",
+    "dem/N44_00_E007_00": "46c935ca378cb9b0e78b98c7232d9552b6d37248de6ce123ba187abb3954e352",
+    "wbm/N44_00_E007_00": "81d8d3a511a9e4c3f5574c67238e325eb3de568c5cb7396be4cdf64d9ac3a871",
+    "dem/N45_00_E006_00": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+    "wbm/N45_00_E006_00": "c76a5df65b7595aa11a06ebae2c836e8b98b7b3aede942c58659945b6c505bf3",
+    "dem/N45_00_E007_00": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+    "wbm/N45_00_E007_00": "e397b4bba57725a096f3c2b131d8af299c01707c41873a00f317ee07dee08daa",
+    "osm/node-1409452160-v11": "8c91ef9fb2b1e5b8d978248c50813153aa6e361135d1ab8bf025d99f77e765e7"
+  },
+  "code": {
+    "build.ts": "a3724e902a5476565013eb7d220615656d1d170f48a38e4574a0da81837f0b02",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "2eac22e0e22d3bf374d134a0c54dcc921a423cded3609b68a3a93d13bcac8a08",
+    "rivers.json": "54e0c554ccb1e4659d0e58b3055bd0bbe74fb45eefe4610d0110388a5e3388ca",
+    "stage.json": "9ef671dc8b83ec9970a0f0f74b450fad0b678766586adee3b97deae05114ba94"
+  },
+  "saddle": {
+    "how": "The saddle nearest the search start, in the stage heights (20 m cells, bilinear from GLO-30), among those whose two sides both fall at least 50 m within 3000 m of the start. depths: how far each side falls within that disk",
+    "start": {
+      "lon": 6.9231775,
+      "lat": 45.1681847,
+      "ele": 2482,
+      "x": -21763,
+      "y": 5392
+    },
+    "found": {
+      "x": -21750,
+      "y": 5360,
+      "lon": 6.92334,
+      "lat": 45.16789,
+      "fromStart": 34.7,
+      "height": 2477.8,
+      "depths": [
+        178,
+        1272
+      ]
+    },
+    "others": [
+      {
+        "x": -19270,
+        "y": 5560,
+        "lon": 6.95488,
+        "lat": 45.16977,
+        "fromStart": 2498.3,
+        "height": 2527.2,
+        "depths": [
+          304,
+          1321
+        ]
+      },
+      {
+        "x": -24350,
+        "y": 6840,
+        "lon": 6.8902,
+        "lat": 45.18113,
+        "fromStart": 2964.9,
+        "height": 2897.1,
+        "depths": [
+          144,
+          1691
+        ]
+      },
+      {
+        "x": -18890,
+        "y": 6200,
+        "lon": 6.95969,
+        "lat": 45.17554,
+        "fromStart": 2984,
+        "height": 2365.5,
+        "depths": [
+          79,
+          143
+        ]
+      },
+      {
+        "x": -19570,
+        "y": 7420,
+        "lon": 6.95099,
+        "lat": 45.18649,
+        "fromStart": 2986.5,
+        "height": 2659.2,
+        "depths": [
+          76,
+          1453
+        ]
+      },
+      {
+        "x": -24750,
+        "y": 5420,
+        "lon": 6.88518,
+        "lat": 45.16834,
+        "fromStart": 2987.5,
+        "height": 2914.7,
+        "depths": [
+          63,
+          1709
+        ]
+      }
+    ],
+    "startEleMinusFound": 4.2
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.",
+    "list": [
+      {
+        "lon": 6.9304,
+        "lat": 45.2373,
+        "km2": 6.01,
+        "surface": 1959
+      },
+      {
+        "lon": 7.387,
+        "lat": 45.0658,
+        "km2": 0.92,
+        "surface": 345
+      },
+      {
+        "lon": 7.3915,
+        "lat": 45.0547,
+        "km2": 0.6,
+        "surface": 353
+      },
+      {
+        "lon": 7.6799,
+        "lat": 44.9381,
+        "km2": 0.46,
+        "surface": 221
+      },
+      {
+        "lon": 7.6888,
+        "lat": 44.9627,
+        "km2": 0.41,
+        "surface": 215
+      },
+      {
+        "lon": 7.6842,
+        "lat": 44.9181,
+        "km2": 0.38,
+        "surface": 221
+      },
+      {
+        "lon": 6.7196,
+        "lat": 45.2584,
+        "km2": 0.29,
+        "surface": 2068
+      },
+      {
+        "lon": 7.6798,
+        "lat": 45.1378,
+        "km2": 0.19,
+        "surface": 233
+      },
+      {
+        "lon": 7.7018,
+        "lat": 44.9083,
+        "km2": 0.19,
+        "surface": 223
+      },
+      {
+        "lon": 6.7232,
+        "lat": 45.247,
+        "km2": 0.18,
+        "surface": 1941
+      },
+      {
+        "lon": 7.696,
+        "lat": 44.9643,
+        "km2": 0.16,
+        "surface": 215
+      },
+      {
+        "lon": 7.6916,
+        "lat": 44.9397,
+        "km2": 0.16,
+        "surface": 221
+      },
+      {
+        "lon": 7.6971,
+        "lat": 44.9742,
+        "km2": 0.14,
+        "surface": 216
+      },
+      {
+        "lon": 7.687,
+        "lat": 44.8996,
+        "km2": 0.14,
+        "surface": 222
+      },
+      {
+        "lon": 7.5068,
+        "lat": 45.2945,
+        "km2": 0.12,
+        "surface": 663
+      },
+      {
+        "lon": 7.4911,
+        "lat": 45.1174,
+        "km2": 0.12,
+        "surface": 366
+      },
+      {
+        "lon": 7.7196,
+        "lat": 45.1319,
+        "km2": 0.1,
+        "surface": 219
+      },
+      {
+        "lon": 7.703,
+        "lat": 44.9042,
+        "km2": 0.1,
+        "surface": 224
+      },
+      {
+        "lon": 6.9134,
+        "lat": 45.1753,
+        "km2": 0.09,
+        "surface": 2447
+      },
+      {
+        "lon": 7.5822,
+        "lat": 45.1666,
+        "km2": 0.09,
+        "surface": 313
+      },
+      {
+        "lon": 7.6834,
+        "lat": 44.9285,
+        "km2": 0.08,
+        "surface": 221
+      },
+      {
+        "lon": 7.6939,
+        "lat": 44.9068,
+        "km2": 0.08,
+        "surface": 222
+      },
+      {
+        "lon": 7.5534,
+        "lat": 45.1977,
+        "km2": 0.07,
+        "surface": 367
+      },
+      {
+        "lon": 7.014,
+        "lat": 45.161,
+        "km2": 0.07,
+        "surface": 614
+      },
+      {
+        "lon": 6.9977,
+        "lat": 45.0434,
+        "km2": 0.07,
+        "surface": 1391
+      },
+      {
+        "lon": 7.6653,
+        "lat": 45.117,
+        "km2": 0.06,
+        "surface": 227
+      },
+      {
+        "lon": 7.7005,
+        "lat": 44.9685,
+        "km2": 0.06,
+        "surface": 217
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 20,
+    "lines": 78,
+    "vertices": 16224,
+    "maskRiverPixelsOnStage": 14507,
+    "withinAbout100mOfADrawnRiver": 0.909
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 158,
+      "decode tiles": 4313,
+      "resample water grid": 10800,
+      "flood, directions, upstream area": 14191,
+      "local relief": 1632,
+      "river lines": 157,
+      "resample stage": 6020,
+      "relief": 1209,
+      "lakes": 75,
+      "saddle": 104,
+      "comparison with the mask": 29,
+      "hashes": 149,
+      "total": 38886
+    },
+    "waterCells": 21133125,
+    "stageCells": 11389500
+  }
+}

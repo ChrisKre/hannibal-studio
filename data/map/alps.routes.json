@@ -1,0 +1,16 @@
+{
+  "about": "Routes drawn on the Alps stage. Each is a reconstruction over the measured ground, never a source: grade `reconstructed`, drawn with short dashes and labelled on screen. Every number here is a choice; what came out is in alps.route.ID.json.",
+  "routes": [
+    {
+      "id": "col-clapier",
+      "label": "eine mögliche Route: Col Clapier",
+      "grade": "reconstructed",
+      "from": "osm/node-41645019-v17",
+      "to": "saddle",
+      "box": { "west": -37000, "east": -18000, "south": 1000, "north": 16000, "cell": 20 },
+      "rules": { "lakes": "impassable", "riverFactor": 5 },
+      "sideM": 400,
+      "why": "The ascent on one theory (decisions, 5 Dec 2026): from the Arc valley at Bramans (OpenStreetMap; the village is only a start in the right valley, not a place any source names) to the saddle derived from the heights (alps.build.json). Tobler's hiking function is the simplest common rule for walking time on slopes; the march costs of travel.rs (pack animals, elephants) come in step 2. The box holds both ends with at least 3 km to spare. The label wording was chosen by the owner (5 Dec 2026)."
+    }
+  ]
+}

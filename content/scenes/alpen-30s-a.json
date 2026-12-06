@@ -1,0 +1,520 @@
+{
+  "format": 1,
+  "title": "Vom Hinterhalt zur Passhöhe (A: der Berg)",
+  "script": "alpen-30s-a",
+  "stage": "alps",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "how": "No voice yet (step 2). Each beat lasts its spoken words at 130 a minute (docs/storytelling.md) plus a pause of 0.6 s; the last beat is held 1.5 s more. Real speech lengths replace these per beat when they exist."
+  },
+  "route": {
+    "id": "col-clapier",
+    "keys": [
+      {
+        "at": "sperre",
+        "seconds": 0,
+        "to": 0
+      },
+      {
+        "at": "sperre +0.2",
+        "seconds": 1.6,
+        "to": 0.4
+      },
+      {
+        "at": "passhoehe +1",
+        "seconds": 4.5,
+        "to": 1
+      }
+    ]
+  },
+  "camera": [
+    {
+      "at": "sperre",
+      "look": {
+        "route": 0.18,
+        "across": 400
+      },
+      "width_km": 12
+    },
+    {
+      "at": "sperre +1.8",
+      "seconds": 4.5,
+      "look": {
+        "route": 0.13,
+        "across": 400
+      },
+      "width_km": 10.5
+    },
+    {
+      "at": "angriff +1",
+      "seconds": 5,
+      "look": {
+        "route": 0.2
+      },
+      "width_km": 10
+    },
+    {
+      "at": "berg +2",
+      "seconds": 6,
+      "look": {
+        "route": 0.27
+      },
+      "width_km": 11
+    },
+    {
+      "at": "passhoehe +0.6",
+      "seconds": 4.5,
+      "look": {
+        "route": 0.93
+      },
+      "width_km": 16
+    },
+    {
+      "at": "poebene +0.2",
+      "seconds": 4,
+      "look": [
+        -4500,
+        1500
+      ],
+      "width_km": 64
+    }
+  ],
+  "moods": [
+    {
+      "at": "sperre +2.4",
+      "seconds": 1.2,
+      "mood": "night",
+      "strength": 0.85
+    },
+    {
+      "at": "angriff",
+      "seconds": 0.9,
+      "mood": "night",
+      "strength": 0
+    },
+    {
+      "at": "angriff +1.4",
+      "seconds": 1.5,
+      "mood": "danger",
+      "strength": 1,
+      "on": {
+        "route": 0.2
+      },
+      "radius_km": 2.5
+    },
+    {
+      "at": "passhoehe",
+      "seconds": 2.5,
+      "mood": "danger",
+      "strength": 0
+    },
+    {
+      "at": "poebene +0.6",
+      "seconds": 2.5,
+      "mood": "relief",
+      "strength": 1,
+      "on": [
+        24000,
+        -2000
+      ],
+      "radius_km": 25
+    }
+  ],
+  "groups": [
+    {
+      "id": "allobroges",
+      "kind": "allobroges",
+      "count": 5,
+      "basis": "source",
+      "facts": [
+        "allobroges-hold-the-road",
+        "posts-empty-at-night",
+        "column-attacked"
+      ],
+      "note": "Their posts stand above the drawn stretch of the ascent: a picture of 'strong positions on the road', not a known place. By night they leave for a nearby town whose place nobody knows, so they only move away and fade.",
+      "keys": [
+        {
+          "at": "sperre",
+          "along": [
+            0.07,
+            0.24
+          ],
+          "across": 650,
+          "alpha": 0
+        },
+        {
+          "at": "sperre +0.6",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "sperre +3.4",
+          "seconds": 1.8,
+          "across": 2200,
+          "alpha": 0
+        },
+        {
+          "at": "angriff +0.6",
+          "along": [
+            0.1,
+            0.3
+          ],
+          "across": 1200
+        },
+        {
+          "at": "angriff +0.7",
+          "seconds": 0.6,
+          "alpha": 1
+        },
+        {
+          "at": "angriff +1.3",
+          "seconds": 1.1,
+          "across": 140
+        },
+        {
+          "at": "berg +0.3",
+          "seconds": 1.4,
+          "across": 1600,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "carthaginians",
+      "kind": "carthaginians",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "heights-taken-at-night"
+      ],
+      "note": "The picked men climb from the camp into the empty posts.",
+      "keys": [
+        {
+          "at": "sperre",
+          "along": [
+            0,
+            0.02
+          ],
+          "across": 0,
+          "alpha": 0
+        },
+        {
+          "at": "sperre +3.6",
+          "seconds": 0.5,
+          "alpha": 1
+        },
+        {
+          "at": "sperre +4",
+          "seconds": 2.4,
+          "along": [
+            0.07,
+            0.24
+          ],
+          "across": 650
+        },
+        {
+          "at": "angriff +0.4",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "fires",
+      "kind": "fire",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "heights-taken-at-night"
+      ],
+      "note": "Camp fires left burning in the valley at the foot of the ascent.",
+      "keys": [
+        {
+          "at": "sperre",
+          "along": [
+            0,
+            0.008
+          ],
+          "across": -350,
+          "alpha": 0
+        },
+        {
+          "at": "sperre +2.8",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "angriff",
+          "seconds": 0.8,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "column",
+      "kind": "column",
+      "count": 26,
+      "basis": "source",
+      "facts": [
+        "column-attacked",
+        "nine-days-up"
+      ],
+      "note": "The long column of pack-animals and horsemen. A mark is not a number of animals; marks that go over the edge stand for 'many pack-animals were pushed over the precipice', not for a count.",
+      "keys": [
+        {
+          "at": "angriff",
+          "along": [
+            0.05,
+            0.22
+          ],
+          "across": 0,
+          "alpha": 0
+        },
+        {
+          "at": "angriff",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "angriff +0.2",
+          "seconds": 14,
+          "along": [
+            0.14,
+            0.34
+          ]
+        },
+        {
+          "at": "passhoehe +1",
+          "seconds": 4.5,
+          "along": [
+            0.74,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allobroges-gorge",
+      "kind": "allobroges",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "gorge-ambush"
+      ],
+      "note": "The second attack, in a gorge 'higher up': a stretch of the drawn route, not a known gorge.",
+      "keys": [
+        {
+          "at": "passhoehe",
+          "along": [
+            0.64,
+            0.7
+          ],
+          "across": 300,
+          "alpha": 0
+        },
+        {
+          "at": "passhoehe +0.1",
+          "seconds": 0.3,
+          "alpha": 1
+        },
+        {
+          "at": "passhoehe +1.8",
+          "seconds": 0.6,
+          "alpha": 0
+        }
+      ]
+    }
+  ],
+  "falls": [
+    {
+      "group": "column",
+      "mark": 9,
+      "at": "angriff +2.6"
+    },
+    {
+      "group": "column",
+      "mark": 14,
+      "at": "angriff +3.3"
+    },
+    {
+      "group": "column",
+      "mark": 6,
+      "at": "angriff +4.1"
+    },
+    {
+      "group": "column",
+      "mark": 18,
+      "at": "angriff +4.9"
+    },
+    {
+      "group": "column",
+      "mark": 11,
+      "at": "berg +1.6"
+    },
+    {
+      "group": "column",
+      "mark": 16,
+      "at": "berg +2.8"
+    },
+    {
+      "group": "column",
+      "mark": 8,
+      "at": "berg +3.9"
+    },
+    {
+      "group": "column",
+      "mark": 20,
+      "at": "berg +5"
+    },
+    {
+      "group": "column",
+      "mark": 12,
+      "at": "berg +6.1"
+    },
+    {
+      "group": "column",
+      "mark": 4,
+      "at": "berg +7"
+    }
+  ],
+  "flashes": [
+    {
+      "at": "angriff +2.2",
+      "on": {
+        "route": 0.14,
+        "across": 60
+      },
+      "facts": [
+        "column-attacked"
+      ]
+    },
+    {
+      "at": "angriff +2.5",
+      "on": {
+        "route": 0.2,
+        "across": 60
+      },
+      "facts": [
+        "column-attacked"
+      ]
+    },
+    {
+      "at": "angriff +2.9",
+      "on": {
+        "route": 0.27,
+        "across": 60
+      },
+      "facts": [
+        "column-attacked"
+      ]
+    },
+    {
+      "at": "passhoehe +0.2",
+      "on": {
+        "route": 0.66,
+        "across": 60
+      },
+      "facts": [
+        "gorge-ambush"
+      ]
+    },
+    {
+      "at": "passhoehe +0.6",
+      "on": {
+        "route": 0.69,
+        "across": 60
+      },
+      "facts": [
+        "gorge-ambush"
+      ]
+    }
+  ],
+  "snow": {
+    "above_m": 2750,
+    "soft_m": 150,
+    "around": {
+      "route": 1
+    },
+    "radius_km": 10,
+    "keys": [
+      {
+        "at": "passhoehe +4.8",
+        "seconds": 2.5,
+        "strength": 1
+      }
+    ],
+    "facts": [
+      "snow-lying-on-summit"
+    ],
+    "why": "Polybius 3.54.1: snow gathering 'around the heights' (περὶ τοὺς ἄκρους). Lying snow on ground above 2750 m within about 10 km of the pass, fading out with distance; the derived saddle (2478 m) stays bare. The height is a choice, not a measurement of 218 BC. No falling snow, no storm, no sky."
+  },
+  "texts": [
+    {
+      "text": "eine mögliche Route: Col Clapier",
+      "kind": "route-label",
+      "from": "sperre +1.2",
+      "to": "passhoehe +1",
+      "on": {
+        "route": 0.3,
+        "across": -650
+      },
+      "without_fact": "label"
+    },
+    {
+      "text": "eine mögliche Route: Col Clapier",
+      "kind": "route-label",
+      "from": "passhoehe +1.5",
+      "to": "poebene.end +1.5",
+      "on": {
+        "route": 0.62,
+        "across": -900
+      },
+      "without_fact": "label"
+    },
+    {
+      "text": "Tag 9",
+      "kind": "counter",
+      "from": "passhoehe +3",
+      "to": "poebene.end +1.5",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "nine-days-up"
+      ]
+    },
+    {
+      "text": "Polybius: auf der Passhöhe · Livius: am nächsten Morgen",
+      "kind": "caption",
+      "from": "poebene +2.6",
+      "to": "poebene.end +1.5",
+      "screen": [
+        0.5,
+        0.9
+      ],
+      "facts": [
+        "view-of-italy",
+        "livy-view-on-the-march"
+      ]
+    }
+  ],
+  "arrows": [
+    {
+      "from": {
+        "route": 1
+      },
+      "to": [
+        20000,
+        -3000
+      ],
+      "at": "poebene +0.8",
+      "grow": 2.2,
+      "facts": [
+        "view-of-italy"
+      ]
+    }
+  ]
+}

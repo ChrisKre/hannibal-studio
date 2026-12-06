@@ -2,7 +2,7 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker) done and approved. Next 1.5 (map).
+**Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done and approved. 1.3 (script) approved: draft A. 1.4 (fact checker) and 1.5 (map) done and approved. Next 1.6 (scene and preview).
 
 Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, **at most three active at once**: now **Script, Library and Map** ([lanes](lanes.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
 
@@ -33,7 +33,9 @@ As of 5 Dec 2026:
 - **Script:** `content/scripts/alpen-30s-a.json`, approved by the owner (step 1.3). Drafts B and C stay beside it, unused.
 - **Fact checker:** the `fact-checker` agent, which sees only `npm run script-packet`; its report goes in through `npm run review` to `content/reviews/`. Planted test copies in `tests/planted/`.
 
-There is no map, no scene and no renderer.
+- **Map (step 1.5, approved):** `npm run map -- fetch | build | stills` ([map.md](map.md)). Eight GLO-30 files (heights and water masks for 6–8 E, 44–46 N), the licence and the product handbook, recorded with hashes in `data/provenance.json`. A GeoTIFF reader on `node:zlib` (no packages). The Alps stage (`data/map/alps.json`): 90 × 50.6 km, transverse Mercator, relief at 20 m, rivers from the heights, the saddle at Col Clapier found in the heights. Builds in about 40 s; two builds and two renders are identical. 27 tests.
+
+There is no scene and no film renderer yet.
 
 ## Steps
 
@@ -48,7 +50,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.2b Verification and routines ✔ | `verified` status; the fact-verifier run by hand on all 33 facts with 4 planted errors (all caught; 5 partly-supported facts fixed, 33/33 verified); GitHub Actions with auto-merge for routine pull requests; `contradiction` issues; Verify and Grow switched on 5 Dec. See [decisions](decisions.md) |
 | 1.3 Script ✔ | German beats, each with something visible. Read aloud. **Owner approves**. Draft A (`content/scripts/alpen-30s-a.json`), 5 beats, 68 words, about 31–35 s; B and C kept unused |
 | 1.4 Fact checker ✔ | `.claude/agents/fact-checker.md`. It sees only the script and the passages. It must find no unsupported sentence in the real script, and catch three errors planted in a copy. Result: real script 0 unsupported (9 supported, 2 partly); planted copy: all three flagged, the night attack and men-for-animals as unsupported, the snow-storm only as partly. After the owner's rewording: 10 supported, 1 partly (the snow) |
-| 1.5 Map | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills** |
+| 1.5 Map ✔ | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills**. Four stills in `renders/map/alps` (overview with notes, stage, ascent, pass); the owner took every recommendation ([decisions](decisions.md)) |
 | 1.6 Scene and preview | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet |
 | 1.7 Film | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes |
 | 1.8 Silent test | Someone watches without sound and says what happened |
