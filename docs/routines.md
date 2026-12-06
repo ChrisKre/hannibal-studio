@@ -1,6 +1,6 @@
 # Routines
 
-Scheduled cloud agents that keep the knowledge base sound and growing. Decided on 5 Dec 2026 ([decisions](decisions.md)). Each run starts from `main`, works on a branch `routine/NAME-DATE`, and opens a pull request labelled `routine`. GitHub Actions runs `npm test` and `npm run check`, and sizes it with the size rule ([lanes](lanes.md#workflow)). It merges itself if both pass, it is `small` (at most 30 facts, no binding docs, no withdrawn fact) and it has no `contradiction` label. A bigger one waits for the owner.
+Scheduled cloud agents that keep the knowledge base sound and growing, and (once switched on) build ready stories. Decided on 5 Dec 2026 ([decisions](decisions.md)). Each run starts from `main`, works on a branch `routine/NAME-DATE`, and opens a pull request labelled `routine`. GitHub Actions runs `npm test` and `npm run check`, and sizes it with the size rule ([lanes](lanes.md#workflow)). It merges itself if both pass, it is `small` (at most 30 facts, no binding docs, no withdrawn fact) and it has no `contradiction` label. A bigger one waits for the owner.
 
 Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; if the machine has an older Node, it says so in the pull request and stops.
 
@@ -31,6 +31,21 @@ Each video also gets a **random sample of about 10 of its facts** for the owner 
 4. Open the pull request with what was added, what surprised, and what is still missing.
 
 A run adds at most about 30 facts, so that the verifier's work stays readable.
+
+## Build: twice a week (defined, not switched on)
+
+Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It is switched on only after the owner has approved step 1.2b, step 1.3 is open, and one run started by hand from a thread on a real story has been compared with what the owner would have done. Planned schedule: Tuesday and Thursday 02:00 Berlin, clear of Grow (Monday 03:00) and Verify (daily 06:00).
+
+1. Read [AGENTS.md](../AGENTS.md), [lanes.md](lanes.md) and [plan.md](plan.md); run `npm run status`. The open milestone is the lowest-numbered open milestone on GitHub.
+2. **Stop** without a pull request if: the open milestone's step has not been started by the owner (plan.md says which step is current); or three pull requests from Build (`build/*` branches) are still open. Say why in the final message.
+3. Pick work, oldest first: a `bug` labelled `ready`, else a `story` labelled `ready` in the open milestone. Skip anything labelled `blocked`, `in-progress`, `needs-owner` or `hold`, and skip what a cloud run cannot do: the Research and Script lanes (Verify, Grow and the owner's threads do those), anything that needs `HANNIBAL_LIBRARY`, renders that must run on the owner's PC, and anything that would write `content/scripts/`, `content/scenes/` or `content/checks/`. If nothing is left, stop.
+4. Label the issue `in-progress`. Branch `build/ISSUE-SLUG` from `main`.
+5. Read what the lane's row in the "Read before" table of AGENTS.md lists. Implement the story's acceptance criteria and nothing more. Tests go in `tests/`, on held-out data, in temporary folders. A bug fix starts with a test that fails.
+6. If the story needs more than its criteria say, needs a fact that does not exist, or needs an owner's choice: stop. Comment on the issue with what is missing, label it `blocked` (and `needs-owner` if it needs the owner), remove `in-progress`, and open a research story or a `decision` issue instead. Never widen a fact or a story to fit.
+7. `npm run check` and `npm test` must pass. Commit (never `--no-verify`), push the branch, and open a pull request with the template filled in, `Closes #ISSUE`, the lane label and the milestone. CI sizes it; a big one waits for the owner.
+8. Final message: the issue, the pull request, and anything unverified, skipped or failed, in five lines or fewer.
+
+Hard rules, besides AGENTS.md: one issue per run; never push to `main`; never merge; never start the next plan step; never write German script text; never touch `content/checks/`, `content/verdicts/`, `content/scripts/`, `content/scenes/`.
 
 ## Not routines
 
