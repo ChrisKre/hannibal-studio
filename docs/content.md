@@ -104,6 +104,37 @@ Written only by `npm run review FILE`, from the fact-checker's report on one scr
 - The hash covers every beat's id, sentences and `without_fact`, and the sources and passages behind its facts. If any changes, the review lapses (a warning).
 - `unsupported` is an error until the sentence changes. `partly` is a warning.
 
+## Scenes: `content/scenes/ID.json`
+
+What is seen, second by second, for one script on one stage. `src/scene/model.ts` turns it into a moment: `momentOf(scene, second)` gives everything a frame needs (camera, route drawn so far, moods, marks, flashes, snow, texts, arrows), from the file and the second alone. `npm run scene -- times ID` prints the beats and their times; `npm run scene -- stills ID [SECONDS…]` draws stills in headless Chrome (GPU off) into `renders/scenes/ID/`.
+
+```json
+{
+  "format": 1, "title": "…", "script": "alpen-30s-a", "stage": "alps",
+  "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…" },
+  "route": { "id": "col-clapier", "keys": [{ "at": "sperre +0.2", "seconds": 1.6, "to": 0.4 }] },
+  "camera": [{ "at": "angriff +1", "seconds": 5, "look": { "route": 0.2 }, "width_km": 10 }],
+  "moods": [{ "at": "angriff +1.4", "seconds": 1.5, "mood": "danger", "strength": 1, "on": { "route": 0.2 }, "radius_km": 2.5 }],
+  "groups": [{ "id": "column", "kind": "column", "count": 26, "basis": "source", "facts": ["column-attacked"], "keys": [{ "at": "angriff", "along": [0.05, 0.22], "alpha": 1 }] }],
+  "falls": [{ "group": "column", "mark": 9, "at": "angriff +2.6" }],
+  "flashes": [{ "at": "angriff +2.2", "on": { "route": 0.14, "across": 60 }, "facts": ["column-attacked"] }],
+  "snow": { "above_m": 2750, "soft_m": 150, "around": { "route": 1 }, "radius_km": 10, "keys": [], "facts": ["snow-lying-on-summit"], "why": "…" },
+  "texts": [{ "text": "Tag 9", "kind": "counter", "from": "passhoehe +3", "to": "poebene.end +1.5", "screen": [0.07, 0.1], "facts": ["nine-days-up"] }],
+  "arrows": [{ "from": { "route": 1 }, "to": [20000, -3000], "at": "poebene +0.8", "grow": 2.2, "facts": ["view-of-italy"] }]
+}
+```
+
+| Rule | Checked |
+|---|---|
+| **Times** count from the script's beats: `"angriff"` (its start), `"angriff +1.5"`, `"angriff.end -1"`, or plain seconds. A beat lasts its words at `words_per_minute` plus `pause`; the last is held `tail` more. Real speech lengths replace the count beat by beat (step 2) | Unknown beats are refused |
+| **Changes** (`camera`, `route.keys`, `moods`, group `keys`, `snow.keys`) each start `at` and take `seconds` (0 or none: a cut), from where the change before left off. Each list must be in time order | yes |
+| **Places** are stage metres `[east, north]`, or `{ "route": f, "across": m }`: a fraction of the route's length, and metres across it towards the higher ground (negative: the lower side) | |
+| **The route** is a built reconstruction (`data/map/STAGE.route.ID.json`, [map](map.md#routes)), drawn with short dashes and labelled by a `route-label` text | The file must exist |
+| **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals. `basis` is `source` when the facts named say it was there | |
+| **Falls**: a mark goes over the edge to the lower side and is gone after 1.6 s. Use them only where a fact says animals or men were lost that way | |
+| **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
+| **Texts**: `route-label`, `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
+
 ## Locked objects
 
 Any object in `content/` with `"locked": true` belongs to the owner. The editing hook refuses to change or remove it, matching it by its `id`.

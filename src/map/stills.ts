@@ -1,11 +1,12 @@
 /**
  * Stills for the owner, drawn by the same browser code the film will use: a tiny server on a free port, headless Chrome
  * with the GPU off, and each picture sent back from the page as a Blob. Pictures go to renders/map/STAGE (outside git).
+ * Scene pages (src/scene/) are served the same way.
  */
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { createServer, type IncomingMessage } from "node:http";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
 import { stripTypeScriptTypes } from "node:module";
 import { tmpdir } from "node:os";
@@ -36,7 +37,7 @@ export function chromePath(): string {
   return found;
 }
 
-const body = (req: IncomingMessage) =>
+export const body = (req: IncomingMessage) =>
   new Promise<Buffer>((ok, fail) => {
     const parts: Buffer[] = [];
     req.on("data", (d: Buffer) => parts.push(d));
@@ -44,8 +45,42 @@ const body = (req: IncomingMessage) =>
     req.on("error", fail);
   });
 
-/** Serves the page, the browser code and one stage's built files, and receives pictures. */
-export async function drawInChrome(root: string, mapDir: string, outDir: string, query: string, timeoutMs = 180000): Promise<string[]> {
+/** What a studio page is served from: folders by URL prefix ("web" → src/web …) and the module the page starts. */
+export interface Site {
+  dirs: Record<string, string>;
+  entry: string;
+}
+
+/** The stage pages: the browser code, and one stage's built files. */
+export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), map: mapDir }, entry });
+
+/** Serves a GET for a site: .ts with its types stripped, other files as they are, nothing outside the folders. */
+export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse): void {
+  const path = decodeURIComponent(new URL(req.url ?? "/", "http://localhost").pathname);
+  if (path === "/") {
+    res.setHeader("Content-Type", "text/html; charset=utf-8");
+    res.end(`<!doctype html><meta charset="utf-8"><title>Hannibal studio</title><style>html,body{margin:0;background:#000}</style><script>addEventListener("error",(e)=>fetch("/fail",{method:"POST",body:e.message+" at "+e.filename+":"+e.lineno}))</script><script type="module" src="${site.entry}"></script>`);
+    return;
+  }
+  const m = /^\/([\w-]+)\/(.+)$/.exec(path);
+  const dir = m ? site.dirs[m[1]!] : undefined;
+  const file = dir && normalize(join(dir, m![2]!));
+  if (!dir || !file || !file.startsWith(normalize(dir) + sep) || !existsSync(file) || !statSync(file).isFile()) {
+    res.statusCode = 404;
+    res.end();
+    return;
+  }
+  if (file.endsWith(".ts")) {
+    res.setHeader("Content-Type", "text/javascript; charset=utf-8");
+    res.end(stripTypeScriptTypes(readFileSync(file, "utf8")));
+  } else {
+    res.setHeader("Content-Type", file.endsWith(".json") ? "application/json" : "application/octet-stream");
+    res.end(readFileSync(file));
+  }
+}
+
+/** Serves a site to headless Chrome (GPU off) and receives the pictures it sends back as Blobs. */
+export async function drawInChrome(root: string, mapDir: string, outDir: string, query: string, timeoutMs = 180000, site: Site = stageSite(root, mapDir)): Promise<string[]> {
   const written: string[] = [];
   let finish!: () => void;
   let fail!: (e: Error) => void;
@@ -53,41 +88,22 @@ export async function drawInChrome(root: string, mapDir: string, outDir: string,
     finish = ok;
     fail = no;
   });
-  const web = join(root, "src", "web");
   const server = createServer(async (req, res) => {
     try {
-      const url = new URL(req.url ?? "/", "http://localhost");
-      const path = decodeURIComponent(url.pathname);
+      const path = decodeURIComponent(new URL(req.url ?? "/", "http://localhost").pathname);
       if (req.method === "POST") {
         const data = await body(req);
-        if (path.startsWith("/out/") && /^[\w-]+\.png$/.test(path.slice(5))) {
+        const name = path.slice(5);
+        if (path.startsWith("/out/") && /^[\w-]+(\.\d+)?\.png$/.test(name)) {
           mkdirSync(outDir, { recursive: true });
-          writeFileSync(join(outDir, path.slice(5)), data);
-          written.push(`${path.slice(5)} ${createHash("sha256").update(data).digest("hex").slice(0, 16)}`);
+          writeFileSync(join(outDir, name), data);
+          written.push(`${name} ${createHash("sha256").update(data).digest("hex").slice(0, 16)}`);
         } else if (path === "/done") finish();
         else if (path === "/fail") fail(new Error(`the page failed: ${data.toString("utf8")}`));
         res.end();
         return;
       }
-      if (path === "/") {
-        res.setHeader("Content-Type", "text/html; charset=utf-8");
-        res.end(`<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style><script type="module" src="/web/still.ts"></script>`);
-        return;
-      }
-      const [dir, rel] = path.startsWith("/web/") ? [web, path.slice(5)] : path.startsWith("/map/") ? [mapDir, path.slice(5)] : [undefined, ""];
-      const file = dir && normalize(join(dir, rel));
-      if (!file || !file.startsWith(dir + sep) || !existsSync(file)) {
-        res.statusCode = 404;
-        res.end();
-        return;
-      }
-      if (file.endsWith(".ts")) {
-        res.setHeader("Content-Type", "text/javascript; charset=utf-8");
-        res.end(stripTypeScriptTypes(readFileSync(file, "utf8")));
-      } else {
-        res.setHeader("Content-Type", file.endsWith(".json") ? "application/json" : "application/octet-stream");
-        res.end(readFileSync(file));
-      }
+      serveSite(site, req, res);
     } catch (e) {
       res.statusCode = 500;
       res.end(String(e));

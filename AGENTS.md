@@ -20,7 +20,8 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run review -- FILE` | Records the fact-checker's report on a script |
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
-| `npm run map -- fetch\|build\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, stills from headless Chrome ([map](docs/map.md)) |
+| `npm run map -- fetch\|build\|route\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, routes as least-cost paths, stills from headless Chrome ([map](docs/map.md)) |
+| `npm run scene -- times\|stills SCENE` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)) |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 | `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
 

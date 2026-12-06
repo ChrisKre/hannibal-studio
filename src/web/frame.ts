@@ -1,0 +1,280 @@
+/**
+ * One frame of a scene, drawn from its moment alone (src/scene/model.ts). The preview page, the stills and later the
+ * film all call `drawFrame`. Nothing here reads a clock or keeps state between frames, except caches of things that
+ * follow from the stage and the scene file (the painted ground, the snow sheet).
+ *
+ * Layout is 720 units on the short side; `scale` is pixels per unit.
+ */
+import { along, type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts";
+import { FRESCO } from "./fresco.ts";
+import { credit, draw, type Rivers, type Stage, texture } from "./ground.ts";
+import { drawMoods, type MoodNow } from "./moods.ts";
+
+type Ctx = CanvasRenderingContext2D;
+
+export interface Assets {
+  stage: Stage & { relief: { flat: number; top: number } };
+  relief: Uint8Array;
+  rivers: Rivers;
+  ground: HTMLCanvasElement;
+  snow: HTMLCanvasElement;
+}
+
+export const INK = {
+  route: "#321911",
+  halo: "rgba(240, 222, 178, 0.85)",
+  column: "#4b2412",
+  carthaginians: "#8a1f14",
+  allobroges: "#24425f",
+  fire: "255, 150, 40",
+  flash: "#f4e7c6",
+  font: "Georgia, 'Times New Roman', serif",
+};
+
+/**
+ * Lying snow as a sheet the size of the stage: white, shaded by the relief's light, on ground above `above_m`, fading
+ * in over `soft_m` and out with distance from the spot. Lakes are left as they are painted.
+ */
+export function snowSheet(stage: Assets["stage"], relief: Uint8Array, at: [number, number], s: { above_m: number; soft_m: number; radius_km: number }): HTMLCanvasElement {
+  const c = document.createElement("canvas");
+  [c.width, c.height] = [stage.width, stage.height];
+  const image = new ImageData(stage.width, stage.height);
+  const { west, north, cell } = stage.box;
+  const R = s.radius_km * 1000;
+  const ease = (u: number) => {
+    const v = Math.min(1, Math.max(0, u));
+    return v * v * (3 - 2 * v);
+  };
+  const i0 = Math.max(0, Math.floor((at[0] - R - west) / cell));
+  const i1 = Math.min(stage.width, Math.ceil((at[0] + R - west) / cell));
+  const j0 = Math.max(0, Math.floor((north - at[1] - R) / cell));
+  const j1 = Math.min(stage.height, Math.ceil((north - at[1] + R) / cell));
+  for (let j = j0; j < j1; j++) {
+    const y = north - (j + 0.5) * cell;
+    for (let i = i0; i < i1; i++) {
+      const k = j * stage.width + i;
+      if (relief[4 * k + 2]! & 1) continue;
+      const h = (relief[4 * k + 1]! / 255) ** 2 * stage.relief.top;
+      const high = ease((h - s.above_m) / s.soft_m);
+      if (high <= 0) continue;
+      const d = Math.hypot(west + (i + 0.5) * cell - at[0], y - at[1]);
+      const near = 1 - ease((d - 0.55 * R) / (0.45 * R));
+      if (near <= 0) continue;
+      const lit = relief[4 * k]! / stage.relief.flat;
+      const v = Math.min(1, Math.max(0.55, 0.6 + 0.42 * lit));
+      image.data.set([Math.round(246 * v), Math.round(247 * v), Math.round(250 * v), Math.round(205 * high * near)], 4 * k);
+    }
+  }
+  c.getContext("2d")!.putImageData(image, 0, 0);
+  return c;
+}
+
+/** Stage metres to pixels, for a view and a picture. */
+export function projector(view: View, W: number, H: number, scale: number) {
+  const [uw, uh] = [W / scale, H / scale];
+  return {
+    x: (x: number) => ((x - view.x) / view.mpu + uw / 2) * scale,
+    y: (y: number) => ((view.y - y) / view.mpu + uh / 2) * scale,
+  };
+}
+
+function sheetOver(ctx: Ctx, sheet: HTMLCanvasElement, stage: Stage, view: View, scale: number, alpha: number): void {
+  if (alpha <= 0.003) return;
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const [uw, uh] = [W / scale, H / scale];
+  const cell = stage.box.cell;
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = alpha;
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(sheet, (view.x - (uw / 2) * view.mpu - stage.box.west) / cell, (stage.box.north - (view.y + (uh / 2) * view.mpu)) / cell, (uw * view.mpu) / cell, (uh * view.mpu) / cell, 0, 0, W, H);
+  ctx.restore();
+}
+
+function haloText(ctx: Ctx, text: string, x: number, y: number, size: number, alpha: number, opts: { italic?: boolean; bold?: boolean; align?: CanvasTextAlign } = {}): void {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.font = `${opts.italic ? "italic " : ""}${opts.bold ? "bold " : ""}${size}px ${INK.font}`;
+  ctx.textAlign = opts.align ?? "left";
+  ctx.textBaseline = "middle";
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = INK.halo;
+  ctx.lineWidth = size * 0.32;
+  ctx.strokeText(text, x, y);
+  ctx.fillStyle = FRESCO.ink;
+  ctx.fillText(text, x, y);
+  ctx.restore();
+}
+
+/** Draws the moment. `view` is the scene's camera unless the preview's free camera replaces it. */
+export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: number, view: View = m.view): void {
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const P = projector(view, W, H, scale);
+  const u = scale;
+
+  draw(ctx, { stage: a.stage, rivers: a.rivers }, a.ground, view, scale);
+  sheetOver(ctx, a.snow, a.stage, view, scale, m.snow);
+  texture(ctx);
+
+  const moods: MoodNow[] = m.moods.map((q) => ({ mood: q.mood, strength: q.strength, spot: [P.x(q.x), P.y(q.y)], radius: (q.radius / view.mpu) * u }));
+  drawMoods(ctx, moods, m.t);
+
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  // The route: short dashes, the grade `reconstructed` (docs/evidence.md), drawn as far as the moment says.
+  const line = routeUpTo(scene.route, m.route.to);
+  if (line.length > 1) {
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    const path = () => {
+      ctx.beginPath();
+      line.forEach(([x, y], i) => (i ? ctx.lineTo(P.x(x), P.y(y)) : ctx.moveTo(P.x(x), P.y(y))));
+    };
+    ctx.setLineDash([]);
+    ctx.strokeStyle = INK.halo;
+    ctx.lineWidth = 4.6 * u;
+    path();
+    ctx.stroke();
+    ctx.setLineDash([5 * u, 4.5 * u]);
+    ctx.lineDashOffset = 0;
+    ctx.strokeStyle = INK.route;
+    ctx.lineWidth = 2.2 * u;
+    path();
+    ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  // Marks: signs, not soldiers; their size is in layout units and claims no number.
+  for (const k of m.marks) {
+    const [x, y] = [P.x(k.x), P.y(k.y)];
+    if (x < -50 * u || y < -50 * u || x > W + 50 * u || y > H + 50 * u) continue;
+    ctx.globalAlpha = k.alpha;
+    if (k.kind === "fire") {
+      const flicker = 0.78 + 0.22 * Math.sin(m.t * 9.1 + k.index * 1.7) * Math.sin(m.t * 5.3 + k.index * 0.9);
+      const r = 6 * u;
+      const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+      g.addColorStop(0, `rgba(255, 236, 170, ${(0.95 * flicker).toFixed(4)})`);
+      g.addColorStop(0.3, `rgba(${INK.fire}, ${(0.75 * flicker).toFixed(4)})`);
+      g.addColorStop(1, `rgba(${INK.fire}, 0)`);
+      ctx.fillStyle = g;
+      ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    } else if (k.kind === "allobroges") {
+      const s = 6 * u;
+      ctx.beginPath();
+      ctx.moveTo(x, y - s);
+      ctx.lineTo(x + s * 0.9, y + s * 0.6);
+      ctx.lineTo(x - s * 0.9, y + s * 0.6);
+      ctx.closePath();
+      ctx.lineWidth = 1.6 * u;
+      ctx.strokeStyle = INK.halo;
+      ctx.stroke();
+      ctx.fillStyle = INK.allobroges;
+      ctx.fill();
+    } else {
+      if (k.from) {
+        // The way it went over the edge, fading behind it.
+        const [fx, fy] = [P.x(k.from[0]), P.y(k.from[1])];
+        const g = ctx.createLinearGradient(fx, fy, x, y);
+        g.addColorStop(0, "rgba(75, 36, 18, 0)");
+        g.addColorStop(1, "rgba(75, 36, 18, 0.9)");
+        ctx.globalAlpha = 1 - 0.6 * k.falling;
+        ctx.strokeStyle = g;
+        ctx.lineWidth = 2.6 * u;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(fx, fy);
+        ctx.lineTo(x, y);
+        ctx.stroke();
+      }
+      const r = (k.kind === "carthaginians" ? 4.2 : 3.4) * u * (1 - 0.3 * k.falling);
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, 2 * Math.PI);
+      ctx.lineWidth = 1.4 * u;
+      ctx.strokeStyle = INK.halo;
+      ctx.stroke();
+      ctx.fillStyle = k.kind === "carthaginians" ? INK.carthaginians : INK.column;
+      ctx.fill();
+    }
+  }
+  ctx.globalAlpha = 1;
+
+  // Strikes: a ring that widens and fades.
+  for (const f of m.flashes) {
+    const [x, y] = [P.x(f.x), P.y(f.y)];
+    ctx.globalAlpha = 1 - f.age;
+    ctx.lineWidth = (4.2 - 2.4 * f.age) * u;
+    ctx.strokeStyle = INK.flash;
+    ctx.beginPath();
+    ctx.arc(x, y, (6 + 20 * f.age) * u, 0, 2 * Math.PI);
+    ctx.stroke();
+    ctx.strokeStyle = INK.carthaginians;
+    ctx.lineWidth = 2 * u;
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+
+  // Arrows: a gesture that arcs over the ground, so it does not read as a way marched. It grows from its start.
+  for (const ar of m.arrows) {
+    const [x0, y0] = [P.x(ar.from[0]), P.y(ar.from[1])];
+    const [xe, ye] = [P.x(ar.to[0]), P.y(ar.to[1])];
+    const len = Math.hypot(xe - x0, ye - y0);
+    // The control point lifts the middle by a fifth of the length, on the upper side of the picture.
+    let [nx, ny] = [-(ye - y0) / len, (xe - x0) / len];
+    if (ny > 0) [nx, ny] = [-nx, -ny];
+    const [cx, cy] = [(x0 + xe) / 2 + nx * len * 0.2, (y0 + ye) / 2 + ny * len * 0.2];
+    // The first part of the curve, up to `grow` (de Casteljau).
+    const g = ar.grow;
+    const [qx, qy] = [x0 + (cx - x0) * g, y0 + (cy - y0) * g];
+    const [x1, y1] = [(1 - g) ** 2 * x0 + 2 * (1 - g) * g * cx + g * g * xe, (1 - g) ** 2 * y0 + 2 * (1 - g) * g * cy + g * g * ye];
+    const ang = Math.atan2(y1 - qy, x1 - qx);
+    const head = 12 * u;
+    for (const [style, width] of [[INK.halo, 6.5], [FRESCO.ink, 3]] as const) {
+      ctx.strokeStyle = style;
+      ctx.fillStyle = style;
+      ctx.lineWidth = width * u;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(x0, y0);
+      ctx.quadraticCurveTo(qx, qy, x1 - Math.cos(ang) * head * 0.6, y1 - Math.sin(ang) * head * 0.6);
+      ctx.stroke();
+      const grow = width > 4 ? 1.5 * u : 0;
+      ctx.beginPath();
+      ctx.moveTo(x1 + Math.cos(ang) * grow, y1 + Math.sin(ang) * grow);
+      ctx.lineTo(x1 - Math.cos(ang - 0.42) * (head + grow), y1 - Math.sin(ang - 0.42) * (head + grow));
+      ctx.lineTo(x1 - Math.cos(ang + 0.42) * (head + grow), y1 - Math.sin(ang + 0.42) * (head + grow));
+      ctx.closePath();
+      ctx.fill();
+    }
+  }
+
+  // Words on screen: only what the eye needs (docs/storytelling.md).
+  for (const tx of m.texts) {
+    if (tx.kind === "route-label" && tx.at) {
+      haloText(ctx, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), 15 * u, tx.alpha, { italic: true, align: "center" });
+    } else if (tx.kind === "counter" && tx.screen) {
+      haloText(ctx, tx.text, tx.screen[0] * W, tx.screen[1] * H, 30 * u, tx.alpha, { bold: true });
+    } else if (tx.screen) {
+      const size = 17 * u;
+      ctx.save();
+      ctx.font = `${size}px ${INK.font}`;
+      const w = ctx.measureText(tx.text).width + 28 * u;
+      ctx.globalAlpha = tx.alpha * 0.8;
+      ctx.fillStyle = "rgba(240, 226, 190, 0.92)";
+      ctx.fillRect(tx.screen[0] * W - w / 2, tx.screen[1] * H - size * 0.95, w, size * 1.9);
+      ctx.restore();
+      haloText(ctx, tx.text, tx.screen[0] * W, tx.screen[1] * H, size, tx.alpha, { align: "center" });
+    }
+  }
+  ctx.restore();
+  credit(ctx, scale);
+}
+
+/** The snow spot of a scene, for building its sheet. */
+export const snowSpot = (scene: Scene): [number, number] => {
+  const p = scene.file.snow.around;
+  if (Array.isArray(p)) return p;
+  const q = along(scene.route, p.route);
+  return [q.x + q.high[0] * (p.across ?? 0), q.y + q.high[1] * (p.across ?? 0)];
+};
