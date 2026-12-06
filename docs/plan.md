@@ -16,7 +16,7 @@ As of 5 Dec 2026:
 - **Agents and skills:** the `research` skill; the `fact-verifier` agent, which sees only `npm run packet`.
 - **Routines:** two cloud scheduled tasks on the GitHub repository, described in [routines.md](routines.md): Verify daily at 06:00 and Grow on Mondays at 03:00 (Berlin). Their pull requests are labelled `routine` and merge themselves when the check passes and no `contradiction` is raised.
 - **Formats** in [content.md](content.md): documents, sources, facts, checks, verdicts, scripts.
-- **Workflow** (6 Dec): lanes and shared-file owners in [lanes.md](lanes.md); GitHub issue templates (story, bug, contradiction, chore), labels, one milestone per step, a pull request template.
+- **Workflow** (6 Dec): lanes and shared-file owners in [lanes.md](lanes.md); GitHub issue templates (story, bug, contradiction, chore), labels, one milestone per step, a pull request template. The size rule labels pull requests `small` (merge themselves) or `owner-review`; the guard refuses pushes to `main` and merges; `npm run check` also checks links in the docs and the command table.
 
 There is no script, no script fact-checker, no map, no scene and no renderer.
 

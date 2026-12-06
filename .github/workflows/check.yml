@@ -1,6 +1,9 @@
 # The same rules as the local pre-commit hook, for every push and pull request.
-# A pull request labelled "routine" merges itself when everything passes, unless it is also labelled "contradiction":
-# then it waits for the owner.
+# Every pull request is sized by the size rule (src/check/size.ts, run from the base branch so a pull request cannot
+# change the rule that judges it) and labelled "small" or "owner-review".
+# A small pull request merges itself when the check passes, unless it carries "contradiction", "owner-review",
+# "needs-owner" or "hold". Everything else waits for the owner. "owner-review" is never removed by CI: the owner
+# removes it to let a pull request merge itself. See docs/lanes.md.
 name: check
 
 on:
@@ -13,6 +16,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -24,15 +31,62 @@ jobs:
       - run: npm test
       - run: npm run check
 
+  size:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    outputs:
+      size: ${{ steps.size.outputs.size }}
+    steps:
+      - name: Check out the base branch, not the pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - name: Size the pull request
+        id: size
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          echo "[" > files.json
+          page=1
+          while :; do
+            batch=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page")
+            [ "$(echo "$batch" | jq length)" -eq 0 ] && break
+            [ "$page" -gt 1 ] && echo "," >> files.json
+            echo "$batch" >> files.json
+            page=$((page + 1))
+          done
+          echo "]" >> files.json
+          # Until the base branch knows the size rule, every pull request counts as big.
+          node src/cli/studio.ts size < files.json > size.txt || printf 'big\n- the base branch has no size rule yet\n' > size.txt
+          size=$(head -n1 size.txt)
+          echo "size=$size" >> "$GITHUB_OUTPUT"
+          { echo "### Size: $size"; tail -n +2 size.txt; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$size" = "small" ]; then
+            gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=small" > /dev/null
+          else
+            gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=owner-review" > /dev/null
+            gh api -X DELETE "repos/$REPO/issues/$PR/labels/small" > /dev/null 2>&1 || true
+          fi
+
   automerge:
-    needs: check
+    needs: [check, size]
     if: >-
       github.event_name == 'pull_request' &&
-      contains(github.event.pull_request.labels.*.name, 'routine') &&
-      !contains(github.event.pull_request.labels.*.name, 'contradiction')
+      needs.size.outputs.size == 'small' &&
+      !contains(github.event.pull_request.labels.*.name, 'contradiction') &&
+      !contains(github.event.pull_request.labels.*.name, 'owner-review') &&
+      !contains(github.event.pull_request.labels.*.name, 'needs-owner') &&
+      !contains(github.event.pull_request.labels.*.name, 'hold') &&
+      !github.event.pull_request.draft
     runs-on: ubuntu-latest
     steps:
-      - name: Merge the routine's pull request
+      - name: Merge the small pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh pr merge "${{ github.event.pull_request.number }}" --repo "${{ github.repository }}" --squash --delete-branch

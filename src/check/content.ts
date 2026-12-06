@@ -7,6 +7,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
+import { checkDocs } from "./docs.ts";
 
 export type Level = "error" | "warning";
 export interface Issue {
@@ -320,5 +321,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         if (!m[k]) out.push({ level: "error", where: `library/free/${d.name}`, text: `meta.json needs "${k}"` });
     }
   }
+  // Docs and repo agree: only on a full check, since no single content file can break them.
+  if (!wanted) out.push(...checkDocs(root));
   return out;
 }

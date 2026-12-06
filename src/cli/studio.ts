@@ -11,6 +11,7 @@ import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
 import { checkFact, checkProject, type Fact, type Issue, Project, type Source } from "../check/content.ts";
+import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -220,6 +221,18 @@ async function library(args: string[]): Promise<number> {
   return code;
 }
 
+/**
+ * `size`: reads a pull request's changed files (GitHub's list, as JSON) on stdin, prints `small` or `big`, then why.
+ * CI runs it from the base branch, so a pull request cannot change the rule that judges it.
+ */
+function size(): number {
+  const files = JSON.parse(readFileSync(0, "utf8") || "[]") as ChangedFile[];
+  const s = classify(files.flat());
+  console.log(s.size);
+  for (const r of s.reasons) console.log(`- ${r}`);
+  return 0;
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const code =
   cmd === "check" ? report(checkProject(ROOT, rest.length ? rest : undefined))
@@ -230,5 +243,6 @@ const code =
   : cmd === "sources" ? sources()
   : cmd === "packet" ? packet(rest)
   : cmd === "verdict" ? verdict(rest[0])
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, sign FACT, library rebuild [DOC…]");
+  : cmd === "size" ? size()
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, sign FACT, library rebuild [DOC…], size < FILES.json");
 process.exit(code);

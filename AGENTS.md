@@ -19,6 +19,7 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
+| `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
 
 ## Evidence rules
 
@@ -48,7 +49,7 @@ Details in [lanes](docs/lanes.md).
 
 - **One lane per thread** (Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
 - **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready` in the open milestone. Milestones are the steps of the plan.
-- **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge: only the owner merges, except `routine` pull requests, which merge themselves when the check passes.
+- **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). CI sizes every pull request: a `small` one merges itself when the check passes; a big one is labelled `owner-review` and waits for the owner ([lanes](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
 - **Shared files have one writer** ([lanes](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.
 
