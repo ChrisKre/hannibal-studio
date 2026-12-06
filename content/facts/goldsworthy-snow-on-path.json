@@ -8,7 +8,9 @@
   ],
   "when": "late Oct or early Nov 218 BC",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "snow-lying-on-summit"
+  ],
   "compared": {
     "hash": "fa5a238d8013fe42ed11886b1fa433be67cfb530c9c304c89be573038f78f0f2"
   }

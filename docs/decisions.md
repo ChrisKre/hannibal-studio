@@ -9,6 +9,7 @@ Settled by the owner, while discussing a daily routine that turns the library in
 | Decision | Why |
 |---|---|
 | **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses** (signs it `checked`), besides the random sample of about 10 | The knowledge base can grow faster than the owner can review it; his time goes to the facts a published video actually rests on and could get wrong. Which facts count as questionable is still open on the design page |
+| **Interim: Polybius rules on the snow at the pass.** Goldsworthy's snow building up on the path (`goldsworthy-snow-on-path`) is kept as a rival reading of `snow-lying-on-summit`; the scripts keep Polybius (snow around the heights, [#39](https://github.com/ChrisKre/hannibal-studio/issues/39)). Only this case: which source rules in general stays open in [#46](https://github.com/ChrisKre/hannibal-studio/issues/46) | The owner, after the hand run found the difference. Polybius is the ancient witness; Goldsworthy retells him and goes further. Until a script can record a ruling, the three Alps scripts warn that they use a disputed fact without saying so |
 
 ## 6 December 2026: step 1.6 approved; Library, Map and Export active, then G6 and Research for Export
 
