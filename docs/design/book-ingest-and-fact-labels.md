@@ -1,0 +1,93 @@
+# Design topic: bringing the owner's books in, and labels on facts
+
+**Status: open.** Nothing here is decided. This page holds the survey of the owner's first books, a first proposal for how books become passages, and the questions the owner has raised about fact labels and web sources. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Tracked by the discussion issue [#49](https://github.com/ChrisKre/hannibal-studio/issues/49). Related: [fact-sources-and-enrichment](fact-sources-and-enrichment.md) (#46) decides *which* sources count; this page is about *how* they come in and are found.
+
+**Until then nothing changes:** [evidence.md](../evidence.md) and [content.md](../content.md) apply as they are. The Library stories #22-#25 stay as written; this page may change their criteria once decided.
+
+## The owner's books (survey, 6 December 2026)
+
+Seven files on disk make four books and one thesis. All are modern scholarship in English and under copyright; none is an ancient text in translation (those come free: Polybius, Livy, Strabo are already in `library/free/`).
+
+| Book | Edition | Files | Text | Pages cited by |
+|---|---|---|---|---|
+| Adrian Goldsworthy, *The Punic Wars* | Cassell, London 2000. ISBN 0-304-35284-5 | One PDF of 424 pages (a scan with a recognised text layer), plus four parts that are exact page splits of it (1-28, 29-40, 147-165, 166-424) and two text extractions (1-146, 41-146) | Recognised text, good: a few errors (`Funic` 4 times against 630 `Punic`, `gn atest`), note numbers run into the text, words split at line ends, running heads | Printed page = PDF page − 4 in the body (checked on pages 46, 162, 200) |
+| Adrian Goldsworthy, *The Fall of Carthage: The Punic Wars 265-146 BC* | Cassell Military Paperbacks 2003. ISBN 0-304-36642-0. "First published … in 2000 as *The Punic Wars*" | One PDF of 412 pages, printed from a web page viewer (browser header and footer on each page) | **No text layer.** Images at about 180 dpi, clean and readable: needs text recognition | **Same text and same page numbers as the 2000 edition** (checked: the Gerunium passage is on page 200 in both) |
+| Adrian Goldsworthy, *Roman Warfare* | Cassell History of Warfare, London 2000 | One PDF of 225 pages (a scan with a recognised text layer) | Recognised text, good; maps and pictures on 34 pages without text | Printed page = PDF page (checked on 50, 150) |
+| Dexter Hoyos, *Hannibal's Dynasty: Power and politics in the western Mediterranean, 247-183 BC* | Routledge, London and New York 2003; the Taylor & Francis e-Library edition. Print ISBN 0-415-29911-X, e-book ISBN 0-203-41782-8 | PDF parts 1-61 and 62-111; pages 112-335 **only as a text extraction**; one text extraction of the whole | Born-digital, clean | E-library page numbers, which may differ from the print edition: to be checked |
+| Dexter Hoyos, *Mastering the West: Rome and Carthage at War* | Oxford University Press 2015, series Ancient Warfare and Civilization. ISBN 978-0-19-986010-4, eISBN 978-0-19-939174-5 | PDF parts 1-79, 80-165, 166-247, made from the e-book; one text extraction of the whole | Born-digital, clean; 20 pages of maps and figures | **No printed page numbers**: the PDF's pages are not the book's. Chapter and PDF page, or the print edition's pages if the owner has it |
+| Amish B. Smith, *The War That Made Rome An Empire: The Second Punic War and Its Enduring Social Impact* | MA thesis, University of Idaho, December 2023 | Only a text extraction | Clean | Pages are lost in the extraction; the PDF is needed |
+
+What the survey shows:
+
+- **A book is not a file.** One book arrives as a whole PDF, as page splits, as a second edition under another title and as text extractions, all overlapping. The page splits are byte-for-byte the same text as the whole; they add nothing once the whole is there.
+- **The text extractions cannot be cited.** They lost the page breaks, so no sentence in them has a page. They are useful for quick searching only; the passages must come from the PDFs.
+- **Two copies of one book help.** *The Fall of Carthage* has the same pages as *The Punic Wars*: one copy's recognised text can be proofread against the other's images, which is what gate G6 asks ("about 10 pages compared with their images").
+- **Endnotes are the most valuable part.** Goldsworthy and Hoyos name the ancient passage behind each claim in their notes (pages 369-391 in Goldsworthy). [evidence.md](../evidence.md#sources-and-documents) asks that a modern historian's claim name the ancient writer it rests on: the notes give exactly that link.
+- **E-books have no pages of their own.** *Mastering the West* must be cited by chapter, or by the print edition.
+- **The PDF metadata is unreliable.** One title field holds a web address and one author field holds the name of whoever printed it. Book details come from the title and copyright pages, not from the file.
+
+## A first proposal for the process
+
+For discussion; nothing built. Everything below happens in the private library (`HANNIBAL_LIBRARY`), never in git.
+
+1. **Drop.** Any file goes into `inbox/` unchanged: whole PDFs, parts, scans, photos, Word, text. Nothing is renamed or edited.
+2. **Register** (story #22). `npm run library -- add` asks for, or reads from the title and copyright pages, the book's details and writes `books/ID/meta.json`: author, title, subtitle, publisher, place, year, edition, ISBNs, series, language, kind (ancient text in translation, modern scholarship, thesis, popular), licence, and an `editions` list where one text appeared under two titles. Each file gets an entry: its name, `sha256`, PDF pages, which printed pages it covers, how it got its text (born-digital, recognised, none) and a note on quality. The original files are kept, hashed, and never changed.
+3. **Assemble.** A book's pages are taken from its files in an order the owner can see: the best witness for each printed page (born-digital before recognised, recognised before none). Page splits and duplicates are found by comparing text page by page and are listed, not deleted.
+4. **Extract** (stories #24, #25). Per printed page: the raw text as read, and a clean text with running heads, page numbers and line-end splits removed and note numbers marked. Recognition with tesseract.js for pages without text, as #25 planned.
+5. **Score.** Each page gets a quality figure (share of known words, recognition confidence). Pages below the line are listed. The owner compares about ten pages with their images before research uses the book (G6).
+6. **Passages.** A page is a passage, `p162.txt`, as [content.md](../content.md#documents-library) already allows. Endnotes become passages of their own (`n5-35.txt` for chapter 5, note 35) and each note number in a page points to its note. Where a note names an ancient passage ("Polybius 3.54"), the link is recorded so Research can go to the free text.
+7. **Search.** A local full-text index over all passages, free and private: `npm run library -- search "Gerunium"` gives document, page and the line.
+
+Open points in the process:
+
+- **Tools in TypeScript.** Reading PDF text layers needs a PDF reader (`pdfjs-dist` is the candidate); recognition needs `tesseract.js`. Both are packages, and the studio has none today. The survey above used the system's `pdftotext`, which is not part of the studio.
+- **E-book pages.** Cite *Mastering the West* by chapter and PDF page with a note that the pages are the e-book's, or ask the owner for the print pages.
+- **The thesis.** Is it published open access by its university? Then it can live in `library/free/` like the ancient texts. Its PDF is needed either way.
+
+## Where the books live
+
+| Option | Who can read them | Against |
+|---|---|---|
+| **A. The owner's PC only** (`HANNIBAL_LIBRARY`), as decided on 6 December | Sessions on the PC (Remote Control) | Cloud threads cannot read the books; research on them waits for the PC |
+| **B. The project's shared folder in the cloud** (where the owner has now uploaded them), used as `HANNIBAL_LIBRARY` by cloud sessions | Every thread in this project; not GitHub, not CI | The books live on a cloud service, not only on the PC; the folder is a network drive, slow for many small files |
+| **C. A second private GitHub repository** | Whoever has the repository | Full copyrighted texts in git history, which cannot be cleaned; ruled out by [content.md](../content.md#documents-library) ("its words never enter git") |
+
+A and B can be combined: originals and extracted pages in the cloud folder, a copy on the PC for offline work. In every option, GitHub holds only the book's details and page numbers (`content/sources/`), and CI reports a private source as "comparable only where the library is" (story #18).
+
+## Labels on facts
+
+Today every fact has a `kind`: `number`, `event`, `date`, `place`, `person`, `disagreement`, `open question`. That says *what sort of statement* it is. The owner's question is about *what it is about*: weather, troops, supply, terrain. That is a second, separate axis.
+
+| Question | Options to weigh | First suggestion (not decided) |
+|---|---|---|
+| Do facts need topic labels? | No, full-text search is enough · yes, a short fixed list · free tags | A fixed list in one file, which the check enforces; a label is added only when a video needs it. Free tags drift ("troops", "army", "soldiers") |
+| Which labels? | Start list: `weather` (season, snow, cold), `terrain` (passes, rivers, roads), `army` (sizes, units, losses), `elephants`, `cavalry`, `supply` (food, forage, pack animals), `peoples` (tribes, allies), `command` (decisions, speeches), `politics`, `navy` | Start with what the Alps video asks for and grow from there |
+| Also people, peoples and places? | As labels · as their own fields (`who`, `where`), linked to the map's places | Fields, because the map and the army card need them as data, not as words |
+| Structured numbers for troops? | Only in the claim · also a field such as `{ "count": 20000, "of": "infantry", "side": "carthage" }` | A field, when the army card needs it (step 2) |
+| Labels on book passages too? | Only facts carry labels · passages labelled by an agent while reading | Only facts. Passages are found by full-text search; a label on a passage is a guess about a page nobody has read yet |
+| Who sets labels, who checks them? | The researcher who writes the fact · the fact-verifier too | The researcher. The check only enforces the list; the verifier judges the claim, not the label |
+| How does one search? | `npm run find -- --label weather --where alps --when 218` · a filter in the preview page | The command first, the studio app later |
+
+## Web pages and other sources
+
+[evidence.md](../evidence.md#sources-and-documents) already says that modern historians are sources that judge but are not witnesses, and that a popular book or page is a hint and never the only support. For web pages that leaves:
+
+| Question | First suggestion (not decided) |
+|---|---|
+| How is a page kept? | Like a free download: the address, the date read, a saved copy with its `sha256` (and an archive link), author and site in `meta.json`. A page changes or vanishes; the saved copy is what the fact cites |
+| Free or private? | Free (`library/free/`) when its licence allows passing it on (old translations on LacusCurtius or Perseus, CC-licensed texts); otherwise private, like a book |
+| What may a web page support? | Ancient texts and scholarly articles as today's documents; encyclopedias, blogs and videos as leads only: they point to the ancient passage, which is then cited |
+| Images, maps, reconstructions | Out of scope until a video needs them; their licences differ from the text's |
+
+## Open questions for the owner
+
+1. Where do the books live: A, B, or both?
+2. Should the studio use packages for reading PDFs and recognising text (`pdfjs-dist`, `tesseract.js`)? [decisions.md](../decisions.md) asks for TypeScript only; it does not forbid packages, but the studio has none so far.
+3. Topic labels on facts: yes or no, and is the start list right?
+4. Is *Mastering the West* available in print, for page numbers?
+5. Is the thesis open access, and where is its PDF?
+6. Which book first? Suggestion: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
+
+## How to work on it
+
+Add findings here as work produces them. When the owner answers a question, a row goes into [decisions.md](../decisions.md) with a link to the discussion issue, the Library stories are updated, and the question leaves this page.
