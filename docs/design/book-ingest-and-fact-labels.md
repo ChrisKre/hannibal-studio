@@ -81,6 +81,37 @@ Today every fact has a `kind`: `number`, `event`, `date`, `place`, `person`, `di
 | What may a web page support? | Ancient texts and scholarly articles as today's documents; encyclopedias, blogs and videos as leads only: they point to the ancient passage, which is then cited |
 | Images, maps, reconstructions | Out of scope until a video needs them; their licences differ from the text's |
 
+## Images and maps
+
+Raised by the owner on 6 December 2026, with two modern maps of 218 BC (a reference-style map "Rome and Carthage at the Beginning of the Second Punic War" and a World History Encyclopedia map of the whole war). The use case: the borders of each side, such as Rome in red.
+
+**What a modern map is.** A historian's or illustrator's reading, not a witness. Both maps say so themselves ("shown approximately", "route debated"). No ancient writer draws a border; Polybius and Livy name places that belonged to, were allied with or went over to a side. So a map gives two things: **leads** (Sardinia is Roman in 218, so find the passage that says so) and **a drawn reading of the ground** (where a line runs), which is interpretation in the sense of [#46](fact-sources-and-enrichment.md), never a fact by itself.
+
+**A first test (6 December, scratch code, not the studio).** On the first map: colour picking found the red and the purple areas (with the legend boxes, which a real run masks out); ten cities with known positions fitted the map to longitude and latitude, and leaving each city out in turn put it back within 17-41 km. The fitting points were picked by hand; the map's own grid lines would do better. The two maps disagree already: the first colours all of North Africa down to the desert as Carthaginian, the second a coastal band, with Numidia as a kingdom of its own. Each disagreement is exactly what a video must either show as uncertain or settle from the texts.
+
+**A process, for discussion.**
+
+1. An image is a document like a book: `meta.json` with author, publisher or site, date, licence, address and `sha256`; kind (modern map, battle plan, photo of a find, reconstruction, old atlas).
+2. Fit it to the earth: control points (grid lines, or places whose position the studio already knows), a fitted transform, and the error left over, measured on points left out of the fit.
+3. Read it: colour areas into outlines (legend colours as keys, hatching closed up, labels filled in), symbols and labels into points with names. Lettering by text recognition or by an AI model reading the image; every name read is checked against the places list.
+4. Cite a region: a passage of an image is a box on it (`{ "document": "…", "region": [x, y, w, h] }`) with what was read there. The fact-verifier can be given the cropped image beside the text (its Read tool shows images).
+5. Never let the map's coast or rivers in: outlines are clipped to the studio's own coast and rivers from the heights. We always draw our own map; their images never appear in a video.
+6. Compare readings: where several maps agree, the line is drawn firmly; where they differ, the difference is the uncertainty, shown softly.
+
+**Other images with facts in them.**
+
+| Kind | What it can give | Weight |
+|---|---|---|
+| Maps and battle plans in the owner's books (e.g. *Mastering the West*, map 9, Trasimene) | Positions, deployments, phases, routes | The historian's reading; the notes name the ancient passages |
+| Old atlases (19th-century, public domain) | Borders, ancient names, peoples' areas | Older scholarship; free to keep |
+| Coins (Barcid silver from Spain, with elephants and heads) | What an elephant or a war elephant looked like; dates | Archaeological evidence, with a museum's record |
+| Finds and site plans (weapons, armour, Carthage's harbours, camps) | How troops and towns looked, sizes | Evidence, with an excavation report |
+| Photos and satellite images of passes and battlefields | The ground today, snow, slopes | The ground, not the past; heights the studio already has |
+| Tables and charts in books (army sizes, chronologies) | Numbers in a form scripts need | As the book |
+| Paintings and reconstructions (Turner, modern illustrators) | How later people imagined it | None as evidence; useful for the look |
+
+**Open points.** Licences differ per image and must be recorded before anything is read; an AI model reading a map needs the same independent check as any fact; the studio has no image reading in TypeScript yet (PNG decoding can use `node:zlib`, as the GeoTIFF reader does; JPEG needs a package).
+
 ## Open questions for the owner
 
 1. ~~Where do the books live?~~ Decided: the cloud folder plus a PC copy.
@@ -88,7 +119,8 @@ Today every fact has a `kind`: `number`, `event`, `date`, `place`, `person`, `di
 3. Topic labels on facts: yes or no, and is the start list right?
 4. Is *Mastering the West* available in print, for page numbers?
 5. Is the thesis open access, and where is its PDF?
-6. Which book first? Suggestion: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
+6. Images and maps: read them as above, and which kinds first?
+7. Which book first? Suggestion: *The Punic Wars* (good text layer, printed pages known, a second copy to proofread against, and the march over the Alps on printed pages 162-167, at the end of chapter 6 "Causes of the Second Punic War", 143-166, and the start of chapter 7 "Invasion").
 
 ## How to work on it
 
