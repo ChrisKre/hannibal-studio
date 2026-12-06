@@ -1,0 +1,29 @@
+name: Discussion
+description: An open idea that is not ready to decide. Work goes on under the current rules; agents add findings, never decide it.
+labels: [discussion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mirror it in a page under docs/design/ marked open (docs/lanes.md#workflow). It closes when the owner decides and a pull request writes the outcome into docs/decisions.md.
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: In your own words; half-formed is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+  - type: textarea
+    id: touches
+    attributes:
+      label: What it touches today
+      description: Rules, agents, files or steps that would change if it were decided.
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Lane
+      options: [Library, Research, Script, Map, Scene, Studio app, Export, Harness]
