@@ -40,7 +40,8 @@ Taste (the look, the tone, the final wording) stays with the owner.
 
 ## Workflow
 
-- **Issues** are of four kinds, each with a template: `story`, `bug`, `contradiction`, `chore`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
+- **Issues** are of five kinds, each with a template: `story`, `bug`, `contradiction`, `chore`, `discussion`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
+- **Open ideas are `discussion` issues.** An idea the owner has but has not defined yet (a new rule, a new role, a change to how facts are checked) gets an issue labelled `discussion` and its lane, mirrored in a page under `docs/design/` marked **open**, like [agent-scene-authoring](design/agent-scene-authoring.md). Work goes on meanwhile under the current rules: agents add findings to the page, but never decide the idea, build on it, or treat it as a rule. The owner decides; the pull request that writes the outcome into [decisions.md](decisions.md) closes the issue. A gate is approved for what exists, so an open idea never holds up a gate: approve it and link the discussion.
 - **Milestones** are videos ("1 Half minute", "2 Alps video", "3 Cannae"). Each lane has its own stories in them; the steps of [plan.md](plan.md) are stories, and hand-overs between lanes are **gates** (label `gate`, `needs-owner`). At most three lanes are active; a lane stops at its gates, other lanes go on. A milestone closes when the owner approves the video.
 - **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; they never push to `main` and never merge (the shell guard in `src/check/guard.ts` refuses both).
 - **The size rule** (`src/check/size.ts`) labels every pull request in CI, run from the base branch so a pull request cannot change the rule that judges it. **Big** (`owner-review`, waits for the owner): `AGENTS.md`, `CLAUDE.md`, the binding docs (decisions, evidence, storytelling, vision), `.claude/`, `.githooks/`, `.github/`, `src/check/`, `package.json`, `content/scripts/`, `content/scenes/`, `content/checks/`, the map look and moods (`style.ts`, `moods.ts`), a withdrawn fact, more than 400 changed lines outside `content/` and `library/`, or more than 30 facts. **Everything else is small** and merges itself when the check passes, unless it carries `contradiction`, `owner-review`, `needs-owner` or `hold`. CI never removes `owner-review`; the owner removes it to let a pull request merge itself, or adds `hold` to stop one.
@@ -53,7 +54,7 @@ Taste (the look, the tone, the final wording) stays with the owner.
 | Lessons and surprises | Facts' hooks; `docs/findings/VIDEO.md` | The PR that learned them |
 | Resolved contradictions | Facts (rival or open question), with the issue link | The resolving PR |
 | Bugs | A test that failed before the fix | The fixing PR |
-| Open design topics | `docs/design/` | Any PR that learns something about them |
+| Open design topics and `discussion` issues | `docs/design/`, one page per topic, marked open | Any PR that learns something about them |
 | What is next | GitHub issues and milestones | The owner |
 
 ## Shared files

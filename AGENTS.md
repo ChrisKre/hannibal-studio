@@ -57,6 +57,7 @@ Details in [lanes](docs/lanes.md).
 - **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready`. Milestones are videos; each lane has its own stories in them, and at most three lanes are active ([plan](docs/plan.md)).
 - **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). CI sizes every pull request: a `small` one merges itself when the check passes; a big one is labelled `owner-review` and waits for the owner ([lanes](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
+- **Open ideas are `discussion` issues**, mirrored in a `docs/design/` page marked open. Add findings there; never decide one, build on it or treat it as a rule ([lanes](docs/lanes.md#workflow)).
 - **Shared files have one writer** ([lanes](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.
 
 ## Done
@@ -69,7 +70,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 |---|---|
 | Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [lanes](docs/lanes.md) |
 | Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
-| Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md) |
+| Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md); [fact-sources-and-enrichment](docs/design/fact-sources-and-enrichment.md) (open, not decided) |
 | Scripts | [storytelling](docs/storytelling.md) (binding) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
