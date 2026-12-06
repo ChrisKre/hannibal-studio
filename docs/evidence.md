@@ -36,6 +36,15 @@ Every stop and every route has one, and the map shows it:
 
 `basis` says where an object comes from: `source`, `typical` for the period, or `invented`.
 
+## Test content
+
+Scripts, scenes and films may be made before their facts are verified, and with invented test content, so that components can be tested. Decided 6 Dec 2026 ([decisions](decisions.md)); the rules are built in story #19.
+
+- **Below verified is highlighted** wherever it appears: in the check (a warning), the preview and the editor (a mark on the beat or popup), and in films (a visible DRAFT mark).
+- **Draft facts** an assistant writes from memory keep status `from memory` and no quotation; Research picks them up. They are never presented as sourced.
+- **Invented test content** (facts, scripts, scenes for testing camera, moods and effects anywhere on the map) lives apart, is marked TEST on screen, and a real script or scene must not cite it.
+- **Publishing needs real facts:** a film for YouTube has no DRAFT or TEST content. The "Done when" of each video in [plan.md](plan.md) is unchanged.
+
 ## Facts
 
 A fact is one claim, in `content/facts`. It knows nothing of videos, so it can serve many.

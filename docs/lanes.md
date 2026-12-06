@@ -8,7 +8,8 @@ One lane per thread. A thread stays inside its lane's folders, and asks the owni
 
 | Lane | Owns and delivers | Does not own | Hands to |
 |---|---|---|---|
-| Research | `library/`, `content/sources/`, `content/facts/`; rivals, open questions, `contradiction` issues | Wording for viewers, where things sit on the map | Script: verified facts. Scene: places and dates as facts |
+| Library | The owner's books in the private library (`HANNIBAL_LIBRARY`, never git): Word, PDF, scans and photos turned into page-numbered passages; `library/free/` downloads | Facts | Research: passages to cite |
+| Research | `content/sources/`, `content/facts/`; rivals, open questions, `contradiction` issues | Wording for viewers, where things sit on the map | Script: verified facts. Scene: places and dates as facts |
 | Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
 | Map | Elevation data and `data/provenance.json`, relief, rivers from heights, coastlines, the fresco look; campaign map and stages; stills | What moves, camera, moods, timing, labels and popups placed in a scene | Scene: the ground and the look |
 | Scene | `content/scenes/` and their drawing: armies, troops, routes, moods, camera, labels, popups, captions, timing from beats | The ground (Map), what is true (Research), the editing interface (Studio app) | Studio app: what can be drawn and changed. Export: a scene that plays |
@@ -24,6 +25,7 @@ Each craft is a skill of the one assistant; only independent checks are separate
 
 | Lane | Craft | Skill or agent | When |
 |---|---|---|---|
+| Library | Digitisation: text extraction, text recognition, proofreading | No skill until one book is done by hand | Milestone 2 |
 | Research | Historian reading Greek and Latin | `research` skill | Exists |
 | Research, check | Independent fact checker | `fact-verifier` agent | Exists |
 | Script | German documentary writer | `script` skill | After 1.3 |
@@ -39,7 +41,7 @@ Taste (the look, the tone, the final wording) stays with the owner.
 ## Workflow
 
 - **Issues** are of four kinds, each with a template: `story`, `bug`, `contradiction`, `chore`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
-- **Milestones** are the steps of [plan.md](plan.md). A milestone closes only when the owner approves its step.
+- **Milestones** are videos ("1 Half minute", "2 Alps video", "3 Cannae"). Each lane has its own stories in them; the steps of [plan.md](plan.md) are stories, and hand-overs between lanes are **gates** (label `gate`, `needs-owner`). At most three lanes are active; a lane stops at its gates, other lanes go on. A milestone closes when the owner approves the video.
 - **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; they never push to `main` and never merge (the shell guard in `src/check/guard.ts` refuses both).
 - **The size rule** (`src/check/size.ts`) labels every pull request in CI, run from the base branch so a pull request cannot change the rule that judges it. **Big** (`owner-review`, waits for the owner): `AGENTS.md`, `CLAUDE.md`, the binding docs (decisions, evidence, storytelling, vision), `.claude/`, `.githooks/`, `.github/`, `src/check/`, `package.json`, `content/scripts/`, `content/scenes/`, `content/checks/`, the map look and moods (`style.ts`, `moods.ts`), a withdrawn fact, more than 400 changed lines outside `content/` and `library/`, or more than 30 facts. **Everything else is small** and merges itself when the check passes, unless it carries `contradiction`, `owner-review`, `needs-owner` or `hold`. CI never removes `owner-review`; the owner removes it to let a pull request merge itself, or adds `hold` to stop one.
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a merged pull request that writes the outcome into a file:

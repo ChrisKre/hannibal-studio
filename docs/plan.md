@@ -4,7 +4,19 @@ The only page that says what is built, what comes next and what is undecided. [v
 
 **Current step:** 1, one true half minute. 1.1 (texts), 1.2 (facts) and 1.2b (verification and routines) done; 1.2b waits for the owner's approval. Next 1.3 (script).
 
-Work stops after each step until the owner approves.
+Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, **at most three active at once**: now **Script, Library and Map** ([lanes](lanes.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
+
+| Gate | Lane that waits | Waits for |
+|---|---|---|
+| G1 Verifier trusted (step 1.2b) | Script | The owner's approval of 1.2b |
+| G2 Script approved (1.3) | Script fact checker, Scene | The German beats, read aloud |
+| G3 Map look approved (1.5) | Scene (final look) | Stills of the stage |
+| G4 Scene approved (1.6) | Export | The preview of the half minute |
+| G5 Film identical (1.7) | Silent test | Two renders with the same bytes (measured) |
+| G6 Book ingest trusted | Research on the owner's books | About 10 pages compared with their images |
+| G7 Alps facts ready | The Alps script | Every fact the outline needs verified, contradictions decided |
+
+A lane does not wait for a gate before its own work: it builds against the formats with invented test content ([evidence](evidence.md#test-content)). Only the hand-over waits.
 
 ## Built
 
@@ -22,7 +34,7 @@ There is no script, no script fact-checker, no map, no scene and no renderer.
 
 ## Steps
 
-### 1. One true half minute
+### 1. One true half minute (milestone "1 Half minute")
 
 From the ambush to the top of the pass, using only Polybius 3.50–56 and a map of the western Alps. About 30 seconds, so about 65 German words in 4 to 6 beats.
 
@@ -40,9 +52,9 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 
 **Done when:** every sentence is `compared`; the fact checker finds no unsupported sentence and catches three planted errors; two renders are identical; a person who watches without sound can say what happened.
 
-### 2. The whole Alps video
+### 2. The whole Alps video (milestone "2 Alps video")
 
-8 to 10 minutes, from New Carthage to the Po. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
+8 to 10 minutes, from New Carthage to the Po. The owner's own books come in through the **Library** lane (Word, PDF, scans and photos, in the private library on the owner's PC), so that Research has enough to write the facts this video needs. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
 
 It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; and the hand-off to DaVinci (clips, subtitles, a timeline file). Before the editor is built, the open questions in [agent-scene-authoring](design/agent-scene-authoring.md) are settled with the owner, because what the editor is for depends on how much of a scene an agent makes.
 
@@ -64,7 +76,7 @@ Troops as tiles, scenery, the battle. Its choreography (`history/content/scenes/
 
 ## Left out until a video needs it
 
-The staff and command styles. Calculated terrain and erosion. PDF, scan and e-book ingest. Imports of places and roads. Scenery, troop tiles and crowds. 3D, simulation, shorts, transparent films. An MCP server. The owner's sample command (`npm run sample`), needed before step 2 is done.
+The staff and command styles. Calculated terrain and erosion. E-book ingest. Imports of places and roads. Scenery, troop tiles and crowds. 3D, simulation, shorts, transparent films. An MCP server. The owner's sample command (`npm run sample`), needed before step 2 is done.
 
 ## Waiting for the owner
 
