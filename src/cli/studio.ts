@@ -301,9 +301,11 @@ async function libraryPages(args: string[]): Promise<number> {
   const { writePages } = await import("../library/pages.ts");
   try {
     const r = await writePages(lib, doc);
-    const first = r.pages[0]?.printed;
-    const last = r.pages.at(-1)?.printed;
-    console.log(`${doc}: ${r.pages.length} passages, printed pages ${first}-${last}, from ${r.file}`);
+    if (!r.pages.length) {
+      console.log(`${doc}: no passages. None of its ${r.without_text.length} pages has a text layer: it needs text recognition (#25).`);
+      return 0;
+    }
+    console.log(`${doc}: ${r.pages.length} passages, printed pages ${r.pages[0].printed}-${r.pages.at(-1)!.printed}, from ${r.file}`);
     console.log(`  without text (maps, plates, blanks): ${r.without_text.join(", ") || "none"}`);
     console.log(`  below the quality line, worst first: ${r.low.slice(0, 20).join(", ") || "none"}${r.low.length > 20 ? ` … (${r.low.length} in all)` : ""}`);
     return 0;

@@ -2,6 +2,7 @@
  * A registered book becomes one passage per printed page (story #24). Invented books only, made in temporary folders.
  */
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -63,4 +64,15 @@ test("a registered book becomes passages named by printed page, with its raw pag
   writeFileSync(join(lib, "book.pdf"), makePdf([[], body(1)]));
   await assert.rejects(writePages(lib, "ada"), /changed since it was registered/);
   await assert.rejects(writePages(lib, "nobody"), /not registered/);
+});
+
+test("a book without any text layer is reported as needing text recognition, not as empty page numbers", async () => {
+  const lib = temp();
+  writeFileSync(join(lib, "scan.pdf"), makePdf([[], [], []]));
+  const info: BookInfo = { author: "Ada Invented", title: "Scanned", publisher: "Nowhere Press", year: 2001, language: "en", kind: "modern scholarship", licence: "in copyright", files: [{ path: "scan.pdf", printed: [{ pdf: [1, 3], first: 1 }] }] };
+  await register(lib, "ada-scan", info);
+  const run = spawnSync(process.execPath, [join(import.meta.dirname, "..", "src", "cli", "studio.ts"), "library", "pages", "ada-scan"], { env: { ...process.env, HANNIBAL_LIBRARY: lib }, encoding: "utf8" });
+  assert.equal(run.status, 0);
+  assert.match(run.stdout, /no passages\. None of its 3 pages has a text layer: it needs text recognition/);
+  assert.doesNotMatch(run.stdout, /undefined/);
 });
