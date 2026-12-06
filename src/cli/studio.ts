@@ -292,11 +292,32 @@ async function libraryAdd(args: string[]): Promise<number> {
   }
 }
 
+/** `library pages DOC`: a registered book's text layer as one passage per printed page (story #24). */
+async function libraryPages(args: string[]): Promise<number> {
+  const [doc] = args.filter((a) => !a.startsWith("--"));
+  if (!doc) return fail("Usage: library pages DOC");
+  const lib = privateLibrary();
+  if (!lib) return fail("HANNIBAL_LIBRARY is not set.");
+  const { writePages } = await import("../library/pages.ts");
+  try {
+    const r = await writePages(lib, doc);
+    const first = r.pages[0]?.printed;
+    const last = r.pages.at(-1)?.printed;
+    console.log(`${doc}: ${r.pages.length} passages, printed pages ${first}-${last}, from ${r.file}`);
+    console.log(`  without text (maps, plates, blanks): ${r.without_text.join(", ") || "none"}`);
+    console.log(`  below the quality line, worst first: ${r.low.slice(0, 20).join(", ") || "none"}${r.low.length > 20 ? ` … (${r.low.length} in all)` : ""}`);
+    return 0;
+  } catch (e) {
+    return fail((e as Error).message);
+  }
+}
+
 /** `library rebuild [DOC…] [--offline]`: passages of free documents, again from their recorded downloads. */
 async function library(args: string[]): Promise<number> {
   const [sub, ...more] = args;
   if (sub === "add") return libraryAdd(more);
-  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline] | library add DOC INFO.json [--replace]");
+  if (sub === "pages") return libraryPages(more);
+  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline] | library add DOC INFO.json [--replace] | library pages DOC");
   const offline = more.includes("--offline");
   const free = join(ROOT, "library", "free");
   const docs = more.filter((a) => !a.startsWith("--"));
@@ -341,5 +362,5 @@ const code =
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json, map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC, map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);
