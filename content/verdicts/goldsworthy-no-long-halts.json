@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-no-long-halts",
+  "hash": "d1f2834dc8d8e134005c361e6e00b609fad54ff5948a1c923b8927f8f8e2e665",
+  "verdict": "supported",
+  "reason": "p163: Hannibal had left most of his baggage train behind and relied largely on foraging, so he could not keep the army in one place for more than a few days. The same page also says that delay would have meant crossing the passes in worse weather, which agrees with the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-06"
+}

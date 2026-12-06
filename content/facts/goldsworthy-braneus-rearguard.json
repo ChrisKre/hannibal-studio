@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Braneus' warriors followed the column as far as the approach to the pass and protected its rear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Hannibal enters the mountains with a Gallic escort behind him, and loses it at the foot of the pass",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "483859c5b7fae652c5b7632266ee57abc66b31cf3ebf18e6da29ad70f35a80e9"
+  }
+}

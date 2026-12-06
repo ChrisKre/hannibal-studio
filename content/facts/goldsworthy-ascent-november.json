@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy dates the start of the climb to the pass probably around the beginning of November 218 BC",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "when": "early Nov 218 BC",
+  "hook": "A modern historian's date, and he gives it only as probable",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c76822e4bbded2d053fcf9577663b26d7c4cef5c6972c690d15862b294ef7a84"
+  }
+}

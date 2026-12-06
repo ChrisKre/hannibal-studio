@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says that where 'the Island' lay is fiercely contested",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "hook": "Even the last named stop before the Alps cannot be placed on a map with certainty",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "72893fd81d7bdb084a23ac171918743a064af9c92d2358f1cf9d9ad07726f61c"
+  }
+}

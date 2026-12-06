@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy suggests that the heavy infantry of the rearguard, whom Polybius calls 'hoplites', were probably Libyan foot soldiers",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p165"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Who took the blow at the rear is a guess: Goldsworthy says only \"probably\"",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4753709b78f788e78f42fc522c07478098b0026829af323279b0183a1f689926"
+  }
+}

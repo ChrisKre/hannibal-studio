@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that Hannibal, having left most of his baggage train behind and living largely by foraging, could not keep his army in one place for more than a few days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Speed was forced on Hannibal: living off the land, he could not stay anywhere for long",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0fb66c669251d2b95173ee094c8d593927288b3b62bfc4982d77889e4cac6e68"
+  }
+}

@@ -39,12 +39,39 @@ Rough, not measured; the hand run (below) gives real numbers.
 | | Low | High |
 |---|---|---|
 | Unique pages parsed now | 670 | 670 |
+| Of which new to the knowledge base (hand run: 14 of about 35 statements) | about 40 % | |
 | Facts per page | 3 | 8 |
 | Facts | about 2,000 | about 5,000 |
 | Runs at 30 facts a day | about 70 days | about 170 days |
 | Machine time, drafting plus verifier | about 15 h | about 30 h |
 
-So the present library becomes facts in roughly **two to six months** of daily runs, without the owner reviewing them. Each new campaign adds its own books on top. Reviewing every fact would take the owner far longer than that, which is why the design separates growing the base from approving it.
+Before the hand run: the present library becomes facts in roughly **two to six months** of daily runs. The hand run suggests fewer new facts (see findings), so less, without the owner reviewing them. Each new campaign adds its own books on top. Reviewing every fact would take the owner far longer than that, which is why the design separates growing the base from approving it.
+
+## Findings from the hand run (6 December 2026)
+
+One run by hand from a thread, as the rollout below asks, on *The Punic Wars* pp. 163–165 (the Island to the summit, for the Alps video). It wrote 14 facts, in the same pull request as this page. Nothing was scheduled.
+
+| What | Result |
+|---|---|
+| **Library reachable** | Yes from a project thread: the cloud folder is mounted there and `HANNIBAL_LIBRARY` works. The two scheduled tasks that exist (Verify, Grow) are attached to the repository with **no folders**, so a run like them most likely cannot read the books. Not tested, because nothing was to be scheduled |
+| **Yield** | 3 pages, about 35 statements. **20 were already facts**: pp. 164–165 retell Polybius 3.50–53, which is in the library with 33 facts (Goldsworthy's endnotes 39 and 40 say so). 14 new facts: 8 are Goldsworthy's own judgements (a date "probably" early November, the Island's place contested, the rearguard "probably Libyan"), 3 rest on Polybius 3.49 which the library lacks (endnote 38), 3 are also in Livy 21.31, which is there |
+| **Verifier, round 1** | 6 supported, 8 partly. **Every claim was supported; every `partly` came from the hook** going beyond the page (one real error: "the last stop before the mountains", which Livy 21.31.9 contradicts) |
+| **Round 2**, after one fix of the hooks | 7 of 8 supported |
+| **Round 3**, a fresh verifier on all 14 | 11 supported, 3 partly. **Four verdicts changed between rounds on the same text**, all on hooks (three supported became partly, one partly became supported). The verifier is not stable at the edge of a hook |
+| **Book's words in git** | Round 1's reasons quoted whole sentences of the book into `content/verdicts/`, which is in git. Thrown away before committing; round 3 was told to paraphrase the book and did. Needs a lasting fix (verifier instructions, or the packet marking private passages) |
+| **Compare checks no words for books** | A fact from a private book stores no words, so `compare` only checks that the page exists. The run kept the supporting words in a reading log in the private library (`reading/goldsworthy-punic-wars-2000.json`), which no command reads yet |
+| **Differences from Polybius** | Goldsworthy has snow building up **on the path** (Polybius 3.54.1: around the heights, as decided in #39); places Braneus outside the Allobroges (Livy puts him among them); has the summit speech promise loot (Polybius: friendly Gauls, where Rome lay). The snow one was written as a fact but **not linked as a rival** to `snow-lying-on-summit`, because that fact is used by the approved script and a link would add a warning there |
+| **Time** | About 25 minutes of agent work for 3 pages, three verifier runs of under a minute each (about 20,000 tokens each) |
+
+What it changes in the proposal:
+
+- **Read the ancient text first, the modern book second.** Where an endnote names a passage already in the library, the page is mostly a retelling: the routine should take from it only the historian's own judgements, and record the rest as covered. Where the note names a passage the library lacks (here Polybius 3.49), the queue should first bring in that passage, as Grow does today.
+- **The estimate of 2,000–5,000 facts is too high** for books that retell texts we have. On these pages, 14 of about 35 statements were new. Narrative chapters on the Alps or Cannae will be similar; background chapters (Roman politics, the army) less so.
+- **Finding duplicates needs search.** With 33 facts the run read them all; with thousands it needs `npm run find` by topic and place (#58) before writing.
+- **Hooks are the weak point.** A rule for the routine: the hook says only what the passages say; colour belongs in the script. The stop rule should count **claims** found partly or unsupported, not hooks, or round 1 (8 of 14) would have stopped the run.
+- **Book facts lack a kind for a historian's judgement.** They were written as `event`, `date` or `person` with "Goldsworthy argues…"; that is #46's question (interpretation).
+- **Two fixes before scheduling** (Harness): the verifier must not quote private books, and compare must check a book fact's words in the private library.
+- `content/sources/` entries for book pages were written by hand; `npm run sources` covers only free documents.
 
 ## A first proposal
 
@@ -112,14 +139,15 @@ Before release, a command lists the facts a video uses that are verified but que
 ### 9. Rollout
 
 1. The owner settles the open questions he wants settled first.
-2. **One hand run** from a thread on a small `now` chunk (#29: a few pages of *The Punic Wars* for the Alps video). It measures facts per page, minutes and tokens per run, verifier rejections; the owner looks at the result.
-3. Only then is the routine scheduled, beside Verify, replacing Grow. Build stays as it is.
+2. **One hand run** from a thread on a small `now` chunk (#29: a few pages of *The Punic Wars* for the Alps video). It measures facts per page, minutes and tokens per run, verifier rejections; the owner looks at the result. **Done 6 Dec** (findings above).
+3. The two Harness fixes the run found: no book words in verdicts, and compare checking book words in the private library. Then a one-off scheduled task in this project, to see whether it can read the library.
+4. Only then is the routine scheduled, beside Verify, replacing Grow. Build stays as it is.
 
 ## Open questions
 
 | Question | Options to weigh | First suggestion (not decided) | Settled by |
 |---|---|---|---|
-| Where does the routine run, so it can read the library? | A scheduled task in this project, which sees the cloud folder · a cloud trigger on the repository (unknown whether it sees the folder) · the owner's PC mirror (PC must be on) | Test in the hand run whether a scheduled task sees the folder; the PC only if not | Harness, measured |
+| Where does the routine run, so it can read the library? | A scheduled task in this project, which may see the cloud folder · a scheduled task on the repository like Verify and Grow, which has no folders attached · the owner's PC mirror (PC must be on) | A one-off scheduled task in this project, as a test; the PC only if it cannot read the folder | Harness, measured |
 | Background reading of whole books, or only what videos need? | Videos only (decision of 5 Dec) · background at the bottom of the queue (owner's wish) | Background at the bottom, only while `now` and `next` are empty | Owner |
 | What counts as a **questionable** fact before release? | Every unsigned fact · only some: disputed (`disputed_by`), resting on one modern book alone, ever judged `partly`, read by text recognition, numbers and dates, interpretations (#46) | The listed kinds; everything else is covered by the random sample | Owner |
 | How many facts a day? | 30 (the size rule) · more, with the size rule raised for `routine` pull requests · two runs a day | 30, until the hand run shows the verifier's reports stay readable | Owner, after the hand run |

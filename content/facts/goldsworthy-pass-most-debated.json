@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says which pass Hannibal crossed is perhaps more fiercely debated than any other part of his route",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "hook": "Which pass Hannibal crossed is still fiercely debated",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "93f79d52be8278e779cc2e299112454e011cf51dd50b7f808dfda535477e4fdf"
+  }
+}

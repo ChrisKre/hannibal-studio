@@ -1,0 +1,32 @@
+{
+  "claim": "Hannibal backed the elder of two brothers fighting for power, Braneus, and in return was supplied, among other things with clothing against the cold of the Alps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "Two brothers were disputing the sovereignty"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "The elder, Braneus by name"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "restored the sovereign power to the elder"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "particularly clothing, which the notorious cold of the Alps made it necessary to provide"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Hannibal buys warm clothes for the mountains by settling a family quarrel",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6288ee27333ea31a5e5d9741ac72d77079d3268a2a4c7b3a79f21a0dca5dcd38"
+  }
+}
