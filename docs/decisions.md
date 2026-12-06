@@ -31,6 +31,18 @@ Settled by the owner, from options with a recommendation.
 | **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
 | **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
 
+## 5 December 2026: step 1.5 approved, the map
+
+Settled by the owner, who followed every recommendation ([map](map.md)).
+
+| Decision | Why |
+|---|---|
+| **Step 1.5 is approved**: the Alps stage as in `renders/map/alps/overview.png`, 90 × 50.6 km, from the Arc valley over Col Clapier to the plain of the Po | It holds the ascent, the pass and the plain in one 16:9 picture |
+| **Lakes and reservoirs are painted as level ground, never as water**, natural ones included | The ground under a reservoir (Mont-Cenis) is unknown, and the water body mask cannot tell a reservoir from a natural lake. Showing a lake as water would need a source that it existed then |
+| **Rivers: at least 20 km² of land above them; on the plain only 250 km² or more** | Legible on the whole stage; on the plain the surface model cannot route water, and courses have moved since 218 BC |
+| **The pass is framed no closer than about 15 km across** | The data is 30 m; closer views turn soft |
+| **No GeoTIFF package**: the studio's own reader on `node:zlib` | Same bytes as `geotiff` 3.0.5 on real tiles, quicker, and no further dependencies |
+
 ## 5 December 2026: step 1.2b approved, the tone of the narration
 
 Settled by the owner, from options with a recommendation.

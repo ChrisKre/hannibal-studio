@@ -17,6 +17,7 @@
     "library": "node src/cli/studio.ts library",
     "sign": "node src/cli/studio.ts sign",
     "size": "node src/cli/studio.ts size",
-    "test": "node --test \"tests/**/*.test.ts\""
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "map": "node src/cli/studio.ts map"
   }
 }
