@@ -1,0 +1,185 @@
+/**
+ * The scene: beat times, the route over the ground, moments from the scene file and the second alone, and frames that
+ * come out byte for byte the same. Invented data with known answers, in temporary folders, on free ports.
+ */
+import assert from "node:assert/strict";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { afterEach, test } from "node:test";
+import { buildFrom, Grid, type StageConfig } from "../src/map/build.ts";
+import { chromePath, drawInChrome } from "../src/map/stills.ts";
+import { leastCost, lineOf, tobler } from "../src/map/route.ts";
+import { sceneSite } from "../src/scene/command.ts";
+import { along, beatTimes, FALL, momentOf, resolve as resolveScene, type RouteFile, type SceneFile, type Script, timeOf, words } from "../src/scene/model.ts";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const made: string[] = [];
+afterEach(() => {
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
+});
+const temp = () => {
+  const d = mkdtempSync(join(tmpdir(), "studio-scene-"));
+  made.push(d);
+  return d;
+};
+
+const script: Script = {
+  title: "Invented",
+  beats: [
+    { id: "eins", text: "Ein zwei drei vier – fünf sechs.", see: "Marks appear" },
+    { id: "zwei", text: "Sieben acht neun zehn elf zwölf dreizehn.", see: "Marks fall" },
+  ],
+};
+const timing = { words_per_minute: 120, pause: 0.5, tail: 1, how: "test" };
+
+test("Beat times: words at the pace plus a pause; a known length replaces the count", () => {
+  assert.equal(words("Ein zwei – drei: vier."), 4);
+  const b = beatTimes(script, timing);
+  // 6 words at 120 a minute = 3 s, + 0.5; then 7 words = 3.5 s, + 0.5.
+  assert.deepEqual(b.map((x) => [x.id, x.start, x.end, x.words]), [["eins", 0, 3.5, 6], ["zwei", 3.5, 7.5, 7]]);
+  const real = beatTimes(script, timing, { eins: 5 });
+  assert.deepEqual(real.map((x) => [x.start, x.end]), [[0, 5], [5, 9]]);
+  assert.equal(timeOf("zwei", b), 3.5);
+  assert.equal(timeOf("zwei +1.25", b), 4.75);
+  assert.equal(timeOf("eins.end -0.5", b), 3);
+  assert.equal(timeOf("2.5", b), 2.5);
+  assert.throws(() => timeOf("drei", b), /names no beat/);
+});
+
+/** Two valleys left and right of a ridge 1000 m high, with a notch 300 m deep in the middle; a lake at the bottom left. */
+function ridge(w: number, h: number): { z: Float32Array; water: Uint8Array } {
+  const z = new Float32Array(w * h).map((_, c) => {
+    const [x, y] = [c % w, Math.floor(c / w)];
+    const across = 1 - Math.abs(x - w / 2) / (w / 2);
+    return 500 + 1000 * across ** 2 - 300 * across ** 2 * Math.exp(-((y - h * 0.7) ** 2) / 20);
+  });
+  const water = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (x >= 2 && x <= 8 && y >= 8 && y <= 14) water[y * w + x] = 2;
+  return { z, water };
+}
+
+test("Route: the quickest way crosses the ridge at the notch, goes round a lake, and is the same every time", () => {
+  const [w, h, cell] = [60, 40, 50];
+  const { z, water } = ridge(w, h);
+  const from = 11 * w + 1;
+  const to = 11 * w + (w - 2);
+  const rules = { lakes: "impassable" as const, riverFactor: 5 };
+  const a = leastCost(z, water, w, h, cell, from, to, rules);
+  const b = leastCost(z, water, w, h, cell, from, to, rules);
+  assert.deepEqual(a, b);
+  const top = a.cells.find((c) => c % w === w / 2)!;
+  // The notch is at row 28 (0.7 of 40); a straight crossing at row 11 would climb 300 m more.
+  assert.ok(Math.abs(Math.floor(top / w) - 28) <= 2, `crossed at row ${Math.floor(top / w)}`);
+  assert.ok(!a.cells.some((c) => water[c] === 2), "the way goes through the lake");
+  // Tobler: 6 km/h on a 5 % descent, slower both ways.
+  assert.ok(Math.abs(tobler(-0.05) - 6) < 1e-12 && tobler(0) < 6 && tobler(-0.2) < 6);
+});
+
+test("Route: the higher side is the side the ground rises to", () => {
+  // A plane rising to the north; a way straight east along it.
+  const [w, h, cell] = [40, 20, 50];
+  const g = new Grid({ west: 0, east: w * cell, south: 0, north: h * cell, cell });
+  const z = new Float32Array(w * h).map((_, c) => 1000 + (h - Math.floor(c / w)) * 20);
+  const cells = Array.from({ length: 30 }, (_, i) => 10 * w + 5 + i);
+  const line = lineOf(cells, g, z, 200);
+  for (const [hx, hy] of line.high) assert.ok(hy > 0.99 && Math.abs(hx) < 0.01, `high side ${hx}, ${hy}`);
+  assert.ok(Math.abs(line.length - 29 * cell) < 1);
+});
+
+/** A straight route east, 10 km, with the high ground to the north. */
+const route: RouteFile = {
+  id: "r",
+  label: "test",
+  grade: "reconstructed",
+  points: Array.from({ length: 11 }, (_, i) => [-5000 + 1000 * i, 0, 1000 + 100 * i, 1000 * i] as [number, number, number, number]),
+  high: Array.from({ length: 11 }, () => [0, 1] as [number, number]),
+  length: 10000,
+};
+
+const sceneFile: SceneFile = {
+  format: 1,
+  title: "Invented",
+  script: "s",
+  stage: "test",
+  timing,
+  route: { id: "r", keys: [{ at: "eins", seconds: 2, to: 1 }] },
+  camera: [
+    { at: "eins", look: { route: 0 }, width_km: 4 },
+    { at: "zwei", seconds: 2, look: { route: 1 }, width_km: 16 },
+  ],
+  moods: [{ at: "eins +1", seconds: 1, mood: "danger", strength: 1, on: { route: 0.5 }, radius_km: 1 }],
+  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.5, 0.7] }] }],
+  falls: [{ group: "g", mark: 1, at: "eins +2" }],
+  flashes: [{ at: "eins +1", on: { route: 0.3 } }],
+  snow: { above_m: 1500, soft_m: 100, around: { route: 1 }, radius_km: 3, keys: [{ at: "zwei +1", seconds: 1, strength: 1 }], facts: [], why: "test" },
+  texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
+  arrows: [{ from: { route: 1 }, to: [4000, -3000], at: "zwei", grow: 1 }],
+};
+
+test("Moment: follows from the scene and the second alone, in any order, with known answers", () => {
+  const s = resolveScene(sceneFile, script, route);
+  assert.equal(s.seconds, 8.5);
+  const seconds = [0, 0.7, 1.5, 2.3, 3.5, 4.5, 5.5, 7.5, 8.5];
+  const forward = seconds.map((t) => JSON.stringify(momentOf(s, t)));
+  const backward = [...seconds].reverse().map((t) => JSON.stringify(momentOf(s, t))).reverse();
+  assert.deepEqual(forward, backward);
+  // Camera: at rest on the start, then halfway (by time) to the end, with the width growing by the same factor.
+  const m0 = momentOf(s, 0);
+  assert.deepEqual([m0.view.x, m0.view.y, m0.view.mpu], [-5000, 0, 4000 / 1280]);
+  const mid = momentOf(s, 4.5);
+  assert.ok(Math.abs(mid.view.x - 0) < 1e-6 && Math.abs(mid.view.mpu - 8000 / 1280) < 1e-9, JSON.stringify(mid.view));
+  // A mark goes over the edge to the lower side (south), and is gone once its fall is over.
+  const falling = momentOf(s, 2 + FALL.seconds / 2).marks.find((k) => k.index === 1)!;
+  assert.ok(falling.falling > 0 && falling.y < 0 && falling.from && falling.from[1] === 0, JSON.stringify(falling));
+  assert.equal(momentOf(s, 2 + FALL.seconds + 0.01).marks.filter((k) => k.group === "g").length, 2);
+  assert.equal(along(route, 0.25).x, -2500);
+  assert.throws(() => resolveScene({ ...sceneFile, camera: [sceneFile.camera[1]!, sceneFile.camera[0]!] }, script, route), /comes before/);
+});
+
+test("Frames: the same second drawn twice, and in two runs of headless Chrome (GPU off), gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = temp();
+  // An invented stage: a ridge with a notch, built as the real one is.
+  const step = 1 / 1200;
+  const [width, height] = [360, 240];
+  const z = new Float32Array(width * height).map((_, c) => {
+    const [x, y] = [(c % width) / width, Math.floor(c / width) / height];
+    return 2000 - 1600 * Math.abs(x - 0.5) * 2 - 300 * Math.exp(-((y - 0.5) ** 2) / 0.01) + 200 * y;
+  });
+  const cfg: StageConfig = {
+    projection: { lon0: 7.05, lat0: 45.0, k0: 1 },
+    stage: { west: -6000, east: 6000, south: -3375, north: 3375, cell: 50 },
+    water: { west: -9000, east: 9000, south: -6000, north: 6000, cell: 100, riverKm2: 1, plain: { radius: 500, relief: 20, km2: 50 } },
+    tiles: [],
+    saddle: { start: "invented", radius: 3000, minDepth: 50 },
+    relief: { azimuth: 315, altitude: 45, flat: 160, top: 4000 },
+  };
+  const built = buildFrom(cfg, { width, height, west: 6.9, north: 45.1, step, z, water: new Uint8Array(width * height) }, { lon: 7.05, lat: 45.0 });
+  const mapDir = join(dir, "data", "cache", "map", "test");
+  mkdirSync(mapDir, { recursive: true });
+  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
+  for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
+  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
+  writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
+  writeFileSync(join(dir, "data", "map", "test.route.r.json"), JSON.stringify(route));
+  const site = sceneSite(dir, "test", "/web/render.ts", ROOT);
+  // 2.6 s: a mark falling, the danger mood breathing, a text; 6 s: the camera moving, the arrow, snow coming.
+  const query = "scene=s&t=2.6,6,2.6&w=640&h=360";
+  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), query, 120000, site);
+  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), query, 120000, site);
+  assert.equal(a.length, 3);
+  assert.equal(a[0], a[2], "the same second drawn twice in one page differs");
+  assert.notEqual(a[0], a[1]);
+  assert.deepEqual(a, b);
+  assert.ok(existsSync(join(dir, "a", "s-2s600.png")));
+});
+
+function hasChrome(): boolean {
+  try {
+    chromePath();
+    return true;
+  } catch {
+    return false;
+  }
+}

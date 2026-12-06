@@ -102,6 +102,28 @@
           "bytes": 966
         }
       ]
+    },
+    "osm-bramans": {
+      "name": "OpenStreetMap node 41645019, version 17 (\"Bramans\", place=village), changeset 157104237, 2024-09-25",
+      "about": "The start of the drawn route (one theory, Col Clapier): the village in the Arc valley where the climb to the col begins on that theory. Only its position is used, as the start of a least-cost path over the measured heights; the name is never shown on the map.",
+      "licence": {
+        "name": "Open Database License 1.0",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+      },
+      "attribution": [
+        "OpenStreetMap and contributors, under the Open Database License (https://www.openstreetmap.org/copyright)"
+      ],
+      "notes": [
+        "Found through Nominatim (search \"Bramans\", bounded to 6.6–7.3 E, 45.0–45.5 N): the village node and the commune boundary; the village node is used. The position of a modern village says nothing about 218 BC: it is a start in the right valley, not a place named by any source."
+      ],
+      "files": [
+        {
+          "id": "osm/node-41645019-v17",
+          "url": "https://api.openstreetmap.org/api/0.6/node/41645019/17",
+          "sha256": "b1d8a74c5918569aa33f65e5979a2cfaadcc48afacd375c20595c40e4baa9eaa",
+          "bytes": 729
+        }
+      ]
     }
   }
 }

@@ -19,6 +19,11 @@ export async function map(root: string, args: string[]): Promise<number> {
       for (const line of buildStage(root, names[0] ?? "alps")) console.log(line);
       return 0;
     }
+    if (sub === "route") {
+      const { buildRoutes } = await import("./route.ts");
+      for (const line of buildRoutes(root, names[0] ?? "alps")) console.log(line);
+      return 0;
+    }
     if (sub === "stills") {
       const { stills } = await import("./stills.ts");
       for (const line of await stills(root, names[0] ?? "alps", { only: names.slice(1) })) console.log(line);
@@ -28,6 +33,6 @@ export async function map(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map stills [STAGE [SHOT…]]");
+  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map stills [STAGE [SHOT…]]");
   return 1;
 }
