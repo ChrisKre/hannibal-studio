@@ -2,6 +2,15 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: step 1.4 approved, script A reworded
+
+Settled by the owner, from options with a recommendation (gate G2, [#7](https://github.com/ChrisKre/hannibal-studio/issues/7); step 1.4, [#8](https://github.com/ChrisKre/hannibal-studio/issues/8)).
+
+| Decision | Why |
+|---|---|
+| **Step 1.4 is approved**: the `fact-checker` agent | It found no unsupported sentence in script A and caught all three planted errors (two as unsupported, the snow-storm as partly) |
+| **Two partly supported sentences of script A are reworded** (5 Dec): `angriff` #1 "Dann greifen sie doch an."; `berg` "Vor allem Pferde und Lasttiere gehen verloren. Weniger durch den Feind, sagt Polybius – mehr durch den Berg." | Polybius gives no time for the attack, and his "not so much from the men as from the places" is a comparison, not an exclusion. A fresh fact-checker found both new sentences supported: 10 supported, 1 partly (the snow, decided separately), 0 unsupported |
+
 ## 6 December 2026: parallel lanes, GitHub workflow, video length, editor
 
 Settled by the owner, from options with a recommendation.

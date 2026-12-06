@@ -4,7 +4,7 @@ Rewritten at the end of every session. Last: 5 Dec 2026 (second session).
 
 ## Where things stand
 
-Steps 1.1, 1.2, 1.2b and **1.3 are done and approved** by the owner (5 Dec). Tone: **dramatic, with a few explaining lines** ([decisions](decisions.md)). The owner took **draft A as written** and kept B and C. **Step 1.4 (fact checker) is done and waits for the owner's approval.** Next: 1.5 (map). See [plan.md](plan.md).
+Steps 1.1, 1.2, 1.2b and **1.3 are done and approved** by the owner (5 Dec). Tone: **dramatic, with a few explaining lines** ([decisions](decisions.md)). The owner took **draft A as written** and kept B and C. **Step 1.4 (fact checker) is done and approved** (6 Dec), with the owner's two rewordings of script A (5 Dec; reviewed again: 10 supported, 1 partly). Next: 1.5 (map). See [plan.md](plan.md).
 
 **Exists:**
 - The harness: `npm run check | status | compare | packet | verdict | script-packet | review | sources | library | sign`, `npm test` (17 tests), Claude Code hooks, git pre-commit, GitHub Actions (check, tests, auto-merge for `routine` pull requests without `contradiction`). Labels `routine` and `contradiction` exist.
@@ -78,7 +78,7 @@ Windows 11, NVIDIA RTX 3080, 24 logical cores, Node 22.20, ffmpeg 8.1.2, Python 
 
 ## Open questions
 
-- Approval of step 1.4, and whether to take the two rewordings of script A above (owner).
+- Snow on the pass: `passhoehe` #3 is only partly supported (Polybius 3.54.1: snow "around the heights"); on the peaks only, or reword (owner).
 - Which text-to-speech voice (step 2): engine, voice, and a licence that allows monetised videos.
 - The owner's sample: about 10 facts per video. Proposed for now: the facts script A uses (11 facts).
 

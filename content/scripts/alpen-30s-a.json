@@ -10,13 +10,13 @@
     },
     {
       "id": "angriff",
-      "text": "Am Morgen greifen sie doch an. Verwundete Pferde scheuen, Lasttiere stürzen in die Tiefe.",
+      "text": "Dann greifen sie doch an. Verwundete Pferde scheuen, Lasttiere stürzen in die Tiefe.",
       "see": "Daylight. The long column of pack-animals and horsemen winds up the narrow path; Allobrogian marks strike it at several points, and animal marks tip over the edge of the path and vanish",
       "facts": ["column-attacked", "animals-over-the-edge"]
     },
     {
       "id": "berg",
-      "text": "Die meisten Tiere tötet nicht der Feind, sagt Polybius. Sondern der Berg.",
+      "text": "Vor allem Pferde und Lasttiere gehen verloren. Weniger durch den Feind, sagt Polybius – mehr durch den Berg.",
       "see": "The fighting stops, but animal marks keep falling from the path, one after another, while the Allobrogian marks are already gone",
       "facts": ["ground-killed-more"]
     },
