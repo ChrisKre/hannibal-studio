@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-no-long-halts",
-  "hash": "d1f2834dc8d8e134005c361e6e00b609fad54ff5948a1c923b8927f8f8e2e665",
+  "hash": "4e05dbbf0510ca3c958d44bbabe8be3869dc7f02c0c22e1becc54c2427eb51d1",
   "verdict": "supported",
-  "reason": "Page 163 says Hannibal had left most of his baggage train behind and relied largely on foraging, so he could not hold his army in one place beyond a few days. The same page links this to the need to avoid delay, which supports the hook.",
+  "reason": "p163 says Hannibal had left most of his baggage train behind, relied heavily on foraging, and could not keep his army in one place for more than a few days. It also links this to not wanting delay.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

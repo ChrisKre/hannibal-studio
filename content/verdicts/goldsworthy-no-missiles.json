@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-no-missiles",
-  "hash": "17fcd7218044a177ca4b324303b048fac62c67e472e662fe26c673cb3b6edd1b",
+  "hash": "514c9e3354ca06140f36102811698ae8c10eff0dec4cc0c5dc655d0a25f525e5",
   "verdict": "supported",
-  "reason": "p164: the picked force on the heights had no missile weapons with enough range to dominate the ground below, so at first Hannibal had to watch short raids hit vulnerable parts of the column.",
+  "reason": "p164 says the picked force had no missile weapons with enough range to control the ground below. It says Hannibal at first had to watch raids strike the column, which matches the hook.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

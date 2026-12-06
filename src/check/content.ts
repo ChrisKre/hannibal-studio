@@ -159,12 +159,28 @@ export class Project {
    * The hash that `compared` and a check store: the claim, each source's supporting words, and each passage's text.
    * undefined while any text is missing, which is why neither can be set without one.
    */
-  factHash(f: Fact): string | undefined {
+  /**
+   * The words that support a fact from one of the owner's books. They stay in the private library, in
+   * `HANNIBAL_LIBRARY/words/FACT.json`: `{ "fact": "FACT", "words": { "SOURCE": ["…", "…"] } }`. undefined where none are kept.
+   */
+  privateWords(factId: string | undefined, sourceId: string): string[] | undefined {
+    const lib = privateLibrary();
+    if (!factId || !lib) return undefined;
+    const f = join(lib, "words", `${factId}.json`);
+    if (!existsSync(f)) return undefined;
+    const w = (JSON.parse(readFileSync(f, "utf8")) as { words?: Record<string, unknown> }).words?.[sourceId];
+    return Array.isArray(w) && w.every((x) => typeof x === "string") ? (w as string[]) : undefined;
+  }
+
+  /** What `compared` covers: the claim, each source's id, words and full passage. A private book's words come from the library. */
+  factHash(f: Fact, id?: string): string | undefined {
     const parts = [f.claim];
     for (const s of f.sources ?? []) {
       const text = this.passageText(s.source);
       if (text === undefined) return undefined;
-      parts.push(s.source, s.words ?? "", text);
+      const src = this.read<Source>("sources", s.source);
+      const kept = src && this.documentPlace(src.document) === "private" ? this.privateWords(id, s.source) : undefined;
+      parts.push(s.source, kept ? kept.join("\n") : (s.words ?? ""), text);
     }
     if (parts.length === 1) return undefined;
     return sha256(parts.join("\n\u0000\n"));
@@ -175,13 +191,13 @@ export class Project {
     const f = this.read<Fact>("facts", id);
     const c = this.read<Check>("checks", id);
     if (!f || !c) return false;
-    const h = this.factHash(f);
+    const h = this.factHash(f, id);
     return h !== undefined && h === c.hash;
   }
 
   /** What a verdict covers: everything `compared` covers, and the hook, which the verifier judges too. */
-  verdictHash(f: Fact): string | undefined {
-    const h = this.factHash(f);
+  verdictHash(f: Fact, id?: string): string | undefined {
+    const h = this.factHash(f, id);
     return h === undefined ? undefined : sha256(`${h}\n${typeof f.hook === "string" ? f.hook : ""}`);
   }
 
@@ -190,7 +206,7 @@ export class Project {
     const f = this.read<Fact>("facts", id);
     const v = this.read<Verdict>("verdicts", id);
     if (!f || !v || f.status !== "compared") return undefined;
-    return this.verdictHash(f) === v.hash ? v : undefined;
+    return this.verdictHash(f, id) === v.hash ? v : undefined;
   }
 
   /** Verified: compared by the researcher, and found supported by the independent verifier, for the fact as it is now. */
@@ -217,7 +233,7 @@ export function checkVerdict(p: Project, id: string, v: Verdict): Issue[] {
   if (!VERDICTS.includes(v.verdict)) return [{ level: "error", where, text: `"verdict" must be one of: ${VERDICTS.join(", ")}` }];
   if (!v.reason?.trim()) return [{ level: "error", where, text: 'needs a "reason"' }];
   const seen = !p.unseen((f.sources ?? []).map((s) => s.source)).length;
-  if (seen && (p.verdictHash(f) !== v.hash || f.status !== "compared"))
+  if (seen && (p.verdictHash(f, id) !== v.hash || f.status !== "compared"))
     return [{ level: "warning", where, text: "verdict has lapsed: the fact or its passages changed. The verifier must judge it again" }];
   const copied = copiedFromPrivate(p, f, v.reason);
   if (copied.length) return [{ level: "error", where, text: `the reason quotes the owner's book, whose words stay out of git: ${copied.join("; ")}. Run the verifier again; it must name the page and paraphrase` }];
@@ -255,6 +271,8 @@ export function checkFact(p: Project, id: string, f: Fact): Issue[] {
     const text = p.passageText(s.source);
     if (text !== undefined && place === "free" && typeof s.words === "string" && !normal(text).includes(normal(s.words)))
       err(`sources/${i + 1}: the words "${s.words}" are not in ${src.document} ${src.passage}`);
+    const kept = place === "private" ? p.privateWords(id, s.source) : undefined;
+    if (text !== undefined && kept) for (const w of kept) if (!normal(text).includes(normal(w))) err(`sources/${i + 1}: words kept in the private library for "${s.source}" are not on ${src.document} ${src.passage}`);
   }
   const unseen = p.unseen(sources.filter((s) => isObj(s) && typeof s.source === "string").map((s) => s.source));
   if (f.status === "compared" && unseen.length) {
@@ -267,8 +285,10 @@ export function checkFact(p: Project, id: string, f: Fact): Issue[] {
       if (p.passageText(s.source) === undefined) err(`"compared" is refused: the text of source "${s.source}" is not in the library`);
       const src = p.read<Source>("sources", s.source);
       if (src && p.documentPlace(src.document) === "free" && !s.words) err(`"compared" needs the supporting "words" from source "${s.source}"`);
+      if (src && p.documentPlace(src.document) === "private" && !p.privateWords(id, s.source)?.length)
+        err(`"compared" needs the supporting words from "${s.source}" in the private library: HANNIBAL_LIBRARY/words/${id}.json`);
     }
-    const h = p.factHash(f);
+    const h = p.factHash(f, id);
     if (h !== undefined) {
       if (!f.compared?.hash) err(`"compared" needs "compared": { "hash": "${h}" }`);
       else if (f.compared.hash !== h) err("compared has lapsed: the claim, its words or its passage changed since. Compare again, or set the status back");
@@ -288,7 +308,7 @@ export function checkCheck(p: Project, id: string, c: Check): Issue[] {
   if (!f) return [{ level: "error", where, text: `there is no fact called "${id}"` }];
   if (c.fact !== id) return [{ level: "error", where, text: `names fact "${c.fact}" but is the file for "${id}"` }];
   if (p.unseen((f.sources ?? []).map((s) => s.source)).length) return [];
-  const h = p.factHash(f);
+  const h = p.factHash(f, id);
   if (h === undefined) return [{ level: "error", where, text: "a check without a source text is refused" }];
   if (h !== c.hash) return [{ level: "warning", where, text: "check has lapsed: the claim, its words or its passage changed. The owner must check it again" }];
   return [];

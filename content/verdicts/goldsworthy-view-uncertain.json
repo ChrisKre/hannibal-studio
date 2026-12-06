@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-view-uncertain",
-  "hash": "80838844e255ef5a012c5d2f7ca8bdaca318a92bd7151e29238b174edd8d759b",
-  "verdict": "partly",
-  "reason": "Page 165 says scholars use the view as one way to pick the pass, and that we cannot be sure whether the view was really visible or only called up by the general's words. But the page calls it the Lombard plain and the northern Italian plain. It never names the Po, so 'the plain of the Po' goes beyond the passage.",
+  "hash": "c6a31da24bad1caec12f5c0545e5ac59158b776389280be77313ea8e20610d92",
+  "verdict": "supported",
+  "reason": "p165 says scholars use the view of the north Italian plain as one way to identify the pass, but that it is uncertain whether the view was really visible or only called up by Hannibal's words. The hook follows from that.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

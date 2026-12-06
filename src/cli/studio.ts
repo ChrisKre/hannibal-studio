@@ -91,7 +91,7 @@ function packet(args: string[]): number {
   for (const id of ids) {
     const f = p.read<Fact>("facts", id);
     if (!f) return fail(`There is no fact called "${id}".`);
-    const hash = p.verdictHash(f);
+    const hash = p.verdictHash(f, id);
     if (!hash || f.status !== "compared") return fail(`${id} is not compared, so there is nothing to verify yet.`);
     const sources = [...new Set((f.sources ?? []).map((s) => s.source))];
     for (const s of sources) {
@@ -118,7 +118,7 @@ function verdict(file: string | undefined): number {
   mkdirSync(join(ROOT, "content", "verdicts"), { recursive: true });
   for (const v of list) {
     const f = p.read<Fact>("facts", v.fact);
-    if (!f || p.verdictHash(f) !== v.hash) {
+    if (!f || p.verdictHash(f, v.fact) !== v.hash) {
       console.error(`${v.fact}: refused, the fact has changed since the verifier saw it, or does not exist`);
       code = 1;
       continue;
@@ -200,12 +200,13 @@ async function sign(id: string | undefined): Promise<number> {
   const p = new Project(ROOT);
   const f = p.read<Fact>("facts", id);
   if (!f) return fail(`There is no fact called "${id}".`);
-  const hash = p.factHash(f);
+  const hash = p.factHash(f, id);
   if (!hash) return fail("A check without a source text is refused. Bring the text into the library first.");
   console.log(`\nCLAIM   ${f.claim}\nSTATUS  ${f.status}\n`);
   for (const s of f.sources ?? []) {
     const src = p.read<Source>("sources", s.source)!;
-    console.log(`── ${src.document} ${src.passage}${s.words ? `\nWORDS   "${s.words}"` : ""}\n${p.passageText(s.source)!.trim()}\n`);
+    const words = [s.words, ...(p.privateWords(id, s.source) ?? [])].filter(Boolean);
+    console.log(`── ${src.document} ${src.passage}${words.map((w) => `\nWORDS   "${w}"`).join("")}\n${p.passageText(s.source)!.trim()}\n`);
   }
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   const answer = await rl.question(`Have you compared this claim with these passages yourself? Type the fact's name to sign: `);
@@ -239,7 +240,7 @@ function compare(ids: string[]): number {
       continue;
     }
     const draft: Fact = { ...f, status: "compared" };
-    const hash = p.factHash(draft);
+    const hash = p.factHash(draft, id);
     const problems = checkFact(p, id, { ...draft, compared: hash ? { hash } : undefined }).filter((i) => i.level === "error");
     if (!hash || problems.length) {
       console.error(`${id}: not compared\n${problems.map((i) => `  ${i.text}`).join("\n") || "  a source text is missing"}`);

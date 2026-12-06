@@ -290,12 +290,14 @@ function privateFact(): { root: string; put: (rel: string, data: unknown) => voi
   mkdirSync(join(lib, "modern"));
   writeFileSync(join(lib, "modern", "meta.json"), "{}");
   writeFileSync(join(lib, "modern", "p12.txt"), "Invented modern words about nine hundred sheep.");
+  mkdirSync(join(lib, "words"));
+  writeFileSync(join(lib, "words", "a.json"), JSON.stringify({ fact: "a", words: { "modern-p12": ["nine hundred sheep"] } }));
   put("library/private.json", { documents: { modern: { author: "Ada Invented", title: "Modern", year: 2001 } } });
   put("content/sources/modern-p12.json", { document: "modern", passage: "p12" });
   const f = fact({ status: "compared", sources: [{ source: "modern-p12" }] });
   process.env.HANNIBAL_LIBRARY = lib;
   try {
-    put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+    put("content/facts/a.json", { ...f, compared: { hash: new Project(root).factHash(f, "a") } });
   } finally {
     delete process.env.HANNIBAL_LIBRARY;
   }
@@ -344,7 +346,7 @@ test("a verifier's reason may name a page of the owner's book, never quote it", 
   try {
     writeFileSync(join(lib, "modern", "p12.txt"), "Invented modern words about nine hundred sheep crossing a river that nobody ever named.");
     const f = JSON.parse(JSON.stringify(new Project(root).read<Fact>("facts", "a")));
-    put("content/facts/a.json", { ...f, compared: { hash: new Project(root).factHash(f) } });
+    put("content/facts/a.json", { ...f, compared: { hash: new Project(root).factHash(f, "a") } });
     const env = { HANNIBAL_ROOT: root, HANNIBAL_LIBRARY: lib };
     const said = JSON.parse(run(["src/cli/studio.ts", "packet", "a"], env).stdout);
     assert.equal(said.passages["modern-p12"].access, "private");
@@ -378,4 +380,39 @@ test("a free passage may be quoted in a reason", () => {
   assert.equal(said.passages["fictus-3-54"].access, "free");
   put("report.json", [{ fact: "a", hash: said.facts[0].hash, verdict: "supported", reason: "3.54: 'crossed the invented river with nine hundred sheep, and lost forty'." }]);
   assert.equal(run(["src/cli/studio.ts", "verdict", join(root, "report.json")], { HANNIBAL_ROOT: root }).status, 0);
+});
+
+test("a fact from the owner's book is compared against words kept in the private library", () => {
+  const { root, put, lib, f } = privateFact();
+  process.env.HANNIBAL_LIBRARY = lib;
+  const words = (list: string[] | undefined) => {
+    const file = join(lib, "words", "a.json");
+    if (list) writeFileSync(file, JSON.stringify({ fact: "a", words: { "modern-p12": list } }));
+    else rmSync(file);
+  };
+  const env = { HANNIBAL_ROOT: root, HANNIBAL_LIBRARY: lib };
+  try {
+    assert.deepEqual(errors(root), []);
+    // Words that are not on the page: an error, and compare refuses.
+    words(["nine thousand sheep"]);
+    assert.match(errors(root).join("\n"), /words kept in the private library for "modern-p12" are not on modern p12/);
+    put("content/facts/a.json", { ...f, status: "placeholder" });
+    const refused = run(["src/cli/studio.ts", "compare", "a"], env);
+    assert.notEqual(refused.status, 0);
+    assert.match(refused.stderr, /not on modern p12/);
+    // No words at all: compare refuses, naming where they go.
+    words(undefined);
+    assert.match(run(["src/cli/studio.ts", "compare", "a"], env).stderr, /needs the supporting words from "modern-p12" in the private library: HANNIBAL_LIBRARY\/words\/a\.json/);
+    // Words on the page: compared, and the hash covers them.
+    words(["nine hundred sheep"]);
+    assert.equal(run(["src/cli/studio.ts", "compare", "a"], env).status, 0);
+    assert.deepEqual(errors(root), []);
+    words(["Invented modern words"]);
+    assert.match(errors(root).join("\n"), /compared has lapsed/);
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+  // Where the library is not, nothing changes: a warning.
+  assert.deepEqual(errors(root), []);
+  assert.match(warnings(root).join("\n"), /comparable only where the private library is/);
 });

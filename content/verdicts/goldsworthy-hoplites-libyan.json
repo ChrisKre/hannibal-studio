@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-hoplites-libyan",
-  "hash": "cf92ab0f507a4efdb409742fa2d38dccb561220c2ebb99c4b686fdba9ab2d237",
+  "hash": "4accc1a5e0a16491019cb1ea1a4ca91723166164f04e0d39bf28e2231f49eedf",
   "verdict": "supported",
-  "reason": "p165: the rearguard of heavy infantry, called 'hoplites' by Polybius, were probably Libyan foot and took the main force of the Gallic attack. Goldsworthy hedges with 'probably', as the hook says.",
+  "reason": "p165 says the heavy-infantry rearguard, which Polybius calls 'hoplites', were probably Libyan foot and took the main force of the Gallic attack. The hedge in the hook is there in the text.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

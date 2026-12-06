@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-braneus-gear",
-  "hash": "32492ef6da6cb1498f1e9492c9b80243aefc1adbd764d6c8241d8fc98e67efca",
+  "hash": "6bf51adea57deece91c47edff855bae9238d084e1bb508e7ebea9eb9c45adda2",
   "verdict": "supported",
-  "reason": "p163: Braneus, a leader in a Gallic tribe whom Hannibal had helped, gave food (grain in particular), replacement weapons, boots and warm clothing for the crossing of the mountains.",
+  "reason": "p163 lists grain, replacement weaponry and boots among what Braneus, a Gallic leader Hannibal had aided, gave the army for the mountain crossing.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }
