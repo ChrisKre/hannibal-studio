@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: the route's label
+
+Settled by the owner, from options with a recommendation (step 1.6a, [#12](https://github.com/ChrisKre/hannibal-studio/issues/12)).
+
+| Decision | Why |
+|---|---|
+| **The route's label on screen: "eine mögliche Route: Col Clapier"** | Says plainly that it is one of several; the pass's name names the theory, not a source |
+
+## 6 December 2026: snow on the peaks, not on the pass
+
+Settled by the owner, from options with a recommendation ([#39](https://github.com/ChrisKre/hannibal-studio/issues/39)).
+
+| Decision | Why |
+|---|---|
+| **`passhoehe` #3 is reworded** to "Auf den Gipfeln ringsum liegt schon Schnee.", and **snow is painted only on the peaks around the pass**, never on the saddle | Polybius 3.54.1 has snow gathering περὶ τοὺς ἄκρους, "around the heights" (Shuckburgh: "on the heights"); Paton's "on the summit" narrows it. The fact `snow-lying-on-summit` was narrowed to the Greek and verified again; a fresh fact-checker found the new sentence supported |
+
 ## 6 December 2026: step 1.4 approved, script A reworded
 
 Settled by the owner, from options with a recommendation (gate G2, [#7](https://github.com/ChrisKre/hannibal-studio/issues/7); step 1.4, [#8](https://github.com/ChrisKre/hannibal-studio/issues/8)).

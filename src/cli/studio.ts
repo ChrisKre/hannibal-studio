@@ -14,6 +14,7 @@ import { beatSources, checkFact, checkProject, type Fact, type Issue, Project, t
 import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
+import { scene } from "../scene/command.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -311,5 +312,6 @@ const code =
   : cmd === "review" ? review(rest[0])
   : cmd === "size" ? size()
   : cmd === "map" ? await map(ROOT, rest)
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], map fetch|build|stills, size < FILES.json");
+  : cmd === "scene" ? await scene(ROOT, rest)
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], map fetch|build|route|stills, scene times|stills SCENE, size < FILES.json");
 process.exit(code);
