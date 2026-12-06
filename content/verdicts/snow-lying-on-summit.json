@@ -1,8 +1,8 @@
 {
   "fact": "snow-lying-on-summit",
-  "hash": "7f402b6e575c6223242dc3342ac626579d88b821daa3bcadaefd513e3688895e",
+  "hash": "382fef1974f9db6abe342f3fc493d6188806d16ae41e14d882a35e752bce5d70",
   "verdict": "supported",
-  "reason": "Greek 3.54 [1]: 'τῆς δὲ χιόνος ἤδη περὶ τοὺς ἄκρους ἁθροιζομένης' (snow already gathering on the heights) during the stay at the summit. [8] 'ἐπιγενομένης δὲ χιόνος' gives a fresh fall of snow on the descent, at the landslip, as the hook says.",
+  "reason": "Greek 3.54 [1] has 'τῆς δὲ χιόνος ἤδη περὶ τοὺς ἄκρους ἁθροιζομένης': snow already gathering 'around the heights', with the plural τοὺς ἄκρους. Shuckburgh gives 'on the heights' and Paton [1] gives 'on the summit', as the hook says. The fresh snowfall on the descent is in [8] ('ἐπιγενομένης δὲ χιόνος', Paton 'a fresh fall of snow'). 'Not clearly on the pass where they camped' is a claim that the passages leave the point open, and they do: they mention the camp (παρεμβολή, [1]) but do not say whether snow lay at it. Note: reading περί as 'the peaks around' them is an interpretation, but the hook offers it only as a possibility, which is fair.",
   "by": "fact-verifier",
-  "date": "2026-12-05"
+  "date": "2026-12-06"
 }

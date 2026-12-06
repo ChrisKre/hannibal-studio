@@ -1,14 +1,18 @@
 {
-  "claim": "Snow had already gathered on the summit",
+  "claim": "Snow was already gathering on the heights (plural in the Greek: around the tops)",
   "kind": "event",
   "sources": [
     {
-      "source": "polybius-paton-3-54",
-      "words": "snow had already gathered on the summit"
-    },
-    {
       "source": "polybius-greek-3-54",
       "words": "τῆς δὲ χιόνος ἤδη περὶ τοὺς ἄκρους ἁθροιζομένης"
+    },
+    {
+      "source": "polybius-shuckburgh-3-54",
+      "words": "the snow was beginning to be thick on the heights"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "snow had already gathered on the summit"
     },
     {
       "source": "polybius-paton-3-54",
@@ -16,8 +20,8 @@
     }
   ],
   "status": "compared",
-  "hook": "Snow already lay on the heights when they reached the summit; on the way down, Polybius adds a fresh fall of snow",
+  "hook": "Paton writes 'on the summit', but the Greek says 'around the heights' (plural), as Shuckburgh has it: snow on the peaks around, not clearly on the pass where they camped. On the way down, Polybius adds a fresh fall of snow",
   "compared": {
-    "hash": "e0ca15a19c2072c3d129d6c234e1c4a34fbb5d9330d2ef0bcc7da603a1274c7e"
+    "hash": "5b2e02ce07fc9e70623338b2d699b8ca419a8382a251311534962b4f944cd8eb"
   }
 }
