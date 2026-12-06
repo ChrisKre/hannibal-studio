@@ -337,3 +337,45 @@ test("a book that is not registered, or words quoted from a registered one, are 
   assert.match(e, /facts\/b: "compared" is refused: the text of source "unknown-p1" is not in the library/);
   assert.match(e, /facts\/c: sources\/1: "modern" is private, so its words stay in the private library/);
 });
+
+test("a verifier's reason may name a page of the owner's book, never quote it", () => {
+  const { root, put, lib } = privateFact();
+  process.env.HANNIBAL_LIBRARY = lib;
+  try {
+    writeFileSync(join(lib, "modern", "p12.txt"), "Invented modern words about nine hundred sheep crossing a river that nobody ever named.");
+    const f = JSON.parse(JSON.stringify(new Project(root).read<Fact>("facts", "a")));
+    put("content/facts/a.json", { ...f, compared: { hash: new Project(root).factHash(f) } });
+    const env = { HANNIBAL_ROOT: root, HANNIBAL_LIBRARY: lib };
+    const said = JSON.parse(run(["src/cli/studio.ts", "packet", "a"], env).stdout);
+    assert.equal(said.passages["modern-p12"].access, "private");
+    assert.equal(said.passages["fictus-3-54"], undefined);
+    const report = (reason: string) => {
+      put("report.json", [{ fact: "a", hash: said.facts[0].hash, verdict: "supported", reason }]);
+      return run(["src/cli/studio.ts", "verdict", join(root, "report.json")], env);
+    };
+    // Ten words in a row from the book: refused, and nothing is written.
+    const quoted = report("p12 says: 'modern words about nine hundred sheep crossing a river that nobody'.");
+    assert.notEqual(quoted.status, 0);
+    assert.match(quoted.stderr, /refused, the reason quotes the owner's book/);
+    assert.equal(new Project(root).read("verdicts", "a"), undefined);
+    // Named, with a short phrase: recorded.
+    const told = report("p12 says: 'about nine hundred sheep crossing a river' that had no name.");
+    assert.equal(told.status, 0, told.stderr);
+    assert.deepEqual(errors(root), []);
+    // A quoting verdict that got in some other way is an error where the library is.
+    put("content/verdicts/a.json", { ...new Project(root).read("verdicts", "a")!, reason: "Invented MODERN words, about nine hundred sheep crossing a river that!" });
+    assert.match(errors(root).join("\n"), /verdicts\/a: the reason quotes the owner's book/);
+  } finally {
+    delete process.env.HANNIBAL_LIBRARY;
+  }
+});
+
+test("a free passage may be quoted in a reason", () => {
+  const { root, put } = project();
+  const f = fact({ status: "compared" });
+  put("content/facts/a.json", { ...f, compared: { hash: hashOf(root, f) } });
+  const said = JSON.parse(run(["src/cli/studio.ts", "packet", "a"], { HANNIBAL_ROOT: root }).stdout);
+  assert.equal(said.passages["fictus-3-54"].access, "free");
+  put("report.json", [{ fact: "a", hash: said.facts[0].hash, verdict: "supported", reason: "3.54: 'crossed the invented river with nine hundred sheep, and lost forty'." }]);
+  assert.equal(run(["src/cli/studio.ts", "verdict", join(root, "report.json")], { HANNIBAL_ROOT: root }).status, 0);
+});

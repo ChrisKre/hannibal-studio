@@ -43,7 +43,7 @@ Scripts, scenes and films may be made before their facts are verified, and with 
 - **Below verified is highlighted** wherever it appears: in the check (a warning), the preview and the editor (a mark on the beat or popup), and in films (a visible DRAFT mark).
 - **Draft facts** an assistant writes from memory keep status `from memory` and no quotation; Research picks them up. They are never presented as sourced.
 - **Invented test content** (facts, scripts, scenes for testing camera, moods and effects anywhere on the map) lives apart, is marked TEST on screen, and a real script or scene must not cite it.
-- **Publishing needs real facts:** a film for YouTube has no DRAFT or TEST content. Verified facts the owner has not signed may appear in drafts; before release, the owner approves every questionable fact the video uses (decided 6 Dec 2026, [decisions](decisions.md); which facts are questionable is open in [daily-fact-routine](design/daily-fact-routine.md)). The "Done when" of each video in [plan.md](plan.md) is unchanged.
+- **Publishing needs real facts:** a film for YouTube has no DRAFT or TEST content. Verified facts the owner has not signed may appear in drafts; before release, the owner approves every questionable fact the video uses (decided 6 Dec 2026, [decisions](decisions.md); questionable are facts with a rival, resting on one modern book alone, ever found `partly` or `unsupported`, read by text recognition, or interpretations). The "Done when" of each video in [plan.md](plan.md) is unchanged.
 
 ## Facts
 

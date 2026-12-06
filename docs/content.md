@@ -70,7 +70,8 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 { "fact": "ID", "hash": "…", "verdict": "supported", "reason": "3.53.9 says so.", "by": "fact-verifier", "date": "2026-12-05" }
 ```
 
-- `npm run packet -- --unverified` (or `-- FACT…`) gives the verifier each fact's claim, hook and the full text of its passages, but not the quoted words.
+- `npm run packet -- --unverified` (or `-- FACT…`) gives the verifier each fact's claim, hook and the full text of its passages, but not the quoted words. Each passage says whether it is `free` or `private` (`access`).
+- **A reason never quotes the owner's books.** Where the private library is, `npm run verdict` refuses, and the check reports as an error, a reason that copies ten or more words in a row (a sentence, not a phrase) from a private passage of its fact. The verifier names the page and paraphrases.
 - The hash covers the claim, the quoted words, the passages and the hook. If any changes, the verdict lapses (a warning), and the fact is no longer `verified`.
 - `unsupported` is an error until the fact changes. `partly` is a warning.
 

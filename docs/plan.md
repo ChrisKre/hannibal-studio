@@ -13,7 +13,7 @@ Milestones are videos; each lane works its own track of stories inside them on G
 | G3 Map look approved (1.5) | Scene (final look) | Stills of the stage |
 | G4 Scene approved (1.6) | Export | The preview of the half minute |
 | G5 Film identical (1.7) | Silent test | Two renders with the same bytes (measured) |
-| G6 Book ingest trusted | Research on the owner's books | About 10 pages compared with their images |
+| G6 Book ingest trusted (one per book) | Research on that book | About 10 pages compared with their images. *The Punic Wars* approved; *Roman Warfare*, the thesis and both Hoyos books wait (#84–#87) |
 | G7 Alps facts ready | The Alps script | Every fact the outline needs verified, contradictions decided |
 
 A lane does not wait for a gate before its own work: it builds against the formats with invented test content ([evidence](evidence.md#test-content)). Only the hand-over waits.

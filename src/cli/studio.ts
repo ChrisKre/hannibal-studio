@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
-import { beatSources, checkFact, checkProject, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
@@ -86,7 +86,7 @@ function status(): number {
 function packet(args: string[]): number {
   const p = new Project(ROOT);
   const ids = args.includes("--unverified") ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : args;
-  const passages: Record<string, { document: string; passage: string; language: string; text: string }> = {};
+  const passages: Record<string, { document: string; passage: string; language: string; access: "free" | "private"; text: string }> = {};
   const facts = [];
   for (const id of ids) {
     const f = p.read<Fact>("facts", id);
@@ -97,7 +97,8 @@ function packet(args: string[]): number {
     for (const s of sources) {
       const src = p.read<Source>("sources", s)!;
       const meta = JSON.parse(readFileSync(join(p.documentDir(src.document)!, "meta.json"), "utf8")) as { language?: string };
-      passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", text: p.passageText(s)! };
+      // "private": a book under copyright. The verifier may name its page, never quote it, because verdicts are in git.
+      passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", access: p.documentPlace(src.document) === "free" ? "free" : "private", text: p.passageText(s)! };
     }
     facts.push({ fact: id, hash, claim: f.claim, hook: f.hook ?? null, kind: f.kind, passages: sources });
   }
@@ -124,6 +125,12 @@ function verdict(file: string | undefined): number {
     }
     if (!["supported", "partly", "unsupported"].includes(v.verdict) || !v.reason?.trim()) {
       console.error(`${v.fact}: refused, a verdict needs "verdict" (supported, partly, unsupported) and a "reason"`);
+      code = 1;
+      continue;
+    }
+    const copied = copiedFromPrivate(p, f, v.reason);
+    if (copied.length) {
+      console.error(`${v.fact}: refused, the reason quotes the owner's book, whose words stay out of git (${copied.join("; ")}). Run the verifier again; it must name the page and paraphrase`);
       code = 1;
       continue;
     }
