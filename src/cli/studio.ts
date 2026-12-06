@@ -96,7 +96,7 @@ function packet(args: string[]): number {
     const sources = [...new Set((f.sources ?? []).map((s) => s.source))];
     for (const s of sources) {
       const src = p.read<Source>("sources", s)!;
-      const meta = JSON.parse(readFileSync(join(ROOT, "library", "free", src.document, "meta.json"), "utf8")) as { language?: string };
+      const meta = JSON.parse(readFileSync(join(p.documentDir(src.document)!, "meta.json"), "utf8")) as { language?: string };
       passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", text: p.passageText(s)! };
     }
     facts.push({ fact: id, hash, claim: f.claim, hook: f.hook ?? null, kind: f.kind, passages: sources });
@@ -151,7 +151,7 @@ function scriptPacket(arg: string | undefined): number {
     const ids = beatSources(p, b);
     for (const id of ids) {
       const src = p.read<Source>("sources", id)!;
-      const meta = JSON.parse(readFileSync(join(ROOT, "library", "free", src.document, "meta.json"), "utf8")) as { language?: string };
+      const meta = JSON.parse(readFileSync(join(p.documentDir(src.document)!, "meta.json"), "utf8")) as { language?: string };
       passages[id] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", text: p.passageText(id)! };
     }
     return { beat: b.id, rests_on: b.without_fact ? `nothing: it is a ${b.without_fact}` : "facts", sentences: sentences(b.text).map((text, i) => ({ n: i + 1, text })), passages: ids };
@@ -280,6 +280,13 @@ async function libraryAdd(args: string[]): Promise<number> {
   try {
     const meta = await register(lib, doc, JSON.parse(readFileSync(infoPath, "utf8")), args.includes("--replace"));
     console.log(`${doc}: ${meta.author}, ${meta.title} (${meta.year}), ${meta.files.length} files`);
+    // The repository learns the book's name, never its words, so a check without the library can tell it exists.
+    const list = join(ROOT, "library", "private.json");
+    const known = existsSync(list) ? (JSON.parse(readFileSync(list, "utf8")) as { documents: Record<string, unknown> }) : { documents: {} };
+    known.documents[doc] = { author: meta.author, title: meta.title, year: meta.year };
+    known.documents = Object.fromEntries(Object.entries(known.documents).sort(([a], [b]) => a.localeCompare(b)));
+    writeFileSync(list, `${JSON.stringify(known, null, 2)}\n`);
+    console.log(`  named in library/private.json (commit it with the facts that cite the book)`);
     for (const f of meta.files) {
       const pages = f.pdf_pages ? `${f.pdf_pages} pages, ${f.pages_without_text!.length} without text` : f.format;
       const printed = f.printed?.length ? `, printed ${printedPage(f, f.printed[0].pdf[0])}-${printedPage(f, f.printed.at(-1)!.pdf[1])}` : "";
