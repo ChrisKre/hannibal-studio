@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Braneus also gave the army grain, replacement weapons and boots",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Boots and weapons for the mountains came from a Gallic ally",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2f4115825693f129a3bff6785033f2b6fa4046e0919cd1b8b5d1be5ee5947a27"
+  }
+}

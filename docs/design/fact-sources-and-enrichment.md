@@ -65,6 +65,10 @@ Listed so the size of the change is visible; none of it is to be done now.
 - The `research` skill: how to look for enrichment and where to record it.
 - `src/check/`: a new `rests_on` value, if chosen.
 
+## Findings
+
+- **6 Dec 2026, hand run of the daily fact routine ([#79](https://github.com/ChrisKre/hannibal-studio/issues/79)).** Goldsworthy (*The Punic Wars* p165) has snow building up on the path; Polybius 3.54.1 has it only around the heights. Written as a rival (`goldsworthy-snow-on-path` ↔ `snow-lying-on-summit`). **Interim ruling by the owner for this case only: Polybius rules** ([decisions](../decisions.md)). It shows two things for this topic: modern books add rivals that are retellings rather than new witnesses, and the files have no way to record a ruling, so a script that follows the ruling side still warns "disputed without saying so".
+
 ## How to work on it
 
 Add findings here as work produces them: a script sentence that wanted more than its facts, a rival that made a better story, a guess the checker had trouble with, a writer the owner wants in the canon. When a question is answered, the owner decides, a row goes into [decisions.md](../decisions.md) with a link to #46, and the question leaves this table.

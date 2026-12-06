@@ -1,0 +1,27 @@
+{
+  "claim": "In Livy the two brothers quarrel among the Allobroges; Goldsworthy puts Braneus in one Gallic tribe and the Allobroges in another",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-foster-21-31",
+      "words": "Near by is the country of the Allobroges"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "Just then it was a prey to discord"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "Two brothers were disputing the sovereignty"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "hook": "If Livy is right, the people who later attack the column are the same people Hannibal had just helped",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e13d095b5c7147046ae1b8441d51332f24defb866d90119e4d04c15a52230a7d"
+  }
+}

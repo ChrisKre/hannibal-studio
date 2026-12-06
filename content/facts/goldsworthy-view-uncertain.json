@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says it cannot be known whether the plain of the Po could literally be seen from the pass or was only conjured by Hannibal's words, although scholars use the view to decide which pass he crossed",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p165"
+    }
+  ],
+  "hook": "A view in a speech is a weak clue to a place on the map",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2b8ba73493b8441eedb4189267c292c27da551718438525c461e8f0c20fb0e3c"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that Hannibal's picked men on the heights had no missile weapons with enough range to command the ground below, so they could not stop the raids on the column",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p164"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Holding the high ground was not enough: the column below was still open to attack",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4ca940ad420b0723f112bffc39c787f40322ade3b9fd7d332a2470463694a5b1"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says that snow, already lying on the heights, was now beginning to build up on the path itself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p165"
+    }
+  ],
+  "when": "late Oct or early Nov 218 BC",
+  "status": "compared",
+  "disputed_by": [
+    "snow-lying-on-summit"
+  ],
+  "compared": {
+    "hash": "fa5a238d8013fe42ed11886b1fa433be67cfb530c9c304c89be573038f78f0f2"
+  }
+}

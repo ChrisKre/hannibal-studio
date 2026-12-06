@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-snow-on-path",
+  "hash": "4743e754a533da2fbff2e3e800d381d135b3a1f2454c6a7e97162a0f54a746b5",
+  "verdict": "supported",
+  "reason": "p165: snow already on the heights was now starting to build up on the path itself.",
+  "by": "fact-verifier",
+  "date": "2026-12-06"
+}

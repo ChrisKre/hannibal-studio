@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Allobroges had not answered any of Hannibal's attempts to negotiate a safe passage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Before the climb, the Allobroges had left every attempt at a safe passage unanswered",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e941d27048aa3cdf2de1ddd8e886abd12d736a31361faf5fdef90fccb1a323a4"
+  }
+}

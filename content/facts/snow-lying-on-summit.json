@@ -23,5 +23,8 @@
   "hook": "Paton writes 'on the summit', but the Greek says 'around the heights' (plural), as Shuckburgh has it: snow on the peaks around, not clearly on the pass where they camped. On the way down, Polybius adds a fresh fall of snow",
   "compared": {
     "hash": "5b2e02ce07fc9e70623338b2d699b8ca419a8382a251311534962b4f944cd8eb"
-  }
+  },
+  "disputed_by": [
+    "goldsworthy-snow-on-path"
+  ]
 }

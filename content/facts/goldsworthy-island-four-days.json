@@ -1,0 +1,24 @@
+{
+  "claim": "Hannibal marched up the Rhone for four days and came to a place called 'the Island'",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "he advanced up the Rhone"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "The fourth day's march brought him to the Island"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "Livy and Goldsworthy agree on the four days up the Rhone",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "665be2e334648bd6d2b63e61437dfc44a748bc90e3d639196c05fe143e3287e9"
+  }
+}
