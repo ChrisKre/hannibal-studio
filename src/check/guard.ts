@@ -53,11 +53,29 @@ export function refuseEdit(rel: string, before: string | undefined, after: strin
   return undefined;
 }
 
+/** A `git push` whose destination is main or master, by name or as refs/heads/…, in any part of a command line. */
+export function pushesToMain(command: string): boolean {
+  for (const part of command.split(/&&|\|\||;|\|/)) {
+    const m = part.match(/\bgit\s+(?:-\S+\s+)*push\b(.*)$/);
+    if (!m) continue;
+    const words = m[1].trim().split(/\s+/).filter((w) => w && !w.startsWith("-"));
+    // words[0] is the remote; the rest are refspecs. A refspec's destination is after its colon.
+    for (const spec of words.slice(1)) {
+      const dest = spec.replace(/^\+/, "").split(":").pop()!.replace(/^refs\/heads\//, "");
+      if (dest === "main" || dest === "master") return true;
+    }
+  }
+  return false;
+}
+
 /** Shell commands that reach for the owner's checks. This is a speed bump; the real guard is `sign`'s terminal and the hash. */
 export function refuseCommand(command: string): string | undefined {
   if (/content[\\/]+checks/.test(command)) return "content/checks/ belongs to the owner. Do not write there through the shell.";
   if (/content[\\/]+verdicts/.test(command)) return "content/verdicts/ is written only by `npm run verdict`, from the fact-verifier's report.";
   if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
   if (/--no-verify\b/.test(command)) return "Do not skip the commit checks.";
+  if (pushesToMain(command)) return "Never push to main. Push your branch and open a pull request (docs/lanes.md).";
+  if (/\bgh\s+pr\s+merge\b/.test(command) || /pulls\/\d+\/merge\b/.test(command) || /repos\/[^\s/]+\/[^\s/]+\/merges\b/.test(command))
+    return "Only the owner merges, or CI for small and routine pull requests. Do not merge yourself.";
   return undefined;
 }

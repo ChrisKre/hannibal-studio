@@ -40,7 +40,8 @@ Taste (the look, the tone, the final wording) stays with the owner.
 
 - **Issues** are of four kinds, each with a template: `story`, `bug`, `contradiction`, `chore`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
 - **Milestones** are the steps of [plan.md](plan.md). A milestone closes only when the owner approves its step.
-- **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; only the owner merges, except `routine` pull requests, which merge themselves when the check passes.
+- **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; they never push to `main` and never merge (the shell guard in `src/check/guard.ts` refuses both).
+- **The size rule** (`src/check/size.ts`) labels every pull request in CI, run from the base branch so a pull request cannot change the rule that judges it. **Big** (`owner-review`, waits for the owner): `AGENTS.md`, `CLAUDE.md`, the binding docs (decisions, evidence, storytelling, vision), `.claude/`, `.githooks/`, `.github/`, `src/check/`, `package.json`, `content/scripts/`, `content/scenes/`, `content/checks/`, the map look and moods (`style.ts`, `moods.ts`), a withdrawn fact, more than 400 changed lines outside `content/` and `library/`, or more than 30 facts. **Everything else is small** and merges itself when the check passes, unless it carries `contradiction`, `owner-review`, `needs-owner` or `hold`. CI never removes `owner-review`; the owner removes it to let a pull request merge itself, or adds `hold` to stop one.
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a merged pull request that writes the outcome into a file:
 
 | Kind | Lives in | Written by |

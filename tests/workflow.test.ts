@@ -1,0 +1,73 @@
+/**
+ * The workflow rules: the size rule for pull requests, the guard against pushing to main or merging,
+ * and the docs check. Docs are built in temporary folders; nothing here reads the real docs.
+ */
+import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { afterEach, test } from "node:test";
+import { checkDocs } from "../src/check/docs.ts";
+import { pushesToMain, refuseCommand } from "../src/check/guard.ts";
+import { type ChangedFile, classify, MAX_CODE_LINES, MAX_FACTS } from "../src/check/size.ts";
+
+const made: string[] = [];
+afterEach(() => {
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
+});
+
+const file = (filename: string, over: Partial<ChangedFile> = {}): ChangedFile => ({ filename, status: "modified", additions: 2, deletions: 1, ...over });
+
+test("small: tests, one lane's code, routine fact fixes, non-binding docs", () => {
+  assert.deepEqual(classify([file("tests/map.test.ts"), file("src/map/relief.ts"), file("content/facts/a.json"), file("docs/lanes.md")]), { size: "small", reasons: [] });
+});
+
+test("big: binding rules, guards, CI, scripts, scenes, the approved look", () => {
+  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "src/map/style.ts"]) {
+    assert.equal(classify([file(f)]).size, "big", f);
+  }
+});
+
+test("big: a fact withdrawn, a file renamed out of a guarded place, too many lines or facts", () => {
+  assert.match(classify([file("content/facts/a.json", { status: "removed" })]).reasons[0], /withdrawn/);
+  assert.equal(classify([file("src/x.ts", { status: "renamed", previous_filename: "src/check/guard.ts" })]).size, "big");
+  assert.equal(classify([file("src/map/a.ts", { additions: MAX_CODE_LINES, deletions: 1 })]).size, "big");
+  assert.equal(classify([file("library/free/x/1.txt", { additions: 5000 })]).size, "small", "library text is not code");
+  const facts = Array.from({ length: MAX_FACTS + 1 }, (_, i) => file(`content/facts/f${i}.json`));
+  assert.equal(classify(facts).size, "big");
+  assert.equal(classify(facts.slice(1)).size, "small");
+});
+
+test("the guard refuses pushes to main and merges, and lets branches through", () => {
+  for (const c of ["git push origin main", "git push -u origin main", "git push origin HEAD:main", "git push origin +x:refs/heads/main", "git add . && git push origin master"])
+    assert.ok(pushesToMain(c), c);
+  for (const c of ["git push -u origin claude/main-map", "git push origin feature", "git push origin main-fix", "git pull origin main", "git fetch origin main && git merge FETCH_HEAD"])
+    assert.ok(!pushesToMain(c), c);
+  assert.match(refuseCommand("git push origin main")!, /Never push to main/);
+  assert.match(refuseCommand("gh pr merge 3 --squash")!, /owner merges/);
+  assert.match(refuseCommand("gh api -X PUT repos/a/b/pulls/3/merge")!, /owner merges/);
+  assert.match(refuseCommand("gh api repos/a/b/merges -f base=main -f head=x")!, /owner merges/);
+  assert.equal(refuseCommand("gh api repos/a/b/pulls/3/files"), undefined);
+});
+
+function docs(files: Record<string, string>): string {
+  const root = mkdtempSync(join(tmpdir(), "hannibal-docs-"));
+  made.push(root);
+  for (const [rel, text] of Object.entries(files)) {
+    mkdirSync(dirname(join(root, rel)), { recursive: true });
+    writeFileSync(join(root, rel), text);
+  }
+  return root;
+}
+
+test("the docs check finds broken links and a command table out of step with package.json", () => {
+  const pkg = JSON.stringify({ scripts: { check: "x", test: "y" } });
+  const table = "| Command | Does |\n|---|---|\n| `npm run check` | a |\n| `npm test` | b |\n";
+  assert.deepEqual(checkDocs(docs({ "AGENTS.md": `${table}[plan](docs/plan.md) [web](https://x.y) [here](#top)`, "docs/plan.md": "[back](../AGENTS.md#x)", "package.json": pkg })), []);
+
+  const broken = checkDocs(docs({ "AGENTS.md": `${table}[gone](docs/gone.md)`, "package.json": pkg, "docs/history/old.md": "[old](nowhere.md)" }));
+  assert.deepEqual(broken.map((i) => i.text), ["links to docs/gone.md, which does not exist"], "history is skipped");
+
+  const drift = checkDocs(docs({ "AGENTS.md": "| `npm run check` | a |\n| `npm run old` | c |\n", "package.json": pkg }));
+  assert.deepEqual(drift.map((i) => i.text).sort(), ["lists `npm run old`, which package.json does not have", "the command table lacks `npm run test` from package.json"]);
+});

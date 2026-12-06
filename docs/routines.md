@@ -1,6 +1,6 @@
 # Routines
 
-Scheduled cloud agents that keep the knowledge base sound and growing. Decided on 5 Dec 2026 ([decisions](decisions.md)). Each run starts from `main`, works on a branch `routine/NAME-DATE`, and opens a pull request labelled `routine`. GitHub Actions runs `npm test` and `npm run check`, and merges the pull request if both pass and it has no `contradiction` label.
+Scheduled cloud agents that keep the knowledge base sound and growing. Decided on 5 Dec 2026 ([decisions](decisions.md)). Each run starts from `main`, works on a branch `routine/NAME-DATE`, and opens a pull request labelled `routine`. GitHub Actions runs `npm test` and `npm run check`, and sizes it with the size rule ([lanes](lanes.md#workflow)). It merges itself if both pass, it is `small` (at most 30 facts, no binding docs, no withdrawn fact) and it has no `contradiction` label. A bigger one waits for the owner.
 
 Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; if the machine has an older Node, it says so in the pull request and stops.
 
