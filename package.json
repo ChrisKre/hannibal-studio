@@ -23,6 +23,8 @@
     "preview": "node src/cli/studio.ts preview"
   },
   "dependencies": {
-    "pdfjs-dist": "6.5.438"
+    "@tesseract.js-data/eng": "1.0.0",
+    "pdfjs-dist": "6.5.438",
+    "tesseract.js": "7.0.0"
   }
 }

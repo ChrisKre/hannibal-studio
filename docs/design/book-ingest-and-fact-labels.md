@@ -151,7 +151,7 @@ All five books registered with `library add`; passages written with `library pag
 |---|---|---|---|
 | *The Punic Wars* (2000) | 7 files, splits found | 395 (printed 9-412) | Clean body text. Maps inside text pages are read as text: printed page 201 starts with the Cannae plan's labels ("SERVUJUS GEMINUS", "LS3"). En dashes come out as hyphens |
 | *Roman Warfare* (2000) | 1 file | 186 (printed 10-224), 29 pages without text | Battle plans, tables and captions sit among the text and are read into it (p100: the Pharsalus plan's unit labels; p196: a table of provinces); a note mark was even set inside a plan. Drop capitals split words ("I N 418"). A misread running head ("ROMA WARFARE") stays. Quality median 0.954, so 77 pages fall below 0.95: the line has to differ per book, or the measure has to ignore plan and table text |
-| *The Fall of Carthage* (2003) | 1 file, images only | none | Needs text recognition (#25). It reported "printed pages undefined-undefined" before the fix in this pull request |
+| *The Fall of Carthage* (2003) | 1 file, images only | 402 by text recognition (#25), printed 4-412 | See "Text recognition" below |
 | *Hannibal's Dynasty* (2003) | 2 PDF parts (1-111) and 2 text extractions | none | No printed page numbers anywhere: neither on the pages nor as PDF page labels. Pages 112-335 exist only as text without page breaks. Needs passages by chapter and section, and the PDF of 112-335 |
 | *Mastering the West* (2015) | 3 PDF parts, 1 text extraction | none | The same: an e-book without printed pages. Chapters are marked by a number alone on a page ("7", "8"), maps as "MAP 9", figures as "FIGURE A.2" |
 
@@ -161,6 +161,28 @@ What follows from them, as stories to write:
 2. **Passages by chapter and section for e-books**, as decided: `c7.3` for chapter 7, section 3, with the PDF page kept as a pointer only.
 3. **A quality line per book**, or a measure that leaves plan and table text out.
 4. Owner: the PDF of *Hannibal's Dynasty* pages 112-335, added to the project's files rather than attached in chat.
+
+## Text recognition on *The Fall of Carthage* (#25, 6 December 2026)
+
+`library pages goldsworthy-fall-of-carthage-2003 --ocr`: tesseract.js 7.0.0 with the English model (4.0.0 best_int), pages drawn at about 300 dpi. 412 PDF pages, 402 passages, 10 pages without text (cover, plates, maps). About 12 minutes in the cloud with 4 readers (1.7 s a page); a second run takes seconds, from the cache.
+
+Measured against the text layer of *The Punic Wars*, which has the same printed pages: the words of each page compared in order.
+
+| | Words that differ |
+|---|---|
+| Body pages (9-392), median page | 1.5 % |
+| Body pages, 9 in 10 pages below | 5.0 % |
+| All 395 pages, all words | 5.9 % (the index, 393-412, is read column by column in another order) |
+
+The difference is two misreadings, not one: where one side holds a word the books use elsewhere and the other does not, recognition is wrong about three times as often (546) as the old text layer (166: "frequentiy", "apparendy", "kiiled"). So the old layer is the better text, and recognition is a second witness that finds its errors.
+
+What went wrong, and what was done:
+
+- **The browser's print**: each page carries "Firefox" and the reader's web address at the top and "166 von 412 23.12.2025, 22:54" at the bottom. Removed before cleaning, also when "von 412" is misread.
+- **The gutter's shadow** is read as marks beside the text ("|", "[", "i", "f", "il") on most pages. Words are kept with their place on the page; short words outside the text column are dropped. This took the median page from 4.5 % to 1.6 %.
+- **"e" read as "c"** ("arca", "socicties", "cither") at the scans' own 180 dpi. Drawn at 300 dpi, most went; some remain ("casily", "areca").
+- **Note numbers** are small and often lost or misread ("4!" for 41, "#2" for 42). Endnote links (#55) should use the text layer where there is one.
+- **Pages to look at**: 33 pages fall below a confidence of 85, among them the worst-measured pages (238, 280: maps and plans read as text). Both books share the problem of plans read as text (#62).
 
 ## Open questions for the owner
 

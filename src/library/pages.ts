@@ -8,6 +8,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
+import { engine, LOW_CONFIDENCE, pageText, recognise, stripBrowser } from "./ocr.ts";
 import { pdfPages } from "./pdf.ts";
 import { type Meta, printedPage, type RegisteredFile, TEXT_PAGE } from "./register.ts";
 
@@ -23,25 +24,45 @@ const words = (s: string): string[] => s.toLowerCase().match(/\p{L}+/gu) ?? [];
 export function runningHeads(pages: string[], min = 3): Set<string> {
   const count = new Map<string, number>();
   for (const p of pages) {
-    const first = p.split("\n").find((l) => l.trim())?.trim();
+    const first = headKey(p.split("\n").find((l) => l.trim()) ?? "");
     if (first) count.set(first, (count.get(first) ?? 0) + 1);
   }
   return new Set([...count].filter(([, n]) => n >= min).map(([l]) => l));
 }
 
+/**
+ * A head as compared: letters and spaces only, without specks of one or two letters at either end, so
+ * "THE FALL OF CARTHAGE |", "rr F THE FALL OF CARTHAGE" and "THE FALL OF CARTHAGE" match.
+ */
+const headKey = (line: string): string => {
+  const parts = line
+    .toUpperCase()
+    .replace(/[^\p{L}\s]/gu, "")
+    .split(/\s+/)
+    .filter((p) => p);
+  while (parts.length > 1 && parts[0].length <= 2) parts.shift();
+  while (parts.length > 1 && parts.at(-1)!.length <= 2) parts.pop();
+  return parts.join(" ");
+};
+
 /** A line that is only the page number, also as recognition misreads it ("5°" for 50). */
 function isPageNumber(line: string, printed: number): boolean {
-  const t = line.trim();
-  if (t === String(printed)) return true;
-  return t.length <= 4 && /^[0-9°oOlIS]+$/.test(t) && t.replace(/[°oO]/g, "0").replace(/[lI]/g, "1").replace(/S/g, "5") === String(printed);
+  const number = (t: string): boolean =>
+    t === String(printed) || (t.length <= 4 && /^[0-9°oOlIS]+$/.test(t) && t.replace(/[°oO]/g, "0").replace(/[lI]/g, "1").replace(/S/g, "5") === String(printed));
+  const parts = line.trim().split(/\s+/);
+  // Recognition may add a stray mark beside the number ("166 4", "100 J"): at most one, of one character.
+  return parts.some(number) && parts.length <= 2 && parts.every((p) => number(p) || p.length === 1);
 }
+
+/** A line at the edge of a page with no letter or digit in it: a speck that recognition read ("¥", "|"). */
+const speck = (line: string): boolean => !/[\p{L}\p{N}]/u.test(line);
 
 /** The author's words of one page: no running head, no page number, words split at line ends joined, note numbers marked. */
 export function cleanPage(raw: string, printed: number, heads: Set<string>): string {
   const lines = raw.split("\n").map((l) => l.replace(/\s+$/, ""));
-  while (lines.length && !lines[0].trim()) lines.shift();
-  while (lines.length && !lines.at(-1)!.trim()) lines.pop();
-  if (lines.length && heads.has(lines[0].trim())) lines.shift();
+  while (lines.length && speck(lines[0])) lines.shift();
+  while (lines.length && speck(lines.at(-1)!)) lines.pop();
+  if (lines.length && heads.has(headKey(lines[0]))) lines.shift();
   if (lines.length && isPageNumber(lines[0], printed)) lines.shift();
   if (lines.length && isPageNumber(lines.at(-1)!, printed)) lines.pop();
   const out: string[] = [];
@@ -78,10 +99,14 @@ export interface PageReport {
   document: string;
   file: string;
   sha256: string;
-  pages: { printed: number; pdf: number; letters: number; quality: number }[];
+  /** What read pages without a text layer, when text recognition was asked for. */
+  engine?: string;
+  pages: { printed: number; pdf: number; letters: number; quality: number; read: "text layer" | "recognition"; confidence?: number }[];
   /** Printed pages below LOW_QUALITY, worst first: look at these before facts rest on them. */
   low: number[];
-  /** Printed pages in the file's ranges without a text layer (maps, plates, blanks): not written. */
+  /** Recognised pages below LOW_CONFIDENCE, worst first. */
+  low_confidence: number[];
+  /** Printed pages in the file's ranges without text, even after recognition if asked (maps, plates, blanks): not written. */
   without_text: number[];
 }
 
@@ -91,7 +116,13 @@ const round = (x: number): number => Math.round(x * 1000) / 1000;
  * Writes `p<printed>.txt` (clean) and `raw/p<printed>.txt` for every printed page of the book's cited file:
  * the first PDF in its `files` that has printed ranges. Refuses when the file is not the one registered.
  */
-export async function writePages(lib: string, doc: string): Promise<PageReport> {
+export interface PageOptions {
+  /** Read pages without a text layer with text recognition (#25). */
+  ocr?: boolean;
+  progress?: (done: number, of: number) => void;
+}
+
+export async function writePages(lib: string, doc: string, options: PageOptions = {}): Promise<PageReport> {
   const dir = join(lib, doc);
   const metaPath = join(dir, "meta.json");
   if (!existsSync(metaPath)) throw new Error(`${doc} is not registered. Run: npm run library -- add ${doc} INFO.json`);
@@ -103,14 +134,20 @@ export async function writePages(lib: string, doc: string): Promise<PageReport> 
   if (hash !== file.sha256) throw new Error(`${file.path} has changed since it was registered. Register it again before reading it.`);
 
   const all = await pdfPages(abs);
-  const numbered: { printed: number; pdf: number; raw: string }[] = [];
+  const letters = (t: string): number => t.replace(/\s+/g, "").length;
+  const inRange = all.map((_, i) => i + 1).filter((n) => printedPage(file, n) !== undefined);
+  const recognised = options.ocr
+    ? await recognise(abs, file.sha256, inRange.filter((n) => letters(all[n - 1]) < TEXT_PAGE), join(dir, "ocr"), options.progress)
+    : new Map();
+  const numbered: { printed: number; pdf: number; raw: string; confidence?: number }[] = [];
   const withoutText: number[] = [];
-  all.forEach((raw, i) => {
-    const printed = printedPage(file, i + 1);
-    if (printed === undefined) return;
-    if (raw.replace(/\s+/g, "").length < TEXT_PAGE) withoutText.push(printed);
-    else numbered.push({ printed, pdf: i + 1, raw });
-  });
+  for (const n of inRange) {
+    const printed = printedPage(file, n)!;
+    const r = recognised.get(n);
+    const raw = r ? `${stripBrowser(pageText(r))}\n` : all[n - 1];
+    if (letters(raw) < TEXT_PAGE) withoutText.push(printed);
+    else numbered.push({ printed, pdf: n, raw, confidence: r ? round(r.confidence) : undefined });
+  }
   const heads = runningHeads(numbered.map((p) => p.raw));
   const clean = numbered.map((p) => cleanPage(p.raw, p.printed, heads));
   const q = quality(clean);
@@ -120,13 +157,25 @@ export async function writePages(lib: string, doc: string): Promise<PageReport> 
     writeFileSync(join(dir, "raw", `p${p.printed}.txt`), p.raw);
     writeFileSync(join(dir, `p${p.printed}.txt`), clean[i]);
   });
-  const pages = numbered.map((p, i) => ({ printed: p.printed, pdf: p.pdf, letters: clean[i].replace(/\s+/g, "").length, quality: round(q[i]) }));
+  const pages = numbered.map((p, i) => ({
+    printed: p.printed,
+    pdf: p.pdf,
+    letters: letters(clean[i]),
+    quality: round(q[i]),
+    read: p.confidence === undefined ? ("text layer" as const) : ("recognition" as const),
+    ...(p.confidence === undefined ? {} : { confidence: p.confidence }),
+  }));
   const report: PageReport = {
     document: doc,
     file: file.path,
     sha256: file.sha256,
+    ...(recognised.size ? { engine: engine() } : {}),
     pages,
     low: pages.filter((p) => p.quality < LOW_QUALITY).sort((a, b) => a.quality - b.quality).map((p) => p.printed),
+    low_confidence: pages
+      .filter((p) => p.confidence !== undefined && p.confidence < LOW_CONFIDENCE)
+      .sort((a, b) => a.confidence! - b.confidence!)
+      .map((p) => p.printed),
     without_text: withoutText,
   };
   writeFileSync(join(dir, "pages.json"), `${JSON.stringify(report, null, 1)}\n`);

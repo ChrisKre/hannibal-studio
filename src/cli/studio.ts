@@ -299,22 +299,33 @@ async function libraryAdd(args: string[]): Promise<number> {
   }
 }
 
-/** `library pages DOC`: a registered book's text layer as one passage per printed page (story #24). */
+/** `library pages DOC [--ocr]`: a registered book's text as one passage per printed page (stories #24, #25). */
 async function libraryPages(args: string[]): Promise<number> {
   const [doc] = args.filter((a) => !a.startsWith("--"));
-  if (!doc) return fail("Usage: library pages DOC");
+  if (!doc) return fail("Usage: library pages DOC [--ocr]");
+  const ocr = args.includes("--ocr");
   const lib = privateLibrary();
   if (!lib) return fail("HANNIBAL_LIBRARY is not set.");
   const { writePages } = await import("../library/pages.ts");
   try {
-    const r = await writePages(lib, doc);
+    const started = Date.now();
+    const progress = (done: number, of: number): void => {
+      if (done % 10 === 0 || done === of) console.log(`  recognised ${done} of ${of} pages (${Math.round((Date.now() - started) / 1000)} s)`);
+    };
+    const r = await writePages(lib, doc, { ocr, progress });
     if (!r.pages.length) {
-      console.log(`${doc}: no passages. None of its ${r.without_text.length} pages has a text layer: it needs text recognition (#25).`);
+      const why = ocr ? "Text recognition found no text either." : "Add --ocr to read them with text recognition.";
+      console.log(`${doc}: no passages. None of its ${r.without_text.length} pages has a text layer. ${why}`);
       return 0;
     }
     console.log(`${doc}: ${r.pages.length} passages, printed pages ${r.pages[0].printed}-${r.pages.at(-1)!.printed}, from ${r.file}`);
     console.log(`  without text (maps, plates, blanks): ${r.without_text.join(", ") || "none"}`);
-    console.log(`  below the quality line, worst first: ${r.low.slice(0, 20).join(", ") || "none"}${r.low.length > 20 ? ` … (${r.low.length} in all)` : ""}`);
+    const list = (xs: number[]): string => `${xs.slice(0, 20).join(", ") || "none"}${xs.length > 20 ? ` … (${xs.length} in all)` : ""}`;
+    console.log(`  below the quality line, worst first: ${list(r.low)}`);
+    if (r.engine) {
+      const read = r.pages.filter((p) => p.read === "recognition").length;
+      console.log(`  read by text recognition: ${read} pages (${r.engine}); below the confidence line, worst first: ${list(r.low_confidence)}`);
+    }
     return 0;
   } catch (e) {
     return fail((e as Error).message);
@@ -326,7 +337,7 @@ async function library(args: string[]): Promise<number> {
   const [sub, ...more] = args;
   if (sub === "add") return libraryAdd(more);
   if (sub === "pages") return libraryPages(more);
-  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline] | library add DOC INFO.json [--replace] | library pages DOC");
+  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline] | library add DOC INFO.json [--replace] | library pages DOC [--ocr]");
   const offline = more.includes("--offline");
   const free = join(ROOT, "library", "free");
   const docs = more.filter((a) => !a.startsWith("--"));
@@ -371,5 +382,5 @@ const code =
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC, map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);
