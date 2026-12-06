@@ -67,7 +67,7 @@ It also adds the studio app's editor, built from the owner's corrections to the 
 
 Later videos aim at 20 to 40 minutes, planned from the owner's review time per minute measured on this one ([decisions](decisions.md)).
 
-**Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, all data licences are cleared, the description lists sources and credits, and five people who do not know the project have watched it. Their reactions decide what is built next.
+**Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, the owner has approved every questionable fact it uses, all data licences are cleared, the description lists sources and credits, and five people who do not know the project have watched it. Their reactions decide what is built next.
 
 ### 3. Cannae
 

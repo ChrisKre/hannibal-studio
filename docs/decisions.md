@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: verified facts in drafts, the owner's approval before release
+
+Settled by the owner, while discussing a daily routine that turns the library into facts ([#79](https://github.com/ChrisKre/hannibal-studio/issues/79), [design page](design/daily-fact-routine.md), open). The routine itself is not decided.
+
+| Decision | Why |
+|---|---|
+| **Verified facts the owner has not signed may be used in video drafts. Before a video is released, the owner approves every questionable fact it uses** (signs it `checked`), besides the random sample of about 10 | The knowledge base can grow faster than the owner can review it; his time goes to the facts a published video actually rests on and could get wrong. Which facts count as questionable is still open on the design page |
+
 ## 6 December 2026: step 1.6 approved; Library, Map and Export active, then G6 and Research for Export
 
 Settled by the owner (gate G4, [#14](https://github.com/ChrisKre/hannibal-studio/issues/14), closed 6 Dec). Gates G1 ([#5](https://github.com/ChrisKre/hannibal-studio/issues/5)), G2 ([#7](https://github.com/ChrisKre/hannibal-studio/issues/7)) and G3 ([#11](https://github.com/ChrisKre/hannibal-studio/issues/11)) were closed the same day; their decisions are recorded below (steps 1.2b, 1.3 and 1.5).

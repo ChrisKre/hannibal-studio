@@ -13,7 +13,9 @@ Only **contradictions**, as GitHub issues labelled `contradiction`, one per ques
 
 The issue quotes both passages with their references, says which facts and scripts it touches, and gives a recommendation. A pull request that raises one gets the `contradiction` label too, so it waits. Everything else is fixed by the routine, or written as a rival or an open question.
 
-Each video also gets a **random sample of about 10 of its facts** for the owner to sign (`checked`). If the owner disagrees with a verified fact, that is a verifier error: it is recorded in the issue tracker, and the verifier's instructions are corrected.
+Each video also gets a **random sample of about 10 of its facts** for the owner to sign (`checked`), and before release the owner signs every questionable fact it uses ([decisions](decisions.md)). If the owner disagrees with a verified fact, that is a verifier error: it is recorded in the issue tracker, and the verifier's instructions are corrected.
+
+A daily routine that reads the whole library from a priority queue, replacing Grow, is an open design topic: [daily-fact-routine](design/daily-fact-routine.md) (#79). Until it is decided, Verify and Grow run as below.
 
 ## Verify: daily
 
