@@ -1,0 +1,40 @@
+name: Contradiction
+description: Sources disagree on something a video needs, or the researcher and the verifier still disagree. For the owner only.
+labels: [contradiction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Raise only what agents cannot settle (docs/routines.md). Quote passages from the library; never invent a quotation.
+        Words from texts under copyright stay out of this issue.
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+    validations:
+      required: true
+  - type: textarea
+    id: first
+    attributes:
+      label: First passage
+      description: Document, book.chapter.section, and the quoted words.
+    validations:
+      required: true
+  - type: textarea
+    id: second
+    attributes:
+      label: Second passage
+    validations:
+      required: true
+  - type: textarea
+    id: touches
+    attributes:
+      label: Facts and scripts it touches
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+    validations:
+      required: true
