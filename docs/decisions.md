@@ -2,6 +2,15 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 6 December 2026: step 1.4 approved, script A reworded
+
+Settled by the owner, from options with a recommendation (gate G2, [#7](https://github.com/ChrisKre/hannibal-studio/issues/7); step 1.4, [#8](https://github.com/ChrisKre/hannibal-studio/issues/8)).
+
+| Decision | Why |
+|---|---|
+| **Step 1.4 is approved**: the `fact-checker` agent | It found no unsupported sentence in script A and caught all three planted errors (two as unsupported, the snow-storm as partly) |
+| **Two partly supported sentences of script A are reworded** (5 Dec): `angriff` #1 "Dann greifen sie doch an."; `berg` "Vor allem Pferde und Lasttiere gehen verloren. Weniger durch den Feind, sagt Polybius – mehr durch den Berg." | Polybius gives no time for the attack, and his "not so much from the men as from the places" is a comparison, not an exclusion. A fresh fact-checker found both new sentences supported: 10 supported, 1 partly (the snow, decided separately), 0 unsupported |
+
 ## 6 December 2026: parallel lanes, GitHub workflow, video length, editor
 
 Settled by the owner, from options with a recommendation.
@@ -21,6 +30,15 @@ Settled by the owner, from options with a recommendation.
 | **A studio app is where videos are assembled**: scene list, play button, timeline, inspector for labels, popups, captions and camera. Clips, subtitles and a timeline file go to DaVinci for the final cut | The owner's wish: an After Effects with GeoLayers, but simple. The final cut stays outside, as before |
 | **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
 | **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
+
+## 5 December 2026: step 1.2b approved, the tone of the narration
+
+Settled by the owner, from options with a recommendation.
+
+| Decision | Why |
+|---|---|
+| **Step 1.2b is approved** | 33/33 facts verified, 4 of 4 planted errors caught, both routines switched on |
+| **Tone: dramatic, with a few explaining lines** where the sources disagree or a reason needs saying | Short, tense sentences hold the viewer; an explaining line is where the honesty goes ("so Polybius, bei Livius …") |
 
 ## 5 December 2026: facts verified by an agent, routines in the cloud
 

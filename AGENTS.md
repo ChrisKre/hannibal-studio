@@ -16,6 +16,8 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 | `npm run compare -- FACT…` | Marks facts compared: refused without the texts, or if a quoted word is not in its passage |
 | `npm run packet -- --unverified` | What the fact-verifier gets: claims, hooks, full passages, no quoted words |
 | `npm run verdict -- FILE` | Records the fact-verifier's report |
+| `npm run script-packet -- SCRIPT\|FILE` | What the fact-checker gets: a script's sentences and the full passages its beats rest on; no names, claims or quoted words. Use `npm run -s` when writing it to a file |
+| `npm run review -- FILE` | Records the fact-checker's report on a script |
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
@@ -28,6 +30,7 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 - `compared` and `checked` are refused without a source text. Both store a hash of claim, words and passage, and lapse when any changes.
 - **Only the owner sets `checked`.** Never write `content/checks/`, never run `sign`, never set a status to `checked`.
 - **Only the `fact-verifier` agent judges facts** (`verified`). It gets `npm run packet` and nothing else; its report goes in through `npm run verdict`. Never write a verdict yourself, never verify a fact you wrote in the same context.
+- **Only the `fact-checker` agent judges scripts**, sentence by sentence. It gets `npm run script-packet` and nothing else; its report goes in through `npm run review`. Never write a review yourself, never check a script you wrote in the same context. Test it only on errors it has not been tuned against (`tests/planted/`).
 - Fix what agents can fix (narrow, research again, write a rival). Raise to the owner **only contradictions**: sources that disagree on something a video needs, or a dispute the agents cannot settle. Raise them as GitHub issues labelled `contradiction`, quoting both passages.
 - Warn when a script uses a disputed fact without saying so.
 - **Never invent a quotation or a citation.** If a source is missing, stop and ask the owner.

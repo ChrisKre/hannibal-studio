@@ -233,7 +233,7 @@ export function checkCheck(p: Project, id: string, c: Check): Issue[] {
   return [];
 }
 
-interface Beat {
+export interface Beat {
   id: string;
   text?: string;
   see?: string;
@@ -241,10 +241,65 @@ interface Beat {
   without_fact?: string;
   says_disputed?: boolean;
 }
-interface Script {
+export interface Script {
   title: string;
   language?: string;
   beats: Beat[];
+}
+
+/** The sentences of a beat, as the fact-checker judges them: split after . ! ? before a capital letter or a quote. */
+export const sentences = (text: string | undefined): string[] =>
+  (text ?? "")
+    .split(/(?<=[.!?…])\s+(?=[A-ZÄÖÜ„"«»(])/u)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+/** The sources a beat rests on: every source of every fact it names, in order, once. */
+export function beatSources(p: Project, b: Beat): string[] {
+  const out: string[] = [];
+  for (const fid of b.facts ?? []) for (const s of p.read<Fact>("facts", fid)?.sources ?? []) if (!out.includes(s.source)) out.push(s.source);
+  return out;
+}
+
+/**
+ * What a script review covers: every beat's id, sentences and kind, the sources it rests on and their full text.
+ * undefined while a fact is missing or a passage has no text, because then there is nothing to check against.
+ */
+export function scriptHash(p: Project, s: Script): string | undefined {
+  const parts: string[] = [];
+  for (const b of s.beats ?? []) {
+    parts.push(b.id, ...sentences(b.text), b.without_fact ?? "");
+    for (const fid of b.facts ?? []) if (!p.read<Fact>("facts", fid)) return undefined;
+    for (const src of beatSources(p, b)) {
+      const text = p.passageText(src);
+      if (text === undefined) return undefined;
+      parts.push(src, text);
+    }
+  }
+  return parts.length ? sha256(parts.join("\n\u0000\n")) : undefined;
+}
+
+/** Written only by `npm run review`, from the fact-checker agent's report on one script. */
+export interface Review {
+  script: string;
+  hash: string;
+  by: string;
+  date: string;
+  sentences: { beat: string; n: number; text: string; verdict: (typeof VERDICTS)[number]; reason: string }[];
+}
+
+export function checkReview(p: Project, id: string, r: Review): Issue[] {
+  const where = `reviews/${id}`;
+  const s = p.read<Script>("scripts", id);
+  if (!s) return [{ level: "error", where, text: `there is no script called "${id}"` }];
+  if (scriptHash(p, s) !== r.hash) return [{ level: "warning", where, text: "review has lapsed: the script or its passages changed. The fact-checker must read it again" }];
+  const out: Issue[] = [];
+  for (const x of r.sentences ?? []) {
+    const at = `${where}/${x.beat}#${x.n}`;
+    if (x.verdict === "unsupported") out.push({ level: "error", where: at, text: `the fact-checker found "${x.text}" unsupported: ${x.reason} Rewrite it, or go back to the source` });
+    else if (x.verdict === "partly") out.push({ level: "warning", where: at, text: `the fact-checker found "${x.text}" only partly supported: ${x.reason}` });
+  }
+  return out;
 }
 
 export function checkScript(p: Project, id: string, s: Script): Issue[] {
@@ -280,9 +335,16 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   const p = new Project(root);
   const out: Issue[] = [];
   const wanted = only?.map((f) => relative(root, join(root, f)).split(sep).join("/"));
-  // A changed fact can lapse its check, so checking a fact also checks its check.
+  // A changed fact can lapse its check, so checking a fact also checks its check; a changed script, its review.
   const want = (kind: string, id: string) =>
-    !wanted || wanted.some((w) => w === `content/${kind}/${id}.json` || w.startsWith("library/") || ((kind === "checks" || kind === "verdicts") && w === `content/facts/${id}.json`));
+    !wanted ||
+    wanted.some(
+      (w) =>
+        w === `content/${kind}/${id}.json` ||
+        w.startsWith("library/") ||
+        ((kind === "checks" || kind === "verdicts") && w === `content/facts/${id}.json`) ||
+        (kind === "reviews" && (w === `content/scripts/${id}.json` || w.startsWith("content/facts/"))),
+    );
   const each = <T>(kind: string, fn: (id: string, v: T) => Issue[]) => {
     for (const id of p.ids(kind)) {
       if (!want(kind, id)) continue;
@@ -307,6 +369,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Check>("checks", (id, c) => checkCheck(p, id, c));
   each<Verdict>("verdicts", (id, v) => checkVerdict(p, id, v));
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
+  each<Review>("reviews", (id, r) => checkReview(p, id, r));
   // Every free document says where it came from and who allows what.
   const free = join(root, "library", "free");
   if (existsSync(free) && (!wanted || wanted.some((w) => w.startsWith("library/")))) {

@@ -216,6 +216,42 @@ test("status prints the current step, open questions and what is not checked", (
   assert.match(r.stdout, /Sources without their text: missing/);
 });
 
+test("script reviews come only from the checker's report on the current script, and an unsupported sentence blocks", () => {
+  const { root, put } = project();
+  put("content/facts/a.json", fact());
+  const beats = [{ id: "one", text: "Fictus zieht über den Fluss. Vierzig Schafe sterben.", see: "The flock crosses the river", facts: ["a"] }];
+  put("content/scripts/s.json", { title: "Secret title", language: "de", beats });
+  put("copy.json", { title: "Another", language: "de", beats: [{ ...beats[0], text: "Fictus zieht über den Fluss. Fünfzig Schafe sterben." }] });
+  const packetOf = (arg: string) => JSON.parse(run(["src/cli/studio.ts", "script-packet", arg], { HANNIBAL_ROOT: root }).stdout);
+  const said = packetOf("s");
+  assert.deepEqual(said.beats[0].sentences, [{ n: 1, text: "Fictus zieht über den Fluss." }, { n: 2, text: "Vierzig Schafe sterben." }]);
+  assert.equal(said.passages["fictus-3-54"].text, PASSAGE);
+  const text = JSON.stringify(said);
+  for (const hidden of ["Secret title", '"s"', '"words":', '"facts":', "Fictus crossed the river with 900 sheep", "The flock"])
+    assert.equal(text.includes(hidden), false, `the checker must not see ${hidden}`);
+  const copy = packetOf(join(root, "copy.json"));
+  assert.notEqual(copy.hash, said.hash);
+  assert.deepEqual(Object.keys(copy), Object.keys(said), "a test copy's packet looks like the real one");
+  const report = (hash: string, sentences: object[]) => {
+    put("report.json", { hash, sentences });
+    return run(["src/cli/studio.ts", "review", join(root, "report.json")], { HANNIBAL_ROOT: root });
+  };
+  const ok = (n: number, verdict = "supported") => ({ beat: "one", n, verdict, reason: "3.54 says so." });
+  assert.match(report(copy.hash, [ok(1), ok(2)]).stderr, /no script in content\/scripts has this hash/);
+  assert.match(report(said.hash, [ok(1)]).stderr, /does not judge one #2/);
+  assert.equal(report(said.hash, [ok(1), ok(2)]).status, 0);
+  assert.deepEqual(errors(root), []);
+  assert.equal(report(said.hash, [ok(1), ok(2, "unsupported")]).status, 0);
+  assert.match(errors(root).join("\n"), /reviews\/s\/one#2: the fact-checker found "Vierzig Schafe sterben." unsupported/);
+  // A changed sentence is a new script: the review lapses.
+  put("content/scripts/s.json", { title: "Secret title", language: "de", beats: [{ ...beats[0], text: "Fictus zieht über den Fluss." }] });
+  assert.match(warnings(root).join("\n"), /review has lapsed/);
+  assert.match(run(["src/cli/studio.ts", "status"], { HANNIBAL_ROOT: root }).stdout, /s: review has lapsed/);
+  const reviews = ["content", "reviews", "s.json"].join("/");
+  assert.match(refuseEdit(reviews, undefined, "{}")!, /Only `npm run review`/);
+  assert.match(refuseCommand(`echo x > ${reviews}`)!, /npm run review/);
+});
+
 test("verdicts come only from the verifier's report, lapse with the fact, and an unsupported one blocks", () => {
   const { root, put } = project();
   const f = fact({ status: "compared", hook: "Sheep matter" });

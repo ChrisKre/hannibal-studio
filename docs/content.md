@@ -90,6 +90,20 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 | A fact that is not `compared` gives a warning | yes |
 | A disputed fact gives a warning unless the beat says so and sets `says_disputed` | yes |
 
+## Reviews: `content/reviews/SCRIPT.json`
+
+Written only by `npm run review FILE`, from the fact-checker's report on one script. Never by hand.
+
+```json
+{ "script": "ID", "hash": "…", "by": "fact-checker", "date": "2026-12-05",
+  "sentences": [{ "beat": "ambush", "n": 1, "text": "…", "verdict": "supported", "reason": "3.51.4 says so." }] }
+```
+
+- `npm run -s script-packet -- SCRIPT` gives the checker each beat's sentences and the full text of every passage behind the facts the beat names. It leaves out the script's id and title, the facts' claims and the quoted words, and the `see` lines: pictures are checked with the scene. `-- FILE` makes the same packet for a copy outside `content/`, such as a planted test.
+- Sentences are split after `.`, `!`, `?` or `…` before a capital letter. Every sentence must be judged, or the report is refused. The script is found by its hash.
+- The hash covers every beat's id, sentences and `without_fact`, and the sources and passages behind its facts. If any changes, the review lapses (a warning).
+- `unsupported` is an error until the sentence changes. `partly` is a warning.
+
 ## Locked objects
 
 Any object in `content/` with `"locked": true` belongs to the owner. The editing hook refuses to change or remove it, matching it by its `id`.

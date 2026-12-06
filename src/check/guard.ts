@@ -29,6 +29,7 @@ const CHECKED = /"status"\s*:\s*"checked"/g;
 export function refuseEdit(rel: string, before: string | undefined, after: string): string | undefined {
   if (isChecksPath(rel)) return "content/checks/ belongs to the owner. Only `npm run sign` writes there, from the owner's own terminal.";
   if (/^content\/verdicts(\/|$)/.test(rel)) return "content/verdicts/ holds the fact-verifier's judgements. Only `npm run verdict` writes there, from the verifier's own report.";
+  if (/^content\/reviews(\/|$)/.test(rel)) return "content/reviews/ holds the fact-checker's reviews of scripts. Only `npm run review` writes there, from the checker's own report.";
   if (!rel.startsWith("content/")) return undefined;
   if (count(after, CHECKED) > count(before ?? "", CHECKED)) return 'Only the owner sets "checked", with `npm run sign`. Never set it for them.';
   if (before === undefined) return undefined;
@@ -72,6 +73,7 @@ export function pushesToMain(command: string): boolean {
 export function refuseCommand(command: string): string | undefined {
   if (/content[\\/]+checks/.test(command)) return "content/checks/ belongs to the owner. Do not write there through the shell.";
   if (/content[\\/]+verdicts/.test(command)) return "content/verdicts/ is written only by `npm run verdict`, from the fact-verifier's report.";
+  if (/content[\\/]+reviews/.test(command)) return "content/reviews/ is written only by `npm run review`, from the fact-checker's report.";
   if (/\b(npm\s+run\s+sign|studio(\.ts)?\s+sign)\b/.test(command)) return "`sign` is the owner's command. Ask the owner to run it.";
   if (/--no-verify\b/.test(command)) return "Do not skip the commit checks.";
   if (pushesToMain(command)) return "Never push to main. Push your branch and open a pull request (docs/lanes.md).";

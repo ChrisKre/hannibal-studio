@@ -1,0 +1,85 @@
+{
+  "script": "alpen-30s-a",
+  "hash": "e92389a8178a35336a1e938817e64ab4b169b23d024075eb5f393b8a64db3c01",
+  "by": "fact-checker",
+  "date": "2026-12-05",
+  "sentences": [
+    {
+      "beat": "sperre",
+      "n": 1,
+      "text": "Allobroger sperren den Aufstieg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50.3: the Allobrogian chieftains occupied positions on the road the Carthaginians had to take up. Livy 21.32.8-9 agrees that mountaineers held the heights and there was no getting through, though only Polybius names the Allobroges."
+    },
+    {
+      "beat": "sperre",
+      "n": 2,
+      "text": "Nachts ziehen sie ab – und Hannibal besetzt ihre Posten.",
+      "verdict": "supported",
+      "reason": "Polybius 3.50.7 and 3.50.9: the enemy went away at night, and Hannibal occupied the posts they had left. Livy 21.32.10-13 says the same. The two differ on where the enemy went (a town or their homes), but the sentence does not say where."
+    },
+    {
+      "beat": "angriff",
+      "n": 1,
+      "text": "Dann greifen sie doch an.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51.1-2: at first the enemy gave up their plan, then the long column tempted them to attack. 'doch' matches this."
+    },
+    {
+      "beat": "angriff",
+      "n": 2,
+      "text": "Verwundete Pferde scheuen, Lasttiere stürzen in die Tiefe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51.5: wounded horses, terrified by the pain, turned and caused confusion. 3.51.4: many of the animals were pushed over the precipice with their packs."
+    },
+    {
+      "beat": "berg",
+      "n": 1,
+      "text": "Vor allem Pferde und Lasttiere gehen verloren.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51.3: the Greek has 'μάλιστα τῶν ἵππων καὶ τῶν ὑποζυγίων' (mostly horses and pack animals) for a great loss ('φθόρος')."
+    },
+    {
+      "beat": "berg",
+      "n": 2,
+      "text": "Weniger durch den Feind, sagt Polybius – mehr durch den Berg.",
+      "verdict": "supported",
+      "reason": "Polybius 3.51.3: 'οὐχ οὕτως ὑπὸ τῶν ἀνδρῶν ὡς ὑπὸ τῶν τόπων' (not so much by the men as by the ground), and 3.51.4 describes the steep path up the pass. 'Berg' is a free rendering of 'τόποι' (the ground) but keeps the meaning. The attribution to Polybius is correct."
+    },
+    {
+      "beat": "passhoehe",
+      "n": 1,
+      "text": "Es folgt ein zweiter Überfall.",
+      "verdict": "supported",
+      "reason": "Polybius 3.52.8: after two days' march, the natives who had come with false friendship gathered and attacked in a gorge (treachery is stated in 3.52.3). This follows the Allobroges' attack of 3.51."
+    },
+    {
+      "beat": "passhoehe",
+      "n": 2,
+      "text": "Am neunten Tag dann: die Passhöhe.",
+      "verdict": "supported",
+      "reason": "Polybius 3.53.9 'ἐναταῖος' (on the ninth day) and Livy 21.35.4 'nono die in iugum Alpium perventum est' both put arrival at the top on the ninth day."
+    },
+    {
+      "beat": "passhoehe",
+      "n": 3,
+      "text": "Dort liegt schon Schnee.",
+      "verdict": "partly",
+      "reason": "Polybius 3.54.1 says snow was already gathering 'περὶ τοὺς ἄκρους', which strictly means the peaks or tops, not clearly the pass where they camped. Livy 21.35.6-7 instead has snow falling during the stay on the pass ('nivis etiam casus'). The sentence tells Polybius's 'already' version as plain fact without naming him."
+    },
+    {
+      "beat": "poebene",
+      "n": 1,
+      "text": "Hannibal zeigt den Männern die Poebene.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54.3 says he showed them the plain of the Po. Livy 21.35.8 'Italiam ostentat subiectosque Alpinis montibus circumpadanos campos'."
+    },
+    {
+      "beat": "poebene",
+      "n": 2,
+      "text": "So Polybius – bei Livius erst am nächsten Morgen.",
+      "verdict": "supported",
+      "reason": "Polybius 3.54.2-4 puts the showing at the camp on the summit, before 'next day he broke up his camp'. Livy 21.35.7-8 puts it 'prima luce' (at dawn), as the march set off. 'Am nächsten Morgen' is an inference from comparing the two: Livy has no 'postero die' here, only dawn on the day they left, which falls the morning after Polybius's scene. The attributions are correct."
+    }
+  ]
+}
