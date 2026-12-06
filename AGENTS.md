@@ -47,15 +47,15 @@ Node 22.18 or later runs the TypeScript directly. There is nothing to install ye
 
 Details in [lanes](docs/lanes.md).
 
-- **One lane per thread** (Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
-- **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready` in the open milestone. Milestones are the steps of the plan.
+- **One lane per thread** (Library, Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
+- **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready`. Milestones are videos; each lane has its own stories in them, and at most three lanes are active ([plan](docs/plan.md)).
 - **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). CI sizes every pull request: a `small` one merges itself when the check passes; a big one is labelled `owner-review` and waits for the owner ([lanes](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
 - **Shared files have one writer** ([lanes](docs/lanes.md#shared-files)). Do not edit `docs/handover.md` or the "Built" part of `docs/plan.md` unless your pull request ends a plan step or the owner asks.
 
 ## Done
 
-A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop after each step. At the end of every session, write the **Handover** section of your pull request; [docs/handover.md](docs/handover.md) is rewritten by the pull request that ends a step. Say plainly what is unverified, what failed and what was skipped.
+A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop at each gate in your lane; other lanes go on. At the end of every session, write the **Handover** section of your pull request; [docs/handover.md](docs/handover.md) is rewritten by the pull request that ends a step. Say plainly what is unverified, what failed and what was skipped.
 
 ## Read before
 
