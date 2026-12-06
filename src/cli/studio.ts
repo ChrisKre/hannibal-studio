@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
-import { beatSources, checkFact, checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { beatSources, checkFact, checkProject, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
 import { type ChangedFile, classify } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
@@ -267,10 +267,36 @@ function sources(): number {
   return 0;
 }
 
+/**
+ * `library add DOC INFO.json [--replace]`: registers one of the owner's books in HANNIBAL_LIBRARY (story #22).
+ * Loaded only when used, so that commands without the PDF package (CI's size rule) never need it.
+ */
+async function libraryAdd(args: string[]): Promise<number> {
+  const [doc, infoPath] = args.filter((a) => !a.startsWith("--"));
+  if (!doc || !infoPath) return fail("Usage: library add DOC INFO.json [--replace]");
+  const lib = privateLibrary();
+  if (!lib) return fail("HANNIBAL_LIBRARY is not set. Books are registered only in the private library, never in the repository.");
+  const { register, printedPage } = await import("../library/register.ts");
+  try {
+    const meta = await register(lib, doc, JSON.parse(readFileSync(infoPath, "utf8")), args.includes("--replace"));
+    console.log(`${doc}: ${meta.author}, ${meta.title} (${meta.year}), ${meta.files.length} files`);
+    for (const f of meta.files) {
+      const pages = f.pdf_pages ? `${f.pdf_pages} pages, ${f.pages_without_text!.length} without text` : f.format;
+      const printed = f.printed?.length ? `, printed ${printedPage(f, f.printed[0].pdf[0])}-${printedPage(f, f.printed.at(-1)!.pdf[1])}` : "";
+      console.log(`  ${f.path}: ${f.text}, ${pages}${printed}${f.note ? ` (${f.note})` : ""}`);
+    }
+    for (const d of meta.duplicates) console.log(`  same pages: ${d.file} ${d.pdf.join("-")} = ${d.same_as.file} ${d.same_as.pdf.join("-")}`);
+    return 0;
+  } catch (e) {
+    return fail((e as Error).message);
+  }
+}
+
 /** `library rebuild [DOC…] [--offline]`: passages of free documents, again from their recorded downloads. */
 async function library(args: string[]): Promise<number> {
   const [sub, ...more] = args;
-  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline]");
+  if (sub === "add") return libraryAdd(more);
+  if (sub !== "rebuild") return fail("Usage: library rebuild [DOC…] [--offline] | library add DOC INFO.json [--replace]");
   const offline = more.includes("--offline");
   const free = join(ROOT, "library", "free");
   const docs = more.filter((a) => !a.startsWith("--"));
@@ -315,5 +341,5 @@ const code =
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json, map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);

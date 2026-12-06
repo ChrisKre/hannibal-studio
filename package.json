@@ -21,5 +21,8 @@
     "map": "node src/cli/studio.ts map",
     "scene": "node src/cli/studio.ts scene",
     "preview": "node src/cli/studio.ts preview"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
   }
 }
