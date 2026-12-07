@@ -1,0 +1,8 @@
+{
+  "fact": "livy-tribes-beyond-the-ebro",
+  "hash": "ad461ccdc890e075406dd394d64859c25a87103446e7550044cfb4928c065d38",
+  "verdict": "supported",
+  "reason": "Livy 21.23 [2] reads 'Ilergetes ... Bargusiosque et Ausetanos et Lacetaniam, quae subiecta Pyrenaeis montibus est, subegit'. Polybius 3.35 [2] names the Ἰλουργῆται, Βαργούσιοι, Αἰρηνόσιοι and Ἀνδοσῖνοι. The hook's 'agree on two' treats Ilergetes and Ilurgetes as the same people, which the near-identical names allow.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

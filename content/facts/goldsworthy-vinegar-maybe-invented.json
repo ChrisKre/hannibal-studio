@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Livy's story of rocks split by fire and sour wine is typical of tales told of clever commanders, that Polybius does not mention it and it may be a later invention, but that nothing about it is impossible",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p166"
+    }
+  ],
+  "when": "autumn 218 BC",
+  "hook": "The famous vinegar trick is in Livy but not in Polybius",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dddbbe3c6ad231595c0b5f626cdd648d288b215e1bcf5f1e538be0ca15afbb75"
+  }
+}

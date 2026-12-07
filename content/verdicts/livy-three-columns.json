@@ -1,0 +1,8 @@
+{
+  "fact": "livy-three-columns",
+  "hash": "25ab06f92c2013a7165410a2c0ef0fc26dd68463d9c433faa6315b6ac74785b1",
+  "verdict": "supported",
+  "reason": "Livy 21.23 [1] in the Latin reads 'tripertito Hiberum copias traiecit praemissis qui Gallorum animos, qua traducendus exercitus erat, donis conciliarent Alpiumque transitus specularentur'. That gives the three columns, the gifts sent ahead to the Gauls on the army's way, and the scouting of the Alpine passes.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

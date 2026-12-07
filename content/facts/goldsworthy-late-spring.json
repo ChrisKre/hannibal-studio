@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy dates Hannibal's departure from New Carthage to late spring 218 BC",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p158"
+    }
+  ],
+  "when": "late spring 218 BC",
+  "hook": "The march to Italy began in late spring, in Goldsworthy's dating",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3737f2d0c2a3f414cf198493c9f3aa96156a31f330169f24245731152c876686"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy calls Publius Scipio's decision to send the main body of his army on to Spain under his brother Gnaeus, while he himself went back to northern Italy, a critical one with a major impact on the outcome of the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p162"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Sending the army to Spain instead of home shaped the whole war, in Goldsworthy's view",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f68264f17d158c123eafa40ad4015cf3668cdbc3bbfc0a65fc8410e22d59e7c8"
+  }
+}

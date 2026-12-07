@@ -1,8 +1,8 @@
 {
   "event": "alps-path-rebuilt",
-  "hash": "ea5b693b12cc052c70b8d7f0bed04188293b6a393dc2abcc24a06b8692eec368",
+  "hash": "e126d93f8781c3883d70ddb79a967e18dfc134623ccba8c4f4b4e6b6672504d1",
   "verdict": "supported",
-  "reason": "3.55.6-8: camp on the ridge, horses and pack-train across in one day, elephants with the Numidians in three days; Livy 21.37.4 quadriduum circa rupem. From day 11 that gives days 11-14. The three days to the plain (3.56.1) after this would overrun the fifteen-day total, so the sources' own counts do not fully close.",
+  "reason": "Polybius 3.55.6-8 (Greek: τὸν κρημνὸν ἐξῳκοδόμει) gives the place and the order: the path along the cliff is rebuilt, the pack-train and horses cross after one day, and the Numidians, working in relays, get the elephants across 'in three days'. The Greek says only Numidians (Νομάδας), not horse, but that is in the event's list of people, not its place or time. The day span 11-14 of 15 is marked guessed. The passages do not contradict it: 3.53.9 and Livy 21.35.4-5 put the summit on day nine with two days of rest, so the descent and the cliff come from about day 11 or 12. Livy 21.37.4 has four days at the cliff, which fits a span of that length.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

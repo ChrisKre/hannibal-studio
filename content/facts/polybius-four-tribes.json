@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that after crossing the Ebro Hannibal subdued the Ilurgetes, the Bargusii, the Aerenosii and the Andosini as far as the Pyrenees, taking some towns by storm, quickly and against expectation, but with hard fighting and heavy losses",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-35",
+      "words": "κατεστρέφετο τό τε τῶν Ἰλουργητῶν ἔθνος καὶ Βαργουσίων ἔτι δὲ τοὺς Αἰρηνοσίους καὶ τοὺς Ἀνδοσίνους μέχρι τῆς προσαγορευομένης Πυρήνης"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "τινας πόλεις κατὰ κράτος ἑλών, ταχέως μὲν καὶ παρʼ ἐλπίδα, μετὰ πολλῶν δὲ καὶ μεγάλων ἀγώνων ἔτι δὲ πολλῆς καταφθορᾶς ἀνδρῶν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "he set about subduing the tribes of the Ilurgetes and Bargusii, as well as the Aerenosii and Andosini, as far as the Pyrenees"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Before Hannibal ever met a Roman, the march cost him men in a hard campaign north of the Ebro",
+  "status": "compared",
+  "disputed_by": [
+    "livy-tribes-beyond-the-ebro"
+  ],
+  "compared": {
+    "hash": "d1e09e8880c8105b52edfe1875bc8b2b046dd26cbfade63c9e68fbb0f943638e"
+  }
+}

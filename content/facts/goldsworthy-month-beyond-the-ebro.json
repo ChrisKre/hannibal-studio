@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that, to reach Italy before the end of the year, Hannibal drove his men hard beyond the Ebro and accepted heavy losses, and that after perhaps a month of fighting at least four peoples were overawed, but the region was not conquered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p158"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Speed, not conquest: the campaign beyond the Ebro overawed peoples it did not conquer",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fcb991dbaf9f3105f33f97a7e1091420be91bc239af2512bdb442e9fde0bd7a8"
+  }
+}

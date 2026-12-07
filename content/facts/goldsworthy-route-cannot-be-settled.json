@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says the route over the Alps was already fiercely disputed in Livy's day, that scholars and soldiers, Napoleon among them, have argued over it ever since, and that the nature of the sources makes the dispute impossible to resolve",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p158"
+    }
+  ],
+  "hook": "Even Napoleon tried to find Hannibal's pass",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a34d8ccc9c4b4fe0ab888532b448dfa87f0df64980bda61d0c3fa7c2c3b55df8"
+  }
+}

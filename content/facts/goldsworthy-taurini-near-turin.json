@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Hannibal came down into the plain in the territory of the Taurini, roughly around modern Turin",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p168"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The army came down near where Turin stands today",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "06431b5088cef75af96dd4992c4eddd50d30f63103b361ca6bd04a166b9fb3e9"
+  }
+}

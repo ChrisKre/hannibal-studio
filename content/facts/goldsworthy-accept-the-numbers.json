@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the large numbers for the earlier phases of the march may be exaggerated, and Polybius does not seem to rest them on the Lacinian inscription, but all the sources agree the losses before Italy were heavy, so they are probably best accepted",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p167"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Polybius seems to give the inscription only for the final count, not for the earlier ones",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9d6003d4542c9bbb775fd81c91c8a5dc6d095c9306bb7b13ae1cbb1c2ac63672"
+  }
+}

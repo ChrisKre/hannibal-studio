@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy notes that the cavalry suffered a lower rate of loss than the infantry, and says it is certain that Hannibal had taken great care of his horsemen on the march, an elite to which his later victories owed much",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p168"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal spared his horsemen on the march; his victories would owe much to them",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0543155a845f8eb4f56f88bea576869e6ad500cb5e60a099303d2c8c875d85db"
+  }
+}

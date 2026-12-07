@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says we know what Hannibal did and often how, but can say virtually nothing certain about what sort of man he was: he will always remain an enigma",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p158"
+    }
+  ],
+  "hook": "For all the battles, the man himself stays out of reach",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "bbda78e444b427592df7d34f584715b874996fda5923b7eda82e0250fa893d5b"
+  }
+}

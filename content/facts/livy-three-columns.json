@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Hannibal took his army across the Ebro in three columns, after sending men ahead to win over the Gauls on the army's way with gifts and to explore the crossings of the Alps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-23",
+      "words": "tripertito Hiberum copias traiecit praemissis qui Gallorum animos, qua traducendus exercitus erat, donis conciliarent Alpiumque transitus specularentur"
+    },
+    {
+      "source": "livy-foster-21-23",
+      "words": "he led his troops across the Ebro in three columns, after sending agents ahead, to win over with presents the Gauls"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The way through Gaul was prepared with gifts before the army set foot there",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "294bd0e7862b0f7a9ddc3d51de81d7da7b2d00d71e710efdf7734392bbc08bad"
+  }
+}

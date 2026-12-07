@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the suggestion that Hannibal first meant to wait west of the Pyrenees for a Roman invasion of Spain, and went on only because the Romans were delayed, is not supported by the sources",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p159"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Italy was the goal from the start, in Goldsworthy's reading",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6459ea4b0b8f75dd027ed4418a9ea3fda141c450f25d48d31eb1e4cb4da2e829"
+  }
+}

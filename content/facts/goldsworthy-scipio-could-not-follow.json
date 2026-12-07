@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that Scipio could not follow Hannibal up the Rhône: his heavy baggage was on the ships, he had no food or pack animals arranged, his men had food for a few more days at best, and the land ahead was unfamiliar and probably hostile",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p162"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Three days behind, and with food for only a few, Scipio could not chase Hannibal",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "347633fcdebb53ec32510ad7cf5480b11f8a161472b48f6ac6b47e361c9ea521"
+  }
+}

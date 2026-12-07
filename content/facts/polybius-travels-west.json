@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says he took on the dangers and hardships of travelling in Libya, Iberia and Gaul and on the sea beyond them chiefly to correct what earlier writers did not know of these regions and make them known to the Greeks",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-59",
+      "words": "τὸ πλεῖον τούτου χάριν ὑπεδεξάμεθα τοὺς κινδύνους"
+    },
+    {
+      "source": "polybius-greek-3-59",
+      "words": "ἐν πλάνῃ τῇ κατὰ Λιβύην καὶ κατʼ Ἰβηρίαν, ἔτι δὲ Γαλατίαν καὶ τὴν ἔξωθεν ταύταις ταῖς χώραις συγκυροῦσαν θάλατταν"
+    },
+    {
+      "source": "polybius-greek-3-59",
+      "words": "διορθωσάμενοι τὴν τῶν προγεγονότων ἄγνοιαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-59",
+      "words": "I confronted the dangers and fatigues of my travels in Libya, Iberia, and Gaul, as well as of the sea which washes the western coasts of these countries"
+    }
+  ],
+  "hook": "Our main witness travelled in the lands of Hannibal's march himself",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f5e105d5d16f990083d14d3f9d98b7bdb869bc9ded61303b4d43b06f26427820"
+  }
+}

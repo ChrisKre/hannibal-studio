@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says there are several versions of how the elephants crossed the Rhône, and that the earliest and most likely is the one with rafts",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p160"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Among the stories of the elephants' crossing, the rafts are Goldsworthy's choice",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fbb09db59f6fbd4ea8f654e9086a26e5ce42868c9b696f2dce31a6759f6ffb98"
+  }
+}
