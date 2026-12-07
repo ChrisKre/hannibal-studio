@@ -1,0 +1,9 @@
+{
+  "fact": "scipio-consul",
+  "hash": "1a6bb50a6f3c4d1265303c30662d37102f4e1523de56400f7e5dc240bf249d28",
+  "verdict": "supported",
+  "reason": "Livy 21.6.3 'consules tunc Romae erant P. Cornelius Scipio et Ti. Sempronius Longus'; 21.17.1 'Cornelio Hispania ... evenit' by lot; 21.15.4 'in suo magistratu cum Hannibale, alter ad Ticinum amnem, ambo ... ad Trebiam, pugnaverint'; 21.32.1-2 'P. Cornelius consul' reaches the enemy camp three days after Hannibal left the Rhône bank and finds it 'deserta'. Polybius 3.40.2 sends 'Πόπλιον μὲν Κορνήλιον εἰς Ἰβηρίαν'. In 3.41.2 he calls Publius and Sempronius 'οἱ δὲ στρατηγοὶ τῶν Ῥωμαίων', and Shuckburgh renders this 'the Consuls'. The hook follows from these same sections.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "rhone-crossing-date-open",
+  "hash": "ddfbf32d123cfb5c646dca66da6842722f5fefd5b09c6df1ff8e71e6b1f8677b",
+  "verdict": "partly",
+  "reason": "The claim holds. No passage gives a calendar date. Polybius 3.41.2 'ἐπὶ τὴν ὡραίαν' is the season, rendered by Shuckburgh as 'beginning of summer'. Paton 3.54.1 has the summit reached 'close on the setting of the Pleiads'. Shuckburgh 3.49 counts four days from the passage of the Rhone to the Island. Nothing here dates the setting. The hook goes further in two places. First, 'never' covers all of Polybius, but only these four passages are given. Second, it has Polybius himself say the Romans sailed 'in summer', which the Greek of 3.41.2 gives only as 'the season' (ὡραία); 'summer' is the translator's word.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

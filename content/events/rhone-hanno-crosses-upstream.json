@@ -21,5 +21,19 @@
   ],
   "topics": [
     "rivers"
-  ]
+  ],
+  "when": {
+    "clock": {
+      "campaign": "rhone",
+      "day": [
+        3,
+        5
+      ],
+      "sure": "reckoned"
+    },
+    "from": [
+      "hanno-sent-on-the-third-night",
+      "crossing-on-the-fifth-night"
+    ]
+  }
 }

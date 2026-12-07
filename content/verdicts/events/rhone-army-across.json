@@ -1,0 +1,8 @@
+{
+  "event": "rhone-army-across",
+  "hash": "1cd539d38dee38653e1431b2fca04e3ebddc4f888cdce0bea4b724dd7e92fcee",
+  "verdict": "supported",
+  "reason": "Place: Polybius 3.42 [1] 'κατὰ τὴν ἁπλῆν ῥύσιν', about four days' march from the sea. Reckoning, counting arrival as day 1: Hanno leaves on night 3 (3.42 [6]), the attack comes toward dawn after night 5 (3.43 [1]), which is the morning of day 6; the army crosses that day and camps 'that night' (3.44 [2]). Day 6 is inside 5-6; no part of the day is claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

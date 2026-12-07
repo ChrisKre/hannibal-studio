@@ -1,8 +1,8 @@
 {
   "event": "rhone-forced-crossing",
-  "hash": "189a441e2c50ae5dd57f5a39ccd6d03a5404c2dd7d3afe4c005329b4f411946c",
+  "hash": "4d7e43c0ca9cd76d402d7c7c732f9304be3dbcfd5482681732847b2f6cbacc1e",
   "verdict": "supported",
-  "reason": "Polybius 3.42 [1] places the crossing where the river runs in a single stream, about four days' march from the sea. 3.43 and Livy 21.27-28 tell the forced crossing by Hannibal with Hanno's attack from behind. No time is claimed.",
+  "reason": "Place: Polybius 3.42 [1]. Polybius 3.43 [9]-[12] and Livy 21.28 [3]-[4] have Hanno's men strike the Gauls from behind as Hannibal crosses. Reckoning: Hanno leaves on night 3 (3.42 [6]) and the attack comes toward dawn after night 5 (3.43 [1]), which falls on day 5 or 6 and so inside the span.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

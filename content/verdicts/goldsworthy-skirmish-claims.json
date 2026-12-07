@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-skirmish-claims",
-  "hash": "51bd584fcd05499e77b0419153d339d937360bcc783256e9c24efca33f02b5bc",
-  "verdict": "partly",
-  "reason": "p162 supports the core: the losses would be exceptionally high for the forces involved, both sides may have inflated what they inflicted, and the Numidians may have pulled back on purpose because they were there to scout, not fight. But the page never calls this the 'first' cavalry skirmish; it is simply the clash of the two scouting parties near the Rhone.",
+  "hash": "5b8cd96bb8a914a7069c2a1315db50c17c7db6de3be5dd499178a616200eae98",
+  "verdict": "supported",
+  "reason": "Goldsworthy p162 says that if the figures are right, the losses would be exceptionally high for the forces involved. He says both sides may have overstated the casualties they caused, and that the Numidian light horse may have withdrawn on purpose because they were there to look, not fight; the page sets this in the encounter on the Rhone. The hook's hedged 'may have been smaller' follows from the possible exaggeration.",
   "by": "fact-verifier",
   "date": "2026-12-07",
   "doubted": true

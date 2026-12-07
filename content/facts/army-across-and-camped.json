@@ -1,0 +1,40 @@
+{
+  "claim": "Once the Gauls had fled, Hannibal brought over the men still on the far bank (Polybius: all his forces, in a short time; Livy: the rest of his forces, at leisure) and camped; Polybius says that night by the river itself, and that on the next day he sent out Numidian horsemen and chose the men for the elephants' crossing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-44",
+      "words": "πάσας δʼ ἐν βραχεῖ χρόνῳ διαπεραιώσας τὰς δυνάμεις ἐκείνην μὲν τὴν νύκτα παρʼ αὐτὸν τὸν ποταμὸν κατεστρατοπέδευσεν"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "τῇ δʼ ἐπαύριον"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "πρὸς τὴν τῶν ἐλεφάντων διάβασιν προεχειρίσατο τοὺς ἐπιτηδείους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-44",
+      "words": "the first care of the Carthaginian leader was to bring his whole army across. This being expeditiously accomplished, he pitched his camp for that night by the river-side"
+    },
+    {
+      "source": "polybius-shuckburgh-3-44",
+      "words": "he detached five hundred Numidian horsemen"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "Hannibal ceteris copiis per otium traiectis spernens iam Gallicos tumultus castra locat"
+    },
+    {
+      "source": "livy-foster-21-28",
+      "words": "Hannibal brought over at leisure the rest of his forces, and giving himself no more concern over Gallic outbreaks, pitched his camp"
+    }
+  ],
+  "hook": "With the far bank cleared, the army crosses and camps by the river; the elephants come next",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c5f1e4848049c76215870254261402646f1573063b06f992dcbc538a11de581d"
+  }
+}

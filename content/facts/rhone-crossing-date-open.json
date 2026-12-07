@@ -1,0 +1,28 @@
+{
+  "claim": "No calendar date for the Rhône crossing is given in these passages of Polybius: he gives only seasons around it, the consuls sailing at the start of the season (Shuckburgh: 'beginning of summer') and the Alpine summit reached close on the setting of the Pleiades, and counts days from the crossing (four days to the Island); a date would have to be counted back from a date for that setting, which is itself open",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-greek-3-41",
+      "words": "ἐξέπλεον ἐπὶ τὴν ὡραίαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "set sail at the beginning of summer"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "close on the setting of the Pleiads"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "after four days’ march from the passage of the Rhone"
+    }
+  ],
+  "hook": "None of these passages dates the crossing: the Romans sail when the season comes (Shuckburgh makes it 'summer'), and the Alps are crossed near the setting of the Pleiades",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "75b646fed2d650d7f0568fd22ad21dca1feb64cbbc37a94cecc4107eee1a7a14"
+  }
+}

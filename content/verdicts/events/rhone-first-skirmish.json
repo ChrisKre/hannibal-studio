@@ -1,8 +1,8 @@
 {
   "event": "rhone-first-skirmish",
-  "hash": "cffe889ce66a780c2a284caf9c3c19662b8c79c62ad8514f6a36e2c0f3109973",
+  "hash": "138da264f662aef316bc2a22082a7d472a71d0fe48a9dfcc39d47756cf5c8375",
   "verdict": "supported",
-  "reason": "The event claims no place or time. Polybius 3.44 [3] and 3.45 [2], and Livy 21.29 [1]-[2], have the Numidian horse meet the Roman scouting cavalry.",
+  "reason": "Livy 21.29 [1]-[2] and Polybius 3.45 [2] have Hannibal's Numidian horsemen meet the Roman horse that Publius sent out to scout. No place or time is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }
