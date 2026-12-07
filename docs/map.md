@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). The owner saw the half minute in both and chose it for the film (7 December 2026, [decisions](decisions.md)): a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
+The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). The owner saw the half minute in both and chose it for the film (7 December 2026, [decisions](decisions.md)): a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md).
 
 ## Commands
 
