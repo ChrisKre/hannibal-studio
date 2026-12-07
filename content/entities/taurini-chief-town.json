@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the chief town of the Taurini",
+  "names": {
+    "polybius": "τὴν βαρυτάτην πόλιν"
+  },
+  "facts": [
+    "taurini-town-taken"
+  ]
+}

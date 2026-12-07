@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Cincius gives Hannibal 80,000 foot and 10,000 horse on reaching Italy, but counts in Gauls and Ligurians, who Livy thinks more likely joined him in Italy",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-38",
+      "words": "nisi confunderet numerum Gallis Liguribusque additis: cum his octoginta milia peditum, decem equitum adducta"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "in Italia magis adfluxisse veri simile est"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "it is more probable, and certain historians so hold, that these people joined his standard in Italy"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "army-reaches-italy"
+  ],
+  "hook": "Numbers depend on who is counted: Livy distrusts his best witness for adding the allies",
+  "compared": {
+    "hash": "4365c2764a70b75aad489f580fa097d6b4ee3800100c64ee0b6ff8147ebcaf89"
+  }
+}

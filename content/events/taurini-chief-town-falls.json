@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal takes the Taurini's chief town",
+  "facts": [
+    "taurini-town-taken",
+    "celts-held-back-by-rome"
+  ],
+  "who": [
+    "hannibal",
+    "taurini"
+  ],
+  "where": {
+    "place": "taurini-chief-town",
+    "sure": "stated",
+    "from": [
+      "taurini-town-taken"
+    ]
+  },
+  "after": [
+    "alps-what-was-left"
+  ],
+  "before": [
+    "ticinus-cavalry-fight"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

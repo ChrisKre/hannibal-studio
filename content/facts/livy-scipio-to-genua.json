@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Scipio, after sending Gnaeus to Spain with most of the troops, sailed back with very few men to Genua, meaning to defend Italy with the army in the Po valley",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-21-32",
+      "words": "ipse cum admodum exiguis copiis Genuam repetit, eo qui circa Padum erat exercitus Italiam defensurus"
+    },
+    {
+      "source": "livy-foster-21-32",
+      "words": "He himself, with extremely scanty forces, sailed back to Genoa"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "scipio-waits-on-the-po"
+  ],
+  "compared": {
+    "hash": "d02fe6341152d3e8e124f6184fab87ddabbc8897c5bca8fe25dec69bdeac04ec"
+  }
+}

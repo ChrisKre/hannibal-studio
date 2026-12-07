@@ -1,0 +1,9 @@
+{
+  "fact": "livy-route-tricastini",
+  "hash": "b36d89a1940fb5f9baffb01f85325356584c10aeaf9d8c87789df59d6ca9721e",
+  "verdict": "supported",
+  "reason": "Livy 21.31.9: after the Allobroges Hannibal went 'non recta regione' but turned 'ad laevam in Tricastinos', then 'per extremam oram Vocontiorum' to the Tricorii, with the road nowhere blocked as far as the Druentia. 21.31.12 has the river 'imbribus auctus' as they crossed it.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

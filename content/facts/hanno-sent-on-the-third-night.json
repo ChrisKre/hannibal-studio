@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says that Hannibal, judging he could neither force the crossing against so many enemies nor wait where he was, on the third night sent part of the army upstream under Hanno, son of Bomilcar, with native guides; once across, they took a strong position and rested that day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ὡς οὔτε διαβαίνειν μετὰ βίας δυνατὸν εἴη τοσούτων πολεμίων ἐφεστώτων, οὔτʼ ἐπιμένειν"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐπιγενομένης τῆς τρίτης νυκτὸς ἐξαποστέλλει μέρος τι τῆς δυνάμεως, συστήσας καθηγεμόνας ἐγχωρίους"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "Ἄννωνα τὸν Βοαμίλκου"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "καταλαβόμενοι δὲ τόπον ἐχυρὸν ἐκείνην μὲν τὴν ἡμέραν ἔμειναν ἀναπαύοντες"
+    },
+    {
+      "source": "polybius-shuckburgh-3-42",
+      "words": "it would be impossible either to force a passage in the face of so large a body of the enemy, or to remain where he was"
+    },
+    {
+      "source": "polybius-shuckburgh-3-42",
+      "words": "on the third night, sent forward a detachment of his army with native guides, under the command of Hanno"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hannibal will not attack across a river into a waiting enemy: he sends a second army round",
+  "compared": {
+    "hash": "421cfb3c508e74cf3794eeee96d4a681bf5701512b73d8b38f86de1671601855"
+  }
+}

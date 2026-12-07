@@ -1,0 +1,22 @@
+{
+  "title": "Hannibal speaks to the army at the Rhône",
+  "facts": [
+    "polybius-speech-at-the-rhone",
+    "livy-speech-at-the-rhone"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "after": [
+    "rhone-magilus-arrives"
+  ],
+  "part_of": "rhone-crossing"
+}

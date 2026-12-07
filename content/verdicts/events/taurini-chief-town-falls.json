@@ -1,0 +1,8 @@
+{
+  "event": "taurini-chief-town-falls",
+  "hash": "188d67bd8aa2654cbd1121cf9d0701e74a4e1389877cbf2e680564cd23698fcb",
+  "verdict": "supported",
+  "reason": "Polybius 3.60 [9] has Hannibal besiege and take 'τὴν βαρυτάτην πόλιν' of the Taurini in three days. The place is described there and not named, as the event records. No time is claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that, not once or twice but recently, Celts from the Rhône had crossed the Alps with large armies and fought the Romans beside the Celts of the Po valley, and that a numerous people lives in the Alps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-48",
+      "words": "τοὺς Κελτοὺς τοὺς παρὰ τὸν Ῥοδανὸν ποταμὸν οἰκοῦντας οὐχ ἅπαξ οὐδὲ δὶς πρὸ τῆς Ἀννίβου παρουσίας, οὐδὲ μὴν πάλαι προσφάτως δέ, μεγάλοις στρατοπέδοις ὑπερβάντας τὰς Ἄλπεις"
+    },
+    {
+      "source": "polybius-greek-3-48",
+      "words": "παρατετάχθαι μὲν Ῥωμαίοις, συνηγωνίσθαι δὲ Κελτοῖς τοῖς τὰ περὶ τὸν Πάδον πεδία κατοικοῦσι"
+    },
+    {
+      "source": "polybius-shuckburgh-3-48",
+      "words": "a very numerous tribe of people inhabit the Alps"
+    }
+  ],
+  "status": "compared",
+  "hook": "Armies had crossed the Alps before Hannibal; the mountains were a road, not a wall",
+  "compared": {
+    "hash": "a680b945a87a10c5d9bd16e879c78349b696dd0fe91ab453b2bd6dab2e62ab60"
+  }
+}

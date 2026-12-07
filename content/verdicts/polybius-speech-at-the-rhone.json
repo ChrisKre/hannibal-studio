@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-speech-at-the-rhone",
+  "hash": "0b98f78d61f23ab960c5752784121ad04019776d45c65dd63382b63d8d8ccf5d",
+  "verdict": "supported",
+  "reason": "Polybius 3.44.2-5 puts the assembly on the morrow of the crossing, as the Numidians are sent out. 3.44.9-13 has the speech after the Celts withdraw: they never failed when following his counsel, the greatest part is done now the river is crossed, leave the details to him and obey, the men cheer, and the march is ordered for the next day. 3.45.1 has the Numidians return only after the assembly breaks up.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

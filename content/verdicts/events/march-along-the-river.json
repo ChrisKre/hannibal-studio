@@ -1,8 +1,8 @@
 {
   "event": "march-along-the-river",
-  "hash": "be71f55bb969959512275fd6e1f334eefd1db241bb7cc566357d654f4cc44ba8",
+  "hash": "7e711b722d77dd4ab71c3c2727a87447c8ffb59107fcad068125cd983cde5a4d",
   "verdict": "supported",
-  "reason": "Polybius Greek 3.50 [1] gives ten days' march along the river (παρὰ τὸν ποταμὸν), unnamed in the Greek. 3.49 [13] and 3.50 [2] have the elder brother's force guarding the rear on the flat land as far as the foot of the Alps. Goldsworthy p163 names the elder brother Braneus and says his men shadowed the column.",
+  "reason": "Greek 3.50 [1] has ten days and 800 stades 'along the river' without naming it; Paton's 'Isère' is the translator's addition, and the event rightly records the river as unnamed. Polybius 3.49 [13] and 3.50 [2] give the rearguard of the elder brother's men, and Livy 21.31 [6] names him Braneus. No time is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

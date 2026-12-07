@@ -1,0 +1,9 @@
+{
+  "fact": "cincius-thirty-six-thousand",
+  "hash": "b593ed32c2b8dac1c1ec67a140e719c54778e94ebc73c890a4d53089b62b376b",
+  "verdict": "supported",
+  "reason": "Livy 21.38.3-5: Cincius Alimentus, 'qui captum se ab Hannibale scribit', says he heard from Hannibal himself that after crossing the Rhone he lost 'triginta sex milia hominum ingentemque numerum equorum et aliorum iumentorum'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

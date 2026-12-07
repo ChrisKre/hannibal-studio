@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "the mouth of the Rhône where Scipio landed",
+  "names": {
+    "polybius": "the first mouth of the Rhône, called the Massaliote mouth",
+    "livy": "proximum ostium Rhodani"
+  },
+  "facts": [
+    "scipio-lands-at-massalia"
+  ]
+}

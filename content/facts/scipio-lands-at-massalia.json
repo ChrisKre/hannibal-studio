@@ -1,0 +1,43 @@
+{
+  "claim": "Publius Scipio sailed with sixty ships along the coast to Massalia (Polybius: in five days from Pisa) and landed his army at the nearest mouth of the Rhône, which Polybius says was called the Massaliote mouth",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-41",
+      "words": "Πόπλιος μὲν οὖν εἰς Ἰβηρίαν ἑξήκοντα ναυσί"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "πεμπταῖος ἀπὸ Πισῶν"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "τὸ πρῶτον στόμα τοῦ Ῥοδανοῦ, τὸ Μασσαλιωτικὸν προσαγορευόμενον"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "ἀπεβίβαζε τὰς δυνάμεις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "crossing in five days from Pisae to Marseilles, dropped anchor at the most eastern mouth of the Rhone, called the Mouth of Marseilles"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "sexaginta longis navibus"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "pervenit [4] Massiliam et ad proximum ostium Rhodani"
+    },
+    {
+      "source": "livy-foster-21-26",
+      "words": "went into camp at the nearest mouth of the Rhone"
+    }
+  ],
+  "status": "compared",
+  "hook": "Shuckburgh's 'most eastern mouth' is his reading: the Greek says 'the first mouth', Livy 'the nearest'",
+  "compared": {
+    "hash": "e10ecd65a94d707c93a63e593f2ccd0392784fea345732f2fe0c5069f13c0d8a"
+  }
+}

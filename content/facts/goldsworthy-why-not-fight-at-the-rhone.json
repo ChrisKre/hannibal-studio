@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy notes that Livy has Hannibal consider fighting Scipio at the Rhône while Polybius has him move straight on, and argues that a victory in southern Gaul would have counted for less than one in Italy, and that any delay meant crossing the passes in worse weather",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p163"
+    }
+  ],
+  "status": "compared",
+  "hook": "Why not beat the consul first? A modern historian's answer: the mountains would not wait",
+  "compared": {
+    "hash": "5d4620d343d259767443f95dffafae311a0f286cdfd9c43d1237348a3b7f7653"
+  }
+}

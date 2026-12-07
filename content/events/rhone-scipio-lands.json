@@ -1,0 +1,22 @@
+{
+  "title": "Scipio lands at the mouth of the Rhône",
+  "facts": [
+    "scipio-lands-at-massalia",
+    "scipio-thinks-hannibal-far"
+  ],
+  "who": [
+    "publius-scipio",
+    "romans"
+  ],
+  "where": {
+    "place": "rhone-mouth",
+    "sure": "stated",
+    "from": [
+      "scipio-lands-at-massalia"
+    ]
+  },
+  "before": [
+    "rhone-first-skirmish"
+  ],
+  "part_of": "rhone-crossing"
+}

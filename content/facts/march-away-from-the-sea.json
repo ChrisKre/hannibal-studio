@@ -1,0 +1,27 @@
+{
+  "claim": "Hannibal marched up the Rhône away from the sea; Livy says this was not the more direct way to the Alps, but he believed that the farther he went from the sea the less likely he was to meet the Romans, whom he did not mean to fight before he reached Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-47",
+      "words": "παρὰ τὸν ποταμὸν ἀπὸ θαλάττης ὡς ἐπὶ τὴν ἕω"
+    },
+    {
+      "source": "livy-latin-21-31",
+      "words": "non quia rectior ad Alpes via esset, sed quantum a mari recessisset minus obvium fore Romanum credens"
+    },
+    {
+      "source": "livy-latin-21-31",
+      "words": "priusquam in Italiam ventum foret, non erat in animo manus conserere"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "not that it was the more direct way to the Alps, but believing that the farther he retired from the sea, the less likely he was to fall in with the Romans"
+    }
+  ],
+  "status": "compared",
+  "hook": "The long way round, on purpose: Hannibal wants his battle in Italy, not in Gaul",
+  "compared": {
+    "hash": "0aad7e8cb4de97a655949535ba827692fc5686ee7479a8003586e117a8bce970"
+  }
+}

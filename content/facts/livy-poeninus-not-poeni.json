@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the routes to the Poenine pass were then blocked by half-German peoples, and that the pass was not named after the Carthaginians (Poeni) but after a god the mountaineers call Poeninus, worshipped on its summit",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-38",
+      "words": "utique quae ad Poeninum ferunt obsaepta gentibus Semigermanis fuissent"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "ab eo quem in summo sacratum vertice Poeninum montani appellant"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "do the Seduni Veragri, who inhabit those mountains, know of their having been named from any passage of the Phoenicians (or Poeni)"
+    }
+  ],
+  "status": "compared",
+  "hook": "The argument about the pass is two thousand years old: Livy already argues against a pass named after Hannibal's army",
+  "compared": {
+    "hash": "d6aefd6714f49b37df63d03c992bd8e9fd87957f0eb69f834072c09b61538052"
+  }
+}

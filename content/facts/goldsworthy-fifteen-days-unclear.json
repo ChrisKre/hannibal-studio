@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says it is not certain whether Polybius's fifteen days cover the whole crossing or only the last and highest pass, that perhaps three to four weeks passed between the start of the ascent and the arrival in the plain, and that fifteen days seems too few given the rest days Polybius mentions",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p166"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p379"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [],
+  "hook": "A modern historian reckons the climb at three to four weeks, not fifteen days",
+  "compared": {
+    "hash": "7c8bb9dcec2ebd9e5278bca4e4bcfe89878c22603aab75ff5f678573b6f4137d"
+  }
+}

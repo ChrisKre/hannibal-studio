@@ -1,0 +1,8 @@
+{
+  "event": "rhone-hannibal-speaks",
+  "hash": "1981605e5683c1be00f80a5648dba93cd35e414c010ae934dc76b26795787348",
+  "verdict": "supported",
+  "reason": "Polybius 3.44 [2] has the army camped by the river itself after the crossing at the place described in 3.42 [1], and the speech follows in 3.44 [10]-[13]. Livy 21.30 gives his own version. No time is claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

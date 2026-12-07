@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius says Publius Scipio left his army to his brother Gnaeus for the war in Iberia, sailed with a few men to Pisa, marched through Etruria, took over the praetors' legions that were fighting the Boii, and camped in the plain of the Po, eager to give battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-56",
+      "words": "Πόπλιος ἀπολελοιπὼς τὰς δυνάμεις Γναΐῳ τἀδελφῷ"
+    },
+    {
+      "source": "polybius-greek-3-56",
+      "words": "κατέπλευσε μετʼ ὀλίγων αὐτὸς εἰς Πίσας"
+    },
+    {
+      "source": "polybius-greek-3-56",
+      "words": "ποιησάμενος δὲ τὴν πορείαν διὰ Τυρρηνίας καὶ παραλαβὼν τὰ παρὰ τῶν ἑξαπελέκεων στρατόπεδα τὰ προκαθήμενα καὶ προσπολεμοῦντα τοῖς Βοίοις ἧκε πρὸς τὰ περὶ τὸν Πάδον πεδία καὶ καταστρατοπεδεύσας ἐπεῖχε τοῖς πολεμίοις, σπεύδων συμβαλεῖν εἰς μάχην"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "arrived by sea at Pisa with a small following"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-scipio-to-genua"
+  ],
+  "hook": "A Roman consul is waiting in the plain of the Po, eager for battle",
+  "compared": {
+    "hash": "51e038c7c26b7540fadc9c044d6dc32c14a7fa75c493abe449b4261e33026a9d"
+  }
+}

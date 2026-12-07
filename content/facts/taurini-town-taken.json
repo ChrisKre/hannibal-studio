@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Taurini, living at the foot of the Alps, were at odds with the Insubres and distrusted the Carthaginians; Hannibal first offered them friendship and alliance, and when they refused he besieged their chief town and took it in three days, killed those who had opposed him, and the neighbouring peoples all came over to him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-60",
+      "words": "τῶν Ταυρίνων, οἳ τυγχάνουσι πρὸς τῇ παρωρείᾳ κατοικοῦντες, στασιαζόντων μὲν πρὸς τοὺς Ἴνσομβρας ἀπιστούντων δὲ τοῖς Καρχηδονίοις"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "τὸ μὲν πρῶτον αὐτοὺς εἰς φιλίαν προυκαλεῖτο καὶ συμμαχίαν· οὐχ ὑπακουόντων δὲ περιστρατοπεδεύσας τὴν βαρυτάτην πόλιν ἐν τρισὶν ἡμέραις ἐξεπολιόρκησεν"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "κατασφάξας δὲ τοὺς ἐναντιωθέντας αὐτῷ τοιοῦτον ἐνειργάσατο φόβον τοῖς σύνεγγυς κατοικοῦσιν τῶν βαρβάρων ὥστε πάντας ἐκ χειρὸς παραγίνεσθαι"
+    },
+    {
+      "source": "polybius-shuckburgh-3-60",
+      "words": "invested their chief city and carried it after a three days’ siege"
+    }
+  ],
+  "status": "compared",
+  "hook": "A town taken in three days, and the neighbouring peoples all come over",
+  "compared": {
+    "hash": "66939927078fd3b0670e518601edebaf00962eace5d24745fef88503d20ee8bf"
+  }
+}

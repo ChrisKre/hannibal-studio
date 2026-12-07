@@ -1,0 +1,8 @@
+{
+  "fact": "days-add-up-past-fifteen",
+  "hash": "1f91ee2d6de42bfc7e321ab9bbf6598051d6e0e55a326a2adbcfbbd8fbc41089",
+  "verdict": "supported",
+  "reason": "Paton 3.53 [9] gives nine days to the summit and two days there, 3.55 [7]-[8] one day and then three days on the path, and 3.56 [1] three days to flat country. Even if the one day falls within the three, that is at least 17 days. 3.56 [3] gives fifteen days without saying where they begin.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

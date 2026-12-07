@@ -1,0 +1,35 @@
+{
+  "claim": "Hanno's men gave the agreed sign by smoke that they were near (Polybius: on the fifth night, marching down the far bank from before dawn; Livy: the day after their day of rest, from a high place), and Hannibal then ordered the boats across",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-43",
+      "words": "ἐπιγενομένης τῆς πέμπτης νυκτὸς οἱ μὲν προδιαβάντες ἐκ τοῦ πέραν ὑπὸ τὴν ἑωθινὴν προῆγον παρʼ αὐτὸν τὸν ποταμὸν"
+    },
+    {
+      "source": "polybius-greek-3-43",
+      "words": "σημηνάντων ἐκείνων τὴν παρουσίαν τῷ καπνῷ κατὰ τὸ συντεταγμένον, ἐμβαίνειν ἅπασιν ἅμα παρήγγελλε"
+    },
+    {
+      "source": "polybius-shuckburgh-3-43",
+      "words": "When the fifth night came"
+    },
+    {
+      "source": "polybius-shuckburgh-3-43",
+      "words": "by the smoke, which was the signal agreed upon"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "postero die profecti ex loco edito fumo significant transisse et haud procul abesse"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "dat signum ad traiciendum"
+    }
+  ],
+  "status": "compared",
+  "hook": "A column of smoke on the far bank is the signal to cross",
+  "compared": {
+    "hash": "09be485c821d383dbf7f77689d0f3191954f043796d47cef6fa31d6fb8810ceb"
+  }
+}

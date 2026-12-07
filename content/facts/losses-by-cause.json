@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal lost many men to the enemy and to rivers on the march as a whole, and many to the precipices and rough ground in the Alps, and not only men but more horses and pack-animals",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-56",
+      "words": "πολλοὺς μὲν ἀπολωλεκὼς τῶν στρατιωτῶν ὑπό τε τῶν πολεμίων καὶ τῶν ποταμῶν ἐν τῇ καθόλου πορείᾳ, πολλοὺς δʼ ὑπὸ τῶν κρημνῶν καὶ τῶν δυσχωριῶν κατὰ τὰς Ἄλπεις, οὐ μόνον ἄνδρας, ἔτι δὲ πλείους ἵππους καὶ ὑποζύγια"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "He had lost many of his men by the hands of the enemy in the crossing of rivers and on the march in general"
+    }
+  ],
+  "status": "compared",
+  "hook": "Paton has men lost to the enemy 'in the crossing of rivers'; the Greek names enemies and rivers side by side",
+  "compared": {
+    "hash": "4551d4b227f7bc422f64d856e2326f2378f4266d434daea76e765157c7b64ce8"
+  }
+}
