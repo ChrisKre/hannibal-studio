@@ -1,0 +1,14 @@
+{
+  "name": "Taras/Tarentum/Neptunia",
+  "point": [
+    17.23304,
+    40.47379
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442810",
+    "url": "https://pleiades.stoa.org/places/442810",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "rough"
+  }
+}

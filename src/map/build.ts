@@ -29,6 +29,14 @@ export interface StageConfig {
   /** `tiles` and `thin` here give the water grid tiles of its own: a close stage keeps full detail and still gets rivers from their whole catchment. */
   water: Box & { riverKm2: number; plain: { radius: number; relief: number; km2: number }; tiles?: string[]; thin?: number };
   tiles: string[];
+  /** One-degree tiles the dataset does not hold because they are all sea ("N36_00_E004_00"): read as sea at height 0. */
+  sea?: string[];
+  /**
+   * Names on the stage: each a spot in `data/sites/` and the film's word for it. `entity` is the place in
+   * `content/entities/` the name stands for; the build marks the name `certain` only if that entity is identified with
+   * this site as certain, by a fact. Otherwise it is `gazetteer`: the gazetteer's word alone.
+   */
+  places?: { site: string; entity?: string; label: string }[];
   /** Tiles are read at every `thin`-th pixel's block mean (an odd number), for stages too wide to hold at full detail. */
   thin?: number;
   /** A pass to derive from the heights, for stages that have one. */
@@ -141,9 +149,16 @@ export function thinTile(t: { dem: Uint8Array; wbm: Uint8Array }, k: number): { 
 }
 
 /** Thinned tiles side by side. Tiles are read one at a time, so a wide stage does not hold them all at full detail. */
-export function mosaicThin(count: number, tile: (i: number) => { dem: Uint8Array; wbm: Uint8Array }, k: number): Mosaic {
+export function mosaicThin(count: number, tile: (i: number) => { dem: Uint8Array; wbm: Uint8Array }, k: number, sea: { west: number; south: number }[] = []): Mosaic {
   const parts = Array.from({ length: count }, (_, i) => thinTile(tile(i), k));
   const step = parts[0]!.step;
+  if (sea.length) {
+    // A tile of sea: one degree square at height 0, on the pixel grid of the first tile (tiles sit half a pixel off the degree).
+    const n = Math.round(1 / step);
+    if (Math.abs(n * step - 1) > 1e-9) throw new Error("sea tiles need a pixel size that divides a degree");
+    const [ox, oy] = [parts[0]!.west - Math.round(parts[0]!.west), parts[0]!.north - Math.round(parts[0]!.north)];
+    for (const t of sea) parts.push({ west: t.west + ox, north: t.south + 1 + oy, step, width: n, height: n, z: new Float32Array(n * n), water: new Uint8Array(n * n).fill(1) });
+  }
   const west = Math.min(...parts.map((q) => q.west));
   const north = Math.max(...parts.map((q) => q.north));
   const at = (v: number) => {
@@ -239,7 +254,13 @@ export interface Built {
 }
 
 /** Everything but reading and writing files, so tests can run it on invented heights. */
-export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; lat: number; ele?: number }, waterTiles: Mosaic = m): Built {
+export function buildFrom(
+  cfg: StageConfig,
+  m: Mosaic,
+  start?: { lon: number; lat: number; ele?: number },
+  waterTiles: Mosaic = m,
+  places: { id: string; label: string; grade: "certain" | "gazetteer"; lon: number; lat: number }[] = [],
+): Built {
   const p = cfg.projection;
   const clock: Record<string, number> = {};
   let t = performance.now();
@@ -403,6 +424,14 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; la
           }),
         }
       : {}),
+    ...(places.length
+      ? {
+          places: places.map((k) => {
+            const [x, y] = forward(p, k.lon, k.lat);
+            return { id: k.id, label: k.label, grade: k.grade, x: Math.round(x), y: Math.round(y) };
+          }),
+        }
+      : {}),
   };
   const riversJson = JSON.stringify({ km2Min: cfg.water.riverKm2, lines: riverLines });
   const stageJson = `${JSON.stringify(stage, null, 2)}\n`;
@@ -427,6 +456,45 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; la
 const round = (v: number, d: number) => Math.round(v * 10 ** d) / 10 ** d;
 
 export const codeFiles = ["build.ts", "hydrology.ts", "projection.ts", "tiff.ts"];
+
+/** The south-west corner of a tile named like "N36_00_W006_00". */
+export function tileCorner(id: string): { west: number; south: number } {
+  const m = /^([NS])(\d\d)_00_([EW])(\d\d\d)_00$/.exec(id);
+  if (!m) throw new Error(`"${id}" is not a tile's name`);
+  return { west: (m[3] === "E" ? 1 : -1) * Number(m[4]), south: (m[1] === "N" ? 1 : -1) * Number(m[2]) };
+}
+
+/**
+ * A stage's names, each with its spot from `data/sites/` and its grade. A name is `certain` only where the entity it
+ * stands for is identified with that very site as certain, which takes a fact (docs/content.md); every other name
+ * rests on the gazetteer alone.
+ */
+export function placesOf(root: string, cfg: StageConfig, inputs: Record<string, string> = {}): { id: string; label: string; grade: "certain" | "gazetteer"; lon: number; lat: number; from: string }[] {
+  return (cfg.places ?? []).map((k) => {
+    const file = join(root, "data", "sites", `${k.site}.json`);
+    let text: string;
+    try {
+      text = readFileSync(file, "utf8");
+    } catch {
+      throw new Error(`place "${k.label}": no site data/sites/${k.site}.json`);
+    }
+    const site = JSON.parse(text) as { point?: [number, number]; from?: { gazetteer?: string; id?: string } };
+    if (!site.point) throw new Error(`place "${k.label}": site ${k.site} is not a point`);
+    inputs[`site/${k.site}`] = sha(text);
+    let grade: "certain" | "gazetteer" = "gazetteer";
+    if (k.entity) {
+      let entity: { kind?: string; identified_as?: { site?: string; sure?: string; fact?: string }[] };
+      try {
+        entity = JSON.parse(readFileSync(join(root, "content", "entities", `${k.entity}.json`), "utf8"));
+      } catch {
+        throw new Error(`place "${k.label}": no entity content/entities/${k.entity}.json`);
+      }
+      if (entity.kind !== "place") throw new Error(`place "${k.label}": ${k.entity} is not a place`);
+      if (entity.identified_as?.some((x) => x.site === k.site && x.sure === "certain" && x.fact)) grade = "certain";
+    }
+    return { id: k.site, label: k.label, grade, lon: site.point[0], lat: site.point[1], from: `${site.from?.gazetteer ?? "?"} ${site.from?.id ?? ""}`.trim() };
+  });
+}
 
 export function buildStage(root: string, name: string): string[] {
   const t0 = performance.now();
@@ -455,11 +523,14 @@ export function buildStage(root: string, name: string): string[] {
     start = { lon, lat, ele: ele === undefined ? undefined : Number(ele) };
   }
   const t1 = performance.now();
-  const m = cfg.thin && cfg.thin > 1 ? mosaicThin(cfg.tiles.length, (i) => tileOf(cfg.tiles[i]!), cfg.thin) : mosaic(tiles);
+  if (cfg.sea && !(cfg.thin && cfg.thin > 1)) throw new Error("sea tiles go with thinned tiles");
+  const m = cfg.thin && cfg.thin > 1 ? mosaicThin(cfg.tiles.length, (i) => tileOf(cfg.tiles[i]!), cfg.thin, (cfg.sea ?? []).map(tileCorner)) : mosaic(tiles);
+  const places = placesOf(root, cfg, inputs);
   const t2 = performance.now();
   const wt = cfg.water.tiles;
   const waterTiles = wt ? mosaicThin(wt.length, (i) => tileOf(wt[i]!), cfg.water.thin ?? 1) : m;
-  const built = buildFrom(cfg, m, start, waterTiles);
+  const built = buildFrom(cfg, m, start, waterTiles, places);
+  if (places.length) built.record.places = places.map((k) => ({ id: k.id, label: k.label, grade: k.grade, from: k.from }));
   const out = join(root, "data", "cache", "map", name);
   mkdirSync(out, { recursive: true });
   for (const [file, data] of Object.entries(built.outputs)) writeFileSync(join(out, file), data);

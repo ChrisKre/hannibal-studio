@@ -1,0 +1,14 @@
+{
+  "name": "Carthago Nova/Col. Urbs Iulia",
+  "point": [
+    -0.98795,
+    37.60279
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "265849",
+    "url": "https://pleiades.stoa.org/places/265849",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

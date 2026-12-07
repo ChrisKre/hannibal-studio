@@ -11,7 +11,8 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { deflateSync } from "node:zlib";
 import { afterEach, test } from "node:test";
-import { buildFrom, type Mosaic, mosaic, mosaicThin, type StageConfig, thinTile } from "../src/map/build.ts";
+import { buildFrom, type Mosaic, mosaic, mosaicThin, placesOf, type StageConfig, thinTile, tileCorner } from "../src/map/build.ts";
+import { parseCsv, sitesFrom } from "../src/map/sites.ts";
 import { flow, localRelief, rivers, saddles, simplify } from "../src/map/hydrology.ts";
 import { forward, inverse, WGS84 } from "../src/map/projection.ts";
 import { chromePath, drawInChrome } from "../src/map/stills.ts";
@@ -208,6 +209,13 @@ test("Thinned tiles: a block becomes its mean height and its middle pixel's wate
   assert.throws(() => thinTile(tile(6, 46, 0), 2), /odd/);
   assert.throws(() => thinTile(tile(6, 46, 0), 5), /cannot be thinned/);
   assert.throws(() => mosaicThin(2, (i) => [order[1]!, order[3]!][i]!, 3), /gap/);
+  // The two missing tiles named as sea: height 0 and the mask's sea value, on the same pixel grid.
+  const withSea = mosaicThin(2, (i) => [order[1]!, order[3]!][i]!, 3, [tileCorner("N45_00_E007_00"), tileCorner("N44_00_E006_00")]);
+  assert.deepEqual([withSea.width, withSea.height, withSea.west, withSea.north], [4, 4, 6, 46]);
+  assert.deepEqual([withSea.z[0], withSea.z[2], withSea.z[8], withSea.z[10]], [7, 0, 0, 307]);
+  assert.deepEqual([withSea.water[2], withSea.water[3], withSea.water[8], withSea.water[11]], [1, 1, 1, 0]);
+  assert.deepEqual(tileCorner("N36_00_W006_00"), { west: -6, south: 36 });
+  assert.throws(() => tileCorner("N36_W006"), /not a tile/);
 });
 
 test("Projection: the central meridian matches the integrated meridian arc, and the map is conformal", () => {
@@ -403,6 +411,41 @@ test("Build: water from tiles of its own, and marks carried onto the stage at th
   assert.equal((JSON.parse(plain.outputs["stage.json"] as string) as { marks?: unknown }).marks, undefined);
 });
 
+test("Places: a site file from the gazetteer's table; a name is certain only where a fact identifies the entity with that site", () => {
+  // An invented table in the shape of Pleiades' places.csv: a quoted field with a comma, a doubled quote and a line break.
+  const table = '\ufefftitle,description,id,representative_latitude,representative_longitude,location_precision\r\n' +
+    'Portus Fictus,"A harbour, ""invented""\nfor the test",111,45.01,7.06,precise\r\n' +
+    'Nusquam,nowhere,222,,,rough\r\n';
+  assert.deepEqual(parseCsv(table)[1], ["Portus Fictus", 'A harbour, "invented"\nfor the test', "111", "45.01", "7.06", "precise"]);
+  const files = sitesFrom({ sites: { harbour: { pleiades: "111" } } }, table, "CC BY 3.0");
+  assert.deepEqual(JSON.parse(files.harbour!), { name: "Portus Fictus", point: [7.06, 45.01], from: { gazetteer: "pleiades", id: "111", url: "https://pleiades.stoa.org/places/111", licence: "CC BY 3.0", precision: "precise" } });
+  assert.throws(() => sitesFrom({ sites: { x: { pleiades: "222" } } }, table, "CC BY 3.0"), /has no point/);
+  assert.throws(() => sitesFrom({ sites: { x: { pleiades: "333" } } }, table, "CC BY 3.0"), /not in the table/);
+
+  const root = temp();
+  mkdirSync(join(root, "data", "sites"), { recursive: true });
+  mkdirSync(join(root, "content", "entities"), { recursive: true });
+  writeFileSync(join(root, "data", "sites", "harbour.json"), files.harbour!);
+  const entity = (id: string, identified_as?: unknown) => writeFileSync(join(root, "content", "entities", `${id}.json`), JSON.stringify({ kind: "place", name: id, identified_as }));
+  entity("proved", [{ site: "harbour", fact: "someone-says-so", sure: "certain" }]);
+  entity("likely", [{ site: "harbour", fact: "someone-says-so", sure: "likely" }]);
+  entity("elsewhere", [{ site: "other", fact: "someone-says-so", sure: "certain" }]);
+  entity("bare");
+  writeFileSync(join(root, "content", "entities", "man.json"), JSON.stringify({ kind: "person", name: "a man" }));
+  const { cfg, m } = inventedStage();
+  const { saddle: _none, ...rest } = cfg;
+  const of = (entity?: string) => placesOf(root, { ...rest, places: [{ site: "harbour", entity, label: "Hafen" }] });
+  assert.deepEqual(["proved", "likely", "elsewhere", "bare", undefined].map((e) => of(e)[0]!.grade), ["certain", "gazetteer", "gazetteer", "gazetteer", "gazetteer"]);
+  assert.deepEqual(of("proved")[0], { id: "harbour", label: "Hafen", grade: "certain", lon: 7.06, lat: 45.01, from: "pleiades 111" });
+  assert.throws(() => of("man"), /not a place/);
+  assert.throws(() => of("nobody"), /no entity/);
+  assert.throws(() => placesOf(root, { ...rest, places: [{ site: "nowhere", label: "X" }] }), /no site/);
+  // The build carries the names onto the stage at their projected place.
+  const stage = JSON.parse(buildFrom(rest, m, undefined, m, of("bare")).outputs["stage.json"] as string) as { places: unknown[] };
+  const [x, y] = forward(rest.projection, 7.06, 45.01);
+  assert.deepEqual(stage.places, [{ id: "harbour", label: "Hafen", grade: "gazetteer", x: Math.round(x), y: Math.round(y) }]);
+});
+
 test("Up the river: the largest river from its mouth, across a gap, past a tributary; a distance beyond its end is refused", () => {
   // Drawn downstream. The main river in two pieces with a gap of 1 km (a dammed reach), a tributary that joins at the
   // lower piece's head with the main river's land on its last vertex, and a far river that is smaller.
@@ -447,6 +490,15 @@ test("Stills: a stage's own shot in the painted look, with a sea, gives the same
   for (const [k, v] of Object.entries(marked.outputs)) writeFileSync(join(markDir, k), v);
   const withMark = await drawInChrome(ROOT, markDir, join(dir, "e"), "shots=coast&w=640&h=360&look=painted");
   assert.notEqual(withMark[0]!.split(" ")[1], a[0]!.split(" ")[1]);
+  // A name of the stage is drawn too, in both looks.
+  const named = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } } }, { ...m, z, water }, undefined, { ...m, z, water }, [{ id: "harbour", label: "Hafen", grade: "gazetteer", lon: 7.05, lat: 45.0 }]);
+  const nameDir = join(dir, "named");
+  mkdirSync(nameDir);
+  for (const [k, v] of Object.entries(named.outputs)) writeFileSync(join(nameDir, k), v);
+  const withName = await drawInChrome(ROOT, nameDir, join(dir, "f"), "shots=coast&w=640&h=360&look=painted");
+  const withNameFresco = await drawInChrome(ROOT, nameDir, join(dir, "g"), "shots=coast&w=640&h=360");
+  assert.notEqual(withName[0]!.split(" ")[1], a[0]!.split(" ")[1]);
+  assert.notEqual(withNameFresco[0]!.split(" ")[1], fresco[0]!.split(" ")[1]);
   await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "shots=pass&w=64&h=36"), /no shot "pass": coast/);
 });
 

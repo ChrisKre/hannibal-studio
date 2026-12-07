@@ -14,6 +14,8 @@ export interface Stage {
   shots?: Record<string, { x: number; y: number; width: number }>;
   /** Places marked without a source naming them (data/map/STAGE.json `marks`): reckoned or chosen, never firm. */
   marks?: { id: string; label: string; grade: "reckoned" | "chosen"; x: number; y: number }[];
+  /** Names of places (data/map/STAGE.json `places`): `certain` rests on a fact that identifies the place, `gazetteer` on the gazetteer alone. */
+  places?: { id: string; label: string; grade: "certain" | "gazetteer"; x: number; y: number }[];
 }
 export interface Rivers {
   km2Min: number;
@@ -91,12 +93,14 @@ export function texture(ctx: CanvasRenderingContext2D): void {
 }
 
 /** Footer the licence asks for wherever the picture is shown. */
-export function credit(ctx: CanvasRenderingContext2D, scale: number): void {
+export function credit(ctx: CanvasRenderingContext2D, scale: number, more?: string): void {
   const text = "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved";
   ctx.font = `${8.5 * scale}px sans-serif`;
   ctx.fillStyle = "rgba(50,25,17,0.75)";
   ctx.textAlign = "right";
   ctx.fillText(text, ctx.canvas.width - 8 * scale, ctx.canvas.height - 6 * scale);
+  // A second notice, for data only some pictures show (place positions from a gazetteer).
+  if (more) ctx.fillText(more, ctx.canvas.width - 8 * scale, ctx.canvas.height - 17 * scale);
   ctx.textAlign = "left";
 }
 
