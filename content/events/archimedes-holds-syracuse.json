@@ -1,0 +1,27 @@
+{
+  "title": "Archimedes holds off Marcellus at Syracuse",
+  "facts": [
+    "archimedes-engines"
+  ],
+  "who": [
+    "archimedes",
+    "marcellus"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "archimedes-engines"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "alliance-with-philip"
+  ]
+}

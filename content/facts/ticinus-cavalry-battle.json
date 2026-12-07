@@ -1,0 +1,23 @@
+{
+  "claim": "On the Padus both generals rode out with their cavalry to reconnoitre and met; Hannibal put his bridled cavalry in front and the Numidians on both wings",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-65",
+      "words": "Next day both generals led their troops along the river Padus"
+    },
+    {
+      "source": "polybius-shuckburgh-3-65",
+      "words": "both taking their cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-65",
+      "words": "having put the Numidian cavalry on either wing to take the enemy on the flanks"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Numidians on the wings are there to take the enemy in the flanks",
+  "compared": {
+    "hash": "f9378b9b74a4bcccf5140c26ef8d2971060828ea3fa207754fa1a28320aea11a"
+  }
+}

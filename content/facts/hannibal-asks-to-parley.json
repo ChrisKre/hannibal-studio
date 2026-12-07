@@ -1,0 +1,19 @@
+{
+  "claim": "Struck by Scipio's magnanimity and courage, Hannibal sent a herald to ask for a parley, and Scipio agreed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "he sent a herald to say that he was desirous of a parley to discuss the matters at issue"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "Scipio at once expressed his consent"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hannibal himself asks to meet Scipio",
+  "compared": {
+    "hash": "1931e2f395b375e0bf53b9dcb3ca546e0617a80e3991df5035b2ab9081495c46"
+  }
+}

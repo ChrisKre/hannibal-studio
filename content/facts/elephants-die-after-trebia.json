@@ -1,0 +1,15 @@
+{
+  "claim": "After the Trebia, from the rain and snow, all the elephants but one died, with many men and horses",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-74",
+      "words": "they suffered so severely, that all the elephants except one died, and a large number of men and horses perished from the cold"
+    }
+  ],
+  "status": "compared",
+  "hook": "Of all the elephants, one is left alive",
+  "compared": {
+    "hash": "f7333ef959bd0c82550481ea9020d3733ecff0ab581caab13f6a9dd158dceda1"
+  }
+}

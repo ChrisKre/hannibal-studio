@@ -1,0 +1,27 @@
+{
+  "title": "Both Scipio brothers fall in Spain",
+  "facts": [
+    "scipio-brothers-killed"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "scipio-brothers-killed"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-falls"
+  ]
+}

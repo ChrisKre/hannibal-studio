@@ -1,0 +1,20 @@
+{
+  "title": "Publius Scipio sends his brother Gnaeus to Spain",
+  "facts": [
+    "gnaeus-sent-to-iberia"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rhone-scipio-too-late"
+  ]
+}

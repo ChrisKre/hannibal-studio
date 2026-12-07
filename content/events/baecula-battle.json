@@ -1,0 +1,26 @@
+{
+  "title": "Near Baecula: Scipio wins, Hasdrubal gets away",
+  "facts": [
+    "baecula-hasdrubal-escapes",
+    "scipio-called-king"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hasdrubal-barca",
+    "iberians"
+  ],
+  "where": {
+    "place": "baecula",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "208",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-ambushed"
+  ]
+}

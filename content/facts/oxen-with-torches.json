@@ -1,0 +1,23 @@
+{
+  "claim": "Hannibal had faggots tied to the horns of two thousand working oxen and driven up a ridge by night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-93",
+      "words": "selecting two thousand of the strongest of the working oxen from the booty"
+    },
+    {
+      "source": "polybius-shuckburgh-3-93",
+      "words": "tie the fagots to the horns of the oxen"
+    },
+    {
+      "source": "polybius-shuckburgh-3-93",
+      "words": "To this ridge they were to drive the oxen"
+    }
+  ],
+  "status": "compared",
+  "hook": "A ruse with fire on the oxen's horns, by night",
+  "compared": {
+    "hash": "b230038d441d345e4298ada74972877f5789d4444f443164008b9d37fe2ff4ea"
+  }
+}

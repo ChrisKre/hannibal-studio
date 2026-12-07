@@ -1,0 +1,19 @@
+{
+  "claim": "Fabius would not come out to fight when Hannibal offered battle: he had decided to run no risk and not to risk a battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-89",
+      "words": "nobody came out to attack him"
+    },
+    {
+      "source": "polybius-shuckburgh-3-89",
+      "words": "having made up his mind to incur no danger and not to risk a battle"
+    }
+  ],
+  "status": "compared",
+  "hook": "The strategy of not fighting",
+  "compared": {
+    "hash": "6dd08386504113b65b7c78e5ea04aa24289bf3a30dbb798cca83cb77e80babed"
+  }
+}

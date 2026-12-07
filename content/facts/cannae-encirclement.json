@@ -1,0 +1,23 @@
+{
+  "claim": "At Cannae the Romans pushed through the Celtic and Iberian centre until the Libyan heavy infantry on both wings turned on their flanks, so that, as Hannibal had planned, they were caught between two lines of Libyans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "the Libyan heavy-armed troops on either wing got on their flanks"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "Thus it came about, as Hannibal had planned, that the Romans were caught between two hostile lines of Libyans"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "thanks to their impetuous pursuit of the Celts"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius says the Romans' own pursuit of the Celts carried them into the trap",
+  "compared": {
+    "hash": "6076d263b4a455689f70cbd4167a59a80e8ebd8b0d2f3312c2001976f47a343a"
+  }
+}

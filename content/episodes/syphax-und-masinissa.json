@@ -1,0 +1,19 @@
+{
+  "number": 27,
+  "title": "Die Könige Numidiens",
+  "status": "outline",
+  "span": {
+    "from": "203",
+    "to": "203"
+  },
+  "question": "Warum entscheiden zwei numidische Könige den Krieg?",
+  "events": [
+    "syphax-taken"
+  ],
+  "threads": [
+    "allies-change-sides"
+  ],
+  "gaps": [
+    "Masinissa and Syphax before 203, Sophonisba: no facts yet. A thin episode: maybe merge"
+  ]
+}

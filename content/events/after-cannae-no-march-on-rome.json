@@ -1,0 +1,20 @@
+{
+  "title": "After Cannae: no march on Rome",
+  "facts": [
+    "maharbal-know-how-to-conquer"
+  ],
+  "who": [
+    "hannibal",
+    "maharbal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-battle"
+  ]
+}

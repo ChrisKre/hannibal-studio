@@ -1,0 +1,15 @@
+{
+  "claim": "Envoys of Capua made a treaty with Hannibal: no Carthaginian commander would have authority over a Campanian citizen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-23-7",
+      "words": "The ambassadors came to Hannibal and concluded a treaty of peace with him on the terms, That no Carthaginian commander should have any authority over a Campanian citizen"
+    }
+  ],
+  "status": "compared",
+  "hook": "Capua keeps its own rule under Hannibal",
+  "compared": {
+    "hash": "95d5683fd352eb7c6056ded54d096fa1b84bb7da90a29b71ecd8a2c5a93af315"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Syracuse falls; Archimedes is killed",
+  "facts": [
+    "archimedes-killed"
+  ],
+  "who": [
+    "archimedes",
+    "marcellus"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "archimedes-killed"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "tarentum-taken-by-night"
+  ]
+}

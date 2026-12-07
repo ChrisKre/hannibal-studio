@@ -1,0 +1,19 @@
+{
+  "claim": "Hannibal marched into the market place of Tarentum while the Romans withdrew into the citadel, and addressed the Tarentines",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-33",
+      "words": "when Hannibal had marched his forces into the market-place, and the Romans had retired into the citadel"
+    },
+    {
+      "source": "polybius-shuckburgh-8-33",
+      "words": "to them Hannibal addressed a cordial speech"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hannibal holds the town; the Romans hold the citadel",
+  "compared": {
+    "hash": "8271e5dbbc172ff11ee07ae2873e546811ff8ff3bd7c8f9a09b90351643ad963"
+  }
+}

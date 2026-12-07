@@ -1,0 +1,9 @@
+{
+  "fact": "generals-meet",
+  "hash": "3b5b9107c2478129b22fb56efe733246400a9487ef55edc94566cb61973de9ca",
+  "verdict": "partly",
+  "reason": "Polybius 15.6 supports the claim: 'Next day both commanders advanced from their camps attended by a few horsemen... and met in the intervening space'. The hook's 'before the battle' goes further: 15.6 gives only the meeting and Hannibal's speech and never mentions a battle.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

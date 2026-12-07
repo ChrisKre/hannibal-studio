@@ -1,0 +1,19 @@
+{
+  "claim": "At the Trebia about ten thousand Romans cut their way through to Placentia; most of the rest were killed by the elephants and cavalry at the river",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-74",
+      "words": "made their way safely to Placentia, to the number of ten thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-3-74",
+      "words": "Of the rest of the army the greater number were killed by the elephants and cavalry on the bank of the Trebia"
+    }
+  ],
+  "status": "compared",
+  "hook": "Only about ten thousand Romans got away in order",
+  "compared": {
+    "hash": "7270750720e7399691fbb989037ec4d7bb44bf2b813ba7e4c38378848b546a3b"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Lucius Aemilius fell at Cannae, in the thick of the fight, covered with wounds",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "It was at this point that Lucius Aemilius fell, in the thick of the fight, covered with wounds"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius praises him: he did his duty to his country at that last hour",
+  "compared": {
+    "hash": "fccf54219cd90e042d2f0ad896dc0143a36ee97e10b8b12a718edca47cd6e457"
+  }
+}

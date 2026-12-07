@@ -1,0 +1,8 @@
+{
+  "event": "altar-at-lacinium",
+  "hash": "13cc3fdb596ffda848139379a3939a949b27d434f55811cf66e417c62bf0f68b",
+  "verdict": "supported",
+  "reason": "Livy 28.46 [16] names the temple of Juno Lacinia. The date 205 is guessed and fits [12], which places Hasdrubal's destruction \"two years before\".",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "The peace: Carthage gives up its fleet and elephants",
+  "facts": [
+    "peace-terms-201"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-battle"
+  ]
+}

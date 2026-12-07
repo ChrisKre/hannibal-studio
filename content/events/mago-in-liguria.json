@@ -1,0 +1,19 @@
+{
+  "title": "Mago brings a new army to Italy",
+  "facts": [
+    "mago-lands-in-italy"
+  ],
+  "who": [
+    "mago"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "altar-at-lacinium"
+  ]
+}

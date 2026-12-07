@@ -1,0 +1,9 @@
+{
+  "fact": "mago-dies-at-sea",
+  "hash": "d1cf7a9ca7b71a11f62b8ab8898660f7f494a126cda5d070161a0b19222658c5",
+  "verdict": "supported",
+  "reason": "Livy 30.19 [1]-[5]: Mago was wounded, reached the coast of the Ingaunian Ligurians, was ordered to cross into Africa and set sail. 'He had scarcely cleared Sardinia when he died of his wound.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

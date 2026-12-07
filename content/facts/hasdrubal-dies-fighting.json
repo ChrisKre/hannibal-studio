@@ -1,0 +1,23 @@
+{
+  "claim": "Hasdrubal died fighting in the battle against Livius and Claudius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "Livius advanced to meet the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "Meanwhile Claudius, who was stationed on the right wing"
+    },
+    {
+      "source": "polybius-shuckburgh-11-2",
+      "words": "Hasdrubal had behaved on this occasion, as throughout his whole life, like a brave man, and died fighting"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius praises Hasdrubal as a brave man all his life",
+  "compared": {
+    "hash": "19660c05f6dfd154104c6dc58f402ca5a14074d70a6553522413bf49f5dd0ca6"
+  }
+}

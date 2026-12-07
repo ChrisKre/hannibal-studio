@@ -1,0 +1,31 @@
+{
+  "claim": "At Syracuse, which Marcellus attacked by sea, Archimedes had built catapults for every range, which kept the ships from attacking until Marcellus brought them up by night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-7",
+      "words": "Archimedes had constructed catapults to suit every range"
+    },
+    {
+      "source": "polybius-shuckburgh-8-7",
+      "words": "finally Marcellus was reduced in despair to bringing up his ships under cover of night"
+    },
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "These officers took up a position not far from Syracuse"
+    },
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "Marcus Claudius Marcellus commanded the fleet"
+    },
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "the genius of one man is more effective than any numbers whatever"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius: the genius of one man is more effective than any numbers",
+  "compared": {
+    "hash": "d0beba3943af52314c6b200f8292415f24d55f71d4b6d00aeb873bb5e42c6916"
+  }
+}

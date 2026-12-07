@@ -1,0 +1,23 @@
+{
+  "claim": "Hasdrubal, who had camped at Baecula, was beaten by Scipio; he saved his money and elephants and retreated towards the Tagus to reach the passes of the Pyrenees",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-38",
+      "words": "the Carthaginian general was encamped at Baecula"
+    },
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "he secured his money and his elephants"
+    },
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "commenced a retreat towards the Tagus, with a view of reaching the passes of the Pyrenees"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hasdrubal saves his money and elephants and heads for the Pyrenees",
+  "compared": {
+    "hash": "9cca4792c7ff899177793570246d605fa31d2df157eff08120157078f36e9a9c"
+  }
+}

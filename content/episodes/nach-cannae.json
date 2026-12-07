@@ -1,0 +1,41 @@
+{
+  "number": 12,
+  "title": "Nach Cannae",
+  "status": "outline",
+  "span": {
+    "from": "216",
+    "to": "215"
+  },
+  "question": "Warum marschiert Hannibal nach seinem größten Sieg nicht auf Rom?",
+  "events": [
+    "after-cannae-no-march-on-rome",
+    "capua-goes-over",
+    "rings-in-the-senate-house"
+  ],
+  "threads": [
+    "allies-change-sides",
+    "carthage-at-home",
+    "the-brothers"
+  ],
+  "sets_up": [
+    {
+      "thread": "allies-change-sides",
+      "events": [
+        "capua-goes-over"
+      ]
+    },
+    {
+      "thread": "the-brothers",
+      "events": [
+        "rings-in-the-senate-house"
+      ]
+    },
+    {
+      "thread": "carthage-at-home",
+      "events": [
+        "rings-in-the-senate-house"
+      ]
+    }
+  ],
+  "note": "Maharbal's words are Livy's; Polybius has no such scene in the library."
+}

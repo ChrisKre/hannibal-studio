@@ -1,0 +1,9 @@
+{
+  "fact": "hannibal-near-rome",
+  "hash": "7903a93faa7656496fa2cd35311b42826a2d50fcc6b512ac8e9385039caaab67",
+  "verdict": "supported",
+  "reason": "Polybius 9.6: 'he had never been so close to the city before'. Livy 26.10 [3]: Hannibal 'advanced his camp to the Anio, three miles from the city' and rode 'with two thousand horse from the Colline gate as far as the temple of Hercules'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

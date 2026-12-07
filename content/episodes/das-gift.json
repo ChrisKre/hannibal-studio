@@ -1,0 +1,31 @@
+{
+  "number": 31,
+  "title": "Das Gift",
+  "status": "outline",
+  "span": {
+    "from": "183",
+    "to": "181"
+  },
+  "question": "Wie endet der Junge, der am Altar geschworen hat?",
+  "events": [
+    "hannibal-dies"
+  ],
+  "threads": [
+    "the-oath"
+  ],
+  "pays_off": [
+    {
+      "thread": "the-oath",
+      "events": [
+        "hannibal-dies"
+      ],
+      "recalls": [
+        "der-schwur"
+      ]
+    }
+  ],
+  "gaps": [
+    "Hannibal after 201 (his office at Carthage, his flight to Antiochus): no facts yet"
+  ],
+  "note": "Epilogue, after the war. Polybius 3.11 has the oath told to Antiochus, so this episode can close the frame."
+}

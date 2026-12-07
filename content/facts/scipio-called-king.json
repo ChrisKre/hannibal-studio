@@ -1,0 +1,19 @@
+{
+  "claim": "After the battle the Iberians called Scipio king; he told them he did not wish to be a king, and to call him general",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-40",
+      "words": "in addressing Scipio called him king"
+    },
+    {
+      "source": "polybius-shuckburgh-10-40",
+      "words": "he had no wish to be a king, nor to be called one by any one; they should address him as general"
+    }
+  ],
+  "status": "compared",
+  "hook": "Scipio refuses a crown",
+  "compared": {
+    "hash": "dcceda82a9a7288fdf56419aeda143f5b06793de3eb9991eadb2cc51ea1cdc72"
+  }
+}

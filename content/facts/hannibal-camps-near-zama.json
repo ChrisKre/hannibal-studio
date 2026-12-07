@@ -1,0 +1,19 @@
+{
+  "claim": "Hannibal moved from Adrumetum and camped near Zama, about five days' march west of Carthage; Scipio moved his camp to Naragara",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "he broke up his quarters at Adrumetum, and pitched his camp near ZAMA, a town about five days’ march to the west of Carthage"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "he removed his camp to Naragara"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius puts Hannibal's camp near Zama and Scipio's at Naragara",
+  "compared": {
+    "hash": "3ee1b2c7644bd985e3dc6a9a9625b70362bb9e5d215c72abc33d6238ced48858"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius, from what Laelius told him, says the young Publius plunged alone into the enemy to save his wounded father in the cavalry fight near the Padus, and his father called him his preserver before the army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-3",
+      "words": "He told me that the first brilliant exploit of Publius was when his father fought the cavalry engagement with Hannibal near the Padus"
+    },
+    {
+      "source": "polybius-shuckburgh-10-3",
+      "words": "he appears to have plunged by himself with reckless courage into the midst of the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-10-3",
+      "words": "was the first to address his son as his preserver in the hearing of the whole army"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius calls it the young Publius's first brilliant exploit, and heard it from Laelius",
+  "compared": {
+    "hash": "44ee2cff9129cb10ad708bdfe57f4c282aa03c4a03b4411c384e86a886dfdeb0"
+  }
+}

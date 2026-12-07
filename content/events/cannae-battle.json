@@ -1,0 +1,32 @@
+{
+  "title": "Battle of Cannae",
+  "facts": [
+    "cannae-encirclement",
+    "aemilius-falls",
+    "cannae-dead-polybius",
+    "cannae-dead-livy"
+  ],
+  "who": [
+    "hannibal",
+    "aemilius-paullus",
+    "terentius-varro"
+  ],
+  "where": {
+    "place": "cannae",
+    "sure": "stated",
+    "from": [
+      "cannae-dead-livy",
+      "cannae-dead-polybius"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216-07",
+      "to": "216-08",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-seized"
+  ]
+}

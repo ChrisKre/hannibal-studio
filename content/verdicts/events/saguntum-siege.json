@@ -1,0 +1,8 @@
+{
+  "event": "saguntum-siege",
+  "hash": "fef8df33074df2b454c76dbf346ea9c366c1a4190170b612369ac4c62e482bd2",
+  "verdict": "supported",
+  "reason": "Polybius 3.17 places the camp 'Under the walls' of Saguntum. The year 219 is marked guessed and is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

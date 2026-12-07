@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal's altar and inscription at Juno Lacinia",
+  "facts": [
+    "lacinium-altar-livy"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "juno-lacinia",
+    "sure": "stated",
+    "from": [
+      "lacinium-altar-livy"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ilipa-battle"
+  ]
+}

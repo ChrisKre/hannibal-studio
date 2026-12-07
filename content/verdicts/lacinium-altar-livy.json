@@ -1,0 +1,9 @@
+{
+  "fact": "lacinium-altar-livy",
+  "hash": "44b4de2293b9459226754a97c77c8cee0fd2e5ecb76413b47c3f71a4476f5e79",
+  "verdict": "supported",
+  "reason": "Livy 28.46 [16]: 'Hannibal passed the summer near the temple of Juno Lacinia, where he erected and dedicated an altar with an inscription engraved in Punic and Greek characters, setting forth... the achievements he had performed.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

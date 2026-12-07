@@ -1,0 +1,23 @@
+{
+  "claim": "Near Ilipa Hasdrubal's centre gave way and fled into its camp, and a sudden storm of rain stopped the Romans from taking the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-20",
+      "words": "advanced to within a short distance of Ilipa and there encamped"
+    },
+    {
+      "source": "polybius-shuckburgh-11-24",
+      "words": "they began a headlong flight into their entrenchments"
+    },
+    {
+      "source": "polybius-shuckburgh-11-24",
+      "words": "a sudden storm gathered in the air, and a violent and prolonged torrent of rain descended"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rain saves the Carthaginian camp",
+  "compared": {
+    "hash": "6cccc0e9710bc7987ad88d2401c388248e81b34ce0988079bd83ca1e35f3e735"
+  }
+}

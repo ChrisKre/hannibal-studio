@@ -1,0 +1,43 @@
+{
+  "number": 29,
+  "title": "Zama",
+  "status": "outline",
+  "span": {
+    "from": "202",
+    "to": "202"
+  },
+  "question": "Wie schlägt Scipio Hannibal?",
+  "events": [
+    "camp-near-zama",
+    "hannibal-meets-scipio",
+    "zama-battle"
+  ],
+  "threads": [
+    "scipio-learns",
+    "elephants",
+    "who-tells-it"
+  ],
+  "pays_off": [
+    {
+      "thread": "scipio-learns",
+      "events": [
+        "hannibal-meets-scipio",
+        "zama-battle"
+      ],
+      "recalls": [
+        "ticinus"
+      ]
+    },
+    {
+      "thread": "elephants",
+      "events": [
+        "zama-battle"
+      ],
+      "recalls": [
+        "ueber-die-rhone",
+        "trebia"
+      ]
+    }
+  ],
+  "note": "Polybius puts Hannibal's camp near Zama and Scipio's at Naragara; the name of the battle is ours."
+}

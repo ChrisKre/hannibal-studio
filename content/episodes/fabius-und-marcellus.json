@@ -1,0 +1,39 @@
+{
+  "number": 21,
+  "title": "Schild und Schwert",
+  "status": "outline",
+  "span": {
+    "from": "209",
+    "to": "208"
+  },
+  "question": "Wie holt sich Rom in Italien zurück, was Hannibal gewonnen hat?",
+  "events": [
+    "fabius-retakes-tarentum",
+    "marcellus-ambushed"
+  ],
+  "threads": [
+    "rome-does-not-break",
+    "allies-change-sides"
+  ],
+  "pays_off": [
+    {
+      "thread": "allies-change-sides",
+      "events": [
+        "fabius-retakes-tarentum"
+      ],
+      "recalls": [
+        "tarent"
+      ]
+    },
+    {
+      "thread": "rome-does-not-break",
+      "events": [
+        "fabius-retakes-tarentum"
+      ],
+      "recalls": [
+        "fabius"
+      ]
+    }
+  ],
+  "note": "The title 'Schild und Schwert' is a later Roman saying about Fabius and Marcellus, not in the library yet: a working title until it has a source."
+}

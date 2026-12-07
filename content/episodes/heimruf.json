@@ -1,0 +1,38 @@
+{
+  "number": 28,
+  "title": "Heimruf",
+  "status": "outline",
+  "span": {
+    "from": "203",
+    "to": "203"
+  },
+  "question": "Warum verlässt Hannibal Italien?",
+  "events": [
+    "mago-dies",
+    "hannibal-leaves-italy"
+  ],
+  "threads": [
+    "carthage-at-home",
+    "the-brothers"
+  ],
+  "pays_off": [
+    {
+      "thread": "carthage-at-home",
+      "events": [
+        "hannibal-leaves-italy"
+      ],
+      "recalls": [
+        "nach-cannae"
+      ]
+    },
+    {
+      "thread": "the-brothers",
+      "events": [
+        "mago-dies"
+      ],
+      "recalls": [
+        "nach-cannae"
+      ]
+    }
+  ]
+}

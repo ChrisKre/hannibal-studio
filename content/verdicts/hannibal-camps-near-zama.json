@@ -1,0 +1,9 @@
+{
+  "fact": "hannibal-camps-near-zama",
+  "hash": "5af4b7a25162870eb5a422502f734bb1bd8a0d735946f8c507a37b5bdd77ff20",
+  "verdict": "supported",
+  "reason": "Polybius 15.5: Hannibal 'broke up his quarters at Adrumetum, and pitched his camp near ZAMA, a town about five days' march to the west of Carthage'. Scipio 'removed his camp to Naragara'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

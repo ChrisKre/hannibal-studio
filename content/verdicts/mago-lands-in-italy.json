@@ -1,0 +1,9 @@
+{
+  "fact": "mago-lands-in-italy",
+  "hash": "a6fe152f15c188c02eebc1b61e28f624acb133c8c1b18254c27026dcc397de18",
+  "verdict": "supported",
+  "reason": "Livy 28.46 [7]: 'Mago, son of Amilcar, setting out from the lesser of the Balearian islands... conveyed over into Italy twelve thousand foot, and about two thousand horse' by fleet.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "Krieg in der Toga",
+  "status": "outline",
+  "span": {
+    "from": "218",
+    "to": "218"
+  },
+  "question": "Warum marschiert Hannibal über Land nach Italien, statt Rom in Spanien zu erwarten?",
+  "events": [
+    "war-declared-at-carthage",
+    "over-the-ebro"
+  ],
+  "threads": [
+    "carthage-at-home",
+    "rome-does-not-break"
+  ],
+  "gaps": [
+    "Hannibal's plan and why he went by land: only modern readings; nothing in the library says it"
+  ]
+}

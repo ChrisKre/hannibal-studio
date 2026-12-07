@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when Fabius took Tarentum back, thirty thousand slaves were said to have been captured, and Fabius left the Tarentines their angry gods",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-27-15",
+      "words": "While Fabius was besieging Tarentum"
+    },
+    {
+      "source": "livy-spillan-27-16",
+      "words": "Thirty thousand slaves are said to have been captured"
+    },
+    {
+      "source": "livy-spillan-27-16",
+      "words": "their angry gods should be left in the possession of the Tarentines"
+    }
+  ],
+  "status": "compared",
+  "hook": "Fabius takes the town and leaves its gods",
+  "compared": {
+    "hash": "f8d3e3b92d79812d7ab5e81ed39bfc806e5997cb3688d9a2c5cea85913f0ad48"
+  }
+}

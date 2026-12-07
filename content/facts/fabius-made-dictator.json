@@ -1,0 +1,19 @@
+{
+  "claim": "The Romans appointed Quintus Fabius dictator, a magistrate with absolute power",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "the Romans had appointed Quintus Fabius Dictator"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "the Dictator is absolute"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome suspends its usual rule in the emergency",
+  "compared": {
+    "hash": "402878abc094f0f33f2e42f09e82e301859157977d6bfb396e352457ed497a75"
+  }
+}

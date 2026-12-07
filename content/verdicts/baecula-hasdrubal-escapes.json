@@ -1,0 +1,9 @@
+{
+  "fact": "baecula-hasdrubal-escapes",
+  "hash": "4a275abb3ace6afa24e0ec76cb3b1a4ac93a3e1feb5cacb5ee4687ac8395bd91",
+  "verdict": "supported",
+  "reason": "Polybius 10.38: 'the Carthaginian general was encamped at Baecula'. 10.39: Scipio's attack put his army to flight, and Hasdrubal 'secured his money and his elephants' and retreated 'towards the Tagus, with a view of reaching the passes of the Pyrenees'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

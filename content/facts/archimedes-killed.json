@@ -1,0 +1,19 @@
+{
+  "claim": "Livy records that when Syracuse was taken Archimedes, intent on figures drawn in the dust, was killed by a soldier who did not know who he was",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-25-31",
+      "words": "Archimedes, while intent on some figures which he had described in the dust"
+    },
+    {
+      "source": "livy-spillan-25-31",
+      "words": "was put to death by a soldier, who did not know who he was"
+    }
+  ],
+  "status": "compared",
+  "hook": "The end of Syracuse",
+  "compared": {
+    "hash": "dd0cf6c1d3e9def3d98bf8ce5e5ceebf204de2972d98d02d1cbf8638ba0d3a6e"
+  }
+}

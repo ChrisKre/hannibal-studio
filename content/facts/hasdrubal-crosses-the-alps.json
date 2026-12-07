@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hasdrubal crossed into Italy more easily and quickly than Hannibal expected, since the Alps had been passable for twelve years and the tribes on the way were less fierce; Polybius calls Hasdrubal's journey into Italy much easier and shorter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-27-39",
+      "words": "Hasdrubal had quitted his winter quarters, and was now crossing the Alps"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "Much easier and shorter was Hasdrubal’s journey into Italy"
+    },
+    {
+      "source": "livy-spillan-27-39",
+      "words": "he was far from expecting that his transit would be so easy and expeditious"
+    },
+    {
+      "source": "livy-spillan-27-39",
+      "words": "as the Alps had been passable for a period of twelve years, he marched through tribes of less ferocious dispositions"
+    }
+  ],
+  "status": "compared",
+  "hook": "Twelve years after Hannibal, the Alps are an easier road",
+  "compared": {
+    "hash": "b04699bb25c3e89f15eed6a8bf58d023ee60a772d047b5cd77e5c6d47bbf2824"
+  }
+}

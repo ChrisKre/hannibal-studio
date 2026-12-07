@@ -1,0 +1,9 @@
+{
+  "fact": "rome-hail-and-the-sold-field",
+  "hash": "b943bd7bb569da8d2cd5d570ef7b34c117c029f6a9ddda192532fe508558d699",
+  "verdict": "supported",
+  "reason": "Livy 26.11 [2] says 'a violent shower of rain mingled with hail created such disorder in both the lines' that the troops retired. [6]-[7] say a prisoner told Hannibal the ground of his camp was sold 'without any diminution in its price', to a purchaser 'at Rome'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

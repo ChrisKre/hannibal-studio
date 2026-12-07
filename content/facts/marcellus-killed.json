@@ -1,0 +1,19 @@
+{
+  "claim": "Marcus Marcellus was killed while reconnoitring a hill near the enemy's camp, by a lack of caution Polybius calls unworthy of a general",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-32",
+      "words": "The Consuls, wishing to reconnoitre the slope of the hill towards the enemy’s camp"
+    },
+    {
+      "source": "polybius-shuckburgh-10-32",
+      "words": "Thus fell Marcus Marcellus from an act of incautiousness unworthy of a general"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius blames Marcellus's own lack of caution",
+  "compared": {
+    "hash": "73e2752fb4bf88d4bfbd859841760147b992c3e4f7c185b43d7fce813433ac92"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "zama-elephants-turn",
+  "hash": "2aefbdcd3e56fdc73551b5b81751bae0c5ccaa55c4480263dbf7bc394bbcbf76",
+  "verdict": "supported",
+  "reason": "Polybius 15.12: Hannibal ordered the elephants to charge. On hearing the horns and trumpets, some \"rushed back upon the Numidian contingents of the Carthaginian army\", which let Massanissa \"deprive the Carthaginian left wing of its cavalry support\".",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

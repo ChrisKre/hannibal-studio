@@ -1,0 +1,19 @@
+{
+  "claim": "Mago, son of Hamilcar, sailed from the Balearic Islands and brought twelve thousand foot and about two thousand horse over to Italy",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-spillan-28-46",
+      "words": "Mago, son of Amilcar, setting out from the lesser of the Balearian islands"
+    },
+    {
+      "source": "livy-spillan-28-46",
+      "words": "conveyed over into Italy twelve thousand foot, and about two thousand horse"
+    }
+  ],
+  "status": "compared",
+  "hook": "Mago brings a new army to Italy by sea",
+  "compared": {
+    "hash": "812d7261d998a118120515317f34508ea51eb3f4d49f8d2d29e09e80ccd8bb28"
+  }
+}

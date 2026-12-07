@@ -1,0 +1,29 @@
+{
+  "number": 2,
+  "title": "Sagunt",
+  "status": "outline",
+  "span": {
+    "from": "219",
+    "to": "219"
+  },
+  "question": "Warum beginnt ein Krieg zwischen Rom und Karthago mit einer Belagerung in Spanien?",
+  "events": [
+    "saguntum-siege",
+    "saguntum-falls"
+  ],
+  "threads": [
+    "rome-does-not-break",
+    "allies-change-sides"
+  ],
+  "sets_up": [
+    {
+      "thread": "allies-change-sides",
+      "events": [
+        "saguntum-siege"
+      ]
+    }
+  ],
+  "gaps": [
+    "Why Rome counted Saguntum as its friend, and the Ebro treaty: no facts yet (Polybius 3.21-3.30)"
+  ]
+}

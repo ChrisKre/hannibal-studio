@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal marches on Rome",
+  "facts": [
+    "hannibal-near-rome",
+    "rome-hail-and-the-sold-field"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "hannibal-near-rome",
+      "rome-hail-and-the-sold-field"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipios-fall-in-spain"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "aemilius-falls",
+  "hash": "5e038bbdd07e87f708a0b865751dda4a0cd1fa72e790773ec9ba954231d8fa15",
+  "verdict": "supported",
+  "reason": "Polybius 3.116: 'Lucius Aemilius fell, in the thick of the fight, covered with wounds: a man who did his duty to his country at that last hour of his life'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

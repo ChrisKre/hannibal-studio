@@ -1,0 +1,25 @@
+{
+  "title": "Scipio burns the two camps by night",
+  "facts": [
+    "camps-set-on-fire"
+  ],
+  "who": [
+    "scipio-africanus",
+    "syphax",
+    "numidians"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-crosses-to-africa"
+  ]
+}

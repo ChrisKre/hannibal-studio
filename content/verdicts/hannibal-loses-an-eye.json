@@ -1,0 +1,8 @@
+{
+  "fact": "hannibal-loses-an-eye",
+  "hash": "7341d4905b4b9ad66bd4d72ded95989834920e0e78c17077ff7ca35fd4daad0b",
+  "verdict": "supported",
+  "reason": "Polybius 3.79 says Hannibal crossed 'riding on the only elephant left alive' and suffered ophthalmia 'by which he eventually lost the sight of one eye', because there was no time to apply 'any treatment'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

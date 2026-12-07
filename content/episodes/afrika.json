@@ -1,0 +1,17 @@
+{
+  "number": 26,
+  "title": "Zwei Lager in einer Nacht",
+  "status": "outline",
+  "span": {
+    "from": "204",
+    "to": "203"
+  },
+  "question": "Wie schlägt man zwei Heere in einer Nacht?",
+  "events": [
+    "scipio-crosses-to-africa",
+    "camps-burned"
+  ],
+  "threads": [
+    "scipio-learns"
+  ]
+}

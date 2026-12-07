@@ -2,7 +2,7 @@
   "fact": "army-at-the-ebro",
   "hash": "95f0115a337660cce0ea8a70f24922abc26c351ac589e99fe1d1334c3b7a95ac",
   "verdict": "supported",
-  "reason": "Livy 21.23.1 'nonaginta milia peditum, duodecim milia equitum Hiberum traduxit'. Polybius 3.35.1-2 has him set out with about 90,000 foot and about 12,000 horse, then cross the Ebro.",
+  "reason": "Livy's Latin 21.23 [1] has 'nonaginta milia peditum, duodecim milia equitum Hiberum traduxit'. Polybius's Greek 3.35 [1]-[2] has about nine myriads of foot and about twelve thousand horse when he set out and crossed the Iber.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "At the Trebia it was mid-winter, snowy and very cold; the Romans marched out almost without having eaten and waded breast-deep through the swollen river",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-72",
+      "words": "it was now mid-winter and the day was snowy and excessively cold"
+    },
+    {
+      "source": "polybius-shuckburgh-3-72",
+      "words": "men and horses were marching out almost entirely without having tasted food"
+    },
+    {
+      "source": "polybius-shuckburgh-3-72",
+      "words": "wading breast deep through the stream"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius says they were in a wretched state from the cold and want of food as the day wore on",
+  "compared": {
+    "hash": "3ef371f7d53f5b7ee0fcd83dd108c8d434304cdc291933022ae51dcdd140f6ee"
+  }
+}

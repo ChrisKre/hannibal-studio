@@ -1,0 +1,19 @@
+{
+  "number": 10,
+  "title": "Der Weg nach Cannae",
+  "status": "outline",
+  "span": {
+    "from": "216",
+    "to": "216"
+  },
+  "question": "Warum stellt sich Rom bei Cannae doch zur Schlacht?",
+  "events": [
+    "cannae-seized"
+  ],
+  "threads": [
+    "rome-does-not-break"
+  ],
+  "gaps": [
+    "The Roman army's size, the two consuls and their quarrel (Polybius 3.106-3.112): no facts yet. A thin episode: maybe merge with the next"
+  ]
+}

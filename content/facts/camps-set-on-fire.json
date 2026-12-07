@@ -1,0 +1,23 @@
+{
+  "claim": "Scipio's men set fire to the Numidian huts by night; the Carthaginians thought it an accident, and Scipio fell on them and fired their camp too",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-4",
+      "words": "the fire caught all the first row of huts fiercely"
+    },
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "imagined that the Numidian camp had been accidentally set on fire"
+    },
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "driving them back into the camp, set fire to their huts"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two armies burned in one night",
+  "compared": {
+    "hash": "0b6ec6da44df289e3437c253da360040d8201325543a80e6f40131827f642177"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "number": 16,
+  "title": "Die Scipionen fallen",
+  "status": "outline",
+  "span": {
+    "from": "218",
+    "to": "211"
+  },
+  "question": "Warum kämpft Rom in Spanien, während Hannibal in Italien steht?",
+  "events": [
+    "gnaeus-goes-to-spain",
+    "scipios-fall-in-spain"
+  ],
+  "threads": [
+    "spain",
+    "scipio-learns"
+  ],
+  "pays_off": [
+    {
+      "thread": "spain",
+      "events": [
+        "scipios-fall-in-spain"
+      ],
+      "recalls": [
+        "ueber-die-rhone"
+      ]
+    }
+  ],
+  "gaps": [
+    "The war in Spain 218-212 (the Ebro sea battle, Dertosa): no facts yet. Livy 25.32-25.36 are in the library"
+  ]
+}

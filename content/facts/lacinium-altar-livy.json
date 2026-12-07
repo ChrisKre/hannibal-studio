@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says Hannibal spent a summer near the temple of Juno Lacinia and set up an altar with an inscription in Punic and Greek on his achievements",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-28-46",
+      "words": "Hannibal passed the summer near the temple of Juno Lacinia, where he erected and dedicated an altar with an inscription engraved in Punic and Greek characters"
+    }
+  ],
+  "status": "compared",
+  "hook": "Hannibal's own record of his deeds, in Punic and Greek",
+  "compared": {
+    "hash": "2c1d8dbed3c82fb67a5bb6f002011dc9efef5ba1c494ded849416e9d308a65f8"
+  }
+}

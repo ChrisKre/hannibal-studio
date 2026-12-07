@@ -1,0 +1,9 @@
+{
+  "fact": "capua-treaty",
+  "hash": "1b83e3cde49d47d9eaeed5005a291fd08f32617ae399e25999610f0c822a2f31",
+  "verdict": "supported",
+  "reason": "Livy 23.7 [1]: the ambassadors made a treaty with Hannibal 'That no Carthaginian commander should have any authority over a Campanian citizen'. [2] adds 'that Capua should have her own laws and her own magistrates', which supports the hook. [4] shows the embassy was sent by the Campanians.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

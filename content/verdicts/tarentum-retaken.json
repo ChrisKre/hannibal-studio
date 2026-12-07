@@ -1,0 +1,9 @@
+{
+  "fact": "tarentum-retaken",
+  "hash": "708d444d2d82396769071fdb24294cf8457ec9af41c39811a76e3ad781215023",
+  "verdict": "supported",
+  "reason": "Livy 27.16 [7]: 'Thirty thousand slaves are said to have been captured'. [8]: Fabius ordered 'that their angry gods should be left in the possession of the Tarentines'. 27.15-16 describe Fabius taking the town, and [10] confirms it was lost to Rome before ('We have lost Tarentum by the same arts by which we took it').",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

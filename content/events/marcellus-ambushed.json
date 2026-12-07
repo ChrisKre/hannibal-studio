@@ -1,0 +1,19 @@
+{
+  "title": "Marcellus is killed in an ambush",
+  "facts": [
+    "marcellus-killed"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "when": {
+    "date": {
+      "from": "208",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-retakes-tarentum"
+  ]
+}

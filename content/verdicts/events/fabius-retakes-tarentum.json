@@ -1,0 +1,8 @@
+{
+  "event": "fabius-retakes-tarentum",
+  "hash": "edb0b360822925336b5f4c66a170bb754f443de25dafee952c0770c7017d08de",
+  "verdict": "supported",
+  "reason": "Livy 27.15 [4]-[19] and 27.16 [1]-[9] place Fabius's capture at Tarentum, with fighting against the Tarentines. The guessed date of 209 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

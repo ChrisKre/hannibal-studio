@@ -1,0 +1,27 @@
+{
+  "title": "Capua goes over to Hannibal",
+  "facts": [
+    "capua-treaty"
+  ],
+  "who": [
+    "hannibal",
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "capua-treaty"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "after-cannae-no-march-on-rome"
+  ]
+}

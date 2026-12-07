@@ -1,0 +1,30 @@
+{
+  "title": "Battle of the Trebia",
+  "facts": [
+    "trebia-mid-winter",
+    "trebia-rout"
+  ],
+  "who": [
+    "hannibal",
+    "romans",
+    "elephants"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "stated",
+    "from": [
+      "trebia-mid-winter",
+      "trebia-rout"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ticinus-cavalry-fight"
+  ]
+}

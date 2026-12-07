@@ -1,0 +1,8 @@
+{
+  "event": "hasdrubals-head",
+  "hash": "f5f6602a1744a14bfa7a71df508b1495c443bc06551051684c7af90485f2a258",
+  "verdict": "supported",
+  "reason": "Livy 27.51 [11]-[12] names Caius Claudius the consul and Hannibal; the cognomen Nero does not appear. The date 207 is marked guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

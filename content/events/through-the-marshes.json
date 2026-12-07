@@ -1,0 +1,27 @@
+{
+  "title": "Through the marshes: Hannibal loses an eye",
+  "facts": [
+    "hannibal-loses-an-eye"
+  ],
+  "who": [
+    "hannibal",
+    "elephants"
+  ],
+  "where": {
+    "place": "marshes",
+    "sure": "stated",
+    "from": [
+      "hannibal-loses-an-eye"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217-03",
+      "to": "217-05",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "elephants-die-in-winter"
+  ]
+}

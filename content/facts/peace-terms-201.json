@@ -1,0 +1,23 @@
+{
+  "claim": "The terms offered Carthage: hand over all warships but ten triremes and all its elephants, make no war outside Libya, nor in Libya without Rome's consent, and pay ten thousand talents in fifty years",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "to hand over all their ships of war except ten triremes, and all elephants"
+    },
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "to go to war with no people outside Libya at all, and with none in Libya without consent from Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "to pay ten thousand talents of silver in fifty years"
+    }
+  ],
+  "status": "compared",
+  "hook": "What losing cost Carthage",
+  "compared": {
+    "hash": "3a6f0007670862f416dbb3964ae7e34a374ed1d56fe420f1c07f9cb84b0c2cc6"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "number": 13,
+  "title": "Ein König im Osten",
+  "status": "outline",
+  "span": {
+    "from": "215",
+    "to": "215"
+  },
+  "question": "Warum verbündet sich Makedonien mit Hannibal, und was bringt es ihm?",
+  "events": [
+    "alliance-with-philip"
+  ],
+  "threads": [
+    "allies-change-sides"
+  ],
+  "gaps": [
+    "What came of the alliance (the First Macedonian War): no facts yet. A thin episode: maybe merge"
+  ]
+}

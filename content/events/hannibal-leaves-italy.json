@@ -1,0 +1,19 @@
+{
+  "title": "Hannibal is called home",
+  "facts": [
+    "hannibal-recalled"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mago-dies"
+  ]
+}

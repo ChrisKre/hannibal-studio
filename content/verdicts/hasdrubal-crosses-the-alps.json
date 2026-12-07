@@ -1,0 +1,9 @@
+{
+  "fact": "hasdrubal-crosses-the-alps",
+  "hash": "0fde1d3b4f428613446c72e8ee68f515dd4e9c1a459194e1a2c1af5f8e9f0a86",
+  "verdict": "supported",
+  "reason": "Livy 27.39 [4]-[6] says Hannibal was 'far from expecting that his transit would be so easy and expeditious' and that all went with 'less delay and trouble than he himself or any others expected'; [7] says 'the Alps had been passable for a period of twelve years' and he 'marched through tribes of less ferocious dispositions'. Polybius 11.1 says 'Much easier and shorter was Hasdrubal's journey into Italy.' The hook rests on the same twelve years in Livy [7].",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

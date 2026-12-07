@@ -1,0 +1,19 @@
+{
+  "claim": "On the crossing to Africa the pilot told Scipio that Africa was not more than five miles off and that he could see the promontory of Mercury",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-29-27",
+      "words": "the pilot observed to Scipio, that Africa was not more than five miles off"
+    },
+    {
+      "source": "livy-spillan-29-27",
+      "words": "he could discern the promontory of Mercury"
+    }
+  ],
+  "status": "compared",
+  "hook": "The war comes to Africa",
+  "compared": {
+    "hash": "309907cc90a397271256a4ea741c818ea0aa457ac843a894562f3d0b2490e51f"
+  }
+}

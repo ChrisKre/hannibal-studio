@@ -1,0 +1,28 @@
+{
+  "number": 17,
+  "title": "Hannibal vor den Toren",
+  "status": "outline",
+  "span": {
+    "from": "211",
+    "to": "211"
+  },
+  "question": "Warum zieht Hannibal erst Jahre nach Cannae vor Rom, und warum wieder ab?",
+  "events": [
+    "hannibal-at-the-gates"
+  ],
+  "threads": [
+    "rome-does-not-break"
+  ],
+  "pays_off": [
+    {
+      "thread": "rome-does-not-break",
+      "events": [
+        "hannibal-at-the-gates"
+      ],
+      "recalls": [
+        "nach-cannae"
+      ]
+    }
+  ],
+  "note": "The years are the usual modern ones, marked guessed on the events."
+}

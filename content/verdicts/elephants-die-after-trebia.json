@@ -1,0 +1,9 @@
+{
+  "fact": "elephants-die-after-trebia",
+  "hash": "5c9133e1fd0aefa0532e7ce5a1a66ef4252d0e74cf0f134ff86d272871c77c2c",
+  "verdict": "supported",
+  "reason": "Polybius 3.74: after the battle, 'from the rain and the snow which followed it ... all the elephants except one died, and a large number of men and horses perished from the cold.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

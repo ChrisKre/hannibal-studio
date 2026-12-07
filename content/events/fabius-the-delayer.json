@@ -1,0 +1,20 @@
+{
+  "title": "Fabius made dictator: Rome stops fighting battles",
+  "facts": [
+    "fabius-made-dictator",
+    "fabius-refuses-battle"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ]
+}

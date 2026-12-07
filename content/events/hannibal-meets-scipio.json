@@ -1,0 +1,21 @@
+{
+  "title": "Hannibal and Scipio meet",
+  "facts": [
+    "hannibal-asks-to-parley",
+    "generals-meet"
+  ],
+  "who": [
+    "hannibal",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "camp-near-zama"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "hannibal-takes-tarentum",
+  "hash": "84ae546a2d32e99ef8af263e9285e706a874a44220ecf181a2a9c80ec3cef7ad",
+  "verdict": "supported",
+  "reason": "Polybius 8.33: 'Hannibal had marched his forces into the market-place, and the Romans had retired into the citadel'. He then called the Tarentines together, 'and to them Hannibal addressed a cordial speech'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

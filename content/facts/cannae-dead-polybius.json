@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius says that at Cannae ten thousand Roman foot were taken prisoner, about three thousand of those who fought escaped, and all the rest, about seventy thousand, died; seventy horsemen escaped with Gaius Terentius to Venusia",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "seventy escaped with Gaius Terentius to Venusia"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "Of the infantry ten thousand were taken prisoners"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "only about three thousand perhaps escaped"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "all the rest died nobly, to the number of seventy thousand"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "cannae-dead-livy"
+  ],
+  "hook": "Polybius's count: about seventy thousand dead",
+  "compared": {
+    "hash": "c1cf334e6a2402053c72f6340106d51b27a942a4889f8141bbd1dc8959ebb816"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Hannibal marched on Rome, closer than he had ever been; Livy says he camped on the Anio three miles away and rode with two thousand horse from the Colline gate to the temple of Hercules",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "he had never been so close to the city before"
+    },
+    {
+      "source": "livy-spillan-26-10",
+      "words": "Hannibal advanced his camp to the Anio, three miles from the city"
+    },
+    {
+      "source": "livy-spillan-26-10",
+      "words": "he advanced with two thousand horse from the Colline gate as far as the temple of Hercules"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius: Hannibal had never been so close to Rome before",
+  "compared": {
+    "hash": "d83922d73d222fc5fc0846678fee4d2a7dfcd407de38b3a8fb2aabe4b31696b0"
+  }
+}

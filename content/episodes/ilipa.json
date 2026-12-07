@@ -1,0 +1,31 @@
+{
+  "number": 24,
+  "title": "Ilipa",
+  "status": "outline",
+  "span": {
+    "from": "206",
+    "to": "206"
+  },
+  "question": "Wie verliert Karthago Spanien?",
+  "events": [
+    "ilipa-battle"
+  ],
+  "threads": [
+    "spain",
+    "scipio-learns"
+  ],
+  "pays_off": [
+    {
+      "thread": "spain",
+      "events": [
+        "ilipa-battle"
+      ],
+      "recalls": [
+        "die-scipionen-fallen"
+      ]
+    }
+  ],
+  "gaps": [
+    "Masinissa's change of side and Gades: no facts yet"
+  ]
+}

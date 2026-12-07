@@ -1,0 +1,15 @@
+{
+  "claim": "Syphax was thrown from his wounded horse, taken alive and brought to Laelius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-30-12",
+      "words": "being thrown from his horse, which was severely wounded, was overpowered, and being made prisoner, was dragged alive into the presence of Laelius"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy says the sight gave Masinissa peculiar satisfaction",
+  "compared": {
+    "hash": "543af5aa8ea71b7cc6c9fef3cb28a247872a3f8a1c3eca0e91a3e2befb384e26"
+  }
+}

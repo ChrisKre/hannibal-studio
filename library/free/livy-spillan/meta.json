@@ -1,8 +1,8 @@
 {
   "author": "Livy",
-  "title": "History of Rome, Book 21",
+  "title": "History of Rome, Books 21–30 and 39 (passages)",
   "translator": "D. Spillan and Cyrus Edmonds",
-  "edition": "History of Rome by Titus Livius, books nine to twenty-six, literally translated by D. Spillan and Cyrus Edmonds, Bohn's Classical Library, vol. 2, Henry G. Bohn, London, 1849. Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-eng2",
+  "edition": "History of Rome by Titus Livius, Bohn's Classical Library, Henry G. Bohn, London: books 9–26 by D. Spillan and Cyrus Edmonds (vol. 2, 1849); books 27–36 by Cyrus Edmonds (vol. 3, 1850); books 37–45 by William A. McDevitte (vol. 4, 1850). Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-eng2",
   "language": "en",
   "licence": "Public domain. US: published 1849. EU/Germany: the 70-year term runs from the translators' deaths. Wikidata could not be reached from the routine's network (7 Dec 2026), so no death year is recorded here; but both men were adults publishing in 1849, and anyone who did so died long before 1956, so the term ended before 2026 on any reading. To be confirmed against Wikidata by the next run with access. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
   "url": "https://www.perseus.tufts.edu/",
@@ -12,12 +12,106 @@
     "format": "perseus-tei",
     "book": 21,
     "chapters": [
-      21,
-      38
+      1,
+      63
+    ],
+    "more": [
+      {
+        "book": 22,
+        "chapters": [
+          49,
+          61
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          1,
+          13
+        ]
+      },
+      {
+        "book": 25,
+        "chapters": [
+          23,
+          39
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          1,
+          20
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          41,
+          51
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          15,
+          16
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          25,
+          28
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          39,
+          51
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          12,
+          16
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          46,
+          46
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          24,
+          29
+        ]
+      },
+      {
+        "book": 30,
+        "chapters": [
+          3,
+          45
+        ]
+      },
+      {
+        "book": 39,
+        "chapters": [
+          50,
+          52
+        ]
+      }
     ]
   },
   "notes": [
     "A second English witness for Livy, to see where Foster has chosen. A 'literal' Victorian translation: closer to the Latin word order, sometimes to a different reading of the Latin.",
-    "Perseus merged this file from four Bohn volumes; book 21 comes from volume 2 (books 9–26, Spillan and Edmonds jointly), dated 1849 in the file's source description."
+    "Perseus merged this file from four Bohn volumes; book 21 comes from volume 2 (books 9–26, Spillan and Edmonds jointly), dated 1849 in the file's source description.",
+    "21.1–21.63 and passages of books 22–30 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107). Books 27–36 come from volume 3 (Cyrus Edmonds alone, 1850), books 37–45 from volume 4 (William A. McDevitte, 1850): public domain on the same grounds as volume 2. Book 39 is here for Hannibal's death (39.51); the Latin file has no book 39."
   ]
 }

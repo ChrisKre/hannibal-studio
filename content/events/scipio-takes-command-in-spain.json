@@ -1,0 +1,26 @@
+{
+  "title": "The young Scipio is chosen for Spain",
+  "facts": [
+    "scipio-chosen-for-spain"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "scipio-chosen-for-spain"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-falls"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Saguntum falls in the eighth month",
+  "facts": [
+    "saguntum-taken-eighth-month"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "saguntum-taken-eighth-month"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-siege"
+  ]
+}

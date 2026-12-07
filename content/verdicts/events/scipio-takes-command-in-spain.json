@@ -1,0 +1,8 @@
+{
+  "event": "scipio-takes-command-in-spain",
+  "hash": "6454d6ca109533b420bb3b34cc21fc46ac8480c58b507ac1810d07c776211d5a",
+  "verdict": "supported",
+  "reason": "Livy 26.18 [2] (\"At Rome\") and [6] (the election in the Campus Martius) place the choice in Rome. The guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

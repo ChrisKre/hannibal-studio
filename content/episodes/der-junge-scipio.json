@@ -1,0 +1,29 @@
+{
+  "number": 19,
+  "title": "Der junge Scipio",
+  "status": "outline",
+  "span": {
+    "from": "211",
+    "to": "210"
+  },
+  "question": "Warum gibt Rom das Kommando in Spanien einem Vierundzwanzigjährigen?",
+  "events": [
+    "scipio-takes-command-in-spain"
+  ],
+  "threads": [
+    "scipio-learns",
+    "spain"
+  ],
+  "pays_off": [
+    {
+      "thread": "scipio-learns",
+      "events": [
+        "scipio-takes-command-in-spain"
+      ],
+      "recalls": [
+        "ticinus",
+        "die-scipionen-fallen"
+      ]
+    }
+  ]
+}

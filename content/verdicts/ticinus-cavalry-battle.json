@@ -1,0 +1,9 @@
+{
+  "fact": "ticinus-cavalry-battle",
+  "hash": "8ae86211171a30978eade43fba7ff4c49b9db3e706770468133500e92c54ff00",
+  "verdict": "supported",
+  "reason": "Polybius 3.65: both armies marched along the Padus and then, 'both taking their cavalry', went out 'to reconnoitre' and met. Hannibal put the cavalry 'that rode with bridles' in front and 'the Numidian cavalry on either wing to take the enemy on the flanks'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "hannibal-escapes-to-adrumetum",
+  "hash": "9d8e885493f3a39d6f1c5de4a4bc97d9e7893feeb225c56609c0a2f0df91afed",
+  "verdict": "supported",
+  "reason": "Polybius 15.15: \"Hannibal, escaping with a few horsemen, did not draw rein until he arrived safely at Adrumetum.\"",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

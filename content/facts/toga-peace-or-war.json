@@ -1,0 +1,19 @@
+{
+  "claim": "At Carthage the senior Roman envoy pointed to the folds of his toga, saying he carried peace and war in them; when he said it should be war, most of the Carthaginian senators cried that they accepted it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "pointed to the folds of his toga and said that in them he carried peace and war"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "upon the Roman saying that it should be war, a majority of the senators cried out in answer that they accepted it"
+    }
+  ],
+  "status": "compared",
+  "hook": "A war declared with a gesture",
+  "compared": {
+    "hash": "6ba3a311df21618f8ee559529cc597f39c028934c3fa262f7b461f27a9a9c47f"
+  }
+}

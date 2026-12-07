@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal takes poison",
+  "facts": [
+    "hannibal-takes-poison"
+  ],
+  "who": [
+    "hannibal",
+    "prusias"
+  ],
+  "where": {
+    "place": "court-of-prusias",
+    "sure": "stated",
+    "from": [
+      "hannibal-takes-poison"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "183",
+      "to": "181",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "peace-of-201"
+  ]
+}

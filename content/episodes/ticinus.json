@@ -1,0 +1,24 @@
+{
+  "number": 6,
+  "title": "Der erste Kampf in Italien",
+  "status": "outline",
+  "span": {
+    "from": "218-11",
+    "to": "218-12"
+  },
+  "question": "Wer rettet dem römischen Feldherrn im ersten Gefecht das Leben?",
+  "events": [
+    "ticinus-cavalry-fight"
+  ],
+  "threads": [
+    "scipio-learns"
+  ],
+  "sets_up": [
+    {
+      "thread": "scipio-learns",
+      "events": [
+        "ticinus-cavalry-fight"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Mago dies at sea",
+  "facts": [
+    "mago-dies-at-sea"
+  ],
+  "who": [
+    "mago"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syphax-taken"
+  ]
+}

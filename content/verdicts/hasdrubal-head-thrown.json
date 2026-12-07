@@ -1,0 +1,8 @@
+{
+  "fact": "hasdrubal-head-thrown",
+  "hash": "7ba309b023cfac4ee00d4a7565bb56fefa90bc25179377dbc408942cdeeaee9e",
+  "verdict": "supported",
+  "reason": "Livy 27.51 [11]: Caius Claudius, the consul, ordered Hasdrubal's head \"to be thrown before the advanced guards of the enemy\". In [12] two prisoners are sent to tell Hannibal what happened, which supports the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

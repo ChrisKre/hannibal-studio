@@ -1,0 +1,9 @@
+{
+  "fact": "hannibal-recalled",
+  "hash": "34e5d8645da5ef266cd2af5505f8aacd5a5d97ea5415c032adfc0cb777b5b038",
+  "verdict": "supported",
+  "reason": "Livy 30.20 [1]: 'It is said that when Hannibal heard the message of the ambassadors he gnashed with his teeth, groaned, and scarcely refrained from shedding tears.' The hook's 'It is said' is in the passage.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

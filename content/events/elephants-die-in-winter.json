@@ -1,0 +1,19 @@
+{
+  "title": "All the elephants but one die in the winter",
+  "facts": [
+    "elephants-die-after-trebia"
+  ],
+  "who": [
+    "elephants"
+  ],
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trebia-battle"
+  ]
+}

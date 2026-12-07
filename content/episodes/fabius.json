@@ -1,0 +1,28 @@
+{
+  "number": 9,
+  "title": "Der Zauderer",
+  "status": "outline",
+  "span": {
+    "from": "217",
+    "to": "217"
+  },
+  "question": "Kann man Hannibal besiegen, indem man nicht gegen ihn kämpft?",
+  "events": [
+    "fabius-the-delayer",
+    "oxen-escape"
+  ],
+  "threads": [
+    "rome-does-not-break"
+  ],
+  "sets_up": [
+    {
+      "thread": "rome-does-not-break",
+      "events": [
+        "fabius-the-delayer"
+      ]
+    }
+  ],
+  "gaps": [
+    "Minucius and the split command (Polybius 3.100-3.105): no facts yet"
+  ]
+}
