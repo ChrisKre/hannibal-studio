@@ -65,6 +65,8 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 
 It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; and the hand-off to DaVinci (clips, subtitles, a timeline file). Before the editor is built, the open questions in [agent-scene-authoring](design/agent-scene-authoring.md) are settled with the owner, because what the editor is for depends on how much of a scene an agent makes.
 
+The Alps video is the first **episode** with a status (`outline`, `draft`, `review`, `locked`, `published`), its own private page, and a **visual brief** (storyboard) the owner approves before the scene; the narration is made by the Export lane. The way from script to release, step by step, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video) (decided 7 Dec, stories [#112](https://github.com/ChrisKre/hannibal-studio/issues/112)–[#116](https://github.com/ChrisKre/hannibal-studio/issues/116)).
+
 Later videos aim at 20 to 40 minutes, planned from the owner's review time per minute measured on this one ([decisions](decisions.md)).
 
 **Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, the owner has approved every questionable fact it uses, all data licences are cleared, the description lists sources and credits, and five people who do not know the project have watched it. Their reactions decide what is built next.

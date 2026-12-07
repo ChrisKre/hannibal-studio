@@ -1,6 +1,6 @@
 # Design topic: episode pages, the visual brief, and the way from script to video
 
-**Status: open.** Nothing here is decided or built. Discussion: [#110](https://github.com/ChrisKre/hannibal-studio/issues/110). Agents add findings here; only the owner decides, and a pull request then writes the outcome into [decisions](../decisions.md).
+**Status: decided on 7 December 2026** ([decisions](../decisions.md), [#110](https://github.com/ChrisKre/hannibal-studio/issues/110)): the owner agreed to the proposal and followed every recommendation in "Open questions" below. Nothing is built yet; the stories are [#112](https://github.com/ChrisKre/hannibal-studio/issues/112) (episode files and status), [#113](https://github.com/ChrisKre/hannibal-studio/issues/113) (visual brief), [#114](https://github.com/ChrisKre/hannibal-studio/issues/114) (episode page and series overview), [#115](https://github.com/ChrisKre/hannibal-studio/issues/115) (comments into issues) and [#116](https://github.com/ChrisKre/hannibal-studio/issues/116) (narration). The proposal below stays as the reasoning; where it says "proposed" or "recommendation", read "decided".
 
 ## The idea
 
@@ -118,7 +118,7 @@ Steps 3 to 8 run while the script is still a draft: that is what `draft` is for.
 
 **The owner's yes, in short:** the episode's question (0), the storyboard (3), the scene in the preview (5), the voice once (6), the facts before release (9), and the release itself (12). The rest is checked by agents and the checks.
 
-## Open questions, with recommendations
+## Questions, as decided (the recommendation was taken each time)
 
 | Question | Options | Recommendation |
 |---|---|---|

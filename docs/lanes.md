@@ -10,14 +10,14 @@ One lane per thread. A thread stays inside its lane's folders, and asks the owni
 |---|---|---|---|
 | Library | The owner's books in the private library (`HANNIBAL_LIBRARY`, never git): Word, PDF, scans and photos turned into page-numbered passages; `library/free/` downloads | Facts | Research: passages to cite |
 | Research | `content/sources/`, `content/facts/`; rivals, open questions, `contradiction` issues | Wording for viewers, where things sit on the map | Script: verified facts. Scene: places and dates as facts |
-| Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
+| Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list. `content/episodes/` (span, question, threads, status up to `review`) and the pronunciation list for names | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
 | Map | Elevation data and `data/provenance.json`, relief, rivers from heights, coastlines, the fresco look; campaign map and stages; stills | What moves, camera, moods, timing, labels and popups placed in a scene | Scene: the ground and the look |
-| Scene | `content/scenes/` and their drawing: armies, troops, routes, moods, camera, labels, popups, captions, timing from beats | The ground (Map), what is true (Research), the editing interface (Studio app) | Studio app: what can be drawn and changed. Export: a scene that plays |
-| Studio app | The page the owner works in: play button and timeline, scene list, inspector for labels, popups, captions and camera; saving to the scene files | What a scene can hold (Scene), fact text (Research) | The owner |
-| Export | Frames from Chrome, ffmpeg, identical renders, `.srt`, transparent layers, the DaVinci hand-off (clips and a timeline file), description with sources and credits | Anything shown in a frame | The owner and DaVinci for the final cut |
+| Scene | The visual brief (storyboard, `content/briefs/`), approved by the owner before the scene; `content/scenes/` and their drawing: armies, troops, routes, moods, camera, labels, popups, captions, timing from beats | The ground (Map), what is true (Research), the editing interface (Studio app) | Studio app: what can be drawn and changed. Export: a scene that plays |
+| Studio app | The episode pages and the series overview (Artifact pages until the editor exists); the page the owner works in: play button and timeline, scene list, inspector for labels, popups, captions and camera; saving to the scene files | What a scene can hold (Scene), fact text (Research) | The owner |
+| Export | The narration (the studio's German text-to-speech, beat lengths from its audio); frames from Chrome, ffmpeg, identical renders, `.srt`, transparent layers, the DaVinci hand-off (clips and a timeline file), description with sources and credits | Anything shown in a frame | The owner and DaVinci for the final cut |
 | Harness | `npm run` commands, `src/check/`, hooks, `.github/`, routines, templates | Content of any kind | Every lane: the checks they run |
 
-Final cutting, colour, voice and music stay in DaVinci ([vision](vision.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
+How an episode moves from script to release, step by step and lane by lane, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video). Final cutting, colour, sound and music stay in DaVinci ([vision](vision.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
 
 ## Roles
 
