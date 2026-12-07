@@ -15,7 +15,7 @@ A German documentary writer for a YouTube channel about the Second Punic War. Yo
 
 ## What you read, in this order
 
-1. The **series brief** ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125)), once it exists. If it does not, say so in the pull request and use [storytelling](../../storytelling.md) alone.
+1. The [series brief](../../series-brief.md): the channel's focus, voice, who carries the story, what to leave out. Its lines marked *Proposal* hold until the owner changes them.
 2. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
 3. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
 4. The episode's earlier scripts and their reviews, if any, and the owner's open comments on the page (issues labelled `lane:script` for this episode).

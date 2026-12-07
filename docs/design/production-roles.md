@@ -35,12 +35,12 @@ Most of the chain was decided on 7 December ([episode-pages-and-pipeline](episod
 
 | Layer | Where | Says | Written by |
 |---|---|---|---|
-| Channel voice | The series brief, `docs/` beside [storytelling](../storytelling.md) ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125), not written yet) | Focus on battles and strategy; who carries the story; what to leave out; how much of the sources' disagreement to show; one paragraph in the owner's words as a sample | The owner; anything not his is marked as a proposal |
+| Channel voice | The [series brief](../series-brief.md) ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125), drafted 7 Dec) | Focus on battles and strategy; who carries the story; what to leave out; how much of the sources' disagreement to show; one paragraph in the owner's words as a sample | The owner; anything not his is marked as a proposal |
 | Tones | [storytelling](../storytelling.md#tones) | The kinds of tone (dramatic, explaining, so far) and what each must beware of | Binding, corrected after each video |
 | Episode | A new optional field `tone` on the episode file, one line, only where it differs from the brief | E.g. "dramatic, held back: the Rhône as a siege of water" | Script lane; the size rule makes the change big, so the owner sees every tone line |
 | Part | An optional `tone` on a part of the outline | Where one part turns (the gorge ambush in a dramatic tone inside an explaining episode) | Script lane |
 
-The tone never changes a fact, a number or how sure we are ([storytelling](../storytelling.md#tones)). **Gap:** the series brief does not exist yet. Until it does, the screenwriter works from storytelling.md and the episode's `question`, and says in its pull request that the brief was missing.
+The tone never changes a fact, a number or how sure we are ([storytelling](../storytelling.md#tones)). The brief's lines marked as proposals hold until the owner changes them.
 
 ## The storyboard
 
