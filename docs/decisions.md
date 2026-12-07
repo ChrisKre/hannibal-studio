@@ -2,6 +2,13 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: the order of work, and Research, Harness and Studio app active
+
+| Decision | Why |
+|---|---|
+| **Active lanes are now Research, Harness and Studio app** (owner, 7 Dec). Library, Map and Script pause; the nightly Read routine keeps running | The next three steps need exactly these lanes; Map (style guide #68) and Script (nightly proposals #124) come back at step 4 |
+| **Order of work** (owner, 7 Dec): 1. the outline checker ([#123](https://github.com/ChrisKre/hannibal-studio/issues/123), with [#122](https://github.com/ChrisKre/hannibal-studio/issues/122)), and the book gates #84 to #87 in parallel on the owner's side; 2. the Alps outline ([#28](https://github.com/ChrisKre/hannibal-studio/issues/28)); 3. the episode page ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114)), then page comments ([#115](https://github.com/ChrisKre/hannibal-studio/issues/115)); 4. nightly proposals ([#124](https://github.com/ChrisKre/hannibal-studio/issues/124)), the style guide ([#68](https://github.com/ChrisKre/hannibal-studio/issues/68)), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), the narration voice ([#116](https://github.com/ChrisKre/hannibal-studio/issues/116)). The series brief ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125)) starts when the owner gives its details | The checker first, so new facts (Hoyos after gate #86) reach the outline; the outline before the page, because the page shows it |
+
 ## 7 December 2026: the series outline, and keeping it current
 
 Settled by the owner on [#107](https://github.com/ChrisKre/hannibal-studio/issues/107) and the open topic [#121](https://github.com/ChrisKre/hannibal-studio/issues/121) ([design](design/series-outline.md)). He followed every recommendation on #121. Nothing is built until a story is labelled `ready`: [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) facts linked to events, [#123](https://github.com/ChrisKre/hannibal-studio/issues/123) stale episodes and scripts, [#124](https://github.com/ChrisKre/hannibal-studio/issues/124) nightly proposals, [#125](https://github.com/ChrisKre/hannibal-studio/issues/125) the series brief.
