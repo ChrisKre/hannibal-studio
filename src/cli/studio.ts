@@ -354,6 +354,7 @@ async function libraryPages(args: string[]): Promise<number> {
     console.log(`  without text (maps, plates, blanks): ${r.without_text.join(", ") || "none"}`);
     const list = (xs: number[]): string => `${xs.slice(0, 20).join(", ") || "none"}${xs.length > 20 ? ` … (${xs.length} in all)` : ""}`;
     console.log(`  below the quality line, worst first: ${list(r.low)}`);
+    console.log(`  plan, map or table lines kept apart in fig/: ${list(r.figures)}`);
     if (r.engine) {
       const read = r.pages.filter((p) => p.read === "recognition").length;
       console.log(`  read by text recognition: ${read} pages (${r.engine}); below the confidence line, worst first: ${list(r.low_confidence)}`);

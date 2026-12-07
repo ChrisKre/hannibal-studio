@@ -6,10 +6,11 @@
  * splits of words. Note numbers stay, marked as `[^35]`, so a passage still says where a note was called.
  */
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
 import { engine, LOW_CONFIDENCE, pageText, recognise, stripBrowser } from "./ocr.ts";
-import { pdfPages } from "./pdf.ts";
+import { splitFigures } from "./figures.ts";
+import { type Layout, pageString, pdfLayout } from "./pdf.ts";
 import { type Meta, printedPage, type RegisteredFile, TEXT_PAGE } from "./register.ts";
 
 /** Pages whose share of known words falls below this are listed for a look before facts rest on them. */
@@ -56,6 +57,17 @@ function isPageNumber(line: string, printed: number): boolean {
 
 /** A line at the edge of a page with no letter or digit in it: a speck that recognition read ("¥", "|"). */
 const speck = (line: string): boolean => !/[\p{L}\p{N}]/u.test(line);
+
+/**
+ * The lines that stay in the text whatever their place, because cleaning removes them later and must find them:
+ * the page's first line when it is a running head, and the page number.
+ */
+const keepLine =
+  (layout: Layout, printed: number, heads: Set<string>) =>
+  (text: string, index: number): boolean => {
+    const first = layout.lines.findIndex((l) => l.text.trim());
+    return (index === first && heads.has(headKey(text.trim()))) || isPageNumber(text.trim(), printed);
+  };
 
 /** The author's words of one page: no running head, no page number, words split at line ends joined, note numbers marked. */
 export function cleanPage(raw: string, printed: number, heads: Set<string>): string {
@@ -106,6 +118,8 @@ export interface PageReport {
   low: number[];
   /** Recognised pages below LOW_CONFIDENCE, worst first. */
   low_confidence: number[];
+  /** Printed pages whose plan, map, table or caption lines were taken out of the passage into `fig/p<printed>.txt`. */
+  figures: number[];
   /** Printed pages in the file's ranges without text, even after recognition if asked (maps, plates, blanks): not written. */
   without_text: number[];
 }
@@ -133,29 +147,36 @@ export async function writePages(lib: string, doc: string, options: PageOptions 
   const hash = createHash("sha256").update(readFileSync(abs)).digest("hex");
   if (hash !== file.sha256) throw new Error(`${file.path} has changed since it was registered. Register it again before reading it.`);
 
-  const all = await pdfPages(abs);
+  const layouts = await pdfLayout(abs);
+  const all = layouts.map(pageString);
   const letters = (t: string): number => t.replace(/\s+/g, "").length;
   const inRange = all.map((_, i) => i + 1).filter((n) => printedPage(file, n) !== undefined);
   const recognised = options.ocr
     ? await recognise(abs, file.sha256, inRange.filter((n) => letters(all[n - 1]) < TEXT_PAGE), join(dir, "ocr"), options.progress)
     : new Map();
-  const numbered: { printed: number; pdf: number; raw: string; confidence?: number }[] = [];
+  const numbered: { printed: number; pdf: number; raw: string; layout?: Layout; confidence?: number }[] = [];
   const withoutText: number[] = [];
   for (const n of inRange) {
     const printed = printedPage(file, n)!;
     const r = recognised.get(n);
     const raw = r ? `${stripBrowser(pageText(r))}\n` : all[n - 1];
     if (letters(raw) < TEXT_PAGE) withoutText.push(printed);
-    else numbered.push({ printed, pdf: n, raw, confidence: r ? round(r.confidence) : undefined });
+    else numbered.push({ printed, pdf: n, raw, layout: r ? undefined : layouts[n - 1], confidence: r ? round(r.confidence) : undefined });
   }
   const heads = runningHeads(numbered.map((p) => p.raw));
-  const clean = numbered.map((p) => cleanPage(p.raw, p.printed, heads));
+  // Recognised pages have no sizes to judge by: they stay whole.
+  const split = numbered.map((p) => (p.layout ? splitFigures(p.layout, keepLine(p.layout, p.printed, heads)) : { text: p.raw, figure: "" }));
+  const clean = numbered.map((p, i) => cleanPage(split[i].text, p.printed, heads));
   const q = quality(clean);
 
   mkdirSync(join(dir, "raw"), { recursive: true });
+  mkdirSync(join(dir, "fig"), { recursive: true });
   numbered.forEach((p, i) => {
     writeFileSync(join(dir, "raw", `p${p.printed}.txt`), p.raw);
     writeFileSync(join(dir, `p${p.printed}.txt`), clean[i]);
+    const fig = join(dir, "fig", `p${p.printed}.txt`);
+    if (split[i].figure) writeFileSync(fig, split[i].figure);
+    else rmSync(fig, { force: true });
   });
   const pages = numbered.map((p, i) => ({
     printed: p.printed,
@@ -176,6 +197,7 @@ export async function writePages(lib: string, doc: string, options: PageOptions 
       .filter((p) => p.confidence !== undefined && p.confidence < LOW_CONFIDENCE)
       .sort((a, b) => a.confidence! - b.confidence!)
       .map((p) => p.printed),
+    figures: numbered.filter((_, i) => split[i].figure).map((p) => p.printed),
     without_text: withoutText,
   };
   writeFileSync(join(dir, "pages.json"), `${JSON.stringify(report, null, 1)}\n`);

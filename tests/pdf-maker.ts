@@ -1,7 +1,18 @@
 /** Hand-written PDFs for the library tests: invented words only, no package needed to make them. */
 
-/** A minimal PDF: one page per entry, each line of text set in Helvetica. An empty entry is a page without text. */
-export function makePdf(pages: string[][]): Buffer {
+/** A piece of text set where and as large as given (points from the bottom left), as a plan's label is. */
+export interface Placed {
+  text: string;
+  x: number;
+  y: number;
+  size: number;
+}
+
+/**
+ * A minimal PDF: one page per entry, each line of text set in Helvetica at 10 points, 14 apart from the top, or
+ * where a `Placed` says. An empty entry is a page without text.
+ */
+export function makePdf(pages: (string | Placed)[][]): Buffer {
   const objects: string[] = [];
   const add = (body: string): number => objects.push(body);
   add("<< /Type /Catalog /Pages 2 0 R >>");
@@ -9,7 +20,12 @@ export function makePdf(pages: string[][]): Buffer {
   const font = add("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>");
   const kids: number[] = [];
   for (const lines of pages) {
-    const ops = lines.map((l, i) => `BT /F1 10 Tf 40 ${780 - i * 14} Td (${l.replace(/[()\\]/g, "\\$&")}) Tj ET`).join("\n");
+    const ops = lines
+      .map((l, i) => {
+        const { text, x, y, size } = typeof l === "string" ? { text: l, x: 40, y: 780 - i * 14, size: 10 } : l;
+        return `BT /F1 ${size} Tf ${x} ${y} Td (${text.replace(/[()\\]/g, "\\$&")}) Tj ET`;
+      })
+      .join("\n");
     const content = add(`<< /Length ${Buffer.byteLength(ops)} >>\nstream\n${ops}\nendstream`);
     kids.push(add(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 ${font} 0 R >> >> /Contents ${content} 0 R >>`));
   }

@@ -10,7 +10,9 @@ import { afterEach, test } from "node:test";
 import { pageText, stripBrowser } from "../src/library/ocr.ts";
 import { cleanPage, quality, runningHeads, writePages } from "../src/library/pages.ts";
 import { type BookInfo, register } from "../src/library/register.ts";
-import { makePdf, makeScanPdf } from "./pdf-maker.ts";
+import { splitFigures } from "../src/library/figures.ts";
+import type { Layout } from "../src/library/pdf.ts";
+import { makePdf, makeScanPdf, type Placed } from "./pdf-maker.ts";
 
 const made: string[] = [];
 afterEach(() => {
@@ -134,4 +136,70 @@ test("a scanned book becomes passages through text recognition, with a confidenc
   // A second run takes the cached pages: same report, no new reading.
   const again = await writePages(lib, "ada-scan", { ocr: true });
   assert.deepEqual(again, r);
+});
+
+/** Lines of the text column, each about as wide as the next, as a justified page sets them. */
+const column = (n: number, from = 0): string[] => Array.from({ length: n }, (_, i) => `Line ${String(from + i).padStart(2, "0")}: the Fictians crossed the river Nemo with mules.`);
+
+test("a plan's labels, its caption and a table's cells leave the passage for fig/, the text column stays (#62)", async () => {
+  const lib = temp();
+  const at = (text: string, x: number, y: number, size = 10): Placed => ({ text, x, y, size });
+  const body = column(9);
+  const plan: Placed[] = [
+    at("THE FICTIAN WARS", 40, 800),
+    // The plan: small labels scattered over the top of the page, a caption beside the column, a scale.
+    at("FICTIAN FOOT", 60, 740, 6),
+    at("Nemo camp", 300, 730, 6),
+    at("CAVALRY", 80, 712, 6),
+    at("MULES", 250, 712, 6),
+    at("The Battle of Nemo, 218 BC", 380, 700, 9),
+    // A label as large as the text, but alone in the middle of the column.
+    at("Lake Nemo", 200, 670),
+    at("2 km", 330, 650, 6),
+    // The text: full lines, a paragraph's short last line, an indented first line, more full lines.
+    ...body.slice(0, 4).map((l, i) => at(l, 40, 600 - i * 14)),
+    at("and rested by the lake.", 40, 600 - 4 * 14),
+    ...body.slice(4).map((l, i) => at(l, i ? 40 : 52, 600 - (5 + i) * 14)),
+    // A table: cells at the text's size, wide gaps between them.
+    at("Legion", 40, 400),
+    at("Men", 180, 400),
+    at("Mules", 300, 400),
+    at("First", 40, 386),
+    at("4,200", 180, 386),
+    at("300", 300, 386),
+    at("50", 200, 60),
+  ];
+  // The notes: a whole page set small, with one-line notes, stays whole.
+  const notes: Placed[] = [
+    at("THE FICTIAN WARS", 40, 800),
+    ...[
+      "1 Nemo, see the Fictian chronicle of Ada Invented, book 3, pages 15-35.",
+      "2 Mules, chronicle 4. 12; the count of mules differs in the second copy.",
+      "3 Lake, 5. 1.",
+      "4 The camp by the lake, chronicle 6. 2-7, and the later reading in book 9.",
+      "5 Rivers of the north, chronicle 7. 1-3; the ford is lost in both copies.",
+    ].map((l, i) => at(l, 40, 760 - i * 11, 7)),
+    at("51", 200, 60),
+  ];
+  // A third page with the running head, so that it is known as one and stays for cleaning to remove.
+  writeFileSync(join(lib, "book.pdf"), makePdf([plan, notes, ["THE FICTIAN WARS", ...column(6, 20)]]));
+  const info: BookInfo = { author: "Ada Invented", title: "The Fictian Wars", publisher: "Nowhere Press", year: 2001, language: "en", kind: "modern scholarship", licence: "in copyright", files: [{ path: "book.pdf", printed: [{ pdf: [1, 3], first: 50 }] }] };
+  await register(lib, "ada-plan", info);
+  const r = await writePages(lib, "ada-plan");
+  assert.deepEqual(r.figures, [50]);
+  const passage = readFileSync(join(lib, "ada-plan", "p50.txt"), "utf8");
+  assert.equal(passage, `${[...body.slice(0, 4), "and rested by the lake.", ...body.slice(4)].join("\n")}\n`);
+  const figure = readFileSync(join(lib, "ada-plan", "fig", "p50.txt"), "utf8");
+  assert.doesNotMatch(figure, /FICTIAN WARS|50/);
+  for (const label of ["FICTIAN FOOT", "Nemo camp", "CAVALRY", "MULES", "The Battle of Nemo, 218 BC", "Lake Nemo", "2 km", "Legion", "4,200"]) assert.ok(figure.includes(label), label);
+  // The raw page still holds everything the file said.
+  assert.match(readFileSync(join(lib, "ada-plan", "raw", "p50.txt"), "utf8"), /FICTIAN FOOT[\s\S]*and rested by the lake/);
+  // The notes page is all small type: it is the column, and nothing leaves it.
+  assert.match(readFileSync(join(lib, "ada-plan", "p51.txt"), "utf8"), /^1 Nemo[\s\S]*3 Lake, 5\. 1\.\n[\s\S]*ford is lost in both copies\.\n$/);
+  assert.equal(existsSync(join(lib, "ada-plan", "fig", "p51.txt")), false);
+});
+
+test("a page with no text column to measure keeps all its lines", () => {
+  const page: Layout = { width: 595, height: 842, lines: ["Fictia", "Nemo"].map((t, i) => ({ text: `${t}\n`, words: [{ str: t, x0: 100 + i * 50, x1: 130 + i * 50, y: 500 - i * 30, size: 6 }] })) };
+  assert.deepEqual(splitFigures(page), { text: "Fictia\nNemo\n", figure: "" });
 });
