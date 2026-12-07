@@ -2,6 +2,19 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: the series outline, and keeping it current
+
+Settled by the owner on [#107](https://github.com/ChrisKre/hannibal-studio/issues/107) and the open topic [#121](https://github.com/ChrisKre/hannibal-studio/issues/121) ([design](design/series-outline.md)). He followed every recommendation on #121. Nothing is built until a story is labelled `ready`: [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) facts linked to events, [#123](https://github.com/ChrisKre/hannibal-studio/issues/123) stale episodes and scripts, [#124](https://github.com/ChrisKre/hannibal-studio/issues/124) nightly proposals, [#125](https://github.com/ChrisKre/hannibal-studio/issues/125) the series brief.
+
+| Decision | Why |
+|---|---|
+| **Outline v1 (31 episodes) stands as the working draft** (merged in #120). It is not approved as final: the series question, threads, order and questions stay open on the design page | The owner is happy with it; details come later |
+| **The channel's focus is battles and strategy.** Details follow in the series brief (#125) | The owner's direction for the series |
+| **New facts never rewrite the story silently.** Every new fact is linked to an event; a check marks the episodes and scripts it has not reached; a nightly run turns each mark into a checked proposal (script beats judged by the fact-checker) | The owner wants the guarantee that new facts reach outline, episodes and scripts, with a checker in the process |
+| **Changes to an episode at `outline` that touch only `events` and `gaps` merge themselves.** Questions, titles, order, scripts and every later status wait for the owner | Those changes come from verified facts and cost the owner no review time |
+| **The proposals come from a run of their own, right after the nightly Read run** | Read stays one job; the proposals see the night's facts |
+| **The episode in production and the next three are firm**: a change to them needs the owner's decision. Later episodes stay loose while research fills gaps | His review goes to what is made next |
+
 ## 7 December 2026: episode pages, the visual brief, and the way from script to video
 
 Settled by the owner on the open topic [#110](https://github.com/ChrisKre/hannibal-studio/issues/110) ([design](design/episode-pages-and-pipeline.md)). The owner agreed to the proposal and followed every recommendation. Nothing is built until a story is labelled `ready`: [#112](https://github.com/ChrisKre/hannibal-studio/issues/112) episode files, [#113](https://github.com/ChrisKre/hannibal-studio/issues/113) visual brief, [#114](https://github.com/ChrisKre/hannibal-studio/issues/114) episode page and series overview, [#115](https://github.com/ChrisKre/hannibal-studio/issues/115) comments into issues, [#116](https://github.com/ChrisKre/hannibal-studio/issues/116) narration.
