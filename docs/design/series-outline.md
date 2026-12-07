@@ -317,7 +317,32 @@ About 20 minutes each. Spans are years before Christ, guessed.
 - Gap: Hannibal after 201 (his office at Carthage, his flight to Antiochus): no facts yet
 - Note: Epilogue, after the war. Polybius 3.11 has the oath told to Antiochus, so this episode can close the frame.
 
-## Questions for the owner
+## Keeping the outline current (open, #121)
+
+Raised by the owner on 7 December 2026: an easy way to update the outline, and the guarantee that newly parsed facts reach the outline, the episodes and the scripts, with a checker in the process. Discussion [#121](https://github.com/ChrisKre/hannibal-studio/issues/121); nothing is built or decided.
+
+**The owner's direction so far:** the channel's focus is **battles and strategy** (no details yet); outline v1 stays as it is for now.
+
+**The guarantee proposed:** no new fact is missed, and nothing is rewritten silently. Every change a new fact causes reaches the owner as a ready, checked proposal.
+
+| Step | What happens | Story |
+|---|---|---|
+| 1 | The Read run links each new fact to an event, or proposes a new event | [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) |
+| 2 | The index finds the episodes and scripts that tell that event (`npm run uses` does this for facts today) | built |
+| 3 | A check marks those episodes and scripts as stale until a pull request handles them | [#123](https://github.com/ChrisKre/hannibal-studio/issues/123) |
+| 4 | A nightly run makes one proposal per stale episode, by status: `outline` gets its events and gaps updated, or a split or merge suggested; `draft` gets a new or changed beat, judged by the fact-checker; `locked` and `published` get a correction warning (built) | [#124](https://github.com/ChrisKre/hannibal-studio/issues/124) |
+| 5 | Everything is checked against a series brief in the owner's words | [#125](https://github.com/ChrisKre/hannibal-studio/issues/125) |
+
+**How the owner updates it:** a comment on the outline page or on an episode page (turned into an issue by the Read run, as decided for #115), or a sentence in a thread. Either becomes a pull request.
+
+**How it becomes final, proposed:** the owner approves the series question, the threads, and the order and questions of all episodes; the episode in production and the next two or three are firm (a change needs his decision); later episodes stay loose while research fills gaps.
+
+**Questions for the owner** (on #121):
+1. May changes to episodes at `outline` that touch only `events` and `gaps` merge themselves? Questions, titles, order and scripts always wait for him.
+2. Which run makes the proposals: a step in the nightly Read run, or a run of its own after it?
+3. How many episodes after the one in production are firm?
+
+## Questions for the owner (outline v1)
 
 1. **The series question**: keep "Wie konnte Rom fast jede Schlacht verlieren und trotzdem den Krieg gewinnen?", or another?
 2. **Thin episodes**: 10 (Der Weg nach Cannae), 13 (Philipp) and 27 (Numidiens Könige) have one event each so far. Merge them into their neighbours (28 episodes), or keep them and research more?
