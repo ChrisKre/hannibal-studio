@@ -1,0 +1,134 @@
+{
+  "about": "A close stage for the crossing of the Rhône in the pilot. WHERE THE CROSSING WAS IS NOT KNOWN: this stage sits where the studio's own reckoning from Polybius's distances puts it, and every step of that reckoning is a choice written in `marks`. Every number here is a choice, not a measurement; the build records what came out in rhone-crossing.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 4.72,
+    "lat0": 43.89,
+    "k0": 1,
+    "why": "Conformal, centred on the stage: the scale error is under 0.003 % on the stage."
+  },
+  "stage": {
+    "west": -48000,
+    "east": 48000,
+    "south": -27000,
+    "north": 27000,
+    "cell": 20,
+    "why": "96 by 54 km, 16:9, about 43.65 to 44.13 N: it holds the reckoned stretch of the crossing with half a day's march either way, and the reckoned stretch of Hanno's crossing 200 stades upstream, with some 7 km to spare north and south. The cell of 20 m keeps a view sharp down to about 20 m a unit, a picture some 25 km wide."
+  },
+  "water": {
+    "west": -198000,
+    "east": 300000,
+    "south": -90000,
+    "north": 448800,
+    "cell": 120,
+    "riverKm2": 150,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 3000
+    },
+    "tiles": [
+      "N43_00_E002_00",
+      "N43_00_E003_00",
+      "N43_00_E004_00",
+      "N43_00_E005_00",
+      "N43_00_E006_00",
+      "N43_00_E007_00",
+      "N43_00_E008_00",
+      "N44_00_E002_00",
+      "N44_00_E003_00",
+      "N44_00_E004_00",
+      "N44_00_E005_00",
+      "N44_00_E006_00",
+      "N44_00_E007_00",
+      "N44_00_E008_00",
+      "N45_00_E002_00",
+      "N45_00_E003_00",
+      "N45_00_E004_00",
+      "N45_00_E005_00",
+      "N45_00_E006_00",
+      "N45_00_E007_00",
+      "N45_00_E008_00",
+      "N46_00_E002_00",
+      "N46_00_E003_00",
+      "N46_00_E004_00",
+      "N46_00_E005_00",
+      "N46_00_E006_00",
+      "N46_00_E007_00",
+      "N46_00_E008_00",
+      "N47_00_E002_00",
+      "N47_00_E003_00",
+      "N47_00_E004_00",
+      "N47_00_E005_00",
+      "N47_00_E006_00",
+      "N47_00_E007_00",
+      "N47_00_E008_00"
+    ],
+    "thin": 3,
+    "why": "As on the Rhône stage: water is computed at 120 m over the 35 tiles of the Rhône's catchment (thinned to their 3 by 3 block means), so the river arrives with all its land above. The drawn line is therefore coarse beside the 20 m ground: it shows where water would run over today's surface, within about a cell, not the banks. Rivers are drawn from 150 km²; on flat land only from 3,000 km², which here means the Rhône and the Durance."
+  },
+  "tiles": [
+    "N43_00_E004_00",
+    "N43_00_E005_00",
+    "N44_00_E004_00",
+    "N44_00_E005_00"
+  ],
+  "marks": [
+    {
+      "id": "crossing",
+      "label": "gerechnet: 4 Tagesmärsche vom Meer (Polybios) · kein Ort überliefert",
+      "lon": 4.64,
+      "lat": 43.7747,
+      "grade": "reckoned",
+      "why": "Reckoned by the studio, not handed down: no ancient writer and no book in the library names the place. Steps: (1) Polybius puts the crossing 'about four days' march from the sea' where the river ran in one stream (fact rhone-crossing-place). (2) A day's march is taken as 80 stades: Polybius's own rate a little later, ten days and 800 stades along the river (fact river-not-named). Choice: that the rate of that stretch holds here. (3) A stade is taken as 185 m, an eighth of a Roman mile of 1,480 m: Polybius says the Romans marked the road every eight stades (fact polybius-march-distances). Choices: that those marks stood a Roman mile apart, the length of that mile, and that his stade is the same everywhere; scholars differ by a few per cent. (4) 320 stades are 59.2 km, measured up the river as the Rhône stage draws it from where it reaches today's sea (`npm run map -- upriver rhone 59.2`). Choices: today's coast and today's river; on the flat delta the drawn line is not the real course, and the coast lay farther north in 218 BC (so one of the library's books says; not yet a fact), which would move the place upstream. The point lies above today's fork of the river at Arles, which fits 'one stream' but proves nothing."
+    },
+    {
+      "id": "crossing-south",
+      "label": "3½ Tagesmärsche",
+      "lon": 4.6131,
+      "lat": 43.7153,
+      "grade": "reckoned",
+      "why": "The same reckoning with half a day less (280 stades, 51.8 km): the lower end of the stretch shown for 'about' four days. Choice: half a day either way; the true uncertainty is larger and unknown."
+    },
+    {
+      "id": "crossing-north",
+      "label": "4½ Tagesmärsche",
+      "lon": 4.6256,
+      "lat": 43.8301,
+      "grade": "reckoned",
+      "why": "The same reckoning with half a day more (360 stades, 66.6 km): the upper end of the stretch."
+    },
+    {
+      "id": "hanno",
+      "label": "gerechnet: 200 Stadien flussauf (Polybios) · Hannos Übergang",
+      "lon": 4.8202,
+      "lat": 44.005,
+      "grade": "reckoned",
+      "why": "Reckoned by the studio, not handed down: no ancient writer and no book in the library names the place. Polybius has Hanno go 200 stades upstream to where an island divides the river; Livy says about 25 miles (fact hanno-crosses-at-an-island). 200 stades at 185 m are 37 km, measured up the drawn river from the reckoned crossing: 96.2 km from the sea. It inherits every choice of the crossing's reckoning. No island is marked: today's river says nothing of the islands of 218 BC."
+    }
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 96000
+    },
+    "crossing": {
+      "x": -5500,
+      "y": -12900,
+      "width": 30000
+    },
+    "hanno": {
+      "x": 7500,
+      "y": 12700,
+      "width": 30000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 2500,
+    "why": "Light from the north-west, as on the other stages. top is above the highest ground of the stage (Mont Ventoux lies just outside; the stage stays below about 1,300 m)."
+  }
+}

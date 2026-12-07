@@ -113,6 +113,27 @@ async function main(): Promise<void> {
       texture(ctx);
       if (shot.notes) notes(ctx, data, view, scale, shot.notes === "full");
     }
+    // The stage's marks, for the owner: a dashed ring and the label, which says that the place is reckoned or chosen.
+    for (const k of data.stage.marks ?? []) {
+      const [x, y] = [((k.x - view.x) / view.mpu) * scale + W / 2, ((view.y - k.y) / view.mpu) * scale + H / 2];
+      if (x < 0 || y < 0 || x > W || y > H) continue;
+      ctx.save();
+      ctx.setLineDash([5 * scale, 4 * scale]);
+      ctx.lineWidth = 2 * scale;
+      ctx.strokeStyle = painted ? "#fbf6e8" : "#321911";
+      ctx.beginPath();
+      ctx.arc(x, y, 11 * scale, 0, 2 * Math.PI);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.font = `italic ${13 * scale}px Georgia, serif`;
+      ctx.lineWidth = 4 * scale;
+      ctx.lineJoin = "round";
+      ctx.strokeStyle = painted ? "rgba(30, 18, 8, 0.8)" : "rgba(240, 222, 178, 0.9)";
+      ctx.fillStyle = painted ? "#fbf6e8" : "#321911";
+      ctx.strokeText(k.label, x + 16 * scale, y + 4 * scale);
+      ctx.fillText(k.label, x + 16 * scale, y + 4 * scale);
+      ctx.restore();
+    }
     credit(ctx, scale);
     const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
     await fetch(`/out/${name}${painted ? `-painted${light ? `-${light}` : ""}` : ""}.png`, { method: "POST", body: blob });

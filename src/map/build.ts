@@ -26,7 +26,8 @@ export interface Box {
 export interface StageConfig {
   projection: Projection;
   stage: Box;
-  water: Box & { riverKm2: number; plain: { radius: number; relief: number; km2: number } };
+  /** `tiles` and `thin` here give the water grid tiles of its own: a close stage keeps full detail and still gets rivers from their whole catchment. */
+  water: Box & { riverKm2: number; plain: { radius: number; relief: number; km2: number }; tiles?: string[]; thin?: number };
   tiles: string[];
   /** Tiles are read at every `thin`-th pixel's block mean (an odd number), for stages too wide to hold at full detail. */
   thin?: number;
@@ -34,6 +35,11 @@ export interface StageConfig {
   saddle?: { start: string; radius: number; minDepth: number };
   /** Views for `npm run map -- stills`: centre in stage metres and the picture's width in metres. */
   shots?: Record<string, { x: number; y: number; width: number }>;
+  /**
+   * Places the studio marks on the stage without a source naming them: reckoned from distances, or chosen. Each says
+   * how it was arrived at; the stills show them with their label, a film only as a scene decides.
+   */
+  marks?: { id: string; label: string; lon: number; lat: number; grade: "reckoned" | "chosen"; why: string }[];
   relief: { azimuth: number; altitude: number; flat: number; top: number };
 }
 
@@ -233,7 +239,7 @@ export interface Built {
 }
 
 /** Everything but reading and writing files, so tests can run it on invented heights. */
-export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; lat: number; ele?: number }): Built {
+export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; lat: number; ele?: number }, waterTiles: Mosaic = m): Built {
   const p = cfg.projection;
   const clock: Record<string, number> = {};
   let t = performance.now();
@@ -245,7 +251,7 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; la
 
   // Water first, on the large grid.
   const wg = new Grid(cfg.water);
-  const wr = resample(m, wg, p);
+  const wr = resample(waterTiles, wg, p);
   lap("resample water grid");
   const cellKm2 = (cfg.water.cell * cfg.water.cell) / 1e6;
   const f = flow(wr.z, wg.w, wg.h, cellKm2);
@@ -389,6 +395,14 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; la
     heights: { min: round(lo, 1), max: round(hi, 1) },
     saddle: candidates[0] ?? null,
     ...(cfg.shots ? { shots: cfg.shots } : {}),
+    ...(cfg.marks
+      ? {
+          marks: cfg.marks.map((k) => {
+            const [x, y] = forward(p, k.lon, k.lat);
+            return { id: k.id, label: k.label, grade: k.grade, x: Math.round(x), y: Math.round(y) };
+          }),
+        }
+      : {}),
   };
   const riversJson = JSON.stringify({ km2Min: cfg.water.riverKm2, lines: riverLines });
   const stageJson = `${JSON.stringify(stage, null, 2)}\n`;
@@ -443,7 +457,9 @@ export function buildStage(root: string, name: string): string[] {
   const t1 = performance.now();
   const m = cfg.thin && cfg.thin > 1 ? mosaicThin(cfg.tiles.length, (i) => tileOf(cfg.tiles[i]!), cfg.thin) : mosaic(tiles);
   const t2 = performance.now();
-  const built = buildFrom(cfg, m, start);
+  const wt = cfg.water.tiles;
+  const waterTiles = wt ? mosaicThin(wt.length, (i) => tileOf(wt[i]!), cfg.water.thin ?? 1) : m;
+  const built = buildFrom(cfg, m, start, waterTiles);
   const out = join(root, "data", "cache", "map", name);
   mkdirSync(out, { recursive: true });
   for (const [file, data] of Object.entries(built.outputs)) writeFileSync(join(out, file), data);
