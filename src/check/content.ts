@@ -8,6 +8,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { checkDocs } from "./docs.ts";
+import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
 export type Level = "error" | "warning";
 export interface Issue {
@@ -453,6 +454,15 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Verdict>("verdicts", (id, v) => checkVerdict(p, id, v));
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
   each<Review>("reviews", (id, r) => checkReview(p, id, r));
+  each<Reading>("reading", (id, r) => checkReading(p, id, r));
+  if (!wanted || wanted.includes("content/queue.json")) {
+    try {
+      const q = readQueue(root);
+      if (q) out.push(...checkQueue(p, q));
+    } catch (e) {
+      out.push({ level: "error", where: "queue", text: `is not valid JSON: ${(e as Error).message}` });
+    }
+  }
   // Every free document says where it came from and who allows what.
   const free = join(root, "library", "free");
   if (existsSync(free) && (!wanted || wanted.some((w) => w.startsWith("library/")))) {

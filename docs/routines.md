@@ -41,11 +41,11 @@ A run adds at most about 30 facts, so that the verifier's work stays readable.
 Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)). Replaces Grow when switched on, which waits for #81, #82 and a test that a scheduled run can read the library (#88).
 
 1. Read [AGENTS.md](../AGENTS.md). **Stop** if the library cannot be read, its manifest does not match, or the last Read pull request is still open.
-2. Take the first unread entries of the queue (`now`, then `next`, then `background`; background only while the other two are empty), from books whose gate is approved.
+2. `npm run queue`: read the passages it lists, in its order. For a **blocked free passage** (an ancient text the library lacks), bring it in first with the `research` skill, as Grow did; that counts towards the run. A blocked book (gate not approved) is skipped.
 3. For each page: read its endnotes first. What only retells an ancient passage already in the library is recorded as covered, not written again; a missing ancient passage goes into the queue. Write the historian's own views as his reading, naming the ancient passage where the note gives it. Look for an existing fact before writing one: the same claim from another source is added to it, a different one becomes a rival.
 4. **Hooks say only what the passages say.** At most about 30 facts.
 5. `npm run compare`, then Verify on them, as below. The run **stops** if more than one in five **claims** (not hooks) is `partly` or `unsupported` after the fix.
-6. Update the reading log. `npm run check` and `npm test` with the library; paste the check's output into the pull request, whose body is the daily digest: pages read, facts added, rivals, withdrawn, rejections by book, coverage, what is next.
+6. Write each passage read into `content/reading/DOC.json` (date, hash, facts, covered, a note with its endnotes), and the supporting words of book facts into `HANNIBAL_LIBRARY/words/` ([content](content.md#reading-log-contentreadingdocjson)). `npm run check` and `npm test` with the library; paste the check's output into the pull request, whose body is the daily digest: pages read, facts added, rivals, withdrawn, rejections by book, coverage, what is next.
 
 ## Build: twice a week (defined, not switched on)
 

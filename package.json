@@ -8,6 +8,7 @@
   "scripts": {
     "check": "node src/cli/studio.ts check",
     "status": "node src/cli/studio.ts status",
+    "queue": "node src/cli/studio.ts queue",
     "compare": "node src/cli/studio.ts compare",
     "packet": "node src/cli/studio.ts packet",
     "verdict": "node src/cli/studio.ts verdict",

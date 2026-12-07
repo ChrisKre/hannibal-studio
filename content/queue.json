@@ -1,0 +1,50 @@
+{
+  "readable": {
+    "goldsworthy-punic-wars-2000": "#26"
+  },
+  "entries": [
+    {
+      "tier": "now",
+      "document": "polybius-paton",
+      "passages": [
+        "3.33",
+        "3.34",
+        "3.35",
+        "3.39",
+        "3.40",
+        "3.41",
+        "3.42",
+        "3.43",
+        "3.44",
+        "3.45",
+        "3.46",
+        "3.47",
+        "3.48",
+        "3.49",
+        "3.57",
+        "3.58",
+        "3.59",
+        "3.60"
+      ],
+      "campaign": "hannibal",
+      "video": "2 Alps video",
+      "why": "The ancient account around the passages already in the library (3.50-56); 3.49 is the source behind Braneus (Goldsworthy note 38)"
+    },
+    {
+      "tier": "now",
+      "document": "goldsworthy-punic-wars-2000",
+      "passages": "p158-p170",
+      "campaign": "hannibal",
+      "video": "2 Alps video",
+      "why": "From New Carthage over the Pyrenees, the Rhone and the Alps to the Po; Goldsworthy chapter 6 and the start of 7"
+    },
+    {
+      "tier": "next",
+      "document": "goldsworthy-punic-wars-2000",
+      "passages": "p190-p214",
+      "campaign": "hannibal",
+      "video": "3 Cannae",
+      "why": "Cannae and the year before it; to be narrowed when the Cannae outline exists"
+    }
+  ]
+}

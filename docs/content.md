@@ -52,6 +52,40 @@ One claim.
 
 The hash covers the claim, each source's id and words, and each passage's full text. Change any of them and `compared` lapses, which is an error until the fact is compared again or set back.
 
+## Queue: `content/queue.json`
+
+What the Read routine reads, in the owner's order ([routines](routines.md#read-daily-decided-not-switched-on)). The owner writes it, or a pull request he asked for.
+
+```json
+{
+  "readable": { "goldsworthy-punic-wars-2000": "#26" },
+  "entries": [
+    { "tier": "now", "document": "polybius-paton", "passages": ["3.49"], "campaign": "hannibal", "video": "2 Alps video", "why": "…" },
+    { "tier": "now", "document": "goldsworthy-punic-wars-2000", "passages": "p158-p170", "campaign": "hannibal", "video": "2 Alps video", "why": "…" }
+  ]
+}
+```
+
+| Rule | Checked |
+|---|---|
+| `readable` names the owner's books whose gate is approved, each with its gate issue. Free documents need none | Names must be registered books |
+| Each entry has a `tier` (`now`, `next`, `background`), a `document`, and `passages`: a list of passage names or one range of printed pages, `"p158-p170"` | yes |
+| `npm run queue` lists the next passages: `now`, then `next`; `background` entries, then every unread passage of every readable book, only while `now` and `next` have nothing left. A passage missing from the library, or from a book not in `readable`, is listed as blocked with the reason | |
+
+## Reading log: `content/reading/DOC.json`
+
+What the Read routine has read of one document. Only the routine writes it. No words of a book.
+
+```json
+{ "document": "goldsworthy-punic-wars-2000",
+  "passages": { "p164": { "date": "2026-12-06", "hash": "…", "facts": ["goldsworthy-no-missiles"], "covered": ["town-taken"], "note": "Endnote 39: Polybius 3.50.1-51.13" } } }
+```
+
+| Rule | Checked |
+|---|---|
+| Each passage read has a `date`, the `hash` (sha256) of its text when read, the `facts` written from it and the facts that already `covered` it | Dates and fact ids |
+| A passage whose text has changed since (a better text recognition) counts as unread again | A warning, where the text is |
+
 ## Checks: `content/checks/ID.json`
 
 Written only by the owner's `npm run sign -- ID`, never by hand or by an assistant.
