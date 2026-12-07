@@ -29,6 +29,7 @@ const BIG_PATHS: [RegExp, string][] = [
   [/^src\/check\//, "the checks and guards"],
   [/^package(-lock)?\.json$/, "commands or dependencies"],
   [/^content\/(scripts|scenes|checks)\//, "what viewers hear and see, or the owner's checks"],
+  [/^content\/episodes\//, "an episode's status: locked and published are the owner's"],
   [/(^|\/)(style|moods)\.ts$/, "the approved map look and moods"],
 ];
 

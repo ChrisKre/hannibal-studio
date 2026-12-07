@@ -129,7 +129,7 @@ A query index is built from the files on every run, in memory. It is never edite
 | `npm run find -- --who allobroges`, `--topic supply` | The same, by person, people or unit, or by topic |
 | `npm run timeline -- --campaign alps --day 1-9` | Events in story order, one line each: `after`/`before` first, then date, the whole before its parts, then day. `--campaign` also matches events `part_of` an event of that id |
 | `npm run timeline -- --from 218-09 --to 218-12` | Events whose date overlaps the span (years before Christ) |
-| `npm run uses -- town-taken` | Which events, entities and script beats name a fact, so that a change to it can be followed |
+| `npm run uses -- town-taken` | Which events, entities, script beats and episodes name a fact, so that a change to it can be followed; published episodes first, by the facts they listed at release |
 
 ## Queue: `content/queue.json`
 
@@ -223,6 +223,42 @@ Written only by `npm run review FILE`, from the fact-checker's report on one scr
 - Sentences are split after `.`, `!`, `?` or `…` before a capital letter. Every sentence must be judged, or the report is refused. The script is found by its hash.
 - The hash covers every beat's id, sentences and `without_fact`, and the sources and passages behind its facts. If any changes, the review lapses (a warning).
 - `unsupported` is an error until the sentence changes. `partly` is a warning.
+
+## Episodes: `content/episodes/ID.json`
+
+One video, with its status (decided 7 December 2026 on [#110](https://github.com/ChrisKre/hannibal-studio/issues/110), [design](design/episode-pages-and-pipeline.md); built in #112). The status lives here, not on the script: an episode has one status, even with several script drafts. The fields below are what the check needs; the series outline ([#107](https://github.com/ChrisKre/hannibal-studio/issues/107)) may add more, such as files for threads.
+
+```json
+{
+  "number": 4,
+  "title": "Über die Alpen",
+  "span": { "from": "218-10", "to": "218-11" },
+  "question": "How did an army with elephants cross the Alps before winter?",
+  "events": ["rhone-crossing", "alps-into-the-plain"],
+  "threads": ["elephants", "scipio-learns"],
+  "script": "alpen-a",
+  "brief": "alpen-a",
+  "scene": "alpen-a",
+  "status": "draft",
+  "sample": ["…"],
+  "published": { "date": "2027-01-31", "url": "https://…", "facts": ["…"] }
+}
+```
+
+| Status | Means | Checked |
+|---|---|---|
+| `outline` | A span, a question and its events; no script yet | `number` (unique, from 0), `title`, `span` (years before Christ, as for events), `question`. `events`, `script`, `brief` and `scene` must exist where named; `threads` are words until #107 |
+| `draft` | A script exists. Facts may be unverified, beats missing: the video can be built, every frame marked DRAFT (and TEST where invented) | `script` names a script. A warning when the checks allow `review` |
+| `review` | The fact-checker has judged every sentence of the script as it is now; none is `unsupported` | The review is current and has no `unsupported` sentence |
+| `locked` | The owner approved the script, every questionable fact and the sample. A change to the script lapses its review, which is an error until it is `review` again | All of `review`; every **questionable** fact the script and scene name is `checked`; `sample` lists at least 10 of the other facts they name (all of them, if fewer), each `checked` |
+| `published` | The video is online | `published.date`, `published.url` (https) and `published.facts`: every fact the video used, frozen at release |
+
+- **Questionable facts** ([decisions](decisions.md), 6 December 2026): a rival (`disputed_by`); one modern book alone (every source is the same one of the owner's books); the verifier ever found it `partly` or `unsupported` (`npm run verdict` keeps `"doubted": true` on the verdict once it has); a source page read by text recognition (from the book's `pages.json`, where the library is). Interpretations are not marked in the format yet ([#46](https://github.com/ChrisKre/hannibal-studio/issues/46)), so they are not found.
+- **The facts an episode uses** are those its script's beats name and those its scene names anywhere under a `facts` key.
+- **Where the private library is not** (GitHub's checks), facts from the owner's books cannot be judged for `locked`: a warning, as for their checks.
+- **Who moves it:** the Script lane up to `review`; `locked` and `published` only the owner. The size rule makes every change in `content/episodes/` big, so a status change waits for him.
+- **After release:** a published episode is found by `npm run uses` through `published.facts`. A fact it used that has changed since the owner signed it, or no longer exists, is a warning on the episode: does the video need a correction note?
+- `npm run status` lists the episodes in order, with their status and what each still needs for the next one.
 
 ## Scenes: `content/scenes/ID.json`
 

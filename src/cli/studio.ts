@@ -19,6 +19,7 @@ import { preview } from "../scene/preview.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
+import { type Episode, episodeNeeds } from "../check/episodes.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -74,6 +75,16 @@ function status(): number {
       const current = r && r.hash === scriptHash(p, p.read<Script>("scripts", id)!);
       const n = (v: string) => r!.sentences.filter((x) => x.verdict === v).length;
       console.log(`  ${id}: ${!r ? "not reviewed by the fact-checker" : !current ? "review has lapsed" : `reviewed, ${n("supported")} sentences supported, ${n("partly")} partly, ${n("unsupported")} unsupported`}`);
+    }
+  }
+  const episodes = p.ids("episodes");
+  if (episodes.length) {
+    console.log(`\nEpisodes:`);
+    for (const id of episodes.sort((a, b) => (p.read<Episode>("episodes", a)!.number ?? 0) - (p.read<Episode>("episodes", b)!.number ?? 0))) {
+      const e = p.read<Episode>("episodes", id)!;
+      const { next, needs } = episodeNeeds(p, e);
+      const what = !next ? "" : needs.length ? `; for ${next} it needs ${needs.join("; ")}` : next === "review" ? "; ready for review" : `; ready for ${next}, which the owner approves`;
+      console.log(`  ${String(e.number).padStart(2)} ${id} (${e.title}): ${e.status}${what}`);
     }
   }
   const missing = p.ids("sources").filter((id) => p.passageText(id) === undefined);
@@ -195,7 +206,10 @@ function verdict(file: string | undefined): number {
       code = 1;
       continue;
     }
-    const out = { fact: v.fact, hash: v.hash, verdict: v.verdict, reason: v.reason.trim(), by: "fact-verifier", date: new Date().toISOString().slice(0, 10) };
+    // A fact the verifier ever doubted stays questionable after a later "supported" (decided 6 December 2026).
+    const before = p.read<{ verdict?: string; doubted?: boolean }>("verdicts", v.fact);
+    const doubted = !!before && (before.doubted === true || (before.verdict !== undefined && before.verdict !== "supported"));
+    const out = { fact: v.fact, hash: v.hash, verdict: v.verdict, reason: v.reason.trim(), by: "fact-verifier", date: new Date().toISOString().slice(0, 10), ...(doubted ? { doubted: true } : {}) };
     writeFileSync(join(ROOT, "content", "verdicts", `${v.fact}.json`), `${JSON.stringify(out, null, 2)}\n`);
     console.log(`${v.fact}: ${v.verdict}`);
   }

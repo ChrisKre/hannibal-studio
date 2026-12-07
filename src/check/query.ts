@@ -7,6 +7,7 @@
  *   uses FACT [--json]
  */
 import { type Beat, type Fact, Project, type Script } from "./content.ts";
+import { type Episode, episodeFacts } from "./episodes.ts";
 import { dateKey, dateSpan, daySpan, type Entity, entityFactId, type Event, eventFacts, eventVerdictOf, parseDate, readSite } from "./context.ts";
 
 export interface Query {
@@ -29,6 +30,8 @@ export class Index {
   readonly eventsOf = new Map<string, { event: string; as: "tells" | "where.from" | "when.from" }[]>();
   readonly entitiesOf = new Map<string, { entity: string; as: "fact" | "identification" }[]>();
   readonly beatsOf = new Map<string, { script: string; beat: string }[]>();
+  /** Fact → the episodes that use it. A published episode by the facts it listed at release, so a later change finds it. */
+  readonly episodesOf = new Map<string, { episode: string; status: string; published?: string }[]>();
 
   constructor(root: string) {
     this.p = new Project(root);
@@ -50,6 +53,11 @@ export class Index {
       for (const x of en.identified_as ?? []) add(this.entitiesOf, x.fact, { entity: id, as: "identification" as const });
     }
     for (const id of this.p.ids("scripts")) for (const b of this.p.read<Script>("scripts", id)!.beats ?? []) for (const f of (b as Beat).facts ?? []) add(this.beatsOf, f, { script: id, beat: b.id });
+    for (const id of this.p.ids("episodes")) {
+      const e = this.p.read<Episode>("episodes", id)!;
+      const pub = e.status === "published" && Array.isArray(e.published?.facts) ? e.published.facts : undefined;
+      for (const f of new Set([...(pub ?? []), ...episodeFacts(this.p, e)])) add(this.episodesOf, f, { episode: id, status: String(e.status), ...(pub ? { published: e.published!.date } : {}) });
+    }
     this.order = this.sort();
   }
 
@@ -166,9 +174,10 @@ export class Index {
     });
   }
 
-  /** Everything that names a fact: events, entities, and the beats of scripts. */
+  /** Everything that names a fact: events, entities, the beats of scripts, and episodes (published ones first). */
   uses(fact: string) {
-    return { fact, state: this.factState(fact), events: this.eventsOf.get(fact) ?? [], entities: this.entitiesOf.get(fact) ?? [], scripts: this.beatsOf.get(fact) ?? [] };
+    const episodes = [...(this.episodesOf.get(fact) ?? [])].sort((a, b) => Number(!a.published) - Number(!b.published));
+    return { fact, state: this.factState(fact), events: this.eventsOf.get(fact) ?? [], entities: this.entitiesOf.get(fact) ?? [], scripts: this.beatsOf.get(fact) ?? [], episodes };
   }
 }
 
@@ -288,7 +297,8 @@ export function uses(root: string, args: string[]): number {
     for (const e of u.events) console.log(`  event   ${e.event}${e.as === "tells" ? "" : ` (${e.as})`}`);
     for (const e of u.entities) console.log(`  entity  ${e.entity}${e.as === "fact" ? "" : ` (${e.as})`}`);
     for (const s of u.scripts) console.log(`  script  ${s.script} / ${s.beat}`);
-    if (!u.events.length && !u.entities.length && !u.scripts.length) console.log("  named nowhere yet");
+    for (const e of u.episodes) console.log(`  episode ${e.episode} (${e.published ? `published ${e.published}: a change needs a correction note` : e.status})`);
+    if (!u.events.length && !u.entities.length && !u.scripts.length && !u.episodes.length) console.log("  named nowhere yet");
   }
   return 0;
 }
