@@ -61,6 +61,43 @@ An event, for discussion:
 - **Contested dates and places are rivals**, as facts are today: Polybius and Livy may count the days differently; both stay, linked, and the video says so where it matters.
 - **Order** (`after`, `before`, `part_of`) is what lets a writer walk the story: the ambush, the town, the rest day, the false envoys on day 4, the gorge, the summit.
 
+## Facts about people and places (added 7 December)
+
+The owner asked whether facts about people or places, such as a place's coordinates, need to be treated differently. Yes: not every fact is about an event. Three kinds of thing need three homes.
+
+| What | Example | Home | How it is checked |
+|---|---|---|---|
+| **Something that happened** | The town is taken | An **event**, holding the facts of each source | Facts by the verifier; date and place as in the event |
+| **Something that was true for a while** | The Allobroges held the land along the river; Hannibal was about 29; Saguntum was Rome's friend in 219 | A fact whose **subject is an entity**, with the time it holds (`from`, `to`, or the event it was true at) | Like any fact: passage and words |
+| **Where something is today** | Coordinates of Cartagena, the Col Clapier, Grenoble | **Data on the entity**, not a fact: a gazetteer or our own map, with its provenance, like the heights in [provenance](../../data/provenance.json) | Hash and licence, like map data |
+
+The step between the last two is the one that matters: **identifying an ancient place with a spot on today's map is a claim, and usually a modern one.** New Carthage is Cartagena (certain, the city never moved); the "Island" is the land between the Rhône and probably the Isère (Polybius gives no name, `river-not-named`); the Allobroges' town is perhaps Grenoble (Hoyos, and only on his route). So an entity holds:
+
+```json
+{
+  "id": "allobrogian-town",
+  "kind": "place",
+  "names": { "polybius": "the town the enemy had issued from", "livy": "castellum, caput eius regionis" },
+  "identified_as": [
+    { "site": "grenoble", "by": "hoyos-mastering-the-west-2015 c7.3", "sure": "guessed", "route": "isere" }
+  ],
+  "facts": ["allobroges-hold-the-road", "town-taken"]
+}
+```
+
+and the site holds the coordinates:
+
+```json
+{ "id": "grenoble", "point": [5.724, 45.188], "from": "gazetteer, id and licence recorded" }
+```
+
+- **Identifications are facts of their own** (`kind: "place"`), with sources: an ancient description, a modern historian, an excavation. `sure` is `certain`, `likely`, `guessed` or `disputed` (rivals, as for facts). The map draws a place firmly only when it is `certain`; the others are drawn as the reading of the route shown.
+- **Coordinates are never cited to an ancient writer.** They come from the site, which comes from a gazetteer such as Pleiades (named in [routes](../routes.md#datasets-that-could-help); licence to be checked) or from our own map, with provenance.
+- **Places are not always points.** A people's land is a vague area, a pass is a line, a river may have moved since 218 BC. An entity can carry a point, a line or an area, each marked how sure it is.
+- **People change over time.** Age, office, command, allegiance: each is a fact with the time it holds. Peoples change sides (the Allobroges hostile, the Insubres allied), which the map's colours depend on.
+- **Units and numbers** (the army, the elephants, the Numidian horse) are entities whose counts are facts at a time, with rivals where sources differ (Polybius 3.56 and Livy 21.38 on the army that reached Italy).
+- **Today's `kind`** (`place`, `person`, `number`) says what sort of statement a fact is; the subject (event or entity) says what it is about. Both stay.
+
 ## How the screenwriter would use it
 
 1. **Outline from events, not facts.** The Alps outline (#28) becomes a list of events in order; each beat names an event and picks the facts it tells.
@@ -90,3 +127,4 @@ An event, for discussion:
 2. The Read routine until this is decided: keep running, or pause?
 3. Should the verifier judge places and times, or only claims?
 4. Which first: the Alps event skeleton (then #28 outline builds on it), or `topics` alone (#58) first?
+5. Identifications of places as facts with `sure`, and coordinates as data from a gazetteer, as in "Facts about people and places"?
