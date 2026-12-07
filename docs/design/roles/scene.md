@@ -1,11 +1,11 @@
 ---
 name: scene
-description: DRAFT, not loaded. The scene designer of the Hannibal studio — owns an episode's storyboard (the visual brief) and its final picture: camera, counters, standards, routes, effects, pop-ups, words on screen, light and moods, each resting on facts or marked. Drafts storyboard iterations with stills for the owner, then builds the scene from the approved version. Use when an episode's script is a draft and its storyboard is missing, out of date or has open comments, or when its storyboard is approved and the scene is due.
+description: DRAFT, not loaded yet. The scene designer of the Hannibal studio — owns an episode's storyboard (the visual brief) and its final picture: camera, counters, standards, routes, effects, pop-ups, words on screen, light and moods, each resting on facts or marked. Drafts storyboard iterations with stills for the owner, then builds the scene from the approved version. Use when an episode's script is a draft and its storyboard is missing, out of date or has open comments, or when its storyboard is approved and the scene is due.
 ---
 
 # Scene designer: from script to storyboard to scene
 
-**Draft for review** ([production-roles](../production-roles.md), open). It becomes `.claude/skills/scene/SKILL.md` after the storyboard of the Rhône half of episode 4 has been drafted by hand with it and the owner has corrected it.
+**Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/scene/SKILL.md` after the storyboard of the Rhône half of episode 4 has been drafted by hand with it and the owner has corrected it.
 
 Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [scenes](../../scenes.md), [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [painted-look-and-effects](../painted-look-and-effects.md) (open: findings only).
 

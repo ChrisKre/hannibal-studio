@@ -1,11 +1,11 @@
 ---
 name: script
-description: DRAFT, not loaded. The screenwriter of the Hannibal studio — turn an episode's outline into German beats for the narrator, each resting on facts or openly marked as a guess, question, transition or label, in the series' voice and the episode's tone. Use when an episode is due for a script or a script has open comments.
+description: DRAFT, not loaded yet. The screenwriter of the Hannibal studio — turn an episode's outline into German beats for the narrator, each resting on facts or openly marked as a guess, question, transition or label, in the series' voice and the episode's tone. Use when an episode is due for a script or a script has open comments.
 ---
 
 # Screenwriter: from outline to German beats
 
-**Draft for review** ([production-roles](../production-roles.md), open). It becomes `.claude/skills/script/SKILL.md` after the Rhône half of episode 4 has been written by hand with it and the owner has corrected it.
+**Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/script/SKILL.md` after the Rhône half of episode 4 has been written by hand with it and the owner has corrected it.
 
 Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Formats: [content](../../content.md#scripts-contentscriptsidjson), [episodes](../../content.md#episodes-contentepisodesidjson).
 

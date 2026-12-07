@@ -1,6 +1,6 @@
 # Design topic: production roles and their hand-offs
 
-**Status: open.** Nothing here is decided and nothing is built. The owner reviews this page and the three role drafts beside it before any of it is built or scheduled. Tracked by the discussion issue [#148](https://github.com/ChrisKre/hannibal-studio/issues/148).
+**Status: decided on 7 December 2026** ([decisions](../decisions.md), [#148](https://github.com/ChrisKre/hannibal-studio/issues/148)): the owner followed all eight recommendations in "Open questions" below. Nothing is built or scheduled yet. The page stays as the reasoning; where it says "recommendation", read "decided".
 
 ## The idea
 
