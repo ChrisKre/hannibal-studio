@@ -1,19 +1,20 @@
 /**
- * `npm run preview [-- SCENE] [--no-open]`   the preview page on a free port: the stage with pan and zoom, the scene
+ * `npm run preview [-- SCENE] [--no-open] [--look painted [--light day|evening|golden]]`
+ *                                           the preview page on a free port: the stage with pan and zoom, the scene
  *                                            with a time slider and its beats, stills through headless Chrome
  */
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { serveSite } from "../map/stills.ts";
-import { loadScene, sceneSite, sceneStills } from "./command.ts";
+import { loadScene, type LookArgs, LIGHTS, lookQuery, sceneSite, sceneStills } from "./command.ts";
 
 function open(url: string): void {
   const [cmd, args] = process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : process.platform === "darwin" ? ["open", [url]] : ["xdg-open", [url]];
   spawn(cmd, args as string[], { stdio: "ignore", detached: true }).unref();
 }
 
-export async function preview(root: string, name: string, opts: { open: boolean }): Promise<number> {
+export async function preview(root: string, name: string, opts: { open: boolean; look?: LookArgs }): Promise<number> {
   const s = loadScene(root, name);
   const site = sceneSite(root, s.file.stage, "/web/preview.ts");
   const server = createServer(async (req, res) => {
@@ -23,7 +24,10 @@ export async function preview(root: string, name: string, opts: { open: boolean 
       if (req.method === "POST" && url.pathname === "/still") {
         const t = Number(url.searchParams.get("t"));
         if (!Number.isFinite(t)) throw new Error("no second given");
-        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000]);
+        // The page says which look it shows; anything else is fresco.
+        const light = url.searchParams.get("light");
+        const look: LookArgs = url.searchParams.get("look") === "painted" ? { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}) } : {};
+        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, look);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;
@@ -35,7 +39,7 @@ export async function preview(root: string, name: string, opts: { open: boolean 
       }
       if (url.pathname === "/" && !url.searchParams.has("scene")) {
         res.statusCode = 302;
-        res.setHeader("Location", `/?scene=${encodeURIComponent(name)}`);
+        res.setHeader("Location", `/?scene=${encodeURIComponent(name)}${lookQuery(opts.look ?? {})}`);
         res.end();
         return;
       }
@@ -46,7 +50,7 @@ export async function preview(root: string, name: string, opts: { open: boolean 
     }
   });
   await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
-  const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/?scene=${encodeURIComponent(name)}`;
+  const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/?scene=${encodeURIComponent(name)}${lookQuery(opts.look ?? {})}`;
   console.log(`Preview of ${name} (${s.seconds} s) at ${url}\nStop with Ctrl+C.`);
   if (opts.open) open(url);
   await new Promise(() => {});

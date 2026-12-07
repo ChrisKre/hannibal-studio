@@ -138,7 +138,8 @@ test("Moment: follows from the scene and the second alone, in any order, with kn
   assert.throws(() => resolveScene({ ...sceneFile, camera: [sceneFile.camera[1]!, sceneFile.camera[0]!] }, script, route), /comes before/);
 });
 
-test("Frames: the same second drawn twice, and in two runs of headless Chrome (GPU off), gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
+/** An invented stage with the test scene on it, built as the real one is: a ridge with a notch. */
+function inventedSite(): { dir: string; mapDir: string } {
   const dir = temp();
   // An invented stage: a ridge with a notch, built as the real one is.
   const step = 1 / 1200;
@@ -163,6 +164,11 @@ test("Frames: the same second drawn twice, and in two runs of headless Chrome (G
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
   writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
   writeFileSync(join(dir, "data", "map", "test.route.r.json"), JSON.stringify(route));
+  return { dir, mapDir };
+}
+
+test("Frames: the same second drawn twice, and in two runs of headless Chrome (GPU off), gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const { dir, mapDir } = inventedSite();
   const site = sceneSite(dir, "test", "/web/render.ts", ROOT);
   // 2.6 s: a mark falling, the danger mood breathing, a text; 6 s: the camera moving, the arrow, snow coming.
   const query = "scene=s&t=2.6,6,2.6&w=640&h=360";
@@ -173,6 +179,42 @@ test("Frames: the same second drawn twice, and in two runs of headless Chrome (G
   assert.notEqual(a[0], a[1]);
   assert.deepEqual(a, b);
   assert.ok(existsSync(join(dir, "a", "s-2s600.png")));
+});
+
+test("Painted look: the same second gives the same bytes twice and in two runs; it differs from fresco and by light; a layer draws alone", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const { dir, mapDir } = inventedSite();
+  const site = sceneSite(dir, "test", "/web/render.ts", ROOT);
+  const hashOf = (line: string) => line.split(" ")[1];
+  const query = "scene=s&t=2.6,6,2.6&w=640&h=360&look=painted";
+  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), query, 120000, site);
+  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), query, 120000, site);
+  assert.equal(a.length, 3);
+  assert.equal(a[0], a[2], "the same second drawn twice in one page differs");
+  assert.notEqual(hashOf(a[0]!), hashOf(a[1]!));
+  assert.deepEqual(a, b);
+  assert.ok(existsSync(join(dir, "a", "s-painted-2s600.png")));
+  const one = async (extra: string) => hashOf((await drawInChrome(ROOT, mapDir, join(dir, "c"), `scene=s&t=2.6&w=640&h=360${extra}`, 120000, site))[0]!);
+  const [fresco, golden, woods, ground] = [await one(""), await one("&look=painted&light=golden"), await one("&look=painted&layer=woods"), await one("&look=painted&layer=ground")];
+  const all = [hashOf(a[0]!), fresco, golden, woods, ground];
+  assert.equal(new Set(all).size, all.length, "fresco, the rungs and the single layers must be different pictures");
+  assert.ok(existsSync(join(dir, "c", "s-painted-golden-2s600.png")) && existsSync(join(dir, "c", "s-painted-woods-2s600.png")));
+  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&light=day", 120000, site), /fresco has one light/);
+});
+
+test("Painted look: the command's options; woods are the one layer marked invented", async () => {
+  const { lookArgs, lookQuery, LAYER_IDS } = await import("../src/scene/command.ts");
+  assert.deepEqual(lookArgs(["stills", "s", "2", "--look", "painted", "--light", "day"]), { look: { look: "painted", light: "day" }, rest: ["stills", "s", "2"] });
+  assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"]).look, {});
+  assert.equal(lookQuery({}), "");
+  assert.equal(lookQuery({ look: "painted", layer: "woods" }), "&look=painted&layer=woods");
+  assert.throws(() => lookArgs(["--light", "day"]), /goes with --look painted/);
+  assert.throws(() => lookArgs(["--look", "mosaic"]), /fresco, painted/);
+  const { LAYERS } = await import("../src/web/painted.ts");
+  assert.deepEqual(LAYERS.map((l) => l.id), LAYER_IDS);
+  assert.deepEqual(LAYERS.filter((l) => l.invented).map((l) => l.id), ["woods"]);
+  const { HANNIBAL, RUNGS } = await import("../src/web/theme.ts");
+  assert.equal(HANNIBAL.light, "evening");
+  for (const r of RUNGS) assert.ok(HANNIBAL.lights[r].sun[0] < 0, `${r}: the sun stands in the west`);
 });
 
 function hasChrome(): boolean {

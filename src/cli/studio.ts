@@ -14,7 +14,7 @@ import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, typ
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
-import { scene } from "../scene/command.ts";
+import { lookArgs, scene } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
@@ -333,6 +333,15 @@ function queue(args: string[]): number {
   return 0;
 }
 
+async function previewWith(args: string[]): Promise<number> {
+  try {
+    const { look, rest } = lookArgs(args);
+    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open"), look });
+  } catch (e) {
+    return fail((e as Error).message);
+  }
+}
+
 function fail(text: string): number {
   console.error(text);
   return 1;
@@ -567,6 +576,6 @@ const code =
   : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
-  : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], pages OUT, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : cmd === "preview" ? await previewWith(rest)
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], pages OUT, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);

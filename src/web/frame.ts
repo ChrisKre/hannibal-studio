@@ -9,6 +9,7 @@ import { along, type Moment, routeUpTo, type Scene, type View } from "../scene/m
 import { FRESCO } from "./fresco.ts";
 import { credit, draw, type Rivers, type Stage, texture } from "./ground.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
+import { drawPainted, type Painted } from "./painted.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -18,6 +19,8 @@ export interface Assets {
   rivers: Rivers;
   ground: HTMLCanvasElement;
   snow: HTMLCanvasElement;
+  /** The painted look's sheets (painted.ts). Without them the frame is drawn in fresco. */
+  painted?: Painted;
 }
 
 export const INK = {
@@ -113,18 +116,23 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
   const P = projector(view, W, H, scale);
   const u = scale;
 
-  draw(ctx, { stage: a.stage, rivers: a.rivers }, a.ground, view, scale);
-  sheetOver(ctx, a.snow, a.stage, view, scale, m.snow);
-  texture(ctx);
-
-  const moods: MoodNow[] = m.moods.map((q) => ({ mood: q.mood, strength: q.strength, spot: [P.x(q.x), P.y(q.y)], radius: (q.radius / view.mpu) * u }));
-  drawMoods(ctx, moods, m.t);
+  if (a.painted) {
+    // Ground, rivers, path, woods, snow, light and paper, each a layer of its own; the signs below lie on top.
+    drawPainted(ctx, a.painted, a, scene, m, scale, view);
+  } else {
+    draw(ctx, { stage: a.stage, rivers: a.rivers }, a.ground, view, scale);
+    sheetOver(ctx, a.snow, a.stage, view, scale, m.snow);
+    texture(ctx);
+    const moods: MoodNow[] = m.moods.map((q) => ({ mood: q.mood, strength: q.strength, spot: [P.x(q.x), P.y(q.y)], radius: (q.radius / view.mpu) * u }));
+    drawMoods(ctx, moods, m.t);
+  }
 
   ctx.save();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
 
-  // The route: short dashes, the grade `reconstructed` (docs/evidence.md), drawn as far as the moment says.
-  const line = routeUpTo(scene.route, m.route.to);
+  // The route: short dashes, the grade `reconstructed` (docs/evidence.md), drawn as far as the moment says. In the
+  // painted look the path is a layer of the ground, under the woods.
+  const line = a.painted ? [] : routeUpTo(scene.route, m.route.to);
   if (line.length > 1) {
     ctx.lineCap = "round";
     ctx.lineJoin = "round";

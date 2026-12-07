@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026, not built: the code below still paints fresco until [#69](https://github.com/ChrisKre/hannibal-studio/issues/69)). What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
+The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). Its ground and light are built beside fresco and chosen with `--look painted` ([below](#the-painted-look)); fresco stays the default until the owner has compared both on the half minute ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)). What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
 
 ## Commands
 
@@ -41,6 +41,26 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](content.md#scenes-contentscenesidjson)), not by the map.
 - **Modern things.** The surface model holds today's buildings and forests. At the scale of the whole stage they read as texture; close to Turin they may show.
 - **The pass.** The saddle is found in the heights, not taken from a list: the saddle nearest the search start (OpenStreetMap's Col Clapier) whose two sides both fall at least 50 m within 3 km. The route over it is one theory (decisions, 5 Dec 2026).
+
+## The painted look
+
+`npm run scene -- stills SCENE --look painted` and `npm run preview -- SCENE --look painted` draw a scene on the painted campaign map of the [style guide](style.md) instead of fresco. Nothing changes without the option. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
+
+| Layer, bottom to top | Drawn from | Measured or invented |
+|---|---|---|
+| `ground` | The stage's heights, lit by the rung's sun: colour by height, rock on steep ground, form light, thrown shadows, valley shadow, rock strokes down the fall line | Measured heights. The colours claim nothing about what grew there |
+| `rivers` | The stage's rivers, in four strokes | Derived from heights, as in fresco |
+| `path` | The scene's route as far as the moment says: a stain in the ground and a light dashed line, under the woods | The route's own grade (one theory) |
+| `woods` | Crowns in clumps below about 1,950 m, off steep ground, placed by a noise of ground coordinates | **Invented.** No data says where forest stood in 218 BC ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)); the layer is marked `invented` in the code and can be left out |
+| `snow` | The scene's snow, with its fact, as in fresco | The scene's claim |
+| `light` | The rung's warm grade; night and the other moods of the scene | A picture's mood; night claims only that it was night |
+| `paper` | Grain and darker corners | Decoration |
+
+- **Each layer draws on its own**: `--layer woods` gives a still of that layer alone, so a later scene can fade, move or time it.
+- **The light ladder**: `--light day|evening|golden` picks a rung; without it the theme's own (evening). Night is the scene's night mood over any rung. Each rung repaints the ground under its sun, so one page shows one rung; light that moves with the script's hour is [#146](https://github.com/ChrisKre/hannibal-studio/issues/146). The sun stands in the west on every rung: thrown shadows are swept along the rows, and a morning sun comes with #146.
+- **Two sheets**: the whole stage at its cell size, and the route with 4 km around it at 6 m a pixel (never finer than about a third of a cell), fading in between 40 and 25 m a layout unit. Away from the route a close camera sees the coarse sheet.
+- **Same input, same picture**: all noise is a hash of ground coordinates; nothing reads a clock. A test draws the same second twice and in two runs of Chrome and compares the bytes.
+- **Still fresco on top**: troops, the route label, counters and boxes are the fresco signs in Georgia until the second half of #69 (wood counters, standards, sheets, Cinzel).
 
 ## Routes
 

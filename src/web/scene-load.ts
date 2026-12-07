@@ -5,6 +5,22 @@
 import { resolve, type RouteFile, type Scene, type SceneFile, type Script } from "../scene/model.ts";
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
+import { LAYERS, paintStage } from "./painted.ts";
+import { type Look, RUNGS, THEMES } from "./theme.ts";
+
+/** The look a page asks for in its address: `look=painted`, and `light=day|evening|golden` for a rung other than the theme's
+ * own, `layer=woods` for one layer alone. */
+export function lookOf(q: URLSearchParams): Look {
+  const look = q.get("look") ?? "fresco";
+  if (look !== "fresco" && look !== "painted") throw new Error(`no look "${look}": fresco or painted`);
+  const light = q.get("light");
+  if (light !== null && !(RUNGS as readonly string[]).includes(light)) throw new Error(`no light "${light}": ${RUNGS.join(", ")}`);
+  if (light !== null && look === "fresco") throw new Error("fresco has one light; --light goes with --look painted");
+  const layer = q.get("layer");
+  if (layer !== null && !LAYERS.some((l) => l.id === layer)) throw new Error(`no layer "${layer}": ${LAYERS.map((l) => l.id).join(", ")}`);
+  if (layer !== null && look === "fresco") throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
+  return { look, light: (light as Look["light"]) ?? undefined, layer: layer ?? undefined };
+}
 
 const json = async <T>(url: string): Promise<T> => {
   const r = await fetch(url);
@@ -12,7 +28,7 @@ const json = async <T>(url: string): Promise<T> => {
   return (await r.json()) as T;
 };
 
-export async function loadScene(name: string): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+export async function loadScene(name: string, look: Look = { look: "fresco" }): Promise<{ scene: Scene; assets: Assets; script: Script }> {
   const file = await json<SceneFile>(`/content/scenes/${name}.json`);
   const [script, route, map] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
@@ -22,5 +38,6 @@ export async function loadScene(name: string): Promise<{ scene: Scene; assets: A
   const scene = resolve(file, script, route);
   const stage = map.stage as Assets["stage"];
   const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow) };
+  if (look.look === "painted") assets.painted = paintStage(map.stage, map.relief, route.points, THEMES.hannibal, look.light);
   return { scene, assets, script };
 }

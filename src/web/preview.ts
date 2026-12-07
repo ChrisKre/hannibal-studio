@@ -8,7 +8,7 @@
 import { momentOf, type View } from "../scene/model.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
-import { loadScene } from "./scene-load.ts";
+import { loadScene, lookOf } from "./scene-load.ts";
 
 const CSS = `
 body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
@@ -42,10 +42,12 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string,
 };
 
 async function main(): Promise<void> {
-  const name = new URLSearchParams(location.search).get("scene")!;
+  const query = new URLSearchParams(location.search);
+  const name = query.get("scene")!;
+  const look = lookOf(query);
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
-  const { scene, assets, script } = await loadScene(name);
+  const { scene, assets, script } = await loadScene(name, look);
   document.body.textContent = "";
 
   const canvas = el("canvas");
@@ -196,7 +198,7 @@ async function main(): Promise<void> {
 
   still.addEventListener("click", async () => {
     status.textContent = `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`;
-    const r = await fetch(`/still?t=${t.toFixed(3)}`, { method: "POST" });
+    const r = await fetch(`/still?t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}` : ""}`, { method: "POST" });
     const body = r.ok ? ((await r.json()) as { written: string[] }) : null;
     status.textContent = body ? `Gespeichert: ${body.written.join(", ")} (Szenen-Kamera, 1920 × 1080)` : `Fehler: ${await r.text()}`;
   });
