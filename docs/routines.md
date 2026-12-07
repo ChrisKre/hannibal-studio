@@ -58,7 +58,7 @@ Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-rou
 
 ## Propose: daily, after Read
 
-Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Planned daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project; **not switched on** until the owner says so. It needs no library for outlines; a script beat resting on a book needs `HANNIBAL_LIBRARY`, which it sets like Read.
+Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Switched on 7 Dec 2026 (owner), daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project (`trig_01FQyuR8kcQTtJog38DdDAsv`). It needs no library for outlines; a script beat resting on a book needs `HANNIBAL_LIBRARY`, which it sets like Read.
 
 New facts never rewrite the story silently: this run turns every episode that new facts have not reached into a proposal, and the size rule decides what merges itself.
 
