@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says Hannibal had 37 elephants at the Rhone, and getting them across was his chief difficulty",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "μάλιστα δʼ αὐτῷ παρεῖχε δυσχρηστίαν ἡ τῶν ἐλεφάντων διάβασις· οὗτοι δʼ ἦσαν ἑπτὰ καὶ τριάκοντα τὸν ἀριθμόν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-42",
+      "words": "his chief difficulty was in getting the elephants across, of which he had thirty-seven"
+    }
+  ],
+  "hook": "Polybius counts the elephants that reached the Rhone: thirty-seven",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5b4b1361f680fe4ec44c3e12c35f4800cd8fc76de6c5ec974b2fbd98b651866c"
+  }
+}

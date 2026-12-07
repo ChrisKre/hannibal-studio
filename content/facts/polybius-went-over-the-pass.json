@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says he questioned men who had taken part, inspected the country, and went over the Alpine pass himself to see it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-48",
+      "words": "διὰ τὸ περὶ τῶν πράξεων παρʼ αὐτῶν ἱστορηκέναι τῶν παρατετευχότων τοῖς καιροῖς, τοὺς δὲ τόπους κατωπτευκέναι καὶ τῇ διὰ τῶν Ἄλπεων αὐτοὶ κεχρῆσθαι πορείᾳ"
+    },
+    {
+      "source": "polybius-shuckburgh-3-48",
+      "words": "I have questioned persons actually engaged on the facts; and have inspected the country, and gone over the Alpine pass myself"
+    }
+  ],
+  "hook": "Our main witness walked the route himself and spoke to veterans",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d100a7dacea6fb76111c2f0f08249a7113c6f62a1b5c92a244be65c246d3c033"
+  }
+}

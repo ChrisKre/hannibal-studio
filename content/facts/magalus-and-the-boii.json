@@ -1,0 +1,28 @@
+{
+  "claim": "Envoys from the Po valley came to Hannibal at the Rhone with a chief, Magalus in Livy, Magilus in Polybius, promising to guide the army into Italy",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "livy-latin-21-29",
+      "words": "Boiorum legatorum regulique Magali adventus, qui se duces itinerum socios periculi fore adfirmantes"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "τοὺς βασιλίσκους τοὺς περὶ Μάγιλον"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "ἐκ τῶν περὶ τὸν Πάδον πεδίων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-44",
+      "words": "their promise of guiding them"
+    }
+  ],
+  "hook": "Allies from the Po valley came to Hannibal at the Rhone and offered to show him the way",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3ddc19a861f204de8aaa287d8e3180edd5d5362661aef20deb5dbcf0bf5ddaf3"
+  }
+}

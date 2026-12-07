@@ -1,0 +1,8 @@
+{
+  "fact": "scipio-three-days-late",
+  "hash": "07bb77fab0d5c00458734c31dfa228e8ddded3aeb558a82b6d92e3fe721b74d5",
+  "verdict": "supported",
+  "reason": "Polybius 3.49.1-4 has Publius arrive three days after the Carthaginian departure, hurry back to the ships and sail to meet them at the Alps. Livy 21.32.1-2 has him come 'triduo fere' later, find 'deserta munimenta', and return 'ad mare ac naves' in order to meet Hannibal 'descendenti ab Alpibus'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

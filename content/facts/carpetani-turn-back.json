@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that when the army began to pass the Pyrenees, 3,000 Carpetanian foot turned back, moved, it was understood, less by the war than by the long march and the crossing of the Alps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-23",
+      "words": "tria milia inde Carpetanorum peditum iter averterunt"
+    },
+    {
+      "source": "livy-latin-21-23",
+      "words": "non tam bello motos quam longinquitate viae insuperabilique Alpium transitu"
+    },
+    {
+      "source": "livy-foster-21-23",
+      "words": "three thousand of the Carpetanian foot turned back"
+    }
+  ],
+  "hook": "The Alps frightened men off while the army was still in the Pyrenees",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "15676783cfe2556a53b3d2a58d4f229a59c7b22726c34d8425e9afcdb3c7f993"
+  }
+}

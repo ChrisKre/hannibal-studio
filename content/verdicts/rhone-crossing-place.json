@@ -1,0 +1,8 @@
+{
+  "fact": "rhone-crossing-place",
+  "hash": "b4cab33f8063239f6943bf1e97a291dbed582cdb3fd46afc0c9e0902f6ce4507",
+  "verdict": "supported",
+  "reason": "Polybius 3.42.1: he tried to cross 'κατὰ τὴν ἁπλῆν ῥύσιν', about four days' march from the sea. No place name is given there.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

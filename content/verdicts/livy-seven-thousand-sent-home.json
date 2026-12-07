@@ -1,0 +1,8 @@
+{
+  "fact": "livy-seven-thousand-sent-home",
+  "hash": "d15453e7280627c5da08b77aaa76742358b8a3edcfc1e0d5824b91b5fa14524b",
+  "verdict": "supported",
+  "reason": "Livy 21.23.5-6: 'supra septem milia hominum domos remisit, quos et ipsos gravari militia senserat, Carpetanos quoque ab se dimissos simulans'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

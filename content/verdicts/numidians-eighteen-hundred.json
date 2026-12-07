@@ -1,0 +1,8 @@
+{
+  "fact": "numidians-eighteen-hundred",
+  "hash": "9ba6c64b59a58bf5e391b3034956ecb3e45b6cd6df1a373af017b793032ff124",
+  "verdict": "supported",
+  "reason": "Livy Latin 21.22.3 'Numidae Maurique, accolae Oceani, ad mille octingenti', Polybius 3.33.15 1,800 Numidians including Maurusians by the Ocean, and Spillan 21.22.3 'one thousand eight hundred' all say 1,800; Foster 21.22.3 says 'some eight hundred'. That this Latin text is Foster's own comes only from the document labels.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

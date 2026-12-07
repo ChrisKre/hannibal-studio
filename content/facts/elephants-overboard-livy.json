@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says some elephants fell into the river in their frenzy, threw their riders, and, steadied by their own weight, felt their way to the shallows and got ashore",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-28",
+      "words": "excidere etiam saevientes quidam in flumen; sed pondere ipso stabiles deiectis rectoribus quaerendis pedetemptim vadis in terram evasere"
+    },
+    {
+      "source": "livy-foster-21-28",
+      "words": "Some, in their frenzy, even fell overboard"
+    }
+  ],
+  "hook": "In Livy the elephants were saved by their own weight",
+  "status": "compared",
+  "disputed_by": [
+    "elephants-overboard-polybius"
+  ],
+  "compared": {
+    "hash": "7c57c1eae48db76a74ed91a1faefd3a2a2b899e67339f3c11fc6f2baa1354fde"
+  }
+}

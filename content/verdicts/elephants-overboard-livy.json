@@ -1,0 +1,8 @@
+{
+  "fact": "elephants-overboard-livy",
+  "hash": "60c5e5915fc6bc0c77d52b9ff85bfe4e1168679125f3111c92ce40fd752e0cb8",
+  "verdict": "supported",
+  "reason": "Latin 21.28.12 says 'excidere etiam saevientes quidam in flumen; sed pondere ipso stabiles deiectis rectoribus quaerendis pedetemptim vadis in terram evasere'. That covers the fall in frenzy, the thrown riders, being steadied by their own weight, and feeling their way to the shallows and ashore.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

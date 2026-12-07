@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says Hannibal led the rest, lightly equipped, about 50,000 foot and 9,000 horse, over the Pyrenees towards the crossing of the Rhone",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-35",
+      "words": "πεζοὺς μὲν πεντακισμυρίους ἱππεῖς δὲ πρὸς ἐννακισχιλίους ἦγεν διὰ τῶν Πυρηναίων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "unencumbered by heavy baggage, fifty thousand infantry and nine thousand cavalry"
+    }
+  ],
+  "hook": "In Polybius the army is already down from about 90,000 foot to 50,000 before it reaches the Rhone",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9df4fd678bf903721469be4d81724c27ceca6017e671e41f31e5eac75de949c5"
+  }
+}

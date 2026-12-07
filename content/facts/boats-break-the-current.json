@@ -1,0 +1,28 @@
+{
+  "claim": "The larger boats crossed upstream of the canoes to take the force of the current, and many horses swam behind the boats, led by ropes from the sterns",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-43",
+      "words": "ἵνα τὸ πολὺ τῆς τοῦ ῥεύματος βίας ἀποδεχομένων τῶν λέμβων ἀσφαλεστέρα γίνοιτο τοῖς μονοξύλοις"
+    },
+    {
+      "source": "polybius-greek-3-43",
+      "words": "κατὰ δὲ τὰς πρύμνας τῶν λέμβων ἐφέλκειν διενοοῦντο τοὺς ἵππους νέοντας"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "navium agmen ad excipiendum adversi impetum fluminis parte superiore transmittens"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "equorum pars magna nantes loris a puppibus trahebantur"
+    }
+  ],
+  "hook": "A living breakwater of boats, with horses swimming in their wake",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3187a2744ae7b36252e49b769a6780d13ea1d7a27f18de87bcbce3e24b05bb16"
+  }
+}

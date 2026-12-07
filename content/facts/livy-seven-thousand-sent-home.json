@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Hannibal then sent home more than 7,000 men he saw chafing at the service, pretending he had dismissed the Carpetani as well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-23",
+      "words": "supra septem milia hominum domos remisit"
+    },
+    {
+      "source": "livy-latin-21-23",
+      "words": "Carpetanos quoque ab se dimissos simulans"
+    },
+    {
+      "source": "livy-foster-21-23",
+      "words": "Hannibal sent back to their homes above seven thousand more, whom he had perceived to be chafing at the service, pretending that he had also dismissed the Carpetani"
+    }
+  ],
+  "hook": "In Livy a general covering up a desertion",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-sent-home-by-design"
+  ],
+  "compared": {
+    "hash": "02ced4a0ffce3ee608f2ded2b6a1dd8c65f3db3b112515d93d64d9f9dbcda26e"
+  }
+}

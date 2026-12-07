@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the rank and file feared the Romans, but feared the endless march and the Alps more, made dreadful by rumour",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-29",
+      "words": "sed magis iter immensum Alpesque, rem fama utique inexpertis horrendam, metuebat"
+    },
+    {
+      "source": "livy-foster-21-29",
+      "words": "more fearful of the interminable march over the Alps"
+    }
+  ],
+  "hook": "In Livy the army feared the mountains more than the Romans",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6151326ee17161719c81698f5f3efeccaea71ca73094a15dd08be0af8c0dff83"
+  }
+}

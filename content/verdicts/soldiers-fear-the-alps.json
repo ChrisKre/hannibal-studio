@@ -1,0 +1,8 @@
+{
+  "fact": "soldiers-fear-the-alps",
+  "hash": "3dba2f0cd2125c75b99c06780726b72393a4bcc462d7b6eaa67c844c7f7a4d52",
+  "verdict": "supported",
+  "reason": "Livy 21.29.7: 'multitudo timebat quidem hostem ... sed magis iter immensum Alpesque, rem fama utique inexpertis horrendam, metuebat'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

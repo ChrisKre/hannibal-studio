@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the Volcae, who lived on both banks of the Rhone, took nearly all their people across and held the far bank in arms; Polybius speaks only of a crowd of barbarians on the other side",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-26",
+      "words": "omnibus ferme suis trans Rhodanum traiectis ulteriorem ripam armis obtinebant"
+    },
+    {
+      "source": "livy-foster-21-26",
+      "words": "a powerful nation called the Volcae"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐν τῷ πέραν πλῆθος ἡθροίσθη βαρβάρων χάριν τοῦ κωλύειν τὴν τῶν Καρχηδονίων διάβασιν"
+    }
+  ],
+  "hook": "The river itself was the enemy's wall",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b7d05f1714d13e93ec25b63e6823ac4ca9379f43a1a7a4feabe6ec00e8591d4e"
+  }
+}

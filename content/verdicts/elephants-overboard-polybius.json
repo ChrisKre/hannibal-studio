@@ -1,0 +1,8 @@
+{
+  "fact": "elephants-overboard-polybius",
+  "hash": "f43f17686c40cc3ae364c96071c5f9b95119b45af232bbd5d32b48ee4cb43f01",
+  "verdict": "supported",
+  "reason": "Polybius 3.46.11-12: some threw themselves into the river 'κατὰ μέσον τὸν πόρον'. The Indians all drowned ('πάντας'), and the elephants survived by raising their trunks to breathe, going mostly upright through the water.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

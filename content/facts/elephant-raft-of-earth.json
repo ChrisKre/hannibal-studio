@@ -1,0 +1,48 @@
+{
+  "claim": "The elephants crossed on rafts covered with earth to look like the path on land: a raft moored to the bank, about 200 feet long and 50 wide, led to rafts that were cut loose and towed across, with females going first",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-28",
+      "words": "ratem unam ducentos longam pedes, quinquaginta latam a terra in amnem porrexerunt"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "pontis in modum humo iniecta constraverunt"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "praegredientibus feminis"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "πλάτος ἐχούσας τὸ συναμφότερον ὡς πεντήκοντα πόδας"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "πρὸς δύο πλέθρα τῷ μήκει"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "χοῦν ἔφερον ἐπὶ πάσας πολύν"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "δύο προθέμενοι θηλείας"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "διακόψαντες τοὺς δεσμούς"
+    },
+    {
+      "source": "polybius-shuckburgh-3-46",
+      "words": "made it look like the path on the land leading down to the passage"
+    }
+  ],
+  "hook": "The animals would follow a road but never step into water, so the road was built out onto the river",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "251f370e8d443815063f0e0f8d197d81a855eee99666c647b355336744207d24"
+  }
+}

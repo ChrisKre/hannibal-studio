@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says he took his figures for Hannibal’s forces in Spain from a bronze tablet that Hannibal had had inscribed while he was in Italy, and that he found it himself on Lacinium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-33",
+      "words": "εὑρόντες ἐπὶ Λακινίῳ τὴν γραφὴν ταύτην ἐν χαλκώματι κατατεταγμένην ὑπʼ Ἀννίβου"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "I myself found on Lacinium a bronze tablet, which Hannibal had caused to be inscribed with these particulars when he was in Italy"
+    }
+  ],
+  "hook": "The numbers come from an inscription Hannibal had made, read by a historian who found it himself",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0164389a4ad6dd3cd2802f79b661825643fb1057e9cd1454eb55fa5cb9b018c0"
+  }
+}

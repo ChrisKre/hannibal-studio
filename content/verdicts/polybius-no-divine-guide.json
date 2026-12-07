@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-no-divine-guide",
+  "hash": "04ca58aef2dfb38ea6a1d27e0833ca6094921a668f30c401a8e0e9c30472f496",
+  "verdict": "partly",
+  "reason": "The claim is supported. 3.47.6-9 and 3.48.5-7 call the god-or-hero story a falsehood ('ψεῦδος'), and 3.48.11 says Hannibal used native guides ('ὁδηγοῖς καὶ καθηγεμόσιν ἐγχωρίοις'). The hook's tragedian comparison with 'θεοῦ καὶ μηχανῆς' is in 3.48.8. But the Greek calls the plots 'ψευδεῖς καὶ παραλόγους' (false and unreasonable), not 'impossible'. That word comes from Shuckburgh's translation and goes further than the original.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

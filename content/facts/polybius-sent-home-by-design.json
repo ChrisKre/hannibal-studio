@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius says Hannibal left Hanno north of the Ebro with 10,000 foot and 1,000 horse, and sent the same number home, to leave friends behind and give the rest hope of returning",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-35",
+      "words": "τῷ μὲν Ἄννωνι πεζοὺς μυρίους ἱππεῖς δὲ χιλίους"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "εἰς δὲ τὴν οἰκείαν ἀπέλυσε τοὺς ἴσους τοῖς προειρημένοις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "the same number to go to their own land"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "he thereby left a certain number of well-affected persons behind him"
+    }
+  ],
+  "hook": "In Polybius sending men home was a calculated policy: friends left behind, and hope of return for the rest",
+  "status": "compared",
+  "disputed_by": [
+    "livy-seven-thousand-sent-home"
+  ],
+  "compared": {
+    "hash": "fb393414099c5658e286c26af47730417caff676753b2e364e26ea38a2619b39"
+  }
+}

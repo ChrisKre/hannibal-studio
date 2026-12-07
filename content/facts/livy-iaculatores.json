@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the troops Hannibal asked from Africa were chiefly light-armed javelin-men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-21",
+      "words": "maxime iaculatorum, levium armis"
+    },
+    {
+      "source": "livy-spillan-21-21",
+      "words": "chiefly of light-armed spearmen"
+    },
+    {
+      "source": "livy-foster-21-21",
+      "words": "lightarmed slingers chiefly"
+    }
+  ],
+  "hook": "Foster's Loeb translation says 'slingers'; the Latin word is iaculatorum, men who throw javelins, and the Bohn translation has 'spearmen'",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e18c7cafecca61902e3469ed6aebb74f8e508ea935283fbc5289788adc873d22"
+  }
+}

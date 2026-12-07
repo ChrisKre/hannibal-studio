@@ -1,0 +1,36 @@
+{
+  "claim": "A detachment under Hanno went upstream, 200 stades in Polybius, about 25 miles in Livy, to where an island divides the river, and crossed there on rafts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐπὶ διακόσια στάδια"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "περί τι χωρίον νησίζον περισχίζεσθαι τὸν ποταμόν"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "πολλὰς ἥρμοσαν σχεδίας"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "milia quinque et viginti ferme supra parvae insulae circumfusum amnem"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "ratesque fabricatae"
+    },
+    {
+      "source": "livy-foster-21-27",
+      "words": "Hanno, the son of Bomilcar"
+    }
+  ],
+  "hook": "The classic flanking move, done with a river: cross where nobody is watching",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4f936b25384a9248485b49f19216d404b607593ce53507344a198390d76671fe"
+  }
+}

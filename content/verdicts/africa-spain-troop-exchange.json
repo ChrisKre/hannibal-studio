@@ -1,0 +1,8 @@
+{
+  "fact": "africa-spain-troop-exchange",
+  "hash": "025fff48685d363d7dc61d3ae88fbdb0f9ec65a215fcc2b8e0b884dd6fc11a76",
+  "verdict": "supported",
+  "reason": "Livy 21.21.11-12 ('Afri in Hispania Hispani in Africa'; 13,850 pedites, 870 Baliares, 1,200 equites) and Polybius 3.33.8-10 (exchange both ways; 1,200 horse, 13,850 foot, 870 Balearians) give the same figures.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

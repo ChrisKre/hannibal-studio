@@ -1,0 +1,28 @@
+{
+  "claim": "For the crossing Hannibal got the river people's boats and dugout canoes, and more canoes were made from single trees; Polybius says that in two days there were countless craft",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐξηγόρασε παρʼ αὐτῶν τά τε μονόξυλα πλοῖα πάντα καὶ τοὺς λέμβους"
+    },
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐν δυσὶν ἡμέραις πλῆθος ἀναρίθμητον ἐγένετο πορθμείων"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "cavabant ex singulis arboribus"
+    },
+    {
+      "source": "livy-foster-21-26",
+      "words": "made new ones by hollowing out"
+    }
+  ],
+  "hook": "Countless boats in two days, many of them hollowed tree trunks",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c340665678d6b889968a66740a66a9adc41064f81983cef9562747069650eb9a"
+  }
+}

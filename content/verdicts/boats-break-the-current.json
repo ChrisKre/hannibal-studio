@@ -1,0 +1,8 @@
+{
+  "fact": "boats-break-the-current",
+  "hash": "38907ce0fc2a2abcd23003a8821a5a495afbb64532c5cd336be0b9525c97af33",
+  "verdict": "supported",
+  "reason": "Polybius 3.43.3-4 puts the larger boats upstream to take the force of the current, with the canoes below and the horses swimming at the sterns on leading reins. Livy 21.27.8-9 agrees: 'equorum pars magna nantes loris a puppibus trahebantur'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

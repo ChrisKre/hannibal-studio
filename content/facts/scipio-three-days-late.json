@@ -1,0 +1,28 @@
+{
+  "claim": "Scipio reached the crossing about three days after Hannibal had marched off, found the camp empty, and went back to his ships",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-49",
+      "words": "ἡμέραις ὕστερον τρισὶ τῆς ἀναζυγῆς τῆς τῶν Καρχηδονίων παραγενόμενος ἐπὶ τὴν τοῦ ποταμοῦ διάβασιν"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "triduo fere post quam Hannibal a ripa Rhodani movit"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "ubi deserta munimenta"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "ad mare ac naves rediit"
+    }
+  ],
+  "hook": "Scipio missed Hannibal by about three days, and turned back to meet him on the far side of the Alps",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4f5e4e1110a85a70d2be774e442a533a04f9f4da2b7d24d77584de3781443be3"
+  }
+}
