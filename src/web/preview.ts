@@ -198,7 +198,7 @@ async function main(): Promise<void> {
 
   still.addEventListener("click", async () => {
     status.textContent = `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`;
-    const r = await fetch(`/still?t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}` : ""}`, { method: "POST" });
+    const r = await fetch(`/still?t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
     const body = r.ok ? ((await r.json()) as { written: string[] }) : null;
     status.textContent = body ? `Gespeichert: ${body.written.join(", ")} (Szenen-Kamera, 1920 × 1080)` : `Fehler: ${await r.text()}`;
   });

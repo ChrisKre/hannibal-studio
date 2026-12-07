@@ -10,6 +10,7 @@ import { FRESCO } from "./fresco.ts";
 import { credit, draw, type Rivers, type Stage, texture } from "./ground.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
 import { drawPainted, type Painted } from "./painted.ts";
+import { caption, counter, counterSize, label, scroll } from "./signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -155,11 +156,18 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
   }
 
   // Marks: signs, not soldiers; their size is in layout units and claims no number.
+  const pt = a.painted;
   for (const k of m.marks) {
     const [x, y] = [P.x(k.x), P.y(k.y)];
     if (x < -50 * u || y < -50 * u || x > W + 50 * u || y > H + 50 * u) continue;
     ctx.globalAlpha = k.alpha;
-    if (k.kind === "fire") {
+    if (pt && k.kind !== "fire") {
+      // Painted look: a wood counter. One diagonal for the marching column, crossed diagonals for the others; a
+      // counter going over the edge turns, shrinks and fades.
+      const column = k.kind === "column";
+      const side = pt.theme.sides[k.kind] ?? pt.theme.sides.column!;
+      counter(ctx, x, y, counterSize(view.mpu, column) * u * (1 - 0.45 * k.falling), side, column ? "horse" : "foot", pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
+    } else if (k.kind === "fire") {
       const flicker = 0.78 + 0.22 * Math.sin(m.t * 9.1 + k.index * 1.7) * Math.sin(m.t * 5.3 + k.index * 0.9);
       const r = 6 * u;
       const g = ctx.createRadialGradient(x, y, 0, x, y, r);
@@ -213,11 +221,11 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     const [x, y] = [P.x(f.x), P.y(f.y)];
     ctx.globalAlpha = 1 - f.age;
     ctx.lineWidth = (4.2 - 2.4 * f.age) * u;
-    ctx.strokeStyle = INK.flash;
+    ctx.strokeStyle = pt ? pt.theme.fonts.cream : INK.flash;
     ctx.beginPath();
     ctx.arc(x, y, (6 + 20 * f.age) * u, 0, 2 * Math.PI);
     ctx.stroke();
-    ctx.strokeStyle = INK.carthaginians;
+    ctx.strokeStyle = pt ? pt.theme.sides.carthaginians!.fill : INK.carthaginians;
     ctx.lineWidth = 2 * u;
     ctx.stroke();
   }
@@ -238,7 +246,7 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     const [x1, y1] = [(1 - g) ** 2 * x0 + 2 * (1 - g) * g * cx + g * g * xe, (1 - g) ** 2 * y0 + 2 * (1 - g) * g * cy + g * g * ye];
     const ang = Math.atan2(y1 - qy, x1 - qx);
     const head = 12 * u;
-    for (const [style, width] of [[INK.halo, 6.5], [FRESCO.ink, 3]] as const) {
+    for (const [style, width] of [[pt ? "rgba(30, 18, 8, 0.7)" : INK.halo, 6.5], [pt ? pt.theme.fonts.cream : FRESCO.ink, 3]] as const) {
       ctx.strokeStyle = style;
       ctx.fillStyle = style;
       ctx.lineWidth = width * u;
@@ -259,7 +267,14 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
 
   // Words on screen: only what the eye needs (docs/storytelling.md).
   for (const tx of m.texts) {
-    if (tx.kind === "route-label" && tx.at) {
+    if (pt) {
+      // Painted look: names in capitals on the map, the counter on the date scroll, anything else on a sheet.
+      ctx.globalAlpha = tx.alpha;
+      if (tx.kind === "route-label" && tx.at) label(ctx, pt.theme, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), u);
+      else if (tx.kind === "counter" && tx.screen) scroll(ctx, pt.theme, tx.text, u, tx.screen[0] * W, tx.screen[1] * H - 17 * u);
+      else if (tx.screen) caption(ctx, pt.theme, tx.text, tx.screen[0] * W, tx.screen[1] * H, u);
+      ctx.globalAlpha = 1;
+    } else if (tx.kind === "route-label" && tx.at) {
       haloText(ctx, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), 15 * u, tx.alpha, { italic: true, align: "center" });
     } else if (tx.kind === "counter" && tx.screen) {
       haloText(ctx, tx.text, tx.screen[0] * W, tx.screen[1] * H, 30 * u, tx.alpha, { bold: true });

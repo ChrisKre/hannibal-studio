@@ -3,7 +3,7 @@
  * come out byte for byte the same. Invented data with known answers, in temporary folders, on free ports.
  */
 import assert from "node:assert/strict";
-import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -195,8 +195,12 @@ test("Painted look: the same second gives the same bytes twice and in two runs; 
   assert.ok(existsSync(join(dir, "a", "s-painted-2s600.png")));
   const one = async (extra: string) => hashOf((await drawInChrome(ROOT, mapDir, join(dir, "c"), `scene=s&t=2.6&w=640&h=360${extra}`, 120000, site))[0]!);
   const [fresco, golden, woods, ground] = [await one(""), await one("&look=painted&light=golden"), await one("&look=painted&layer=woods"), await one("&look=painted&layer=ground")];
-  const all = [hashOf(a[0]!), fresco, golden, woods, ground];
-  assert.equal(new Set(all).size, all.length, "fresco, the rungs and the single layers must be different pictures");
+  // The other counter style, and the sheet of every sign (counters, hero state, standards, sheets, lettering), twice.
+  const [worn, signs, signsAgain] = [await one("&look=painted&counters=wood-worn"), await one("&look=painted&signs=1"), await one("&look=painted&signs=1")];
+  assert.equal(signs, signsAgain, "the sign sheet differs between two runs");
+  const all = [hashOf(a[0]!), fresco, golden, woods, ground, worn, signs];
+  assert.equal(new Set(all).size, all.length, "fresco, the rungs, the single layers, the counter styles and the sign sheet must be different pictures");
+  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&counters=wood-worn", 120000, site), /go with --look painted/);
   assert.ok(existsSync(join(dir, "c", "s-painted-golden-2s600.png")) && existsSync(join(dir, "c", "s-painted-woods-2s600.png")));
   await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&light=day", 120000, site), /fresco has one light/);
 });
@@ -209,6 +213,18 @@ test("Painted look: the command's options; woods are the one layer marked invent
   assert.equal(lookQuery({ look: "painted", layer: "woods" }), "&look=painted&layer=woods");
   assert.throws(() => lookArgs(["--light", "day"]), /goes with --look painted/);
   assert.throws(() => lookArgs(["--look", "mosaic"]), /fresco, painted/);
+  assert.deepEqual(lookArgs(["--look", "painted", "--counters", "wood-worn", "--signs"]).look, { look: "painted", counters: "wood-worn", signs: true });
+  assert.throws(() => lookArgs(["--counters", "wood-worn"]), /go with --look painted/);
+  assert.throws(() => lookArgs(["--look", "painted", "--counters", "bronze"]), /wood-worn, wood-clean/);
+  const { counterSize } = await import("../src/web/signs.ts");
+  assert.deepEqual([counterSize(40, true), counterSize(40, false)], [15, 19]);
+  assert.ok(Math.abs(counterSize(6.5, false) - 25.65) < 1e-9 && counterSize(3, false) === counterSize(6.5, false));
+  const { createHash } = await import("node:crypto");
+  const readme = readFileSync(join(ROOT, "src", "web", "fonts", "README.md"), "utf8");
+  for (const f of (await import("../src/web/theme.ts")).HANNIBAL.fonts.files) {
+    const sha = createHash("sha256").update(readFileSync(join(ROOT, "src", "web", "fonts", f.file))).digest("hex");
+    assert.ok(readme.includes(sha), `${f.file} is not the file its README records`);
+  }
   const { LAYERS } = await import("../src/web/painted.ts");
   assert.deepEqual(LAYERS.map((l) => l.id), LAYER_IDS);
   assert.deepEqual(LAYERS.filter((l) => l.invented).map((l) => l.id), ["woods"]);

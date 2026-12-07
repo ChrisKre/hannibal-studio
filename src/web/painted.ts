@@ -4,7 +4,7 @@
  *
  * Layers, bottom to top, each drawn on its own so that a scene can fade, move or time it:
  *   ground · rivers · path · woods · snow · light · paper
- * Troops, standards and words follow in frame.ts.
+ * Troops, standards and words follow in signs.ts, placed by frame.ts.
  *
  * Everything follows from the stage, the route and the theme: no clock, no chance. The noise is a hash of ground
  * coordinates, so nothing swims when the camera moves.
@@ -16,7 +16,7 @@ import { type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts
 import type { Rivers, Stage } from "./ground.ts";
 import { riverWidth } from "./ground.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
-import type { Light, Rgb, Rung, Theme } from "./theme.ts";
+import type { CounterStyle, Light, Rgb, Rung, Theme } from "./theme.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -369,6 +369,7 @@ function haze(): HTMLCanvasElement {
 export interface Painted {
   theme: Theme;
   rung: Rung;
+  counters: CounterStyle;
   wideGround: Sheet;
   wideWoods: Sheet;
   nearGround: Sheet;
@@ -398,7 +399,7 @@ function feather(sh: Sheet): void {
  * Paints the sheets. The wide ones cover the stage at its own cell size. The near ones cover the route with 4 km
  * round it at 6 m a pixel (never finer than a third of a cell), and fade in as the camera comes close.
  */
-export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light): Painted {
+export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light, counters: CounterStyle = theme.counters): Painted {
   const light = theme.lights[rung];
   const T = terrain(stage, relief, light);
   const b = stage.box;
@@ -414,6 +415,7 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
   const p: Painted = {
     theme,
     rung,
+    counters,
     wideGround: paintGround(T, theme, light, wide, b.cell, 260 * k, 0.5),
     wideWoods: paintWoods(T, theme, wide, b.cell, 110 * k, 55 * k),
     nearGround: paintGround(T, theme, light, near, mppNear, 45 * k, 0.2),

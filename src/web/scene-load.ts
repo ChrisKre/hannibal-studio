@@ -6,7 +6,8 @@ import { resolve, type RouteFile, type Scene, type SceneFile, type Script } from
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
 import { LAYERS, paintStage } from "./painted.ts";
-import { type Look, RUNGS, THEMES } from "./theme.ts";
+import { loadFonts } from "./signs.ts";
+import { COUNTER_STYLES, type Look, RUNGS, THEMES } from "./theme.ts";
 
 /** The look a page asks for in its address: `look=painted`, and `light=day|evening|golden` for a rung other than the theme's
  * own, `layer=woods` for one layer alone. */
@@ -19,7 +20,10 @@ export function lookOf(q: URLSearchParams): Look {
   const layer = q.get("layer");
   if (layer !== null && !LAYERS.some((l) => l.id === layer)) throw new Error(`no layer "${layer}": ${LAYERS.map((l) => l.id).join(", ")}`);
   if (layer !== null && look === "fresco") throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
-  return { look, light: (light as Look["light"]) ?? undefined, layer: layer ?? undefined };
+  const counters = q.get("counters");
+  if (counters !== null && !(COUNTER_STYLES as readonly string[]).includes(counters)) throw new Error(`no counters "${counters}": ${COUNTER_STYLES.join(", ")}`);
+  if ((counters !== null || q.has("signs")) && look === "fresco") throw new Error("wood counters and the sign sheet belong to the painted look; --counters and --signs go with --look painted");
+  return { look, light: (light as Look["light"]) ?? undefined, layer: layer ?? undefined, counters: (counters as Look["counters"]) ?? undefined, signs: q.has("signs") || undefined };
 }
 
 const json = async <T>(url: string): Promise<T> => {
@@ -38,6 +42,10 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   const scene = resolve(file, script, route);
   const stage = map.stage as Assets["stage"];
   const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow) };
-  if (look.look === "painted") assets.painted = paintStage(map.stage, map.relief, route.points, THEMES.hannibal, look.light);
+  if (look.look === "painted") {
+    const theme = THEMES.hannibal!;
+    await loadFonts(theme);
+    assets.painted = paintStage(map.stage, map.relief, route.points.map((p) => [p[0], p[1]]), theme, look.light, look.counters);
+  }
   return { scene, assets, script };
 }

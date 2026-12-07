@@ -18,6 +18,13 @@ export interface Light {
 export type Rung = "day" | "evening" | "golden";
 export const RUNGS: Rung[] = ["day", "evening", "golden"];
 
+export interface Side {
+  fill: string;
+  light: string;
+}
+export type CounterStyle = "wood-worn" | "wood-clean";
+export const COUNTER_STYLES: readonly CounterStyle[] = ["wood-worn", "wood-clean"];
+
 export interface Theme {
   id: string;
   /** Ground colour by height in metres. */
@@ -39,6 +46,13 @@ export interface Theme {
   /** The warm grade's own light, and what night multiplies the picture with. */
   night: string;
   lights: Record<Rung, Light>;
+  /** The sides' colours on counters and cloth, by the scene's mark kinds. */
+  sides: Record<string, Side>;
+  /** The counter style a scene gets unless it is told another. Both are kept (docs/style.md). */
+  counters: CounterStyle;
+  /** The one sheet material: `blend` of the way from `from` to `to`. */
+  sheet: { from: string; to: string; blend: number; ink: string };
+  fonts: { names: string; captions: string; cream: string; files: { family: string; file: string; weight: string }[] };
   /** The rung a scene gets when it names none. */
   light: Rung;
 }
@@ -68,6 +82,22 @@ export const HANNIBAL: Theme = {
     golden: { sun: [-0.9, 0.3, 0.27], relief: 0.95, cast: 0.58, grade: 0.85 },
   },
   light: "evening",
+  sides: {
+    carthaginians: { fill: "#5e2a63", light: "#93609a" },
+    column: { fill: "#6d3a68", light: "#9a6d96" },
+    allobroges: { fill: "#2c5a7c", light: "#5c8db0" },
+  },
+  counters: "wood-clean",
+  sheet: { from: "#eee3c6", to: "#d8be86", blend: 0.62, ink: "#2b1a0c" },
+  fonts: {
+    names: "Cinzel",
+    captions: "'Alegreya Sans'",
+    cream: "#fbf6e8",
+    files: [
+      { family: "Cinzel", file: "Cinzel.ttf", weight: "400 900" },
+      { family: "Alegreya Sans", file: "AlegreyaSans-Medium.ttf", weight: "500" },
+    ],
+  },
 };
 
 export const THEMES: Record<string, Theme> = { hannibal: HANNIBAL };
@@ -78,4 +108,8 @@ export interface Look {
   light?: Rung;
   /** One painted layer alone (painted.ts LAYERS), without the signs: for looking at what a layer holds. */
   layer?: string;
+  /** The counter style, where the theme's own is not wanted. */
+  counters?: CounterStyle;
+  /** A sheet of every sign over the frame. */
+  signs?: boolean;
 }
