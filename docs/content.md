@@ -54,7 +54,7 @@ The hash covers the claim, each source's id and words, and each passage's full t
 
 ## Queue: `content/queue.json`
 
-What the Read routine reads, in the owner's order ([routines](routines.md#read-daily-decided-not-switched-on)). The owner writes it, or a pull request he asked for.
+What the Read routine reads, in the owner's order ([routines](routines.md#read-daily)). The owner writes it, or a pull request he asked for.
 
 ```json
 {

@@ -27,7 +27,7 @@ Each video also gets a **random sample of about 10 of its facts** for the owner 
 
 ## Grow: weekly
 
-Until Read is switched on.
+Stops on 7 Dec 2026: Read brings in missing ancient passages from the queue instead.
 
 1. Read [plan.md](plan.md): which video comes next, and which passages it needs that the library lacks. Today: the whole Alps video (Polybius 3.33–3.60, Livy 21.21–21.38), then Cannae (Polybius 3.107–3.118, Livy 22.40–22.52).
 2. Bring in one well-bounded range per run, with the `research` skill: three witnesses, rivals, licences checked for the US and the EU.
@@ -36,9 +36,9 @@ Until Read is switched on.
 
 A run adds at most about 30 facts, so that the verifier's work stays readable.
 
-## Read: daily (decided, not switched on)
+## Read: daily
 
-Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)). Replaces Grow when switched on, which waits for #81, #82 and a test that a scheduled run can read the library (#88).
+Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)); **switched on 7 Dec 2026, daily at 03:31 Berlin**, as a scheduled task of the project, which can read the library (tested on #88). It sets `HANNIBAL_LIBRARY` itself, because a scheduled run does not have it set. Grow stops (the owner switches it off; agents cannot change a scheduled task they did not create). Verify (06:00) judges its facts again the same morning.
 
 1. Read [AGENTS.md](../AGENTS.md). **Stop** if the library cannot be read, its manifest does not match, or the last Read pull request is still open.
 2. `npm run queue`: read the passages it lists, in its order. For a **blocked free passage** (an ancient text the library lacks), bring it in first with the `research` skill, as Grow did; that counts towards the run. A blocked book (gate not approved) is skipped.
