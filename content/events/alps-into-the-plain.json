@@ -1,0 +1,37 @@
+{
+  "title": "Down into the plain of the Po",
+  "facts": [
+    "third-day-to-the-plain",
+    "fifteen-days-over-the-alps",
+    "down-among-the-insubres",
+    "livy-taurini-first"
+  ],
+  "who": [
+    "carthaginian-army",
+    "insubres",
+    "taurini"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "stated",
+    "from": [
+      "down-among-the-insubres",
+      "livy-taurini-first"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 15,
+      "of": 15,
+      "sure": "stated"
+    },
+    "from": [
+      "fifteen-days-over-the-alps"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-what-was-left"
+  ]
+}

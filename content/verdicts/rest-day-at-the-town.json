@@ -1,0 +1,8 @@
+{
+  "fact": "rest-day-at-the-town",
+  "hash": "757d299301cb4d5dcc9b16c9504c1d58587810d21e838358f19247de88f5c55f",
+  "verdict": "supported",
+  "reason": "Polybius 3.52 [1] (Greek: ποιησάμενος τὴν παρεμβολὴν καὶ μίαν ἐπιμείνας ἡμέραν αὖθις ὥρμα) gives the camp, the one-day stay and the march on. [2] (ταῖς δʼ ἑξῆς μέχρι μέν τινος ἀσφαλῶς διῆγε τὴν στρατιάν) gives the safe march over the following days up to a point.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

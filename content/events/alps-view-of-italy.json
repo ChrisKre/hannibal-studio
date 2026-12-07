@@ -1,0 +1,37 @@
+{
+  "title": "Hannibal shows the men Italy from the summit",
+  "facts": [
+    "view-of-italy",
+    "goldsworthy-view-uncertain"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "the-pass",
+    "sure": "stated",
+    "from": [
+      "view-of-italy"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 10,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "nine-days-up",
+      "descent-nearly-as-costly"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-descent-on-snow"
+  ],
+  "disputed_by": [
+    "alps-view-of-italy-livy"
+  ]
+}

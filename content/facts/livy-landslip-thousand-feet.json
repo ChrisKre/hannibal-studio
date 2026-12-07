@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says a recent landslip had broken the cliff away to a depth of about a thousand feet, and the cavalry halted there as if at the end of the road",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-36",
+      "words": "recenti lapsu terrae in pedum mille admodum altitudinem abruptus erat"
+    },
+    {
+      "source": "livy-latin-21-36",
+      "words": "velut ad finem viae equites constitissent"
+    },
+    {
+      "source": "livy-foster-21-36",
+      "words": "a recent landslip had carried it away to the depth of a good thousand feet"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "343d1acca25778309fb52f5475d37777f63be9336ded7ea7895c69bfa9c339bb"
+  }
+}

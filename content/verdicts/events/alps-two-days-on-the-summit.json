@@ -1,0 +1,8 @@
+{
+  "event": "alps-two-days-on-the-summit",
+  "hash": "84a6487423d6c28dd807374c84fcaed038554b66d295e0cde173e3a2b057f046",
+  "verdict": "supported",
+  "reason": "3.53.9-10 and Livy 21.35.4-5: two days encamped on the summit after arriving on the ninth day, while stragglers and animals came in. The snow is in 3.54.1 and Livy 21.35.6.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

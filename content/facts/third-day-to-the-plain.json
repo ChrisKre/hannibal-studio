@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the army reached the plain on the third day after the precipices of the cliff path (Paton: in three days); Livy says three days from the lower valleys where the animals were sent to graze",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-56",
+      "words": "τριταῖος ἀπὸ τῶν προειρημένων κρημνῶν διανύσας ἥψατο τῶν ἐπιπέδων"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "in three days' march from the precipice just described reached flat country"
+    },
+    {
+      "source": "livy-latin-21-37",
+      "words": "ibi iumenta in pabulum missa"
+    },
+    {
+      "source": "livy-latin-21-37",
+      "words": "triduo inde ad planum descensum"
+    }
+  ],
+  "status": "compared",
+  "hook": "Paton's 'in three days' and the Greek 'on the third day' can differ by a day, which matters when the days are added up to fifteen",
+  "compared": {
+    "hash": "d4018eba4954ad6540cdf713b403e514ef55fd6dfd4f8867a8e0dfceeb226e3e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "The army reaches the summit",
+  "facts": [
+    "summit-reached",
+    "nine-days-up"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "the-pass",
+    "sure": "stated",
+    "from": [
+      "nine-days-up"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 9,
+      "of": 15,
+      "sure": "stated"
+    },
+    "from": [
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-two-days-on-the-summit"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "fifteen-days-over-the-alps",
+  "hash": "4d3a11dbcc00cac275f6812c8c72ab5e24e1281423e5f9671b39d18a0eca5afa",
+  "verdict": "supported",
+  "reason": "Polybius 3.56 [3] gives five months from New Carthage and fifteen days for the Alps (ἡμέραις δεκαπέντε); Livy 21.38 [1] gives 'quinto mense a Carthagine nova, ut quidam auctores sunt, quinto decimo die Alpibus superatis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

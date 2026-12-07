@@ -1,0 +1,8 @@
+{
+  "event": "alps-landslip-blocks-the-path",
+  "hash": "c3f019635a68cdc367f319f9703420fc8fe3f4a0b0afaa07619c755b1b32ed91",
+  "verdict": "supported",
+  "reason": "3.54.7 describes the place where a landslip had carried the path away. The descent begins on day 11 (3.54.4); the fifteen-day total less three days to the plain and at least a day of road-building puts the cliff no later than day 11.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Hannibal's crossing of the Rhône",
+  "names": {
+    "polybius": "where the river runs in a single stream, about four days' march from the sea"
+  },
+  "facts": [
+    "rhone-crossing-place"
+  ]
+}

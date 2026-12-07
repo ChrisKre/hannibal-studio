@@ -1,0 +1,25 @@
+{
+  "title": "Boats and canoes gathered at the Rhône",
+  "facts": [
+    "rhone-crossing-place",
+    "dugout-canoes",
+    "elephants-thirty-seven"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-volcae-hold-far-bank"
+  ],
+  "topics": [
+    "rivers"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Hanno crosses upstream at an island",
+  "facts": [
+    "hanno-crosses-at-an-island"
+  ],
+  "who": [
+    "hanno"
+  ],
+  "where": {
+    "place": "hanno-crossing-island",
+    "sure": "stated",
+    "from": [
+      "hanno-crosses-at-an-island"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-forced-crossing"
+  ],
+  "topics": [
+    "rivers"
+  ]
+}

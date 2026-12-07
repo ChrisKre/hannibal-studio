@@ -1,0 +1,37 @@
+{
+  "title": "A day of rest at the town",
+  "facts": [
+    "rest-day-at-the-town"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "allobrogian-town",
+    "sure": "stated",
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 2,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town",
+      "envoys-with-branches",
+      "gorge-ambush",
+      "summit-reached",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-envoys-with-branches"
+  ]
+}

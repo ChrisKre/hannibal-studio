@@ -1,0 +1,17 @@
+{
+  "title": "Numidian horse meet Roman horse",
+  "facts": [
+    "first-skirmish-at-the-rhone"
+  ],
+  "who": [
+    "numidian-cavalry",
+    "roman-cavalry"
+  ],
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-elephants-cross"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

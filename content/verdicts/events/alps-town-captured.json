@@ -1,0 +1,8 @@
+{
+  "event": "alps-town-captured",
+  "hash": "2938b31057dc224d8a30aca056004779a20df115871873312e71db4a98b88ffe",
+  "verdict": "supported",
+  "reason": "Polybius 3.51 [10]-[11] says Hannibal attacked 'the town from which the enemy had issued' and took it, right after beating the Allobroges ([9]). It is the same day as the ambush, day 1 by the count back from 3.53 [9].",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

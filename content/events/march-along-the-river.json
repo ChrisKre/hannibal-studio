@@ -1,0 +1,23 @@
+{
+  "title": "Ten days along the river, the rear guarded",
+  "facts": [
+    "river-not-named",
+    "goldsworthy-braneus-rearguard",
+    "polybius-elder-brother"
+  ],
+  "who": [
+    "carthaginian-army",
+    "braneus"
+  ],
+  "where": {
+    "place": "river-of-the-ten-days",
+    "sure": "stated",
+    "from": [
+      "river-not-named"
+    ]
+  },
+  "part_of": "march-to-the-alps",
+  "before": [
+    "alps-allobroges-hold-heights"
+  ]
+}

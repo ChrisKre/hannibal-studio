@@ -1,0 +1,46 @@
+{
+  "claim": "Polybius says Hannibal helped the elder of two brothers drive out the other, and the elder gave the army provisions, new weapons for old, clothes and boots, and guarded its rear as far as the foot of the pass",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "two brothers engaged in a dispute for the royal power"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "The elder sought his alliance"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "aided in expelling him"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "liberally supplied his army with provisions"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "exchanged all their old and damaged weapons for new ones"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "gave most of the men new clothes and boots"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "acted with his army as their rearguard"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "as far as the foot of the pass"
+    },
+    {
+      "source": "polybius-greek-3-49",
+      "words": "τοῦ πρεσβυτέρου"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "2f2da3b309fe522bbb45e92e334d3e72931d01c5f223b6327fda435f3fea4f55"
+  }
+}

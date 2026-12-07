@@ -1,0 +1,34 @@
+{
+  "claim": "Hannibal camped on the ridge and had the path along the cliff built up: in one day it was wide enough for the pack-train and horses, and after three days' work by the Numidians in relays the elephants got across, starving",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-55",
+      "words": "Hannibal encamped on the ridge, sweeping it clear of snow"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "set the soldiers to work to build up the path along the cliff"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "In one day he had made a passage sufficiently wide for the pack-train and horses"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "took the Numidians in relays to work at building up the path"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "in three days he managed to get the elephants across, but in a wretched condition from hunger"
+    },
+    {
+      "source": "polybius-greek-3-55",
+      "words": "μιᾷ"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "1a85c59c45d8f27bba73b0279581511c6f73debdaa2a9e24f9737d376f91458e"
+  }
+}

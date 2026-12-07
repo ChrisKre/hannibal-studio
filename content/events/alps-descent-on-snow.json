@@ -1,0 +1,29 @@
+{
+  "title": "The descent on snow costs nearly as much as the climb",
+  "facts": [
+    "descent-nearly-as-costly",
+    "goldsworthy-snow-on-path"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 11,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "nine-days-up",
+      "descent-nearly-as-costly"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-landslip-blocks-the-path"
+  ],
+  "topics": [
+    "weather"
+  ]
+}

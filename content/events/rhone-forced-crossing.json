@@ -1,0 +1,26 @@
+{
+  "title": "The army forces the crossing; the Gauls are caught from behind",
+  "facts": [
+    "boats-break-the-current",
+    "gauls-caught-from-behind"
+  ],
+  "who": [
+    "hannibal",
+    "hanno"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-magilus-arrives"
+  ],
+  "topics": [
+    "rivers",
+    "battles"
+  ]
+}

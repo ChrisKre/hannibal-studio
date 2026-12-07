@@ -1,0 +1,41 @@
+{
+  "title": "Hannibal takes the Allobroges' town",
+  "facts": [
+    "town-taken"
+  ],
+  "who": [
+    "hannibal",
+    "allobroges"
+  ],
+  "where": {
+    "place": "allobrogian-town",
+    "sure": "stated",
+    "from": [
+      "town-taken"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 1,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town",
+      "envoys-with-branches",
+      "gorge-ambush",
+      "summit-reached",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-rest-day"
+  ],
+  "topics": [
+    "supply",
+    "peoples"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "rhone-volcae-hold-far-bank",
+  "hash": "0393d69afaf896e90f74cef02cfe4fc9da801bd37dc310e7f7ee102a7958ac27",
+  "verdict": "supported",
+  "reason": "Livy 21.26[6]: the Volcae brought their people across and held the far bank in arms. Greek 3.42[4] puts a multitude of barbarians on the far side at the crossing.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

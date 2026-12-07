@@ -1,0 +1,8 @@
+{
+  "event": "alps-ambush-on-the-path",
+  "hash": "c237edcd941fa8c08fc7f24b819f8245a49130e20d74cf7e8c872170d4a35261",
+  "verdict": "supported",
+  "reason": "Polybius 3.51 [2], [4] and [5] give the narrow path, and [7] and [9] give the Allobroges and Hannibal. Counting back from the ninth day at the summit (3.53 [9]) puts the ambush on day 1: summit day 9, gorge and night day 8 (3.53 [6], next day), envoys day 6 (3.52 [7], two days before the gorge), march resumed day 3 (the fourth day counted inclusively, 3.52 [2]), rest day 2 (3.52 [1]), ambush day 1. Note: this assumes the nine days count from the ambush, not from the start of the ascent in 3.50, which is outside from_passages.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

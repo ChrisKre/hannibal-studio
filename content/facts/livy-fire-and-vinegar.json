@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says the soldiers burned a great pile of felled trees against the rock, poured vinegar on the hot stone to make it crumble, then opened a way with iron tools and eased the slope with zigzags so that even the elephants could be led down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-37",
+      "words": "arboribus circa immanibus deiectis detruncatisque struem ingentem lignorum faciunt"
+    },
+    {
+      "source": "livy-latin-21-37",
+      "words": "ardentiaque saxa infuso aceto putrefaciunt"
+    },
+    {
+      "source": "livy-latin-21-37",
+      "words": "ita torridam incendio rupem ferro pandunt molliuntque anfractibus modicis clivos ut non iumenta solum, sed elephanti etiam deduci possent"
+    },
+    {
+      "source": "livy-foster-21-37",
+      "words": "pouring vinegar over the glowing rocks, caused them to crumble"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "57f14a9a695ae3028bb6be02ef387261cb3045722e2bb98610797f2e23f07c39"
+  }
+}

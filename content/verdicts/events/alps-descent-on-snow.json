@@ -1,0 +1,8 @@
+{
+  "event": "alps-descent-on-snow",
+  "hash": "b24f1748c4cce2950f9526a7b43ba4e89a927125d9b7670addbe46a48e8fb02a",
+  "verdict": "supported",
+  "reason": "Summit on day 9 plus two days in camp (3.53.9, Livy 21.35.4-5), then 'next day he broke up his camp and began the descent' (3.54.4), gives day 11. 3.54.4 says the losses were 'nearly as heavy as on the ascent'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

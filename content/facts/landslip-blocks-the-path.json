@@ -1,0 +1,26 @@
+{
+  "claim": "On the way down the army came to a place where the path was too narrow for the elephants or pack-animals to pass, because landslips had carried away about one and a half stades of the mountainside; a detour was given up because of fresh snow",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-54",
+      "words": "reached a place where it was impossible for either the elephants or the pack-animals to pass owing to the extreme narrowness of the path"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "a previous landslip having carried away about one and a half stades of the face of the mountain"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "a further landslip having recently occurred"
+    },
+    {
+      "source": "polybius-paton-3-54",
+      "words": "as a fresh fall of snow made progress impossible he had to abandon this project"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "f9dd40285bbfea422525a0ca19342e7c0769ed98438d522beddb79c082e05fad"
+  }
+}

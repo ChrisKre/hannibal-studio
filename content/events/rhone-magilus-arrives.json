@@ -1,0 +1,23 @@
+{
+  "title": "Envoys from the Po valley; the men fear the Alps",
+  "facts": [
+    "magalus-and-the-boii",
+    "soldiers-fear-the-alps"
+  ],
+  "who": [
+    "magilus",
+    "boii",
+    "hannibal"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-first-skirmish"
+  ]
+}

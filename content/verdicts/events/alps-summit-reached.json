@@ -1,0 +1,8 @@
+{
+  "event": "alps-summit-reached",
+  "hash": "c5cb1bbbbb5dbda99c8a0c2227029f2d3c0e0e303397a1fdeee9d333a1bbac9d",
+  "verdict": "supported",
+  "reason": "Polybius 3.53.9 (on the ninth day, to the summit of the pass) and Livy 21.35.4 (nono die in iugum Alpium perventum est).",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

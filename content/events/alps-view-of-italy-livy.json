@@ -1,0 +1,43 @@
+{
+  "title": "Livy: Hannibal shows the men Italy on the way down",
+  "facts": [
+    "livy-view-on-the-march",
+    "goldsworthy-view-uncertain"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "livy-promontory",
+    "sure": "stated",
+    "from": [
+      "livy-view-on-the-march"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": [
+        11,
+        12
+      ],
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "nine-days-up",
+      "livy-view-on-the-march"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "after": [
+    "alps-two-days-on-the-summit"
+  ],
+  "before": [
+    "alps-landslip-blocks-the-path"
+  ],
+  "disputed_by": [
+    "alps-view-of-italy"
+  ]
+}

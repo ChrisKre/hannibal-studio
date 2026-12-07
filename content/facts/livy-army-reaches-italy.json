@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says writers disagree about the army that reached Italy: the highest figures are 100,000 foot and 20,000 horse, the lowest 20,000 foot and 6,000 horse",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-38",
+      "words": "quantae copiae transgresso in Italiam Hannibali fuerint nequaquam inter auctores constat"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "centum milia peditum viginti equitum"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "viginti milia peditum sex equitum"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "the lowest estimate is twenty thousand foot and six thousand horse"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "army-reaches-italy"
+  ],
+  "compared": {
+    "hash": "af9518c64b9e9a7e532f20070e81d87cc039709201c06775db5ddadfca0e88d6"
+  }
+}

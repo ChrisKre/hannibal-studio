@@ -1,0 +1,28 @@
+{
+  "title": "The elephants cross on earth-covered rafts",
+  "facts": [
+    "elephant-raft-of-earth",
+    "elephants-overboard-polybius",
+    "elephants-overboard-livy",
+    "livy-two-elephant-stories"
+  ],
+  "who": [
+    "elephants",
+    "hannibal"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-scipio-too-late"
+  ],
+  "topics": [
+    "elephants",
+    "rivers"
+  ]
+}

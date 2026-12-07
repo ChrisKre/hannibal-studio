@@ -1,0 +1,24 @@
+{
+  "title": "The Allobroges hold the heights above the road",
+  "facts": [
+    "allobroges-hold-the-road",
+    "goldsworthy-allobroges-no-terms"
+  ],
+  "who": [
+    "allobroges"
+  ],
+  "where": {
+    "place": "allobroges-heights",
+    "sure": "stated",
+    "from": [
+      "allobroges-hold-the-road"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-heights-taken-at-night"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

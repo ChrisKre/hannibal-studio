@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius and Livy both give fifteen days for the crossing of the Alps; Polybius gives five months for the whole march from New Carthage, Livy says some writers put the arrival in the fifth month",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-paton-3-56",
+      "words": "The whole march from New Carthage had taken him five months, and he had spent fifteen days in crossing the Alps"
+    },
+    {
+      "source": "polybius-greek-3-56",
+      "words": "δεκαπέντε"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "quinto mense a Carthagine nova, ut quidam auctores sunt, quinto decimo die Alpibus superatis"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "e255cc3b1b718168ada36a4951ce0f3292f15d098e528ece747a10c6727adde6"
+  }
+}

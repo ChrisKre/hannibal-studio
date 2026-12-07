@@ -1,0 +1,45 @@
+{
+  "title": "The column is ambushed on the narrow path",
+  "facts": [
+    "column-attacked",
+    "animals-over-the-edge",
+    "hannibal-charges-down",
+    "allobroges-routed",
+    "ground-killed-more"
+  ],
+  "who": [
+    "allobroges",
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "narrow-path",
+    "sure": "stated",
+    "from": [
+      "animals-over-the-edge"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 1,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town",
+      "envoys-with-branches",
+      "gorge-ambush",
+      "summit-reached",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-town-captured"
+  ],
+  "topics": [
+    "battles"
+  ]
+}
