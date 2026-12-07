@@ -1,0 +1,8 @@
+{
+  "fact": "hanno-crosses-at-an-island",
+  "hash": "257060effcf176fbee0c5211ed9097316e3c81a0e9a815b5f430293562cb4e07",
+  "verdict": "supported",
+  "reason": "Polybius 3.42.6-8: Hanno went 200 stades upstream to where the river divides round an island and crossed on rafts with no one hindering. Livy 21.27.4-5 gives about 25 miles, a small island and rafts, though he adds that the Spaniards swam across on skins.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

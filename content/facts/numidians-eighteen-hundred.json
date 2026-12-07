@@ -1,0 +1,28 @@
+{
+  "claim": "Among the horse left with Hasdrubal were about 1,800 Numidians and Moors from the Ocean coast; Foster's translation says 'some eight hundred', but his own Latin text, Polybius and the Bohn translation have 1,800",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-22",
+      "words": "Numidae Maurique, accolae Oceani, ad mille octingenti"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "Μαυρουσίων τῶν παρὰ τὸν Ὠκεανὸν χιλίους ὀκτακοσίους"
+    },
+    {
+      "source": "livy-foster-21-22",
+      "words": "some eight hundred Numidians and Moors"
+    },
+    {
+      "source": "livy-spillan-21-22",
+      "words": "to the number of one thousand eight hundred"
+    }
+  ],
+  "hook": "A slip in the standard English translation: a thousand horsemen lost between the Latin and the English",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0fd94487d7251173564438613662064e311206a3c73827021f15851244dee795"
+  }
+}

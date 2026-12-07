@@ -1,0 +1,8 @@
+{
+  "fact": "livy-two-elephant-stories",
+  "hash": "c008a8d36f6f4d7e6194318142322e03d230fee52720311f8df4d5a0f513c90b",
+  "verdict": "supported",
+  "reason": "Livy 21.28.5-6: 'variat memoria actae rei'. Some say the fiercest elephant, provoked by its driver, followed him into the water and drew the herd. 'magis constat ratibus traiectos ... ad fidem pronius est'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

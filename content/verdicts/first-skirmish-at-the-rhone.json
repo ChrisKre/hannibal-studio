@@ -1,0 +1,8 @@
+{
+  "fact": "first-skirmish-at-the-rhone",
+  "hash": "1ba19a9d918de48f95b1c4421b0521e111b9148c285abcc28957c8373f744d3f",
+  "verdict": "supported",
+  "reason": "Livy 21.29.1-4 gives 500 Numidians against 300 Roman horse, about 140 victors (part Gauls) and more than 200 vanquished fallen, the Numidians' flight, and 'hoc principium simul omenque belli'. Polybius 3.44.3 and 3.45.1-2 have 500 Numidians, horse sent by Publius, about 140 Romans and Celts, more than 200 Numidians, and flight. Spillan 21.29.3 reads 'one hundred and sixty'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "hasdrubal-21-elephants",
+  "hash": "2919c3b56638099c8065fc3096d9996ec87597e7ae140c9f60dfcab41f04831b",
+  "verdict": "supported",
+  "reason": "Livy 21.22.2-3 gives Spain to Hasdrubal with 'elephanti viginti unus'; Polybius 3.33.14-16 leaves twenty-one elephants with Hasdrubal in Iberia.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

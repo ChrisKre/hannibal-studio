@@ -1,0 +1,23 @@
+{
+  "author": "Livy",
+  "title": "History of Rome, Book 21",
+  "translator": "D. Spillan and Cyrus Edmonds",
+  "edition": "History of Rome by Titus Livius, books nine to twenty-six, literally translated by D. Spillan and Cyrus Edmonds, Bohn's Classical Library, vol. 2, Henry G. Bohn, London, 1849. Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain. US: published 1849. EU/Germany: the 70-year term runs from the translators' deaths. Wikidata could not be reached from the routine's network (7 Dec 2026), so no death year is recorded here; but both men were adults publishing in 1849, and anyone who did so died long before 1956, so the term ended before 2026 on any reading. To be confirmed against Wikidata by the next run with access. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/9009a9eaed85c8402778cc01109f745633e15135/data/phi0914/phi001/phi0914.phi001.perseus-eng2.xml",
+    "sha256": "fd14d05361f22efac126aaf3ff7dd459a8993663eb95f97982b823e4bdf17c6c",
+    "format": "perseus-tei",
+    "book": 21,
+    "chapters": [
+      21,
+      38
+    ]
+  },
+  "notes": [
+    "A second English witness for Livy, to see where Foster has chosen. A 'literal' Victorian translation: closer to the Latin word order, sometimes to a different reading of the Latin.",
+    "Perseus merged this file from four Bohn volumes; book 21 comes from volume 2 (books 9–26, Spillan and Edmonds jointly), dated 1849 in the file's source description."
+  ]
+}

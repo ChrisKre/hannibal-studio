@@ -1,0 +1,36 @@
+{
+  "claim": "500 Numidian horse sent by Hannibal met 300 Roman horse sent by Scipio; about 140 Romans and Gauls fell and more than 200 Numidians, and the Numidians fled",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-29",
+      "words": "Numidas equites quingentos"
+    },
+    {
+      "source": "livy-latin-21-29",
+      "words": "trecenti Romanorum equites occurrunt"
+    },
+    {
+      "source": "livy-latin-21-29",
+      "words": "victores ad centum quadraginta nec omnes Romani sed pars Gallorum, victi amplius ducenti ceciderunt"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "τῶν Ῥωμαίων καὶ Κελτῶν εἰς ἑκατὸν ἱππεῖς καὶ τετταράκοντα διαφθαρῆναι, τῶν δὲ Νομάδων ὑπὲρ τοὺς διακοσίους"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "πεντακοσίους τῶν Νομαδικῶν ἱππέων"
+    },
+    {
+      "source": "livy-spillan-21-29",
+      "words": "one hundred and sixty"
+    }
+  ],
+  "hook": "Livy calls it the beginning of the war; he and Polybius agree on the dead, only the Bohn translation reads 160",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9e053d9f8f89ddeb40ff9625bbf6d2c2e0e0a27e4c72620001027d539557ebcd"
+  }
+}

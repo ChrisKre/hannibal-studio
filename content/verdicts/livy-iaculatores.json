@@ -1,0 +1,8 @@
+{
+  "fact": "livy-iaculatores",
+  "hash": "63dbaeb0abb00b0866f3b767cd9c6421374eb75f24b46ea2f5197ef00c79e821",
+  "verdict": "supported",
+  "reason": "Livy 21.21.11 has 'maxime iaculatorum, levium armis'; Foster 21.21.11 renders 'lightarmed slingers chiefly' and Spillan 21.21.11 'light-armed spearmen', as the hook says.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

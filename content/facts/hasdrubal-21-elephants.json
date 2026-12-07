@@ -1,0 +1,34 @@
+{
+  "claim": "Hannibal left his brother Hasdrubal in charge of Spain, with 21 elephants among his forces",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-22",
+      "words": "Hasdrubali fratri, viro impigro, eam provinciam destinat"
+    },
+    {
+      "source": "livy-latin-21-22",
+      "words": "elephanti viginti unus"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "ἐλέφαντας εἴκοσι καὶ ἕνα"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "With his brother Hasdrubal in Iberia he left"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "twenty-one elephants"
+    }
+  ],
+  "hook": "Not every elephant went to Italy: 21 stayed behind in Spain",
+  "status": "compared",
+  "disputed_by": [
+    "bohn-livy-other-numbers"
+  ],
+  "compared": {
+    "hash": "441ab402a55ca726578f198a8ea0cdea180f2b9f7297527620a710c72439f34a"
+  }
+}

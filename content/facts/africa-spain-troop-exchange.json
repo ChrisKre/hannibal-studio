@@ -1,0 +1,32 @@
+{
+  "claim": "Hannibal sent soldiers from Spain to Africa and from Africa to Spain; to Africa went 13,850 foot, 870 Balearic slingers and 1,200 horse, the same numbers in Livy and Polybius",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-21",
+      "words": "tredecim milia octingentos quinquaginta pedites caetratos misit in Africam et funditores Baliares octingentos septuaginta, equites mixtos ex multis gentibus mille ducentos"
+    },
+    {
+      "source": "livy-latin-21-21",
+      "words": "ut Afri in Hispania Hispani in Africa"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "ἐκ μὲν Λιβύης εἰς Ἰβηρίαν, ἐκ δʼ Ἰβηρίας εἰς Λιβύην διεβίβαζε στρατιώτας"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "ἱππεῖς μὲν χίλιοι διακόσιοι, πεζοὶ δὲ μύριοι τρισχίλιοι ὀκτακόσιοι πεντήκοντα, πρὸς δὲ τούτοις Βαλιαρεῖς ὀκτακόσιοι ἑβδομήκοντα"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "mustering together twelve hundred cavalry and thirteen thousand eight hundred and fifty foot"
+    }
+  ],
+  "hook": "Livy and Polybius give the same exact numbers, down to the last fifty men",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5851ccd881ae216070d23ef30f2f3f51c1026a1a1912d5039a9734f2c1f83105"
+  }
+}

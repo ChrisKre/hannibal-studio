@@ -12,12 +12,13 @@
     "format": "perseus-tei",
     "book": 3,
     "chapters": [
-      50,
+      33,
       56
     ]
   },
   "notes": [
     "A second English witness, to see where a translator has chosen. No section numbers: cite by chapter, and find the section in Paton or the Greek.",
-    "Shuckburgh's notes and the chapter titles added by editors are dropped."
+    "Shuckburgh's notes and the chapter titles added by editors are dropped.",
+    "3.33–3.49 added on 7 Dec 2026 (Grow) as rivals to Livy 21.21–30. Paton, the cited translation, could not be fetched for these chapters: LacusCurtius was not reachable from the routine network. Facts from Polybius in this range wait for Paton, or rest on this text with the reason given."
   ]
 }

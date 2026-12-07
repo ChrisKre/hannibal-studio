@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says Hannibal tried to cross the Rhone where it ran in a single stream, about four days' march from the sea",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "κατὰ τὴν ἁπλῆν ῥύσιν, σχεδὸν ἡμερῶν τεττάρων ὁδὸν ἀπέχων στρατοπέδῳ τῆς θαλάττης"
+    },
+    {
+      "source": "polybius-shuckburgh-3-42",
+      "words": "where the stream was single, at a distance of four days’ march from the sea"
+    }
+  ],
+  "hook": "A distance from the sea, not a name: Polybius does not name the place of the crossing here",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a688a4b35aba57dd156363c8850317aaa10c301071aee6197408ae7f8a7fa721"
+  }
+}

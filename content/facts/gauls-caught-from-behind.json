@@ -1,0 +1,28 @@
+{
+  "claim": "As the Gauls faced the boats, Hanno's men fell on their camp from behind (Livy: captured it; Polybius: set it on fire), and the Gauls broke and fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-28",
+      "words": "terribilior ab tergo adortus clamor castris ab Hannone captis"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "trepidique in vicos passim suos diffugiunt"
+    },
+    {
+      "source": "polybius-greek-3-43",
+      "words": "τινὲς μὲν αὐτῶν ἐνεπίμπρασαν τὴν στρατοπεδείαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-43",
+      "words": "were quickly repulsed and put to flight"
+    }
+  ],
+  "hook": "Caught between a fleet in front and fire behind",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "492eacc8bda8bd8cd59c05a82e5bb3c6b5699c274387f6aac5a731b25e2ec301"
+  }
+}

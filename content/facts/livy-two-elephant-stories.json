@@ -1,0 +1,28 @@
+{
+  "claim": "Livy reports two traditions of how the elephants crossed: that the herd followed an enraged elephant into the river after its driver, or that they were ferried on rafts; he holds the rafts more credible",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-28",
+      "words": "certe variat memoria actae rei"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "ferocissimum ex iis inritatum ab rectore suo, cum refugientem in aquam nantem sequeretur, traxisse gregem"
+    },
+    {
+      "source": "livy-latin-21-28",
+      "words": "ceterum magis constat ratibus traiectos"
+    },
+    {
+      "source": "livy-foster-21-28",
+      "words": "It is, however, more generally believed that they were carried across on rafts"
+    }
+  ],
+  "hook": "Even Livy did not know for sure, and said so",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b5de9b3416d6c23868c1acc1edb7d064daa89d639764bbc200e66fd6b392ff18"
+  }
+}

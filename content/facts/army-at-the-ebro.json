@@ -1,0 +1,28 @@
+{
+  "claim": "Livy and Polybius both give Hannibal about 90,000 foot and 12,000 horse when he set out over the Ebro",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-23",
+      "words": "nonaginta milia peditum, duodecim milia equitum Hiberum traduxit"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "πεζῶν μὲν ἔχων εἰς ἐννέα μυριάδας, ἱππεῖς δὲ περὶ μυρίους καὶ δισχιλίους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "ninety thousand infantry and about twelve thousand cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "After crossing the Iber"
+    }
+  ],
+  "hook": "The starting figure, against which every later loss can be measured",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4d95bc2976366b69954bdcad013a96de6868bd16c32286394e64a8eeca19c1d2"
+  }
+}

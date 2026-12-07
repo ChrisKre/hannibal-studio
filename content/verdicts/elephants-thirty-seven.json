@@ -1,0 +1,8 @@
+{
+  "fact": "elephants-thirty-seven",
+  "hash": "3b519bca81fc77fd3a0bb9266bb8b3e98496dacefe40fd59af573f958a98a6e2",
+  "verdict": "supported",
+  "reason": "Polybius 3.42.11: the crossing of the elephants gave him most difficulty; 'ἦσαν δʼ ἑπτὰ καὶ τριάκοντα τὸν ἀριθμόν'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

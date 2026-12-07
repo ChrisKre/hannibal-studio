@@ -1,0 +1,8 @@
+{
+  "fact": "bohn-livy-other-numbers",
+  "hash": "90fddf7854490f493d48e484a28fa8547525fdf5cb684152b5733684817a2cff",
+  "verdict": "supported",
+  "reason": "Spillan 21.22.3 gives 'four hundred horsemen of the Libyphœnicians', 'two hundred horse' of Ilergetes and 'fourteen elephants'. Latin 21.22.3 has 'quadringenti quinquaginta', 'trecenti equites' and 'elephanti viginti unus', which match Polybius 3.33.15-16 (450, 300, 21). None of the passages says which Latin reading Bohn followed. Polybius 3.33.18 says he took these figures from Hannibal's tablet, so the hook holds.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

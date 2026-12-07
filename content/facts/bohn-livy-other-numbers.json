@@ -1,0 +1,46 @@
+{
+  "claim": "The Bohn translation of Livy gives Hasdrubal 14 elephants, 400 Libyphoenician horse and 200 Ilergete horse, where the Loeb Latin text has 21, 450 and 300, as Polybius does; which Latin reading Bohn followed is not in the library",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "livy-spillan-21-22",
+      "words": "fourteen elephants"
+    },
+    {
+      "source": "livy-spillan-21-22",
+      "words": "four hundred horsemen of the Libyphœnicians"
+    },
+    {
+      "source": "livy-spillan-21-22",
+      "words": "amounting to two hundred horse"
+    },
+    {
+      "source": "livy-latin-21-22",
+      "words": "elephanti viginti unus"
+    },
+    {
+      "source": "livy-latin-21-22",
+      "words": "quadringenti quinquaginta"
+    },
+    {
+      "source": "livy-latin-21-22",
+      "words": "trecenti equites"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "Λιβυφοινίκων μὲν καὶ Λιβύων τετρακοσίους πεντήκοντα, Λεργητῶν δὲ τριακοσίους"
+    },
+    {
+      "source": "polybius-greek-3-33",
+      "words": "ἐλέφαντας εἴκοσι καὶ ἕνα"
+    }
+  ],
+  "hook": "The Bohn translation counts fewer elephants than the Loeb Latin text; the Loeb Latin agrees with the figures Polybius took from Hannibal’s tablet",
+  "status": "compared",
+  "disputed_by": [
+    "hasdrubal-21-elephants"
+  ],
+  "compared": {
+    "hash": "c4e6be97a1a42949593be6105af3d04351bb3b96e7e08be39b0b3cb3f72060a2"
+  }
+}

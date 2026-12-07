@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius calls false the historians who say a god or hero showed Hannibal the way over the Alps; he says Hannibal used native guides",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-greek-3-47",
+      "words": "εἰ μὴ θεὸς ἤ τις ἥρως ἀπαντήσας τοῖς περὶ τὸν Ἀννίβαν ὑπέδειξε τὰς ὁδούς"
+    },
+    {
+      "source": "polybius-shuckburgh-3-47",
+      "words": "they are both false and inconsistent"
+    },
+    {
+      "source": "polybius-greek-3-48",
+      "words": "ὁδηγοῖς καὶ καθηγεμόσιν ἐγχωρίοις ἐχρῆτο"
+    },
+    {
+      "source": "polybius-shuckburgh-3-48",
+      "words": "he employed native guides and pioneers"
+    }
+  ],
+  "hook": "Polybius compares such writers to tragedians who need a god from the machine to end an impossible plot",
+  "status": "compared",
+  "disputed_by": [
+    "livy-dream-at-the-ebro"
+  ],
+  "compared": {
+    "hash": "71fde0c323e5bb104e35da932c5e95afb5b787a4aebaf32b4b15af4e524566d1"
+  }
+}

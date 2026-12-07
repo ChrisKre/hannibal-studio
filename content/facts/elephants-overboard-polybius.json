@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius says some elephants threw themselves into the river in mid-crossing; their Indian riders all drowned, but the elephants got across, breathing through raised trunks and walking mostly on the bottom",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-46",
+      "words": "ὧν τοὺς μὲν Ἰνδοὺς ἀπολέσθαι συνέβη πάντας, τοὺς δʼ ἐλέφαντας διασωθῆναι"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "ἐξαίροντες ταύτας ὑπὲρ τὸ ὑγρὸν καὶ διαπνέοντες"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "τὸ πολὺ καθʼ ὕδατος ὀρθοὶ ποιούμενοι τὴν πορείαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-46",
+      "words": "saved by the strength and great length of their probosces"
+    }
+  ],
+  "hook": "Elephants used their trunks like snorkels; their riders had no such luck",
+  "status": "compared",
+  "disputed_by": [
+    "elephants-overboard-livy"
+  ],
+  "compared": {
+    "hash": "46757c20a676dd97b329e481b6a68f6e3974f731e95966501bb4dd611022cf4b"
+  }
+}

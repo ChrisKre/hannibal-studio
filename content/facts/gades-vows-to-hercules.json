@@ -1,0 +1,20 @@
+{
+  "claim": "Before setting out, Hannibal went to Gades and paid his vows to Hercules, binding himself with new vows if the rest went well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-21",
+      "words": "Gades profectus Herculi vota exsolvit novisque se obligat votis, si cetera prospera evenissent"
+    },
+    {
+      "source": "livy-foster-21-21",
+      "words": "he went to Gades and discharged his vows to Hercules, binding himself with fresh ones"
+    }
+  ],
+  "hook": "In Livy the war begins with a religious act: old vows paid, new ones made, on condition of success",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "13d51dcd20bab21d0c04707f3fb102369bd8b7ebdff4ad4a2371e8481b34b3fe"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "claim": "Livy reports a story that at the Ebro Hannibal saw in his sleep a youth of divine aspect who said Jupiter had sent him to guide Hannibal into Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-22",
+      "words": "ibi fama est in quiete visum ab eo iuvenem divina specie"
+    },
+    {
+      "source": "livy-latin-21-22",
+      "words": "ducem in Italiam Hannibali missum"
+    },
+    {
+      "source": "livy-foster-21-22",
+      "words": "he saw in his sleep a youth of godlike aspect, who declared that he was sent by Jupiter to lead him into Italy"
+    }
+  ],
+  "hook": "Livy tells it as hearsay ('fama est', 'as they tell'): a divine guide, and behind Hannibal a serpent that is the devastation of Italy",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-no-divine-guide"
+  ],
+  "compared": {
+    "hash": "6e849b3e9ac24fc74982d5a53f580e10c88c7ad20aec299a32df9ccba46aebb4"
+  }
+}
