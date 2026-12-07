@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-An open design topic collects a painted campaign-map look and effects tried in mock-ups: [painted-look-and-effects](design/painted-look-and-effects.md) (open, not decided; the fresco look stays).
+The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026, not built: the code below still paints fresco until [#69](https://github.com/ChrisKre/hannibal-studio/issues/69)). What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
 
 ## Commands
 

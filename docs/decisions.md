@@ -2,6 +2,23 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: the look of the videos
+
+Settled by the owner on the style sheet (three rounds of mock-ups, 6 and 7 December) and on [#66](https://github.com/ChrisKre/hannibal-studio/issues/66). The numbers and stills are in the [style guide](style.md). Nothing of it is in the code yet: the studio draws the fresco look until the painted look is built beside it ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)).
+
+| Decision | Why |
+|---|---|
+| **The videos are designed in the painted campaign-map look**, built from separate layers: ground, rivers, path, woods, snow, light, paper, troops, standards, words. It is built in the code beside fresco, and the owner compares both on the real film (#69) | The fresco look approved at gate G3 did not match what the finished videos should look like; every element must be animatable on its own |
+| **The style has two levels: a house style shared by every campaign, and a campaign theme on top** (light, palette, material, lettering, ornament) | Later campaigns (Caesar, the Huns, British and German history) get their own look from a new theme, not new drawing code; "that makes the app flexible and adjustable to create new videos easily" |
+| **Hannibal theme: palette A in evening light.** The wall-painting and Mediterranean palettes stay on file as alternatives. Mosaic ground and the pale old-map palette are dropped | The owner asked for "golden hour and antique" and picked A in every round |
+| **Light is a ladder of day, evening, golden hour and night; evening is the default.** It follows the hour the script or episode names and moves continuously when time is fast-forwarded. Each hour names its fact or is marked as an assumption. The time plate shows in the preview and is hidden in the film ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)) | The owner liked day and evening and saw uses for golden hour; timelines should be derived from facts and sources, above all in battles of several days |
+| **Counters are painted wood blocks in two styles (worn and clean), both kept; a scene or a group in it names which.** Each has a plain state and a hero state for close scenes. Glazed tile and bronze are dropped | "The troops must be simple but they are also the main characters in some parts"; bronze shone too bright; owner and agent should switch styles easily |
+| **Standards come in three ranks, and a portrait sits inside the cloth of rank 1.** The banner on the wooden pole stays. The rank 3 pennant, the coin and the disc on the pole are not taken | The owner is happy with ranks 1 and 2 and their detail; minor figures need a simpler one, still to be found ([#143](https://github.com/ChrisKre/hannibal-studio/issues/143)) |
+| **Lettering is Cinzel; scroll, cards and tags are one sheet between parchment and papyrus; no meander** | Picked on the sheet; full papyrus was too much |
+| **A first pilot of one or two minutes from the Rhône half comes before eight minutes**, in this order: decisions and style guide, the painted look in the repo as a theme, the pilot | The longest film so far is 39 seconds; the owner wants to try a first video soon |
+
+Still open, each with its discussion: the rank 3 standard, portraits and emblems ([#143](https://github.com/ChrisKre/hannibal-studio/issues/143)); walled towns ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)); what a picture may show beyond its fact, visible tags, woods, and which effects come first ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)).
+
 ## 7 December 2026: the Alps video becomes 20 minutes, from the Rhône to Italy
 
 | Decision | Why |

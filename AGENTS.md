@@ -84,6 +84,6 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md) (decided 7 Dec, not built) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
-| Map look and moods | `docs/history/code/style.ts.txt`, `moods.ts.txt` (approved look, match it) |
+| Map look and moods | [style guide](docs/style.md) (the look the videos are designed in; decided 7 Dec, not built). `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, what the code draws today) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [history/](docs/history/) |

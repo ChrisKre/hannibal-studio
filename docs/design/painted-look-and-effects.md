@@ -1,8 +1,8 @@
 # Design topic: a painted campaign-map look, and effects a scene can call
 
-**Status: open.** Nothing here is decided. This page records what five rounds of mock-ups on 6 December 2026 showed, and a proposed path. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Tracked by the discussion issue [#66](https://github.com/ChrisKre/hannibal-studio/issues/66).
+**Status: the look is decided, the effects are open.** The owner settled the look on 7 December 2026: see [decisions](../decisions.md) and the [style guide](../style.md), which replace what this page says about colours, counters and standards. Still open, and tracked by the discussion issue [#145](https://github.com/ChrisKre/hannibal-studio/issues/145): what a picture may show beyond its fact, whether tags show in the film, woods, and which effects a video needs first. The standards' rank 3, portraits and walled towns have their own page, [standards-and-cities](standards-and-cities.md).
 
-**Until then nothing changes:** the fresco look approved at gate G3 stays the studio's look, and the scene format stays as [content.md](../content.md) describes it. Agents add findings here; they do not build on the idea or decide it.
+**The code has not changed:** the studio draws the fresco look until the painted look is built beside it ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)), and the scene format stays as [content.md](../content.md) describes it. Agents add findings here; they do not build on the open questions or decide them. This page records what the mock-ups of 6 and 7 December showed.
 
 ## The idea
 
@@ -147,13 +147,13 @@ This overlaps with [agent-scene-authoring](agent-scene-authoring.md), which asks
 
 | Question | Who decides |
 |---|---|
-| Does the painted look replace fresco, or do both stay? | Owner, at a gate |
-| Are evidence tags visible in the film, or only in the preview and the description? | Owner |
-| Portraits: yes or no, from where, and how is illustration marked? | Owner |
-| Woods: invented and marked, or researched per stage? | Owner |
-| May fighting detail no source gives be shown as marked interpretation? | Owner, with #46 |
-| Which effects does the Alps video need first? | Owner, from the Alps script |
+| May fighting detail no source gives be shown as marked interpretation? | Owner, with #46 and [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) |
+| Are evidence tags visible in the film, or only in the preview and the description? (The time plate is hidden in the film.) | Owner, #145 |
+| Woods: invented and marked, or researched per stage? | Owner, #145 |
+| Which effects does the Rhône and Alps episode need first, and how long may each last? | Owner, from the script, #145 |
 | Sound, pacing (effects per beat), vertical cuts and thumbnails | Not looked at yet |
+
+Answered on 7 December 2026 ([decisions](../decisions.md)): the painted look is built beside fresco and compared on the real film; portraits go inside the rank 1 standard (their source is open, [#143](https://github.com/ChrisKre/hannibal-studio/issues/143)).
 
 ## How to work on it
 
