@@ -12,6 +12,8 @@ export interface Stage {
   saddle: { x: number; y: number; height: number } | null;
   /** Views for the map's stills: centre in stage metres, the picture's width in metres. */
   shots?: Record<string, { x: number; y: number; width: number }>;
+  /** Places marked without a source naming them (data/map/STAGE.json `marks`): reckoned or chosen, never firm. */
+  marks?: { id: string; label: string; grade: "reckoned" | "chosen"; x: number; y: number }[];
 }
 export interface Rivers {
   km2Min: number;

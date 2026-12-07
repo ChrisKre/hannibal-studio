@@ -1,0 +1,312 @@
+{
+  "stage": {
+    "width": 4800,
+    "height": 2700,
+    "cell": 20,
+    "heights": {
+      "min": -2.5,
+      "max": 1164.6
+    }
+  },
+  "config": "8c7dda24ff7abb72971a1fa29aab1ebe1bc8d9801b5516a5e944cfa1bcf1773b",
+  "inputs": {
+    "dem/N43_00_E004_00": "3fdd8d56c7d236389c7dffdd2bdd613d7dbff631410a9f5cdd7ddc9a19096b43",
+    "wbm/N43_00_E004_00": "0fcf69da31d7dd51fbe90f4e9c430be4561bcf68d6467e3224c36433da28f0e3",
+    "dem/N43_00_E005_00": "66e133cc87539928d41d495b6a06645d522923c39131a25cd721afb12b8052fc",
+    "wbm/N43_00_E005_00": "ae26c9655ce9ce23e7d058f3c59cf8869c06b59c46c0b19e7858183ad6bf2b23",
+    "dem/N44_00_E004_00": "30eef7e3d6675a4df0fd8ffd5d5e398cc95b6f5bd28d6071b10439d9670f08b4",
+    "wbm/N44_00_E004_00": "5fcd73198a85ebe7ea795fb1d48d5439b618197aa937f826a0df9fac4c5df40c",
+    "dem/N44_00_E005_00": "a7f8ea2907a43821d6b5cd48e00e7f025f5a7c480de4908b310cc24f9125c1e0",
+    "wbm/N44_00_E005_00": "e0b0edcfb3ca8c1f50db383caec5cda9edbf7bbb528acb6949d4fac60521b19b",
+    "dem/N43_00_E002_00": "a8c8d52fb2727dcb100eb2a8d975b617aa83ed5f03bf37e65d43fd411701e0c5",
+    "wbm/N43_00_E002_00": "9309711597cd3fca027d21b92dddc2d922f47f3f1df28ba82555b2adb6f1b83a",
+    "dem/N43_00_E003_00": "8b077dabb58ae1503325bd243eaa7c13f804599d1c403c4d38cc518b62292d0e",
+    "wbm/N43_00_E003_00": "f7d2b9a4eddc97baa32273399d2f3c432a095fc12dafdd7c10e29aa5f5428892",
+    "dem/N43_00_E006_00": "f8a4d16189b62a7609754ee9051bcebb835e80423b4f6fa090f5d7b764ff15cd",
+    "wbm/N43_00_E006_00": "9580d71b86cc15c2fb80975fc594c75bf4a92e8aff443d27f6702b25faecef33",
+    "dem/N43_00_E007_00": "234bb778988bde3a554a45184b8328e67accd8187d2b8745a4c456d41edd6466",
+    "wbm/N43_00_E007_00": "0ba22c7964ee1f185520c3bb5da5917319c8a77cf476e0a345ebbe63113b053e",
+    "dem/N43_00_E008_00": "bb390a3ff4087d2fa69019d22da2942d0fcce16fb2af5d777174d351a5db7356",
+    "wbm/N43_00_E008_00": "e25e3d79e8877fa01b64452a48ae998ec5e611f09a5f9babfa55e266d16bc597",
+    "dem/N44_00_E002_00": "6a4fc7c022b2f7c066e04a7323e7410fabb6cecac1a7014b71df5263d7063ded",
+    "wbm/N44_00_E002_00": "c9d045b600ca21460083df5888393d06e975c666cfcb18825d799f4bd85e9229",
+    "dem/N44_00_E003_00": "56bc2e9d076297a247221431c124ec6f1fda300a18da68d76754726777480bf1",
+    "wbm/N44_00_E003_00": "4df8c16218dbac5330ee921edd28a16ca08bc8f0b7c28eea9b39012fb35c5af5",
+    "dem/N44_00_E006_00": "f5281ba7e3f3482b351716be32ec91a350004a8c1abee05f6eff08bdc6ad59a3",
+    "wbm/N44_00_E006_00": "01e6c2534b92d280c6168debe3c5ef010914ae834601ab57a69a6d857c9a5849",
+    "dem/N44_00_E007_00": "46c935ca378cb9b0e78b98c7232d9552b6d37248de6ce123ba187abb3954e352",
+    "wbm/N44_00_E007_00": "81d8d3a511a9e4c3f5574c67238e325eb3de568c5cb7396be4cdf64d9ac3a871",
+    "dem/N44_00_E008_00": "3838f816be042d16978f2cfa2bc92e54d063b1ec2744de3427e88e4fa84ac9d8",
+    "wbm/N44_00_E008_00": "447888a0436752f06f34d141a75ca810c7401c3c47fcc0d77000a1659717f885",
+    "dem/N45_00_E002_00": "798e60604e454eca9516a4f3e03937a09737078c3fcd3fd5732c5421409dbf4c",
+    "wbm/N45_00_E002_00": "3e0c02fdca92ce619f0bcbc71f91c5d906a57f3edefab7fc6b6997d1b4c15661",
+    "dem/N45_00_E003_00": "6f0d215f4df43ad728481a1ebac50183e1800413abd15f776938c756c97d288f",
+    "wbm/N45_00_E003_00": "327b2b7cba64225d861cfa0cf7a3d5c89c554b7e7ab366e30063cd4dc4b6b174",
+    "dem/N45_00_E004_00": "ccebea0a93d3ba6bfa3da64e1c309d7b80ba306ee8d1808ce9cbba7bd8b4c27f",
+    "wbm/N45_00_E004_00": "60443aec26658d4b8452eabba6ad397c531065b5c9d8c5512200f07378cb2fee",
+    "dem/N45_00_E005_00": "4eeb2dca54ba63c0e0e25407df5d1f128dbcaa5cb315bae63b00d78921061dcf",
+    "wbm/N45_00_E005_00": "e3d5ca6335a1470faa6cabab89cc215e481e9edc44d5fdbd812ffd93f8c79062",
+    "dem/N45_00_E006_00": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+    "wbm/N45_00_E006_00": "c76a5df65b7595aa11a06ebae2c836e8b98b7b3aede942c58659945b6c505bf3",
+    "dem/N45_00_E007_00": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+    "wbm/N45_00_E007_00": "e397b4bba57725a096f3c2b131d8af299c01707c41873a00f317ee07dee08daa",
+    "dem/N45_00_E008_00": "02fac5d646f443f4f288a3d59b4cb995300e1c4fcbe4b5c1c6078a165a3d9ad4",
+    "wbm/N45_00_E008_00": "caf3d7744d49cba0bf532a71911145b6d5507788737cba327377b8cc50b3eee2",
+    "dem/N46_00_E002_00": "91fc9f2cae07e2bf1c41fd0b52cc562f2b4d2ecf48465f9b12b46bbd7e90acda",
+    "wbm/N46_00_E002_00": "bd77978f829f5415d3fcbabce503976232173a484ac107e40b7af156fcf28e92",
+    "dem/N46_00_E003_00": "d0023a9f172a1927d4372f10a93f91b9bfa191dd0b2b1de6fe650f3979bfdd3f",
+    "wbm/N46_00_E003_00": "303eb90cfa7c0e10df54c47d455a260e836e1f5839db8508fe16303ff05dcf35",
+    "dem/N46_00_E004_00": "d5efb23bfc44cba0d4b05b633786839b1614f0530491b96bba1868db2ea04f05",
+    "wbm/N46_00_E004_00": "549543e652d138565eb2b1acd0546f2b4d987f7e8c2f76baa94236be5a5be556",
+    "dem/N46_00_E005_00": "8fac93eb4ebc73a060e0fc93ff83d1344d5a795c87da74b5beddce7df2fd4816",
+    "wbm/N46_00_E005_00": "27c284dbc658ee46c21abb970aa24c02f7d9937b3d521ebfd78b4ac58b3a6ec6",
+    "dem/N46_00_E006_00": "43372378d9fdbcba2d8acd6a2b58c8a0d19ba7d2d49e16297bc48d9365f26493",
+    "wbm/N46_00_E006_00": "5d25a24d235d2041dc583b69eada19e10cc52acf9112377632638aecc95513e0",
+    "dem/N46_00_E007_00": "426e3d1492d94e4f23d444843f852ff5be675da5c4c14e661b5642006864047d",
+    "wbm/N46_00_E007_00": "cb5939186994bd308f86e6903acd916afb94074684b0b1ffaf9957698be75032",
+    "dem/N46_00_E008_00": "47769664394ee1ff3b51f5c1b43a3441d7f7bce8d086d0ed2f3a892b895fae3e",
+    "wbm/N46_00_E008_00": "c79ac2a9932e5c1161c2014b8d36c033ec822ee1c1df802d632b0734a5174574",
+    "dem/N47_00_E002_00": "4728b883b31f3e4be23acc447d4bda9045231ec5ef4e43f176a228e66aa524d2",
+    "wbm/N47_00_E002_00": "3a993e293f10c4ea11158ccaa1aa493228391d57ed018a48b1ad0accac964060",
+    "dem/N47_00_E003_00": "28a887eb305ba36e0d14bd9a3af952848d17eb6cd5c07241d9f652411039ec8b",
+    "wbm/N47_00_E003_00": "dc55306c45a4759450fa74a20a59d76f2cf56ece7ddbe59c0d37e84501425542",
+    "dem/N47_00_E004_00": "4aa6db5e86e1925156dd060f9cb184f9d9ec332a98443a05d0ce3e3209c62ce5",
+    "wbm/N47_00_E004_00": "dc3e0d24a7ed9c3c2c98c586be1184701bcf8ee2252c3d0267c2f1a7100328aa",
+    "dem/N47_00_E005_00": "fd23d2d44c1da4a8bb5dcc29c0152d48698ff32e7a8ebbd61cd28f3221a784f0",
+    "wbm/N47_00_E005_00": "2f08f0e3eb2459c0a02aca895caf5736a736d96c148b294067c7b2dfcf986b99",
+    "dem/N47_00_E006_00": "e5bdbe746e733909f0644d69a94d5d8434fa388a3766e05400bec6a1820b8717",
+    "wbm/N47_00_E006_00": "55bbfe1ac37d8620bd3bff33853f6b917a494375f59a5a7d3a8b0d1fd8ce927d",
+    "dem/N47_00_E007_00": "5012dc32581b4aebbe71dec6f22507a2944b5e6b7f8fa301b0876f947976298b",
+    "wbm/N47_00_E007_00": "54018af44f9d66fe3992245f207374ce75035ff56cb7b923a09986d4a9aee0cc",
+    "dem/N47_00_E008_00": "4e2917429d65e049a4f1ddee2093f7fc50f11d22d0fd7cee85f5c8334186d7fe",
+    "wbm/N47_00_E008_00": "1328848b7f9312f17666b7be3f92c7f891c2383df94505cd062fc45548fdbd3c"
+  },
+  "code": {
+    "build.ts": "679a385e0a5f21c66992f77013b04fe37d5e3c0a226e5a13486eed26f3617652",
+    "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
+    "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
+    "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
+  },
+  "outputs": {
+    "relief.bin": "d55d441f9232498f191301080cfd55a150874b60e37ef794fb3b08e26bbef1aa",
+    "rivers.json": "e424e77b96bc5034db67eaff74a31bd615e6df7a6aeadcb704d86a5b5baf9c53",
+    "stage.json": "69364aa714e8d904922f3b7d9719cd307f723d1900e5ba7b9608c7246cefbbf0"
+  },
+  "lakes": {
+    "note": "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.",
+    "list": [
+      {
+        "lon": 4.7567,
+        "lat": 44.087,
+        "km2": 0.43,
+        "surface": 25
+      },
+      {
+        "lon": 4.8343,
+        "lat": 43.9866,
+        "km2": 0.3,
+        "surface": 18
+      },
+      {
+        "lon": 4.6955,
+        "lat": 43.6886,
+        "km2": 0.26,
+        "surface": -1
+      },
+      {
+        "lon": 5.0961,
+        "lat": 43.7771,
+        "km2": 0.23,
+        "surface": 87
+      },
+      {
+        "lon": 4.9845,
+        "lat": 43.87,
+        "km2": 0.22,
+        "surface": 52
+      },
+      {
+        "lon": 5.1514,
+        "lat": 43.7429,
+        "km2": 0.22,
+        "surface": 103
+      },
+      {
+        "lon": 4.5873,
+        "lat": 43.8909,
+        "km2": 0.2,
+        "surface": 9
+      },
+      {
+        "lon": 4.2091,
+        "lat": 43.7096,
+        "km2": 0.19,
+        "surface": 9
+      },
+      {
+        "lon": 4.8474,
+        "lat": 44.0267,
+        "km2": 0.17,
+        "surface": 19
+      },
+      {
+        "lon": 4.4755,
+        "lat": 43.7569,
+        "km2": 0.17,
+        "surface": 44
+      },
+      {
+        "lon": 4.4689,
+        "lat": 43.7538,
+        "km2": 0.16,
+        "surface": 47
+      },
+      {
+        "lon": 4.4709,
+        "lat": 43.7505,
+        "km2": 0.16,
+        "surface": 46
+      },
+      {
+        "lon": 4.1973,
+        "lat": 44.0003,
+        "km2": 0.14,
+        "surface": 78
+      },
+      {
+        "lon": 4.6544,
+        "lat": 43.6686,
+        "km2": 0.12,
+        "surface": 0
+      },
+      {
+        "lon": 4.7066,
+        "lat": 44.1294,
+        "km2": 0.09,
+        "surface": 30
+      },
+      {
+        "lon": 4.9657,
+        "lat": 44.0161,
+        "km2": 0.09,
+        "surface": 26
+      },
+      {
+        "lon": 4.5801,
+        "lat": 43.9288,
+        "km2": 0.09,
+        "surface": 11
+      },
+      {
+        "lon": 4.8042,
+        "lat": 43.8099,
+        "km2": 0.09,
+        "surface": 9
+      },
+      {
+        "lon": 4.2018,
+        "lat": 43.7079,
+        "km2": 0.09,
+        "surface": 9
+      },
+      {
+        "lon": 4.6893,
+        "lat": 43.6873,
+        "km2": 0.08,
+        "surface": -1
+      },
+      {
+        "lon": 4.979,
+        "lat": 43.8724,
+        "km2": 0.07,
+        "surface": 51
+      },
+      {
+        "lon": 5.0876,
+        "lat": 43.7798,
+        "km2": 0.07,
+        "surface": 85
+      },
+      {
+        "lon": 4.2536,
+        "lat": 43.7179,
+        "km2": 0.07,
+        "surface": 11
+      },
+      {
+        "lon": 4.6853,
+        "lat": 43.6867,
+        "km2": 0.07,
+        "surface": -1
+      },
+      {
+        "lon": 4.5797,
+        "lat": 43.8953,
+        "km2": 0.06,
+        "surface": 8
+      },
+      {
+        "lon": 4.8348,
+        "lat": 44.1252,
+        "km2": 0.05,
+        "surface": 43
+      },
+      {
+        "lon": 4.8299,
+        "lat": 43.9984,
+        "km2": 0.05,
+        "surface": 19
+      },
+      {
+        "lon": 4.4778,
+        "lat": 43.7511,
+        "km2": 0.05,
+        "surface": 46
+      },
+      {
+        "lon": 4.2599,
+        "lat": 43.7223,
+        "km2": 0.05,
+        "surface": 11
+      },
+      {
+        "lon": 4.2118,
+        "lat": 43.7035,
+        "km2": 0.05,
+        "surface": 8
+      },
+      {
+        "lon": 4.7744,
+        "lat": 43.6857,
+        "km2": 0.05,
+        "surface": 0
+      }
+    ]
+  },
+  "rivers": {
+    "km2Min": 150,
+    "lines": 20,
+    "vertices": 4022,
+    "maskRiverPixelsOnStage": 126454,
+    "withinAbout100mOfADrawnRiver": 0.665
+  },
+  "measured": {
+    "milliseconds": {
+      "read inputs": 220,
+      "decode tiles": 5234,
+      "resample water grid": 13389,
+      "flood, directions, upstream area": 12646,
+      "local relief": 2841,
+      "river lines": 213,
+      "resample stage": 9103,
+      "relief": 1845,
+      "lakes": 108,
+      "saddle": 0,
+      "comparison with the mask": 55,
+      "hashes": 313,
+      "total": 90024
+    },
+    "waterCells": 18633500,
+    "stageCells": 12960000
+  }
+}

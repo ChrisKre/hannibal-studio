@@ -15,6 +15,7 @@ import { buildFrom, type Mosaic, mosaic, mosaicThin, type StageConfig, thinTile 
 import { flow, localRelief, rivers, saddles, simplify } from "../src/map/hydrology.ts";
 import { forward, inverse, WGS84 } from "../src/map/projection.ts";
 import { chromePath, drawInChrome } from "../src/map/stills.ts";
+import { mainStem, pointAt } from "../src/map/upriver.ts";
 import { readTiff } from "../src/map/tiff.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -384,6 +385,44 @@ test("Build: a stage without a saddle and with a sea; no river is drawn across t
   for (const l of lines) for (const q of l.points) assert.ok(q[1] > shoreY - 150, `a river vertex lies in the sea: ${q}`);
 });
 
+test("Build: water from tiles of its own, and marks carried onto the stage at their projected place, without their reasons", () => {
+  const { cfg, m } = inventedStage();
+  const { saddle: _none, ...rest } = cfg;
+  const marks: StageConfig["marks"] = [{ id: "ford", label: "gerechnet", lon: 7.06, lat: 45.01, grade: "reckoned", why: "invented for the test" }];
+  const plain = buildFrom(rest, m);
+  // The same heights given a second time as the water's own tiles: the same rivers.
+  const own = buildFrom({ ...rest, marks }, m, undefined, { ...m, z: new Float32Array(m.z) });
+  assert.equal(own.outputs["rivers.json"], plain.outputs["rivers.json"]);
+  // Other heights for the water alone: other rivers, the same relief.
+  const tilted = buildFrom(rest, m, undefined, { ...m, z: m.z.map((v, c) => v + 3000 * ((c % m.width) / m.width)) });
+  assert.notEqual(tilted.outputs["rivers.json"], plain.outputs["rivers.json"]);
+  assert.deepEqual(tilted.outputs["relief.bin"], plain.outputs["relief.bin"]);
+  const stage = JSON.parse(own.outputs["stage.json"] as string) as { marks: { id: string; label: string; grade: string; x: number; y: number; why?: string }[] };
+  const [x, y] = forward(rest.projection, 7.06, 45.01);
+  assert.deepEqual(stage.marks, [{ id: "ford", label: "gerechnet", grade: "reckoned", x: Math.round(x), y: Math.round(y) }]);
+  assert.equal((JSON.parse(plain.outputs["stage.json"] as string) as { marks?: unknown }).marks, undefined);
+});
+
+test("Up the river: the largest river from its mouth, across a gap, past a tributary; a distance beyond its end is refused", () => {
+  // Drawn downstream. The main river in two pieces with a gap of 1 km (a dammed reach), a tributary that joins at the
+  // lower piece's head with the main river's land on its last vertex, and a far river that is smaller.
+  const lower = { points: [[0, 10000], [0, 5000], [0, 0]] as [number, number][], km2: [900, 950, 1000] };
+  const upper = { points: [[3000, 20000], [0, 20000], [0, 11000]] as [number, number][], km2: [500, 600, 880] };
+  const tributary = { points: [[8000, 10000], [0, 10000]] as [number, number][], km2: [100, 900] };
+  const far = { points: [[50000, 0], [50000, 9000]] as [number, number][], km2: [10, 300] };
+  // One line given upstream first: its direction is read from the land above.
+  const stem = mainStem({ lines: [far, tributary, { points: [...upper.points].reverse(), km2: [...upper.km2].reverse() }, lower] });
+  assert.deepEqual([stem[0]!.x, stem[0]!.y, stem[0]!.km2], [0, 0, 1000]);
+  assert.equal(stem[stem.length - 1]!.from, 23000);
+  assert.deepEqual(pointAt(stem, 2500), { x: 0, y: 2500, km2: 1000 });
+  // In the gap: on the straight line between the pieces.
+  assert.deepEqual(pointAt(stem, 10500), { x: 0, y: 10500, km2: 900 });
+  assert.deepEqual(pointAt(stem, 21500), { x: 1500, y: 20000, km2: 600 });
+  assert.throws(() => pointAt(stem, 23001), /23\.0 km long/);
+  // A gap wider than the join ends the river there.
+  assert.equal(mainStem({ lines: [lower, upper] }, 500).at(-1)!.from, 10000);
+});
+
 test("Stills: a stage's own shot in the painted look, with a sea, gives the same bytes in two runs and differs from fresco", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const { cfg, m } = inventedStage();
   const water = new Uint8Array(m.water);
@@ -401,6 +440,13 @@ test("Stills: a stage's own shot in the painted look, with a sea, gives the same
   assert.deepEqual(a, b);
   assert.ok(a[0]!.startsWith("coast-painted.png ") && fresco[0]!.startsWith("coast.png "));
   assert.notEqual(a[0]!.split(" ")[1], fresco[0]!.split(" ")[1]);
+  // A mark of the stage is drawn on its stills.
+  const marked = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } }, marks: [{ id: "ford", label: "gerechnet", lon: 7.05, lat: 45.0, grade: "reckoned", why: "invented for the test" }] }, { ...m, z, water });
+  const markDir = join(dir, "marked");
+  mkdirSync(markDir);
+  for (const [k, v] of Object.entries(marked.outputs)) writeFileSync(join(markDir, k), v);
+  const withMark = await drawInChrome(ROOT, markDir, join(dir, "e"), "shots=coast&w=640&h=360&look=painted");
+  assert.notEqual(withMark[0]!.split(" ")[1], a[0]!.split(" ")[1]);
   await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "shots=pass&w=64&h=36"), /no shot "pass": coast/);
 });
 
