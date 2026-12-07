@@ -1,8 +1,8 @@
 # Design topic: facts with who, where and when
 
-**Status: open.** Decided on 7 December 2026: **events above facts** (question 1) and **files in git with a rebuilt query index** ("Storage and queries"), both in [decisions](../decisions.md). Everything else here is still open. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
+**Status: decided on 7 December 2026** (see [decisions.md](../decisions.md), #100): the owner accepted every recommendation below. The formats on this page are the starting design for stories #105-#107, not rules; the decisions are.
 
-**Until then nothing changes:** [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today. Agents add findings here; they do not build on the idea.
+Until those stories are built, [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today.
 
 Related: topic labels and `who`/`where` fields were decided on 6 December ([decisions](../decisions.md), #49, story #58, not built yet); the canon of sources is open in [#46](fact-sources-and-enrichment.md).
 
@@ -175,7 +175,7 @@ The owner asked whether facts should live in a database, perhaps a graph databas
 - **The map and the studio app need the same layer**: the army's position at each day, moods from time of day and weather, the timeline in the editor.
 - **Cost:** about 25 events for the Alps, plus links for every fact; the owner's review time stays bounded if events are judged by the verifier and only contradictions reach him.
 
-## Questions for the owner
+## Questions for the owner (all answered 7 December: as recommended)
 
 1. ~~An event layer above facts, or context fields on each fact only?~~ Decided 7 December: events above facts.
 2. The Read routine until this is decided: keep running, or pause?
