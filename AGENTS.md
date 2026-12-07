@@ -11,7 +11,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | Command | Does |
 |---|---|
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
-| `npm run status` | Current step, open questions, what is not checked |
+| `npm run status` | Current step, open questions, what is not checked, each episode's status and what it still needs |
 | `npm run queue [-- N]` | What the Read routine reads next, in the owner's order (`content/queue.json`), what is blocked and why, and how much of each book is read (`content/reading/`) |
 | `npm test` | Quick tests (temporary folders, free ports) |
 | `npm run compare -- FACT…` | Marks facts compared: refused without the texts, or if a quoted word is not in its passage |
@@ -21,7 +21,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | `npm run review -- FILE` | Records the fact-checker's report on a script |
 | `npm run find -- [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json]` | Events with their facts, time, place and people, from a query index built in memory each run; with `--place` or `--who`, the entity's own facts ([content](docs/content.md#asking-the-files-find-timeline-uses)) |
 | `npm run timeline -- [same filters]` | Events in story order, one line each |
-| `npm run uses -- FACT…` | Which events, entities and script beats name a fact |
+| `npm run uses -- FACT…` | Which events, entities, script beats and episodes name a fact |
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run library -- add DOC INFO.json` | Registers one of the owner's books in `HANNIBAL_LIBRARY`: details, every file hashed, printed pages, splits and duplicates ([content](docs/content.md#documents-library)) |
