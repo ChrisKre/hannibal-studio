@@ -30,6 +30,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | `npm run map -- fetch\|build\|route\|stills` | Map inputs from `data/provenance.json`, the stage's relief and rivers, routes as least-cost paths, stills from headless Chrome ([map](docs/map.md)) |
 | `npm run scene -- times\|stills SCENE` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)) |
 | `npm run preview [-- SCENE]` | The read-only preview page on a free port: the stage with pan and zoom, a time slider, play, the beats, stills of any second |
+| `npm run pages -- OUT` | The episode pages and the series overview: `index.html` and `data/pages.json` in OUT, to publish as the private Artifact page "Episode pages" ([content](docs/content.md#episode-pages)) |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 | `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
 

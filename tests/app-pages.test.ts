@@ -1,0 +1,112 @@
+/**
+ * The episode pages (#114). Every test builds its own project in a temporary folder, with invented texts, facts and
+ * episodes that must never reach content/ or library/.
+ */
+import assert from "node:assert/strict";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { afterEach, test } from "node:test";
+import { type Fact, Project, type Script, scriptHash } from "../src/check/content.ts";
+import { pagesData, writePages } from "../src/app/pages.ts";
+
+const made: string[] = [];
+afterEach(() => {
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
+});
+
+const PASSAGE = "[1] Fictus, king of nowhere, left the salt lake at dawn with nine hundred sheep. [2] Some say it was eight hundred.";
+
+function project() {
+  const root = mkdtempSync(join(tmpdir(), "hannibal-pages-"));
+  made.push(root);
+  const put = (rel: string, data: unknown) => {
+    const p = join(root, rel);
+    mkdirSync(dirname(p), { recursive: true });
+    writeFileSync(p, typeof data === "string" ? data : JSON.stringify(data, null, 2));
+  };
+  put("library/free/fictus/meta.json", { author: "Nobody", title: "Fictus", language: "en" });
+  put("library/free/fictus/1.1.txt", PASSAGE);
+  put("content/sources/fictus-1-1.json", { document: "fictus", passage: "1.1" });
+  const p = new Project(root);
+  const facts: Record<string, [string, string]> = {
+    "sheep-900": ["Fictus left with 900 sheep", "left the salt lake at dawn with nine hundred sheep"],
+    "sheep-800": ["Some say 800 sheep", "Some say it was eight hundred"],
+  };
+  for (const [id, [claim, words]] of Object.entries(facts)) {
+    const f: Fact = { claim, kind: "number", sources: [{ source: "fictus-1-1", words }], status: "compared", disputed_by: [id === "sheep-900" ? "sheep-800" : "sheep-900"] };
+    f.compared = { hash: p.factHash(f, id)! };
+    put(`content/facts/${id}.json`, f);
+    if (id === "sheep-900") put(`content/verdicts/${id}.json`, { fact: id, hash: p.verdictHash(f, id), verdict: "supported", reason: "It says so.", by: "fact-verifier", date: "2026-12-07" });
+  }
+  put("content/entities/salt-lake.json", { kind: "place", name: "The salt lake" });
+  put("content/events/sheep-leave.json", { title: "Fictus leaves the lake", facts: ["sheep-900", "sheep-800"], where: { place: "salt-lake", sure: "certain" } });
+  const script: Script = { title: "T", language: "de", beats: [{ id: "b1", text: "Fictus zieht los. Mit neunhundert Schafen.", see: "Sheep leave", facts: ["sheep-900"] }] };
+  put("content/scripts/s.json", script);
+  put("content/reviews/s.json", {
+    script: "s", hash: scriptHash(p, script), by: "fact-checker", date: "2026-12-07",
+    sentences: [
+      { beat: "b1", n: 1, text: "Fictus zieht los.", verdict: "supported", reason: "1.1" },
+      { beat: "b1", n: 2, text: "Mit neunhundert Schafen.", verdict: "partly", reason: "1.1 gives 900, 1.2 gives 800" },
+    ],
+  });
+  const base = { span: { from: "300" }, question: "Why?", threads: ["sheep"], status: "outline" };
+  put("content/episodes/one.json", {
+    ...base, number: 1, title: "Eins", events: ["sheep-leave"], gaps: ["The return (#9)"],
+    sets_up: [{ thread: "sheep", events: ["sheep-leave"] }, { thread: "lake", events: ["sheep-leave"] }],
+    parts: [{ id: "p1", title: "Los", minutes: 2.5, tells: "He leaves.", events: ["sheep-leave"], questions: [{ ask: "How many?", facts: ["sheep-900", "sheep-800"] }, { ask: "Why?", missing: "Fictus 2.1 (#7)" }] }],
+  });
+  put("content/episodes/two.json", { ...base, number: 2, title: "Zwei", status: "draft", script: "s", pays_off: [{ thread: "sheep", events: [], recalls: ["one"] }] });
+  return { root, p, put };
+}
+
+test("an outline episode: parts, counts, open questions, setups paid off or not, links", () => {
+  const t = project();
+  const d = pagesData(t.p, "2026-12-07T00:00:00Z");
+  const one = d.episodes.find((e) => e.id === "one")!;
+  assert.deepEqual(d.episodes.map((e) => e.number), [1, 2]);
+  assert.equal(one.minutes, 2.5);
+  assert.equal(one.lengthFrom, "parts");
+  assert.deepEqual(one.counts, { beats: 1, facts: 2, unverified: 1, questionable: 2, open: 1 });
+  assert.deepEqual(one.toApprove, ["sheep-800", "sheep-900"]);
+  assert.match(one.open[0].ask, /Missing: Fictus 2\.1 \(#7\)/);
+  assert.deepEqual(one.setsUp.map((s) => [s.thread, s.paidBy]), [["sheep", ["two"]], ["lake", []]]);
+  assert.deepEqual(one.links.filter((l) => l.label.startsWith("#")).map((l) => l.label), ["#7", "#9"]);
+  assert.equal(d.facts["sheep-900"].status, "verified");
+  assert.equal(d.facts["sheep-800"].status, "compared");
+  assert.deepEqual(d.facts["sheep-800"].questionable, ["has a rival"]);
+  assert.equal(d.events["sheep-leave"].where, "The salt lake (certain)");
+  assert.deepEqual(one.needs, ['a script: name it in "script"']);
+});
+
+test("a draft episode: beats with the fact-checker's verdict per sentence, and its lapse", () => {
+  const t = project();
+  let two = pagesData(t.p, "x").episodes.find((e) => e.id === "two")!;
+  assert.equal(two.script!.reviewed, "current");
+  assert.deepEqual(two.script!.beats[0].sentences.map((s) => s.verdict), ["supported", "partly"]);
+  assert.equal(two.script!.beats[0].sentences[1].reason, "1.1 gives 900, 1.2 gives 800");
+  assert.deepEqual(two.script!.beats[0].warnings, ["uses a disputed fact without saying so"]);
+  assert.equal(two.lengthFrom, "script");
+  assert.deepEqual(two.paysOff, [{ thread: "sheep", events: [], recalls: ["one"] }]);
+  t.put("content/scripts/s.json", { title: "T", beats: [{ id: "b1", text: "Fictus zieht weit los.", facts: ["sheep-900"], says_disputed: true }] });
+  two = pagesData(t.p, "x").episodes.find((e) => e.id === "two")!;
+  assert.equal(two.script!.reviewed, "lapsed");
+  assert.equal(two.script!.beats[0].sentences[0].verdict, undefined);
+  assert.deepEqual(two.script!.beats[0].warnings, []);
+});
+
+test("the data carries no passage text and no quoted words; pages writes the page and its data", () => {
+  const t = project();
+  const out = join(t.root, "out");
+  const log = console.log;
+  console.log = () => {};
+  try {
+    assert.equal(writePages(t.root, [out]), 0);
+  } finally {
+    console.log = log;
+  }
+  assert.ok(existsSync(join(out, "index.html")));
+  const json = readFileSync(join(out, "data", "pages.json"), "utf8");
+  for (const w of ["salt lake at dawn", "Some say it was eight hundred"]) assert.ok(!json.includes(w), w);
+  assert.equal(JSON.parse(json).episodes.length, 2);
+});

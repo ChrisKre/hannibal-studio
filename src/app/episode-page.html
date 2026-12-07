@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Episode pages</title>
+<meta name="claude:search" content="A private working page for a documentary video series: one page per episode with its status, its outline or script part by part, the facts and events behind each part with their check status and warnings, open questions, story threads and links, and a series overview listing every episode. The owner comments and ticks on the page; the notes are saved and later turned into tasks. Looks like a proofreader's desk: parchment, ink and a purple accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: an editor's desk, calm and exact, like the book gate page.
+   IDEA: the production board of a documentary: the running order with the evidence pinned beside each part.
+   PICTURE: the status track and the parts themselves, each with its facts and their marks.
+   COLOUR and TYPE: parchment and deep ink, one Punic purple accent; Garamond for the story, Inter for the tool.
+   LAYOUT: overview table; episode view with the running order on the left and a side panel on the right. */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#16131c);--card:light-dark(#fffdf8,#1f1b27);--ink:light-dark(#1c1823,#ece6f2);--mute:light-dark(#6a6272,#a79fb2);--line:light-dark(#ddd3c2,#3a3346);--acc:light-dark(#6b2a7d,#cfa0e0);--ok:light-dark(#2f6b3a,#8fd19c);--bad:light-dark(#9a3412,#f0a07a);--warn:light-dark(#8a5a00,#e8c070)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1320px;margin:0 auto;padding:clamp(18px,3vw,40px) max(4vw,14px)}
+a{color:var(--acc)}
+h1{font:600 clamp(30px,4vw,44px)/1.05 "EB Garamond",Georgia,serif;margin:0 0 8px;text-wrap:balance}
+h2{font:600 22px/1.2 "EB Garamond",Georgia,serif;margin:0}
+h3{font-size:13px;font-weight:600;color:var(--mute);margin:16px 0 6px}
+.lead{color:var(--mute);max-width:72ch;margin:0 0 18px}
+.q{font:italic 20px/1.4 "EB Garamond",Georgia,serif;max-width:70ch;margin:6px 0 14px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+.bar .st{color:var(--mute);font-size:13px;margin-left:auto}
+.track{display:flex;gap:4px;margin:12px 0;flex-wrap:wrap}
+.track span{flex:1 1 90px;text-align:center;padding:6px 4px;border-radius:6px;border:1px solid var(--line);font-size:13px;color:var(--mute)}
+.track span.done{color:var(--ink);border-color:var(--acc)}.track span.now{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600}
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.counts div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:96px}
+.counts b{display:block;font:600 24px/1.1 "EB Garamond",Georgia,serif}.counts small{color:var(--mute);font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;align-items:start}
+aside{position:sticky;top:52px;max-height:calc(100vh - 60px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 14px 14px}
+.part{border-top:2px solid var(--line);padding:16px 0 20px}
+.part header{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.meta{color:var(--mute);font-size:13px}
+.tells{font:17px/1.55 "EB Garamond",Georgia,serif;margin:8px 0}
+.sent{font:17px/1.55 "EB Garamond",Georgia,serif}
+.sent span{border-bottom:2px solid transparent}.sent .supported{border-color:var(--ok)}.sent .partly{border-color:var(--warn)}.sent .unsupported{border-color:var(--bad)}.sent .none{border-bottom:2px dotted var(--line)}
+ul{margin:4px 0;padding-left:18px}li{margin:3px 0}
+.fact{font-size:14px}.fact .id{color:var(--mute);font-size:12px}
+.pill{display:inline-block;font-size:12px;padding:0 7px;border-radius:9px;border:1px solid var(--line);white-space:nowrap;margin-left:4px}
+.pill.checked,.pill.verified{border-color:var(--ok);color:var(--ok)}.pill.bad{border-color:var(--bad);color:var(--bad)}
+.w{color:var(--warn);font-size:13px}.err{color:var(--bad);font-size:13px}
+.miss{color:var(--bad);font-size:14px}
+.ev{font-size:14px}
+button.small,.req button{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tick{display:inline-flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;min-height:36px;margin-left:auto}
+.tick input{width:20px;height:20px;accent-color:var(--ok)}
+textarea{width:100%;min-height:60px;margin-top:6px;font:16px/1.4 Inter,system-ui,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+textarea:focus,button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.cm{background:var(--bg);border-left:3px solid var(--acc);padding:6px 10px;margin:6px 0;font-size:14px}
+.cm .when{color:var(--mute);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{font-weight:600;color:var(--mute);font-size:13px}
+td.n{text-align:right;white-space:nowrap}
+tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
+.back{display:inline-block;margin-bottom:10px;font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="bar"><span id="where">Episode pages</span><span class="st" id="st">Loading…</span></div>
+<div id="view"><p class="lead">Loading the episodes…</p></div>
+</main>
+<script>
+{
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const STATUSES = ["outline", "draft", "review", "locked", "published"];
+const OWNER = { review: "locked", locked: "published" };
+const stamp = (iso) => iso ? new Date(iso).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
+const st = (t) => { document.getElementById("st").textContent = t; };
+let data = null, db = null, cur = "", open = null;
+const notes = {}, made = {};
+const blank = () => ({ comments: [], ticks: {}, requests: [] });
+const mine = (id) => (notes[id] ||= blank());
+const ep = (id) => data.episodes.find((e) => e.id === id);
+const href = (u) => /^https:\/\//.test(u) ? esc(u) : "#";
+
+function pill(f) {
+  const cls = f.status === "checked" || f.status === "verified" ? f.status : /verifier|missing/.test(f.status) ? "bad" : "";
+  return `<span class="pill ${cls}">${esc(f.status)}</span>`;
+}
+function comments(id, on) {
+  const n = mine(id), m = made[id] || {};
+  const list = n.comments.filter((c) => c.on === on).map((c) => {
+    const i = m.comments && m.comments[c.id];
+    return `<div class="cm">${esc(c.text)}<div class="when">${esc(stamp(c.at))}${i && i.issue ? ` · became <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>` : " · not yet an issue"}</div></div>`;
+  }).join("");
+  const box = open === on ? `<textarea data-c="${esc(on)}" placeholder="Your comment: what should change, or what is wrong"></textarea><button class="small" data-save="${esc(on)}">Save comment</button> <button class="small" data-cancel>Cancel</button>`
+    : `<button class="small" data-open="${esc(on)}">Comment</button>`;
+  return list + box;
+}
+function tick(id, on, label) {
+  const t = mine(id).ticks[on];
+  return `<label class="tick"><input type="checkbox" data-t="${esc(on)}" ${t && t.ok ? "checked" : ""}> ${esc(label)}</label>`;
+}
+function fact(id, fid, says) {
+  const f = data.facts[fid];
+  if (!f) return `<li class="fact miss">${esc(fid)}: no such fact</li>`;
+  const w = [...f.questionable.map((q) => `questionable: ${q}`), ...(f.rivals.length ? [`disputed, rival ${f.rivals.join(", ")}${says === false ? "; the beat does not say so" : ""}`] : [])];
+  return `<li class="fact">${esc(f.claim)} ${pill(f)} <span class="id">${esc(fid)} · ${esc(f.sources.join("; "))}</span>
+    ${w.map((x) => `<div class="w">${esc(x)}</div>`).join("")}
+    ${f.questionable.length && f.status !== "checked" ? tick(id, "fact:" + fid, "Approve") : ""}</li>`;
+}
+function event(eid) {
+  const e = data.events[eid] || { title: eid };
+  return `<li class="ev">${esc(e.title)} <span class="meta">${esc([e.where, e.when].filter(Boolean).join(" · "))}</span></li>`;
+}
+
+function overview() {
+  document.getElementById("where").textContent = "Series overview";
+  const rows = data.episodes.map((e) => `<tr class="go" data-go="${esc(e.id)}">
+    <td class="n">${e.number}</td><td><a href="#${esc(e.id)}">${esc(e.title)}</a></td><td>${esc(e.span)}</td><td>${esc(e.status)}</td>
+    <td class="n">${e.minutes ? esc(Math.round(e.minutes)) + " min" : ""}</td><td class="n">${e.toApprove.length}</td><td class="n">${e.counts.open}</td>
+    <td>${esc(e.setsUp.filter((s) => !s.paidBy.length).map((s) => s.thread).join(", "))}</td></tr>`).join("");
+  return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
+    <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
+    <h3>About the whole series</h3>${comments("series", "series")}`;
+}
+
+function episode(e) {
+  document.getElementById("where").textContent = `Episode ${e.number}: ${e.title}`;
+  const at = STATUSES.indexOf(e.status);
+  const track = STATUSES.map((s, i) => `<span class="${i < at ? "done" : i === at ? "now" : ""}">${esc(s)}</span>`).join("");
+  const c = e.counts;
+  const len = e.lengthFrom === "script" ? `${e.minutes} min from the words` : e.lengthFrom === "parts" ? `${Math.round(e.minutes)} min planned` : "not yet known";
+  const needs = e.next ? (e.needs.length ? `For <b>${esc(e.next)}</b> it still needs: ${e.needs.map(esc).join("; ")}.` : `Ready for <b>${esc(e.next)}</b>${OWNER[e.status] ? ", which you approve" : ""}.`) : "Published.";
+  const head = `<a class="back" href="#">← Series overview</a><h1>${e.number}. ${esc(e.title)}</h1><p class="q">${esc(e.question)}</p>
+    <div class="track">${track}</div><p>${needs}</p>
+    ${e.stale.map((s) => `<p class="w">Out of date: ${esc(s)}</p>`).join("")}
+    <div class="counts"><div><b>${c.beats}</b><small>${e.script ? "beats" : "parts"}</small></div><div><b>${c.facts}</b><small>facts</small></div><div><b>${c.unverified}</b><small>not yet verified</small></div><div><b>${c.questionable}</b><small>questionable</small></div><div><b>${c.open}</b><small>open questions</small></div><div><b>${esc(len)}</b><small>length</small></div></div>
+    ${e.note ? `<p class="meta">${esc(e.note)}</p>` : ""}`;
+  let body = "";
+  if (e.script) {
+    const r = e.script.reviewed;
+    body += `<p class="meta">Script ${esc(e.script.id)}. ${r === "current" ? "Underlined by the fact-checker's verdict: green supported, amber partly, red unsupported." : r === "lapsed" ? "The fact-checker's review has lapsed: the script or its passages changed since." : "Not yet judged by the fact-checker."}</p>`;
+    body += e.script.beats.map((b) => `<section class="part" id="beat-${esc(b.id)}"><header><h2>${esc(b.id)}</h2>${tick(e.id, "beat:" + b.id, "Looks right")}</header>
+      <p class="sent">${b.sentences.map((s) => `<span class="${esc(s.verdict || "none")}" title="${esc(s.verdict ? s.verdict + (s.reason ? ": " + s.reason : "") : "not yet judged")}">${esc(s.text)}</span>`).join(" ")}</p>
+      ${b.sentences.filter((s) => s.reason).map((s) => `<div class="w">${esc(s.verdict)}: ${esc(s.reason)}</div>`).join("")}
+      ${b.warnings.map((w) => `<div class="w">${esc(w)}</div>`).join("")}
+      ${b.see ? `<p class="meta">Seen: ${esc(b.see)} · brief and still not built yet</p>` : ""}
+      ${b.without_fact ? `<p class="meta">Without a fact: ${esc(b.without_fact)}</p>` : ""}
+      <ul>${b.facts.map((f) => fact(e.id, f, b.warnings.length ? false : true)).join("")}</ul>${comments(e.id, "beat:" + b.id)}</section>`).join("");
+  } else if (e.parts.length) {
+    body += `<p class="meta">No script yet: the outline, part by part. Tick a part when what it tells is right.</p>`;
+    body += e.parts.map((p) => `<section class="part" id="part-${esc(p.id)}"><header><h2>${esc(p.title)}</h2><span class="meta">${p.half ? esc(p.half) + " · " : ""}${esc(p.minutes)} min</span>${tick(e.id, "part:" + p.id, "Looks right")}</header>
+      ${p.tells ? `<p class="tells">${esc(p.tells)}</p>` : ""}
+      <h3>Events</h3><ul>${p.events.map(event).join("")}</ul>
+      <h3>Questions and the facts that answer them</h3>${p.questions.map((q) => `<p><b>${esc(q.ask)}</b></p><ul>${q.facts.map((f) => fact(e.id, f)).join("")}${q.missing ? `<li class="miss">Missing: ${esc(q.missing)}</li>` : ""}</ul>`).join("")}
+      ${comments(e.id, "part:" + p.id)}</section>`).join("");
+  } else {
+    body += `<p class="meta">No parts and no script yet. Its events:</p><ul>${e.events.map(event).join("")}</ul><h3>Facts on its events</h3><ul>${e.facts.map((f) => fact(e.id, f)).join("")}</ul>`;
+  }
+  const req = OWNER[e.status];
+  const reqs = mine(e.id).requests;
+  const side = `<h3>Open questions</h3>${e.open.length ? `<ul>${e.open.map((o) => `<li>${esc(o.ask)}${o.where ? ` <a href="#${esc(e.id)}" data-part="${esc(o.where)}">part</a>` : ""}</li>`).join("")}</ul>` : "<p class=meta>None listed.</p>"}
+    ${e.gaps.length ? `<h3>What the library lacks</h3><ul>${e.gaps.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>` : ""}
+    <h3>Threads</h3><p>${esc(e.threads.join(", ") || "none")}</p>
+    ${e.setsUp.length ? `<h3>Sets up</h3><ul>${e.setsUp.map((s) => `<li>${esc(s.thread)}: ${s.paidBy.length ? "paid off in " + s.paidBy.map((x) => `<a href="#${esc(x)}">${esc(ep(x) ? ep(x).number + ". " + ep(x).title : x)}</a>`).join(", ") : `<span class="w">no later episode pays it off yet</span>`}</li>`).join("")}</ul>` : ""}
+    ${e.paysOff.length ? `<h3>Calls back to</h3><ul>${e.paysOff.map((s) => `<li>${esc(s.thread)}: ${s.recalls.map((x) => `<a href="#${esc(x)}">${esc(ep(x) ? ep(x).number + ". " + ep(x).title : x)}</a>`).join(", ")}</li>`).join("")}</ul>` : ""}
+    ${e.warnings.length ? `<h3>The checks say</h3>${e.warnings.map((w) => `<div class="${w.startsWith("error") ? "err" : "w"}">${esc(w)}</div>`).join("")}` : ""}
+    ${e.toApprove.length ? `<h3>Facts to approve before release</h3><p class="meta">${e.toApprove.length} questionable facts. A tick here is your note; the signature itself is <code>npm run sign</code>.</p>` : ""}
+    <h3>Links</h3><ul>${e.links.map((l) => `<li><a href="${href(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul>
+    <h3>Status</h3><div class="req">${req ? `<button data-req="${esc(req)}">Ask for ${esc(req)}</button>` : `<p class="meta">${e.status === "published" ? "Published." : `Moves to ${esc(e.next)} through the checks, not by you.`}</p>`}
+    ${reqs.map((r) => `<div class="cm">Asked for ${esc(r.to)} · ${esc(stamp(r.at))}${made[e.id] && made[e.id].requests && made[e.id].requests[r.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(made[e.id].requests[r.at].issue)}">#${Number(made[e.id].requests[r.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}
+    <p class="meta">A request only opens a pull request for you to approve; the button changes nothing by itself.</p></div>
+    <h3>About the whole episode</h3>${comments(e.id, "episode")}`;
+  return head + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
+}
+
+function render() {
+  const e = cur && ep(cur);
+  const y = window.scrollY;
+  document.getElementById("view").innerHTML = e ? episode(e) : overview();
+  if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
+  window.scrollTo(0, y);
+}
+
+let busy = {}, again = {};
+async function save(id) {
+  if (!db) { st("Not saved: saving is not available in this view."); return; }
+  if (busy[id]) { again[id] = true; return; }
+  busy[id] = true; st("Saving…");
+  const n = mine(id); n.updated = new Date().toISOString();
+  try { await db.doc("episodes/" + id).set(JSON.parse(JSON.stringify(n))); st("Saved " + stamp(n.updated)); }
+  catch (err) { st("Not saved: " + (err && err.message ? err.message : "the store refused it")); }
+  busy[id] = false;
+  if (again[id]) { again[id] = false; save(id); }
+}
+const here = () => cur && ep(cur) ? cur : "series";
+
+document.addEventListener("click", (ev) => {
+  const t = ev.target;
+  const go = t.closest("tr[data-go]");
+  if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
+  const part = t.closest("[data-part]");
+  if (part) { ev.preventDefault(); const el = document.getElementById("part-" + part.dataset.part); if (el) el.scrollIntoView(); return; }
+  if (t.dataset.open) { open = t.dataset.open; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
+  if (t.hasAttribute("data-cancel")) { open = null; render(); return; }
+  if (t.dataset.save) {
+    const a = document.querySelector("textarea[data-c]"); const text = a ? a.value.trim() : "";
+    if (!text) return;
+    mine(here()).comments.push({ id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: t.dataset.save, text, at: new Date().toISOString() });
+    open = null; render(); save(here()); return;
+  }
+  if (t.dataset.req) { mine(cur).requests.push({ to: t.dataset.req, at: new Date().toISOString() }); render(); save(cur); }
+});
+document.addEventListener("change", (ev) => {
+  const on = ev.target.dataset && ev.target.dataset.t;
+  if (!on) return;
+  mine(cur).ticks[on] = { ok: ev.target.checked, at: new Date().toISOString() };
+  save(cur);
+});
+window.addEventListener("hashchange", () => { cur = location.hash.slice(1); open = null; render(); window.scrollTo(0, 0); });
+
+async function start() {
+  try { data = await (await fetch("data/pages.json")).json(); }
+  catch (err) { document.getElementById("view").textContent = "The episodes could not be loaded."; return; }
+  cur = location.hash.slice(1);
+  render();
+  st("Loading saved comments…");
+  let done = false;
+  const giveUp = setTimeout(() => { if (!done) render(); }, 10000);
+  try { db = window.claude ? await window.claude.use("db") : null; } catch (err) { db = null; }
+  if (!db) { done = true; clearTimeout(giveUp); render(); return; }
+  try {
+    for (const id of ["series", ...data.episodes.map((e) => e.id)]) {
+      const d = await db.doc("episodes/" + id).get();
+      if (d.exists) notes[id] = { ...blank(), ...d.data() };
+      const m = await db.doc("issues/" + id).get();
+      if (m.exists) made[id] = m.data();
+    }
+    st(`Built from git ${stamp(data.built)}. Comments and ticks are saved as you go.`);
+  } catch (err) { st("Saved comments could not be read: " + (err && err.message ? err.message : "error")); }
+  done = true; clearTimeout(giveUp);
+  render();
+}
+start();
+}
+</script>
+</body>
+</html>
