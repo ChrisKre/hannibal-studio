@@ -26,6 +26,8 @@ export interface Assets {
   paintings?: Partial<Record<string, Painted>>;
   /** A rung was asked for on the command line: draw `painted` alone, whatever the time track says. */
   fixedLight?: boolean;
+  /** Draw props (boats, horses, elephants) as counters, as storyboard v1 did. */
+  counterProps?: boolean;
 }
 
 /** What each kind of group is drawn as in the painted look: a side's colour and a sign. */
@@ -41,6 +43,153 @@ const KIND_SIGNS: Record<string, { side: string; sign: Sign }> = {
   elephants: { side: "carthaginians", sign: "elephant" },
   horses: { side: "carthaginians", sign: "horse" },
 };
+
+/**
+ * Props: boats, ships, swimming horses and elephants as small painted miniatures seen from above, lit from the west
+ * with a shadow to the east, pointing where `facing` says. Larger than life, like trees from far off: they show what
+ * is there, not how big it was or how many. Proposal for the Rhône storyboard v2 (look sheet against 3D models).
+ */
+export const PROPS = new Set(["boats", "ships", "horses", "elephants"]);
+function drawProp(ctx: Ctx, kind: string, x: number, y: number, u: number, facing: number, alpha: number, seed: number, t: number, side: { fill: string; light: string }): void {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((facing * Math.PI) / 180);
+  ctx.globalAlpha = alpha;
+  const jitter = ((seed * 9301 + 49297) % 233280) / 233280;
+  const shadow = (draw: () => void) => {
+    ctx.save();
+    ctx.rotate((-facing * Math.PI) / 180);
+    ctx.translate(2.2 * u, 1.4 * u);
+    ctx.rotate((facing * Math.PI) / 180);
+    ctx.fillStyle = "rgba(25, 20, 10, 0.35)";
+    ctx.filter = `blur(${(1.2 * u).toFixed(2)}px)`;
+    draw();
+    ctx.fill();
+    ctx.restore();
+  };
+  if (kind === "boats" || kind === "ships") {
+    const big = kind === "ships";
+    const L = (big ? 26 : 15 + 4 * jitter) * u;
+    const B = (big ? 8 : 4.2) * u;
+    const hull = () => {
+      ctx.beginPath();
+      ctx.moveTo(0, -L / 2);
+      ctx.bezierCurveTo(B * 0.75, -L * 0.3, B * 0.6, L * 0.35, 0, L / 2);
+      ctx.bezierCurveTo(-B * 0.6, L * 0.35, -B * 0.75, -L * 0.3, 0, -L / 2);
+      ctx.closePath();
+    };
+    // A wake behind the stern.
+    ctx.strokeStyle = "rgba(236, 240, 236, 0.55)";
+    ctx.lineWidth = 0.8 * u;
+    ctx.beginPath();
+    ctx.moveTo(-B * 0.4, L * 0.45);
+    ctx.lineTo(-B * 1.3, L * 0.95);
+    ctx.moveTo(B * 0.4, L * 0.45);
+    ctx.lineTo(B * 1.3, L * 0.95);
+    ctx.stroke();
+    shadow(hull);
+    const g = ctx.createLinearGradient(-B / 2, 0, B / 2, 0);
+    g.addColorStop(0, "#c08a52");
+    g.addColorStop(0.5, "#8a5a2e");
+    g.addColorStop(1, "#4e3018");
+    hull();
+    ctx.fillStyle = g;
+    ctx.fill();
+    ctx.strokeStyle = "#2e1c0e";
+    ctx.lineWidth = 0.6 * u;
+    ctx.stroke();
+    // The inside, darker, and the crew as dots in the side's colour.
+    ctx.save();
+    ctx.scale(0.62, 0.8);
+    hull();
+    ctx.fillStyle = "#3d2614";
+    ctx.fill();
+    ctx.restore();
+    const crew = big ? 5 : 3;
+    for (let i = 0; i < crew; i++) {
+      ctx.beginPath();
+      ctx.arc(0, -L * 0.28 + (i * L * 0.56) / Math.max(1, crew - 1), 1.15 * u, 0, 2 * Math.PI);
+      ctx.fillStyle = side.light;
+      ctx.fill();
+    }
+    // Oars that dip in time.
+    const dip = Math.sin(t * 3.2 + seed) * 0.35;
+    ctx.strokeStyle = "#e9dcc0";
+    ctx.lineWidth = 0.55 * u;
+    for (const sgn of [-1, 1])
+      for (let i = 0; i < (big ? 4 : 2); i++) {
+        const oy = -L * 0.15 + i * L * 0.18;
+        ctx.beginPath();
+        ctx.moveTo(sgn * B * 0.35, oy);
+        ctx.lineTo(sgn * B * 1.2, oy + (0.25 + dip) * B);
+        ctx.stroke();
+      }
+    if (big) {
+      // A square sail across the hull.
+      ctx.fillStyle = "#efe3c6";
+      ctx.strokeStyle = "#6b4a2a";
+      ctx.lineWidth = 0.5 * u;
+      ctx.fillRect(-B * 0.95, -L * 0.12, B * 1.9, 2.2 * u);
+      ctx.strokeRect(-B * 0.95, -L * 0.12, B * 1.9, 2.2 * u);
+      ctx.fillStyle = side.fill;
+      ctx.fillRect(-B * 0.95, -L * 0.12 + 0.8 * u, B * 1.9, 0.6 * u);
+    }
+  } else if (kind === "horses") {
+    // A horse's head and neck above the water, ripples round it.
+    ctx.strokeStyle = "rgba(236, 240, 236, 0.6)";
+    ctx.lineWidth = 0.6 * u;
+    for (const r of [3.2, 5]) {
+      ctx.beginPath();
+      ctx.ellipse(0, 1.5 * u, r * u, r * 0.6 * u, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    const head = () => {
+      ctx.beginPath();
+      ctx.ellipse(0, -0.5 * u, 1.5 * u, 3.4 * u, 0, 0, 2 * Math.PI);
+    };
+    shadow(head);
+    head();
+    ctx.fillStyle = ["#6b4226", "#3b2416", "#8a6a48"][seed % 3]!;
+    ctx.fill();
+    ctx.fillStyle = "#1e130a";
+    ctx.beginPath();
+    ctx.ellipse(0, 1.4 * u, 0.9 * u, 1.6 * u, 0, 0, 2 * Math.PI);
+    ctx.fill();
+  } else {
+    // An elephant from above: body, head, ears, trunk, shaded from the west.
+    const body = () => {
+      ctx.beginPath();
+      ctx.ellipse(0, 2 * u, 5 * u, 7.5 * u, 0, 0, 2 * Math.PI);
+    };
+    shadow(body);
+    const g = ctx.createLinearGradient(-5 * u, 0, 5 * u, 0);
+    g.addColorStop(0, "#a9a39a");
+    g.addColorStop(1, "#5d5852");
+    ctx.fillStyle = g;
+    body();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(-4.6 * u, -4.6 * u, 3.2 * u, 2.6 * u, -0.5, 0, 2 * Math.PI);
+    ctx.ellipse(4.6 * u, -4.6 * u, 3.2 * u, 2.6 * u, 0.5, 0, 2 * Math.PI);
+    ctx.fillStyle = "#7d776f";
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(0, -5 * u, 3.4 * u, 3 * u, 0, 0, 2 * Math.PI);
+    ctx.fillStyle = "#8e8880";
+    ctx.fill();
+    ctx.strokeStyle = "#6e6860";
+    ctx.lineWidth = 1.4 * u;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -7.5 * u);
+    ctx.quadraticCurveTo(1.5 * u, -10 * u, 0.5 * u, -11.5 * u);
+    ctx.stroke();
+    // A cloth in the side's colour on the back.
+    ctx.fillStyle = side.fill;
+    ctx.fillRect(-2.6 * u, 0, 5.2 * u, 4 * u);
+  }
+  ctx.restore();
+}
 
 /** Draws the painted ground at the moment's light: one rung, or two mixed while the time track moves. */
 function paintedAt(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: number, view: View): void {
@@ -216,7 +365,10 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     const [x, y] = [P.x(k.x), P.y(k.y)];
     if (x < -50 * u || y < -50 * u || x > W + 50 * u || y > H + 50 * u) continue;
     ctx.globalAlpha = k.alpha;
-    if (pt && k.kind !== "fire") {
+    if (pt && PROPS.has(k.kind) && !a.counterProps) {
+      const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
+      drawProp(ctx, k.kind, x, y, u * (k.size ?? 1) * Math.max(0.6, Math.min(1.4, 14 / view.mpu)), k.facing, k.alpha, k.index + 1, m.t, pt.theme.sides[what.side] ?? pt.theme.sides.column!);
+    } else if (pt && k.kind !== "fire") {
       // Painted look: a wood counter. One diagonal for the marching column, crossed diagonals for the others; a
       // counter going over the edge turns, shrinks and fades.
       const column = k.kind === "column";

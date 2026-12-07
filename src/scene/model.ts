@@ -65,6 +65,8 @@ export interface GroupKey extends Change {
   shift?: Pair;
   /** Without a route: the marks spread evenly from the first place to the second (a scene with a route may use it too). */
   line?: [Pos, Pos];
+  /** Which way the marks point, in degrees from north towards east: for props (boats, ships, horses) that have a bow. */
+  facing?: number;
   alpha?: number;
 }
 /** What a group's marks are signs of. Boats, ships and elephants are signs too: a count of marks is never a number. */
@@ -78,6 +80,8 @@ export interface Group {
   basis: "source" | "invented";
   facts?: string[];
   note?: string;
+  /** How large its props are drawn, 1 by default (e.g. 1.5 for the larger boats). Claims nothing about a size. */
+  size?: number;
   keys: GroupKey[];
 }
 export interface Fall {
@@ -337,6 +341,10 @@ export interface Mark {
   falling: number;
   /** Where it stood when it went over the edge. */
   from?: Pair;
+  /** Degrees from north towards east (props only). */
+  facing: number;
+  /** The group's `size` (props only). */
+  size?: number;
 }
 export interface Moment {
   t: number;
@@ -363,8 +371,8 @@ const FLASH = 1.1;
 const FADE = 0.5;
 
 /** Where each mark of a group stands at `t`, before any falls. */
-function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number }[] {
-  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, line: null as [Pair, Pair] | null };
+function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
+  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, line: null as [Pair, Pair] | null };
   fold(g.keys, (k) => timeOf(k.at, s.beats), (k) => k.seconds ?? 0, t, (k, u) => {
     if (k.line) {
       const [a, b] = [place(s.route, k.line[0], s.named), place(s.route, k.line[1], s.named)];
@@ -375,12 +383,13 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
     if (k.across !== undefined) st.across = lerp(st.across, k.across, u);
     if (k.shift) st.shift = [lerp(st.shift[0], k.shift[0], u), lerp(st.shift[1], k.shift[1], u)];
     if (k.alpha !== undefined) st.alpha = lerp(st.alpha, k.alpha, u);
+    if (k.facing !== undefined) st.facing = lerp(st.facing, k.facing, u);
   });
   const line = st.line;
   if (line) {
     return Array.from({ length: g.count }, (_, i) => {
       const f = g.count === 1 ? 0.5 : i / (g.count - 1);
-      return { x: lerp(line[0][0], line[1][0], f) + st.shift[0], y: lerp(line[0][1], line[1][1], f) + st.shift[1], alpha: st.alpha };
+      return { x: lerp(line[0][0], line[1][0], f) + st.shift[0], y: lerp(line[0][1], line[1][1], f) + st.shift[1], alpha: st.alpha, facing: st.facing };
     });
   }
   // Before its first place is set a group without a route stands nowhere.
@@ -388,7 +397,7 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
   return Array.from({ length: g.count }, (_, i) => {
     const f = g.count === 1 ? st.along[1] : lerp(st.along[0], st.along[1], i / (g.count - 1));
     const [x, y] = place(s.route, { route: f, across: st.across }, s.named);
-    return { x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha };
+    return { x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing };
   });
 }
 
@@ -443,7 +452,7 @@ export function momentOf(s: Scene, t: number): Moment {
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0 });
+        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.
@@ -454,7 +463,7 @@ export function momentOf(s: Scene, t: number): Moment {
       const nearest = nearestAlong(s.route, then.x, then.y);
       const q = along(s.route, nearest);
       const drop = FALL.metres * ease(u);
-      marks.push({ group: g.id, kind: g.kind, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y] });
+      marks.push({ group: g.id, kind: g.kind, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y], facing: then.facing });
     });
   }
 

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v1",
+ "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v2",
  "script": "rhone-uebergang",
  "stage": "rhone",
  "status": "draft",
@@ -51,6 +51,10 @@
   [
    -22000,
    -45000
+  ],
+  [
+   -14000,
+   -38000
   ],
   [
    -8000,
@@ -182,8 +186,14 @@
   {
    "at": "ueberfahrt",
    "seconds": 2.5,
-   "look": "crossing",
-   "width_km": 13
+   "look": {
+    "place": "crossing",
+    "shift": [
+     0,
+     1500
+    ]
+   },
+   "width_km": 11
   },
   {
    "at": "von-hinten +0.5",
@@ -203,35 +213,29 @@
    "look": {
     "place": "crossing",
     "shift": [
-     -900,
-     -300
+     -600,
+     0
     ]
    },
-   "width_km": 9
+   "width_km": 7
   }
  ],
  "groups": [
   {
    "id": "heer",
    "kind": "column",
-   "count": 8,
+   "count": 1,
    "basis": "source",
    "facts": [
     "rhone-crossing-place"
    ],
-   "note": "Hannibal's army as a column of signs. Eight marks are not a number of men.",
+   "note": "Hannibal's army: one counter for the one body the sources name.",
    "keys": [
     {
      "at": "der-fluss",
      "line": [
       "column-from",
-      {
-       "place": "column-from",
-       "shift": [
-        -9000,
-        -2000
-       ]
-      }
+      "column-from"
      ],
      "alpha": 0
     },
@@ -247,30 +251,30 @@
       {
        "place": "crossing",
        "shift": [
-        -1600,
-        -900
+        -3200,
+        -700
        ]
       },
       {
        "place": "crossing",
        "shift": [
-        -6500,
-        -2600
+        -3200,
+        -700
        ]
       }
      ]
     },
     {
-     "at": "boote +0.5",
-     "seconds": 2,
+     "at": "rauch +5",
+     "seconds": 3,
      "line": [
       [
-       -16895,
-       -44900
+       -14587,
+       -41700
       ],
       [
-       -14810,
-       -38500
+       -14587,
+       -41700
       ]
      ]
     }
@@ -279,12 +283,12 @@
   {
    "id": "schiffe",
    "kind": "ships",
-   "count": 6,
+   "count": 5,
    "basis": "source",
    "facts": [
     "scipio-lands-at-massalia"
    ],
-   "note": "Scipio's fleet as six ship signs: sixty ships are not counted out. They come along today's coast from the east.",
+   "note": "Scipio's fleet as five ships: sixty are not counted out. Along today's coast from the east.",
    "keys": [
     {
      "at": "rom",
@@ -298,7 +302,8 @@
        -100500
       ]
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 290
     },
     {
      "at": "rom +0.4",
@@ -335,13 +340,13 @@
   {
    "id": "rom",
    "kind": "romans",
-   "count": 3,
+   "count": 1,
    "basis": "source",
    "facts": [
     "scipio-lands-at-massalia",
     "scipio-thinks-hannibal-far"
    ],
-   "note": "Scipio's army ashore at the mouth; three marks, not a number.",
+   "note": "Scipio's army ashore at the mouth: one counter.",
    "keys": [
     {
      "at": "rom +4.4",
@@ -349,15 +354,15 @@
       {
        "place": "mouth",
        "shift": [
-        1800,
-        500
+        3500,
+        300
        ]
       },
       {
        "place": "mouth",
        "shift": [
-        4800,
-        -200
+        3500,
+        300
        ]
       }
      ],
@@ -373,153 +378,507 @@
   {
    "id": "boote-1",
    "kind": "boats",
-   "count": 5,
+   "count": 3,
    "basis": "source",
    "facts": [
-    "dugout-canoes"
+    "dugout-canoes",
+    "boats-break-the-current"
    ],
-   "note": "The river people's boats, bought: signs, not a count.",
+   "note": "The river people's boats and the canoes: props, not a count ('countless' in two days).",
    "keys": [
     {
      "at": "boote +1.5",
      "line": [
       [
-       -14410,
-       -42900
+       -12825,
+       -41100
       ],
       [
-       -12862,
-       -40500
+       -13730,
+       -42300
       ]
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 20
     },
     {
      "at": "boote +1.5",
-     "seconds": 0.6,
+     "seconds": 0.7,
      "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +1.5",
+     "seconds": 14,
+     "line": [
+      [
+       -12226,
+       -41400
+      ],
+      [
+       -13090,
+       -42600
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
     }
    ]
   },
   {
    "id": "boote-2",
    "kind": "boats",
-   "count": 7,
+   "count": 3,
    "basis": "source",
    "facts": [
-    "dugout-canoes"
+    "dugout-canoes",
+    "boats-break-the-current"
    ],
-   "note": "Canoes hollowed from single trees; 'countless' in two days.",
    "keys": [
     {
-     "at": "boote +4",
+     "at": "boote +3",
      "line": [
       [
-       -14995,
-       -44900
+       -12588,
+       -39700
       ],
       [
-       -14677,
-       -43300
+       -12721,
+       -40900
       ]
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 20
     },
     {
-     "at": "boote +4",
-     "seconds": 0.6,
+     "at": "boote +3",
+     "seconds": 0.7,
      "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +1.9",
+     "seconds": 14,
+     "line": [
+      [
+       -11744,
+       -40000
+      ],
+      [
+       -12066,
+       -41200
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
     }
    ]
   },
   {
    "id": "boote-3",
    "kind": "boats",
-   "count": 7,
+   "count": 3,
    "basis": "source",
    "facts": [
-    "dugout-canoes"
+    "dugout-canoes",
+    "boats-break-the-current"
    ],
    "keys": [
     {
-     "at": "boote +6.5",
+     "at": "boote +4.5",
      "line": [
       [
-       -12862,
-       -40100
+       -13863,
+       -42500
       ],
       [
-       -12910,
-       -38500
+       -14478,
+       -43700
       ]
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 20
     },
     {
-     "at": "boote +6.5",
+     "at": "boote +4.5",
+     "seconds": 0.7,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +2.3",
+     "seconds": 14,
+     "line": [
+      [
+       -13223,
+       -42800
+      ],
+      [
+       -13697,
+       -44000
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "boote-4",
+   "kind": "boats",
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes",
+    "boats-break-the-current"
+   ],
+   "keys": [
+    {
+     "at": "boote +6",
+     "line": [
+      [
+       -12630,
+       -38500
+      ],
+      [
+       -12591,
+       -39500
+      ]
+     ],
+     "alpha": 0,
+     "facing": 20
+    },
+    {
+     "at": "boote +6",
+     "seconds": 0.7,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +2.7",
+     "seconds": 14,
+     "line": [
+      [
+       -11765,
+       -38800
+      ],
+      [
+       -11747,
+       -39800
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "boote-5",
+   "kind": "boats",
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes",
+    "boats-break-the-current"
+   ],
+   "keys": [
+    {
+     "at": "boote +7.5",
+     "line": [
+      [
+       -14517,
+       -43900
+      ],
+      [
+       -14715,
+       -44900
+      ]
+     ],
+     "alpha": 0,
+     "facing": 20
+    },
+    {
+     "at": "boote +7.5",
+     "seconds": 0.7,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +3.1",
+     "seconds": 14,
+     "line": [
+      [
+       -13737,
+       -44200
+      ],
+      [
+       -13944,
+       -45200
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "boote-6",
+   "kind": "boats",
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes",
+    "boats-break-the-current"
+   ],
+   "keys": [
+    {
+     "at": "boote +9",
+     "line": [
+      [
+       -12580,
+       -40300
+      ],
+      [
+       -13147,
+       -41500
+      ]
+     ],
+     "alpha": 0,
+     "facing": 20
+    },
+    {
+     "at": "boote +9",
+     "seconds": 0.7,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +3.5",
+     "seconds": 14,
+     "line": [
+      [
+       -11777,
+       -40600
+      ],
+      [
+       -12548,
+       -41800
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "grosse-boote",
+   "kind": "boats",
+   "size": 1.6,
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "boats-break-the-current"
+   ],
+   "note": "The larger boats, upstream of the canoes to break the current.",
+   "keys": [
+    {
+     "at": "rauch +6",
+     "line": [
+      [
+       -12808,
+       -37300
+      ],
+      [
+       -12742,
+       -38100
+      ]
+     ],
+     "alpha": 0,
+     "facing": 20
+    },
+    {
+     "at": "rauch +6",
+     "seconds": 0.8,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +0.5",
+     "seconds": 2,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 13,
+     "line": [
+      [
+       -11783,
+       -37600
+      ],
+      [
+       -11718,
+       -38400
+      ]
+     ]
+    },
+    {
+     "at": "die-elefanten +1",
+     "seconds": 2,
+     "alpha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "pferde",
+   "kind": "horses",
+   "count": 4,
+   "basis": "source",
+   "facts": [
+    "boats-break-the-current"
+   ],
+   "note": "Horses swimming behind the sterns, led by ropes.",
+   "keys": [
+    {
+     "at": "ueberfahrt +2",
+     "line": [
+      [
+       -12400,
+       -37400
+      ],
+      [
+       -12334,
+       -38200
+      ]
+     ],
+     "alpha": 0,
+     "facing": 110
+    },
+    {
+     "at": "ueberfahrt +2.5",
      "seconds": 0.6,
      "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +2.5",
+     "seconds": 12,
+     "line": [
+      [
+       -12125,
+       -37700
+      ],
+      [
+       -12060,
+       -38500
+      ]
+     ]
+    },
+    {
+     "at": "von-hinten.end",
+     "seconds": 1.5,
+     "alpha": 0
     }
    ]
   },
   {
    "id": "gallier",
    "kind": "gauls",
-   "count": 10,
+   "count": 3,
    "basis": "source",
    "facts": [
-    "volcae-hold-the-far-bank"
+    "volcae-hold-the-far-bank",
+    "gauls-caught-from-behind"
    ],
-   "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius) on the far bank; ten marks are not a number.",
+   "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank.",
    "keys": [
     {
      "at": "das-andere-ufer",
      "line": [
       [
-       -12611,
-       -45300
+       -12016,
+       -44500
       ],
       [
-       -10442,
-       -38100
+       -9980,
+       -38900
       ]
      ],
      "alpha": 0
     },
     {
      "at": "das-andere-ufer +0.6",
-     "seconds": 1.2,
+     "seconds": 1.5,
      "alpha": 1
     },
     {
-     "at": "ueberfahrt +2",
-     "seconds": 3,
+     "at": "ueberfahrt +3",
+     "seconds": 4,
      "line": [
       [
-       -13495,
-       -44900
+       -13176,
+       -44300
       ],
       [
-       -11410,
-       -38500
+       -11177,
+       -39100
       ]
      ]
     },
     {
      "at": "von-hinten +2.5",
-     "seconds": 3.5,
+     "seconds": 4,
      "line": [
       {
        "place": "gallic-camp",
        "shift": [
-        5000,
+        6000,
         -5000
        ]
       },
       {
        "place": "gallic-camp",
        "shift": [
-        7000,
+        8000,
         4000
        ]
       }
@@ -531,40 +890,28 @@
   {
    "id": "lager",
    "kind": "gauls",
-   "count": 3,
+   "count": 1,
    "basis": "invented",
-   "note": "The Gauls' camp: that there was one is in fact gauls-caught-from-behind; where it stood is invented (place gallic-camp).",
    "facts": [
     "gauls-caught-from-behind"
    ],
+   "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (place gallic-camp). Shown only when it is struck.",
    "keys": [
     {
-     "at": "das-andere-ufer +1.5",
+     "at": "von-hinten",
      "line": [
-      {
-       "place": "gallic-camp",
-       "shift": [
-        0,
-        -700
-       ]
-      },
-      {
-       "place": "gallic-camp",
-       "shift": [
-        0,
-        700
-       ]
-      }
+      "gallic-camp",
+      "gallic-camp"
      ],
      "alpha": 0
     },
     {
-     "at": "das-andere-ufer +1.5",
-     "seconds": 1,
-     "alpha": 0.85
+     "at": "von-hinten",
+     "seconds": 0.5,
+     "alpha": 0.8
     },
     {
-     "at": "von-hinten +1.2",
+     "at": "von-hinten +2",
      "seconds": 1.5,
      "alpha": 0
     }
@@ -573,7 +920,7 @@
   {
    "id": "hanno",
    "kind": "hanno",
-   "count": 3,
+   "count": 1,
    "basis": "source",
    "facts": [
     "hanno-sent-on-the-third-night",
@@ -582,19 +929,25 @@
     "smoke-signal",
     "gauls-caught-from-behind"
    ],
-   "note": "Hanno's detachment: part of the army, mostly Spaniards (Livy). Three marks, not a number. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road.",
+   "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road.",
    "keys": [
     {
      "at": "hanno",
      "line": [
-      [
-       -15005,
-       -41100
-      ],
-      [
-       -14765,
-       -39900
-      ]
+      {
+       "place": "crossing",
+       "shift": [
+        -3200,
+        -700
+       ]
+      },
+      {
+       "place": "crossing",
+       "shift": [
+        -3200,
+        -700
+       ]
+      }
      ],
      "alpha": 0
     },
@@ -610,15 +963,15 @@
       {
        "place": "hanno-crossing",
        "shift": [
-        -1300,
-        -1600
+        -1500,
+        -2600
        ]
       },
       {
        "place": "hanno-crossing",
        "shift": [
         -1500,
-        -3600
+        -2600
        ]
       }
      ]
@@ -630,15 +983,15 @@
       {
        "place": "hanno-crossing",
        "shift": [
-        1500,
-        -400
+        1700,
+        -1400
        ]
       },
       {
        "place": "hanno-crossing",
        "shift": [
         1700,
-        -2400
+        -1400
        ]
       }
      ]
@@ -648,12 +1001,12 @@
      "seconds": 3,
      "line": [
       [
-       -7993,
-       -38700
+       -8048,
+       -37100
       ],
       [
-       -8370,
-       -36700
+       -8048,
+       -37100
       ]
      ]
     },
@@ -664,15 +1017,15 @@
       {
        "place": "gallic-camp",
        "shift": [
-        300,
-        -600
+        600,
+        0
        ]
       },
       {
        "place": "gallic-camp",
        "shift": [
         600,
-        900
+        0
        ]
       }
      ]
@@ -680,158 +1033,73 @@
    ]
   },
   {
-   "id": "in-den-booten",
-   "kind": "carthaginians",
-   "count": 6,
+   "id": "floesse",
+   "kind": "boats",
+   "count": 2,
+   "size": 0.8,
    "basis": "source",
    "facts": [
-    "smoke-signal"
+    "hanno-crosses-at-an-island"
    ],
-   "note": "Men boarding at Hannibal's order.",
+   "note": "Hanno's men cross on rafts (Polybius); drawn as two small craft.",
    "keys": [
     {
-     "at": "rauch +5",
+     "at": "die-insel +1",
      "line": [
-      [
-       -15537,
-       -44100
-      ],
-      [
-       -13574,
-       -39300
-      ]
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        -500,
+        -1200
+       ]
+      },
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        -500,
+        -1900
+       ]
+      }
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 100
     },
     {
-     "at": "rauch +5",
-     "seconds": 1,
+     "at": "die-insel +1",
+     "seconds": 0.5,
      "alpha": 1
     },
     {
-     "at": "ueberfahrt +0.6",
-     "seconds": 5,
-     "line": [
-      [
-       -13937,
-       -44100
-      ],
-      [
-       -11974,
-       -39300
-      ]
-     ]
-    },
-    {
-     "at": "von-hinten +1",
+     "at": "die-insel +1",
      "seconds": 3,
      "line": [
-      [
-       -12837,
-       -44100
-      ],
-      [
-       -10874,
-       -39300
-      ]
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        900,
+        -1200
+       ]
+      },
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        900,
+        -1900
+       ]
+      }
      ]
-    }
-   ]
-  },
-  {
-   "id": "grosse-boote",
-   "kind": "boats",
-   "count": 4,
-   "basis": "source",
-   "facts": [
-    "boats-break-the-current"
-   ],
-   "note": "The larger boats, upstream of the canoes to break the current.",
-   "keys": [
+    },
     {
-     "at": "ueberfahrt",
-     "line": [
-      [
-       -12877,
-       -39100
-      ],
-      [
-       -12926,
-       -38300
-      ]
-     ],
+     "at": "die-insel +4.5",
+     "seconds": 1,
      "alpha": 0
-    },
-    {
-     "at": "ueberfahrt",
-     "seconds": 0.6,
-     "alpha": 1
-    },
-    {
-     "at": "ueberfahrt +0.6",
-     "seconds": 8,
-     "line": [
-      [
-       -11574,
-       -39300
-      ],
-      [
-       -11610,
-       -38500
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "pferde",
-   "kind": "horses",
-   "count": 4,
-   "basis": "source",
-   "facts": [
-    "boats-break-the-current"
-   ],
-   "note": "Horses swimming behind the sterns, led by ropes.",
-   "keys": [
-    {
-     "at": "ueberfahrt +0.6",
-     "line": [
-      [
-       -13164,
-       -40000
-      ],
-      [
-       -13175,
-       -39200
-      ]
-     ],
-     "alpha": 0
-    },
-    {
-     "at": "ueberfahrt +1",
-     "seconds": 0.6,
-     "alpha": 1
-    },
-    {
-     "at": "ueberfahrt +1",
-     "seconds": 8,
-     "line": [
-      [
-       -11964,
-       -40000
-      ],
-      [
-       -11975,
-       -39200
-      ]
-     ]
     }
    ]
   },
   {
    "id": "feuer",
    "kind": "fire",
-   "count": 4,
+   "count": 3,
    "basis": "source",
    "facts": [
     "gauls-caught-from-behind"
@@ -844,15 +1112,15 @@
       {
        "place": "gallic-camp",
        "shift": [
-        -300,
-        -800
+        -400,
+        -500
        ]
       },
       {
        "place": "gallic-camp",
        "shift": [
-        300,
-        800
+        400,
+        500
        ]
       }
      ],
@@ -873,26 +1141,27 @@
   {
    "id": "elefanten",
    "kind": "elephants",
-   "count": 5,
+   "count": 6,
    "basis": "source",
    "facts": [
     "elephants-thirty-seven"
    ],
-   "note": "Thirty-seven elephants (Polybius) as five signs on the near bank, at the water's edge.",
+   "note": "Thirty-seven elephants (Polybius) as six props on the near bank at the water's edge: not a count; the voice gives the number.",
    "keys": [
     {
      "at": "die-elefanten +0.3",
      "line": [
       [
-       -14527,
-       -43000
+       -12986,
+       -41000
       ],
       [
-       -13086,
-       -41000
+       -14427,
+       -43000
       ]
      ],
-     "alpha": 0
+     "alpha": 0,
+     "facing": 110
     },
     {
      "at": "die-elefanten +0.3",
