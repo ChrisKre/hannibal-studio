@@ -11,6 +11,7 @@ import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { checkUnlinked } from "./outline.ts";
+import { checkProposals } from "./proposals.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
 export type Level = "error" | "warning";
@@ -464,6 +465,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^(content\/(events|entities|facts|verdicts\/events)|data\/sites|library)\//.test(w))) out.push(...checkContext(p));
   // Every fact reaches an event, or says why not (#122).
   if (!wanted || wanted.some((w) => /^content\/(events|entities|facts)\//.test(w) || w === "content/unlinked.json")) out.push(...checkUnlinked(p));
+  // Every event reaches an episode, and the episode in production exists (#124).
+  if (!wanted || wanted.some((w) => /^content\/(events|episodes)\//.test(w) || w === "content/production.json")) out.push(...checkProposals(p));
   if (!wanted || wanted.includes("content/queue.json")) {
     try {
       const q = readQueue(root);

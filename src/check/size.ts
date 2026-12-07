@@ -3,6 +3,10 @@
  * Decided by the paths and numbers a pull request changes, so that no agent judges its own pull request.
  * CI runs this file from the base branch, never from the pull request, so a pull request cannot loosen it.
  * See docs/lanes.md and docs/decisions.md (6 December 2026).
+ *
+ * One exception reads the files themselves (decided by the owner on 7 December 2026, #121; built in #124): a change to an
+ * episode that is at `outline` in both versions, is not firm, and touches only `events`, `gaps` and `seen` is small.
+ * "Firm" is the episode in production (`content/production.json`) and the next three by number, judged on the base.
  */
 
 /** One changed file, as GitHub's "list pull request files" gives it. */
@@ -30,6 +34,7 @@ const BIG_PATHS: [RegExp, string][] = [
   [/^package(-lock)?\.json$/, "commands or dependencies"],
   [/^content\/(scripts|scenes|checks)\//, "what viewers hear and see, or the owner's checks"],
   [/^content\/episodes\//, "an episode's status: locked and published are the owner's"],
+  [/^content\/production\.json$/, "which episode is in production: the owner's"],
   [/(^|\/)(style|moods)\.ts$/, "the approved map look and moods"],
 ];
 
@@ -38,13 +43,67 @@ export const MAX_CODE_LINES = 400;
 /** More changed facts than this is too large to review well. */
 export const MAX_FACTS = 30;
 
-export function classify(files: ChangedFile[]): Size {
+/** Reads a file as it is on the base branch or in the pull request; undefined if it is not there. */
+export type ReadFile = (path: string, side: "base" | "head") => string | undefined;
+
+/** What an outline-only change may touch (#121): the events an episode tells, its gaps, and what it has seen (#123). */
+export const OUTLINE_ONLY_KEYS = ["events", "gaps", "seen"] as const;
+/** The episode in production and this many after it are firm: a change to them needs the owner (#121). */
+export const FIRM_AFTER = 3;
+
+const PRODUCTION = "content/production.json";
+const EPISODE = /^content\/episodes\/([^/]+)\.json$/;
+
+function json(text: string | undefined): Record<string, unknown> | undefined {
+  if (text === undefined) return undefined;
+  try {
+    const v = JSON.parse(text) as unknown;
+    return typeof v === "object" && v !== null && !Array.isArray(v) ? (v as Record<string, unknown>) : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/** The numbers of the firm episodes on the base branch, or undefined if no episode is named in production there. */
+export function firmNumbers(read: ReadFile): { from: number; to: number; episode: string } | undefined {
+  const id = json(read(PRODUCTION, "base"))?.episode;
+  if (typeof id !== "string" || !/^[\w-]+$/.test(id)) return undefined;
+  const n = json(read(`content/episodes/${id}.json`, "base"))?.number;
+  return Number.isInteger(n) ? { from: n as number, to: (n as number) + FIRM_AFTER, episode: id } : undefined;
+}
+
+/**
+ * Why a change to an episode file is not outline-only, or undefined if it is: modified in place, at `outline` before and
+ * after, not firm, and nothing but `events`, `gaps` and `seen` differs.
+ */
+export function notOutlineOnly(f: ChangedFile, read: ReadFile): string | undefined {
+  if (f.status !== "modified") return `${f.status === "added" ? "a new episode" : f.status === "removed" ? "an episode removed" : "an episode renamed"}: the order is the owner's`;
+  const before = json(read(f.filename, "base"));
+  const after = json(read(f.filename, "head"));
+  if (!before || !after) return "could not read both versions";
+  if (before.status !== "outline" || after.status !== "outline") return "not at outline in both versions";
+  const firm = firmNumbers(read);
+  if (!firm) return `no episode is named in production on the base (${PRODUCTION}), so every episode counts as firm`;
+  const n = before.number as number;
+  if (Number.isInteger(n) && n >= firm.from && n <= firm.to) return `firm: episode ${n}, within ${firm.from} to ${firm.to} (${firm.episode} in production and the next ${FIRM_AFTER})`;
+  const keys = new Set([...Object.keys(before), ...Object.keys(after)]);
+  const changed = [...keys].filter((k) => JSON.stringify(before[k]) !== JSON.stringify(after[k]) && !(OUTLINE_ONLY_KEYS as readonly string[]).includes(k));
+  return changed.length ? `changes ${changed.map((k) => `"${k}"`).join(", ")}, not only events, gaps and seen` : undefined;
+}
+
+/**
+ * `read`, when given, lets an outline-only episode change be small (see the top of this file). Without it, every
+ * change to content/episodes/ is big, as before.
+ */
+export function classify(files: ChangedFile[], read?: ReadFile): Size {
   const reasons = new Set<string>();
   let codeLines = 0;
   let facts = 0;
   for (const f of files) {
+    const outlineOnly = !!read && EPISODE.test(f.filename) && !f.previous_filename && notOutlineOnly(f, read) === undefined;
     for (const path of [f.filename, f.previous_filename].filter((x): x is string => !!x)) {
-      for (const [re, why] of BIG_PATHS) if (re.test(path)) reasons.add(`${path}: ${why}`);
+      if (outlineOnly && path === f.filename) continue;
+      for (const [re, why] of BIG_PATHS) if (re.test(path)) reasons.add(`${path}: ${why}${read && EPISODE.test(path) ? ` (${notOutlineOnly(f, read)})` : ""}`);
     }
     if (/^content\/facts\//.test(f.filename)) {
       facts++;

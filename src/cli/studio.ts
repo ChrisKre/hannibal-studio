@@ -11,7 +11,7 @@ import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
 import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
-import { type ChangedFile, classify } from "../check/size.ts";
+import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
 import { scene } from "../scene/command.ts";
@@ -21,6 +21,7 @@ import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSource
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
 import { writePages } from "../app/pages.ts";
+import { planText, proposals } from "../check/proposals.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -515,13 +516,30 @@ function seen(args: string[]): number {
   return 0;
 }
 
+/** `proposals [--json]`: tonight's work for the Propose run (#124): each episode new facts have not reached, and events no episode tells. */
+function showProposals(args: string[]): number {
+  const plan = proposals(new Project(ROOT));
+  console.log(args.includes("--json") ? JSON.stringify(plan, null, 2) : planText(plan).join("\n"));
+  return 0;
+}
+
 /**
  * `size`: reads a pull request's changed files (GitHub's list, as JSON) on stdin, prints `small` or `big`, then why.
  * CI runs it from the base branch, so a pull request cannot change the rule that judges it.
  */
-function size(): number {
+function size(args: string[]): number {
   const files = JSON.parse(readFileSync(0, "utf8") || "[]") as ChangedFile[];
-  const s = classify(files.flat());
+  const at = (flag: string) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : undefined);
+  const sha = { base: at("--base"), head: at("--head") };
+  // With both commits, an outline-only episode change can be small (#124); git reads the files, never the working tree.
+  const read: ReadFile | undefined =
+    sha.base && sha.head && Object.values(sha).every((x) => /^[0-9a-f]{7,40}$/.test(x!))
+      ? (path, side) => {
+          const r = spawnSync("git", ["show", `${sha[side]}:${path}`], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
+          return r.status === 0 ? r.stdout : undefined;
+        }
+      : undefined;
+  const s = classify(files.flat(), read);
   console.log(s.size);
   for (const r of s.reasons) console.log(`- ${r}`);
   return 0;
@@ -544,10 +562,11 @@ const code =
   : cmd === "timeline" ? timeline(ROOT, rest)
   : cmd === "uses" ? uses(ROOT, rest)
   : cmd === "seen" ? seen(rest)
-  : cmd === "size" ? size()
+  : cmd === "proposals" ? showProposals(rest)
+  : cmd === "size" ? size(rest)
   : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], pages OUT, size < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], pages OUT, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);

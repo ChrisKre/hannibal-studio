@@ -323,7 +323,7 @@ Raised by the owner on 7 December 2026: an easy way to update the outline, and t
 | 1 | The Read run links each new fact to an event, or proposes a new event | [#122](https://github.com/ChrisKre/hannibal-studio/issues/122), built |
 | 2 | The index finds the episodes and scripts that tell that event (`npm run uses` does this for facts today) | built |
 | 3 | A check marks those episodes and scripts as stale until a pull request handles them | [#123](https://github.com/ChrisKre/hannibal-studio/issues/123), built (`seen` on the episode, `npm run seen`) |
-| 4 | A nightly run makes one proposal per stale episode, by status: `outline` gets its events and gaps updated, or a split or merge suggested; `draft` gets a new or changed beat, judged by the fact-checker; `locked` and `published` get a correction warning (built) | [#124](https://github.com/ChrisKre/hannibal-studio/issues/124) |
+| 4 | A nightly run makes one proposal per stale episode, by status: `outline` gets its events and gaps updated, or a split or merge suggested; `draft` gets a new or changed beat, judged by the fact-checker; `locked` and `published` get a correction warning | [#124](https://github.com/ChrisKre/hannibal-studio/issues/124), built (`npm run proposals`, the Propose run, the outline-only size rule) |
 | 5 | Everything is checked against a series brief in the owner's words | [#125](https://github.com/ChrisKre/hannibal-studio/issues/125) |
 
 **How the owner updates it:** a comment on the outline page or on an episode page (turned into an issue by the Read run, as decided for #115), or a sentence in a thread. Either becomes a pull request.

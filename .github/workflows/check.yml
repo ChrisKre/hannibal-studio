@@ -63,8 +63,13 @@ jobs:
             page=$((page + 1))
           done
           echo "]" >> files.json
+          # The pull request's commit, so the rule can read changed episodes in both versions (outline-only, #124).
+          # Only read with git show, never checked out: the rule and its code stay the base branch's.
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          git fetch --no-tags --depth=1 origin "$HEAD_SHA" || true
           # Until the base branch knows the size rule, every pull request counts as big.
-          node src/cli/studio.ts size < files.json > size.txt || printf 'big\n- the base branch has no size rule yet\n' > size.txt
+          node src/cli/studio.ts size --base "$BASE_SHA" --head "$HEAD_SHA" < files.json > size.txt || printf 'big\n- the base branch has no size rule yet\n' > size.txt
           size=$(head -n1 size.txt)
           echo "size=$size" >> "$GITHUB_OUTPUT"
           { echo "### Size: $size"; tail -n +2 size.txt; } >> "$GITHUB_STEP_SUMMARY"
