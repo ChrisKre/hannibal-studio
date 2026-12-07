@@ -1,5 +1,5 @@
 {
-  "number": 7,
+  "number": 6,
   "title": "Trebia",
   "status": "outline",
   "span": {
@@ -22,7 +22,6 @@
         "elephants-die-in-winter"
       ],
       "recalls": [
-        "ueber-die-rhone",
         "ueber-die-alpen"
       ]
     }
