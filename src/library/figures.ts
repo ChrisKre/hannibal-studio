@@ -64,7 +64,7 @@ function measure(line: Line): Measured | undefined {
 export interface Split {
   /** The page's text without the figure's lines, in the file's order. */
   text: string;
-  /** The lines taken out, in the file's order; empty when none. */
+  /** The lines taken out, in the file's order; empty when none. Marks without a letter or digit are in neither. */
   figure: string;
 }
 
@@ -125,19 +125,17 @@ export function splitFigures(page: Layout, keep: (text: string, index: number) =
       }
     }
   }
-  // Specks without a letter ("|", "¥") and short numbers (a misread page number) stay where they were: cleaning
-  // judges them, and they are no figure. A plan's "IX" is.
-  const speck = (l: Line): boolean => {
-    const t = l.text.replace(/\s+/g, "");
-    return t.length <= 4 && !/\p{L}/u.test(t);
-  };
+  // A short number (a misread page number, "170" for 370) stays where it was: cleaning judges it. Marks without
+  // a letter or digit (".?" in the Cannae plan) and a plan's "IX" are no text.
+  const number = (l: Line): boolean => /^\d{1,4}$/.test(l.text.replace(/\s+/g, ""));
 
   let text = "";
   let figure = "";
   page.lines.forEach((l, i) => {
     const m = measured[i];
-    if (!m || keep(l.text, i) || speck(l) || inText.has(m) || heading(m)) text += l.text;
-    else figure += l.text.endsWith("\n") ? l.text : `${l.text}\n`;
+    if (!m || keep(l.text, i) || number(l) || inText.has(m) || heading(m)) text += l.text;
+    // Marks without a letter or digit are dust, neither text nor figure: only the raw page keeps them.
+    else if (/[\p{L}\p{N}]/u.test(l.text)) figure += l.text.endsWith("\n") ? l.text : `${l.text}\n`;
   });
   return { text, figure };
 }

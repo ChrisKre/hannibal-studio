@@ -156,6 +156,8 @@ test("a plan's labels, its caption and a table's cells leave the passage for fig
     // A label as large as the text, but alone in the middle of the column.
     at("Lake Nemo", 200, 670),
     at("2 km", 330, 650, 6),
+    // Dust read as marks inside the plan: neither text nor figure.
+    at(".?", 160, 640, 6),
     // The text: full lines, a paragraph's short last line, an indented first line, more full lines.
     ...body.slice(0, 4).map((l, i) => at(l, 40, 600 - i * 14)),
     at("and rested by the lake.", 40, 600 - 4 * 14),
@@ -190,7 +192,7 @@ test("a plan's labels, its caption and a table's cells leave the passage for fig
   const passage = readFileSync(join(lib, "ada-plan", "p50.txt"), "utf8");
   assert.equal(passage, `${[...body.slice(0, 4), "and rested by the lake.", ...body.slice(4)].join("\n")}\n`);
   const figure = readFileSync(join(lib, "ada-plan", "fig", "p50.txt"), "utf8");
-  assert.doesNotMatch(figure, /FICTIAN WARS|50/);
+  assert.doesNotMatch(figure, /FICTIAN WARS|50|\.\?/);
   for (const label of ["FICTIAN FOOT", "Nemo camp", "CAVALRY", "MULES", "The Battle of Nemo, 218 BC", "Lake Nemo", "2 km", "Legion", "4,200"]) assert.ok(figure.includes(label), label);
   // The raw page still holds everything the file said.
   assert.match(readFileSync(join(lib, "ada-plan", "raw", "p50.txt"), "utf8"), /FICTIAN FOOT[\s\S]*and rested by the lake/);
