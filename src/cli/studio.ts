@@ -20,6 +20,7 @@ import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
+import { writePages } from "../app/pages.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -544,8 +545,9 @@ const code =
   : cmd === "uses" ? uses(ROOT, rest)
   : cmd === "seen" ? seen(rest)
   : cmd === "size" ? size()
+  : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], pages OUT, size < FILES.json");
 process.exit(code);

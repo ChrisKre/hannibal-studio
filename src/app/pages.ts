@@ -1,0 +1,228 @@
+/**
+ * The episode pages (#114): one private page per episode and a series overview, rebuilt from the files.
+ *
+ *   npm run pages -- OUT     writes OUT/index.html and OUT/data/pages.json, ready to publish as the Artifact page
+ *
+ * The files stay the truth (decided 7 December 2026 on #110). The page shows them and saves the owner's comments and
+ * ticks in its own store; they come back into git only through issues and pull requests (#115). No passage text and no
+ * quoted words go into the data: claims, ids and statuses only, so a private book's words never leave the library.
+ */
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
+import { type Entity, type Event } from "../check/context.ts";
+import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
+import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
+
+export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
+/** Words per minute for a script's length, as the scenes count them until real speech exists. */
+const WPM = 130;
+
+export interface FactView {
+  id: string;
+  claim: string;
+  kind: string;
+  /** checked, verified, verifier says partly/unsupported, compared, or the fact's own status. */
+  status: string;
+  /** Why it is questionable; the owner approves these before release. */
+  questionable: string[];
+  rivals: string[];
+  sources: string[];
+}
+export interface EventView {
+  id: string;
+  title: string;
+  where?: string;
+  when?: string;
+}
+export interface SentenceView {
+  text: string;
+  verdict?: string;
+  reason?: string;
+}
+export interface BeatView {
+  id: string;
+  sentences: SentenceView[];
+  see?: string;
+  facts: string[];
+  without_fact?: string;
+  warnings: string[];
+}
+export interface PartView {
+  id: string;
+  title: string;
+  half?: string;
+  minutes: number;
+  tells?: string;
+  events: string[];
+  questions: { ask: string; facts: string[]; missing?: string }[];
+}
+export interface EpisodeView {
+  id: string;
+  number: number;
+  title: string;
+  status: string;
+  span: string;
+  question: string;
+  note?: string;
+  next?: string;
+  needs: string[];
+  stale: string[];
+  warnings: string[];
+  minutes: number;
+  /** How the length was found: the outline's parts, or the script's words. */
+  lengthFrom: "parts" | "script" | "none";
+  counts: { beats: number; facts: number; unverified: number; questionable: number; open: number };
+  parts: PartView[];
+  script?: { id: string; reviewed: "current" | "lapsed" | "none"; beats: BeatView[] };
+  open: { ask: string; where?: string }[];
+  gaps: string[];
+  threads: string[];
+  setsUp: { thread: string; events: string[]; paidBy: string[] }[];
+  paysOff: { thread: string; events: string[]; recalls: string[] }[];
+  links: { label: string; url: string }[];
+  /** Facts still to approve: questionable and not yet signed. */
+  toApprove: string[];
+  facts: string[];
+  events: string[];
+}
+export interface PagesData {
+  built: string;
+  repo: string;
+  episodes: EpisodeView[];
+  facts: Record<string, FactView>;
+  events: Record<string, EventView>;
+}
+
+const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === "string");
+const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
+
+function factView(p: Project, id: string): FactView {
+  const f = p.read<Fact>("facts", id);
+  if (!f) return { id, claim: "(no such fact)", kind: "?", status: "missing", questionable: [], rivals: [], sources: [] };
+  const v = p.verdictOf(id)?.verdict;
+  const status = p.isChecked(id) ? "checked" : v === "supported" ? "verified" : v ? `verifier: ${v}` : f.status === "compared" ? "compared" : String(f.status);
+  const sources = (f.sources ?? []).map((s) => {
+    const src = p.read<Source>("sources", s.source);
+    return src ? `${src.document} ${src.passage}` : s.source;
+  });
+  return { id, claim: f.claim, kind: f.kind, status, questionable: questionable(p, id), rivals: f.disputed_by ?? [], sources };
+}
+
+function eventView(p: Project, id: string): EventView {
+  const e = p.read<Event>("events", id);
+  if (!e) return { id, title: "(no such event)" };
+  const place = e.where ? (p.read<Entity>("entities", e.where.place)?.name ?? e.where.place) : undefined;
+  const d = e.when?.date;
+  const c = e.when?.clock;
+  const when = [d ? `${d.from}${d.to ? ` to ${d.to}` : ""} BC (${d.sure})` : "", c ? `${c.campaign} day ${Array.isArray(c.day) ? c.day.join("-") : c.day} (${c.sure})` : "", e.when?.part ?? ""].filter(Boolean).join(", ");
+  return { id, title: e.title, where: place ? `${place} (${e.where!.sure})` : undefined, when: when || undefined };
+}
+
+/** Issue numbers named in a text, as `#131`. */
+const issuesIn = (s: string | undefined): number[] => [...(s ?? "").matchAll(/#(\d+)/g)].map((m) => Number(m[1]));
+
+/** Everything the pages show, from the files alone. `built` is passed in so the same files give the same data. */
+export function pagesData(p: Project, built: string, issues: Issue[] = checkProject(p.root)): PagesData {
+  const ids = p.ids("episodes").sort((a, b) => (p.read<Episode>("episodes", a)!.number ?? 0) - (p.read<Episode>("episodes", b)!.number ?? 0));
+  const eps = ids.map((id) => [id, p.read<Episode>("episodes", id)!] as const);
+  const facts: Record<string, FactView> = {};
+  const events: Record<string, EventView> = {};
+  const fact = (id: string) => (facts[id] ??= factView(p, id)).id;
+  const event = (id: string) => (events[id] ??= eventView(p, id)).id;
+  const episodes = eps.map(([id, e]): EpisodeView => {
+    const parts: PartView[] = (Array.isArray(e.parts) ? e.parts : []).map((x) => ({
+      id: x.id, title: x.title, half: typeof (x as { half?: unknown }).half === "string" ? String((x as { half?: unknown }).half) : undefined, minutes: x.minutes, tells: x.tells,
+      events: (x.events ?? []).map(event),
+      questions: (x.questions ?? []).map((q) => ({ ask: q.ask, facts: (q.facts ?? []).map(fact), missing: q.missing })),
+    }));
+    let script: EpisodeView["script"];
+    const s = typeof e.script === "string" ? p.read<Script>("scripts", e.script) : undefined;
+    if (s) {
+      const r = p.read<Review>("reviews", e.script!);
+      const current = !!r && scriptHash(p, s) === r.hash;
+      script = {
+        id: e.script!,
+        reviewed: !r ? "none" : current ? "current" : "lapsed",
+        beats: s.beats.map((b) => {
+          const warnings: string[] = [];
+          const named = b.facts ?? [];
+          if (named.some((f) => (p.read<Fact>("facts", f)?.disputed_by ?? []).length) && !b.says_disputed) warnings.push("uses a disputed fact without saying so");
+          if (b.without_fact === "guess") warnings.push("a guess: the video must say so");
+          return {
+            id: b.id,
+            sentences: sentences(b.text).map((text, i) => {
+              const j = current ? r!.sentences.find((x) => x.beat === b.id && x.n === i + 1) : undefined;
+              return { text, verdict: j?.verdict, reason: j && j.verdict !== "supported" ? j.reason : undefined };
+            }),
+            see: b.see, facts: named.map(fact), without_fact: b.without_fact, warnings,
+          };
+        }),
+      };
+    }
+    const used = new Set([...episodeFacts(p, e), ...parts.flatMap((x) => x.questions.flatMap((q) => q.facts)), ...episodeEventFacts(p, strings(e.events) ? e.events : [])]);
+    for (const f of used) fact(f);
+    for (const ev of strings(e.events) ? e.events : []) event(ev);
+    const usedList = [...used].sort();
+    const toApprove = usedList.filter((f) => facts[f].questionable.length && facts[f].status !== "checked");
+    const open = parts.flatMap((x) => x.questions.filter((q) => q.missing).map((q) => ({ ask: `${q.ask} Missing: ${q.missing}`, where: x.id })));
+    const gaps = strings(e.gaps) ? e.gaps : [];
+    const words = s ? s.beats.reduce((n, b) => n + (b.text ?? "").split(/\s+/).filter(Boolean).length, 0) : 0;
+    const minutes = s ? Math.round((words / WPM) * 10) / 10 : parts.reduce((n, x) => n + (x.minutes || 0), 0);
+    const later = eps.filter(([, o]) => o.number > e.number);
+    const setsUp = (Array.isArray(e.sets_up) ? e.sets_up : []).filter(isObj).map((x) => ({
+      thread: String(x.thread), events: strings(x.events) ? x.events : [],
+      paidBy: later.filter(([, o]) => (Array.isArray(o.pays_off) ? o.pays_off : []).some((y) => isObj(y) && y.thread === x.thread && strings(y.recalls) && y.recalls.includes(id))).map(([oid]) => oid),
+    }));
+    const paysOff = (Array.isArray(e.pays_off) ? e.pays_off : []).filter(isObj).map((x) => ({ thread: String(x.thread), events: strings(x.events) ? x.events : [], recalls: strings(x.recalls) ? x.recalls : [] }));
+    const { next, needs } = episodeNeeds(p, e);
+    const mine = (i: Issue) => i.where === `episodes/${id}` || (!!script && (i.where.startsWith(`scripts/${script.id}`) || i.where.startsWith(`reviews/${script.id}`)));
+    const nums = new Set([...issuesIn(typeof e.note === "string" ? e.note : ""), ...gaps.flatMap(issuesIn), ...parts.flatMap((x) => x.questions.flatMap((q) => issuesIn(q.missing)))]);
+    const links = [
+      { label: "Episode file", url: `${REPO_URL}/blob/main/content/episodes/${id}.json` },
+      ...(script ? [{ label: `Script ${script.id}`, url: `${REPO_URL}/blob/main/content/scripts/${script.id}.json` }] : []),
+      ...(typeof e.brief === "string" ? [{ label: `Brief ${e.brief}`, url: `${REPO_URL}/blob/main/content/briefs/${e.brief}.json` }] : []),
+      ...(typeof e.scene === "string" ? [{ label: `Scene ${e.scene}`, url: `${REPO_URL}/blob/main/content/scenes/${e.scene}.json` }] : []),
+      ...[...nums].sort((a, b) => a - b).map((n) => ({ label: `#${n}`, url: `${REPO_URL}/issues/${n}` })),
+      { label: "Pull requests", url: `${REPO_URL}/pulls?q=${encodeURIComponent(`is:pr ${id}`)}` },
+    ];
+    return {
+      id, number: e.number, title: e.title, status: e.status, question: e.question,
+      span: e.span ? `${e.span.from}${e.span.to && e.span.to !== e.span.from ? ` to ${e.span.to}` : ""} BC` : "",
+      note: typeof e.note === "string" ? e.note : undefined,
+      next, needs, stale: staleness(p, e).map(staleText),
+      warnings: issues.filter(mine).map((i) => `${i.level}: ${i.where.split("/").slice(1).join("/")}: ${i.text}`),
+      minutes, lengthFrom: s ? "script" : parts.length ? "parts" : "none",
+      counts: {
+        beats: script ? script.beats.length : parts.length,
+        facts: usedList.length,
+        unverified: usedList.filter((f) => !["verified", "checked"].includes(facts[f].status)).length,
+        questionable: usedList.filter((f) => facts[f].questionable.length).length,
+        open: open.length || gaps.length,
+      },
+      parts, script, open, gaps, threads: strings(e.threads) ? e.threads : [], setsUp, paysOff, links, toApprove,
+      facts: usedList, events: strings(e.events) ? e.events : [],
+    };
+  });
+  return { built, repo: REPO_URL, episodes, facts, events };
+}
+
+const PAGE = join(dirname(fileURLToPath(import.meta.url)), "episode-page.html");
+
+/** `pages OUT`: the page and its data, ready to publish with the artifact tools (docs/routines.md). */
+export function writePages(root: string, args: string[]): number {
+  const out = args.find((a) => !a.startsWith("--"));
+  if (!out) {
+    console.error("Usage: npm run pages -- OUT   (a folder outside the repository, e.g. /tmp/episode-pages)");
+    return 1;
+  }
+  const dir = resolve(out);
+  const data = pagesData(new Project(root), new Date().toISOString());
+  mkdirSync(join(dir, "data"), { recursive: true });
+  copyFileSync(PAGE, join(dir, "index.html"));
+  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
+  console.log(`${data.episodes.length} episodes, ${Object.keys(data.facts).length} facts, ${Object.keys(data.events).length} events → ${dir}`);
+  console.log(`Publish index.html and data/pages.json to the "Episode pages" artifact (docs/routines.md).`);
+  return 0;
+}
