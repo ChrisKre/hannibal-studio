@@ -3,6 +3,8 @@
  *      `--look painted`                      in the painted look instead of fresco (docs/style.md)
  *      `--light day|evening|golden`          a rung of the light ladder other than the theme's own
  *      `--layer woods`                       one painted layer alone, without the signs
+ *      `--counters wood-worn|wood-clean`     the counter style, where the theme's own is not wanted
+ *      `--signs`                             a sheet of every sign over the frame
  * `npm run scene -- times SCENE`             the beats and their times
  */
 import { existsSync, readFileSync } from "node:fs";
@@ -15,28 +17,33 @@ export interface LookArgs {
   look?: string;
   light?: string;
   layer?: string;
+  counters?: string;
+  signs?: boolean;
 }
 export const LOOKS = ["fresco", "painted"];
 export const LIGHTS = ["day", "evening", "golden"];
+export const COUNTERS = ["wood-worn", "wood-clean"];
 export const LAYER_IDS = ["ground", "rivers", "path", "woods", "snow", "light", "paper"];
 export function lookArgs(args: string[]): { look: LookArgs; rest: string[] } {
   const look: LookArgs = {};
   const rest: string[] = [];
   for (let i = 0; i < args.length; i++) {
     const a = args[i]!;
-    if (a === "--look" || a === "--light" || a === "--layer") {
+    if (a === "--signs") look.signs = true;
+    else if (a === "--look" || a === "--light" || a === "--layer" || a === "--counters") {
       const v = args[++i];
-      const known = a === "--look" ? LOOKS : a === "--light" ? LIGHTS : LAYER_IDS;
+      const known = a === "--look" ? LOOKS : a === "--light" ? LIGHTS : a === "--layer" ? LAYER_IDS : COUNTERS;
       if (!v || !known.includes(v)) throw new Error(`${a} takes one of: ${known.join(", ")}`);
-      look[a.slice(2) as keyof LookArgs] = v;
+      look[a.slice(2) as "look" | "light" | "layer" | "counters"] = v;
     } else rest.push(a);
   }
   if (look.look === "fresco") delete look.look;
   if (look.light && !look.look) throw new Error("fresco has one light; --light goes with --look painted");
+  if ((look.counters || look.signs) && !look.look) throw new Error("wood counters and the sign sheet belong to the painted look; --counters and --signs go with --look painted");
   if (look.layer && !look.look) throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
   return { look, rest };
 }
-export const lookQuery = (l: LookArgs) => (l.look ? `&look=${l.look}${l.light ? `&light=${l.light}` : ""}${l.layer ? `&layer=${l.layer}` : ""}` : "");
+export const lookQuery = (l: LookArgs) => (l.look ? `&look=${l.look}${l.light ? `&light=${l.light}` : ""}${l.layer ? `&layer=${l.layer}` : ""}${l.counters ? `&counters=${l.counters}` : ""}${l.signs ? "&signs=1" : ""}` : "");
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
 
@@ -89,7 +96,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…] [--look painted [--light day|evening|golden] [--layer LAYER]]");
+  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…] [--look painted [--light day|evening|golden] [--layer LAYER] [--counters wood-worn|wood-clean] [--signs]]");
   return 1;
 }
 
