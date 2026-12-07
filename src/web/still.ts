@@ -5,6 +5,8 @@
  * Layout is 720 units on the short side. A view is a centre in stage metres and metres per unit.
  */
 import { credit, draw, load, sheet, type Stage, texture, UNITS, type View } from "./ground.ts";
+import { drawPainted, paintStage } from "./painted.ts";
+import { RUNGS, type Rung, THEMES } from "./theme.ts";
 
 interface Shot {
   view: (s: Stage) => View;
@@ -84,25 +86,36 @@ function notes(ctx: CanvasRenderingContext2D, data: { stage: Stage; relief: Uint
 
 async function main(): Promise<void> {
   const params = new URLSearchParams(location.search);
-  const names = (params.get("shots") ?? Object.keys(SHOTS).join(",")).split(",");
+  const look = params.get("look") ?? "fresco";
+  const light = params.get("light");
+  if (look !== "fresco" && look !== "painted") throw new Error(`no look "${look}": fresco or painted`);
+  if (light !== null && (look !== "painted" || !(RUNGS as readonly string[]).includes(light))) throw new Error(`--light takes one of ${RUNGS.join(", ")} and goes with --look painted`);
   const [W, H] = [Number(params.get("w") ?? 1920), Number(params.get("h") ?? 1080)];
   const scale = Math.min(W, H) / UNITS;
   const data = await load();
-  const ground = sheet(data.stage, data.relief);
+  // A stage names its own shots (data/map/STAGE.json); the Alps stage keeps the ones framed on its saddle.
+  const own = data.stage.shots;
+  const shots: Record<string, Shot> = own ? Object.fromEntries(Object.entries(own).map(([k, v]) => [k, { view: () => ({ x: v.x, y: v.y, mpu: v.width / ((UNITS * 16) / 9) }) }])) : SHOTS;
+  const names = (params.get("shots") ?? Object.keys(shots).join(",")).split(",");
+  const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined) : null;
+  const ground = painted ? null : sheet(data.stage, data.relief);
   const canvas = document.createElement("canvas");
   [canvas.width, canvas.height] = [W, H];
   document.body.append(canvas);
   const ctx = canvas.getContext("2d")!;
   for (const name of names) {
-    const shot = SHOTS[name];
-    if (!shot) throw new Error(`no shot "${name}"`);
+    const shot = shots[name];
+    if (!shot) throw new Error(`no shot "${name}": ${Object.keys(shots).join(", ")}`);
     const view = shot.view(data.stage);
-    draw(ctx, data, ground, view, scale);
-    texture(ctx);
-    if (shot.notes) notes(ctx, data, view, scale, shot.notes === "full");
+    if (painted) drawPainted(ctx, painted, data, null, null, scale, view);
+    else {
+      draw(ctx, data, ground!, view, scale);
+      texture(ctx);
+      if (shot.notes) notes(ctx, data, view, scale, shot.notes === "full");
+    }
     credit(ctx, scale);
     const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
-    await fetch(`/out/${name}.png`, { method: "POST", body: blob });
+    await fetch(`/out/${name}${painted ? `-painted${light ? `-${light}` : ""}` : ""}.png`, { method: "POST", body: blob });
   }
   await fetch("/done", { method: "POST" });
 }

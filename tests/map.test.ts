@@ -11,7 +11,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { deflateSync } from "node:zlib";
 import { afterEach, test } from "node:test";
-import { buildFrom, type Mosaic, mosaic, type StageConfig } from "../src/map/build.ts";
+import { buildFrom, type Mosaic, mosaic, mosaicThin, type StageConfig, thinTile } from "../src/map/build.ts";
 import { flow, localRelief, rivers, saddles, simplify } from "../src/map/hydrology.ts";
 import { forward, inverse, WGS84 } from "../src/map/projection.ts";
 import { chromePath, drawInChrome } from "../src/map/stills.ts";
@@ -189,6 +189,26 @@ test("Mosaic: tiles are placed by their own positions, and a gap is refused", ()
   assert.throws(() => mosaic([tile(6, 46, 0), tile(7, 45, 300)]), /gap/);
 });
 
+test("Thinned tiles: a block becomes its mean height and its middle pixel's water; tiles sit by their positions", () => {
+  const step = 1 / 6;
+  const tile = (west: number, north: number, base: number) => ({
+    dem: writeTiff({ width: 6, height: 6, values: Array.from({ length: 36 }, (_, i) => base + i), kind: "f32", le: true, compression: 8, predictor: 3, tile: [16, 16], geo: { west, north, step, point: false } }),
+    wbm: writeTiff({ width: 6, height: 6, values: Array.from({ length: 36 }, (_, i) => (i === 7 ? 1 : i === 0 ? 2 : 0)), kind: "u8", le: true, compression: 8, predictor: 2, geo: { west, north, step, point: false } }),
+  });
+  const t = thinTile(tile(6, 46, 0), 3);
+  assert.deepEqual([t.width, t.height, t.west, t.north, t.step], [2, 2, 6, 46, 0.5]);
+  // Rows 0 to 2, columns 0 to 2: values 0,1,2, 6,7,8, 12,13,14, mean 7; its middle pixel is index 7 (sea).
+  assert.deepEqual([t.z[0], t.z[1], t.z[2]], [7, 10, 25]);
+  assert.deepEqual(Array.from(t.water), [1, 0, 0, 0]);
+  const order = [tile(7, 46, 100), tile(6, 46, 0), tile(6, 45, 200), tile(7, 45, 300)];
+  const m = mosaicThin(4, (i) => order[i]!, 3);
+  assert.deepEqual([m.width, m.height, m.west, m.north, m.step], [4, 4, 6, 46, 0.5]);
+  assert.deepEqual([m.z[0], m.z[2], m.z[8], m.z[10]], [7, 107, 207, 307]);
+  assert.throws(() => thinTile(tile(6, 46, 0), 2), /odd/);
+  assert.throws(() => thinTile(tile(6, 46, 0), 5), /cannot be thinned/);
+  assert.throws(() => mosaicThin(2, (i) => [order[1]!, order[3]!][i]!, 3), /gap/);
+});
+
 test("Projection: the central meridian matches the integrated meridian arc, and the map is conformal", () => {
   const p = { lon0: 7.2, lat0: 45.12, k0: 1 };
   const { a, f } = WGS84;
@@ -337,6 +357,51 @@ test("Build: the same heights give the same relief, rivers and record, and the s
   const saddle = (a.record.saddle as { found: { lon: number; lat: number; height: number } }).found;
   // The notch lies on the ridge line (x = 0.5 of the mosaic: 7.05 E) at mid-height (45.0 N).
   assert.ok(Math.abs(saddle.lon - 7.05) < 0.01 && Math.abs(saddle.lat - 45.0) < 0.01, JSON.stringify(saddle));
+});
+
+test("Build: a stage without a saddle and with a sea; no river is drawn across the sea, and the stage carries its shots", () => {
+  const { cfg, m } = inventedStage();
+  // The southern third is sea at height 0, as the water body mask and the heights have it.
+  const water = new Uint8Array(m.water);
+  const z = new Float32Array(m.z);
+  for (let c = 0; c < z.length; c++) if (Math.floor(c / m.width) > 130) [z[c], water[c]] = [0, 1];
+  const { saddle: _none, ...rest } = cfg;
+  const coast: StageConfig = { ...rest, shots: { stage: { x: 0, y: 0, width: 8000 } } };
+  const built = buildFrom(coast, { ...m, z, water });
+  assert.equal(built.record.saddle, undefined);
+  const stage = JSON.parse(built.outputs["stage.json"] as string) as { saddle: unknown; shots: unknown; projection: StageConfig["projection"] };
+  assert.equal(stage.saddle, null);
+  assert.deepEqual(stage.shots, coast.shots);
+  const relief = built.outputs["relief.bin"] as Uint8Array;
+  let sea = 0;
+  for (let c = 0; c < relief.length / 4; c++) if (relief[4 * c + 2]! & 4) sea++;
+  assert.ok(sea > 0, "no sea cell on the stage");
+  // Every river vertex lies north of the shore: mosaic row 130 of 240, from 45.1 N down in steps of 1/1200 degree.
+  const shoreLat = 45.1 - 131 / 1200;
+  const [, shoreY] = forward(stage.projection, 7.05, shoreLat);
+  const lines = (JSON.parse(built.outputs["rivers.json"] as string) as { lines: { points: [number, number][] }[] }).lines;
+  assert.ok(lines.length > 0);
+  for (const l of lines) for (const q of l.points) assert.ok(q[1] > shoreY - 150, `a river vertex lies in the sea: ${q}`);
+});
+
+test("Stills: a stage's own shot in the painted look, with a sea, gives the same bytes in two runs and differs from fresco", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const { cfg, m } = inventedStage();
+  const water = new Uint8Array(m.water);
+  const z = new Float32Array(m.z);
+  for (let c = 0; c < z.length; c++) if (Math.floor(c / m.width) > 130) [z[c], water[c]] = [0, 1];
+  const { saddle: _none, ...rest } = cfg;
+  const built = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } } }, { ...m, z, water });
+  const dir = temp();
+  const mapDir = join(dir, "map");
+  mkdirSync(mapDir);
+  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
+  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), "shots=coast&w=640&h=360&look=painted");
+  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), "shots=coast&w=640&h=360&look=painted");
+  const fresco = await drawInChrome(ROOT, mapDir, join(dir, "c"), "shots=coast&w=640&h=360");
+  assert.deepEqual(a, b);
+  assert.ok(a[0]!.startsWith("coast-painted.png ") && fresco[0]!.startsWith("coast.png "));
+  assert.notEqual(a[0]!.split(" ")[1], fresco[0]!.split(" ")[1]);
+  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "shots=pass&w=64&h=36"), /no shot "pass": coast/);
 });
 
 test("Stills: two renders in headless Chrome (GPU off) give the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {

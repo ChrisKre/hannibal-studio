@@ -1,0 +1,94 @@
+{
+  "about": "The stage for the Rhône half of the Alps video: the lower Rhône from the sea to the Isère, the country west of it that the army came through, and the way east to the Alps stage. Every number here is a choice, not a measurement; the build records what came out in rhone.build.json.",
+  "projection": {
+    "kind": "transverse mercator, WGS 84",
+    "lon0": 4.8,
+    "lat0": 44.15,
+    "k0": 1,
+    "why": "Conformal, centred on the river: the scale error is under 0.05 % at the stage's east and west edges (186 km from the central meridian) and about 0.11 % at the far east of the water domain."
+  },
+  "stage": {
+    "west": -185600,
+    "east": 185600,
+    "south": -104400,
+    "north": 104400,
+    "cell": 80,
+    "why": "371 by 209 km, 16:9: from about 43.2 N (the sea and the mouths of the Rhône) to about 45.1 N (north of the Isère's mouth), and from about 2.5 E to 7.1 E, so that it overlaps the Alps stage, whose western edge lies near 6.6 E. The sources place the crossing only as 'about four days' march from the sea' where the river runs in one stream, Hanno's crossing 200 stades upstream, and the Island four days' march above the crossing; no place is identified in the facts, so the stage holds the whole stretch instead of one candidate. At 720 units on the short side the whole stage is 290 m a unit; the cell of 80 m keeps a view sharp down to about 80 m a unit, a picture some 100 km wide. A close view of the crossing itself needs a stage of its own once a place is chosen."
+  },
+  "water": {
+    "west": -204000,
+    "east": 300000,
+    "south": -118800,
+    "north": 420000,
+    "cell": 120,
+    "riverKm2": 400,
+    "plain": {
+      "radius": 1200,
+      "relief": 60,
+      "km2": 3000
+    },
+    "why": "Rivers need their whole catchment. The Rhône's reaches north to the Saône's source near 48.1 N and east to the Rhône glacier near 8.4 E, so water is computed on 35 tiles (2–9 E, 43–48 N). About the northernmost 15 km of the Saône's head lies beyond 48 N and is left out: a few hundred of the river's roughly 95,000 km² at the sea. A cell with at least riverKm2 of land above it is drawn as a river. On flat land the surface model cannot tell where water runs, and the lower Rhône and its delta have moved since 218 BC, so only rivers with plain.km2 or more are drawn there."
+  },
+  "thin": 3,
+  "tiles": [
+    "N43_00_E002_00",
+    "N43_00_E003_00",
+    "N43_00_E004_00",
+    "N43_00_E005_00",
+    "N43_00_E006_00",
+    "N43_00_E007_00",
+    "N43_00_E008_00",
+    "N44_00_E002_00",
+    "N44_00_E003_00",
+    "N44_00_E004_00",
+    "N44_00_E005_00",
+    "N44_00_E006_00",
+    "N44_00_E007_00",
+    "N44_00_E008_00",
+    "N45_00_E002_00",
+    "N45_00_E003_00",
+    "N45_00_E004_00",
+    "N45_00_E005_00",
+    "N45_00_E006_00",
+    "N45_00_E007_00",
+    "N45_00_E008_00",
+    "N46_00_E002_00",
+    "N46_00_E003_00",
+    "N46_00_E004_00",
+    "N46_00_E005_00",
+    "N46_00_E006_00",
+    "N46_00_E007_00",
+    "N46_00_E008_00",
+    "N47_00_E002_00",
+    "N47_00_E003_00",
+    "N47_00_E004_00",
+    "N47_00_E005_00",
+    "N47_00_E006_00",
+    "N47_00_E007_00",
+    "N47_00_E008_00"
+  ],
+  "shots": {
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 371200
+    },
+    "lower-rhone": {
+      "x": 0,
+      "y": -40000,
+      "width": 200000
+    },
+    "to-the-alps": {
+      "x": 90000,
+      "y": 50000,
+      "width": 200000
+    }
+  },
+  "relief": {
+    "azimuth": 315,
+    "altitude": 45,
+    "flat": 160,
+    "top": 4900,
+    "why": "Light from the north-west, as on the Alps stage. top is above the highest ground of the stage (the Écrins, about 4,100 m)."
+  }
+}
