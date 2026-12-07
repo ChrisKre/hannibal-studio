@@ -89,7 +89,7 @@ About 20 minutes each. Spans are years before Christ, guessed.
 - Events: From the Rhône to the foot of the Alps (`march-to-the-alps`); Hannibal crosses the Alps (`alps-crossing`); Down into the plain of the Po (`alps-into-the-plain`); What was left of the army (`alps-what-was-left`)
 - Threads: `elephants`, `who-tells-it`
 - Sets up `who-tells-it`: `alps-what-was-left`
-- Note: The episode of the Alps video (#28). Whether the 8 to 10 minute Alps video is this episode or a shorter cut of it is open.
+- Note: The Alps video (#28) is this episode itself, 8 to 10 minutes, from the march up the Rhône to the plain of the Po; the Rhône crossing stays in episode 4. Its outline in eight parts is in the episode file (`parts`); missing facts are stories #129 to #133. (Taken as the most likely reading of question 3 below; the owner can still choose a shorter cut.)
 
 ### 6. Der erste Kampf in Italien (218-11–218-12)
 

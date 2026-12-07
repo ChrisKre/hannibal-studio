@@ -25,7 +25,352 @@
       ]
     }
   ],
-  "note": "The episode of the Alps video (#28). Whether the 8 to 10 minute Alps video is this episode or a shorter cut of it is open.",
+  "note": "The Alps video (#28) is this episode itself, 8 to 10 minutes, from the march up the Rhône to the plain of the Po; the Rhône crossing stays in episode 4. Focus on decisions and fights: why the mountains, the two ambushes, the road cut into the cliff. The outline is in `parts`; its missing facts are stories #129 to #133.",
+  "parts": [
+    {
+      "id": "einstieg",
+      "title": "Fünfzehn Tage",
+      "minutes": 0.75,
+      "tells": "The danger first: an army with elephants, winter close, fifteen days in the mountains. Nearly half will not arrive. The question of the episode.",
+      "events": [
+        "alps-crossing",
+        "alps-what-was-left"
+      ],
+      "questions": [
+        {
+          "ask": "How long did the crossing take?",
+          "facts": [
+            "fifteen-days-over-the-alps"
+          ]
+        },
+        {
+          "ask": "How many elephants went into the mountains?",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "ask": "How many set out from the Rhône, and what share was lost?",
+          "missing": "Polybius 3.60, Livy 21.38 (#130)"
+        }
+      ]
+    },
+    {
+      "id": "warum-die-alpen",
+      "title": "Warum über die Berge?",
+      "minutes": 1,
+      "tells": "Strategy: Rome holds the sea and a consul is on his way. Hannibal turns inland, away from the coast, and Scipio comes three days too late. He did not go blind: guides, allies, reports. Polybius mocks the writers who need a god to lead him, and says he walked the pass himself.",
+      "events": [
+        "march-to-the-alps"
+      ],
+      "questions": [
+        {
+          "ask": "What did Scipio find at the crossing?",
+          "facts": [
+            "scipio-three-days-late"
+          ]
+        },
+        {
+          "ask": "Why march inland, not along the coast?",
+          "missing": "Livy 21.31.2-3 (#129)"
+        },
+        {
+          "ask": "What did Hannibal know before the climb, and who guided him?",
+          "missing": "Polybius 3.34, 3.47-48 (#129)"
+        },
+        {
+          "ask": "How does Polybius know? (thread who-tells-it)",
+          "missing": "Polybius 3.48: eyewitnesses, and he crossed the pass himself (#129)"
+        }
+      ]
+    },
+    {
+      "id": "die-insel",
+      "title": "Die Insel und die zwei Brüder",
+      "minutes": 1,
+      "tells": "Strategy as supply: four days to the Island, a quarrel of two brothers settled, and the winner pays in food, weapons, clothes and boots and guards the rear. Then ten days along a river nobody names.",
+      "events": [
+        "march-to-the-island",
+        "march-braneus-restored",
+        "march-along-the-river"
+      ],
+      "questions": [
+        {
+          "ask": "Where did the army go after the Rhône?",
+          "facts": [
+            "island-four-days",
+            "goldsworthy-island-four-days"
+          ]
+        },
+        {
+          "ask": "What did Hannibal gain from the brothers?",
+          "facts": [
+            "polybius-elder-brother",
+            "goldsworthy-braneus-restored",
+            "goldsworthy-braneus-gear",
+            "goldsworthy-braneus-rearguard"
+          ]
+        },
+        {
+          "ask": "Which people were the brothers? (Livy and Goldsworthy differ: say it or leave the tribe out)",
+          "facts": [
+            "goldsworthy-braneus-tribe"
+          ]
+        },
+        {
+          "ask": "Which river, which way? Livy names a route, Polybius does not",
+          "facts": [
+            "river-not-named"
+          ],
+          "missing": "Livy 21.31-32 (#131)"
+        }
+      ]
+    },
+    {
+      "id": "die-erste-falle",
+      "title": "Die erste Falle",
+      "minutes": 1.5,
+      "tells": "The first fight, told as tactics: the Allobroges hold the heights; scouts find the posts empty at night; Hannibal lights the camp fires and takes the heights in the dark. At dawn they strike the long column anyway; he charges down; the ground kills more than the enemy. He takes their town and its food.",
+      "events": [
+        "alps-allobroges-hold-heights",
+        "alps-heights-taken-at-night",
+        "alps-ambush-on-the-path",
+        "alps-town-captured",
+        "alps-rest-day"
+      ],
+      "questions": [
+        {
+          "ask": "Who blocked the road, and had they talked?",
+          "facts": [
+            "allobroges-hold-the-road",
+            "goldsworthy-allobroges-no-terms"
+          ]
+        },
+        {
+          "ask": "How did Hannibal get above them?",
+          "facts": [
+            "posts-empty-at-night",
+            "heights-taken-at-night"
+          ]
+        },
+        {
+          "ask": "Why did holding the heights not stop the attack? (Goldsworthy's argument: say it as his)",
+          "facts": [
+            "goldsworthy-no-missiles"
+          ]
+        },
+        {
+          "ask": "What happened on the path?",
+          "facts": [
+            "column-attacked",
+            "animals-over-the-edge",
+            "hannibal-charges-down",
+            "allobroges-routed",
+            "ground-killed-more"
+          ]
+        },
+        {
+          "ask": "What did the town give him, and how long did he stay?",
+          "facts": [
+            "town-taken",
+            "rest-day-at-the-town"
+          ]
+        },
+        {
+          "ask": "Which town? Unnamed in Polybius and Livy",
+          "missing": "Hoyos (perhaps Grenoble), after gate #86/#87 (#131)"
+        }
+      ]
+    },
+    {
+      "id": "die-zweite-falle",
+      "title": "Olivenzweige",
+      "minutes": 1.5,
+      "tells": "The second fight, told as a duel of minds: envoys with olive branches; Hannibal does not trust them, takes hostages and guides, and changes the order of his column. In the gorge rocks come down; the elephants keep the attackers off; Hannibal spends the night cut off at a white rock.",
+      "events": [
+        "alps-envoys-with-branches",
+        "alps-gorge-ambush",
+        "alps-night-at-the-white-rock"
+      ],
+      "questions": [
+        {
+          "ask": "Who came, and what did Hannibal do with them?",
+          "facts": [
+            "envoys-with-branches",
+            "hostages-and-guides"
+          ]
+        },
+        {
+          "ask": "How did he order the column? Polybius and Livy disagree: give both",
+          "facts": [
+            "baggage-in-front",
+            "livy-column-order"
+          ]
+        },
+        {
+          "ask": "How did the attack come, and what did it cost?",
+          "facts": [
+            "gorge-ambush",
+            "rocks-rolled",
+            "losses-in-the-gorge"
+          ]
+        },
+        {
+          "ask": "What did the elephants do? (thread elephants)",
+          "facts": [
+            "elephants-kept-them-off"
+          ]
+        },
+        {
+          "ask": "Where was Hannibal that night?",
+          "facts": [
+            "night-at-the-white-rock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gipfel",
+      "title": "Der Gipfel",
+      "minutes": 1,
+      "tells": "Day nine: the summit, two days of rest, stragglers coming in on the army's tracks, snow, men in low spirits. Hannibal shows them Italy: on the summit says Polybius, on the way down says Livy. Whether the plain could be seen at all is unknown, and that question is how scholars hunt the pass.",
+      "events": [
+        "alps-summit-reached",
+        "alps-two-days-on-the-summit",
+        "alps-view-of-italy",
+        "alps-view-of-italy-livy"
+      ],
+      "questions": [
+        {
+          "ask": "When did they reach the top, and how long did they stay?",
+          "facts": [
+            "summit-reached",
+            "nine-days-up",
+            "strays-return"
+          ]
+        },
+        {
+          "ask": "Was there snow, and where? Polybius has it on the heights, Goldsworthy reads it on the path: say whose reading",
+          "facts": [
+            "snow-lying-on-summit",
+            "livy-snowfall-on-summit",
+            "goldsworthy-snow-on-path"
+          ]
+        },
+        {
+          "ask": "What time of year? Only the Pleiades; the days are a reckoning",
+          "facts": [
+            "pleiades-setting",
+            "pleiades-calendar-open",
+            "goldsworthy-ascent-november"
+          ],
+          "missing": "the date by a named scholar (#132)"
+        },
+        {
+          "ask": "How did the men feel, and what did Hannibal show them? Polybius and Livy place it differently: give both",
+          "facts": [
+            "men-in-low-spirits",
+            "view-of-italy",
+            "livy-view-on-the-march",
+            "goldsworthy-view-uncertain"
+          ]
+        },
+        {
+          "ask": "Which pass was it? Nobody knows; which candidates, and who argues for each",
+          "missing": "modern views, Livy 21.38 (#131)"
+        }
+      ]
+    },
+    {
+      "id": "der-abgerutschte-weg",
+      "title": "Der abgerutschte Weg",
+      "minutes": 1.5,
+      "tells": "The descent is as deadly as the climb. A landslip has taken the path; the detour fails on new snow over old ice. Hannibal has a road cut into the cliff: horses after a day, the starving elephants after three. Livy adds fire and vinegar: told as Livy's.",
+      "events": [
+        "alps-descent-on-snow",
+        "alps-landslip-blocks-the-path",
+        "alps-path-rebuilt"
+      ],
+      "questions": [
+        {
+          "ask": "What did the way down cost? Snow on the path is Goldsworthy's reading; Polybius has it on the heights",
+          "facts": [
+            "descent-nearly-as-costly",
+            "goldsworthy-snow-on-path",
+            "snow-lying-on-summit"
+          ]
+        },
+        {
+          "ask": "What blocked the path, and why not go round?",
+          "facts": [
+            "landslip-blocks-the-path",
+            "livy-landslip-thousand-feet",
+            "new-snow-on-old"
+          ]
+        },
+        {
+          "ask": "How was the road made, and how long did it take? (Polybius one and three days; Livy four)",
+          "facts": [
+            "path-rebuilt",
+            "livy-four-days-at-the-cliff",
+            "livy-fire-and-vinegar"
+          ]
+        },
+        {
+          "ask": "Do the days add up to fifteen?",
+          "missing": "a scholar's reckoning (#132)"
+        }
+      ]
+    },
+    {
+      "id": "was-uebrig-blieb",
+      "title": "Was übrig blieb",
+      "minutes": 1,
+      "tells": "Three days later the plain. Where they came down the sources disagree (Insubres in Polybius, Taurini in Livy): both are said. The count from Hannibal's own inscription: twenty thousand foot, six thousand horse. And in the valley a Roman army is already waiting.",
+      "events": [
+        "alps-into-the-plain",
+        "alps-what-was-left"
+      ],
+      "questions": [
+        {
+          "ask": "How long to the plain?",
+          "facts": [
+            "third-day-to-the-plain",
+            "fifteen-days-over-the-alps"
+          ]
+        },
+        {
+          "ask": "Among which people did they come down? Rivals: give both",
+          "facts": [
+            "down-among-the-insubres",
+            "livy-taurini-first"
+          ]
+        },
+        {
+          "ask": "How many arrived, and how do we know? (thread who-tells-it: Hannibal's own inscription; Livy's range of writers)",
+          "facts": [
+            "army-reaches-italy",
+            "livy-army-reaches-italy"
+          ]
+        },
+        {
+          "ask": "How many were lost?",
+          "missing": "Polybius 3.60, Livy 21.38 Cincius (#130)"
+        },
+        {
+          "ask": "Who waits in the plain? (sets up episode 6)",
+          "missing": "Polybius 3.56.5-6 (#133)"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Why the Alps, Hannibal's preparation, and Polybius on the pass himself (Polybius 3.34, 3.47-48; Livy 21.31): #129",
+    "Army strength at the Rhône and the losses (Polybius 3.56, 3.60; Livy 21.38): #130",
+    "Which pass, Livy's route, modern candidates; the town of the first ambush (Hoyos, after gate #86/#87): #131",
+    "The days run past fifteen, and the date of the Pleiades: #132",
+    "Scipio in the Po valley (Polybius 3.56): #133"
+  ],
   "seen": {
     "outline": [
       "allobroges-hold-the-road",
