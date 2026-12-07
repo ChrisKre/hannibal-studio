@@ -317,9 +317,9 @@ About 20 minutes each. Spans are years before Christ, guessed.
 - Gap: Hannibal after 201 (his office at Carthage, his flight to Antiochus): no facts yet
 - Note: Epilogue, after the war. Polybius 3.11 has the oath told to Antiochus, so this episode can close the frame.
 
-## Keeping the outline current (open, #121)
+## Keeping the outline current (decided 7 December 2026, #121)
 
-Raised by the owner on 7 December 2026: an easy way to update the outline, and the guarantee that newly parsed facts reach the outline, the episodes and the scripts, with a checker in the process. Discussion [#121](https://github.com/ChrisKre/hannibal-studio/issues/121); nothing is built or decided.
+Raised by the owner on 7 December 2026: an easy way to update the outline, and the guarantee that newly parsed facts reach the outline, the episodes and the scripts, with a checker in the process. Discussion [#121](https://github.com/ChrisKre/hannibal-studio/issues/121), **decided** by the owner as recommended below ([decisions](../decisions.md)); nothing is built until its stories are `ready`.
 
 **The owner's direction so far:** the channel's focus is **battles and strategy** (no details yet); outline v1 stays as it is for now.
 
@@ -337,10 +337,7 @@ Raised by the owner on 7 December 2026: an easy way to update the outline, and t
 
 **How it becomes final, proposed:** the owner approves the series question, the threads, and the order and questions of all episodes; the episode in production and the next two or three are firm (a change needs his decision); later episodes stay loose while research fills gaps.
 
-**Questions for the owner** (on #121):
-1. May changes to episodes at `outline` that touch only `events` and `gaps` merge themselves? Questions, titles, order and scripts always wait for him.
-2. Which run makes the proposals: a step in the nightly Read run, or a run of its own after it?
-3. How many episodes after the one in production are firm?
+**Answered by the owner** (7 December): changes to episodes at `outline` that touch only `events` and `gaps` merge themselves; the proposals come from a run of their own right after the nightly Read run; the episode in production and the next three are firm.
 
 ## Questions for the owner (outline v1)
 
