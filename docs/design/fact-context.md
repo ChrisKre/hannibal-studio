@@ -98,6 +98,50 @@ and the site holds the coordinates:
 - **Units and numbers** (the army, the elephants, the Numidian horse) are entities whose counts are facts at a time, with rivals where sources differ (Polybius 3.56 and Livy 21.38 on the army that reached Italy).
 - **Today's `kind`** (`place`, `person`, `number`) says what sort of statement a fact is; the subject (event or entity) says what it is about. Both stay.
 
+## The whole series (added 7 December)
+
+The owner's next question: the Hannibal campaign will be **30 or more episodes** of about 20 minutes. Facts must link to each other, serve one episode's script and the storytelling of the whole campaign, allow callbacks from later episodes to earlier ones, and track how things change along the whole timeline. Today none of this exists: [vision](../vision.md) asks for facts "with source, place and date", [storytelling](../storytelling.md) works inside one video, and [plan](../plan.md) knows three videos.
+
+### Layers, from the bottom up
+
+| Layer | What it holds | Who writes it | Example |
+|---|---|---|---|
+| **Fact** | One claim, its passages and words (as today) | Research; judged by the verifier | `town-taken` |
+| **Event** (decided) | What happened once, with who, where, when, order; names the facts of every source | Research; places and times judged | `alps-town-captured` |
+| **State** | How a thing stood at a time: an army's size, the elephants left, who is allied with whom, who commands. Each value is a fact at a time; between two values the gap is unknown, never filled in silently | Research | Elephants: 37 at the Rhône (Polybius 3.42), how many after the Trebia … |
+| **Thread** | A strand of the story across years: a person, a question, a motif. Names the events it runs through, in order | Script, with the owner | "The elephants", "Scipio learns from Hannibal", "Rome's manpower", "Carthage's support at home" |
+| **Episode** | One video: its span on the timeline, its events, the threads it advances, its question for the viewer | Script; the owner approves the list | Episode 4: the Alps |
+| **Series** | The order of episodes and the big questions of the whole campaign | The owner | "How could Rome lose every battle and still win the war?" |
+
+Facts and events are evidence; threads, episodes and the series are **story**: choices of what to tell and in what order. Story never adds a claim. Where a thread says "because" (the town's capture frightened the neighbours, Polybius 3.51.13), the "because" is a fact with its passage, or it is told as an interpretation.
+
+### Links between facts
+
+| Link | Meaning | Today |
+|---|---|---|
+| Same event | Two sources tell the same thing | Missing; the event layer adds it |
+| Rival | They tell it differently | `disputed_by` |
+| Reckoned from | A date, place or number worked out from other facts | Missing; `when.from` in an event |
+| Before, after, part of | Order in time | Missing; on events |
+| Cause | One thing led to another | Only inside a claim; as a fact or an interpretation |
+| Same entity | Same person, people, place or unit | Missing; entities |
+
+### Callbacks across episodes
+
+- A beat may **recall** an event told earlier: `"recalls": "alps-elephants-thirty-seven"`. The check finds the episode that told it, and warns if none did, or if that episode told a different version (a rival).
+- A beat may **set up** a thread that a later episode pays off. The series list shows open setups that no episode has paid off yet.
+- The writer asks: "What has the viewer already seen about Scipio?" The answer is every beat in earlier episodes that names an event of that thread.
+
+### Changes over time: two different things
+
+1. **The world changing** (states): the army shrinks, allies switch sides, commanders die. Shown on screen as counters and colours ([vision](../vision.md): "how many men are left … who commands"). Built from facts at times, never interpolated without saying so.
+2. **Our knowledge changing** (a fact revised after an episode is out): git already keeps every change, and `compared` and `verified` lapse when a fact changes. What is missing is a **published** mark on episodes and an index of which episodes use which facts, so that a change lists the published episodes it touches and a correction note can be written.
+
+### What this asks of the owner
+
+- A first **series outline**: about 30 episodes as spans of the timeline (Saguntum 219 to Zama 202 and after), each with one question. An agent can draft it from the timeline; the choices are the owner's.
+- A short list of **threads** to follow from the first episode, so that setups are planted early.
+
 ## How the screenwriter would use it
 
 1. **Outline from events, not facts.** The Alps outline (#28) becomes a list of events in order; each beat names an event and picks the facts it tells.
@@ -128,3 +172,4 @@ and the site holds the coordinates:
 3. Should the verifier judge places and times, or only claims?
 4. Which first: the Alps event skeleton (then #28 outline builds on it), or `topics` alone (#58) first?
 5. Identifications of places as facts with `sure`, and coordinates as data from a gazetteer, as in "Facts about people and places"?
+6. Threads, episodes and a series outline as in "The whole series": should a first series outline (about 30 episodes) be drafted now, before the Alps video, so that its setups are planted?
