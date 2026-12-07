@@ -64,6 +64,24 @@ Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It 
 
 Hard rules, besides AGENTS.md: one issue per run; never push to `main`; never merge; never start the next plan step; never write German script text; never touch `content/checks/`, `content/verdicts/`, `content/scripts/`, `content/scenes/`.
 
+## Product owner: weekly
+
+Approved by the owner on 7 Dec 2026 in the project thread; it combines the Groom and Audit ideas of the workflow plan. **Switched on 7 Dec 2026, Sundays at 19:47 Berlin**, as a scheduled task of the project, so it can see the library's reading logs. Refined over time in [#96](https://github.com/ChrisKre/hannibal-studio/issues/96) and its open [design page](design/product-owner-routine.md).
+
+It recommends; it does not act. It **creates, closes, relabels or moves nothing** on GitHub and changes no decision until the owner has ticked it. Its pull request carries the label `owner-review`, so it never merges itself.
+
+1. Read [AGENTS.md](../AGENTS.md), [vision](vision.md), [decisions](decisions.md), [plan](plan.md), [lanes](lanes.md), [handover](handover.md) and this page; run `npm run status` and `npm run queue`. Read the last report in `docs/product/`.
+2. **Apply what the owner ticked** in the last merged report and has not been done yet: create, close, label or move the issues he ticked, exactly as drafted. Nothing he did not tick.
+3. **Docs against what was merged.** List the pull requests merged and the issues closed since the last report. For each, check that the docs say it: plan.md (Built, Current step, gates), handover.md, routines.md against the project's scheduled tasks, lanes.md, the command table in AGENTS.md, `docs/design/` pages marked open whose issue was decided, and decisions taken in a thread or an issue but missing from decisions.md. List each gap with the file, the line and the fix.
+4. **Issues.** Stale (no activity for 14 days), duplicates, closed by a merged pull request but still open, missing a lane label or a milestone, `ready` but blocked, `in-progress` without an open pull request, gates waiting for the owner, `discussion` issues waiting on him, and open `contradiction` issues. One line each, with the recommended action.
+5. **New issues.** What the plan, the merged work or the routines' pull requests show is missing: a story, a bug, a chore. Each as a draft (title, lane, milestone, acceptance criteria), not created.
+6. **Success per milestone.** For the milestone in production and the next one: are its "Done when" criteria in plan.md measurable, and where does each stand? Propose criteria that are missing or vague (what is measured, how, the threshold). The owner approves; a pull request he asks for writes them into plan.md.
+7. **Next week's sprint.** The stories to label `ready`, in order, within the active lanes (at most three) and the owner's **8 hours a week** of review: estimate his minutes for each gate, `owner-review` pull request and contradiction, and say what is left out to fit.
+8. **Health.** The Read and Verify pull requests of the week: runs that failed or stopped, open `routine` pull requests, verdict rates, facts added, the queue's coverage.
+9. Write it all to `docs/product/YYYY-MM-DD.md`, actions as checkboxes the owner ticks. Change no other file. `npm run check` and `npm test` must pass. Branch `routine/product-YYYY-MM-DD`, open a pull request labelled `routine` and `owner-review`, whose body is the report's summary: the five things he should decide first, then the rest.
+
+Stop without a pull request if the last product owner pull request is still open; say so in the final message.
+
 ## Not routines
 
 The owner's sample and `checked`, scripts, scenes and films. Routines never touch `content/checks/`, `content/scripts/` or `content/scenes/`.
