@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius counts the Rhône crossing in nights: Hanno's detachment was sent off on the third night, and when the fifth night had come it set off toward dawn down the far bank against the Gauls, while Hannibal began the crossing; Livy gives no count from Hannibal's arrival, only that Hanno's men rested one day after crossing and gave the signal the day after",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "polybius-greek-3-42",
+      "words": "ἐπιγενομένης τῆς τρίτης νυκτὸς ἐξαποστέλλει μέρος τι τῆς δυνάμεως"
+    },
+    {
+      "source": "polybius-greek-3-43",
+      "words": "ἐπιγενομένης τῆς πέμπτης νυκτὸς οἱ μὲν προδιαβάντες ἐκ τοῦ πέραν ὑπὸ τὴν ἑωθινὴν προῆγον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-43",
+      "words": "When the fifth night came, however, the division which had crossed first started before daybreak to march down the opposite bank of the river and attack the barbarians; while Hannibal, having his men in readiness, began to attempt the passage of the river"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "quiete unius diei reficitur"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "postero die profecti ex loco edito fumo significant"
+    }
+  ],
+  "hook": "Polybius counts the nights: Hanno leaves on the third, and the attack comes when the fifth has come",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "dc17099ebc6903041e0e0eb7a596f4d3888cd6edd0b29c45af0093aad04b03e9"
+  }
+}

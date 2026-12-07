@@ -1,8 +1,8 @@
 {
   "event": "rhone-hanno-crosses-upstream",
-  "hash": "1b82df9763266b2ffd10b953179e37b0a708ddd2f01b98df32e48669ac5a68a0",
+  "hash": "3a4308e0507f2b5ba90569978c1b9449ba060e3ed7b5ad8c6f566987632786ce",
   "verdict": "supported",
-  "reason": "Hanno leads the detachment in Polybius 3.42.6 and Livy 21.27.2. The place is stated: Polybius 3.42.7-8 has the river split around 'χωρίον νησίζον', where they crossed on rafts, and Livy 21.27.4-5 has 'parvae insulae circumfusum amnem', where they crossed. No time is given, so there is none to check.",
+  "reason": "Place: Polybius 3.42 [7] has the river split around 'χωρίον νησίζον' 200 stades upstream, and Livy 21.27 [4] has 'parvae insulae'. Reckoning: Hanno leaves on night 3 (3.42 [6]), crosses and rests that day (3.42 [8]-[9]), and moves again after night 5 (3.43 [1]), so the crossing falls on day 3 or 4, inside 3-5.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

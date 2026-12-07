@@ -1,0 +1,42 @@
+{
+  "title": "The rest of the army crosses and camps by the river",
+  "facts": [
+    "army-across-and-camped"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "rhone",
+      "day": [
+        5,
+        6
+      ],
+      "sure": "reckoned"
+    },
+    "from": [
+      "crossing-on-the-fifth-night",
+      "army-across-and-camped"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "after": [
+    "rhone-forced-crossing"
+  ],
+  "before": [
+    "rhone-magilus-arrives",
+    "rhone-elephants-cross"
+  ],
+  "topics": [
+    "rivers"
+  ]
+}

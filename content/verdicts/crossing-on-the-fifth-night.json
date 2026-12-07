@@ -1,0 +1,8 @@
+{
+  "fact": "crossing-on-the-fifth-night",
+  "hash": "76f9fcdbd907065e055395353fbaf2ce44305b44ac714ff2615f175ab5a83fd6",
+  "verdict": "supported",
+  "reason": "Polybius 3.42 [6] sends Hanno 'ἐπιγενομένης τῆς τρίτης νυκτὸς'; 3.43 [1] has them set off along the river toward dawn against the barbarians 'ἐπιγενομένης τῆς πέμπτης νυκτὸς', and [2] has Hannibal set about the crossing. Livy 21.27 gives no count of days from Hannibal's arrival: [6] says Hanno's men rested one day ('quiete unius diei') and [7] that they signalled 'postero die'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

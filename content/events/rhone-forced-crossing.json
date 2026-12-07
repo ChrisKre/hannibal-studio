@@ -4,7 +4,8 @@
     "boats-break-the-current",
     "gauls-caught-from-behind",
     "smoke-signal",
-    "shouting-on-both-banks"
+    "shouting-on-both-banks",
+    "crossing-on-the-fifth-night"
   ],
   "who": [
     "hannibal",
@@ -19,10 +20,24 @@
   },
   "part_of": "rhone-crossing",
   "before": [
+    "rhone-army-across",
     "rhone-magilus-arrives"
   ],
   "topics": [
     "rivers",
     "battles"
-  ]
+  ],
+  "when": {
+    "clock": {
+      "campaign": "rhone",
+      "day": [
+        5,
+        6
+      ],
+      "sure": "reckoned"
+    },
+    "from": [
+      "crossing-on-the-fifth-night"
+    ]
+  }
 }

@@ -1,8 +1,8 @@
 {
   "event": "rhone-scipio-lands",
-  "hash": "75b05bfaa823be4169a52a537ae48e32eb492d8420a9d8fe080cb1eaaffbb2cb",
+  "hash": "fa06250a603880234486d09a35b16cc2db05e49c8473ca9a55506853d3bcb126",
   "verdict": "supported",
-  "reason": "Polybius 3.41 [5]-[6] has Scipio anchor 'πρὸς τὸ πρῶτον στόμα τοῦ Ῥοδανοῦ, τὸ Μασσαλιωτικὸν' and land his troops. Livy 21.26 [4] has him camp 'ad proximum ostium Rhodani'.",
+  "reason": "Polybius 3.41 [5] has Publius anchor 'πρὸς τὸ πρῶτον στόμα τοῦ Ῥοδανοῦ, τὸ Μασσαλιωτικὸν' and [6] has him land his troops; Livy 21.26 [4] has him camp 'ad proximum ostium Rhodani'. No time is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

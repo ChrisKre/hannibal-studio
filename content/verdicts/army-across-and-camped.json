@@ -1,0 +1,8 @@
+{
+  "fact": "army-across-and-camped",
+  "hash": "925682b6b1da1d3e7fc6bb444eacb50f8c881072e27873dda4c606ad0d0ba3fb",
+  "verdict": "supported",
+  "reason": "Polybius 3.44 [1]-[2] has him bring over those left behind, all his forces 'ἐν βραχεῖ χρόνῳ', and camp that night 'παρʼ αὐτὸν τὸν ποταμὸν'; [3]-[4] the next day he sends 500 Numidians and picks the men for the elephants' crossing. Livy 21.28 [4] has the Gauls flee, then 'ceteris copiis per otium traiectis ... castra locat'. The hook follows from 3.44 [2]-[4].",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

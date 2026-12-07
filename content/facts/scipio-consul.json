@@ -1,0 +1,52 @@
+{
+  "claim": "Livy names the consuls of the year as Publius Cornelius Scipio and Tiberius Sempronius Longus, says the lot gave Spain to Cornelius, and that in that office the two fought Hannibal (one of them at the Ticinus, both at the Trebia); he calls him 'P. Cornelius consul' when he reached Hannibal's empty camp on the Rhône. Polybius has Publius Cornelius sent to Iberia and calls him and Sempronius the Romans' strategoi, which Shuckburgh renders 'Consuls'",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "livy-latin-21-6",
+      "words": "P. Cornelius Scipio et Ti. Sempronius Longus"
+    },
+    {
+      "source": "livy-spillan-21-6",
+      "words": "The consuls then at Rome were Publius Cornelius Scipio and Tiberius Sempronius Longus"
+    },
+    {
+      "source": "livy-latin-21-17",
+      "words": "Cornelio Hispania"
+    },
+    {
+      "source": "livy-spillan-21-17",
+      "words": "Spain fell to Cornelius"
+    },
+    {
+      "source": "livy-latin-21-15",
+      "words": "in suo magistratu cum Hannibale, alter ad Ticinum amnem, ambo aliquanto post ad Trebiam, pugnaverint"
+    },
+    {
+      "source": "livy-latin-21-32",
+      "words": "P. Cornelius consul triduo fere post quam Hannibal a ripa Rhodani movit"
+    },
+    {
+      "source": "livy-foster-21-32",
+      "words": "Publius Cornelius the consul"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "Πόπλιον μὲν Κορνήλιον εἰς Ἰβηρίαν"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "οἱ δὲ στρατηγοὶ τῶν Ῥωμαίων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "Consuls, having completed the necessary preparations"
+    }
+  ],
+  "hook": "Livy calls him consul at the very camp Hannibal had just left; Polybius's Greek has the general word strategos, and his translator makes it 'Consuls'",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "de499e9cbf508d3f1f7b6ca8ffa7a091f2e6733a2f113e3a80ffd71c1d31c391"
+  }
+}
