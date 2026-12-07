@@ -1,6 +1,6 @@
 # Design topic: facts with who, where and when
 
-**Status: open.** Decided on 7 December 2026: **events above facts** (question 1, [decisions](../decisions.md)). Everything else here is still open. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
+**Status: open.** Decided on 7 December 2026: **events above facts** (question 1) and **files in git with a rebuilt query index** ("Storage and queries"), both in [decisions](../decisions.md). Everything else here is still open. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
 
 **Until then nothing changes:** [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today. Agents add findings here; they do not build on the idea.
 
@@ -141,6 +141,16 @@ Facts and events are evidence; threads, episodes and the series are **story**: c
 
 - A first **series outline**: about 30 episodes as spans of the timeline (Saguntum 219 to Zama 202 and after), each with one question. An agent can draft it from the timeline; the choices are the owner's.
 - A short list of **threads** to follow from the first episode, so that setups are planted early.
+
+## Storage and queries (decided 7 December)
+
+The owner asked whether facts should live in a database, perhaps a graph database, and how agents would use it. **Decided by the owner on 7 December 2026:**
+
+- **The truth stays as files in git**: facts, events, entities, threads and episodes as JSON, one file each, as today. Git gives history, pull requests, reviews and the hash checks; every change is seen by a person or a check before it counts.
+- **A query index is rebuilt from the files** on each run, in seconds: in memory, or SQLite (Node 22 ships `node:sqlite`, so no new language or server). It is never edited and never committed; deleting it loses nothing.
+- **Agents read through a few read-only query commands** (or one tool that wraps them), for example: `facts --place allobrogian-town`, `timeline --from 218-09 --to 218-12`, `thread elephants`, `callbacks --episode 12`, `uses --fact town-taken` (which scripts and episodes use it).
+- **Agents write only through files and pull requests**, as today, so `npm run check`, the verifier and the owner see every change.
+- **A real graph database** (e.g. Neo4j) is worth it only at tens of thousands of facts across several campaigns. The index can be swapped then without changing the files. Discussed later in [#104](https://github.com/ChrisKre/hannibal-studio/issues/104).
 
 ## How the screenwriter would use it
 
