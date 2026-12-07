@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: events above facts
+
+Settled by the owner on the open topic [#100](https://github.com/ChrisKre/hannibal-studio/issues/100) ([design](design/fact-context.md)); the topic's other questions stay open.
+
+| Decision | Why |
+|---|---|
+| **Context goes on a layer of events above facts.** Facts stay as they are (one claim, its passages, its words). An event is something that happened once; it names the facts of every source that tell it, and carries who, where, when and its order (before, after, part of). The format is still open on the design page; nothing is built until the owner settles it | A fact alone says neither which town nor when; the same event told by four sources must not become four unconnected facts |
+
 ## 6 December 2026: a daily routine reads the library
 
 Settled by the owner, who followed every recommendation ([#79](https://github.com/ChrisKre/hannibal-studio/issues/79), [design](design/daily-fact-routine.md), after one hand run). These **replace** "Routines grow the knowledge base for the videos on the plan, not at large" (5 Dec) for the owner's library.

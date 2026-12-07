@@ -1,6 +1,6 @@
 # Design topic: facts with who, where and when
 
-**Status: open.** Nothing here is decided. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
+**Status: open.** Decided on 7 December 2026: **events above facts** (question 1, [decisions](../decisions.md)). Everything else here is still open. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
 
 **Until then nothing changes:** [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today. Agents add findings here; they do not build on the idea.
 
@@ -123,7 +123,7 @@ and the site holds the coordinates:
 
 ## Questions for the owner
 
-1. An event layer above facts, as above, or context fields on each fact only?
+1. ~~An event layer above facts, or context fields on each fact only?~~ Decided 7 December: events above facts.
 2. The Read routine until this is decided: keep running, or pause?
 3. Should the verifier judge places and times, or only claims?
 4. Which first: the Alps event skeleton (then #28 outline builds on it), or `topics` alone (#58) first?
