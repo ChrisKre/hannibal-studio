@@ -35,7 +35,19 @@ export interface Episode {
   published?: { date: string; url: string; facts: string[] };
   /** The facts on its events when its outline and its script were last looked at (#123). */
   seen?: Seen;
+  /** The outline in parts (#28): what each part tells, its events, and the questions it needs answered. */
+  parts?: Part[];
   [k: string]: unknown;
+}
+
+/** One part of an episode's outline: a stretch of the video, the events it tells, and its questions with the facts that answer them or what is still missing. */
+export interface Part {
+  id: string;
+  title: string;
+  minutes: number;
+  tells?: string;
+  events: string[];
+  questions: { ask: string; facts?: string[]; missing?: string }[];
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -192,9 +204,67 @@ export function checkEpisode(p: Project, id: string, e: Episode): Issue[] {
     const missing = episodeFacts(p, e).filter((f) => !listed.has(f));
     if (missing.length) warn(`its script or scene names facts that published.facts does not list: ${missing.join(", ")}`);
   }
+  checkParts(p, e, err, warn);
   if (e.status === "draft" && !needsFor(p, e, "review").length) warn("the fact-checker finds no unsupported sentence: move it to review");
   out.push(...checkSeen(p, id, e));
   return out;
+}
+
+/**
+ * The outline's parts (#28): every event a part tells is one of the episode's events or part of one; every fact a question
+ * names exists; a question is answered by facts or says what is missing. A part that names a disputed fact without its
+ * rival is a warning, as for scripts: the video must say that the sources disagree.
+ */
+function checkParts(p: Project, e: Episode, err: (t: string) => void, warn: (t: string) => void): void {
+  if (e.parts === undefined) return;
+  if (!Array.isArray(e.parts)) {
+    err('"parts" must be a list of parts');
+    return;
+  }
+  const own = new Set(strings(e.events) ? e.events : []);
+  const inEpisode = (id: string): boolean => {
+    for (let at: string | undefined = id, n = 0; at && n < 50; at = p.read<Event>("events", at)?.part_of, n++) if (own.has(at)) return true;
+    return false;
+  };
+  const ids = new Set<string>();
+  for (const [i, part] of (e.parts as unknown[]).entries()) {
+    if (!isObj(part) || typeof part.id !== "string" || !part.id) {
+      err(`parts[${i}] needs an "id"`);
+      continue;
+    }
+    const at = `part "${part.id}"`;
+    if (ids.has(part.id)) err(`${at} appears twice`);
+    ids.add(part.id);
+    if (typeof part.title !== "string" || !part.title.trim()) err(`${at} needs a "title"`);
+    if (typeof part.minutes !== "number" || !(part.minutes > 0)) err(`${at} needs "minutes": its length, more than 0`);
+    if (!strings(part.events)) err(`${at} needs "events": a list of event ids`);
+    for (const ev of strings(part.events) ? part.events : []) {
+      if (!p.read<Event>("events", ev)) err(`${at} names "${ev}", which is not an event`);
+      else if (!inEpisode(ev)) err(`${at} names "${ev}", which is neither one of the episode's events nor part of one`);
+    }
+    if (!Array.isArray(part.questions)) {
+      err(`${at} needs "questions": what it must answer`);
+      continue;
+    }
+    const named = new Set<string>();
+    for (const [n, q] of part.questions.entries()) {
+      if (!isObj(q) || typeof q.ask !== "string" || !q.ask.trim()) {
+        err(`${at}, question ${n + 1} needs "ask"`);
+        continue;
+      }
+      if (q.facts !== undefined && !strings(q.facts)) err(`${at}, question ${n + 1}: "facts" must be a list of ids`);
+      const facts = strings(q.facts) ? q.facts : [];
+      if (!facts.length && (typeof q.missing !== "string" || !q.missing.trim())) err(`${at}, "${q.ask}": names no facts; say what is "missing"`);
+      for (const f of facts) {
+        if (!p.read<Fact>("facts", f)) err(`${at} names "${f}", which is not a fact`);
+        named.add(f);
+      }
+    }
+    for (const f of named) {
+      const rivals = p.read<Fact>("facts", f)?.disputed_by ?? [];
+      if (rivals.length && !rivals.some((r) => named.has(r))) warn(`${at} uses the disputed fact "${f}" without its rival (${rivals.join(", ")}): name both, so the video says the sources disagree`);
+    }
+  }
 }
 
 /** Every episode, and that no two share a number. */

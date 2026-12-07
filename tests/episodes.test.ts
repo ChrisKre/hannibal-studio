@@ -250,3 +250,24 @@ test("the verdict command keeps that a fact was once doubted", () => {
   assert.equal(t.read("content/verdicts/sheep-leave.json").doubted, true);
   assert.ok(questionable(t.p, "sheep-leave").length);
 });
+
+test("an outline's parts name the episode's events and real facts, and rivals together (#28)", () => {
+  const t = project();
+  t.put("content/events/sheep-march.json", { title: "Fictus leaves the salt lake", facts: ["sheep-leave"] });
+  t.put("content/events/reed-town.json", { title: "The reed town falls", facts: ["town-falls", "glass-town"], part_of: "sheep-march" });
+  t.put("content/events/elsewhere.json", { title: "Somewhere else", facts: ["third-day"] });
+  const part = (q: unknown[], events = ["reed-town"]) => ({ id: "a", title: "Die Stadt", minutes: 1, events, questions: q });
+  const warnings = () => checkProject(t.root).filter((i) => i.level === "warning" && i.where === "episodes/fictus").map((i) => i.text);
+  t.episode({ events: ["sheep-march"], parts: [part([{ ask: "Which town?", facts: ["town-falls", "glass-town"] }, { ask: "Why?", missing: "1.3" }])] });
+  assert.deepEqual(t.errors(), []);
+  assert.deepEqual(warnings().filter((w) => w.includes("part")), []);
+  t.episode({ events: ["sheep-march"], parts: [part([{ ask: "Which town?", facts: ["town-falls", "nope"] }, { ask: "Why?" }], ["elsewhere", "nowhere"])] });
+  const texts = t.errors().map((i) => i.text).join("\n");
+  assert.match(texts, /names "elsewhere", which is neither one of the episode's events nor part of one/);
+  assert.match(texts, /names "nowhere", which is not an event/);
+  assert.match(texts, /names "nope", which is not a fact/);
+  assert.match(texts, /"Why\?": names no facts; say what is "missing"/);
+  t.episode({ events: ["sheep-march"], parts: [part([{ ask: "Which town?", facts: ["town-falls"] }]), { ...part([]), minutes: 0 }] });
+  assert.match(warnings().join("\n"), /disputed fact "town-falls" without its rival \(glass-town\)/);
+  assert.match(t.errors().map((i) => i.text).join("\n"), /part "a" appears twice[\s\S]*needs "minutes"/);
+});

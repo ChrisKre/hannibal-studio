@@ -61,7 +61,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 
 ### 2. The whole Alps video (milestone "2 Alps video")
 
-8 to 10 minutes, from New Carthage to the Po. The owner's own books come in through the **Library** lane (Word, PDF, scans and photos, in the private library on the owner's PC), so that Research has enough to write the facts this video needs. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
+About 20 minutes, from the Rhône to the Po (episodes 4 and 5 of the series outline in one, decided 7 Dec; [decisions](decisions.md)). The owner's own books come in through the **Library** lane (Word, PDF, scans and photos, in the private library on the owner's PC), so that Research has enough to write the facts this video needs. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
 
 It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; and the hand-off to DaVinci (clips, subtitles, a timeline file). Before the editor is built, the open questions in [agent-scene-authoring](design/agent-scene-authoring.md) are settled with the owner, because what the editor is for depends on how much of a scene an agent makes.
 
