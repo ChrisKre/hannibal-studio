@@ -1,0 +1,92 @@
+# Design topic: facts with who, where and when
+
+**Status: open.** Nothing here is decided. Raised by the owner on 7 December 2026. Tracked by the discussion issue [#100](https://github.com/ChrisKre/hannibal-studio/issues/100). It becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
+
+**Until then nothing changes:** [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today. Agents add findings here; they do not build on the idea.
+
+Related: topic labels and `who`/`where` fields were decided on 6 December ([decisions](../decisions.md), #49, story #58, not built yet); the canon of sources is open in [#46](fact-sources-and-enrichment.md).
+
+## The problem, on one fact
+
+`town-taken` says: *Hannibal took the nearly empty town the attackers had come from, recovered animals and captured men, and found corn and cattle for two or three days.* It is true to Polybius 3.51, and useless on its own:
+
+- **Which town?** Nobody can say from the fact. It only makes sense after `column-attacked` and `allobroges-hold-the-road`.
+- **When?** No date, no day of the march, no time of day.
+- **Who?** "The attackers" are the Allobroges, but only the passage says so.
+- **Found how?** No topic, place or time to search by. The screenwriter can only grep claims.
+- **Same event, many facts.** Polybius, Livy, Goldsworthy and Hoyos each tell this capture. The Read routine already decides by hand that a book page is "covered"; nothing records that four facts describe one event.
+
+### What the sources say (answer to the owner's question)
+
+- **Which town:** no ancient writer names it. Polybius: the town the Allobroges came out of to attack (3.51.10), the same "neighbouring township" they withdrew to at night (3.50.7). Livy: a stronghold that was the chief place of the region, with the hamlets around it (21.33.11). Goldsworthy calls it an Allobrogian settlement (*Punic Wars* p164). Hoyos guesses it **may have been Grenoble** on the Isère (*Mastering the West* c7.3), which depends on his route. On our map it depends on the route we show ("eine mögliche Route: Col Clapier").
+- **When:** a reckoning, not a date in any source. Polybius counts from the start of the climb: ten days along the river (3.50.1), the ambush, the town taken by evening of the first day of the climb (3.51), one day of rest there (3.52.1), the summit on the ninth day (3.53.9), the whole Alps in fifteen days (3.56.3). The summit is dated only by "close on the setting of the Pleiads" (3.54.1), which our facts render as late October or early November 218 BC and which `pleiades-calendar-open` leaves open. So: **day 1 of the ascent, about eight days before the summit; roughly mid to late October 218 BC**, and every step of that is a reckoning from three passages.
+
+That last point is the hidden part: **the context of a fact is itself a claim**, and often a weaker one than the fact.
+
+## A proposal: a layer of events above the facts
+
+Facts stay what they are: one claim, its passages, its words, checked. Context goes mostly on **events**, which facts point to.
+
+| Layer | What it is | Example |
+|---|---|---|
+| **Fact** | One claim from one or more passages (as today) | `town-taken` (Polybius), a Livy rival, a Goldsworthy reading |
+| **Event** | Something that happened once, told by facts from several sources | `alps-town-captured` |
+| **Entity** | A person, people, place or unit, with an id the map and the army card share | `hannibal`, `allobroges`, `allobrogian-town`, `numidian-cavalry` |
+| **Timeline** | Events in order, on a campaign clock, anchored to dates where a source allows | Alps day 1 of 15 |
+
+An event, for discussion:
+
+```json
+{
+  "id": "alps-town-captured",
+  "title": "Hannibal takes the Allobroges' town",
+  "facts": ["town-taken", "livy-stronghold-taken (not yet written)", "goldsworthy-settlement-stormed (not yet written)"],
+  "who": ["hannibal", "allobroges"],
+  "where": { "place": "allobrogian-town", "sure": "unnamed" },
+  "when": {
+    "clock": { "campaign": "alps", "day": 1, "of": 15 },
+    "date": { "from": "218-10-10", "to": "218-10-30", "sure": "reckoned" },
+    "part": "evening",
+    "from": ["town-taken", "nine-days-up", "pleiades-setting"]
+  },
+  "after": ["alps-allobroges-ambush"],
+  "before": ["alps-rest-day"],
+  "part_of": "alps-crossing",
+  "topics": ["supply", "peoples"]
+}
+```
+
+- **`when` names the facts it is reckoned from**, so the date can be traced like a claim, and says how sure it is: `stated` (a source gives it), `reckoned` (counted from stated facts), `guessed` (a historian's or our reading). The script must say "etwa", "wohl" when it is not `stated`.
+- **Places that no source names** get an entity with candidates, each with who proposes it: `allobrogian-town` → Grenoble (Hoyos, on the Isère route), others on other routes. The scene draws the candidate of the route it shows.
+- **Contested dates and places are rivals**, as facts are today: Polybius and Livy may count the days differently; both stay, linked, and the video says so where it matters.
+- **Order** (`after`, `before`, `part_of`) is what lets a writer walk the story: the ambush, the town, the rest day, the false envoys on day 4, the gorge, the summit.
+
+## How the screenwriter would use it
+
+1. **Outline from events, not facts.** The Alps outline (#28) becomes a list of events in order; each beat names an event and picks the facts it tells.
+2. **Find:** `npm run find -- --campaign alps --day 1-9`, `--place allobrogian-town`, `--who allobroges`, `--topic supply`. Each answer is the event with all its facts, sources, status and rivals.
+3. **A timeline view** in the preview, later the studio app: events on the clock, the army's position on the map, which events have facts verified, which are still single-source.
+4. **Scene-ready** is computed, not written: an event is ready for a scene when it has a place on the map, a time on the clock, and at least one verified fact. Time of day and season feed the map moods (night ambush, snow at the summit).
+
+## Backfill and the Read routine
+
+- **77 facts today**, about 30 more each night from the Read routine (03:31 Berlin).
+- **Order:** first an event skeleton for the Alps from Polybius 3.47-3.56 and Livy 21.31-21.38 (about 25 events), written by Research and judged by the verifier; then existing facts linked to events; then Read links each new fact to an event, or proposes a new event.
+- **Who judges context:** the verifier judges what a source states (place, day, time of day) like a claim; a `reckoned` date is judged as arithmetic from its named facts; `guessed` is told as a guess.
+- **Read until then:** the facts it writes stay valid, because the new layer only points at them. Two choices: keep it running (backfill links them later at the same cost) or pause it until the format is decided (fewer facts to link, but the library waits).
+
+## What the owner may not see yet
+
+- **Context is evidence too.** A wrong date or place in metadata misleads as much as a wrong claim, and it is checked less, so it needs the same tracing.
+- **Most dates are reckonings.** Polybius gives day counts and one star setting; the calendar date comes from us. The video must sound as unsure as the reckoning is. The fact-checker already tripped on this once: "am nächsten Morgen" in `alpen-30s-a` is only partly supported because Polybius and Livy place the speech on different days.
+- **Unnamed places depend on the route theory.** Showing the town at Grenoble commits the video to one route; the map's label already says it is one possible route.
+- **Without events, duplicates grow.** The same capture told by four sources becomes four unconnected facts, and a script may tell it twice or pick the weakest one.
+- **The map and the studio app need the same layer**: the army's position at each day, moods from time of day and weather, the timeline in the editor.
+- **Cost:** about 25 events for the Alps, plus links for every fact; the owner's review time stays bounded if events are judged by the verifier and only contradictions reach him.
+
+## Questions for the owner
+
+1. An event layer above facts, as above, or context fields on each fact only?
+2. The Read routine until this is decided: keep running, or pause?
+3. Should the verifier judge places and times, or only claims?
+4. Which first: the Alps event skeleton (then #28 outline builds on it), or `topics` alone (#58) first?
