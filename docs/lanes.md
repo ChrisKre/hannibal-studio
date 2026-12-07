@@ -28,15 +28,15 @@ Each craft is a skill of the one assistant; only independent checks are separate
 | Library | Digitisation: text extraction, text recognition, proofreading | No skill until one book is done by hand | Milestone 2 |
 | Research | Historian reading Greek and Latin | `research` skill | Exists |
 | Research, check | Independent fact checker | `fact-verifier` agent | Exists |
-| Script | German documentary writer | `script` skill | After 1.3 |
+| Script | German documentary writer (screenwriter) | `script` skill, [draft](design/roles/script.md) | After its pilot step |
 | Script, check | Script fact checker | `fact-checker` agent | Step 1.4 |
-| Map | Cartographer, graphics developer | `map` skill | After 1.5 |
-| Scene | Motion designer | `scene` skill; see [agent-scene-authoring](design/agent-scene-authoring.md) | After 1.6 |
+| Map | Cartographer, graphics developer (map designer): builds what a brief's `needs` ask | `map` skill, [draft](design/roles/map.md) | After its pilot step |
+| Scene | Motion designer (scene designer): the storyboard in versions, the scene, the draft film | `scene` skill, [draft](design/roles/scene.md); see [agent-scene-authoring](design/agent-scene-authoring.md) | After its pilot step |
 | Studio app | Front-end developer, interaction designer | `app` skill | Step 2 |
 | Export | Render engineer | Commands and tests | Step 1.7 |
 | Export, check | A first-time viewer | `film-review` skill, and a real person | After the first draft film |
 
-Taste (the look, the tone, the final wording) stays with the owner.
+Taste (the look, the tone, the final wording) stays with the owner. How the roles hand over and who picks up what: [production-roles](design/production-roles.md) (decided 7 Dec).
 
 ## Workflow
 

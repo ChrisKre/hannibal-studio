@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: production roles, the storyboard in versions, and who picks up what
+
+Settled by the owner on the open topic [#148](https://github.com/ChrisKre/hannibal-studio/issues/148) ([design](design/production-roles.md)): he followed all eight recommendations. Nothing is built or scheduled until a story is labelled `ready`.
+
+| Decision | Why |
+|---|---|
+| **The screenwriter, map designer and scene designer are skills of the one assistant** (`script`, `map`, `scene`), as decided on 5 Dec. Their drafts stay in [design/roles/](design/roles/) and each moves to `.claude/skills/` after its step of the pilot has been done by hand with it and corrected | The plan's rule: a skill is written after its work was done once by hand |
+| **Tone in layers**: the series brief ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125)) sets the channel's voice; an episode, or a part, gets an optional `tone` line only where it differs. A part's tone wins over the episode's, the episode's over the brief's | One voice, exceptions written down where they apply |
+| **No style document per episode.** The visual brief (storyboard, #113) opens with a header: stages and extents, theme and palette, light rungs, counters, standards, effects, open looks, and `needs` (one `lane:map` issue each). The scene designer writes it, the map designer builds from it | [style.md](style.md) stays the one rulebook; one file per episode cannot drift from it |
+| **The storyboard comes in versions**: `version`, `fidelity` (`board`, `animatic`, `film`), `changes` (which of the owner's comments each version answers) and `approved`, set only in a pull request the owner approves | The owner sees each iteration and what changed, up to the final version |
+| **The owner sees the storyboard as a tab on the episode page**: beat cards with stills and source tags, comments and ticks per card, turned into issues by the Read run as for scripts. A free canvas only if the board proves too stiff | One page per episode; comments already work there |
+| **Each role's queue is read from the files** (script, brief and its `made_from`, scene, open issues), not from a new status; a `npm run due` command lists it later | Nothing extra to keep in step |
+| **The pilot is the Rhône half of episode 4, every step by hand**: Script, Research and Map first; Scene and Studio app take over a lane once the script draft is checked. Routines are scheduled only after the chain has run end to end | At most three active lanes; the chain is learned before it is automated |
+| **Export aims at 4K (3840 × 2160) at 30 frames a second**, a ProRes master for DaVinci (layers with alpha in ProRes 4444), measured on one minute of the pilot before it is fixed | The highest quality the owner asked for, at half the render time of 60 |
+| **The storyboard has no checker agent of its own for now**: `npm run check` judges its source tags. An agent comes once [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) settles what a picture may show | A checker needs rules to check against |
+
 ## 7 December 2026: the look of the videos
 
 Settled by the owner on the style sheet (three rounds of mock-ups, 6 and 7 December) and on [#66](https://github.com/ChrisKre/hannibal-studio/issues/66). The numbers and stills are in the [style guide](style.md). Nothing of it is in the code yet: the studio draws the fresco look until the painted look is built beside it ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)).
