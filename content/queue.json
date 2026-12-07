@@ -5,22 +5,8 @@
   "entries": [
     {
       "tier": "now",
-      "document": "polybius-paton",
+      "document": "polybius-shuckburgh",
       "passages": [
-        "3.33",
-        "3.34",
-        "3.35",
-        "3.39",
-        "3.40",
-        "3.41",
-        "3.42",
-        "3.43",
-        "3.44",
-        "3.45",
-        "3.46",
-        "3.47",
-        "3.48",
-        "3.49",
         "3.57",
         "3.58",
         "3.59",
@@ -28,7 +14,7 @@
       ],
       "campaign": "hannibal",
       "video": "2 Alps video",
-      "why": "The ancient account around the passages already in the library (3.50-56); 3.49 is the source behind Braneus (Goldsworthy note 38)"
+      "why": "The arrival in Italy after the pass (3.50-56 already in the library). Shuckburgh with the Greek as arbiter: Paton's site is refused by the cloud network (owner, 7 Dec); 3.33-49 were read in PR #91 from Shuckburgh and the Greek"
     },
     {
       "tier": "now",

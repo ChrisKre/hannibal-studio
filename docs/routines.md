@@ -19,6 +19,8 @@ Each video also gets a **random sample of about 10 of its facts** for the owner 
 
 ## Verify: daily
 
+Since 7 Dec 2026 a scheduled task of the project, daily at 05:41 Berlin, so that it can read the owner's books: it sets `HANNIBAL_LIBRARY` itself, like Read. The first Verify task ran on the repository alone and could not judge facts from the books (PR #92).
+
 1. `npm run packet -- --unverified`. If it is empty, skip to 4.
 2. Give the packet, and nothing else, to a fresh `fact-verifier` agent. Record its report with `npm run verdict -- FILE`.
 3. For each `partly` or `unsupported` verdict: read the passages again with the `research` skill. Narrow the claim, quote the missing words, research again, or withdraw the fact (and anything resting on it). Then `npm run compare` and verify again, once. If the two still disagree, raise a contradiction.
@@ -38,7 +40,7 @@ A run adds at most about 30 facts, so that the verifier's work stays readable.
 
 ## Read: daily
 
-Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)); **switched on 7 Dec 2026, daily at 03:31 Berlin**, as a scheduled task of the project, which can read the library (tested on #88). It sets `HANNIBAL_LIBRARY` itself, because a scheduled run does not have it set. Grow stops (the owner switches it off; agents cannot change a scheduled task they did not create). Verify (06:00) judges its facts again the same morning.
+Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-routine.md)); **switched on 7 Dec 2026, daily at 03:31 Berlin**, as a scheduled task of the project, which can read the library (tested on #88). It sets `HANNIBAL_LIBRARY` itself, because a scheduled run does not have it set. Grow is switched off. Verify (05:41) judges its facts again the same morning.
 
 1. Read [AGENTS.md](../AGENTS.md). **Stop** if the library cannot be read, its manifest does not match, or the last Read pull request is still open.
 2. `npm run queue`: read the passages it lists, in its order. For a **blocked free passage** (an ancient text the library lacks), bring it in first with the `research` skill, as Grow did; that counts towards the run. A blocked book (gate not approved) is skipped.
@@ -49,7 +51,7 @@ Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-rou
 
 ## Build: twice a week (defined, not switched on)
 
-Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It is switched on only after the owner has approved step 1.2b, step 1.3 is open, and one run started by hand from a thread on a real story has been compared with what the owner would have done. Planned schedule: Tuesday and Thursday 02:00 Berlin, clear of Grow (Monday 03:00) and Verify (daily 06:00).
+Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It is switched on only after the owner has approved step 1.2b, step 1.3 is open, and one run started by hand from a thread on a real story has been compared with what the owner would have done. Planned schedule: Tuesday and Thursday 02:00 Berlin, clear of Read (daily 03:31) and Verify (daily 05:41).
 
 1. Read [AGENTS.md](../AGENTS.md), [lanes.md](lanes.md) and [plan.md](plan.md); run `npm run status`. The active lanes are named in plan.md.
 2. **Stop** without a pull request if: no lane is active; or three pull requests from Build (`build/*` branches) are still open. Say why in the final message.
