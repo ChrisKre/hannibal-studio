@@ -157,7 +157,7 @@ All five books registered with `library add`; passages written with `library pag
 
 What follows from them, as stories to write:
 
-1. **Plans, maps and tables apart from the text.** On text pages, lines that belong to a figure (short, scattered, small type, or below a "MAP"/"FIGURE" caption) go into their own file per page, not into the passage. pdfjs gives each piece of text its position and size, which is enough to tell them apart. Without this, a fact can quote a map label as if the author had written it.
+1. **Plans, maps and tables apart from the text.** Built in #62 for text layers (`fig/p<printed>.txt`); recognised pages not yet. On text pages, lines that belong to a figure (short, scattered, small type, or below a "MAP"/"FIGURE" caption) go into their own file per page, not into the passage. pdfjs gives each piece of text its position and size, which is enough to tell them apart. Without this, a fact can quote a map label as if the author had written it.
 2. **Passages by chapter and section for e-books**, as decided: `c7.3` for chapter 7, section 3, with the PDF page kept as a pointer only.
 3. **A quality line per book**, or a measure that leaves plan and table text out.
 4. Owner: the PDF of *Hannibal's Dynasty* pages 112-335, added to the project's files rather than attached in chat.
