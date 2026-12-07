@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: the Alps video becomes 20 minutes, from the Rhône to Italy
+
+| Decision | Why |
+|---|---|
+| **The Alps video is one 20-minute episode from the Rhône to the plain of the Po** (owner, 7 Dec, in the Alps outline thread on [#28](https://github.com/ChrisKre/hannibal-studio/issues/28)): episodes 4 (*Über die Rhône*) and 5 (*Über die Alpen*) of outline v1 become one, about 8 minutes of Rhône and 12 of Alps, about 2,400 to 2,600 German words. The series then has 30 episodes. Replaces "the Alps video stays at 8 to 10 minutes" (6 Dec) | The Rhône crossing is a real battle with a stratagem (Hanno upstream, the Gauls caught from behind), which fits the channel's focus on battles and strategy; one line from Scipio arriving three days late to Scipio waiting in the Po valley; episode 4 alone was thin for 20 minutes, and the series aims at about 20 minutes an episode |
+| **Review time per minute is still measured, on the Rhône half first**: the owner reviews the episode in two halves (facts, storyboard, scene), and the Rhône half gives the number before the Alps half is committed | The 6 Dec reason stands: the owner's 8 hours a week set the pace, and doubling the length roughly doubles his review |
+| Not yet done (needs the owner's go-ahead to build): the merged episode file, its title and question, the Rhône half's outline and gaps, renumbering the later episodes. Before the film: the stage from the Rhône to the Po (Map, [#32](https://github.com/ChrisKre/hannibal-studio/issues/32)) and a 20-minute render (Export); neither blocks outline or script | Design only, as the owner asked |
+
 ## 7 December 2026: the order of work, and Research, Harness and Studio app active
 
 | Decision | Why |
@@ -131,7 +139,7 @@ Settled by the owner, from options with a recommendation.
 | **Images wait until the first book's text is trusted** ([#49](https://github.com/ChrisKre/hannibal-studio/issues/49)): no image reading before gate G6 on *The Punic Wars*. Maps are then read as leads and marked readings, never as facts; we always draw our own map and never show another's image | The Alps video needs facts from text first; the image process ([design](design/book-ingest-and-fact-labels.md)) builds on the book pipeline |
 | **Scripts and scenes may be built before their facts are approved, and with invented test content**, to test components. Anything below verified is highlighted everywhere, test content is marked TEST and kept apart, and nothing below verified or invented reaches a published video ([evidence](evidence.md#test-content)) | The owner's request: test camera, effects and scenes anywhere on the map without waiting for research |
 | **Small pull requests merge themselves; big ones wait for the owner.** A size rule in CI decides from the paths and numbers a pull request changes ([lanes](lanes.md#workflow)); agents are refused pushes to `main` and merges by the shell guard. Until the repository has GitHub Pro, nothing on GitHub's side enforces this | The owner reviews what matters, within 8 hours a week. No agent judges its own pull request |
-| **The Alps video stays at 8 to 10 minutes. Later videos aim at 20 to 40 minutes**, once the owner's review time per minute is measured on the Alps video | The owner's 8 hours a week set the pace; longer videos are planned from a real number |
+| **The Alps video stays at 8 to 10 minutes** (replaced 7 Dec: 20 minutes, Rhône and Alps). **Later videos aim at 20 to 40 minutes**, once the owner's review time per minute is measured on the Alps video | The owner's 8 hours a week set the pace; longer videos are planned from a real number |
 | **A studio app is where videos are assembled**: scene list, play button, timeline, inspector for labels, popups, captions and camera. Clips, subtitles and a timeline file go to DaVinci for the final cut | The owner's wish: an After Effects with GeoLayers, but simple. The final cut stays outside, as before |
 | **Step 1.6 gets a read-only preview** (play button, time slider, beats). **The editor comes in step 2**, built from the owner's corrections to that preview | Replaces "an editor only when corrections show what it must do": the owner wants it, and step 1 shows what it needs |
 | **Scenes made by an agent are an open design topic** ([agent-scene-authoring](design/agent-scene-authoring.md)), to be settled before the editor is built | What the editor is for depends on how much of a scene the agent makes |
@@ -178,7 +186,7 @@ The project is rebuilt from its docs and a few surviving files. The owner accept
 | Decision | Why |
 |---|---|
 | **Narration in German**, for German-speaking viewers 35+. Facts stay in English with their passages; scripts are German | The channel's audience prefers complex analysis in their own language |
-| **The Alps video aims at 8 to 10 minutes** | Long enough for the genre, short enough that every sentence can be compared and checked |
+| **The Alps video aims at 8 to 10 minutes** (replaced 7 Dec: 20 minutes, Rhône and Alps) | Long enough for the genre, short enough that every sentence can be compared and checked |
 | **One language: TypeScript on Node.** Rust only if a measurement asks for it: routing every march over 30 s, building the terrain over 5 min, or the simulation returns | Drawing must stay in the browser. Measured terrain removes most of what Rust did |
 | **`travel.rs` is ported with its numbers unchanged**, when a video needs routes (step 2) | The costs were tuned |
 | **Measured elevation: Copernicus GLO-30** | Free, with a credit line, including for videos that earn money |

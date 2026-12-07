@@ -89,7 +89,7 @@ About 20 minutes each. Spans are years before Christ, guessed.
 - Events: From the Rhône to the foot of the Alps (`march-to-the-alps`); Hannibal crosses the Alps (`alps-crossing`); Down into the plain of the Po (`alps-into-the-plain`); What was left of the army (`alps-what-was-left`)
 - Threads: `elephants`, `who-tells-it`
 - Sets up `who-tells-it`: `alps-what-was-left`
-- Note: The Alps video (#28) is this episode itself, 8 to 10 minutes, from the march up the Rhône to the plain of the Po; the Rhône crossing stays in episode 4. Its outline in eight parts is in the episode file (`parts`); missing facts are stories #129 to #133. (Taken as the most likely reading of question 3 below; the owner can still choose a shorter cut.)
+- Note: The Alps video (#28) is this episode itself, 8 to 10 minutes, from the march up the Rhône to the plain of the Po; the Rhône crossing stays in episode 4. Its outline in eight parts is in the episode file (`parts`); missing facts are stories #129 to #133. **Decided 7 Dec:** episodes 4 and 5 become one 20-minute video, from the Rhône to the Po ([decisions](../decisions.md)); the episode files are not merged yet.
 
 ### 6. Der erste Kampf in Italien (218-11–218-12)
 
@@ -343,7 +343,7 @@ Raised by the owner on 7 December 2026: an easy way to update the outline, and t
 
 1. **The series question**: keep "Wie konnte Rom fast jede Schlacht verlieren und trotzdem den Krieg gewinnen?", or another?
 2. **Thin episodes**: 10 (Der Weg nach Cannae), 13 (Philipp) and 27 (Numidiens Könige) have one event each so far. Merge them into their neighbours (28 episodes), or keep them and research more?
-3. **The Alps video**: is the 8 to 10 minute Alps video (#28) episode 5, or a shorter cut of it?
+3. **The Alps video**: answered 7 December: one 20-minute video from the Rhône to the Po, episodes 4 and 5 together ([decisions](../decisions.md)).
 4. **Numbering**: the episodes start at 1; the half-minute test stays outside the series. Fine?
 5. **Threads**: are these nine the strands to follow? Threads are words in the episode files for now; files for threads (with their own checks) come only if the episode pages need them.
 6. **Prologue and epilogue**: episode 1 (the oath, before the war) and 31 (Hannibal's death, after it) frame the series with Polybius's oath story. Keep the frame?
