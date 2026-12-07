@@ -2,14 +2,19 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
-## 7 December 2026: events above facts, files in git with a query index
+## 7 December 2026: events above facts, files in git with a query index, and what comes first
 
-Settled by the owner on the open topic [#100](https://github.com/ChrisKre/hannibal-studio/issues/100) ([design](design/fact-context.md)); the topic's other questions stay open.
+Settled by the owner on the open topic [#100](https://github.com/ChrisKre/hannibal-studio/issues/100) ([design](design/fact-context.md)). The owner accepted every recommendation ("ok to all"). Nothing is built until a story is labelled `ready`.
 
 | Decision | Why |
 |---|---|
 | **Context goes on a layer of events above facts.** Facts stay as they are (one claim, its passages, its words). An event is something that happened once; it names the facts of every source that tell it, and carries who, where, when and its order (before, after, part of). The format is still open on the design page; nothing is built until the owner settles it | A fact alone says neither which town nor when; the same event told by four sources must not become four unconnected facts |
 | **Facts, events and the rest stay as files in git; a query index is rebuilt from them.** In memory or SQLite (`node:sqlite`), never edited or committed. Agents read through read-only query commands and write only through files and pull requests. A graph database only at tens of thousands of facts across campaigns ([#104](https://github.com/ChrisKre/hannibal-studio/issues/104)) | Git keeps history and review for every change; the links an episode needs are answered in seconds by an index; the index can be swapped later without touching the files |
+| **The Alps come first as events**: about 25 events in order with places and days ([#106](https://github.com/ChrisKre/hannibal-studio/issues/106)), after the format and check ([#105](https://github.com/ChrisKre/hannibal-studio/issues/105)); the Alps outline (#28) builds on them | The video in production needs order, places and days most; topics can filter events later |
+| **The Read routine keeps running** in today's format; its facts are linked to events later | Facts stay valid under the new layer; linking costs the same later, and the library does not wait |
+| **The fact-verifier judges places and times too**: what a source states like a claim; a reckoned date as arithmetic from the facts it names; a guess is told as a guess | Context is evidence too, and often weaker than the fact |
+| **An ancient place on today's map is a claim** with a source and how sure it is (`certain`, `likely`, `guessed`, `disputed`); coordinates are data from a gazetteer such as Pleiades, with provenance and licence, never cited to an ancient writer. The map draws only certain places firmly | Most identifications are modern readings, and an unnamed place depends on the route shown |
+| **A first draft outline of the series** (about 30 episodes, Saguntum to Zama, with threads) is written before the Alps video, as a draft for the owner ([#107](https://github.com/ChrisKre/hannibal-studio/issues/107)) | Callbacks need setups planted in early episodes |
 
 ## 6 December 2026: a daily routine reads the library
 
