@@ -327,9 +327,9 @@ Raised by the owner on 7 December 2026: an easy way to update the outline, and t
 
 | Step | What happens | Story |
 |---|---|---|
-| 1 | The Read run links each new fact to an event, or proposes a new event | [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) |
+| 1 | The Read run links each new fact to an event, or proposes a new event | [#122](https://github.com/ChrisKre/hannibal-studio/issues/122), built |
 | 2 | The index finds the episodes and scripts that tell that event (`npm run uses` does this for facts today) | built |
-| 3 | A check marks those episodes and scripts as stale until a pull request handles them | [#123](https://github.com/ChrisKre/hannibal-studio/issues/123) |
+| 3 | A check marks those episodes and scripts as stale until a pull request handles them | [#123](https://github.com/ChrisKre/hannibal-studio/issues/123), built (`seen` on the episode, `npm run seen`) |
 | 4 | A nightly run makes one proposal per stale episode, by status: `outline` gets its events and gaps updated, or a split or merge suggested; `draft` gets a new or changed beat, judged by the fact-checker; `locked` and `published` get a correction warning (built) | [#124](https://github.com/ChrisKre/hannibal-studio/issues/124) |
 | 5 | Everything is checked against a series brief in the owner's words | [#125](https://github.com/ChrisKre/hannibal-studio/issues/125) |
 

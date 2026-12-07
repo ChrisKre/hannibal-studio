@@ -10,6 +10,7 @@ import { join, relative, sep } from "node:path";
 import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
+import { checkUnlinked } from "./outline.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
 export type Level = "error" | "warning";
@@ -458,9 +459,11 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Review>("reviews", (id, r) => checkReview(p, id, r));
   each<Reading>("reading", (id, r) => checkReading(p, id, r));
   // An episode's status depends on its script, review, scene, facts and the owner's checks, so any of them checks every episode.
-  if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts)|library)\//.test(w))) out.push(...checkEpisodes(p));
+  if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts|events)|library)\//.test(w))) out.push(...checkEpisodes(p));
   // Events, entities and sites point at each other and at facts, so a change to any of them is checked as a whole.
   if (!wanted || wanted.some((w) => /^(content\/(events|entities|facts|verdicts\/events)|data\/sites|library)\//.test(w))) out.push(...checkContext(p));
+  // Every fact reaches an event, or says why not (#122).
+  if (!wanted || wanted.some((w) => /^content\/(events|entities|facts)\//.test(w) || w === "content/unlinked.json")) out.push(...checkUnlinked(p));
   if (!wanted || wanted.includes("content/queue.json")) {
     try {
       const q = readQueue(root);

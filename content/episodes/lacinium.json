@@ -26,5 +26,11 @@
       ]
     }
   ],
-  "note": "Callback: Polybius takes the army's numbers on reaching Italy from Hannibal's own inscription at Lacinium (fact army-reaches-italy, told in the Alps episode)."
+  "note": "Callback: Polybius takes the army's numbers on reaching Italy from Hannibal's own inscription at Lacinium (fact army-reaches-italy, told in the Alps episode).",
+  "seen": {
+    "outline": [
+      "lacinium-altar-livy",
+      "mago-lands-in-italy"
+    ]
+  }
 }

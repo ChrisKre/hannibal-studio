@@ -45,6 +45,7 @@ One file per claim in `content/facts/`, with `"status": "placeholder"` until com
 - **Rivals:** where another writer says something else, write that as its own fact and link both through `disputed_by`. Example: `view-of-italy` (Polybius: on the summit) and `livy-view-on-the-march` (Livy: a promontory, the next morning).
 - **Open questions** are facts too (`"kind": "open question"`), with the words that raise them: what the text does not settle, what needs a modern scholar, what must be calculated (e.g. which days "the setting of the Pleiades" means: compute it, do not borrow a date from memory).
 - **Hooks** say why a viewer would care, and are only as strong as the text. A hook may point out a translation's mistake when the library shows it.
+- **Every fact gets an event.** Add it to the `facts` of the event it tells, or write a new event; if it fits none, say why in `content/unlinked.json` (`outside`). A fact without an event reaches no episode ([content](../../../docs/content.md#every-fact-has-an-event-contentunlinkedjson)).
 - Never write modern scholarship as fact without its text in the library. "Scholars think…" needs a source like anything else.
 
 ## 4. Compare

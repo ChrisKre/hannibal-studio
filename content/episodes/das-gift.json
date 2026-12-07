@@ -27,5 +27,10 @@
   "gaps": [
     "Hannibal after 201 (his office at Carthage, his flight to Antiochus): no facts yet"
   ],
-  "note": "Epilogue, after the war. Polybius 3.11 has the oath told to Antiochus, so this episode can close the frame."
+  "note": "Epilogue, after the war. Polybius 3.11 has the oath told to Antiochus, so this episode can close the frame.",
+  "seen": {
+    "outline": [
+      "hannibal-takes-poison"
+    ]
+  }
 }

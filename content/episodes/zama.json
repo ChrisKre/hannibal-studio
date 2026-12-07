@@ -39,5 +39,15 @@
       ]
     }
   ],
-  "note": "Polybius puts Hannibal's camp near Zama and Scipio's at Naragara; the name of the battle is ours."
+  "note": "Polybius puts Hannibal's camp near Zama and Scipio's at Naragara; the name of the battle is ours.",
+  "seen": {
+    "outline": [
+      "generals-meet",
+      "hannibal-asks-to-parley",
+      "hannibal-camps-near-zama",
+      "hannibal-escapes-to-adrumetum",
+      "zama-elephants-turn",
+      "zama-losses"
+    ]
+  }
 }
