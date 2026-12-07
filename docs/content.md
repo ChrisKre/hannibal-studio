@@ -331,7 +331,27 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals. `basis` is `source` when the facts named say it was there | |
 | **Falls**: a mark goes over the edge to the lower side and is gone after 1.6 s. Use them only where a fact says animals or men were lost that way | |
 | **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
-| **Texts**: `route-label`, `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
+| **Texts**: `route-label`, `label` (a name on the ground, e.g. a reckoned place), `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
+| **Without a route** (since the Rhône pilot): leave out `route`. Places are then stage metres or **names**: a key of the scene's `places` (`{ "at": [east, north], "why": "…" }`, every one with its reason) or a mark or place of the stage (`data/map/STAGE.json`), written `"crossing"` or `{ "place": "crossing", "shift": [east, north] }`. A group's key takes `line: [from, to]` and spreads its marks evenly between them. `near` lists places for the painted look's finer sheets | An unknown name is refused |
+| **Group kinds**: `column`, `carthaginians`, `hanno`, `allobroges`, `gauls`, `romans`, `boats`, `ships`, `elephants`, `horses`, `fire`. Boat and elephant signs and Roman red are proposals of the Rhône storyboard, not yet in [style](style.md) | Unknown kinds are refused |
+| **Time track** `time`: `{ at, seconds, light, hour, facts \| assume }`, `light` one of `day`, `evening`, `golden`, `night`. The light moves to that step over `seconds`; night is the evening rung under the night mood. Each step names the facts that give the hour or says in `assume` why it is assumed. A scene without one is in evening light, which claims nothing. The sun stays in the west for now ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)) | Steps without facts or `assume` are refused |
+| **Smoke** `smoke`: `{ at, on, seconds, facts }`, a column that rises for its seconds and thins over two more | |
+| `status: "draft"` marks a scene drawn for a storyboard's animatic before its brief is approved | |
+
+`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
+
+## Briefs: `content/briefs/ID.json`
+
+The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
+
+| Field | Says |
+|---|---|
+| `script`, `episode`, `scene` | What it boards, which episode page shows it, and the scene its stills are drawn from |
+| `version`, `fidelity`, `changes`, `approved` | Raised by every pull request that changes it; `board`, `animatic` or `film`; what each version changed and which comments (issues) it answers; set only in a pull request the owner approves |
+| `header` | `stages`, `theme`, `light`, `counters`, `standards`, `effects`, `needs` (what the ground lacks), `open` (looks still open in style.md) |
+| `beats[]` | Per beat: `made_from` (`beatHash` of the beat's text, `see`, facts and `without_fact`: the card says when the script moved on), `stage`, `still` (the scene's second drawn for the card), `camera` (`start`, `end`, `why`), `happens`, `layers`, `units`, `time` (`light`, `hour`, `sure`: `fact` with `facts` or `assumed` with `why`), `effects`, `words` (on screen), `sound`, and `sources`: each element with its tag, `fact`, `reckoned` (worked out from facts, said on screen), `assumed` or `invented` (for the picture only), and its facts or why |
+
+The episode page shows it as the **Storyboard** tab: the header, then a card per beat with its still, a tick and comments (`on: "board:BEAT"`, and `"board"` for the whole board). `npm run pages -- OUT` copies each card's still from `renders/scenes/SCENE/` to `OUT/stills/EPISODE/vVERSION/BEAT.png` when it has been drawn. Not built yet: `npm run check` for briefs and the size rule's treatment of `content/briefs/` as big (#113).
 
 ## Locked objects
 

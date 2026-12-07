@@ -1,0 +1,1075 @@
+{
+ "format": 1,
+ "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v1",
+ "script": "rhone-uebergang",
+ "stage": "rhone",
+ "status": "draft",
+ "timing": {
+  "words_per_minute": 130,
+  "pause": 0.6,
+  "tail": 1.5,
+  "how": "No voice yet (step 2). Each beat lasts its spoken words at 130 a minute (docs/storytelling.md) plus a pause of 0.6 s; the last beat is held 1.5 s more. Real speech lengths replace these per beat when they exist."
+ },
+ "places": {
+  "crossing": {
+   "at": [
+    -12900,
+    -41700
+   ],
+   "why": "The crossing stage's mark `crossing` (data/map/rhone-crossing.json), 4.6400 E 43.7747 N, projected onto the Rhône stage: reckoned by the studio from Polybius's 'about four days' march from the sea'; no source names the place."
+  },
+  "hanno-crossing": {
+   "at": [
+    1620,
+    -16111
+   ],
+   "why": "The crossing stage's mark `hanno`, 4.8202 E 44.0050 N, projected onto the Rhône stage: reckoned 200 stades up the drawn river from `crossing`. No island is drawn: today's river says nothing of the islands of 218 BC."
+  },
+  "mouth": {
+   "at": [
+    -3600,
+    -83600
+   ],
+   "why": "Chosen: where the drawn Rhône reaches today's sea on this stage. Scipio landed at 'the first mouth' (Polybius; Livy 'the nearest'); the mouths of 218 BC and the coast then are not drawn (docs/map.md, The Rhône stage)."
+  },
+  "gallic-camp": {
+   "at": [
+    -8762,
+    -40500
+   ],
+   "why": "Invented for the picture: no fact places the Gauls' camp. Polybius and Livy only say Hanno's men fell on it from behind; it is drawn a few kilometres back from the far bank, opposite the crossing."
+  },
+  "column-from": {
+   "at": [
+    -38000,
+    -47000
+   ],
+   "why": "Chosen: the column comes in from the west-southwest, the way from the Pyrenees; no fact gives the road to the river."
+  }
+ },
+ "near": [
+  [
+   -22000,
+   -45000
+  ],
+  [
+   -8000,
+   -20000
+  ],
+  "hanno-crossing",
+  [
+   -10425,
+   -30180
+  ],
+  "crossing",
+  [
+   -15060,
+   -48225
+  ],
+  "gallic-camp"
+ ],
+ "time": [
+  {
+   "at": "der-fluss",
+   "light": "evening",
+   "hour": "Ankunft, Stunde unbekannt",
+   "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+  },
+  {
+   "at": "hanno",
+   "seconds": 1.5,
+   "light": "night",
+   "hour": "3. Nacht",
+   "facts": [
+    "hanno-sent-on-the-third-night",
+    "livy-hanno-orders"
+   ]
+  },
+  {
+   "at": "die-insel +2.5",
+   "seconds": 2,
+   "light": "day",
+   "hour": "der Tag danach (Rast)",
+   "assume": "Hanno's men rest 'that day' after crossing (fact hanno-sent-on-the-third-night); the hour of the crossing itself is not given. Day is shown once they are over."
+  },
+  {
+   "at": "rauch",
+   "seconds": 1.2,
+   "light": "night",
+   "hour": "5. Nacht, gegen Morgen",
+   "facts": [
+    "crossing-on-the-fifth-night",
+    "smoke-signal"
+   ]
+  },
+  {
+   "at": "ueberfahrt",
+   "seconds": 3,
+   "light": "day",
+   "hour": "Morgen",
+   "assume": "Polybius has Hanno set out toward dawn and the crossing follow the smoke (facts crossing-on-the-fifth-night, smoke-signal): morning is inferred. The day rung stands for it until the light follows the hour with a morning sun in the east (#146)."
+  }
+ ],
+ "camera": [
+  {
+   "at": "der-fluss",
+   "look": [
+    -6000,
+    -58000
+   ],
+   "width_km": 110
+  },
+  {
+   "at": "der-fluss +1.5",
+   "seconds": 7,
+   "look": "crossing",
+   "width_km": 40
+  },
+  {
+   "at": "rom +0.3",
+   "seconds": 3,
+   "look": [
+    2000,
+    -66000
+   ],
+   "width_km": 95
+  },
+  {
+   "at": "boote +0.2",
+   "seconds": 2.5,
+   "look": "crossing",
+   "width_km": 22
+  },
+  {
+   "at": "das-andere-ufer +0.3",
+   "seconds": 2,
+   "look": [
+    -11136,
+    -41300
+   ],
+   "width_km": 20
+  },
+  {
+   "at": "die-frage",
+   "seconds": 5,
+   "look": "crossing",
+   "width_km": 16
+  },
+  {
+   "at": "hanno +1",
+   "seconds": 4,
+   "look": [
+    -6000,
+    -29000
+   ],
+   "width_km": 44
+  },
+  {
+   "at": "die-insel +0.3",
+   "seconds": 3,
+   "look": "hanno-crossing",
+   "width_km": 20
+  },
+  {
+   "at": "rauch",
+   "seconds": 3.5,
+   "look": [
+    -7000,
+    -31000
+   ],
+   "width_km": 40
+  },
+  {
+   "at": "ueberfahrt",
+   "seconds": 2.5,
+   "look": "crossing",
+   "width_km": 13
+  },
+  {
+   "at": "von-hinten +0.5",
+   "seconds": 2,
+   "look": {
+    "place": "crossing",
+    "shift": [
+     1500,
+     600
+    ]
+   },
+   "width_km": 17
+  },
+  {
+   "at": "die-elefanten",
+   "seconds": 3,
+   "look": {
+    "place": "crossing",
+    "shift": [
+     -900,
+     -300
+    ]
+   },
+   "width_km": 9
+  }
+ ],
+ "groups": [
+  {
+   "id": "heer",
+   "kind": "column",
+   "count": 8,
+   "basis": "source",
+   "facts": [
+    "rhone-crossing-place"
+   ],
+   "note": "Hannibal's army as a column of signs. Eight marks are not a number of men.",
+   "keys": [
+    {
+     "at": "der-fluss",
+     "line": [
+      "column-from",
+      {
+       "place": "column-from",
+       "shift": [
+        -9000,
+        -2000
+       ]
+      }
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "der-fluss +1",
+     "seconds": 0.8,
+     "alpha": 1
+    },
+    {
+     "at": "der-fluss +1",
+     "seconds": 6.5,
+     "line": [
+      {
+       "place": "crossing",
+       "shift": [
+        -1600,
+        -900
+       ]
+      },
+      {
+       "place": "crossing",
+       "shift": [
+        -6500,
+        -2600
+       ]
+      }
+     ]
+    },
+    {
+     "at": "boote +0.5",
+     "seconds": 2,
+     "line": [
+      [
+       -16895,
+       -44900
+      ],
+      [
+       -14810,
+       -38500
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schiffe",
+   "kind": "ships",
+   "count": 6,
+   "basis": "source",
+   "facts": [
+    "scipio-lands-at-massalia"
+   ],
+   "note": "Scipio's fleet as six ship signs: sixty ships are not counted out. They come along today's coast from the east.",
+   "keys": [
+    {
+     "at": "rom",
+     "line": [
+      [
+       44000,
+       -99000
+      ],
+      [
+       60000,
+       -100500
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "rom +0.4",
+     "seconds": 0.6,
+     "alpha": 1
+    },
+    {
+     "at": "rom +0.4",
+     "seconds": 4.5,
+     "line": [
+      {
+       "place": "mouth",
+       "shift": [
+        2500,
+        -2600
+       ]
+      },
+      {
+       "place": "mouth",
+       "shift": [
+        13000,
+        -4500
+       ]
+      }
+     ]
+    },
+    {
+     "at": "boote",
+     "seconds": 0.6,
+     "alpha": 0
+    }
+   ]
+  },
+  {
+   "id": "rom",
+   "kind": "romans",
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "scipio-lands-at-massalia",
+    "scipio-thinks-hannibal-far"
+   ],
+   "note": "Scipio's army ashore at the mouth; three marks, not a number.",
+   "keys": [
+    {
+     "at": "rom +4.4",
+     "line": [
+      {
+       "place": "mouth",
+       "shift": [
+        1800,
+        500
+       ]
+      },
+      {
+       "place": "mouth",
+       "shift": [
+        4800,
+        -200
+       ]
+      }
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "rom +4.4",
+     "seconds": 0.8,
+     "alpha": 1
+    }
+   ]
+  },
+  {
+   "id": "boote-1",
+   "kind": "boats",
+   "count": 5,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes"
+   ],
+   "note": "The river people's boats, bought: signs, not a count.",
+   "keys": [
+    {
+     "at": "boote +1.5",
+     "line": [
+      [
+       -14410,
+       -42900
+      ],
+      [
+       -12862,
+       -40500
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "boote +1.5",
+     "seconds": 0.6,
+     "alpha": 1
+    }
+   ]
+  },
+  {
+   "id": "boote-2",
+   "kind": "boats",
+   "count": 7,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes"
+   ],
+   "note": "Canoes hollowed from single trees; 'countless' in two days.",
+   "keys": [
+    {
+     "at": "boote +4",
+     "line": [
+      [
+       -14995,
+       -44900
+      ],
+      [
+       -14677,
+       -43300
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "boote +4",
+     "seconds": 0.6,
+     "alpha": 1
+    }
+   ]
+  },
+  {
+   "id": "boote-3",
+   "kind": "boats",
+   "count": 7,
+   "basis": "source",
+   "facts": [
+    "dugout-canoes"
+   ],
+   "keys": [
+    {
+     "at": "boote +6.5",
+     "line": [
+      [
+       -12862,
+       -40100
+      ],
+      [
+       -12910,
+       -38500
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "boote +6.5",
+     "seconds": 0.6,
+     "alpha": 1
+    }
+   ]
+  },
+  {
+   "id": "gallier",
+   "kind": "gauls",
+   "count": 10,
+   "basis": "source",
+   "facts": [
+    "volcae-hold-the-far-bank"
+   ],
+   "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius) on the far bank; ten marks are not a number.",
+   "keys": [
+    {
+     "at": "das-andere-ufer",
+     "line": [
+      [
+       -12611,
+       -45300
+      ],
+      [
+       -10442,
+       -38100
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "das-andere-ufer +0.6",
+     "seconds": 1.2,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +2",
+     "seconds": 3,
+     "line": [
+      [
+       -13495,
+       -44900
+      ],
+      [
+       -11410,
+       -38500
+      ]
+     ]
+    },
+    {
+     "at": "von-hinten +2.5",
+     "seconds": 3.5,
+     "line": [
+      {
+       "place": "gallic-camp",
+       "shift": [
+        5000,
+        -5000
+       ]
+      },
+      {
+       "place": "gallic-camp",
+       "shift": [
+        7000,
+        4000
+       ]
+      }
+     ],
+     "alpha": 0
+    }
+   ]
+  },
+  {
+   "id": "lager",
+   "kind": "gauls",
+   "count": 3,
+   "basis": "invented",
+   "note": "The Gauls' camp: that there was one is in fact gauls-caught-from-behind; where it stood is invented (place gallic-camp).",
+   "facts": [
+    "gauls-caught-from-behind"
+   ],
+   "keys": [
+    {
+     "at": "das-andere-ufer +1.5",
+     "line": [
+      {
+       "place": "gallic-camp",
+       "shift": [
+        0,
+        -700
+       ]
+      },
+      {
+       "place": "gallic-camp",
+       "shift": [
+        0,
+        700
+       ]
+      }
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "das-andere-ufer +1.5",
+     "seconds": 1,
+     "alpha": 0.85
+    },
+    {
+     "at": "von-hinten +1.2",
+     "seconds": 1.5,
+     "alpha": 0
+    }
+   ]
+  },
+  {
+   "id": "hanno",
+   "kind": "hanno",
+   "count": 3,
+   "basis": "source",
+   "facts": [
+    "hanno-sent-on-the-third-night",
+    "hanno-crosses-at-an-island",
+    "livy-hanno-orders",
+    "smoke-signal",
+    "gauls-caught-from-behind"
+   ],
+   "note": "Hanno's detachment: part of the army, mostly Spaniards (Livy). Three marks, not a number. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road.",
+   "keys": [
+    {
+     "at": "hanno",
+     "line": [
+      [
+       -15005,
+       -41100
+      ],
+      [
+       -14765,
+       -39900
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "hanno +0.8",
+     "seconds": 0.6,
+     "alpha": 1
+    },
+    {
+     "at": "hanno +2",
+     "seconds": 9,
+     "line": [
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        -1300,
+        -1600
+       ]
+      },
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        -1500,
+        -3600
+       ]
+      }
+     ]
+    },
+    {
+     "at": "die-insel +1",
+     "seconds": 3,
+     "line": [
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        1500,
+        -400
+       ]
+      },
+      {
+       "place": "hanno-crossing",
+       "shift": [
+        1700,
+        -2400
+       ]
+      }
+     ]
+    },
+    {
+     "at": "rauch +0.3",
+     "seconds": 3,
+     "line": [
+      [
+       -7993,
+       -38700
+      ],
+      [
+       -8370,
+       -36700
+      ]
+     ]
+    },
+    {
+     "at": "von-hinten +0.2",
+     "seconds": 1.4,
+     "line": [
+      {
+       "place": "gallic-camp",
+       "shift": [
+        300,
+        -600
+       ]
+      },
+      {
+       "place": "gallic-camp",
+       "shift": [
+        600,
+        900
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in-den-booten",
+   "kind": "carthaginians",
+   "count": 6,
+   "basis": "source",
+   "facts": [
+    "smoke-signal"
+   ],
+   "note": "Men boarding at Hannibal's order.",
+   "keys": [
+    {
+     "at": "rauch +5",
+     "line": [
+      [
+       -15537,
+       -44100
+      ],
+      [
+       -13574,
+       -39300
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "rauch +5",
+     "seconds": 1,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +0.6",
+     "seconds": 5,
+     "line": [
+      [
+       -13937,
+       -44100
+      ],
+      [
+       -11974,
+       -39300
+      ]
+     ]
+    },
+    {
+     "at": "von-hinten +1",
+     "seconds": 3,
+     "line": [
+      [
+       -12837,
+       -44100
+      ],
+      [
+       -10874,
+       -39300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grosse-boote",
+   "kind": "boats",
+   "count": 4,
+   "basis": "source",
+   "facts": [
+    "boats-break-the-current"
+   ],
+   "note": "The larger boats, upstream of the canoes to break the current.",
+   "keys": [
+    {
+     "at": "ueberfahrt",
+     "line": [
+      [
+       -12877,
+       -39100
+      ],
+      [
+       -12926,
+       -38300
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "ueberfahrt",
+     "seconds": 0.6,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +0.6",
+     "seconds": 8,
+     "line": [
+      [
+       -11574,
+       -39300
+      ],
+      [
+       -11610,
+       -38500
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pferde",
+   "kind": "horses",
+   "count": 4,
+   "basis": "source",
+   "facts": [
+    "boats-break-the-current"
+   ],
+   "note": "Horses swimming behind the sterns, led by ropes.",
+   "keys": [
+    {
+     "at": "ueberfahrt +0.6",
+     "line": [
+      [
+       -13164,
+       -40000
+      ],
+      [
+       -13175,
+       -39200
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 0.6,
+     "alpha": 1
+    },
+    {
+     "at": "ueberfahrt +1",
+     "seconds": 8,
+     "line": [
+      [
+       -11964,
+       -40000
+      ],
+      [
+       -11975,
+       -39200
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feuer",
+   "kind": "fire",
+   "count": 4,
+   "basis": "source",
+   "facts": [
+    "gauls-caught-from-behind"
+   ],
+   "note": "Polybius: the camp set on fire (Livy: captured). Drawn where the camp is invented to stand.",
+   "keys": [
+    {
+     "at": "von-hinten +1",
+     "line": [
+      {
+       "place": "gallic-camp",
+       "shift": [
+        -300,
+        -800
+       ]
+      },
+      {
+       "place": "gallic-camp",
+       "shift": [
+        300,
+        800
+       ]
+      }
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "von-hinten +1",
+     "seconds": 0.8,
+     "alpha": 1
+    },
+    {
+     "at": "die-elefanten +2",
+     "seconds": 2,
+     "alpha": 0.4
+    }
+   ]
+  },
+  {
+   "id": "elefanten",
+   "kind": "elephants",
+   "count": 5,
+   "basis": "source",
+   "facts": [
+    "elephants-thirty-seven"
+   ],
+   "note": "Thirty-seven elephants (Polybius) as five signs on the near bank, at the water's edge.",
+   "keys": [
+    {
+     "at": "die-elefanten +0.3",
+     "line": [
+      [
+       -14527,
+       -43000
+      ],
+      [
+       -13086,
+       -41000
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "die-elefanten +0.3",
+     "seconds": 1,
+     "alpha": 1
+    }
+   ]
+  }
+ ],
+ "flashes": [
+  {
+   "at": "von-hinten +1",
+   "on": "gallic-camp",
+   "facts": [
+    "gauls-caught-from-behind"
+   ]
+  }
+ ],
+ "smoke": [
+  {
+   "at": "rauch +3",
+   "on": [
+    -8048,
+    -37100
+   ],
+   "seconds": 5,
+   "facts": [
+    "smoke-signal"
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "gerechnet: etwa 4 Tagesmärsche vom Meer",
+   "kind": "caption",
+   "from": "der-fluss +3",
+   "to": "der-fluss.end",
+   "screen": [
+    0.5,
+    0.88
+   ],
+   "facts": [
+    "rhone-crossing-place"
+   ]
+  },
+  {
+   "text": "Übergang · gerechnet, kein Ort überliefert",
+   "kind": "label",
+   "from": "der-fluss +4",
+   "to": "rom +1",
+   "on": {
+    "place": "crossing",
+    "shift": [
+     6500,
+     2200
+    ]
+   },
+   "without_fact": "label"
+  },
+  {
+   "text": "Rhônemündung heute",
+   "kind": "label",
+   "from": "rom +1",
+   "to": "rom.end",
+   "on": {
+    "place": "mouth",
+    "shift": [
+     -9000,
+     2500
+    ]
+   },
+   "without_fact": "label"
+  },
+  {
+   "text": "1. Tag",
+   "kind": "counter",
+   "from": "boote +1",
+   "to": "boote +4.5",
+   "screen": [
+    0.07,
+    0.1
+   ],
+   "facts": [
+    "dugout-canoes"
+   ]
+  },
+  {
+   "text": "2. Tag",
+   "kind": "counter",
+   "from": "boote +4.5",
+   "to": "boote.end",
+   "screen": [
+    0.07,
+    0.1
+   ],
+   "facts": [
+    "dugout-canoes"
+   ]
+  },
+  {
+   "text": "Livius: Volcae · Polybius: eine Menge Barbaren",
+   "kind": "caption",
+   "from": "das-andere-ufer +1.5",
+   "to": "das-andere-ufer.end",
+   "screen": [
+    0.5,
+    0.88
+   ],
+   "facts": [
+    "volcae-hold-the-far-bank"
+   ]
+  },
+  {
+   "text": "3. Nacht",
+   "kind": "counter",
+   "from": "hanno +1",
+   "to": "die-insel +2.5",
+   "screen": [
+    0.07,
+    0.1
+   ],
+   "facts": [
+    "hanno-sent-on-the-third-night"
+   ]
+  },
+  {
+   "text": "Hannos Übergang · gerechnet",
+   "kind": "label",
+   "from": "die-insel +0.8",
+   "to": "die-insel.end",
+   "on": {
+    "place": "hanno-crossing",
+    "shift": [
+     2500,
+     1800
+    ]
+   },
+   "without_fact": "label"
+  },
+  {
+   "text": "Polybius: 200 Stadien · Livius: etwa 25 Meilen",
+   "kind": "caption",
+   "from": "die-insel +1.5",
+   "to": "die-insel.end",
+   "screen": [
+    0.5,
+    0.88
+   ],
+   "facts": [
+    "hanno-crosses-at-an-island"
+   ]
+  },
+  {
+   "text": "5. Nacht",
+   "kind": "counter",
+   "from": "rauch +0.3",
+   "to": "ueberfahrt +2",
+   "screen": [
+    0.07,
+    0.1
+   ],
+   "facts": [
+    "crossing-on-the-fifth-night"
+   ]
+  },
+  {
+   "text": "Polybius: Lager in Brand · Livius: Lager erobert",
+   "kind": "caption",
+   "from": "von-hinten +2",
+   "to": "von-hinten.end",
+   "screen": [
+    0.5,
+    0.88
+   ],
+   "facts": [
+    "gauls-caught-from-behind"
+   ]
+  }
+ ]
+}

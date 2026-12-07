@@ -5,12 +5,13 @@
  *      `--layer woods`                       one painted layer alone, without the signs
  *      `--counters wood-worn|wood-clean`     the counter style, where the theme's own is not wanted
  *      `--signs`                             a sheet of every sign over the frame
+ *      `--size 1280x720`                     a picture size other than 1920x1080
  * `npm run scene -- times SCENE`             the beats and their times
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
-import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script } from "./model.ts";
+import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "./model.ts";
 
 /** The look a command asks for. Fresco unless `--look painted`; the page refuses what it does not know. */
 export interface LookArgs {
@@ -75,9 +76,13 @@ export function loadScene(root: string, name: string): Scene {
   if (!existsSync(file)) throw new Error(`no scene content/scenes/${name}.json`);
   const scene = read<SceneFile>(file);
   const script = read<Script>(join(root, "content", "scripts", `${scene.script}.json`));
+  // Named places may be the stage's marks and places: from the built stage, or else from its file (marks only, in degrees, are not read).
+  const built = join(root, "data", "cache", "map", scene.stage, "stage.json");
+  const named = existsSync(built) ? stageNamed(read(built)) : {};
+  if (!scene.route) return resolve(scene, script, null, {}, named);
   const routeFile = join(root, "data", "map", `${scene.stage}.route.${scene.route.id}.json`);
   if (!existsSync(routeFile)) throw new Error(`route ${scene.route.id} is not built. Run: npm run map -- route ${scene.stage}`);
-  return resolve(scene, script, read<RouteFile>(routeFile));
+  return resolve(scene, script, read<RouteFile>(routeFile), {}, named);
 }
 
 /** What a scene page is served from. Only reading; the content folder is the project's own.  `code` holds src/ (tests serve invented content with the real code). */
@@ -111,8 +116,12 @@ export async function scene(root: string, args: string[]): Promise<number> {
     }
     if (sub === "stills" && name) {
       const s = loadScene(root, name);
+      // `--size 1280x720` draws smaller pictures, e.g. for the storyboard on the episode page; layout stays 720 units.
+      const at = more.indexOf("--size");
+      const size = at >= 0 ? /^(\d+)x(\d+)$/.exec(more.splice(at, 2)[1] ?? "") : null;
+      if (at >= 0 && !size) throw new Error("--size takes WIDTHxHEIGHT, e.g. 1280x720");
       const times = more.length ? more.map(Number) : beatStills(s);
-      for (const line of await sceneStills(root, name, times, undefined, undefined, look)) console.log(`renders/scenes/${name}/${line}`);
+      for (const line of await sceneStills(root, name, times, size ? { w: Number(size[1]), h: Number(size[2]) } : undefined, undefined, look)) console.log(`renders/scenes/${name}/${line}`);
       return 0;
     }
   } catch (e) {

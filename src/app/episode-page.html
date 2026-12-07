@@ -59,6 +59,15 @@ th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-a
 td.n{text-align:right;white-space:nowrap}
 tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .back{display:inline-block;margin-bottom:10px;font-size:14px}
+.tabs{display:flex;gap:6px;margin:14px 0 4px}.tabs button{font:inherit;font-size:14px;min-height:38px;padding:6px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:none;background:var(--bg);color:var(--mute);cursor:pointer}.tabs button.on{background:var(--card);color:var(--ink);font-weight:600}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
+.card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
+.card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
+.tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid;margin-right:4px}
+.tag.fact{color:var(--ok)}.tag.reckoned{color:var(--mute)}.tag.assumed{color:var(--warn)}.tag.invented{color:var(--bad)}
+.hdr{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:10px;font-size:14px}.hdr dl{display:grid;grid-template-columns:8em 1fr;gap:4px 10px;margin:6px 0}.hdr dt{color:var(--mute)}.hdr dd{margin:0}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
@@ -144,7 +153,7 @@ function episode(e) {
       <p class="sent">${b.sentences.map((s) => `<span class="${esc(s.verdict || "none")}" title="${esc(s.verdict ? s.verdict + (s.reason ? ": " + s.reason : "") : "not yet judged")}">${esc(s.text)}</span>`).join(" ")}</p>
       ${b.sentences.filter((s) => s.reason).map((s) => `<div class="w">${esc(s.verdict)}: ${esc(s.reason)}</div>`).join("")}
       ${b.warnings.map((w) => `<div class="w">${esc(w)}</div>`).join("")}
-      ${b.see ? `<p class="meta">Seen: ${esc(b.see)} · brief and still not built yet</p>` : ""}
+      ${b.see ? `<p class="meta">Seen: ${esc(b.see)}${e.boards.some((x) => x.beats.some((y) => y.id === b.id)) ? ` · <a href="#${esc(e.id)}" data-tab="board">storyboard card</a>` : " · no storyboard card yet"}</p>` : ""}
       ${b.without_fact ? `<p class="meta">Without a fact: ${esc(b.without_fact)}</p>` : ""}
       <ul>${b.facts.map((f) => fact(e.id, f, b.warnings.length ? false : true)).join("")}</ul>${comments(e.id, "beat:" + b.id)}</section>`).join("");
   } else if (e.parts.length) {
@@ -171,7 +180,35 @@ function episode(e) {
     ${reqs.map((r) => `<div class="cm">Asked for ${esc(r.to)} · ${esc(stamp(r.at))}${made[e.id] && made[e.id].requests && made[e.id].requests[r.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(made[e.id].requests[r.at].issue)}">#${Number(made[e.id].requests[r.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}
     <p class="meta">A request only opens a pull request for you to approve; the button changes nothing by itself.</p></div>
     <h3>About the whole episode</h3>${comments(e.id, "episode")}`;
-  return head + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
+  const tabs = e.boards.length ? `<div class="tabs" role="tablist"><button role="tab" data-tab="script" class="${tab === "script" ? "on" : ""}" aria-selected="${tab === "script"}">${e.script ? "Script" : "Outline"}</button><button role="tab" data-tab="board" class="${tab === "board" ? "on" : ""}" aria-selected="${tab === "board"}">Storyboard</button></div>` : "";
+  if (tab === "board" && e.boards.length) return head + tabs + boardView(e) + `<h3>About the storyboard</h3>${comments(e.id, "board")}`;
+  return head + tabs + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
+}
+
+let tab = "script";
+function boardView(e) {
+  if (!e.boards.length) return `<p class="meta">No storyboard yet for this episode.</p>`;
+  return e.boards.map((b) => {
+    const h = b.header;
+    const list = (xs) => xs.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "none";
+    const head = `<h2>Storyboard ${esc(b.id)}, version ${Number(b.version)} (${esc(b.fidelity)})</h2>
+      <p class="meta">${b.approved ? `Approved: version ${Number(b.approved.version)}, ${esc(stamp(b.approved.at))}.` : "Not approved yet. Comment on any card; tick the ones that are right."} Tags: <span class="tag fact">fact</span><span class="tag reckoned">reckoned, said on screen</span><span class="tag assumed">assumed</span><span class="tag invented">invented for the picture</span></p>
+      <div class="hdr"><dl><dt>Stages</dt><dd>${h.stages.map((x) => `${esc(x.stage)} (${esc(x.beats)}): ${esc(x.why)}`).join("<br>")}</dd><dt>Theme</dt><dd>${esc(h.theme)}</dd><dt>Light</dt><dd>${esc(h.light)}</dd><dt>Counters</dt><dd>${esc(h.counters)}</dd><dt>Standards</dt><dd>${esc(h.standards)}</dd><dt>Effects</dt><dd>${esc(h.effects)}</dd><dt>Needs</dt><dd>${list(h.needs)}</dd><dt>Open looks</dt><dd>${list(h.open)}</dd><dt>Changes</dt><dd>${list(b.changes.map((c) => `v${c.version}: ${c.what}${c.answers.length ? " (answers " + c.answers.map((n) => "#" + n).join(", ") + ")" : ""}`))}</dd></dl></div>`;
+    const cards = b.beats.map((x) => `<article class="card" id="board-${esc(x.id)}">
+      ${x.still_file ? `<img src="${esc(x.still_file)}" alt="Still of ${esc(x.id)} at ${Number(x.still)} s" loading="lazy">` : `<div class="noimg">No still drawn</div>`}
+      <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2>${x.still !== undefined ? `<span class="meta">${Number(x.still)} s</span>` : ""}${tick(e.id, "board:" + x.id, "Looks right")}</header>
+      ${x.out_of_date ? `<p class="w">The script's beat changed since this card was drawn.</p>` : ""}
+      <p class="sent">${esc(x.text)}</p><p><b>${esc(x.happens)}</b></p>
+      <dl><dt>Camera</dt><dd>${esc(x.camera.start)} → ${esc(x.camera.end)}. <i>${esc(x.camera.why)}</i></dd>
+      <dt>Time</dt><dd>${esc(x.time.light)}, ${esc(x.time.hour)} <span class="tag ${x.time.sure === "fact" ? "fact" : "assumed"}">${esc(x.time.sure)}</span>${x.time.why ? " " + esc(x.time.why) : ""}</dd>
+      <dt>Signs</dt><dd>${esc(x.units.join("; "))}</dd>
+      ${x.effects.length ? `<dt>Effects</dt><dd>${esc(x.effects.join(", "))}</dd>` : ""}
+      ${x.words.length ? `<dt>On screen</dt><dd>${esc(x.words.join("; "))}</dd>` : ""}
+      ${x.sound ? `<dt>Sound</dt><dd>${esc(x.sound)}</dd>` : ""}
+      <dt>Rests on</dt><dd>${x.sources.map((q) => `<div><span class="tag ${esc(q.tag)}">${esc(q.tag)}</span>${esc(q.element)}${q.facts ? ` <span class="id">(${q.facts.map(esc).join(", ")})</span>` : ""}${q.why ? `: ${esc(q.why)}` : ""}</div>`).join("")}</dd></dl>
+      ${comments(e.id, "board:" + x.id)}</div></article>`).join("");
+    return head + `<div class="board">${cards}</div>`;
+  }).join("");
 }
 
 function render() {
@@ -201,6 +238,7 @@ document.addEventListener("click", (ev) => {
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
   const part = t.closest("[data-part]");
   if (part) { ev.preventDefault(); const el = document.getElementById("part-" + part.dataset.part); if (el) el.scrollIntoView(); return; }
+  if (t.dataset.tab) { tab = t.dataset.tab; render(); return; }
   if (t.dataset.open) { open = t.dataset.open; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
   if (t.hasAttribute("data-cancel")) { open = null; render(); return; }
   if (t.dataset.save) {
