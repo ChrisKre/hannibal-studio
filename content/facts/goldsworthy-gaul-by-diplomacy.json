@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Pyrenees were crossed without major difficulties, that earlier diplomacy and lavish gifts to chieftains worked, and that Hannibal met no armed opposition from the Gallic peoples until the Rhône",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p159"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Gifts, not battles, opened the road through southern Gaul",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3ace702f7eb6a5b8dcfa6243405dbe6bd16f466304a97995c10748780f171c1e"
+  }
+}

@@ -60,6 +60,159 @@
         "snow-lying-on-summit"
       ],
       "note": "Hand run of the Read routine (#79). Endnotes: 40 Polybius 3.52.1-53.10; Livy 21.34.1-35.1"
+    },
+    "p158": {
+      "date": "2026-12-07",
+      "hash": "6002abe64c081b752e1c024136fc105566dba841d895ac5402a98fcce38da01b",
+      "facts": [
+        "goldsworthy-hannibal-enigma",
+        "goldsworthy-route-cannot-be-settled",
+        "goldsworthy-late-spring",
+        "goldsworthy-month-beyond-the-ebro"
+      ],
+      "covered": [
+        "livy-pass-disagreement",
+        "army-at-the-ebro"
+      ],
+      "note": "Endnotes 26: Livy 21.38.6-9 (route studies: Connolly, Lazenby, Lancel, Proctor); 27: Polybius 3.35.1-8, Livy 21.22.5-24.1, distance to the Ebro Polybius 3.39.6 (written from Polybius as polybius-march-distances), three columns Livy 21.23.1 (written as livy-three-columns); Polybius 3.35 also written as polybius-four-tribes, rival livy-tribes-beyond-the-ebro"
+    },
+    "p159": {
+      "date": "2026-12-07",
+      "hash": "0fd7d47763a89865026deafb04ac25e20a5cf5920276d4d90ff197538d9b625c",
+      "facts": [
+        "goldsworthy-meant-to-go-on",
+        "goldsworthy-living-off-the-harvest",
+        "goldsworthy-twenty-thousand-lost",
+        "goldsworthy-gaul-by-diplomacy"
+      ],
+      "covered": [
+        "polybius-sent-home-by-design",
+        "baggage-left-with-hanno",
+        "carpetani-turn-back",
+        "livy-seven-thousand-sent-home",
+        "army-over-the-pyrenees",
+        "rhone-crossing-place",
+        "volcae-hold-the-far-bank"
+      ],
+      "note": "Endnotes 27-29: Caven (1980) pp. 98-101 for the view rejected; Polybius 3.35.6-8, Livy 21.23.1-6, Carpetani Livy 21.23.4"
+    },
+    "p160": {
+      "date": "2026-12-07",
+      "hash": "18a8b5a38e5d9befb8467a06c2267f4e5b62447d7102a22cbd37696e343bf400",
+      "facts": [
+        "goldsworthy-river-as-boundary",
+        "goldsworthy-rafts-most-likely"
+      ],
+      "covered": [
+        "hanno-sent-on-the-third-night",
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders",
+        "smoke-signal",
+        "gauls-caught-from-behind",
+        "boats-break-the-current",
+        "elephant-raft-of-earth",
+        "volcae-hold-the-far-bank"
+      ],
+      "note": "Endnotes 30: Polybius 3.42.1-4, Livy 21.24.2-5, 26.6-27.1, boundaries Caesar BG 2.17, 6.23 (not in library); 31: Polybius 3.42.5-43.12, Livy 21.27.2-28.4. Not written: that Hannibal crossed among the leading troops (Polybius 3.43 only says he formed the first division as it landed)"
+    },
+    "p161": {
+      "date": "2026-12-07",
+      "hash": "55012125ee32e233091c2527d45712fa3e15463e032f0d96e20a3e2daa7489b9",
+      "facts": [
+        "goldsworthy-scipio-learned-at-massilia"
+      ],
+      "covered": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy",
+        "celts-speak-to-the-army",
+        "magalus-and-the-boii",
+        "first-skirmish-at-the-rhone",
+        "scipio-lands-at-massalia",
+        "scipio-thinks-hannibal-far"
+      ],
+      "note": "Endnotes 32: Polybius 3.44.4, 45.6-12, Livy 21.28.5-12; 33: Polybius 3.44.3-13, Livy 21.29.1, 30.1-31.1; 34: Polybius 3.41.4-9, Livy 21.26.3-5. Not written: probable landfalls on the voyage, Scipio had most of his consular army (his reading, small)"
+    },
+    "p162": {
+      "date": "2026-12-07",
+      "hash": "4cadbb24cd9eb4ad1b9c8a01d3dd0c8039c8e692a7efedadaeee3c534b75d67e",
+      "facts": [
+        "goldsworthy-skirmish-claims",
+        "goldsworthy-scipio-could-not-follow",
+        "goldsworthy-spain-decision"
+      ],
+      "covered": [
+        "scipio-marches-to-fight",
+        "scipio-three-days-late",
+        "gnaeus-sent-to-iberia",
+        "scipio-waits-on-the-po"
+      ],
+      "note": "Endnote 35: Polybius 3.45.1-5, Livy 21.29.1-7"
+    },
+    "p166": {
+      "date": "2026-12-07",
+      "hash": "24228e1fbc2889e37f3abe5226e55091d67e537cf90da8c30c0d495711cffc0d",
+      "facts": [
+        "goldsworthy-vinegar-maybe-invented"
+      ],
+      "covered": [
+        "path-rebuilt",
+        "livy-fire-and-vinegar",
+        "third-day-to-the-plain",
+        "fifteen-days-over-the-alps",
+        "goldsworthy-fifteen-days-unclear"
+      ],
+      "note": "Endnotes 41: Polybius 3.54.5-55.9, Livy 21.36.1-37.6, vinegar 21.37.2-3, Polybius 9.12.1-20.10, Josephus BJ 3.271-81; 42: Polybius 3.56.3, 3.53.9. Not written: the comparison with Herakles (no ancient passage given)"
+    },
+    "p167": {
+      "date": "2026-12-07",
+      "hash": "5b8b5c8709baf0de36052a54b21ccd7ce25c75e2eda3cd24ffe6d23a7d644b19",
+      "facts": [
+        "goldsworthy-few-battle-losses",
+        "goldsworthy-no-garrisons-in-gaul",
+        "goldsworthy-accept-the-numbers"
+      ],
+      "covered": [
+        "army-reaches-italy",
+        "army-at-the-rhone",
+        "army-over-the-pyrenees"
+      ],
+      "note": "Endnote ch.7 1: Polybius 3.56.4, 3.60.5; garrisons idea Lazenby (1978) p.34 n.9 citing Picard; Hasdrubal 215 Livy 23.27.9 (not in library); Napoleon: Chandler (1966)"
+    },
+    "p168": {
+      "date": "2026-12-07",
+      "hash": "1eced72a81904404fb38642e0ac0dd13b60961e4e35983bb8af4d1d131a46be2",
+      "facts": [
+        "goldsworthy-spanish-forty-percent",
+        "goldsworthy-cavalry-cared-for",
+        "goldsworthy-taurini-near-turin",
+        "goldsworthy-taurini-town-food"
+      ],
+      "covered": [
+        "taurini-town-taken",
+        "army-recovers-at-the-foot",
+        "livy-taurini-first"
+      ],
+      "note": "Endnote ch.7 2: Polybius 3.60.8-10; Shean, Historia 45 (1996). Not written: Hannibal assumed Scipio had brought his army back (Polybius 3.61, which has no facts yet)"
+    },
+    "p169": {
+      "date": "2026-12-07",
+      "hash": "4296acce6734bdaf6c2002125974d4d0ea735f918402f0ae2fe898005384e0ea",
+      "facts": [
+        "goldsworthy-ticinus-bridge"
+      ],
+      "covered": [
+        "celts-held-back-by-rome"
+      ],
+      "note": "Endnotes ch.7 3: Polybius 3.61.1-12, Livy 21.39.3-10; 4: speeches and prisoner duels Polybius 3.62-63, Livy 21.40.1-44.9, citizenship 21.45.5-6, Rawlings (1996). Polybius 3.61-63 and Livy 21.39-45 have no facts yet: the duels of the Allobrogian prisoners (Polybius one pair by lot, Livy many pairs) wait for them"
+    },
+    "p170": {
+      "date": "2026-12-07",
+      "hash": "1ab5e9613d941b93499274e5f05ad675bfb3ed8288a046d98d1ef3a2b5371b41",
+      "facts": [],
+      "covered": [
+        "ticinus-cavalry-battle"
+      ],
+      "note": "No endnote on the page (note 5 falls on p171: Dio 56.32, Tacitus Ann. 6.35, Connolly on the saddle; 6: Polybius 3.64.1-65.11, 10.3.3-6, Livy 21.45.1-46.10). Not written yet: dispositions, the charge before the velites threw, the standing melee, the four-horned saddle; better read with p171 and Polybius 3.65"
     }
   }
 }

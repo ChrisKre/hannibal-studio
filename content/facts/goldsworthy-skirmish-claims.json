@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the losses given for the cavalry skirmish between the scouting parties near the Rhône would be exceptionally high for the forces involved, that both sides may have exaggerated what they inflicted, and that the Numidians may have withdrawn on purpose, being there to look rather than to fight",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p162"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The cavalry skirmish at the Rhône may have been smaller than its body count says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cb1b0787579dcd48890ab6f0befd5fd376522562afcb644d9d6c8ae0d997f295"
+  }
+}

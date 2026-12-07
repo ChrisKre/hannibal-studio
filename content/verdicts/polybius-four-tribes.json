@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-four-tribes",
+  "hash": "331ca90f7b844e2af7cf73bc8990777d73eaf3eae7760ed9f9fd0381a069be43",
+  "verdict": "supported",
+  "reason": "Polybius 3.35 [2]-[3] in the Greek names the four peoples 'μέχρι τῆς ... Πυρήνης' and has him take 'τινας πόλεις κατὰ κράτος', 'ταχέως μὲν καὶ παρʼ ἐλπίδα, μετὰ πολλῶν δὲ καὶ μεγάλων ἀγώνων ... πολλῆς καταφθορᾶς ἀνδρῶν'. That is some towns by storm, quickly and against expectation, but with hard fighting and heavy losses.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

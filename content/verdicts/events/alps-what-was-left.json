@@ -1,8 +1,8 @@
 {
   "event": "alps-what-was-left",
-  "hash": "194534bfa9708897a27188cb7f92dec675e38e58f763ecc5d0e3cb55496a495c",
+  "hash": "d41d367f9891fcf598c9fa96ab23b44ddc4131ab384ec14916468e615e2d1f04",
   "verdict": "supported",
-  "reason": "Paton/Greek 3.56 [3] have him descend into the plain of the Po after the fifteen days of crossing, and Livy 21.38 [1] gives the fifteenth day, so the place and day 15 are stated.",
+  "reason": "Polybius 3.56 [3] says he spent fifteen days crossing the Alps and came down 'εἰς τὰ περὶ τὸν Πάδον πεδία'. Livy 21.38 [1] has 'quinto decimo die Alpibus superatis'. Place and day 15 are stated.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

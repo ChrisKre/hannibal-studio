@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the army had shrunk by some 20,000 men by the time it entered Gaul, beyond the detachments the sources mention; some fell north of the Ebro, but most were probably stragglers and deserters, perhaps recently raised troops without the will or stamina for the long marches",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p159"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Most of the men Hannibal lost before the Rhône probably walked away rather than fell",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "772f2a46085a9c5f759a6339a484c7e793d0646c84d02e9c0bee33a7da9906e1"
+  }
+}

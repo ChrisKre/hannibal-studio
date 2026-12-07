@@ -1,0 +1,40 @@
+{
+  "document": "polybius-shuckburgh",
+  "passages": {
+    "3.57": {
+      "date": "2026-12-07",
+      "hash": "9db9915d6c007f3fadc6a2038ea260c42c2986f14c14b950d57105d632f4c3c4",
+      "facts": [],
+      "covered": [],
+      "note": "Digression on what belongs in history (geography of the far west); nothing about the war. Greek 3.57 read"
+    },
+    "3.58": {
+      "date": "2026-12-07",
+      "hash": "1eb94431341c48fa357e2ed0383b5107c44ef9dff1f8be8ab59885a122f5ec3a",
+      "facts": [],
+      "covered": [],
+      "note": "Digression continued: why earlier writers erred about remote lands. Greek 3.58 read"
+    },
+    "3.59": {
+      "date": "2026-12-07",
+      "hash": "3d5bbfd25cc794885d336063305615e5882005c31251f361b03337594352a732",
+      "facts": [
+        "polybius-travels-west"
+      ],
+      "covered": [],
+      "note": "Polybius on his own travels (with the Greek)"
+    },
+    "3.60": {
+      "date": "2026-12-07",
+      "hash": "ca8fb22f980d0fd45c4be416ef419e4d66720efa82d6008dc2810485c0b18520",
+      "facts": [],
+      "covered": [
+        "army-recovers-at-the-foot",
+        "army-at-the-rhone",
+        "taurini-town-taken",
+        "celts-held-back-by-rome"
+      ],
+      "note": "All of it already written from Shuckburgh and the Greek"
+    }
+  }
+}

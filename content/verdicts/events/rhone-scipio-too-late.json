@@ -1,8 +1,8 @@
 {
   "event": "rhone-scipio-too-late",
-  "hash": "80a8bc577462c9a55d426348680f66f30f56113b146a7504dbb6c579c967599b",
+  "hash": "bb0a5cc3fb7555656252b2eba0413205375d944efbb880c54d32ea7647056c00",
   "verdict": "supported",
-  "reason": "Polybius Greek 3.49 [1] says Scipio reached the crossing three days after the Carthaginians left (ἡμέραις ὕστερον τρισὶ). Livy 21.32 [1] says about three days (triduo fere), at the enemy camp. Days 3-4 cover counting Hannibal's departure as day 0 or day 1. The passages do not say which day the 'rhone' clock starts from; this assumes it counts from the departure.",
+  "reason": "Polybius 3.49 [1] has Scipio reach the crossing 'ἡμέραις ὕστερον τρισὶ τῆς ἀναζυγῆς', and Livy 21.32 [1] says 'triduo fere post'. Counting from Hannibal's departure, that gives day 3 or 4 depending on inclusive counting, inside the span. This assumes the 'rhone' clock starts at that departure; the packet does not define day 1.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

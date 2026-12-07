@@ -1,8 +1,8 @@
 {
   "event": "rhone-elephants-cross",
-  "hash": "04192f44c7880c563bdb30c1c8b41034c74c8e75956c1033d4f9b785bbe27473",
+  "hash": "c8b27eafdb1bc3482f24e2bf0ed4634321864fbc4dbdc5f65ced6d9aefc5cf13",
   "verdict": "supported",
-  "reason": "3.46[1]-[6] describes earth-covered rafts at the place where the army entered the river; 3.42[11] ties the elephants to the forces Hannibal kept with him at that crossing. Livy 21.28[7] agrees.",
+  "reason": "Polybius 3.42 [1] places the crossing 'κατὰ τὴν ἁπλῆν ῥύσιν, σχεδὸν ἡμερῶν τεττάρων ὁδὸν ... τῆς θαλάττης', and [11] names the elephants as the difficulty there. Polybius 3.46 [6] and Livy 21.28 [7] describe the earth-covered rafts. No time is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

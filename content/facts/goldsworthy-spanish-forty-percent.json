@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy notes that only 40 per cent of the infantry that reached Italy were Spanish, though Spaniards had probably formed the great majority of the army mustered at New Carthage that spring",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p168"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The Spaniards who set out in their thousands were a minority by the time the army reached Italy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d7aa3c453a94e943bef0ed9b7158a865461fc4c3665a198c4aacdbcfec005e20"
+  }
+}

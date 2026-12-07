@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks Scipio most probably learned only at Massilia that Hannibal had crossed the Pyrenees, since only reports of his crossing of the Ebro seem to have reached Italy, and that the news changed his plan at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p161"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Rome’s consul probably sailed for Spain not knowing that Hannibal had already crossed the Pyrenees",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b62188bb10b9cc3a93214245717b7bea0a9d5c43222987478fedbf8557486b5e"
+  }
+}

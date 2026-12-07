@@ -1,8 +1,8 @@
 {
   "event": "rhone-scipio-lands",
-  "hash": "8bd67923476e4983fb191e522e6ae768f5de33b4bd8609382041ef9411cea852",
+  "hash": "75b05bfaa823be4169a52a537ae48e32eb492d8420a9d8fe080cb1eaaffbb2cb",
   "verdict": "supported",
-  "reason": "Polybius 3.41 [5]-[6] gives the 'first mouth', called the Massaliote, and the disembarkation. Livy 21.26 [4] gives 'proximum ostium Rhodani'. No time is claimed.",
+  "reason": "Polybius 3.41 [5]-[6] has Scipio anchor 'πρὸς τὸ πρῶτον στόμα τοῦ Ῥοδανοῦ, τὸ Μασσαλιωτικὸν' and land his troops. Livy 21.26 [4] has him camp 'ad proximum ostium Rhodani'.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

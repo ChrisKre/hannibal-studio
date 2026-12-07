@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy suggests the Gauls on the far bank may have hoped a show of force and the width of the river would deter Hannibal, since many tribes seem to have used natural boundaries to mark where they would defend their land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p160"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "For the Gauls, the river itself may have been the warning",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a846094b566ff11e35c138af14342789ec40c761939b1b01a6e54f2a6ddf2a8d"
+  }
+}

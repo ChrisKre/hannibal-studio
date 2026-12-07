@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says there is no good evidence for the idea that Hannibal left large detachments behind to hold Gaul and keep a supply route open from Spain: the sources never mention such garrisons, and nothing he did later suggests he expected constant contact with Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p167"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Hannibal did not leave a road home behind him",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3722b42fdf8e2d4392899a74d15742bef966e7cb76488488afeccf7992d5cd7e"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "rhone-volcae-hold-far-bank",
-  "hash": "0393d69afaf896e90f74cef02cfe4fc9da801bd37dc310e7f7ee102a7958ac27",
+  "hash": "59064d8be6ebd985af15f07a72a0bccefc984199289fbdf1510a3278865d2b74",
   "verdict": "supported",
-  "reason": "Livy 21.26[6]: the Volcae brought their people across and held the far bank in arms. Greek 3.42[4] puts a multitude of barbarians on the far side at the crossing.",
+  "reason": "Polybius 3.42 [1] and [4] place a host of barbarians on the far bank at the crossing where the river runs in one stream, four days from the sea. Livy 21.26 [6] names them as the Volcae holding 'ulteriorem ripam armis'.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

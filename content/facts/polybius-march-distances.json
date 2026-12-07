@@ -1,0 +1,49 @@
+{
+  "claim": "Polybius gives the stages of the march in stades: 2,600 from New Carthage to the Ebro, 1,600 from there to Emporium, a further stage of about 600 whose end the Greek text does not name, about 1,600 to the crossing of the Rhône, 1,400 up the river to the start of the climb into the Alps, and about 1,200 over the passes to the plains of the Po, about 9,000 in all; he says the Romans had by then measured the road and marked it every eight stades",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-39",
+      "words": "ἐπὶ μὲν τὸν Ἴβηρα ποταμὸν ἑξακόσιοι στάδιοι πρὸς δισχιλίοις"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "ἀπὸ δὲ τούτου πάλιν εἰς Ἐμπόριον χίλιοι σὺν ἑξακοσίοις, ἀπὸ δʼ Ἐμπορίου πόλεως εἰς περὶ ἑξακοσίους"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "ἐπὶ τὴν τοῦ Ῥοδανοῦ διάβασιν περὶ χιλίους ἑξακοσίους"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "βεβημάτισται καὶ σεσημείωται κατὰ σταδίους ὀκτὼ διὰ Ῥωμαίων"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "ἕως πρὸς τὴν ἀναβολὴν τῶν Ἄλπεων τὴν εἰς Ἰταλίαν χίλιοι τετρακόσιοι"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "λοιπαὶ δʼ αἱ τῶν Ἄλπεων ὑπερβολαί, περὶ χιλίους διακοσίους"
+    },
+    {
+      "source": "polybius-greek-3-39",
+      "words": "σταδίους περὶ ἐννακισχιλίους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-39",
+      "words": "two thousand six hundred from thence to the Iber; and from that river to Emporium again sixteen hundred"
+    },
+    {
+      "source": "polybius-shuckburgh-3-39",
+      "words": "fourteen hundred stades, before reaching the foot of the pass over the Alps into Italy. The pass itself was about twelve hundred stades"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Only with the stage of about 600 stades, whose end is missing from the Greek, do the stages add up to Polybius's 9,000; Shuckburgh's translation leaves that stage out",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "91e8fd4c57f164d1e7df58e6bf7445305ace4ef8a62f7f75345cdfa30135642e"
+  }
+}

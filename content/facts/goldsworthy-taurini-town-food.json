@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that the army probably carried no real food reserves out of the mountains, that the massacre at the Taurini's hill town was a calculated show of ruthlessness to overawe the tribes, and that its winter stores of food were seized for the army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p168"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The Taurini’s town fed an army that came out of the mountains with no food to spare",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4765cf79ee5f097d05694d2ebce89f06f5f6941adf2fc97dc9d3bd71532047fb"
+  }
+}

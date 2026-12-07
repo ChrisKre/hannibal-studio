@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Scipio bridged the Ticinus with a roadway across moored boats, probably somewhere near modern Pavia",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p169"
+    }
+  ],
+  "when": "November 218 BC",
+  "hook": "A bridge of boats took the Romans over the Ticinus, near today's Pavia",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "25745262e5eb6b628638880c54a66731d269dca62fa6cb7010ec08450de62d55"
+  }
+}

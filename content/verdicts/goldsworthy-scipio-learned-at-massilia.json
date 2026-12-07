@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-scipio-learned-at-massilia",
+  "hash": "a8a048bb97acf1f092afee06ea9e5ee6c480833883a8b7fc34ee272b2a0f95a4",
+  "verdict": "supported",
+  "reason": "p161 says Scipio set out to meet Hannibal in Spain. It says he most probably learned of the Pyrenees crossing only at Massilia, because only reports of the Ebro crossing seem to have reached Italy, and that the news changed his plan at once. Both claim and hook are covered.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

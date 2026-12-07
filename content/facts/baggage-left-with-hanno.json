@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Hannibal left with Hanno the baggage of the troops marching with him, and led the rest over the Pyrenees without it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-35",
+      "words": "τὰς ἀποσκευὰς ἀπέλιπε τούτῳ τῶν αὐτῷ συνεξορμώντων"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "τὴν δὲ λοιπὴν στρατιὰν ἀναλαβὼν εὔζωνον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "to whom also he entrusted the heavy baggage of the troops that were to accompany himself"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The army that marched on to Italy travelled light",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "13a2d6a890e2f5d87d43fde69b202247580fa46c096c893e4bebe5e2605a49fd"
+  }
+}

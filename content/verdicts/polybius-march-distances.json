@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-march-distances",
+  "hash": "5f97c92aba40abedaa98e46d076e256a727d66baf48a522129e70bf12dd712c7",
+  "verdict": "supported",
+  "reason": "The Greek of 3.39 [6]-[11] gives the stages in stades: 2,600, then 1,600, then 'ἀπὸ δʼ Ἐμπορίου πόλεως εἰς περὶ ἑξακοσίους' with no destination named, then about 1,600, 1,400 and about 1,200, about 9,000 in all. [8] says the Romans have now measured the road and marked it every eight stades. The stages add up to 9,000 only with the 600 (8,400 without it), and Shuckburgh goes straight from Emporium to the Rhône, so the hook holds.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

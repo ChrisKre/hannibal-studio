@@ -1,0 +1,27 @@
+{
+  "claim": "Livy names the peoples Hannibal subdued beyond the Ebro as the Ilergetes, the Bargusii, the Ausetani and Lacetania at the foot of the Pyrenees, where Polybius names the Ilurgetes, Bargusii, Aerenosii and Andosini",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-23",
+      "words": "Ilergetes inde Bargusiosque et Ausetanos et Lacetaniam, quae subiecta Pyrenaeis montibus est, subegit"
+    },
+    {
+      "source": "livy-foster-21-23",
+      "words": "He now subdued the Ilergetes, and the Bargusii and Ausetani, and also Lacetania, which lies at the foot of the Pyrenees"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "τοὺς Αἰρηνοσίους καὶ τοὺς Ἀνδοσίνους"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The two writers agree on two of the peoples and differ on the other two",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-four-tribes"
+  ],
+  "compared": {
+    "hash": "b3f2944779e225c1ca06bbee55a7f87a42393325f26cae9416f1dbca2179bcb8"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "ticinus-cavalry-fight",
-  "hash": "24dcdfe1b2e5f6c5b941828484608ac7b05d9d34020137f0d3e9644366b6ca1d",
+  "hash": "219d6cec709a07073feb330bcb8b711c3405f28aa92d77df4d28af6f0b9e9af1",
   "verdict": "supported",
-  "reason": "Polybius 3.65 has both armies along the river Padus, and 10.3 says the fight was 'near the Padus'. The date of Nov-Dec 218 is marked guessed and is not contradicted.",
+  "reason": "Polybius 3.65 has both armies march along the Padus before the cavalry battle, and 10.3 says the father fought the cavalry engagement 'near the Padus', with the son's rescue. The guessed November–December 218 does not conflict with Goldsworthy p169, which dates the Ticinus battle to November 218.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

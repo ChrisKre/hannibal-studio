@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that because it was late summer, with the harvest due or gathered on the army's way, Hannibal could carry less food and live off the land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p159"
+    }
+  ],
+  "when": "late summer 218 BC",
+  "hook": "The timing of the march let the army eat the harvest along its way",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1de9a8c8bc08cee0108f71b86c883ab1d15719e5c97024a2fa0f17e9ca346891"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Hannibal lost more than half his army in a few months, that only a small minority of these losses fell in battle, and that most were probably deserters or young recruits who could not keep up",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p167"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The march, not the enemy, emptied Hannibal's ranks",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1f318c4de7dd718a9ef9beda4cf98cf7ead30b9f3111c1a6964428711125a76b"
+  }
+}

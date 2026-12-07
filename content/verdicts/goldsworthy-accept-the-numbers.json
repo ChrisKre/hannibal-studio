@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-accept-the-numbers",
+  "hash": "91e965fd38c58443c7a44275e63c7dd0df572882af69c361c4a2df8faca636b7",
+  "verdict": "supported",
+  "reason": "p167 gives every part. It says the large figures for the earlier phases may be exaggerated and that Polybius does not seem to rest them on the Lacinian inscription, which he treats as the authority elsewhere. It also says all the sources were convinced the losses before Italy were substantial, so they are probably best accepted. The hook's contrast between the earlier figures and the inscription-backed count follows from the page's wording.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}
