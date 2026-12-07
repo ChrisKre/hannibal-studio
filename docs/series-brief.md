@@ -7,7 +7,7 @@
 | | | Whose |
 |---|---|---|
 | Promise | Entertaining and true: every sentence can be traced to a source, or is openly marked as a guess | Owner ([vision](vision.md)) |
-| Language and form | German narration over animated painted campaign maps | Owner |
+| Language and form | German narration over animated painted campaign maps; scripts are written in German (7 Dec) | Owner |
 | Focus | **Battles and strategy**: why a commander chose a route, a ground, a moment, and what it cost | Owner (7 Dec); the second half of the line is a proposal |
 | Length | About 20 minutes an episode; later 20 to 40, once his review time per minute is measured | Owner (7 Dec) |
 | Series | The whole war in about 30 episodes, from Hannibal's oath to his death, with threads and callbacks between episodes | Owner (7 Dec) |
@@ -41,4 +41,16 @@
 
 *Proposal.* Calm, clear and a little dry, like someone who knows the ground and respects the viewer. Explaining is the default; dramatic where a choice is made or a battle turns ([tones](storytelling.md#tones)). Short spoken sentences, no modern slang, no "epic". Humour only where the sources are absurd by themselves.
 
-**A paragraph in the owner's words** belongs here, as the best guide to the voice ([storytelling](storytelling.md#tones)). *Open: waiting for the owner.*
+**The owner's voice sample** (7 Dec 2026, his own words, in English): the best guide to the voice ([storytelling](storytelling.md#tones)). Scripts are written in **German** (owner, 7 Dec); the sample guides the style, not the language. Its facts are not checked here: the scripts still rest on facts.
+
+> It is the autumn of 218 BC. Having survived the brutal march across the Alps, Hannibal's exhausted army descends into the Po Valley, but the Carthaginian general knows that survival alone will not win him allies. Outnumbered and deep in hostile territory, he must quickly prove to the watching Gallic tribes that Rome is not invincible. Across the plain, Consul Publius Cornelius Scipio marches west to intercept the invaders, eager to crush the Carthaginian threat before it can gain momentum. As scouting parties from both sides collide in the dust along the Ticinus River, the stage is set for the first clash on Italian soil—a battle that will test Roman resolve and reveal the tactical brilliance of Rome's greatest enemy.
+
+*Owner.* What the sample shows, in his words:
+
+| Trait | What it means for a script |
+|---|---|
+| **Present-tense immediacy** | The historical present ("descends", "marches", "collide"): in German "Das Heer steht an der Rhône", not "stand" |
+| **Strategic framing** | The stakes, the morale and the ground first, then the zoom into the tactical clash |
+| **Measured, dramatic cadence** | Crisp, factual telling, with a narrative hook at the end of a beat |
+
+*Proposal, where the sample meets the [evidence rules](evidence.md):* thoughts and feelings ("knows", "eager to crush", "exhausted") and words like "brutal" or "dust" are claims: a script writes them only with a fact, names the writer who says them, or leaves them out. A hook is a question, or the next danger the facts name, never an outcome the facts do not give.

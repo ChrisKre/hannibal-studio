@@ -1,7 +1,7 @@
 {
   "number": 4,
   "title": "Über Rhône und Alpen",
-  "status": "outline",
+  "status": "draft",
   "span": {
     "from": "218",
     "to": "218"
@@ -114,7 +114,11 @@
         },
         {
           "ask": "Where was the Roman consul, and did he know?",
-          "missing": "Polybius 3.41, Livy 21.26 (#135)"
+          "missing": "His name and office: the passages behind these facts say only Publius (Polybius 3.41) or P. Cornelius (Livy 21.26), so the script cannot yet say 'Konsul Scipio'. Needs a fact naming Publius Cornelius Scipio as consul of 218 (e.g. Livy 21.17, Polybius 3.40) (#150)",
+          "facts": [
+            "scipio-lands-at-massalia",
+            "scipio-thinks-hannibal-far"
+          ]
         }
       ]
     },
@@ -149,7 +153,16 @@
         },
         {
           "ask": "How long did Hannibal wait, how was the signal given, and when?",
-          "missing": "Polybius 3.42-43, Livy 21.27-28 (#135)"
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders",
+            "smoke-signal",
+            "shouting-on-both-banks"
+          ]
+        },
+        {
+          "ask": "Did the rest of the army get across, and where did it camp, before the elephants? (the pilot's last beat could only say the elephants were still to come)",
+          "missing": "Polybius 3.43.12 and 3.44.1, Livy 21.28.5 (#150)"
         }
       ]
     },
@@ -555,7 +568,8 @@
     }
   ],
   "gaps": [
-    "Scipio at Massalia, Hanno's night march and signal, the speech before the Alps (Polybius 3.41-44, Livy 21.26-30): #135",
+    "The speech before the Alps (Polybius 3.44, Livy 21.29-30): #135. Scipio at Massalia, Hanno's night march and the signal are now facts",
+    "For the Rhône pilot script: Scipio's name and office at the Rhône; the rest of the army across and its camp (Polybius 3.43.12, 3.44.1; Livy 21.28.5); a time for the crossing (every Rhône event has no time yet): #150",
     "Why the Alps, Hannibal's preparation, and Polybius on the pass himself (Polybius 3.34, 3.47-48; Livy 21.31): #129",
     "Army strength at the Rhône and the losses (Polybius 3.56, 3.60; Livy 21.38): #130",
     "Which pass, Livy's route, modern candidates; the town of the first ambush (Hoyos, after gate #86/#87): #131",
@@ -636,5 +650,6 @@
       "view-of-italy",
       "volcae-hold-the-far-bank"
     ]
-  }
+  },
+  "script": "rhone-uebergang"
 }
