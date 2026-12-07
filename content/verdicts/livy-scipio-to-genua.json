@@ -1,0 +1,9 @@
+{
+  "fact": "livy-scipio-to-genua",
+  "hash": "9cdda447e90c90da0fabdd40d8337402944ff95da3b63f6898bfc5b1e79e153a",
+  "verdict": "supported",
+  "reason": "Livy 21.32.3-5: Scipio sends Gnaeus to Spain 'cum maxima parte copiarum' and himself 'cum admodum exiguis copiis Genuam repetit', meaning to defend Italy with the army around the Po. The Latin verb is 'repetit' (went back), not 'sailed', but 21.32.2 has him go back to the sea and his ships, so sailing follows.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

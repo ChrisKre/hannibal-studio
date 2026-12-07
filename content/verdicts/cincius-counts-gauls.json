@@ -1,0 +1,8 @@
+{
+  "fact": "cincius-counts-gauls",
+  "hash": "2da98b2f85f5a91ca002c7f4aa884259e1dad32b119b648d2e1c55a753aad6c0",
+  "verdict": "supported",
+  "reason": "Livy 21.38 [3]-[4] says Cincius would be the weightiest authority but confuses the count by adding Gauls and Ligurians, giving 80,000 foot and 10,000 horse. Livy says it is more likely they joined in Italy.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

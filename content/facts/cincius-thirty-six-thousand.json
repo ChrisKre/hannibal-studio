@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Lucius Cincius Alimentus, who writes that he was a prisoner of Hannibal, said he heard from Hannibal himself that after crossing the Rhône he lost 36,000 men and a great number of horses and other animals",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-38",
+      "words": "L. Cincius Alimentus, qui captum se ab Hannibale scribit"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "ex ipso autem audisse Hannibale, postquam Rhodanum transient, triginta sex milia hominum ingentemque numerum equorum et aliorum iumentorum amisisse"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "he had learned from Hannibal's own lips that after crossing the Rhone he lost thirty-six thousand men"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "army-at-the-rhone"
+  ],
+  "hook": "A Roman who says he heard the number from Hannibal himself",
+  "compared": {
+    "hash": "28eecdf79ce35a82c3aba340e611d694123740d4598a506a4a11f196b149f97e"
+  }
+}

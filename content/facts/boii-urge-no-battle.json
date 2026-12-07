@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hannibal was unsure whether to march on to Italy or fight the first Roman army in his way, and the Boian envoys with their chief Magalus turned him from it: they urged him to keep his strength whole and attack Italy first",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-29",
+      "words": "Hannibalem incertum utrum coeptum in Italiam intenderet iter an cum eo qui primus se optulisset Romanus exercitus manus consereret, avertit a praesenti certamine Boiorum legatorum regulique Magali adventus"
+    },
+    {
+      "source": "livy-latin-21-29",
+      "words": "integro bello nusquam ante libatis viribus Italiam adgrediendam censent"
+    },
+    {
+      "source": "livy-foster-21-29",
+      "words": "urged him to avoid a battle and to keep his forces whole and unimpaired for the invasion of Italy"
+    }
+  ],
+  "status": "compared",
+  "hook": "Fight the Roman army at the Rhône, or keep his strength whole for Italy",
+  "compared": {
+    "hash": "d7da47ab72ee866d78f3f8ff0591c040d5b6a1a29dff19f6aa0540f2531f50cb"
+  }
+}

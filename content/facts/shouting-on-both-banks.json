@@ -1,0 +1,26 @@
+{
+  "claim": "As the boats crossed, the rowers shouted as they raced each other against the current, Hannibal's men on the near bank cheered them on, and the Gauls on the far bank sang war songs and challenged them (Livy: clashing their shields above their heads)",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-43",
+      "words": "τῶν ἐν τοῖς πλοίοις ἁμιλλωμένων μὲν πρὸς ἀλλήλους μετὰ κραυγῆς"
+    },
+    {
+      "source": "polybius-greek-3-43",
+      "words": "τῶν μὲν ἰδίων συναγωνιώντων καὶ παρακολουθούντων μετὰ κραυγῆς, τῶν δὲ κατὰ πρόσωπον βαρβάρων παιανιζόντων καὶ προκαλουμένων τὸν κίνδυνον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-43",
+      "words": "Cheer after cheer rose from the men who were working the boats"
+    },
+    {
+      "source": "livy-foster-21-28",
+      "words": "clashing their shields together above their heads"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "e634ebd5f30e2722a5f262edc7a2ba96048abba8e37d3aa06648a518b6b81c85"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius gives fifteen days for the crossing of the Alps, but his own stages of it, nine days to the summit, two days there, one day and then three days to make the broken path passable, and three days from there to the plain, add up to more than fifteen; he does not say from where the fifteen days are counted",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-paton-3-53",
+      "words": "After an ascent of nine days Hannibal reached the summit"
+    },
+    {
+      "source": "polybius-paton-3-53",
+      "words": "remained for two days"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "In one day he had made a passage sufficiently wide for the pack-train and horses"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "in three days he managed to get the elephants across"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "in three days' march from the precipice just described reached flat country"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "he had spent fifteen days in crossing the Alps"
+    }
+  ],
+  "status": "compared",
+  "hook": "The day counter on screen cannot simply run from 1 to 15",
+  "compared": {
+    "hash": "624298ea6337b4436169ee5a6bc52a26ee9dba4d92b49a8886f22b690b8db35b"
+  }
+}

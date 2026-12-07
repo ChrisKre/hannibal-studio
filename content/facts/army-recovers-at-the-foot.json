@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says Hannibal camped at the foot of the Alps and first rested his army, worn out by the climb and descent and by hunger and neglect; food for so many could not be carried over such country and much was lost with the pack-animals, and the survivors looked almost like wild beasts; he restored men and horses",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-60",
+      "words": "καταστρατοπεδεύσας ὑπʼ αὐτὴν τὴν παρώρειαν τῶν Ἄλπεων τὰς μὲν ἀρχὰς ἀνελάμβανε τὰς δυνάμεις"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "τῇ τῶν ἐπιτηδείων σπάνει καὶ ταῖς τῶν σωμάτων ἀθεραπευσίαις κακῶς ἀπήλλαττε"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "ἅμα τῇ τῶν ὑποζυγίων καταφθορᾷ καὶ τούτων τὰ πλεῖστα συναπώλλυτο"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "οἷον ἀποτεθηριωμένοι πάντες ἦσαν"
+    },
+    {
+      "source": "polybius-greek-3-60",
+      "words": "ἀνεκτᾶτο καὶ τὰς ψυχὰς ἅμα καὶ τὰ σώματα τῶν ἀνδρῶν, ὁμοίως δὲ καὶ τῶν ἵππων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-60",
+      "words": "become almost savage in look and general appearance"
+    }
+  ],
+  "status": "compared",
+  "hook": "The army that reached Italy was starved and worn out, and had to recover before it could fight",
+  "compared": {
+    "hash": "8e73097321fb3b5f72949b2086a07115547e2204b7aa1f11b4ebdf50406281ad"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "claim": "Livy reports that after the cavalry fight and the Boian envoys, Hannibal resolved to go on to Italy and addressed the army, scolding and encouraging: the Alps were only high mountains, lived in and farmed, passable for armies; the envoys had not crossed them on wings, and the Gauls' ancestors had crossed them with wives and children",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-30",
+      "words": "postquam ipsi sententia stetit pergere ire atque Italiam petere, advocata contione varie militum versat animos castigando adhortandoque"
+    },
+    {
+      "source": "livy-latin-21-30",
+      "words": "quid Alpes aliud esse credentes quam montium altitudines"
+    },
+    {
+      "source": "livy-latin-21-30",
+      "words": "Alpes quidem habitari coli gignere atque alere animantes; pervias fauces esse exercitibus"
+    },
+    {
+      "source": "livy-latin-21-30",
+      "words": "eos ipsos quos cernant legatos non pinnis sublime elatos Alpes transgressos"
+    },
+    {
+      "source": "livy-latin-21-30",
+      "words": "has ipsas Alpes ingentibus saepe agminibus cum liberis ac coniugibus migrantium modo tuto transmisisse"
+    },
+    {
+      "source": "livy-latin-21-29",
+      "words": "ut re ita gesta ad utrumque ducem sui redierunt"
+    },
+    {
+      "source": "livy-foster-21-30",
+      "words": "What else did they think that the Alps were but high mountains?"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "polybius-speech-at-the-rhone"
+  ],
+  "hook": "Livy's Hannibal answers the men's fear of the mountains",
+  "compared": {
+    "hash": "98280706eefdd482d4e65c6bea35c586de245fc186df429808827bafafbc8528"
+  }
+}

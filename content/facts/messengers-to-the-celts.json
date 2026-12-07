@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that before setting out Hannibal had found out how rich and populous the land under the Alps and along the Po was, how warlike its people, and above all how hostile to Rome since the last war, and sent messengers to the Celtic chiefs south of the Alps and in the Alps themselves, believing he could fight Rome in Italy only if he got through to them and had the Celts as allies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-34",
+      "words": "σαφῶς γὰρ ἐξητάκει καὶ τὴν ἀρετὴν τῆς ὑπὸ τὰς Ἄλπεις καὶ περὶ τὸν Πάδον ποταμὸν χώρας καὶ τὸ πλῆθος τῶν κατοικούντων αὐτήν, ἔτι δὲ τὴν πρὸς τοὺς πολέμους τῶν ἀνδρῶν τόλμαν"
+    },
+    {
+      "source": "polybius-greek-3-34",
+      "words": "τὴν ὑπάρχουσαν δυσμένειαν αὐτοῖς ἐκ τοῦ προγεγονότος πολέμου πρὸς Ῥωμαίους"
+    },
+    {
+      "source": "polybius-greek-3-34",
+      "words": "διαπεμπόμενος ἐπιμελῶς πρὸς τοὺς δυνάστας τῶν Κελτῶν καὶ τοὺς ἐπὶ τάδε καὶ τοὺς ἐν αὐταῖς ταῖς Ἄλπεσιν ἐνοικοῦντας"
+    },
+    {
+      "source": "polybius-greek-3-34",
+      "words": "μόνως ἂν ὑπολαμβάνων ἐν Ἰταλίᾳ συστήσασθαι τὸν πρὸς Ῥωμαίους πόλεμον, εἰ δυνηθείη διαπεράσας τὰς πρὸ τοῦ δυσχωρίας εἰς τοὺς προειρημένους ἀφικέσθαι τόπους καὶ συνεργοῖς καὶ συμμάχοις χρήσασθαι Κελτοῖς"
+    },
+    {
+      "source": "polybius-shuckburgh-3-34",
+      "words": "their hostile feelings to Rome derived from the previous war"
+    }
+  ],
+  "status": "compared",
+  "hook": "The plan was never just 'cross the mountains': it was to find an army of allies on the other side",
+  "compared": {
+    "hash": "d33a9d738f53c90aa30bab54770a70c068fbebcad3a843430ba6e949a9b784a9"
+  }
+}

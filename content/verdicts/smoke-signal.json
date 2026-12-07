@@ -1,0 +1,9 @@
+{
+  "fact": "smoke-signal",
+  "hash": "cbade23c1d4208013836231bc7e97bc2791a66483f861faa3e89ef5bd4f6a83f",
+  "verdict": "supported",
+  "reason": "Polybius 3.43.1: on the fifth night the advance party set off along the river from the far side 'ὑπὸ τὴν ἑωθινὴν'. 3.43.6: Hannibal saw them near by the smoke 'κατὰ τὸ συντεταγμένον' and ordered all aboard. Livy 21.27.7: on the day after their rest they signalled with smoke 'ex loco edito' that they were not far off, and Hannibal gave the signal to cross.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

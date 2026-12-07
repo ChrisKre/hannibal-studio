@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the Allobroges Hannibal did not go straight towards the Alps but turned left into the Tricastini, then along the edge of the Vocontii to the Tricorii, by an easy road, as far as the river Druentia, which he crossed swollen by rain",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-21-31",
+      "words": "non recta regione iter instituit sed ad laevam in Tricastinos flexit; inde per extremam oram Vocontiorum agri tendit in Tricorios, haud usquam impedita via priusquam ad Druentiam flumen pervenit"
+    },
+    {
+      "source": "livy-latin-21-31",
+      "words": "tum forte imbribus auctus"
+    },
+    {
+      "source": "livy-foster-21-31",
+      "words": "he turned to the left, to the country of the Tricastini"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy names peoples and a river on the way to the Alps",
+  "compared": {
+    "hash": "7904fa7907c83cc9fe12675323ae1cbd29611f48c611948e3624a7794c26bb33"
+  }
+}

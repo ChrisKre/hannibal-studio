@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says Hanno set out in the first watch of the night with part of the army, mostly Spaniards, ordered to go one day's march upstream, cross as secretly as he could and fall on the enemy from behind; the Spaniards put their clothes into skins, laid their shields on top and swam over lying on them, and after crossing the force rested one day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-27",
+      "words": "vigilia prima noctis cum parte copiarum, maxime Hispanis, adverso flumine ire iter unius diei iubet"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "quam occultissime traiecto amni circumducere agmen, ut, cum opus facto sit, adoriatur ab tergo hostes"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "in utres vestimentis coniectis ipsi caetris superpositis incubantes flumen tranavere"
+    },
+    {
+      "source": "livy-latin-21-27",
+      "words": "quiete unius diei reficitur"
+    },
+    {
+      "source": "livy-foster-21-27",
+      "words": "with a part of the troops, chiefly Spaniards"
+    },
+    {
+      "source": "livy-foster-21-27",
+      "words": "stuffed their clothes into skins, and placing their bucklers on top of these"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy tells how the Spaniards crossed: swimming, lying on their shields",
+  "compared": {
+    "hash": "4c9b57d43158617f36fddb4b9e9da20acbb5d621fd5a299e43654fbcff6f0457"
+  }
+}

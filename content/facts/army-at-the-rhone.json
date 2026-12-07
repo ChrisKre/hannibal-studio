@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says Hannibal set out from the crossing of the Rhône with about 38,000 foot and more than 8,000 horse, and lost nearly half his force in the passes",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-60",
+      "words": "ὁρμήσας ἀπὸ τῆς τοῦ Ῥοδανοῦ διαβάσεως, πεζοὺς μὲν εἰς ὀκτακισχιλίους καὶ τρισμυρίους ἔχων ἱππεῖς δὲ πλείους ὀκτακισχιλίων, σχεδόν που τὴν ἡμίσειαν τῆς δυνάμεως, καθάπερ ἐπάνω προεῖπον, ἐν ταῖς ὑπερβολαῖς διέφθειρεν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-60",
+      "words": "when Hannibal crossed the Rhone, he had thirty-eight thousand infantry, and more than eight thousand cavalry, he lost nearly half in the pass"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "twelve thousand African and eight thousand Iberian foot, and not more than six thousand horse"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "cincius-thirty-six-thousand"
+  ],
+  "hook": "With his own figures for the arrival (20,000 foot, 6,000 horse) Polybius's 'nearly half' is about 20,000 men",
+  "compared": {
+    "hash": "ea4bd5ac94f27461866e22ff3557c523b86e27b0c98532b65526528321173f49"
+  }
+}

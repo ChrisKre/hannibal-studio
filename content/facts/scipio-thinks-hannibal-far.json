@@ -1,0 +1,47 @@
+{
+  "claim": "Scipio believed Hannibal was still far away, and when told he was at the Rhône he partly disbelieved it because of the speed of the march; he sent 300 picked horsemen with Celtic mercenaries of Massalia (Livy: Massaliot guides and Gallic auxiliaries) to find out",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-41",
+      "words": "πεπεισμένος δʼ ἔτι μακρὰν ἀπέχειν αὐτὸν"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "τὰ μὲν ἀπιστῶν διὰ τὸ τάχος τῆς παρουσίας"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "τριακοσίους δὲ τῶν ἱππέων ἐξαπέστειλε τοὺς ἀνδρωδεστάτους"
+    },
+    {
+      "source": "polybius-greek-3-41",
+      "words": "Κελτούς, οἳ παρὰ τοῖς Μασσαλιώταις ἐτύγχανον μισθοφοροῦντες"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "he felt sure that he was still a long way off"
+    },
+    {
+      "source": "polybius-shuckburgh-3-41",
+      "words": "Publius was at first incredulous of the fact, because of the rapidity of the advance"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "vixdum satis credens Hannibalem superasse Pyrenaeos montes"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "trecentos interim delectos equites ducibus Massiliensibus et auxiliaribus Gallis"
+    },
+    {
+      "source": "livy-foster-21-26",
+      "words": "hardly believing, even then, that Hannibal could have crossed the Pyrenees"
+    }
+  ],
+  "status": "compared",
+  "hook": "The consul thinks he has time",
+  "compared": {
+    "hash": "265e53b8dc3ed48b368b14d960bc48dbf93147d2b9cb6df5d0596379de029971"
+  }
+}

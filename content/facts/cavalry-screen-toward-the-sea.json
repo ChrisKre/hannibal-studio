@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that at first light on the day after the assembly Hannibal posted all his cavalry towards the sea as a covering force and sent the infantry off, while he waited for the elephants; once they were over, he followed with elephants and cavalry as rearguard, up the river away from the sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-45",
+      "words": "ἅμα τῷ φωτὶ τοὺς μὲν ἱππεῖς προέθετο πάντας ὡς πρὸς θάλατταν, ἐφεδρείας ἔχοντας τάξιν"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "τὴν δὲ τῶν πεζῶν ἐκίνει δύναμιν ἐκ τοῦ χάρακος εἰς πορείαν"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "αὐτὸς δὲ τοὺς ἐλέφαντας ἐξεδέχετο"
+    },
+    {
+      "source": "polybius-greek-3-47",
+      "words": "ἀναλαβὼν Ἀννίβας τοὺς ἐλέφαντας καὶ τοὺς ἱππεῖς προῆγε τούτοις ἀπουραγῶν παρὰ τὸν ποταμὸν ἀπὸ θαλάττης"
+    },
+    {
+      "source": "polybius-shuckburgh-3-45",
+      "words": "Hannibal having stationed his whole cavalry on the rear, in the direction of the sea, so as to cover the advance"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Romans are at the sea, so the cavalry faces the sea while the army slips away inland",
+  "compared": {
+    "hash": "2af8b46ae6eb3ade655735921df53def32b1e3e3eb8e01d9cbdaac0c3914ec29"
+  }
+}

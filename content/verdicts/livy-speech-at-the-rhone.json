@@ -1,0 +1,9 @@
+{
+  "fact": "livy-speech-at-the-rhone",
+  "hash": "b3ef44c4af94ac629cfcf728683438b425fadbc6bc797d9981d8b1a2e82724e8",
+  "verdict": "supported",
+  "reason": "Livy 21.29 sets the speech after the cavalry fight and the Boian envoys. 21.30.1 has Hannibal decided to go on to Italy, calling the army together 'castigando adhortandoque'. 21.30.6-8 has the Alps as 'montium altitudines', inhabited and farmed, 'pervias fauces esse exercitibus', the envoys not crossing 'pinnis', and their ancestors crossing 'cum liberis ac coniugibus'. The men's fear of the Alps in the hook is at 21.29.7.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

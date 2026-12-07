@@ -1,0 +1,9 @@
+{
+  "fact": "army-recovers-at-the-foot",
+  "hash": "31fc7eb08f791eff53dd58235642b74d3ca70bf57e3742410690549b12263ea7",
+  "verdict": "supported",
+  "reason": "Polybius 3.60.2-7 has every part: the camp at the foot of the Alps, resting the army first, the toll of the ascents and descents, shortage of food and neglect of the body, food that could not be carried and was lost with the pack-animals, survivors 'οἷον ἀποτεθηριωμένοι' (almost like wild beasts), and men and horses restored. The hook's recovery before fighting fits 3.60.8, where he moves on the Taurini once the army has recovered.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

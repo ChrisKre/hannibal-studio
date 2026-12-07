@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius says the Roman horsemen followed the fleeing Numidians to the Carthaginian camp, looked it over and reported to Scipio, who at once put his baggage on the ships and marched up the river with his whole army, eager to fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-45",
+      "words": "οἱ Ῥωμαῖοι συνεγγίσαντες κατὰ τὸ δίωγμα τῷ τῶν Καρχηδονίων χάρακι καὶ κατοπτεύσαντες"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "Πόπλιος δὲ παραυτίκα τὴν ἀποσκευὴν ἀναθέμενος ἐπὶ τὰς ναῦς ἀνέζευξε παντὶ τῷ στρατεύματι καὶ προῆγε παρὰ τὸν ποταμόν, σπεύδων συμμῖξαι τοῖς ὑπεναντίοις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-45",
+      "words": "Publius put his baggage on board ship, and marched his men up the bank of the river, with the earnest desire of forcing the enemy to give him battle"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "d9e7b6a597ba5113386b10efd74587708cb0d85679bd468a677d2bc3ad14dbcd"
+  }
+}

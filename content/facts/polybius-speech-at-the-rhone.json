@@ -1,0 +1,46 @@
+{
+  "claim": "Polybius reports that after the Celts, on the day after the crossing and before the Numidian scouts came back, Hannibal reminded the army that following his counsel it had never failed, told them the greatest part was done now the river was crossed, and asked them to leave the rest to him and obey; they cheered, and he ordered the march for the next day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-44",
+      "words": "μετὰ δὲ τούτους εἰσελθὼν αὐτὸς πρῶτον μὲν τῶν προγεγενημένων πράξεων ἀνέμνησε τοὺς ὄχλους"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "ἐν οὐδενὶ διεσφάλθαι, κατακολουθήσαντας τῇ ʼκείνου γνώμῃ καὶ συμβουλίᾳ"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "τὸ μέγιστον ἤνυσται τῶν ἔργων, ἐπειδὴ τῆς τε τοῦ ποταμοῦ διαβάσεως κεκρατήκασι"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "περὶ μὲν τῶν κατὰ μέρος ῥᾳθυμεῖν, ὡς αὐτῷ μελόντων, πειθαρχοῦντας δὲ τοῖς παραγγέλμασιν"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "ὡς εἰς τὴν αὔριον ἀναζυγῆς ἐσομένης"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "τῇ δʼ ἐπαύριον"
+    },
+    {
+      "source": "polybius-greek-3-45",
+      "words": "λυθείσης δὲ τῆς ἐκκλησίας ἧκον τῶν Νομάδων οἱ προαποσταλέντες ἐπὶ τὴν κατασκοπήν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-44",
+      "words": "he bade them not lose courage now that the most serious part of their undertaking was accomplished"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-speech-at-the-rhone"
+  ],
+  "hook": "In Polybius the speech comes before the scouts bring news of the cavalry fight",
+  "compared": {
+    "hash": "4a08c8b76c203eb8cce9747adcd547881d37b9a088fe709b5928e052bf61a3d5"
+  }
+}

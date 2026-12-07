@@ -1,0 +1,24 @@
+{
+  "title": "Scipio takes over the army in the Po valley",
+  "facts": [
+    "scipio-waits-on-the-po",
+    "livy-scipio-to-genua"
+  ],
+  "who": [
+    "publius-scipio",
+    "romans"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "stated",
+    "from": [
+      "scipio-waits-on-the-po"
+    ]
+  },
+  "after": [
+    "gnaeus-goes-to-spain"
+  ],
+  "before": [
+    "ticinus-cavalry-fight"
+  ]
+}

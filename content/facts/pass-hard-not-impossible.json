@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hannibal's messengers came back reporting that the Celts were willing and waiting for him, and that the crossing of the Alps was very toilsome and difficult but not impossible; then, towards spring, he gathered his forces from their winter quarters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-34",
+      "words": "τήν τε τῶν Κελτῶν βούλησιν καὶ προσδοκίαν ἀπαγγειλάντων"
+    },
+    {
+      "source": "polybius-greek-3-34",
+      "words": "τήν τε τῶν Ἀλπεινῶν ὀρῶν ὑπερβολὴν ἐπίπονον μὲν καὶ δυσχερῆ λίαν, οὐ μὴν ἀδύνατον εἶναι φασκόντων"
+    },
+    {
+      "source": "polybius-greek-3-34",
+      "words": "συνῆγε τὰς δυνάμεις ἐκ τῆς παραχειμασίας ὑπὸ τὴν ἐαρινὴν ὥραν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-34",
+      "words": "the passage of the Alps, though laborious and difficult, was not, however, impossible"
+    }
+  ],
+  "status": "compared",
+  "hook": "He knew before he left Spain: hard, but possible",
+  "compared": {
+    "hash": "5c5ada00eca04a61356e7762d12045d30a85a20853f863fceed7905a08f780ac"
+  }
+}

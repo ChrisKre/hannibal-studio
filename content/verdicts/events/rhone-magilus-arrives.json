@@ -1,8 +1,8 @@
 {
   "event": "rhone-magilus-arrives",
-  "hash": "0b2de6fa97bd67e6f5a1e16e80f456635ff92022ba528002aa9f2a965770ad4a",
+  "hash": "0c8357d5115c2645492e89ef30ca15c16d324edeae4e8aea4e3ab141fe4b6763",
   "verdict": "supported",
-  "reason": "Greek 3.44[2]-[5]: after the crossing Hannibal camped by the river and next day presented Magilus and the chiefs from the Po plains. Livy 21.29[6]-[7] calls them Boian envoys and says the men feared the march over the Alps.",
+  "reason": "Polybius 3.44 [2]-[5] has Magilus and the chiefs from the Po before the army camped by the river after the crossing (place per 3.42 [1]). Livy 21.29 [6]-[7] makes them Boian envoys with Magalus and describes the men's fear of the Alps.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

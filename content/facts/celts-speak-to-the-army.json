@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says that after the crossing Hannibal brought Magilus and the other chiefs from the Po before the assembled army, and through an interpreter they told it what their peoples had decided; what heartened the men most was that the envoys had come in person, that they promised to guide the army by a short and safe way with all it needed, and the size and richness of the land ahead",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-44",
+      "words": "εἰσήγαγε τοὺς βασιλίσκους τοὺς περὶ Μάγιλον"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "διʼ ἑρμηνέως τὰ δεδογμένα παρʼ αὐτῶν διεσάφει τοῖς ὄχλοις"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "πρῶτον μὲν ἡ τῆς παρουσίας ἐνάργεια τῶν ἐπισπωμένων"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "καθηγήσονται διὰ τόπων τοιούτων διʼ ὧν οὐδενὸς ἐπιδεόμενοι τῶν ἀναγκαίων συντόμως ἅμα καὶ μετʼ ἀσφαλείας ποιήσονται τὴν εἰς Ἰταλίαν πορείαν"
+    },
+    {
+      "source": "polybius-greek-3-44",
+      "words": "ἡ τῆς χώρας γενναιότης, εἰς ἣν ἀφίξονται, καὶ τὸ μέγεθος"
+    },
+    {
+      "source": "polybius-shuckburgh-3-44",
+      "words": "caused them to declare to the whole army, by means of an interpreter, the resolutions passed by their tribes"
+    }
+  ],
+  "status": "compared",
+  "hook": "Allies from the plain of the Po speak to the army in person",
+  "compared": {
+    "hash": "f75ce86ab6b1e400bed39f0b95b42e084b825969ec40959d532b8fc2fb3e93b9"
+  }
+}

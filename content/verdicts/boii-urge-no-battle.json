@@ -1,0 +1,9 @@
+{
+  "fact": "boii-urge-no-battle",
+  "hash": "2d2f7da67b9ddfc375c397d48b5fb68272e9370d8b5d41326fd8934893a9d34f",
+  "verdict": "supported",
+  "reason": "Livy 21.29.6: Hannibal is 'incertum utrum coeptum in Italiam intenderet iter an cum eo qui primus se optulisset Romanus exercitus manus consereret'; the coming of the Boian envoys and their chief Magalus turns him from it, and they urge 'integro bello nusquam ante libatis viribus Italiam adgrediendam'. The Roman army is the one from the mouth of the Rhone (21.29.2), so the hook holds.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

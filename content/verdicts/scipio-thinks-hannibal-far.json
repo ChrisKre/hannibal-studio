@@ -1,0 +1,9 @@
+{
+  "fact": "scipio-thinks-hannibal-far",
+  "hash": "2186a82d675f18f5882195319134b4e7d8f754efb98b0f85de821995302238a9",
+  "verdict": "supported",
+  "reason": "Polybius 3.41.6 has Scipio convinced Hannibal was 'ἔτι μακρὰν'. 3.41.7-8 has him, told the enemy was at the Rhone crossing, partly disbelieving 'διὰ τὸ τάχος'. 3.41.9 has him send 300 of the bravest horsemen with Celtic mercenaries serving the Massaliots. Livy 21.26.5 gives 'trecentos delectos equites ducibus Massiliensibus et auxiliaribus Gallis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

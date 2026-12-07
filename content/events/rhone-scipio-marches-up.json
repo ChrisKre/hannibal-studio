@@ -1,0 +1,16 @@
+{
+  "title": "Scipio marches up the river to fight",
+  "facts": [
+    "scipio-marches-to-fight"
+  ],
+  "who": [
+    "publius-scipio",
+    "romans"
+  ],
+  "after": [
+    "rhone-first-skirmish"
+  ],
+  "before": [
+    "rhone-scipio-too-late"
+  ]
+}
