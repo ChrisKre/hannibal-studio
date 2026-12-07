@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius reports Hannibal's own account, told to King Antiochus: at nine years old, at his father's sacrifice before the Iberian expedition, he laid his hand on the victim and swore never to be friends with Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-11",
+      "words": "When my father was about to go on his Iberian expedition I was nine years old"
+    },
+    {
+      "source": "polybius-shuckburgh-3-11",
+      "words": "bade me lay my hand upon the victim and swear that I would never be friends with Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-3-11",
+      "words": "So long, then, Antiochus"
+    }
+  ],
+  "status": "compared",
+  "hook": "The oath is Hannibal's own account, as Polybius gives it, told to King Antiochus",
+  "compared": {
+    "hash": "2d2808e1441f51908a5b077669f932d2709572cf33a05f00457759aadb33ad4b"
+  }
+}

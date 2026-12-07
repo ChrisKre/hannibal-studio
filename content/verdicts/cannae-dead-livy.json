@@ -1,0 +1,9 @@
+{
+  "fact": "cannae-dead-livy",
+  "hash": "1f1b32e0f24d1ed9150e922a4c5f181e4942759c3ca3ffe3bd539b1fbcdb5a87",
+  "verdict": "supported",
+  "reason": "Latin 22.49 [15]: 'quadraginta quinque milia quingenti pedites, duo milia septingenti equites et tantadem prope civium sociorumque pars caesi dicuntur'. Spillan's [15] reads 'Forty thousand foot', which is 5,500 short of the Latin.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

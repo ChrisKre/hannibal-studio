@@ -1,0 +1,9 @@
+{
+  "fact": "livy-oath-story",
+  "hash": "ece39fa891a9365c1e6fa3a4170a6f1fe8816acb22458b737770a706f1383926",
+  "verdict": "supported",
+  "reason": "Livy 21.1 [4]: 'There is besides a story, that Hannibal, when about nine years old ... was conducted to the altar ... bound by an oath to prove himself, as soon as he could, an enemy to the Roman people.' Calling it a story is how this English passage frames it.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

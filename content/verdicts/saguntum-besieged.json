@@ -1,0 +1,9 @@
+{
+  "fact": "saguntum-besieged",
+  "hash": "b2a4664c909f33705a7b473d5c25a81aca0f8c1ee2d4c12270ce8abe26869374",
+  "verdict": "supported",
+  "reason": "Polybius 3.17: he 'had started from New Carthage and was leading his army straight against Saguntum' and 'Under the walls of this town Hannibal pitched his camp'. The same passage gives the reasons in the hook: no enemy on his rear, abundant supplies and booty for the troops.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

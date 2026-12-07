@@ -1,0 +1,26 @@
+{
+  "title": "Scipio crosses to Africa",
+  "facts": [
+    "scipio-sights-africa"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "scipio-sights-africa"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mago-in-liguria"
+  ]
+}

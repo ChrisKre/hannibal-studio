@@ -1,0 +1,19 @@
+{
+  "claim": "Livy has Maharbal tell Hannibal after Cannae that he knew how to conquer but not how to use his victory, and says that day's delay was believed to have saved the city",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-spillan-22-51",
+      "words": "You know how to conquer, Hannibal; but you do not know how to make use of your victory"
+    },
+    {
+      "source": "livy-spillan-22-51",
+      "words": "That day's delay is firmly believed to have been the preservation of the city and the empire"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy says that day's delay was believed to have saved the city",
+  "compared": {
+    "hash": "7f0a7f1f6d936947ff308547258fca0b7b0261240e9791fbadbb23ae8b7ccd42"
+  }
+}

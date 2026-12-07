@@ -1,0 +1,23 @@
+{
+  "title": "Mago pours out the gold rings at Carthage",
+  "facts": [
+    "mago-pours-the-rings"
+  ],
+  "who": [
+    "mago"
+  ],
+  "where": {
+    "place": "carthage",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ]
+}

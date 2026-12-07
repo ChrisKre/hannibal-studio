@@ -1,0 +1,15 @@
+{
+  "claim": "After the cavalry fight Publius Scipio was disabled by a wound and moved his camp to a safer place",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-66",
+      "words": "He was himself disabled by a wound; and he decided that it was necessary to shift his quarters to a place of safety"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Roman commander is wounded and pulls back",
+  "compared": {
+    "hash": "4faaa7cb0fda13ad34d5d2540c007842f937000c943c9fb1d151e2a09ec41bad"
+  }
+}

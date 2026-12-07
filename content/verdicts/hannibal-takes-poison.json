@@ -1,0 +1,9 @@
+{
+  "fact": "hannibal-takes-poison",
+  "hash": "574aa2468c99861939c4286f834298e317cc3b3b50217786c9509aaab15f0e19",
+  "verdict": "supported",
+  "reason": "Livy 39.51 [2]-[3] set the scene at the court of Prusias, where guards were sent to Hannibal's house. [6] says they surrounded the house. [8]: 'he called for poison, which he had long kept in readiness'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

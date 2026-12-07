@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal besieges Saguntum",
+  "facts": [
+    "saguntum-besieged"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "saguntum-besieged"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-elects-hannibal-221"
+  ]
+}

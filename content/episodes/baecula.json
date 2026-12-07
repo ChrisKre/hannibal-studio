@@ -1,0 +1,26 @@
+{
+  "number": 22,
+  "title": "Kein König",
+  "status": "outline",
+  "span": {
+    "from": "208",
+    "to": "208"
+  },
+  "question": "Warum will Scipio nach seinem Sieg nicht König heißen?",
+  "events": [
+    "baecula-battle"
+  ],
+  "threads": [
+    "scipio-learns",
+    "spain",
+    "the-brothers"
+  ],
+  "sets_up": [
+    {
+      "thread": "the-brothers",
+      "events": [
+        "baecula-battle"
+      ]
+    }
+  ]
+}

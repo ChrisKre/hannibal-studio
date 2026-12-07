@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that at the court of King Prusias, his house surrounded by soldiers, Hannibal called for the poison he had long kept ready",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-39-51",
+      "words": "a party of soldiers was sent to guard Hannibal's house"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "he called for poison, which he had long kept in readiness to meet such an event"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy says he had long kept the poison ready",
+  "compared": {
+    "hash": "1706c1db30e8408b5078769be9401195ef988938ad57291f1ff9b6630b27231e"
+  }
+}

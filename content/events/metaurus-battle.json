@@ -1,0 +1,20 @@
+{
+  "title": "Hasdrubal dies in battle in Italy (the Metaurus)",
+  "facts": [
+    "hasdrubal-dies-fighting"
+  ],
+  "who": [
+    "hasdrubal-barca",
+    "claudius-nero"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubal-over-the-alps"
+  ]
+}

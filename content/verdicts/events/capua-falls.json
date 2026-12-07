@@ -1,0 +1,8 @@
+{
+  "event": "capua-falls",
+  "hash": "f35a8e56877e71ea6947b30924f077c7441fb146ca2662bea8c64738e95ecd3e",
+  "verdict": "supported",
+  "reason": "Livy 26.14 [2] and [6] give the surrender of Capua and the Roman entry by the gate of Jupiter. The guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

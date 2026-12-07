@@ -1,0 +1,9 @@
+{
+  "fact": "saguntum-taken-eighth-month",
+  "hash": "f51923fa3d15bd981c20b42cfcefd973ca1e5ed73945111ce86d9fffaba63f61",
+  "verdict": "supported",
+  "reason": "Polybius 3.17: 'After a siege extending to the eighth month, in the course of which he endured every kind of suffering and anxiety, he finally succeeded in taking the town.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

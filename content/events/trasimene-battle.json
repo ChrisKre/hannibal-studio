@@ -1,0 +1,27 @@
+{
+  "title": "Ambush at Lake Trasimene",
+  "facts": [
+    "trasimene-ambush"
+  ],
+  "who": [
+    "hannibal",
+    "flaminius"
+  ],
+  "where": {
+    "place": "lake-trasimene",
+    "sure": "stated",
+    "from": [
+      "trasimene-ambush"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217-04",
+      "to": "217-06",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "through-the-marshes"
+  ]
+}

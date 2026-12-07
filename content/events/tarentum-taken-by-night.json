@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal gets into Tarentum; the Romans keep the citadel",
+  "facts": [
+    "hannibal-takes-tarentum"
+  ],
+  "who": [
+    "hannibal",
+    "tarentines"
+  ],
+  "where": {
+    "place": "tarentum",
+    "sure": "stated",
+    "from": [
+      "hannibal-takes-tarentum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "archimedes-holds-syracuse"
+  ]
+}

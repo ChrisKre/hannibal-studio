@@ -1,0 +1,26 @@
+{
+  "title": "Rome declares war in the Carthaginian senate",
+  "facts": [
+    "toga-peace-or-war"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "carthage",
+    "sure": "stated",
+    "from": [
+      "toga-peace-or-war"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-falls"
+  ]
+}

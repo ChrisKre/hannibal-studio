@@ -1,0 +1,23 @@
+{
+  "claim": "After Hasdrubal's death the army in Iberia elected Hannibal commander-in-chief, and a popular assembly at Carthage confirmed the choice unanimously",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "At the death of Hasdrubal"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "the troops had elected Hannibal as commander in-chief"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "the choice of the army confirmed by a unanimous vote"
+    }
+  ],
+  "status": "compared",
+  "hook": "The soldiers chose him first; Carthage only agreed",
+  "compared": {
+    "hash": "b2ae25ff8da9fb480ef1fe06d70ffe7be7c275ce8c09a3fb7a80bef9121d40af"
+  }
+}

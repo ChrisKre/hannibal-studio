@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says the consul Claudius had Hasdrubal's head thrown before Hannibal's outposts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-27-51",
+      "words": "ordered the head of Hasdrubal, which he had carefully kept and brought with him, to be thrown before the advanced guards of the enemy"
+    }
+  ],
+  "status": "compared",
+  "hook": "How Hannibal learns of the defeat",
+  "compared": {
+    "hash": "d0238fd2939e37d67c025f6b19de940b8543c06cae05f9c63b2fc3dedb358bd5"
+  }
+}

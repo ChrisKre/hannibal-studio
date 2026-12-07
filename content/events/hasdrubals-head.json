@@ -1,0 +1,20 @@
+{
+  "title": "Hasdrubal's head is thrown before Hannibal's outposts",
+  "facts": [
+    "hasdrubal-head-thrown"
+  ],
+  "who": [
+    "claudius-nero",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "metaurus-battle"
+  ]
+}

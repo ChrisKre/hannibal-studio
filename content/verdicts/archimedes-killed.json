@@ -1,0 +1,8 @@
+{
+  "fact": "archimedes-killed",
+  "hash": "cda71ef575ee019b6e5b61087f0c10fe6e414b76908491ec84f3a30e77acafda",
+  "verdict": "supported",
+  "reason": "Livy 25.31 [9] says \"it is recorded that Archimedes, while intent on some figures which he had described in the dust ... was put to death by a soldier, who did not know who he was\". [8] and [11] place this in the capture of Syracuse.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

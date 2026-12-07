@@ -1,0 +1,27 @@
+{
+  "title": "Capua surrenders to Rome",
+  "facts": [
+    "capua-surrenders"
+  ],
+  "who": [
+    "campanians",
+    "romans"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "capua-surrenders"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-at-the-gates"
+  ]
+}

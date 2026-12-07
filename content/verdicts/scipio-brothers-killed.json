@@ -1,0 +1,9 @@
+{
+  "fact": "scipio-brothers-killed",
+  "hash": "77775f9df053ee19e7a98c5ef09bc93770f6c66a0d9a595703d63526ffdd82bb",
+  "verdict": "supported",
+  "reason": "Livy 25.34 [11]: Publius 'was run through the right side with a lance' and fell lifeless from his horse. Livy 25.36 [14]: 'Cneius Scipio was slain in the eighth year after his arrival in Spain, and on the twenty-ninth day after the death of his brother.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

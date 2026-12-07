@@ -1,0 +1,8 @@
+{
+  "event": "elephants-die-in-winter",
+  "hash": "0feea1bc2ee53986c4f8a872049396d0753f2ea12cc38d538eb6003c45df3ea3",
+  "verdict": "supported",
+  "reason": "Polybius 3.74 says the elephants died from the rain and snow after the Trebia. The span from Dec 218 to Mar 217 is marked guessed and is not contradicted, and no place is claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

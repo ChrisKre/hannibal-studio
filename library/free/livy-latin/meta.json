@@ -1,6 +1,6 @@
 {
   "author": "Livy",
-  "title": "Ab Urbe Condita, Book 21",
+  "title": "Ab Urbe Condita, Books 21–30 (passages)",
   "translator": "none (Latin text)",
   "edition": "Latin text of the Loeb edition by B. O. Foster, 1929. Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-lat4",
   "language": "la",
@@ -12,11 +12,98 @@
     "format": "perseus-tei",
     "book": 21,
     "chapters": [
-      21,
-      38
+      1,
+      63
+    ],
+    "more": [
+      {
+        "book": 22,
+        "chapters": [
+          49,
+          61
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          1,
+          13
+        ]
+      },
+      {
+        "book": 25,
+        "chapters": [
+          23,
+          39
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          1,
+          20
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          41,
+          51
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          15,
+          16
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          25,
+          28
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          39,
+          51
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          12,
+          16
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          46,
+          46
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          24,
+          29
+        ]
+      },
+      {
+        "book": 30,
+        "chapters": [
+          3,
+          45
+        ]
+      }
     ]
   },
   "notes": [
-    "The arbiter for Livy when translations differ."
+    "The arbiter for Livy when translations differ.",
+    "21.1–21.63 and passages of books 22–30 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107)."
   ]
 }

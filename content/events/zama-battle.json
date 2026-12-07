@@ -1,0 +1,28 @@
+{
+  "title": "The last battle",
+  "facts": [
+    "zama-elephants-turn",
+    "zama-losses",
+    "hannibal-escapes-to-adrumetum"
+  ],
+  "who": [
+    "hannibal",
+    "scipio-africanus",
+    "masinissa",
+    "elephants"
+  ],
+  "where": {
+    "place": "zama",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-meets-scipio"
+  ]
+}

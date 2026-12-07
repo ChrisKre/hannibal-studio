@@ -1,0 +1,8 @@
+{
+  "event": "mago-dies",
+  "hash": "c565d33f448b46bc045ccee2733ac24d349b077c222f749c7460d569338e2357",
+  "verdict": "supported",
+  "reason": "Livy 30.19 [5] has Mago die at sea, just after clearing Sardinia. The event gives no place, and the guessed date 203 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

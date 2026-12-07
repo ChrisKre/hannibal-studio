@@ -1,0 +1,8 @@
+{
+  "fact": "mago-pours-the-rings",
+  "hash": "10aeb17cfd3c3e60cef258352679dcc7a7d2da7094a9daae6b65806de8921c1a",
+  "verdict": "supported",
+  "reason": "Livy 23.12 [1] has \"in proof of this such joyful news, he ordered the golden rings to be poured out in the vestibule of the senate-house\", and gives the size of the heap. [5] and [7] name Mago and the senate-house of the Carthaginians. [2] ties the rings to the slaughter of knights.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

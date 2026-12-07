@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Mago, reporting at Carthage, had the golden rings poured out in the vestibule of the senate house as proof of the victories",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-23-12",
+      "words": "he ordered the golden rings to be poured out in the vestibule of the senate-house"
+    },
+    {
+      "source": "livy-spillan-23-12",
+      "words": "After this speech of Mago's"
+    }
+  ],
+  "status": "compared",
+  "hook": "Gold rings from dead Romans, heaped up in Carthage",
+  "compared": {
+    "hash": "a920e3ba2ab4491fe60e5456840a710b9dba156da5965f69895825000c1e0570"
+  }
+}

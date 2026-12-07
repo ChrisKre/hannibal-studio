@@ -1,0 +1,30 @@
+{
+  "number": 25,
+  "title": "Hannibals eigener Bericht",
+  "status": "outline",
+  "span": {
+    "from": "205",
+    "to": "205"
+  },
+  "question": "Was schreibt Hannibal über sich selbst, und warum glaubt Polybius ihm?",
+  "events": [
+    "altar-at-lacinium",
+    "mago-in-liguria"
+  ],
+  "threads": [
+    "who-tells-it",
+    "the-brothers"
+  ],
+  "pays_off": [
+    {
+      "thread": "who-tells-it",
+      "events": [
+        "altar-at-lacinium"
+      ],
+      "recalls": [
+        "ueber-die-alpen"
+      ]
+    }
+  ],
+  "note": "Callback: Polybius takes the army's numbers on reaching Italy from Hannibal's own inscription at Lacinium (fact army-reaches-italy, told in the Alps episode)."
+}

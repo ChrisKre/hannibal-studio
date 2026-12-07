@@ -1,0 +1,19 @@
+{
+  "claim": "When the new harvest came, Hannibal left Geronium and occupied the citadel of Cannae, where the Romans collected corn from the district of Canusium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "when the season for the new harvest was come, Hannibal began to move from the camp at Geronium"
+    },
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "he occupied the citadel of a town called Cannae, into which the corn and other supplies from the district round Canusium were collected by the Romans"
+    }
+  ],
+  "status": "compared",
+  "hook": "He takes the Romans' grain store and forces a battle",
+  "compared": {
+    "hash": "75147864ea5f8f99c28adc9c701aebb1c854e334965a688d7d8d92bfca502a28"
+  }
+}

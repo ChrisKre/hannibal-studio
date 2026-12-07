@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says that when Hannibal heard the envoys recalling him he gnashed his teeth, groaned and almost wept",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-30-20",
+      "words": "It is said that when Hannibal heard the message of the ambassadors he gnashed with his teeth, groaned, and scarcely refrained from shedding tears"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy does not vouch for it: 'It is said'",
+  "compared": {
+    "hash": "14fbf1473e0b506a4ee9288b5fe079b931e2081e9884d214ab7f9939bf806ad7"
+  }
+}

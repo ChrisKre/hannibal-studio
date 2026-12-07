@@ -1,0 +1,19 @@
+{
+  "claim": "Crossing the marshes, Hannibal rode the only elephant left alive and lost the sight of one eye from an inflammation he had no time to treat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "riding on the only elephant left alive"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "by which he eventually lost the sight of one eye, because the time and the difficulties of the situation did not admit of his waiting or applying any treatment to it"
+    }
+  ],
+  "status": "compared",
+  "hook": "The one-eyed general on the last elephant",
+  "compared": {
+    "hash": "c62697abd674b91a2cacba135446068dedc4a45a89a3d883f8afb2fb8cebb05b"
+  }
+}

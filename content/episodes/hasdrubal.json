@@ -1,0 +1,33 @@
+{
+  "number": 23,
+  "title": "Der zweite Bruder",
+  "status": "outline",
+  "span": {
+    "from": "207",
+    "to": "207"
+  },
+  "question": "Erreicht Hasdrubal seinen Bruder in Italien?",
+  "events": [
+    "hasdrubal-over-the-alps",
+    "metaurus-battle",
+    "hasdrubals-head"
+  ],
+  "threads": [
+    "the-brothers",
+    "elephants"
+  ],
+  "pays_off": [
+    {
+      "thread": "the-brothers",
+      "events": [
+        "hasdrubals-head"
+      ],
+      "recalls": [
+        "baecula"
+      ]
+    }
+  ],
+  "gaps": [
+    "Claudius's march north and the battle at the Metaurus: Livy 27.43-27.49 are in the library, few facts yet"
+  ]
+}

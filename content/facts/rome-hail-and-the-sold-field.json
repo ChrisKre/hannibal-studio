@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says a storm of rain and hail broke up both battle lines before Rome, and that Hannibal heard that the ground his camp stood on had been sold in Rome at full price",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-26-11",
+      "words": "a violent shower of rain mingled with hail created such disorder in both the lines"
+    },
+    {
+      "source": "livy-spillan-26-11",
+      "words": "the very ground on which his camp stood was sold at this very time, without any diminution in its price"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy tells of a hailstorm and of the field under Hannibal's camp sold at full price",
+  "compared": {
+    "hash": "164e977effcd6c35749fc3ddaffc03965e3b27528bdcd89268d2dca16283a11b"
+  }
+}

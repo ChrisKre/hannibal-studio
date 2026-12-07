@@ -1,0 +1,33 @@
+{
+  "number": 7,
+  "title": "Trebia",
+  "status": "outline",
+  "span": {
+    "from": "218-12",
+    "to": "217-03"
+  },
+  "question": "Wie schlägt man ein Heer, das hungrig durch einen Winterfluss watet?",
+  "events": [
+    "trebia-battle",
+    "elephants-die-in-winter"
+  ],
+  "threads": [
+    "elephants",
+    "rome-does-not-break"
+  ],
+  "pays_off": [
+    {
+      "thread": "elephants",
+      "events": [
+        "elephants-die-in-winter"
+      ],
+      "recalls": [
+        "ueber-die-rhone",
+        "ueber-die-alpen"
+      ]
+    }
+  ],
+  "gaps": [
+    "Sempronius's march from Sicily and the Roman command: no facts yet (Polybius 3.68-3.71 are in the library)"
+  ]
+}

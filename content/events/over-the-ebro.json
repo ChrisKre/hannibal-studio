@@ -1,0 +1,32 @@
+{
+  "title": "Hannibal crosses the Ebro and the Pyrenees",
+  "facts": [
+    "army-at-the-ebro",
+    "army-over-the-pyrenees"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "army-at-the-ebro",
+      "army-over-the-pyrenees"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "war-declared-at-carthage"
+  ],
+  "before": [
+    "rhone-crossing"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "number": 14,
+  "title": "Archimedes",
+  "status": "outline",
+  "span": {
+    "from": "214",
+    "to": "212"
+  },
+  "question": "Wie hält ein einziger Ingenieur eine römische Flotte auf?",
+  "events": [
+    "archimedes-holds-syracuse",
+    "syracuse-falls"
+  ],
+  "threads": [
+    "allies-change-sides"
+  ],
+  "gaps": [
+    "Why Syracuse changed sides (Hieronymus, Polybius 7.2-7.8 are in the library): no facts yet"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "author": "Polybius",
-  "title": "The Histories, Book 3",
+  "title": "The Histories, Books 3, 7–11, 14–15 (passages)",
   "translator": "Evelyn S. Shuckburgh",
   "edition": "Macmillan, London and New York, 1889. Perseus Digital Library, canonical-greekLit tlg0543.tlg001.perseus-eng2",
   "language": "en",
@@ -12,13 +12,86 @@
     "format": "perseus-tei",
     "book": 3,
     "chapters": [
-      33,
-      56
+      9,
+      118
+    ],
+    "more": [
+      {
+        "book": 7,
+        "chapters": [
+          2,
+          9
+        ]
+      },
+      {
+        "book": 8,
+        "chapters": [
+          3,
+          9
+        ]
+      },
+      {
+        "book": 8,
+        "chapters": [
+          24,
+          36
+        ]
+      },
+      {
+        "book": 9,
+        "chapters": [
+          3,
+          9
+        ]
+      },
+      {
+        "book": 10,
+        "chapters": [
+          2,
+          20
+        ]
+      },
+      {
+        "book": 10,
+        "chapters": [
+          32,
+          40
+        ]
+      },
+      {
+        "book": 11,
+        "chapters": [
+          1,
+          3
+        ]
+      },
+      {
+        "book": 11,
+        "chapters": [
+          20,
+          24
+        ]
+      },
+      {
+        "book": 14,
+        "chapters": [
+          1,
+          10
+        ]
+      },
+      {
+        "book": 15,
+        "chapters": [
+          1,
+          19
+        ]
+      }
     ]
   },
   "notes": [
     "A second English witness, to see where a translator has chosen. No section numbers: cite by chapter, and find the section in Paton or the Greek.",
     "Shuckburgh's notes and the chapter titles added by editors are dropped.",
-    "3.33–3.49 added on 7 Dec 2026 (Grow) as rivals to Livy 21.21–30. Paton, the cited translation, could not be fetched for these chapters: LacusCurtius was not reachable from the routine network. Facts from Polybius in this range wait for Paton, or rest on this text with the reason given."
+    "3.33–3.49 added on 7 Dec 2026 (Grow) as rivals to Livy 21.21–30. Paton, the cited translation, could not be fetched for these chapters: LacusCurtius was not reachable from the routine network. Facts from Polybius in this range wait for Paton, or rest on this text with the reason given.",
+    "3.9–3.118 and passages of books 7–11, 14 and 15 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107): one or two events per year from Saguntum to the peace of 201. Paton, the cited translation, was still not reachable (LacusCurtius gave no answer from the cloud network); facts in these chapters rest on this text and the Greek. Book and chapter numbers are Perseus's for this translation; in the fragmentary books they can differ from the Greek edition's."
   ]
 }

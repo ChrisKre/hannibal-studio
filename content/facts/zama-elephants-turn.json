@@ -1,0 +1,23 @@
+{
+  "claim": "At the battle Hannibal's elephants charged; some, panicked by horns and trumpets, turned back on Carthage's own Numidians, which let Massanissa strip the Carthaginian left of cavalry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "Hannibal gave the word to the men on the elephants to charge the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "some of the elephants became unmanageable and rushed back upon the Numidian contingents of the Carthaginian army"
+    },
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "this enabled Massanissa with great speed to deprive the Carthaginian left wing of its cavalry support"
+    }
+  ],
+  "status": "compared",
+  "hook": "Elephants again, at the end, and they turn",
+  "compared": {
+    "hash": "5c3ab8a024b1e89ad05b713ebd8cb710a8975049ccea5d691957d1d0619facf0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "number": 18,
+  "title": "Capuas Strafe",
+  "status": "outline",
+  "span": {
+    "from": "211",
+    "to": "211"
+  },
+  "question": "Was geschieht mit einer Stadt, die die Seite gewechselt hat?",
+  "events": [
+    "capua-falls"
+  ],
+  "threads": [
+    "allies-change-sides"
+  ],
+  "pays_off": [
+    {
+      "thread": "allies-change-sides",
+      "events": [
+        "capua-falls"
+      ],
+      "recalls": [
+        "nach-cannae"
+      ]
+    }
+  ]
+}

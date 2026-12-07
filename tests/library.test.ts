@@ -79,3 +79,21 @@ test("a free document is rebuilt from its recorded download, and a changed downl
   put(join(root, "library/free/fictus/meta.json"), JSON.stringify({ download: { url, format: "perseus-tei", book: 3, chapters: [7, 9] } }));
   await assert.rejects(rebuild(root, "fictus", { offline: true }), /chapters 9 were not found/);
 });
+
+test("a download may name more books and ranges; every one must be found", async () => {
+  const root = mkdtempSync(join(tmpdir(), "hannibal-lib-"));
+  made.push(root);
+  const url = "https://example.invalid/fictus-more.xml";
+  mkdirSync(dirname(cachePath(root, url)), { recursive: true });
+  writeFileSync(cachePath(root, url), TEI);
+  const meta = (more: unknown) => {
+    mkdirSync(join(root, "library/free/fictus"), { recursive: true });
+    writeFileSync(join(root, "library/free/fictus/meta.json"), JSON.stringify({ download: { url, format: "perseus-tei", book: 3, chapters: [8, 8], more } }));
+  };
+  meta([{ book: 2, chapters: [1, 1] }]);
+  assert.match(await rebuild(root, "fictus", { offline: true }), /^fictus: 2 passages, 3.8–3.8, 2.1–2.1\n/);
+  assert.equal(readFileSync(join(root, "library/free/fictus/2.1.txt"), "utf8"), "Not this book.\n");
+  assert.equal(readFileSync(join(root, "library/free/fictus/3.8.txt"), "utf8"), "No sections here.\n\nA second paragraph, cut by a page.\n");
+  meta([{ book: 2, chapters: [1, 2] }]);
+  await assert.rejects(rebuild(root, "fictus", { offline: true }), /chapters 2.2 were not found/);
+});

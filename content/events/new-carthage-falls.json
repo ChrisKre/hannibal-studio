@@ -1,0 +1,24 @@
+{
+  "title": "Scipio storms New Carthage",
+  "facts": [
+    "new-carthage-stormed"
+  ],
+  "who": [
+    "scipio-africanus",
+    "mago-at-new-carthage"
+  ],
+  "where": {
+    "place": "new-carthage",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-takes-command-in-spain"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Mago, wounded, sailed from Liguria for Africa and died of his wound soon after passing Sardinia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-30-19",
+      "words": "put his troops on board and set sail"
+    },
+    {
+      "source": "livy-spillan-30-19",
+      "words": "he had scarcely cleared Sardinia when he died of his wound"
+    }
+  ],
+  "status": "compared",
+  "hook": "Mago dies on the way home",
+  "compared": {
+    "hash": "1ecfe5c1a3c1af0ff1a069b150642c997462ebe0b77cdc4ed08914669f385709"
+  }
+}

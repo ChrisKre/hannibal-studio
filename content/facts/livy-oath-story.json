@@ -1,0 +1,19 @@
+{
+  "claim": "Livy tells it as a story: Hannibal, about nine years old, was led to the altar and bound by an oath to be an enemy of the Roman people as soon as he could",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-21-1",
+      "words": "There is besides a story, that Hannibal, when about nine years old"
+    },
+    {
+      "source": "livy-spillan-21-1",
+      "words": "was bound by an oath to prove himself, as soon as he could, an enemy to the Roman people"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy does not vouch for it: 'There is besides a story'",
+  "compared": {
+    "hash": "24f94749b8d00ddde3ff4130cae6412eef4abc0dd05f03ab58c928a0d9155514"
+  }
+}

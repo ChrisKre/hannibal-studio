@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal camps near Zama",
+  "facts": [
+    "hannibal-camps-near-zama"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "zama",
+    "sure": "stated",
+    "from": [
+      "hannibal-camps-near-zama"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-leaves-italy"
+  ]
+}

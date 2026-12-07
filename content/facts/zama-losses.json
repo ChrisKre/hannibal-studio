@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says over fifteen hundred Romans and over twenty thousand Carthaginians fell, with almost as many taken prisoner",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "On the Roman side there fell over fifteen hundred, on the Carthaginian over twenty thousand, while the prisoners taken were almost as numerous"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius's count of the dead",
+  "compared": {
+    "hash": "cbe9c649ff5e13473ca4ce317eb57f749030c9730df8725de5e899d5910d46f5"
+  }
+}

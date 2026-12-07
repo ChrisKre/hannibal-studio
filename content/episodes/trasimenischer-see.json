@@ -1,0 +1,29 @@
+{
+  "number": 8,
+  "title": "Nebel am Trasimenischen See",
+  "status": "outline",
+  "span": {
+    "from": "217-03",
+    "to": "217-06"
+  },
+  "question": "Wie lockt man ein ganzes Heer in einen Hinterhalt?",
+  "events": [
+    "through-the-marshes",
+    "trasimene-battle"
+  ],
+  "threads": [
+    "elephants",
+    "rome-does-not-break"
+  ],
+  "pays_off": [
+    {
+      "thread": "elephants",
+      "events": [
+        "through-the-marshes"
+      ],
+      "recalls": [
+        "trebia"
+      ]
+    }
+  ]
+}

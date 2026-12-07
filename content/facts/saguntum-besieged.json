@@ -1,0 +1,19 @@
+{
+  "claim": "Hannibal led his army from New Carthage straight against Saguntum and camped under its walls to besiege it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "Hannibal had started from New Carthage and was leading his army straight against Saguntum"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "Under the walls of this town Hannibal pitched his camp and set energetically to work on the siege"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius gives Hannibal's reasons: no enemy left in his rear, supplies, and booty for the troops",
+  "compared": {
+    "hash": "99bd4126a835df8534364749b329a30e515564d5be417f8fca5f568cb137e2e6"
+  }
+}

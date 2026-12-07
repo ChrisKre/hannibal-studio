@@ -1,0 +1,28 @@
+{
+  "title": "Syphax is captured",
+  "facts": [
+    "syphax-captured"
+  ],
+  "who": [
+    "syphax",
+    "laelius",
+    "masinissa"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "syphax-captured"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "camps-burned"
+  ]
+}

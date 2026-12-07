@@ -1,0 +1,27 @@
+{
+  "title": "The army in Iberia elects Hannibal",
+  "facts": [
+    "army-elects-hannibal"
+  ],
+  "who": [
+    "hannibal",
+    "hasdrubal-the-fair"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "army-elects-hannibal"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "221",
+      "to": "221",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "oath-at-the-altar-237"
+  ]
+}

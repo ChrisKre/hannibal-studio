@@ -1,0 +1,15 @@
+{
+  "claim": "Publius Scipio sent his brother Gnaeus to conduct the campaign in Iberia and himself went back to Italy by sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "He then despatched his brother Gnaeus to conduct the campaign in Iberia, while he himself turned back again to Italy by sea"
+    }
+  ],
+  "status": "compared",
+  "hook": "The brothers split: one goes to Iberia, the other back to Italy",
+  "compared": {
+    "hash": "3aed237c6142cadd96d279d42dc6e4ad8e1111bc75456d942780f6aaa82d48c6"
+  }
+}

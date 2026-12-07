@@ -1,0 +1,9 @@
+{
+  "fact": "syphax-captured",
+  "hash": "dce701abd5b2950e29340da5fa389fe5329a1898051ef18cf4df02fda52f9aff",
+  "verdict": "supported",
+  "reason": "Livy 30.12 [1]: Syphax was 'thrown from his horse, which was severely wounded', was 'made prisoner' and 'dragged alive into the presence of Laelius'. [2] calls it 'a spectacle calculated to afford peculiar satisfaction to Masinissa'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Hannibal escaped with a few horsemen and did not stop until he reached Adrumetum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-15",
+      "words": "Hannibal, escaping with a few horsemen, did not draw rein until he arrived safely at Adrumetum"
+    }
+  ],
+  "status": "compared",
+  "hook": "He survives his defeat",
+  "compared": {
+    "hash": "37917c9998d8419f0da193c7f1f2e608cfeae5390255ca29f65ebcb9cb49738c"
+  }
+}

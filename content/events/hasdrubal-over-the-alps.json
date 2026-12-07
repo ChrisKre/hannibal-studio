@@ -1,0 +1,19 @@
+{
+  "title": "Hasdrubal crosses the Alps",
+  "facts": [
+    "hasdrubal-crosses-the-alps"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "baecula-battle"
+  ]
+}

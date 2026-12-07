@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal took Saguntum after a siege that went into its eighth month",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "After a siege extending to the eighth month"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "he finally succeeded in taking the town"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius says Hannibal endured every kind of suffering and anxiety in the siege",
+  "compared": {
+    "hash": "6bc9f97de8bca5b9fe032ff6bf8ab066b17ebc8ad47089fd356a4ad718b040be"
+  }
+}

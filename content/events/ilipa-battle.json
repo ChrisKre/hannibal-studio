@@ -1,0 +1,26 @@
+{
+  "title": "Ilipa: the end of Carthage in Spain",
+  "facts": [
+    "ilipa-flight"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "ilipa",
+    "sure": "stated",
+    "from": [
+      "ilipa-flight"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubals-head"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "capua-goes-over",
+  "hash": "724ed955b2e43e0ae654739dc04db9e7a8489dd3d8d0bebff7b29d26ccf48c5e",
+  "verdict": "supported",
+  "reason": "Livy 23.7 [8]-[11] puts Hannibal at Capua (\"he would be at Capua the next day\"; \"on entering the city\") after the treaty with the Campanians. The guessed date of 216 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -13,6 +13,8 @@ export interface Download {
   format: "lacuscurtius" | "perseus-tei";
   book: number;
   chapters: [number, number];
+  /** More stretches of the same download, each a book and a range of its chapters (#107: Polybius 3, 7–11, 14–15). */
+  more?: { book: number; chapters: [number, number] }[];
 }
 export interface Meta {
   author: string;
@@ -31,10 +33,13 @@ const sha256 = (b: Buffer | string) => createHash("sha256").update(b).digest("he
 /** Same URL, same file in the cache. Downloads are data, never run. */
 export const cachePath = (root: string, url: string): string => join(root, "data", "cache", "downloads", `${sha256(url).slice(0, 16)}.${url.endsWith(".xml") ? "xml" : "html"}`);
 
-export function extract(d: Download, body: string): Chapters {
-  const [from, to] = d.chapters;
-  return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, d.book, from, to);
+export function extract(d: Download, body: string, book = d.book, chapters = d.chapters): Chapters {
+  const [from, to] = chapters;
+  return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, book, from, to);
 }
+
+/** Every stretch a download names: its first book and range, then any `more`. */
+const stretches = (d: Download): { book: number; chapters: [number, number] }[] => [{ book: d.book, chapters: d.chapters }, ...(d.more ?? [])];
 
 /** Writes the passages of one free document. Returns what it did, for the command line. */
 export async function rebuild(root: string, doc: string, opts: { offline?: boolean } = {}): Promise<string> {
@@ -54,12 +59,18 @@ export async function rebuild(root: string, doc: string, opts: { offline?: boole
   const hash = sha256(bytes);
   if (d.sha256 && d.sha256 !== hash)
     throw new Error(`${doc}: the download has changed since it was recorded (sha256 ${hash}, expected ${d.sha256}). Compare the two before accepting it.`);
-  const chapters = extract(d, bytes.toString("utf8"));
-  const [from, to] = d.chapters;
-  const missing = Array.from({ length: to - from + 1 }, (_, i) => from + i).filter((n) => !chapters.get(n)?.trim());
-  if (missing.length) throw new Error(`${doc}: chapters ${missing.join(", ")} were not found in the download`);
+  if (d.more?.length && d.format !== "perseus-tei") throw new Error(`${doc}: "more" works only for perseus-tei downloads, where one file holds every book`);
+  const text = bytes.toString("utf8");
+  const passages = new Map<string, string>();
+  for (const { book, chapters: [from, to] } of stretches(d)) {
+    const chapters = extract(d, text, book, [from, to]);
+    const missing = Array.from({ length: to - from + 1 }, (_, i) => from + i).filter((n) => !chapters.get(n)?.trim());
+    if (missing.length) throw new Error(`${doc}: chapters ${missing.map((n) => (d.more?.length ? `${book}.${n}` : n)).join(", ")} were not found in the download`);
+    for (const [n, t] of chapters) passages.set(`${book}.${n}`, t);
+  }
   // Passages are only ever what the download gives: old ones that it no longer gives are removed.
   for (const f of readdirSync(dir)) if (f.endsWith(".txt")) rmSync(join(dir, f));
-  for (const [n, text] of chapters) writeFileSync(join(dir, `${d.book}.${n}.txt`), text);
-  return `${doc}: ${chapters.size} passages, ${d.book}.${from}–${d.book}.${to}${d.sha256 ? "" : `\n  record in meta.json: "sha256": "${hash}"`}`;
+  for (const [id, t] of passages) writeFileSync(join(dir, `${id}.txt`), t);
+  const said = stretches(d).map(({ book, chapters: [from, to] }) => `${book}.${from}–${book}.${to}`).join(", ");
+  return `${doc}: ${passages.size} passages, ${said}${d.sha256 ? "" : `\n  record in meta.json: "sha256": "${hash}"`}`;
 }

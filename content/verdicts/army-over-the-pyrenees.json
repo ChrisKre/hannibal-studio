@@ -2,7 +2,7 @@
   "fact": "army-over-the-pyrenees",
   "hash": "ff5eaddd77aa493e67e09d9b2d344b93dca24488d36d94afd987a32d040c88b7",
   "verdict": "supported",
-  "reason": "Polybius 3.35.7: the rest of the army, εὔζωνον, 50,000 foot and about 9,000 horse, led through the Pyrenees to the crossing of the Rhone. The 90,000 at the start is in 3.35.1.",
+  "reason": "Polybius's Greek 3.35 [7] has the rest of the army 'εὔζωνον', 50,000 foot and about 9,000 horse, led through the Pyrenees towards the crossing of the Rhone. Section [1] gives the starting figure of about 90,000 foot that the hook uses.",
   "by": "fact-verifier",
   "date": "2026-12-07"
 }

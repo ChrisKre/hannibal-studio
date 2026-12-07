@@ -1,0 +1,20 @@
+{
+  "title": "Hannibal's sworn treaty with Philip of Macedon",
+  "facts": [
+    "treaty-with-philip"
+  ],
+  "who": [
+    "hannibal",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rings-in-the-senate-house"
+  ]
+}

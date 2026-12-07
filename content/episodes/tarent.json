@@ -1,0 +1,27 @@
+{
+  "number": 15,
+  "title": "Tarent bei Nacht",
+  "status": "outline",
+  "span": {
+    "from": "213",
+    "to": "212"
+  },
+  "question": "Was nützt eine Stadt, wenn der Feind ihre Burg behält?",
+  "events": [
+    "tarentum-taken-by-night"
+  ],
+  "threads": [
+    "allies-change-sides"
+  ],
+  "sets_up": [
+    {
+      "thread": "allies-change-sides",
+      "events": [
+        "tarentum-taken-by-night"
+      ]
+    }
+  ],
+  "gaps": [
+    "Hannibal's years in the south 215-212: no facts yet"
+  ]
+}

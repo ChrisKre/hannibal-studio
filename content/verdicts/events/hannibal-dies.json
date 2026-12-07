@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-dies",
+  "hash": "54648136b2cc449c134150fe4134928c871dee3e6bce50ae9b8d96f784fc1681",
+  "verdict": "supported",
+  "reason": "Livy 39.51 [1]-[12] sets Hannibal's death at his house while he was Prusias's guest, with Prusias's soldiers surrounding it, which supports the court of Prusias. The guessed dates 183-181 are not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

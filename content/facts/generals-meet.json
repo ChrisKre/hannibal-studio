@@ -1,0 +1,15 @@
+{
+  "claim": "The next day both commanders came out from their camps with a few horsemen and met",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-6",
+      "words": "Next day both commanders advanced from their camps attended by a few horsemen"
+    }
+  ],
+  "status": "compared",
+  "hook": "The two generals face each other before the battle",
+  "compared": {
+    "hash": "1ce40f84f84ae6ef657808f88443a041e380fe333fd8ae2bf5bf0736c437d578"
+  }
+}

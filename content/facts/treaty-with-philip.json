@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius gives the sworn treaty between Hannibal with the Carthaginians in his army and Xenophanes, envoy of King Philip of Macedon",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "This is a sworn treaty made between Hannibal, Mago, Barmocarus"
+    },
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "Xenophanes, son of Cleomachus of Athens, sent to us by King Philip, as his ambassador"
+    }
+  ],
+  "status": "compared",
+  "hook": "The war goes beyond Italy: Macedon joins Hannibal",
+  "compared": {
+    "hash": "f0135162caefa15b6fd06d81b4e73ea30ab4cbf45c987843b551eba5855c9f98"
+  }
+}

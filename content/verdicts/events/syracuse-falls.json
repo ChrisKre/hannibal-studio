@@ -1,0 +1,8 @@
+{
+  "event": "syracuse-falls",
+  "hash": "cbc45a9567f891e75c8257ba5defa313c22492fc4815e2c446f71a6c283ee405",
+  "verdict": "supported",
+  "reason": "Livy 25.31 [9]-[11] gives Archimedes' death in \"the manner in which Syracuse was captured\", with Marcellus present [10]. The guessed date of 212 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

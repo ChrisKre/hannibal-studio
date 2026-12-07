@@ -1,0 +1,27 @@
+{
+  "title": "Fabius takes Tarentum back",
+  "facts": [
+    "tarentum-retaken"
+  ],
+  "who": [
+    "fabius",
+    "tarentines"
+  ],
+  "where": {
+    "place": "tarentum",
+    "sure": "stated",
+    "from": [
+      "tarentum-retaken"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "new-carthage-falls"
+  ]
+}

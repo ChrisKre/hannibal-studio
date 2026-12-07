@@ -1,0 +1,23 @@
+{
+  "claim": "Scipio's men stormed New Carthage and killed everything they met, by Roman custom; Mago surrendered the citadel",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-15",
+      "words": "with directions to kill everything they met, and to spare nothing"
+    },
+    {
+      "source": "polybius-shuckburgh-10-15",
+      "words": "dogs cloven down the middle"
+    },
+    {
+      "source": "polybius-shuckburgh-10-15",
+      "words": "he sent to demand a promise of his life, and then surrendered"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius explains the Roman custom of killing everything in a stormed town",
+  "compared": {
+    "hash": "ae7a403eb3882fa811046de281492281740ac7d416ee5f4139061eefabbfc690"
+  }
+}

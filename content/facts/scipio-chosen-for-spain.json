@@ -1,0 +1,19 @@
+{
+  "claim": "Publius Cornelius, son of the Publius who had fallen in Spain, about twenty-four years old, stood for the command in Spain and was chosen by every voter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-26-18",
+      "words": "Publius Cornelius, son of Publius who had fallen in Spain, who was about twenty-four years of age, declaring himself a candidate"
+    },
+    {
+      "source": "livy-spillan-26-18",
+      "words": "every individual to a man, decided that Publius Scipio should be invested with the command in Spain"
+    }
+  ],
+  "status": "compared",
+  "hook": "The son takes his father's war",
+  "compared": {
+    "hash": "d21ca6c4ad2054d356809db3d3388a13f0900c0ae0957af3888be75df180785a"
+  }
+}

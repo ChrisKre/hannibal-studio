@@ -1,0 +1,8 @@
+{
+  "event": "mago-in-liguria",
+  "hash": "60a6a2fc2da7f7d349e8c293b39ee39da9e0449ace9306a694a942739f3692d4",
+  "verdict": "supported",
+  "reason": "Livy 28.46 [7]-[11] tells of Mago's crossing. The event gives no place, and the guessed date 205 is not contradicted ([12] has Hasdrubal's destruction two years before).",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

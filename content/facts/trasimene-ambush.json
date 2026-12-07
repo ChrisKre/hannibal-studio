@@ -1,0 +1,31 @@
+{
+  "claim": "At the Thrasymene lake the Romans were caught in a thick mist by enemies charging from higher ground on every side; Flaminius was killed by Celts and about fifteen thousand Romans fell in the valley",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-82",
+      "words": "the Thrasymene lake on his right"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "the mist was so thick"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "they were attacked simultaneously on front, rear, and both flanks"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "Flaminius himself, in a state of the utmost distress and despair, was attacked and killed by a company of Celts"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "As many as fifteen thousand Romans fell in the valley"
+    }
+  ],
+  "status": "compared",
+  "hook": "A whole army ambushed in fog",
+  "compared": {
+    "hash": "db5f878cdb74ad595dec99394731e4c654bff2a1e9899a50e6648c8e4c954e57"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The oxen with burning faggots",
+  "facts": [
+    "oxen-with-torches"
+  ],
+  "who": [
+    "hannibal",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-the-delayer"
+  ]
+}

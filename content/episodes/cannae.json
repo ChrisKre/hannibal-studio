@@ -1,0 +1,29 @@
+{
+  "number": 11,
+  "title": "Cannae",
+  "status": "outline",
+  "span": {
+    "from": "216-07",
+    "to": "216-08"
+  },
+  "question": "Wie umzingelt ein kleineres Heer ein größeres?",
+  "events": [
+    "cannae-battle"
+  ],
+  "threads": [
+    "rome-does-not-break",
+    "who-tells-it"
+  ],
+  "pays_off": [
+    {
+      "thread": "who-tells-it",
+      "events": [
+        "cannae-battle"
+      ],
+      "recalls": [
+        "der-schwur"
+      ]
+    }
+  ],
+  "note": "Polybius and Livy give different numbers of dead (70,000 against 45,500 foot); the episode says so."
+}

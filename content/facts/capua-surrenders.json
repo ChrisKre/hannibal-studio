@@ -1,0 +1,19 @@
+{
+  "claim": "The senate of Capua sent envoys to surrender the city to the Romans, and the gate of Jupiter was opened to a Roman legion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-26-14",
+      "words": "sent ambassadors to surrender Capua to the Romans"
+    },
+    {
+      "source": "livy-spillan-26-14",
+      "words": "the gate of Jupiter, which faced the Roman camp, was opened by order of the proconsul"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome punishes the city that changed sides",
+  "compared": {
+    "hash": "725cbbce63570b9f773bab4a58b539071f9d92e322c46325281aeac9cb913ed7"
+  }
+}

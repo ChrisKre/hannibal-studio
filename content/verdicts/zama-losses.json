@@ -1,0 +1,9 @@
+{
+  "fact": "zama-losses",
+  "hash": "3271a54a6b3d65bc497d45db050a2a0b263c897ef15652f8c722b2aa8b7ecd73",
+  "verdict": "supported",
+  "reason": "Polybius 15.14: 'On the Roman side there fell over fifteen hundred, on the Carthaginian over twenty thousand, while the prisoners taken were almost as numerous.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

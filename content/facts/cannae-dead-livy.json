@@ -1,0 +1,26 @@
+{
+  "claim": "Livy's Latin gives forty-five thousand five hundred foot and two thousand seven hundred horse said to have been slain at Cannae, citizens and allies in about equal parts",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "quadraginta quinque milia quingenti pedites, duo milia septingenti"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "caesi dicuntur"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "there being an equal number of citizens and allies, are said to have been slain"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "cannae-dead-polybius"
+  ],
+  "hook": "Spillan's translation drops five thousand five hundred: it has 'Forty thousand foot'; the Latin has 45,500",
+  "compared": {
+    "hash": "465cfe3f1faea1421c1cd3b1f2e000cacc215e21f017d88de658c4c6584bf9f1"
+  }
+}

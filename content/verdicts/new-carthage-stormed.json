@@ -1,0 +1,9 @@
+{
+  "fact": "new-carthage-stormed",
+  "hash": "0b12a418b8c1760540b1b541de6d23701adbd68587b0ecee2c4e9133417b52d5",
+  "verdict": "supported",
+  "reason": "Polybius 10.15: Scipio let his men attack 'according to the Roman custom, with directions to kill everything they met'. Polybius explains the custom ('The object of this is, I suppose, to strike terror'). Mago, at the citadel, asked for his life 'and then surrendered'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

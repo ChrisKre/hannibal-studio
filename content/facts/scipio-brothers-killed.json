@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Publius Scipio fell in Spain, run through with a lance, and his brother Gnaeus was killed twenty-nine days later, in the eighth year after he came to Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-25-34",
+      "words": "was run through the right side with a lance"
+    },
+    {
+      "source": "livy-spillan-25-34",
+      "words": "the Roman general had fallen"
+    },
+    {
+      "source": "livy-spillan-25-36",
+      "words": "Cneius Scipio was slain in the eighth year after his arrival in Spain, and on the twenty-ninth day after the death of his brother"
+    }
+  ],
+  "status": "compared",
+  "hook": "Both Roman commanders in Spain die within a month",
+  "compared": {
+    "hash": "95319e0ce1c68f861e5d6cca9c2cf6c4f67975a1be564f4538d34cb91f880ee4"
+  }
+}

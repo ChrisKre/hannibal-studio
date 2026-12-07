@@ -1,0 +1,42 @@
+{
+  "number": 1,
+  "title": "Der Schwur",
+  "status": "outline",
+  "span": {
+    "from": "238",
+    "to": "221"
+  },
+  "question": "Warum schwört ein Neunjähriger, nie Roms Freund zu sein, und woher wissen wir das?",
+  "events": [
+    "oath-at-the-altar-237",
+    "army-elects-hannibal-221"
+  ],
+  "threads": [
+    "the-oath",
+    "who-tells-it",
+    "carthage-at-home"
+  ],
+  "sets_up": [
+    {
+      "thread": "the-oath",
+      "events": [
+        "oath-at-the-altar-237"
+      ]
+    },
+    {
+      "thread": "who-tells-it",
+      "events": [
+        "oath-at-the-altar-237"
+      ]
+    },
+    {
+      "thread": "carthage-at-home",
+      "events": [
+        "army-elects-hannibal-221"
+      ]
+    }
+  ],
+  "gaps": [
+    "The First Punic War, Hamilcar in Spain, Hasdrubal's treaty and death: no facts yet (Polybius 1-2, 3.9-3.15 are partly in the library now)"
+  ]
+}

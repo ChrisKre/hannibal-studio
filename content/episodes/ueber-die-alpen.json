@@ -1,0 +1,29 @@
+{
+  "number": 5,
+  "title": "Über die Alpen",
+  "status": "outline",
+  "span": {
+    "from": "218",
+    "to": "218"
+  },
+  "question": "Wie kommt ein Heer mit Elefanten vor dem Winter über die Alpen?",
+  "events": [
+    "march-to-the-alps",
+    "alps-crossing",
+    "alps-into-the-plain",
+    "alps-what-was-left"
+  ],
+  "threads": [
+    "elephants",
+    "who-tells-it"
+  ],
+  "sets_up": [
+    {
+      "thread": "who-tells-it",
+      "events": [
+        "alps-what-was-left"
+      ]
+    }
+  ],
+  "note": "The episode of the Alps video (#28). Whether the 8 to 10 minute Alps video is this episode or a shorter cut of it is open."
+}

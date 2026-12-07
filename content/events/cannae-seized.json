@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal seizes the grain store at Cannae",
+  "facts": [
+    "hannibal-seizes-cannae"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "cannae",
+    "sure": "stated",
+    "from": [
+      "hannibal-seizes-cannae"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "oxen-escape"
+  ]
+}

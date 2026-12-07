@@ -1,0 +1,28 @@
+{
+  "number": 30,
+  "title": "Der Preis",
+  "status": "outline",
+  "span": {
+    "from": "202",
+    "to": "201"
+  },
+  "question": "Was kostet Karthago die Niederlage?",
+  "events": [
+    "peace-of-201"
+  ],
+  "threads": [
+    "elephants",
+    "carthage-at-home"
+  ],
+  "pays_off": [
+    {
+      "thread": "elephants",
+      "events": [
+        "peace-of-201"
+      ],
+      "recalls": [
+        "ueber-die-rhone"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "hasdrubal-dies-fighting",
+  "hash": "3b3cbf4fb74ad2ecfc93d3d07d7d687bf9a80acdb148848d68380edfd4771ada",
+  "verdict": "supported",
+  "reason": "Polybius 11.1 describes the battle against Livius and Claudius. 11.2: 'Hasdrubal had behaved on this occasion, as throughout his whole life, like a brave man, and died fighting.'",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}

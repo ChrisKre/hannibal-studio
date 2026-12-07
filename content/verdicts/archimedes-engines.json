@@ -1,0 +1,9 @@
+{
+  "fact": "archimedes-engines",
+  "hash": "0de8ea37293474db4b97e83aff232436fd808c7aab34415ce2f9c57e8850f137",
+  "verdict": "supported",
+  "reason": "Polybius 8.5: Marcellus commanded the fleet and planned to assault by sea; it also has 'the genius of one man is more effective than any numbers whatever'. 8.7: Archimedes 'had constructed catapults to suit every range', which checked the ships' 'advance and attack', until Marcellus brought up his ships 'under cover of night'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07",
+  "doubted": true
+}
