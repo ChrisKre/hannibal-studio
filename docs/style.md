@@ -1,0 +1,141 @@
+# Style guide
+
+How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. Every rule is a number or a still. Each row says where it stands:
+
+- **Decided**: the owner chose it on the style sheet (6 and 7 December 2026, [decisions](decisions.md)).
+- **Proposal**: a number from the mock-ups that the owner has seen in a picture but not fixed. It holds until someone brings a better one.
+- **Open**: not clear yet; the row links its discussion. Do not build on it.
+
+**None of this is in the code yet.** The studio still draws the fresco look. The painted look comes in beside it through [#69](https://github.com/ChrisKre/hannibal-studio/issues/69); the mock-up code is outside git ([painted-look-and-effects](design/painted-look-and-effects.md)). Sizes are in layout units: 720 on the short side of the picture.
+
+## House style and campaign theme
+
+The look has two levels (decided). The **house style** is the same in every campaign and makes a video recognisably this channel. A **campaign theme** is a small set of values on top, so a new campaign (Caesar, the Huns, a medieval one) is a new theme and not new drawing code.
+
+| House style, shared | Campaign theme, set once per campaign |
+|---|---|
+| Layer order | Light: the ladder's sun positions and colour grade, the night colour |
+| Counter signs, their states and how they move | Palette: ground, rock, woods, rivers, the sides' colours |
+| Date scroll, source cards, tags, time track | Material of counters and sheets |
+| Effects and camera rules | Lettering |
+| Layout sizes and margins | Ornament: standards' finial and emblem, portrait frame |
+
+The rest of this page is the house style and the **Hannibal theme**.
+
+## Layer order
+
+Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
+
+## Light
+
+Decided: a theme has a **ladder of four lights**, and a scene's time track picks the rung. Evening is the default when a scene names no time. The light follows the hour the script names and moves continuously when time is fast-forwarded ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)). Each hour names its fact or is marked as an assumption; the time plate shows in the preview and is hidden in the film.
+
+| Rung | Sun (towards east, north, up) | Warm grade | Cast shadows | Use | Still |
+|---|---|---|---|---|---|
+| Day | −0.6, 0.5, 0.8 | 0.15 | none | Plain explaining | [still](style/light-day.jpg) |
+| Evening (default) | −0.8, 0.35, 0.5 | 0.5 | soft, strength 0.4 | Most scenes | [still](style/light-evening.jpg) |
+| Golden hour | −0.9, 0.3, 0.27 | 0.85 | long, strength 0.58 | Key moments | [still](style/light-golden-hour.jpg) |
+| Night | as evening | 0.1 | as evening | Where a fact gives night | [still](style/light-night.jpg) |
+
+The rungs are decided; the numbers are proposals. The stills carry the time plate, which the film hides. Known limit: golden hour lowers the contrast of small signs, so counters in it should not be smaller than 19 units.
+
+## Palette (Hannibal theme)
+
+Decided: palette A, the evening palette. Two alternatives stay on file for later scenes, not for mixing inside one: wall painting (matte ochre and terracotta) and Mediterranean (olive green, pale limestone, deep blue water). Dropped: mosaic ground, the pale old-map palette.
+
+Ground colour by height (proposal):
+
+| Height, m | 0 | 450 | 900 | 1400 | 1900 | 2400 | 2900 | 3500 |
+|---|---|---|---|---|---|---|---|---|
+| Colour | `#a2a348` | `#9fa046` | `#9c9a48` | `#a39458` | `#b0996c` | `#b89c7c` | `#cdb89a` | `#eadcc6` |
+
+| Part | Colours | Standing |
+|---|---|---|
+| Rock on steep ground | `#b09672` | Proposal |
+| Shade, light, cast shadow | `#2b1a10`, `#ffe9b8`, `#3b2a3f` | Proposal |
+| Woods, dark to lit | `#263014`, `#40501f`, `#6b7a30`, `#e0cc80` | Proposal; woods are invented ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)) |
+| Rivers: bank, edge, body, glint | `rgba(240,226,186,.55)`, `#2c4558`, `#4f7fa6`, `rgba(214,226,230,.8)` | Proposal |
+
+Colours per side, as fill and light edge:
+
+| Side | Fill | Light | Standing |
+|---|---|---|---|
+| Carthaginians | `#5e2a63` | `#9a66a0` | Decided (Tyrian purple) |
+| The marching column | `#6d3a68` | `#a0749c` | Proposal |
+| Allobroges and other Gauls | `#2a5876` | `#5f90b0` | Proposal |
+| Romans | `#8f2a22` | `#c66a5c` | Proposal |
+
+## Counters
+
+Decided: counters are **painted wood blocks** in two styles, both kept, and a scene or a single group in it can name which one it uses. Each has a plain state and a hero state. The signs never change between campaigns. Dropped: glazed tile, bronze. [Still](style/counters-wood.jpg).
+
+| Style | Look |
+|---|---|
+| `wood-worn` (W1) | Wooden rim with grain, painted face in the side's colour, paint worn at the edges, cream sign |
+| `wood-clean` (W2) | Wooden rim, clean colour face, cream sign, the block's side visible below and right |
+
+| Sign | Means |
+|---|---|
+| Crossed diagonals | Foot |
+| One diagonal | Horse; also the marching column |
+| Bow with arrow | Archers (only where a fact names them) |
+
+| State | When | Look |
+|---|---|---|
+| Plain | Marching, wide views | The block alone |
+| Hero | The camera is close and the unit is what the beat is about | 1.3 times the size, a rim in the side's light colour, its name on a sheet below |
+
+Sizes by camera distance (proposals, from the mock-ups):
+
+| Camera, metres per unit | Counter size, units | Note |
+|---|---|---|
+| Wider than 12 | 15 (column), 19 (others) | Below 13 the sign stops reading |
+| 5 to 6.5 | 20 to 27 | Fights read best here |
+| Closer than 5 | Do not go closer on open ground | The invented woods dwarf the troops |
+
+## Standards
+
+Decided: three ranks, the portrait inside the cloth of rank 1, the wooden pole. [Still](style/standards.jpg).
+
+| Rank | For | Pole | Cloth | Detail | Standing |
+|---|---|---|---|---|---|
+| 1 | The commander | 132 | 60 × 72 | Gilt border and fringe, finial (crescent over a disc), tassels, round portrait place 34 across, name sheet above in 14 | Decided; sizes are proposals |
+| 2 | Officers | 92 | 40 × 44 | Emblem only, name sheet in 10.5 | Decided; sizes are proposals |
+| 3 | Minor figures | | | The pennant was not liked | Open, [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) |
+
+Portraits (source, who, how an illustration is marked) and each side's emblem are open, [#143](https://github.com/ChrisKre/hannibal-studio/issues/143). Until then the portrait place stays empty.
+
+## Lettering
+
+| Use | Typeface | Size | Standing |
+|---|---|---|---|
+| Names, dates, region names | Cinzel 700, capitals | Date scroll 17, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
+| Card headings | Cinzel 700, letter-spaced | 12 | Proposal |
+| Card text | Alegreya 700 and italic | 16 | Proposal |
+| Captions | Alegreya Sans 500 | 19 | Proposal |
+
+Labels on the map are cream (`#fbf6e8`) with a dark soft shadow.
+
+## Sheets: scroll, cards, tags
+
+Decided: one material for all of them, between parchment and papyrus (lighter than full papyrus), and **no meander** or other border ornament. [Still](style/sheets.jpg): the material lies between AB2 and AB3 there.
+
+| Part | Shape | Standing |
+|---|---|---|
+| Material | Fill 62 % of the way from `#eee3c6` to `#d8be86`, faint woven fibres, slightly rough edge, ink `#2b1a0c` | Material decided; numbers proposals |
+| Date scroll | Top left at 18, 16; height 34; a rolled end at each side | Position decided |
+| Source card | Width 330; heading, one bold line, one italic line | Proposal |
+| Caption | Centred, 76 above the lower edge, height 42 | Proposal |
+| Evidence tag | Height 30, a 6-wide edge: green `#3d6b3a` for a compared fact, red `#a2462c` for shown without a source | Colours proposal; whether tags show in the film is open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) |
+
+## Effects
+
+The owner liked every effect in the catalogue of the [design page](design/painted-look-and-effects.md#effects). Which a video uses, how long each may last and what a picture may show beyond its fact are open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). Two rules stand already: every beat names something visible that happens, and an effect is a claim that needs its fact or a mark.
+
+## Not in the style yet
+
+| Element | Where |
+|---|---|
+| Walled towns | Open, [#144](https://github.com/ChrisKre/hannibal-studio/issues/144) |
+| Houses as small signs, camp fires with smoke | Dropped by the owner; embers only where a beat names fires |
+| Themes for other campaigns | When a campaign is planned |
