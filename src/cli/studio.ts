@@ -331,7 +331,10 @@ async function libraryAdd(args: string[]): Promise<number> {
   }
 }
 
-/** `library pages DOC [--ocr]`: a registered book's text as one passage per printed page (stories #24, #25). */
+/**
+ * `library pages DOC [--ocr]`: a registered book's text as one passage per printed page (stories #24, #25), or, for an
+ * e-book registered with chapter marks, one passage per chapter and section (#63).
+ */
 async function libraryPages(args: string[]): Promise<number> {
   const [doc] = args.filter((a) => !a.startsWith("--"));
   if (!doc) return fail("Usage: library pages DOC [--ocr]");
@@ -339,6 +342,21 @@ async function libraryPages(args: string[]): Promise<number> {
   const lib = privateLibrary();
   if (!lib) return fail("HANNIBAL_LIBRARY is not set.");
   const { writePages } = await import("../library/pages.ts");
+  const { chapterFile, writeChapters } = await import("../library/chapters.ts");
+  const metaPath = join(lib, doc, "meta.json");
+  if (existsSync(metaPath) && chapterFile(JSON.parse(readFileSync(metaPath, "utf8")))) {
+    // An e-book without printed pages: passages by chapter and section (#63).
+    try {
+      const r = await writeChapters(lib, doc);
+      console.log(`${doc}: ${r.passages.length} passages by chapter and section (${r.passages[0].name} … ${r.passages.at(-1)!.name}), ${Object.keys(r.titles).length} chapters, from ${r.file}`);
+      console.log(`  note numbers marked: ${r.notes_marked}; figure captions moved to passages.json: ${r.figures.length}; part title pages left out: ${r.skipped_pages.join(", ") || "none"}`);
+      if (r.unplaced_lines) console.log(`  ${r.unplaced_lines} lines stand before chapter 1 was found: look at the chapter range`);
+      console.log(`  below the quality line, worst first: ${r.low.slice(0, 20).join(", ") || "none"}`);
+      return 0;
+    } catch (e) {
+      return fail((e as Error).message);
+    }
+  }
   try {
     const started = Date.now();
     const progress = (done: number, of: number): void => {

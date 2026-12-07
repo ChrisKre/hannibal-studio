@@ -23,9 +23,27 @@ export interface PrintedRange {
   first: number;
 }
 
+/** Where an e-book's chapters are and how it marks them (story #63): for a book without printed pages. */
+export interface ChapterMarks {
+  /** First and last PDF page of the numbered chapters. */
+  pdf: [number, number];
+  /** Chapter numbers alone on a line: "XII" or "12". */
+  numbers: "roman" | "arabic";
+  /** Sections: a Roman numeral alone on a line, or a heading in capitals. */
+  sections: "numerals" | "headings";
+}
+
+/** A part outside the numbered chapters, cited by its name: an introduction, conclusions. */
+export interface NamedPart {
+  name: string;
+  pdf: [number, number];
+}
+
 export interface FileEntry {
   path: string;
   printed?: PrintedRange[];
+  chapters?: ChapterMarks;
+  parts?: NamedPart[];
   note?: string;
 }
 
@@ -96,6 +114,19 @@ export function problems(info: BookInfo): string[] {
       if (!Number.isInteger(a) || !Number.isInteger(b) || a < 1 || b < a || !Number.isInteger(r.first))
         out.push(`${f.path}: a printed range needs "pdf": [first, last] and "first" as whole numbers`);
     }
+    const range = (r: unknown): boolean => Array.isArray(r) && r.length === 2 && r.every((n) => Number.isInteger(n) && n >= 1) && r[0] <= r[1];
+    if (f.chapters) {
+      if (f.printed?.length) out.push(`${f.path}: a file is cited by printed page or by chapter, not both`);
+      if (!range(f.chapters.pdf)) out.push(`${f.path}: "chapters" needs "pdf": [first, last] as whole numbers`);
+      if (!["roman", "arabic"].includes(f.chapters.numbers)) out.push(`${f.path}: chapter "numbers" must be "roman" or "arabic"`);
+      if (!["numerals", "headings"].includes(f.chapters.sections)) out.push(`${f.path}: chapter "sections" must be "numerals" or "headings"`);
+    }
+    for (const p of f.parts ?? []) {
+      if (!f.chapters) out.push(`${f.path}: "parts" go with "chapters"`);
+      // A part's name must not look like a chapter or a page: "c3.1" and "p12" are taken.
+      if (!/^[a-z]+$/.test(p.name ?? "") || /^[cp]$/.test(p.name)) out.push(`${f.path}: part "${p.name}" needs a name of lower-case letters, such as "intro"`);
+      if (!range(p.pdf)) out.push(`${f.path}: part "${p.name}" needs "pdf": [first, last] as whole numbers`);
+    }
   }
   return out;
 }
@@ -151,13 +182,15 @@ export async function register(lib: string, doc: string, info: BookInfo, replace
         else seen.set(key, { file: path, page: i + 1 });
       });
       duplicates.push(...runs(pairs, path));
-      for (const r of f.printed ?? [])
-        if (r.pdf[1] > pages.length) throw new Error(`${f.path}: printed range ends at PDF page ${r.pdf[1]}, but the file has ${pages.length}`);
+      for (const r of [...(f.printed ?? []), ...(f.chapters ? [f.chapters] : []), ...(f.parts ?? [])])
+        if (r.pdf[1] > pages.length) throw new Error(`${f.path}: a range ends at PDF page ${r.pdf[1]}, but the file has ${pages.length}`);
     } else if (entry.format === "text") {
       entry.text = "extraction";
       if (!readFileSync(abs, "utf8").includes("\f") && !f.note) entry.note = "no page breaks: a search aid only, never cited";
     }
     if (f.printed) entry.printed = f.printed;
+    if (f.chapters) entry.chapters = f.chapters;
+    if (f.parts) entry.parts = f.parts;
     if (f.note) entry.note = f.note;
     files.push(entry);
   }
