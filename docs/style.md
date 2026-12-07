@@ -6,7 +6,7 @@ How the videos look, so that twenty minutes of film look like one hand and nobod
 - **Proposal**: a number from the mock-ups that the owner has seen in a picture but not fixed. It holds until someone brings a better one.
 - **Open**: not clear yet; the row links its discussion. Do not build on it.
 
-**In the code so far** ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)): all ten layers beside fresco, chosen with `--look painted` ([map](map.md#the-painted-look)): ground to paper with the rungs day, evening and golden hour (night is the scene's night mood), wood counters in both styles, standards of rank 1 and 2, sheets and lettering. A scene file cannot yet name a hero counter, a standard or a counter style per group; source cards and evidence tags are not built. Fresco stays the default until the owner has compared both. The mock-up code is outside git ([painted-look-and-effects](design/painted-look-and-effects.md)). Sizes are in layout units: 720 on the short side of the picture.
+**In the code** ([map](map.md#the-painted-look)): all ten layers, with the rungs day, evening and golden hour (night is the scene's night mood), wood counters in both styles, standards of rank 1 and 2, sheets and lettering. The owner chose this look for the film on 7 December 2026, having seen the half minute in both; `--look fresco` still draws the old one. A scene file cannot yet name a hero counter, a standard or a counter style per group; source cards and evidence tags are not built. The mock-up code is outside git ([painted-look-and-effects](design/painted-look-and-effects.md)). Sizes are in layout units: 720 on the short side of the picture.
 
 ## House style and campaign theme
 

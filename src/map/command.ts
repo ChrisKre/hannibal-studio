@@ -4,16 +4,19 @@
  * `npm run map -- stills [STAGE [SHOT…]]`          the owner's stills, drawn by headless Chrome, into renders/map
  *      `--look painted [--light R]`                 in the painted look (docs/style.md) instead of fresco
  */
+import { lookArgs } from "../scene/command.ts";
 import { fetchInputs } from "./provenance.ts";
 
 export async function map(root: string, args: string[]): Promise<number> {
   const [sub, ...more] = args;
-  // --look and --light take a value; every other --word is a flag.
-  const valued: Record<string, string> = {};
-  const rest: string[] = [];
-  for (let i = 0; i < more.length; i++) {
-    if (more[i] === "--look" || more[i] === "--light") valued[more[i]!.slice(2)] = more[++i] ?? "";
-    else rest.push(more[i]!);
+  // --look and --light take a value (also when npm kept the option for itself); every other --word is a flag.
+  let valued: { look?: string; light?: string } = {};
+  let rest = more;
+  try {
+    ({ look: valued, rest } = lookArgs(more));
+  } catch (e) {
+    console.error((e as Error).message);
+    return 1;
   }
   const flags = new Set(rest.filter((a) => a.startsWith("--")));
   const names = rest.filter((a) => !a.startsWith("--"));

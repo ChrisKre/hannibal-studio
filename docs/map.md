@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). Its ground and light are built beside fresco and chosen with `--look painted` ([below](#the-painted-look)); fresco stays the default until the owner has compared both on the half minute ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)). What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
+The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). The owner saw the half minute in both and chose it for the film (7 December 2026, [decisions](decisions.md)): a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md).
 
 ## Commands
 
@@ -57,7 +57,7 @@ Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look pai
 
 ## The painted look
 
-`npm run scene -- stills SCENE --look painted` and `npm run preview -- SCENE --look painted` draw a scene on the painted campaign map of the [style guide](style.md) instead of fresco. Nothing changes without the option. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
+`npm run scene -- stills SCENE` and `npm run preview -- SCENE` draw a scene on the painted campaign map of the [style guide](style.md); `--look fresco` draws the old look. In PowerShell the `--` before the scene's name is lost and npm keeps options such as `--look` for itself; the commands give them back, so the same line works there too. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
 
 | Layer, bottom to top | Drawn from | Measured or invented |
 |---|---|---|
