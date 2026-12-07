@@ -1,0 +1,95 @@
+{
+  "title": "Über die Rhône (Pilot: der Fluss und Hanno)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "der-fluss",
+      "text": "Hannibals Heer steht an der Rhône, etwa vier Tagesmärsche vom Meer entfernt. Hier, sagt Polybius, fließt der Fluss in einem einzigen Strom. Hier will Hannibal hinüber.",
+      "see": "The army's column arrives at the west bank of the Rhône, inland from the coast; the river below the place splits into arms towards the sea, above it runs as one broad stream. A small caption: 'etwa vier Tagesmärsche vom Meer'",
+      "facts": [
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "id": "rom",
+      "text": "Und Rom? Der römische Feldherr Publius Cornelius landet mit sechzig Schiffen an einer Mündung der Rhône. Er glaubt, Hannibal sei noch weit entfernt.",
+      "see": "At the coast, sixty ship marks come in along the shore and put an army ashore at a mouth of the Rhône near Massalia; a Roman mark settles there, far downstream of Hannibal's column",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "boote",
+      "text": "Hannibal kauft den Leuten am Fluss ihre Boote und Einbäume ab. Seine Männer höhlen weitere Baumstämme aus. Nach zwei Tagen, schreibt Polybius, liegen unzählige Fahrzeuge am Ufer.",
+      "see": "Along the west bank, boat marks appear one by one, then more and more, until the bank is lined with them; a day counter goes from 1 to 2",
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "das-andere-ufer",
+      "text": "Doch drüben stehen Bewaffnete. Livius nennt sie Volcae: Sie haben fast ihr ganzes Volk über den Fluss gebracht. Polybius spricht nur von einer Menge Barbaren.",
+      "see": "On the east bank, opposite the boats, a long line of Gallic marks gathers and fills the bank. A small caption: 'Livius: Volcae · Polybius: eine Menge Barbaren'",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "id": "die-frage",
+      "text": "Wie kommt ein Heer über einen Fluss, dessen anderes Ufer der Feind hält?",
+      "see": "Boats on one bank, Gauls on the other; the river between them stays empty",
+      "without_fact": "question"
+    },
+    {
+      "id": "hanno",
+      "text": "Mit Gewalt geht es nicht, warten kann er auch nicht, so Polybius. In der dritten Nacht schickt Hannibal einen Teil des Heeres flussaufwärts, unter Hanno, mit Führern aus der Gegend.",
+      "see": "Night. A smaller Carthaginian mark detaches from the camp and moves north along the west bank, away from the crossing place; the camp and the Gallic line stay where they are",
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "die-insel",
+      "text": "Einen Tagesmarsch stromauf teilt eine Insel den Fluss. Dort setzen Hannos Männer auf Flößen über. Die Spanier, erzählt Livius, legen ihre Kleider in Schläuche, die Schilde darauf, und schwimmen hinüber.",
+      "see": "Upstream, an island splits the river in two; Hanno's mark crosses at the island to the east bank. A small caption: 'Polybius: 200 Stadien · Livius: etwa 25 Meilen'",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "rauch",
+      "text": "Dann ziehen sie am anderen Ufer flussabwärts. Rauch steigt auf: das verabredete Zeichen. Hannibal befiehlt, in die Boote zu steigen.",
+      "see": "Hanno's mark moves south along the east bank, behind the Gallic line; a column of smoke rises from it. At the crossing place, the boats fill with marks",
+      "facts": [
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "ueberfahrt",
+      "text": "Die großen Boote fahren oberhalb der Einbäume und fangen die Strömung für sie ab. Hinter ihnen schwimmen Pferde, an Zügeln vom Heck gezogen. Die Ruderer schreien, die Gallier drüben singen ihre Kriegslieder.",
+      "see": "The boats push off together: a row of larger boats on the upstream side, the small canoes in their lee, horse marks swimming behind the sterns; the Gallic line moves down to the water's edge to meet them",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks"
+      ]
+    },
+    {
+      "id": "von-hinten",
+      "text": "Da fällt Hanno ihnen in den Rücken. Ihr Lager brennt, sagt Polybius; Livius sagt, es wird erobert. Die Gallier fliehen.",
+      "see": "Hanno's mark strikes the Gallic camp behind the line; the camp mark flares. The Gallic line breaks and scatters away from the river as the first boats reach the east bank. A small caption: 'Polybius: Lager in Brand · Livius: Lager erobert'",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "die-elefanten",
+      "text": "Doch die schwerste Aufgabe, sagt Polybius, liegt noch vor ihm: siebenunddreißig Elefanten.",
+      "see": "The Gallic marks are gone from the east bank; at the crossing place on the near bank, 37 elephant marks stand at the water's edge",
+      "facts": [
+        "elephants-thirty-seven"
+      ]
+    }
+  ]
+}
