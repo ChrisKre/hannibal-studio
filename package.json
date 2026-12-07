@@ -22,6 +22,7 @@
     "timeline": "node src/cli/studio.ts timeline",
     "uses": "node src/cli/studio.ts uses",
     "seen": "node src/cli/studio.ts seen",
+    "proposals": "node src/cli/studio.ts proposals",
     "test": "node --test \"tests/**/*.test.ts\"",
     "map": "node src/cli/studio.ts map",
     "scene": "node src/cli/studio.ts scene",

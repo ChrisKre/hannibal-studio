@@ -56,6 +56,24 @@ Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-rou
    - The run never ticks, approves or changes an episode's status.
    - **Rebuild the page** from an up-to-date `main`: `npm run pages -- DIR` (outside the repository), then publish `index.html` and `data/pages.json` to the same artifact with `publish_files` (`list_files` first). Any thread that merges a change to episodes, scripts, reviews, facts or events may rebuild it too.
 
+## Propose: daily, after Read
+
+Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Planned daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project; **not switched on** until the owner says so. It needs no library for outlines; a script beat resting on a book needs `HANNIBAL_LIBRARY`, which it sets like Read.
+
+New facts never rewrite the story silently: this run turns every episode that new facts have not reached into a proposal, and the size rule decides what merges itself.
+
+1. Read [AGENTS.md](../AGENTS.md), [storytelling](storytelling.md), the [series outline](design/series-outline.md) and the series brief, if it exists ([#125](https://github.com/ChrisKre/hannibal-studio/issues/125)). **Stop** if a Propose pull request (`routine/propose-*`) is still open. If tonight's Read pull request is not merged yet, say so and work from `main`: its facts come the next night, nothing is lost.
+2. `npm run proposals`. If it lists nothing, stop without a pull request.
+3. For each episode it lists, by kind:
+   - **outline**: read each new fact and its passage (`npm run find`, `npm run uses`). Update `events` (add an event that the episode now tells, or that `proposals` lists as told by no episode, where the episode's span holds it) and `gaps` (take off or narrow a gap the facts now fill; add one the facts open). Nothing else in the file: a split, a merge, a new question, title, order or part is written in the pull request as a suggestion for the owner, not into the file. Then `npm run seen -- ID outline`.
+   - **script** (`draft` or `review`): write the new or changed beat on the new facts, following [storytelling](storytelling.md); then `npm run -s script-packet -- SCRIPT > FILE` and give that file, and nothing else, to a fresh `fact-checker` agent; record its report with `npm run review -- FILE`. A sentence it finds unsupported is rewritten or the beat is dropped, and checked again, once; what is still unsupported is not proposed (say so). Never change a beat the new facts do not touch. Then `npm run seen -- ID script` (and `outline`).
+   - **correction** (`locked`, `published`): change nothing. Open one issue per episode labelled `needs-owner` with the correction warnings, unless one is open.
+   - Check each change against the series brief, once it exists, and the channel's focus on battles and strategy; say in the pull request where one pulls against it.
+4. **At most two pull requests a night**, from `main`: `routine/propose-DATE` with the changes that may merge themselves (outline-only, loose episodes), and `routine/propose-owner-DATE` with everything that waits for the owner (firm episodes, script beats). Never mix them, so the first is not held up by the second. Each lists every episode it touches and what changed, with the facts behind it.
+5. `npm run check` and `npm test` must pass. Open the pull requests labelled `routine`. CI sizes them: the outline-only one merges itself when the check passes ([lanes](lanes.md#workflow)); the other is `owner-review`.
+
+Hard rules, besides AGENTS.md: never change a question, title, number, thread, part, status, or a `locked` or `published` episode; never change `content/production.json`; never run `seen` without the change that handles the facts; never write a fact, event or verdict (that is Read's and Verify's work: a missing fact becomes a gap); never write `content/scenes/` or `content/checks/`. Script beats are the one exception to "routines never write `content/scripts/`", and they always wait for the owner.
+
 ## Build: twice a week (defined, not switched on)
 
 Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It is switched on only after the owner has approved step 1.2b, step 1.3 is open, and one run started by hand from a thread on a real story has been compared with what the owner would have done. Planned schedule: Tuesday and Thursday 02:00 Berlin, clear of Read (daily 03:31) and Verify (daily 05:41).
@@ -91,4 +109,4 @@ Stop without a pull request if the last product owner pull request is still open
 
 ## Not routines
 
-The owner's sample and `checked`, scripts, scenes and films. Routines never touch `content/checks/`, `content/scripts/` or `content/scenes/`.
+The owner's sample and `checked`, scripts, scenes and films. Routines never touch `content/checks/`, `content/scripts/` or `content/scenes/`, except Propose, which proposes script beats judged by the fact-checker for the owner.
