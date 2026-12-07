@@ -46,7 +46,7 @@ One claim.
 | `kind` is one of `number`, `event`, `date`, `place`, `person`, `disagreement`, `open question` | yes |
 | `status` is one of `placeholder`, `from memory`, `imported`, `compared`. Never `checked` | yes |
 | `words` must stand in the passage (spacing, case and curly quotes ignored) | yes, for free documents |
-| A private document's `words` are not written here | yes |
+| A private document's `words` are not written here. They are kept in the private library, `HANNIBAL_LIBRARY/words/FACT.json` (`{ "fact": "FACT", "words": { "SOURCE": ["…"] } }`), must stand on the page, and are covered by the hash where the library is; `compare` refuses a book fact without them | yes, where the library is |
 | `compared` needs every passage's text, `words` from each free source, and `compared.hash` equal to the current hash | yes. The check prints the hash to use |
 | `disputed_by` names facts that name this one back | yes |
 

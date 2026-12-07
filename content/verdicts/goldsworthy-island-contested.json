@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-island-contested",
-  "hash": "4874b90e1b267effbe88bee2eb8aad5fc72161aae58f676e3a325843ce49e6d5",
+  "hash": "75a982fc5ae6e29a6478942c91c942476a3e3b4ce30ebdd1eec3c378948abe13",
   "verdict": "partly",
-  "reason": "The claim is supported: p163 says the location of 'The Island' is again fiercely contested. The hook's 'last named stop before the Alps' is not said by the passage given. p163 only says the army next had to cross Allobrogian territory, without calling the Island the last stop. Livy 21.31.9, which this fact does not cite, names the Tricastini, the Vocontii, the Tricorii and the Druentia after it.",
+  "reason": "p163 says where 'The Island' lay is fiercely contested, which supports the claim. The hook's 'last named stop before the Alps' is not said by the passage.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

@@ -41,7 +41,7 @@ What step 1.2 found by doing this, and would have missed otherwise:
 One file per claim in `content/facts/`, with `"status": "placeholder"` until compared.
 
 - **The claim is no larger than its words.** If you need "they marched along the Isère", and the words say "the river", the claim is "the river". Never widen a claim to fit a script.
-- **Quote the shortest exact words** that carry the claim, several quotes if needed, each a substring of the passage. Where a translation could mislead, quote the original as well (or only), and say so in the `hook`.
+- **Quote the shortest exact words** that carry the claim, several quotes if needed, each a substring of the passage. For the owner's books the words go into `HANNIBAL_LIBRARY/words/FACT.json`, never into the fact ([content](../../../docs/content.md#facts-contentfactsidjson)). Where a translation could mislead, quote the original as well (or only), and say so in the `hook`.
 - **Rivals:** where another writer says something else, write that as its own fact and link both through `disputed_by`. Example: `view-of-italy` (Polybius: on the summit) and `livy-view-on-the-march` (Livy: a promontory, the next morning).
 - **Open questions** are facts too (`"kind": "open question"`), with the words that raise them: what the text does not settle, what needs a modern scholar, what must be calculated (e.g. which days "the setting of the Pleiades" means: compute it, do not borrow a date from memory).
 - **Hooks** say why a viewer would care, and are only as strong as the text. A hook may point out a translation's mistake when the library shows it.

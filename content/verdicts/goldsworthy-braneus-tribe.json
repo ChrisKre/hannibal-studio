@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-braneus-tribe",
-  "hash": "c971de8d7cb18af6d8b42fc5bae720b5ea18277a8e96483799dfc14fd6461222",
+  "hash": "887bac7ffd0c75d3c7a0f7d68cecbe8d3e19ea581264325dde6fc17662ac2f4e",
   "verdict": "partly",
-  "reason": "The claim is supported. Livy 21.31.5-9 places the quarrel among the Allobroges ('Having settled the contentions of the Allobroges'), and Goldsworthy p163 puts Braneus in one Gallic tribe and the Allobroges in another. The hook goes further: Livy 21.31 does not describe the later attack, and in Goldsworthy p163 the attackers are Allobrogian chieftains. Hannibal helped Braneus' faction, so even if Livy is right, the passages do not show that the attackers were the same people he helped.",
+  "reason": "The claim holds: Livy 21.31.5-9 puts the brothers' quarrel among the Allobroges ('Having settled the contentions of the Allobroges'), and p163 calls the Allobroges 'another' tribe. The hook goes further: Livy 21.31 says nothing of a later attack, and Livy [7] says Hannibal backed Braneus' side, the senate and leading men, not the whole tribe. So the passages do not show that the attackers were the same people he helped.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

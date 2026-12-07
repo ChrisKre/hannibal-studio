@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-ascent-november",
-  "hash": "85dd8ee7ce57a2595faab2653987e8a9902db7c10e381d67131f699591843e97",
+  "hash": "0174b9bd653274c8cbd1cccf1eccdb82b24cd671629afef3d489b1005e18b467",
   "verdict": "supported",
-  "reason": "Page 163 dates the start of the ascent of the pass to about the beginning of November 218 and marks it as 'probably'. The hook's 'modern historian' fits: on the same page the author reads Livy and Polybius as his sources and writes about what modern historians must keep in mind.",
+  "reason": "p163 says the ascent began probably around the beginning of November 218. The word 'probably' supports the hook.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }

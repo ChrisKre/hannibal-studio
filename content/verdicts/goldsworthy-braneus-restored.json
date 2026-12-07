@@ -1,8 +1,8 @@
 {
   "fact": "goldsworthy-braneus-restored",
-  "hash": "c62488c9aa05f8517d26c2a67d31fcd05aecff4bee42079f06e83de798b98728",
+  "hash": "44d40d266f67257a9108abe65518a2a80aa4f7724fe09904afe8dde653d5f0aa",
   "verdict": "supported",
-  "reason": "Goldsworthy p163 has Hannibal help the elder brother, Braneus, who supplies warm clothing among other things. Livy 21.31.6-8: the quarrel was 'referred to Hannibal for settlement', he 'restored the sovereign power to the elder' and was given supplies, 'particularly clothing, which the notorious cold of the Alps made it necessary to provide'.",
+  "reason": "p163 says Hannibal aided the elder brother, Braneus, in a power struggle and received warm clothing for the mountains. Livy 21.31.6-8 says the quarrel was 'referred to Hannibal for settlement', that he 'restored the sovereign power to the elder', and that in return he got supplies, 'particularly clothing, which the notorious cold of the Alps made it necessary to provide'.",
   "by": "fact-verifier",
   "date": "2026-12-06"
 }
