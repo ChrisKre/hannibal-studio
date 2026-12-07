@@ -25,5 +25,13 @@
       ]
     }
   ],
-  "note": "Polybius and Livy give different numbers of dead (70,000 against 45,500 foot); the episode says so."
+  "note": "Polybius and Livy give different numbers of dead (70,000 against 45,500 foot); the episode says so.",
+  "seen": {
+    "outline": [
+      "aemilius-falls",
+      "cannae-dead-livy",
+      "cannae-dead-polybius",
+      "cannae-encirclement"
+    ]
+  }
 }

@@ -22,6 +22,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | `npm run find -- [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json]` | Events with their facts, time, place and people, from a query index built in memory each run; with `--place` or `--who`, the entity's own facts ([content](docs/content.md#asking-the-files-find-timeline-uses)) |
 | `npm run timeline -- [same filters]` | Events in story order, one line each |
 | `npm run uses -- FACT…` | Which events, entities, script beats and episodes name a fact |
+| `npm run seen -- EPISODE [outline\|script]` | Records that an episode's outline or script has seen the facts now on its events; until then the check names the new ones ([content](docs/content.md#episodes-contentepisodesidjson)) |
 | `npm run sources` | A source entry for every passage in the free library |
 | `npm run library -- rebuild [DOC]` | Rebuilds the passages of free documents from their recorded, hashed downloads |
 | `npm run library -- add DOC INFO.json` | Registers one of the owner's books in `HANNIBAL_LIBRARY`: details, every file hashed, printed pages, splits and duplicates ([content](docs/content.md#documents-library)) |

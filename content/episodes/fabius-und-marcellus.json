@@ -35,5 +35,11 @@
       ]
     }
   ],
-  "note": "The title 'Schild und Schwert' is a later Roman saying about Fabius and Marcellus, not in the library yet: a working title until it has a source."
+  "note": "The title 'Schild und Schwert' is a later Roman saying about Fabius and Marcellus, not in the library yet: a working title until it has a source.",
+  "seen": {
+    "outline": [
+      "marcellus-killed",
+      "tarentum-retaken"
+    ]
+  }
 }

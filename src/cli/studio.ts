@@ -20,6 +20,7 @@ import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
 import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
+import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -67,6 +68,18 @@ function status(): number {
     const told = events.filter((id) => (p.read<Event>("events", id)!.facts ?? []).some((f) => p.isVerified(f))).length;
     console.log(`\nEvents: ${events.length}, told by a verified fact: ${told}, place and time verified: ${judged}; entities: ${p.ids("entities").length}`);
   }
+  try {
+    const without = factsWithoutEvent(p);
+    if (without.length) {
+      const u = readUnlinked(ROOT);
+      const backfill = without.filter((f) => (u.backfill ?? []).includes(f));
+      const outside = without.filter((f) => Object.hasOwn(u.outside ?? {}, f));
+      const fresh = without.filter((f) => !backfill.includes(f) && !outside.includes(f));
+      console.log(`Facts without an event: ${without.length} (to backfill: ${backfill.length}; fit none, with a reason: ${outside.length}; new: ${fresh.length}${fresh.length ? `: ${fresh.join(", ")}` : ""})`);
+    }
+  } catch {
+    console.log("Facts without an event: content/unlinked.json cannot be read. Run: npm run check");
+  }
   const scripts = p.ids("scripts");
   if (scripts.length) {
     console.log(`\nScripts:`);
@@ -85,6 +98,7 @@ function status(): number {
       const { next, needs } = episodeNeeds(p, e);
       const what = !next ? "" : needs.length ? `; for ${next} it needs ${needs.join("; ")}` : next === "review" ? "; ready for review" : `; ready for ${next}, which the owner approves`;
       console.log(`  ${String(e.number).padStart(2)} ${id} (${e.title}): ${e.status}${what}`);
+      for (const st of staleness(p, e)) console.log(`       stale: ${staleText(st)}`);
     }
   }
   const missing = p.ids("sources").filter((id) => p.passageText(id) === undefined);
@@ -480,6 +494,27 @@ async function library(args: string[]): Promise<number> {
 }
 
 /**
+ * `seen EPISODE [outline|script]`: records that the episode's outline (or script) has been looked at against the facts
+ * on its events now (#123). Run it in the pull request that handles the new facts, never to silence the check.
+ */
+function seen(args: string[]): number {
+  const [id, part = "outline"] = args;
+  if (!id || !["outline", "script"].includes(part)) return fail("Usage: seen EPISODE [outline|script]");
+  const file = join(ROOT, "content", "episodes", `${id}.json`);
+  if (!existsSync(file)) return fail(`There is no episode called "${id}".`);
+  const e = JSON.parse(readFileSync(file, "utf8")) as Episode;
+  if (part === "script" && typeof e.script !== "string") return fail(`${id} has no script yet.`);
+  if (e.status === "locked" || e.status === "published") return fail(`${id} is ${e.status}: a change to it is the owner's, through its correction warnings.`);
+  const facts = episodeEventFacts(new Project(ROOT), Array.isArray(e.events) ? e.events : []);
+  const before = new Set(e.seen?.[part as "outline"] ?? []);
+  e.seen = { ...(e.seen ?? {}), [part]: facts };
+  writeFileSync(file, `${JSON.stringify(e, null, 2)}\n`);
+  const added = facts.filter((f) => !before.has(f));
+  console.log(`${id}: its ${part} has seen ${facts.length} fact${facts.length === 1 ? "" : "s"} on its events${added.length ? `, ${added.length} of them new (${added.join(", ")})` : ", none new"}.`);
+  return 0;
+}
+
+/**
  * `size`: reads a pull request's changed files (GitHub's list, as JSON) on stdin, prints `small` or `big`, then why.
  * CI runs it from the base branch, so a pull request cannot change the rule that judges it.
  */
@@ -507,9 +542,10 @@ const code =
   : cmd === "find" ? find(ROOT, rest)
   : cmd === "timeline" ? timeline(ROOT, rest)
   : cmd === "uses" ? uses(ROOT, rest)
+  : cmd === "seen" ? seen(rest)
   : cmd === "size" ? size()
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);

@@ -89,6 +89,23 @@ Something that happened once, told by the facts of every source that tell it ([d
 | An event's id is not also a fact's | yes |
 | `topics` is a list of words. Which words is open ([#58](https://github.com/ChrisKre/hannibal-studio/issues/58)) | only that it is a list |
 
+### Every fact has an event: `content/unlinked.json`
+
+Built in [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) ([design](design/series-outline.md#keeping-the-outline-current-decided-7-december-2026-121)). A fact reaches the episodes only through an event, so **every fact is named by an event** (in its `facts`, or in `from` of its place or time), or by an entity (a fact about a place or a person: where it is, what it was called). The Read run links each new fact it writes to the event it tells, or writes a new event; a fact that fits none is listed here with the reason, and the run's digest repeats it.
+
+```json
+{
+  "backfill": ["carpetani-turn-back"],
+  "outside": { "polybius-no-divine-guide": "About how other historians wrote, not about anything that happened" }
+}
+```
+
+| Rule | Checked |
+|---|---|
+| A fact no event or entity names, and this file does not list, is a warning: add it to an event, write a new event, or give the reason under `outside` | yes |
+| `backfill` lists the facts that had no event when #122 was built (7 December 2026), once. Link each, then take it off; nothing new goes on it | yes: a listed fact that an event or entity names now is a warning |
+| `outside` gives each fact that fits no event a reason in words | yes: an empty reason, or a name that is not a fact, is an error |
+
 ## Entities: `content/entities/ID.json`
 
 A person, people, place or unit, with one id that events, the map and the army card share.
@@ -241,7 +258,8 @@ One video, with its status (decided 7 December 2026 on [#110](https://github.com
   "scene": "alpen-a",
   "status": "draft",
   "sample": ["…"],
-  "published": { "date": "2027-01-31", "url": "https://…", "facts": ["…"] }
+  "published": { "date": "2027-01-31", "url": "https://…", "facts": ["…"] },
+  "seen": { "outline": ["…"], "script": ["…"] }
 }
 ```
 
@@ -260,6 +278,7 @@ One video, with its status (decided 7 December 2026 on [#110](https://github.com
 - **After release:** a published episode is found by `npm run uses` through `published.facts`. A fact it used that has changed since the owner signed it, or no longer exists, is a warning on the episode: does the video need a correction note?
 - **The series outline** ([#107](https://github.com/ChrisKre/hannibal-studio/issues/107), [design](design/series-outline.md), open) adds fields the check does not judge yet: `sets_up` and `pays_off` (`[{ "thread", "events", "recalls": [EPISODE] }]`), `gaps` (what the library lacks for the span, in words) and `note`. Threads stay words.
 - `npm run status` lists the episodes in order, with their status and what each still needs for the next one.
+- **What new facts have not reached** (built in [#123](https://github.com/ChrisKre/hannibal-studio/issues/123)): `seen.outline` and `seen.script` list the facts on the episode's events (with the events that are `part_of` them) when its outline and its script were last looked at. A fact added to those events since, or taken off them, makes that part stale: a warning in `npm run check` and a `stale:` line in `npm run status`, naming the facts, until a pull request handles them and runs `npm run seen -- EPISODE outline` (or `script`), which writes the list again. The script counts once the episode names one; an episode without `seen` has seen nothing. `locked` and `published` episodes are not marked: their correction warnings above cover them. Never run `seen` only to silence the warning: the run that proposes the changes ([#124](https://github.com/ChrisKre/hannibal-studio/issues/124)) does, in the pull request that handles them.
 
 ## Scenes: `content/scenes/ID.json`
 
