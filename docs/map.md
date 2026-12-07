@@ -11,7 +11,7 @@ The look the videos are designed in is the painted campaign map of the [style gu
 | `npm run map -- fetch [--record]` | Downloads every input listed in `data/provenance.json` into `data/cache/dem` and checks its sha256. `--record` writes the hash of a new input; a changed file is refused |
 | `npm run map -- build [STAGE]` | Heights to relief, rivers and saddle in `data/cache/map/STAGE` (outside git); the record in `data/map/STAGE.build.json`. About 40 s for the Alps stage |
 | `npm run map -- route [STAGE]` | The routes chosen in `data/map/STAGE.routes.json`, each a least-cost path over the stage's heights, into `data/map/STAGE.route.ID.json` (in git). About 4 s |
-| `npm run map -- stills [STAGE [SHOT…]]` | Draws the shots in headless Chrome (GPU off) into `renders/map/STAGE` |
+| `npm run map -- stills [STAGE [SHOT…]] [--look painted [--light day\|evening\|golden]]` | Draws the shots in headless Chrome (GPU off) into `renders/map/STAGE`: the Alps stage's own four, or the ones a stage names in its `shots`. `--look painted` draws them in the [painted look](#the-painted-look) |
 
 ## The way through
 
@@ -42,6 +42,19 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **Modern things.** The surface model holds today's buildings and forests. At the scale of the whole stage they read as texture; close to Turin they may show.
 - **The pass.** The saddle is found in the heights, not taken from a list: the saddle nearest the search start (OpenStreetMap's Col Clapier) whose two sides both fall at least 50 m within 3 km. The route over it is one theory (decisions, 5 Dec 2026).
 
+## The Rhône stage
+
+`data/map/rhone.json`, built by `npm run map -- build rhone` (about 90 s): 371 by 209 km at 80 m a cell, from the sea and the mouths of the Rhône (about 43.2 N) to north of the Isère's mouth (about 45.1 N), and from about 2.5 E to 7.1 E, where it overlaps the Alps stage. It is the ground for the Rhône half of the Alps video ([#32](https://github.com/ChrisKre/hannibal-studio/issues/32)).
+
+- **Why so wide.** The facts place the crossing only as "about four days' march from the sea" where the river runs in one stream, Hanno's crossing 200 stades upstream at an island, and the Island four days' march above the crossing. No fact identifies any of them with a place, so the stage holds the whole stretch and marks none. A view is sharp down to about 80 m a layout unit, a picture some 100 km wide. **A close view of the crossing needs a stage of its own**, at a place a scene names as one theory, as the Alps stage does for Col Clapier.
+- **Thinned tiles.** The stage reads 35 tiles (2–9 E, 43–48 N). Each 3 by 3 block of GLO-30 pixels becomes its mean height (`thin` in the stage file), about 90 m: enough for 80 m cells, and the tiles need not all be held at full detail. The water value of a block is that of its middle pixel.
+- **Water on the whole catchment.** Rivers are computed at 120 m over all 35 tiles, so the Rhône arrives with the Saône, Lake Geneva's outflow, the Isère and the Durance: 95,694 km² at the sea in this build. About 15 km of the Saône's head beyond 48 N is left out. Rivers are drawn from 400 km² of land above; on flat land only from 3,000 km².
+- **Today's ground, not 218 BC's.** The lower Rhône is embanked and dammed today and its delta has grown seaward since antiquity; the coast, the lagoons and the harbour moles near Fos are the water body mask's, as they are now. The drawn river is where water would run over today's surface. Nothing on this stage says where the river's arms, islands or banks lay in 218 BC. Lagoons that the mask calls lakes (the Étang de Vaccarès, the Étang de Thau) are painted as level ground like every lake; the Étang de Berre is sea in the mask.
+- **The sea** is new with this stage: the mask's sea cells, one flat colour in fresco, paler towards the shore in the painted look. No river is drawn across it.
+- **No places.** No label is on the stage: the studio has no coordinates for a place yet (`data/sites/` is empty), and a label needs a fact that identifies it.
+
+Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look painted]`.
+
 ## The painted look
 
 `npm run scene -- stills SCENE --look painted` and `npm run preview -- SCENE --look painted` draw a scene on the painted campaign map of the [style guide](style.md) instead of fresco. Nothing changes without the option. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
@@ -58,6 +71,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 - **Each layer draws on its own**: `--layer woods` gives a still of that layer alone, so a later scene can fade, move or time it.
 - **The light ladder**: `--light day|evening|golden` picks a rung; without it the theme's own (evening). Night is the scene's night mood over any rung. Each rung repaints the ground under its sun, so one page shows one rung; light that moves with the script's hour is [#146](https://github.com/ChrisKre/hannibal-studio/issues/146). The sun stands in the west on every rung: thrown shadows are swept along the rows, and a morning sun comes with #146.
+- **A stage without a scene** (`npm run map -- stills STAGE --look painted`) draws ground, rivers, woods, light and paper; there is no path, no snow and no near sheet.
 - **Two sheets**: the whole stage at its cell size, and the route with 4 km around it at 6 m a pixel (never finer than about a third of a cell), fading in between 40 and 25 m a layout unit. Away from the route a close camera sees the coarse sheet.
 - **Same input, same picture**: all noise is a hash of ground coordinates; nothing reads a clock. A test draws the same second twice and in two runs of Chrome and compares the bytes.
 - **Troops and words** lie on top (`src/web/signs.ts`): the scene's marks as painted wood counters (one diagonal for the marching column, crossed diagonals for the others), the route label in Cinzel capitals, the day counter on the date scroll, captions on a sheet. `--counters wood-worn|wood-clean` picks the counter style; the theme's own is `wood-clean`. Embers, strike rings and arrows keep their fresco shapes in the theme's colours.

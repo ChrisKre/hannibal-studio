@@ -75,6 +75,10 @@ export interface Terrain {
   /** 0 to 1: in the shadow another height throws. */
   cast: Float32Array;
   lake: Uint8Array;
+  /** The sea, as the water body mask has it today. */
+  sea: Uint8Array;
+  /** 0 to 1 on sea cells: 1 at the shore, falling to 0 about 4 km out. */
+  shore: Float32Array;
 }
 
 function boxBlur(src: Float32Array, w: number, h: number, r: number): Float32Array {
@@ -110,10 +114,19 @@ export function terrain(stage: Stage, relief: Uint8Array, light: Light): Terrain
   const [w, h, cell, top] = [stage.width, stage.height, stage.box.cell, stage.relief.top];
   const z = new Float32Array(w * h);
   const lake = new Uint8Array(w * h);
+  const sea = new Uint8Array(w * h);
+  const land = new Float32Array(w * h);
+  let anySea = false;
   for (let i = 0; i < w * h; i++) {
     z[i] = (relief[4 * i + 1]! / 255) ** 2 * top;
     lake[i] = relief[4 * i + 2]! & 1;
+    sea[i] = relief[4 * i + 2]! & 4 ? 1 : 0;
+    land[i] = sea[i] ? 0 : 1;
+    if (sea[i]) anySea = true;
   }
+  // How much land lies within about 4 km: the paler water along a shore.
+  const rsh = Math.max(1, Math.round(2000 / cell));
+  const shore = anySea ? boxBlur(boxBlur(land, w, h, rsh), w, h, rsh) : land.fill(0);
   // Radii in cells for about 250 m and 1.6 km.
   const rs = Math.max(1, Math.round(120 / cell));
   const rl = Math.max(2, Math.round(800 / cell));
@@ -160,7 +173,7 @@ export function terrain(stage: Stage, relief: Uint8Array, light: Light): Terrain
     }
     cast = boxBlur(raw, w, h, 2);
   }
-  return { w, h, cell, west: stage.box.west, north: stage.box.north, z, form, fine, hollow, slope, cast, lake };
+  return { w, h, cell, west: stage.box.west, north: stage.box.north, z, form, fine, hollow, slope, cast, lake, sea, shore };
 }
 
 // ---------- layer 1: ground ----------
@@ -172,6 +185,13 @@ function cellColours(T: Terrain, th: Theme, light: Light, fw: number): Float32Ar
   for (let y = 0; y < T.h; y++) {
     for (let x = 0; x < T.w; x++) {
       const i = y * T.w + x;
+      if (T.sea[i]) {
+        // The sea: one colour, paler towards the shore, with a faint swell. No light from heights, no shadow.
+        const s = mix(th.sea[0], th.sea[1], smooth(T.shore[i]! * 1.6));
+        const g = 1 + (fbm(x, y, 180, 64) - 0.5) * 0.08;
+        out.set([s[0] * g, s[1] * g, s[2] * g], 3 * i);
+        continue;
+      }
       const z = T.z[i]!;
       let k = stops.findIndex((t) => t[0] > z);
       let c: Rgb;
@@ -240,7 +260,7 @@ function paintGround(T: Terrain, th: Theme, light: Light, box: Box, mpp: number,
       if (ix < 1 || iy < 1 || ix >= T.w - 1 || iy >= T.h - 1) continue;
       const i = iy * T.w + ix;
       const sl = T.slope[i]!;
-      if (sl < 0.42 || T.lake[i]) continue;
+      if (sl < 0.42 || T.lake[i] || T.sea[i]) continue;
       const gx = (T.z[i + 1]! - T.z[i - 1]!) / (2 * T.cell);
       const gy = (T.z[i - T.w]! - T.z[i + T.w]!) / (2 * T.cell);
       const k = clamp((sl - 0.42) / 0.7);
@@ -267,7 +287,7 @@ export function forestAt(T: Terrain, x: number, y: number): number {
   const iy = Math.round((T.north - y) / T.cell);
   if (ix < 1 || iy < 1 || ix >= T.w - 1 || iy >= T.h - 1) return 0;
   const i = iy * T.w + ix;
-  if (T.lake[i]) return 0;
+  if (T.lake[i] || T.sea[i]) return 0;
   const z = T.z[i]!;
   const band = smooth((1950 - z) / 250) * smooth((1.0 - T.slope[i]!) / 0.35) * (z < 450 ? 0.5 : 1);
   const n = fbm(x / 20, y / 20, 90, 71) - 0.22 * noise(x / 20, y / 20, 22, 75) + (fbm(x / 20, y / 20, 6, 77) - 0.5) * 0.25;
@@ -372,8 +392,9 @@ export interface Painted {
   counters: CounterStyle;
   wideGround: Sheet;
   wideWoods: Sheet;
-  nearGround: Sheet;
-  nearWoods: Sheet;
+  /** The finer sheets round a route; none for a stage drawn without one. */
+  nearGround: Sheet | null;
+  nearWoods: Sheet | null;
   /** Paper and haze are made for a picture size, on first use. */
   paper: Map<string, HTMLCanvasElement>;
   haze: HTMLCanvasElement;
@@ -404,13 +425,6 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
   const T = terrain(stage, relief, light);
   const b = stage.box;
   const wide: Box = { west: b.west, north: b.north, width: b.east - b.west, height: b.north - b.south };
-  const margin = 4000;
-  const xs = route.map((p) => p[0]);
-  const ys = route.map((p) => p[1]);
-  const west = Math.max(b.west, Math.min(...xs) - margin);
-  const north = Math.min(b.north, Math.max(...ys) + margin);
-  const near: Box = { west, north, width: Math.min(b.east, Math.max(...xs) + margin) - west, height: north - Math.max(b.south, Math.min(...ys) - margin) };
-  const mppNear = Math.max(6, b.cell / 3.4);
   const k = b.cell / 20;
   const p: Painted = {
     theme,
@@ -418,13 +432,24 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
     counters,
     wideGround: paintGround(T, theme, light, wide, b.cell, 260 * k, 0.5),
     wideWoods: paintWoods(T, theme, wide, b.cell, 110 * k, 55 * k),
-    nearGround: paintGround(T, theme, light, near, mppNear, 45 * k, 0.2),
-    nearWoods: paintWoods(T, theme, near, mppNear, 48 * k, 25 * k),
+    nearGround: null,
+    nearWoods: null,
     paper: new Map(),
     haze: haze(),
   };
-  feather(p.nearGround);
-  feather(p.nearWoods);
+  if (route.length > 1) {
+    const margin = 4000;
+    const xs = route.map((q) => q[0]);
+    const ys = route.map((q) => q[1]);
+    const west = Math.max(b.west, Math.min(...xs) - margin);
+    const north = Math.min(b.north, Math.max(...ys) + margin);
+    const near: Box = { west, north, width: Math.min(b.east, Math.max(...xs) + margin) - west, height: north - Math.max(b.south, Math.min(...ys) - margin) };
+    const mppNear = Math.max(6, b.cell / 3.4);
+    p.nearGround = paintGround(T, theme, light, near, mppNear, 45 * k, 0.2);
+    p.nearWoods = paintWoods(T, theme, near, mppNear, 48 * k, 25 * k);
+    feather(p.nearGround);
+    feather(p.nearWoods);
+  }
   return p;
 }
 
@@ -556,13 +581,14 @@ function nightGrade(ctx: Ctx, th: Theme, W: number, H: number, k: number): void 
 export function drawPainted(
   ctx: Ctx,
   p: Painted,
-  a: { stage: Stage; rivers: Rivers; snow: HTMLCanvasElement },
-  scene: Scene,
-  m: Moment,
+  a: { stage: Stage; rivers: Rivers; snow?: HTMLCanvasElement },
+  scene: Scene | null,
+  m: Moment | null,
   scale: number,
-  view: View = m.view,
+  view: View | undefined = m?.view,
   only?: ReadonlySet<LayerId>,
 ): number {
+  if (!view) throw new Error("a ground without a moment needs a view");
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
   const P = projector(view, W, H, scale);
   const on = (k: LayerId) => !only || only.has(k);
@@ -572,16 +598,16 @@ export function drawPainted(
   ctx.fillStyle = p.theme.outside;
   ctx.fillRect(0, 0, W, H);
   // The near sheets fade in between 40 and 25 m a unit, so their finer strokes do not pop.
-  const near = smooth((40 - view.mpu) / 15);
+  const near = p.nearGround ? smooth((40 - view.mpu) / 15) : 0;
   if (on("ground")) {
     drawSheet(ctx, p.wideGround, P, view, scale);
-    drawSheet(ctx, p.nearGround, P, view, scale, near);
+    if (p.nearGround) drawSheet(ctx, p.nearGround, P, view, scale, near);
   }
   if (on("rivers")) drawRivers(ctx, p.theme, a.rivers, P, view, scale);
-  if (on("path")) drawPath(ctx, scene, m, P, scale);
+  if (on("path") && scene && m) drawPath(ctx, scene, m, P, scale);
   if (on("woods")) {
     drawSheet(ctx, p.wideWoods, P, view, scale, 1 - near);
-    if (near > 0.003) {
+    if (near > 0.003 && p.nearWoods) {
       // Close up the near woods replace the wide ones where they reach; beyond them the wide ones stay.
       const n = p.nearWoods;
       const [fw, fh] = [0.06 * n.canvas.width * n.mpp, 0.06 * n.canvas.height * n.mpp];
@@ -593,15 +619,15 @@ export function drawPainted(
       drawSheet(ctx, p.wideWoods, P, view, scale, near);
       ctx.restore();
     }
-    drawSheet(ctx, p.nearWoods, P, view, scale, near);
+    if (p.nearWoods) drawSheet(ctx, p.nearWoods, P, view, scale, near);
   }
-  if (on("snow")) drawSheet(ctx, { canvas: a.snow, west: a.stage.box.west, north: a.stage.box.north, mpp: a.stage.box.cell }, P, view, scale, m.snow);
-  const night = m.moods.filter((q) => q.mood === "night").reduce((k, q) => Math.max(k, q.strength), 0);
+  if (on("snow") && m) drawSheet(ctx, { canvas: a.snow!, west: a.stage.box.west, north: a.stage.box.north, mpp: a.stage.box.cell }, P, view, scale, m.snow);
+  const night = (m?.moods ?? []).filter((q) => q.mood === "night").reduce((k, q) => Math.max(k, q.strength), 0);
   if (on("light")) {
     grade(ctx, p, W, H, night);
     nightGrade(ctx, p.theme, W, H, night);
-    const moods: MoodNow[] = m.moods.filter((q) => q.mood !== "night").map((q) => ({ mood: q.mood, strength: q.strength, spot: [P.x(q.x), P.y(q.y)], radius: (q.radius / view.mpu) * scale }));
-    drawMoods(ctx, moods, m.t);
+    const moods: MoodNow[] = (m?.moods ?? []).filter((q) => q.mood !== "night").map((q) => ({ mood: q.mood, strength: q.strength, spot: [P.x(q.x), P.y(q.y)], radius: (q.radius / view.mpu) * scale }));
+    if (m) drawMoods(ctx, moods, m.t);
   }
   if (on("paper")) {
     const key = `${W}x${H}`;

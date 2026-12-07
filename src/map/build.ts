@@ -28,7 +28,12 @@ export interface StageConfig {
   stage: Box;
   water: Box & { riverKm2: number; plain: { radius: number; relief: number; km2: number } };
   tiles: string[];
-  saddle: { start: string; radius: number; minDepth: number };
+  /** Tiles are read at every `thin`-th pixel's block mean (an odd number), for stages too wide to hold at full detail. */
+  thin?: number;
+  /** A pass to derive from the heights, for stages that have one. */
+  saddle?: { start: string; radius: number; minDepth: number };
+  /** Views for `npm run map -- stills`: centre in stage metres and the picture's width in metres. */
+  shots?: Record<string, { x: number; y: number; width: number }>;
   relief: { azimuth: number; altitude: number; flat: number; top: number };
 }
 
@@ -96,6 +101,63 @@ export function mosaic(tiles: { dem: Uint8Array; wbm: Uint8Array }[]): Mosaic {
   }
   const noData = new Set(read.map((r) => r.dem.noData).filter((v) => v !== undefined));
   for (let i = 0; i < z.length; i++) if (Number.isNaN(z[i]!) || noData.has(z[i]!)) throw new Error("the tiles leave a gap, or hold no-data pixels");
+  return { width, height, west, north, step, z, water };
+}
+
+/**
+ * One tile at a coarser pixel: each `k` by `k` block becomes its mean height and the water value of its middle pixel.
+ * The block mean is what a wide stage needs: picking single pixels 30 m apart for cells of 80 m would alias ridges.
+ */
+export function thinTile(t: { dem: Uint8Array; wbm: Uint8Array }, k: number): { west: number; north: number; step: number; width: number; height: number; z: Float32Array; water: Uint8Array } {
+  if (k % 2 !== 1 || k < 1) throw new Error("thin must be an odd number");
+  const [dem, wbm] = [readTiff(t.dem), readTiff(t.wbm)];
+  const g = dem.geo;
+  if (!g || !wbm.geo || g.dx !== g.dy || g.west !== wbm.geo.west || g.north !== wbm.geo.north || wbm.width !== dem.width) throw new Error("a tile has no position, or its water mask does not cover it");
+  if (!(dem.data instanceof Float32Array) || !(wbm.data instanceof Uint8Array)) throw new Error("unexpected sample type in a tile");
+  if (dem.width % k || dem.height % k) throw new Error(`a tile of ${dem.width} by ${dem.height} pixels cannot be thinned by ${k}`);
+  const [width, height] = [dem.width / k, dem.height / k];
+  const z = new Float32Array(width * height);
+  const water = new Uint8Array(width * height);
+  const mid = (k - 1) / 2;
+  for (let y = 0; y < height; y++) {
+    for (let x = 0; x < width; x++) {
+      let sum = 0;
+      for (let dy = 0; dy < k; dy++) for (let dx = 0; dx < k; dx++) {
+        const v = dem.data[(y * k + dy) * dem.width + x * k + dx]!;
+        if (Number.isNaN(v) || v === dem.noData) throw new Error("a tile holds no-data pixels");
+        sum += v;
+      }
+      z[y * width + x] = sum / (k * k);
+      water[y * width + x] = wbm.data[(y * k + mid) * dem.width + x * k + mid]!;
+    }
+  }
+  return { west: g.west, north: g.north, step: g.dx * k, width, height, z, water };
+}
+
+/** Thinned tiles side by side. Tiles are read one at a time, so a wide stage does not hold them all at full detail. */
+export function mosaicThin(count: number, tile: (i: number) => { dem: Uint8Array; wbm: Uint8Array }, k: number): Mosaic {
+  const parts = Array.from({ length: count }, (_, i) => thinTile(tile(i), k));
+  const step = parts[0]!.step;
+  const west = Math.min(...parts.map((q) => q.west));
+  const north = Math.max(...parts.map((q) => q.north));
+  const at = (v: number) => {
+    const n = Math.round(v / step);
+    if (Math.abs(n * step - v) > step * 1e-6) throw new Error("tiles are not on one pixel grid");
+    return n;
+  };
+  if (parts.some((q) => Math.abs(q.step - step) > step * 1e-9)) throw new Error("tiles differ in pixel size");
+  const width = Math.max(...parts.map((q) => at(q.west - west) + q.width));
+  const height = Math.max(...parts.map((q) => at(north - q.north) + q.height));
+  const z = new Float32Array(width * height).fill(Number.NaN);
+  const water = new Uint8Array(width * height);
+  for (const q of parts) {
+    const [x0, y0] = [at(q.west - west), at(north - q.north)];
+    for (let y = 0; y < q.height; y++) {
+      z.set(q.z.subarray(y * q.width, (y + 1) * q.width), (y0 + y) * width + x0);
+      water.set(q.water.subarray(y * q.width, (y + 1) * q.width), (y0 + y) * width + x0);
+    }
+  }
+  for (let i = 0; i < z.length; i++) if (Number.isNaN(z[i]!)) throw new Error("the tiles leave a gap");
   return { width, height, west, north, step, z, water };
 }
 
@@ -171,7 +233,7 @@ export interface Built {
 }
 
 /** Everything but reading and writing files, so tests can run it on invented heights. */
-export function buildFrom(cfg: StageConfig, m: Mosaic, start: { lon: number; lat: number; ele?: number }): Built {
+export function buildFrom(cfg: StageConfig, m: Mosaic, start?: { lon: number; lat: number; ele?: number }): Built {
   const p = cfg.projection;
   const clock: Record<string, number> = {};
   let t = performance.now();
@@ -200,9 +262,9 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start: { lon: number; lat
   const pl = cfg.water.plain;
   const flatness = localRelief(wr.z, wg.w, wg.h, Math.round(pl.radius / cfg.water.cell));
   lap("local relief");
-  // Under a lake the ground is unknown, so no river is drawn across one.
+  // Under a lake the ground is unknown, so no river is drawn across one. Nor across the sea, where a river ends.
   // A short piece that joins nothing is a stream crossing a small hill on the plain: dropped.
-  const lines = rivers(f, cfg.water.riverKm2, (c) => inStage(c) && wr.water[c] !== 2 && (flatness[c]! >= pl.relief || f.cells[c]! >= pl.km2)).filter(
+  const lines = rivers(f, cfg.water.riverKm2, (c) => inStage(c) && wr.water[c] !== 2 && wr.water[c] !== 1 && (flatness[c]! >= pl.relief || f.cells[c]! >= pl.km2)).filter(
     (l) => l.joins || l.cells.length * cfg.water.cell >= 2000,
   );
   const riverLines = lines
@@ -263,27 +325,31 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start: { lon: number; lat
   lakes.sort((a, b) => b.km2 - a.km2);
   lap("lakes");
 
-  // The saddle: the most pronounced one near the start, from the stage's heights.
-  const [sx0, sy0] = forward(p, start.lon, start.lat);
-  const disk: number[] = [];
-  const rad = cfg.saddle.radius;
-  for (let j = 0; j < g.h; j++) {
-    const dy = g.y(j) - sy0;
-    if (Math.abs(dy) > rad) continue;
-    for (let i = 0; i < g.w; i++) {
-      const dx = g.x(i) - sx0;
-      if (dx * dx + dy * dy <= rad * rad) disk.push(j * g.w + i);
+  // The saddle: the most pronounced one near the start, from the stage's heights. Only for a stage that asks for one.
+  let candidates: { x: number; y: number; lon: number; lat: number; fromStart: number; height: number; depths: number[] }[] = [];
+  let [sx0, sy0, rad] = [0, 0, 0];
+  if (cfg.saddle && start) {
+    [sx0, sy0] = forward(p, start.lon, start.lat);
+    const disk: number[] = [];
+    rad = cfg.saddle.radius;
+    for (let j = 0; j < g.h; j++) {
+      const dy = g.y(j) - sy0;
+      if (Math.abs(dy) > rad) continue;
+      for (let i = 0; i < g.w; i++) {
+        const dx = g.x(i) - sx0;
+        if (dx * dx + dy * dy <= rad * rad) disk.push(j * g.w + i);
+      }
     }
+    const describe = (c: number) => {
+      const [x, y] = [g.x(c % g.w), g.y(Math.floor(c / g.w))];
+      const [lon, lat] = inverse(p, x, y);
+      return { x, y, lon: round(lon, 5), lat: round(lat, 5), fromStart: round(Math.hypot(x - sx0, y - sy0), 1) };
+    };
+    candidates = saddles(sr.z, g.w, disk, cfg.saddle.minDepth)
+      .map((q) => ({ ...describe(q.cell), height: round(q.height, 1), depths: q.depths.map((d) => Math.round(d)) }))
+      .sort((a, b) => a.fromStart - b.fromStart || a.y - b.y || a.x - b.x)
+      .slice(0, 6);
   }
-  const describe = (c: number) => {
-    const [x, y] = [g.x(c % g.w), g.y(Math.floor(c / g.w))];
-    const [lon, lat] = inverse(p, x, y);
-    return { x, y, lon: round(lon, 5), lat: round(lat, 5), fromStart: round(Math.hypot(x - sx0, y - sy0), 1) };
-  };
-  const candidates = saddles(sr.z, g.w, disk, cfg.saddle.minDepth)
-    .map((q) => ({ ...describe(q.cell), height: round(q.height, 1), depths: q.depths.map((d) => Math.round(d)) }))
-    .sort((a, b) => a.fromStart - b.fromStart || a.y - b.y || a.x - b.x)
-    .slice(0, 6);
   lap("saddle");
 
   // A comparison with data the rivers were not drawn from: river pixels of the water body mask on the stage, and how
@@ -322,6 +388,7 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start: { lon: number; lat
     relief: { format: "RGBA bytes, row by row from the north-west: R light (flat = level ground), G sqrt(height/top)*255, B flags (1 lake, 2 river surface, 4 sea), A 255", ...cfg.relief },
     heights: { min: round(lo, 1), max: round(hi, 1) },
     saddle: candidates[0] ?? null,
+    ...(cfg.shots ? { shots: cfg.shots } : {}),
   };
   const riversJson = JSON.stringify({ km2Min: cfg.water.riverKm2, lines: riverLines });
   const stageJson = `${JSON.stringify(stage, null, 2)}\n`;
@@ -329,13 +396,13 @@ export function buildFrom(cfg: StageConfig, m: Mosaic, start: { lon: number; lat
   const record = {
     outputs: Object.fromEntries(Object.entries(outputs).map(([k, v]) => [k, sha(v)])),
     stage: { width: g.w, height: g.h, cell: s.cell, heights: stage.heights },
-    saddle: {
+    ...(cfg.saddle && start ? { saddle: {
       how: `The saddle nearest the search start, in the stage heights (20 m cells, bilinear from GLO-30), among those whose two sides both fall at least ${cfg.saddle.minDepth} m within ${rad} m of the start. depths: how far each side falls within that disk`,
       start: { ...start, x: Math.round(sx0), y: Math.round(sy0) },
       found: candidates[0] ?? null,
       others: candidates.slice(1),
       startEleMinusFound: start.ele !== undefined && candidates[0] ? round(start.ele - candidates[0].height, 1) : null,
-    },
+    } } : {}),
     lakes: { note: "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.", list: lakes },
     rivers: { km2Min: cfg.water.riverKm2, lines: riverLines.length, vertices: riverLines.reduce((n, l) => n + l.points.length, 0), maskRiverPixelsOnStage: maskRiver, withinAbout100mOfADrawnRiver: maskRiver ? round(nearDrawn / maskRiver, 3) : null },
   };
@@ -354,24 +421,29 @@ export function buildStage(root: string, name: string): string[] {
   const cfg = JSON.parse(cfgText) as StageConfig;
   const prov = readProvenance(root);
   const inputs: Record<string, string> = {};
-  const tiles = cfg.tiles.map((id) => {
+  const tileOf = (id: string) => {
     const dem = findInput(prov, `dem/${id}`);
     const wbm = findInput(prov, `wbm/${id}`);
     inputs[dem.id] = dem.sha256!;
     inputs[wbm.id] = wbm.sha256!;
     return { dem: readInput(root, dem), wbm: readInput(root, wbm) };
-  });
-  const startFile = findInput(prov, cfg.saddle.start);
-  inputs[startFile.id] = startFile.sha256!;
-  const xml = readInput(root, startFile).toString("utf8");
-  const lat = Number(xml.match(/<node [^>]*\blat="([-\d.]+)"/)?.[1]);
-  const lon = Number(xml.match(/<node [^>]*\blon="([-\d.]+)"/)?.[1]);
-  const ele = xml.match(/<tag k="ele" v="([-\d.]+)"/)?.[1];
-  if (!Number.isFinite(lat) || !Number.isFinite(lon)) throw new Error(`${startFile.id}: no position found`);
+  };
+  let start: { lon: number; lat: number; ele?: number } | undefined;
+  const tiles = cfg.thin && cfg.thin > 1 ? [] : cfg.tiles.map(tileOf);
+  if (cfg.saddle) {
+    const startFile = findInput(prov, cfg.saddle.start);
+    inputs[startFile.id] = startFile.sha256!;
+    const xml = readInput(root, startFile).toString("utf8");
+    const lat = Number(xml.match(/<node [^>]*\blat="([-\d.]+)"/)?.[1]);
+    const lon = Number(xml.match(/<node [^>]*\blon="([-\d.]+)"/)?.[1]);
+    const ele = xml.match(/<tag k="ele" v="([-\d.]+)"/)?.[1];
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) throw new Error(`${startFile.id}: no position found`);
+    start = { lon, lat, ele: ele === undefined ? undefined : Number(ele) };
+  }
   const t1 = performance.now();
-  const m = mosaic(tiles);
+  const m = cfg.thin && cfg.thin > 1 ? mosaicThin(cfg.tiles.length, (i) => tileOf(cfg.tiles[i]!), cfg.thin) : mosaic(tiles);
   const t2 = performance.now();
-  const built = buildFrom(cfg, m, { lon, lat, ele: ele === undefined ? undefined : Number(ele) });
+  const built = buildFrom(cfg, m, start);
   const out = join(root, "data", "cache", "map", name);
   mkdirSync(out, { recursive: true });
   for (const [file, data] of Object.entries(built.outputs)) writeFileSync(join(out, file), data);
@@ -380,11 +452,11 @@ export function buildStage(root: string, name: string): string[] {
   measured.milliseconds = { "read inputs": Math.round(t1 - t0), "decode tiles": Math.round(t2 - t1), ...measured.milliseconds, total: Math.round(performance.now() - t0) };
   const record = { stage: name, config: sha(cfgText), inputs, code, ...built.record };
   writeFileSync(join(root, "data", "map", `${name}.build.json`), `${JSON.stringify(record, null, 2)}\n`);
-  const sd = (record as { saddle: { found: { lon: number; lat: number; height: number; fromStart: number } | null } }).saddle.found;
+  const sd = (record as { saddle?: { found: { lon: number; lat: number; height: number; fromStart: number } | null } }).saddle?.found;
   const st = built.record.stage as { width: number; height: number };
   return [
     `${name}: ${st.width}×${st.height} cells in data/cache/map/${name}`,
-    sd ? `saddle ${sd.height} m at ${sd.lon} E, ${sd.lat} N, ${sd.fromStart} m from the search start` : "no saddle found near the start",
+    sd ? `saddle ${sd.height} m at ${sd.lon} E, ${sd.lat} N, ${sd.fromStart} m from the search start` : cfg.saddle ? "no saddle found near the start" : "no saddle asked for",
     `${(record.rivers as { lines: number }).lines} river lines; ${(record.lakes as { list: unknown[] }).list.length} lakes painted as ground`,
     `took ${(measured.milliseconds.total! / 1000).toFixed(1)} s; record in data/map/${name}.build.json`,
   ];

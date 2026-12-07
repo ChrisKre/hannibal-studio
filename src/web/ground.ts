@@ -10,6 +10,8 @@ export interface Stage {
   height: number;
   relief: { flat: number; top: number };
   saddle: { x: number; y: number; height: number } | null;
+  /** Views for the map's stills: centre in stage metres, the picture's width in metres. */
+  shots?: Record<string, { x: number; y: number; width: number }>;
 }
 export interface Rivers {
   km2Min: number;

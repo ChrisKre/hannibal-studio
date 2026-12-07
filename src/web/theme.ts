@@ -40,6 +40,8 @@ export interface Theme {
   woods: [Rgb, Rgb, Rgb, Rgb, Rgb];
   /** Bank, edge, body, glint. */
   river: [string, string, string, string];
+  /** The sea, and the paler water along the shore. */
+  sea: [Rgb, Rgb];
   shadeMax: number;
   litMax: number;
   outside: string;
@@ -72,6 +74,7 @@ export const HANNIBAL: Theme = {
   mottle: [hex("#c2ad4e"), hex("#c0a884"), hex("#8b8838")],
   woods: [hex("#263014"), hex("#40501f"), hex("#6b7a30"), hex("#e0cc80"), hex("#141006")],
   river: ["rgba(240, 226, 186, 0.55)", "#2c4558", "#4f7fa6", "rgba(214, 226, 230, 0.8)"],
+  sea: [hex("#3f6a8c"), hex("#6d98b0")],
   shadeMax: 0.82,
   litMax: 0.7,
   outside: "#3a3220",

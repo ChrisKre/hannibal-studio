@@ -8,6 +8,8 @@ export const FRESCO = {
   land: "#dcc08a",
   outside: "#4a2a1d",
   river: "#42706f",
+  /** The sea as the water body mask has it today: the river's colour, paler. Not part of the approved look; coasts came with the Rhône stage. */
+  sea: "#8fa9a2",
   ink: "#321911",
   halo: "rgba(240, 222, 178, 0.85)",
   tints: [[0, "#d8c291"], [250, "#dcbc82"], [700, "#d2a86c"], [1300, "#bf8c58"], [2000, "#a57049"], [2700, "#c0a07a"], [3500, "#f1e5c8"]] as [number, string][],
@@ -50,7 +52,13 @@ export function paint(relief: Uint8Array, w: number, h: number, flat: number, to
   const colours = palette(flat, top);
   const image = new ImageData(w, h);
   const px = new Uint32Array(image.data.buffer);
+  const [r, g, b] = rgb(FRESCO.sea);
+  const sea = (255 << 24) | (b << 16) | (g << 8) | r;
   for (let i = 0; i < w * h; i++) {
+    if (relief[4 * i + 2]! & 4) {
+      px[i] = sea;
+      continue;
+    }
     const lake = relief[4 * i + 2]! & 1;
     px[i] = colours[(relief[4 * i + 1]! << 8) | (lake ? flat : relief[4 * i]!)]!;
   }
