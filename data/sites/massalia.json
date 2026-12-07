@@ -1,0 +1,14 @@
+{
+  "name": "Massalia/Massilia",
+  "point": [
+    5.3825,
+    43.29685
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "148127",
+    "url": "https://pleiades.stoa.org/places/148127",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Capua",
+  "point": [
+    14.25021,
+    41.08609
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432754",
+    "url": "https://pleiades.stoa.org/places/432754",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -6,6 +6,7 @@
  */
 import { credit, draw, load, sheet, type Stage, texture, UNITS, type View } from "./ground.ts";
 import { drawPainted, paintStage } from "./painted.ts";
+import { label as signLabel, loadFonts } from "./signs.ts";
 import { RUNGS, type Rung, THEMES } from "./theme.ts";
 
 interface Shot {
@@ -97,6 +98,7 @@ async function main(): Promise<void> {
   const own = data.stage.shots;
   const shots: Record<string, Shot> = own ? Object.fromEntries(Object.entries(own).map(([k, v]) => [k, { view: () => ({ x: v.x, y: v.y, mpu: v.width / ((UNITS * 16) / 9) }) }])) : SHOTS;
   const names = (params.get("shots") ?? Object.keys(shots).join(",")).split(",");
+  if (look === "painted" && data.stage.places?.length) await loadFonts(THEMES.hannibal!);
   const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined) : null;
   const ground = painted ? null : sheet(data.stage, data.relief);
   const canvas = document.createElement("canvas");
@@ -112,6 +114,45 @@ async function main(): Promise<void> {
       draw(ctx, data, ground!, view, scale);
       texture(ctx);
       if (shot.notes) notes(ctx, data, view, scale, shot.notes === "full");
+    }
+    // The stage's names: a dot where a fact identifies the place, a ring where only the gazetteer does.
+    const places = (data.stage.places ?? []).map((k) => ({ ...k, px: ((k.x - view.x) / view.mpu) * scale + W / 2, py: ((view.y - k.y) / view.mpu) * scale + H / 2 })).filter((k) => k.px >= 0 && k.py >= 0 && k.px <= W && k.py <= H);
+    const [ink, halo] = painted ? ["#fbf6e8", "rgba(30, 18, 8, 0.8)"] : ["#321911", "rgba(240, 222, 178, 0.9)"];
+    for (const k of places) {
+      ctx.save();
+      ctx.lineWidth = 3.5 * scale;
+      ctx.strokeStyle = halo;
+      ctx.beginPath();
+      ctx.arc(k.px, k.py, 4 * scale, 0, 2 * Math.PI);
+      ctx.stroke();
+      ctx.lineWidth = 1.6 * scale;
+      ctx.strokeStyle = ink;
+      ctx.fillStyle = ink;
+      ctx.stroke();
+      if (k.grade === "certain") ctx.fill();
+      // The painted look's label is centred on its x: it sits under the dot.
+      if (painted) signLabel(ctx, THEMES.hannibal!, k.label, k.px, k.py + 18 * scale, scale, 13);
+      else {
+        ctx.font = `bold ${13 * scale}px Georgia, serif`;
+        ctx.lineWidth = 4 * scale;
+        ctx.lineJoin = "round";
+        ctx.strokeStyle = halo;
+        ctx.strokeText(k.label, k.px + 9 * scale, k.py + 5 * scale);
+        ctx.fillText(k.label, k.px + 9 * scale, k.py + 5 * scale);
+      }
+      ctx.restore();
+    }
+    if (places.some((k) => k.grade === "gazetteer")) {
+      ctx.save();
+      ctx.font = `italic ${12 * scale}px Georgia, serif`;
+      ctx.lineWidth = 4 * scale;
+      ctx.lineJoin = "round";
+      ctx.strokeStyle = halo;
+      ctx.fillStyle = ink;
+      const note = "○ Lage nach dem Ortsverzeichnis Pleiades, noch kein Faktum der Werkstatt · ● durch ein Faktum belegt";
+      ctx.strokeText(note, 24 * scale, H - 56 * scale);
+      ctx.fillText(note, 24 * scale, H - 56 * scale);
+      ctx.restore();
     }
     // The stage's marks, for the owner: a dashed ring and the label, which says that the place is reckoned or chosen.
     for (const k of data.stage.marks ?? []) {
@@ -134,7 +175,7 @@ async function main(): Promise<void> {
       ctx.fillText(k.label, x + 16 * scale, y + 4 * scale);
       ctx.restore();
     }
-    credit(ctx, scale);
+    credit(ctx, scale, places.length ? "Place positions from the Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, its contributors" : undefined);
     const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
     await fetch(`/out/${name}${painted ? `-painted${light ? `-${light}` : ""}` : ""}.png`, { method: "POST", body: blob });
   }

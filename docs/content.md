@@ -134,7 +134,7 @@ A spot on today's map: map data with provenance, like the heights in [provenance
 { "name": "Grenoble", "point": [5.724, 45.188], "from": { "gazetteer": "pleiades", "id": "…", "url": "…", "licence": "…" } }
 ```
 
-Exactly one of `point` (`[lon, lat]` in degrees), `line` or `area` (lists of them); `from` with `gazetteer`, `id` or `url`, and `licence`. Checked.
+Exactly one of `point` (`[lon, lat]` in degrees), `line` or `area` (lists of them); `from` with `gazetteer`, `id` or `url`, and `licence`. Checked. The Map lane writes them from the Pleiades gazetteer with `npm run map -- sites` ([map](map.md#place-names)); `from.precision` is Pleiades' word on how precise the point is.
 
 ## Asking the files: `find`, `timeline`, `uses`
 

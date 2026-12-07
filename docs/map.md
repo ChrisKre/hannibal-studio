@@ -12,6 +12,7 @@ The look the videos are designed in is the painted campaign map of the [style gu
 | `npm run map -- build [STAGE]` | Heights to relief, rivers and saddle in `data/cache/map/STAGE` (outside git); the record in `data/map/STAGE.build.json`. About 40 s for the Alps stage |
 | `npm run map -- route [STAGE]` | The routes chosen in `data/map/STAGE.routes.json`, each a least-cost path over the stage's heights, into `data/map/STAGE.route.ID.json` (in git). About 4 s |
 | `npm run map -- upriver STAGE KM…` | The places that many kilometres up the stage's largest river, measured along the drawn line from where it reaches the sea: for reckoning a place a source gives only as a distance ([the crossing stage](#the-crossing-stage)) |
+| `npm run map -- sites` | Writes `data/sites/ID.json` for each place in `data/map/sites.json` from the recorded copy of the Pleiades gazetteer's place table ([place names](#place-names)) |
 | `npm run map -- stills [STAGE [SHOT…]] [--look painted [--light day\|evening\|golden]]` | Draws the shots in headless Chrome (GPU off) into `renders/map/STAGE`: the Alps stage's own four, or the ones a stage names in its `shots`. `--look painted` draws them in the [painted look](#the-painted-look) |
 
 ## The way through
@@ -52,7 +53,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **Water on the whole catchment.** Rivers are computed at 120 m over all 35 tiles, so the Rhône arrives with the Saône, Lake Geneva's outflow, the Isère and the Durance: 95,694 km² at the sea in this build. About 15 km of the Saône's head beyond 48 N is left out. Rivers are drawn from 400 km² of land above; on flat land only from 3,000 km².
 - **Today's ground, not 218 BC's.** The lower Rhône is embanked and dammed today and its delta has grown seaward since antiquity; the coast, the lagoons and the harbour moles near Fos are the water body mask's, as they are now. The drawn river is where water would run over today's surface. Nothing on this stage says where the river's arms, islands or banks lay in 218 BC. Lagoons that the mask calls lakes (the Étang de Vaccarès, the Étang de Thau) are painted as level ground like every lake; the Étang de Berre is sea in the mask.
 - **The sea** is new with this stage: the mask's sea cells, one flat colour in fresco, paler towards the shore in the painted look. No river is drawn across it.
-- **No places.** No label is on the stage: the studio has no coordinates for a place yet (`data/sites/` is empty), and a label needs a fact that identifies it.
+- **No places.** No label is on this stage. Names are on the campaign stage so far ([place names](#place-names)).
 
 Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look painted]`.
 
@@ -79,6 +80,30 @@ Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look pai
 
 Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno] [--look painted]`.
 
+## The campaign stage
+
+`data/map/campaign.json`, built by `npm run map -- build campaign` (about 7 minutes): 2,400 by 1,350 km at 500 m a cell, the western Mediterranean from Portugal's coast to Tarentum and from Carthage's country to the Alps. It is the ground for the whole march and the whole war ([#32](https://github.com/ChrisKre/hannibal-studio/issues/32)).
+
+- **How close.** A view is sharp down to about 500 m a layout unit, a picture some 640 km wide. Closer than that the camera belongs on the Rhône stage (80 m, pictures from about 100 km) or a close stage (20 m, from about 25 km). The three share nothing but the data: a zoom from one into the next is a cut or a blend between two pictures, which a scene has to ask for.
+- **Heights.** The same GLO-30 tiles as every stage, 318 of them (34 to 47 N, 12 W to 19 E), each 15 by 15 block of pixels as its mean height, about 450 m. The dataset holds no tile where there is only sea: the stage file lists those 130 one-degree squares under `sea` (each answered "not found" on 7 December 2026), and the build reads them as sea at height 0, as the dataset's own readme says to.
+- **Projection.** Transverse Mercator like the other stages, so shapes are true; over 2,400 km it stretches towards the east and west edges. With a scale of 0.992 on the middle meridian (4 E) distances are 0.8 % short in the middle and about 1 % long at the edges. A distance measured on this stage is good to about 1 %.
+- **Rivers** are computed at 1 km on the stage itself and drawn from 8,000 km² of land above: the great rivers only. The line is where water would run over the thinned surface of today, good to a few kilometres on flat land, and no more the river of 218 BC than on the other stages. A river that rises outside the stage is drawn with only the land on the stage above it.
+- **Today's coast.** The sea is the water body mask's of today: harbours, moles, the grown deltas of the Rhône, the Ebro and the Po, and the silted bays (at Carthage and at the Tiber's mouth, for example) are as they are now. Lakes and lagoons are level ground, as everywhere.
+- **Woods are invented here too**, by the same rule as everywhere (below a height, off steep ground, by noise). At this scale they cover whole countries and read as a statement about the land, which they are not ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)). `--layer` and the fresco look draw the stage without them.
+- **Not on it:** borders, territories, roads, routes of the march, names of rivers, mountains, peoples or regions. Each needs data or facts the studio does not have yet.
+
+Stills: `npm run map -- stills campaign [stage|march|italy] [--look painted]`.
+
+## Place names
+
+A stage file may name `places`: each a site in `data/sites/` and the film's word for it, and the entity in `content/entities/` the name stands for.
+
+- **Where a place is comes from a gazetteer, never from the studio.** `data/map/sites.json` lists the places and their ids in the [Pleiades](https://pleiades.stoa.org) gazetteer of ancient places (CC BY 3.0); `npm run map -- sites` writes each site file from the recorded, hashed copy of Pleiades' place table (`data/provenance.json`, pinned to one commit of its published dataset). A site file carries Pleiades' own word on how precise its point is: `rough` for Rome, Tarentum and Syracuse, where the point stands for a whole city.
+- **That an ancient name belongs to that spot is a claim** ([content](content.md#entities-contententitiesidjson)). A name is `certain` only where the entity is identified with that very site as certain, by a fact with its passage. Until then it is `gazetteer`: Pleiades says so, the studio has no fact. The build works the grade out and writes it onto the stage and into the build record.
+- **On the map's stills** a `certain` name has a filled dot, a `gazetteer` name a ring, with a line that says what the ring means, and the stills carry Pleiades' credit. In a film a name appears only if a scene says so.
+- **Today all nine names are `gazetteer`**: New Carthage, Saguntum, Massalia, Rome, Capua, Cannae, Tarentum, Syracuse, Carthage. No entity has an identification yet; writing them is Research's ([#165](https://github.com/ChrisKre/hannibal-studio/issues/165)). When one is merged, the next build draws that name firmly; nothing in the map changes by hand.
+- **Left out on purpose:** places whose spot scholars dispute or the library has not settled (the battlefields of Zama, Baecula and Ilipa, the Trebia's field, Lake Trasimene's shore of 217 BC), and Massalia has no entity of its own yet.
+
 ## What no fact backs
 
 The owner's rule (7 December 2026): whatever the map shows that no fact backs is written down, as a claim with its source or as a marked choice. This is the list for the map; a new choice goes here in the pull request that makes it. Choices of one stage carry their reason in its file (`why`).
@@ -91,6 +116,8 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
 | The pass and the route over it (Col Clapier) | One theory. The saddle is found in the heights; the route is a least-cost path | [Honest ground](#honest-ground), [routes](routes.md), the label on screen |
+| Names of places and their spots | The spot is the Pleiades gazetteer's (CC BY 3.0). That the name belongs there is Pleiades' word until a fact identifies the place: `gazetteer` against `certain` | [Place names](#place-names), the ring on the stills, each site file |
+| The campaign stage's sea where the dataset has no tile | Taken as sea at height 0, as the dataset's readme says | [The campaign stage](#the-campaign-stage), `sea` in the stage file |
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
 | The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [The painted look](#the-painted-look), [style guide](style.md) |
 | Woods | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | The `woods` layer, marked `invented` in the code |
@@ -100,7 +127,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
 | Counters, standards, colours of the sides | Signs, chosen in the style guide. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
 
-Not on the map, because nothing backs it: names of places and rivers (no coordinates in `data/sites/` yet, and a label needs a fact that identifies the place), towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
+Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
 
 ## The painted look
 

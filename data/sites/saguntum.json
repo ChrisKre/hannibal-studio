@@ -1,0 +1,14 @@
+{
+  "name": "Saguntum/Arse",
+  "point": [
+    -0.27725,
+    39.67813
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "266021",
+    "url": "https://pleiades.stoa.org/places/266021",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

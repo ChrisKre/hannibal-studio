@@ -8,7 +8,7 @@
       "max": 1164.6
     }
   },
-  "config": "8c7dda24ff7abb72971a1fa29aab1ebe1bc8d9801b5516a5e944cfa1bcf1773b",
+  "config": "47601178eec24472149470949a3c01bb174eee52ac0fc1fad76eadb0679a8714",
   "inputs": {
     "dem/N43_00_E004_00": "3fdd8d56c7d236389c7dffdd2bdd613d7dbff631410a9f5cdd7ddc9a19096b43",
     "wbm/N43_00_E004_00": "0fcf69da31d7dd51fbe90f4e9c430be4561bcf68d6467e3224c36433da28f0e3",
@@ -82,7 +82,7 @@
     "wbm/N47_00_E008_00": "1328848b7f9312f17666b7be3f92c7f891c2383df94505cd062fc45548fdbd3c"
   },
   "code": {
-    "build.ts": "679a385e0a5f21c66992f77013b04fe37d5e3c0a226e5a13486eed26f3617652",
+    "build.ts": "44f5604f36b8b7077c6069aec4000024841123ed7734229a32187e99206329c0",
     "hydrology.ts": "bc4bbdf39acfad87295be7027876a5d2f63c3a3ff0fff5fc93a0518c52eed2a6",
     "projection.ts": "56c2b93c2b990a42efe38fe4b7792fac3eba9f96f2fbd7d6bcd444a26e693e89",
     "tiff.ts": "af21d1d985f0b12da3f536409637622c5e46e5a1d47287b363693658043ab55e"
@@ -292,19 +292,19 @@
   },
   "measured": {
     "milliseconds": {
-      "read inputs": 220,
-      "decode tiles": 5234,
-      "resample water grid": 13389,
-      "flood, directions, upstream area": 12646,
-      "local relief": 2841,
-      "river lines": 213,
-      "resample stage": 9103,
-      "relief": 1845,
-      "lakes": 108,
+      "read inputs": 218,
+      "decode tiles": 5228,
+      "resample water grid": 13185,
+      "flood, directions, upstream area": 13828,
+      "local relief": 2746,
+      "river lines": 192,
+      "resample stage": 8816,
+      "relief": 1861,
+      "lakes": 82,
       "saddle": 0,
-      "comparison with the mask": 55,
-      "hashes": 313,
-      "total": 90024
+      "comparison with the mask": 36,
+      "hashes": 244,
+      "total": 88884
     },
     "waterCells": 18633500,
     "stageCells": 12960000

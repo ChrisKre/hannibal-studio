@@ -1,0 +1,14 @@
+{
+  "name": "Carthago",
+  "point": [
+    10.32306,
+    36.85306
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "314921",
+    "url": "https://pleiades.stoa.org/places/314921",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

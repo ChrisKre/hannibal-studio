@@ -1,0 +1,32 @@
+{
+  "about": "Spots on today's map for ancient places, each a place of the Pleiades gazetteer (data/provenance.json). `npm run map -- sites` writes data/sites/ from them. Only places whose spot scholars do not dispute are listed: the battlefields of Zama, Baecula and Ilipa are left out until Research says how sure each is.",
+  "sites": {
+    "carthage": {
+      "pleiades": "314921"
+    },
+    "new-carthage": {
+      "pleiades": "265849"
+    },
+    "saguntum": {
+      "pleiades": "266021"
+    },
+    "massalia": {
+      "pleiades": "148127"
+    },
+    "rome": {
+      "pleiades": "423025"
+    },
+    "capua": {
+      "pleiades": "432754"
+    },
+    "cannae": {
+      "pleiades": "442523"
+    },
+    "tarentum": {
+      "pleiades": "442810"
+    },
+    "syracuse": {
+      "pleiades": "462503"
+    }
+  }
+}

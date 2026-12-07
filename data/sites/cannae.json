@@ -1,0 +1,14 @@
+{
+  "name": "Cannae",
+  "point": [
+    16.15183,
+    41.29668
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442523",
+    "url": "https://pleiades.stoa.org/places/442523",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
