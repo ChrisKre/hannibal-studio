@@ -2,7 +2,7 @@
 
 **Status: decided on 7 December 2026** (see [decisions.md](../decisions.md), #100): the owner accepted every recommendation below. The formats on this page are the starting design for stories #105-#107, not rules; the decisions are.
 
-Until those stories are built, [content.md](../content.md) and [evidence.md](../evidence.md) apply as they are, and the Read routine writes facts as today.
+**Built (#105):** events, entities and sites, their checks, the verifier's packet for an event's place and time, and the read-only commands `find`, `timeline` and `uses` are in [content.md](../content.md#events-contentevents-idjson). Where the built format differs from the sketches below, content.md holds: `where.sure` uses the same scale as times (`stated`, `reckoned`, `guessed`; an unnamed place is a described place, `stated`), every identification names the `fact` it rests on, and `sure` sits on each of `where`, `clock` and `date`. Threads, states, episodes and callbacks are not built yet ([#107](https://github.com/ChrisKre/hannibal-studio/issues/107)). The Read routine writes facts as today.
 
 Related: topic labels and `who`/`where` fields were decided on 6 December ([decisions](../decisions.md), #49, story #58, not built yet); the canon of sources is open in [#46](fact-sources-and-enrichment.md).
 
