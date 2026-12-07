@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: the film is made in the painted look
+
+| Decision | Why |
+|---|---|
+| **The painted look is the look of the film** (owner, 7 Dec, having seen the half minute in both; closes [#69](https://github.com/ChrisKre/hannibal-studio/issues/69)). A scene's stills and the preview draw it unless told `--look fresco`. Fresco stays in the code for comparison and is no longer developed | The owner chose with both in front of him; the style guide was already written for the painted look |
+
 ## 7 December 2026: Map, Script and Research active for the pilot
 
 | Decision | Why |

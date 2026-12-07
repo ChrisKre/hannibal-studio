@@ -14,7 +14,7 @@ import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, typ
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
-import { lookArgs, scene } from "../scene/command.ts";
+import { FILM_LOOK, lookArgs, scene } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
@@ -335,8 +335,8 @@ function queue(args: string[]): number {
 
 async function previewWith(args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args);
-    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open"), look });
+    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
   } catch (e) {
     return fail((e as Error).message);
   }

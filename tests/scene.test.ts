@@ -206,15 +206,29 @@ test("Painted look: the same second gives the same bytes twice and in two runs; 
 });
 
 test("Painted look: the command's options; woods are the one layer marked invented", async () => {
-  const { lookArgs, lookQuery, LAYER_IDS } = await import("../src/scene/command.ts");
+  const { FILM_LOOK, lookArgs, lookQuery, LAYER_IDS } = await import("../src/scene/command.ts");
   assert.deepEqual(lookArgs(["stills", "s", "2", "--look", "painted", "--light", "day"]), { look: { look: "painted", light: "day" }, rest: ["stills", "s", "2"] });
   assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"]).look, {});
   assert.equal(lookQuery({}), "");
   assert.equal(lookQuery({ look: "painted", layer: "woods" }), "&look=painted&layer=woods");
-  assert.throws(() => lookArgs(["--light", "day"]), /goes with --look painted/);
-  assert.throws(() => lookArgs(["--look", "mosaic"]), /fresco, painted/);
+  assert.throws(() => lookArgs(["--light", "day"], {}), /goes with --look painted/);
+  assert.throws(() => lookArgs(["--look", "mosaic"], {}), /fresco, painted/);
   assert.deepEqual(lookArgs(["--look", "painted", "--counters", "wood-worn", "--signs"]).look, { look: "painted", counters: "wood-worn", signs: true });
-  assert.throws(() => lookArgs(["--counters", "wood-worn"]), /go with --look painted/);
+  assert.throws(() => lookArgs(["--counters", "wood-worn"], {}), /go with --look painted/);
+  // Without the `--` (PowerShell drops it) npm keeps the options: the values arrive as bare words, the names in the environment.
+  const kept = { npm_config_look: "true", npm_config_light: "true", npm_config_signs: "true" };
+  assert.deepEqual(lookArgs(["stills", "s", "2", "painted", "day"], kept), { look: { look: "painted", light: "day", signs: true }, rest: ["stills", "s", "2"] });
+  assert.deepEqual(lookArgs(["alpen-30s-a", "painted"], { npm_config_look: "true" }), { look: { look: "painted" }, rest: ["alpen-30s-a"] });
+  assert.deepEqual(lookArgs(["s", "--look", "painted"], { npm_config_look: "true" }).rest, ["s"]);
+  assert.throws(() => lookArgs(["s"], { npm_config_look: "true" }), /--look takes one of/);
+  assert.deepEqual(lookArgs(["s", "2"], {}), { look: {}, rest: ["s", "2"] });
+  // The film's look is painted: a scene's stills and the preview draw it unless told fresco.
+  assert.equal(FILM_LOOK, "painted");
+  assert.deepEqual(lookArgs(["stills", "s"], {}, FILM_LOOK).look, { look: "painted" });
+  assert.deepEqual(lookArgs(["stills", "s", "--light", "day"], {}, FILM_LOOK).look, { look: "painted", light: "day" });
+  assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"], {}, FILM_LOOK).look, {});
+  assert.deepEqual(lookArgs(["stills", "s", "fresco"], { npm_config_look: "true" }, FILM_LOOK).look, {});
+  assert.throws(() => lookArgs(["s", "--look", "fresco", "--light", "day"], {}, FILM_LOOK), /goes with --look painted/);
   assert.throws(() => lookArgs(["--look", "painted", "--counters", "bronze"]), /wood-worn, wood-clean/);
   const { counterSize } = await import("../src/web/signs.ts");
   assert.deepEqual([counterSize(40, true), counterSize(40, false)], [15, 19]);

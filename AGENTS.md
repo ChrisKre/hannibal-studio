@@ -29,8 +29,8 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | `npm run library -- add DOC INFO.json` | Registers one of the owner's books in `HANNIBAL_LIBRARY`: details, every file hashed, printed pages, splits and duplicates ([content](docs/content.md#documents-library)) |
 | `npm run library -- pages DOC [--ocr]` | A registered book's text layer as one passage per printed page (`p162.txt`), raw pages beside them, and a quality report; `--ocr` reads pages without a text layer by text recognition |
 | `npm run map -- fetch\|build\|route\|stills [STAGE]` | Map inputs from `data/provenance.json`, a stage's relief and rivers (`alps`, `rhone`), routes as least-cost paths, stills from headless Chrome, with `--look painted` in the painted look ([map](docs/map.md)) |
-| `npm run scene -- times\|stills SCENE [--look painted [--light day\|evening\|golden] [--layer LAYER] [--counters wood-worn\|wood-clean] [--signs]]` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)). Fresco unless `--look painted` ([map](docs/map.md#the-painted-look)) |
-| `npm run preview [-- SCENE] [--look painted]` | The read-only preview page on a free port: the stage with pan and zoom, a time slider, play, the beats, stills of any second |
+| `npm run scene -- times\|stills SCENE [--light day\|evening\|golden] [--layer LAYER] [--counters wood-worn\|wood-clean] [--signs] [--look fresco]` | A scene's beats and their times; stills of its seconds from headless Chrome into `renders/scenes/` ([content](docs/content.md#scenes-contentscenesidjson)). In the painted look, the film's ([map](docs/map.md#the-painted-look)); `--look fresco` draws the old one |
+| `npm run preview [-- SCENE] [--look fresco]` | The read-only preview page on a free port: the stage with pan and zoom, a time slider, play, the beats, stills of any second |
 | `npm run pages -- OUT` | The episode pages and the series overview: `index.html` and `data/pages.json` in OUT, to publish as the private Artifact page "Episode pages" ([content](docs/content.md#episode-pages)) |
 | `npm run sign -- FACT` | **Owner only.** Marks a fact checked; needs their own terminal |
 | `npm run size < FILES.json` | The size rule: `small` or `big` for a pull request's changed files (CI runs it) |
@@ -84,6 +84,6 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, not built) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
-| Map look and moods | [style guide](docs/style.md) (the look the videos are designed in; decided 7 Dec; built beside fresco, `--look painted`). `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, still the default) |
+| Map look and moods | [style guide](docs/style.md) (the look the videos are designed in; the film's look since 7 Dec). `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, the old look, `--look fresco`) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [history/](docs/history/) |

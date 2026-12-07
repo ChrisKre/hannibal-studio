@@ -1,5 +1,5 @@
 /**
- * `npm run preview [-- SCENE] [--no-open] [--look painted [--light day|evening|golden]]`
+ * `npm run preview [-- SCENE] [--no-open] [--look fresco | --light day|evening|golden]`
  *                                           the preview page on a free port: the stage with pan and zoom, the scene
  *                                            with a time slider and its beats, stills through headless Chrome
  */

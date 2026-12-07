@@ -1,6 +1,6 @@
 /**
  * `npm run scene -- stills SCENE [T…]`       stills at those seconds (or three in every beat) into renders/scenes/SCENE
- *      `--look painted`                      in the painted look instead of fresco (docs/style.md)
+ *      `--look fresco`                       in the old fresco look instead of the painted one (docs/style.md)
  *      `--light day|evening|golden`          a rung of the light ladder other than the theme's own
  *      `--layer woods`                       one painted layer alone, without the signs
  *      `--counters wood-worn|wood-clean`     the counter style, where the theme's own is not wanted
@@ -24,8 +24,31 @@ export const LOOKS = ["fresco", "painted"];
 export const LIGHTS = ["day", "evening", "golden"];
 export const COUNTERS = ["wood-worn", "wood-clean"];
 export const LAYER_IDS = ["ground", "rivers", "path", "woods", "snow", "light", "paper"];
-export function lookArgs(args: string[]): { look: LookArgs; rest: string[] } {
+/**
+ * What npm kept for itself. Without the `--` (PowerShell drops it before npm sees it), npm takes `--look painted` as
+ * an option of its own: the script gets `painted` as a bare word and `npm_config_look=true` in its environment. The
+ * values of the four options do not overlap, so each bare word can be given back to its option.
+ */
+function swallowed(args: string[], env: Record<string, string | undefined>): string[] {
+  const out = [...args];
+  for (const [name, known] of [["look", LOOKS], ["light", LIGHTS], ["layer", LAYER_IDS], ["counters", COUNTERS]] as const) {
+    if (env[`npm_config_${name}`] !== "true" || out.includes(`--${name}`)) continue;
+    const i = out.findIndex((a) => known.includes(a));
+    if (i < 0) throw new Error(`--${name} takes one of: ${known.join(", ")}`);
+    out.push(`--${name}`, ...out.splice(i, 1));
+  }
+  if (env.npm_config_signs === "true" && !out.includes("--signs")) out.push("--signs");
+  return out;
+}
+
+/** The look the film is made in (owner, 7 Dec 2026): what a scene's stills and the preview draw unless told `--look fresco`. */
+export const FILM_LOOK = "painted";
+
+/** The options of a command line. `unlessSaid` is the look when no `--look` is given; without it that is fresco. */
+export function lookArgs(given: string[], env: Record<string, string | undefined> = process.env, unlessSaid?: string): { look: LookArgs; rest: string[] } {
+  const args = swallowed(given, env);
   const look: LookArgs = {};
+  if (unlessSaid && !args.includes("--look")) look.look = unlessSaid;
   const rest: string[] = [];
   for (let i = 0; i < args.length; i++) {
     const a = args[i]!;
@@ -78,7 +101,7 @@ export async function sceneStills(root: string, name: string, times: number[], s
 
 export async function scene(root: string, args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args);
+    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
     const [sub, name, ...more] = rest;
     if (sub === "times" && name) {
       const s = loadScene(root, name);
@@ -96,7 +119,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…] [--look painted [--light day|evening|golden] [--layer LAYER] [--counters wood-worn|wood-clean] [--signs]]");
+  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…] [--look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
   return 1;
 }
 
