@@ -1,11 +1,42 @@
 /**
  * `npm run scene -- stills SCENE [T…]`       stills at those seconds (or three in every beat) into renders/scenes/SCENE
+ *      `--look painted`                      in the painted look instead of fresco (docs/style.md)
+ *      `--light day|evening|golden`          a rung of the light ladder other than the theme's own
+ *      `--layer woods`                       one painted layer alone, without the signs
  * `npm run scene -- times SCENE`             the beats and their times
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script } from "./model.ts";
+
+/** The look a command asks for. Fresco unless `--look painted`; the page refuses what it does not know. */
+export interface LookArgs {
+  look?: string;
+  light?: string;
+  layer?: string;
+}
+export const LOOKS = ["fresco", "painted"];
+export const LIGHTS = ["day", "evening", "golden"];
+export const LAYER_IDS = ["ground", "rivers", "path", "woods", "snow", "light", "paper"];
+export function lookArgs(args: string[]): { look: LookArgs; rest: string[] } {
+  const look: LookArgs = {};
+  const rest: string[] = [];
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i]!;
+    if (a === "--look" || a === "--light" || a === "--layer") {
+      const v = args[++i];
+      const known = a === "--look" ? LOOKS : a === "--light" ? LIGHTS : LAYER_IDS;
+      if (!v || !known.includes(v)) throw new Error(`${a} takes one of: ${known.join(", ")}`);
+      look[a.slice(2) as keyof LookArgs] = v;
+    } else rest.push(a);
+  }
+  if (look.look === "fresco") delete look.look;
+  if (look.light && !look.look) throw new Error("fresco has one light; --light goes with --look painted");
+  if (look.layer && !look.look) throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
+  return { look, rest };
+}
+export const lookQuery = (l: LookArgs) => (l.look ? `&look=${l.look}${l.light ? `&light=${l.light}` : ""}${l.layer ? `&layer=${l.layer}` : ""}` : "");
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
 
@@ -30,17 +61,18 @@ export function sceneSite(root: string, stage: string, entry: string, code = roo
 /** Three moments in every beat: early, middle, late. */
 export const beatStills = (s: Scene) => s.beats.flatMap((b) => [0.3, 0.65, 0.95].map((f) => Math.round((b.start + f * (b.end - b.start)) * 10) / 10));
 
-export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name)): Promise<string[]> {
+export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name), look: LookArgs = {}): Promise<string[]> {
   const s = loadScene(root, name);
   if (!existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) throw new Error(`stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`);
   const site = sceneSite(root, s.file.stage, "/web/render.ts");
-  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}`;
+  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lookQuery(look)}`;
   return drawInChrome(root, site.dirs.map!, out, query, 300000, site);
 }
 
 export async function scene(root: string, args: string[]): Promise<number> {
-  const [sub, name, ...more] = args;
   try {
+    const { look, rest } = lookArgs(args);
+    const [sub, name, ...more] = rest;
     if (sub === "times" && name) {
       const s = loadScene(root, name);
       for (const b of s.beats) console.log(`${b.id.padEnd(10)} ${b.start.toFixed(2).padStart(6)} – ${b.end.toFixed(2).padStart(6)} s  ${String(b.words).padStart(2)} words  ${b.text}`);
@@ -50,14 +82,14 @@ export async function scene(root: string, args: string[]): Promise<number> {
     if (sub === "stills" && name) {
       const s = loadScene(root, name);
       const times = more.length ? more.map(Number) : beatStills(s);
-      for (const line of await sceneStills(root, name, times)) console.log(`renders/scenes/${name}/${line}`);
+      for (const line of await sceneStills(root, name, times, undefined, undefined, look)) console.log(`renders/scenes/${name}/${line}`);
       return 0;
     }
   } catch (e) {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…]");
+  console.error("Usage: scene times SCENE | scene stills SCENE [SECONDS…] [--look painted [--light day|evening|golden] [--layer LAYER]]");
   return 1;
 }
 

@@ -2,6 +2,13 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 7 December 2026: Map, Script and Research active for the pilot
+
+| Decision | Why |
+|---|---|
+| **Active lanes are now Map, Script and Research** (owner, evening of 7 Dec). Studio app and Harness pause; the nightly routines keep running | The pilot's first phase: the painted look ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)) and the stage to the Rhône ([#32](https://github.com/ChrisKre/hannibal-studio/issues/32)), the pilot passage's script, and the facts it needs. Scene and Studio app take over a lane once the script draft is checked |
+| **The painted look is built in two halves**: first ground, rivers, path, woods, snow, light and paper, then wood counters, standards, sheets and lettering. Fresco stays the default until the owner has compared both on the half minute | Each half can be looked at on its own; nothing the owner approved changes without `--look painted` |
+
 ## 7 December 2026: production roles, the storyboard in versions, and who picks up what
 
 Settled by the owner on the open topic [#148](https://github.com/ChrisKre/hannibal-studio/issues/148) ([design](design/production-roles.md)): he followed all eight recommendations. Nothing is built or scheduled until a story is labelled `ready`.

@@ -1,0 +1,81 @@
+/**
+ * A campaign theme: the values the painted look takes on top of the house style (docs/style.md). The house style is
+ * the code in painted.ts (layer order, how ground, rivers, path and woods are drawn); a new campaign is a new object
+ * of this shape. The numbers are those of docs/style.md: change them there and here together.
+ */
+export type Rgb = [number, number, number];
+export const hex = (h: string): Rgb => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)) as Rgb;
+
+/** One rung of a theme's light ladder. The sun points east, north, up; `grade` is the strength of the warm grade. */
+export interface Light {
+  sun: [number, number, number];
+  /** How much the heights are exaggerated for the light. */
+  relief: number;
+  /** Strength of the shadows heights throw, 0 for none. */
+  cast: number;
+  grade: number;
+}
+export type Rung = "day" | "evening" | "golden";
+export const RUNGS: Rung[] = ["day", "evening", "golden"];
+
+export interface Theme {
+  id: string;
+  /** Ground colour by height in metres. */
+  heights: [number, Rgb][];
+  rock: Rgb;
+  shade: Rgb;
+  lit: Rgb;
+  hollow: Rgb;
+  castShadow: Rgb;
+  /** Mottling: light on low ground, light on high ground, dark. */
+  mottle: [Rgb, Rgb, Rgb];
+  /** Crowns from dark to lit, the highlight under strong light, the darkest shade. */
+  woods: [Rgb, Rgb, Rgb, Rgb, Rgb];
+  /** Bank, edge, body, glint. */
+  river: [string, string, string, string];
+  shadeMax: number;
+  litMax: number;
+  outside: string;
+  /** The warm grade's own light, and what night multiplies the picture with. */
+  night: string;
+  lights: Record<Rung, Light>;
+  /** The rung a scene gets when it names none. */
+  light: Rung;
+}
+
+/** The Hannibal theme: palette A in evening light (decided 7 December 2026). */
+export const HANNIBAL: Theme = {
+  id: "hannibal",
+  heights: [
+    [0, hex("#a2a348")], [450, hex("#9fa046")], [900, hex("#9c9a48")], [1400, hex("#a39458")],
+    [1900, hex("#b0996c")], [2400, hex("#b89c7c")], [2900, hex("#cdb89a")], [3500, hex("#eadcc6")],
+  ],
+  rock: hex("#b09672"),
+  shade: hex("#2b1a10"),
+  lit: hex("#ffe9b8"),
+  hollow: hex("#4a3d1e"),
+  castShadow: hex("#3b2a3f"),
+  mottle: [hex("#c2ad4e"), hex("#c0a884"), hex("#8b8838")],
+  woods: [hex("#263014"), hex("#40501f"), hex("#6b7a30"), hex("#e0cc80"), hex("#141006")],
+  river: ["rgba(240, 226, 186, 0.55)", "#2c4558", "#4f7fa6", "rgba(214, 226, 230, 0.8)"],
+  shadeMax: 0.82,
+  litMax: 0.7,
+  outside: "#3a3220",
+  night: "#6d67c2",
+  lights: {
+    day: { sun: [-0.6, 0.5, 0.8], relief: 1.5, cast: 0, grade: 0.15 },
+    evening: { sun: [-0.8, 0.35, 0.5], relief: 1.25, cast: 0.4, grade: 0.5 },
+    golden: { sun: [-0.9, 0.3, 0.27], relief: 0.95, cast: 0.58, grade: 0.85 },
+  },
+  light: "evening",
+};
+
+export const THEMES: Record<string, Theme> = { hannibal: HANNIBAL };
+
+/** What a page or a command picks: the look, and for the painted one a rung other than the theme's own. */
+export interface Look {
+  look: "fresco" | "painted";
+  light?: Rung;
+  /** One painted layer alone (painted.ts LAYERS), without the signs: for looking at what a layer holds. */
+  layer?: string;
+}
