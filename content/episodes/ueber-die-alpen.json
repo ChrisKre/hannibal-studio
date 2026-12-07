@@ -1,13 +1,17 @@
 {
-  "number": 5,
-  "title": "Über die Alpen",
+  "number": 4,
+  "title": "Über Rhône und Alpen",
   "status": "outline",
   "span": {
     "from": "218",
     "to": "218"
   },
-  "question": "Wie kommt ein Heer mit Elefanten vor dem Winter über die Alpen?",
+  "question": "Wie bringt Hannibal 37 Elefanten über einen bewachten Fluss und über die Alpen nach Italien, bevor Rom oder der Winter ihn aufhalten?",
   "events": [
+    "rhone-crossing",
+    "rhone-elephants-cross",
+    "rhone-scipio-too-late",
+    "gnaeus-goes-to-spain",
     "march-to-the-alps",
     "alps-crossing",
     "alps-into-the-plain",
@@ -15,9 +19,30 @@
   ],
   "threads": [
     "elephants",
+    "spain",
+    "scipio-learns",
     "who-tells-it"
   ],
   "sets_up": [
+    {
+      "thread": "elephants",
+      "events": [
+        "rhone-elephants-cross",
+        "alps-gorge-ambush"
+      ]
+    },
+    {
+      "thread": "spain",
+      "events": [
+        "gnaeus-goes-to-spain"
+      ]
+    },
+    {
+      "thread": "scipio-learns",
+      "events": [
+        "rhone-scipio-too-late"
+      ]
+    },
     {
       "thread": "who-tells-it",
       "events": [
@@ -25,43 +50,184 @@
       ]
     }
   ],
-  "note": "The Alps video (#28) is this episode itself, 8 to 10 minutes, from the march up the Rhône to the plain of the Po; the Rhône crossing stays in episode 4. Focus on decisions and fights: why the mountains, the two ambushes, the road cut into the cliff. The outline is in `parts`; its missing facts are stories #129 to #133.",
+  "note": "The Alps video (#28): one 20-minute episode from the Rhône to the plain of the Po, episodes 4 and 5 of outline v1 merged (owner, 7 Dec; decisions.md). About 8 minutes of Rhône and 12 of Alps, about 2,400 to 2,600 German words. The owner reviews it in two halves (`half` on each part): the Rhône half first, to measure review time per minute. Title and question are proposals for the owner.",
   "parts": [
     {
       "id": "einstieg",
-      "title": "Fünfzehn Tage",
-      "minutes": 0.75,
-      "tells": "The danger first: an army with elephants, winter close, fifteen days in the mountains. Nearly half will not arrive. The question of the episode.",
+      "half": "Rhône",
+      "title": "37 Elefanten",
+      "minutes": 1,
+      "tells": "The danger first: 37 elephants, a wide river with an enemy on the far bank, then the Alps with winter close, and a Roman consul on the way. Five months from New Carthage, fifteen days in the mountains, and nearly half will not arrive. The question of the episode.",
       "events": [
+        "rhone-boats-gathered",
         "alps-crossing",
         "alps-what-was-left"
       ],
       "questions": [
         {
-          "ask": "How long did the crossing take?",
-          "facts": [
-            "fifteen-days-over-the-alps"
-          ]
-        },
-        {
-          "ask": "How many elephants went into the mountains?",
+          "ask": "How many elephants?",
           "facts": [
             "elephants-thirty-seven"
           ]
         },
         {
-          "ask": "How many set out from the Rhône, and what share was lost?",
+          "ask": "How long did it all take?",
+          "facts": [
+            "fifteen-days-over-the-alps"
+          ]
+        },
+        {
+          "ask": "How many men set out from the Rhône, and what share was lost?",
           "missing": "Polybius 3.60, Livy 21.38 (#130)"
         }
       ]
     },
     {
-      "id": "warum-die-alpen",
-      "title": "Warum über die Berge?",
-      "minutes": 1,
-      "tells": "Strategy: Rome holds the sea and a consul is on his way. Hannibal turns inland, away from the coast, and Scipio comes three days too late. He did not go blind: guides, allies, reports. Polybius mocks the writers who need a god to lead him, and says he walked the pass himself.",
+      "id": "der-fluss",
+      "half": "Rhône",
+      "title": "Der Fluss",
+      "minutes": 1.5,
+      "tells": "Where and how: about four days from the sea, where the Rhône runs in one stream. Two days of building boats and dugouts. On the far bank the Volcae wait in arms. Where are the Romans?",
       "events": [
-        "march-to-the-alps"
+        "rhone-crossing",
+        "rhone-boats-gathered",
+        "rhone-volcae-hold-far-bank"
+      ],
+      "questions": [
+        {
+          "ask": "Where did he try to cross?",
+          "facts": [
+            "rhone-crossing-place"
+          ]
+        },
+        {
+          "ask": "What did he cross in, and how fast was it built?",
+          "facts": [
+            "dugout-canoes"
+          ]
+        },
+        {
+          "ask": "Who held the far bank? (Livy names the Volcae, Polybius only a crowd: say whose)",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "ask": "Where was the Roman consul, and did he know?",
+          "missing": "Polybius 3.41, Livy 21.26 (#135)"
+        }
+      ]
+    },
+    {
+      "id": "hanno",
+      "half": "Rhône",
+      "title": "Hanno flussaufwärts",
+      "minutes": 2,
+      "tells": "The battle as a stratagem: a detachment under Hanno goes upstream by night, crosses at an island, and comes down the far bank. On the signal the boats push off, the big ones upstream to break the current, horses swimming behind. The Gauls rush to the bank and are caught from behind.",
+      "events": [
+        "rhone-hanno-crosses-upstream",
+        "rhone-forced-crossing"
+      ],
+      "questions": [
+        {
+          "ask": "Where did Hanno cross, and how far upstream? (Polybius 200 stades, Livy about 25 miles)",
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        },
+        {
+          "ask": "How did the boats cross under attack?",
+          "facts": [
+            "boats-break-the-current"
+          ]
+        },
+        {
+          "ask": "How was the battle won? (Livy: camp captured; Polybius: set on fire)",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        },
+        {
+          "ask": "How long did Hannibal wait, how was the signal given, and when?",
+          "missing": "Polybius 3.42-43, Livy 21.27-28 (#135)"
+        }
+      ]
+    },
+    {
+      "id": "rom-ist-da",
+      "half": "Rhône",
+      "title": "Rom ist da",
+      "minutes": 1.25,
+      "tells": "The two armies touch for the first time: Numidian and Roman horsemen meet by chance. Envoys from the Po valley promise to guide him; the men fear the Alps more than the Romans. Hannibal must choose: fight here, or march away.",
+      "events": [
+        "rhone-first-skirmish",
+        "rhone-magilus-arrives"
+      ],
+      "questions": [
+        {
+          "ask": "Who met whom, and who lost?",
+          "facts": [
+            "first-skirmish-at-the-rhone"
+          ]
+        },
+        {
+          "ask": "Who promised to show the way?",
+          "facts": [
+            "magalus-and-the-boii"
+          ]
+        },
+        {
+          "ask": "What did the men fear?",
+          "facts": [
+            "soldiers-fear-the-alps"
+          ]
+        },
+        {
+          "ask": "What did Hannibal tell them? (as the writers report it)",
+          "missing": "Polybius 3.44, Livy 21.29-30 (#135)"
+        }
+      ]
+    },
+    {
+      "id": "elefanten-auf-floessen",
+      "half": "Rhône",
+      "title": "Elefanten auf Flößen",
+      "minutes": 1.5,
+      "tells": "The elephants cross on rafts covered with earth to look like land, females first. Some panic and go into the river: Polybius and Livy tell what happened differently, and Livy knows a second story he does not believe.",
+      "events": [
+        "rhone-elephants-cross"
+      ],
+      "questions": [
+        {
+          "ask": "How were the elephants got across?",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        },
+        {
+          "ask": "What happened to those that fell in? Rivals: give both",
+          "facts": [
+            "elephants-overboard-polybius",
+            "elephants-overboard-livy"
+          ]
+        },
+        {
+          "ask": "Which other story did Livy know? (thread who-tells-it)",
+          "facts": [
+            "livy-two-elephant-stories"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drei-tage-zu-spaet",
+      "half": "Rhône",
+      "title": "Drei Tage zu spät",
+      "minutes": 0.75,
+      "tells": "Scipio reaches the crossing three days after Hannibal has gone. His choice shapes the war: he sends his brother Gnaeus on to Spain with the army, and sails back to meet Hannibal in Italy. Hannibal turns inland, towards the mountains.",
+      "events": [
+        "rhone-scipio-too-late",
+        "gnaeus-goes-to-spain"
       ],
       "questions": [
         {
@@ -70,6 +236,23 @@
             "scipio-three-days-late"
           ]
         },
+        {
+          "ask": "What did he decide? (sets up thread spain)",
+          "facts": [
+            "gnaeus-sent-to-iberia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warum-die-alpen",
+      "title": "Warum über die Berge?",
+      "minutes": 1.25,
+      "tells": "Strategy: why the mountains at all. Hannibal turns inland, away from the coast and the Roman fleet. He did not go blind: guides, allies, reports. Polybius mocks the writers who need a god to lead him, and says he walked the pass himself.",
+      "events": [
+        "march-to-the-alps"
+      ],
+      "questions": [
         {
           "ask": "Why march inland, not along the coast?",
           "missing": "Livy 21.31.2-3 (#129)"
@@ -82,7 +265,8 @@
           "ask": "How does Polybius know? (thread who-tells-it)",
           "missing": "Polybius 3.48: eyewitnesses, and he crossed the pass himself (#129)"
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "die-insel",
@@ -124,12 +308,13 @@
           ],
           "missing": "Livy 21.31-32 (#131)"
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "die-erste-falle",
       "title": "Die erste Falle",
-      "minutes": 1.5,
+      "minutes": 2,
       "tells": "The first fight, told as tactics: the Allobroges hold the heights; scouts find the posts empty at night; Hannibal lights the camp fires and takes the heights in the dark. At dawn they strike the long column anyway; he charges down; the ground kills more than the enemy. He takes their town and its food.",
       "events": [
         "alps-allobroges-hold-heights",
@@ -180,12 +365,13 @@
           "ask": "Which town? Unnamed in Polybius and Livy",
           "missing": "Hoyos (perhaps Grenoble), after gate #86/#87 (#131)"
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "die-zweite-falle",
       "title": "Olivenzweige",
-      "minutes": 1.5,
+      "minutes": 2,
       "tells": "The second fight, told as a duel of minds: envoys with olive branches; Hannibal does not trust them, takes hostages and guides, and changes the order of his column. In the gorge rocks come down; the elephants keep the attackers off; Hannibal spends the night cut off at a white rock.",
       "events": [
         "alps-envoys-with-branches",
@@ -227,12 +413,13 @@
             "night-at-the-white-rock"
           ]
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "gipfel",
       "title": "Der Gipfel",
-      "minutes": 1,
+      "minutes": 1.75,
       "tells": "Day nine: the summit, two days of rest, stragglers coming in on the army's tracks, snow, men in low spirits. Hannibal shows them Italy: on the summit says Polybius, on the way down says Livy. Whether the plain could be seen at all is unknown, and that question is how scholars hunt the pass.",
       "events": [
         "alps-summit-reached",
@@ -279,12 +466,13 @@
           "ask": "Which pass was it? Nobody knows; which candidates, and who argues for each",
           "missing": "modern views, Livy 21.38 (#131)"
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "der-abgerutschte-weg",
       "title": "Der abgerutschte Weg",
-      "minutes": 1.5,
+      "minutes": 2,
       "tells": "The descent is as deadly as the climb. A landslip has taken the path; the detour fails on new snow over old ice. Hannibal has a road cut into the cliff: horses after a day, the starving elephants after three. Livy adds fire and vinegar: told as Livy's.",
       "events": [
         "alps-descent-on-snow",
@@ -320,12 +508,13 @@
           "ask": "Do the days add up to fifteen?",
           "missing": "a scholar's reckoning (#132)"
         }
-      ]
+      ],
+      "half": "Alpen"
     },
     {
       "id": "was-uebrig-blieb",
       "title": "Was übrig blieb",
-      "minutes": 1,
+      "minutes": 1.75,
       "tells": "Three days later the plain. Where they came down the sources disagree (Insubres in Polybius, Taurini in Livy): both are said. The count from Hannibal's own inscription: twenty thousand foot, six thousand horse. And in the valley a Roman army is already waiting.",
       "events": [
         "alps-into-the-plain",
@@ -358,13 +547,15 @@
           "missing": "Polybius 3.60, Livy 21.38 Cincius (#130)"
         },
         {
-          "ask": "Who waits in the plain? (sets up episode 6)",
+          "ask": "Who waits in the plain? (sets up episode 5, the Ticinus)",
           "missing": "Polybius 3.56.5-6 (#133)"
         }
-      ]
+      ],
+      "half": "Alpen"
     }
   ],
   "gaps": [
+    "Scipio at Massalia, Hanno's night march and signal, the speech before the Alps (Polybius 3.41-44, Livy 21.26-30): #135",
     "Why the Alps, Hannibal's preparation, and Polybius on the pass himself (Polybius 3.34, 3.47-48; Livy 21.31): #129",
     "Army strength at the Rhône and the losses (Polybius 3.56, 3.60; Livy 21.38): #130",
     "Which pass, Livy's route, modern candidates; the town of the first ambush (Hoyos, after gate #86/#87): #131",
@@ -378,12 +569,21 @@
       "animals-over-the-edge",
       "army-reaches-italy",
       "baggage-in-front",
+      "boats-break-the-current",
       "column-attacked",
       "descent-nearly-as-costly",
       "down-among-the-insubres",
+      "dugout-canoes",
+      "elephant-raft-of-earth",
       "elephants-kept-them-off",
+      "elephants-overboard-livy",
+      "elephants-overboard-polybius",
+      "elephants-thirty-seven",
       "envoys-with-branches",
       "fifteen-days-over-the-alps",
+      "first-skirmish-at-the-rhone",
+      "gauls-caught-from-behind",
+      "gnaeus-sent-to-iberia",
       "goldsworthy-allobroges-no-terms",
       "goldsworthy-ascent-november",
       "goldsworthy-braneus-gear",
@@ -397,6 +597,7 @@
       "gorge-ambush",
       "ground-killed-more",
       "hannibal-charges-down",
+      "hanno-crosses-at-an-island",
       "heights-taken-at-night",
       "hostages-and-guides",
       "island-four-days",
@@ -408,8 +609,10 @@
       "livy-landslip-thousand-feet",
       "livy-snowfall-on-summit",
       "livy-taurini-first",
+      "livy-two-elephant-stories",
       "livy-view-on-the-march",
       "losses-in-the-gorge",
+      "magalus-and-the-boii",
       "men-in-low-spirits",
       "new-snow-on-old",
       "night-at-the-white-rock",
@@ -420,15 +623,18 @@
       "polybius-elder-brother",
       "posts-empty-at-night",
       "rest-day-at-the-town",
+      "rhone-crossing-place",
       "river-not-named",
       "rocks-rolled",
       "scipio-three-days-late",
       "snow-lying-on-summit",
+      "soldiers-fear-the-alps",
       "strays-return",
       "summit-reached",
       "third-day-to-the-plain",
       "town-taken",
-      "view-of-italy"
+      "view-of-italy",
+      "volcae-hold-the-far-bank"
     ]
   }
 }
