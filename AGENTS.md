@@ -12,6 +12,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 |---|---|
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
 | `npm run status` | Current step, open questions, what is not checked |
+| `npm run queue [-- N]` | What the Read routine reads next, in the owner's order (`content/queue.json`), what is blocked and why, and how much of each book is read (`content/reading/`) |
 | `npm test` | Quick tests (temporary folders, free ports) |
 | `npm run compare -- FACT…` | Marks facts compared: refused without the texts, or if a quoted word is not in its passage |
 | `npm run packet -- --unverified` | What the fact-verifier gets: claims, hooks, full passages, no quoted words |

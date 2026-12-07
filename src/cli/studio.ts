@@ -16,6 +16,7 @@ import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
 import { scene } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
+import { coverage, nextToRead, readQueue } from "../check/reading.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -219,6 +220,29 @@ async function sign(id: string | undefined): Promise<number> {
   return 0;
 }
 
+/**
+ * `queue [N]`: what the Read routine reads next, in the owner's order (content/queue.json), and how much of each book
+ * has been read (content/reading/). Blocked passages say why: missing from the library, or the book's gate not approved.
+ */
+function queue(args: string[]): number {
+  const p = new Project(ROOT);
+  const q = readQueue(ROOT);
+  if (!q) return fail("There is no content/queue.json yet.");
+  const n = Number(args.find((a) => /^\d+$/.test(a)) ?? 30);
+  const next = nextToRead(p, q, n);
+  const ready = next.filter((x) => !x.blocked);
+  console.log(`Next to read (${ready.length}):`);
+  for (const x of ready) console.log(`  ${x.tier.padEnd(10)} ${x.document} ${x.passage}${x.entry?.video ? `  (${x.entry.video})` : ""}`);
+  const blocked = next.filter((x) => x.blocked);
+  if (blocked.length) {
+    console.log(`\nWanted but blocked (${blocked.length}):`);
+    for (const x of blocked) console.log(`  ${x.tier.padEnd(10)} ${x.document} ${x.passage}: ${x.blocked}`);
+  }
+  console.log(`\nRead so far:`);
+  for (const c of coverage(p, q)) console.log(`  ${c.document}: ${c.read}${c.total === undefined ? " passages (the library is not here)" : ` of ${c.total} passages`}`);
+  return 0;
+}
+
 function fail(text: string): number {
   console.error(text);
   return 1;
@@ -378,6 +402,7 @@ const [cmd, ...rest] = process.argv.slice(2);
 const code =
   cmd === "check" ? report(checkProject(ROOT, rest.length ? rest : undefined))
   : cmd === "status" ? status()
+  : cmd === "queue" ? queue(rest)
   : cmd === "sign" ? await sign(rest[0])
   : cmd === "library" ? await library(rest)
   : cmd === "compare" ? compare(rest)
@@ -390,5 +415,5 @@ const code =
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);
