@@ -7,6 +7,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
+import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
@@ -455,6 +456,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
   each<Review>("reviews", (id, r) => checkReview(p, id, r));
   each<Reading>("reading", (id, r) => checkReading(p, id, r));
+  // Events, entities and sites point at each other and at facts, so a change to any of them is checked as a whole.
+  if (!wanted || wanted.some((w) => /^(content\/(events|entities|facts|verdicts\/events)|data\/sites|library)\//.test(w))) out.push(...checkContext(p));
   if (!wanted || wanted.includes("content/queue.json")) {
     try {
       const q = readQueue(root);

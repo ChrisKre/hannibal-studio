@@ -17,6 +17,8 @@ import { map } from "../map/command.ts";
 import { scene } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
+import { type Entity, type Event, eventCopiedFromPrivate, eventHash, eventSources, eventVerdictOf } from "../check/context.ts";
+import { find, timeline, uses } from "../check/query.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -58,6 +60,12 @@ function status(): number {
   const checked = facts.filter((id) => p.isChecked(id)).length;
   console.log(`\nFacts: ${facts.length}, verified: ${by.get("verified")?.length ?? 0}, checked by the owner: ${checked}`);
   for (const [s, ids] of by) if (s !== "verified") console.log(`  ${s}: ${ids.length}${ids.length <= 12 ? ` (${ids.join(", ")})` : ""}`);
+  const events = p.ids("events");
+  if (events.length) {
+    const judged = events.filter((id) => eventVerdictOf(p, id)?.verdict === "supported").length;
+    const told = events.filter((id) => (p.read<Event>("events", id)!.facts ?? []).some((f) => p.isVerified(f))).length;
+    console.log(`\nEvents: ${events.length}, told by a verified fact: ${told}, place and time verified: ${judged}; entities: ${p.ids("entities").length}`);
+  }
   const scripts = p.ids("scripts");
   if (scripts.length) {
     console.log(`\nScripts:`);
@@ -86,24 +94,52 @@ function status(): number {
  */
 function packet(args: string[]): number {
   const p = new Project(ROOT);
-  const ids = args.includes("--unverified") ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : args;
+  const unverified = args.includes("--unverified");
+  const named = args.filter((a) => !a.startsWith("--"));
+  for (const id of named) if (!p.read<Fact>("facts", id) && !p.read<Event>("events", id)) return fail(`There is no fact or event called "${id}".`);
+  const ids = unverified ? p.ids("facts").filter((id) => p.read<Fact>("facts", id)!.status === "compared" && !p.verdictOf(id)) : named.filter((id) => p.read<Fact>("facts", id));
+  // An event's place and time are judged when every fact it names has its passages here.
+  const eventIds = unverified ? p.ids("events").filter((id) => !eventVerdictOf(p, id) && eventHash(p, p.read<Event>("events", id)!)) : named.filter((id) => !p.read<Fact>("facts", id));
   const passages: Record<string, { document: string; passage: string; language: string; access: "free" | "private"; text: string }> = {};
+  const addPassage = (s: string) => {
+    const src = p.read<Source>("sources", s)!;
+    const meta = JSON.parse(readFileSync(join(p.documentDir(src.document)!, "meta.json"), "utf8")) as { language?: string };
+    // "private": a book under copyright. The verifier may name its page, never quote it, because verdicts are in git.
+    passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", access: p.documentPlace(src.document) === "free" ? "free" : "private", text: p.passageText(s)! };
+  };
   const facts = [];
   for (const id of ids) {
-    const f = p.read<Fact>("facts", id);
-    if (!f) return fail(`There is no fact called "${id}".`);
+    const f = p.read<Fact>("facts", id)!;
     const hash = p.verdictHash(f, id);
     if (!hash || f.status !== "compared") return fail(`${id} is not compared, so there is nothing to verify yet.`);
     const sources = [...new Set((f.sources ?? []).map((s) => s.source))];
-    for (const s of sources) {
-      const src = p.read<Source>("sources", s)!;
-      const meta = JSON.parse(readFileSync(join(p.documentDir(src.document)!, "meta.json"), "utf8")) as { language?: string };
-      // "private": a book under copyright. The verifier may name its page, never quote it, because verdicts are in git.
-      passages[s] ??= { document: src.document, passage: src.passage, language: meta.language ?? "?", access: p.documentPlace(src.document) === "free" ? "free" : "private", text: p.passageText(s)! };
-    }
+    for (const s of sources) addPassage(s);
     facts.push({ fact: id, hash, claim: f.claim, hook: f.hook ?? null, kind: f.kind, passages: sources });
   }
-  console.log(JSON.stringify({ facts, passages }, null, 1));
+  // For an event: what happened, where and when, as stated, reckoned or guessed, and the passages behind each. Not the facts' claims.
+  const events = [];
+  for (const id of eventIds) {
+    const e = p.read<Event>("events", id)!;
+    const hash = eventHash(p, e);
+    if (!hash) return fail(`${id}: a fact it names is missing, or one of their passages has no text: there is nothing to judge against.`);
+    const sourcesOf = (fids: string[] | undefined) => [...new Set((fids ?? []).flatMap((fid) => (p.read<Fact>("facts", fid)?.sources ?? []).map((s) => s.source)))];
+    const named = (eid: string) => {
+      const en = p.read<Entity>("entities", eid);
+      return en ? { name: en.name, called: en.names ?? {} } : { name: eid, called: {} };
+    };
+    for (const s of eventSources(p, e)) addPassage(s);
+    events.push({
+      event: id,
+      hash,
+      title: e.title,
+      who: (e.who ?? []).map((w) => named(w).name),
+      where: e.where ? { place: named(e.where.place), sure: e.where.sure, from_passages: sourcesOf(e.where.from) } : null,
+      when: e.when ? { clock: e.when.clock ?? null, date: e.when.date ? { ...e.when.date, era: "BC" } : null, part: e.when.part ?? null, from_passages: sourcesOf(e.when.from) } : null,
+      told_by_passages: sourcesOf(e.facts),
+      passages: eventSources(p, e),
+    });
+  }
+  console.log(JSON.stringify({ facts, events, passages }, null, 1));
   return 0;
 }
 
@@ -114,10 +150,34 @@ function packet(args: string[]): number {
 function verdict(file: string | undefined): number {
   if (!file || !existsSync(file)) return fail("Usage: verdict FILE (the fact-verifier's JSON report)");
   const p = new Project(ROOT);
-  const list = JSON.parse(readFileSync(file, "utf8")) as { fact: string; hash: string; verdict: string; reason: string }[];
+  const list = JSON.parse(readFileSync(file, "utf8")) as { fact?: string; event?: string; hash: string; verdict: string; reason: string }[];
   let code = 0;
   mkdirSync(join(ROOT, "content", "verdicts"), { recursive: true });
   for (const v of list) {
+    if (v.event !== undefined) {
+      const e = p.read<Event>("events", v.event);
+      if (!e || eventHash(p, e) !== v.hash) {
+        console.error(`${v.event}: refused, the event or its facts have changed since the verifier saw it, or it does not exist`);
+        code = 1;
+      } else if (!["supported", "partly", "unsupported"].includes(v.verdict) || !v.reason?.trim()) {
+        console.error(`${v.event}: refused, a verdict needs "verdict" (supported, partly, unsupported) and a "reason"`);
+        code = 1;
+      } else if (eventCopiedFromPrivate(p, e, v.reason).length) {
+        console.error(`${v.event}: refused, the reason quotes the owner's book, whose words stay out of git. Run the verifier again; it must name the page and paraphrase`);
+        code = 1;
+      } else {
+        mkdirSync(join(ROOT, "content", "verdicts", "events"), { recursive: true });
+        const out = { event: v.event, hash: v.hash, verdict: v.verdict, reason: v.reason.trim(), by: "fact-verifier", date: new Date().toISOString().slice(0, 10) };
+        writeFileSync(join(ROOT, "content", "verdicts", "events", `${v.event}.json`), `${JSON.stringify(out, null, 2)}\n`);
+        console.log(`${v.event}: ${v.verdict}`);
+      }
+      continue;
+    }
+    if (typeof v.fact !== "string") {
+      console.error('refused: each verdict names a "fact" or an "event"');
+      code = 1;
+      continue;
+    }
     const f = p.read<Fact>("facts", v.fact);
     if (!f || p.verdictHash(f, v.fact) !== v.hash) {
       console.error(`${v.fact}: refused, the fact has changed since the verifier saw it, or does not exist`);
@@ -430,9 +490,12 @@ const code =
   : cmd === "verdict" ? verdict(rest[0])
   : cmd === "script-packet" ? scriptPacket(rest[0])
   : cmd === "review" ? review(rest[0])
+  : cmd === "find" ? find(ROOT, rest)
+  : cmd === "timeline" ? timeline(ROOT, rest)
+  : cmd === "uses" ? uses(ROOT, rest)
   : cmd === "size" ? size()
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") })
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|--unverified, verdict FILE, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, script-packet SCRIPT|FILE, review FILE, sign FACT, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE, preview [SCENE], size < FILES.json");
 process.exit(code);

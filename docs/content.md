@@ -53,6 +53,84 @@ One claim.
 
 The hash covers the claim, each source's id and words, and each passage's full text. Change any of them and `compared` lapses, which is an error until the fact is compared again or set back.
 
+## Events: `content/events/ID.json`
+
+Something that happened once, told by the facts of every source that tell it ([decisions](decisions.md), 7 December 2026; [design](design/fact-context.md)). Facts stay as they are; an event only points at them. Its place and time are claims too, and often weaker ones than its facts.
+
+```json
+{
+  "title": "Hannibal takes the Allobroges' town",
+  "facts": ["town-taken"],
+  "who": ["hannibal", "allobroges"],
+  "where": { "place": "allobrogian-town", "sure": "stated", "from": ["town-taken"] },
+  "when": {
+    "clock": { "campaign": "alps", "day": 1, "of": 15, "sure": "reckoned" },
+    "date": { "from": "218-10-10", "to": "218-10-30", "sure": "reckoned" },
+    "part": "evening",
+    "from": ["town-taken", "nine-days-up", "pleiades-setting"]
+  },
+  "after": ["alps-allobroges-ambush"],
+  "before": ["alps-rest-day"],
+  "part_of": "alps-crossing",
+  "disputed_by": [],
+  "topics": ["supply"]
+}
+```
+
+| Rule | Checked |
+|---|---|
+| `title`, and `facts`: every source's fact that tells it. An event no fact tells yet is a warning (a skeleton may come first); it cannot be told in a script until one does | yes |
+| Every fact named in `facts`, `where.from` and `when.from` exists; `who` and `where.place` name entities, and `where.place` is a `place` | yes |
+| `sure` (on `where`, `when.clock` and `when.date`) is `stated` (a source says it), `reckoned` (counted from stated facts) or `guessed` (a historian's reading or ours). `stated` and `reckoned` need `from`: the facts that say it, or that it is counted from. A script says "etwa", "wohl" where it is not `stated` | yes; whether it holds is the verifier's |
+| `when` has a `clock` (`campaign`, `day` as a number or `[first, last]` from 1, `of`), a `date`, or both. `part` is `dawn`, `morning`, `midday`, `afternoon`, `evening` or `night`, written only where a source says it | yes |
+| **Dates are years before Christ**: `"218"`, `"218-10"`, `"218-10-24"` is 218 BC (Julian calendar, as modern books give it). `to` may not come before `from` | yes |
+| `after`, `before`, `part_of` and `disputed_by` name other events; `disputed_by` is named back (rival places or times, as for facts) | yes |
+| `after` and `before` never go round in a circle, nor `part_of`; an event `after` another may not be dated, or counted on the same campaign clock, wholly before it | yes |
+| An event's id is not also a fact's | yes |
+| `topics` is a list of words. Which words is open ([#58](https://github.com/ChrisKre/hannibal-studio/issues/58)) | only that it is a list |
+
+## Entities: `content/entities/ID.json`
+
+A person, people, place or unit, with one id that events, the map and the army card share.
+
+```json
+{
+  "kind": "place",
+  "name": "the Allobroges' town",
+  "names": { "polybius": "the town the enemy had issued from", "livy": "castellum, caput eius regionis" },
+  "identified_as": [{ "site": "grenoble", "fact": "hoyos-town-may-be-grenoble", "sure": "guessed", "route": "isere" }],
+  "facts": ["allobroges-hold-the-road", { "fact": "hannibal-aged-29", "at": "alps-crossing" }, { "fact": "saguntum-friend-of-rome", "from": "220", "to": "219" }]
+}
+```
+
+| Rule | Checked |
+|---|---|
+| `kind` is `person`, `people`, `place` or `unit`; `name` is what the studio calls it; `names` maps a writer to what that writer calls it | yes |
+| `facts` are facts about it, each a fact id or `{ "fact", "at": EVENT, "from", "to" }` for the time it holds (age, office, command, allegiance, a count). Between two values the gap is unknown | yes |
+| `identified_as` (places only): where it is on today's map. **An identification is a claim**, usually a modern one: it rests on a `fact` (kind `place`) with its passage, and says how sure it is: `certain`, `likely`, `guessed` or `disputed` (with rivals beside it). At most one is `certain`. The map draws a place firmly only when it is `certain`; `route` names the route on which an identification holds | yes |
+
+## Sites: `data/sites/ID.json`
+
+A spot on today's map: map data with provenance, like the heights in [provenance](../data/provenance.json), **never cited to an ancient writer**.
+
+```json
+{ "name": "Grenoble", "point": [5.724, 45.188], "from": { "gazetteer": "pleiades", "id": "…", "url": "…", "licence": "…" } }
+```
+
+Exactly one of `point` (`[lon, lat]` in degrees), `line` or `area` (lists of them); `from` with `gazetteer`, `id` or `url`, and `licence`. Checked.
+
+## Asking the files: `find`, `timeline`, `uses`
+
+A query index is built from the files on every run, in memory. It is never edited and never committed; agents read through it and write only files, through pull requests. Add `--json` for agents.
+
+| Command | Answers |
+|---|---|
+| `npm run find -- --place allobrogian-town` | Every event there, with its time, people, order and facts (claim, status, verifier, rivals, what its time is reckoned from); and the place's own facts and identifications |
+| `npm run find -- --who allobroges`, `--topic supply` | The same, by person, people or unit, or by topic |
+| `npm run timeline -- --campaign alps --day 1-9` | Events in story order, one line each: `after`/`before` first, then date, the whole before its parts, then day. `--campaign` also matches events `part_of` an event of that id |
+| `npm run timeline -- --from 218-09 --to 218-12` | Events whose date overlaps the span (years before Christ) |
+| `npm run uses -- town-taken` | Which events, entities and script beats name a fact, so that a change to it can be followed |
+
 ## Queue: `content/queue.json`
 
 What the Read routine reads, in the owner's order ([routines](routines.md#read-daily)). The owner writes it, or a pull request he asked for.
@@ -109,6 +187,8 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 - **A reason never quotes the owner's books.** Where the private library is, `npm run verdict` refuses, and the check reports as an error, a reason that copies ten or more words in a row (a sentence, not a phrase) from a private passage of its fact. The verifier names the page and paraphrases.
 - The hash covers the claim, the quoted words, the passages and the hook. If any changes, the verdict lapses (a warning), and the fact is no longer `verified`.
 - `unsupported` is an error until the fact changes. `partly` is a warning.
+
+**Events:** the verifier judges an event's place and time too ([decisions](decisions.md), 7 December 2026). `npm run packet -- EVENT` (and `--unverified`, for every event whose facts' passages are all here) gives each event's title, people, place (its name and what each writer calls it), `where`, `when` with how sure each is, and the passages: those that tell it, and those its place and time are said or reckoned from. Not the facts' claims or quoted words. The report holds `{ "event", "hash", "verdict", "reason" }` beside the facts' entries; `npm run verdict` writes `content/verdicts/events/ID.json`. Its hash covers the title, who, where, when, the place's names, and the hash of every fact the event names, so it lapses when any changes. The same rules on quoting the owner's books hold.
 
 ## Scripts: `content/scripts/ID.json`
 
