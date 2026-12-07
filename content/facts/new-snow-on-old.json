@@ -1,0 +1,30 @@
+{
+  "claim": "On the attempted detour, fresh snow lay on snow left from the previous winter: the men slid on the frozen layer beneath, and animals that fell broke through it and stuck fast with their loads",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-55",
+      "words": "The new snow which had fallen on the top of the old snow remaining since the previous winter"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "slid along it with both feet"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "the animals, when they fell, broke through the lower layer of snow"
+    },
+    {
+      "source": "polybius-paton-3-55",
+      "words": "remained there with their packs as if frozen into it"
+    },
+    {
+      "source": "livy-latin-21-36",
+      "words": "super veterem nivem intactam nova modicae altitudinis esset"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "c8f4b9eaebb6c4e0c7a8d70fcfdfa71a93443193ff35a534de4c0c57d54c244c"
+  }
+}

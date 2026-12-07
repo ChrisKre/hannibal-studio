@@ -1,0 +1,8 @@
+{
+  "event": "alps-heights-taken-at-night",
+  "hash": "67fad53237ff04dab987d6761805238531dfe47feaa5266b6d0205e4a216cd83",
+  "verdict": "supported",
+  "reason": "Polybius 3.50.9: 'As soon as it was night' Hannibal 'occupied the posts abandoned by the enemy, who had retired as usual to the town'. Livy 21.32.12-13 agrees. No day is claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

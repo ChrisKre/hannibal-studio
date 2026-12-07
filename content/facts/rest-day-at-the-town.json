@@ -1,0 +1,22 @@
+{
+  "claim": "Hannibal camped, stayed one day and marched on; for the following days he led the army in safety up to a certain point",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-paton-3-52",
+      "words": "he encamped here, and after a stay of one day resumed his march"
+    },
+    {
+      "source": "polybius-paton-3-52",
+      "words": "For the following days he conducted the army in safety up to a certain point"
+    },
+    {
+      "source": "polybius-greek-3-52",
+      "words": "μίαν ἐπιμείνας ἡμέραν"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "879e2ce3e80f2aade69a8fa56c59266d9d2b4327858d38cd4ad0ea41ca90022e"
+  }
+}

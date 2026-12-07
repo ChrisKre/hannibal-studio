@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says Hannibal came down into the plain of the Po and the territory of the Insubres",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-paton-3-56",
+      "words": "descended into the plain of the Po and the territory of the Insubres"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-taurini-first"
+  ],
+  "compared": {
+    "hash": "28c604e6ee33cf38a84cc95f7931ff22c14667744b310167f91e53ad6f562741"
+  }
+}

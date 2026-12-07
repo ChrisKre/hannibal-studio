@@ -1,0 +1,38 @@
+{
+  "title": "Four days' march to the Island",
+  "facts": [
+    "island-four-days",
+    "goldsworthy-island-four-days"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "the-island",
+    "sure": "stated",
+    "from": [
+      "island-four-days"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "rhone",
+      "day": [
+        1,
+        4
+      ],
+      "sure": "stated"
+    },
+    "from": [
+      "island-four-days"
+    ]
+  },
+  "part_of": "march-to-the-alps",
+  "after": [
+    "rhone-elephants-cross"
+  ],
+  "before": [
+    "march-braneus-restored"
+  ]
+}

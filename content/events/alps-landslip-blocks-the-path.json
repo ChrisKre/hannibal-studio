@@ -1,0 +1,39 @@
+{
+  "title": "A landslip has carried the path away",
+  "facts": [
+    "landslip-blocks-the-path",
+    "livy-landslip-thousand-feet",
+    "new-snow-on-old"
+  ],
+  "who": [
+    "carthaginian-army",
+    "elephants"
+  ],
+  "where": {
+    "place": "broken-cliff",
+    "sure": "stated",
+    "from": [
+      "landslip-blocks-the-path"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 11,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "nine-days-up",
+      "descent-nearly-as-costly",
+      "landslip-blocks-the-path"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-path-rebuilt"
+  ],
+  "topics": [
+    "weather"
+  ]
+}

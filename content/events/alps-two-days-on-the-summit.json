@@ -1,0 +1,43 @@
+{
+  "title": "Two days on the summit: snow, and stragglers come in",
+  "facts": [
+    "nine-days-up",
+    "strays-return",
+    "snow-lying-on-summit",
+    "livy-snowfall-on-summit",
+    "pleiades-setting",
+    "pleiades-calendar-open",
+    "men-in-low-spirits"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "the-pass",
+    "sure": "stated",
+    "from": [
+      "nine-days-up"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": [
+        9,
+        10
+      ],
+      "of": 15,
+      "sure": "stated"
+    },
+    "from": [
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-view-of-italy"
+  ],
+  "topics": [
+    "weather"
+  ]
+}

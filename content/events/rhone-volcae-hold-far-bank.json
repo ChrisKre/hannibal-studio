@@ -1,0 +1,20 @@
+{
+  "title": "The Volcae hold the far bank",
+  "facts": [
+    "volcae-hold-the-far-bank"
+  ],
+  "who": [
+    "volcae"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "part_of": "rhone-crossing",
+  "before": [
+    "rhone-hanno-crosses-upstream"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "Livy says four days were spent at the cliff, and the animals nearly starved",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-37",
+      "words": "quadriduum circa rupem consumptum iumentis prope fame absumptis"
+    },
+    {
+      "source": "livy-foster-21-37",
+      "words": "Four days were consumed at the cliff, and the animals nearly perished of starvation"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "aace5769ebcb524c8dd207e8d93cee9bd3acaa4f15725a076853165462130c32"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "A road is cut along the cliff; horses first, elephants after three days",
+  "facts": [
+    "path-rebuilt",
+    "livy-fire-and-vinegar",
+    "livy-four-days-at-the-cliff"
+  ],
+  "who": [
+    "carthaginian-army",
+    "numidian-cavalry",
+    "elephants"
+  ],
+  "where": {
+    "place": "broken-cliff",
+    "sure": "stated",
+    "from": [
+      "path-rebuilt"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": [
+        11,
+        14
+      ],
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "path-rebuilt",
+      "livy-four-days-at-the-cliff",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-into-the-plain"
+  ],
+  "topics": [
+    "elephants",
+    "supply"
+  ]
+}

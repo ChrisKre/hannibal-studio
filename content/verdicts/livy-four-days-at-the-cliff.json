@@ -1,0 +1,8 @@
+{
+  "fact": "livy-four-days-at-the-cliff",
+  "hash": "de5593d7b06824cebe976678dec9ad6d9b5d9e3f2e5dccf124b9abfdd8dd6fbf",
+  "verdict": "supported",
+  "reason": "Livy 21.37 [4]: 'quadriduum circa rupem consumptum iumentis prope fame absumptis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

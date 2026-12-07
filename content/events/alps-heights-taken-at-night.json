@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal takes the empty posts by night",
+  "facts": [
+    "posts-empty-at-night",
+    "heights-taken-at-night",
+    "goldsworthy-no-missiles"
+  ],
+  "who": [
+    "hannibal",
+    "allobroges"
+  ],
+  "where": {
+    "place": "allobroges-heights",
+    "sure": "stated",
+    "from": [
+      "heights-taken-at-night"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-ambush-on-the-path"
+  ]
+}

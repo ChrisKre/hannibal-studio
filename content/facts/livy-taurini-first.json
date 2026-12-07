@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the Taurine Gauls were the nearest people to Hannibal when he came down into Italy, and that all writers agree on this",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-21-38",
+      "words": "Taurini Galli proxima gens erat in Italiam degresso"
+    },
+    {
+      "source": "livy-latin-21-38",
+      "words": "id cum inter omnes constet"
+    },
+    {
+      "source": "livy-foster-21-38",
+      "words": "The Taurine Gauls were the first people he encountered on descending into Italy"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "down-among-the-insubres"
+  ],
+  "compared": {
+    "hash": "c6dc1c9a62262cfc5eeb1d9f64d288f1134061a7544b02b3b6de0d13ffc0e803"
+  }
+}

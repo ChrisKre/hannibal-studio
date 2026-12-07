@@ -1,0 +1,47 @@
+{
+  "title": "Ambush in the gorge",
+  "facts": [
+    "gorge-ambush",
+    "baggage-in-front",
+    "livy-column-order",
+    "rocks-rolled",
+    "elephants-kept-them-off",
+    "losses-in-the-gorge"
+  ],
+  "who": [
+    "people-near-the-pass",
+    "carthaginian-army",
+    "elephants"
+  ],
+  "where": {
+    "place": "gorge",
+    "sure": "stated",
+    "from": [
+      "gorge-ambush"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 8,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town",
+      "envoys-with-branches",
+      "gorge-ambush",
+      "summit-reached",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-night-at-the-white-rock"
+  ],
+  "topics": [
+    "battles",
+    "elephants"
+  ]
+}

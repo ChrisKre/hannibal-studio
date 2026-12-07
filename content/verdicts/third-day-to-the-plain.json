@@ -1,0 +1,8 @@
+{
+  "fact": "third-day-to-the-plain",
+  "hash": "5b133ca5451832d0ccf9ce6dd19edbd459f399faba128d6a58f5298738dd654d",
+  "verdict": "supported",
+  "reason": "Polybius 3.56.1 has 'τριταῖος ἀπὸ τῶν προειρημένων κρημνῶν ... ἥψατο τῶν ἐπιπέδων' (on the third day from the precipices), which Paton renders 'in three days' march'. Livy 21.37.5-6 sends the animals to pasture in the lower valleys ('ibi iumenta in pabulum missa') and then says 'triduo inde ad planum descensum'. The hook only contrasts the two renderings given in the passages, and Polybius 3.56.3 supplies the fifteen days.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the Allobroges' town",
+  "names": {
+    "polybius": "the town from which the enemy had issued"
+  },
+  "facts": [
+    "town-taken"
+  ]
+}

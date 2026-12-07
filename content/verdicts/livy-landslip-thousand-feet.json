@@ -1,0 +1,8 @@
+{
+  "fact": "livy-landslip-thousand-feet",
+  "hash": "a9277389b910f16cdcc842f19f6d7b74e48b5b5b5f956b29d748df801ab04c95",
+  "verdict": "supported",
+  "reason": "Livy 21.36 [2]: 'recenti lapsu terrae in pedum mille admodum altitudinem abruptus erat. ibi cum velut ad finem viae equites constitissent'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

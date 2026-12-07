@@ -1,0 +1,34 @@
+{
+  "title": "Envoys with olive branches bring hostages and guides",
+  "facts": [
+    "envoys-with-branches",
+    "hostages-and-guides"
+  ],
+  "who": [
+    "people-near-the-pass",
+    "hannibal"
+  ],
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 6,
+      "of": 15,
+      "sure": "reckoned"
+    },
+    "from": [
+      "town-taken",
+      "rest-day-at-the-town",
+      "envoys-with-branches",
+      "gorge-ambush",
+      "summit-reached",
+      "nine-days-up"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "before": [
+    "alps-gorge-ambush"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

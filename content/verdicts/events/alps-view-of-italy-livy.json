@@ -1,0 +1,8 @@
+{
+  "event": "alps-view-of-italy-livy",
+  "hash": "c80ce12ea6a7a2b767b06ed2e4f36c88bd16daf525b61184ed45d4e387e16ce0",
+  "verdict": "supported",
+  "reason": "Livy 21.35.8 describes the place: a promontory with a wide view, where Hannibal shows the men Italy and the plains of the Po. The reckoning holds. The army reached the summit on the ninth day (21.35.4; Polybius 3.53.9 agrees) and camped there two days (21.35.5). It marched off at first light (21.35.7), and the view came during that march. Counting the two camp days inclusively puts the view on day 11, counting them exclusively puts it on day 12, so either way it falls inside 11-12.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

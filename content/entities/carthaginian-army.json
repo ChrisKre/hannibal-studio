@@ -1,0 +1,14 @@
+{
+  "kind": "unit",
+  "name": "Hannibal's army",
+  "facts": [
+    {
+      "fact": "army-reaches-italy",
+      "at": "alps-into-the-plain"
+    },
+    {
+      "fact": "livy-army-reaches-italy",
+      "at": "alps-into-the-plain"
+    }
+  ]
+}

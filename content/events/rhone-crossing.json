@@ -1,0 +1,24 @@
+{
+  "title": "Hannibal crosses the Rhône",
+  "facts": [
+    "rhone-crossing-place",
+    "boats-break-the-current"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "rhone-crossing-place"
+    ]
+  },
+  "before": [
+    "march-to-the-alps"
+  ],
+  "topics": [
+    "rivers"
+  ]
+}

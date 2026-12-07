@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal settles a quarrel of two brothers and re-equips the army",
+  "facts": [
+    "polybius-elder-brother",
+    "goldsworthy-braneus-restored",
+    "goldsworthy-braneus-tribe",
+    "goldsworthy-braneus-gear"
+  ],
+  "who": [
+    "hannibal",
+    "braneus"
+  ],
+  "where": {
+    "place": "the-island",
+    "sure": "stated",
+    "from": [
+      "polybius-elder-brother",
+      "island-four-days"
+    ]
+  },
+  "part_of": "march-to-the-alps",
+  "before": [
+    "march-along-the-river"
+  ],
+  "topics": [
+    "supply",
+    "peoples"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-taurini-first",
+  "hash": "e141fee6890685d179a72b4eefd9a7d6c994e0de0aeae535329323f80892c4aa",
+  "verdict": "supported",
+  "reason": "Livy 21.38 [5]-[6]: 'Taurini Galli proxima gens erat in Italiam degresso. id cum inter omnes constet'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

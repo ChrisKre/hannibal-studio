@@ -1,0 +1,33 @@
+{
+  "title": "Scipio arrives three days too late",
+  "facts": [
+    "scipio-three-days-late"
+  ],
+  "who": [
+    "publius-scipio"
+  ],
+  "where": {
+    "place": "rhone-crossing-place",
+    "sure": "stated",
+    "from": [
+      "scipio-three-days-late"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "rhone",
+      "day": [
+        3,
+        4
+      ],
+      "sure": "reckoned"
+    },
+    "from": [
+      "scipio-three-days-late"
+    ]
+  },
+  "part_of": "march-to-the-alps",
+  "topics": [
+    "rome"
+  ]
+}

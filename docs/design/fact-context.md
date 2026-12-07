@@ -6,6 +6,10 @@
 
 Related: topic labels and `who`/`where` fields were decided on 6 December ([decisions](../decisions.md), #49, story #58, not built yet); the canon of sources is open in [#46](fact-sources-and-enrichment.md).
 
+## The Alps as events (#106, decided 7 December)
+
+The owner followed every recommendation of the [proposal](https://claude.ai/artifact/DMfG6cbQB2hGMTP8PbihPS): Polybius's day count is the spine (`alps` clock: day 1 = the ambush and the town, summit day 9 as stated, 15 days in all), Livy fitted to it with differences as rivals; no date on each event, one guessed range (October to November 218 BC) on `alps-crossing`; from the Rhône crossing to the Po plain; the missing facts written with the events; no modern candidate for a place until a book in the library proposes one (Col Clapier has no source yet; Hoyos's Grenoble waits for #86); Livy's view of Italy as a rival event. Built: 31 events, 28 entities, 15 new facts, all judged by the verifier. Two things the counting showed: the Rhône-to-Alps leg has no day clock past the Island, because no source says how long the army stayed there; and the descent (one day for horses, three for elephants, the plain on the third day after) runs a day or two past Polybius's fifteen, so the arrival keeps the stated day 15.
+
 ## The problem, on one fact
 
 `town-taken` says: *Hannibal took the nearly empty town the attackers had come from, recovered animals and captured men, and found corn and cattle for two or three days.* It is true to Polybius 3.51, and useless on its own:

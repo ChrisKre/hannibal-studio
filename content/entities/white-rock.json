@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "the white rock",
+  "names": {
+    "polybius": "λευκόπετρον, a white rock"
+  },
+  "facts": [
+    "night-at-the-white-rock"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "claim": "Four days' march from the crossing of the Rhone, Hannibal came to a populous, corn-growing district called the Island, a triangle whose point is where two rivers flowing along its sides meet",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "after four days’ march from the passage of the Rhone, Hannibal arrived at the place called the Island"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "a district thickly inhabited and exceedingly productive of corn"
+    },
+    {
+      "source": "polybius-shuckburgh-3-49",
+      "words": "flowing on either side of it make the apex of a triangle where they meet"
+    },
+    {
+      "source": "polybius-greek-3-49",
+      "words": "ἐπὶ τέτταρας ἡμέρας"
+    },
+    {
+      "source": "polybius-greek-3-49",
+      "words": "τὴν καλουμένην Νῆσον"
+    }
+  ],
+  "status": "compared",
+  "compared": {
+    "hash": "92dad226f5fef352ca5fcceb2827b111d19e8a4e08ab76f4f27e8ee118593df2"
+  }
+}

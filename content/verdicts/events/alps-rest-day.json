@@ -1,0 +1,8 @@
+{
+  "event": "alps-rest-day",
+  "hash": "e867dea02d4edc8ce00fb6a9e0dbe43ba26673d40e2477a9ce41d89422763561",
+  "verdict": "supported",
+  "reason": "Polybius 3.52 [1] says he camped there (αὐτοῦ) right after taking the town in 3.51 [10]-[11], and stayed one day. That is day 2, after the capture on day 1, and fits the count back from the ninth day (3.53 [9]).",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

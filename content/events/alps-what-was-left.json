@@ -1,0 +1,32 @@
+{
+  "title": "What was left of the army",
+  "facts": [
+    "army-reaches-italy",
+    "livy-army-reaches-italy"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "stated",
+    "from": [
+      "down-among-the-insubres"
+    ]
+  },
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": 15,
+      "of": 15,
+      "sure": "stated"
+    },
+    "from": [
+      "fifteen-days-over-the-alps"
+    ]
+  },
+  "part_of": "alps-crossing",
+  "topics": [
+    "numbers"
+  ]
+}

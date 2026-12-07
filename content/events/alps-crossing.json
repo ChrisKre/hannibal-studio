@@ -1,0 +1,33 @@
+{
+  "title": "Hannibal crosses the Alps",
+  "facts": [
+    "fifteen-days-over-the-alps",
+    "nine-days-up"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "when": {
+    "clock": {
+      "campaign": "alps",
+      "day": [
+        1,
+        15
+      ],
+      "of": 15,
+      "sure": "stated"
+    },
+    "date": {
+      "from": "218-10",
+      "to": "218-11",
+      "sure": "guessed"
+    },
+    "from": [
+      "fifteen-days-over-the-alps",
+      "goldsworthy-ascent-november",
+      "pleiades-setting",
+      "pleiades-calendar-open"
+    ]
+  }
+}

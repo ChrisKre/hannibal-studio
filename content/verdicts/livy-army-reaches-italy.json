@@ -1,0 +1,8 @@
+{
+  "fact": "livy-army-reaches-italy",
+  "hash": "7d187fae65cc4defe354169cfe414f0073700347349cbae14a4baaa922403520",
+  "verdict": "supported",
+  "reason": "Livy 21.38 [2]: 'nequaquam inter auctores constat. qui plurimum, centum milia peditum viginti equitum ...; qui minimum, viginti milia peditum sex equitum'.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

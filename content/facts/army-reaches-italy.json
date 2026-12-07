@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Hannibal came down into Italy with 12,000 African and 8,000 Iberian foot and not more than 6,000 horse, as Hannibal's own inscription on the column at Lacinium states",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-paton-3-56",
+      "words": "his surviving forces numbered twelve thousand African and eight thousand Iberian foot, and not more than six thousand horse in all"
+    },
+    {
+      "source": "polybius-paton-3-56",
+      "words": "as he himself states in the inscription on the column at Lacinium"
+    },
+    {
+      "source": "polybius-greek-3-56",
+      "words": "μυρίους καὶ δισχιλίους"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-army-reaches-italy"
+  ],
+  "compared": {
+    "hash": "c0fafce0d5b576daddd7ce7c4bc3c7ecb388a7e4098828365db698aed8594e88"
+  }
+}

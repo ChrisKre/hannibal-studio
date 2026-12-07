@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fire-and-vinegar",
+  "hash": "faa9fad1c25fce6c14780cb7e8cb78fcee8e645ba5abc6ad147e17c2a21e8490",
+  "verdict": "supported",
+  "reason": "Livy 21.37 [2]-[3]: a huge pile of felled trees is set alight, 'ardentiaque saxa infuso aceto putrefaciunt', then 'rupem ferro pandunt molliuntque anfractibus modicis clivos' so that even elephants could be led down.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

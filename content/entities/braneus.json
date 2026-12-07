@@ -1,0 +1,12 @@
+{
+  "kind": "person",
+  "name": "Braneus",
+  "names": {
+    "livy": "Braneus",
+    "polybius": "the elder of two brothers"
+  },
+  "facts": [
+    "polybius-elder-brother",
+    "goldsworthy-braneus-restored"
+  ]
+}

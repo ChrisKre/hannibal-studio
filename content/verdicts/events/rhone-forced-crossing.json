@@ -1,0 +1,8 @@
+{
+  "event": "rhone-forced-crossing",
+  "hash": "5f168fa237ad559a25e4a77b8acac7dc23db7f4c644c12b7dba96818f1df5f80",
+  "verdict": "supported",
+  "reason": "Polybius Greek 3.42 [1] places the crossing where the stream is single (κατὰ τὴν ἁπλῆν ῥύσιν), about four days' march from the sea, and [6] names Hanno as leader of the detachment. 3.43 [9] and Livy 21.28 [3] say the Gauls were attacked from behind.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

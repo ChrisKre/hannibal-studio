@@ -1,0 +1,8 @@
+{
+  "event": "alps-crossing",
+  "hash": "5982e1d01b4a29d37be8890869a17f9c0fe34c7c4304d68b200b3bf5ee936949",
+  "verdict": "supported",
+  "reason": "Polybius 3.56.3 and Livy 21.38.1 give the fifteen days. The guessed October-November 218 fits Goldsworthy p163, who dates the start of the ascent to around early November, and the setting of the Pleiades (3.54.1, Livy 21.35.6). Nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-07"
+}

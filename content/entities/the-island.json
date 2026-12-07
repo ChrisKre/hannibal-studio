@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "the Island",
+  "names": {
+    "polybius": "the place called the Island"
+  },
+  "facts": [
+    "island-four-days",
+    "goldsworthy-island-contested"
+  ]
+}
