@@ -63,3 +63,31 @@ Data (a proposal): areas as lon/lat polygons, independent of a stage, clipped to
 ## Opinion (for discussion)
 
 Worth doing, and the fact base is the way to make it true: colour follows claims, shape follows our coast plus a marked reading, and change follows events. Start small: one snapshot (218 BC) on the campaign stage with firm islands and Italy, approximate Spain and Africa shown as such. Animate changes after that.
+
+## Sources for the layer
+
+Findings, 8 December 2026. The owner wants the shapes kept by a routine, ideally year by year: stories [#201](https://github.com/ChrisKre/hannibal-studio/issues/201) (Research: the claims for 218 BC) and [#202](https://github.com/ChrisKre/hannibal-studio/issues/202) (the routine, blocked until this topic is decided and 218 BC is built by hand).
+
+**For the claims (who belonged to whom, when).** The ancient texts, read as for any fact:
+
+| Source | What it gives | In the library |
+|---|---|---|
+| Polybius 1-3 | The treaties, the provinces after the First War, Barcid Spain, the Ebro and Saguntum, the Gauls in 218 | Yes |
+| Livy 21-30 | Year by year who went over and who was retaken; 22.61 lists the peoples who went over after Cannae | 21-22 yes, later books to be widened |
+| Appian, *Iberica*, *Hannibalica*, *Libyca* | Spain and Africa, often the only connected account | Not yet |
+| Diodorus 25-27 (fragments), Strabo (geography of peoples) | Scattered; who lived where | Not yet |
+| The owner's books (Hoyos, Goldsworthy) | The modern reading, and the ancient passages behind it in their notes | Yes (book gates) |
+
+**For the shapes (where a realm's edge runs).** No ancient source gives one, so each shape is a marked reading:
+
+| Source | What it gives | Licence | Reachable from the cloud sandbox |
+|---|---|---|---|
+| Our own heights and coast | Islands, coasts, rivers and ridges as natural edges | As our inputs | Yes |
+| Pleiades | Places and many peoples' regions with rough footprints (from the Barrington Atlas) | CC BY 3.0 | Yes (pinned dataset already used) |
+| Ancient World Mapping Center geodata (GitHub) | Ancient coastlines, regions and other layers derived from the Barrington Atlas; which political layers exist for the 3rd century BC is still to be checked | ODbL | Yes (raw files) |
+| Barrington Atlas of the Greek and Roman World | The standard scholarly atlas | Under copyright: a lead, read and cited, never traced into the picture | Book |
+| Public-domain historical atlases (Shepherd 1911/1923, Kiepert, Spruner-Menke) | Whole-period maps such as "Rome and Carthage 218 BC" | Public domain, but older scholarship | Their usual hosts are blocked; the owner can upload scans |
+| Maps in the owner's books (Hoyos, Goldsworthy, Lazenby) | The authors' readings, with their notes | Under copyright: leads | In the library |
+| Wikimedia maps | Leads; often unsourced | CC BY-SA | Blocked; upload |
+
+How they combine: the claim gives the colour, our coast and heights give the natural edges, Pleiades or AWMC gives a people's rough area, and where modern maps disagree (Carthage's Africa, Barcid Spain's inland edge) the edge is drawn soft and the difference is named in the script.
