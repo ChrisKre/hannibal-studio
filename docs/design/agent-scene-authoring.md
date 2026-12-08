@@ -29,6 +29,8 @@ So the editor may be less a tool to build scenes by hand than a tool to **see, j
 | How do the owner's corrections teach the agent? | Locked objects; corrections recorded as rules in the `scene` skill; a style guide | Step 2 |
 | How is it tested? | Held-out scripts: the agent makes a scene it has never seen; `check` must pass and the owner rates it | Before the `scene` skill is called done |
 
+The editor itself, its sessions, keyframes and stories: [scene-editor](scene-editor.md) (open).
+
 ## How to work on it
 
 Add findings here as the steps produce them: what the 1.6 scene needed, which commands were missing, which corrections the owner made. When a question is answered, the owner decides, a row goes into [decisions.md](../decisions.md), and the question leaves this table.
