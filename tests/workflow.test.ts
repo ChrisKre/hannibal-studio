@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { afterEach, test } from "node:test";
 import { checkDocs } from "../src/check/docs.ts";
 import { pushesToMain, refuseCommand } from "../src/check/guard.ts";
-import { type ChangedFile, classify, MAX_CODE_LINES, MAX_FACTS } from "../src/check/size.ts";
+import { type ChangedFile, classify, MAX_CODE_LINES, MAX_FACTS, type ReadFile } from "../src/check/size.ts";
 
 const made: string[] = [];
 afterEach(() => {
@@ -26,6 +26,21 @@ test("big: binding rules, guards, CI, scripts, scenes, the approved look", () =>
   for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "src/map/style.ts"]) {
     assert.equal(classify([file(f)]).size, "big", f);
   }
+});
+
+test("big: a ruling between rival facts added, changed or removed; small: a fact fixed without touching its ruling (#83)", () => {
+  const ruling = { over: ["b"], by: "owner", decision: "decisions.md#x" };
+  const sides = (base: object | undefined, head: object | undefined): ReadFile => (_path, side) => {
+    const v = side === "base" ? base : head;
+    return v === undefined ? undefined : JSON.stringify(v);
+  };
+  const size = (base: object | undefined, head: object | undefined) => classify([file("content/facts/a.json", { status: base ? "modified" : "added" })], sides(base, head));
+  assert.match(size({ claim: "x" }, { claim: "x", ruling }).reasons.join(), /ruling between rival facts is the owner's/);
+  assert.equal(size({ claim: "x", ruling }, { claim: "x" }).size, "big");
+  assert.equal(size({ claim: "x", ruling }, { claim: "x", ruling: { ...ruling, over: ["c"] } }).size, "big");
+  assert.equal(size(undefined, { claim: "x", ruling }).size, "big");
+  assert.equal(size({ claim: "x", ruling }, { claim: "y", ruling }).size, "small");
+  assert.equal(size(undefined, { claim: "x" }).size, "small");
 });
 
 test("big: a fact withdrawn, a file renamed out of a guarded place, too many lines or facts", () => {

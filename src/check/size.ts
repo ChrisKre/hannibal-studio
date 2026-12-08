@@ -91,6 +91,19 @@ export function notOutlineOnly(f: ChangedFile, read: ReadFile): string | undefin
   return changed.length ? `changes ${changed.map((k) => `"${k}"`).join(", ")}, not only events, gaps and seen` : undefined;
 }
 
+/** Whether a fact's `ruling` (#83) differs between the base and the pull request; a fact that cannot be read counts. */
+export function rulingChanged(f: ChangedFile, read: ReadFile): boolean {
+  const ruling = (side: "base" | "head", path: string) => {
+    const text = read(path, side);
+    if (text === undefined) return "";
+    const v = json(text);
+    return v ? JSON.stringify(v.ruling ?? null) : "unreadable";
+  };
+  const before = ruling("base", f.previous_filename ?? f.filename);
+  const after = ruling("head", f.filename);
+  return before === "unreadable" || after === "unreadable" || (before || "null") !== (after || "null");
+}
+
 /**
  * `read`, when given, lets an outline-only episode change be small (see the top of this file). Without it, every
  * change to content/episodes/ is big, as before.
@@ -108,6 +121,7 @@ export function classify(files: ChangedFile[], read?: ReadFile): Size {
     if (/^content\/facts\//.test(f.filename)) {
       facts++;
       if (f.status === "removed") reasons.add(`${f.filename}: a fact is withdrawn`);
+      else if (read && rulingChanged(f, read)) reasons.add(`${f.filename}: a ruling between rival facts is the owner's`);
     }
     if (!/^(content|library)\//.test(f.filename)) codeLines += f.additions + f.deletions;
   }

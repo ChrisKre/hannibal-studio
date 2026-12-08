@@ -38,7 +38,14 @@ export interface Fact {
   status: string;
   compared?: { hash: string };
   disputed_by?: string[];
+  ruling?: Ruling;
   [k: string]: unknown;
+}
+/** The owner's ruling that a video follows this fact over some of its rivals (#83). */
+export interface Ruling {
+  over: string[];
+  by: string;
+  decision: string;
 }
 export interface Source {
   document: string;
@@ -306,7 +313,50 @@ export function checkFact(p: Project, id: string, f: Fact): Issue[] {
     if (!other) err(`disputed_by names "${r}", which does not exist`);
     else if (!(other.disputed_by ?? []).includes(id)) err(`disputed_by names "${r}", which does not name this fact back`);
   }
+  if (f.ruling !== undefined) for (const t of checkRuling(p, id, f)) err(t);
   return out;
+}
+
+/** GitHub's anchor for a Markdown heading: lower case, punctuation dropped, spaces to hyphens. */
+export const headingAnchor = (h: string): string =>
+  h
+    .trim()
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s_-]/gu, "")
+    .replace(/\s/g, "-");
+
+/** The anchors of the headings in docs/decisions.md. */
+function decisionAnchors(p: Project): Set<string> {
+  const file = join(p.root, "docs", "decisions.md");
+  if (!existsSync(file)) return new Set();
+  return new Set([...readFileSync(file, "utf8").matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1])));
+}
+
+/**
+ * A ruling is the owner's: `by` is "owner", `decision` names a heading in docs/decisions.md (which only the owner's
+ * approval changes), and `over` names rivals of this fact that do not rule back over it.
+ */
+function checkRuling(p: Project, id: string, f: Fact): string[] {
+  const r = f.ruling as unknown;
+  if (!isObj(r)) return ['"ruling" must be { "over": [...], "by": "owner", "decision": "decisions.md#..." }'];
+  const out: string[] = [];
+  const over = Array.isArray(r.over) && r.over.every((x) => typeof x === "string") ? (r.over as string[]) : undefined;
+  if (!over?.length) out.push('ruling needs "over": the rivals this fact rules over');
+  for (const o of over ?? []) {
+    if (!(f.disputed_by ?? []).includes(o)) out.push(`ruling is over "${o}", which is not in this fact's disputed_by`);
+    else if ((p.read<Fact>("facts", o)?.ruling?.over ?? []).includes(id)) out.push(`ruling is over "${o}", which rules over this fact too: only one side can rule`);
+  }
+  if (r.by !== "owner") out.push('ruling needs "by": "owner". Only the owner rules between rival facts');
+  const m = typeof r.decision === "string" ? /^decisions\.md#(.+)$/.exec(r.decision) : null;
+  if (!m) out.push('ruling needs "decision": "decisions.md#<heading>", the owner\'s decision it records');
+  else if (!decisionAnchors(p).has(m[1])) out.push(`ruling names "${r.decision}", but docs/decisions.md has no such heading`);
+  return out;
+}
+
+/** The rivals of a fact that the owner has not ruled it over: a video using it must still say the sources disagree. */
+export function openRivals(f: Fact): string[] {
+  const over = new Set(Array.isArray(f.ruling?.over) ? f.ruling.over : []);
+  return (f.disputed_by ?? []).filter((r) => !over.has(r));
 }
 
 export function checkCheck(p: Project, id: string, c: Check): Issue[] {
@@ -412,7 +462,7 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
       }
       if (f.status !== "compared") out.push({ level: "warning", where: w, text: `rests on "${fid}", which is ${f.status}, not compared` });
       else if (!p.isVerified(fid)) out.push({ level: "warning", where: w, text: `rests on "${fid}", which the verifier has not found supported yet` });
-      if ((f.disputed_by ?? []).length && !b.says_disputed)
+      if (openRivals(f).length && !b.says_disputed)
         out.push({ level: "warning", where: w, text: `uses the disputed fact "${fid}" without saying so. Say it, then set "says_disputed": true` });
     }
   }

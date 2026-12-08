@@ -138,6 +138,39 @@ test("a script rests on facts, shows something, and says when a fact is disputed
   assert.match(e, /two: rests on nothing/);
 });
 
+test("the owner's ruling between rival facts silences the script warning for the ruling side only (#83)", () => {
+  const { root, put } = project();
+  put("docs/decisions.md", "# Decisions\n\n## 6 December 2026: Fictus's sheep, counted\n\n| Decision | Why |\n|---|---|\n| a rules | b is later |\n");
+  const ruling = { over: ["b"], by: "owner", decision: "decisions.md#6-december-2026-fictuss-sheep-counted" };
+  put("content/facts/a.json", fact({ disputed_by: ["b"], ruling }));
+  put("content/facts/b.json", fact({ kind: "disagreement", disputed_by: ["a"] }));
+  const script = (facts: string[]) => put("content/scripts/s.json", { title: "S", language: "de", beats: [{ id: "one", text: "Er zieht über den Fluss.", see: "The flock crosses the river", facts }] });
+  script(["a"]);
+  assert.deepEqual(errors(root), []);
+  assert.doesNotMatch(warnings(root).join("\n"), /disputed fact/);
+  script(["b"]);
+  assert.match(warnings(root).join("\n"), /uses the disputed fact "b" without saying so/, "the overruled side still warns");
+  // A third rival the ruling does not name still warns on the ruling side.
+  put("content/facts/a.json", fact({ disputed_by: ["b", "c"], ruling }));
+  put("content/facts/c.json", fact({ disputed_by: ["a"] }));
+  script(["a"]);
+  assert.match(warnings(root).join("\n"), /uses the disputed fact "a" without saying so/);
+});
+
+test("a ruling is refused unless it is the owner's, names a decision that exists, and rules over a rival", () => {
+  const { root, put } = project();
+  put("docs/decisions.md", "# Decisions\n\n## 6 December 2026: sheep\n");
+  put("content/facts/b.json", fact({ disputed_by: ["a"], ruling: { over: ["a"], by: "owner", decision: "decisions.md#6-december-2026-sheep" } }));
+  put("content/facts/a.json", fact({ disputed_by: ["b"], ruling: { over: ["b", "z"], by: "assistant", decision: "decisions.md#7-december-2026-goats" } }));
+  const e = errors(root).join("\n");
+  assert.match(e, /facts\/a: ruling is over "z", which is not in this fact's disputed_by/);
+  assert.match(e, /facts\/a: ruling is over "b", which rules over this fact too/);
+  assert.match(e, /facts\/a: ruling needs "by": "owner"/);
+  assert.match(e, /facts\/a: ruling names "decisions.md#7-december-2026-goats", but docs\/decisions.md has no such heading/);
+  put("content/facts/a.json", fact({ disputed_by: ["b"], ruling: "a wins" as never }));
+  assert.match(errors(root).join("\n"), /facts\/a: "ruling" must be/);
+});
+
 test("an assistant may not touch checks, set checked, or change locked objects", () => {
   assert.match(refuseEdit("content/checks/a.json", undefined, "{}")!, /belongs to the owner/);
   assert.match(refuseEdit("content/facts/a.json", '{"status":"compared"}', '{"status": "checked"}')!, /Only the owner sets "checked"/);

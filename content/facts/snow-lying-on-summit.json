@@ -26,5 +26,12 @@
   },
   "disputed_by": [
     "goldsworthy-snow-on-path"
-  ]
+  ],
+  "ruling": {
+    "over": [
+      "goldsworthy-snow-on-path"
+    ],
+    "by": "owner",
+    "decision": "decisions.md#6-december-2026-verified-facts-in-drafts-the-owners-approval-before-release"
+  }
 }
