@@ -208,6 +208,18 @@
    "width_km": 17
   },
   {
+   "at": "drueben",
+   "seconds": 2,
+   "look": {
+    "place": "crossing",
+    "shift": [
+     300,
+     600
+    ]
+   },
+   "width_km": 14
+  },
+  {
    "at": "die-elefanten",
    "seconds": 3,
    "look": {
@@ -277,6 +289,51 @@
        -41700
       ]
      ]
+    },
+    {
+     "at": "drueben +0.5",
+     "seconds": 5,
+     "line": [
+      [
+       -11187,
+       -41700
+      ],
+      [
+       -11187,
+       -41700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lager-karthago",
+   "kind": "carthaginians",
+   "count": 1,
+   "basis": "source",
+   "facts": [
+    "army-across-and-camped"
+   ],
+   "note": "Hannibal's camp by the river (Polybius: that night by the river itself): one sign at the crossing place, on the far bank.",
+   "keys": [
+    {
+     "at": "drueben +4",
+     "line": [
+      [
+       -9667,
+       -40800
+      ],
+      [
+       -9667,
+       -40800
+      ]
+     ],
+     "alpha": 0
+    },
+    {
+     "at": "drueben +4",
+     "seconds": 1,
+     "alpha": 0.85
     }
    ]
   },
@@ -426,6 +483,44 @@
      ]
     },
     {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12825,
+       -41100
+      ],
+      [
+       -13730,
+       -42300
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12226,
+       -41400
+      ],
+      [
+       -13090,
+       -42600
+      ]
+     ]
+    },
+    {
      "at": "die-elefanten +1",
      "seconds": 2,
      "alpha": 0.6
@@ -470,6 +565,44 @@
     {
      "at": "ueberfahrt +1.9",
      "seconds": 14,
+     "line": [
+      [
+       -11744,
+       -40000
+      ],
+      [
+       -12066,
+       -41200
+      ]
+     ]
+    },
+    {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12588,
+       -39700
+      ],
+      [
+       -12721,
+       -40900
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
      "line": [
       [
        -11744,
@@ -538,6 +671,44 @@
      ]
     },
     {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -13863,
+       -42500
+      ],
+      [
+       -14478,
+       -43700
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
+     "line": [
+      [
+       -13223,
+       -42800
+      ],
+      [
+       -13697,
+       -44000
+      ]
+     ]
+    },
+    {
      "at": "die-elefanten +1",
      "seconds": 2,
      "alpha": 0.6
@@ -582,6 +753,44 @@
     {
      "at": "ueberfahrt +2.7",
      "seconds": 14,
+     "line": [
+      [
+       -11765,
+       -38800
+      ],
+      [
+       -11747,
+       -39800
+      ]
+     ]
+    },
+    {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12630,
+       -38500
+      ],
+      [
+       -12591,
+       -39500
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
      "line": [
       [
        -11765,
@@ -650,6 +859,44 @@
      ]
     },
     {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -14517,
+       -43900
+      ],
+      [
+       -14715,
+       -44900
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
+     "line": [
+      [
+       -13737,
+       -44200
+      ],
+      [
+       -13944,
+       -45200
+      ]
+     ]
+    },
+    {
      "at": "die-elefanten +1",
      "seconds": 2,
      "alpha": 0.6
@@ -694,6 +941,44 @@
     {
      "at": "ueberfahrt +3.5",
      "seconds": 14,
+     "line": [
+      [
+       -11777,
+       -40600
+      ],
+      [
+       -12548,
+       -41800
+      ]
+     ]
+    },
+    {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12580,
+       -40300
+      ],
+      [
+       -13147,
+       -41500
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
      "line": [
       [
        -11777,
@@ -751,6 +1036,44 @@
     {
      "at": "ueberfahrt +1",
      "seconds": 13,
+     "line": [
+      [
+       -11783,
+       -37600
+      ],
+      [
+       -11718,
+       -38400
+      ]
+     ]
+    },
+    {
+     "at": "drueben",
+     "seconds": 1,
+     "facing": 290
+    },
+    {
+     "at": "drueben +0.3",
+     "seconds": 2.2,
+     "line": [
+      [
+       -12808,
+       -37300
+      ],
+      [
+       -12742,
+       -38100
+      ]
+     ]
+    },
+    {
+     "at": "drueben +2.6",
+     "seconds": 1,
+     "facing": 110
+    },
+    {
+     "at": "drueben +2.8",
+     "seconds": 2.2,
      "line": [
       [
        -11783,

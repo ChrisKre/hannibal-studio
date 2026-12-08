@@ -2,13 +2,18 @@
  "format": 1,
  "script": "rhone-uebergang",
  "episode": "ueber-die-alpen",
- "version": 1,
+ "version": 2,
  "fidelity": "animatic",
  "scene": "rhone-uebergang",
  "changes": [
   {
    "version": 1,
    "what": "First storyboard of the pilot passage (Rhône crossing and Hanno's detour), drawn as an animatic from a draft scene on the Rhône stage.",
+   "answers": []
+  },
+  {
+   "version": 2,
+   "what": "The owner's comments of 7 Dec: boats, ships, horses and elephants are props, no longer troop counters; one counter per body the sources name (army, Hanno, Romans, the Gauls' line of three, camps as one sign); all boats cross and shuttle once; new beat drueben (script, PR 173). The close-up look (2.5D) is open until the owner's reference images; mock-ups A, B, C1-C3 were not taken.",
    "answers": []
   }
  ],
@@ -23,15 +28,15 @@
   ],
   "theme": "Hannibal, palette A",
   "light": "Evening (the default, claims nothing) until the third night; night where facts give it (3rd night, 5th night toward dawn); day for the rest after Hanno crosses and for the morning of the crossing, both marked as assumed. Night is the evening rung under the night grade; rungs mix over 1-3 s.",
-  "counters": "wood-clean (the theme's); plain everywhere. Hero for Hanno once the format can name it (#70).",
+  "counters": "wood-clean (the theme's); plain everywhere. Counter rule (proposal): one counter per body the sources name, a line of at most three for one body, at most about eight on screen; objects (boats, ships, horses, elephants) are props, not counters. Hero for Hanno once the format can name it (#70).",
   "standards": "None yet: the scene format cannot place standards (#70). Proposal: Hannibal rank 1 at the crossing, Hanno rank 2 with his detachment, Scipio rank 1 at the mouth.",
   "effects": "Night twice; smoke once (rauch); flash and fire once (von-hinten). No arrows.",
   "needs": [
    "A cut or blend from the Rhône stage to the crossing stage (20 m) for the close beats boote to die-elefanten: Scene and Map, after the owner looks at this board",
-   "Hand-made close-ups for the crossing itself (rafts, horses on ropes) are an open idea, #167"
+   "A hand-made set for the close-up of the crossing (#167): the map turns soft below about 10 km. Its 2.5D look waits for the owner's reference images"
   ],
   "open": [
-   "New signs boat and elephant, and Roman red counters, are proposals not yet in docs/style.md",
+   "Props (painted boats, ships, horses, elephants) and Roman red counters are proposals not yet in docs/style.md; the 2.5D look of close props is open",
    "Smoke is a new effect, proposal",
    "What a picture may show beyond its fact (#145): the camp's place, the waves of boats, the way Hanno marched",
    "Light by the hour with a morning sun (#146)",
@@ -49,7 +54,7 @@
     "end": "The reckoned crossing, 40 km",
     "why": "Reveal: from the sea to the place four days up the river, so the viewer sees the distance before the voice gives it"
    },
-   "happens": "Hannibal's column (8 counters) comes in from the west-southwest and halts on the west bank at the reckoned crossing.",
+   "happens": "Hannibal's army (one counter) comes in from the west-southwest and halts on the west bank at the reckoned crossing.",
    "layers": [
     "ground",
     "rivers",
@@ -60,7 +65,7 @@
     "words"
    ],
    "units": [
-    "Hannibal's army: column counters, Carthaginian purple"
+    "Hannibal's army: one counter (one body the sources name)"
    ],
    "time": {
     "light": "evening",
@@ -98,7 +103,7 @@
   },
   {
    "id": "rom",
-   "made_from": "01b8aa9c40e4",
+   "made_from": "5199e4e042ac",
    "stage": "rhone",
    "still": 20,
    "camera": {
@@ -106,7 +111,7 @@
     "end": "Coast and crossing together, 95 km",
     "why": "Compare: Scipio's landing and Hannibal's army in one picture, so 'far away' is seen to be wrong"
    },
-   "happens": "Six ship counters come along today's coast from the east and put three Roman counters ashore at the drawn mouth of the Rhône.",
+   "happens": "Five ships (props) come along today's coast from the east; one Roman counter goes ashore at the drawn mouth of the Rhône.",
    "layers": [
     "ground",
     "rivers",
@@ -117,8 +122,8 @@
     "words"
    ],
    "units": [
-    "Scipio's fleet: boat counters, Roman red (proposal)",
-    "Scipio's army: foot counters, Roman red"
+    "Scipio's fleet: five ships as props (look of close props open)",
+    "Scipio's army: one counter, Roman red (proposal)"
    ],
    "time": {
     "light": "evening",
@@ -161,7 +166,7 @@
     "end": "The crossing, 22 km",
     "why": "Follow: back to the bank where the boats gather"
    },
-   "happens": "Boat counters appear on the west bank in three waves until the bank is lined; the day scroll goes from '1. Tag' to '2. Tag'.",
+   "happens": "Boats (props) appear on the west bank in six small waves until the bank is lined; the day scroll goes from '1. Tag' to '2. Tag'.",
    "layers": [
     "ground",
     "rivers",
@@ -172,8 +177,8 @@
     "words"
    ],
    "units": [
-    "Boats and canoes: boat counters (proposal sign), Carthaginian purple",
-    "The army drawn back along the bank"
+    "Boats and canoes: props, 18 drawn, not a count",
+    "The army: one counter behind the bank"
    ],
    "time": {
     "light": "evening",
@@ -209,7 +214,7 @@
     "end": "The far bank, 20 km",
     "why": "Reveal: the camera leans east and the enemy line appears"
    },
-   "happens": "A line of Gallic counters fills the east bank opposite the boats; behind it, a few counters stand for their camp.",
+   "happens": "Three Gallic counters gather along the east bank opposite the boats.",
    "layers": [
     "ground",
     "rivers",
@@ -220,8 +225,7 @@
     "words"
    ],
    "units": [
-    "Volcae / 'barbarians': foot counters, Gallic blue",
-    "Their camp: three counters, half strength"
+    "Volcae / 'barbarians': one body, drawn as a line of three counters, Gallic blue"
    ],
    "time": {
     "light": "evening",
@@ -241,9 +245,9 @@
      ]
     },
     {
-     "element": "Where their camp stands",
+     "element": "Three counters for the line",
      "tag": "invented",
-     "why": "No fact places it; drawn a few km back from the bank opposite the crossing"
+     "why": "A line needs more than one sign; three is the counter rule's maximum for one body"
     }
    ]
   },
@@ -295,7 +299,7 @@
     "end": "The river up to Hanno's crossing, 44 km",
     "why": "Follow: the camera pulls back with Hanno's column going north"
    },
-   "happens": "Night falls. Three of Hanno's counters leave the camp and march north along the west bank; camp and Gallic line stay.",
+   "happens": "Night falls. Hanno's counter leaves the army and march north along the west bank; camp and Gallic line stay.",
    "layers": [
     "ground",
     "rivers",
@@ -306,7 +310,7 @@
     "words"
    ],
    "units": [
-    "Hanno's detachment: foot counters, Carthaginian purple (hero state later, when it names Hanno)"
+    "Hanno's detachment: one counter (hero state and a rank 2 standard once a scene can place them, #70)"
    ],
    "time": {
     "light": "night",
@@ -348,7 +352,7 @@
     "end": "Hanno's crossing, 20 km",
     "why": "Follow to the place, then hold while they cross"
    },
-   "happens": "At the reckoned place of Hanno's crossing his counters cross to the east bank; day comes as they rest.",
+   "happens": "At the reckoned place of Hanno's crossing his counter crosses with two rafts (props) to the east bank; day comes as they rest.",
    "layers": [
     "ground",
     "rivers",
@@ -402,7 +406,7 @@
   },
   {
    "id": "rauch",
-   "made_from": "af175b41cb73",
+   "made_from": "ae1c2ac03937",
    "stage": "rhone",
    "still": 91,
    "camera": {
@@ -410,7 +414,7 @@
     "end": "Both banks between the two crossings, 40 km",
     "why": "Follow Hanno south behind the Gallic line, then reveal the smoke above it"
    },
-   "happens": "Night again. Hanno's counters march south on the east bank, a column of smoke rises from them; at the crossing men fill the boats.",
+   "happens": "Night again, toward morning. Hanno's counter marches south on the east bank, smoke rises from it; at the crossing the army counter moves down to the boats and the larger boats appear upstream.",
    "layers": [
     "ground",
     "rivers",
@@ -422,7 +426,7 @@
    ],
    "units": [
     "Hanno's detachment",
-    "Men boarding: foot counters at the boats"
+    "The army at the boats"
    ],
    "time": {
     "light": "night",
@@ -466,13 +470,13 @@
    "id": "ueberfahrt",
    "made_from": "7bda6d5e1743",
    "stage": "rhone",
-   "still": 106,
+   "still": 108,
    "camera": {
     "start": "Both banks, 40 km",
     "end": "The crossing, 13 km",
     "why": "Push in on the boats: the closest view of the scene"
    },
-   "happens": "The boats push off: four large boats upstream, the men's boats in their lee, horse counters swimming behind; the Gallic line moves down to the water.",
+   "happens": "All the boats push off: three larger boats upstream, the canoes in their lee, four swimming horses behind the sterns; the Gallic line moves down to the water.",
    "layers": [
     "ground",
     "rivers",
@@ -482,9 +486,7 @@
     "counters"
    ],
    "units": [
-    "Large boats",
-    "Boats with men",
-    "Swimming horses: horse counters, smaller",
+    "Larger boats, canoes, horses: props",
     "Gallic line"
    ],
    "time": {
@@ -516,6 +518,11 @@
      "element": "The order of boats in the river",
      "tag": "invented",
      "why": "Upstream/lee is the fact; how many rows, how far apart is the picture"
+    },
+    {
+     "element": "Close-up of the crossing",
+     "tag": "invented",
+     "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
     }
    ]
   },
@@ -523,13 +530,13 @@
    "id": "von-hinten",
    "made_from": "88c445e76d55",
    "stage": "rhone",
-   "still": 116,
+   "still": 119,
    "camera": {
     "start": "The crossing, 13 km",
     "end": "Crossing and camp, 17 km",
     "why": "Reveal the camp behind the line as it burns"
    },
-   "happens": "Hanno's counters strike the camp (a flash, then fire); the Gallic line breaks and fades away eastward as the first boats touch the east bank.",
+   "happens": "Hanno's counter strikes the camp (one sign, shown only now) (a flash, then fire); the Gallic line breaks and fades away eastward as the first boats touch the east bank.",
    "layers": [
     "ground",
     "rivers",
@@ -572,16 +579,16 @@
    ]
   },
   {
-   "id": "die-elefanten",
-   "made_from": "660f8756bf36",
+   "id": "drueben",
+   "made_from": "cb5c10871bcb",
    "stage": "rhone",
-   "still": 124,
+   "still": 128.5,
    "camera": {
     "start": "Crossing and camp, 17 km",
-    "end": "The near bank, 9 km",
-    "why": "Turn back to what is left behind: the elephants"
+    "end": "The crossing, 14 km",
+    "why": "Follow the boats as they shuttle and the army goes over"
    },
-   "happens": "The east bank is empty; on the near bank five elephant counters stand at the water's edge.",
+   "happens": "The boats go back to the west bank and over again; the army counter crosses and a camp sign is pitched by the river on the east bank.",
    "layers": [
     "ground",
     "rivers",
@@ -591,7 +598,54 @@
     "counters"
    ],
    "units": [
-    "Elephants: elephant counters (proposal sign), five signs for thirty-seven"
+    "The army: one counter",
+    "Its camp: one sign",
+    "Boats: props shuttling once"
+   ],
+   "time": {
+    "light": "day",
+    "hour": "the same day",
+    "sure": "assumed",
+    "why": "Polybius: the camp is pitched that night by the river; the evening is not shown"
+   },
+   "effects": [],
+   "words": [],
+   "sources": [
+    {
+     "element": "The rest of the army brought over, camp by the river",
+     "tag": "fact",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    },
+    {
+     "element": "One shuttle of the boats",
+     "tag": "invented",
+     "why": "How many trips is not told; one back and forth stands for 'in a short time' (Polybius) or 'at leisure' (Livy)"
+    }
+   ]
+  },
+  {
+   "id": "die-elefanten",
+   "made_from": "660f8756bf36",
+   "stage": "rhone",
+   "still": 135,
+   "camera": {
+    "start": "Crossing and camp, 17 km",
+    "end": "The near bank, 9 km",
+    "why": "Turn back to what is left behind: the elephants"
+   },
+   "happens": "The Gauls are gone; on the near bank six elephants (props) stand at the water's edge.",
+   "layers": [
+    "ground",
+    "rivers",
+    "woods",
+    "light",
+    "paper",
+    "counters"
+   ],
+   "units": [
+    "Elephants: six props for thirty-seven"
    ],
    "time": {
     "light": "day",
@@ -610,9 +664,9 @@
      ]
     },
     {
-     "element": "Five counters",
+     "element": "Six elephants",
      "tag": "invented",
-     "why": "Signs, not a number: the voice says thirty-seven"
+     "why": "Props, not a number: the voice says thirty-seven"
     }
    ]
   }
