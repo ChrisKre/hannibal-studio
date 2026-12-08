@@ -8,6 +8,7 @@
   },
   "question": "Wer rettet dem römischen Feldherrn im ersten Gefecht das Leben?",
   "events": [
+    "taurini-chief-town-falls",
     "ticinus-cavalry-fight"
   ],
   "threads": [
@@ -23,8 +24,12 @@
   ],
   "seen": {
     "outline": [
+      "celts-held-back-by-rome",
+      "goldsworthy-taurini-town-food",
+      "goldsworthy-ticinus-bridge",
       "scipio-wounded-at-the-padus",
       "son-saves-father",
+      "taurini-town-taken",
       "ticinus-cavalry-battle"
     ]
   }
