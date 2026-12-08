@@ -2,6 +2,15 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: storyboard feedback for the scene designer
+
+| Decision | Why |
+|---|---|
+| **The owner gives storyboard feedback per card with boxes, must change or suggestion, an element, a time range and free text** (owner, 8 Dec, [#158](https://github.com/ChrisKre/hannibal-studio/issues/158)). Thirteen boxes in six groups, each naming who acts: keep (keep it, do more), true to the sources (more than the facts, wrong on the map), story and clarity (unclear, logic, picture and narration), look, motion and timing (pace, camera, reading time), technical (render error, sound). One list in `src/scene/feedback.ts` | A box tells the agent what kind of change it is, which lane acts and when it is done, even without text |
+| **Feedback goes in rounds**: "Send to the designer" hands all comments at once, and the round becomes one issue per lane instead of one per comment. Script comments stay one issue each | The designer starts the next version from the whole batch; a long episode would otherwise open dozens of issues |
+| **Each version answers each comment** (`answered`, or `declined` with why), marks changed and kept cards, and the owner gets a message with the link to the tab | He sees at once what his comments led to |
+| **The storyboard stays a board on the episode page**, not a free canvas (7 Dec stands) | Confirmed with the proposal |
+
 ## 8 December 2026: how the river is drawn
 
 | Decision | Why |

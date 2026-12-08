@@ -27,7 +27,8 @@
     "map": "node src/cli/studio.ts map",
     "scene": "node src/cli/studio.ts scene",
     "preview": "node src/cli/studio.ts preview",
-    "pages": "node src/cli/studio.ts pages"
+    "pages": "node src/cli/studio.ts pages",
+    "storyboard": "node src/cli/studio.ts storyboard"
   },
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",

@@ -89,6 +89,9 @@ export const HANNIBAL: Theme = {
     carthaginians: { fill: "#5e2a63", light: "#93609a" },
     column: { fill: "#6d3a68", light: "#9a6d96" },
     allobroges: { fill: "#2c5a7c", light: "#5c8db0" },
+    // docs/style.md: "Allobroges and other Gauls" share one colour; the Romans' is a proposal there.
+    gauls: { fill: "#2c5a7c", light: "#5c8db0" },
+    romans: { fill: "#8f2a22", light: "#c66a5c" },
   },
   counters: "wood-clean",
   sheet: { from: "#eee3c6", to: "#d8be86", blend: 0.62, ink: "#2b1a0c" },

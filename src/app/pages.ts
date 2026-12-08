@@ -7,15 +7,20 @@
  * ticks in its own store; they come back into git only through issues and pull requests (#115). No passage text and no
  * quoted words go into the data: claims, ids and statuses only, so a private book's words never leave the library.
  */
-import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
 import { type Entity, type Event } from "../check/context.ts";
 import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
+import { type Brief, type BriefBeat, beatHash } from "../scene/brief.ts";
+import { BOXES, type Box } from "../scene/feedback.ts";
+import { beatTimes, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
+/** The published "Episode pages" artifact; `#ID/storyboard` opens an episode's Storyboard tab. */
+export const PAGE_URL = "https://claude.ai/artifact/RQdXkEVQsXTDVJ5QL6VMpu";
 /** Words per minute for a script's length, as the scenes count them until real speech exists. */
 const WPM = 130;
 
@@ -86,6 +91,15 @@ export interface EpisodeView {
   toApprove: string[];
   facts: string[];
   events: string[];
+  /** The storyboards (visual briefs) of the episode's scripts, with their stills (#159). */
+  boards: BoardView[];
+}
+export interface BoardView extends Omit<Brief, "beats"> {
+  id: string;
+  /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
+   *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
+   *  beat's seconds in the scene, for comments on a time range. */
+  beats: (BriefBeat & { text: string; out_of_date: boolean; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
 }
 export interface PagesData {
   built: string;
@@ -93,6 +107,8 @@ export interface PagesData {
   episodes: EpisodeView[];
   facts: Record<string, FactView>;
   events: Record<string, EventView>;
+  /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
+  feedback: readonly Box[];
 }
 
 const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === "string");
@@ -202,10 +218,38 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
         open: open.length || gaps.length,
       },
       parts, script, open, gaps, threads: strings(e.threads) ? e.threads : [], setsUp, paysOff, links, toApprove,
-      facts: usedList, events: strings(e.events) ? e.events : [],
+      facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsOf(p.root, id),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events };
+  return { built, repo: REPO_URL, episodes, facts, events, feedback: BOXES };
+}
+
+/** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
+export const stillPath = (episode: string, version: number, beat: string) => `stills/${episode}/v${version}/${beat}.png`;
+const renderOf = (root: string, scene: string, t: number) => join(root, "renders", "scenes", scene, `${scene}-painted-${t.toFixed(3).replace(".", "s")}.png`);
+
+/** The briefs in content/briefs/ that name this episode, each beat with its script text and whether the script moved on. */
+export function boardsOf(root: string, episode: string): BoardView[] {
+  const dir = join(root, "content", "briefs");
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter((f) => f.endsWith(".json")).sort().flatMap((f) => {
+    const b = JSON.parse(readFileSync(join(dir, f), "utf8")) as Brief;
+    if (b.episode !== episode) return [];
+    const script = JSON.parse(readFileSync(join(root, "content", "scripts", `${b.script}.json`), "utf8")) as Script;
+    const sceneFile = b.scene ? join(root, "content", "scenes", `${b.scene}.json`) : "";
+    const times = sceneFile && existsSync(sceneFile) ? beatTimes(script as SceneScript, (JSON.parse(readFileSync(sceneFile, "utf8")) as SceneFile).timing) : [];
+    const beats = b.beats.map((x) => {
+      const sb = script.beats.find((y) => y.id === x.id);
+      const has = b.scene && x.still !== undefined && existsSync(renderOf(root, b.scene, x.still));
+      const t = times.find((y) => y.id === x.id);
+      return {
+        ...x, text: sb?.text ?? "", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
+        prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
+        span: t ? [t.start, t.end] as [number, number] : null,
+      };
+    });
+    return [{ ...b, id: f.replace(/\.json$/, ""), beats }];
+  });
 }
 
 const PAGE = join(dirname(fileURLToPath(import.meta.url)), "episode-page.html");
@@ -222,6 +266,17 @@ export function writePages(root: string, args: string[]): number {
   mkdirSync(join(dir, "data"), { recursive: true });
   copyFileSync(PAGE, join(dir, "index.html"));
   writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
+  // The boards' stills: renders are not in git, so they are copied beside the page when they exist.
+  let stills = 0;
+  for (const e of data.episodes)
+    for (const b of e.boards)
+      for (const x of b.beats)
+        if (x.still_file && b.scene && x.still !== undefined) {
+          mkdirSync(dirname(join(dir, x.still_file)), { recursive: true });
+          copyFileSync(renderOf(root, b.scene, x.still), join(dir, x.still_file));
+          stills++;
+        }
+  if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
   console.log(`${data.episodes.length} episodes, ${Object.keys(data.facts).length} facts, ${Object.keys(data.events).length} events → ${dir}`);
   console.log(`Publish index.html and data/pages.json to the "Episode pages" artifact (docs/routines.md).`);
   return 0;

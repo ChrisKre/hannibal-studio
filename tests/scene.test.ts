@@ -255,3 +255,64 @@ function hasChrome(): boolean {
     return false;
   }
 }
+
+test("A scene without a route: named places, groups on a line, the light track and smoke, from the second alone", () => {
+  const file: SceneFile = {
+    format: 1,
+    title: "Invented, no route",
+    script: "s",
+    stage: "test",
+    timing,
+    places: { ford: { at: [1000, 2000], why: "test" } },
+    time: [
+      { at: "eins", light: "evening", hour: "invented", assume: "test" },
+      { at: "zwei", seconds: 2, light: "night", hour: "invented night", facts: ["f"] },
+    ],
+    camera: [{ at: "eins", look: "ford", width_km: 10 }, { at: "zwei", seconds: 1, look: { place: "mark", shift: [100, 0] }, width_km: 10 }],
+    groups: [{ id: "boats", kind: "boats", count: 3, basis: "invented", keys: [{ at: "eins +1", line: ["ford", { place: "ford", shift: [2000, 0] }], alpha: 1 }] }],
+    smoke: [{ at: "zwei", on: "ford", seconds: 2 }],
+    texts: [],
+  };
+  const s = resolveScene(file, script, null, {}, { mark: [-500, 0] });
+  // Before its first place a group stands nowhere; then its marks spread evenly along the line.
+  assert.equal(momentOf(s, 0.5).marks.length, 0);
+  assert.deepEqual(momentOf(s, 2).marks.map((k) => [k.x, k.y]), [[1000, 2000], [2000, 2000], [3000, 2000]]);
+  // The stage's mark, shifted; the scene's own place.
+  assert.deepEqual([momentOf(s, 0).view.x, momentOf(s, 6).view.x], [1000, -400]);
+  // Evening, then night coming in over two seconds: the evening rung under a growing night mood.
+  const dusk = momentOf(s, 4.5);
+  assert.equal(dusk.light.rung, "evening");
+  assert.ok(Math.abs(dusk.moods.find((m) => m.mood === "night")!.strength - 0.5) < 1e-9);
+  assert.equal(momentOf(s, 6).light.hour, "invented night");
+  assert.equal(momentOf(s, 1).moods.length, 0);
+  // Smoke rises for its seconds and thins over two more.
+  assert.deepEqual([momentOf(s, 3).smoke.length, momentOf(s, 5).smoke[0]!.fade, momentOf(s, 7.5).smoke.length], [0, 1, 0]);
+  assert.deepEqual(JSON.stringify(momentOf(s, 5)), JSON.stringify(momentOf(resolveScene(file, script, null, {}, { mark: [-500, 0] }), 5)));
+  // Refused: a place nobody names, an hour without facts or an assumption, a group kind nobody draws.
+  assert.throws(() => resolveScene({ ...file, camera: [{ at: "eins", look: "nowhere", width_km: 1 }] }, script, null), /no place "nowhere"/);
+  assert.throws(() => resolveScene({ ...file, time: [{ at: "eins", light: "day", hour: "noon" }] }, script, null, {}, { mark: [0, 0] }), /name the facts/);
+  assert.throws(() => resolveScene({ ...file, groups: [{ ...file.groups[0]!, kind: "dragons" as never }] }, script, null, {}, { mark: [0, 0] }), /no kind "dragons"/);
+});
+
+test("Storyboard: a card knows when its beat changed, and the board finds its stills", async () => {
+  const { beatHash } = await import("../src/scene/brief.ts");
+  const { boardsOf, stillPath } = await import("../src/app/pages.ts");
+  const root = mkdtempSync(join(tmpdir(), "board-"));
+  try {
+    const beats = [{ id: "eins", text: "Ein Satz.", see: "x", facts: ["f"] }, { id: "zwei", text: "Noch einer.", see: "y" }];
+    mkdirSync(join(root, "content", "scripts"), { recursive: true });
+    mkdirSync(join(root, "content", "briefs"), { recursive: true });
+    mkdirSync(join(root, "renders", "scenes", "sc"), { recursive: true });
+    writeFileSync(join(root, "content", "scripts", "s.json"), JSON.stringify({ title: "t", beats }));
+    writeFileSync(join(root, "renders", "scenes", "sc", "sc-painted-2s500.png"), "png");
+    const card = (id: string, made: string, still?: number) => ({ id, made_from: made, stage: "x", still, camera: { start: "", end: "", why: "" }, happens: "", layers: [], units: [], time: { light: "evening", hour: "", sure: "assumed" }, effects: [], words: [], sources: [] });
+    const brief = { format: 1, script: "s", episode: "ep", version: 2, fidelity: "animatic", scene: "sc", changes: [], approved: null, header: {}, beats: [card("eins", beatHash(beats[0]!), 2.5), card("zwei", "000000000000", 9)] };
+    writeFileSync(join(root, "content", "briefs", "s.json"), JSON.stringify(brief));
+    const [b] = boardsOf(root, "ep");
+    assert.deepEqual(b!.beats.map((x) => [x.out_of_date, x.still_file, x.text]), [[false, stillPath("ep", 2, "eins"), "Ein Satz."], [true, null, "Noch einer."]]);
+    assert.deepEqual(boardsOf(root, "other"), []);
+    assert.notEqual(beatHash(beats[0]!), beatHash({ ...beats[0]!, text: "Ein anderer Satz." }));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

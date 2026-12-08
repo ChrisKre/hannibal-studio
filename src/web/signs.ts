@@ -15,8 +15,9 @@ import type { CounterStyle, Side, Theme } from "./theme.ts";
 type Ctx = CanvasRenderingContext2D;
 
 /** The sign on a counter. Crossed diagonals: foot. One diagonal: horse, also the marching column. Bow: archers. */
-export type Sign = "foot" | "horse" | "bow";
-export const SIGNS: readonly Sign[] = ["foot", "horse", "bow"];
+/** Boat and elephant: proposals of the Rhône pilot's storyboard (content/briefs/rhone-uebergang.json), not yet in docs/style.md. */
+export type Sign = "foot" | "horse" | "bow" | "boat" | "elephant";
+export const SIGNS: readonly Sign[] = ["foot", "horse", "bow", "boat", "elephant"];
 
 const R = (seed: number, k: number) => hash(seed, 77, k * 7919 + 13);
 const TAU = 2 * Math.PI;
@@ -48,6 +49,29 @@ function sign(ctx: Ctx, s: number, kind: Sign, colour: string, lw: number): void
   } else if (kind === "horse") {
     ctx.moveTo(-h, h);
     ctx.lineTo(h, -h);
+    ctx.stroke();
+  } else if (kind === "boat") {
+    // A hull and a mast: a craft on the water, of any size.
+    ctx.moveTo(-0.9 * h, 0.15 * h);
+    ctx.quadraticCurveTo(0, 0.95 * h, 0.9 * h, 0.15 * h);
+    ctx.closePath();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(0, 0.2 * h);
+    ctx.lineTo(0, -0.85 * h);
+    ctx.lineTo(0.55 * h, -0.2 * h);
+    ctx.stroke();
+  } else if (kind === "elephant") {
+    // A back, legs and a trunk, in outline, facing right.
+    ctx.moveTo(-0.85 * h, 0.7 * h);
+    ctx.lineTo(-0.85 * h, -0.1 * h);
+    ctx.quadraticCurveTo(-0.6 * h, -0.75 * h, 0.2 * h, -0.6 * h);
+    ctx.quadraticCurveTo(0.75 * h, -0.55 * h, 0.75 * h, 0);
+    ctx.quadraticCurveTo(0.8 * h, 0.55 * h, 0.95 * h, 0.75 * h);
+    ctx.moveTo(0.35 * h, 0.1 * h);
+    ctx.lineTo(0.35 * h, 0.7 * h);
+    ctx.moveTo(-0.85 * h, 0.1 * h);
+    ctx.lineTo(0.35 * h, 0.1 * h);
     ctx.stroke();
   } else {
     ctx.moveTo(-0.2 * h, -0.72 * h);
