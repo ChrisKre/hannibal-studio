@@ -117,7 +117,7 @@ The order of work per episode is decided ([episode-pages-and-pipeline](episode-p
 | Nightly, in the Propose run (05:07) | where new facts reach episodes | Suggests callbacks and threads the new facts open across episodes, in the Propose pull request | The owner picks |
 | Weekly, in the Product owner run (Sunday) | series health | Open setups no episode pays off, people introduced twice | In the weekly report |
 
-In the pilot all of it is done by hand in this thread; the two runs get the showrunner's steps only after it has worked by hand once.
+**Who starts what.** The series plan and the continuity review are started **by hand** in a thread, like the script itself: no routine writes scripts today ([production-roles](production-roles.md#who-picks-up-what-queues-from-the-files)). If script writing gets a routine later, the series plan becomes its first step. Only the last two rows ride on existing routines (Propose, Product owner), and only after the showrunner has worked by hand once. No separate showrunner routine: an episode becomes firm every few weeks, not every night.
 
 ## How it is put into practice
 
