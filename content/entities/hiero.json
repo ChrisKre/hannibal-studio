@@ -1,0 +1,16 @@
+{
+  "kind": "person",
+  "name": "Hiero, king of Syracuse",
+  "facts": [
+    {
+      "fact": "hiero-friend-and-ally",
+      "at": "hiero-joins-rome"
+    },
+    {
+      "fact": "hiero-pledges-help-218",
+      "at": "sicily-held-for-rome-218",
+      "from": "218",
+      "to": "218"
+    }
+  ]
+}

@@ -1,4 +1,11 @@
 {
   "kind": "people",
-  "name": "the Numidians"
+  "name": "the Numidians",
+  "facts": [
+    {
+      "fact": "hoyos-two-numidian-kingdoms",
+      "from": "218",
+      "to": "218"
+    }
+  ]
 }

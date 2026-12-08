@@ -1,4 +1,14 @@
 {
   "kind": "place",
-  "name": "Saguntum"
+  "name": "Saguntum",
+  "facts": [
+    {
+      "fact": "saguntum-in-romes-faith",
+      "to": "219"
+    },
+    {
+      "fact": "livy-ebro-treaty-saguntum-free",
+      "at": "ebro-treaty"
+    }
+  ]
 }

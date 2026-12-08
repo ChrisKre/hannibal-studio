@@ -1,0 +1,32 @@
+{
+  "title": "Hannibal subdues the Olcades, Vaccaei and Carpetani",
+  "facts": [
+    "livy-all-south-of-ebro-punic",
+    "livy-olcades-in-reach-not-rule",
+    "carthage-held-most-of-iberia"
+  ],
+  "who": [
+    "hannibal",
+    "olcades"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "221",
+      "to": "220",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-elects-hannibal-221"
+  ],
+  "before": [
+    "saguntum-siege"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

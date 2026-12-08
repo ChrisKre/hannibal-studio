@@ -1,0 +1,29 @@
+{
+  "title": "Rome's treaty with Hasdrubal: the Ebro",
+  "facts": [
+    "ebro-treaty-polybius",
+    "livy-ebro-treaty-saguntum-free"
+  ],
+  "who": [
+    "hasdrubal-the-fair",
+    "romans"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "229",
+      "to": "221",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "army-elects-hannibal-221"
+  ],
+  "topics": [
+    "allegiance",
+    "treaty"
+  ]
+}

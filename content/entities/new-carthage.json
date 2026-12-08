@@ -1,4 +1,7 @@
 {
   "kind": "place",
-  "name": "New Carthage"
+  "name": "New Carthage",
+  "facts": [
+    "new-carthage-the-capital"
+  ]
 }

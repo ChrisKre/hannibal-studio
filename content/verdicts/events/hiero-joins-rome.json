@@ -1,0 +1,8 @@
+{
+  "event": "hiero-joins-rome",
+  "hash": "2a5e8d217022ec3d88870c81ca449d9d990fc21191f4f165889ced4960e33e29",
+  "verdict": "supported",
+  "reason": "Polybius 1.16 [5]-[10] tells the peace and friendship. Syracuse and 263 are both marked guessed and nothing contradicts them: the passage names the consuls Otacilius and Valerius but gives no year and no place for the treaty.",
+  "by": "fact-verifier",
+  "date": "2026-12-08"
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Olcades, before Hannibal subdued them, lay within the Carthaginians' area more than under their rule",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-5",
+      "words": "ea gens in parte magis quam in dicione Carthaginiensium erat"
+    },
+    {
+      "source": "livy-spillan-21-5",
+      "words": "rather within the boundaries than under the dominion of the Carthaginians"
+    }
+  ],
+  "when": "221 BC",
+  "hook": "Even Livy shows that the edge of Carthage's Spain was not a line but a zone",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0fd463b9d1c5482cfa6303b7f9d5ee86cae0e63c662be29de3845dad74266446"
+  }
+}

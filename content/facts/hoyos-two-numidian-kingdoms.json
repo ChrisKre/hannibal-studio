@@ -1,0 +1,16 @@
+{
+  "claim": "Hoyos writes that Numidia was split into two realms, the pro-Carthaginian Massyli in the east and the larger kingdom of the Masaesyli under Syphax in the west, that both furnished Carthage with troops in 218, and that this division may have been Hasdrubal's doing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.3"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Numidia had kings of its own who sent Carthage troops, as Hoyos reads it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "70740e788784cb378c5cb456136534edaa6c990e9f0e89e964dd0557588668a7"
+  }
+}

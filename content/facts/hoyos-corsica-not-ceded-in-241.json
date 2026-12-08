@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos calls it a fiction of later, pro-Roman writers that Sardinia and its neighbour Corsica had been ceded together with Sicily in 241",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c4.1"
+    }
+  ],
+  "hook": "Hoyos doubts that Corsica changed hands together with Sicily",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "16a58265e090010b7d20cf177b129ca08d29b4ab79049b6f1cd9bd2b5abf4672"
+  }
+}

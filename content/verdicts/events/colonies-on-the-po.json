@@ -1,0 +1,8 @@
+{
+  "event": "colonies-on-the-po",
+  "hash": "772de1e03493dbb8adf5b19fb4cbf05e6675a88ecca51c535b4d53405517f786",
+  "verdict": "supported",
+  "reason": "Place stated: Polybius 3.40 [5] names Placentia on this side of the Padus as founded by the Romans, and Livy 21.25 [2] gives 'circa Padum Placentiam Cremonamque colonias'. The year 218 is marked guessed with no from_passages. No passage gives a year, but Polybius dates the founding to when Hannibal was crossing the Pyrenees (3.40 [1]-[3]) and Livy calls it recent ('nuper'), so nothing contradicts the guess.",
+  "by": "fact-verifier",
+  "date": "2026-12-08"
+}

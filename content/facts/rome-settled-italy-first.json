@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says the Romans had first made their position in Italy firm and only then began to reach beyond it, crossing to Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-1",
+      "words": "Ῥωμαῖοι συστησάμενοι τὰ κατὰ τὴν Ἰταλίαν τοῖς ἐκτὸς ἐγχειρεῖν ἤρξαντο πράγμασιν"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "having subdued all Italy, began to aim at foreign dominion"
+    }
+  ],
+  "when": "before 264 BC",
+  "hook": "Rome's hold on Italy comes before the wars with Carthage; Shuckburgh's \"subdued all Italy\" says more than the Greek, which has only that they had settled their affairs in Italy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8f3f9ea0904bad84a5f572e5f0b4f1978d6ac270acf6e4136619c02a43fff1a4"
+  }
+}

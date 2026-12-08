@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Melita (Malta)",
+  "names": {
+    "livy": "insula Melita"
+  },
+  "facts": [
+    {
+      "fact": "melita-handed-over",
+      "at": "melita-surrenders",
+      "from": "218"
+    }
+  ]
+}

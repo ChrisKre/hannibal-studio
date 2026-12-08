@@ -1,4 +1,11 @@
 {
   "kind": "person",
-  "name": "Syphax"
+  "name": "Syphax",
+  "facts": [
+    {
+      "fact": "hoyos-two-numidian-kingdoms",
+      "from": "218",
+      "to": "218"
+    }
+  ]
 }

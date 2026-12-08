@@ -1,0 +1,9 @@
+{
+  "fact": "rome-settled-italy-first",
+  "hash": "1a05f9437204da66483ef4ecd1e1b79f9a8ede4d6ec889b60ee78dae5defb012",
+  "verdict": "supported",
+  "reason": "Polybius 2.1 [1] says the Romans, 'συστησάμενοι τὰ κατὰ τὴν Ἰταλίαν τοῖς ἐκτὸς ἐγχειρεῖν ἤρξαντο', and then crossed to Sicily. The hook's remark on Shuckburgh's 'subdued all Italy' is accurate.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

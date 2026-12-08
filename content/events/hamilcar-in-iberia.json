@@ -1,0 +1,30 @@
+{
+  "title": "Hamilcar makes Iberians subjects of Carthage",
+  "facts": [
+    "hamilcar-made-iberians-subjects"
+  ],
+  "who": [
+    "iberians",
+    "carthage"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "hamilcar-made-iberians-subjects"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "237",
+      "to": "229",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "ebro-treaty"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

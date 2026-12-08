@@ -1,0 +1,9 @@
+{
+  "fact": "colonies-placentia-cremona",
+  "hash": "cb68265ba994bcc2a109df454fa846ff51c4120f724c71077a49c73d70193e81",
+  "verdict": "supported",
+  "reason": "Polybius 3.40 [1]-[5] (Greek): while Hannibal was at the Pyrenees passes, the Romans 'ἔσπευσαν ἐπὶ τέλος ἀγαγεῖν τὰ κατὰ τὰς ἀποικίας' sent into Galatia, with 6,000 settlers for each town: Placentia 'ἐπὶ τάδε τοῦ Πάδου' and Cremona 'ἐπὶ θάτερα'. Shuckburgh gives these as south and north bank, as the claim says. For the hook, Livy 21.25 [2] has 'in agrum Gallicum deductas'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

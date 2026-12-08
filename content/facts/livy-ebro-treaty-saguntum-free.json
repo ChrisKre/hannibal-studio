@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says the Roman people renewed the treaty with Hasdrubal on the terms that the river Iberus should be the boundary of both empires and the Saguntines, between the two, should keep their liberty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-2",
+      "words": "ut finis utriusque imperii esset amnis Hiberus Saguntinisque mediis inter imperia duorum populorum libertas servaretur"
+    },
+    {
+      "source": "livy-spillan-21-2",
+      "words": "that the river Iberus should be the boundary of both empires; and that to the Saguntines, who lay between the territories of the two states, their liberty should be preserved"
+    }
+  ],
+  "hook": "Livy writes Saguntum's liberty into the treaty itself",
+  "status": "compared",
+  "disputed_by": [
+    "ebro-treaty-polybius"
+  ],
+  "compared": {
+    "hash": "6583e227d38feb7e6eb925791a6656fbbc5a120cba657507224177dd07f9ce25"
+  }
+}

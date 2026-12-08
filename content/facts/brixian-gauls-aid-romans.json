@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Roman army beaten by the Boii held out at Tanetum near the Po with supplies brought by the river and the help of the Brixian Gauls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-25",
+      "words": "Brixianorum etiam Gallorum auxilio"
+    },
+    {
+      "source": "livy-spillan-21-25",
+      "words": "by the aid of the Brixian Gauls"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Not all Gauls of the north were against Rome",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9a01ea46b4c981aebecfb9e0eba5d7b95711c79e6fce2c783105f5d365ec0837"
+  }
+}

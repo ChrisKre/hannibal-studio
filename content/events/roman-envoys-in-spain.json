@@ -1,0 +1,32 @@
+{
+  "title": "Roman envoys seek allies in Spain and are turned away",
+  "facts": [
+    "livy-bargusii-tired-of-punic-rule",
+    "volciani-turn-rome-away"
+  ],
+  "who": [
+    "romans",
+    "bargusii",
+    "volciani"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "volciani-turn-rome-away"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "war-declared-at-carthage"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

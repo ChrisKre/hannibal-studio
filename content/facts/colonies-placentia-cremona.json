@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that while Hannibal was crossing the Pyrenees, the Romans pushed on the founding of two colonies in Gaul, 6,000 settlers each: Placentia on this side of the Padus and Cremona on the other (Shuckburgh renders these as the south and north banks)",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-40",
+      "words": "six thousand having been assigned to each colony. One of these colonies was on the south bank of the Padus, and was called Placentia; the other on the north bank, called Cremona"
+    },
+    {
+      "source": "livy-latin-21-25",
+      "words": "Placentiam Cremonamque colonias in agrum Gallicum deductas"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "τὴν μὲν μίαν ἔκτιζον ἐπὶ τάδε τοῦ Πάδου ποταμοῦ, προσαγορεύσαντες Πλακεντίαν, τὴν δʼ ἄλλην ἐπὶ θάτερα, κατονομάσαντες Κρεμώνην"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Rome plants two towns on Gallic land while Hannibal marches",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "142f89509fda7952e4bfcfe498a6cee10f72f83c480a6430ed71708e27a04978"
+  }
+}

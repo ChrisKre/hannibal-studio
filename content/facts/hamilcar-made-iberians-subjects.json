@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says that after the Libyan war Carthage sent Hamilcar to Iberia, where in about nine years he made many Iberians subjects of Carthage, some by war and some by persuasion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-1",
+      "words": "πολλοὺς μὲν πολέμῳ, πολλοὺς δὲ πειθοῖ ποιήσας Ἰβήρων ὑπηκόους Καρχηδόνι"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "after reducing many Iberian tribes by war or diplomacy to obedience to Carthage"
+    }
+  ],
+  "hook": "Hannibal's father, with his nine-year-old son, wins over many Iberians for Carthage, by war and by persuasion",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b7ee9cf5f9ab948fdac9eab1a7768b95e29a799f7187885b6d02368efbf1cac2"
+  }
+}

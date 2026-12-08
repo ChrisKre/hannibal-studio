@@ -1,0 +1,29 @@
+{
+  "title": "Rome threatens war and Carthage gives up Sardinia",
+  "facts": [
+    "sardinia-given-up",
+    "hoyos-corsica-not-ceded-in-241"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "where": {
+    "place": "sardinia",
+    "sure": "stated",
+    "from": [
+      "sardinia-given-up"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "238",
+      "to": "237",
+      "sure": "guessed"
+    }
+  },
+  "topics": [
+    "allegiance",
+    "treaty"
+  ]
+}

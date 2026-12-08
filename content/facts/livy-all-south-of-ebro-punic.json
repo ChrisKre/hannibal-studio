@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that after Hannibal's campaigns against the Olcades, the Vaccaei and the Carpetani, everything on the far side of the Ebro except the Saguntines belonged to the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-5",
+      "words": "et iam omnia trans Hiberum praeter Saguntinos Carthaginiensium erant"
+    },
+    {
+      "source": "livy-spillan-21-5",
+      "words": "And now all the country beyond the Iberus, excepting that of the Saguntines, was under the power of the Carthaginians"
+    }
+  ],
+  "when": "220 BC",
+  "hook": "In Livy only Saguntum is left outside Carthage's hands on that side of the Ebro",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8a41ba2915db6b5f27ff3c93370cee862553bd1faf5f8d803e2632561849f002"
+  }
+}

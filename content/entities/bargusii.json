@@ -1,0 +1,21 @@
+{
+  "kind": "people",
+  "name": "the Bargusii",
+  "names": {
+    "polybius": "Βαργούσιοι",
+    "livy": "Bargusii"
+  },
+  "facts": [
+    {
+      "fact": "livy-bargusii-tired-of-punic-rule",
+      "at": "roman-envoys-in-spain",
+      "from": "218",
+      "to": "218"
+    },
+    {
+      "fact": "hanno-rules-north-of-the-ebro",
+      "at": "over-the-ebro",
+      "from": "218"
+    }
+  ]
+}

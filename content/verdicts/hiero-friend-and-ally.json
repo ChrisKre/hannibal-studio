@@ -1,0 +1,9 @@
+{
+  "fact": "hiero-friend-and-ally",
+  "hash": "c2d535252bc7b1cff519219e857d1522bc3b86e9f355d7b22926ffce0c98cb72",
+  "verdict": "supported",
+  "reason": "Polybius 1.16 gives each part. [1]: both consuls go to Sicily. [5]-[8]: Hiero proposes peace and friendship, and the Romans accept. [9]: he returns the prisoners without ransom, pays 100 talents, and the Romans treat the Syracusans 'ὡς φίλοις καὶ συμμάχοις'. [10]: he places himself 'ὑπὸ τὴν Ῥωμαίων σκέπην'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

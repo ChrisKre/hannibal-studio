@@ -1,0 +1,29 @@
+{
+  "title": "Rome founds Placentia and Cremona on the Po",
+  "facts": [
+    "colonies-placentia-cremona"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "colonies-placentia-cremona"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "boii-revolt"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

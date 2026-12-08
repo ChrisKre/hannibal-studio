@@ -1,0 +1,9 @@
+{
+  "fact": "hamilcar-made-iberians-subjects",
+  "hash": "bec7b825db2110833a4df757b69657f43cca38ed0671db0d75d174e47545b475",
+  "verdict": "supported",
+  "reason": "Polybius 2.1 [5]: once Libya was settled, Hamilcar is sent to Iberia. [6]: he takes his son Hannibal, 'ὄντα τότε ... ἐτῶν ἐννέα'. [7]: in 'ἔτη σχεδὸν ἐννέα' he makes many Iberians subjects of Carthage, 'πολλοὺς μὲν πολέμῳ, πολλοὺς δὲ πειθοῖ'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says that after the war with the mercenaries in Libya the Romans voted for war over Sardinia, and the Carthaginians gave the island up and paid a further 1,200 talents",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-1-88",
+      "words": "οὐ μόνον ἀπέστησαν τῆς Σαρδόνος, ἀλλὰ καὶ χίλια τάλαντα καὶ διακόσια προσέθηκαν τοῖς Ῥωμαίοις"
+    },
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "not only abandoned Sardinia, but paid the Romans twelve hundred talents into the bargain"
+    },
+    {
+      "source": "polybius-shuckburgh-3-27",
+      "words": "The Carthaginians shall evacuate Sardinia, and pay an additional twelve hundred talents"
+    }
+  ],
+  "hook": "Polybius calls Rome's reason a pretext; Carthage was too weak to refuse",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "463fc0c87f04b1300f50206a5a72f7c8c0e4652fbd532adc0b8f16cf30d88d67"
+  }
+}

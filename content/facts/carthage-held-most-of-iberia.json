@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that by the time of Hasdrubal's death the Carthaginians had brought most of Iberia under their power",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-13",
+      "words": "τὰ πλεῖστα κατʼ Ἰβηρίαν ὑφʼ αὑτοὺς ποιήσασθαι"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "when the greater part of Iberia had fallen into their power"
+    }
+  ],
+  "when": "221 BC",
+  "hook": "Most of Spain is Carthaginian before Hannibal takes command, Polybius says, without saying where the edge ran",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d2b6b54ff20c52f305c46da9d08fae5879197cacfcd64392dcf5fccad25d3c58"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Peace of Lutatius: Carthage leaves Sicily",
+  "facts": [
+    "peace-of-lutatius-sicily",
+    "rome-holds-sicily-but-hieros-part"
+  ],
+  "who": [
+    "romans",
+    "carthage",
+    "hiero"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "peace-of-lutatius-sicily"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "241",
+      "to": "241",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "libyan-war-ends"
+  ],
+  "topics": [
+    "allegiance",
+    "treaty"
+  ]
+}

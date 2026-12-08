@@ -1,0 +1,15 @@
+{
+  "kind": "place",
+  "name": "Massalia",
+  "names": {
+    "polybius": "Μασσαλιῶται (the Massaliots)",
+    "livy": "Massilia"
+  },
+  "facts": [
+    {
+      "fact": "massiliots-stood-by-rome",
+      "from": "218",
+      "to": "201"
+    }
+  ]
+}

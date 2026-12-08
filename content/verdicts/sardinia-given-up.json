@@ -1,0 +1,9 @@
+{
+  "fact": "sardinia-given-up",
+  "hash": "fe6a8f82c1bd606cc22a77eef91d4eae2dbb6e2a883f3b562d269056c569f8bb",
+  "verdict": "supported",
+  "reason": "In Polybius 1.88 [10] the Romans seize this occasion ('λαβόμενοι τῆς ἀφορμῆς'), make an allegation ('φάσκοντες') and vote war. In [11]-[12] Carthage, in no state to fight, gives up Sardinia and adds 1,200 talents. 3.27 dates this to the end of the Mercenary war. The hook's 'pretext' and 'too weak' rest on [10]-[11].",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that at the end of the first war the Carthaginians left all Sicily and the Romans became masters of the whole island except the parts under Hiero",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-1",
+      "words": "Ῥωμαῖοι δʼ ἐπεκράτησαν τῆς ὅλης νήσου πλὴν τῶν ὑφʼ Ἱέρωνι ταττομένων μερῶν"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "the Romans took possession of the whole island, except such parts as were still under the rule of Hiero"
+    }
+  ],
+  "when": "241 BC",
+  "hook": "Sicily is Roman, except the parts ranged under Hiero",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6a7bc2e652bd4feb2da964e9ca508a833dc0f4592f45d85c6219e4bbd74ec0d0"
+  }
+}

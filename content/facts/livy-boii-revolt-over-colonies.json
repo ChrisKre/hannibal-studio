@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Boii, after stirring up the Insubres, revolted less from old anger at Rome than because the colonies of Placentia and Cremona had lately been planted on Gallic land by the Po",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-25",
+      "words": "Boi sollicitatis solllcitatis Insubribus defecerunt nec tam ob veteres in populum Romanum iras quam quod nuper circa Padum Placentiam Cremonamque colonias in agrum Gallicum deductas aegre patiebantur"
+    },
+    {
+      "source": "livy-spillan-21-25",
+      "words": "not so much through their ancient resentment towards the Roman people, as on account of their having felt aggrieved that the colonies of Placentia and Cremona had been lately planted in the Gallic territory about the Po"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Livy blames the new colonies more than old anger at Rome",
+  "status": "compared",
+  "disputed_by": [
+    "boii-revolt-polybius"
+  ],
+  "compared": {
+    "hash": "7c484a35da00e719c9d06e3d6afc89e5d7157272281c63f5975d0a1912d238a1"
+  }
+}

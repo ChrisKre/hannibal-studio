@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Roman envoys in Spain were welcomed first by the Bargusii, who were weary of Punic rule, and stirred many peoples beyond the Ebro to want a change",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-19",
+      "words": "ad Bargusios primum venerunt; a quibus benigne excepti, quia taedebat imperii Punici"
+    },
+    {
+      "source": "livy-spillan-21-19",
+      "words": "They came first to the Bargusii, by whom having been received with welcome, because they were weary of the Carthaginian government"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Rome had friends in Spain, but few",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9a85317bde20f3072be58202e991dcd5933ae55b90ede168c08e1a37d3242db2"
+  }
+}

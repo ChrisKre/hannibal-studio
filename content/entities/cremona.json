@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "Cremona",
+  "facts": [
+    {
+      "fact": "colonies-placentia-cremona",
+      "at": "colonies-on-the-po",
+      "from": "218"
+    }
+  ]
+}

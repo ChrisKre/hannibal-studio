@@ -1,0 +1,18 @@
+{
+  "claim": "Hoyos writes that a general Hanno captured the inland town of Theveste, today's Tebessa, about 260 kilometres south-west of Carthage, in or soon after 247, and that at the end of the war with the mercenaries the whole Libyan hinterland was back under Punic rule",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.2"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c3.6"
+    }
+  ],
+  "hook": "Carthage's Africa may have reached well inland, if Hoyos reads the scattered evidence right",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "57f6d7fe6fd70663ba37ebe65d737396a8ad0991c6fe71e6d2344cae68b66053"
+  }
+}

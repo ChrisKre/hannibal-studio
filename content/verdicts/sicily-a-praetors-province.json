@@ -1,0 +1,9 @@
+{
+  "fact": "sicily-a-praetors-province",
+  "hash": "0d85ee7020b05d68864d1b129a597c3df7f1117f4162fa9264e0cafa1977a7dc",
+  "verdict": "supported",
+  "reason": "Livy 21.49 [1] places this 'cum ad Trebiam terrestre constitisset bellum'. In [6] the king writes 'M. Aemilio praetori cuius Sicilia provincia erat' and warns him 'Lilybaeum firmo teneret praesidio'. The hook follows from this.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

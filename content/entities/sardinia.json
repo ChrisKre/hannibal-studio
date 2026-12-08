@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Sardinia",
+  "facts": [
+    {
+      "fact": "sardinia-given-up",
+      "at": "sardinia-ceded"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that when the consul Sempronius came to Sicily, Hiero met him with his fleet at the strait, and promised to help the Romans in his old age as he had in his youth in the former war, with corn and clothing free of charge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-50",
+      "words": "quo animo priore bello populum Romanum iuvenis adiuvisset, eo senem adiuturum"
+    },
+    {
+      "source": "livy-spillan-21-50",
+      "words": "he would gratuitously furnish supplies of corn and clothing to the legions and naval crews of the consul"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The old king of Syracuse is still on Rome's side in this war",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1a4426581c87d55d67c55f0980ca289f8151a51305825b6493004c5d2f571347"
+  }
+}

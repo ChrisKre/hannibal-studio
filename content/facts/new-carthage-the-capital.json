@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius calls New Carthage, where Hannibal wintered, as it were the showpiece and royal seat of the Carthaginians in Iberia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-15",
+      "words": "ἥτις ὡσανεὶ πρόσχημα καὶ βασίλειον ἦν Καρχηδονίων ἐν τοῖς κατὰ τὴν Ἰβηρίαν τόποις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "which was in a way the chief glory and capital town of the Carthaginians in Iberia"
+    }
+  ],
+  "when": "220 BC",
+  "hook": "Carthage's Spain has a capital of its own",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e7e8e1be5a5480367d19d48613ef250df14e56a3f3c7aef3b8e0d41ef8d2e142"
+  }
+}

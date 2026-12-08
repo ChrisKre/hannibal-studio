@@ -1,0 +1,24 @@
+{
+  "claim": "How far inland Carthage ruled in Africa in 218, and where its land met the Numidians, is not said in the passages in the library: Polybius names Libya, the district of Metagonia in it and Numidian peoples, but draws no border",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "Most places in Libya submitted to Carthage after this battle"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "he took precautions for the security of Libya"
+    },
+    {
+      "source": "polybius-shuckburgh-3-33",
+      "words": "stationed at Metagonia in Libya"
+    }
+  ],
+  "hook": "The map's African edge will be a reading, not a line from the sources",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a3262daccfef9023f84b5785e0640ea227401713ed8579cb25755794a8a3a484"
+  }
+}
