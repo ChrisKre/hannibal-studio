@@ -192,6 +192,39 @@ export interface Smoke {
   seconds: number;
   facts?: string[];
 }
+/**
+ * The realms the map shows (#213, the Gilded look): from this change on, the realms of a year BC from the campaign's
+ * realm file (data/map/realms/CAMPAIGN.json); `year: null` takes them away. A change of year fades the new one in over
+ * its seconds. The areas claim what their own facts say; the year claims nothing more. Painted look only.
+ */
+export interface RealmKey extends Change {
+  year: number | null;
+  /** The realm file; `hannibal` unless said. */
+  campaign?: string;
+}
+/**
+ * A realm gains ground (#213): the gold edge of one area draws itself along its border, then the band grows inward and
+ * the plate fills. Before it starts the area is not shown. Driven by an event with its day (content/events/), never
+ * by a picture alone; the area must hold in the year shown then.
+ */
+export interface Grow {
+  area: string;
+  at: string;
+  /** How long it takes; 4 seconds unless said. */
+  seconds?: number;
+  event: string;
+}
+/**
+ * A spotlight (#213): the world greys and darkens, and the plates of the named realms (area ids or the realm file's
+ * sides) lift, their shadows deepening, while the voice names them. A mood: it claims nothing.
+ */
+export interface Spotlight {
+  on: string[];
+  from: string;
+  to: string;
+  /** How long it takes to fall and to lift; 1 second unless said. */
+  seconds?: number;
+}
 /** A place the scene names, in stage metres, with why it stands there. */
 export interface NamedPlace {
   at: Pair;
@@ -220,6 +253,9 @@ export interface SceneFile {
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
   arrows?: Arrow[];
+  realms?: RealmKey[];
+  grows?: Grow[];
+  spotlights?: Spotlight[];
 }
 
 // ---- Times from beats ----------------------------------------------------------------------------------------------
@@ -340,7 +376,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], realms: [], grows: [], spotlights: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -357,6 +393,18 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   ordered("route", file.route?.keys ?? []);
   ordered("snow", file.snow?.keys ?? []);
   ordered("time", file.time);
+  ordered("realms", file.realms);
+  for (const k of file.realms) if (k.year !== null && !(Number.isInteger(k.year) && k.year > 0)) throw new Error(`realms "${k.at}": a year BC is a whole number above 0, or null to take the realms away`);
+  for (const g of file.grows) {
+    timeOf(g.at, beats);
+    if (!g.area || !g.event) throw new Error(`a grow at "${g.at}" names its area and the event that drives it`);
+    const shown = file.realms.filter((k) => timeOf(k.at, beats) <= timeOf(g.at, beats)).pop();
+    if (!shown || shown.year === null) throw new Error(`grow ${g.area} at "${g.at}": no realms are shown then; set a year in "realms" before it`);
+  }
+  for (const x of file.spotlights) {
+    if (!x.on?.length) throw new Error(`a spotlight from "${x.from}" names the realms it lifts in "on"`);
+    if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`spotlight "${x.from}": "to" comes before "from"`);
+  }
   for (const k of file.time) {
     if (!LIGHT_STEPS.includes(k.light)) throw new Error(`time: no light "${k.light}" (${LIGHT_STEPS.join(", ")})`);
     if (!k.facts?.length && !k.assume) throw new Error(`time "${k.at}" (${k.hour}): name the facts that give the hour, or say in "assume" why it is assumed`);
@@ -418,6 +466,12 @@ export interface Moment {
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
   arrows: { from: Pair; to: Pair; grow: number }[];
+  /** The realms shown, and how far faded in; null without. */
+  realms: { campaign: string; year: number; alpha: number } | null;
+  /** How far each area with a grow has grown, 0 to 1; an area not named is drawn whole. */
+  grows: Record<string, number>;
+  /** The spotlight: which realms are lifted and how strongly; null without. */
+  spot: { on: string[]; strength: number } | null;
 }
 
 export const UNITS_ACROSS = 1280;
@@ -425,6 +479,8 @@ export const UNITS_ACROSS = 1280;
 export const FALL = { seconds: 1.6, metres: 900 };
 /** How long a flash lasts unless it says. */
 const FLASH = 1.1;
+/** How long a realm takes to gain ground unless its grow says. */
+export const GROW = 4;
 /** Texts fade in and out over this long. */
 const FADE = 0.5;
 
@@ -557,7 +613,25 @@ export function momentOf(s: Scene, t: number): Moment {
     .map((a) => ({ from: place(s.route, a.from, s.named), to: place(s.route, a.to, s.named), grow: ease((t - at(a.at)) / a.grow) }))
     .filter((a) => a.grow > 0);
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows };
+  // Realms: the year of the last change begun; a new year fades in over its seconds.
+  let realms: Moment["realms"] = null;
+  const shown = f.realms.filter((k) => at(k.at) <= t);
+  const last = shown[shown.length - 1];
+  if (last && last.year !== null) {
+    const before = shown[shown.length - 2];
+    const same = before && before.year === last.year && (before.campaign ?? "hannibal") === (last.campaign ?? "hannibal");
+    realms = { campaign: last.campaign ?? "hannibal", year: last.year, alpha: same ? 1 : progress(t, at(last.at), last.seconds ?? 0) };
+  }
+  const grows: Moment["grows"] = {};
+  for (const g of f.grows) grows[g.area] = Math.min(1, Math.max(0, (t - at(g.at)) / (g.seconds ?? GROW)));
+  let spot: Moment["spot"] = null;
+  for (const x of f.spotlights) {
+    const n = x.seconds ?? 1;
+    const k = Math.min(ease((t - at(x.from)) / n), ease((at(x.to) - t) / n));
+    if (k > 0.001 && (!spot || k > spot.strength)) spot = { on: x.on, strength: k };
+  }
+
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, realms, grows, spot };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

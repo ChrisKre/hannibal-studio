@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import { ELEMENTS, type Element, SIDES } from "./elements.ts";
+import { forward, type Projection } from "../map/projection.ts";
 import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
 import { recordCanvases } from "./release.ts";
 
@@ -33,6 +34,20 @@ export const NO_CANVAS: Record<string, string> = {
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };
 
+/**
+ * The realms (#214) are drawn on the campaign stage, at the 218 BC snapshot, at three cuts of their own: the whole
+ * western Mediterranean, Italy, and a close one where the element shows best. Places in degrees (lon, lat).
+ */
+export const REALM_STAGE = "campaign";
+export const REALM_YEAR = 218;
+const REALM_CUTS: Record<string, { far: [number, number, number]; middle: [number, number, number]; close: [number, number, number]; on?: string[][] }> = {
+  "realm.plate": { far: [4, 41, 2400], middle: [11.5, 41.6, 1000], close: [9.9, 44.9, 320] },
+  "realm.ally": { far: [4, 41, 2400], middle: [11.5, 41.6, 1000], close: [14.3, 37.6, 420] },
+  "realm.name": { far: [4, 41, 2400], middle: [-1, 39.5, 1200], close: [11.5, 41.6, 900] },
+  "realm.spotlight": { far: [4, 41, 2400], middle: [4, 41, 2400], close: [11.5, 41.6, 1000], on: [["carthage"], ["rome"], ["roman-italy"]] },
+};
+const realmProjection = (): Projection => JSON.parse(readFileSync(new URL(`../../data/map/${REALM_STAGE}.json`, import.meta.url), "utf8")).projection;
+
 /** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
 const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
 const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...e.sides]);
@@ -41,10 +56,29 @@ const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...
 const WORDS = "Das Element auf ruhigem Grund gezeichnet von der Maschine des Films selbst";
 
 /** The canvas of one element as a scene and its script; null when it has none yet. */
-export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills: { zoom: string; t: number }[] } | null {
+export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills: { zoom: string; t: number }[]; stage: string } | null {
   if (NO_CANVAS[e.id]) return null;
   const name = `canvas-${e.id.replace(/\./g, "-")}`;
   const script = { id: name, title: `Canvas ${e.id}`, language: "de", beats: ZOOMS.map((z) => ({ id: z.id, text: WORDS })) } as unknown as Script;
+  const realm = REALM_CUTS[e.id];
+  if (realm) {
+    // The realm layer as the film draws it, the 218 snapshot; a spotlight lifts one realm in each cut.
+    const scene = {
+      format: 1, title: `Canvas: ${e.id}`, script: name, stage: REALM_STAGE, status: "draft",
+      timing: { words_per_minute: 130, pause: 0.6, tail: 1.5, how: "Canvas: each cut holds still" },
+      places: {}, near: [], time: [{ at: "far", light: "evening", hour: "canvas", assume: "The theme's default rung, which claims nothing" }],
+      camera: ZOOMS.map((z) => {
+        const [lon, lat, km] = realm[z.id];
+        return { at: z.id, look: forward(realmProjection(), lon, lat).map(Math.round) as Pair, width_km: km };
+      }),
+      groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [],
+      realms: [{ at: "far", year: REALM_YEAR }],
+      spotlights: (realm.on ?? []).map((on, i) => ({ on, from: `${ZOOMS[i]!.id} +0.3`, to: `${ZOOMS[i]!.id}.end`, seconds: 0.8 })),
+    } as unknown as SceneFile;
+    for (const [i, on] of (realm.on ?? []).entries()) (scene.texts as unknown[]).push({ text: `spotlight: ${on.join(", ")}`, from: ZOOMS[i]!.id, to: `${ZOOMS[i]!.id}.end`, kind: "caption", screen: [0.5, 0.92], without_fact: "canvas" });
+    const times = beatTimes(script, scene.timing);
+    return { scene, script, stage: REALM_STAGE, stills: times.map((b) => ({ zoom: b.id, t: Math.round((b.start + 0.75 * (b.end - b.start)) * 100) / 100 })) };
+  }
   const scene: SceneFile = {
     format: 1, title: `Canvas: ${e.id}`, script: name, stage: CANVAS_STAGE, status: "draft",
     timing: { words_per_minute: 130, pause: 0.6, tail: 1.5, how: "Canvas: each cut holds still" },
@@ -105,13 +139,13 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   }
   const times = beatTimes(script, scene.timing);
   const stills = times.map((b) => ({ zoom: b.id, t: Math.round((b.start + 0.75 * (b.end - b.start)) * 100) / 100 }));
-  return { scene, script, stills };
+  return { scene, script, stills, stage: CANVAS_STAGE };
 }
 
 /** `elements canvas [ID…]`: draws the canvases in headless Chrome into renders/elements/ID/ZOOM.png. */
 export async function drawCanvases(root: string, ids: string[]): Promise<number> {
-  const mapDir = join(root, "data", "cache", "map", CANVAS_STAGE);
-  if (!existsSync(join(mapDir, "stage.json"))) {
+  const built = (stage: string) => existsSync(join(root, "data", "cache", "map", stage, "stage.json"));
+  if (!built(CANVAS_STAGE)) {
     console.error(`stage ${CANVAS_STAGE} is not built. Run: npm run map -- build ${CANVAS_STAGE}`);
     return 1;
   }
@@ -131,10 +165,15 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
         console.log(`${e.id.padEnd(15)} no canvas: ${NO_CANVAS[e.id] ?? "not drawable alone yet"}`);
         continue;
       }
+      if (!built(c.stage)) {
+        console.log(`${e.id.padEnd(15)} skipped: stage ${c.stage} is not built (npm run map -- build ${c.stage})`);
+        continue;
+      }
+      const mapDir = join(root, "data", "cache", "map", c.stage);
       const name = c.scene.script;
       writeFileSync(join(content, "scenes", `${name}.json`), JSON.stringify(c.scene));
       writeFileSync(join(content, "scripts", `${name}.json`), JSON.stringify(c.script));
-      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
+      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
       const tmpOut = join(content, "out", name);
       const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=painted`;
       const lines = await drawInChrome(root, mapDir, tmpOut, query, 300000, site);

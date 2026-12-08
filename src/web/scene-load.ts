@@ -5,7 +5,7 @@
 import { place, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
-import { LAYERS, paintStage } from "./painted.ts";
+import { LAYERS, paintStage, type RealmsInput } from "./painted.ts";
 import { loadFonts } from "./signs.ts";
 import { COUNTER_STYLES, type Look, RUNGS, THEMES, themeFor } from "./theme.ts";
 
@@ -54,6 +54,13 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
     for (const r of rungs) assets.paintings[r] = paintStage(map.stage, map.relief, near, theme, r, look.counters, map.rivers);
     assets.painted = assets.paintings[rungs[0]!];
     if (look.light) assets.fixedLight = true;
+    // The realms a scene shows (#213): each campaign's realm file and the shared border lines, once.
+    const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
+    if (campaigns.length) {
+      const borders = await json<RealmsInput["borders"]>("/data/borders.json");
+      assets.realms = {};
+      for (const c of campaigns) assets.realms[c] = { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers: map.rivers };
+    }
   }
   return { scene, assets, script };
 }

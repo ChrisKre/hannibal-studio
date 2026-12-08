@@ -32,10 +32,10 @@ export interface Element {
   params: Param[];
   /** What it can do over time; each verb is one animation in the code. */
   verbs: string[];
-  layer: "troops" | "props" | "standards" | "effects" | "words" | "light";
+  layer: "troops" | "props" | "standards" | "effects" | "words" | "light" | "realms";
   /** How its size follows the camera. */
   scale: string;
-  /** The function in src/web/frame.ts `DRAW` that draws it. */
+  /** The function in src/web/frame.ts `DRAW` that draws it; `realms` is the painted layer of that name (src/web/painted.ts). */
   draw: string;
   status: Status;
   version: number;
@@ -51,6 +51,7 @@ const MOVE = ["appear", "move", "fade"];
 const COUNTER_SIZE = "15 units (column) or 19 (others) wider than 12 m a unit, up to 27 closer (docs/style.md); never true to scale";
 const PROP_SIZE = "larger than life, like trees from far off; grows to 1.4 times close up; never a size or a count";
 const SIGN_LOOK = "docs/style.md, Counters (decided)";
+const REALM_LOOK = "docs/style.md, Realms on the campaign map (Gilded, decided 8 Dec); motion: docs/design/campaign-map-gilded.md";
 const PROP_LOOK = "Painted miniature, proposal of storyboard v2; the 2.5D look of close-ups is parked until the owner's reference images (#167)";
 
 export const ELEMENTS: readonly Element[] = [
@@ -73,6 +74,14 @@ export const ELEMENTS: readonly Element[] = [
   { id: "label", family: "word", what: "A name in capitals on the map, cream with a soft shadow", stands_for: "A place's name; a reckoned place says so in the words", count_means: "none", sides: "any", params: [], verbs: ["appear", "fade"], layer: "words", scale: "14 units", draw: "label", status: "draft", version: 1, look: "docs/style.md, Lettering" },
   { id: "caption", family: "word", what: "A short line on a sheet near the lower edge", stands_for: "What the voice does not say: where the sources disagree", count_means: "none", sides: "any", params: [], verbs: ["appear", "fade"], layer: "words", scale: "19 units", draw: "caption", status: "draft", version: 1, look: "docs/style.md, Sheets" },
   { id: "day-scroll", family: "word", what: "The date scroll top left: a day or a night", stands_for: "A day or night the sources count", count_means: "none", sides: "any", params: [], verbs: ["appear", "change", "fade"], layer: "words", scale: "height 34 units", draw: "scroll", status: "draft", version: 1, look: "docs/style.md, Sheets (position decided)" },
+  // The realms of the campaign map (#214, the Gilded look, decided 8 Dec): drawn from the campaign's realm file
+  // (data/map/realms/CAMPAIGN.json over data/map/borders.json) by the painted layer `realms`. Their edges, rim and
+  // colours come from the data and the theme, not from a cast list. A scene shows them with `realms`, `grows` and
+  // `spotlights` (docs/content.md, Realms in a scene).
+  { id: "realm.plate", family: "sign", what: "A realm's ruled ground as a raised plate in its colour, a darker band inside the edge, a gold edge: solid where a fact fixes it, dashed for a reading, dotted where disputed", stands_for: "An area of the realm file and the facts it names, in the year shown; where its edge is a reading, the edge says so", count_means: "exact", sides: "any", params: [{ name: "area", what: "The area's id in the realm file" }, { name: "year", range: [1, 1000], what: "The year BC whose realms are shown" }], verbs: ["appear", "grow", "lift", "fade"], layer: "realms", scale: "true to the map: the ground it covers", draw: "realms", status: "draft", version: 1, look: REALM_LOOK },
+  { id: "realm.ally", family: "sign", what: "An ally's ground hatched in a lighter shade of its patron's colour, with a thin pale edge and no plate", stands_for: "An allied area of the realm file and the facts it names, in the year shown", count_means: "exact", sides: "any", params: [{ name: "area", what: "The area's id in the realm file" }, { name: "year", range: [1, 1000], what: "The year BC whose realms are shown" }], verbs: ["appear", "grow", "fade"], layer: "realms", scale: "true to the map: the ground it covers", draw: "realms", status: "draft", version: 1, look: REALM_LOOK },
+  { id: "realm.name", family: "word", what: "A realm's name in gold capitals, set into its plate", stands_for: "A name the realm file gives for the year shown", count_means: "none", sides: "any", params: [{ name: "year", range: [1, 1000], what: "The year BC whose realms are shown" }], verbs: ["appear", "fade"], layer: "realms", scale: "its size in the realm file, in layout units", draw: "realms", status: "draft", version: 1, look: REALM_LOOK },
+  { id: "realm.spotlight", family: "light", what: "The world greys and darkens; the named realms' plates lift towards the light, their shadows falling further", stands_for: "A mood while the voice names a realm: it claims nothing", count_means: "none", sides: "any", params: [{ name: "on", what: "The areas or sides lifted, as the realm file names them" }], verbs: ["fall", "lift"], layer: "realms", scale: "the whole picture", draw: "realms", status: "draft", version: 1, look: REALM_LOOK },
 ];
 
 export function elementOf(id: string): Element {
