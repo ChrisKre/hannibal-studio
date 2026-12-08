@@ -1,0 +1,37 @@
+{
+  "claim": "Polybius says the consul Gnaeus Servilius sent Gaius Centenius ahead with four thousand horse; Hannibal sent Maharbal with his spearmen (λογχοφόροι; Shuckburgh: light-armed troops) and part of the cavalry, who killed nearly half of them at the first encounter, pursued the rest to a hill and took them all prisoner the next day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "he sent Gaius Centenius forward in haste with four thousand horse"
+    },
+    {
+      "source": "polybius-greek-3-86",
+      "words": "τετρακισχιλίους ἱππεῖς"
+    },
+    {
+      "source": "polybius-greek-3-86",
+      "words": "ἔχοντα τοὺς λογχοφόρους καί τι μέρος τῶν ἱππέων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "sent Maharbal with his light-armed troops, and a detachment of cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "killed nearly half his men at the first encounter"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "having pursued the remainder to a certain hill, on the very next day took them all prisoners"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Four thousand Roman horsemen, lost soon after the lake",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c6d247659127e288ce3f4360b5264be7720519c42ef43bdbf2e8e59a1929b153"
+  }
+}

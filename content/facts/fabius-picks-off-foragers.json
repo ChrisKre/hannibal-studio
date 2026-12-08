@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Fabius kept close to the enemy, using his better knowledge of the country to occupy the posts of vantage first, never let his own men forage or straggle, and captured and killed many of the enemy who straggled from their camp for plunder",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "his superior knowledge of the country enabling him to occupy beforehand all the posts of vantage"
+    },
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "he never allowed his soldiers to go on foraging expeditions"
+    },
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "captured and killed a large number of the enemy, who in their contempt of him straggled from their camp in search of plunder"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius would not fight a battle, but he hunted Hannibal's stragglers",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4d3391a8efbf4dc7671d39f94a2c426b773dba04257d9f98f764b43a73f6e956"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Fabius was allowed by the Senate to ride a horse, setting aside an old restriction on the dictator which he thinks was probably a legacy of the days when the commander fought on foot in the infantry phalanx",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p192"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An old rule kept the dictator on foot; Fabius asked to ride",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "776c98437fda32ae931bfb9644157e99e6540d8406c114398c2517afd43f8c55"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Hannibal tried to find Flaminius' body, to pay the consul the same courtesy he paid his own dead officers, but could not find it; he suggests the Insubres may have disposed of it, or that it was lost among the dead or stripped by looters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p190"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal wanted to honour the dead consul, but could not find the body",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5cb84ce4e7702c9497b30469ddb437b7254a4bf223435b4415c46d068655b14d"
+  }
+}

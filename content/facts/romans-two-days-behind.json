@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that while the Carthaginians overran Samnium and the territory of Beneventum and took the unwalled town of Venusia, the Romans followed one or two days' march behind, never venturing to engage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "They overran also the territory of Beneventum, which was a Roman colony; and took the town of Venusia, which was unwalled"
+    },
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "keeping one or two days’ march behind him, but never venturing to approach or engage the enemy"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome's army stayed a day or two behind, and never closed",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f402598702fe7977467060be9648c22e7c2feb486366176184643fa74d766060"
+  }
+}

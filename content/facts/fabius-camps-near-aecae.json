@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Fabius took over the whole army and camped opposite the Carthaginians near Aecae, about fifty stades from the enemy (Shuckburgh: about six miles)",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "pitched his camp opposite the Carthaginians, near a place called Aecae, about six miles from the enemy"
+    },
+    {
+      "source": "polybius-greek-3-88",
+      "words": "περὶ πεντήκοντα στα"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The two armies face each other a few miles apart",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "75251109a9007afbcd4090b08a3436f6baf7ae7d3e3aa7dac18795364310dfa3"
+  }
+}

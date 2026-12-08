@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that few commanders have been able to repeat Hannibal's feat of ambushing and effectively destroying an entire army, and that he had dictated the course of the whole campaign, luring Flaminius into a hopeless position",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p190"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A modern historian: hardly any general has ever managed what Hannibal did at the lake",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fc9f216777d0f229a5da5f44aad2483c6c2b9eb45b6e769161c9d3c62df3a74b"
+  }
+}

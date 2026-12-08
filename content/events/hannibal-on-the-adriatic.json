@@ -1,0 +1,28 @@
+{
+  "title": "Hannibal rests his army on the Adriatic",
+  "facts": [
+    "adriatic-after-ten-days",
+    "order-to-kill-adults",
+    "hunger-mange",
+    "horses-bathed-in-old-wine",
+    "first-message-by-sea",
+    "goldsworthy-little-aid"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ],
+  "topics": [
+    "supply"
+  ]
+}

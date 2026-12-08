@@ -1,0 +1,33 @@
+{
+  "title": "Hannibal ravages Apulia and Samnium; Fabius shadows him",
+  "facts": [
+    "daunia-laid-waste",
+    "goldsworthy-luceria-captured",
+    "fabius-camps-near-aecae",
+    "goldsworthy-fabius-wise",
+    "fabius-picks-off-foragers",
+    "goldsworthy-refuge-order",
+    "romans-two-days-behind"
+  ],
+  "who": [
+    "hannibal",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-on-the-adriatic",
+    "fabius-takes-over-the-army"
+  ],
+  "before": [
+    "oxen-escape"
+  ],
+  "topics": [
+    "supply"
+  ]
+}

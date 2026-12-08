@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy names the official who announced the defeat at Trasimene from the Speaker's platform in the Forum as the urban praetor Marcus Pomponius",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p190"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "One sentence from the speaker's platform told Rome the news",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ae09f19f7a8da5438cd0560b914d23bf43a13a0de2a755e66c1dfe17d82b055c"
+  }
+}
