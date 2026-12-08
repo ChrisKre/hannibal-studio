@@ -1,6 +1,6 @@
 {
  "format": 1,
- "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v2",
+ "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v3",
  "script": "rhone-uebergang",
  "stage": "rhone",
  "status": "draft",
@@ -124,14 +124,14 @@
    "width_km": 110
   },
   {
-   "at": "der-fluss +1.5",
+   "at": "der-fluss +5",
    "seconds": 7,
    "look": "crossing",
    "width_km": 40
   },
   {
-   "at": "rom +0.3",
-   "seconds": 3,
+   "at": "rom +6.5",
+   "seconds": 0,
    "look": [
     2000,
     -66000
@@ -164,9 +164,9 @@
    "seconds": 4,
    "look": [
     -6000,
-    -29000
+    -29200
    ],
-   "width_km": 44
+   "width_km": 52
   },
   {
    "at": "die-insel +0.3",
@@ -254,12 +254,12 @@
      "alpha": 0
     },
     {
-     "at": "der-fluss +1",
+     "at": "der-fluss +5",
      "seconds": 0.8,
      "alpha": 1
     },
     {
-     "at": "der-fluss +1",
+     "at": "der-fluss +5",
      "seconds": 6.5,
      "line": [
       {
@@ -354,28 +354,34 @@
    "note": "Scipio's fleet as five ships: sixty are not counted out. Along today's coast from the east.",
    "keys": [
     {
-     "at": "rom",
+     "at": "rom +6.5",
      "line": [
-      [
-       44000,
-       -99000
-      ],
-      [
-       60000,
-       -100500
-      ]
+      {
+       "place": "mouth",
+       "shift": [
+        9000,
+        -3800
+       ]
+      },
+      {
+       "place": "mouth",
+       "shift": [
+        19000,
+        -5000
+       ]
+      }
      ],
      "alpha": 0,
      "facing": 290
     },
     {
-     "at": "rom +0.4",
-     "seconds": 0.6,
+     "at": "rom +6.5",
+     "seconds": 0.4,
      "alpha": 1
     },
     {
-     "at": "rom +0.4",
-     "seconds": 4.5,
+     "at": "rom +6.5",
+     "seconds": 2.6,
      "line": [
       {
        "place": "mouth",
@@ -414,7 +420,7 @@
    "note": "Scipio's army ashore at the mouth: one counter.",
    "keys": [
     {
-     "at": "rom +4.4",
+     "at": "rom +8.6",
      "line": [
       {
        "place": "mouth",
@@ -434,7 +440,7 @@
      "alpha": 0
     },
     {
-     "at": "rom +4.4",
+     "at": "rom +8.6",
      "seconds": 0.8,
      "alpha": 1
     }
@@ -1547,7 +1553,7 @@
   {
    "text": "gerechnet: etwa 4 Tagesmärsche vom Meer",
    "kind": "caption",
-   "from": "der-fluss +3",
+   "from": "der-fluss +6",
    "to": "der-fluss.end",
    "screen": [
     0.5,
@@ -1560,7 +1566,7 @@
   {
    "text": "Übergang · gerechnet, kein Ort überliefert",
    "kind": "label",
-   "from": "der-fluss +4",
+   "from": "der-fluss +6.5",
    "to": "rom +1",
    "on": {
     "place": "crossing",
@@ -1574,7 +1580,7 @@
   {
    "text": "Rhônemündung heute",
    "kind": "label",
-   "from": "rom +1",
+   "from": "rom +7",
    "to": "rom.end",
    "on": {
     "place": "mouth",

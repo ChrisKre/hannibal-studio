@@ -103,7 +103,7 @@ export interface BoardView extends Omit<Brief, "beats"> {
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
-  beats: (BriefBeat & { overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
+  beats: (BriefBeat & { also_file?: string | null; overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
 }
 export interface PagesData {
   built: string;
@@ -260,6 +260,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
       return {
         ...x, text: sb?.text ?? "", cast_state: !x.cast_approved || !x.cast ? "none" : castHash(x.cast) === x.cast_approved.hash ? "approved" : "changed", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
         prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
+        also_file: x.also && existsSync(renderOf(root, x.also.scene, x.also.still)) ? stillPath(episode, b.version, `${x.id}-also`) : null,
         span: t ? [t.start, t.end] as [number, number] : null,
         ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems })) } : {}),
       };
@@ -317,12 +318,18 @@ export function writePages(root: string, args: string[]): number {
   let stills = 0;
   for (const e of data.episodes)
     for (const b of e.boards)
-      for (const x of b.beats)
+      for (const x of b.beats) {
+        if (x.also_file && x.also) {
+          mkdirSync(dirname(join(dir, x.also_file)), { recursive: true });
+          copyFileSync(renderOf(root, x.also.scene, x.also.still), join(dir, x.also_file));
+          stills++;
+        }
         if (x.still_file && b.scene && x.still !== undefined) {
           mkdirSync(dirname(join(dir, x.still_file)), { recursive: true });
           copyFileSync(renderOf(root, b.scene, x.still), join(dir, x.still_file));
           stills++;
         }
+      }
   if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
   // The element canvases (#183), drawn by `npm run elements -- canvas`.
   let canvases = 0;
