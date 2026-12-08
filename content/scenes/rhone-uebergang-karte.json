@@ -1,308 +1,348 @@
 {
- "format": 1,
- "title": "Über die Rhône (Pilot): die Karte des Feldzugs — Animatic zum Storyboard v3",
- "script": "rhone-uebergang",
- "stage": "campaign",
- "status": "draft",
- "timing": {
-  "words_per_minute": 130,
-  "pause": 0.6,
-  "tail": 1.5,
-  "how": "The same timing as the scene rhone-uebergang, so both share the script's clock; this one is on screen only in its `on_screen` spans and rhone-uebergang the rest."
- },
- "on_screen": [
-  {
-   "from": "der-fluss",
-   "to": "der-fluss +5",
-   "why": "The episode opens on the campaign map (owner, 8 Dec: every episode gets campaign-map time), then cuts to the Rhône stage"
+  "format": 1,
+  "title": "Über die Rhône (Pilot): die Karte des Feldzugs — Animatic zum Storyboard v3",
+  "script": "rhone-uebergang",
+  "stage": "campaign",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "how": "The same timing as the scene rhone-uebergang, so both share the script's clock; this one is on screen only in its `on_screen` spans and rhone-uebergang the rest."
   },
-  {
-   "from": "rom",
-   "to": "rom +6.5",
-   "why": "Scipio's fleet along the coast from Pisa, on the campaign map; then the landing on the Rhône stage"
-  }
- ],
- "places": {
-  "crossing": {
-   "at": [
-    51100,
-    305900
-   ],
-   "why": "The crossing stage's mark `crossing` (4.6400 E 43.7747 N), as on the Rhône stage: reckoned from Polybius's 'about four days' march from the sea'; no source names the place."
-  },
-  "mouth": {
-   "at": [
-    66800,
-    257100
-   ],
-   "why": "Chosen: where today's Rhône reaches the sea, as on the Rhône stage. Polybius's 'Massaliote mouth' of 218 BC is not drawn (docs/map.md)."
-  },
-  "pisae": {
-   "at": [
-    500000,
-    314200
-   ],
-   "why": "Chosen: off today's Pisa. Polybius has Scipio sail 'in five days from Pisae' (fact scipio-lands-at-massalia); the coast of 218 BC is not drawn."
-  },
-  "off-genua": {
-   "at": [
-    388900,
-    358700
-   ],
-   "why": "Chosen: a point off the Ligurian coast, so the fleet's way follows the coast as the fact says ('along the coast'); not a place the sources name."
-  },
-  "off-nicaea": {
-   "at": [
-    265000,
-    275200
-   ],
-   "why": "Chosen: a point off the coast west of Liguria; not a place the sources name."
-  },
-  "off-massalia": {
-   "at": [
-    113000,
-    234500
-   ],
-   "why": "Chosen: off Massalia, which the fact names; the fleet then makes for the mouth."
-  }
- },
- "near": [],
- "time": [
-  {
-   "at": "der-fluss",
-   "light": "evening",
-   "hour": "Ankunft, Stunde unbekannt",
-   "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
-  }
- ],
- "realms": [
-  {
-   "at": "der-fluss",
-   "seconds": 1.2,
-   "year": 218
-  }
- ],
- "spotlights": [
-  {
-   "on": [
-    "rome"
-   ],
-   "from": "rom",
-   "to": "rom +3",
-   "seconds": 0.8
-  }
- ],
- "camera": [
-  {
-   "at": "der-fluss",
-   "look": [
-    0,
-    0
-   ],
-   "width_km": 2400
-  },
-  {
-   "at": "der-fluss +0.8",
-   "seconds": 4,
-   "look": [
-    72300,
-    264800
-   ],
-   "width_km": 520
-  },
-  {
-   "at": "rom",
-   "look": [
-    288400,
-    292700
-   ],
-   "width_km": 760
-  }
- ],
- "groups": [
-  {
-   "id": "heer",
-   "element": "counter.column",
-   "side": "carthage",
-   "for": "carthaginian-army",
-   "count": 1,
-   "basis": "source",
-   "facts": [
-    "rhone-crossing-place"
-   ],
-   "note": "Hannibal's army at the reckoned crossing: one counter.",
-   "keys": [
+  "on_screen": [
     {
-     "at": "der-fluss",
-     "line": [
-      "crossing",
-      "crossing"
-     ],
-     "alpha": 0
+      "from": "der-fluss",
+      "to": "der-fluss +5",
+      "why": "The episode opens on the campaign map (owner, 8 Dec: every episode gets campaign-map time), then cuts to the Rhône stage"
     },
     {
-     "at": "der-fluss +2.5",
-     "seconds": 0.8,
-     "alpha": 1
+      "from": "rom",
+      "to": "rom +6.5",
+      "why": "Scipio's fleet along the coast from Pisa, on the campaign map; then the landing on the Rhône stage"
     }
-   ]
+  ],
+  "places": {
+    "crossing": {
+      "at": [
+        51100,
+        305900
+      ],
+      "why": "The crossing stage's mark `crossing` (4.6400 E 43.7747 N), as on the Rhône stage: reckoned from Polybius's 'about four days' march from the sea'; no source names the place."
+    },
+    "mouth": {
+      "at": [
+        66800,
+        257100
+      ],
+      "why": "Chosen: where today's Rhône reaches the sea, as on the Rhône stage. Polybius's 'Massaliote mouth' of 218 BC is not drawn (docs/map.md)."
+    },
+    "pisae": {
+      "at": [
+        500000,
+        314200
+      ],
+      "why": "Chosen: off today's Pisa. Polybius has Scipio sail 'in five days from Pisae' (fact scipio-lands-at-massalia); the coast of 218 BC is not drawn."
+    },
+    "off-genua": {
+      "at": [
+        388900,
+        358700
+      ],
+      "why": "Chosen: a point off the Ligurian coast, so the fleet's way follows the coast as the fact says ('along the coast'); not a place the sources name."
+    },
+    "off-nicaea": {
+      "at": [
+        265000,
+        275200
+      ],
+      "why": "Chosen: a point off the coast west of Liguria; not a place the sources name."
+    },
+    "off-massalia": {
+      "at": [
+        113000,
+        234500
+      ],
+      "why": "Chosen: off Massalia, which the fact names; the fleet then makes for the mouth."
+    },
+    "off-the-islands": {
+      "at": [
+        217000,
+        218500
+      ],
+      "why": "Chosen: open sea south of the islands east of Massalia, so the fleet's way stays on the water as it follows the coast; not a place the sources name."
+    }
   },
-  {
-   "id": "schiffe",
-   "element": "ship",
-   "side": "rome",
-   "for": "publius-scipio",
-   "count": 3,
-   "basis": "source",
-   "facts": [
-    "scipio-lands-at-massalia",
-    "scipio-consul"
-   ],
-   "note": "Scipio's sixty ships as three: a few drawn for many. Along the coast from Pisae to the mouth; the way between is chosen to follow the coast.",
-   "keys": [
+  "near": [],
+  "time": [
     {
-     "at": "rom",
-     "line": [
-      {
-       "place": "pisae",
-       "shift": [
-        -30000,
-        -6000
-       ]
-      },
-      {
-       "place": "pisae",
-       "shift": [
-        -6000,
-        -2000
-       ]
-      }
-     ],
-     "alpha": 0,
-     "facing": 290
-    },
+      "at": "der-fluss",
+      "light": "evening",
+      "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    }
+  ],
+  "realms": [
     {
-     "at": "rom +0.6",
-     "seconds": 0.6,
-     "alpha": 1
-    },
+      "at": "der-fluss",
+      "seconds": 1.2,
+      "year": 218
+    }
+  ],
+  "spotlights": [
     {
-     "at": "rom +0.8",
-     "seconds": 1.8,
-     "line": [
-      {
-       "place": "off-genua",
-       "shift": [
-        -30000,
-        -12000
-       ]
-      },
-      {
-       "place": "off-genua",
-       "shift": [
-        -4000,
-        -8000
-       ]
-      }
-     ],
-     "facing": 260
-    },
+      "on": [
+        "rome"
+      ],
+      "from": "rom",
+      "to": "rom +3",
+      "seconds": 0.8
+    }
+  ],
+  "camera": [
     {
-     "at": "rom +2.6",
-     "seconds": 1.6,
-     "line": [
-      {
-       "place": "off-nicaea",
-       "shift": [
-        -30000,
-        -6000
-       ]
-      },
-      {
-       "place": "off-nicaea",
-       "shift": [
-        -4000,
-        -3000
-       ]
-      }
-     ],
-     "facing": 250
-    },
-    {
-     "at": "rom +4.2",
-     "seconds": 1.4,
-     "line": [
-      {
-       "place": "off-massalia",
-       "shift": [
-        -26000,
+      "at": "der-fluss",
+      "look": [
+        0,
         0
-       ]
-      },
-      {
-       "place": "off-massalia",
-       "shift": [
-        -2000,
-        -2000
-       ]
-      }
-     ],
-     "facing": 270
+      ],
+      "width_km": 2400
     },
     {
-     "at": "rom +5.6",
-     "seconds": 0.9,
-     "line": [
-      {
-       "place": "mouth",
-       "shift": [
-        -6000,
-        -14000
-       ]
-      },
-      {
-       "place": "mouth",
-       "shift": [
-        12000,
-        -16000
-       ]
-      }
-     ],
-     "facing": 300
+      "at": "der-fluss +0.8",
+      "seconds": 4,
+      "look": [
+        72300,
+        264800
+      ],
+      "width_km": 520
+    },
+    {
+      "at": "rom",
+      "look": [
+        288400,
+        292700
+      ],
+      "width_km": 760
     }
-   ]
-  }
- ],
- "texts": [
-  {
-   "text": "Pisae",
-   "kind": "label",
-   "from": "rom +0.3",
-   "to": "rom +6.5",
-   "on": {
-    "place": "pisae",
-    "shift": [
-     0,
-     22000
-    ]
-   },
-   "facts": [
-    "scipio-lands-at-massalia"
-   ]
-  },
-  {
-   "text": "Rhodanus",
-   "kind": "label",
-   "from": "der-fluss +2",
-   "to": "der-fluss +5",
-   "on": {
-    "place": "crossing",
-    "shift": [
-     30000,
-     40000
-    ]
-   },
-   "without_fact": "The river's name; the place is reckoned (fact rhone-crossing-place)"
-  }
- ]
+  ],
+  "groups": [
+    {
+      "id": "heer",
+      "element": "counter.column",
+      "side": "carthage",
+      "for": "carthaginian-army",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "rhone-crossing-place"
+      ],
+      "note": "Hannibal's army at the reckoned crossing: one counter.",
+      "keys": [
+        {
+          "at": "der-fluss",
+          "line": [
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            },
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            }
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "der-fluss +2.5",
+          "seconds": 0.8,
+          "alpha": 1
+        }
+      ]
+    },
+    {
+      "id": "schiffe",
+      "element": "ship",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-consul"
+      ],
+      "note": "Scipio's sixty ships as three: a few drawn for many. Along the coast from Pisae to the mouth; the way between is chosen to follow the coast.",
+      "keys": [
+        {
+          "at": "rom",
+          "line": [
+            {
+              "place": "pisae",
+              "shift": [
+                -30000,
+                -6000
+              ]
+            },
+            {
+              "place": "pisae",
+              "shift": [
+                -6000,
+                -2000
+              ]
+            }
+          ],
+          "alpha": 0,
+          "facing": 290
+        },
+        {
+          "at": "rom +0.6",
+          "seconds": 0.6,
+          "alpha": 1
+        },
+        {
+          "at": "rom +0.8",
+          "seconds": 1.8,
+          "line": [
+            {
+              "place": "off-genua",
+              "shift": [
+                -30000,
+                -12000
+              ]
+            },
+            {
+              "place": "off-genua",
+              "shift": [
+                -4000,
+                -8000
+              ]
+            }
+          ],
+          "facing": 260
+        },
+        {
+          "at": "rom +2.6",
+          "seconds": 1.6,
+          "line": [
+            {
+              "place": "off-nicaea",
+              "shift": [
+                -30000,
+                -6000
+              ]
+            },
+            {
+              "place": "off-nicaea",
+              "shift": [
+                -4000,
+                -3000
+              ]
+            }
+          ],
+          "facing": 250
+        },
+        {
+          "at": "rom +4.2",
+          "seconds": 0.7,
+          "line": [
+            {
+              "place": "off-the-islands",
+              "shift": [
+                -12000,
+                1000
+              ]
+            },
+            {
+              "place": "off-the-islands",
+              "shift": [
+                12000,
+                -1000
+              ]
+            }
+          ],
+          "facing": 265
+        },
+        {
+          "at": "rom +4.9",
+          "seconds": 0.7,
+          "line": [
+            {
+              "place": "off-massalia",
+              "shift": [
+                -26000,
+                -14000
+              ]
+            },
+            {
+              "place": "off-massalia",
+              "shift": [
+                -2000,
+                -16000
+              ]
+            }
+          ],
+          "facing": 270
+        },
+        {
+          "at": "rom +5.6",
+          "seconds": 0.9,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                -6000,
+                -14000
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                12000,
+                -16000
+              ]
+            }
+          ],
+          "facing": 300
+        }
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "text": "Pisae",
+      "kind": "label",
+      "from": "rom +0.3",
+      "to": "rom +6.5",
+      "on": {
+        "place": "pisae",
+        "shift": [
+          0,
+          22000
+        ]
+      },
+      "facts": [
+        "scipio-lands-at-massalia"
+      ]
+    },
+    {
+      "text": "Rhodanus",
+      "kind": "label",
+      "from": "der-fluss +2",
+      "to": "der-fluss +5",
+      "on": {
+        "place": "crossing",
+        "shift": [
+          30000,
+          40000
+        ]
+      },
+      "without_fact": "The river's name; the place is reckoned (fact rhone-crossing-place)"
+    }
+  ]
 }

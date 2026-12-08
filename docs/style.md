@@ -60,10 +60,12 @@ Colours per side, as fill and light edge:
 
 | Side | Fill | Light | Standing |
 |---|---|---|---|
-| Carthaginians | `#1f4a2c` | `#4e7d58` | Decided 8 Dec 2026: dark green on counters ([decisions](decisions.md)); was Tyrian purple, which stays on the campaign map's realm plates |
-| The marching column | `#28543a` | `#5b8a66` | Proposal |
+| Carthaginians | `#1f4a2c` | `#4e7d58` | Decided 8 Dec 2026: dark green on every element, counters and realm plates alike ([decisions](decisions.md)) |
+| The marching column | `#1f4a2c` | `#4e7d58` | Carthage's own colour (one empire, one colour, 8 Dec 2026) |
 | Allobroges and other Gauls | `#2a5876` | `#5f90b0` | Proposal |
-| Romans | `#8f2a22` | `#c66a5c` | Proposal |
+| Romans | `#8f2a22` | `#c66a5c` | Proposal; the realm plates of Rome take it too |
+
+**One empire, one colour** (decided 8 Dec 2026): an empire's counters, columns and realm plates share one colour, set once in the theme's `empires` table (`src/web/theme.ts`); `npm run check` fails when they differ.
 
 ## Counters
 
@@ -139,8 +141,8 @@ Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#
 
 | Realm | Plate | Ally hatch |
 |---|---|---|
-| Rome | #8e1b1b crimson | #b04a3c |
-| Carthage | #4b1f5c Tyrian purple | #7d5a8c |
+| Rome | #8f2a22, Rome's colour (was #8e1b1b) | #c66a5c |
+| Carthage | #1f4a2c dark green, Carthage's colour (was #4b1f5c Tyrian purple until 8 Dec 2026) | #4e7d58 |
 | Spare, for later realms | #2d4f7c steel blue, #8a5d17 ochre, #3d4652 slate, #7a4a2a bronze, #2f5d3a forest green (at most one green per map: it sits close to the meadows) | lighter shade of the plate |
 
 ## Not in the style yet

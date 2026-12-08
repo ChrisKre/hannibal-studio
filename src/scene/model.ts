@@ -67,6 +67,8 @@ export interface GroupKey extends Change {
   shift?: Pair;
   /** Without a route: the marks spread evenly from the first place to the second (a scene with a route may use it too). */
   line?: [Pos, Pos];
+  /** Each mark's own place, one per mark, in place of a line: what code writes when it puts every mark on its ground (boats on the water). */
+  points?: Pos[];
   /** Which way the marks point, in degrees from north towards east: for props (boats, ships, horses) that have a bow. */
   facing?: number;
   alpha?: number;
@@ -91,6 +93,8 @@ export interface Group {
   note?: string;
   /** How large its props are drawn, 1 by default (e.g. 1.5 for the larger boats). Claims nothing about a size. */
   size?: number;
+  /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
+  afloat?: { from: string; to: string; why: string }[];
   keys: GroupKey[];
 }
 /** The old kinds as element and side: who and what were one word before the catalogue (#182). */
@@ -421,13 +425,20 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   file.groups = file.groups.map(whoAndWhat);
   for (const mood of ["danger", "relief", "night"]) ordered(`moods (${mood})`, file.moods.filter((m) => m.mood === mood));
   for (const g of file.groups) ordered(`group ${g.id}`, g.keys);
+  for (const g of file.groups)
+    for (const a of g.afloat ?? []) {
+      if (!a.why) throw new Error(`group ${g.id}: afloat "${a.from}" needs a why`);
+      if (timeOf(a.to, beats) <= timeOf(a.from, beats)) throw new Error(`group ${g.id}: afloat "${a.from}": "to" comes before "from"`);
+    }
   for (const x of [...file.falls, ...file.flashes, ...file.arrows, ...file.smoke]) timeOf(x.at, beats);
   for (const x of file.texts) [timeOf(x.from, beats), timeOf(x.to, beats)];
   for (const f of file.falls) if (!file.groups.some((g) => g.id === f.group)) throw new Error(`a fall names no group "${f.group}"`);
   // Every place must be found: a name that is neither the scene's nor the stage's is refused here, not in a frame.
   const at = (p: Pos) => place(route, p, named);
   for (const k of file.camera) at(k.look);
-  for (const g of file.groups) for (const k of g.keys) for (const p of k.line ?? []) at(p);
+  for (const g of file.groups) for (const k of g.keys) for (const p of [...(k.line ?? []), ...(k.points ?? [])]) at(p);
+  for (const g of file.groups)
+    for (const k of g.keys) if (k.points && k.points.length !== g.count) throw new Error(`group ${g.id} at "${k.at}": ${k.points.length} points for ${g.count} marks`);
   for (const x of [...file.flashes, ...file.smoke]) at(x.on);
   for (const x of file.arrows) [at(x.from), at(x.to)];
   for (const x of file.texts) if (x.on) at(x.on);
@@ -495,12 +506,17 @@ const FADE = 0.5;
 
 /** Where each mark of a group stands at `t`, before any falls. */
 function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
-  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, line: null as [Pair, Pair] | null };
+  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, pts: null as Pair[] | null };
+  // A line spreads the marks evenly from its first place to its second; `points` gives each its own.
+  const spread = (a: Pair, b: Pair): Pair[] => Array.from({ length: g.count }, (_, i) => {
+    const f = g.count === 1 ? 0.5 : i / (g.count - 1);
+    return [lerp(a[0], b[0], f), lerp(a[1], b[1], f)];
+  });
   fold(g.keys, (k) => timeOf(k.at, s.beats), (k) => k.seconds ?? 0, t, (k, u) => {
-    if (k.line) {
-      const [a, b] = [place(s.route, k.line[0], s.named), place(s.route, k.line[1], s.named)];
-      const was = st.line ?? [a, b];
-      st.line = [[lerp(was[0][0], a[0], u), lerp(was[0][1], a[1], u)], [lerp(was[1][0], b[0], u), lerp(was[1][1], b[1], u)]];
+    if (k.line || k.points) {
+      const to = k.points ? k.points.map((p) => place(s.route, p, s.named)) : spread(place(s.route, k.line![0], s.named), place(s.route, k.line![1], s.named));
+      const was = st.pts ?? to;
+      st.pts = was.map((p, i) => [lerp(p[0], to[i]![0], u), lerp(p[1], to[i]![1], u)]);
     }
     if (k.along) st.along = [lerp(st.along[0], k.along[0], u), lerp(st.along[1], k.along[1], u)];
     if (k.across !== undefined) st.across = lerp(st.across, k.across, u);
@@ -508,13 +524,7 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
     if (k.alpha !== undefined) st.alpha = lerp(st.alpha, k.alpha, u);
     if (k.facing !== undefined) st.facing = lerp(st.facing, k.facing, u);
   });
-  const line = st.line;
-  if (line) {
-    return Array.from({ length: g.count }, (_, i) => {
-      const f = g.count === 1 ? 0.5 : i / (g.count - 1);
-      return { x: lerp(line[0][0], line[1][0], f) + st.shift[0], y: lerp(line[0][1], line[1][1], f) + st.shift[1], alpha: st.alpha, facing: st.facing };
-    });
-  }
+  if (st.pts) return st.pts.map(([x, y]) => ({ x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing }));
   // Before its first place is set a group without a route stands nowhere.
   if (!s.route) return [];
   return Array.from({ length: g.count }, (_, i) => {

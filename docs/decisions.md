@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: one empire, one colour
+
+| Decision | Why |
+|---|---|
+| **One empire, one colour across every element** (owner, 8 Dec, Scene thread, on storyboard v3: "One empire one color across all elements. Map Designer und Scene Designer need to be in synch!"). Carthage is dark green `#1f4a2c` / `#4e7d58` on counters, the marching column and the realm plates; Rome is `#8f2a22` / `#c66a5c` on counters and plates. The theme's `empires` table is the one place these colours are set; `npm run check` fails when a side or a realm plate differs from its empire. This replaces "Carthage's realm plates stay Tyrian purple" and the column's own shade below | The Rhône storyboard v3 showed Carthage purple on the map and green on its troops in one shot |
+
 ## 8 December 2026: Carthage's counters in dark green, without a rim
 
 | Decision | Why |

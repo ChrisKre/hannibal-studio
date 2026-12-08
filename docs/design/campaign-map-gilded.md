@@ -20,7 +20,7 @@ As built (#211, #212), the campaign stage with the realms of 218 BC (`npm run ma
 
 - **Ground**: the painted look, antique evening light, relief about twice today's (2.6), grey rock with pale peaks, the woods as they are, the sea teal (#183f4a to #3f7a7c near the shore).
 - **Realm plates**: the side's colour on the ground's own light and shade, at about 70 %, lifted by a soft drop shadow; a darker band just inside the edge; a thin gold rim along the coast.
-- **Colours**: Rome crimson #8e1b1b, Carthage Tyrian purple #4b1f5c (both the series' own); spare colours for later realms in [style](../style.md#realms-on-the-campaign-map).
+- **Colours**: each realm takes its empire's colour, the same as its counters (decided 8 Dec 2026: Rome #8f2a22, Carthage dark green #1f4a2c; Tyrian purple #4b1f5c is no longer used); spare colours for later realms in [style](../style.md#realms-on-the-campaign-map).
 
 ## The five proposals
 

@@ -51,6 +51,11 @@ export interface Theme {
   lights: Record<Rung, Light>;
   /** The sides' colours on counters and cloth, by the scene's mark kinds. */
   sides: Record<string, Side>;
+  /**
+   * One empire, one colour across every element (the owner's rule, 8 December 2026): each empire's colour, the scene
+   * sides that are it and the realm file's colour key on the map. `empireProblems` holds sides and realm plates to it.
+   */
+  empires?: Record<string, Empire>;
   /** The counter style a scene gets unless it is told another. Both are kept (docs/style.md). */
   counters: CounterStyle;
   /** The one sheet material: `blend` of the way from `from` to `to`. */
@@ -72,6 +77,33 @@ export interface Theme {
   realms?: RealmStyle;
   /** A stage's own look over the theme, by stage name: the campaign map is Gilded. */
   stages?: Record<string, Partial<Omit<Theme, "stages">>>;
+}
+
+export interface Empire {
+  fill: string;
+  light: string;
+  /** The scene sides (keys of `sides`) that are this empire. */
+  sides: string[];
+  /** The realm file's colour key (theme.realms.colours). */
+  realm?: string;
+}
+
+/** Where a side or a realm plate is not its empire's colour: map and scene must agree (docs/style.md). */
+export function empireProblems(t: Theme): string[] {
+  const out: string[] = [];
+  for (const [id, e] of Object.entries(t.empires ?? {})) {
+    for (const s of e.sides) {
+      const x = t.sides[s];
+      if (!x) out.push(`empire ${id}: no side ${s} in the theme`);
+      else if (x.fill !== e.fill || x.light !== e.light) out.push(`empire ${id}: side ${s} is ${x.fill}/${x.light}, the empire is ${e.fill}/${e.light}`);
+    }
+    for (const st of [t, ...Object.values(t.stages ?? {})]) {
+      const c = e.realm ? st.realms?.colours[e.realm] : undefined;
+      if (e.realm && st.realms && !c) out.push(`empire ${id}: no realm colour ${e.realm}`);
+      if (c && (c.plate !== e.fill || c.ally !== e.light)) out.push(`empire ${id}: realm plate ${e.realm} is ${c.plate}/${c.ally}, the empire is ${e.fill}/${e.light}`);
+    }
+  }
+  return out;
 }
 
 /** Realms as raised plates with a metal edge (the Gilded look, decided 8 December 2026). Lengths in layout units unless named. */
@@ -103,6 +135,9 @@ export function themeFor(t: Theme, stage: string | null | undefined): Theme {
 }
 
 /** The Hannibal theme: palette A in evening light (decided 7 December 2026). */
+const CARTHAGE = { fill: "#1f4a2c", light: "#4e7d58" };
+const ROME = { fill: "#8f2a22", light: "#c66a5c" };
+
 export const HANNIBAL: Theme = {
   id: "hannibal",
   heights: [
@@ -128,13 +163,18 @@ export const HANNIBAL: Theme = {
     golden: { sun: [-0.9, 0.3, 0.27], relief: 0.95, cast: 0.58, grade: 0.85 },
   },
   light: "evening",
+  // One empire, one colour (8 December 2026): Carthage's dark green and Rome's red on counters, columns and plates alike.
+  empires: {
+    carthage: { ...CARTHAGE, sides: ["carthaginians", "column"], realm: "carthage" },
+    rome: { ...ROME, sides: ["romans"], realm: "rome" },
+  },
   sides: {
-    carthaginians: { fill: "#1f4a2c", light: "#4e7d58" },
-    column: { fill: "#28543a", light: "#5b8a66" },
+    carthaginians: { ...CARTHAGE },
+    column: { ...CARTHAGE },
     allobroges: { fill: "#2c5a7c", light: "#5c8db0" },
     // docs/style.md: "Allobroges and other Gauls" share one colour; the Romans' is a proposal there.
     gauls: { fill: "#2c5a7c", light: "#5c8db0" },
-    romans: { fill: "#8f2a22", light: "#c66a5c" },
+    romans: { ...ROME },
     // Nobody's (the river people's boats before they are bought): plain wood. A proposal of the element canvases (#183).
     neutral: { fill: "#6b5a3e", light: "#9c8763" },
   },
@@ -150,7 +190,7 @@ export const HANNIBAL: Theme = {
     ],
   },
   realms: {
-    colours: { rome: { plate: "#8e1b1b", ally: "#b04a3c" }, carthage: { plate: "#4b1f5c", ally: "#7d5a8c" } },
+    colours: { rome: { plate: ROME.fill, ally: ROME.light }, carthage: { plate: CARTHAGE.fill, ally: CARTHAGE.light } },
     plate: 0.72,
     relief: 1.2,
     band: { km: 12, alpha: 0.5 },
