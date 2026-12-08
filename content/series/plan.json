@@ -1,0 +1,715 @@
+{
+  "run": "hand-1",
+  "date": "2026-12-08",
+  "note": "First run of the showrunner, by hand (owner's decision of 8 Dec: weekly routine after one hand run). Plans episodes 1 to 7, episode 4 part by part. Writes no beats; every block names its facts or a gap.",
+  "arcs": [
+    {
+      "id": "die-zahl-schrumpft",
+      "title": "Die Zahl schrumpft",
+      "tells": "Hannibal's army shrinks from the Ebro to the plain of the Po: one picture of strength squares across episodes 3 and 4",
+      "steps": [
+        {
+          "episode": "krieg-in-der-toga",
+          "what": "90,000 foot at the Ebro, 50,000 over the Pyrenees",
+          "facts": [
+            "army-at-the-ebro",
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "episode": "ueber-die-alpen",
+          "what": "38,000 at the Rhône, 20,000 foot and 6,000 horse in the plain",
+          "facts": [
+            "army-at-the-rhone",
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "episode": "ticinus",
+          "what": "recap: what is left",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37-elefanten",
+      "title": "37 Elefanten",
+      "thread": "elephants",
+      "tells": "From the rafts on the Rhône to the last elephant in the marshes",
+      "steps": [
+        {
+          "episode": "ueber-die-alpen",
+          "what": "37 at the Rhône, on rafts",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "episode": "trebia",
+          "what": "all but one die after the Trebia: Einer bleibt",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        },
+        {
+          "episode": "trasimenischer-see",
+          "what": "Hannibal rides the last one through the marshes and loses an eye",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "der-konsul-der-zu-spaet-kam",
+      "title": "Der Konsul, der zu spät kam",
+      "thread": "scipio-learns",
+      "tells": "Publius Scipio misses Hannibal by three days, waits for him in Italy, is wounded and saved by his son",
+      "steps": [
+        {
+          "episode": "ueber-die-alpen",
+          "what": "three days too late; sends Gnaeus to Spain; waits in the Po valley",
+          "facts": [
+            "scipio-three-days-late",
+            "gnaeus-sent-to-iberia",
+            "scipio-waits-on-the-po"
+          ]
+        },
+        {
+          "episode": "ticinus",
+          "what": "wounded; his son saves him",
+          "facts": [
+            "scipio-wounded-at-the-padus",
+            "son-saves-father"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hannibal-erzaehlt-selbst",
+      "title": "Hannibal erzählt selbst",
+      "thread": "who-tells-it",
+      "tells": "The oath and the army count both come from Hannibal himself: once told to a king, once carved on a column",
+      "steps": [
+        {
+          "episode": "der-schwur",
+          "what": "the oath, as Hannibal told it to Antiochus",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "episode": "ueber-die-alpen",
+          "what": "the count from his own inscription at Lacinium",
+          "facts": [
+            "army-reaches-italy"
+          ]
+        },
+        {
+          "episode": "lacinium",
+          "what": "payoff: the altar at Lacinium",
+          "facts": [],
+          "gap": "facts on altar-at-lacinium to be read when episode 24 is planned"
+        }
+      ]
+    },
+    {
+      "id": "die-zweite-front",
+      "title": "Die zweite Front",
+      "thread": "spain",
+      "tells": "Spain stays at war behind Hannibal",
+      "steps": [
+        {
+          "episode": "krieg-in-der-toga",
+          "what": "Hanno left north of the Ebro",
+          "facts": [
+            "hanno-rules-north-of-the-ebro"
+          ]
+        },
+        {
+          "episode": "ueber-die-alpen",
+          "what": "Gnaeus sails to Spain",
+          "facts": [
+            "gnaeus-sent-to-iberia"
+          ]
+        }
+      ]
+    }
+  ],
+  "introductions": [
+    {
+      "id": "hannibal",
+      "entity": "hannibal",
+      "episode": "der-schwur",
+      "keep": true,
+      "facts": [
+        "oath-at-the-altar",
+        "army-elects-hannibal"
+      ]
+    },
+    {
+      "id": "hamilcar",
+      "name": "Hamilcar",
+      "episode": "der-schwur",
+      "keep": true,
+      "facts": [],
+      "gap": "no entity and no fact naming Hamilcar as Hannibal's father (Polybius 1-2, 3.9-3.15)"
+    },
+    {
+      "id": "saguntum",
+      "entity": "saguntum",
+      "episode": "sagunt",
+      "keep": true,
+      "facts": [
+        "saguntum-besieged"
+      ]
+    },
+    {
+      "id": "publius-scipio",
+      "entity": "publius-scipio",
+      "episode": "ueber-die-alpen",
+      "keep": true,
+      "facts": [
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "gnaeus-scipio",
+      "entity": "gnaeus-scipio",
+      "episode": "ueber-die-alpen",
+      "keep": true,
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "gap": "a fact that Gnaeus is Publius's brother"
+    },
+    {
+      "id": "hanno",
+      "entity": "hanno",
+      "episode": "ueber-die-alpen",
+      "keep": false,
+      "facts": []
+    },
+    {
+      "id": "scipio-africanus",
+      "entity": "scipio-africanus",
+      "episode": "ticinus",
+      "keep": true,
+      "facts": [
+        "son-saves-father"
+      ],
+      "gap": "a fact linking the young Publius to the later Scipio"
+    },
+    {
+      "id": "sempronius",
+      "name": "Sempronius",
+      "episode": "trebia",
+      "keep": true,
+      "facts": [],
+      "gap": "Polybius 3.68-3.71 (in the library)"
+    },
+    {
+      "id": "flaminius",
+      "entity": "flaminius",
+      "episode": "trasimenischer-see",
+      "keep": true,
+      "facts": [
+        "trasimene-ambush"
+      ],
+      "gap": "a fact naming his office"
+    }
+  ],
+  "episodes": {
+    "der-schwur": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A boy of nine at an altar; then: who told us? Hannibal himself, decades later, to a king",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "Series name, Folge 1, the question",
+          "facts": []
+        },
+        {
+          "id": "series-opening",
+          "kind": "series-opening",
+          "minutes": 1.5,
+          "what": "Instead of a recap: the series question on the campaign map, two powers, one sea",
+          "facts": []
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "The army elects him, Carthage confirms; his first march goes against a city Rome calls its friend",
+          "facts": [
+            "army-elects-hannibal",
+            "saguntum-besieged"
+          ],
+          "gap": "Saguntum as Rome's friend (Polybius 3.21-3.30)"
+        }
+      ]
+    },
+    "sagunt": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "The army camped under the walls of Saguntum",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "The oath; the election in Iberia",
+          "facts": [
+            "oath-at-the-altar",
+            "army-elects-hannibal"
+          ],
+          "recalls": [
+            "der-schwur"
+          ]
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Saguntum falls in the eighth month; Roman envoys sail to Carthage",
+          "facts": [
+            "saguntum-taken-eighth-month",
+            "toga-peace-or-war"
+          ]
+        }
+      ]
+    },
+    "krieg-in-der-toga": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "The envoy and the folds of his toga: peace or war",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Saguntum taken after eight months",
+          "facts": [
+            "saguntum-taken-eighth-month"
+          ],
+          "recalls": [
+            "sagunt"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Setting out: the boy from the altar leads 90,000 foot north",
+          "facts": [
+            "oath-at-the-altar",
+            "army-at-the-ebro"
+          ],
+          "recalls": [
+            "der-schwur"
+          ]
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "Die Zahl schrumpft starts: 90,000 to 50,000; Hanno left north of the Ebro",
+          "facts": [
+            "army-at-the-ebro",
+            "army-over-the-pyrenees",
+            "hanno-rules-north-of-the-ebro"
+          ],
+          "arc": "die-zahl-schrumpft"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "50,000 foot and 9,000 horse, lightly equipped, march for the crossing of the Rhône",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        }
+      ]
+    },
+    "ueber-die-alpen": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "37 elephants, a guarded river, the Alps, a consul on the way",
+          "facts": [
+            "elephants-thirty-seven",
+            "fifteen-days-over-the-alps"
+          ],
+          "part": "einstieg"
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "Folge 4 · Über Rhône und Alpen, the question",
+          "facts": [],
+          "part": "vorspann",
+          "new_part": true
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1.25,
+          "what": "Campaign map 218: the oath; Saguntum and the toga; the banner from New Carthage over the Ebro and the Pyrenees, squares 90,000 to 50,000; dive at the Rhône",
+          "facts": [
+            "oath-at-the-altar",
+            "saguntum-taken-eighth-month",
+            "toga-peace-or-war",
+            "army-at-the-ebro",
+            "army-over-the-pyrenees"
+          ],
+          "part": "wie-er-herkam",
+          "new_part": true,
+          "recalls": [
+            "der-schwur",
+            "sagunt",
+            "krieg-in-der-toga"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Publius Scipio, consul: his banner at Pisa",
+          "facts": [
+            "scipio-consul"
+          ],
+          "part": "der-fluss",
+          "entity": "publius-scipio"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "The number to keep: 37, said again on the rafts",
+          "facts": [
+            "elephants-thirty-seven"
+          ],
+          "part": "elefanten-auf-floessen",
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Gnaeus introduced as the brother; two sea arrows part; 'drei Tage' becomes Scipio's label",
+          "facts": [
+            "scipio-three-days-late",
+            "gnaeus-sent-to-iberia"
+          ],
+          "part": "drei-tage-zu-spaet",
+          "entity": "gnaeus-scipio",
+          "arc": "der-konsul-der-zu-spaet-kam"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Squares 90,000 to 38,000 to 20,000: episodes 3 and 4 in one picture; the count is Hannibal's own, as the oath was",
+          "facts": [
+            "army-at-the-rhone",
+            "army-reaches-italy"
+          ],
+          "part": "was-uebrig-blieb",
+          "recalls": [
+            "krieg-in-der-toga",
+            "der-schwur"
+          ],
+          "arc": "hannibal-erzaehlt-selbst"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In the valley a Roman army is already waiting, under the consul who came three days too late",
+          "facts": [
+            "scipio-waits-on-the-po",
+            "livy-scipio-to-genua"
+          ],
+          "part": "was-uebrig-blieb"
+        }
+      ]
+    },
+    "ticinus": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "Two generals ride out to look, and meet",
+          "facts": [
+            "ticinus-cavalry-battle"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "20,000 foot and 6,000 horse left; the consul who came too late has the legions in the Po valley",
+          "facts": [
+            "army-reaches-italy",
+            "scipio-waits-on-the-po"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "A son plunges in to save his wounded father; who he becomes, said once as a promise",
+          "facts": [
+            "son-saves-father"
+          ],
+          "entity": "scipio-africanus",
+          "gap": "a fact naming him later"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "The consul is wounded and pulls back; a second Roman army is on its way",
+          "facts": [
+            "scipio-wounded-at-the-padus"
+          ],
+          "gap": "the second consular army (Polybius 3.68-3.71)"
+        }
+      ]
+    },
+    "trebia": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Mid-winter, snow, men wading breast-deep with empty stomachs",
+          "facts": [
+            "trebia-mid-winter"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "The cavalry fight, the wounded consul, the son",
+          "facts": [
+            "ticinus-cavalry-battle",
+            "scipio-wounded-at-the-padus",
+            "son-saves-father"
+          ],
+          "recalls": [
+            "ticinus"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Sempronius",
+          "facts": [],
+          "gap": "Polybius 3.68-3.71"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "An der Rhône waren es 37",
+          "facts": [
+            "elephants-thirty-seven",
+            "elephants-die-after-trebia"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ],
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Rain and snow: all the elephants but one die. Einer bleibt",
+          "facts": [
+            "elephants-die-after-trebia"
+          ]
+        }
+      ]
+    },
+    "trasimenischer-see": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Mist on a lake shore; enemies on the heights on every side",
+          "facts": [
+            "trasimene-ambush"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Trebia: 10,000 cut through to Placentia, the rest killed at the river; one elephant left",
+          "facts": [
+            "trebia-rout",
+            "elephants-die-after-trebia"
+          ],
+          "recalls": [
+            "trebia"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Through the marshes Hannibal rides the last elephant and loses an eye",
+          "facts": [
+            "hannibal-loses-an-eye"
+          ],
+          "recalls": [
+            "trebia",
+            "ueber-die-alpen"
+          ],
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Flaminius",
+          "facts": [
+            "trasimene-ambush"
+          ],
+          "entity": "flaminius"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "A praetor tells Rome: we were beaten in a great battle",
+          "facts": [
+            "praetor-great-battle"
+          ]
+        }
+      ]
+    }
+  },
+  "ideas": [
+    {
+      "id": "strength-squares-across-episodes",
+      "what": "Keep one strength column for Hannibal's army on the campaign map from episode 3 on, so each recap shows it at once",
+      "episodes": [
+        "krieg-in-der-toga",
+        "ueber-die-alpen",
+        "ticinus"
+      ],
+      "facts": [
+        "army-at-the-ebro",
+        "army-over-the-pyrenees",
+        "army-at-the-rhone",
+        "army-reaches-italy"
+      ],
+      "state": "open"
+    }
+  ],
+  "research": [
+    {
+      "id": "hamilcar",
+      "ask": "Hamilcar and the First Punic War",
+      "for": [
+        "der-schwur"
+      ],
+      "passage": "Polybius 1-2, 3.9-3.15"
+    },
+    {
+      "id": "saguntum-friend-of-rome",
+      "ask": "Saguntum as Rome's friend",
+      "for": [
+        "der-schwur",
+        "sagunt"
+      ],
+      "passage": "Polybius 3.21-3.30"
+    },
+    {
+      "id": "sempronius",
+      "ask": "Sempronius and the second consular army",
+      "for": [
+        "ticinus",
+        "trebia"
+      ],
+      "passage": "Polybius 3.68-3.71"
+    },
+    {
+      "id": "son-becomes-scipio",
+      "ask": "Who the son at the Ticinus becomes",
+      "for": [
+        "ticinus"
+      ]
+    },
+    {
+      "id": "entity-facts",
+      "ask": "Entity facts: Gnaeus as Publius's brother; Flaminius's office",
+      "for": [
+        "ueber-die-alpen",
+        "trasimenischer-see"
+      ]
+    }
+  ],
+  "replies": []
+}
