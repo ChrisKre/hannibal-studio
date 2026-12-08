@@ -208,6 +208,15 @@
       "width_km": 17
     },
     {
+      "at": "von-hinten +2",
+      "seconds": 1.8,
+      "look": [
+        -11900,
+        -41700
+      ],
+      "width_km": 9
+    },
+    {
       "at": "drueben",
       "seconds": 2,
       "look": {
@@ -1353,7 +1362,7 @@
         "volcae-hold-the-far-bank",
         "gauls-caught-from-behind"
       ],
-      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank.",
+      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten Hanno's counter fights their line from behind: the counter facing him cracks and dies, the other two crack and flee (a picture of the rout; no fact gives losses).",
       "keys": [
         {
           "at": "das-andere-ufer",
@@ -1389,8 +1398,8 @@
           ]
         },
         {
-          "at": "von-hinten +2.5",
-          "seconds": 4,
+          "at": "von-hinten +7",
+          "seconds": 2.5,
           "line": [
             {
               "place": "gallic-camp",
@@ -1457,7 +1466,7 @@
         "smoke-signal",
         "gauls-caught-from-behind"
       ],
-      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road.",
+      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten it runs from the camp into the Gauls' backs, beside the middle of their line (the place is the picture's; the fact says only 'from behind').",
       "keys": [
         {
           "at": "hanno",
@@ -1598,6 +1607,20 @@
                 0
               ]
             }
+          ]
+        },
+        {
+          "at": "von-hinten +1.8",
+          "seconds": 2,
+          "line": [
+            [
+              -11850,
+              -41620
+            ],
+            [
+              -11850,
+              -41620
+            ]
           ]
         }
       ],
@@ -1926,6 +1949,21 @@
       "from": "ueberfahrt.end",
       "to": "die-elefanten.end",
       "why": "After the crossing close up (rhone-uebergang-nah), to the end."
+    }
+  ],
+  "fights": [
+    {
+      "a": "hanno",
+      "b": "gallier",
+      "from": "von-hinten +2.5",
+      "to": "von-hinten +7.2",
+      "loser": "gallier",
+      "dies": [
+        1
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
     }
   ]
 }

@@ -135,6 +135,12 @@ Decided: one material for all of them, between parchment and papyrus (lighter th
 
 The owner liked every effect in the catalogue of the [design page](design/painted-look-and-effects.md#effects). Which a video uses, how long each may last and what a picture may show beyond its fact are open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). Two rules stand already: every beat names something visible that happens, and an effect is a claim that needs its fact or a mark.
 
+### Fights (decided 8 Dec)
+
+- **Contact:** the two bodies' counters close until their faces press together, then rub slowly: a slide along the line where they meet about every five seconds, a push about every three, a slight turn. The loser's counter darkens, cracks spread in from the blow's edge and branch, corners chip to bare wood; at the moment it dies it fades to nothing over 0.9 s, and stays gone. A loser's counter that lives (it flees) keeps half its cracks. The winner does not crack. The scene must bring the bodies within three counters of each other: the rub does not carry them across the map. Slow: a fight runs for as long as the voice explains it.
+- **Distance:** a volley of arrows (a few drawn for many) arcs high from the shooters onto their target, each with its shadow on the ground below it, and stays stuck slanting in the ground for 2.5 s.
+- Canvases: `npm run elements -- canvas fight volley`.
+
 ## Realms on the campaign map
 
 Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#211](https://github.com/ChrisKre/hannibal-studio/issues/211)): **Gilded**. Ruled ground is a raised plate in the side's colour, laid on the ground's light and shade, with a soft drop shadow, a darker band inside the edge and a gold edge (#e0b956 to #f0c95e). The land border is solid where a fact fixes it, dashed for a reading, dotted where disputed. Allies are hatched in a lighter shade of the patron's colour. Realm names are gold Cinzel set into the plate. Under the plates: antique evening light, a teal sea, relief about twice the film's, woods as they are.

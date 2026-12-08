@@ -500,7 +500,9 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
       const small = k.kind === "boats" || k.kind === "horses" || k.kind === "ships" ? 0.72 : 1;
       // The catalogue element picks the sign where it says more than the old kind did (#182).
       const sign: Sign = k.element === "counter.horse" ? "horse" : k.element === "counter.foot" ? "foot" : what.sign;
-      counter(ctx, x, y, counterSize(view.mpu, column) * small * u * (1 - 0.45 * k.falling), side, sign, pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
+      const size = counterSize(view.mpu, column) * small * u * (1 - 0.45 * k.falling);
+      const [rx, ry, turn] = rub(k, x, y, size, m.t, P);
+      counter(ctx, x + rx, y + ry, size, side, sign, pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4 + turn, seed: k.index + 1, crack: k.crack ?? 0 });
     } else if (k.kind === "fire") {
       const flicker = 0.78 + 0.22 * Math.sin(m.t * 9.1 + k.index * 1.7) * Math.sin(m.t * 5.3 + k.index * 0.9);
       const r = (pt ? 13 : 6) * u;
@@ -605,6 +607,9 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     }
   }
 
+  // Volleys: each arrow arcs through the air, its shadow on the ground below it, and stays stuck a moment.
+  for (const sh of m.shots ?? []) drawShot(ctx, P.x(sh.from[0]), P.y(sh.from[1]), P.x(sh.to[0]), P.y(sh.to[1]), sh.u, sh.stuck, sh.seed, u);
+
   // Words on screen: only what the eye needs (docs/storytelling.md).
   for (const tx of m.texts) {
     if (pt) {
@@ -636,3 +641,85 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
 
 /** The snow spot of a scene, for building its sheet. */
 export const snowSpot = (scene: Scene): [number, number] => (scene.file.snow ? place(scene.route, scene.file.snow.around, scene.named) : [0, 0]);
+
+/**
+ * A counter in a fight (storyboard v5): it closes on its foe until the two faces touch, then the two rub slowly against
+ * each other, sliding along the line where they meet and pushing back and forth. In layout units, so it reads the same
+ * at any width. Returns the offset from where the counter stands and a small turn.
+ */
+export function rub(k: { foe?: [number, number]; engage?: number; index: number }, x: number, y: number, size: number, t: number, P: { x: (m: number) => number; y: (m: number) => number }): [number, number, number] {
+  if (!k.foe || !k.engage) return [0, 0, 0];
+  const [fx, fy] = [P.x(k.foe[0]), P.y(k.foe[1])];
+  const D = Math.hypot(fx - x, fy - y);
+  if (D < 1e-6) return [0, 0, 0];
+  const [dx, dy] = [(fx - x) / D, (fy - y) / D];
+  // Faces touch a little inside each other: the counters press, they do not merely meet. A foe farther off than three
+  // counters is only leant towards: the scene must bring the bodies together, the rub does not carry them.
+  const close = (D <= size * 3 ? Math.max(0, (D - size * 0.9) / 2) : size * 0.3) * k.engage;
+  // Slow: one push about every three seconds, one slide every five.
+  const push = Math.sin(t * 2.1 + k.index * 0.9) * 0.07 * size * k.engage;
+  const slide = Math.sin(t * 1.25) * 0.14 * size * k.engage;
+  const turn = Math.sin(t * 1.7 + k.index) * 0.05 * k.engage;
+  return [dx * (close + push) - dy * slide, dy * (close + push) + dx * slide, turn];
+}
+
+/** One arrow of a volley: in flight, lifted off its ground shadow by a high arc; then stuck slanting in the ground. */
+export function drawShot(ctx: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, f: number, stuck: number, seed: number, u: number): void {
+  const len = 11 * u;
+  const dist = Math.hypot(x1 - x0, y1 - y0);
+  const arc = Math.min(160 * u, dist * 0.45);
+  const at = (q: number): [number, number, number] => [x0 + (x1 - x0) * q, y0 + (y1 - y0) * q, 4 * arc * q * (1 - q)];
+  ctx.save();
+  ctx.lineCap = "round";
+  if (f < 1) {
+    const [gx, gy, lift] = at(f);
+    const [hx, hy, hl] = at(Math.min(1, f + 0.02));
+    const ang = Math.atan2(hy - hl - (gy - lift), hx - gx);
+    const [dx, dy] = [Math.cos(ang), Math.sin(ang)];
+    const g = Math.atan2(y1 - y0, x1 - x0);
+    // The shadow on the ground, faint and blurred by height.
+    ctx.strokeStyle = `rgba(20, 14, 6, ${(0.3 * (1 - lift / (arc + 1) * 0.6)).toFixed(3)})`;
+    ctx.lineWidth = 1.6 * u;
+    ctx.beginPath();
+    ctx.moveTo(gx - Math.cos(g) * len, gy - Math.sin(g) * len);
+    ctx.lineTo(gx, gy);
+    ctx.stroke();
+    const [x, y] = [gx, gy - lift];
+    ctx.strokeStyle = "rgba(28, 20, 10, 0.95)";
+    ctx.lineWidth = 1.6 * u;
+    ctx.beginPath();
+    ctx.moveTo(x - dx * len, y - dy * len);
+    ctx.lineTo(x, y);
+    ctx.stroke();
+    // Fletching, pale.
+    ctx.strokeStyle = "rgba(250, 244, 226, 0.85)";
+    ctx.lineWidth = 1.1 * u;
+    const [ex, ey] = [x - dx * len, y - dy * len];
+    for (const s of [-1, 1]) {
+      ctx.beginPath();
+      ctx.moveTo(ex, ey);
+      ctx.lineTo(ex - dx * 3 * u - dy * s * 2.2 * u, ey - dy * 3 * u + dx * s * 2.2 * u);
+      ctx.stroke();
+    }
+  } else {
+    const alpha = Math.max(0, 1 - stuck / 2.5);
+    if (alpha > 0.01) {
+      // Stuck: a short shaft slanting back the way it came, its shadow on the ground.
+      const g = Math.atan2(y1 - y0, x1 - x0) + Math.PI + (((seed * 0.618) % 1) - 0.5) * 0.5;
+      const l = 6 * u;
+      ctx.strokeStyle = `rgba(20, 14, 6, ${(0.3 * alpha).toFixed(3)})`;
+      ctx.lineWidth = 1.4 * u;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x1 + Math.cos(g) * l * 1.3 + 2 * u, y1 + Math.sin(g) * l * 0.6 + 1.5 * u);
+      ctx.stroke();
+      ctx.strokeStyle = `rgba(28, 20, 10, ${(0.95 * alpha).toFixed(3)})`;
+      ctx.lineWidth = 1.5 * u;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x1 + Math.cos(g) * l, y1 + Math.sin(g) * l - l * 0.7);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}

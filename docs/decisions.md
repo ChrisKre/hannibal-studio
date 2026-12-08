@@ -2,6 +2,13 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: how armies fight on screen
+
+| Decision | Why |
+|---|---|
+| **Contact fight: the counters rub, the loser cracks and fades** (owner, 8 Dec, Scene thread, with four reference pictures in project files `references/fighting/`, after the two mocks of storyboard v4). The two sides' counters close until their faces touch and rub slowly against each other; the losing counter.foot, counter.horse or counter.column cracks more and more and fades to nothing at the moment it dies. The fight is slow: the voice explains while it runs (20-minute episodes). Scene field `fights`; element `fight` | The owner's words: "the adverse troop elements rub against each other, the losing counter gets cracks over time and then fades to transparent at the moment of death. The fighting is slow" |
+| **Fighting at a distance: arrows** in volleys from one body onto another (bow and arrow). Scene field `volleys`; element `volley`. Like every effect a claim: a volley names its facts or says in `assume` why it is shown | The owner: "Arrows for distance fighting (bow and arrow)" |
+
 ## 8 December 2026: one empire, one colour
 
 | Decision | Why |

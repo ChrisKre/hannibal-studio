@@ -2,7 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang",
   "episode": "ueber-die-alpen",
-  "version": 4,
+  "version": 5,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -27,6 +27,10 @@
       "version": 4,
       "what": "The owner's v3 feedback (8 Dec, in the thread; his page comments did not reach the store, fixed in PR 225). One empire, one colour: Carthage's realm plates on the campaign map are now its dark green, like its counters, and the column takes the same green; a check keeps map and scene in step. Ships on water, troops on land: a new check follows every mark every 0.1 s against the water as the picture draws it. Every boat, raft and swimming horse now sits on the drawn Rhône (at 12-20 km the river is drawn about 130 m wide, so the crossing itself is hardly visible there: the zoom to the close stage comes next), Rome's ships lie on the open sea off the delta (rom: camera a little further south), the fleet on the campaign map goes round the islands east of Massalia, Hanno marches round the river's bends. Carthage's troops in rom stand on the west bank 3 km from the reckoned crossing, on both maps, as the sources' order has it: Scipio lands while Hannibal is still at the river. The zoom: ueberfahrt cuts 2.5 s in to a third scene on the close Rhône stage (rhone-uebergang-nah, 20 m cells, real banks), where three larger boats upstream, six canoes in their lee and four swimming horses cross straight over while the Volcae come down to the water; every mark placed by code from the river's real banks and checked on water. Not yet: the river highlight, the fight.",
       "answers": []
+    },
+    {
+      "version": 5,
+      "what": "The owner's fight look (8 Dec, with four reference pictures): in von-hinten Hanno's counter runs from the burning camp into the Gauls' backs; the two counters press together and rub slowly, the Gallic counter facing him cracks and fades the moment it dies, the other two keep their cracks and flee east. New elements fight and volley (arrows for fighting at a distance) with canvases on the Elements page; no source names bows at the Rhône, so no volley in this storyboard."
     }
   ],
   "approved": null,
@@ -1107,13 +1111,13 @@
       "id": "von-hinten",
       "made_from": "88c445e76d55",
       "stage": "rhone",
-      "still": 119,
+      "still": 119.5,
       "camera": {
         "start": "The crossing, 13 km",
-        "end": "Crossing and camp, 17 km",
-        "why": "Reveal the camp behind the line as it burns"
+        "end": "Closing on the fight, 9 km",
+        "why": "Reveal the burning camp, then come close enough to see the counters rub and crack"
       },
-      "happens": "Hanno's counter strikes the camp (one sign, shown only now) (a flash, then fire); the Gallic line breaks and fades away eastward as the first boats touch the east bank.",
+      "happens": "Hanno's counter strikes the camp (one sign, shown only now) (a flash, then fire), then runs into the Gauls' backs: the two counters press together and rub slowly; the Gallic counter facing him cracks and fades the moment it dies; the other two, cracked, break and flee eastward as the first boats touch the east bank.",
       "layers": [
         "ground",
         "rivers",
@@ -1130,9 +1134,10 @@
           "side": "carthage",
           "for": "hanno",
           "do": [
-            "move"
+            "move",
+            "fight"
           ],
-          "where": "Strikes the Gauls' camp behind their line",
+          "where": "Strikes the Gauls' camp, then their line from behind, beside its middle (the place is the picture's)",
           "place": {
             "at": "gallic-camp",
             "shift": {
@@ -1203,10 +1208,13 @@
           "side": "gauls",
           "for": "volcae",
           "do": [
+            "fight",
+            "crack",
+            "die",
             "rout",
             "fade"
           ],
-          "where": "Breaks from the water's edge and flees away from the river, eastward (the direction is invented)",
+          "where": "Caught from behind at the water's edge: the counter facing Hanno cracks and dies, the other two crack and flee eastward (the direction and the broken counter are invented; no fact gives losses)",
           "place": {
             "at": "crossing",
             "side": "east-bank",
@@ -1246,7 +1254,8 @@
       },
       "effects": [
         "flash",
-        "fire (embers, where a beat names fire)"
+        "fire (embers, where a beat names fire)",
+        "fight (contact: rub, crack, fade)"
       ],
       "words": [
         "Caption: 'Polybius: Lager in Brand · Livius: Lager erobert'"
@@ -1263,9 +1272,14 @@
           "element": "Which way they flee",
           "tag": "invented",
           "why": "Not told; drawn away from the river"
+        },
+        {
+          "element": "One of three Gallic counters breaks in the fight",
+          "tag": "invented",
+          "why": "A picture of the rout; the sources give no losses"
         }
       ],
-      "changed_in": 4
+      "changed_in": 5
     },
     {
       "id": "drueben",

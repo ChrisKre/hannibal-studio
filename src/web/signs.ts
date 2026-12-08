@@ -13,6 +13,7 @@ import { hash } from "./painted.ts";
 import type { CounterStyle, Side, Theme } from "./theme.ts";
 
 type Ctx = CanvasRenderingContext2D;
+type Pair = [number, number];
 
 /** The sign on a counter. Crossed diagonals: foot. One diagonal: horse, also the marching column. Bow: archers. */
 /** Boat and elephant: proposals of the Rhône pilot's storyboard (content/briefs/rhone-uebergang.json), not yet in docs/style.md. */
@@ -115,6 +116,95 @@ export interface CounterOpts {
   turn?: number;
   /** Which block of wood: changes grain and wear, nothing else. */
   seed?: number;
+  /** Cracks, 0 none to 1 broken through (a fight's loser, storyboard v5). */
+  crack?: number;
+}
+
+/**
+ * Cracks in a counter's face, drawn in its own frame (centre 0,0, `s` across): split lines run in from a blow at one
+ * edge and branch as `amount` grows; past half, corners chip off and the paint darkens. The same seed cracks the same.
+ */
+export function cracks(ctx: Ctx, s: number, seed: number, amount: number): void {
+  if (amount <= 0.001) return;
+  const h = s / 2;
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(-h, -h, s, s);
+  ctx.clip();
+  ctx.globalCompositeOperation = "multiply";
+  ctx.fillStyle = `rgba(80, 70, 60, ${(0.45 * amount).toFixed(3)})`;
+  ctx.fillRect(-h, -h, s, s);
+  ctx.globalCompositeOperation = "source-over";
+  // Where the blow landed: a point on one edge.
+  const edge = Math.floor(R(seed, 200) * 4);
+  const along = (R(seed, 201) - 0.5) * s * 0.7;
+  const hit: Pair = edge === 0 ? [along, -h] : edge === 1 ? [h, along] : edge === 2 ? [along, h] : [-h, along];
+  const into = Math.atan2(-hit[1], -hit[0]);
+  const lines = 4;
+  for (let c = 0; c < lines; c++) {
+    // Each crack starts later than the one before and grows across the face.
+    const grow = Math.max(0, Math.min(1, (amount - c * 0.16) / 0.5));
+    if (grow <= 0) continue;
+    const ang = into + (R(seed, 210 + c) - 0.5) * 1.6;
+    const len = s * (0.55 + 0.6 * R(seed, 220 + c)) * grow;
+    const pts: Pair[] = [hit];
+    const steps = 6;
+    for (let i = 1; i <= steps; i++) {
+      const [px, py] = pts[i - 1]!;
+      const a = ang + (R(seed, 230 + c * 10 + i) - 0.5) * 0.9;
+      pts.push([px + (Math.cos(a) * len) / steps, py + (Math.sin(a) * len) / steps]);
+    }
+    const path = () => {
+      ctx.beginPath();
+      pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+    };
+    ctx.lineJoin = "round";
+    ctx.lineCap = "round";
+    // A pale lip beside the dark split, so it reads as cut into the wood.
+    ctx.save();
+    ctx.translate(s * 0.012, s * 0.012);
+    ctx.strokeStyle = "rgba(255, 238, 205, 0.5)";
+    ctx.lineWidth = s * (0.02 + 0.02 * amount);
+    path();
+    ctx.stroke();
+    ctx.restore();
+    ctx.strokeStyle = "rgba(14, 9, 4, 0.92)";
+    ctx.lineWidth = s * (0.025 + 0.035 * amount);
+    path();
+    ctx.stroke();
+    // A branch off the middle once the crack is long.
+    if (grow > 0.6) {
+      const [bx, by] = pts[3]!;
+      const a = ang + (R(seed, 250 + c) > 0.5 ? 1 : -1) * (0.6 + 0.5 * R(seed, 260 + c));
+      const l = len * 0.35 * (grow - 0.6) / 0.4;
+      ctx.lineWidth = s * 0.022;
+      ctx.beginPath();
+      ctx.moveTo(bx, by);
+      ctx.lineTo(bx + Math.cos(a) * l, by + Math.sin(a) * l);
+      ctx.stroke();
+    }
+  }
+  // Chips: corners broken off, showing the raw wood underneath.
+  if (amount > 0.5) {
+    const k = (amount - 0.5) / 0.5;
+    [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([sx, sy], i) => {
+      if (R(seed, 270 + i) < 0.45) return;
+      const c = s * (0.1 + 0.14 * R(seed, 280 + i)) * k;
+      const [cx, cy] = [sx! * h, sy! * h];
+      ctx.fillStyle = "rgba(120, 86, 52, 0.95)";
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(cx - sx! * c, cy);
+      ctx.lineTo(cx - sx! * c * 0.4, cy - sy! * c * 0.5);
+      ctx.lineTo(cx, cy - sy! * c);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "rgba(20, 10, 4, 0.7)";
+      ctx.lineWidth = s * 0.015;
+      ctx.stroke();
+    });
+  }
+  ctx.restore();
 }
 
 /**
@@ -163,6 +253,7 @@ export function counter(ctx: Ctx, x: number, y: number, s: number, side: Side, k
     ctx.strokeStyle = "rgba(20, 10, 4, 0.75)";
     ctx.lineWidth = s * 0.025;
     ctx.strokeRect(-h, -h, s, s);
+    cracks(ctx, s, seed, o.crack ?? 0);
     ctx.restore();
     return;
   }
@@ -221,6 +312,7 @@ export function counter(ctx: Ctx, x: number, y: number, s: number, side: Side, k
   ctx.strokeStyle = "rgba(30, 16, 6, 0.8)";
   ctx.lineWidth = s * 0.025;
   ctx.strokeRect(-h - e, -h - e, s + 2 * e, s + 2 * e);
+  cracks(ctx, s, seed, o.crack ?? 0);
   ctx.restore();
 }
 
