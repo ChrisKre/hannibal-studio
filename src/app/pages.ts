@@ -17,6 +17,7 @@ import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
 import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
+import { placeBrief } from "../scene/placement.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { beatTimes, type Group, KIND_ELEMENT, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
@@ -102,7 +103,7 @@ export interface BoardView extends Omit<Brief, "beats"> {
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
-  beats: (BriefBeat & { text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
+  beats: (BriefBeat & { overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
 }
 export interface PagesData {
   built: string;
@@ -243,7 +244,16 @@ export function boardsOf(root: string, episode: string): BoardView[] {
     const script = JSON.parse(readFileSync(join(root, "content", "scripts", `${b.script}.json`), "utf8")) as Script;
     const sceneFile = b.scene ? join(root, "content", "scenes", `${b.scene}.json`) : "";
     const times = sceneFile && existsSync(sceneFile) ? beatTimes(script as SceneScript, (JSON.parse(readFileSync(sceneFile, "utf8")) as SceneFile).timing) : [];
+    // Where each placed cast entry falls in the card's still (#187), when the stage is built here; the page draws it
+    // over the still on request.
+    let placed: ReturnType<typeof placeBrief> = [];
+    try {
+      placed = placeBrief(root, b as Parameters<typeof placeBrief>[1]);
+    } catch {
+      placed = [];
+    }
     const beats = b.beats.map((x) => {
+      const pb = placed.find((y) => y.beat === x.id);
       const sb = script.beats.find((y) => y.id === x.id);
       const has = b.scene && x.still !== undefined && existsSync(renderOf(root, b.scene, x.still));
       const t = times.find((y) => y.id === x.id);
@@ -251,6 +261,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
         ...x, text: sb?.text ?? "", cast_state: !x.cast_approved || !x.cast ? "none" : castHash(x.cast) === x.cast_approved.hash ? "approved" : "changed", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
         prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
         span: t ? [t.start, t.end] as [number, number] : null,
+        ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems })) } : {}),
       };
     });
     return [{ ...b, id: f.replace(/\.json$/, ""), beats }];

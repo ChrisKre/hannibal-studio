@@ -107,7 +107,7 @@ export function castProblems(b: Brief, fact: (id: string) => boolean = () => tru
       if (!c.where?.trim()) err(`${w}: say in "where" where it is, in words`);
       if (c.place) {
         if (!c.place.at?.trim()) err(`${w}: a placement needs an anchor ("at")`);
-        if (c.place.side && !["east-bank", "west-bank", "on-water"].includes(c.place.side)) err(`${w}: no side "${c.place.side}" (east-bank, west-bank, on-water)`);
+        if (c.place.side && !["east-bank", "west-bank", "on-water", "at-sea"].includes(c.place.side)) err(`${w}: no side "${c.place.side}" (east-bank, west-bank, on-water, at-sea)`);
         if (c.place.shift && !c.place.shift.why?.trim()) err(`${w}: a shift in metres needs a reason`);
         if (c.place.line && (!Number.isInteger(c.place.line.n) || c.place.line.n < 1 || !(c.place.line.spacing_m > 0))) err(`${w}: a line needs a whole n and a spacing in metres`);
       }

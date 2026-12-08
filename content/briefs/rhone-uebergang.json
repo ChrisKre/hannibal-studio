@@ -153,17 +153,12 @@
      "where": "Along today's coast from the east, to the drawn mouth of the Rhône near Massalia",
      "place": {
       "at": "river:0",
-      "shift": {
-       "m": [
-        0,
-        -4000
-       ],
-       "why": "off the mouth at sea: the fleet comes by sea"
-      },
+      "side": "at-sea",
+      "inland_m": 3000,
       "line": {
        "n": 5,
        "along": "river",
-       "spacing_m": 900
+       "spacing_m": 500
       }
      },
      "facts": [
@@ -819,7 +814,7 @@
      "place": {
       "at": "crossing",
       "side": "on-water",
-      "up_km": 0.4,
+      "up_km": 1.4,
       "line": {
        "n": 3,
        "along": "river",
@@ -904,7 +899,7 @@
      "place": {
       "at": "crossing",
       "side": "on-water",
-      "up_km": 0.4,
+      "up_km": 1.4,
       "line": {
        "n": 3,
        "along": "river",
@@ -949,7 +944,7 @@
      "place": {
       "at": "crossing",
       "side": "on-water",
-      "up_km": -0.3,
+      "up_km": -1.4,
       "line": {
        "n": 4,
        "along": "river",
