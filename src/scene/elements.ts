@@ -8,8 +8,9 @@
  */
 
 export type Family = "counter" | "prop" | "standard" | "sign" | "line" | "effect" | "word" | "light";
-/** `approved` only by the owner, on the element's canvas; a film needs every element approved. */
-export type Status = "proposal" | "draft" | "approved" | "parked";
+/** Where the look stands in the code. Approval is not a status: the owner releases an element by its canvas
+ * (`npm run release`, src/scene/release.ts), and the release lapses when the canvas changes. */
+export type Status = "proposal" | "draft" | "parked";
 
 export interface Param {
   name: string;
@@ -92,6 +93,6 @@ export function elementsCommand(args: string[]): number {
   const line = (r: string[]) => r.map((c, i) => (i === 8 ? c : c.padEnd(w[i]!))).join("  ");
   console.log(line(head));
   for (const r of rows) console.log(line(r));
-  console.log(`\n${ELEMENTS.length} elements. Sides: ${SIDES.join(", ")}. Only approved elements go into a film; approval is the owner's, on the element's canvas.`);
+  console.log(`\n${ELEMENTS.length} elements. Sides: ${SIDES.join(", ")}. Only released elements go into a film: the owner releases one by its canvas (npm run release), and the release lapses when the canvas changes.`);
   return 0;
 }

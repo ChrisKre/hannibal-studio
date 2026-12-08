@@ -7,12 +7,14 @@
  * `npm run elements -- canvas [ID…]` draws them into renders/elements/ID/ (far.png, middle.png, close.png) and prints
  * each picture's hash; the Episode pages show them on the Elements page.
  */
-import { copyFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import { ELEMENTS, type Element, SIDES } from "./elements.ts";
 import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
+import { recordCanvases } from "./release.ts";
 
 /** The patch: open ground east of the Rhône crossing, on a built stage, away from the river and the coast. */
 export const CANVAS_STAGE = "rhone";
@@ -119,6 +121,7 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
     return 1;
   }
   const content = mkdtempSync(join(tmpdir(), "studio-canvas-"));
+  const drawn: Record<string, Record<string, string>> = {};
   try {
     mkdirSync(join(content, "scenes"));
     mkdirSync(join(content, "scripts"));
@@ -141,9 +144,13 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
         const line = lines.find((l) => l.includes(`-${z.t.toFixed(3).replace(".", "s")}.png`));
         if (!line) throw new Error(`${e.id}: no picture for ${z.zoom}`);
         copyFileSync(join(tmpOut, line.split(" ")[0]!), join(out, `${z.zoom}.png`));
+        (drawn[e.id] ??= {})[z.zoom] = createHash("sha256").update(readFileSync(join(out, `${z.zoom}.png`))).digest("hex");
         console.log(`renders/elements/${e.id}/${z.zoom}.png ${line.split(" ")[1]}${i === 0 ? `  (v${e.version}, ${e.status})` : ""}`);
       }
     }
+    // The pictures' hashes go into git (content/elements/canvases.json): a release names them (#184).
+    recordCanvases(root, drawn);
+    console.log(`content/elements/canvases.json: ${Object.keys(drawn).length} elements recorded`);
   } finally {
     rmSync(content, { recursive: true, force: true });
   }

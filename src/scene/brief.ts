@@ -5,6 +5,7 @@
  */
 import { createHash } from "node:crypto";
 import { ELEMENTS, SIDES } from "./elements.ts";
+import type { Placement } from "./placement.ts";
 
 export interface BriefSource {
   element: string;
@@ -52,6 +53,8 @@ export interface CastEntry {
   do: string[];
   /** Where, in words: a named place, a bank, a relation to another entry ("downstream of boote"). The code turns it into coordinates later (#178). */
   where: string;
+  /** The same place in words the code reads (#187): an anchor and relations, resolved on the stage by `npm run place`. */
+  place?: Placement;
   facts?: string[];
   /** Without facts: `reckoned`, `assumed` or `invented`, and why. */
   tag?: "reckoned" | "assumed" | "invented";
@@ -102,6 +105,12 @@ export function castProblems(b: Brief, fact: (id: string) => boolean = () => tru
         else if (p.values && !p.values.includes(String(v))) err(`${w}: ${k} "${v}" is not one of ${p.values.join(", ")}`);
       }
       if (!c.where?.trim()) err(`${w}: say in "where" where it is, in words`);
+      if (c.place) {
+        if (!c.place.at?.trim()) err(`${w}: a placement needs an anchor ("at")`);
+        if (c.place.side && !["east-bank", "west-bank", "on-water"].includes(c.place.side)) err(`${w}: no side "${c.place.side}" (east-bank, west-bank, on-water)`);
+        if (c.place.shift && !c.place.shift.why?.trim()) err(`${w}: a shift in metres needs a reason`);
+        if (c.place.line && (!Number.isInteger(c.place.line.n) || c.place.line.n < 1 || !(c.place.line.spacing_m > 0))) err(`${w}: a line needs a whole n and a spacing in metres`);
+      }
       if (c.facts?.length) for (const f of c.facts) { if (!fact(f)) err(`${w}: no fact "${f}"`); }
       else if (!c.tag || !["reckoned", "assumed", "invented"].includes(c.tag) || !c.why?.trim()) err(`${w}: name the facts it rests on, or tag it reckoned, assumed or invented and say why`);
     }

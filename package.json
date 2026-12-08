@@ -28,6 +28,8 @@
     "scene": "node src/cli/studio.ts scene",
     "preview": "node src/cli/studio.ts preview",
     "pages": "node src/cli/studio.ts pages",
+    "release": "node src/cli/studio.ts release",
+    "place": "node src/cli/studio.ts place",
     "elements": "node src/cli/studio.ts elements",
     "storyboard": "node src/cli/studio.ts storyboard"
   },

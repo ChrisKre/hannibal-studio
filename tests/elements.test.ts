@@ -91,3 +91,72 @@ test("Canvases: every element but those marked has a scene that resolves, with e
     }
   }
 });
+
+test("Release: an element is released while its release names its version and its pictures; any change lapses it", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, rmSync } = await import("node:fs");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const { picturesHash, readCanvases, recordCanvases, releaseProblems, releaseState } = await import("../src/scene/release.ts");
+  const root = mkdtempSync(join(tmpdir(), "studio-release-"));
+  try {
+    const boat = ELEMENTS.find((e) => e.id === "boat")!;
+    recordCanvases(root, { boat: { far: "a1", middle: "b2", close: "c3" } }, "2026-12-08T12:00:00Z");
+    const c = readCanvases(root);
+    assert.equal(c.elements.boat!.hash, picturesHash({ close: "c3", far: "a1", middle: "b2" }), "the hash does not depend on the order");
+    assert.equal(releaseState("boat", c, []).state, "unreleased");
+    const r = { element: "boat", version: boat.version, hash: c.elements.boat!.hash, at: "2026-12-08T12:05:00Z" };
+    assert.equal(releaseState("boat", c, [r]).state, "released");
+    // One picture changes: the release lapses.
+    recordCanvases(root, { boat: { far: "a1", middle: "b2", close: "XX" } });
+    assert.match(releaseState("boat", readCanvases(root), [r]).why, /canvas changed since the owner released it on 2026-12-08/);
+    assert.equal(releaseState("boat", readCanvases(root), [{ ...r, version: boat.version + 1 }]).state, "lapsed");
+    // The check names the lapsed release and a film that uses an unreleased element; a draft scene may.
+    mkdirSync(join(root, "content", "releases"), { recursive: true });
+    writeFileSync(join(root, "content", "releases", "boat.json"), JSON.stringify(r));
+    mkdirSync(join(root, "content", "scenes"), { recursive: true });
+    writeFileSync(join(root, "content", "scenes", "film.json"), JSON.stringify({ groups: [{ element: "boat" }, { kind: "fire" }] }));
+    writeFileSync(join(root, "content", "scenes", "draft.json"), JSON.stringify({ status: "draft", groups: [{ element: "ship" }] }));
+    const texts = releaseProblems(root).map((x) => `${x.where}: ${x.text}`);
+    assert.ok(texts.some((t) => /^releases\/boat: lapsed: its canvas changed/.test(t)), texts.join("\n"));
+    assert.ok(texts.some((t) => t === 'scenes/film: a film uses "boat", which the owner has not released'), texts.join("\n"));
+    assert.ok(texts.some((t) => t === 'scenes/film: a film uses "fire", which the owner has not released'), texts.join("\n"));
+    assert.ok(!texts.some((t) => t.includes("ship")), "a draft may use unreleased elements");
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test("Release: only the owner writes releases; the guard refuses edits and commands that reach for them", async () => {
+  const { refuseCommand, refuseEdit } = await import("../src/check/guard.ts");
+  assert.match(refuseEdit("content/releases/boat.json", undefined, "{}")!, /Only `npm run release` writes there/);
+  const cmd = ["npm", "run", "release", "--", "boat"].join(" ");
+  assert.match(refuseCommand(cmd)!, /the owner's command/);
+  assert.match(refuseCommand(["echo {} >", "content/releases/boat.json"].join(" "))!, /belongs to the owner/);
+  assert.equal(refuseCommand("npm run elements -- canvas boat"), undefined);
+});
+
+test("Placement in words: anchors and relations resolve on invented ground; the ground says what stands wrong", async () => {
+  const { groundProblems, resolvePlacement } = await import("../src/scene/placement.ts");
+  // A straight river flowing south along x = 0, 200 m wide, drawn from the sea (y = 0) 20 km north.
+  const g = {
+    named: { crossing: [30, 5000] as [number, number] },
+    stem: Array.from({ length: 21 }, (_, i) => ({ x: 0, y: i * 1000, from: i * 1000 })),
+    water: (x: number, y: number) => Math.abs(x) < 100 && y >= 0,
+    cell: 20,
+  };
+  const east = resolvePlacement(g, { at: "crossing", side: "east-bank", inland_m: 300 });
+  assert.ok(Math.abs(east.points[0]![0] - 400) <= 10 && east.points[0]![1] === 5000, `east bank: ${east.points[0]}`);
+  assert.ok(resolvePlacement(g, { at: "crossing", side: "west-bank" }).points[0]![0] < -350);
+  assert.deepEqual(resolvePlacement(g, { at: "river:12", side: "on-water" }).points, [[0, 12000]]);
+  const up = resolvePlacement(g, { at: "crossing", side: "on-water", up_km: 2, line: { n: 3, along: "river", spacing_m: 100 } });
+  assert.deepEqual(up.points, [[0, 6900], [0, 7000], [0, 7100]]);
+  assert.match(up.steps.join("; "), /2 km upstream; on the water; a line of 3, 100 m apart, along the river/);
+  assert.deepEqual(resolvePlacement(g, { at: "crossing", shift: { m: [50, -50], why: "clear of the label" } }).points, [[80, 4950]]);
+  assert.throws(() => resolvePlacement(g, { at: "crossing", shift: { m: [50, 0], why: "" } }), /needs a reason/);
+  assert.throws(() => resolvePlacement(g, { at: "ford" }), /no anchor "ford"/);
+  assert.throws(() => resolvePlacement(g, { at: "river:25" }), /20.0 km long; 25.0 km lies beyond it/);
+  // A boat on land and a counter in the water are named; a counter that crosses may stand on the water.
+  assert.deepEqual(groundProblems(g, "boat", [[0, 3000], [500, 3000]]), ["point 2 (500, 3000) is on land, but a boat floats"]);
+  assert.equal(groundProblems(g, "counter.foot", [[0, 3000]]).length, 1);
+  assert.equal(groundProblems(g, "counter.foot", [[0, 3000]], ["cross"]).length, 0);
+});

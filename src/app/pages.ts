@@ -17,6 +17,7 @@ import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
 import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
+import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { beatTimes, type Group, KIND_ELEMENT, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
 
@@ -261,6 +262,8 @@ export interface ElementView extends Element {
   used: { scenes: string[]; briefs: string[] };
   canvas: { zoom: string; file: string }[];
   no_canvas?: string;
+  /** The owner's release of its look (#184): released, lapsed (the canvas or version changed) or not released. */
+  release: { state: ReleaseState; why: string };
 }
 /** Where a canvas picture is published beside the page, by the element's version, and the render it is copied from. */
 export const canvasPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
@@ -268,6 +271,8 @@ const canvasRender = (root: string, id: string, zoom: string) => join(root, "ren
 
 /** The catalogue with the scenes and storyboards that name each element, and the canvas pictures drawn so far. */
 export function elementsOf(root: string): ElementView[] {
+  const canvases = readCanvases(root);
+  const releases = readReleases(root);
   const read = (kind: string) => {
     const dir = join(root, "content", kind);
     return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => ({ id: f.replace(/\.json$/, ""), v: JSON.parse(readFileSync(join(dir, f), "utf8")) })) : [];
@@ -279,6 +284,7 @@ export function elementsOf(root: string): ElementView[] {
     used: { scenes: scenes.filter((x) => x.els.has(e.id)).map((x) => x.id), briefs: briefs.filter((x) => x.els.has(e.id)).map((x) => x.id) },
     canvas: ZOOMS.filter((z) => existsSync(canvasRender(root, e.id, z.id))).map((z) => ({ zoom: z.id, file: canvasPath(e.id, e.version, z.id) })),
     ...(NO_CANVAS[e.id] ? { no_canvas: NO_CANVAS[e.id] } : {}),
+    release: (({ state, why }) => ({ state, why }))(releaseState(e.id, canvases, releases)),
   }));
 }
 

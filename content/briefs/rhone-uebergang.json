@@ -75,6 +75,11 @@
       "move"
      ],
      "where": "Comes in from the west-southwest, halts on the west bank at the crossing place (reckoned: about four days' march from the sea)",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -146,6 +151,21 @@
       "land"
      ],
      "where": "Along today's coast from the east, to the drawn mouth of the Rhône near Massalia",
+     "place": {
+      "at": "river:0",
+      "shift": {
+       "m": [
+        0,
+        -4000
+       ],
+       "why": "off the mouth at sea: the fleet comes by sea"
+      },
+      "line": {
+       "n": 5,
+       "along": "river",
+       "spacing_m": 900
+      }
+     },
      "facts": [
       "scipio-lands-at-massalia",
       "scipio-consul"
@@ -160,6 +180,11 @@
       "appear"
      ],
      "where": "Ashore at the drawn mouth, far downstream of Hannibal's army",
+     "place": {
+      "at": "mouth",
+      "side": "east-bank",
+      "inland_m": 1500
+     },
      "facts": [
       "scipio-lands-at-massalia",
       "scipio-thinks-hannibal-far"
@@ -172,6 +197,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "Stays on the west bank at the crossing place, small in the wide view",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -241,6 +271,15 @@
       "appear"
      ],
      "where": "On the water's edge of the west bank, both sides of the crossing place, until the bank is lined",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "dugout-canoes"
      ]
@@ -252,6 +291,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "Just behind the west bank at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -311,6 +355,11 @@
       "appear"
      ],
      "where": "On the east bank opposite the boats, at the water's edge",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 300
+     },
      "facts": [
       "volcae-hold-the-far-bank"
      ]
@@ -322,6 +371,15 @@
      "count": 18,
      "do": [],
      "where": "As before: lining the west bank",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "dugout-canoes"
      ]
@@ -333,6 +391,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "As before, behind the west bank",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -389,6 +452,15 @@
      "count": 18,
      "do": [],
      "where": "Lining the west bank",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "dugout-canoes"
      ]
@@ -402,6 +474,11 @@
       "turn"
      ],
      "where": "East bank opposite the boats",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 300
+     },
      "facts": [
       "volcae-hold-the-far-bank"
      ]
@@ -413,6 +490,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "Behind the west bank",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -465,6 +547,11 @@
       "move"
      ],
      "where": "Leaves the army at the crossing place and marches north along the west bank (no fact gives the road)",
+     "place": {
+      "at": "hanno-crossing",
+      "side": "west-bank",
+      "inland_m": 400
+     },
      "facts": [
       "hanno-sent-on-the-third-night"
      ]
@@ -476,6 +563,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "Stays at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "rhone-crossing-place"
      ]
@@ -487,6 +579,11 @@
      "for": "volcae",
      "do": [],
      "where": "Stays on the east bank opposite",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 300
+     },
      "facts": [
       "volcae-hold-the-far-bank"
      ]
@@ -552,6 +649,11 @@
       "move"
      ],
      "where": "Crosses from the west bank to the east bank at the island, a day's march upstream (reckoned: 200 stades)",
+     "place": {
+      "at": "hanno-crossing",
+      "side": "east-bank",
+      "inland_m": 300
+     },
      "facts": [
       "hanno-crosses-at-an-island"
      ]
@@ -568,6 +670,15 @@
       "fade"
      ],
      "where": "Beside Hanno's counter, crossing the river at the island",
+     "place": {
+      "at": "hanno-crossing",
+      "side": "on-water",
+      "line": {
+       "n": 2,
+       "along": "river",
+       "spacing_m": 200
+      }
+     },
      "facts": [
       "hanno-crosses-at-an-island",
       "livy-hanno-orders"
@@ -643,6 +754,12 @@
       "move"
      ],
      "where": "Marches south along the east bank towards the Gauls' backs",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "up_km": 5,
+      "inland_m": 600
+     },
      "facts": [
       "smoke-signal",
       "crossing-on-the-fifth-night"
@@ -659,6 +776,12 @@
       "rise"
      ],
      "where": "Rises from Hanno's counter on the east bank, upstream of the Gauls",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "up_km": 6,
+      "inland_m": 500
+     },
      "facts": [
       "smoke-signal"
      ]
@@ -672,6 +795,11 @@
       "move"
      ],
      "where": "Moves down to the boats at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 800
+     },
      "facts": [
       "crossing-on-the-fifth-night"
      ]
@@ -688,6 +816,16 @@
       "appear"
      ],
      "where": "Appear on the upstream side of the canoes at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "up_km": 0.4,
+      "line": {
+       "n": 3,
+       "along": "river",
+       "spacing_m": 200
+      }
+     },
      "facts": [
       "boats-break-the-current"
      ]
@@ -763,6 +901,16 @@
       "cross"
      ],
      "where": "Upstream row, crossing west to east",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "up_km": 0.4,
+      "line": {
+       "n": 3,
+       "along": "river",
+       "spacing_m": 200
+      }
+     },
      "facts": [
       "boats-break-the-current"
      ]
@@ -776,6 +924,15 @@
       "cross"
      ],
      "where": "In the lee of the larger boats, crossing west to east",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "boats-break-the-current"
      ]
@@ -789,6 +946,16 @@
       "swim"
      ],
      "where": "Behind the sterns of the boats, swimming",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "up_km": -0.3,
+      "line": {
+       "n": 4,
+       "along": "river",
+       "spacing_m": 120
+      }
+     },
      "facts": [
       "boats-break-the-current"
      ]
@@ -802,6 +969,11 @@
       "move"
      ],
      "where": "Moves down to the water on the east bank",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 100
+     },
      "facts": [
       "shouting-on-both-banks"
      ]
@@ -815,6 +987,12 @@
       "move"
      ],
      "where": "On the east bank behind the Gauls, closing in",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "up_km": 2,
+      "inland_m": 1500
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -887,6 +1065,16 @@
       "move"
      ],
      "where": "Strikes the Gauls' camp behind their line",
+     "place": {
+      "at": "gallic-camp",
+      "shift": {
+       "m": [
+        0,
+        600
+       ],
+       "why": "just north of the camp it strikes, so both read apart"
+      }
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -901,6 +1089,9 @@
       "strike"
      ],
      "where": "On the Gauls' camp",
+     "place": {
+      "at": "gallic-camp"
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -915,6 +1106,9 @@
       "burn"
      ],
      "where": "Behind the Gauls' line on the east bank; shown only now (its place is invented)",
+     "place": {
+      "at": "gallic-camp"
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -928,6 +1122,9 @@
       "appear"
      ],
      "where": "On the Gauls' camp (Polybius: burned; Livy: taken, said in the caption)",
+     "place": {
+      "at": "gallic-camp"
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -942,6 +1139,11 @@
       "fade"
      ],
      "where": "Breaks from the water's edge and flees away from the river, eastward (the direction is invented)",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 2500
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -955,6 +1157,15 @@
       "cross"
      ],
      "where": "The first boats touch the east bank",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "boats-break-the-current"
      ]
@@ -1016,6 +1227,15 @@
       "shuttle"
      ],
      "where": "Back to the west bank and over again, once",
+     "place": {
+      "at": "crossing",
+      "side": "on-water",
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 350
+      }
+     },
      "facts": [
       "army-across-and-camped"
      ]
@@ -1029,6 +1249,11 @@
       "move"
      ],
      "where": "Crosses from the west bank to the east bank at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 800
+     },
      "facts": [
       "army-across-and-camped"
      ]
@@ -1042,6 +1267,11 @@
       "appear"
      ],
      "where": "By the river on the east bank at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 600
+     },
      "facts": [
       "army-across-and-camped"
      ]
@@ -1055,6 +1285,9 @@
       "fade"
      ],
      "where": "The Gauls' camp, still burning out",
+     "place": {
+      "at": "gallic-camp"
+     },
      "facts": [
       "gauls-caught-from-behind"
      ]
@@ -1113,6 +1346,16 @@
       "appear"
      ],
      "where": "On the west bank at the water's edge, at the crossing place",
+     "place": {
+      "at": "crossing",
+      "side": "west-bank",
+      "inland_m": 150,
+      "line": {
+       "n": 6,
+       "along": "river",
+       "spacing_m": 250
+      }
+     },
      "facts": [
       "elephants-thirty-seven"
      ]
@@ -1124,6 +1367,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "As before, east bank",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 600
+     },
      "facts": [
       "army-across-and-camped"
      ]
@@ -1135,6 +1383,11 @@
      "for": "carthaginian-army",
      "do": [],
      "where": "On the east bank by the camp",
+     "place": {
+      "at": "crossing",
+      "side": "east-bank",
+      "inland_m": 900
+     },
      "facts": [
       "army-across-and-camped"
      ]
