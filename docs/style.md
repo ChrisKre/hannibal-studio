@@ -132,6 +132,16 @@ Decided: one material for all of them, between parchment and papyrus (lighter th
 
 The owner liked every effect in the catalogue of the [design page](design/painted-look-and-effects.md#effects). Which a video uses, how long each may last and what a picture may show beyond its fact are open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). Two rules stand already: every beat names something visible that happens, and an effect is a claim that needs its fact or a mark.
 
+## Realms on the campaign map
+
+Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#211](https://github.com/ChrisKre/hannibal-studio/issues/211)): **Gilded**. Ruled ground is a raised plate in the side's colour, laid on the ground's light and shade, with a soft drop shadow, a darker band inside the edge and a gold edge (#e0b956 to #f0c95e). The land border is solid where a fact fixes it, dashed for a reading, dotted where disputed. Allies are hatched in a lighter shade of the patron's colour. Realm names are gold Cinzel set into the plate. Under the plates: antique evening light, a teal sea, relief about twice the film's, woods as they are.
+
+| Realm | Plate | Ally hatch |
+|---|---|---|
+| Rome | #8e1b1b crimson | #b04a3c |
+| Carthage | #4b1f5c Tyrian purple | #7d5a8c |
+| Spare, for later realms | #2d4f7c steel blue, #8a5d17 ochre, #3d4652 slate, #7a4a2a bronze, #2f5d3a forest green (at most one green per map: it sits close to the meadows) | lighter shade of the plate |
+
 ## Not in the style yet
 
 | Element | Where |

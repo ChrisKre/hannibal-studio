@@ -2,6 +2,8 @@
 
 **Status: open.** Nothing here is decided, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), still open for colours, kinds and edges. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
+How realms are drawn is decided: [campaign-map-gilded](campaign-map-gilded.md) (8 December 2026).
+
 ## What the owner asked
 
 8 December 2026, with a still from a reference channel: Rome's lands in red and Carthage's in another colour, filled over the campaign map, with labels and standards on top. He asks what it takes to be historically correct, how to track it over time, whether it is a layer of its own, and what else is needed.
