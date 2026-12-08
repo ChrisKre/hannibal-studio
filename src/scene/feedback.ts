@@ -68,11 +68,42 @@ export interface RoundRequest {
   version: number;
   at: string;
 }
-/** What `db_list` gives for one episode: the owner's document and what the Read run wrote back. */
+export interface PageNotes {
+  comments?: Comment[];
+  requests?: ({ to: string; at: string } | RoundRequest)[];
+  ticks?: Record<string, { ok: boolean; at: string }>;
+}
+/**
+ * One thing the owner did on a page, saved as its own document `notes/PAGE~KEY` since 8 Dec 2026: a comment, a tick
+ * or a request. The page never rewrites a whole page document any more, so nothing it saves can overwrite another.
+ */
+export interface NoteItem {
+  page: string;
+  kind: "comment" | "tick" | "request";
+  /** The tick's `on`; missing for comments and requests. */
+  on?: string;
+  item: Record<string, unknown>;
+}
+/** What `db_list` gives for one episode: the owner's document, what the Read run wrote back, and the `notes/` items. */
 export interface StoreDocs {
   episode: string;
-  notes: { comments?: Comment[]; requests?: ({ to: string; at: string } | RoundRequest)[] };
+  notes: PageNotes;
   issues?: { comments?: Record<string, { issue: number }>; requests?: Record<string, { issue: number }> };
+  /** Every document of the `notes` collection; those of other pages are left out. */
+  items?: NoteItem[];
+}
+
+/** A page's notes: its old whole document (`episodes/ID`) with its `notes/` items added; a later tick wins. */
+export function pageNotes(page: string, doc: PageNotes | undefined, items: NoteItem[] = []): PageNotes {
+  const comments = [...(doc?.comments ?? [])], requests = [...(doc?.requests ?? [])], ticks = { ...(doc?.ticks ?? {}) };
+  const ids = new Set(comments.map((c) => c.id));
+  for (const x of items.filter((i) => i.page === page)) {
+    if (x.kind === "comment") { const c = x.item as unknown as Comment; if (!ids.has(c.id)) { ids.add(c.id); comments.push(c); } }
+    else if (x.kind === "request") { const q = x.item as unknown as { to: string; at: string }; if (!requests.some((r) => r.at === q.at && r.to === q.to)) requests.push(q); }
+    else if (x.kind === "tick" && x.on) { const t = x.item as { ok: boolean; at: string }; if (!ticks[x.on] || ticks[x.on]!.at < t.at) ticks[x.on] = t; }
+  }
+  comments.sort((a, b) => a.at.localeCompare(b.at));
+  return { comments, requests, ticks };
 }
 export interface IssueDraft {
   title: string;
@@ -116,6 +147,7 @@ function lanesOf(c: Comment): Lane[] {
  * comment on its brief saved before the request and not yet carried by an issue.
  */
 export function rounds(docs: StoreDocs, pageUrl: string): Round[] {
+  docs = { ...docs, notes: pageNotes(docs.episode, docs.notes, docs.items) };
   const done = docs.issues ?? {};
   const all = (docs.notes.comments ?? []).filter(isBoardComment);
   const out: Round[] = [];
@@ -189,7 +221,8 @@ export function note(b: Brief, title: string, pageUrl: string): string {
 export function storyboardCommand(root: string, args: string[], pageUrl: string): number {
   const [what, arg] = args;
   if (what === "round" && arg) {
-    const docs = JSON.parse(readFileSync(arg, "utf8")) as StoreDocs;
+    const read = JSON.parse(readFileSync(arg, "utf8")) as StoreDocs;
+    const docs = { ...read, notes: pageNotes(read.episode, read.notes ?? {}, read.items) };
     const bad = (docs.notes.comments ?? []).filter((c) => badBoxes(c).length);
     for (const c of bad) console.error(`comment ${c.id} names boxes that do not exist: ${badBoxes(c).join(", ")}`);
     console.log(JSON.stringify(rounds(docs, pageUrl), null, 2));

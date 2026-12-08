@@ -9,7 +9,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { type Brief, beatHash, replyProblems } from "../src/scene/brief.ts";
-import { BOXES, type Comment, note, rounds, type StoreDocs } from "../src/scene/feedback.ts";
+import { BOXES, type Comment, note, pageNotes, rounds, type StoreDocs } from "../src/scene/feedback.ts";
 import { boardsOf, pagesData, stillPath } from "../src/app/pages.ts";
 import { Project } from "../src/check/content.ts";
 
@@ -106,4 +106,20 @@ test("Feedback: the board gives each card its seconds in the scene and, when it 
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("Feedback: comments, ticks and requests saved one per document under notes/ join the page's old document", () => {
+  const items = [
+    { page: "ep", kind: "comment" as const, item: c("n1", "2026-12-08T20:00:00Z", { boxes: ["logic"], must: true }) as unknown as Record<string, unknown> },
+    { page: "ep", kind: "comment" as const, item: c("old", "2026-12-07T08:00:00Z", {}) as unknown as Record<string, unknown> },
+    { page: "other", kind: "comment" as const, item: c("x", "2026-12-08T20:00:00Z", {}) as unknown as Record<string, unknown> },
+    { page: "ep", kind: "tick" as const, on: "beat:b1", item: { ok: false, at: "2026-12-08T20:01:00Z" } },
+    { page: "ep", kind: "request" as const, item: { to: "storyboard-round", brief: "s", version: 1, at: "2026-12-08T20:02:00Z" } },
+  ];
+  const old = { comments: [c("old", "2026-12-07T08:00:00Z", {})], requests: [], ticks: { "beat:b1": { ok: true, at: "2026-12-07T08:00:00Z" } } };
+  const n = pageNotes("ep", old, items);
+  assert.deepEqual(n.comments!.map((x) => x.id), ["old", "n1"], "no duplicate, other pages left out, in time order");
+  assert.equal(n.ticks!["beat:b1"]!.ok, false, "the later tick wins");
+  const [r] = rounds({ episode: "ep", notes: old, items }, URL);
+  assert.deepEqual(r!.issues.flatMap((i) => i.comments), ["n1", "old"], "a round sent from notes/ takes the comments saved there, must-change first");
 });

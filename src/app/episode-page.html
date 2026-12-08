@@ -108,8 +108,7 @@ let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
 /** The time of each page's last write the store accepted: a comment made after it is shown as not saved yet. */
-const savedUpTo = {};
-const unsaved = (id, c) => db && c.at > (savedUpTo[id] || "") ? ` · <span class="unsaved">not saved yet</span>` : "";
+const unsaved = (id, c) => db && !savedKeys.has(keyOf(id, "comment", c)) ? ` · <span class="unsaved">not saved yet</span>` : "";
 const mine = (id) => (notes[id] ||= blank());
 const ep = (id) => data.episodes.find((e) => e.id === id);
 const href = (u) => /^https:\/\//.test(u) ? esc(u) : "#";
@@ -304,7 +303,7 @@ function boardComments(e, b, x) {
   const boxes = groups.map((g) => `<fieldset><legend>${esc(g.name)}</legend>${g.boxes.map((f) => `<label><input type="checkbox" name="box" value="${esc(f.id)}"><span>${esc(f.label)}${f.choice ? ` <select data-choice="${esc(f.id)}" aria-label="${esc(f.label)}">${f.choice.map((o) => `<option>${esc(o)}</option>`).join("")}</select>` : ""}<small>${esc(f.does)}</small></span></label>`).join("")}</fieldset>`).join("");
   const elements = [...new Set(x.sources.map((q) => q.element))];
   return list + `<div class="fb" data-fb="${esc(on)}" data-brief="${esc(b.id)}" data-version="${Number(b.version)}">${boxes}
-    <div class="row"><label style="min-height:0"><input type="radio" name="must" value="1"> Must change</label><label style="min-height:0"><input type="radio" name="must" value="0" checked> Suggestion</label></div>
+    <div class="row"><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="1"> Must change</label><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="0" checked> Suggestion</label></div>
     <div class="row">About <select name="element"><option value="">the whole card</option>${elements.map((el) => `<option>${esc(el)}</option>`).join("")}</select></div>
     ${moving && x.span ? `<div class="row">From <input type="number" name="from" step="0.1" value="${Number(x.span[0]).toFixed(1)}"> to <input type="number" name="to" step="0.1" value="${Number(x.span[1]).toFixed(1)}"> s <span class="meta">(this beat: ${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s in the preview)</span></div>` : ""}
     <textarea data-c="${esc(on)}" placeholder="What should change, or what is good, in your words"></textarea>
@@ -345,34 +344,51 @@ function toast(text, err, retry) {
   t.innerHTML = esc(text) + (retry ? ` <button class="small" data-retry="${esc(retry)}">Retry</button>` : "") + (err ? ` <button class="small" data-close>Close</button>` : "");
   if (!err) toast.timer = setTimeout(() => { t.hidden = true; }, 2500);
 }
-let busy = {}, again = {};
-/** Writes a page's comments and ticks to the store. A write that fails or hangs for 20 s says so on screen, with Retry. */
-async function save(id) {
+/** One document per thing the owner does (`notes/PAGE~KEY`): a save never rewrites a whole page, so it cannot overwrite another. */
+const keyOf = (page, kind, item, on) => (page + "~" + (kind === "comment" ? item.id : kind === "tick" ? "tick~" + on : "req~" + item.to + "~" + item.at)).replace(/[^A-Za-z0-9_.~:@+-]/g, "_");
+const savedKeys = new Set(), failed = {}, chain = {};
+let saving = 0;
+/** Adds one comment, tick or request to a page's notes in memory (from the store or from a click). */
+function addNote(n, kind, item, on) {
+  if (kind === "comment") { if (!n.comments.some((c) => c.id === item.id)) n.comments.push(item); }
+  else if (kind === "request") { if (!n.requests.some((r) => r.at === item.at && r.to === item.to)) n.requests.push(item); }
+  else if (kind === "tick" && on) { if (!n.ticks[on] || n.ticks[on].at <= item.at) n.ticks[on] = item; }
+}
+/** Writes one comment, tick or request to the store. A write that fails or hangs for 20 s says so on screen, with Retry. */
+function put(page, kind, item, on) {
+  const key = keyOf(page, kind, item, on);
   if (!db) { st("Not saved: saving is not available in this view."); toast("Not saved: saving is not available here. Open the page on claude.ai, signed in.", true); return; }
-  if (busy[id]) { again[id] = true; return; }
-  busy[id] = true; st("Saving…"); toast("Saving…");
-  const n = mine(id); n.updated = new Date().toISOString();
-  try {
+  failed[key] = [page, kind, item, on];
+  chain[key] = (chain[key] || Promise.resolve()).then(async () => {
+    saving++; st("Saving…"); toast("Saving…");
     let timer;
-    const late = new Promise((_, no) => { timer = setTimeout(() => no(new Error("the store did not answer in 20 seconds")), 20000); });
-    await Promise.race([db.doc("episodes/" + id).set(JSON.parse(JSON.stringify(n))), late]);
-    clearTimeout(timer);
-    savedUpTo[id] = n.updated;
-    st("Saved " + stamp(n.updated)); toast("Saved");
-  } catch (err) {
-    const why = err && err.message ? err.message : String(err || "the store refused it");
-    console.error("Episode pages: saving episodes/" + id + " failed", err);
-    st("Not saved: " + why); toast("Not saved: " + why, true, id);
-  }
-  busy[id] = false;
-  render();
-  if (again[id]) { again[id] = false; save(id); }
+    try {
+      const late = new Promise((_, no) => { timer = setTimeout(() => no(new Error("the store did not answer in 20 seconds")), 20000); });
+      const body = { page, kind, item: JSON.parse(JSON.stringify(item)), saved: new Date().toISOString() };
+      if (on) body.on = on;
+      await Promise.race([db.doc("notes/" + key).set(body), late]);
+      savedKeys.add(key); delete failed[key];
+      st("Saved " + stamp(body.saved)); if (saving === 1) toast("Saved");
+    } catch (err) {
+      const why = (err && err.code ? err.code + ": " : "") + (err && err.message ? err.message : String(err || "the store refused it"));
+      console.error("Episode pages: saving notes/" + key + " failed", err);
+      st("Not saved: " + why); toast("Not saved: " + why, true, key);
+    }
+    clearTimeout(timer); saving--;
+    render();
+  });
 }
 const here = () => cur === "elements" ? "elements" : cur && ep(cur) ? cur : "series";
 
 document.addEventListener("click", (ev) => {
+  try { onClick(ev); } catch (err) {
+    console.error("Episode pages: click failed", err);
+    toast("Not saved: the page failed (" + (err && err.message ? err.message : String(err)) + "). Please tell the designer.", true);
+  }
+});
+function onClick(ev) {
   const t = ev.target;
-  if (t.dataset.retry) { save(t.dataset.retry); return; }
+  if (t.dataset.retry) { const f = failed[t.dataset.retry]; if (f) put(...f); return; }
   if (t.hasAttribute("data-close")) { document.getElementById("toast").hidden = true; return; }
   const go = t.closest("tr[data-go]");
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
@@ -384,8 +400,8 @@ document.addEventListener("click", (ev) => {
   if (t.dataset.save) {
     const a = document.querySelector("textarea[data-c]"); const text = a ? a.value.trim() : "";
     if (!text) return;
-    mine(here()).comments.push({ id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: t.dataset.save, text, at: new Date().toISOString() });
-    open = null; render(); save(here()); return;
+    const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: t.dataset.save, text, at: new Date().toISOString() };
+    mine(here()).comments.push(c); open = null; render(); put(here(), "comment", c); return;
   }
   if (t.dataset.savefb) {
     const f = t.closest("[data-fb]");
@@ -393,26 +409,27 @@ document.addEventListener("click", (ev) => {
     const text = f.querySelector("textarea").value.trim();
     if (!boxes.length && !text) { st("Tick a box or write a few words first."); return; }
     const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: f.dataset.fb, text, at: new Date().toISOString(),
-      boxes, must: f.querySelector("input[name=must]:checked").value === "1", brief: f.dataset.brief, version: Number(f.dataset.version) };
+      boxes, must: (f.querySelector("input[data-must]:checked") || { value: "0" }).value === "1", brief: f.dataset.brief, version: Number(f.dataset.version) };
     const choice = {};
     for (const s of f.querySelectorAll("select[data-choice]")) if (boxes.includes(s.dataset.choice)) choice[s.dataset.choice] = s.value;
     if (Object.keys(choice).length) c.choice = choice;
-    const el = f.querySelector("select[name=element]").value; if (el) c.element = el;
+    const sel = f.querySelector("select[name=element]"); const el = sel ? sel.value : ""; if (el) c.element = el;
     const a = f.querySelector("input[name=from]"), z = f.querySelector("input[name=to]");
     if (a && z && a.value !== "" && z.value !== "") { const x = Number(a.value), y = Number(z.value); c.t = [Math.min(x, y), Math.max(x, y)]; }
-    mine(cur).comments.push(c); open = null; render(); save(cur); return;
+    mine(cur).comments.push(c); open = null; render(); put(cur, "comment", c); return;
   }
-  if (t.dataset.round) { mine(cur).requests.push({ to: "storyboard-round", brief: t.dataset.round, version: Number(t.dataset.version), at: new Date().toISOString() }); render(); save(cur); return; }
-  if (t.dataset.req) { mine(cur).requests.push({ to: t.dataset.req, at: new Date().toISOString() }); render(); save(cur); }
-});
+  if (t.dataset.round) { const q = { to: "storyboard-round", brief: t.dataset.round, version: Number(t.dataset.version), at: new Date().toISOString() }; mine(cur).requests.push(q); render(); put(cur, "request", q); return; }
+  if (t.dataset.req) { const q = { to: t.dataset.req, at: new Date().toISOString() }; mine(cur).requests.push(q); render(); put(cur, "request", q); }
+}
 document.addEventListener("change", (ev) => {
   const ch = ev.target.dataset && ev.target.dataset.choice;
   if (ch) { const box = ev.target.closest("label").querySelector("input[name=box]"); if (box) box.checked = true; return; }
   if (ev.target.dataset && "place" in ev.target.dataset) { showPlace = ev.target.checked; render(); return; }
   const on = ev.target.dataset && ev.target.dataset.t;
   if (!on) return;
-  mine(cur).ticks[on] = { ok: ev.target.checked, at: new Date().toISOString() };
-  save(cur);
+  const k = { ok: ev.target.checked, at: new Date().toISOString() };
+  mine(cur).ticks[on] = k;
+  put(cur, "tick", k, on);
 });
 window.addEventListener("hashchange", () => { route(); open = null; window.scrollTo(0, 0); render(); });
 
@@ -427,26 +444,34 @@ async function start() {
   try { db = window.claude ? await window.claude.use("db") : null; } catch (err) { db = null; }
   if (!db) { done = true; clearTimeout(giveUp); render(); return; }
   try {
-    // All pages at once; anything written on the page while they load is kept over what the store had.
-    await Promise.all(["series", "elements", ...data.episodes.map((e) => e.id)].map(async (id) => {
-      const [d, m] = await Promise.all([db.doc("episodes/" + id).get(), db.doc("issues/" + id).get()]);
-      if (d.exists) {
-        const had = notes[id];
-        const got = { ...blank(), ...d.data() };
-        if (had) {
-          const ids = new Set(got.comments.map((c) => c.id));
-          got.comments.push(...had.comments.filter((c) => !ids.has(c.id)));
-          got.requests.push(...had.requests.filter((q) => !got.requests.some((r) => r.at === q.at && r.to === q.to)));
-          Object.assign(got.ticks, had.ticks);
-          if (had.comments.length || had.requests.length || Object.keys(had.ticks).length) setTimeout(() => save(id), 0);
-        }
-        notes[id] = got;
-        savedUpTo[id] = got.updated || "";
-      }
-      if (m.exists) made[id] = m.data();
-    }));
+    // Three reads in all (many small reads at once can trip the store's rate limit). What was clicked while they load is kept.
+    const [eps, iss, its] = await Promise.all([db.collection("episodes").get(), db.collection("issues").get(), db.collection("notes").get()]);
+    const had = { ...notes };
+    for (const k of Object.keys(notes)) delete notes[k];
+    for (const d of eps.docs) {
+      const n = { ...blank(), ...JSON.parse(JSON.stringify(d.data() || {})) };
+      n.comments ||= []; n.requests ||= []; n.ticks ||= {};
+      for (const c of n.comments) savedKeys.add(keyOf(d.id, "comment", c));
+      notes[d.id] = n;
+    }
+    for (const d of its.docs) {
+      const x = d.data() || {};
+      if (!x.page || !x.kind || !x.item) continue;
+      addNote(mine(x.page), x.kind, JSON.parse(JSON.stringify(x.item)), x.on);
+      savedKeys.add(d.id);
+    }
+    for (const [id, n] of Object.entries(had)) {
+      for (const c of n.comments) addNote(mine(id), "comment", c);
+      for (const r of n.requests) addNote(mine(id), "request", r);
+      for (const [on, k] of Object.entries(n.ticks)) addNote(mine(id), "tick", k, on);
+    }
+    for (const n of Object.values(notes)) n.comments.sort((a, b) => a.at.localeCompare(b.at));
+    for (const d of iss.docs) made[d.id] = d.data();
     st(`Built from git ${stamp(data.built)}. Comments and ticks are saved as you go.`);
-  } catch (err) { st("Saved comments could not be read: " + (err && err.message ? err.message : "error")); }
+  } catch (err) {
+    const why = (err && err.code ? err.code + ": " : "") + (err && err.message ? err.message : "error");
+    st("Saved comments could not be read: " + why); toast("Saved comments could not be read: " + why, true);
+  }
   done = true; clearTimeout(giveUp);
   render();
 }
