@@ -82,13 +82,17 @@ function attrs(tag: string): Record<string, string> {
   return Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map((m) => [m[1]!, m[2]!]));
 }
 
-/** Perseus TEI (github.com/PerseusDL): `<div type="textpart" subtype="book|chapter|section" n="…">`, attributes in any order. */
+/**
+ * Perseus TEI (github.com/PerseusDL): `<div type="textpart" subtype="book|chapter|section" n="…">`, attributes in any order.
+ * Book 0 is a work without books (Appian's Iberica: chapters and sections only); it is refused where the file has books.
+ */
 export function perseusTei(xml: string, book: number, from: number, to: number): Chapters {
   const out: Chapters = new Map();
   const divs = [...xml.matchAll(/<div\b[^>]*>/g)].map((m) => ({ a: attrs(m[0]), at: m.index!, end: m.index! + m[0].length }));
-  const b = divs.find((d) => d.a.subtype === "book" && d.a.n === String(book));
+  const hasBooks = divs.some((d) => d.a.subtype === "book");
+  const b = book === 0 ? (hasBooks ? undefined : { at: 0 }) : divs.find((d) => d.a.subtype === "book" && d.a.n === String(book));
   if (!b) return out;
-  const bookEnd = divs.find((d) => d.at > b.at && d.a.subtype === "book")?.at ?? xml.length;
+  const bookEnd = book === 0 ? xml.length : (divs.find((d) => d.at > b.at && d.a.subtype === "book")?.at ?? xml.length);
   const chapters = divs.filter((d) => d.a.subtype === "chapter" && d.at > b.at && d.at < bookEnd);
   for (const [i, c] of chapters.entries()) {
     const n = Number(c.a.n);

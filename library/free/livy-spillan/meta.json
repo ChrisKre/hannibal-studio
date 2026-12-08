@@ -31,6 +31,13 @@
         ]
       },
       {
+        "book": 24,
+        "chapters": [
+          48,
+          49
+        ]
+      },
+      {
         "book": 25,
         "chapters": [
           23,
@@ -112,6 +119,7 @@
   "notes": [
     "A second English witness for Livy, to see where Foster has chosen. A 'literal' Victorian translation: closer to the Latin word order, sometimes to a different reading of the Latin.",
     "Perseus merged this file from four Bohn volumes; book 21 comes from volume 2 (books 9–26, Spillan and Edmonds jointly), dated 1849 in the file's source description.",
-    "21.1–21.63 and passages of books 22–30 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107). Books 27–36 come from volume 3 (Cyrus Edmonds alone, 1850), books 37–45 from volume 4 (William A. McDevitte, 1850): public domain on the same grounds as volume 2. Book 39 is here for Hannibal's death (39.51); the Latin file has no book 39."
+    "21.1–21.63 and passages of books 22–30 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107). Books 27–36 come from volume 3 (Cyrus Edmonds alone, 1850), books 37–45 from volume 4 (William A. McDevitte, 1850): public domain on the same grounds as volume 2. Book 39 is here for Hannibal's death (39.51); the Latin file has no book 39.",
+    "24.48–49 added on 8 Dec 2026 for Syphax and Gala, the Numidian kings (#201 follow-up). Same pinned download."
   ]
 }
