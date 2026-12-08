@@ -164,8 +164,10 @@ async function main(): Promise<void> {
       ctx.strokeStyle = halo;
       ctx.fillStyle = ink;
       const note = "○ Lage nach dem Ortsverzeichnis Pleiades, noch kein Faktum der Werkstatt · ● durch ein Faktum belegt";
-      ctx.strokeText(note, 24 * scale, H - 56 * scale);
-      ctx.fillText(note, 24 * scale, H - 56 * scale);
+      // With realms the bottom left holds a realm's gold name (HISPANIA PUNICA), so the note goes to the top left.
+      const ny = year !== null ? 32 * scale : H - 56 * scale;
+      ctx.strokeText(note, 24 * scale, ny);
+      ctx.fillText(note, 24 * scale, ny);
       ctx.restore();
     }
     // The stage's marks, for the owner: a dashed ring and the label, which says that the place is reckoned or chosen.
