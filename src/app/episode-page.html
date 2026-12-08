@@ -26,6 +26,10 @@ h3{font-size:13px;font-weight:600;color:var(--mute);margin:16px 0 6px}
 .q{font:italic 20px/1.4 "EB Garamond",Georgia,serif;max-width:70ch;margin:6px 0 14px}
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
 .bar .st{color:var(--mute);font-size:13px;margin-left:auto}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:5;max-width:min(640px,92vw);padding:10px 14px;border-radius:6px;background:#2b2a26;color:#f4efe4;font-size:14px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+#toast.err{background:#8a1f17}
+#toast button{margin-left:10px}
+.unsaved{color:#8a1f17;font-weight:600}
 .track{display:flex;gap:4px;margin:12px 0;flex-wrap:wrap}
 .track span{flex:1 1 90px;text-align:center;padding:6px 4px;border-radius:6px;border:1px solid var(--line);font-size:13px;color:var(--mute)}
 .track span.done{color:var(--ink);border-color:var(--acc)}.track span.now{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:600}
@@ -88,6 +92,7 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 <div class="bar"><span id="where">Episode pages</span><span class="st" id="st">Loading…</span></div>
 <div id="view"><p class="lead">Loading the episodes…</p></div>
 </main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
 <script>
 {
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -101,6 +106,9 @@ const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = i
 let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
+/** The time of each page's last write the store accepted: a comment made after it is shown as not saved yet. */
+const savedUpTo = {};
+const unsaved = (id, c) => db && c.at > (savedUpTo[id] || "") ? ` · <span class="unsaved">not saved yet</span>` : "";
 const mine = (id) => (notes[id] ||= blank());
 const ep = (id) => data.episodes.find((e) => e.id === id);
 const href = (u) => /^https:\/\//.test(u) ? esc(u) : "#";
@@ -277,7 +285,7 @@ function fbComment(e, b, c) {
   const state = r ? `<span class="state ${esc(r.state)}">${r.state === "answered" ? "answered in v" + Number(r.version) : r.state === "declined" ? "declined in v" + Number(r.version) + ": " + esc(r.why || "") : "still open in v" + Number(r.version)}</span>`
     : i && i.issue ? `in <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>, waiting for the next version`
     : sent ? "sent, waiting for the next run" : "not sent yet: send the round when you are done";
-  return `<div class="cm">${c.boxes && c.boxes.length || c.must !== undefined ? `<span class="chip ${c.must ? "must" : ""}">${c.must ? "Must change" : "Suggestion"}</span>` : ""}${chips}${c.text ? `<div>${esc(c.text)}</div>` : ""}<div class="when">${esc(stamp(c.at))}${where ? " · " + esc(where) : ""} · ${state}</div></div>`;
+  return `<div class="cm">${c.boxes && c.boxes.length || c.must !== undefined ? `<span class="chip ${c.must ? "must" : ""}">${c.must ? "Must change" : "Suggestion"}</span>` : ""}${chips}${c.text ? `<div>${esc(c.text)}</div>` : ""}<div class="when">${esc(stamp(c.at))}${where ? " · " + esc(where) : ""} · ${state}${unsaved(e.id, c)}</div></div>`;
 }
 function boardComments(e, b, x) {
   const on = "board:" + x.id;
@@ -326,21 +334,44 @@ function render() {
   if (focus) { const el = document.getElementById("element-" + focus); focus = null; if (el) el.scrollIntoView(); }
 }
 
+/** A message where it is seen wherever the page is scrolled; an error stays until it is retried or closed. */
+function toast(text, err, retry) {
+  const t = document.getElementById("toast");
+  clearTimeout(toast.timer);
+  t.hidden = false;
+  t.className = err ? "err" : "";
+  t.innerHTML = esc(text) + (retry ? ` <button class="small" data-retry="${esc(retry)}">Retry</button>` : "") + (err ? ` <button class="small" data-close>Close</button>` : "");
+  if (!err) toast.timer = setTimeout(() => { t.hidden = true; }, 2500);
+}
 let busy = {}, again = {};
+/** Writes a page's comments and ticks to the store. A write that fails or hangs for 20 s says so on screen, with Retry. */
 async function save(id) {
-  if (!db) { st("Not saved: saving is not available in this view."); return; }
+  if (!db) { st("Not saved: saving is not available in this view."); toast("Not saved: saving is not available here. Open the page on claude.ai, signed in.", true); return; }
   if (busy[id]) { again[id] = true; return; }
-  busy[id] = true; st("Saving…");
+  busy[id] = true; st("Saving…"); toast("Saving…");
   const n = mine(id); n.updated = new Date().toISOString();
-  try { await db.doc("episodes/" + id).set(JSON.parse(JSON.stringify(n))); st("Saved " + stamp(n.updated)); }
-  catch (err) { st("Not saved: " + (err && err.message ? err.message : "the store refused it")); }
+  try {
+    let timer;
+    const late = new Promise((_, no) => { timer = setTimeout(() => no(new Error("the store did not answer in 20 seconds")), 20000); });
+    await Promise.race([db.doc("episodes/" + id).set(JSON.parse(JSON.stringify(n))), late]);
+    clearTimeout(timer);
+    savedUpTo[id] = n.updated;
+    st("Saved " + stamp(n.updated)); toast("Saved");
+  } catch (err) {
+    const why = err && err.message ? err.message : String(err || "the store refused it");
+    console.error("Episode pages: saving episodes/" + id + " failed", err);
+    st("Not saved: " + why); toast("Not saved: " + why, true, id);
+  }
   busy[id] = false;
+  render();
   if (again[id]) { again[id] = false; save(id); }
 }
 const here = () => cur === "elements" ? "elements" : cur && ep(cur) ? cur : "series";
 
 document.addEventListener("click", (ev) => {
   const t = ev.target;
+  if (t.dataset.retry) { save(t.dataset.retry); return; }
+  if (t.hasAttribute("data-close")) { document.getElementById("toast").hidden = true; return; }
   const go = t.closest("tr[data-go]");
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
   const part = t.closest("[data-part]");
@@ -394,12 +425,24 @@ async function start() {
   try { db = window.claude ? await window.claude.use("db") : null; } catch (err) { db = null; }
   if (!db) { done = true; clearTimeout(giveUp); render(); return; }
   try {
-    for (const id of ["series", "elements", ...data.episodes.map((e) => e.id)]) {
-      const d = await db.doc("episodes/" + id).get();
-      if (d.exists) notes[id] = { ...blank(), ...d.data() };
-      const m = await db.doc("issues/" + id).get();
+    // All pages at once; anything written on the page while they load is kept over what the store had.
+    await Promise.all(["series", "elements", ...data.episodes.map((e) => e.id)].map(async (id) => {
+      const [d, m] = await Promise.all([db.doc("episodes/" + id).get(), db.doc("issues/" + id).get()]);
+      if (d.exists) {
+        const had = notes[id];
+        const got = { ...blank(), ...d.data() };
+        if (had) {
+          const ids = new Set(got.comments.map((c) => c.id));
+          got.comments.push(...had.comments.filter((c) => !ids.has(c.id)));
+          got.requests.push(...had.requests.filter((q) => !got.requests.some((r) => r.at === q.at && r.to === q.to)));
+          Object.assign(got.ticks, had.ticks);
+          if (had.comments.length || had.requests.length || Object.keys(had.ticks).length) setTimeout(() => save(id), 0);
+        }
+        notes[id] = got;
+        savedUpTo[id] = got.updated || "";
+      }
       if (m.exists) made[id] = m.data();
-    }
+    }));
     st(`Built from git ${stamp(data.built)}. Comments and ticks are saved as you go.`);
   } catch (err) { st("Saved comments could not be read: " + (err && err.message ? err.message : "error")); }
   done = true; clearTimeout(giveUp);
