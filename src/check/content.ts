@@ -11,6 +11,7 @@ import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
+import { releaseProblems } from "../scene/release.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
@@ -461,6 +462,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Review>("reviews", (id, r) => checkReview(p, id, r));
   each<Reading>("reading", (id, r) => checkReading(p, id, r));
   // A storyboard's answers to the owner's comments (#158); the rest of a brief's check is #113.
+  // Element releases (#184): lapsed ones, canvases older than the drawing code, films with unreleased elements.
+  if (!wanted || wanted.some((w) => /^(content\/(releases|elements|scenes)|src\/(web|scene))\//.test(w))) out.push(...releaseProblems(p.root));
   const factIds = new Set(p.ids("facts"));
   each<Brief>("briefs", (id, b) => [
     ...replyProblems(b).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),
