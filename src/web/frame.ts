@@ -9,7 +9,7 @@ import { type Moment, place, routeUpTo, type Scene, type View } from "../scene/m
 import { FRESCO } from "./fresco.ts";
 import { credit, draw, type Rivers, type Stage, texture } from "./ground.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
-import { drawPainted, type Painted } from "./painted.ts";
+import { drawPainted, type Painted, type RealmsInput } from "./painted.ts";
 import { caption, counter, counterSize, label, scroll, type Sign } from "./signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -28,6 +28,8 @@ export interface Assets {
   fixedLight?: boolean;
   /** Draw props (boats, horses, elephants) as counters, as storyboard v1 did. */
   counterProps?: boolean;
+  /** The realm files a scene's `realms` track names, by campaign, with the shared border lines (painted look only). */
+  realms?: Record<string, RealmsInput>;
 }
 
 /** What each kind of group is drawn as in the painted look: a side's colour and a sign. */

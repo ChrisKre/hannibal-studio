@@ -11,6 +11,8 @@ import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
+import { realmTrackProblems } from "../scene/realm-track.ts";
+import type { SceneFile } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
@@ -520,6 +522,15 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     // Its cast lists against the element catalogue and the counter rule (#185).
     ...castProblems(b, (f) => factIds.has(f)).map((x) => ({ ...x, where: `briefs/${id}` })),
   ]);
+  // A scene's realms (#213): realm files, the areas that grow and the events that drive them, what a spotlight lifts.
+  if (!wanted || wanted.some((w) => /^(content\/(scenes|events)|data\/map\/realms)\//.test(w))) {
+    const realmFile = (c: string) => {
+      const f = join(p.root, "data", "map", "realms", `${c}.json`);
+      return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : null;
+    };
+    const events = new Set(p.ids("events"));
+    each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  }
   // An episode's status depends on its script, review, scene, facts and the owner's checks, so any of them checks every episode.
   if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts|events)|library)\//.test(w))) out.push(...checkEpisodes(p));
   // Events, entities and sites point at each other and at facts, so a change to any of them is checked as a whole.

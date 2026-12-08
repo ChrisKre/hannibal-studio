@@ -877,7 +877,7 @@ function nightGrade(ctx: Ctx, th: Theme, W: number, H: number, k: number): void 
 export function drawPainted(
   ctx: Ctx,
   p: Painted,
-  a: { stage: Stage; rivers: Rivers; snow?: HTMLCanvasElement },
+  a: { stage: Stage; rivers: Rivers; snow?: HTMLCanvasElement; realms?: Record<string, RealmsInput> },
   scene: Scene | null,
   m: Moment | null,
   scale: number,
@@ -926,7 +926,28 @@ export function drawPainted(
     }
     if (p.nearWoods) drawSheet(ctx, p.nearWoods, P, view, scale, near);
   }
-  if (on("realms") && p.realms) drawRealms(ctx, p, p.realms, P, view, scale);
+  // A scene with a realms track sets the year of its moment (#213); a still of the map sets it itself (setRealms).
+  let show = { alpha: 1, grows: {} as Record<string, number>, spot: null as Moment["spot"] };
+  if (scene && m && scene.file.realms.length) {
+    const input = m.realms ? a.realms?.[m.realms.campaign] : undefined;
+    if (m.realms && !input) throw new Error(`realms of ${m.realms.campaign} are not loaded`);
+    setRealms(p, a.stage as Stage & { projection: Projection }, input ?? null, m.realms?.year ?? null);
+    show = { alpha: m.realms?.alpha ?? 0, grows: m.grows, spot: m.spot };
+  }
+  if (on("realms") && p.realms && show.alpha > 0.003) {
+    if (show.alpha >= 0.997) drawRealms(ctx, p, p.realms, P, view, scale, show);
+    else {
+      const off = document.createElement("canvas");
+      [off.width, off.height] = [W, H];
+      const o = off.getContext("2d")!;
+      o.drawImage(ctx.canvas, 0, 0);
+      drawRealms(o, p, p.realms, P, view, scale, show);
+      ctx.save();
+      ctx.globalAlpha = show.alpha;
+      ctx.drawImage(off, 0, 0);
+      ctx.restore();
+    }
+  }
   if (on("snow") && m) drawSheet(ctx, { canvas: a.snow!, west: a.stage.box.west, north: a.stage.box.north, mpp: a.stage.box.cell }, P, view, scale, m.snow);
   const night = (m?.moods ?? []).filter((q) => q.mood === "night").reduce((k, q) => Math.max(k, q.strength), 0);
   if (on("light")) {
@@ -1144,24 +1165,95 @@ export function setRealms(p: Painted, stage: Stage & { projection: Projection },
   p.realms = p.realmSheets.get(key)!;
 }
 
+/** What a moment asks of the realms layer (#213): how far each growing area has come, and the spotlight. */
+export interface RealmsShow {
+  grows?: Record<string, number>;
+  spot?: { on: string[]; strength: number } | null;
+}
+
+/** How far a lifted plate rises, in layout units up and to the left at full spotlight. */
+const LIFT: Xy = [1.2, 1.6];
+const ease01 = (x: number) => {
+  const c = Math.min(1, Math.max(0, x));
+  return c * c * (3 - 2 * c);
+};
+
+/** The first `f` of a polyline set's length, each line cut where the length runs out. */
+function partOf(lines: Xy[][], f: number): Xy[][] {
+  const len = (l: Xy[]) => l.reduce((n, q, i) => (i ? n + Math.hypot(q[0] - l[i - 1]![0], q[1] - l[i - 1]![1]) : 0), 0);
+  let left = f * lines.reduce((n, l) => n + len(l), 0);
+  const out: Xy[][] = [];
+  for (const l of lines) {
+    if (left <= 0) break;
+    const part: Xy[] = [l[0]!];
+    for (let i = 1; i < l.length && left > 0; i++) {
+      const [a, b] = [l[i - 1]!, l[i]!];
+      const d = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      if (d <= left) part.push(b);
+      else part.push([a[0] + ((b[0] - a[0]) * left) / d, a[1] + ((b[1] - a[1]) * left) / d]);
+      left -= d;
+    }
+    out.push(part);
+  }
+  return out;
+}
+
 /**
  * Layer `realms` (above the woods): each plate on its shadow; allies hatched in their colour; every stretch of land
  * border in the metal, solid where a fact fixes it, dashed for a reading, dotted where disputed; the names in the
- * metal, set into the plates. `lift` raises plates (their shadow falls further) for a spotlight; 0 by default.
+ * metal, set into the plates.
+ *
+ * A moment may ask for more (#213). A growing area draws its edge along its border in the first half of its time,
+ * then its plate fills from the edge inward; before it starts it is not drawn. A spotlight greys and darkens the
+ * world under the realms it names (area ids or sides), and lifts their plates, their shadows falling further.
  */
-function drawRealms(ctx: Ctx, p: Painted, r: RealmSheets, P: Proj, view: View, u: number, lift: Record<string, number> = {}): void {
+function drawRealms(ctx: Ctx, p: Painted, r: RealmSheets, P: Proj, view: View, u: number, show: RealmsShow = {}): void {
   const st = p.theme.realms!;
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
-  for (const a of r.areas) {
+  const spot = show.spot && show.spot.strength > 0.001 ? show.spot : null;
+  const lit = (a: AreaSheet) => !!spot && (spot.on.includes(a.placed.area.id) || spot.on.includes(a.placed.area.side));
+  const grown = (a: AreaSheet) => show.grows?.[a.placed.area.id] ?? 1;
+  const shown = r.areas.filter((a) => grown(a) > 0);
+  // How far the plate has filled inward: the ring stroked ever wider, cut to the area (half the time, after the edge).
+  const fillMask = (a: AreaSheet, f: number): HTMLCanvasElement => {
+    const c = document.createElement("canvas");
+    [c.width, c.height] = [W, H];
+    const x = c.getContext("2d")!;
+    const xs = a.placed.ring.map((q) => q[0]);
+    const ys = a.placed.ring.map((q) => q[1]);
+    const across = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) / view.mpu * u;
+    x.strokeStyle = "#000";
+    x.lineJoin = x.lineCap = "round";
+    x.lineWidth = Math.max(0.5, f * across);
+    x.beginPath();
+    a.placed.ring.forEach((q, i) => (i ? x.lineTo(P.x(q[0]), P.y(q[1])) : x.moveTo(P.x(q[0]), P.y(q[1]))));
+    x.closePath();
+    x.stroke();
+    return c;
+  };
+  const drawArea = (a: AreaSheet) => {
+    const g = grown(a);
+    const fill = g >= 1 ? 1 : ease01((g - 0.5) / 0.5);
+    if (fill <= 0) return;
+    // Drawn whole, or onto its own sheet first and cut to the part filled so far.
+    const target = fill >= 1 ? ctx : (() => {
+      const c = document.createElement("canvas");
+      [c.width, c.height] = [W, H];
+      return c.getContext("2d")!;
+    })();
     if (a.plate) {
-      const l = lift[a.placed.area.id] ?? 0;
-      ctx.save();
-      ctx.globalCompositeOperation = "multiply";
-      ctx.globalAlpha = st.shadow.alpha * (1 + 0.5 * l);
-      ctx.translate(st.shadow.x * (1 + 2 * l) * u, st.shadow.y * (1 + 1.6 * l) * u);
-      drawSheet(ctx, a.shadow!, P, view, u);
-      ctx.restore();
-      drawSheet(ctx, a.plate, P, view, u, st.plate);
+      const l = lit(a) ? spot!.strength : 0;
+      target.save();
+      target.globalCompositeOperation = "multiply";
+      target.globalAlpha = Math.min(1, st.shadow.alpha * (1 + 0.5 * l));
+      target.translate(st.shadow.x * (1 + 2 * l) * u, st.shadow.y * (1 + 1.6 * l) * u);
+      drawSheet(target, a.shadow!, P, view, u);
+      target.restore();
+      // Lifted: the plate and its edge rise towards the light, up and to the left.
+      target.save();
+      target.translate(-LIFT[0] * l * u, -LIFT[1] * l * u);
+      drawSheet(target, a.plate, P, view, u, st.plate);
+      target.restore();
     } else {
       // An ally: its ground hatched in a lighter shade of its patron's colour, on screen so the hatch keeps its size.
       const pc = document.createElement("canvas");
@@ -1183,40 +1275,74 @@ function drawRealms(ctx: Ctx, p: Painted, r: RealmSheets, P: Proj, view: View, u
       h.fillRect(0, 0, W, H);
       h.globalCompositeOperation = "destination-in";
       drawSheet(h, a.mask, P, view, u);
+      target.save();
+      target.globalAlpha = st.hatch.alpha;
+      target.drawImage(hc, 0, 0);
+      target.restore();
+    }
+    if (target !== ctx) {
+      target.globalCompositeOperation = "destination-in";
+      target.drawImage(fillMask(a, fill), 0, 0);
       ctx.save();
-      ctx.globalAlpha = st.hatch.alpha;
-      ctx.drawImage(hc, 0, 0);
+      ctx.globalAlpha = 0.35 + 0.65 * fill;
+      ctx.drawImage(target.canvas, 0, 0);
       ctx.restore();
     }
-  }
+  };
   // The borders, cut to land (where an outline runs over the sea, the coast is the edge).
-  const bc = document.createElement("canvas");
-  [bc.width, bc.height] = [W, H];
-  const bx = bc.getContext("2d")!;
-  bx.lineCap = "round";
-  bx.lineJoin = "round";
-  for (const a of r.areas) {
-    const ally = a.placed.area.kind === "allied";
-    bx.strokeStyle = ally ? "#d9c08a" : st.edge;
-    for (const s of a.placed.stretches) {
-      bx.lineWidth = (s.edge === "firm" ? 2.2 : s.edge === "disputed" ? 2.6 : 1.8) * u * (ally ? 0.7 : 1);
-      bx.setLineDash(s.edge === "approximate" ? [9 * u, 6 * u] : s.edge === "disputed" ? [0.1, 6 * u] : []);
-      bx.beginPath();
-      s.points.forEach((q, i) => (i ? bx.lineTo(P.x(q[0]), P.y(q[1])) : bx.moveTo(P.x(q[0]), P.y(q[1]))));
-      bx.stroke();
+  const borders = (list: AreaSheet[], l: number) => {
+    const bc = document.createElement("canvas");
+    [bc.width, bc.height] = [W, H];
+    const bx = bc.getContext("2d")!;
+    bx.lineCap = "round";
+    bx.lineJoin = "round";
+    for (const a of list) {
+      const ally = a.placed.area.kind === "allied";
+      bx.strokeStyle = ally ? "#d9c08a" : st.edge;
+      // A growing area's edge draws itself along its border in the first half of its time.
+      const drawn = partOf(a.placed.stretches.map((s) => s.points), Math.min(1, grown(a) / 0.5));
+      a.placed.stretches.forEach((s, i) => {
+        const pts = drawn[i];
+        if (!pts || pts.length < 2) return;
+        bx.lineWidth = (s.edge === "firm" ? 2.2 : s.edge === "disputed" ? 2.6 : 1.8) * u * (ally ? 0.7 : 1) * (1 + 0.4 * l);
+        bx.setLineDash(s.edge === "approximate" ? [9 * u, 6 * u] : s.edge === "disputed" ? [0.1, 6 * u] : []);
+        bx.beginPath();
+        pts.forEach((q, j) => (j ? bx.lineTo(P.x(q[0]), P.y(q[1])) : bx.moveTo(P.x(q[0]), P.y(q[1]))));
+        bx.stroke();
+      });
     }
+    bx.globalCompositeOperation = "destination-in";
+    drawSheet(bx, p.land, P, view, u);
+    ctx.save();
+    ctx.translate(-LIFT[0] * l * u, -LIFT[1] * l * u);
+    ctx.shadowColor = st.glow;
+    ctx.shadowBlur = 5 * u * (1 + l);
+    ctx.drawImage(bc, 0, 0);
+    ctx.shadowColor = "rgba(0,0,0,0.6)";
+    ctx.shadowBlur = 2 * u;
+    ctx.shadowOffsetY = 1 * u;
+    ctx.drawImage(bc, 0, 0);
+    ctx.restore();
+  };
+  for (const a of shown) if (!lit(a)) drawArea(a);
+  borders(shown.filter((a) => !lit(a)), 0);
+  if (spot) {
+    // The world under the spotlight: grey, then darker; the lifted plates come after, untouched.
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalCompositeOperation = "saturation";
+    ctx.globalAlpha = 0.85 * spot.strength;
+    ctx.fillStyle = "#808080";
+    ctx.fillRect(0, 0, W, H);
+    ctx.globalCompositeOperation = "multiply";
+    ctx.globalAlpha = 0.55 * spot.strength;
+    ctx.fillStyle = "#4a4038";
+    ctx.fillRect(0, 0, W, H);
+    ctx.restore();
+    const up = shown.filter(lit);
+    for (const a of up) drawArea(a);
+    borders(up, spot.strength);
   }
-  bx.globalCompositeOperation = "destination-in";
-  drawSheet(bx, p.land, P, view, u);
-  ctx.save();
-  ctx.shadowColor = st.glow;
-  ctx.shadowBlur = 5 * u;
-  ctx.drawImage(bc, 0, 0);
-  ctx.shadowColor = "rgba(0,0,0,0.6)";
-  ctx.shadowBlur = 2 * u;
-  ctx.shadowOffsetY = 1 * u;
-  ctx.drawImage(bc, 0, 0);
-  ctx.restore();
   // The names, in the metal, set into the plate: a dark edge above left, a light one below right.
   for (const n of r.names) {
     const [x, y] = [P.x(n.at[0]), P.y(n.at[1])];
