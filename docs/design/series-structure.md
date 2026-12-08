@@ -48,21 +48,30 @@ Small additions, all optional, so nothing breaks:
 
 ## How episode 4 would use it
 
-Episode 4 "Über Rhône und Alpen" today: 13 parts, 19.75 minutes, no recap, no title card. Proposal, with the blocks marked:
+Episode 4 "Über Rhône und Alpen" today: 13 parts, 19.75 minutes, no recap, no title card. Only the Rhône crossing passage (`der-fluss`, `hanno`, about 260 words) is scripted; the other parts are outline. So the blocks change the **plan** of the episode, not a finished script: two parts are added, the rest keep their minutes, and the scripted passage gains one introduction.
 
-| Time | Part | Block | What it adds |
-|---|---|---|---|
-| 0:00 | `einstieg` 37 Elefanten | Cold open | As it is: elephants, a guarded river, the Alps, a consul on the way |
-| 1:00 | *(new)* Vorspann | Title | "Hannibal · Folge 4 · Über Rhône und Alpen" and the question |
-| 1:15 | *(new)* `wie-er-herkam` Wie er hierher kam | Recap of 1–3 | On the campaign map, year 218: Carthage and Rome in the spotlight; one sentence on the boy at the altar (oath), one on Saguntum and Rome's declaration of war, then Hannibal's banner from New Carthage over the Ebro and the Pyrenees, strength squares falling from 90,000 foot to 50,000. The camera dives at the Rhône. This is the toolkit's map moment 1, now with a script behind it. About 1.25 min, 160 words |
-| 2:30 | `der-fluss` | Introduction | Publius Cornelius Scipio, consul (fact `scipio-consul`): his banner appears at Pisa. Hanno is named but not introduced as a recurring person |
-| | `hanno` … `elefanten-auf-floessen` | Setup `elephants` | The rafts: the first count the viewer should keep (37) |
-| | `drei-tage-zu-spaet` | Meanwhile + Introduction + Setups `scipio-learns`, `spain` | Gnaeus Scipio introduced as the brother sent to Spain; zoom out, two sea arrows part. Plants the second front (paid off in 15) |
-| | `warum-die-alpen` … `der-abgerutschte-weg` | Story | No series blocks needed |
-| | `was-uebrig-blieb` | Callback inside the series | Strength squares: 90,000 at the Ebro (recap), 38,000 at the Rhône, 20,000 in the plain, so the losses of episodes 3 and 4 are one picture. Sets up `who-tells-it` (Hannibal's own inscription) |
-| ~20:30 | last beat of `was-uebrig-blieb` | Cliffhanger | "Im Tal wartet schon ein römisches Heer", led by the consul who came three days too late (`scipio-waits-in-the-po-valley`). The episode ends there; episode 5 tells the first clash |
+Every part, with its start time once the title card and the recap are in:
 
-**Length:** with recap and title the episode runs about 21 minutes; the frame counts inside the target, and 21 is fine (owner).
+| Start | Part | Minutes | Series block | What it adds |
+|---|---|---|---|---|
+| 0:00 | `einstieg` 37 Elefanten | 1 | Cold open | As it is: elephants, a guarded river, the Alps, a consul on the way |
+| 1:00 | *(new)* Vorspann | 0.25 | Title card | Series name, "Folge 4 · Über Rhône und Alpen" and the question |
+| 1:15 | *(new)* `wie-er-herkam` Wie er hierher kam | 1.25 | Recap of 1–3 | Campaign map, 218: one sentence on the oath, one on Saguntum and the declaration of war, then Hannibal's banner from New Carthage over the Ebro and the Pyrenees, strength falling from 90,000 foot to 50,000; the camera dives at the Rhône (the toolkit's map moment 1). About 160 words |
+| 2:30 | `der-fluss` Der Fluss | 1.5 | Introduction | Publius Cornelius Scipio, consul (`scipio-consul`): his banner at Pisa. The only change to the scripted passage |
+| 4:00 | `hanno` Hanno flussaufwärts | 2 | — | Hanno is named, not introduced as someone to keep |
+| 6:00 | `rom-ist-da` Rom ist da | 1.25 | — | |
+| 7:15 | `elefanten-auf-floessen` Elefanten auf Flößen | 1.5 | Setup `elephants` | The count the viewer should keep: 37 |
+| 8:45 | `drei-tage-zu-spaet` Drei Tage zu spät | 0.75 | Meanwhile, introduction, setups `scipio-learns`, `spain` | Gnaeus Scipio introduced as the brother sent to Spain; two sea arrows part (paid off in 15) |
+| 9:30 | `warum-die-alpen` Warum über die Berge? | 1.25 | — | |
+| 10:45 | `die-insel` Die Insel und die zwei Brüder | 1 | — | |
+| 11:45 | `die-erste-falle` Die erste Falle | 2 | — | |
+| 13:45 | `die-zweite-falle` Olivenzweige | 2 | — | |
+| 15:45 | `gipfel` Der Gipfel | 1.75 | — | |
+| 17:30 | `der-abgerutschte-weg` Der abgerutschte Weg | 2 | — | |
+| 19:30 | `was-uebrig-blieb` Was übrig blieb | 1.75 | Callback, setup `who-tells-it`, cliffhanger | Strength: 90,000 at the Ebro (recap), 38,000 at the Rhône, 20,000 in the plain, one picture for the losses of episodes 3 and 4. Last beat, the cliffhanger: "Im Tal wartet schon ein römisches Heer", led by the consul who came three days too late (`scipio-waits-in-the-po-valley`) |
+| 21:15 | end | | | |
+
+**Length:** with recap and title the episode runs about 21¼ minutes; the frame counts inside the target, and 21 is fine (owner).
 
 **Names:** the Rhône half alone brings Scipio, Gnaeus, Hanno, the Volcae, Magilus; the Alps add the Allobroges, Insubres and Taurini. The brief allows three names a viewer must keep. Proposal: introduce only Publius and Gnaeus Scipio as keepers; everyone else is said once and not expected to be remembered.
 
@@ -96,6 +105,19 @@ The screenwriter looks at one episode at a time; nobody looks after the arc. The
 | New facts | Proposes new callbacks and threads across episodes | Uses them in beats |
 
 It starts small: episode 4's series plan (recap of 1 to 3, cliffhanger into 5) and one page of all threads. Like the other roles it stays a draft until it has been used by hand and the owner has corrected it.
+
+## When the showrunner acts
+
+The order of work per episode is decided ([episode-pages-and-pipeline](episode-pages-and-pipeline.md#part-3-from-script-to-published-video)); the showrunner adds two steps to it and one to the night, and needs no routine of its own (proposal):
+
+| When | Step | Showrunner does | Then |
+|---|---|---|---|
+| An episode becomes firm (`content/production.json`) | between 0 (outline) and 1 (script) | **Series plan**: blocks and minutes in `parts`, what the recap carries, who is introduced, threads, the cliffhanger | The owner approves the plan with the question; the screenwriter writes beats |
+| The script has passed the fact-checker | after 2 (script check), beside 3 (storyboard) | **Continuity review** against the earlier episodes | Findings as a `lane:script` issue |
+| Nightly, in the Propose run (05:07) | where new facts reach episodes | Suggests callbacks and threads the new facts open across episodes, in the Propose pull request | The owner picks |
+| Weekly, in the Product owner run (Sunday) | series health | Open setups no episode pays off, people introduced twice | In the weekly report |
+
+In the pilot all of it is done by hand in this thread; the two runs get the showrunner's steps only after it has worked by hand once.
 
 ## How it is put into practice
 
