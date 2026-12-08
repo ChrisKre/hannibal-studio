@@ -108,16 +108,27 @@ It starts small: episode 4's series plan (recap of 1 to 3, cliffhanger into 5) a
 
 ## When the showrunner acts
 
-The order of work per episode is decided ([episode-pages-and-pipeline](episode-pages-and-pipeline.md#part-3-from-script-to-published-video)); the showrunner adds two steps to it and one to the night, and needs no routine of its own (proposal):
+The order of work per episode is decided ([episode-pages-and-pipeline](episode-pages-and-pipeline.md#part-3-from-script-to-published-video)); the showrunner adds two steps to it and a weekly run over the whole series:
 
 | When | Step | Showrunner does | Then |
 |---|---|---|---|
 | An episode becomes firm (`content/production.json`) | between 0 (outline) and 1 (script) | **Series plan**: blocks and minutes in `parts`, what the recap carries, who is introduced, threads, the cliffhanger | The owner approves the plan with the question; the screenwriter writes beats |
 | The script has passed the fact-checker | after 2 (script check), beside 3 (storyboard) | **Continuity review** against the earlier episodes | Findings as a `lane:script` issue |
-| Nightly, in the Propose run (05:07) | where new facts reach episodes | Suggests callbacks and threads the new facts open across episodes, in the Propose pull request | The owner picks |
-| Weekly, in the Product owner run (Sunday) | series health | Open setups no episode pays off, people introduced twice | In the weekly report |
+| Weekly, the Showrunner routine (after the hand run) | over the whole series | Refines the series plan from the week's facts and Propose changes: new callbacks, threads and transitions; open setups no episode pays off; people introduced twice | A pull request; changes to firm episodes wait for the owner |
 
-**Who starts what.** The series plan and the continuity review are started **by hand** in a thread, like the script itself: no routine writes scripts today ([production-roles](production-roles.md#who-picks-up-what-queues-from-the-files)). If script writing gets a routine later, the series plan becomes its first step. Only the last two rows ride on existing routines (Propose, Product owner), and only after the showrunner has worked by hand once. No separate showrunner routine: an episode becomes firm every few weeks, not every night.
+**Who starts what** (owner, 8 Dec: [decisions](../decisions.md)). The showrunner becomes a **weekly routine** that builds and refines the series plan from the facts and the Propose run's changes; the screenwriter takes its input. It is defined and scheduled only after **one run by hand** (episodes 1 to 7, episode 4 in full) that the owner has seen. Until then the rows above are done by hand in a thread.
+
+## The series plan in the workflow (owner, 8 Dec: stories)
+
+The owner asked that the series plan be linked from the Episode pages, be part of the whole production chain, and that he can talk to the showrunner about it, with his feedback written down and handed over. Proposal, in three stories:
+
+| Piece | Story | Lane |
+|---|---|---|
+| **The plan's home** (built, [content](../content.md#series-plan-contentseriesplanjson)): `content/series/plan.json` (arcs, introductions, blocks per episode, ideas, replies to the owner's comments), the showrunner its one writer; the series plan as a step between outline and script in [episode-pages-and-pipeline](episode-pages-and-pipeline.md) and [production-roles](production-roles.md); the weekly Showrunner routine in [routines](../routines.md); the script role reads the plan first | [#232](https://github.com/ChrisKre/hannibal-studio/issues/232) | Script |
+| **On the Episode pages**: a Series tab (arcs across episodes, introductions, open setups, ideas), each episode's part of the plan on its page, comments and ticks per arc, block and idea in the store; the Read run turns open series comments into one issue for the showrunner each night, and the plan's `replies` answer each comment (`answered`, or `declined` with why) | [#233](https://github.com/ChrisKre/hannibal-studio/issues/233) | Studio app |
+| **The check**: what the plan names exists; people introduced twice or named too early; setups never paid off; blocks past the episode's minutes; firm episodes without a plan | [#234](https://github.com/ChrisKre/hannibal-studio/issues/234) | Harness |
+
+The feedback loop is the storyboard's ([#158](https://github.com/ChrisKre/hannibal-studio/issues/158)): the owner comments on the page, the night run (or the thread at once, when he says so) files it, the showrunner's next run answers every comment in the plan and the page shows the answer.
 
 ## How it is put into practice
 

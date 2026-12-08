@@ -93,6 +93,20 @@ Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It 
 
 Hard rules, besides AGENTS.md: one issue per run; never push to `main`; never merge; never start the next plan step; never write German script text; never touch `content/checks/`, `content/verdicts/`, `content/scripts/`, `content/scenes/`.
 
+## Showrunner: weekly (defined, not switched on)
+
+Decided by the owner on 8 Dec 2026 ([decisions](decisions.md), [#226](https://github.com/ChrisKre/hannibal-studio/issues/226)): a weekly routine **after one run by hand** (hand run 1, 8 Dec: episodes 1 to 7, in `content/series/plan.json`). **Not scheduled yet**: the owner switches it on once he has seen the hand run. Planned: Saturdays 06:17 Berlin, after the week's Read, Propose and Verify runs. It needs no library (it reads facts' claims and hooks, not book passages). Role: [showrunner](design/roles/showrunner.md); format: [content](content.md#series-plan-contentseriesplanjson).
+
+1. Read [AGENTS.md](../AGENTS.md), the [series brief](series-brief.md), [storytelling](storytelling.md), the [series structure](design/series-structure.md), the role, and `content/series/plan.json`. **Stop** if a Showrunner pull request (`routine/showrunner-*`) is still open.
+2. **The owner's comments first**: open `lane:script` issues for the showrunner, and comments under `series:` in the Episode pages store. Answer every one in `replies` (`answered` with this run's id in `changed_in`, or `declined` with why) and make the change it asks, within the rules.
+3. **What changed this week**: the facts and events merged since the last run (`git log` on `content/facts/`, `content/events/`, `content/episodes/`), the Propose pull requests, new scripts and reviews. For each episode they touch, update its blocks; look across episodes for new callbacks, setups, arcs and transitions the new facts open, and add them to `ideas` (or straight into an episode's blocks where it is not firm).
+4. **Firm episodes** (`content/production.json` and the next three): each must have a plan. Write the missing ones. A plan that asks for a part the outline lacks marks it `new_part`; it does not change the episode file.
+5. **Continuity review** of every script changed this week: the recap says no more than the earlier scripts and facts; a person is introduced once and before being named bare; each setup is paid off later or listed. Findings go into one `lane:script` issue.
+6. **Research needs**: update `research`; open a `lane:research` story in the episode's milestone for each new one (unless one is open).
+7. Every block names facts that exist, or a `gap`. `npm run check` and `npm test` must pass. Branch `routine/showrunner-DATE`, a pull request labelled `routine` and `owner-review`, whose body lists: the owner's comments and the reply to each, what changed per episode, new ideas, research stories opened.
+
+Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues); never write facts, events, verdicts, reviews, beats, briefs, scenes or episode files; never change a title, question, number or status; a cliffhanger or callback names only what its facts say.
+
 ## Product owner: weekly
 
 Approved by the owner on 7 Dec 2026 in the project thread; it combines the Groom and Audit ideas of the workflow plan. **Switched on 7 Dec 2026, Sundays at 19:47 Berlin**, as a scheduled task of the project, so it can see the library's reading logs. Refined over time in [#96](https://github.com/ChrisKre/hannibal-studio/issues/96) and its open [design page](design/product-owner-routine.md).

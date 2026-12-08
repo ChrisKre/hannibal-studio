@@ -23,6 +23,7 @@ Most of the chain was decided on 7 December ([episode-pages-and-pipeline](episod
 
 | Owner's name | Skill (lane) | Its checker | Draft |
 |---|---|---|---|
+| Showrunner (added 8 Dec, [series-structure](series-structure.md)) | `showrunner` (Script), a weekly routine after one hand run | The owner on the Series tab; `npm run check` ([#234](https://github.com/ChrisKre/hannibal-studio/issues/234)) | [roles/showrunner.md](roles/showrunner.md) |
 | Screenwriter | `script` (Script) | `fact-checker` agent, sentence by sentence | [roles/script.md](roles/script.md) |
 | Map designer | `map` (Map) | The owner on stills; the map's tests | [roles/map.md](roles/map.md) |
 | Scene designer | `scene` (Scene) | `npm run check` on source tags; `film-review` and a test viewer; the owner | [roles/scene.md](roles/scene.md) |
@@ -102,7 +103,8 @@ The episode's status alone cannot drive every role: a storyboard and a scene hav
 
 | Role | Picks up an episode when | Does | Hands to |
 |---|---|---|---|
-| Screenwriter | It is firm ([production.json](../content.md#nightly-proposals-contentproductionjson-npm-run-proposals)), at `outline`, has parts, and its question is approved; or it is at `draft` and has open script comments | Script draft from the parts; gaps as `missing` questions and research stories; fact-checker; status `draft`, then `review` when nothing is unsupported | Research (gaps), scene designer (beats) |
+| Showrunner | Weekly; or an episode becomes firm and has no series plan; or the owner has open comments on the Series tab | Series plan in `content/series/plan.json`: arcs, introductions, blocks per episode, ideas, research needs; a reply to every comment; continuity review of a new script | Screenwriter (the plan), Research (`research` needs as stories) |
+| Screenwriter | It is firm ([production.json](../content.md#nightly-proposals-contentproductionjson-npm-run-proposals)), at `outline`, has parts, its question is approved and it has a series plan; or it is at `draft` and has open script comments | Script draft from the parts; gaps as `missing` questions and research stories; fact-checker; status `draft`, then `review` when nothing is unsupported | Research (gaps), scene designer (beats) |
 | Researcher | A part names `missing`, a beat rests on a fact that is not verified, or the fact-checker found a sentence `partly` | Research stories into the queue; the Read run reads them; facts verified | Screenwriter: the beat can be written or firmed up |
 | Scene designer | At `draft` or later and it has no brief; or the brief is older than its beats; or it has open storyboard comments | Brief version N+1 with stills; `needs` as Map issues | Map designer (needs), the owner (the board) |
 | Map designer | An open `lane:map` issue from a brief's `needs`, oldest firm episode first | Stage, places, look elements, stills; within style.md, new looks only on the style sheet | Scene designer: the ground |

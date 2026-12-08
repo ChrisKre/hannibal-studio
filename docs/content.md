@@ -290,6 +290,40 @@ Built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124), as deci
 - `npm run proposals [-- --json]` lists tonight's work for the Propose run ([routines](routines.md#propose-daily-after-read)): every episode whose outline or script has not seen the facts on its events, with the new facts, the events that carry them, the kind of proposal (`outline`, `script`, `correction`) and why it waits for the owner, if it does; and every **event that no episode tells** (also a warning in `npm run check`), so that a new event from Read finds its episode.
 - **Outline-only changes merge themselves** ([lanes](lanes.md#workflow)): a change to an episode file that is at `outline` before and after, is not firm, and touches only `events`, `gaps` and `seen` is small. A new or removed episode, any other key (title, question, number, threads, parts, note), a firm episode or any later status is big.
 
+## Series plan: `content/series/plan.json`
+
+The showrunner's plan for the series as one story ([#232](https://github.com/ChrisKre/hannibal-studio/issues/232); decided by the owner on 8 Dec 2026, [decisions](decisions.md); [design](design/series-structure.md), [role](design/roles/showrunner.md)). One file; **the showrunner is its one writer**. The screenwriter reads an episode's part of it before writing beats; the Episode pages show it ([#233](https://github.com/ChrisKre/hannibal-studio/issues/233)); `npm run check` judges it ([#234](https://github.com/ChrisKre/hannibal-studio/issues/234)). It writes no beats and no claims: every entry names the facts it would rest on, or says what is missing in `gap`.
+
+```json
+{
+  "run": "hand-1", "date": "2026-12-08", "note": "…",
+  "arcs": [{ "id": "37-elefanten", "title": "37 Elefanten", "thread": "elephants", "tells": "…",
+             "steps": [{ "episode": "ueber-die-alpen", "what": "…", "facts": ["elephants-thirty-seven"], "gap": "…" }] }],
+  "introductions": [{ "id": "publius-scipio", "entity": "publius-scipio", "name": "…", "episode": "ueber-die-alpen", "keep": true, "facts": ["scipio-consul"], "gap": "…" }],
+  "episodes": { "ueber-die-alpen": { "blocks": [
+    { "id": "recap", "kind": "recap", "minutes": 1.25, "what": "…", "facts": ["…"], "recalls": ["krieg-in-der-toga"],
+      "part": "wie-er-herkam", "new_part": true, "entity": "…", "arc": "…", "gap": "…" } ] } },
+  "ideas": [{ "id": "…", "what": "…", "episodes": ["…"], "facts": ["…"], "state": "open" }],
+  "research": [{ "id": "sempronius", "ask": "…", "for": ["ticinus", "trebia"], "passage": "Polybius 3.68-3.71" }],
+  "replies": [{ "comment": "COMMENT-ID", "state": "answered", "why": "…", "changed_in": "hand-2" }]
+}
+```
+
+- **Ids are stable**: the owner's comments on the pages attach to `series:ARC`, `series:EPISODE:BLOCK` and `series:idea:ID`. A block's id is its kind, with `-2`, `-3` for a second of the same kind in an episode. Renaming an id orphans its comments; the showrunner keeps them.
+- **Block kinds**: `cold-open`, `title`, `series-opening` (episode 1, instead of a recap), `recap`, `introduction`, `setup`, `callback`, `flashback`, `meanwhile`, `cliffhanger`. `minutes` on frame blocks (cold open, title, recap, cliffhanger); blocks inside a part have none and count against the part. `part` names the episode's part where it has `parts`; `new_part` marks a part the plan asks for and the outline does not have yet (the showrunner proposes it; the outline changes in a pull request the owner approves).
+- `recalls` names earlier episodes a recap or callback draws on; `arc` ties a block to an arc; `entity` to the person introduced.
+- **Introductions**: `keep` true for a name the viewer must keep (at most three new ones an episode, [series brief](series-brief.md)), false for one said once. `entity` where the entity exists, else `name` and a `gap`.
+- **Replies** answer the owner's comments, one per comment: `answered` (with `changed_in`, the run that changed it), `declined` (with `why`) or `open`.
+- `research` lists the facts the plan needs and does not have, for research stories in the episode's milestone.
+
+**`npm run check` judges it** (`src/check/series.ts`, [#234](https://github.com/ChrisKre/hannibal-studio/issues/234)):
+
+| Error | Warning |
+|---|---|
+| A fact, entity, event, episode, arc or part it names does not exist (a part may be missing when `new_part` is set); a block kind not in the list; an id used twice among arcs, introductions, ideas, research or one episode's blocks; a reply to a comment answered twice, with another state, `declined` without `why` or `answered` without `changed_in`; an introduction with neither `entity` nor `name` and `gap` | A person introduced in two episodes (in `introductions` or by a block's `entity`); a person named in a script beat of an earlier episode than the one that introduces them (their name or a source's name for them, whole words); a `setup` without an `arc`, or whose arc no later episode carries (a block or an arc step); `recalls` naming an episode that does not come before; frame blocks in a part longer than the part; an episode past about 20 minutes (over 22: its parts' minutes plus frame blocks outside them); a firm episode with no blocks in the plan |
+
+`npm run status` says under each episode whether the plan has blocks for it and how many of the owner's series comments on it are `open` in `replies`.
+
 ## Episode pages
 
 One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114), built 7 Dec 2026), holds the **series overview** (`#` alone) and **one page per episode** (`#ID`, e.g. `#ueber-die-alpen`). `npm run pages -- OUT` builds it from the files alone (`src/app/pages.ts`, page code in `src/app/episode-page.html`); the files stay the truth, and the page is published again after a change ([routines](routines.md#read-daily), step 7).

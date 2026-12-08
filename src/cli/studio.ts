@@ -28,6 +28,7 @@ import { releaseCommand } from "../scene/release.ts";
 import { placeCommand } from "../scene/placement.ts";
 import { planText, proposals } from "../check/proposals.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
+import { openSeriesComments, readSeriesPlan, SERIES_PLAN, type SeriesPlan } from "../check/series.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -99,12 +100,21 @@ function status(): number {
   }
   const episodes = p.ids("episodes");
   if (episodes.length) {
+    let plan: SeriesPlan | undefined;
+    try {
+      plan = readSeriesPlan(p);
+    } catch {
+      console.log(`\nThe series plan (${SERIES_PLAN}) cannot be read. Run: npm run check`);
+    }
+    const comments = openSeriesComments(plan);
     console.log(`\nEpisodes:`);
     for (const id of episodes.sort((a, b) => (p.read<Episode>("episodes", a)!.number ?? 0) - (p.read<Episode>("episodes", b)!.number ?? 0))) {
       const e = p.read<Episode>("episodes", id)!;
       const { next, needs } = episodeNeeds(p, e);
       const what = !next ? "" : needs.length ? `; for ${next} it needs ${needs.join("; ")}` : next === "review" ? "; ready for review" : `; ready for ${next}, which the owner approves`;
       console.log(`  ${String(e.number).padStart(2)} ${id} (${e.title}): ${e.status}${what}`);
+      const open = comments.get(id) ?? 0;
+      console.log(`       series plan: ${plan?.episodes?.[id]?.blocks?.length ? "yes" : "none"}${open ? `; ${open} series comment${open === 1 ? "" : "s"} of the owner open` : ""}`);
       for (const st of staleness(p, e)) console.log(`       stale: ${staleText(st)}`);
     }
   }
