@@ -1,0 +1,35 @@
+{
+  "title": "Rome hears: beaten in a great battle",
+  "facts": [
+    "praetor-great-battle",
+    "goldsworthy-pomponius-announces",
+    "centenius-news-three-days"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "praetor-great-battle"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle",
+    "centenius-cavalry-lost"
+  ],
+  "before": [
+    "fabius-the-delayer"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

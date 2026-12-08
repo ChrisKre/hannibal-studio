@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that near the Adriatic Hannibal bathed his horses with old wine, of which he had a great store, and cured them of the scab",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "by bathing his horses with old wine, of which he had a great store, cured them of the scab"
+    },
+    {
+      "source": "polybius-greek-3-88",
+      "words": "τοῖς παλαιοῖς οἴνοις"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The horses were washed in old wine",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "95ebe87565d44a11c91cc3061c7917fab982a2691574d8e21f28e8bf22181dc0"
+  }
+}

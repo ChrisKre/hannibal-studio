@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the news of Thrasymene was three days old at Rome when the loss of Centenius' cavalry was announced, and the Senate concluded that affairs required a commander with absolute powers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "The news of the battle of Thrasymene was three days’ old at Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "when this further disaster was announced"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "require a commander with absolute powers"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Two disasters in three days, and Rome turns to one man",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "47214b524ffdff80074f81f8abaf4d3779452871e0f2d9be1d0c30c07c2189f7"
+  }
+}

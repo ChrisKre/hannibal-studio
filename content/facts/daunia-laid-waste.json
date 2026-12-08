@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal invaded the land of the Daunii, laid the country waste beginning from Luceria, a Roman colony, and then plundered all Daunia without resistance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "Hannibal first invaded the territory of the Daunii, beginning from Luceria, a Roman colony, and laid the country waste"
+    },
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "plundered all Daunia without resistance"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "All Daunia plundered without resistance",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-luceria-captured"
+  ],
+  "compared": {
+    "hash": "6d746303d494d9468c17f16ac631ebf4167095cef9574d6fd1f0c4f9e9a3fb34"
+  }
+}

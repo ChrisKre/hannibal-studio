@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that when the news of Thrasymene reached Rome, the leading men had to assemble the people and tell them the truth, and the praetor said from the Rostra: 'We have been beaten in a great battle'",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "were forced to assemble the people and tell them the truth"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "When the Praetor, therefore, from the Rostra said, We have been beaten in a great battle"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome hears it plainly: beaten in a great battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "470c42decea3bff7a892793d4cab1c0c99a47289a4b0a8dc99a4dbc99bb90aab"
+  }
+}

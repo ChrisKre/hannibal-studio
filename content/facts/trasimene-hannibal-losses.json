@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Hannibal buried those of highest rank who had fallen in his army, about thirty, and that his total loss was fifteen hundred, most of them Celts",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "buried those of highest rank who had fallen in his army, amounting to about thirty"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "the total number of his loss being fifteen hundred, most of whom were Celts"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fifteen hundred dead on Hannibal's side, most of them Celts",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "100bbbc7c1caed88a061586e567571bd8ab09ffb6c04b8968f3e7e88e1b99935"
+  }
+}

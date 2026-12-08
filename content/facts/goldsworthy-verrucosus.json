@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says Fabius was nicknamed Verrucosus, 'spotty', because of a prominent wart on his face, and had been considered a dull child lacking in initiative",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    }
+  ],
+  "hook": "The man who held off Hannibal was nicknamed Spotty, for a wart",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b2c33aba8136d73d61980544dff481ed3bb70043274ecb59308bbb70e60cf6b5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says a consul normally named a dictator, but since Geminus could not reach Rome an election was held, and the centuries chose Quintus Fabius Maximus as dictator with Marcus Minucius Rufus as Master of Horse; he says Livy may not have been right that the title was therefore prodictator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "No consul could reach Rome, so the people chose the dictator",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "41c0962cca876753dd5d1bb9c17416d84340b1d44e31f74903e2bbde782a14e0"
+  }
+}

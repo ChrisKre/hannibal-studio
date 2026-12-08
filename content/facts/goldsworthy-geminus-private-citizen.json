@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the two forces met at Narnia; Fabius, escorted by twenty-four lictors, had Geminus told to come before him as a private citizen without his symbols of office, took over his soldiers and sent him to Ostia to command the fleet as proconsul",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p192"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The consul had to meet the dictator as a private citizen",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "98b463600407ddcdbd5d1daca2b1ba7162de736f82dae6d59dcf25dd4627b483"
+  }
+}

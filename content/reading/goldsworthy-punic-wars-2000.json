@@ -213,6 +213,73 @@
         "ticinus-cavalry-battle"
       ],
       "note": "No endnote on the page (note 5 falls on p171: Dio 56.32, Tacitus Ann. 6.35, Connolly on the saddle; 6: Polybius 3.64.1-65.11, 10.3.3-6, Livy 21.45.1-46.10). Not written yet: dispositions, the charge before the velites threw, the standing melee, the four-horned saddle; better read with p171 and Polybius 3.65"
+    },
+    "p190": {
+      "date": "2026-12-08",
+      "hash": "6fcf9fdf8c5a61b423c55b020b5948a14b31f23dd3f33fcfdb28f569b6e3463b",
+      "facts": [
+        "goldsworthy-flaminius-body",
+        "goldsworthy-trasimene-rare-feat",
+        "goldsworthy-pomponius-announces",
+        "centenius-cavalry-taken",
+        "trasimene-hannibal-losses",
+        "praetor-great-battle"
+      ],
+      "covered": [],
+      "note": "Endnotes ch.7 25: Trasimene Polybius 3.84-85.5 (OCR has 3. 9-85. 5), Livy 22.4.1-7.5, Ovid Fasti 6.767-8, Silius 5.132, Rosenstein (1990); 26: Polybius 3.86.1-5, Livy 22.8.1 (Centenius, written from Polybius as centenius-cavalry-taken); 27: Livy 22.7.6-14, 8.2-4 (Pomponius, the families at the gates; Livy 22.1-48 is not in the library). Burials and losses written from Polybius 3.85 (trasimene-hannibal-losses), the praetor from Polybius 3.85 (praetor-great-battle). Not written: Goldsworthy on Roman scouting and on Livy's scenes at the gates (views; a later run may add them)"
+    },
+    "p191": {
+      "date": "2026-12-08",
+      "hash": "0f9ed3ad68caf2b6957a90e4bd4221a7a26073448b0263883c48d1b35726b6d5",
+      "facts": [
+        "centenius-news-three-days",
+        "goldsworthy-dictator-since-249",
+        "goldsworthy-dictator-elected",
+        "goldsworthy-fabius-career",
+        "goldsworthy-verrucosus",
+        "goldsworthy-not-parties",
+        "goldsworthy-flaminius-rites",
+        "dictator-twenty-four-lictors"
+      ],
+      "covered": [
+        "fabius-made-dictator"
+      ],
+      "note": "Endnotes 27: Livy 22.8.2-4; 28: Polybius 3.87.6-9, Livy 22.8.5-7 (only the tribunes keep power: Polybius 3.87, dictator-twenty-four-lictors); 29: Plutarch Fabius 1-4 (not in the library); 30: Livy 22.9.7-10.10 (not in the library)"
+    },
+    "p192": {
+      "date": "2026-12-08",
+      "hash": "cffb1ab1c1fead30946fce7fb91efdfd38ab234e857e52454652821a84ff478a",
+      "facts": [
+        "goldsworthy-flaminius-rites",
+        "goldsworthy-geminus-private-citizen",
+        "servilius-sent-to-rome",
+        "goldsworthy-dictator-on-horseback",
+        "adriatic-after-ten-days",
+        "order-to-kill-adults",
+        "hunger-mange",
+        "horses-bathed-in-old-wine"
+      ],
+      "covered": [],
+      "note": "Endnotes 31: Livy 22.11.1-9, Plutarch Fabius 4 (the horse); 32: Polybius 3.86.8-87.5, Livy 22.9.1-5. Polybius 3.88.8: the Greek has Narnia where Shuckburgh prints Daunia (servilius-sent-to-rome). Goldsworthy's sour wine (acetum) against Polybius' old wine not written as a rival"
+    },
+    "p193": {
+      "date": "2026-12-08",
+      "hash": "4aa8827a2b53640050bc29c774f13fe8a199e541637b150d5d6ee8147af500d0",
+      "facts": [
+        "first-message-by-sea",
+        "goldsworthy-little-aid",
+        "daunia-laid-waste",
+        "goldsworthy-luceria-captured",
+        "fabius-camps-near-aecae",
+        "goldsworthy-fabius-wise",
+        "fabius-picks-off-foragers",
+        "goldsworthy-refuge-order",
+        "romans-two-days-behind"
+      ],
+      "covered": [
+        "fabius-refuses-battle"
+      ],
+      "note": "Endnote 33: Polybius 3.88.1-90.6, Livy 22.12.1-12; Erdkamp (1992) argues Livy grossly exaggerated how far Fabius deprived Hannibal of food; routes Lazenby (1978) 66-71, Connolly (1981) 177-82; the slang 'kicking in the stomach' Plutarch Lucullus 11.1 (not written). Rival: goldsworthy-luceria-captured (captured) against daunia-laid-waste (Polybius: laid the country waste from Luceria)"
     }
   }
 }

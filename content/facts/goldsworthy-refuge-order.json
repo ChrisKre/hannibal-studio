@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the local population were told to take refuge in fortified strongholds, taking with them or destroying their animals and food, although it is unclear how perfectly this order was obeyed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p193"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Empty the land before the enemy, if people obeyed",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9ae051bae41e69ff01d8ab1606720ae84260b61dbb45fc3d412f36ed7d7be93e"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy says Fabius publicly emphasized Flaminius' failure to carry out the proper religious rites earlier in the year, and persuaded the Senate to consult the Sibylline Books",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p192"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius blamed the defeat on neglected gods, and Rome listened",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2f4607661b626ab6a1f3d1a0093048e5bac1573b167dd9d4ef9c085fb1f0d3ef"
+  }
+}
