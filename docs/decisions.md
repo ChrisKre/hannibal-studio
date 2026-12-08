@@ -2,6 +2,13 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: the campaign map in the Gilded look
+
+| Decision | Why |
+|---|---|
+| **Realms on the campaign map are drawn Gilded** (owner, 8 Dec, Map thread, on the [design canvas](https://claude.ai/artifact/Bqs5N9oJqMNuS8pUB9gbay); [design](design/campaign-map-gilded.md)): raised plates in the side's colour over antique evening light and a teal sea, a gold edge, stronger relief, the woods kept. Rome crimson, Carthage Tyrian purple | Of six experiments and four mixes he chose this one; the blended colours before looked muddy |
+| **The edge shows how sure we are**, per stretch of border: solid gold where a fact fixes it, dashed for a reading, dotted where disputed. **Allies are hatched**, not plated. **Shapes follow coasts, rivers and ridges.** **Realm names in gold set into the plates.** **Growth and spotlight are animations** tied to events ([#211](https://github.com/ChrisKre/hannibal-studio/issues/211)-[#214](https://github.com/ChrisKre/hannibal-studio/issues/214)) | The promise "true or marked" becomes visible on the map; solid plates expose every edge, so the edges must be drawn with care and say what backs them |
+
 ## 8 December 2026: the storyboard starts from cast lists and element canvases
 
 | Decision | Why |
