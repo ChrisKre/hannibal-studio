@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the consul crossed from Lilybaeum to the island of Melita, which the Carthaginians held, and on his arrival the garrison's commander Hamilcar son of Gisgo, with nearly 2,000 soldiers, the town and the island, was handed over to him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-51",
+      "words": "in insulam Melitam, quae a Carthaginiensibus tenebatur, traiecit"
+    },
+    {
+      "source": "livy-latin-21-51",
+      "words": "cum paulo minus duobus milibus militum oppidumque cum insula traditur"
+    },
+    {
+      "source": "livy-spillan-21-51",
+      "words": "passed over himself from Lilybaeum to the island Melita, which was held in possession by the Carthaginians"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "An island Carthage held passes to Rome while Hannibal comes into Italy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "936656c9301ae68e0b8c85e3a3b45e861fc5d349e96814e3da762b44966149f8"
+  }
+}

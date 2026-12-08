@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Hannibal left Hanno as commander of all the country on this side of the river, and as master over the Bargusii, whom he most distrusted for their goodwill towards Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-35",
+      "words": "ἡγεμόνα μὲν ἐπὶ πάσης κατέλιπε τῆς ἐπὶ τάδε τοῦ ποταμοῦ χώρας Ἄννωνα"
+    },
+    {
+      "source": "polybius-greek-3-35",
+      "words": "μάλιστα γὰρ τούτοις ἠπίστει διὰ τὴν πρὸς Ῥωμαίους εὔνοιαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-35",
+      "words": "he left Hanno in chief command of all the district north of the Iber, and with absolute authority over the Burgusii"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The land between the Ebro and the Pyrenees is newly won, and held by a commander with his own force",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1c499022097a387ae9fc9d057552e444a3cf00bca961b6b7c8625a7206558052"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says that after the decisive battle of the Libyan war the rest of Libya at once submitted to the Carthaginians, so that the war ended with Carthage master of Libya again",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-1-88",
+      "words": "τὰ μὲν οὖν ἄλλα μέρη τῆς Λιβύης μετὰ τὴν μάχην εὐθέως ὑπήκουσε τοῖς Καρχηδονίοις"
+    },
+    {
+      "source": "polybius-greek-1-88",
+      "words": "μὴ μόνον κυριεῦσαι πάλιν τῆς Λιβύης τοὺς Καρχηδονίους"
+    },
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "enabled her not only to re-establish her authority over Libya"
+    }
+  ],
+  "hook": "Carthage comes out of the mercenary war master of its African land again",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e43b26cdab5cef83d1e925279b928cb42899e05869190c05ab9de1482acc74b7"
+  }
+}

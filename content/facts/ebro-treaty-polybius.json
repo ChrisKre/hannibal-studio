@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says the Romans, fearing the Celts, made a treaty with Hasdrubal in which the rest of Iberia was passed over in silence and the Carthaginians were not to cross the river called Iber in arms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-13",
+      "words": "τὴν μὲν ἄλλην Ἰβηρίαν παρεσιώπων"
+    },
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "the Carthaginians, without saying anything of the rest of Iberia, engaged not to cross the Iber in arms"
+    },
+    {
+      "source": "polybius-shuckburgh-3-27",
+      "words": "the Carthaginians should not cross the Iber with arms"
+    }
+  ],
+  "hook": "In Polybius the Ebro is a line Carthage may not cross in arms, and says nothing of Saguntum",
+  "status": "compared",
+  "disputed_by": [
+    "livy-ebro-treaty-saguntum-free"
+  ],
+  "compared": {
+    "hash": "7f0a1c0bd8e7a9f96945681233ede6d12a94deb38a0cf4ded597053a660320e9"
+  }
+}

@@ -1,4 +1,20 @@
 {
   "kind": "place",
-  "name": "Iberia (Spain)"
+  "name": "Iberia (Spain)",
+  "facts": [
+    {
+      "fact": "carthage-held-most-of-iberia",
+      "from": "221"
+    },
+    {
+      "fact": "livy-all-south-of-ebro-punic",
+      "at": "hannibal-subdues-the-interior",
+      "from": "220"
+    },
+    {
+      "fact": "hanno-rules-north-of-the-ebro",
+      "at": "over-the-ebro",
+      "from": "218"
+    }
+  ]
 }

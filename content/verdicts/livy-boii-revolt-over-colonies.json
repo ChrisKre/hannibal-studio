@@ -1,0 +1,9 @@
+{
+  "fact": "livy-boii-revolt-over-colonies",
+  "hash": "58e407b56c31ad58ce5258c9203dc35ab2e84f4dfb105ffe27a4d4edb0a2bfc0",
+  "verdict": "supported",
+  "reason": "Livy 21.25 [2] says 'Boi sollicitatis Insubribus defecerunt nec tam ob veteres in populum Romanum iras quam quod nuper circa Padum Placentiam Cremonamque colonias in agrum Gallicum deductas aegre patiebantur'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

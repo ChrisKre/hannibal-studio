@@ -2,6 +2,11 @@
   "kind": "people",
   "name": "the Insubres",
   "facts": [
-    "down-among-the-insubres"
+    "down-among-the-insubres",
+    {
+      "fact": "boii-revolt-polybius",
+      "at": "boii-revolt",
+      "from": "218"
+    }
   ]
 }

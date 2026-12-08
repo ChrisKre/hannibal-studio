@@ -1,4 +1,10 @@
 {
   "kind": "place",
-  "name": "Syracuse"
+  "name": "Syracuse",
+  "facts": [
+    {
+      "fact": "hiero-friend-and-ally",
+      "at": "hiero-joins-rome"
+    }
+  ]
 }

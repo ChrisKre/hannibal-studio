@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Sicily",
+  "facts": [
+    {
+      "fact": "rome-holds-sicily-but-hieros-part",
+      "at": "peace-of-241",
+      "from": "241"
+    },
+    {
+      "fact": "sicily-a-praetors-province",
+      "at": "sicily-held-for-rome-218",
+      "from": "218",
+      "to": "218"
+    }
+  ]
+}

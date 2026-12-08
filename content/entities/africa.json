@@ -1,4 +1,16 @@
 {
   "kind": "place",
-  "name": "Africa (Libya)"
+  "name": "Africa (Libya)",
+  "facts": [
+    {
+      "fact": "carthage-masters-libya-again",
+      "at": "libyan-war-ends",
+      "from": "237"
+    },
+    {
+      "fact": "africa-inland-edge-open",
+      "from": "218",
+      "to": "218"
+    }
+  ]
 }

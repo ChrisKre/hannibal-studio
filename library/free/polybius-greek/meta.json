@@ -17,6 +17,76 @@
     ],
     "more": [
       {
+        "book": 1,
+        "chapters": [
+          10,
+          11
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          16,
+          17
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          62,
+          63
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          72,
+          72
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          88,
+          88
+        ]
+      },
+      {
+        "book": 2,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 2,
+        "chapters": [
+          13,
+          13
+        ]
+      },
+      {
+        "book": 2,
+        "chapters": [
+          22,
+          23
+        ]
+      },
+      {
+        "book": 2,
+        "chapters": [
+          36,
+          36
+        ]
+      },
+      {
+        "book": 3,
+        "chapters": [
+          1,
+          8
+        ]
+      },
+      {
         "book": 7,
         "chapters": [
           2,
@@ -92,6 +162,7 @@
     "The arbiter when the translations differ.",
     "At 3.50 this edition has one section 8 where the Loeb (Paton) has sections 8 and 9.",
     "3.33–3.49 added on 7 Dec 2026 (Grow) as rivals to Livy 21.21–30. Paton, the cited translation, could not be fetched for these chapters: LacusCurtius was not reachable from the routine network. Facts from Polybius in this range wait for Paton, or rest on this text with the reason given.",
-    "3.9–3.118 and passages of books 7–11, 14 and 15 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107): one or two events per year from Saguntum to the peace of 201. Paton, the cited translation, was still not reachable (LacusCurtius gave no answer from the cloud network); facts in these chapters rest on this text and the Greek."
+    "3.9–3.118 and passages of books 7–11, 14 and 15 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107): one or two events per year from Saguntum to the peace of 201. Paton, the cited translation, was still not reachable (LacusCurtius gave no answer from the cloud network); facts in these chapters rest on this text and the Greek.",
+    "1.10–11, 1.16–17, 1.62–63, 1.72, 1.88, 2.1, 2.13, 2.22–23, 2.36 and 3.1–8 added on 8 Dec 2026 (#201) for the allegiance claims of 218 BC: Hiero's treaty, the peace of 241, the Libyan war's end and Sardinia, Barcid Spain and the Ebro treaty. Same pinned download; only `more` widened."
   ]
 }

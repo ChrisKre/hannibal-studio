@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the Volciani's answer to the Roman envoys, reproaching Rome for abandoning Saguntum, turned the other peoples of Spain from alliance with Rome, so that no council in Spain gave them a kinder answer",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-19",
+      "words": "quorum celebre per Hispaniam responsum ceteros populos ab societate Romana avertit"
+    },
+    {
+      "source": "livy-latin-21-19",
+      "words": "ab nullo deinde concilio Hispaniae benigniora verba tulere"
+    },
+    {
+      "source": "livy-spillan-21-19",
+      "words": "dissuaded the other states from an alliance with the Romans"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Saguntum's fall costs Rome its friends in Spain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "de2515af5832cccd1f0e896d00009eff19306229b23b723f0d15a95e562b4b0c"
+  }
+}

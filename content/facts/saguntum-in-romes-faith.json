@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says the Saguntines had put themselves into the faith of Rome several years before Hannibal's time, and that Roman envoys told Hannibal to keep away from Saguntum because it lay under Rome's protection",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-30",
+      "words": "Ζακανθαῖοι πλείοσιν ἔτεσιν ἤδη πρότερον τῶν κατʼ Ἀννίβαν καιρῶν ἐδεδώκεισαν αὑτοὺς εἰς τὴν τῶν Ῥωμαίων πίστιν"
+    },
+    {
+      "source": "polybius-greek-3-15",
+      "words": "κεῖσθαι γὰρ αὐτοὺς ἐν τῇ σφετέρᾳ πίστει"
+    },
+    {
+      "source": "polybius-shuckburgh-3-30",
+      "words": "Saguntum had accepted the protection of Rome, several years before the time of Hannibal"
+    }
+  ],
+  "hook": "Rome had a protected friend in Iberia before Hannibal took command",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "30649248a5621d9f61d39859a4ce6f2f3ebc88462392e2f10ba9cf3b7442b66a"
+  }
+}

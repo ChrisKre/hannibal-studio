@@ -1,0 +1,9 @@
+{
+  "fact": "rome-holds-sicily-but-hieros-part",
+  "hash": "c8820ed0d948c2bd2ad05fafcdf52164671a2e418f9b8fd86882cf17ebc1ed61",
+  "verdict": "supported",
+  "reason": "Polybius 2.1 [2] (Greek): 'Καρχηδόνιοι μὲν ἐξεχώρησαν πάσης Σικελίας, Ῥωμαῖοι δʼ ἐπεκράτησαν τῆς ὅλης νήσου πλὴν τῶν ὑφʼ Ἱέρωνι ταττομένων μερῶν', at the end of the war. That covers both the claim and the hook. Shuckburgh agrees.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

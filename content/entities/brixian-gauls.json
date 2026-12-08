@@ -1,0 +1,15 @@
+{
+  "kind": "people",
+  "name": "the Brixian Gauls",
+  "names": {
+    "livy": "Brixiani Galli"
+  },
+  "facts": [
+    {
+      "fact": "brixian-gauls-aid-romans",
+      "at": "boii-revolt",
+      "from": "218",
+      "to": "218"
+    }
+  ]
+}

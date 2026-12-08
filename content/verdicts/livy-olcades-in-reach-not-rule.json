@@ -1,0 +1,8 @@
+{
+  "fact": "livy-olcades-in-reach-not-rule",
+  "hash": "1ef31ca182f00e8f8b5c8871ef9b4aaa4c0696b67cbf1ab007e9fb2c87c79710",
+  "verdict": "supported",
+  "reason": "Livy 21.5 [3] has the Olcades 'in parte magis quam in dicione Carthaginiensium' before Hannibal subdued them ([4]). Calling the edge a zone in the hook restates that phrase.",
+  "by": "fact-verifier",
+  "date": "2026-12-08"
+}

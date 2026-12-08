@@ -1,0 +1,31 @@
+{
+  "title": "Carthage wins the Libyan war and is master of Libya again",
+  "facts": [
+    "carthage-masters-libya-again",
+    "hoyos-theveste-and-hinterland"
+  ],
+  "who": [
+    "carthage"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "carthage-masters-libya-again"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "238",
+      "to": "237",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "sardinia-ceded",
+    "hamilcar-in-iberia"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

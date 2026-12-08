@@ -1,0 +1,31 @@
+{
+  "title": "The Boii and Insubres revolt from Rome",
+  "facts": [
+    "boii-revolt-polybius",
+    "livy-boii-revolt-over-colonies",
+    "brixian-gauls-aid-romans"
+  ],
+  "who": [
+    "boii",
+    "insubres",
+    "romans",
+    "brixian-gauls"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "colonies-on-the-po"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

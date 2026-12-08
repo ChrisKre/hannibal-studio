@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius gives the terms of the peace that ended the first war: the Carthaginians were to leave the whole of Sicily and not to make war on Hiero, the Syracusans or their allies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-1-62",
+      "words": "ἐκχωρεῖν Σικελίας ἁπάσης"
+    },
+    {
+      "source": "polybius-greek-1-62",
+      "words": "μὴ πολεμεῖν Ἱέρωνι"
+    },
+    {
+      "source": "polybius-shuckburgh-1-62",
+      "words": "The Carthaginians shall evacuate the whole of Sicily: they shall not make war upon Hiero, nor bear arms against the Syracusans or their allies"
+    }
+  ],
+  "when": "241 BC",
+  "hook": "The first war ends with Carthage out of Sicily and Hiero's kingdom shielded by the treaty",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0995577c954d7e75404b99592ba8a1e20ecf661815a79e78837ce34eddd684cb"
+  }
+}

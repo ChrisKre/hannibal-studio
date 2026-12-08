@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that once the colonies were settled, the Boii, who had long been waiting for a chance to break with Rome, revolted on the news of the Carthaginians' coming, left their hostages behind, drew the Insubres in, and besieged the fleeing settlers in the Roman colony of Mutina",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-40",
+      "words": "ἀπέστησαν ἀπὸ Ῥωμαίων, ἐγκαταλιπόντες τοὺς ὁμήρους"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "παρακαλέσαντες δὲ τοὺς Ἴνσομβρας"
+    },
+    {
+      "source": "polybius-shuckburgh-3-40",
+      "words": "encouraged by the news that reached them of Hannibal’s approach, revolted; thus abandoning the hostages which they had given at the end of the war described in my last book"
+    },
+    {
+      "source": "polybius-shuckburgh-3-40",
+      "words": "laid siege to the Roman colony of Mutina"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "The Boii and Insubres turn against Rome before Hannibal has reached the Alps",
+  "status": "compared",
+  "disputed_by": [
+    "livy-boii-revolt-over-colonies"
+  ],
+  "compared": {
+    "hash": "dc79adf837d2093f6e7e72a2ad05f48ce384907c6c389edeb7fc7ec59622b011"
+  }
+}

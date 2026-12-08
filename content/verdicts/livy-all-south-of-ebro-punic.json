@@ -1,0 +1,9 @@
+{
+  "fact": "livy-all-south-of-ebro-punic",
+  "hash": "3d47447b1b8f5ffe18b4a3570da0e7ffe26af6f310043556dc00da09c84cdf1a",
+  "verdict": "supported",
+  "reason": "Livy 21.5 [3]-[16] narrates the campaigns against the Olcades, the Vaccaei and the Carpetani. [17] then says 'et iam omnia trans Hiberum praeter Saguntinos Carthaginiensium erant'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

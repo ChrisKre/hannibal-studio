@@ -1,0 +1,36 @@
+{
+  "title": "Roman envoys warn Hannibal off Saguntum at New Carthage",
+  "facts": [
+    "saguntum-in-romes-faith",
+    "saguntines-wronged-carthages-subjects",
+    "new-carthage-the-capital"
+  ],
+  "who": [
+    "hannibal",
+    "romans",
+    "saguntum"
+  ],
+  "where": {
+    "place": "new-carthage",
+    "sure": "stated",
+    "from": [
+      "new-carthage-the-capital"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "220",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-subdues-the-interior"
+  ],
+  "before": [
+    "saguntum-siege"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

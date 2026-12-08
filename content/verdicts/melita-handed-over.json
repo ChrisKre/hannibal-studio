@@ -1,0 +1,9 @@
+{
+  "fact": "melita-handed-over",
+  "hash": "91e55703f3741558dc89814e15b5a54390b77b2575e07be525046944b2d54c10",
+  "verdict": "supported",
+  "reason": "In Livy 21.51 [1] the consul crosses from Lilybaeum to 'insulam Melitam, quae a Carthaginiensibus tenebatur'. In [2] 'Hamilcar, Gisgonis filius, praefectus praesidii, cum paulo minus duobus milibus militum oppidumque cum insula traditur'. In [5] news arrives of Hannibal's passage into Italy, which fits the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

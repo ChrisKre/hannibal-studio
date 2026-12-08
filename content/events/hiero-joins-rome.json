@@ -1,0 +1,28 @@
+{
+  "title": "Hiero of Syracuse makes peace and friendship with Rome",
+  "facts": [
+    "hiero-friend-and-ally"
+  ],
+  "who": [
+    "hiero",
+    "romans",
+    "syracuse"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "263",
+      "to": "263",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "peace-of-241"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

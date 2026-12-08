@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the Massaliots shared the Romans' fortunes as nobly as anyone, often afterwards and above all in the Hannibalic war, and their ships scouted ahead for the Roman fleet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-95",
+      "words": "εὐγενῶς γάρ, εἰ καί τινες ἕτεροι, κεκοινωνήκασι Ῥωμαίοις πραγμάτων καὶ Μασσαλιῶται"
+    },
+    {
+      "source": "polybius-greek-3-95",
+      "words": "μάλιστα δὲ κατὰ τὸν Ἀννιβιακὸν πόλεμον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-95",
+      "words": "Marseilles has distinguished itself above all other places, before and since, in fidelity to Rome, and never more so than in the Hannibalian war"
+    }
+  ],
+  "when": "218-201 BC",
+  "hook": "The Massaliots share Rome's fortunes in this war; Shuckburgh's \"fidelity\" is stronger than the Greek \"shared in their affairs\"",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7556e51f8cb77cd74e4590dc0b4b1dc2319e89d2efd043ea0045129fac2982bc"
+  }
+}

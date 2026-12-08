@@ -1,0 +1,9 @@
+{
+  "fact": "livy-ebro-treaty-saguntum-free",
+  "hash": "7f6ac33222be97d6d7e8ee6b66005f638a356e4edb749d0530c14a74330a93dc",
+  "verdict": "supported",
+  "reason": "Livy 21.2 [7] says 'foedus renovaverat populus Romanus, ut finis utriusque imperii esset amnis Hiberus Saguntinisque mediis inter imperia duorum populorum libertas servaretur'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

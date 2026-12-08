@@ -1,0 +1,9 @@
+{
+  "fact": "new-carthage-the-capital",
+  "hash": "f1c0a614519a1150575a51a320e75a82a77830847b5c9b0bd0878c6e76c86df7",
+  "verdict": "supported",
+  "reason": "In Polybius 3.15 [3] Hannibal winters at New Carthage, 'ἥτις ὡσανεὶ πρόσχημα καὶ βασίλειον ἦν Καρχηδονίων ἐν τοῖς κατὰ τὴν Ἰβηρίαν τόποις'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

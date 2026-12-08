@@ -1,4 +1,11 @@
 {
   "kind": "people",
-  "name": "the Boii"
+  "name": "the Boii",
+  "facts": [
+    {
+      "fact": "boii-revolt-polybius",
+      "at": "boii-revolt",
+      "from": "218"
+    }
+  ]
 }

@@ -1,0 +1,26 @@
+{
+  "title": "Melita goes over to Rome",
+  "facts": [
+    "melita-handed-over"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "melita",
+    "sure": "stated",
+    "from": [
+      "melita-handed-over"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "topics": [
+    "allegiance"
+  ]
+}

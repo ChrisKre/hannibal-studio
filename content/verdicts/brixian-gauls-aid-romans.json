@@ -1,0 +1,9 @@
+{
+  "fact": "brixian-gauls-aid-romans",
+  "hash": "7a35f2ee084c682ac5e4ba49d12c11bc8ad8415e7901cef7668d9a1089e3bd80",
+  "verdict": "supported",
+  "reason": "In Livy 21.25 [9]-[12] Manlius' army is ambushed and beaten by the Gauls. In [13]-[14] it reaches 'Tannetum, vicum propinquum Pado' and holds out 'commeatibusque fluminis et Brixianorum etiam Gallorum auxilio'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

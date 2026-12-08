@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says that when both Roman consuls came to Sicily, Hiero made peace with the Romans, gave back his prisoners and paid 100 talents, after which the Romans treated the Syracusans as friends and allies and Hiero placed himself under Roman protection",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-1-16",
+      "words": "Ῥωμαῖοι μὲν ὡς φίλοις καὶ συμμάχοις ἐχρῶντο τοῖς Συρακοσίοις"
+    },
+    {
+      "source": "polybius-shuckburgh-1-16",
+      "words": "the Romans thenceforth regarded the Syracusans as friends and allies: while King Hiero, having thus placed himself under the protection of the Romans"
+    }
+  ],
+  "hook": "Syracuse goes over to Rome in the first war",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "85b533179eaae5026ff04353699e716cb5296ff6be740512f11d426e58c5ad05"
+  }
+}

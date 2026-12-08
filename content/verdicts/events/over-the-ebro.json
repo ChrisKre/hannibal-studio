@@ -1,8 +1,8 @@
 {
   "event": "over-the-ebro",
-  "hash": "e27dea387d9549b78ebf7d101c0655c293417bdd4be8f7af1a76078f99931355",
+  "hash": "740af965a458b31ec688b09a16ac6bbf923a292111db53bf42bd1a648da29c7e",
   "verdict": "supported",
-  "reason": "Livy 21.23 and Polybius 3.35 place the crossing of the Ebro and the campaign up to the Pyrenees in Iberia. The guessed year 218 matches Goldsworthy p158, which dates the departure to late spring 218.",
+  "reason": "Livy 21.23 [1]-[4] and Polybius 3.35 [2]-[7] put the Ebro crossing and the subjugation up to the Pyrenees in Iberia. The guessed 218 agrees with Goldsworthy p158, who has Hannibal leaving New Carthage in late spring 218.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-08"
 }

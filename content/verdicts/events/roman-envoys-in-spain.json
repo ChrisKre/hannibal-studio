@@ -1,0 +1,8 @@
+{
+  "event": "roman-envoys-in-spain",
+  "hash": "60c166db9e8bf92ac1e95a91dd0a804b98bb769c4256ee68f5576830d6fc83b6",
+  "verdict": "supported",
+  "reason": "Livy 21.19 [6]-[11]: the envoys crossed from Carthage 'in Hispaniam' and visited the Bargusii and Volciani. The guessed 218, after Saguntum's fall ([1]), is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-08"
+}

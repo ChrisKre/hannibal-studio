@@ -1,0 +1,9 @@
+{
+  "fact": "carthage-masters-libya-again",
+  "hash": "b14723f9ea101e2d18db62c9dfac111455c3297759c39d3e5b44aeea95d01f0a",
+  "verdict": "supported",
+  "reason": "Polybius 1.88 [1] says 'τὰ μὲν οὖν ἄλλα μέρη τῆς Λιβύης μετὰ τὴν μάχην εὐθέως ὑπήκουσε'. [5] says the war ended 'ὥστε μὴ μόνον κυριεῦσαι πάλιν τῆς Λιβύης τοὺς Καρχηδονίους'.",
+  "by": "fact-verifier",
+  "date": "2026-12-08",
+  "doubted": true
+}

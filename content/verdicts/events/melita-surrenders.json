@@ -1,0 +1,8 @@
+{
+  "event": "melita-surrenders",
+  "hash": "3cb890fc842b8e7386fa6b4417da1d6c9edc1c6daa6f7419375bb2e7c98950d1",
+  "verdict": "supported",
+  "reason": "Livy 21.51 [1]-[2] states the place: 'in insulam Melitam ... traiecit', where the town and island are handed over. The year 218 is marked guessed and nothing contradicts it: it is Sempronius' consulship, at the time of Hannibal's passage into Italy ([5]).",
+  "by": "fact-verifier",
+  "date": "2026-12-08"
+}

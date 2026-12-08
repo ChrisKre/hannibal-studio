@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says that, while the war stood at the Trebia, Sicily was the province of the praetor Marcus Aemilius, to whom Hiero wrote to hold Lilybaeum with a strong garrison",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-49",
+      "words": "M. Aemilio praetori cuius Sicilia provincia erat"
+    },
+    {
+      "source": "livy-latin-21-49",
+      "words": "Lilybaeum firmo teneret praesidio"
+    },
+    {
+      "source": "livy-spillan-21-49",
+      "words": "Marcus Aemilius the praetor, whose province Sicily was"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "While Hannibal is in Italy, a Roman praetor governs Sicily",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8d63a4664d258c484d2496332715e3319cefe097e671608d7de2d83ca3014245"
+  }
+}
