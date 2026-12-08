@@ -16,7 +16,9 @@ import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
 import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
-import { beatTimes, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
+import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
+import { ELEMENTS, type Element } from "../scene/elements.ts";
+import { beatTimes, type Group, KIND_ELEMENT, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
 /** The published "Episode pages" artifact; `#ID/storyboard` opens an episode's Storyboard tab. */
@@ -107,6 +109,8 @@ export interface PagesData {
   episodes: EpisodeView[];
   facts: Record<string, FactView>;
   events: Record<string, EventView>;
+  /** The element catalogue with where each is used and its canvas pictures (#183). */
+  elements: ElementView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
   feedback: readonly Box[];
 }
@@ -221,7 +225,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsOf(p.root, id),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, feedback: BOXES };
+  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), feedback: BOXES };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -252,6 +256,32 @@ export function boardsOf(root: string, episode: string): BoardView[] {
   });
 }
 
+/** An element of the catalogue as the Elements page shows it: where it is used, its canvas, why it has none. */
+export interface ElementView extends Element {
+  used: { scenes: string[]; briefs: string[] };
+  canvas: { zoom: string; file: string }[];
+  no_canvas?: string;
+}
+/** Where a canvas picture is published beside the page, by the element's version, and the render it is copied from. */
+export const canvasPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
+const canvasRender = (root: string, id: string, zoom: string) => join(root, "renders", "elements", id, `${zoom}.png`);
+
+/** The catalogue with the scenes and storyboards that name each element, and the canvas pictures drawn so far. */
+export function elementsOf(root: string): ElementView[] {
+  const read = (kind: string) => {
+    const dir = join(root, "content", kind);
+    return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => ({ id: f.replace(/\.json$/, ""), v: JSON.parse(readFileSync(join(dir, f), "utf8")) })) : [];
+  };
+  const scenes = read("scenes").map(({ id, v }) => ({ id, els: new Set((v.groups ?? []).map((g: Group) => g.element ?? KIND_ELEMENT[g.kind]?.element)) }));
+  const briefs = read("briefs").map(({ id, v }) => ({ id, els: new Set((v.beats ?? []).flatMap((b: BriefBeat) => (b.cast ?? []).map((c) => c.element))) }));
+  return ELEMENTS.map((e) => ({
+    ...e,
+    used: { scenes: scenes.filter((x) => x.els.has(e.id)).map((x) => x.id), briefs: briefs.filter((x) => x.els.has(e.id)).map((x) => x.id) },
+    canvas: ZOOMS.filter((z) => existsSync(canvasRender(root, e.id, z.id))).map((z) => ({ zoom: z.id, file: canvasPath(e.id, e.version, z.id) })),
+    ...(NO_CANVAS[e.id] ? { no_canvas: NO_CANVAS[e.id] } : {}),
+  }));
+}
+
 const PAGE = join(dirname(fileURLToPath(import.meta.url)), "episode-page.html");
 
 /** `pages OUT`: the page and its data, ready to publish with the artifact tools (docs/routines.md). */
@@ -277,6 +307,15 @@ export function writePages(root: string, args: string[]): number {
           stills++;
         }
   if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
+  // The element canvases (#183), drawn by `npm run elements -- canvas`.
+  let canvases = 0;
+  for (const e of data.elements)
+    for (const c of e.canvas) {
+      mkdirSync(dirname(join(dir, c.file)), { recursive: true });
+      copyFileSync(canvasRender(root, e.id, c.zoom), join(dir, c.file));
+      canvases++;
+    }
+  if (canvases) console.log(`${canvases} element canvas pictures → ${dir}/stills/elements`);
   console.log(`${data.episodes.length} episodes, ${Object.keys(data.facts).length} facts, ${Object.keys(data.events).length} events → ${dir}`);
   console.log(`Publish index.html and data/pages.json to the "Episode pages" artifact (docs/routines.md).`);
   return 0;

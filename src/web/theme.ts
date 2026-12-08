@@ -92,6 +92,8 @@ export const HANNIBAL: Theme = {
     // docs/style.md: "Allobroges and other Gauls" share one colour; the Romans' is a proposal there.
     gauls: { fill: "#2c5a7c", light: "#5c8db0" },
     romans: { fill: "#8f2a22", light: "#c66a5c" },
+    // Nobody's (the river people's boats before they are bought): plain wood. A proposal of the element canvases (#183).
+    neutral: { fill: "#6b5a3e", light: "#9c8763" },
   },
   counters: "wood-clean",
   sheet: { from: "#eee3c6", to: "#d8be86", blend: 0.62, ink: "#2b1a0c" },
