@@ -18,6 +18,7 @@ import { riverWidth } from "./ground.ts";
 import { forward, type Projection } from "../geo/projection.ts";
 import { type Borders, FADE_KM, holds, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
+import { landIn, type LandSource, type LandTile, tilesFor } from "./land.ts";
 import type { CounterStyle, Light, Rgb, Rung, Theme } from "./theme.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -25,6 +26,7 @@ type Ctx = CanvasRenderingContext2D;
 /** The layers this file draws, in order. `invented` marks what no data gives. */
 export const LAYERS = [
   { id: "ground", invented: false },
+  { id: "land", invented: true },
   { id: "rivers", invented: false },
   { id: "path", invented: false },
   { id: "woods", invented: true },
@@ -415,6 +417,9 @@ export interface Painted {
   /** The realms of the year the picture shows (setRealms), and those painted so far, by campaign and year. */
   realms?: RealmSheets | null;
   realmSheets?: Map<string, RealmSheets>;
+  /** The land of close and middle pictures (land.ts), painted in tiles on first use; none if the theme has no land. */
+  landSource: LandSource | null;
+  landTiles: Map<string, LandTile>;
 }
 
 /** Fades a sheet's edges out, so that they never show while it fades in over the wide one. */
@@ -456,6 +461,8 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
     banks: rivers ? paintBanks(stage, relief, rivers, theme) : null,
     shade: shadeSheet(T, b),
     land: landSheet(T, b),
+    landSource: theme.land ? { stage, relief } : null,
+    landTiles: new Map(),
   };
   if (route.length > 1) {
     const margin = 4000;
@@ -908,10 +915,20 @@ export function drawPainted(
     }
     if (p.theme.coast) drawCoast(ctx, p, p.theme.coast, P, view, scale);
   }
+  // The land of close and middle pictures, over the ground; its tiles replace the woods while it is in.
+  const lin = p.theme.land && p.landSource ? landIn(p.theme.land, view.mpu) : { land: 0, hatch: 0 };
+  const tiles = lin.land > 0.003 ? tilesFor(p.landSource!, p.theme, p.landTiles, view, W, H, scale) : [];
+  const tile = (t: LandTile, c: HTMLCanvasElement, alpha: number) => drawSheet(ctx, { canvas: c, west: t.west, north: t.north, mpp: t.mpp }, P, view, scale, alpha);
+  if (on("land")) {
+    for (const t of tiles) tile(t, t.land, lin.land);
+    if (lin.hatch > 0.003) for (const t of tiles) tile(t, t.hatch, lin.land * lin.hatch);
+  }
   if (on("rivers")) drawRivers(ctx, p, a.rivers, P, view, scale);
   if (on("path") && scene && m) drawPath(ctx, scene, m, P, scale);
-  if (on("woods")) {
-    drawSheet(ctx, p.wideWoods, P, view, scale, 1 - near);
+  if (on("woods") && lin.land >= 0.997) for (const t of tiles) tile(t, t.woods, 1);
+  else if (on("woods")) {
+    const keep = 1 - lin.land;
+    drawSheet(ctx, p.wideWoods, P, view, scale, (1 - near) * keep);
     if (near > 0.003 && p.nearWoods) {
       // Close up the near woods replace the wide ones where they reach; beyond them the wide ones stay.
       const n = p.nearWoods;
@@ -921,10 +938,11 @@ export function drawPainted(
       ctx.rect(0, 0, W, H);
       ctx.rect(P.x(n.west + fw), P.y(n.north - fh), P.x(n.west + n.canvas.width * n.mpp - fw) - P.x(n.west + fw), P.y(n.north - n.canvas.height * n.mpp + fh) - P.y(n.north - fh));
       ctx.clip("evenodd");
-      drawSheet(ctx, p.wideWoods, P, view, scale, near);
+      drawSheet(ctx, p.wideWoods, P, view, scale, near * keep);
       ctx.restore();
     }
-    if (p.nearWoods) drawSheet(ctx, p.nearWoods, P, view, scale, near);
+    if (p.nearWoods) drawSheet(ctx, p.nearWoods, P, view, scale, near * keep);
+    for (const t of tiles) tile(t, t.woods, lin.land);
   }
   // A scene with a realms track sets the year of its moment (#213); a still of the map sets it itself (setRealms).
   let show = { alpha: 1, grows: {} as Record<string, number>, spot: null as Moment["spot"] };

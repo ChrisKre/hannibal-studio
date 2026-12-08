@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: hatched land in close and middle pictures
+
+| Decision | Why |
+|---|---|
+| **The ground of close and middle pictures is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Full up to pictures 12 km wide, the hatching gone at 25 km, all of it at 40 km ([style](style.md#hatched-land)) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
+
 ## 8 December 2026: a showrunner for the series, as a weekly routine
 
 | Decision | Why |
