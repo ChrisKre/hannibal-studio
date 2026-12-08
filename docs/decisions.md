@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: every piece of the owner's feedback is picked up
+
+| Decision | Why |
+|---|---|
+| **The nightly Read run picks up all of the owner's feedback on the pages, across the whole workflow** (owner, 8 Dec, in the Scene thread): storyboard cards, cast lists, element canvases and any other comment under `episodes/` in the Episode pages store; whatever has no rule of its own becomes an issue by the general rule ([routines](routines.md#read-daily), step 7). For a quick back and forth the owner tells the thread in the project, which reads the store at once and writes back the issue it filed, so the night run does not file it twice | Feedback left on a page and never read is lost work; the night run is the safety net, the thread the fast path |
+
 ## 8 December 2026: storyboard feedback for the scene designer
 
 | Decision | Why |
