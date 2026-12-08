@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: the storyboard starts from cast lists and element canvases
+
+| Decision | Why |
+|---|---|
+| **The next Rhône storyboard starts with a cast list per beat and the element catalogue** (owner, 8 Dec, on [#178](https://github.com/ChrisKre/hannibal-studio/issues/178); proposal in [design](design/scene-elements.md)). First the catalogue of the elements the pilot needs ([#182](https://github.com/ChrisKre/hannibal-studio/issues/182)) and cast lists as text the owner approves ([#185](https://github.com/ChrisKre/hannibal-studio/issues/185)); canvases per element drawn by hand at first; then storyboard v3 with placement ([#190](https://github.com/ChrisKre/hannibal-studio/issues/190)). The full tooling (canvas page, release by hash, placement words, feedback to code: #183, #184, #186-#189) follows once the cast lists prove useful | Storyboard reviews mixed what is shown, how it looks and where it stands; each round fixed one and broke another. This tests the split on the real pilot within days and builds only what v3 needs. The page's open questions on #178 stay open |
+
 ## 8 December 2026: how the river is drawn
 
 | Decision | Why |
