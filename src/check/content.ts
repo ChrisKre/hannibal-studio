@@ -10,6 +10,7 @@ import { join, relative, sep } from "node:path";
 import { checkContext } from "./context.ts";
 import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
+import { type Brief, replyProblems } from "../scene/brief.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
@@ -459,6 +460,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   each<Script>("scripts", (id, s) => checkScript(p, id, s));
   each<Review>("reviews", (id, r) => checkReview(p, id, r));
   each<Reading>("reading", (id, r) => checkReading(p, id, r));
+  // A storyboard's answers to the owner's comments (#158); the rest of a brief's check is #113.
+  each<Brief>("briefs", (id, b) => replyProblems(b).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })));
   // An episode's status depends on its script, review, scene, facts and the owner's checks, so any of them checks every episode.
   if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts|events)|library)\//.test(w))) out.push(...checkEpisodes(p));
   // Events, entities and sites point at each other and at facts, so a change to any of them is checked as a whole.

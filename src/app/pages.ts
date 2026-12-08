@@ -15,8 +15,12 @@ import { type Entity, type Event } from "../check/context.ts";
 import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
 import { type Brief, type BriefBeat, beatHash } from "../scene/brief.ts";
+import { BOXES, type Box } from "../scene/feedback.ts";
+import { beatTimes, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
+/** The published "Episode pages" artifact; `#ID/storyboard` opens an episode's Storyboard tab. */
+export const PAGE_URL = "https://claude.ai/artifact/RQdXkEVQsXTDVJ5QL6VMpu";
 /** Words per minute for a script's length, as the scenes count them until real speech exists. */
 const WPM = 130;
 
@@ -92,7 +96,10 @@ export interface EpisodeView {
 }
 export interface BoardView extends Omit<Brief, "beats"> {
   id: string;
-  beats: (BriefBeat & { text: string; out_of_date: boolean; still_file: string | null })[];
+  /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
+   *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
+   *  beat's seconds in the scene, for comments on a time range. */
+  beats: (BriefBeat & { text: string; out_of_date: boolean; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
 }
 export interface PagesData {
   built: string;
@@ -100,6 +107,8 @@ export interface PagesData {
   episodes: EpisodeView[];
   facts: Record<string, FactView>;
   events: Record<string, EventView>;
+  /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
+  feedback: readonly Box[];
 }
 
 const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === "string");
@@ -212,7 +221,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsOf(p.root, id),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events };
+  return { built, repo: REPO_URL, episodes, facts, events, feedback: BOXES };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -227,10 +236,17 @@ export function boardsOf(root: string, episode: string): BoardView[] {
     const b = JSON.parse(readFileSync(join(dir, f), "utf8")) as Brief;
     if (b.episode !== episode) return [];
     const script = JSON.parse(readFileSync(join(root, "content", "scripts", `${b.script}.json`), "utf8")) as Script;
+    const sceneFile = b.scene ? join(root, "content", "scenes", `${b.scene}.json`) : "";
+    const times = sceneFile && existsSync(sceneFile) ? beatTimes(script as SceneScript, (JSON.parse(readFileSync(sceneFile, "utf8")) as SceneFile).timing) : [];
     const beats = b.beats.map((x) => {
       const sb = script.beats.find((y) => y.id === x.id);
       const has = b.scene && x.still !== undefined && existsSync(renderOf(root, b.scene, x.still));
-      return { ...x, text: sb?.text ?? "", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null };
+      const t = times.find((y) => y.id === x.id);
+      return {
+        ...x, text: sb?.text ?? "", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
+        prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
+        span: t ? [t.start, t.end] as [number, number] : null,
+      };
     });
     return [{ ...b, id: f.replace(/\.json$/, ""), beats }];
   });

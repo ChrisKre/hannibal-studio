@@ -92,8 +92,8 @@ The owner asked for "a canvas". A board of cards in a tab gives the same: everyt
 
 1. The scene designer opens a pull request with brief version N, draws its stills and republishes the page.
 2. The owner comments on cards and ticks the ones that are fine.
-3. The Read run's step 7 turns each comment into a `lane:scene` issue (look or ground: `lane:map`), as it does for script comments today. For the pilot, the thread does it by hand right away instead of waiting for the night.
-4. The scene designer answers every open comment in version N+1, listing each in `changes`, or says on the issue why it did not.
+3. He sends the round ("Send to the designer"). The Read run's step 7 turns the round into one `lane:scene` story, a `lane:map` story for the ground and a bug for render errors (`npm run storyboard -- round`; built 8 Dec, [#158](https://github.com/ChrisKre/hannibal-studio/issues/158), [content](../content.md#storyboard-feedback)). For the pilot, the thread does it by hand right away instead of waiting for the night.
+4. The scene designer answers every comment in version N+1 in `changes[].replies` (`answered`, or `declined` with why; every must-change is answered or declined), marks the cards it changed (`changed_in`) and the ones he said to keep (`kept`), and tells him with `npm run storyboard -- note`.
 5. When he is content, he asks for approval on the page; his approval of the pull request sets `approved`. Then the scene is built.
 
 ## Who picks up what: queues from the files
