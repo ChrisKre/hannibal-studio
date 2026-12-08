@@ -1,6 +1,6 @@
 # Design topic: realms coloured on the campaign map, over time
 
-**Status: open.** Nothing here is decided. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/178). Agents add findings here; they do not build on the ideas or decide them.
+**Status: open.** Nothing here is decided. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
 ## What the owner asked
 
