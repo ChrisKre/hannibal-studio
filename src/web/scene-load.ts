@@ -45,7 +45,7 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   if (look.look === "painted") {
     const theme = THEMES.hannibal!;
     await loadFonts(theme);
-    assets.painted = paintStage(map.stage, map.relief, route.points.map((p) => [p[0], p[1]]), theme, look.light, look.counters);
+    assets.painted = paintStage(map.stage, map.relief, route.points.map((p) => [p[0], p[1]]), theme, look.light, look.counters, map.rivers);
   }
   return { scene, assets, script };
 }

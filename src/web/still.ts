@@ -99,7 +99,7 @@ async function main(): Promise<void> {
   const shots: Record<string, Shot> = own ? Object.fromEntries(Object.entries(own).map(([k, v]) => [k, { view: () => ({ x: v.x, y: v.y, mpu: v.width / ((UNITS * 16) / 9) }) }])) : SHOTS;
   const names = (params.get("shots") ?? Object.keys(shots).join(",")).split(",");
   if (look === "painted" && data.stage.places?.length) await loadFonts(THEMES.hannibal!);
-  const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined) : null;
+  const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined, undefined, data.rivers) : null;
   const ground = painted ? null : sheet(data.stage, data.relief);
   const canvas = document.createElement("canvas");
   [canvas.width, canvas.height] = [W, H];
