@@ -16,6 +16,7 @@ import type { SceneFile } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
+import { checkSeriesPlan } from "./series.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
 export type Level = "error" | "warning";
@@ -539,6 +540,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^content\/(events|entities|facts)\//.test(w) || w === "content/unlinked.json")) out.push(...checkUnlinked(p));
   // Every event reaches an episode, and the episode in production exists (#124).
   if (!wanted || wanted.some((w) => /^content\/(events|episodes)\//.test(w) || w === "content/production.json")) out.push(...checkProposals(p));
+  // The series plan (#234): what it names exists, introductions, setups and payoffs, minutes, firm episodes without a plan.
+  if (!wanted || wanted.some((w) => /^content\/(series|facts|entities|events|episodes|scripts)\//.test(w) || w === "content/production.json")) out.push(...checkSeriesPlan(p));
   if (!wanted || wanted.includes("content/queue.json")) {
     try {
       const q = readQueue(root);
