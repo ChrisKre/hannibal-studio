@@ -160,6 +160,74 @@ A separate "element designer" skill (to draw new kinds) is not needed yet: new k
 7. **Textures** (#175): when the owner's textures arrive, are they parameters of elements (a `town` with a wall texture) or their own elements?
 8. **Order with the script.** Should the screenwriter's `see` already name catalogue elements, or stay free prose? Proposal: free prose, so the script stays readable; the designer translates.
 
+## Second round: canvases, releases, feedback into code, placement (8 December 2026)
+
+The owner's follow-up: fold the catalogue into the storyboard now; an overview of every visual item and how it is built; a canvas per item with the owner's feedback, iterated until it looks good, with a release process; how feedback reaches the code; and how words become places on the map, reliably, by an agent.
+
+### The element book: one canvas per element
+
+A page beside the Storyboard tab on the Episode pages, built from the catalogue file:
+
+- **Overview**: one row per element: id, family, status, version, which episodes and beats use it, the file and function that draw it, open comments.
+- **Canvas** per element: the element drawn on a neutral patch of the painted map, at three zooms (campaign, stage, close), on each side it may have, at the ends of its parameter ranges, and each verb as a short loop (a boat crossing, a counter routing). Same renderer as the film, so what is approved is what the film shows.
+- **Feedback** on the canvas: the #158 boxes that fit an element (keep, off-style, unclear, too small or big, render bug), must or suggestion, free text, a reference image link.
+- **History**: each version's stills side by side, with what changed and which comment it answers.
+
+### Release: proposal, draft, approved
+
+| Status | Means | Who moves it |
+|---|---|---|
+| `proposal` | Named in a cast list or a `needs`, maybe drawn as a stand-in | Scene designer |
+| `draft` vN | Drawn; canvas published; open for comments | Scene or Map lane |
+| `approved` vN | The owner approved this version on its canvas | **Owner only** |
+| `parked` | Waits on something (the 2.5D look waits on reference images) | Owner |
+
+Approval works like `compared` for facts: it stores a **hash of the canvas stills**. Any change to the drawing code that changes a pixel changes the hash, and the approval lapses until the owner looks again. Nothing else can silently change an approved look. A storyboard may use `draft` elements, marked on the card; a **film needs every element `approved`**.
+
+### From feedback to code
+
+1. The owner comments on a canvas (or on a cast entry or a beat card) and sends the round (#158's "Send to designer").
+2. The round becomes one issue, labelled with the lane and the element ids (#161's routing, extended to elements).
+3. The scene designer (or the map designer for ground) changes the element's draw function or its parameters, never a scene to work around it, renders the canvas, and opens a pull request with before and after stills and each comment answered.
+4. The canvas shows the new version; the owner approves or comments again. A comment not followed gets a reason on its issue.
+
+An element's look is code and stays code (`src/web/`); the catalogue entry points at it. The owner never edits code; a correction the owner makes on a cast list or a placement is marked `"locked": true`.
+
+### From words to places on the map
+
+The hard part is placement, and an agent is poor at inventing coordinates. So the agent never writes raw coordinates. It writes **where in words the code knows**, and the code turns them into metres:
+
+- **Anchors** that exist already or are planned: gazetteer places (`data/sites/`, Pleiades), reckoned marks with their `why` (the Rhône crossing), routes (a fraction along), rivers (a distance up from the sea: `map -- upriver`), and the stage's named places.
+- **Relations** on anchors: `west bank of the rhone at crossing`, `on the water between the banks at crossing`, `2 km upstream of crossing`, `along route 0.3 to 0.6`, `facing east`, `in a line of three, 400 m apart`. A small, fixed vocabulary, each resolved by a function that knows the ground (which side of the river, land or water).
+- **Checks** after resolving: boats on water, counters on land, nothing in the sea that should not be, everything inside the camera's view in its beat, no two marks on top of each other, distances that a fact gives are kept.
+- **A shift in metres** only as the last step, with a reason, and visible in the placement overlay.
+- **A placement overlay** on every storyboard still: each element's id, its anchor and relation as a small tag, so the owner can say "`gauls` too far from the bank" and the designer changes the relation, not a number.
+
+The scene format already has the start of this (`Pos`: a stage point, a route fraction, or a named place with a shift). The proposal widens it with river banks, water and relations, and makes it the only way to place a cast entry.
+
+### The video workflow, changed
+
+```
+script (screenwriter, owner) ----------------------------------.
+   |                                                            |
+cast lists per beat (scene designer; OWNER APPROVES, text)      |
+   |                                                            |
+   +--> new or changed elements --> element canvases            |
+   |        (scene/map lane; OWNER APPROVES each, by hash)      |
+   |                                                            |
+placement in words -> board stills with overlay (owner comments)|
+   |                                                            |
+animatic (timing, camera) -> owner comments -> new version      |
+   |                                                            |
+film (only approved elements, approved brief) <-----------------'
+```
+
+Elements run as their own track beside the episodes: once a boat is approved, every later episode uses it without a new review. The first episodes pay for the catalogue; later ones mostly reuse it.
+
+### Opinion
+
+The owner's instinct is right: the storyboard reviews have mixed three questions (what is there, how it looks, where and when), and each round fixed one and broke another. Splitting them into the cast list, the element canvas and the placed board makes each review short and each comment land in one place. The risk is building too much tooling before the next storyboard. The thinnest path: the catalogue with the ten elements the Rhône pilot needs, the cast lists as text, the canvas page without a feedback form at first (comments on the Artifact page by hand, as the pilot did), then placement words for rivers. Storyboard v3 is the test.
+
 ## Not decided, not built
 
-Nothing above is built. If the owner wants it, the work splits into stories, each small: (a) the catalogue file and `npm run elements` with the elements that exist; (b) the catalogue sheet on the Episode pages; (c) the cast list in the brief format and its checks; (d) the scene file naming cast entries; (e) the scene skill's cast step; (f) the Rhône pilot's cast lists as the first use, before storyboard v3.
+Nothing above is built. Stories created 8 December 2026, none `ready`, none starts before the owner decides #178: catalogue [#182](https://github.com/ChrisKre/hannibal-studio/issues/182), element book and canvases [#183](https://github.com/ChrisKre/hannibal-studio/issues/183), release [#184](https://github.com/ChrisKre/hannibal-studio/issues/184), cast list [#185](https://github.com/ChrisKre/hannibal-studio/issues/185), scene from cast [#186](https://github.com/ChrisKre/hannibal-studio/issues/186), placement in words [#187](https://github.com/ChrisKre/hannibal-studio/issues/187), feedback to code [#188](https://github.com/ChrisKre/hannibal-studio/issues/188), scene skill [#189](https://github.com/ChrisKre/hannibal-studio/issues/189), Rhône storyboard v3 [#190](https://github.com/ChrisKre/hannibal-studio/issues/190).
