@@ -1,6 +1,6 @@
 # Design topic: the river's look, and textures from the owner
 
-**Status: open.** Nothing here is decided. Tracked by the discussion issue [#169](https://github.com/ChrisKre/hannibal-studio/issues/169). Agents add findings here; they do not build on the ideas or decide them. What is decided about the look is in the [style guide](../style.md); what the map shows that no fact backs is listed in [map](../map.md#what-no-fact-backs).
+**Status: partly decided.** The river: real banks close, a smoothed painted line wide (owner, 8 December 2026, [decisions](../decisions.md)). Textures: a trial first ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)). Still open: moving water, light on the water, sand banks, other elements of the map. Tracked by the discussion issue [#169](https://github.com/ChrisKre/hannibal-studio/issues/169). Agents add findings here; they do not build on the ideas or decide them. What is decided about the look is in the [style guide](../style.md); what the map shows that no fact backs is listed in [map](../map.md#what-no-fact-backs).
 
 ## What the owner said
 
@@ -32,7 +32,7 @@ A closer view, 10 km wide:
 | **C, real banks** | The river surface from the Copernicus water body mask (the WBM of each tile, already among our inputs, 30 m), kept only where it joins the big river, blurred a little and sampled at 5 m with a soft cut, so the banks are round; damp bank and deep middle as in B. Small streams stay B | The real shape, islands and arms; reads as a river, not a line | It is **today's** Rhône, dammed and straightened. Close views only (the mask is 30 m) |
 | **D, thin** | The reference look: a slim pale line with a dark hairline, barely growing | Calm, like the owner's reference stills | Too thin for a scene that happens on the river |
 
-Proposal for discussion: C on close stages, fading to B as the camera pulls out, and B narrowed towards D on the campaign map. The river being crossed should look like a river.
+**Decided 8 December 2026:** C on close stages, fading to B as the camera pulls out, and B narrowed towards D on the campaign map. The river being crossed should look like a river.
 
 ### Findings
 
