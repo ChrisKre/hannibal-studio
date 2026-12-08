@@ -2,7 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang",
   "episode": "ueber-die-alpen",
-  "version": 5,
+  "version": 6,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -31,6 +31,11 @@
     {
       "version": 5,
       "what": "The owner's fight look (8 Dec, with four reference pictures): in von-hinten Hanno's counter runs from the burning camp into the Gauls' backs; the two counters press together and rub slowly, the Gallic counter facing him cracks and fades the moment it dies, the other two keep their cracks and flee east. New elements fight and volley (arrows for fighting at a distance) with canvases on the Elements page; no source names bows at the Rhône, so no volley in this storyboard.",
+      "answers": []
+    },
+    {
+      "version": 6,
+      "what": "The hatched land of the Map lane (PR 240, the owner's variant C): on every card closer than about 40 km the ground shows patches of differing tint hatched in their own direction, mottle, tufts, dirt tracks and dense woods; full below 12 km, gone by 40 km (so der-fluss, hanno and rauch, at 40-110 km, look as before). Nothing else changed.",
       "answers": []
     }
   ],
@@ -158,7 +163,7 @@
           "why": "Today's river drawn from today's heights: below Arles the delta is not the river of 218 BC"
         }
       ],
-      "changed_in": 4,
+      "changed_in": 6,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 2.6,
@@ -292,7 +297,7 @@
           "why": "Today's coast and the drawn river's end; the Massaliote mouth of 218 BC is not drawn"
         }
       ],
-      "changed_in": 4,
+      "changed_in": 6,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 15.2,
@@ -385,7 +390,7 @@
           "why": "How fast they came is not told; the waves only show 'more and more'"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "das-andere-ufer",
@@ -486,7 +491,7 @@
           "why": "A line needs more than one sign; three is the counter rule's maximum for one body"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "die-frage",
@@ -578,7 +583,7 @@
           "why": "A question, without a fact (script)"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "hanno",
@@ -682,7 +687,7 @@
           "why": "No fact gives his road; drawn along the river"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "die-insel",
@@ -788,7 +793,7 @@
           "why": "Not drawn: today's river says nothing of the islands of 218 BC"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "rauch",
@@ -934,7 +939,7 @@
           "why": "Livy: from a high place; no fact places it. Drawn above Hanno's column"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "ueberfahrt",
@@ -1101,7 +1106,7 @@
           "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
         }
       ],
-      "changed_in": 4,
+      "changed_in": 6,
       "also": {
         "scene": "rhone-uebergang-nah",
         "still": 108,
@@ -1280,7 +1285,7 @@
           "why": "A picture of the rout; the sources give no losses"
         }
       ],
-      "changed_in": 5
+      "changed_in": 6
     },
     {
       "id": "drueben",
@@ -1399,7 +1404,7 @@
           "why": "How many trips is not told; one back and forth stands for 'in a short time' (Polybius) or 'at leisure' (Livy)"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     },
     {
       "id": "die-elefanten",
@@ -1500,7 +1505,7 @@
           "why": "Props, not a number: the voice says thirty-seven"
         }
       ],
-      "changed_in": 4
+      "changed_in": 6
     }
   ]
 }
