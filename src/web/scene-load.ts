@@ -51,7 +51,7 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
     const rungs = look.light ? [look.light] : [...new Set(scene.file.time.map((k) => (k.light === "night" ? "evening" : k.light)))];
     if (!rungs.length) rungs.push(theme.light);
     assets.paintings = {};
-    for (const r of rungs) assets.paintings[r] = paintStage(map.stage, map.relief, near, theme, r, look.counters);
+    for (const r of rungs) assets.paintings[r] = paintStage(map.stage, map.relief, near, theme, r, look.counters, map.rivers);
     assets.painted = assets.paintings[rungs[0]!];
     if (look.light) assets.fixedLight = true;
   }

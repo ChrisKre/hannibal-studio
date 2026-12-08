@@ -398,6 +398,8 @@ export interface Painted {
   /** Paper and haze are made for a picture size, on first use. */
   paper: Map<string, HTMLCanvasElement>;
   haze: HTMLCanvasElement;
+  /** The river's real surface for close views; none without rivers, or where the stage has no river cells. */
+  banks: Banks | null;
 }
 
 /** Fades a sheet's edges out, so that they never show while it fades in over the wide one. */
@@ -420,7 +422,7 @@ function feather(sh: Sheet): void {
  * Paints the sheets. The wide ones cover the stage at its own cell size. The near ones cover the route with 4 km
  * round it at 6 m a pixel (never finer than a third of a cell), and fade in as the camera comes close.
  */
-export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light, counters: CounterStyle = theme.counters): Painted {
+export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light, counters: CounterStyle = theme.counters, rivers?: Rivers): Painted {
   const light = theme.lights[rung];
   const T = terrain(stage, relief, light);
   const b = stage.box;
@@ -436,6 +438,7 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
     nearWoods: null,
     paper: new Map(),
     haze: haze(),
+    banks: rivers ? paintBanks(stage, relief, rivers, theme) : null,
   };
   if (route.length > 1) {
     const margin = 4000;
@@ -472,32 +475,287 @@ function drawSheet(ctx: Ctx, sh: Sheet, P: Proj, view: View, scale: number, alph
   ctx.restore();
 }
 
-/** Layer 2. Four passes: pale bank, dark edge, blue body, light glint. */
-function drawRivers(ctx: Ctx, th: Theme, rivers: Rivers, P: Proj, view: View, u: number): void {
-  ctx.save();
-  ctx.lineCap = "round";
-  ctx.lineJoin = "round";
-  const passes: [string, (w: number) => number, number][] = [
-    [th.river[0], (w) => w + 2.8 * u, 0],
-    [th.river[1], (w) => w + 1.3 * u, 0],
-    [th.river[2], (w) => w, 0],
-    [th.river[3], (w) => w * 0.3, -0.25],
-  ];
-  for (const [colour, width, off] of passes) {
-    ctx.strokeStyle = colour;
-    for (const l of rivers.lines) {
-      for (let i = 0; i + 1 < l.points.length; i++) {
-        const [p, q] = [l.points[i]!, l.points[i + 1]!];
-        const w = riverWidth((l.km2[i]! + l.km2[i + 1]!) / 2, rivers.km2Min, view.mpu) * 1.6 * u;
-        ctx.lineWidth = width(w);
-        ctx.beginPath();
-        ctx.moveTo(P.x(p[0]) + off * w, P.y(p[1]) + off * w);
-        ctx.lineTo(P.x(q[0]) + off * w, P.y(q[1]) + off * w);
-        ctx.stroke();
+/**
+ * Layer 2, the rivers, in two forms that fade into each other.
+ *
+ * Close up, the river's real surface: the stage's river cells from the water body mask (today's river), kept only
+ * where they join a drawn river line, so that canals and ponds on their own stay out. The mask is blurred a little and
+ * sampled finer than the stage, with a soft cut at one half, so the banks are round. Under it a damp, darker bank.
+ *
+ * From further away, the computed line: simplified to within about half a water cell, so the stairs of the water grid
+ * go, rounded, and stroked as one path per river (opaque into a layer of its own, so joins never show), painted as a
+ * damp bank, a shallow edge, a deep middle and a faint sheen on the side towards the sun.
+ *
+ * Lines that the banks cover fade out as the banks fade in, between 70 and 40 m a unit; small streams stay lines.
+ * Only stages with cells of 30 m or finer get banks (the close stages); on the others every river is a line.
+ */
+export interface Banks {
+  /** The water, from shallow edge to deep middle. */
+  water: Sheet;
+  /** The damp bank round it, multiplied into the ground. */
+  bank: Sheet;
+  /** For each river line: whether the banks cover it. */
+  banked: boolean[];
+}
+
+/** How far the banks have come in: 0 at 70 m a unit and beyond, 1 at 40 m and closer. */
+export const banksIn = (mpu: number) => smooth((70 - mpu) / 30);
+
+/** The stage's river cells joined to a drawn line, as 0 or 1, and for each line whether it runs on them. */
+export function riverCells(stage: Stage, relief: Uint8Array, rivers: Rivers): { mask: Uint8Array; banked: boolean[] } {
+  const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
+  const mask = new Uint8Array(w * h);
+  const at = (q: [number, number]) => [Math.round((q[0] - stage.box.west) / cell - 0.5), Math.round((stage.box.north - q[1]) / cell - 0.5)] as const;
+  const isRiver = (i: number) => (relief[4 * i + 2]! & 2) !== 0;
+  // A line lies within about a water cell of the river; seed within twice that.
+  const r = Math.max(1, Math.ceil((2 * waterCell(rivers)) / cell));
+  const stack: number[] = [];
+  const near = (cx: number, cy: number, f: (i: number) => void) => {
+    for (let dy = -r; dy <= r; dy++)
+      for (let dx = -r; dx <= r; dx++) {
+        const [x, y] = [cx + dx, cy + dy];
+        if (x >= 0 && x < w && y >= 0 && y < h) f(y * w + x);
       }
+  };
+  for (const l of rivers.lines)
+    for (const q of l.points) {
+      const [cx, cy] = at(q);
+      near(cx, cy, (i) => {
+        if (isRiver(i) && !mask[i]) {
+          mask[i] = 1;
+          stack.push(i);
+        }
+      });
+    }
+  while (stack.length) {
+    const i = stack.pop()!;
+    const x = i % w;
+    for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, i - w, i + w])
+      if (j >= 0 && j < w * h && !mask[j] && isRiver(j)) {
+        mask[j] = 1;
+        stack.push(j);
+      }
+  }
+  const banked = rivers.lines.map((l) => {
+    let on = 0;
+    for (const q of l.points) {
+      const [cx, cy] = at(q);
+      let hit = false;
+      near(cx, cy, (i) => (hit ||= mask[i] === 1));
+      if (hit) on++;
+    }
+    return l.points.length > 0 && on / l.points.length >= 0.6;
+  });
+  return { mask, banked };
+}
+
+/** The water grid's cell, from the lines themselves: the median step between their points. */
+function waterCell(rivers: Rivers): number {
+  const d: number[] = [];
+  for (const l of rivers.lines) for (let i = 0; i + 1 < l.points.length; i++) d.push(Math.hypot(l.points[i + 1]![0] - l.points[i]![0], l.points[i + 1]![1] - l.points[i]![1]));
+  d.sort((a, b) => a - b);
+  return d.length ? d[d.length >> 1]! : 0;
+}
+
+/** The coarsest stage cell that gets banks: the mask is 30 m, and on coarser cells a river a few cells wide wobbles. */
+export const BANKS_MAX_CELL = 30;
+
+/** Paints the banks: a box round the river cells, sampled at a quarter cell (not finer than 5 m, at most 24 million pixels). */
+function paintBanks(stage: Stage, relief: Uint8Array, rivers: Rivers, th: Theme): Banks | null {
+  if (stage.box.cell > BANKS_MAX_CELL) return null;
+  const { mask, banked } = riverCells(stage, relief, rivers);
+  const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
+  let [x0, y0, x1, y1] = [w, h, -1, -1];
+  for (let i = 0; i < w * h; i++)
+    if (mask[i]) {
+      const [x, y] = [i % w, (i / w) | 0];
+      [x0, y0, x1, y1] = [Math.min(x0, x), Math.min(y0, y), Math.max(x1, x), Math.max(y1, y)];
+    }
+  if (x1 < 0) return null;
+  const pad = 8;
+  [x0, y0, x1, y1] = [Math.max(0, x0 - pad), Math.max(0, y0 - pad), Math.min(w - 1, x1 + pad), Math.min(h - 1, y1 + pad)];
+  const [cw, ch] = [x1 - x0 + 1, y1 - y0 + 1];
+  const m = new Float32Array(cw * ch);
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) m[y * cw + x] = mask[(y0 + y) * w + x0 + x]!;
+  const soft = boxBlur(m, cw, ch, 1);
+  const rd = Math.max(1, Math.round(60 / cell));
+  const deep = boxBlur(boxBlur(m, cw, ch, rd), cw, ch, rd);
+  const rb = Math.max(1, Math.round(80 / cell));
+  const damp = boxBlur(boxBlur(m, cw, ch, rb), cw, ch, rb);
+  let mpp = Math.max(5, cell / 4);
+  const area = cw * ch * cell * cell;
+  if (area / (mpp * mpp) > 24e6) mpp = Math.sqrt(area / 24e6);
+  const [pw, ph] = [Math.ceil((cw * cell) / mpp), Math.ceil((ch * cell) / mpp)];
+  const sample = (f: Float32Array, fx: number, fy: number) => {
+    const [ix, iy] = [Math.max(0, Math.min(cw - 2, Math.floor(fx))), Math.max(0, Math.min(ch - 2, Math.floor(fy)))];
+    const [tx, ty] = [clamp(fx - ix), clamp(fy - iy)];
+    const i = iy * cw + ix;
+    return (f[i]! * (1 - tx) + f[i + 1]! * tx) * (1 - ty) + (f[i + cw]! * (1 - tx) + f[i + cw + 1]! * tx) * ty;
+  };
+  const rgb = (s: string): Rgb => [parseInt(s.slice(1, 3), 16), parseInt(s.slice(3, 5), 16), parseInt(s.slice(5, 7), 16)];
+  const [bankC, edgeC, deepC] = [rgb(th.river[0]), rgb(th.river[1]), rgb(th.river[2])];
+  const make = () => {
+    const c = document.createElement("canvas");
+    [c.width, c.height] = [pw, ph];
+    const x = c.getContext("2d")!;
+    return { c, x, im: x.createImageData(pw, ph) };
+  };
+  const [W, B] = [make(), make()];
+  for (let py = 0; py < ph; py++)
+    for (let px = 0; px < pw; px++) {
+      const [fx, fy] = [((px + 0.5) * mpp) / cell - 0.5, ((py + 0.5) * mpp) / cell - 0.5];
+      const water = smooth((sample(soft, fx, fy) - 0.38) / 0.24);
+      const k = 4 * (py * pw + px);
+      const c = mix(edgeC, deepC, smooth((sample(deep, fx, fy) - 0.55) / 0.4));
+      W.im.data[k] = c[0];
+      W.im.data[k + 1] = c[1];
+      W.im.data[k + 2] = c[2];
+      W.im.data[k + 3] = Math.round(255 * water);
+      B.im.data[k] = bankC[0];
+      B.im.data[k + 1] = bankC[1];
+      B.im.data[k + 2] = bankC[2];
+      B.im.data[k + 3] = Math.round(255 * 0.5 * Math.min(1, sample(damp, fx, fy) * 2.2) * (1 - water));
+    }
+  W.x.putImageData(W.im, 0, 0);
+  B.x.putImageData(B.im, 0, 0);
+  const [west, north] = [stage.box.west + x0 * cell, stage.box.north - y0 * cell];
+  return { water: { canvas: W.c, west, north, mpp }, bank: { canvas: B.c, west, north, mpp }, banked };
+}
+
+type Pt = [number, number, number];
+
+/** Douglas–Peucker on x and y; the third value (land above) rides along. */
+function simplify(pts: Pt[], tol: number): Pt[] {
+  if (pts.length < 3 || tol <= 0) return pts;
+  const keep = new Uint8Array(pts.length);
+  keep[0] = keep[pts.length - 1] = 1;
+  const todo: [number, number][] = [[0, pts.length - 1]];
+  while (todo.length) {
+    const [a, b] = todo.pop()!;
+    const [[ax, ay], [bx, by]] = [pts[a]!, pts[b]!];
+    const len = Math.hypot(bx - ax, by - ay) || 1;
+    let [far, at] = [-1, -1];
+    for (let i = a + 1; i < b; i++) {
+      const d = Math.abs((bx - ax) * (ay - pts[i]![1]) - (ax - pts[i]![0]) * (by - ay)) / len;
+      if (d > far) [far, at] = [d, i];
+    }
+    if (far > tol) {
+      keep[at] = 1;
+      todo.push([a, at], [at, b]);
     }
   }
+  return pts.filter((_, i) => keep[i]);
+}
+
+/** Chaikin's corner cutting, n times; the ends stay. */
+function chaikin(pts: Pt[], n: number): Pt[] {
+  for (let k = 0; k < n && pts.length > 2; k++) {
+    const out: Pt[] = [pts[0]!];
+    for (let i = 0; i + 1 < pts.length; i++) {
+      const [p, q] = [pts[i]!, pts[i + 1]!];
+      out.push([0.75 * p[0] + 0.25 * q[0], 0.75 * p[1] + 0.25 * q[1], 0.75 * p[2] + 0.25 * q[2]], [0.25 * p[0] + 0.75 * q[0], 0.25 * p[1] + 0.75 * q[1], 0.25 * p[2] + 0.75 * q[2]]);
+    }
+    out.push(pts[pts.length - 1]!);
+    pts = out;
+  }
+  return pts;
+}
+
+/** The rivers' lines, smoothed once per stage. */
+const smoothed = new WeakMap<Rivers, Pt[][]>();
+export function smoothLines(rivers: Rivers): Pt[][] {
+  let s = smoothed.get(rivers);
+  if (!s) {
+    const tol = 0.6 * waterCell(rivers);
+    s = rivers.lines.map((l) => chaikin(simplify(l.points.map((p, i) => [p[0], p[1], l.km2[i]!] as Pt), tol), 4));
+    smoothed.set(rivers, s);
+  }
+  return s;
+}
+
+/** Layers the size of the picture, reused from frame to frame. */
+const scratch = new Map<string, HTMLCanvasElement>();
+function layer(name: string, W: number, H: number): CanvasRenderingContext2D {
+  const key = `${name} ${W}x${H}`;
+  let c = scratch.get(key);
+  if (!c) {
+    c = document.createElement("canvas");
+    [c.width, c.height] = [W, H];
+    scratch.set(key, c);
+  }
+  const x = c.getContext("2d")!;
+  x.setTransform(1, 0, 0, 1, 0, 0);
+  x.globalCompositeOperation = "source-over";
+  x.clearRect(0, 0, W, H);
+  return x;
+}
+
+/** Strokes lines into a bank layer and a water layer, each opaque, then lays both on the picture at `alpha`. */
+function drawLines(ctx: Ctx, th: Theme, rivers: Rivers, lines: Pt[][], P: Proj, view: View, u: number, alpha: number, tag: string): void {
+  if (alpha <= 0.003 || !lines.length) return;
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const bank = layer(`bank ${tag}`, W, H);
+  const water = layer(`water ${tag}`, W, H);
+  for (const x of [bank, water]) {
+    x.lineCap = "round";
+    x.lineJoin = "round";
+  }
+  // Runs of one width (to half a pixel), each one path.
+  const runs = (pts: Pt[], f: (run: Pt[], w: number) => void) => {
+    let start = 0;
+    const width = (i: number) => Math.max(0.5, Math.round(riverWidth(pts[i]![2], rivers.km2Min, view.mpu) * 1.6 * u * 2) / 2);
+    for (let i = 1; i <= pts.length; i++)
+      if (i === pts.length || width(i) !== width(start)) {
+        f(pts.slice(start, Math.min(pts.length, i + 1)), width(start));
+        start = i;
+      }
+  };
+  const path = (x: CanvasRenderingContext2D, run: Pt[], dx = 0, dy = 0) => {
+    x.beginPath();
+    run.forEach((q, i) => (i ? x.lineTo(P.x(q[0]) + dx, P.y(q[1]) + dy) : x.moveTo(P.x(q[0]) + dx, P.y(q[1]) + dy)));
+  };
+  const pass = (x: CanvasRenderingContext2D, colour: string, wf: (w: number) => number, shift = 0) => {
+    x.strokeStyle = colour;
+    for (const pts of lines)
+      runs(pts, (run, w) => {
+        x.lineWidth = wf(w);
+        path(x, run, -shift * w, -shift * 0.5 * w);
+        x.stroke();
+      });
+  };
+  pass(bank, th.river[0], (w) => w + 4 * u);
+  pass(water, th.river[1], (w) => w);
+  pass(water, th.river[2], (w) => w * 0.55);
+  water.globalCompositeOperation = "source-atop";
+  pass(water, th.river[3], (w) => Math.max(0.6 * u, w * 0.12), 0.2);
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 0.55 * alpha;
+  ctx.globalCompositeOperation = "multiply";
+  ctx.filter = `blur(${(1.6 * u).toFixed(2)}px)`;
+  ctx.drawImage(bank.canvas, 0, 0);
+  ctx.filter = "none";
+  ctx.globalCompositeOperation = "source-over";
+  ctx.globalAlpha = alpha;
+  ctx.drawImage(water.canvas, 0, 0);
   ctx.restore();
+}
+
+function drawRivers(ctx: Ctx, p: Painted, rivers: Rivers, P: Proj, view: View, u: number): void {
+  const th = p.theme;
+  const lines = smoothLines(rivers);
+  const k = p.banks ? banksIn(view.mpu) : 0;
+  const banked = p.banks?.banked ?? [];
+  drawLines(ctx, th, rivers, lines.filter((_, i) => !banked[i]), P, view, u, 1, "free");
+  drawLines(ctx, th, rivers, lines.filter((_, i) => banked[i]), P, view, u, 1 - k, "banked");
+  if (p.banks && k > 0.003) {
+    ctx.save();
+    ctx.globalCompositeOperation = "multiply";
+    ctx.filter = `blur(${(1.2 * u).toFixed(2)}px)`;
+    drawSheet(ctx, p.banks.bank, P, view, u, k);
+    ctx.restore();
+    drawSheet(ctx, p.banks.water, P, view, u, k);
+  }
 }
 
 /** Layer 3. The path belongs to the ground, under the woods: a brown stain and a light dashed line, as far as the moment says. */
@@ -604,7 +862,7 @@ export function drawPainted(
     drawSheet(ctx, p.wideGround, P, view, scale);
     if (p.nearGround) drawSheet(ctx, p.nearGround, P, view, scale, near);
   }
-  if (on("rivers")) drawRivers(ctx, p.theme, a.rivers, P, view, scale);
+  if (on("rivers")) drawRivers(ctx, p, a.rivers, P, view, scale);
   if (on("path") && scene && m) drawPath(ctx, scene, m, P, scale);
   if (on("woods")) {
     drawSheet(ctx, p.wideWoods, P, view, scale, 1 - near);

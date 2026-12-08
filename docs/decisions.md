@@ -11,6 +11,13 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | **Each version answers each comment** (`answered`, or `declined` with why), marks changed and kept cards, and the owner gets a message with the link to the tab | He sees at once what his comments led to |
 | **The storyboard stays a board on the episode page**, not a free canvas (7 Dec stands) | Confirmed with the proposal |
 
+## 8 December 2026: how the river is drawn
+
+| Decision | Why |
+|---|---|
+| **Close views draw the river's real banks, wide views a smoothed painted line** (owner, 8 Dec, on [#169](https://github.com/ChrisKre/hannibal-studio/issues/169); built in [#176](https://github.com/ChrisKre/hannibal-studio/issues/176); options in [design](design/rivers-and-textures.md)). Close: the river surface from the Copernicus water body mask, only water joined to the river, with round banks. Wide: the computed line simplified and rounded, one stroke per river, painted (damp bank, shallow edge, deep middle, no white edge line). The banks fade into the line as the camera pulls out | The owner disliked the jagged band with a white edge; the river being crossed should look like a river. The banks are today's river, so they go into [What no fact backs](map.md#what-no-fact-backs) when built |
+| **Textures from the owner get a trial first** ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)): walls, roofs, wood, papyrus, tinted and lit by our own light, compared with the flat painting | He will supply them later; whether they become part of the look is decided on the trial stills |
+
 ## 7 December 2026: the film is made in the painted look
 
 | Decision | Why |

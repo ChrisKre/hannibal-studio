@@ -112,6 +112,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 |---|---|---|
 | The ground's heights, the coast, lakes | Measured today (GLO-30), not 218 BC | [What is what](#what-is-what), `data/provenance.json` |
 | Rivers | Derived from today's heights; coarse on flat land; from a threshold of land above that the stage chooses | [Honest ground](#honest-ground), each stage file |
+| The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing. Water joined to a drawn river counts, so a canal joined to it may show | [The painted look](#the-painted-look), `src/web/painted.ts` |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |
 | Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
@@ -136,7 +137,7 @@ Not on the map, because nothing backs it: names of rivers, mountains, peoples an
 | Layer, bottom to top | Drawn from | Measured or invented |
 |---|---|---|
 | `ground` | The stage's heights, lit by the rung's sun: colour by height, rock on steep ground, form light, thrown shadows, valley shadow, rock strokes down the fall line | Measured heights. The colours claim nothing about what grew there |
-| `rivers` | The stage's rivers, in four strokes | Derived from heights, as in fresco |
+| `rivers` | Close up (on stages of 30 m cells or finer, at 40 m a unit and closer): the river's surface from the water body mask, only where it joins a drawn river, sampled finer than the stage with round banks and a damp bank. Further out: the computed line, simplified to about half a water cell, rounded and stroked as one path per river (damp bank, shallow edge, deep middle, sheen). Between 70 and 40 m a unit the one fades into the other; small streams stay lines ([decisions](decisions.md), [#176](https://github.com/ChrisKre/hannibal-studio/issues/176)) | The banks are measured today (GLO-30's water body mask, 30 m); the line is derived from heights. Neither is the river of 218 BC |
 | `path` | The scene's route as far as the moment says: a stain in the ground and a light dashed line, under the woods | The route's own grade (one theory) |
 | `woods` | Crowns in clumps below about 1,950 m, off steep ground, placed by a noise of ground coordinates | **Invented.** No data says where forest stood in 218 BC ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)); the layer is marked `invented` in the code and can be left out |
 | `snow` | The scene's snow, with its fact, as in fresco | The scene's claim |
