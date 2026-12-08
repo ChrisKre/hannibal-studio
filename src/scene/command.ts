@@ -24,7 +24,7 @@ export interface LookArgs {
 export const LOOKS = ["fresco", "painted"];
 export const LIGHTS = ["day", "evening", "golden"];
 export const COUNTERS = ["wood-worn", "wood-clean"];
-export const LAYER_IDS = ["ground", "realms", "rivers", "path", "woods", "snow", "light", "paper"];
+export const LAYER_IDS = ["ground", "rivers", "path", "woods", "realms", "snow", "light", "paper"];
 /**
  * What npm kept for itself. Without the `--` (PowerShell drops it before npm sees it), npm takes `--look painted` as
  * an option of its own: the script gets `painted` as a bare word and `npm_config_look=true` in its environment. The

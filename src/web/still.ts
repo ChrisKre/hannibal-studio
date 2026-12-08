@@ -5,9 +5,9 @@
  * Layout is 720 units on the short side. A view is a centre in stage metres and metres per unit.
  */
 import { credit, draw, load, sheet, type Stage, texture, UNITS, type View } from "./ground.ts";
-import { drawPainted, paintStage, type Realms, setRealms } from "./painted.ts";
+import { drawPainted, paintStage, type RealmsInput, setRealms } from "./painted.ts";
 import { label as signLabel, loadFonts } from "./signs.ts";
-import { RUNGS, type Rung, THEMES } from "./theme.ts";
+import { RUNGS, type Rung, THEMES, themeFor } from "./theme.ts";
 
 interface Shot {
   view: (s: Stage) => View;
@@ -98,14 +98,21 @@ async function main(): Promise<void> {
   const own = data.stage.shots;
   const shots: Record<string, Shot> = own ? Object.fromEntries(Object.entries(own).map(([k, v]) => [k, { view: () => ({ x: v.x, y: v.y, mpu: v.width / ((UNITS * 16) / 9) }) }])) : SHOTS;
   const names = (params.get("shots") ?? Object.keys(shots).join(",")).split(",");
-  if (look === "painted" && data.stage.places?.length) await loadFonts(THEMES.hannibal!);
-  const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined, undefined, data.rivers) : null;
-  // The realms of a year BC (data/map/realms.json), on the painted look only.
+  // The theme as this stage draws it: the campaign map has a look of its own (Gilded).
+  const theme = themeFor(THEMES.hannibal!, params.get("stage") ?? undefined);
+  if (look === "painted") await loadFonts(theme);
+  const painted = look === "painted" ? paintStage(data.stage, data.relief, [], theme, (light as Rung | null) ?? undefined, undefined, data.rivers) : null;
+  // The realms of a year BC (data/map/realms/CAMPAIGN.json over data/map/borders.json), on the painted look only.
   const year = params.get("realms");
   if (year !== null) {
     if (!painted || !/^\d+$/.test(year)) throw new Error("--realms takes a year BC and goes with --look painted");
-    const realms = (await (await fetch("/data/realms.json")).json()) as Realms;
-    setRealms(painted, data.stage as Parameters<typeof setRealms>[1], data.relief, realms, Number(year));
+    const get = async (u: string) => {
+      const r = await fetch(u);
+      if (!r.ok) throw new Error(`${u}: ${r.status}`);
+      return r.json();
+    };
+    const input: RealmsInput = { file: await get(`/data/realms/${params.get("campaign") ?? "hannibal"}.json`), borders: await get("/data/borders.json"), rivers: data.rivers };
+    setRealms(painted, data.stage as Parameters<typeof setRealms>[1], input, Number(year));
   }
   const ground = painted ? null : sheet(data.stage, data.relief);
   const canvas = document.createElement("canvas");
@@ -138,7 +145,7 @@ async function main(): Promise<void> {
       ctx.stroke();
       if (k.grade === "certain") ctx.fill();
       // The painted look's label is centred on its x: it sits under the dot.
-      if (painted) signLabel(ctx, THEMES.hannibal!, k.label, k.px, k.py + 18 * scale, scale, 13);
+      if (painted) signLabel(ctx, theme, k.label, k.px, k.py + 18 * scale, scale, 13);
       else {
         ctx.font = `bold ${13 * scale}px Georgia, serif`;
         ctx.lineWidth = 4 * scale;

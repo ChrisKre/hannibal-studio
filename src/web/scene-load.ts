@@ -7,7 +7,7 @@ import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
 import { LAYERS, paintStage } from "./painted.ts";
 import { loadFonts } from "./signs.ts";
-import { COUNTER_STYLES, type Look, RUNGS, THEMES } from "./theme.ts";
+import { COUNTER_STYLES, type Look, RUNGS, THEMES, themeFor } from "./theme.ts";
 
 /** The look a page asks for in its address: `look=painted`, and `light=day|evening|golden` for a rung other than the theme's
  * own, `layer=woods` for one layer alone. */
@@ -43,7 +43,7 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   const stage = map.stage as Assets["stage"];
   const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }) };
   if (look.look === "painted") {
-    const theme = THEMES.hannibal!;
+    const theme = themeFor(THEMES.hannibal!, file.stage);
     await loadFonts(theme);
     // The finer sheets go round the route, or round the scene's `near` places when it has none.
     const near = route ? route.points.map((p) => [p[0], p[1]] as [number, number]) : scene.file.near.map((p) => place(null, p, scene.named));

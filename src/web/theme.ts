@@ -57,6 +57,48 @@ export interface Theme {
   fonts: { names: string; captions: string; cream: string; files: { family: string; file: string; weight: string }[] };
   /** The rung a scene gets when it names none. */
   light: Rung;
+  /** A grade of the theme's own in place of the warm one: a soft warm light from the sun's corner, darker edges. */
+  grade?: { warm: string; vignette: string };
+  /** The paper's darker corners and how strong its grain is. */
+  paper?: { edge: string; grain: number };
+  /** Strength of the relief laid over the ground once more, for crisper mountains (0 or absent: none). */
+  crisp?: number;
+  /** A dark line on the sea side of the coast: width in layout units, colour, strength. */
+  coast?: { width: number; colour: string; alpha: number };
+  /** A drier tint towards the south: below `north` stage metres it grows over `span` metres to `strength`. Decoration. */
+  dry?: { colour: Rgb; north: number; span: number; strength: number };
+  /** How realms are drawn on a map that shows them (docs/style.md, Realms on the campaign map). */
+  realms?: RealmStyle;
+  /** A stage's own look over the theme, by stage name: the campaign map is Gilded. */
+  stages?: Record<string, Partial<Omit<Theme, "stages">>>;
+}
+
+/** Realms as raised plates with a metal edge (the Gilded look, decided 8 December 2026). Lengths in layout units unless named. */
+export interface RealmStyle {
+  /** By the realm file's colour key: the plate's colour and an ally's hatch. */
+  colours: Record<string, { plate: string; ally: string }>;
+  /** How opaque a plate is, and how much of the ground's light and shade shows in it. */
+  plate: number;
+  relief: number;
+  /** The darker band inside a plate's edge: width in km, strength. */
+  band: { km: number; alpha: number };
+  /** The metal: the border's colour, the rim along the coast, the glow. */
+  edge: string;
+  rim: string;
+  glow: string;
+  /** The plate's drop shadow, in layout units; `km` its softness on the ground. */
+  shadow: { x: number; y: number; km: number; alpha: number };
+  /** An ally's hatch: gap and stroke in layout units, strength. */
+  hatch: { gap: number; width: number; alpha: number };
+  /** The realm names: the metal from light to dark. */
+  names: [string, string, string];
+}
+
+/** The theme as a stage draws it: the theme with the stage's own look over it. */
+export function themeFor(t: Theme, stage: string | null | undefined): Theme {
+  const own = stage ? t.stages?.[stage] : undefined;
+  if (!own) return t;
+  return { ...t, ...own, lights: { ...t.lights, ...(own.lights ?? {}) }, id: `${t.id}-${stage}` };
 }
 
 /** The Hannibal theme: palette A in evening light (decided 7 December 2026). */
@@ -105,6 +147,46 @@ export const HANNIBAL: Theme = {
       { family: "Cinzel", file: "Cinzel.ttf", weight: "400 900" },
       { family: "Alegreya Sans", file: "AlegreyaSans-Medium.ttf", weight: "500" },
     ],
+  },
+  realms: {
+    colours: { rome: { plate: "#8e1b1b", ally: "#b04a3c" }, carthage: { plate: "#4b1f5c", ally: "#7d5a8c" } },
+    plate: 0.72,
+    relief: 1.2,
+    band: { km: 12, alpha: 0.5 },
+    edge: "#f0c95e",
+    rim: "#e0b956",
+    glow: "rgba(255, 210, 120, 0.65)",
+    shadow: { x: 3, y: 6, km: 8, alpha: 0.55 },
+    hatch: { gap: 7, width: 2, alpha: 0.85 },
+    names: ["#fbe7a6", "#d6a740", "#8f6418"],
+  },
+  stages: {
+    // The campaign map in the Gilded look (decided 8 December 2026, docs/design/campaign-map-gilded.md): antique
+    // evening light over a teal sea, relief about twice the film's, grey rock and pale peaks, drier land in the south.
+    campaign: {
+      heights: [
+        [0, hex("#b3a565")], [400, hex("#b5a46a")], [900, hex("#b39f74")], [1500, hex("#a99580")],
+        [2100, hex("#b3aa9c")], [2800, hex("#d8d0c0")], [3300, hex("#efe8da")],
+      ],
+      rock: hex("#958b80"),
+      shade: hex("#2a1d14"),
+      lit: hex("#fff4d6"),
+      hollow: hex("#3a4030"),
+      mottle: [hex("#b2b060"), hex("#bfae88"), hex("#7f8f40")],
+      sea: [hex("#183f4a"), hex("#3f7a7c")],
+      shadeMax: 0.88,
+      litMax: 0.75,
+      lights: {
+        day: { sun: [-0.6, 0.5, 0.75], relief: 3.2, cast: 0, grade: 0.15 },
+        evening: { sun: [-0.8, 0.4, 0.55], relief: 2.6, cast: 0.35, grade: 0.35 },
+        golden: { sun: [-0.9, 0.3, 0.27], relief: 2.0, cast: 0.58, grade: 0.85 },
+      },
+      grade: { warm: "rgba(255, 200, 120, 0.5)", vignette: "rgba(120, 95, 70, 1)" },
+      paper: { edge: "rgba(150, 125, 90, 1)", grain: 0.08 },
+      crisp: 0.3,
+      coast: { width: 1.4, colour: "#0b2026", alpha: 0.7 },
+      dry: { colour: hex("#cfb47c"), north: -400000, span: 200000, strength: 0.55 },
+    },
   },
 };
 

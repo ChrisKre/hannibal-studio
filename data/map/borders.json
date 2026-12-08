@@ -1,0 +1,65 @@
+{
+  "about": "Border lines shared by every campaign's realms (src/map/realms.ts). Each is stored once, in degrees, with why it runs there. `follows`: river (drawn along the stage's own river between the ends), ridge or line (smoothed through the points). The edge kind belongs to the area that uses a line, not to the line.",
+  "lines": [
+    {
+      "id": "ebro-lower",
+      "follows": "river",
+      "points": [[0.87, 40.72], [0.52, 40.81], [0.27, 41.37]],
+      "why": "The Ebro from its mouth up to the Segre's mouth: the river of the Ebro treaty (fact ebro-treaty-polybius), beyond which Carthage was not to cross in arms."
+    },
+    {
+      "id": "segre",
+      "follows": "river",
+      "points": [[0.27, 41.37], [0.62, 41.62], [1.0, 42.0], [1.4, 42.35]],
+      "why": "The Segre, from the Ebro up to the Pyrenees: a natural edge chosen for the peoples Hannibal subdued north of the Ebro in 218; no source draws it."
+    },
+    {
+      "id": "pyrenees-east",
+      "follows": "ridge",
+      "points": [[1.4, 42.35], [2.0, 42.45], [2.7, 42.45], [3.2, 42.45]],
+      "why": "The eastern Pyrenees' main ridge to the sea: the mountains Hannibal crossed after leaving Hanno north of the Ebro; the ridge as a border is a reading."
+    },
+    {
+      "id": "barcid-inland",
+      "follows": "line",
+      "points": [[0.27, 41.37], [-0.9, 41.1], [-1.9, 40.6], [-3.0, 40.2], [-4.02, 39.86]],
+      "why": "Our line for how far Carthage's Spain reached inland, from the Ebro to the Tagus at Toledo, over the Iberian range; Livy has the Olcades and Carpetani within reach but not clearly ruled. A reading."
+    },
+    {
+      "id": "tagus",
+      "follows": "river",
+      "points": [[-4.02, 39.86], [-4.83, 39.96], [-6.88, 39.72]],
+      "why": "The Tagus from Toledo to Alcántara: near where Hannibal fought the Carpetani (Polybius 3.14, not yet a fact here); as the inland edge of Punic Spain it is a reading."
+    },
+    {
+      "id": "tagus-guadiana",
+      "follows": "line",
+      "points": [[-6.88, 39.72], [-6.97, 38.88]],
+      "why": "A straight joint between the Tagus and the Guadiana, ours; no source says where the west of Punic Spain ended."
+    },
+    {
+      "id": "guadiana-lower",
+      "follows": "river",
+      "points": [[-6.97, 38.88], [-7.27, 38.58], [-7.5, 38.19], [-7.4, 37.17]],
+      "why": "The lower Guadiana to the sea: a natural western edge chosen for the Punic south; a reading. Where the drawn river breaks (today's Alqueva reservoir) the line runs straight."
+    },
+    {
+      "id": "apennines-north",
+      "follows": "ridge",
+      "points": [[9.9, 44.08], [10.3, 44.25], [10.8, 44.15], [11.6, 43.98], [12.2, 43.92], [12.45, 44.12]],
+      "why": "The northern Apennines from the Magra to Ariminum: the edge of Roman Italy against the Po valley Gauls after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "hiero-line",
+      "follows": "line",
+      "points": [[15.29, 37.86], [14.95, 37.55], [14.75, 37.2], [14.55, 36.95], [14.4, 36.6]],
+      "why": "Hiero's kingdom against the Roman province, from Tauromenium to the south coast, after common modern maps of his kingdom; a reading."
+    },
+    {
+      "id": "carthage-numidia",
+      "follows": "line",
+      "points": [[8.75, 36.95], [8.6, 36.3], [8.4, 35.7], [9.0, 35.2], [10.2, 34.9]],
+      "why": "Where Carthage's land in Africa met the Numidian kingdoms: disputed between modern maps (the Tusca river, the Fossa Regia of later times, Theveste further west); drawn as a core."
+    }
+  ]
+}
