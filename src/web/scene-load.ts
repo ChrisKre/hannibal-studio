@@ -2,7 +2,7 @@
  * Loads a scene for a page: the scene file, its script, its route and its stage, all from the studio's server. The
  * same files give the same Scene; nothing is fetched by time or chance.
  */
-import { resolve, type RouteFile, type Scene, type SceneFile, type Script } from "../scene/model.ts";
+import { place, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
 import { LAYERS, paintStage } from "./painted.ts";
@@ -36,16 +36,24 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   const file = await json<SceneFile>(`/content/scenes/${name}.json`);
   const [script, route, map] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
-    json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`),
+    file.route ? json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`) : Promise.resolve(null),
     load(),
   ]);
-  const scene = resolve(file, script, route);
+  const scene = resolve(file, script, route, {}, stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
-  const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow) };
+  const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }) };
   if (look.look === "painted") {
     const theme = THEMES.hannibal!;
     await loadFonts(theme);
-    assets.painted = paintStage(map.stage, map.relief, route.points.map((p) => [p[0], p[1]]), theme, look.light, look.counters, map.rivers);
+    // The finer sheets go round the route, or round the scene's `near` places when it has none.
+    const near = route ? route.points.map((p) => [p[0], p[1]] as [number, number]) : scene.file.near.map((p) => place(null, p, scene.named));
+    // One painting per rung the time track uses; a rung asked for on the command line replaces them all.
+    const rungs = look.light ? [look.light] : [...new Set(scene.file.time.map((k) => (k.light === "night" ? "evening" : k.light)))];
+    if (!rungs.length) rungs.push(theme.light);
+    assets.paintings = {};
+    for (const r of rungs) assets.paintings[r] = paintStage(map.stage, map.relief, near, theme, r, look.counters, map.rivers);
+    assets.painted = assets.paintings[rungs[0]!];
+    if (look.light) assets.fixedLight = true;
   }
   return { scene, assets, script };
 }

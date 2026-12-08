@@ -1,0 +1,208 @@
+/**
+ * The owner's feedback on a storyboard (#158, decided 8 Dec 2026): boxes per beat card that name the kind of change,
+ * must change or suggestion, an optional element of the card and time range, and free text. One list here, read by the
+ * episode page (through data/pages.json) and by the commands that turn a round into issues and tell the owner when a new
+ * version is up.
+ *
+ *   npm run storyboard -- round FILE   the issues one feedback round becomes (FILE: the episode's store documents)
+ *   npm run storyboard -- note BRIEF   the message for the owner when version N of a brief is published
+ */
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { type Brief } from "./brief.ts";
+
+export type Lane = "scene" | "map" | "script" | "research" | "export";
+export interface Box {
+  id: string;
+  group: string;
+  label: string;
+  /** Shown on the page under the box: what the designer does with it. */
+  does: string;
+  /** The lane whose issue carries it; `keep` boxes open nothing. */
+  lane: Lane | null;
+  /** Filed as a bug rather than a story. */
+  bug?: boolean;
+  /** A choice the owner makes with the box (pace: too fast or too slow). */
+  choice?: string[];
+  /** Only once a card has moving pictures. */
+  moving?: boolean;
+}
+
+export const BOXES: readonly Box[] = [
+  { id: "keep", group: "Keep", label: "Good, keep it", does: "The next version leaves this card alone unless its beat changes", lane: null },
+  { id: "more", group: "Keep", label: "Good idea, do more of this", does: "Goes into the scene designer's lessons", lane: null },
+  { id: "beyond-facts", group: "True to the sources", label: "Shows more than the facts say", does: "Removed or marked guess or TEST; a Research story if the picture is wanted", lane: "scene" },
+  { id: "wrong-ground", group: "True to the sources", label: "Wrong on the map: place, route, river, coast", does: "Map designer fixes the ground; the scene designer what stands on it", lane: "map" },
+  { id: "unclear", group: "Story and clarity", label: "Can't tell what happens", does: "Hold the camera, label it, fewer things at once", lane: "scene" },
+  { id: "logic", group: "Story and clarity", label: "Logical issue: order, direction, who is where", does: "Picture fixed; a Script issue if the script's order causes it", lane: "scene" },
+  { id: "mismatch", group: "Story and clarity", label: "Picture and narration don't match", does: "Redrawn or re-timed; a Script issue if the words must change", lane: "scene" },
+  { id: "off-style", group: "Look", label: "Not our look: colours, counters, lettering, light", does: "Back to the style guide; a new look goes on the style sheet for you", lane: "scene" },
+  { id: "pace", group: "Motion and timing", label: "Pace", does: "The beat's timing changes", lane: "scene", choice: ["too fast", "too slow"] },
+  { id: "camera", group: "Motion and timing", label: "Camera feels wrong", does: "A different move, with why it moves", lane: "scene" },
+  { id: "read-time", group: "Motion and timing", label: "Words on screen too short to read", does: "Held longer", lane: "scene" },
+  { id: "render-bug", group: "Technical", label: "Render error: glitch, flicker, missing or wrong element", does: "Filed as a bug", lane: "scene", bug: true, moving: true },
+  { id: "sound", group: "Technical", label: "Voice or sound problem", does: "To Export", lane: "export", moving: true },
+];
+const BOX = new Map(BOXES.map((b) => [b.id, b]));
+
+/** A comment as the page saves it in `episodes/ID` (docs/content.md#episode-pages). Older comments have only id, on, text, at. */
+export interface Comment {
+  id: string;
+  on: string;
+  text: string;
+  at: string;
+  boxes?: string[];
+  /** The choice made with a box, e.g. `{ pace: "too slow" }`. */
+  choice?: Record<string, string>;
+  must?: boolean;
+  /** One element of the card (as its "Rests on" names it), or the whole card when missing. */
+  element?: string;
+  /** Seconds in that version's scene. */
+  t?: [number, number];
+  version?: number;
+  brief?: string;
+}
+export interface RoundRequest {
+  to: "storyboard-round";
+  brief: string;
+  version: number;
+  at: string;
+}
+/** What `db_list` gives for one episode: the owner's document and what the Read run wrote back. */
+export interface StoreDocs {
+  episode: string;
+  notes: { comments?: Comment[]; requests?: ({ to: string; at: string } | RoundRequest)[] };
+  issues?: { comments?: Record<string, { issue: number }>; requests?: Record<string, { issue: number }> };
+}
+export interface IssueDraft {
+  title: string;
+  labels: string[];
+  body: string;
+  /** The comments this issue carries, so the run can write back which issue each became. */
+  comments: string[];
+}
+export interface Round {
+  request: RoundRequest;
+  issues: IssueDraft[];
+  /** Comments that only say keep or more: no issue, listed in the scene issue for the record. */
+  kept: string[];
+}
+
+const isRound = (r: { to: string }): r is RoundRequest => r.to === "storyboard-round";
+export const isBoardComment = (c: Comment) => c.on.startsWith("board:");
+
+/** Validates boxes against the list; an unknown box is a page bug, not something to file. */
+export function badBoxes(c: Comment): string[] {
+  return (c.boxes ?? []).filter((b) => !BOX.has(b));
+}
+
+function line(c: Comment): string {
+  const beat = c.on.slice("board:".length);
+  const boxes = (c.boxes ?? []).map((b) => `${BOX.get(b)?.label ?? b}${c.choice?.[b] ? ` (${c.choice[b]})` : ""}`);
+  const where = [`beat \`${beat}\``, c.element ? `element "${c.element}"` : "", c.t ? `${c.t[0]}–${c.t[1]} s` : "", c.version ? `v${c.version}` : ""].filter(Boolean).join(", ");
+  const quote = c.text ? `\n  > ${c.text.replace(/\n+/g, "\n  > ")}` : "";
+  return `- [ ] **${c.must ? "Must change" : "Suggestion"}**, ${where}: ${boxes.join("; ") || "no box"} (comment \`${c.id}\`)${quote}`;
+}
+
+/** The lanes whose stories carry a comment: each box's lane (bugs apart), and Scene for a comment with text but no box. */
+function lanesOf(c: Comment): Lane[] {
+  const ls = (c.boxes ?? []).filter((b) => !BOX.get(b)?.bug).map((b) => BOX.get(b)?.lane).filter((l): l is Lane => !!l);
+  return ls.length ? [...new Set(ls)] : (c.boxes ?? []).length ? [] : ["scene"];
+}
+
+/**
+ * The open storyboard rounds of one episode and the issues each becomes: one story per lane that has work (Scene,
+ * Map, Export), the Scene one also listing the cards to keep, plus one bug for render errors. A round takes every board
+ * comment on its brief saved before the request and not yet carried by an issue.
+ */
+export function rounds(docs: StoreDocs, pageUrl: string): Round[] {
+  const done = docs.issues ?? {};
+  const all = (docs.notes.comments ?? []).filter(isBoardComment);
+  const out: Round[] = [];
+  const taken = new Set<string>(Object.keys(done.comments ?? {}));
+  for (const r of (docs.notes.requests ?? []).filter(isRound).sort((a, b) => a.at.localeCompare(b.at))) {
+    if (done.requests?.[r.at]) continue;
+    const mine = all.filter((c) => !taken.has(c.id) && c.at <= r.at && (c.brief ?? r.brief) === r.brief);
+    mine.forEach((c) => taken.add(c.id));
+    const link = `${pageUrl}#${docs.episode}/storyboard`;
+    const head = (what: string) =>
+      `From the owner's feedback round on storyboard \`${r.brief}\` version ${r.version}, sent ${r.at} on the [Episode pages](${link}). Answer each in the next version's \`changes\` (\`answered\`, or \`declined\` with why; docs/content.md#briefs-contentbriefsidjson).\n\n${what}\n`;
+    const order = (xs: Comment[]) => [...xs].sort((a, b) => Number(!!b.must) - Number(!!a.must) || a.at.localeCompare(b.at));
+    const bug = mine.filter((c) => (c.boxes ?? []).some((b) => BOX.get(b)?.bug));
+    const work = mine.filter((c) => lanesOf(c).length);
+    const keep = mine.filter((c) => !lanesOf(c).length && !bug.includes(c));
+    const issues: IssueDraft[] = [];
+    for (const lane of ["scene", "map", "export"] as const) {
+      const xs = order(work.filter((c) => lanesOf(c).includes(lane)));
+      if (!xs.length && !(lane === "scene" && keep.length)) continue;
+      // Each comment once, under the group of its first box that belongs to this lane.
+      const groupOf = (c: Comment) => BOX.get((c.boxes ?? []).find((b) => BOX.get(b)?.lane === lane && !BOX.get(b)?.bug) ?? "")?.group;
+      const groups = [...new Set(xs.map(groupOf).filter((g): g is string => !!g))];
+      const byGroup = groups.map((g) => `### ${g}\n\n${xs.filter((c) => groupOf(c) === g).map(line).join("\n")}`);
+      const free = xs.filter((c) => !(c.boxes ?? []).length);
+      if (free.length) byGroup.push(`### Free text\n\n${free.map(line).join("\n")}`);
+      if (lane === "scene" && keep.length) byGroup.push(`### Keep (no work: mark these cards \`kept\`, put "do more" into the role's lessons)\n\n${keep.map((c) => line(c).replace("- [ ] ", "- ")).join("\n")}`);
+      issues.push({
+        title: `Storyboard ${r.brief} v${r.version}: ${lane === "scene" ? "the owner's feedback" : lane === "map" ? "the ground the owner asks for" : "voice and sound"}`,
+        labels: ["story", `lane:${lane}`],
+        body: head(byGroup.join("\n\n")),
+        comments: [...xs, ...(lane === "scene" ? keep : [])].map((c) => c.id),
+      });
+    }
+    if (bug.length)
+      issues.push({ title: `Storyboard ${r.brief} v${r.version}: render errors`, labels: ["bug", "lane:scene"], body: head(order(bug).map(line).join("\n")), comments: bug.map((c) => c.id) });
+    out.push({ request: r, issues, kept: keep.map((c) => c.id) });
+  }
+  return out;
+}
+
+/** How the latest version answers the comments it names. */
+export function tally(b: Brief): { answered: number; declined: number; open: number; changed: string[]; kept: string[] } {
+  const last = b.changes.find((c) => c.version === b.version);
+  const rs = last?.replies ?? [];
+  return {
+    answered: rs.filter((r) => r.state === "answered").length,
+    declined: rs.filter((r) => r.state === "declined").length,
+    open: rs.filter((r) => r.state === "open").length,
+    changed: b.beats.filter((x) => x.changed_in === b.version).map((x) => x.id),
+    kept: b.beats.filter((x) => x.kept).map((x) => x.id),
+  };
+}
+
+/** The message for the owner when a version is published (#162): short, with the link straight to the tab. */
+export function note(b: Brief, title: string, pageUrl: string): string {
+  const t = tally(b);
+  const said = t.answered + t.declined + t.open;
+  const last = b.changes.find((c) => c.version === b.version);
+  const declined = (last?.replies ?? []).filter((r) => r.state === "declined").map((r) => `declined ${r.comment}: ${r.why ?? "no reason given"}`);
+  return [
+    `${title}: storyboard ${b.script} version ${b.version} (${b.fidelity}) is up.`,
+    said ? `It answers ${t.answered} of ${said} comments${t.declined ? `, declines ${t.declined}` : ""}${t.open ? `, leaves ${t.open} open` : ""}.` : "No comments to answer in this version.",
+    ...declined,
+    t.changed.length ? `Changed cards: ${t.changed.join(", ")}.` : "No card changed.",
+    last ? `What changed: ${last.what}` : "",
+    `Open it: ${pageUrl}#${b.episode}/storyboard`,
+  ].filter(Boolean).join("\n");
+}
+
+/** `storyboard round FILE` and `storyboard note BRIEF`. */
+export function storyboardCommand(root: string, args: string[], pageUrl: string): number {
+  const [what, arg] = args;
+  if (what === "round" && arg) {
+    const docs = JSON.parse(readFileSync(arg, "utf8")) as StoreDocs;
+    const bad = (docs.notes.comments ?? []).filter((c) => badBoxes(c).length);
+    for (const c of bad) console.error(`comment ${c.id} names boxes that do not exist: ${badBoxes(c).join(", ")}`);
+    console.log(JSON.stringify(rounds(docs, pageUrl), null, 2));
+    return bad.length ? 1 : 0;
+  }
+  if (what === "note" && arg) {
+    const p = existsSync(arg) ? arg : join(root, "content", "briefs", `${arg}.json`);
+    const b = JSON.parse(readFileSync(p, "utf8")) as Brief;
+    const ep = join(root, "content", "episodes", `${b.episode}.json`);
+    const e = existsSync(ep) ? (JSON.parse(readFileSync(ep, "utf8")) as { number?: number; title?: string }) : {};
+    console.log(note(b, e.number ? `Episode ${e.number}, ${e.title}` : b.episode, pageUrl));
+    return 0;
+  }
+  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF");
+  return 1;
+}

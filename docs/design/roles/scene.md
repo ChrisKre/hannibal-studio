@@ -38,7 +38,11 @@ For each beat in script order, as the brief's format says: stage and extent, cam
 
 ### Stills and the page
 
-Draw stills of each beat on the stage as it is (`board`), or from a rough scene at the beats' seconds (`animatic`): `npm run scene -- stills`. Raise `version`, write `changes` (each comment answered, by issue), and publish the stills with the episode page's Storyboard tab. For a comment you do not follow, say why on its issue.
+Draw stills of each beat on the stage as it is (`board`), or from a rough scene at the beats' seconds (`animatic`): `npm run scene -- stills`. Raise `version`, write `changes` with `replies`: every comment of the owner's round, by its id, `answered` or `declined` with why (every must-change is one of the two). Set `changed_in` on the cards you redrew and `kept` on the ones he said to keep, and leave kept cards alone unless their beat changed. Publish the stills with the episode page's Storyboard tab (patch mode, so the earlier version's stills stay), then tell him: `npm run storyboard -- note BRIEF`, posted where he reads it.
+
+### Reading the owner's boxes
+
+The round's issue groups his comments by box ([content](../../content.md#storyboard-feedback)). Each box says what kind of change: **keep** (do not touch), **do more** (write it down as a lesson for this role), **more than the facts** (remove, or mark guess or TEST, or ask Research), **wrong on the map** (the Map lane fixes the ground; you fix what stands on it), **unclear**, **logic**, **picture and narration**, **not our look** (back to style.md; a new look goes to the owner's style sheet), **pace**, **camera**, **reading time**, **render error** (a bug), **sound** (Export). A time range and an element narrow where; his text says what. When the box and the text disagree, the text wins; when you cannot tell what he means, ask on the issue before drawing.
 
 ### Hand over
 

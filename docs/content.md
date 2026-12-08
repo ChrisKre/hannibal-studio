@@ -331,7 +331,62 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals. `basis` is `source` when the facts named say it was there | |
 | **Falls**: a mark goes over the edge to the lower side and is gone after 1.6 s. Use them only where a fact says animals or men were lost that way | |
 | **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
-| **Texts**: `route-label`, `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
+| **Texts**: `route-label`, `label` (a name on the ground, e.g. a reckoned place), `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
+| **Without a route** (since the Rhône pilot): leave out `route`. Places are then stage metres or **names**: a key of the scene's `places` (`{ "at": [east, north], "why": "…" }`, every one with its reason) or a mark or place of the stage (`data/map/STAGE.json`), written `"crossing"` or `{ "place": "crossing", "shift": [east, north] }`. A group's key takes `line: [from, to]` and spreads its marks evenly between them. `near` lists places for the painted look's finer sheets | An unknown name is refused |
+| **Counter rule** (proposal of the Rhône storyboard v2, the owner decides): one counter per body the sources name (an army, a detachment, a people's line), a line of at most three for one body, at most about eight counters on screen. Boats, ships, horses and elephants are **props**: drawn as small painted objects pointing by `facing` (degrees from north), sized by the group's `size`, larger than life and never a count | |
+| **Who and what** (#182): a group names an `element` of the catalogue (`npm run elements`: `counter.foot`, `counter.horse`, `counter.column`, `counter.hero`, `boat`, `ship`, `raft`, `elephant`, `horse`, `camp`, `fire`), a `side` (`carthage`, `rome`, `gauls`, `neutral`) and, optionally, `for`: the body it stands for (an entity or a name the sources give). The old `kind` (`column`, `carthaginians`, `hanno`, `allobroges`, `gauls`, `romans`, `boats`, `ships`, `elephants`, `horses`, `fire`) still works and is read as an element and a side (`KIND_ELEMENT` in `src/scene/model.ts`). Boat and elephant signs and Roman red are proposals of the Rhône storyboard, not yet in [style](style.md) | An element not in the catalogue, not drawn as a group, or on a side it may not have is refused |
+| **Time track** `time`: `{ at, seconds, light, hour, facts \| assume }`, `light` one of `day`, `evening`, `golden`, `night`. The light moves to that step over `seconds`; night is the evening rung under the night mood. Each step names the facts that give the hour or says in `assume` why it is assumed. A scene without one is in evening light, which claims nothing. The sun stays in the west for now ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)) | Steps without facts or `assume` are refused |
+| **Smoke** `smoke`: `{ at, on, seconds, facts }`, a column that rises for its seconds and thins over two more | |
+| `status: "draft"` marks a scene drawn for a storyboard's animatic before its brief is approved | |
+
+`npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
+
+## Briefs: `content/briefs/ID.json`
+
+The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
+
+| Field | Says |
+|---|---|
+| `script`, `episode`, `scene` | What it boards, which episode page shows it, and the scene its stills are drawn from |
+| `version`, `fidelity`, `changes`, `approved` | Raised by every pull request that changes it; `board`, `animatic` or `film`; what each version changed, which issues it answers (`answers`) and, in `replies`, each of the owner's storyboard comments by its page id with `state` `answered`, `declined` (with `why`, required) or `open`; set only in a pull request the owner approves |
+| `header` | `stages`, `theme`, `light`, `counters`, `standards`, `effects`, `needs` (what the ground lacks), `open` (looks still open in style.md) |
+| `beats[]` | Per beat: `made_from` (`beatHash` of the beat's text, `see`, facts and `without_fact`: the card says when the script moved on), `stage`, `still` (the scene's second drawn for the card), `camera` (`start`, `end`, `why`), `happens`, `layers`, `cast` (below; the old free-text `units` of versions 1 and 2 still reads), `cast_approved`, `time` (`light`, `hour`, `sure`: `fact` with `facts` or `assumed` with `why`), `effects`, `words` (on screen), `sound`, and `sources`: each element with its tag, `fact`, `reckoned` (worked out from facts, said on screen), `assumed` or `invented` (for the picture only), and its facts or why; `changed_in` (the version whose drawing last changed the card) and `kept` (the owner said keep it: later versions leave it alone unless its beat changes) |
+
+The episode page shows it as the **Storyboard** tab: the header, then a card per beat with its still, a tick and comments (`on: "board:BEAT"`, and `"board"` for the whole board). `npm run pages -- OUT` copies each card's still from `renders/scenes/SCENE/` to `OUT/stills/EPISODE/vVERSION/BEAT.png` when it has been drawn; publish with `publish_files` in patch mode so the earlier versions' stills stay, because a card with `changed_in` equal to the version shows the previous version's still beside its own. `npm run check` refuses a decline without `why` and a `changed_in` that is not a version (`replyProblems`). Not built yet: the rest of the brief's check and the size rule's treatment of `content/briefs/` as big (#113).
+
+### Cast lists
+
+A card's `cast` lists everything on screen in its beat, one entry per thing (#185, [scene-elements](design/scene-elements.md)). The owner approves the cast as text before any still is drawn.
+
+| Field | Meaning |
+|---|---|
+| `id` | The thing's name in the beat; the same thing keeps its id across beats (`heer`, `boote`) |
+| `element`, `side` | An element of the catalogue and whose it is; `side` may be left out only where the element has one side or any |
+| `count` | How many are drawn, 1 by default. A counter (`count_means: one-body`) is always 1: two bodies are two entries. For props a count is never a number |
+| `for` | The body it stands for: an entity (`content/entities/`) or a name the sources give |
+| `params` | The element's parameters, within their ranges (`size`, `facing`, `seconds`) |
+| `do` | Verbs of its element (`appear`, `move`, `cross`, `rout`…); an empty list: it stands there. At least one entry of a beat must do something |
+| `where` | Where, in words: a named place, a bank, a relation to another entry. The code turns words into coordinates later (placement in words, #178) |
+| `facts`, or `tag` + `why` | What it rests on: facts, or `reckoned`, `assumed` or `invented` with the reason |
+
+`cast_approved` is `{ hash, at }`: the designer writes it from the owner's tick "Cast is right" on the card (`on: "cast:BEAT"` in the page's store), with `castHash` of the cast then. `npm run check` (`castProblems`) refuses elements, sides, verbs and params the catalogue does not have, a counter counted as more than one body, an entry with neither facts nor a tag and a reason, an unknown fact and a beat where nothing does anything; it warns at more than eight counters in a beat (the counter rule, a proposal), at parked elements and at a cast changed since it was approved.
+
+## Elements
+
+`src/scene/elements.ts` is the catalogue of everything a scene or a cast list may show (#182): per element its `family` (counter, prop, sign, line, effect, word, light), what it is and stands for, what a count of it means, its sides, params and verbs, its layer and scale, the drawing function in `src/web/frame.ts`, a `status` (`proposal`, `draft`, `approved`, `parked`; approved only by the owner, on the element's canvas), a `version` and where its look is decided. `npm run elements` prints it; `--json` for tools.
+
+**Canvases** (#183): `npm run elements -- canvas [ID…]` draws each element alone with the film's own renderer (`src/scene/canvas.ts`): an ordinary scene made in a temporary folder on open ground east of the Rhône crossing (stage `rhone`, which must be built), cut three times, `far` (40 km wide), `middle` (12 km) and `close` (3 km), with the element on every side it may have, the ends of its `size` and its four facings in rows below, each cell named. Flashes, smoke and arrows are struck or grown just before the picture; `light` shows day, evening and golden, `night` evening then night. The pictures go to `renders/elements/ID/ZOOM.png` (not in git) with their hashes; `npm run pages` copies them to `stills/elements/ID/vVERSION/ZOOM.png` beside the page, and the Episode pages show them on the **Elements** page (`#elements`, `#elements/ID`): the overview (status, version, where used, the drawing function, comments, canvas), then a card per element with its canvas, a tick "Looks right" and comments (`on: "element:ID"` in the store's `episodes/elements`; read by hand until the Read run reads them). `counter.hero` and `day-scroll` have no canvas yet. Props now take the colour of their side (`neutral` is plain wood, a proposal). Not built yet: each verb as a short loop, the history of versions side by side, and the release that keeps an approved look (#184).
+
+### Storyboard feedback
+
+Decided by the owner on 8 Dec 2026 ([#158](https://github.com/ChrisKre/hannibal-studio/issues/158)); the boxes live in one list, `BOXES` in `src/scene/feedback.ts`, which the page reads through `data/pages.json`. The tab opens directly at `#ID/storyboard`.
+
+- **Per card**, "Feedback" opens a form: boxes in six groups (Keep; True to the sources; Story and clarity; Look; Motion and timing; Technical, shown only from `animatic` on), each saying what the designer does with it; Pace asks too fast or too slow; **Must change** or **Suggestion**; **About**: the whole card or one element its "Rests on" names; at `animatic` and `film`, **from** and **to** in the scene's seconds (prefilled with the beat's span); free text. A comment needs a box or text.
+- Saved in `episodes/ID` like other comments, with more fields: `{ id, on: "board:BEAT", text, at, boxes, choice?, must, element?, t?: [from, to], brief, version }`.
+- **A round** ends with "Send to the designer": a request `{ to: "storyboard-round", brief, version, at }`. Comments wait on the page, marked "not sent yet", until then.
+- Each comment then shows its state: not sent, sent, in issue #N, and once a version answers it, `answered in vN`, `declined in vN: why`, or `still open`. Comments on cards that no longer exist are listed above the board. Cards show "changed in vN" and "kept".
+- `npm run storyboard -- round STORE.json` turns the open rounds into issue drafts (`[{ request, issues: [{ title, labels, body, comments }], kept }]`): one story per lane with work (Scene; Map for `wrong-ground`; Export for `sound`), must-change first and grouped by box, the Scene one listing the cards to keep; one `bug` for `render-bug`. STORE.json is `{ episode, notes: <episodes/ID>, issues: <issues/ID> }`. A round takes the brief's board comments saved before its request and not yet in an issue.
+- `npm run storyboard -- note BRIEF` prints the message for the owner when a version is published: answered, declined (with why) and open counts, changed cards, what changed, and the link to the tab.
 
 ## Locked objects
 

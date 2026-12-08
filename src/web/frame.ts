@@ -5,12 +5,12 @@
  *
  * Layout is 720 units on the short side; `scale` is pixels per unit.
  */
-import { along, type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts";
+import { type Moment, place, routeUpTo, type Scene, type View } from "../scene/model.ts";
 import { FRESCO } from "./fresco.ts";
 import { credit, draw, type Rivers, type Stage, texture } from "./ground.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
 import { drawPainted, type Painted } from "./painted.ts";
-import { caption, counter, counterSize, label, scroll } from "./signs.ts";
+import { caption, counter, counterSize, label, scroll, type Sign } from "./signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -22,6 +22,214 @@ export interface Assets {
   snow: HTMLCanvasElement;
   /** The painted look's sheets (painted.ts). Without them the frame is drawn in fresco. */
   painted?: Painted;
+  /** One painting per rung the scene's time track uses; the frame mixes them as the light moves. */
+  paintings?: Partial<Record<string, Painted>>;
+  /** A rung was asked for on the command line: draw `painted` alone, whatever the time track says. */
+  fixedLight?: boolean;
+  /** Draw props (boats, horses, elephants) as counters, as storyboard v1 did. */
+  counterProps?: boolean;
+}
+
+/** What each kind of group is drawn as in the painted look: a side's colour and a sign. */
+const KIND_SIGNS: Record<string, { side: string; sign: Sign }> = {
+  column: { side: "column", sign: "horse" },
+  carthaginians: { side: "carthaginians", sign: "foot" },
+  hanno: { side: "carthaginians", sign: "foot" },
+  allobroges: { side: "allobroges", sign: "foot" },
+  gauls: { side: "gauls", sign: "foot" },
+  romans: { side: "romans", sign: "foot" },
+  ships: { side: "romans", sign: "boat" },
+  boats: { side: "carthaginians", sign: "boat" },
+  elephants: { side: "carthaginians", sign: "elephant" },
+  horses: { side: "carthaginians", sign: "horse" },
+};
+
+/** The theme's colour for a mark: its side (#182), with the marching column and the Allobroges in their own. */
+const sideKey = (k: { kind: string; side?: string }): string =>
+  k.kind === "column" ? "column" : k.kind === "allobroges" ? "allobroges" : k.side === "carthage" ? "carthaginians" : k.side === "rome" ? "romans" : k.side === "gauls" ? "gauls" : k.side === "neutral" ? "neutral" : (KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!).side;
+
+/**
+ * Props: boats, ships, swimming horses and elephants as small painted miniatures seen from above, lit from the west
+ * with a shadow to the east, pointing where `facing` says. Larger than life, like trees from far off: they show what
+ * is there, not how big it was or how many. Proposal for the Rhône storyboard v2 (look sheet against 3D models).
+ */
+export const PROPS = new Set(["boats", "ships", "horses", "elephants"]);
+function drawProp(ctx: Ctx, kind: string, x: number, y: number, u: number, facing: number, alpha: number, seed: number, t: number, side: { fill: string; light: string }): void {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate((facing * Math.PI) / 180);
+  ctx.globalAlpha = alpha;
+  const jitter = ((seed * 9301 + 49297) % 233280) / 233280;
+  const shadow = (draw: () => void) => {
+    ctx.save();
+    ctx.rotate((-facing * Math.PI) / 180);
+    ctx.translate(2.2 * u, 1.4 * u);
+    ctx.rotate((facing * Math.PI) / 180);
+    ctx.fillStyle = "rgba(25, 20, 10, 0.35)";
+    ctx.filter = `blur(${(1.2 * u).toFixed(2)}px)`;
+    draw();
+    ctx.fill();
+    ctx.restore();
+  };
+  if (kind === "boats" || kind === "ships") {
+    const big = kind === "ships";
+    const L = (big ? 26 : 15 + 4 * jitter) * u;
+    const B = (big ? 8 : 4.2) * u;
+    const hull = () => {
+      ctx.beginPath();
+      ctx.moveTo(0, -L / 2);
+      ctx.bezierCurveTo(B * 0.75, -L * 0.3, B * 0.6, L * 0.35, 0, L / 2);
+      ctx.bezierCurveTo(-B * 0.6, L * 0.35, -B * 0.75, -L * 0.3, 0, -L / 2);
+      ctx.closePath();
+    };
+    // A wake behind the stern.
+    ctx.strokeStyle = "rgba(236, 240, 236, 0.55)";
+    ctx.lineWidth = 0.8 * u;
+    ctx.beginPath();
+    ctx.moveTo(-B * 0.4, L * 0.45);
+    ctx.lineTo(-B * 1.3, L * 0.95);
+    ctx.moveTo(B * 0.4, L * 0.45);
+    ctx.lineTo(B * 1.3, L * 0.95);
+    ctx.stroke();
+    shadow(hull);
+    const g = ctx.createLinearGradient(-B / 2, 0, B / 2, 0);
+    g.addColorStop(0, "#c08a52");
+    g.addColorStop(0.5, "#8a5a2e");
+    g.addColorStop(1, "#4e3018");
+    hull();
+    ctx.fillStyle = g;
+    ctx.fill();
+    ctx.strokeStyle = "#2e1c0e";
+    ctx.lineWidth = 0.6 * u;
+    ctx.stroke();
+    // The inside, darker, and the crew as dots in the side's colour.
+    ctx.save();
+    ctx.scale(0.62, 0.8);
+    hull();
+    ctx.fillStyle = "#3d2614";
+    ctx.fill();
+    ctx.restore();
+    const crew = big ? 5 : 3;
+    for (let i = 0; i < crew; i++) {
+      ctx.beginPath();
+      ctx.arc(0, -L * 0.28 + (i * L * 0.56) / Math.max(1, crew - 1), 1.15 * u, 0, 2 * Math.PI);
+      ctx.fillStyle = side.light;
+      ctx.fill();
+    }
+    // Oars that dip in time.
+    const dip = Math.sin(t * 3.2 + seed) * 0.35;
+    ctx.strokeStyle = "#e9dcc0";
+    ctx.lineWidth = 0.55 * u;
+    for (const sgn of [-1, 1])
+      for (let i = 0; i < (big ? 4 : 2); i++) {
+        const oy = -L * 0.15 + i * L * 0.18;
+        ctx.beginPath();
+        ctx.moveTo(sgn * B * 0.35, oy);
+        ctx.lineTo(sgn * B * 1.2, oy + (0.25 + dip) * B);
+        ctx.stroke();
+      }
+    if (big) {
+      // A square sail across the hull.
+      ctx.fillStyle = "#efe3c6";
+      ctx.strokeStyle = "#6b4a2a";
+      ctx.lineWidth = 0.5 * u;
+      ctx.fillRect(-B * 0.95, -L * 0.12, B * 1.9, 2.2 * u);
+      ctx.strokeRect(-B * 0.95, -L * 0.12, B * 1.9, 2.2 * u);
+      ctx.fillStyle = side.fill;
+      ctx.fillRect(-B * 0.95, -L * 0.12 + 0.8 * u, B * 1.9, 0.6 * u);
+    }
+  } else if (kind === "horses") {
+    // A horse's head and neck above the water, ripples round it.
+    ctx.strokeStyle = "rgba(236, 240, 236, 0.6)";
+    ctx.lineWidth = 0.6 * u;
+    for (const r of [3.2, 5]) {
+      ctx.beginPath();
+      ctx.ellipse(0, 1.5 * u, r * u, r * 0.6 * u, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    const head = () => {
+      ctx.beginPath();
+      ctx.ellipse(0, -0.5 * u, 1.5 * u, 3.4 * u, 0, 0, 2 * Math.PI);
+    };
+    shadow(head);
+    head();
+    ctx.fillStyle = ["#6b4226", "#3b2416", "#8a6a48"][seed % 3]!;
+    ctx.fill();
+    ctx.fillStyle = "#1e130a";
+    ctx.beginPath();
+    ctx.ellipse(0, 1.4 * u, 0.9 * u, 1.6 * u, 0, 0, 2 * Math.PI);
+    ctx.fill();
+  } else {
+    // An elephant from above: body, head, ears, trunk, shaded from the west.
+    const body = () => {
+      ctx.beginPath();
+      ctx.ellipse(0, 2 * u, 5 * u, 7.5 * u, 0, 0, 2 * Math.PI);
+    };
+    shadow(body);
+    const g = ctx.createLinearGradient(-5 * u, 0, 5 * u, 0);
+    g.addColorStop(0, "#a9a39a");
+    g.addColorStop(1, "#5d5852");
+    ctx.fillStyle = g;
+    body();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(-4.6 * u, -4.6 * u, 3.2 * u, 2.6 * u, -0.5, 0, 2 * Math.PI);
+    ctx.ellipse(4.6 * u, -4.6 * u, 3.2 * u, 2.6 * u, 0.5, 0, 2 * Math.PI);
+    ctx.fillStyle = "#7d776f";
+    ctx.fill();
+    ctx.beginPath();
+    ctx.ellipse(0, -5 * u, 3.4 * u, 3 * u, 0, 0, 2 * Math.PI);
+    ctx.fillStyle = "#8e8880";
+    ctx.fill();
+    ctx.strokeStyle = "#6e6860";
+    ctx.lineWidth = 1.4 * u;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(0, -7.5 * u);
+    ctx.quadraticCurveTo(1.5 * u, -10 * u, 0.5 * u, -11.5 * u);
+    ctx.stroke();
+    // A cloth in the side's colour on the back.
+    ctx.fillStyle = side.fill;
+    ctx.fillRect(-2.6 * u, 0, 5.2 * u, 4 * u);
+  }
+  ctx.restore();
+}
+
+/** Draws the painted ground at the moment's light: one rung, or two mixed while the time track moves. */
+function paintedAt(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: number, view: View): void {
+  const pick = (r: string) => (a.fixedLight ? a.painted! : (a.paintings?.[r] ?? a.painted!));
+  drawPainted(ctx, pick(m.light.rung), a, scene, m, scale, view);
+  if (a.fixedLight || m.light.mix <= 0.003 || m.light.next === m.light.rung) return;
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const off = document.createElement("canvas");
+  [off.width, off.height] = [W, H];
+  drawPainted(off.getContext("2d")!, pick(m.light.next), a, scene, m, scale, view);
+  ctx.save();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = m.light.mix;
+  ctx.drawImage(off, 0, 0);
+  ctx.restore();
+}
+
+/** A column of smoke: soft puffs that rise and drift east, thinning as they go. From the second alone. */
+function drawSmoke(ctx: Ctx, x: number, y: number, age: number, fade: number, u: number): void {
+  ctx.save();
+  for (let i = 0; i < 14; i++) {
+    const born = i * 0.35;
+    const life = age - born;
+    if (life < 0) continue;
+    const k = (life % 4.9) / 4.9;
+    const r = (8 + 26 * k) * u;
+    const px = x + (6 * k + 3 * Math.sin(i * 1.7 + life)) * u * 2;
+    const py = y - (8 + 150 * k) * u;
+    const g = ctx.createRadialGradient(px, py, 0, px, py, r);
+    const al = 0.8 * (1 - k) * fade;
+    g.addColorStop(0, `rgba(222, 214, 200, ${al.toFixed(4)})`);
+    g.addColorStop(1, "rgba(222, 214, 200, 0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(px - r, py - r, 2 * r, 2 * r);
+  }
+  ctx.restore();
 }
 
 export const INK = {
@@ -119,7 +327,7 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
 
   if (a.painted) {
     // Ground, rivers, path, woods, snow, light and paper, each a layer of its own; the signs below lie on top.
-    drawPainted(ctx, a.painted, a, scene, m, scale, view);
+    paintedAt(ctx, a, scene, m, scale, view);
   } else {
     draw(ctx, { stage: a.stage, rivers: a.rivers }, a.ground, view, scale);
     sheetOver(ctx, a.snow, a.stage, view, scale, m.snow);
@@ -133,7 +341,7 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
 
   // The route: short dashes, the grade `reconstructed` (docs/evidence.md), drawn as far as the moment says. In the
   // painted look the path is a layer of the ground, under the woods.
-  const line = a.painted ? [] : routeUpTo(scene.route, m.route.to);
+  const line = a.painted || !scene.route ? [] : routeUpTo(scene.route, m.route.to);
   if (line.length > 1) {
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
@@ -161,15 +369,23 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     const [x, y] = [P.x(k.x), P.y(k.y)];
     if (x < -50 * u || y < -50 * u || x > W + 50 * u || y > H + 50 * u) continue;
     ctx.globalAlpha = k.alpha;
-    if (pt && k.kind !== "fire") {
+    if (pt && PROPS.has(k.kind) && !a.counterProps) {
+      const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
+      drawProp(ctx, k.kind, x, y, u * (k.size ?? 1) * Math.max(0.6, Math.min(1.4, 14 / view.mpu)), k.facing, k.alpha, k.index + 1, m.t, pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!);
+    } else if (pt && k.kind !== "fire") {
       // Painted look: a wood counter. One diagonal for the marching column, crossed diagonals for the others; a
       // counter going over the edge turns, shrinks and fades.
       const column = k.kind === "column";
-      const side = pt.theme.sides[k.kind] ?? pt.theme.sides.column!;
-      counter(ctx, x, y, counterSize(view.mpu, column) * u * (1 - 0.45 * k.falling), side, column ? "horse" : "foot", pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
+      const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
+      const side = pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!;
+      // Boats and swimming horses are smaller than the troops they carry or follow, so the river reads between them.
+      const small = k.kind === "boats" || k.kind === "horses" || k.kind === "ships" ? 0.72 : 1;
+      // The catalogue element picks the sign where it says more than the old kind did (#182).
+      const sign: Sign = k.element === "counter.horse" ? "horse" : k.element === "counter.foot" ? "foot" : what.sign;
+      counter(ctx, x, y, counterSize(view.mpu, column) * small * u * (1 - 0.45 * k.falling), side, sign, pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
     } else if (k.kind === "fire") {
       const flicker = 0.78 + 0.22 * Math.sin(m.t * 9.1 + k.index * 1.7) * Math.sin(m.t * 5.3 + k.index * 0.9);
-      const r = 6 * u;
+      const r = (pt ? 13 : 6) * u;
       const g = ctx.createRadialGradient(x, y, 0, x, y, r);
       g.addColorStop(0, `rgba(255, 236, 170, ${(0.95 * flicker).toFixed(4)})`);
       g.addColorStop(0.3, `rgba(${INK.fire}, ${(0.75 * flicker).toFixed(4)})`);
@@ -231,6 +447,8 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
   }
   ctx.globalAlpha = 1;
 
+  for (const sm of m.smoke) drawSmoke(ctx, P.x(sm.x), P.y(sm.y), sm.age, sm.fade, u);
+
   // Arrows: a gesture that arcs over the ground, so it does not read as a way marched. It grows from its start.
   for (const ar of m.arrows) {
     const [x0, y0] = [P.x(ar.from[0]), P.y(ar.from[1])];
@@ -270,11 +488,11 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     if (pt) {
       // Painted look: names in capitals on the map, the counter on the date scroll, anything else on a sheet.
       ctx.globalAlpha = tx.alpha;
-      if (tx.kind === "route-label" && tx.at) label(ctx, pt.theme, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), u);
+      if ((tx.kind === "route-label" || tx.kind === "label") && tx.at) label(ctx, pt.theme, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), u);
       else if (tx.kind === "counter" && tx.screen) scroll(ctx, pt.theme, tx.text, u, tx.screen[0] * W, tx.screen[1] * H - 17 * u);
       else if (tx.screen) caption(ctx, pt.theme, tx.text, tx.screen[0] * W, tx.screen[1] * H, u);
       ctx.globalAlpha = 1;
-    } else if (tx.kind === "route-label" && tx.at) {
+    } else if ((tx.kind === "route-label" || tx.kind === "label") && tx.at) {
       haloText(ctx, tx.text, P.x(tx.at[0]), P.y(tx.at[1]), 15 * u, tx.alpha, { italic: true, align: "center" });
     } else if (tx.kind === "counter" && tx.screen) {
       haloText(ctx, tx.text, tx.screen[0] * W, tx.screen[1] * H, 30 * u, tx.alpha, { bold: true });
@@ -295,9 +513,4 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
 }
 
 /** The snow spot of a scene, for building its sheet. */
-export const snowSpot = (scene: Scene): [number, number] => {
-  const p = scene.file.snow.around;
-  if (Array.isArray(p)) return p;
-  const q = along(scene.route, p.route);
-  return [q.x + q.high[0] * (p.across ?? 0), q.y + q.high[1] * (p.across ?? 0)];
-};
+export const snowSpot = (scene: Scene): [number, number] => (scene.file.snow ? place(scene.route, scene.file.snow.around, scene.named) : [0, 0]);

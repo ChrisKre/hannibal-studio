@@ -1,0 +1,151 @@
+/**
+ * Element canvases (#183, design page docs/design/scene-elements.md): every element of the catalogue drawn alone by the
+ * film's own renderer, so the owner judges each look once and not in every storyboard. A canvas is an ordinary scene
+ * made in a temporary folder: a quiet patch of painted ground on the Rhône stage, the element on each of its sides,
+ * the ends of its size and its facings in rows below, and three cuts: far, middle and close.
+ *
+ * `npm run elements -- canvas [ID…]` draws them into renders/elements/ID/ (far.png, middle.png, close.png) and prints
+ * each picture's hash; the Episode pages show them on the Elements page.
+ */
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { drawInChrome, type Site } from "../map/stills.ts";
+import { ELEMENTS, type Element, SIDES } from "./elements.ts";
+import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
+
+/** The patch: open ground east of the Rhône crossing, on a built stage, away from the river and the coast. */
+export const CANVAS_STAGE = "rhone";
+export const CANVAS_AT: Pair = [-2000, -43000];
+/** The three cuts: how wide the picture is, in km. Far is the storyboard's wide shot, close is the crossing. */
+export const ZOOMS = [
+  { id: "far", km: 40 },
+  { id: "middle", km: 12 },
+  { id: "close", km: 3 },
+] as const;
+const WIDTH_PX = 1280;
+const HEIGHT_PX = 720;
+/** Elements the canvas cannot draw yet, and why. */
+export const NO_CANVAS: Record<string, string> = {
+  "counter.hero": "not placeable in a scene yet (#70)",
+  "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
+};
+
+/** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
+const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
+const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...e.sides]);
+
+/** Twelve words a beat: about six seconds at the film's pace, so each cut holds still for its picture. */
+const WORDS = "Das Element auf ruhigem Grund gezeichnet von der Maschine des Films selbst";
+
+/** The canvas of one element as a scene and its script; null when it has none yet. */
+export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills: { zoom: string; t: number }[] } | null {
+  if (NO_CANVAS[e.id]) return null;
+  const name = `canvas-${e.id.replace(/\./g, "-")}`;
+  const script = { id: name, title: `Canvas ${e.id}`, language: "de", beats: ZOOMS.map((z) => ({ id: z.id, text: WORDS })) } as unknown as Script;
+  const scene: SceneFile = {
+    format: 1, title: `Canvas: ${e.id}`, script: name, stage: CANVAS_STAGE, status: "draft",
+    timing: { words_per_minute: 130, pause: 0.6, tail: 1.5, how: "Canvas: each cut holds still" },
+    places: {}, near: [CANVAS_AT],
+    time: [{ at: "far", light: "evening", hour: "canvas", assume: "The theme's default rung, which claims nothing" }],
+    camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
+    groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [],
+  } as unknown as SceneFile;
+  const s = scene as unknown as Record<string, unknown[]>;
+  const at = (dx: number, dy: number, km: number): Pair => [Math.round(CANVAS_AT[0] + dx * km * 1000), Math.round(CANVAS_AT[1] + dy * km * 1000)];
+  // Each cut re-places everything for its width: columns across, rows down, as fractions of the picture's width.
+  const sides = sidesOf(e);
+  const col = (i: number, n: number) => (n === 1 ? 0 : -0.3 + (0.6 * i) / (n - 1));
+  const sizeP = e.params.find((p) => p.name === "size");
+  const rows: { label: string; size?: number; facings?: number[] }[] = [{ label: "" }];
+  if (sizeP?.range) rows.push({ label: `size ${sizeP.range[0]}`, size: sizeP.range[0] }, { label: `size ${sizeP.range[1]}`, size: sizeP.range[1] });
+  if (e.params.some((p) => p.name === "facing")) rows.push({ label: "facing 0 · 90 · 180 · 270", facings: [0, 90, 180, 270] });
+  const rowY = (r: number) => 0.12 - (0.26 * r) / Math.max(1, rows.length - 1) - (rows.length === 1 ? 0.06 : 0);
+  if (GROUPED.has(e.id)) {
+    const count = e.count_means === "nothing" ? 3 : e.id === "fire" ? 3 : 1;
+    rows.forEach((row, r) => {
+      const cells = row.facings ? row.facings.map((f) => ({ side: sides[0]!, facing: f })) : sides.map((side) => ({ side, facing: 90 }));
+      cells.forEach((c, i) => {
+        const x = col(i, cells.length);
+        const keys = ZOOMS.map((z) => ({ at: z.id, line: [at(x - 0.03, rowY(r), z.km), at(x + 0.03, rowY(r), z.km)], facing: c.facing, alpha: 1 }));
+        s.groups!.push({ id: `r${r}-${i}`, element: e.id, side: c.side, count, basis: "invented", note: "canvas", ...(row.size ? { size: row.size } : {}), keys });
+      });
+    });
+  } else if (e.id === "flash" || e.id === "smoke" || e.id === "arrow.move") {
+    // The picture is taken three quarters into each cut: a flash is struck just before, smoke rises from the start.
+    // An arrow stays once grown, so there is one, sized for the middle cut: small far off, cut by the edges close up.
+    const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
+    ZOOMS.forEach((z, i) => {
+      if (e.id === "flash") s.flashes!.push({ at: `${z.id} +${(held[i]! - 0.35).toFixed(2)}`, on: at(0, 0.05, z.km), seconds: 1 });
+      if (e.id === "smoke") s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
+    });
+    if (e.id === "arrow.move") s.arrows!.push({ at: "far +0.2", from: at(-0.25, 0, 12), to: at(0.25, 0.08, 12), grow: 2 });
+  } else if (e.id === "label" || e.id === "caption") {
+    for (const z of ZOOMS)
+      s.texts!.push(e.id === "label" ? { text: "Rhône", from: z.id, to: `${z.id}.end`, kind: "label", on: at(0, 0.05, z.km), without_fact: "canvas" } : { text: "Polybius: Lager in Brand · Livius: Lager erobert", from: z.id, to: `${z.id}.end`, kind: "caption", screen: [0.5, 0.86], without_fact: "canvas" });
+  } else if (e.id === "light" || e.id === "night") {
+    // One rung a cut, all at the middle zoom; night is the evening rung under the night grade.
+    const rungs = e.id === "light" ? ["day", "evening", "golden"] : ["evening", "night", "night"];
+    s.time = ZOOMS.map((z, i) => ({ at: z.id, light: rungs[i], hour: rungs[i], assume: "canvas" }));
+    s.camera = ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: 12 }));
+    for (const [i, side] of ["carthage", "rome", "gauls"].entries())
+      s.groups!.push({ id: `k${i}`, element: "counter.foot", side, count: 1, basis: "invented", note: "canvas", keys: [{ at: "far", line: [at(col(i, 3) - 0.02, 0.04, 12), at(col(i, 3) + 0.02, 0.04, 12)], alpha: 1 }] });
+  } else return null;
+  // The row and column names, so the owner can say which cell a comment is about.
+  for (const z of ZOOMS) {
+    if (GROUPED.has(e.id)) {
+      rows.forEach((row, r) => {
+        const names = row.facings ? row.facings.map(String) : sides;
+        if (r === 0 || row.facings) names.forEach((n, i) => s.texts!.push({ text: n, from: z.id, to: `${z.id}.end`, kind: "label", on: at(col(i, names.length), rowY(r) - 0.045, z.km), without_fact: "canvas" }));
+        if (row.label) s.texts!.push({ text: row.label, from: z.id, to: `${z.id}.end`, kind: "caption", screen: [0.5, Math.min(0.95, 0.5 - rowY(r) * (WIDTH_PX / HEIGHT_PX) + 0.07)], without_fact: "canvas" });
+      });
+    }
+  }
+  const times = beatTimes(script, scene.timing);
+  const stills = times.map((b) => ({ zoom: b.id, t: Math.round((b.start + 0.75 * (b.end - b.start)) * 100) / 100 }));
+  return { scene, script, stills };
+}
+
+/** `elements canvas [ID…]`: draws the canvases in headless Chrome into renders/elements/ID/ZOOM.png. */
+export async function drawCanvases(root: string, ids: string[]): Promise<number> {
+  const mapDir = join(root, "data", "cache", "map", CANVAS_STAGE);
+  if (!existsSync(join(mapDir, "stage.json"))) {
+    console.error(`stage ${CANVAS_STAGE} is not built. Run: npm run map -- build ${CANVAS_STAGE}`);
+    return 1;
+  }
+  const unknown = ids.filter((id) => !ELEMENTS.some((e) => e.id === id));
+  if (unknown.length) {
+    console.error(`no element ${unknown.map((x) => `"${x}"`).join(", ")} in the catalogue (npm run elements)`);
+    return 1;
+  }
+  const content = mkdtempSync(join(tmpdir(), "studio-canvas-"));
+  try {
+    mkdirSync(join(content, "scenes"));
+    mkdirSync(join(content, "scripts"));
+    for (const e of ELEMENTS.filter((x) => !ids.length || ids.includes(x.id))) {
+      const c = canvasOf(e);
+      if (!c) {
+        console.log(`${e.id.padEnd(15)} no canvas: ${NO_CANVAS[e.id] ?? "not drawable alone yet"}`);
+        continue;
+      }
+      const name = c.scene.script;
+      writeFileSync(join(content, "scenes", `${name}.json`), JSON.stringify(c.scene));
+      writeFileSync(join(content, "scripts", `${name}.json`), JSON.stringify(c.script));
+      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
+      const tmpOut = join(content, "out", name);
+      const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=painted`;
+      const lines = await drawInChrome(root, mapDir, tmpOut, query, 300000, site);
+      const out = join(root, "renders", "elements", e.id);
+      mkdirSync(out, { recursive: true });
+      for (const [i, z] of c.stills.entries()) {
+        const line = lines.find((l) => l.includes(`-${z.t.toFixed(3).replace(".", "s")}.png`));
+        if (!line) throw new Error(`${e.id}: no picture for ${z.zoom}`);
+        copyFileSync(join(tmpOut, line.split(" ")[0]!), join(out, `${z.zoom}.png`));
+        console.log(`renders/elements/${e.id}/${z.zoom}.png ${line.split(" ")[1]}${i === 0 ? `  (v${e.version}, ${e.status})` : ""}`);
+      }
+    }
+  } finally {
+    rmSync(content, { recursive: true, force: true });
+  }
+  return 0;
+}

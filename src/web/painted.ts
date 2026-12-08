@@ -760,6 +760,7 @@ function drawRivers(ctx: Ctx, p: Painted, rivers: Rivers, P: Proj, view: View, u
 
 /** Layer 3. The path belongs to the ground, under the woods: a brown stain and a light dashed line, as far as the moment says. */
 function drawPath(ctx: Ctx, scene: Scene, m: Moment, P: Proj, u: number): void {
+  if (!scene.route) return;
   const pts = routeUpTo(scene.route, m.route.to).map((q) => [P.x(q[0]), P.y(q[1])] as [number, number]);
   if (pts.length < 2) return;
   ctx.save();

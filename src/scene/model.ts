@@ -8,6 +8,8 @@
  * describes the file.
  */
 
+import { elementOf, SIDES, type Side } from "./elements.ts";
+
 export type Pair = [number, number];
 
 // ---- The files -------------------------------------------------------------------------------------------------
@@ -34,8 +36,11 @@ export interface RouteFile {
   length: number;
 }
 
-/** A place: stage metres, or a fraction of the route's length and metres across it towards the higher ground. */
-export type Pos = Pair | { route: number; across?: number };
+/**
+ * A place: stage metres; a fraction of the route's length and metres across it towards the higher ground; or a named
+ * place (one of the scene's `places`, or a mark or place of the stage), with an optional shift in metres east and north.
+ */
+export type Pos = Pair | { route: number; across?: number } | string | { place: string; shift?: Pair };
 
 /** A change that starts `at` and takes `seconds` (0: a cut). */
 interface Change {
@@ -60,18 +65,80 @@ export interface GroupKey extends Change {
   across?: number;
   /** Metres moved, east and north, on top of the place on the route. */
   shift?: Pair;
+  /** Without a route: the marks spread evenly from the first place to the second (a scene with a route may use it too). */
+  line?: [Pos, Pos];
+  /** Which way the marks point, in degrees from north towards east: for props (boats, ships, horses) that have a bow. */
+  facing?: number;
   alpha?: number;
 }
+/** What a group's marks are signs of. Boats, ships and elephants are signs too: a count of marks is never a number. */
+export type GroupKind = "allobroges" | "carthaginians" | "column" | "fire" | "gauls" | "romans" | "boats" | "ships" | "elephants" | "horses" | "hanno";
+export const GROUP_KINDS: readonly GroupKind[] = ["allobroges", "carthaginians", "column", "fire", "gauls", "romans", "boats", "ships", "elephants", "horses", "hanno"];
 export interface Group {
   id: string;
-  kind: "allobroges" | "carthaginians" | "column" | "fire";
+  /** The old way to say who and what at once; a group now names an `element` and a `side` instead (#182). Filled in from them when left out. */
+  kind: GroupKind;
+  /** What is drawn: an element of the catalogue (src/scene/elements.ts, `npm run elements`). Filled in from `kind` when left out. */
+  element?: string;
+  /** Whose it is. Filled in from `kind` when left out. */
+  side?: Side;
+  /** Which body it stands for: an entity (content/entities/) or a name the sources give. */
+  for?: string;
   count: number;
   /** Where it comes from (docs/evidence.md): `source` if a fact says it was there, `invented` for the picture only. */
   basis: "source" | "invented";
   facts?: string[];
   note?: string;
+  /** How large its props are drawn, 1 by default (e.g. 1.5 for the larger boats). Claims nothing about a size. */
+  size?: number;
   keys: GroupKey[];
 }
+/** The old kinds as element and side: who and what were one word before the catalogue (#182). */
+export const KIND_ELEMENT: Record<GroupKind, { element: string; side: Side; for?: string }> = {
+  column: { element: "counter.column", side: "carthage" },
+  carthaginians: { element: "counter.foot", side: "carthage" },
+  hanno: { element: "counter.foot", side: "carthage", for: "hanno" },
+  allobroges: { element: "counter.foot", side: "gauls", for: "allobroges" },
+  gauls: { element: "counter.foot", side: "gauls" },
+  romans: { element: "counter.foot", side: "rome" },
+  boats: { element: "boat", side: "carthage" },
+  ships: { element: "ship", side: "rome" },
+  elephants: { element: "elephant", side: "carthage" },
+  horses: { element: "horse", side: "carthage" },
+  fire: { element: "fire", side: "neutral" },
+};
+/** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
+const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
+const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
+
+/** A group with its element, side and kind all filled in; an element not in the catalogue, or a side it may not have, is refused. */
+export function whoAndWhat(g: Group): Group {
+  if (g.kind !== undefined && !GROUP_KINDS.includes(g.kind)) throw new Error(`group ${g.id}: no kind "${g.kind}" (${GROUP_KINDS.join(", ")})`);
+  const old = g.kind ? KIND_ELEMENT[g.kind] : undefined;
+  const element = g.element ?? old?.element;
+  const side = g.side ?? old?.side;
+  if (!element || !side) throw new Error(`group ${g.id}: name an element and a side (npm run elements)`);
+  const e = elementOf(element);
+  if (!GROUP_FAMILIES.includes(e.family) || !GROUP_ELEMENTS.has(e.id)) throw new Error(`group ${g.id}: "${element}" is not drawn as a group`);
+  if (!SIDES.includes(side)) throw new Error(`group ${g.id}: no side "${side}" (${SIDES.join(", ")})`);
+  if (e.sides !== "any" && !e.sides.includes(side)) throw new Error(`group ${g.id}: "${element}" cannot be on side "${side}" (${e.sides.join(", ")})`);
+  const who = g.for ?? old?.for;
+  const kind = g.kind ?? kindOf(element, side, who);
+  return { ...g, kind, element, side, ...(who ? { for: who } : {}) };
+}
+/** How the drawing code knew a group before the catalogue: the colour and the sign follow from the kind. */
+function kindOf(element: string, side: Side, who?: string): GroupKind {
+  if (element === "counter.column") return "column";
+  if (element === "boat" || element === "raft") return "boats";
+  if (element === "ship") return "ships";
+  if (element === "elephant") return "elephants";
+  if (element === "horse") return "horses";
+  if (element === "fire") return "fire";
+  if (side === "rome") return "romans";
+  if (side === "gauls") return who === "allobroges" ? "allobroges" : "gauls";
+  return who === "hanno" ? "hanno" : "carthaginians";
+}
+
 export interface Fall {
   group: string;
   /** Which mark, counted from the last of the group. */
@@ -88,7 +155,7 @@ export interface Text {
   text: string;
   from: string;
   to: string;
-  kind: "route-label" | "counter" | "caption";
+  kind: "route-label" | "label" | "counter" | "caption";
   /** Spot in the picture, 0,0 top left to 1,1 bottom right; or on the ground. */
   screen?: Pair;
   on?: Pos;
@@ -105,21 +172,54 @@ export interface Arrow {
 export interface SnowKey extends Change {
   strength: number;
 }
+/** A rung of the light ladder (docs/style.md); night is the evening rung under the night grade. */
+export type Light = "day" | "evening" | "golden" | "night";
+export const LIGHT_STEPS: readonly Light[] = ["day", "evening", "golden", "night"];
+/**
+ * The time track: from `at`, over `seconds`, the light moves to this step. Each entry says which hour it shows
+ * (`hour`, in words) and names the facts that give it, or says in `assume` why it is assumed (docs/style.md#light).
+ */
+export interface TimeKey extends Change {
+  light: Light;
+  hour: string;
+  facts?: string[];
+  assume?: string;
+}
+/** A column of smoke rising from a place, from `at` for `seconds`. A claim like any other: it names its facts. */
+export interface Smoke {
+  at: string;
+  on: Pos;
+  seconds: number;
+  facts?: string[];
+}
+/** A place the scene names, in stage metres, with why it stands there. */
+export interface NamedPlace {
+  at: Pair;
+  why: string;
+}
 export interface SceneFile {
   format: 1;
   title: string;
   script: string;
   stage: string;
+  /** `draft` while its brief is not approved: drawn for the storyboard's animatic, not for the film. */
+  status?: "draft";
   timing: { words_per_minute: number; pause: number; tail: number; how: string };
-  route: { id: string; keys: (Change & { to: number })[] };
+  /** A scene without a route places everything by stage metres or named places. */
+  route?: { id: string; keys: (Change & { to: number })[] };
+  places?: Record<string, NamedPlace>;
+  /** Where the painted look paints its finer sheets when there is no route: a line of places to paint round. */
+  near?: Pos[];
+  time?: TimeKey[];
   camera: CameraKey[];
-  moods: MoodKey[];
+  moods?: MoodKey[];
   groups: Group[];
-  falls: Fall[];
-  flashes: Flash[];
-  snow: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
+  falls?: Fall[];
+  flashes?: Flash[];
+  smoke?: Smoke[];
+  snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
-  arrows: Arrow[];
+  arrows?: Arrow[];
 }
 
 // ---- Times from beats ----------------------------------------------------------------------------------------------
@@ -182,8 +282,17 @@ export function along(route: RouteFile, f: number): { x: number; y: number; z: n
   return { x: a[0] + (b[0] - a[0]) * k, y: a[1] + (b[1] - a[1]) * k, z: a[2] + (b[2] - a[2]) * k, high: [hx / n, hy / n] };
 }
 
-export function place(route: RouteFile, p: Pos): Pair {
+/** Stage metres of a place. `named` holds the scene's places and the stage's marks and places. */
+export function place(route: RouteFile | null, p: Pos, named: Record<string, Pair> = {}): Pair {
   if (Array.isArray(p)) return p;
+  if (typeof p === "string" || "place" in p) {
+    const id = typeof p === "string" ? p : p.place;
+    const at = named[id];
+    if (!at) throw new Error(`no place "${id}" in the scene or on its stage`);
+    const d = typeof p === "string" ? [0, 0] : (p.shift ?? [0, 0]);
+    return [at[0] + d[0]!, at[1] + d[1]!];
+  }
+  if (!route) throw new Error("a place on the route, but the scene has no route");
   const q = along(route, p.route);
   const a = p.across ?? 0;
   return [q.x + q.high[0] * a, q.y + q.high[1] * a];
@@ -215,16 +324,26 @@ const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
 
 /** The scene with its times worked out and its route loaded: still plain data. */
 export interface Scene {
-  file: SceneFile;
-  route: RouteFile;
+  /** The file with its optional lists filled in, so that drawing never asks whether they exist. */
+  file: Required<Omit<SceneFile, "route" | "status" | "snow">> & Pick<SceneFile, "route" | "status" | "snow">;
+  route: RouteFile | null;
+  /** Named places in stage metres: the stage's marks and places, and the scene's own over them. */
+  named: Record<string, Pair>;
   beats: BeatTime[];
   seconds: number;
 }
 
-export function resolve(file: SceneFile, script: Script, route: RouteFile, seconds: Record<string, number> = {}): Scene {
-  if (route.id !== file.route.id) throw new Error(`the scene wants route ${file.route.id}, not ${route.id}`);
+/** The stage's marks and places (data/map/STAGE.json, carried onto the built stage) by id. */
+export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }[]; places?: { id: string; x: number; y: number }[] }): Record<string, Pair> =>
+  Object.fromEntries([...(stage.marks ?? []), ...(stage.places ?? [])].map((m) => [m.id, [m.x, m.y] as Pair]));
+
+export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
+  if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
+  if (!given.route) route = null;
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], ...given };
+  const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
-  const scene = { file, route, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
+  const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
   // Every time must be readable, and the changes of each list must come in order.
   const ordered = (what: string, list: { at: string }[]) => {
     let last = -Infinity;
@@ -235,13 +354,28 @@ export function resolve(file: SceneFile, script: Script, route: RouteFile, secon
     }
   };
   ordered("camera", file.camera);
-  ordered("route", file.route.keys);
-  ordered("snow", file.snow.keys);
+  ordered("route", file.route?.keys ?? []);
+  ordered("snow", file.snow?.keys ?? []);
+  ordered("time", file.time);
+  for (const k of file.time) {
+    if (!LIGHT_STEPS.includes(k.light)) throw new Error(`time: no light "${k.light}" (${LIGHT_STEPS.join(", ")})`);
+    if (!k.facts?.length && !k.assume) throw new Error(`time "${k.at}" (${k.hour}): name the facts that give the hour, or say in "assume" why it is assumed`);
+  }
+  file.groups = file.groups.map(whoAndWhat);
   for (const mood of ["danger", "relief", "night"]) ordered(`moods (${mood})`, file.moods.filter((m) => m.mood === mood));
   for (const g of file.groups) ordered(`group ${g.id}`, g.keys);
-  for (const x of [...file.falls, ...file.flashes, ...file.arrows]) timeOf(x.at, beats);
+  for (const x of [...file.falls, ...file.flashes, ...file.arrows, ...file.smoke]) timeOf(x.at, beats);
   for (const x of file.texts) [timeOf(x.from, beats), timeOf(x.to, beats)];
   for (const f of file.falls) if (!file.groups.some((g) => g.id === f.group)) throw new Error(`a fall names no group "${f.group}"`);
+  // Every place must be found: a name that is neither the scene's nor the stage's is refused here, not in a frame.
+  const at = (p: Pos) => place(route, p, named);
+  for (const k of file.camera) at(k.look);
+  for (const g of file.groups) for (const k of g.keys) for (const p of k.line ?? []) at(p);
+  for (const x of [...file.flashes, ...file.smoke]) at(x.on);
+  for (const x of file.arrows) [at(x.from), at(x.to)];
+  for (const x of file.texts) if (x.on) at(x.on);
+  for (const x of file.moods) if (x.on) at(x.on);
+  for (const p of file.near) at(p);
   return scene;
 }
 
@@ -254,6 +388,9 @@ export interface View {
 export interface Mark {
   group: string;
   kind: Group["kind"];
+  /** The catalogue element and side (#182). */
+  element: string;
+  side: Side;
   index: number;
   x: number;
   y: number;
@@ -262,15 +399,22 @@ export interface Mark {
   falling: number;
   /** Where it stood when it went over the edge. */
   from?: Pair;
+  /** Degrees from north towards east (props only). */
+  facing: number;
+  /** The group's `size` (props only). */
+  size?: number;
 }
 export interface Moment {
   t: number;
   beat: BeatTime;
   view: View;
+  /** The light: a rung, and the next one mixed over it while the time track moves (night is evening under the night mood). */
+  light: { rung: Exclude<Light, "night">; next: Exclude<Light, "night">; mix: number; hour: string };
   route: { to: number };
   moods: { mood: MoodKey["mood"]; strength: number; x: number; y: number; radius: number }[];
   marks: Mark[];
   flashes: { x: number; y: number; age: number }[];
+  smoke: { x: number; y: number; age: number; fade: number }[];
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
   arrows: { from: Pair; to: Pair; grow: number }[];
@@ -285,18 +429,33 @@ const FLASH = 1.1;
 const FADE = 0.5;
 
 /** Where each mark of a group stands at `t`, before any falls. */
-function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number }[] {
-  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0 };
+function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
+  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, line: null as [Pair, Pair] | null };
   fold(g.keys, (k) => timeOf(k.at, s.beats), (k) => k.seconds ?? 0, t, (k, u) => {
+    if (k.line) {
+      const [a, b] = [place(s.route, k.line[0], s.named), place(s.route, k.line[1], s.named)];
+      const was = st.line ?? [a, b];
+      st.line = [[lerp(was[0][0], a[0], u), lerp(was[0][1], a[1], u)], [lerp(was[1][0], b[0], u), lerp(was[1][1], b[1], u)]];
+    }
     if (k.along) st.along = [lerp(st.along[0], k.along[0], u), lerp(st.along[1], k.along[1], u)];
     if (k.across !== undefined) st.across = lerp(st.across, k.across, u);
     if (k.shift) st.shift = [lerp(st.shift[0], k.shift[0], u), lerp(st.shift[1], k.shift[1], u)];
     if (k.alpha !== undefined) st.alpha = lerp(st.alpha, k.alpha, u);
+    if (k.facing !== undefined) st.facing = lerp(st.facing, k.facing, u);
   });
+  const line = st.line;
+  if (line) {
+    return Array.from({ length: g.count }, (_, i) => {
+      const f = g.count === 1 ? 0.5 : i / (g.count - 1);
+      return { x: lerp(line[0][0], line[1][0], f) + st.shift[0], y: lerp(line[0][1], line[1][1], f) + st.shift[1], alpha: st.alpha, facing: st.facing };
+    });
+  }
+  // Before its first place is set a group without a route stands nowhere.
+  if (!s.route) return [];
   return Array.from({ length: g.count }, (_, i) => {
     const f = g.count === 1 ? st.along[1] : lerp(st.along[0], st.along[1], i / (g.count - 1));
-    const [x, y] = place(s.route, { route: f, across: st.across });
-    return { x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha };
+    const [x, y] = place(s.route, { route: f, across: st.across }, s.named);
+    return { x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing };
   });
 }
 
@@ -309,23 +468,39 @@ export function momentOf(s: Scene, t: number): Moment {
   const cam = { x: 0, y: 0, w: 1 };
   let first = true;
   fold(f.camera, (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => {
-    const [x, y] = place(s.route, k.look);
+    const [x, y] = place(s.route, k.look, s.named);
     if (first) [cam.x, cam.y, cam.w, first] = [x, y, k.width_km, false];
     else [cam.x, cam.y, cam.w] = [lerp(cam.x, x, u), lerp(cam.y, y, u), Math.exp(lerp(Math.log(cam.w), Math.log(k.width_km), u))];
   });
   const view = { x: cam.x, y: cam.y, mpu: (cam.w * 1000) / UNITS_ACROSS };
 
+  // The light: each step of the time track mixes the next rung in over its seconds; night is evening under the night mood.
+  const light: Moment["light"] = { rung: "evening", next: "evening", mix: 0, hour: "" };
+  let dark = 0;
+  const begun = f.time.filter((k) => at(k.at) <= t);
+  const now = begun[begun.length - 1];
+  if (now) {
+    // From where the step before left the light (each step is taken to end before the next begins) to this one.
+    const before = begun[begun.length - 2] ?? now;
+    const u = progress(t, at(now.at), now.seconds ?? 0);
+    const rung = (l: Light) => (l === "night" ? "evening" : l);
+    [light.rung, light.next, light.mix, light.hour] = [rung(before.light), rung(now.light), u, now.hour];
+    if (light.rung === light.next || u >= 1) [light.rung, light.mix] = [light.next, 0];
+    dark = lerp(before.light === "night" ? 1 : 0, now.light === "night" ? 1 : 0, u);
+  }
+
   const route = { to: 0 };
-  fold(f.route.keys, (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (route.to = lerp(route.to, k.to, u)));
+  fold(f.route?.keys ?? [], (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (route.to = lerp(route.to, k.to, u)));
 
   const moods: Moment["moods"] = [];
   for (const mood of ["night", "danger", "relief"] as const) {
     const m = { strength: 0, x: view.x, y: view.y, radius: 0 };
     fold(f.moods.filter((k) => k.mood === mood), (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => {
       m.strength = lerp(m.strength, k.strength, u);
-      if (k.on) [m.x, m.y] = place(s.route, k.on);
+      if (k.on) [m.x, m.y] = place(s.route, k.on, s.named);
       if (k.radius_km !== undefined) m.radius = k.radius_km * 1000;
     });
+    if (mood === "night" && dark > m.strength) m.strength = dark;
     if (m.strength > 0.001) moods.push({ mood, ...m });
   }
 
@@ -335,17 +510,18 @@ export function momentOf(s: Scene, t: number): Moment {
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0 });
+        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.
       const u = (t - at(fall.at)) / FALL.seconds;
       if (u >= 1) return;
       const then = groupAt(s, g, at(fall.at))[i]!;
+      if (!s.route) return;
       const nearest = nearestAlong(s.route, then.x, then.y);
       const q = along(s.route, nearest);
       const drop = FALL.metres * ease(u);
-      marks.push({ group: g.id, kind: g.kind, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y] });
+      marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y], facing: then.facing });
     });
   }
 
@@ -353,26 +529,35 @@ export function momentOf(s: Scene, t: number): Moment {
     .map((x) => ({ x, age: (t - at(x.at)) / (x.seconds ?? FLASH) }))
     .filter((x) => x.age >= 0 && x.age < 1)
     .map(({ x, age }) => {
-      const [px, py] = place(s.route, x.on);
+      const [px, py] = place(s.route, x.on, s.named);
       return { x: px, y: py, age };
     });
 
+  // Smoke: rises for its seconds, then thins away over two more.
+  const smoke = f.smoke
+    .map((x) => ({ x, age: t - at(x.at) }))
+    .filter(({ x, age }) => age >= 0 && age < x.seconds + 2)
+    .map(({ x, age }) => {
+      const [px, py] = place(s.route, x.on, s.named);
+      return { x: px, y: py, age, fade: age <= x.seconds ? 1 : 1 - (age - x.seconds) / 2 };
+    });
+
   let snow = 0;
-  fold(f.snow.keys, (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (snow = lerp(snow, k.strength, u)));
+  fold(f.snow?.keys ?? [], (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (snow = lerp(snow, k.strength, u)));
 
   const texts: Moment["texts"] = [];
   for (const x of f.texts) {
     const [a, b] = [at(x.from), at(x.to)];
     const alpha = Math.min(ease((t - a) / FADE), ease((b - t) / FADE));
     if (alpha <= 0.001) continue;
-    texts.push({ text: x.text, kind: x.kind, alpha, ...(x.screen ? { screen: x.screen } : {}), ...(x.on ? { at: place(s.route, x.on) } : {}) });
+    texts.push({ text: x.text, kind: x.kind, alpha, ...(x.screen ? { screen: x.screen } : {}), ...(x.on ? { at: place(s.route, x.on, s.named) } : {}) });
   }
 
   const arrows = f.arrows
-    .map((a) => ({ from: place(s.route, a.from), to: place(s.route, a.to), grow: ease((t - at(a.at)) / a.grow) }))
+    .map((a) => ({ from: place(s.route, a.from, s.named), to: place(s.route, a.to, s.named), grow: ease((t - at(a.at)) / a.grow) }))
     .filter((a) => a.grow > 0);
 
-  return { t, beat, view, route, moods, marks, flashes, snow, texts, arrows };
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

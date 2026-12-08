@@ -8,6 +8,21 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 |---|---|
 | **The next Rhône storyboard starts with a cast list per beat and the element catalogue** (owner, 8 Dec, on [#178](https://github.com/ChrisKre/hannibal-studio/issues/178); proposal in [design](design/scene-elements.md)). First the catalogue of the elements the pilot needs ([#182](https://github.com/ChrisKre/hannibal-studio/issues/182)) and cast lists as text the owner approves ([#185](https://github.com/ChrisKre/hannibal-studio/issues/185)); canvases per element drawn by hand at first; then storyboard v3 with placement ([#190](https://github.com/ChrisKre/hannibal-studio/issues/190)). The full tooling (canvas page, release by hash, placement words, feedback to code: #183, #184, #186-#189) follows once the cast lists prove useful | Storyboard reviews mixed what is shown, how it looks and where it stands; each round fixed one and broke another. This tests the split on the real pilot within days and builds only what v3 needs. The page's open questions on #178 stay open |
 
+## 8 December 2026: every piece of the owner's feedback is picked up
+
+| Decision | Why |
+|---|---|
+| **The nightly Read run picks up all of the owner's feedback on the pages, across the whole workflow** (owner, 8 Dec, in the Scene thread): storyboard cards, cast lists, element canvases and any other comment under `episodes/` in the Episode pages store; whatever has no rule of its own becomes an issue by the general rule ([routines](routines.md#read-daily), step 7). For a quick back and forth the owner tells the thread in the project, which reads the store at once and writes back the issue it filed, so the night run does not file it twice | Feedback left on a page and never read is lost work; the night run is the safety net, the thread the fast path |
+
+## 8 December 2026: storyboard feedback for the scene designer
+
+| Decision | Why |
+|---|---|
+| **The owner gives storyboard feedback per card with boxes, must change or suggestion, an element, a time range and free text** (owner, 8 Dec, [#158](https://github.com/ChrisKre/hannibal-studio/issues/158)). Thirteen boxes in six groups, each naming who acts: keep (keep it, do more), true to the sources (more than the facts, wrong on the map), story and clarity (unclear, logic, picture and narration), look, motion and timing (pace, camera, reading time), technical (render error, sound). One list in `src/scene/feedback.ts` | A box tells the agent what kind of change it is, which lane acts and when it is done, even without text |
+| **Feedback goes in rounds**: "Send to the designer" hands all comments at once, and the round becomes one issue per lane instead of one per comment. Script comments stay one issue each | The designer starts the next version from the whole batch; a long episode would otherwise open dozens of issues |
+| **Each version answers each comment** (`answered`, or `declined` with why), marks changed and kept cards, and the owner gets a message with the link to the tab | He sees at once what his comments led to |
+| **The storyboard stays a board on the episode page**, not a free canvas (7 Dec stands) | Confirmed with the proposal |
+
 ## 8 December 2026: how the river is drawn
 
 | Decision | Why |

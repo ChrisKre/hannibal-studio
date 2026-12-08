@@ -59,6 +59,26 @@ th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-a
 td.n{text-align:right;white-space:nowrap}
 tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .back{display:inline-block;margin-bottom:10px;font-size:14px}
+.tabs{display:flex;gap:6px;margin:14px 0 4px}.tabs button{font:inherit;font-size:14px;min-height:38px;padding:6px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:none;background:var(--bg);color:var(--mute);cursor:pointer}.tabs button.on{background:var(--card);color:var(--ink);font-weight:600}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
+.canv{display:grid;grid-template-columns:1fr;gap:4px}.canv figure{margin:0}.canv img{width:100%;display:block}.canv figcaption{font-size:12px;color:var(--mute);padding:2px 8px}.cast{margin:0;padding-left:1.1em}.cast li{margin:2px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
+.card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
+.card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
+.tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid;margin-right:4px}
+.tag.fact{color:var(--ok)}.tag.reckoned{color:var(--mute)}.tag.assumed{color:var(--warn)}.tag.invented{color:var(--bad)}
+.hdr{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:10px;font-size:14px}.hdr dl{display:grid;grid-template-columns:8em 1fr;gap:4px 10px;margin:6px 0}.hdr dt{color:var(--mute)}.hdr dd{margin:0}
+.badge{display:inline-block;font-size:12px;padding:0 7px;border-radius:9px;background:var(--acc);color:var(--bg);margin-left:4px}.badge.kept{background:var(--ok)}
+.chip{display:inline-block;font-size:12px;padding:0 7px;border-radius:9px;border:1px solid var(--acc);color:var(--acc);margin:2px 4px 2px 0}.chip.must{border-color:var(--bad);color:var(--bad)}
+.state{font-size:12px}.state.answered{color:var(--ok)}.state.declined{color:var(--warn)}.state.open{color:var(--bad)}
+.fb{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:8px;background:var(--bg)}
+.fb fieldset{border:0;margin:0 0 8px;padding:0}.fb legend{font-size:12px;font-weight:600;color:var(--mute);padding:0;margin:6px 0 2px}
+.fb label{display:flex;gap:8px;align-items:flex-start;font-size:14px;min-height:32px;cursor:pointer}.fb label small{display:block;color:var(--mute);font-size:12px}
+.fb input[type=checkbox],.fb input[type=radio]{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--acc)}
+.fb .row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;margin:6px 0}
+.fb select,.fb input[type=number]{font:inherit;font-size:14px;min-height:34px;padding:2px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}.fb input[type=number]{width:6.5em}
+.prev summary{font-size:13px;color:var(--mute);cursor:pointer;padding:4px 14px}
+.round{background:var(--card);border:1px solid var(--acc);border-radius:10px;padding:10px 16px;margin-top:12px;font-size:14px}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
@@ -76,6 +96,9 @@ const OWNER = { review: "locked", locked: "published" };
 const stamp = (iso) => iso ? new Date(iso).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
 const st = (t) => { document.getElementById("st").textContent = t; };
 let data = null, db = null, cur = "", open = null;
+/** "#ID" or "#ID/storyboard": the episode and its tab. */
+const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : "script"; focus = id === "elements" && t ? t : null; };
+let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
 const mine = (id) => (notes[id] ||= blank());
@@ -121,7 +144,27 @@ function overview() {
     <td>${esc(e.setsUp.filter((s) => !s.paidBy.length).map((s) => s.thread).join(", "))}</td></tr>`).join("");
   return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
     <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
+    ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show, each on its own canvas</a>: ${data.elements.length} elements, ${data.elements.filter((x) => x.status === "approved").length} approved.</p>` : ""}
     <h3>About the whole series</h3>${comments("series", "series")}`;
+}
+
+/** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
+function elementsPage() {
+  document.getElementById("where").textContent = "Visual elements";
+  const used = (x) => [...x.used.scenes.map((s) => "scene " + s), ...x.used.briefs.map((b) => "storyboard " + b)].join(", ") || "not used yet";
+  const open = (x) => mine("elements").comments.filter((c) => c.on === "element:" + x.id).length;
+  const rows = data.elements.map((x) => `<tr class="go" data-go="elements/${esc(x.id)}"><td><a href="#elements/${esc(x.id)}">${esc(x.id)}</a></td><td>${esc(x.family)}</td><td>${esc(x.status)} v${Number(x.version)}</td><td>${esc(used(x))}</td><td><code>${esc(x.draw)}</code></td><td class="n">${open(x) || ""}</td><td>${x.canvas.length ? "yes" : esc(x.no_canvas || "not drawn yet")}</td></tr>`).join("");
+  const cards = data.elements.map((x) => `<article class="card" id="element-${esc(x.id)}">
+    ${x.canvas.length ? `<div class="canv">${x.canvas.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.zoom)}" loading="lazy"><figcaption>${esc(c.zoom)}</figcaption></figure>`).join("")}</div>` : `<div class="noimg">No canvas: ${esc(x.no_canvas || "not drawn yet")}</div>`}
+    <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">${esc(x.status)} v${Number(x.version)}</span>${tick("elements", "element:" + x.id, "Looks right")}</header>
+    <p><b>${esc(x.what)}</b></p>
+    <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Count</dt><dd>${esc(x.count_means)}</dd><dt>Sides</dt><dd>${esc(x.sides === "any" ? "any" : x.sides.join(", "))}</dd>
+    <dt>Does</dt><dd>${esc(x.verbs.join(", "))}</dd>${x.params.length ? `<dt>Params</dt><dd>${x.params.map((p) => `${esc(p.name)}${p.range ? ` ${p.range[0]}–${p.range[1]}` : p.values ? ` (${p.values.map(esc).join(", ")})` : ""}: ${esc(p.what)}`).join("<br>")}</dd>` : ""}
+    <dt>Size</dt><dd>${esc(x.scale)}</dd><dt>Look</dt><dd>${esc(x.look)}</dd><dt>Drawn by</dt><dd><code>${esc(x.draw)}</code> in src/web/frame.ts</dd><dt>Used in</dt><dd>${esc(used(x))}</dd></dl>
+    ${comments("elements", "element:" + x.id)}</div></article>`).join("");
+  return `<a class="back" href="#">← Series overview</a><h1>Visual elements</h1><p class="lead">Every thing a scene or a storyboard can show, from the catalogue in the code (<code>npm run elements</code>). Each canvas is drawn by the film's own renderer on open ground beside the Rhône: far, middle and close, every side the element can have, and the ends of its size and its facings in rows below. Tick what looks right; comment on what should change. A tick here is your note: the release that keeps an approved look from changing is the next step (#184).</p>
+    <table class="stack"><thead><tr><th>Element</th><th>Family</th><th>Status</th><th>Used in</th><th>Drawn by</th><th>Comments</th><th>Canvas</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="board">${cards}</div><h3>About the elements as a whole</h3>${comments("elements", "elements")}`;
 }
 
 function episode(e) {
@@ -144,7 +187,7 @@ function episode(e) {
       <p class="sent">${b.sentences.map((s) => `<span class="${esc(s.verdict || "none")}" title="${esc(s.verdict ? s.verdict + (s.reason ? ": " + s.reason : "") : "not yet judged")}">${esc(s.text)}</span>`).join(" ")}</p>
       ${b.sentences.filter((s) => s.reason).map((s) => `<div class="w">${esc(s.verdict)}: ${esc(s.reason)}</div>`).join("")}
       ${b.warnings.map((w) => `<div class="w">${esc(w)}</div>`).join("")}
-      ${b.see ? `<p class="meta">Seen: ${esc(b.see)} · brief and still not built yet</p>` : ""}
+      ${b.see ? `<p class="meta">Seen: ${esc(b.see)}${e.boards.some((x) => x.beats.some((y) => y.id === b.id)) ? ` · <a href="#${esc(e.id)}/storyboard">storyboard card</a>` : " · no storyboard card yet"}</p>` : ""}
       ${b.without_fact ? `<p class="meta">Without a fact: ${esc(b.without_fact)}</p>` : ""}
       <ul>${b.facts.map((f) => fact(e.id, f, b.warnings.length ? false : true)).join("")}</ul>${comments(e.id, "beat:" + b.id)}</section>`).join("");
   } else if (e.parts.length) {
@@ -171,15 +214,107 @@ function episode(e) {
     ${reqs.map((r) => `<div class="cm">Asked for ${esc(r.to)} · ${esc(stamp(r.at))}${made[e.id] && made[e.id].requests && made[e.id].requests[r.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(made[e.id].requests[r.at].issue)}">#${Number(made[e.id].requests[r.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}
     <p class="meta">A request only opens a pull request for you to approve; the button changes nothing by itself.</p></div>
     <h3>About the whole episode</h3>${comments(e.id, "episode")}`;
-  return head + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
+  const tabs = e.boards.length ? `<div class="tabs" role="tablist"><button role="tab" data-tab="script" class="${tab === "script" ? "on" : ""}" aria-selected="${tab === "script"}">${e.script ? "Script" : "Outline"}</button><button role="tab" data-tab="board" class="${tab === "board" ? "on" : ""}" aria-selected="${tab === "board"}">Storyboard</button></div>` : "";
+  if (tab === "board" && e.boards.length) return head + tabs + boardView(e) + `<h3>About the storyboard</h3>${comments(e.id, "board")}`;
+  return head + tabs + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
+}
+
+let tab = "script";
+/** A beat's cast list (#185): one line per thing on screen, each an element of the catalogue. */
+function castList(x) {
+  return `<ul class="cast">${x.cast.map((c) => `<li><b>${esc(c.id)}</b>: ${esc(c.element)}${c.side ? " · " + esc(c.side) : ""}${(c.count || 1) > 1 ? " ×" + Number(c.count) : ""}${c.for ? " · for " + esc(c.for) : ""}${c.do.length ? " · " + esc(c.do.join(", ")) : " · stands"} · <i>${esc(c.where)}</i> ${c.facts && c.facts.length ? `<span class="tag fact">fact</span><span class="id">${c.facts.map(esc).join(", ")}</span>` : `<span class="tag ${esc(c.tag || "invented")}">${esc(c.tag || "")}</span>${esc(c.why || "")}`}</li>`).join("")}</ul>`;
+}
+function boardView(e) {
+  if (!e.boards.length) return `<p class="meta">No storyboard yet for this episode.</p>`;
+  return e.boards.map((b) => {
+    const h = b.header;
+    const list = (xs) => xs.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "none";
+    const head = `<h2>Storyboard ${esc(b.id)}, version ${Number(b.version)} (${esc(b.fidelity)})</h2>
+      <p class="meta">${b.approved ? `Approved: version ${Number(b.approved.version)}, ${esc(stamp(b.approved.at))}.` : "Not approved yet. Comment on any card; tick the ones that are right."} Tags: <span class="tag fact">fact</span><span class="tag reckoned">reckoned, said on screen</span><span class="tag assumed">assumed</span><span class="tag invented">invented for the picture</span></p>
+      <div class="hdr"><dl><dt>Stages</dt><dd>${h.stages.map((x) => `${esc(x.stage)} (${esc(x.beats)}): ${esc(x.why)}`).join("<br>")}</dd><dt>Theme</dt><dd>${esc(h.theme)}</dd><dt>Light</dt><dd>${esc(h.light)}</dd><dt>Counters</dt><dd>${esc(h.counters)}</dd><dt>Standards</dt><dd>${esc(h.standards)}</dd><dt>Effects</dt><dd>${esc(h.effects)}</dd><dt>Needs</dt><dd>${list(h.needs)}</dd><dt>Open looks</dt><dd>${list(h.open)}</dd><dt>Changes</dt><dd>${list(b.changes.map((c) => `v${c.version}: ${c.what}${c.answers.length ? " (answers " + c.answers.map((n) => "#" + n).join(", ") + ")" : ""}`))}</dd></dl></div>`;
+    const cards = b.beats.map((x) => `<article class="card" id="board-${esc(x.id)}">
+      ${x.still_file ? `<img src="${esc(x.still_file)}" alt="Still of ${esc(x.id)} at ${Number(x.still)} s" loading="lazy">` : `<div class="noimg">No still drawn</div>`}
+      ${x.prev_still_file ? `<details class="prev"><summary>Version ${Number(b.version) - 1} of this card</summary><img src="${esc(x.prev_still_file)}" alt="The same card in version ${Number(b.version) - 1}" loading="lazy" onerror="this.closest('details').remove()"></details>` : ""}
+      <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2>${x.span ? `<span class="meta">${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s</span>` : x.still !== undefined ? `<span class="meta">${Number(x.still)} s</span>` : ""}${x.changed_in === b.version && b.version > 1 ? `<span class="badge">changed in v${Number(b.version)}</span>` : ""}${x.kept ? `<span class="badge kept">kept</span>` : ""}${tick(e.id, "board:" + x.id, "Looks right")}</header>
+      ${x.out_of_date ? `<p class="w">The script's beat changed since this card was drawn.</p>` : ""}
+      <p class="sent">${esc(x.text)}</p><p><b>${esc(x.happens)}</b></p>
+      <dl><dt>Camera</dt><dd>${esc(x.camera.start)} → ${esc(x.camera.end)}. <i>${esc(x.camera.why)}</i></dd>
+      <dt>Time</dt><dd>${esc(x.time.light)}, ${esc(x.time.hour)} <span class="tag ${x.time.sure === "fact" ? "fact" : "assumed"}">${esc(x.time.sure)}</span>${x.time.why ? " " + esc(x.time.why) : ""}</dd>
+      ${x.cast ? `<dt>Cast</dt><dd>${castList(x)}${tick(e.id, "cast:" + x.id, "Cast is right")}${x.cast_state === "approved" ? `<span class="badge kept">cast approved</span>` : x.cast_state === "changed" ? `<span class="w">The cast changed since you approved it.</span>` : ""}</dd>` : `<dt>Signs</dt><dd>${esc((x.units || []).join("; "))}</dd>`}
+      ${x.effects.length ? `<dt>Effects</dt><dd>${esc(x.effects.join(", "))}</dd>` : ""}
+      ${x.words.length ? `<dt>On screen</dt><dd>${esc(x.words.join("; "))}</dd>` : ""}
+      ${x.sound ? `<dt>Sound</dt><dd>${esc(x.sound)}</dd>` : ""}
+      <dt>Rests on</dt><dd>${x.sources.map((q) => `<div><span class="tag ${esc(q.tag)}">${esc(q.tag)}</span>${esc(q.element)}${q.facts ? ` <span class="id">(${q.facts.map(esc).join(", ")})</span>` : ""}${q.why ? `: ${esc(q.why)}` : ""}</div>`).join("")}</dd></dl>
+      ${boardComments(e, b, x)}</div></article>`).join("");
+    return head + roundBox(e, b) + orphans(e, b) + `<div class="board">${cards}</div>`;
+  }).join("");
+}
+
+// ---- Storyboard feedback (#158) ----------------------------------------------------------------------------------
+const BOX = () => new Map((data.feedback || []).map((x) => [x.id, x]));
+/** The designer's answer to a comment: the latest version that names it. */
+function replyOf(b, cid) {
+  let r = null;
+  for (const c of b.changes) for (const x of c.replies || []) if (x.comment === cid) r = { ...x, version: c.version };
+  return r;
+}
+function fbComment(e, b, c) {
+  const box = BOX(), m = made[e.id] || {};
+  const i = m.comments && m.comments[c.id];
+  const r = replyOf(b, c.id);
+  const sent = mine(e.id).requests.some((q) => q.to === "storyboard-round" && q.brief === b.id && q.at >= c.at);
+  const chips = (c.boxes || []).map((id) => `<span class="chip">${esc(box.get(id) ? box.get(id).label : id)}${c.choice && c.choice[id] ? ": " + esc(c.choice[id]) : ""}</span>`).join("");
+  const where = [c.element ? "on " + c.element : "", c.t ? `${Number(c.t[0])}–${Number(c.t[1])} s` : "", c.version ? "v" + Number(c.version) : ""].filter(Boolean).join(" · ");
+  const state = r ? `<span class="state ${esc(r.state)}">${r.state === "answered" ? "answered in v" + Number(r.version) : r.state === "declined" ? "declined in v" + Number(r.version) + ": " + esc(r.why || "") : "still open in v" + Number(r.version)}</span>`
+    : i && i.issue ? `in <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>, waiting for the next version`
+    : sent ? "sent, waiting for the next run" : "not sent yet: send the round when you are done";
+  return `<div class="cm">${c.boxes && c.boxes.length || c.must !== undefined ? `<span class="chip ${c.must ? "must" : ""}">${c.must ? "Must change" : "Suggestion"}</span>` : ""}${chips}${c.text ? `<div>${esc(c.text)}</div>` : ""}<div class="when">${esc(stamp(c.at))}${where ? " · " + esc(where) : ""} · ${state}</div></div>`;
+}
+function boardComments(e, b, x) {
+  const on = "board:" + x.id;
+  const list = mine(e.id).comments.filter((c) => c.on === on).map((c) => fbComment(e, b, c)).join("");
+  if (open !== on) return list + `<button class="small" data-open="${esc(on)}">Feedback</button>`;
+  const moving = b.fidelity !== "board";
+  const groups = [];
+  for (const f of data.feedback || []) {
+    if (f.moving && !moving) continue;
+    let g = groups.find((y) => y.name === f.group);
+    if (!g) groups.push(g = { name: f.group, boxes: [] });
+    g.boxes.push(f);
+  }
+  const boxes = groups.map((g) => `<fieldset><legend>${esc(g.name)}</legend>${g.boxes.map((f) => `<label><input type="checkbox" name="box" value="${esc(f.id)}"><span>${esc(f.label)}${f.choice ? ` <select data-choice="${esc(f.id)}" aria-label="${esc(f.label)}">${f.choice.map((o) => `<option>${esc(o)}</option>`).join("")}</select>` : ""}<small>${esc(f.does)}</small></span></label>`).join("")}</fieldset>`).join("");
+  const elements = [...new Set(x.sources.map((q) => q.element))];
+  return list + `<div class="fb" data-fb="${esc(on)}" data-brief="${esc(b.id)}" data-version="${Number(b.version)}">${boxes}
+    <div class="row"><label style="min-height:0"><input type="radio" name="must" value="1"> Must change</label><label style="min-height:0"><input type="radio" name="must" value="0" checked> Suggestion</label></div>
+    <div class="row">About <select name="element"><option value="">the whole card</option>${elements.map((el) => `<option>${esc(el)}</option>`).join("")}</select></div>
+    ${moving && x.span ? `<div class="row">From <input type="number" name="from" step="0.1" value="${Number(x.span[0]).toFixed(1)}"> to <input type="number" name="to" step="0.1" value="${Number(x.span[1]).toFixed(1)}"> s <span class="meta">(this beat: ${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s in the preview)</span></div>` : ""}
+    <textarea data-c="${esc(on)}" placeholder="What should change, or what is good, in your words"></textarea>
+    <button class="small" data-savefb="${esc(on)}">Save feedback</button> <button class="small" data-cancel>Cancel</button></div>`;
+}
+function roundBox(e, b) {
+  const reqs = mine(e.id).requests.filter((q) => q.to === "storyboard-round" && q.brief === b.id);
+  const last = reqs.length ? reqs[reqs.length - 1].at : "";
+  const unsent = mine(e.id).comments.filter((c) => c.on.startsWith("board:") && (c.brief || b.id) === b.id && c.at > last).length;
+  const m = made[e.id] && made[e.id].requests || {};
+  return `<div class="round"><b>Feedback round on version ${Number(b.version)}.</b> ${unsent ? `${unsent} comment${unsent === 1 ? "" : "s"} not sent yet.` : "Nothing new to send."}
+    ${unsent ? ` <button class="small" data-round="${esc(b.id)}" data-version="${Number(b.version)}">Send to the designer</button>` : ""}
+    <span class="meta">Sending hands all comments so far to the scene designer at once; the next version answers each.</span>
+    ${reqs.map((q) => `<div class="meta">Sent v${Number(q.version)} round · ${esc(stamp(q.at))}${m[q.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(m[q.at].issue)}">#${Number(m[q.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}</div>`;
+}
+/** Comments on cards that no longer exist: shown at the top, never lost. */
+function orphans(e, b) {
+  const ids = new Set(e.boards.flatMap((y) => y.beats.map((x) => x.id)));
+  const lost = mine(e.id).comments.filter((c) => c.on.startsWith("board:") && (c.brief || b.id) === b.id && !ids.has(c.on.slice(6)));
+  return lost.length ? `<h3>Comments on cards that are gone</h3>${lost.map((c) => `<p class="meta">${esc(c.on.slice(6))}</p>` + fbComment(e, b, c)).join("")}` : "";
 }
 
 function render() {
   const e = cur && ep(cur);
   const y = window.scrollY;
-  document.getElementById("view").innerHTML = e ? episode(e) : overview();
+  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
   window.scrollTo(0, y);
+  if (focus) { const el = document.getElementById("element-" + focus); focus = null; if (el) el.scrollIntoView(); }
 }
 
 let busy = {}, again = {};
@@ -193,7 +328,7 @@ async function save(id) {
   busy[id] = false;
   if (again[id]) { again[id] = false; save(id); }
 }
-const here = () => cur && ep(cur) ? cur : "series";
+const here = () => cur === "elements" ? "elements" : cur && ep(cur) ? cur : "series";
 
 document.addEventListener("click", (ev) => {
   const t = ev.target;
@@ -201,6 +336,7 @@ document.addEventListener("click", (ev) => {
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
   const part = t.closest("[data-part]");
   if (part) { ev.preventDefault(); const el = document.getElementById("part-" + part.dataset.part); if (el) el.scrollIntoView(); return; }
+  if (t.dataset.tab) { ev.preventDefault(); tab = t.dataset.tab; history.replaceState(null, "", "#" + cur + (tab === "board" ? "/storyboard" : "")); render(); return; }
   if (t.dataset.open) { open = t.dataset.open; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
   if (t.hasAttribute("data-cancel")) { open = null; render(); return; }
   if (t.dataset.save) {
@@ -209,20 +345,38 @@ document.addEventListener("click", (ev) => {
     mine(here()).comments.push({ id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: t.dataset.save, text, at: new Date().toISOString() });
     open = null; render(); save(here()); return;
   }
+  if (t.dataset.savefb) {
+    const f = t.closest("[data-fb]");
+    const boxes = [...f.querySelectorAll("input[name=box]:checked")].map((i) => i.value);
+    const text = f.querySelector("textarea").value.trim();
+    if (!boxes.length && !text) { st("Tick a box or write a few words first."); return; }
+    const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: f.dataset.fb, text, at: new Date().toISOString(),
+      boxes, must: f.querySelector("input[name=must]:checked").value === "1", brief: f.dataset.brief, version: Number(f.dataset.version) };
+    const choice = {};
+    for (const s of f.querySelectorAll("select[data-choice]")) if (boxes.includes(s.dataset.choice)) choice[s.dataset.choice] = s.value;
+    if (Object.keys(choice).length) c.choice = choice;
+    const el = f.querySelector("select[name=element]").value; if (el) c.element = el;
+    const a = f.querySelector("input[name=from]"), z = f.querySelector("input[name=to]");
+    if (a && z && a.value !== "" && z.value !== "") { const x = Number(a.value), y = Number(z.value); c.t = [Math.min(x, y), Math.max(x, y)]; }
+    mine(cur).comments.push(c); open = null; render(); save(cur); return;
+  }
+  if (t.dataset.round) { mine(cur).requests.push({ to: "storyboard-round", brief: t.dataset.round, version: Number(t.dataset.version), at: new Date().toISOString() }); render(); save(cur); return; }
   if (t.dataset.req) { mine(cur).requests.push({ to: t.dataset.req, at: new Date().toISOString() }); render(); save(cur); }
 });
 document.addEventListener("change", (ev) => {
+  const ch = ev.target.dataset && ev.target.dataset.choice;
+  if (ch) { const box = ev.target.closest("label").querySelector("input[name=box]"); if (box) box.checked = true; return; }
   const on = ev.target.dataset && ev.target.dataset.t;
   if (!on) return;
   mine(cur).ticks[on] = { ok: ev.target.checked, at: new Date().toISOString() };
   save(cur);
 });
-window.addEventListener("hashchange", () => { cur = location.hash.slice(1); open = null; render(); window.scrollTo(0, 0); });
+window.addEventListener("hashchange", () => { route(); open = null; window.scrollTo(0, 0); render(); });
 
 async function start() {
   try { data = await (await fetch("data/pages.json")).json(); }
   catch (err) { document.getElementById("view").textContent = "The episodes could not be loaded."; return; }
-  cur = location.hash.slice(1);
+  route();
   render();
   st("Loading saved comments…");
   let done = false;
@@ -230,7 +384,7 @@ async function start() {
   try { db = window.claude ? await window.claude.use("db") : null; } catch (err) { db = null; }
   if (!db) { done = true; clearTimeout(giveUp); render(); return; }
   try {
-    for (const id of ["series", ...data.episodes.map((e) => e.id)]) {
+    for (const id of ["series", "elements", ...data.episodes.map((e) => e.id)]) {
       const d = await db.doc("episodes/" + id).get();
       if (d.exists) notes[id] = { ...blank(), ...d.data() };
       const m = await db.doc("issues/" + id).get();
