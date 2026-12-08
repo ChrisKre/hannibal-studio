@@ -112,7 +112,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     // An arrow stays once grown, so there is one, sized for the middle cut: small far off, cut by the edges close up.
     const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
     ZOOMS.forEach((z, i) => {
-      if (e.id === "flash") s.flashes!.push({ at: `${z.id} +${(held[i]! - 0.35).toFixed(2)}`, on: at(0, 0.05, z.km), seconds: 1 });
+      if (e.id === "flash") s.flashes!.push({ at: `${z.id} +${(held[i]! - 0.15).toFixed(2)}`, on: at(0, 0.05, z.km), seconds: 1 });
       if (e.id === "smoke") s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
     });
     if (e.id === "arrow.move") s.arrows!.push({ at: "far +0.2", from: at(-0.25, 0, 12), to: at(0.25, 0.08, 12), grow: 2 });

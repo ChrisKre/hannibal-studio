@@ -2,7 +2,7 @@
  "format": 1,
  "script": "rhone-uebergang",
  "episode": "ueber-die-alpen",
- "version": 2,
+ "version": 3,
  "fidelity": "animatic",
  "scene": "rhone-uebergang",
  "changes": [
@@ -15,11 +15,23 @@
    "version": 2,
    "what": "The owner's comments of 7 Dec: boats, ships, horses and elephants are props, no longer troop counters; one counter per body the sources name (army, Hanno, Romans, the Gauls' line of three, camps as one sign); all boats cross and shuttle once; new beat drueben (script, PR 173). The close-up look (2.5D) is open until the owner's reference images; mock-ups A, B, C1-C3 were not taken.",
    "answers": []
+  },
+  {
+   "version": 3,
+   "what": "Element v2 (#220, the owner's canvas comments and his pick D): Carthage's counters dark green without a rim, the camp its own sign, a strike you can see. The campaign map in the Gilded look opens der-fluss (the western Mediterranean in 218 BC, then down to the lower Rhône) and carries rom (Scipio's fleet along the coast from Pisae, Rome under a spotlight), each then cutting to the Rhône stage: a second scene on the campaign stage (rhone-uebergang-karte) with `on_screen` spans, and a second picture on those two cards. hanno: the camera widens to 52 km so Hanno and the Gauls are both in the picture (placement check). No storyboard comments were in the store: the page's save failed (fixed in PR 219, cause still open).",
+   "answers": [
+    220
+   ]
   }
  ],
  "approved": null,
  "header": {
   "stages": [
+   {
+    "stage": "campaign",
+    "beats": "der-fluss (first 5 s), rom (first 6.5 s)",
+    "why": "Every episode gets time on the campaign map (owner, 8 Dec): the realms of 218 BC, the distance from the sea, Scipio's way along the coast"
+   },
    {
     "stage": "rhone",
     "beats": "all",
@@ -28,7 +40,7 @@
   ],
   "theme": "Hannibal, palette A",
   "light": "Evening (the default, claims nothing) until the third night; night where facts give it (3rd night, 5th night toward dawn); day for the rest after Hanno crosses and for the morning of the crossing, both marked as assumed. Night is the evening rung under the night grade; rungs mix over 1-3 s.",
-  "counters": "wood-clean (the theme's); plain everywhere. Counter rule (proposal): one counter per body the sources name, a line of at most three for one body, at most about eight on screen; objects (boats, ships, horses, elephants) are props, not counters. Hero for Hanno once the format can name it (#70).",
+  "counters": "wood-face (the theme's since element v2: no rim; Carthage dark green); plain everywhere. Counter rule (proposal): one counter per body the sources name, a line of at most three for one body, at most about eight on screen; objects (boats, ships, horses, elephants) are props, not counters. Hero for Hanno once the format can name it (#70).",
   "standards": "None yet: the scene format cannot place standards (#70). Proposal: Hannibal rank 1 at the crossing, Hanno rank 2 with his detachment, Scipio rank 1 at the mouth.",
   "effects": "Night twice; smoke once (rauch); flash and fire once (von-hinten). No arrows.",
   "needs": [
@@ -50,7 +62,7 @@
    "stage": "rhone",
    "still": 9,
    "camera": {
-    "start": "Lower Rhône from the sea to above Arles, 110 km",
+    "start": "Campaign map: the western Mediterranean in 218 BC, 2,400 km, down to the lower Rhône, 520 km; cut to the Rhône stage, 110 km",
     "end": "The reckoned crossing, 40 km",
     "why": "Reveal: from the sea to the place four days up the river, so the viewer sees the distance before the voice gives it"
    },
@@ -83,6 +95,19 @@
      "facts": [
       "rhone-crossing-place"
      ]
+    },
+    {
+     "id": "reiche",
+     "element": "realm.plate",
+     "params": {
+      "year": 218
+     },
+     "do": [
+      "appear"
+     ],
+     "where": "The realms of 218 BC on the campaign map, fading in as the beat opens",
+     "tag": "reckoned",
+     "why": "From data/map/realms/hannibal.json: each area names its facts there; their edges are marked solid, dashed or dotted by how sure they are"
     }
    ],
    "time": {
@@ -117,15 +142,21 @@
      ],
      "why": "Today's river drawn from today's heights: below Arles the delta is not the river of 218 BC"
     }
-   ]
+   ],
+   "changed_in": 3,
+   "also": {
+    "scene": "rhone-uebergang-karte",
+    "still": 2.6,
+    "why": "The opening on the campaign map (first 5 s), before the cut to the Rhône stage"
+   }
   },
   {
    "id": "rom",
    "made_from": "5199e4e042ac",
    "stage": "rhone",
-   "still": 20,
+   "still": 22.5,
    "camera": {
-    "start": "The crossing, 40 km",
+    "start": "Campaign map: the Ligurian coast from Pisae to the Rhône, 760 km; cut to the Rhône stage at the mouth, 95 km",
     "end": "Coast and crossing together, 95 km",
     "why": "Compare: Scipio's landing and Hannibal's army in one picture, so 'far away' is seen to be wrong"
    },
@@ -200,6 +231,20 @@
      "facts": [
       "rhone-crossing-place"
      ]
+    },
+    {
+     "id": "rom-licht",
+     "element": "realm.spotlight",
+     "params": {
+      "on": "rome"
+     },
+     "do": [
+      "fall",
+      "lift"
+     ],
+     "where": "On the campaign map while the voice asks 'Und Rom?': the rest greys, Rome's plates lift",
+     "tag": "invented",
+     "why": "A mood for the picture: it claims nothing"
     }
    ],
    "time": {
@@ -231,7 +276,13 @@
      "tag": "invented",
      "why": "Today's coast and the drawn river's end; the Massaliote mouth of 218 BC is not drawn"
     }
-   ]
+   ],
+   "changed_in": 3,
+   "also": {
+    "scene": "rhone-uebergang-karte",
+    "still": 15.2,
+    "why": "Scipio's fleet along the coast from Pisae on the campaign map, Rome lifted by the spotlight at 'Und Rom?' (first 6.5 s)"
+   }
   },
   {
    "id": "boote",
@@ -318,7 +369,8 @@
      "tag": "invented",
      "why": "How fast they came is not told; the waves only show 'more and more'"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "das-andere-ufer",
@@ -418,7 +470,8 @@
      "tag": "invented",
      "why": "A line needs more than one sign; three is the counter rule's maximum for one body"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "die-frage",
@@ -509,7 +562,8 @@
      "tag": "fact",
      "why": "A question, without a fact (script)"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "hanno",
@@ -518,7 +572,7 @@
    "still": 66,
    "camera": {
     "start": "The crossing, 16 km",
-    "end": "The river up to Hanno's crossing, 44 km",
+    "end": "The river up to Hanno's crossing, 52 km (wide enough for Hanno and the Gauls)",
     "why": "Follow: the camera pulls back with Hanno's column going north"
    },
    "happens": "Night falls. Hanno's counter leaves the army and march north along the west bank; camp and Gallic line stay.",
@@ -612,7 +666,8 @@
      "tag": "invented",
      "why": "No fact gives his road; drawn along the river"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "die-insel",
@@ -717,7 +772,8 @@
      "tag": "invented",
      "why": "Not drawn: today's river says nothing of the islands of 218 BC"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "rauch",
@@ -862,7 +918,8 @@
      "tag": "invented",
      "why": "Livy: from a high place; no fact places it. Drawn above Hanno's column"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "ueberfahrt",
@@ -1028,7 +1085,8 @@
      "tag": "invented",
      "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "von-hinten",
@@ -1191,7 +1249,8 @@
      "tag": "invented",
      "why": "Not told; drawn away from the river"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "drueben",
@@ -1309,7 +1368,8 @@
      "tag": "invented",
      "why": "How many trips is not told; one back and forth stands for 'in a short time' (Polybius) or 'at leisure' (Livy)"
     }
-   ]
+   ],
+   "changed_in": 3
   },
   {
    "id": "die-elefanten",
@@ -1409,7 +1469,8 @@
      "tag": "invented",
      "why": "Props, not a number: the voice says thirty-seven"
     }
-   ]
+   ],
+   "changed_in": 3
   }
  ]
 }

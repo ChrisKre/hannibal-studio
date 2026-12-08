@@ -20,6 +20,8 @@ export interface BriefBeat {
   stage: string;
   /** The second of the scene drawn for the card. */
   still?: number;
+  /** A second picture for a beat that cuts to another stage: a second of another scene of the same script (v3). */
+  also?: { scene: string; still: number; why: string };
   camera: { start: string; end: string; why: string };
   happens: string;
   layers: string[];

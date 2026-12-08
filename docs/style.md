@@ -60,8 +60,8 @@ Colours per side, as fill and light edge:
 
 | Side | Fill | Light | Standing |
 |---|---|---|---|
-| Carthaginians | `#5e2a63` | `#9a66a0` | Decided (Tyrian purple) |
-| The marching column | `#6d3a68` | `#a0749c` | Proposal |
+| Carthaginians | `#1f4a2c` | `#4e7d58` | Decided 8 Dec 2026: dark green on counters ([decisions](decisions.md)); was Tyrian purple, which stays on the campaign map's realm plates |
+| The marching column | `#28543a` | `#5b8a66` | Proposal |
 | Allobroges and other Gauls | `#2a5876` | `#5f90b0` | Proposal |
 | Romans | `#8f2a22` | `#c66a5c` | Proposal |
 
@@ -73,6 +73,7 @@ Decided: counters are **painted wood blocks** in two styles, both kept, and a sc
 |---|---|
 | `wood-worn` (W1) | Wooden rim with grain, painted face in the side's colour, paint worn at the edges, cream sign |
 | `wood-clean` (W2) | Wooden rim, clean colour face, cream sign, the block's side visible below and right |
+| `wood-face` (default since 8 Dec 2026) | No rim: the side's colour over the whole block, the grain showing through, a light bevel above left, cream sign |
 
 | Sign | Means |
 |---|---|
