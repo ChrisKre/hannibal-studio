@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says each consul is followed by twelve lictors and the dictator by twenty-four, and that when a dictator is appointed all other magistrates in Rome lose their power except the tribunes of the people",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "each Consul is followed by twelve lictors, the Dictator by twenty-four"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "when he is appointed all other magistrates in Rome are at once deprived of power, except the Tribunes of the People"
+    }
+  ],
+  "hook": "Twice the escort of a consul, and every other office but the tribunes set aside",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ab89ae029b8782b99739b46d875c2a0f757e461a606fad37b751dacea1118fd1"
+  }
+}

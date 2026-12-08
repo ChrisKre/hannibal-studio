@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Fabius joined the troops coming from Ariminum near Narnia, relieved Gnaeus Servilius of his command on land and sent him with an escort to Rome, to help wherever the Carthaginians moved by sea; Shuckburgh's translation has 'near Daunia' where the Greek has Narnia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-88",
+      "words": "περὶ τὴν Ναρνίαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "relieved Gnaeus of his command on shore and sent him with an escort to Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "in case the Carthaginians made any movement by sea"
+    },
+    {
+      "source": "polybius-shuckburgh-3-88",
+      "words": "effected a junction near Daunia with the troops that had come to the rescue from Ariminum"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An old translation puts the meeting in Daunia; the Greek says Narnia",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "88f15905e7b5be975e9635e5ac465e8f5ad203fed18d6c40e5a2830bd3f5e276"
+  }
+}

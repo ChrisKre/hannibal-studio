@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says Hannibal, advancing down the coastal plain of eastern Italy, captured among other places the Roman colony of Luceria",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p193"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Did Hannibal take Luceria, or only ravage its land?",
+  "status": "compared",
+  "disputed_by": [
+    "daunia-laid-waste"
+  ],
+  "compared": {
+    "hash": "a0765da5d2dc4adc03100ebc97378570cdb4cdba1ac27a24990c5e963b2640b0"
+  }
+}

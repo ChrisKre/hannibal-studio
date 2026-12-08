@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Fabius had been consul twice, in 233 (triumphing over the Ligurians) and 228, and censor in 230, was now about 58, and would hold the consulship three more times in the next decade",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An old man by the standards of Roman generals, about 58",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7c87bd5b3839051069747cbad00bbfc14da1076b4738fc4f39208ae848c66b7d"
+  }
+}

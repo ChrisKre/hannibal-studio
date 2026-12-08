@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Carthaginians promised aid for Hannibal's campaigns and his brother's in Spain, but little was ever to reach Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p193"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Carthage promised help; little of it ever arrived",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "51601e45367f69e0db2a04b106a262e0f8f0226743b7647e1b6e593a92156fc6"
+  }
+}

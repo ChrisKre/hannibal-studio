@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Senate decided after Trasimene that a dictator must be appointed, the first time this had been done since 249, so that for six months Rome had a single supreme magistrate",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome’s first dictator since 249",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ff015d88dbb0f21a17619af38f65f90bbfbefb0bc9b4f9cd95329616435de3b5"
+  }
+}

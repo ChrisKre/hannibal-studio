@@ -1,8 +1,8 @@
 {
   "event": "rhone-crossing",
-  "hash": "4c0db64243ada01307164448ce945334db9a31aff89b0ed6f3fd1c1dc623050e",
+  "hash": "fb0a9551a4adae70400ef0a3aa2d3fe1dd2f04e717a541b6e7bb4adaf1aecbbb",
   "verdict": "supported",
-  "reason": "Polybius 3.42 [1] and Shuckburgh 3.42 put Hannibal's crossing where the stream was single, about four days' march from the sea. No time is claimed.",
+  "reason": "Greek 3.42 [1]: the crossing is κατὰ τὴν ἁπλῆν ῥύσιν, about four days' march from the sea; Shuckburgh 3.42 agrees ('where the stream was single'). No time is asserted.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-08"
 }

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that Fabius and Minucius do not seem to have been close, but that depicting them as members of different parties misunderstands Roman politics: Minucius’ wish for a more aggressive strategy was the instinctive reaction of most senators",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p191"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Not a party quarrel: most senators simply wanted to fight",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4600b91a6794822e6b8a2e4d299e06db17997cabf570b8edf3795e0f8814f8ed"
+  }
+}

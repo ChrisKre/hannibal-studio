@@ -1,0 +1,24 @@
+{
+  "title": "Maharbal takes Centenius’ four thousand horse",
+  "facts": [
+    "centenius-cavalry-taken"
+  ],
+  "who": [
+    "maharbal",
+    "gnaeus-servilius",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

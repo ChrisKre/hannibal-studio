@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the winter spent in the open in Cisalpine Gaul, the cold and the march through the marshes had brought on the horses, and on the men too, the illness called λιμόψωρος and its effects; Shuckburgh translates it as scurvy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-87",
+      "words": "ὁ λεγόμενος λιμόψωρος"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "the cold and squalor of a winter spent in Gallia Cis-Alpina without the protection of a roof, and then the painful march through the marshes"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "an attack of scurvy and all its consequences"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Horses and men came out of the marshes sick",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c469898084c868c974a82d6591e15df0dd803f4d3f9d2a629e24eb2f11e58053"
+  }
+}

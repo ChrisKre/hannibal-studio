@@ -1,0 +1,25 @@
+{
+  "title": "Fabius takes over the consul’s army",
+  "facts": [
+    "goldsworthy-geminus-private-citizen",
+    "servilius-sent-to-rome",
+    "goldsworthy-dictator-on-horseback"
+  ],
+  "who": [
+    "fabius",
+    "gnaeus-servilius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-the-delayer"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

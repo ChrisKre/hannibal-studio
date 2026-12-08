@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Hannibal passed through Umbria and Picenum and reached the Adriatic coast after a ten days' march, with so much booty that the army could neither drive nor carry it all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "Having passed through Umbria and Picenum, he came upon the coast after a ten days’ march"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "such enormous booty, that the army could neither drive nor carry all the wealth"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Ten days from the lake to the sea, loaded with plunder",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6d1b95f36098d841a6091a8957b3ad637e89ca9a33f586ce3a4f438ef061f8be"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that on the march to the Adriatic Hannibal gave the order usual in the storming of cities, to kill all adults who came in their way, and that he was prompted by his deep-seated hatred of Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "the order was given, usual in the storming of cities, to kill all adults who came in their way"
+    },
+    {
+      "source": "polybius-shuckburgh-3-86",
+      "words": "prompted to give now by his deep-seated hatred of Rome"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A march with the orders of a sacked city",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3db5e41def6f1751b2932f52dc985ec0b14181651fdaa04d8bd39cc6bf3fc348"
+  }
+}

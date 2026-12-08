@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy judges Fabius' refusal to risk a battle certainly wise, since his army of four legions and allies, at least 40,000 men, was at least half very raw soldiers in awe of an enemy who had beaten Rome twice in less than a year",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p193"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "At least half of Fabius’ army were very raw soldiers",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "11f65a99763262b9a88d0351b3559f43d117858a328ec99aa47b30f41679ffef"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Hannibal, on the Adriatic, sent messengers to Carthage by sea, the first time he had reached the sea since entering Italy, and the Carthaginians eagerly took measures to send supplies to their armies in Iberia and Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "He now sent messengers, too, to Carthage by sea"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "this was the first time he had reached the sea since he entered Italy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-87",
+      "words": "took measures with enthusiasm for forwarding supplies to their armies, both in Iberia and Italy"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "At the sea for the first time since Italy, Hannibal writes home",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "33a369c15c7b26a528d1e037c9580702134ca8389a4c3710c926b5a879c9fa36"
+  }
+}
