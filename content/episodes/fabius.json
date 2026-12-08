@@ -8,7 +8,12 @@
   },
   "question": "Kann man Hannibal besiegen, indem man nicht gegen ihn kämpft?",
   "events": [
+    "centenius-cavalry-lost",
+    "rome-hears-of-trasimene",
     "fabius-the-delayer",
+    "hannibal-on-the-adriatic",
+    "fabius-takes-over-the-army",
+    "fabius-shadows-hannibal",
     "oxen-escape"
   ],
   "threads": [
@@ -27,9 +32,36 @@
   ],
   "seen": {
     "outline": [
+      "adriatic-after-ten-days",
+      "centenius-cavalry-taken",
+      "centenius-news-three-days",
+      "daunia-laid-waste",
+      "dictator-twenty-four-lictors",
+      "fabius-camps-near-aecae",
       "fabius-made-dictator",
+      "fabius-picks-off-foragers",
       "fabius-refuses-battle",
-      "oxen-with-torches"
+      "first-message-by-sea",
+      "goldsworthy-dictator-elected",
+      "goldsworthy-dictator-on-horseback",
+      "goldsworthy-dictator-since-249",
+      "goldsworthy-fabius-career",
+      "goldsworthy-fabius-wise",
+      "goldsworthy-flaminius-rites",
+      "goldsworthy-geminus-private-citizen",
+      "goldsworthy-little-aid",
+      "goldsworthy-luceria-captured",
+      "goldsworthy-not-parties",
+      "goldsworthy-pomponius-announces",
+      "goldsworthy-refuge-order",
+      "goldsworthy-verrucosus",
+      "horses-bathed-in-old-wine",
+      "hunger-mange",
+      "order-to-kill-adults",
+      "oxen-with-torches",
+      "praetor-great-battle",
+      "romans-two-days-behind",
+      "servilius-sent-to-rome"
     ]
   }
 }
