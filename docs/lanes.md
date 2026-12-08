@@ -68,3 +68,5 @@ Each shared file has one writer, so parallel work does not collide.
 | [plan.md](plan.md) steps, "Waiting for the owner" | The owner, or a PR they asked for | Proposes in the pull request |
 | `content/sources/` | The PR that adds a library document (`npm run sources`) | Merges `main` before opening a PR |
 | `content/verdicts/` | `npm run verdict` only | — |
+
+[decisions.md](decisions.md) has many writers: every pull request that records a decision adds its section at the top, so two open ones always touch the same lines. `.gitattributes` merges it with git's `union` driver, which keeps both sides, so `git merge main` in a lane's clone goes through without a conflict. It works only for merges made with git: GitHub's "Update branch" button and its conflict editor ignore it, so merge `main` locally. After such a merge, read the new sections once: a row that both sides edited comes out twice, and one copy must go.

@@ -4,3 +4,4 @@
 *.tif binary
 *.mp4 binary
 *.ttf binary
+docs/decisions.md merge=union
