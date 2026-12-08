@@ -235,7 +235,9 @@
  "groups": [
   {
    "id": "heer",
-   "kind": "column",
+   "element": "counter.column",
+   "side": "carthage",
+   "for": "carthaginian-army",
    "count": 1,
    "basis": "source",
    "facts": [
@@ -308,7 +310,9 @@
   },
   {
    "id": "lager-karthago",
-   "kind": "carthaginians",
+   "element": "camp",
+   "side": "carthage",
+   "for": "carthaginian-army",
    "count": 1,
    "basis": "source",
    "facts": [
@@ -339,7 +343,9 @@
   },
   {
    "id": "schiffe",
-   "kind": "ships",
+   "element": "ship",
+   "side": "rome",
+   "for": "publius-scipio",
    "count": 5,
    "basis": "source",
    "facts": [
@@ -396,7 +402,9 @@
   },
   {
    "id": "rom",
-   "kind": "romans",
+   "element": "counter.foot",
+   "side": "rome",
+   "for": "romans",
    "count": 1,
    "basis": "source",
    "facts": [
@@ -434,7 +442,8 @@
   },
   {
    "id": "boote-1",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -529,7 +538,8 @@
   },
   {
    "id": "boote-2",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -623,7 +633,8 @@
   },
   {
    "id": "boote-3",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -717,7 +728,8 @@
   },
   {
    "id": "boote-4",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -811,7 +823,8 @@
   },
   {
    "id": "boote-5",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -905,7 +918,8 @@
   },
   {
    "id": "boote-6",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -999,7 +1013,8 @@
   },
   {
    "id": "grosse-boote",
-   "kind": "boats",
+   "element": "boat",
+   "side": "carthage",
    "size": 1.6,
    "count": 3,
    "basis": "source",
@@ -1094,7 +1109,8 @@
   },
   {
    "id": "pferde",
-   "kind": "horses",
+   "element": "horse",
+   "side": "carthage",
    "count": 4,
    "basis": "source",
    "facts": [
@@ -1145,7 +1161,9 @@
   },
   {
    "id": "gallier",
-   "kind": "gauls",
+   "element": "counter.foot",
+   "side": "gauls",
+   "for": "volcae",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -1212,7 +1230,9 @@
   },
   {
    "id": "lager",
-   "kind": "gauls",
+   "element": "camp",
+   "side": "gauls",
+   "for": "volcae",
    "count": 1,
    "basis": "invented",
    "facts": [
@@ -1242,7 +1262,9 @@
   },
   {
    "id": "hanno",
-   "kind": "hanno",
+   "element": "counter.foot",
+   "side": "carthage",
+   "for": "hanno",
    "count": 1,
    "basis": "source",
    "facts": [
@@ -1357,7 +1379,9 @@
   },
   {
    "id": "floesse",
-   "kind": "boats",
+   "element": "raft",
+   "side": "carthage",
+   "for": "hanno",
    "count": 2,
    "size": 0.8,
    "basis": "source",
@@ -1421,7 +1445,8 @@
   },
   {
    "id": "feuer",
-   "kind": "fire",
+   "element": "fire",
+   "side": "neutral",
    "count": 3,
    "basis": "source",
    "facts": [
@@ -1463,7 +1488,9 @@
   },
   {
    "id": "elefanten",
-   "kind": "elephants",
+   "element": "elephant",
+   "side": "carthage",
+   "for": "elephants",
    "count": 6,
    "basis": "source",
    "facts": [
