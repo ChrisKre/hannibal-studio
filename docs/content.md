@@ -316,6 +316,14 @@ The showrunner's plan for the series as one story ([#232](https://github.com/Chr
 - **Replies** answer the owner's comments, one per comment: `answered` (with `changed_in`, the run that changed it), `declined` (with `why`) or `open`.
 - `research` lists the facts the plan needs and does not have, for research stories in the episode's milestone.
 
+**`npm run check` judges it** (`src/check/series.ts`, [#234](https://github.com/ChrisKre/hannibal-studio/issues/234)):
+
+| Error | Warning |
+|---|---|
+| A fact, entity, event, episode, arc or part it names does not exist (a part may be missing when `new_part` is set); a block kind not in the list; an id used twice among arcs, introductions, ideas, research or one episode's blocks; a reply to a comment answered twice, with another state, `declined` without `why` or `answered` without `changed_in`; an introduction with neither `entity` nor `name` and `gap` | A person introduced in two episodes (in `introductions` or by a block's `entity`); a person named in a script beat of an earlier episode than the one that introduces them (their name or a source's name for them, whole words); a `setup` without an `arc`, or whose arc no later episode carries (a block or an arc step); `recalls` naming an episode that does not come before; frame blocks in a part longer than the part; an episode past about 20 minutes (over 22: its parts' minutes plus frame blocks outside them); a firm episode with no blocks in the plan |
+
+`npm run status` says under each episode whether the plan has blocks for it and how many of the owner's series comments on it are `open` in `replies`.
+
 ## Episode pages
 
 One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114), built 7 Dec 2026), holds the **series overview** (`#` alone) and **one page per episode** (`#ID`, e.g. `#ueber-die-alpen`). `npm run pages -- OUT` builds it from the files alone (`src/app/pages.ts`, page code in `src/app/episode-page.html`); the files stay the truth, and the page is published again after a change ([routines](routines.md#read-daily), step 7).
