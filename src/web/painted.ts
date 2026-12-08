@@ -16,6 +16,7 @@ import { type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts
 import type { Rivers, Stage } from "./ground.ts";
 import { riverWidth } from "./ground.ts";
 import { forward, type Projection } from "../geo/projection.ts";
+import { type Borders, FADE_KM, holds, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
 import type { CounterStyle, Light, Rgb, Rung, Theme } from "./theme.ts";
 
@@ -24,10 +25,10 @@ type Ctx = CanvasRenderingContext2D;
 /** The layers this file draws, in order. `invented` marks what no data gives. */
 export const LAYERS = [
   { id: "ground", invented: false },
-  { id: "realms", invented: false },
   { id: "rivers", invented: false },
   { id: "path", invented: false },
   { id: "woods", invented: true },
+  { id: "realms", invented: false },
   { id: "snow", invented: false },
   { id: "light", invented: false },
   { id: "paper", invented: false },
@@ -204,6 +205,11 @@ function cellColours(T: Terrain, th: Theme, light: Light, fw: number): Float32Ar
       c = mix(c, z < 1700 ? th.mottle[0] : th.mottle[1], clamp((m - 0.45) * 2.2) * 0.5);
       c = mix(c, th.mottle[2], clamp((0.45 - m) * 2.2) * (z < 1700 ? 0.45 : 0.12));
       c = mix(c, th.rock, clamp((T.slope[i]! - 0.5) / 0.45) * (z > 900 ? 1 : 0.4));
+      if (th.dry) {
+        // A drier tint towards the south, off the mountains (decoration, docs/map.md).
+        const wy = T.north - y * T.cell;
+        c = mix(c, th.dry.colour, smooth((th.dry.north - wy) / th.dry.span) * th.dry.strength * (1 - clamp((z - 1200) / 800)));
+      }
       // The broad form carries the depth, the fine relief the detail.
       const lit = fw * T.form[i]! + (1 - fw) * T.fine[i]!;
       c = lit < 1 ? mix(c, th.shade, Math.min(th.shadeMax, (1 - lit) * 1.1)) : mix(c, th.lit, Math.min(th.litMax, (lit - 1) * 1.25));
@@ -347,7 +353,8 @@ function paintWoods(T: Terrain, th: Theme, box: Box, mpp: number, spacing: numbe
 
 // ---------- layer 7: paper ----------
 
-function paper(W: number, H: number): HTMLCanvasElement {
+function paper(W: number, H: number, th: Theme): HTMLCanvasElement {
+  const grain = th.paper?.grain ?? 0.09;
   const q = 4;
   const [w, h] = [Math.ceil(W / q), Math.ceil(H / q)];
   const c = document.createElement("canvas");
@@ -357,7 +364,7 @@ function paper(W: number, H: number): HTMLCanvasElement {
   const img = new ImageData(w, h);
   for (let y = 0; y < h; y++) {
     for (let x = 0; x < w; x++) {
-      const v = Math.round(255 * (0.91 + 0.09 * fbm(x, y, 60, 91)));
+      const v = Math.round(255 * (1 - grain + grain * fbm(x, y, 60, 91)));
       img.data.set([v, v, Math.round(v * 0.975), 255], 4 * (y * w + x));
     }
   }
@@ -369,7 +376,7 @@ function paper(W: number, H: number): HTMLCanvasElement {
   ctx.globalCompositeOperation = "multiply";
   const g = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.42, W / 2, H / 2, Math.hypot(W, H) * 0.62);
   g.addColorStop(0, "rgba(255,255,255,1)");
-  g.addColorStop(1, "rgba(110,92,64,1)");
+  g.addColorStop(1, th.paper?.edge ?? "rgba(110,92,64,1)");
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, W, H);
   return c;
@@ -402,9 +409,12 @@ export interface Painted {
   haze: HTMLCanvasElement;
   /** The river's real surface for close views; none without rivers, or where the stage has no river cells. */
   banks: Banks | null;
-  /** The realms of the year the picture shows (setRealms), and the sheets painted so far, by year. */
-  realms?: Sheet | null;
-  realmSheets?: Map<string, Sheet>;
+  /** The relief as grey around 50 %, for the theme's crisper mountains and the realms' plates; land as a mask. */
+  shade: Sheet;
+  land: Sheet;
+  /** The realms of the year the picture shows (setRealms), and those painted so far, by campaign and year. */
+  realms?: RealmSheets | null;
+  realmSheets?: Map<string, RealmSheets>;
 }
 
 /** Fades a sheet's edges out, so that they never show while it fades in over the wide one. */
@@ -444,6 +454,8 @@ export function paintStage(stage: Stage, relief: Uint8Array, route: [number, num
     paper: new Map(),
     haze: haze(),
     banks: rivers ? paintBanks(stage, relief, rivers, theme) : null,
+    shade: shadeSheet(T, b),
+    land: landSheet(T, b),
   };
   if (route.length > 1) {
     const margin = 4000;
@@ -791,6 +803,7 @@ function drawPath(ctx: Ctx, scene: Scene, m: Moment, P: Proj, u: number): void {
 
 /** Layer 6, the rung's warm grade: a multiply, a slanted soft light, a glow from the sun's side, dust, darker corners. */
 function grade(ctx: Ctx, p: Painted, W: number, H: number, night: number): void {
+  if (p.theme.grade) return ownGrade(ctx, p.theme.grade, W, H, 1 - 0.8 * night);
   const k = p.theme.lights[p.rung].grade * (1 - 0.8 * night);
   if (k <= 0) return;
   ctx.save();
@@ -819,6 +832,25 @@ function grade(ctx: Ctx, p: Painted, W: number, H: number, night: number): void 
   const v = ctx.createRadialGradient(W * 0.42, H * 0.48, Math.min(W, H) * 0.35, W * 0.5, H * 0.5, Math.hypot(W, H) * 0.62);
   v.addColorStop(0, "rgba(255,255,255,1)");
   v.addColorStop(1, `rgba(${255 - 150 * k}, ${255 - 185 * k}, ${255 - 190 * k}, 1)`);
+  ctx.fillStyle = v;
+  ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+}
+
+/** A theme's own grade in place of the warm one: warm light from the sun's corner (north-west), darker edges. */
+function ownGrade(ctx: Ctx, g: NonNullable<Theme["grade"]>, W: number, H: number, k: number): void {
+  ctx.save();
+  ctx.globalAlpha = k;
+  ctx.globalCompositeOperation = "soft-light";
+  const s = ctx.createRadialGradient(-W * 0.1, -H * 0.1, 0, -W * 0.1, -H * 0.1, W * 1.1);
+  s.addColorStop(0, g.warm);
+  s.addColorStop(1, "rgba(128,128,128,0)");
+  ctx.fillStyle = s;
+  ctx.fillRect(0, 0, W, H);
+  ctx.globalCompositeOperation = "multiply";
+  const v = ctx.createRadialGradient(W * 0.5, H * 0.5, Math.min(W, H) * 0.45, W * 0.5, H * 0.5, Math.hypot(W, H) * 0.6);
+  v.addColorStop(0, "rgba(255,255,255,1)");
+  v.addColorStop(1, g.vignette);
   ctx.fillStyle = v;
   ctx.fillRect(0, 0, W, H);
   ctx.restore();
@@ -867,7 +899,15 @@ export function drawPainted(
     drawSheet(ctx, p.wideGround, P, view, scale);
     if (p.nearGround) drawSheet(ctx, p.nearGround, P, view, scale, near);
   }
-  if (on("realms") && p.realms) drawRealms(ctx, p.realms, P, view, scale);
+  if (on("ground")) {
+    if (p.theme.crisp) {
+      ctx.save();
+      ctx.globalCompositeOperation = "overlay";
+      drawSheet(ctx, p.shade, P, view, scale, p.theme.crisp);
+      ctx.restore();
+    }
+    if (p.theme.coast) drawCoast(ctx, p, p.theme.coast, P, view, scale);
+  }
   if (on("rivers")) drawRivers(ctx, p, a.rivers, P, view, scale);
   if (on("path") && scene && m) drawPath(ctx, scene, m, P, scale);
   if (on("woods")) {
@@ -886,6 +926,7 @@ export function drawPainted(
     }
     if (p.nearWoods) drawSheet(ctx, p.nearWoods, P, view, scale, near);
   }
+  if (on("realms") && p.realms) drawRealms(ctx, p, p.realms, P, view, scale);
   if (on("snow") && m) drawSheet(ctx, { canvas: a.snow!, west: a.stage.box.west, north: a.stage.box.north, mpp: a.stage.box.cell }, P, view, scale, m.snow);
   const night = (m?.moods ?? []).filter((q) => q.mood === "night").reduce((k, q) => Math.max(k, q.strength), 0);
   if (on("light")) {
@@ -896,7 +937,7 @@ export function drawPainted(
   }
   if (on("paper")) {
     const key = `${W}x${H}`;
-    if (!p.paper.has(key)) p.paper.set(key, paper(W, H));
+    if (!p.paper.has(key)) p.paper.set(key, paper(W, H, p.theme));
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalCompositeOperation = "multiply";
@@ -908,105 +949,302 @@ export function drawPainted(
 
 // ---------- realms ----------
 
-/** One side's hold on some ground for a span of years BC (data/map/realms.json). */
-export interface RealmArea {
-  id: string;
-  side: string;
-  kind: "ruled" | "allied";
-  /** Years BC: from the earlier (larger) year, to the later one; no `to` while it lasts. */
-  from: string;
-  to?: string;
-  facts: string[];
-  edge: "firm" | "approximate" | "disputed";
-  why: string;
-  polygon: [number, number][];
-}
-export interface Realms {
-  /** A realm's side to the theme's side colours. */
-  sides: Record<string, string>;
-  areas: RealmArea[];
+/** The relief as grey around 50 % (lit lighter, shaded darker), transparent over the sea. */
+function shadeSheet(T: Terrain, b: { west: number; north: number; cell: number }): Sheet {
+  const c = document.createElement("canvas");
+  [c.width, c.height] = [T.w, T.h];
+  const im = new ImageData(T.w, T.h);
+  for (let i = 0; i < T.w * T.h; i++) {
+    const v = Math.max(0, Math.min(255, 128 + (0.5 * T.form[i]! + 0.5 * T.fine[i]! - 1) * 160));
+    im.data.set([v, v, v, T.sea[i] ? 0 : 255], 4 * i);
+  }
+  c.getContext("2d")!.putImageData(im, 0, 0);
+  return { canvas: c, west: b.west, north: b.north, mpp: b.cell };
 }
 
-/** Whether an area holds in a year BC. */
-export const holds = (a: RealmArea, year: number) => Number(a.from) >= year && (a.to === undefined || year >= Number(a.to));
+/** Land as an opaque mask, the sea transparent. */
+function landSheet(T: Terrain, b: { west: number; north: number; cell: number }): Sheet {
+  const c = document.createElement("canvas");
+  [c.width, c.height] = [T.w, T.h];
+  const im = new ImageData(T.w, T.h);
+  for (let i = 0; i < T.w * T.h; i++) im.data[4 * i + 3] = T.sea[i] ? 0 : 255;
+  c.getContext("2d")!.putImageData(im, 0, 0);
+  return { canvas: c, west: b.west, north: b.north, mpp: b.cell };
+}
 
-/** How soft an area's edge is drawn, in km: firm with facts is sharp; a reading, or an area waiting for its facts, fades. */
-export function softness(a: RealmArea): number {
-  const base = a.edge === "disputed" ? 40 : a.edge === "approximate" ? 18 : 0;
-  return a.facts.length ? base : Math.max(base, 18);
+/** A theme's dark line on the sea side of the coast: the land grown a little, minus the land. */
+function drawCoast(ctx: Ctx, p: Painted, c: NonNullable<Theme["coast"]>, P: Proj, view: View, u: number): void {
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  const o = document.createElement("canvas");
+  [o.width, o.height] = [W, H];
+  const x = o.getContext("2d")!;
+  x.filter = `blur(${(c.width * u).toFixed(2)}px)`;
+  drawSheet(x, p.land, P, view, u);
+  x.filter = "none";
+  drawSheet(x, p.land, P, view, u);
+  x.globalCompositeOperation = "source-in";
+  x.fillStyle = c.colour;
+  x.fillRect(0, 0, W, H);
+  x.globalCompositeOperation = "destination-out";
+  drawSheet(x, p.land, P, view, u);
+  ctx.save();
+  ctx.globalAlpha = c.alpha;
+  ctx.drawImage(o, 0, 0);
+  ctx.restore();
+}
+
+/** One area of a year, painted once at the stage's cell size: its mask, its plate (or none, for an ally) and its shadow. */
+export interface AreaSheet {
+  placed: PlacedArea;
+  mask: Sheet;
+  plate: Sheet | null;
+  shadow: Sheet | null;
+  /** An ally's hatch colour; null for ruled ground. */
+  hatch: string | null;
+}
+/** The realms of a year: the areas, back to front, and the names that hold, in stage metres. */
+export interface RealmSheets {
+  year: number;
+  areas: AreaSheet[];
+  names: { text: string; at: Xy; size: number; rotate: number }[];
+}
+/** What setRealms needs: the campaign's realm file, the shared border lines, and the stage's rivers for snapping. */
+export interface RealmsInput {
+  file: RealmFile;
+  borders: Borders;
+  rivers?: RiverLines;
 }
 
 /**
- * The realms of a year as a sheet over the stage, one pixel per cell: each area's polygon projected and filled in its
- * side's colour (lighter for allies), its edge blurred by its softness, later areas over earlier ones, and everything
- * cut to land, so the coast stays the stage's own.
+ * Paints one area: its ring filled and cut to land; along each stretch that is a reading or disputed, the colour fades
+ * out (FADE_KM); a plate in the realm's colour with the ground's relief in it, a darker band inside the edge and a thin
+ * metal rim along the coast; the shadow is the mask, blurred. An ally gets no plate: it is hatched as it is drawn.
  */
-export function paintRealms(stage: Stage & { projection: Projection }, relief: Uint8Array, realms: Realms, theme: Theme, year: number): Sheet {
-  const [w, h, b] = [stage.width, stage.height, stage.box];
+function paintArea(pa: PlacedArea, colour: { plate: string; ally: string }, p: Painted, stage: Stage): AreaSheet {
+  const b = stage.box;
+  const st = p.theme.realms!;
+  const xs = pa.ring.map((q) => q[0]);
+  const ys = pa.ring.map((q) => q[1]);
+  const margin = (Math.max(st.shadow.km, FADE_KM.disputed, st.band.km) + 20) * 1000;
+  const west = Math.max(b.west, Math.min(...xs) - margin);
+  const north = Math.min(b.north, Math.max(...ys) + margin);
+  const east = Math.min(b.east, Math.max(...xs) + margin);
+  const south = Math.max(b.south, Math.min(...ys) - margin);
+  const mpp = b.cell;
+  const [w, h] = [Math.max(1, Math.ceil((east - west) / mpp)), Math.max(1, Math.ceil((north - south) / mpp))];
   const make = () => {
     const c = document.createElement("canvas");
     [c.width, c.height] = [w, h];
-    return c;
+    return [c, c.getContext("2d")!] as const;
   };
-  const out = make();
-  const o = out.getContext("2d")!;
-  const one = make();
-  const x = one.getContext("2d")!;
-  for (const a of realms.areas.filter((q) => holds(q, year))) {
-    const side = theme.sides[realms.sides[a.side] ?? a.side];
-    if (!side) throw new Error(`realm ${a.id}: no colour for side ${a.side}`);
-    x.clearRect(0, 0, w, h);
-    x.fillStyle = side.fill;
-    x.beginPath();
-    a.polygon.forEach(([lon, lat], i) => {
-      const [px, py] = forward(stage.projection, lon, lat);
-      const [cx, cy] = [(px - b.west) / b.cell, (b.north - py) / b.cell];
-      if (i) x.lineTo(cx, cy);
-      else x.moveTo(cx, cy);
-    });
-    x.closePath();
-    x.fill();
-    const blur = (softness(a) * 1000) / b.cell / 2;
-    o.save();
-    if (blur > 0.5) o.filter = `blur(${blur.toFixed(1)}px)`;
-    // What lies under is taken away first, so that a later area replaces an earlier one instead of mixing with it.
-    o.globalCompositeOperation = "destination-out";
-    o.drawImage(one, 0, 0);
-    o.globalCompositeOperation = "source-over";
-    o.globalAlpha = a.kind === "allied" ? 0.55 : 1;
-    o.drawImage(one, 0, 0);
-    o.restore();
+  const px = (q: Xy): Xy => [(q[0] - west) / mpp, (north - q[1]) / mpp];
+  const crop = (x: CanvasRenderingContext2D, sh: Sheet) => x.drawImage(sh.canvas, (sh.west - west) / mpp, (north - sh.north) / mpp);
+  const [M, m] = make();
+  m.fillStyle = "#000";
+  m.beginPath();
+  pa.ring.forEach((q, i) => (i ? m.lineTo(...px(q)) : m.moveTo(...px(q))));
+  m.closePath();
+  m.fill();
+  // Where the border is a reading the colour fades out towards it.
+  for (const s of pa.stretches) {
+    const km = FADE_KM[s.edge];
+    if (!km) continue;
+    const [F, f] = make();
+    f.filter = `blur(${((km * 1000) / mpp / 2).toFixed(1)}px)`;
+    f.strokeStyle = "#000";
+    f.lineWidth = (km * 1000) / mpp;
+    f.lineJoin = f.lineCap = "round";
+    f.beginPath();
+    s.points.forEach((q, i) => (i ? f.lineTo(...px(q)) : f.moveTo(...px(q))));
+    f.stroke();
+    m.globalCompositeOperation = "destination-out";
+    m.globalAlpha = 0.85;
+    m.drawImage(F, 0, 0);
+    m.globalAlpha = 1;
   }
-  // Land only: the stage's sea flag cuts the fill at the coast.
-  const land = make();
-  const lx = land.getContext("2d")!;
-  const im = lx.createImageData(w, h);
-  for (let i = 0; i < w * h; i++) im.data[4 * i + 3] = relief[4 * i + 2]! & 4 ? 0 : 255;
-  lx.putImageData(im, 0, 0);
-  o.globalCompositeOperation = "destination-in";
-  o.drawImage(land, 0, 0);
-  return { canvas: out, west: b.west, north: b.north, mpp: b.cell };
+  m.globalCompositeOperation = "destination-in";
+  crop(m, p.land);
+  const mask: Sheet = { canvas: M, west, north, mpp };
+  if (pa.area.kind === "allied") return { placed: pa, mask, plate: null, shadow: null, hatch: colour.ally };
+  // The plate: colour, the ground's light and shade in it, a darker band inside the edge, a metal rim on the coast.
+  const [C, c] = make();
+  c.drawImage(M, 0, 0);
+  c.globalCompositeOperation = "source-in";
+  c.fillStyle = colour.plate;
+  c.fillRect(0, 0, w, h);
+  c.globalCompositeOperation = "soft-light";
+  c.globalAlpha = Math.min(1, st.relief);
+  crop(c, p.shade);
+  if (st.relief > 1) {
+    c.globalAlpha = st.relief - 1;
+    crop(c, p.shade);
+  }
+  c.globalAlpha = 1;
+  {
+    const [O, o] = make();
+    o.fillRect(0, 0, w, h);
+    o.globalCompositeOperation = "destination-out";
+    o.drawImage(M, 0, 0);
+    const [B, bb] = make();
+    bb.filter = `blur(${((st.band.km * 1000) / mpp / 2).toFixed(1)}px)`;
+    bb.drawImage(O, 0, 0);
+    bb.filter = "none";
+    bb.drawImage(B, 0, 0);
+    c.globalCompositeOperation = "source-atop";
+    c.globalAlpha = st.band.alpha;
+    c.drawImage(B, 0, 0);
+    c.globalAlpha = 1;
+  }
+  c.globalCompositeOperation = "destination-in";
+  c.drawImage(M, 0, 0);
+  {
+    // The rim: the mask grown by about a kilometre, minus the mask, in the metal.
+    const [R, r] = make();
+    r.filter = `blur(${Math.max(0.6, 1000 / mpp).toFixed(1)}px)`;
+    for (let i = 0; i < 3; i++) r.drawImage(M, 0, 0);
+    r.filter = "none";
+    r.globalCompositeOperation = "destination-out";
+    r.drawImage(M, 0, 0);
+    r.globalCompositeOperation = "source-in";
+    r.fillStyle = st.rim;
+    r.fillRect(0, 0, w, h);
+    c.globalCompositeOperation = "source-over";
+    c.globalAlpha = 0.75;
+    c.drawImage(R, 0, 0);
+    c.globalAlpha = 1;
+  }
+  const [S, sx] = make();
+  sx.filter = `blur(${((st.shadow.km * 1000) / mpp / 2).toFixed(1)}px)`;
+  sx.drawImage(M, 0, 0);
+  return { placed: pa, mask, plate: { canvas: C, west, north, mpp }, shadow: { canvas: S, west, north, mpp }, hatch: null };
 }
 
-/** Sets the year whose realms the picture shows (null: none). The sheet is painted once per year. */
-export function setRealms(p: Painted, stage: Stage & { projection: Projection }, relief: Uint8Array, realms: Realms | null, year: number | null): void {
-  if (!realms || year === null) {
+/** Sets the year whose realms the picture shows (null: none). Each year is placed and painted once. */
+export function setRealms(p: Painted, stage: Stage & { projection: Projection }, input: RealmsInput | null, year: number | null): void {
+  if (!input || year === null) {
     p.realms = null;
     return;
   }
-  const key = `${year}`;
+  const st = p.theme.realms;
+  if (!st) throw new Error(`theme ${p.theme.id} has no realms style`);
+  const key = `${input.file.campaign}:${year}`;
   p.realmSheets ??= new Map();
-  if (!p.realmSheets.has(key)) p.realmSheets.set(key, paintRealms(stage, relief, realms, p.theme, year));
+  if (!p.realmSheets.has(key)) {
+    const placed = placeRealms(input.file, input.borders, stage.projection, year, input.rivers);
+    const areas = placed.map((pa) => {
+      const c = st.colours[input.file.sides[pa.area.side] ?? pa.area.side];
+      if (!c) throw new Error(`realm ${pa.area.id}: no colour for ${pa.area.side} in the theme`);
+      return paintArea(pa, c, p, stage);
+    });
+    // Allies lie over the ruled ground they sit in.
+    areas.sort((a, b) => Number(a.placed.area.kind === "allied") - Number(b.placed.area.kind === "allied"));
+    const names = (input.file.names ?? []).filter((n) => holds(n, year)).map((n) => ({ text: n.text, at: forward(stage.projection, n.at[0], n.at[1]), size: n.size, rotate: n.rotate ?? 0 }));
+    p.realmSheets.set(key, { year, areas, names });
+  }
   p.realms = p.realmSheets.get(key)!;
 }
 
-/** Layer `realms`: the side's colour laid on the ground's light and shade, so the relief shows through. */
-function drawRealms(ctx: Ctx, sh: Sheet, P: Proj, view: View, u: number): void {
+/**
+ * Layer `realms` (above the woods): each plate on its shadow; allies hatched in their colour; every stretch of land
+ * border in the metal, solid where a fact fixes it, dashed for a reading, dotted where disputed; the names in the
+ * metal, set into the plates. `lift` raises plates (their shadow falls further) for a spotlight; 0 by default.
+ */
+function drawRealms(ctx: Ctx, p: Painted, r: RealmSheets, P: Proj, view: View, u: number, lift: Record<string, number> = {}): void {
+  const st = p.theme.realms!;
+  const [W, H] = [ctx.canvas.width, ctx.canvas.height];
+  for (const a of r.areas) {
+    if (a.plate) {
+      const l = lift[a.placed.area.id] ?? 0;
+      ctx.save();
+      ctx.globalCompositeOperation = "multiply";
+      ctx.globalAlpha = st.shadow.alpha * (1 + 0.5 * l);
+      ctx.translate(st.shadow.x * (1 + 2 * l) * u, st.shadow.y * (1 + 1.6 * l) * u);
+      drawSheet(ctx, a.shadow!, P, view, u);
+      ctx.restore();
+      drawSheet(ctx, a.plate, P, view, u, st.plate);
+    } else {
+      // An ally: its ground hatched in a lighter shade of its patron's colour, on screen so the hatch keeps its size.
+      const pc = document.createElement("canvas");
+      const n = Math.max(3, Math.round(st.hatch.gap * u));
+      [pc.width, pc.height] = [n, n];
+      const q = pc.getContext("2d")!;
+      q.strokeStyle = a.hatch!;
+      q.lineWidth = st.hatch.width * u;
+      for (const o of [-n, 0, n]) {
+        q.beginPath();
+        q.moveTo(o, n);
+        q.lineTo(o + n, 0);
+        q.stroke();
+      }
+      const hc = document.createElement("canvas");
+      [hc.width, hc.height] = [W, H];
+      const h = hc.getContext("2d")!;
+      h.fillStyle = h.createPattern(pc, "repeat")!;
+      h.fillRect(0, 0, W, H);
+      h.globalCompositeOperation = "destination-in";
+      drawSheet(h, a.mask, P, view, u);
+      ctx.save();
+      ctx.globalAlpha = st.hatch.alpha;
+      ctx.drawImage(hc, 0, 0);
+      ctx.restore();
+    }
+  }
+  // The borders, cut to land (where an outline runs over the sea, the coast is the edge).
+  const bc = document.createElement("canvas");
+  [bc.width, bc.height] = [W, H];
+  const bx = bc.getContext("2d")!;
+  bx.lineCap = "round";
+  bx.lineJoin = "round";
+  for (const a of r.areas) {
+    const ally = a.placed.area.kind === "allied";
+    bx.strokeStyle = ally ? "#d9c08a" : st.edge;
+    for (const s of a.placed.stretches) {
+      bx.lineWidth = (s.edge === "firm" ? 2.2 : s.edge === "disputed" ? 2.6 : 1.8) * u * (ally ? 0.7 : 1);
+      bx.setLineDash(s.edge === "approximate" ? [9 * u, 6 * u] : s.edge === "disputed" ? [0.1, 6 * u] : []);
+      bx.beginPath();
+      s.points.forEach((q, i) => (i ? bx.lineTo(P.x(q[0]), P.y(q[1])) : bx.moveTo(P.x(q[0]), P.y(q[1]))));
+      bx.stroke();
+    }
+  }
+  bx.globalCompositeOperation = "destination-in";
+  drawSheet(bx, p.land, P, view, u);
   ctx.save();
-  // The side's hue on the ground's own light and shade, then a little of its depth.
-  ctx.globalCompositeOperation = "color";
-  drawSheet(ctx, sh, P, view, u, 0.8);
-  ctx.globalCompositeOperation = "multiply";
-  drawSheet(ctx, sh, P, view, u, 0.3);
+  ctx.shadowColor = st.glow;
+  ctx.shadowBlur = 5 * u;
+  ctx.drawImage(bc, 0, 0);
+  ctx.shadowColor = "rgba(0,0,0,0.6)";
+  ctx.shadowBlur = 2 * u;
+  ctx.shadowOffsetY = 1 * u;
+  ctx.drawImage(bc, 0, 0);
   ctx.restore();
+  // The names, in the metal, set into the plate: a dark edge above left, a light one below right.
+  for (const n of r.names) {
+    const [x, y] = [P.x(n.at[0]), P.y(n.at[1])];
+    if (x < -W || y < -H || x > 2 * W || y > 2 * H) continue;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate((n.rotate * Math.PI) / 180);
+    ctx.font = `700 ${n.size * u}px ${p.theme.fonts.names}`;
+    (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${(0.35 * n.size * u).toFixed(1)}px`;
+    ctx.textAlign = "center";
+    const g = ctx.createLinearGradient(0, -n.size * u, 0, 0);
+    g.addColorStop(0, st.names[0]);
+    g.addColorStop(0.55, st.names[1]);
+    g.addColorStop(1, st.names[2]);
+    ctx.fillStyle = g;
+    ctx.shadowColor = "rgba(20,8,0,0.85)";
+    ctx.shadowBlur = 2 * u;
+    ctx.shadowOffsetX = -1 * u;
+    ctx.shadowOffsetY = -1 * u;
+    ctx.fillText(n.text, 0, 0);
+    ctx.shadowColor = "rgba(255,230,160,0.35)";
+    ctx.shadowOffsetX = 1 * u;
+    ctx.shadowOffsetY = 1.2 * u;
+    ctx.fillText(n.text, 0, 0);
+    ctx.shadowColor = "transparent";
+    ctx.lineWidth = 0.6 * u;
+    ctx.strokeStyle = "rgba(60,30,5,0.6)";
+    ctx.strokeText(n.text, 0, 0);
+    ctx.restore();
+  }
 }

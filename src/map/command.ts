@@ -3,7 +3,7 @@
  * `npm run map -- build [STAGE]`                   relief, rivers and saddle into data/cache/map/STAGE, record in data/map
  * `npm run map -- stills [STAGE [SHOT…]]`          the owner's stills, drawn by headless Chrome, into renders/map
  *      `--look painted [--light R]`                 in the painted look (docs/style.md) instead of fresco
- *      `--realms YEAR`                              with the realms of that year BC (data/map/realms.json), painted only
+ *      `--realms YEAR`                              with the realms of that year BC (data/map/realms/hannibal.json over data/map/borders.json), painted only
  */
 import { lookArgs } from "../scene/command.ts";
 import { fetchInputs } from "./provenance.ts";

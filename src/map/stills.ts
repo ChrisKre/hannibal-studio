@@ -134,7 +134,7 @@ export async function stills(root: string, stage: string, opts: { only?: string[
   const mapDir = join(root, "data", "cache", "map", stage);
   if (!existsSync(join(mapDir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
   const out = join(root, "renders", "map", stage);
-  const query = [opts.only?.length ? `shots=${opts.only.join(",")}` : "", opts.look ? `look=${opts.look}` : "", opts.light ? `light=${opts.light}` : "", opts.realms ? `realms=${opts.realms}` : ""].filter(Boolean).join("&");
+  const query = [`stage=${stage}`, opts.only?.length ? `shots=${opts.only.join(",")}` : "", opts.look ? `look=${opts.look}` : "", opts.light ? `light=${opts.light}` : "", opts.realms ? `realms=${opts.realms}` : ""].filter(Boolean).join("&");
   const written = await drawInChrome(root, mapDir, out, query);
   return [...written.map((w) => `renders/map/${stage}/${w}`)];
 }
