@@ -1,0 +1,107 @@
+{
+  "about": "Realms over time, for the campaign stage (discussion #199, docs/design/realms-over-time.md). Each area is a side's hold on some ground for a span of years BC (`from` the earlier, larger year; `to` the later one, absent while it lasts). Its colour rests on `facts` (claims with passages); its shape is a reading, said in `why`, and drawn only on land, clipped to the stage's own coast. `edge`: firm (the sea or a fact), approximate (a reading), disputed (readings differ). An area with no facts yet waits for #201 and is drawn soft. Later areas lie over earlier ones. Polygons are [lon, lat] in degrees, rough on purpose: where they run over the sea the coast cuts them.",
+  "sides": { "rome": "romans", "carthage": "carthaginians" },
+  "areas": [
+    {
+      "id": "roman-italy",
+      "side": "rome",
+      "kind": "ruled",
+      "from": "264",
+      "facts": [],
+      "edge": "approximate",
+      "why": "Rome's own land and its allies' together, south of a line from the Arno to Ariminum, as in common modern maps of 218 BC. The northern edge is a reading; the Po valley Gauls are not Rome's. Awaiting facts (#201).",
+      "polygon": [[9.6, 44.3], [12.8, 44.3], [18.7, 40.4], [18.6, 39.5], [16.6, 37.7], [15.75, 37.9], [15.55, 38.25], [12.0, 41.0], [9.6, 43.6]]
+    },
+    {
+      "id": "sicily-province",
+      "side": "rome",
+      "kind": "ruled",
+      "from": "241",
+      "facts": [],
+      "edge": "firm",
+      "why": "Sicily, Rome's after the First Punic War; the island's coast is the edge. Hiero's kingdom lies over it. Awaiting facts (#201).",
+      "polygon": [[12.2, 38.4], [15.7, 38.4], [15.7, 36.5], [12.2, 36.5]]
+    },
+    {
+      "id": "hiero-syracuse",
+      "side": "rome",
+      "kind": "allied",
+      "from": "263",
+      "to": "215",
+      "facts": [],
+      "edge": "approximate",
+      "why": "Hiero's kingdom round Syracuse, Rome's ally; its inland edge is a reading. Awaiting facts (#201).",
+      "polygon": [[14.5, 36.5], [14.5, 36.9], [15.0, 37.45], [15.4, 37.6], [15.8, 37.6], [15.8, 36.5]]
+    },
+    {
+      "id": "sardinia-corsica",
+      "side": "rome",
+      "kind": "ruled",
+      "from": "238",
+      "facts": [],
+      "edge": "firm",
+      "why": "Sardinia and Corsica, taken by Rome after the First Punic War; the coasts are the edge. Awaiting facts (#201).",
+      "polygon": [[8.0, 43.1], [10.0, 43.1], [10.0, 38.8], [8.0, 38.8]]
+    },
+    {
+      "id": "massalia",
+      "side": "rome",
+      "kind": "allied",
+      "from": "264",
+      "facts": [],
+      "edge": "approximate",
+      "why": "Massalia and the land round it, Rome's ally; how far its land reached is a reading. Awaiting facts (#201).",
+      "polygon": [[4.9, 43.2], [5.9, 43.2], [6.3, 43.6], [5.3, 43.6]]
+    },
+    {
+      "id": "carthage-africa",
+      "side": "carthage",
+      "kind": "ruled",
+      "from": "264",
+      "facts": [],
+      "edge": "disputed",
+      "why": "Carthage's home land in Africa. Modern maps differ on how far it reached (all of North Africa, or a band along the coast with Numidia its own); this draws only the core round Carthage and leaves the rest open. Awaiting facts (#201).",
+      "polygon": [[8.4, 37.4], [11.2, 37.4], [11.2, 35.0], [10.0, 34.5], [8.4, 35.5]]
+    },
+    {
+      "id": "barcid-spain",
+      "side": "carthage",
+      "kind": "ruled",
+      "from": "237",
+      "facts": [],
+      "edge": "approximate",
+      "why": "What Hamilcar, Hasdrubal and Hannibal held in Spain up to the Ebro: the south and east. The inland edge is a reading (Hannibal campaigned against the Olcades, Carpetani and Vaccaei). Awaiting facts (#201).",
+      "polygon": [[-7.5, 37.2], [-6.0, 36.0], [-5.3, 36.0], [-2.0, 36.6], [0.3, 38.7], [-0.3, 39.5], [0.9, 40.7], [0.0, 41.3], [-3.0, 40.5], [-5.5, 39.5], [-7.5, 38.5]]
+    },
+    {
+      "id": "saguntum",
+      "side": "carthage",
+      "kind": "ruled",
+      "from": "219",
+      "facts": ["saguntum-taken-eighth-month"],
+      "edge": "approximate",
+      "why": "Saguntum, taken by Hannibal after a siege of eight months; before that a friend of Rome (the entity's fact saguntum-friend-of-rome). The town's land is a reading.",
+      "polygon": [[-0.5, 39.5], [-0.1, 39.5], [-0.1, 39.85], [-0.5, 39.85]]
+    },
+    {
+      "id": "beyond-the-ebro",
+      "side": "carthage",
+      "kind": "ruled",
+      "from": "218",
+      "facts": ["polybius-four-tribes", "livy-tribes-beyond-the-ebro"],
+      "edge": "approximate",
+      "why": "The peoples between the Ebro and the Pyrenees whom Hannibal subdued in 218 (Polybius and Livy name them differently). The area they lived in is a reading.",
+      "polygon": [[0.9, 40.7], [3.3, 42.4], [1.5, 42.7], [0.0, 42.6], [0.0, 41.3]]
+    },
+    {
+      "id": "ebusus",
+      "side": "carthage",
+      "kind": "ruled",
+      "from": "264",
+      "facts": [],
+      "edge": "firm",
+      "why": "Ebusus (Ibiza), a Carthaginian island; the coast is the edge. Awaiting facts (#201).",
+      "polygon": [[1.1, 38.8], [1.7, 38.8], [1.7, 39.15], [1.1, 39.15]]
+    }
+  ]
+}

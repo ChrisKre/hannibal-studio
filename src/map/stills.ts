@@ -52,7 +52,7 @@ export interface Site {
 }
 
 /** The stage pages: the browser code, and one stage's built files. */
-export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), map: mapDir }, entry });
+export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map") }, entry });
 
 /** Serves a GET for a site: .ts with its types stripped, other files as they are, nothing outside the folders. */
 export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse): void {
@@ -130,11 +130,11 @@ export async function drawInChrome(root: string, mapDir: string, outDir: string,
   return written;
 }
 
-export async function stills(root: string, stage: string, opts: { only?: string[]; look?: string; light?: string } = {}): Promise<string[]> {
+export async function stills(root: string, stage: string, opts: { only?: string[]; look?: string; light?: string; realms?: string } = {}): Promise<string[]> {
   const mapDir = join(root, "data", "cache", "map", stage);
   if (!existsSync(join(mapDir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
   const out = join(root, "renders", "map", stage);
-  const query = [opts.only?.length ? `shots=${opts.only.join(",")}` : "", opts.look ? `look=${opts.look}` : "", opts.light ? `light=${opts.light}` : ""].filter(Boolean).join("&");
+  const query = [opts.only?.length ? `shots=${opts.only.join(",")}` : "", opts.look ? `look=${opts.look}` : "", opts.light ? `light=${opts.light}` : "", opts.realms ? `realms=${opts.realms}` : ""].filter(Boolean).join("&");
   const written = await drawInChrome(root, mapDir, out, query);
   return [...written.map((w) => `renders/map/${stage}/${w}`)];
 }

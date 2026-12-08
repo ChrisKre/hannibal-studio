@@ -24,7 +24,7 @@ export interface LookArgs {
 export const LOOKS = ["fresco", "painted"];
 export const LIGHTS = ["day", "evening", "golden"];
 export const COUNTERS = ["wood-worn", "wood-clean"];
-export const LAYER_IDS = ["ground", "rivers", "path", "woods", "snow", "light", "paper"];
+export const LAYER_IDS = ["ground", "realms", "rivers", "path", "woods", "snow", "light", "paper"];
 /**
  * What npm kept for itself. Without the `--` (PowerShell drops it before npm sees it), npm takes `--look painted` as
  * an option of its own: the script gets `painted` as a bare word and `npm_config_look=true` in its environment. The
@@ -88,7 +88,7 @@ export function loadScene(root: string, name: string): Scene {
 /** What a scene page is served from. Only reading; the content folder is the project's own.  `code` holds src/ (tests serve invented content with the real code). */
 export function sceneSite(root: string, stage: string, entry: string, code = root): Site {
   return {
-    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), map: join(root, "data", "cache", "map", stage), data: join(root, "data", "map"), content: join(root, "content") },
+    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), data: join(root, "data", "map"), content: join(root, "content") },
     entry,
   };
 }

@@ -3,7 +3,7 @@
  * how each is drawn. Colours and light come from a theme (theme.ts).
  *
  * Layers, bottom to top, each drawn on its own so that a scene can fade, move or time it:
- *   ground · rivers · path · woods · snow · light · paper
+ *   ground · realms · rivers · path · woods · snow · light · paper
  * Troops, standards and words follow in signs.ts, placed by frame.ts.
  *
  * Everything follows from the stage, the route and the theme: no clock, no chance. The noise is a hash of ground
@@ -15,6 +15,7 @@
 import { type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts";
 import type { Rivers, Stage } from "./ground.ts";
 import { riverWidth } from "./ground.ts";
+import { forward, type Projection } from "../geo/projection.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
 import type { CounterStyle, Light, Rgb, Rung, Theme } from "./theme.ts";
 
@@ -23,6 +24,7 @@ type Ctx = CanvasRenderingContext2D;
 /** The layers this file draws, in order. `invented` marks what no data gives. */
 export const LAYERS = [
   { id: "ground", invented: false },
+  { id: "realms", invented: false },
   { id: "rivers", invented: false },
   { id: "path", invented: false },
   { id: "woods", invented: true },
@@ -400,6 +402,9 @@ export interface Painted {
   haze: HTMLCanvasElement;
   /** The river's real surface for close views; none without rivers, or where the stage has no river cells. */
   banks: Banks | null;
+  /** The realms of the year the picture shows (setRealms), and the sheets painted so far, by year. */
+  realms?: Sheet | null;
+  realmSheets?: Map<string, Sheet>;
 }
 
 /** Fades a sheet's edges out, so that they never show while it fades in over the wide one. */
@@ -834,7 +839,7 @@ function nightGrade(ctx: Ctx, th: Theme, W: number, H: number, k: number): void 
 }
 
 /**
- * Draws the seven layers of a moment. `only` draws a subset, for looking at one layer or leaving one out. Returns how
+ * Draws the layers of a moment. `only` draws a subset, for looking at one layer or leaving one out. Returns how
  * much night the moment has, for what is drawn above (embers glow more at night).
  */
 export function drawPainted(
@@ -862,6 +867,7 @@ export function drawPainted(
     drawSheet(ctx, p.wideGround, P, view, scale);
     if (p.nearGround) drawSheet(ctx, p.nearGround, P, view, scale, near);
   }
+  if (on("realms") && p.realms) drawRealms(ctx, p.realms, P, view, scale);
   if (on("rivers")) drawRivers(ctx, p, a.rivers, P, view, scale);
   if (on("path") && scene && m) drawPath(ctx, scene, m, P, scale);
   if (on("woods")) {
@@ -898,4 +904,109 @@ export function drawPainted(
     ctx.restore();
   }
   return night;
+}
+
+// ---------- realms ----------
+
+/** One side's hold on some ground for a span of years BC (data/map/realms.json). */
+export interface RealmArea {
+  id: string;
+  side: string;
+  kind: "ruled" | "allied";
+  /** Years BC: from the earlier (larger) year, to the later one; no `to` while it lasts. */
+  from: string;
+  to?: string;
+  facts: string[];
+  edge: "firm" | "approximate" | "disputed";
+  why: string;
+  polygon: [number, number][];
+}
+export interface Realms {
+  /** A realm's side to the theme's side colours. */
+  sides: Record<string, string>;
+  areas: RealmArea[];
+}
+
+/** Whether an area holds in a year BC. */
+export const holds = (a: RealmArea, year: number) => Number(a.from) >= year && (a.to === undefined || year >= Number(a.to));
+
+/** How soft an area's edge is drawn, in km: firm with facts is sharp; a reading, or an area waiting for its facts, fades. */
+export function softness(a: RealmArea): number {
+  const base = a.edge === "disputed" ? 40 : a.edge === "approximate" ? 18 : 0;
+  return a.facts.length ? base : Math.max(base, 18);
+}
+
+/**
+ * The realms of a year as a sheet over the stage, one pixel per cell: each area's polygon projected and filled in its
+ * side's colour (lighter for allies), its edge blurred by its softness, later areas over earlier ones, and everything
+ * cut to land, so the coast stays the stage's own.
+ */
+export function paintRealms(stage: Stage & { projection: Projection }, relief: Uint8Array, realms: Realms, theme: Theme, year: number): Sheet {
+  const [w, h, b] = [stage.width, stage.height, stage.box];
+  const make = () => {
+    const c = document.createElement("canvas");
+    [c.width, c.height] = [w, h];
+    return c;
+  };
+  const out = make();
+  const o = out.getContext("2d")!;
+  const one = make();
+  const x = one.getContext("2d")!;
+  for (const a of realms.areas.filter((q) => holds(q, year))) {
+    const side = theme.sides[realms.sides[a.side] ?? a.side];
+    if (!side) throw new Error(`realm ${a.id}: no colour for side ${a.side}`);
+    x.clearRect(0, 0, w, h);
+    x.fillStyle = side.fill;
+    x.beginPath();
+    a.polygon.forEach(([lon, lat], i) => {
+      const [px, py] = forward(stage.projection, lon, lat);
+      const [cx, cy] = [(px - b.west) / b.cell, (b.north - py) / b.cell];
+      if (i) x.lineTo(cx, cy);
+      else x.moveTo(cx, cy);
+    });
+    x.closePath();
+    x.fill();
+    const blur = (softness(a) * 1000) / b.cell / 2;
+    o.save();
+    if (blur > 0.5) o.filter = `blur(${blur.toFixed(1)}px)`;
+    // What lies under is taken away first, so that a later area replaces an earlier one instead of mixing with it.
+    o.globalCompositeOperation = "destination-out";
+    o.drawImage(one, 0, 0);
+    o.globalCompositeOperation = "source-over";
+    o.globalAlpha = a.kind === "allied" ? 0.55 : 1;
+    o.drawImage(one, 0, 0);
+    o.restore();
+  }
+  // Land only: the stage's sea flag cuts the fill at the coast.
+  const land = make();
+  const lx = land.getContext("2d")!;
+  const im = lx.createImageData(w, h);
+  for (let i = 0; i < w * h; i++) im.data[4 * i + 3] = relief[4 * i + 2]! & 4 ? 0 : 255;
+  lx.putImageData(im, 0, 0);
+  o.globalCompositeOperation = "destination-in";
+  o.drawImage(land, 0, 0);
+  return { canvas: out, west: b.west, north: b.north, mpp: b.cell };
+}
+
+/** Sets the year whose realms the picture shows (null: none). The sheet is painted once per year. */
+export function setRealms(p: Painted, stage: Stage & { projection: Projection }, relief: Uint8Array, realms: Realms | null, year: number | null): void {
+  if (!realms || year === null) {
+    p.realms = null;
+    return;
+  }
+  const key = `${year}`;
+  p.realmSheets ??= new Map();
+  if (!p.realmSheets.has(key)) p.realmSheets.set(key, paintRealms(stage, relief, realms, p.theme, year));
+  p.realms = p.realmSheets.get(key)!;
+}
+
+/** Layer `realms`: the side's colour laid on the ground's light and shade, so the relief shows through. */
+function drawRealms(ctx: Ctx, sh: Sheet, P: Proj, view: View, u: number): void {
+  ctx.save();
+  // The side's hue on the ground's own light and shade, then a little of its depth.
+  ctx.globalCompositeOperation = "color";
+  drawSheet(ctx, sh, P, view, u, 0.8);
+  ctx.globalCompositeOperation = "multiply";
+  drawSheet(ctx, sh, P, view, u, 0.3);
+  ctx.restore();
 }
