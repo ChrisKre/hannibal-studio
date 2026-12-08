@@ -205,7 +205,7 @@ test("Painted look: the same second gives the same bytes twice and in two runs; 
   await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&light=day", 120000, site), /fresco has one light/);
 });
 
-test("Painted look: the command's options; woods are the one layer marked invented", async () => {
+test("Painted look: the command's options; land and woods are the layers marked invented", async () => {
   const { FILM_LOOK, lookArgs, lookQuery, LAYER_IDS } = await import("../src/scene/command.ts");
   assert.deepEqual(lookArgs(["stills", "s", "2", "--look", "painted", "--light", "day"]), { look: { look: "painted", light: "day" }, rest: ["stills", "s", "2"] });
   assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"]).look, {});
@@ -241,7 +241,7 @@ test("Painted look: the command's options; woods are the one layer marked invent
   }
   const { LAYERS } = await import("../src/web/painted.ts");
   assert.deepEqual(LAYERS.map((l) => l.id), LAYER_IDS);
-  assert.deepEqual(LAYERS.filter((l) => l.invented).map((l) => l.id), ["woods"]);
+  assert.deepEqual(LAYERS.filter((l) => l.invented).map((l) => l.id), ["land", "woods"]);
   const { HANNIBAL, RUNGS } = await import("../src/web/theme.ts");
   assert.equal(HANNIBAL.light, "evening");
   for (const r of RUNGS) assert.ok(HANNIBAL.lights[r].sun[0] < 0, `${r}: the sun stands in the west`);

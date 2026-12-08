@@ -24,7 +24,7 @@ The rest of this page is the house style and the **Hannibal theme**.
 
 ## Layer order
 
-Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
+Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, land (close and middle pictures only, [below](#hatched-land)), rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
 
 ## Light
 
@@ -132,6 +132,22 @@ Decided: one material for all of them, between parchment and papyrus (lighter th
 ## Effects
 
 The owner liked every effect in the catalogue of the [design page](design/painted-look-and-effects.md#effects). Which a video uses, how long each may last and what a picture may show beyond its fact are open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). Two rules stand already: every beat names something visible that happens, and an effect is a claim that needs its fact or a mark.
+
+## Hatched land
+
+Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In close and middle pictures the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).
+
+| Picture width (16:9) | What shows |
+|---|---|
+| Up to 12 km (close, middle) | All of it |
+| 12 to 25 km | The hatching fades out |
+| 25 to 40 km | Patches, mottle, tracks, wood floor and the fine woods fade into the plain ground and wide woods |
+| Wider than 40 km | The plain painted ground, as before |
+
+The widths go by metres per unit, so 1080p and 4K look the same. Values: `theme.land` in `src/web/theme.ts`; code: `src/web/land.ts`.
+
+![Hatched land, 5 km picture](style/land-close.jpg)
+![Hatched land, 18 km picture: the hatching fading](style/land-middle.jpg)
 
 ## Realms on the campaign map
 
