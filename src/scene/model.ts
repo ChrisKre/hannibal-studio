@@ -209,6 +209,19 @@ export interface Volley {
   facts?: string[];
   assume?: string;
 }
+/**
+ * A highlight (storyboard v7): a glow that runs along a line of places (a river as drawn, a road) from its first place
+ * to its last over `seconds`, breathes while the voice names it, and fades by `to`. A gesture that points: it claims no
+ * more than the line it follows, which says `why` it runs where it does.
+ */
+export interface Highlight {
+  points: Pos[];
+  from: string;
+  to: string;
+  /** Seconds to run its length; 3 unless said. */
+  seconds?: number;
+  why: string;
+}
 export interface SnowKey extends Change {
   strength: number;
 }
@@ -295,6 +308,7 @@ export interface SceneFile {
   arrows?: Arrow[];
   fights?: Fight[];
   volleys?: Volley[];
+  highlights?: Highlight[];
   realms?: RealmKey[];
   grows?: Grow[];
   spotlights?: Spotlight[];
@@ -423,7 +437,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], realms: [], grows: [], spotlights: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -485,6 +499,11 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     for (const d of x.dies ?? []) if (!Number.isInteger(d) || d < 0 || d >= n) throw new Error(`fight "${x.from}": no mark ${d} in ${x.loser} (${n} marks)`);
     if (!x.facts?.length && !x.assume) throw new Error(`fight "${x.from}": name the facts for the fight, or say in "assume" why it is shown`);
   }
+  for (const x of file.highlights) {
+    if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
+    if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
+    if (!x.why?.trim()) throw new Error(`highlight "${x.from}": say why the line runs where it does`);
+  }
   for (const x of file.volleys) {
     timeOf(x.at, beats);
     group(x.shooters, `volley "${x.at}"`);
@@ -501,6 +520,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   for (const x of [...file.flashes, ...file.smoke]) at(x.on);
   for (const x of file.arrows) [at(x.from), at(x.to)];
   for (const x of file.volleys) if (x.on) at(x.on);
+  for (const x of file.highlights) x.points.forEach(at);
   for (const x of file.texts) if (x.on) at(x.on);
   for (const x of file.moods) if (x.on) at(x.on);
   for (const p of file.near) at(p);
@@ -551,6 +571,8 @@ export interface Moment {
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
   arrows: { from: Pair; to: Pair; grow: number }[];
+  /** Highlights: the line in stage metres, how far it has run (0 to 1) and how strongly it shows. */
+  highlights: { points: Pair[]; grow: number; alpha: number }[];
   /** Arrows of volleys: from where, to where, how far through the flight (0 to 1), and after it how long stuck. */
   shots: { from: Pair; to: Pair; u: number; stuck: number; seed: number }[];
   /** The realms shown, and how far faded in; null without. */
@@ -746,6 +768,12 @@ export function momentOf(s: Scene, t: number): Moment {
 
   fightMarks(s, t, marks);
   const shots = volleyShots(s, t);
+  const highlights = f.highlights
+    .map((x) => {
+      const [a, b] = [at(x.from), at(x.to)];
+      return { points: x.points.map((p) => place(s.route, p, s.named)), grow: ease((t - a) / (x.seconds ?? 3)), alpha: Math.min(ease((t - a) / 0.4), ease((b - t) / 0.8)) };
+    })
+    .filter((x) => x.alpha > 0.001);
 
   const flashes = f.flashes
     .map((x) => ({ x, age: (t - at(x.at)) / (x.seconds ?? FLASH) }))
@@ -797,7 +825,7 @@ export function momentOf(s: Scene, t: number): Moment {
     if (k > 0.001 && (!spot || k > spot.strength)) spot = { on: x.on, strength: k };
   }
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, realms, grows, spot };
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

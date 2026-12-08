@@ -66,3 +66,14 @@ test("Volley: arrows fly from the shooters to the target, then stick", () => {
   assert.ok(stuck.every((a) => a.u === 1 && a.stuck > 0));
   assert.equal(momentOf(s, 1 + FIGHT.launch + FIGHT.flight + FIGHT.stuck + 0.1).shots.length, 0);
 });
+
+test("Highlight: runs along its line, breathes, fades by its end; needs a why", () => {
+  const hl = { points: [[0, 0], [1000, 0], [2000, 500]] as [number, number][], from: "eins +1", to: "eins.end", seconds: 2, why: "test" };
+  const s = resolve(scene({ fights: [], highlights: [hl] }), script, null);
+  assert.equal(momentOf(s, 0.5).highlights.length, 0);
+  const half = momentOf(s, 2).highlights[0]!;
+  assert.ok(half.grow > 0 && half.grow < 1);
+  assert.equal(momentOf(s, 4).highlights[0]!.grow, 1);
+  assert.equal(momentOf(s, 6.6).highlights.length, 0);
+  assert.throws(() => resolve(scene({ fights: [], highlights: [{ ...hl, why: "" }] }), script, null), /why/);
+});

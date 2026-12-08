@@ -221,7 +221,14 @@ export function counter(ctx: Ctx, x: number, y: number, s: number, side: Side, k
   ctx.translate(x, y);
   ctx.rotate(o.turn ?? 0);
   if (style === "wood-face") {
-    // No rim (#220): the block is the side's colour all over, the wood's grain showing through the paint.
+    // No wood rim (#220): the block is the side's colour all over, the wood's grain showing through the paint. A thin
+    // cream border round the block (storyboard v7) keeps it apart from busy land; the face keeps its empire's colour.
+    ctx.save();
+    ctx.shadowColor = "rgba(0, 0, 0, 0.5)";
+    ctx.shadowBlur = s * 0.15;
+    ctx.fillStyle = "#efe2bf";
+    ctx.fillRect(-h - s * 0.09, -h - s * 0.09, s * 1.18, s * 1.18);
+    ctx.restore();
     ctx.save();
     ctx.shadowColor = "rgba(30, 16, 10, 0.55)";
     ctx.shadowBlur = s * 0.22;

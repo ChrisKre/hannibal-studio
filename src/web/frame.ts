@@ -607,6 +607,9 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     }
   }
 
+  // Highlights: a warm glow runs along the line, then breathes while the voice names it.
+  for (const hl of m.highlights ?? []) drawHighlight(ctx, hl.points.map(([x, y]) => [P.x(x), P.y(y)] as [number, number]), hl.grow, hl.alpha, m.t, u);
+
   // Volleys: each arrow arcs through the air, its shadow on the ground below it, and stays stuck a moment.
   for (const sh of m.shots ?? []) drawShot(ctx, P.x(sh.from[0]), P.y(sh.from[1]), P.x(sh.to[0]), P.y(sh.to[1]), sh.u, sh.stuck, sh.seed, u);
 
@@ -720,6 +723,39 @@ export function drawShot(ctx: CanvasRenderingContext2D, x0: number, y0: number, 
       ctx.lineTo(x1 + Math.cos(g) * l, y1 + Math.sin(g) * l - l * 0.7);
       ctx.stroke();
     }
+  }
+  ctx.restore();
+}
+
+/** A highlight along a line in picture units: drawn up to `grow` of its length, a soft wide glow under a bright core. */
+export function drawHighlight(ctx: CanvasRenderingContext2D, pts: [number, number][], grow: number, alpha: number, t: number, u: number): void {
+  if (pts.length < 2 || grow <= 0 || alpha <= 0) return;
+  const lens = [0];
+  for (let i = 1; i < pts.length; i++) lens.push(lens[i - 1]! + Math.hypot(pts[i]![0] - pts[i - 1]![0], pts[i]![1] - pts[i - 1]![1]));
+  const end = lens[lens.length - 1]! * Math.min(1, grow);
+  const path = () => {
+    ctx.beginPath();
+    ctx.moveTo(pts[0]![0], pts[0]![1]);
+    for (let i = 1; i < pts.length; i++) {
+      if (lens[i]! <= end) { ctx.lineTo(pts[i]![0], pts[i]![1]); continue; }
+      const f = (end - lens[i - 1]!) / (lens[i]! - lens[i - 1]! || 1);
+      ctx.lineTo(pts[i - 1]![0] + (pts[i]![0] - pts[i - 1]![0]) * f, pts[i - 1]![1] + (pts[i]![1] - pts[i - 1]![1]) * f);
+      break;
+    }
+  };
+  // Once it has run its length it breathes slowly, about every two seconds.
+  const breathe = grow >= 1 ? 0.8 + 0.2 * Math.sin(t * 3.1) : 1;
+  ctx.save();
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.globalCompositeOperation = "screen";
+  for (const [w, a, blur] of [[20, 0.22, 16], [9, 0.3, 6], [3, 0.55, 2]] as const) {
+    ctx.strokeStyle = `rgba(240, 190, 90, ${(a * alpha * breathe).toFixed(3)})`;
+    ctx.lineWidth = w * u;
+    ctx.shadowColor = `rgba(255, 210, 120, ${(0.8 * alpha).toFixed(3)})`;
+    ctx.shadowBlur = blur * u;
+    path();
+    ctx.stroke();
   }
   ctx.restore();
 }

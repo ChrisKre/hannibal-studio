@@ -141,6 +141,14 @@ The owner liked every effect in the catalogue of the [design page](design/painte
 - **Distance:** a volley of arrows (a few drawn for many) arcs high from the shooters onto their target, each with its shadow on the ground below it, and stays stuck slanting in the ground for 2.5 s.
 - Canvases: `npm run elements -- canvas fight volley`.
 
+### Counters on busy land (storyboard v7, proposal)
+
+On the hatched land (PR 240) the dark green counters sank into green patches. Every `wood-face` counter now sits on a thin cream border (`#efe2bf`, 9 % of the face each side) with a soft shadow; the face keeps its empire's colour. Option A of three shown to the owner (B a dark shadow pool, C a pale clearing in the land); until the owner picks, A stands as a proposal.
+
+### Highlights (storyboard v7)
+
+A warm gold glow (three strokes: wide and faint, middle, thin core) runs along a line in its seconds, then breathes about every two seconds; for naming a river or a road while the voice does.
+
 ## Realms on the campaign map
 
 Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#211](https://github.com/ChrisKre/hannibal-studio/issues/211)): **Gilded**. Ruled ground is a raised plate in the side's colour, laid on the ground's light and shade, with a soft drop shadow, a darker band inside the edge and a gold edge (#e0b956 to #f0c95e). The land border is solid where a fact fixes it, dashed for a reading, dotted where disputed. Allies are hatched in a lighter shade of the patron's colour. Realm names are gold Cinzel set into the plate. Under the plates: antique evening light, a teal sea, relief about twice the film's, woods as they are.

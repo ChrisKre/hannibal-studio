@@ -2,7 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang",
   "episode": "ueber-die-alpen",
-  "version": 6,
+  "version": 7,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -36,6 +36,11 @@
     {
       "version": 6,
       "what": "The hatched land of the Map lane (PR 240, the owner's variant C): on every card closer than about 40 km the ground shows patches of differing tint hatched in their own direction, mottle, tufts, dirt tracks and dense woods; full below 12 km, gone by 40 km (so der-fluss, hanno and rauch, at 40-110 km, look as before). Nothing else changed.",
+      "answers": []
+    },
+    {
+      "version": 7,
+      "what": "The owner said yes to all four proposals of v6: a thin cream border round every counter so the dark green ones stand out on the hatched land (option A of three, shown on the card; the face keeps its empire's colour); the Rhône glows along its course in der-fluss while the voice says it flows in one stream (new scene field highlights); rauch comes closer (26 km) so the night march shows the land; hanno stays at 52 km, because Hanno's crossing lies about 30 km north of the army and a closer picture loses him. The longer fight in von-hinten waits for one or two more sentences from the Script lane.",
       "answers": []
     }
   ],
@@ -135,7 +140,9 @@
         "hour": "arrival, hour unknown",
         "sure": "assumed"
       },
-      "effects": [],
+      "effects": [
+        "highlight: the Rhône glows along its course"
+      ],
       "words": [
         "Caption: 'gerechnet: etwa 4 Tagesmärsche vom Meer'",
         "Label at the place: 'Übergang · gerechnet, kein Ort überliefert'"
@@ -163,7 +170,7 @@
           "why": "Today's river drawn from today's heights: below Arles the delta is not the river of 218 BC"
         }
       ],
-      "changed_in": 6,
+      "changed_in": 7,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 2.6,
@@ -297,7 +304,7 @@
           "why": "Today's coast and the drawn river's end; the Massaliote mouth of 218 BC is not drawn"
         }
       ],
-      "changed_in": 6,
+      "changed_in": 7,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 15.2,
@@ -390,7 +397,7 @@
           "why": "How fast they came is not told; the waves only show 'more and more'"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "das-andere-ufer",
@@ -491,7 +498,7 @@
           "why": "A line needs more than one sign; three is the counter rule's maximum for one body"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "die-frage",
@@ -583,7 +590,7 @@
           "why": "A question, without a fact (script)"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "hanno",
@@ -592,7 +599,7 @@
       "still": 66,
       "camera": {
         "start": "The crossing, 16 km",
-        "end": "The river up to Hanno's crossing, 52 km (wide enough for Hanno and the Gauls)",
+        "end": "Crossing to Hanno's crossing, 52 km",
         "why": "Follow: the camera pulls back with Hanno's column going north"
       },
       "happens": "Night falls. Hanno's counter leaves the army and march north along the west bank; camp and Gallic line stay.",
@@ -687,7 +694,7 @@
           "why": "No fact gives his road; drawn along the river"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "die-insel",
@@ -793,7 +800,7 @@
           "why": "Not drawn: today's river says nothing of the islands of 218 BC"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "rauch",
@@ -802,7 +809,7 @@
       "still": 91,
       "camera": {
         "start": "Hanno's crossing, 20 km",
-        "end": "Both banks between the two crossings, 40 km",
+        "end": "Hanno's men on the far bank and the smoke, 26 km",
         "why": "Follow Hanno south behind the Gallic line, then reveal the smoke above it"
       },
       "happens": "Night again, toward morning. Hanno's counter marches south on the east bank, smoke rises from it; at the crossing the army counter moves down to the boats and the larger boats appear upstream.",
@@ -939,7 +946,7 @@
           "why": "Livy: from a high place; no fact places it. Drawn above Hanno's column"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "ueberfahrt",
@@ -1106,7 +1113,7 @@
           "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
         }
       ],
-      "changed_in": 6,
+      "changed_in": 7,
       "also": {
         "scene": "rhone-uebergang-nah",
         "still": 108,
@@ -1285,7 +1292,7 @@
           "why": "A picture of the rout; the sources give no losses"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "drueben",
@@ -1404,7 +1411,7 @@
           "why": "How many trips is not told; one back and forth stands for 'in a short time' (Polybius) or 'at leisure' (Livy)"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     },
     {
       "id": "die-elefanten",
@@ -1505,7 +1512,7 @@
           "why": "Props, not a number: the voice says thirty-seven"
         }
       ],
-      "changed_in": 6
+      "changed_in": 7
     }
   ]
 }
