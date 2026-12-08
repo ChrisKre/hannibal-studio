@@ -53,6 +53,17 @@ test("Perseus TEI: book, chapter and section in any attribute order; notes and e
   assert.equal(perseusTei(TEI, 4, 1, 9).size, 0);
 });
 
+test("Perseus TEI: book 0 reads a work without books, and is refused where the file has books", () => {
+  const flat = `<text><body><div type="translation">
+ <div n="2" type="textpart" subtype="chapter"><div type="textpart" subtype="section" n="5"><p>Fictus sailed.</p></div><div type="textpart" subtype="section" n="6"><p>He landed.</p></div></div>
+ <div n="3" type="textpart" subtype="chapter"><div type="textpart" subtype="section" n="7"><p>Nothing else.</p></div></div>
+</div></body></text>`;
+  const c = perseusTei(flat, 0, 2, 3);
+  assert.equal(c.get(2), "[5] Fictus sailed. [6] He landed.\n");
+  assert.equal(c.get(3), "[7] Nothing else.\n");
+  assert.equal(perseusTei(TEI, 0, 7, 8).size, 0);
+});
+
 test("a free document is rebuilt from its recorded download, and a changed download is refused", async () => {
   const root = mkdtempSync(join(tmpdir(), "hannibal-lib-"));
   made.push(root);

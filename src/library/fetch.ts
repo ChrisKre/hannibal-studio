@@ -11,6 +11,7 @@ export interface Download {
   url: string;
   sha256?: string;
   format: "lacuscurtius" | "perseus-tei";
+  /** The book of `chapters`; 0 for a work without books (Appian's Iberica), whose passages are named by chapter alone. */
   book: number;
   chapters: [number, number];
   /** More stretches of the same download, each a book and a range of its chapters (#107: Polybius 3, 7–11, 14–15). */
@@ -37,6 +38,9 @@ export function extract(d: Download, body: string, book = d.book, chapters = d.c
   const [from, to] = chapters;
   return d.format === "lacuscurtius" ? lacusCurtius(body, from, to) : perseusTei(body, book, from, to);
 }
+
+/** A passage is named book.chapter, or chapter alone in a work without books (book 0). */
+const passageId = (book: number, chapter: number): string => (book === 0 ? `${chapter}` : `${book}.${chapter}`);
 
 /** Every stretch a download names: its first book and range, then any `more`. */
 const stretches = (d: Download): { book: number; chapters: [number, number] }[] => [{ book: d.book, chapters: d.chapters }, ...(d.more ?? [])];
@@ -66,11 +70,11 @@ export async function rebuild(root: string, doc: string, opts: { offline?: boole
     const chapters = extract(d, text, book, [from, to]);
     const missing = Array.from({ length: to - from + 1 }, (_, i) => from + i).filter((n) => !chapters.get(n)?.trim());
     if (missing.length) throw new Error(`${doc}: chapters ${missing.map((n) => (d.more?.length ? `${book}.${n}` : n)).join(", ")} were not found in the download`);
-    for (const [n, t] of chapters) passages.set(`${book}.${n}`, t);
+    for (const [n, t] of chapters) passages.set(passageId(book, n), t);
   }
   // Passages are only ever what the download gives: old ones that it no longer gives are removed.
   for (const f of readdirSync(dir)) if (f.endsWith(".txt")) rmSync(join(dir, f));
   for (const [id, t] of passages) writeFileSync(join(dir, `${id}.txt`), t);
-  const said = stretches(d).map(({ book, chapters: [from, to] }) => `${book}.${from}–${book}.${to}`).join(", ");
+  const said = stretches(d).map(({ book, chapters: [from, to] }) => `${passageId(book, from)}–${passageId(book, to)}`).join(", ");
   return `${doc}: ${passages.size} passages, ${said}${d.sha256 ? "" : `\n  record in meta.json: "sha256": "${hash}"`}`;
 }

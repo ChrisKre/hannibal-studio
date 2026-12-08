@@ -1,0 +1,23 @@
+{
+  "author": "Appian",
+  "title": "Roman History: The Wars in Spain (Iberica)",
+  "translator": "Horace White",
+  "edition": "Macmillan, New York, 1899 (The Foreign Wars). Perseus Digital Library, canonical-greekLit tlg0551.tlg007.perseus-eng2",
+  "language": "en",
+  "licence": "Public domain: published 1899, Horace White died in 1916 (Wikidata), more than 70 years ago. Perseus encoding: CC BY-SA 4.0. Credit the Perseus Digital Library with a link to https://www.perseus.tufts.edu/ and to the GitHub source file.",
+  "url": "https://www.perseus.tufts.edu/",
+  "download": {
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/8375d5b7f542fd28790d05895c380d9c2620ca9d/data/tlg0551/tlg007/tlg0551.tlg007.perseus-eng2.xml",
+    "format": "perseus-tei",
+    "book": 0,
+    "chapters": [
+      1,
+      16
+    ],
+    "sha256": "d0f0c9bf904790ebb6de9ff712928ee7063177c289065c31820ab2c0429befda"
+  },
+  "notes": [
+    "Added on 8 Dec 2026 (#201 follow-up): Appian's connected account of Spain, Italy and Africa in the war. A work without books (book 0): passages are Perseus's chapters, named by number; Appian is cited by the running section numbers marked [n] inside them.",
+    "The appendix in Perseus's English file is left out."
+  ]
+}
