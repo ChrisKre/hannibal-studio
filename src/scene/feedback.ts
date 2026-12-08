@@ -236,6 +236,6 @@ export function storyboardCommand(root: string, args: string[], pageUrl: string)
     console.log(note(b, e.number ? `Episode ${e.number}, ${e.title}` : b.episode, pageUrl));
     return 0;
   }
-  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF");
+  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | series STORE.json");
   return 1;
 }
