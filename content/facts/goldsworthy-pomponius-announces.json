@@ -1,5 +1,5 @@
 {
-  "claim": "Goldsworthy names the official who announced the defeat at Trasimene from the Speaker's platform in the Forum as the urban praetor Marcus Pomponius",
+  "claim": "Goldsworthy says that after Flaminius' defeat, as rumours spread and the first survivors reached Rome, the urban praetor Marcus Pomponius announced from the Speaker's platform in the Forum that the Romans had been defeated in a great battle",
   "kind": "person",
   "sources": [
     {
@@ -7,10 +7,10 @@
     }
   ],
   "when": "217 BC",
-  "hook": "One sentence from the speaker's platform told Rome the news",
+  "hook": "Rumours were already running when a praetor climbed onto the platform and said it in one sentence: defeated in a great battle",
   "status": "compared",
   "disputed_by": [],
   "compared": {
-    "hash": "ae09f19f7a8da5438cd0560b914d23bf43a13a0de2a755e66c1dfe17d82b055c"
+    "hash": "c50d8e1e74be5f18b41205eeef8ecf338583ab8aba3df39075991f292583a86a"
   }
 }

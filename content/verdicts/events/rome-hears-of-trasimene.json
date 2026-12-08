@@ -1,8 +1,8 @@
 {
   "event": "rome-hears-of-trasimene",
-  "hash": "dd608ed78b50cf8d20acc5e7a0c1a131a758610e88b28415f55614c9d4a66301",
+  "hash": "904d6cd8b1537a8e16cb439d81dcc47d9cf94399d8bf6b3f179d2427849fbfa3",
   "verdict": "supported",
-  "reason": "Shuckburgh 3.85: 'When the news of this disaster reached Rome' the praetor spoke from the Rostra, which puts it in Rome. The guessed year 217 is not contradicted.",
+  "reason": "Polybius 3.85 places it at Rome: 'When the news of this disaster reached Rome ... the Praetor, therefore, from the Rostra said, We have been beaten in a great battle'. The year 217 is marked guessed, and nothing in 3.85, 3.86 or p190 goes against it (p190 only says the defeat came six months after Trebia).",
   "by": "fact-verifier",
   "date": "2026-12-08"
 }
