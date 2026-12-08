@@ -170,7 +170,7 @@ A page beside the Storyboard tab on the Episode pages, built from the catalogue 
 
 - **Overview**: one row per element: id, family, status, version, which episodes and beats use it, the file and function that draw it, open comments.
 - **Canvas** per element: the element drawn on a neutral patch of the painted map, at three zooms (campaign, stage, close), on each side it may have, at the ends of its parameter ranges, and each verb as a short loop (a boat crossing, a counter routing). Same renderer as the film, so what is approved is what the film shows.
-- **Feedback** on the canvas: the #158 boxes that fit an element (keep, off-style, unclear, too small or big, render bug), must or suggestion, free text, a reference image link.
+- **Feedback** on the canvas: the same boxes, rounds and replies as the storyboard cards (`src/scene/feedback.ts`, PR 181: a comment's optional `element`, `t: [from, to]`, must or suggestion, "Send to the designer"), so the owner learns one way of commenting; on a canvas `element` is the element id, on a card the cast entry id.
 - **History**: each version's stills side by side, with what changed and which comment it answers.
 
 ### Release: proposal, draft, approved
