@@ -134,3 +134,29 @@ test("Release: only the owner writes releases; the guard refuses edits and comma
   assert.match(refuseCommand(["echo {} >", "content/releases/boat.json"].join(" "))!, /belongs to the owner/);
   assert.equal(refuseCommand("npm run elements -- canvas boat"), undefined);
 });
+
+test("Placement in words: anchors and relations resolve on invented ground; the ground says what stands wrong", async () => {
+  const { groundProblems, resolvePlacement } = await import("../src/scene/placement.ts");
+  // A straight river flowing south along x = 0, 200 m wide, drawn from the sea (y = 0) 20 km north.
+  const g = {
+    named: { crossing: [30, 5000] as [number, number] },
+    stem: Array.from({ length: 21 }, (_, i) => ({ x: 0, y: i * 1000, from: i * 1000 })),
+    water: (x: number, y: number) => Math.abs(x) < 100 && y >= 0,
+    cell: 20,
+  };
+  const east = resolvePlacement(g, { at: "crossing", side: "east-bank", inland_m: 300 });
+  assert.ok(Math.abs(east.points[0]![0] - 400) <= 10 && east.points[0]![1] === 5000, `east bank: ${east.points[0]}`);
+  assert.ok(resolvePlacement(g, { at: "crossing", side: "west-bank" }).points[0]![0] < -350);
+  assert.deepEqual(resolvePlacement(g, { at: "river:12", side: "on-water" }).points, [[0, 12000]]);
+  const up = resolvePlacement(g, { at: "crossing", side: "on-water", up_km: 2, line: { n: 3, along: "river", spacing_m: 100 } });
+  assert.deepEqual(up.points, [[0, 6900], [0, 7000], [0, 7100]]);
+  assert.match(up.steps.join("; "), /2 km upstream; on the water; a line of 3, 100 m apart, along the river/);
+  assert.deepEqual(resolvePlacement(g, { at: "crossing", shift: { m: [50, -50], why: "clear of the label" } }).points, [[80, 4950]]);
+  assert.throws(() => resolvePlacement(g, { at: "crossing", shift: { m: [50, 0], why: "" } }), /needs a reason/);
+  assert.throws(() => resolvePlacement(g, { at: "ford" }), /no anchor "ford"/);
+  assert.throws(() => resolvePlacement(g, { at: "river:25" }), /20.0 km long; 25.0 km lies beyond it/);
+  // A boat on land and a counter in the water are named; a counter that crosses may stand on the water.
+  assert.deepEqual(groundProblems(g, "boat", [[0, 3000], [500, 3000]]), ["point 2 (500, 3000) is on land, but a boat floats"]);
+  assert.equal(groundProblems(g, "counter.foot", [[0, 3000]]).length, 1);
+  assert.equal(groundProblems(g, "counter.foot", [[0, 3000]], ["cross"]).length, 0);
+});
