@@ -84,6 +84,8 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .prev summary{font-size:13px;color:var(--mute);cursor:pointer;padding:4px 14px}
 .also{margin:6px 0 0}.also img{width:100%;display:block}.also figcaption{padding:4px 14px}
 .round{background:var(--card);border:1px solid var(--acc);border-radius:10px;padding:10px 16px;margin-top:12px;font-size:14px}
+.fc{display:inline-block;font-size:12px;padding:0 6px;border-radius:8px;border:1px solid var(--line);color:var(--mute);margin:1px 2px 1px 0;cursor:help}.fc.ok{border-color:var(--ok);color:var(--ok)}.fc.bad{border-color:var(--bad);color:var(--bad)}
+.wide{overflow-x:auto;margin-bottom:8px}table.arcs{font-size:13px;min-width:720px}table.arcs th small{display:block;font-weight:400;font-size:11px}table.arcs td.on{background:light-dark(#f3e9f5,#2a2233)}table.arcs tbody th{color:var(--ink);min-width:150px}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
 </style>
@@ -103,7 +105,7 @@ const stamp = (iso) => iso ? new Date(iso).toLocaleString([], { dateStyle: "medi
 const st = (t) => { document.getElementById("st").textContent = t; };
 let data = null, db = null, cur = "", open = null;
 /** "#ID" or "#ID/storyboard": the episode and its tab. */
-const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : "script"; focus = id === "elements" && t ? t : null; };
+const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : t === "series" ? "plan" : "script"; focus = (id === "elements" || id === "series") && t ? t : null; };
 let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
@@ -117,19 +119,21 @@ function pill(f) {
   const cls = f.status === "checked" || f.status === "verified" ? f.status : /verifier|missing/.test(f.status) ? "bad" : "";
   return `<span class="pill ${cls}">${esc(f.status)}</span>`;
 }
-function comments(id, on) {
+function comments(id, on, word) {
   const n = mine(id), m = made[id] || {};
   const list = n.comments.filter((c) => c.on === on).map((c) => {
     const i = m.comments && m.comments[c.id];
-    return `<div class="cm">${esc(c.text)}<div class="when">${esc(stamp(c.at))}${i && i.issue ? ` · became <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>` : " · not yet an issue"}</div></div>`;
+    const r = id === "series" ? showrunnerReply(c.id) : null;
+    const issue = i && i.issue ? ` · ${r ? "in" : "became"} <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>` : id === "series" && on !== "series" ? " · goes to the showrunner with the next run" : " · not yet an issue";
+    return `<div class="cm">${esc(c.text)}<div class="when">${esc(stamp(c.at))}${issue}${r ? " · " + r : ""}${unsaved(id, c)}</div></div>`;
   }).join("");
-  const box = open === on ? `<textarea data-c="${esc(on)}" placeholder="Your comment: what should change, or what is wrong"></textarea><button class="small" data-save="${esc(on)}">Save comment</button> <button class="small" data-cancel>Cancel</button>`
-    : `<button class="small" data-open="${esc(on)}">Comment</button>`;
+  const box = open === on ? `<textarea data-c="${esc(on)}" placeholder="Your comment: what should change, or what is wrong"></textarea><button class="small" data-save="${esc(on)}" data-page="${esc(id)}">Save comment</button> <button class="small" data-cancel>Cancel</button>`
+    : `<button class="small" data-open="${esc(on)}">${esc(word || "Comment")}</button>`;
   return list + box;
 }
 function tick(id, on, label) {
   const t = mine(id).ticks[on];
-  return `<label class="tick"><input type="checkbox" data-t="${esc(on)}" ${t && t.ok ? "checked" : ""}> ${esc(label)}</label>`;
+  return `<label class="tick"><input type="checkbox" data-t="${esc(on)}" data-page="${esc(id)}" ${t && t.ok ? "checked" : ""}> ${esc(label)}</label>`;
 }
 function fact(id, fid, says) {
   const f = data.facts[fid];
@@ -152,8 +156,90 @@ function overview() {
     <td>${esc(e.setsUp.filter((s) => !s.paidBy.length).map((s) => s.thread).join(", "))}</td></tr>`).join("");
   return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
     <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
+    ${data.series ? `<h3>Series plan</h3><p><a href="#series">The showrunner's plan for the whole war</a>: ${data.series.arcs.length} arcs, ${data.series.introductions.length} introductions, ${Object.keys(data.series.episodes).length} episodes planned${data.series.openSetups.length ? `, ${data.series.openSetups.length} setups nothing pays off yet` : ""}. Comment on it there; the showrunner answers.</p>` : ""}
     ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show, each on its own canvas</a>: ${data.elements.length} elements, ${data.elements.filter((x) => x.status === "approved").length} approved.</p>` : ""}
     <h3>About the whole series</h3>${comments("series", "series")}`;
+}
+
+// ---- The series plan (#233): the showrunner's plan, the owner's comments to him and his answers ----------------------
+const KIND = { "cold-open": "Cold open", title: "Title card", "series-opening": "Series opening", recap: "Recap", introduction: "Introduction", setup: "Setup", callback: "Callback", flashback: "Flashback", meanwhile: "Meanwhile", cliffhanger: "Cliffhanger" };
+const kindName = (k) => KIND[k] || k;
+const epName = (id) => { const e = ep(id); return e ? `${e.number}. ${e.title}` : id; };
+const epLink = (id, t) => ep(id) ? `<a href="#${esc(id)}${t ? "/" + t : ""}">${esc(epName(id))}</a>` : `<span class="err">${esc(id)} (no such episode)</span>`;
+/** The showrunner's answer to a comment, from the plan's `replies`. */
+function showrunnerReply(cid) {
+  const r = data.series && data.series.replies.find((x) => x.comment === cid);
+  if (!r) return "";
+  return `<span class="state ${esc(r.state)}">${r.state === "answered" ? "answered by the showrunner" + (r.changed_in ? " in " + esc(r.changed_in) : "") : r.state === "declined" ? "declined by the showrunner" : "still open for the showrunner"}</span>${r.why ? ": " + esc(r.why) : ""}`;
+}
+/** The facts a plan entry rests on, short: the id, its status, the claim on hover. */
+function factChips(ids) {
+  return (ids || []).map((fid) => {
+    const f = data.facts[fid];
+    const cls = !f ? "bad" : f.status === "checked" || f.status === "verified" ? "ok" : /verifier|missing/.test(f.status) ? "bad" : "";
+    return `<span class="fc ${cls}" title="${esc(f ? f.claim + " (" + f.status + ")" : "no such fact")}">${esc(fid)}</span>`;
+  }).join(" ");
+}
+const gapLine = (g) => g ? `<div class="miss">Gap: ${esc(g)}</div>` : "";
+const blockMin = (b) => b.minutes !== undefined ? `${Number(b.minutes)} min` : b.part ? "inside a part" : "";
+
+function seriesPage() {
+  const S = data.series;
+  document.getElementById("where").textContent = "Series plan";
+  const cols = S.order;
+  const head = `<a class="back" href="#">← Series overview</a><h1>The series plan</h1>
+    <p class="lead">The showrunner's plan for the war as one story${S.run ? `, run <b>${esc(S.run)}</b>` : ""}${S.date ? ` of ${esc(S.date)}` : ""}: arcs that run across episodes, who is introduced where, setups and what pays them off, ideas not yet placed. ${esc(S.note || "")}</p>
+    <p class="meta">Comment on any arc, block or idea, or tick <b>Agree</b>. The next morning's run hands your comments to the showrunner as one issue; his answer shows under each comment once his next run is merged.</p>
+    <p class="meta">Jump to: <a href="#series/arcs">Arcs</a> · <a href="#series/intros">Introductions</a> · <a href="#series/setups">Open setups</a> · <a href="#series/ideas">Ideas</a> · <a href="#series/research">Research it needs</a> · <a href="#series/episodes">Episode by episode</a></p>
+    ${S.unknown.length ? `<p class="err">The plan names episodes that have no file: ${S.unknown.map(esc).join(", ")}.</p>` : ""}`;
+  const grid = `<div class="wide"><table class="arcs"><thead><tr><th>Arc</th>${cols.map((id) => `<th><a href="#${esc(id)}/series">${esc(ep(id).number)}</a><small>${esc(ep(id).title)}</small></th>`).join("")}</tr></thead><tbody>
+    ${S.arcs.map((a) => `<tr><th><a href="#series/arc-${esc(a.id)}">${esc(a.title)}</a></th>${cols.map((id) => { const s = a.steps.find((x) => x.episode === id); return `<td class="${s ? "on" : ""}">${s ? esc(s.what) + (s.gap ? ` <span class="miss">gap</span>` : "") : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const arcs = S.arcs.map((a) => `<section class="part" id="arc-${esc(a.id)}"><header><h2>${esc(a.title)}</h2>${a.thread ? `<span class="meta">thread ${esc(a.thread)}</span>` : ""}${tick("series", "series:" + a.id, "Agree")}</header>
+    ${a.tells ? `<p class="tells">${esc(a.tells)}</p>` : ""}
+    <ul>${a.steps.map((s) => `<li>${epLink(s.episode, "series")}: ${esc(s.what)} ${factChips(s.facts)}${gapLine(s.gap)}</li>`).join("")}</ul>
+    ${comments("series", "series:" + a.id)}</section>`).join("");
+  const intros = S.introductions.length ? `<table class="stack"><thead><tr><th>Episode</th><th>Who</th><th>Kept?</th><th>Rests on</th></tr></thead><tbody>${[...S.introductions].sort((x, y) => (ep(x.episode) ? ep(x.episode).number : 999) - (ep(y.episode) ? ep(y.episode).number : 999)).map((x) => `<tr><td data-l="Episode">${epLink(x.episode, "series")}</td><td data-l="Who">${esc(x.name)}</td><td data-l="Kept?">${x.keep ? "to keep" : "said once"}</td><td data-l="Rests on">${factChips(x.facts)}${gapLine(x.gap)}</td></tr>`).join("")}</tbody></table>` : `<p class="meta">None planned yet.</p>`;
+  const setups = S.openSetups.length ? `<ul>${S.openSetups.map((x) => `<li>${epLink(x.episode, x.from === "plan" ? "series" : "")}: ${esc(x.what)} <span class="meta">(${x.from === "plan" ? "a setup block in the plan, its arc goes no further" : "a thread the outline sets up"})</span></li>`).join("")}</ul>` : `<p class="meta">Every setup is paid off later.</p>`;
+  const ideas = S.ideas.length ? S.ideas.map((x) => `<section class="part" id="idea-${esc(x.id)}"><header><h2>${esc(x.id)}</h2>${x.state ? `<span class="meta">${esc(x.state)}</span>` : ""}${tick("series", "series:idea:" + x.id, "Agree")}</header>
+    <p class="tells">${esc(x.what)}</p>${(x.episodes || []).length ? `<p class="meta">Episodes: ${x.episodes.map((id) => epLink(id, "series")).join(", ")}</p>` : ""}<p>${factChips(x.facts)}</p>
+    ${comments("series", "series:idea:" + x.id)}</section>`).join("") : `<p class="meta">No ideas waiting.</p>`;
+  const research = S.research.length ? `<ul>${S.research.map((x) => `<li><b>${esc(x.ask)}</b>${x.passage ? ` <span class="meta">${esc(x.passage)}</span>` : ""}${(x.for || []).length ? ` · for ${x.for.map((id) => epLink(id, "series")).join(", ")}` : ""}</li>`).join("")}</ul>` : `<p class="meta">Nothing missing.</p>`;
+  const eps = `<table class="stack"><thead><tr><th>Episode</th><th>Blocks</th><th>Frame</th><th>Comments</th></tr></thead><tbody>${cols.filter((id) => S.episodes[id]).map((id) => { const bs = S.episodes[id].blocks; const frame = bs.reduce((n, b) => n + (b.minutes || 0), 0); const n = mine("series").comments.filter((c) => c.on.startsWith("series:" + id + ":")).length;
+    return `<tr class="go" data-go="${esc(id)}/series"><td data-l="Episode">${epLink(id, "series")}</td><td data-l="Blocks">${bs.map((b) => esc(kindName(b.kind))).join(" · ")}</td><td class="n" data-l="Frame">${frame ? esc(Math.round(frame * 100) / 100) + " min" : ""}</td><td class="n" data-l="Comments">${n || ""}</td></tr>`; }).join("")}</tbody></table>`;
+  return head + `<h3 id="arcs">Arcs across the episodes</h3>${grid}${arcs}
+    <h3 id="intros">Who is introduced where</h3><p class="meta">At most three new names an episode that the viewer must keep; the rest are said once.</p>${intros}
+    <h3 id="setups">Setups nothing pays off yet</h3>${setups}
+    <h3 id="ideas">Ideas not yet placed</h3>${ideas}
+    <h3 id="research">What the plan needs from research</h3>${research}
+    <h3 id="episodes">Episode by episode</h3>${eps}`;
+}
+
+/** An episode's part of the plan, on its "Series plan" tab. */
+function planOf(e) {
+  const S = data.series, P = S.episodes[e.id];
+  const intro = S.introductions.filter((x) => x.episode === e.id);
+  const arcs = S.arcs.filter((a) => a.steps.some((s) => s.episode === e.id));
+  const ideas = S.ideas.filter((x) => (x.episodes || []).includes(e.id));
+  const research = S.research.filter((x) => (x.for || []).includes(e.id));
+  const blocks = P ? P.blocks : [];
+  const frame = blocks.reduce((n, b) => n + (b.minutes || 0), 0);
+  const part = (id) => { const p = e.parts.find((x) => x.id === id); return p ? p.title : id; };
+  const body = blocks.map((b) => { const on = "series:" + e.id + ":" + b.id; const arc = b.arc && S.arcs.find((a) => a.id === b.arc);
+    return `<section class="part" id="block-${esc(b.id)}"><header><h2>${esc(kindName(b.kind))}</h2><span class="meta">${esc([blockMin(b), b.part ? (b.new_part ? "new part proposed: " : "in ") + part(b.part) : ""].filter(Boolean).join(" · "))}</span>${tick("series", on, "Agree")}</header>
+      <p class="tells">${esc(b.what)}</p>
+      ${(b.recalls || []).length ? `<p class="meta">Draws on ${b.recalls.map((id) => epLink(id)).join(", ")}</p>` : ""}
+      ${arc ? `<p class="meta">Arc <a href="#series/arc-${esc(arc.id)}">${esc(arc.title)}</a></p>` : ""}
+      ${(b.facts || []).length ? `<p>${factChips(b.facts)}</p>` : ""}${gapLine(b.gap)}
+      ${comments("series", on)}</section>`; }).join("");
+  const side = `<h3>Introduced here</h3>${intro.length ? `<ul>${intro.map((x) => `<li>${esc(x.name)} <span class="meta">${x.keep ? "to keep" : "said once"}</span>${gapLine(x.gap)}</li>`).join("")}</ul>` : `<p class="meta">Nobody new.</p>`}
+    <h3>Arcs through this episode</h3>${arcs.length ? `<ul>${arcs.map((a) => `<li><a href="#series/arc-${esc(a.id)}">${esc(a.title)}</a>: ${esc(a.steps.find((s) => s.episode === e.id).what)}</li>`).join("")}</ul>` : `<p class="meta">None.</p>`}
+    <h3>Threads</h3><p>${esc(e.threads.join(", ") || "none")}</p>
+    ${ideas.length ? `<h3>Ideas that touch it</h3><ul>${ideas.map((x) => `<li><a href="#series/idea-${esc(x.id)}">${esc(x.id)}</a>: ${esc(x.what)}</li>`).join("")}</ul>` : ""}
+    ${research.length ? `<h3>Research it needs</h3><ul>${research.map((x) => `<li>${esc(x.ask)}${x.passage ? ` <span class="meta">${esc(x.passage)}</span>` : ""}</li>`).join("")}</ul>` : ""}
+    <p><a href="#series">The whole series plan →</a></p>`;
+  const lead = P ? `<p class="meta">The showrunner's blocks for this episode, in the order they play${S.run ? ` (run ${esc(S.run)})` : ""}. Frame blocks: ${esc(Math.round(frame * 100) / 100)} min of the episode. Comment or tick Agree on any block: it reaches the showrunner the next morning, and his answer shows under your comment.</p>`
+    : `<p class="meta">The showrunner has not planned this episode yet.</p>`;
+  return `<div class="grid"><div>${lead}${body}</div><aside>${side}</aside></div>`;
 }
 
 /** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
@@ -214,6 +300,7 @@ function episode(e) {
   const side = `<h3>Open questions</h3>${e.open.length ? `<ul>${e.open.map((o) => `<li>${esc(o.ask)}${o.where ? ` <a href="#${esc(e.id)}" data-part="${esc(o.where)}">part</a>` : ""}</li>`).join("")}</ul>` : "<p class=meta>None listed.</p>"}
     ${e.gaps.length ? `<h3>What the library lacks</h3><ul>${e.gaps.map((g) => `<li>${esc(g)}</li>`).join("")}</ul>` : ""}
     <h3>Threads</h3><p>${esc(e.threads.join(", ") || "none")}</p>
+    ${data.series ? `<h3>Series plan</h3><p>${data.series.episodes[e.id] ? `<a href="#${esc(e.id)}/series">This episode's blocks</a> (${data.series.episodes[e.id].blocks.length}) · ` : "Not planned yet · "}<a href="#series">the whole plan</a></p>` : ""}
     ${e.setsUp.length ? `<h3>Sets up</h3><ul>${e.setsUp.map((s) => `<li>${esc(s.thread)}: ${s.paidBy.length ? "paid off in " + s.paidBy.map((x) => `<a href="#${esc(x)}">${esc(ep(x) ? ep(x).number + ". " + ep(x).title : x)}</a>`).join(", ") : `<span class="w">no later episode pays it off yet</span>`}</li>`).join("")}</ul>` : ""}
     ${e.paysOff.length ? `<h3>Calls back to</h3><ul>${e.paysOff.map((s) => `<li>${esc(s.thread)}: ${s.recalls.map((x) => `<a href="#${esc(x)}">${esc(ep(x) ? ep(x).number + ". " + ep(x).title : x)}</a>`).join(", ")}</li>`).join("")}</ul>` : ""}
     ${e.warnings.length ? `<h3>The checks say</h3>${e.warnings.map((w) => `<div class="${w.startsWith("error") ? "err" : "w"}">${esc(w)}</div>`).join("")}` : ""}
@@ -223,7 +310,10 @@ function episode(e) {
     ${reqs.map((r) => `<div class="cm">Asked for ${esc(r.to)} · ${esc(stamp(r.at))}${made[e.id] && made[e.id].requests && made[e.id].requests[r.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(made[e.id].requests[r.at].issue)}">#${Number(made[e.id].requests[r.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}
     <p class="meta">A request only opens a pull request for you to approve; the button changes nothing by itself.</p></div>
     <h3>About the whole episode</h3>${comments(e.id, "episode")}`;
-  const tabs = e.boards.length ? `<div class="tabs" role="tablist"><button role="tab" data-tab="script" class="${tab === "script" ? "on" : ""}" aria-selected="${tab === "script"}">${e.script ? "Script" : "Outline"}</button><button role="tab" data-tab="board" class="${tab === "board" ? "on" : ""}" aria-selected="${tab === "board"}">Storyboard</button></div>` : "";
+  const hasPlan = !!(data.series && (data.series.episodes[e.id] || data.series.order.includes(e.id)));
+  const tb = (id, label) => `<button role="tab" data-tab="${id}" class="${tab === id ? "on" : ""}" aria-selected="${tab === id}">${label}</button>`;
+  const tabs = e.boards.length || hasPlan ? `<div class="tabs" role="tablist">${tb("script", e.script ? "Script" : "Outline")}${hasPlan ? tb("plan", "Series plan") : ""}${e.boards.length ? tb("board", "Storyboard") : ""}</div>` : "";
+  if (tab === "plan" && hasPlan) return head + tabs + planOf(e);
   if (tab === "board" && e.boards.length) return head + tabs + boardView(e) + `<h3>About the storyboard</h3>${comments(e.id, "board")}`;
   return head + tabs + `<div class="grid"><div>${body}</div><aside>${side}</aside></div>`;
 }
@@ -329,10 +419,10 @@ function orphans(e, b) {
 function render() {
   const e = cur && ep(cur);
   const y = window.scrollY;
-  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : overview();
+  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "series" && data.series ? seriesPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
   window.scrollTo(0, y);
-  if (focus) { const el = document.getElementById("element-" + focus); focus = null; if (el) el.scrollIntoView(); }
+  if (focus) { const el = document.getElementById(cur === "series" ? focus : "element-" + focus); focus = null; if (el) el.scrollIntoView(); }
 }
 
 /** A message where it is seen wherever the page is scrolled; an error stays until it is retried or closed. */
@@ -394,14 +484,15 @@ function onClick(ev) {
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
   const part = t.closest("[data-part]");
   if (part) { ev.preventDefault(); const el = document.getElementById("part-" + part.dataset.part); if (el) el.scrollIntoView(); return; }
-  if (t.dataset.tab) { ev.preventDefault(); tab = t.dataset.tab; history.replaceState(null, "", "#" + cur + (tab === "board" ? "/storyboard" : "")); render(); return; }
+  if (t.dataset.tab) { ev.preventDefault(); tab = t.dataset.tab; history.replaceState(null, "", "#" + cur + (tab === "board" ? "/storyboard" : tab === "plan" ? "/series" : "")); render(); return; }
   if (t.dataset.open) { open = t.dataset.open; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
   if (t.hasAttribute("data-cancel")) { open = null; render(); return; }
   if (t.dataset.save) {
     const a = document.querySelector("textarea[data-c]"); const text = a ? a.value.trim() : "";
     if (!text) return;
     const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), on: t.dataset.save, text, at: new Date().toISOString() };
-    mine(here()).comments.push(c); open = null; render(); put(here(), "comment", c); return;
+    const pg = t.dataset.page || here();
+    mine(pg).comments.push(c); open = null; render(); put(pg, "comment", c); return;
   }
   if (t.dataset.savefb) {
     const f = t.closest("[data-fb]");
@@ -428,8 +519,9 @@ document.addEventListener("change", (ev) => {
   const on = ev.target.dataset && ev.target.dataset.t;
   if (!on) return;
   const k = { ok: ev.target.checked, at: new Date().toISOString() };
-  mine(cur).ticks[on] = k;
-  put(cur, "tick", k, on);
+  const pg = ev.target.dataset.page || cur;
+  mine(pg).ticks[on] = k;
+  put(pg, "tick", k, on);
 });
 window.addEventListener("hashchange", () => { route(); open = null; window.scrollTo(0, 0); render(); });
 

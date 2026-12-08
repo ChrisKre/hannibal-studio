@@ -115,6 +115,59 @@ export interface PagesData {
   elements: ElementView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
   feedback: readonly Box[];
+  /** The showrunner's series plan (#232), as the Series tab and each episode's part of it show it (#233); null without one. */
+  series: SeriesView | null;
+}
+
+/** `content/series/plan.json` (docs/content.md#series-plan-contentseriesplanjson), as far as the page reads it. */
+export interface PlanBlock { id: string; kind: string; minutes?: number; what: string; facts?: string[]; recalls?: string[]; part?: string; new_part?: boolean; entity?: string; arc?: string; gap?: string }
+export interface SeriesPlan {
+  run?: string;
+  date?: string;
+  note?: string;
+  arcs?: { id: string; title: string; thread?: string; tells?: string; steps: { episode: string; what: string; facts?: string[]; gap?: string }[] }[];
+  introductions?: { id: string; entity?: string; name?: string; episode: string; keep: boolean; facts?: string[]; gap?: string }[];
+  episodes?: Record<string, { blocks: PlanBlock[] }>;
+  ideas?: { id: string; what: string; episodes?: string[]; facts?: string[]; state?: string }[];
+  research?: { id: string; ask: string; for?: string[]; passage?: string }[];
+  replies?: { comment: string; state: "answered" | "declined" | "open"; why?: string; changed_in?: string }[];
+}
+export interface SeriesView extends Required<Omit<SeriesPlan, "run" | "date" | "note">> {
+  run?: string;
+  date?: string;
+  note?: string;
+  /** The episodes the plan names, in series order. */
+  order: string[];
+  /** Setups nothing later pays off: an episode's `sets_up` threads, and the plan's setup blocks whose arc has no later step. */
+  openSetups: { episode: string; what: string; from: "outline" | "plan" }[];
+  /** Plan entries that name an episode with no file: a typo or an episode renamed. */
+  unknown: string[];
+}
+
+/** The series plan as the page shows it; every fact it names goes into the page's facts, with its claim and status. */
+export function seriesView(p: Project, episodes: EpisodeView[], fact: (id: string) => string): SeriesView | null {
+  const plan = p.read<SeriesPlan>("series", "plan");
+  if (!plan) return null;
+  const num = new Map(episodes.map((e) => [e.id, e.number]));
+  const facts = (xs: string[] | undefined) => (strings(xs) ? xs : []).map(fact);
+  const arcs = (plan.arcs ?? []).map((a) => ({ ...a, steps: a.steps.map((s) => ({ ...s, facts: facts(s.facts) })) }));
+  const introductions = (plan.introductions ?? []).map((x) => ({ ...x, name: x.name ?? (x.entity ? p.read<Entity>("entities", x.entity)?.name ?? x.entity : x.id), facts: facts(x.facts) }));
+  const eps: Record<string, { blocks: PlanBlock[] }> = {};
+  for (const [id, e] of Object.entries(plan.episodes ?? {})) eps[id] = { blocks: (e.blocks ?? []).map((b) => ({ ...b, facts: facts(b.facts) })) };
+  const ideas = (plan.ideas ?? []).map((x) => ({ ...x, facts: facts(x.facts) }));
+  const named = new Set([...Object.keys(eps), ...arcs.flatMap((a) => a.steps.map((s) => s.episode)), ...introductions.map((x) => x.episode), ...ideas.flatMap((x) => x.episodes ?? [])]);
+  const order = [...named].filter((id) => num.has(id)).sort((a, b) => num.get(a)! - num.get(b)!);
+  const openSetups: SeriesView["openSetups"] = episodes.flatMap((e) => e.setsUp.filter((s) => !s.paidBy.length).map((s) => ({ episode: e.id, what: s.thread, from: "outline" as const })));
+  for (const [id, e] of Object.entries(eps))
+    for (const b of e.blocks.filter((x) => x.kind === "setup")) {
+      const arc = arcs.find((a) => a.id === b.arc);
+      const later = arc ? arc.steps.some((s) => (num.get(s.episode) ?? 0) > (num.get(id) ?? 0)) : false;
+      if (!later) openSetups.push({ episode: id, what: arc ? `${arc.title}: ${b.what}` : b.what, from: "plan" });
+    }
+  return {
+    run: plan.run, date: plan.date, note: plan.note, arcs, introductions, episodes: eps, ideas,
+    research: plan.research ?? [], replies: plan.replies ?? [], order, openSetups, unknown: [...named].filter((id) => !num.has(id)).sort(),
+  };
 }
 
 const strings = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === "string");
@@ -227,7 +280,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsOf(p.root, id),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), feedback: BOXES };
+  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */

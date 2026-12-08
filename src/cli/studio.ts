@@ -22,6 +22,7 @@ import { find, timeline, uses } from "../check/query.ts";
 import { type Episode, episodeNeeds } from "../check/episodes.ts";
 import { PAGE_URL, writePages } from "../app/pages.ts";
 import { storyboardCommand } from "../scene/feedback.ts";
+import { seriesCommand } from "../app/series.ts";
 import { elementsCommand } from "../scene/elements.ts";
 import { drawCanvases } from "../scene/canvas.ts";
 import { releaseCommand } from "../scene/release.ts";
@@ -582,9 +583,9 @@ const code =
   : cmd === "size" ? size(rest)
   : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "elements" ? (rest[0] === "canvas" ? await drawCanvases(ROOT, rest.slice(1)) : elementsCommand(rest))
-  : cmd === "storyboard" ? storyboardCommand(ROOT, rest, PAGE_URL)
+  : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), PAGE_URL) : storyboardCommand(ROOT, rest, PAGE_URL))
   : cmd === "map" ? await map(ROOT, rest)
   : cmd === "scene" ? await scene(ROOT, rest)
   : cmd === "preview" ? await previewWith(rest)
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT [NOTE], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], pages OUT, storyboard round STORE.json|note BRIEF, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT [NOTE], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], pages OUT, storyboard round STORE.json|note BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);
