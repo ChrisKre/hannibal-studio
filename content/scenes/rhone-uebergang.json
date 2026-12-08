@@ -1919,8 +1919,13 @@
     },
     {
       "from": "rom +6.5",
+      "to": "ueberfahrt +2.5",
+      "why": "After Scipio's fleet on the campaign map, up to the push-in on the crossing."
+    },
+    {
+      "from": "ueberfahrt.end",
       "to": "die-elefanten.end",
-      "why": "After Scipio's fleet on the campaign map; to the end."
+      "why": "After the crossing close up (rhone-uebergang-nah), to the end."
     }
   ]
 }

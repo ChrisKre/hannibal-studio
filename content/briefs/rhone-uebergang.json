@@ -25,7 +25,7 @@
     },
     {
       "version": 4,
-      "what": "The owner's v3 feedback (8 Dec, in the thread; his page comments did not reach the store, fixed in PR 225). One empire, one colour: Carthage's realm plates on the campaign map are now its dark green, like its counters, and the column takes the same green; a check keeps map and scene in step. Ships on water, troops on land: a new check follows every mark every 0.1 s against the water as the picture draws it. Every boat, raft and swimming horse now sits on the drawn Rhône (at 12-20 km the river is drawn about 130 m wide, so the crossing itself is hardly visible there: the zoom to the close stage comes next), Rome's ships lie on the open sea off the delta (rom: camera a little further south), the fleet on the campaign map goes round the islands east of Massalia, Hanno marches round the river's bends. Carthage's troops in rom stand on the west bank 3 km from the reckoned crossing, on both maps, as the sources' order has it: Scipio lands while Hannibal is still at the river. Not yet: the zoom into the crossing, the river highlight, the fight.",
+      "what": "The owner's v3 feedback (8 Dec, in the thread; his page comments did not reach the store, fixed in PR 225). One empire, one colour: Carthage's realm plates on the campaign map are now its dark green, like its counters, and the column takes the same green; a check keeps map and scene in step. Ships on water, troops on land: a new check follows every mark every 0.1 s against the water as the picture draws it. Every boat, raft and swimming horse now sits on the drawn Rhône (at 12-20 km the river is drawn about 130 m wide, so the crossing itself is hardly visible there: the zoom to the close stage comes next), Rome's ships lie on the open sea off the delta (rom: camera a little further south), the fleet on the campaign map goes round the islands east of Massalia, Hanno marches round the river's bends. Carthage's troops in rom stand on the west bank 3 km from the reckoned crossing, on both maps, as the sources' order has it: Scipio lands while Hannibal is still at the river. The zoom: ueberfahrt cuts 2.5 s in to a third scene on the close Rhône stage (rhone-uebergang-nah, 20 m cells, real banks), where three larger boats upstream, six canoes in their lee and four swimming horses cross straight over while the Volcae come down to the water; every mark placed by code from the river's real banks and checked on water. Not yet: the river highlight, the fight.",
       "answers": []
     }
   ],
@@ -39,8 +39,13 @@
       },
       {
         "stage": "rhone",
-        "beats": "all",
+        "beats": "all but the crossing close up",
         "why": "One stage for the whole passage: it holds the sea, the reckoned crossing and Hanno's crossing. Close views (13-22 km) are softer than the stage is made for (80 m cells, sharp from about 100 km); see needs."
+      },
+      {
+        "stage": "rhone-crossing",
+        "beats": "ueberfahrt (from 2.5 s to its end)",
+        "why": "The owner asked to zoom in on the crossing (v3 feedback): at 12-20 km the rhone stage draws the river about 130 m wide, too thin to see boats cross; the close stage (20 m cells) draws its real banks. Below about 20 m a unit its ground is soft."
       }
     ],
     "theme": "Hannibal, palette A",
@@ -930,11 +935,11 @@
       "id": "ueberfahrt",
       "made_from": "7bda6d5e1743",
       "stage": "rhone",
-      "still": 108,
+      "still": 100,
       "camera": {
-        "start": "Both banks, 40 km",
-        "end": "The crossing, 13 km",
-        "why": "Push in on the boats: the closest view of the scene"
+        "start": "Both banks, 40 km, pushing in",
+        "end": "Cut at +2.5 s to the crossing close up, about 6 km, drifting with the boats",
+        "why": "The owner asked to zoom in on the crossing; only the close stage draws the river wide enough to see boats cross"
       },
       "happens": "All the boats push off: three larger boats upstream, the canoes in their lee, four swimming horses behind the sterns; the Gallic line moves down to the water.",
       "layers": [
@@ -1091,7 +1096,12 @@
           "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
         }
       ],
-      "changed_in": 4
+      "changed_in": 4,
+      "also": {
+        "scene": "rhone-uebergang-nah",
+        "still": 108,
+        "why": "The crossing close up: 2.5 s into the beat the picture cuts to the 20 m stage, where the Rhône has its real banks (about 300 m wide here) and the boats can be seen crossing. The ground is soft this close; a hand-made set (#167) is the open question."
+      }
     },
     {
       "id": "von-hinten",

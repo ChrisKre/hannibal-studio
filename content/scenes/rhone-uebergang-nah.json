@@ -1,0 +1,322 @@
+{
+  "format": 1,
+  "title": "Der Übergang über die Rhône, nah: die Boote setzen über (Storyboard v4, draft)",
+  "script": "rhone-uebergang",
+  "stage": "rhone-crossing",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "how": "No voice yet (step 2). Each beat lasts its spoken words at 130 a minute (docs/storytelling.md) plus a pause of 0.6 s; the last beat is held 1.5 s more. Real speech lengths replace these per beat when they exist."
+  },
+  "places": {},
+  "time": [
+    {
+      "at": "der-fluss",
+      "light": "evening",
+      "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    },
+    {
+      "at": "hanno",
+      "seconds": 1.5,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "die-insel +2.5",
+      "seconds": 2,
+      "light": "day",
+      "hour": "der Tag danach (Rast)",
+      "assume": "Hanno's men rest 'that day' after crossing (fact hanno-sent-on-the-third-night); the hour of the crossing itself is not given. Day is shown once they are over."
+    },
+    {
+      "at": "rauch",
+      "seconds": 1.2,
+      "light": "night",
+      "hour": "5. Nacht, gegen Morgen",
+      "facts": [
+        "crossing-on-the-fifth-night",
+        "smoke-signal"
+      ]
+    },
+    {
+      "at": "ueberfahrt",
+      "seconds": 3,
+      "light": "day",
+      "hour": "Morgen",
+      "assume": "Polybius has Hanno set out toward dawn and the crossing follow the smoke (facts crossing-on-the-fifth-night, smoke-signal): morning is inferred. The day rung stands for it until the light follows the hour with a morning sun in the east (#146)."
+    }
+  ],
+  "camera": [
+    {
+      "at": "ueberfahrt +2.5",
+      "look": [
+        -6183,
+        -12671
+      ],
+      "width_km": 6
+    },
+    {
+      "at": "ueberfahrt +3",
+      "seconds": 10,
+      "look": [
+        -6012,
+        -12775
+      ],
+      "width_km": 5.1
+    }
+  ],
+  "groups": [
+    {
+      "id": "grosse-boote",
+      "element": "boat",
+      "side": "carthage",
+      "size": 1.6,
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "note": "The larger boats, upstream of the canoes to break the current.",
+      "keys": [
+        {
+          "points": [
+            [
+              -6121,
+              -12363
+            ],
+            [
+              -5990,
+              -12170
+            ],
+            [
+              -5920,
+              -12028
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -5980,
+              -12448
+            ],
+            [
+              -5841,
+              -12259
+            ],
+            [
+              -5812,
+              -12094
+            ]
+          ],
+          "at": "ueberfahrt +3",
+          "seconds": 11
+        }
+      ]
+    },
+    {
+      "id": "boote",
+      "element": "boat",
+      "side": "carthage",
+      "count": 6,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "note": "The canoes in the lee of the larger boats: props, not a count.",
+      "keys": [
+        {
+          "points": [
+            [
+              -6824,
+              -13167
+            ],
+            [
+              -6685,
+              -13025
+            ],
+            [
+              -6592,
+              -12921
+            ],
+            [
+              -6494,
+              -12814
+            ],
+            [
+              -6407,
+              -12718
+            ],
+            [
+              -6312,
+              -12621
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -6707,
+              -13238
+            ],
+            [
+              -6572,
+              -13094
+            ],
+            [
+              -6470,
+              -12995
+            ],
+            [
+              -6364,
+              -12892
+            ],
+            [
+              -6282,
+              -12794
+            ],
+            [
+              -6192,
+              -12694
+            ]
+          ],
+          "at": "ueberfahrt +3.4",
+          "seconds": 11
+        }
+      ]
+    },
+    {
+      "id": "pferde",
+      "element": "horse",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "note": "Horses swimming behind the sterns, led by ropes.",
+      "keys": [
+        {
+          "points": [
+            [
+              -6803,
+              -13108
+            ],
+            [
+              -6678,
+              -12952
+            ],
+            [
+              -6527,
+              -12794
+            ],
+            [
+              -6381,
+              -12663
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -6689,
+              -13177
+            ],
+            [
+              -6554,
+              -13027
+            ],
+            [
+              -6390,
+              -12877
+            ],
+            [
+              -6274,
+              -12727
+            ]
+          ],
+          "at": "ueberfahrt +3.6",
+          "seconds": 11
+        }
+      ]
+    },
+    {
+      "id": "gallier",
+      "element": "counter.foot",
+      "side": "gauls",
+      "for": "volcae",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "gauls-caught-from-behind"
+      ],
+      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank.",
+      "keys": [
+        {
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "points": [
+            [
+              -5925,
+              -13485
+            ],
+            [
+              -5719,
+              -13282
+            ],
+            [
+              -5517,
+              -13024
+            ]
+          ]
+        },
+        {
+          "at": "ueberfahrt +4",
+          "seconds": 6,
+          "points": [
+            [
+              -6421,
+              -13185
+            ],
+            [
+              -6215,
+              -12982
+            ],
+            [
+              -6013,
+              -12724
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "smoke": [],
+  "texts": [],
+  "on_screen": [
+    {
+      "from": "ueberfahrt +2.5",
+      "to": "ueberfahrt.end",
+      "why": "The crossing close up, on the 20 m stage with the river's real banks: the Rhône scene pushes in for 2.5 s, then cuts here, and takes over again at von-hinten."
+    }
+  ]
+}
