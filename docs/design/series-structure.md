@@ -83,6 +83,20 @@ Nothing changes in how facts are made. What changes is *which* facts are asked f
 - Marks introductions, setups and callbacks on the beats (`series`), so the series can be checked as a whole.
 - Writes the recap fresh for each episode: what *this* episode needs, never a copy of the last episode's ending.
 
+## A showrunner for the series (owner's idea, 8 Dec)
+
+The screenwriter looks at one episode at a time; nobody looks after the arc. The owner proposed a second role that looks at the whole campaign and suggests and orchestrates hooks and callbacks. Draft: [roles/showrunner.md](roles/showrunner.md).
+
+| | Showrunner | Screenwriter |
+|---|---|---|
+| Looks at | All episodes | One episode |
+| Before a script | Series plan in the episode file: blocks and minutes, what the recap carries, who is introduced, threads planted and paid off, the cliffhanger | Reads the plan |
+| Writes | Outline fields (`parts` blocks, `sets_up`, `pays_off`), issues | The beats |
+| After a script | Continuity review: recap matches earlier scripts, introductions once, setups paid off | Fixes what the review finds |
+| New facts | Proposes new callbacks and threads across episodes | Uses them in beats |
+
+It starts small: episode 4's series plan (recap of 1 to 3, cliffhanger into 5) and one page of all threads. Like the other roles it stays a draft until it has been used by hand and the owner has corrected it.
+
 ## How it is put into practice
 
 No new routine. Three layers, all on what exists:
@@ -105,4 +119,5 @@ No new routine. Three layers, all on what exists:
 
 - The file fields (`block`, `series`) and the series check: a story each, once two episodes use the blocks.
 - Flashback looks: drawn as options for the owner when the first flashback is storyboarded.
+- The showrunner role: its first use by hand on episode 4, then the owner's corrections.
 - Moving the blocks into the series brief and the script role, and the research tasks into the research skill: after episode 4's full script has used them.
