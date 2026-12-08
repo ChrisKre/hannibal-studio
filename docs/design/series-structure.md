@@ -118,6 +118,18 @@ The order of work per episode is decided ([episode-pages-and-pipeline](episode-p
 
 **Who starts what** (owner, 8 Dec: [decisions](../decisions.md)). The showrunner becomes a **weekly routine** that builds and refines the series plan from the facts and the Propose run's changes; the screenwriter takes its input. It is defined and scheduled only after **one run by hand** (episodes 1 to 7, episode 4 in full) that the owner has seen. Until then the rows above are done by hand in a thread.
 
+## The series plan in the workflow (owner, 8 Dec: stories)
+
+The owner asked that the series plan be linked from the Episode pages, be part of the whole production chain, and that he can talk to the showrunner about it, with his feedback written down and handed over. Proposal, in three stories:
+
+| Piece | Story | Lane |
+|---|---|---|
+| **The plan's home**: `content/series/plan.json` (arcs, introductions, blocks per episode, ideas, replies to the owner's comments), the showrunner its one writer; the series plan as a step between outline and script in [episode-pages-and-pipeline](episode-pages-and-pipeline.md) and [production-roles](production-roles.md); the weekly Showrunner routine in [routines](../routines.md); the script role reads the plan first | [#232](https://github.com/ChrisKre/hannibal-studio/issues/232) | Script |
+| **On the Episode pages**: a Series tab (arcs across episodes, introductions, open setups, ideas), each episode's part of the plan on its page, comments and ticks per arc, block and idea in the store; the Read run turns open series comments into one issue for the showrunner each night, and the plan's `replies` answer each comment (`answered`, or `declined` with why) | [#233](https://github.com/ChrisKre/hannibal-studio/issues/233) | Studio app |
+| **The check**: what the plan names exists; people introduced twice or named too early; setups never paid off; blocks past the episode's minutes; firm episodes without a plan | [#234](https://github.com/ChrisKre/hannibal-studio/issues/234) | Harness |
+
+The feedback loop is the storyboard's ([#158](https://github.com/ChrisKre/hannibal-studio/issues/158)): the owner comments on the page, the night run (or the thread at once, when he says so) files it, the showrunner's next run answers every comment in the plan and the page shows the answer.
+
 ## How it is put into practice
 
 No new routine. Three layers, all on what exists:
