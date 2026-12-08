@@ -155,6 +155,13 @@ test("Placement in words: anchors and relations resolve on invented ground; the 
   assert.throws(() => resolvePlacement(g, { at: "crossing", shift: { m: [50, 0], why: "" } }), /needs a reason/);
   assert.throws(() => resolvePlacement(g, { at: "ford" }), /no anchor "ford"/);
   assert.throws(() => resolvePlacement(g, { at: "river:25" }), /20.0 km long; 25.0 km lies beyond it/);
+  // At sea: the nearest water with sea all round, here south of the coast at y = 0.
+  const coast = { ...g, sea: (_x: number, y: number) => y < 0, water: (x: number, y: number) => y < 0 || (Math.abs(x) < 100 && y >= 0) };
+  const fleet = resolvePlacement(coast, { at: "river:0", side: "at-sea", inland_m: 1000, line: { n: 3, along: "river", spacing_m: 500 } });
+  assert.ok(fleet.points[1]![1] <= -999, `the middle ship has 1000 m of sea all round: ${fleet.points[1]}`);
+  for (const [x, y] of fleet.points) assert.ok(coast.sea(x, y), `at sea: ${x}, ${y}`);
+  assert.match(fleet.steps.join("; "), /at sea, the nearest open water with 1000 m of sea all round.*along the shore/);
+  assert.throws(() => resolvePlacement({ ...g, sea: () => false }, { at: "crossing", side: "at-sea" }), /no open sea/);
   // A boat on land and a counter in the water are named; a counter that crosses may stand on the water.
   assert.deepEqual(groundProblems(g, "boat", [[0, 3000], [500, 3000]]), ["point 2 (500, 3000) is on land, but a boat floats"]);
   assert.equal(groundProblems(g, "counter.foot", [[0, 3000]]).length, 1);

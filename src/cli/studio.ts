@@ -566,7 +566,7 @@ const code =
   : cmd === "queue" ? queue(rest)
   : cmd === "sign" ? await sign(rest[0])
   : cmd === "release" ? await releaseCommand(ROOT, rest)
-  : cmd === "place" ? await placeCommand(ROOT, rest)
+  : cmd === "place" ? placeCommand(ROOT, rest)
   : cmd === "library" ? await library(rest)
   : cmd === "compare" ? compare(rest)
   : cmd === "sources" ? sources()
