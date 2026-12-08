@@ -101,6 +101,7 @@ Like the script's review, each beat's brief records which version of the beat it
 | # | Step | Who | Gives | The owner | Can start at |
 |---|---|---|---|---|---|
 | 0 | **Episode outline**: span, question, events, threads | Script lane, from the series outline (#107) | Episode file, status `outline` | Approves the series list and each episode's question | — |
+| 0.5 | **Series plan** for the episode: blocks and minutes, recap, introductions, threads, cliffhanger ([series-structure](series-structure.md), added 8 Dec) | Showrunner (Script lane, weekly run or by hand) | `content/series/plan.json` | Comments on the Series tab; approves the plan with the question | Episode firm |
 | 1 | **Script**: German beats with facts | Script lane (`script` skill) | Script, status `draft` | Comments on the page | `outline` |
 | 2 | **Script check**: every sentence against its passages | `fact-checker` agent | Review; status `review` once nothing is unsupported | — | `draft` |
 | 3 | **Visual brief** (storyboard) | Scene lane, asking Map | Brief per beat | **Approves the storyboard** | `draft` |

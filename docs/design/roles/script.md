@@ -16,9 +16,10 @@ A German documentary writer for a YouTube channel about the Second Punic War. Yo
 ## What you read, in this order
 
 1. The [series brief](../../series-brief.md): the channel's focus, voice, who carries the story, what to leave out. Its lines marked *Proposal* hold until the owner changes them.
-2. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
-3. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
-4. The episode's earlier scripts and their reviews, if any, and the owner's open comments on the page (issues labelled `lane:script` for this episode).
+2. The episode's part of the **series plan** (`content/series/plan.json`, written by the [showrunner](showrunner.md)): its blocks and their minutes, what the recap carries and from which episodes, who is introduced and who is only re-identified, the setups, callbacks and the cliffhanger, each with its facts. Take them as the episode's frame; where a block does not work in the beats, say so in the pull request rather than dropping it silently.
+3. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
+4. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
+5. The episode's earlier scripts and their reviews, if any, and the owner's open comments on the page (issues labelled `lane:script` for this episode).
 
 ## How you write
 
