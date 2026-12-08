@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: the Studio app lane builds the scene editor
+
+| Decision | Why |
+|---|---|
+| **The Studio app lane builds the scene editor, starting now; no new lane** (owner, 8 Dec, [#241](https://github.com/ChrisKre/hannibal-studio/issues/241)). Its stories are under the epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246): correction mode #247-#254, keyframes #255-#258, agent and editor #259-#260; the Map lane's campaign map of the east, zoom across stages and close stages are #261-#263. Each waits for the owner's `ready` | The lane already owns the page the owner works in (timeline, inspector, saving to the scene files); the owner wants to correct scenes while the pilot is being made. The rest of [scene-editor](design/scene-editor.md) stays open |
+
 ## 8 December 2026: hatched land in close and middle pictures
 
 | Decision | Why |
