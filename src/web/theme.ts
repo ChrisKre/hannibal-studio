@@ -22,8 +22,9 @@ export interface Side {
   fill: string;
   light: string;
 }
-export type CounterStyle = "wood-worn" | "wood-clean";
-export const COUNTER_STYLES: readonly CounterStyle[] = ["wood-worn", "wood-clean"];
+/** `wood-face` (element v2, #220, a proposal): no rim, the side's colour over the whole block with the grain showing through. */
+export type CounterStyle = "wood-worn" | "wood-clean" | "wood-face";
+export const COUNTER_STYLES: readonly CounterStyle[] = ["wood-worn", "wood-clean", "wood-face"];
 
 export interface Theme {
   id: string;
@@ -128,8 +129,8 @@ export const HANNIBAL: Theme = {
   },
   light: "evening",
   sides: {
-    carthaginians: { fill: "#5e2a63", light: "#93609a" },
-    column: { fill: "#6d3a68", light: "#9a6d96" },
+    carthaginians: { fill: "#1f4a2c", light: "#4e7d58" },
+    column: { fill: "#28543a", light: "#5b8a66" },
     allobroges: { fill: "#2c5a7c", light: "#5c8db0" },
     // docs/style.md: "Allobroges and other Gauls" share one colour; the Romans' is a proposal there.
     gauls: { fill: "#2c5a7c", light: "#5c8db0" },
@@ -137,7 +138,7 @@ export const HANNIBAL: Theme = {
     // Nobody's (the river people's boats before they are bought): plain wood. A proposal of the element canvases (#183).
     neutral: { fill: "#6b5a3e", light: "#9c8763" },
   },
-  counters: "wood-clean",
+  counters: "wood-face",
   sheet: { from: "#eee3c6", to: "#d8be86", blend: 0.62, ink: "#2b1a0c" },
   fonts: {
     names: "Cinzel",

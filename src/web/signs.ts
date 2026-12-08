@@ -130,6 +130,42 @@ export function counter(ctx: Ctx, x: number, y: number, s: number, side: Side, k
   ctx.globalAlpha *= alpha;
   ctx.translate(x, y);
   ctx.rotate(o.turn ?? 0);
+  if (style === "wood-face") {
+    // No rim (#220): the block is the side's colour all over, the wood's grain showing through the paint.
+    ctx.save();
+    ctx.shadowColor = "rgba(30, 16, 10, 0.55)";
+    ctx.shadowBlur = s * 0.22;
+    ctx.shadowOffsetX = s * 0.12;
+    ctx.shadowOffsetY = s * 0.17;
+    ctx.fillStyle = side.fill;
+    ctx.fillRect(-h, -h, s, s);
+    ctx.restore();
+    const g = ctx.createLinearGradient(-h, -h, h, h);
+    g.addColorStop(0, side.light);
+    g.addColorStop(0.55, side.fill);
+    g.addColorStop(1, side.fill);
+    ctx.fillStyle = g;
+    ctx.fillRect(-h, -h, s, s);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(-h, -h, s, s);
+    ctx.clip();
+    grain(ctx, s, seed, 8, 0.15, 0.22);
+    sign(ctx, s, kind, "#f1e3c0", s * 0.085);
+    // A bevel: light on the upper and left edges, shade on the lower and right.
+    ctx.fillStyle = "rgba(255, 245, 220, 0.22)";
+    ctx.fillRect(-h, -h, s, s * 0.06);
+    ctx.fillRect(-h, -h, s * 0.06, s);
+    ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
+    ctx.fillRect(-h, h - s * 0.06, s, s * 0.06);
+    ctx.fillRect(h - s * 0.06, -h, s * 0.06, s);
+    ctx.restore();
+    ctx.strokeStyle = "rgba(20, 10, 4, 0.75)";
+    ctx.lineWidth = s * 0.025;
+    ctx.strokeRect(-h, -h, s, s);
+    ctx.restore();
+    return;
+  }
   // The shadow on the ground, to the south-east.
   ctx.save();
   ctx.shadowColor = "rgba(30, 16, 10, 0.55)";

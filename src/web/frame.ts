@@ -213,6 +213,119 @@ function paintedAt(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: number, 
   ctx.restore();
 }
 
+/**
+ * A strike in the painted look (#220): a hot core that flares and dies in the first third, short rays, and a ring that
+ * widens to 34 units with a dark edge so it reads on light ground. `age` runs 0 to 1. From the second alone.
+ */
+function drawStrike(ctx: Ctx, x: number, y: number, age: number, u: number): void {
+  ctx.save();
+  const core = Math.max(0, 1 - age / 0.35);
+  if (core > 0) {
+    const r = (10 + 14 * (1 - core)) * u;
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, `rgba(255, 252, 235, ${core.toFixed(3)})`);
+    g.addColorStop(0.35, `rgba(255, 196, 90, ${(0.85 * core).toFixed(3)})`);
+    g.addColorStop(1, "rgba(200, 80, 20, 0)");
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = g;
+    ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    ctx.globalCompositeOperation = "source-over";
+    // Eight short rays.
+    ctx.strokeStyle = `rgba(255, 240, 200, ${core.toFixed(3)})`;
+    ctx.lineWidth = 2 * u;
+    ctx.lineCap = "round";
+    for (let i = 0; i < 8; i++) {
+      const a = (i * Math.PI) / 4 + 0.3;
+      const [r0, r1] = [(7 + 10 * (1 - core)) * u, (14 + 16 * (1 - core)) * u];
+      ctx.beginPath();
+      ctx.moveTo(x + Math.cos(a) * r0, y + Math.sin(a) * r0);
+      ctx.lineTo(x + Math.cos(a) * r1, y + Math.sin(a) * r1);
+      ctx.stroke();
+    }
+  }
+  const ring = (8 + 26 * age) * u;
+  ctx.globalAlpha = 1 - age;
+  ctx.beginPath();
+  ctx.arc(x, y, ring, 0, 2 * Math.PI);
+  ctx.strokeStyle = "rgba(40, 18, 6, 0.8)";
+  ctx.lineWidth = (5.5 - 3 * age) * u;
+  ctx.stroke();
+  ctx.strokeStyle = "#fff4d6";
+  ctx.lineWidth = (3.2 - 1.8 * age) * u;
+  ctx.stroke();
+  ctx.restore();
+}
+
+/**
+ * A camp (#220): an earth bank in a square with a palisade of stakes, tents in rows inside, and a pennant in the side's
+ * colour. About twice a counter, so it reads as a place, not a body. One sign for a camp, never a size.
+ */
+function drawCamp(ctx: Ctx, x: number, y: number, s: number, side: { fill: string; light: string }, seed: number): void {
+  const h = s / 2;
+  ctx.save();
+  ctx.translate(x, y);
+  // The bank and its shadow.
+  ctx.save();
+  ctx.shadowColor = "rgba(30, 16, 10, 0.5)";
+  ctx.shadowBlur = s * 0.12;
+  ctx.shadowOffsetX = s * 0.06;
+  ctx.shadowOffsetY = s * 0.08;
+  ctx.fillStyle = "#9b7a4a";
+  ctx.fillRect(-h, -h, s, s);
+  ctx.restore();
+  ctx.fillStyle = "#b8975f";
+  ctx.fillRect(-h * 0.86, -h * 0.86, s * 0.86, s * 0.86);
+  // The palisade: stakes round the square, gates in the middle of each side.
+  ctx.fillStyle = "#4a2e14";
+  const n = 9;
+  for (let side4 = 0; side4 < 4; side4++) {
+    for (let i = 0; i < n; i++) {
+      if (i === (n - 1) / 2) continue;
+      const t = -h * 0.93 + (i * s * 0.93) / (n - 1);
+      const [px, py] = side4 === 0 ? [t, -h * 0.93] : side4 === 1 ? [h * 0.93, t] : side4 === 2 ? [-t, h * 0.93] : [-h * 0.93, -t];
+      ctx.beginPath();
+      ctx.arc(px, py, s * 0.035, 0, 2 * Math.PI);
+      ctx.fill();
+    }
+  }
+  // The two streets, then tents in four blocks.
+  ctx.fillStyle = "rgba(90, 60, 30, 0.35)";
+  ctx.fillRect(-h * 0.86, -s * 0.03, s * 0.86, s * 0.06);
+  ctx.fillRect(-s * 0.03, -h * 0.86, s * 0.06, s * 0.86);
+  for (const qx of [-1, 1]) for (const qy of [-1, 1]) for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) {
+    const tx = qx * h * (0.24 + 0.34 * i);
+    const ty = qy * h * (0.24 + 0.34 * j);
+    const w = s * 0.1;
+    ctx.fillStyle = "rgba(40, 22, 8, 0.35)";
+    ctx.fillRect(tx - w / 2 + s * 0.015, ty - w * 0.35 + s * 0.02, w, w * 0.7);
+    ctx.fillStyle = (seed + i + j) % 3 === 0 ? side.light : "#efe2c2";
+    ctx.beginPath();
+    ctx.moveTo(tx - w / 2, ty + w * 0.35);
+    ctx.lineTo(tx, ty - w * 0.4);
+    ctx.lineTo(tx + w / 2, ty + w * 0.35);
+    ctx.closePath();
+    ctx.fill();
+  }
+  // The pennant on its pole by the gate.
+  ctx.strokeStyle = "#2b1a0c";
+  ctx.lineWidth = s * 0.025;
+  ctx.beginPath();
+  ctx.moveTo(-h * 0.55, -h * 0.05);
+  ctx.lineTo(-h * 0.55, -h * 1.25);
+  ctx.stroke();
+  ctx.fillStyle = side.fill;
+  ctx.beginPath();
+  ctx.moveTo(-h * 0.55, -h * 1.25);
+  ctx.lineTo(-h * 0.05, -h * 1.1);
+  ctx.lineTo(-h * 0.55, -h * 0.95);
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = "rgba(20, 10, 4, 0.7)";
+  ctx.lineWidth = s * 0.015;
+  ctx.strokeRect(-h, -h, s, s);
+  ctx.restore();
+}
+
 /** A column of smoke: soft puffs that rise and drift east, thinning as they go. From the second alone. */
 function drawSmoke(ctx: Ctx, x: number, y: number, age: number, fade: number, u: number): void {
   ctx.save();
@@ -374,6 +487,9 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     if (pt && PROPS.has(k.kind) && !a.counterProps) {
       const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
       drawProp(ctx, k.kind, x, y, u * (k.size ?? 1) * Math.max(0.6, Math.min(1.4, 14 / view.mpu)), k.facing, k.alpha, k.index + 1, m.t, pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!);
+    } else if (pt && k.element === "camp") {
+      const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
+      drawCamp(ctx, x, y, counterSize(view.mpu, false) * 2.2 * u, pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!, k.index + 1);
     } else if (pt && k.kind !== "fire") {
       // Painted look: a wood counter. One diagonal for the marching column, crossed diagonals for the others; a
       // counter going over the edge turns, shrinks and fades.
@@ -434,16 +550,20 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
   }
   ctx.globalAlpha = 1;
 
-  // Strikes: a ring that widens and fades.
+  // Strikes: a burst of light, then a ring that widens and fades (element v2, #220: the old ring alone was not seen).
   for (const f of m.flashes) {
     const [x, y] = [P.x(f.x), P.y(f.y)];
+    if (pt) {
+      drawStrike(ctx, x, y, f.age, u);
+      continue;
+    }
     ctx.globalAlpha = 1 - f.age;
     ctx.lineWidth = (4.2 - 2.4 * f.age) * u;
-    ctx.strokeStyle = pt ? pt.theme.fonts.cream : INK.flash;
+    ctx.strokeStyle = INK.flash;
     ctx.beginPath();
     ctx.arc(x, y, (6 + 20 * f.age) * u, 0, 2 * Math.PI);
     ctx.stroke();
-    ctx.strokeStyle = pt ? pt.theme.sides.carthaginians!.fill : INK.carthaginians;
+    ctx.strokeStyle = INK.carthaginians;
     ctx.lineWidth = 2 * u;
     ctx.stroke();
   }

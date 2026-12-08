@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: Carthage's counters in dark green, without a rim
+
+| Decision | Why |
+|---|---|
+| **Carthaginian counters are dark green (`#1f4a2c`, the column `#28543a`) and the default counter has no wood rim (`wood-face`)** (owner, 8 Dec, Scene thread, card on the counter trial; [#220](https://github.com/ChrisKre/hannibal-studio/issues/220)). The grain shows through the paint; `wood-worn` and `wood-clean` stay as named styles. Carthage's realm plates on the campaign map stay Tyrian purple | His comments on the element canvases asked for a darker green and no brown padding; of four drawn options he chose both together |
+
 ## 8 December 2026: the campaign map in the Gilded look
 
 | Decision | Why |
