@@ -54,7 +54,7 @@ Ground colour by height (proposal):
 | Rock on steep ground | `#b09672` | Proposal |
 | Shade, light, cast shadow | `#2b1a10`, `#ffe9b8`, `#3b2a3f` | Proposal |
 | Woods, dark to lit | `#263014`, `#40501f`, `#6b7a30`, `#e0cc80` | Proposal; woods are invented ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)) |
-| Rivers: bank, edge, body, glint | `rgba(240,226,186,.55)`, `#2c4558`, `#4f7fa6`, `rgba(214,226,230,.8)` | Proposal |
+| Rivers: damp bank (multiplied into the ground), shallow edge, deep middle, sheen | `#5c682e`, `#5f8aa3`, `#2f5a78`, `#9fb9c6` | Decided 8 Dec 2026: real banks close, a smoothed painted line wide, no white edge ([map](map.md#the-painted-look)) |
 
 Colours per side, as fill and light edge:
 
