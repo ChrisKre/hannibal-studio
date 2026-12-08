@@ -50,6 +50,7 @@ One claim.
 | A private document's `words` are not written here. They are kept in the private library, `HANNIBAL_LIBRARY/words/FACT.json` (`{ "fact": "FACT", "words": { "SOURCE": ["…"] } }`), must stand on the page, and are covered by the hash where the library is; `compare` refuses a book fact without them | yes, where the library is |
 | `compared` needs every passage's text, `words` from each free source, and `compared.hash` equal to the current hash | yes. The check prints the hash to use |
 | `disputed_by` names facts that name this one back | yes |
+| `ruling` records the owner's ruling that videos follow this fact over some of its rivals ([#83](https://github.com/ChrisKre/hannibal-studio/issues/83)): `{ "over": ["RIVAL"], "by": "owner", "decision": "decisions.md#HEADING" }`. `over` names rivals from `disputed_by` that do not rule back; `decision` names a heading in [decisions.md](decisions.md) that records the owner's ruling. Adding, changing or removing a ruling makes a pull request big, so it waits for the owner | yes |
 
 The hash covers the claim, each source's id and words, and each passage's full text. Change any of them and `compared` lapses, which is an error until the fact is compared again or set back.
 
@@ -225,7 +226,7 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 | Every beat has its own `id` and a `see`: something visible that happens. A camera move alone does not count | `see` must exist. Whether it is an event is judged by the owner and the test viewer |
 | A beat names `facts`, or `without_fact`: `guess`, `question`, `transition` or `label` | yes |
 | A fact that is not `compared` gives a warning | yes |
-| A disputed fact gives a warning unless the beat says so and sets `says_disputed` | yes |
+| A disputed fact gives a warning unless the beat says so and sets `says_disputed`, or the owner has ruled it over every rival (`ruling`). The overruled side still warns | yes |
 
 ## Reviews: `content/reviews/SCRIPT.json`
 

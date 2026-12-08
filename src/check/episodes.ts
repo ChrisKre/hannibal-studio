@@ -10,7 +10,7 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { type Fact, type Issue, type Project, type Review, type Script, scriptHash, type Source, type Verdict } from "./content.ts";
+import { type Fact, type Issue, openRivals, type Project, type Review, type Script, scriptHash, type Source, type Verdict } from "./content.ts";
 import { type Event, parseDate } from "./context.ts";
 import { checkSeen, type Seen } from "./outline.ts";
 
@@ -261,7 +261,8 @@ function checkParts(p: Project, e: Episode, err: (t: string) => void, warn: (t: 
       }
     }
     for (const f of named) {
-      const rivals = p.read<Fact>("facts", f)?.disputed_by ?? [];
+      const fact = p.read<Fact>("facts", f);
+      const rivals = fact ? openRivals(fact) : [];
       if (rivals.length && !rivals.some((r) => named.has(r))) warn(`${at} uses the disputed fact "${f}" without its rival (${rivals.join(", ")}): name both, so the video says the sources disagree`);
     }
   }
