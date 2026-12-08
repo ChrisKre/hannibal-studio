@@ -152,6 +152,7 @@ export function beatHash(b: { text: string; see?: string; facts?: string[]; with
 /** What is wrong with a brief's answers to the owner (#158): a decline without a reason, a reply to an unknown state. */
 export function replyProblems(b: Brief): string[] {
   const out: string[] = [];
+  for (const c of b.changes) if (!Array.isArray(c.answers)) out.push(`v${c.version}: a change lists the issues it answers in "answers" ([] for none); the page cannot draw it without`);
   for (const c of b.changes)
     for (const r of c.replies ?? []) {
       if (!["answered", "declined", "open"].includes(r.state)) out.push(`v${c.version}: comment ${r.comment} has the state "${r.state}" (answered, declined or open)`);
