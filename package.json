@@ -28,6 +28,7 @@
     "scene": "node src/cli/studio.ts scene",
     "preview": "node src/cli/studio.ts preview",
     "pages": "node src/cli/studio.ts pages",
+    "elements": "node src/cli/studio.ts elements",
     "storyboard": "node src/cli/studio.ts storyboard"
   },
   "dependencies": {

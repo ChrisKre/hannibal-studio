@@ -61,7 +61,7 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .back{display:inline-block;margin-bottom:10px;font-size:14px}
 .tabs{display:flex;gap:6px;margin:14px 0 4px}.tabs button{font:inherit;font-size:14px;min-height:38px;padding:6px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:none;background:var(--bg);color:var(--mute);cursor:pointer}.tabs button.on{background:var(--card);color:var(--ink);font-weight:600}
 .board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.cast{margin:0;padding-left:1.1em}.cast li{margin:2px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
 .card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
 .card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
@@ -199,6 +199,10 @@ function episode(e) {
 }
 
 let tab = "script";
+/** A beat's cast list (#185): one line per thing on screen, each an element of the catalogue. */
+function castList(x) {
+  return `<ul class="cast">${x.cast.map((c) => `<li><b>${esc(c.id)}</b>: ${esc(c.element)}${c.side ? " · " + esc(c.side) : ""}${(c.count || 1) > 1 ? " ×" + Number(c.count) : ""}${c.for ? " · for " + esc(c.for) : ""}${c.do.length ? " · " + esc(c.do.join(", ")) : " · stands"} · <i>${esc(c.where)}</i> ${c.facts && c.facts.length ? `<span class="tag fact">fact</span><span class="id">${c.facts.map(esc).join(", ")}</span>` : `<span class="tag ${esc(c.tag || "invented")}">${esc(c.tag || "")}</span>${esc(c.why || "")}`}</li>`).join("")}</ul>`;
+}
 function boardView(e) {
   if (!e.boards.length) return `<p class="meta">No storyboard yet for this episode.</p>`;
   return e.boards.map((b) => {
@@ -215,7 +219,7 @@ function boardView(e) {
       <p class="sent">${esc(x.text)}</p><p><b>${esc(x.happens)}</b></p>
       <dl><dt>Camera</dt><dd>${esc(x.camera.start)} → ${esc(x.camera.end)}. <i>${esc(x.camera.why)}</i></dd>
       <dt>Time</dt><dd>${esc(x.time.light)}, ${esc(x.time.hour)} <span class="tag ${x.time.sure === "fact" ? "fact" : "assumed"}">${esc(x.time.sure)}</span>${x.time.why ? " " + esc(x.time.why) : ""}</dd>
-      <dt>Signs</dt><dd>${esc(x.units.join("; "))}</dd>
+      ${x.cast ? `<dt>Cast</dt><dd>${castList(x)}${tick(e.id, "cast:" + x.id, "Cast is right")}${x.cast_state === "approved" ? `<span class="badge kept">cast approved</span>` : x.cast_state === "changed" ? `<span class="w">The cast changed since you approved it.</span>` : ""}</dd>` : `<dt>Signs</dt><dd>${esc((x.units || []).join("; "))}</dd>`}
       ${x.effects.length ? `<dt>Effects</dt><dd>${esc(x.effects.join(", "))}</dd>` : ""}
       ${x.words.length ? `<dt>On screen</dt><dd>${esc(x.words.join("; "))}</dd>` : ""}
       ${x.sound ? `<dt>Sound</dt><dd>${esc(x.sound)}</dd>` : ""}

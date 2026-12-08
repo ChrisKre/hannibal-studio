@@ -14,7 +14,7 @@ import { checkProject, type Fact, type Issue, Project, type Review, type Script,
 import { type Entity, type Event } from "../check/context.ts";
 import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
-import { type Brief, type BriefBeat, beatHash } from "../scene/brief.ts";
+import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { beatTimes, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
 
@@ -99,7 +99,7 @@ export interface BoardView extends Omit<Brief, "beats"> {
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
-  beats: (BriefBeat & { text: string; out_of_date: boolean; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
+  beats: (BriefBeat & { text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
 }
 export interface PagesData {
   built: string;
@@ -243,7 +243,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
       const has = b.scene && x.still !== undefined && existsSync(renderOf(root, b.scene, x.still));
       const t = times.find((y) => y.id === x.id);
       return {
-        ...x, text: sb?.text ?? "", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
+        ...x, text: sb?.text ?? "", cast_state: !x.cast_approved || !x.cast ? "none" : castHash(x.cast) === x.cast_approved.hash ? "approved" : "changed", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
         prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
         span: t ? [t.start, t.end] as [number, number] : null,
       };

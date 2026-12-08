@@ -376,7 +376,9 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
       const side = pt.theme.sides[what.side] ?? pt.theme.sides.column!;
       // Boats and swimming horses are smaller than the troops they carry or follow, so the river reads between them.
       const small = k.kind === "boats" || k.kind === "horses" || k.kind === "ships" ? 0.72 : 1;
-      counter(ctx, x, y, counterSize(view.mpu, column) * small * u * (1 - 0.45 * k.falling), side, what.sign, pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
+      // The catalogue element picks the sign where it says more than the old kind did (#182).
+      const sign: Sign = k.element === "counter.horse" ? "horse" : k.element === "counter.foot" ? "foot" : what.sign;
+      counter(ctx, x, y, counterSize(view.mpu, column) * small * u * (1 - 0.45 * k.falling), side, sign, pt.counters, { alpha: 1 - 0.7 * k.falling, turn: k.falling * 2.4, seed: k.index + 1 });
     } else if (k.kind === "fire") {
       const flicker = 0.78 + 0.22 * Math.sin(m.t * 9.1 + k.index * 1.7) * Math.sin(m.t * 5.3 + k.index * 0.9);
       const r = (pt ? 13 : 6) * u;

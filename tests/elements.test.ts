@@ -1,0 +1,75 @@
+/**
+ * The element catalogue (#182) and cast lists (#185): who and what split, unknown elements refused, the counter rule,
+ * evidence per entry. Invented briefs and groups with known answers.
+ */
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
+import { elementOf, ELEMENTS, SIDES } from "../src/scene/elements.ts";
+import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
+
+const DRAWN = ["counter", "heroCounter", "prop", "arrow", "fire", "flash", "smoke", "light", "label", "caption", "scroll"];
+
+test("Catalogue: ids are unique, every element names a known drawing, sides and params are well formed", () => {
+  assert.equal(new Set(ELEMENTS.map((e) => e.id)).size, ELEMENTS.length);
+  for (const e of ELEMENTS) {
+    assert.ok(DRAWN.includes(e.draw), `${e.id}: draw "${e.draw}"`);
+    if (e.sides !== "any") for (const s of e.sides) assert.ok(SIDES.includes(s), `${e.id}: side ${s}`);
+    assert.ok(e.verbs.length, `${e.id}: no verbs`);
+    for (const p of e.params) if (p.range) assert.ok(p.range[0] <= p.range[1], `${e.id}.${p.name}`);
+  }
+  assert.throws(() => elementOf("dragon"), /no element "dragon" in the catalogue/);
+});
+
+const group = (g: Partial<Group>): Group => ({ id: "g", count: 1, basis: "invented", keys: [], ...g }) as Group;
+
+test("Who and what: every old kind becomes an element and a side and back; unknown elements and wrong sides are refused", () => {
+  for (const k of GROUP_KINDS) {
+    const g = whoAndWhat(group({ kind: k }));
+    assert.equal(g.element, KIND_ELEMENT[k].element);
+    assert.equal(g.side, KIND_ELEMENT[k].side);
+    // Named the new way, the drawing code gets the same kind back.
+    const again = whoAndWhat(group({ element: g.element, side: g.side, ...(g.for ? { for: g.for } : {}) }));
+    assert.equal(again.kind, k, `${k} via ${g.element}/${g.side}`);
+  }
+  assert.equal(whoAndWhat(group({ element: "counter.foot", side: "rome" })).kind, "romans");
+  assert.equal(whoAndWhat(group({ element: "raft", side: "carthage" })).kind, "boats");
+  assert.throws(() => whoAndWhat(group({ element: "dragon", side: "carthage" })), /no element "dragon"/);
+  assert.throws(() => whoAndWhat(group({ element: "elephant", side: "rome" })), /cannot be on side "rome"/);
+  assert.throws(() => whoAndWhat(group({ element: "caption", side: "neutral" })), /not drawn as a group/);
+  assert.throws(() => whoAndWhat(group({ element: "counter.foot" })), /name an element and a side/);
+});
+
+const brief = (cast: CastEntry[], extra: object = {}): Brief =>
+  ({ format: 1, script: "s", episode: "e", version: 1, fidelity: "board", changes: [], approved: null, header: {} as Brief["header"], beats: [{ id: "b", made_from: "", stage: "x", camera: { start: "", end: "", why: "" }, happens: "", layers: [], cast, time: { light: "day", hour: "", sure: "assumed" }, effects: [], words: [], sources: [], ...extra }] });
+const army: CastEntry = { id: "heer", element: "counter.column", side: "carthage", do: ["move"], where: "west bank", facts: ["f1"] };
+const texts = (b: Brief, fact?: (f: string) => boolean) => castProblems(b, fact).map((x) => `${x.level}: ${x.text}`);
+
+test("Cast list: a good one passes; each broken rule is named", () => {
+  assert.deepEqual(texts(brief([army])), []);
+  const bad = texts(brief([
+    { id: "a", element: "dragon", do: [], where: "x", facts: ["f1"] },
+    { id: "b", element: "counter.foot", side: "gauls", count: 3, do: ["fly"], where: "", tag: "invented" },
+    { id: "c", element: "boat", side: "carthage", count: 6, params: { size: 9, hue: 1 }, do: [], where: "bank", facts: ["nope"] },
+    { id: "c", element: "elephant", side: "rome", do: [], where: "bank", tag: "invented", why: "picture" },
+  ]), (f) => f === "f1");
+  const has = (re: RegExp) => assert.ok(bad.some((x) => re.test(x)), `${re} in\n${bad.join("\n")}`);
+  has(/error: .*a: no element "dragon"/);
+  has(/error: .*b: a counter stands for one body; 3 bodies are 3 entries/);
+  has(/error: .*b: "counter.foot" cannot "fly"/);
+  has(/error: .*b: say in "where"/);
+  has(/error: .*b: name the facts it rests on, or tag it/);
+  has(/error: .*c: size 9 is outside 0.6–1.6/);
+  has(/error: .*c: "boat" has no param "hue"/);
+  has(/error: .*c: no fact "nope"/);
+  has(/error: .*c: the id is used twice/);
+  has(/error: .*"elephant" needs a side of carthage, not "rome"/);
+  assert.deepEqual(texts(brief([{ ...army, do: [] }])), ["error: beat b: nothing in the cast does anything; a beat needs something visible that happens"]);
+});
+
+test("Cast list: more counters than the rule allows, and a cast changed since it was approved, are warnings", () => {
+  const many = Array.from({ length: 9 }, (_, i) => ({ ...army, id: `k${i}`, element: "counter.foot" }));
+  assert.deepEqual(texts(brief(many)), ["warning: beat b: 9 counters on screen, more than 8 (the counter rule, a proposal)"]);
+  assert.deepEqual(texts(brief([army], { cast_approved: { hash: castHash([army]), at: "2026-12-08T10:00:00Z" } })), []);
+  assert.deepEqual(texts(brief([{ ...army, where: "east bank" }], { cast_approved: { hash: castHash([army]), at: "2026-12-08T10:00:00Z" } })), ["warning: beat b: the cast changed since the owner approved it on 2026-12-08"]);
+});

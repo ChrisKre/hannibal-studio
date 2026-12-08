@@ -64,8 +64,21 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Hannibal's army: one counter (one body the sources name)"
+   "cast": [
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [
+      "appear",
+      "move"
+     ],
+     "where": "Comes in from the west-southwest, halts on the west bank at the crossing place (reckoned: about four days' march from the sea)",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    }
    ],
    "time": {
     "light": "evening",
@@ -121,9 +134,48 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Scipio's fleet: five ships as props (look of close props open)",
-    "Scipio's army: one counter, Roman red (proposal)"
+   "cast": [
+    {
+     "id": "schiffe",
+     "element": "ship",
+     "side": "rome",
+     "count": 5,
+     "for": "publius-scipio",
+     "do": [
+      "move",
+      "land"
+     ],
+     "where": "Along today's coast from the east, to the drawn mouth of the Rhône near Massalia",
+     "facts": [
+      "scipio-lands-at-massalia",
+      "scipio-consul"
+     ]
+    },
+    {
+     "id": "rom",
+     "element": "counter.foot",
+     "side": "rome",
+     "for": "publius-scipio",
+     "do": [
+      "appear"
+     ],
+     "where": "Ashore at the drawn mouth, far downstream of Hannibal's army",
+     "facts": [
+      "scipio-lands-at-massalia",
+      "scipio-thinks-hannibal-far"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "Stays on the west bank at the crossing place, small in the wide view",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    }
    ],
    "time": {
     "light": "evening",
@@ -176,9 +228,34 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Boats and canoes: props, 18 drawn, not a count",
-    "The army: one counter behind the bank"
+   "cast": [
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "params": {
+      "size": 1
+     },
+     "do": [
+      "appear"
+     ],
+     "where": "On the water's edge of the west bank, both sides of the crossing place, until the bank is lined",
+     "facts": [
+      "dugout-canoes"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "Just behind the west bank at the crossing place",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    }
    ],
    "time": {
     "light": "evening",
@@ -224,8 +301,42 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Volcae / 'barbarians': one body, drawn as a line of three counters, Gallic blue"
+   "cast": [
+    {
+     "id": "gallier",
+     "element": "counter.foot",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "appear"
+     ],
+     "where": "On the east bank opposite the boats, at the water's edge",
+     "facts": [
+      "volcae-hold-the-far-bank"
+     ]
+    },
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "do": [],
+     "where": "As before: lining the west bank",
+     "facts": [
+      "dugout-canoes"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "As before, behind the west bank",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    }
    ],
    "time": {
     "light": "evening",
@@ -270,8 +381,42 @@
     "paper",
     "counters"
    ],
-   "units": [
-    "As before"
+   "cast": [
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "do": [],
+     "where": "Lining the west bank",
+     "facts": [
+      "dugout-canoes"
+     ]
+    },
+    {
+     "id": "gallier",
+     "element": "counter.foot",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "turn"
+     ],
+     "where": "East bank opposite the boats",
+     "facts": [
+      "volcae-hold-the-far-bank"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "Behind the west bank",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    }
    ],
    "time": {
     "light": "evening",
@@ -309,8 +454,43 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Hanno's detachment: one counter (hero state and a rank 2 standard once a scene can place them, #70)"
+   "cast": [
+    {
+     "id": "hanno",
+     "element": "counter.foot",
+     "side": "carthage",
+     "for": "hanno",
+     "do": [
+      "appear",
+      "move"
+     ],
+     "where": "Leaves the army at the crossing place and marches north along the west bank (no fact gives the road)",
+     "facts": [
+      "hanno-sent-on-the-third-night"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "Stays at the crossing place",
+     "facts": [
+      "rhone-crossing-place"
+     ]
+    },
+    {
+     "id": "gallier",
+     "element": "counter.foot",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [],
+     "where": "Stays on the east bank opposite",
+     "facts": [
+      "volcae-hold-the-far-bank"
+     ]
+    }
    ],
    "time": {
     "light": "night",
@@ -362,8 +542,37 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Hanno's detachment"
+   "cast": [
+    {
+     "id": "hanno",
+     "element": "counter.foot",
+     "side": "carthage",
+     "for": "hanno",
+     "do": [
+      "move"
+     ],
+     "where": "Crosses from the west bank to the east bank at the island, a day's march upstream (reckoned: 200 stades)",
+     "facts": [
+      "hanno-crosses-at-an-island"
+     ]
+    },
+    {
+     "id": "floesse",
+     "element": "raft",
+     "side": "carthage",
+     "count": 2,
+     "for": "hanno",
+     "do": [
+      "appear",
+      "cross",
+      "fade"
+     ],
+     "where": "Beside Hanno's counter, crossing the river at the island",
+     "facts": [
+      "hanno-crosses-at-an-island",
+      "livy-hanno-orders"
+     ]
+    }
    ],
    "time": {
     "light": "night → day",
@@ -424,9 +633,65 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Hanno's detachment",
-    "The army at the boats"
+   "cast": [
+    {
+     "id": "hanno",
+     "element": "counter.foot",
+     "side": "carthage",
+     "for": "hanno",
+     "do": [
+      "move"
+     ],
+     "where": "Marches south along the east bank towards the Gauls' backs",
+     "facts": [
+      "smoke-signal",
+      "crossing-on-the-fifth-night"
+     ]
+    },
+    {
+     "id": "rauch",
+     "element": "smoke",
+     "side": "neutral",
+     "params": {
+      "seconds": 6
+     },
+     "do": [
+      "rise"
+     ],
+     "where": "Rises from Hanno's counter on the east bank, upstream of the Gauls",
+     "facts": [
+      "smoke-signal"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [
+      "move"
+     ],
+     "where": "Moves down to the boats at the crossing place",
+     "facts": [
+      "crossing-on-the-fifth-night"
+     ]
+    },
+    {
+     "id": "grosse-boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 3,
+     "params": {
+      "size": 1.5
+     },
+     "do": [
+      "appear"
+     ],
+     "where": "Appear on the upstream side of the canoes at the crossing place",
+     "facts": [
+      "boats-break-the-current"
+     ]
+    }
    ],
    "time": {
     "light": "night",
@@ -485,9 +750,75 @@
     "paper",
     "counters"
    ],
-   "units": [
-    "Larger boats, canoes, horses: props",
-    "Gallic line"
+   "cast": [
+    {
+     "id": "grosse-boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 3,
+     "params": {
+      "size": 1.5
+     },
+     "do": [
+      "cross"
+     ],
+     "where": "Upstream row, crossing west to east",
+     "facts": [
+      "boats-break-the-current"
+     ]
+    },
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "do": [
+      "cross"
+     ],
+     "where": "In the lee of the larger boats, crossing west to east",
+     "facts": [
+      "boats-break-the-current"
+     ]
+    },
+    {
+     "id": "pferde",
+     "element": "horse",
+     "side": "carthage",
+     "count": 4,
+     "do": [
+      "swim"
+     ],
+     "where": "Behind the sterns of the boats, swimming",
+     "facts": [
+      "boats-break-the-current"
+     ]
+    },
+    {
+     "id": "gallier",
+     "element": "counter.foot",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "move"
+     ],
+     "where": "Moves down to the water on the east bank",
+     "facts": [
+      "shouting-on-both-banks"
+     ]
+    },
+    {
+     "id": "hanno",
+     "element": "counter.foot",
+     "side": "carthage",
+     "for": "hanno",
+     "do": [
+      "move"
+     ],
+     "where": "On the east bank behind the Gauls, closing in",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    }
    ],
    "time": {
     "light": "night → day",
@@ -546,10 +877,88 @@
     "counters",
     "words"
    ],
-   "units": [
-    "Hanno's detachment",
-    "Gallic line, routed",
-    "Boats landing"
+   "cast": [
+    {
+     "id": "hanno",
+     "element": "counter.foot",
+     "side": "carthage",
+     "for": "hanno",
+     "do": [
+      "move"
+     ],
+     "where": "Strikes the Gauls' camp behind their line",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    },
+    {
+     "id": "schlag",
+     "element": "flash",
+     "params": {
+      "seconds": 1
+     },
+     "do": [
+      "strike"
+     ],
+     "where": "On the Gauls' camp",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    },
+    {
+     "id": "lager",
+     "element": "camp",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "appear",
+      "burn"
+     ],
+     "where": "Behind the Gauls' line on the east bank; shown only now (its place is invented)",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    },
+    {
+     "id": "feuer",
+     "element": "fire",
+     "side": "neutral",
+     "count": 3,
+     "do": [
+      "appear"
+     ],
+     "where": "On the Gauls' camp (Polybius: burned; Livy: taken, said in the caption)",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    },
+    {
+     "id": "gallier",
+     "element": "counter.foot",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "rout",
+      "fade"
+     ],
+     "where": "Breaks from the water's edge and flees away from the river, eastward (the direction is invented)",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    },
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "do": [
+      "cross"
+     ],
+     "where": "The first boats touch the east bank",
+     "facts": [
+      "boats-break-the-current"
+     ]
+    }
    ],
    "time": {
     "light": "day",
@@ -597,10 +1006,59 @@
     "paper",
     "counters"
    ],
-   "units": [
-    "The army: one counter",
-    "Its camp: one sign",
-    "Boats: props shuttling once"
+   "cast": [
+    {
+     "id": "boote",
+     "element": "boat",
+     "side": "carthage",
+     "count": 18,
+     "do": [
+      "shuttle"
+     ],
+     "where": "Back to the west bank and over again, once",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [
+      "move"
+     ],
+     "where": "Crosses from the west bank to the east bank at the crossing place",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    },
+    {
+     "id": "lager-karthago",
+     "element": "camp",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [
+      "appear"
+     ],
+     "where": "By the river on the east bank at the crossing place",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    },
+    {
+     "id": "lager",
+     "element": "camp",
+     "side": "gauls",
+     "for": "volcae",
+     "do": [
+      "fade"
+     ],
+     "where": "The Gauls' camp, still burning out",
+     "facts": [
+      "gauls-caught-from-behind"
+     ]
+    }
    ],
    "time": {
     "light": "day",
@@ -644,8 +1102,43 @@
     "paper",
     "counters"
    ],
-   "units": [
-    "Elephants: six props for thirty-seven"
+   "cast": [
+    {
+     "id": "elefanten",
+     "element": "elephant",
+     "side": "carthage",
+     "count": 6,
+     "for": "elephants",
+     "do": [
+      "appear"
+     ],
+     "where": "On the west bank at the water's edge, at the crossing place",
+     "facts": [
+      "elephants-thirty-seven"
+     ]
+    },
+    {
+     "id": "lager-karthago",
+     "element": "camp",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "As before, east bank",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    },
+    {
+     "id": "heer",
+     "element": "counter.column",
+     "side": "carthage",
+     "for": "carthaginian-army",
+     "do": [],
+     "where": "On the east bank by the camp",
+     "facts": [
+      "army-across-and-camped"
+     ]
+    }
    ],
    "time": {
     "light": "day",
