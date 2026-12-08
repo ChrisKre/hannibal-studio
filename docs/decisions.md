@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 8 December 2026: a showrunner for the series, as a weekly routine
+
+| Decision | Why |
+|---|---|
+| **A showrunner looks after the whole series** (owner, 8 Dec, Script thread, on [#226](https://github.com/ChrisKre/hannibal-studio/issues/226); [design](design/series-structure.md), [role draft](design/roles/showrunner.md)): it builds and refines a series plan over time from the facts and the Propose run's changes (threads, setups and payoffs, who is introduced where, each episode's recap and cliffhanger, ideas for callbacks and transitions). The screenwriter takes its input; the showrunner writes no beats. Propose keeps the outline's events; the showrunner writes the series layer | The screenwriter looks at one episode; nobody kept the arc across thirty |
+| **It becomes a weekly routine after one run by hand** (owner, card): the hand run plans episodes 1 to 7, episode 4 in full; the routine is defined and scheduled only after the owner has seen that run | Series ideas need weeks of facts to work with, and one review a week instead of seven; the plan's rule that work is done by hand before it is automated |
+| **No template: each episode is its own story**, with shared building blocks chosen per episode. The frame counts inside the 20 minutes; a title card every episode; flashbacks may look different per episode; no previews, episodes end on a cliffhanger (owner, 8 Dec) | The owner's answers on the series page |
+
 ## 8 December 2026: Carthage's counters in dark green, without a rim
 
 | Decision | Why |
