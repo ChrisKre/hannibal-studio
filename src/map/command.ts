@@ -3,12 +3,21 @@
  * `npm run map -- build [STAGE]`                   relief, rivers and saddle into data/cache/map/STAGE, record in data/map
  * `npm run map -- stills [STAGE [SHOT…]]`          the owner's stills, drawn by headless Chrome, into renders/map
  *      `--look painted [--light R]`                 in the painted look (docs/style.md) instead of fresco
+ *      `--realms YEAR`                              with the realms of that year BC (data/map/realms.json), painted only
  */
 import { lookArgs } from "../scene/command.ts";
 import { fetchInputs } from "./provenance.ts";
 
 export async function map(root: string, args: string[]): Promise<number> {
-  const [sub, ...more] = args;
+  const [sub, ...all] = args;
+  // --realms YEAR: the realms of a year BC on painted stills.
+  const at = all.indexOf("--realms");
+  const realms = at >= 0 ? all[at + 1] : undefined;
+  if (at >= 0 && !/^\d+$/.test(realms ?? "")) {
+    console.error("--realms takes a year BC, such as --realms 218");
+    return 1;
+  }
+  const more = at >= 0 ? [...all.slice(0, at), ...all.slice(at + 2)] : all;
   // --look and --light take a value (also when npm kept the option for itself); every other --word is a flag.
   let valued: { look?: string; light?: string } = {};
   let rest = more;
@@ -47,13 +56,13 @@ export async function map(root: string, args: string[]): Promise<number> {
     }
     if (sub === "stills") {
       const { stills } = await import("./stills.ts");
-      for (const line of await stills(root, names[0] ?? "alps", { only: names.slice(1), look: valued.look, light: valued.light })) console.log(line);
+      for (const line of await stills(root, names[0] ?? "alps", { only: names.slice(1), look: valued.look, light: valued.light, realms })) console.log(line);
       return 0;
     }
   } catch (e) {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--look painted [--light day|evening|golden]]");
+  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--look painted [--light day|evening|golden] [--realms YEAR]]");
   return 1;
 }

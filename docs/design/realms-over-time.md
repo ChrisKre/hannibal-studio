@@ -1,6 +1,6 @@
 # Design topic: realms coloured on the campaign map, over time
 
-**Status: open.** Nothing here is decided. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
+**Status: open.** Nothing here is decided, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), still open for colours, kinds and edges. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
 ## What the owner asked
 
@@ -100,3 +100,9 @@ Findings, 8 December 2026, on the owner's question whether the events that recol
 - **By day only where a source gives the day.** The ancient writers mostly give the year (often the consular year), sometimes the season, rarely a day. Cannae has a Roman calendar date (Livy, Gellius, Macrobius), which is not a day in our calendar without a reckoning. Most changes of side (the towns of the south after Cannae, Livy 22.61) are given only as "after the battle" or "in that year". So each change carries the precision its passage gives (`year`, `season`, `after EVENT`, `day`), and the order of events matters more than the day.
 - **The yearly snapshots of the routine (#202)** are then just the state at the end of each year; a scene uses the state at its event, which can fall between two snapshots.
 - **Wars won and treaties** (the peace of 241 and the loss of Sicily, Sardinia in 238, the treaty of 201) are events like any other, with the treaty's terms as facts.
+
+## The first snapshot (8 December 2026)
+
+![The campaign stage with the realms of 218 BC](realms/campaign-218.jpg)
+
+Ten areas in `data/map/realms.json`. Only two rest on facts so far (Saguntum taken; the peoples beyond the Ebro subdued in 218); the other eight wait for [#201](https://github.com/ChrisKre/hannibal-studio/issues/201) and are drawn soft. The colour is laid with the canvas `color` blend (the side's hue on the ground's own light) and a little multiply; a plain multiply turned both sides brown on the meadow. Woods stay above the fill, as in the reference.

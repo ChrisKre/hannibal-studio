@@ -5,7 +5,7 @@
  * Layout is 720 units on the short side. A view is a centre in stage metres and metres per unit.
  */
 import { credit, draw, load, sheet, type Stage, texture, UNITS, type View } from "./ground.ts";
-import { drawPainted, paintStage } from "./painted.ts";
+import { drawPainted, paintStage, type Realms, setRealms } from "./painted.ts";
 import { label as signLabel, loadFonts } from "./signs.ts";
 import { RUNGS, type Rung, THEMES } from "./theme.ts";
 
@@ -100,6 +100,13 @@ async function main(): Promise<void> {
   const names = (params.get("shots") ?? Object.keys(shots).join(",")).split(",");
   if (look === "painted" && data.stage.places?.length) await loadFonts(THEMES.hannibal!);
   const painted = look === "painted" ? paintStage(data.stage, data.relief, [], THEMES.hannibal!, (light as Rung | null) ?? undefined, undefined, data.rivers) : null;
+  // The realms of a year BC (data/map/realms.json), on the painted look only.
+  const year = params.get("realms");
+  if (year !== null) {
+    if (!painted || !/^\d+$/.test(year)) throw new Error("--realms takes a year BC and goes with --look painted");
+    const realms = (await (await fetch("/data/realms.json")).json()) as Realms;
+    setRealms(painted, data.stage as Parameters<typeof setRealms>[1], data.relief, realms, Number(year));
+  }
   const ground = painted ? null : sheet(data.stage, data.relief);
   const canvas = document.createElement("canvas");
   [canvas.width, canvas.height] = [W, H];
@@ -177,7 +184,7 @@ async function main(): Promise<void> {
     }
     credit(ctx, scale, places.length ? "Place positions from the Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, its contributors" : undefined);
     const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
-    await fetch(`/out/${name}${painted ? `-painted${light ? `-${light}` : ""}` : ""}.png`, { method: "POST", body: blob });
+    await fetch(`/out/${name}${painted ? `-painted${light ? `-${light}` : ""}${year !== null ? `-realms-${year}` : ""}` : ""}.png`, { method: "POST", body: blob });
   }
   await fetch("/done", { method: "POST" });
 }
