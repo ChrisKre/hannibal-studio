@@ -61,7 +61,7 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .back{display:inline-block;margin-bottom:10px;font-size:14px}
 .tabs{display:flex;gap:6px;margin:14px 0 4px}.tabs button{font:inherit;font-size:14px;min-height:38px;padding:6px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:none;background:var(--bg);color:var(--mute);cursor:pointer}.tabs button.on{background:var(--card);color:var(--ink);font-weight:600}
 .board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
-.cast{margin:0;padding-left:1.1em}.cast li{margin:2px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.canv{display:grid;grid-template-columns:1fr;gap:4px}.canv figure{margin:0}.canv img{width:100%;display:block}.canv figcaption{font-size:12px;color:var(--mute);padding:2px 8px}.cast{margin:0;padding-left:1.1em}.cast li{margin:2px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
 .card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
 .card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
@@ -97,7 +97,8 @@ const stamp = (iso) => iso ? new Date(iso).toLocaleString([], { dateStyle: "medi
 const st = (t) => { document.getElementById("st").textContent = t; };
 let data = null, db = null, cur = "", open = null;
 /** "#ID" or "#ID/storyboard": the episode and its tab. */
-const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : "script"; };
+const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : "script"; focus = id === "elements" && t ? t : null; };
+let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
 const mine = (id) => (notes[id] ||= blank());
@@ -143,7 +144,27 @@ function overview() {
     <td>${esc(e.setsUp.filter((s) => !s.paidBy.length).map((s) => s.thread).join(", "))}</td></tr>`).join("");
   return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
     <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
+    ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show, each on its own canvas</a>: ${data.elements.length} elements, ${data.elements.filter((x) => x.status === "approved").length} approved.</p>` : ""}
     <h3>About the whole series</h3>${comments("series", "series")}`;
+}
+
+/** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
+function elementsPage() {
+  document.getElementById("where").textContent = "Visual elements";
+  const used = (x) => [...x.used.scenes.map((s) => "scene " + s), ...x.used.briefs.map((b) => "storyboard " + b)].join(", ") || "not used yet";
+  const open = (x) => mine("elements").comments.filter((c) => c.on === "element:" + x.id).length;
+  const rows = data.elements.map((x) => `<tr class="go" data-go="elements/${esc(x.id)}"><td><a href="#elements/${esc(x.id)}">${esc(x.id)}</a></td><td>${esc(x.family)}</td><td>${esc(x.status)} v${Number(x.version)}</td><td>${esc(used(x))}</td><td><code>${esc(x.draw)}</code></td><td class="n">${open(x) || ""}</td><td>${x.canvas.length ? "yes" : esc(x.no_canvas || "not drawn yet")}</td></tr>`).join("");
+  const cards = data.elements.map((x) => `<article class="card" id="element-${esc(x.id)}">
+    ${x.canvas.length ? `<div class="canv">${x.canvas.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.zoom)}" loading="lazy"><figcaption>${esc(c.zoom)}</figcaption></figure>`).join("")}</div>` : `<div class="noimg">No canvas: ${esc(x.no_canvas || "not drawn yet")}</div>`}
+    <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">${esc(x.status)} v${Number(x.version)}</span>${tick("elements", "element:" + x.id, "Looks right")}</header>
+    <p><b>${esc(x.what)}</b></p>
+    <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Count</dt><dd>${esc(x.count_means)}</dd><dt>Sides</dt><dd>${esc(x.sides === "any" ? "any" : x.sides.join(", "))}</dd>
+    <dt>Does</dt><dd>${esc(x.verbs.join(", "))}</dd>${x.params.length ? `<dt>Params</dt><dd>${x.params.map((p) => `${esc(p.name)}${p.range ? ` ${p.range[0]}–${p.range[1]}` : p.values ? ` (${p.values.map(esc).join(", ")})` : ""}: ${esc(p.what)}`).join("<br>")}</dd>` : ""}
+    <dt>Size</dt><dd>${esc(x.scale)}</dd><dt>Look</dt><dd>${esc(x.look)}</dd><dt>Drawn by</dt><dd><code>${esc(x.draw)}</code> in src/web/frame.ts</dd><dt>Used in</dt><dd>${esc(used(x))}</dd></dl>
+    ${comments("elements", "element:" + x.id)}</div></article>`).join("");
+  return `<a class="back" href="#">← Series overview</a><h1>Visual elements</h1><p class="lead">Every thing a scene or a storyboard can show, from the catalogue in the code (<code>npm run elements</code>). Each canvas is drawn by the film's own renderer on open ground beside the Rhône: far, middle and close, every side the element can have, and the ends of its size and its facings in rows below. Tick what looks right; comment on what should change. A tick here is your note: the release that keeps an approved look from changing is the next step (#184).</p>
+    <table class="stack"><thead><tr><th>Element</th><th>Family</th><th>Status</th><th>Used in</th><th>Drawn by</th><th>Comments</th><th>Canvas</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="board">${cards}</div><h3>About the elements as a whole</h3>${comments("elements", "elements")}`;
 }
 
 function episode(e) {
@@ -290,9 +311,10 @@ function orphans(e, b) {
 function render() {
   const e = cur && ep(cur);
   const y = window.scrollY;
-  document.getElementById("view").innerHTML = e ? episode(e) : overview();
+  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
   window.scrollTo(0, y);
+  if (focus) { const el = document.getElementById("element-" + focus); focus = null; if (el) el.scrollIntoView(); }
 }
 
 let busy = {}, again = {};
@@ -306,7 +328,7 @@ async function save(id) {
   busy[id] = false;
   if (again[id]) { again[id] = false; save(id); }
 }
-const here = () => cur && ep(cur) ? cur : "series";
+const here = () => cur === "elements" ? "elements" : cur && ep(cur) ? cur : "series";
 
 document.addEventListener("click", (ev) => {
   const t = ev.target;
@@ -349,7 +371,7 @@ document.addEventListener("change", (ev) => {
   mine(cur).ticks[on] = { ok: ev.target.checked, at: new Date().toISOString() };
   save(cur);
 });
-window.addEventListener("hashchange", () => { route(); open = null; render(); window.scrollTo(0, 0); });
+window.addEventListener("hashchange", () => { route(); open = null; window.scrollTo(0, 0); render(); });
 
 async function start() {
   try { data = await (await fetch("data/pages.json")).json(); }
@@ -362,7 +384,7 @@ async function start() {
   try { db = window.claude ? await window.claude.use("db") : null; } catch (err) { db = null; }
   if (!db) { done = true; clearTimeout(giveUp); render(); return; }
   try {
-    for (const id of ["series", ...data.episodes.map((e) => e.id)]) {
+    for (const id of ["series", "elements", ...data.episodes.map((e) => e.id)]) {
       const d = await db.doc("episodes/" + id).get();
       if (d.exists) notes[id] = { ...blank(), ...d.data() };
       const m = await db.doc("issues/" + id).get();

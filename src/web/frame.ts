@@ -44,6 +44,10 @@ const KIND_SIGNS: Record<string, { side: string; sign: Sign }> = {
   horses: { side: "carthaginians", sign: "horse" },
 };
 
+/** The theme's colour for a mark: its side (#182), with the marching column and the Allobroges in their own. */
+const sideKey = (k: { kind: string; side?: string }): string =>
+  k.kind === "column" ? "column" : k.kind === "allobroges" ? "allobroges" : k.side === "carthage" ? "carthaginians" : k.side === "rome" ? "romans" : k.side === "gauls" ? "gauls" : k.side === "neutral" ? "neutral" : (KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!).side;
+
 /**
  * Props: boats, ships, swimming horses and elephants as small painted miniatures seen from above, lit from the west
  * with a shadow to the east, pointing where `facing` says. Larger than life, like trees from far off: they show what
@@ -367,13 +371,13 @@ export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: n
     ctx.globalAlpha = k.alpha;
     if (pt && PROPS.has(k.kind) && !a.counterProps) {
       const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
-      drawProp(ctx, k.kind, x, y, u * (k.size ?? 1) * Math.max(0.6, Math.min(1.4, 14 / view.mpu)), k.facing, k.alpha, k.index + 1, m.t, pt.theme.sides[what.side] ?? pt.theme.sides.column!);
+      drawProp(ctx, k.kind, x, y, u * (k.size ?? 1) * Math.max(0.6, Math.min(1.4, 14 / view.mpu)), k.facing, k.alpha, k.index + 1, m.t, pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!);
     } else if (pt && k.kind !== "fire") {
       // Painted look: a wood counter. One diagonal for the marching column, crossed diagonals for the others; a
       // counter going over the edge turns, shrinks and fades.
       const column = k.kind === "column";
       const what = KIND_SIGNS[k.kind] ?? KIND_SIGNS.column!;
-      const side = pt.theme.sides[what.side] ?? pt.theme.sides.column!;
+      const side = pt.theme.sides[sideKey(k)] ?? pt.theme.sides[what.side] ?? pt.theme.sides.column!;
       // Boats and swimming horses are smaller than the troops they carry or follow, so the river reads between them.
       const small = k.kind === "boats" || k.kind === "horses" || k.kind === "ships" ? 0.72 : 1;
       // The catalogue element picks the sign where it says more than the old kind did (#182).

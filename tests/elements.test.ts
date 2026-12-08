@@ -73,3 +73,21 @@ test("Cast list: more counters than the rule allows, and a cast changed since it
   assert.deepEqual(texts(brief([army], { cast_approved: { hash: castHash([army]), at: "2026-12-08T10:00:00Z" } })), []);
   assert.deepEqual(texts(brief([{ ...army, where: "east bank" }], { cast_approved: { hash: castHash([army]), at: "2026-12-08T10:00:00Z" } })), ["warning: beat b: the cast changed since the owner approved it on 2026-12-08"]);
 });
+
+test("Canvases: every element but those marked has a scene that resolves, with each side and three stills", async () => {
+  const { canvasOf, NO_CANVAS, ZOOMS } = await import("../src/scene/canvas.ts");
+  const { momentOf, resolve } = await import("../src/scene/model.ts");
+  for (const e of ELEMENTS) {
+    const c = canvasOf(e);
+    if (NO_CANVAS[e.id]) { assert.equal(c, null, e.id); continue; }
+    assert.ok(c, `${e.id} has no canvas`);
+    const s = resolve(c.scene, c.script, null);
+    assert.deepEqual(c.stills.map((x) => x.zoom), ZOOMS.map((z) => z.id));
+    if (e.family === "counter" || e.family === "prop" || e.id === "camp" || e.id === "fire") {
+      const sides = e.sides === "any" ? SIDES : e.sides;
+      for (const side of sides) assert.ok(s.file.groups.some((g) => g.element === e.id && g.side === side), `${e.id}: no ${side}`);
+      // Every still shows the element on screen.
+      for (const st of c.stills) assert.ok(momentOf(s, st.t).marks.some((m) => m.element === e.id && m.alpha > 0.9), `${e.id} at ${st.zoom}`);
+    }
+  }
+});
