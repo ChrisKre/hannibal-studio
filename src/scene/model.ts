@@ -642,9 +642,12 @@ function fightMarks(s: Scene, t: number, marks: Mark[]): void {
     if (t < a) continue;
     const deaths = deathsOf(s, x);
     const dead = (m: Mark) => m.group === x.loser && deaths.has(m.index) && t >= deaths.get(m.index)! + FIGHT.fade;
-    // The dead stay gone after the fight.
+    // The dead stay gone after the fight; the loser's survivors keep half their cracks into later fights.
     for (let i = marks.length - 1; i >= 0; i--) if (dead(marks[i]!)) marks.splice(i, 1);
-    if (t > b) continue;
+    if (t > b) {
+      for (const m of marks) if (m.group === x.loser && !deaths.has(m.index)) m.crack = Math.max(m.crack ?? 0, 0.5);
+      continue;
+    }
     const side = (id: string) => marks.filter((m) => m.group === id).sort((p, q) => p.index - q.index);
     const [ma, mb] = [side(x.a), side(x.b)];
     const living = (m: Mark) => !(m.group === x.loser && deaths.has(m.index) && t >= deaths.get(m.index)!);
@@ -657,7 +660,9 @@ function fightMarks(s: Scene, t: number, marks: Mark[]): void {
         if (m.group !== x.loser) return;
         const death = deaths.get(m.index);
         // Cracks spread through the fight; a mark that lives keeps them at half.
-        m.crack = death === undefined ? 0.5 * ease((t - a) / (b - a)) : Math.min(1, (t - a) / (death - a));
+        // A mark cracked in an earlier fight starts from there.
+        const was = m.crack ?? 0;
+        m.crack = death === undefined ? Math.max(was, 0.5 * ease((t - a) / (b - a))) : Math.max(was, Math.min(1, (t - a) / (death - a)));
         if (death !== undefined && t >= death) {
           m.alpha *= 1 - ease((t - death) / FIGHT.fade);
           m.engage = 0;

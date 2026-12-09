@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v3",
+  "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v3 (storyboard v8: on the 20 m crossing stage, real banks)",
   "script": "rhone-uebergang",
-  "stage": "rhone",
+  "stage": "rhone-crossing",
   "status": "draft",
   "timing": {
     "words_per_minute": 130,
@@ -13,62 +13,62 @@
   "places": {
     "crossing": {
       "at": [
-        -12900,
-        -41700
+        -6459,
+        -12820
       ],
-      "why": "The crossing stage's mark `crossing` (data/map/rhone-crossing.json), 4.6400 E 43.7747 N, projected onto the Rhône stage: reckoned by the studio from Polybius's 'about four days' march from the sea'; no source names the place."
+      "why": "The crossing stage's mark `crossing` (data/map/rhone-crossing.json), 4.6400 E 43.7747 N: reckoned by the studio from Polybius's 'about four days' march from the sea'; no source names the place."
     },
     "hanno-crossing": {
       "at": [
-        1620,
-        -16111
+        8036,
+        12783
       ],
-      "why": "The crossing stage's mark `hanno`, 4.8202 E 44.0050 N, projected onto the Rhône stage: reckoned 200 stades up the drawn river from `crossing`. No island is drawn: today's river says nothing of the islands of 218 BC."
+      "why": "The crossing stage's mark `hanno`, 4.8202 E 44.0050 N: reckoned 200 stades up the drawn river from `crossing`. No island is drawn: today's river says nothing of the islands of 218 BC."
     },
     "mouth": {
       "at": [
-        -3600,
-        -83600
+        2881,
+        -54711
       ],
       "why": "Chosen: where the drawn Rhône reaches today's sea on this stage. Scipio landed at 'the first mouth' (Polybius; Livy 'the nearest'); the mouths of 218 BC and the coast then are not drawn (docs/map.md, The Rhône stage)."
     },
     "gallic-camp": {
       "at": [
-        -8762,
-        -40500
+        -2322,
+        -11616
       ],
       "why": "Invented for the picture: no fact places the Gauls' camp. Polybius and Livy only say Hanno's men fell on it from behind; it is drawn a few kilometres back from the far bank, opposite the crossing."
     },
     "column-from": {
       "at": [
-        -38000,
-        -47000
+        -31554,
+        -18144
       ],
       "why": "Chosen: the column comes in from the west-southwest, the way from the Pyrenees; no fact gives the road to the river."
     }
   },
   "near": [
     [
-      -22000,
-      -45000
+      -15556,
+      -16129
     ],
     [
-      -14000,
-      -38000
+      -7563,
+      -9121
     ],
     [
-      -8000,
-      -20000
+      -1580,
+      8885
     ],
     "hanno-crossing",
     [
-      -10425,
-      -30180
+      -3995,
+      -1298
     ],
     "crossing",
     [
-      -15060,
-      -48225
+      -8613,
+      -19347
     ],
     "gallic-camp"
   ],
@@ -117,11 +117,8 @@
   "camera": [
     {
       "at": "der-fluss",
-      "look": [
-        -6000,
-        -58000
-      ],
-      "width_km": 110
+      "look": "crossing",
+      "width_km": 50
     },
     {
       "at": "der-fluss +5",
@@ -133,8 +130,8 @@
       "at": "rom +6.5",
       "seconds": 0,
       "look": [
-        2000,
-        -69000
+        8467,
+        -40106
       ],
       "width_km": 100
     },
@@ -148,8 +145,8 @@
       "at": "das-andere-ufer +0.3",
       "seconds": 2,
       "look": [
-        -11136,
-        -41300
+        -4696,
+        -12418
       ],
       "width_km": 20
     },
@@ -163,8 +160,8 @@
       "at": "hanno +1",
       "seconds": 4,
       "look": [
-        -6000,
-        -29200
+        429,
+        -313
       ],
       "width_km": 52
     },
@@ -178,8 +175,8 @@
       "at": "rauch",
       "seconds": 3.5,
       "look": [
-        -8800,
-        -35500
+        -2365,
+        -6616
       ],
       "width_km": 26
     },
@@ -208,13 +205,13 @@
       "width_km": 17
     },
     {
-      "at": "von-hinten +2",
-      "seconds": 1.8,
+      "at": "von-hinten +5.5",
+      "seconds": 2.5,
       "look": [
-        -11900,
-        -41700
+        -5859,
+        -12869
       ],
-      "width_km": 9
+      "width_km": 8
     },
     {
       "at": "drueben",
@@ -292,12 +289,12 @@
           "seconds": 3,
           "line": [
             [
-              -14587,
-              -41700
+              -8146,
+              -12822
             ],
             [
-              -14587,
-              -41700
+              -8146,
+              -12822
             ]
           ]
         },
@@ -306,12 +303,12 @@
           "seconds": 5,
           "line": [
             [
-              -11187,
-              -41700
+              -4746,
+              -12818
             ],
             [
-              -11187,
-              -41700
+              -4746,
+              -12818
             ]
           ]
         }
@@ -340,12 +337,12 @@
           "at": "drueben +4",
           "line": [
             [
-              -9667,
-              -40800
+              -3227,
+              -11917
             ],
             [
-              -9667,
-              -40800
+              -3227,
+              -11917
             ]
           ],
           "alpha": 0
@@ -354,153 +351,6 @@
           "at": "drueben +4",
           "seconds": 1,
           "alpha": 0.85
-        }
-      ]
-    },
-    {
-      "id": "schiffe",
-      "element": "ship",
-      "side": "rome",
-      "for": "publius-scipio",
-      "count": 5,
-      "basis": "source",
-      "facts": [
-        "scipio-lands-at-massalia"
-      ],
-      "note": "Scipio's fleet as five ships: sixty are not counted out. Along today's coast from the east.",
-      "keys": [
-        {
-          "at": "rom +6.5",
-          "alpha": 0,
-          "facing": 290,
-          "points": [
-            {
-              "place": "mouth",
-              "shift": [
-                9000,
-                -10500
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                12000,
-                -10800
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                15000,
-                -11000
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                18000,
-                -11200
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                21000,
-                -11400
-              ]
-            }
-          ]
-        },
-        {
-          "at": "rom +6.5",
-          "seconds": 0.4,
-          "alpha": 1
-        },
-        {
-          "at": "rom +6.5",
-          "seconds": 2.6,
-          "points": [
-            {
-              "place": "mouth",
-              "shift": [
-                4000,
-                -8000
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                8000,
-                -8000
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                12000,
-                -8000
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                16000,
-                -8000
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                20000,
-                -8000
-              ]
-            }
-          ]
-        },
-        {
-          "at": "boote",
-          "seconds": 0.6,
-          "alpha": 0
-        }
-      ]
-    },
-    {
-      "id": "rom",
-      "element": "counter.foot",
-      "side": "rome",
-      "for": "romans",
-      "count": 1,
-      "basis": "source",
-      "facts": [
-        "scipio-lands-at-massalia",
-        "scipio-thinks-hannibal-far"
-      ],
-      "note": "Scipio's army ashore at the mouth: one counter.",
-      "keys": [
-        {
-          "at": "rom +8.6",
-          "line": [
-            {
-              "place": "mouth",
-              "shift": [
-                3500,
-                300
-              ]
-            },
-            {
-              "place": "mouth",
-              "shift": [
-                3500,
-                300
-              ]
-            }
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "rom +8.6",
-          "seconds": 0.8,
-          "alpha": 1
         }
       ]
     },
@@ -522,16 +372,16 @@
           "facing": 20,
           "points": [
             [
-              -12527,
-              -41246
+              -6087,
+              -12366
             ],
             [
-              -13005,
-              -41850
+              -6564,
+              -12970
             ],
             [
-              -13529,
-              -42465
+              -7088,
+              -13586
             ]
           ]
         },
@@ -550,16 +400,16 @@
           "seconds": 14,
           "points": [
             [
-              -12541,
-              -41285
+              -6101,
+              -12405
             ],
             [
-              -12954,
-              -41773
+              -6513,
+              -12893
             ],
             [
-              -13389,
-              -42310
+              -6948,
+              -13431
             ]
           ]
         },
@@ -573,16 +423,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12527,
-              -41246
+              -6087,
+              -12366
             ],
             [
-              -13005,
-              -41850
+              -6564,
+              -12970
             ],
             [
-              -13529,
-              -42465
+              -7088,
+              -13586
             ]
           ]
         },
@@ -596,16 +446,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12541,
-              -41285
+              -6101,
+              -12405
             ],
             [
-              -12954,
-              -41773
+              -6513,
+              -12893
             ],
             [
-              -13389,
-              -42310
+              -6948,
+              -13431
             ]
           ]
         },
@@ -633,16 +483,16 @@
           "facing": 20,
           "points": [
             [
-              -12165,
-              -39653
+              -5726,
+              -10772
             ],
             [
-              -12153,
-              -40499
+              -5713,
+              -11618
             ],
             [
-              -12449,
-              -41132
+              -6009,
+              -12252
             ]
           ]
         },
@@ -661,16 +511,16 @@
           "seconds": 14,
           "points": [
             [
-              -12065,
-              -40036
+              -5626,
+              -11155
             ],
             [
-              -12160,
-              -40517
+              -5720,
+              -11636
             ],
             [
-              -12345,
-              -41008
+              -5905,
+              -12128
             ]
           ]
         },
@@ -684,16 +534,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12165,
-              -39653
+              -5726,
+              -10772
             ],
             [
-              -12153,
-              -40499
+              -5713,
+              -11618
             ],
             [
-              -12449,
-              -41132
+              -6009,
+              -12252
             ]
           ]
         },
@@ -707,16 +557,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12065,
-              -40036
+              -5626,
+              -11155
             ],
             [
-              -12160,
-              -40517
+              -5720,
+              -11636
             ],
             [
-              -12345,
-              -41008
+              -5905,
+              -12128
             ]
           ]
         },
@@ -744,16 +594,16 @@
           "facing": 20,
           "points": [
             [
-              -13623,
-              -42618
+              -7181,
+              -13739
             ],
             [
-              -13937,
-              -43228
+              -7495,
+              -14349
             ],
             [
-              -14088,
-              -43749
+              -7645,
+              -14870
             ]
           ]
         },
@@ -772,16 +622,16 @@
           "seconds": 14,
           "points": [
             [
-              -13621,
-              -42614
+              -7179,
+              -13735
             ],
             [
-              -13899,
-              -43166
+              -7457,
+              -14287
             ],
             [
-              -14103,
-              -43992
+              -7660,
+              -15113
             ]
           ]
         },
@@ -795,16 +645,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -13623,
-              -42618
+              -7181,
+              -13739
             ],
             [
-              -13937,
-              -43228
+              -7495,
+              -14349
             ],
             [
-              -14088,
-              -43749
+              -7645,
+              -14870
             ]
           ]
         },
@@ -818,16 +668,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -13621,
-              -42614
+              -7179,
+              -13735
             ],
             [
-              -13899,
-              -43166
+              -7457,
+              -14287
             ],
             [
-              -14103,
-              -43992
+              -7660,
+              -15113
             ]
           ]
         },
@@ -855,16 +705,16 @@
           "facing": 20,
           "points": [
             [
-              -12075,
-              -38556
+              -5637,
+              -9675
             ],
             [
-              -12172,
-              -39032
+              -5734,
+              -10151
             ],
             [
-              -12177,
-              -39482
+              -5738,
+              -10601
             ]
           ]
         },
@@ -883,16 +733,16 @@
           "seconds": 14,
           "points": [
             [
-              -12100,
-              -38708
+              -5662,
+              -9827
             ],
             [
-              -12180,
-              -39300
+              -5742,
+              -10419
             ],
             [
-              -12091,
-              -39907
+              -5652,
+              -11026
             ]
           ]
         },
@@ -906,16 +756,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12075,
-              -38556
+              -5637,
+              -9675
             ],
             [
-              -12172,
-              -39032
+              -5734,
+              -10151
             ],
             [
-              -12177,
-              -39482
+              -5738,
+              -10601
             ]
           ]
         },
@@ -929,16 +779,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12100,
-              -38708
+              -5662,
+              -9827
             ],
             [
-              -12180,
-              -39300
+              -5742,
+              -10419
             ],
             [
-              -12091,
-              -39907
+              -5652,
+              -11026
             ]
           ]
         },
@@ -966,16 +816,16 @@
           "facing": 20,
           "points": [
             [
-              -14100,
-              -43917
+              -7657,
+              -15038
             ],
             [
-              -14193,
-              -44580
+              -7749,
+              -15701
             ],
             [
-              -14329,
-              -44990
+              -7885,
+              -16111
             ]
           ]
         },
@@ -994,16 +844,16 @@
           "seconds": 14,
           "points": [
             [
-              -14107,
-              -44186
+              -7664,
+              -15307
             ],
             [
-              -14157,
-              -44515
+              -7714,
+              -15636
             ],
             [
-              -14347,
-              -45116
+              -7903,
+              -16237
             ]
           ]
         },
@@ -1017,16 +867,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -14100,
-              -43917
+              -7657,
+              -15038
             ],
             [
-              -14193,
-              -44580
+              -7749,
+              -15701
             ],
             [
-              -14329,
-              -44990
+              -7885,
+              -16111
             ]
           ]
         },
@@ -1040,16 +890,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -14107,
-              -44186
+              -7664,
+              -15307
             ],
             [
-              -14157,
-              -44515
+              -7714,
+              -15636
             ],
             [
-              -14347,
-              -45116
+              -7903,
+              -16237
             ]
           ]
         },
@@ -1077,16 +927,16 @@
           "facing": 20,
           "points": [
             [
-              -12148,
-              -40487
+              -5708,
+              -11606
             ],
             [
-              -12486,
-              -41179
+              -6046,
+              -12299
             ],
             [
-              -12902,
-              -41709
+              -6461,
+              -12829
             ]
           ]
         },
@@ -1105,16 +955,16 @@
           "seconds": 14,
           "points": [
             [
-              -12112,
-              -40417
+              -5673,
+              -11536
             ],
             [
-              -12369,
-              -41040
+              -5929,
+              -12160
             ],
             [
-              -12778,
-              -41574
+              -6337,
+              -12694
             ]
           ]
         },
@@ -1128,16 +978,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12148,
-              -40487
+              -5708,
+              -11606
             ],
             [
-              -12486,
-              -41179
+              -6046,
+              -12299
             ],
             [
-              -12902,
-              -41709
+              -6461,
+              -12829
             ]
           ]
         },
@@ -1151,16 +1001,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12112,
-              -40417
+              -5673,
+              -11536
             ],
             [
-              -12369,
-              -41040
+              -5929,
+              -12160
             ],
             [
-              -12778,
-              -41574
+              -6337,
+              -12694
             ]
           ]
         },
@@ -1189,16 +1039,16 @@
           "facing": 20,
           "points": [
             [
-              -12462,
-              -36988
+              -6026,
+              -8108
             ],
             [
-              -12173,
-              -37546
+              -5736,
+              -8665
             ],
             [
-              -12060,
-              -38099
+              -5623,
+              -9218
             ]
           ]
         },
@@ -1217,16 +1067,16 @@
           "seconds": 13,
           "points": [
             [
-              -12462,
-              -36988
+              -6026,
+              -8108
             ],
             [
-              -12173,
-              -37546
+              -5736,
+              -8665
             ],
             [
-              -12060,
-              -38099
+              -5623,
+              -9218
             ]
           ]
         },
@@ -1240,16 +1090,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12462,
-              -36988
+              -6026,
+              -8108
             ],
             [
-              -12173,
-              -37546
+              -5736,
+              -8665
             ],
             [
-              -12060,
-              -38099
+              -5623,
+              -9218
             ]
           ]
         },
@@ -1263,16 +1113,16 @@
           "seconds": 2.2,
           "points": [
             [
-              -12462,
-              -36988
+              -6026,
+              -8108
             ],
             [
-              -12173,
-              -37546
+              -5736,
+              -8665
             ],
             [
-              -12060,
-              -38099
+              -5623,
+              -9218
             ]
           ]
         },
@@ -1300,20 +1150,20 @@
           "facing": 110,
           "points": [
             [
-              -12252,
-              -37307
+              -5816,
+              -8426
             ],
             [
-              -12165,
-              -37572
+              -5728,
+              -8691
             ],
             [
-              -12061,
-              -37931
+              -5624,
+              -9050
             ],
             [
-              -12060,
-              -38202
+              -5623,
+              -9321
             ]
           ]
         },
@@ -1327,20 +1177,20 @@
           "seconds": 12,
           "points": [
             [
-              -12252,
-              -37307
+              -5816,
+              -8426
             ],
             [
-              -12165,
-              -37572
+              -5728,
+              -8691
             ],
             [
-              -12061,
-              -37931
+              -5624,
+              -9050
             ],
             [
-              -12060,
-              -38202
+              -5623,
+              -9321
             ]
           ]
         },
@@ -1362,18 +1212,18 @@
         "volcae-hold-the-far-bank",
         "gauls-caught-from-behind"
       ],
-      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten Hanno's counter fights their line from behind: the counter facing him cracks and dies, the other two crack and flee (a picture of the rout; no fact gives losses).",
+      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten they are caught between two fronts: first the men off the boats (group vorn), then Hanno's line from behind; their counters crack, the middle one breaks against Hanno, the other two flee east (a picture of the rout; no fact gives losses).",
       "keys": [
         {
           "at": "das-andere-ufer",
           "line": [
             [
-              -12016,
-              -44500
+              -5573,
+              -15619
             ],
             [
-              -9980,
-              -38900
+              -3542,
+              -10017
             ]
           ],
           "alpha": 0
@@ -1388,18 +1238,18 @@
           "seconds": 4,
           "line": [
             [
-              -13176,
-              -44300
+              -6733,
+              -15420
             ],
             [
-              -11177,
-              -39100
+              -4739,
+              -10218
             ]
           ]
         },
         {
-          "at": "von-hinten +7",
-          "seconds": 2.5,
+          "at": "von-hinten +19.5",
+          "seconds": 3.5,
           "line": [
             {
               "place": "gallic-camp",
@@ -1416,6 +1266,66 @@
               ]
             }
           ],
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "vorn",
+      "element": "counter.foot",
+      "side": "carthage",
+      "for": "carthaginians",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "note": "The armed men who step off the first boats in front of the Gallic line (Livy 21.28; the script's 'Vorn steigen Bewaffnete aus den Booten'): one counter facing each Gallic counter. Where they land is the picture's.",
+      "keys": [
+        {
+          "at": "von-hinten +6.5",
+          "points": [
+            [
+              -7288,
+              -15541
+            ],
+            [
+              -6290,
+              -12940
+            ],
+            [
+              -5294,
+              -10339
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "von-hinten +6.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "von-hinten +7",
+          "seconds": 2.5,
+          "points": [
+            [
+              -7078,
+              -15501
+            ],
+            [
+              -6080,
+              -12900
+            ],
+            [
+              -5084,
+              -10299
+            ]
+          ]
+        },
+        {
+          "at": "drueben +2",
+          "seconds": 1.5,
           "alpha": 0
         }
       ]
@@ -1466,7 +1376,7 @@
         "smoke-signal",
         "gauls-caught-from-behind"
       ],
-      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten it runs from the camp into the Gauls' backs, beside the middle of their line (the place is the picture's; the fact says only 'from behind').",
+      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten it strikes the camp, then presses on the Gauls' backs ('Hanno's battle line', Livy), beside the middle of their line (the place is the picture's; the fact says only 'from behind').",
       "keys": [
         {
           "at": "hanno",
@@ -1498,12 +1408,12 @@
           "seconds": 2.2,
           "line": [
             [
-              -17000,
-              -34000
+              -10567,
+              -5124
             ],
             [
-              -17000,
-              -34000
+              -10567,
+              -5124
             ]
           ]
         },
@@ -1512,12 +1422,12 @@
           "seconds": 2.2,
           "line": [
             [
-              -13500,
-              -29000
+              -7072,
+              -121
             ],
             [
-              -13500,
-              -29000
+              -7072,
+              -121
             ]
           ]
         },
@@ -1526,12 +1436,12 @@
           "seconds": 2.2,
           "line": [
             [
-              -9000,
-              -25000
+              -2575,
+              3884
             ],
             [
-              -9000,
-              -25000
+              -2575,
+              3884
             ]
           ]
         },
@@ -1580,12 +1490,12 @@
           "seconds": 3,
           "line": [
             [
-              -8048,
-              -37100
+              -1612,
+              -8215
             ],
             [
-              -8048,
-              -37100
+              -1612,
+              -8215
             ]
           ]
         },
@@ -1610,16 +1520,16 @@
           ]
         },
         {
-          "at": "von-hinten +1.8",
-          "seconds": 2,
+          "at": "von-hinten +8",
+          "seconds": 3,
           "line": [
             [
-              -11850,
-              -41620
+              -5409,
+              -12739
             ],
             [
-              -11850,
-              -41620
+              -5409,
+              -12739
             ]
           ]
         }
@@ -1629,6 +1539,16 @@
           "from": "die-insel +1",
           "to": "die-insel +4.5",
           "why": "Hanno's men cross the river on the rafts in this beat (the scene's floesse group)."
+        },
+        {
+          "from": "hanno +4.4",
+          "to": "hanno +5.4",
+          "why": "On the 20 m stage the drawn way north crosses a side water of the Rhône (its real banks show here); the way is invented and no fact says how they crossed it."
+        },
+        {
+          "from": "rauch +0.8",
+          "to": "rauch +1.8",
+          "why": "On the 20 m stage the drawn way south on the far bank crosses a side water of the Rhône; the way is invented and no fact says how they crossed it."
         }
       ]
     },
@@ -1651,12 +1571,12 @@
           "facing": 100,
           "points": [
             [
-              1223,
-              -17369
+              7640,
+              11525
             ],
             [
-              925,
-              -17969
+              7343,
+              10924
             ]
           ]
         },
@@ -1670,12 +1590,12 @@
           "seconds": 3,
           "points": [
             [
-              1479,
-              -16856
+              7896,
+              12038
             ],
             [
-              1228,
-              -17359
+              7645,
+              11535
             ]
           ]
         },
@@ -1745,12 +1665,12 @@
           "at": "die-elefanten +0.3",
           "line": [
             [
-              -12986,
-              -41000
+              -6546,
+              -12120
             ],
             [
-              -14427,
-              -43000
+              -7985,
+              -14122
             ]
           ],
           "alpha": 0,
@@ -1777,8 +1697,8 @@
     {
       "at": "rauch +3",
       "on": [
-        -8048,
-        -37100
+        -1612,
+        -8215
       ],
       "seconds": 5,
       "facts": [
@@ -1938,12 +1858,12 @@
     {
       "from": "der-fluss +5",
       "to": "rom",
-      "why": "After the campaign map's opening (rhone-uebergang-karte)."
+      "why": "From the campaign map's cut (rhone-uebergang-karte) to the end of der-fluss: the Rhône on the 20 m crossing stage, which draws the river with its real banks."
     },
     {
-      "from": "rom +6.5",
+      "from": "boote",
       "to": "ueberfahrt +2.5",
-      "why": "After Scipio's fleet on the campaign map, up to the push-in on the crossing."
+      "why": "After rom (the campaign map, then the river mouth on the wide stage, rhone-uebergang-muendung) until the close-up of the crossing (rhone-uebergang-nah)."
     },
     {
       "from": "ueberfahrt.end",
@@ -1953,10 +1873,21 @@
   ],
   "fights": [
     {
+      "a": "vorn",
+      "b": "gallier",
+      "from": "von-hinten +11",
+      "to": "von-hinten +16",
+      "loser": "gallier",
+      "dies": [],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
       "a": "hanno",
       "b": "gallier",
-      "from": "von-hinten +2.5",
-      "to": "von-hinten +7.2",
+      "from": "von-hinten +15",
+      "to": "von-hinten +19.8",
       "loser": "gallier",
       "dies": [
         1
@@ -1970,130 +1901,382 @@
     {
       "points": [
         [
-          -7167,
-          -27704
+          -917,
+          1173
         ],
         [
-          -8119,
-          -28123
+          -1168,
+          1023
         ],
         [
-          -8949,
-          -29169
+          -1336,
+          931
         ],
         [
-          -9705,
-          -29749
+          -1438,
+          866
         ],
         [
-          -10292,
-          -30100
+          -1841,
+          502
         ],
         [
-          -11081,
-          -30323
+          -2246,
+          -49
         ],
         [
-          -12047,
-          -30820
+          -2330,
+          -236
         ],
         [
-          -13359,
-          -31380
+          -2824,
+          -701
         ],
         [
-          -14546,
-          -32579
+          -3073,
+          -782
         ],
         [
-          -14344,
-          -33427
+          -3382,
+          -911
         ],
         [
-          -14096,
-          -35158
+          -3593,
+          -1027
         ],
         [
-          -12330,
-          -37150
+          -3925,
+          -1127
         ],
         [
-          -12080,
-          -37636
+          -4136,
+          -1227
         ],
         [
-          -12159,
-          -39701
+          -4497,
+          -1377
         ],
         [
-          -12195,
-          -40709
+          -4815,
+          -1470
         ],
         [
-          -12577,
-          -41347
+          -5059,
+          -1597
         ],
         [
-          -13627,
-          -42626
+          -5523,
+          -1963
         ],
         [
-          -13982,
-          -43400
+          -5651,
+          -2041
         ],
         [
-          -14216,
-          -44679
+          -5732,
+          -2110
         ],
         [
-          -14447,
-          -45326
+          -6371,
+          -2285
         ],
         [
-          -14682,
-          -45791
+          -6667,
+          -2453
         ],
         [
-          -15051,
-          -46719
+          -6817,
+          -2526
         ],
         [
-          -15077,
-          -48264
+          -6956,
+          -2585
         ],
         [
-          -14472,
-          -49872
+          -7376,
+          -2689
         ],
         [
-          -14051,
-          -50908
+          -7691,
+          -2911
         ],
         [
-          -13996,
-          -52142
+          -7951,
+          -3362
         ],
         [
-          -15258,
-          -53178
+          -8322,
+          -3636
         ],
         [
-          -16194,
-          -54356
+          -8318,
+          -3936
         ],
         [
-          -16351,
-          -55477
+          -7920,
+          -4345
         ],
         [
-          -16266,
-          -55697
+          -7811,
+          -4593
+        ],
+        [
+          -7678,
+          -4984
+        ],
+        [
+          -7776,
+          -5295
+        ],
+        [
+          -7741,
+          -5606
+        ],
+        [
+          -7705,
+          -6047
+        ],
+        [
+          -7645,
+          -6410
+        ],
+        [
+          -7521,
+          -6750
+        ],
+        [
+          -7082,
+          -7233
+        ],
+        [
+          -6712,
+          -7455
+        ],
+        [
+          -6435,
+          -7656
+        ],
+        [
+          -6230,
+          -7862
+        ],
+        [
+          -5995,
+          -8119
+        ],
+        [
+          -5723,
+          -8335
+        ],
+        [
+          -5629,
+          -8517
+        ],
+        [
+          -5369,
+          -8991
+        ],
+        [
+          -5408,
+          -9799
+        ],
+        [
+          -5475,
+          -10459
+        ],
+        [
+          -5594,
+          -10981
+        ],
+        [
+          -5614,
+          -11412
+        ],
+        [
+          -5682,
+          -11668
+        ],
+        [
+          -5786,
+          -11947
+        ],
+        [
+          -5933,
+          -12215
+        ],
+        [
+          -6077,
+          -12448
+        ],
+        [
+          -6587,
+          -13032
+        ],
+        [
+          -6942,
+          -13474
+        ],
+        [
+          -7258,
+          -13843
+        ],
+        [
+          -7313,
+          -14022
+        ],
+        [
+          -7464,
+          -14245
+        ],
+        [
+          -7511,
+          -14396
+        ],
+        [
+          -7575,
+          -14546
+        ],
+        [
+          -7640,
+          -14707
+        ],
+        [
+          -7696,
+          -15225
+        ],
+        [
+          -7824,
+          -15974
+        ],
+        [
+          -7905,
+          -16207
+        ],
+        [
+          -7963,
+          -16382
+        ],
+        [
+          -8086,
+          -16588
+        ],
+        [
+          -8201,
+          -16796
+        ],
+        [
+          -8216,
+          -16975
+        ],
+        [
+          -8391,
+          -17219
+        ],
+        [
+          -8466,
+          -17490
+        ],
+        [
+          -8554,
+          -17774
+        ],
+        [
+          -8596,
+          -18010
+        ],
+        [
+          -8676,
+          -18448
+        ],
+        [
+          -8465,
+          -19623
+        ],
+        [
+          -8408,
+          -19933
+        ],
+        [
+          -8346,
+          -20209
+        ],
+        [
+          -8315,
+          -20486
+        ],
+        [
+          -8080,
+          -20835
+        ],
+        [
+          -7887,
+          -21080
+        ],
+        [
+          -7748,
+          -21362
+        ],
+        [
+          -7628,
+          -21580
+        ],
+        [
+          -7548,
+          -21901
+        ],
+        [
+          -7413,
+          -22775
+        ],
+        [
+          -7652,
+          -23390
+        ],
+        [
+          -7905,
+          -23513
+        ],
+        [
+          -8162,
+          -23699
+        ],
+        [
+          -8400,
+          -23905
+        ],
+        [
+          -8699,
+          -24238
+        ],
+        [
+          -9521,
+          -25165
+        ],
+        [
+          -9609,
+          -25436
+        ],
+        [
+          -9697,
+          -25640
+        ],
+        [
+          -9781,
+          -25903
+        ],
+        [
+          -9805,
+          -26515
+        ],
+        [
+          -9721,
+          -26811
         ]
       ],
       "from": "der-fluss +6",
       "to": "der-fluss.end",
       "seconds": 3,
-      "why": "The Rhône as the painted look draws it (the smoothed main line of the stage's rivers), from above Hanno's crossing to below the reckoned crossing: the river the voice names, 'here it flows in a single stream' (Polybius). Where it starts and ends is the picture's."
+      "why": "The Rhône as the 20 m stage draws it with its real banks (the middle of the river cells, read every 1-2 km), from above Hanno's crossing to below the reckoned crossing: the river the voice names, 'here it flows in a single stream' (Polybius). Where it starts and ends is the picture's."
     }
   ]
 }

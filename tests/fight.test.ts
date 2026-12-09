@@ -77,3 +77,14 @@ test("Highlight: runs along its line, breathes, fades by its end; needs a why", 
   assert.equal(momentOf(s, 6.6).highlights.length, 0);
   assert.throws(() => resolve(scene({ fights: [], highlights: [{ ...hl, why: "" }] }), script, null), /why/);
 });
+
+test("Fight: a loser's survivors keep their cracks into a later fight", () => {
+  const s = resolve(scene({ fights: [
+    { a: "punier", b: "gallier", from: "eins", to: "eins +3", loser: "gallier", dies: [], assume: "test" },
+    { a: "punier", b: "gallier", from: "eins +3.2", to: "eins.end", loser: "gallier", dies: [1], assume: "test" },
+  ] }), script, null);
+  const between = momentOf(s, 3.1).marks.filter((m) => m.group === "gallier");
+  assert.ok(between.every((m) => m.crack === 0.5), "half cracked after the first");
+  const early = momentOf(s, 3.3).marks.find((m) => m.group === "gallier" && m.index === 0)!;
+  assert.ok((early.crack ?? 0) >= 0.5, "the second starts from there");
+});

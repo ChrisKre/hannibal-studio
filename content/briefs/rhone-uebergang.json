@@ -2,7 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang",
   "episode": "ueber-die-alpen",
-  "version": 7,
+  "version": 8,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -42,6 +42,11 @@
       "version": 7,
       "what": "The owner said yes to all four proposals of v6: a thin cream border round every counter so the dark green ones stand out on the hatched land (option A of three, shown on the card; the face keeps its empire's colour); the Rhône glows along its course in der-fluss while the voice says it flows in one stream (new scene field highlights); rauch comes closer (26 km) so the night march shows the land; hanno stays at 52 km, because Hanno's crossing lies about 30 km north of the army and a closer picture loses him. The longer fight in von-hinten waits for one or two more sentences from the Script lane.",
       "answers": []
+    },
+    {
+      "version": 8,
+      "what": "The owner (9 Dec): 'you are still using the old river'. Every card but the river mouth now plays on the 20 m crossing stage, which draws the Rhône with its real banks (the river decided on 7-8 Dec, PR 177); the wide stage drew only a smoothed line. Scipio's fleet off the mouth, 60 km south and outside the close stage, stays on the wide stage as its own scene (rhone-uebergang-muendung). On the real banks Hanno's invented way crosses two side waters (marked afloat with why). And the longer fight from the Script lane (PR 265, Livy 21.28.3-4): the Gauls are caught between two fronts; the men off the boats land in front and fight them first (new group vorn), then Hanno's line presses from behind; the Gallic counters crack, the middle one breaks against Hanno, the other two flee. Survivors keep their cracks from one fight into the next.",
+      "answers": []
     }
   ],
   "approved": null,
@@ -54,13 +59,13 @@
       },
       {
         "stage": "rhone",
-        "beats": "all but the crossing close up",
-        "why": "One stage for the whole passage: it holds the sea, the reckoned crossing and Hanno's crossing. Close views (13-22 km) are softer than the stage is made for (80 m cells, sharp from about 100 km); see needs."
+        "beats": "rom (after 6.5 s): Scipio's fleet off the mouth",
+        "why": "The mouth lies about 60 km south of the crossing, outside the 20 m crossing stage (scene rhone-uebergang-muendung)."
       },
       {
         "stage": "rhone-crossing",
-        "beats": "ueberfahrt (from 2.5 s to its end)",
-        "why": "The owner asked to zoom in on the crossing (v3 feedback): at 12-20 km the rhone stage draws the river about 130 m wide, too thin to see boats cross; the close stage (20 m cells) draws its real banks. Below about 20 m a unit its ground is soft."
+        "beats": "everything else: der-fluss after 5 s, boote to die-elefanten (the crossing close up as its own scene)",
+        "why": "The owner (9 Dec): the new river with its real banks, which only the 20 m stage draws (PR 177). It holds the reckoned crossing and Hanno's crossing; the close up of the crossing stays its own scene (rhone-uebergang-nah)."
       }
     ],
     "theme": "Hannibal, palette A",
@@ -84,7 +89,7 @@
     {
       "id": "der-fluss",
       "made_from": "0f3539c55332",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 9,
       "camera": {
         "start": "Campaign map: the western Mediterranean in 218 BC, 2,400 km, down to the lower Rhône, 520 km; cut to the Rhône stage, 110 km",
@@ -170,7 +175,7 @@
           "why": "Today's river drawn from today's heights: below Arles the delta is not the river of 218 BC"
         }
       ],
-      "changed_in": 7,
+      "changed_in": 8,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 2.6,
@@ -304,17 +309,18 @@
           "why": "Today's coast and the drawn river's end; the Massaliote mouth of 218 BC is not drawn"
         }
       ],
-      "changed_in": 7,
+      "changed_in": 8,
       "also": {
         "scene": "rhone-uebergang-karte",
         "still": 15.2,
         "why": "Scipio's fleet along the coast from Pisae on the campaign map, Rome lifted by the spotlight at 'Und Rom?' (first 6.5 s)"
-      }
+      },
+      "scene": "rhone-uebergang-muendung"
     },
     {
       "id": "boote",
       "made_from": "50213511a9ae",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 34,
       "camera": {
         "start": "Coast and crossing, 95 km",
@@ -397,12 +403,12 @@
           "why": "How fast they came is not told; the waves only show 'more and more'"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "das-andere-ufer",
       "made_from": "0a26c97116c4",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 46,
       "camera": {
         "start": "The crossing, 22 km",
@@ -498,12 +504,12 @@
           "why": "A line needs more than one sign; three is the counter rule's maximum for one body"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "die-frage",
       "made_from": "607697a142bf",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 54,
       "camera": {
         "start": "The far bank, 20 km",
@@ -590,12 +596,12 @@
           "why": "A question, without a fact (script)"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "hanno",
       "made_from": "0be0cdbf502a",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 66,
       "camera": {
         "start": "The crossing, 16 km",
@@ -694,12 +700,12 @@
           "why": "No fact gives his road; drawn along the river"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "die-insel",
       "made_from": "4c374a47affa",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 80,
       "camera": {
         "start": "The river, 44 km",
@@ -800,12 +806,12 @@
           "why": "Not drawn: today's river says nothing of the islands of 218 BC"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "rauch",
       "made_from": "ae1c2ac03937",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 91,
       "camera": {
         "start": "Hanno's crossing, 20 km",
@@ -946,12 +952,12 @@
           "why": "Livy: from a high place; no fact places it. Drawn above Hanno's column"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "ueberfahrt",
       "made_from": "7bda6d5e1743",
-      "stage": "rhone",
+      "stage": "rhone-crossing",
       "still": 100,
       "camera": {
         "start": "Both banks, 40 km, pushing in",
@@ -1113,7 +1119,7 @@
           "why": "Needs a hand-made set (#167); its 2.5D look is open until the owner's reference images. On the map the props stay small"
         }
       ],
-      "changed_in": 7,
+      "changed_in": 8,
       "also": {
         "scene": "rhone-uebergang-nah",
         "still": 108,
@@ -1123,14 +1129,14 @@
     {
       "id": "von-hinten",
       "made_from": "88c445e76d55",
-      "stage": "rhone",
-      "still": 119.5,
+      "stage": "rhone-crossing",
+      "still": 128.9,
       "camera": {
-        "start": "The crossing, 13 km",
-        "end": "Closing on the fight, 9 km",
-        "why": "Reveal the burning camp, then come close enough to see the counters rub and crack"
+        "start": "Crossing and camp, 17 km",
+        "end": "Closing on the two fronts, 8 km",
+        "why": "Reveal the burning camp, then come close enough to see both fronts rub and the Gallic counters crack"
       },
-      "happens": "Hanno's counter strikes the camp (one sign, shown only now) (a flash, then fire), then runs into the Gauls' backs: the two counters press together and rub slowly; the Gallic counter facing him cracks and fades the moment it dies; the other two, cracked, break and flee eastward as the first boats touch the east bank.",
+      "happens": "Hanno's counter strikes the camp (a flash, then fire); the first boats reach the east bank and three counters step off them in front of the Gallic line; they close and rub; Hanno's line presses in from behind and rubs against the middle; the Gallic counters crack, the middle one breaks and fades, the other two flee east.",
       "layers": [
         "ground",
         "rivers",
@@ -1160,6 +1166,26 @@
               ],
               "why": "just north of the camp it strikes, so both read apart"
             }
+          },
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        },
+        {
+          "id": "vorn",
+          "element": "counter.foot",
+          "side": "carthage",
+          "for": "carthaginians",
+          "do": [
+            "appear",
+            "move",
+            "fight"
+          ],
+          "where": "Off the first boats onto the east bank, one counter facing each Gallic counter (where they land is the picture's)",
+          "place": {
+            "at": "crossing",
+            "side": "east-bank",
+            "inland_m": 300
           },
           "facts": [
             "gauls-caught-from-behind"
@@ -1292,13 +1318,13 @@
           "why": "A picture of the rout; the sources give no losses"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "drueben",
       "made_from": "cb5c10871bcb",
-      "stage": "rhone",
-      "still": 128.5,
+      "stage": "rhone-crossing",
+      "still": 141.9,
       "camera": {
         "start": "Crossing and camp, 17 km",
         "end": "The crossing, 14 km",
@@ -1411,13 +1437,13 @@
           "why": "How many trips is not told; one back and forth stands for 'in a short time' (Polybius) or 'at leisure' (Livy)"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     },
     {
       "id": "die-elefanten",
       "made_from": "660f8756bf36",
-      "stage": "rhone",
-      "still": 135,
+      "stage": "rhone-crossing",
+      "still": 148.4,
       "camera": {
         "start": "Crossing and camp, 17 km",
         "end": "The near bank, 9 km",
@@ -1512,7 +1538,7 @@
           "why": "Props, not a number: the voice says thirty-seven"
         }
       ],
-      "changed_in": 7
+      "changed_in": 8
     }
   ]
 }
