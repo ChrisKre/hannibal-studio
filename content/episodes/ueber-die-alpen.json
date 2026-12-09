@@ -59,11 +59,12 @@
       "half": "Rhône",
       "title": "37 Elefanten",
       "minutes": 1,
-      "tells": "The danger first: 37 elephants, a wide river with an enemy on the far bank, then the Alps with winter close, and a Roman consul on the way. Five months from New Carthage, fifteen days in the mountains, and nearly half will not arrive. The question of the episode.",
+      "tells": "Cold open in the boats: the river full of boats midstream, rowers shouting, horses swimming, Gauls singing on the far bank. Then who is crossing (Hannibal's army and 37 elephants), what lies beyond (fifteen days in the Alps, nearly half lost) and the episode's question.",
       "events": [
-        "rhone-boats-gathered",
         "alps-crossing",
-        "alps-what-was-left"
+        "alps-what-was-left",
+        "rhone-boats-gathered",
+        "rhone-forced-crossing"
       ],
       "questions": [
         {
@@ -80,7 +81,51 @@
         },
         {
           "ask": "How many men set out from the Rhône, and what share was lost?",
-          "missing": "Polybius 3.60, Livy 21.38 (#130)"
+          "facts": [
+            "army-at-the-rhone",
+            "cincius-thirty-six-thousand"
+          ]
+        }
+      ],
+      "block": "cold-open"
+    },
+    {
+      "id": "vorspann",
+      "half": "Rhône",
+      "title": "Vorspann",
+      "minutes": 0.25,
+      "block": "title",
+      "tells": "Title card: Folge 4, Über Rhône und Alpen.",
+      "events": [],
+      "questions": []
+    },
+    {
+      "id": "wie-er-herkam",
+      "half": "Rhône",
+      "title": "Wie er hierher kam",
+      "minutes": 1.25,
+      "block": "recap",
+      "recalls": [
+        "der-schwur",
+        "sagunt",
+        "krieg-in-der-toga"
+      ],
+      "tells": "Recap on the campaign map: the oath at nine, Saguntum taken in the eighth month, the toga in Carthage, the march over the Ebro (90,000 foot, 12,000 horse) and the Pyrenees (50,000 and 9,000) to the Rhône.",
+      "events": [],
+      "questions": [
+        {
+          "ask": "What does the viewer need from episodes 1 to 3?",
+          "facts": [
+            "oath-at-the-altar",
+            "saguntum-taken-eighth-month",
+            "toga-peace-or-war",
+            "army-at-the-ebro",
+            "army-over-the-pyrenees"
+          ]
+        },
+        {
+          "ask": "Where was Hannibal going when he set out? (the script could not say 'Italien' from these passages)",
+          "missing": "a passage naming Italy as the goal at the start of the march, e.g. Polybius 3.34-35 or Livy 21.21-22 (#285)"
         }
       ]
     },
@@ -116,10 +161,10 @@
         },
         {
           "ask": "Where was the Roman consul, and did he know?",
-          "missing": "His name and office: the passages behind these facts say only Publius (Polybius 3.41) or P. Cornelius (Livy 21.26), so the script cannot yet say 'Konsul Scipio'. Needs a fact naming Publius Cornelius Scipio as consul of 218 (e.g. Livy 21.17, Polybius 3.40) (#150)",
           "facts": [
             "scipio-lands-at-massalia",
-            "scipio-thinks-hannibal-far"
+            "scipio-thinks-hannibal-far",
+            "scipio-consul"
           ]
         }
       ]
@@ -164,7 +209,10 @@
         },
         {
           "ask": "Did the rest of the army get across, and where did it camp, before the elephants? (the pilot's last beat could only say the elephants were still to come)",
-          "missing": "Polybius 3.43.12 and 3.44.1, Livy 21.28.5 (#150)"
+          "facts": [
+            "army-across-and-camped",
+            "crossing-on-the-fifth-night"
+          ]
         }
       ]
     },
@@ -199,7 +247,10 @@
         },
         {
           "ask": "What did Hannibal tell them? (as the writers report it)",
-          "missing": "Polybius 3.44, Livy 21.29-30 (#135)"
+          "facts": [
+            "polybius-speech-at-the-rhone",
+            "livy-speech-at-the-rhone"
+          ]
         }
       ]
     },
