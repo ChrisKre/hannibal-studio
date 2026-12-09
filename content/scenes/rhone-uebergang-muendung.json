@@ -116,6 +116,15 @@
   ],
   "camera": [
     {
+      "at": "die-frage-der-folge",
+      "seconds": 0,
+      "look": [
+        -8000,
+        -62000
+      ],
+      "width_km": 110
+    },
+    {
       "at": "der-fluss",
       "look": [
         -6000,
@@ -239,6 +248,42 @@
         ]
       },
       "width_km": 7
+    },
+    {
+      "at": "gefecht",
+      "seconds": 0,
+      "look": [
+        -6000,
+        -56500
+      ],
+      "width_km": 30
+    },
+    {
+      "at": "scipio-kommt",
+      "seconds": 3,
+      "look": [
+        -6000,
+        -62000
+      ],
+      "width_km": 80
+    },
+    {
+      "at": "kaempfen-oder-gehen",
+      "seconds": 4,
+      "look": [
+        40000,
+        -45000
+      ],
+      "width_km": 200
+    },
+    {
+      "at": "nicht-folgen",
+      "seconds": 0,
+      "look": [
+        -7000,
+        -60000
+      ],
+      "width_km": 90
     }
   ],
   "groups": [
@@ -254,6 +299,31 @@
       ],
       "note": "Hannibal's army: one counter for the one body the sources name.",
       "keys": [
+        {
+          "at": "die-frage-der-folge",
+          "line": [
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            },
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            }
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
         {
           "at": "der-fluss",
           "line": [
@@ -478,6 +548,31 @@
       "note": "Scipio's army ashore at the mouth: one counter.",
       "keys": [
         {
+          "at": "die-frage-der-folge",
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                3500,
+                300
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                3500,
+                300
+              ]
+            }
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
           "at": "rom +8.6",
           "line": [
             {
@@ -501,6 +596,94 @@
           "at": "rom +8.6",
           "seconds": 0.8,
           "alpha": 1
+        },
+        {
+          "at": "scipio-kommt +5.5",
+          "seconds": 2,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                3000,
+                600
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                3000,
+                600
+              ]
+            }
+          ]
+        },
+        {
+          "at": "scipio-kommt +7.5",
+          "seconds": 6.5,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                700,
+                4600
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                700,
+                4600
+              ]
+            }
+          ]
+        },
+        {
+          "at": "kaempfen-oder-gehen",
+          "seconds": 0,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                700,
+                4600
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                700,
+                4600
+              ]
+            }
+          ]
+        },
+        {
+          "at": "die-wahl",
+          "seconds": 0,
+          "line": [
+            [
+              -10200,
+              -43200
+            ],
+            [
+              -10200,
+              -43200
+            ]
+          ]
+        },
+        {
+          "at": "nicht-folgen +1",
+          "seconds": 8,
+          "line": [
+            [
+              -10000,
+              -45000
+            ],
+            [
+              -10000,
+              -45000
+            ]
+          ]
         }
       ]
     },
@@ -613,6 +796,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -724,6 +912,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -835,6 +1028,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -946,6 +1144,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1057,6 +1260,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1168,6 +1376,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1280,6 +1493,11 @@
           "at": "die-elefanten +1",
           "seconds": 2,
           "alpha": 0.6
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1348,6 +1566,11 @@
           "at": "von-hinten.end",
           "seconds": 1.5,
           "alpha": 0
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1364,6 +1587,25 @@
       ],
       "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten they are caught between two fronts: first the men off the boats (group vorn), then Hanno's line from behind; their counters crack, the middle one breaks against Hanno, the other two flee east (a picture of the rout; no fact gives losses).",
       "keys": [
+        {
+          "at": "die-frage-der-folge",
+          "line": [
+            [
+              -12016,
+              -44500
+            ],
+            [
+              -9980,
+              -38900
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
         {
           "at": "das-andere-ufer",
           "line": [
@@ -1416,6 +1658,11 @@
               ]
             }
           ],
+          "alpha": 0
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
           "alpha": 0
         }
       ]
@@ -1477,6 +1724,11 @@
           "at": "drueben +2",
           "seconds": 1.5,
           "alpha": 0
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1508,6 +1760,11 @@
         {
           "at": "von-hinten +2",
           "seconds": 1.5,
+          "alpha": 0
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
           "alpha": 0
         }
       ]
@@ -1682,6 +1939,11 @@
               -41620
             ]
           ]
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ],
       "afloat": [
@@ -1743,6 +2005,11 @@
           "at": "die-insel +4.5",
           "seconds": 1,
           "alpha": 0
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1786,6 +2053,11 @@
           "at": "die-elefanten +2",
           "seconds": 2,
           "alpha": 0.4
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1820,6 +2092,11 @@
           "at": "die-elefanten +0.3",
           "seconds": 1,
           "alpha": 1
+        },
+        {
+          "at": "gefecht",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     },
@@ -1880,6 +2157,114 @@
               ]
             }
           ]
+        },
+        {
+          "at": "numidier",
+          "seconds": 10,
+          "line": [
+            [
+              -5300,
+              -58200
+            ],
+            [
+              -5300,
+              -58200
+            ]
+          ]
+        },
+        {
+          "at": "scipio-kommt +0.5",
+          "seconds": 6.5,
+          "line": [
+            [
+              -6300,
+              -54000
+            ],
+            [
+              -6300,
+              -54000
+            ]
+          ]
+        },
+        {
+          "at": "scipio-kommt +7",
+          "seconds": 6,
+          "line": [
+            [
+              -4600,
+              -60000
+            ],
+            [
+              -4600,
+              -60000
+            ]
+          ]
+        },
+        {
+          "at": "kaempfen-oder-gehen",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "numidier",
+      "element": "counter.horse",
+      "side": "carthage",
+      "for": "numidian-horse",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ],
+      "note": "The 500 Numidians: one counter. Where they met the Romans no source says; drawn between the camp and the mouth.",
+      "keys": [
+        {
+          "at": "numidier",
+          "line": [
+            [
+              -9300,
+              -42500
+            ],
+            [
+              -9300,
+              -42500
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "numidier +1",
+          "seconds": 20,
+          "line": [
+            [
+              -5600,
+              -57300
+            ],
+            [
+              -5600,
+              -57300
+            ]
+          ]
+        },
+        {
+          "at": "gefecht +7",
+          "seconds": 6,
+          "line": [
+            [
+              -6300,
+              -55300
+            ],
+            [
+              -6300,
+              -55300
+            ]
+          ]
+        },
+        {
+          "at": "gefecht +12",
+          "seconds": 1.5,
+          "alpha": 0
         }
       ]
     }
@@ -2052,13 +2437,106 @@
       "facts": [
         "gauls-caught-from-behind"
       ]
+    },
+    {
+      "text": "~140",
+      "kind": "label",
+      "from": "gefecht +6",
+      "to": "zweifel.end",
+      "on": [
+        -5800,
+        -57900
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "200+",
+      "kind": "label",
+      "from": "gefecht +6",
+      "to": "zweifel.end",
+      "on": [
+        -6300,
+        -54600
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Goldsworthy: übertrieben?",
+      "kind": "caption",
+      "from": "zweifel +1",
+      "to": "zweifel.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "goldsworthy-skirmish-claims"
+      ]
+    },
+    {
+      "text": "kämpfen",
+      "kind": "label",
+      "from": "kaempfen-oder-gehen +2",
+      "to": "warum-nicht-hier +1.5",
+      "on": [
+        -4500,
+        -54000
+      ],
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    },
+    {
+      "text": "weiterziehen",
+      "kind": "label",
+      "from": "kaempfen-oder-gehen +4",
+      "to": "die-wahl",
+      "on": [
+        70000,
+        -20000
+      ],
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    },
+    {
+      "text": "Gepäck auf den Schiffen · wenig Vorräte",
+      "kind": "caption",
+      "from": "nicht-folgen +1",
+      "to": "nicht-folgen.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "goldsworthy-scipio-could-not-follow"
+      ]
     }
   ],
   "on_screen": [
     {
+      "from": "die-frage-der-folge",
+      "to": "titel",
+      "why": "The question of the episode: the army at the river, the Gauls on the far bank, and far south the Romans at the coast, in one picture."
+    },
+    {
       "from": "rom +6.5",
       "to": "rom-sucht.end",
       "why": "Scipio's fleet off the river mouth, about 60 km south of the crossing, and his 300 horsemen setting off north (rom-sucht): outside the 20 m crossing stage, so on the wide Rhône stage."
+    },
+    {
+      "from": "gefecht",
+      "to": "die-wahl",
+      "why": "The skirmish of the horsemen south of the camp, Scipio coming up the river, and the choice between fighting and going: on the wide stage, which reaches from the sea to the Alps."
+    },
+    {
+      "from": "nicht-folgen",
+      "to": "die-brueder",
+      "why": "Scipio cannot follow: the empty valley north of him, his ships at the mouth."
     }
   ],
   "fights": [
@@ -2084,6 +2562,17 @@
       ],
       "facts": [
         "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "a": "reiter",
+      "b": "numidier",
+      "from": "gefecht +0.5",
+      "to": "gefecht +7",
+      "loser": "numidier",
+      "dies": [],
+      "facts": [
+        "first-skirmish-at-the-rhone"
       ]
     }
   ],
@@ -2215,6 +2704,50 @@
       "to": "der-fluss.end",
       "seconds": 3,
       "why": "The Rhône as the painted look draws it (the smoothed main line of the stage's rivers), from above Hanno's crossing to below the reckoned crossing: the river the voice names, 'here it flows in a single stream' (Polybius). Where it starts and ends is the picture's."
+    },
+    {
+      "points": [
+        [
+          -9667,
+          -40800
+        ],
+        [
+          -8200,
+          -48000
+        ],
+        [
+          -6500,
+          -56000
+        ]
+      ],
+      "from": "kaempfen-oder-gehen +0.5",
+      "to": "warum-nicht-hier +1.5",
+      "seconds": 2.5,
+      "why": "One way open to Hannibal: south against the Romans coming up the river. A line for a choice, not a road."
+    },
+    {
+      "points": [
+        [
+          -9667,
+          -40800
+        ],
+        [
+          20000,
+          -36000
+        ],
+        [
+          60000,
+          -28000
+        ],
+        [
+          110000,
+          -20000
+        ]
+      ],
+      "from": "kaempfen-oder-gehen +2",
+      "to": "die-wahl",
+      "seconds": 3,
+      "why": "The other way: east towards the Alps. A line for a choice, not a road; the way over the Alps is the next part's question."
     }
   ]
 }

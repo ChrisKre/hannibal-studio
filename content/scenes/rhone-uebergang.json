@@ -116,7 +116,7 @@
   ],
   "camera": [
     {
-      "at": "auftakt",
+      "at": "wer-da-uebersetzt",
       "look": {
         "place": "crossing",
         "shift": [
@@ -256,6 +256,42 @@
         ]
       },
       "width_km": 7
+    },
+    {
+      "at": "numidier",
+      "seconds": 2.5,
+      "look": [
+        -3800,
+        -13300
+      ],
+      "width_km": 20
+    },
+    {
+      "at": "gesandte",
+      "seconds": 2.5,
+      "look": [
+        -3600,
+        -12300
+      ],
+      "width_km": 12
+    },
+    {
+      "at": "die-wahl",
+      "seconds": 0,
+      "look": [
+        -4600,
+        -12300
+      ],
+      "width_km": 20
+    },
+    {
+      "at": "leeres-lager",
+      "seconds": 0,
+      "look": [
+        -4600,
+        -13600
+      ],
+      "width_km": 12
     }
   ],
   "groups": [
@@ -272,7 +308,7 @@
       "note": "Hannibal's army: one counter for the one body the sources name.",
       "keys": [
         {
-          "at": "auftakt",
+          "at": "wer-da-uebersetzt",
           "line": [
             {
               "place": "crossing",
@@ -292,12 +328,12 @@
           "alpha": 0
         },
         {
-          "at": "auftakt +0.2",
+          "at": "wer-da-uebersetzt +0.2",
           "seconds": 0.8,
           "alpha": 1
         },
         {
-          "at": "auftakt +0.3",
+          "at": "wer-da-uebersetzt +0.3",
           "seconds": 4.2,
           "line": [
             {
@@ -343,6 +379,25 @@
               -12818
             ]
           ]
+        },
+        {
+          "at": "die-wahl +2",
+          "seconds": 11,
+          "line": [
+            [
+              -4300,
+              -10220
+            ],
+            [
+              -4300,
+              -10220
+            ]
+          ]
+        },
+        {
+          "at": "die-wahl +12.5",
+          "seconds": 1,
+          "alpha": 0
         }
       ],
       "afloat": [
@@ -383,6 +438,11 @@
           "at": "drueben +4",
           "seconds": 1,
           "alpha": 0.85
+        },
+        {
+          "at": "leeres-lager",
+          "seconds": 1.5,
+          "alpha": 0.3
         }
       ]
     },
@@ -1353,6 +1413,11 @@
           "at": "drueben +2",
           "seconds": 1.5,
           "alpha": 0
+        },
+        {
+          "at": "die-wahl +12.5",
+          "seconds": 1,
+          "alpha": 0
         }
       ]
     },
@@ -1445,7 +1510,7 @@
         },
         {
           "at": "der-auftrag",
-          "seconds": 9.5,
+          "seconds": 7,
           "line": [
             [
               -10567,
@@ -1458,12 +1523,12 @@
           ]
         },
         {
-          "at": "der-auftrag +8.8",
+          "at": "der-auftrag +6.8",
           "seconds": 1,
           "alpha": 0
         },
         {
-          "at": "der-auftrag +10",
+          "at": "die-insel",
           "seconds": 0,
           "line": [
             {
@@ -1580,6 +1645,11 @@
               -12780
             ]
           ]
+        },
+        {
+          "at": "die-wahl +12.5",
+          "seconds": 1,
+          "alpha": 0
         }
       ],
       "afloat": [
@@ -1700,7 +1770,7 @@
       "note": "Thirty-seven elephants (Polybius) as six props on the near bank at the water's edge: not a count; the voice gives the number.",
       "keys": [
         {
-          "at": "auftakt",
+          "at": "wer-da-uebersetzt",
           "line": [
             [
               -6546,
@@ -1715,7 +1785,7 @@
           "facing": 110
         },
         {
-          "at": "auftakt +1",
+          "at": "wer-da-uebersetzt +1",
           "seconds": 1,
           "alpha": 1
         },
@@ -1733,6 +1803,229 @@
           "at": "die-elefanten +0.3",
           "seconds": 1,
           "alpha": 1
+        },
+        {
+          "at": "die-floesse",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "numidier",
+      "element": "counter.horse",
+      "side": "carthage",
+      "for": "numidian-horse",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ],
+      "note": "The 500 Numidian horsemen sent to scout: one counter. Their way south along the east bank is chosen.",
+      "keys": [
+        {
+          "at": "numidier",
+          "line": [
+            [
+              -3300,
+              -12300
+            ],
+            [
+              -3300,
+              -12300
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "numidier +0.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "numidier +1",
+          "seconds": 6,
+          "line": [
+            [
+              -3500,
+              -13900
+            ],
+            [
+              -3500,
+              -13900
+            ]
+          ]
+        },
+        {
+          "at": "numidier +7",
+          "seconds": 0.8,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "gesandte",
+      "element": "counter.foot",
+      "side": "gauls",
+      "for": "boii",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "magalus-and-the-boii",
+        "celts-speak-to-the-army"
+      ],
+      "note": "The envoys from the plain of the Po (Magalus and the Boii): one counter, at the camp.",
+      "keys": [
+        {
+          "at": "gesandte",
+          "line": [
+            [
+              -2500,
+              -11500
+            ],
+            [
+              -2500,
+              -11500
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "gesandte +0.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "gesandte +1",
+          "seconds": 8,
+          "line": [
+            [
+              -3000,
+              -11800
+            ],
+            [
+              -3000,
+              -11800
+            ]
+          ]
+        },
+        {
+          "at": "die-rede.end",
+          "seconds": 0.5,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "reiterei",
+      "element": "counter.horse",
+      "side": "carthage",
+      "for": "carthaginian-cavalry",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ],
+      "note": "The whole cavalry, posted towards the sea as a screen: one counter.",
+      "keys": [
+        {
+          "at": "die-wahl",
+          "line": [
+            [
+              -3400,
+              -12300
+            ],
+            [
+              -3400,
+              -12300
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "die-wahl +1",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "die-wahl +2",
+          "seconds": 9,
+          "line": [
+            [
+              -3800,
+              -14600
+            ],
+            [
+              -3800,
+              -14600
+            ]
+          ]
+        },
+        {
+          "at": "elefanten-drueben +3",
+          "seconds": 5,
+          "line": [
+            [
+              -3700,
+              -13400
+            ],
+            [
+              -3700,
+              -13400
+            ]
+          ]
+        },
+        {
+          "at": "leeres-lager",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "rom-heer",
+      "element": "counter.foot",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "note": "Scipio's army: one counter, up the east bank to the crossing place.",
+      "keys": [
+        {
+          "at": "leeres-lager",
+          "line": [
+            [
+              -4600,
+              -15600
+            ],
+            [
+              -4600,
+              -15600
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "leeres-lager +0.3",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "leeres-lager +0.5",
+          "seconds": 7.5,
+          "line": [
+            [
+              -4300,
+              -14300
+            ],
+            [
+              -4300,
+              -14300
+            ]
+          ]
         }
       ]
     }
@@ -1905,23 +2198,115 @@
       "facts": [
         "gauls-caught-from-behind"
       ]
+    },
+    {
+      "text": "Am Tag danach",
+      "kind": "counter",
+      "from": "numidier +0.3",
+      "to": "numidier.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Gesandte aus der Poebene",
+      "kind": "label",
+      "from": "gesandte +1.2",
+      "to": "gesandte.end",
+      "on": [
+        -3000,
+        -11200
+      ],
+      "facts": [
+        "magalus-and-the-boii"
+      ]
+    },
+    {
+      "text": "Livius: sie fürchten den Marsch und die Alpen",
+      "kind": "caption",
+      "from": "angst +1",
+      "to": "angst.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "soldiers-fear-the-alps"
+      ]
+    },
+    {
+      "text": "Polybius · Livius: zwei Reden",
+      "kind": "caption",
+      "from": "die-rede +1",
+      "to": "die-rede.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "polybius-speech-at-the-rhone",
+        "livy-speech-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Reiterei zum Meer hin",
+      "kind": "label",
+      "from": "die-wahl +4",
+      "to": "die-wahl.end",
+      "on": [
+        -3800,
+        -15200
+      ],
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "text": "etwa 3 Tage später",
+      "kind": "counter",
+      "from": "leeres-lager +0.3",
+      "to": "leeres-lager.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "text": "leeres Lager",
+      "kind": "label",
+      "from": "leeres-lager +2",
+      "to": "leeres-lager.end",
+      "on": [
+        -3227,
+        -11400
+      ],
+      "facts": [
+        "scipio-three-days-late"
+      ]
     }
   ],
   "on_screen": [
     {
-      "from": "auftakt",
-      "to": "der-fluss",
-      "why": "The opening: the army and its elephants at the Rhône, on the 20 m crossing stage, before the campaign map."
+      "from": "wer-da-uebersetzt",
+      "to": "was-noch-kommt",
+      "why": "The cold open pulls back from the boats to the army and its elephants on the west bank (20 m crossing stage)."
     },
     {
       "from": "der-fluss +5",
       "to": "rom",
-      "why": "From the campaign map's cut (rhone-uebergang-karte) to the end of der-fluss: the Rhône on the 20 m crossing stage, which draws the river with its real banks."
+      "why": "From the campaign map's cut to the end of der-fluss: the Rhône with its real banks."
     },
     {
       "from": "boote",
       "to": "zum-ersten-mal",
-      "why": "After rom and rom-sucht (the campaign map, then the river mouth on the wide stage, rhone-uebergang-muendung) until the campaign map's route (zum-ersten-mal)."
+      "why": "After rom and rom-sucht (campaign map, then the river mouth on the wide stage), until the campaign map's route."
     },
     {
       "from": "zum-ersten-mal.end",
@@ -1930,8 +2315,18 @@
     },
     {
       "from": "geschrei.end",
-      "to": "die-elefanten.end",
-      "why": "After the crossing close up (rhone-uebergang-nah, through geschrei), to the end."
+      "to": "die-rede.end",
+      "why": "After the crossing close up: Hanno's attack, the army over, the camp, the Numidians sent out, the envoys, the speech."
+    },
+    {
+      "from": "die-wahl",
+      "to": "die-floesse",
+      "why": "Hannibal's choice: the cavalry screen, the foot marching north; then the elephants' rafts close up (rhone-uebergang-nah)."
+    },
+    {
+      "from": "elefanten-drueben +3",
+      "to": "nicht-folgen",
+      "why": "The cavalry follows the army north; then Scipio at the empty camp, three days late."
     }
   ],
   "fights": [
@@ -2340,6 +2735,30 @@
       "to": "der-fluss.end",
       "seconds": 3,
       "why": "The Rhône as the 20 m stage draws it with its real banks (the middle of the river cells, read every 1-2 km), from above Hanno's crossing to below the reckoned crossing: the river the voice names, 'here it flows in a single stream' (Polybius). Where it starts and ends is the picture's."
+    }
+  ],
+  "moods": [
+    {
+      "at": "angst +0.5",
+      "seconds": 3,
+      "mood": "danger",
+      "strength": 0.6,
+      "on": [
+        -3200,
+        -12300
+      ],
+      "radius_km": 9
+    },
+    {
+      "at": "die-rede +2",
+      "seconds": 2.5,
+      "mood": "danger",
+      "strength": 0,
+      "on": [
+        -3200,
+        -12300
+      ],
+      "radius_km": 9
     }
   ]
 }

@@ -12,9 +12,14 @@
   },
   "on_screen": [
     {
-      "from": "der-fluss",
+      "from": "was-noch-kommt",
+      "to": "die-frage-der-folge",
+      "why": "A look ahead from the cold open: the Alps beyond the river, on the campaign map."
+    },
+    {
+      "from": "titel",
       "to": "der-fluss +5",
-      "why": "The episode opens on the campaign map (owner, 8 Dec: every episode gets campaign-map time), then cuts to the Rhône stage"
+      "why": "The title, then the recap of how Hannibal came to the Rhône (oath, Saguntum, the march), on the campaign map, diving to the river."
     },
     {
       "from": "rom",
@@ -25,6 +30,11 @@
       "from": "zum-ersten-mal",
       "to": "zum-ersten-mal.end",
       "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône, on the campaign map: the first armed Gallic people stands at the river."
+    },
+    {
+      "from": "die-brueder",
+      "to": "die-alpen-warten +30",
+      "why": "The brothers part at the mouth; then Hannibal marches up the Rhône towards the Alps: the episode ends on the campaign map."
     }
   ],
   "places": {
@@ -76,6 +86,27 @@
         218500
       ],
       "why": "Chosen: open sea south of the islands east of Massalia, so the fleet's way stays on the water as it follows the coast; not a place the sources name."
+    },
+    "new-carthage": {
+      "at": [
+        -436394,
+        -362865
+      ],
+      "why": "Carthago Nova (Cartagena), as on the campaign stage's gazetteer (data/sites)."
+    },
+    "saguntum": {
+      "at": [
+        -363460,
+        -136745
+      ],
+      "why": "Saguntum (Sagunto), as on the campaign stage's gazetteer (data/sites)."
+    },
+    "carthage": {
+      "at": [
+        559468,
+        -438475
+      ],
+      "why": "Carthage, as on the campaign stage's gazetteer (data/sites)."
     }
   },
   "near": [],
@@ -88,6 +119,11 @@
     }
   ],
   "realms": [
+    {
+      "at": "titel",
+      "seconds": 1.5,
+      "year": 218
+    },
     {
       "at": "der-fluss",
       "seconds": 1.2,
@@ -102,9 +138,81 @@
       "from": "rom",
       "to": "rom +3",
       "seconds": 0.8
+    },
+    {
+      "on": [
+        "rome",
+        "carthage"
+      ],
+      "from": "sagunt +9",
+      "to": "der-aufbruch",
+      "seconds": 1
     }
   ],
   "camera": [
+    {
+      "at": "was-noch-kommt",
+      "seconds": 0,
+      "look": [
+        150000,
+        390000
+      ],
+      "width_km": 600
+    },
+    {
+      "at": "was-noch-kommt +1",
+      "seconds": 12,
+      "look": [
+        180000,
+        410000
+      ],
+      "width_km": 520
+    },
+    {
+      "at": "titel",
+      "seconds": 0,
+      "look": [
+        100000,
+        0
+      ],
+      "width_km": 2400
+    },
+    {
+      "at": "der-schwur",
+      "seconds": 3,
+      "look": [
+        300000,
+        -360000
+      ],
+      "width_km": 1500
+    },
+    {
+      "at": "sagunt",
+      "seconds": 3,
+      "look": [
+        -363460,
+        -136745
+      ],
+      "width_km": 600
+    },
+    {
+      "at": "sagunt +7",
+      "seconds": 3,
+      "look": [
+        559468,
+        -420000
+      ],
+      "width_km": 600
+    },
+    {
+      "at": "der-aufbruch",
+      "seconds": 3,
+      "look": [
+        -200000,
+        -40000
+      ],
+      "width_km": 1100
+    },
     {
       "at": "der-fluss",
       "look": [
@@ -146,6 +254,33 @@
         265000
       ],
       "width_km": 340
+    },
+    {
+      "at": "die-brueder",
+      "seconds": 0,
+      "look": [
+        50000,
+        230000
+      ],
+      "width_km": 700
+    },
+    {
+      "at": "die-alpen-warten",
+      "seconds": 4,
+      "look": [
+        140000,
+        400000
+      ],
+      "width_km": 520
+    },
+    {
+      "at": "die-alpen-warten +5",
+      "seconds": 12,
+      "look": [
+        190000,
+        440000
+      ],
+      "width_km": 380
     }
   ],
   "groups": [
@@ -157,10 +292,157 @@
       "count": 1,
       "basis": "source",
       "facts": [
-        "rhone-crossing-place"
+        "rhone-crossing-place",
+        "army-at-the-ebro",
+        "army-over-the-pyrenees",
+        "march-away-from-the-sea"
       ],
       "note": "Hannibal's army at the reckoned crossing: one counter.",
       "keys": [
+        {
+          "at": "was-noch-kommt",
+          "line": [
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            },
+            {
+              "place": "crossing",
+              "shift": [
+                -3200,
+                -700
+              ]
+            }
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "was-noch-kommt +0.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "der-aufbruch",
+          "seconds": 0,
+          "line": [
+            [
+              -436394,
+              -332865
+            ],
+            [
+              -436394,
+              -332865
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +0.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "der-aufbruch +1",
+          "seconds": 3,
+          "line": [
+            [
+              -466705,
+              -315365
+            ],
+            [
+              -466705,
+              -315365
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +4",
+          "seconds": 0.6,
+          "alpha": 0
+        },
+        {
+          "at": "der-aufbruch +4.7",
+          "seconds": 0,
+          "line": [
+            [
+              -284866,
+              -22020
+            ],
+            [
+              -284866,
+              -22020
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +4.8",
+          "seconds": 0.6,
+          "alpha": 1
+        },
+        {
+          "at": "der-aufbruch +5.2",
+          "seconds": 3,
+          "line": [
+            [
+              -267366,
+              8291
+            ],
+            [
+              -267366,
+              8291
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +8.4",
+          "seconds": 0.6,
+          "alpha": 0
+        },
+        {
+          "at": "der-aufbruch +9.1",
+          "seconds": 0,
+          "line": [
+            [
+              -92186,
+              162578
+            ],
+            [
+              -92186,
+              162578
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +9.2",
+          "seconds": 0.6,
+          "alpha": 1
+        },
+        {
+          "at": "der-aufbruch +9.6",
+          "seconds": 3.5,
+          "line": [
+            [
+              -83127,
+              196385
+            ],
+            [
+              -83127,
+              196385
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch +13.3",
+          "seconds": 0.6,
+          "alpha": 0
+        },
         {
           "at": "der-fluss",
           "line": [
@@ -185,6 +467,44 @@
           "at": "der-fluss +2.5",
           "seconds": 0.8,
           "alpha": 1
+        },
+        {
+          "at": "die-brueder",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "die-alpen-warten",
+          "seconds": 0,
+          "line": [
+            [
+              50114,
+              307948
+            ],
+            [
+              50114,
+              307948
+            ]
+          ]
+        },
+        {
+          "at": "die-alpen-warten +0.3",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "die-alpen-warten +1",
+          "seconds": 13,
+          "line": [
+            [
+              50114,
+              357948
+            ],
+            [
+              50114,
+              357948
+            ]
+          ]
         }
       ]
     },
@@ -343,11 +663,360 @@
           "at": "zum-ersten-mal +7",
           "seconds": 0.8,
           "alpha": 1
+        },
+        {
+          "at": "zum-ersten-mal.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "flamme",
+      "element": "fire",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "oath-at-the-altar"
+      ],
+      "note": "The sacrifice at which the boy Hannibal swore. Where it was the sources do not say; drawn at Carthage, from where Hamilcar set out for Iberia.",
+      "keys": [
+        {
+          "at": "der-schwur",
+          "line": [
+            [
+              544968,
+              -413475
+            ],
+            [
+              544968,
+              -413475
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "der-schwur +1",
+          "seconds": 1,
+          "alpha": 1
+        },
+        {
+          "at": "der-schwur.end",
+          "seconds": 1,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "gesandter",
+      "element": "counter.foot",
+      "side": "rome",
+      "for": "roman-envoys",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "toga-peace-or-war"
+      ],
+      "note": "The Roman envoy before the council at Carthage: one counter.",
+      "keys": [
+        {
+          "at": "sagunt",
+          "line": [
+            [
+              530000,
+              -397000
+            ],
+            [
+              530000,
+              -397000
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "sagunt +7",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "sagunt +8",
+          "seconds": 6,
+          "line": [
+            [
+              541000,
+              -403000
+            ],
+            [
+              541000,
+              -403000
+            ]
+          ]
+        },
+        {
+          "at": "der-aufbruch",
+          "seconds": 0.5,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "schiffe-west",
+      "element": "ship",
+      "side": "rome",
+      "for": "gnaeus-scipio",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "note": "Gnaeus with the main army to Iberia: two ships for the fleet. The way along the coast is chosen.",
+      "keys": [
+        {
+          "at": "die-brueder",
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                -6000,
+                -14000
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                -6000,
+                -14000
+              ]
+            }
+          ],
+          "alpha": 0,
+          "facing": 250
+        },
+        {
+          "at": "die-brueder +4",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "die-brueder +4.5",
+          "seconds": 9,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                -80000,
+                -44000
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                -62000,
+                -42000
+              ]
+            }
+          ]
+        },
+        {
+          "at": "die-alpen-warten",
+          "seconds": 0.8,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "schiffe-ost",
+      "element": "ship",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ],
+      "note": "Publius back to Italy by sea: two ships. The way is chosen.",
+      "keys": [
+        {
+          "at": "die-brueder",
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                6000,
+                -16000
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                6000,
+                -16000
+              ]
+            }
+          ],
+          "alpha": 0,
+          "facing": 100
+        },
+        {
+          "at": "die-brueder +7.5",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "die-brueder +8",
+          "seconds": 6,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                56000,
+                -36000
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                72000,
+                -34000
+              ]
+            }
+          ]
+        },
+        {
+          "at": "die-alpen-warten",
+          "seconds": 0.8,
+          "alpha": 0
         }
       ]
     }
   ],
   "texts": [
+    {
+      "text": "15 Tage",
+      "kind": "label",
+      "from": "was-noch-kommt +3",
+      "to": "die-frage-der-folge",
+      "on": [
+        200000,
+        500000
+      ],
+      "facts": [
+        "fifteen-days-over-the-alps"
+      ]
+    },
+    {
+      "text": "fast die Hälfte verloren",
+      "kind": "label",
+      "from": "was-noch-kommt +7",
+      "to": "die-frage-der-folge",
+      "on": [
+        300000,
+        430000
+      ],
+      "facts": [
+        "army-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Folge 4 · Über Rhône und Alpen",
+      "kind": "caption",
+      "from": "titel +0.3",
+      "to": "titel.end",
+      "screen": [
+        0.5,
+        0.5
+      ],
+      "without_fact": "label"
+    },
+    {
+      "text": "Schwur",
+      "kind": "label",
+      "from": "der-schwur +4",
+      "to": "der-schwur.end",
+      "on": {
+        "place": "carthage",
+        "shift": [
+          0,
+          70000
+        ]
+      },
+      "facts": [
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "text": "8 Monate Belagerung",
+      "kind": "label",
+      "from": "sagunt +2",
+      "to": "sagunt +7",
+      "on": {
+        "place": "saguntum",
+        "shift": [
+          0,
+          50000
+        ]
+      },
+      "facts": [
+        "saguntum-taken-eighth-month"
+      ]
+    },
+    {
+      "text": "Frieden oder Krieg",
+      "kind": "label",
+      "from": "sagunt +9",
+      "to": "sagunt.end",
+      "on": {
+        "place": "carthage",
+        "shift": [
+          0,
+          90000
+        ]
+      },
+      "facts": [
+        "toga-peace-or-war"
+      ]
+    },
+    {
+      "text": "90.000 zu Fuß · 12.000 Reiter",
+      "kind": "label",
+      "from": "der-aufbruch +5",
+      "to": "der-aufbruch +9",
+      "on": [
+        -260000,
+        40000
+      ],
+      "facts": [
+        "army-at-the-ebro"
+      ]
+    },
+    {
+      "text": "50.000 zu Fuß · 9.000 Reiter",
+      "kind": "label",
+      "from": "der-aufbruch +9.5",
+      "to": "der-aufbruch.end",
+      "on": [
+        -60000,
+        220000
+      ],
+      "facts": [
+        "army-over-the-pyrenees"
+      ]
+    },
+    {
+      "text": "Rhodanus",
+      "kind": "label",
+      "from": "der-fluss +2",
+      "to": "der-fluss +5",
+      "on": {
+        "place": "crossing",
+        "shift": [
+          30000,
+          40000
+        ]
+      },
+      "without_fact": "The river's name; the place is reckoned (fact rhone-crossing-place)"
+    },
     {
       "text": "Pisae",
       "kind": "label",
@@ -365,18 +1034,36 @@
       ]
     },
     {
-      "text": "Rhodanus",
+      "text": "Gnaeus",
       "kind": "label",
-      "from": "der-fluss +2",
-      "to": "der-fluss +5",
+      "from": "die-brueder +7",
+      "to": "die-brueder.end",
       "on": {
-        "place": "crossing",
+        "place": "mouth",
         "shift": [
-          30000,
-          40000
+          -100000,
+          -80000
         ]
       },
-      "without_fact": "The river's name; the place is reckoned (fact rhone-crossing-place)"
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ]
+    },
+    {
+      "text": "Publius",
+      "kind": "label",
+      "from": "die-brueder +10",
+      "to": "die-brueder.end",
+      "on": {
+        "place": "mouth",
+        "shift": [
+          100000,
+          -72000
+        ]
+      },
+      "facts": [
+        "gnaeus-sent-to-iberia"
+      ]
     }
   ],
   "highlights": [
@@ -415,6 +1102,102 @@
       "to": "zum-ersten-mal.end",
       "seconds": 6,
       "why": "Hannibal's way from the Pyrenees to the Rhône, drawn by the studio along today's coast past Ruscino, Narbo and Nemausus to the reckoned crossing (fact rhone-crossing-place). No source in the library gives the road; the line only says 'from there to here'."
+    },
+    {
+      "points": [
+        [
+          51114,
+          305948
+        ],
+        [
+          124928,
+          453076
+        ],
+        [
+          194516,
+          476907
+        ],
+        [
+          233830,
+          467211
+        ],
+        [
+          287484,
+          455074
+        ]
+      ],
+      "from": "was-noch-kommt +1",
+      "to": "die-frage-der-folge",
+      "seconds": 4,
+      "why": "A way from the Rhône over the Alps to the plain of the Po, drawn by the studio: which pass Hannibal took is disputed and no fact here names it; the line says only 'over the mountains'."
+    },
+    {
+      "points": [
+        [
+          -436394,
+          -362865
+        ],
+        [
+          -373102,
+          -159476
+        ],
+        [
+          -284866,
+          -22020
+        ],
+        [
+          -229116,
+          16837
+        ],
+        [
+          -73819,
+          124888
+        ],
+        [
+          -92186,
+          162578
+        ],
+        [
+          -86971,
+          187860
+        ],
+        [
+          -80652,
+          240688
+        ],
+        [
+          -62744,
+          258133
+        ],
+        [
+          -32065,
+          281062
+        ],
+        [
+          28720,
+          313010
+        ],
+        [
+          51114,
+          305948
+        ]
+      ],
+      "from": "der-aufbruch +0.5",
+      "to": "der-fluss",
+      "seconds": 12,
+      "why": "Hannibal's way from New Carthage over the Ebro and the Pyrenees to the Rhône, drawn by the studio along today's coast; no source in the library gives the road."
+    }
+  ],
+  "flashes": [
+    {
+      "at": "sagunt +1.5",
+      "on": {
+        "place": "saguntum"
+      },
+      "seconds": 2.5,
+      "facts": [
+        "saguntum-taken-eighth-month"
+      ]
     }
   ]
 }
