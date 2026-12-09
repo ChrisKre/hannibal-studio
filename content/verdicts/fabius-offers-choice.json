@@ -1,8 +1,8 @@
 {
   "fact": "fabius-offers-choice",
-  "hash": "a3287bb3b2123b302e213870401f7f10f90118ba8d48488cfb612b2400d263dc",
-  "verdict": "partly",
-  "reason": "The claim holds. Greek 3.103.7 gives the choice 'ἢ κατὰ μέρος ἄρχειν ἢ διελόμενον τὰς δυνάμεις', Shuckburgh renders it 'on alternate days', 3.103.8 'λίαν ἀσμένως δεξαμένου τὸν μερισμόν', and the English gives 'about twelve stades apart'. The hook goes too far: it says Fabius split the army rather than take turns, but in 3.103.8 the choice to divide was Minucius'. Fabius only offered both options.",
+  "hash": "1a863644353928a7dfad610d0c687bc7cfb69e89ac784c08607d21b89ce51e63",
+  "verdict": "supported",
+  "reason": "Polybius Greek 3.103 [7] has Fabius offer 'ἢ κατὰ μέρος ἄρχειν ἢ διελόμενον τὰς δυνάμεις' (command in turn or divide the forces); Shuckburgh renders the first option 'on alternate days', and the claim labels that as Shuckburgh's. [8] says Minucius 'λίαν ἀσμένως δεξαμένου τὸν μερισμόν' and that they camped apart 'ὡς δώδεκα'. The Greek passage breaks off before the unit, and Shuckburgh gives 'about twelve stades apart'. (Livy 22.27, not cited for this fact, has Minucius propose alternation and Fabius choose to divide, but the claim is put as Polybius' account.)",
   "by": "fact-verifier",
   "date": "2026-12-09",
   "doubted": true
