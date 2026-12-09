@@ -1,0 +1,9 @@
+{
+  "fact": "livy-spaniards-lose-few",
+  "hash": "12927dc1bb75603955f3e1f6814b0785a7d93e267f8c7d64da1632eb04cd99f7",
+  "verdict": "supported",
+  "reason": "Latin 22.18.2-4 has the fight at 'luce prima sub iugo montis'. It says a 'Hispanorum cohors', 'adsuetior montibus', beat an enemy 'gravem armis', and ends with 'Hispani fere omnes incolumes, Romani aliquot suis amissis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-09",
+  "doubted": true
+}

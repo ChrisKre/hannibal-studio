@@ -1,0 +1,9 @@
+{
+  "fact": "livy-geronium-deserted",
+  "hash": "ed86f59f770ee5339d52adc5e29e491c871cb0af364b3ac0744ee4c71602a935",
+  "verdict": "supported",
+  "reason": "Latin 22.18.7 has 'urbem metu, quia conlapsa ruinis pars moenium erat, ab suis desertam'. Spillan 22.23.9 says Geronium was a city 'he had captured and burnt, leaving only a few buildings for the purpose of granaries'.",
+  "by": "fact-verifier",
+  "date": "2026-12-09",
+  "doubted": true
+}

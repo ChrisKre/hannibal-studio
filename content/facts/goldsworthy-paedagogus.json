@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says officers and soldiers who despised Fabius' caution nicknamed him Hannibal's paedagogus, for following him about like the slave who took children to school",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p195"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "His own men call Fabius Hannibal's school slave",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a9654dae2beb846833b0330927aac286672b5dfdd3cdf84ed018dc0b585d14de"
+  }
+}

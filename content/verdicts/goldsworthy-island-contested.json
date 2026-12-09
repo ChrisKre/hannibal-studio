@@ -1,9 +1,9 @@
 {
   "fact": "goldsworthy-island-contested",
-  "hash": "c3941868162b7dd2506252c01da8e0d2a8c711ef4a502998dbe2fd775d391bae",
-  "verdict": "partly",
-  "reason": "On p163 Goldsworthy says the site of 'the Island' is fiercely contested, which supports the claim. The hook gives this as a present fact without naming him and adds 'still'. A book from 2000 shows the dispute at the time he wrote, not that it goes on today.",
+  "hash": "e0e439737ee9e5b036420bb22a5f05c83fc3c081e10f3931bb98f897ad9dfc16",
+  "verdict": "supported",
+  "reason": "Goldsworthy p163 says the location of 'The Island' is fiercely contested. The document is his book of 2000.",
   "by": "fact-verifier",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "doubted": true
 }

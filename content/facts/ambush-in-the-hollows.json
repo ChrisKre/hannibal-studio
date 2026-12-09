@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius says Hannibal, knowing from what he saw and from prisoners that the two generals were jealous of each other, hid five hundred horse and about five thousand light and other foot by night in the hollows around a bare hill between the camps, then seized the hill at daybreak to draw Minucius out",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-104",
+      "words": "Partly from observing what was taking place, and partly from the information of prisoners"
+    },
+    {
+      "source": "polybius-shuckburgh-3-104",
+      "words": "The country round the hill being bare of trees, but having much broken ground and hollows"
+    },
+    {
+      "source": "polybius-shuckburgh-3-104",
+      "words": "five hundred horse and five thousand light-armed and other infantry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-104",
+      "words": "he seized the hill at daybreak with his light-armed troops"
+    },
+    {
+      "source": "polybius-greek-3-104",
+      "words": "πεντακοσίους μὲν ἱππεῖς, ψιλοὺς δὲ καὶ πεζοὺς τοὺς πάντας εἰς πεντακισχιλίους"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A bare hill as bait, and thousands hidden in the hollows around it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e4c368ae726160fcdc56b1461a0586286ac88acb311fe0373abed02b07660ae1"
+  }
+}

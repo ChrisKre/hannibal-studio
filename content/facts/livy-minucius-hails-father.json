@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Minucius led his men to Fabius' camp and saluted Fabius as father, and his whole column saluted Fabius' soldiers as patrons",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-30",
+      "words": "the master of the horse, advancing before the rest, having saluted Fabius as father"
+    },
+    {
+      "source": "livy-spillan-22-30",
+      "words": "saluted the soldiers who surrounded him as patrons"
+    },
+    {
+      "source": "livy-latin-22-30",
+      "words": "cum patrem Fabium appellasset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, the rival calls Fabius 'father' before the whole army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "78289b05e0f1e76f26d2decfca0350b566e99ad8b2e16c4ef95316ef9c502880"
+  }
+}

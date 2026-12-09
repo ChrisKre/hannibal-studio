@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Fabius' fellow commander Marcus and all the military tribunes and centurions in the camp thought they had the enemy trapped and wanted to hurry into the plain rather than watch the finest country be laid waste",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "his colleague Minucius, and all the centurions and tribunes of the army, thinking that they had caught the enemy in an excellent trap"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "not allow the most splendid part of the country to be devastated"
+    },
+    {
+      "source": "polybius-greek-3-92",
+      "words": "πάντες οἱ κατὰ τὸ στρατόπεδον χιλίαρχοι καὶ ταξίαρχοι"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius' own officers want to fight; he alone holds back",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "11c85e5dbd212a63d0e85b3ba866d881dbae6bc39febc014a75c31ffd2a984cb"
+  }
+}

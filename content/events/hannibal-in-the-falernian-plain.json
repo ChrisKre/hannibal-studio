@@ -1,0 +1,32 @@
+{
+  "title": "Hannibal ravages the Falernian plain; Fabius watches from the hills",
+  "facts": [
+    "hannibal-aims-at-capua-plains",
+    "no-city-revolted",
+    "goldsworthy-capua-hopes",
+    "camp-on-the-athyrnus",
+    "fabius-on-the-mountain-skirts",
+    "officers-want-battle"
+  ],
+  "who": [
+    "hannibal",
+    "fabius",
+    "minucius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-shadows-hannibal"
+  ],
+  "before": [
+    "oxen-escape"
+  ],
+  "topics": [
+    "supply"
+  ]
+}

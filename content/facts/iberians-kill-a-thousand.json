@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that at daybreak Hannibal sent some Iberian companies to his light troops on the heights; they killed about a thousand Romans and brought the light troops back down",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "he sent some Iberian companies to the light-armed troops"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "killing a thousand of them"
+    },
+    {
+      "source": "polybius-greek-3-94",
+      "words": "εἰς χιλίους"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The Spaniards strike at dawn: about a thousand Romans fall",
+  "status": "compared",
+  "disputed_by": [
+    "livy-spaniards-lose-few"
+  ],
+  "compared": {
+    "hash": "1895d3331d745a6a384de46f8756035a4cd60f6791c900ce9862162a215b2f6e"
+  }
+}

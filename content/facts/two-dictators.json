@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says the Romans gave Minucius absolute power as well, so that there were two dictators for the same war, which had never happened at Rome before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "They gave him absolute power as well as Fabius"
+    },
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "there were two Dictators made for carrying on the same war, which had never happened at Rome before"
+    },
+    {
+      "source": "polybius-greek-3-103",
+      "words": "δύο δικτάτορες"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome has two dictators at once, a thing never seen before",
+  "status": "compared",
+  "disputed_by": [
+    "livy-equal-command",
+    "goldsworthy-metilius-law"
+  ],
+  "compared": {
+    "hash": "2aaa0412b71e884aa13a0ec32f3389e2399e46c34cb60f1b1712e4c1f784bc51"
+  }
+}

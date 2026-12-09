@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says the Romans guarding the narrow way saw the lights moving to the heights, left the pass for the ridge, were baffled by the lights when they came near the oxen, and after some light skirmishing waited on the heights for daylight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "no sooner saw these fiery fagots advancing to the heights, than, quitting the narrow part of the pass, they made for the ridge to meet the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "they were puzzled by the lights"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "after some slight skirmishing"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "waited for daybreak"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The guards on the pass chase the lights and leave the road open",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "196ae44a5ef010f13a7a193c6af72382d7f31c9acc91386edc757236ebd13e4a"
+  }
+}

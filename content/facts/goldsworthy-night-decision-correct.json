@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy judges that Fabius' refusal to move out in the dark was probably right, given the problems of night fighting and his inexperienced soldiers, and doubts the Romans could have found and stopped the enemy in time",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p194"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Goldsworthy thinks staying put in the dark was probably the right call",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5861e4f3afa07df4db2bc79b8dd9109d017e6258663bf357811fe109056d7f08"
+  }
+}

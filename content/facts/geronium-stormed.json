@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hannibal chose Geronium, about two hundred stades from Luceria, for his winter quarters; when the people would not come over, he besieged and soon took it, killed the inhabitants, but kept most houses and the walls to use as granaries",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-100",
+      "words": "Geronium, which is about two hundred stades from Luceria"
+    },
+    {
+      "source": "polybius-shuckburgh-3-100",
+      "words": "he determined to lay siege to the town"
+    },
+    {
+      "source": "polybius-shuckburgh-3-100",
+      "words": "he put the inhabitants to the sword; but preserved most of the houses and walls, because he wished to use them as granaries for his winter camp"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal turns a captured town into his granary",
+  "status": "compared",
+  "disputed_by": [
+    "livy-geronium-deserted"
+  ],
+  "compared": {
+    "hash": "ef2438f09162943b51b9808cda906f27d8120da8dd5da5667dc10b1d7b59e3af"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy suggests that Hannibal may already have hoped that Capua and other cities would defect to him, as they did a year later, encouraged by the promises of Campanian prisoners",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p194"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Goldsworthy thinks Hannibal may already have had his eye on Capua",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "54b247bd765a89d6a97cc703d74b81a3a8b6de6d20c6cece2374ba6b8a65090a"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says it was Minucius who proposed holding the supreme command on alternate days or for set periods; Fabius refused to divide the command by days and divided the army instead, Minucius taking the first and fourth legions and Fabius the second and third",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-27",
+      "words": "the best plan would be for them to be invested with the supreme authority and command either on alternate days"
+    },
+    {
+      "source": "livy-spillan-22-27",
+      "words": "nor would he divide the command with him with respect to times or days, but that he would divide the army"
+    },
+    {
+      "source": "livy-spillan-22-27",
+      "words": "the first and fourth fell to the lot of Minucius, the second and third to Fabius"
+    },
+    {
+      "source": "livy-latin-22-27",
+      "words": "aut diebus alternis"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Minucius wants turns and Fabius splits the legions",
+  "status": "compared",
+  "disputed_by": [
+    "fabius-offers-choice"
+  ],
+  "compared": {
+    "hash": "610a3e6e01fa7809e0a072052c45061754af87022cc016457104b18ede610198"
+  }
+}
