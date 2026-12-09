@@ -75,7 +75,7 @@ export interface Theme {
   dry?: { colour: Rgb; north: number; span: number; strength: number };
   /** How realms are drawn on a map that shows them (docs/style.md, Realms on the campaign map). */
   realms?: RealmStyle;
-  /** The `land` layer of close and middle pictures (docs/style.md, Hatched land); none draws no land. */
+  /** The `land` layer of pictures up to about 100 km (docs/style.md, Hatched land); none draws no land. */
   land?: LandStyle;
   /** A stage's own look over the theme, by stage name: the campaign map is Gilded. */
   stages?: Record<string, Partial<Omit<Theme, "stages">>>;
@@ -109,11 +109,10 @@ export function empireProblems(t: Theme): string[] {
 }
 
 /** Realms as raised plates with a metal edge (the Gilded look, decided 8 December 2026). Lengths in layout units unless named. */
-/** The land brought to life in close and middle pictures (src/web/land.ts). All of it is invented decoration. */
+/** The land brought to life in pictures up to about 100 km (src/web/land.ts). All of it is invented decoration. */
 export interface LandStyle {
-  /** Picture widths in km (16:9): full up to `full`, the hatching gone at `hatchGone`, all of it gone at `gone`. */
+  /** Picture widths in km (16:9): the land full up to `full`, gone at `gone` (the campaign map shows none). */
   full: number;
-  hatchGone: number;
   gone: number;
   /** Size of a patch, and the spacing of its hatching, in metres. */
   patch: number;
@@ -138,8 +137,8 @@ export interface LandStyle {
   /** The dark floor under the woods. */
   floor: Rgb;
   floorAlpha: number;
-  /** The fine woods: spacing and radius of a crown in metres. */
-  woods: { spacing: number; radius: number };
+  /** The fine woods: spacing and radius of a crown in metres; full up to `full` km pictures, the wide woods from `gone`. */
+  woods: { spacing: number; radius: number; full: number; gone: number };
 }
 
 export interface RealmStyle {
@@ -226,9 +225,8 @@ export const HANNIBAL: Theme = {
   },
   // Hatched land (owner's pick, variant C, 8 December 2026; #236).
   land: {
-    full: 12,
-    hatchGone: 25,
-    gone: 40,
+    full: 100,
+    gone: 150,
     patch: 900,
     period: 18,
     kinds: [hex("#cdb75c"), hex("#93a03e"), hex("#b89c62"), hex("#71803a"), hex("#d7c46e")],
@@ -246,7 +244,7 @@ export const HANNIBAL: Theme = {
     tracks: 1,
     floor: hex("#343c1a"),
     floorAlpha: 0.7,
-    woods: { spacing: 24, radius: 12 },
+    woods: { spacing: 24, radius: 12, full: 25, gone: 40 },
   },
   realms: {
     colours: { rome: { plate: ROME.fill, ally: ROME.light }, carthage: { plate: CARTHAGE.fill, ally: CARTHAGE.light } },

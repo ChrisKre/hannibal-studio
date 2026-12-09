@@ -24,7 +24,7 @@ The rest of this page is the house style and the **Hannibal theme**.
 
 ## Layer order
 
-Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, land (close and middle pictures only, [below](#hatched-land)), rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
+Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, land (pictures up to about 100 km, [below](#hatched-land)), rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
 
 ## Light
 
@@ -155,19 +155,22 @@ The owner on film cut 1: "the troops move way too fast". A mark the eye can see 
 
 ## Hatched land
 
-Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In close and middle pictures the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).
+Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In every picture up to about 100 km wide the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).
+
+It looks the same kind of land at every width a film uses (owner, 9 Dec, film cut 1: "not applied consistently", [#270](https://github.com/ChrisKre/hannibal-studio/issues/270)). Nothing fades with the camera up to 100 km pictures; instead the hatching and the patches keep their size **on screen**: the stripes stay about 4½ pixels apart (18 m close up, 36, 72 m… further out), and the patches stay at least about 48 pixels across (900 m close up, 1.8, 3.6 km… further out). The two nearest tile levels are crossfaded during a zoom, so nothing pops.
 
 | Picture width (16:9) | What shows |
 |---|---|
-| Up to 12 km (close, middle) | All of it |
-| 12 to 25 km | The hatching fades out |
-| 25 to 40 km | Patches, mottle, tracks, wood floor and the fine woods fade into the plain ground and wide woods |
-| Wider than 40 km | The plain painted ground, as before |
+| Up to 25 km | All of it, with the fine woods (crowns about 24 m apart) |
+| 25 to 40 km | The fine woods give way to the wide woods |
+| 40 to 100 km | Patches, hatching, mottle, tracks, wood floor; the wide woods |
+| 100 to 150 km | The land fades into the plain ground; the campaign map shows none |
 
 The widths go by metres per unit, so 1080p and 4K look the same. Values: `theme.land` in `src/web/theme.ts`; code: `src/web/land.ts`.
 
 ![Hatched land, 5 km picture](style/land-close.jpg)
-![Hatched land, 18 km picture: the hatching fading](style/land-middle.jpg)
+![Hatched land, 18 km picture](style/land-middle.jpg)
+![Film cut 1 before and after #270: der-fluss (50 km), hanno and rauch (night), von-hinten (8 km)](style/land-widths.jpg)
 
 ## Realms on the campaign map
 

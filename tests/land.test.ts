@@ -1,11 +1,11 @@
 /**
  * The `land` layer's pixels (src/web/land.ts): a pure function of the stage's heights and flags, nothing on water,
- * little on steep ground, hatching gone where a stripe would be under two pixels; and how far it is in by scale.
+ * little on steep ground, hatching at every scale with its spacing kept on screen; and how far it is in by scale.
  * The toy stage is invented for the test.
  */
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { landIn, landPixel, levelFor, mpuOf } from "../src/web/land.ts";
+import { hatchPeriod, landIn, landPixel, levelFor, levelsFor, mpuOf } from "../src/web/land.ts";
 import { HANNIBAL, themeFor } from "../src/web/theme.ts";
 
 const st = HANNIBAL.land!;
@@ -40,7 +40,7 @@ test("Land: patches and hatching lie on level ground, little on steep ground", (
   assert.equal(sum(150, 190, "hatch"), 0, "no hatching on steep ground");
 });
 
-test("Land: hatching fades where a stripe is under about two pixels", () => {
+test("Land: hatching stays at coarse pixels, at a wider spacing", () => {
   let fine = 0;
   let coarse = 0;
   for (let cy = 20; cy < 180; cy += 2)
@@ -49,16 +49,19 @@ test("Land: hatching fades where a stripe is under about two pixels", () => {
       coarse += landPixel(src, st, ...at(cx, cy), 32).hatch[3]!;
     }
   assert.ok(fine > 0);
-  assert.equal(coarse, 0);
+  assert.ok(coarse > 0, "hatched at 32 m a pixel too");
 });
 
-test("Land: full up to 12 km pictures, the hatching gone at 25 km, all of it at 40 km", () => {
-  assert.deepEqual(landIn(st, mpuOf(12)), { land: 1, hatch: 1 });
-  const mid = landIn(st, mpuOf(18));
-  assert.ok(mid.land === 1 && mid.hatch > 0 && mid.hatch < 1);
-  assert.deepEqual(landIn(st, mpuOf(25)), { land: 1, hatch: 0 });
-  assert.equal(landIn(st, mpuOf(40)).land, 0);
-  assert.equal(landIn(st, mpuOf(96)).land, 0, "the stage's wide view shows the ground as before");
+test("Land: the same land at every width a film uses; only the fine woods give way", () => {
+  for (const km of [3, 8, 12, 25, 40, 52, 96]) assert.equal(landIn(st, mpuOf(km)).land, 1, `${km} km`);
+  assert.equal(landIn(st, mpuOf(600)).land, 0, "the campaign map shows none");
+  assert.equal(landIn(st, mpuOf(12)).woods, 1);
+  assert.equal(landIn(st, mpuOf(40)).woods, 0);
+  // The hatching keeps its spacing in pixels at every tile level.
+  for (const mpp of [4, 8, 16, 32, 64]) assert.ok(Math.abs(hatchPeriod(st, mpp) / mpp - 4.5) < 0.01, `${mpp} m a pixel`);
+  // Levels: the finer one at most a screen pixel, crossfaded to the next coarser.
+  const l = levelsFor(mpuOf(30), 1.5);
+  assert.ok(l.fine <= mpuOf(30) / 1.5 && l.coarse === 2 * l.fine && l.f >= 0 && l.f < 1);
   assert.ok(levelFor(mpuOf(5), 1.5) < levelFor(mpuOf(30), 1.5), "finer tiles closer in");
   assert.ok(themeFor(HANNIBAL, "campaign").land, "every stage of the theme has land; the campaign map is too wide to show it");
 });
