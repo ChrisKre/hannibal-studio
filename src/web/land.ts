@@ -1,5 +1,5 @@
 /**
- * The `land` layer: the ground brought to life in close and middle pictures (owner's pick, variant C, #236).
+ * The `land` layer: the ground brought to life in every picture up to about 100 km (owner's pick, variant C, #236).
  *
  * Irregular patches of differing tint, each hatched in its own direction; meadow mottle and grass tufts; winding dirt
  * tracks; a dark floor under the woods; and finer, denser woods. All of it is **invented** decoration: no fact says
@@ -11,8 +11,12 @@
  * Three tiles per place: the land (patches, mottle, tufts, tracks, wood floor) and the hatching, both laid over the
  * ground; and the fine woods, which replace the wide woods while the land is in.
  *
- * By picture width (16:9, metres per unit, the same at any resolution): full up to `theme.land.full` km, the hatching
- * fades out until `hatchGone` km, the rest until `gone` km; wider pictures show the ground as before.
+ * It looks the same kind of land at every width a film uses (#270): patches, tint, tracks and hatching stay. The
+ * hatching keeps its spacing on screen: each tile level hatches at its own period (18 m, then 36, 72… as the pixels
+ * grow), and the patches keep their size (900 m, then 1.8 km… once a patch would be under 48 pixels); two levels are
+ * crossfaded as the camera zooms, so nothing flickers, pops or vanishes. Only the fine
+ * woods give way to the wide ones (`woods.full` to `woods.gone` km), and the whole layer to the plain ground beyond
+ * `gone` km (the campaign map).
  */
 import type { Stage } from "./ground.ts";
 import type { LandStyle, Rgb, Theme } from "./theme.ts";
@@ -43,11 +47,14 @@ const ACROSS = (720 * 16) / 9;
 /** Metres per unit of a picture `km` wide. */
 export const mpuOf = (km: number) => (km * 1000) / ACROSS;
 
-/** How far the land and its hatching are in at a scale: 1 in close and middle pictures, 0 in wide ones. */
-export function landIn(style: LandStyle, mpu: number): { land: number; hatch: number } {
-  const [full, half, gone] = [mpuOf(style.full), mpuOf(style.hatchGone), mpuOf(style.gone)];
-  return { land: smooth((gone - mpu) / (gone - half)), hatch: smooth((half - mpu) / (half - full)) };
+/** How far the land and its fine woods are in at a scale: the land up to `gone` km, the fine woods up to `woods.gone`. */
+export function landIn(style: LandStyle, mpu: number): { land: number; woods: number } {
+  const lane = (full: number, gone: number) => smooth((mpuOf(gone) - mpu) / (mpuOf(gone) - mpuOf(full)));
+  return { land: lane(style.full, style.gone), woods: lane(style.woods.full, style.woods.gone) };
 }
+
+/** The hatching's spacing on a tile of `mpp` metres a pixel: the style's, doubled until a stripe is some 2.4 pixels. */
+export const hatchPeriod = (st: LandStyle, mpp: number) => st.period * 2 ** Math.max(0, Math.ceil(Math.log2((mpp * 2.4) / st.period)));
 
 /** What a pixel needs of the stage: heights, flags, and the stage's own light (for the fine woods). */
 export interface LandSource {
@@ -67,6 +74,23 @@ const slopeOf = (s: LandSource, i: number) => {
   const w = s.stage.width;
   return Math.hypot(zOf(s, i + 1) - zOf(s, i - 1), zOf(s, i - w) - zOf(s, i + w)) / (2 * s.stage.box.cell);
 };
+
+/** Height and slope between cells (bilinear), so that on coarse stages the land's edges do not show the cells. */
+function relAt(s: LandSource, x: number, y: number): { z: number; sl: number } {
+  const b = s.stage.box;
+  const fx = (x - b.west) / b.cell;
+  const fy = (b.north - y) / b.cell;
+  const ix = Math.min(s.stage.width - 3, Math.max(1, Math.floor(fx)));
+  const iy = Math.min(s.stage.height - 3, Math.max(1, Math.floor(fy)));
+  const [a, c] = [clamp(fx - ix), clamp(fy - iy)];
+  const i = iy * s.stage.width + ix;
+  const w = s.stage.width;
+  const lerp = (f: (j: number) => number) => (f(i) * (1 - a) + f(i + 1) * a) * (1 - c) + (f(i + w) * (1 - a) + f(i + w + 1) * a) * c;
+  return { z: lerp((j) => zOf(s, j)), sl: lerp((j) => slopeOf(s, j)) };
+}
+
+/** The patches' size on a tile of `mpp` metres a pixel: the style's, doubled until a patch is some 48 pixels across. */
+export const patchSize = (st: LandStyle, mpp: number) => st.patch * 2 ** Math.max(0, Math.ceil(Math.log2((mpp * 48) / st.patch)));
 
 /** 0 to 1: whether the invented woods stand here; the same rule as painted.ts forestAt. */
 export function forestOf(s: LandSource, x: number, y: number): number {
@@ -106,18 +130,19 @@ export function landPixel(s: LandSource, st: LandStyle, x: number, y: number, mp
   const i = cellOf(s, x, y);
   // Lake, river surface, sea: nothing.
   if (i < 0 || s.relief[4 * i + 2]! & 7) return { land, hatch };
-  const z = zOf(s, i);
-  const sl = slopeOf(s, i);
+  const { z, sl } = relAt(s, x, y);
   const f = forestOf(s, x, y);
   const gentle = smooth((0.16 - sl) / 0.1) * smooth((700 - z) / 250);
   // Mottle of the meadows, lighter and darker.
-  const m = fbm(x, y, 650, 311);
+  // Wider pictures, coarser tiles: patches and mottle grow with the pixels, so they keep their size on screen.
+  const S = patchSize(st, mpp);
+  const g = S / st.patch;
+  const m = fbm(x, y, 650 * g, 311);
   over(land, st.mottle[0], clamp((m - 0.55) * 4) * st.mottleAlpha * gentle);
   over(land, st.mottle[1], clamp((0.45 - m) * 4) * st.mottleAlpha * gentle);
   // Patches: cells of a jittered grid, their edges warped.
-  const S = st.patch;
-  const wx = x + (noise(x, y, 320, 201) - 0.5) * 0.45 * S;
-  const wy = y + (noise(x, y, 320, 202) - 0.5) * 0.45 * S;
+  const wx = x + (noise(x, y, 320 * g, 201) - 0.5) * 0.45 * S;
+  const wy = y + (noise(x, y, 320 * g, 202) - 0.5) * 0.45 * S;
   const [gx, gy] = [Math.floor(wx / S), Math.floor(wy / S)];
   let [d1, d2, id1] = [1e12, 1e12, 0];
   for (let dy = -1; dy <= 1; dy++)
@@ -127,14 +152,15 @@ export function landPixel(s: LandSource, st: LandStyle, x: number, y: number, mp
       if (d < d1) [d2, d1, id1] = [d1, d, cx * 7919 + cy];
       else if (d < d2) d2 = d;
     }
-  const F = gentle * (1 - f) * smooth((fbm(x, y, 2600, 305) - 0.3) / 0.18);
+  const F = gentle * (1 - f) * smooth((fbm(x, y, 2600 * g, 305) - 0.3) / 0.18);
   if (F > 0.01) {
     over(land, st.kinds[Math.floor(hash(id1, 1, 302) * st.kinds.length)]!, st.patchAlpha * F);
     over(land, st.edge, clamp(1 - (d2 - d1) / 10) * st.edgeAlpha * F);
     // The hatching: stripes in the patch's own direction, gently bent; gone where a stripe is under ~2 pixels.
     const th = hash(id1, 2, 303) * Math.PI;
-    const per = st.period * (0.8 + 0.5 * hash(id1, 3, 304));
-    const ph = (x * Math.cos(th) + y * Math.sin(th) + (noise(x, y, 900, 306) - 0.5) * 2 * st.period) / per;
+    const base = hatchPeriod(st, mpp);
+    const per = base * (0.8 + 0.5 * hash(id1, 3, 304));
+    const ph = (x * Math.cos(th) + y * Math.sin(th) + (noise(x, y, 900, 306) - 0.5) * 2 * base) / per;
     const h = smooth((0.5 + 0.5 * Math.sin(2 * Math.PI * ph) - 0.45) / 0.35);
     const k = st.hatchAlpha * F * smooth((per / mpp - 1.6) / 2);
     over(hatch, st.hatch[0], 0.2 * h * k);
@@ -154,12 +180,15 @@ export function landPixel(s: LandSource, st: LandStyle, x: number, y: number, mp
   return { land, hatch };
 }
 
-/** A tile's side in pixels, and the metres a pixel for a scale: finer as the camera comes closer. */
+/** A tile's side in pixels; the tile levels, in metres a pixel. */
 export const TILE_PX = 512;
-export function levelFor(mpu: number, scale: number): number {
-  const want = mpu / scale;
-  return [2, 4, 8, 16, 32].find((m) => m >= want * 0.75) ?? 32;
+/** The two tile levels about a scale and how far towards the coarser one (0 to 1): finer as the camera comes closer. */
+export function levelsFor(mpu: number, scale: number): { fine: number; coarse: number; f: number } {
+  const c = Math.min(Math.log2(64), Math.max(1, Math.log2(mpu / scale)));
+  const lo = Math.floor(c);
+  return { fine: 2 ** lo, coarse: 2 ** Math.min(6, lo + 1), f: c - lo };
 }
+export const levelFor = (mpu: number, scale: number) => levelsFor(mpu, scale).fine;
 
 export interface LandTile {
   west: number;
@@ -256,9 +285,8 @@ export function paintTile(s: LandSource, theme: Theme, tx: number, ty: number, m
   return { west, north, mpp, land, hatch, woods };
 }
 
-/** The tiles a view needs at its level, painted on first use and kept in `cache`. */
-export function tilesFor(s: LandSource, theme: Theme, cache: Map<string, LandTile>, view: { x: number; y: number; mpu: number }, W: number, H: number, scale: number): LandTile[] {
-  const mpp = levelFor(view.mpu, scale);
+/** The tiles a view needs at a level, painted on first use and kept in `cache`. */
+export function tilesFor(s: LandSource, theme: Theme, cache: Map<string, LandTile>, view: { x: number; y: number; mpu: number }, W: number, H: number, scale: number, mpp: number): LandTile[] {
   const side = TILE_PX * mpp;
   const [hw, hh] = [((W / scale) * view.mpu) / 2, ((H / scale) * view.mpu) / 2];
   const out: LandTile[] = [];
