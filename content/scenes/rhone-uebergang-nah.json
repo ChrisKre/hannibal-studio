@@ -64,7 +64,7 @@
     },
     {
       "at": "ueberfahrt +3",
-      "seconds": 10,
+      "seconds": 20,
       "look": [
         -6012,
         -12775
@@ -120,7 +120,7 @@
             ]
           ],
           "at": "ueberfahrt +3",
-          "seconds": 11
+          "seconds": 20
         }
       ]
     },
@@ -195,7 +195,7 @@
             ]
           ],
           "at": "ueberfahrt +3.4",
-          "seconds": 11
+          "seconds": 20
         }
       ]
     },
@@ -253,7 +253,7 @@
             ]
           ],
           "at": "ueberfahrt +3.6",
-          "seconds": 11
+          "seconds": 20
         }
       ]
     },
@@ -289,8 +289,8 @@
           ]
         },
         {
-          "at": "ueberfahrt +4",
-          "seconds": 7.5,
+          "at": "geschrei +1",
+          "seconds": 10,
           "points": [
             [
               -6421,
@@ -315,8 +315,8 @@
   "on_screen": [
     {
       "from": "ueberfahrt +2.5",
-      "to": "ueberfahrt.end",
-      "why": "The crossing close up, on the 20 m stage with the river's real banks: the Rhône scene pushes in for 2.5 s, then cuts here, and takes over again at von-hinten."
+      "to": "geschrei.end",
+      "why": "The crossing close up, on the 20 m stage with the river's real banks, through the shouting (geschrei): the Rhône scene pushes in for 2.5 s, then cuts here, and takes over again at von-hinten."
     }
   ]
 }

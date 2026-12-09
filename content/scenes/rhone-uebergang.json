@@ -116,6 +116,17 @@
   ],
   "camera": [
     {
+      "at": "auftakt",
+      "look": {
+        "place": "crossing",
+        "shift": [
+          -1800,
+          -600
+        ]
+      },
+      "width_km": 14
+    },
+    {
       "at": "der-fluss",
       "look": "crossing",
       "width_km": 50
@@ -170,6 +181,15 @@
       "seconds": 3,
       "look": "hanno-crossing",
       "width_km": 20
+    },
+    {
+      "at": "auf-der-anderen-seite",
+      "seconds": 3,
+      "look": [
+        2000,
+        -700
+      ],
+      "width_km": 50
     },
     {
       "at": "rauch",
@@ -252,27 +272,33 @@
       "note": "Hannibal's army: one counter for the one body the sources name.",
       "keys": [
         {
-          "at": "der-fluss",
+          "at": "auftakt",
           "line": [
-            [
-              -13659,
-              -14320
-            ],
-            [
-              -13659,
-              -14320
-            ]
+            {
+              "place": "crossing",
+              "shift": [
+                -4000,
+                -900
+              ]
+            },
+            {
+              "place": "crossing",
+              "shift": [
+                -4000,
+                -900
+              ]
+            }
           ],
           "alpha": 0
         },
         {
-          "at": "der-fluss +5",
+          "at": "auftakt +0.2",
           "seconds": 0.8,
           "alpha": 1
         },
         {
-          "at": "der-fluss +5",
-          "seconds": 7.5,
+          "at": "auftakt +0.3",
+          "seconds": 4.2,
           "line": [
             {
               "place": "crossing",
@@ -1399,13 +1425,13 @@
           "alpha": 0
         },
         {
-          "at": "hanno +0.8",
+          "at": "hanno +9.5",
           "seconds": 0.6,
           "alpha": 1
         },
         {
-          "at": "hanno +2",
-          "seconds": 7,
+          "at": "hanno +10",
+          "seconds": 8,
           "line": [
             [
               -10000,
@@ -1418,12 +1444,26 @@
           ]
         },
         {
-          "at": "hanno +8.5",
-          "seconds": 1.2,
+          "at": "der-auftrag",
+          "seconds": 9.5,
+          "line": [
+            [
+              -10567,
+              -5124
+            ],
+            [
+              -10567,
+              -5124
+            ]
+          ]
+        },
+        {
+          "at": "der-auftrag +8.8",
+          "seconds": 1,
           "alpha": 0
         },
         {
-          "at": "hanno +10",
+          "at": "der-auftrag +10",
           "seconds": 0,
           "line": [
             {
@@ -1468,7 +1508,7 @@
           ]
         },
         {
-          "at": "die-insel +13.2",
+          "at": "auf-der-anderen-seite +8",
           "seconds": 1,
           "alpha": 0
         },
@@ -1660,7 +1700,7 @@
       "note": "Thirty-seven elephants (Polybius) as six props on the near bank at the water's edge: not a count; the voice gives the number.",
       "keys": [
         {
-          "at": "die-elefanten +0.3",
+          "at": "auftakt",
           "line": [
             [
               -6546,
@@ -1673,6 +1713,21 @@
           ],
           "alpha": 0,
           "facing": 110
+        },
+        {
+          "at": "auftakt +1",
+          "seconds": 1,
+          "alpha": 1
+        },
+        {
+          "at": "der-fluss +4.9",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "die-elefanten +0.3",
+          "seconds": 0,
+          "alpha": 0
         },
         {
           "at": "die-elefanten +0.3",
@@ -1854,19 +1909,29 @@
   ],
   "on_screen": [
     {
+      "from": "auftakt",
+      "to": "der-fluss",
+      "why": "The opening: the army and its elephants at the Rhône, on the 20 m crossing stage, before the campaign map."
+    },
+    {
       "from": "der-fluss +5",
       "to": "rom",
       "why": "From the campaign map's cut (rhone-uebergang-karte) to the end of der-fluss: the Rhône on the 20 m crossing stage, which draws the river with its real banks."
     },
     {
       "from": "boote",
-      "to": "ueberfahrt +2.5",
-      "why": "After rom (the campaign map, then the river mouth on the wide stage, rhone-uebergang-muendung) until the close-up of the crossing (rhone-uebergang-nah)."
+      "to": "zum-ersten-mal",
+      "why": "After rom and rom-sucht (the campaign map, then the river mouth on the wide stage, rhone-uebergang-muendung) until the campaign map's route (zum-ersten-mal)."
     },
     {
-      "from": "ueberfahrt.end",
+      "from": "zum-ersten-mal.end",
+      "to": "ueberfahrt +2.5",
+      "why": "Back at the river until the close-up of the crossing (rhone-uebergang-nah)."
+    },
+    {
+      "from": "geschrei.end",
       "to": "die-elefanten.end",
-      "why": "After the crossing close up (rhone-uebergang-nah), to the end."
+      "why": "After the crossing close up (rhone-uebergang-nah, through geschrei), to the end."
     }
   ],
   "fights": [

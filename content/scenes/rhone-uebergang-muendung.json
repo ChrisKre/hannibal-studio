@@ -1822,6 +1822,66 @@
           "alpha": 1
         }
       ]
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "first-skirmish-at-the-rhone",
+        "scipio-thinks-hannibal-far"
+      ],
+      "note": "Scipio's 300 picked horsemen, sent to find Hannibal: one counter. Their way north along the river is chosen.",
+      "keys": [
+        {
+          "at": "rom-sucht +6",
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                3500,
+                1500
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                3500,
+                1500
+              ]
+            }
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "rom-sucht +6",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "rom-sucht +6.5",
+          "seconds": 7.5,
+          "line": [
+            {
+              "place": "mouth",
+              "shift": [
+                1200,
+                11500
+              ]
+            },
+            {
+              "place": "mouth",
+              "shift": [
+                1200,
+                11500
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "flashes": [
@@ -1997,8 +2057,8 @@
   "on_screen": [
     {
       "from": "rom +6.5",
-      "to": "rom.end",
-      "why": "Scipio's fleet off the river mouth, about 60 km south of the crossing: outside the 20 m crossing stage, so on the wide Rhône stage."
+      "to": "rom-sucht.end",
+      "why": "Scipio's fleet off the river mouth, about 60 km south of the crossing, and his 300 horsemen setting off north (rom-sucht): outside the 20 m crossing stage, so on the wide Rhône stage."
     }
   ],
   "fights": [

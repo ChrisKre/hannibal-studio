@@ -20,6 +20,11 @@
       "from": "rom",
       "to": "rom +6.5",
       "why": "Scipio's fleet along the coast from Pisa, on the campaign map; then the landing on the Rhône stage"
+    },
+    {
+      "from": "zum-ersten-mal",
+      "to": "zum-ersten-mal.end",
+      "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône, on the campaign map: the first armed Gallic people stands at the river."
     }
   ],
   "places": {
@@ -124,6 +129,23 @@
         292700
       ],
       "width_km": 760
+    },
+    {
+      "at": "zum-ersten-mal",
+      "look": [
+        -20000,
+        235000
+      ],
+      "width_km": 420
+    },
+    {
+      "at": "zum-ersten-mal +0.5",
+      "seconds": 13,
+      "look": [
+        10000,
+        265000
+      ],
+      "width_km": 340
     }
   ],
   "groups": [
@@ -277,6 +299,50 @@
             }
           ],
           "facing": 300
+        },
+        {
+          "at": "rom +6.5",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "volcae",
+      "element": "counter.foot",
+      "side": "gauls",
+      "for": "volcae",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "note": "The Volcae on the far bank of the Rhône: one counter, east of the army's.",
+      "keys": [
+        {
+          "at": "zum-ersten-mal",
+          "line": [
+            {
+              "place": "crossing",
+              "shift": [
+                16000,
+                0
+              ]
+            },
+            {
+              "place": "crossing",
+              "shift": [
+                16000,
+                0
+              ]
+            }
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "zum-ersten-mal +7",
+          "seconds": 0.8,
+          "alpha": 1
         }
       ]
     }
@@ -311,6 +377,44 @@
         ]
       },
       "without_fact": "The river's name; the place is reckoned (fact rhone-crossing-place)"
+    }
+  ],
+  "highlights": [
+    {
+      "points": [
+        [
+          -92186,
+          162578
+        ],
+        [
+          -86971,
+          187860
+        ],
+        [
+          -80652,
+          240688
+        ],
+        [
+          -62744,
+          258133
+        ],
+        [
+          -32065,
+          281062
+        ],
+        [
+          28720,
+          313010
+        ],
+        [
+          51114,
+          305948
+        ]
+      ],
+      "from": "zum-ersten-mal +0.5",
+      "to": "zum-ersten-mal.end",
+      "seconds": 6,
+      "why": "Hannibal's way from the Pyrenees to the Rhône, drawn by the studio along today's coast past Ruscino, Narbo and Nemausus to the reckoned crossing (fact rhone-crossing-place). No source in the library gives the road; the line only says 'from there to here'."
     }
   ]
 }
