@@ -14,7 +14,13 @@
     "hannibal-on-the-adriatic",
     "fabius-takes-over-the-army",
     "fabius-shadows-hannibal",
-    "oxen-escape"
+    "hannibal-in-the-falernian-plain",
+    "oxen-escape",
+    "fabius-scorned",
+    "hannibal-winters-at-geronium",
+    "minucius-strikes-at-geronium",
+    "minucius-made-equal",
+    "minucius-trapped"
   ],
   "threads": [
     "rome-does-not-break"
@@ -28,20 +34,32 @@
     }
   ],
   "gaps": [
-    "Minucius and the split command (Polybius 3.100-3.105): no facts yet"
+    "Why Minucius led the army alone at Geronium: Fabius away in Rome (Polybius 3.94, Livy 22.18) has no fact yet; livy-equal-command only says the decree reached Fabius on his way back to the army"
   ],
   "seen": {
     "outline": [
       "adriatic-after-ten-days",
+      "ambush-in-the-hollows",
+      "camp-on-the-athyrnus",
       "centenius-cavalry-taken",
       "centenius-news-three-days",
       "daunia-laid-waste",
       "dictator-twenty-four-lictors",
       "fabius-camps-near-aecae",
+      "fabius-in-disrepute",
       "fabius-made-dictator",
+      "fabius-offers-choice",
+      "fabius-on-the-mountain-skirts",
       "fabius-picks-off-foragers",
       "fabius-refuses-battle",
+      "fabius-rescues-minucius",
+      "fabius-stays-in-camp",
       "first-message-by-sea",
+      "four-thousand-hold-the-pass",
+      "geronium-stormed",
+      "goldsworthy-capua-hopes",
+      "goldsworthy-classic-ruse",
+      "goldsworthy-cunctator",
       "goldsworthy-dictator-elected",
       "goldsworthy-dictator-on-horseback",
       "goldsworthy-dictator-since-249",
@@ -49,19 +67,37 @@
       "goldsworthy-fabius-wise",
       "goldsworthy-flaminius-rites",
       "goldsworthy-geminus-private-citizen",
+      "goldsworthy-hellenistic-wisdom",
       "goldsworthy-little-aid",
       "goldsworthy-luceria-captured",
+      "goldsworthy-metilius-law",
+      "goldsworthy-night-decision-correct",
       "goldsworthy-not-parties",
+      "goldsworthy-paedagogus",
       "goldsworthy-pomponius-announces",
       "goldsworthy-refuge-order",
       "goldsworthy-verrucosus",
+      "guards-leave-the-gorge",
+      "hannibal-aims-at-capua-plains",
       "horses-bathed-in-old-wine",
       "hunger-mange",
+      "iberians-kill-a-thousand",
+      "livy-alternate-days-refused",
+      "livy-equal-command",
+      "livy-geronium-deserted",
+      "livy-minucius-hails-father",
+      "livy-spaniards-lose-few",
+      "march-order-through-the-pass",
+      "minucius-attacks-foragers",
+      "no-city-revolted",
+      "officers-want-battle",
       "order-to-kill-adults",
       "oxen-with-torches",
       "praetor-great-battle",
       "romans-two-days-behind",
-      "servilius-sent-to-rome"
+      "servilius-sent-to-rome",
+      "success-exaggerated-in-rome",
+      "two-dictators"
     ]
   }
 }
