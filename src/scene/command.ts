@@ -9,6 +9,7 @@
  * `npm run scene -- times SCENE`             the beats and their times
  */
 import { drawnGround, groundProblems, groundSpans, STEP } from "./ground-check.ts";
+import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
@@ -115,6 +116,14 @@ export async function scene(root: string, args: string[]): Promise<number> {
       console.log(`${"".padEnd(10)} ${s.seconds.toFixed(2).padStart(15)} s in all (timing: ${s.file.timing.words_per_minute} words a minute, pause ${s.file.timing.pause} s, held ${s.file.timing.tail} s at the end)`);
       return 0;
     }
+    if (sub === "pace" && name) {
+      // Troops at a pace the eye can follow, every 0.1 s of what the scene shows (src/scene/pace-check.ts).
+      const s = loadScene(root, name);
+      const problems = paceProblems(s, paceSpans(s));
+      for (const p of problems) console.log(p);
+      console.log(problems.length ? `${problems.length} moves too fast` : `every visible move at most ${PACE.max} units a second, ${s.seconds.toFixed(1)} s checked every ${STEP} s`);
+      return problems.length ? 1 : 0;
+    }
     if (sub === "ground" && name) {
       // Ships on water, troops on land, every 0.1 s of what the scene shows (src/scene/ground-check.ts).
       const s = loadScene(root, name);
@@ -137,7 +146,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene stills SCENE [SECONDS…] [--look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
   return 1;
 }
 

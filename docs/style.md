@@ -149,6 +149,10 @@ On the hatched land (PR 240) the dark green counters sank into green patches. Ev
 
 A warm gold glow (three strokes: wide and faint, middle, thin core) runs along a line in its seconds, then breathes about every two seconds; for naming a river or a road while the voice does.
 
+### Pace (film cut 1, 9 Dec)
+
+The owner on film cut 1: "the troops move way too fast". A mark the eye can see (in the picture, not faded out) moves over the ground at most **32 layout units a second** on screen, about one and a half counters, whatever the camera does: a counter takes at least forty seconds to cross the picture. The number is a proposal; the rule is the owner's. A march too long for its sentence is not raced: the mark sets out at the pace, fades, the camera or a cut carries the time, and it fades in where it arrives (Hanno's day march, Scipio's voyage from Pisa). `npm run scene -- pace SCENE` names every faster move; `npm run check` refuses it (the half-minute Alps film of step 1, made before the rule, only warns).
+
 ## Hatched land
 
 Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In close and middle pictures the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).

@@ -34,10 +34,10 @@
     },
     "gallic-camp": {
       "at": [
-        -2322,
-        -11616
+        -3900,
+        -12600
       ],
-      "why": "Invented for the picture: no fact places the Gauls' camp. Polybius and Livy only say Hanno's men fell on it from behind; it is drawn a few kilometres back from the far bank, opposite the crossing."
+      "why": "Invented for the picture: no fact places the Gauls' camp. Polybius and Livy only say Hanno's men fell on it from behind; it is drawn about a kilometre and a half back from the far bank, opposite the crossing, so that Hanno's attack from it can be followed at a walking pace on screen (docs/style.md, Pace)."
     },
     "column-from": {
       "at": [
@@ -254,8 +254,14 @@
         {
           "at": "der-fluss",
           "line": [
-            "column-from",
-            "column-from"
+            [
+              -13659,
+              -14320
+            ],
+            [
+              -13659,
+              -14320
+            ]
           ],
           "alpha": 0
         },
@@ -266,7 +272,7 @@
         },
         {
           "at": "der-fluss +5",
-          "seconds": 6.5,
+          "seconds": 7.5,
           "line": [
             {
               "place": "crossing",
@@ -286,7 +292,7 @@
         },
         {
           "at": "rauch +5",
-          "seconds": 3,
+          "seconds": 6,
           "line": [
             [
               -8146,
@@ -299,15 +305,15 @@
           ]
         },
         {
-          "at": "drueben +0.5",
-          "seconds": 5,
+          "at": "drueben",
+          "seconds": 12,
           "line": [
             [
-              -4746,
+              -5800,
               -12818
             ],
             [
-              -4746,
+              -5800,
               -12818
             ]
           ]
@@ -315,9 +321,9 @@
       ],
       "afloat": [
         {
-          "from": "drueben +0.5",
-          "to": "drueben +5.5",
-          "why": "The army crosses the river in the boats in this beat; the counter moves from the west bank to the east."
+          "from": "drueben",
+          "to": "drueben +12",
+          "why": "The rest of the army is brought over the river in this beat (drueben: \"Jetzt holt Hannibal den Rest seines Heeres hinüber\")."
         }
       ]
     },
@@ -1249,22 +1255,16 @@
         },
         {
           "at": "von-hinten +19.5",
-          "seconds": 3.5,
+          "seconds": 4.5,
           "line": [
-            {
-              "place": "gallic-camp",
-              "shift": [
-                6000,
-                -5000
-              ]
-            },
-            {
-              "place": "gallic-camp",
-              "shift": [
-                8000,
-                4000
-              ]
-            }
+            [
+              -6233,
+              -15420
+            ],
+            [
+              -4239,
+              -10218
+            ]
           ],
           "alpha": 0
         }
@@ -1405,49 +1405,26 @@
         },
         {
           "at": "hanno +2",
-          "seconds": 2.2,
+          "seconds": 7,
           "line": [
             [
-              -10567,
-              -5124
+              -10000,
+              -10300
             ],
             [
-              -10567,
-              -5124
+              -10000,
+              -10300
             ]
           ]
         },
         {
-          "at": "hanno +4.2",
-          "seconds": 2.2,
-          "line": [
-            [
-              -7072,
-              -121
-            ],
-            [
-              -7072,
-              -121
-            ]
-          ]
+          "at": "hanno +8.5",
+          "seconds": 1.2,
+          "alpha": 0
         },
         {
-          "at": "hanno +6.4",
-          "seconds": 2.2,
-          "line": [
-            [
-              -2575,
-              3884
-            ],
-            [
-              -2575,
-              3884
-            ]
-          ]
-        },
-        {
-          "at": "hanno +8.6",
-          "seconds": 2.4,
+          "at": "hanno +10",
+          "seconds": 0,
           "line": [
             {
               "place": "hanno-crossing",
@@ -1464,10 +1441,15 @@
               ]
             }
           ]
+        },
+        {
+          "at": "die-insel +0.3",
+          "seconds": 0.8,
+          "alpha": 1
         },
         {
           "at": "die-insel +1",
-          "seconds": 3,
+          "seconds": 12,
           "line": [
             {
               "place": "hanno-crossing",
@@ -1483,53 +1465,79 @@
                 -1400
               ]
             }
+          ]
+        },
+        {
+          "at": "die-insel +13.2",
+          "seconds": 1,
+          "alpha": 0
+        },
+        {
+          "at": "rauch",
+          "seconds": 0,
+          "line": [
+            [
+              -2000,
+              -8600
+            ],
+            [
+              -2000,
+              -8600
+            ]
           ]
         },
         {
           "at": "rauch +0.3",
-          "seconds": 3,
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "rauch +0.3",
+          "seconds": 3.5,
           "line": [
             [
-              -1612,
-              -8215
+              -2400,
+              -9600
             ],
             [
-              -1612,
-              -8215
+              -2400,
+              -9600
+            ]
+          ]
+        },
+        {
+          "at": "rauch +6",
+          "seconds": 7,
+          "line": [
+            [
+              -3400,
+              -11800
+            ],
+            [
+              -3400,
+              -11800
             ]
           ]
         },
         {
           "at": "von-hinten +0.2",
-          "seconds": 1.4,
+          "seconds": 4,
           "line": [
-            {
-              "place": "gallic-camp",
-              "shift": [
-                600,
-                0
-              ]
-            },
-            {
-              "place": "gallic-camp",
-              "shift": [
-                600,
-                0
-              ]
-            }
+            "gallic-camp",
+            "gallic-camp"
           ]
         },
         {
-          "at": "von-hinten +8",
-          "seconds": 3,
+          "at": "von-hinten +4.2",
+          "seconds": 10.6,
           "line": [
             [
-              -5409,
-              -12739
+              -5300,
+              -12780
             ],
             [
-              -5409,
-              -12739
+              -5300,
+              -12780
             ]
           ]
         }
@@ -1537,18 +1545,8 @@
       "afloat": [
         {
           "from": "die-insel +1",
-          "to": "die-insel +4.5",
+          "to": "die-insel +13",
           "why": "Hanno's men cross the river on the rafts in this beat (the scene's floesse group)."
-        },
-        {
-          "from": "hanno +4.4",
-          "to": "hanno +5.4",
-          "why": "On the 20 m stage the drawn way north crosses a side water of the Rhône (its real banks show here); the way is invented and no fact says how they crossed it."
-        },
-        {
-          "from": "rauch +0.8",
-          "to": "rauch +1.8",
-          "why": "On the 20 m stage the drawn way south on the far bank crosses a side water of the Rhône; the way is invented and no fact says how they crossed it."
         }
       ]
     },
@@ -1697,8 +1695,8 @@
     {
       "at": "rauch +3",
       "on": [
-        -1612,
-        -8215
+        -2400,
+        -9600
       ],
       "seconds": 5,
       "facts": [

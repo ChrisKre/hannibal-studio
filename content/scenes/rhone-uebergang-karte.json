@@ -207,91 +207,59 @@
         },
         {
           "at": "rom +0.8",
-          "seconds": 1.8,
+          "seconds": 3,
           "line": [
             {
-              "place": "off-genua",
+              "place": "pisae",
               "shift": [
-                -30000,
-                -12000
+                -60000,
+                -16000
               ]
             },
             {
-              "place": "off-genua",
+              "place": "pisae",
               "shift": [
-                -4000,
-                -8000
+                -36000,
+                -12000
               ]
             }
           ],
           "facing": 260
         },
         {
-          "at": "rom +2.6",
-          "seconds": 1.6,
+          "at": "rom +3.2",
+          "seconds": 0.6,
+          "alpha": 0
+        },
+        {
+          "at": "rom +3.9",
+          "seconds": 0,
           "line": [
             {
-              "place": "off-nicaea",
+              "place": "mouth",
               "shift": [
-                -30000,
-                -6000
+                18000,
+                -24000
               ]
             },
             {
-              "place": "off-nicaea",
+              "place": "mouth",
               "shift": [
-                -4000,
-                -3000
+                36000,
+                -26000
               ]
             }
           ],
-          "facing": 250
+          "facing": 280
         },
         {
-          "at": "rom +4.2",
-          "seconds": 0.7,
-          "line": [
-            {
-              "place": "off-the-islands",
-              "shift": [
-                -12000,
-                1000
-              ]
-            },
-            {
-              "place": "off-the-islands",
-              "shift": [
-                12000,
-                -1000
-              ]
-            }
-          ],
-          "facing": 265
+          "at": "rom +4",
+          "seconds": 0.6,
+          "alpha": 1
         },
         {
-          "at": "rom +4.9",
-          "seconds": 0.7,
-          "line": [
-            {
-              "place": "off-massalia",
-              "shift": [
-                -26000,
-                -14000
-              ]
-            },
-            {
-              "place": "off-massalia",
-              "shift": [
-                -2000,
-                -16000
-              ]
-            }
-          ],
-          "facing": 270
-        },
-        {
-          "at": "rom +5.6",
-          "seconds": 0.9,
+          "at": "rom +4",
+          "seconds": 2.5,
           "line": [
             {
               "place": "mouth",

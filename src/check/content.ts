@@ -14,6 +14,7 @@ import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { empireProblems, THEMES } from "../web/theme.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
+import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { loadScene } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
@@ -534,6 +535,19 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     };
     const events = new Set(p.ids("events"));
     each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  }
+  // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
+  if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
+    for (const id of p.ids("scenes")) {
+      try {
+        const s = loadScene(p.root, id);
+        // The half-minute film of step 1 was made before the rule: its moves show as warnings until it is redone for episode 4.
+        const level = id === "alpen-30s-a" ? ("warning" as const) : ("error" as const);
+        out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level, where: `scenes/${id}`, text })));
+      } catch {
+        // A scene that does not load is named by the scene checks above.
+      }
+    }
   }
   // Ships on water, troops on land, along the whole of what a scene shows (8 Dec 2026). Needs the built stage, which
   // is not in git: where it is missing (CI) the scene is named as not checked.
