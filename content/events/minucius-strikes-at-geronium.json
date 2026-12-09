@@ -1,0 +1,27 @@
+{
+  "title": "Minucius catches the foragers at Geronium",
+  "facts": [
+    "minucius-attacks-foragers",
+    "success-exaggerated-in-rome"
+  ],
+  "who": [
+    "minucius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-winters-at-geronium"
+  ],
+  "before": [
+    "minucius-made-equal"
+  ],
+  "topics": [
+    "supply"
+  ]
+}

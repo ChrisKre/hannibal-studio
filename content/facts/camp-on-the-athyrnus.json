@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Hannibal came over from Samnium by the pass at the hill called Eribianus and camped by a river that almost cuts the plain in two; the Greek names it the Athyrnus, which Shuckburgh renders as the Vulturnus",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "crossed from Samnium by the pass of the hill called Eribianus"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "which almost divides these plains in half"
+    },
+    {
+      "source": "polybius-greek-3-92",
+      "words": "παρὰ τὸν Ἄθυρνον ποταμόν"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The river is named Athyrnus in Polybius' Greek; the translation makes it the Vulturnus",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "243d838febf52d772828ba6da652971b16b64efa534e6a3bd7452272dca69cb0"
+  }
+}

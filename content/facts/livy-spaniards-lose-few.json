@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that in the fight at dawn below the mountain top a cohort of Spaniards, used to mountains, got the better of the heavier Romans; the Spaniards came away almost all unhurt and the Romans lost some men",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-spillan-22-18",
+      "words": "a cohort of Spaniards, sent back by Hannibal for that very purpose"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "the Spaniards almost all untouched; the Romans having lost a few"
+    },
+    {
+      "source": "livy-latin-22-18",
+      "words": "Romani aliquot suis amissis"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy the Spaniards come away almost all unhurt",
+  "status": "compared",
+  "disputed_by": [
+    "iberians-kill-a-thousand"
+  ],
+  "compared": {
+    "hash": "809ff073827cfff383c4f11d6cd9368166b481340676cad49d4e1d4fabea6c74"
+  }
+}

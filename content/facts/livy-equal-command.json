@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says the tribune Marcus Metilius proposed a bill to make the authority of the master of the horse equal to the dictator's, and that the senate's decree on the equalised command reached Fabius on his way back to the army; Minucius stays master of the horse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-25",
+      "words": "Marcus Metilius, a plebeian tribune"
+    },
+    {
+      "source": "livy-spillan-22-25",
+      "words": "to make the authority of the master of the horse and the dictator equal"
+    },
+    {
+      "source": "livy-spillan-22-26",
+      "words": "receiving the letter containing a decree of the senate respecting the equalization of the command while on his journey"
+    },
+    {
+      "source": "livy-latin-22-25",
+      "words": "de aequando magistri equitum et dictatoris iure"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy: not a second dictator, but a master of horse made his equal",
+  "status": "compared",
+  "disputed_by": [
+    "two-dictators"
+  ],
+  "compared": {
+    "hash": "9e5d0c2cb67bb201a7966ece7019e260d670cc204832d25c6fc76c5a16551ca5"
+  }
+}

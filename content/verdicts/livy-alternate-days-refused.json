@@ -1,0 +1,8 @@
+{
+  "fact": "livy-alternate-days-refused",
+  "hash": "b9972a81d84b95357d914308aa9f82d183f5cadda028c48169e3d2a27865721f",
+  "verdict": "supported",
+  "reason": "Livy 22.27 [5]-[10] (Latin 'diebus alternis... partitis temporibus') has Minucius proposing turns and Fabius refusing to divide by 'tempora aut dies'. Instead the legions were divided: 'prima et quarta Minucio, secunda et tertia Fabio'.",
+  "by": "fact-verifier",
+  "date": "2026-12-09"
+}

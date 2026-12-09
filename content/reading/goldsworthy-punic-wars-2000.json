@@ -280,6 +280,64 @@
         "fabius-refuses-battle"
       ],
       "note": "Endnote 33: Polybius 3.88.1-90.6, Livy 22.12.1-12; Erdkamp (1992) argues Livy grossly exaggerated how far Fabius deprived Hannibal of food; routes Lazenby (1978) 66-71, Connolly (1981) 177-82; the slang 'kicking in the stomach' Plutarch Lucullus 11.1 (not written). Rival: goldsworthy-luceria-captured (captured) against daunia-laid-waste (Polybius: laid the country waste from Luceria)"
+    },
+    "p194": {
+      "date": "2026-12-09",
+      "hash": "c8bc13742287f0d0fb28ce600ede2622240e795c639422b72b950bd8c2512f36",
+      "facts": [
+        "hannibal-aims-at-capua-plains",
+        "no-city-revolted",
+        "goldsworthy-capua-hopes",
+        "camp-on-the-athyrnus",
+        "fabius-on-the-mountain-skirts",
+        "officers-want-battle",
+        "four-thousand-hold-the-pass",
+        "march-order-through-the-pass",
+        "guards-leave-the-gorge",
+        "fabius-stays-in-camp",
+        "goldsworthy-night-decision-correct",
+        "goldsworthy-classic-ruse",
+        "iberians-kill-a-thousand",
+        "livy-spaniards-lose-few"
+      ],
+      "covered": [
+        "oxen-with-torches",
+        "fabius-picks-off-foragers",
+        "romans-two-days-behind"
+      ],
+      "note": "Endnotes ch.7 34: Polybius 3.90.7-92.10, Livy 22.13.1-15.1; 35: Polybius 3.93.1-94.6, Livy 22.15.2-18. The retold story written from Polybius (Greek checked: 3.92.1 names the river Athyrnus where Shuckburgh prints Vulturnus). Rival: iberians-kill-a-thousand (Polybius, about a thousand Romans) against livy-spaniards-lose-few (Livy 22.18, aliquot). Goldsworthy's 'the Libyans led wearing their Roman equipment' against Polybius' heavy-armed men not written as a rival (his reading of who the heavy infantry were). Not written: Livy 22.13 guide who heard Casilinum for Casinum"
+    },
+    "p195": {
+      "date": "2026-12-09",
+      "hash": "8d1d11d20f8b809ab02d1d9f08cd2c66d7637a501a2cec1c190f445f7d2bb5a5",
+      "facts": [
+        "fabius-in-disrepute",
+        "goldsworthy-paedagogus",
+        "goldsworthy-hellenistic-wisdom",
+        "geronium-stormed",
+        "livy-geronium-deserted",
+        "minucius-attacks-foragers",
+        "success-exaggerated-in-rome",
+        "two-dictators",
+        "livy-equal-command",
+        "goldsworthy-metilius-law",
+        "fabius-offers-choice",
+        "livy-alternate-days-refused",
+        "ambush-in-the-hollows",
+        "fabius-rescues-minucius",
+        "livy-minucius-hails-father"
+      ],
+      "covered": [],
+      "note": "Endnote 36: the nickname Plutarch Fabius 5 (not in the library); Minucius' election and defeat Polybius 3.100.1-105.11, Livy 22.18.5-10, 23.1-30.10. Rivals: two-dictators (Polybius: two dictators) against livy-equal-command and goldsworthy-metilius-law (master of horse with equal power); fabius-offers-choice (Polybius: Fabius offers) against livy-alternate-days-refused (Livy: Minucius proposes turns, Fabius divides the legions); geronium-stormed against livy-geronium-deserted. Not written: Goldsworthy's 'around December 217' end of the six-month term (Livy 22.31 says the six months were nearly over; a later run may add it)"
+    },
+    "p196": {
+      "date": "2026-12-09",
+      "hash": "f2c19530a59cd341f9c56090fdafe05c9719d8207774bf44c587e33253202712",
+      "facts": [
+        "goldsworthy-cunctator"
+      ],
+      "covered": [],
+      "note": "End of chapter 7, no endnotes on the page. Not written: Atilius Regulus as suffect consul (no library passage read for it today)"
     }
   }
 }

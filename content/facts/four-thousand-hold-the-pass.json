@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says that Fabius, learning that Hannibal meant to leave by the narrow way he had come in, put about four thousand men at the pass itself and camped with most of his army on a hill in front of it",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "meditated returning the same way as he came"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "placed about four thousand men at the exact spot that he would have to pass"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "encamped on a hill which commanded the entrance of the pass"
+    },
+    {
+      "source": "polybius-greek-3-92",
+      "words": "περὶ τετρακισχιλίους"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius thinks he has Hannibal shut in",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba0552206673eab4cd71a5aad307144d3f15b5276ff5f39855fe383e8c204a0c"
+  }
+}

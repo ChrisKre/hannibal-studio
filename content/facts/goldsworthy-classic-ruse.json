@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the way Hannibal got his army out became a classic of ancient generalship, found in nearly every history of the war and used by later military manuals",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p194"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Goldsworthy calls the escape a textbook move of ancient generals",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f4d3df1cf916665dd17d3aead4287d41adadb23a4f4f86b73f95abb91674adc3"
+  }
+}

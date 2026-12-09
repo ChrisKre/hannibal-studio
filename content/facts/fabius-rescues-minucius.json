@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says the men in ambush charged and Minucius' whole army was in great danger until Fabius led out his forces; the Romans rallied under his cover with heavy losses, Hannibal broke off, and afterwards the Romans joined their camps again and obeyed Fabius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "these latter suddenly showed themselves and charged: whereby not only the Roman light-armed troops, but their whole army, were in the greatest danger"
+    },
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "led out his forces with all speed and came to the relief of his imperilled comrades"
+    },
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "Hannibal retired from the pursuit and ceased fighting"
+    },
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "the Romans joined camps once more, and for the future listened to Fabius and obeyed his orders"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius saves his rash colleague's army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d8669df93c150c76fc10ddbcca45094cd583527cca1571d2205d9ebfeb0c519c"
+  }
+}

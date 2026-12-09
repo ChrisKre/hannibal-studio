@@ -1,7 +1,15 @@
 {
   "title": "The oxen with burning faggots",
   "facts": [
-    "oxen-with-torches"
+    "oxen-with-torches",
+    "four-thousand-hold-the-pass",
+    "march-order-through-the-pass",
+    "guards-leave-the-gorge",
+    "fabius-stays-in-camp",
+    "goldsworthy-night-decision-correct",
+    "goldsworthy-classic-ruse",
+    "iberians-kill-a-thousand",
+    "livy-spaniards-lose-few"
   ],
   "who": [
     "hannibal",
@@ -15,6 +23,6 @@
     }
   },
   "after": [
-    "fabius-the-delayer"
+    "hannibal-in-the-falernian-plain"
   ]
 }

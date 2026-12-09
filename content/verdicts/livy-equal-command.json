@@ -1,0 +1,8 @@
+{
+  "fact": "livy-equal-command",
+  "hash": "bf8f43bc3e44457d4194b005bc5952759cd2a8f2433127e7ed906d6fbda85bd0",
+  "verdict": "supported",
+  "reason": "Livy 22.25 [3], [10]: the tribune M. Metilius proposes 'de aequando magistri equitum et dictatoris iure', so Minucius keeps the title of master of the horse. Livy 22.26 [7]: Fabius receives the senate's decree on the equalised command on his journey back to the army.",
+  "by": "fact-verifier",
+  "date": "2026-12-09"
+}

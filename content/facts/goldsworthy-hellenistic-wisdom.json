@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that Fabius' operations followed the military wisdom of the Hellenistic Age, that a commander who cannot expect to win a battle should avoid one until the balance of strength shifts, but that few if any Roman aristocrats yet appreciated this; the Roman instinct was to escalate",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p195"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Goldsworthy: Fabius fought the Greek way, and Romans did not get it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0f54514997f11ffb6c1c46c0cf261528e968b24eff740ca6c74d3638abcca537"
+  }
+}

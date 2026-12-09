@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says an exaggerated account of Minucius' success reached Rome and caused great rejoicing, while everyone began to blame Fabius for lacking spirit",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "An exaggerated account of this success reached Rome, and caused excessive exultation"
+    },
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "everybody began finding fault with and depreciating Fabius"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An exaggerated report sets Rome rejoicing",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7dbe5bf7e32bc20869bd9a32288a0ed0e6223c858898db652ee060b85d615a85"
+  }
+}

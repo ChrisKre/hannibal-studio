@@ -1,0 +1,9 @@
+{
+  "fact": "success-exaggerated-in-rome",
+  "hash": "2b4fecd8203799f80d9d86cdb761de549c6cf9d28e4e8e699426ebb5645611dd",
+  "verdict": "supported",
+  "reason": "Greek 3.103.1 has the report reach Rome 'μειζόνως ἢ κατὰ τὴν ἀλήθειαν' and the people 'περιχαρεῖς'. 3.103.3 has 'τὸν μὲν Φάβιον ᾐτιῶντο καὶ κατεμέμφοντο πάντες ὡς ἀτόλμως'.",
+  "by": "fact-verifier",
+  "date": "2026-12-09",
+  "doubted": true
+}
