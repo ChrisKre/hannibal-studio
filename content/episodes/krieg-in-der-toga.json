@@ -9,7 +9,12 @@
   "question": "Warum marschiert Hannibal über Land nach Italien, statt Rom in Spanien zu erwarten?",
   "events": [
     "war-declared-at-carthage",
-    "over-the-ebro"
+    "roman-envoys-in-spain",
+    "over-the-ebro",
+    "colonies-on-the-po",
+    "boii-revolt",
+    "sicily-held-for-rome-218",
+    "melita-surrenders"
   ],
   "threads": [
     "carthage-at-home",
@@ -23,15 +28,25 @@
       "army-at-the-ebro",
       "army-over-the-pyrenees",
       "baggage-left-with-hanno",
+      "boii-revolt-polybius",
+      "brixian-gauls-aid-romans",
+      "colonies-placentia-cremona",
       "goldsworthy-late-spring",
       "goldsworthy-living-off-the-harvest",
       "goldsworthy-meant-to-go-on",
       "goldsworthy-month-beyond-the-ebro",
       "goldsworthy-twenty-thousand-lost",
+      "hanno-rules-north-of-the-ebro",
+      "hiero-pledges-help-218",
+      "livy-bargusii-tired-of-punic-rule",
+      "livy-boii-revolt-over-colonies",
       "livy-three-columns",
       "livy-tribes-beyond-the-ebro",
+      "melita-handed-over",
       "polybius-four-tribes",
-      "toga-peace-or-war"
+      "sicily-a-praetors-province",
+      "toga-peace-or-war",
+      "volciani-turn-rome-away"
     ]
   }
 }
