@@ -23,7 +23,7 @@
 
 ## Who carries the story
 
-*Proposal.* Hannibal is the centre: the series follows his war. Scipio grows into his opposite from episode 4 on (`scipio-learns`). Roman consuls, Hannibal's brothers and the kings who change sides carry single episodes. Soldiers, elephants and allies are seen as groups, never given invented names or thoughts.
+**Owner (9 Dec):** an exciting series with Hannibal as hero and antagonist: the series follows his war, his choices and what they cost. *Proposal:* Scipio grows into his opposite from episode 4 on (`scipio-learns`). Roman consuls, Hannibal's brothers and the kings who change sides carry single episodes. Soldiers, elephants and allies are seen as groups, never given invented names or thoughts.
 
 ## What to leave out
 
@@ -39,7 +39,7 @@
 
 ## Voice
 
-*Proposal.* Calm, clear and a little dry, like someone who knows the ground and respects the viewer. Explaining is the default; dramatic where a choice is made or a battle turns ([tones](storytelling.md#tones)). Short spoken sentences, no modern slang, no "epic". Humour only where the sources are absurd by themselves.
+**Owner (9 Dec), after the first pilot film:** the tone of the calm draft was wrong; the series must be exciting, with Hannibal as hero and antagonist. *Proposal, following that:* dramatic is the default: Hannibal's problem first, the danger named, his move, the cost, a hook at the end of each beat; explaining only where the map has to make a strategy clear ([tones](storytelling.md#tones)). The excitement comes from the stakes and the pace, never from adjectives or feelings the sources do not give. Short spoken sentences, no modern slang, no "epic". Humour only where the sources are absurd by themselves.
 
 **The owner's voice sample** (7 Dec 2026, his own words, in English): the best guide to the voice ([storytelling](storytelling.md#tones)). Scripts are written in **German** (owner, 7 Dec); the sample guides the style, not the language. Its facts are not checked here: the scripts still rest on facts.
 
