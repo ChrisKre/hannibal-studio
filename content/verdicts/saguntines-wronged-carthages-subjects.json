@@ -1,9 +1,9 @@
 {
   "fact": "saguntines-wronged-carthages-subjects",
-  "hash": "2137a5ccec7944f57316035db0c45b45839bb64a88b66f012b3f3021a6d7469c",
-  "verdict": "partly",
-  "reason": "Polybius 3.15 [8] supports the core: Hannibal sent to Carthage asking what to do, because the Saguntines, 'πιστεύοντες τῇ Ῥωμαίων συμμαχίᾳ', were wronging 'τινὰς τῶν ὑφʼ αὑτοὺς ταττομένων'. The pretext part of the hook is supported by [9] and [11]. But the Greek does not name the Carthaginians: 'ὑφʼ αὑτοὺς' ('under themselves') leaves the referent unstated, and grammatically it may point to the Saguntines. So 'under the Carthaginians' goes beyond the passage, and the hook overstates when it says Shuckburgh blurs a point the original makes clear.",
+  "hash": "ccba40d340c7fee28fdf786a2455d28871a4862cf477acbb868fae4e37f0a25f",
+  "verdict": "supported",
+  "reason": "Greek 3.15 [8] says Hannibal sent to the Carthaginians asking what to do, because the Saguntines, \"πιστεύοντες τῇ Ῥωμαίων συμμαχίᾳ\", were wronging \"τινὰς τῶν ὑφʼ αὑτοὺς ταττομένων\". The passage does not settle whether the reflexive αὑτοὺς refers to the Saguntines or to the Carthaginians, and the English \"their subject allies\" is just as ambiguous. Hook: [9] calls these \"προφάσεις ἀλόγους\", and [11] says he invented (\"πλάττων\") the cause about the Saguntines, which did not exist (\"οὐχ ὑπάρχουσαν\").",
   "by": "fact-verifier",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "doubted": true
 }

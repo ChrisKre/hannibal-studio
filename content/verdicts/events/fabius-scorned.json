@@ -1,8 +1,8 @@
 {
   "event": "fabius-scorned",
-  "hash": "27372eeb885f1d106e467698ba982ad6f94e0e539669f7ae14608cc68b9c7771",
+  "hash": "0df04f7227a654a9ab6b751994068ca2dc2a9f60a11e1d5ca866b118fa712bc9",
   "verdict": "supported",
-  "reason": "Shuckburgh 3.94 and Goldsworthy p195 tell of Fabius' disrepute and the school-slave nickname. The guessed date of 217 BC is not contradicted, and p195 places the dictatorship's end around December 217. The event has no place.",
+  "reason": "Goldsworthy p195 says officers and soldiers mocked Fabius as Hannibal's paedagogus, the slave who walks children to school, and Polybius 3.94 has him 'in great disrepute among the common people'. The guessed date of 217 is not contradicted: p195 puts the end of the dictatorship around December 217, after these events. No place or part of the day is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-09"
 }

@@ -1,5 +1,5 @@
 {
-  "claim": "Polybius says Hannibal asked Carthage what to do because the Saguntines, relying on their alliance with Rome, were wronging some of those ranged under the Carthaginians",
+  "claim": "Polybius says Hannibal asked Carthage what to do because the Saguntines, relying on their alliance with Rome, were wronging some of those ranged under them; the Greek does not say whether 'them' means the Saguntines or the Carthaginians",
   "kind": "event",
   "sources": [
     {
@@ -9,13 +9,21 @@
     {
       "source": "polybius-shuckburgh-3-15",
       "words": "the Saguntines were injuring certain of their subject allies"
+    },
+    {
+      "source": "polybius-greek-3-15",
+      "words": "τὴν δʼ οὐχ ὑπάρχουσαν περὶ Ζακανθαίων πλάττων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "alleged the fictitious one of the matter of Saguntum"
     }
   ],
   "when": "220 BC",
-  "hook": "Polybius treats Hannibal's complaint as a pretext; Shuckburgh's \"their subject allies\" leaves out the alliance with Rome and blurs whose subjects they were",
+  "hook": "Polybius calls Hannibal's complaint about Saguntum a made-up pretext",
   "status": "compared",
   "disputed_by": [],
   "compared": {
-    "hash": "6d38f8ce172b3965bd572e64e399888558b9f079c71d8263bd109d579707b15c"
+    "hash": "08f4759900b6d8fc363fdfa87210fe93d64b2824bb21def7214ee6016d2f338a"
   }
 }

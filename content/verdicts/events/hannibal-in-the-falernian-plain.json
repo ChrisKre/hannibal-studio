@@ -1,8 +1,8 @@
 {
   "event": "hannibal-in-the-falernian-plain",
-  "hash": "1a95137bab5b3f623001f5bf68ebe62f0b66b9d55a5e541175855a3e35250136",
+  "hash": "c515f97affa2041d8f8ff00141cd6fcde26183990916d96e726a74298cae3b48",
   "verdict": "supported",
-  "reason": "Polybius 3.90 and 3.92 (Greek and English) put Hannibal, Fabius and his colleague Marcus at the Falernian plain, with Fabius on the slopes. The guessed date of 217 BC is not contradicted by any passage. The event has no place.",
+  "reason": "Polybius 3.90 and Greek/Shuckburgh 3.92 [2], [6]-[8] have Hannibal lay waste the plain as far as Falernum while Fabius keeps to the mountain slopes and Minucius urges going down into the plain. Goldsworthy p194 says the same in his own words. The guessed 217 date is consistent with Goldsworthy p195, and no place or time of day is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-09"
 }

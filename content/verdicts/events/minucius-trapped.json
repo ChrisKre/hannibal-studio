@@ -1,8 +1,8 @@
 {
   "event": "minucius-trapped",
-  "hash": "d5cde2f32d488addeccd60e3b6297fc889b479555292bc64f4c515bcc593ac1e",
+  "hash": "39187998854a38b8807322f45593c31d8f584a4770974bef8690263ad83fe6fb",
   "verdict": "supported",
-  "reason": "Polybius 3.104-105 and Livy 22.30 tell of the trap and Fabius' rescue, involving Hannibal, Minucius and Fabius. The guessed 217 BC is not contradicted. The event has no place.",
+  "reason": "Polybius 3.104 [3]-[7] gives Hannibal's ambush around the hill and Minucius' attack, and 3.105 has Fabius come to the rescue and Hannibal break off. Livy 22.30 [2]-[4] has Minucius thank Fabius as his saviour. The guessed 217 date is not contradicted, and no place or time of day is claimed.",
   "by": "fact-verifier",
   "date": "2026-12-09"
 }
