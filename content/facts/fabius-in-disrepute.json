@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Fabius was in great disrepute among the common people for letting the enemy escape such a trap, but still refused to give up his policy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "Fabius meanwhile was in great disrepute among the common people, for having let his enemy escape from such a trap"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "he nevertheless refused to abandon his policy"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome mocks Fabius, and he does not change course",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c2901594aa583d7871f1ad717593a8efad9bc8438f5011df7157917550e48081"
+  }
+}

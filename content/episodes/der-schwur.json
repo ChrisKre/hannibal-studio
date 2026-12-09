@@ -8,7 +8,11 @@
   },
   "question": "Warum schwört ein Neunjähriger, nie Roms Freund zu sein, und woher wissen wir das?",
   "events": [
+    "libyan-war-ends",
+    "sardinia-ceded",
     "oath-at-the-altar-237",
+    "hamilcar-in-iberia",
+    "ebro-treaty",
     "army-elects-hannibal-221"
   ],
   "threads": [
@@ -37,13 +41,20 @@
     }
   ],
   "gaps": [
-    "The First Punic War, Hamilcar in Spain, Hasdrubal's treaty and death: no facts yet (Polybius 1-2, 3.9-3.15 are partly in the library now)"
+    "The First Punic War and Hasdrubal's death: no facts yet (the peace of 241, peace-of-241, has facts but lies before the span: see the Propose pull request of 9 Dec)"
   ],
   "seen": {
     "outline": [
       "army-elects-hannibal",
+      "carthage-masters-libya-again",
+      "ebro-treaty-polybius",
+      "hamilcar-made-iberians-subjects",
+      "hoyos-corsica-not-ceded-in-241",
+      "hoyos-theveste-and-hinterland",
+      "livy-ebro-treaty-saguntum-free",
       "livy-oath-story",
-      "oath-at-the-altar"
+      "oath-at-the-altar",
+      "sardinia-given-up"
     ]
   }
 }

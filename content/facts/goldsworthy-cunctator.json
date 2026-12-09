@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Fabius was greatly revered by his own and later generations as the man who saved Rome by avoiding battle, and earned the nickname Cunctator, 'the delayer'",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p196"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Revered as the man who saved Rome by not fighting",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "eac4f3615cdf175f4122568c8a826d57156e7d9e7350ac757caec8b947d36bc8"
+  }
+}

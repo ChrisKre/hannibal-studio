@@ -14,6 +14,18 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | Decision | Why |
 |---|---|
 | **One empire, one colour across every element** (owner, 8 Dec, Scene thread, on storyboard v3: "One empire one color across all elements. Map Designer und Scene Designer need to be in synch!"). Carthage is dark green `#1f4a2c` / `#4e7d58` on counters, the marching column and the realm plates; Rome is `#8f2a22` / `#c66a5c` on counters and plates. The theme's `empires` table is the one place these colours are set; `npm run check` fails when a side or a realm plate differs from its empire. This replaces "Carthage's realm plates stay Tyrian purple" and the column's own shade below | The Rhône storyboard v3 showed Carthage purple on the map and green on its troops in one shot |
+## 8 December 2026: the Studio app lane builds the scene editor
+
+| Decision | Why |
+|---|---|
+| **The Studio app lane builds the scene editor, starting now; no new lane** (owner, 8 Dec, [#241](https://github.com/ChrisKre/hannibal-studio/issues/241)). Its stories are under the epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246): correction mode #247-#254, keyframes #255-#258, agent and editor #259-#260; the Map lane's campaign map of the east, zoom across stages and close stages are #261-#263. Each waits for the owner's `ready` | The lane already owns the page the owner works in (timeline, inspector, saving to the scene files); the owner wants to correct scenes while the pilot is being made. The rest of [scene-editor](design/scene-editor.md) stays open |
+
+## 8 December 2026: hatched land in close and middle pictures
+
+| Decision | Why |
+|---|---|
+| **The ground of close and middle pictures is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Full up to pictures 12 km wide, the hatching gone at 25 km, all of it at 40 km ([style](style.md#hatched-land)) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
+
 ## 8 December 2026: a showrunner for the series, as a weekly routine
 
 | Decision | Why |

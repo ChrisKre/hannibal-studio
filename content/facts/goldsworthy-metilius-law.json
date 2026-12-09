@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says that in an unprecedented move the tribune Metilius passed a law giving the Master of Horse imperium equal to the dictator's, in effect a return to having two senior magistrates",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p195"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Goldsworthy has Minucius made the dictator's equal by a tribune's law",
+  "status": "compared",
+  "disputed_by": [
+    "two-dictators"
+  ],
+  "compared": {
+    "hash": "7bc20eafdf7851730232ca4f4d6dbca5743b24067168721789a3c3a7f13f0bff"
+  }
+}

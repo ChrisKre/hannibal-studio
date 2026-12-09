@@ -75,6 +75,8 @@ export interface Theme {
   dry?: { colour: Rgb; north: number; span: number; strength: number };
   /** How realms are drawn on a map that shows them (docs/style.md, Realms on the campaign map). */
   realms?: RealmStyle;
+  /** The `land` layer of close and middle pictures (docs/style.md, Hatched land); none draws no land. */
+  land?: LandStyle;
   /** A stage's own look over the theme, by stage name: the campaign map is Gilded. */
   stages?: Record<string, Partial<Omit<Theme, "stages">>>;
 }
@@ -107,6 +109,39 @@ export function empireProblems(t: Theme): string[] {
 }
 
 /** Realms as raised plates with a metal edge (the Gilded look, decided 8 December 2026). Lengths in layout units unless named. */
+/** The land brought to life in close and middle pictures (src/web/land.ts). All of it is invented decoration. */
+export interface LandStyle {
+  /** Picture widths in km (16:9): full up to `full`, the hatching gone at `hatchGone`, all of it gone at `gone`. */
+  full: number;
+  hatchGone: number;
+  gone: number;
+  /** Size of a patch, and the spacing of its hatching, in metres. */
+  patch: number;
+  period: number;
+  /** Tints of the patches (ripe, green, fallow, olive…), laid at `patchAlpha`; their edges darker. */
+  kinds: Rgb[];
+  patchAlpha: number;
+  edge: Rgb;
+  edgeAlpha: number;
+  /** The hatching: dark stripe, light stripe, and how strong. */
+  hatch: [Rgb, Rgb];
+  hatchAlpha: number;
+  /** Meadow mottle, lighter and darker. */
+  mottle: [Rgb, Rgb];
+  mottleAlpha: number;
+  tuft: Rgb;
+  tufts: number;
+  /** Dirt tracks: the track, its darker rim, how many. */
+  track: Rgb;
+  rut: Rgb;
+  tracks: number;
+  /** The dark floor under the woods. */
+  floor: Rgb;
+  floorAlpha: number;
+  /** The fine woods: spacing and radius of a crown in metres. */
+  woods: { spacing: number; radius: number };
+}
+
 export interface RealmStyle {
   /** By the realm file's colour key: the plate's colour and an ally's hatch. */
   colours: Record<string, { plate: string; ally: string }>;
@@ -188,6 +223,30 @@ export const HANNIBAL: Theme = {
       { family: "Cinzel", file: "Cinzel.ttf", weight: "400 900" },
       { family: "Alegreya Sans", file: "AlegreyaSans-Medium.ttf", weight: "500" },
     ],
+  },
+  // Hatched land (owner's pick, variant C, 8 December 2026; #236).
+  land: {
+    full: 12,
+    hatchGone: 25,
+    gone: 40,
+    patch: 900,
+    period: 18,
+    kinds: [hex("#cdb75c"), hex("#93a03e"), hex("#b89c62"), hex("#71803a"), hex("#d7c46e")],
+    patchAlpha: 0.5,
+    edge: hex("#3c3a19"),
+    edgeAlpha: 0.25,
+    hatch: [hex("#2d280c"), hex("#fff5c8")],
+    hatchAlpha: 1.1,
+    mottle: [hex("#dece68"), hex("#46521f")],
+    mottleAlpha: 0.6,
+    tuft: hex("#3e481c"),
+    tufts: 1.2,
+    track: hex("#baa06c"),
+    rut: hex("#5a4a2a"),
+    tracks: 1,
+    floor: hex("#343c1a"),
+    floorAlpha: 0.7,
+    woods: { spacing: 24, radius: 12 },
   },
   realms: {
     colours: { rome: { plate: ROME.fill, ally: ROME.light }, carthage: { plate: CARTHAGE.fill, ally: CARTHAGE.light } },

@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal traps Minucius; Fabius saves him",
+  "facts": [
+    "ambush-in-the-hollows",
+    "fabius-rescues-minucius",
+    "livy-minucius-hails-father"
+  ],
+  "who": [
+    "hannibal",
+    "minucius",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-made-equal"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal reached Geronium after its people had deserted it out of fear, because part of its walls had collapsed; later he says Hannibal had captured and burnt it, leaving a few buildings as granaries",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-18",
+      "words": "reached Geronium, a city deserted by its inhabitants from fear, as a part of its walls had fallen down together in ruins"
+    },
+    {
+      "source": "livy-latin-22-18",
+      "words": "ab suis desertam"
+    },
+    {
+      "source": "livy-spillan-22-23",
+      "words": "which city he had captured and burnt, leaving only a few buildings for the purpose of granaries"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy finds Geronium abandoned, then has it captured and burnt",
+  "status": "compared",
+  "disputed_by": [
+    "geronium-stormed"
+  ],
+  "compared": {
+    "hash": "6ac935f29ba8e18b360365000ea09958fe92222cc2417a46594e86273db88b0a"
+  }
+}

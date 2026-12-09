@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Fabius offered Minucius either to command in turn (Shuckburgh: on alternate days) or to divide the army; Minucius gladly chose to divide it, and they camped separately about twelve stades apart",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "either to command the whole army on alternate days with him; or that they should separate their two armies"
+    },
+    {
+      "source": "polybius-shuckburgh-3-103",
+      "words": "Minucius joyfully accepting the second alternative, they divided the men and encamped separately about twelve stades apart"
+    },
+    {
+      "source": "polybius-greek-3-103",
+      "words": "ἢ κατὰ μέρος ἄρχειν ἢ διελόμενον τὰς δυνάμεις"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius offers his colleague two ways to share the army",
+  "status": "compared",
+  "disputed_by": [
+    "livy-alternate-days-refused"
+  ],
+  "compared": {
+    "hash": "a9e241debb5e9da6927ab771cfb4bb82c873fc1c403900a9b5382432bf7c7083"
+  }
+}

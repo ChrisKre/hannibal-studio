@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says that up to that time, though the Romans had been beaten in two battles, not a single city in Italy had gone over to the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "though the Romans had been beaten in two battles, not a single city in Italy had revolted to the Carthaginians"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Two great defeats, and still not one Italian city changes sides",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "503a363e45b0df739390d3c942d599a518611acfab0efd292f7f5b01c7d95293"
+  }
+}

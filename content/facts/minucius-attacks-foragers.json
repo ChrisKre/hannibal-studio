@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Minucius, choosing the hour when most of the enemy were out foraging, drew up before the Carthaginian camp and sent cavalry and light troops to kill the foragers; Hannibal barely held his rampart until Hasdrubal came with about four thousand foragers, and Minucius withdrew after killing many",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-102",
+      "words": "selected the exact hour of the day when they would be away to lead out his army"
+    },
+    {
+      "source": "polybius-shuckburgh-3-102",
+      "words": "sent them in search of the foragers, ordering them to give no quarter"
+    },
+    {
+      "source": "polybius-shuckburgh-3-102",
+      "words": "until Hasdrubal came to his relief with about four thousand of the foraging parties"
+    },
+    {
+      "source": "polybius-shuckburgh-3-102",
+      "words": "After killing large numbers of the enemy"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Minucius catches Hannibal's foragers scattered over the country",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "77752d1208938a531527531fdb52ee42b34830d57cae493d852abc1dcce43435"
+  }
+}

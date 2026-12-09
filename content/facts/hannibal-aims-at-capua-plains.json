@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that when Hannibal saw Fabius would neither fight nor leave the country, he pushed into the plains round Capua as far as Falernum, to force a battle or show that the Romans had given the country up to him, hoping this would make the cities eager to revolt",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "he formed the bold resolution of penetrating to the plains round Capua; and actually did so as far as Falernum"
+    },
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "force the enemy to give him battle, or make it evident to all that the victory was his, and that the Romans had abandoned the country to him"
+    },
+    {
+      "source": "polybius-shuckburgh-3-90",
+      "words": "cause them to be eager to revolt from Rome"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal goes for the plains round Capua to force Fabius' hand",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "781cb05d2a40ce3efa00b2c773791c530987af1183aeb0a40409492abeeb116d"
+  }
+}

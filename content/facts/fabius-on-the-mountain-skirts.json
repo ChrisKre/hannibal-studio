@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that near the Falernian land Fabius showed himself on the mountain slopes and kept level with the enemy, so the allies would not think he was abandoning the country, but would not bring his army down into the plain, partly because the enemy were conspicuously superior in cavalry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "he showed himself on the mountain skirts and kept in a line with the enemy, that he might not be thought by the allies to abandon the country"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "he would not let his army descend into the plain"
+    },
+    {
+      "source": "polybius-shuckburgh-3-92",
+      "words": "partly because the enemy were conspicuously superior in cavalry"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius watches from the hills while the plain is laid waste",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a8cf356b8a996521be014318af871d91ed24fae846ae125c066225929b44cf90"
+  }
+}

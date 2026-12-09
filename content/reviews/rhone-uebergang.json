@@ -1,6 +1,6 @@
 {
   "script": "rhone-uebergang",
-  "hash": "fc831ed87bb2e5072e008871a2a15eeb4052eae4f800bddb8d8b5594b8a29eed",
+  "hash": "4916bb8e4c26db732527a0160be59d3760b1b138cdac043559afeb90af15f64e",
   "by": "fact-checker",
   "date": "2026-12-08",
   "sentences": [
@@ -9,210 +9,224 @@
       "n": 1,
       "text": "Hannibals Heer steht an der Rhône, etwa vier Tagesmärsche vom Meer entfernt.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [1] (Greek): Hannibal reaches the river with his army, about four days' march from the sea. The Greek has 'about' (schedon), so 'etwa' matches."
+      "reason": "Polybius 3.42.1 (Greek): his camp was about four days' march from the sea (σχεδὸν ἡμερῶν τεττάρων ὁδὸν ... τῆς θαλάττης). 3.42.2 names the river as the Rhône (Ῥοδανόν)."
     },
     {
       "beat": "der-fluss",
       "n": 2,
       "text": "Hier, sagt Polybius, fließt der Fluss in einem einzigen Strom.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [1] says he tried to cross where the river runs as a single stream (haplē rhysis). The sentence names Polybius correctly."
+      "reason": "Polybius 3.42.1: κατὰ τὴν ἁπλῆν ῥύσιν, 'where the stream was single'. The attribution to Polybius is correct."
     },
     {
       "beat": "der-fluss",
       "n": 3,
       "text": "Hier will Hannibal hinüber.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [1]: he set about making the crossing at that point."
+      "reason": "Polybius 3.42.1: he at once set about making the crossing there (ἐνεχείρει ποιεῖσθαι τὴν διάβασιν)."
     },
     {
       "beat": "rom",
       "n": 1,
       "text": "Und Rom?",
       "verdict": "supported",
-      "reason": "This is a question that moves the story on. It states no fact."
+      "reason": "A transitional question. It states no fact."
     },
     {
       "beat": "rom",
       "n": 2,
       "text": "Der Konsul Publius Cornelius Scipio landet mit sechzig Schiffen an einer Mündung der Rhône.",
       "verdict": "supported",
-      "reason": "Polybius 3.41 [2], [5]-[6] and Livy 21.26 [3]-[4] both say Publius sailed with sixty ships, anchored or camped at a mouth of the Rhone and landed his troops. Livy 21.6 [3] gives his full name, P. Cornelius Scipio, as consul, and Livy 21.32 [1] calls him consul."
+      "reason": "Polybius 3.41.2 and 3.41.5: Publius sailed with sixty ships and anchored at the first mouth of the Rhône. Livy 21.26.3-4: sixty warships, camp at the nearest of the Rhône's several mouths. Livy 21.6.3 gives the name P. Cornelius Scipio, and Livy 21.32.1 calls him consul."
     },
     {
       "beat": "rom",
       "n": 3,
       "text": "Er glaubt, Hannibal sei noch weit entfernt.",
       "verdict": "supported",
-      "reason": "Polybius 3.41 [6]: he was sure Hannibal was still far away. Livy 21.26 [4] agrees: he hardly believed Hannibal had even crossed the Pyrenees."
+      "reason": "Polybius 3.41.6: he was convinced Hannibal was still far off (πεπεισμένος δʼ ἔτι μακρὰν ἀπέχειν). Livy 21.26.4 agrees in substance: he hardly believed Hannibal had even crossed the Pyrenees."
     },
     {
       "beat": "boote",
       "n": 1,
       "text": "Hannibal kauft den Leuten am Fluss ihre Boote und Einbäume ab.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [2]: Hannibal won over the people living by the river and bought all their dugouts (monoxyla) and their boats (lemboi)."
+      "reason": "Polybius 3.42.2: he bought from the people living along the river all their dugouts and wherries (ἐξηγόρασε ... τά τε μονόξυλα πλοῖα πάντα καὶ τοὺς λέμβους)."
     },
     {
       "beat": "boote",
       "n": 2,
       "text": "Seine Männer höhlen weitere Baumstämme aus.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [3] says he also obtained timber for building dugouts. Livy 21.26 [8]-[9] says the Gauls began hollowing new boats out of single trees and the soldiers then made rough troughs (alvei) themselves. I read 'alveos' as hollowed vessels. On a stricter reading, Livy credits the hollowing of trees to the Gauls, and the soldiers only made the troughs."
+      "reason": "Livy 21.26.8-9: new boats were hollowed out of single trees. The Gauls began this, then the soldiers themselves made rough troughs (alveos informes). Polybius 3.42.3 says timber was taken to build dugouts. The sentence leaves out that the Gauls started the work, but what it says is in the passages."
     },
     {
       "beat": "boote",
       "n": 3,
       "text": "Nach zwei Tagen, schreibt Polybius, liegen unzählige Fahrzeuge am Ufer.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [3]: within two days there was a countless number of ferry craft. 'am Ufer' is only staging and changes nothing."
+      "reason": "Polybius 3.42.3: within two days there was a countless number of ferry craft (ἐν δυσὶν ἡμέραις πλῆθος ἀναρίθμητον ... πορθμείων). 'am Ufer' is harmless staging."
     },
     {
       "beat": "das-andere-ufer",
       "n": 1,
       "text": "Doch drüben stehen Bewaffnete.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [4]: a crowd of barbarians gathered on the far side to stop the crossing. Livy 21.26 [6]: they held the far bank with arms."
+      "reason": "Livy 21.26.6: they held the far bank with arms (ulteriorem ripam armis obtinebant). Polybius 3.42.4: a crowd of barbarians gathered on the other side to stop the crossing."
     },
     {
       "beat": "das-andere-ufer",
       "n": 2,
       "text": "Livius nennt sie Volcae: Sie haben fast ihr ganzes Volk über den Fluss gebracht.",
       "verdict": "supported",
-      "reason": "Livy 21.26 [6] names the Volcae and says they had brought nearly all their people across the Rhone ('omnibus ferme suis'). 'fast' matches 'ferme'."
+      "reason": "Livy 21.26.6 names the Volcae and says nearly all their people were brought across the Rhône (omnibus ferme suis trans Rhodanum traiectis)."
     },
     {
       "beat": "das-andere-ufer",
       "n": 3,
       "text": "Polybius spricht nur von einer Menge Barbaren.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [4] speaks only of a multitude of barbarians and names no people."
+      "reason": "Polybius 3.42.4 says only πλῆθος ... βαρβάρων and gives no tribal name in this passage."
     },
     {
       "beat": "die-frage",
       "n": 1,
       "text": "Wie kommt ein Heer über einen Fluss, dessen anderes Ufer der Feind hält?",
       "verdict": "supported",
-      "reason": "This is a real question. It states nothing as fact."
+      "reason": "A genuine question in a beat that rests on nothing. It asserts no fact."
     },
     {
       "beat": "hanno",
       "n": 1,
       "text": "Mit Gewalt geht es nicht, warten kann er auch nicht, so Polybius.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [5]: Hannibal judged that he could neither force a crossing against so many enemies nor stay where he was, for fear of being attacked from all sides."
+      "reason": "Polybius 3.42.5: Hannibal concluded that he could neither force a crossing against so many enemies nor stay where he was, for fear of being attacked from all sides. Polybius gives this as Hannibal's own reckoning (συλλογιζόμενος), and the sentence keeps Hannibal as the subject."
     },
     {
       "beat": "hanno",
       "n": 2,
       "text": "In der dritten Nacht schickt Hannibal einen Teil des Heeres flussaufwärts, unter Hanno, mit Führern aus der Gegend.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [6]-[7]: when the third night came, he sent part of the army under Hanno with local guides, and they marched upstream along the river."
+      "reason": "Polybius 3.42.6-7: on the third night he sent part of the force with local guides (καθηγεμόνας ἐγχωρίους) under Hanno, and they marched upstream along the river."
     },
     {
       "beat": "die-insel",
       "n": 1,
       "text": "Einen Tagesmarsch stromauf teilt eine Insel den Fluss.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [7] puts the place where an island splits the river 200 stades upstream. Livy 21.27 [2] and [4] gives a one-day march and about 25 miles. The two distances roughly agree, so stating it without a source name is acceptable."
+      "reason": "Livy 21.27.2 and 21.27.4: Hanno is ordered upstream for one day's march (iter unius diei), and about 25 miles up a small island divides the river. Polybius 3.42.7 gives 200 stades to a place where the river splits around an island, which is roughly the same distance, so the sources do not conflict."
     },
     {
       "beat": "die-insel",
       "n": 2,
       "text": "Dort setzen Hannos Männer auf Flößen über.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [8] and Livy 21.27 [5]-[6]: they built rafts there and crossed on them. The next sentence names the Spaniards as the exception."
+      "reason": "Polybius 3.42.8: they built rafts (σχεδίας) and crossed on them safely. Livy 21.27.5-6 also has the crossing on rafts (rates)."
     },
     {
       "beat": "die-insel",
       "n": 3,
       "text": "Die Spanier, erzählt Livius, legen ihre Kleider in Schläuche, die Schilde darauf, und schwimmen hinüber.",
       "verdict": "supported",
-      "reason": "Livy 21.27 [5]: the Spaniards put their clothes into skins, laid their small shields (caetrae) on top, rested on them and swam across. The sentence names Livy correctly."
+      "reason": "Livy 21.27.5: the Spaniards put their clothes into skins, laid their shields on top, lay on them and swam across. The attribution to Livy is correct."
     },
     {
       "beat": "rauch",
       "n": 1,
       "text": "In der fünften Nacht, so zählt Polybius, ziehen sie gegen Morgen am anderen Ufer flussabwärts.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [1]: when the fifth night came, the men who had crossed first set out toward dawn along the river against the barbarians opposite. The Greek says 'along the river', not 'downstream'. Downstream follows from their having gone upstream in 3.42 [7]."
+      "reason": "Polybius 3.43.1: when the fifth night came, the men who had crossed first set out from the far side towards dawn (ὑπὸ τὴν ἑωθινὴν) along the river against the barbarians. They had come from upstream, so 'flussabwärts' follows from that. Attributed to Polybius, so Livy's different timing (21.27.7, the next day) is not an issue."
     },
     {
       "beat": "rauch",
       "n": 2,
       "text": "Rauch steigt auf: das verabredete Zeichen.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [6]: they signalled their approach with smoke, as had been agreed. Livy 21.27 [7] also has the smoke signal."
+      "reason": "Polybius 3.43.6: they signalled their presence with smoke as agreed (τῷ καπνῷ κατὰ τὸ συντεταγμένον). Livy 21.27.7 also has the smoke signal (fumo significant)."
     },
     {
       "beat": "rauch",
       "n": 3,
       "text": "Hannibal befiehlt, in die Boote zu steigen.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [6]: Hannibal ordered everyone to embark at once."
+      "reason": "Polybius 3.43.6: he ordered everyone to embark at once (ἐμβαίνειν ἅπασιν ἅμα παρήγγελλε). Livy 21.27.7: he gives the signal to cross."
     },
     {
       "beat": "ueberfahrt",
       "n": 1,
       "text": "Die großen Boote fahren oberhalb der Einbäume und fangen die Strömung für sie ab.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [3]: the lemboi took the upstream position and the dugouts went below them, so that the lemboi took most of the current's force. Livy 21.27 [8] agrees."
+      "reason": "Polybius 3.43.3: the wherries took the upstream position and the dugouts went below them, so that the wherries took the force of the current. Livy 21.27.8 says the same: the larger ships go higher up and give calm water to the skiffs below."
     },
     {
       "beat": "ueberfahrt",
       "n": 2,
       "text": "Hinter ihnen schwimmen Pferde, an Zügeln vom Heck gezogen.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [4] and Livy 21.27 [9]: the horses swam, towed by reins or halters from the sterns of the boats."
+      "reason": "Polybius 3.43.4: horses swimming, towed at the sterns by leading reins (κατὰ τὰς πρύμνας ... ἵππους νέοντας ... τοῖς ἀγωγεῦσιν). Livy 21.27.9: many horses swam, towed by reins from the sterns (loris a puppibus trahebantur)."
     },
     {
       "beat": "ueberfahrt",
       "n": 3,
       "text": "Die Ruderer schreien, die Gallier drüben singen ihre Kriegslieder.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [7]-[8]: the men in the boats shouted as they raced, and the barbarians opposite sang war songs (paianizontes). Livy 21.28 [1]-[2] (Foster) calls them Gauls, with yells and their customary songs, and mentions the boatmen's shouting."
+      "reason": "Polybius 3.43.7-8: the men in the boats shouted (μετὰ κραυγῆς), and the barbarians opposite raised war-songs (παιανιζόντων). Livy 21.28.1 (Foster) has their customary songs. 'Ruderer' slightly narrows Polybius's 'those in the boats', but the meaning stays the same."
     },
     {
       "beat": "von-hinten",
       "n": 1,
       "text": "Da fällt Hanno ihnen in den Rücken.",
       "verdict": "supported",
-      "reason": "Livy 21.28 [3]: an uproar broke out behind the Gauls when Hanno took their camp, and his line pressed them from the rear. Polybius 3.43 [9] tells the same surprise attack from that bank."
+      "reason": "Livy 21.28.3: a clamour arose in the rear (ab tergo), where Hanno had taken their camp. Polybius 3.43.9: the Carthaginians on the far side fell on them suddenly."
     },
     {
       "beat": "von-hinten",
       "n": 2,
       "text": "Ihr Lager brennt, sagt Polybius; Livius sagt, es wird erobert.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [9]: some of the Carthaginians set fire to the camp. Livy 21.28 [3]: the camp was captured by Hanno. Each version is attributed to the right writer."
+      "reason": "Polybius 3.43.9: some of them set fire to the camp (ἐνεπίμπρασαν τὴν στρατοπεδείαν). Livy 21.28.3: castris ab Hannone captis. Each version is correctly attributed."
     },
     {
       "beat": "von-hinten",
       "n": 3,
-      "text": "Die Gallier fliehen.",
+      "text": "Jetzt sitzen die Gallier in der Klemme: Vorn steigen Bewaffnete aus den Booten, hinten drängt Hannos Schlachtreihe heran.",
       "verdict": "supported",
-      "reason": "Polybius 3.43 [12]: the Celts were quickly routed and fled. Livy 21.28 [4]: they scattered to their villages."
+      "reason": "Livy 21.28.3: a double terror hemmed them in, with armed men coming from the ships onto land and an unexpected battle line pressing from behind (anceps terror ... e navibus tanta vi armatorum ... ab tergo improvisa premente acie). Polybius 3.43.10-11 does not contradict this."
+    },
+    {
+      "beat": "von-hinten",
+      "n": 4,
+      "text": "Sie greifen nach beiden Seiten an, erzählt Livius, und werden zurückgeworfen.",
+      "verdict": "supported",
+      "reason": "Livy 21.28.4: utroque vim facere conati pellebantur. The attribution to Livy is correct."
+    },
+    {
+      "beat": "von-hinten",
+      "n": 5,
+      "text": "Dann fliehen sie.",
+      "verdict": "supported",
+      "reason": "Livy 21.28.4: they fled to their villages (diffugiunt). Polybius 3.43.12: ὥρμησαν πρὸς φυγήν."
     },
     {
       "beat": "drueben",
       "n": 1,
       "text": "Jetzt holt Hannibal den Rest seines Heeres hinüber.",
       "verdict": "supported",
-      "reason": "Polybius 3.44 [1]-[2]: he at once brought over the men left on the other side. Livy 21.28 [4]: he brought the rest of his forces across at leisure."
+      "reason": "Polybius 3.44.1-2: he at once set about bringing over the men left on the other side and soon had all his forces across. Livy 21.28.4: ceteris copiis per otium traiectis."
     },
     {
       "beat": "drueben",
       "n": 2,
       "text": "Am Fluss schlägt er sein Lager auf.",
       "verdict": "supported",
-      "reason": "Polybius 3.44 [2]: that night he camped beside the river itself. Livy 21.28 [4]: he pitched his camp."
+      "reason": "Polybius 3.44.2: that night he camped right by the river (παρʼ αὐτὸν τὸν ποταμὸν κατεστρατοπέδευσεν). Livy 21.28.4: castra locat."
     },
     {
       "beat": "die-elefanten",
       "n": 1,
       "text": "Doch die schwerste Aufgabe, sagt Polybius, liegt noch vor ihm: siebenunddreißig Elefanten.",
       "verdict": "supported",
-      "reason": "Polybius 3.42 [11]: the crossing of the elephants gave him the most trouble, and there were thirty-seven of them. In 3.42 [10]-[11] their crossing is still to come, so 'noch vor ihm' fits."
+      "reason": "Polybius 3.42.11: the crossing of the elephants gave him the most difficulty (μάλιστα ... δυσχρηστίαν), and there were thirty-seven of them (ἑπτὰ καὶ τριάκοντα). In 3.42.10-11 the elephants have not yet crossed, so 'noch vor ihm' holds."
     }
   ]
 }

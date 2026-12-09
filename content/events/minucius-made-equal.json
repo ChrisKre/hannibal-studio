@@ -1,0 +1,27 @@
+{
+  "title": "Minucius made Fabius' equal; the army is split",
+  "facts": [
+    "two-dictators",
+    "livy-equal-command",
+    "goldsworthy-metilius-law",
+    "fabius-offers-choice",
+    "livy-alternate-days-refused"
+  ],
+  "who": [
+    "minucius",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-strikes-at-geronium"
+  ],
+  "before": [
+    "minucius-trapped"
+  ]
+}

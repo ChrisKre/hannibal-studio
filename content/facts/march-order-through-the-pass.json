@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says that while the oxen went up the ridge Hannibal led the main army to the narrow pass, with the heavy-armed men in front, then the cavalry, then the booty, and the Iberians and Celts at the rear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-93",
+      "words": "he himself led the main army towards the narrow gorge of the pass,—his heavy-armed men in front, next to them the cavalry, then the booty, and the Iberians and Celts bringing up the rear"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Heavy infantry first, the booty in the middle, Iberians and Celts last",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8d61ae26e98f88327311ee58643d2b1cd5bfaaef7c7cd463b403a332d833daf8"
+  }
+}

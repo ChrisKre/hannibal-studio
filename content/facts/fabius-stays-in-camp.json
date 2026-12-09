@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Fabius stayed quietly in his camp that night, partly because he could not understand what was happening and suspected a trick, and partly because he would not risk a general battle; Hannibal then led his army and booty safely through the pass",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "he was at a loss to understand what was happening"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "some deep design suspecting"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "Fabius remained quietly within his camp"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "led his army and booty in safety through the gorge"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius suspects a trick and does not move",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7f103ecf8a9353dd5859fba5d8cf95769bfe9c811d2fe5c9a4d1e5ebb1e3d0ad"
+  }
+}

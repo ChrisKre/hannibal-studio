@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal makes Geronium his winter granary",
+  "facts": [
+    "geronium-stormed",
+    "livy-geronium-deserted"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "oxen-escape"
+  ],
+  "before": [
+    "minucius-strikes-at-geronium"
+  ],
+  "topics": [
+    "supply"
+  ]
+}

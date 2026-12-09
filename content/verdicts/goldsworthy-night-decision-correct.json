@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-night-decision-correct",
+  "hash": "6607732834bf34000a4c009ea0b1bfc72555ec632ef256f203d670ae5e19f848",
+  "verdict": "supported",
+  "reason": "Goldsworthy p194 judges that refusing to move in the dark was probably correct, given the problems of night fighting and the inexperience of his soldiers. He doubts the Romans could have found and stopped the enemy in time.",
+  "by": "fact-verifier",
+  "date": "2026-12-09"
+}
