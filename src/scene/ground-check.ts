@@ -1,0 +1,157 @@
+/**
+ * Ships on water, troops on land, along the whole film (the owner's ask, 8 Dec 2026): every mark of a scene is followed
+ * ten times a second and the ground under its centre is looked up on the built stage. Water is what the painted
+ * picture shows as water at that camera: sea and lake cells (relief flags 4 and 1); a river as the smoothed line the
+ * painted look draws, as wide as it is drawn at that camera; and close up, on a stage fine enough for real banks
+ * (cells of 30 m or less), the river cells (flag 2) once the banks are drawn. A float (boat, ship, raft, swimming horse) whose centre is on land fails;
+ * so does a counter, camp, fire or elephant on water, unless its group says it is afloat then (`afloat`, with why).
+ * Only what can be seen counts: marks inside the picture, while the scene is on screen (`on_screen`).
+ */
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { riverWidth } from "../web/ground.ts";
+import { BANKS_MAX_CELL, banksIn, smoothLines } from "../web/painted.ts";
+import { GROUND_OF } from "./placement.ts";
+import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
+
+/** How often the film is sampled, seconds. */
+export const STEP = 0.1;
+/** The film's layout: 720 units on the short side, 1280 on the long. */
+const [UW, UH] = [1280, 720];
+
+/** The ground of a built stage, as the picture draws it. */
+export interface DrawnGround {
+  cell: number;
+  /** A sea or lake cell (flags 4, 1): drawn as water at every camera. */
+  wet: (x: number, y: number) => boolean;
+  /** A river cell (flag 2): drawn as water only where the stage paints real banks. */
+  riverCell: (x: number, y: number) => boolean;
+  banks: boolean;
+  /** Distance in metres to the nearest painted river line, and that line's drainage there (km²). */
+  river: (x: number, y: number, within: number) => { d: number; km2: number } | null;
+  km2Min: number;
+}
+
+/** Reads a built stage's water: its relief flags and its river lines, the lines bucketed by 2 km for a quick lookup. */
+export function drawnGround(root: string, stage: string): DrawnGround {
+  const dir = join(root, "data", "cache", "map", stage);
+  if (!existsSync(join(dir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
+  const s = JSON.parse(readFileSync(join(dir, "stage.json"), "utf8")) as { width: number; height: number; box: { west: number; north: number; cell: number } };
+  const relief = readFileSync(join(dir, "relief.bin"));
+  const flag = (x: number, y: number) => {
+    const c = Math.floor((x - s.box.west) / s.box.cell), r = Math.floor((s.box.north - y) / s.box.cell);
+    if (c < 0 || r < 0 || c >= s.width || r >= s.height) return 0;
+    return relief[(r * s.width + c) * 4 + 2]!;
+  };
+  const rivers = existsSync(join(dir, "rivers.json"))
+    ? (JSON.parse(readFileSync(join(dir, "rivers.json"), "utf8")) as { km2Min: number; lines: { points: number[][]; km2: number[] }[] })
+    : { km2Min: 1, lines: [] };
+  const B = 2000;
+  const buckets = new Map<string, [number, number, number, number, number][]>();
+  // The lines as the painted look draws them: simplified and rounded (smoothLines), each point with its drainage.
+  for (const l of rivers.lines.length ? smoothLines(rivers as never) : [])
+    for (let i = 0; i + 1 < l.length; i++) {
+      const [a, b] = [l[i]!, l[i + 1]!];
+      const seg: [number, number, number, number, number] = [a[0]!, a[1]!, b[0]!, b[1]!, (a[2]! + b[2]!) / 2];
+      for (let bx = Math.floor(Math.min(a[0]!, b[0]!) / B); bx <= Math.floor(Math.max(a[0]!, b[0]!) / B); bx++)
+        for (let by = Math.floor(Math.min(a[1]!, b[1]!) / B); by <= Math.floor(Math.max(a[1]!, b[1]!) / B); by++) {
+          const k = `${bx},${by}`;
+          (buckets.get(k) ?? buckets.set(k, []).get(k)!).push(seg);
+        }
+    }
+  const river = (x: number, y: number, within: number) => {
+    let best: { d: number; km2: number } | null = null;
+    const n = Math.ceil(within / B);
+    for (let bx = Math.floor(x / B) - n; bx <= Math.floor(x / B) + n; bx++)
+      for (let by = Math.floor(y / B) - n; by <= Math.floor(y / B) + n; by++)
+        for (const [ax, ay, cx, cy, km2] of buckets.get(`${bx},${by}`) ?? []) {
+          const [dx, dy] = [cx - ax, cy - ay];
+          const u = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
+          const d = Math.hypot(x - (ax + u * dx), y - (ay + u * dy));
+          if (d <= within && (!best || d < best.d)) best = { d, km2 };
+        }
+    return best;
+  };
+  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min };
+}
+
+/** Is the picture water here at this camera: a wet cell, or inside the painted river line as drawn at `mpu`. */
+export function waterAt(g: DrawnGround, x: number, y: number, mpu: number): boolean {
+  if (g.wet(x, y)) return true;
+  // Close up on a stage with real banks, the banks are the river (they fade in as the line fades out).
+  if (g.banks && banksIn(mpu) >= 0.5) return g.riverCell(x, y);
+  // The widest line the stage draws, to bound the search; then the line's own half-width where it is nearest.
+  const widest = riverWidth(1e7, g.km2Min, mpu) * 1.6 * mpu / 2;
+  const r = g.river(x, y, widest);
+  return !!r && r.d <= (riverWidth(r.km2, g.km2Min, mpu) * 1.6 * mpu) / 2;
+}
+
+export interface GroundSpan {
+  group: string;
+  element: string;
+  mark: number;
+  want: "water" | "land";
+  from: number;
+  to: number;
+  /** Stage metres where it was first wrong. */
+  at: Pair;
+}
+
+/** The spans of seconds in which the scene is shown (`on_screen`), or all of it. */
+export function shownSpans(s: Scene): [number, number][] {
+  const list = s.file.on_screen ?? [];
+  return list.length ? list.map((x) => [timeOf(x.from, s.beats), timeOf(x.to, s.beats)]) : [[0, s.seconds]];
+}
+
+const inPicture = (m: Moment, x: number, y: number) =>
+  Math.abs((x - m.view.x) / m.view.mpu) <= UW / 2 && Math.abs((m.view.y - y) / m.view.mpu) <= UH / 2;
+
+/** Every span in which a visible mark stands on the wrong ground. */
+export function groundSpans(s: Scene, g: DrawnGround, step = STEP): GroundSpan[] {
+  const afloat = new Map(s.file.groups.map((gr) => [gr.id, (gr.afloat ?? []).map((a) => [timeOf(a.from, s.beats), timeOf(a.to, s.beats)] as Pair)]));
+  const open = new Map<string, GroundSpan>();
+  const out: GroundSpan[] = [];
+  const close = (key: string) => {
+    const sp = open.get(key);
+    if (sp) out.push(sp);
+    open.delete(key);
+  };
+  for (const [a, b] of shownSpans(s)) {
+    for (let i = 0; a + i * step <= b + 1e-9; i++) {
+      const t = Math.round((a + i * step) * 1000) / 1000;
+      const m = momentOf(s, t);
+      const bad = new Set<string>();
+      for (const k of m.marks) {
+        const want = GROUND_OF[k.element];
+        if (!want || k.alpha < 0.05 || k.falling > 0 || !inPicture(m, k.x, k.y)) continue;
+        if (want === "land" && (afloat.get(k.group) ?? []).some(([f, e]) => t >= f && t <= e)) continue;
+        const water = waterAt(g, k.x, k.y, m.view.mpu);
+        if ((want === "water") === water) continue;
+        const key = `${k.group}#${k.index}`;
+        bad.add(key);
+        const sp = open.get(key);
+        if (sp) sp.to = t;
+        else open.set(key, { group: k.group, element: k.element, mark: k.index + 1, want, from: t, to: t, at: [Math.round(k.x), Math.round(k.y)] });
+      }
+      for (const key of [...open.keys()]) if (!bad.has(key)) close(key);
+    }
+    for (const key of [...open.keys()]) close(key);
+  }
+  return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group) || p.mark - q.mark);
+}
+
+/** The spans as sentences, one per group and kind of wrong, with its marks and seconds. */
+export function groundProblems(s: Scene, spans: GroundSpan[]): string[] {
+  const beatAt = (t: number) => s.beats.find((b) => t >= b.start && t < b.end)?.id ?? s.beats.at(-1)?.id;
+  const by = new Map<string, GroundSpan[]>();
+  for (const sp of spans) {
+    const k = `${sp.group}|${sp.want}`;
+    (by.get(k) ?? by.set(k, []).get(k)!).push(sp);
+  }
+  return [...by.values()].map((list) => {
+    const f = list[0]!;
+    const secs = list.map((x) => (x.from === x.to ? `${x.from.toFixed(1)}` : `${x.from.toFixed(1)}–${x.to.toFixed(1)}`) + ` s (mark ${x.mark}, ${beatAt(x.from)})`);
+    const what = f.want === "water" ? `a ${f.element} floats, but stands on land` : `a ${f.element} stands on land, but is in the water (say \`afloat\` on the group with why, if it crosses)`;
+    return `group ${f.group}: ${what} at ${secs.slice(0, 6).join(", ")}${secs.length > 6 ? `, and ${secs.length - 6} more` : ""}; first at ${f.at.join(", ")}`;
+  });
+}

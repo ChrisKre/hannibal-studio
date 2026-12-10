@@ -12,6 +12,10 @@ import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
+import { empireProblems, THEMES } from "../web/theme.ts";
+import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
+import { paceProblems, paceSpans } from "../scene/pace-check.ts";
+import { loadScene } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { checkUnlinked } from "./outline.ts";
@@ -531,6 +535,39 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     };
     const events = new Set(p.ids("events"));
     each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  }
+  // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
+  if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
+    for (const id of p.ids("scenes")) {
+      try {
+        const s = loadScene(p.root, id);
+        // The half-minute film of step 1 was made before the rule: its moves show as warnings until it is redone for episode 4.
+        const level = id === "alpen-30s-a" ? ("warning" as const) : ("error" as const);
+        out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level, where: `scenes/${id}`, text })));
+      } catch {
+        // A scene that does not load is named by the scene checks above.
+      }
+    }
+  }
+  // Ships on water, troops on land, along the whole of what a scene shows (8 Dec 2026). Needs the built stage, which
+  // is not in git: where it is missing (CI) the scene is named as not checked.
+  if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
+    for (const id of p.ids("scenes")) {
+      try {
+        const s = loadScene(p.root, id);
+        if (!existsSync(join(p.root, "data", "cache", "map", s.file.stage, "stage.json"))) {
+          out.push({ level: "warning", where: `scenes/${id}`, text: `ground not checked: stage ${s.file.stage} is not built here (npm run map -- build ${s.file.stage}, then npm run scene -- ground ${id})` });
+          continue;
+        }
+        out.push(...groundProblems(s, groundSpans(s, drawnGround(p.root, s.file.stage))).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+      } catch (e) {
+        out.push({ level: "warning", where: `scenes/${id}`, text: `ground not checked: ${(e as Error).message}` });
+      }
+    }
+  }
+  // One empire, one colour: counters, columns and realm plates of an empire share its colour (the owner's rule, 8 Dec 2026).
+  if (!wanted || wanted.some((w) => /^src\/web\/theme\.ts$/.test(w))) {
+    for (const [id, t] of Object.entries(THEMES)) out.push(...empireProblems(t).map((text) => ({ level: "error" as const, where: `theme ${id}`, text })));
   }
   // An episode's status depends on its script, review, scene, facts and the owner's checks, so any of them checks every episode.
   if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts|events)|library)\//.test(w))) out.push(...checkEpisodes(p));

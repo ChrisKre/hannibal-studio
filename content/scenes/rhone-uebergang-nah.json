@@ -1,0 +1,970 @@
+{
+  "format": 1,
+  "title": "Der Übergang über die Rhône, nah: die Boote setzen über (Storyboard v4, draft)",
+  "script": "rhone-uebergang",
+  "stage": "rhone-crossing",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "how": "No voice yet (step 2). Each beat lasts its spoken words at 130 a minute (docs/storytelling.md) plus a pause of 0.6 s; the last beat is held 1.5 s more. Real speech lengths replace these per beat when they exist."
+  },
+  "places": {},
+  "time": [
+    {
+      "at": "der-fluss",
+      "light": "evening",
+      "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    },
+    {
+      "at": "hanno",
+      "seconds": 1.5,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "die-insel +2.5",
+      "seconds": 2,
+      "light": "day",
+      "hour": "der Tag danach (Rast)",
+      "assume": "Hanno's men rest 'that day' after crossing (fact hanno-sent-on-the-third-night); the hour of the crossing itself is not given. Day is shown once they are over."
+    },
+    {
+      "at": "rauch",
+      "seconds": 1.2,
+      "light": "night",
+      "hour": "5. Nacht, gegen Morgen",
+      "facts": [
+        "crossing-on-the-fifth-night",
+        "smoke-signal"
+      ]
+    },
+    {
+      "at": "ueberfahrt",
+      "seconds": 3,
+      "light": "day",
+      "hour": "Morgen",
+      "assume": "Polybius has Hanno set out toward dawn and the crossing follow the smoke (facts crossing-on-the-fifth-night, smoke-signal): morning is inferred. The day rung stands for it until the light follows the hour with a morning sun in the east (#146)."
+    }
+  ],
+  "camera": [
+    {
+      "at": "auf-dem-fluss",
+      "look": [
+        -6100,
+        -12760
+      ],
+      "width_km": 5.4
+    },
+    {
+      "at": "auf-dem-fluss +0.5",
+      "seconds": 14,
+      "look": [
+        -6040,
+        -12780
+      ],
+      "width_km": 4.8
+    },
+    {
+      "at": "ueberfahrt +2.5",
+      "look": [
+        -6183,
+        -12671
+      ],
+      "width_km": 6
+    },
+    {
+      "at": "ueberfahrt +3",
+      "seconds": 20,
+      "look": [
+        -6012,
+        -12775
+      ],
+      "width_km": 5.1
+    },
+    {
+      "at": "die-floesse",
+      "seconds": 0,
+      "look": [
+        -6550,
+        -12950
+      ],
+      "width_km": 3
+    },
+    {
+      "at": "zwei-versionen",
+      "seconds": 10,
+      "look": [
+        -6420,
+        -12950
+      ],
+      "width_km": 2.6
+    }
+  ],
+  "groups": [
+    {
+      "id": "grosse-boote",
+      "element": "boat",
+      "side": "carthage",
+      "size": 1.6,
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "note": "The larger boats, upstream of the canoes to break the current.",
+      "keys": [
+        {
+          "at": "auf-dem-fluss",
+          "points": [
+            [
+              -6058,
+              -12401
+            ],
+            [
+              -5923,
+              -12210
+            ],
+            [
+              -5871,
+              -12058
+            ]
+          ],
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "at": "auf-dem-fluss +1",
+          "seconds": 13,
+          "points": [
+            [
+              -6036,
+              -12414
+            ],
+            [
+              -5901,
+              -12223
+            ],
+            [
+              -5855,
+              -12068
+            ]
+          ]
+        },
+        {
+          "at": "wer-da-uebersetzt",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "points": [
+            [
+              -6121,
+              -12363
+            ],
+            [
+              -5990,
+              -12170
+            ],
+            [
+              -5920,
+              -12028
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -5980,
+              -12448
+            ],
+            [
+              -5841,
+              -12259
+            ],
+            [
+              -5812,
+              -12094
+            ]
+          ],
+          "at": "ueberfahrt +3",
+          "seconds": 20
+        },
+        {
+          "at": "geschrei.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "boote",
+      "element": "boat",
+      "side": "carthage",
+      "count": 6,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "note": "The canoes in the lee of the larger boats: props, not a count.",
+      "keys": [
+        {
+          "at": "auf-dem-fluss",
+          "points": [
+            [
+              -6771,
+              -13199
+            ],
+            [
+              -6634,
+              -13056
+            ],
+            [
+              -6537,
+              -12954
+            ],
+            [
+              -6435,
+              -12849
+            ],
+            [
+              -6351,
+              -12752
+            ],
+            [
+              -6258,
+              -12654
+            ]
+          ],
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "at": "auf-dem-fluss +1",
+          "seconds": 13,
+          "points": [
+            [
+              -6754,
+              -13210
+            ],
+            [
+              -6617,
+              -13066
+            ],
+            [
+              -6519,
+              -12965
+            ],
+            [
+              -6416,
+              -12861
+            ],
+            [
+              -6332,
+              -12764
+            ],
+            [
+              -6240,
+              -12665
+            ]
+          ]
+        },
+        {
+          "at": "wer-da-uebersetzt",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "points": [
+            [
+              -6824,
+              -13167
+            ],
+            [
+              -6685,
+              -13025
+            ],
+            [
+              -6592,
+              -12921
+            ],
+            [
+              -6494,
+              -12814
+            ],
+            [
+              -6407,
+              -12718
+            ],
+            [
+              -6312,
+              -12621
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -6707,
+              -13238
+            ],
+            [
+              -6572,
+              -13094
+            ],
+            [
+              -6470,
+              -12995
+            ],
+            [
+              -6364,
+              -12892
+            ],
+            [
+              -6282,
+              -12794
+            ],
+            [
+              -6192,
+              -12694
+            ]
+          ],
+          "at": "ueberfahrt +3.4",
+          "seconds": 20
+        },
+        {
+          "at": "geschrei.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "pferde",
+      "element": "horse",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "note": "Horses swimming behind the sterns, led by ropes.",
+      "keys": [
+        {
+          "at": "auf-dem-fluss",
+          "points": [
+            [
+              -6752,
+              -13139
+            ],
+            [
+              -6622,
+              -12986
+            ],
+            [
+              -6465,
+              -12831
+            ],
+            [
+              -6333,
+              -12692
+            ]
+          ],
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "at": "auf-dem-fluss +1",
+          "seconds": 13,
+          "points": [
+            [
+              -6735,
+              -13149
+            ],
+            [
+              -6604,
+              -12997
+            ],
+            [
+              -6445,
+              -12844
+            ],
+            [
+              -6317,
+              -12701
+            ]
+          ]
+        },
+        {
+          "at": "wer-da-uebersetzt",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "points": [
+            [
+              -6803,
+              -13108
+            ],
+            [
+              -6678,
+              -12952
+            ],
+            [
+              -6527,
+              -12794
+            ],
+            [
+              -6381,
+              -12663
+            ]
+          ],
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "points": [
+            [
+              -6689,
+              -13177
+            ],
+            [
+              -6554,
+              -13027
+            ],
+            [
+              -6390,
+              -12877
+            ],
+            [
+              -6274,
+              -12727
+            ]
+          ],
+          "at": "ueberfahrt +3.6",
+          "seconds": 20
+        },
+        {
+          "at": "geschrei.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "gallier",
+      "element": "counter.foot",
+      "side": "gauls",
+      "for": "volcae",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "gauls-caught-from-behind"
+      ],
+      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank.",
+      "keys": [
+        {
+          "at": "auf-dem-fluss",
+          "points": [
+            [
+              -6371,
+              -13215
+            ],
+            [
+              -6165,
+              -13012
+            ],
+            [
+              -5963,
+              -12754
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "auf-dem-fluss +1",
+          "seconds": 13,
+          "points": [
+            [
+              -6421,
+              -13185
+            ],
+            [
+              -6215,
+              -12982
+            ],
+            [
+              -6013,
+              -12724
+            ]
+          ]
+        },
+        {
+          "at": "wer-da-uebersetzt",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "ueberfahrt +2.5",
+          "alpha": 1,
+          "points": [
+            [
+              -5925,
+              -13485
+            ],
+            [
+              -5719,
+              -13282
+            ],
+            [
+              -5517,
+              -13024
+            ]
+          ]
+        },
+        {
+          "at": "geschrei +1",
+          "seconds": 10,
+          "points": [
+            [
+              -6421,
+              -13185
+            ],
+            [
+              -6215,
+              -12982
+            ],
+            [
+              -6013,
+              -12724
+            ]
+          ]
+        },
+        {
+          "at": "geschrei.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "floesse",
+      "element": "raft",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "note": "The earth-covered rafts: four drawn, one under each elephant drawn.",
+      "keys": [
+        {
+          "at": "die-floesse",
+          "points": [
+            [
+              -6494,
+              -12800
+            ],
+            [
+              -6578,
+              -12900
+            ],
+            [
+              -6694,
+              -13000
+            ],
+            [
+              -6794,
+              -13100
+            ]
+          ],
+          "alpha": 0,
+          "facing": 110
+        },
+        {
+          "at": "die-floesse +1",
+          "seconds": 1,
+          "alpha": 1
+        },
+        {
+          "at": "die-floesse +12",
+          "seconds": 14,
+          "points": [
+            [
+              -6395,
+              -12800
+            ],
+            [
+              -6485,
+              -12900
+            ],
+            [
+              -6595,
+              -13000
+            ],
+            [
+              -6695,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "im-wasser +1",
+          "seconds": 3,
+          "points": [
+            [
+              -6395,
+              -12800
+            ],
+            [
+              -6510,
+              -12935
+            ],
+            [
+              -6595,
+              -13000
+            ],
+            [
+              -6720,
+              -13135
+            ]
+          ]
+        },
+        {
+          "at": "zwei-versionen +2",
+          "seconds": 12,
+          "points": [
+            [
+              -6296,
+              -12800
+            ],
+            [
+              -6392,
+              -12900
+            ],
+            [
+              -6496,
+              -13000
+            ],
+            [
+              -6596,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "noch-eine-geschichte +2",
+          "seconds": 2,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "schlepper",
+      "element": "boat",
+      "side": "carthage",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "note": "The boats that tow the rafts across: two.",
+      "keys": [
+        {
+          "at": "die-floesse",
+          "points": [
+            [
+              -6471,
+              -12850
+            ],
+            [
+              -6678,
+              -13050
+            ]
+          ],
+          "alpha": 0,
+          "facing": 110
+        },
+        {
+          "at": "die-floesse +1",
+          "seconds": 1,
+          "alpha": 1
+        },
+        {
+          "at": "die-floesse +12",
+          "seconds": 14,
+          "points": [
+            [
+              -6378,
+              -12850
+            ],
+            [
+              -6591,
+              -13050
+            ]
+          ]
+        },
+        {
+          "at": "zwei-versionen +2",
+          "seconds": 12,
+          "points": [
+            [
+              -6301,
+              -12850
+            ],
+            [
+              -6519,
+              -13050
+            ]
+          ]
+        },
+        {
+          "at": "noch-eine-geschichte +2",
+          "seconds": 2,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "elefanten",
+      "element": "elephant",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth",
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ],
+      "note": "Four elephants drawn for thirty-seven; the first to go on are the females (Livy).",
+      "afloat": [
+        {
+          "from": "die-floesse +6",
+          "to": "zwei-versionen +16.5",
+          "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy: facts elephants-overboard-polybius, elephants-overboard-livy)."
+        }
+      ],
+      "keys": [
+        {
+          "at": "die-floesse",
+          "points": [
+            [
+              -6670,
+              -12800
+            ],
+            [
+              -6750,
+              -12900
+            ],
+            [
+              -6870,
+              -13000
+            ],
+            [
+              -6970,
+              -13100
+            ]
+          ],
+          "alpha": 0,
+          "facing": 110
+        },
+        {
+          "at": "die-floesse +0.5",
+          "seconds": 1,
+          "alpha": 1
+        },
+        {
+          "at": "die-floesse +6",
+          "seconds": 5,
+          "points": [
+            [
+              -6494,
+              -12800
+            ],
+            [
+              -6578,
+              -12900
+            ],
+            [
+              -6694,
+              -13000
+            ],
+            [
+              -6794,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "die-floesse +12",
+          "seconds": 14,
+          "points": [
+            [
+              -6395,
+              -12800
+            ],
+            [
+              -6485,
+              -12900
+            ],
+            [
+              -6595,
+              -13000
+            ],
+            [
+              -6695,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "im-wasser +1",
+          "seconds": 3,
+          "points": [
+            [
+              -6395,
+              -12800
+            ],
+            [
+              -6510,
+              -12935
+            ],
+            [
+              -6595,
+              -13000
+            ],
+            [
+              -6720,
+              -13135
+            ]
+          ]
+        },
+        {
+          "at": "zwei-versionen +2",
+          "seconds": 12,
+          "points": [
+            [
+              -6296,
+              -12800
+            ],
+            [
+              -6392,
+              -12900
+            ],
+            [
+              -6496,
+              -13000
+            ],
+            [
+              -6596,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "zwei-versionen +14",
+          "seconds": 4.5,
+          "points": [
+            [
+              -6120,
+              -12800
+            ],
+            [
+              -6220,
+              -12900
+            ],
+            [
+              -6320,
+              -13000
+            ],
+            [
+              -6420,
+              -13100
+            ]
+          ]
+        },
+        {
+          "at": "elefanten-drueben +3",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "smoke": [],
+  "texts": [
+    {
+      "text": "Livius: ein Floß, 200 Fuß lang, 50 breit",
+      "kind": "caption",
+      "from": "die-floesse +6",
+      "to": "die-floesse.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "text": "Polybius · Livius",
+      "kind": "caption",
+      "from": "zwei-versionen +1",
+      "to": "zwei-versionen.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ]
+    },
+    {
+      "text": "Livius: noch eine Geschichte · er glaubt den Flößen",
+      "kind": "caption",
+      "from": "noch-eine-geschichte +1",
+      "to": "noch-eine-geschichte.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "livy-two-elephant-stories"
+      ]
+    }
+  ],
+  "on_screen": [
+    {
+      "from": "auf-dem-fluss",
+      "to": "wer-da-uebersetzt",
+      "why": "The cold open: close on the river in the middle of the crossing, before the episode goes back to tell how it came to this."
+    },
+    {
+      "from": "ueberfahrt +2.5",
+      "to": "geschrei.end",
+      "why": "The crossing close up, on the 20 m stage with the river's real banks, through the shouting (geschrei): the Rhône scene pushes in for 2.5 s, then cuts here, and takes over again at von-hinten."
+    },
+    {
+      "from": "die-floesse",
+      "to": "elefanten-drueben +3",
+      "why": "The elephants on their rafts, close up on the river's real banks."
+    }
+  ]
+}
