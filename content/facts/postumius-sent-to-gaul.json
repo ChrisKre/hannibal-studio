@@ -1,0 +1,16 @@
+{
+  "claim": "The Senate sent the praetor Lucius Postumius into Gaul, to make a diversion there and induce the Celts who were with Hannibal to return home",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-106",
+      "words": "The Senate also sent the Praetor Lucius Postumius into Gaul, to affect a diversion there, and induce the Celts who were with Hannibal to return home"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome hoped a diversion in Gaul would draw Hannibal's Celts back home",
+  "status": "compared",
+  "compared": {
+    "hash": "10903daeee15df2aca31ddbbdafd1fcb224a58cce4eff72ea28bedcdc586ee7f"
+  }
+}

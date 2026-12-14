@@ -1,0 +1,8 @@
+{
+  "fact": "livy-levy-numbers-vary",
+  "hash": "1ddfd5ba4bc3b471dcb83e5db72468251e0e515bf2d9136f329951559e9af9b6",
+  "verdict": "supported",
+  "reason": "Latin 22.36 [1]-[2]: the authors differ so much that Livy 'vix quicquam satis certum adfirmare ausus sim'; some give ten thousand new soldiers, others four new legions, making eight.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

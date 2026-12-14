@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says a disorderly fight broke out while checking the plundering parties, in which about 1,700 of the enemy and no more than 100 Romans and allies were killed, and that Paulus, in command that day, stopped the pursuit for fear of an ambush while Varro protested",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-41",
+      "words": "in checking the plundering parties a battle having taken place, of a tumultuary kind"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "As many as one thousand seven hundred of them were slain, but not more than one hundred of the Romans and allies"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "The consul Paulus, however, who was in command on that day, (for they held the command on alternate days,) apprehending an ambuscade, restrained the victorious troops in their headstrong pursuit"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "while Varro indignantly vociferated"
+    },
+    {
+      "source": "livy-latin-22-41",
+      "words": "ad mille et septingenti caesi, non plus centum Romanorum sociorumque occisis"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy the cautious consul holds back a winning army",
+  "status": "compared",
+  "disputed_by": [
+    "skirmish-on-the-march"
+  ],
+  "compared": {
+    "hash": "4892009c550064b4d2f060436f3f1e39e2c13338d091e3b2e017a5f85e5a197b"
+  }
+}

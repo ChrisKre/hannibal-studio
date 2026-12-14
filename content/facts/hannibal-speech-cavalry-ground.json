@@ -1,0 +1,24 @@
+{
+  "claim": "Hannibal assembled his soldiers and asked what better fortune they could have asked of the gods than to fight on such ground with their great superiority in cavalry, told them that if they won all Italy would be in their power, and then camped on the same bank of the river as the larger Roman camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-111",
+      "words": "What better fortune they could have asked from the gods, if they had had the choice, than to fight in such ground as they saw there, with the vast superiority of cavalry on their side"
+    },
+    {
+      "source": "polybius-shuckburgh-3-111",
+      "words": "if you win it, all Italy will at once be in your power"
+    },
+    {
+      "source": "polybius-shuckburgh-3-111",
+      "words": "he at once formed a camp on the same bank of the river as that on which was the larger camp of the Romans"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal tells his men the ground before them is a gift of the gods",
+  "status": "compared",
+  "compared": {
+    "hash": "2096721b7ef18a47028f5abbe1f5350a0b8221e0a6dc42d4bea32cdaf5a6bfd6"
+  }
+}

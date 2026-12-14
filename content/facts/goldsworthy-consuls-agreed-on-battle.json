@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy holds that the Senate's plans for 216 show it expected a direct confrontation with Hannibal, and reads Polybius as saying that Varro and Paullus disagreed not over whether to fight a battle but over when and where",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: the quarrel between the consuls was over timing, not over fighting",
+  "status": "compared",
+  "compared": {
+    "hash": "4791a4ec15ecfd4bc65ed4e2a8232c5355e4e5439a31b88a0bafcf9b942c8f7d"
+  }
+}

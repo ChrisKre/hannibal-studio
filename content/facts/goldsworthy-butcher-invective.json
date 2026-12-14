@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy calls the story that Varro's father was a butcher typical of the exaggerated invective of Roman political debate, not to be taken seriously, and notes that even by Livy's account Varro's career had not been a radical one",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p199"
+    }
+  ],
+  "hook": "Goldsworthy reads the butcher's son as political mud-slinging",
+  "status": "compared",
+  "disputed_by": [
+    "livy-varro-butcher-son"
+  ],
+  "compared": {
+    "hash": "eab9324c0e5ab49e8fc946a534bf96f40af2a59cf9dcd6b0fdfecc5766f7fc08"
+  }
+}

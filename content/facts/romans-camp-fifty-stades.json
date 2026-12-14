@@ -1,0 +1,24 @@
+{
+  "claim": "The consuls broke camp the next morning, and on the second day came within sight of the enemy and camped about fifty stades from them",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "Next morning the two Consuls broke up their camp, and advanced to where they heard that the enemy were entrenched"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "On the second day they arrived within sight of them, and pitched their camp at about fifty stades’ distance"
+    },
+    {
+      "source": "polybius-greek-3-110",
+      "words": "περὶ πεντήκοντα σταδίους"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The two armies first see each other",
+  "status": "compared",
+  "compared": {
+    "hash": "e7582f8a14ee1e89453bd0a1543b78409817affe74afedb97e3afd651dec136a"
+  }
+}

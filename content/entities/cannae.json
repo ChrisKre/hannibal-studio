@@ -1,4 +1,7 @@
 {
   "kind": "place",
-  "name": "Cannae"
+  "name": "Cannae",
+  "facts": [
+    "goldsworthy-schlieffen"
+  ]
 }

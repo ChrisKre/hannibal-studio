@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-armies-216",
+  "hash": "2c333b998efec3702025da72d6624e9e3762f0b47cc3d05bcb5f7ae9549a9fde",
+  "verdict": "supported",
+  "reason": "Goldsworthy p200 gives the Roman army as about 80,000 foot and 6,000 horse, against Hannibal's 40,000 foot and 10,000 horse. The hook's comparison follows from these numbers.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

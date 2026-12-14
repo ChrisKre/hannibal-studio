@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy tells the story that when an officer named Gisgo remarked on the Romans' superior numbers, Hannibal quipped that there might be a lot of Romans over there but not one called Gisgo, and his staff burst out laughing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A story is told that Hannibal joked about the size of the Roman army before the battle",
+  "status": "compared",
+  "compared": {
+    "hash": "702110011f97c1c56ac0be4d15f967381048e659b1095d968aa60b649e484d5f"
+  }
+}

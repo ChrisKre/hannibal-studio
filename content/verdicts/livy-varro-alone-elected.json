@@ -1,0 +1,8 @@
+{
+  "fact": "livy-varro-alone-elected",
+  "hash": "ac6aa79f7a96569bd381efdf5f8490995243288084cd7deae2545c9e957c9f63",
+  "verdict": "supported",
+  "reason": "22.35 [2]-[3]: Terentius alone is created consul so that he would manage his colleague's election, and the nobles prevail on a long-refusing Aemilius Paulus, 'strongly opposed to the people'. The hook matches [4].",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

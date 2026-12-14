@@ -1,0 +1,32 @@
+{
+  "claim": "Aemilius, seeing the ground flat and bare, said they must not fight there against an enemy superior in cavalry; Terentius disagreed, and the next day, his turn of command under the custom that consuls command on alternate days, he advanced towards the enemy despite his colleague's protests",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "when Aemilius observed that the ground was flat and bare for some distance round, he said that they must not engage there with an enemy superior to them in cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "But Gaius Terentius being, from inexperience, of a contrary opinion"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "It is the custom, when the two Consuls are present, that they should take the chief command on alternate days"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "the next day happening to be the turn of Terentius, he ordered an advance with a view of approaching the enemy, in spite of the protests and active opposition of his colleague"
+    },
+    {
+      "source": "polybius-greek-3-110",
+      "words": "παρὰ μίαν ἐκ τῶν ἐθισμῶν μεταλαμβάνειν τὴν ἀρχὴν τοὺς ὑπάτους"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius puts the disagreement down to Terentius' inexperience",
+  "status": "compared",
+  "compared": {
+    "hash": "43b7f58bf2d4fd189774d89babbf1287655ab369784763f72fff6a56ed713df9"
+  }
+}

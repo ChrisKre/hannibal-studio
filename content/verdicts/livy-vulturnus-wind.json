@@ -1,0 +1,8 @@
+{
+  "fact": "livy-vulturnus-wind",
+  "hash": "78cc04b6d994b30850900a7bf4a7fe691bd56cb0900dd471dd286178560c4b08",
+  "verdict": "supported",
+  "reason": "Latin 22.43 [10]-[11] puts the camp near Cannae 'aversa a Volturno vento', a wind that carries clouds of dust over the parched plains, so the enemy would fight blinded by dust.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

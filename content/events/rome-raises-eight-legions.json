@@ -1,0 +1,29 @@
+{
+  "title": "Rome raises eight legions and orders a battle",
+  "facts": [
+    "eight-legions-never-before",
+    "senate-orders-battle",
+    "livy-levy-numbers-vary",
+    "goldsworthy-eight-legions-trusted",
+    "goldsworthy-armies-216",
+    "goldsworthy-consuls-agreed-on-battle"
+  ],
+  "who": [
+    "romans",
+    "aemilius-paullus",
+    "terentius-varro"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "varro-and-paullus-elected"
+  ],
+  "topics": [
+    "numbers"
+  ]
+}

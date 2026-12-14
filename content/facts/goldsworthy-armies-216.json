@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy reckons that around 80,000 Roman infantry and 6,000 cavalry faced Hannibal's 40,000 foot and 10,000 horse in 216",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "By Goldsworthy's numbers Rome had twice Hannibal's infantry, Hannibal more cavalry",
+  "status": "compared",
+  "compared": {
+    "hash": "3a0971d970ef67278acd62beafa6e897925c290aa299c9123ad46763379afc23"
+  }
+}

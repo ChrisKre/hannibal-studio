@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy notes that the unprecedented size of the army has sometimes been doubted, but holds that Polybius clearly believed the two consuls' united army had eight legions and that there is no good reason to doubt him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p198"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy sides with Polybius on the size of Rome's army",
+  "status": "compared",
+  "disputed_by": [
+    "livy-levy-numbers-vary"
+  ],
+  "compared": {
+    "hash": "ff3a3866d73961c701e1a4f5d9d5c58cf1afb98b66bcbcd19c4adc5284f51056"
+  }
+}

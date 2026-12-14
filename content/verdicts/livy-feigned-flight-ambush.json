@@ -1,0 +1,8 @@
+{
+  "fact": "livy-feigned-flight-ambush",
+  "hash": "5fb6688f70ece916972ade4bf5908b064781069bb0731386925ad32ca3d459ce",
+  "verdict": "supported",
+  "reason": "Livy 22.41 [6]-[9] has the night departure with the camp left full of goods, troops hidden beyond the adjoining hills to catch the plunderers, and fires left burning. 22.42 [8]-[12] has the unfavourable auspices of the chickens and the two escaped slaves who report the ambush.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

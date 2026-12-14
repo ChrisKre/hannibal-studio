@@ -1,0 +1,20 @@
+{
+  "title": "Aemilius joins the army and tells it why it will win",
+  "facts": [
+    "aemilius-speech-reasons"
+  ],
+  "who": [
+    "aemilius-paullus"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-raises-eight-legions",
+    "cannae-seized"
+  ]
+}

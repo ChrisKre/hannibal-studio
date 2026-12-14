@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy suggests that Livy's picture of Hannibal's desperation, with the Spanish mercenaries contemplating desertion and Hannibal considering a run for Gaul, may be another attempt to emphasise the wisdom of Fabius' strategy, though he holds that both sides needed a battle soon",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy doubts that Hannibal was as desperate as Livy says",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-short-of-corn"
+  ],
+  "compared": {
+    "hash": "25702c9a4d6b9bc876146cd3ab5f1742dab4e08762e873fe52f73c238cffbd95"
+  }
+}

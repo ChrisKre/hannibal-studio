@@ -1,0 +1,28 @@
+{
+  "claim": "The Romans elected Lucius Aemilius and Gaius Terentius consuls; the dictators then laid down their office, and the previous year's consuls, Gnaeus Servilius and Marcus Regulus, were given proconsular authority and the command at the seat of war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-106",
+      "words": "the Romans elected Lucius Aemilius and Gaius Terentius"
+    },
+    {
+      "source": "polybius-shuckburgh-3-106",
+      "words": "On their appointment the Dictators laid down their offices"
+    },
+    {
+      "source": "polybius-shuckburgh-3-106",
+      "words": "the Consuls of the previous year, Gnaeus Servilius and Marcus Regulus"
+    },
+    {
+      "source": "polybius-shuckburgh-3-106",
+      "words": "were invested with pro-consular authority by Aemilius; and, taking the command at the seat of war"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome's new consuls take office, and the old ones stay at the front",
+  "status": "compared",
+  "compared": {
+    "hash": "d0103867a6b4f92ec1cd501e9170845a7d8ad9c06d60fac5e8f5b935d33e165b"
+  }
+}

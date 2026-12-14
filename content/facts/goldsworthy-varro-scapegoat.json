@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy argues that Paullus, grandfather of Scipio Aemilianus, is treated very favourably by Polybius and later historians, and that his colleague Varro, who survived the battle but was a new man, was made a convenient scapegoat",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p199"
+    }
+  ],
+  "hook": "Goldsworthy warns that the blame for Cannae was shaped by a powerful family",
+  "status": "compared",
+  "compared": {
+    "hash": "d1dd5c3b7367e04ca4c47204c188c912c48768df6bf40298b34747173f105df6"
+  }
+}

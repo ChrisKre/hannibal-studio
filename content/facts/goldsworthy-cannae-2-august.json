@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy dates the battle of Cannae to 2 August 216, and Hannibal's deployment on the plain the day before to 1 August",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p197"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy gives the day: 2 August 216 BC",
+  "status": "compared",
+  "compared": {
+    "hash": "6424f367ce6521f9e3877bd334cda6ab21839f387be5cfbef6f6c0ba8744624b"
+  }
+}

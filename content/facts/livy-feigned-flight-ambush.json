@@ -1,0 +1,36 @@
+{
+  "claim": "Livy says Hannibal left his camp by night with fires burning and his goods left behind, hiding his troops beyond the nearby hills to catch the Romans plundering it; the Romans were held back by unfavourable auspices and by two escaped slaves who reported the ambush",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-41",
+      "words": "on the following night he led his troops away with nothing but their arms, leaving the camp filled with all their effects, both public and private"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "His infantry drawn up he conceals on the left, on the opposite side of the adjoining hills"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "Numerous fires were left in the camp"
+    },
+    {
+      "source": "livy-spillan-22-42",
+      "words": "the chickens had not encouraged by their auspices"
+    },
+    {
+      "source": "livy-spillan-22-42",
+      "words": "two slaves"
+    },
+    {
+      "source": "livy-spillan-22-42",
+      "words": "inform them that the whole army of Hannibal was lying in ambush on the other side of the adjoining mountains"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy the sacred chickens and two escaped slaves save the Roman army from a trap",
+  "status": "compared",
+  "compared": {
+    "hash": "46aa4a4cfe3b4b672119ea6c65fcc62336be54e15c580a21e1d9d83564a870f9"
+  }
+}

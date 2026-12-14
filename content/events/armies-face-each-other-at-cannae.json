@@ -1,0 +1,33 @@
+{
+  "title": "Two Roman camps on the Aufidus; Hannibal offers battle",
+  "facts": [
+    "two-camps-on-the-aufidus",
+    "hannibal-speech-cavalry-ground",
+    "numidians-harass-water-parties",
+    "livy-vulturnus-wind",
+    "goldsworthy-gisgo-quip"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro",
+    "hannibal",
+    "numidian-cavalry"
+  ],
+  "where": {
+    "place": "cannae",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "romans-advance-on-cannae"
+  ],
+  "before": [
+    "cannae-battle"
+  ]
+}

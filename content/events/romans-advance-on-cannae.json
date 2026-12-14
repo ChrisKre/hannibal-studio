@@ -1,0 +1,26 @@
+{
+  "title": "The consuls close in; Terentius forces the advance",
+  "facts": [
+    "romans-camp-fifty-stades",
+    "aemilius-against-flat-ground",
+    "skirmish-on-the-march",
+    "livy-skirmish-1700-dead",
+    "goldsworthy-hard-to-withdraw",
+    "goldsworthy-consuls-arrive-late"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aemilius-addresses-the-army"
+  ]
+}

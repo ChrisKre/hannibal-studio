@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that Terentius alone was elected consul, so that the election of his colleague would be in his own management, and that the nobles then persuaded Aemilius Paulus, strongly opposed to the people, to stand after he had long refused",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-35",
+      "words": "Terentius alone was created consul, that the comitia for choosing his colleague might be in his own management"
+    },
+    {
+      "source": "livy-spillan-22-35",
+      "words": "though he strenuously refused for a long time, prevail upon Aemilius Paulus, who was strongly opposed to the people, to become a candidate"
+    },
+    {
+      "source": "livy-spillan-22-35",
+      "words": "he is given to the consul rather as a match to oppose him than as a colleague"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy Paulus is given to Varro rather as a match to oppose him than as a colleague",
+  "status": "compared",
+  "compared": {
+    "hash": "0c1973422daa7e4c5be20d2486639a82a64c0b0f6d25a29a05bdf07634e5608f"
+  }
+}

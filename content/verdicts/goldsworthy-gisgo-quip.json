@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-gisgo-quip",
+  "hash": "90bbcf56a838032229751d3edb0b08c0a5a33e6e4ff56b2b2c992289193d20d2",
+  "verdict": "partly",
+  "reason": "The claim matches p203, which gives the Gisgo story as something that is 'said' to have happened. The hook states the joke as plain fact and drops that hedging.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

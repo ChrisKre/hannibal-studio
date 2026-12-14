@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Hannibal pitched his camp near Cannae with its back to the Vulturnus wind, which carries clouds of dust over the parched plains, so that in battle the Romans would face the blown dust",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-43",
+      "words": "castra posuerat aversa a Volturno vento, qui campis torridis siccitate nubes pulveris vehit"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "Hannibal had pitched his camp near that village, with his back to the wind Vulturnus"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "would combat with an enemy blinded with the thickly blown dust"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy the wind would blow dust into the Romans' eyes",
+  "status": "compared",
+  "compared": {
+    "hash": "6399d9eee51741e305a61c151c652ff2ba09964fb713100b2f0f67d43aad0faa"
+  }
+}

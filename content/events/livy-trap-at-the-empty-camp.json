@@ -1,0 +1,27 @@
+{
+  "title": "Hunger in Hannibal's camp and the trap of the empty camp (Livy)",
+  "facts": [
+    "livy-hannibal-short-of-corn",
+    "goldsworthy-desertion-doubt",
+    "livy-feigned-flight-ambush"
+  ],
+  "who": [
+    "hannibal",
+    "aemilius-paullus",
+    "terentius-varro",
+    "iberians"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-raises-eight-legions"
+  ],
+  "before": [
+    "armies-face-each-other-at-cannae"
+  ]
+}

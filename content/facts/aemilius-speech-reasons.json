@@ -1,0 +1,36 @@
+{
+  "claim": "Aemilius told the soldiers that earlier defeats came from raw levies who had never seen the enemy, whereas now both consuls were with the army, the men had fought the enemy almost daily, and they were nearly double the enemy in number",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-108",
+      "words": "the combatants on the contrary had been raw levies, entirely unexperienced in danger"
+    },
+    {
+      "source": "polybius-shuckburgh-3-108",
+      "words": "engaged in a pitched battle with an enemy that they had never once set eyes on"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "both Consuls were with the army"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "had been engaged in almost daily fights with them for the last two years"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "nearly double of the enemy in number"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "your country is not risking a certain number of legions, but her bare existence"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius has him say that Rome is risking not some legions but her bare existence",
+  "status": "compared",
+  "compared": {
+    "hash": "5f782a5e1f3428b15279c22cde1233dd4df148366b29ff99994edd3fed7cfdca"
+  }
+}

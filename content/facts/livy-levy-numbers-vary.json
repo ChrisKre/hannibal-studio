@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says his authors differ so much on how many troops were added that he scarcely dares assert anything: some say ten thousand new soldiers were levied as a reinforcement, others four new legions, so that eight legions were in service",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-22-36",
+      "words": "variant auctores ut vix quicquam satis certum adfirmare ausus sim"
+    },
+    {
+      "source": "livy-latin-22-36",
+      "words": "decem milia novorum militum alii scripta in supplementum tradunt, alii novas quattuor legiones, ut octo legionibus rem gererent"
+    },
+    {
+      "source": "livy-spillan-22-36",
+      "words": "Some state, that ten thousand soldiers were levied as a reinforcement; others, four fresh legions, that there might be eight legions in service"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Livy admits his sources disagree on how big the new army was",
+  "status": "compared",
+  "disputed_by": [
+    "eight-legions-never-before",
+    "goldsworthy-eight-legions-trusted"
+  ],
+  "compared": {
+    "hash": "99f0e273a3af12747d767627db1c1ad36c8eb7cbcf094fbdd69be743c717a269"
+  }
+}

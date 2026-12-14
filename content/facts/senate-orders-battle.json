@@ -1,0 +1,20 @@
+{
+  "claim": "The Senate resolved that the enemy should be given battle, told Gnaeus Servilius to wait, sent the consuls to the seat of war, and instructed Aemilius to seek a favourable opportunity for a decisive battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "The Senate passed a resolution that they should give the enemy battle: they, however, bade Gnaeus Servilius wait, and despatched the Consuls to the seat of war"
+    },
+    {
+      "source": "polybius-shuckburgh-3-108",
+      "words": "with instructions to seek a favourable opportunity to fight a decisive battle"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Polybius the order to fight comes from the Senate itself",
+  "status": "compared",
+  "compared": {
+    "hash": "f08a742dd2dbb0e4b86315a3c9e1b25896b317ca7be10b0adecc5acb2e22bdd9"
+  }
+}

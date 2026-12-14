@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy prefers Polybius, who implies the new consuls joined the army only after Hannibal had taken Cannae, less than a week before the battle, to Livy, who has them arrive before Hannibal left Gerunium, partly because so large an army could hardly have been fed for long",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p201"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "By Goldsworthy's reading, Rome's great army was together for less than a week before the battle",
+  "status": "compared",
+  "compared": {
+    "hash": "db3af4739d4199da42f04d353ab3c50e2de217936bf0b2799a30a49bc002d446"
+  }
+}

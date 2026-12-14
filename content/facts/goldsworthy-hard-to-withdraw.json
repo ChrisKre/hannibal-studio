@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy suggests Polybius may have been shifting the blame for the defeat onto Varro, but holds that withdrawing in the face of the enemy was genuinely difficult, and that feeding so many men pressed the Romans to seek an early battle",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p202"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: once the armies were this close, Rome could hardly back away",
+  "status": "compared",
+  "compared": {
+    "hash": "75fd0588bf492692762afa5a1874f650be156dac8e1bd053bca0d2a94a82e5e1"
+  }
+}

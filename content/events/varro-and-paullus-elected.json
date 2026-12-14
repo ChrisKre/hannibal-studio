@@ -1,0 +1,22 @@
+{
+  "title": "Aemilius Paullus and Terentius Varro elected consuls",
+  "facts": [
+    "consuls-elected-aemilius-terentius",
+    "livy-varro-alone-elected"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro",
+    "gnaeus-servilius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-trapped"
+  ]
+}

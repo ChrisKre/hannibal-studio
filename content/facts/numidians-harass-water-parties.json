@@ -1,0 +1,36 @@
+{
+  "claim": "After a day of preparation Hannibal drew up his army along the river, but Aemilius kept to his camps; Hannibal then sent his Numidian horse against the water parties from the smaller Roman camp, which inflamed Terentius and made the soldiers impatient for battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "Next day he gave orders that all should employ themselves in making preparations"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "On the day after that he drew out his men along the bank of the river"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "kept quiet in his camps, strengthening both with extra guards"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "sent out his Numidian horse to attack the enemy’s water parties from the lesser camp"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "Gaius Terentius became more than ever inflamed with the desire of fighting, and the soldiers were eager for a battle, and chafed at the delay"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "there is nothing more intolerable to mankind than suspense"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius: there is nothing more intolerable to mankind than suspense",
+  "status": "compared",
+  "compared": {
+    "hash": "0ebb50678cef0cc5cbd5e8ce89c6c562114c2a39006a4a291443e2f5052ec482"
+  }
+}

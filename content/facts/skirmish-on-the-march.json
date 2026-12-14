@@ -1,0 +1,31 @@
+{
+  "claim": "Hannibal's light troops and cavalry charged the Romans on the march and threw them into confusion, but the Romans, putting heavy infantry in front and then sending forward light troops and cavalry, got the better of the fight until nightfall ended it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "Hannibal set his light-armed troops and cavalry in motion to meet him, and charging the Romans while they were still marching, took them by surprise and caused a great confusion in their ranks"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "The Romans repulsed the first charge by putting some of their heavy-armed in front"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "sending forward their light-armed and cavalry, began to get the best of the fight all along the line"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "Nightfall for the present put an end to a struggle which had not at all answered to the hopes of the Carthaginians"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The first clash before Cannae goes Rome's way",
+  "status": "compared",
+  "disputed_by": [
+    "livy-skirmish-1700-dead"
+  ],
+  "compared": {
+    "hash": "e7f742f7f1ece4a6e843d9875e3a9eebb32781a88c778111e68130f721e33dac"
+  }
+}

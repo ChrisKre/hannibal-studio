@@ -1,0 +1,19 @@
+{
+  "title": "Rome sends Postumius to Gaul to draw the Celts home",
+  "facts": [
+    "postumius-sent-to-gaul"
+  ],
+  "who": [
+    "lucius-postumius"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "varro-and-paullus-elected"
+  ]
+}

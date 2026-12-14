@@ -1,0 +1,23 @@
+{
+  "claim": "The Senate decided to bring eight legions into the field, which had never been done at Rome before, each legion of five thousand men besides the allies",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "The Senate determined to bring eight legions into the field, which had never been done at Rome before, each legion consisting of five thousand men besides allies"
+    },
+    {
+      "source": "polybius-greek-3-107",
+      "words": "ὃ πρότερον οὐδέποτʼ ἐγεγόνει παρὰ Ῥωμαίοις"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius says most of Rome's wars were decided by one consul and two legions",
+  "status": "compared",
+  "disputed_by": [
+    "livy-levy-numbers-vary"
+  ],
+  "compared": {
+    "hash": "eca4896f957bb04e0aa4798ecc79dcd94fe087a93813570d5ed1387553917e49"
+  }
+}

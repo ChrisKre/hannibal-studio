@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal had scarcely ten days' corn left and the Spaniards would have deserted for want of food, and that Hannibal himself was said at times to have thought of fleeing into Gaul with his cavalry, leaving all his infantry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-40",
+      "words": "there scarcely remained corn enough for ten days, and the Spaniards would have passed over to the enemy, through want of food"
+    },
+    {
+      "source": "livy-latin-22-40",
+      "words": "ut vix decem dierum, quod compertum postea est, frumentum superesset"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "it is affirmed that Hannibal himself too sometimes entertained thoughts of flying into Gaul, so that, having left all his infantry, he might hurry away with his cavalry"
+    },
+    {
+      "source": "livy-latin-22-43",
+      "words": "de fuga in Galliam dicitur agitasse"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy, Hannibal's army was ten days from running out of corn",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-desertion-doubt"
+  ],
+  "compared": {
+    "hash": "348eacebeccd07bd2c29e51d585f651fec1e89bd365d1aef8ed1e03848c301ba"
+  }
+}

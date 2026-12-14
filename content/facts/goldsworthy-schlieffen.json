@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy writes that for the Romans Cannae became the yardstick by which other defeats were measured, that von Schlieffen was obsessed with it, and that Rommel wrote in his diary in 1941 that 'a new Cannae is being prepared'",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p197"
+    }
+  ],
+  "hook": "Von Schlieffen tried to achieve such a total victory in his war plan",
+  "status": "compared",
+  "compared": {
+    "hash": "5ca757ebaddeef8ac0c5749eb2550631af397ea98769aee60aa2661860b93e5c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy notes that it is uncertain which side of the Aufidus the battle was fought on, that the river's third-century course differed from today's and that some place the battle on the north bank, but follows what he calls the easier reading of the best sources: the south, or right, bank",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p201"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Even which bank of the river the battle was fought on is disputed",
+  "status": "compared",
+  "compared": {
+    "hash": "09f41bb92e651936d2ada34c445c729e2cae6ddf594053ff57b1f92c2530b719"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-short-of-corn",
+  "hash": "cd8e018e267953b1d04fd396f9ec4cbde6b17a1225e3e96a153266929a04b093",
+  "verdict": "supported",
+  "reason": "Latin 22.40 [8] has 'vix decem dierum ... frumentum' and Spanish desertion for want of food. 22.43 [4] has 'interdum Hannibal de fuga in Galliam dicitur agitasse', leaving all the infantry to flee with the cavalry.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}
