@@ -1,0 +1,27 @@
+{
+  "title": "The consuls join the army facing Hannibal",
+  "facts": [
+    "aemilius-nearly-double",
+    "livy-atilius-sent-home",
+    "livy-two-camps-at-geronium",
+    "hannibal-ten-days-corn",
+    "goldsworthy-consuls-arrive-late",
+    "goldsworthy-regulus-survived"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro",
+    "gnaeus-servilius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "senate-orders-battle-216"
+  ]
+}

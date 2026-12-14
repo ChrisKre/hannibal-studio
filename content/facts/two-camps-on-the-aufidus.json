@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that next day Aemilius, unwilling to fight but unable to lead the army away, camped with two-thirds of it on the banks of the Aufidus and put the other third in a camp across the river, east of the ford, about ten stades off, to protect his foragers and threaten the enemy's",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "next day Aemilius, not thinking it right to engage, and yet being unable any longer to lead off his army, encamped with twothirds of it on the banks of the Aufidus"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "For the other third of his army he caused a camp to be made across the river, to the east of the ford, about ten stades from his own lines"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "might protect his own foraging parties, and threaten those of the enemy"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two Roman camps, one on each side of the river",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "120a3ccbc4c653926f11472e73864a8f7ce89f367b53a655f883687974199b77"
+  }
+}

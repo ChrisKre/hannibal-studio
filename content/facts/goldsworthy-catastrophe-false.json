@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that no one at the time could have guessed the outcome of Cannae, and that the sense of inevitable catastrophe in Livy's account of the preliminaries is utterly false",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p198"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: before Cannae, nobody could know how it would end",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8132fc0b6b34c2dc8640d82fb9945255be76fa9a15ad7cb05ef7d6baf1c6ae75"
+  }
+}

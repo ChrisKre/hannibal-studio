@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says von Schlieffen, who drew up the plan for the invasion of France in 1914, was obsessed with Cannae all his life and tried in his war plan to achieve just such a total victory",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p197"
+    }
+  ],
+  "when": "after the war",
+  "hook": "A German general of 1914 spent his life studying Cannae",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "90a2d65eb54bed86a7a66f0780d084cd96af02441f33d5aa86e434f03b3e9a8e"
+  }
+}

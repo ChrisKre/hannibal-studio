@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius says the consuls marched towards where they heard the enemy were encamped, came up with them on the second day and camped about fifty stades away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "advanced to where they heard that the enemy were entrenched"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "On the second day"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "pitched their camp at about fifty stades"
+    },
+    {
+      "source": "polybius-greek-3-110",
+      "words": "δευτεραῖοι"
+    },
+    {
+      "source": "polybius-greek-3-110",
+      "words": "περὶ πεντήκοντα σταδίους"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two days' march, and the Romans camp about fifty stades from Hannibal",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6d0679c9a03ecf8f5ded2a5944c3729b438bb607cc1edd8978c27dc7def0f3b4"
+  }
+}

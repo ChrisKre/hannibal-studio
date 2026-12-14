@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the nobles persuaded Aemilius Paulus, who long refused, to stand, and that he was given to Varro rather as a match to oppose him than as a colleague",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-35",
+      "words": "though he strenuously refused for a long time, prevail upon Aemilius Paulus"
+    },
+    {
+      "source": "livy-spillan-22-35",
+      "words": "he is given to the consul rather as a match to oppose him than as a colleague"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome sends two consuls who are rivals, not partners",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c93f25920db391bf27b7b660331a021501dafcc1d897b5500b5ae1aac0480eda"
+  }
+}

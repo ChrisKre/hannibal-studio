@@ -1,0 +1,23 @@
+{
+  "claim": "Livy reports that some authors say each legion was raised to five thousand foot and three hundred horse, with the allies giving twice the number of horse and an equal number of foot",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-spillan-22-36",
+      "words": "so that each might contain five thousand foot and three hundred horse; and that the allies furnished twice as many cavalry, and an equal number of infantry"
+    },
+    {
+      "source": "livy-latin-22-36",
+      "words": "socii duplicem numerum equitum darent"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In some of Livy's authors, the allies send twice as many horsemen as Rome",
+  "status": "compared",
+  "disputed_by": [
+    "allies-triple-horse"
+  ],
+  "compared": {
+    "hash": "eae977e5d5b2ab69c30bb8779a317ad01b951bf9bdf984512b872f3b2d98106d"
+  }
+}

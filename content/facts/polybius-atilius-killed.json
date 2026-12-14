@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says Marcus Atilius and Gnaeus Servilius, the consuls of the previous year, were killed at Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "among them Marcus Atilius and Gnaeus Servilius, the Consuls of the previous year"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two former consuls fall with the army",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-regulus-survived",
+    "livy-atilius-sent-home"
+  ],
+  "compared": {
+    "hash": "05642db42a0e3514a10b9c3aea447feecba1b89b9fa69cd896dd7dd4db28e53a"
+  }
+}

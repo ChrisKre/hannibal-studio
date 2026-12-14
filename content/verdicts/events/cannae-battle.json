@@ -1,8 +1,8 @@
 {
   "event": "cannae-battle",
-  "hash": "a6be2142d4d0bb1913cd4e9dd603ad1e31754ecca200c5ca294ecef189fbb9f4",
+  "hash": "7725a6991969bcd49768e4c0a03b017faa64ad3990049833b0a26f3b1c55e284",
   "verdict": "supported",
-  "reason": "Polybius 3.117 names it 'the battle of Cannae', and Livy 22.49 [13] (Latin) has fugitives fleeing 'in vicum ipsum Cannas'. Hannibal, Lucius Aemilius (Paulus) and the consul Gaius Terentius (3.116, 3.117; Livy's 'Consul alter' [14]) are all there; the cognomen 'Varro' is only a label. The July–August 216 BC date is marked guessed, and nothing in the passages contradicts it.",
+  "reason": "The place is stated: Polybius 3.117 says \"Such was the end of the battle of Cannae\", and Livy 22.49 [13] has survivors fleeing into the village of Cannae itself. The guessed span July to August 216 BC is consistent with Goldsworthy p197, which dates the battle to 2 August 216.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-14"
 }

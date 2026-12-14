@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Livy's report that Varro's father was said to be a butcher is typical of the exaggerated invective of Roman political debate and should not be taken seriously",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p199"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Was the consul a butcher's son? Goldsworthy calls it political mud-slinging",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3a551d2c2df68cbc3476d2dd73e8c4a28d863b2d8cf4d6aa96b55afd41761b63"
+  }
+}

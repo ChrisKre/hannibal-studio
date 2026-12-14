@@ -1,0 +1,21 @@
+{
+  "title": "A fight with Hannibal's foragers, in Livy",
+  "facts": [
+    "livy-skirmish-1700"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-join-the-army"
+  ]
+}

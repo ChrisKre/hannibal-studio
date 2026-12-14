@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Aemilius, seeing the ground flat and bare all round, would not fight there against an enemy stronger in cavalry, but Terentius, from inexperience, held the opposite view, and the consuls quarrelled",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "when Aemilius observed that the ground was flat and bare for some distance round, he said that they must not engage there with an enemy superior to them in cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "But Gaius Terentius being, from inexperience, of a contrary opinion, there was a dispute and misunderstanding between the leaders"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Open plain, enemy horse: Paullus sees the danger, Varro does not",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1c90c7ceb245532be29f82db222bcac5db8bb3849cbc8d9f3416f26220d9811e"
+  }
+}

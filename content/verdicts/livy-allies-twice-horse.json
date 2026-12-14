@@ -1,0 +1,9 @@
+{
+  "fact": "livy-allies-twice-horse",
+  "hash": "5e31ed66d02b0c91ffc064faddc06ff5141a4c691b4d4b442cf264d6c0e2bf67",
+  "verdict": "supported",
+  "reason": "Latin 22.36 [3]: 'ut quina milia peditum, treceni equites essent, socii duplicem numerum equitum darent, peditis aequarent, quidam auctores sunt'. That is, some authors give each legion five thousand foot and three hundred horse, and the allies twice the horse and equal foot.",
+  "by": "fact-verifier",
+  "date": "2026-12-14",
+  "doubted": true
+}

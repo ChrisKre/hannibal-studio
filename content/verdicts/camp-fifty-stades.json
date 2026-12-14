@@ -1,0 +1,9 @@
+{
+  "fact": "camp-fifty-stades",
+  "hash": "49a67f00cf8a250bc6a70eccc8135a9c420ffa8e4b3c3f3e22cee3f5f08c73ad",
+  "verdict": "supported",
+  "reason": "Greek 3.110 [1]: they led the army 'οὗ τοὺς πολεμίους ἤκουον στρατοπεδεύειν', and 'δευτεραῖοι' they camped 'περὶ πεντήκοντα σταδίους' from the enemy. The Greek does not name the consuls in [1], but [3]-[4] make the two consuls, Lucius and Gaius, the leaders of this army.",
+  "by": "fact-verifier",
+  "date": "2026-12-14",
+  "doubted": true
+}

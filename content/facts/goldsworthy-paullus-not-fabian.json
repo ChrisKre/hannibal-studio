@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy sees no good reason to accept Livy's picture of Aemilius Paullus as a follower of Fabius' strategy of avoiding battle, and says it is not even certain that Fabius himself still held to it in the spring of 216",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p199"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy doubts that Paullus was the cautious Fabian Livy makes him",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7c5a80397d17e97bd0ff2585eb335fe6e22d44f446bea2d662ddeb47f239aaab"
+  }
+}

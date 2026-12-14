@@ -1,0 +1,24 @@
+{
+  "title": "Rome raises eight legions",
+  "facts": [
+    "eight-legions",
+    "allies-triple-horse",
+    "livy-levy-uncertain",
+    "livy-allies-twice-horse",
+    "goldsworthy-eight-legions-trusted",
+    "goldsworthy-armies-216"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-elected-216"
+  ]
+}

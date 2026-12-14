@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that, as was discovered afterwards, Hannibal had scarcely corn for ten days left, and the Spaniards would have gone over to the enemy for want of food had that time run out",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-40",
+      "words": "as was afterwards discovered, there scarcely remained corn enough for ten days"
+    },
+    {
+      "source": "livy-spillan-22-40",
+      "words": "the Spaniards would have passed over to the enemy, through want of food, if the completion of that time had been awaited"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal was ten days from hunger, says Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b0c8677af121eedb62d592d5c68fc2ee5450b2b9f3da58ff7699e4a6359d6572"
+  }
+}

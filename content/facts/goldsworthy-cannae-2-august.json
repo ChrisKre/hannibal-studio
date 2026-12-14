@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy dates Hannibal's victory at Cannae, in the plain north of the small hilltop town of Cannae in southern Italy, to 2 August 216 BC",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p197"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy puts a day on the battle: 2 August 216 BC",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3da39a0ebb68d34f657e6dbb829b090e260b6c18845d55cfd5f929dbd0805537"
+  }
+}

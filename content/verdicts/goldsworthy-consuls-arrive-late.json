@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-consuls-arrive-late",
+  "hash": "f7dd09f178d03d3c38decbc0651e0b8e6949d409639a06cfd98f0d1b929659f4",
+  "verdict": "supported",
+  "reason": "P200 says the timing is uncertain and that Polybius implies the consuls came after Cannae was taken, less than a week before the battle. P201 says Livy has them arrive before Hannibal left Gerunium and that Polybius is probably to be preferred.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-two-camps-at-geronium",
+  "hash": "fb8dcd8dd4ca98605615a5a5146040945cbf6737c3277f7a0452f5caf3479f73",
+  "verdict": "supported",
+  "reason": "22.40 [5]: on arriving, with the old and new troops united, 'they formed two distinct camps, so that the new and smaller one might be the nearer to Hannibal'. 22.44 [1]: at Cannae 'they fortify two camps with nearly the same interval as before, at Geronium'.",
+  "by": "fact-verifier",
+  "date": "2026-12-14",
+  "doubted": true
+}

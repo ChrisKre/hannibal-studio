@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says the unprecedented size of the Roman army of 216 has sometimes been doubted, partly because Livy mentions differing traditions, but that Polybius clearly believed there were eight legions and there is no good reason to doubt him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p198"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy trusts Polybius' eight legions against the doubters",
+  "status": "compared",
+  "disputed_by": [
+    "livy-levy-uncertain"
+  ],
+  "compared": {
+    "hash": "b813228e3e718aeede767dc78ea9d843909c3ab7786656d21ce9a128755604ae"
+  }
+}

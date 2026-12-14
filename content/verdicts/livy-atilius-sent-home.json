@@ -1,0 +1,8 @@
+{
+  "fact": "livy-atilius-sent-home",
+  "hash": "ea09ac90402d6f9615ada005fa6c479179b5c81d288b057b242e9c746dbf46f2",
+  "verdict": "supported",
+  "reason": "Livy 22.40 [5]-[6] says that after the consuls reached the camp they sent Marcus Atilius, consul of the former year, to Rome because he pleaded his age. They gave Geminus Servilius a legion and allied troops \"in the lesser camp\".",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

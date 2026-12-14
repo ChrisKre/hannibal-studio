@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius says that the allies usually supply as many foot as a Roman legion has, and generally three times as many horse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "Of allies, the number in each legion is the same as that of the citizens, but of the horse three times as great"
+    },
+    {
+      "source": "polybius-greek-3-107",
+      "words": "τριπλάσιον"
+    }
+  ],
+  "hook": "Rome's allies brought more horsemen than Rome itself",
+  "status": "compared",
+  "disputed_by": [
+    "livy-allies-twice-horse"
+  ],
+  "compared": {
+    "hash": "71ca9f8f68ce47f4d0ade8b0579c5a80cdd01bc2e9920573bac9172fc1328566"
+  }
+}

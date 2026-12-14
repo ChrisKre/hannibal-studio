@@ -1,0 +1,8 @@
+{
+  "fact": "alternate-days-command",
+  "hash": "e210cb5caa171289dab726cc2c3245f0f9057b61a1f1ffc7d1f426b4200b3598",
+  "verdict": "supported",
+  "reason": "Polybius 3.110 says the consuls \"take the chief command on alternate days\". On his turn Terentius advanced towards the enemy \"in spite of the protests and active opposition of his colleague\" (Greek [4]).",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}
