@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says that when both consuls were present they took the chief command on alternate days, and that on his day Terentius advanced towards the enemy despite his colleague's protests",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "It is the custom, when the two Consuls are present, that they should take the chief command on alternate days"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "the next day happening to be the turn of Terentius, he ordered an advance with a view of approaching the enemy, in spite of the protests and active opposition of his colleague"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "One army, two commanders, taking turns day by day",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "71b8e93482204b9708b12b60c135ea4a6688fa9c242b25107b7deb4e19aef80d"
+  }
+}

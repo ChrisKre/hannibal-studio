@@ -1,0 +1,23 @@
+{
+  "title": "The Romans camp about fifty stades from Hannibal",
+  "facts": [
+    "camp-fifty-stades",
+    "aemilius-fears-the-plain",
+    "alternate-days-command"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "terentius-varro"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-join-the-army",
+    "cannae-seized"
+  ]
+}

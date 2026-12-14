@@ -1,0 +1,17 @@
+{
+  "claim": "Livy says that of all the candidates Terentius alone was elected consul, so that he would hold the election of his colleague himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-35",
+      "words": "Terentius alone was created consul, that the comitia for choosing his colleague might be in his own management"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Varro wins alone and runs the vote for his own colleague",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2672831f5fa9d50b0a83545809f8b78b5520275332261357b07b3523f3ba7da7"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius has Aemilius tell the soldiers that both consuls were now with the army, that they were nearly double the enemy in number, and that Rome was risking not a number of legions but her bare existence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "both Consuls were with the army"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "nearly double of the enemy in number"
+    },
+    {
+      "source": "polybius-shuckburgh-3-109",
+      "words": "your country is not risking a certain number of legions, but her bare existence"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Paullus' speech: this time Rome stakes everything",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "81671aa02c737f22d911d7b987d83aeabd922d740a6d409624eb458f24a28200"
+  }
+}

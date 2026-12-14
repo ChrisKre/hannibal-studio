@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Senate decided to bring eight legions into the field, which had never been done at Rome before, each of five thousand men besides the allies",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "The Senate determined to bring eight legions into the field, which had never been done at Rome before, each legion consisting of five thousand men besides allies"
+    },
+    {
+      "source": "polybius-greek-3-107",
+      "words": "στρατοπέδοις ὀκτὼ"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome doubles its army: eight legions, never seen before",
+  "status": "compared",
+  "disputed_by": [
+    "livy-levy-uncertain"
+  ],
+  "compared": {
+    "hash": "9dd887ee72f354de7eeab21c675f9e9db07dced62a71792168a0183673ef8791"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the capture of the citadel of Cannae distressed the Roman army because it commanded the district, and its commanders sent frequent messages to Rome asking what to do, since if they approached the enemy they could not avoid a battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "the capture of its citadel and the material of war contained in it, caused great commotion in the Roman army"
+    },
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "it commanded the surrounding district"
+    },
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "They therefore sent frequent messages to Rome asking for instructions: for if they approached the enemy they would not be able to avoid an engagement"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Losing a grain store pushes Rome towards battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f3ad2f7f4880c28775dbe308e89dbe35c27a8882b43db9da61ae149165a7bfd0"
+  }
+}

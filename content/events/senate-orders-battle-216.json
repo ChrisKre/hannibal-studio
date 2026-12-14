@@ -1,0 +1,21 @@
+{
+  "title": "The Senate orders the consuls to give battle",
+  "facts": [
+    "senate-orders-battle",
+    "goldsworthy-paullus-not-fabian"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-raises-eight-legions"
+  ]
+}

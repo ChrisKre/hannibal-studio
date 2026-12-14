@@ -1,0 +1,8 @@
+{
+  "fact": "aemilius-nearly-double",
+  "hash": "762293347bbc665fe63120f22e2577856d176f22660bc513829f4d68b88509f0",
+  "verdict": "supported",
+  "reason": "Polybius 3.109 has \"both Consuls were with the army\", \"nearly double of the enemy in number\" and Rome \"not risking a certain number of legions, but her bare existence\". The passage closes with \"With such words Aemilius dismissed the troops\".",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

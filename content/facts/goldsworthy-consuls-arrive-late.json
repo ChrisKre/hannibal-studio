@@ -1,0 +1,21 @@
+{
+  "claim": "Goldsworthy says it is not certain when the consuls joined the army: Polybius implies it was after Hannibal took Cannae, less than a week before the battle, Livy has them arrive before he left Gerunium, and Polybius is probably to be preferred",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p201"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "When did the consuls reach the army? Goldsworthy leans to: only days before the battle",
+  "status": "compared",
+  "disputed_by": [
+    "livy-two-camps-at-geronium"
+  ],
+  "compared": {
+    "hash": "96b8d983a5ce49c4e0dfd7855cf8d8a31f6dd2143eefe397c16e77f19dd62192"
+  }
+}

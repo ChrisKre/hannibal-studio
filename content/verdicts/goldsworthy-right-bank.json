@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-right-bank",
+  "hash": "01b967fb3362ba73b82c6abb077c164dd87e5eb35b6fff259b44ef089c61aea8",
+  "verdict": "supported",
+  "reason": "P201 calls the bank uncertain and says the river's ancient course differed from today's. Some authorities choose the left bank, but Goldsworthy follows the easier reading of the best sources, the south or right bank.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

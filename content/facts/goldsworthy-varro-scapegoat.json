@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Aemilius Paullus, grandfather of Scipio Aemilianus, gets very favourable treatment from Polybius and later historians, while his colleague Varro, a new man who survived the battle, became a convenient scapegoat",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p199"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: the dead consul had a powerful family; the living one took the blame",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "473d3950a58cb42b1523da05776017d35fe4f588029e6a0fac43eef30bcf44cd"
+  }
+}

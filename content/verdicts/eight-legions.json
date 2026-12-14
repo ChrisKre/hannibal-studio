@@ -1,0 +1,8 @@
+{
+  "fact": "eight-legions",
+  "hash": "f67cd41b5b93a49dfcab3d2007de88a6d667522185dca23f7126bb86afcf8965",
+  "verdict": "supported",
+  "reason": "Polybius Greek 3.107 [9] gives eight legions, something that had never happened among the Romans before, each of about five thousand men not counting the allies. Section [15] gives the doubling from four to eight.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

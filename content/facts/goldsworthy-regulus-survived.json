@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says Polybius' statement that Regulus, consul of the year before, was killed at Cannae is untrue, since he became censor in 214; Livy has him return to Rome on grounds of age",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p200"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy catches Polybius killing a man who lived to be censor",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-atilius-killed"
+  ],
+  "compared": {
+    "hash": "a810ff83ae7d6c59243f534dc5af55d5efe8bac3b45ba3002c35bbf25a2618c1"
+  }
+}

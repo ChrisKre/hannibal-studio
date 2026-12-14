@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when the consuls reached the camp they sent Marcus Atilius, consul of the year before, to Rome on his plea of age, and gave Geminus Servilius command of the lesser camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-40",
+      "words": "They then sent to Rome Marcus Atilius, the consul of the former year, who alleged his age in excuse"
+    },
+    {
+      "source": "livy-spillan-22-40",
+      "words": "They appoint Geminus Servilius to the command of a Roman legion, and two thousand of the allied infantry and cavalry in the lesser camp"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "One old consul is sent home before the battle",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-atilius-killed"
+  ],
+  "compared": {
+    "hash": "6587c93f403b1cc7fc526c1353dbec53aee17d66fbb1af8b29fbc7b79e24e559"
+  }
+}

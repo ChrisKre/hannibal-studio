@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when the consuls arrived, the old and new troops were formed into two camps, the new and smaller one nearer to Hannibal, and that at Cannae they later made two camps at nearly the same interval as before at Geronium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-40",
+      "words": "When they had arrived at the camp, the old and new troops being united, they formed two distinct camps, so that the new and smaller one might be the nearer to Hannibal"
+    },
+    {
+      "source": "livy-spillan-22-44",
+      "words": "they fortify two camps with nearly the same interval as before, at Geronium"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy, the Romans already face Hannibal from two camps before Cannae",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-consuls-arrive-late"
+  ],
+  "compared": {
+    "hash": "eb386b4573353d473b116f7177e62cf734d47bbb0818a941299de239e381c079"
+  }
+}

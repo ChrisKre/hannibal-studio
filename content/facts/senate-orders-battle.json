@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says the Senate resolved that the army should give the enemy battle, and sent Aemilius off with instructions to seek a favourable opportunity for a decisive battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-107",
+      "words": "The Senate passed a resolution that they should give the enemy battle"
+    },
+    {
+      "source": "polybius-shuckburgh-3-108",
+      "words": "they despatched him with instructions to seek a favourable opportunity to fight a decisive battle"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Polybius, Rome chose to fight: the Senate ordered the battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3e0a19ccd0e7ea0537e87ba1d58d72ca1885b0f211f6021c4fa8278d3f326496"
+  }
+}

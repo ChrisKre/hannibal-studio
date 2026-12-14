@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hannibal's light troops and cavalry charged the Romans on the march and threw them into confusion, but the Romans, putting heavy infantry in front and mixing legionaries with their light troops, got the better of the fight until nightfall ended it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "Hannibal set his light-armed troops and cavalry in motion to meet him, and charging the Romans while they were still marching, took them by surprise and caused a great confusion in their ranks"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "The Romans repulsed the first charge by putting some of their heavy-armed in front"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "certain companies of the legionaries were mixed with the Roman light-armed"
+    },
+    {
+      "source": "polybius-shuckburgh-3-110",
+      "words": "Nightfall for the present put an end to a struggle"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A first clash on the march, and Rome comes off better",
+  "status": "compared",
+  "disputed_by": [
+    "livy-skirmish-1700"
+  ],
+  "compared": {
+    "hash": "b69a6d1a248faf512d571bcbc6826c962ec78c89f810e689063fb3541463541b"
+  }
+}

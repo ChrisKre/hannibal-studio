@@ -4,7 +4,11 @@
     "cannae-encirclement",
     "aemilius-falls",
     "cannae-dead-polybius",
-    "cannae-dead-livy"
+    "cannae-dead-livy",
+    "goldsworthy-cannae-2-august",
+    "goldsworthy-catastrophe-false",
+    "goldsworthy-right-bank",
+    "polybius-atilius-killed"
   ],
   "who": [
     "hannibal",
@@ -27,6 +31,7 @@
     }
   },
   "after": [
-    "cannae-seized"
+    "cannae-seized",
+    "romans-camp-on-the-aufidus"
   ]
 }

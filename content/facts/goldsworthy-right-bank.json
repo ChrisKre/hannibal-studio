@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says it is uncertain on which side of the Aufidius Cannae was fought, since the river's course then differed from today's; some place it on the left bank, but he follows the easier reading of the best sources, the south or right bank",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p201"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Which bank of the river? Even the battlefield of Cannae is argued over",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c70da2e7a809b649a6a079799414d2fc33e1a4d1f9d711775dedb0c9df192519"
+  }
+}

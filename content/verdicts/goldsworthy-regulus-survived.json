@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-regulus-survived",
+  "hash": "a54a8d1c77035f1b21559befb6b6b25fae62f5daaa4e2cb43d3747de617b63ef",
+  "verdict": "supported",
+  "reason": "P200 has Regulus' command extended as proconsul for 216, so he was a consul of the year before. It reports Livy's account that he went back to Rome on grounds of age, and says Polybius' statement that he was killed is untrue because he was censor in 214.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

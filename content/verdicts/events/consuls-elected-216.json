@@ -1,0 +1,8 @@
+{
+  "event": "consuls-elected-216",
+  "hash": "f36b993eed5ca1b00f20173cbcbee05941503010349b6a11e6bfaab8894b6117",
+  "verdict": "supported",
+  "reason": "Livy 22.35 and Goldsworthy p199 tell the election of Varro and Paullus without giving a year. The guessed 216 BC is marked as a guess and nothing in the passages contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-14"
+}

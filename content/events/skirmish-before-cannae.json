@@ -1,0 +1,21 @@
+{
+  "title": "Skirmish on the Roman march to Cannae",
+  "facts": [
+    "skirmish-on-the-march"
+  ],
+  "who": [
+    "hannibal",
+    "terentius-varro",
+    "aemilius-paullus"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "romans-approach-cannae"
+  ]
+}

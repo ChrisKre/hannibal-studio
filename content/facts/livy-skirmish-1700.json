@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says a disorderly fight against Hannibal's foragers cost the Carthaginians about 1,700 dead and the Romans and allies not more than 100, and that Paulus, in command that day, stopped the pursuit for fear of an ambush, to Varro's anger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-41",
+      "words": "in checking the plundering parties a battle having taken place, of a tumultuary kind"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "As many as one thousand seven hundred of them were slain, but not more than one hundred of the Romans and allies"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "The consul Paulus, however, who was in command on that day"
+    },
+    {
+      "source": "livy-spillan-22-41",
+      "words": "apprehending an ambuscade, restrained the victorious troops"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Livy it is Paullus who holds the army back",
+  "status": "compared",
+  "disputed_by": [
+    "skirmish-on-the-march"
+  ],
+  "compared": {
+    "hash": "1ab24a375ac4b6439ce33e51a5b8f9576141fb6f48e3f8b5c1371dc3c88b68ae"
+  }
+}
