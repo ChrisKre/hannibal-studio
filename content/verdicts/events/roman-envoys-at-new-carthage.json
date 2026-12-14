@@ -1,8 +1,8 @@
 {
   "event": "roman-envoys-at-new-carthage",
-  "hash": "af5d1d1473861823886e6b0e85e678855778bcd875e065860a5f3ed491085338",
+  "hash": "ffcfed540511f97bd479f59953898d17e74b43b12c3ea2e9123bdb1b30b22a8a",
   "verdict": "supported",
-  "reason": "Polybius 3.15 [3]-[5] states the place: Hannibal comes to winter at New Carthage ('Καινὴν πόλιν') and there finds the Roman embassy, which warns him off Saguntum. The dates 220-219 are marked guessed and nothing contradicts them.",
+  "reason": "Polybius 3.15.3-4 (Greek) has Hannibal come back to winter at 'Καινὴν πόλιν' (New Carthage), where he found the Roman embassy and heard it. In 3.15.5 the envoys warn him 'Ζακανθαίων ἀπέχεσθαι' and tell him not to cross the Iber. So the place is stated. The date 220-219 BC is marked guessed and no passage names a year. Nothing in 3.15 or 3.30 contradicts it, and the winter-quarters setting fits it. No part of the day is claimed.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-14"
 }
