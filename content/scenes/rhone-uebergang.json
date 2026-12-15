@@ -306,107 +306,7 @@
         "rhone-crossing-place"
       ],
       "note": "Hannibal's army: one counter for the one body the sources name.",
-      "keys": [
-        {
-          "at": "wer-da-uebersetzt",
-          "line": [
-            {
-              "place": "crossing",
-              "shift": [
-                -4000,
-                -900
-              ]
-            },
-            {
-              "place": "crossing",
-              "shift": [
-                -4000,
-                -900
-              ]
-            }
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "wer-da-uebersetzt +0.2",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "wer-da-uebersetzt +0.3",
-          "seconds": 4.2,
-          "line": [
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            },
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            }
-          ]
-        },
-        {
-          "at": "rauch +5",
-          "seconds": 6,
-          "line": [
-            [
-              -8146,
-              -12822
-            ],
-            [
-              -8146,
-              -12822
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 12,
-          "line": [
-            [
-              -5800,
-              -12818
-            ],
-            [
-              -5800,
-              -12818
-            ]
-          ]
-        },
-        {
-          "at": "die-wahl +2",
-          "seconds": 11,
-          "line": [
-            [
-              -4300,
-              -10220
-            ],
-            [
-              -4300,
-              -10220
-            ]
-          ]
-        },
-        {
-          "at": "die-wahl +12.5",
-          "seconds": 1,
-          "alpha": 0
-        }
-      ],
-      "afloat": [
-        {
-          "from": "drueben",
-          "to": "drueben +12",
-          "why": "The rest of the army is brought over the river in this beat (drueben: \"Jetzt holt Hannibal den Rest seines Heeres hinüber\")."
-        }
-      ]
+      "keys": []
     },
     {
       "id": "lager-karthago",
@@ -419,32 +319,7 @@
         "army-across-and-camped"
       ],
       "note": "Hannibal's camp by the river (Polybius: that night by the river itself): one sign at the crossing place, on the far bank.",
-      "keys": [
-        {
-          "at": "drueben +4",
-          "line": [
-            [
-              -3227,
-              -11917
-            ],
-            [
-              -3227,
-              -11917
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "drueben +4",
-          "seconds": 1,
-          "alpha": 0.85
-        },
-        {
-          "at": "leeres-lager",
-          "seconds": 1.5,
-          "alpha": 0.3
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-1",
@@ -457,106 +332,7 @@
         "boats-break-the-current"
       ],
       "note": "The river people's boats and the canoes: props, not a count ('countless' in two days).",
-      "keys": [
-        {
-          "at": "boote +1.5",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -6087,
-              -12366
-            ],
-            [
-              -6564,
-              -12970
-            ],
-            [
-              -7088,
-              -13586
-            ]
-          ]
-        },
-        {
-          "at": "boote +1.5",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +1.5",
-          "seconds": 14,
-          "points": [
-            [
-              -6101,
-              -12405
-            ],
-            [
-              -6513,
-              -12893
-            ],
-            [
-              -6948,
-              -13431
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -6087,
-              -12366
-            ],
-            [
-              -6564,
-              -12970
-            ],
-            [
-              -7088,
-              -13586
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -6101,
-              -12405
-            ],
-            [
-              -6513,
-              -12893
-            ],
-            [
-              -6948,
-              -13431
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-2",
@@ -568,106 +344,7 @@
         "dugout-canoes",
         "boats-break-the-current"
       ],
-      "keys": [
-        {
-          "at": "boote +3",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -5726,
-              -10772
-            ],
-            [
-              -5713,
-              -11618
-            ],
-            [
-              -6009,
-              -12252
-            ]
-          ]
-        },
-        {
-          "at": "boote +3",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +1.9",
-          "seconds": 14,
-          "points": [
-            [
-              -5626,
-              -11155
-            ],
-            [
-              -5720,
-              -11636
-            ],
-            [
-              -5905,
-              -12128
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5726,
-              -10772
-            ],
-            [
-              -5713,
-              -11618
-            ],
-            [
-              -6009,
-              -12252
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5626,
-              -11155
-            ],
-            [
-              -5720,
-              -11636
-            ],
-            [
-              -5905,
-              -12128
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-3",
@@ -679,106 +356,7 @@
         "dugout-canoes",
         "boats-break-the-current"
       ],
-      "keys": [
-        {
-          "at": "boote +4.5",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -7181,
-              -13739
-            ],
-            [
-              -7495,
-              -14349
-            ],
-            [
-              -7645,
-              -14870
-            ]
-          ]
-        },
-        {
-          "at": "boote +4.5",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +2.3",
-          "seconds": 14,
-          "points": [
-            [
-              -7179,
-              -13735
-            ],
-            [
-              -7457,
-              -14287
-            ],
-            [
-              -7660,
-              -15113
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -7181,
-              -13739
-            ],
-            [
-              -7495,
-              -14349
-            ],
-            [
-              -7645,
-              -14870
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -7179,
-              -13735
-            ],
-            [
-              -7457,
-              -14287
-            ],
-            [
-              -7660,
-              -15113
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-4",
@@ -790,106 +368,7 @@
         "dugout-canoes",
         "boats-break-the-current"
       ],
-      "keys": [
-        {
-          "at": "boote +6",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -5637,
-              -9675
-            ],
-            [
-              -5734,
-              -10151
-            ],
-            [
-              -5738,
-              -10601
-            ]
-          ]
-        },
-        {
-          "at": "boote +6",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +2.7",
-          "seconds": 14,
-          "points": [
-            [
-              -5662,
-              -9827
-            ],
-            [
-              -5742,
-              -10419
-            ],
-            [
-              -5652,
-              -11026
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5637,
-              -9675
-            ],
-            [
-              -5734,
-              -10151
-            ],
-            [
-              -5738,
-              -10601
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5662,
-              -9827
-            ],
-            [
-              -5742,
-              -10419
-            ],
-            [
-              -5652,
-              -11026
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-5",
@@ -901,106 +380,7 @@
         "dugout-canoes",
         "boats-break-the-current"
       ],
-      "keys": [
-        {
-          "at": "boote +7.5",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -7657,
-              -15038
-            ],
-            [
-              -7749,
-              -15701
-            ],
-            [
-              -7885,
-              -16111
-            ]
-          ]
-        },
-        {
-          "at": "boote +7.5",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +3.1",
-          "seconds": 14,
-          "points": [
-            [
-              -7664,
-              -15307
-            ],
-            [
-              -7714,
-              -15636
-            ],
-            [
-              -7903,
-              -16237
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -7657,
-              -15038
-            ],
-            [
-              -7749,
-              -15701
-            ],
-            [
-              -7885,
-              -16111
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -7664,
-              -15307
-            ],
-            [
-              -7714,
-              -15636
-            ],
-            [
-              -7903,
-              -16237
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "boote-6",
@@ -1012,106 +392,7 @@
         "dugout-canoes",
         "boats-break-the-current"
       ],
-      "keys": [
-        {
-          "at": "boote +9",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -5708,
-              -11606
-            ],
-            [
-              -6046,
-              -12299
-            ],
-            [
-              -6461,
-              -12829
-            ]
-          ]
-        },
-        {
-          "at": "boote +9",
-          "seconds": 0.7,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +3.5",
-          "seconds": 14,
-          "points": [
-            [
-              -5673,
-              -11536
-            ],
-            [
-              -5929,
-              -12160
-            ],
-            [
-              -6337,
-              -12694
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5708,
-              -11606
-            ],
-            [
-              -6046,
-              -12299
-            ],
-            [
-              -6461,
-              -12829
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -5673,
-              -11536
-            ],
-            [
-              -5929,
-              -12160
-            ],
-            [
-              -6337,
-              -12694
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "grosse-boote",
@@ -1124,106 +405,7 @@
         "boats-break-the-current"
       ],
       "note": "The larger boats, upstream of the canoes to break the current.",
-      "keys": [
-        {
-          "at": "rauch +6",
-          "alpha": 0,
-          "facing": 20,
-          "points": [
-            [
-              -6026,
-              -8108
-            ],
-            [
-              -5736,
-              -8665
-            ],
-            [
-              -5623,
-              -9218
-            ]
-          ]
-        },
-        {
-          "at": "rauch +6",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +0.5",
-          "seconds": 2,
-          "facing": 110
-        },
-        {
-          "at": "ueberfahrt +1",
-          "seconds": 13,
-          "points": [
-            [
-              -6026,
-              -8108
-            ],
-            [
-              -5736,
-              -8665
-            ],
-            [
-              -5623,
-              -9218
-            ]
-          ]
-        },
-        {
-          "at": "drueben",
-          "seconds": 1,
-          "facing": 290
-        },
-        {
-          "at": "drueben +0.3",
-          "seconds": 2.2,
-          "points": [
-            [
-              -6026,
-              -8108
-            ],
-            [
-              -5736,
-              -8665
-            ],
-            [
-              -5623,
-              -9218
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2.6",
-          "seconds": 1,
-          "facing": 110
-        },
-        {
-          "at": "drueben +2.8",
-          "seconds": 2.2,
-          "points": [
-            [
-              -6026,
-              -8108
-            ],
-            [
-              -5736,
-              -8665
-            ],
-            [
-              -5623,
-              -9218
-            ]
-          ]
-        },
-        {
-          "at": "die-elefanten +1",
-          "seconds": 2,
-          "alpha": 0.6
-        }
-      ]
+      "keys": []
     },
     {
       "id": "pferde",
@@ -1235,63 +417,7 @@
         "boats-break-the-current"
       ],
       "note": "Horses swimming behind the sterns, led by ropes.",
-      "keys": [
-        {
-          "at": "ueberfahrt +2",
-          "alpha": 0,
-          "facing": 110,
-          "points": [
-            [
-              -5816,
-              -8426
-            ],
-            [
-              -5728,
-              -8691
-            ],
-            [
-              -5624,
-              -9050
-            ],
-            [
-              -5623,
-              -9321
-            ]
-          ]
-        },
-        {
-          "at": "ueberfahrt +2.5",
-          "seconds": 0.6,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +2.5",
-          "seconds": 12,
-          "points": [
-            [
-              -5816,
-              -8426
-            ],
-            [
-              -5728,
-              -8691
-            ],
-            [
-              -5624,
-              -9050
-            ],
-            [
-              -5623,
-              -9321
-            ]
-          ]
-        },
-        {
-          "at": "von-hinten.end",
-          "seconds": 1.5,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "gallier",
@@ -1305,56 +431,7 @@
         "gauls-caught-from-behind"
       ],
       "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten they are caught between two fronts: first the men off the boats (group vorn), then Hanno's line from behind; their counters crack, the middle one breaks against Hanno, the other two flee east (a picture of the rout; no fact gives losses).",
-      "keys": [
-        {
-          "at": "das-andere-ufer",
-          "line": [
-            [
-              -5573,
-              -15619
-            ],
-            [
-              -3542,
-              -10017
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "das-andere-ufer +0.6",
-          "seconds": 1.5,
-          "alpha": 1
-        },
-        {
-          "at": "ueberfahrt +3",
-          "seconds": 4,
-          "line": [
-            [
-              -6733,
-              -15420
-            ],
-            [
-              -4739,
-              -10218
-            ]
-          ]
-        },
-        {
-          "at": "von-hinten +19.5",
-          "seconds": 4.5,
-          "line": [
-            [
-              -6233,
-              -15420
-            ],
-            [
-              -4239,
-              -10218
-            ]
-          ],
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "vorn",
@@ -1367,59 +444,7 @@
         "gauls-caught-from-behind"
       ],
       "note": "The armed men who step off the first boats in front of the Gallic line (Livy 21.28; the script's 'Vorn steigen Bewaffnete aus den Booten'): one counter facing each Gallic counter. Where they land is the picture's.",
-      "keys": [
-        {
-          "at": "von-hinten +6.5",
-          "points": [
-            [
-              -7288,
-              -15541
-            ],
-            [
-              -6290,
-              -12940
-            ],
-            [
-              -5294,
-              -10339
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "von-hinten +6.5",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "von-hinten +7",
-          "seconds": 2.5,
-          "points": [
-            [
-              -7078,
-              -15501
-            ],
-            [
-              -6080,
-              -12900
-            ],
-            [
-              -5084,
-              -10299
-            ]
-          ]
-        },
-        {
-          "at": "drueben +2",
-          "seconds": 1.5,
-          "alpha": 0
-        },
-        {
-          "at": "die-wahl +12.5",
-          "seconds": 1,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "lager",
@@ -1432,26 +457,7 @@
         "gauls-caught-from-behind"
       ],
       "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (place gallic-camp). Shown only when it is struck.",
-      "keys": [
-        {
-          "at": "von-hinten",
-          "line": [
-            "gallic-camp",
-            "gallic-camp"
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "von-hinten",
-          "seconds": 0.5,
-          "alpha": 0.8
-        },
-        {
-          "at": "von-hinten +2",
-          "seconds": 1.5,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "hanno",
@@ -1468,197 +474,7 @@
         "gauls-caught-from-behind"
       ],
       "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten it strikes the camp, then presses on the Gauls' backs ('Hanno's battle line', Livy), beside the middle of their line (the place is the picture's; the fact says only 'from behind').",
-      "keys": [
-        {
-          "at": "hanno",
-          "line": [
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            },
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            }
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "hanno +9.5",
-          "seconds": 0.6,
-          "alpha": 1
-        },
-        {
-          "at": "hanno +10",
-          "seconds": 8,
-          "line": [
-            [
-              -10000,
-              -10300
-            ],
-            [
-              -10000,
-              -10300
-            ]
-          ]
-        },
-        {
-          "at": "der-auftrag",
-          "seconds": 7,
-          "line": [
-            [
-              -10567,
-              -5124
-            ],
-            [
-              -10567,
-              -5124
-            ]
-          ]
-        },
-        {
-          "at": "der-auftrag +6.8",
-          "seconds": 1,
-          "alpha": 0
-        },
-        {
-          "at": "die-insel",
-          "seconds": 0,
-          "line": [
-            {
-              "place": "hanno-crossing",
-              "shift": [
-                -1500,
-                -2600
-              ]
-            },
-            {
-              "place": "hanno-crossing",
-              "shift": [
-                -1500,
-                -2600
-              ]
-            }
-          ]
-        },
-        {
-          "at": "die-insel +0.3",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "die-insel +1",
-          "seconds": 12,
-          "line": [
-            {
-              "place": "hanno-crossing",
-              "shift": [
-                1700,
-                -1400
-              ]
-            },
-            {
-              "place": "hanno-crossing",
-              "shift": [
-                1700,
-                -1400
-              ]
-            }
-          ]
-        },
-        {
-          "at": "auf-der-anderen-seite +8",
-          "seconds": 1,
-          "alpha": 0
-        },
-        {
-          "at": "rauch",
-          "seconds": 0,
-          "line": [
-            [
-              -2000,
-              -8600
-            ],
-            [
-              -2000,
-              -8600
-            ]
-          ]
-        },
-        {
-          "at": "rauch +0.3",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "rauch +0.3",
-          "seconds": 3.5,
-          "line": [
-            [
-              -2400,
-              -9600
-            ],
-            [
-              -2400,
-              -9600
-            ]
-          ]
-        },
-        {
-          "at": "rauch +6",
-          "seconds": 7,
-          "line": [
-            [
-              -3400,
-              -11800
-            ],
-            [
-              -3400,
-              -11800
-            ]
-          ]
-        },
-        {
-          "at": "von-hinten +0.2",
-          "seconds": 4,
-          "line": [
-            "gallic-camp",
-            "gallic-camp"
-          ]
-        },
-        {
-          "at": "von-hinten +4.2",
-          "seconds": 10.6,
-          "line": [
-            [
-              -5300,
-              -12780
-            ],
-            [
-              -5300,
-              -12780
-            ]
-          ]
-        },
-        {
-          "at": "die-wahl +12.5",
-          "seconds": 1,
-          "alpha": 0
-        }
-      ],
-      "afloat": [
-        {
-          "from": "die-insel +1",
-          "to": "die-insel +13",
-          "why": "Hanno's men cross the river on the rafts in this beat (the scene's floesse group)."
-        }
-      ]
+      "keys": []
     },
     {
       "id": "floesse",
@@ -1672,47 +488,7 @@
         "hanno-crosses-at-an-island"
       ],
       "note": "Hanno's men cross on rafts (Polybius); drawn as two small craft.",
-      "keys": [
-        {
-          "at": "die-insel +1",
-          "alpha": 0,
-          "facing": 100,
-          "points": [
-            [
-              7640,
-              11525
-            ],
-            [
-              7343,
-              10924
-            ]
-          ]
-        },
-        {
-          "at": "die-insel +1",
-          "seconds": 0.5,
-          "alpha": 1
-        },
-        {
-          "at": "die-insel +1",
-          "seconds": 3,
-          "points": [
-            [
-              7896,
-              12038
-            ],
-            [
-              7645,
-              11535
-            ]
-          ]
-        },
-        {
-          "at": "die-insel +4.5",
-          "seconds": 1,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "feuer",
@@ -1724,38 +500,7 @@
         "gauls-caught-from-behind"
       ],
       "note": "Polybius: the camp set on fire (Livy: captured). Drawn where the camp is invented to stand.",
-      "keys": [
-        {
-          "at": "von-hinten +1",
-          "line": [
-            {
-              "place": "gallic-camp",
-              "shift": [
-                -400,
-                -500
-              ]
-            },
-            {
-              "place": "gallic-camp",
-              "shift": [
-                400,
-                500
-              ]
-            }
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "von-hinten +1",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "die-elefanten +2",
-          "seconds": 2,
-          "alpha": 0.4
-        }
-      ]
+      "keys": []
     },
     {
       "id": "elefanten",
@@ -1768,48 +513,7 @@
         "elephants-thirty-seven"
       ],
       "note": "Thirty-seven elephants (Polybius) as six props on the near bank at the water's edge: not a count; the voice gives the number.",
-      "keys": [
-        {
-          "at": "wer-da-uebersetzt",
-          "line": [
-            [
-              -6546,
-              -12120
-            ],
-            [
-              -7985,
-              -14122
-            ]
-          ],
-          "alpha": 0,
-          "facing": 110
-        },
-        {
-          "at": "wer-da-uebersetzt +1",
-          "seconds": 1,
-          "alpha": 1
-        },
-        {
-          "at": "der-fluss +4.9",
-          "seconds": 0,
-          "alpha": 0
-        },
-        {
-          "at": "die-elefanten +0.3",
-          "seconds": 0,
-          "alpha": 0
-        },
-        {
-          "at": "die-elefanten +0.3",
-          "seconds": 1,
-          "alpha": 1
-        },
-        {
-          "at": "die-floesse",
-          "seconds": 0,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "numidier",
@@ -1822,46 +526,7 @@
         "first-skirmish-at-the-rhone"
       ],
       "note": "The 500 Numidian horsemen sent to scout: one counter. Their way south along the east bank is chosen.",
-      "keys": [
-        {
-          "at": "numidier",
-          "line": [
-            [
-              -3300,
-              -12300
-            ],
-            [
-              -3300,
-              -12300
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "numidier +0.5",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "numidier +1",
-          "seconds": 6,
-          "line": [
-            [
-              -3500,
-              -13900
-            ],
-            [
-              -3500,
-              -13900
-            ]
-          ]
-        },
-        {
-          "at": "numidier +7",
-          "seconds": 0.8,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "gesandte",
@@ -1875,46 +540,7 @@
         "celts-speak-to-the-army"
       ],
       "note": "The envoys from the plain of the Po (Magalus and the Boii): one counter, at the camp.",
-      "keys": [
-        {
-          "at": "gesandte",
-          "line": [
-            [
-              -2500,
-              -11500
-            ],
-            [
-              -2500,
-              -11500
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "gesandte +0.5",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "gesandte +1",
-          "seconds": 8,
-          "line": [
-            [
-              -3000,
-              -11800
-            ],
-            [
-              -3000,
-              -11800
-            ]
-          ]
-        },
-        {
-          "at": "die-rede.end",
-          "seconds": 0.5,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "reiterei",
@@ -1927,60 +553,7 @@
         "cavalry-screen-toward-the-sea"
       ],
       "note": "The whole cavalry, posted towards the sea as a screen: one counter.",
-      "keys": [
-        {
-          "at": "die-wahl",
-          "line": [
-            [
-              -3400,
-              -12300
-            ],
-            [
-              -3400,
-              -12300
-            ]
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "die-wahl +1",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "die-wahl +2",
-          "seconds": 9,
-          "line": [
-            [
-              -3800,
-              -14600
-            ],
-            [
-              -3800,
-              -14600
-            ]
-          ]
-        },
-        {
-          "at": "elefanten-drueben +3",
-          "seconds": 5,
-          "line": [
-            [
-              -3700,
-              -13400
-            ],
-            [
-              -3700,
-              -13400
-            ]
-          ]
-        },
-        {
-          "at": "leeres-lager",
-          "seconds": 0,
-          "alpha": 0
-        }
-      ]
+      "keys": []
     },
     {
       "id": "rom-heer",
@@ -1993,40 +566,1508 @@
         "scipio-three-days-late"
       ],
       "note": "Scipio's army: one counter, up the east bank to the crossing place.",
-      "keys": [
+      "keys": []
+    }
+  ],
+  "intents": [
+    {
+      "id": "heer-erscheint",
+      "do": "hold",
+      "group": "heer",
+      "from": "wer-da-uebersetzt +0.2",
+      "at": {
+        "place": "crossing",
+        "shift": [
+          -4000,
+          -900
+        ]
+      },
+      "fade": 0.8
+    },
+    {
+      "id": "heer-zum-ufer",
+      "do": "march",
+      "group": "heer",
+      "from": "wer-da-uebersetzt +0.3",
+      "to": "wer-da-uebersetzt +4.5",
+      "via": [
         {
-          "at": "leeres-lager",
-          "line": [
-            [
-              -4600,
-              -15600
-            ],
-            [
-              -4600,
-              -15600
-            ]
+          "place": "crossing",
+          "shift": [
+            -3200,
+            -700
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heer-wartet",
+      "do": "march",
+      "group": "heer",
+      "from": "rauch +5",
+      "to": "rauch +11",
+      "via": [
+        [
+          -8146,
+          -12822
+        ]
+      ]
+    },
+    {
+      "id": "heer-setzt-ueber",
+      "do": "cross",
+      "group": "heer",
+      "from": "drueben",
+      "to": "drueben +12",
+      "via": [
+        [
+          -8146,
+          -12822
+        ],
+        [
+          -5800,
+          -12818
+        ]
+      ],
+      "facts": [
+        "army-across-and-camped"
+      ]
+    },
+    {
+      "id": "heer-nach-norden",
+      "do": "march",
+      "group": "heer",
+      "from": "die-wahl +2",
+      "to": "die-wahl +13",
+      "via": [
+        [
+          -4300,
+          -10220
+        ]
+      ],
+      "vanish": {
+        "at": "die-wahl +12.5",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "lager-aufgeschlagen",
+      "do": "camp",
+      "group": "lager-karthago",
+      "from": "drueben +4",
+      "at": [
+        -3227,
+        -11917
+      ],
+      "fade": 1,
+      "alpha": 0.85
+    },
+    {
+      "id": "lager-leer",
+      "do": "camp",
+      "group": "lager-karthago",
+      "from": "leeres-lager",
+      "fade": 1.5,
+      "alpha": 0.3
+    },
+    {
+      "id": "boote-1-bereit",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "boote +1.5",
+      "at": {
+        "points": [
+          [
+            -6087,
+            -12366
           ],
-          "alpha": 0
-        },
+          [
+            -6564,
+            -12970
+          ],
+          [
+            -7088,
+            -13586
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-1-ueberfahrt",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "ueberfahrt +1.5",
+      "to": "ueberfahrt +15.5",
+      "via": [
         {
-          "at": "leeres-lager +0.3",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "leeres-lager +0.5",
-          "seconds": 7.5,
-          "line": [
+          "points": [
             [
-              -4300,
-              -14300
+              -6087,
+              -12366
             ],
             [
-              -4300,
-              -14300
+              -6564,
+              -12970
+            ],
+            [
+              -7088,
+              -13586
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6101,
+              -12405
+            ],
+            [
+              -6513,
+              -12893
+            ],
+            [
+              -6948,
+              -13431
             ]
           ]
         }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-1-pendeln",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6101,
+              -12405
+            ],
+            [
+              -6513,
+              -12893
+            ],
+            [
+              -6948,
+              -13431
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6087,
+              -12366
+            ],
+            [
+              -6564,
+              -12970
+            ],
+            [
+              -7088,
+              -13586
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-1-zurueck",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "boote-2-bereit",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "boote +3",
+      "at": {
+        "points": [
+          [
+            -5726,
+            -10772
+          ],
+          [
+            -5713,
+            -11618
+          ],
+          [
+            -6009,
+            -12252
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-2-ueberfahrt",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "ueberfahrt +1.9",
+      "to": "ueberfahrt +15.9",
+      "via": [
+        {
+          "points": [
+            [
+              -5726,
+              -10772
+            ],
+            [
+              -5713,
+              -11618
+            ],
+            [
+              -6009,
+              -12252
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5626,
+              -11155
+            ],
+            [
+              -5720,
+              -11636
+            ],
+            [
+              -5905,
+              -12128
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-2-pendeln",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -5626,
+              -11155
+            ],
+            [
+              -5720,
+              -11636
+            ],
+            [
+              -5905,
+              -12128
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5726,
+              -10772
+            ],
+            [
+              -5713,
+              -11618
+            ],
+            [
+              -6009,
+              -12252
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-2-zurueck",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "boote-3-bereit",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "boote +4.5",
+      "at": {
+        "points": [
+          [
+            -7181,
+            -13739
+          ],
+          [
+            -7495,
+            -14349
+          ],
+          [
+            -7645,
+            -14870
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-3-ueberfahrt",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "ueberfahrt +2.3",
+      "to": "ueberfahrt +16.3",
+      "via": [
+        {
+          "points": [
+            [
+              -7181,
+              -13739
+            ],
+            [
+              -7495,
+              -14349
+            ],
+            [
+              -7645,
+              -14870
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7179,
+              -13735
+            ],
+            [
+              -7457,
+              -14287
+            ],
+            [
+              -7660,
+              -15113
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-3-pendeln",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -7179,
+              -13735
+            ],
+            [
+              -7457,
+              -14287
+            ],
+            [
+              -7660,
+              -15113
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7181,
+              -13739
+            ],
+            [
+              -7495,
+              -14349
+            ],
+            [
+              -7645,
+              -14870
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-3-zurueck",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "boote-4-bereit",
+      "do": "hold",
+      "group": "boote-4",
+      "from": "boote +6",
+      "at": {
+        "points": [
+          [
+            -5637,
+            -9675
+          ],
+          [
+            -5734,
+            -10151
+          ],
+          [
+            -5738,
+            -10601
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-4-ueberfahrt",
+      "do": "cross",
+      "group": "boote-4",
+      "from": "ueberfahrt +2.7",
+      "to": "ueberfahrt +16.7",
+      "via": [
+        {
+          "points": [
+            [
+              -5637,
+              -9675
+            ],
+            [
+              -5734,
+              -10151
+            ],
+            [
+              -5738,
+              -10601
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5662,
+              -9827
+            ],
+            [
+              -5742,
+              -10419
+            ],
+            [
+              -5652,
+              -11026
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-4-pendeln",
+      "do": "cross",
+      "group": "boote-4",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -5662,
+              -9827
+            ],
+            [
+              -5742,
+              -10419
+            ],
+            [
+              -5652,
+              -11026
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5637,
+              -9675
+            ],
+            [
+              -5734,
+              -10151
+            ],
+            [
+              -5738,
+              -10601
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-4-zurueck",
+      "do": "hold",
+      "group": "boote-4",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "boote-5-bereit",
+      "do": "hold",
+      "group": "boote-5",
+      "from": "boote +7.5",
+      "at": {
+        "points": [
+          [
+            -7657,
+            -15038
+          ],
+          [
+            -7749,
+            -15701
+          ],
+          [
+            -7885,
+            -16111
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-5-ueberfahrt",
+      "do": "cross",
+      "group": "boote-5",
+      "from": "ueberfahrt +3.1",
+      "to": "ueberfahrt +17.1",
+      "via": [
+        {
+          "points": [
+            [
+              -7657,
+              -15038
+            ],
+            [
+              -7749,
+              -15701
+            ],
+            [
+              -7885,
+              -16111
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7664,
+              -15307
+            ],
+            [
+              -7714,
+              -15636
+            ],
+            [
+              -7903,
+              -16237
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-5-pendeln",
+      "do": "cross",
+      "group": "boote-5",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -7664,
+              -15307
+            ],
+            [
+              -7714,
+              -15636
+            ],
+            [
+              -7903,
+              -16237
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7657,
+              -15038
+            ],
+            [
+              -7749,
+              -15701
+            ],
+            [
+              -7885,
+              -16111
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-5-zurueck",
+      "do": "hold",
+      "group": "boote-5",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "boote-6-bereit",
+      "do": "hold",
+      "group": "boote-6",
+      "from": "boote +9",
+      "at": {
+        "points": [
+          [
+            -5708,
+            -11606
+          ],
+          [
+            -6046,
+            -12299
+          ],
+          [
+            -6461,
+            -12829
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.7
+    },
+    {
+      "id": "boote-6-ueberfahrt",
+      "do": "cross",
+      "group": "boote-6",
+      "from": "ueberfahrt +3.5",
+      "to": "ueberfahrt +17.5",
+      "via": [
+        {
+          "points": [
+            [
+              -5708,
+              -11606
+            ],
+            [
+              -6046,
+              -12299
+            ],
+            [
+              -6461,
+              -12829
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5673,
+              -11536
+            ],
+            [
+              -5929,
+              -12160
+            ],
+            [
+              -6337,
+              -12694
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "boote-6-pendeln",
+      "do": "cross",
+      "group": "boote-6",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -5673,
+              -11536
+            ],
+            [
+              -5929,
+              -12160
+            ],
+            [
+              -6337,
+              -12694
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5708,
+              -11606
+            ],
+            [
+              -6046,
+              -12299
+            ],
+            [
+              -6461,
+              -12829
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "boote-6-zurueck",
+      "do": "hold",
+      "group": "boote-6",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "grosse-boote-bereit",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "rauch +6",
+      "at": {
+        "points": [
+          [
+            -6026,
+            -8108
+          ],
+          [
+            -5736,
+            -8665
+          ],
+          [
+            -5623,
+            -9218
+          ]
+        ]
+      },
+      "facing": 20,
+      "fade": 0.8
+    },
+    {
+      "id": "grosse-boote-ueberfahrt",
+      "do": "cross",
+      "group": "grosse-boote",
+      "from": "ueberfahrt +1",
+      "to": "ueberfahrt +14.0",
+      "via": [
+        {
+          "points": [
+            [
+              -6026,
+              -8108
+            ],
+            [
+              -5736,
+              -8665
+            ],
+            [
+              -5623,
+              -9218
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6026,
+              -8108
+            ],
+            [
+              -5736,
+              -8665
+            ],
+            [
+              -5623,
+              -9218
+            ]
+          ]
+        }
+      ],
+      "facing": 110
+    },
+    {
+      "id": "grosse-boote-pendeln",
+      "do": "cross",
+      "group": "grosse-boote",
+      "from": "drueben +0.3",
+      "to": "drueben +5",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6026,
+              -8108
+            ],
+            [
+              -5736,
+              -8665
+            ],
+            [
+              -5623,
+              -9218
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6026,
+              -8108
+            ],
+            [
+              -5736,
+              -8665
+            ],
+            [
+              -5623,
+              -9218
+            ]
+          ]
+        }
+      ],
+      "facing": 290
+    },
+    {
+      "id": "grosse-boote-zurueck",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "die-elefanten +1",
+      "alpha": 0.6,
+      "fade": 2
+    },
+    {
+      "id": "pferde-schwimmen",
+      "do": "hold",
+      "group": "pferde",
+      "from": "ueberfahrt +2.5",
+      "at": {
+        "points": [
+          [
+            -5816,
+            -8426
+          ],
+          [
+            -5728,
+            -8691
+          ],
+          [
+            -5624,
+            -9050
+          ],
+          [
+            -5623,
+            -9321
+          ]
+        ]
+      },
+      "facing": 110,
+      "fade": 0.6,
+      "vanish": {
+        "at": "von-hinten.end",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "gallier-am-ufer",
+      "do": "hold",
+      "group": "gallier",
+      "from": "das-andere-ufer +0.6",
+      "at": {
+        "line": [
+          [
+            -5573,
+            -15619
+          ],
+          [
+            -3542,
+            -10017
+          ]
+        ]
+      },
+      "fade": 1.5
+    },
+    {
+      "id": "gallier-ans-wasser",
+      "do": "march",
+      "group": "gallier",
+      "from": "ueberfahrt +3",
+      "to": "ueberfahrt +7",
+      "via": [
+        {
+          "line": [
+            [
+              -6733,
+              -15420
+            ],
+            [
+              -4739,
+              -10218
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gallier-fliehen",
+      "do": "retreat",
+      "group": "gallier",
+      "from": "von-hinten +19.5",
+      "to": "von-hinten +24",
+      "via": [
+        {
+          "line": [
+            [
+              -6233,
+              -15420
+            ],
+            [
+              -4239,
+              -10218
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "vorn-landen",
+      "do": "hold",
+      "group": "vorn",
+      "from": "von-hinten +6.5",
+      "at": {
+        "points": [
+          [
+            -7288,
+            -15541
+          ],
+          [
+            -6290,
+            -12940
+          ],
+          [
+            -5294,
+            -10339
+          ]
+        ]
+      },
+      "fade": 0.8
+    },
+    {
+      "id": "vorn-ans-ufer",
+      "do": "march",
+      "group": "vorn",
+      "from": "von-hinten +7",
+      "to": "von-hinten +9.5",
+      "via": [
+        {
+          "points": [
+            [
+              -7078,
+              -15501
+            ],
+            [
+              -6080,
+              -12900
+            ],
+            [
+              -5084,
+              -10299
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorn-kampf",
+      "do": "attack",
+      "group": "vorn",
+      "from": "von-hinten +11",
+      "target": "gallier",
+      "to": "von-hinten +16",
+      "dies": [],
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "vanish": {
+        "at": "drueben +2",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "gallisches-lager",
+      "do": "camp",
+      "group": "lager",
+      "from": "von-hinten",
+      "at": "gallic-camp",
+      "fade": 0.5,
+      "alpha": 0.8,
+      "vanish": {
+        "at": "von-hinten +2",
+        "seconds": 1.5
+      }
+    },
+    {
+      "id": "feuer-im-lager",
+      "do": "hold",
+      "group": "feuer",
+      "from": "von-hinten +1",
+      "at": {
+        "line": [
+          {
+            "place": "gallic-camp",
+            "shift": [
+              -400,
+              -500
+            ]
+          },
+          {
+            "place": "gallic-camp",
+            "shift": [
+              400,
+              500
+            ]
+          }
+        ]
+      },
+      "fade": 0.8
+    },
+    {
+      "id": "feuer-glimmt",
+      "do": "hold",
+      "group": "feuer",
+      "from": "die-elefanten +2",
+      "alpha": 0.4,
+      "fade": 2
+    },
+    {
+      "id": "hanno-bricht-auf",
+      "do": "hold",
+      "group": "hanno",
+      "from": "hanno +9.5",
+      "at": {
+        "place": "crossing",
+        "shift": [
+          -3200,
+          -700
+        ]
+      },
+      "fade": 0.6
+    },
+    {
+      "id": "hanno-flussauf",
+      "do": "march",
+      "group": "hanno",
+      "from": "hanno +10",
+      "to": "hanno +18",
+      "via": [
+        [
+          -10000,
+          -10300
+        ]
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "hanno-weiter-flussauf",
+      "do": "march",
+      "group": "hanno",
+      "from": "der-auftrag",
+      "to": "der-auftrag +7",
+      "via": [
+        [
+          -10567,
+          -5124
+        ]
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ],
+      "vanish": {
+        "at": "der-auftrag +6.8",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "hanno-an-der-insel",
+      "do": "hold",
+      "group": "hanno",
+      "from": "die-insel +0.3",
+      "at": {
+        "place": "hanno-crossing",
+        "shift": [
+          -1500,
+          -2600
+        ]
+      },
+      "fade": 0.8
+    },
+    {
+      "id": "hanno-setzt-ueber",
+      "do": "cross",
+      "group": "hanno",
+      "from": "die-insel +1",
+      "to": "die-insel +13",
+      "via": [
+        {
+          "place": "hanno-crossing",
+          "shift": [
+            -1500,
+            -2600
+          ]
+        },
+        {
+          "place": "hanno-crossing",
+          "shift": [
+            1700,
+            -1400
+          ]
+        }
+      ],
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "vanish": {
+        "at": "auf-der-anderen-seite +8",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "floesse-setzen-ueber",
+      "do": "cross",
+      "group": "floesse",
+      "from": "die-insel +1",
+      "to": "die-insel +4",
+      "via": [
+        {
+          "points": [
+            [
+              7640,
+              11525
+            ],
+            [
+              7343,
+              10924
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              7896,
+              12038
+            ],
+            [
+              7645,
+              11535
+            ]
+          ]
+        }
+      ],
+      "facing": 100,
+      "fade": 0.5,
+      "vanish": {
+        "at": "die-insel +4.5",
+        "seconds": 1
+      },
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ]
+    },
+    {
+      "id": "hanno-am-rauch",
+      "do": "hold",
+      "group": "hanno",
+      "from": "rauch +0.3",
+      "at": [
+        -2000,
+        -8600
+      ],
+      "fade": 0.8,
+      "facts": [
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "hanno-hinab",
+      "do": "march",
+      "group": "hanno",
+      "from": "rauch +0.3",
+      "to": "rauch +3.8",
+      "via": [
+        [
+          -2400,
+          -9600
+        ]
+      ],
+      "facts": [
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "hanno-weiter-hinab",
+      "do": "march",
+      "group": "hanno",
+      "from": "rauch +6",
+      "to": "rauch +13",
+      "via": [
+        [
+          -3400,
+          -11800
+        ]
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "hanno-ins-lager",
+      "do": "march",
+      "group": "hanno",
+      "from": "von-hinten +0.2",
+      "to": "von-hinten +4.2",
+      "via": [
+        "gallic-camp"
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "hanno-angriff",
+      "do": "attack",
+      "group": "hanno",
+      "from": "von-hinten +4.2",
+      "target": "gallier",
+      "via": [
+        [
+          -5300,
+          -12780
+        ]
+      ],
+      "contact": "von-hinten +14.8",
+      "to": "von-hinten +19.8",
+      "dies": [
+        1
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "vanish": {
+        "at": "die-wahl +12.5",
+        "seconds": 1
+      }
+    },
+    {
+      "id": "elefanten-am-ufer",
+      "do": "hold",
+      "group": "elefanten",
+      "from": "wer-da-uebersetzt +1",
+      "at": {
+        "line": [
+          [
+            -6546,
+            -12120
+          ],
+          [
+            -7985,
+            -14122
+          ]
+        ]
+      },
+      "facing": 110,
+      "fade": 1,
+      "vanish": {
+        "at": "der-fluss +4.9",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "elefanten-warten",
+      "do": "hold",
+      "group": "elefanten",
+      "from": "die-elefanten +0.3",
+      "fade": 1,
+      "vanish": {
+        "at": "die-floesse",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "numidier-reiten-aus",
+      "do": "hold",
+      "group": "numidier",
+      "from": "numidier +0.5",
+      "at": [
+        -3300,
+        -12300
+      ]
+    },
+    {
+      "id": "numidier-nach-sueden",
+      "do": "march",
+      "group": "numidier",
+      "from": "numidier +1",
+      "to": "numidier +7",
+      "via": [
+        [
+          -3500,
+          -13900
+        ]
+      ],
+      "vanish": 0.8
+    },
+    {
+      "id": "gesandte-kommen",
+      "do": "hold",
+      "group": "gesandte",
+      "from": "gesandte +0.5",
+      "at": [
+        -2500,
+        -11500
+      ]
+    },
+    {
+      "id": "gesandte-zum-heer",
+      "do": "march",
+      "group": "gesandte",
+      "from": "gesandte +1",
+      "to": "gesandte +9",
+      "via": [
+        [
+          -3000,
+          -11800
+        ]
+      ],
+      "vanish": {
+        "at": "die-rede.end",
+        "seconds": 0.5
+      }
+    },
+    {
+      "id": "reiterei-erscheint",
+      "do": "hold",
+      "group": "reiterei",
+      "from": "die-wahl +1",
+      "at": [
+        -3400,
+        -12300
+      ]
+    },
+    {
+      "id": "reiterei-zum-meer",
+      "do": "march",
+      "group": "reiterei",
+      "from": "die-wahl +2",
+      "to": "die-wahl +11",
+      "via": [
+        [
+          -3800,
+          -14600
+        ]
+      ],
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "reiterei-folgt",
+      "do": "march",
+      "group": "reiterei",
+      "from": "elefanten-drueben +3",
+      "to": "elefanten-drueben +8",
+      "via": [
+        [
+          -3700,
+          -13400
+        ]
+      ],
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "scipio-erscheint",
+      "do": "hold",
+      "group": "rom-heer",
+      "from": "leeres-lager +0.3",
+      "at": [
+        -4600,
+        -15600
+      ]
+    },
+    {
+      "id": "scipio-am-lager",
+      "do": "march",
+      "group": "rom-heer",
+      "from": "leeres-lager +0.5",
+      "to": "leeres-lager +8",
+      "via": [
+        [
+          -4300,
+          -14300
+        ]
+      ],
+      "facts": [
+        "scipio-three-days-late"
       ]
     }
   ],
@@ -2327,32 +2368,6 @@
       "from": "elefanten-drueben +3",
       "to": "nicht-folgen",
       "why": "The cavalry follows the army north; then Scipio at the empty camp, three days late."
-    }
-  ],
-  "fights": [
-    {
-      "a": "vorn",
-      "b": "gallier",
-      "from": "von-hinten +11",
-      "to": "von-hinten +16",
-      "loser": "gallier",
-      "dies": [],
-      "facts": [
-        "gauls-caught-from-behind"
-      ]
-    },
-    {
-      "a": "hanno",
-      "b": "gallier",
-      "from": "von-hinten +15",
-      "to": "von-hinten +19.8",
-      "loser": "gallier",
-      "dies": [
-        1
-      ],
-      "facts": [
-        "gauls-caught-from-behind"
-      ]
     }
   ],
   "highlights": [
