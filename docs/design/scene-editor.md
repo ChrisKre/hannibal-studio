@@ -54,6 +54,17 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 ## Built so far
 
 - **E1** (#247): `npm run studio` (`src/studio/serve.ts`, page `src/web/studio.ts`) lists the scenes and opens any of them on its own built stage (the page fetches `/stages/STAGE/`), with the preview's play, slider, beats, pan and zoom; a still from the editor is the `scene -- stills` call, and a test checks the bytes are equal. Read only: editing starts with the operations layer (#297) and sessions (#248).
+- **E2** (#248): the scene view is the editor's own page now (`src/web/editor.ts`; the preview stays read-only). Every change goes to the server as operations (`POST /session/apply`) and through the journal of #297 (`src/studio/journal.ts`); undo, redo (Ctrl+Z, Ctrl+Shift+Z), Discard (asks again when a scene changed from outside) and Keep (`src/studio/keep.ts`: one commit on `edit/SCENE-DATE` made beside the checkout, pushed, `gh pr create` or the compare page; the kept files are staged so that pulling main later goes through). A session left open by a crash is offered back on the next start: resume or discard. The owner's edits are not locked by themselves; locking after a hand edit comes with the gestures (#250).
+- **E3** (#249): the inspector and the layer list (`src/studio/inspect.ts`, pure, shared by page and tests): element, side, times as written and in seconds, facts, assume, why, locked; a click on the picture selects the nearest thing.
+- **E4** (#250): dragging the selected thing moves it (a group whole, with Alt only its key at that second; a caption to its new spot), with the lock, as one undo step.
+- **E5** (#251): times as handles on a bar of the beats, and −0,5 / +0,5 / jetzt per time; always written as beat + offset.
+- **E6** (#252): Ersetzen in the inspector lists what a group may become on its side (`/elements`), a counter for a counter first, released looks first, drafts marked; the `replace` operation keeps place, times, side and evidence and names dropped params.
+- **E7** (#253): after every change the scene's part of `npm run check` runs (`checkScenes` of #298); errors and warnings in a panel and on the object; Keep is disabled and refused by the server while there are errors.
+- **E8** (#254): a locked thing must say what backs it (facts, assume, why or without_fact), a check in `npm run check` (`src/studio/evidence.ts`); before a hand edit of a thing nothing backs, the editor asks for a one-line why, and for a thing with facts whether they still hold at the new place. It never writes a fact or a citation.
+- **E9** (#255): the timeline under the picture (`src/web/timeline.ts`): beats as a ruler, a track per object (camera, light, moods and realms one track of keys each), the second as a line; click to go there or to select, drag a key or a bar's end to retime, zoom with the buttons or Ctrl and the wheel.
+- **E10** (#256): "◆ Kamera hier" writes the picture as it stands (free camera) as a camera key with `keyHere` (`src/scene/keys.ts`), at beat + offset, with an ease and seconds to get there, locked.
+- **E11** (#257): "◆ Schlüssel hier" on a group keys its marks where they stand at that second, overriding the rule from there; the inspector says what moves it now (`whatMoves`). Words' in and out are their from and to (E5).
+- **E12** (#258): the ease of each camera key in the inspector; new keys take the ease picked beside "Kamera hier".
 
 ## User stories
 

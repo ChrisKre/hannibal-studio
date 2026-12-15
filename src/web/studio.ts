@@ -1,7 +1,7 @@
 /**
  * The editor page (`npm run studio`). Without `scene=` in the address it lists the scenes in content/scenes/; with it, it
- * shows that scene as the preview page does (src/web/preview.ts): play, the time slider, the beats, pan and zoom, and
- * stills drawn by headless Chrome. Slice 1, story E1 (#247); editing comes with the operations layer (#297).
+ * shows that scene in the editor's view (src/web/editor.ts, grown out of the preview page): play, the time slider, the
+ * beats, pan and zoom, stills drawn by headless Chrome, and the session (#248).
  */
 interface SceneEntry {
   id: string;
@@ -84,7 +84,8 @@ async function main(): Promise<void> {
   const back = el("a", { id: "back", href: `/?${look}` }, "← Szenen");
   document.head.append(el("style", {}, BACK));
   document.documentElement.append(back);
-  await import("./preview.ts");
+  const { main: edit } = await import("./editor.ts");
+  await edit();
 }
 
 main().catch((e: Error) => {
