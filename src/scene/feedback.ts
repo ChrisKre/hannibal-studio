@@ -7,7 +7,7 @@
  *   npm run storyboard -- round FILE   the issues one feedback round becomes (FILE: the episode's store documents)
  *   npm run storyboard -- note BRIEF   the message for the owner when version N of a brief is published
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { type Brief } from "./brief.ts";
 
@@ -183,7 +183,10 @@ function lanesOf(c: Comment): Lane[] {
  * Map, Export), the Scene one also listing the cards to keep, plus one bug for render errors. A round takes every board
  * comment on its brief saved before the request and not yet carried by an issue.
  */
-export function rounds(docs: StoreDocs, pageUrl: string): Round[] {
+/** The owner's corrections from the studio not yet answered (src/studio/corrections.ts), by brief, for the rounds. */
+export type OpenCorrections = Record<string, { id: string; line: string }[]>;
+
+export function rounds(docs: StoreDocs, pageUrl: string, corrections: OpenCorrections = {}): Round[] {
   docs = { ...docs, notes: pageNotes(docs.episode, docs.notes, docs.items) };
   const done = docs.issues ?? {};
   const all = (docs.notes.comments ?? []).filter(isBoardComment);
@@ -201,21 +204,25 @@ export function rounds(docs: StoreDocs, pageUrl: string): Round[] {
     const work = mine.filter((c) => lanesOf(c).length);
     const keep = mine.filter((c) => !lanesOf(c).length && !bug.includes(c));
     const issues: IssueDraft[] = [];
+    // The owner's studio corrections ride with the first open round of their brief (#260).
+    const fixes = (corrections[r.brief] ?? []).filter((k) => !taken.has(k.id));
+    fixes.forEach((k) => taken.add(k.id));
     for (const lane of ["scene", "map", "export"] as const) {
       const xs = order(work.filter((c) => lanesOf(c).includes(lane)));
-      if (!xs.length && !(lane === "scene" && keep.length)) continue;
+      if (!xs.length && !(lane === "scene" && (keep.length || fixes.length))) continue;
       // Each comment once, under the group of its first box that belongs to this lane.
       const groupOf = (c: Comment) => BOX.get((c.boxes ?? []).find((b) => BOX.get(b)?.lane === lane && !BOX.get(b)?.bug) ?? "")?.group;
       const groups = [...new Set(xs.map(groupOf).filter((g): g is string => !!g))];
       const byGroup = groups.map((g) => `### ${g}\n\n${xs.filter((c) => groupOf(c) === g).map(line).join("\n")}`);
       const free = xs.filter((c) => !(c.boxes ?? []).length);
       if (free.length) byGroup.push(`### Free text\n\n${free.map(line).join("\n")}`);
+      if (lane === "scene" && fixes.length) byGroup.push(`### What the owner corrected in the studio\n\nDo not undo these; do the same where the same thing comes up again (\`npm run storyboard -- lessons ${r.brief}\`).\n\n${fixes.map((k) => k.line).join("\n")}`);
       if (lane === "scene" && keep.length) byGroup.push(`### Keep (no work: mark these cards \`kept\`, put "do more" into the role's lessons)\n\n${keep.map((c) => line(c).replace("- [ ] ", "- ")).join("\n")}`);
       issues.push({
         title: `Storyboard ${r.brief} v${r.version}: ${lane === "scene" ? "the owner's feedback" : lane === "map" ? "the ground the owner asks for" : "voice and sound"}`,
         labels: ["story", `lane:${lane}`],
         body: head(byGroup.join("\n\n")),
-        comments: [...xs, ...(lane === "scene" ? keep : [])].map((c) => c.id),
+        comments: [...[...xs, ...(lane === "scene" ? keep : [])].map((c) => c.id), ...(lane === "scene" ? fixes.map((k) => k.id) : [])],
       });
     }
     if (bug.length)
@@ -255,7 +262,7 @@ export function note(b: Brief, title: string, pageUrl: string): string {
 }
 
 /** `storyboard round FILE` and `storyboard note BRIEF`. */
-export function storyboardCommand(root: string, args: string[], pageUrl: string): number {
+export async function storyboardCommand(root: string, args: string[], pageUrl: string): Promise<number> {
   const [what, arg] = args;
   if (what === "round" && arg) {
     const read = JSON.parse(readFileSync(arg, "utf8")) as StoreDocs;
@@ -265,7 +272,10 @@ export function storyboardCommand(root: string, args: string[], pageUrl: string)
       if (badBoxes(c).length) console.error(`comment ${c.id} names boxes that do not exist: ${badBoxes(c).join(", ")}`);
       if (badPin(c).length) console.error(`comment ${c.id} has a broken pin: ${badPin(c).join(", ")}`);
     }
-    console.log(JSON.stringify(rounds(docs, pageUrl), null, 2));
+    const { openCorrections, correctionLine } = await import("../studio/corrections.ts");
+    const briefs = existsSync(join(root, "content", "briefs")) ? readdirSync(join(root, "content", "briefs")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)) : [];
+    const fixes: OpenCorrections = Object.fromEntries(briefs.map((id) => [id, openCorrections(root, id).map((c) => ({ id: c.id, line: correctionLine(c) }))]));
+    console.log(JSON.stringify(rounds(docs, pageUrl, fixes), null, 2));
     return bad.length ? 1 : 0;
   }
   if (what === "note" && arg) {
@@ -276,6 +286,11 @@ export function storyboardCommand(root: string, args: string[], pageUrl: string)
     console.log(note(b, e.number ? `Episode ${e.number}, ${e.title}` : b.episode, pageUrl));
     return 0;
   }
-  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | series STORE.json");
+  if (what === "lessons" && arg) {
+    const { lessons } = await import("../studio/corrections.ts");
+    console.log(lessons(root, arg));
+    return 0;
+  }
+  console.error("Usage: npm run storyboard -- round STORE.json | note BRIEF | lessons BRIEF | series STORE.json");
   return 1;
 }

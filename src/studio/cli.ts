@@ -18,6 +18,8 @@
  *   pick PICKS.json                                the owner's picks from a set, applied as one batch (#302)
  *   changes [--json]                               what changed in the session, object by object, and who (#259)
  *   reject SCENE:OBJECT…                           those objects back as the session began (#259)
+ *   corrections [--why TEXT] [--dry]               the owner's corrections in this session, added to each brief's
+ *                                                  content/corrections/BRIEF.json (on keep, #260)
  *
  * A batch is `{ "note": "…", "ops": [ { "scene": "…", "op": "move", … }, … ] }` or a list of operations
  * (docs/content.md#operations-and-the-journal-srcstudio). From here the operations are the agent's; `--who owner`
@@ -28,6 +30,7 @@ import { readFileSync } from "node:fs";
 import { Studio } from "./journal.ts";
 import { type Op, Refused, type Who } from "./ops.ts";
 import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, stills } from "./tools.ts";
+import { recordCorrections, sessionCorrections, correctionLine } from "./corrections.ts";
 import { lockErrors, pickBatch, type Picks, readTakes, rejectBatch, sessionChanges, takeResult, takeStills } from "./takes.ts";
 
 /** `--name value` taken out of the arguments. */
@@ -207,6 +210,15 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
       }
       return lockErrors(xs).length ? 1 : 0;
     }
+    if (sub === "corrections") {
+      const why = option(args, "--why");
+      const dry = flag(args, "--dry");
+      const st = new Studio(root);
+      const cs = dry ? sessionCorrections(st, why) : recordCorrections(root, st, why);
+      for (const c of cs) console.log(`${c.brief}: ${correctionLine(c, false)}`);
+      console.log(cs.length ? `${cs.length} correction${cs.length === 1 ? "" : "s"} ${dry ? "would be added" : "added to content/corrections/"}` : "No corrections by the owner in this session, or all are recorded already.");
+      return 0;
+    }
     if (sub === "reject") {
       if (!args.length) throw new Refused("reject SCENE:OBJECT…");
       const st = new Studio(root);
@@ -224,6 +236,6 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT…");
+  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT… | corrections [--why TEXT]");
   return 1;
 }
