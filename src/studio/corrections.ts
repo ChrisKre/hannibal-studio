@@ -103,8 +103,12 @@ export function sessionCorrections(st: Studio, why?: string): Correction[] {
       for (const { id: brief, brief: b } of briefsOf(st.root, c.scene)) {
         const key = `${brief}|${c.scene}|${object}|${how}`;
         const x = by.get(key) ?? { id: "", brief, version: b.version, scene: c.scene, object, how, boxes: [], what: [], ...(why ? { why } : {}), at: e.when };
-        for (const box of boxesOf(e.op, object)) if (!x.boxes.includes(box)) x.boxes.push(box);
-        x.what.push(describe(c).replace(`${c.scene}/`, ""));
+        // An owner's edit locks what it touches (#300): that lock says "keep this", not a change of its own.
+        const lockOnly = how === "hand" && c.path[c.path.length - 1] === "locked";
+        const lockedNow = (v: unknown) => typeof v === "object" && v !== null && (v as { locked?: boolean }).locked === true;
+        const boxes = lockOnly ? ["keep"] : [...boxesOf(e.op, object), ...(how === "hand" && lockedNow(c.new) && !lockedNow(c.old) ? ["keep"] : [])];
+        for (const box of boxes) if (!x.boxes.includes(box)) x.boxes.push(box);
+        if (!lockOnly) x.what.push(describe(c).replace(`${c.scene}/`, ""));
         x.at = e.when;
         by.set(key, x);
       }
