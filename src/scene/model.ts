@@ -46,6 +46,13 @@ export interface RouteFile {
 export type Pos = Pair | { route: number; across?: number } | string | { place: string; shift?: Pair };
 
 /**
+ * Set on any object of a scene file (a key, a group, a text, a place, the file itself): the owner's hand, which the
+ * agent's operations leave alone (src/studio/ops.ts, #297). Drawing ignores it.
+ */
+export interface Lockable {
+  locked?: boolean;
+}
+/**
  * How a change moves from the value before to its own (#258): `in-out` starts and stops gently (the default, what
  * every change did before eases could be picked), `linear` keeps one speed, `in` starts gently and arrives at speed,
  * `out` leaves at speed and stops gently, `hold` keeps the value before until the change's end and then jumps.
@@ -57,7 +64,7 @@ export const EASES: readonly Ease[] = ["linear", "in", "out", "in-out", "hold"];
  * A change that starts `at` and takes `seconds` (0: a cut), or lasts `until` a time of the script instead: then it
  * stretches with the beats when a real voice makes them longer. `ease` says how it moves (in-out unless said).
  */
-export interface Change {
+export interface Change extends Lockable {
   at: string;
   seconds?: number;
   until?: string;
@@ -94,7 +101,7 @@ export interface GroupKey extends Change {
 /** What a group's marks are signs of. Boats, ships and elephants are signs too: a count of marks is never a number. */
 export type GroupKind = "allobroges" | "carthaginians" | "column" | "fire" | "gauls" | "romans" | "boats" | "ships" | "elephants" | "horses" | "hanno";
 export const GROUP_KINDS: readonly GroupKind[] = ["allobroges", "carthaginians", "column", "fire", "gauls", "romans", "boats", "ships", "elephants", "horses", "hanno"];
-export interface Group {
+export interface Group extends Lockable {
   id: string;
   /** The old way to say who and what at once; a group now names an `element` and a `side` instead (#182). Filled in from them when left out. */
   kind: GroupKind;
@@ -162,19 +169,19 @@ function kindOf(element: string, side: Side, who?: string): GroupKind {
   return who === "hanno" ? "hanno" : "carthaginians";
 }
 
-export interface Fall {
+export interface Fall extends Lockable {
   group: string;
   /** Which mark, counted from the last of the group. */
   mark: number;
   at: string;
 }
-export interface Flash {
+export interface Flash extends Lockable {
   at: string;
   on: Pos;
   seconds?: number;
   facts?: string[];
 }
-export interface Text {
+export interface Text extends Lockable {
   text: string;
   from: string;
   to: string;
@@ -188,7 +195,7 @@ export interface Text {
   fade_in?: number;
   fade_out?: number;
 }
-export interface Arrow {
+export interface Arrow extends Lockable {
   from: Pos;
   to: Pos;
   at: string;
@@ -201,7 +208,7 @@ export interface Arrow {
  * Marks are paired by their order in each group. A claim like any other: it names its facts, or says in `assume` why
  * the picture shows a fight the sources only imply.
  */
-export interface Fight {
+export interface Fight extends Lockable {
   a: string;
   b: string;
   from: string;
@@ -219,7 +226,7 @@ export interface Fight {
  * A volley of arrows (storyboard v5): from the marks of one group, arcs through the air onto another group's marks or a
  * place, and the arrows stay stuck in the ground a moment. For fighting at a distance with bows.
  */
-export interface Volley {
+export interface Volley extends Lockable {
   at: string;
   /** The group that shoots. */
   shooters: string;
@@ -238,7 +245,7 @@ export interface Volley {
  * to its last over `seconds`, breathes while the voice names it, and fades by `to`. A gesture that points: it claims no
  * more than the line it follows, which says `why` it runs where it does.
  */
-export interface Highlight {
+export interface Highlight extends Lockable {
   points: Pos[];
   from: string;
   to: string;
@@ -263,7 +270,7 @@ export interface TimeKey extends Change {
   assume?: string;
 }
 /** A column of smoke rising from a place, from `at` for `seconds`. A claim like any other: it names its facts. */
-export interface Smoke {
+export interface Smoke extends Lockable {
   at: string;
   on: Pos;
   seconds: number;
@@ -284,7 +291,7 @@ export interface RealmKey extends Change {
  * the plate fills. Before it starts the area is not shown. Driven by an event with its day (content/events/), never
  * by a picture alone; the area must hold in the year shown then.
  */
-export interface Grow {
+export interface Grow extends Lockable {
   area: string;
   at: string;
   /** How long it takes; 4 seconds unless said. */
@@ -295,7 +302,7 @@ export interface Grow {
  * A spotlight (#213): the world greys and darkens, and the plates of the named realms (area ids or the realm file's
  * sides) lift, their shadows deepening, while the voice names them. A mood: it claims nothing.
  */
-export interface Spotlight {
+export interface Spotlight extends Lockable {
   on: string[];
   from: string;
   to: string;
@@ -303,11 +310,11 @@ export interface Spotlight {
   seconds?: number;
 }
 /** A place the scene names, in stage metres, with why it stands there. */
-export interface NamedPlace {
+export interface NamedPlace extends Lockable {
   at: Pair;
   why: string;
 }
-export interface SceneFile {
+export interface SceneFile extends Lockable {
   format: 1;
   title: string;
   script: string;
@@ -483,7 +490,7 @@ const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
 /** The scene with its times worked out and its route loaded: still plain data. */
 export interface Scene {
   /** The file with its optional lists filled in, so that drawing never asks whether they exist. */
-  file: Required<Omit<SceneFile, "route" | "status" | "snow">> & Pick<SceneFile, "route" | "status" | "snow">;
+  file: Required<Omit<SceneFile, "route" | "status" | "snow" | "locked">> & Pick<SceneFile, "route" | "status" | "snow" | "locked">;
   route: RouteFile | null;
   /** Named places in stage metres: the stage's marks and places, and the scene's own over them. */
   named: Record<string, Pair>;

@@ -39,6 +39,8 @@ Battle maps are the channel's heart (owner, 7 Dec: battles and strategies). Coun
 
 A switch colours the whole picture by how sure it is: from a fact, reckoned, guessed, invented for the picture. Click anything and see its passages. **Rival theories become alternative takes.** The route over Col Clapier or Col du Traversette, or the Gauls' camp here or there, can be toggled in the editor and in the film ("some think…"). Drag a fact from the fact drawer onto the timeline to make a beat or an element from it. A hand edit that would claim something no source says asks for a fact or a reason (story #254). The promise of the channel becomes visible in the tool.
 
+**Built (#307):** the lens in the preview (`Beleg-Linse`: the picture greys, each thing is outlined in green for fact, blue for reckoned, amber for assumed, red for invented; a click shows its facts with their passages and supporting words marked, or its `assume`, `why` or note) and on the Episode pages (a switch over the storyboard stills colours each placed cast entry; a tap shows its facts or why). The sorting is `src/scene/lens.ts`, plain data, so the editor takes it as it is. The film never draws it (a test holds frame and render to that). Rival takes in the lens are #308.
+
 ### 5. Maps of any place, time and scale
 
 Not a globe, but the effect of one (owner, 8 Dec):

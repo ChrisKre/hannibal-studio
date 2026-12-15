@@ -40,12 +40,12 @@ export function withKey<K extends { at: string }>(keys: K[], key: K, beats: Beat
 
 /**
  * What the inspector says about a group at a second (#257): "intent X" while compiled motion moves it, "key at Y"
- * where a hand key overrides it, nothing before it stands anywhere.
+ * where a hand key overrides it ("locked" when it is the owner's), nothing before it stands anywhere.
  */
 export function whatMoves(scene: Scene, group: string, t: number): string | null {
   const g = scene.file.groups.find((x) => x.id === group);
   if (!g) throw new Error(`no group "${group}"`);
   const d = drivenBy(g.keys, t, (w) => timeOf(w, scene.beats));
   if (!d) return null;
-  return d.by === "intent" ? `intent ${d.intent} (from ${d.at})` : `key at ${d.at}`;
+  return d.by === "intent" ? `intent ${d.intent} (from ${d.at})` : `key at ${d.at}${d.locked ? ", locked" : ""}`;
 }

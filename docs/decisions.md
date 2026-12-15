@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 15 December 2026: only the editor works
+
+| Decision | Why |
+|---|---|
+| **Every lane pauses except Studio app, which builds the studio** ([#246](https://github.com/ChrisKre/hannibal-studio/issues/246), [#296](https://github.com/ChrisKre/hannibal-studio/issues/296)); **the limit of three active lanes is lifted**, and the studio's stories are built in parallel threads (owner, 15 Dec, project chat: "pause all the lanes but editor… implement in parallel if possible. No limitations"). The studio's work may touch the Scene lane's scene format and compiler (#299, #300) while Scene is paused. The nightly Read, Propose and Verify routines keep running (read as work lanes only; the owner may stop them). Ready on his word: #247-#260, #297-#302, #307 | The owner wants the editor and the agent-first studio before more films |
+
 ## 15 December 2026: the studio, thought big
 
 | Decision | Why |

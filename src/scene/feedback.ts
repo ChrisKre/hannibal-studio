@@ -61,7 +61,44 @@ export interface Comment {
   t?: [number, number];
   version?: number;
   brief?: string;
+  /** A spot the owner tapped in the card's picture (#301). */
+  pin?: Pin;
 }
+/**
+ * A pin (#301): the spot in a frame the owner tapped, as the scene, the second of that frame, the stage point under it
+ * in metres (east, north, as the scene's camera saw it) and where it sits in the picture (0,0 top left, 1,1 bottom
+ * right). The picture is the card's still, or its second picture (`also`).
+ */
+export interface Pin {
+  scene: string;
+  t: number;
+  at: [number, number];
+  frac: [number, number];
+  picture?: "still" | "also";
+}
+/** The camera of a picture: its centre in stage metres and metres per layout unit (1280 × 720 units, as `View`). */
+export interface PinView {
+  x: number;
+  y: number;
+  mpu: number;
+}
+/** The stage point under a spot of the picture: the inverse of placement's `frac` (src/scene/placement.ts). The page
+ *  runs the same sum (`pinAt` in episode-page.html); a test holds the two together. */
+export function pinPoint(v: PinView, [fx, fy]: [number, number]): [number, number] {
+  return [Math.round(v.x + (fx - 0.5) * 1280 * v.mpu), Math.round(v.y - (fy - 0.5) * 720 * v.mpu)];
+}
+/** What is wrong with a saved pin; a bad one is a page bug, not something to file. */
+export function badPin(c: Comment): string[] {
+  const p = c.pin;
+  if (!p) return [];
+  const out: string[] = [];
+  if (!p.scene) out.push("no scene");
+  if (!Number.isFinite(p.t) || p.t < 0) out.push("no second");
+  if (!Array.isArray(p.at) || p.at.length !== 2 || !p.at.every(Number.isFinite)) out.push("no stage point");
+  if (!Array.isArray(p.frac) || p.frac.length !== 2 || !p.frac.every((x) => Number.isFinite(x) && x >= 0 && x <= 1)) out.push("not inside the picture");
+  return out;
+}
+const pinWords = (p: Pin) => `pin at ${p.at[0]}, ${p.at[1]} m (east, north) in scene \`${p.scene}\` at ${p.t} s, ${Math.round(p.frac[0] * 100)}% across and ${Math.round(p.frac[1] * 100)}% down the ${p.picture === "also" ? "second picture" : "still"}`;
 export interface RoundRequest {
   to: "storyboard-round";
   brief: string;
@@ -130,7 +167,7 @@ export function badBoxes(c: Comment): string[] {
 function line(c: Comment): string {
   const beat = c.on.slice("board:".length);
   const boxes = (c.boxes ?? []).map((b) => `${BOX.get(b)?.label ?? b}${c.choice?.[b] ? ` (${c.choice[b]})` : ""}`);
-  const where = [`beat \`${beat}\``, c.element ? `element "${c.element}"` : "", c.t ? `${c.t[0]}–${c.t[1]} s` : "", c.version ? `v${c.version}` : ""].filter(Boolean).join(", ");
+  const where = [`beat \`${beat}\``, c.element ? `element "${c.element}"` : "", c.t ? `${c.t[0]}–${c.t[1]} s` : "", c.pin ? pinWords(c.pin) : "", c.version ? `v${c.version}` : ""].filter(Boolean).join(", ");
   const quote = c.text ? `\n  > ${c.text.replace(/\n+/g, "\n  > ")}` : "";
   return `- [ ] **${c.must ? "Must change" : "Suggestion"}**, ${where}: ${boxes.join("; ") || "no box"} (comment \`${c.id}\`)${quote}`;
 }
@@ -223,8 +260,11 @@ export function storyboardCommand(root: string, args: string[], pageUrl: string)
   if (what === "round" && arg) {
     const read = JSON.parse(readFileSync(arg, "utf8")) as StoreDocs;
     const docs = { ...read, notes: pageNotes(read.episode, read.notes ?? {}, read.items) };
-    const bad = (docs.notes.comments ?? []).filter((c) => badBoxes(c).length);
-    for (const c of bad) console.error(`comment ${c.id} names boxes that do not exist: ${badBoxes(c).join(", ")}`);
+    const bad = (docs.notes.comments ?? []).filter((c) => badBoxes(c).length || badPin(c).length);
+    for (const c of bad) {
+      if (badBoxes(c).length) console.error(`comment ${c.id} names boxes that do not exist: ${badBoxes(c).join(", ")}`);
+      if (badPin(c).length) console.error(`comment ${c.id} has a broken pin: ${badPin(c).join(", ")}`);
+    }
     console.log(JSON.stringify(rounds(docs, pageUrl), null, 2));
     return bad.length ? 1 : 0;
   }

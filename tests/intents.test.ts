@@ -149,13 +149,13 @@ test("Hand keys override the compiled motion only where they are set", () => {
   for (const t of [1, 3.5, 5, 12]) near(xy(dimmed, "x", t), xy(plain, "x", t));
   assert.equal(marks(dimmed, 5)[0]!.alpha, 0.5);
   // A key that places it wins from its time until the next compiled move, which starts from where the key left it.
-  const moved = scene({ groups: [{ ...foot("x"), keys: [{ at: "a +7", seconds: 1, points: [[4000, -1000]] }] }], intents });
+  const moved = scene({ groups: [{ ...foot("x"), keys: [{ at: "a +7", seconds: 1, points: [[4000, -1000]], locked: true }] }], intents });
   near(xy(moved, "x", 5), xy(plain, "x", 5));
   near(xy(moved, "x", 9), [4000, -1000]);
   near(xy(moved, "x", 14), [4000, 4000]);
   const s = resolve(moved, script, null);
   assert.equal(whatMoves(s, "x", 5), "intent los (from 2)");
-  assert.equal(whatMoves(s, "x", 9), "key at a +7");
+  assert.equal(whatMoves(s, "x", 9), "key at a +7, locked");
   assert.equal(whatMoves(s, "x", 11), "intent weiter (from 10)");
 });
 
@@ -196,4 +196,20 @@ test("Key here: the picture as it stands, as its beat and an offset that stretch
   // Play goes through it.
   const s = resolve(scene({ camera: cam }), script, null);
   assert.ok(Math.abs(momentOf(s, 14.5).view.mpu - (12.35 * 1000) / 1280) < 1e-9);
+});
+
+test("The operations layer changes intents like any other part of the file; the owner's locked key stays", async () => {
+  const { applyOp, Refused } = await import("../src/studio/ops.ts");
+  const intents: Intent[] = [
+    { id: "da", do: "hold", group: "x", from: "a", at: [0, 0] },
+    { id: "los", do: "march", group: "x", from: "a +2", to: "a +6", via: [[4000, 0]] },
+  ];
+  const files = { s: scene({ groups: [{ ...foot("x"), keys: [{ at: "b", points: [[0, 500]], locked: true }] }], intents }) };
+  const ctx = { script: () => script };
+  applyOp(files, { scene: "s", op: "set", target: "intents/los", field: "to", value: "a +8" }, "agent", ctx);
+  assert.equal(files.s.intents![1]!.to, "a +8");
+  near(xy(files.s, "x", 8), [4000, 0]);
+  near(xy(files.s, "x", 15), [0, 500]);
+  assert.throws(() => applyOp(files, { scene: "s", op: "remove", target: "groups/x/keys/0" }, "agent", ctx), Refused);
+  assert.throws(() => applyOp(files, { scene: "s", op: "set", target: "intents/los", field: "via", value: [] }, "agent", ctx), /would not hold: intent los: a march names the places/);
 });

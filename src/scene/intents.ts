@@ -307,12 +307,12 @@ export function marchProblems(intents: Intent[], groups: Group[], ctx: IntentCon
 }
 
 /** What drives a group's place at `t`, for the editor's inspector (#257): the intent whose key moved it last, or a hand key. */
-export function drivenBy(keys: GroupKey[], t: number, time: (when: string) => number): { by: "intent"; intent: string; at: string } | { by: "key"; at: string } | null {
+export function drivenBy(keys: GroupKey[], t: number, time: (when: string) => number): { by: "intent"; intent: string; at: string } | { by: "key"; at: string; locked: boolean } | null {
   let found: GroupKey | null = null;
   for (const k of keys) {
     if (time(k.at) > t) break;
     if (k.points || k.line || k.along || k.shift || k.across !== undefined) found = k;
   }
   if (!found) return null;
-  return found.intent ? { by: "intent", intent: found.intent, at: found.at } : { by: "key", at: found.at };
+  return found.intent ? { by: "intent", intent: found.intent, at: found.at } : { by: "key", at: found.at, locked: found.locked === true };
 }
