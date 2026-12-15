@@ -1,0 +1,9 @@
+{
+  "fact": "punic-army-at-cannae",
+  "hash": "673dad0cf07a175055a6c472c76425f839b3658f82f83ef920c830634ce9ed7b",
+  "verdict": "supported",
+  "reason": "Shuckburgh 3.114 says \"The whole strength of the Carthaginian cavalry was ten thousand, but that of their foot was not more than forty thousand, including the Celts\". Livy 22.46 [6] says \"The whole amount of infantry standing in battle-array was forty thousand, of cavalry ten\"; the elliptical \"ten\" means ten thousand. Neither Greek nor Latin originals are given, so this rests on the translations.",
+  "by": "fact-verifier",
+  "date": "2026-12-15",
+  "doubted": true
+}

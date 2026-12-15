@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Aemilius left ten thousand infantry in his camp so that, if Hannibal took his whole army into the field, they could break into his camp and take the baggage, or, if Hannibal left a guard there, the enemy in the field would be fewer",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "Lucius Aemilius left ten thousand infantry in his camp that, in case Hannibal should disregard the safety of his own camp, and take his whole army on to the field, they might seize the opportunity, while the battle was going on, of forcing their way in and capturing the enemy’s baggage"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "if, on the other hand, Hannibal should, in view of this contingency, leave a guard in his camp, the number of the enemy in the field might thereby be diminished"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Ten thousand Romans stay behind to strike at Hannibal's camp",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3829eca45e51bf56c7970f9175093d8992ea1478a5c532303d4394f7cc26f005"
+  }
+}

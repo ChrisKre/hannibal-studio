@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says that, with corn short in Hannibal's camp before he left it for Apulia, there was a report that the mercenaries, the Spanish above all, planned to go over to the enemy, and it is affirmed that Hannibal himself sometimes thought of fleeing into Gaul with his cavalry, leaving all his infantry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-43",
+      "words": "there being a report that the mercenaries, particularly the Spanish, had formed a plan of passing over to the enemy"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "it is affirmed that Hannibal himself too sometimes entertained thoughts of flying into Gaul, so that, having left all his infantry, he might hurry away with his cavalry"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "in consequence of the scarcity of corn"
+    },
+    {
+      "source": "livy-spillan-22-43",
+      "words": "he resolved to depart thence into the regions of Apulia"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Did Hannibal think of running? Livy passes on the story",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-flight-doubted"
+  ],
+  "compared": {
+    "hash": "59e0a970266e15e341e9c31457af9d24d6671d7e672b5b900de565692d20276f"
+  }
+}

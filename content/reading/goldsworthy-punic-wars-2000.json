@@ -420,5 +420,77 @@
       "covered": [],
       "note": "Endnote 7: Polybius 3.110.2-11, Livy 22.44.1-3. Rival: skirmish-on-the-march (Polybius: on the march, Terentius' day) against livy-skirmish-1700 (Livy 22.41: foragers, Paulus' day). Polybius' 'within sight' at 3.110.1 is Shuckburgh's; the Greek says only that they came up on the second day. Not written: Goldsworthy's points on the citizen militia's morale and on supply pressing for an early battle (his reading; a later run may add them)"
     }
+  },
+  "p203": {
+    "date": "2026-12-15",
+    "hash": "3486d41dd1621b030f41335d80c7cd1c0b513ba6d1cf1a091a95614b49780060",
+    "facts": [
+      "livy-hannibal-thinks-of-gaul",
+      "goldsworthy-flight-doubted",
+      "goldsworthy-both-need-battle",
+      "hannibal-camps-by-larger-roman-camp",
+      "goldsworthy-camp-san-ferdinando",
+      "goldsworthy-31-july-1-august",
+      "hannibal-offers-battle-216",
+      "numidians-raid-the-watering",
+      "livy-consuls-quarrel-at-cannae"
+    ],
+    "covered": [
+      "hannibal-ten-days-corn"
+    ],
+    "note": "Endnote 8: Livy 22.40.7-8 (covered by hannibal-ten-days-corn), Erdkamp (not in the library); the Gisgo quip is Plutarch, Fabius Maximus 15.2-3, which is NOT in the library, so it is not written (a queue entry for the owner). Endnote 9: Polybius 3.112.1-5, Livy 22.44.4-45.4; Connolly (1981) p184 for the San Ferdinando spur (not in the library). Livy 22.43.4 written as livy-hannibal-thinks-of-gaul; rival goldsworthy-flight-doubted. Not written: Polybius 3.112's account of Rome's fear, prodigies and sacrifices, and the soldiers chafing at the delay (fact count)"
+  },
+  "p204": {
+    "date": "2026-12-15",
+    "hash": "bfd032806efa4f3a4d21ca37ff728723a6033584e33ea844a7d5a1f9b56d5678",
+    "facts": [
+      "livy-varro-without-consulting",
+      "goldsworthy-paullus-agreed",
+      "goldsworthy-red-vexillum",
+      "romans-cross-and-form-one-line",
+      "roman-wings-at-cannae",
+      "maniples-deeper-than-usual",
+      "roman-army-at-cannae",
+      "goldsworthy-roman-cavalry-216"
+    ],
+    "covered": [],
+    "note": "Endnote 10: Livy 22.45.5; Connolly (1981) pp184-6 suggests Paullus was in command that day (not in the library, Goldsworthy calls it impossible to prove; not written). Endnote 12: Polybius 3.113.1-5, Livy 22.45.5-8. Rival: livy-varro-without-consulting against goldsworthy-paullus-agreed. Not written: Goldsworthy's estimate of 55,000 heavy infantry, 15,000 velites and 50-70 ranks (fact count)"
+  },
+  "p205": {
+    "date": "2026-12-15",
+    "hash": "1a46816996b8e69fa5a59532a3d2cd50086441d6ce2d1fc4c730f7be6d7edb6a",
+    "facts": [
+      "goldsworthy-why-so-deep",
+      "roman-commanders-at-cannae",
+      "goldsworthy-angled-south-west",
+      "goldsworthy-roman-plan"
+    ],
+    "covered": [],
+    "note": "Endnote 11: Livy 27 on the Metaurus commanders (not read here). Polybius 3.114 and Livy 22.45.7-8 written as roman-commanders-at-cannae; it names Atilius in the centre, so it is linked as a rival of livy-atilius-sent-home. Goldsworthy's 'facing roughly south-west' refines Polybius' 'south' (3.113, τὴν πρὸς μεσημβρίαν); not linked as a rival"
+  },
+  "p206": {
+    "date": "2026-12-15",
+    "hash": "c95d73e26cc32b47f0c4124fcb195a63baf9ce41ecddeb643b15a8503fba41a5",
+    "facts": [
+      "goldsworthy-roman-plan",
+      "aemilius-leaves-ten-thousand"
+    ],
+    "covered": [],
+    "note": "Endnote 12 as p204. Endnote 13: Livy 44.37 and 35.4 (other wars, not read); Lazenby (1978) p79, one legion and its ala (not in the library). The 10,000 men are Polybius 3.117 (aemilius-leaves-ten-thousand). Not written: Goldsworthy's doubt that they were the triarii (fact count)"
+  },
+  "p207": {
+    "date": "2026-12-15",
+    "hash": "1aa2ee67b3929e89c4884be8db1f56035ed17029344712e307a920a9b0e324a1",
+    "facts": [
+      "hannibal-crosses-at-two-places",
+      "punic-line-at-cannae",
+      "crescent-line",
+      "punic-army-at-cannae",
+      "polybius-hanno-on-the-right",
+      "livy-maharbal-on-the-right",
+      "goldsworthy-libyans-hidden"
+    ],
+    "covered": [],
+    "note": "Endnote 14 (on p208): Polybius 3.113.6-114.8, Livy 22.46.1-7. Rival: polybius-hanno-on-the-right against livy-maharbal-on-the-right. Not written: Goldsworthy's breakdown of the 40,000 infantry (light infantry, about 32,000 close order, perhaps 20,000 Celts) and of the cavalry wings (fact count); Polybius 3.114 / Livy 22.46 on arms, dress and the sun are left for p208"
   }
 }

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks the whole Roman army occupied a front of between 1 and 2 miles and was distinctly probably angled back from the river, facing roughly south-west, to fit into the plain",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p205"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Slanted back from the river, Goldsworthy thinks, to fit the narrow plain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2ff3ac3ff7fe6cd3862821bb7b3a1080725477884fa9bed666aefdd57827a8f5"
+  }
+}

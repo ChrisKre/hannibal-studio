@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal offers battle and his Numidians raid the Roman watering",
+  "facts": [
+    "hannibal-offers-battle-216",
+    "numidians-raid-the-watering",
+    "goldsworthy-31-july-1-august",
+    "livy-consuls-quarrel-at-cannae",
+    "goldsworthy-both-need-battle"
+  ],
+  "who": [
+    "hannibal",
+    "aemilius-paullus",
+    "terentius-varro",
+    "numidian-cavalry"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-camps-across-the-aufidus"
+  ]
+}

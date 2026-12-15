@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that both armies needed to seek battle soon: with the Romans so close, Hannibal could no longer risk spreading his army out to forage, and supply problems would otherwise push either side to retreat or disperse, both dangerous",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Supplies pushed both armies towards a battle, Goldsworthy argues",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "238abc87022938931f3eef0dc80b78018a329cf943415a54960e6dde77673852"
+  }
+}

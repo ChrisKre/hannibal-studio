@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius and Livy say Hannibal put the Iberian (Spanish) and Celtic (Gallic) horse on his left by the river, opposite the Roman cavalry, and the Numidian horse on his right; in the infantry centre the Iberians and Celts stood between two halves of the Libyan (African) heavy infantry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "On his left wing, close to the river, he stationed the Iberian and Celtic horse opposite the Roman cavalry; and next to them half the Libyan heavy-armed foot; and next to them the Iberian and Celtic foot; next, the other half of the Libyans, and, on the right wing, the Numidian horse"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "The Gallic and Spanish cavalry he placed in the left wing, opposite the Roman cavalry"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "the right wing was assigned to the Numidian cavalry"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "both extremities of it were composed of Africans, between which Gauls and Spaniards were placed"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Africans at both ends, Gauls and Spaniards in the middle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f9ce64dca23d398afb57410f33fce83bbf9eeafafac12dff128766c39e070acf"
+  }
+}

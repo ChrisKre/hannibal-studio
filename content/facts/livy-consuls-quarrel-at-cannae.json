@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Hannibal drew up his line and provoked the Romans with his Numidians, and the Roman camp fell again into mutiny and the consuls' disagreement: Paulus pointed Varro to the rashness of Sempronius and Flaminius, Varro pointed to Fabius as an example for timid generals",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-44",
+      "words": "formed his line, and provoked the enemy by a skirmishing attack with his Numidians"
+    },
+    {
+      "source": "livy-spillan-22-44",
+      "words": "the Roman camp began again to be embroiled by a mutiny among the soldiers, and the disagreement of the consuls"
+    },
+    {
+      "source": "livy-spillan-22-44",
+      "words": "Paulus instanced to Varro the temerity of Sempronius and Flaminius; while Varro pointed to Fabius, as a specious example to timid and inactive generals"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Paulus warns of Sempronius and Flaminius, Varro mocks Fabius",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5875c4f112d4e4c90e06dc520f021e0eef29f3cef266a08e3c7811bf5c239bde"
+  }
+}

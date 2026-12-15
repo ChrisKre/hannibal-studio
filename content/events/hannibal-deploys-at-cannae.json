@@ -1,0 +1,28 @@
+{
+  "title": "Hannibal crosses and draws up his crescent",
+  "facts": [
+    "hannibal-crosses-at-two-places",
+    "punic-line-at-cannae",
+    "crescent-line",
+    "punic-army-at-cannae",
+    "polybius-hanno-on-the-right",
+    "livy-maharbal-on-the-right",
+    "goldsworthy-libyans-hidden"
+  ],
+  "who": [
+    "hannibal",
+    "mago",
+    "maharbal",
+    "numidian-cavalry"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "romans-deploy-at-cannae"
+  ]
+}

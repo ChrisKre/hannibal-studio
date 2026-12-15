@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius and Livy say Hannibal sent his Balearic slingers and other light troops across the river ahead of his army, then led the rest out of camp and across and drew them up facing the Romans; Polybius says the main body crossed at two places",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "Hannibal brought his Balearic slingers and spearmen across the river, and stationed them in advance of his main body"
+    },
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "getting them across the river at two spots, drew them up opposite the enemy"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "κατὰ διττοὺς τόπους"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "having sent before him the Baliares and other light-armed troops, crossed the river, and placed his troops in line of battle"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal takes up the challenge and crosses the river at two places",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b23e758a7c93d40f60b761a55c9f61b453383a7608c6315d9c88091a50effe0a"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that early on 2 August Varro had the red vexillum, the square flag carried by the consul's bodyguard, displayed outside his tent, the traditional signal for battle, and that orders had probably gone to the tribunes in the night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p204"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A red flag outside the consul's tent: the signal for battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "472ee395e2ca54484efc8c25e1d4c5e1decd4ed62b895f1fcc5c7184b2bcebc0"
+  }
+}

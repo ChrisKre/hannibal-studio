@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy reckons the Roman cavalry on the right should have been 2,400 strong if all eight legions had their full horse, leaving the Latin and allied cavalry on the left probably around 3,600, fewer than the allies usually supplied, perhaps because of the losses of Centenius' force the year before",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p204"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Fewer allied horsemen than usual, perhaps a scar of the year before",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a466726f9ca0f53a349c8e77aafbd436b3ce2e7b193776fdd0929091f33b4a0e"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says Livy has many of Hannibal's mercenaries, the Spanish above all, close to desertion before the battle, and Hannibal even supposed to have considered a run for Gaul with his senior officers and cavalry, but that this desperation may simply be another way of stressing how wise Fabius' strategy was",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy suspects the story of Hannibal's despair may be there to praise Fabius",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-thinks-of-gaul"
+  ],
+  "compared": {
+    "hash": "a1b9a6ef078a78e08384f03fac160b2069576b6168849647ebe7044e99924dd7"
+  }
+}

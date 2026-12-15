@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks it probable, though the source does not make it clear, that the two halves of the Libyans, each about a legion strong and formed in deep columns, stood behind the ends of the Spanish and Celtic line, out of the Romans' sight, and that they may have been the second column, crossing the river upstream",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p207"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Were the Libyans out of sight? Goldsworthy thinks probably",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a631daaf9c475c3a57cc2f0da2efb2141dc3b3fa4482e9d10a0bffcc75b06b62"
+  }
+}

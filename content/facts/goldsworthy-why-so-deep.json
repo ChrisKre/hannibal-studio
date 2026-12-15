@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy explains the deep Roman formation: the plain between the hills and the river was narrow, a deeper, narrower block kept its order better on the move, more than half the army were recent recruits, it created great forward pressure and made flight harder, but it cost the maniples nearly all ability to change formation or wheel",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p205"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A formation for raw recruits: hard to stop, hard to turn",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "aa71478c38ec8c9e4e6399c9c4ac7842b94f1da8f6d05d49339478c4e604dc4c"
+  }
+}

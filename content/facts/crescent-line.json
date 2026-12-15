@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Hannibal then advanced the central companies of the Iberians and Celts, with the others set next to them in gradations, making the line crescent-shaped and thinning the formation of these troops (Shuckburgh: diminishing in depth towards its extremities), meaning to keep the Libyans as a reserve and to open the battle with the Iberians and Celts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "he advanced with the central companies of the Iberians and Celts"
+    },
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "that the whole line became crescent-shaped, diminishing in depth towards its extremities: his object being to have his Libyans as a reserve in the battle, and to commence the action with his Iberians and Celts"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "μηνοειδὲς ποιῶν τὸ κύρτωμα"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "λεπτύνων τὸ τούτων αὐτῶν σχῆμα"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The crescent: Hannibal bows his centre out towards the Romans",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f09e6200b13d1bde8a5025049bb01a3b9e092e10ad51bd9e17ef016f8adb0aba"
+  }
+}

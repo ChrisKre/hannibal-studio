@@ -1,0 +1,8 @@
+{
+  "fact": "roman-wings-at-cannae",
+  "hash": "035a2064a406fab5a4d45ddf424a8c9e639df103f5af82a51668171c0377e1c6",
+  "verdict": "supported",
+  "reason": "Polybius 3.113 puts the Roman horse on the right along the river, the allied cavalry on the left, and the light-armed slightly ahead of the whole army. Livy 22.45 [6]-[7] agrees, with the light-armed forming the van.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

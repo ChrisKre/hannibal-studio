@@ -15,7 +15,8 @@
   "hook": "One old consul is sent home before the battle",
   "status": "compared",
   "disputed_by": [
-    "polybius-atilius-killed"
+    "polybius-atilius-killed",
+    "roman-commanders-at-cannae"
   ],
   "compared": {
     "hash": "6587c93f403b1cc7fc526c1353dbec53aee17d66fbb1af8b29fbc7b79e24e559"

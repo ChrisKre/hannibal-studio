@@ -1,0 +1,8 @@
+{
+  "fact": "hannibal-camps-by-larger-roman-camp",
+  "hash": "c88384e48ff8223ffac864e816aaa30e41b16ea40d6894e76a9c05d040d73259",
+  "verdict": "supported",
+  "reason": "Polybius 3.111 ends: \"having dismissed the assembly, he at once formed a camp on the same bank of the river as that on which was the larger camp of the Romans.\"",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

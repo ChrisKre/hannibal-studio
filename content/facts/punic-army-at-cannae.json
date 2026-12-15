@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius and Livy say Hannibal's army at Cannae had ten thousand cavalry and forty thousand infantry; Polybius says no more than forty thousand foot, the Celts included",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "The whole strength of the Carthaginian cavalry was ten thousand, but that of their foot was not more than forty thousand, including the Celts"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "The whole amount of infantry standing in battle-array was forty thousand, of cavalry ten"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Forty thousand foot and ten thousand horse",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a45d5d807681106c7ef09899db090b0b71a1bb6bf04c49e20d99f05b699bb898"
+  }
+}

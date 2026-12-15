@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Hannibal had his men make ready on the next day, and on the day after drew them up along the river, eager for battle; Aemilius, seeing that the Carthaginians would soon have to move for supplies, kept quiet in his camps with extra guards, and after a long wait Hannibal put his army back into camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "Next day he gave orders that all should employ themselves in making preparations"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "On the day after that he drew out his men along the bank of the river, and showed that he was eager to give the enemy battle"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "seeing that the Carthaginians would soon be obliged to shift their quarters for the sake of supplies, kept quiet in his camps, strengthening both with extra guards"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "After waiting a considerable time, when no one came out to attack him, Hannibal put the rest of the army into camp again"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal offers battle; Aemilius stays behind his ramparts",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fc179f26ca62530ccd90386e925dbf339e3ba24cda4c8d5f17ab7d0a36c57906"
+  }
+}

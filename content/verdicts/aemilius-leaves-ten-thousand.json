@@ -1,0 +1,8 @@
+{
+  "fact": "aemilius-leaves-ten-thousand",
+  "hash": "d1b7cacbe3e95bc332c0d960df78e37df8d17fcc7b922fa55a8ca12e7539158d",
+  "verdict": "supported",
+  "reason": "Polybius 3.117 says Lucius Aemilius \"left ten thousand infantry in his camp\". It gives both purposes: to seize Hannibal's baggage if he took his whole army to the field, or to make the enemy in the field fewer if he left a guard. The hook follows from this.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

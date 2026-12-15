@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says that after addressing his soldiers Hannibal at once formed a camp on the same bank of the river as the larger Roman camp",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-111",
+      "words": "he at once formed a camp on the same bank of the river as that on which was the larger camp of the Romans"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal pitches camp on the same bank as the larger Roman camp",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b608fb5f000629af4ea6e1bbea4d6246afd819be3cb8eef7ad04e5a0e3dbfa3e"
+  }
+}
