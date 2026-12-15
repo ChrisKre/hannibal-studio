@@ -391,7 +391,7 @@ export function sheet(ctx: Ctx, th: Theme, x: number, y: number, w: number, h: n
   ctx.restore();
 }
 
-interface WriteOpts {
+export interface WriteOpts {
   align?: "left" | "center";
   /** Extra space between letters, pixels. */
   spacing?: number;
@@ -400,7 +400,7 @@ interface WriteOpts {
 }
 
 /** Words, letter by letter so that spacing is the same in every browser build. Returns their width. */
-function write(ctx: Ctx, s: string, x: number, y: number, font: string, colour: string, o: WriteOpts = {}): number {
+export function write(ctx: Ctx, s: string, x: number, y: number, font: string, colour: string, o: WriteOpts = {}): number {
   ctx.save();
   ctx.font = font;
   ctx.textBaseline = "middle";
@@ -425,7 +425,7 @@ function write(ctx: Ctx, s: string, x: number, y: number, font: string, colour: 
   ctx.restore();
   return total;
 }
-const widthOf = (ctx: Ctx, s: string, font: string, sp = 0) => {
+export const widthOf = (ctx: Ctx, s: string, font: string, sp = 0) => {
   ctx.save();
   ctx.font = font;
   const w = [...s].reduce((p, c) => p + ctx.measureText(c).width + sp, 0) - sp;

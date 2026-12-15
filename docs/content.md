@@ -496,6 +496,47 @@ The finished film's sound ([finished-film](design/finished-film.md)) is heard wh
 
 Not built yet: loudness measured and the master mix (#326), cues in the scene file (#324), music per part (the script's beats do not name their part yet), the real voice (#116).
 
+## Films: `npm run film` (#15, #332)
+
+`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said. Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
+
+- **The cut.** The scenes that tell the script (`"script"`) are cut by their `on_screen` spans; the one scene without spans fills the rest. Overlapping spans, a gap no scene fills, or two scenes without spans are refused. Frame `i` shows second `i / fps` of the script's clock.
+- **Chunks.** Runs of frames of one scene, cut at every change of scene and every `--chunk` frames (300 unless said) counted from the film's first frame. They follow from the scenes and the frame rate only, never from `--workers`.
+- **Workers.** Each worker is one headless Chrome (GPU off, the rendering flags of AGENTS.md) that asks for a chunk, draws its frames from the scene file and the second alone, and sends each frame out as a Blob of raw pixels; its encoder (ffmpeg, libx264, one thread, fixed settings, bt709, a key frame at the chunk's start) writes the chunk. Workers take the chunks of one scene in a row, so a page paints a stage as seldom as it can.
+- **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
+- **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
+- **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
+- **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
+
+### What a 4K minute costs
+
+Measured 15 Dec 2026 (the decision of 7 Dec: measure before longer films): one minute of the Rhône half (`npm run film -- rhone-uebergang --from 249.88 --to 309.88 --workers 3`, seconds 249.9 to 309.9, a cut from the close crossing to the river, both on the 20 m crossing stage) at 3840 × 2160, 30 fps, in the painted look:
+
+| | |
+|---|---|
+| Machine | Cloud container: 4 cores (Intel Xeon 2.1 GHz), 16 GB, no GPU; Chrome for Testing 158, ffmpeg 6.1.1, Node 22.23 |
+| Wall time | **45 min for the minute** with 3 workers (2,706 s) |
+| A frame | 3.9 s per worker, almost all of it drawing the painted frame in software (encoding a 4K frame with one x264 thread takes about 0.2 s) |
+| Setup | About 150 s per page and stage to paint the stage before its first frame |
+| Memory | About 2.4 GB per Chrome page and 1 GB per encoder at 4K: **4 workers ran out of memory on 16 GB**; plan 4 GB per worker |
+| File | 131 MB for the minute (H.264 High, 17.5 Mbit/s, CRF 18, bt709), 1,800 frames, no frame lost or doubled at the 9 chunk borders |
+| Chunk borders | The change from frame to frame across a border is the same as inside a chunk (PSNR of neighbouring frames 43–48 dB on both sides; the cut between the stages is 22 dB) |
+
+So a 20-minute episode takes about 15 hours on this machine with 3 workers, and, by estimate (not measured), about 5 hours on a machine with 12 cores and 48 GB, since time falls with the number of workers while memory allows. Drawing, not encoding, sets the pace: faster frames come from drawing less per frame (the painted stage is already cached per page), not from the encoder. Same bytes with one worker and three are measured at 640 × 360 and in the tests; the 4K minute was rendered once.
+
+### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
+
+Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (painted, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
+
+| Card | Length | What it shows |
+|---|---|---|
+| `intro-a`, `intro-b`, `intro-c` | 6 s | The intro sting in three takes for the owner to pick: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
+| `title` | 5 s | "Folge N" over the episode's title in gold |
+| `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
+| `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |
+
+Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. The release master (#327) places them between the shots.
+
 ## Briefs: `content/briefs/ID.json`
 
 The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
