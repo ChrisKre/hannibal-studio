@@ -6,12 +6,20 @@
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
+import { type Fact, Project } from "../check/content.ts";
 import { serveSite } from "../map/stills.ts";
 import { loadScene, type LookArgs, COUNTERS, LIGHTS, lookQuery, sceneSite, sceneStills } from "./command.ts";
 
 function open(url: string): void {
   const [cmd, args] = process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : process.platform === "darwin" ? ["open", [url]] : ["xdg-open", [url]];
   spawn(cmd, args as string[], { stdio: "ignore", detached: true }).unref();
+}
+
+/** A fact for the lens: its claim, status and rivals, and each source with its words and the passage's text. */
+export function lensFact(p: Project, id: string): { id: string; claim: string; status: string; rivals: string[]; sources: { source: string; words: string; passage: string | null }[] } {
+  const f = /^[\w-]+$/.test(id) ? p.read<Fact>("facts", id) : undefined;
+  if (!f) return { id, claim: "(kein solcher Fakt)", status: "missing", rivals: [], sources: [] };
+  return { id, claim: f.claim, status: f.status, rivals: f.disputed_by ?? [], sources: (f.sources ?? []).map((s) => ({ source: s.source, words: s.words ?? "", passage: p.passageText(s.source) ?? null })) };
 }
 
 export async function preview(root: string, name: string, opts: { open: boolean; look?: LookArgs }): Promise<number> {
@@ -31,6 +39,13 @@ export async function preview(root: string, name: string, opts: { open: boolean;
         const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, look);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
+        return;
+      }
+      // The evidence lens (#307): a fact with each passage it names and its supporting words. Read from this
+      // machine's library; the page is local and the words never leave it.
+      if (req.method === "GET" && url.pathname === "/lens/fact") {
+        res.setHeader("Content-Type", "application/json");
+        res.end(JSON.stringify(lensFact(new Project(root), url.searchParams.get("id") ?? "")));
         return;
       }
       if (req.method !== "GET") {

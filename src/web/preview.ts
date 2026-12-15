@@ -7,6 +7,7 @@
  */
 import { momentOf, type View } from "../scene/model.ts";
 import { drawFrame } from "./frame.ts";
+import { lensPanel } from "./lens-panel.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 
@@ -55,6 +56,7 @@ async function main(): Promise<void> {
   const time = el("span", { id: "time" });
   const play = el("button", {}, "▶ Abspielen");
   const free = el("button", { title: "Karte selbst verschieben (ziehen) und zoomen (Mausrad)" }, "Kamera: frei");
+  const lensButton = el("button", { title: "Färbt das Bild nach Belegen: Fakt, erschlossen, vermutet, erfunden. Klick auf ein Ding zeigt seine Fakten und Stellen. Nie im Film." }, "Beleg-Linse");
   const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
   const status = el("div", { id: "status" });
   const beats = scene.beats.map((b, i) => {
@@ -79,9 +81,12 @@ async function main(): Promise<void> {
     el("div", {}, el("b", {}, "Zeichen: "), "▲ Allobroger · ● rot: Hannibals Trupp · ● braun: Kolonne (kein Zählwert) · Glut: Lagerfeuer."),
   );
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, free, still), status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, free, lensButton, still), status),
     el("div", { id: "side" }, el("h1", {}, scene.file.title), el("div", {}, ...beats), legend),
   );
+  const lens = lensPanel(scene, () => redraw());
+  document.getElementById("side")!.prepend(lens.panel);
+  lensButton.addEventListener("click", () => lensButton.classList.toggle("on", lens.toggle()));
 
   const ctx = canvas.getContext("2d")!;
   let t = 0;
@@ -104,6 +109,7 @@ async function main(): Promise<void> {
     const m = momentOf(scene, t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
+    lens.draw(ctx, t, view ?? m.view, scale);
     time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
     const v = view ?? m.view;
@@ -161,6 +167,7 @@ async function main(): Promise<void> {
   // Pan and zoom: any touch of the map frees the camera.
   let drag: { x: number; y: number } | null = null;
   canvas.addEventListener("pointerdown", (e) => {
+    lens.down(e);
     if (!view) setFree(true);
     drag = { x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
@@ -174,7 +181,8 @@ async function main(): Promise<void> {
     drag = { x: e.clientX, y: e.clientY };
     redraw();
   });
-  canvas.addEventListener("pointerup", () => {
+  canvas.addEventListener("pointerup", (e) => {
+    lens.up(e, canvas, t, view ?? momentOf(scene, t).view, Math.min(canvas.width, canvas.height) / UNITS);
     drag = null;
     canvas.classList.remove("dragging");
   });
