@@ -355,3 +355,25 @@ test("Inspector: every object with what it is, whose, when, what backs it and wh
   assert.equal(at.some((p) => p.target === "flashes/0"), false);
   assert.equal(spots(s, momentOf(s, 5), view, W, H, 1).some((p) => p.target === "flashes/0"), true);
 });
+
+// ---- Dragging (#250) -------------------------------------------------------------------------------------------------
+
+test("Drag: a move and its lock are one undo step; the ground check runs at once and names a boat on land", async () => {
+  const dir = inventedProject();
+  const boat = { id: "b", element: "boat", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", points: [[0, 0]], alpha: 1 }] };
+  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify({ ...sceneFile, places: { furt: { at: [1000, 500], why: "invented" } }, groups: [...sceneFile.groups, boat] }));
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const before = (await (await fetch(`${url}checks?scene=s`)).json()) as { checks: Record<string, Record<string, string[]>> };
+  assert.deepEqual(Object.keys(before.checks.s!), ["groups/b"]);
+  assert.match(before.checks.s!["groups/b"]![0]!, /a boat floats, but stands on land/);
+  assert.equal((await fetch(`${url}checks?scene=..%2Fx`)).status, 404);
+  const r = (await (await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "move", scene: "s", target: "places/furt", by: [250, -120] }, { op: "lock", scene: "s", target: "places/furt" }], note: "gezogen" }) })).json()) as { checks: Record<string, Record<string, string[]>>; session: { batches: number; steps: number } };
+  assert.deepEqual([r.session.batches, r.session.steps], [1, 2]);
+  assert.ok(r.checks.s!["groups/b"], "the ground check runs with every change");
+  const file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  assert.deepEqual(file.places!.furt, { at: [1250, 380], why: "invented", locked: true });
+  // One undo takes back the move and the lock together.
+  await post(url, "session/undo");
+  assert.deepEqual((JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile).places!.furt, { at: [1000, 500], why: "invented" });
+});

@@ -45,6 +45,7 @@ h1{font-size:16px;margin:4px 0 10px 70px}
 #inspector dt{color:#a8977a}
 #inspector dd{margin:0;word-break:break-word}
 #inspector .lock{color:#e0b070}
+#inspector .bad{color:#ff9a7a}
 #layers{font:12px/1.4 system-ui,sans-serif;margin:0 0 12px}
 #layers summary{cursor:pointer;color:#c8a878}
 #layers .o{padding:2px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
@@ -52,6 +53,9 @@ h1{font-size:16px;margin:4px 0 10px 70px}
 #layers .o.sel{background:#5a3a22}
 #layers .o .k{color:#8f7f66}
 `;
+
+/** What a drag can move: a place, a group, a word, an arrow, a flash. */
+const MOVABLE = /^(places|groups|texts|arrows|flashes)\//;
 
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: (Node | string)[]) => {
   const e = document.createElement(tag);
@@ -73,7 +77,7 @@ export interface Session {
 }
 
 /** Asks the server for a session action; a refusal comes back as `refused` with the session as it stands. */
-export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
+export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Record<string, string[]>>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
   const r = await fetch(path, payload === undefined ? { method: "POST" } : { method: "POST", body: JSON.stringify(payload) });
   const text = await r.text();
   try {
@@ -150,6 +154,10 @@ export async function main(): Promise<void> {
   // ---- Selection and the inspector (#249) ---------------------------------------------------------------------------
   let selected: string | null = null;
   let all: Obj[] = [];
+  /** What the checks say about this scene now, by object (the ground check, #250). */
+  let checks: Record<string, string[]> = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Record<string, string[]>> }).checks?.[name] ?? {};
+  /** A drag of the selected thing under way, in canvas pixels. */
+  let moving: { dx: number; dy: number; alt: boolean } | null = null;
   const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
   const showLayers = () => {
     all = objects(scene);
@@ -159,7 +167,7 @@ export async function main(): Promise<void> {
       ...[...byLayer].map(([layer, list]) => {
         const d = el("details", { open: "" }, el("summary", {}, `${LAYER_NAMES[layer] ?? layer} (${list.length})`));
         for (const o of list) {
-          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
+          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${checks[o.target] ? "⚠ " : ""}${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
           row.addEventListener("click", () => select(o.target));
           d.append(row);
         }
@@ -184,6 +192,8 @@ export async function main(): Promise<void> {
     if (o.note) rows.push(["Notiz", o.note]);
     for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
+    for (const c of checks[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
+    if (MOVABLE.test(o.target)) rows.push(["ziehen", "Ausgewähltes im Bild ziehen verschiebt es (eine Gruppe ganz; mit Alt nur ihren Schlüssel zu dieser Sekunde) und sperrt es."]);
     inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
   };
   const select = (target: string | null) => {
@@ -192,17 +202,34 @@ export async function main(): Promise<void> {
     showInspector();
     redraw();
   };
-  /** A ring round the selected thing, drawn over the frame; never part of a still. */
+  /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
-    if (!selected) return;
-    for (const p of spots(scene, m, v, canvas.width, canvas.height, scale).filter((x) => x.target === selected)) {
+    const shown = spots(scene, m, v, canvas.width, canvas.height, scale);
+    for (const p of shown.filter((x) => checks[x.target])) {
       ctx.save();
-      ctx.strokeStyle = "#ffd27a";
+      ctx.strokeStyle = "#ff6a4a";
+      ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 12 * scale, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+    if (!selected) return;
+    for (const p of shown.filter((x) => x.target === selected)) {
+      const [dx, dy] = moving ? [moving.dx, moving.dy] : [0, 0];
+      ctx.save();
+      ctx.strokeStyle = moving ? "#fff2c0" : "#ffd27a";
       ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
       ctx.setLineDash([5, 4]);
       ctx.beginPath();
-      ctx.arc(p.x, p.y, 16 * scale, 0, Math.PI * 2);
+      ctx.arc(p.x + dx, p.y + dy, 16 * scale, 0, Math.PI * 2);
       ctx.stroke();
+      if (moving) {
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        ctx.lineTo(p.x + dx, p.y + dy);
+        ctx.stroke();
+      }
       ctx.restore();
     }
   };
@@ -247,6 +274,31 @@ export async function main(): Promise<void> {
     setTime(t);
   };
 
+  /**
+   * Moves the selected thing by a drag of dx, dy canvas pixels, as one undo step: the move and, unless it is locked
+   * already, the lock that tells the agent to leave it (#250). A caption on the picture moves to its new spot.
+   */
+  const moveSelected = async (dx: number, dy: number, alt: boolean) => {
+    const target = selected!;
+    const m = momentOf(scene, t);
+    const v = view ?? m.view;
+    const scale = Math.min(canvas.width, canvas.height) / UNITS;
+    const by: [number, number] = [Math.round((dx / scale) * v.mpu), Math.round((-dy / scale) * v.mpu)];
+    const o = all.find((x) => x.target === target)!;
+    const ops: Record<string, unknown>[] = [];
+    const text = /^texts\/(\d+)$/.exec(target);
+    const screen = text ? scene.file.texts[Number(text[1])]?.screen : undefined;
+    if (screen) ops.push({ op: "move", scene: name, target, to: [Math.round((screen[0] + dx / canvas.width) * 1000) / 1000, Math.round((screen[1] + dy / canvas.height) * 1000) / 1000] });
+    else if (alt && target.startsWith("groups/")) {
+      // Only the key in effect at this second.
+      const times = o.times.filter((w) => w.field.startsWith("keys/"));
+      const k = times.filter((w) => w.second !== null && w.second <= t + 1e-6).at(-1) ?? times[0]!;
+      ops.push({ op: "move", scene: name, target: `${target}/${k.field}`, by });
+    } else ops.push({ op: "move", scene: name, target, by });
+    if (!o.locked) ops.push({ op: "lock", scene: name, target });
+    await act("/session/apply", { ops, note: `gezogen um ${by[0]} m Ost, ${by[1]} m Nord` });
+  };
+
   // ---- The session (#248) -----------------------------------------------------------------------------------------
   let session: Session | null = null;
   let message: HTMLElement | null = null;
@@ -282,12 +334,15 @@ export async function main(): Promise<void> {
     const r = await sessionCall(path, payload);
     session = r.session;
     message = null;
+    if (r.checks?.[name]) checks = r.checks[name]!;
     if (r.refused) {
       if (path === "/session/discard" && session.outside.length) {
         ask(`${r.refused}. Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
         return r;
       }
       message = el("div", { class: "ask" }, r.refused);
+    } else if (r.notes?.length) {
+      message = el("div", { class: "done" }, r.notes.join(" · "));
     } else if (r.kept) {
       const k = r.kept;
       message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. `, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
@@ -352,14 +407,37 @@ export async function main(): Promise<void> {
   // Pan and zoom: any touch of the map frees the camera.
   let drag: { x: number; y: number } | null = null;
   let down: { x: number; y: number } | null = null;
+  /** Canvas pixels of a pointer event. */
+  const canvasAt = (e: PointerEvent) => {
+    const r = canvas.getBoundingClientRect();
+    const k = canvas.width / r.width;
+    return { x: (e.clientX - r.left) * k, y: (e.clientY - r.top) * k, k };
+  };
   canvas.addEventListener("pointerdown", (e) => {
     down = { x: e.clientX, y: e.clientY };
+    // On the selected thing, a drag moves it (#250); anywhere else it pans.
+    if (selected && MOVABLE.test(selected)) {
+      const m = momentOf(scene, t);
+      const scale = Math.min(canvas.width, canvas.height) / UNITS;
+      const p = canvasAt(e);
+      if (hit(spots(scene, m, view ?? m.view, canvas.width, canvas.height, scale).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
+        moving = { dx: 0, dy: 0, alt: e.altKey };
+        canvas.setPointerCapture(e.pointerId);
+        return;
+      }
+    }
     if (!view) setFree(true);
     drag = { x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
     canvas.classList.add("dragging");
   });
   canvas.addEventListener("pointermove", (e) => {
+    if (moving && down) {
+      const k = canvas.width / canvas.getBoundingClientRect().width;
+      [moving.dx, moving.dy] = [(e.clientX - down.x) * k, (e.clientY - down.y) * k];
+      redraw();
+      return;
+    }
     if (!drag || !view) return;
     const unit = canvas.clientHeight / UNITS;
     view.x -= ((e.clientX - drag.x) / unit) * view.mpu;
@@ -368,6 +446,14 @@ export async function main(): Promise<void> {
     redraw();
   });
   canvas.addEventListener("pointerup", (e) => {
+    if (moving) {
+      const done = moving;
+      moving = null;
+      down = null;
+      if (Math.hypot(done.dx, done.dy) >= 3) void moveSelected(done.dx, done.dy, done.alt);
+      else redraw();
+      return;
+    }
     if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 4) {
       // A click, not a drag: select what is under it.
       const r = canvas.getBoundingClientRect();

@@ -9,6 +9,7 @@
  * open by a crash is still on disk; the page offers to resume or discard it.
  *
  *   GET  /scenes.json              the scene list
+ *   GET  /checks?scene=            what the checks say about a scene now, by object (the ground check)
  *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
  *   POST /session/apply            {ops, note?} as one batch by the owner
  *   POST /session/undo | /redo     the last batch back, or again
@@ -24,6 +25,7 @@ import { join } from "node:path";
 import { body, serveSite } from "../map/stills.ts";
 import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
+import { drawnGround, type DrawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { Studio } from "./journal.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
@@ -83,6 +85,32 @@ export function sessionState(studio: Studio) {
   };
 }
 
+/** What the checks say about a scene now, by object (`groups/ID`); for a scene that cannot be read, `scene`. */
+export type Checks = Record<string, string[]>;
+
+/** The checks a change runs at once: the ground check (#250) for now; the rest of the scene's checks come with #253. */
+export function sceneChecks(root: string, id: string, grounds: Map<string, DrawnGround | null> = new Map()): Checks {
+  let s;
+  try {
+    s = loadScene(root, id);
+  } catch (e) {
+    return { scene: [(e as Error).message] };
+  }
+  if (!grounds.has(s.file.stage)) {
+    try {
+      grounds.set(s.file.stage, drawnGround(root, s.file.stage));
+    } catch {
+      grounds.set(s.file.stage, null);
+    }
+  }
+  const g = grounds.get(s.file.stage);
+  const out: Checks = {};
+  if (!g) return out;
+  const spans = groundSpans(s, g);
+  for (const group of new Set(spans.map((x) => x.group))) out[`groups/${group}`] = groundProblems(s, spans.filter((x) => x.group === group));
+  return out;
+}
+
 export interface StudioServerOptions {
   look?: LookArgs;
   /** Holds src/ (tests serve invented content with the real code). */
@@ -97,6 +125,9 @@ export interface StudioServerOptions {
 export async function startStudio(root: string, opts: StudioServerOptions = {}): Promise<{ server: Server; url: string; studio: Studio }> {
   const look = opts.look ?? { look: FILM_LOOK };
   const studio = new Studio(root, opts.journal ? { dir: opts.journal } : {});
+  // Built stages read once per server: their ground does not change while the editor runs.
+  const grounds = new Map<string, DrawnGround | null>();
+  const checksOf = (scenes: string[]) => Object.fromEntries(scenes.map((id) => [id, sceneChecks(root, id, grounds)]));
   const send = (res: ServerResponse, status: number, value: unknown) => {
     res.statusCode = status;
     res.setHeader("Content-Type", "application/json");
@@ -121,19 +152,27 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         return;
       }
       if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio));
+      if (url.pathname === "/checks" && req.method === "GET") {
+        const id = url.searchParams.get("scene") ?? "";
+        if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
+        return send(res, 200, { checks: checksOf([id]) });
+      }
       if (url.pathname.startsWith("/session/") && req.method === "POST") {
         const what = url.pathname.slice(9);
         try {
           if (what === "apply") {
             const given = JSON.parse((await body(req)).toString("utf8") || "{}") as { ops?: unknown; note?: unknown };
             const outcome = studio.apply(given.ops as Parameters<Studio["apply"]>[0], "owner", typeof given.note === "string" && given.note ? { note: given.note } : {});
-            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), session: sessionState(studio) });
+            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksOf(outcome.scenes), session: sessionState(studio) });
           }
           if (what === "undo" || what === "redo") {
             const outcome = what === "undo" ? studio.undo() : studio.redo();
-            return send(res, 200, { scenes: outcome?.scenes ?? [], session: sessionState(studio) });
+            return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksOf(outcome?.scenes ?? []), session: sessionState(studio) });
           }
-          if (what === "discard") return send(res, 200, { scenes: studio.discard({ force: url.searchParams.get("force") === "1" }), session: sessionState(studio) });
+          if (what === "discard") {
+            const scenes = studio.discard({ force: url.searchParams.get("force") === "1" });
+            return send(res, 200, { scenes, checks: checksOf(scenes), session: sessionState(studio) });
+          }
           if (what === "keep") return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: sessionState(studio) });
         } catch (e) {
           if (e instanceof Refused || e instanceof SyntaxError) return send(res, 409, { refused: e.message, session: sessionState(studio) });
