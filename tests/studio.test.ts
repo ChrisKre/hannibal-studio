@@ -377,3 +377,23 @@ test("Drag: a move and its lock are one undo step; the ground check runs at once
   await post(url, "session/undo");
   assert.deepEqual((JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile).places!.furt, { at: [1000, 500], why: "invented" });
 });
+
+// ---- Retiming (#251) -------------------------------------------------------------------------------------------------
+
+test("Retime: a second is written as beat + offset, never bare seconds; a text and a group key move in time, locked", async () => {
+  const { beatTime, retimeOp } = await import("../src/studio/inspect.ts");
+  const beats = [{ id: "eins", start: 0, end: 3.5 }, { id: "zwei", start: 3.5, end: 7.5 }];
+  assert.deepEqual([0, 0.04, 2.26, 3.5, 4.97, 8.5].map((t) => beatTime(beats, t)), ["eins", "eins", "eins +2.3", "zwei", "zwei +1.5", "zwei +5"]);
+  assert.deepEqual(retimeOp("s", "groups/g", "keys/1", "zwei +1"), { op: "retime", scene: "s", target: "groups/g/keys/1", at: "zwei +1" });
+  assert.deepEqual(retimeOp("s", "groups/g", "afloat/0/to", "zwei"), { op: "retime", scene: "s", target: "groups/g/afloat/0", to: "zwei" });
+  assert.deepEqual(retimeOp("s", "texts/0", "from", "eins +1"), { op: "retime", scene: "s", target: "texts/0", from: "eins +1" });
+  assert.throws(() => retimeOp("s", "texts/0", "seconds", "1"), /no time/);
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const r = await post(url, "session/apply", { ops: [retimeOp("s", "texts/0", "from", beatTime(beats, 4.0)), { op: "lock", scene: "s", target: "texts/0" }] });
+  assert.equal(r.status, 200, r.refused);
+  await post(url, "session/apply", { ops: [retimeOp("s", "groups/g", "keys/1", beatTime(beats, 5.2))] });
+  const file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  assert.deepEqual([file.texts[0]!.from, file.texts[0]!.locked, file.groups[0]!.keys[1]!.at], ["zwei +0.5", true, "zwei +1.7"]);
+});

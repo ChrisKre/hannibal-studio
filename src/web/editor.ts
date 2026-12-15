@@ -10,7 +10,7 @@ import { momentOf, type Scene, type Script, type View } from "../scene/model.ts"
 import { type Assets, drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
-import { hit, type Obj, objects, spots } from "../studio/inspect.ts";
+import { beatTime, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
 
 const CSS = `
 body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
@@ -46,6 +46,11 @@ h1{font-size:16px;margin:4px 0 10px 70px}
 #inspector dd{margin:0;word-break:break-word}
 #inspector .lock{color:#e0b070}
 #inspector .bad{color:#ff9a7a}
+button.mini{padding:0 5px;font:11px system-ui,sans-serif;margin-left:3px}
+.strip{position:relative;height:30px;margin:6px 0 8px;background:#1c140f;border:1px solid #4a3426;border-radius:3px}
+.strip .seg{position:absolute;top:0;bottom:0;border-right:1px solid #4a3426;font:10px system-ui,sans-serif;color:#8f7f66;padding:2px 3px;overflow:hidden;white-space:nowrap;box-sizing:border-box}
+.strip .now{position:absolute;top:0;bottom:0;width:1px;background:#4a90e2}
+.strip .handle{position:absolute;top:14px;width:10px;height:14px;margin-left:-5px;background:#e0b070;border-radius:2px;cursor:ew-resize;touch-action:none}
 #layers{font:12px/1.4 system-ui,sans-serif;margin:0 0 12px}
 #layers summary{cursor:pointer;color:#c8a878}
 #layers .o{padding:2px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
@@ -184,7 +189,7 @@ export async function main(): Promise<void> {
     const rows: [string, string | Node][] = [];
     if (o.element) rows.push(["Element", `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}`], ["steht für", o.element.stands_for]);
     if (o.side) rows.push(["Seite", o.side]);
-    for (const w of o.times) rows.push([w.field, `${w.written}${w.second === null ? " (nicht lesbar)" : ` = ${w.second.toFixed(2)} s`}`]);
+    for (const w of o.times) rows.push([w.field, timeRow(o, w)]);
     rows.push(["Fakten", o.facts.length ? o.facts.join(", ") : "keine"]);
     if (o.assume) rows.push(["angenommen", o.assume]);
     if (o.why) rows.push(["warum", o.why]);
@@ -194,8 +199,59 @@ export async function main(): Promise<void> {
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
     for (const c of checks[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
     if (MOVABLE.test(o.target)) rows.push(["ziehen", "Ausgewähltes im Bild ziehen verschiebt es (eine Gruppe ganz; mit Alt nur ihren Schlüssel zu dieser Sekunde) und sperrt es."]);
-    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), ...(o.times.length ? [strip(o)] : []), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
   };
+  // ---- Retiming (#251): a time is set as beat + offset, one undo step with the lock ----------------------------------
+  const retime = (o: Obj, field: string, second: number) => {
+    const written = beatTime(scene.beats, Math.min(scene.seconds, Math.max(0, second)));
+    const ops: Record<string, unknown>[] = [retimeOp(name, o.target, field, written)];
+    if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
+    return act("/session/apply", { ops, note: `${field} auf ${written}` });
+  };
+  const timeRow = (o: Obj, w: Obj["times"][number]) => {
+    const kids: (Node | string)[] = [`${w.written}${w.second === null ? " (nicht lesbar)" : ` = ${w.second.toFixed(2)} s`} `];
+    if (w.second !== null) {
+      const s0 = w.second;
+      const b = (label: string, title: string, to: () => number) => {
+        const x = el("button", { class: "mini", title }, label);
+        x.addEventListener("click", () => retime(o, w.field, to()));
+        return x;
+      };
+      kids.push(b("−0,5", "eine halbe Sekunde früher", () => s0 - 0.5), b("+0,5", "eine halbe Sekunde später", () => s0 + 0.5), b("jetzt", "auf die Sekunde des Schiebers", () => t));
+    }
+    return el("span", {}, ...kids);
+  };
+  /** The scene's beats as a bar, with a handle for each of the object's times; dragging a handle retimes it. */
+  const strip = (o: Obj) => {
+    const bar = el("div", { class: "strip" });
+    for (const b of scene.beats) bar.append(el("div", { class: "seg", style: `left:${(b.start / scene.seconds) * 100}%;width:${((b.end - b.start) / scene.seconds) * 100}%`, title: b.id }, b.id));
+    bar.append(el("div", { class: "now", style: `left:${(t / scene.seconds) * 100}%` }));
+    for (const w of o.times) {
+      if (w.second === null) continue;
+      const h = el("div", { class: "handle", style: `left:${(w.second / scene.seconds) * 100}%`, title: `${w.field}: ${w.written}` });
+      h.addEventListener("pointerdown", (e) => {
+        e.preventDefault();
+        h.setPointerCapture(e.pointerId);
+        const r = bar.getBoundingClientRect();
+        const at = (x: number) => (Math.min(r.right, Math.max(r.left, x)) - r.left) / r.width * scene.seconds;
+        const move = (ev: PointerEvent) => {
+          h.style.left = `${(at(ev.clientX) / scene.seconds) * 100}%`;
+          h.title = beatTime(scene.beats, at(ev.clientX));
+          status.textContent = `${w.field} → ${h.title}`;
+        };
+        const up = (ev: PointerEvent) => {
+          h.removeEventListener("pointermove", move);
+          h.removeEventListener("pointerup", up);
+          if (Math.abs(ev.clientX - e.clientX) > 2) void retime(o, w.field, at(ev.clientX));
+        };
+        h.addEventListener("pointermove", move);
+        h.addEventListener("pointerup", up);
+      });
+      bar.append(h);
+    }
+    return bar;
+  };
+
   const select = (target: string | null) => {
     selected = target;
     showLayers();

@@ -56,7 +56,7 @@ const LAYERS: { layer: Layer; label: (x: Record<string, unknown>, i: number) => 
   { layer: "grows", label: (x) => `Wachsen ${x.area}`, times: ["at"] },
   { layer: "spotlights", label: (x) => `Scheinwerfer ${(x.on as string[]).join(", ")}`, times: ["from", "to"] },
 ];
-const NAMED = new Set(["text", "id", "facts", "assume", "why", "note", "without_fact", "locked", "element", "side", "keys"]);
+const NAMED = new Set(["at", "from", "to", "text", "id", "facts", "assume", "why", "note", "without_fact", "locked", "element", "side", "keys"]);
 
 const str = (v: unknown) => (typeof v === "string" && v ? v : null);
 
@@ -104,7 +104,7 @@ function obj(scene: Scene, target: string, layer: Layer, label: string, x: Recor
 export function objects(scene: Scene): Obj[] {
   const f = scene.file;
   const out: Obj[] = [];
-  for (const [id, p] of Object.entries(f.places ?? {})) out.push(obj(scene, `places/${id}`, "places", id, p as unknown as Record<string, unknown>, []));
+  for (const [id, p] of Object.entries(f.places ?? {})) out.push(obj(scene, `places/${id}`, "places", id, p as unknown as Record<string, unknown>, [], { fields: { "Ort (m)": p.at } }));
   for (const L of LAYERS) {
     const list = (f as unknown as Record<string, unknown>)[L.layer];
     if (!Array.isArray(list)) continue;
@@ -187,4 +187,21 @@ export function hit(all: Spot[], x: number, y: number, reach: number): string | 
     if (d <= reach && (!best || d < best.d)) best = { target: s.target, d };
   }
   return best?.target ?? null;
+}
+
+/** A second written as the scene writes times: its beat and the offset into it, to a tenth (`"zwei +1.5"`), never bare seconds. */
+export function beatTime(beats: { id: string; start: number; end: number }[], t: number): string {
+  const b = beats.findLast((x) => x.start <= t + 1e-9) ?? beats[0]!;
+  const off = Math.round((Math.max(t, b.start) - b.start) * 10) / 10;
+  return off ? `${b.id} +${off}` : b.id;
+}
+
+/** The retime operation that sets one time of an object (a field as `objects` names it: at, from, to, keys/N, afloat/N/from). */
+export function retimeOp(scene: string, target: string, field: string, written: string): { op: "retime"; scene: string; target: string } & Record<string, string> {
+  const key = /^keys\/(\d+)$/.exec(field);
+  if (key) return { op: "retime", scene, target: `${target}/keys/${key[1]}`, at: written };
+  const span = /^afloat\/(\d+)\/(from|to)$/.exec(field);
+  if (span) return { op: "retime", scene, target: `${target}/afloat/${span[1]}`, [span[2]!]: written };
+  if (field !== "at" && field !== "from" && field !== "to") throw new Error(`no time "${field}" to set`);
+  return { op: "retime", scene, target, [field]: written };
 }
