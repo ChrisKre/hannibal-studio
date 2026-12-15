@@ -72,6 +72,7 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .takes{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:12px}.takes h4{margin:12px 0 6px;font-size:14px}
 .tk-ab{display:grid;gap:6px;max-width:960px}.tk-flip{position:relative}.tk-flip img,.tk-side img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}.tk-flip .noimg,.tk-side .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
 .tk-tag{position:absolute;left:8px;top:8px;background:rgba(28,24,35,.78);color:#fff;font-size:13px;padding:2px 8px;border-radius:6px}.tk-btns{display:flex;gap:6px;flex-wrap:wrap}.tk-btns button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.snd{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:12px}.snd .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}.snd input[type=range]{flex:1;min-width:160px;accent-color:var(--acc)}.snd .now{display:flex;gap:10px;align-items:flex-start}.snd .now img{width:160px;border-radius:6px;flex:none}
 .tk-side{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:8px}.tk-side figure{margin:0}.tk-side video{width:100%;display:block}.tk-side figcaption{font-size:12px;color:var(--mute)}
 .tk-objs td.tk-pick label{display:flex;gap:6px;align-items:center;min-height:32px;font-size:14px;white-space:nowrap}.tk-objs input{width:18px;height:18px;accent-color:var(--acc)}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
@@ -405,8 +406,69 @@ function boardView(e) {
       ${boardComments(e, b, x)}</div></article>`).join("");
     const placing = b.beats.some((x) => x.overlay && x.overlay.length);
     const toggle = placing ? `<p><label class="tick"><input type="checkbox" data-place ${showPlace ? "checked" : ""}> Show where each thing is placed, with its words (placements of the cast lists, over the current stills)</label> <label class="tick"><input type="checkbox" data-lens ${lens ? "checked" : ""}> Evidence lens: colour each thing by what it rests on (fact, reckoned, assumed, invented); tap one for its facts</label></p>` : "";
-    return head + toggle + roundBox(e, b) + takesView(e, b) + orphans(e, b) + `<div class="board">${cards}</div>`;
+    return head + toggle + roundBox(e, b) + soundView(e, b) + takesView(e, b) + orphans(e, b) + `<div class="board">${cards}</div>`;
   }).join("");
+}
+
+// ---- Sound review (#328): listen to the scene's mix, comment on a second, pick the music ---------------------------
+/** One player for the page: it lives outside the view, so redrawing the page does not stop it. */
+const ear = { audio: new Audio(), board: null, take: null };
+ear.audio.preload = "none";
+let draftSound = null;
+const clock = (s) => { s = Math.max(0, Number(s) || 0); return Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0"); };
+const soundOf = (bid) => { for (const e of data.episodes) for (const b of e.boards) if (b.id === bid && b.sound) return { e, b, s: b.sound }; return null; };
+const beatAt = (s, t) => (s.beats.find((x) => t >= x.start && t < x.end) || s.beats[s.beats.length - 1] || { id: "" });
+const musicPicks = (e, b) => mine(e.id).requests.filter((q) => q.to === "music-pick" && q.brief === b.id);
+function soundView(e, b) {
+  const s = b.sound;
+  if (!s) return "";
+  if (!s.takes.some((t) => t.file)) return `<section class="snd"><h2>Listen</h2><p class="meta">The sound of this storyboard was not built with this page.</p></section>`;
+  const take = ear.board === b.id && ear.take ? ear.take : s.take;
+  const name = (id) => (s.takes.find((t) => t.id === id) || { label: id }).label;
+  const why = s.take_from === "picked for this scene" ? "you picked it for this scene" : s.take_from === "picked most often" ? "you picked it most often before" : "the first take; nothing picked yet";
+  const words = { voice: "the voice", sound: "the sounds", music: "the music" };
+  const sent = musicPicks(e, b);
+  const t = ear.board === b.id ? ear.audio.currentTime : 0;
+  const x = beatAt(s, t), card = b.beats.find((y) => y.id === x.id);
+  return `<section class="snd" id="sound-${esc(b.id)}"><h2>Listen</h2>
+    <p class="meta">The scene ${esc(s.scene)} with voice, sound and music, as the film will mix them.${s.placeholders.length ? ` Still placeholders: ${s.placeholders.map((p) => words[p] || p).join(", ")}. They show timing and levels, not the final sound.` : ""} The scene plays the music take ${esc(name(s.take))} now (${esc(why)}).</p>
+    <div class="row"><button class="small" data-sndplay="${esc(b.id)}">${ear.board === b.id && !ear.audio.paused ? "❚❚ Pause" : "▶ Play"}</button>
+      <input type="range" data-sndseek="${esc(b.id)}" min="0" max="${Number(s.seconds)}" step="0.1" value="${Number(t)}" aria-label="Second in the scene">
+      <span data-sndtime="${esc(b.id)}">${clock(t)} / ${clock(s.seconds)}</span></div>
+    <div class="now" data-sndnow="${esc(b.id)}">${card && card.still_file ? `<img src="${esc(card.still_file)}" alt="Still of ${esc(x.id)}" loading="lazy">` : ""}<div>Beat <a href="#board-${esc(x.id)}" data-jump="board-${esc(x.id)}">${esc(x.id)}</a><div class="meta">${esc(card ? card.text : "")}</div></div></div>
+    <div class="row"><span class="meta">Music:</span><span class="tk-btns" role="group" aria-label="Music take">${s.takes.filter((k) => k.file).map((k) => `<button class="small ${k.id === take ? "on" : ""}" data-sndtake="${esc(b.id)}" data-take="${esc(k.id)}" title="${esc(k.what)}">${esc(k.label)}</button>`).join("")}</span></div>
+    <div class="row"><button class="small" data-sndpin="${esc(b.id)}">Comment on this second</button> <button class="small" data-sndpick="${esc(b.id)}">Use the ${esc(name(take))} music for this scene</button></div>
+    <p class="meta">Switching the music keeps the second, so you hear the takes side by side. A comment on a second goes to Export with your next round; so does a music pick.</p>
+    ${sent.map((q) => `<div class="meta">Music picked ${esc(stamp(q.at))}: ${esc(name(q.take))} for ${esc(q.scene)} · ${mine(e.id).requests.some((r) => r.to === "storyboard-round" && r.brief === b.id && r.at >= q.at) ? "sent with the round" : "goes with your next round"}</div>`).join("")}
+  </section>`;
+}
+/** Updates the player's second, the beat and its still without redrawing the page. */
+function earSync() {
+  const bid = ear.board, x = bid && soundOf(bid);
+  if (!x) return;
+  const t = ear.audio.currentTime;
+  for (const el of document.querySelectorAll(`[data-sndtime="${CSS.escape(bid)}"]`)) el.textContent = clock(t) + " / " + clock(x.s.seconds);
+  for (const el of document.querySelectorAll(`[data-sndseek="${CSS.escape(bid)}"]`)) if (document.activeElement !== el) el.value = String(t);
+  for (const el of document.querySelectorAll(`[data-sndplay="${CSS.escape(bid)}"]`)) el.textContent = ear.audio.paused ? "▶ Play" : "❚❚ Pause";
+  const beat = beatAt(x.s, t), card = x.b.beats.find((y) => y.id === beat.id);
+  for (const el of document.querySelectorAll(`[data-sndnow="${CSS.escape(bid)}"]`)) if (el.dataset.beat !== beat.id) {
+    el.dataset.beat = beat.id;
+    el.innerHTML = `${card && card.still_file ? `<img src="${esc(card.still_file)}" alt="Still of ${esc(beat.id)}">` : ""}<div>Beat <a href="#board-${esc(beat.id)}" data-jump="board-${esc(beat.id)}">${esc(beat.id)}</a><div class="meta">${esc(card ? card.text : "")}</div></div>`;
+  }
+}
+for (const ev of ["timeupdate", "play", "pause", "ended"]) ear.audio.addEventListener(ev, earSync);
+/** Points the player at a board and a take, keeping the second. */
+function earLoad(bid, take) {
+  const x = soundOf(bid);
+  const k = x && x.s.takes.find((t) => t.id === take && t.file);
+  if (!k) return false;
+  if (ear.board === bid && ear.take === take) return true;
+  const at = ear.board === bid ? ear.audio.currentTime : 0, playing = !ear.audio.paused;
+  ear.board = bid; ear.take = take;
+  ear.audio.src = k.file;
+  const go = () => { ear.audio.currentTime = at; if (playing) ear.audio.play().catch(() => {}); };
+  if (at) { ear.audio.addEventListener("loadedmetadata", go, { once: true }); ear.audio.load(); } else if (playing) go();
+  return true;
 }
 
 // ---- Takes (#302): the agent's answers to pins, compared at the same seconds, kept object by object (#259) ----------
@@ -468,7 +530,7 @@ function fbComment(e, b, c) {
   const r = replyOf(b, c.id);
   const sent = mine(e.id).requests.some((q) => q.to === "storyboard-round" && q.brief === b.id && q.at >= c.at);
   const chips = (c.boxes || []).map((id) => `<span class="chip">${esc(box.get(id) ? box.get(id).label : id)}${c.choice && c.choice[id] ? ": " + esc(c.choice[id]) : ""}</span>`).join("");
-  const where = [c.element ? "on " + c.element : "", c.t ? `${Number(c.t[0])}–${Number(c.t[1])} s` : "", c.pin ? pinLine(c.pin) : "", c.version ? "v" + Number(c.version) : ""].filter(Boolean).join(" · ");
+  const where = [c.element ? "on " + c.element : "", c.heard ? `heard at ${Number(c.t ? c.t[0] : 0).toFixed(1)} s, music ${c.heard.take}` : c.t ? `${Number(c.t[0])}–${Number(c.t[1])} s` : "", c.pin ? pinLine(c.pin) : "", c.version ? "v" + Number(c.version) : ""].filter(Boolean).join(" · ");
   const state = r ? `<span class="state ${esc(r.state)}">${r.state === "answered" ? "answered in v" + Number(r.version) : r.state === "declined" ? "declined in v" + Number(r.version) + ": " + esc(r.why || "") : "still open in v" + Number(r.version)}</span>`
     : i && i.issue ? `in <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>, waiting for the next version`
     : sent ? "sent, waiting for the next run" : "not sent yet: send the round when you are done";
@@ -483,7 +545,7 @@ function boardComments(e, b, x) {
   const moving = b.fidelity !== "board";
   const groups = [];
   for (const f of data.feedback || []) {
-    if (f.moving && !moving) continue;
+    if (f.moving && !moving && !(f.id === "sound" && draftSound && draftSound.on === on)) continue;
     let g = groups.find((y) => y.name === f.group);
     if (!g) groups.push(g = { name: f.group, boxes: [] });
     g.boxes.push(f);
@@ -494,6 +556,7 @@ function boardComments(e, b, x) {
     <div class="row"><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="1"> Must change</label><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="0" checked> Suggestion</label></div>
     <div class="row">About <select name="element"><option value="">the whole card</option>${elements.map((el) => `<option>${esc(el)}</option>`).join("")}</select></div>
     ${moving && x.span ? `<div class="row">From <input type="number" name="from" step="0.1" value="${Number(x.span[0]).toFixed(1)}"> to <input type="number" name="to" step="0.1" value="${Number(x.span[1]).toFixed(1)}"> s <span class="meta">(this beat: ${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s in the preview)</span></div>` : ""}
+    ${draftSound && draftSound.on === on ? `<div class="row"><span class="chip pinchip">Heard</span> at ${Number(draftSound.t).toFixed(1)} s in ${esc(draftSound.scene)}, music ${esc(draftSound.take)} <button class="small" data-unsound>Not about a second</button></div>` : ""}
     ${draftPin && draftPin.on === on ? `<div class="row"><span class="chip pinchip">Pin</span> ${esc(pinLine(draftPin.pin))} <button class="small" data-unpin>Remove the pin</button></div>` : `<div class="row meta">To say where, use "Pin a spot" on the picture and tap it.</div>`}
     <textarea data-c="${esc(on)}" placeholder="What should change, or what is good, in your words"></textarea>
     <button class="small" data-savefb="${esc(on)}">Save feedback</button> <button class="small" data-cancel>Cancel</button></div>`;
@@ -501,9 +564,9 @@ function boardComments(e, b, x) {
 function roundBox(e, b) {
   const reqs = mine(e.id).requests.filter((q) => q.to === "storyboard-round" && q.brief === b.id);
   const last = reqs.length ? reqs[reqs.length - 1].at : "";
-  const unsent = mine(e.id).comments.filter((c) => c.on.startsWith("board:") && (c.brief || b.id) === b.id && c.at > last).length;
+  const unsent = mine(e.id).comments.filter((c) => c.on.startsWith("board:") && (c.brief || b.id) === b.id && c.at > last).length + musicPicks(e, b).filter((q) => q.at > last).length;
   const m = made[e.id] && made[e.id].requests || {};
-  return `<div class="round"><b>Feedback round on version ${Number(b.version)}.</b> ${unsent ? `${unsent} comment${unsent === 1 ? "" : "s"} not sent yet.` : "Nothing new to send."}
+  return `<div class="round"><b>Feedback round on version ${Number(b.version)}.</b> ${unsent ? `${unsent} comment${unsent === 1 ? "" : "s"} or music pick${unsent === 1 ? "" : "s"} not sent yet.` : "Nothing new to send."}
     ${unsent ? ` <button class="small" data-round="${esc(b.id)}" data-version="${Number(b.version)}">Send to the designer</button>` : ""}
     <span class="meta">Sending hands all comments so far to the scene designer at once; the next version answers each.</span>
     ${reqs.map((q) => `<div class="meta">Sent v${Number(q.version)} round · ${esc(stamp(q.at))}${m[q.at] ? ` · <a href="${esc(data.repo)}/issues/${Number(m[q.at].issue)}">#${Number(m[q.at].issue)}</a>` : " · waiting for the next run"}</div>`).join("")}</div>`;
@@ -597,6 +660,30 @@ function onClick(ev) {
   if (t.dataset.retry) { const f = failed[t.dataset.retry]; if (f) put(...f); return; }
   if (t.hasAttribute("data-close")) { document.getElementById("toast").hidden = true; return; }
   if (t.dataset.lpick) { lensPick = lensPick === t.dataset.lpick ? null : t.dataset.lpick; render(); return; }
+  if (t.dataset.sndplay) {
+    const x = soundOf(t.dataset.sndplay); if (!x) return;
+    if (ear.board !== t.dataset.sndplay) earLoad(t.dataset.sndplay, x.s.take);
+    if (ear.audio.paused) ear.audio.play().catch((err) => toast("The sound could not play: " + (err && err.message ? err.message : err), true)); else ear.audio.pause();
+    return;
+  }
+  if (t.dataset.sndtake) { earLoad(t.dataset.sndtake, t.dataset.take); render(); return; }
+  if (t.dataset.sndpin) {
+    const x = soundOf(t.dataset.sndpin); if (!x) return;
+    const at = ear.board === t.dataset.sndpin ? ear.audio.currentTime : 0;
+    ear.audio.pause();
+    const on = "board:" + beatAt(x.s, at).id;
+    draftSound = { on, t: Math.round(at * 10) / 10, scene: x.s.scene, take: ear.board === t.dataset.sndpin && ear.take ? ear.take : x.s.take };
+    open = on; render();
+    const f = document.querySelector(`[data-fb="${CSS.escape(on)}"]`);
+    if (f) { const box = f.querySelector('input[name=box][value="sound"]'); if (box) box.checked = true; f.scrollIntoView({ block: "center" }); const a = f.querySelector("textarea"); if (a) a.focus({ preventScroll: true }); }
+    return;
+  }
+  if (t.dataset.sndpick) {
+    const x = soundOf(t.dataset.sndpick); if (!x) return;
+    const q = { to: "music-pick", brief: x.b.id, version: Number(x.b.version), scene: x.s.scene, take: ear.board === x.b.id && ear.take ? ear.take : x.s.take, at: new Date().toISOString() };
+    mine(cur).requests.push(q); render(); put(cur, "request", q); return;
+  }
+  if (t.hasAttribute("data-unsound")) { const keep = keepForm(); draftSound = null; render(); restoreForm(keep); return; }
   if (t.dataset.flip) { flip[t.dataset.flip] = t.dataset.label; render(); return; }
   if (t.dataset.jump) { ev.preventDefault(); const el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView(); return; }
   if (t.dataset.picks) {
@@ -647,11 +734,20 @@ function onClick(ev) {
     const a = f.querySelector("input[name=from]"), z = f.querySelector("input[name=to]");
     if (a && z && a.value !== "" && z.value !== "") { const x = Number(a.value), y = Number(z.value); c.t = [Math.min(x, y), Math.max(x, y)]; }
     if (draftPin && draftPin.on === c.on) { c.pin = draftPin.pin; draftPin = null; }
+    if (draftSound && draftSound.on === c.on) { c.t = [draftSound.t, draftSound.t]; c.heard = { scene: draftSound.scene, take: draftSound.take }; draftSound = null; }
     mine(cur).comments.push(c); open = null; render(); put(cur, "comment", c); return;
   }
   if (t.dataset.round) { const q = { to: "storyboard-round", brief: t.dataset.round, version: Number(t.dataset.version), at: new Date().toISOString() }; mine(cur).requests.push(q); render(); put(cur, "request", q); return; }
   if (t.dataset.req) { const q = { to: t.dataset.req, at: new Date().toISOString() }; mine(cur).requests.push(q); render(); put(cur, "request", q); }
 }
+document.addEventListener("input", (ev) => {
+  const bid = ev.target.dataset && ev.target.dataset.sndseek;
+  if (!bid) return;
+  const x = soundOf(bid);
+  if (x && ear.board !== bid) earLoad(bid, x.s.take);
+  ear.audio.currentTime = Number(ev.target.value);
+  earSync();
+});
 document.addEventListener("change", (ev) => {
   const ch = ev.target.dataset && ev.target.dataset.choice;
   if (ch) { const box = ev.target.closest("label").querySelector("input[name=box]"); if (box) box.checked = true; return; }
@@ -664,7 +760,7 @@ document.addEventListener("change", (ev) => {
   mine(pg).ticks[on] = k;
   put(pg, "tick", k, on);
 });
-window.addEventListener("hashchange", () => { route(); open = null; pinning = null; draftPin = null; window.scrollTo(0, 0); render(); });
+window.addEventListener("hashchange", () => { route(); open = null; pinning = null; draftPin = null; draftSound = null; ear.audio.pause(); window.scrollTo(0, 0); render(); });
 
 async function start() {
   try { data = await (await fetch("data/pages.json")).json(); }

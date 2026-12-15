@@ -8,6 +8,7 @@ import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { type Fact, Project } from "../check/content.ts";
 import { serveSite } from "../map/stills.ts";
+import { soundRoute } from "../sound/serve.ts";
 import { loadScene, type LookArgs, COUNTERS, LIGHTS, lookQuery, sceneSite, sceneStills } from "./command.ts";
 
 function open(url: string): void {
@@ -48,6 +49,8 @@ export async function preview(root: string, name: string, opts: { open: boolean;
         res.end(JSON.stringify(lensFact(new Project(root), url.searchParams.get("id") ?? "")));
         return;
       }
+      // The scene's sound (#334): its plan and stems, the same the master is made from.
+      if (req.method === "GET" && soundRoute(root, url, res)) return;
       if (req.method !== "GET") {
         res.statusCode = 405;
         res.end();

@@ -7,6 +7,7 @@
  * ticks in its own store; they come back into git only through issues and pull requests (#115). No passage text and no
  * quoted words go into the data: claims, ids and statuses only, so a private book's words never leave the library.
  */
+import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,6 +21,8 @@ import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
 import { placeBrief } from "../scene/placement.ts";
 import { loadScene } from "../scene/command.ts";
 import { readTakes, takeClip, takeResult, takeStill } from "../studio/takes.ts";
+import { MUSIC_TAKES, planOf, type SoundPlan, type Track } from "../sound/plan.ts";
+import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
@@ -124,8 +127,25 @@ export interface TakeSetView {
     clip: string | null;
   }[];
 }
+/**
+ * The sound review of a storyboard's scene (#328): its mix per music take, published beside the page, the beats'
+ * seconds to follow along, and what is still a placeholder.
+ */
+export interface SoundView {
+  scene: string;
+  seconds: number;
+  /** The take the scene plays now, and why (picked here, picked most often on other scenes, or the first). */
+  take: string;
+  take_from: SoundPlan["take_from"];
+  placeholders: Track[];
+  /** Each music take as a whole mix (voice, sound and that music); `file` is null where it was not built. */
+  takes: { id: string; label: string; what: string; file: string | null }[];
+  beats: { id: string; start: number; end: number }[];
+}
 export interface BoardView extends Omit<Brief, "beats"> {
   id: string;
+  /** The sound of the storyboard's scene (#328); null when the scene cannot be loaded here. */
+  sound: SoundView | null;
   /** The takes on this storyboard's scenes (#302). */
   takes: TakeSetView[];
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
@@ -375,8 +395,27 @@ export function boardsOf(root: string, episode: string): BoardView[] {
       };
     });
     const scenesOf = new Set([b.scene, ...b.beats.map((x) => x.scene)].filter(Boolean) as string[]);
-    return [{ ...b, id: f.replace(/\.json$/, ""), beats, takes: takeSetsOf(root, scenesOf) }];
+    viewAt(b.scene, 0);
+    const main = b.scene ? scenes[b.scene] : null;
+    return [{ ...b, id: f.replace(/\.json$/, ""), beats, takes: takeSetsOf(root, scenesOf), sound: main && b.scene ? soundView(root, b.scene, main) : null }];
   });
+}
+
+/** Where a take's mix is published beside the page: named by its plan, so a changed sound is a new file. */
+export const soundPath = (plan: SoundPlan) => `sound/${plan.scene}/${plan.take}-${createHash("sha256").update(JSON.stringify(plan)).digest("hex").slice(0, 10)}.m4a`;
+
+/** The sound review of a scene: its plan now, and a file per music take. */
+export function soundView(root: string, scene: string, s: ReturnType<typeof loadScene>): SoundView | null {
+  try {
+    const now = planOf(root, scene, s);
+    return {
+      scene, seconds: now.seconds, take: now.take, take_from: now.take_from, placeholders: now.placeholders,
+      takes: MUSIC_TAKES.map((t) => ({ id: t.id, label: t.label, what: t.what, file: soundPath(planOf(root, scene, s, t.id)) })),
+      beats: s.beats.map((b) => ({ id: b.id, start: b.start, end: b.end })),
+    };
+  } catch {
+    return null;
+  }
 }
 
 /** Where a take's picture is published beside the page. */
@@ -489,6 +528,27 @@ export function writePages(root: string, args: string[]): number {
             copyFileSync(join(root, takeClip(ts.set, label)), join(dir, file));
           }
   if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
+  // The boards' sound (#328): the scene's mix per music take, rendered from the files and encoded by ffmpeg.
+  const sounds = new Set<string>();
+  for (const e of data.episodes)
+    for (const b of e.boards) {
+      if (!b.sound || args.includes("--no-sound")) continue;
+      if (!canEncode()) {
+        console.log("No sound on the pages: ffmpeg is not here.");
+        b.sound.takes.forEach((t) => (t.file = null));
+        continue;
+      }
+      const scene = loadScene(root, b.sound.scene);
+      for (const t of b.sound.takes) {
+        if (!t.file || sounds.has(t.file)) continue;
+        const plan = planOf(root, b.sound.scene, scene, t.id);
+        encodeAac(mixdown(renderStems(root, plan)), plan.rate, join(dir, t.file));
+        sounds.add(t.file);
+      }
+    }
+  if (args.includes("--no-sound")) for (const e of data.episodes) for (const b of e.boards) if (b.sound) b.sound.takes.forEach((t) => (t.file = null));
+  if (sounds.size) console.log(`${sounds.size} sound mixes → ${dir}/sound`);
+  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
   // The element canvases (#183), drawn by `npm run elements -- canvas`.
   let canvases = 0;
   for (const e of data.elements)
