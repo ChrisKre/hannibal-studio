@@ -66,13 +66,16 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .tabs{display:flex;gap:6px;margin:14px 0 4px}.tabs button{font:inherit;font-size:14px;min-height:38px;padding:6px 14px;border-radius:8px 8px 0 0;border:1px solid var(--line);border-bottom:none;background:var(--bg);color:var(--mute);cursor:pointer}.tabs button.on{background:var(--card);color:var(--ink);font-weight:600}
 .board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
 .rel{font-size:12px;padding:1px 7px;border-radius:9px;border:1px solid var(--line)}.rel.released{color:var(--ok);border-color:var(--ok)}.rel.lapsed{color:var(--bad);border-color:var(--bad)}.ov{position:relative}.ov img{display:block;width:100%}.pin{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#fff;border:2px solid #6b2a7d;box-shadow:0 0 2px #000}.pin.bad{border-color:#c0392b;background:#ffd6cc}.pin b{position:absolute;left:10px;top:-6px;font:600 11px/1.2 system-ui;color:#fff;text-shadow:0 0 3px #000,0 0 3px #000;white-space:nowrap}.pinbad{position:absolute;left:0;right:0;bottom:0;background:rgba(120,20,10,.78);color:#fff;font:12px/1.3 system-ui;padding:4px 8px}.canv{display:grid;grid-template-columns:1fr;gap:4px}.canv figure{margin:0}.canv img{width:100%;display:block}.canv figcaption{font-size:12px;color:var(--mute);padding:2px 8px}.cast{margin:0;padding-left:1.1em}.cast li{margin:2px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.ov .mark{position:absolute;transform:translate(0,-100%);min-width:24px;height:24px;padding:0 6px;border-radius:12px 12px 12px 0;background:var(--acc);color:#fff;font:600 13px/24px Inter,system-ui,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.5);pointer-events:none}.ov .mark.must{background:#9a3412}.ov .mark.draft{background:#fff;color:#6b2a7d;border:2px solid #6b2a7d;line-height:20px}
+.ov .pinbtn{position:absolute;right:8px;bottom:8px;background:rgba(28,24,35,.78);color:#fff;border-color:transparent}.ov.pinning{outline:3px solid var(--acc);outline-offset:-3px;cursor:crosshair}.ov.pinning .pinbtn{background:var(--acc)}
+.chip.pinchip{background:var(--acc);color:var(--bg)}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
 .card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
 .card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
 .tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid;margin-right:4px}
 .tag.fact{color:var(--ok)}.tag.reckoned{color:var(--mute)}.tag.assumed{color:var(--warn)}.tag.invented{color:var(--bad)}
 /* The evidence lens (#307): the still greys, each placed thing is a dot in the colour of how sure it is; never in the film. */
-.ov.lensed img{filter:grayscale(1) brightness(.7)}.pin.lens{width:14px;height:14px;margin:-7px 0 0 -7px;border-width:3px;background:transparent;cursor:pointer}.pin.lens.picked{width:20px;height:20px;margin:-10px 0 0 -10px}
+.ov img.lensed{filter:grayscale(1) brightness(.7)}.pin.lens{width:14px;height:14px;margin:-7px 0 0 -7px;border-width:3px;background:transparent;cursor:pointer}.pin.lens.picked{width:20px;height:20px;margin:-10px 0 0 -10px}
 .pin.s-fact{border-color:#3fbf5f}.pin.s-reckoned{border-color:#4f9be0}.pin.s-assumed{border-color:#f0a830}.pin.s-invented{border-color:#e0483a}
 .lensbox{font-size:13px;padding:6px 10px;border-bottom:1px solid var(--line)}.lensbox .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 8px}
 .hdr{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:10px;font-size:14px}.hdr dl{display:grid;grid-template-columns:8em 1fr;gap:4px 10px;margin:6px 0}.hdr dt{color:var(--mute)}.hdr dd{margin:0}
@@ -347,6 +350,31 @@ function overlayOf(x) {
 function castList(x) {
   return `<ul class="cast">${x.cast.map((c) => `<li><b>${esc(c.id)}</b>: ${esc(c.element)}${c.side ? " · " + esc(c.side) : ""}${(c.count || 1) > 1 ? " ×" + Number(c.count) : ""}${c.for ? " · for " + esc(c.for) : ""}${c.do.length ? " · " + esc(c.do.join(", ")) : " · stands"} · <i>${esc(c.where)}</i> ${c.facts && c.facts.length ? `<span class="tag fact">fact</span><span class="id">${c.facts.map(esc).join(", ")}</span>` : `<span class="tag ${esc(c.tag || "invented")}">${esc(c.tag || "")}</span>${esc(c.why || "")}`}</li>`).join("")}</ul>`;
 }
+// ---- Pins (#301): a tapped spot in a card's picture, at its second, with its stage point ------------------------------
+/** The card that waits for a tap ({ on, pic }), and the pin placed but not saved yet ({ on, pin }). */
+let pinning = null, draftPin = null;
+/** The stage point under a spot: the same sum as `pinPoint` in src/scene/feedback.ts. */
+const pinAt = (v, fx, fy) => [Math.round(v.x + (fx - 0.5) * 1280 * v.mpu), Math.round(v.y - (fy - 0.5) * 720 * v.mpu)];
+/** The saved pins of a card in this version, numbered in the order they were made. */
+function pinsOf(e, b, x) {
+  return mine(e.id).comments.filter((c) => c.on === "board:" + x.id && c.pin && (c.brief || b.id) === b.id && Number(c.version) === Number(b.version));
+}
+const pinMark = (p, label, cls) => `<span class="mark ${cls || ""}" style="left:${(p.frac[0] * 100).toFixed(2)}%;top:${(p.frac[1] * 100).toFixed(2)}%" aria-hidden="true">${esc(label)}</span>`;
+/** A card's picture, with its pins drawn on it; a tap on it places a pin while the card waits for one. */
+function picture(e, b, x, which, inner) {
+  const on = "board:" + x.id;
+  const v = which === "also" ? x.also_view : x.view;
+  const scene = which === "also" ? x.also.scene : (x.scene || b.scene);
+  const t = which === "also" ? x.also.still : x.still;
+  const all = pinsOf(e, b, x);
+  const marks = all.map((c, i) => (c.pin.picture || "still") === which ? pinMark(c.pin, String(i + 1), c.must ? "must" : "") : "").join("");
+  const draft = draftPin && draftPin.on === on && (draftPin.pin.picture || "still") === which ? pinMark(draftPin.pin, "+", "draft") : "";
+  const wait = pinning && pinning.on === on && pinning.pic === which;
+  const btn = v ? `<button class="small pinbtn" data-pinstart="${esc(on)}" data-pic="${esc(which)}">${wait ? "Tap the spot in the picture" : draftPin && draftPin.on === on ? "Move the pin" : "Pin a spot"}</button>` : "";
+  return `<div class="ov${wait ? " pinning" : ""}"${v ? ` data-pinpic="${esc(which)}" data-on="${esc(on)}" data-scene="${esc(scene)}" data-sec="${Number(t)}" data-vx="${Number(v.x)}" data-vy="${Number(v.y)}" data-mpu="${Number(v.mpu)}"` : ""}>${inner}${marks}${draft}${btn}</div>`;
+}
+const pinLine = (p) => `pin at ${Number(p.at[0]).toLocaleString()} m east, ${Number(p.at[1]).toLocaleString()} m north on the stage, ${p.scene} at ${Number(p.t)} s${p.picture === "also" ? " (second picture)" : ""}`;
+
 function boardView(e) {
   if (!e.boards.length) return `<p class="meta">No storyboard yet for this episode.</p>`;
   return e.boards.map((b) => {
@@ -356,8 +384,8 @@ function boardView(e) {
       <p class="meta">${b.approved ? `Approved: version ${Number(b.approved.version)}, ${esc(stamp(b.approved.at))}.` : "Not approved yet. Comment on any card; tick the ones that are right."} Tags: <span class="tag fact">fact</span><span class="tag reckoned">reckoned, said on screen</span><span class="tag assumed">assumed</span><span class="tag invented">invented for the picture</span></p>
       <div class="hdr"><dl><dt>Stages</dt><dd>${h.stages.map((x) => `${esc(x.stage)} (${esc(x.beats)}): ${esc(x.why)}`).join("<br>")}</dd><dt>Theme</dt><dd>${esc(h.theme)}</dd><dt>Light</dt><dd>${esc(h.light)}</dd><dt>Counters</dt><dd>${esc(h.counters)}</dd><dt>Standards</dt><dd>${esc(h.standards)}</dd><dt>Effects</dt><dd>${esc(h.effects)}</dd><dt>Needs</dt><dd>${list(h.needs)}</dd><dt>Open looks</dt><dd>${list(h.open)}</dd><dt>Changes</dt><dd>${list(b.changes.map((c) => `v${c.version}: ${c.what}${(c.answers || []).length ? " (answers " + c.answers.map((n) => "#" + n).join(", ") + ")" : ""}`))}</dd></dl></div>`;
     const cards = b.beats.map((x) => `<article class="card" id="board-${esc(x.id)}">
-      ${x.still_file ? `<div class="ov ${lens && x.overlay ? "lensed" : ""}"><img src="${esc(x.still_file)}" alt="Still of ${esc(x.id)} at ${Number(x.still)} s" loading="lazy">${lens && x.overlay ? lensOf(x) : showPlace && x.overlay ? overlayOf(x) : ""}</div>${lens && x.overlay ? lensBox(x) : ""}` : `<div class="noimg">No still drawn</div>`}
-      ${x.also_file ? `<figure class="also"><img src="${esc(x.also_file)}" alt="Second picture of ${esc(x.id)}: ${esc(x.also.scene)} at ${Number(x.also.still)} s" loading="lazy"><figcaption class="meta">${esc(x.also.why)}</figcaption></figure>` : ""}
+      ${x.still_file ? picture(e, b, x, "still", `<img ${lens && x.overlay ? 'class="lensed" ' : ""}src="${esc(x.still_file)}" alt="Still of ${esc(x.id)} at ${Number(x.still)} s" loading="lazy">${lens && x.overlay ? lensOf(x) : showPlace && x.overlay ? overlayOf(x) : ""}`) + (lens && x.overlay ? lensBox(x) : "") : `<div class="noimg">No still drawn</div>`}
+      ${x.also_file ? `<figure class="also">${picture(e, b, x, "also", `<img src="${esc(x.also_file)}" alt="Second picture of ${esc(x.id)}: ${esc(x.also.scene)} at ${Number(x.also.still)} s" loading="lazy">`)}<figcaption class="meta">${esc(x.also.why)}</figcaption></figure>` : ""}
       ${x.prev_still_file ? `<details class="prev"><summary>Version ${Number(b.version) - 1} of this card</summary><img src="${esc(x.prev_still_file)}" alt="The same card in version ${Number(b.version) - 1}" loading="lazy" onerror="this.closest('details').remove()"></details>` : ""}
       <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2>${x.span ? `<span class="meta">${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s</span>` : x.still !== undefined ? `<span class="meta">${Number(x.still)} s</span>` : ""}${x.changed_in === b.version && b.version > 1 ? `<span class="badge">changed in v${Number(b.version)}</span>` : ""}${x.kept ? `<span class="badge kept">kept</span>` : ""}${tick(e.id, "board:" + x.id, "Looks right")}</header>
       ${x.out_of_date ? `<p class="w">The script's beat changed since this card was drawn.</p>` : ""}
@@ -390,11 +418,13 @@ function fbComment(e, b, c) {
   const r = replyOf(b, c.id);
   const sent = mine(e.id).requests.some((q) => q.to === "storyboard-round" && q.brief === b.id && q.at >= c.at);
   const chips = (c.boxes || []).map((id) => `<span class="chip">${esc(box.get(id) ? box.get(id).label : id)}${c.choice && c.choice[id] ? ": " + esc(c.choice[id]) : ""}</span>`).join("");
-  const where = [c.element ? "on " + c.element : "", c.t ? `${Number(c.t[0])}–${Number(c.t[1])} s` : "", c.version ? "v" + Number(c.version) : ""].filter(Boolean).join(" · ");
+  const where = [c.element ? "on " + c.element : "", c.t ? `${Number(c.t[0])}–${Number(c.t[1])} s` : "", c.pin ? pinLine(c.pin) : "", c.version ? "v" + Number(c.version) : ""].filter(Boolean).join(" · ");
   const state = r ? `<span class="state ${esc(r.state)}">${r.state === "answered" ? "answered in v" + Number(r.version) : r.state === "declined" ? "declined in v" + Number(r.version) + ": " + esc(r.why || "") : "still open in v" + Number(r.version)}</span>`
     : i && i.issue ? `in <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>, waiting for the next version`
     : sent ? "sent, waiting for the next run" : "not sent yet: send the round when you are done";
-  return `<div class="cm">${c.boxes && c.boxes.length || c.must !== undefined ? `<span class="chip ${c.must ? "must" : ""}">${c.must ? "Must change" : "Suggestion"}</span>` : ""}${chips}${c.text ? `<div>${esc(c.text)}</div>` : ""}<div class="when">${esc(stamp(c.at))}${where ? " · " + esc(where) : ""} · ${state}${unsaved(e.id, c)}</div></div>`;
+  const n = c.pin ? pinsOf(e, b, { id: c.on.slice(6) }).indexOf(c) : -1;
+  const pin = c.pin ? `<span class="chip pinchip" title="${esc(pinLine(c.pin))}">${n >= 0 ? "Pin " + (n + 1) : "Pin on version " + Number(c.version)}</span>` : "";
+  return `<div class="cm">${pin}${c.boxes && c.boxes.length || c.must !== undefined ? `<span class="chip ${c.must ? "must" : ""}">${c.must ? "Must change" : "Suggestion"}</span>` : ""}${chips}${c.text ? `<div>${esc(c.text)}</div>` : ""}<div class="when">${esc(stamp(c.at))}${where ? " · " + esc(where) : ""} · ${state}${unsaved(e.id, c)}</div></div>`;
 }
 function boardComments(e, b, x) {
   const on = "board:" + x.id;
@@ -414,6 +444,7 @@ function boardComments(e, b, x) {
     <div class="row"><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="1"> Must change</label><label style="min-height:0"><input type="radio" data-must name="must:${esc(on)}" value="0" checked> Suggestion</label></div>
     <div class="row">About <select name="element"><option value="">the whole card</option>${elements.map((el) => `<option>${esc(el)}</option>`).join("")}</select></div>
     ${moving && x.span ? `<div class="row">From <input type="number" name="from" step="0.1" value="${Number(x.span[0]).toFixed(1)}"> to <input type="number" name="to" step="0.1" value="${Number(x.span[1]).toFixed(1)}"> s <span class="meta">(this beat: ${Number(x.span[0]).toFixed(1)}–${Number(x.span[1]).toFixed(1)} s in the preview)</span></div>` : ""}
+    ${draftPin && draftPin.on === on ? `<div class="row"><span class="chip pinchip">Pin</span> ${esc(pinLine(draftPin.pin))} <button class="small" data-unpin>Remove the pin</button></div>` : `<div class="row meta">To say where, use "Pin a spot" on the picture and tap it.</div>`}
     <textarea data-c="${esc(on)}" placeholder="What should change, or what is good, in your words"></textarea>
     <button class="small" data-savefb="${esc(on)}">Save feedback</button> <button class="small" data-cancel>Cancel</button></div>`;
 }
@@ -494,18 +525,49 @@ document.addEventListener("click", (ev) => {
     toast("Not saved: the page failed (" + (err && err.message ? err.message : String(err)) + "). Please tell the designer.", true);
   }
 });
+/** What is typed and ticked in the open feedback form, so placing or moving a pin redraws the card without losing it. */
+function keepForm() {
+  const f = document.querySelector("[data-fb]");
+  if (!f) return null;
+  return { boxes: [...f.querySelectorAll("input[name=box]:checked")].map((i) => i.value), text: f.querySelector("textarea").value,
+    must: (f.querySelector("input[data-must]:checked") || { value: "0" }).value, el: (f.querySelector("select[name=element]") || { value: "" }).value,
+    choice: [...f.querySelectorAll("select[data-choice]")].map((x) => [x.dataset.choice, x.value]) };
+}
+function restoreForm(k) {
+  const f = document.querySelector("[data-fb]");
+  if (!f || !k) return;
+  for (const i of f.querySelectorAll("input[name=box]")) i.checked = k.boxes.includes(i.value);
+  f.querySelector("textarea").value = k.text;
+  for (const i of f.querySelectorAll("input[data-must]")) i.checked = i.value === k.must;
+  const sel = f.querySelector("select[name=element]"); if (sel) sel.value = k.el;
+  for (const [id, v] of k.choice) { const x = f.querySelector(`select[data-choice="${CSS.escape(id)}"]`); if (x) x.value = v; }
+}
 function onClick(ev) {
   const t = ev.target;
   if (t.dataset.retry) { const f = failed[t.dataset.retry]; if (f) put(...f); return; }
   if (t.hasAttribute("data-close")) { document.getElementById("toast").hidden = true; return; }
   if (t.dataset.lpick) { lensPick = lensPick === t.dataset.lpick ? null : t.dataset.lpick; render(); return; }
+  if (t.dataset.pinstart) { const keep = open === t.dataset.pinstart ? keepForm() : null; pinning = { on: t.dataset.pinstart, pic: t.dataset.pic }; render(); restoreForm(keep); return; }
+  const pic = t.closest("[data-pinpic]");
+  if (pic && pinning && pinning.on === pic.dataset.on && pinning.pic === pic.dataset.pinpic) {
+    const r = pic.getBoundingClientRect();
+    const fx = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)), fy = Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height));
+    const v = { x: Number(pic.dataset.vx), y: Number(pic.dataset.vy), mpu: Number(pic.dataset.mpu) };
+    const frac = [Math.round(fx * 1000) / 1000, Math.round(fy * 1000) / 1000];
+    const keep = open === pinning.on ? keepForm() : null;
+    draftPin = { on: pinning.on, pin: { scene: pic.dataset.scene, t: Number(pic.dataset.sec), at: pinAt(v, frac[0], frac[1]), frac, picture: pic.dataset.pinpic } };
+    open = pinning.on; pinning = null; render(); restoreForm(keep);
+    const a = document.querySelector("textarea[data-c]"); if (a) a.focus({ preventScroll: true });
+    return;
+  }
+  if (t.hasAttribute("data-unpin")) { const keep = keepForm(); draftPin = null; render(); restoreForm(keep); return; }
   const go = t.closest("tr[data-go]");
   if (go && !t.closest("a")) { location.hash = go.dataset.go; return; }
   const part = t.closest("[data-part]");
   if (part) { ev.preventDefault(); const el = document.getElementById("part-" + part.dataset.part); if (el) el.scrollIntoView(); return; }
   if (t.dataset.tab) { ev.preventDefault(); tab = t.dataset.tab; history.replaceState(null, "", "#" + cur + (tab === "board" ? "/storyboard" : tab === "plan" ? "/series" : "")); render(); return; }
-  if (t.dataset.open) { open = t.dataset.open; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
-  if (t.hasAttribute("data-cancel")) { open = null; render(); return; }
+  if (t.dataset.open) { open = t.dataset.open; if (draftPin && draftPin.on !== open) draftPin = null; render(); const a = document.querySelector("textarea[data-c]"); if (a) a.focus(); return; }
+  if (t.hasAttribute("data-cancel")) { open = null; pinning = null; draftPin = null; render(); return; }
   if (t.dataset.save) {
     const a = document.querySelector("textarea[data-c]"); const text = a ? a.value.trim() : "";
     if (!text) return;
@@ -526,6 +588,7 @@ function onClick(ev) {
     const sel = f.querySelector("select[name=element]"); const el = sel ? sel.value : ""; if (el) c.element = el;
     const a = f.querySelector("input[name=from]"), z = f.querySelector("input[name=to]");
     if (a && z && a.value !== "" && z.value !== "") { const x = Number(a.value), y = Number(z.value); c.t = [Math.min(x, y), Math.max(x, y)]; }
+    if (draftPin && draftPin.on === c.on) { c.pin = draftPin.pin; draftPin = null; }
     mine(cur).comments.push(c); open = null; render(); put(cur, "comment", c); return;
   }
   if (t.dataset.round) { const q = { to: "storyboard-round", brief: t.dataset.round, version: Number(t.dataset.version), at: new Date().toISOString() }; mine(cur).requests.push(q); render(); put(cur, "request", q); return; }
@@ -543,7 +606,7 @@ document.addEventListener("change", (ev) => {
   mine(pg).ticks[on] = k;
   put(pg, "tick", k, on);
 });
-window.addEventListener("hashchange", () => { route(); open = null; window.scrollTo(0, 0); render(); });
+window.addEventListener("hashchange", () => { route(); open = null; pinning = null; draftPin = null; window.scrollTo(0, 0); render(); });
 
 async function start() {
   try { data = await (await fetch("data/pages.json")).json(); }

@@ -123,3 +123,59 @@ test("Feedback: comments, ticks and requests saved one per document under notes/
   const [r] = rounds({ episode: "ep", notes: old, items }, URL);
   assert.deepEqual(r!.issues.flatMap((i) => i.comments), ["n1", "old"], "a round sent from notes/ takes the comments saved there, must-change first");
 });
+
+test("Pins: a tapped spot becomes the stage point the camera saw there, the same sum on the page and in the code", async () => {
+  const { pinPoint } = await import("../src/scene/feedback.ts");
+  const { readFileSync } = await import("node:fs");
+  const v = { x: 812_000, y: 4_870_000, mpu: 12.5 };
+  assert.deepEqual(pinPoint(v, [0.5, 0.5]), [812_000, 4_870_000], "the middle of the picture is the camera's centre");
+  assert.deepEqual(pinPoint(v, [1, 0]), [812_000 + 640 * 12.5, 4_870_000 + 360 * 12.5], "top right is east and north");
+  // The inverse of placement's frac (src/scene/placement.ts): a point seen at frac comes back as itself.
+  const [x, y] = [815_321, 4_868_004];
+  const frac: [number, number] = [((x - v.x) / v.mpu / 1280 + 0.5), ((v.y - y) / v.mpu / 720 + 0.5)];
+  assert.deepEqual(pinPoint(v, frac), [x, y]);
+  // The page's own copy of the sum gives the same answers.
+  const html = readFileSync(join(import.meta.dirname, "..", "src", "app", "episode-page.html"), "utf8");
+  const src = html.match(/const pinAt = (\([^)]*\) => [^;]+);/)?.[1];
+  assert.ok(src, "the page defines pinAt");
+  const pinAt = new Function(`return ${src}`)() as (v: unknown, fx: number, fy: number) => [number, number];
+  for (const f of [[0.5, 0.5], [1, 0], [0.13, 0.87], frac] as [number, number][]) assert.deepEqual(pinAt(v, f[0], f[1]), pinPoint(v, f));
+});
+
+test("Pins: a round carries each pin's scene, second and stage point; a broken pin is named", async () => {
+  const { badPin } = await import("../src/scene/feedback.ts");
+  const pin = { scene: "sc", t: 12, at: [815_321, 4_868_004] as [number, number], frac: [0.41, 0.63] as [number, number], picture: "still" as const };
+  const docs: StoreDocs = {
+    episode: "ep",
+    notes: {
+      comments: [
+        c("p1", "2026-12-15T08:00:00Z", { boxes: ["wrong-ground"], must: true, text: "Diese Schiffe stehen an Land.", pin }),
+        c("p2", "2026-12-15T08:01:00Z", { text: "Hier fehlt das Lager.", pin: { ...pin, frac: [0.2, 0.3], at: [800_000, 4_870_000] } }),
+      ],
+      requests: [{ to: "storyboard-round", brief: "s", version: 1, at: "2026-12-15T08:05:00Z" }],
+    },
+  };
+  const [r] = rounds(docs, URL);
+  assert.deepEqual(r!.issues.flatMap((i) => i.comments).sort(), ["p1", "p2"], "both pins go in one round");
+  const map = r!.issues.find((i) => i.labels.includes("lane:map"))!;
+  assert.match(map.body, /pin at 815321, 4868004 m \(east, north\) in scene `sc` at 12 s, 41% across and 63% down the still/);
+  assert.match(r!.issues.find((i) => i.labels.includes("lane:scene"))!.body, /pin at 800000, 4870000 m/);
+  assert.deepEqual(badPin(docs.notes.comments![0]!), []);
+  assert.deepEqual(badPin(c("x", "2026-12-15T08:00:00Z", { pin: { scene: "", t: -1, at: [1, NaN] as [number, number], frac: [1.2, 0] } })), ["no scene", "no second", "no stage point", "not inside the picture"]);
+});
+
+test("Pins: the board gives each picture its camera, or none when the scene cannot be loaded here", () => {
+  const root = mkdtempSync(join(tmpdir(), "fb-pin-"));
+  try {
+    const beats = [{ id: "b1", text: "Eins zwei drei vier.", see: "x" }, { id: "b2", text: "Fünf sechs.", see: "y" }];
+    for (const d of ["scripts", "briefs"]) mkdirSync(join(root, "content", d), { recursive: true });
+    writeFileSync(join(root, "content", "scripts", "s.json"), JSON.stringify({ title: "t", beats }));
+    const b = brief({ scene: "missing" });
+    (b.beats[0] as { still?: number }).still = 1;
+    writeFileSync(join(root, "content", "briefs", "s.json"), JSON.stringify(b));
+    const [v] = boardsOf(root, "ep");
+    assert.deepEqual(v!.beats.map((x) => [x.view, x.also_view]), [[null, null], [null, null]], "no scene file: no pins, and no failure");
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
