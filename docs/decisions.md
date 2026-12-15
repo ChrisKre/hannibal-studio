@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 15 December 2026: where the sources pages live
+
+| Decision | Why |
+|---|---|
+| **Each video's public sources page lives on GitHub Pages, from a small public repository of its own** (owner, 15 Dec, Studio app thread, on [#335](https://github.com/ChrisKre/hannibal-studio/issues/335)). The owner creates the repository once; each release adds `quellen/` for its episode and sets the episode's `sources_url` | The link goes into YouTube descriptions that are never edited again, so the address must outlive any tool. Pages is free and can move to the channel's own domain later. A claude.ai page is tied to one account; the description's 5,000 characters cannot hold a 20-minute episode's citations |
+
 ## 15 December 2026: the finished film, without DaVinci
 
 Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannibal-studio/issues/322) ([finished-film](design/finished-film.md)), all five questions as recommended.
