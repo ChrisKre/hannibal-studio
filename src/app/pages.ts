@@ -308,7 +308,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
     const beats = b.beats.map((x) => {
       const pb = placed.find((y) => y.beat === x.id);
       const sb = script.beats.find((y) => y.id === x.id);
-      const has = b.scene && x.still !== undefined && existsSync(renderOf(root, b.scene, x.still));
+      const has = (x.scene ?? b.scene) && x.still !== undefined && existsSync(renderOf(root, (x.scene ?? b.scene)!, x.still));
       const t = times.find((y) => y.id === x.id);
       return {
         ...x, text: sb?.text ?? "", cast_state: !x.cast_approved || !x.cast ? "none" : castHash(x.cast) === x.cast_approved.hash ? "approved" : "changed", out_of_date: !sb || beatHash(sb) !== x.made_from, still_file: has ? stillPath(episode, b.version, x.id) : null,
@@ -377,9 +377,9 @@ export function writePages(root: string, args: string[]): number {
           copyFileSync(renderOf(root, x.also.scene, x.also.still), join(dir, x.also_file));
           stills++;
         }
-        if (x.still_file && b.scene && x.still !== undefined) {
+        if (x.still_file && (x.scene ?? b.scene) && x.still !== undefined) {
           mkdirSync(dirname(join(dir, x.still_file)), { recursive: true });
-          copyFileSync(renderOf(root, b.scene, x.still), join(dir, x.still_file));
+          copyFileSync(renderOf(root, (x.scene ?? b.scene)!, x.still), join(dir, x.still_file));
           stills++;
         }
       }

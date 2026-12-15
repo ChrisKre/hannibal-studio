@@ -67,6 +67,8 @@ export interface GroupKey extends Change {
   shift?: Pair;
   /** Without a route: the marks spread evenly from the first place to the second (a scene with a route may use it too). */
   line?: [Pos, Pos];
+  /** Each mark's own place, one per mark, in place of a line: what code writes when it puts every mark on its ground (boats on the water). */
+  points?: Pos[];
   /** Which way the marks point, in degrees from north towards east: for props (boats, ships, horses) that have a bow. */
   facing?: number;
   alpha?: number;
@@ -91,6 +93,8 @@ export interface Group {
   note?: string;
   /** How large its props are drawn, 1 by default (e.g. 1.5 for the larger boats). Claims nothing about a size. */
   size?: number;
+  /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
+  afloat?: { from: string; to: string; why: string }[];
   keys: GroupKey[];
 }
 /** The old kinds as element and side: who and what were one word before the catalogue (#182). */
@@ -168,6 +172,55 @@ export interface Arrow {
   at: string;
   grow: number;
   facts?: string[];
+}
+/**
+ * A contact fight (storyboard v5, the owner's look of 8 Dec): the marks of two groups close until they touch and rub
+ * slowly against each other; the loser's marks crack more and more and each fades to nothing at the moment it dies.
+ * Marks are paired by their order in each group. A claim like any other: it names its facts, or says in `assume` why
+ * the picture shows a fight the sources only imply.
+ */
+export interface Fight {
+  a: string;
+  b: string;
+  from: string;
+  to: string;
+  /** The group that loses: `a` or `b`'s id. */
+  loser: string;
+  /** Which of the loser's marks die, counted from 0; all of them unless said. The rest crack and live. */
+  dies?: number[];
+  facts?: string[];
+  assume?: string;
+}
+/**
+ * A volley of arrows (storyboard v5): from the marks of one group, arcs through the air onto another group's marks or a
+ * place, and the arrows stay stuck in the ground a moment. For fighting at a distance with bows.
+ */
+export interface Volley {
+  at: string;
+  /** The group that shoots. */
+  shooters: string;
+  /** The group shot at, or `on` a place. */
+  target?: string;
+  on?: Pos;
+  /** Seconds in the air; 1.8 unless said. */
+  seconds?: number;
+  /** How many arrows are drawn; 14 unless said. Claims no number. */
+  arrows?: number;
+  facts?: string[];
+  assume?: string;
+}
+/**
+ * A highlight (storyboard v7): a glow that runs along a line of places (a river as drawn, a road) from its first place
+ * to its last over `seconds`, breathes while the voice names it, and fades by `to`. A gesture that points: it claims no
+ * more than the line it follows, which says `why` it runs where it does.
+ */
+export interface Highlight {
+  points: Pos[];
+  from: string;
+  to: string;
+  /** Seconds to run its length; 3 unless said. */
+  seconds?: number;
+  why: string;
 }
 export interface SnowKey extends Change {
   strength: number;
@@ -253,6 +306,9 @@ export interface SceneFile {
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
   arrows?: Arrow[];
+  fights?: Fight[];
+  volleys?: Volley[];
+  highlights?: Highlight[];
   realms?: RealmKey[];
   grows?: Grow[];
   spotlights?: Spotlight[];
@@ -381,7 +437,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], realms: [], grows: [], spotlights: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -421,15 +477,50 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   file.groups = file.groups.map(whoAndWhat);
   for (const mood of ["danger", "relief", "night"]) ordered(`moods (${mood})`, file.moods.filter((m) => m.mood === mood));
   for (const g of file.groups) ordered(`group ${g.id}`, g.keys);
+  for (const g of file.groups)
+    for (const a of g.afloat ?? []) {
+      if (!a.why) throw new Error(`group ${g.id}: afloat "${a.from}" needs a why`);
+      if (timeOf(a.to, beats) <= timeOf(a.from, beats)) throw new Error(`group ${g.id}: afloat "${a.from}": "to" comes before "from"`);
+    }
   for (const x of [...file.falls, ...file.flashes, ...file.arrows, ...file.smoke]) timeOf(x.at, beats);
   for (const x of file.texts) [timeOf(x.from, beats), timeOf(x.to, beats)];
   for (const f of file.falls) if (!file.groups.some((g) => g.id === f.group)) throw new Error(`a fall names no group "${f.group}"`);
+  const group = (id: string | undefined, what: string) => {
+    const g = file.groups.find((x) => x.id === id);
+    if (!g) throw new Error(`${what} names no group "${id}"`);
+    return g;
+  };
+  for (const x of file.fights) {
+    const [a, b] = [group(x.a, `fight "${x.from}"`), group(x.b, `fight "${x.from}"`)];
+    if (x.a === x.b) throw new Error(`fight "${x.from}": a group does not fight itself`);
+    if (x.loser !== x.a && x.loser !== x.b) throw new Error(`fight "${x.from}": the loser is "${x.a}" or "${x.b}"`);
+    if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`fight "${x.from}": "to" comes before "from"`);
+    const n = (x.loser === x.a ? a : b).count;
+    for (const d of x.dies ?? []) if (!Number.isInteger(d) || d < 0 || d >= n) throw new Error(`fight "${x.from}": no mark ${d} in ${x.loser} (${n} marks)`);
+    if (!x.facts?.length && !x.assume) throw new Error(`fight "${x.from}": name the facts for the fight, or say in "assume" why it is shown`);
+  }
+  for (const x of file.highlights) {
+    if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
+    if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
+    if (!x.why?.trim()) throw new Error(`highlight "${x.from}": say why the line runs where it does`);
+  }
+  for (const x of file.volleys) {
+    timeOf(x.at, beats);
+    group(x.shooters, `volley "${x.at}"`);
+    if (!x.target === !x.on) throw new Error(`volley "${x.at}": shoot at a group (target) or a place (on), one of them`);
+    if (x.target) group(x.target, `volley "${x.at}"`);
+    if (!x.facts?.length && !x.assume) throw new Error(`volley "${x.at}": name the facts for the volley, or say in "assume" why it is shown`);
+  }
   // Every place must be found: a name that is neither the scene's nor the stage's is refused here, not in a frame.
   const at = (p: Pos) => place(route, p, named);
   for (const k of file.camera) at(k.look);
-  for (const g of file.groups) for (const k of g.keys) for (const p of k.line ?? []) at(p);
+  for (const g of file.groups) for (const k of g.keys) for (const p of [...(k.line ?? []), ...(k.points ?? [])]) at(p);
+  for (const g of file.groups)
+    for (const k of g.keys) if (k.points && k.points.length !== g.count) throw new Error(`group ${g.id} at "${k.at}": ${k.points.length} points for ${g.count} marks`);
   for (const x of [...file.flashes, ...file.smoke]) at(x.on);
   for (const x of file.arrows) [at(x.from), at(x.to)];
+  for (const x of file.volleys) if (x.on) at(x.on);
+  for (const x of file.highlights) x.points.forEach(at);
   for (const x of file.texts) if (x.on) at(x.on);
   for (const x of file.moods) if (x.on) at(x.on);
   for (const p of file.near) at(p);
@@ -460,6 +551,11 @@ export interface Mark {
   facing: number;
   /** The group's `size` (props only). */
   size?: number;
+  /** In a fight: where its foe stands, and how far into the clash it is (0 apart, 1 rubbing). */
+  foe?: Pair;
+  engage?: number;
+  /** Cracks, 0 none to 1 broken; a loser's mark dies at 1 and fades. */
+  crack?: number;
 }
 export interface Moment {
   t: number;
@@ -475,6 +571,10 @@ export interface Moment {
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
   arrows: { from: Pair; to: Pair; grow: number }[];
+  /** Highlights: the line in stage metres, how far it has run (0 to 1) and how strongly it shows. */
+  highlights: { points: Pair[]; grow: number; alpha: number }[];
+  /** Arrows of volleys: from where, to where, how far through the flight (0 to 1), and after it how long stuck. */
+  shots: { from: Pair; to: Pair; u: number; stuck: number; seed: number }[];
   /** The realms shown, and how far faded in; null without. */
   realms: { campaign: string; year: number; alpha: number } | null;
   /** How far each area with a grow has grown, 0 to 1; an area not named is drawn whole. */
@@ -486,6 +586,8 @@ export interface Moment {
 export const UNITS_ACROSS = 1280;
 /** How long a mark takes to go over the edge, and how far it goes, in seconds and metres. */
 export const FALL = { seconds: 1.6, metres: 900 };
+/** A fight: how long the two sides take to close, how long a dying mark takes to fade, how long arrows stay stuck. */
+export const FIGHT = { close: 1.5, fade: 0.9, stuck: 2.5, flight: 1.8, arrows: 14, launch: 0.7 };
 /** How long a flash lasts unless it says. */
 const FLASH = 1.1;
 /** How long a realm takes to gain ground unless its grow says. */
@@ -495,12 +597,17 @@ const FADE = 0.5;
 
 /** Where each mark of a group stands at `t`, before any falls. */
 function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
-  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, line: null as [Pair, Pair] | null };
+  const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, pts: null as Pair[] | null };
+  // A line spreads the marks evenly from its first place to its second; `points` gives each its own.
+  const spread = (a: Pair, b: Pair): Pair[] => Array.from({ length: g.count }, (_, i) => {
+    const f = g.count === 1 ? 0.5 : i / (g.count - 1);
+    return [lerp(a[0], b[0], f), lerp(a[1], b[1], f)];
+  });
   fold(g.keys, (k) => timeOf(k.at, s.beats), (k) => k.seconds ?? 0, t, (k, u) => {
-    if (k.line) {
-      const [a, b] = [place(s.route, k.line[0], s.named), place(s.route, k.line[1], s.named)];
-      const was = st.line ?? [a, b];
-      st.line = [[lerp(was[0][0], a[0], u), lerp(was[0][1], a[1], u)], [lerp(was[1][0], b[0], u), lerp(was[1][1], b[1], u)]];
+    if (k.line || k.points) {
+      const to = k.points ? k.points.map((p) => place(s.route, p, s.named)) : spread(place(s.route, k.line![0], s.named), place(s.route, k.line![1], s.named));
+      const was = st.pts ?? to;
+      st.pts = was.map((p, i) => [lerp(p[0], to[i]![0], u), lerp(p[1], to[i]![1], u)]);
     }
     if (k.along) st.along = [lerp(st.along[0], k.along[0], u), lerp(st.along[1], k.along[1], u)];
     if (k.across !== undefined) st.across = lerp(st.across, k.across, u);
@@ -508,13 +615,7 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
     if (k.alpha !== undefined) st.alpha = lerp(st.alpha, k.alpha, u);
     if (k.facing !== undefined) st.facing = lerp(st.facing, k.facing, u);
   });
-  const line = st.line;
-  if (line) {
-    return Array.from({ length: g.count }, (_, i) => {
-      const f = g.count === 1 ? 0.5 : i / (g.count - 1);
-      return { x: lerp(line[0][0], line[1][0], f) + st.shift[0], y: lerp(line[0][1], line[1][1], f) + st.shift[1], alpha: st.alpha, facing: st.facing };
-    });
-  }
+  if (st.pts) return st.pts.map(([x, y]) => ({ x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing }));
   // Before its first place is set a group without a route stands nowhere.
   if (!s.route) return [];
   return Array.from({ length: g.count }, (_, i) => {
@@ -523,6 +624,86 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
     return { x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing };
   });
 }
+
+/** When each of a fight's losing marks dies: one after another through the last two thirds of the fight. */
+export function deathsOf(s: Scene, x: Fight): Map<number, number> {
+  const [a, b] = [timeOf(x.from, s.beats), timeOf(x.to, s.beats)];
+  const n = s.file.groups.find((g) => g.id === x.loser)!.count;
+  const dies = x.dies ?? Array.from({ length: n }, (_, i) => i);
+  // The last falls a fade before the fight's end, so it is gone when the fight is.
+  const span = Math.max(0.1, b - FIGHT.fade - (a + FIGHT.close));
+  return new Map(dies.map((d, k) => [d, a + FIGHT.close + span * (0.35 + (0.65 * (k + 1)) / dies.length)]));
+}
+
+/** Fights change the marks in place: foes close and rub, the loser's marks crack, die and fade, and stay gone. */
+function fightMarks(s: Scene, t: number, marks: Mark[]): void {
+  for (const x of s.file.fights) {
+    const [a, b] = [timeOf(x.from, s.beats), timeOf(x.to, s.beats)];
+    if (t < a) continue;
+    const deaths = deathsOf(s, x);
+    const dead = (m: Mark) => m.group === x.loser && deaths.has(m.index) && t >= deaths.get(m.index)! + FIGHT.fade;
+    // The dead stay gone after the fight; the loser's survivors keep half their cracks into later fights.
+    for (let i = marks.length - 1; i >= 0; i--) if (dead(marks[i]!)) marks.splice(i, 1);
+    if (t > b) {
+      for (const m of marks) if (m.group === x.loser && !deaths.has(m.index)) m.crack = Math.max(m.crack ?? 0, 0.5);
+      continue;
+    }
+    const side = (id: string) => marks.filter((m) => m.group === id).sort((p, q) => p.index - q.index);
+    const [ma, mb] = [side(x.a), side(x.b)];
+    const living = (m: Mark) => !(m.group === x.loser && deaths.has(m.index) && t >= deaths.get(m.index)!);
+    const pair = (mine: Mark[], theirs: Mark[]) =>
+      mine.forEach((m) => {
+        // Each mark fights the nearest living foe.
+        const foe = theirs.filter(living).sort((p, q) => Math.hypot(p.x - m.x, p.y - m.y) - Math.hypot(q.x - m.x, q.y - m.y))[0];
+        const out = Math.min(1, (b - t) / FIGHT.close);
+        if (foe) [m.foe, m.engage] = [[foe.x, foe.y], ease(Math.min((t - a) / FIGHT.close, out))];
+        if (m.group !== x.loser) return;
+        const death = deaths.get(m.index);
+        // Cracks spread through the fight; a mark that lives keeps them at half.
+        // A mark cracked in an earlier fight starts from there.
+        const was = m.crack ?? 0;
+        m.crack = death === undefined ? Math.max(was, 0.5 * ease((t - a) / (b - a))) : Math.max(was, Math.min(1, (t - a) / (death - a)));
+        if (death !== undefined && t >= death) {
+          m.alpha *= 1 - ease((t - death) / FIGHT.fade);
+          m.engage = 0;
+        }
+      });
+    pair(ma, mb);
+    pair(mb, ma);
+  }
+}
+
+/** The arrows of every volley in the air or stuck in the ground at `t`. */
+function volleyShots(s: Scene, t: number): Moment["shots"] {
+  const out: Moment["shots"] = [];
+  s.file.volleys.forEach((x, v) => {
+    const t0 = timeOf(x.at, s.beats);
+    const flight = x.seconds ?? FIGHT.flight;
+    if (t < t0 || t > t0 + FIGHT.launch + flight + FIGHT.stuck) return;
+    const n = x.arrows ?? FIGHT.arrows;
+    const where = (id: string, at: number) => {
+      const g = s.file.groups.find((q) => q.id === id)!;
+      return groupAt(s, g, at).map((m) => [m.x, m.y] as Pair);
+    };
+    for (let k = 0; k < n; k++) {
+      const r = (j: number) => frac(Math.sin((v + 1) * 12.9898 + k * 78.233 + j * 37.719) * 43758.5453);
+      const start = t0 + FIGHT.launch * r(1);
+      if (t < start) continue;
+      const from = where(x.shooters, start);
+      const to = x.target ? where(x.target, start + flight) : [place(s.route, x.on!, s.named)];
+      if (!from.length || !to.length) continue;
+      const f = from[k % from.length]!;
+      const g = to[Math.floor(r(2) * to.length) % to.length]!;
+      // Arrows fall round their mark, not on one point: a scatter of a tenth of the distance.
+      const d = Math.hypot(g[0] - f[0], g[1] - f[1]) * 0.1;
+      const aim: Pair = [g[0] + (r(3) - 0.5) * 2 * d, g[1] + (r(4) - 0.5) * 2 * d];
+      const u = (t - start) / flight;
+      out.push({ from: f, to: aim, u: Math.min(1, u), stuck: Math.max(0, t - start - flight), seed: v * 100 + k });
+    }
+  });
+  return out;
+}
+const frac = (x: number) => x - Math.floor(x);
 
 export function momentOf(s: Scene, t: number): Moment {
   const f = s.file;
@@ -590,6 +771,15 @@ export function momentOf(s: Scene, t: number): Moment {
     });
   }
 
+  fightMarks(s, t, marks);
+  const shots = volleyShots(s, t);
+  const highlights = f.highlights
+    .map((x) => {
+      const [a, b] = [at(x.from), at(x.to)];
+      return { points: x.points.map((p) => place(s.route, p, s.named)), grow: ease((t - a) / (x.seconds ?? 3)), alpha: Math.min(ease((t - a) / 0.4), ease((b - t) / 0.8)) };
+    })
+    .filter((x) => x.alpha > 0.001);
+
   const flashes = f.flashes
     .map((x) => ({ x, age: (t - at(x.at)) / (x.seconds ?? FLASH) }))
     .filter((x) => x.age >= 0 && x.age < 1)
@@ -640,7 +830,7 @@ export function momentOf(s: Scene, t: number): Moment {
     if (k > 0.001 && (!spot || k > spot.strength)) spot = { on: x.on, strength: k };
   }
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, realms, grows, spot };
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

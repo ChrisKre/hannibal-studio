@@ -85,7 +85,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     places: {}, near: [CANVAS_AT],
     time: [{ at: "far", light: "evening", hour: "canvas", assume: "The theme's default rung, which claims nothing" }],
     camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
-    groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [],
+    groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [], fights: [], volleys: [],
   } as unknown as SceneFile;
   const s = scene as unknown as Record<string, unknown[]>;
   const at = (dx: number, dy: number, km: number): Pair => [Math.round(CANVAS_AT[0] + dx * km * 1000), Math.round(CANVAS_AT[1] + dy * km * 1000)];
@@ -116,6 +116,28 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
       if (e.id === "smoke") s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
     });
     if (e.id === "arrow.move") s.arrows!.push({ at: "far +0.2", from: at(-0.25, 0, 12), to: at(0.25, 0.08, 12), grow: 2 });
+  } else if (e.id === "fight" || e.id === "volley") {
+    // Two bodies face each other in every cut, sized for it. A fight runs through each cut, so the still (three
+    // quarters in) shows the loser well cracked; a volley is in the air then, and an earlier one is stuck in the ground.
+    const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
+    const pairs = e.id === "fight"
+      ? [{ a: ["carthage", "counter.foot"], b: ["gauls", "counter.foot"], y: 0.08, loser: "b" }, { a: ["rome", "counter.horse"], b: ["carthage", "counter.horse"], y: -0.12, loser: "a" }]
+      : [{ a: ["carthage", "counter.foot"], b: ["gauls", "counter.foot"], y: 0.02, loser: "" }];
+    const gap = e.id === "fight" ? 0.1 : 0.42;
+    // A dead counter stays gone, so each cut has counters of its own, shown only in that cut.
+    pairs.forEach((p, r) => {
+      ZOOMS.forEach((z, i) => {
+        const id = (k: string) => `${k}${r}-${z.id}`;
+        for (const [k, [side, element]] of [["a", p.a], ["b", p.b]] as const) {
+          const x = k === "a" ? -gap / 2 : gap / 2;
+          const keys: unknown[] = [{ at: z.id, line: [at(x, p.y + 0.035, z.km), at(x, p.y - 0.035, z.km)], alpha: 1 }];
+          if (ZOOMS[i + 1]) keys.push({ at: ZOOMS[i + 1]!.id, alpha: 0 });
+          s.groups!.push({ id: id(k), element, side, count: 2, basis: "invented", note: "canvas", keys });
+        }
+        if (e.id === "fight") s.fights!.push({ a: id("a"), b: id("b"), from: `${z.id} +0.2`, to: `${z.id}.end`, loser: id(p.loser), dies: [0], assume: "canvas" });
+        else for (const back of [3.4, 0.9]) s.volleys!.push({ at: `${z.id} +${(held[i]! - back).toFixed(2)}`, shooters: id("a"), target: id("b"), assume: "canvas" });
+      });
+    });
   } else if (e.id === "label" || e.id === "caption") {
     for (const z of ZOOMS)
       s.texts!.push(e.id === "label" ? { text: "Rhône", from: z.id, to: `${z.id}.end`, kind: "label", on: at(0, 0.05, z.km), without_fact: "canvas" } : { text: "Polybius: Lager in Brand · Livius: Lager erobert", from: z.id, to: `${z.id}.end`, kind: "caption", screen: [0.5, 0.86], without_fact: "canvas" });

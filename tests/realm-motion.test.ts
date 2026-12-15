@@ -92,3 +92,15 @@ test("Catalogue: the realm elements, on the realms layer, drawn by the realms la
   assert.ok(ELEMENTS.find((e) => e.id === "realm.plate")!.verbs.includes("grow"));
   assert.deepEqual(ELEMENTS.find((e) => e.id === "realm.spotlight")!.verbs, ["fall", "lift"]);
 });
+
+test("One empire, one colour: the theme's sides and realm plates follow their empire, and a drift is named", async () => {
+  const { empireProblems, HANNIBAL } = await import("../src/web/theme.ts");
+  assert.deepEqual(empireProblems(HANNIBAL), []);
+  const drift = structuredClone(HANNIBAL);
+  drift.realms!.colours.carthage = { plate: "#4b1f5c", ally: "#7d5a8c" };
+  drift.sides.column = { fill: "#28543a", light: "#5b8a66" };
+  const p = empireProblems(drift);
+  assert.equal(p.length, 2);
+  assert.match(p.join("\n"), /side column is #28543a/);
+  assert.match(p.join("\n"), /realm plate carthage is #4b1f5c/);
+});

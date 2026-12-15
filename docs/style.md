@@ -60,10 +60,12 @@ Colours per side, as fill and light edge:
 
 | Side | Fill | Light | Standing |
 |---|---|---|---|
-| Carthaginians | `#1f4a2c` | `#4e7d58` | Decided 8 Dec 2026: dark green on counters ([decisions](decisions.md)); was Tyrian purple, which stays on the campaign map's realm plates |
-| The marching column | `#28543a` | `#5b8a66` | Proposal |
+| Carthaginians | `#1f4a2c` | `#4e7d58` | Decided 8 Dec 2026: dark green on every element, counters and realm plates alike ([decisions](decisions.md)) |
+| The marching column | `#1f4a2c` | `#4e7d58` | Carthage's own colour (one empire, one colour, 8 Dec 2026) |
 | Allobroges and other Gauls | `#2a5876` | `#5f90b0` | Proposal |
-| Romans | `#8f2a22` | `#c66a5c` | Proposal |
+| Romans | `#8f2a22` | `#c66a5c` | Proposal; the realm plates of Rome take it too |
+
+**One empire, one colour** (decided 8 Dec 2026): an empire's counters, columns and realm plates share one colour, set once in the theme's `empires` table (`src/web/theme.ts`); `npm run check` fails when they differ.
 
 ## Counters
 
@@ -133,6 +135,24 @@ Decided: one material for all of them, between parchment and papyrus (lighter th
 
 The owner liked every effect in the catalogue of the [design page](design/painted-look-and-effects.md#effects). Which a video uses, how long each may last and what a picture may show beyond its fact are open, [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). Two rules stand already: every beat names something visible that happens, and an effect is a claim that needs its fact or a mark.
 
+### Fights (decided 8 Dec)
+
+- **Contact:** the two bodies' counters close until their faces press together, then rub slowly: a slide along the line where they meet about every five seconds, a push about every three, a slight turn. The loser's counter darkens, cracks spread in from the blow's edge and branch, corners chip to bare wood; at the moment it dies it fades to nothing over 0.9 s, and stays gone. A loser's counter that lives (it flees) keeps half its cracks. The winner does not crack. The scene must bring the bodies within three counters of each other: the rub does not carry them across the map. Slow: a fight runs for as long as the voice explains it.
+- **Distance:** a volley of arrows (a few drawn for many) arcs high from the shooters onto their target, each with its shadow on the ground below it, and stays stuck slanting in the ground for 2.5 s.
+- Canvases: `npm run elements -- canvas fight volley`.
+
+### Counters on busy land (storyboard v7, proposal)
+
+On the hatched land (PR 240) the dark green counters sank into green patches. Every `wood-face` counter now sits on a thin cream border (`#efe2bf`, 9 % of the face each side) with a soft shadow; the face keeps its empire's colour. Option A of three shown to the owner (B a dark shadow pool, C a pale clearing in the land); until the owner picks, A stands as a proposal.
+
+### Highlights (storyboard v7)
+
+A warm gold glow (three strokes: wide and faint, middle, thin core) runs along a line in its seconds, then breathes about every two seconds; for naming a river or a road while the voice does.
+
+### Pace (film cut 1, 9 Dec)
+
+The owner on film cut 1: "the troops move way too fast". A mark the eye can see (in the picture, not faded out) moves over the ground at most **32 layout units a second** on screen, about one and a half counters, whatever the camera does: a counter takes at least forty seconds to cross the picture. The number is a proposal; the rule is the owner's. A march too long for its sentence is not raced: the mark sets out at the pace, fades, the camera or a cut carries the time, and it fades in where it arrives (Hanno's day march, Scipio's voyage from Pisa). `npm run scene -- pace SCENE` names every faster move; `npm run check` refuses it (the half-minute Alps film of step 1, made before the rule, only warns).
+
 ## Hatched land
 
 Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In every picture up to about 100 km wide the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).
@@ -158,8 +178,8 @@ Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#
 
 | Realm | Plate | Ally hatch |
 |---|---|---|
-| Rome | #8e1b1b crimson | #b04a3c |
-| Carthage | #4b1f5c Tyrian purple | #7d5a8c |
+| Rome | #8f2a22, Rome's colour (was #8e1b1b) | #c66a5c |
+| Carthage | #1f4a2c dark green, Carthage's colour (was #4b1f5c Tyrian purple until 8 Dec 2026) | #4e7d58 |
 | Spare, for later realms | #2d4f7c steel blue, #8a5d17 ochre, #3d4652 slate, #7a4a2a bronze, #2f5d3a forest green (at most one green per map: it sits close to the meadows) | lighter shade of the plate |
 
 ## Not in the style yet

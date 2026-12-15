@@ -258,7 +258,7 @@ export interface PlacedEntry {
   frac: Pair[];
   problems: string[];
 }
-type BriefLike = { scene?: string; beats: { id: string; stage: string; still?: number; cast?: { id: string; element: string; do: string[]; place?: Placement }[] }[] };
+type BriefLike = { scene?: string; beats: { id: string; stage: string; scene?: string; still?: number; cast?: { id: string; element: string; do: string[]; place?: Placement }[] }[] };
 
 /** Size in layout units of what stands on the map, for the overlap check: a counter is about 19 units wide. */
 const FOOTPRINT = 14;
@@ -268,10 +268,13 @@ const FOOTPRINT = 14;
  * the ground (boats on water, counters on land), the picture (inside it) and each other (no two entries on one spot).
  */
 export function placeBrief(root: string, brief: BriefLike): { beat: string; view?: View; entries: PlacedEntry[]; unplaced: string[] }[] {
-  const scene = brief.scene ? loadScene(root, brief.scene) : undefined;
-  const named = scene?.named ?? {};
+  // A card may draw its still from another scene than the brief's (a beat told on another stage, v8).
+  const scenes: Record<string, ReturnType<typeof loadScene>> = {};
+  const sceneOf = (id: string | undefined) => (id ? (scenes[id] ??= loadScene(root, id)) : undefined);
   const grounds: Record<string, Ground> = {};
   return brief.beats.map((b) => {
+    const scene = sceneOf(b.scene ?? brief.scene);
+    const named = scene?.named ?? {};
     const view = scene && b.still !== undefined ? momentOf(scene, b.still).view : undefined;
     const entries: PlacedEntry[] = [];
     const unplaced: string[] = [];
@@ -280,7 +283,7 @@ export function placeBrief(root: string, brief: BriefLike): { beat: string; view
         unplaced.push(c.id);
         continue;
       }
-      const g = (grounds[b.stage] ??= stageGround(root, b.stage, named));
+      const g = (grounds[`${b.stage}|${b.scene ?? brief.scene}`] ??= stageGround(root, b.stage, named));
       try {
         const r = resolvePlacement(g, c.place);
         const frac = view ? r.points.map(([x, y]) => [Math.round(((x - view.x) / view.mpu / 1280 + 0.5) * 1000) / 1000, Math.round(((view.y - y) / view.mpu / 720 + 0.5) * 1000) / 1000] as Pair) : [];
