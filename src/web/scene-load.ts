@@ -34,12 +34,17 @@ const json = async <T>(url: string): Promise<T> => {
 
 export async function loadScene(name: string, look: Look = { look: "fresco" }): Promise<{ scene: Scene; assets: Assets; script: Script }> {
   const file = await json<SceneFile>(`/content/scenes/${name}.json`);
-  const [script, route, map] = await Promise.all([
+  const [script, route] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
     file.route ? json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`) : Promise.resolve(null),
-    load(`/stages/${file.stage}`),
   ]);
-  const scene = resolve(file, script, route, {}, stageNamed(map.stage));
+  return loadSceneFile(file, script, route, look);
+}
+
+/** A scene given as its file and script (a card, src/scene/cards.ts), with known beat lengths: its stage, painted. */
+export async function loadSceneFile(file: SceneFile, script: Script, route: RouteFile | null, look: Look = { look: "fresco" }, seconds: Record<string, number> = {}): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+  const map = await load(`/stages/${file.stage}`);
+  const scene = resolve(file, script, route, seconds, stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
   const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }) };
   if (look.look === "painted") {
