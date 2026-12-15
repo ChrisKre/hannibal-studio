@@ -406,7 +406,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
 }
 
 /** Where a take's mix is published beside the page: named by its plan, so a changed sound is a new file. */
-export const soundPath = (plan: SoundPlan) => `sound/${plan.scene}/${plan.take}-${createHash("sha256").update(JSON.stringify(plan)).digest("hex").slice(0, 10)}.mp4`;
+export const mixPath = (plan: SoundPlan) => `sound/${plan.scene}/${plan.take}-${createHash("sha256").update(JSON.stringify(plan)).digest("hex").slice(0, 10)}.mp4`;
 
 /** The sound review of a scene: its plan now, and a file per music take. */
 export function soundView(root: string, scene: string, s: ReturnType<typeof loadScene>): SoundView | null {
@@ -414,7 +414,7 @@ export function soundView(root: string, scene: string, s: ReturnType<typeof load
     const now = planOf(root, scene, s);
     return {
       scene, seconds: now.seconds, take: now.take, take_from: now.take_from, placeholders: now.placeholders,
-      takes: MUSIC_TAKES.map((t) => ({ id: t.id, label: t.label, what: t.what, file: soundPath(planOf(root, scene, s, t.id)) })),
+      takes: MUSIC_TAKES.map((t) => ({ id: t.id, label: t.label, what: t.what, file: mixPath(planOf(root, scene, s, t.id)) })),
       beats: s.beats.map((b) => ({ id: b.id, start: b.start, end: b.end })),
     };
   } catch {
@@ -558,7 +558,7 @@ export function writePages(root: string, args: string[]): number {
           }
   if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
   // The boards' sound (#328): the scene's mix per music take, rendered from the files and encoded by ffmpeg.
-  const sounds = new Set<string>();
+  const mixes = new Set<string>();
   for (const e of data.episodes)
     for (const b of e.boards) {
       if (!b.sound || args.includes("--no-sound")) continue;
@@ -569,14 +569,14 @@ export function writePages(root: string, args: string[]): number {
       }
       const scene = loadScene(root, b.sound.scene);
       for (const t of b.sound.takes) {
-        if (!t.file || sounds.has(t.file)) continue;
+        if (!t.file || mixes.has(t.file)) continue;
         const plan = planOf(root, b.sound.scene, scene, t.id);
         encodeAac(mixdown(renderStems(root, plan)), plan.rate, join(dir, t.file));
-        sounds.add(t.file);
+        mixes.add(t.file);
       }
     }
   if (args.includes("--no-sound")) for (const e of data.episodes) for (const b of e.boards) if (b.sound) b.sound.takes.forEach((t) => (t.file = null));
-  if (sounds.size) console.log(`${sounds.size} sound mixes → ${dir}/sound`);
+  if (mixes.size) console.log(`${mixes.size} sound mixes → ${dir}/sound`);
   writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
   // The element canvases (#183), drawn by `npm run elements -- canvas`.
   let canvases = 0;
