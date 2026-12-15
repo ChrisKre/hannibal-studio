@@ -50,7 +50,7 @@ The round's issue groups his comments by box ([content](../../content.md#storybo
 
 ## Part 2: the scene and the draft film
 
-Only from an **approved** brief version.
+Only from an **approved** brief version. The working order, through the studio tools, is the `scene-build` skill ([#300](https://github.com/ChrisKre/hannibal-studio/issues/300), `.claude/skills/scene-build/SKILL.md`): the agent builds everything first with operations and intentions, fixes what `npm run studio -- ready` names, then hands over; the owner adjusts, and his hand is locked.
 
 1. Build `content/scenes/ID.json` beat by beat from the brief: the large things first (stage, camera, route), then groups and standards, then effects and words. Times count from the beats; real speech lengths replace the count once Export has the narration.
 2. Check in a loop: `npm run check`, `npm run scene -- times ID`, stills at each beat's start and peak, correct. Compare each still with its card; a difference from the approved brief goes back to the owner as a new brief version, not silently into the scene.

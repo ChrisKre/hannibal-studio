@@ -141,12 +141,12 @@ test("Review (#259): what changed since the session began, object by object, wit
   st.apply([{ scene: "a", op: "move", target: "groups/boote", by: [0, 500] }], "agent");
   st.apply([{ scene: "a", op: "move", target: "places/ford", by: [50, 0] }], "owner");
   st.apply([{ scene: "a", op: "lock", target: "groups/hanno" }], "owner");
-  // An edit from outside the journal on the locked general: named, and an error.
+  // The ford moved by his hand is locked by it (#300). An edit from outside the journal on the locked general: named, and an error.
   const f = p.read();
   f.groups[0]!.count = 9;
   writeFileSync(join(p.root, "content", "scenes", "a.json"), fileText(f));
   const xs = sessionChanges(st);
-  assert.deepEqual(xs.map((x) => [x.object, x.by.join("+"), x.locked]), [["places/ford", "owner", false], ["groups/hanno", "owner+outside", true], ["groups/boote", "agent", false]]);
+  assert.deepEqual(xs.map((x) => [x.object, x.by.join("+"), x.locked]), [["places/ford", "owner", true], ["groups/hanno", "owner+outside", true], ["groups/boote", "agent", false]]);
   assert.equal(lockErrors(xs).length, 1);
   assert.match(lockErrors(xs)[0]!, /a:groups\/hanno is locked by the owner/);
   // Rejecting the boats puts them back; the ford keeps the owner's move. (The file changed outside, so the

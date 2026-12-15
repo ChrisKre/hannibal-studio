@@ -4,8 +4,11 @@
  *   list [--json]                                  every scene: stage, script, seconds, groups, locked objects
  *   inspect SCENE [TARGET] [--at SECONDS]          a scene's things with their targets, or one thing as written
  *                                                  (with --at, a group's marks as drawn then)
- *   op BATCH.json|- [--dry] [--note TEXT]          applies a batch of operations as the agent, all or none, and
- *                                                  checks pace and ground on what changed
+ *   op BATCH.json|- [--dry] [--note TEXT] [--skip-locked]
+ *                                                  applies a batch of operations as the agent, all or none, and
+ *                                                  checks pace and ground on what changed; with --skip-locked, the
+ *                                                  operations on what the owner locked are left out and named
+ *   ready SCENE…                                   whether a scene may go to the owner: check, pace, ground, colour
  *   history [SCENE] [--who owner|agent] [--json]   the journal, batch by batch
  *   undo | redo                                    the last batch back, or again
  *   discard [--force]                              every touched scene back as the session began
@@ -29,7 +32,7 @@
 import { readFileSync } from "node:fs";
 import { Studio } from "./journal.ts";
 import { type Op, Refused, type Who } from "./ops.ts";
-import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, stills } from "./tools.ts";
+import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, readiness, stills } from "./tools.ts";
 import { recordCorrections, sessionCorrections, correctionLine } from "./corrections.ts";
 import { lockErrors, pickBatch, type Picks, readTakes, rejectBatch, sessionChanges, takeResult, takeStills } from "./takes.ts";
 
@@ -100,6 +103,7 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
     }
     if (sub === "op" || sub === "apply") {
       const dry = flag(args, "--dry");
+      const skipLocked = flag(args, "--skip-locked");
       const note = option(args, "--note");
       const who = (option(args, "--who") ?? "agent") as Who;
       if (who === "owner" && (!process.stdin.isTTY || !process.stdout.isTTY)) throw new Refused("--who owner needs the owner's own terminal, and refuses to run without one");
@@ -107,7 +111,7 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
       const file = args[0];
       if (!file) throw new Refused("op BATCH.json (or - for standard input) [--dry] [--note TEXT]");
       const batch = readBatch(readFileSync(file === "-" ? 0 : file, "utf8"));
-      const r = applyBatch(root, batch.ops, who, { note: note ?? batch.note, dry });
+      const r = applyBatch(root, batch.ops, who, { note: note ?? batch.note, dry, skipLocked });
       console.log(dry ? `Would apply, as ${who} (nothing written):` : `Batch ${r.batch}, as ${who}: ${r.scenes.join(", ") || "nothing changed"}`);
       print(r.lines);
       let errors = 0;
@@ -137,6 +141,18 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
       const back = new Studio(root).discard({ force: flag(args, "--force") });
       console.log(back.length ? `Back as the session began: ${back.join(", ")}` : "No session open.");
       return 0;
+    }
+    if (sub === "ready") {
+      if (!args.length) throw new Refused("ready SCENE…");
+      let blocked = 0;
+      for (const id of args) {
+        const r = readiness(root, id);
+        console.log(r.ready ? `${id}: ready for the owner` : `${id}: not ready (${r.blockers.length})`);
+        for (const b of r.blockers) console.log(`  fix: ${b}`);
+        for (const n of r.notes) console.log(`  note: ${n}`);
+        if (!r.ready) blocked++;
+      }
+      return blocked ? 1 : 0;
     }
     if (sub === "check") {
       if (!args.length) throw new Refused("check SCENE…");
@@ -236,6 +252,6 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT… | corrections [--why TEXT]");
+  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] [--skip-locked] | ready SCENE… | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT… | corrections [--why TEXT]");
   return 1;
 }

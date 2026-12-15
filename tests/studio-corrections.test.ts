@@ -49,7 +49,8 @@ function project() {
 test("Corrections: the owner's hand, his rejects and his locks become corrections in boxes; the agent's own work does not", () => {
   const { root, st } = project();
   st.apply([{ scene: "a", op: "move", target: "groups/boote", by: [0, 400] }], "agent");
-  st.apply([{ scene: "a", op: "move", target: "groups/hanno", by: [300, 0] }, { scene: "a", op: "retime", target: "groups/hanno", by: 1 }], "owner");
+  // His hand would lock the general by itself (#300); here the lock comes later, by his own lock.
+  st.apply([{ scene: "a", op: "move", target: "groups/hanno", by: [300, 0] }, { scene: "a", op: "retime", target: "groups/hanno", by: 1 }], "owner", { lockOwner: false });
   st.apply([{ scene: "a", op: "key", target: "camera", key: { at: "zwei", look: [3000, 3000], width_km: 6 } }], "owner");
   const r = rejectBatch(st, ["a:groups/boote"]);
   st.apply(r.ops, "agent", { note: r.note });

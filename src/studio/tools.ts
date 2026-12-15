@@ -5,13 +5,14 @@
  */
 
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { checkProject, type Issue } from "../check/content.ts";
 import { loadScene, sceneStills } from "../scene/command.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
+import { empireProblems, THEMES } from "../web/theme.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
 import { describe, getAt, type Op, pathOf, Refused, type Who } from "./ops.ts";
 
@@ -62,7 +63,7 @@ function outline(f: SceneFile): string[] {
   f.texts.forEach((x, i) => out.push(`texts/${i}: "${x.text}" ${x.kind} ${x.from}–${x.to}${lock(x)}`));
   for (const [list, what] of [["fights", (x: { a: string; b: string; from: string }) => `${x.a} against ${x.b} from "${x.from}"`], ["volleys", (x: { shooters: string; at: string }) => `${x.shooters} shoot at "${x.at}"`], ["arrows", (x: { at: string }) => `at "${x.at}"`], ["flashes", (x: { at: string }) => `at "${x.at}"`], ["smoke", (x: { at: string }) => `at "${x.at}"`], ["highlights", (x: { from: string }) => `from "${x.from}"`], ["time", (x: { at: string; light: string }) => `at "${x.at}" ${x.light}`], ["moods", (x: { at: string; mood: string }) => `at "${x.at}" ${x.mood}`], ["realms", (x: { at: string; year: number | null }) => `at "${x.at}" ${x.year}`]] as const)
     ((f as unknown as Record<string, Record<string, unknown>[]>)[list] ?? []).forEach((x, i) => out.push(`${list}/${i}: ${(what as (x: never) => string)(x as never)}${lock(x)}`));
-  (f.on_screen ?? []).forEach((x, i) => out.push(`on_screen/${i}: ${x.from}–${x.to}${lock(x)}`));
+  (f.on_screen ?? []).forEach((x, i) => out.push(`on_screen/${i}: ${x.from}–${x.to}${lock(x as { locked?: boolean })}`));
   return out;
 }
 
@@ -127,16 +128,61 @@ export function quickProblems(root: string, scenes: string[]): Problems[] {
   });
 }
 
+export interface Readiness {
+  scene: string;
+  ready: boolean;
+  /** What stands in the way: each must be fixed before the owner is asked to look. */
+  blockers: string[];
+  /** What the owner should know when he looks. */
+  notes: string[];
+}
+
+/**
+ * Whether the agent may hand a scene to the owner (#300): the project's check for it, pace, ground (which needs the
+ * built stage: a scene whose ground was not looked at is not ready), one empire in one colour, and whether its brief is
+ * approved. The agent fixes every blocker itself first.
+ */
+export function readiness(root: string, scene: string): Readiness {
+  const out: Readiness = { scene, ready: false, blockers: [], notes: [] };
+  let file: SceneFile;
+  try {
+    file = loadScene(root, scene).file as SceneFile;
+  } catch (e) {
+    out.blockers.push(`does not load: ${(e as Error).message}`);
+    return out;
+  }
+  const [checked] = checkScenes(root, [scene]);
+  out.blockers.push(...checked!.errors.map((e) => `check: ${e}`));
+  const [quick] = quickProblems(root, [scene]);
+  for (const e of quick!.errors) if (!out.blockers.includes(`check: ${e}`)) out.blockers.push(e);
+  if (!existsSync(join(root, "data", "cache", "map", file.stage, "stage.json"))) out.blockers.push(`ground not checked: stage ${file.stage} is not built here (npm run map -- build ${file.stage})`);
+  for (const [id, t] of Object.entries(THEMES)) out.blockers.push(...empireProblems(t).map((x) => `colour (theme ${id}): ${x}`));
+  const briefFile = join(root, "content", "briefs", `${file.script}.json`);
+  if (!existsSync(briefFile)) out.notes.push(`no brief content/briefs/${file.script}.json: the scene was not made from an approved storyboard`);
+  else {
+    const b = JSON.parse(readFileSync(briefFile, "utf8")) as { approved: { version: number } | null; version: number };
+    if (!b.approved) out.notes.push(`the brief (v${b.version}) is not approved yet: the scene stays a draft`);
+    else if (b.approved.version !== b.version) out.notes.push(`the owner approved brief v${b.approved.version}; it is at v${b.version} now`);
+  }
+  const locked = countLocked(file);
+  if (locked) out.notes.push(`${locked} objects locked by the owner, kept as he left them`);
+  out.ready = out.blockers.length === 0;
+  return out;
+}
+
 export interface Applied extends Outcome {
   lines: string[];
   problems: Problems[];
 }
 
 /** Applies a batch of operations by `who`, and checks pace and ground on what changed. */
-export function applyBatch(root: string, ops: Op[], who: Who, opts: { note?: string; dry?: boolean; dir?: string } = {}): Applied {
+export function applyBatch(root: string, ops: Op[], who: Who, opts: { note?: string; dry?: boolean; dir?: string; skipLocked?: boolean } = {}): Applied {
   const st = new Studio(root, opts.dir ? { dir: opts.dir } : {});
   const out = st.apply(ops, who, opts);
-  const lines = out.entries.flatMap((e) => [`${e.seq}. ${e.op.op} ${"target" in e.op ? e.op.target : e.op.scene}`, ...e.changes.map((c) => `   ${describe(c)}`), ...(e.notes ?? []).map((n) => `   note: ${n}`)]);
+  const lines = [
+    ...out.entries.flatMap((e) => [`${e.seq}. ${e.op.op} ${"target" in e.op ? e.op.target : e.op.scene}`, ...(e.op.op === "new" ? ["   a new scene"] : e.changes.map((c) => `   ${describe(c)}`)), ...(e.notes ?? []).map((n) => `   note: ${n}`)]),
+    ...(out.skipped ?? []).map((x) => `left out (the owner's): ${x.why}`),
+  ];
   return { ...out, lines, problems: opts.dry ? [] : quickProblems(root, out.scenes) };
 }
 

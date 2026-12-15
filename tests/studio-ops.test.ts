@@ -221,3 +221,70 @@ test("Journal: discard puts every touched file back as it began; a change from o
     rmSync(root, { recursive: true, force: true });
   }
 });
+
+test("Owner's hand: what the owner moves, retimes, keys, replaces or adds is locked; lock and remove lock nothing", () => {
+  const f = files();
+  applyOp(f, { scene: "a", op: "move", target: "groups/hanno/keys/0", by: [10, 0] }, "owner", ctx);
+  assert.equal(f.a!.groups[0]!.keys[0]!.locked, true, "the key moved");
+  assert.equal(f.a!.groups[0]!.locked, undefined, "not the whole group");
+  applyOp(f, { scene: "a", op: "key", target: "camera", key: { at: "zwei", look: [4000, 2000], width_km: 8 } }, "owner", ctx);
+  assert.equal(f.a!.camera.find((k) => k.at === "zwei")!.locked, true);
+  applyOp(f, { scene: "a", op: "retime", target: "camera/0", by: 0.5 }, "owner", ctx);
+  assert.equal(f.a!.camera.find((k) => k.at === "eins +0.5")!.locked, true, "found after the list is sorted again");
+  applyOp(f, { scene: "a", op: "replace", target: "groups/boote", element: "raft" }, "owner", ctx);
+  assert.equal(f.a!.groups[1]!.locked, true);
+  applyOp(f, { scene: "a", op: "add", target: "texts", value: { text: "Furt", from: "drei", to: "drei +2", kind: "label", on: "ford" } }, "owner", ctx);
+  assert.equal(f.a!.texts[1]!.locked, true);
+  applyOp(f, { scene: "a", op: "remove", target: "texts/0" }, "owner", ctx);
+  assert.equal(f.a!.texts.length, 1);
+  const g = files();
+  applyOp(g, { scene: "a", op: "move", target: "places/ford", by: [1, 1] }, "owner", ctx, { lockOwner: false });
+  assert.equal(g.a!.places!.ford!.locked, undefined, "the editor may switch it off");
+});
+
+test("Intentions move and retime with their group; an intention retimed alone takes its contact and fade along", () => {
+  const f = files();
+  (f.a as unknown as { intents: unknown[] }).intents = [
+    { id: "steht", do: "hold", group: "gallier", from: "eins", at: { line: [[4000, 1000], [4000, 1500]] } },
+    { id: "kampf", do: "attack", group: "gallier", from: "zwei", contact: "zwei +1", to: "drei", via: ["ford"], target: "hanno", vanish: { at: "drei +1" }, assume: "test" },
+  ];
+  const before = fileText(f.a!);
+  applyOp(f, { scene: "a", op: "retime", target: "groups/gallier", by: 0.5 }, "agent", ctx);
+  applyOp(f, { scene: "a", op: "move", target: "groups/gallier", by: [100, 0] }, "agent", ctx);
+  const [hold, attack] = (f.a as unknown as { intents: Record<string, unknown>[] }).intents;
+  assert.equal(hold!.from, "eins +0.5");
+  assert.deepEqual(hold!.at, { line: [[4100, 1000], [4100, 1500]] });
+  assert.deepEqual([attack!.from, attack!.contact, attack!.to, attack!.vanish], ["zwei +0.5", "zwei +1.5", "drei +0.5", { at: "drei +1.5" }]);
+  assert.deepEqual(attack!.via, [{ place: "ford", shift: [100, 0] }]);
+  applyOp(f, { scene: "a", op: "retime", target: "intents/kampf", by: -0.5 }, "agent", ctx);
+  assert.deepEqual([attack!.from, attack!.contact, attack!.to, attack!.vanish], ["zwei", "zwei +1", "drei", { at: "drei +1" }]);
+  assert.notEqual(fileText(f.a!), before);
+});
+
+test("Journal: a new scene, undone and discarded, leaves no file; the agent's later pass skips what the owner locked", () => {
+  const root = project();
+  try {
+    const st = new Studio(root, { now: clock() });
+    assert.throws(() => st.apply([{ scene: "a", op: "new", value: scene() }], "agent"), /exists/);
+    st.apply([{ scene: "c", op: "new", value: scene({ title: "neu" }) }, { scene: "c", op: "move", target: "places/ford", by: [5, 5] }], "agent", { note: "first pass" });
+    assert.equal(st.read("c").title, "neu");
+    assert.deepEqual(st.read("c").places!.ford!.at, [2005, 2005]);
+    st.undo();
+    assert.equal(st.scenes().includes("c"), false, "undo takes the new scene away");
+    st.redo();
+    assert.equal(st.read("c").title, "neu");
+    // The owner adjusts; the agent's next pass leaves his hand and does the rest.
+    st.apply([{ scene: "c", op: "move", target: "groups/hanno/keys/0", by: [50, 0] }], "owner");
+    const pass: Op[] = [{ scene: "c", op: "move", target: "groups/hanno/keys/0", by: [-50, 0] }, { scene: "c", op: "move", target: "groups/gallier/keys/0", by: [20, 0] }];
+    assert.throws(() => st.apply(pass, "agent"), /locked by the owner/);
+    const r = st.apply(pass, "agent", { skipLocked: true });
+    assert.equal(r.entries.length, 1);
+    assert.equal(r.skipped!.length, 1);
+    assert.match(r.skipped![0]!.why, /locked by the owner/);
+    assert.deepEqual(st.read("c").groups[0]!.keys[0]!.line, [[1050, 1000], [1050, 2000]], "his hand stays");
+    assert.deepEqual(st.discard(), ["c"]);
+    assert.equal(st.scenes().includes("c"), false, "discard takes the new scene away");
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
