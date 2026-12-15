@@ -303,7 +303,7 @@ test("Keep: the owner's corrections go into the same commit, for the scene desig
   const branch = kept.kept!.branch;
   assert.deepEqual(git(dir, "show", "--name-only", "--format=", branch).split("\n").sort(), ["content/corrections/b.json", "content/scenes/s.json"]);
   const file = JSON.parse(git(dir, "show", `${branch}:content/corrections/b.json`)) as { corrections: { object: string; how: string; boxes: string[]; version: number }[] };
-  assert.deepEqual(file.corrections.map((c) => [c.object, c.how, c.boxes.join(), c.version]), [["texts", "hand", "read-time", 2]]);
+  assert.deepEqual(file.corrections.map((c) => [c.object, c.how, c.boxes.join(), c.version]), [["texts", "hand", "read-time,keep", 2]]);
   assert.match(git(dir, "log", "-1", "--format=%B", branch), /1 correction recorded for the scene designer/);
 });
 
