@@ -8,6 +8,8 @@
   },
   "question": "Wie umzingelt ein kleineres Heer ein größeres?",
   "events": [
+    "romans-deploy-at-cannae",
+    "hannibal-deploys-at-cannae",
     "cannae-battle"
   ],
   "threads": [
@@ -29,9 +31,36 @@
   "seen": {
     "outline": [
       "aemilius-falls",
+      "aemilius-leaves-ten-thousand",
       "cannae-dead-livy",
       "cannae-dead-polybius",
-      "cannae-encirclement"
+      "cannae-encirclement",
+      "crescent-line",
+      "goldsworthy-angled-south-west",
+      "goldsworthy-cannae-2-august",
+      "goldsworthy-catastrophe-false",
+      "goldsworthy-libyans-hidden",
+      "goldsworthy-paullus-agreed",
+      "goldsworthy-red-vexillum",
+      "goldsworthy-right-bank",
+      "goldsworthy-roman-cavalry-216",
+      "goldsworthy-roman-plan",
+      "goldsworthy-why-so-deep",
+      "hannibal-crosses-at-two-places",
+      "livy-maharbal-on-the-right",
+      "livy-varro-without-consulting",
+      "maniples-deeper-than-usual",
+      "polybius-atilius-killed",
+      "polybius-hanno-on-the-right",
+      "punic-army-at-cannae",
+      "punic-line-at-cannae",
+      "roman-army-at-cannae",
+      "roman-commanders-at-cannae",
+      "roman-wings-at-cannae",
+      "romans-cross-and-form-one-line"
     ]
-  }
+  },
+  "gaps": [
+    "The course of the fight (Polybius 3.115-116, Livy 22.47-49): only cannae-encirclement tells it; the cavalry fight by the river, Hasdrubal's horse riding round behind the Roman line and the Numidians on the other wing have no facts of their own yet"
+  ]
 }
