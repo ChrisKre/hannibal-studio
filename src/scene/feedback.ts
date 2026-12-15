@@ -63,7 +63,19 @@ export interface Comment {
   brief?: string;
   /** A spot the owner tapped in the card's picture (#301). */
   pin?: Pin;
+  /** Heard in the sound review (#328): the scene and the music take that played; `t` holds the second. */
+  heard?: { scene: string; take: string };
 }
+/** The owner picked a music take for a scene in the sound review (#328); it goes to Export with the next round. */
+export interface MusicPick {
+  to: "music-pick";
+  brief: string;
+  version: number;
+  scene: string;
+  take: string;
+  at: string;
+}
+const isPick = (r: { to: string }): r is MusicPick => r.to === "music-pick";
 /**
  * A pin (#301): the spot in a frame the owner tapped, as the scene, the second of that frame, the stage point under it
  * in metres (east, north, as the scene's camera saw it) and where it sits in the picture (0,0 top left, 1,1 bottom
@@ -167,7 +179,7 @@ export function badBoxes(c: Comment): string[] {
 function line(c: Comment): string {
   const beat = c.on.slice("board:".length);
   const boxes = (c.boxes ?? []).map((b) => `${BOX.get(b)?.label ?? b}${c.choice?.[b] ? ` (${c.choice[b]})` : ""}`);
-  const where = [`beat \`${beat}\``, c.element ? `element "${c.element}"` : "", c.t ? `${c.t[0]}–${c.t[1]} s` : "", c.pin ? pinWords(c.pin) : "", c.version ? `v${c.version}` : ""].filter(Boolean).join(", ");
+  const where = [`beat \`${beat}\``, c.element ? `element "${c.element}"` : "", c.heard ? `heard at ${c.t?.[0] ?? "?"} s in scene \`${c.heard.scene}\` with music take \`${c.heard.take}\`` : c.t ? `${c.t[0]}–${c.t[1]} s` : "", c.pin ? pinWords(c.pin) : "", c.version ? `v${c.version}` : ""].filter(Boolean).join(", ");
   const quote = c.text ? `\n  > ${c.text.replace(/\n+/g, "\n  > ")}` : "";
   return `- [ ] **${c.must ? "Must change" : "Suggestion"}**, ${where}: ${boxes.join("; ") || "no box"} (comment \`${c.id}\`)${quote}`;
 }
@@ -192,7 +204,11 @@ export function rounds(docs: StoreDocs, pageUrl: string, corrections: OpenCorrec
   const all = (docs.notes.comments ?? []).filter(isBoardComment);
   const out: Round[] = [];
   const taken = new Set<string>(Object.keys(done.comments ?? {}));
+  const lastRound: Record<string, string> = {};
   for (const r of (docs.notes.requests ?? []).filter(isRound).sort((a, b) => a.at.localeCompare(b.at))) {
+    // The music picks since the brief's last round ride with this one (#328): each pick once, in the round after it.
+    const picks = (docs.notes.requests ?? []).filter(isPick).filter((q) => q.brief === r.brief && q.at <= r.at && q.at > (lastRound[r.brief] ?? "")).sort((a, b) => a.at.localeCompare(b.at));
+    lastRound[r.brief] = r.at;
     if (done.requests?.[r.at]) continue;
     const mine = all.filter((c) => !taken.has(c.id) && c.at <= r.at && (c.brief ?? r.brief) === r.brief);
     mine.forEach((c) => taken.add(c.id));
@@ -209,7 +225,7 @@ export function rounds(docs: StoreDocs, pageUrl: string, corrections: OpenCorrec
     fixes.forEach((k) => taken.add(k.id));
     for (const lane of ["scene", "map", "export"] as const) {
       const xs = order(work.filter((c) => lanesOf(c).includes(lane)));
-      if (!xs.length && !(lane === "scene" && (keep.length || fixes.length))) continue;
+      if (!xs.length && !(lane === "scene" && (keep.length || fixes.length)) && !(lane === "export" && picks.length)) continue;
       // Each comment once, under the group of its first box that belongs to this lane.
       const groupOf = (c: Comment) => BOX.get((c.boxes ?? []).find((b) => BOX.get(b)?.lane === lane && !BOX.get(b)?.bug) ?? "")?.group;
       const groups = [...new Set(xs.map(groupOf).filter((g): g is string => !!g))];
@@ -217,6 +233,11 @@ export function rounds(docs: StoreDocs, pageUrl: string, corrections: OpenCorrec
       const free = xs.filter((c) => !(c.boxes ?? []).length);
       if (free.length) byGroup.push(`### Free text\n\n${free.map(line).join("\n")}`);
       if (lane === "scene" && fixes.length) byGroup.push(`### What the owner corrected in the studio\n\nDo not undo these; do the same where the same thing comes up again (\`npm run storyboard -- lessons ${r.brief}\`).\n\n${fixes.map((k) => k.line).join("\n")}`);
+      if (lane === "export" && picks.length) {
+        // The last pick per scene is the owner's choice; record it so later scenes and episodes start from it (#260).
+        const last = [...new Map(picks.map((q) => [q.scene, q])).values()];
+        byGroup.push(`### Music picked\n\nRecord each pick with \`npm run sound -- pick ${r.brief} SCENE TAKE\`: the scene then plays that take, and the take picked most often becomes the default for scenes without a pick.\n\n${last.map((q) => `- [ ] Scene \`${q.scene}\`: music take \`${q.take}\` (picked ${q.at} on v${q.version})`).join("\n")}`);
+      }
       if (lane === "scene" && keep.length) byGroup.push(`### Keep (no work: mark these cards \`kept\`, put "do more" into the role's lessons)\n\n${keep.map((c) => line(c).replace("- [ ] ", "- ")).join("\n")}`);
       issues.push({
         title: `Storyboard ${r.brief} v${r.version}: ${lane === "scene" ? "the owner's feedback" : lane === "map" ? "the ground the owner asks for" : "voice and sound"}`,

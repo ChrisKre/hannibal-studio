@@ -12,6 +12,7 @@ import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease } from "../scene/model.ts";
+import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
@@ -38,6 +39,8 @@ canvas{background:#4a2a1d;cursor:grab;max-width:100%;max-height:100%}
 canvas.dragging{cursor:grabbing}
 #bar{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#2a1d15;border-top:1px solid #4a3426}
 #bar input[type=range]{flex:1}
+#soundbar{padding:4px 12px;background:#2a1d15;border-top:1px solid #3b2a1e}
+#soundbar select{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;font:inherit}
 button{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:4px 10px;font:inherit;cursor:pointer}
 button:disabled{opacity:.4;cursor:default}
 button.on{background:#8a5a2b}
@@ -139,6 +142,7 @@ export async function main(): Promise<void> {
   const free = el("button", { title: "Karte selbst verschieben (ziehen) und zoomen (Mausrad)" }, "Kamera: frei");
   const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
   const status = el("div", { id: "status" });
+  const sound = soundPlayer(name, (text) => (status.textContent = text));
   const title = el("h1", {}, scene.file.title);
   const beatList = el("div", {});
   const sessionBox = el("div", { id: "session" });
@@ -158,18 +162,18 @@ export async function main(): Promise<void> {
         el("div", { class: "see" }, b.see),
         el("div", { class: "facts" }, facts.length ? `Fakten: ${facts.join(", ")}` : `ohne Fakt: ${script.beats[i]?.without_fact ?? "?"}`),
       );
-      d.addEventListener("click", () => setTime(b.start + 0.01));
+      d.addEventListener("click", () => seek(b.start + 0.01));
       return d;
     });
     beatList.replaceChildren(...beats);
   };
   buildBeats();
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), timelineHost, status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), el("div", { id: "soundbar" }, sound.bar), timelineHost, status),
     el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
   );
 
-  const timeline = mountTimeline(timelineHost, { seek: (s) => setTime(s), select: (target) => select(target), retime: (o, field, second) => void retime(o, field, second) });
+  const timeline = mountTimeline(timelineHost, { seek: (s) => seek(s), select: (target) => select(target), retime: (o, field, second) => void retime(o, field, second) });
   const ctx = canvas.getContext("2d")!;
   let t = 0;
   // The free camera starts on the whole stage, for exploring.
@@ -483,6 +487,12 @@ export async function main(): Promise<void> {
     slider.value = String(t);
     redraw();
   };
+  /** A second the owner chose: the picture goes there, and the sound plays a snippet of it, or plays on from it (#334). */
+  const seek = (s: number) => {
+    setTime(s);
+    if (playing) sound.play(t);
+    else sound.scrub(t);
+  };
   const setFree = (on: boolean) => {
     view = on ? { ...(view ?? momentOf(scene, t).view) } : null;
     free.textContent = on ? "Kamera: frei" : "Kamera: Szene";
@@ -499,6 +509,8 @@ export async function main(): Promise<void> {
     showLayers();
     showInspector();
     setTime(t);
+    // The beats may have moved: the sound follows the file too.
+    void sound.reload();
   };
 
   /**
@@ -600,19 +612,21 @@ export async function main(): Promise<void> {
   /** For the editor's tools (#249 on) and tests: one change as one batch of operations by the owner. */
   (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), selected: () => selected };
 
-  slider.addEventListener("input", () => setTime(Number(slider.value)));
+  slider.addEventListener("input", () => seek(Number(slider.value)));
   free.addEventListener("click", () => setFree(!view));
   let playing = false;
   let last = 0;
   const tick = (now: number) => {
     if (!playing) return;
-    setTime(t + (now - last) / 1000);
+    // The sound is the clock while it plays (#334); before its stems are in, the frame clock.
+    setTime(sound.time() ?? t + (now - last) / 1000);
     last = now;
     if (t >= scene.seconds) stop();
     else requestAnimationFrame(tick);
   };
   const stop = () => {
     playing = false;
+    sound.stop();
     play.textContent = "▶ Abspielen";
   };
   play.addEventListener("click", () => {
@@ -620,6 +634,7 @@ export async function main(): Promise<void> {
     if (t >= scene.seconds) setTime(0);
     playing = true;
     play.textContent = "❚❚ Pause";
+    sound.play(t);
     last = performance.now();
     requestAnimationFrame(tick);
   });
@@ -634,8 +649,8 @@ export async function main(): Promise<void> {
     } else if (e.key === " ") {
       e.preventDefault();
       play.click();
-    } else if (e.key === "ArrowRight") setTime(t + (e.shiftKey ? 1 : 0.1));
-    else if (e.key === "ArrowLeft") setTime(t - (e.shiftKey ? 1 : 0.1));
+    } else if (e.key === "ArrowRight") seek(t + (e.shiftKey ? 1 : 0.1));
+    else if (e.key === "ArrowLeft") seek(t - (e.shiftKey ? 1 : 0.1));
   });
 
   // Pan and zoom: any touch of the map frees the camera.
