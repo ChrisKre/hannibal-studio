@@ -18,9 +18,10 @@ import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.t
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
 import { placeBrief } from "../scene/placement.ts";
+import { loadScene } from "../scene/command.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
-import { beatTimes, type Group, KIND_ELEMENT, type SceneFile, type Script as SceneScript } from "../scene/model.ts";
+import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
 /** The published "Episode pages" artifact; `#ID/storyboard` opens an episode's Storyboard tab. */
@@ -103,7 +104,10 @@ export interface BoardView extends Omit<Brief, "beats"> {
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
-  beats: (BriefBeat & { also_file?: string | null; overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null })[];
+  beats: (BriefBeat & { also_file?: string | null; overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null;
+    /** The camera of the still and of the second picture, so a pin's spot becomes a stage point (#301); null when the
+     *  scene cannot be loaded here (stage or route not built), and then the picture takes no pins. */
+    view: View | null; also_view: View | null })[];
 }
 export interface PagesData {
   built: string;
@@ -305,6 +309,18 @@ export function boardsOf(root: string, episode: string): BoardView[] {
     } catch {
       placed = [];
     }
+    // The camera at each picture's second, for pins (#301).
+    const scenes: Record<string, ReturnType<typeof loadScene> | null> = {};
+    const viewAt = (id: string | undefined, t: number | undefined): View | null => {
+      if (!id || t === undefined) return null;
+      if (!(id in scenes)) {
+        try { scenes[id] = loadScene(root, id); } catch { scenes[id] = null; }
+      }
+      const sc = scenes[id];
+      if (!sc) return null;
+      const v = momentOf(sc, t).view;
+      return { x: v.x, y: v.y, mpu: v.mpu };
+    };
     const beats = b.beats.map((x) => {
       const pb = placed.find((y) => y.beat === x.id);
       const sb = script.beats.find((y) => y.id === x.id);
@@ -315,6 +331,8 @@ export function boardsOf(root: string, episode: string): BoardView[] {
         prev_still_file: x.changed_in === b.version && b.version > 1 ? stillPath(episode, b.version - 1, x.id) : null,
         also_file: x.also && existsSync(renderOf(root, x.also.scene, x.also.still)) ? stillPath(episode, b.version, `${x.id}-also`) : null,
         span: t ? [t.start, t.end] as [number, number] : null,
+        view: viewAt(x.scene ?? b.scene, x.still),
+        also_view: x.also ? viewAt(x.also.scene, x.also.still) : null,
         ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems })) } : {}),
       };
     });
