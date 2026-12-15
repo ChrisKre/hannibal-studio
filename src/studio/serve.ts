@@ -10,6 +10,7 @@
  *
  *   GET  /scenes.json              the scene list
  *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object
+ *   GET  /elements?scene=&target=  what a group could be drawn as instead: released first, drafts marked (#252)
  *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
  *   POST /session/apply            {ops, note?} as one batch by the owner
  *   POST /session/undo | /redo     the last batch back, or again
@@ -24,7 +25,10 @@ import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 import { body, serveSite } from "../map/stills.ts";
 import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
-import type { SceneFile } from "../scene/model.ts";
+import { ELEMENTS } from "../scene/elements.ts";
+import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
+import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
+import { getThing } from "./inspect.ts";
 import { Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
@@ -118,6 +122,40 @@ export function sceneChecks(root: string, id: string): Checks {
   return { errors: p!.errors, warnings: p!.warnings, objects };
 }
 
+/** One element a group could be drawn as instead (#252). */
+export interface Candidate {
+  id: string;
+  family: string;
+  what: string;
+  status: string;
+  /** The owner's release of its look: released, lapsed (the canvas changed since) or unreleased. */
+  release: string;
+  /** Same family as the group's element now (a counter for a counter, a prop for a prop). */
+  fits: boolean;
+}
+
+/** The elements a group may become, on its own side: released first, then by family fit, then by name. */
+export function candidates(root: string, id: string, target: string): Candidate[] {
+  const file = JSON.parse(readFileSync(join(root, "content", "scenes", `${id}.json`), "utf8")) as SceneFile;
+  const g = getThing(file, target) as unknown as Group | null;
+  if (!target.startsWith("groups/") || !g) throw new Refused(`replace: ${target} is not a group of ${id}`);
+  const now = whoAndWhat(g);
+  const family = ELEMENTS.find((e) => e.id === now.element)?.family;
+  const [canvases, releases] = [readCanvases(root), readReleases(root)];
+  const rank = (c: Candidate) => (c.release === "released" ? 0 : 2) + (c.fits ? 0 : 1);
+  return ELEMENTS.filter((e) => e.id !== now.element)
+    .filter((e) => {
+      try {
+        whoAndWhat({ ...g, kind: undefined as never, element: e.id, side: now.side });
+        return true;
+      } catch {
+        return false;
+      }
+    })
+    .map((e) => ({ id: e.id, family: e.family, what: e.what, status: e.status, release: releaseState(e.id, canvases, releases).state, fits: e.family === family }))
+    .sort((a, b) => rank(a) - rank(b) || a.id.localeCompare(b.id));
+}
+
 export interface StudioServerOptions {
   look?: LookArgs;
   /** Holds src/ (tests serve invented content with the real code). */
@@ -157,6 +195,15 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         return;
       }
       if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio));
+      if (url.pathname === "/elements" && req.method === "GET") {
+        const id = url.searchParams.get("scene") ?? "";
+        if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
+        try {
+          return send(res, 200, { candidates: candidates(root, id, url.searchParams.get("target") ?? "") });
+        } catch (e) {
+          return send(res, 409, { refused: (e as Error).message });
+        }
+      }
       if (url.pathname === "/checks" && req.method === "GET") {
         const id = url.searchParams.get("scene") ?? "";
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });

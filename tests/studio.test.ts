@@ -427,3 +427,24 @@ test("Evidence: a thing changed by hand says what backs it; the check names it, 
   const kept = await post(url, "session/keep");
   assert.equal(kept.status, 200, kept.refused);
 });
+
+// ---- Replace (#252) --------------------------------------------------------------------------------------------------
+
+test("Replace: the elements a group may become, same family first; the replacement keeps place, times and side, as one step", async () => {
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const r = (await (await fetch(`${url}elements?scene=s&target=groups/g`)).json()) as { candidates: { id: string; fits: boolean; release: string }[] };
+  const ids = r.candidates.map((c) => c.id);
+  assert.ok(!ids.includes("counter.column"), "not the element it is now");
+  assert.ok(ids.includes("counter.foot") && ids.includes("boat"));
+  assert.ok(ids.indexOf("counter.foot") < ids.indexOf("boat"), "a counter for a counter first");
+  assert.ok(r.candidates.every((c) => c.release === "unreleased"));
+  assert.equal((await fetch(`${url}elements?scene=s&target=texts/0`)).status, 409);
+  const before = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  const done = await post(url, "session/apply", { ops: [{ op: "replace", scene: "s", target: "groups/g", element: "counter.foot" }, { op: "lock", scene: "s", target: "groups/g" }] });
+  assert.equal(done.status, 200, done.refused);
+  const after = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  const g = after.groups[0]!;
+  assert.deepEqual([g.element, g.side, g.keys, g.locked], ["counter.foot", "carthage", before.groups[0]!.keys, true]);
+});

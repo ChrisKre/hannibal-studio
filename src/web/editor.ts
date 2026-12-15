@@ -76,6 +76,11 @@ button.mini{padding:0 5px;font:11px system-ui,sans-serif;margin-left:3px}
 #layers .o:hover{background:#33241a}
 #layers .o.sel{background:#5a3a22}
 #layers .o .k{color:#8f7f66}
+#replace .o{padding:3px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;font-size:12px}
+#replace .o:hover{background:#4a3426}
+#replace .o.other{opacity:.7}
+#replace .k{white-space:nowrap;color:#a8977a}
+#replace .k.released{color:#c8e0a0}
 `;
 
 /** What a drag can move: a place, a group, a word, an arrow, a flash. */
@@ -234,6 +239,11 @@ export async function main(): Promise<void> {
     for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
     for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
+    if (o.layer === "groups") {
+      const b = el("button", { class: "mini", title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }, "Ersetzen …");
+      b.addEventListener("click", () => void replaceList(o));
+      rows.push(["Element", b]);
+    }
     if (MOVABLE.test(o.target)) rows.push(["ziehen", "Ausgewähltes im Bild ziehen verschiebt es (eine Gruppe ganz; mit Alt nur ihren Schlüssel zu dieser Sekunde) und sperrt es."]);
     inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), ...(o.times.length ? [strip(o)] : []), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
   };
@@ -255,7 +265,7 @@ export async function main(): Promise<void> {
       const box = el(
         "div",
         { class: "ask", id: "why" },
-        el("div", {}, has === "facts" ? `${o.label} stützt sich auf ${(raw!.facts ?? []).join(", ")}. Gilt das auch für den neuen Ort? Sonst sag in einem Satz, warum es dort steht.` : `${o.label} hat keinen Fakt und kein Warum. Sag in einem Satz, warum es ${what === "move" ? "dort steht" : "dann geschieht"}; der Film behauptet sonst etwas, das keine Quelle sagt.`),
+        el("div", {}, has === "facts" ? `${o.label} stützt sich auf ${(raw!.facts ?? []).join(", ")}. Gilt das auch für den neuen Ort? Sonst sag in einem Satz, warum es dort steht.` : `${o.label} hat keinen Fakt und kein Warum. Sag in einem Satz, warum es ${what === "move" ? "dort steht" : what === "replace" ? "so gezeichnet wird" : "dann geschieht"}; der Film behauptet sonst etwas, das keine Quelle sagt.`),
         input,
         el("div", { class: "row" }, ok, ...(has === "facts" ? [still] : []), no),
       );
@@ -277,6 +287,27 @@ export async function main(): Promise<void> {
       inspector.prepend(box);
       input.focus();
     });
+  };
+
+  // ---- Replace from the catalogue (#252) -------------------------------------------------------------------------------
+  const replaceList = async (o: Obj) => {
+    const r = (await (await fetch(`/elements?scene=${encodeURIComponent(name)}&target=${encodeURIComponent(o.target)}`)).json()) as { candidates?: { id: string; family: string; what: string; status: string; release: string; fits: boolean }[]; refused?: string };
+    const no = el("button", {}, "Abbrechen");
+    const rows = (r.candidates ?? []).map((c) => {
+      const d = el("div", { class: `o cand${c.fits ? "" : " other"}`, "data-element": c.id }, el("span", {}, el("b", {}, c.id), ` ${c.what}`), el("span", { class: `k ${c.release}` }, c.release === "released" ? "freigegeben" : c.release === "lapsed" ? "Freigabe verfallen" : c.status === "draft" ? "Entwurf" : c.status));
+      d.addEventListener("click", async () => {
+        box.remove();
+        const extra = await evidenceFor(o, "replace");
+        if (!extra) return;
+        const ops: Record<string, unknown>[] = [{ op: "replace", scene: name, target: o.target, element: c.id }, ...extra];
+        if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
+        await act("/session/apply", { ops, note: `${o.element?.id ?? "?"} ersetzt durch ${c.id}` });
+      });
+      return d;
+    });
+    const box = el("div", { class: "ask", id: "replace" }, el("div", {}, r.refused ?? `${o.label} zeichnen als … (Freigegebene zuerst; die Farbe kommt von der Seite, aus dem Theme)`), ...rows, el("div", { class: "row" }, no));
+    no.addEventListener("click", () => box.remove());
+    inspector.prepend(box);
   };
 
   // ---- Retiming (#251): a time is set as beat + offset, one undo step with the lock ----------------------------------

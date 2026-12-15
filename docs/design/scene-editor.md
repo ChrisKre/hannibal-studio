@@ -58,6 +58,7 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 - **E3** (#249): the inspector and the layer list (`src/studio/inspect.ts`, pure, shared by page and tests): element, side, times as written and in seconds, facts, assume, why, locked; a click on the picture selects the nearest thing.
 - **E4** (#250): dragging the selected thing moves it (a group whole, with Alt only its key at that second; a caption to its new spot), with the lock, as one undo step.
 - **E5** (#251): times as handles on a bar of the beats, and −0,5 / +0,5 / jetzt per time; always written as beat + offset.
+- **E6** (#252): Ersetzen in the inspector lists what a group may become on its side (`/elements`), a counter for a counter first, released looks first, drafts marked; the `replace` operation keeps place, times, side and evidence and names dropped params.
 - **E7** (#253): after every change the scene's part of `npm run check` runs (`checkScenes` of #298); errors and warnings in a panel and on the object; Keep is disabled and refused by the server while there are errors.
 - **E8** (#254): a locked thing must say what backs it (facts, assume, why or without_fact), a check in `npm run check` (`src/studio/evidence.ts`); before a hand edit of a thing nothing backs, the editor asks for a one-line why, and for a thing with facts whether they still hold at the new place. It never writes a fact or a citation.
 
