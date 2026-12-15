@@ -178,6 +178,9 @@ test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slid
   assert.match(scene, /2\. zwei/);
   assert.match(scene, /type="range"/);
   assert.match(scene, /Abspielen/);
+  // The sound bar (#334): mute per track, the music take, and what is still a placeholder.
+  assert.match(scene, /id="soundbar"/);
+  assert.match(scene, /Platzhalter: Stimme, Geräusche, Musik/);
 });
 
 // ---- Sessions (#248) -------------------------------------------------------------------------------------------------

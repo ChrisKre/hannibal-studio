@@ -17,6 +17,7 @@
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
  *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
+ *   GET  /sound/plan|stem?scene=   the scene's sound: plan, and a stem per track as WAV (#334, src/sound/serve.ts)
  */
 import { spawn } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -28,6 +29,7 @@ import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQu
 import { ELEMENTS } from "../scene/elements.ts";
 import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
+import { soundRoute } from "../sound/serve.ts";
 import { getThing } from "./inspect.ts";
 import { Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
@@ -237,6 +239,8 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         }
         return send(res, 404, { refused: `no session action "${what}"` });
       }
+      // The scene's sound (#334): its plan and stems, rendered from the files as they are now.
+      if (req.method === "GET" && soundRoute(root, url, res)) return;
       if (req.method !== "GET") {
         res.statusCode = 405;
         res.end();

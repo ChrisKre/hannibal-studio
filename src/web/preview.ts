@@ -10,6 +10,7 @@ import { drawFrame } from "./frame.ts";
 import { lensPanel } from "./lens-panel.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { soundPlayer } from "./sound.ts";
 
 const CSS = `
 body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
@@ -19,6 +20,8 @@ canvas{background:#4a2a1d;cursor:grab;max-width:100%;max-height:100%}
 canvas.dragging{cursor:grabbing}
 #bar{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#2a1d15;border-top:1px solid #4a3426}
 #bar input[type=range]{flex:1}
+#soundbar{padding:4px 12px;background:#2a1d15;border-top:1px solid #3b2a1e}
+#soundbar select{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;font:inherit}
 button{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:4px 10px;font:inherit;cursor:pointer}
 button.on{background:#8a5a2b}
 #time{font-variant-numeric:tabular-nums;min-width:120px}
@@ -59,6 +62,7 @@ async function main(): Promise<void> {
   const lensButton = el("button", { title: "Färbt das Bild nach Belegen: Fakt, erschlossen, vermutet, erfunden. Klick auf ein Ding zeigt seine Fakten und Stellen. Nie im Film." }, "Beleg-Linse");
   const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
   const status = el("div", { id: "status" });
+  const sound = soundPlayer(name, (text) => (status.textContent = text));
   const beats = scene.beats.map((b, i) => {
     const facts = script.beats[i]?.facts ?? [];
     const d = el(
@@ -69,7 +73,7 @@ async function main(): Promise<void> {
       el("div", { class: "see" }, b.see),
       el("div", { class: "facts" }, facts.length ? `Fakten: ${facts.join(", ")}` : `ohne Fakt: ${script.beats[i]?.without_fact ?? "?"}`),
     );
-    d.addEventListener("click", () => setTime(b.start + 0.01));
+    d.addEventListener("click", () => seek(b.start + 0.01));
     return d;
   });
   const legend = el(
@@ -81,7 +85,7 @@ async function main(): Promise<void> {
     el("div", {}, el("b", {}, "Zeichen: "), "▲ Allobroger · ● rot: Hannibals Trupp · ● braun: Kolonne (kein Zählwert) · Glut: Lagerfeuer."),
   );
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, free, lensButton, still), status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, free, lensButton, still), el("div", { id: "soundbar" }, sound.bar), status),
     el("div", { id: "side" }, el("h1", {}, scene.file.title), el("div", {}, ...beats), legend),
   );
   const lens = lensPanel(scene, () => redraw());
@@ -126,6 +130,12 @@ async function main(): Promise<void> {
     slider.value = String(t);
     redraw();
   };
+  /** A second the owner chose: the picture goes there, and the sound plays a snippet of it, or plays on from it (#334). */
+  const seek = (s: number) => {
+    setTime(s);
+    if (playing) sound.play(t);
+    else sound.scrub(t);
+  };
   const setFree = (on: boolean) => {
     view = on ? { ...(view ?? momentOf(scene, t).view) } : null;
     free.textContent = on ? "Kamera: frei" : "Kamera: Szene";
@@ -133,19 +143,21 @@ async function main(): Promise<void> {
     redraw();
   };
 
-  slider.addEventListener("input", () => setTime(Number(slider.value)));
+  slider.addEventListener("input", () => seek(Number(slider.value)));
   free.addEventListener("click", () => setFree(!view));
   let playing = false;
   let last = 0;
   const tick = (now: number) => {
     if (!playing) return;
-    setTime(t + (now - last) / 1000);
+    // The sound is the clock while it plays (#334); before its stems are in, the frame clock.
+    setTime(sound.time() ?? t + (now - last) / 1000);
     last = now;
     if (t >= scene.seconds) stop();
     else requestAnimationFrame(tick);
   };
   const stop = () => {
     playing = false;
+    sound.stop();
     play.textContent = "▶ Abspielen";
   };
   play.addEventListener("click", () => {
@@ -153,6 +165,7 @@ async function main(): Promise<void> {
     if (t >= scene.seconds) setTime(0);
     playing = true;
     play.textContent = "❚❚ Pause";
+    sound.play(t);
     last = performance.now();
     requestAnimationFrame(tick);
   });
@@ -160,8 +173,8 @@ async function main(): Promise<void> {
     if (e.key === " ") {
       e.preventDefault();
       play.click();
-    } else if (e.key === "ArrowRight") setTime(t + (e.shiftKey ? 1 : 0.1));
-    else if (e.key === "ArrowLeft") setTime(t - (e.shiftKey ? 1 : 0.1));
+    } else if (e.key === "ArrowRight") seek(t + (e.shiftKey ? 1 : 0.1));
+    else if (e.key === "ArrowLeft") seek(t - (e.shiftKey ? 1 : 0.1));
   });
 
   // Pan and zoom: any touch of the map frees the camera.

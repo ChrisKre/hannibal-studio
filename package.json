@@ -33,8 +33,13 @@
     "release": "node src/cli/studio.ts release",
     "place": "node src/cli/studio.ts place",
     "elements": "node src/cli/studio.ts elements",
+<<<<<<< HEAD
     "sounds": "node src/cli/studio.ts sounds",
     "storyboard": "node src/cli/studio.ts storyboard"
+=======
+    "storyboard": "node src/cli/studio.ts storyboard",
+    "sound": "node src/cli/studio.ts sound"
+>>>>>>> origin/main
   },
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",
