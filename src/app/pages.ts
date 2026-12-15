@@ -19,6 +19,8 @@ import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
 import { placeBrief } from "../scene/placement.ts";
 import { loadScene } from "../scene/command.ts";
+import { readTakes, takeClip, takeResult, takeStill } from "../studio/takes.ts";
+import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
@@ -99,8 +101,33 @@ export interface EpisodeView {
   /** The storyboards (visual briefs) of the episode's scripts, with their stills (#159). */
   boards: BoardView[];
 }
+/** A set of takes the agent made to answer the owner's pins (#302): the scene now and each take, at the same seconds. */
+export interface TakeSetView {
+  set: string;
+  scene: string;
+  /** The owner's comments (pins) the set answers. */
+  answers: string[];
+  seconds: number[];
+  /** The scene as it is, a picture per second (null where none is drawn). */
+  now: (string | null)[];
+  /** A short clip of the scene as it is round the seconds, when drawn. */
+  now_clip: string | null;
+  takes: {
+    id: string;
+    label: string;
+    note: string;
+    errors: string[];
+    warnings: string[];
+    /** What the take changes, object by object (`SCENE:OBJECT`), with a few lines of what changed in it. */
+    objects: { key: string; how: string; locked: boolean; what: string[] }[];
+    stills: (string | null)[];
+    clip: string | null;
+  }[];
+}
 export interface BoardView extends Omit<Brief, "beats"> {
   id: string;
+  /** The takes on this storyboard's scenes (#302). */
+  takes: TakeSetView[];
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
@@ -347,7 +374,37 @@ export function boardsOf(root: string, episode: string): BoardView[] {
         ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems, ...lensOfCast(x.cast?.find((c) => c.id === e.id)) })) } : {}),
       };
     });
-    return [{ ...b, id: f.replace(/\.json$/, ""), beats }];
+    const scenesOf = new Set([b.scene, ...b.beats.map((x) => x.scene)].filter(Boolean) as string[]);
+    return [{ ...b, id: f.replace(/\.json$/, ""), beats, takes: takeSetsOf(root, scenesOf) }];
+  });
+}
+
+/** Where a take's picture is published beside the page. */
+export const takeStillPath = (set: string, label: string, t: number) => `stills/takes/${set}/${label}-${t}.png`;
+export const takeClipPath = (set: string, label: string) => `stills/takes/${set}/${label}.mp4`;
+
+/** The sets of takes on these scenes, each with its pictures where they are drawn (renders/takes/). */
+export function takeSetsOf(root: string, scenes: Set<string>): TakeSetView[] {
+  const takes = readTakes(root).filter((t) => scenes.has(t.scene));
+  const sets = [...new Set(takes.map((t) => t.set))].sort();
+  return sets.map((set) => {
+    const mine = takes.filter((t) => t.set === set).sort((a, b) => a.label.localeCompare(b.label));
+    const seconds = [...new Set(mine.flatMap((t) => (Array.isArray(t.seconds) ? t.seconds : [])))].sort((a, b) => a - b);
+    const pic = (label: string, t: number) => (existsSync(join(root, takeStill(set, label, t))) ? takeStillPath(set, label, t) : null);
+    return {
+      set, scene: mine[0]!.scene, answers: [...new Set(mine.flatMap((t) => t.answers ?? []))], seconds,
+      now: seconds.map((t) => pic("now", t)),
+      now_clip: existsSync(join(root, takeClip(set, "now"))) ? takeClipPath(set, "now") : null,
+      takes: mine.map((t) => {
+        const r = takeResult(root, t);
+        return {
+          id: t.id, label: t.label, note: t.note, errors: r.errors, warnings: r.warnings,
+          objects: r.objects.map((o) => ({ key: `${o.scene}:${o.object}`, how: o.how, locked: o.locked, what: diff(o.scene, o.before, o.after).slice(0, 4).map((c) => describe({ ...c, path: c.path }).replace(`${o.scene}/`, "")) })),
+          stills: seconds.map((s) => pic(t.label, s)),
+          clip: existsSync(join(root, takeClip(set, t.label))) ? takeClipPath(set, t.label) : null,
+        };
+      }),
+    };
   });
 }
 
@@ -412,6 +469,25 @@ export function writePages(root: string, args: string[]): number {
           stills++;
         }
       }
+  // The takes' pictures (#302), drawn by `npm run studio -- take-stills SET`.
+  for (const e of data.episodes)
+    for (const b of e.boards)
+      for (const ts of b.takes)
+        for (const [label, list] of [["now", ts.now] as const, ...ts.takes.map((t) => [t.label, t.stills] as const)])
+          list.forEach((file, i) => {
+            if (!file) return;
+            mkdirSync(dirname(join(dir, file)), { recursive: true });
+            copyFileSync(join(root, takeStill(ts.set, label, ts.seconds[i]!)), join(dir, file));
+            stills++;
+          });
+  for (const e of data.episodes)
+    for (const b of e.boards)
+      for (const ts of b.takes)
+        for (const [label, file] of [["now", ts.now_clip] as const, ...ts.takes.map((t) => [t.label, t.clip] as const)])
+          if (file) {
+            mkdirSync(dirname(join(dir, file)), { recursive: true });
+            copyFileSync(join(root, takeClip(ts.set, label)), join(dir, file));
+          }
   if (stills) console.log(`${stills} storyboard stills → ${dir}/stills`);
   // The element canvases (#183), drawn by `npm run elements -- canvas`.
   let canvases = 0;

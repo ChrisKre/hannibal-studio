@@ -1,0 +1,33 @@
+/**
+ * Hand edits keep their evidence (#254). What the owner changed by hand is `"locked": true`; a locked thing that
+ * stands somewhere or happens on the map says what backs it: facts, an assumption, or a one-line why. The editor asks
+ * for the why; it never writes a citation itself. Pure: the check (src/check/content.ts) and the editor page share it.
+ */
+import type { SceneFile } from "../scene/model.ts";
+
+/** The lists whose things state something: where a thing is, what happens. */
+const STATING = ["groups", "texts", "arrows", "flashes", "smoke", "fights", "volleys"] as const;
+
+type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string };
+
+/** What backs a thing, or null when nothing does. */
+export function backing(x: Thing): "facts" | "assume" | "why" | "without_fact" | null {
+  if (x.facts?.length) return "facts";
+  if (x.assume?.trim()) return "assume";
+  if (x.why?.trim()) return "why";
+  if (x.without_fact?.trim()) return "without_fact";
+  return null;
+}
+
+/** Each locked thing of a scene that nothing backs, as the check names it. */
+export function handEditProblems(f: SceneFile): string[] {
+  const out: string[] = [];
+  for (const [id, p] of Object.entries(f.places ?? {})) if (p.locked && !backing(p)) out.push(`places/${id}: placed by hand; say why it stands there in one line (why), or name its facts`);
+  for (const list of STATING) {
+    const xs = (f as unknown as Record<string, Thing[] | undefined>)[list] ?? [];
+    xs.forEach((x, i) => {
+      if (x.locked && !backing(x)) out.push(`${list}/${list === "groups" ? x.id : i}: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)`);
+    });
+  }
+  return out;
+}

@@ -110,7 +110,12 @@ export function releaseProblems(root: string): { level: "error" | "warning"; whe
   const scenes = join(root, "content", "scenes");
   if (existsSync(scenes))
     for (const f of readdirSync(scenes).filter((x) => x.endsWith(".json"))) {
-      const s = JSON.parse(readFileSync(join(scenes, f), "utf8")) as { status?: string; groups?: { element?: string; kind?: string }[] };
+      let s: { status?: string; groups?: { element?: string; kind?: string }[] };
+      try {
+        s = JSON.parse(readFileSync(join(scenes, f), "utf8"));
+      } catch {
+        continue; // A scene that is not JSON is named by the scene checks; it must not stop the others.
+      }
       if (s.status === "draft") continue;
       const used = new Set((s.groups ?? []).map((g) => g.element ?? KIND_ELEMENT[g.kind as GroupKind]?.element).filter((x): x is string => !!x));
       for (const id of used) if (releaseState(id, canvases, releases).state !== "released") out.push({ level: "warning", where: `scenes/${f.replace(/\.json$/, "")}`, text: `a film uses "${id}", which the owner has not released` });
