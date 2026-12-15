@@ -1,0 +1,174 @@
+/**
+ * The editor's shell (#247): `npm run studio` lists the scenes, serves any scene on any built stage, and its stills are
+ * the stills of `npm run scene -- stills`, byte for byte. Invented content in temporary folders, on free ports.
+ */
+import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { afterEach, test } from "node:test";
+import { buildFrom, type StageConfig } from "../src/map/build.ts";
+import { CHROME_FLAGS, chromePath } from "../src/map/stills.ts";
+import { sceneStills } from "../src/scene/command.ts";
+import type { RouteFile, SceneFile, Script } from "../src/scene/model.ts";
+import { sceneList, startStudio } from "../src/studio/serve.ts";
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const made: string[] = [];
+const servers: { close(): void }[] = [];
+afterEach(() => {
+  while (servers.length) servers.pop()!.close();
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+});
+
+const script: Script = {
+  title: "Invented",
+  beats: [
+    { id: "eins", text: "Ein zwei drei vier – fünf sechs.", see: "Marks appear" },
+    { id: "zwei", text: "Sieben acht neun zehn elf zwölf dreizehn.", see: "Marks fall" },
+  ],
+};
+const route: RouteFile = {
+  id: "r",
+  label: "test",
+  grade: "reconstructed",
+  points: Array.from({ length: 11 }, (_, i) => [-5000 + 1000 * i, 0, 1000 + 100 * i, 1000 * i] as [number, number, number, number]),
+  high: Array.from({ length: 11 }, () => [0, 1] as [number, number]),
+  length: 10000,
+};
+const sceneFile: SceneFile = {
+  format: 1,
+  title: "Erfunden",
+  script: "s",
+  stage: "test",
+  timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "test" },
+  route: { id: "r", keys: [{ at: "eins", seconds: 2, to: 1 }] },
+  camera: [
+    { at: "eins", look: { route: 0 }, width_km: 4 },
+    { at: "zwei", seconds: 2, look: { route: 1 }, width_km: 16 },
+  ],
+  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.5, 0.7] }] }],
+  texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
+};
+
+/** A project folder with the real code (src/ linked), an invented built stage, a scene on it, one on a stage not built and one broken file. */
+function inventedProject(): string {
+  const dir = mkdtempSync(join(tmpdir(), "studio-editor-"));
+  made.push(dir);
+  symlinkSync(join(ROOT, "src"), join(dir, "src"), "junction");
+  const step = 1 / 1200;
+  const [width, height] = [360, 240];
+  const z = new Float32Array(width * height).map((_, c) => {
+    const [x, y] = [(c % width) / width, Math.floor(c / width) / height];
+    return 2000 - 1600 * Math.abs(x - 0.5) * 2 - 300 * Math.exp(-((y - 0.5) ** 2) / 0.01) + 200 * y;
+  });
+  const cfg: StageConfig = {
+    projection: { lon0: 7.05, lat0: 45.0, k0: 1 },
+    stage: { west: -6000, east: 6000, south: -3375, north: 3375, cell: 50 },
+    water: { west: -9000, east: 9000, south: -6000, north: 6000, cell: 100, riverKm2: 1, plain: { radius: 500, relief: 20, km2: 50 } },
+    tiles: [],
+    saddle: { start: "invented", radius: 3000, minDepth: 50 },
+    relief: { azimuth: 315, altitude: 45, flat: 160, top: 4000 },
+  };
+  const built = buildFrom(cfg, { width, height, west: 6.9, north: 45.1, step, z, water: new Uint8Array(width * height) }, { lon: 7.05, lat: 45.0 });
+  const mapDir = join(dir, "data", "cache", "map", "test");
+  mkdirSync(mapDir, { recursive: true });
+  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
+  for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
+  writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
+  writeFileSync(join(dir, "data", "map", "test.route.r.json"), JSON.stringify(route));
+  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
+  writeFileSync(join(dir, "data", "map", "other.route.r.json"), JSON.stringify(route));
+  writeFileSync(join(dir, "content", "scenes", "elsewhere.json"), JSON.stringify({ ...sceneFile, title: "Anderswo", stage: "other" }));
+  writeFileSync(join(dir, "content", "scenes", "broken.json"), "{ not json");
+  return dir;
+}
+
+function hasChrome(): boolean {
+  try {
+    chromePath();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+test("Studio: the scene list says which scenes open and why the others do not", () => {
+  const dir = inventedProject();
+  const list = sceneList(dir);
+  assert.deepEqual(list.map((s) => s.id), ["broken", "elsewhere", "s"]);
+  const [broken, elsewhere, s] = list as [(typeof list)[0], (typeof list)[0], (typeof list)[0]];
+  assert.deepEqual([s.title, s.stage, s.seconds, s.beats, s.problem], ["Erfunden", "test", 8.5, 2, null]);
+  assert.match(elsewhere.problem ?? "", /stage other is not built/);
+  assert.equal(elsewhere.seconds, 8.5);
+  assert.ok(broken.problem && broken.seconds === null, JSON.stringify(broken));
+});
+
+test("Studio: one server serves the list, any built stage and the page; it refuses what it does not know", async () => {
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const home = await fetch(url, { redirect: "manual" });
+  assert.equal(home.status, 302);
+  assert.equal(home.headers.get("location"), "/?look=painted");
+  const page = await (await fetch(`${url}?look=painted`)).text();
+  assert.match(page, /src="\/web\/studio.ts"/);
+  const listed = (await (await fetch(`${url}scenes.json`)).json()) as { scenes: { id: string }[] };
+  assert.equal(listed.scenes.length, 3);
+  assert.equal((await fetch(`${url}stages/test/stage.json`)).status, 200);
+  assert.equal((await fetch(`${url}stages/test/../../../../package.json`)).status, 404);
+  assert.equal((await fetch(`${url}content/scenes/s.json`)).status, 200);
+  assert.match(await (await fetch(`${url}web/studio.ts`)).text(), /sceneHref/);
+  const bad = await fetch(`${url}still?scene=..%2Fx&t=1`, { method: "POST" });
+  assert.equal(bad.status, 500);
+  assert.match(await bad.text(), /no scene/);
+  assert.equal((await fetch(`${url}still?scene=s&t=x`, { method: "POST" })).status, 500);
+  assert.equal((await fetch(`${url}scenes.json`, { method: "DELETE" })).status, 405);
+  // Started in fresco, the page is not sent elsewhere.
+  const fresco = await startStudio(dir, { look: {} });
+  servers.push(fresco.server);
+  assert.equal((await fetch(fresco.url, { redirect: "manual" })).status, 200);
+});
+
+const sha = (file: string) => createHash("sha256").update(readFileSync(file)).digest("hex");
+
+test("Studio: a still taken in the editor is the still of `scene -- stills` for the same second, byte for byte", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const r = await fetch(`${url}still?scene=s&t=2.6&look=painted`, { method: "POST" });
+  assert.equal(r.status, 200, await r.clone().text());
+  const { written } = (await r.json()) as { written: string[] };
+  assert.equal(written.length, 1);
+  const [file, hash] = written[0]!.split(" ");
+  assert.equal(file, "renders/scenes/s/s-painted-2s600.png");
+  const [cli] = await sceneStills(dir, "s", [2.6], undefined, join(dir, "cli"), { look: "painted" });
+  assert.equal(cli, `s-painted-2s600.png ${hash}`);
+  assert.equal(sha(join(dir, "cli", "s-painted-2s600.png")), sha(join(dir, file!)));
+});
+
+test("Studio: in Chrome the list shows the scenes and a scene shows its beats, slider and play", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir, { look: {} });
+  servers.push(server);
+  // Chrome runs while this process serves it, so it runs as a child and the dump comes back when it is done.
+  const child = (address: string) =>
+    new Promise<string>((ok, no) => {
+      const profile = mkdtempSync(join(tmpdir(), "studio-chrome-"));
+      made.push(profile);
+      execFile(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--virtual-time-budget=20000", "--dump-dom", address], { encoding: "utf8", timeout: 90000, maxBuffer: 1 << 26 }, (e, out) => (e ? no(e) : ok(out)));
+    });
+  const list = await child(url);
+  assert.match(list, /3 Szenen in content\/scenes\/, 1 bereit/);
+  assert.match(list, /href="\/\?scene=s"/);
+  assert.match(list, /stage other is not built/);
+  const scene = await child(`${url}?scene=s`);
+  assert.match(scene, /id="back"/);
+  assert.match(scene, /1\. eins/);
+  assert.match(scene, /2\. zwei/);
+  assert.match(scene, /type="range"/);
+  assert.match(scene, /Abspielen/);
+});
