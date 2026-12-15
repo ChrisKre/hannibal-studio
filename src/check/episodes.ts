@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { type Fact, type Issue, openRivals, type Project, type Review, type Script, scriptHash, type Source, type Verdict } from "./content.ts";
 import { type Event, parseDate } from "./context.ts";
 import { checkSeen, type Seen } from "./outline.ts";
+import { packagingProblems } from "../app/packaging.ts";
 
 export const EPISODE_STATUSES = ["outline", "draft", "review", "locked", "published"] as const;
 /** About this many facts besides the questionable ones are signed by the owner before release (decided 6 December 2026). */
@@ -205,6 +206,7 @@ export function checkEpisode(p: Project, id: string, e: Episode): Issue[] {
     if (missing.length) warn(`its script or scene names facts that published.facts does not list: ${missing.join(", ")}`);
   }
   checkParts(p, e, err, warn);
+  for (const x of packagingProblems(p, e)) (x.level === "error" ? err : warn)(x.text);
   if (e.status === "draft" && !needsFor(p, e, "review").length) warn("the fact-checker finds no unsupported sentence: move it to review");
   out.push(...checkSeen(p, id, e));
   return out;
