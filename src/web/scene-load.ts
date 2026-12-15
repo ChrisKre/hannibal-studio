@@ -37,7 +37,7 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   const [script, route, map] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
     file.route ? json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`) : Promise.resolve(null),
-    load(),
+    load(`/stages/${file.stage}`),
   ]);
   const scene = resolve(file, script, route, {}, stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
