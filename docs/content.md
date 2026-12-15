@@ -415,6 +415,41 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 
 **Studio tools** (#298): `npm run studio -- list`, `inspect SCENE [TARGET] [--at S]`, `op BATCH.json [--dry] [--note TEXT]`, `history`, `undo`, `redo`, `discard`, `check SCENE…`, `still SCENE S…` (into `renders/studio/`), `clip SCENE FROM TO [--fps N]` (frames and an mp4 where ffmpeg is). A batch is a list of operations, or `{ "note", "ops" }`. It applies as the agent's, all or none, then pace and ground are checked on what changed. You review the agent's batches with `history` before you keep the session. `--who owner` needs the owner's own terminal. `node src/studio/mcp.ts` serves the same tools to an agent over MCP (stdio). Through it everything is the agent's, so it can never unlock or change what the owner locked. Register it with `claude mcp add studio -- node src/studio/mcp.ts`.
 
+### Takes: `content/takes/ID.json`
+
+The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and takes on the Episode pages first). A take is a branch of a scene written as an operation batch; it never changes the scene by itself. Types and functions in `src/studio/takes.ts`.
+
+| Field | Means |
+|---|---|
+| `format` | 1 |
+| `scene` | The scene the take changes (a cut may change other scenes of its script too) |
+| `set` | Takes that answer the same pins share a set; the page shows them together |
+| `label` | `A`, `B`, `C`… within the set |
+| `note` | What the take tries, in one sentence for the owner |
+| `answers` | The ids of the owner's comments (pins) it answers |
+| `seconds` | Where to compare: each pin's second, and any other second the take changes |
+| `base` | sha256 of the scene file the operations were made on; when the scene changed since, the take says so and is shown on the scene as it is now |
+| `by`, `made` | `"agent"`, and the date |
+| `ops` | The operations ([above](#operations-and-the-journal-srcstudio)); `lock` and `unlock` are refused |
+
+- **Objects.** The owner keeps things one by one: each group (`groups/ID`), each named place (`places/NAME`), and every other field whole (`camera`, `texts`, `fights`, `on_screen`…), because lists without ids change their indexes. A pick names `SCENE:OBJECT`.
+- `npm run studio -- takes [SET]` applies each take in memory to the scenes as they are and lists what it changes, object by object. A take is an error when its operations are refused, when it changes something the owner locked, or when the file is incomplete.
+- `npm run studio -- take-stills SET [--clips]` draws the set at its seconds into `renders/takes/SET/`: `now-S.png` for the scene as it is and `LABEL-S.png` for each take, each take from a copy of the project whose scene is the take's (`takeRoot`), with the project's renderer. With `--clips`, also `LABEL.mp4`, a short low clip from a second before the first compared second to a second after the last. `npm run pages` copies them beside the page.
+- **On the page**, a storyboard shows the takes on its scenes after the round box: the pins they answer, each second as an A/B frame (buttons switch between the scene as it is and each take, in the same place) and side by side, the clips, and a table of what each take changes, with a choice per thing: "as it is" or a take that changes it. "Keep my picks" saves a request `{ to: "take-picks", set, picks: { "SCENE:OBJECT": "A" | null }, at }` (as `notes/PAGE~req~take-picks~AT`).
+- `npm run studio -- pick PICKS.json` (`{ set, picks, note? }`) applies the picks as one batch in the journal: per scene, one `set` per top-level field that changes, so undo takes the picks back whole. Whatever is "as it is" or not named stays. The designer then keeps the session in a pull request and writes back `issues/ID` `{ picks: { AT: { pr } } }`, so the page links it.
+
+### What changed in a session (#259)
+
+`npm run studio -- changes` lists every object changed since the session began (the last kept version) with who changed it: `owner` and `agent` from the journal, `outside` when no journal entry explains it (a plain edit). An object the owner locked that the agent or an outside edit changed is an error. `npm run studio -- reject SCENE:OBJECT…` puts those objects back as the session began, as one batch; accept is keeping the session.
+
+### The owner's corrections teach the agent: `content/corrections/BRIEF.json` (#260)
+
+When a session is kept, `npm run studio -- corrections [--why TEXT]` (`recordCorrections` in `src/studio/corrections.ts`, for the keep of #248) adds the owner's corrections in it to the file of each brief the scene is drawn for: `{ format: 1, brief, corrections: [{ id, brief, version, scene, object, how, boxes, what, why?, at }] }`. A correction is one object and one kind: `hand` (the owner's own operations), `pick` (his picks from takes), `reject` (the agent's change he rejected) or `lock`. `boxes` are the storyboard feedback boxes it falls under (a move: `logic`; a retime: `pace`; a replace: `off-style`; the camera: `camera`; texts: `read-time`; a lock: `keep`); `what` lists the changes. Ids come from what changed and when, so recording the same session twice adds nothing; `--dry` shows them without writing.
+
+- `npm run storyboard -- round STORE.json` adds the corrections no version has answered yet to the Scene issue of the brief's next round, under "What the owner corrected in the studio", with their ids among the issue's `comments`.
+- A version answers a correction as it answers a comment: in `changes[].replies`, by the correction's id.
+- `npm run storyboard -- lessons BRIEF` prints every correction on the brief as rules, grouped by box, the unanswered first. **The scene designer reads it before each new version** of a storyboard or scene, does not undo what the owner corrected, and does the same where the same thing comes up again.
+
 ## Briefs: `content/briefs/ID.json`
 
 The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
@@ -466,6 +501,7 @@ Decided by the owner on 8 Dec 2026 ([#158](https://github.com/ChrisKre/hannibal-
 - **Where the page saves (since 8 Dec 2026):** each comment, tick and request is its own document, `notes/PAGE~KEY` = `{ page, kind: "comment" | "tick" | "request", on? (a tick's), item, saved }` (KEY: the comment's id, `tick~ON`, or `req~TO~AT`). The page never rewrites a whole `episodes/ID` document any more, so one save cannot overwrite another, and it loads with three reads (`episodes`, `issues`, `notes`), because dozens of reads at once can trip the store's rate limit; that is the likely reason the owner's storyboard feedback of 8 Dec never arrived. The older `episodes/ID` documents stay and are read as before; a page's notes are both together. A save that fails names the store's error code on screen, with Retry.
 - **The series plan** (#233): each arc, block and idea has a comment box and a tick **Agree**, saved like the storyboard's as `notes/series~KEY` with page `series`, whichever page they were written on, on `series:ARC`, `series:EPISODE:BLOCK` or `series:idea:ID`. Under each comment the page shows the issue it went into and the showrunner's answer from the plan's `replies` (answered, with the run that changed it, or declined, with why). `npm run storyboard -- series STORE.json [DATE]` drafts the night's one issue for the showrunner (`{ title, labels, body, comments, ticks }`, or `null` when nothing is new; STORE.json is `{ notes: <episodes/series>, issues: <issues/series>, items: <every document of notes/> }`): every series comment not yet in `issues/series`, grouped by arcs, episode blocks and ideas, with the plan's names and a link to the place on the page, and the ticks not yet listed. A comment on the whole overview (`on: "series"`) is about renaming, merging or reordering episodes and follows the general rule.
 - `npm run storyboard -- round STORE.json` turns the open rounds into issue drafts (`[{ request, issues: [{ title, labels, body, comments }], kept }]`): one story per lane with work (Scene; Map for `wrong-ground`; Export for `sound`), must-change first and grouped by box, the Scene one listing the cards to keep; one `bug` for `render-bug`. STORE.json is `{ episode, notes: <episodes/ID>, issues: <issues/ID>, items: <every document of notes/> }`; the command adds the episode's `notes/` items to its old document (`pageNotes` in `src/scene/feedback.ts`). A round takes the brief's board comments saved before its request and not yet in an issue.
+- `npm run storyboard -- lessons BRIEF` prints the owner's studio corrections on the brief as rules ([above](#the-owners-corrections-teach-the-agent-contentcorrectionsbriefjson-260)).
 - `npm run storyboard -- note BRIEF` prints the message for the owner when a version is published: answered, declined (with why) and open counts, changed cards, what changed, and the link to the tab.
 
 ## Locked objects
