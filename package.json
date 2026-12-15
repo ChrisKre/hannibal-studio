@@ -34,11 +34,13 @@
     "place": "node src/cli/studio.ts place",
     "elements": "node src/cli/studio.ts elements",
     "storyboard": "node src/cli/studio.ts storyboard",
-    "sound": "node src/cli/studio.ts sound"
+    "sound": "node src/cli/studio.ts sound",
+    "voice": "node src/cli/studio.ts voice"
   },
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",
     "pdfjs-dist": "6.5.438",
+    "sherpa-onnx-node": "1.13.8",
     "tesseract.js": "7.0.0"
   }
 }

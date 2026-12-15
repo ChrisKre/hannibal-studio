@@ -228,6 +228,22 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 | A fact that is not `compared` gives a warning | yes |
 | A disputed fact gives a warning unless the beat says so and sets `says_disputed`, or the owner has ruled it over every rival (`ruling`). The overruled side still warns | yes |
 
+## Narration: `content/voice/` and `content/pronunciation.json`
+
+The studio's German voice (#116). `npm run voice -- beats SCRIPT` speaks every beat of a script and writes:
+
+- `renders/voice/SCRIPT/BEAT.wav` (outside git): 16-bit PCM WAV, mono, one per beat; the players in the preview, the editor and the Episode pages read these. `renders/voice/SCRIPT/voice.json` beside them is a copy of the lengths.
+- `content/voice/SCRIPT.json` (in git): per beat the script's text as it was spoken, what the engine read (`spoken`) and the speech's `seconds` without the pause; the voice, its settings and `stage` (`draft`, or `final` with `--final`, refused unless the script's episode is `locked`).
+
+| File | Holds |
+|---|---|
+| `content/voice/voice.json` | The studio's voice (`voice`, an id from `src/voice/voices.ts`), whether the owner picked it (`owner_picked`) and why |
+| `content/pronunciation.json` | Kept by the Script lane: `words`, a written word → how the engine should read it; applied to whole words before speaking, never to the script |
+
+The voices are free Piper voices run by sherpa-onnx (an npm package), from recorded, hashed downloads into `data/cache/voices/`; each licence allows videos that earn money (`npm run voice -- list`). Speech is cached by engine, voice, settings and words (`renders/voice/cache/`), so the same script and settings give the same audio; the lengths come out the same on every run even without the cache (noise held near zero). `npm run voice -- samples SCRIPT BEAT…` speaks the same beats in every voice, for the owner to compare.
+
+A scene takes its beat lengths from the voice when its `timing` says `"voice": true`: each beat lasts its speech plus `pause`. A beat whose text changed since it was spoken keeps its word-count length until `voice -- beats` is run again. Without `voice`, beats last their words at `words_per_minute`, as before.
+
 ## Reviews: `content/reviews/SCRIPT.json`
 
 Written only by `npm run review FILE`, from the fact-checker's report on one script. Never by hand.
@@ -346,7 +362,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 ```json
 {
   "format": 1, "title": "…", "script": "alpen-30s-a", "stage": "alps",
-  "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…" },
+  "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…", "voice": true },
   "route": { "id": "col-clapier", "keys": [{ "at": "sperre +0.2", "seconds": 1.6, "to": 0.4 }] },
   "camera": [{ "at": "angriff +1", "seconds": 5, "look": { "route": 0.2 }, "width_km": 10 }],
   "moods": [{ "at": "angriff +1.4", "seconds": 1.5, "mood": "danger", "strength": 1, "on": { "route": 0.2 }, "radius_km": 2.5 }],

@@ -3,6 +3,7 @@
  * same files give the same Scene; nothing is fetched by time or chance.
  */
 import { place, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
+import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
 import { LAYERS, paintStage, type RealmsInput } from "./painted.ts";
@@ -39,7 +40,9 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
     file.route ? json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`) : Promise.resolve(null),
     load(`/stages/${file.stage}`),
   ]);
-  const scene = resolve(file, script, route, {}, stageNamed(map.stage));
+  // Beat lengths from the narration where it exists and still matches the script (#116); none yet is no error.
+  const voice = !file.timing.voice ? null : await fetch(`/content/voice/${file.script}.json`).then((r) => (r.ok ? (r.json() as Promise<VoiceFile>) : null), () => null);
+  const scene = resolve(file, script, route, voiceSeconds(script, voice, file.timing.pause), stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
   const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }) };
   if (look.look === "painted") {

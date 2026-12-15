@@ -1,0 +1,4 @@
+{
+  "how": "Kept by the Script lane (#116). Each entry: a word as the script writes it → how the voice should read it, spelled so that the German engine says it right. Applied to whole words before speech is made; the script itself is never changed. Add a name when it sounds wrong in renders/voice/.",
+  "words": {}
+}
