@@ -69,6 +69,11 @@ tr.go{cursor:pointer}tr.go:hover{background:var(--bg)}
 .ov .mark{position:absolute;transform:translate(0,-100%);min-width:24px;height:24px;padding:0 6px;border-radius:12px 12px 12px 0;background:var(--acc);color:#fff;font:600 13px/24px Inter,system-ui,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.5);pointer-events:none}.ov .mark.must{background:#9a3412}.ov .mark.draft{background:#fff;color:#6b2a7d;border:2px solid #6b2a7d;line-height:20px}
 .ov .pinbtn{position:absolute;right:8px;bottom:8px;background:rgba(28,24,35,.78);color:#fff;border-color:transparent}.ov.pinning{outline:3px solid var(--acc);outline-offset:-3px;cursor:crosshair}.ov.pinning .pinbtn{background:var(--acc)}
 .chip.pinchip{background:var(--acc);color:var(--bg)}
+.takes{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin-top:12px}.takes h4{margin:12px 0 6px;font-size:14px}
+.tk-ab{display:grid;gap:6px;max-width:960px}.tk-flip{position:relative}.tk-flip img,.tk-side img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}.tk-flip .noimg,.tk-side .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
+.tk-tag{position:absolute;left:8px;top:8px;background:rgba(28,24,35,.78);color:#fff;font-size:13px;padding:2px 8px;border-radius:6px}.tk-btns{display:flex;gap:6px;flex-wrap:wrap}.tk-btns button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.tk-side{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:8px}.tk-side figure{margin:0}.tk-side video{width:100%;display:block}.tk-side figcaption{font-size:12px;color:var(--mute)}
+.tk-objs td.tk-pick label{display:flex;gap:6px;align-items:center;min-height:32px;font-size:14px;white-space:nowrap}.tk-objs input{width:18px;height:18px;accent-color:var(--acc)}
 .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
 .card .noimg{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mute);background:var(--bg);font-size:13px}
 .card .in{padding:10px 14px 14px}.card dl{margin:6px 0;font-size:13px;display:grid;grid-template-columns:7.5em 1fr;gap:3px 8px}.card dt{color:var(--mute)}.card dd{margin:0}
@@ -400,7 +405,52 @@ function boardView(e) {
       ${boardComments(e, b, x)}</div></article>`).join("");
     const placing = b.beats.some((x) => x.overlay && x.overlay.length);
     const toggle = placing ? `<p><label class="tick"><input type="checkbox" data-place ${showPlace ? "checked" : ""}> Show where each thing is placed, with its words (placements of the cast lists, over the current stills)</label> <label class="tick"><input type="checkbox" data-lens ${lens ? "checked" : ""}> Evidence lens: colour each thing by what it rests on (fact, reckoned, assumed, invented); tap one for its facts</label></p>` : "";
-    return head + toggle + roundBox(e, b) + orphans(e, b) + `<div class="board">${cards}</div>`;
+    return head + toggle + roundBox(e, b) + takesView(e, b) + orphans(e, b) + `<div class="board">${cards}</div>`;
+  }).join("");
+}
+
+// ---- Takes (#302): the agent's answers to pins, compared at the same seconds, kept object by object (#259) ----------
+/** Which picture each A/B frame shows ("now" or a take's label), by set and second. */
+const flip = {};
+const picksOf = (e, set) => mine(e.id).requests.filter((q) => q.to === "take-picks" && q.set === set);
+function pinName(e, b, cid) {
+  const c = mine(e.id).comments.find((x) => x.id === cid);
+  if (!c) return esc(cid);
+  const card = c.on.slice(6), n = c.pin ? pinsOf(e, b, { id: card }).indexOf(c) : -1;
+  return `<a href="#board-${esc(card)}" data-jump="board-${esc(card)}">${n >= 0 ? "pin " + (n + 1) + " on " : ""}${esc(card)}</a>${c.text ? ` <span class="meta">“${esc(c.text.length > 60 ? c.text.slice(0, 57) + "…" : c.text)}”</span>` : ""}`;
+}
+function takesView(e, b) {
+  if (!b.takes || !b.takes.length) return "";
+  return b.takes.map((ts) => {
+    const labels = ["now", ...ts.takes.map((t) => t.label)];
+    const src = (label, i) => label === "now" ? ts.now[i] : (ts.takes.find((t) => t.label === label) || { stills: [] }).stills[i];
+    const name = (label) => label === "now" ? "As it is" : "Take " + label;
+    const rows = ts.seconds.map((sec, i) => {
+      const k = ts.set + "@" + i, on = flip[k] || (ts.takes[0] ? ts.takes[0].label : "now");
+      const fig = (label) => src(label, i) ? `<img src="${esc(src(label, i))}" alt="${esc(name(label))} at ${Number(sec)} s" loading="lazy">` : `<div class="noimg">Not drawn yet</div>`;
+      return `<div class="tk-sec"><h4>At ${Number(sec)} s</h4>
+        <div class="tk-ab"><div class="tk-flip">${fig(on)}<span class="tk-tag">${esc(name(on))}</span></div>
+        <div class="tk-btns" role="group" aria-label="Show at ${Number(sec)} s">${labels.map((l) => `<button class="small ${l === on ? "on" : ""}" data-flip="${esc(k)}" data-label="${esc(l)}">${esc(name(l))}</button>`).join("")}</div></div>
+        <div class="tk-side">${labels.map((l) => `<figure>${fig(l)}<figcaption>${esc(name(l))}</figcaption></figure>`).join("")}</div></div>`;
+    }).join("");
+    const keys = [...new Set(ts.takes.flatMap((t) => t.objects.map((o) => o.key)))];
+    const sent = picksOf(e, ts.set), last = sent.length ? sent[sent.length - 1] : null;
+    const table = keys.length ? `<div class="wide"><table class="tk-objs"><thead><tr><th>Thing</th>${ts.takes.map((t) => `<th>Take ${esc(t.label)}</th>`).join("")}<th>Keep</th></tr></thead><tbody>${keys.map((key) => {
+      const cells = ts.takes.map((t) => { const o = t.objects.find((x) => x.key === key); return `<td>${o ? `<b>${esc(o.how)}</b>${o.locked ? ` <span class="err">locked by you</span>` : ""}<div class="meta">${o.what.map(esc).join("<br>")}</div>` : `<span class="meta">unchanged</span>`}</td>`; }).join("");
+      const was = last && key in last.picks ? last.picks[key] : null;
+      const opts = [`<label><input type="radio" name="pick:${esc(ts.set)}:${esc(key)}" value="" ${was === null ? "checked" : ""}> as it is</label>`, ...ts.takes.filter((t) => t.objects.some((o) => o.key === key)).map((t) => `<label><input type="radio" name="pick:${esc(ts.set)}:${esc(key)}" value="${esc(t.label)}" ${was === t.label ? "checked" : ""} ${t.errors.length ? "disabled" : ""}> take ${esc(t.label)}</label>`)];
+      return `<tr><th scope="row">${esc(key.split(":").slice(1).join(":"))}<div class="meta">${esc(key.split(":")[0])}</div></th>${cells}<td class="tk-pick" data-key="${esc(key)}">${opts.join("")}</td></tr>`;
+    }).join("")}</tbody></table></div>` : `<p class="meta">The takes change nothing.</p>`;
+    const m = made[e.id] && made[e.id].picks || {};
+    return `<section class="takes" id="takes-${esc(ts.set)}"><h2>Takes for your pins (${esc(ts.set)})</h2>
+      <p class="meta">They answer ${ts.answers.map((c) => pinName(e, b, c)).join("; ") || "no pin"}. Nothing changes in the scene until you keep something.</p>
+      <ul>${ts.takes.map((t) => `<li><b>Take ${esc(t.label)}</b>: ${esc(t.note)}${t.errors.map((x) => `<div class="err">${esc(x)}</div>`).join("")}${t.warnings.map((x) => `<div class="w">${esc(x)}</div>`).join("")}</li>`).join("")}</ul>
+      ${rows}
+      ${[ts.now_clip, ...ts.takes.map((t) => t.clip)].some(Boolean) ? `<h3>Short clips</h3><div class="tk-side">${[["now", ts.now_clip], ...ts.takes.map((t) => [t.label, t.clip])].map(([l, f]) => f ? `<figure><video src="${esc(f)}" controls muted playsinline preload="metadata"></video><figcaption>${esc(name(l))}</figcaption></figure>` : "").join("")}</div>` : ""}
+      <h3>Keep, thing by thing</h3>${table}
+      ${keys.length ? `<p><button class="small" data-picks="${esc(ts.set)}">Keep my picks</button> <span class="meta">The designer applies them as one change; whatever you leave "as it is" stays.</span></p>` : ""}
+      ${sent.map((q) => `<div class="meta">Picks sent ${esc(stamp(q.at))}: ${Object.entries(q.picks).filter(([, v]) => v).map(([k, v]) => esc(k.split(":").slice(1).join(":")) + " from " + esc(v)).join(", ") || "everything as it is"}${m[q.at] ? ` · applied in <a href="${esc(data.repo)}/pull/${Number(m[q.at].pr)}">#${Number(m[q.at].pr)}</a>` : " · waiting for the designer"}</div>`).join("")}
+    </section>`;
   }).join("");
 }
 
@@ -547,6 +597,14 @@ function onClick(ev) {
   if (t.dataset.retry) { const f = failed[t.dataset.retry]; if (f) put(...f); return; }
   if (t.hasAttribute("data-close")) { document.getElementById("toast").hidden = true; return; }
   if (t.dataset.lpick) { lensPick = lensPick === t.dataset.lpick ? null : t.dataset.lpick; render(); return; }
+  if (t.dataset.flip) { flip[t.dataset.flip] = t.dataset.label; render(); return; }
+  if (t.dataset.jump) { ev.preventDefault(); const el = document.getElementById(t.dataset.jump); if (el) el.scrollIntoView(); return; }
+  if (t.dataset.picks) {
+    const sec = t.closest("section.takes"), picks = {};
+    for (const td of sec.querySelectorAll("td.tk-pick")) { const r = td.querySelector("input:checked"); picks[td.dataset.key] = r && r.value ? r.value : null; }
+    const q = { to: "take-picks", set: t.dataset.picks, picks, at: new Date().toISOString() };
+    mine(cur).requests.push(q); render(); put(cur, "request", q); return;
+  }
   if (t.dataset.pinstart) { const keep = open === t.dataset.pinstart ? keepForm() : null; pinning = { on: t.dataset.pinstart, pic: t.dataset.pic }; render(); restoreForm(keep); return; }
   const pic = t.closest("[data-pinpic]");
   if (pic && pinning && pinning.on === pic.dataset.on && pinning.pic === pic.dataset.pinpic) {
