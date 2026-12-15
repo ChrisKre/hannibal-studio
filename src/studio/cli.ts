@@ -12,6 +12,12 @@
  *   check SCENE…                                   the project's checks for those scenes
  *   still SCENE SECONDS… [--size WxH]              stills into renders/studio/SCENE/
  *   clip SCENE FROM TO [--fps N] [--size WxH]      frames and a short mp4 into renders/studio/clips/
+ *   takes [SET] [--json]                           the agent's takes (content/takes/), object by object (#302)
+ *   take-stills SET [--size WxH] [--clips]         the set's pictures at its seconds, now and each take; with
+ *                                                  --clips a short mp4 of each round the seconds
+ *   pick PICKS.json                                the owner's picks from a set, applied as one batch (#302)
+ *   changes [--json]                               what changed in the session, object by object, and who (#259)
+ *   reject SCENE:OBJECT…                           those objects back as the session began (#259)
  *
  * A batch is `{ "note": "…", "ops": [ { "scene": "…", "op": "move", … }, … ] }` or a list of operations
  * (docs/content.md#operations-and-the-journal-srcstudio). From here the operations are the agent's; `--who owner`
@@ -22,6 +28,7 @@ import { readFileSync } from "node:fs";
 import { Studio } from "./journal.ts";
 import { type Op, Refused, type Who } from "./ops.ts";
 import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, stills } from "./tools.ts";
+import { lockErrors, pickBatch, type Picks, readTakes, rejectBatch, sessionChanges, takeResult, takeStills } from "./takes.ts";
 
 /** `--name value` taken out of the arguments. */
 function option(args: string[], name: string): string | undefined {
@@ -155,10 +162,68 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
       console.log(r.video ? r.video : `${r.frames.length} frames (no ffmpeg here, so no mp4): ${r.frames[0] ?? ""} …`);
       return 0;
     }
+    if (sub === "takes") {
+      const json = flag(args, "--json");
+      const rs = readTakes(root).filter((t) => !args[0] || t.set === args[0]).map((t) => takeResult(root, t));
+      if (json) console.log(JSON.stringify(rs.map((r) => ({ id: r.take.id, set: r.take.set, label: r.take.label, scene: r.take.scene, note: r.take.note, objects: r.objects.map((o) => ({ object: `${o.scene}:${o.object}`, how: o.how, locked: o.locked })), errors: r.errors, warnings: r.warnings })), null, 1));
+      else
+        for (const r of rs) {
+          console.log(`${r.take.set} ${r.take.label} (${r.take.id}) on ${r.take.scene} at ${r.take.seconds.join(", ")} s: ${r.take.note}`);
+          for (const o of r.objects) console.log(`  ${o.how.padEnd(8)} ${o.scene}:${o.object}${o.locked ? " [locked]" : ""}`);
+          for (const e of r.errors) console.log(`  error   ${e}`);
+          for (const w of r.warnings) console.log(`  warning ${w}`);
+        }
+      if (!rs.length) console.log("No takes.");
+      return rs.some((r) => r.errors.length) ? 1 : 0;
+    }
+    if (sub === "take-stills") {
+      const sz = size(option(args, "--size"));
+      const clips = flag(args, "--clips");
+      if (!args[0]) throw new Refused("take-stills SET [--size WxH] [--clips]");
+      print(await takeStills(root, args[0], sz, clips));
+      return 0;
+    }
+    if (sub === "pick") {
+      if (!args[0]) throw new Refused("pick PICKS.json   ({ \"set\": …, \"picks\": { \"SCENE:OBJECT\": \"A\" | null } })");
+      const p = JSON.parse(readFileSync(args[0] === "-" ? 0 : args[0], "utf8")) as Picks;
+      const b = pickBatch(root, p);
+      if (!b.ops.length) {
+        console.log("The picks keep the scene as it is: nothing to apply.");
+        return 0;
+      }
+      const r = applyBatch(root, b.ops, "agent", { note: b.note });
+      console.log(`Batch ${r.batch}: ${b.kept.join("; ")}`);
+      print(r.lines);
+      return r.problems.some((x) => x.errors.length) ? 1 : 0;
+    }
+    if (sub === "changes") {
+      const json = flag(args, "--json");
+      const xs = sessionChanges(new Studio(root));
+      if (json) console.log(JSON.stringify(xs, null, 1));
+      else {
+        for (const x of xs) console.log(`${x.how.padEnd(8)} ${x.scene}:${x.object} by ${x.by.join(", ")}${x.locked ? " [locked]" : ""}`);
+        for (const e of lockErrors(xs)) console.log(`error   ${e}`);
+        if (!xs.length) console.log("Nothing changed in this session.");
+      }
+      return lockErrors(xs).length ? 1 : 0;
+    }
+    if (sub === "reject") {
+      if (!args.length) throw new Refused("reject SCENE:OBJECT…");
+      const st = new Studio(root);
+      const b = rejectBatch(st, args);
+      if (!b.ops.length) {
+        console.log("Already as the session began.");
+        return 0;
+      }
+      const r = applyBatch(root, b.ops, "agent", { note: b.note });
+      console.log(`Batch ${r.batch}: ${b.note}`);
+      print(r.lines);
+      return 0;
+    }
   } catch (e) {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO");
+  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT…");
   return 1;
 }
