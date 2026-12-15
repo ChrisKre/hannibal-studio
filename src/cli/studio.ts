@@ -5,6 +5,7 @@
  *   node src/cli/studio.ts status          current step, open questions, what is not yet checked
  *   node src/cli/studio.ts sign FACT       the owner marks a fact as checked (needs a terminal)
  */
+import { soundCommand } from "../sound/command.ts";
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -593,6 +594,7 @@ const code =
   : cmd === "proposals" ? showProposals(rest)
   : cmd === "size" ? size(rest)
   : cmd === "pages" ? writePages(ROOT, rest)
+  : cmd === "sound" ? soundCommand(ROOT, rest)
   : cmd === "elements" ? (rest[0] === "canvas" ? await drawCanvases(ROOT, rest.slice(1)) : elementsCommand(rest))
   : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), PAGE_URL) : await storyboardCommand(ROOT, rest, PAGE_URL))
   : cmd === "map" ? await map(ROOT, rest)
@@ -600,5 +602,5 @@ const code =
   : cmd === "film" ? await (await import("../film/film.ts")).film(ROOT, rest)
   : cmd === "preview" ? await previewWith(rest)
   : cmd === "studio" ? await studioCommand(ROOT, rest)
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT [NOTE], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], preview [SCENE] [--look painted], studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT, storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT [NOTE], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], preview [SCENE] [--look painted], studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);
