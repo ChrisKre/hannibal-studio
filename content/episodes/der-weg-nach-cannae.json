@@ -8,17 +8,62 @@
   },
   "question": "Warum stellt sich Rom bei Cannae doch zur Schlacht?",
   "events": [
-    "cannae-seized"
+    "consuls-elected-216",
+    "rome-raises-eight-legions",
+    "senate-orders-battle-216",
+    "consuls-join-the-army",
+    "foragers-fight-216",
+    "cannae-seized",
+    "romans-approach-cannae",
+    "skirmish-before-cannae",
+    "romans-camp-on-the-aufidus",
+    "hannibal-camps-across-the-aufidus",
+    "hannibal-offers-battle-before-cannae"
   ],
   "threads": [
     "rome-does-not-break"
   ],
   "gaps": [
-    "The Roman army's size, the two consuls and their quarrel (Polybius 3.106-3.112): no facts yet. A thin episode: maybe merge with the next"
+    "Hannibal's speech to his army before he camped by the larger Roman camp (Polybius 3.111): hannibal-camps-by-larger-roman-camp names the speech, but no fact says what he told them",
+    "Fabius's advice to Aemilius before he left Rome (Livy 22.38-39) and the abandoned-camp trap after the foragers fight (Livy 22.41-42): no facts yet; Livy's picture of Paullus as Fabius's man is doubted by Goldsworthy (goldsworthy-paullus-not-fabian)"
   ],
   "seen": {
     "outline": [
-      "hannibal-seizes-cannae"
+      "aemilius-fears-the-plain",
+      "aemilius-nearly-double",
+      "allies-triple-horse",
+      "alternate-days-command",
+      "camp-fifty-stades",
+      "eight-legions",
+      "goldsworthy-31-july-1-august",
+      "goldsworthy-armies-216",
+      "goldsworthy-both-need-battle",
+      "goldsworthy-butcher-invective",
+      "goldsworthy-camp-san-ferdinando",
+      "goldsworthy-consuls-arrive-late",
+      "goldsworthy-eight-legions-trusted",
+      "goldsworthy-flight-doubted",
+      "goldsworthy-paullus-not-fabian",
+      "goldsworthy-regulus-survived",
+      "goldsworthy-varro-scapegoat",
+      "hannibal-camps-by-larger-roman-camp",
+      "hannibal-offers-battle-216",
+      "hannibal-seizes-cannae",
+      "hannibal-ten-days-corn",
+      "livy-allies-twice-horse",
+      "livy-atilius-sent-home",
+      "livy-consuls-quarrel-at-cannae",
+      "livy-hannibal-thinks-of-gaul",
+      "livy-levy-uncertain",
+      "livy-skirmish-1700",
+      "livy-two-camps-at-geronium",
+      "numidians-raid-the-watering",
+      "paullus-a-match",
+      "romans-ask-instructions",
+      "senate-orders-battle",
+      "skirmish-on-the-march",
+      "two-camps-on-the-aufidus",
+      "varro-alone-elected"
     ]
   }
 }
