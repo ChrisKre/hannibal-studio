@@ -95,4 +95,6 @@ The narration track sits on top of the timeline with words and waveform. Change 
 
 ## How to work on it
 
+Stories for the decided pieces: epic [#296](https://github.com/ChrisKre/hannibal-studio/issues/296) (#297-#311).
+
 Add findings here. When the owner decides a piece, the decision goes into [decisions.md](../decisions.md), and its stories go under the epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) or a new epic, with `ready` only from him.
