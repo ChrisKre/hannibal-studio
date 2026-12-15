@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the insult of the Numidian raid would have made the Romans cross and fight at once had Paulus not held the command that day; on the next day, his turn, Varro displayed the signal for battle without consulting his colleague and led the troops across the river, and Paulus followed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-45",
+      "words": "this cause alone kept back the Romans from crossing the river forthwith, and forming their line, that the chief command was on that day held by Paulus"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "Varro, on the following day, on which it was his turn to hold the command, without consulting his colleague, displayed the signal for battle, and forming his troops, led them across the river"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "Paulus followed, because he could better disapprove of the proceeding, than withhold his assistance"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Livy: Varro gives the signal for battle without asking Paulus",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-paullus-agreed"
+  ],
+  "compared": {
+    "hash": "2a23efd245b6d314b34f8bf5a771ba2d9593dd84369a4c9a88043c500f6290bf"
+  }
+}

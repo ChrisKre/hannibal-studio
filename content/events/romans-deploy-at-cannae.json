@@ -1,0 +1,33 @@
+{
+  "title": "The Romans cross the Aufidus and draw up for battle",
+  "facts": [
+    "livy-varro-without-consulting",
+    "goldsworthy-paullus-agreed",
+    "goldsworthy-red-vexillum",
+    "romans-cross-and-form-one-line",
+    "roman-wings-at-cannae",
+    "maniples-deeper-than-usual",
+    "roman-army-at-cannae",
+    "goldsworthy-roman-cavalry-216",
+    "goldsworthy-why-so-deep",
+    "roman-commanders-at-cannae",
+    "goldsworthy-angled-south-west",
+    "goldsworthy-roman-plan",
+    "aemilius-leaves-ten-thousand"
+  ],
+  "who": [
+    "terentius-varro",
+    "aemilius-paullus",
+    "gnaeus-servilius"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-offers-battle-before-cannae"
+  ]
+}

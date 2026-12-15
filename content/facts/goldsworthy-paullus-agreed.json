@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says Varro chose to fight across the river on the narrower plain north of Cannae, finds Livy's claim that he gave the order without consulting Paullus extremely unlikely and not made by Polybius, and thinks it distinctly probable that Paullus agreed with the decision",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p204"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Did Varro act alone? Goldsworthy thinks Paullus probably agreed",
+  "status": "compared",
+  "disputed_by": [
+    "livy-varro-without-consulting"
+  ],
+  "compared": {
+    "hash": "d1144a508ad3bef4494d53028e352455690a11342bb37ea4e68059e2931dde43"
+  }
+}

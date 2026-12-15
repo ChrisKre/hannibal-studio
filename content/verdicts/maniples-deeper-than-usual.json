@@ -1,0 +1,9 @@
+{
+  "fact": "maniples-deeper-than-usual",
+  "hash": "8e66b146be584b3c4b26f23303b4ef87d071d8d99dbb437429a395c9216de4f4",
+  "verdict": "supported",
+  "reason": "Greek 3.113 [3] has \"πυκνοτέρας ἢ πρόσθεν τὰς σημείας καθιστάνων, καὶ ποιῶν πολλαπλάσιον τὸ βάθος ἐν ταῖς σπείραις τοῦ μετώπου\": the maniples closer than before and their depth many times their front. The subject is Gaius ([1]). Shuckburgh names him Gaius Terentius, and the Greek of this passage says only \"Γάιος\" for the same commander.",
+  "by": "fact-verifier",
+  "date": "2026-12-15",
+  "doubted": true
+}

@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says that on taking over command the next day Terentius moved the army out of both camps as the sun rose, took the men of the larger camp across the river, joined the men of the smaller camp to them in one line, and set the whole line facing south; Livy also has the army cross and add the troops of the lesser camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "as soon as the sun was above the horizon, Gaius Terentius got the army in motion from both the camps"
+    },
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "Those from the larger camp he drew up in order of battle, as soon as he had got them across the river, and bringing up those of the smaller camp he placed them all in the same line, selecting the south as the aspect of the whole"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "τὴν πρὸς μεσημβρίαν"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "Having crossed the river, they add to their forces those which they had in the lesser camp"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "At sunrise the Romans cross the river and form one line facing south",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7826388cdf559c6b57c0ae4b7f6c30b9800b31e9f27e8628b8d0e55951dcf347"
+  }
+}

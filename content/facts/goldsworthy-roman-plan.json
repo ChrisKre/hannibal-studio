@@ -1,0 +1,19 @@
+{
+  "claim": "Goldsworthy reads the Roman plan as simple and based on earlier battles: the strengthened infantry centre was to crush the Carthaginian centre, as the Roman infantry had broken through at the Trebia, while the cavalry wings, with the consuls there to inspire them, only had to protect the infantry's flanks long enough; the ground was of the Romans' choosing, to negate Hannibal's cavalry and rule out an ambush, and the plan might easily have worked",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p205"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p206"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Smash the centre, hold the wings: Rome's plan as Goldsworthy reads it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1bf044dd595daa83b7d3fcda9eca75f0b2b6c0398c938c838e8673802a38fe17"
+  }
+}

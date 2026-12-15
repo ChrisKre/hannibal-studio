@@ -1,0 +1,8 @@
+{
+  "fact": "romans-cross-and-form-one-line",
+  "hash": "8ab29a62daafa70d29c23146a9c106dd0a84ecf11ce219efd2be0301c5644a0d",
+  "verdict": "supported",
+  "reason": "Greek 3.113 [1]-[2]: the day after taking command, at sunrise, Gaius moved the army from both camps. He took the men of the larger camp across the river, joined those of the other camp to them in the same line, and faced them all south. Livy 22.45 [6] has them cross and add the troops of the lesser camp.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

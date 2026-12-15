@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius and Livy say Hannibal then sent his Numidian horse against the water parties of the smaller Roman camp, and they rode right up to its lines; Livy adds that they crossed the river and reached an outpost near the very gates of the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "sent out his Numidian horse to attack the enemy’s water parties from the lesser camp"
+    },
+    {
+      "source": "polybius-shuckburgh-3-112",
+      "words": "These horsemen riding right up to the lines and preventing the watering"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "sends Numidians across the river to attack a watering party of the Romans from the lesser camp"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "they advanced even to an outpost which was before the rampart, and near the very gates of the camp"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Numidian riders chase the Roman water carriers up to the gates",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c96ae66237e56fa26876f81467e76c5374dafe36f026a6fca96145aae39d1f9b"
+  }
+}

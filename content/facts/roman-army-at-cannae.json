@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says the Roman army drawn up at Cannae, with its allies, came to about eighty thousand infantry and a little more than six thousand horse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "which amounted with its allies to eighty thousand infantry and a little more than six thousand horse"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "πεζῶν μὲν εἰς ὀκτὼ μυριάδας, ἱππεῖς δὲ μικρῷ πλείους τῶν ἑξακισχιλίων"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Eighty thousand foot, six thousand horse",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ecbd62c4c817b49565a0f038bd07138838e9d47189a1e365079b46e5c0942138"
+  }
+}

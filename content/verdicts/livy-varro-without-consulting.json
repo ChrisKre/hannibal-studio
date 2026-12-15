@@ -1,0 +1,8 @@
+{
+  "fact": "livy-varro-without-consulting",
+  "hash": "5f3986913bad137f1869f1b9699d869be4c872c4b2a2dd779fec24146ec94bcd",
+  "verdict": "supported",
+  "reason": "Livy 22.45 [4]-[5]: only Paulus holding the command that day kept the Romans from crossing at once. The next day, his turn, Varro, \"without consulting his colleague, displayed the signal for battle\" and led the troops across the river, and Paulus followed.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

@@ -1,8 +1,8 @@
 {
   "event": "consuls-join-the-army",
-  "hash": "373bb33e7d365dcd364fc933f0ab1cb0020b3aa961013cf60962cbbd4a307009",
+  "hash": "120eb855bb9feaeb3129cbdfca0f4528b253129b550c5ea37a7caacea3fb9434",
   "verdict": "supported",
-  "reason": "Livy 22.40 [5]-[7] and Goldsworthy p200-201 describe the consuls joining the army, with Servilius given a command and Hannibal present opposite. Goldsworthy places this in the 216 campaigning season, so the guessed 216 BC fits.",
+  "reason": "Livy 22.40 [5]-[7] has the consuls arrive at the camp, Geminus Servilius given a command and Hannibal glad of their arrival. No place is given, and the date 216 is marked guessed. Goldsworthy p200 sets the events in the 216 campaigning season, so nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-14"
+  "date": "2026-12-15"
 }

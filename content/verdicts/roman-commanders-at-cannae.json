@@ -1,0 +1,8 @@
+{
+  "fact": "roman-commanders-at-cannae",
+  "hash": "03e225e1e4ee56943a8bfa71c975ce05f5e679ddc21fa1343523ccb47ade17e7",
+  "verdict": "supported",
+  "reason": "Polybius 3.114: Aemilius on the right, Gaius Terentius on the left, Marcus Atilius and Gnaeus Servilius, consuls of the previous year, in the centre. Livy 22.45 [7]-[8]: Terentius left, Aemilius right, Geminus Servilius in the centre.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

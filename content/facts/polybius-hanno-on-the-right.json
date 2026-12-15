@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hasdrubal commanded the Carthaginian left, Hanno the right, and Hannibal himself the centre with his brother Mago",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "The left of the Carthaginians was commanded by Hasdrubal, the right by Hanno, the centre by Hannibal in person, attended by his brother Mago"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius names Hanno for the Carthaginian right wing",
+  "status": "compared",
+  "disputed_by": [
+    "livy-maharbal-on-the-right"
+  ],
+  "compared": {
+    "hash": "9c1389b895613ebac4e7b080bd844da5e9ec12c05795fc389fb8c26485ef2f90"
+  }
+}

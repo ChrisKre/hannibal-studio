@@ -1,0 +1,8 @@
+{
+  "fact": "livy-maharbal-on-the-right",
+  "hash": "8e0992f782547ee4870c4619bab394651884a55fa286511804c12b633b229f49",
+  "verdict": "supported",
+  "reason": "Livy 22.46 [7]: \"on the left Hasdrubal, on the right Maharbal: Hannibal himself, with his brother Mago, commanded the centre\". [3] puts the Numidian cavalry on the right wing, which supports the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-15"
+}

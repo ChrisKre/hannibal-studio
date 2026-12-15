@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says Terentius placed the infantry maniples closer together than usual and made each one many times deeper than its front (Shuckburgh: several times)",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "placing the maniples, however, closer together than usual, and making the depth of each maniple several times greater than its front"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "πυκνοτέρας ἢ πρόσθεν τὰς σημείας καθιστάνων"
+    },
+    {
+      "source": "polybius-greek-3-113",
+      "words": "πολλαπλάσιον τὸ βάθος ἐν ταῖς σπείραις τοῦ μετώπου"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The Roman maniples stand closer than usual, many times deeper than wide",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f2c2fecbc3aa3eca592c8f9dc59772999ce8f9702ddc4063c9a67992db0c77ff"
+  }
+}

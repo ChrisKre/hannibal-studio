@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy say Aemilius commanded the Roman right, Terentius the left and Servilius the centre; Polybius puts Marcus Atilius, consul of the year before, in the centre with Servilius",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "Aemilius commanded on the Roman right, Gaius Terentius on the left, Marcus Atilius and Gnaeus Servilius, the Consuls of the previous year, on the centre"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "The consuls commanded the wings; Terentius the left, Aemilius the right"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "To Geminus Servilius was committed the charge of maintaining the battle in the centre"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two consuls on the wings, last year's consul in the middle",
+  "status": "compared",
+  "disputed_by": [
+    "livy-atilius-sent-home"
+  ],
+  "compared": {
+    "hash": "6a403c7be8e22835c637f84c31f2ddc3f7bd8297ec958230f4a281faa79d7103"
+  }
+}

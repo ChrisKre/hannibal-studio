@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy dates Hannibal's order to his army to prepare for battle to 31 July and its deployment on the open plain to 1 August, Paullus' day of command, on which Paullus only put strong covering forces in front of both Roman camps",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy's calendar: 31 July blades are sharpened, 1 August Hannibal offers battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e8bdeaae92876dfb2fda605f8962b3bb0ba27ae7b479f0a1a5badb5bb72ed6d7"
+  }
+}

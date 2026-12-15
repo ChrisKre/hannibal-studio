@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius and Livy say the Romans put their own cavalry on the right wing beside the river, the allied cavalry on the left wing, and the light troops in front of the whole line",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "The Roman horse he stationed on the right wing along the river"
+    },
+    {
+      "source": "polybius-shuckburgh-3-113",
+      "words": "The cavalry of the allies he stationed on the left wing, and the light-armed troops he placed slightly in advance of the whole army"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "place the Roman cavalry in the right wing, which was next the river"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "at the extremity of the left wing the allied cavalry"
+    },
+    {
+      "source": "livy-spillan-22-45",
+      "words": "The darters, and the rest of the light-armed auxiliaries, formed the van"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The Roman horse holds the river flank, the allied horse the other",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "119dfe4d7cfafc61dd1beba1aa7399b5fced8bc7f3d9bfb7c4a7f1a608629d85"
+  }
+}

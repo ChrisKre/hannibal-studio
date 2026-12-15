@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says that by then Hannibal had crossed the river from Cannae and camped on the same side as the larger Roman camp, and that the most likely place for his camp is the high ground where the modern village of San Ferdinando di Puglia now lies",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p203"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal's camp may lie under a modern village, Goldsworthy thinks",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b5a1c369f9a1392f390d012ba8e85cfc60bc275cf2e44a4809a682b21f3b050b"
+  }
+}
