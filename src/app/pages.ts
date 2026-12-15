@@ -27,7 +27,7 @@ import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
-import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
+import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath as catalogueFile, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
 import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
@@ -167,7 +167,7 @@ export interface PagesData {
   /** The element catalogue with where each is used and its canvas pictures (#183). */
   elements: ElementView[];
   /** The sound catalogue (#323) with each sound's licence, release and the player's file beside the page. */
-  sounds: SoundView[];
+  sounds: CatalogueSoundView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
   feedback: readonly Box[];
   /** The showrunner's series plan (#232), as the Series tab and each episode's part of it show it (#233); null without one. */
@@ -483,7 +483,7 @@ export function elementsOf(root: string): ElementView[] {
 }
 
 /** A sound of the catalogue as the Sounds page shows it (#323). */
-export interface SoundView extends Sound {
+export interface CatalogueSoundView extends Sound {
   licence_name?: string;
   licence_url?: string;
   /** The file the page's player plays, beside the page: an MP3 every phone plays, made from the catalogued file. */
@@ -493,11 +493,11 @@ export interface SoundView extends Sound {
 /** Where a sound is published beside the page, by its version. */
 export const soundAudioPath = (id: string, version: number) => `sounds/${id}/v${version}.mp3`;
 
-export function soundsOf(root: string): SoundView[] {
+export function soundsOf(root: string): CatalogueSoundView[] {
   const releases = readSoundReleases(root);
   return readSounds(root).map((s) => {
     const l = s.licence ? LICENCES[s.licence] : undefined;
-    const path = soundPath(root, s);
+    const path = catalogueFile(root, s);
     return {
       ...s,
       ...(l ? { licence_name: l.name, ...(l.url ? { licence_url: l.url } : {}) } : s.licence ? { licence_name: s.licence } : {}),
@@ -588,10 +588,10 @@ export function writePages(root: string, args: string[]): number {
     }
   if (canvases) console.log(`${canvases} element canvas pictures → ${dir}/stills/elements`);
   // The sounds (#323): each catalogued file as an MP3 beside the page, so the phone can play it.
-  let sounds = 0;
+  let catalogued = 0;
   for (const x of data.sounds) {
     if (!x.audio) continue;
-    const src = soundPath(root, x)!;
+    const src = catalogueFile(root, x)!;
     mkdirSync(dirname(join(dir, x.audio)), { recursive: true });
     const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vn", "-c:a", "libmp3lame", "-b:a", "192k", join(dir, x.audio)], { encoding: "utf8" });
     if (r.status !== 0) {
@@ -599,11 +599,11 @@ export function writePages(root: string, args: string[]): number {
       delete x.audio;
       continue;
     }
-    sounds++;
+    catalogued++;
   }
-  if (sounds) {
+  if (catalogued) {
     writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
-    console.log(`${sounds} sounds → ${dir}/sounds`);
+    console.log(`${catalogued} catalogued sounds → ${dir}/sounds`);
   }
   console.log(`${data.episodes.length} episodes, ${Object.keys(data.facts).length} facts, ${Object.keys(data.events).length} events → ${dir}`);
   console.log(`Publish index.html and data/pages.json to the "Episode pages" artifact (docs/routines.md).`);
