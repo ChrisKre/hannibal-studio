@@ -9,6 +9,7 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | **The agent makes the whole scene first, the owner adjusts** (owner, 15 Dec, Studio app thread, on [studio-vision](design/studio-vision.md)). Scenes are written mainly as intentions (what happens), and the agent may also place elements, set keys and animate directly. The owner's adjustments are keyframe overrides and are locked | The owner's 8 hours a week go to judging and correcting, not to building |
 | **Rival theories may appear in the film as alternatives** when they make the story more interesting, always said as theories ("some think…") | The channel's promise: a guess is openly marked; a dispute can be part of the story |
 | **Cannae is the benchmark film for the battle kit, and campaign-map sequences get the same treatment**: marches, fleets, realms and campaign moves as recipes with slots for facts, like the battle manoeuvres ([campaign-map-storytelling](design/campaign-map-storytelling.md)) | Most minutes of the series are on the campaign map, not on battlefields |
+| **Pins and takes are reviewed first on the Episode pages**, on the phone and the desktop, where the owner already comments; the editor on his PC follows | He reviews from the phone; the pages already save his comments |
 
 ## 8 December 2026: how armies fight on screen
 
