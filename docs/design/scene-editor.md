@@ -104,6 +104,8 @@ Proposed stories, all for the owner. Slices go in order; each slice is usable on
 
 A globe like Google Earth; an After Effects plugin or export; a second project format; editing facts or scripts in the editor (those stay with Research and Script, through their files and checks); the final cut, which stays in DaVinci.
 
+The big picture these stories fit into: [studio-vision](studio-vision.md) (open).
+
 ## How to work on it
 
 Add findings here. When the owner decides, the decision goes into [decisions.md](../decisions.md) and the stories become GitHub issues with the `lane:studio-app` (or `lane:map`) label, `ready` only from him.
