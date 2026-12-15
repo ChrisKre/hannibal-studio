@@ -43,11 +43,12 @@ Each layer points only downwards. A fact knows nothing of cameras, so it can ser
 
 | It should do | Leave to other software |
 |---|---|
-| Research notes, facts and scripts | Recording the voice, music and sound |
+| Research notes, facts and scripts | Composing music and recording sounds (they come licensed, from catalogues) |
 | Map shots: pans, zooms, routes, moving armies, captions | Filmed footage, and the finish: final colour, grain, glow, transitions |
 | Camera moves over a map or battlefield, later with tilt in 3D | Preparing pictures |
 | Moods that tell the story: light, weather, focus, darkness | |
-| Staged battles, later simulated ones | Final cutting of the whole video |
+| Staged battles, later simulated ones | A cut by hand, if one is ever wanted (DaVinci, optional) |
+| The finished film: the studio's voice, sound and music placed and mixed, intro, end, subtitles (decided 15 Dec, [finished-film](design/finished-film.md)) | |
 | Export of finished shots, also with a transparent background, subtitles, and a rough cut in script order | |
 
 So it can take the place of After Effects with a map plug-in for this kind of video. It is not a general replacement for After Effects, nor a video editor.
