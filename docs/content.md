@@ -355,6 +355,25 @@ One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/h
 
 **What it holds:** claims, ids, statuses and the episode's own words. Never a passage's text or the words a fact quotes, so a private book's words never reach the page. **What the owner writes there** (comments on a part, beat, fact, the episode or the series; ticks; a request for `locked` or `published`) stays in the page's store until the Read run turns it into issues; a tick is a note, not a signature, and a request changes no status. The visual brief and stills are not shown yet: they come with #113 and the episode's scene. The page moves into the studio app once the editor exists (#34).
 
+## Packaging: titles, thumbnails and the sources page
+
+Built in [#335](https://github.com/ChrisKre/hannibal-studio/issues/335) ([finished film](design/finished-film.md)). An episode file may hold `packaging`: what a viewer sees before and beside the film.
+
+```json
+"packaging": {
+  "titles": [{ "id": "a", "text": "37 Elefanten, ein Fluss voller Feinde", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "thumbnails": [{ "id": "a", "scene": "rhone-uebergang-nah", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "picked": { "title": "a", "thumbnail": "b" },
+  "sources_url": "https://…"
+}
+```
+
+- **Three of each** for the owner to pick from (a warning otherwise). The agent writes the options; `picked` records the owner's pick when he says it.
+- **A title and a thumbnail's words are claims.** Each names its `facts`, or sets `without_fact` to `question` or `label`, like a beat. A disputed fact is a warning: a title cannot say that the sources disagree. A title over 100 characters is an error (YouTube's limit), over 60 a warning (what search shows). A thumbnail with more than four words is a warning.
+- **A thumbnail** is the scene's still at `at` seconds in the film's look (`light` optional), cropped around `focus` (fractions of the picture) by `zoom` (1 to 4), with `words` in gold Cinzel and an optional smaller `line`. 1280×720, drawn in headless Chrome like every still.
+- **`npm run package -- EPISODE OUT`** writes the options sheet `index.html` with `thumbnails/ID.png` (big and at phone size), the sources page `quellen/index.html` and `beschreibung-quellen.txt`, the line the description draft (#327) carries (`sourcesLine` in `src/app/packaging.ts`). `--no-thumbnails` skips Chrome. It refuses while the packaging fails the check.
+- **The sources page** is public and German: each beat's sentences as spoken, then the facts they rest on, each with its citations. A **free text** is cited with author, passage and translator, linked to its edition, and the fact's supporting words are quoted. **The owner's books** are cited by author, title, year and page, never quoted: the fact's claim stands as the channel's paraphrase, and where the library is visible a claim that copies ten or more words of its page is left out and named. Beats without facts are marked (`guess` as Vermutung, question, transition, label), a disputed fact and a beat that says the sources disagree are marked. The page carries an **ENTWURF** banner while the fact-checker's review is missing or lapsed, a sentence is not fully supported, a fact is unverified, or the owner's books could not be compared with their pages. `sources_url` is set once the owner has chosen where the page lives.
+
 ## Scenes: `content/scenes/ID.json`
 
 What is seen, second by second, for one script on one stage. `src/scene/model.ts` turns it into a moment: `momentOf(scene, second)` gives everything a frame needs (camera, route drawn so far, moods, marks, flashes, snow, texts, arrows), from the file and the second alone. `npm run scene -- times ID` prints the beats and their times; `npm run preview` shows it; `npm run scene -- stills ID [SECONDS…]` draws stills in headless Chrome (GPU off) into `renders/scenes/ID/`; They are in the painted look ([map](map.md#the-painted-look)), named `ID-painted-…png`; `--look fresco` draws the old look, named `ID-…png`.
