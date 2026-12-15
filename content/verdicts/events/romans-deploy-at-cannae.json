@@ -1,8 +1,8 @@
 {
   "event": "romans-deploy-at-cannae",
-  "hash": "7d4a20e2986bad831351e147eccb2ab7e5cbc2409389823ea199af092638a16a",
+  "hash": "82cff7c3999d4fa82ef9c358f236f2f7389897f3ee26335e9bd7d61267f9b9f6",
   "verdict": "supported",
-  "reason": "Polybius 3.113-114, Livy 22.45 and Goldsworthy p204-206 tell the crossing and deployment under Varro, Paullus and Servilius. No place is given, and the guessed 216 is contradicted by nothing.",
+  "reason": "Livy 22.45.5-8 has Varro lead the troops 'across the river', Paulus follow, and 'Geminus Servilius' take the centre, and Polybius 3.113.1-2 has the army cross the river and form one line. The year 216 is only marked guessed, and Goldsworthy p198 (August 216) and p204 (2 August) agree with it. No passage names the river 'Aufidus', so that word in the title is the studio's label; the event sets no place or time of day.",
   "by": "fact-verifier",
   "date": "2026-12-15"
 }

@@ -9,7 +9,9 @@
   "when": "216 BC",
   "hook": "Were the Libyans out of sight? Goldsworthy thinks probably",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "punic-line-at-cannae"
+  ],
   "compared": {
     "hash": "a631daaf9c475c3a57cc2f0da2efb2141dc3b3fa4482e9d10a0bffcc75b06b62"
   }

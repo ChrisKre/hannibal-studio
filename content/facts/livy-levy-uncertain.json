@@ -1,5 +1,5 @@
 {
-  "claim": "Livy says his authors differ so much on how many troops were added in 216 that he scarcely dares assert anything: some say ten thousand new soldiers were raised, others four new legions, so that there were eight",
+  "claim": "Livy says his authors differ so much on how many infantry and cavalry were added to the armies that he scarcely dares assert anything: some say ten thousand new soldiers were raised, others four new legions, so that there were eight",
   "kind": "disagreement",
   "sources": [
     {
@@ -16,13 +16,13 @@
     }
   ],
   "when": "216 BC",
-  "hook": "Even Livy did not know how big Rome's army at Cannae was",
+  "hook": "Livy's own authors disagreed so much on Rome's new troops that he barely dared give a number",
   "status": "compared",
   "disputed_by": [
     "eight-legions",
     "goldsworthy-eight-legions-trusted"
   ],
   "compared": {
-    "hash": "0d263ec203ce08e3f539abbce5c9d5057570b45fb6d0b56bc8d124f70066f5b6"
+    "hash": "a3923333194cf2e8c2e9b2465f431578d9f0abd6a3ff4188f53a8134cc4439d9"
   }
 }

@@ -22,7 +22,9 @@
   "when": "216 BC",
   "hook": "Africans at both ends, Gauls and Spaniards in the middle",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "goldsworthy-libyans-hidden"
+  ],
   "compared": {
     "hash": "f9ce64dca23d398afb57410f33fce83bbf9eeafafac12dff128766c39e070acf"
   }
