@@ -1,0 +1,326 @@
+/**
+ * The editor's scene view (`npm run studio`, then a scene): grown out of the preview page (src/web/preview.ts), which
+ * stays the read-only page. The stage with pan and zoom, play, the time slider, the beats, stills drawn by headless
+ * Chrome; and the session (#248): undo, redo, discard and keep, every change through the server's journal.
+ *
+ * The page keeps state for the controls only (the second, the free camera). Every picture is drawFrame of the scene's
+ * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
+ */
+import { momentOf, type Scene, type Script, type View } from "../scene/model.ts";
+import { type Assets, drawFrame } from "./frame.ts";
+import { UNITS } from "./ground.ts";
+import { loadScene, lookOf } from "./scene-load.ts";
+
+const CSS = `
+body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
+#left{flex:1;display:flex;flex-direction:column;min-width:0}
+#stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;position:relative}
+canvas{background:#4a2a1d;cursor:grab;max-width:100%;max-height:100%}
+canvas.dragging{cursor:grabbing}
+#bar{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#2a1d15;border-top:1px solid #4a3426}
+#bar input[type=range]{flex:1}
+button{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:4px 10px;font:inherit;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button.on{background:#8a5a2b}
+button.warn{background:#6b2f22;border-color:#a0503a}
+#time{font-variant-numeric:tabular-nums;min-width:120px}
+#status{padding:4px 12px;font-size:12px;color:#b8a789;background:#22180f;min-height:18px}
+#side{width:390px;overflow:auto;background:#24190f;border-left:1px solid #4a3426;padding:10px 14px}
+h1{font-size:16px;margin:4px 0 10px 70px}
+.beat{padding:8px;margin:0 0 8px;border:1px solid #3b2a1e;border-radius:4px;cursor:pointer}
+.beat.now{border-color:#c88a3c;background:#33241a}
+.beat .h{display:flex;justify-content:space-between;color:#c8a878;font-size:12px}
+.beat .text{margin:4px 0}
+.beat .see{font-size:12px;color:#a8977a;font-family:system-ui,sans-serif}
+.beat .facts{font-size:11px;color:#8f7f66;font-family:system-ui,sans-serif;margin-top:3px}
+#session{font:12px/1.5 system-ui,sans-serif;border:1px solid #4a3426;border-radius:4px;padding:8px;margin:0 0 12px;background:#2a1d15}
+#session .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+#session .ask{margin-top:6px;padding:6px;border:1px solid #a0503a;border-radius:3px;background:#3a1f17}
+#session .done{margin-top:6px;color:#c8e0a0}
+#session ol{margin:4px 0 0 18px;padding:0;color:#b8a789}
+`;
+
+const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: (Node | string)[]) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  e.append(...kids);
+  return e;
+};
+
+/** The session as the server tells it (src/studio/serve.ts `sessionState`). */
+export interface Session {
+  open: boolean;
+  started: string | null;
+  steps: number;
+  batches: number;
+  redo: number;
+  scenes: string[];
+  outside: string[];
+  last: { who: string; op: string; target: string | null; scene: string; note: string | null }[];
+}
+
+/** Asks the server for a session action; a refusal comes back as `refused` with the session as it stands. */
+export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
+  const r = await fetch(path, payload === undefined ? { method: "POST" } : { method: "POST", body: JSON.stringify(payload) });
+  const text = await r.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error(`${path}: ${r.status} ${text}`);
+  }
+}
+
+const clock = (iso: string | null) => (iso ? new Date(iso).toLocaleString("de-DE", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" }) : "");
+
+export async function main(): Promise<void> {
+  const query = new URLSearchParams(location.search);
+  const name = query.get("scene")!;
+  const look = lookOf(query);
+  document.head.append(el("style", {}, CSS));
+  document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
+  let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look);
+  document.body.textContent = "";
+
+  const canvas = el("canvas");
+  const slider = el("input", { type: "range", min: "0", max: String(scene.seconds), step: "0.01", value: "0" }) as HTMLInputElement;
+  const time = el("span", { id: "time" });
+  const play = el("button", {}, "▶ Abspielen");
+  const undo = el("button", { title: "Den letzten Schritt zurücknehmen (Strg+Z)" }, "↶");
+  const redo = el("button", { title: "Den zurückgenommenen Schritt wieder anwenden (Strg+Umschalt+Z)" }, "↷");
+  const free = el("button", { title: "Karte selbst verschieben (ziehen) und zoomen (Mausrad)" }, "Kamera: frei");
+  const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
+  const status = el("div", { id: "status" });
+  const title = el("h1", {}, scene.file.title);
+  const beatList = el("div", {});
+  const sessionBox = el("div", { id: "session" });
+  let beats: HTMLElement[] = [];
+  const buildBeats = () => {
+    beats = scene.beats.map((b, i) => {
+      const facts = script.beats[i]?.facts ?? [];
+      const d = el(
+        "div",
+        { class: "beat" },
+        el("div", { class: "h" }, el("span", {}, `${i + 1}. ${b.id}`), el("span", {}, `${b.start.toFixed(1)}–${b.end.toFixed(1)} s · ${b.words} Wörter`)),
+        el("div", { class: "text" }, b.text),
+        el("div", { class: "see" }, b.see),
+        el("div", { class: "facts" }, facts.length ? `Fakten: ${facts.join(", ")}` : `ohne Fakt: ${script.beats[i]?.without_fact ?? "?"}`),
+      );
+      d.addEventListener("click", () => setTime(b.start + 0.01));
+      return d;
+    });
+    beatList.replaceChildren(...beats);
+  };
+  buildBeats();
+  document.body.append(
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), status),
+    el("div", { id: "side" }, title, sessionBox, beatList),
+  );
+
+  const ctx = canvas.getContext("2d")!;
+  let t = 0;
+  // The free camera starts on the whole stage, for exploring.
+  const box = assets.stage.box;
+  let view: View | null = { x: (box.west + box.east) / 2, y: (box.south + box.north) / 2, mpu: (box.east - box.west) / 1280 };
+  let pending = false;
+
+  const size = () => {
+    const host = canvas.parentElement!.getBoundingClientRect();
+    const w = Math.max(320, Math.floor(Math.min(host.width, (host.height * 16) / 9)));
+    const h = Math.round((w * 9) / 16);
+    const dpr = window.devicePixelRatio || 1;
+    [canvas.width, canvas.height] = [Math.round(w * dpr), Math.round(h * dpr)];
+    canvas.style.width = `${w}px`;
+    canvas.style.height = `${h}px`;
+  };
+  const render = () => {
+    pending = false;
+    const m = momentOf(scene, t);
+    const scale = Math.min(canvas.width, canvas.height) / UNITS;
+    drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
+    time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
+    beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
+    const v = view ?? m.view;
+    status.textContent = `${view ? "Kamera frei (ziehen, Mausrad; Knopf schaltet zur Szenen-Kamera)" : "Szenen-Kamera"} · Bildbreite ${((v.mpu * 1280) / 1000).toFixed(1)} km · Mitte ${(v.x / 1000).toFixed(1)} / ${(v.y / 1000).toFixed(1)} km`;
+  };
+  const redraw = () => {
+    if (!pending) {
+      pending = true;
+      requestAnimationFrame(render);
+    }
+  };
+  const setTime = (s: number) => {
+    t = Math.min(scene.seconds, Math.max(0, s));
+    slider.value = String(t);
+    redraw();
+  };
+  const setFree = (on: boolean) => {
+    view = on ? { ...(view ?? momentOf(scene, t).view) } : null;
+    free.textContent = on ? "Kamera: frei" : "Kamera: Szene";
+    free.classList.toggle("on", on);
+    redraw();
+  };
+
+  /** Loads the scene again from its file, keeping the second and the camera: what the page shows is what is on disk. */
+  const reload = async () => {
+    ({ scene, assets, script } = await loadScene(name, look));
+    slider.max = String(scene.seconds);
+    title.textContent = scene.file.title;
+    buildBeats();
+    setTime(t);
+  };
+
+  // ---- The session (#248) -----------------------------------------------------------------------------------------
+  let session: Session | null = null;
+  let message: HTMLElement | null = null;
+  const showSession = () => {
+    const s = session!;
+    undo.toggleAttribute("disabled", !s.batches);
+    redo.toggleAttribute("disabled", !s.redo);
+    const kids: (Node | string)[] = [];
+    if (!s.open) kids.push(el("div", {}, "Keine offene Sitzung. Jede Änderung beginnt eine; Verwerfen setzt alles zurück, Behalten macht einen Branch und einen Pull Request."));
+    else {
+      kids.push(el("div", {}, el("b", {}, "Sitzung "), `seit ${clock(s.started)} · ${s.batches} ${s.batches === 1 ? "Änderung" : "Änderungen"}${s.redo ? ` · ${s.redo} zurückgenommen` : ""} · ${s.scenes.join(", ")}`));
+      if (s.last.length) kids.push(el("ol", { start: String(Math.max(1, s.steps - s.last.length + 1)) }, ...s.last.map((e) => el("li", {}, `${e.op}${e.target ? ` ${e.target}` : ""}${e.scene !== name ? ` (${e.scene})` : ""}${e.note ? `: ${e.note}` : ""}`))));
+      if (s.outside.length) kids.push(el("div", { class: "ask" }, `Von außen geändert, seit die Sitzung sie schrieb: ${s.outside.join(", ")}.`));
+      const discard = el("button", { class: "warn", title: "Jede berührte Szene so zurückschreiben, wie sie zu Beginn war" }, "Sitzung verwerfen");
+      const keepIt = el("button", { title: "Die Änderungen auf einem Branch edit/SZENE-DATUM festhalten und einen Pull Request öffnen" }, "Behalten …");
+      discard.addEventListener("click", () => ask(`${s.scenes.join(", ")} so zurückschreiben, wie ${s.scenes.length === 1 ? "sie" : "sie alle"} zu Beginn der Sitzung ${s.scenes.length === 1 ? "war" : "waren"}?`, "Ja, verwerfen", () => act("/session/discard")));
+      keepIt.addEventListener("click", () => ask(`${s.batches} ${s.batches === 1 ? "Änderung" : "Änderungen"} an ${s.scenes.join(", ")} auf einem Branch festhalten und einen Pull Request öffnen?`, "Ja, behalten", () => act("/session/keep")));
+      kids.push(el("div", { class: "row" }, discard, keepIt));
+    }
+    if (message) kids.push(message);
+    sessionBox.replaceChildren(...kids);
+  };
+  const ask = (question: string, yes: string, then: () => void) => {
+    const ok = el("button", { class: "warn" }, yes);
+    const no = el("button", {}, "Abbrechen");
+    message = el("div", { class: "ask" }, el("div", {}, question), el("div", { class: "row" }, ok, no));
+    ok.addEventListener("click", () => ((message = null), then()));
+    no.addEventListener("click", () => ((message = null), showSession()));
+    showSession();
+  };
+  /** One session action; the scene is loaded again when the action wrote its file. */
+  const act = async (path: string, payload?: unknown) => {
+    const r = await sessionCall(path, payload);
+    session = r.session;
+    message = null;
+    if (r.refused) {
+      if (path === "/session/discard" && session.outside.length) {
+        ask(`${r.refused}. Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
+        return r;
+      }
+      message = el("div", { class: "ask" }, r.refused);
+    } else if (r.kept) {
+      const k = r.kept;
+      message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. `, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
+    }
+    showSession();
+    if (r.scenes?.includes(name)) await reload();
+    return r;
+  };
+  session = (await (await fetch("/session")).json()) as Session;
+  if (session.open && session.started) {
+    // A session left open (by a crash, or a closed window): resume it, or discard it.
+    const resume = el("button", {}, "Weitermachen");
+    const drop = el("button", { class: "warn" }, "Verwerfen");
+    message = el("div", { class: "ask", id: "resume" }, el("div", {}, `Eine Sitzung von ${clock(session.started)} ist noch offen (${session.batches} ${session.batches === 1 ? "Änderung" : "Änderungen"} an ${session.scenes.join(", ")}).`), el("div", { class: "row" }, resume, drop));
+    resume.addEventListener("click", () => ((message = null), showSession()));
+    drop.addEventListener("click", () => act("/session/discard"));
+  }
+  showSession();
+  undo.addEventListener("click", () => act("/session/undo"));
+  redo.addEventListener("click", () => act("/session/redo"));
+  /** For the editor's tools (#249 on) and tests: one change as one batch of operations by the owner. */
+  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene };
+
+  slider.addEventListener("input", () => setTime(Number(slider.value)));
+  free.addEventListener("click", () => setFree(!view));
+  let playing = false;
+  let last = 0;
+  const tick = (now: number) => {
+    if (!playing) return;
+    setTime(t + (now - last) / 1000);
+    last = now;
+    if (t >= scene.seconds) stop();
+    else requestAnimationFrame(tick);
+  };
+  const stop = () => {
+    playing = false;
+    play.textContent = "▶ Abspielen";
+  };
+  play.addEventListener("click", () => {
+    if (playing) return stop();
+    if (t >= scene.seconds) setTime(0);
+    playing = true;
+    play.textContent = "❚❚ Pause";
+    last = performance.now();
+    requestAnimationFrame(tick);
+  });
+  addEventListener("keydown", (e) => {
+    if ((e.target as HTMLElement).tagName === "INPUT" && (e.target as HTMLInputElement).type !== "range") return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
+      e.preventDefault();
+      (e.shiftKey ? redo : undo).click();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") {
+      e.preventDefault();
+      redo.click();
+    } else if (e.key === " ") {
+      e.preventDefault();
+      play.click();
+    } else if (e.key === "ArrowRight") setTime(t + (e.shiftKey ? 1 : 0.1));
+    else if (e.key === "ArrowLeft") setTime(t - (e.shiftKey ? 1 : 0.1));
+  });
+
+  // Pan and zoom: any touch of the map frees the camera.
+  let drag: { x: number; y: number } | null = null;
+  canvas.addEventListener("pointerdown", (e) => {
+    if (!view) setFree(true);
+    drag = { x: e.clientX, y: e.clientY };
+    canvas.setPointerCapture(e.pointerId);
+    canvas.classList.add("dragging");
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!drag || !view) return;
+    const unit = canvas.clientHeight / UNITS;
+    view.x -= ((e.clientX - drag.x) / unit) * view.mpu;
+    view.y += ((e.clientY - drag.y) / unit) * view.mpu;
+    drag = { x: e.clientX, y: e.clientY };
+    redraw();
+  });
+  canvas.addEventListener("pointerup", () => {
+    drag = null;
+    canvas.classList.remove("dragging");
+  });
+  canvas.addEventListener(
+    "wheel",
+    (e) => {
+      e.preventDefault();
+      if (!view) setFree(true);
+      const v = view!;
+      const r = canvas.getBoundingClientRect();
+      const unit = r.height / UNITS;
+      // Keep the point under the pointer where it is.
+      const [ux, uy] = [(e.clientX - r.left - r.width / 2) / unit, (e.clientY - r.top - r.height / 2) / unit];
+      const [gx, gy] = [v.x + ux * v.mpu, v.y - uy * v.mpu];
+      v.mpu = Math.min(120, Math.max(3, v.mpu * Math.exp(e.deltaY * 0.0015)));
+      [v.x, v.y] = [gx - ux * v.mpu, gy + uy * v.mpu];
+      redraw();
+    },
+    { passive: false },
+  );
+
+  still.addEventListener("click", async () => {
+    status.textContent = `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`;
+    const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+    const body = r.ok ? ((await r.json()) as { written: string[] }) : null;
+    status.textContent = body ? `Gespeichert: ${body.written.join(", ")} (Szenen-Kamera, 1920 × 1080)` : `Fehler: ${await r.text()}`;
+  });
+
+  addEventListener("resize", () => {
+    size();
+    redraw();
+  });
+  size();
+  setFree(true);
+  document.body.dataset.ready = "1";
+}

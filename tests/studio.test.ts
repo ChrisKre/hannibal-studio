@@ -3,7 +3,7 @@
  * the stills of `npm run scene -- stills`, byte for byte. Invented content in temporary folders, on free ports.
  */
 import assert from "node:assert/strict";
-import { execFile } from "node:child_process";
+import { execFile, spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -150,7 +150,7 @@ test("Studio: a still taken in the editor is the still of `scene -- stills` for 
   assert.equal(sha(join(dir, "cli", "s-painted-2s600.png")), sha(join(dir, file!)));
 });
 
-test("Studio: in Chrome the list shows the scenes and a scene shows its beats, slider and play", { skip: !hasChrome() && "Chrome not found" }, async () => {
+test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slider, play and an open session to resume", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = inventedProject();
   const { server, url } = await startStudio(dir, { look: {} });
   servers.push(server);
@@ -167,8 +167,153 @@ test("Studio: in Chrome the list shows the scenes and a scene shows its beats, s
   assert.match(list, /stage other is not built/);
   const scene = await child(`${url}?scene=s`);
   assert.match(scene, /id="back"/);
+  assert.match(scene, /Keine offene Sitzung/);
+  // A session left open is offered back on the next visit.
+  await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "set", scene: "s", target: "texts/0", field: "text", value: "Tag 10" }] }) });
+  const again = await child(`${url}?scene=s`);
+  assert.match(again, /id="resume"/);
+  assert.match(again, /1 Änderung an s/);
+  assert.match(again, /Sitzung verwerfen/);
   assert.match(scene, /1\. eins/);
   assert.match(scene, /2\. zwei/);
   assert.match(scene, /type="range"/);
   assert.match(scene, /Abspielen/);
+});
+
+// ---- Sessions (#248) -------------------------------------------------------------------------------------------------
+
+const post = async (url: string, path: string, payload?: unknown) => {
+  const r = await fetch(`${url}${path}`, { method: "POST", ...(payload === undefined ? {} : { body: JSON.stringify(payload) }) });
+  return { status: r.status, ...((await r.json()) as { session: { open: boolean; batches: number; redo: number; scenes: string[]; outside: string[] }; refused?: string; scenes?: string[]; kept?: { branch: string; pushed: boolean; url: string | null; problems: string[] } }) };
+};
+const rename = (to: string) => ({ ops: [{ op: "set", scene: "s", target: "texts/0", field: "text", value: to }] });
+const textOf = (dir: string) => (JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile).texts![0]!.text;
+
+test("Session: each change is a step that undo and redo walk, writing the file at once; discard puts every file back", async () => {
+  const dir = inventedProject();
+  const original = sha(join(dir, "content", "scenes", "s.json"));
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const none = (await (await fetch(`${url}session`)).json()) as { open: boolean };
+  assert.equal(none.open, false);
+  assert.equal((await post(url, "session/apply", rename("Tag 10"))).session.batches, 1);
+  assert.equal(textOf(dir), "Tag 10");
+  const two = await post(url, "session/apply", { ...rename("Tag 11"), note: "the owner's word" });
+  assert.deepEqual([two.session.open, two.session.batches, two.session.scenes, two.scenes], [true, 2, ["s"], ["s"]]);
+  assert.equal(textOf(dir), "Tag 11");
+  assert.equal((await post(url, "session/undo")).session.redo, 1);
+  assert.equal(textOf(dir), "Tag 10");
+  await post(url, "session/redo");
+  assert.equal(textOf(dir), "Tag 11");
+  // A refused operation changes nothing and says why.
+  const refused = await post(url, "session/apply", { ops: [{ op: "set", scene: "s", target: "texts/9", field: "text", value: "x" }] });
+  assert.equal(refused.status, 409);
+  assert.match(refused.refused ?? "", /texts\/9/);
+  assert.equal(refused.session.batches, 2);
+  assert.equal((await post(url, "session/apply", "{ not json" as unknown as object)).status, 409);
+  const gone = await post(url, "session/discard");
+  assert.deepEqual([gone.session.open, gone.scenes], [false, ["s"]]);
+  assert.equal(sha(join(dir, "content", "scenes", "s.json")), original);
+});
+
+test("Session: a file changed from outside is shown, and discard asks before it overwrites it", async () => {
+  const dir = inventedProject();
+  const original = sha(join(dir, "content", "scenes", "s.json"));
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  await post(url, "session/apply", rename("Tag 10"));
+  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify({ ...sceneFile, title: "Von außen" }));
+  const state = (await (await fetch(`${url}session`)).json()) as { outside: string[] };
+  assert.deepEqual(state.outside, ["s"]);
+  assert.equal((await post(url, "session/undo")).status, 409, "undo would overwrite a change from outside");
+  const asked = await post(url, "session/discard");
+  assert.equal(asked.status, 409);
+  assert.match(asked.refused ?? "", /changed outside the session: s/);
+  assert.equal((await post(url, "session/discard?force=1")).status, 200);
+  assert.equal(sha(join(dir, "content", "scenes", "s.json")), original);
+});
+
+const git = (dir: string, ...args: string[]) => {
+  const r = spawnSync("git", args, { cwd: dir, encoding: "utf8" });
+  assert.equal(r.status, 0, `git ${args.join(" ")}: ${r.stderr}`);
+  return r.stdout.trim();
+};
+function inventedRepo(): string {
+  const dir = inventedProject();
+  writeFileSync(join(dir, ".gitignore"), "src\n.studio/\ndata/cache/\nrenders/\n");
+  git(dir, "init", "-q", "-b", "main");
+  for (const [k, v] of [["user.name", "Test"], ["user.email", "test@example.invalid"], ["commit.gpgsign", "false"]]) git(dir, "config", k!, v!);
+  git(dir, "add", "-A");
+  git(dir, "commit", "-q", "-m", "start");
+  return dir;
+}
+
+test("Keep: the touched scenes become one commit on edit/SCENE-DATE; the checkout's branch stays where it was", async () => {
+  const dir = inventedRepo();
+  const remote = mkdtempSync(join(tmpdir(), "studio-remote-"));
+  made.push(remote);
+  git(remote, "init", "-q", "--bare");
+  git(dir, "remote", "add", "origin", remote);
+  const head = git(dir, "rev-parse", "HEAD");
+  writeFileSync(join(dir, "notes.txt"), "the owner's own unsaved work\n");
+  const { server, url } = await startStudio(dir, { keep: { pr: false } });
+  servers.push(server);
+  assert.equal((await post(url, "session/keep")).status, 409, "nothing to keep before a change");
+  await post(url, "session/apply", rename("Tag 10"));
+  await post(url, "session/apply", { ...rename("Tag 12"), note: "zwölf, nicht zehn" });
+  const today = new Date().toISOString().slice(0, 10);
+  const kept = await post(url, "session/keep");
+  assert.equal(kept.status, 200, kept.refused);
+  assert.deepEqual([kept.kept!.branch, kept.kept!.pushed, kept.session.open], [`edit/s-${today}`, true, false]);
+  assert.equal(git(dir, "rev-parse", "HEAD"), head, "the checked-out branch moved");
+  assert.equal(git(dir, "rev-parse", "--abbrev-ref", "HEAD"), "main");
+  assert.equal(git(dir, "show", `edit/s-${today}:content/scenes/s.json`), readFileSync(join(dir, "content", "scenes", "s.json"), "utf8").trim());
+  assert.deepEqual(git(dir, "show", "--name-only", "--format=", `edit/s-${today}`).split("\n"), ["content/scenes/s.json"]);
+  const message = git(dir, "log", "-1", "--format=%B", `edit/s-${today}`);
+  assert.match(message, /^Editor: s, 2 steps by hand/);
+  assert.match(message, /owner: set texts\/0 \(s\): zwölf, nicht zehn/);
+  assert.equal(git(remote, "rev-parse", `edit/s-${today}`), git(dir, "rev-parse", `edit/s-${today}`), "the branch is pushed");
+  // The kept scene is staged in the checkout (pulling main later goes through); the owner's other work is untouched.
+  assert.deepEqual(git(dir, "status", "--porcelain").split("\n").sort(), ["?? notes.txt", "M  content/scenes/s.json"]);
+  // A second session the same day gets the next name.
+  await post(url, "session/apply", rename("Tag 13"));
+  assert.equal((await post(url, "session/keep")).kept!.branch, `edit/s-${today}-2`);
+  // Undone to nothing: nothing to keep, and the session closes.
+  await post(url, "session/apply", rename("Tag 14"));
+  await post(url, "session/undo");
+  const empty = await post(url, "session/keep");
+  assert.deepEqual([empty.status, empty.session.open], [409, false]);
+  assert.match(empty.refused ?? "", /nothing changed/);
+});
+
+test("Session: an editor killed mid-session leaves it on disk; the next start offers resume or discard", async () => {
+  const dir = inventedProject();
+  const original = sha(join(dir, "content", "scenes", "s.json"));
+  const runner = join(dir, "run-studio.ts");
+  writeFileSync(runner, `import { startStudio } from ${JSON.stringify(join(ROOT, "src", "studio", "serve.ts"))};\nconst { url } = await startStudio(${JSON.stringify(dir)});\nconsole.log(url);\n`);
+  const start = () =>
+    new Promise<{ child: ReturnType<typeof spawn>; url: string }>((ok, no) => {
+      const child = spawn(process.execPath, [runner], { stdio: ["ignore", "pipe", "inherit"] });
+      child.stdout!.once("data", (d: Buffer) => ok({ child, url: d.toString().trim() }));
+      child.once("error", no);
+    });
+  const first = await start();
+  await post(first.url, "session/apply", rename("Tag 10"));
+  await post(first.url, "session/apply", rename("Tag 11"));
+  first.child.kill("SIGKILL");
+  await new Promise((ok) => first.child.once("exit", ok));
+  const second = await start();
+  try {
+    const state = (await (await fetch(`${second.url}session`)).json()) as { open: boolean; batches: number; started: string | null };
+    assert.deepEqual([state.open, state.batches, typeof state.started], [true, 2, "string"]);
+    assert.equal(textOf(dir), "Tag 11");
+    // Resume: undo goes on where the killed editor stopped.
+    await post(second.url, "session/undo");
+    assert.equal(textOf(dir), "Tag 10");
+    // Or discard.
+    await post(second.url, "session/discard");
+    assert.equal(sha(join(dir, "content", "scenes", "s.json")), original);
+  } finally {
+    second.child.kill("SIGKILL");
+  }
 });

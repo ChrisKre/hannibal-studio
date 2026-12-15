@@ -3,18 +3,30 @@
  *                       the editor on a free port: the scenes in content/scenes/, and each one with play, a time slider,
  *                       its beats, pan and zoom, and stills drawn by headless Chrome exactly as `npm run scene -- stills`
  *
- * Slice 1 of the scene editor (docs/design/scene-editor.md, story E1, #247). It grows out of the preview page: the scene
- * page is the preview's, served for any scene on any built stage. Nothing here writes content; editing comes with the
- * operations layer (src/studio/ops.ts, #297) and sessions (#248).
+ * Slice 1 of the scene editor (docs/design/scene-editor.md, stories E1 and E2, #247 and #248). Every change is an
+ * operation (src/studio/ops.ts) applied by the owner through the session journal (src/studio/journal.ts): undo and
+ * redo, discard back to how the files began, keep as a branch and a pull request (src/studio/keep.ts). A session left
+ * open by a crash is still on disk; the page offers to resume or discard it.
+ *
+ *   GET  /scenes.json              the scene list
+ *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
+ *   POST /session/apply            {ops, note?} as one batch by the owner
+ *   POST /session/undo | /redo     the last batch back, or again
+ *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
+ *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
+ *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
  */
 import { spawn } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { createServer, type Server } from "node:http";
+import { createServer, type Server, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
 import { join } from "node:path";
-import { serveSite } from "../map/stills.ts";
+import { body, serveSite } from "../map/stills.ts";
 import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
+import { Studio } from "./journal.ts";
+import { keep, type Run } from "./keep.ts";
+import { Refused } from "./ops.ts";
 
 /** One line of the scene list: what the scene is, and whether it can be shown now (and if not, why). */
 export interface SceneEntry {
@@ -55,9 +67,41 @@ function stillLook(q: URLSearchParams): LookArgs {
   return { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}), ...(counters && COUNTERS.includes(counters) ? { counters } : {}) };
 }
 
-/** Starts the editor's server on a free port of 127.0.0.1. `code` holds src/ (tests serve invented content with the real code). */
-export async function startStudio(root: string, opts: { look?: LookArgs; code?: string } = {}): Promise<{ server: Server; url: string }> {
+/** The session as the page shows it. */
+export function sessionState(studio: Studio) {
+  const j = studio.journal();
+  const snap = studio.snapshot();
+  return {
+    open: studio.open(),
+    started: snap.started || null,
+    steps: j.entries.length,
+    batches: new Set(j.entries.map((e) => e.batch)).size,
+    redo: new Set(j.redo.map((e) => e.batch)).size,
+    scenes: Object.keys(snap.files).sort(),
+    outside: studio.changedOutside(),
+    last: j.entries.slice(-5).map((e) => ({ who: e.who, op: e.op.op, target: "target" in e.op ? e.op.target : null, scene: e.op.scene, note: e.note ?? null })),
+  };
+}
+
+export interface StudioServerOptions {
+  look?: LookArgs;
+  /** Holds src/ (tests serve invented content with the real code). */
+  code?: string;
+  /** The journal's folder; `.studio/session` in the root unless said (tests). */
+  journal?: string;
+  /** How Keep runs git and gh, and whether it pushes and opens the pull request (tests). */
+  keep?: { git?: Run; push?: boolean; pr?: boolean };
+}
+
+/** Starts the editor's server on a free port of 127.0.0.1. */
+export async function startStudio(root: string, opts: StudioServerOptions = {}): Promise<{ server: Server; url: string; studio: Studio }> {
   const look = opts.look ?? { look: FILM_LOOK };
+  const studio = new Studio(root, opts.journal ? { dir: opts.journal } : {});
+  const send = (res: ServerResponse, status: number, value: unknown) => {
+    res.statusCode = status;
+    res.setHeader("Content-Type", "application/json");
+    res.end(JSON.stringify(value));
+  };
   const site = sceneSite(root, "none", "/web/studio.ts", opts.code ?? root);
   delete site.dirs.map;
   const server = createServer(async (req, res) => {
@@ -73,6 +117,27 @@ export async function startStudio(root: string, opts: { look?: LookArgs; code?: 
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;
+      }
+      if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio));
+      if (url.pathname.startsWith("/session/") && req.method === "POST") {
+        const what = url.pathname.slice(9);
+        try {
+          if (what === "apply") {
+            const given = JSON.parse((await body(req)).toString("utf8") || "{}") as { ops?: unknown; note?: unknown };
+            const outcome = studio.apply(given.ops as Parameters<Studio["apply"]>[0], "owner", typeof given.note === "string" && given.note ? { note: given.note } : {});
+            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), session: sessionState(studio) });
+          }
+          if (what === "undo" || what === "redo") {
+            const outcome = what === "undo" ? studio.undo() : studio.redo();
+            return send(res, 200, { scenes: outcome?.scenes ?? [], session: sessionState(studio) });
+          }
+          if (what === "discard") return send(res, 200, { scenes: studio.discard({ force: url.searchParams.get("force") === "1" }), session: sessionState(studio) });
+          if (what === "keep") return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: sessionState(studio) });
+        } catch (e) {
+          if (e instanceof Refused || e instanceof SyntaxError) return send(res, 409, { refused: e.message, session: sessionState(studio) });
+          throw e;
+        }
+        return send(res, 404, { refused: `no session action "${what}"` });
       }
       if (req.method !== "GET") {
         res.statusCode = 405;
@@ -98,7 +163,7 @@ export async function startStudio(root: string, opts: { look?: LookArgs; code?: 
     }
   });
   await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
-  return { server, url: `http://127.0.0.1:${(server.address() as AddressInfo).port}/` };
+  return { server, url: `http://127.0.0.1:${(server.address() as AddressInfo).port}/`, studio };
 }
 
 function open(url: string): void {
@@ -111,9 +176,11 @@ export async function serveStudio(root: string, args: string[]): Promise<number>
     const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
     const unknown = rest.filter((a) => a !== "--no-open");
     if (unknown.length) throw new Error(`studio takes --no-open and the look options, not ${unknown.join(" ")}`);
-    const { url } = await startStudio(root, { look });
+    const { url, studio } = await startStudio(root, { look });
     const scenes = sceneList(root);
     console.log(`Studio at ${url}\n${scenes.length} scenes, ${scenes.filter((s) => !s.problem).length} ready to open. Stop with Ctrl+C.`);
+    const session = sessionState(studio);
+    if (session.open) console.log(`A session from ${session.started} is still open (${session.batches} changes to ${session.scenes.join(", ")}): the page offers to resume or discard it.`);
     for (const s of scenes.filter((s) => s.problem)) console.log(`  ${s.id}: ${s.problem}`);
     if (!rest.includes("--no-open") && process.env.npm_config_open !== "") open(url);
     await new Promise(() => {});

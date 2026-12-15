@@ -54,6 +54,7 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 ## Built so far
 
 - **E1** (#247): `npm run studio` (`src/studio/serve.ts`, page `src/web/studio.ts`) lists the scenes and opens any of them on its own built stage (the page fetches `/stages/STAGE/`), with the preview's play, slider, beats, pan and zoom; a still from the editor is the `scene -- stills` call, and a test checks the bytes are equal. Read only: editing starts with the operations layer (#297) and sessions (#248).
+- **E2** (#248): the scene view is the editor's own page now (`src/web/editor.ts`; the preview stays read-only). Every change goes to the server as operations (`POST /session/apply`) and through the journal of #297 (`src/studio/journal.ts`); undo, redo (Ctrl+Z, Ctrl+Shift+Z), Discard (asks again when a scene changed from outside) and Keep (`src/studio/keep.ts`: one commit on `edit/SCENE-DATE` made beside the checkout, pushed, `gh pr create` or the compare page; the kept files are staged so that pulling main later goes through). A session left open by a crash is offered back on the next start: resume or discard. The owner's edits are not locked by themselves; locking after a hand edit comes with the gestures (#250).
 
 ## User stories
 
