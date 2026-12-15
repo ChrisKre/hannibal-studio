@@ -317,3 +317,41 @@ test("Session: an editor killed mid-session leaves it on disk; the next start of
     second.child.kill("SIGKILL");
   }
 });
+
+// ---- The inspector (#249) --------------------------------------------------------------------------------------------
+
+test("Inspector: every object with what it is, whose, when, what backs it and whether it is locked; a click finds it", async () => {
+  const { objects, spots, hit } = await import("../src/studio/inspect.ts");
+  const { momentOf, resolve: resolveScene } = await import("../src/scene/model.ts");
+  const file: SceneFile = {
+    ...sceneFile,
+    places: { furt: { at: [2000, 1000], why: "invented ford", locked: true } },
+    groups: [{ ...sceneFile.groups[0]!, element: "counter.foot", side: "rome", facts: ["f-1"], assume: "three for many" } as SceneFile["groups"][0]],
+    flashes: [{ at: "zwei +1", on: "furt" }],
+  };
+  const s = resolveScene(file, script, route, {}, {});
+  const all = objects(s);
+  assert.deepEqual(all.map((o) => o.target), ["places/furt", "groups/g", "texts/0", "flashes/0", "camera/0", "camera/1"]);
+  const g = all.find((o) => o.target === "groups/g")!;
+  assert.deepEqual([g.element?.id, g.element?.family, g.side, g.facts, g.assume, g.locked], ["counter.foot", "counter", "rome", ["f-1"], "three for many", false]);
+  assert.deepEqual(g.times.map((w) => [w.written, w.second]), [["eins", 0], ["zwei", 3.5]]);
+  const text = all.find((o) => o.target === "texts/0")!;
+  assert.deepEqual([text.label, text.without_fact, text.times.map((w) => w.second)], ["„Tag 9“", "label", [0.5, 7.5]]);
+  assert.equal(all[0]!.locked, true);
+  assert.equal(objects(resolveScene({ ...file, locked: true }, script, route, {}, {}))[1]!.locked, "file");
+  // At 1 s the three counters stand on the route; a click on one finds the group, a click on nothing finds nothing.
+  const m = momentOf(s, 1);
+  const view = { x: 0, y: 0, mpu: 10 };
+  const [W, H] = [1280, 720];
+  const at = spots(s, m, view, W, H, 1);
+  const mark = at.find((p) => p.target === "groups/g")!;
+  assert.equal(hit(at, mark.x + 3, mark.y - 2, 20), "groups/g");
+  assert.equal(hit(at, 5, 5, 20), null);
+  const text0 = at.find((p) => p.target === "texts/0")!;
+  assert.deepEqual([text0.x, text0.y], [128, 72]);
+  // The place is found where it is drawn; the flash is not there before its second.
+  const furt = at.find((p) => p.target === "places/furt")!;
+  assert.deepEqual([furt.x, furt.y], [640 + 200, 360 - 100]);
+  assert.equal(at.some((p) => p.target === "flashes/0"), false);
+  assert.equal(spots(s, momentOf(s, 5), view, W, H, 1).some((p) => p.target === "flashes/0"), true);
+});

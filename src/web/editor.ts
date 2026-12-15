@@ -10,6 +10,7 @@ import { momentOf, type Scene, type Script, type View } from "../scene/model.ts"
 import { type Assets, drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { hit, type Obj, objects, spots } from "../studio/inspect.ts";
 
 const CSS = `
 body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
@@ -38,6 +39,18 @@ h1{font-size:16px;margin:4px 0 10px 70px}
 #session .ask{margin-top:6px;padding:6px;border:1px solid #a0503a;border-radius:3px;background:#3a1f17}
 #session .done{margin-top:6px;color:#c8e0a0}
 #session ol{margin:4px 0 0 18px;padding:0;color:#b8a789}
+#inspector{font:12px/1.5 system-ui,sans-serif;border:1px solid #6b4c38;border-radius:4px;padding:8px;margin:0 0 12px;background:#2e2017}
+#inspector h2{font:bold 13px system-ui,sans-serif;margin:0 0 4px;color:#f0d8a8}
+#inspector dl{display:grid;grid-template-columns:90px 1fr;gap:2px 8px;margin:0}
+#inspector dt{color:#a8977a}
+#inspector dd{margin:0;word-break:break-word}
+#inspector .lock{color:#e0b070}
+#layers{font:12px/1.4 system-ui,sans-serif;margin:0 0 12px}
+#layers summary{cursor:pointer;color:#c8a878}
+#layers .o{padding:2px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+#layers .o:hover{background:#33241a}
+#layers .o.sel{background:#5a3a22}
+#layers .o .k{color:#8f7f66}
 `;
 
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: (Node | string)[]) => {
@@ -93,6 +106,8 @@ export async function main(): Promise<void> {
   const title = el("h1", {}, scene.file.title);
   const beatList = el("div", {});
   const sessionBox = el("div", { id: "session" });
+  const inspector = el("div", { id: "inspector" });
+  const layerList = el("div", { id: "layers" });
   let beats: HTMLElement[] = [];
   const buildBeats = () => {
     beats = scene.beats.map((b, i) => {
@@ -113,7 +128,7 @@ export async function main(): Promise<void> {
   buildBeats();
   document.body.append(
     el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), status),
-    el("div", { id: "side" }, title, sessionBox, beatList),
+    el("div", { id: "side" }, title, sessionBox, inspector, layerList, beatList),
   );
 
   const ctx = canvas.getContext("2d")!;
@@ -132,11 +147,72 @@ export async function main(): Promise<void> {
     canvas.style.width = `${w}px`;
     canvas.style.height = `${h}px`;
   };
+  // ---- Selection and the inspector (#249) ---------------------------------------------------------------------------
+  let selected: string | null = null;
+  let all: Obj[] = [];
+  const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
+  const showLayers = () => {
+    all = objects(scene);
+    const byLayer = new Map<string, Obj[]>();
+    for (const o of all) byLayer.set(o.layer, [...(byLayer.get(o.layer) ?? []), o]);
+    layerList.replaceChildren(
+      ...[...byLayer].map(([layer, list]) => {
+        const d = el("details", { open: "" }, el("summary", {}, `${LAYER_NAMES[layer] ?? layer} (${list.length})`));
+        for (const o of list) {
+          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
+          row.addEventListener("click", () => select(o.target));
+          d.append(row);
+        }
+        return d;
+      }),
+    );
+  };
+  const showInspector = () => {
+    const o = all.find((x) => x.target === selected);
+    if (!o) {
+      inspector.replaceChildren(el("div", {}, "Klick auf ein Ding im Bild oder in der Liste: was es ist, was es belegt, ob es gesperrt ist."));
+      return;
+    }
+    const rows: [string, string | Node][] = [];
+    if (o.element) rows.push(["Element", `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}`], ["steht für", o.element.stands_for]);
+    if (o.side) rows.push(["Seite", o.side]);
+    for (const w of o.times) rows.push([w.field, `${w.written}${w.second === null ? " (nicht lesbar)" : ` = ${w.second.toFixed(2)} s`}`]);
+    rows.push(["Fakten", o.facts.length ? o.facts.join(", ") : "keine"]);
+    if (o.assume) rows.push(["angenommen", o.assume]);
+    if (o.why) rows.push(["warum", o.why]);
+    if (o.without_fact) rows.push(["ohne Fakt", o.without_fact]);
+    if (o.note) rows.push(["Notiz", o.note]);
+    for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
+    rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
+    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+  };
+  const select = (target: string | null) => {
+    selected = target;
+    showLayers();
+    showInspector();
+    redraw();
+  };
+  /** A ring round the selected thing, drawn over the frame; never part of a still. */
+  const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
+    if (!selected) return;
+    for (const p of spots(scene, m, v, canvas.width, canvas.height, scale).filter((x) => x.target === selected)) {
+      ctx.save();
+      ctx.strokeStyle = "#ffd27a";
+      ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 16 * scale, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+  };
+
   const render = () => {
     pending = false;
     const m = momentOf(scene, t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
+    ring(m, scale, view ?? m.view);
     time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
     const v = view ?? m.view;
@@ -166,6 +242,8 @@ export async function main(): Promise<void> {
     slider.max = String(scene.seconds);
     title.textContent = scene.file.title;
     buildBeats();
+    showLayers();
+    showInspector();
     setTime(t);
   };
 
@@ -231,7 +309,7 @@ export async function main(): Promise<void> {
   undo.addEventListener("click", () => act("/session/undo"));
   redo.addEventListener("click", () => act("/session/redo"));
   /** For the editor's tools (#249 on) and tests: one change as one batch of operations by the owner. */
-  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene };
+  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), selected: () => selected };
 
   slider.addEventListener("input", () => setTime(Number(slider.value)));
   free.addEventListener("click", () => setFree(!view));
@@ -273,7 +351,9 @@ export async function main(): Promise<void> {
 
   // Pan and zoom: any touch of the map frees the camera.
   let drag: { x: number; y: number } | null = null;
+  let down: { x: number; y: number } | null = null;
   canvas.addEventListener("pointerdown", (e) => {
+    down = { x: e.clientX, y: e.clientY };
     if (!view) setFree(true);
     drag = { x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
@@ -287,7 +367,16 @@ export async function main(): Promise<void> {
     drag = { x: e.clientX, y: e.clientY };
     redraw();
   });
-  canvas.addEventListener("pointerup", () => {
+  canvas.addEventListener("pointerup", (e) => {
+    if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 4) {
+      // A click, not a drag: select what is under it.
+      const r = canvas.getBoundingClientRect();
+      const k = canvas.width / r.width;
+      const m = momentOf(scene, t);
+      const scale = Math.min(canvas.width, canvas.height) / UNITS;
+      select(hit(spots(scene, m, view ?? m.view, canvas.width, canvas.height, scale), (e.clientX - r.left) * k, (e.clientY - r.top) * k, 22 * scale));
+    }
+    down = null;
     drag = null;
     canvas.classList.remove("dragging");
   });
@@ -322,5 +411,10 @@ export async function main(): Promise<void> {
   });
   size();
   setFree(true);
+  showLayers();
+  showInspector();
+  addEventListener("keydown", (e) => {
+    if (e.key === "Escape") select(null);
+  });
   document.body.dataset.ready = "1";
 }

@@ -104,6 +104,8 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
   };
   const site = sceneSite(root, "none", "/web/studio.ts", opts.code ?? root);
   delete site.dirs.map;
+  // The editor's pure modules (inspect.ts …) run in the page too.
+  site.dirs.studio = join(opts.code ?? root, "src", "studio");
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url ?? "/", "http://localhost");
