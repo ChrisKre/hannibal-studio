@@ -321,7 +321,9 @@ export interface SceneFile extends Lockable {
   stage: string;
   /** `draft` while its brief is not approved: drawn for the storyboard's animatic, not for the film. */
   status?: "draft";
-  timing: { words_per_minute: number; pause: number; tail: number; how: string };
+  /** `voice: true`: beats last as long as the narration in content/voice/SCRIPT.json (plus the pause), where it matches
+   * the script (#116); otherwise, or without it, as long as their words at `words_per_minute`. */
+  timing: { words_per_minute: number; pause: number; tail: number; how: string; voice?: boolean };
   /** A scene without a route places everything by stage metres or named places. */
   route?: { id: string; keys: (Change & { to: number })[] };
   places?: Record<string, NamedPlace>;

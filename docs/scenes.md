@@ -248,7 +248,7 @@ The file goes to `renders/`. It needs ffmpeg and Playwright. On six cores, a min
 - **The same scene gives the same file,** byte for byte, on the same machine with the same ffmpeg and browser.
 - **Film frames are drawn more carefully than the page.** The map glides by fractions of a pixel, and names fade where the page would switch them. `./studio snap` draws them the same way.
 
-- **Films are silent.** Add voice and music in a video editor.
+- **The voice** is made by `npm run voice` (#116); a scene with `"timing": {"voice": true}` takes its beat lengths from it. Music, sound and the mix come with the finished film ([finished-film](design/finished-film.md)).
 
 Before publishing, put the credits from the README into the video's description, and clear the licence of the elevation data.
 

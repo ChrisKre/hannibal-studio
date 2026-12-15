@@ -195,7 +195,7 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
       const name = c.scene.script;
       writeFileSync(join(content, "scenes", `${name}.json`), JSON.stringify(c.scene));
       writeFileSync(join(content, "scripts", `${name}.json`), JSON.stringify(c.script));
-      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
+      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), voice: join(root, "src", "voice"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
       const tmpOut = join(content, "out", name);
       const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=painted`;
       const lines = await drawInChrome(root, mapDir, tmpOut, query, 300000, site);

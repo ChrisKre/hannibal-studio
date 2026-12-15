@@ -1,0 +1,137 @@
+/**
+ * `npm run voice -- beats SCRIPT [--voice V] [--final]`   speech per beat into renders/voice/SCRIPT/BEAT.wav, and the
+ *                                                         lengths into content/voice/SCRIPT.json (the scene's beat times)
+ * `npm run voice -- samples SCRIPT BEAT…`                 the same beats in every voice, into renders/voice/samples/
+ * `npm run voice -- list`                                 the voices, their licences, and which one the studio speaks with
+ *
+ * The studio's voice is `content/voice/voice.json` (the owner's pick). `--final` is refused unless the script's
+ * episode is `locked` (#116: draft voices at `draft`, the final audio at `locked`).
+ */
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { type Pronunciation, spokenText, type VoiceFile } from "./lengths.ts";
+import { ENGINE, speak, speaker, wav, wavSeconds } from "./speak.ts";
+import { SETTINGS, voiceById, VOICES } from "./voices.ts";
+
+interface Script {
+  beats: { id: string; text: string }[];
+}
+
+const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
+
+export interface Choice {
+  voice: string;
+  owner_picked: boolean;
+  why: string;
+}
+
+export const studioVoice = (root: string): Choice => read<Choice>(join(root, "content", "voice", "voice.json"));
+
+function pronunciation(root: string): Pronunciation | null {
+  const f = join(root, "content", "pronunciation.json");
+  return existsSync(f) ? read<Pronunciation>(f) : null;
+}
+
+function scriptOf(root: string, id: string): Script {
+  const f = join(root, "content", "scripts", `${id}.json`);
+  if (!existsSync(f)) throw new Error(`no script content/scripts/${id}.json`);
+  return read<Script>(f);
+}
+
+/** The status of the episode that uses the script, or none. */
+function episodeStatus(root: string, script: string): string | undefined {
+  const dir = join(root, "content", "episodes");
+  if (!existsSync(dir)) return undefined;
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const e = read<{ script?: string; status?: string }>(join(dir, f));
+    if (e.script === script) return e.status;
+  }
+  return undefined;
+}
+
+export async function beats(root: string, id: string, opts: { voice?: string; final?: boolean } = {}): Promise<VoiceFile> {
+  const script = scriptOf(root, id);
+  const v = voiceById(opts.voice ?? studioVoice(root).voice);
+  if (opts.final) {
+    const status = episodeStatus(root, id);
+    if (status !== "locked") throw new Error(`the final voice is made at "locked"; the episode of ${id} is "${status ?? "none"}". Leave out --final for a draft voice`);
+  }
+  const list = pronunciation(root);
+  const tts = await speaker(root, v, SETTINGS);
+  const out = join(root, "renders", "voice", id);
+  mkdirSync(out, { recursive: true });
+  const file: VoiceFile = {
+    script: id,
+    voice: v.id,
+    stage: opts.final ? "final" : "draft",
+    settings: SETTINGS,
+    how: `Made by npm run voice -- beats ${id}, ${ENGINE}. Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/${id}/ (outside git).`,
+    beats: [],
+  };
+  for (const b of script.beats) {
+    const spoken = spokenText(b.text, list);
+    const bytes = speak(root, tts, v, SETTINGS, spoken);
+    writeFileSync(join(out, `${b.id}.wav`), bytes);
+    file.beats.push({ id: b.id, text: b.text, spoken, seconds: Math.round(wavSeconds(bytes) * 1000) / 1000 });
+  }
+  writeFileSync(join(out, "voice.json"), `${JSON.stringify(file, null, 2)}\n`);
+  mkdirSync(join(root, "content", "voice"), { recursive: true });
+  writeFileSync(join(root, "content", "voice", `${id}.json`), `${JSON.stringify(file, null, 2)}\n`);
+  return file;
+}
+
+/** The same beats in every voice, one file per voice with a short silence between beats. */
+export async function samples(root: string, id: string, ids: string[]): Promise<string[]> {
+  const script = scriptOf(root, id);
+  const chosen = ids.map((b) => script.beats.find((x) => x.id === b) ?? (() => { throw new Error(`no beat "${b}" in ${id}`); })());
+  const list = pronunciation(root);
+  const out = join(root, "renders", "voice", "samples");
+  mkdirSync(out, { recursive: true });
+  const lines: string[] = [];
+  for (const v of VOICES) {
+    const tts = await speaker(root, v, SETTINGS);
+    const parts: Float32Array[] = [];
+    let rate = 22050;
+    for (const b of chosen) {
+      const bytes = speak(root, tts, v, SETTINGS, spokenText(b.text, list));
+      rate = bytes.readUInt32LE(24);
+      const s = new Float32Array((bytes.length - 44) / 2);
+      for (let i = 0; i < s.length; i++) s[i] = bytes.readInt16LE(44 + i * 2) / 32767;
+      parts.push(s, new Float32Array(Math.round(rate * 0.7)));
+    }
+    const all = new Float32Array(parts.reduce((n, p) => n + p.length, 0));
+    let o = 0;
+    for (const p of parts) (all.set(p, o), (o += p.length));
+    writeFileSync(join(out, `${v.id}.wav`), wav(all, rate));
+    lines.push(`renders/voice/samples/${v.id}.wav  ${(all.length / rate).toFixed(1)} s  ${v.name}`);
+  }
+  return lines;
+}
+
+export async function voice(root: string, args: string[]): Promise<number> {
+  try {
+    const [sub, id, ...rest] = args;
+    if (sub === "list") {
+      const c = studioVoice(root);
+      for (const v of VOICES) console.log(`${v.id === c.voice ? "*" : " "} ${v.id.padEnd(14)} ${v.name.padEnd(17)} ${v.speaker.padEnd(5)} ${v.licence}`);
+      console.log(`\n* the studio's voice${c.owner_picked ? " (the owner's pick)" : " (recommended; the owner has not picked yet)"}`);
+      return 0;
+    }
+    if (sub === "beats" && id) {
+      const at = rest.indexOf("--voice");
+      const f = await beats(root, id, { voice: at >= 0 ? rest[at + 1] : undefined, final: rest.includes("--final") });
+      for (const b of f.beats) console.log(`${b.id.padEnd(24)} ${b.seconds.toFixed(2).padStart(6)} s`);
+      console.log(`${f.beats.length} beats, ${f.beats.reduce((n, b) => n + b.seconds, 0).toFixed(1)} s of speech, voice ${f.voice} (${f.stage}) → content/voice/${id}.json, renders/voice/${id}/`);
+      return 0;
+    }
+    if (sub === "samples" && id && rest.length) {
+      for (const l of await samples(root, id, rest)) console.log(l);
+      return 0;
+    }
+  } catch (e) {
+    console.error((e as Error).message);
+    return 1;
+  }
+  console.error("Usage: voice list | voice beats SCRIPT [--voice V] [--final] | voice samples SCRIPT BEAT…");
+  return 1;
+}

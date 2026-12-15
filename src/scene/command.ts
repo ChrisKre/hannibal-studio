@@ -13,6 +13,7 @@ import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
+import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "./model.ts";
 
 /** The look a command asks for. Fresco unless `--look painted`; the page refuses what it does not know. */
@@ -81,17 +82,20 @@ export function loadScene(root: string, name: string): Scene {
   // Named places may be the stage's marks and places: from the built stage, or else from its file (marks only, in degrees, are not read).
   const built = join(root, "data", "cache", "map", scene.stage, "stage.json");
   const named = existsSync(built) ? stageNamed(read(built)) : {};
-  if (!scene.route) return resolve(scene, script, null, {}, named);
+  // Beat lengths from the narration where it exists and still matches the script (#116).
+  const voiceFile = join(root, "content", "voice", `${scene.script}.json`);
+  const seconds = scene.timing.voice && existsSync(voiceFile) ? voiceSeconds(script, read<VoiceFile>(voiceFile), scene.timing.pause) : {};
+  if (!scene.route) return resolve(scene, script, null, seconds, named);
   const routeFile = join(root, "data", "map", `${scene.stage}.route.${scene.route.id}.json`);
   if (!existsSync(routeFile)) throw new Error(`route ${scene.route.id} is not built. Run: npm run map -- route ${scene.stage}`);
-  return resolve(scene, script, read<RouteFile>(routeFile), {}, named);
+  return resolve(scene, script, read<RouteFile>(routeFile), seconds, named);
 }
 
 /** What a scene page is served from. Only reading; the content folder is the project's own.  `code` holds src/ (tests serve invented content with the real code).
  * `stages` holds every built stage, so that one server can show scenes on different stages; `map` is the scene's own. */
 export function sceneSite(root: string, stage: string, entry: string, code = root): Site {
   return {
-    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content") },
+    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content") },
     entry,
   };
 }
