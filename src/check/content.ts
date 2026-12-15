@@ -15,8 +15,9 @@ import { realmTrackProblems } from "../scene/realm-track.ts";
 import { empireProblems, THEMES } from "../web/theme.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
+import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
-import type { SceneFile } from "../scene/model.ts";
+import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
@@ -544,6 +545,9 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         // The half-minute film of step 1 was made before the rule: its moves show as warnings until it is redone for episode 4.
         const level = id === "alpen-30s-a" ? ("warning" as const) : ("error" as const);
         out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level, where: `scenes/${id}`, text })));
+        // Intentions that name their story days: no army marches 50 km a day (the old march check).
+        const ctx = { time: (w: string) => timeOf(w, s.beats), place: (q: Pos) => place(s.route, q, s.named) };
+        out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
       } catch {
         // A scene that does not load is named by the scene checks above.
       }

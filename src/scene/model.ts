@@ -9,6 +9,9 @@
  */
 
 import { elementOf, SIDES, type Side } from "./elements.ts";
+import { compileIntents, type Intent } from "./intents.ts";
+
+export type { Intent } from "./intents.ts";
 
 export type Pair = [number, number];
 
@@ -42,10 +45,23 @@ export interface RouteFile {
  */
 export type Pos = Pair | { route: number; across?: number } | string | { place: string; shift?: Pair };
 
-/** A change that starts `at` and takes `seconds` (0: a cut). */
-interface Change {
+/**
+ * How a change moves from the value before to its own (#258): `in-out` starts and stops gently (the default, what
+ * every change did before eases could be picked), `linear` keeps one speed, `in` starts gently and arrives at speed,
+ * `out` leaves at speed and stops gently, `hold` keeps the value before until the change's end and then jumps.
+ */
+export type Ease = "linear" | "in" | "out" | "in-out" | "hold";
+export const EASES: readonly Ease[] = ["linear", "in", "out", "in-out", "hold"];
+
+/**
+ * A change that starts `at` and takes `seconds` (0: a cut), or lasts `until` a time of the script instead: then it
+ * stretches with the beats when a real voice makes them longer. `ease` says how it moves (in-out unless said).
+ */
+export interface Change {
   at: string;
   seconds?: number;
+  until?: string;
+  ease?: Ease;
 }
 export interface CameraKey extends Change {
   look: Pos;
@@ -72,6 +88,8 @@ export interface GroupKey extends Change {
   /** Which way the marks point, in degrees from north towards east: for props (boats, ships, horses) that have a bow. */
   facing?: number;
   alpha?: number;
+  /** Set by the compiler, never in a file: the intent this key was made from (src/scene/intents.ts). A key without it is a hand key. */
+  intent?: string;
 }
 /** What a group's marks are signs of. Boats, ships and elephants are signs too: a count of marks is never a number. */
 export type GroupKind = "allobroges" | "carthaginians" | "column" | "fire" | "gauls" | "romans" | "boats" | "ships" | "elephants" | "horses" | "hanno";
@@ -95,6 +113,7 @@ export interface Group {
   size?: number;
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];
+  /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
 /** The old kinds as element and side: who and what were one word before the catalogue (#182). */
@@ -165,6 +184,9 @@ export interface Text {
   on?: Pos;
   facts?: string[];
   without_fact?: string;
+  /** Seconds it takes to fade in at `from` and out at `to` (#257); half a second unless said, 0 for a cut. */
+  fade_in?: number;
+  fade_out?: number;
 }
 export interface Arrow {
   from: Pos;
@@ -190,6 +212,8 @@ export interface Fight {
   dies?: number[];
   facts?: string[];
   assume?: string;
+  /** Set by the compiler, never in a file: the attack this fight was made from. */
+  intent?: string;
 }
 /**
  * A volley of arrows (storyboard v5): from the marks of one group, arcs through the air onto another group's marks or a
@@ -313,6 +337,11 @@ export interface SceneFile {
   grows?: Grow[];
   spotlights?: Spotlight[];
   /**
+   * What happens, in words the compiler turns into motion (#299, src/scene/intents.ts): marches, crossings, attacks,
+   * retreats, holds and camps. Compiled keys and fights live in memory only; the file keeps the intents.
+   */
+  intents?: Intent[];
+  /**
    * When this scene is in the film, if not always: spans of the script's time. Another scene of the same script, on
    * another stage, fills the rest (a cut from the campaign map to the Rhône, storyboard v3). Without it: always.
    */
@@ -332,6 +361,8 @@ export interface BeatTime {
   words: number;
   text: string;
   see: string;
+  /** Its length at the scene's pace from its words, before a real voice: offsets into the beat stretch by `(end - start) / planned`. */
+  planned: number;
 }
 
 /**
@@ -342,8 +373,9 @@ export function beatTimes(script: Script, timing: SceneFile["timing"], seconds: 
   let t = 0;
   return script.beats.map((b, index) => {
     const n = words(b.text);
-    const len = seconds[b.id] ?? (n / timing.words_per_minute) * 60 + timing.pause;
-    const beat = { id: b.id, index, start: round(t), end: round(t + len), words: n, text: b.text, see: b.see };
+    const planned = (n / timing.words_per_minute) * 60 + timing.pause;
+    const len = seconds[b.id] ?? planned;
+    const beat = { id: b.id, index, start: round(t), end: round(t + len), words: n, text: b.text, see: b.see, planned: round(planned) };
     t += len;
     return beat;
   });
@@ -351,7 +383,10 @@ export function beatTimes(script: Script, timing: SceneFile["timing"], seconds: 
 
 const round = (v: number) => Math.round(v * 1000) / 1000;
 
-/** "beat", "beat +1.5", "beat.end -2", or a plain number of seconds. */
+/**
+ * "beat", "beat +1.5", "beat.end -2", or a plain number of seconds. Offsets count seconds at the scene's pace: when a
+ * real voice makes a beat longer or shorter, they stretch with it, so a key two thirds into a beat stays there (#256).
+ */
 export function timeOf(when: string, beats: BeatTime[]): number {
   const m = /^\s*([\w-]+?)(\.end)?\s*(?:([+-])\s*(\d+(?:\.\d+)?))?\s*$/.exec(when);
   if (/^\s*\d+(\.\d+)?\s*$/.test(when)) return Number(when);
@@ -359,7 +394,8 @@ export function timeOf(when: string, beats: BeatTime[]): number {
   const b = beats.find((x) => x.id === m[1]);
   if (!b) throw new Error(`the time "${when}" names no beat of the script`);
   const base = m[2] ? b.end : b.start;
-  return round(base + (m[3] === "-" ? -1 : 1) * Number(m[4] ?? 0));
+  const stretch = b.planned > 0 ? (b.end - b.start) / b.planned : 1;
+  return round(base + (m[3] === "-" ? -1 : 1) * Number(m[4] ?? 0) * stretch);
 }
 
 // ---- Places on the route -------------------------------------------------------------------------------------------
@@ -403,15 +439,40 @@ export const ease = (u: number) => {
   return c * c * (3 - 2 * c);
 };
 
+/** How far along a change is, 0 to 1, for a share `u` of its time gone, by its ease (#258). */
+export function eased(name: Ease | undefined, u: number): number {
+  const c = Math.min(1, Math.max(0, u));
+  switch (name ?? "in-out") {
+    case "linear":
+      return c;
+    case "in":
+      return c * c;
+    case "out":
+      return 1 - (1 - c) * (1 - c);
+    case "hold":
+      return c >= 1 ? 1 : 0;
+    case "in-out":
+      return ease(c);
+    default:
+      throw new Error(`no ease "${name}" (${EASES.join(", ")})`);
+  }
+}
+
 /** How far a change starting at `at` and lasting `seconds` has come at `t`. */
-const progress = (t: number, at: number, seconds: number) => (seconds <= 0 ? (t >= at ? 1 : 0) : ease((t - at) / seconds));
+const progress = (t: number, at: number, seconds: number, how?: Ease) => (seconds <= 0 ? (t >= at ? 1 : 0) : eased(how, (t - at) / seconds));
+
+/** How long a change takes: its `seconds`, or up to its `until`. */
+export function lengthOf(k: Change, beats: BeatTime[]): number {
+  if (k.until === undefined) return k.seconds ?? 0;
+  return Math.max(0, timeOf(k.until, beats) - timeOf(k.at, beats));
+}
 
 /** Folds the changes that have begun by `t` into one value, each from where the last one left it. */
-function fold<K>(keys: K[], start: (k: K) => number, seconds: (k: K) => number, t: number, apply: (k: K, u: number) => void): void {
+function fold<K extends Change>(keys: K[], beats: BeatTime[], t: number, apply: (k: K, u: number) => void): void {
   for (const k of keys) {
-    const at = start(k);
+    const at = timeOf(k.at, beats);
     if (at > t) break;
-    apply(k, progress(t, at, seconds(k)));
+    apply(k, progress(t, at, lengthOf(k, beats), k.ease));
   }
 }
 
@@ -437,7 +498,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -475,6 +536,19 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     if (!k.facts?.length && !k.assume) throw new Error(`time "${k.at}" (${k.hour}): name the facts that give the hour, or say in "assume" why it is assumed`);
   }
   file.groups = file.groups.map(whoAndWhat);
+  // Intentions become keys and fights here, in memory: the file keeps the intents, hand keys fold after the compiled ones.
+  if (file.intents.length) {
+    const c = compileIntents(file.intents, file.groups, { time: (w) => timeOf(w, beats), place: (p) => place(route, p, named) });
+    file.groups = c.groups;
+    file.fights = [...file.fights, ...c.fights];
+  }
+  // Every change's ease and end must be readable.
+  const changes: Change[] = [...file.camera, ...(file.route?.keys ?? []), ...(file.snow?.keys ?? []), ...file.time, ...file.realms, ...file.moods, ...file.groups.flatMap((g) => g.keys)];
+  for (const k of changes) {
+    if (k.ease !== undefined && !EASES.includes(k.ease)) throw new Error(`the change at "${k.at}": no ease "${k.ease}" (${EASES.join(", ")})`);
+    if (k.until !== undefined && k.seconds !== undefined) throw new Error(`the change at "${k.at}": give seconds or until, not both`);
+    if (k.until !== undefined && timeOf(k.until, beats) < timeOf(k.at, beats)) throw new Error(`the change at "${k.at}": "until" comes before it`);
+  }
   for (const mood of ["danger", "relief", "night"]) ordered(`moods (${mood})`, file.moods.filter((m) => m.mood === mood));
   for (const g of file.groups) ordered(`group ${g.id}`, g.keys);
   for (const g of file.groups)
@@ -603,7 +677,7 @@ function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: 
     const f = g.count === 1 ? 0.5 : i / (g.count - 1);
     return [lerp(a[0], b[0], f), lerp(a[1], b[1], f)];
   });
-  fold(g.keys, (k) => timeOf(k.at, s.beats), (k) => k.seconds ?? 0, t, (k, u) => {
+  fold(g.keys, s.beats, t, (k, u) => {
     if (k.line || k.points) {
       const to = k.points ? k.points.map((p) => place(s.route, p, s.named)) : spread(place(s.route, k.line![0], s.named), place(s.route, k.line![1], s.named));
       const was = st.pts ?? to;
@@ -713,7 +787,7 @@ export function momentOf(s: Scene, t: number): Moment {
   // Camera: the place moves evenly in metres, the width by the same factor each moment.
   const cam = { x: 0, y: 0, w: 1 };
   let first = true;
-  fold(f.camera, (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => {
+  fold(f.camera, s.beats, t, (k, u) => {
     const [x, y] = place(s.route, k.look, s.named);
     if (first) [cam.x, cam.y, cam.w, first] = [x, y, k.width_km, false];
     else [cam.x, cam.y, cam.w] = [lerp(cam.x, x, u), lerp(cam.y, y, u), Math.exp(lerp(Math.log(cam.w), Math.log(k.width_km), u))];
@@ -728,7 +802,7 @@ export function momentOf(s: Scene, t: number): Moment {
   if (now) {
     // From where the step before left the light (each step is taken to end before the next begins) to this one.
     const before = begun[begun.length - 2] ?? now;
-    const u = progress(t, at(now.at), now.seconds ?? 0);
+    const u = progress(t, at(now.at), lengthOf(now, s.beats), now.ease);
     const rung = (l: Light) => (l === "night" ? "evening" : l);
     [light.rung, light.next, light.mix, light.hour] = [rung(before.light), rung(now.light), u, now.hour];
     if (light.rung === light.next || u >= 1) [light.rung, light.mix] = [light.next, 0];
@@ -736,12 +810,12 @@ export function momentOf(s: Scene, t: number): Moment {
   }
 
   const route = { to: 0 };
-  fold(f.route?.keys ?? [], (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (route.to = lerp(route.to, k.to, u)));
+  fold(f.route?.keys ?? [], s.beats, t, (k, u) => (route.to = lerp(route.to, k.to, u)));
 
   const moods: Moment["moods"] = [];
   for (const mood of ["night", "danger", "relief"] as const) {
     const m = { strength: 0, x: view.x, y: view.y, radius: 0 };
-    fold(f.moods.filter((k) => k.mood === mood), (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => {
+    fold(f.moods.filter((k) => k.mood === mood), s.beats, t, (k, u) => {
       m.strength = lerp(m.strength, k.strength, u);
       if (k.on) [m.x, m.y] = place(s.route, k.on, s.named);
       if (k.radius_km !== undefined) m.radius = k.radius_km * 1000;
@@ -798,12 +872,14 @@ export function momentOf(s: Scene, t: number): Moment {
     });
 
   let snow = 0;
-  fold(f.snow?.keys ?? [], (k) => at(k.at), (k) => k.seconds ?? 0, t, (k, u) => (snow = lerp(snow, k.strength, u)));
+  fold(f.snow?.keys ?? [], s.beats, t, (k, u) => (snow = lerp(snow, k.strength, u)));
 
   const texts: Moment["texts"] = [];
   for (const x of f.texts) {
     const [a, b] = [at(x.from), at(x.to)];
-    const alpha = Math.min(ease((t - a) / FADE), ease((b - t) / FADE));
+    // A fade of 0 is a cut: shown from its first moment to its last.
+    const fade = (d: number, n: number) => (n <= 0 ? (d >= 0 ? 1 : 0) : ease(d / n));
+    const alpha = Math.min(fade(t - a, x.fade_in ?? FADE), fade(b - t, x.fade_out ?? FADE));
     if (alpha <= 0.001) continue;
     texts.push({ text: x.text, kind: x.kind, alpha, ...(x.screen ? { screen: x.screen } : {}), ...(x.on ? { at: place(s.route, x.on, s.named) } : {}) });
   }
@@ -819,7 +895,7 @@ export function momentOf(s: Scene, t: number): Moment {
   if (last && last.year !== null) {
     const before = shown[shown.length - 2];
     const same = before && before.year === last.year && (before.campaign ?? "hannibal") === (last.campaign ?? "hannibal");
-    realms = { campaign: last.campaign ?? "hannibal", year: last.year, alpha: same ? 1 : progress(t, at(last.at), last.seconds ?? 0) };
+    realms = { campaign: last.campaign ?? "hannibal", year: last.year, alpha: same ? 1 : progress(t, at(last.at), lengthOf(last, s.beats), last.ease) };
   }
   const grows: Moment["grows"] = {};
   for (const g of f.grows) grows[g.area] = Math.min(1, Math.max(0, (t - at(g.at)) / (g.seconds ?? GROW)));
