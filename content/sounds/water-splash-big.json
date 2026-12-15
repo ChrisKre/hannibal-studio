@@ -1,0 +1,23 @@
+{
+  "id": "water-splash-big",
+  "kind": "effect",
+  "what": "A heavy body falling into water",
+  "stands_for": "the elephants slipping off the rafts",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "water-splash-big.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/qubodup/sounds/442773/",
+    "download": "https://cdn.freesound.org/previews/442/442773_71257-hq.ogg",
+    "author": "qubodup",
+    "title": "Big Water Splash",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "39bee4eb7bb3b7bc543f32b18f82365a9a2dee5e02e710552b31a5ceec0c35ab",
+  "seconds": 2.17
+}

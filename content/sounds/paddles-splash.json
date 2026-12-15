@@ -1,0 +1,23 @@
+{
+  "id": "paddles-splash",
+  "kind": "effect",
+  "what": "Paddles of small canoes dipping quickly, light splashes",
+  "stands_for": "the canoes in the lee of the big boats",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "paddles-splash.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/brunoboselli/sounds/249707/",
+    "download": "https://cdn.freesound.org/previews/249/249707_300738-hq.ogg",
+    "author": "brunoboselli",
+    "title": "Paddles rowing on a calm water stream",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "25404933dc593a82a585cfe1af3ea4dd27f569ab210424a2ffedf999e25cbcbd",
+  "seconds": 38.67
+}

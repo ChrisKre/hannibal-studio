@@ -1,0 +1,24 @@
+{
+  "id": "camp-murmur",
+  "kind": "ambience",
+  "what": "Many people talking far off, a camp at rest, no words understood",
+  "stands_for": "the army's camp on the bank",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "camp-murmur.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/trezz77/sounds/546676/",
+    "download": "https://cdn.freesound.org/previews/546/546676_5637404-hq.ogg",
+    "author": "trezz77",
+    "title": "Crowd talking / murmur",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "5ab88b8652a92c00e42abf1c88512e4f647feb8ca346877d6ce36e59e6e41270",
+  "seconds": 62.88,
+  "note": "A modern crowd: listen for words one could understand before it goes under a scene."
+}

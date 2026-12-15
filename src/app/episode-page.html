@@ -117,7 +117,7 @@ const stamp = (iso) => iso ? new Date(iso).toLocaleString([], { dateStyle: "medi
 const st = (t) => { document.getElementById("st").textContent = t; };
 let data = null, db = null, cur = "", open = null;
 /** "#ID" or "#ID/storyboard": the episode and its tab. */
-const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : t === "series" ? "plan" : "script"; focus = (id === "elements" || id === "series") && t ? t : null; };
+const route = () => { const [id, t] = location.hash.slice(1).split("/"); cur = id || ""; tab = t === "storyboard" ? "board" : t === "series" ? "plan" : "script"; focus = (id === "elements" || id === "sounds" || id === "series") && t ? t : null; };
 let focus = null;
 const notes = {}, made = {};
 const blank = () => ({ comments: [], ticks: {}, requests: [] });
@@ -170,6 +170,7 @@ function overview() {
     <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
     ${data.series ? `<h3>Series plan</h3><p><a href="#series">The showrunner's plan for the whole war</a>: ${data.series.arcs.length} arcs, ${data.series.introductions.length} introductions, ${Object.keys(data.series.episodes).length} episodes planned${data.series.openSetups.length ? `, ${data.series.openSetups.length} setups nothing pays off yet` : ""}. Comment on it there; the showrunner answers.</p>` : ""}
     ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show, each on its own canvas</a>: ${data.elements.length} elements, ${data.elements.filter((x) => x.status === "approved").length} approved.</p>` : ""}
+    ${data.sounds && data.sounds.length ? `<h3>Sounds</h3><p><a href="#sounds">Every sound and music track the films may use, to listen to</a>: ${data.sounds.length} in the catalogue, ${data.sounds.filter((x) => x.status === "wanted").length} still wanted, ${data.sounds.filter((x) => x.release.state === "released").length} released by you.</p>` : ""}
     <h3>About the whole series</h3>${comments("series", "series")}`;
 }
 
@@ -252,6 +253,28 @@ function planOf(e) {
   const lead = P ? `<p class="meta">The showrunner's blocks for this episode, in the order they play${S.run ? ` (run ${esc(S.run)})` : ""}. Frame blocks: ${esc(Math.round(frame * 100) / 100)} min of the episode. Comment or tick Agree on any block: it reaches the showrunner the next morning, and his answer shows under your comment.</p>`
     : `<p class="meta">The showrunner has not planned this episode yet.</p>`;
   return `<div class="grid"><div>${lead}${body}</div><aside>${side}</aside></div>`;
+}
+
+/** The sound catalogue (#323): what each sound is, its source and licence, a player, a tick and comments. */
+function soundsPage() {
+  document.getElementById("where").textContent = "Sounds";
+  const open = (x) => mine("sounds").comments.filter((c) => c.on === "sound:" + x.id).length;
+  const kinds = ["ambience", "effect", "sting", "music"];
+  const sorted = [...data.sounds].sort((a, b) => kinds.indexOf(a.kind) - kinds.indexOf(b.kind) || a.id.localeCompare(b.id));
+  const rows = sorted.map((x) => `<tr class="go" data-go="sounds/${esc(x.id)}"><td><a href="#sounds/${esc(x.id)}">${esc(x.id)}</a>${x.gesture ? " <span class=\"badge\">gesture</span>" : ""}</td><td>${esc(x.kind)}</td><td>${esc(x.status)} v${Number(x.version)}<br><span class="rel ${esc(x.release.state)}">${esc(x.release.state)}</span></td><td>${esc(x.licence_name || "")}</td><td class="n">${x.seconds ? esc(x.seconds.toFixed(1)) + " s" : ""}</td><td class="n">${open(x) || ""}</td></tr>`).join("");
+  const cards = sorted.map((x) => `<article class="card" id="sound-${esc(x.id)}"><div class="in">
+    <header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">${esc(x.kind)} · ${esc(x.status)} v${Number(x.version)}</span><span class="rel ${esc(x.release.state)}">${esc(x.release.state)}</span>${x.gesture ? `<span class="badge">gesture</span>` : ""}${x.audio ? tick("sounds", "sound:" + x.id, "Sounds right") : ""}</header>
+    ${x.audio ? `<audio controls preload="none" src="${esc(x.audio)}" style="width:100%;margin:6px 0"></audio>` : `<div class="noimg">${x.status === "wanted" ? "Wanted: no file found yet" : "The file is not beside this page (it lives in your private library)"}</div>`}
+    <p class="meta">${esc(x.release.why)}.${x.release.state !== "released" && x.status !== "wanted" ? ` To release it as you hear it, run <code>npm run release -- sound:${esc(x.id)}</code> in your own terminal.` : ""}</p>
+    <p><b>${esc(x.what)}</b></p>
+    <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd>${x.mood ? `<dt>Mood</dt><dd>${esc(x.mood)}${x.tempo ? `, ${Number(x.tempo)} bpm` : ""}</dd>` : ""}${x.loop ? `<dt>Loop</dt><dd>plays seamlessly as a loop</dd>` : ""}
+    ${x.source ? `<dt>Source</dt><dd><a href="${esc(x.source.page)}" target="_blank" rel="noopener">${esc(x.source.title || x.source.page)}</a> by ${esc(x.source.author)} (${esc(x.source.site)})</dd>` : ""}
+    ${x.licence ? `<dt>Licence</dt><dd>${x.licence_url ? `<a href="${esc(x.licence_url)}" target="_blank" rel="noopener">${esc(x.licence_name)}</a>` : esc(x.licence_name)}${x.credit ? `<br>Credit: ${esc(x.credit)}` : ""}</dd>` : ""}
+    ${x.for && x.for.length ? `<dt>Wanted for</dt><dd>${esc(x.for.join(", "))}</dd>` : ""}${x.note ? `<dt>Note</dt><dd>${esc(x.note)}</dd>` : ""}</dl>
+    ${comments("sounds", "sound:" + x.id)}</div></article>`).join("");
+  return `<a class="back" href="#">← Series overview</a><h1>Sounds</h1><p class="lead">Every sound effect, ambience, sting and music track a film may use, from the catalogue in git (<code>npm run sounds</code>). Each has its source and a licence that allows videos that earn money; the check refuses any other. Listen, tick what sounds right, comment on what should change. A tick is your note: a sound is approved only by its release (<code>npm run release -- sound:ID</code> in your own terminal), which lapses as soon as its file changes. Wanted sounds have no file yet.</p>
+    <table class="stack"><thead><tr><th>Sound</th><th>Kind</th><th>Status</th><th>Licence</th><th>Length</th><th>Comments</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="board">${cards}</div><h3>About the sound as a whole</h3>${comments("sounds", "sounds")}`;
 }
 
 /** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
@@ -518,10 +541,10 @@ function orphans(e, b) {
 function render() {
   const e = cur && ep(cur);
   const y = window.scrollY;
-  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "series" && data.series ? seriesPage() : overview();
+  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "sounds" && data.sounds ? soundsPage() : cur === "series" && data.series ? seriesPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
   window.scrollTo(0, y);
-  if (focus) { const el = document.getElementById(cur === "series" ? focus : "element-" + focus); focus = null; if (el) el.scrollIntoView(); }
+  if (focus) { const el = document.getElementById(cur === "series" ? focus : (cur === "sounds" ? "sound-" : "element-") + focus); focus = null; if (el) el.scrollIntoView(); }
 }
 
 /** A message where it is seen wherever the page is scrolled; an error stays until it is retried or closed. */
@@ -567,7 +590,7 @@ function put(page, kind, item, on) {
     render();
   });
 }
-const here = () => cur === "elements" ? "elements" : cur && ep(cur) ? cur : "series";
+const here = () => cur === "elements" ? "elements" : cur === "sounds" ? "sounds" : cur && ep(cur) ? cur : "series";
 
 document.addEventListener("click", (ev) => {
   try { onClick(ev); } catch (err) {
