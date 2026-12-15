@@ -9,7 +9,7 @@
  * open by a crash is still on disk; the page offers to resume or discard it.
  *
  *   GET  /scenes.json              the scene list
- *   GET  /checks?scene=            what the checks say about a scene now, by object (the ground check)
+ *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object
  *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
  *   POST /session/apply            {ops, note?} as one batch by the owner
  *   POST /session/undo | /redo     the last batch back, or again
@@ -25,8 +25,8 @@ import { join } from "node:path";
 import { body, serveSite } from "../map/stills.ts";
 import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
-import { drawnGround, type DrawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { Studio } from "./journal.ts";
+import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
 
@@ -85,30 +85,37 @@ export function sessionState(studio: Studio) {
   };
 }
 
-/** What the checks say about a scene now, by object (`groups/ID`); for a scene that cannot be read, `scene`. */
-export type Checks = Record<string, string[]>;
+/** What the checks say about a scene now: its errors and warnings, and which object each one is about where it says. */
+export interface Checks {
+  errors: string[];
+  warnings: string[];
+  /** By target (`groups/ID`, `places/ID`, `texts/2` …): the problems that name it. */
+  objects: Record<string, string[]>;
+}
 
-/** The checks a change runs at once: the ground check (#250) for now; the rest of the scene's checks come with #253. */
-export function sceneChecks(root: string, id: string, grounds: Map<string, DrawnGround | null> = new Map()): Checks {
-  let s;
+/** The object a problem names: `groups/ID: …`, `group ID …` (pace, ground), or none. */
+export function problemTarget(text: string): string | null {
+  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys)\/([\w-]+)/.exec(text);
+  if (path) return `${path[1]}/${path[2]}`;
+  const group = /^group ([\w-]+)/.exec(text);
+  return group ? `groups/${group[1]}` : null;
+}
+
+/** The scene's part of `npm run check` (evidence, realms, pace, ground where the stage is built, hand edits), by object (#253). */
+export function sceneChecks(root: string, id: string): Checks {
+  let p;
   try {
-    s = loadScene(root, id);
+    [p] = checkScenes(root, [id]);
   } catch (e) {
-    return { scene: [(e as Error).message] };
+    // A check that cannot run is an error of its own: it blocks keep, and says why.
+    return { errors: [`the checks could not run: ${(e as Error).message}`], warnings: [], objects: {} };
   }
-  if (!grounds.has(s.file.stage)) {
-    try {
-      grounds.set(s.file.stage, drawnGround(root, s.file.stage));
-    } catch {
-      grounds.set(s.file.stage, null);
-    }
+  const objects: Record<string, string[]> = {};
+  for (const text of [...p!.errors, ...p!.warnings]) {
+    const t = problemTarget(text);
+    if (t) (objects[t] ??= []).push(text);
   }
-  const g = grounds.get(s.file.stage);
-  const out: Checks = {};
-  if (!g) return out;
-  const spans = groundSpans(s, g);
-  for (const group of new Set(spans.map((x) => x.group))) out[`groups/${group}`] = groundProblems(s, spans.filter((x) => x.group === group));
-  return out;
+  return { errors: p!.errors, warnings: p!.warnings, objects };
 }
 
 export interface StudioServerOptions {
@@ -125,9 +132,7 @@ export interface StudioServerOptions {
 export async function startStudio(root: string, opts: StudioServerOptions = {}): Promise<{ server: Server; url: string; studio: Studio }> {
   const look = opts.look ?? { look: FILM_LOOK };
   const studio = new Studio(root, opts.journal ? { dir: opts.journal } : {});
-  // Built stages read once per server: their ground does not change while the editor runs.
-  const grounds = new Map<string, DrawnGround | null>();
-  const checksOf = (scenes: string[]) => Object.fromEntries(scenes.map((id) => [id, sceneChecks(root, id, grounds)]));
+  const checksOf = (scenes: string[]) => Object.fromEntries(scenes.map((id) => [id, sceneChecks(root, id)]));
   const send = (res: ServerResponse, status: number, value: unknown) => {
     res.statusCode = status;
     res.setHeader("Content-Type", "application/json");
@@ -173,7 +178,12 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
             const scenes = studio.discard({ force: url.searchParams.get("force") === "1" });
             return send(res, 200, { scenes, checks: checksOf(scenes), session: sessionState(studio) });
           }
-          if (what === "keep") return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: sessionState(studio) });
+          if (what === "keep") {
+            // No keep while a touched scene breaks the checks (#253): errors block, warnings do not.
+            const broken = Object.entries(checksOf(sessionState(studio).scenes)).filter(([, c]) => c.errors.length);
+            if (broken.length) throw new Refused(`the checks find errors in ${broken.map(([id, c]) => `${id} (${c.errors.length})`).join(", ")}; fix them, undo, or discard`);
+            return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: sessionState(studio) });
+          }
         } catch (e) {
           if (e instanceof Refused || e instanceof SyntaxError) return send(res, 409, { refused: e.message, session: sessionState(studio) });
           throw e;

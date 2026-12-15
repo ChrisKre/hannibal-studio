@@ -18,6 +18,7 @@ import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { loadScene } from "../scene/command.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
+import { handEditProblems } from "../studio/evidence.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
@@ -536,6 +537,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     const events = new Set(p.ids("events"));
     each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
   }
+  // Hand edits keep their evidence (#254): a locked thing says what backs it.
+  if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) each<SceneFile>("scenes", (id, f) => handEditProblems(f).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
   // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
   if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
     for (const id of p.ids("scenes")) {

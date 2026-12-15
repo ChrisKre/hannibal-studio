@@ -205,3 +205,14 @@ export function retimeOp(scene: string, target: string, field: string, written: 
   if (field !== "at" && field !== "from" && field !== "to") throw new Error(`no time "${field}" to set`);
   return { op: "retime", scene, target, [field]: written };
 }
+
+/** The thing at a target of the file as written ("groups/g", "texts/2", "places/furt"), or null. */
+export function getThing(file: unknown, target: string): Record<string, unknown> | null {
+  let at: unknown = file;
+  for (const seg of target.split("/")) {
+    if (Array.isArray(at)) at = at.find((x) => typeof x === "object" && x !== null && (x as { id?: unknown }).id === seg) ?? (/^\d+$/.test(seg) ? at[Number(seg)] : undefined);
+    else if (typeof at === "object" && at !== null) at = (at as Record<string, unknown>)[seg];
+    else return null;
+  }
+  return typeof at === "object" && at !== null && !Array.isArray(at) ? (at as Record<string, unknown>) : null;
+}

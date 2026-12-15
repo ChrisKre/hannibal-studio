@@ -50,7 +50,7 @@ const sceneFile: SceneFile = {
     { at: "eins", look: { route: 0 }, width_km: 4 },
     { at: "zwei", seconds: 2, look: { route: 1 }, width_km: 16 },
   ],
-  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.5, 0.7] }] }],
+  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.21, 0.41] }] }],
   texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
 };
 
@@ -199,7 +199,7 @@ test("Session: each change is a step that undo and redo walk, writing the file a
   assert.equal((await post(url, "session/apply", rename("Tag 10"))).session.batches, 1);
   assert.equal(textOf(dir), "Tag 10");
   const two = await post(url, "session/apply", { ...rename("Tag 11"), note: "the owner's word" });
-  assert.deepEqual([two.session.open, two.session.batches, two.session.scenes, two.scenes], [true, 2, ["s"], ["s"]]);
+  assert.deepEqual([two.status, two.refused, two.session.open, two.session.batches, two.session.scenes, two.scenes], [200, undefined, true, 2, ["s"], ["s"]]);
   assert.equal(textOf(dir), "Tag 11");
   assert.equal((await post(url, "session/undo")).session.redo, 1);
   assert.equal(textOf(dir), "Tag 10");
@@ -364,13 +364,14 @@ test("Drag: a move and its lock are one undo step; the ground check runs at once
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify({ ...sceneFile, places: { furt: { at: [1000, 500], why: "invented" } }, groups: [...sceneFile.groups, boat] }));
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const before = (await (await fetch(`${url}checks?scene=s`)).json()) as { checks: Record<string, Record<string, string[]>> };
-  assert.deepEqual(Object.keys(before.checks.s!), ["groups/b"]);
-  assert.match(before.checks.s!["groups/b"]![0]!, /a boat floats, but stands on land/);
+  type C = { checks: Record<string, { errors: string[]; objects: Record<string, string[]> }> };
+  const before = (await (await fetch(`${url}checks?scene=s`)).json()) as C;
+  assert.deepEqual(Object.keys(before.checks.s!.objects), ["groups/b"]);
+  assert.match(before.checks.s!.objects["groups/b"]![0]!, /a boat floats, but stands on land/);
   assert.equal((await fetch(`${url}checks?scene=..%2Fx`)).status, 404);
-  const r = (await (await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "move", scene: "s", target: "places/furt", by: [250, -120] }, { op: "lock", scene: "s", target: "places/furt" }], note: "gezogen" }) })).json()) as { checks: Record<string, Record<string, string[]>>; session: { batches: number; steps: number } };
+  const r = (await (await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "move", scene: "s", target: "places/furt", by: [250, -120] }, { op: "lock", scene: "s", target: "places/furt" }], note: "gezogen" }) })).json()) as C & { session: { batches: number; steps: number } };
   assert.deepEqual([r.session.batches, r.session.steps], [1, 2]);
-  assert.ok(r.checks.s!["groups/b"], "the ground check runs with every change");
+  assert.ok(r.checks.s!.objects["groups/b"], "the ground check runs with every change");
   const file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   assert.deepEqual(file.places!.furt, { at: [1250, 380], why: "invented", locked: true });
   // One undo takes back the move and the lock together.
@@ -396,4 +397,33 @@ test("Retime: a second is written as beat + offset, never bare seconds; a text a
   await post(url, "session/apply", { ops: [retimeOp("s", "groups/g", "keys/1", beatTime(beats, 5.2))] });
   const file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   assert.deepEqual([file.texts[0]!.from, file.texts[0]!.locked, file.groups[0]!.keys[1]!.at], ["zwei +0.5", true, "zwei +1.7"]);
+});
+
+// ---- Checks on every change (#253), evidence for hand edits (#254) ---------------------------------------------------
+
+test("Evidence: a thing changed by hand says what backs it; the check names it, and keep waits until it does", async () => {
+  const { backing, handEditProblems } = await import("../src/studio/evidence.ts");
+  assert.deepEqual([backing({ facts: ["f"] }), backing({ assume: "x" }), backing({ why: " " }), backing({ without_fact: "label" }), backing({})], ["facts", "assume", null, "without_fact", null]);
+  assert.deepEqual(handEditProblems({ ...sceneFile, places: { a: { at: [0, 0], why: "", locked: true }, b: { at: [0, 0], why: "ford" } }, groups: [{ ...sceneFile.groups[0]!, locked: true }], texts: [{ ...sceneFile.texts[0]!, locked: true }] }), [
+    "places/a: placed by hand; say why it stands there in one line (why), or name its facts",
+    "groups/g: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)",
+  ]);
+  const { problemTarget } = await import("../src/studio/serve.ts");
+  assert.deepEqual([problemTarget("groups/g: changed by hand"), problemTarget("group hanno moves too fast"), problemTarget("a film uses x")], ["groups/g", "groups/hanno", null]);
+  const dir = inventedRepo();
+  const { server, url } = await startStudio(dir, { keep: { push: false } });
+  servers.push(server);
+  const clean = (await (await fetch(`${url}checks?scene=s`)).json()) as { checks: Record<string, { errors: string[]; warnings: string[]; objects: Record<string, string[]> }> };
+  assert.deepEqual(clean.checks.s!.errors, []);
+  const moved = (await (await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "move", scene: "s", target: "groups/g", by: [100, 0] }, { op: "lock", scene: "s", target: "groups/g" }] }) })).json()) as { checks: typeof clean.checks };
+  assert.match(moved.checks.s!.errors.join("\n"), /groups\/g: changed by hand/);
+  assert.ok(moved.checks.s!.objects["groups/g"]?.length);
+  const refused = await post(url, "session/keep");
+  assert.equal(refused.status, 409);
+  assert.match(refused.refused ?? "", /the checks find errors in s \(1\)/);
+  assert.equal(refused.session.open, true, "a refused keep leaves the session open");
+  const why = (await (await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "set", scene: "s", target: "groups/g", field: "why", value: "the column keeps to the valley floor" }] }) })).json()) as { checks: typeof clean.checks };
+  assert.deepEqual(why.checks.s!.errors, []);
+  const kept = await post(url, "session/keep");
+  assert.equal(kept.status, 200, kept.refused);
 });

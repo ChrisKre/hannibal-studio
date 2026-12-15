@@ -10,7 +10,22 @@ import { momentOf, type Scene, type Script, type View } from "../scene/model.ts"
 import { type Assets, drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
-import { beatTime, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
+import { backing } from "../studio/evidence.ts";
+import { beatTime, getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
+
+/** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
+interface Checks {
+  errors: string[];
+  warnings: string[];
+  objects: Record<string, string[]>;
+}
+/** The object a problem names (as src/studio/serve.ts `problemTarget`). */
+const problemTarget = (text: string): string | null => {
+  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys)\/([\w-]+)/.exec(text);
+  if (path) return `${path[1]}/${path[2]}`;
+  const group = /^group ([\w-]+)/.exec(text);
+  return group ? `groups/${group[1]}` : null;
+};
 
 const CSS = `
 body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
@@ -39,6 +54,10 @@ h1{font-size:16px;margin:4px 0 10px 70px}
 #session .ask{margin-top:6px;padding:6px;border:1px solid #a0503a;border-radius:3px;background:#3a1f17}
 #session .done{margin-top:6px;color:#c8e0a0}
 #session ol{margin:4px 0 0 18px;padding:0;color:#b8a789}
+#checks{font:12px/1.45 system-ui,sans-serif;border:1px solid #4a3426;border-radius:4px;padding:8px;margin:0 0 12px;background:#2a1d15;max-height:180px;overflow:auto}
+#checks .err{color:#ff9a7a;margin-top:3px}
+#checks .warn{color:#d8c48a;margin-top:3px}
+#checks .link{cursor:pointer;text-decoration:underline dotted}
 #inspector{font:12px/1.5 system-ui,sans-serif;border:1px solid #6b4c38;border-radius:4px;padding:8px;margin:0 0 12px;background:#2e2017}
 #inspector h2{font:bold 13px system-ui,sans-serif;margin:0 0 4px;color:#f0d8a8}
 #inspector dl{display:grid;grid-template-columns:90px 1fr;gap:2px 8px;margin:0}
@@ -82,7 +101,7 @@ export interface Session {
 }
 
 /** Asks the server for a session action; a refusal comes back as `refused` with the session as it stands. */
-export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Record<string, string[]>>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
+export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Checks>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
   const r = await fetch(path, payload === undefined ? { method: "POST" } : { method: "POST", body: JSON.stringify(payload) });
   const text = await r.text();
   try {
@@ -116,6 +135,7 @@ export async function main(): Promise<void> {
   const beatList = el("div", {});
   const sessionBox = el("div", { id: "session" });
   const inspector = el("div", { id: "inspector" });
+  const checkBox = el("div", { id: "checks" });
   const layerList = el("div", { id: "layers" });
   let beats: HTMLElement[] = [];
   const buildBeats = () => {
@@ -137,7 +157,7 @@ export async function main(): Promise<void> {
   buildBeats();
   document.body.append(
     el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), status),
-    el("div", { id: "side" }, title, sessionBox, inspector, layerList, beatList),
+    el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
   );
 
   const ctx = canvas.getContext("2d")!;
@@ -159,8 +179,24 @@ export async function main(): Promise<void> {
   // ---- Selection and the inspector (#249) ---------------------------------------------------------------------------
   let selected: string | null = null;
   let all: Obj[] = [];
-  /** What the checks say about this scene now, by object (the ground check, #250). */
-  let checks: Record<string, string[]> = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Record<string, string[]>> }).checks?.[name] ?? {};
+  /** What the scene's checks say now (#253): errors, warnings and the object each names. */
+  let checks: Checks = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Checks> }).checks?.[name] ?? { errors: [], warnings: [], objects: {} };
+  const showChecks = () => {
+    const line = (text: string, cls: string) => {
+      const d = el("div", { class: cls }, text);
+      const target = problemTarget(text);
+      if (target) {
+        d.classList.add("link");
+        d.addEventListener("click", () => select(target));
+      }
+      return d;
+    };
+    checkBox.replaceChildren(
+      el("div", {}, el("b", {}, "Prüfungen "), checks.errors.length || checks.warnings.length ? `${checks.errors.length} Fehler, ${checks.warnings.length} Warnungen` : "alles in Ordnung"),
+      ...checks.errors.map((x) => line(x, "err")),
+      ...checks.warnings.map((x) => line(x, "warn")),
+    );
+  };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
   const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
@@ -172,7 +208,7 @@ export async function main(): Promise<void> {
       ...[...byLayer].map(([layer, list]) => {
         const d = el("details", { open: "" }, el("summary", {}, `${LAYER_NAMES[layer] ?? layer} (${list.length})`));
         for (const o of list) {
-          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${checks[o.target] ? "⚠ " : ""}${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
+          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${checks.objects[o.target] ? "⚠ " : ""}${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
           row.addEventListener("click", () => select(o.target));
           d.append(row);
         }
@@ -197,14 +233,58 @@ export async function main(): Promise<void> {
     if (o.note) rows.push(["Notiz", o.note]);
     for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
-    for (const c of checks[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
+    for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
     if (MOVABLE.test(o.target)) rows.push(["ziehen", "Ausgewähltes im Bild ziehen verschiebt es (eine Gruppe ganz; mit Alt nur ihren Schlüssel zu dieser Sekunde) und sperrt es."]);
     inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), ...(o.times.length ? [strip(o)] : []), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
   };
+  // ---- Evidence for hand edits (#254) ----------------------------------------------------------------------------------
+  /**
+   * Before a hand edit: a thing nothing backs needs a one-line why; a thing backed by facts asks whether they still hold
+   * for the new place. Resolves to the extra operations (a `set why`), or null when the owner cancels. The editor never
+   * writes a fact or a citation.
+   */
+  const evidenceFor = (o: Obj, what: string): Promise<Record<string, unknown>[] | null> => {
+    const raw = getThing(scene.file, o.target);
+    const has = raw ? backing(raw) : null;
+    if (has === "assume" || has === "why" || has === "without_fact" || (has === "facts" && what !== "move")) return Promise.resolve([]);
+    return new Promise((done) => {
+      const input = el("input", { type: "text", placeholder: "warum hier und so, in einem Satz", style: "width:100%;box-sizing:border-box;margin-top:4px" }) as HTMLInputElement;
+      const ok = el("button", {}, "Mit diesem Warum");
+      const still = el("button", {}, "Die Fakten gelten noch");
+      const no = el("button", {}, "Abbrechen");
+      const box = el(
+        "div",
+        { class: "ask", id: "why" },
+        el("div", {}, has === "facts" ? `${o.label} stützt sich auf ${(raw!.facts ?? []).join(", ")}. Gilt das auch für den neuen Ort? Sonst sag in einem Satz, warum es dort steht.` : `${o.label} hat keinen Fakt und kein Warum. Sag in einem Satz, warum es ${what === "move" ? "dort steht" : "dann geschieht"}; der Film behauptet sonst etwas, das keine Quelle sagt.`),
+        input,
+        el("div", { class: "row" }, ok, ...(has === "facts" ? [still] : []), no),
+      );
+      const finish = (v: Record<string, unknown>[] | null) => {
+        box.remove();
+        done(v);
+      };
+      ok.addEventListener("click", () => {
+        const why = input.value.trim();
+        if (!why) return input.focus();
+        finish([{ op: "set", scene: name, target: o.target, field: "why", value: why }]);
+      });
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") ok.click();
+        e.stopPropagation();
+      });
+      still.addEventListener("click", () => finish([]));
+      no.addEventListener("click", () => finish(null));
+      inspector.prepend(box);
+      input.focus();
+    });
+  };
+
   // ---- Retiming (#251): a time is set as beat + offset, one undo step with the lock ----------------------------------
-  const retime = (o: Obj, field: string, second: number) => {
+  const retime = async (o: Obj, field: string, second: number) => {
     const written = beatTime(scene.beats, Math.min(scene.seconds, Math.max(0, second)));
-    const ops: Record<string, unknown>[] = [retimeOp(name, o.target, field, written)];
+    const extra = await evidenceFor(o, "retime");
+    if (!extra) return showInspector();
+    const ops: Record<string, unknown>[] = [retimeOp(name, o.target, field, written), ...extra];
     if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
     return act("/session/apply", { ops, note: `${field} auf ${written}` });
   };
@@ -261,7 +341,7 @@ export async function main(): Promise<void> {
   /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
     const shown = spots(scene, m, v, canvas.width, canvas.height, scale);
-    for (const p of shown.filter((x) => checks[x.target])) {
+    for (const p of shown.filter((x) => checks.objects[x.target])) {
       ctx.save();
       ctx.strokeStyle = "#ff6a4a";
       ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
@@ -351,6 +431,9 @@ export async function main(): Promise<void> {
       const k = times.filter((w) => w.second !== null && w.second <= t + 1e-6).at(-1) ?? times[0]!;
       ops.push({ op: "move", scene: name, target: `${target}/${k.field}`, by });
     } else ops.push({ op: "move", scene: name, target, by });
+    const extra = await evidenceFor(o, "move");
+    if (!extra) return redraw();
+    ops.push(...extra);
     if (!o.locked) ops.push({ op: "lock", scene: name, target });
     await act("/session/apply", { ops, note: `gezogen um ${by[0]} m Ost, ${by[1]} m Nord` });
   };
@@ -369,7 +452,8 @@ export async function main(): Promise<void> {
       if (s.last.length) kids.push(el("ol", { start: String(Math.max(1, s.steps - s.last.length + 1)) }, ...s.last.map((e) => el("li", {}, `${e.op}${e.target ? ` ${e.target}` : ""}${e.scene !== name ? ` (${e.scene})` : ""}${e.note ? `: ${e.note}` : ""}`))));
       if (s.outside.length) kids.push(el("div", { class: "ask" }, `Von außen geändert, seit die Sitzung sie schrieb: ${s.outside.join(", ")}.`));
       const discard = el("button", { class: "warn", title: "Jede berührte Szene so zurückschreiben, wie sie zu Beginn war" }, "Sitzung verwerfen");
-      const keepIt = el("button", { title: "Die Änderungen auf einem Branch edit/SZENE-DATUM festhalten und einen Pull Request öffnen" }, "Behalten …");
+      const keepIt = el("button", { title: checks.errors.length ? "Erst die Fehler der Prüfungen beheben (oder zurücknehmen)" : "Die Änderungen auf einem Branch edit/SZENE-DATUM festhalten und einen Pull Request öffnen" }, "Behalten …");
+      if (checks.errors.length) keepIt.setAttribute("disabled", "");
       discard.addEventListener("click", () => ask(`${s.scenes.join(", ")} so zurückschreiben, wie ${s.scenes.length === 1 ? "sie" : "sie alle"} zu Beginn der Sitzung ${s.scenes.length === 1 ? "war" : "waren"}?`, "Ja, verwerfen", () => act("/session/discard")));
       keepIt.addEventListener("click", () => ask(`${s.batches} ${s.batches === 1 ? "Änderung" : "Änderungen"} an ${s.scenes.join(", ")} auf einem Branch festhalten und einen Pull Request öffnen?`, "Ja, behalten", () => act("/session/keep")));
       kids.push(el("div", { class: "row" }, discard, keepIt));
@@ -390,7 +474,10 @@ export async function main(): Promise<void> {
     const r = await sessionCall(path, payload);
     session = r.session;
     message = null;
-    if (r.checks?.[name]) checks = r.checks[name]!;
+    if (r.checks?.[name]) {
+      checks = r.checks[name]!;
+      showChecks();
+    }
     if (r.refused) {
       if (path === "/session/discard" && session.outside.length) {
         ask(`${r.refused}. Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
@@ -555,6 +642,7 @@ export async function main(): Promise<void> {
   setFree(true);
   showLayers();
   showInspector();
+  showChecks();
   addEventListener("keydown", (e) => {
     if (e.key === "Escape") select(null);
   });
