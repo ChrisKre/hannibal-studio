@@ -2,6 +2,18 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 15 December 2026: the finished film, without DaVinci
+
+Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannibal-studio/issues/322) ([finished-film](design/finished-film.md)), all five questions as recommended.
+
+| Decision | Why |
+|---|---|
+| **The studio delivers the finished film; DaVinci is optional** (owner, 15 Dec, Harness thread). Voice, sound effects, music, mix, intro, end screen, subtitles and chapters are made by the studio from the files; the agent places them first, the owner listens and picks. This replaces "Final cutting stays outside" (5 Dec) and the DaVinci part of "A studio app is where videos are assembled" (6 Dec) | The owner is not a videographer. The final cut was the only step of the way that needed a video editor's craft, and his time goes to taste and truth |
+| **Where music comes from is decided after a comparison with samples**: a paid stock library, music under open licences, and music generated for the studio, with their licence terms for videos that earn money ([#323](https://github.com/ChrisKre/hannibal-studio/issues/323)) | A track without a clear licence can bring a copyright claim or take the video's income |
+| **Sound starts sparse**: voice, music and a few cues, made richer by the owner's picks | A documentary's sound is easier to get right first; richness is a matter of taste |
+| **Subtitles are a German SRT file uploaded beside the video**, not burned into the picture | Viewers switch them on; YouTube translates them for other languages |
+| **The ProRes layers for DaVinci stay an option of the release command**, no longer a step of the way ([#16](https://github.com/ChrisKre/hannibal-studio/issues/16), [#35](https://github.com/ChrisKre/hannibal-studio/issues/35)) | Nothing is lost if a cut by hand is ever wanted |
+
 ## 15 December 2026: only the editor works
 
 | Decision | Why |

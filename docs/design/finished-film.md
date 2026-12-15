@@ -1,6 +1,6 @@
 # Design topic: the finished film, without DaVinci
 
-**Status: open.** Nothing here is decided. This is the Harness thread's answer to the owner's question of 15 December 2026, "What else would you improve? Think big. The goal is to maximize collaboration of agent and user for battle map video creation. The user is not a videographer.", and his pick of this piece first. Discussion [#322](https://github.com/ChrisKre/hannibal-studio/issues/322). It would replace two decisions in [decisions.md](../decisions.md) ("Final cutting stays outside", 5 Dec, and the DaVinci part of "A studio app is where videos are assembled", 6 Dec) only when the owner says so.
+**Status: decided** (owner, 15 Dec: all five questions as recommended, [decisions](../decisions.md)). The stories are not `ready` yet. This is the Harness thread's answer to the owner's question of 15 December 2026, "What else would you improve? Think big. The goal is to maximize collaboration of agent and user for battle map video creation. The user is not a videographer.", and his pick of this piece first. Discussion [#322](https://github.com/ChrisKre/hannibal-studio/issues/322). It replaces two decisions in [decisions.md](../decisions.md): "Final cutting stays outside" (5 Dec) and the DaVinci part of "A studio app is where videos are assembled" (6 Dec).
 
 ## The problem in one paragraph
 
@@ -81,14 +81,16 @@ Sound review joins the storyboard and pins (#301) on the Episode pages: play a p
 | 5 | Mix, measures, release master, intro/end/subtitles/chapters | **The Rhône half as the first finished film** the owner could upload |
 | 6 | Sound review on the Episode pages | The owner's first sound round |
 
-## Open questions for the owner
+## Questions the owner decided (15 Dec)
 
-1. **Replace "final cutting stays outside"** with "the studio delivers the finished film; DaVinci is optional"? Recommended: yes. Your time goes to picking, not cutting.
-2. **Where music comes from**: a paid stock library with a licence for monetized videos, free music under open licences (fewer good tracks), or music generated for the studio (licence terms differ by service). Recommended: compare all three with samples before deciding; a story researches the terms.
-3. **How much sound**: sparse (a documentary: voice, music, a few cues) or rich (a film: hooves, water, crowds under every scene)? Recommended: sparse to begin with, made richer by your picks.
-4. **Subtitles**: a German SRT file uploaded beside the video (viewers switch them on), or burned into the picture? Recommended: SRT. YouTube translates it for other languages.
-5. **Does the DaVinci hand-off stay planned** (#16, #35)? Recommended: keep the ProRes layers as an option, but stop treating them as a step of the way.
+All five as recommended ([decisions](../decisions.md)):
+
+1. ~~Replace "final cutting stays outside"?~~ **Yes**: the studio delivers the finished film; DaVinci is optional.
+2. ~~Where music comes from?~~ **Compared first**: a paid stock library, music under open licences and music generated for the studio, with samples and licence terms, before one is picked (#323).
+3. ~~How much sound?~~ **Sparse to begin with**: voice, music, a few cues, made richer by the owner's picks.
+4. ~~Subtitles?~~ **A German SRT file** uploaded beside the video, not burned in.
+5. ~~Does the DaVinci hand-off stay planned (#16, #35)?~~ **As an option** of the release command, no longer a step of the way.
 
 ## Stories
 
-Under discussion [#322](https://github.com/ChrisKre/hannibal-studio/issues/322), milestone 2 Alps video, none `ready`: #116 voice (exists), #323 sound catalogue, #324 cues, #325 music, #326 mix and measures, #327 release master (Export lane), #328 sound review (Studio app lane). They are built only after the owner decides the questions above and labels them `ready`.
+Under discussion [#322](https://github.com/ChrisKre/hannibal-studio/issues/322), milestone 2 Alps video, none `ready`: #116 voice (exists), #323 sound catalogue, #324 cues, #325 music, #326 mix and measures, #327 release master (Export lane), #328 sound review (Studio app lane). They are built once the owner labels them `ready`.

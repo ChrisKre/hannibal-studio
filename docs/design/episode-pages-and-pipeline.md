@@ -27,7 +27,7 @@ Three parts, then:
 | Release rule | Decided 6 Dec: before release the owner approves every questionable fact the video uses, plus a random sample of about 10 | The step from `review` to `locked` |
 | Owner pages | "Book gate checks" (artifact `3f6175d8-…`): a private page that saves the owner's ticks and notes; the daily Read run turns new notes into issues ([routines](../routines.md#read-daily), step 7) | The episode page works the same way |
 | Voice | Decided 5 Dec: German text-to-speech made by the studio, chosen in step 2; beat lengths then come from the audio ([plan](../plan.md)) | A step of its own in the pipeline |
-| Final cut | Decided 6 Dec: clips, subtitles and a timeline file go to DaVinci; cut, colour, music there ([decisions](../decisions.md)) | The last steps |
+| Final cut | Decided 15 Dec: the studio makes the finished film (voice, sound, music, mix, intro, end, subtitles); DaVinci is optional ([finished-film](finished-film.md), [decisions](../decisions.md)). Before: clips, subtitles and a timeline file went to DaVinci (6 Dec) | The last steps |
 
 ## Part 1: the episode page
 
@@ -111,8 +111,8 @@ Like the script's review, each beat's brief records which version of the beat it
 | 7 | **Draft film** with DRAFT and TEST marks | Export lane | Film, subtitles | Watches | Scene approved |
 | 8 | **Silent test and review**: someone who does not know the project says what happened; the assistant's `film-review` | A test viewer; `film-review` skill | Notes, issues | Reads the notes | Draft film |
 | 9 | **Release check**: every questionable fact and a sample of about 10 | **The owner** | Signatures (`npm run sign`); status `locked` | **Signs, approves `locked`** | `review` |
-| 10 | **Final render**: identical renders, clean of DRAFT, clips, subtitles, a timeline file, the description with sources and credits | Export lane | The DaVinci package | — | `locked` |
-| 11 | **Final cut**: music, sound, colour, intro and end | **The owner, in DaVinci** | The video | Does it | Package |
+| 10 | **Final render**: identical renders, clean of DRAFT, with voice, sound, music, intro and end, German subtitles (SRT), chapters, the description with sources and credits; ProRes layers for DaVinci as an option ([finished-film](finished-film.md), 15 Dec) | Export lane | The upload file | Listens, picks music takes | `locked` |
+| 11 | **Final cut**: no longer a step (15 Dec). The studio's master is the video; a cut by hand in DaVinci stays possible | — | — | — | — |
 | 12 | **Release**: upload, the link written back | The owner; a pull request records it | Status `published` | Uploads, approves | Final cut |
 
 Steps 3 to 8 run while the script is still a draft: that is what `draft` is for. When the script changes, only the beats that changed need a new brief, scene part and audio; the page shows which.

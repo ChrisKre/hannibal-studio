@@ -17,7 +17,7 @@ One lane per thread. A thread stays inside its lane's folders, and asks the owni
 | Export | The narration (the studio's German text-to-speech, beat lengths from its audio); frames from Chrome, ffmpeg, identical renders, `.srt`, transparent layers, the DaVinci hand-off (clips and a timeline file), description with sources and credits | Anything shown in a frame | The owner and DaVinci for the final cut |
 | Harness | `npm run` commands, `src/check/`, hooks, `.github/`, routines, templates | Content of any kind | Every lane: the checks they run |
 
-How an episode moves from script to release, step by step and lane by lane, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video). Final cutting, colour, sound and music stay in DaVinci ([vision](vision.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
+How an episode moves from script to release, step by step and lane by lane, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video). The studio delivers the finished film, with sound and music; DaVinci is optional (decided 15 Dec, [finished-film](design/finished-film.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
 
 ## Roles
 
