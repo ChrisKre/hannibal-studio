@@ -465,7 +465,19 @@ When the owner keeps a session in the editor (#248), keep records his correction
 
 ### What a 4K minute costs
 
-TIMING
+Measured 15 Dec 2026 (the decision of 7 Dec: measure before longer films): one minute of the Rhône half (`npm run film -- rhone-uebergang --from 249.88 --to 309.88 --workers 3`, seconds 249.9 to 309.9, a cut from the close crossing to the river, both on the 20 m crossing stage) at 3840 × 2160, 30 fps, in the painted look:
+
+| | |
+|---|---|
+| Machine | Cloud container: 4 cores (Intel Xeon 2.1 GHz), 16 GB, no GPU; Chrome for Testing 158, ffmpeg 6.1.1, Node 22.23 |
+| Wall time | **45 min for the minute** with 3 workers (2,706 s) |
+| A frame | 3.9 s per worker, almost all of it drawing the painted frame in software (encoding a 4K frame with one x264 thread takes about 0.2 s) |
+| Setup | About 150 s per page and stage to paint the stage before its first frame |
+| Memory | About 2.4 GB per Chrome page and 1 GB per encoder at 4K: **4 workers ran out of memory on 16 GB**; plan 4 GB per worker |
+| File | 131 MB for the minute (H.264 High, 17.5 Mbit/s, CRF 18, bt709), 1,800 frames, no frame lost or doubled at the 9 chunk borders |
+| Chunk borders | The change from frame to frame across a border is the same as inside a chunk (PSNR of neighbouring frames 43–48 dB on both sides; the cut between the stages is 22 dB) |
+
+So a 20-minute episode takes about 15 hours on this machine with 3 workers, and, by estimate (not measured), about 5 hours on a machine with 12 cores and 48 GB, since time falls with the number of workers while memory allows. Drawing, not encoding, sets the pace: faster frames come from drawing less per frame (the painted stage is already cached per page), not from the encoder. Same bytes with one worker and three are measured at 640 × 360 and in the tests; the 4K minute was rendered once.
 
 ### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
 
