@@ -132,8 +132,24 @@ export function readSoundReleases(root: string): SoundRelease[] {
 
 export const fileHash = (path: string): string => createHash("sha256").update(readFileSync(path)).digest("hex");
 
-/** The length of an audio file in seconds, by ffprobe. */
+/** The length of a PCM WAV file in seconds from its header, or undefined when it is not one. */
+export function wavSeconds(bytes: Buffer): number | undefined {
+  if (bytes.length < 12 || bytes.toString("ascii", 0, 4) !== "RIFF" || bytes.toString("ascii", 8, 12) !== "WAVE") return undefined;
+  let rate = 0;
+  for (let i = 12; i + 8 <= bytes.length; ) {
+    const id = bytes.toString("ascii", i, i + 4);
+    const size = bytes.readUInt32LE(i + 4);
+    if (id === "fmt ") rate = bytes.readUInt32LE(i + 16); // bytes per second
+    if (id === "data" && rate) return Math.round((size / rate) * 100) / 100;
+    i += 8 + size + (size % 2);
+  }
+  return undefined;
+}
+
+/** The length of an audio file in seconds: WAV from its header, anything else by ffprobe. */
 export function audioSeconds(path: string): number {
+  const wav = wavSeconds(readFileSync(path));
+  if (wav !== undefined) return wav;
   const r = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", path], { encoding: "utf8" });
   if (r.status !== 0) throw new Error(`ffprobe cannot read ${path}: ${r.stderr.trim()}`);
   return Math.round(Number(r.stdout.trim()) * 100) / 100;

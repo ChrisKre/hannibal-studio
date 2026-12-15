@@ -3,7 +3,6 @@
  * catalogued, the owner's release lapsing when a file changes. Invented sounds in temporary folders.
  */
 import assert from "node:assert/strict";
-import { spawnSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -11,9 +10,15 @@ import { test } from "node:test";
 import { soundsOf } from "../src/app/pages.ts";
 import { fileHash, LICENCES, recordSound, readSounds, type Sound, type SoundRelease, soundProblems, soundReleaseState, usable } from "../src/sound/catalogue.ts";
 
+/** Half a second of a sine tone as 16-bit mono WAV, written here so the tests need no ffmpeg. */
 const tone = (path: string, hz: number) => {
-  const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-f", "lavfi", "-i", `sine=frequency=${hz}:duration=0.5`, "-ac", "1", "-c:a", "pcm_s16le", "-fflags", "+bitexact", "-flags:a", "+bitexact", path]);
-  assert.equal(r.status, 0, String(r.stderr));
+  const rate = 8000, n = rate / 2, data = Buffer.alloc(n * 2);
+  for (let i = 0; i < n; i++) data.writeInt16LE(Math.round(Math.sin((2 * Math.PI * hz * i) / rate) * 12000), i * 2);
+  const h = Buffer.alloc(44);
+  h.write("RIFF", 0); h.writeUInt32LE(36 + data.length, 4); h.write("WAVE", 8); h.write("fmt ", 12); h.writeUInt32LE(16, 16);
+  h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(rate, 24); h.writeUInt32LE(rate * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34);
+  h.write("data", 36); h.writeUInt32LE(data.length, 40);
+  writeFileSync(path, Buffer.concat([h, data]));
 };
 
 function project(sounds: Partial<Sound>[], files: Record<string, number> = {}) {
