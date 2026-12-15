@@ -189,13 +189,6 @@ export function hit(all: Spot[], x: number, y: number, reach: number): string | 
   return best?.target ?? null;
 }
 
-/** A second written as the scene writes times: its beat and the offset into it, to a tenth (`"zwei +1.5"`), never bare seconds. */
-export function beatTime(beats: { id: string; start: number; end: number }[], t: number): string {
-  const b = beats.findLast((x) => x.start <= t + 1e-9) ?? beats[0]!;
-  const off = Math.round((Math.max(t, b.start) - b.start) * 10) / 10;
-  return off ? `${b.id} +${off}` : b.id;
-}
-
 /** The retime operation that sets one time of an object (a field as `objects` names it: at, from, to, keys/N, afloat/N/from). */
 export function retimeOp(scene: string, target: string, field: string, written: string): { op: "retime"; scene: string; target: string } & Record<string, string> {
   const key = /^keys\/(\d+)$/.exec(field);

@@ -382,9 +382,12 @@ test("Drag: a move and its lock are one undo step; the ground check runs at once
 // ---- Retiming (#251) -------------------------------------------------------------------------------------------------
 
 test("Retime: a second is written as beat + offset, never bare seconds; a text and a group key move in time, locked", async () => {
-  const { beatTime, retimeOp } = await import("../src/studio/inspect.ts");
-  const beats = [{ id: "eins", start: 0, end: 3.5 }, { id: "zwei", start: 3.5, end: 7.5 }];
-  assert.deepEqual([0, 0.04, 2.26, 3.5, 4.97, 8.5].map((t) => beatTime(beats, t)), ["eins", "eins", "eins +2.3", "zwei", "zwei +1.5", "zwei +5"]);
+  const { retimeOp } = await import("../src/studio/inspect.ts");
+  const { beatTimeOf: bt } = await import("../src/scene/keys.ts");
+  const { beatTimes } = await import("../src/scene/model.ts");
+  const beats = beatTimes(script, sceneFile.timing);
+  const beatTime = (_: unknown, t: number) => bt(t, beats);
+  assert.deepEqual([0, 0.004, 2.26, 3.5, 4.97].map((t) => beatTime(beats, t)), ["eins", "eins", "eins +2.26", "zwei", "zwei +1.47"]);
   assert.deepEqual(retimeOp("s", "groups/g", "keys/1", "zwei +1"), { op: "retime", scene: "s", target: "groups/g/keys/1", at: "zwei +1" });
   assert.deepEqual(retimeOp("s", "groups/g", "afloat/0/to", "zwei"), { op: "retime", scene: "s", target: "groups/g/afloat/0", to: "zwei" });
   assert.deepEqual(retimeOp("s", "texts/0", "from", "eins +1"), { op: "retime", scene: "s", target: "texts/0", from: "eins +1" });
@@ -397,6 +400,7 @@ test("Retime: a second is written as beat + offset, never bare seconds; a text a
   await post(url, "session/apply", { ops: [retimeOp("s", "groups/g", "keys/1", beatTime(beats, 5.2))] });
   const file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   assert.deepEqual([file.texts[0]!.from, file.texts[0]!.locked, file.groups[0]!.keys[1]!.at], ["zwei +0.5", true, "zwei +1.7"]);
+  assert.ok(!/^\d/.test(file.groups[0]!.keys[1]!.at), "never bare seconds");
 });
 
 // ---- Checks on every change (#253), evidence for hand edits (#254) ---------------------------------------------------
@@ -447,4 +451,50 @@ test("Replace: the elements a group may become, same family first; the replaceme
   const after = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   const g = after.groups[0]!;
   assert.deepEqual([g.element, g.side, g.keys, g.locked], ["counter.foot", "carthage", before.groups[0]!.keys, true]);
+});
+
+// ---- Timeline and keys (#255, #256, #257) ----------------------------------------------------------------------------
+
+test("Timeline: a track per object, keyed lists on one track; a word's in and out as a bar", async () => {
+  const { objects } = await import("../src/studio/inspect.ts");
+  const { tracks } = await import("../src/web/timeline.ts");
+  const { resolve: resolveScene } = await import("../src/scene/model.ts");
+  const s = resolveScene({ ...sceneFile, places: { furt: { at: [0, 0], why: "x" } } }, script, route, {}, {});
+  const all = tracks(objects(s));
+  assert.deepEqual(all.map((t) => t.name), ["g · 3 counter.column", "„Tag 9“", "Kamera"]);
+  assert.deepEqual(all[0]!.marks.map((m) => [m.field, m.second]), [["keys/0", 0], ["keys/1", 3.5]]);
+  assert.deepEqual(all[1]!.bars.map((b) => [b.from, b.to]), [[0.5, 7.5]]);
+  assert.equal(all[1]!.marks.length, 0);
+  assert.deepEqual(all[2]!.marks.map((m) => m.o.target), ["camera/0", "camera/1"]);
+  assert.equal(all[2]!.target, "camera/0");
+});
+
+test("Keys: a camera key from the picture as it stands, at beat + offset, locked, in time order; a group key overrides the rule from there", async () => {
+  const { keyHere, withKey, whatMoves } = await import("../src/scene/keys.ts");
+  const { beatTimes, resolve: resolveScene, momentOf } = await import("../src/scene/model.ts");
+  const beats = beatTimes(script, sceneFile.timing);
+  const key = keyHere(2.25, beats, { x: 1234.4, y: -55.6, width_km: 7.5 }, "out", 1);
+  assert.deepEqual(key, { at: "eins +2.25", seconds: 1, look: [1234, -56], width_km: 7.5, ease: "out" });
+  const index = withKey(sceneFile.camera, key, beats).indexOf(key);
+  assert.equal(index, 1);
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const r = await post(url, "session/apply", { ops: [{ op: "key", scene: "s", target: "camera", key }, { op: "lock", scene: "s", target: `camera/${index}` }] });
+  assert.equal(r.status, 200, r.refused);
+  let file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  assert.deepEqual(file.camera.map((k) => k.at), ["eins", "eins +2.25", "zwei"]);
+  assert.deepEqual(file.camera[1], { ...key, locked: true });
+  // The picture at that second goes through the key.
+  const s = resolveScene(file, script, route, {}, {});
+  const v = momentOf(s, 2.25 + 1).view;
+  assert.deepEqual([Math.round(v.x), Math.round(v.y), Math.round(v.mpu * 1280)], [1234, -56, 7500]);
+  // A group's key where its marks stand: the inspector line says a key moves it from there.
+  const marks = momentOf(s, 5).marks.filter((k) => k.group === "g");
+  const gkey = { at: "zwei +1.5", points: marks.map((k) => [Math.round(k.x), Math.round(k.y)]), alpha: 1, ease: "in-out" };
+  const g = await post(url, "session/apply", { ops: [{ op: "key", scene: "s", target: "groups/g/keys", key: gkey }, { op: "set", scene: "s", target: "groups/g", field: "why", value: "it halts here" }, { op: "lock", scene: "s", target: "groups/g" }] });
+  assert.equal(g.status, 200, g.refused);
+  file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
+  assert.equal(file.groups[0]!.keys.length, 3);
+  assert.match(whatMoves(resolveScene(file, script, route, {}, {}), "g", 6) ?? "", /^key at zwei \+1\.5/);
 });

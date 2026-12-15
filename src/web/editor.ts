@@ -10,8 +10,11 @@ import { momentOf, type Scene, type Script, type View } from "../scene/model.ts"
 import { type Assets, drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
+import { EASES, type Ease } from "../scene/model.ts";
+import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
-import { beatTime, getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
+import { getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
 interface Checks {
@@ -141,6 +144,7 @@ export async function main(): Promise<void> {
   const sessionBox = el("div", { id: "session" });
   const inspector = el("div", { id: "inspector" });
   const checkBox = el("div", { id: "checks" });
+  const timelineHost = el("div", { id: "timeline" });
   const layerList = el("div", { id: "layers" });
   let beats: HTMLElement[] = [];
   const buildBeats = () => {
@@ -161,10 +165,11 @@ export async function main(): Promise<void> {
   };
   buildBeats();
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), timelineHost, status),
     el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
   );
 
+  const timeline = mountTimeline(timelineHost, { seek: (s) => setTime(s), select: (target) => select(target), retime: (o, field, second) => void retime(o, field, second) });
   const ctx = canvas.getContext("2d")!;
   let t = 0;
   // The free camera starts on the whole stage, for exploring.
@@ -207,6 +212,7 @@ export async function main(): Promise<void> {
   const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
   const showLayers = () => {
     all = objects(scene);
+    timeline.update(scene, all, selected);
     const byLayer = new Map<string, Obj[]>();
     for (const o of all) byLayer.set(o.layer, [...(byLayer.get(o.layer) ?? []), o]);
     layerList.replaceChildren(
@@ -239,6 +245,22 @@ export async function main(): Promise<void> {
     for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
     for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
+    if (o.layer === "groups") {
+      let moves: string | null = null;
+      try {
+        moves = whatMoves(scene, o.target.slice(7), t);
+      } catch {
+        moves = null;
+      }
+      rows.push(["jetzt bewegt", moves ? (moves.startsWith("intent") ? `von der Absicht: ${moves.slice(7)}` : `vom Schlüssel ${moves.slice(7)}`) : "steht noch nirgends"]);
+      const k = el("button", { class: "mini", title: "Die Gruppe genau da festhalten, wo sie jetzt steht: ein Schlüssel zu dieser Sekunde, der die Regel (Marsch, Absicht) hier überschreibt" }, "◆ Schlüssel hier");
+      k.addEventListener("click", () => void groupKeyHere(o));
+      rows.push(["Schlüssel", k]);
+    }
+    if (o.layer === "camera" || o.layer === "groups") {
+      const raw = getThing(scene.file, o.target);
+      if (o.layer === "camera" && raw) rows.push(["Übergang", easePick(o.target, raw.ease as string | undefined)]);
+    }
     if (o.layer === "groups") {
       const b = el("button", { class: "mini", title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }, "Ersetzen …");
       b.addEventListener("click", () => void replaceList(o));
@@ -310,9 +332,46 @@ export async function main(): Promise<void> {
     inspector.prepend(box);
   };
 
+  const beatTimeOfAt = (second: number) => beatTimeOf(second, scene.beats);
+
+  // ---- Keys (#256, #257, #258) ---------------------------------------------------------------------------------------
+  /** A picker of eases for a key already in the file: one `set` per change. */
+  const easePick = (target: string, now: string | undefined) => {
+    const pick = el("select", {}, ...EASES.map((e) => el("option", { value: e, ...(e === (now ?? "in-out") ? { selected: "" } : {}) }, e)));
+    pick.addEventListener("change", () => act("/session/apply", { ops: [{ op: "set", scene: name, target, field: "ease", value: pick.value }], note: `Übergang ${pick.value}` }));
+    return pick;
+  };
+  const keyEase = el("select", { title: "Wie die Kamera zum neuen Bild kommt" }, ...EASES.map((e) => el("option", { value: e, ...(e === "in-out" ? { selected: "" } : {}) }, e)));
+  const keySeconds = el("input", { type: "number", min: "0", step: "0.5", value: "2", style: "width:46px", title: "Sekunden bis zum neuen Bild (0: Schnitt)" }) as HTMLInputElement;
+  const keyCam = el("button", { title: "Das Bild, wie es jetzt ist (frei verschoben und gezoomt), als Kamera-Schlüssel zu dieser Sekunde" }, "◆ Kamera hier");
+  timeline.extra.append(keyCam, keyEase, keySeconds, el("span", {}, "s"));
+  keyCam.addEventListener("click", async () => {
+    const v = view ?? momentOf(scene, t).view;
+    const key = keyHere(t, scene.beats, { x: v.x, y: v.y, width_km: (v.mpu * 1280) / 1000 }, keyEase.value as Ease, Number(keySeconds.value) || 0);
+    const index = withKey(scene.file.camera, key, scene.beats).indexOf(key);
+    await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: `Kamera-Schlüssel ${key.at}` });
+    setFree(false);
+  });
+  /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
+  const groupKeyHere = async (o: Obj) => {
+    const id = o.target.slice(7);
+    const marks = momentOf(scene, t).marks.filter((k) => k.group === id && k.falling === 0).sort((a, b) => a.index - b.index);
+    const g = scene.file.groups.find((x) => x.id === id)!;
+    if (marks.length !== g.count) {
+      message = el("div", { class: "ask" }, `${id} zeigt zu dieser Sekunde ${marks.length} von ${g.count} Zeichen; ein Schlüssel braucht alle. Eine Sekunde wählen, zu der die Gruppe ganz zu sehen ist.`);
+      return showSession();
+    }
+    const extra = await evidenceFor(o, "move");
+    if (!extra) return;
+    const key = { at: beatTimeOfAt(t), points: marks.map((k) => [Math.round(k.x), Math.round(k.y)]), alpha: 1, ease: keyEase.value };
+    const ops: Record<string, unknown>[] = [{ op: "key", scene: name, target: `${o.target}/keys`, key }, ...extra];
+    if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
+    await act("/session/apply", { ops, note: `Schlüssel für ${id} bei ${key.at}` });
+  };
+
   // ---- Retiming (#251): a time is set as beat + offset, one undo step with the lock ----------------------------------
   const retime = async (o: Obj, field: string, second: number) => {
-    const written = beatTime(scene.beats, Math.min(scene.seconds, Math.max(0, second)));
+    const written = beatTimeOfAt(Math.min(scene.seconds, Math.max(0, second)));
     const extra = await evidenceFor(o, "retime");
     if (!extra) return showInspector();
     const ops: Record<string, unknown>[] = [retimeOp(name, o.target, field, written), ...extra];
@@ -347,7 +406,7 @@ export async function main(): Promise<void> {
         const at = (x: number) => (Math.min(r.right, Math.max(r.left, x)) - r.left) / r.width * scene.seconds;
         const move = (ev: PointerEvent) => {
           h.style.left = `${(at(ev.clientX) / scene.seconds) * 100}%`;
-          h.title = beatTime(scene.beats, at(ev.clientX));
+          h.title = beatTimeOfAt(at(ev.clientX));
           status.textContent = `${w.field} → ${h.title}`;
         };
         const up = (ev: PointerEvent) => {
@@ -408,6 +467,7 @@ export async function main(): Promise<void> {
     drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
     ring(m, scale, view ?? m.view);
     time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
+    timeline.setTime(t);
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
     const v = view ?? m.view;
     status.textContent = `${view ? "Kamera frei (ziehen, Mausrad; Knopf schaltet zur Szenen-Kamera)" : "Szenen-Kamera"} · Bildbreite ${((v.mpu * 1280) / 1000).toFixed(1)} km · Mitte ${(v.x / 1000).toFixed(1)} / ${(v.y / 1000).toFixed(1)} km`;

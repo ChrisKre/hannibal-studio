@@ -61,6 +61,10 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 - **E6** (#252): Ersetzen in the inspector lists what a group may become on its side (`/elements`), a counter for a counter first, released looks first, drafts marked; the `replace` operation keeps place, times, side and evidence and names dropped params.
 - **E7** (#253): after every change the scene's part of `npm run check` runs (`checkScenes` of #298); errors and warnings in a panel and on the object; Keep is disabled and refused by the server while there are errors.
 - **E8** (#254): a locked thing must say what backs it (facts, assume, why or without_fact), a check in `npm run check` (`src/studio/evidence.ts`); before a hand edit of a thing nothing backs, the editor asks for a one-line why, and for a thing with facts whether they still hold at the new place. It never writes a fact or a citation.
+- **E9** (#255): the timeline under the picture (`src/web/timeline.ts`): beats as a ruler, a track per object (camera, light, moods and realms one track of keys each), the second as a line; click to go there or to select, drag a key or a bar's end to retime, zoom with the buttons or Ctrl and the wheel.
+- **E10** (#256): "◆ Kamera hier" writes the picture as it stands (free camera) as a camera key with `keyHere` (`src/scene/keys.ts`), at beat + offset, with an ease and seconds to get there, locked.
+- **E11** (#257): "◆ Schlüssel hier" on a group keys its marks where they stand at that second, overriding the rule from there; the inspector says what moves it now (`whatMoves`). Words' in and out are their from and to (E5).
+- **E12** (#258): the ease of each camera key in the inspector; new keys take the ease picked beside "Kamera hier".
 
 ## User stories
 
