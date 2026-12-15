@@ -70,6 +70,13 @@ test("Corrections: the owner's hand, his rejects and his locks become correction
   assert.ok(existsSync(join(root, "content", "corrections", "s.json")));
 });
 
+test("Corrections: an owner's edit locks what it touches (#300), so the correction also says keep", () => {
+  const { st } = project();
+  st.apply([{ scene: "a", op: "move", target: "groups/hanno", by: [300, 0] }], "owner");
+  const [c] = sessionCorrections(st);
+  assert.deepEqual([c!.object, c!.how, c!.boxes.join("+")], ["groups/hanno", "hand", "logic+keep"]);
+});
+
 test("Corrections: the next round's Scene issue carries the unanswered ones; a version's reply answers one; lessons list all", () => {
   const { root, st } = project();
   st.apply([{ scene: "a", op: "move", target: "groups/hanno", by: [300, 0] }], "owner");
@@ -80,7 +87,7 @@ test("Corrections: the next round's Scene issue carries the unanswered ones; a v
   const [round] = rounds(docs, "https://example.invalid/page", fixes);
   const issue = round!.issues.find((i) => i.labels.includes("lane:scene"))!;
   assert.match(issue.body, /### What the owner corrected in the studio/);
-  assert.match(issue.body, /\*\*a:groups\/hanno\*\*, changed by hand \(logic\)/);
+  assert.match(issue.body, /\*\*a:groups\/hanno\*\*, changed by hand \(logic, keep\)/);
   assert.deepEqual(issue.comments, [hanno!.id, cam!.id]);
   // Version 5 answers the general's correction: only the camera stays open; the lessons still list both.
   const b = { ...brief, version: 5, changes: [{ version: 5, what: "x", answers: [], replies: [{ comment: hanno!.id, state: "answered" }] }] } as unknown as Brief;
