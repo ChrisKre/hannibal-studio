@@ -230,7 +230,7 @@ export function mixdown(stems: Stems, muted: Track[] = []): Float32Array {
 export const canEncode = () => spawnSync("ffmpeg", ["-version"], { stdio: "ignore" }).status === 0;
 
 /**
- * Samples as AAC in an .m4a, small enough for a phone (mono, 48 kbit/s): one thread, no metadata, bit-exact flags,
+ * Samples as AAC in an .mp4 (audio only), small enough for a phone (mono, 48 kbit/s): one thread, no metadata, bit-exact flags,
  * so the same samples give the same file on the same setup.
  */
 export function encodeAac(x: Float32Array, rate: number, out: string): void {

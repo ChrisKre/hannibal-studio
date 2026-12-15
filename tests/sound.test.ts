@@ -164,7 +164,7 @@ test("Sound review: the board carries the scene's mix per take; a heard second a
   const s = b!.sound!;
   assert.equal(s.scene, "s");
   assert.deepEqual(s.takes.map((t) => t.id), MUSIC_TAKES.map((t) => t.id));
-  assert.match(s.takes[0]!.file!, /^sound\/s\/ruhig-[0-9a-f]{10}\.m4a$/);
+  assert.match(s.takes[0]!.file!, /^sound\/s\/ruhig-[0-9a-f]{10}\.mp4$/);
   assert.deepEqual(s.beats.map((x) => x.id), ["eins", "zwei"]);
   const heard: Comment = { id: "h", on: "board:zwei", text: "Musik zu laut", at: "2026-12-15T10:00:00Z", boxes: ["sound"], brief: "s", version: 2, t: [4.2, 4.2], heard: { scene: "s", take: "dunkel" } };
   const docs: StoreDocs = {

@@ -402,7 +402,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
 }
 
 /** Where a take's mix is published beside the page: named by its plan, so a changed sound is a new file. */
-export const soundPath = (plan: SoundPlan) => `sound/${plan.scene}/${plan.take}-${createHash("sha256").update(JSON.stringify(plan)).digest("hex").slice(0, 10)}.m4a`;
+export const soundPath = (plan: SoundPlan) => `sound/${plan.scene}/${plan.take}-${createHash("sha256").update(JSON.stringify(plan)).digest("hex").slice(0, 10)}.mp4`;
 
 /** The sound review of a scene: its plan now, and a file per music take. */
 export function soundView(root: string, scene: string, s: ReturnType<typeof loadScene>): SoundView | null {
