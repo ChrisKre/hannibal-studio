@@ -105,8 +105,13 @@ export interface SetOp extends Base {
   field: string;
   value: unknown;
 }
-export type Op = MoveOp | RetimeOp | ReplaceOp | KeyOp | FightOp | VolleyOp | CutOp | LockOp | AddOp | RemoveOp | SetOp;
-export const OPS = ["move", "retime", "replace", "key", "fight", "volley", "cut-to-stage", "lock", "unlock", "add", "remove", "set"] as const;
+/** A new scene file (#300): the agent's first pass from a brief. Refused if the scene exists. */
+export interface NewOp extends Base {
+  op: "new";
+  value: SceneFile;
+}
+export type Op = NewOp | MoveOp | RetimeOp | ReplaceOp | KeyOp | FightOp | VolleyOp | CutOp | LockOp | AddOp | RemoveOp | SetOp;
+export const OPS = ["new", "move", "retime", "replace", "key", "fight", "volley", "cut-to-stage", "lock", "unlock", "add", "remove", "set"] as const;
 
 /** What the operations need besides the files: the script a scene's times count from, the stage's named places, its route. */
 export interface Context {
@@ -119,6 +124,8 @@ export interface Context {
 export type Files = Record<string, SceneFile>;
 
 export class Refused extends Error {}
+/** Refused because the owner locked what the operation would change: the agent's pass skips it and goes on. */
+export class Locked extends Refused {}
 
 // ---- Paths ---------------------------------------------------------------------------------------------------------
 
@@ -185,9 +192,16 @@ export function diff(scene: string, a: unknown, b: unknown, path: Seg[] = []): C
 export function replay(files: Files, changes: Change[], back = false): void {
   const list = back ? [...changes].reverse() : changes;
   for (const c of list) {
+    const v = clone(back ? c.old : c.new);
+    // A whole file: made, taken away, or written anew.
+    if (!c.path.length) {
+      if (v === undefined) delete files[c.scene];
+      else files[c.scene] = v as SceneFile;
+      continue;
+    }
     const f = files[c.scene];
     if (!f) throw new Error(`no scene ${c.scene} to change`);
-    setAt(f, c.path, clone(back ? c.old : c.new));
+    setAt(f, c.path, v);
   }
 }
 
@@ -258,6 +272,17 @@ function shiftPos(p: Pos, by: Pair, w: Where): Pos {
 }
 const centre = (ps: Pair[]): Pair => [ps.reduce((s, p) => s + p[0], 0) / ps.length, ps.reduce((s, p) => s + p[1], 0) / ps.length];
 
+/** Where an intention puts a group (#299): one place, a line of two, or each mark's place. */
+type Spot = Pos | { line: [Pos, Pos] } | { points: Pos[] };
+function shiftSpot(s: Spot, by: Pair, w: Where): Spot {
+  if (isObj(s) && "line" in s) return { ...s, line: s.line.map((p) => shiftPos(p, by, w)) as [Pos, Pos] };
+  if (isObj(s) && "points" in s) return { ...s, points: s.points.map((p) => shiftPos(p, by, w)) };
+  return shiftPos(s as Pos, by, w);
+}
+/** The intentions (#299) that drive a group, as plain objects of the file. */
+const intentsOf = (f: SceneFile, group: string): Record<string, unknown>[] =>
+  (((f as unknown as { intents?: unknown[] }).intents ?? []) as unknown[]).filter((x): x is Record<string, unknown> => isObj(x) && x.group === group);
+
 function move(f: SceneFile, op: MoveOp, ctx: Context): void {
   if (!op.to === !op.by) throw new Refused(`move ${op.target}: give "to" (a place) or "by" (metres east and north), one of them`);
   const path = pathOf(f, op.target);
@@ -319,12 +344,22 @@ function move(f: SceneFile, op: MoveOp, ctx: Context): void {
       if (k.points) k.points = k.points.map((p) => shiftPos(p, d, w));
       if (k.along && !k.line && !k.points) k.shift = [(k.shift?.[0] ?? 0) + d[0], (k.shift?.[1] ?? 0) + d[1]];
     }
+    // Its intentions (#299): every place they name moves with it.
+    for (const x of intentsOf(f, g.id)) for (const k of ["start", "at"] as const) if (x[k] !== undefined) x[k] = shiftSpot(x[k] as Spot, d, w);
+    for (const x of intentsOf(f, g.id)) if (Array.isArray(x.via)) x.via = (x.via as Spot[]).map((s) => shiftSpot(s, d, w));
     return;
   }
   throw new Refused(`move ${op.target}: this is not a thing that stands somewhere`);
 }
 
 // ---- The operations ------------------------------------------------------------------------------------------------
+
+/** An intention's times moved by seconds: its contact and fade, and with `all` its start and end too. */
+function shiftIntent(x: Record<string, unknown>, by: number, all: boolean): void {
+  for (const k of all ? ["from", "to", "contact"] : ["contact"]) if (typeof x[k] === "string") x[k] = shiftTime(x[k] as string, by);
+  const v = x.vanish as { at?: string } | undefined;
+  if (isObj(v) && typeof v.at === "string") v.at = shiftTime(v.at, by);
+}
 
 function retime(f: SceneFile, op: RetimeOp): void {
   const path = pathOf(f, op.target);
@@ -346,9 +381,13 @@ function retime(f: SceneFile, op: RetimeOp): void {
   }
   if (op.by !== undefined) {
     for (const k of fields) if (typeof t[k] === "string" && op[k] === undefined) t[k] = shiftTime(t[k] as string, op.by);
+    // An intention (#299): when it meets and when it fades move with it.
+    if (path[0] === "intents" && path.length === 2) shiftIntent(t, op.by, false);
     // A group: every key and every span afloat moves with it.
     if (path[0] === "groups" && path.length === 2) {
       for (const k of t.keys as { at: string }[]) k.at = shiftTime(k.at, op.by);
+      // And its intentions (#299): when they begin, end, meet and fade.
+      for (const x of intentsOf(f, t.id as string)) shiftIntent(x, op.by, true);
       for (const a of (t.afloat ?? []) as { from: string; to: string }[]) [a.from, a.to] = [shiftTime(a.from, op.by), shiftTime(a.to, op.by)];
     }
     did = true;
@@ -430,8 +469,11 @@ export interface Applied {
   notes: string[];
 }
 
+/** The lists a scene file may leave out until it needs them. */
+const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "highlights", "realms", "grows", "spotlights", "on_screen", "near"];
+
 /** The operation itself, on working copies. */
-function run(work: Files, g: SceneFile, op: Op, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {
+function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {
   switch (op.op) {
     case "move":
       move(g, op, ctx);
@@ -472,6 +514,8 @@ function run(work: Files, g: SceneFile, op: Op, who: Who, ctx: Context, beats: B
       break;
     }
     case "add": {
+      // A list the scene does not have yet is made on the first add.
+      if (OPTIONAL_LISTS.includes(op.target) && !(op.target in g)) (g as unknown as Record<string, unknown[]>)[op.target] = [];
       const path = pathOf(g, op.target);
       const list = getAt(g, path);
       if (!Array.isArray(list)) throw new Refused(`add ${op.target}: not a list`);
@@ -499,6 +543,23 @@ function run(work: Files, g: SceneFile, op: Op, who: Who, ctx: Context, beats: B
   }
 }
 
+/**
+ * The owner's hand wins (#299, scene-editor principle 5): what the owner moves, retimes, replaces, keys, sets or adds
+ * is locked, so the agent's next pass leaves it. Lock, unlock, remove and cuts lock nothing.
+ */
+function lockHand(g: SceneFile, op: Exclude<Op, NewOp>, touched: unknown): void {
+  let t: unknown = touched;
+  if (op.op === "replace") t = getAt(g, pathOf(g, op.target));
+  if (op.op === "key") t = (getAt(g, pathOf(g, op.target)) as { at: string }[]).find((k) => k.at === op.key.at);
+  if (op.op === "fight") t = g.fights?.[g.fights.length - 1];
+  if (op.op === "volley") t = g.volleys?.[g.volleys.length - 1];
+  if (op.op === "add") {
+    const list = getAt(g, pathOf(g, op.target)) as unknown[];
+    t = [...list].reverse().find((x) => same(x, op.value));
+  }
+  if (isObj(t)) t.locked = true;
+}
+
 /** Checks a scene as the renderer would read it: every time, place, group and reference must hold. */
 export function validate(f: SceneFile, ctx: Context): void {
   const w = whereOf(f, ctx);
@@ -510,9 +571,23 @@ export function validate(f: SceneFile, ctx: Context): void {
  * Applies one operation by `who` to the files it names, in place. Throws `Refused` (and changes nothing) if the
  * operation is not allowed or leaves a scene the renderer cannot read.
  */
-export function applyOp(files: Files, op: Op, who: Who, ctx: Context): Applied {
+export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lockOwner?: boolean } = {}): Applied {
   if (!WHO.includes(who)) throw new Refused(`who is "owner" or "agent", not "${who}"`);
   if (!OPS.includes(op?.op as (typeof OPS)[number])) throw new Refused(`no operation "${(op as { op?: string })?.op}" (${OPS.join(", ")})`);
+  if (op.op === "new") {
+    if (!/^[a-z0-9-]+$/.test(op.scene ?? "")) throw new Refused(`new: a scene id is lower-case letters, digits and dashes, not "${op.scene}"`);
+    if (files[op.scene]) throw new Refused(`new: the scene ${op.scene} exists; change it with operations`);
+    const value = clone(op.value);
+    if (!isObj(value) || value.format !== 1) throw new Refused(`new ${op.scene}: a scene file has "format": 1`);
+    if (lockedInside(value)) throw new Refused(`new ${op.scene}: a new scene holds nothing locked; locks are the owner's`);
+    try {
+      validate(value, ctx);
+    } catch (e) {
+      throw new Refused(`new ${op.scene}: the scene would not hold: ${(e as Error).message}`);
+    }
+    files[op.scene] = value;
+    return { changes: [{ scene: op.scene, path: [], new: clone(value) }], notes: [] };
+  }
   const f = files[op.scene];
   if (!f) throw new Refused(`${op.op}: no scene "${op.scene}"`);
   const before = clone(files);
@@ -520,8 +595,11 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context): Applied {
   const g = work[op.scene]!;
   const beats = beatTimes(ctx.script(g.script), g.timing);
   const notes: string[] = [];
+  // What the owner's hand touches, found before the operation moves it in its list.
+  const touched: unknown = who === "owner" && opts.lockOwner !== false && ["move", "retime", "set"].includes(op.op) ? getAt(g, pathOf(g, (op as MoveOp).target)) : undefined;
   try {
     run(work, g, op, who, ctx, beats, notes);
+    if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, touched);
   } catch (e) {
     throw e instanceof Refused ? e : new Refused(`${op.op}: ${(e as Error).message}`);
   }
@@ -529,7 +607,7 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context): Applied {
   if (who === "agent")
     for (const c of changes) {
       const by = lockedBy(before[c.scene], c.path, c.old);
-      if (by) throw new Refused(`${op.op} ${"target" in op ? op.target : op.scene}: ${c.scene}/${by} is locked by the owner`);
+      if (by) throw new Locked(`${op.op} ${"target" in op ? op.target : op.scene}: ${c.scene}/${by} is locked by the owner`);
     }
   for (const id of new Set(changes.map((c) => c.scene))) {
     try {
@@ -563,5 +641,11 @@ export function applyAll(files: Files, ops: Op[], who: Who, ctx: Context): Appli
 /** One line for a change, for history and dry runs. */
 export function describe(c: Change): string {
   const v = (x: unknown) => (x === undefined ? "(none)" : JSON.stringify(x).slice(0, 80));
+  if (!c.path.length) {
+    // A whole file: name the fields that came or went or changed, not its first characters.
+    const [a, b] = [(c.old ?? {}) as Record<string, unknown>, (c.new ?? {}) as Record<string, unknown>];
+    const keys = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((k) => !same(a[k], b[k]));
+    return `${c.scene}: ${c.old === undefined ? "a new scene" : c.new === undefined ? "taken away" : keys.join(", ")}`;
+  }
   return `${c.scene}/${c.path.join("/")}: ${v(c.old)} → ${v(c.new)}`;
 }

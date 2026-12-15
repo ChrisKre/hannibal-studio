@@ -12,7 +12,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { type RouteFile, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
-import { applyOp, type Change, type Context, type Files, fileText, type Op, Refused, replay, type Who } from "./ops.ts";
+import { applyOp, type Change, type Context, type Files, fileText, Locked, type Op, Refused, replay, type Who } from "./ops.ts";
 
 export interface Entry {
   seq: number;
@@ -36,10 +36,12 @@ interface Snapshot {
   format: 1;
   started: string;
   /** Each touched scene: its file in the repository, its text and sha256 when first touched, and its sha256 as last written. */
-  files: Record<string, { file: string; sha256: string; text: string; current: string }>;
+  files: Record<string, { file: string; sha256: string; text: string | null; current: string }>;
 }
 
 const sha = (text: string) => createHash("sha256").update(text).digest("hex");
+/** What a scene's file is now, by sha256; "" when there is no file (a scene made in the session, then undone). */
+const shaOf = (file: string) => (existsSync(file) ? sha(readFileSync(file, "utf8")) : "");
 
 /** Writes a file whole or not at all: a crash leaves the old one or the new one, never half. */
 function writeWhole(file: string, text: string): void {
@@ -80,6 +82,8 @@ export interface StudioOptions {
 export interface Outcome {
   batch: number;
   entries: Entry[];
+  /** Operations left out because they would change what the owner locked (with `skipLocked`). */
+  skipped?: { op: Op; why: string }[];
   /** Scenes written. */
   scenes: string[];
 }
@@ -126,10 +130,7 @@ export class Studio {
   changedOutside(): string[] {
     const snap = this.snapshot();
     return Object.entries(snap.files)
-      .filter(([, s]) => {
-        const f = join(this.root, s.file);
-        return !existsSync(f) || sha(readFileSync(f, "utf8")) !== s.current;
-      })
+      .filter(([, s]) => shaOf(join(this.root, s.file)) !== s.current)
       .map(([id]) => id);
   }
 
@@ -142,8 +143,13 @@ export class Studio {
   private touches(ops: Op[]): string[] {
     const ids = new Set<string>();
     for (const op of ops) {
-      const f = this.read(op.scene);
       ids.add(op.scene);
+      if (op.op === "new") {
+        if (existsSync(this.sceneFile(op.scene))) throw new Refused(`new: the scene ${op.scene} exists; change it with operations`);
+        continue;
+      }
+      if (ids.has(op.scene) && ops.some((o) => o.op === "new" && o.scene === op.scene)) continue;
+      const f = this.read(op.scene);
       if (op.op === "cut-to-stage") for (const id of this.scenes()) if (this.read(id).script === f.script) ids.add(id);
     }
     return [...ids].sort();
@@ -153,43 +159,55 @@ export class Studio {
    * Applies operations by `who` as one batch: all of them or, if one is refused, none. With `dry`, says what would
    * change and writes nothing.
    */
-  apply(ops: Op[], who: Who, opts: { note?: string; dry?: boolean } = {}): Outcome {
+  apply(ops: Op[], who: Who, opts: { note?: string; dry?: boolean; skipLocked?: boolean; lockOwner?: boolean } = {}): Outcome {
     if (!Array.isArray(ops) || !ops.length) throw new Refused("no operations to apply");
     const ids = this.touches(ops);
     this.guardOutside(ids);
-    const files: Files = Object.fromEntries(ids.map((id) => [id, this.read(id)]));
+    const files: Files = Object.fromEntries(ids.filter((id) => existsSync(this.sceneFile(id))).map((id) => [id, this.read(id)]));
     const j = this.journal();
     const seq0 = j.entries.length ? j.entries[j.entries.length - 1]!.seq : 0;
     const batch = Math.max(0, ...j.entries.map((e) => e.batch), ...j.redo.map((e) => e.batch)) + 1;
     const when = this.now().toISOString();
     const entries: Entry[] = [];
+    const skipped: { op: Op; why: string }[] = [];
     const work = JSON.parse(JSON.stringify(files)) as Files;
     ops.forEach((op, i) => {
       try {
-        const a = applyOp(work, op, who, this.ctx);
-        entries.push({ seq: seq0 + i + 1, batch, who, when, ...(opts.note ? { note: opts.note } : {}), op, changes: a.changes, ...(a.notes.length ? { notes: a.notes } : {}) });
+        const a = applyOp(work, op, who, this.ctx, { lockOwner: opts.lockOwner });
+        entries.push({ seq: seq0 + entries.length + 1, batch, who, when, ...(opts.note ? { note: opts.note } : {}), op, changes: a.changes, ...(a.notes.length ? { notes: a.notes } : {}) });
       } catch (e) {
+        // The agent's next pass keeps the owner's hand: an operation on what he locked is left out, and said.
+        if (e instanceof Locked && opts.skipLocked) return void skipped.push({ op, why: e.message });
         if (e instanceof Refused) throw new Refused(ops.length > 1 ? `operation ${i + 1} of ${ops.length} (${op.op}): ${e.message}` : e.message);
         throw e;
       }
     });
     const scenes = [...new Set(entries.flatMap((e) => e.changes.map((c) => c.scene)))].sort();
-    if (opts.dry) return { batch, entries, scenes };
+    if (opts.dry || !entries.length) return { batch, entries, scenes, skipped };
     const snap = this.snapshot();
     snap.started ||= when;
     for (const id of scenes) {
       if (!snap.files[id]) {
-        const text = readFileSync(this.sceneFile(id), "utf8");
-        snap.files[id] = { file: `content/scenes/${id}.json`, sha256: sha(text), text, current: sha(text) };
+        const f = this.sceneFile(id);
+        const text = existsSync(f) ? readFileSync(f, "utf8") : null;
+        snap.files[id] = { file: `content/scenes/${id}.json`, sha256: text === null ? "" : sha(text), text, current: text === null ? "" : sha(text) };
       }
     }
     // The journal first, then the files: a crash between them is seen as a change from outside, and asked about.
     j.entries.push(...entries);
     j.redo = [];
-    for (const id of scenes) snap.files[id]!.current = sha(fileText(work[id]!));
+    this.write(scenes, work, snap);
     this.save(j, snap);
-    for (const id of scenes) writeWhole(this.sceneFile(id), fileText(work[id]!));
-    return { batch, entries, scenes };
+    return { batch, entries, scenes, skipped };
+  }
+
+  /** Writes the scenes as they are in `files`, or takes away those that are not there, and notes their sha256. */
+  private write(ids: string[], files: Files, snap: Snapshot): void {
+    for (const id of ids) snap.files[id]!.current = files[id] ? sha(fileText(files[id]!)) : "";
+    for (const id of ids) {
+      if (files[id]) writeWhole(this.sceneFile(id), fileText(files[id]!));
+      else rmSync(this.sceneFile(id), { force: true });
+    }
   }
 
   private save(j: JournalFile, snap: Snapshot): void {
@@ -202,11 +220,9 @@ export class Studio {
     const changes = entries.flatMap((e) => e.changes);
     const ids = [...new Set(changes.map((c) => c.scene))].sort();
     this.guardOutside(ids);
-    const files: Files = Object.fromEntries(ids.map((id) => [id, this.read(id)]));
+    const files: Files = Object.fromEntries(ids.filter((id) => existsSync(this.sceneFile(id))).map((id) => [id, this.read(id)]));
     replay(files, changes, back);
-    const snap = this.snapshot();
-    for (const id of ids) snap.files[id]!.current = sha(fileText(files[id]!));
-    return { ids, files, snap };
+    return { ids, files, snap: this.snapshot() };
   }
 
   /** Takes the last batch back. Undefined if there is nothing to undo. */
@@ -218,8 +234,8 @@ export class Studio {
     const { ids, files, snap } = this.step(entries, true);
     j.entries = j.entries.filter((e) => e.batch !== last.batch);
     j.redo.push(...entries);
+    this.write(ids, files, snap);
     this.save(j, snap);
-    for (const id of ids) writeWhole(this.sceneFile(id), fileText(files[id]!));
     return { batch: last.batch, entries, scenes: ids };
   }
 
@@ -232,8 +248,8 @@ export class Studio {
     const { ids, files, snap } = this.step(entries, false);
     j.redo = j.redo.filter((e) => e.batch !== last.batch);
     j.entries.push(...entries);
+    this.write(ids, files, snap);
     this.save(j, snap);
-    for (const id of ids) writeWhole(this.sceneFile(id), fileText(files[id]!));
     return { batch: last.batch, entries, scenes: ids };
   }
 
@@ -246,7 +262,10 @@ export class Studio {
     const changed = this.changedOutside();
     if (changed.length && !opts.force) throw new Refused(`changed outside the session: ${changed.join(", ")}. Discard with --force to put them back too`);
     const snap = this.snapshot();
-    for (const s of Object.values(snap.files)) writeWhole(join(this.root, s.file), s.text);
+    for (const s of Object.values(snap.files)) {
+      if (s.text === null) rmSync(join(this.root, s.file), { force: true });
+      else writeWhole(join(this.root, s.file), s.text);
+    }
     this.end();
     return Object.keys(snap.files).sort();
   }

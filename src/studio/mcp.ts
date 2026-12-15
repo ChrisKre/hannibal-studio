@@ -11,7 +11,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Studio } from "./journal.ts";
 import { type Op } from "./ops.ts";
-import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, stills } from "./tools.ts";
+import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, readiness, stills } from "./tools.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -26,10 +26,11 @@ export const TOOLS = [
   },
   {
     name: "apply", description: "Applies a batch of operations (docs/content.md#operations-and-the-journal-srcstudio) as the agent, all or none, journaled; then checks pace and ground. dry: say what would change, write nothing. Locked objects are refused.",
-    inputSchema: { type: "object", properties: { ops: { type: "array", items: { type: "object" }, description: 'Operations, e.g. {"scene":"rhone-uebergang","op":"move","target":"groups/hanno/keys/1","by":[200,0]}' }, note: str("What the batch is for"), dry: { type: "boolean" } }, required: ["ops"] },
+    inputSchema: { type: "object", properties: { ops: { type: "array", items: { type: "object" }, description: 'Operations, e.g. {"scene":"rhone-uebergang","op":"move","target":"groups/hanno/keys/1","by":[200,0]}' }, note: str("What the batch is for"), dry: { type: "boolean" }, skip_locked: { type: "boolean", description: "Leave out (and name) operations on what the owner locked instead of refusing the batch: for a later pass over a scene he adjusted" } }, required: ["ops"] },
   },
   { name: "history", description: "The journal, batch by batch: who, when, what.", inputSchema: { type: "object", properties: { scene: str("Only this scene"), who: { type: "string", enum: ["owner", "agent"] } } } },
   { name: "undo", description: "Takes the last batch back.", inputSchema: { type: "object", properties: {} } },
+  { name: "ready", description: "Whether a scene may go to the owner: what to fix first (check, pace, ground, colour) and what he should know.", inputSchema: { type: "object", properties: { scene: str("Scene id") }, required: ["scene"] } },
   { name: "check", description: "The project's checks for these scenes.", inputSchema: { type: "object", properties: { scenes: { type: "array", items: { type: "string" } } }, required: ["scenes"] } },
   { name: "still", description: "Stills of a scene at these seconds (painted look), as files in renders/studio/.", inputSchema: { type: "object", properties: { scene: str("Scene id"), seconds: { type: "array", items: { type: "number" } } }, required: ["scene", "seconds"] } },
   { name: "clip", description: "A short low-resolution clip from one second to another: frames and, where ffmpeg is, an mp4.", inputSchema: { type: "object", properties: { scene: str("Scene id"), from: num("Start, seconds"), to: num("End, seconds"), fps: num("Frames a second, 6 unless said") }, required: ["scene", "from", "to"] } },
@@ -45,7 +46,7 @@ export async function callTool(root: string, name: string, a: Args): Promise<str
     case "inspect":
       return JSON.stringify(inspect(root, String(a.scene), a.target === undefined ? undefined : String(a.target), a.at === undefined ? undefined : Number(a.at)), null, 1);
     case "apply": {
-      const r = applyBatch(root, a.ops as Op[], "agent", { note: a.note as string | undefined, dry: a.dry === true });
+      const r = applyBatch(root, a.ops as Op[], "agent", { note: a.note as string | undefined, dry: a.dry === true, skipLocked: a.skip_locked === true });
       return [a.dry ? "Would apply (nothing written):" : `Batch ${r.batch}: ${r.scenes.join(", ")}`, ...r.lines, ...r.problems.flatMap((p) => [...p.errors.map((e) => `error ${p.scene}: ${e}`), ...p.warnings.map((w) => `warning ${p.scene}: ${w}`)])].join("\n");
     }
     case "history":
@@ -54,6 +55,8 @@ export async function callTool(root: string, name: string, a: Args): Promise<str
       const r = new Studio(root).undo();
       return r ? `Took back batch ${r.batch}: ${r.scenes.join(", ")}` : "Nothing to undo.";
     }
+    case "ready":
+      return JSON.stringify(readiness(root, String(a.scene)), null, 1);
     case "check":
       return JSON.stringify(checkScenes(root, a.scenes as string[]), null, 1);
     case "still":

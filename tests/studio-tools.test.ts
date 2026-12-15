@@ -16,7 +16,7 @@ import { readBatch } from "../src/studio/cli.ts";
 import { Studio } from "../src/studio/journal.ts";
 import { answer, TOOLS } from "../src/studio/mcp.ts";
 import { fileText } from "../src/studio/ops.ts";
-import { applyBatch, clip, historyLines, inspect, listScenes, stills } from "../src/studio/tools.ts";
+import { applyBatch, clip, historyLines, inspect, listScenes, readiness, stills } from "../src/studio/tools.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const made: string[] = [];
@@ -139,4 +139,30 @@ test("Tools: a still at a second, the same bytes twice; a short clip", { skip: !
   const c = await clip(dir, "s", 3, 4, 4, { w: 320, h: 180 });
   assert.equal(c.frames.length, 5);
   for (const f of c.frames) assert.ok(existsSync(f), f);
+});
+
+test("The agent's whole loop (#300): a new scene with intentions, ready on the built stage; the owner adjusts; the next pass keeps his hand", () => {
+  const dir = builtProject();
+  const fresh: SceneFile = {
+    format: 1, title: "neu", script: "s", stage: "test", status: "draft", timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "as the other scenes of the script" },
+    places: { lager: { at: [-2000, 1000], why: "invented for the test" }, furt: { at: [-1500, 1000], why: "invented for the test" } },
+    camera: [{ at: "eins", look: [-1500, 1000], width_km: 8 }], groups: [{ id: "heer", element: "counter.foot", side: "carthage", count: 1, basis: "invented", keys: [] }], texts: [],
+  } as SceneFile;
+  const first = applyBatch(dir, [
+    { scene: "neu", op: "new", value: fresh },
+    { scene: "neu", op: "add", target: "intents", value: { id: "marsch", do: "march", group: "heer", from: "eins", to: "zwei.end", start: "lager", via: ["furt"], assume: "test" } },
+    { scene: "neu", op: "add", target: "texts", value: { text: "Furt", kind: "label", from: "zwei", to: "zwei.end", on: "furt", without_fact: "a name for the test" } },
+  ], "agent", { note: "first pass" });
+  assert.deepEqual(first.problems.map((p) => p.errors), [[]], first.lines.join("\n"));
+  const r = readiness(dir, "neu");
+  assert.deepEqual(r.blockers, [], r.blockers.join("\n"));
+  assert.equal(r.ready, true);
+  assert.ok(r.notes.some((n) => /no brief/.test(n)), r.notes.join("\n"));
+  // The owner moves the ford; the agent's next pass moves both places, and only its own goes.
+  new Studio(dir).apply([{ scene: "neu", op: "move", target: "places/furt", by: [0, 200] }], "owner");
+  const next = applyBatch(dir, [{ scene: "neu", op: "move", target: "places/furt", by: [100, 0] }, { scene: "neu", op: "move", target: "places/lager", by: [100, 0] }], "agent", { skipLocked: true, note: "second pass" });
+  assert.ok(next.lines.some((l) => l.startsWith("left out (the owner's)")), next.lines.join("\n"));
+  const f = new Studio(dir).read("neu");
+  assert.deepEqual([f.places!.furt!.at, f.places!.furt!.locked, f.places!.lager!.at], [[-1500, 1200], true, [-1900, 1000]]);
+  assert.equal(readiness(dir, "neu").notes.some((n) => /1 objects locked/.test(n)), true);
 });
