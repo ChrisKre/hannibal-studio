@@ -389,6 +389,29 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 `npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
 
+### Operations and the journal (`src/studio/`)
+
+Editor and agent change scene files through the same named operations (#297), never by writing JSON by hand. `src/studio/ops.ts` is pure: `applyOp(files, op, who, ctx)` changes the scene files in memory and returns each change as `{ scene, path, old, new }`. The same operations on the same files give the same bytes. A scene is written as `JSON.stringify(file, null, 2)` with a newline at the end.
+
+A target is a path into the file, segments joined by `/`. In a list a segment matches an element's `id`, otherwise it is an index from 0: `groups/hanno/keys/1`, `camera/0`, `places/crossing`, `texts/2`.
+
+| Operation | Fields | Does |
+|---|---|---|
+| `move` | `target`, `to` (a place) or `by` (metres east, north) | A place's `at`, a camera key's `look`, a text's or flash's `on`, a text's `screen`, an arrow's two ends, a group key's `line` or `points` as a whole (a route key: its `shift`), or a whole group in every key |
+| `retime` | `target`, `at`/`from`/`to`/`seconds`, or `by` seconds | Sets times, or shifts them and keeps them written as beat plus offset (`"zwei +1.5"`). A group shifts with all its keys and `afloat` spans. A keyed list stays in time order |
+| `replace` | `target` (`groups/ID`), `element`, `side?` | Draws the group as another catalogue element and keeps place, times, side and evidence. A counter drops `size`, and the note says so |
+| `key` | `target` (`camera`, `time`, `realms`, `moods`, `route/keys`, `snow/keys`, `groups/ID/keys`), `key` | Merges into the key with the same `at`, or puts it in time order |
+| `fight`, `volley` | `fight` / `volley` as in the scene file | Adds one |
+| `cut-to-stage` | `from`, `to`, `why` | This scene gets an `on_screen` span, and the other scenes of the same script that have spans give that time up |
+| `lock`, `unlock` | `target` | **Owner only** |
+| `add`, `remove`, `set` | `target` (a list or an object), `value`, `index?` / `field`, `value` (null removes it) | Anything else: a text, a group, a note, a fact on an element |
+
+Every operation leaves a scene the renderer can read (`resolve` in `src/scene/model.ts`), or it is refused and changes nothing. An agent's operation that would change, reach into or remove a `"locked": true` object is refused.
+
+`src/studio/journal.ts` (`Studio`) applies operations as a **batch**, all or none, and writes each one to the journal with who made it (`owner` or `agent`), when, and each old and new value. The journal lives in `.studio/session/`, outside git: `journal.json` holds the applied entries and the undone ones, and `snapshot.json` holds each touched scene's text and sha256 from its first touch. **Undo** takes back the last batch whole, and **redo** applies it again. **Discard** writes every touched scene back as it began and ends the session. **History** lists the entries, by scene or by author. A scene changed from outside since the journal last wrote it is never overwritten unasked; only `discard --force` puts it back.
+
+**Studio tools** (#298): `npm run studio -- list`, `inspect SCENE [TARGET] [--at S]`, `op BATCH.json [--dry] [--note TEXT]`, `history`, `undo`, `redo`, `discard`, `check SCENE…`, `still SCENE S…` (into `renders/studio/`), `clip SCENE FROM TO [--fps N]` (frames and an mp4 where ffmpeg is). A batch is a list of operations, or `{ "note", "ops" }`. It applies as the agent's, all or none, then pace and ground are checked on what changed. You review the agent's batches with `history` before you keep the session. `--who owner` needs the owner's own terminal. `node src/studio/mcp.ts` serves the same tools to an agent over MCP (stdio). Through it everything is the agent's, so it can never unlock or change what the owner locked. Register it with `claude mcp add studio -- node src/studio/mcp.ts`.
+
 ## Briefs: `content/briefs/ID.json`
 
 The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
