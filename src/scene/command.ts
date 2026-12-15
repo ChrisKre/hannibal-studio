@@ -87,10 +87,11 @@ export function loadScene(root: string, name: string): Scene {
   return resolve(scene, script, read<RouteFile>(routeFile), {}, named);
 }
 
-/** What a scene page is served from. Only reading; the content folder is the project's own.  `code` holds src/ (tests serve invented content with the real code). */
+/** What a scene page is served from. Only reading; the content folder is the project's own.  `code` holds src/ (tests serve invented content with the real code).
+ * `stages` holds every built stage, so that one server can show scenes on different stages; `map` is the scene's own. */
 export function sceneSite(root: string, stage: string, entry: string, code = root): Site {
   return {
-    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), data: join(root, "data", "map"), content: join(root, "content") },
+    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content") },
     entry,
   };
 }

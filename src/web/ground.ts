@@ -29,11 +29,13 @@ export interface View {
 }
 export const UNITS = 720;
 
-export async function load(): Promise<{ stage: Stage; relief: Uint8Array; rivers: Rivers }> {
+/** A built stage's files. `base` is where the server keeps them: `/map` for a page of one stage, `/stages/ID` where one
+ * server shows scenes on several stages (the editor). */
+export async function load(base = "/map"): Promise<{ stage: Stage; relief: Uint8Array; rivers: Rivers }> {
   const [stage, relief, rivers] = await Promise.all([
-    fetch("/map/stage.json").then((r) => r.json() as Promise<Stage>),
-    fetch("/map/relief.bin").then((r) => r.arrayBuffer()),
-    fetch("/map/rivers.json").then((r) => r.json() as Promise<Rivers>),
+    fetch(`${base}/stage.json`).then((r) => r.json() as Promise<Stage>),
+    fetch(`${base}/relief.bin`).then((r) => r.arrayBuffer()),
+    fetch(`${base}/rivers.json`).then((r) => r.json() as Promise<Rivers>),
   ]);
   return { stage, relief: new Uint8Array(relief), rivers };
 }
