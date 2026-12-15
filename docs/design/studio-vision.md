@@ -88,11 +88,13 @@ The narration track sits on top of the timeline with words and waveform. Change 
 
 ## Open questions for the owner
 
-1. Should intentions (piece 2) become the main way scenes are written, with keyframes as the owner's overrides?
-2. Should rival theories show as alternative takes, also in the film ("some think…")?
-3. Is Cannae the benchmark film that the battle kit has to make convincing?
-4. Phone first or desktop first for pins and takes?
+1. ~~Intentions as the main way?~~ **Decided 15 Dec**: yes, and the agent may also place elements and animate directly; the agent makes everything first, the owner adjusts ([decisions](../decisions.md)).
+2. ~~Rival theories in the film?~~ **Decided 15 Dec**: yes, when they make the story more interesting.
+3. ~~Cannae as the benchmark?~~ **Decided 15 Dec**: yes, and campaign-map sequences get the same recipe kit, not only battles.
+4. ~~Where pins and takes are reviewed first?~~ **Decided 15 Dec**: on the Episode pages (phone and desktop), then in the editor.
 
 ## How to work on it
+
+Stories for the decided pieces: epic [#296](https://github.com/ChrisKre/hannibal-studio/issues/296) (#297-#311).
 
 Add findings here. When the owner decides a piece, the decision goes into [decisions.md](../decisions.md), and its stories go under the epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) or a new epic, with `ready` only from him.
