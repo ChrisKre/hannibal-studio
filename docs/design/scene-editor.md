@@ -51,6 +51,10 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 | A globe opener | Coarse world relief in the painted look, cut into a campaign map | Map | About a week; only if an episode asks |
 | A seamless globe like Google Earth | Not proposed: slow, hard to make identical renders, and the series does not need it | — | Months |
 
+## Built so far
+
+- **E1** (#247): `npm run studio` (`src/studio/serve.ts`, page `src/web/studio.ts`) lists the scenes and opens any of them on its own built stage (the page fetches `/stages/STAGE/`), with the preview's play, slider, beats, pan and zoom; a still from the editor is the `scene -- stills` call, and a test checks the bytes are equal. Read only: editing starts with the operations layer (#297) and sessions (#248).
+
 ## User stories
 
 Proposed stories, all for the owner. Slices go in order; each slice is usable on its own.
