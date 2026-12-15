@@ -286,6 +286,27 @@ test("Keep: the touched scenes become one commit on edit/SCENE-DATE; the checkou
   assert.match(empty.refused ?? "", /nothing changed/);
 });
 
+test("Keep: the owner's corrections go into the same commit, for the scene designer (#260)", async () => {
+  const dir = inventedProject();
+  mkdirSync(join(dir, "content", "briefs"), { recursive: true });
+  writeFileSync(join(dir, "content", "briefs", "b.json"), JSON.stringify({ format: 1, script: "x", episode: "ep", scene: "s", version: 2, fidelity: "animatic", changes: [], approved: null, header: {}, beats: [] }));
+  writeFileSync(join(dir, ".gitignore"), "src\n.studio/\ndata/cache/\nrenders/\n");
+  git(dir, "init", "-q", "-b", "main");
+  for (const [k, v] of [["user.name", "Test"], ["user.email", "test@example.invalid"], ["commit.gpgsign", "false"]]) git(dir, "config", k!, v!);
+  git(dir, "add", "-A");
+  git(dir, "commit", "-q", "-m", "start");
+  const { server, url } = await startStudio(dir, { keep: { push: false } });
+  servers.push(server);
+  await post(url, "session/apply", rename("Tag 12"));
+  const kept = await post(url, "session/keep");
+  assert.equal(kept.status, 200, kept.refused);
+  const branch = kept.kept!.branch;
+  assert.deepEqual(git(dir, "show", "--name-only", "--format=", branch).split("\n").sort(), ["content/corrections/b.json", "content/scenes/s.json"]);
+  const file = JSON.parse(git(dir, "show", `${branch}:content/corrections/b.json`)) as { corrections: { object: string; how: string; boxes: string[]; version: number }[] };
+  assert.deepEqual(file.corrections.map((c) => [c.object, c.how, c.boxes.join(), c.version]), [["texts", "hand", "read-time", 2]]);
+  assert.match(git(dir, "log", "-1", "--format=%B", branch), /1 correction recorded for the scene designer/);
+});
+
 test("Session: an editor killed mid-session leaves it on disk; the next start offers resume or discard", async () => {
   const dir = inventedProject();
   const original = sha(join(dir, "content", "scenes", "s.json"));

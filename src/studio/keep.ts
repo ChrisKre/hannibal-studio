@@ -13,6 +13,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { Entry, Studio } from "./journal.ts";
 import { Refused } from "./ops.ts";
+import { recordCorrections } from "./corrections.ts";
 
 /** Runs git (or gh) in the root; throws with its words when it fails. */
 export type Run = (cmd: string, args: string[], opts?: { input?: string; env?: Record<string, string> }) => string;
@@ -34,6 +35,8 @@ export interface Kept {
   pushed: boolean;
   /** The pull request, or the page that opens one when `gh` could not. */
   url: string | null;
+  /** The owner's corrections recorded for the scene designer with this keep (#260), in content/corrections/. */
+  corrections: number;
   /** What did not work after the commit (push, pull request), in words; the branch is made all the same. */
   problems: string[];
 }
@@ -60,7 +63,7 @@ function branchName(git: Run, scenes: string[], date: string): string {
   return name;
 }
 
-export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?: Run; date?: string } = {}): Kept {
+export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?: Run; date?: string; why?: string } = {}): Kept {
   if (!studio.open()) throw new Refused("no session to keep");
   const outside = studio.changedOutside();
   if (outside.length) throw new Refused(`changed outside the session: ${outside.join(", ")}. Look at them first, or discard`);
@@ -75,6 +78,9 @@ export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?:
   }
   const scenes = files.map(([id]) => id).sort();
   const branch = branchName(git, scenes, opts.date ?? new Date().toISOString().slice(0, 10));
+  // The owner's corrections teach the scene designer (#260): recorded beside the scenes, in the same commit.
+  const fixes = recordCorrections(studio.root, studio, opts.why);
+  const extra = [...new Set(fixes.map((c) => `content/corrections/${c.brief}.json`))];
   const index = join(tmpdir(), `studio-keep-${process.pid}-${Date.now()}.index`);
   let commit: string;
   try {
@@ -84,13 +90,18 @@ export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?:
       const blob = git("git", ["hash-object", "-w", "--path", s.file, join(studio.root, s.file)]);
       git("git", ["update-index", "--add", "--cacheinfo", `100644,${blob},${s.file}`], { env });
     }
+    for (const f of extra) {
+      const blob = git("git", ["hash-object", "-w", "--path", f, join(studio.root, f)]);
+      git("git", ["update-index", "--add", "--cacheinfo", `100644,${blob},${f}`], { env });
+    }
     const tree = git("git", ["write-tree"], { env });
-    commit = git("git", ["commit-tree", tree, "-p", "HEAD", "-F", "-"], { input: keepMessage(scenes, entries), env });
+    const said = fixes.length ? `\n${fixes.length} correction${fixes.length === 1 ? "" : "s"} recorded for the scene designer (${extra.join(", ")}).\n` : "";
+    commit = git("git", ["commit-tree", tree, "-p", "HEAD", "-F", "-"], { input: keepMessage(scenes, entries) + said, env });
     git("git", ["update-ref", `refs/heads/${branch}`, commit]);
   } finally {
     rmSync(index, { force: true });
   }
-  git("git", ["add", "--", ...files.map(([, s]) => s.file)]);
+  git("git", ["add", "--", ...files.map(([, s]) => s.file), ...extra]);
   studio.end();
   const problems: string[] = [];
   let pushed = false;
@@ -118,5 +129,5 @@ export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?:
       }
     }
   }
-  return { branch, commit, scenes, pushed, url, problems };
+  return { branch, commit, scenes, pushed, url, corrections: fixes.length, problems };
 }
