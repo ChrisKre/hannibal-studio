@@ -1,9 +1,9 @@
 {
   "fact": "livy-levy-uncertain",
-  "hash": "231c5a8e50fd7a49b12e3ddb5e3def56bab9de0cfa2205f198ea5009d5b798c3",
-  "verdict": "partly",
-  "reason": "Latin 22.36 [1]-[2] supports the core: the authors vary so much that he 'vix quicquam satis certum adfirmare ausus sim', with ten thousand new soldiers in some and four new legions, making eight, in others. The passage never names the year 216. The hook goes further: Livy is unsure only how many troops were added, and the Latin does not mention Cannae at all. The 87,200 at Cannae appears only in the English [4], not in the Latin.",
+  "hash": "22c8bf702c4e1d78f8871d74d5b9c634f277276553ea208e3259406cfab218f3",
+  "verdict": "supported",
+  "reason": "Latin 22.36.1 says the authors differ so much on the number and kind of troops added that Livy scarcely dares assert anything certain ('vix quicquam satis certum adfirmare ausus sim'). 22.36.2 gives the two versions: 'decem milia novorum militum' (ten thousand new soldiers) in some authors, and in others 'novas quattuor legiones, ut octo legionibus rem gererent' (four new legions, so that there were eight). The English translation agrees with the Latin.",
   "by": "fact-verifier",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "doubted": true
 }
