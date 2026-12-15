@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 15 December 2026: the studio, thought big
+
+| Decision | Why |
+|---|---|
+| **The agent makes the whole scene first, the owner adjusts** (owner, 15 Dec, Studio app thread, on [studio-vision](design/studio-vision.md)). Scenes are written mainly as intentions (what happens), and the agent may also place elements, set keys and animate directly. The owner's adjustments are keyframe overrides and are locked | The owner's 8 hours a week go to judging and correcting, not to building |
+| **Rival theories may appear in the film as alternatives** when they make the story more interesting, always said as theories ("some think…") | The channel's promise: a guess is openly marked; a dispute can be part of the story |
+| **Cannae is the benchmark film for the battle kit, and campaign-map sequences get the same treatment**: marches, fleets, realms and campaign moves as recipes with slots for facts, like the battle manoeuvres ([campaign-map-storytelling](design/campaign-map-storytelling.md)) | Most minutes of the series are on the campaign map, not on battlefields |
+
 ## 8 December 2026: how armies fight on screen
 
 | Decision | Why |
