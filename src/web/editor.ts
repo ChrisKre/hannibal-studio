@@ -109,7 +109,7 @@ export interface Session {
 }
 
 /** Asks the server for a session action; a refusal comes back as `refused` with the session as it stands. */
-export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Checks>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; problems: string[] } }> {
+export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Checks>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; corrections?: number; problems: string[] } }> {
   const r = await fetch(path, payload === undefined ? { method: "POST" } : { method: "POST", body: JSON.stringify(payload) });
   const text = await r.text();
   try {
@@ -579,7 +579,7 @@ export async function main(): Promise<void> {
       message = el("div", { class: "done" }, r.notes.join(" · "));
     } else if (r.kept) {
       const k = r.kept;
-      message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. `, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
+      message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
     }
     showSession();
     if (r.scenes?.includes(name)) await reload();
