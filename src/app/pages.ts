@@ -14,7 +14,7 @@ import { checkProject, type Fact, type Issue, Project, type Review, type Script,
 import { type Entity, type Event } from "../check/context.ts";
 import { type Episode, episodeFacts, episodeNeeds, questionable } from "../check/episodes.ts";
 import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
-import { type Brief, type BriefBeat, beatHash, castHash } from "../scene/brief.ts";
+import { type Brief, type BriefBeat, beatHash, type CastEntry, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
 import { placeBrief } from "../scene/placement.ts";
@@ -104,7 +104,7 @@ export interface BoardView extends Omit<Brief, "beats"> {
   /** Each card with its script text, whether the script moved on, its still, the earlier version's still when the card
    *  changed in this version (#158; published there by the earlier build, so the page hides it when missing), and the
    *  beat's seconds in the scene, for comments on a time range. */
-  beats: (BriefBeat & { also_file?: string | null; overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[] }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null;
+  beats: (BriefBeat & { also_file?: string | null; overlay?: { id: string; element: string; frac: [number, number][]; words: string; problems: string[]; sure: "fact" | "reckoned" | "assumed" | "invented"; facts: string[]; why?: string }[]; text: string; out_of_date: boolean; cast_state: "approved" | "changed" | "none"; still_file: string | null; prev_still_file: string | null; span: [number, number] | null;
     /** The camera of the still and of the second picture, so a pin's spot becomes a stage point (#301); null when the
      *  scene cannot be loaded here (stage or route not built), and then the picture takes no pins. */
     view: View | null; also_view: View | null })[];
@@ -210,6 +210,11 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
   const events: Record<string, EventView> = {};
   const fact = (id: string) => (facts[id] ??= factView(p, id)).id;
   const event = (id: string) => (events[id] ??= eventView(p, id)).id;
+  // The evidence lens shows the facts of cast entries too, so the page needs their claims.
+  const boardsWithFacts = (bs: BoardView[]) => {
+    for (const b of bs) for (const x of b.beats) for (const o of x.overlay ?? []) o.facts.forEach(fact);
+    return bs;
+  };
   const episodes = eps.map(([id, e]): EpisodeView => {
     const parts: PartView[] = (Array.isArray(e.parts) ? e.parts : []).map((x) => ({
       id: x.id, title: x.title, half: typeof (x as { half?: unknown }).half === "string" ? String((x as { half?: unknown }).half) : undefined, minutes: x.minutes, tells: x.tells,
@@ -281,7 +286,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
         open: open.length || gaps.length,
       },
       parts, script, open, gaps, threads: strings(e.threads) ? e.threads : [], setsUp, paysOff, links, toApprove,
-      facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsOf(p.root, id),
+      facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
   return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
@@ -290,6 +295,12 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
 export const stillPath = (episode: string, version: number, beat: string) => `stills/${episode}/v${version}/${beat}.png`;
 const renderOf = (root: string, scene: string, t: number) => join(root, "renders", "scenes", scene, `${scene}-painted-${t.toFixed(3).replace(".", "s")}.png`);
+
+/** What a cast entry rests on, for the evidence lens (#307): its facts, or its tag and why; untagged is invented. */
+function lensOfCast(c: CastEntry | undefined): { sure: "fact" | "reckoned" | "assumed" | "invented"; facts: string[]; why?: string } {
+  if (c?.facts?.length) return { sure: "fact", facts: c.facts };
+  return { sure: c?.tag ?? "invented", facts: [], ...(c?.why ? { why: c.why } : {}) };
+}
 
 /** The briefs in content/briefs/ that name this episode, each beat with its script text and whether the script moved on. */
 export function boardsOf(root: string, episode: string): BoardView[] {
@@ -333,7 +344,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
         span: t ? [t.start, t.end] as [number, number] : null,
         view: viewAt(x.scene ?? b.scene, x.still),
         also_view: x.also ? viewAt(x.also.scene, x.also.still) : null,
-        ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems })) } : {}),
+        ...(pb?.view ? { overlay: pb.entries.map((e) => ({ id: e.id, element: e.element, frac: e.frac, words: e.steps.join("; "), problems: e.problems, ...lensOfCast(x.cast?.find((c) => c.id === e.id)) })) } : {}),
       };
     });
     return [{ ...b, id: f.replace(/\.json$/, ""), beats }];
