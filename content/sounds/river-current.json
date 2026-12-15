@@ -1,0 +1,23 @@
+{
+  "id": "river-current",
+  "kind": "ambience",
+  "what": "A broad river flowing steadily, no voices, no motors",
+  "stands_for": "the Rhône, under every beat at the crossing",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "river-current.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/MarcMatthewsMusic/sounds/420557/",
+    "download": "https://cdn.freesound.org/previews/420/420557_2481779-hq.ogg",
+    "author": "MarcMatthewsMusic",
+    "title": "River_02.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "8bdfcee527a851ac9f1b418b0f8b91aef3542a36cb1367025c1a660af2c869a1",
+  "seconds": 27.56
+}

@@ -14,6 +14,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { join } from "node:path";
 import { ELEMENTS } from "./elements.ts";
 import { type GroupKind, KIND_ELEMENT } from "./model.ts";
+import { releaseSound } from "../sound/catalogue.ts";
 
 export interface CanvasRecord {
   version: number;
@@ -127,9 +128,11 @@ export function releaseProblems(root: string): { level: "error" | "warning"; whe
 export async function releaseCommand(root: string, args: string[]): Promise<number> {
   const [id, ...note] = args;
   if (!id) {
-    console.error("Name the element: npm run release -- ELEMENT [NOTE]");
+    console.error("Name the element: npm run release -- ELEMENT [NOTE], or a sound: npm run release -- sound:ID [NOTE]");
     return 1;
   }
+  // A sound of the catalogue (#323): released as its file is now.
+  if (id.startsWith("sound:")) return releaseSound(root, id.slice("sound:".length), note);
   if (!process.stdin.isTTY || !process.stdout.isTTY) {
     console.error("release needs the owner's own terminal, and refuses to run without one.");
     return 1;

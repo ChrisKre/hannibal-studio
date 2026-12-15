@@ -1,0 +1,23 @@
+{
+  "id": "map-draw",
+  "kind": "sting",
+  "what": "A soft rising whoosh, airy, half a second to two",
+  "stands_for": "a gold line drawing itself, a realm fading in",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "map-draw.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/florianreichelt/sounds/683096/",
+    "download": "https://cdn.freesound.org/previews/683/683096_6253486-hq.ogg",
+    "author": "florianreichelt",
+    "title": "Woosh",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "c8bae389d52a6cb7827b7980ff8b45f6b4389ace33a94ae9e317f5fb2fe387e3",
+  "seconds": 1.72
+}

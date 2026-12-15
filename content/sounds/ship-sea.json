@@ -1,0 +1,24 @@
+{
+  "id": "ship-sea",
+  "kind": "effect",
+  "what": "A wooden ship under sail at sea: hull creaking, sail flapping, water along the side",
+  "stands_for": "the Roman ships along the coast",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "ship-sea.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/LXX.70/sounds/91071/",
+    "download": "https://cdn.freesound.org/previews/91/91071_1402427-hq.ogg",
+    "author": "LXX.70",
+    "title": "on a wooden ship at sea.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"on a wooden ship at sea.wav\" by LXX.70 (https://freesound.org/people/LXX.70/sounds/91071), CC BY 4.0",
+  "sha256": "d40a88441a9a53fcd659dc5641bec8492cea297233dacf0e3bfde51d2ea78759",
+  "seconds": 200
+}

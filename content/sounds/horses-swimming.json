@@ -1,0 +1,25 @@
+{
+  "id": "horses-swimming",
+  "kind": "effect",
+  "what": "Horses wading and swimming, snorting, water splashing",
+  "stands_for": "horses swimming behind the boats",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "horses-swimming.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/Motion_S/sounds/221764/",
+    "download": "https://cdn.freesound.org/previews/221/221764_3299593-hq.ogg",
+    "author": "Motion_S",
+    "title": "Water Wading.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Water Wading.wav\" by Motion_S (https://freesound.org/people/Motion_S/sounds/221764), CC BY 4.0",
+  "sha256": "81b84fc714d7e54044262ac59f83b994c0932d4b614d8149530859e82caf8e84",
+  "seconds": 14.89,
+  "note": "A stand-in: a person wading, no horse in it. A real horse in water is still wanted."
+}

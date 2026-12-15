@@ -35,6 +35,7 @@
     "elements": "node src/cli/studio.ts elements",
     "storyboard": "node src/cli/studio.ts storyboard",
     "sound": "node src/cli/studio.ts sound",
+    "sounds": "node src/cli/studio.ts sounds",
     "voice": "node src/cli/studio.ts voice"
   },
   "dependencies": {

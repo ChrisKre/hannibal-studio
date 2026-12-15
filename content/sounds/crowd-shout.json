@@ -1,0 +1,23 @@
+{
+  "id": "crowd-shout",
+  "kind": "effect",
+  "what": "A crowd of men shouting and howling, a war cry",
+  "stands_for": "the Gauls on the far bank shouting at the boats",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "crowd-shout.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/ShangusBurger/sounds/763821/",
+    "download": "https://cdn.freesound.org/previews/763/763821_11744683-hq.ogg",
+    "author": "ShangusBurger",
+    "title": "CRWDBatl_Crowd Commotion, Battle, Riot_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "c49a5efa6256123db5e46180d85957bd423216eb96a49676d0ae22d706a13f25",
+  "seconds": 15.87
+}

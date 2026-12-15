@@ -1,0 +1,23 @@
+{
+  "id": "fire-catch",
+  "kind": "effect",
+  "what": "A fire catching quickly with a soft whoosh",
+  "stands_for": "Hanno's men setting the camp alight",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "fire-catch.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/hnhnh/sounds/244926/",
+    "download": "https://cdn.freesound.org/previews/244/244926_3983630-hq.ogg",
+    "author": "hnhnh",
+    "title": "fire-whoosh.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "e567f17dc104916a618144a25a3ddc7158da5360cf41d5439c1db69b43fe5f3b",
+  "seconds": 3.86
+}

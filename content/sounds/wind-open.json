@@ -1,0 +1,23 @@
+{
+  "id": "wind-open",
+  "kind": "ambience",
+  "what": "Soft wind over open land, low and even",
+  "stands_for": "map moments and the wide campaign map",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "wind-open.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/florianreichelt/sounds/459977/",
+    "download": "https://cdn.freesound.org/previews/459/459977_6253486-hq.ogg",
+    "author": "florianreichelt",
+    "title": "Soft Wind",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "49a71e0874ee9879b321287087eb298ae94c23712fb4a25f7d80947f23b7494c",
+  "seconds": 35.67
+}

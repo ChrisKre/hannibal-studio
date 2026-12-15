@@ -1,0 +1,24 @@
+{
+  "id": "horse-neigh",
+  "kind": "effect",
+  "what": "One horse neighs",
+  "stands_for": "horses on the bank, once at most",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "horse-neigh.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/InspectorJ/sounds/419231/",
+    "download": "https://cdn.freesound.org/previews/419/419231_5121236-hq.ogg",
+    "author": "InspectorJ",
+    "title": "Horse Whinny, Close, A.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Horse Whinny, Close, A.wav\" by InspectorJ (https://freesound.org/people/InspectorJ/sounds/419231), CC BY 4.0",
+  "sha256": "697b0a711d595c8b154a04813e41514ff53b909c4aef809dc6af16e67469e911",
+  "seconds": 2.74
+}

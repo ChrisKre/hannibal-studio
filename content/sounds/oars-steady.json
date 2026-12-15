@@ -1,0 +1,23 @@
+{
+  "id": "oars-steady",
+  "kind": "effect",
+  "what": "Wooden oars in steady strokes, a heavy boat, close",
+  "stands_for": "boats crossing the river",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "oars-steady.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/craigsmith/sounds/438846/",
+    "download": "https://cdn.freesound.org/previews/438/438846_2524442-hq.ogg",
+    "author": "craigsmith",
+    "title": "G54-27-Oars Rowing.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "a43ec7ec7137414d9ba505ce6165fc5ed1c26289c3ec0f914331ee176950176d",
+  "seconds": 46.77
+}

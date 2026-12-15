@@ -1,0 +1,23 @@
+{
+  "id": "impact-low",
+  "kind": "effect",
+  "what": "A deep soft boom, no explosion crack",
+  "stands_for": "a flash on the map (Saguntum struck)",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "impact-low.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/Za-Games/sounds/539968/",
+    "download": "https://cdn.freesound.org/previews/539/539968_12029332-hq.ogg",
+    "author": "Za-Games",
+    "title": "Deep Boom",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "66597d8611530d562f6e2137b29596b95c0d1343226e05a635156d63adb5147a",
+  "seconds": 3.19
+}

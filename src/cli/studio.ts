@@ -28,6 +28,7 @@ import { seriesCommand } from "../app/series.ts";
 import { elementsCommand } from "../scene/elements.ts";
 import { drawCanvases } from "../scene/canvas.ts";
 import { releaseCommand } from "../scene/release.ts";
+import { soundsCommand } from "../sound/catalogue.ts";
 import { placeCommand } from "../scene/placement.ts";
 import { voice } from "../voice/command.ts";
 import { planText, proposals } from "../check/proposals.ts";
@@ -596,6 +597,7 @@ const code =
   : cmd === "size" ? size(rest)
   : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "sound" ? soundCommand(ROOT, rest)
+  : cmd === "sounds" ? await soundsCommand(ROOT, rest)
   : cmd === "elements" ? (rest[0] === "canvas" ? await drawCanvases(ROOT, rest.slice(1)) : elementsCommand(rest))
   : cmd === "storyboard" ? (rest[0] === "series" ? seriesCommand(ROOT, rest.slice(1), PAGE_URL) : await storyboardCommand(ROOT, rest, PAGE_URL))
   : cmd === "map" ? await map(ROOT, rest)
@@ -603,5 +605,5 @@ const code =
   : cmd === "voice" ? await voice(ROOT, rest)
   : cmd === "preview" ? await previewWith(rest)
   : cmd === "studio" ? await studioCommand(ROOT, rest)
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT [NOTE], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT|sound:ID [NOTE], sounds [--json]|record ID…|fetch [ID…], library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);

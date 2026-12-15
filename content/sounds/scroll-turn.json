@@ -1,0 +1,23 @@
+{
+  "id": "scroll-turn",
+  "kind": "sting",
+  "what": "Parchment unrolling or a page turning",
+  "stands_for": "the day scroll changing from one day to the next",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "scroll-turn.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/Breviceps/sounds/447931/",
+    "download": "https://cdn.freesound.org/previews/447/447931_9159316-hq.ogg",
+    "author": "Breviceps",
+    "title": "Unfold a map",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "f7c9de93fd62c10539bda3bde32699e252d021a5ccd7c9b1830969366ec8bfcc",
+  "seconds": 1.42
+}
