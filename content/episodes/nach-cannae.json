@@ -9,6 +9,7 @@
   "question": "Warum marschiert Hannibal nach seinem größten Sieg nicht auf Rom?",
   "events": [
     "after-cannae-no-march-on-rome",
+    "cannae-field-next-day",
     "capua-goes-over",
     "rings-in-the-senate-house"
   ],
@@ -41,6 +42,7 @@
   "seen": {
     "outline": [
       "capua-treaty",
+      "livy-field-the-next-day",
       "mago-pours-the-rings",
       "maharbal-know-how-to-conquer"
     ]

@@ -10,7 +10,14 @@
   "events": [
     "romans-deploy-at-cannae",
     "hannibal-deploys-at-cannae",
-    "cannae-battle"
+    "cannae-battle",
+    "cannae-lines-face-each-other",
+    "cannae-camp-assault",
+    "cannae-cavalry-by-the-river",
+    "cannae-roman-left-routed",
+    "cannae-centre-gives-way",
+    "cannae-romans-destroyed",
+    "cannae-flight"
   ],
   "threads": [
     "rome-does-not-break",
@@ -31,15 +38,27 @@
   "seen": {
     "outline": [
       "aemilius-falls",
+      "aemilius-fights-in-the-centre",
       "aemilius-leaves-ten-thousand",
+      "appian-celtiberian-false-deserters",
+      "cannae-cavalry-fight-on-foot",
       "cannae-dead-livy",
       "cannae-dead-polybius",
+      "cannae-dress-of-celts-and-iberians",
       "cannae-encirclement",
+      "cannae-sun-from-the-side",
+      "cannae-swords-and-shields",
       "crescent-line",
       "goldsworthy-angled-south-west",
       "goldsworthy-cannae-2-august",
       "goldsworthy-catastrophe-false",
+      "goldsworthy-crowded-field",
+      "goldsworthy-false-deserters-untrue",
+      "goldsworthy-gauls-held-long",
+      "goldsworthy-hours-of-killing",
       "goldsworthy-libyans-hidden",
+      "goldsworthy-livy-dead-more-plausible",
+      "goldsworthy-native-dress-doubted",
       "goldsworthy-paullus-agreed",
       "goldsworthy-red-vexillum",
       "goldsworthy-right-bank",
@@ -47,20 +66,36 @@
       "goldsworthy-roman-plan",
       "goldsworthy-why-so-deep",
       "hannibal-crosses-at-two-places",
+      "hasdrubal-turns-on-the-rear",
+      "lentulus-offers-his-horse",
+      "libyans-in-roman-arms",
+      "livy-dismounted-in-chains",
+      "livy-false-deserters",
+      "livy-fugitives-to-the-camps",
       "livy-maharbal-on-the-right",
+      "livy-officers-killed-and-captured",
+      "livy-romans-push-long",
+      "livy-varro-fifty-or-seventy",
       "livy-varro-without-consulting",
+      "livy-volturnus-dust",
       "maniples-deeper-than-usual",
+      "numidians-keep-allied-horse-busy",
       "polybius-atilius-killed",
+      "polybius-cavalry-lesson",
+      "polybius-centre-yields-soon",
       "polybius-hanno-on-the-right",
       "punic-army-at-cannae",
       "punic-line-at-cannae",
+      "punic-losses-at-cannae",
       "roman-army-at-cannae",
+      "roman-camp-assault-fails",
       "roman-commanders-at-cannae",
       "roman-wings-at-cannae",
+      "romans-circle-shrinks",
       "romans-cross-and-form-one-line"
     ]
   },
   "gaps": [
-    "The course of the fight (Polybius 3.115-116, Livy 22.47-49): only cannae-encirclement tells it; the cavalry fight by the river, Hasdrubal's horse riding round behind the Roman line and the Numidians on the other wing have no facts of their own yet"
+    "The Romans in the two camps and in the village after the battle (Livy 22.50-52): no fact from Livy yet tells what became of them; only livy-fugitives-to-the-camps and Goldsworthy's count of about 17,000 who surrendered in the camps by the next day (goldsworthy-livy-dead-more-plausible) touch it"
   ]
 }
