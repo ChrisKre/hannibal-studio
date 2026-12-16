@@ -16,7 +16,7 @@ export type CardKind = "intro" | "title" | "chapter" | "end";
 export type Box = [number, number, number, number];
 
 export interface Card {
-  /** `intro-a`, `title`, `chapter-PART`, `end`. */
+  /** `intro` (the owner's take), `intro-a`… (the takes), `title`, `chapter-PART`, `end`. */
   id: string;
   kind: CardKind;
   seconds: number;
@@ -76,8 +76,17 @@ export const overlaps = (a: Box, b: Box) => a[0] < b[0] + b[2] && b[0] < a[0] + 
 /** Parts that get no chapter card: the cold open runs before the title, and the title is its own card. */
 const NO_CHAPTER = new Set(["cold-open", "title"]);
 
-/** Every card of an episode. `next` is the next episode of the series outline, if there is one. */
-export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null): Card[] {
+/**
+ * The intro sting every episode opens with: take C, the golden light, the rule first, the letters rising one by one
+ * (owner, 16 Dec 2026, "C for all … for now", to be revisited later; docs/decisions.md).
+ */
+export const INTRO_TAKE = "c" as const;
+
+/**
+ * Every card of an episode, the intro being the owner's take (`intro`). `next` is the next episode of the series
+ * outline, if there is one. With `takes`, the three intro takes (`intro-a`, `intro-b`, `intro-c`) follow it, to compare.
+ */
+export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null, o: { takes?: boolean } = {}): Card[] {
   const base = { stage: CARD_STAGE, realms: CARD_YEAR };
   const intro = (take: "a" | "b" | "c"): Card => ({
     ...base,
@@ -93,9 +102,8 @@ export function cardsOf(ep: EpisodeLike, next: EpisodeLike | null): Card[] {
   });
   const chapters = ep.parts.filter((p) => !NO_CHAPTER.has(p.block ?? ""));
   return [
-    intro("a"),
-    intro("b"),
-    intro("c"),
+    { ...intro(INTRO_TAKE), id: "intro" },
+    ...(o.takes ? [intro("a"), intro("b"), intro("c")] : []),
     { ...base, id: "title", kind: "title", seconds: CARD_SECONDS.title, from: NEAR, to: WIDE, light: "evening", over: `Folge ${ep.number}`, main: ep.title },
     ...chapters.map((p, i): Card => ({
       ...base,

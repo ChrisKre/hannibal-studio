@@ -554,7 +554,7 @@ Every episode opens and ends the same way, made from its episode file and the se
 
 | Card | Length | What it shows |
 |---|---|---|
-| `intro-a`, `intro-b`, `intro-c` | 6 s | The intro sting in three takes for the owner to pick: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
+| `intro` | 6 s | The intro sting of every episode: take C (the owner's pick, 16 Dec, for now). `film -- cards EPISODE intro-a intro-b intro-c` draws the three takes to compare: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
 | `title` | 5 s | "Folge N" over the episode's title in gold |
 | `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
 | `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |

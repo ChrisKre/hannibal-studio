@@ -274,8 +274,8 @@ export async function film(root: string, args: string[]): Promise<number> {
       const read = (id: string) => JSON.parse(readFileSync(join(root, "content", "episodes", `${id}.json`), "utf8")) as EpisodeLike;
       const all = readdirSync(join(root, "content", "episodes")).filter((f) => f.endsWith(".json")).map((f) => read(basename(f, ".json")));
       const ep = read(episode);
-      const cards = cardsOf(ep, nextEpisode(ep, all)).filter((c) => !only.length || only.includes(c.id));
-      if (!cards.length) throw new Error(`no card ${only.join(", ")}; the cards are: ${cardsOf(ep, null).map((c) => c.id).join(", ")}`);
+      const cards = cardsOf(ep, nextEpisode(ep, all), { takes: only.length > 0 }).filter((c) => !only.length || only.includes(c.id));
+      if (!cards.length) throw new Error(`no card ${only.join(", ")}; the cards are: ${cardsOf(ep, null, { takes: true }).map((c) => c.id).join(", ")}`);
       if (!existsSync(join(root, "data", "cache", "map", cards[0]!.stage, "stage.json"))) throw new Error(`stage ${cards[0]!.stage} is not built. Run: npm run map -- build ${cards[0]!.stage}`);
       for (const c of cards) {
         const n = frameCount(c.seconds, fps);
