@@ -79,11 +79,13 @@ const episode = {
   ],
 };
 
-test("Cards: three intro takes, the title, a chapter per told part, a 20 s end screen naming the next episode, its words clear of YouTube's boxes", () => {
+test("Cards: the owner's intro (take C, the others on demand), the title, a chapter per told part, a 20 s end screen naming the next episode, its words clear of YouTube's boxes", () => {
   const next = nextEpisode(episode, [episode, { number: 6, title: "Später", parts: [] }, { number: 5, title: "Ticinus", parts: [] }]);
   assert.equal(next?.title, "Ticinus");
   const cards = cardsOf(episode, next);
-  assert.deepEqual(cards.map((c) => c.id), ["intro-a", "intro-b", "intro-c", "title", "chapter-eins", "chapter-zwei", "end"]);
+  assert.deepEqual(cards.map((c) => c.id), ["intro", "title", "chapter-eins", "chapter-zwei", "end"]);
+  assert.equal(cards[0]!.take, "c", "the owner picked take C for every episode (16 Dec)");
+  assert.deepEqual(cardsOf(episode, next, { takes: true }).slice(0, 4).map((c) => c.id), ["intro", "intro-a", "intro-b", "intro-c"]);
   const end = cards.find((c) => c.id === "end")!;
   assert.equal(end.seconds, 20);
   assert.equal(CARD_SECONDS.end, 20);

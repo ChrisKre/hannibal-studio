@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 16 December 2026: the intro sting
+
+| Decision | Why |
+|---|---|
+| **Every episode opens with intro take C, for now** (owner, 16 Dec, project chat: "Let's go with C for all. We'll need to update both in the later stage. For now it's ok"; takes in [#333](https://github.com/ChrisKre/hannibal-studio/issues/333), PR 342): the golden light, a gold rule drawing first, HANNIBAL rising letter by letter over the campaign map. `INTRO_TAKE` in `src/scene/cards.ts`; the other takes stay drawable to compare. To be revisited later | The most dramatic of the three; good enough until the channel's look settles |
+
 ## 15 December 2026: where the sources pages live
 
 | Decision | Why |
