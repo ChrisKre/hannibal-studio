@@ -21,6 +21,7 @@ import { type Scene } from "../scene/model.ts";
 import { readCorrections } from "../studio/corrections.ts";
 import { readSounds, type Sound, soundPath, usable } from "./catalogue.ts";
 import { sceneCues } from "./cues.ts";
+import { FADE, musicClips, musicPicks, readMusic, sectionsPlayed, takesOf } from "./music.ts";
 
 /** Samples a second: enough for speech and the placeholders, small enough for a phone. */
 export const RATE = 24000;
@@ -56,7 +57,7 @@ export interface SoundPlan {
   rate: number;
   /** The music take this plan plays, and why that one. */
   take: string;
-  take_from: "asked" | "picked for this scene" | "picked most often" | "first";
+  take_from: "asked" | "picked for this scene" | "picked most often" | "first" | "picked on the episode";
   /** How far the music drops under the voice, in decibels, and how long the ramp takes. */
   duck: { db: number; ramp: number };
   /** Which tracks are still placeholders, said wherever the plan is played. */
@@ -70,6 +71,17 @@ export const MUSIC_TAKES: readonly { id: string; label: string; de: string; what
   { id: "draengend", label: "Urgent", de: "drängend", what: "Placeholder: the same chord pulsing, with a low drum on every beat" },
   { id: "dunkel", label: "Dark", de: "dunkel", what: "Placeholder: a dark minor drone, slowly beating" },
 ];
+
+/**
+ * The music takes a scene offers: from its script's music (content/music/SCRIPT.json, #325) take A, B, C, and
+ * `picked` once the owner has picked on the episode; else the placeholder takes.
+ */
+export function musicTakes(root: string, script: string): readonly { id: string; label: string; de: string; what: string }[] {
+  const m = readMusic(root, script);
+  if (!m) return MUSIC_TAKES;
+  const picks = musicPicks(root, m.episode);
+  return [...(picks.size ? [{ id: "picked", label: "Picked", de: "Gewählt", what: "The owner's pick per part, the first take where none" }] : []), ...takesOf(m)];
+}
 
 /** Levels to start from (docs/design/finished-film.md, piece 5): voice on top, music well below, cues between. */
 export const LEVELS = { voice: -3, sound: -14, ambience: -24, sting: -12, music: -16, duck: -12, ramp: 0.3 } as const;
@@ -118,7 +130,9 @@ export function pickedTake(root: string, scene: string): { take: string; from: S
 
 /** The plan of a scene already loaded. */
 export function planOf(root: string, name: string, s: Scene, take?: string): SoundPlan {
-  if (take !== undefined && !MUSIC_TAKES.some((t) => t.id === take)) throw new Error(`no music take "${take}": ${MUSIC_TAKES.map((t) => t.id).join(", ")}`);
+  const music = readMusic(root, s.file.script);
+  const takes = musicTakes(root, s.file.script);
+  if (take !== undefined && !takes.some((t) => t.id === take)) throw new Error(`no music take "${take}": ${takes.map((t) => t.id).join(", ")}`);
   const clips: Clip[] = [];
   let realVoice = 0;
   for (const b of s.beats) {
@@ -149,12 +163,34 @@ export function planOf(root: string, name: string, s: Scene, take?: string): Sou
       cue: { sound: c.sound, ids: c.ids, fade, from: c.from, cause: c.cause, ...(x?.gesture ? { gesture: c.why ?? "" } : {}) },
     });
   }
-  const chosen = take !== undefined ? { take, from: "asked" as const } : pickedTake(root, name);
-  clips.push({ track: "music", id: `take ${chosen.take}`, start: 0, end: s.seconds, gain: LEVELS.music, source: { placeholder: { kind: "music", seed: seedOf(`music/${chosen.take}`), take: chosen.take } } });
+  let chosen: { take: string; from: SoundPlan["take_from"] };
+  let placeholderMusic = true;
+  if (music) {
+    // Music per part (#325): each section's track, crossing at the boundaries.
+    const picks = musicPicks(root, music.episode);
+    const asked = take ?? (picks.size ? "picked" : "a");
+    const played = sectionsPlayed(music, s.beats, s.seconds, asked, picks);
+    placeholderMusic = false;
+    for (const c of musicClips(played, s.seconds)) {
+      const x = sounds.get(c.sound);
+      const path = x && usable(x) ? soundPath(root, x) : undefined;
+      const real = path !== undefined && existsSync(path);
+      if (!real) placeholderMusic = true;
+      clips.push({
+        track: "music", id: `${c.sections.join(" + ")}: ${c.sound}`, start: c.play[0], end: c.play[1], gain: LEVELS.music,
+        source: real ? { file: path.startsWith(root + "/") ? path.slice(root.length + 1) : path, sha: (x!.sha256 ?? "").slice(0, 16) } : { placeholder: { kind: "music", seed: seedOf(`music/${c.sound}`), take: "ruhig" } },
+        cue: { sound: c.sound, ids: c.sections, fade: FADE, from: "hand", cause: `${c.sections.join(", ")} (${c.from})` },
+      });
+    }
+    chosen = { take: asked, from: take !== undefined ? "asked" : picks.size ? "picked on the episode" : "first" };
+  } else {
+    chosen = take !== undefined ? { take, from: "asked" as const } : pickedTake(root, name);
+    clips.push({ track: "music", id: `take ${chosen.take}`, start: 0, end: s.seconds, gain: LEVELS.music, source: { placeholder: { kind: "music", seed: seedOf(`music/${chosen.take}`), take: chosen.take } } });
+  }
   return {
     scene: name, script: s.file.script, seconds: s.seconds, rate: RATE, take: chosen.take, take_from: chosen.from,
     duck: { db: LEVELS.duck, ramp: LEVELS.ramp },
-    placeholders: [...(realVoice < s.beats.length ? ["voice" as const] : []), ...(placeholderCues ? ["sound" as const] : []), "music"],
+    placeholders: [...(realVoice < s.beats.length ? ["voice" as const] : []), ...(placeholderCues ? ["sound" as const] : []), ...(placeholderMusic ? ["music" as const] : [])],
     clips,
   };
 }

@@ -1,0 +1,27 @@
+{
+  "id": "music-dark-times",
+  "kind": "music",
+  "what": "Slow dark strings, somber, sparse",
+  "stands_for": "waiting by the river, an enemy in sight",
+  "status": "proposal",
+  "version": 1,
+  "mood": "dark, somber",
+  "tempo": 48,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-dark-times.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Dark Times",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Dark Times\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Strings. 00:03:04 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "8c05efb338ee645a1f630c7d2aafbb64ac04ad1fee79c6325eafe22f3ad7f15f",
+  "seconds": 183.7
+}

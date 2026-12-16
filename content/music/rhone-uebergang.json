@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "script": "rhone-uebergang",
+  "episode": "ueber-die-alpen",
+  "why": "Dramatic is the series' default (series brief, the owner 9 Dec): danger first, the move, the cost. Each part's mood follows what it tells (content/episodes/ueber-die-alpen.json): tension in the boats, weight in the recap, waiting at the river, a hidden night march that breaks into the attack, the choice, the elephants in the water, a sombre end that turns to the mountains. Free music under CC BY 4.0 (the owner, 15 Dec), credited in the description.",
+  "sections": [
+    { "part": "einstieg", "from": "auf-dem-fluss", "mood": "danger at speed: the river full of boats, shouting, the question of the episode", "takes": ["music-prelude-and-action", "music-hitman", "music-the-descent"] },
+    { "part": "vorspann", "from": "titel", "mood": "the title: grave and large", "takes": ["music-crusade", "music-hero-down"] },
+    { "part": "wie-er-herkam", "from": "der-schwur", "mood": "history marching: the oath, Saguntum, the long march to the Rhône", "takes": ["music-crusade", "music-hero-down"] },
+    { "part": "der-fluss", "from": "der-fluss", "mood": "waiting by the river: boats built, an enemy on the far bank, the Romans somewhere", "takes": ["music-dark-times", "music-interloper"] },
+    { "part": "hanno", "from": "hanno", "mood": "a hidden move by night: Hanno upstream, the island, the signal", "takes": ["music-interloper", "music-dark-times"] },
+    { "part": "hanno", "from": "ueberfahrt", "mark": "The smoke has risen and the boats push off: the night march breaks into the attack, so the music turns to action here.", "mood": "the attack: boats against the current, the Gauls caught from behind", "takes": ["music-the-descent", "music-hitman", "music-prelude-and-action"] },
+    { "part": "rom-ist-da", "from": "numidier", "mood": "a threat closing in: the first touch with Rome, fear of the Alps, the choice", "takes": ["music-hitman", "music-crusade"] },
+    { "part": "elefanten-auf-floessen", "from": "die-floesse", "mood": "the unknown in the water: rafts like land, animals in the river, two stories", "takes": ["music-interloper", "music-dark-times"] },
+    { "part": "drei-tage-zu-spaet", "from": "leeres-lager", "mood": "too late: an empty camp, a choice that shapes the war, then the mountains", "takes": ["music-hero-down", "music-crusade", "music-dark-times"] }
+  ]
+}

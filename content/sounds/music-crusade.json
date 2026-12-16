@@ -1,0 +1,27 @@
+{
+  "id": "music-crusade",
+  "kind": "music",
+  "what": "Slow, heavy brass and drums: grave and epic",
+  "stands_for": "history marching on: the recap, the decision",
+  "status": "proposal",
+  "version": 1,
+  "mood": "dark, epic, somber, suspenseful",
+  "tempo": 89,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-crusade.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Crusade",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Crusade\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: French Horns, Trombones, Percussion, Trumpets. 00:03:19 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "863758365f6a03cd0cf85237d7d49448d5cb3c1af2e0858dc7c786bc9c0b981e",
+  "seconds": 198.74
+}

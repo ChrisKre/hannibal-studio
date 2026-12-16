@@ -23,6 +23,8 @@ import { soundProblems } from "../sound/catalogue.ts";
 import { handEditProblems } from "../studio/evidence.ts";
 import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
+import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
+import { beatTimes } from "../scene/model.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
@@ -569,6 +571,32 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         out.push(...cueProblems(loadScene(p.root, id), sounds).map((x) => ({ level: x.level, where: `scenes/${id}`, text: x.text })));
       } catch {
         // A scene that does not load is named by the scene checks above.
+      }
+    }
+  }
+  // Music per part (#325): sections on the script's beats and the episode's parts, takes from the catalogue, the picks.
+  if (!wanted || wanted.some((w) => /^content\/(music|scripts|sounds|episodes)\//.test(w))) {
+    const dir = join(p.root, "content", "music");
+    const sounds = readSounds(p.root);
+    for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")).sort() : []) {
+      const where = `music/${f.slice(0, -5)}`;
+      try {
+        const m = JSON.parse(readFileSync(join(dir, f), "utf8")) as MusicFile;
+        if (m.script !== f.slice(0, -5)) out.push({ level: "error", where, text: `"script" is the file's name, ${f.slice(0, -5)}` });
+        const script = p.read<Script>("scripts", m.script);
+        if (!script) {
+          out.push({ level: "error", where, text: `no script content/scripts/${m.script}.json` });
+          continue;
+        }
+        const ep = p.read<{ parts?: { id: string }[] }>("episodes", m.episode);
+        if (!ep) {
+          out.push({ level: "error", where, text: `no episode content/episodes/${m.episode}.json` });
+          continue;
+        }
+        const beats = beatTimes(script as never, { words_per_minute: 130, pause: 0, tail: 0, how: "check" });
+        for (const text of musicProblems(m, beats, (ep.parts ?? []).map((x) => x.id), sounds, musicPicks(p.root, m.episode))) out.push({ level: "error", where, text });
+      } catch (e) {
+        out.push({ level: "error", where, text: `cannot be read: ${(e as Error).message}` });
       }
     }
   }
