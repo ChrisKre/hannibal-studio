@@ -5,13 +5,19 @@
  *                                                      content/corrections/BRIEF.json: the scene plays it from then on
  * `npm run sound -- lessons`                           every sound correction of the owner's, on every storyboard: the
  *                                                      defaults for later episodes (#260)
+ * `npm run sound -- mix SCRIPT [--from S] [--to S] [--take T] [--onto FILM.mp4]`
+ *                                                      the script's mix (#326, src/sound/mix.ts) into renders/mix/: the
+ *                                                      WAV, its measures and fixes (report.json, report.md); `--onto` lays
+ *                                                      it under a film (its span from the film's report) as FILM-sound.mp4
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { basename, dirname, join, resolve } from "node:path";
 import { type Correction, correctionsFile, readCorrections } from "../studio/corrections.ts";
 import { type Brief } from "../scene/brief.ts";
 import { MUSIC_TAKES, soundPlan, type Track, TRACKS } from "./plan.ts";
 import { mixdown, renderStems, wav } from "./render.ts";
+import { measureEncoded, mix, muxArgs, reportText } from "./mix.ts";
+import { execFileSync } from "node:child_process";
 
 const flagValue = (args: string[], name: string) => {
   const i = args.indexOf(name);
@@ -67,6 +73,38 @@ export function soundCommand(root: string, args: string[]): number {
       console.log(`${k.id}: ${b} plays music take ${c} (content/corrections/${a}.json)`);
       return 0;
     }
+    if (sub === "mix" && a) {
+      const onto = flagValue(args, "--onto");
+      let from = flagValue(args, "--from"), to = flagValue(args, "--to");
+      if (onto) {
+        const rep = resolve(onto).replace(/\.mp4$/, ".report.json");
+        if (!existsSync(resolve(onto))) throw new Error(`no film ${onto}`);
+        if (existsSync(rep) && from === undefined && to === undefined) {
+          const r = JSON.parse(readFileSync(rep, "utf8")) as { from?: number; to?: number };
+          [from, to] = [r.from === undefined ? undefined : String(r.from), r.to === undefined ? undefined : String(r.to)];
+        }
+      }
+      const m = mix(root, a, { from: from === undefined ? undefined : Number(from), to: to === undefined ? undefined : Number(to), take: flagValue(args, "--take") });
+      let r = m.report;
+      const tag = from !== undefined || to !== undefined ? `-${r.from.toFixed(1)}-${r.to.toFixed(1)}` : "";
+      const dir = join(root, "renders", "mix", `${a}${tag}`);
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(join(dir, "mix.wav"), wav(m.samples, r.rate));
+      let film = "";
+      if (onto) {
+        const out = resolve(onto).replace(/\.mp4$/, "-sound.mp4");
+        execFileSync("ffmpeg", muxArgs(resolve(onto), join(dir, "mix.wav"), out));
+        film = out.startsWith(root) ? out.slice(root.length + 1) : out;
+        r = measureEncoded(r, out, basename(out));
+        writeFileSync(out.replace(/\.mp4$/, ".mix.md"), reportText(r));
+      }
+      writeFileSync(join(dir, "report.json"), JSON.stringify(r, null, 2) + "\n");
+      writeFileSync(join(dir, "report.md"), reportText(r));
+      console.log(`renders/mix/${a}${tag}/mix.wav  ${r.seconds} s, ${r.loudness.integrated} LUFS, true peak ${r.loudness.true_peak} dBTP, ${r.fixed.length} fixed, ${r.findings.length} left to fix${r.placeholders.length ? `; placeholders: ${r.placeholders.join(", ")}` : ""}`);
+      if (film) console.log(`${film}  with the mix: ${r.encoded!.integrated} LUFS, true peak ${r.encoded!.true_peak} dBTP; the report beside it (.mix.md)`);
+      for (const f of r.findings) console.log(`  ${f.at === null ? "" : `${f.at.toFixed(1)} s  `}${f.kind}: ${f.what}`);
+      return r.findings.length ? 2 : 0;
+    }
     if (sub === "lessons") {
       console.log(soundLessons(root));
       return 0;
@@ -75,6 +113,6 @@ export function soundCommand(root: string, args: string[]): number {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: npm run sound -- plan SCENE [--take T] | wav SCENE OUT.wav [--take T] [--mute TRACK…] | pick BRIEF SCENE TAKE [--why TEXT] | lessons");
+  console.error("Usage: npm run sound -- plan SCENE [--take T] | wav SCENE OUT.wav [--take T] [--mute TRACK…] | pick BRIEF SCENE TAKE [--why TEXT] | lessons | mix SCRIPT [--from S] [--to S] [--take T] [--onto FILM.mp4]");
   return 1;
 }
