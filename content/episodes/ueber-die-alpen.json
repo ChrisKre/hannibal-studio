@@ -830,6 +830,10 @@
         "why": "The crossing in evening gold, with the race to Scipio in the words. Pairs with title C."
       }
     ],
-    "sources_url": "https://chriskre.github.io/Hannibal-Quellen/folge-04/"
+    "sources_url": "https://chriskre.github.io/Hannibal-Quellen/folge-04/",
+    "picked": {
+      "title": "c",
+      "thumbnail": "c"
+    }
   }
 }
