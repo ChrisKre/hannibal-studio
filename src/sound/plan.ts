@@ -10,7 +10,7 @@
  * - **music**: one bed over the whole scene from a placeholder take, ducked under every voice clip. Takes from the
  *   music catalogue, cut at part boundaries, come with #325.
  *
- * The mix and its measures (#326) and the release master (#327) grow out of this plan; the preview, the editor and the
+ * The mix and its measures (#326, src/sound/mix.ts) and the release master (#327) grow out of this plan; the preview, the editor and the
  * Episode pages play it already, so what the owner hears while editing is what the master will be made of.
  */
 import { createHash } from "node:crypto";
