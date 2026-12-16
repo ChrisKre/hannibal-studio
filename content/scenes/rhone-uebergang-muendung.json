@@ -2749,5 +2749,19 @@
       "seconds": 3,
       "why": "The other way: east towards the Alps. A line for a choice, not a road; the way over the Alps is the next part's question."
     }
+  ],
+  "sounds": [
+    {
+      "sound": "sea-shore",
+      "at": "rom +6.5",
+      "until": "rom-sucht.end",
+      "gain": -26
+    },
+    {
+      "sound": "horses-gallop",
+      "at": "rom-sucht +8",
+      "until": "rom-sucht.end",
+      "gain": -22
+    }
   ]
 }

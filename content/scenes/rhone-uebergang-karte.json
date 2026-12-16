@@ -1199,5 +1199,24 @@
         "saguntum-taken-eighth-month"
       ]
     }
+  ],
+  "sounds": [
+    {
+      "sound": "wind-open",
+      "at": "was-noch-kommt",
+      "until": "die-alpen-warten.end",
+      "gain": -30
+    },
+    {
+      "sound": "impact-low",
+      "at": "sagunt +1.5",
+      "gain": -14
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "der-schwur +1",
+      "until": "der-schwur.end",
+      "gain": -26
+    }
   ]
 }

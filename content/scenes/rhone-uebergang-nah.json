@@ -966,5 +966,35 @@
       "to": "elefanten-drueben +3",
       "why": "The elephants on their rafts, close up on the river's real banks."
     }
+  ],
+  "sounds": [
+    {
+      "sound": "river-current",
+      "at": "auf-dem-fluss",
+      "until": "elefanten-drueben +3",
+      "gain": -24
+    },
+    {
+      "sound": "oars-steady",
+      "at": "auf-dem-fluss",
+      "until": "auf-dem-fluss.end"
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "auf-dem-fluss +10",
+      "until": "auf-dem-fluss.end",
+      "gain": -22
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "geschrei",
+      "until": "geschrei.end",
+      "gain": -20
+    },
+    {
+      "sound": "water-splash-big",
+      "at": "im-wasser +0.5",
+      "gain": -14
+    }
   ]
 }

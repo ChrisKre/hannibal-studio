@@ -25,6 +25,7 @@ Change scenes **only through the studio tools**: `npm run studio -- op BATCH.jso
 3. **The camera**: `key` on `camera` per card, from its start to its end, with `seconds` and an `ease`. Every move follows something that happens.
 4. **Words, light and effects**: `add` to `texts` from the card's `words` (never what the voice is saying at that moment). Add `time` keys from the card's `time` (`facts` or `assume`). Add effects only from the catalogue.
 5. **Between stages**: `cut-to-stage` where the brief tells a beat on another stage.
+6. **Sound**: the elements already bring their default cues (boats row while they move, a fight clashes); `npm run sound -- cues SCENE` lists them. `add` to `sounds` only what the picture does not bring and the card's `sound` asks for (a river under the crossing, a shout the voice names), each pinned to a beat (`at`, `until`, `gain`). Keep it sparse. A gesture sound (the horn) needs a `why`. A default that is wrong is replaced or silenced by a cue with its `auto:` id.
 
 Give every batch a `note` saying which beat it is for, and use `--dry` first when you are unsure.
 

@@ -310,6 +310,25 @@ export interface Spotlight extends Lockable {
   seconds?: number;
 }
 /** A place the scene names, in stage metres, with why it stands there. */
+/**
+ * A sound cue (#324): a sound of the catalogue (content/sounds/) from `at` until `until` (or for `seconds`, or for the
+ * sound's own length), at `gain` decibels. Like a key, its times are beats with offsets, so it stretches with the
+ * beats when the voice changes. Elements bring default cues (src/scene/elements.ts `sounds`, src/sound/cues.ts); a cue
+ * with the `id` of a default replaces it, and `off: true` takes it away. Sounds claim nothing, but a gesture sound (a
+ * horn no source names) says `why` it is heard.
+ */
+export interface Cue extends Lockable {
+  /** For a default it replaces or turns off: `auto:SOUND:GROUP`, as `npm run sound -- cues SCENE` lists them. */
+  id?: string;
+  /** Left out only by a cue that turns a default off: `{ "id": "auto:…", "off": true }`. */
+  sound?: string;
+  at?: string;
+  until?: string;
+  seconds?: number;
+  gain?: number;
+  off?: boolean;
+  why?: string;
+}
 export interface NamedPlace extends Lockable {
   at: Pair;
   why: string;
@@ -345,6 +364,8 @@ export interface SceneFile extends Lockable {
   realms?: RealmKey[];
   grows?: Grow[];
   spotlights?: Spotlight[];
+  /** Sound cues pinned to beats (#324); the elements' default cues come on top (src/sound/cues.ts). */
+  sounds?: Cue[];
   /**
    * What happens, in words the compiler turns into motion (#299, src/scene/intents.ts): marches, crossings, attacks,
    * retreats, holds and camps. Compiled keys and fights live in memory only; the file keeps the intents.
@@ -507,7 +528,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], sounds: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -586,6 +607,20 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
     if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
     if (!x.why?.trim()) throw new Error(`highlight "${x.from}": say why the line runs where it does`);
+  }
+  for (const [i, x] of file.sounds.entries()) {
+    const what = `sound cue ${x.id ?? i}`;
+    if (x.off) {
+      if (!x.id?.startsWith("auto:")) throw new Error(`${what}: "off" takes away an element's default cue, so its id is auto:… (npm run sound -- cues SCENE)`);
+      continue;
+    }
+    if (!x.sound) throw new Error(`${what}: name the sound of the catalogue it plays`);
+    if (typeof x.at !== "string") throw new Error(`${what}: "at" is a time of the script ("beat +1.5")`);
+    const a = timeOf(x.at, beats);
+    if (x.until !== undefined && x.seconds !== undefined) throw new Error(`${what}: give seconds or until, not both`);
+    if (x.until !== undefined && timeOf(x.until, beats) <= a) throw new Error(`${what}: "until" comes before "at"`);
+    if (x.seconds !== undefined && !(x.seconds > 0)) throw new Error(`${what}: seconds are more than 0`);
+    if (x.gain !== undefined && !(Number.isFinite(x.gain) && x.gain <= 6 && x.gain >= -60)) throw new Error(`${what}: gain is decibels from -60 to 6`);
   }
   for (const x of file.volleys) {
     timeOf(x.at, beats);
@@ -679,7 +714,7 @@ export const GROW = 4;
 const FADE = 0.5;
 
 /** Where each mark of a group stands at `t`, before any falls. */
-function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
+export function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
   const st = { along: [0, 0] as Pair, across: 0, shift: [0, 0] as Pair, alpha: 0, facing: 0, pts: null as Pair[] | null };
   // A line spreads the marks evenly from its first place to its second; `points` gives each its own.
   const spread = (a: Pair, b: Pair): Pair[] => Array.from({ length: g.count }, (_, i) => {

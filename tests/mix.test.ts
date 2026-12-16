@@ -170,13 +170,10 @@ test("Mix: a script on two stages, rendered twice to the same bytes, at −14 LU
     assert.ok(s.bed_gap >= TARGETS.bed_under_voice - 0.05, `${s.beat} ${s.index}: bed ${s.bed_gap} LU under`);
   }
   assert.equal(r.clipping.samples, 0);
-  const mid = r.findings.filter((f) => f.kind === "mid-word");
-  assert.equal(mid.length, 1, JSON.stringify(r.findings));
-  assert.match(mid[0]!.what, /fight a–b/);
-  assert.equal(r.ok, false);
+  // The fight's clash would start inside a word: the sound plan moves it into the pause before (src/sound/words.ts, #324).
+  assert.deepEqual(r.findings.filter((f) => f.kind === "mid-word"), [], JSON.stringify(r.findings));
   assert.ok(r.fixed.some((f) => f.startsWith("loudness")));
   const text = reportText(r);
-  assert.match(text, /1 thing left to fix/);
   assert.match(text, /Still placeholders: sound, music/);
   // A part of the film is measured on its own.
   const part = mix(dir, "s", { from: 1, to: 6 });

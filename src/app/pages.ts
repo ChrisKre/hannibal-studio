@@ -22,7 +22,7 @@ import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
 import { placeBrief } from "../scene/placement.ts";
 import { loadScene } from "../scene/command.ts";
 import { readTakes, takeClip, takeResult, takeStill } from "../studio/takes.ts";
-import { MUSIC_TAKES, planOf, type SoundPlan, type Track } from "../sound/plan.ts";
+import { musicTakes, planOf, type SoundPlan, type Track } from "../sound/plan.ts";
 import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
@@ -414,7 +414,7 @@ export function soundView(root: string, scene: string, s: ReturnType<typeof load
     const now = planOf(root, scene, s);
     return {
       scene, seconds: now.seconds, take: now.take, take_from: now.take_from, placeholders: now.placeholders,
-      takes: MUSIC_TAKES.map((t) => ({ id: t.id, label: t.label, what: t.what, file: soundPath(planOf(root, scene, s, t.id)) })),
+      takes: musicTakes(root, s.file.script).map((t) => ({ id: t.id, label: t.label, what: t.what, file: soundPath(planOf(root, scene, s, t.id)) })),
       beats: s.beats.map((b) => ({ id: b.id, start: b.start, end: b.end })),
     };
   } catch {

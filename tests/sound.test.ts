@@ -71,7 +71,8 @@ test("Sound plan: a placeholder murmur per beat, a clash per fight, one music be
   assert.equal(voice[0]!.end, 3);
   assert.equal(voice[1]!.start, 3.5);
   const fight = p.clips.find((c) => c.track === "sound")!;
-  assert.deepEqual([fight.start, fight.end], [3.5, 5.5]);
+  // The fight begins with beat zwei's first word: its clash starts in the pause just before it (#324).
+  assert.deepEqual([fight.start, fight.end], [3.46, 5.5]);
   const bed = p.clips.find((c) => c.track === "music")!;
   assert.deepEqual([bed.start, bed.end, p.take, p.take_from], [0, p.seconds, "ruhig", "first"]);
   assert.deepEqual(p.placeholders, ["voice", "sound", "music"]);

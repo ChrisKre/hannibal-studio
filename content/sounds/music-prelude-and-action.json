@@ -1,0 +1,27 @@
+{
+  "id": "music-prelude-and-action",
+  "kind": "music",
+  "what": "Short and urgent: strings and drums that drive forward",
+  "stands_for": "a cold open: danger, at speed",
+  "status": "proposal",
+  "version": 1,
+  "mood": "action, driving, intense, suspenseful",
+  "tempo": 132,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-prelude-and-action.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Prelude and Action",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Prelude and Action\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Percussion, Strings. 00:01:39 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "104a25f501951939fe87292b6116fa82f4a4b7be22122805154b316451d4fefd",
+  "seconds": 98.85
+}

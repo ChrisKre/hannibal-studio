@@ -1,0 +1,27 @@
+{
+  "id": "music-hitman",
+  "kind": "music",
+  "what": "Dark and driving: low strings, choir, a steady pulse",
+  "stands_for": "a threat closing in, a plan under way",
+  "status": "proposal",
+  "version": 1,
+  "mood": "action, dark, driving, epic, intense",
+  "tempo": 76,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-hitman.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Hitman",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Hitman\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Basses, Violins, Choir, Percussion. 00:03:21 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "005d6e28345e3c50a0715f5cf887c4cf02c3fa70910cdacc312bf348a3f2a647",
+  "seconds": 200.83
+}

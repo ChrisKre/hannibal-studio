@@ -46,6 +46,8 @@ export interface RetimeOp extends Base {
   at?: string;
   from?: string;
   to?: string;
+  /** For a change or a sound cue that lasts until a time of the script. */
+  until?: string;
   seconds?: number;
   by?: number;
 }
@@ -365,11 +367,12 @@ function retime(f: SceneFile, op: RetimeOp): void {
   const path = pathOf(f, op.target);
   const t = getAt(f, path) as Record<string, unknown>;
   if (!isObj(t)) throw new Refused(`retime ${op.target}: not a thing with times`);
-  const fields = ["at", "from", "to"] as const;
+  const fields = ["at", "from", "to", "until"] as const;
   let did = false;
   for (const k of fields) {
     if (op[k] !== undefined) {
-      if (!(k in t)) throw new Refused(`retime ${op.target}: it has no "${k}"`);
+      if (!(k in t) && !(k === "until" && "at" in t)) throw new Refused(`retime ${op.target}: it has no "${k}"`);
+      if (k === "until") delete t.seconds;
       t[k] = op[k];
       did = true;
     }
@@ -377,6 +380,7 @@ function retime(f: SceneFile, op: RetimeOp): void {
   if (op.seconds !== undefined) {
     if (!(op.seconds >= 0)) throw new Refused(`retime ${op.target}: seconds are 0 or more`);
     t.seconds = op.seconds;
+    delete t.until;
     did = true;
   }
   if (op.by !== undefined) {
@@ -392,7 +396,7 @@ function retime(f: SceneFile, op: RetimeOp): void {
     }
     did = true;
   }
-  if (!did) throw new Refused(`retime ${op.target}: give at, from, to, seconds or by`);
+  if (!did) throw new Refused(`retime ${op.target}: give at, from, to, until, seconds or by`);
 }
 
 function replace(f: SceneFile, op: ReplaceOp): string[] {
@@ -470,7 +474,7 @@ export interface Applied {
 }
 
 /** The lists a scene file may leave out until it needs them. */
-const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "highlights", "realms", "grows", "spotlights", "on_screen", "near"];
+const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "highlights", "realms", "grows", "spotlights", "on_screen", "near", "sounds"];
 
 /** The operation itself, on working copies. */
 function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {

@@ -1,0 +1,27 @@
+{
+  "id": "music-hero-down",
+  "kind": "music",
+  "what": "Strings and horns, epic and sad: a cost paid",
+  "stands_for": "the end of a part where something is lost or decided",
+  "status": "proposal",
+  "version": 1,
+  "mood": "epic, intense, somber",
+  "tempo": 110,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-hero-down.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hero%20Down.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Hero Down",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Hero Down\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Strings, French Horn, Trombones, Percussion, Flute. 00:03:34 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "3ae453e5e263aa481286bbba8f23c5a646dfe93d1022a7e52ba819f648aac324",
+  "seconds": 214.07
+}

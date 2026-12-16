@@ -10,7 +10,7 @@ import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import type { ServerResponse } from "node:http";
 import { join } from "node:path";
-import { MUSIC_TAKES, type SoundPlan, soundPlan, type Track, TRACKS } from "./plan.ts";
+import { musicTakes, type SoundPlan, soundPlan, type Track, TRACKS } from "./plan.ts";
 import { renderStems, type Stems, wav } from "./render.ts";
 
 const kept = new Map<string, Stems>();
@@ -48,7 +48,7 @@ export function soundRoute(root: string, url: URL, res: ServerResponse): boolean
   }
   if (url.pathname === "/sound/plan") {
     res.setHeader("Content-Type", "application/json");
-    res.end(JSON.stringify({ plan, takes: MUSIC_TAKES }));
+    res.end(JSON.stringify({ plan, takes: musicTakes(root, plan.script) }));
     return true;
   }
   if (url.pathname === "/sound/stem") {

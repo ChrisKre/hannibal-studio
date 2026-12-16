@@ -1,0 +1,27 @@
+{
+  "id": "music-the-descent",
+  "kind": "music",
+  "what": "Dark brass over driving percussion: an attack",
+  "stands_for": "the attack itself: the crossing under fire",
+  "status": "proposal",
+  "version": 1,
+  "mood": "action, dark, driving, epic, intense",
+  "tempo": 103,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-the-descent.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Descent.mp3",
+    "author": "Kevin MacLeod",
+    "title": "The Descent",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"The Descent\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: French Horns, Trombones, Tuba, Violins, Percussion, Trumpet. 00:03:12 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "f097d51700b970efffc62499473ea3a31e09aad4172e787978bc9c2a644d53a2",
+  "seconds": 191.76
+}

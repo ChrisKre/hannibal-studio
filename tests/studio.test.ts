@@ -180,7 +180,8 @@ test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slid
   assert.match(scene, /Abspielen/);
   // The sound bar (#334): mute per track, the music take, and what is still a placeholder.
   assert.match(scene, /id="soundbar"/);
-  assert.match(scene, /Platzhalter: Stimme, Geräusche, Musik/);
+  // The invented scene has no cues, so only the voice and the music are placeholders (#324).
+  assert.match(scene, /Platzhalter: Stimme, Musik/);
 });
 
 // ---- Sessions (#248) -------------------------------------------------------------------------------------------------

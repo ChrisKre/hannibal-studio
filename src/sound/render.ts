@@ -6,7 +6,7 @@
  */
 import { execFileSync, spawnSync } from "node:child_process";
 import { mkdirSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, isAbsolute, join } from "node:path";
 import { type Clip, type Placeholder, type SoundPlan, type Track, TRACKS } from "./plan.ts";
 
 export type Stems = Record<Track, Float32Array>;
@@ -202,22 +202,93 @@ export function readWav(buf: Buffer, rate: number): Float32Array {
   throw new Error("WAV file without data");
 }
 
+/** A placeholder cue: a soft swell of noise, so the cue is heard where its sound has no file yet. */
+export function cueNoise(seconds: number, seed: number, rate: number): Float32Array {
+  const n = Math.max(1, Math.round(seconds * rate));
+  const out = new Float32Array(n);
+  const r = rng(seed);
+  let lp = 0;
+  for (let i = 0; i < n; i++) {
+    lp += 0.08 * ((r() * 2 - 1) - lp);
+    out[i] = lp * (0.6 + 0.4 * sin((i / rate) * 0.7));
+  }
+  return normalize(out, 0.5);
+}
+
 function placeholder(p: Placeholder, seconds: number, rate: number): Float32Array {
   if (p.kind === "murmur") return murmur(seconds, p.words ?? 1, p.seed, rate);
   if (p.kind === "clash") return clash(seconds, p.seed, rate);
+  if (p.kind === "cue") return cueNoise(seconds, p.seed, rate);
   return music(p.take ?? "ruhig", seconds, p.seed, rate);
 }
 
-/** Files already read, by their hash and the rate: a script's scenes share the same voice. Kept small. */
+/** Voice files already read, by their hash and the rate. */
 const read = new Map<string, Float32Array>();
 
-/** One clip's samples, from its file or its placeholder. */
+const decoded = new Map<string, Float32Array>();
+/**
+ * A sound file's samples at `rate`, mono: a 16-bit WAV read here, anything else (the catalogue's Ogg Vorbis) decoded
+ * by ffmpeg with one thread and bit-exact flags, so the same file gives the same samples. Each file is decoded once.
+ */
+export function readAudio(path: string, rate: number): Float32Array {
+  const key = `${path}@${rate}`;
+  const was = decoded.get(key);
+  if (was) return was;
+  let x: Float32Array;
+  if (path.toLowerCase().endsWith(".wav")) x = readWav(readFileSync(path), rate);
+  else {
+    const pcm = execFileSync("ffmpeg", ["-v", "error", "-threads", "1", "-i", path, "-map", "0:a:0", "-ac", "1", "-ar", String(rate), "-fflags", "+bitexact", "-flags:a", "+bitexact", "-f", "s16le", "pipe:1"], { maxBuffer: 1 << 30 });
+    x = new Float32Array(pcm.length >> 1);
+    for (let i = 0; i < x.length; i++) x[i] = pcm.readInt16LE(i * 2) / 32768;
+  }
+  decoded.set(key, x);
+  return x;
+}
+
+/**
+ * A cue's sound fitted to its clip (#324): as loud at its peak as every other sound (the gain then means the same for
+ * all), looped with a crossfade when the clip is longer than the file, cut when shorter, faded in and out.
+ */
+export function fitCue(x: Float32Array, seconds: number, fade: number, rate: number): Float32Array {
+  const n = Math.max(1, Math.round(seconds * rate));
+  const out = new Float32Array(n);
+  if (!x.length) return out;
+  let peak = 0;
+  for (const v of x) peak = Math.max(peak, Math.abs(v));
+  const scale = peak > 0 ? 0.9 / peak : 0;
+  const xf = Math.min(Math.round(rate * 0.5), Math.floor(x.length / 4));
+  // Each pass starts xf samples before the last one ended and fades in over them, while the last fades out.
+  const stride = Math.max(1, x.length - xf);
+  for (let start = 0; start < n; start += stride) {
+    const first = start === 0;
+    for (let i = 0; i < x.length && start + i < n; i++) {
+      let g = 1;
+      if (!first && i < xf) g = i / xf;
+      if (start + stride < n && i >= stride) g *= (x.length - i) / xf;
+      out[start + i]! += x[i]! * scale * g;
+    }
+  }
+  const f = Math.max(1, Math.round(fade * rate));
+  for (let i = 0; i < Math.min(f, n); i++) {
+    out[i]! *= i / f;
+    out[n - 1 - i]! *= i / f;
+  }
+  return out;
+}
+
+/** One clip's samples, from its file or its placeholder; a cue fitted to its length. */
 export function clipSamples(root: string, c: Clip, rate: number): Float32Array {
-  if (!("file" in c.source)) return placeholder(c.source.placeholder, c.end - c.start, rate);
+  if (!("file" in c.source)) {
+    const x = placeholder(c.source.placeholder, c.end - c.start, rate);
+    return c.cue ? fitCue(x, c.end - c.start, c.cue.fade, rate) : x;
+  }
+  const path = isAbsolute(c.source.file) ? c.source.file : join(root, c.source.file);
+  if (c.cue) return fitCue(readAudio(path, rate), c.end - c.start, c.cue.fade, rate);
+  // A voice file: read once per hash and rate, as a script's scenes share the same voice. Kept small.
   const key = `${c.source.file}#${c.source.sha}@${rate}`;
   let x = read.get(key);
   if (!x) {
-    x = readWav(readFileSync(join(root, c.source.file)), rate);
+    x = readWav(readFileSync(path), rate);
     if (read.size >= 64) read.delete(read.keys().next().value!);
     read.set(key, x);
   }

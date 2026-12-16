@@ -1,0 +1,27 @@
+{
+  "id": "music-interloper",
+  "kind": "music",
+  "what": "Strings, choir and woodwinds, eerie and creeping, building to action",
+  "stands_for": "night, a hidden move, the unknown in the water",
+  "status": "proposal",
+  "version": 1,
+  "mood": "action, dark, eerie, epic, intense, mysterious, suspenseful, unnerving",
+  "tempo": 0,
+  "for": [
+    "ueber-die-alpen"
+  ],
+  "file": "music-interloper.mp3",
+  "source": {
+    "site": "incompetech.com (Kevin MacLeod)",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
+    "author": "Kevin MacLeod",
+    "title": "Interloper",
+    "fetched": "2026-12-16"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Interloper\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "note": "Instruments: Strings, Percussion, Choir, Clarinet, Flute. 00:04:23 long. Proposed for the music takes of episode 4 (#325).",
+  "sha256": "f979f0a000e45e7007121ee9b4292f0aa17ec661512f6517ac84d2ad1cfabecd",
+  "seconds": 262.66
+}
