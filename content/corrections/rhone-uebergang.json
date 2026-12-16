@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "brief": "rhone-uebergang",
+  "corrections": [
+    {
+      "id": "k-music-rhone-uebergang-c-2026-12-16",
+      "brief": "rhone-uebergang",
+      "version": 10,
+      "scene": "rhone-uebergang",
+      "object": "music",
+      "how": "pick",
+      "boxes": [
+        "sound"
+      ],
+      "what": [
+        "music take c",
+        "for einstieg",
+        "for hanno@ueberfahrt",
+        "for drei-tage-zu-spaet"
+      ],
+      "why": "The owner: C for all, for now; to be revisited later (16 Dec)",
+      "at": "2026-12-16T13:50:57.826Z"
+    }
+  ]
+}

@@ -835,5 +835,27 @@
       "title": "c",
       "thumbnail": "c"
     }
+  },
+  "music": {
+    "picks": [
+      {
+        "section": "einstieg",
+        "sound": "music-the-descent",
+        "at": "2026-12-16T13:50:57.826Z",
+        "why": "The owner: C for all, for now; to be revisited later (16 Dec)"
+      },
+      {
+        "section": "hanno@ueberfahrt",
+        "sound": "music-prelude-and-action",
+        "at": "2026-12-16T13:50:57.826Z",
+        "why": "The owner: C for all, for now; to be revisited later (16 Dec)"
+      },
+      {
+        "section": "drei-tage-zu-spaet",
+        "sound": "music-dark-times",
+        "at": "2026-12-16T13:50:57.826Z",
+        "why": "The owner: C for all, for now; to be revisited later (16 Dec)"
+      }
+    ]
   }
 }
