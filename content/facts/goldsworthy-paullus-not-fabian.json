@@ -9,7 +9,9 @@
   "when": "216 BC",
   "hook": "Goldsworthy doubts that Paullus was the cautious Fabian Livy makes him",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-consuls-quarrel-at-cannae"
+  ],
   "compared": {
     "hash": "7c5a80397d17e97bd0ff2585eb335fe6e22d44f446bea2d662ddeb47f239aaab"
   }
