@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Lucius Aemilius, who had been on the right wing in the cavalry fight, survived it, rode to the centre and led the charge himself, fighting hand to hand and urging on his men, and that Hannibal, who had been in the centre from the start, did the same; Livy says Paullus, though badly hit by a sling right at the start of the battle, often met Hannibal with a close-packed body of men and restored the fight in several places, Roman horsemen guarding him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "Though he had been from the first on the right wing, and had taken part in the cavalry engagement, Lucius Aemilius still survived"
+    },
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "riding up to the centre of the line he led the charge himself, and personally grappled with the enemy, at the same time cheering on and exhorting his soldiers to the charge. Hannibal, on the other side, did the same, for he too had taken his place on the centre from the commencement"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "tamen et occurrit saepe cum confertis Hannibali et aliquot locis proelium restituit, protegentibus eum equitibus Romanis"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "Paulus, quamquam primo statim proelio funda graviter ictus fuerat"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two commanders in the thick of the same fight: Paullus and Hannibal, both in the centre",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2c186aa8fab1df32cd4672227deb89781d1e2fd3adf3b75f5c8440491ae0c8d0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "The Carthaginians walk the field the morning after",
+  "facts": [
+    "livy-field-the-next-day"
+  ],
+  "who": [
+    "carthaginian-army",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    },
+    "part": "dawn",
+    "from": [
+      "livy-field-the-next-day"
+    ]
+  },
+  "after": [
+    "cannae-battle"
+  ]
+}

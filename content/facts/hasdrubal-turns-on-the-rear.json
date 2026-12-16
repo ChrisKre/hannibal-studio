@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Hasdrubal, after all but wiping out the Roman horse by the river, came from the left to help the Numidians; the allied horse broke and fled when they saw him coming; he left the pursuit to the Numidians, rode to the infantry fight, and charged the legions from behind, squadron after squadron at many points, heartening the Libyans and dismaying the Romans. Livy says Hasdrubal sent the Numidians after the fugitives and joined the Spanish and Gallic horse to the Africans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "But when Hasdrubal, after all but annihilating the cavalry by the river, came from the left to the support of the Numidians, the Roman allied cavalry, seeing his charge approaching, broke and fled"
+    },
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "he left the pursuit to them; while he himself hastened to the part of the field where the infantry were engaged, and brought his men up to support the Libyans. Then, by charging the Roman legions on the rear, and harassing them by hurling squadron after squadron upon them at many points at once, he raised the spirits of the Libyans, and dismayed and depressed those of the Romans"
+    },
+    {
+      "source": "livy-latin-22-48",
+      "words": "ad persequendos passim fugientes mittit"
+    },
+    {
+      "source": "livy-latin-22-48",
+      "words": "Hispanos et Gallos equites Afris prope iam fessis caede magis quam pugna adiungit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The blow from behind: Hasdrubal's horsemen ride round and charge the legions' rear",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "81d22af33c040f25f1e06f5a02e47f0c1c9993a0fc0f11da0e5567c80dfb1139"
+  }
+}

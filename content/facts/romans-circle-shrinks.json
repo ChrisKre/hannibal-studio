@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says the surrounded Romans held out while they could keep an unbroken front, turning to meet each attack, but as the outer files kept falling and the circle grew ever smaller, they were at last all killed where they stood",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "As long as the Romans could keep an unbroken front, to turn first in one direction and then in another to meet the assaults of the enemy, they held out; but the outer files of the circle continually falling, and the circle becoming more and more contracted, they at last were all killed on the field"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The ring that keeps shrinking: how Polybius ends the Roman army at Cannae",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9dd6d0096dcb04341d1218af266aa32002ac6c58c5d2850306933f1faef28e2c"
+  }
+}

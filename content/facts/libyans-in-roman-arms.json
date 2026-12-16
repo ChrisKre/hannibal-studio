@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius and Livy say Hannibal's Libyans (Livy: Africans) carried Roman arms taken as spoils; Polybius says from the earlier battle, Livy says from the Trebia and, for the greater part, from Trasimene",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "The armour of the Libyans was Roman, for Hannibal had armed them with a selection of the spoils"
+    },
+    {
+      "source": "polybius-greek-3-114",
+      "words": "τοῖς ἐκ τῆς προγεγενημένης μάχης σκύλοις"
+    },
+    {
+      "source": "livy-latin-22-46",
+      "words": "Afros Romanam crederes aciem: ita armati erant armis et ad Trebiam, ceterum magna ex parte ad Trasumennum captis"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "One would suppose the Africans were for the most part Romans"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal's Africans fought at Cannae in Roman armour; Livy says you would have taken them for a Roman line. Polybius's Greek says spoils of 'the earlier battle', where Shuckburgh writes 'battles'",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5a6423c12a7e668230a6a5faa00a646ec375d2ffae76a73ffd1b693f4c2c3213"
+  }
+}

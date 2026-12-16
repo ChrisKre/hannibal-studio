@@ -1,0 +1,17 @@
+{
+  "claim": "Polybius says the Numidian horse on the Carthaginian right kept charging the cavalry on the Roman left; by their way of fighting they did and suffered little harm, but kept the Roman horse useless by keeping it busy, charging first from one side and then another",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-116",
+      "words": "The Numidian horse on the Carthaginian right were meanwhile charging the cavalry on the Roman left; and though, from the peculiar nature of their mode of fighting, they neither inflicted nor received much harm, they yet rendered the enemy’s horse useless by keeping them occupied, and charging them first on one side and then on another"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The Numidians did little harm, and that was enough: they tied up the Roman left",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7c3506f1f39535c69989155ac2bd23e13bd97e089a31c76996c2878fdfe97c67"
+  }
+}

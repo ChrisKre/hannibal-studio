@@ -1,0 +1,9 @@
+{
+  "fact": "livy-volturnus-dust",
+  "hash": "a93c7c0dff959f05976e05393170ec58aef33f3470421f9b3eded1cecbcbab4f",
+  "verdict": "supported",
+  "reason": "Livy 22.46 [9]: 'ventus—Volturnum regionis incolae vocant—adversus Romanis coortus multo pulvere in ipsa ora volvendo prospectum ademit'. That covers the wind, its local name, rising against the Romans, much dust into their faces and the loss of their view.",
+  "by": "fact-verifier",
+  "date": "2026-12-16",
+  "doubted": true
+}

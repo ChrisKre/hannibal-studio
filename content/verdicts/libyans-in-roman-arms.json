@@ -1,0 +1,8 @@
+{
+  "fact": "libyans-in-roman-arms",
+  "hash": "ccebcbaba0e60448ef533f3e86afb65020a67e30b2c865de53d4a311eaff1012",
+  "verdict": "supported",
+  "reason": "Polybius Greek 3.114 [1] has Roman arms from the spoils 'τῆς προγεγενημένης μάχης' (singular), where Shuckburgh has 'battles'. Livy 22.46 [4] has arms taken at the Trebia and 'magna ex parte' at Trasimene, and says you would have taken the Africans for a Roman line.",
+  "by": "fact-verifier",
+  "date": "2026-12-16"
+}

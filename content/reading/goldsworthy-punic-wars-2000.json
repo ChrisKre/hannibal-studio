@@ -491,6 +491,91 @@
       ],
       "covered": [],
       "note": "Endnote 14 (on p208): Polybius 3.113.6-114.8, Livy 22.46.1-7. Rival: polybius-hanno-on-the-right against livy-maharbal-on-the-right. Not written: Goldsworthy's breakdown of the 40,000 infantry (light infantry, about 32,000 close order, perhaps 20,000 Celts) and of the cavalry wings (fact count); Polybius 3.114 / Livy 22.46 on arms, dress and the sun are left for p208"
+    },
+    "p208": {
+      "date": "2026-12-16",
+      "hash": "b7ddc2a6e326a736f76f5d184b377961714f5ce64475f67d44e29bc76115a4d2",
+      "facts": [
+        "goldsworthy-crowded-field",
+        "goldsworthy-native-dress-doubted",
+        "libyans-in-roman-arms",
+        "cannae-swords-and-shields",
+        "cannae-dress-of-celts-and-iberians",
+        "cannae-sun-from-the-side",
+        "livy-volturnus-dust",
+        "cannae-cavalry-fight-on-foot",
+        "aemilius-fights-in-the-centre"
+      ],
+      "covered": [],
+      "note": "Endnotes 14-15 (p382): Polybius 3.113.6-114.8, Livy 22.46.1-7; Polybius 3.115.1-4, Livy 22.47.1-3, Paullus wounded Livy 22.49.1. Not written: Goldsworthy's cicadas, the cavalry wing's numbers being cramped by the river, and the Roman cavalry used to losing (his surmise); his guess that Hannibal's light troops moved to the wings. Polybius's Greek 3.114.1 says spoils of 'the earlier battle' (singular), Shuckburgh 'battles'; Shuckburgh's 'Roman' sword at 3.114.3 is not in the Greek."
+    },
+    "p209": {
+      "date": "2026-12-16",
+      "hash": "b5bd3450cf3a62ee723eeab8f9d657f03d9f6b80b6558d0c9e9f945c6a2478c0",
+      "facts": [
+        "polybius-centre-yields-soon",
+        "livy-romans-push-long",
+        "goldsworthy-gauls-held-long"
+      ],
+      "covered": [],
+      "note": "Endnote 16 (p382): Livy 22.47.5. Rival: polybius-centre-yields-soon (held 'a short time') against livy-romans-push-long and goldsworthy-gauls-held-long. Not written: the volley of pila and the rhythm of close combat (Goldsworthy's general picture, no source given)."
+    },
+    "p210": {
+      "date": "2026-12-16",
+      "hash": "930eb63ab8a3713d94d4c00ed42c02261471705ce0d9f3d0577de1c34d85b059",
+      "facts": [
+        "goldsworthy-gauls-held-long"
+      ],
+      "covered": [
+        "cannae-encirclement",
+        "aemilius-fights-in-the-centre"
+      ],
+      "note": "Endnote 17 (p382): Polybius 3.115.5-116.4, Livy 22.47.4-10; Elting on Napoleonic columns. The flattening of the bulge and the Libyans turning inward retell Polybius 3.115 (cannae-encirclement). Not written: Goldsworthy's view that the Romans lost order as one crowd and may have taken the Libyans in Roman arms for friends."
+    },
+    "p211": {
+      "date": "2026-12-16",
+      "hash": "144357502dac4e835e8dc409c5239843707365830cc27610fecfae2a02ec931b",
+      "facts": [
+        "goldsworthy-false-deserters-untrue",
+        "livy-false-deserters",
+        "appian-celtiberian-false-deserters",
+        "numidians-keep-allied-horse-busy",
+        "hasdrubal-turns-on-the-rear"
+      ],
+      "covered": [],
+      "note": "Endnotes 18-19 (p382): Livy 22.48.2-4 against Appian Hannibalica 22 (Celtiberians); Polybius 3.116.5-8, Livy 22.48.1-6. Rivals: livy-false-deserters against appian-celtiberian-false-deserters and goldsworthy-false-deserters-untrue. Not written: Goldsworthy's praise of Hasdrubal's control and the camp a mile along the bank."
+    },
+    "p212": {
+      "date": "2026-12-16",
+      "hash": "6973aac78d397bf2b04284ea1a4b0f3042f9f4373f7d9095dc657760005516ce",
+      "facts": [
+        "goldsworthy-hours-of-killing",
+        "romans-circle-shrinks"
+      ],
+      "covered": [],
+      "note": "No new endnote on this page (note 19 continues). The encirclement retells Polybius 3.116.8-9 (romans-circle-shrinks)."
+    },
+    "p213": {
+      "date": "2026-12-16",
+      "hash": "12e5ea4ee8875663a43f94e0d926e98d8347ce64861a62aaffdefc015fed9113",
+      "facts": [
+        "punic-losses-at-cannae",
+        "goldsworthy-livy-dead-more-plausible",
+        "livy-officers-killed-and-captured",
+        "lentulus-offers-his-horse",
+        "livy-fugitives-to-the-camps",
+        "livy-varro-fifty-or-seventy",
+        "livy-field-the-next-day",
+        "polybius-cavalry-lesson",
+        "roman-camp-assault-fails"
+      ],
+      "covered": [
+        "cannae-dead-livy",
+        "cannae-dead-polybius",
+        "aemilius-falls",
+        "polybius-atilius-killed"
+      ],
+      "note": "Endnotes 20-23 (p382): Polybius 3.116.9-117.12, Livy 22.49.1-18 (Lazenby 1978 pp.84-5, Hanson, Sabin); Middlebrook on the Somme; Livy 22.51.5-9; Polybius 3.117.4-5. Rival: goldsworthy-livy-dead-more-plausible against cannae-dead-polybius; livy-varro-fifty-or-seventy against cannae-dead-polybius (Livy's Latin 50 horse, Polybius 70). Spillan's Livy 22.49 differs from the Latin: 'seventy' horse (Latin 50), 21 tribunes (29), 300 horse captured (1,500), 'Cneius Servilius' for Cn. Corneli. Not written: the Somme comparison; Goldsworthy's 11.5 per cent loss share; his analysis on the use of each part of the army and the role of luck (continues on p214, read next)."
     }
   }
 }

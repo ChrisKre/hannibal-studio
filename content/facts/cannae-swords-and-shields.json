@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius and Livy say the shields of the Iberians (Spaniards) and Celts (Gauls) at Cannae were much alike but their swords were not: in Polybius's Greek the one sword (Shuckburgh: 'that of the Roman'; the Greek names no Roman, so it reads as the Iberian) harmed as much by thrusting as by cutting, while the Gallic sword could only cut, and needed room for that; Livy says the Gauls' swords were very long and without points, the Spaniards' short and pointed, for stabbing rather than cutting",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "The shield of the Iberians and Celts was about the same size, but their swords were quite different"
+    },
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "For that of the Roman can thrust with as deadly effects as it can cut, while the Gallic sword can only cut, and that requires some room"
+    },
+    {
+      "source": "polybius-greek-3-114",
+      "words": "τῶν δʼ Ἰβήρων καὶ Κελτῶν ὁ μὲν θυρεὸς ἦν παραπλήσιος, τὰ δὲ ξίφη τὴν ἐναντίαν εἶχε διάθεσιν"
+    },
+    {
+      "source": "polybius-greek-3-114",
+      "words": "τῆς μὲν γὰρ οὐκ ἔλαττον τὸ κέντημα τῆς καταφορᾶς ἴσχυε πρὸς τὸ βλάπτειν, ἡ δὲ Γαλατικὴ μάχαιρα μίαν εἶχε χρείαν τὴν ἐκ καταφορᾶς, καὶ ταύτην ἐξ ἀποστάσεως"
+    },
+    {
+      "source": "livy-latin-22-46",
+      "words": "Gallis Hispanisque scuta eiusdem formae fere erant, dispares ac dissimiles gladii, Gallis praelongi ac sine mucronibus, Hispano, punctim magis quam caesim adsueto petere hostem, brevitate habiles et cum mucronibus"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Two swords in one line: the long Gallic blade that only cuts, the short Spanish one that stabs. Shuckburgh's 'Roman' sword is not in Polybius's Greek",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ce4cc4ac4bd40d13fbb12c8046954dce7a79223c19334c1b036127e0fd17e00e"
+  }
+}

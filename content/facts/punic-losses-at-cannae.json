@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says about four thousand Celts, fifteen hundred Iberians and Libyans and about two hundred horsemen fell on Hannibal's side at Cannae",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "On the side of Hannibal there fell four thousand Celts, fifteen hundred Iberians and Libyans, and about two hundred horse"
+    },
+    {
+      "source": "polybius-greek-3-117",
+      "words": "Κελτοὶ μὲν ἔπεσον εἰς τετρακισχιλίους, Ἴβηρες δὲ καὶ Λίβυες εἰς χιλίους καὶ πεντακοσίους, ἱππεῖς δὲ περὶ διακοσίους"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The winner's price: most of Hannibal's dead were Gauls, as Polybius counts",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f87e748c1cdd8e40b7cfe2aa480c9c1be3642490365d0ea10a018330af0e99da"
+  }
+}

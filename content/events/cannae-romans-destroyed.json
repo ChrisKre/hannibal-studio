@@ -1,0 +1,24 @@
+{
+  "title": "The surrounded Romans are cut down and Paullus dies",
+  "facts": [
+    "romans-circle-shrinks",
+    "goldsworthy-hours-of-killing",
+    "lentulus-offers-his-horse"
+  ],
+  "who": [
+    "aemilius-paullus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-centre-gives-way",
+    "cannae-roman-left-routed"
+  ],
+  "part_of": "cannae-battle"
+}

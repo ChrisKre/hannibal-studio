@@ -1,0 +1,21 @@
+{
+  "claim": "Goldsworthy calls the story of Numidians who pretended to surrender and then attacked from behind with hidden swords one of the rumours told afterwards to explain the defeat, notes that Polybius does not mention it, and thinks it most likely untrue; he notes Appian makes them Celtiberians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p211"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p382"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy doubts the fake deserters: Polybius never tells it",
+  "status": "compared",
+  "disputed_by": [
+    "livy-false-deserters"
+  ],
+  "compared": {
+    "hash": "036eae7bc9e9cc70928982575a100e49c6e98c511f3437ade7fbf640f0cdaa6d"
+  }
+}

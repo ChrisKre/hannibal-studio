@@ -1,0 +1,22 @@
+{
+  "title": "The survivors flee to the camps, Cannae and Venusia",
+  "facts": [
+    "livy-fugitives-to-the-camps",
+    "livy-varro-fifty-or-seventy"
+  ],
+  "who": [
+    "terentius-varro",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-romans-destroyed"
+  ],
+  "part_of": "cannae-battle"
+}

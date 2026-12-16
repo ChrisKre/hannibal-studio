@@ -1,0 +1,45 @@
+{
+  "claim": "Polybius and Livy say the battle opened with the light troops, then the Iberian and Celtic (Gallic and Spanish) horse met the Roman horse by the river in a fight unlike a cavalry battle: no wheeling and retiring, men grappling man to man and dismounting to fight on foot; Livy says the river and the infantry left no room to move; Polybius says the Carthaginians killed most of the Romans on the spot and chased the rest along the river, giving no quarter; Livy says the fight was fierce rather than long",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "at first the affair between these light-armed troops was indecisive"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "there was none of the usual formal advance and retreat; but when they once got to close quarters, they grappled man to man, and, dismounting from their horses, fought on foot"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "killed most of their opponents on the ground"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "began chasing the remainder along the river, slaying as they went and giving no quarter"
+    },
+    {
+      "source": "livy-latin-22-47",
+      "words": "pugna levibus primum armis commissa"
+    },
+    {
+      "source": "livy-latin-22-47",
+      "words": "minime equestris more pugnae"
+    },
+    {
+      "source": "livy-latin-22-47",
+      "words": "nullo circa ad evagandum relicto spatio hinc amnis hinc peditum acies claudebant"
+    },
+    {
+      "source": "livy-latin-22-47",
+      "words": "vir virum amplexus detrahebat equo. pedestre magna iam ex parte certamen factum erat; acrius tamen quam diutius pugnatum est"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Horsemen who get off their horses to fight: the cavalry clash by the river at Cannae",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c2041e8df91cd7e95373309925cd4cb10327c9209eea8c40e00e1336fb970ae0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "cannae-field-next-day",
+  "hash": "279b367f57b3a9a6808828b43d8b21d60b1812a8b9b5d6a741b6e9e7c1168f18",
+  "verdict": "supported",
+  "reason": "The time of day 'dawn' is stated in Livy 22.51 [5]: 'postero die, ubi primum inluxit'. The Carthaginians gathering spoils among the Roman dead is in [5-9], and the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-16"
+}

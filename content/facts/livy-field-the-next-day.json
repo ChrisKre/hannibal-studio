@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says that at dawn the next day the Carthaginians set about gathering spoils and viewing the slaughter, foul even to enemies: thousands of Romans, foot and horse, lying as chance had joined them; some, woken by their wounds in the morning cold, rose bloody from the heaps and were cut down; some lay alive with thighs and hamstrings cut, baring their throats and asking to be finished; some had dug pits and smothered themselves with earth; and a Numidian was pulled out alive, his nose and ears torn, from under a dead Roman who had died tearing at him with his teeth",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-51",
+      "words": "postero die, ubi primum inluxit, ad spolia legenda foedamque etiam hostibus spectandam stragem insistunt"
+    },
+    {
+      "source": "livy-latin-22-51",
+      "words": "adsurgentes quidam ex strage media cruenti, quos stricta matutino frigore excitaverant volnera, ab hoste oppressi sunt"
+    },
+    {
+      "source": "livy-latin-22-51",
+      "words": "succisis feminibus poplitibusque invenerunt, nudantes cervicem iugulumque et reliquum sanguinem iubentes haurire"
+    },
+    {
+      "source": "livy-latin-22-51",
+      "words": "inventi quidam sunt mersis in effossam terram capitibus"
+    },
+    {
+      "source": "livy-latin-22-51",
+      "words": "subtractus Numida mortuo superincubanti Romano vivus naso auribusque laceratis, cum ille, manibus ad capiendum telum inutilibus, in rabiem ira versa laniando dentibus hostem exspirasset"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The morning after Cannae, in Livy's words: the field of the dead",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5d6c0b6ea1b54be97437fafbb4b47ec6e9a9ab6f5e3933b4962ba5297879e553"
+  }
+}

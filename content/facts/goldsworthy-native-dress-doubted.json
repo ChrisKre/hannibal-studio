@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy reads Polybius's 'naked' Gauls as probably stripped to the waist, and doubts how accurate the picture of Hannibal's colourful army is: the Spaniards had left home two years before and many may have replaced their native dress, though they probably kept their own weapons",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p208"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "White tunics two years from home? Goldsworthy doubts the picture, but not the swords",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba72b7d4c9ac89f7d61faf41e0c04b54568fe2ea6c839fb16298f8ea971f77d8"
+  }
+}

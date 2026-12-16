@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says the ten thousand Romans left in camp attacked Hannibal's camp guard as soon as the battle began, as ordered; they held their own at first, but Hannibal, winning everywhere, came to the guard's help, routed them, shut them in their own camp, killed two thousand and took the rest prisoner; the Numidians brought in two thousand routed horsemen who had fled to strongholds nearby",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "as soon as the battle began, the Romans, according to their instructions, assaulted and tried to take those thus left by Hannibal"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "At first they held their own: but just as they were beginning to waver, Hannibal, who was by this time gaining a victory all along the line, came to their relief, and routing the Romans, shut them up in their own camp; killed two thousand of them; and took all the rest prisoners"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "the Numidian horse brought in all those who had taken refuge in the various strongholds about the district, amounting to two thousand of the routed cavalry"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The other battle at Cannae: Rome's camp guard attacks Hannibal's camp, and loses",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "af31a89ea94613c6f44da96064e0fab9334339c6d4e1fae3a8184061751c132a"
+  }
+}
