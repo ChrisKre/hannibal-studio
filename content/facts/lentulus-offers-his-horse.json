@@ -1,0 +1,41 @@
+{
+  "claim": "Livy says the military tribune Gnaeus Lentulus, riding past, saw the consul sitting on a stone covered in blood and offered him his horse; Paullus refused, told him to tell the senators to fortify Rome and to tell Quintus Fabius that Lucius Aemilius had lived and now died mindful of his advice, and asked to die among his slaughtered men; fugitives and then the enemy overran them, the consul was killed by men who did not know him, and Lentulus's horse carried him off",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "Cn . Lentulus tribunus militum, cum praetervehens equo sedentem in saxo cruore oppletum consulem vidisset"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "cape hunc equum"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "nuntia publice patribus, urbem Romanam muniant"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "privatim Q. Fabio, L. Aemilium praeceptorum eius memorem et vixisse adhuc et mori"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "me in hac strage militum meorum patere exspirare"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "consulem ignorantes quis esset, obruere telis, Lentulum inter tumultum abripuit equus"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "Cneius Servilius"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The consul on the stone who refuses a horse: Livy's death of Paullus. Spillan's translation has him address Lentulus as 'Cneius Servilius'; the Latin says Cn. Corneli",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a1d74cf2acd8da6cc267eb112161dfce87aba6b69d73eabbb9f14df93b1b39e2"
+  }
+}

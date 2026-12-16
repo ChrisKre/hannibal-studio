@@ -1,0 +1,33 @@
+{
+  "claim": "Livy's Latin says that among the dead at Cannae were both consuls' quaestors, Lucius Atilius and Lucius Furius Bibaculus, twenty-nine military tribunes, some former consuls, praetors and aediles, among them Gnaeus Servilius Geminus and Marcus Minucius, and eighty senators or men who had held offices that qualified them for the Senate, serving of their own will in the legions; three thousand foot and fifteen hundred horse are said to have been captured in the battle",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "in his ambo consulum quaestores, L. Atilius et L. Furius Bibaculus, et undetriginta tribuni militum, consulares quidam praetoriique et aedilicii—inter eos Cn. Servilium Geminum et M. Minucium numerant"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "octoginta praeterea aut senatores aut qui eos magistratus gessissent unde in senatum legi deberent cum sua voluntate milites in legionibus facti essent"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "capta eo proelio tria milia peditum et equites mille et quingenti dicuntur"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "twenty-one military tribunes"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "Three thousand infantry and three hundred cavalry"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Eighty senators among the dead, in Livy. Spillan's translation prints 21 tribunes and 300 horse captured; the Latin has 29 and 1,500",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "97bef69b6cfee6a24e0c398b20492bc0a1edfa899c99e03968e941bb94f0eff1"
+  }
+}

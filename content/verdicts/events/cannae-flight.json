@@ -1,0 +1,8 @@
+{
+  "event": "cannae-flight",
+  "hash": "763a4b5638e936aebe1a5cbf70bf59f9f0bf8871d0d57c3283e47a9bf6121d42",
+  "verdict": "supported",
+  "reason": "Livy 22.49 [12-14] and Polybius 3.117 give the flight to the two camps, to Cannae, and Varro's to Venusia. The guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-16"
+}

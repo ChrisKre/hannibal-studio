@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the fight on the Roman left, allied horse against Numidians, began slowly and with a Carthaginian trick: about five hundred Numidians with swords hidden under their mail rode over as if deserting, threw down their shields and javelins, were sent to sit at the rear, and later, taking up shields from among the dead, attacked the Roman line from behind, cutting at backs and hamstrings and causing great slaughter and greater panic",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-48",
+      "words": "segne primo et a Punica coeptum fraude"
+    },
+    {
+      "source": "livy-latin-22-48",
+      "words": "quingenti ferme Numidae, praeter solita arma telaque gladios occultos sub loricis habentes, specie transfugarum"
+    },
+    {
+      "source": "livy-latin-22-48",
+      "words": "parmisque et iaculis ante pedes hostium proiectis in mediam aciem accepti ductique ad ultimos considere ab tergo iubentur"
+    },
+    {
+      "source": "livy-latin-22-48",
+      "words": "arreptis scutis, quae passim inter acervos caesorum corporum strata erant, aversam adoriuntur Romanam aciem tergaque ferientes ac poplites caedentes stragem ingentem ac maiorem aliquanto pavorem ac tumultum fecerunt"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Five hundred fake deserters with hidden swords, in Livy's Cannae",
+  "status": "compared",
+  "disputed_by": [
+    "appian-celtiberian-false-deserters",
+    "goldsworthy-false-deserters-untrue"
+  ],
+  "compared": {
+    "hash": "afcd406bbeb2ccd5de1c6b7896687a82f67a3cce572ca2f04f4de81ad2dcc50e"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The Roman camp guard attacks Hannibal's camp and is taken",
+  "facts": [
+    "roman-camp-assault-fails"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-lines-face-each-other"
+  ],
+  "part_of": "cannae-battle"
+}

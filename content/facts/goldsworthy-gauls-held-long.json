@@ -1,0 +1,21 @@
+{
+  "claim": "Goldsworthy argues that at Cannae the Gauls, against the cliché of the barbarian who tires quickly, resisted long and sturdily, citing Livy's long and repeated Roman pushes; he gives as reasons that they matched the hastati in numbers and depth, were steadied by experienced Spanish infantry, were urged on by Hannibal and Mago riding close behind the line, and fought from pride",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p209"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p210"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy, with Livy: the Gauls held long and hard, against the cliché of the barbarian who tires quickly",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-centre-yields-soon"
+  ],
+  "compared": {
+    "hash": "9ccc63207d4dcddce15d9ce27fbd9f9b366f250dc0412ce719b59038b62e53ed"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Livy's Latin says the other consul, by chance or design joining no band of fugitives, fled to Venusia with about fifty horsemen, and in the next chapter that scarcely fifty followed the fleeing consul; Spillan's translation gives seventy in both places, and Polybius says seventy horsemen escaped with Gaius Terentius to Venusia",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "Consul alter, seu forte seu consilio nulli fugientium insertus agmini, cum quinquaginta fere equitibus Venusiam perfugit"
+    },
+    {
+      "source": "livy-latin-22-50",
+      "words": "ad Cannas fugientem consulem vix quinquaginta secuti sunt"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "made good his escape to Venusia with about seventy horse"
+    },
+    {
+      "source": "livy-spillan-22-50",
+      "words": "scarcely seventy accompanied the flying consul"
+    },
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "only seventy escaped with Gaius Terentius to Venusia"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Fifty riders with Varro in Livy's Latin, seventy in Polybius and in Spillan's English",
+  "status": "compared",
+  "disputed_by": [
+    "cannae-dead-polybius"
+  ],
+  "compared": {
+    "hash": "d6111e49cfdd96d4ca671ca2423f3590345450361740430a9f4cd23730815980"
+  }
+}

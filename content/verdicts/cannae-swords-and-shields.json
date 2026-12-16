@@ -1,0 +1,9 @@
+{
+  "fact": "cannae-swords-and-shields",
+  "hash": "41401746badc1626547ba957d473f8ed9f990598fbd7e5671130a76c4d0439b2",
+  "verdict": "supported",
+  "reason": "Polybius Greek 3.114 [2]-[3] says the shields were alike (παραπλήσιος) but the swords the opposite. The one sword harmed as much by thrust (κέντημα) as by cut, while the Gallic μάχαιρα had only the cut, and that ἐξ ἀποστάσεως. The Greek has no word for 'Roman' (τῆς μὲν is unnamed and set against the Gallic sword), so the hook's point holds. Livy 22.46 [5]: 'Gallis praelongi ac sine mucronibus', while the Spaniard, used to attacking 'punctim magis quam caesim', had swords 'brevitate habiles et cum mucronibus'.",
+  "by": "fact-verifier",
+  "date": "2026-12-16",
+  "doubted": true
+}

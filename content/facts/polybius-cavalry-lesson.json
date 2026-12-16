@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says the Carthaginians owed the victory at Cannae, as before, mainly to their superior cavalry, a lesson to later generations that in war it is better to have half as many infantry and the upper hand in cavalry than to face the enemy equal in both",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-117",
+      "words": "the Carthaginians being on this occasion, as on previous ones, mainly indebted for their victory to their superiority in cavalry: a lesson to posterity that in actual war it is better to have half the number of infantry, and the superiority in cavalry, than to engage your enemy with an equality in both"
+    },
+    {
+      "source": "polybius-greek-3-117",
+      "words": "ἡμίσεις ἔχειν πεζούς, ἱπποκρατεῖν δὲ τοῖς ὅλοις"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius's moral of Cannae: half the infantry, but more horsemen",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "58841c6a948dd56800ee5af1482c5a7da858f1ce4808d74c9d4816eea52283e7"
+  }
+}

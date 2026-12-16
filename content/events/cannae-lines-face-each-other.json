@@ -1,0 +1,29 @@
+{
+  "title": "The two lines face each other at Cannae",
+  "facts": [
+    "libyans-in-roman-arms",
+    "cannae-swords-and-shields",
+    "cannae-dress-of-celts-and-iberians",
+    "cannae-sun-from-the-side",
+    "livy-volturnus-dust",
+    "goldsworthy-native-dress-doubted",
+    "goldsworthy-crowded-field"
+  ],
+  "who": [
+    "hannibal",
+    "iberians",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-deploys-at-cannae",
+    "romans-deploy-at-cannae"
+  ],
+  "part_of": "cannae-battle"
+}

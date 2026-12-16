@@ -1,0 +1,36 @@
+{
+  "claim": "Polybius says that once the legionaries closed with the Iberian and Celtic line it held its ground and fought well for a short time, then, pressed by the weight of the Roman lines, gave way to the rear and broke up the crescent; the Roman maniples cut through it easily, since the Celts were drawn up thin and the Romans had crowded in from the wings towards the centre, which met the enemy first because the crescent bulged towards them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "For a short time the Iberian and Celtic lines stood their ground and fought gallantly"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "overpowered by the weight of the heavy-armed lines, they gave way and retired to the rear, thus breaking up the crescent"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "easily cut their way through the enemy’s line; since the Celts had been drawn up in a thin line, while the Romans had closed up from the wings towards the centre and the point of danger"
+    },
+    {
+      "source": "polybius-shuckburgh-3-115",
+      "words": "the centre was first engaged, because the Gauls, having been stationed on the arc of the crescent, had come into contact with the enemy long before the wings"
+    },
+    {
+      "source": "polybius-greek-3-115",
+      "words": "ἐπὶ βραχὺ μὲν οὖν τῶν Ἰβήρων καὶ τῶν Κελτῶν ἔμενον αἱ τάξεις"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Polybius: the crescent held only a short time, then the Romans cut through",
+  "status": "compared",
+  "disputed_by": [
+    "livy-romans-push-long",
+    "goldsworthy-gauls-held-long"
+  ],
+  "compared": {
+    "hash": "44b59d17f78920ae72dbab8f96eedbfc1e0e8a40bede8e679f28d25e26d9af37"
+  }
+}

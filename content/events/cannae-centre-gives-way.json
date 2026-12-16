@@ -1,0 +1,27 @@
+{
+  "title": "The Roman infantry pushes back Hannibal's centre",
+  "facts": [
+    "polybius-centre-yields-soon",
+    "livy-romans-push-long",
+    "goldsworthy-gauls-held-long",
+    "aemilius-fights-in-the-centre",
+    "livy-dismounted-in-chains"
+  ],
+  "who": [
+    "hannibal",
+    "mago",
+    "aemilius-paullus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-cavalry-by-the-river"
+  ],
+  "part_of": "cannae-battle"
+}

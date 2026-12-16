@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius and Livy say the Roman line at Cannae faced south and the Carthaginian north, so the (rising) sun hindered neither side; Livy says it shone obliquely on both, whether they were placed so on purpose or stood so by chance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "as the Roman line faced the south, as I said before, and the Carthaginian the north, the rays of the rising sun did not inconvenience either of them"
+    },
+    {
+      "source": "livy-latin-22-46",
+      "words": "sol , seu de industria ita locatis seu quod forte ita stetere, peropportune utrique parti obliquus erat, Romanis in meridiem, Poenis in septentrionem"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Neither army had the sun in its eyes: Romans facing south, Carthaginians north",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1f030a5406e6c60becba4eed6009d3bdaace3502594908ca93cdf56e4df8f9a9"
+  }
+}

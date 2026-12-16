@@ -1,0 +1,31 @@
+{
+  "claim": "Appian says the false deserters at Cannae were 500 Celtiberians, who carried short daggers under their clothes besides their long swords; at Hannibal's signal they went over to the Romans offering their arms, Servilius took the arms and stationed them at the rear, and they later attacked from behind with the daggers and the weapons of the dead",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "appian-hannibalica-white-4",
+      "words": "With them were placed 500 Celtiberians who had, in addition to the long swords at their belts, short daggers under their garments"
+    },
+    {
+      "source": "appian-hannibalica-white-4",
+      "words": "he gave the signal to his 500 Celtiberians. These passing out of their own line of battle went over to the Romans, holding out their shields, spears, and swords in the manner of deserters. Servilius commended them and at once took possession of their arms and stationed them in the rear"
+    },
+    {
+      "source": "appian-hannibalica-white-4",
+      "words": "seizing the swords, shields, and spears of the dead, made a greater onslaught against the whole line"
+    },
+    {
+      "source": "appian-hannibalica-greek-4",
+      "words": "τοῖς Κελτίβηρσι τοῖς πεντακοσίοις"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "In Appian the fake deserters at Cannae are 500 Celtiberians with daggers hidden under their tunics",
+  "status": "compared",
+  "disputed_by": [
+    "livy-false-deserters"
+  ],
+  "compared": {
+    "hash": "798db0f3702de55feb080e43f3a85b95249608ffb2616354f3152c8370254902"
+  }
+}

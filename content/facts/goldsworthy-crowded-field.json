@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy reckons that at Cannae, once deployed, more than 125,000 men and 16,000 horses stood in an area of at most five or six square miles, while more soldiers and tens of thousands of slaves, servants and camp followers watched from the three camps; he thinks deploying must have taken hours",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p208"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Some 125,000 men on a few square miles, by Goldsworthy's count",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "007a91e9d5f626b3570e304f5c0acd1ab632d282a5fbd70ab39a77147aaae868"
+  }
+}

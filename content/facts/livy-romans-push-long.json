@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the infantry fight began about when the cavalry fight ended; at first it was even, while the Gauls and Spaniards kept their ranks, until the Romans, after long and repeated efforts, with an even front and a dense line, drove in the wedge that stood out from the rest of the enemy line, too thin to be strong",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-47",
+      "words": "sub equestris finem certaminis coorta est peditum pugna, primo et viribus et animis par, dum constabant ordines Gallis Hispanisque"
+    },
+    {
+      "source": "livy-latin-22-47",
+      "words": "tandem Romani, diu ac saepe conisi, aequa fronte acieque densa impulere hostium cuneum nimis tenuem eoque parum validum, a cetera prominentem acie"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Livy: the Romans needed long and repeated pushes to break the centre",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-centre-yields-soon"
+  ],
+  "compared": {
+    "hash": "530d3ac3c076bb5f8d49929b22c661cdebb41b34300f6e525b9d63ed8c493100"
+  }
+}

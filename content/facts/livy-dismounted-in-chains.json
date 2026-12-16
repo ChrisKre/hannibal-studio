@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Paullus's horsemen dismounted when the consul no longer had the strength to manage his horse, and that Hannibal, told the consul had ordered the cavalry to fight on foot, is reported to have said he would rather the consul handed them to him in chains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "omissis postremo equis, quia consulem vel ad regendum equum vires deficiebant"
+    },
+    {
+      "source": "livy-latin-22-49",
+      "words": "tum nuntianti cuidam, iussisse consulem ad pedes descendere equites, dixisse Hannibalem ferunt: quam mallem, vinctos mihi traderet"
+    },
+    {
+      "source": "livy-spillan-22-49",
+      "words": "How much rather would I that he delivered them to me in chains"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal's dry joke, as Livy reports it: 'I'd rather he handed them over in chains'",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "64e6aa30b0e7b1aa9bde95acbec6dd7bcf05529d49dac73c2d567f1be1df5f9a"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy holds that Polybius is confused about the Roman dead at Cannae, since his losses add up to more than the army he gives at the start, and finds Livy's 45,500 foot and 2,700 horse killed more plausible; to the captured he adds about 17,000 men who surrendered in the two Roman camps by the next day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p213"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Whose death toll? Goldsworthy trusts Livy's here over Polybius's",
+  "status": "compared",
+  "disputed_by": [
+    "cannae-dead-polybius"
+  ],
+  "compared": {
+    "hash": "7eeeb7dcb4518701cc6f33ecbbd4ea9d1db2eb1378a6d23add94aa503e326c5d"
+  }
+}

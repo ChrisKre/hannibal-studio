@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says a wind the locals call the Volturnus rose against the Romans at Cannae and, rolling much dust into their faces, took away their view",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-46",
+      "words": "ventus—Volturnum regionis incolae vocant —adversus Romanis coortus multo pulvere in ipsa ora volvendo prospectum ademit"
+    },
+    {
+      "source": "livy-spillan-22-46",
+      "words": "The wind, which the inhabitants of the district call the Vulturnus, blowing violently in front of the Romans, prevented their seeing far by rolling clouds of dust into their faces"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Dust in the Romans' eyes: Livy names the wind, the Volturnus",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7b7457f64e1c9c12553ca4b8518857a5690a3cbd479114e53492b965df4a914b"
+  }
+}

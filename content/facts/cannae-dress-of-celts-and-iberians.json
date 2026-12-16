@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius and Livy say the Celts (Gauls) stood naked at Cannae (Livy: naked above the navel) and the Iberians (Spaniards) in linen tunics bordered with purple (Livy: shining a wonderful white), their companies set alternately, a strange and terrifying sight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "the naked Celts, and the Iberians with their short linen tunics bordered with purple stripes, the whole appearance of the line was strange and terrifying"
+    },
+    {
+      "source": "polybius-shuckburgh-3-114",
+      "words": "the companies coming alternately"
+    },
+    {
+      "source": "polybius-greek-3-114",
+      "words": "λινοῖς περιπορφύροις χιτωνίσκοις κεκοσμημένων κατὰ τὰ πάτρια"
+    },
+    {
+      "source": "livy-latin-22-46",
+      "words": "Galli super umbilicum erant nudi: Hispani linteis praetextis purpura tunicis candore miro fulgentibus constiterant"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Bare-chested Gauls beside Spaniards in white and purple: the look of Hannibal's centre. Polybius's Greek adds that the tunics were their native dress",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cf7e296a9cb1c85ff0c4cf9e66d67d65efe10ee6dd9f5ec4c649a22b4bda0e15"
+  }
+}

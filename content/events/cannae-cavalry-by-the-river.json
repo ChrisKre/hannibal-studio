@@ -1,0 +1,21 @@
+{
+  "title": "The cavalry fight by the river at Cannae",
+  "facts": [
+    "cannae-cavalry-fight-on-foot"
+  ],
+  "who": [
+    "romans",
+    "iberians"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-lines-face-each-other"
+  ],
+  "part_of": "cannae-battle"
+}

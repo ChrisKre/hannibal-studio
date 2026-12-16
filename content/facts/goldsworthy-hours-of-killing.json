@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks the last phase at Cannae, which the sources pass over briefly, was prolonged butchery: it must have taken the Carthaginians hours to kill the surrounded Romans, in bouts of fighting with ever longer pauses as they tired",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p212"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Not a moment of genius but hours of killing, Goldsworthy says",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "123383e1023263af434cb17a07eca0a2cc0880fba1adedc71c5f56a947de6f9e"
+  }
+}

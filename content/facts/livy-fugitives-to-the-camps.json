@@ -1,0 +1,17 @@
+{
+  "claim": "Livy says that after Paullus fell the Romans fled in all directions: seven thousand men to the smaller camp, ten thousand to the larger, about two thousand into the village of Cannae itself, where Carthalo and the cavalry at once surrounded them, since no fortification protected the village",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-49",
+      "words": "septem milia hominum in minora castra, decem in maiora, duo ferme in vicum ipsum Cannas perfugerunt; qui extemplo a Carthalone atque equitibus nullo munimento tegente vicum circumventi sunt"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Where the survivors ran: the two camps and the open village of Cannae",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "97bfcd1241522e9389fbad80e8e64150bbc655bb7c013aa95d108c4a43762e19"
+  }
+}

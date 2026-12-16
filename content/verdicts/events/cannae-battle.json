@@ -1,8 +1,8 @@
 {
   "event": "cannae-battle",
-  "hash": "7725a6991969bcd49768e4c0a03b017faa64ad3990049833b0a26f3b1c55e284",
+  "hash": "d95d67ec1b68cf90890ac6c3ae554bf317c59b1b1bde86bf9f6ebb1628700d0c",
   "verdict": "supported",
-  "reason": "The place is stated: Polybius 3.117 says \"Such was the end of the battle of Cannae\", and Livy 22.49 [13] has survivors fleeing into the village of Cannae itself. The guessed span July to August 216 BC is consistent with Goldsworthy p197, which dates the battle to 2 August 216.",
+  "reason": "The place is stated: Polybius 3.117 names 'the battle of Cannae', and Livy 22.49 [13] names the village of Cannae. The guessed date of July to August 216 is not contradicted, and Goldsworthy p197 gives a day in August 216, inside the span. Hannibal, Paullus and Varro all appear in the cited passages.",
   "by": "fact-verifier",
-  "date": "2026-12-14"
+  "date": "2026-12-16"
 }

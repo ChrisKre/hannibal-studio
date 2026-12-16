@@ -1,0 +1,8 @@
+{
+  "fact": "livy-varro-fifty-or-seventy",
+  "hash": "6e872335a7cba526253ca274266acb3f927379f14617a7be4a2dd5259847780a",
+  "verdict": "supported",
+  "reason": "Livy Latin 22.49 [14] has 'cum quinquaginta fere equitibus' to Venusia, by chance or design joining no band of fugitives, and 22.50 [3] has 'vix quinquaginta'. Spillan 22.49 [14] and 22.50 [3] both say seventy, and Polybius 3.117 says seventy escaped with Gaius Terentius to Venusia.",
+  "by": "fact-verifier",
+  "date": "2026-12-16"
+}

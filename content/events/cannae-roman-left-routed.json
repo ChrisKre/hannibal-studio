@@ -1,0 +1,26 @@
+{
+  "title": "The Roman left is routed and Hasdrubal charges the legions' rear",
+  "facts": [
+    "numidians-keep-allied-horse-busy",
+    "livy-false-deserters",
+    "appian-celtiberian-false-deserters",
+    "goldsworthy-false-deserters-untrue",
+    "hasdrubal-turns-on-the-rear"
+  ],
+  "who": [
+    "numidian-cavalry",
+    "terentius-varro",
+    "gnaeus-servilius"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-cavalry-by-the-river"
+  ],
+  "part_of": "cannae-battle"
+}
