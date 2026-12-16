@@ -143,7 +143,9 @@ test("Cues in the plan: the catalogue's file fitted to the cue (looped, faded), 
   writeFileSync(join(dir, "content", "sounds", "tone.json"), JSON.stringify(sound("tone", { seconds: 1, sha256: "ab".repeat(32) })));
   const plan = soundPlan(dir, "s");
   const cue = plan.clips.find((c) => c.track === "sound" && c.cue?.sound === "tone")!;
-  assert.deepEqual([cue.start, cue.end, cue.gain, "file" in cue.source && cue.source.file], [10, 20, -6, "content/sounds/files/tone.wav"]);
+  // Beat b's voice starts at 10 s: the cue starts in the pause just before its first word.
+  assert.deepEqual([cue.start, cue.end, cue.gain, "file" in cue.source && cue.source.file], [9.97, 20, -6, "content/sounds/files/tone.wav"]);
+  assert.deepEqual(plan.moved?.filter((m) => m.startsWith("tone")), ["tone@0: 10 → 9.97 s"]);
   // The defaults have no files in this catalogue: they play placeholders, and the plan says so.
   assert.ok(plan.placeholders.includes("sound"));
   const a = renderStems(dir, plan), b = renderStems(dir, plan);
@@ -159,4 +161,15 @@ test("Cues in the plan: the catalogue's file fitted to the cue (looped, faded), 
   assert.equal(fitted.length, Math.round(3.3 * rate));
   assert.equal(fitted[0], 0);
   assert.ok(Math.max(...fitted.map(Math.abs)) <= 0.9 + 1e-6);
+});
+
+test("Cues: a sound that would start inside a word moves to the nearest pause; one that comes in with a cut only later, never before its scene is on screen", async () => {
+  const { outOfWord } = await import("../src/sound/words.ts");
+  // 10 ms frames: speech 0–1 s, a pause 1.00–1.10 s, speech 1.10–2.00 s, a pause 2.00–2.20 s, speech after.
+  const active = new Uint8Array(300).map((_, f) => (f < 100 || (f >= 110 && f < 200) || f >= 220 ? 1 : 0));
+  assert.equal(outOfWord(active, 1.05), 1.05, "already in a pause");
+  assert.equal(outOfWord(active, 1.2), 1.06, "back to the pause before");
+  assert.equal(outOfWord(active, 1.9), 2.03, "on to the pause after, which is nearer");
+  assert.equal(outOfWord(active, 1.2, true), 2.03, "a cut: only later");
+  assert.equal(outOfWord(active, 0.5, false, 0.4), 1.03, "never before its scene comes on screen");
 });

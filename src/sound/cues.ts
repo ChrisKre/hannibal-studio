@@ -39,6 +39,10 @@ export interface PlacedCue {
   /** What makes it sound, for people: "boote-1 moving", "fight a-b", "hand". */
   cause: string;
   why?: string;
+  /** It starts where the scene comes on screen (a cut), not where it was placed: it may only move later. */
+  enters?: boolean;
+  /** Where the scene came on screen for this stretch: the cue never moves before it. */
+  screen?: number;
 }
 
 type Span = [number, number];
@@ -137,7 +141,7 @@ export function sceneCues(s: Scene, lengthOf: (sound: string) => number | undefi
   }
   // The cut: a scene is heard only while it is seen.
   const screen = onScreen(s);
-  const cut = placed.flatMap((c) => clip([c.start, c.end], screen).map(([a, z]) => ({ ...c, start: round(a), end: round(z) })));
+  const cut = placed.flatMap((c) => clip([c.start, c.end], screen).map(([a, z]) => ({ ...c, start: round(a), end: round(z), screen: screen.filter(([sa]) => sa <= a + 1e-6).at(-1)?.[0] ?? 0, ...(screen.some(([sa]) => Math.abs(a - sa) < 1e-6 && sa > 0) ? { enters: true } : {}) })));
   // One stretch per element sound: groups that row at the same time row as one.
   const out: PlacedCue[] = [];
   for (const c of cut.sort((a, b) => a.start - b.start || a.id.localeCompare(b.id))) {

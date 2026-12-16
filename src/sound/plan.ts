@@ -10,7 +10,7 @@
  * - **music**: one bed over the whole scene from a placeholder take, ducked under every voice clip. Takes from the
  *   music catalogue, cut at part boundaries, come with #325.
  *
- * The mix and its measures (#326) and the release master (#327) grow out of this plan; the preview, the editor and the
+ * The mix and its measures (#326, src/sound/mix.ts) and the release master (#327) grow out of this plan; the preview, the editor and the
  * Episode pages play it already, so what the owner hears while editing is what the master will be made of.
  */
 import { createHash } from "node:crypto";
@@ -21,6 +21,7 @@ import { type Scene } from "../scene/model.ts";
 import { readCorrections } from "../studio/corrections.ts";
 import { readSounds, type Sound, soundPath, usable } from "./catalogue.ts";
 import { sceneCues } from "./cues.ts";
+import { startsOutOfWords } from "./words.ts";
 import { FADE, musicClips, musicPicks, readMusic, sectionsPlayed, takesOf } from "./music.ts";
 
 /** Samples a second: enough for speech and the placeholders, small enough for a phone. */
@@ -48,7 +49,7 @@ export interface Clip {
   /** A file of the studio's (the real voice, a sound of the catalogue), or a placeholder. */
   source: { file: string; sha: string } | { placeholder: Placeholder };
   /** A sound cue (#324): its sound, the cue ids it stands for, how long it fades in and out, and, for a gesture, why. */
-  cue?: { sound: string; ids: string[]; fade: number; from: "element" | "hand"; cause: string; gesture?: string };
+  cue?: { sound: string; ids: string[]; fade: number; from: "element" | "hand"; cause: string; gesture?: string; enters?: boolean; screen?: number };
 }
 export interface SoundPlan {
   scene: string;
@@ -60,6 +61,8 @@ export interface SoundPlan {
   take_from: "asked" | "picked for this scene" | "picked most often" | "first" | "picked on the episode";
   /** How far the music drops under the voice, in decibels, and how long the ramp takes. */
   duck: { db: number; ramp: number };
+  /** Cues and changes of music moved out of a word into the nearest pause (src/sound/words.ts). */
+  moved?: string[];
   /** Which tracks are still placeholders, said wherever the plan is played. */
   placeholders: Track[];
   clips: Clip[];
@@ -160,7 +163,7 @@ export function planOf(root: string, name: string, s: Scene, take?: string): Sou
     clips.push({
       track: "sound", id: c.ids.length > 1 ? `${c.sound} (${c.ids.length} cues)` : c.id, start: c.start, end: c.end, gain,
       source: real ? { file: path.startsWith(root + "/") ? path.slice(root.length + 1) : path, sha: (x!.sha256 ?? "").slice(0, 16) } : { placeholder: { kind: c.sound === "fight-clash" ? "clash" : "cue", seed: seedOf(`${name}/${c.id}`) } },
-      cue: { sound: c.sound, ids: c.ids, fade, from: c.from, cause: c.cause, ...(x?.gesture ? { gesture: c.why ?? "" } : {}) },
+      cue: { sound: c.sound, ids: c.ids, fade, from: c.from, cause: c.cause, ...(x?.gesture ? { gesture: c.why ?? "" } : {}), ...(c.enters ? { enters: true } : {}), ...(c.screen ? { screen: c.screen } : {}) },
     });
   }
   let chosen: { take: string; from: SoundPlan["take_from"] };
@@ -187,9 +190,11 @@ export function planOf(root: string, name: string, s: Scene, take?: string): Sou
     chosen = take !== undefined ? { take, from: "asked" as const } : pickedTake(root, name);
     clips.push({ track: "music", id: `take ${chosen.take}`, start: 0, end: s.seconds, gain: LEVELS.music, source: { placeholder: { kind: "music", seed: seedOf(`music/${chosen.take}`), take: chosen.take } } });
   }
+  const moved = startsOutOfWords(root, clips, s.seconds, RATE);
   return {
     scene: name, script: s.file.script, seconds: s.seconds, rate: RATE, take: chosen.take, take_from: chosen.from,
     duck: { db: LEVELS.duck, ramp: LEVELS.ramp },
+    ...(moved.length ? { moved } : {}),
     placeholders: [...(realVoice < s.beats.length ? ["voice" as const] : []), ...(placeholderCues ? ["sound" as const] : []), ...(placeholderMusic ? ["music" as const] : [])],
     clips,
   };

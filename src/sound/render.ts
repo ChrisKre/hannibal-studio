@@ -146,7 +146,37 @@ export function wav(x: Float32Array, rate: number): Buffer {
   return b;
 }
 
-/** A 16-bit PCM WAV file's samples, its channels averaged, at `rate` (linear resampling). */
+/**
+ * Samples at another rate, by windowed sinc (a Blackman window, 16 zero crossings either side, the cut-off below the
+ * lower of the two rates' Nyquist): no images of the voice above its own band, which linear steps would leave in a
+ * 48 kHz master. Fixed code and fixed taps, so the same samples give the same result.
+ */
+export function resample(x: Float32Array, from: number, to: number): Float32Array {
+  if (from === to) return x;
+  const out = new Float32Array(Math.round((x.length * to) / from));
+  const ratio = from / to, cut = Math.min(1, to / from) * 0.97, zeros = 16, half = Math.ceil(zeros / cut);
+  // The kernel tabulated at 1/512 of a sample, read with linear steps between entries.
+  const STEPS = 512, table = new Float64Array(half * STEPS + 2);
+  for (let k = 0; k < table.length; k++) {
+    const d = k / STEPS, u = d / half;
+    table[k] = u >= 1 ? 0 : (d === 0 ? cut : Math.sin(Math.PI * cut * d) / (Math.PI * d)) * (0.42 + 0.5 * Math.cos(Math.PI * u) + 0.08 * Math.cos(2 * Math.PI * u));
+  }
+  for (let i = 0; i < out.length; i++) {
+    const p = i * ratio, k = Math.floor(p);
+    let v = 0, w = 0;
+    for (let j = k - half + 1; j <= k + half; j++) {
+      const q = Math.abs(p - j) * STEPS, e = Math.floor(q);
+      if (e >= half * STEPS) continue;
+      const t = table[e]! + (table[e + 1]! - table[e]!) * (q - e);
+      w += t;
+      if (j >= 0 && j < x.length) v += x[j]! * t;
+    }
+    out[i] = w ? v / w : 0;
+  }
+  return out;
+}
+
+/** A 16-bit PCM WAV file's samples, its channels averaged, at `rate` (resampled by windowed sinc). */
 export function readWav(buf: Buffer, rate: number): Float32Array {
   if (buf.toString("ascii", 0, 4) !== "RIFF" || buf.toString("ascii", 8, 12) !== "WAVE") throw new Error("not a WAV file");
   let at = 12, src = 0, channels = 1, bits = 16;
@@ -165,13 +195,7 @@ export function readWav(buf: Buffer, rate: number): Float32Array {
         for (let c = 0; c < channels; c++) v += buf.readInt16LE(at + 8 + (i * channels + c) * 2);
         mono[i] = v / channels / 32768;
       }
-      if (src === rate) return mono;
-      const out = new Float32Array(Math.round((frames * rate) / src));
-      for (let i = 0; i < out.length; i++) {
-        const p = (i * src) / rate, k = Math.floor(p), f = p - k;
-        out[i] = (mono[k] ?? 0) * (1 - f) + (mono[k + 1] ?? mono[k] ?? 0) * f;
-      }
-      return out;
+      return resample(mono, src, rate);
     }
     at += 8 + size + (size % 2);
   }
@@ -197,6 +221,9 @@ function placeholder(p: Placeholder, seconds: number, rate: number): Float32Arra
   if (p.kind === "cue") return cueNoise(seconds, p.seed, rate);
   return music(p.take ?? "ruhig", seconds, p.seed, rate);
 }
+
+/** Voice files already read, by their hash and the rate. */
+const read = new Map<string, Float32Array>();
 
 const decoded = new Map<string, Float32Array>();
 /**
@@ -256,8 +283,16 @@ export function clipSamples(root: string, c: Clip, rate: number): Float32Array {
     return c.cue ? fitCue(x, c.end - c.start, c.cue.fade, rate) : x;
   }
   const path = isAbsolute(c.source.file) ? c.source.file : join(root, c.source.file);
-  if (!c.cue) return readWav(readFileSync(path), rate);
-  return fitCue(readAudio(path, rate), c.end - c.start, c.cue.fade, rate);
+  if (c.cue) return fitCue(readAudio(path, rate), c.end - c.start, c.cue.fade, rate);
+  // A voice file: read once per hash and rate, as a script's scenes share the same voice. Kept small.
+  const key = `${c.source.file}#${c.source.sha}@${rate}`;
+  let x = read.get(key);
+  if (!x) {
+    x = readWav(readFileSync(path), rate);
+    if (read.size >= 64) read.delete(read.keys().next().value!);
+    read.set(key, x);
+  }
+  return x;
 }
 
 /** The music's gain over time: down by `duck.db` under every voice clip, with ramps either side. */
