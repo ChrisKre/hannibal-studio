@@ -9,6 +9,7 @@
  */
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { checkProject, type Fact, type Issue, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
@@ -26,6 +27,7 @@ import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
+import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath as catalogueFile, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
 import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
@@ -164,6 +166,8 @@ export interface PagesData {
   events: Record<string, EventView>;
   /** The element catalogue with where each is used and its canvas pictures (#183). */
   elements: ElementView[];
+  /** The sound catalogue (#323) with each sound's licence, release and the player's file beside the page. */
+  sounds: CatalogueSoundView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
   feedback: readonly Box[];
   /** The showrunner's series plan (#232), as the Series tab and each episode's part of it show it (#233); null without one. */
@@ -336,7 +340,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
+  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -478,6 +482,31 @@ export function elementsOf(root: string): ElementView[] {
   }));
 }
 
+/** A sound of the catalogue as the Sounds page shows it (#323). */
+export interface CatalogueSoundView extends Sound {
+  licence_name?: string;
+  licence_url?: string;
+  /** The file the page's player plays, beside the page: an MP3 every phone plays, made from the catalogued file. */
+  audio?: string;
+  release: { state: SoundReleaseState; why: string };
+}
+/** Where a sound is published beside the page, by its version. */
+export const soundAudioPath = (id: string, version: number) => `sounds/${id}/v${version}.mp3`;
+
+export function soundsOf(root: string): CatalogueSoundView[] {
+  const releases = readSoundReleases(root);
+  return readSounds(root).map((s) => {
+    const l = s.licence ? LICENCES[s.licence] : undefined;
+    const path = catalogueFile(root, s);
+    return {
+      ...s,
+      ...(l ? { licence_name: l.name, ...(l.url ? { licence_url: l.url } : {}) } : s.licence ? { licence_name: s.licence } : {}),
+      ...(path && existsSync(path) ? { audio: soundAudioPath(s.id, s.version) } : {}),
+      release: (({ state, why }) => ({ state, why }))(soundReleaseState(s, releases)),
+    };
+  });
+}
+
 const PAGE = join(dirname(fileURLToPath(import.meta.url)), "episode-page.html");
 
 /** `pages OUT`: the page and its data, ready to publish with the artifact tools (docs/routines.md). */
@@ -558,6 +587,24 @@ export function writePages(root: string, args: string[]): number {
       canvases++;
     }
   if (canvases) console.log(`${canvases} element canvas pictures → ${dir}/stills/elements`);
+  // The sounds (#323): each catalogued file as an MP3 beside the page, so the phone can play it.
+  let catalogued = 0;
+  for (const x of data.sounds) {
+    if (!x.audio) continue;
+    const src = catalogueFile(root, x)!;
+    mkdirSync(dirname(join(dir, x.audio)), { recursive: true });
+    const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-i", src, "-vn", "-c:a", "libmp3lame", "-b:a", "192k", join(dir, x.audio)], { encoding: "utf8" });
+    if (r.status !== 0) {
+      console.error(`${x.id}: ffmpeg could not make the page's copy: ${r.stderr.trim()}`);
+      delete x.audio;
+      continue;
+    }
+    catalogued++;
+  }
+  if (catalogued) {
+    writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
+    console.log(`${catalogued} catalogued sounds → ${dir}/sounds`);
+  }
   console.log(`${data.episodes.length} episodes, ${Object.keys(data.facts).length} facts, ${Object.keys(data.events).length} events → ${dir}`);
   console.log(`Publish index.html and data/pages.json to the "Episode pages" artifact (docs/routines.md).`);
   return 0;

@@ -228,6 +228,22 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 | A fact that is not `compared` gives a warning | yes |
 | A disputed fact gives a warning unless the beat says so and sets `says_disputed`, or the owner has ruled it over every rival (`ruling`). The overruled side still warns | yes |
 
+## Narration: `content/voice/` and `content/pronunciation.json`
+
+The studio's German voice (#116). `npm run voice -- beats SCRIPT` speaks every beat of a script and writes:
+
+- `renders/voice/SCRIPT/BEAT.wav` (outside git): 16-bit PCM WAV, mono, one per beat; the players in the preview, the editor and the Episode pages read these. `renders/voice/SCRIPT/voice.json` beside them is a copy of the lengths.
+- `content/voice/SCRIPT.json` (in git): per beat the script's text as it was spoken, what the engine read (`spoken`) and the speech's `seconds` without the pause; the voice, its settings and `stage` (`draft`, or `final` with `--final`, refused unless the script's episode is `locked`).
+
+| File | Holds |
+|---|---|
+| `content/voice/voice.json` | The studio's voice (`voice`, an id from `src/voice/voices.ts`), whether the owner picked it (`owner_picked`) and why |
+| `content/pronunciation.json` | Kept by the Script lane: `words`, a written word → how the engine should read it; applied to whole words before speaking, never to the script |
+
+The voices are free Piper voices run by sherpa-onnx (an npm package), from recorded, hashed downloads into `data/cache/voices/`; each licence allows videos that earn money (`npm run voice -- list`). Speech is cached by engine, voice, settings and words (`renders/voice/cache/`), so the same script and settings give the same audio; the lengths come out the same on every run even without the cache (noise held near zero). `npm run voice -- samples SCRIPT BEAT…` speaks the same beats in every voice, for the owner to compare.
+
+A scene takes its beat lengths from the voice when its `timing` says `"voice": true`: each beat lasts its speech plus `pause`. A beat whose text changed since it was spoken keeps its word-count length until `voice -- beats` is run again. Without `voice`, beats last their words at `words_per_minute`, as before.
+
 ## Reviews: `content/reviews/SCRIPT.json`
 
 Written only by `npm run review FILE`, from the fact-checker's report on one script. Never by hand.
@@ -339,6 +355,25 @@ One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/h
 
 **What it holds:** claims, ids, statuses and the episode's own words. Never a passage's text or the words a fact quotes, so a private book's words never reach the page. **What the owner writes there** (comments on a part, beat, fact, the episode or the series; ticks; a request for `locked` or `published`) stays in the page's store until the Read run turns it into issues; a tick is a note, not a signature, and a request changes no status. The visual brief and stills are not shown yet: they come with #113 and the episode's scene. The page moves into the studio app once the editor exists (#34).
 
+## Packaging: titles, thumbnails and the sources page
+
+Built in [#335](https://github.com/ChrisKre/hannibal-studio/issues/335) ([finished film](design/finished-film.md)). An episode file may hold `packaging`: what a viewer sees before and beside the film.
+
+```json
+"packaging": {
+  "titles": [{ "id": "a", "text": "37 Elefanten, ein Fluss voller Feinde", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "thumbnails": [{ "id": "a", "scene": "rhone-uebergang-nah", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "picked": { "title": "a", "thumbnail": "b" },
+  "sources_url": "https://…"
+}
+```
+
+- **Three of each** for the owner to pick from (a warning otherwise). The agent writes the options; `picked` records the owner's pick when he says it.
+- **A title and a thumbnail's words are claims.** Each names its `facts`, or sets `without_fact` to `question` or `label`, like a beat. A disputed fact is a warning: a title cannot say that the sources disagree. A title over 100 characters is an error (YouTube's limit), over 60 a warning (what search shows). A thumbnail with more than four words is a warning.
+- **A thumbnail** is the scene's still at `at` seconds in the film's look (`light` optional), cropped around `focus` (fractions of the picture) by `zoom` (1 to 4), with `words` in gold Cinzel and an optional smaller `line`. 1280×720, drawn in headless Chrome like every still.
+- **`npm run package -- EPISODE OUT`** writes the options sheet `index.html` with `thumbnails/ID.png` (big and at phone size), the sources page `quellen/index.html` and `beschreibung-quellen.txt`, the line the description draft (#327) carries (`sourcesLine` in `src/app/packaging.ts`). `--no-thumbnails` skips Chrome. It refuses while the packaging fails the check.
+- **The sources page** is public and German: each beat's sentences as spoken, then the facts they rest on, each with its citations. A **free text** is cited with author, passage and translator, linked to its edition, and the fact's supporting words are quoted. **The owner's books** are cited by author, title, year and page, never quoted: the fact's claim stands as the channel's paraphrase, and where the library is visible a claim that copies ten or more words of its page is left out and named. Beats without facts are marked (`guess` as Vermutung, question, transition, label), a disputed fact and a beat that says the sources disagree are marked. The page carries an **ENTWURF** banner while the fact-checker's review is missing or lapsed, a sentence is not fully supported, a fact is unverified, or the owner's books could not be compared with their pages. The page lives on GitHub Pages, from a small public repository of its own (decided 15 Dec, [decisions](decisions.md)); `sources_url` is set when the episode's page is published there.
+
 ## Scenes: `content/scenes/ID.json`
 
 What is seen, second by second, for one script on one stage. `src/scene/model.ts` turns it into a moment: `momentOf(scene, second)` gives everything a frame needs (camera, route drawn so far, moods, marks, flashes, snow, texts, arrows), from the file and the second alone. `npm run scene -- times ID` prints the beats and their times; `npm run preview` shows it; `npm run scene -- stills ID [SECONDS…]` draws stills in headless Chrome (GPU off) into `renders/scenes/ID/`; They are in the painted look ([map](map.md#the-painted-look)), named `ID-painted-…png`; `--look fresco` draws the old look, named `ID-…png`.
@@ -346,7 +381,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 ```json
 {
   "format": 1, "title": "…", "script": "alpen-30s-a", "stage": "alps",
-  "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…" },
+  "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…", "voice": true },
   "route": { "id": "col-clapier", "keys": [{ "at": "sperre +0.2", "seconds": 1.6, "to": 0.4 }] },
   "camera": [{ "at": "angriff +1", "seconds": 5, "look": { "route": 0.2 }, "width_km": 10 }],
   "moods": [{ "at": "angriff +1.4", "seconds": 1.5, "mood": "danger", "strength": 1, "on": { "route": 0.2 }, "radius_km": 2.5 }],
@@ -461,6 +496,47 @@ The finished film's sound ([finished-film](design/finished-film.md)) is heard wh
 
 Not built yet: loudness measured and the master mix (#326), cues in the scene file (#324), music per part (the script's beats do not name their part yet), the real voice (#116).
 
+## Films: `npm run film` (#15, #332)
+
+`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said. Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
+
+- **The cut.** The scenes that tell the script (`"script"`) are cut by their `on_screen` spans; the one scene without spans fills the rest. Overlapping spans, a gap no scene fills, or two scenes without spans are refused. Frame `i` shows second `i / fps` of the script's clock.
+- **Chunks.** Runs of frames of one scene, cut at every change of scene and every `--chunk` frames (300 unless said) counted from the film's first frame. They follow from the scenes and the frame rate only, never from `--workers`.
+- **Workers.** Each worker is one headless Chrome (GPU off, the rendering flags of AGENTS.md) that asks for a chunk, draws its frames from the scene file and the second alone, and sends each frame out as a Blob of raw pixels; its encoder (ffmpeg, libx264, one thread, fixed settings, bt709, a key frame at the chunk's start) writes the chunk. Workers take the chunks of one scene in a row, so a page paints a stage as seldom as it can.
+- **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
+- **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
+- **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
+- **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
+
+### What a 4K minute costs
+
+Measured 15 Dec 2026 (the decision of 7 Dec: measure before longer films): one minute of the Rhône half (`npm run film -- rhone-uebergang --from 249.88 --to 309.88 --workers 3`, seconds 249.9 to 309.9, a cut from the close crossing to the river, both on the 20 m crossing stage) at 3840 × 2160, 30 fps, in the painted look:
+
+| | |
+|---|---|
+| Machine | Cloud container: 4 cores (Intel Xeon 2.1 GHz), 16 GB, no GPU; Chrome for Testing 158, ffmpeg 6.1.1, Node 22.23 |
+| Wall time | **45 min for the minute** with 3 workers (2,706 s) |
+| A frame | 3.9 s per worker, almost all of it drawing the painted frame in software (encoding a 4K frame with one x264 thread takes about 0.2 s) |
+| Setup | About 150 s per page and stage to paint the stage before its first frame |
+| Memory | About 2.4 GB per Chrome page and 1 GB per encoder at 4K: **4 workers ran out of memory on 16 GB**; plan 4 GB per worker |
+| File | 131 MB for the minute (H.264 High, 17.5 Mbit/s, CRF 18, bt709), 1,800 frames, no frame lost or doubled at the 9 chunk borders |
+| Chunk borders | The change from frame to frame across a border is the same as inside a chunk (PSNR of neighbouring frames 43–48 dB on both sides; the cut between the stages is 22 dB) |
+
+So a 20-minute episode takes about 15 hours on this machine with 3 workers, and, by estimate (not measured), about 5 hours on a machine with 12 cores and 48 GB, since time falls with the number of workers while memory allows. Drawing, not encoding, sets the pace: faster frames come from drawing less per frame (the painted stage is already cached per page), not from the encoder. Same bytes with one worker and three are measured at 640 × 360 and in the tests; the 4K minute was rendered once.
+
+### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
+
+Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (painted, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
+
+| Card | Length | What it shows |
+|---|---|---|
+| `intro-a`, `intro-b`, `intro-c` | 6 s | The intro sting in three takes for the owner to pick: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
+| `title` | 5 s | "Folge N" over the episode's title in gold |
+| `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
+| `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |
+
+Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. The release master (#327) places them between the shots.
+
 ## Briefs: `content/briefs/ID.json`
 
 The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
@@ -499,6 +575,19 @@ A card's `cast` lists everything on screen in its beat, one entry per thing (#18
 **Canvases** (#183): `npm run elements -- canvas [ID…]` draws each element alone with the film's own renderer (`src/scene/canvas.ts`): an ordinary scene made in a temporary folder on open ground east of the Rhône crossing (stage `rhone`, which must be built), cut three times, `far` (40 km wide), `middle` (12 km) and `close` (3 km), with the element on every side it may have, the ends of its `size` and its four facings in rows below, each cell named. Flashes, smoke and arrows are struck or grown just before the picture; `light` shows day, evening and golden, `night` evening then night. The pictures go to `renders/elements/ID/ZOOM.png` (not in git) with their hashes; `npm run pages` copies them to `stills/elements/ID/vVERSION/ZOOM.png` beside the page, and the Episode pages show them on the **Elements** page (`#elements`, `#elements/ID`): the overview (status, version, where used, the drawing function, comments, canvas), then a card per element with its canvas, a tick "Looks right" and comments (`on: "element:ID"` in the store's `episodes/elements`; read by hand until the Read run reads them). The realm elements (`realm.plate`, `realm.ally`, `realm.name`, `realm.spotlight`, #214) are drawn on the `campaign` stage instead, at the 218 BC snapshot, cut at the whole western Mediterranean, Italy and a close place of their own; the spotlight's cuts lift Carthage, Rome and Roman Italy (a realm element is skipped while that stage is not built). `counter.hero` and `day-scroll` have no canvas yet. Props now take the colour of their side (`neutral` is plain wood, a proposal). Each run records the pictures' sha256 in `content/elements/canvases.json` (in git), with a hash of the drawing code they were drawn with (`DRAWING_CODE` in `src/scene/release.ts`). The canvases are the same bytes on the same setup, so a redraw without a change of code gives the same hashes. Not built yet: each verb as a short loop, the history of versions side by side.
 
 **Release** (#184): the owner approves an element's look with `npm run release -- ELEMENT [NOTE]` in his own terminal (it refuses to run without one, and the guard refuses it and `content/releases/` to assistants). It shows the element's pictures and their hashes, asks for the element's name, and writes `content/releases/ELEMENT.json` (`element`, `version`, `hash` of its pictures, `at`, `note`). An element is **released** while its release names the catalogue's version and the pictures in `canvases.json`; a changed picture or a new version makes it **lapsed**, and it goes back to the owner. A tick "Looks right" on the page is a note, not a release. `npm run check` warns at a lapsed release, at canvases drawn with older drawing code or another version, and at a scene that is not a `draft` (a film) using an element not released; the last becomes an error when the first film of the Alps video is cut. The Elements page shows each element's release state and the command.
+
+### Sounds (`content/sounds/ID.json`)
+
+The sound catalogue (#323, [finished-film](design/finished-film.md)): every sound effect, ambience, sting and music track a film may use. A sound is treated like a source: recorded, hashed, licensed, released. `npm run sounds` lists it (`--json` for tools); the code is `src/sound/catalogue.ts`.
+
+- **An entry**, one file per sound: `id` (the file's name), `kind` (`effect`, `ambience`, `sting`, `music`), `what` (what one hears), `stands_for` (what it stands for in a film), `status` (`wanted`, `proposal`, `draft`; approval is the owner's release), `version`, music's `mood` and `tempo` (beats per minute, 0 for free time), `gesture` (a sound that suggests something no source says, such as a battle horn, #324), `for` (the scenes it was wanted for), `note`; once it has a file: `file` (`ID.EXT`), `library`, `sha256`, `seconds`, `source` (`site`, `page`, `download`, `author`, `title`, `fetched`, and for a paid library or a generator its plan's `terms`), `licence`, `credit` (the description's line when the licence asks for one).
+- **A wanted sound** has no file yet: it says what is needed and for what. Nothing may use it.
+- **Where the file lives**: `content/sounds/files/ID.EXT` (in git) when its licence lets the file be shared; `HANNIBAL_LIBRARY/sounds/ID.EXT` with `"library": true` when it does not (a paid library). Like the books, a render that needs such a file needs the private library.
+- **Licences** are judged once, in `LICENCES` in `src/sound/catalogue.ts`: CC0, public domain, CC BY 3.0 and 4.0 and the studio's own are allowed; CC BY-SA (set to pictures it is an adaptation, so the whole video would be BY-SA), CC BY-NC and Sampling+ are refused. A licence not in the list is refused until someone reads it and adds it.
+- **The check** refuses a sound without a licence that allows videos that earn money, without its source, a licence that asks for credit without `credit`, a file that changed since it was hashed, a missing file, a shared file whose licence forbids sharing, and any file in `content/sounds/files/` that no entry names. A file in the private library is named as not checked where HANNIBAL_LIBRARY is not set.
+- **Taking a sound**: write the entry first (`wanted`), then `npm run sounds -- freesound ID PAGE` reads a Freesound sound page (author, title, licence; refused if the licence does not allow monetized videos), downloads its high-quality preview (Ogg Vorbis, about 192 kbit/s; the original needs a Freesound login) and records it; for any other source place the file and run `npm run sounds -- record ID`, which hashes it, records its length and raises the version when the file changed. `npm run sounds -- fetch [ID…]` downloads shared files that are missing from their recorded address and refuses one whose bytes differ from the hash.
+- **Release**: the owner releases a sound as he hears it with `npm run release -- sound:ID [NOTE]` in his own terminal (it refuses without one; the guard refuses it and `content/releases/` to assistants). It writes `content/releases/sounds/ID.json` (`sound`, `version`, `sha256`, `at`, `note`). A new file or version makes it **lapsed**, and the check warns.
+- **The Sounds page** (`#sounds` on the Episode pages, beside the Elements page): every sound with a player (an MP3 copy made by `npm run pages`, which every phone plays), what it is and stands for, its source, licence, credit and release state, a tick "Sounds right" and comments (`on: "sound:ID"`, page `sounds`).
 
 ### Storyboard feedback
 

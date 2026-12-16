@@ -28,7 +28,7 @@ const CHECKED = /"status"\s*:\s*"checked"/g;
 /** Why this edit must not happen, or undefined if it may. `before` is undefined for a new file. */
 export function refuseEdit(rel: string, before: string | undefined, after: string): string | undefined {
   if (isChecksPath(rel)) return "content/checks/ belongs to the owner. Only `npm run sign` writes there, from the owner's own terminal.";
-  if (/^content\/releases(\/|$)/.test(rel)) return "content/releases/ holds the owner's releases of element looks. Only `npm run release` writes there, from the owner's own terminal.";
+  if (/^content\/releases(\/|$)/.test(rel)) return "content/releases/ holds the owner's releases of element looks and sounds. Only `npm run release` writes there, from the owner's own terminal.";
   if (/^content\/verdicts(\/|$)/.test(rel)) return "content/verdicts/ holds the fact-verifier's judgements. Only `npm run verdict` writes there, from the verifier's own report.";
   if (/^content\/reviews(\/|$)/.test(rel)) return "content/reviews/ holds the fact-checker's reviews of scripts. Only `npm run review` writes there, from the checker's own report.";
   if (!rel.startsWith("content/")) return undefined;

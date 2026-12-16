@@ -1,0 +1,23 @@
+{
+  "id": "night-field",
+  "kind": "ambience",
+  "what": "Crickets and a light wind in open country at night",
+  "stands_for": "Hanno's night march and the nights before the crossing",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "night-field.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/sengjinn/sounds/175020/",
+    "download": "https://cdn.freesound.org/previews/175/175020_2979997-hq.ogg",
+    "author": "sengjinn",
+    "title": "AMBIENCE NIGHT FIELD CRICKET 01.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "c5ce8cc71b693f35d03b71d400c856b487ecd60a4ace4d7bdd2f257567d541f5",
+  "seconds": 60.43
+}

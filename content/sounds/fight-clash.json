@@ -1,0 +1,25 @@
+{
+  "id": "fight-clash",
+  "kind": "effect",
+  "what": "Swords and shields clashing, men shouting, a melee at a distance",
+  "stands_for": "a fight where counters rub",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "fight-clash.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/pfranzen/sounds/192072/",
+    "download": "https://cdn.freesound.org/previews/192/192072_3482490-hq.ogg",
+    "author": "pfranzen",
+    "title": "Ambient battle noise: swords and shouting",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc-by-4.0",
+  "credit": "\"Ambient battle noise: swords and shouting\" by pfranzen (https://freesound.org/people/pfranzen/sounds/192072), CC BY 4.0",
+  "sha256": "200e0803da2389a1623b56f271ae036924baa35a2687b4eb58197f27805b39e3",
+  "seconds": 282.73,
+  "note": "Long (4:43): a cue uses a stretch of it."
+}

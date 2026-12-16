@@ -1,0 +1,23 @@
+{
+  "id": "fire-crackle",
+  "kind": "effect",
+  "what": "Wood burning, crackling, no wind",
+  "stands_for": "the camp set on fire; the flame at Carthage",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "fire-crackle.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/samarobryn/sounds/414767/",
+    "download": "https://cdn.freesound.org/previews/414/414767_4955305-hq.ogg",
+    "author": "samarobryn",
+    "title": "Crackling Fire",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "b2a206a8a512450381948214ae6626cc1af819d5dcb48789a2ea3a29cfd916e9",
+  "seconds": 60
+}

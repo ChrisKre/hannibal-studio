@@ -1,0 +1,23 @@
+{
+  "id": "horses-gallop",
+  "kind": "effect",
+  "what": "A group of horses galloping on dry ground, passing",
+  "stands_for": "cavalry riding out (the Numidians, the Roman horse)",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "horses-gallop.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/bruno.auzet/sounds/527430/",
+    "download": "https://cdn.freesound.org/previews/527/527430_11519060-hq.ogg",
+    "author": "bruno.auzet",
+    "title": "6 horses gallop.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "b17d635d7c097e5fa1a2ffc0504ad9c2669e2b72b22142f6151539903dbb070d",
+  "seconds": 25.1
+}

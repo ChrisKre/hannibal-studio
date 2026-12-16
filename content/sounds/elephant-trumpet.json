@@ -1,0 +1,23 @@
+{
+  "id": "elephant-trumpet",
+  "kind": "effect",
+  "what": "One elephant trumpets",
+  "stands_for": "the elephants, at most once per scene",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "elephant-trumpet.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/craigsmith/sounds/437949/",
+    "download": "https://cdn.freesound.org/previews/437/437949_2524442-hq.ogg",
+    "author": "craigsmith",
+    "title": "G12-17-Elephant Trumpeting.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "9e050c2041c10d65a99aa71ae494d01dee6bdfd4bd92b99b83e201bcbfd675cc",
+  "seconds": 22.4
+}

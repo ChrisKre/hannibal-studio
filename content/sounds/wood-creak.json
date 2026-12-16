@@ -1,0 +1,23 @@
+{
+  "id": "wood-creak",
+  "kind": "effect",
+  "what": "Timber and rope creaking under load, a raft or boat moving",
+  "stands_for": "the rafts and the towing boats",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "wood-creak.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/craigsmith/sounds/483355/",
+    "download": "https://cdn.freesound.org/previews/483/483355_2524442-hq.ogg",
+    "author": "craigsmith",
+    "title": "R28-03-Large Wood Ship Creaking.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "8d415c7bc3a00b22a1b8f3a7659f2e2c1f5783a0640f92b6f042162739a07e03",
+  "seconds": 72.56
+}

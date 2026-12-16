@@ -52,7 +52,7 @@ export interface Site {
 }
 
 /** The stage pages: the browser code, and one stage's built files. */
-export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map") }, entry });
+export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), voice: join(root, "src", "voice"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map") }, entry });
 
 /** Serves a GET for a site: .ts with its types stripped, other files as they are, nothing outside the folders. */
 export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse): void {

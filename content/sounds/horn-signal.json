@@ -1,0 +1,25 @@
+{
+  "id": "horn-signal",
+  "kind": "effect",
+  "what": "A long low horn call, an ancient horn, not a modern bugle",
+  "stands_for": "a signal in the camp or on the field",
+  "status": "proposal",
+  "version": 1,
+  "gesture": true,
+  "note": "A gesture: no source names horns at the crossing. Smoke is the signal Polybius names.",
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "horn-signal.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/bigmanjoe/sounds/512490/",
+    "download": "https://cdn.freesound.org/previews/512/512490_2866779-hq.ogg",
+    "author": "DeVern",
+    "title": "Distant War Horn.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "48408971ec92e0cda05a9a563ee6a75032799127f2a03e773f21bb0718a75f7c",
+  "seconds": 19.28
+}

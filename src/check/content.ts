@@ -19,6 +19,7 @@ import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
 import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
+import { soundProblems } from "../sound/catalogue.ts";
 import { handEditProblems } from "../studio/evidence.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
@@ -523,6 +524,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   // A storyboard's answers to the owner's comments (#158); the rest of a brief's check is #113.
   // Element releases (#184): lapsed ones, canvases older than the drawing code, films with unreleased elements.
   if (!wanted || wanted.some((w) => /^(content\/(releases|elements|scenes)|src\/(web|scene))\//.test(w))) out.push(...releaseProblems(p.root));
+  // The sound catalogue (#323): a licence that allows monetized videos, files as they were hashed, the owner's releases.
+  if (!wanted || wanted.some((w) => /^content\/(sounds|releases)\//.test(w))) out.push(...soundProblems(p.root));
   const factIds = new Set(p.ids("facts"));
   each<Brief>("briefs", (id, b) => [
     ...replyProblems(b).map((text) => ({ level: "error" as const, where: `briefs/${id}`, text })),

@@ -1,0 +1,23 @@
+{
+  "id": "march-column",
+  "kind": "effect",
+  "what": "Many feet marching on earth, a column passing, no metal clatter",
+  "stands_for": "the army's column on the move",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "march-column.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/craigsmith/sounds/480656/",
+    "download": "https://cdn.freesound.org/previews/480/480656_2524442-hq.ogg",
+    "author": "craigsmith",
+    "title": "R16-15-Army Marching.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "c2022eb1f906ba8005018f8c7e5abc2ce01162b1abd6a2f561d60ab16cbb911b",
+  "seconds": 35.33
+}

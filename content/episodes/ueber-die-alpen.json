@@ -745,5 +745,90 @@
       "volcae-hold-the-far-bank"
     ]
   },
-  "script": "rhone-uebergang"
+  "script": "rhone-uebergang",
+  "packaging": {
+    "titles": [
+      {
+        "id": "a",
+        "text": "37 Elefanten, ein bewachter Fluss und die Alpen",
+        "facts": [
+          "elephants-thirty-seven",
+          "volcae-hold-the-far-bank",
+          "fifteen-days-over-the-alps"
+        ],
+        "why": "Names the episode's three obstacles in the order the video meets them; the number makes it concrete and pays off in the cold open."
+      },
+      {
+        "id": "b",
+        "text": "Wie bringt man 37 Elefanten über die Rhône?",
+        "facts": [
+          "elephants-thirty-seven",
+          "elephant-raft-of-earth"
+        ],
+        "why": "A question the viewer wants answered, and the video answers it twice (rafts of earth, and the two versions of the fall into the river). Leaves the Alps out, so it undersells the second half."
+      },
+      {
+        "id": "c",
+        "text": "Drei Tage zu spät: Wie Hannibal Rom an der Rhône entkommt",
+        "facts": [
+          "scipio-three-days-late",
+          "gauls-caught-from-behind"
+        ],
+        "why": "Tells it as a race between two men, which sets up Scipio for the next episodes. 'Entkommt' is the channel's reading of Scipio arriving at an empty camp; drop it if that reads as more than the sources say."
+      }
+    ],
+    "thumbnails": [
+      {
+        "id": "a",
+        "scene": "rhone-uebergang-nah",
+        "at": 458,
+        "light": "golden",
+        "focus": [
+          0.5,
+          0.56
+        ],
+        "zoom": 2,
+        "words": "37 Elefanten",
+        "line": "über die Rhône",
+        "facts": [
+          "elephants-thirty-seven",
+          "elephant-raft-of-earth"
+        ],
+        "why": "The episode's strangest picture: the elephant rafts in the middle of the river. Pairs with title A or B."
+      },
+      {
+        "id": "b",
+        "scene": "rhone-uebergang-nah",
+        "at": 270,
+        "focus": [
+          0.5,
+          0.6
+        ],
+        "zoom": 1.7,
+        "words": "Drüben warten sie",
+        "facts": [
+          "shouting-on-both-banks",
+          "volcae-hold-the-far-bank"
+        ],
+        "why": "The boats crossing toward the Gallic line on the far bank: the danger is in the picture, the words point at it."
+      },
+      {
+        "id": "c",
+        "scene": "rhone-uebergang-nah",
+        "at": 6,
+        "light": "golden",
+        "focus": [
+          0.48,
+          0.56
+        ],
+        "zoom": 1.4,
+        "words": "Drei Tage zu spät",
+        "line": "Scipio an der Rhône",
+        "facts": [
+          "scipio-three-days-late"
+        ],
+        "why": "The crossing in evening gold, with the race to Scipio in the words. Pairs with title C."
+      }
+    ]
+  }
 }

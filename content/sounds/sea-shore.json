@@ -1,0 +1,24 @@
+{
+  "id": "sea-shore",
+  "kind": "ambience",
+  "what": "Small waves on a beach, gentle, no gulls or people",
+  "stands_for": "the coast at the mouth of the Rhône where the Romans land",
+  "status": "proposal",
+  "version": 1,
+  "for": [
+    "rhone-uebergang"
+  ],
+  "file": "sea-shore.ogg",
+  "source": {
+    "site": "Freesound",
+    "page": "https://freesound.org/people/Alex_hears_things/sounds/352356/",
+    "download": "https://cdn.freesound.org/previews/352/352356_2309965-hq.ogg",
+    "author": "Alex_hears_things",
+    "title": "Gentle small waves lapping on shore.wav",
+    "fetched": "2026-12-15"
+  },
+  "licence": "cc0-1.0",
+  "sha256": "15d660685a8cab26df6f3803f477d63a55ccbd121a75f267636fc41435786f85",
+  "seconds": 164.63,
+  "note": "Long (2:45): a cue uses a stretch of it."
+}
