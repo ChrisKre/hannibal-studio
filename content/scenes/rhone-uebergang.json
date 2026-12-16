@@ -2775,5 +2775,36 @@
       ],
       "radius_km": 9
     }
+  ],
+  "sounds": [
+    {
+      "sound": "river-current",
+      "at": "wer-da-uebersetzt",
+      "until": "nicht-folgen",
+      "gain": -28
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "von-hinten",
+      "until": "von-hinten +4",
+      "gain": -18
+    },
+    {
+      "sound": "fire-catch",
+      "at": "von-hinten +1",
+      "gain": -16
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "von-hinten +1",
+      "until": "von-hinten.end",
+      "gain": -22
+    },
+    {
+      "sound": "camp-murmur",
+      "at": "drueben +4",
+      "until": "die-rede.end",
+      "gain": -28
+    }
   ]
 }

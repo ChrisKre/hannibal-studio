@@ -21,6 +21,8 @@ import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { soundProblems } from "../sound/catalogue.ts";
 import { handEditProblems } from "../studio/evidence.ts";
+import { cueProblems } from "../sound/cues.ts";
+import { readSounds } from "../sound/catalogue.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
@@ -554,6 +556,17 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         // Intentions that name their story days: no army marches 50 km a day (the old march check).
         const ctx = { time: (w: string) => timeOf(w, s.beats), place: (q: Pos) => place(s.route, q, s.named) };
         out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+      } catch {
+        // A scene that does not load is named by the scene checks above.
+      }
+    }
+  }
+  // Sound cues (#324): every sound in the catalogue and taken, a gesture sound with its why.
+  if (!wanted || wanted.some((w) => /^content\/(scenes|scripts|sounds)\//.test(w))) {
+    const sounds = readSounds(p.root);
+    for (const id of p.ids("scenes")) {
+      try {
+        out.push(...cueProblems(loadScene(p.root, id), sounds).map((x) => ({ level: x.level, where: `scenes/${id}`, text: x.text })));
       } catch {
         // A scene that does not load is named by the scene checks above.
       }

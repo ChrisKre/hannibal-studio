@@ -5,8 +5,8 @@
  * Before the real parts exist the plan uses placeholders, and says so on every clip:
  * - **voice**: the studio's German voice per beat (#116) where `renders/voice/SCRIPT/BEAT.wav` exists, otherwise a
  *   placeholder murmur over the beat's spoken stretch (its words at the scene's pace, the pause left silent);
- * - **sound**: a placeholder clash for every fight, the only cue the scene file names today. Cues of their own come
- *   with #324, the sound catalogue with #323;
+ * - **sound**: the scene's cues (#324, src/sound/cues.ts): the elements' defaults and the hand cues, each from its file
+ *   in the sound catalogue (#323); a cue whose sound has no usable file yet plays a placeholder (a clash for a fight);
  * - **music**: one bed over the whole scene from a placeholder take, ducked under every voice clip. Takes from the
  *   music catalogue, cut at part boundaries, come with #325.
  *
@@ -17,8 +17,10 @@ import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadScene } from "../scene/command.ts";
-import { type Scene, timeOf } from "../scene/model.ts";
+import { type Scene } from "../scene/model.ts";
 import { readCorrections } from "../studio/corrections.ts";
+import { readSounds, type Sound, soundPath, usable } from "./catalogue.ts";
+import { sceneCues } from "./cues.ts";
 
 /** Samples a second: enough for speech and the placeholders, small enough for a phone. */
 export const RATE = 24000;
@@ -27,7 +29,7 @@ export type Track = (typeof TRACKS)[number];
 
 /** A placeholder sound, made by code (src/sound/render.ts) from its kind and seed. */
 export interface Placeholder {
-  kind: "murmur" | "clash" | "music";
+  kind: "murmur" | "clash" | "music" | "cue";
   /** The same seed gives the same samples. */
   seed: number;
   /** For music: the take's id. For a murmur: how many words it says. */
@@ -42,8 +44,10 @@ export interface Clip {
   end: number;
   /** Decibels against full scale before the mix. */
   gain: number;
-  /** A file of the studio's (the real voice), or a placeholder. */
+  /** A file of the studio's (the real voice, a sound of the catalogue), or a placeholder. */
   source: { file: string; sha: string } | { placeholder: Placeholder };
+  /** A sound cue (#324): its sound, the cue ids it stands for, how long it fades in and out, and, for a gesture, why. */
+  cue?: { sound: string; ids: string[]; fade: number; from: "element" | "hand"; cause: string; gesture?: string };
 }
 export interface SoundPlan {
   scene: string;
@@ -68,7 +72,9 @@ export const MUSIC_TAKES: readonly { id: string; label: string; de: string; what
 ];
 
 /** Levels to start from (docs/design/finished-film.md, piece 5): voice on top, music well below, cues between. */
-export const LEVELS = { voice: -3, sound: -14, music: -16, duck: -12, ramp: 0.3 } as const;
+export const LEVELS = { voice: -3, sound: -14, ambience: -24, sting: -12, music: -16, duck: -12, ramp: 0.3 } as const;
+/** How long a cue fades in and out: short for a sound, long for a bed of ambience. */
+const FADES = { effect: 0.05, sting: 0.02, ambience: 1.5, music: 1 } as const;
 
 export const voiceFile = (root: string, script: string, beat: string) => join(root, "renders", "voice", script, `${beat}.wav`);
 
@@ -127,16 +133,28 @@ export function planOf(root: string, name: string, s: Scene, take?: string): Sou
       clips.push({ track: "voice", id: b.id, start: b.start, end: Math.round((b.start + speak) * 1000) / 1000, gain: LEVELS.voice, source: { placeholder: { kind: "murmur", seed: seedOf(`${s.file.script}/${b.id}/${b.text}`), words: b.words } } });
     }
   }
-  for (const [i, f] of s.file.fights.entries()) {
-    const [a, z] = [timeOf(f.from, s.beats), timeOf(f.to, s.beats)];
-    if (z > a) clips.push({ track: "sound", id: `fight ${f.a}–${f.b}`, start: a, end: z, gain: LEVELS.sound, source: { placeholder: { kind: "clash", seed: seedOf(`${name}/fight/${i}/${f.a}/${f.b}`) } } });
+  const sounds = new Map(readSounds(root).map((x) => [x.id, x]));
+  let placeholderCues = 0;
+  for (const c of sceneCues(s, (id) => sounds.get(id)?.seconds)) {
+    const x: Sound | undefined = sounds.get(c.sound);
+    const path = x && usable(x) ? soundPath(root, x) : undefined;
+    const real = path !== undefined && existsSync(path);
+    if (!real) placeholderCues++;
+    const kind = x?.kind ?? "effect";
+    const gain = c.gain ?? (kind === "ambience" ? LEVELS.ambience : kind === "sting" ? LEVELS.sting : LEVELS.sound);
+    const fade = Math.min(FADES[kind], (c.end - c.start) / 4);
+    clips.push({
+      track: "sound", id: c.ids.length > 1 ? `${c.sound} (${c.ids.length} cues)` : c.id, start: c.start, end: c.end, gain,
+      source: real ? { file: path.startsWith(root + "/") ? path.slice(root.length + 1) : path, sha: (x!.sha256 ?? "").slice(0, 16) } : { placeholder: { kind: c.sound === "fight-clash" ? "clash" : "cue", seed: seedOf(`${name}/${c.id}`) } },
+      cue: { sound: c.sound, ids: c.ids, fade, from: c.from, cause: c.cause, ...(x?.gesture ? { gesture: c.why ?? "" } : {}) },
+    });
   }
   const chosen = take !== undefined ? { take, from: "asked" as const } : pickedTake(root, name);
   clips.push({ track: "music", id: `take ${chosen.take}`, start: 0, end: s.seconds, gain: LEVELS.music, source: { placeholder: { kind: "music", seed: seedOf(`music/${chosen.take}`), take: chosen.take } } });
   return {
     scene: name, script: s.file.script, seconds: s.seconds, rate: RATE, take: chosen.take, take_from: chosen.from,
     duck: { db: LEVELS.duck, ramp: LEVELS.ramp },
-    placeholders: [...(realVoice < s.beats.length ? ["voice" as const] : []), "sound", "music"],
+    placeholders: [...(realVoice < s.beats.length ? ["voice" as const] : []), ...(placeholderCues ? ["sound" as const] : []), "music"],
     clips,
   };
 }

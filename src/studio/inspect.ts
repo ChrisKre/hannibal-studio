@@ -9,7 +9,7 @@
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, type View, whoAndWhat } from "../scene/model.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "highlights" | "camera" | "moods" | "time" | "realms" | "grows" | "spotlights";
+export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "highlights" | "camera" | "moods" | "time" | "realms" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -55,6 +55,7 @@ const LAYERS: { layer: Layer; label: (x: Record<string, unknown>, i: number) => 
   { layer: "realms", label: (x) => `Reiche ${x.year ?? "aus"}`, times: ["at"] },
   { layer: "grows", label: (x) => `Wachsen ${x.area}`, times: ["at"] },
   { layer: "spotlights", label: (x) => `Scheinwerfer ${(x.on as string[]).join(", ")}`, times: ["from", "to"] },
+  { layer: "sounds", label: (x) => (x.off ? `Ton aus: ${x.id}` : `Ton ${x.sound}`), times: ["at", "until"] },
 ];
 const NAMED = new Set(["at", "from", "to", "text", "id", "facts", "assume", "why", "note", "without_fact", "locked", "element", "side", "keys"]);
 

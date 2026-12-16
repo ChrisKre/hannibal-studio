@@ -1,5 +1,7 @@
 /**
  * `npm run sound -- plan SCENE [--take T]`             what the scene sounds like: its clips by track, the take, placeholders
+ * `npm run sound -- cues SCENE`                       the scene's sound cues (#324): the elements' defaults with their
+ *                                                      auto: ids, the hand cues, what makes each sound, and problems
  * `npm run sound -- wav SCENE OUT.wav [--take T] [--mute TRACK…]`   the mix as 16-bit WAV (the stems the pages play)
  * `npm run sound -- pick BRIEF SCENE TAKE [--why TEXT]` records the owner's music pick from the sound review (#328) in
  *                                                      content/corrections/BRIEF.json: the scene plays it from then on
@@ -12,6 +14,9 @@ import { type Correction, correctionsFile, readCorrections } from "../studio/cor
 import { type Brief } from "../scene/brief.ts";
 import { MUSIC_TAKES, soundPlan, type Track, TRACKS } from "./plan.ts";
 import { mixdown, renderStems, wav } from "./render.ts";
+import { loadScene } from "../scene/command.ts";
+import { readSounds } from "./catalogue.ts";
+import { cueProblems, sceneCues } from "./cues.ts";
 
 const flagValue = (args: string[], name: string) => {
   const i = args.indexOf(name);
@@ -53,6 +58,18 @@ export function soundCommand(root: string, args: string[]): number {
       for (const k of p.clips) console.log(`  ${k.track.padEnd(6)} ${k.start.toFixed(2).padStart(7)} – ${k.end.toFixed(2).padStart(7)} s  ${String(k.gain).padStart(4)} dB  ${k.id}  ${"file" in k.source ? k.source.file : `placeholder ${k.source.placeholder.kind}`}`);
       return 0;
     }
+    if (sub === "cues" && a) {
+      const s = loadScene(root, a);
+      const sounds = readSounds(root);
+      const len = new Map(sounds.map((x) => [x.id, x.seconds]));
+      const cues = sceneCues(s, (id) => len.get(id));
+      console.log(`${a}: ${cues.length} cues (${cues.filter((c) => c.from === "element").length} from elements, ${cues.filter((c) => c.from === "hand").length} by hand), heard only while the scene is on screen`);
+      for (const c of cues) console.log(`  ${c.start.toFixed(2).padStart(7)} – ${c.end.toFixed(2).padStart(7)} s  ${c.sound.padEnd(18)} ${c.gain !== undefined ? `${c.gain} dB` : "level"}  ${c.from === "hand" ? "hand" : "element"}: ${c.cause}${c.why ? ` — why: ${c.why}` : ""}
+${" ".repeat(22)}${c.ids.join(" ")}`);
+      const problems = cueProblems(s, sounds);
+      for (const p of problems) console.log(`${p.level}: ${p.text}`);
+      return problems.some((p) => p.level === "error") ? 1 : 0;
+    }
     if (sub === "wav" && a && b) {
       const p = soundPlan(root, a, flagValue(args, "--take"));
       const i = args.indexOf("--mute");
@@ -75,6 +92,6 @@ export function soundCommand(root: string, args: string[]): number {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: npm run sound -- plan SCENE [--take T] | wav SCENE OUT.wav [--take T] [--mute TRACK…] | pick BRIEF SCENE TAKE [--why TEXT] | lessons");
+  console.error("Usage: npm run sound -- plan SCENE [--take T] | cues SCENE | wav SCENE OUT.wav [--take T] [--mute TRACK…] | pick BRIEF SCENE TAKE [--why TEXT] | lessons");
   return 1;
 }
