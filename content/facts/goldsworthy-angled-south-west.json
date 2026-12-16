@@ -9,7 +9,9 @@
   "when": "216 BC",
   "hook": "Slanted back from the river, Goldsworthy thinks, to fit the narrow plain",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "cannae-sun-from-the-side"
+  ],
   "compared": {
     "hash": "92abcbf9a24611445e4cd663369048f62164fa6b0a031cad30056c7614669d68"
   }

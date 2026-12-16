@@ -18,7 +18,9 @@
   "when": "216 BC",
   "hook": "Paulus warns of Sempronius and Flaminius, Varro mocks Fabius",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "goldsworthy-paullus-not-fabian"
+  ],
   "compared": {
     "hash": "5875c4f112d4e4c90e06dc520f021e0eef29f3cef266a08e3c7811bf5c239bde"
   }

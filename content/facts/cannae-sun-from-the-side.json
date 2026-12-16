@@ -14,7 +14,9 @@
   "when": "216 BC",
   "hook": "Neither army had the sun in its eyes: Romans facing south, Carthaginians north",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "goldsworthy-angled-south-west"
+  ],
   "compared": {
     "hash": "1f030a5406e6c60becba4eed6009d3bdaace3502594908ca93cdf56e4df8f9a9"
   }

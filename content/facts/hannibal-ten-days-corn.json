@@ -14,7 +14,9 @@
   "when": "216 BC",
   "hook": "Hannibal was ten days from hunger, says Livy",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "goldsworthy-flight-doubted"
+  ],
   "compared": {
     "hash": "b0c8677af121eedb62d592d5c68fc2ee5450b2b9f3da58ff7699e4a6359d6572"
   }
