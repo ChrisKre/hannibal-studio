@@ -1,5 +1,5 @@
 {
-  "voice": "thorsten-calm",
-  "owner_picked": false,
-  "why": "Recommended 15 Dec (#116): free, CC0, and the clearest of five samples (a speech recogniser misheard 7% of its words, the others 10 to 17%). The owner picks on the Voice samples page; this file changes with his pick."
+  "voice": "thorsten-high",
+  "owner_picked": true,
+  "why": "The owner picked C, Thorsten (hoch), on 16 Dec (#116), at pace 0.8: the fullest sound of the five free samples. Provisional: he will revisit voice and pace at a later stage."
 }
