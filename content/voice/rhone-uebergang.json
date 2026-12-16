@@ -1,6 +1,6 @@
 {
   "script": "rhone-uebergang",
-  "voice": "thorsten-calm",
+  "voice": "thorsten-high",
   "stage": "draft",
   "settings": {
     "speed": 0.8,
@@ -13,265 +13,265 @@
       "id": "auf-dem-fluss",
       "text": "Ein Strom voller Boote. Die Ruderer schreien und kämpfen gegen die Strömung. Hinter den Booten schwimmen Pferde, an Zügeln gezogen. Und drüben, am anderen Ufer, singen Krieger ihre Kriegslieder und fordern sie heraus.",
       "spoken": "Ein Strom voller Boote. Die Ruderer schreien und kämpfen gegen die Strömung. Hinter den Booten schwimmen Pferde, an Zügeln gezogen. Und drüben, am anderen Ufer, singen Krieger ihre Kriegslieder und fordern sie heraus.",
-      "seconds": 11.778
+      "seconds": 11.374
     },
     {
       "id": "wer-da-uebersetzt",
       "text": "Das ist Hannibals Heer, an der Rhône. Und noch etwas muss über diesen Fluss: siebenunddreißig Elefanten.",
       "spoken": "Das ist Hannibals Heer, an der Rhône. Und noch etwas muss über diesen Fluss: siebenunddreißig Elefanten.",
-      "seconds": 6.377
+      "seconds": 5.425
     },
     {
       "id": "was-noch-kommt",
       "text": "Hinter dem Fluss warten die Alpen. Fünfzehn Tage wird er in den Bergen brauchen. Fast die Hälfte seines Heeres, schreibt Polybius, verliert er in den Pässen. Ein Gefangener Hannibals nennt bei Livius noch höhere Verluste seit der Rhône.",
       "spoken": "Hinter dem Fluss warten die Alpen. Fünfzehn Tage wird er in den Bergen brauchen. Fast die Hälfte seines Heeres, schreibt Polybius, verliert er in den Pässen. Ein Gefangener Hannibals nennt bei Livius noch höhere Verluste seit der Rhône.",
-      "seconds": 13.861
+      "seconds": 12.423
     },
     {
       "id": "die-frage-der-folge",
       "text": "Wie bringt ein Mann ein ganzes Heer mit Elefanten über einen bewachten Fluss und über die Alpen, bevor Rom ihn stellt?",
       "spoken": "Wie bringt ein Mann ein ganzes Heer mit Elefanten über einen bewachten Fluss und über die Alpen, bevor Rom ihn stellt?",
-      "seconds": 6.925
+      "seconds": 5.524
     },
     {
       "id": "titel",
       "text": "Folge vier: Über Rhône und Alpen.",
       "spoken": "Folge vier: Über Rhône und Alpen.",
-      "seconds": 2.42
+      "seconds": 2.275
     },
     {
       "id": "der-schwur",
       "text": "Wie ist er hierher gekommen? Als Neunjähriger, so erzählt es Hannibal selbst, hat er am Opfer seines Vaters geschworen, niemals Roms Freund zu sein.",
       "spoken": "Wie ist er hierher gekommen? Als Neunjähriger, so erzählt es Hannibal selbst, hat er am Opfer seines Vaters geschworen, niemals Roms Freund zu sein.",
-      "seconds": 8.957
+      "seconds": 7.848
     },
     {
       "id": "sagunt",
       "text": "Dann nimmt er Sagunt, nach einer Belagerung bis in den achten Monat. In Karthago zeigt ein römischer Gesandter auf die Falten seiner Toga: Darin trage er Frieden und Krieg. Als er den Krieg wählt, rufen die meisten Ratsherren, sie nähmen ihn an.",
       "spoken": "Dann nimmt er Sagunt, nach einer Belagerung bis in den achten Monat. In Karthago zeigt ein römischer Gesandter auf die Falten seiner Toga: Darin trage er Frieden und Krieg. Als er den Krieg wählt, rufen die meisten Ratsherren, sie nähmen ihn an.",
-      "seconds": 14.112
+      "seconds": 12.068
     },
     {
       "id": "der-aufbruch",
       "text": "Hannibal bricht auf. Über den Ebro führt er rund neunzigtausend Mann zu Fuß und zwölftausend Reiter. Über die Pyrenäen gehen noch fünfzigtausend und neuntausend Reiter mit. Ihr Weg führt an die Rhône.",
       "spoken": "Hannibal bricht auf. Über den Ebro führt er rund neunzigtausend Mann zu Fuß und zwölftausend Reiter. Über die Pyrenäen gehen noch fünfzigtausend und neuntausend Reiter mit. Ihr Weg führt an die Rhône.",
-      "seconds": 12.527
+      "seconds": 11.598
     },
     {
       "id": "der-fluss",
       "text": "Hannibal erreicht die Rhône dort, wo sie in einem einzigen Strom fließt, etwa vier Tagesmärsche vor dem Meer. Er will sofort hinüber.",
       "spoken": "Hannibal erreicht die Rhône dort, wo sie in einem einzigen Strom fließt, etwa vier Tagesmärsche vor dem Meer. Er will sofort hinüber.",
-      "seconds": 7.66
+      "seconds": 6.848
     },
     {
       "id": "rom",
       "text": "Und Rom? Konsul Publius Cornelius Scipio landet mit sechzig Schiffen an einer Mündung der Rhône. Er glaubt, Hannibal sei noch weit weg.",
       "spoken": "Und Rom? Konsul Publius Cornelius Scipio landet mit sechzig Schiffen an einer Mündung der Rhône. Er glaubt, Hannibal sei noch weit weg.",
-      "seconds": 8.334
+      "seconds": 7.398
     },
     {
       "id": "rom-sucht",
       "text": "Dann die Meldung: Der Karthager steht schon am Fluss. Scipio glaubt es nur halb, so schnell kann kein Heer sein. Er schickt dreihundert ausgesuchte Reiter los. Rom sucht Hannibal.",
       "spoken": "Dann die Meldung: Der Karthager steht schon am Fluss. Scipio glaubt es nur halb, so schnell kann kein Heer sein. Er schickt dreihundert ausgesuchte Reiter los. Rom sucht Hannibal.",
-      "seconds": 10.808
+      "seconds": 9.288
     },
     {
       "id": "boote",
       "text": "Hannibal kauft den Leuten am Fluss alle Boote und Einbäume ab. Dazu werden aus Baumstämmen neue Einbäume gehöhlt. Nach zwei Tagen liegen unzählige Fahrzeuge bereit.",
       "spoken": "Hannibal kauft den Leuten am Fluss alle Boote und Einbäume ab. Dazu werden aus Baumstämmen neue Einbäume gehöhlt. Nach zwei Tagen liegen unzählige Fahrzeuge bereit.",
-      "seconds": 10.75
+      "seconds": 9.265
     },
     {
       "id": "das-andere-ufer",
       "text": "Doch drüben stehen Bewaffnete. Livius nennt sie Volcae: Fast ihr ganzes Volk ist über den Fluss gegangen und hält das Ufer.",
       "spoken": "Doch drüben stehen Bewaffnete. Livius nennt sie Volcae: Fast ihr ganzes Volk ist über den Fluss gegangen und hält das Ufer.",
-      "seconds": 7.759
+      "seconds": 6.471
     },
     {
       "id": "zum-ersten-mal",
       "text": "Zum ersten Mal auf diesem Marsch stellt sich ihm ein gallisches Volk mit Waffen entgegen. Bis hierher, meint der Historiker Adrian Goldsworthy, hatten Geschenke und Verhandlungen gereicht.",
       "spoken": "Zum ersten Mal auf diesem Marsch stellt sich ihm ein gallisches Volk mit Waffen entgegen. Bis hierher, meint der Historiker Adrian Goldsworthy, hatten Geschenke und Verhandlungen gereicht.",
-      "seconds": 10.711
+      "seconds": 9.509
     },
     {
       "id": "die-frage",
       "text": "Wie kommt man über einen Fluss, den der Feind bewacht?",
       "spoken": "Wie kommt man über einen Fluss, den der Feind bewacht?",
-      "seconds": 2.93
+      "seconds": 2.554
     },
     {
       "id": "hanno",
       "text": "Angreifen? Gegen so viele kommt er nicht hinüber. Warten? Dann wird er bald von allen Seiten bedrängt. Hannibal wählt einen dritten Weg. In der dritten Nacht schickt er einen Teil des Heeres flussaufwärts, unter Hanno, mit Führern aus der Gegend.",
       "spoken": "Angreifen? Gegen so viele kommt er nicht hinüber. Warten? Dann wird er bald von allen Seiten bedrängt. Hannibal wählt einen dritten Weg. In der dritten Nacht schickt er einen Teil des Heeres flussaufwärts, unter Hanno, mit Führern aus der Gegend.",
-      "seconds": 12.946
+      "seconds": 12.372
     },
     {
       "id": "der-auftrag",
       "text": "Vor allem Spanier sind dabei. Ihr Befehl: heimlich übersetzen und dem Feind in den Rücken fallen.",
       "spoken": "Vor allem Spanier sind dabei. Ihr Befehl: heimlich übersetzen und dem Feind in den Rücken fallen.",
-      "seconds": 5.353
+      "seconds": 4.97
     },
     {
       "id": "die-insel",
       "text": "Weiter stromauf teilt eine Insel den Fluss. Dort zimmern sie Flöße. Die Spanier, erzählt Livius, brauchen keine: Sie stopfen ihre Kleider in Schläuche, legen den Schild darauf und schwimmen hinüber.",
       "spoken": "Weiter stromauf teilt eine Insel den Fluss. Dort zimmern sie Flöße. Die Spanier, erzählt Livius, brauchen keine: Sie stopfen ihre Kleider in Schläuche, legen den Schild darauf und schwimmen hinüber.",
-      "seconds": 11.298
+      "seconds": 10.183
     },
     {
       "id": "auf-der-anderen-seite",
       "text": "Drüben besetzen sie einen festen Platz und ruhen einen Tag. Jetzt stehen sie auf derselben Seite wie der Feind. Bemerken die Gallier sie?",
       "spoken": "Drüben besetzen sie einen festen Platz und ruhen einen Tag. Jetzt stehen sie auf derselben Seite wie der Feind. Bemerken die Gallier sie?",
-      "seconds": 7.93
+      "seconds": 7.263
     },
     {
       "id": "rauch",
       "text": "Die fünfte Nacht, so zählt Polybius. Noch vor dem Morgen ziehen Hannos Männer am Ufer flussabwärts, auf den Feind zu. Dann steigt Rauch auf: das verabredete Zeichen. Hannibal befiehlt: alle in die Boote.",
       "spoken": "Die fünfte Nacht, so zählt Polybius. Noch vor dem Morgen ziehen Hannos Männer am Ufer flussabwärts, auf den Feind zu. Dann steigt Rauch auf: das verabredete Zeichen. Hannibal befiehlt: alle in die Boote.",
-      "seconds": 12.049
+      "seconds": 11.424
     },
     {
       "id": "ueberfahrt",
       "text": "Und damit sind wir wieder auf dem Fluss. Die großen Boote fahren oberhalb der Einbäume und fangen die Strömung für sie ab. Hinter ihnen schwimmen viele Pferde.",
       "spoken": "Und damit sind wir wieder auf dem Fluss. Die großen Boote fahren oberhalb der Einbäume und fangen die Strömung für sie ab. Hinter ihnen schwimmen viele Pferde.",
-      "seconds": 9.004
+      "seconds": 7.964
     },
     {
       "id": "geschrei",
       "text": "Die Ruderer schreien und wetteifern gegen die Strömung, vom Ufer feuern die Kameraden sie an. Drüben singen die Gallier und fordern sie heraus.",
       "spoken": "Die Ruderer schreien und wetteifern gegen die Strömung, vom Ufer feuern die Kameraden sie an. Drüben singen die Gallier und fordern sie heraus.",
-      "seconds": 8.173
+      "seconds": 7.447
     },
     {
       "id": "von-hinten",
       "text": "Da bricht hinter ihnen das Geschrei los. Ihr Lager brennt, sagt Polybius; bei Livius wird es erobert. Vorn steigen Bewaffnete aus den Booten, hinten drängt Hannos Schlachtreihe heran. Die Gallier versuchen es nach beiden Seiten und werden zurückgeworfen. Dann fliehen sie.",
       "spoken": "Da bricht hinter ihnen das Geschrei los. Ihr Lager brennt, sagt Polybius; bei Livius wird es erobert. Vorn steigen Bewaffnete aus den Booten, hinten drängt Hannos Schlachtreihe heran. Die Gallier versuchen es nach beiden Seiten und werden zurückgeworfen. Dann fliehen sie.",
-      "seconds": 15.756
+      "seconds": 14.043
     },
     {
       "id": "drueben",
       "text": "Hannibal holt den Rest seines Heeres hinüber und lagert in dieser Nacht direkt am Fluss. Das Heer ist drüben.",
       "spoken": "Hannibal holt den Rest seines Heeres hinüber und lagert in dieser Nacht direkt am Fluss. Das Heer ist drüben.",
-      "seconds": 6.92
+      "seconds": 5.561
     },
     {
       "id": "die-elefanten",
       "text": "Aber nicht alles ist drüben. Die schwerste Aufgabe liegt noch vor ihm: siebenunddreißig Elefanten.",
       "spoken": "Aber nicht alles ist drüben. Die schwerste Aufgabe liegt noch vor ihm: siebenunddreißig Elefanten.",
-      "seconds": 5.806
+      "seconds": 4.819
     },
     {
       "id": "numidier",
       "text": "Am nächsten Tag schickt Hannibal fünfhundert numidische Reiter los. Sie sollen herausfinden, wo die Römer stehen.",
       "spoken": "Am nächsten Tag schickt Hannibal fünfhundert numidische Reiter los. Sie sollen herausfinden, wo die Römer stehen.",
-      "seconds": 6.224
+      "seconds": 6.177
     },
     {
       "id": "gesandte",
       "text": "Im Lager stehen Gesandte aus der Poebene. Sie versprechen, das Heer zu führen: auf kurzem, sicherem Weg, mit allem, was es braucht. Das macht den Männern Mut.",
       "spoken": "Im Lager stehen Gesandte aus der Poebene. Sie versprechen, das Heer zu führen: auf kurzem, sicherem Weg, mit allem, was es braucht. Das macht den Männern Mut.",
-      "seconds": 8.963
+      "seconds": 8.344
     },
     {
       "id": "angst",
       "text": "Denn die Männer fürchten die Römer, sagt Livius. Mehr aber fürchten sie den endlosen Marsch und die Alpen, von denen schreckliche Gerüchte gehen.",
       "spoken": "Denn die Männer fürchten die Römer, sagt Livius. Mehr aber fürchten sie den endlosen Marsch und die Alpen, von denen schreckliche Gerüchte gehen.",
-      "seconds": 7.736
+      "seconds": 7.314
     },
     {
       "id": "die-rede",
       "text": "Hannibal spricht zum Heer. Bei Polybius sagt er, das Schwerste sei geschafft, den Rest sollten sie ihm überlassen. Bei Livius spottet er: Die Alpen seien nur hohe Berge, bewohnt und bebaut. Die Gesandten seien ja auch nicht hinübergeflogen.",
       "spoken": "Hannibal spricht zum Heer. Bei Polybius sagt er, das Schwerste sei geschafft, den Rest sollten sie ihm überlassen. Bei Livius spottet er: Die Alpen seien nur hohe Berge, bewohnt und bebaut. Die Gesandten seien ja auch nicht hinübergeflogen.",
-      "seconds": 13.88
+      "seconds": 12.551
     },
     {
       "id": "gefecht",
       "text": "Da kehren die Numidier zurück, geschlagen. Sie sind auf Scipios dreihundert Reiter gestoßen. Rund hundertvierzig Römer und Gallier sind gefallen und mehr als zweihundert Numidier.",
       "spoken": "Da kehren die Numidier zurück, geschlagen. Sie sind auf Scipios dreihundert Reiter gestoßen. Rund hundertvierzig Römer und Gallier sind gefallen und mehr als zweihundert Numidier.",
-      "seconds": 11.616
+      "seconds": 9.975
     },
     {
       "id": "zweifel",
       "text": "Wenn die Zahlen stimmen, meint Goldsworthy, wären das sehr hohe Verluste für so kleine Trupps. Vielleicht haben beide Seiten übertrieben, und die Numidier sollten nur sehen, nicht kämpfen.",
       "spoken": "Wenn die Zahlen stimmen, meint Goldsworthy, wären das sehr hohe Verluste für so kleine Trupps. Vielleicht haben beide Seiten übertrieben, und die Numidier sollten nur sehen, nicht kämpfen.",
-      "seconds": 10.562
+      "seconds": 9.494
     },
     {
       "id": "scipio-kommt",
       "text": "Die Römer folgen ihnen bis an Hannibals Lager und melden es Scipio. Der lädt sein Gepäck auf die Schiffe und marschiert mit dem ganzen Heer flussaufwärts. Er will kämpfen.",
       "spoken": "Die Römer folgen ihnen bis an Hannibals Lager und melden es Scipio. Der lädt sein Gepäck auf die Schiffe und marschiert mit dem ganzen Heer flussaufwärts. Er will kämpfen.",
-      "seconds": 10.133
+      "seconds": 9.276
     },
     {
       "id": "kaempfen-oder-gehen",
       "text": "Jetzt muss Hannibal wählen: kämpfen oder weiterziehen? Livius zufolge schwankt er. Die Gesandten raten ihm, seine Kräfte zu schonen und zuerst Italien anzugreifen.",
       "spoken": "Jetzt muss Hannibal wählen: kämpfen oder weiterziehen? Livius zufolge schwankt er. Die Gesandten raten ihm, seine Kräfte zu schonen und zuerst Italien anzugreifen.",
-      "seconds": 10.501
+      "seconds": 9.02
     },
     {
       "id": "warum-nicht-hier",
       "text": "Ein Sieg hier in Gallien, meint Goldsworthy, hätte weniger gezählt als einer in Italien. Und jeder Tag Aufschub hieße: schlechteres Wetter in den Pässen.",
       "spoken": "Ein Sieg hier in Gallien, meint Goldsworthy, hätte weniger gezählt als einer in Italien. Und jeder Tag Aufschub hieße: schlechteres Wetter in den Pässen.",
-      "seconds": 9.284
+      "seconds": 8.173
     },
     {
       "id": "die-wahl",
       "text": "Hannibal kämpft nicht. Am Morgen stellt er die ganze Reiterei zum Meer hin auf, als Schutz, und schickt das Fußvolk los. Er selbst bleibt zurück, bei den Elefanten.",
       "spoken": "Hannibal kämpft nicht. Am Morgen stellt er die ganze Reiterei zum Meer hin auf, als Schutz, und schickt das Fußvolk los. Er selbst bleibt zurück, bei den Elefanten.",
-      "seconds": 9.03
+      "seconds": 8.209
     },
     {
       "id": "die-floesse",
       "text": "Für sie lässt er Flöße bauen und mit Erde bedecken, damit sie aussehen wie Land. Bei Livius liegt ein Floß, zweihundert Fuß lang und fünfzig breit, fest am Ufer. Ein Teil wird losgemacht und mit den Tieren hinübergezogen. Die Weibchen gehen voran.",
       "spoken": "Für sie lässt er Flöße bauen und mit Erde bedecken, damit sie aussehen wie Land. Bei Livius liegt ein Floß, zweihundert Fuß lang und fünfzig breit, fest am Ufer. Ein Teil wird losgemacht und mit den Tieren hinübergezogen. Die Weibchen gehen voran.",
-      "seconds": 15.812
+      "seconds": 13.995
     },
     {
       "id": "im-wasser",
       "text": "Mitten auf dem Fluss stürzen einige Tiere ins Wasser. Was dann geschieht, erzählen Polybius und Livius verschieden.",
       "spoken": "Mitten auf dem Fluss stürzen einige Tiere ins Wasser. Was dann geschieht, erzählen Polybius und Livius verschieden.",
-      "seconds": 6.64
+      "seconds": 6.274
     },
     {
       "id": "zwei-versionen",
       "text": "Bei Polybius kommen ihre indischen Treiber um, doch die Elefanten kommen hinüber: Sie strecken die Rüssel aus dem Wasser und laufen über den Grund. Bei Livius werfen sie ihre Reiter ab und tasten sich, vom eigenen Gewicht gehalten, ins Flache.",
       "spoken": "Bei Polybius kommen ihre indischen Treiber um, doch die Elefanten kommen hinüber: Sie strecken die Rüssel aus dem Wasser und laufen über den Grund. Bei Livius werfen sie ihre Reiter ab und tasten sich, vom eigenen Gewicht gehalten, ins Flache.",
-      "seconds": 13.801
+      "seconds": 12.278
     },
     {
       "id": "noch-eine-geschichte",
       "text": "Livius kennt noch eine Geschichte: Ein Treiber reizt den wildesten Elefanten und flieht ins Wasser, und die ganze Herde folgt dem Tier. Er selbst hält die Flöße für glaubwürdiger.",
       "spoken": "Livius kennt noch eine Geschichte: Ein Treiber reizt den wildesten Elefanten und flieht ins Wasser, und die ganze Herde folgt dem Tier. Er selbst hält die Flöße für glaubwürdiger.",
-      "seconds": 10.467
+      "seconds": 8.15
     },
     {
       "id": "elefanten-drueben",
       "text": "Die Elefanten sind drüben. Hannibal folgt dem Heer mit Reiterei und Elefanten als Nachhut, flussaufwärts, weg vom Meer.",
       "spoken": "Die Elefanten sind drüben. Hannibal folgt dem Heer mit Reiterei und Elefanten als Nachhut, flussaufwärts, weg vom Meer.",
-      "seconds": 7.282
+      "seconds": 6.694
     },
     {
       "id": "leeres-lager",
       "text": "Etwa drei Tage später erreicht Scipio die Übergangsstelle. Er findet ein leeres Lager.",
       "spoken": "Etwa drei Tage später erreicht Scipio die Übergangsstelle. Er findet ein leeres Lager.",
-      "seconds": 5.294
+      "seconds": 4.825
     },
     {
       "id": "nicht-folgen",
       "text": "Folgen kann er nicht, meint Goldsworthy: Sein Gepäck liegt auf den Schiffen, Vorräte hat er nur für wenige Tage, und das Land vor ihm ist fremd.",
       "spoken": "Folgen kann er nicht, meint Goldsworthy: Sein Gepäck liegt auf den Schiffen, Vorräte hat er nur für wenige Tage, und das Land vor ihm ist fremd.",
-      "seconds": 8.151
+      "seconds": 5.921
     },
     {
       "id": "die-brueder",
       "text": "Also trifft er eine Entscheidung, die den Krieg prägen wird, wie Goldsworthy meint. Sein Bruder Gnaeus zieht mit dem Hauptheer weiter nach Spanien. Er selbst segelt zurück nach Italien.",
       "spoken": "Also trifft er eine Entscheidung, die den Krieg prägen wird, wie Goldsworthy meint. Sein Bruder Gnaeus zieht mit dem Hauptheer weiter nach Spanien. Er selbst segelt zurück nach Italien.",
-      "seconds": 10.925
+      "seconds": 9.564
     },
     {
       "id": "die-alpen-warten",
       "text": "Und Hannibal zieht flussaufwärts, weg vom Meer, in Richtung Alpen. Seine Boten hatten ihm gesagt: Der Weg über die Berge ist mühsam und schwer, aber nicht unmöglich. Haben sie recht?",
       "spoken": "Und Hannibal zieht flussaufwärts, weg vom Meer, in Richtung Alpen. Seine Boten hatten ihm gesagt: Der Weg über die Berge ist mühsam und schwer, aber nicht unmöglich. Haben sie recht?",
-      "seconds": 10.362
+      "seconds": 9.284
     }
   ]
 }
