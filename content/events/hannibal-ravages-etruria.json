@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal ravages Etruria under the consul's eyes",
+  "facts": [
+    "livy-hannibal-provokes-flaminius"
+  ],
+  "who": [
+    "hannibal",
+    "flaminius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "through-the-marshes"
+  ],
+  "before": [
+    "flaminius-marches-from-arretium"
+  ]
+}

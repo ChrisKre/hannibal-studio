@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says about six thousand from the head of the column broke out through the enemy and halted on a hill, unable to see the battle for the mist; when it lifted they marched away, and the next day, starving, they surrendered to Maharbal, who had followed through the night with all the cavalry and pledged that they could leave with one garment each if they gave up their arms; Livy says Hannibal kept that pledge 'with Punic faith' and threw them all into chains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-6",
+      "words": "sex milia ferme primi agminis per adversos hostes eruptione impigre facta"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "neque scire nec perspicere prae caligine poterant"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "fidem dante Maharbale, qui cum omnibus equestribus copiis nocte consecutus erat, si arma tradidissent, abire cum singulis vestimentis passurum, sese dediderunt"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "quae Punica religione servata fides ab Hannibale est, atque in vincula omnes coniecti"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A promise kept 'with Punic faith': Livy's sneer at the surrender",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-six-thousand-surrender"
+  ],
+  "compared": {
+    "hash": "25a316062c95468d35ac236335d4bb3c3d779c30cf22c3b83b81d75fcd6e84a8"
+  }
+}

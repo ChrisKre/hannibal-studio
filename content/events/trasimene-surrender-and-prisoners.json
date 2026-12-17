@@ -1,0 +1,26 @@
+{
+  "title": "After Trasimene: the six thousand surrender, the allies go home",
+  "facts": [
+    "livy-six-thousand-surrender",
+    "polybius-six-thousand-surrender",
+    "italian-captives-freed"
+  ],
+  "who": [
+    "hannibal",
+    "maharbal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ],
+  "before": [
+    "rome-hears-of-trasimene"
+  ]
+}

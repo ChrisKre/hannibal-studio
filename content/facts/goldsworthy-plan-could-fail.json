@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy stresses that Hannibal's plan at Cannae could have failed at several stages: his Spanish and Gallic horse might not have beaten the Roman horse so fast, Hasdrubal might not have held them back from pursuit, and had the centre broken early, the legions might still have been in order to face the far fewer Libyans; in his reading Hannibal stayed with the centre because so much hung on it, left the heavy cavalry to Hasdrubal, and was favoured by luck",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p214"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: at Cannae the plan could have broken at many points, and luck helped",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e6556cfc182d98f427da588ab8ff2789d72be90a1fc55deb271c362e18b51351"
+  }
+}

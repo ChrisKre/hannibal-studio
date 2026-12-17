@@ -1,0 +1,33 @@
+{
+  "title": "Rome in the spring of 217: a consul without auspices, prodigies expiated",
+  "facts": [
+    "livy-flaminius-without-auspices",
+    "livy-prodigies-217"
+  ],
+  "who": [
+    "romans",
+    "gnaeus-servilius",
+    "flaminius"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-flaminius-without-auspices"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "trasimene-battle"
+  ],
+  "topics": [
+    "rome",
+    "religion"
+  ]
+}

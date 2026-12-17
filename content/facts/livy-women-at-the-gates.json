@@ -1,0 +1,41 @@
+{
+  "claim": "Livy says that at the first news of the defeat a frightened crowd ran into the Forum and, a little before sunset, the praetor Marcus Pomponius said 'we have been beaten in a great battle'; for several days more women than men stood at the gates waiting for news, and it is said that one mother died in her son's arms at the gate when he came back alive, and another, falsely told her son was dead, died of joy at the sight of him; the praetors kept the Senate sitting from sunrise to sunset for several days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-7",
+      "words": "Romae ad primum nuntium cladis eius cum ingenti terrore ac tumultu concursus in forum populi est factus"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "haud multo ante solis occasum M. Pomponius praetor"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "magna victi sumus"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "ad portas maior prope mulierum quam virorum"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "unam in ipsa porta sospiti filio repente oblatam in complexu eius exspirasse ferunt"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "cui mors filii falso nuntiata erat, maestam sedentem domi ad primum conspectum redeuntis gaudio nimio exanimatam"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "senatum praetores per dies aliquot ab orto usque ad occidentem solem in curia retinent"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome after Trasimene, in Livy: mothers at the gates",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "af0b1ed6ce57d78b9c0162484410acf56c3786063da60f3c094162719bf6162f"
+  }
+}

@@ -35,6 +35,63 @@
         "celts-held-back-by-rome"
       ],
       "note": "All of it already written from Shuckburgh and the Greek"
+    },
+    "3.78": {
+      "date": "2026-12-17",
+      "hash": "4f29077ceb9c49be7e333cde55411957f7b9329c6c79a4f6caa3e3ea0798207e",
+      "facts": [
+        "hannibal-disguises",
+        "hannibal-takes-the-marsh-road"
+      ],
+      "covered": [],
+      "note": "Read beside Livy 22.1-2, with the Greek."
+    },
+    "3.79": {
+      "date": "2026-12-17",
+      "hash": "7e0a37df5420eede21b7842147c6ab4a16100ee1a398b0c3294821ff3a6de7d9",
+      "facts": [
+        "marsh-marching-order",
+        "marsh-four-days-three-nights"
+      ],
+      "covered": [
+        "hannibal-loses-an-eye"
+      ],
+      "note": "Read beside Livy 22.2, with the Greek (four days and three nights)."
+    },
+    "3.83": {
+      "date": "2026-12-17",
+      "hash": "dcbdfb55bf3a878dcdb20ab01aa6f7b8b54aa44c6ced7e7fb1698ff8750389cf",
+      "facts": [
+        "polybius-trasimene-dispositions",
+        "flaminius-enters-at-dawn"
+      ],
+      "covered": [],
+      "note": "Read beside Livy 22.4; rival dispositions with livy-trasimene-dispositions."
+    },
+    "3.84": {
+      "date": "2026-12-17",
+      "hash": "ff86c570ae7ca7eaa08f6449467405e0cb7eb9a99daf806cf0377b3867e8c4a7",
+      "facts": [
+        "trasimene-lake-drownings",
+        "polybius-six-thousand-surrender"
+      ],
+      "covered": [
+        "trasimene-ambush"
+      ],
+      "note": "Read beside Livy 22.6; rival surrender with livy-six-thousand-surrender."
+    },
+    "3.85": {
+      "date": "2026-12-17",
+      "hash": "09a00b7371ccc663c40af33db8c9155732c5e69642a8a6e497b3807d6b6ce23a",
+      "facts": [
+        "italian-captives-freed",
+        "polybius-six-thousand-surrender"
+      ],
+      "covered": [
+        "trasimene-hannibal-losses",
+        "praetor-great-battle"
+      ],
+      "note": "Read beside Livy 22.7, with the Greek: Shuckburgh drops the Italians' freedom (ἐλευθερίας) from Hannibal's words. Livy's Latin has 2,500 Punic dead against Polybius' 1,500 (rival linked)."
     }
   }
 }

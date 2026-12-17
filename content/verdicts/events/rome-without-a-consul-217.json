@@ -1,0 +1,8 @@
+{
+  "event": "rome-without-a-consul-217",
+  "hash": "8e8737b0a4f87da8ac89db1a8093c3015e9714a02a438e59f86bcb60eea9aa92",
+  "verdict": "supported",
+  "reason": "Livy 22.1 [4] states the place: Servilius took office 'Romae' on the Ides of March, and the debate and expiations follow there. The guessed year 217 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

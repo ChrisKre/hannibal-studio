@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says Hannibal spent 3 August gathering booty and dealing with the survivors in the Roman camps, who surrendered with little resistance, most still stunned by the size of the defeat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p214"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The day after Cannae, in Goldsworthy's dating: booty, and camps that gave up",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "39ef1e0474b561f1e285c46da3b4fe68983b8773a359997fae1590d0c317786f"
+  }
+}

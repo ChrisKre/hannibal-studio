@@ -1,8 +1,8 @@
 {
   "event": "through-the-marshes",
-  "hash": "ee285a520dfda58e53797b668ee6cafacc120b606706afe37d8046e5986f7671",
+  "hash": "96c41341270c7e01914dae1f253eee45609f4e25839971c3cc8a706cdb698ca3",
   "verdict": "supported",
-  "reason": "Polybius 3.79 describes the four-day march through the marshes, the last elephant and the lost eye. 'Etruria' is the studio's label for the place, and the date is marked guessed and not contradicted.",
+  "reason": "Polybius 3.79 and Livy 22.2 [2] state the march through the marshes, which Livy puts where the Arno had flooded; 'of Etruria' is the studio's label for the place. The guessed span of March to May 217 fits Livy's 'verna intemperie' in 22.2 [10].",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-17"
 }

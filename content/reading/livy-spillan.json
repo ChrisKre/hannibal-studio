@@ -1,0 +1,94 @@
+{
+  "document": "livy-spillan",
+  "passages": {
+    "22.1": {
+      "date": "2026-12-17",
+      "hash": "b3ac2c7cd8c76a9e4384fedfa2f366dbfdd958d5e8a9937656d3a2c4a0b6bb9c",
+      "facts": [
+        "hannibal-disguises",
+        "livy-flaminius-without-auspices",
+        "livy-prodigies-217"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Spillan shifts the prodigy places (stones at Arpi, sun and moon at Capena; Latin: Praeneste, Arpi, Capena for the two moons). The Saturnalia decree ([19]-[20], \"in December\") not written."
+    },
+    "22.2": {
+      "date": "2026-12-17",
+      "hash": "7c7cb19181c3746c76fc23e4493d65a0f38359f3b3c22625ca109ace707bdc5b",
+      "facts": [
+        "hannibal-takes-the-marsh-road",
+        "marsh-marching-order",
+        "marsh-four-days-three-nights",
+        "hannibal-loses-an-eye"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 3.78-79, which agree on the marsh road, the marching order and four days and three nights."
+    },
+    "22.3": {
+      "date": "2026-12-17",
+      "hash": "95a559812b8834f8031ab73b6b04769693d38850ef65642db6f8197de253125a",
+      "facts": [
+        "livy-hannibal-provokes-flaminius",
+        "livy-council-advises-waiting",
+        "livy-flaminius-omens"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Spillan has \"the road to Faesulae\" in [6]; this Latin text reads \"insidias petens\" there, so Faesulae was left out of the fact. Faesulae-Arretium plain ([3]) not written."
+    },
+    "22.4": {
+      "date": "2026-12-17",
+      "hash": "26f10ac466a33b4a810732a857235464dfe02d54809b210ddba53855f3de8d93",
+      "facts": [
+        "livy-hannibal-provokes-flaminius",
+        "livy-trasimene-defile",
+        "livy-trasimene-dispositions",
+        "polybius-trasimene-dispositions",
+        "flaminius-enters-at-dawn",
+        "livy-mist-thicker-on-plain"
+      ],
+      "covered": [
+        "trasimene-ambush"
+      ],
+      "note": "Read with the Latin and Polybius 3.83-84. Rival dispositions: livy-trasimene-dispositions <-> polybius-trasimene-dispositions (Livy: camp in the open, cavalry at the mouth of the pass; Polybius: camp on the front hill, Celts with the cavalry on the left)."
+    },
+    "22.5": {
+      "date": "2026-12-17",
+      "hash": "9bbd8b70919ef139edb85a8de07328295fed549a2ad9fa553250cfb6c7faf615",
+      "facts": [
+        "livy-earthquake-unfelt"
+      ],
+      "covered": [
+        "trasimene-ambush"
+      ],
+      "note": "Read with the Latin. Flaminius rallying his men ([1]-[2]) not written."
+    },
+    "22.6": {
+      "date": "2026-12-17",
+      "hash": "43e0c47ff437554280991ed931d2743d6acba44a5dd9f9e705804c42ed7fbaa5",
+      "facts": [
+        "livy-ducarius-kills-flaminius",
+        "trasimene-lake-drownings",
+        "livy-six-thousand-surrender"
+      ],
+      "covered": [
+        "trasimene-ambush"
+      ],
+      "note": "Read with the Latin and Polybius 3.84-85. Rival surrender accounts: livy-six-thousand-surrender <-> polybius-six-thousand-surrender."
+    },
+    "22.7": {
+      "date": "2026-12-17",
+      "hash": "a82261d0a753f29a48f66a92cdd3fb6bfccf0e309eabcc4193ad7291550bb360",
+      "facts": [
+        "livy-trasimene-losses",
+        "italian-captives-freed",
+        "livy-women-at-the-gates"
+      ],
+      "covered": [
+        "praetor-great-battle",
+        "goldsworthy-pomponius-announces",
+        "goldsworthy-flaminius-body"
+      ],
+      "note": "Read with the Latin. Spillan prints 1,500 enemy dead in [3] where the Latin has 2,500 (duo milia quingenti): rival livy-trasimene-losses <-> trasimene-hannibal-losses (Polybius 1,500). Pomponius' words covered by praetor-great-battle and goldsworthy-pomponius-announces."
+    }
+  }
+}

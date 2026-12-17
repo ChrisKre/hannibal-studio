@@ -1,8 +1,8 @@
 {
   "event": "cannae-battle",
-  "hash": "d95d67ec1b68cf90890ac6c3ae554bf317c59b1b1bde86bf9f6ebb1628700d0c",
+  "hash": "4b27deeac49509022e8fce0fb182143c87928efc753e611e314a7cce4bf50592",
   "verdict": "supported",
-  "reason": "The place is stated: Polybius 3.117 names 'the battle of Cannae', and Livy 22.49 [13] names the village of Cannae. The guessed date of July to August 216 is not contradicted, and Goldsworthy p197 gives a day in August 216, inside the span. Hannibal, Paullus and Varro all appear in the cited passages.",
+  "reason": "The place is given in Polybius 3.117 ('the battle of Cannae'; Greek [1] 'περὶ Κάνναν') and in Livy 22.49 [13], where fugitives flee 'in vicum ipsum Cannas'. Hannibal, Aemilius Paullus and Gaius Terentius (Varro) all appear in Polybius 3.116. The guessed span 216-07 to 216-08 holds: Goldsworthy p197 gives a day in early August 216 and p198 heads the section August 216. Nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }

@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says a mist rising from the lake lay thicker on the plain than on the hills, so that Hannibal's columns running down from several hills could see each other, while the Romans heard the shout and knew they were surrounded before they could see, and were attacked in front and flank before they could form line, ready their arms or draw their swords",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-4",
+      "words": "orta ex lacu nebula campo quam montibus densior sederat agminaque hostium ex pluribus collibus ipsa inter se satis conspecta"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "Romanus clamore prius undique orto quam satis cerneret, se circumventum esse sensit"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "ante in frontem lateraque pugnari coeptum est quam satis instrueretur acies aut expediri arma stringique gladii possent"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fog in the valley, clear on the slopes: the attackers saw each other, the Romans saw nothing",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "231f6bca2ec60c693310716b1ed9b5fc026d8cb3c33f43471bc566487501cc86"
+  }
+}

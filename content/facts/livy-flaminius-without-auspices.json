@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says the consul Gnaeus Servilius took office at Rome on the Ides of March, and when he consulted the Senate the anger against Gaius Flaminius flared up again: they had made two consuls but had only one, since a magistrate took the auspices with him from home, after the Latin festival and the vows on the Capitol, and one who had left without them could not take them new on foreign soil",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-1",
+      "words": "Cn. Servilius consul Romae idibus Martiis magistratum iniit"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "redintegrata in C. Flaminium invidia est: duos se consules creasse, unum habere"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "Latinis feriis actis, sacrificio in monte perfecto, votis rite in Capitolio nuncupatis secum ferre"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "nec sine auspiciis profectum in externo ea solo nova atque integra concipere posse"
+    },
+    {
+      "source": "livy-spillan-22-1",
+      "words": "entered upon his office at Rome, on the ides of March"
+    },
+    {
+      "source": "livy-spillan-22-1",
+      "words": "They said that they had created indeed two consuls, that they had but one"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Rome counts its second consul as missing before the battle: he left without the auspices",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "aeef5c3543fb3ee08a49c671876adec3124476cb4fee343e4df3e76ae29b2c48"
+  }
+}

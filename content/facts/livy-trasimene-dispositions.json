@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal pitched his camp there in the open, where he himself sat with only his Africans and Spaniards, led the Balearians and the other light troops round behind the mountains, and posted his cavalry at the very mouth of the pass, hidden by hillocks, so that once the Romans were in, everything would be closed by the lake and the mountains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-4",
+      "words": "ibi castra in aperto locat, ubi ipse cum Afris modo Hispanisque consideret"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "Baliares ceteramque levem armaturam post montes circumducit"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "equites ad ipsas fauces saltus tumulis apte tegentibus locat"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "clausa omnia lacu ac montibus essent"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The trap in Livy: horsemen hidden at the mouth of the pass",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-trasimene-dispositions"
+  ],
+  "compared": {
+    "hash": "df010b721532df4b518d7e983f2280d9ea6c9686e990726e72bae7600e5b137f"
+  }
+}

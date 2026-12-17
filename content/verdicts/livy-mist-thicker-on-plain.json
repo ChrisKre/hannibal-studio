@@ -1,0 +1,8 @@
+{
+  "fact": "livy-mist-thicker-on-plain",
+  "hash": "79e711382d457d643cad5fd9cf8fc5a57ee9096c5159cf13f7d6daff3bdb13bb",
+  "verdict": "supported",
+  "reason": "Livy 22.4 [6]-[7] says the mist from the lake lay 'campo quam montibus densior', so the enemy columns on several hills could see each other. The Romans sensed they were surrounded from the shout before they could see, and were attacked in front and flank before forming line or drawing swords.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

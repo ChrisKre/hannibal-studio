@@ -1,5 +1,5 @@
 {
-  "claim": "Crossing the marshes, Hannibal rode the only elephant left alive and lost the sight of one eye from an inflammation he had no time to treat",
+  "claim": "Polybius and Livy say that crossing the marshes Hannibal rode the only elephant left alive and lost the sight of one eye from an inflammation he had no time to treat",
   "kind": "event",
   "sources": [
     {
@@ -9,11 +9,23 @@
     {
       "source": "polybius-shuckburgh-3-79",
       "words": "by which he eventually lost the sight of one eye, because the time and the difficulties of the situation did not admit of his waiting or applying any treatment to it"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "elephanto qui unus superfuerat quo altius ab aqua exstaret vectus"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "quia medendi nec locus nec tempus erat, altero oculo capitur"
+    },
+    {
+      "source": "livy-spillan-22-2",
+      "words": "riding on the only remaining elephant"
     }
   ],
   "status": "compared",
   "hook": "The one-eyed general on the last elephant",
   "compared": {
-    "hash": "c62697abd674b91a2cacba135446068dedc4a45a89a3d883f8afb2fb8cebb05b"
+    "hash": "5a11c700157a066d7583bd1dccf6aa22b8ed1542c7278c4cd12224cceac574fb"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-earthquake-unfelt",
+  "hash": "0c4f334457758faf474c914bb96f9d50361d3c0a9c63ba9145dce543ffd28778",
+  "verdict": "supported",
+  "reason": "Livy 22.5 [7]-[8] says the fight was not ordered by principes, hastati and triarii, and that 'fors conglobabat'. He says no fighter felt the earthquake that threw down parts of many Italian towns, turned rivers, carried the sea into rivers and brought down mountains.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

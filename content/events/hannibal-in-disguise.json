@@ -1,0 +1,22 @@
+{
+  "title": "Among the Gauls in winter: Hannibal in disguise",
+  "facts": [
+    "hannibal-disguises"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "through-the-marshes"
+  ],
+  "topics": [
+    "gauls"
+  ]
+}

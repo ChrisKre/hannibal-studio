@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Flaminius pitched camp by the lake late in the evening and at daybreak led his leading maniples along the shore into the valley; Livy says he had reached the lake at sunset the day before and passed the narrows when it was barely light, without scouting, so that he saw only the enemy in front of him and not the ambush behind and above",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "It was late in the evening before he pitched his camp on the border of the lake"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "at daybreak next morning, just before the morning watch, he led his front maniples forward along the borders of the lake into the valley"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "cum pridie solis occasu ad lacum pervenisset, inexplorato postero die vixdum satis certa luce angustiis superatis"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "id tantum hostium quod ex adverso erat conspexit; ab tergo ac super caput non detectae insidiae"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An evening arrival, a march at first light, no scouts sent ahead",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "27a8a0540d8f5d125be09f6df0b465fba182c145bb245c77112c71d87174edc8"
+  }
+}

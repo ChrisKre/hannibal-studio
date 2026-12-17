@@ -1,0 +1,49 @@
+{
+  "claim": "Livy says prodigies reported from many places at once added to the fear, among them two shields sweating blood, burning stones falling from the sky at Praeneste, small shields seen in the sky and the sun fighting the moon at Arpi, two moons rising by day at Capena, and a lot falling out at Falerii that read 'Mars shakes his spear'; the Senate decreed expiations and, on the decemvirs' advice, a golden thunderbolt of fifty pounds as a gift to Jupiter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-1",
+      "words": "augebant metum prodigia ex pluribus simul locis nuntiata"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "scuta duo sanguine sudasse"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "Praeneste ardentes lapides caelo cecidisse"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "Arpis parmas in caelo visas pugnantemque cum luna solem"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "Capenae duas interdiu lunas ortas"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "mavors telum suum concutit"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "Iovi primum donum fulmen aureum pondo quinquaginta fieret"
+    },
+    {
+      "source": "livy-spillan-22-1",
+      "words": "redhot stones had fallen from the heavens at Arpi"
+    },
+    {
+      "source": "livy-spillan-22-1",
+      "words": "the sun fighting with the moon, at Capena"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Spillan's English moves the falling stones to Arpi and the sun's fight with the moon to Capena; Livy's Latin puts them at Praeneste and Arpi",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "44e5055cf1eb580134d89c2c94248be7dbb52e3121563fce6e42c474352510b8"
+  }
+}

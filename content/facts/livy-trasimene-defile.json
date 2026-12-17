@@ -1,0 +1,25 @@
+{
+  "claim": "Livy describes the place of the ambush where the mountains of Cortona come down closest to Lake Trasimene: only a very narrow way between them, then a somewhat wider plain, and then hills rising",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-4",
+      "words": "pervenerat ad loca nata insidiis, ubi maxime montes Cortonenses Trasumennus subit"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "Via tantum interest perangusta"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "deinde paulo latior patescit campus; inde colles insurgunt"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A narrow way between hills and water, then a small plain: Livy's ground for a trap",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cf02e175e522adcf951110ffaaff6f6a1a0fc01b0313e0cd85e9345a00af622e"
+  }
+}
