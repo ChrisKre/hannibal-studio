@@ -8,8 +8,12 @@
   },
   "question": "Wie lockt man ein ganzes Heer in einen Hinterhalt?",
   "events": [
+    "rome-without-a-consul-217",
     "through-the-marshes",
-    "trasimene-battle"
+    "hannibal-ravages-etruria",
+    "flaminius-marches-from-arretium",
+    "trasimene-battle",
+    "trasimene-surrender-and-prisoners"
   ],
   "threads": [
     "elephants",
@@ -26,13 +30,36 @@
       ]
     }
   ],
+  "gaps": [
+    "Where the ambush valley lies on the lake today: polybius-trasimene-dispositions and livy-trasimene-defile describe the ground (narrow way between lake and hills, a valley closed by a hill), but no fact names a modern site or a scholar who places it, and the map needs one"
+  ],
   "seen": {
     "outline": [
+      "flaminius-enters-at-dawn",
       "goldsworthy-flaminius-body",
       "goldsworthy-trasimene-rare-feat",
       "hannibal-loses-an-eye",
+      "hannibal-takes-the-marsh-road",
+      "italian-captives-freed",
+      "livy-council-advises-waiting",
+      "livy-ducarius-kills-flaminius",
+      "livy-earthquake-unfelt",
+      "livy-flaminius-omens",
+      "livy-flaminius-without-auspices",
+      "livy-hannibal-provokes-flaminius",
+      "livy-mist-thicker-on-plain",
+      "livy-prodigies-217",
+      "livy-six-thousand-surrender",
+      "livy-trasimene-defile",
+      "livy-trasimene-dispositions",
+      "livy-trasimene-losses",
+      "marsh-four-days-three-nights",
+      "marsh-marching-order",
+      "polybius-six-thousand-surrender",
+      "polybius-trasimene-dispositions",
       "trasimene-ambush",
-      "trasimene-hannibal-losses"
+      "trasimene-hannibal-losses",
+      "trasimene-lake-drownings"
     ]
   }
 }
