@@ -35,7 +35,7 @@
 
 ## How much of the sources' disagreement to show
 
-*Proposal.* Where Polybius and Livy disagree on something that changes the story (a route, a number, an order of events), the episode says so in one or two sentences and shows both on the map; the argument can be a moment of suspense in itself ("Wer erzählt das?", the thread `who-tells-it`). Where it changes nothing the viewer sees, it stays in the description's source list. Modern scholars are named only when the library holds their text.
+*Proposal.* Where Polybius and Livy disagree on something that changes the story (a route, a number, an order of events), the episode says so in one or two sentences and shows both on the map; the argument can be a moment of suspense in itself ("Wer erzählt das?", the thread `who-tells-it`). Where it changes nothing the viewer sees, it stays in the description's source list. Modern scholars are named only when the library holds their text. *Owner (17 Dec), after the outside review:* the disagreement is told inside the story, as two tellings or a riddle; no sentence about "die Quellen" or "das Video" ([storytelling](storytelling.md#honest-wording)).
 
 ## Voice
 

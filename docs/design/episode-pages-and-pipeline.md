@@ -102,7 +102,8 @@ Like the script's review, each beat's brief records which version of the beat it
 |---|---|---|---|---|---|
 | 0 | **Episode outline**: span, question, events, threads | Script lane, from the series outline (#107) | Episode file, status `outline` | Approves the series list and each episode's question | — |
 | 0.5 | **Series plan** for the episode: blocks and minutes, recap, introductions, threads, cliffhanger ([series-structure](series-structure.md), added 8 Dec) | Showrunner (Script lane, weekly run or by hand) | `content/series/plan.json` | Comments on the Series tab; approves the plan with the question | Episode firm |
-| 1 | **Script**: German beats with facts | Script lane (`script` skill) | Script, status `draft` | Comments on the page | `outline` |
+| 0.7 | **Beat sheet**: how the episode is told, link by link on its facts, before any sentence ([dramaturg](roles/dramaturg.md), added 17 Dec) | Dramaturg (Script lane) | `content/beatsheets/EPISODE.json` | **Approves the story**: one yes for the question, the series plan and the beat sheet | Series plan |
+| 1 | **Script**: German beats with facts, written from the approved beat sheet | Script lane (`script` skill) | Script, status `draft` | Comments on the page | Beat sheet approved |
 | 2 | **Script check**: every sentence against its passages | `fact-checker` agent | Review; status `review` once nothing is unsupported | — | `draft` |
 | 3 | **Visual brief** (storyboard) | Scene lane, asking Map | Brief per beat | **Approves the storyboard** | `draft` |
 | 4 | **Map work** the brief needs: stages, cities, coastlines | Map lane | Stages and stills | Sees stills when the look is new | `draft` |
@@ -117,7 +118,7 @@ Like the script's review, each beat's brief records which version of the beat it
 
 Steps 3 to 8 run while the script is still a draft: that is what `draft` is for. When the script changes, only the beats that changed need a new brief, scene part and audio; the page shows which.
 
-**The owner's yes, in short:** the episode's question (0), the storyboard (3), the scene in the preview (5), the voice once (6), the facts before release (9), and the release itself (12). The rest is checked by agents and the checks.
+**The owner's yes, in short** (since 17 Dec, [workflow](../workflow.md), which is the current page): the story (0.7), the storyboard (3), the film (5 to 7), the release (9 and 12); the voice once. The rest is checked by agents and the checks.
 
 ## Questions, as decided (the recommendation was taken each time)
 

@@ -1,0 +1,459 @@
+{
+  "episode": "ueber-die-alpen",
+  "version": 1,
+  "date": "2026-12-17",
+  "covers": "The Rhône half: parts einstieg to drei-tage-zu-spaet (the title card has no block). The Alps half follows once the owner has said yes to this half.",
+  "approved": null,
+  "archetype": "countdown",
+  "why": "Two armies on one river: Hannibal needs five nights to get across, and a Roman army has landed at the river's mouth. Every part is told against that clock.",
+  "stakes": "If the Roman army reaches the crossing while Hannibal's army is split or his elephants are still on the near bank, he must fight in Gaul, with the Alps and the winter still ahead of him.",
+  "clock": {
+    "what": "Scipio's army at the mouth of the Rhône, about four days' march below the crossing; his 300 horsemen riding up the river; Hannibal's crossing counted in nights, three until Hanno leaves, five until the boats push off.",
+    "facts": [
+      "scipio-lands-at-massalia",
+      "rhone-crossing-place",
+      "scipio-thinks-hannibal-far",
+      "crossing-on-the-fifth-night",
+      "scipio-three-days-late"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Hannibal is already at the river, while Scipio believes him far away and only half believes the report. The viewer watches a consul search for an army he does not think can be there.",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "until": "rom-ist-da"
+    },
+    {
+      "what": "Hanno's men are on the far bank, behind the Gauls. The cold open shows the Gauls singing at the boats and holds this back; the part hanno shows the same moment again from behind them.",
+      "facts": [
+        "gauls-caught-from-behind",
+        "smoke-signal"
+      ],
+      "until": "hanno"
+    },
+    {
+      "what": "NOT to be said: that Hannibal does not know of Scipio's landing. No fact says when he heard of it; he sends the Numidians to find the Romans on the day after the crossing. Research is asked to read Polybius 3.44 for it.",
+      "facts": [
+        "army-across-and-camped"
+      ]
+    }
+  ],
+  "arcs": [
+    "37-elefanten",
+    "der-konsul-der-zu-spaet-kam",
+    "die-zahl-schrumpft"
+  ],
+  "blocks": [
+    {
+      "id": "einstieg",
+      "part": "einstieg",
+      "place": "Midstream on the Rhône, seen from the boats toward the far bank",
+      "chain": [
+        {
+          "link": "start",
+          "what": "A river full of boats: rowers shout against the current, horses swim behind on ropes, and on the far bank warriors sing and dare them to come.",
+          "facts": [
+            "boats-break-the-current",
+            "shouting-on-both-banks"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "That bank is held: nearly a whole people has come over the river in arms.",
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "And the hardest load is not in a boat yet: 37 elephants, Hannibal's chief difficulty at this river.",
+          "facts": [
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Behind the river the Alps wait: fifteen days in the mountains.",
+          "facts": [
+            "fifteen-days-over-the-alps"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "The episode's question: how does one man bring an army with elephants over a guarded river and over the Alps before Rome catches him? The picture stops with the boats in midstream; why the Gauls lose is held back.",
+        "without_fact": "question"
+      }
+    },
+    {
+      "id": "wie-er-herkam",
+      "part": "wie-er-herkam",
+      "place": "Campaign map of 218, from Carthage and Spain to the Rhône",
+      "chain": [
+        {
+          "link": "start",
+          "what": "A nine-year-old swears at his father's sacrifice never to be Rome's friend. Hannibal tells it himself.",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "He takes Saguntum, after a siege into its eighth month.",
+          "facts": [
+            "saguntum-taken-eighth-month"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "In Carthage a Roman envoy offers peace or war from the folds of his toga, and the senators take the war.",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "He marches: about 90,000 foot and 12,000 horse over the Ebro.",
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Over the Pyrenees he leads only about 50,000 foot and 9,000 horse. The script gives the number; it says the men died only if a fact says so.",
+          "facts": [
+            "army-over-the-pyrenees"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "The number is already falling, and the road leads to a river.",
+        "facts": [
+          "army-over-the-pyrenees",
+          "rhone-crossing-place"
+        ]
+      }
+    },
+    {
+      "id": "der-fluss",
+      "part": "der-fluss",
+      "place": "The crossing place, then the river's mouth, on one map: both ends of the same river",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal reaches the Rhône where it runs in one stream, about four days' march from the sea, and wants to cross at once.",
+          "facts": [
+            "rhone-crossing-place"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "At the mouth of the same river Consul Publius Cornelius Scipio lands with sixty ships. No fact gives the day against Hannibal's nights, so the script says 'und Rom?' and no 'at the same hour'.",
+          "facts": [
+            "scipio-lands-at-massalia",
+            "scipio-consul"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Scipio thinks Hannibal far away. Told that he stands at the river, he half disbelieves it, and sends 300 picked horsemen to look.",
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal buys every boat and dugout on the river and has more hollowed from tree trunks: in two days there are craft beyond counting.",
+          "facts": [
+            "dugout-canoes"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "On the far bank stand the Volcae, in arms. It is the first armed resistance of the march: until here, in Goldsworthy's reading, gifts and talks had been enough. The historian is named once, at the end of the thought, not in the middle of the action.",
+          "facts": [
+            "volcae-hold-the-far-bank",
+            "goldsworthy-gaul-by-diplomacy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "He can neither force the crossing against so many nor stay where he is: Polybius gives this as Hannibal's own judgement.",
+          "facts": [
+            "hanno-sent-on-the-third-night"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "He cannot attack and he cannot wait, and from the river's mouth 300 Roman horsemen are riding toward him.",
+        "facts": [
+          "hanno-sent-on-the-third-night",
+          "scipio-thinks-hannibal-far"
+        ]
+      }
+    },
+    {
+      "id": "hanno",
+      "part": "hanno",
+      "place": "Upstream to the island, down the far bank, then the crossing seen from behind the Gauls",
+      "chain": [
+        {
+          "link": "start",
+          "what": "The third night. Part of the army leaves under Hanno with local guides, mostly Spaniards. Their order: cross in secret and fall on the enemy's back.",
+          "facts": [
+            "hanno-sent-on-the-third-night",
+            "livy-hanno-orders"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Now Hannibal's army is in two pieces, a day's march and a river apart.",
+          "facts": [
+            "livy-hanno-orders",
+            "hanno-crosses-at-an-island"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "At an island that divides the river they build rafts; the Spaniards, Livy says, swim over on skins with their shields on top. On the far side they take a strong place and rest a day.",
+          "facts": [
+            "hanno-crosses-at-an-island",
+            "livy-hanno-orders",
+            "hanno-sent-on-the-third-night"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "The fifth night, as Polybius counts. Before dawn Hanno's men march down the far bank. Smoke rises: the agreed sign. Hannibal orders everyone into the boats.",
+          "facts": [
+            "crossing-on-the-fifth-night",
+            "smoke-signal"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "The cold open again, in one picture and no more: boats in the current, the Gauls singing at the water. New this time: the viewer stands behind the Gauls and sees what they do not.",
+          "facts": [
+            "boats-break-the-current",
+            "shouting-on-both-banks"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Behind them their camp burns, says Polybius; in Livy it is taken. Armed men climb out of the boats in front, Hanno's line presses from behind. The Gauls break and flee.",
+          "facts": [
+            "gauls-caught-from-behind"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal brings the rest across and camps that night by the river.",
+          "facts": [
+            "army-across-and-camped"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "The army is over. The 37 elephants are not, and the Roman horsemen are still on their way.",
+        "facts": [
+          "elephants-thirty-seven",
+          "army-across-and-camped",
+          "scipio-thinks-hannibal-far"
+        ]
+      }
+    },
+    {
+      "id": "rom-ist-da",
+      "part": "rom-ist-da",
+      "place": "Hannibal's camp on the far bank; the road down the river",
+      "chain": [
+        {
+          "link": "start",
+          "what": "The next day Hannibal sends 500 Numidian horsemen down the river to find the Romans.",
+          "facts": [
+            "army-across-and-camped",
+            "first-skirmish-at-the-rhone"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "In the camp stand envoys from the Po valley. They promise to guide the army by a short and safe way, with all it needs.",
+          "facts": [
+            "magalus-and-the-boii",
+            "celts-speak-to-the-army"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "The men fear the Romans, says Livy, and fear the endless march and the Alps more.",
+          "facts": [
+            "soldiers-fear-the-alps"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal speaks to the army.",
+          "facts": [
+            "polybius-speech-at-the-rhone",
+            "livy-speech-at-the-rhone"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "The Numidians come back beaten. They have met Scipio's 300: about 140 Romans and Gauls dead, more than 200 Numidians.",
+          "facts": [
+            "first-skirmish-at-the-rhone"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Too many dead for patrols this small, Goldsworthy thinks: both sides may have boasted, and the Numidians may have been sent to look, not to fight. Told as a riddle in one breath, not as a footnote.",
+          "facts": [
+            "goldsworthy-skirmish-claims"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "The Romans have followed them to the camp and seen it. Scipio loads his baggage on the ships and marches up the river with his whole army, to fight. From here both sides know.",
+          "facts": [
+            "scipio-marches-to-fight"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Fight here, or go? Livy has Hannibal waver, and the envoys urge him to save his strength for Italy. A win in Gaul would count for less, and each day lost means worse weather in the passes: Goldsworthy's argument.",
+          "facts": [
+            "boii-urge-no-battle",
+            "goldsworthy-why-not-fight-at-the-rhone"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "He does not fight. At first light the cavalry screens toward the sea, the infantry marches off, and he stays behind for the elephants.",
+          "facts": [
+            "cavalry-screen-toward-the-sea"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-speech-at-the-rhone",
+          "livy-speech-at-the-rhone"
+        ],
+        "how": "Two tellings of one moment, each writer named with one sentence: in Polybius the hardest part is done and they should leave the rest to him; in Livy he mocks, the Alps are only high mountains and the envoys did not fly over them. The sheet places the speech where Polybius has it, before the scouts return; the script does not say when Livy has it and does not pick a version."
+      },
+      "hook": {
+        "what": "A Roman army is marching up the river, and Hannibal waits on the bank for 37 elephants that still have to cross.",
+        "facts": [
+          "scipio-marches-to-fight",
+          "cavalry-screen-toward-the-sea",
+          "elephants-thirty-seven"
+        ]
+      }
+    },
+    {
+      "id": "elefanten-auf-floessen",
+      "part": "elefanten-auf-floessen",
+      "place": "The bank and the rafts, close; the river",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rafts covered with earth, so that they look like the path on land: one moored to the bank, 200 feet long and 50 wide, then rafts cut loose and towed. The females go first.",
+          "facts": [
+            "elephant-raft-of-earth"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In midstream some of the animals go into the river.",
+          "facts": [
+            "elephants-overboard-polybius",
+            "elephants-overboard-livy"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "What happens to them, and to the men on their backs?",
+          "facts": [
+            "elephants-overboard-polybius",
+            "elephants-overboard-livy"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Livy knows a third story: a driver enrages the fiercest elephant and flees into the water, and the herd follows. He himself believes the rafts.",
+          "facts": [
+            "livy-two-elephant-stories"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "All the elephants are over. Hannibal follows his army with cavalry and elephants as rearguard, up the river, away from the sea.",
+          "facts": [
+            "cavalry-screen-toward-the-sea",
+            "elephants-overboard-polybius"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "elephants-overboard-polybius",
+          "elephants-overboard-livy"
+        ],
+        "how": "One splash, two endings, asked as a question the viewer wants answered. In Polybius the Indian drivers drown and the elephants walk across the bottom with their trunks above the water; in Livy they throw their riders and feel their way to the shallows. Each writer is named once. No sentence about 'the sources' or 'the video'."
+      },
+      "hook": {
+        "what": "The bank is empty. Scipio's army is still marching toward it.",
+        "facts": [
+          "cavalry-screen-toward-the-sea",
+          "scipio-marches-to-fight"
+        ]
+      }
+    },
+    {
+      "id": "drei-tage-zu-spaet",
+      "part": "drei-tage-zu-spaet",
+      "place": "The empty camp at the crossing; then the sea and the river on the campaign map",
+      "chain": [
+        {
+          "link": "start",
+          "what": "About three days after Hannibal has marched off, Scipio reaches the crossing. He finds an empty camp.",
+          "facts": [
+            "scipio-three-days-late"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "He cannot follow, Goldsworthy argues: his baggage is on the ships, his men have food for a few days, and the land ahead is unknown to him.",
+          "facts": [
+            "goldsworthy-scipio-could-not-follow"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "He sends his brother Gnaeus on to Spain with the army and sails back to Italy himself: a decision that shapes the war, in Goldsworthy's judgement.",
+          "facts": [
+            "gnaeus-sent-to-iberia",
+            "goldsworthy-spain-decision"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal marches up the river, away from the sea, toward the Alps. His messengers had told him the way over the mountains is toilsome and hard, but not impossible.",
+          "facts": [
+            "march-away-from-the-sea",
+            "pass-hard-not-impossible"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hard, but not impossible: are they right? And the consul who came too late is sailing for Italy.",
+        "facts": [
+          "pass-hard-not-impossible",
+          "gnaeus-sent-to-iberia"
+        ]
+      }
+    }
+  ]
+}

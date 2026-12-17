@@ -2,7 +2,7 @@
 
 **Goal.** Animated map videos about the Second Punic War for a German-language YouTube channel, entertaining and true. The promise: every sentence can be traced to a source, or is openly marked as a guess. The channel is the product; the studio serves it.
 
-**Where we are:** `npm run status`, then [docs/plan.md](docs/plan.md) and [docs/handover.md](docs/handover.md).
+**Where we are:** `npm run status`, then [docs/plan.md](docs/plan.md) and [docs/handover.md](docs/handover.md). **How an episode is made and where the owner says yes:** [docs/workflow.md](docs/workflow.md); the files: [content/README.md](content/README.md).
 
 ## Commands
 
@@ -11,7 +11,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 | Command | Does |
 |---|---|
 | `npm run check [-- FILE…]` | The evidence rules, for all content or the given files |
-| `npm run status` | Current step, open questions, what is not checked, each episode's status and what it still needs |
+| `npm run status` | Current step, open questions, what is not checked, what waits for the owner's yes, each episode's status and what it still needs |
 | `npm run queue [-- N]` | What the Read routine reads next, in the owner's order (`content/queue.json`), what is blocked and why, and how much of each book is read (`content/reading/`) |
 | `npm test` | Quick tests (temporary folders, free ports) |
 | `npm run compare -- FACT…` | Marks facts compared: refused without the texts, or if a quoted word is not in its passage |
@@ -48,7 +48,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 
 ## Evidence rules
 
-- Work in this order: source text, fact, script, scene. If a script needs more than a fact says, go back to the source. Never widen a fact to fit.
+- Work in this order: source text, fact, beat sheet, script, scene. If a script needs more than a fact says, go back to the source. Never widen a fact to fit.
 - A fact names its passage and the words that support it. Words from texts under copyright stay in the private library (`HANNIBAL_LIBRARY`), outside git.
 - `compared` and `checked` are refused without a source text. Both store a hash of claim, words and passage, and lapse when any changes.
 - **Only the owner sets `checked`.** Never write `content/checks/`, never run `sign`, never set a status to `checked`.
@@ -88,10 +88,10 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 
 | Task | Read |
 |---|---|
-| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [lanes](docs/lanes.md) |
+| Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
 | Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md); [fact-sources-and-enrichment](docs/design/fact-sources-and-enrichment.md) (open, not decided) |
-| Scripts | [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding) |
+| Scripts | [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, not built) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |

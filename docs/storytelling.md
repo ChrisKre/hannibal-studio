@@ -11,6 +11,19 @@ How a video is told. These are guidelines, to be corrected after each video.
 - Let light and weather say what words need not. [The plan](history/plan.md#36-moods) lists the moods. Use one at a time, and let most of a video do without, or they wear out.
 - Say openly what nobody knows. The argument about the pass is a story in itself.
 
+## Beat sheet first
+
+Before any sentence, decide how the episode is told ([workflow](workflow.md), [dramaturg](design/roles/dramaturg.md); owner, 17 Dec 2026). A script written straight from facts is a protocol: this happened, and then this.
+
+- **Each thing follows from the last with "but" or "therefore".** A row of "and then" is a list.
+- **Keep the clock audible.** When two sides act at once, cut between them; do not tell one after the other.
+- **Let the viewer know more than the people in the story**, where the facts allow it.
+- **End each part on what is still open**, never on a summary.
+- **Give each episode its own shape**, and never the same twice in a row.
+- **Tell it twice only if the second time brings something new.**
+
+None of this changes a fact. "Therefore" is itself a claim: say it only where the sources carry the cause.
+
 ## Script first
 
 Write what is said before building what is seen. The owner approves the script, then the storyboard, then the scene. The storyboard is the **visual brief** (`content/briefs/`): per beat the map area, the camera, what happens, the layers, counters and standards, the time of day and weather with how sure, the effects, the words on screen and the source of every element ([design](design/episode-pages-and-pipeline.md#part-2-the-visual-brief)). The video can be built while the script is still a `draft`.
@@ -58,7 +71,7 @@ Pictures claim things too.
 | How sure we are | Say something like |
 |---|---|
 | One writer says so | "Polybius says…" |
-| Writers disagree | Give both, or say that they disagree |
+| Writers disagree | Give both, inside the story: "Bei Polybius ertrinken die Treiber. Bei Livius werfen die Tiere ihre Reiter ab." Never a sentence about "the sources" or "the video" |
 | It is our reconstruction | "He probably…", "The easiest way leads…" |
 | Nobody knows | "Nobody knows…" |
 
