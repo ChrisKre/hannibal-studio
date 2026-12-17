@@ -9,7 +9,8 @@
   "question": "Wie schlägt man ein Heer, das hungrig durch einen Winterfluss watet?",
   "events": [
     "trebia-battle",
-    "elephants-die-in-winter"
+    "elephants-die-in-winter",
+    "hannibal-in-disguise"
   ],
   "threads": [
     "elephants",
@@ -32,6 +33,7 @@
   "seen": {
     "outline": [
       "elephants-die-after-trebia",
+      "hannibal-disguises",
       "trebia-mid-winter",
       "trebia-rout"
     ]
