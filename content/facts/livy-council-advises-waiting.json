@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says everyone else in Flaminius' council advised waiting for his colleague, so that the two armies could act together, and meanwhile checking the enemy's plundering with cavalry and light troops; Flaminius rushed out of the council in anger and gave the signal both to march and to fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-3",
+      "words": "ceteris omnibus in consilio salutaria magis quam speciosa suadentibus"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "collegam exspectandum, ut coniunctis exercitibus communi animo consilioque rem gererent"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "equitatu auxiliisque levium armorum"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "iratus se ex consilio proripuit signumque simul itineris pugnaeque cum dedisset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Every officer said wait; the consul marched",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ba1fe1a6c46b8026e942bfe46a1fa5db628464579ae416059b4a718dc3f689b9"
+  }
+}

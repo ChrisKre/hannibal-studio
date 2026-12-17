@@ -1,8 +1,8 @@
 {
   "event": "trasimene-battle",
-  "hash": "1d490f62763bca0a16e7514e5c6fcae228820697436c10cda5fe312f67f71f11",
+  "hash": "e4811132c85b194913b89e34d5bf2226911dfeafa8362c0f5b752af63a660229",
   "verdict": "supported",
-  "reason": "Shuckburgh 3.82 puts the march by 'the Thrasymene lake', and 3.84 has the fight in the defile 'between the lake and the cliff'. Nothing in the passages contradicts the guessed April-June 217.",
+  "reason": "The lake is stated: Polybius 3.82 has Hannibal with the Thrasymene lake on his right, and 3.84 has the fighting by and in the lake. The guessed span of April to June 217 is not contradicted by any passage.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-17"
 }

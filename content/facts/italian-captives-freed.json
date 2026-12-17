@@ -1,0 +1,37 @@
+{
+  "claim": "Polybius and Livy say Hannibal let the captured allies (Livy: those of the Latin name) go home without ransom and kept the Romans (Livy: in chains); Polybius has him say he had come to fight not the Italians but Rome, for the Italians' freedom (Shuckburgh: in behalf of Italians); Livy adds that he had his own dead buried and searched carefully for Flaminius' body to bury it, but did not find it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "he distributed all the prisoners who were Romans among the companies of his army to be held in safe keeping"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "allowed all the allies to depart without ransom to their own country"
+    },
+    {
+      "source": "polybius-greek-3-85",
+      "words": "πάρεστι πολεμήσων οὐκ Ἰταλιώταις, ἀλλὰ Ῥωμαίοις ὑπὲρ τῆς Ἰταλιωτῶν ἐλευθερίας"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "he was not come to fight against Italians, but in behalf of Italians against Rome"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "captivorum qui Latini nominis essent sine pretio dimissis, Romanis in vincula datis"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "corpora suorum cum sepeliri iussisset, Flamini quoque corpus funeris causa magna cum cura inquisitum non invenit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Romans in chains, allies sent home free: Hannibal's offer to Italy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "d62577c033ea57446be179ccdb5577d5ec71d424134e8fcad19b26176c1b2825"
+  }
+}

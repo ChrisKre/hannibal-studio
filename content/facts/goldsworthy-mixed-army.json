@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy argues that the victory at Cannae came only from Hannibal's tactical skill, which turned the many peoples of his army against a uniform Roman one: the Numidians kept the Latin horse busy, the heavier cavalry beat the Roman horse, and the lightly armoured Gauls and Spaniards fought hard in the centre before giving way, drawing the Romans on until their flanks were open to the Libyan foot held back in reserve",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p214"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: Hannibal won with an army of many peoples, each used for what it did best",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e67a38ccedcc049f030e9b6f7ee716ad4a9e9ec64483b883e9dcedfcf1d07da4"
+  }
+}

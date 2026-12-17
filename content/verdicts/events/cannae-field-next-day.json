@@ -1,8 +1,8 @@
 {
   "event": "cannae-field-next-day",
-  "hash": "279b367f57b3a9a6808828b43d8b21d60b1812a8b9b5d6a741b6e9e7c1168f18",
+  "hash": "9ae53e8c13f4e21af2ca434c4b58ed98269ab1ce740ec88915b5b59faf6e7606",
   "verdict": "supported",
-  "reason": "The time of day 'dawn' is stated in Livy 22.51 [5]: 'postero die, ubi primum inluxit'. The Carthaginians gathering spoils among the Roman dead is in [5-9], and the guessed year is not contradicted.",
+  "reason": "Livy 22.51 [5] gives the time of day: 'postero die, ubi primum inluxit' the victors went to gather spoils and view the slaughter. The guessed year 216 is not contradicted, and Goldsworthy p214 puts the next day in August.",
   "by": "fact-verifier",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }

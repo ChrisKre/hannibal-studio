@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the Romans fought not in the ordered line of hastati, principes and triarii but in bands that chance threw together, and that the fighting was so intent that no one in it felt an earthquake which threw down large parts of many towns of Italy, turned swift rivers from their courses, carried the sea into rivers and brought down mountains",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-5",
+      "words": "non illa ordinata per principes hastatosque ac triarios"
+    },
+    {
+      "source": "livy-latin-22-5",
+      "words": "fors conglobabat"
+    },
+    {
+      "source": "livy-latin-22-5",
+      "words": "eum motum terrae qui multarum urbium Italiae magnas partes prostravit avertitque cursu rapidos amnes, mare fluminibus invexit, montes lapsu ingenti proruit, nemo pugnantium senserit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "An earthquake shook Italy during the battle, Livy says, and no one fighting felt it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7d3597fd1a40a23c043e729870b93888cb0e7b543be10124c5e8772a3945711f"
+  }
+}

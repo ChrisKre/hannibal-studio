@@ -1,0 +1,20 @@
+{
+  "title": "Flaminius marches from Arretium against his council's advice",
+  "facts": [
+    "livy-council-advises-waiting",
+    "livy-flaminius-omens"
+  ],
+  "who": [
+    "flaminius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "trasimene-battle"
+  ]
+}

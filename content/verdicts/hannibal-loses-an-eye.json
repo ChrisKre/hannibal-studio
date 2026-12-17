@@ -1,8 +1,8 @@
 {
   "fact": "hannibal-loses-an-eye",
-  "hash": "7341d4905b4b9ad66bd4d72ded95989834920e0e78c17077ff7ca35fd4daad0b",
+  "hash": "5fb34aa625e662efb643661e9378fbe01ed1883abde1d95be0b384cf1479fadd",
   "verdict": "supported",
-  "reason": "Polybius 3.79 says Hannibal crossed 'riding on the only elephant left alive' and suffered ophthalmia 'by which he eventually lost the sight of one eye', because there was no time to apply 'any treatment'.",
+  "reason": "Polybius 3.79 says he rode 'the only elephant left alive' and lost the sight of one eye from ophthalmia because there was no time to treat it. Livy 22.2 [10]-[11] has 'elephanto qui unus superfuerat', 'aeger oculis' and 'quia medendi nec locus nec tempus erat, altero oculo capitur'.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-17"
 }

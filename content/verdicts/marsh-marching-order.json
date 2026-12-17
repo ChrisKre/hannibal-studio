@@ -1,0 +1,8 @@
+{
+  "fact": "marsh-marching-order",
+  "hash": "a1efe4a10c5645892dc7f73f332856f4fb108f9880efb0a69ede172a1fd5824a",
+  "verdict": "supported",
+  "reason": "Polybius 3.79 [1]-[6] gives Libyans, Iberians and the best troops in front with the baggage mixed in, then the Celts, then the cavalry, and Mago at the rear against the Celts. He says the front marched through untrodden marsh with moderate hardship while the Celts struggled in the trodden morass. Livy 22.2 [3]-[4] gives the same order, with 'ipsorum impedimentis' and Mago 'cum expeditis Numidis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

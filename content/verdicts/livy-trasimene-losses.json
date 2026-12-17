@@ -1,0 +1,8 @@
+{
+  "fact": "livy-trasimene-losses",
+  "hash": "4a131c9def02b2364c496ceaa617db09d0700490a197a027a6369653e792315a",
+  "verdict": "supported",
+  "reason": "Livy 22.7 [2]-[4] gives fifteen thousand Romans killed and ten thousand scattered who headed for the city, and 'duo milia quingenti hostium', with many dying later of wounds. Others report 'multiplex caedes', and Livy follows Fabius, a contemporary. Spillan [3] prints one thousand five hundred.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy says the Carthaginians then buried their own dead and are said to have given Paullus a proper burial too, while the other Romans were left where they had fallen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p214"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy: Paullus is said to have been buried by his enemies; the rest of the Romans lay where they fell",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7337d1ec49851c3ad800ed5a6f764ad9b089f50b2a57fac9185596a199db52b5"
+  }
+}

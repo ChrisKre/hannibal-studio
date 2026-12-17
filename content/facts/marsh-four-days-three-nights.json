@@ -1,0 +1,41 @@
+{
+  "claim": "Polybius and Livy both say the march through the water lasted four days and three nights without sleep, and that the men rested on piled baggage and on the bodies of the pack animals that had fallen, to keep above the water; Polybius adds that many horses lost their hoofs",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "a continuous march of four days and three nights through a route which was under water"
+    },
+    {
+      "source": "polybius-greek-3-79",
+      "words": "τέτταρας καὶ τρεῖς νύκτας συνεχῶς διʼ ὕδατος ποιούμενοι τὴν πορείαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "they sat upon their dead bodies, and piling up baggage upon them so as to stand out above the water"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "a considerable number of the horses lost their hoofs"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "vigiliae conficiebant per quadriduum iam et tres noctes toleratae"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "cumulatis in aqua sarcinis insuper incumbebant"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "iumentorum itinere toto prostratorum passim acervi"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Four days and three nights in the water, sleeping on dead mules",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "aee8314a75560032517e69217fa6e2aa7237c0f4738ca38e8641256948a7c11f"
+  }
+}

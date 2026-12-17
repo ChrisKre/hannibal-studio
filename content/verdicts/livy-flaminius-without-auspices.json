@@ -1,0 +1,8 @@
+{
+  "fact": "livy-flaminius-without-auspices",
+  "hash": "0793679ba1a6d3f871d273f7d2e2f2e1c69976fc249a62f4b15ec4143520cbed",
+  "verdict": "supported",
+  "reason": "Livy 22.1 [4]-[7] says Servilius took office on the Ides of March and the anger against Flaminius flared up again: 'duos se consules creasse, unum habere'. He says auspices are carried from home after the Latin festival, the sacrifice on the mount and the vows on the Capitol, and cannot be taken new on foreign soil.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

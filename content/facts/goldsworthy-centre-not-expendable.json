@@ -1,0 +1,16 @@
+{
+  "claim": "Goldsworthy thinks it is probably wrong to assume Hannibal exposed the Gauls and Spaniards in the centre because they mattered less to him than his African infantry; in his reading only the Libyans had the training to wait in reserve and then manoeuvre to close the trap",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p214"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Goldsworthy doubts the Gauls were simply sacrificed: the Libyans were the only ones trained to wait",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "746e8c8f1e824989b816cbce6c8472360f1436e28da655db469e8e3a01c3b9b8"
+  }
+}

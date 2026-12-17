@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says that as Flaminius ordered the standards pulled up, his horse suddenly fell and threw him over its head, and word came that a standard could not be pulled out of the ground though the standard-bearer strained with all his strength; Flaminius told the messenger to have it dug up if their hands were numb with fear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-3",
+      "words": "equus repente corruit consulemque lapsum super caput effudit"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "signum omni vi moliente signifero convelli nequire"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "nuntia effodiant signum, si ad convellendum manus prae metu obtorpuerunt"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Two bad omens before Trasimene, and a consul who mocked them, in Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c6fb4b271f206e9cea50bf1e908eb551c3573ad8e6edfdc876b1efaeb9e8a7a4"
+  }
+}

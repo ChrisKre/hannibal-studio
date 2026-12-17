@@ -1,0 +1,35 @@
+{
+  "claim": "Livy's Latin says fifteen thousand Romans were killed in the battle, ten thousand scattered through Etruria and made their way back to Rome, and two thousand five hundred of the enemy fell in the battle, with many on both sides dying of wounds later; Spillan's translation gives one thousand five hundred for the enemy. Livy says other writers report far greater losses on both sides and that he follows above all Fabius, who lived at the time of this war",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-7",
+      "words": "quindecim milia Romanorum in acie caesa; decem milia sparsa fuga per omnem Etruriam diversis itineribus urbem petiere"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "duo milia quingenti hostium in acie, multi postea ex volneribus periere"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "multiplex caedes utrimque facta traditur ab aliis"
+    },
+    {
+      "source": "livy-latin-22-7",
+      "words": "Fabium aequalem temporibus huiusce belli potissimum auctorem habui"
+    },
+    {
+      "source": "livy-spillan-22-7",
+      "words": "One thousand five hundred of the enemy perished in the battle"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Spillan's translation prints 1,500 enemy dead where Livy's Latin has 2,500",
+  "status": "compared",
+  "disputed_by": [
+    "trasimene-hannibal-losses"
+  ],
+  "compared": {
+    "hash": "e2f4f6359f586b71b9bb7da631bee979e1dc0a9662574f81eeb7b18f0fa597bc"
+  }
+}

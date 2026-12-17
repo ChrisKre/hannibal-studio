@@ -1,0 +1,45 @@
+{
+  "claim": "Polybius says that in his winter quarters, fearing the Celts might plot against his life, Hannibal had wigs made that looked like men of various ages and changed them, with clothes to match, so that even his intimates hardly knew him; Livy says the Gallic chiefs often plotted against him and he guarded himself by changing now his clothes, now his head-covering (Latin tegumenta capitis; Spillan: the fashion of his hair), and that this fear made him leave his winter quarters sooner",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "the Celts might lay plots against his life"
+    },
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "he caused a number of wigs to be made for him, suited in appearance to men of various ages"
+    },
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "changing at the same time his clothes also to harmonise with the particular wig which he wore"
+    },
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "not only for those who met him suddenly, but even for his intimates"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "petitusque saepe principum insidiis"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "mutando nunc vestem nunc tegumenta capitis"
+    },
+    {
+      "source": "livy-spillan-22-1",
+      "words": "changing sometimes his dress, at other times the fashion of his hair"
+    },
+    {
+      "source": "livy-latin-22-1",
+      "words": "hic quoque ei timor causa fuit maturius movendi ex hibernis"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A general in disguise among his own allies: wigs in Polybius, a change of head-covering in Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8ef976ad80b9cc7977e2adb4fde92c31a28f6210b7d85385a5b8e7b5127fb1e0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "flaminius-marches-from-arretium",
+  "hash": "e420d21298e7a2ff4cf17787d71846407df129e94f5953b1690d49e483e3ada5",
+  "verdict": "supported",
+  "reason": "Livy 22.3 [7]-[10] has Flaminius at Arretium march against the council's advice. The guessed year 217 is marked as a guess, and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

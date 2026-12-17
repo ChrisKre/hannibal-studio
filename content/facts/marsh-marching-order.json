@@ -1,0 +1,45 @@
+{
+  "claim": "Polybius and Livy give the same order of march through the marshes: the Libyans (Livy: Africans) and Iberians (Spaniards), the best of the army, in front with their own baggage, the Celts (Gauls) next, the cavalry behind, and Mago at the rear to keep the Celts from falling out (Livy: with the light Numidians); Polybius says the front troops crossed the marsh while it was still untrodden and suffered moderately, while the Celts behind them struggled in the trodden morass",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "He placed the Libyans and Iberians and all his best soldiers in the van, and the baggage within their lines"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "Behind this vanguard he placed the Celts, and in the rear of all the cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "He entrusted the command of the rear-guard to his brother Mago"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "when they marched through them the marshes were fresh and untrodden, accomplished their march with a moderate amount of distress"
+    },
+    {
+      "source": "polybius-shuckburgh-3-79",
+      "words": "the Celts advanced with great difficulty, because the marshes were now disturbed and trodden into a deep morass"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "Hispanos et Afros et omne veterani robur exercitus admixtis ipsorum impedimentis"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "primos ire iussit, sequi Gallos, ut id agminis medium esset, novissimos ire equites"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "Magonem inde cum expeditis Numidis cogere agmen, maxime Gallos"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The best troops went first, while the ground was still firm; the Celts came after, in mud the others had churned",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9a556f1e90a4501a2b5e5d936166576ce671d1d1245871f43030a2d7379b82db"
+  }
+}

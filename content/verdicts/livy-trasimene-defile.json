@@ -1,0 +1,8 @@
+{
+  "fact": "livy-trasimene-defile",
+  "hash": "539a8db6b2284d37a419ad38173aa69758cbbea75c5fc4eef3ebe99161294250",
+  "verdict": "supported",
+  "reason": "Livy 22.4 [2] describes the place where the Cortona mountains come closest to Trasimene: 'via tantum interest perangusta', then 'paulo latior patescit campus', then 'colles insurgunt'.",
+  "by": "fact-verifier",
+  "date": "2026-12-17"
+}

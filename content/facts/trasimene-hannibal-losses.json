@@ -14,7 +14,9 @@
   "when": "217 BC",
   "hook": "Fifteen hundred dead on Hannibal's side, most of them Celts",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-trasimene-losses"
+  ],
   "compared": {
     "hash": "100bbbc7c1caed88a061586e567571bd8ab09ffb6c04b8968f3e7e88e1b99935"
   }

@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Hannibal learned that the other roads into Etruria were long and well known to the enemy, while the road through the marshes was short and would bring him upon Flaminius by surprise; Livy says that, hearing Flaminius had reached Arretium, he took the nearer road through marshes where the river Arno had flooded more than usual, although a longer but easier road was shown him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "the other roads leading into Etruria were long and well known to the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-78",
+      "words": "the one which led through the marshes was short, and would bring them upon Flaminius as a surprise"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "quia iam Flaminium consulem Arretium pervenisse fama erat"
+    },
+    {
+      "source": "livy-latin-22-2",
+      "words": "cum aliud longius ceterum commodius ostenderetur iter, propiorem viam per paludes petit, qua fluvius Arnus per eos dies solito magis inundaverat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The short way was the wet way",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fc9f238aedb69dcdb287c2455d904fe0b653daf54f6fa0c50e93ae2b14735ac0"
+  }
+}

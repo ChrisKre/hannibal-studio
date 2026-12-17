@@ -1,0 +1,41 @@
+{
+  "claim": "Livy says that once out of the marshes Hannibal camped on dry ground and learned from scouts that the Roman army was round the walls of Arretium; judging the consul rash and without respect for the laws, the Senate or even the gods, he set out to provoke him, left him on his left, and plundered the middle of Etruria, showing the consul from afar the greatest ruin he could by slaughter and fire; then he laid waste the land between Cortona and Lake Trasimene",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-3",
+      "words": "cum tandem de paludibus emersisset, ubi primum in sicco potuit, castra locat"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "exercitum Romanum circa Arreti moenia esse"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "consul ferox ab consulatu priore et non modo legum aut patrum maiestatis sed ne deorum quidem satis metuens"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "agitare eum atque inritare Poenus parat"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "laeva relicto hoste"
+    },
+    {
+      "source": "livy-latin-22-3",
+      "words": "medio Etruriae agro praedatum profectus quantam maximam vastitatem potest caedibus incendiisque consuli procul ostendit"
+    },
+    {
+      "source": "livy-latin-22-4",
+      "words": "inter Cortonam urbem Trasumennumque lacum omni clade belli pervastat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal reads his opponent first, then burns the country in front of him",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "43dffc9a446815ae68b9ee7092d5ac9826dbbcc38ebaa2bc5c7766946f3d4446"
+  }
+}

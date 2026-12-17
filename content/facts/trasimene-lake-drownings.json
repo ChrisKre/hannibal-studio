@@ -1,0 +1,37 @@
+{
+  "claim": "Polybius and Livy say many Romans were driven into the lake: some tried to swim and drowned, many waded in as far as they could and stood with only their heads (Livy: heads and shoulders) above water, and the enemy cavalry rode into the water after them and killed them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "some in their frantic terror endeavoured to swim with their armour on, and presently sank and were drowned"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "wading as far as they could into the lake, remained there with their heads above water"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "when the cavalry rode in after them"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "per prima vada paludis in aquam progressi, quoad capitibus umerisque exstare possunt sese immergunt"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "nando etiam capessere fugam"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "ab ingressis aquam hostium equitibus passim trucidabantur"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Trapped between swords and water, men waded into the lake up to their chins",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "10ef5e1d57603be88841e2dc5a03f0931a6a2264203ebe954b0034aac10854c0"
+  }
+}

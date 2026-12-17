@@ -576,6 +576,23 @@
         "polybius-atilius-killed"
       ],
       "note": "Endnotes 20-23 (p382): Polybius 3.116.9-117.12, Livy 22.49.1-18 (Lazenby 1978 pp.84-5, Hanson, Sabin); Middlebrook on the Somme; Livy 22.51.5-9; Polybius 3.117.4-5. Rival: goldsworthy-livy-dead-more-plausible against cannae-dead-polybius; livy-varro-fifty-or-seventy against cannae-dead-polybius (Livy's Latin 50 horse, Polybius 70). Spillan's Livy 22.49 differs from the Latin: 'seventy' horse (Latin 50), 21 tribunes (29), 300 horse captured (1,500), 'Cneius Servilius' for Cn. Corneli. Not written: the Somme comparison; Goldsworthy's 11.5 per cent loss share; his analysis on the use of each part of the army and the role of luck (continues on p214, read next)."
+    },
+    "p214": {
+      "date": "2026-12-17",
+      "hash": "2b2563c2bc52b00c4a3ec6bd559abf36d71870114b920e3667bd6f32692723eb",
+      "facts": [
+        "goldsworthy-mixed-army",
+        "goldsworthy-centre-not-expendable",
+        "goldsworthy-plan-could-fail",
+        "goldsworthy-camps-surrender",
+        "goldsworthy-paullus-buried"
+      ],
+      "covered": [
+        "livy-field-the-next-day",
+        "polybius-cavalry-lesson",
+        "livy-varro-fifty-or-seventy"
+      ],
+      "note": "Endnotes 22-23 (p382): Livy 22.51.5-9 (covered by livy-field-the-next-day), Polybius 3.117.4-5 (covered by polybius-cavalry-lesson). Goldsworthy's own analysis of Cannae written as his reading (three facts). The aftermath section starts here (3 August, burial of Paullus 'said'); Varro's seventy horsemen to Venusia runs onto p215 and is covered by livy-varro-fifty-or-seventy; its endnote 24 (Livy 22.52.4, 7, 53.1-54.6) is read with p215. Queue range p190-p214 now complete."
     }
   }
 }

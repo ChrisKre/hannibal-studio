@@ -1,0 +1,47 @@
+{
+  "claim": "Polybius says the road led into a low valley with long lines of high hills on both sides, closed in front by a steep hill and behind by the lake, with only a very narrow defile between the lake and the foot of the cliff; Hannibal camped on the hill in front with the Iberians and Libyans, sent the Balearic slingers and light troops round to lie under the hills on the right of the valley, and the Celts and the cavalry under the hills on the left, stretching as far as the entrance of the defile",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "a low valley enclosed on both sides by long lines of lofty hills"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "that in front was blocked by an abrupt and inaccessible hill, and that on the rear by the lake"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "only a very narrow defile leading into this valley"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "posted himself with the Spanish and Libyan troops on the hill immediately in front of him as he marched, and pitched a camp on it"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "sent his Balearic slingers and light-armed troops by a détour"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "under the cover of the hills to the right of the valley"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "placed the Gauls and cavalry under the cover of hills to the left"
+    },
+    {
+      "source": "polybius-shuckburgh-3-83",
+      "words": "so far as to cover the entrance of the defile running between the cliff and lake into the valley"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Polybius the Celts wait with the cavalry at the entrance, to close the valley behind the Romans",
+  "status": "compared",
+  "disputed_by": [
+    "livy-trasimene-dispositions"
+  ],
+  "compared": {
+    "hash": "14fac855813aa8492d93a37b4a44d3a99e21ce235022d51dcc8fc0a047ca6abf"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "claim": "Polybius says perhaps six thousand Romans in the valley beat the enemy in front of them but, unable to see in the mist, pushed on to the higher ground; when the mist broke and they saw the defeat, they made for an Etrurian village, where Maharbal, sent with the Iberians and light troops, surrounded them, and they surrendered on condition their lives were spared; Hannibal then told all the prisoners, more than fifteen thousand, that Maharbal had had no authority to grant such terms without him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "A number of men, however, amounting perhaps to six thousand, who were in the valley, defeated the enemy immediately in front of them"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "made for a certain Etrurian village"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "Maharbal was sent by Hannibal with the Iberians and light-armed troops to besiege the village"
+    },
+    {
+      "source": "polybius-shuckburgh-3-84",
+      "words": "surrendered on condition of their lives being spared"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "to the number of more than fifteen thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-3-85",
+      "words": "Maharbal had no authority to grant them their lives without consulting him"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Polybius the six thousand surrender to Maharbal's Iberians and light troops, and Hannibal disowns the terms",
+  "status": "compared",
+  "disputed_by": [
+    "livy-six-thousand-surrender"
+  ],
+  "compared": {
+    "hash": "49ecfd175bda5c439a3cf70c3f3b511f769186d81f73d27cec9e88b3d6b8e12d"
+  }
+}

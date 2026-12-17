@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says the battle lasted about three hours, fiercest round the consul, until an Insubrian horseman named Ducarius, knowing Flaminius by his face as the man who had cut down the Insubres' legions and laid waste their land, rode through the press, killed the consul's armour-bearer and ran Flaminius through with his lance; the triarii held him off with their shields when he tried to strip the body",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-6",
+      "words": "tres ferme horas pugnatum est"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "circa consulem tamen acrior infestiorque pugna"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "Insuber eques—Ducario nomen erat—facie quoque noscitans consulem"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "qui legiones nostras cecidit agrosque et urbem est depopulatus"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "obtruncatoque prius armigero"
+    },
+    {
+      "source": "livy-latin-22-6",
+      "words": "consulem lancea transfixit; spoliare cupientem triarii obiectis scutis arcuere"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The consul's killer has a name in Livy: Ducarius, an Insubrian with a score to settle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "754517b12c53bd884f916bfe76bfa2735fac42927ea9e8a6df3f9436996ec219"
+  }
+}
