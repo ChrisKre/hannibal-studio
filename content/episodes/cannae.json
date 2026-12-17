@@ -52,14 +52,17 @@
       "goldsworthy-angled-south-west",
       "goldsworthy-cannae-2-august",
       "goldsworthy-catastrophe-false",
+      "goldsworthy-centre-not-expendable",
       "goldsworthy-crowded-field",
       "goldsworthy-false-deserters-untrue",
       "goldsworthy-gauls-held-long",
       "goldsworthy-hours-of-killing",
       "goldsworthy-libyans-hidden",
       "goldsworthy-livy-dead-more-plausible",
+      "goldsworthy-mixed-army",
       "goldsworthy-native-dress-doubted",
       "goldsworthy-paullus-agreed",
+      "goldsworthy-plan-could-fail",
       "goldsworthy-red-vexillum",
       "goldsworthy-right-bank",
       "goldsworthy-roman-cavalry-216",
@@ -96,6 +99,6 @@
     ]
   },
   "gaps": [
-    "The Romans in the two camps and in the village after the battle (Livy 22.50-52): no fact from Livy yet tells what became of them; only livy-fugitives-to-the-camps and Goldsworthy's count of about 17,000 who surrendered in the camps by the next day (goldsworthy-livy-dead-more-plausible) touch it"
+    "The Romans in the two camps and in the village after the battle (Livy 22.50-52): no fact from Livy yet tells what became of them; only livy-fugitives-to-the-camps, Goldsworthy's count of about 17,000 who surrendered in the camps by the next day (goldsworthy-livy-dead-more-plausible) and his note that the survivors in the camps surrendered with little resistance on 3 August (goldsworthy-camps-surrender, told in nach-cannae) touch it"
   ]
 }
