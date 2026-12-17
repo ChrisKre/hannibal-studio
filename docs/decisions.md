@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 17 December 2026: a beat sheet before the script, and four yeses per episode
+
+An outside review of the episode 4 script (owner, 17 Dec, thread "Apply feedback on script and agent harness") found that it reads as a sorted card index: every sentence has its passage, but the parts follow each other as a protocol. The owner followed the recommendation below, and asked that the whole workflow become easy to follow, because he had lost track of where he approves and of the files in `content/`.
+
+| Decision | Why |
+|---|---|
+| **A beat sheet is written and approved before the script** (`content/beatsheets/EPISODE.json`, [format](content.md#beat-sheets-contentbeatsheetsepisodejson)): the episode's shape, its clock, what the viewer knows before the characters, and per part a chain of links joined by "but" and "therefore", each naming its facts, with the hook the part ends on. It holds no spoken sentence | What is true and how it is told were decided in the same step, by a writer looking at facts. Nobody decided the order in which the viewer learns things |
+| **A dramaturg writes it** ([role draft](design/roles/dramaturg.md)), a craft of its own beside the showrunner (the series) and the screenwriter (the sentences). The screenwriter turns the approved sheet into German and does not replan it | The showrunner keeps thirty episodes together and writes no beats; the screenwriter cannot plan and write at once without the plan giving way |
+| **The beat sheet is written in German; roles, facts, the outline and the docs stay English** (owner, 17 Dec) | He judges the turns and hooks as they will sound. A role is an instruction, and the agents write German from English instructions |
+| **One shape per episode** (`archetype`), never the same twice in a row | The owner's rule of 8 Dec: every episode is its own story, no template |
+| **The evidence rules stand, and the outside rewrite is not used.** Of its twelve lines, seven say more than the facts ("drei Tagesmärsche weiter südlich" is wrong: the crossing is about four days' march from the sea; "kein Zurück mehr", "ein Massaker", "lautlos" and Hannibal's thoughts have no passage; Goldsworthy's reading is told as fact). A disputed fact is still said to be disputed; what goes is the dull way of saying it: no sentence about "the sources" or "the video" | The channel's promise is that every sentence can be traced. Excitement comes from order, cause and rhythm |
+| **The review's five "laws" become questions of a drama check** ([draft](design/roles/drama-check.md), [#283](https://github.com/ChrisKre/hannibal-studio/issues/283)), not laws: a report by a reader that did not write the script, never a gate | A cliffhanger after every block and two arcs in every episode would be a new formula |
+| **Four yeses per episode: Story, Storyboard, Film, Release** ([workflow](workflow.md)). The episode's question, its series plan and its beat sheet are one yes, the Story. The script needs no yes of its own before the release check. A yes is always the merge of one pull request labelled `owner-review` whose title starts with "Yes:"; a comment is never a yes. `npm run status` lists what waits | The owner had lost track. Three approvals before a word was written, in three places, told him less than one |
+| **`docs/workflow.md` is the one page for the way from a book to a film, and `content/README.md` the map of the files** | The steps were spread over five pages written at different times |
+| **Pilot: the Rhône half of episode 4.** Beat sheet version 1 is in this pull request; after the owner's yes the script is rewritten from it, fact-checked, and compared with the outside rewrite | A role becomes a skill only after its work was done once by hand ([plan](plan.md)) |
+
 ## 16 December 2026: the intro sting
 
 | Decision | Why |

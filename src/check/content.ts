@@ -28,6 +28,7 @@ import { beatTimes } from "../scene/model.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
+import { checkBeatSheets } from "./beatsheet.ts";
 import { checkQueue, checkReading, type Reading, readQueue } from "./reading.ts";
 
 export type Level = "error" | "warning";
@@ -630,6 +631,8 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^content\/(events|episodes)\//.test(w) || w === "content/production.json")) out.push(...checkProposals(p));
   // The series plan (#234): what it names exists, introductions, setups and payoffs, minutes, firm episodes without a plan.
   if (!wanted || wanted.some((w) => /^content\/(series|facts|entities|events|episodes|scripts)\//.test(w) || w === "content/production.json")) out.push(...checkSeriesPlan(p));
+  // Beat sheets (17 Dec 2026): how each episode is told, link by link on its facts, before its script is written.
+  if (!wanted || wanted.some((w) => /^content\/(beatsheets|series|facts|episodes|scripts)\//.test(w))) out.push(...checkBeatSheets(p));
   if (!wanted || wanted.includes("content/queue.json")) {
     try {
       const q = readQueue(root);

@@ -35,6 +35,7 @@ import { voice } from "../voice/command.ts";
 import { planText, proposals } from "../check/proposals.ts";
 import { episodeEventFacts, factsWithoutEvent, readUnlinked, staleness, staleText } from "../check/outline.ts";
 import { openSeriesComments, readSeriesPlan, SERIES_PLAN, type SeriesPlan } from "../check/series.ts";
+import { readBeatSheet, sheetState, type BeatSheet } from "../check/beatsheet.ts";
 
 const ROOT = process.env.HANNIBAL_ROOT ? resolve(process.env.HANNIBAL_ROOT) : resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -113,6 +114,27 @@ function status(): number {
       console.log(`\nThe series plan (${SERIES_PLAN}) cannot be read. Run: npm run check`);
     }
     const comments = openSeriesComments(plan);
+    const sheetOf = (id: string): BeatSheet | undefined => {
+      try {
+        return readBeatSheet(p, id);
+      } catch {
+        return undefined;
+      }
+    };
+    // What waits for the owner's yes, from the files alone (docs/workflow.md): the story, the storyboard, the release.
+    const waiting: string[] = [];
+    for (const id of episodes) {
+      const e = p.read<Episode>("episodes", id)!;
+      const n = `Episode ${e.number} (${e.title})`;
+      const sheet = sheetOf(id);
+      const state = sheetState(sheet);
+      if (state === "waiting" || state === "changed") waiting.push(`${n}: the story, beat sheet version ${sheet!.version} (content/beatsheets/${id}.json)`);
+      const brief = typeof e.brief === "string" ? p.read<{ version?: number; approved?: { version: number } | null }>("briefs", e.brief) : undefined;
+      if (brief && brief.approved?.version !== brief.version) waiting.push(`${n}: the storyboard, version ${brief.version ?? "?"} (Episode pages, Storyboard tab)`);
+      const { next, needs } = episodeNeeds(p, e);
+      if ((next === "locked" || next === "published") && !needs.length) waiting.push(`${n}: ${next === "locked" ? "the release check, then locked" : "the release"}`);
+    }
+    console.log(`\nWaiting for your yes (docs/workflow.md):\n${waiting.length ? waiting.map((w) => `  ${w}`).join("\n") : "  nothing"}`);
     console.log(`\nEpisodes:`);
     for (const id of episodes.sort((a, b) => (p.read<Episode>("episodes", a)!.number ?? 0) - (p.read<Episode>("episodes", b)!.number ?? 0))) {
       const e = p.read<Episode>("episodes", id)!;
@@ -121,6 +143,9 @@ function status(): number {
       console.log(`  ${String(e.number).padStart(2)} ${id} (${e.title}): ${e.status}${what}`);
       const open = comments.get(id) ?? 0;
       console.log(`       series plan: ${plan?.episodes?.[id]?.blocks?.length ? "yes" : "none"}${open ? `; ${open} series comment${open === 1 ? "" : "s"} of the owner open` : ""}`);
+      const sheet = sheetOf(id);
+      const state = sheetState(sheet);
+      if (sheet) console.log(`       beat sheet: version ${sheet.version}, ${state === "approved" ? "approved" : state === "changed" ? `changed since you approved version ${sheet.approved!.version}` : "waits for the owner's yes"}`);
       for (const st of staleness(p, e)) console.log(`       stale: ${staleText(st)}`);
     }
   }

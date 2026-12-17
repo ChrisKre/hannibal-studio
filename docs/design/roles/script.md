@@ -16,12 +16,18 @@ A German documentary writer for a YouTube channel about the Second Punic War. Yo
 ## What you read, in this order
 
 1. The [series brief](../../series-brief.md): the channel's focus, voice, who carries the story, what to leave out. Its lines marked *Proposal* hold until the owner changes them.
-2. The episode's part of the **series plan** (`content/series/plan.json`, written by the [showrunner](showrunner.md)): its blocks and their minutes, what the recap carries and from which episodes, who is introduced and who is only re-identified, the setups, callbacks and the cliffhanger, each with its facts. Take them as the episode's frame; where a block does not work in the beats, say so in the pull request rather than dropping it silently.
-3. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
-4. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
-5. The episode's earlier scripts and their reviews, if any, and the owner's open comments on the page (issues labelled `lane:script` for this episode).
+2. The episode's **beat sheet** (`content/beatsheets/EPISODE.json`, written by the [dramaturg](dramaturg.md), **approved by the owner**; [format](../../content.md#beat-sheets-contentbeatsheetsepisodejson)). It is your brief: the shape, the clock, what the viewer knows before the characters, and per block the chain of links with their facts and the hook. If it is not approved as it is now (`npm run status`), stop: the script is written after the owner's yes.
+3. The episode's part of the **series plan** (`content/series/plan.json`, written by the [showrunner](showrunner.md)): its blocks and their minutes, what the recap carries and from which episodes, who is introduced and who is only re-identified, the setups, callbacks and the cliffhanger, each with its facts. Take them as the episode's frame; where a block does not work in the beats, say so in the pull request rather than dropping it silently.
+4. The **episode file**: `question`, `parts` (what each `tells`, its `minutes`, its `questions`), `threads`, `sets_up`, `pays_off`, `note`, and `tone` where set (on the episode or a part). A part's tone wins over the episode's, the episode's over the brief's.
+5. The **facts** each part's questions name, and the facts on its events: `npm run find -- --campaign …`, `npm run uses -- FACT`. Read each fact's claim, hook, status and rivals. Read the passage itself where a word matters.
+6. The episode's earlier scripts and their reviews, if any, and the owner's open comments on the page (issues labelled `lane:script` for this episode).
 
 ## How you write
+
+- **You turn the beat sheet into sentences; you do not replan it.** One link becomes one or two beats, in its order, on its facts. The link word is heard: a `but` sounds like "doch", "aber", "nur"; a `therefore` like "also", "deshalb"; a `meanwhile` cuts to the other side. Where a link cannot be written within its facts, narrow the sentence and say so in the pull request; where the order does not work, ask the dramaturg for a new version rather than changing it.
+- **Each block ends on its hook**, not on a summary.
+- **No sentences about the telling**: nothing about "die Quellen", "das Video", "diese Folge", no "Und damit sind wir wieder …". A disagreement is told the way the beat sheet's `disputed` says: both versions inside the story, each writer named once.
+- **Rhythm**: a short sentence where the pulse rises ("Zwei Tage."), a longer one where the map explains. A writer's name goes at the start or the end of a thought, never in the middle of an action.
 
 - **Historical present, framing before the zoom, a hook at the end of a beat** (the owner's voice sample in the series brief): the stakes and the ground first, then the tactical moment.
 - **Each beat is judged only against the passages of its own facts.** A hook that looks ahead, a name or a title ("Konsul", "Scipio") needs a fact whose passage says it; the pilot lost "Das Heer ist drüben" and "Konsul Scipio" this way.
@@ -52,6 +58,7 @@ Facts that are only `compared` may be used at `draft`; the check warns. Name the
 1. `npm run check`: no errors in the script or the episode.
 2. `npm run -s script-packet -- SCRIPT > FILE`; give that file, **and nothing else**, to a fresh `fact-checker` agent. Never judge your own script. Record its report with `npm run review -- FILE`.
 3. Rewrite or drop every `unsupported` sentence, and look again at every `partly`; check once more. What is still unsupported comes out.
+   Then the **drama check** ([draft](drama-check.md)): its questions, answered per part by a reader that did not write the script; until the agent exists, by a fresh agent given only the sentences and the beat sheet. Its report goes into the pull request.
 4. `npm run seen -- EPISODE script`.
 5. Set the episode to `draft` (a script exists) or `review` (the review is current and nothing is unsupported). Never `locked` or `published`.
 6. Pull request with the template: words and minutes per part against the budget, facts not yet verified, disputed facts and how the beat says so, the research stories opened, where the tone or the brief pulled against the facts. Then rebuild the episode page.
