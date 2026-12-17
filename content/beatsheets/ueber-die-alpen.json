@@ -4,7 +4,10 @@
   "date": "2026-12-17",
   "language": "de",
   "covers": "Die Rhône-Hälfte: die Teile einstieg bis drei-tage-zu-spaet (die Titelkarte hat keinen Block). Die Alpen-Hälfte folgt, sobald der Owner zu dieser Hälfte Ja gesagt hat.",
-  "approved": null,
+  "approved": {
+    "version": 1,
+    "at": "2026-12-17"
+  },
   "archetype": "countdown",
   "why": "Zwei Heere an einem Fluss: Hannibal braucht fünf Nächte, um hinüberzukommen, und an der Mündung ist ein römisches Heer gelandet. Jeder Teil wird gegen diese Uhr erzählt.",
   "stakes": "Erreicht das römische Heer die Übergangsstelle, solange Hannibals Heer geteilt ist oder seine Elefanten noch am diesseitigen Ufer stehen, muss er in Gallien kämpfen, mit den Alpen und dem Winter noch vor sich.",
