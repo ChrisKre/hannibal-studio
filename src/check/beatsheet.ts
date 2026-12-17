@@ -42,6 +42,8 @@ export interface BeatSheet {
   episode: string;
   version: number;
   date?: string;
+  /** The language its words are written in: the episode's, so the owner judges them as they will sound. */
+  language?: string;
   covers?: string;
   /** Set only in a pull request the owner approves: the version he said yes to. */
   approved?: { version: number; at: string } | null;

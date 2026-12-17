@@ -346,7 +346,7 @@ How one episode is told, decided before its script is written (owner, 17 Dec 202
 
 ```json
 {
-  "episode": "ueber-die-alpen", "version": 1, "date": "2026-12-17", "covers": "…",
+  "episode": "ueber-die-alpen", "version": 1, "date": "2026-12-17", "language": "de", "covers": "…",
   "approved": { "version": 1, "at": "2026-12-18" },
   "archetype": "countdown", "why": "…", "stakes": "…",
   "clock": { "what": "…", "facts": ["scipio-lands-at-massalia"] },
@@ -365,6 +365,7 @@ How one episode is told, decided before its script is written (owner, 17 Dec 202
 }
 ```
 
+- **Its words are German** (`"language": "de"`; owner, 17 Dec 2026): `covers`, `why`, `stakes`, every `what`, `place` and `how` are written in the language the episode is told in, so the owner judges the turns and hooks as they will sound. They are still plans, not spoken sentences. Ids, link words and archetypes stay as in the lists.
 - **`archetype`** is the episode's shape: `origin`, `siege`, `political-thriller`, `countdown`, `duel`, `trap`, `fog`, `aftermath` (the list is in `src/check/beatsheet.ts`; a new shape is added there).
 - **`chain`**: how the block is told, link by link. `link` says how each follows from the one before: `start`, `but`, `therefore`, `meanwhile` (the other side, cut in), or `then` (it only comes next). A link names `facts`, or `without_fact`: `guess`, `question` or `transition`.
 - **`viewer_knows`**: what the viewer is shown before the people in the story know it, and the block where that ends.
