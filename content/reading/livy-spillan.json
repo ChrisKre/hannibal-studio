@@ -193,6 +193,102 @@
         "four-thousand-hold-the-pass"
       ],
       "note": "Read with the Latin. Spillan has a pretty strong guard in [3] where the Latin has modicis praesidiis; quoted both. Mancinus is in Livy only (new event mancinus-ambushed)."
+    },
+    "22.16": {
+      "date": "2026-12-21",
+      "hash": "abd9fbdf87355a94c3b0b47dfef174f9a19d6edae9e751673e6827a1da3589be",
+      "facts": [
+        "livy-skirmish-before-callicula",
+        "livy-hasdrubal-drives-oxen"
+      ],
+      "covered": [
+        "oxen-with-torches"
+      ],
+      "note": "Read with the Latin and Polybius 3.93."
+    },
+    "22.17": {
+      "date": "2026-12-21",
+      "hash": "8bca829ace529ce1428fced75a21c31b9946d8aa84d0376183c1a435098a48d7",
+      "facts": [
+        "livy-fire-breathing-cattle"
+      ],
+      "covered": [
+        "guards-leave-the-gorge"
+      ],
+      "note": "Read with the Latin and Polybius 3.94."
+    },
+    "22.18": {
+      "date": "2026-12-21",
+      "hash": "aaec99b053777ce1b42e03f7271939957b83ebeba8a1c0b0528c600fa8a2e5ba",
+      "facts": [
+        "livy-feint-toward-rome",
+        "livy-fabius-warns-minucius"
+      ],
+      "covered": [
+        "fabius-stays-in-camp",
+        "livy-spaniards-lose-few",
+        "livy-geronium-deserted"
+      ],
+      "note": "Read with the Latin."
+    },
+    "22.19": {
+      "date": "2026-12-21",
+      "hash": "4f54003eee9d8a6020d089087dc15ad6f6ff11c5eba875af007484c93a2562dc",
+      "facts": [
+        "ebro-mouth-sea-battle"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 3.95-96 (Polybius names the admiral Hamilcar, Livy Himilco). The watch-towers against pirates ([6]-[7]) not written. ebro-mouth-sea-battle is 'partly' after round 2: Polybius says Hasdrubal was warned in time, so 'surprised' is Livy's alone."
+    },
+    "22.20": {
+      "date": "2026-12-21",
+      "hash": "36e2262eaed9951d04191801e8e63985a90081e3bfe4550be1b9369c8ea49a8f",
+      "facts": [
+        "ebro-mouth-sea-battle"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Not written: the raids on Onusa, New Carthage, Longuntica and Ebusus, the Balearic envoys, over 120 peoples giving hostages, the advance to the pass of Castulo."
+    },
+    "22.21": {
+      "date": "2026-12-21",
+      "hash": "60c962af2247f1f2976d4b20e8d817836ad76f8e1fa284b14fc36ab5622d9db7",
+      "facts": [
+        "livy-celtiberians-beat-hasdrubal"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Spillan leaves out the 1,000 killed of Mandonius' and Indibilis' band ([4], Latin 'mille hominibus occisis'); not written."
+    },
+    "22.22": {
+      "date": "2026-12-21",
+      "hash": "c5a70239bceb18b4bdcc701e8b8f5bd794150f06a20962d1a4b6c05748859304",
+      "facts": [
+        "livy-publius-scipio-thirty-ships",
+        "abilyx-frees-the-hostages"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 3.97-99. Livy thirty ships, Polybius twenty: rival pair."
+    },
+    "22.23": {
+      "date": "2026-12-21",
+      "hash": "878c47e995c1a8d85245bcb8d956577e6bc3b69e3dabd2eaa374d6650f3cef8a",
+      "facts": [
+        "livy-fabius-farm-spared",
+        "livy-fabius-sells-his-farm"
+      ],
+      "covered": [
+        "livy-geronium-deserted"
+      ],
+      "note": "Read with the Latin. Hannibal's foraging two-thirds ([9]-[10]) not written."
+    },
+    "22.24": {
+      "date": "2026-12-21",
+      "hash": "e1f8ee4cb74215cf111a81447492a537cdbeed634894169b07f3998b345fe2bb",
+      "facts": [
+        "livy-minucius-takes-the-hill",
+        "livy-decimius-version"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. The variant with Numerius Decimius is a rival of Livy's main account and of Polybius 3.102 (minucius-attacks-foragers)."
     }
   }
 }

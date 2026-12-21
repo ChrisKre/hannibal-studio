@@ -1,0 +1,23 @@
+{
+  "title": "Fabius sells his farm to ransom prisoners",
+  "facts": [
+    "livy-fabius-sells-his-farm"
+  ],
+  "who": [
+    "fabius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-recalled-to-rome"
+  ],
+  "topics": [
+    "prisoners"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "fabius-ransoms-prisoners",
+  "hash": "e8fd0adf40fb5bdd8b50f7a8a6e0dda47bd33784cf51c7c901b26798e4abe517",
+  "verdict": "supported",
+  "reason": "Livy 22.23.4-8 has Hannibal sparing the farm and Fabius selling it to pay for the prisoners, and nothing contradicts the guessed 217.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

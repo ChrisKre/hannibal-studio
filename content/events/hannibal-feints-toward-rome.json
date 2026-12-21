@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal feints toward Rome, then turns to Geronium",
+  "facts": [
+    "livy-feint-toward-rome"
+  ],
+  "who": [
+    "hannibal",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "oxen-escape"
+  ],
+  "before": [
+    "hannibal-winters-at-geronium"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

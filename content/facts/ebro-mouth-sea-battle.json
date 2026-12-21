@@ -1,0 +1,37 @@
+{
+  "claim": "Gnaeus Scipio, with thirty-five ships carrying picked soldiers, surprised the Carthaginian fleet of forty ships at the mouth of the Ebro; the Carthaginians soon fled and ran their ships ashore, and the Romans towed off twenty-five of them",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-95",
+      "words": "manning thirty-five ships, and taking on board the best men he could get from his land forces"
+    },
+    {
+      "source": "polybius-shuckburgh-3-95",
+      "words": "got a fleet of forty decked vessels to sea"
+    },
+    {
+      "source": "polybius-shuckburgh-3-96",
+      "words": "they ran their ships ashore"
+    },
+    {
+      "source": "polybius-shuckburgh-3-96",
+      "words": "taken twenty-five of the enemy’s ships"
+    },
+    {
+      "source": "livy-spillan-22-19",
+      "words": "he advances to meet him with a fleet of thirty-five ships, having put some chosen soldiers on board"
+    },
+    {
+      "source": "livy-latin-22-20",
+      "words": "ad quinque et viginti naves e quadraginta cepere"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "One short fight wins Rome the sea off Spain; Polybius and Livy agree on thirty-five ships against forty and twenty-five taken",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4ae1e64dcceaa8fc9359305c03b978f2b3cf2ecea7aaf287a1dc43b9be3a2b6e"
+  }
+}

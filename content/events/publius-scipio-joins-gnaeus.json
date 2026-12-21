@@ -1,0 +1,25 @@
+{
+  "title": "Publius Scipio joins his brother in Spain",
+  "facts": [
+    "livy-publius-scipio-thirty-ships",
+    "polybius-publius-scipio-twenty-ships"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ebro-sea-battle"
+  ],
+  "topics": [
+    "spain",
+    "navy"
+  ]
+}

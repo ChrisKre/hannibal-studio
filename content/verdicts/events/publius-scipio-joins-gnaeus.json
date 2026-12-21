@@ -1,0 +1,8 @@
+{
+  "event": "publius-scipio-joins-gnaeus",
+  "hash": "8b3b8d42b7680017ce1699e95a8036093c663465dfe640a7602711414a032e22",
+  "verdict": "supported",
+  "reason": "Livy 22.22.3 and Polybius 3.97.4 have Publius joining his brother in Spain, and nothing contradicts the guessed 217.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says the Romans posted to hold the pass, seeing fires on the mountain tops and above them, thought they were surrounded and left their post for the heights, where they ran into stray oxen and at first stood amazed at what looked like fire-breathing creatures, then, taking it for an ambush, fled and ran into the enemy's light troops; meanwhile Hannibal led his whole army through the pass and camped in the land of Allifae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-17",
+      "words": "concluding that they were surrounded, abandoned their post"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "cum procul cernerent veluti flammas spirantium, [6] miraculo attoniti constiterunt"
+    },
+    {
+      "source": "livy-spillan-22-17",
+      "words": "they fall in also with the light-armed troops of the enemy"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "toto agmine Hannibal transducto per saltum"
+    },
+    {
+      "source": "livy-spillan-22-17",
+      "words": "pitches his camp in the country of Allifae"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "To the guards the oxen look like monsters breathing fire",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3e5950fa9237b74308cb4e0591397240d8026846d505913d70d330943677c6d7"
+  }
+}

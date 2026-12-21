@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says the generals had agreed, as in the First Punic War, that the side receiving more prisoners in an exchange would pay two and a half pounds of silver for each man; Rome received two hundred and forty-seven more, and when the Senate was slow to pay because Fabius had not consulted it, he sent his son Quintus to Rome to sell the land the enemy had spared and paid the public debt from his own purse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-23",
+      "words": "ut quae pars plures reciperet quam daret argenti pondo bina et selibras in militem praestaret"
+    },
+    {
+      "source": "livy-latin-22-23",
+      "words": "ducentis quadraginta septem"
+    },
+    {
+      "source": "livy-spillan-22-23",
+      "words": "because he had not consulted the fathers"
+    },
+    {
+      "source": "livy-latin-22-23",
+      "words": "inviolatum ab hoste agrum misso Romam Quinto filio vendidit fidemque publicam impendio privato exsolvit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius sells the very farm Hannibal spared to ransom Roman prisoners",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f56b09464c3b542f2c5163c8b620cfa49000a847f05cf272a184835089017892"
+  }
+}

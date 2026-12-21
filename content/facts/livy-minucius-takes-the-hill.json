@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says Hannibal moved his camp to a hill about two miles from Geronium and sent Numidians by night to seize a hill overlooking the Roman camp; the next day the Romans drove them off and moved their own camp there, while their cavalry and light troops cut down the scattered foragers far and wide, and Hannibal, too weak to defend his camp in a battle, made war for a while in Fabius' way, by sitting still and delaying",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-24",
+      "words": "duo ferme a Gereonio milia in tumulum hosti conspectum"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "the Numidians having been sent privately in the night, took possession of it"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "dislodge, and transfer their camp thither themselves"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "effected a slaughter and flight of the scattered enemy far and wide"
+    },
+    {
+      "source": "livy-latin-22-24",
+      "words": "iamque artibus Fabi, sedendo et cunctando, bellum gerebat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "With Fabius gone, Hannibal is forced to fight like Fabius",
+  "status": "compared",
+  "disputed_by": [
+    "livy-decimius-version"
+  ],
+  "compared": {
+    "hash": "e42129db06869987ce3bd894b73c628555ee2ec1185220d62babf867bad59702"
+  }
+}

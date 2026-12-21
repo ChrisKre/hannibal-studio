@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the Celtiberians, who had given hostages to the Romans, took up arms at a message from Scipio, invaded the Carthaginian province, stormed three towns and fought Hasdrubal himself twice with great success, killing about fifteen thousand and capturing four thousand with many standards",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-spillan-22-21",
+      "words": "aroused by a message from Scipio, take up arms and invade the province of the Carthaginians with a powerful army"
+    },
+    {
+      "source": "livy-latin-22-21",
+      "words": "tria oppida vi expugnant"
+    },
+    {
+      "source": "livy-latin-22-21",
+      "words": "ad quindecim milia hostium occiderunt, quattuor milia cum multis militaribus signis capiunt"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome's new Spanish allies beat Hasdrubal twice in one summer",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "87b269a9c4bd72ecc130cc1f449aa6a42d3bd19240fbd955d0a8e75151689b3d"
+  }
+}

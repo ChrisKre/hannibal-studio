@@ -1,0 +1,8 @@
+{
+  "event": "fabius-recalled-to-rome",
+  "hash": "c5d4becbda6a5938f4c4ba95789c267d7aa20e317cc1b2f12734726cbe7b0720",
+  "verdict": "supported",
+  "reason": "Livy 22.18.8-10 tells the recall and the warning to Minucius, and nothing contradicts the guessed 217.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

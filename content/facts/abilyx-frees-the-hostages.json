@@ -1,0 +1,37 @@
+{
+  "claim": "An Iberian at Saguntum, Abilyx (Livy: Abelux), until then trusted by the Carthaginians, persuaded the Carthaginian commander Bostar to let him take home the Spanish hostages held there, then went by night to the Romans, arranged a time and place, and handed the boys over to them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-98",
+      "words": "a certain Iberian there named Abilyx"
+    },
+    {
+      "source": "polybius-shuckburgh-3-98",
+      "words": "By these and similar arguments he persuaded Bostar to fall in with his proposals"
+    },
+    {
+      "source": "polybius-shuckburgh-3-99",
+      "words": "At night he made his way to the Roman lines"
+    },
+    {
+      "source": "polybius-shuckburgh-3-99",
+      "words": "handed over all the boys to the Roman officers"
+    },
+    {
+      "source": "livy-spillan-22-22",
+      "words": "a noble Spaniard, named Abelux, hitherto faithful to the Carthaginians"
+    },
+    {
+      "source": "livy-spillan-22-22",
+      "words": "They were brought to the Roman camp"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The children Hannibal kept as pledges of Spain's loyalty are handed to Rome by one clever traitor",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "45bfd75898325b87a026d632b753b0112556ab52e0d8bf3d1d0ab43938c9d23e"
+  }
+}

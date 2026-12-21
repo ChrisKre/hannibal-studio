@@ -1,8 +1,8 @@
 {
   "event": "minucius-strikes-at-geronium",
-  "hash": "8d03d5d0b9ec1bf1a38c23980bb55a28a6cd135856c25135541ac21d7409523a",
+  "hash": "5a7236023899bc5cd4aecdcf29f9f99db77e3b36b11700723cf976269f2c7fe6",
   "verdict": "supported",
-  "reason": "Polybius 3.102 sets Minucius' attack on the foragers by Hannibal's lines near Geronium. The guessed 217 BC is not contradicted. The event has no place.",
+  "reason": "Polybius 3.102 and Livy 22.24 [8] have Minucius' cavalry and light troops cutting down Hannibal's scattered foragers near Geronium; the guessed 217 is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-09"
+  "date": "2026-12-21"
 }
