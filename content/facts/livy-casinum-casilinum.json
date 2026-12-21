@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says Hannibal told his guide to lead him into the land of Casinum, having learned that holding that pass would cut the Romans off from helping their allies; but his Punic speech, ill-suited to Latin names, made the guide hear Casilinum for Casinum, so the army went through the lands of Allifae, Caiatia and Cales down into the Stellatian plain; seeing it shut in by mountains and rivers, Hannibal asked where he was, learned the mistake and that Casinum lay far off in another direction, had the guide flogged and crucified to frighten the rest, fortified a camp, and sent Maharbal with the cavalry to plunder the Falernian land",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "ipse imperat duci ut se in agrum Casinatem ducat, edoctus a peritis regionum, si eum saltum occupasset, exitum Romano ad opera ferendam sociis interclusurum"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "sed Punicum abhorrens ab Latinorum nominum pronuntiatione os, Casilinum pro Casino dux ut acciperet fecit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "per Allifanum Caiatinumque et Calenum agrum in campum Stellatem descendit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "ubi cum montibus fluminibusque clausam regionem circumspexisset, vocatum ducem percunctatur ubi terrarum esset"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "tum demum cognitus est error, et Casinum longe inde alia regione esse"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "virgisque caeso duce et ad reliquorum terrorem in crucem sublato, castris communitis, Maharbalem cum equitibus in agrum Falernum praedatum dimisit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A misheard name: Hannibal's accent sends the army to the wrong town",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e051773568015ee31bdca3777bee8496c8c310de2372f92f0fba9f084bfc8d79"
+  }
+}

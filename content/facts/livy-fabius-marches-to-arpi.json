@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Fabius took over the consul's army from the legate Fulvius Flaccus and marched through the Sabine country to Tibur, where the new troops were to gather, then to Praeneste and by cross-roads to the Via Latina, and led on towards the enemy with the roads carefully scouted, meaning to trust himself to fortune nowhere unless forced; on the first day he camped in sight of the enemy not far from Arpi",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "Dictator exercitu consulis accepto a Fulvio Flacco legato per agrum Sabinum Tibur"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "inde Praeneste ac transversis limitibus in viam Latinam est egressus, unde itineribus summa cum cura exploratis ad hostem ducit, nullo loco, nisi quantum necessitas cogeret, fortunae se commissurus"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "quo primum die haud procul Arpis in conspectu hostium posuit castra"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius trusts nothing to luck: every road scouted first",
+  "status": "compared",
+  "disputed_by": [
+    "fabius-camps-near-aecae"
+  ],
+  "compared": {
+    "hash": "e7f3423f8c5e48715f6ca23be87e94b72cf81d7f6812908b16339a6c6a2c8a4a"
+  }
+}

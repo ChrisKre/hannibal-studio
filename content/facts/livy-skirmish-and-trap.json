@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says that next day the Carthaginians filled the road between the two camps; the Romans stood under their rampart on clearly better ground, and Hannibal came up with light troops and cavalry to provoke them, his men charging and falling back while the Roman line held its place; in this slow fight, more as the dictator wished than as Hannibal did, two hundred Romans and eight hundred of the enemy fell. Hannibal now seemed shut in, with the road by Casilinum blocked, while the Romans were supplied from Capua, Samnium and their rich allies behind them and he would have to winter among the rocks of Formiae and the sands and marshes of Liternum; Hannibal saw that his own arts were being used against him",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-16",
+      "words": "postero die Poeni quod viae inter bina castra erat agmine complevere"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "cum Romani sub ipso constitissent vallo haud dubie aequiore loco, successit tamen Poenus cum expeditis equitibusque ad lacessendum hostem"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "carptim Poeni et procursando recipiendoque sese pugnavere; restitit suo loco Romana acies"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "lenta pugna et ex dictatoris magis quam Hannibalis fuit voluntate. ducenti ab Romanis, octingenti hostium cecidere"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "inclusus inde videri Hannibal via ad Casilinum obsessa, cum Capua et Samnium et tantum ab tergo divitum sociorum Romanis commeatus subveheret, Poenus inter Formiana saxa ac Literni arenas stagnaque et per horridas silvas hibernaturus esset"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "nec Hannibalem fefellit suis se artibus peti"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius turns Hannibal's own arts against him",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1fd91e5982fc8fbfbbbb9c988569d0c2c1f2547deda47603b652b972acc5b04e"
+  }
+}

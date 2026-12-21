@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Senate decreed that Fabius take over the army from the consul Gnaeus Servilius, raise as many horse and foot from citizens and allies as he saw fit, and do all else as he judged best for the state; Fabius said he would add two legions to Servilius' army, had them raised by the master of the horse, and named a day for them to gather at Tibur",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "decretum ut ab Cn. Servilio consule exercitum acciperet; scriberet praeterea ex civibus sociisque quantum equitum ac peditum videretur; cetera omnia ageret faceretque ut e re publica duceret"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "Fabius duas legiones se adiecturum ad Servilianum exercitum dixit. iis per magistrum equitum scriptis Tibur diem ad conveniendum edixit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Two new legions join the consul's army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9fb94313b75349703e09c676870ad19e6e62e2e7e513fd0b9aab34fb5e7cf5bb"
+  }
+}

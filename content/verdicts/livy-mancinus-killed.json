@@ -1,0 +1,8 @@
+{
+  "fact": "livy-mancinus-killed",
+  "hash": "7b0052e1013d24293d14a7839f14345bde3215286b350bf346559f01af160600",
+  "verdict": "supported",
+  "reason": "Livy 22.15.4 has Fabius send L. Hostilius Mancinus with 'quadringentis equitibus sociorum'. 15.5-7 say he came from the young men who often heard the master of the horse's fierce speeches, killed 'paucos' Numidians 'vagos passim per vicos', forgot the order to turn back before he came in sight of the enemy, and was drawn 'ad castra prope ipsa' by Numidians charging and falling back. 15.8-10 give Carthalo turning the Romans before a spear's throw, the chase of 'quinque ferme milia', Mancinus fighting 'omni parte virium impar', his death with the 'delecti equitum', and the rest fleeing to Cales and then by almost pathless tracks to the dictator. The hook ('iuvenum', forgotten orders, drawn in) follows from 15.5-7.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

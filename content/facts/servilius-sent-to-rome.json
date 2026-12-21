@@ -22,7 +22,9 @@
   "when": "217 BC",
   "hook": "An old translation puts the meeting in Daunia; the Greek says Narnia",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-consul-without-lictors"
+  ],
   "compared": {
     "hash": "88f15905e7b5be975e9635e5ac465e8f5ad203fed18d6c40e5a2830bd3f5e276"
   }

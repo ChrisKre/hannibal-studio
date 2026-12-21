@@ -1,0 +1,53 @@
+{
+  "claim": "Livy says great games were vowed at a cost of 333,333⅓ asses (Spillan's figure, the Latin is garbled), with three hundred oxen for Jupiter and white oxen and other victims for many other gods; the city crowd and also country people went with their wives and children to the supplication, and a lectisternium was held for three days with six couches, each for two gods: Jupiter and Juno, Neptune and Minerva, Mars and Venus, Apollo and Diana, Vulcan and Vesta, Mercury and Ceres. Fabius as dictator vowed the temple of Venus Erycina, because the books said it must be vowed by whoever held the highest power in the state, and the praetor Titus Otacilius vowed the temple of Mens",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-spillan-22-10",
+      "words": "great games were vowed, at an expense of three hundred and thirty-three thousand three hundred and thirty-three asses and a third"
+    },
+    {
+      "source": "livy-spillan-22-10",
+      "words": "for Jupiter and Juno one"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "ludi magni voti aeris trecentis triginta"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "praeterea bubus Iovi trecentis, multis aliis divis bubus albis atque ceteris hostiis"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "supplicatumque iere cum coniugibus ac liberis non urbana multitudo tantum sed agrestium etiam"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "lectisternium per triduum habitum"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "sex pulvinaria in conspectu fuerunt"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "alterum Neptuno ac Minervae, tertium Marti ac Veneri, quartum Apollini ac Dianae, quintum Volcano ac Vestae, sextum Mercurio et Cereri"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "Veneri Erycinae aedem Q. Fabius Maximus dictator vovit, quia ita ex fatalibus libris editum erat, ut is voveret cuius maximum imperium in civitate esset"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "Menti aedem T. Otacilius praetor vovit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Twelve gods on six couches: Rome feasts its gods for three days",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8bcbc37cc70149de42935761f3bb8826840ae67fa51007824f3608999721a0cd"
+  }
+}

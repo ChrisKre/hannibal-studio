@@ -1,8 +1,8 @@
 {
   "event": "centenius-cavalry-lost",
-  "hash": "fae0d16ba5901996fb70757bef792308f94eb5080a38b103c2b00f30a559c415",
+  "hash": "8061fb52450dab678b4b4f569df9d6e63625de1d563eaa22bfd15de2459da01d",
   "verdict": "supported",
-  "reason": "Polybius 3.86 [3]-[5] tells it of Maharbal and the Romans sent by Servilius. No place is claimed. The year 217 is marked guessed, and nothing in the passages contradicts it.",
+  "reason": "Polybius 3.86.3-5 has Servilius sending Centenius with 4,000 horse and Maharbal destroying them, and Livy 22.8.1 agrees. The date 217 is marked guessed and no passage contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-21"
 }

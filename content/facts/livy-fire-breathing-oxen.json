@@ -1,0 +1,57 @@
+{
+  "claim": "Livy says the camp moved off in silence at nightfall, the oxen driven a little ahead of the standards; at the foot of the mountains the horns were lit and the herd driven up the slopes, maddened by the flames burning down to the roots of their horns, so that all the brush around seemed ablaze and the tossing heads looked like men running everywhere; the Romans posted to hold the pass saw fires on the heights and above them, thought themselves surrounded and left their post for the hilltops, ran into stray oxen and stood amazed at what seemed fire-breathing beasts, then, seeing a human trick and fearing an ambush, fled and ran into the enemy's light troops, but the night, with fear equal on both sides, kept either from starting a fight until daylight; meanwhile Hannibal took his whole column through the pass, overwhelming some of the enemy in it, and camped in the land of Allifae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-17",
+      "words": "primis tenebris silentio mota castra; boves aliquanto ante signa acti"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "accensis cornibus armenta in adversos concitentur montes"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "calorque iam ad vivum ad imaque cornua veniens velut stimulatos furore agebat boves"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "omnia circa virgulta ardere visa; capitumque irrita quassatio excitans flammam hominum passim discurrentium speciem praebebat"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "qui ad transitum saltus insidendum locati erant, ubi in summis montibus ac super se quosdam ignes conspexere"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "se esse rati praesidio excessere"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "petentes summa montium iuga, tamen in quosdam boves palatos a suis gregibus inciderunt"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "cum procul cernerent veluti flammas spirantium"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "miraculo attoniti constiterunt; deinde ut humana apparuit fraus, tum vero insidias rati esse cum maiore tumultu concitant se in fugam"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "levi quoque armaturae hostium incurrere; ceterum nox aequato timore neutros pugnam incipientes ad lucem tenuit"
+    },
+    {
+      "source": "livy-latin-22-17",
+      "words": "interea toto agmine Hannibal transducto per saltum et quibusdam in ipso saltu hostium oppressis in agro Allifano posuit castra"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The guards flee from oxen that seem to breathe fire",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c21c5eaa60425140430b1e3ec1d124efcc7498f761fafb05341966e2318db1a9"
+  }
+}

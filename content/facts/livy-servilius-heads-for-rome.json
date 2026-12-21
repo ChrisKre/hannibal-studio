@@ -1,0 +1,17 @@
+{
+  "claim": "Livy says the consul Gnaeus Servilius, after light fighting with the Gauls and the capture of one obscure town, heard of the slaughter of his colleague and his army and, fearing now for the walls of Rome, marched towards the city so as not to be absent at the final crisis",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "levibus proeliis cum Gallis factis et uno oppido ignobili expugnato postquam de collegae exercitusque caede audivit, iam moenibus patriae metuens, ne abesset in discrimine extremo, ad urbem iter intendit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The surviving consul turns back towards Rome",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "88eab22cc6a63e619056907684d53da46fe0642967b2504dce2d3d34898efd47"
+  }
+}

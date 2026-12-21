@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that when Hannibal's camp was pitched by the river Volturnus and the loveliest land in Italy was being burnt, with farmhouses smoking everywhere, Fabius was leading his army along the ridges of Mount Massicus; his men had been quiet for a few days because the unusually fast march made them think he was hurrying to save Campania from being ravaged",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-14",
+      "words": "postquam ad Volturnum flumen castra sunt posita, exurebatur amoenissimus Italiae ager villaeque passim incendiis fumabant, per iuga Massici montis Fabio ducente"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "quieverant enim per paucos dies, quia cum celerius solito ductum agmen esset, festinari ad prohibendam populationibus Campaniam crediderant"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "From Mount Massicus the Romans watch the finest land in Italy burn",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f8a201965aeff5c67953b71cfb3e4f0b6110a8ee05d12e6a11f3d251ee0e37cc"
+  }
+}

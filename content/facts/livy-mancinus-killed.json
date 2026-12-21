@@ -1,0 +1,49 @@
+{
+  "claim": "Livy says Fabius sent Lucius Hostilius Mancinus with four hundred allied horse to scout; Mancinus, one of the young men who had often heard the master of the horse's fierce speeches, killed a few Numidians straggling through the villages, forgot the dictator's order to turn back before he came in sight of the enemy, and was drawn by Numidians charging and falling back almost to their camp; Carthalo, who commanded the cavalry, put the Roman horsemen to flight before coming within a spear's throw and chased them for about five miles; Mancinus turned to fight, outmatched in every way, and was surrounded and killed with his best horsemen, while the rest fled to Cales and then by almost pathless tracks to the dictator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-15",
+      "words": "misso exploratum cum quadringentis equitibus sociorum L. Hostilio Mancino"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "qui ex turba iuvenum audientium saepe ferociter contionantem magistrum equitum"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ubi vagos passim per vicos Numidas prospexit ac per occasionem etiam paucos occidit"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "excideruntque praecepta dictatoris, qui, quantum tuto posset progressum, prius recipere sese iusserat quam in conspectum hostium veniret"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "Numidae alii atque alii occursantes refugientesque ad castra prope ipsa eum cum fatigatione equorum atque hominum pertraxere"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "inde Carthalo, penes quem summa equestris imperii erat"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "cum prius quam ad coniectum teli veniret avertisset hostes, quinque ferme milia continenti cursu secutus est fugientes"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "cohortatus suos in proelium rediit omni parte virium impar"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "itaque ipse et delecti equitum circumventi occiduntur; ceteri effuso cursu Cales primum, inde prope inviis callibus ad dictatorem perfugerunt"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A young officer forgets his orders, and the Numidians draw him in",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "32810d3bb91a5b02e66776f4d718bfb2cba0ba71352710986c6f78c29b178d20"
+  }
+}

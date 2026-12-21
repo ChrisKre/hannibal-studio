@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Fabius found his master of the horse, Minucius, no less hostile to his sound plans than Hannibal: fierce and rash in counsel and unrestrained in speech, first among a few and then openly to the crowd, Minucius called him sluggish instead of a delayer ('pro cunctatore segnem') and timid instead of cautious",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "sed non Hannibalem magis infestum tam sanis consiliis habebat quam magistrum equitum"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "ferox rapidusque in consiliis ac lingua immodicus primo inter paucos, dein propalam in volgus pro cunctatore segnem pro cauto timidum"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy's Latin, 'delayer' is the virtue Minucius twists into 'sluggish'",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3a4b800178e53feea5112f0089c3cd84295bb94de2b8a63ce4942228d3e86065"
+  }
+}

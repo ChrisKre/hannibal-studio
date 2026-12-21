@@ -1,0 +1,49 @@
+{
+  "claim": "Livy gives Minucius a speech on the ridge of Mount Massicus, with the enemy in sight burning the houses of the Falernian land and of the colonists of Sinuessa: had they come to watch the slaughter of allies as a show; Camillus had come down to the plain and cut down the Gauls; Papirius Cursor had won by pressing Luceria, not by roaming the heights of Samnium; speed alone had won Lutatius his victory; it was folly to think a war could be won by sitting still or by prayers. A crowd of tribunes and Roman knights gathered round him, his words reached the soldiers, and had it been put to their vote they would plainly have preferred Minucius to Fabius as commander",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-14",
+      "words": "hostes sub oculis erant Falerni agri colonorumque Sinuessae tecta urentes nec ulla erat mentio pugnae"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "spectatum huc inquit Minucius, ut ad rem fruendam oculis, sociorum caedes et incendia, venimus?"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "descendit in aequum"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "cecidit Gallorum legiones"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "utrum tandem L. Papirius Cursor iuga Samnii perlustrando an Luceriam premendo obsidendoque"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "modo C. Lutatio quae alia res quam celeritas victoriam dedit"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "stultitia est sedendo aut votis debellari credere posse"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "haec velut contionanti Minucio circumfundebatur tribunorum equitumque Romanorum multitude"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "si militaris suffragii res esset, haud dubie ferebant Minucium Fabio ducem praelaturos"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "'It is folly to think a war is won by sitting still': Minucius against Fabius",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3ff59504fc8c458084dcce3b1b88f23b2f730281dc9e62078527af70c15002d7"
+  }
+}

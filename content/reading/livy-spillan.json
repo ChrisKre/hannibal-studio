@@ -89,6 +89,117 @@
         "goldsworthy-flaminius-body"
       ],
       "note": "Read with the Latin. Spillan prints 1,500 enemy dead in [3] where the Latin has 2,500 (duo milia quingenti): rival livy-trasimene-losses <-> trasimene-hannibal-losses (Polybius 1,500). Pomponius' words covered by praetor-great-battle and goldsworthy-pomponius-announces."
+    },
+    "22.8": {
+      "date": "2026-12-21",
+      "hash": "363e8e2e72a0b9874f87358c0bdee353eb3f2fd905d7c2b1dfcdfab56bd562c9",
+      "facts": [
+        "livy-centenius-in-umbria",
+        "livy-people-create-dictator",
+        "livy-walls-and-bridges"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. The Centenius news and Rome's two reactions to it ([2]-[4], a sick body feels a light blow) not written beyond the dictator. Spillan's 'pro-dictator' where this Latin text has 'dictatorem': kept in livy-people-create-dictator."
+    },
+    "22.9": {
+      "date": "2026-12-21",
+      "hash": "81c0505ca9704229a0b9c7319901c1ea187eab59255e31f1e21aa678e167b707",
+      "facts": [
+        "livy-repulsed-at-spoletium",
+        "livy-rest-in-picenum",
+        "livy-servilius-heads-for-rome",
+        "livy-fabius-blames-the-rites",
+        "livy-sibylline-vows"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Spoletium is not in Polybius 3.86, who takes Hannibal through Umbria and Picenum to the Adriatic in ten days."
+    },
+    "22.10": {
+      "date": "2026-12-21",
+      "hash": "8be13d288e766238e767d2ed2add77e45c3d58b37fc6c0d810aa36a980ec6d8c",
+      "facts": [
+        "livy-sacred-spring",
+        "livy-games-and-couches"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Spillan's section numbers run one ahead of the Latin from [2]. The Latin sum for the games is garbled in this text ('triginta tringinta'); Spillan's 333,333⅓ asses is quoted."
+    },
+    "22.11": {
+      "date": "2026-12-21",
+      "hash": "bc827faa7a17bd059523283fe24bcee630d7109aabce60afd063a2b2bbb4f2aa",
+      "facts": [
+        "livy-fabius-adds-two-legions",
+        "livy-scorched-earth-edict",
+        "livy-consul-without-lictors",
+        "livy-punic-fleet-off-cosa"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Rival: livy-consul-without-lictors (Fabius meets the consul's column near Ocriculum) <-> servilius-sent-to-rome (Polybius 3.88: near Narnia)."
+    },
+    "22.12": {
+      "date": "2026-12-21",
+      "hash": "d1a8ada133257ace3cc1610b5b12b449d5ae99f48e0b0c709b08b46984b28566",
+      "facts": [
+        "livy-fabius-marches-to-arpi",
+        "livy-hannibal-taunts-and-provokes",
+        "livy-fabius-method",
+        "livy-minucius-sluggish-not-delayer"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Rival: livy-fabius-marches-to-arpi (first camp near Arpi) <-> fabius-camps-near-aecae (Polybius 3.88: near Aecae). Minucius' 'pro cunctatore segnem' kept in Latin."
+    },
+    "22.13": {
+      "date": "2026-12-21",
+      "hash": "dfc1b4391370a2139ab07aa5f0aae3bac42e7032d5909f374d5732387b67b22f",
+      "facts": [
+        "livy-telesia-taken",
+        "livy-three-campanian-horsemen",
+        "livy-casinum-casilinum",
+        "livy-allies-stay-loyal"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Polybius 3.92 brings Hannibal into the Falernian plain by the Eribianus pass on purpose; Livy's misheard guide (Casinum/Casilinum) is not set as a rival, since Livy too has him make for Campania on purpose."
+    },
+    "22.14": {
+      "date": "2026-12-21",
+      "hash": "7fbcd85660936d621f25c6e6381d3af907eb01de9734287b7aebc3aedcb0b83b",
+      "facts": [
+        "livy-camp-on-the-volturnus",
+        "livy-minucius-speech"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Livy names the river Volturnus, as Shuckburgh renders Polybius' Athyrnus (camp-on-the-athyrnus). The speech is Livy's composition and is written as such."
+    },
+    "22.15": {
+      "date": "2026-12-21",
+      "hash": "9db7f364ca839772d61c5c2a8926d7dc394ce44bb79ffe5a7f49691fe11da429",
+      "facts": [
+        "livy-fabius-holds-callicula",
+        "livy-mancinus-killed",
+        "livy-minucius-at-tarracina"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. Polybius 3.92 has about four thousand men at the pass; Livy says 'modicis praesidiis' at Callicula and Casilinum: not set as a rival."
+    },
+    "22.16": {
+      "date": "2026-12-21",
+      "hash": "abd9fbdf87355a94c3b0b47dfef174f9a19d6edae9e751673e6827a1da3589be",
+      "facts": [
+        "livy-minucius-at-tarracina",
+        "livy-skirmish-and-trap",
+        "livy-oxen-hasdrubal"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. 'duo inde milia hostes aberant' opens the Latin 22.16 and ends Spillan's 22.15. Polybius 3.93 (oxen-with-torches) agrees on two thousand oxen; Livy adds Hasdrubal."
+    },
+    "22.17": {
+      "date": "2026-12-21",
+      "hash": "8bca829ace529ce1428fced75a21c31b9946d8aa84d0376183c1a435098a48d7",
+      "facts": [
+        "livy-fire-breathing-oxen"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 3.94 (guards-leave-the-gorge), which agrees."
     }
   }
 }

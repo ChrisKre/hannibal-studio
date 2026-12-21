@@ -1,0 +1,36 @@
+{
+  "title": "Rome vows games, temples and a sacred spring",
+  "facts": [
+    "livy-sibylline-vows",
+    "livy-sacred-spring",
+    "livy-games-and-couches"
+  ],
+  "who": [
+    "romans",
+    "fabius"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "guessed",
+    "from": [
+      "livy-games-and-couches"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-the-delayer"
+  ],
+  "before": [
+    "fabius-takes-over-the-army"
+  ],
+  "topics": [
+    "rome",
+    "religion"
+  ]
+}

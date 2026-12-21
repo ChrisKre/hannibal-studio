@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says Fabius, knowing his delay was in ill repute in his camp and now also at Rome, held to it for the rest of the summer, so that Hannibal, robbed of the battle he wanted, would look for winter quarters, since the region gave supplies for the moment but not lasting ones, being all orchards and vines; his scouts brought him this, and, sure that Hannibal would leave by the same narrows he had come in by, Fabius held Mount Callicula and Casilinum, a town split by the Volturnus that divides the Falernian from the Campanian land, with modest garrisons, and led his army back along the same ridges",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-15",
+      "words": "quamquam probe scit non in castris modo suis sed iam etiam Romae infamem suam cunctationem esse, obstinatus tamen tenore eodem consiliorum aestatis reliquum extraxit"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ut Hannibal destitutus ab spe summa ope petiti certaminis iam hibernis locum circumspectaret, quia ea regio praesentis erat copiae, non perpetuae, arbusta vineaeque et consita omnia magis amoenis quam necessariis fructibus"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "haec per exploratores relata Fabio"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "cum satis sciret per easdem angustias quibus intraverat Falernum agrum rediturum, Calliculam montem et Casilinum occupat modicis praesidiis"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "quae urbs Volturno flumine dirempta Falernum a Campano agro dividit; ipse iugis iisdem exercitum reducit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius shuts the door: Callicula and Casilinum",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "84ba601279adc31891c2711c95c164843529fe7f0bc470d6590796d2fc28adcd"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "oxen-escape",
-  "hash": "12ccaac90f63cb5e60db172e3ebc71b46f35411042486eae8f9e480836b6f125",
+  "hash": "2df6c837bd833bde6a43b990b03dd08468c0f1d61ed4a0a8898857f0d72d59b0",
   "verdict": "supported",
-  "reason": "Polybius 3.92-94, Goldsworthy p194 and Livy 22.18 tell of the oxen ruse involving Hannibal and Fabius. Goldsworthy p194 says it was late in the season, which agrees with the guessed 217 BC. The event has no place.",
+  "reason": "Livy 22.16.5-22.17.7, Polybius 3.93-94 and Goldsworthy p194 tell of Hannibal escaping Fabius' trap with the burning oxen. The guessed 217 is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-09"
+  "date": "2026-12-21"
 }

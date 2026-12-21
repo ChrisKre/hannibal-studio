@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Maharbal's plundering reached as far as the waters of Sinuessa; the Numidians did great damage and spread flight and terror more widely still, yet even this terror, with everything ablaze in war, did not shake the allies' loyalty, plainly because they were ruled justly and moderately and did not refuse to obey their betters, which is the one bond of loyalty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "usque ad aquas Sinuessanas populatio ea pervenit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "ingentem cladem, fugam tamen terroremque latius Numidae fecerunt"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "nec tamen is terror, cum omnia bello flagrarent, fide socios dimovit, videlicet quia iusto et moderato regebantur imperio nec abnuebant, quod unum vinculum fidei est, melioribus parere"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Why Rome's allies held: Livy's answer",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6d718b33609ae00084475d95ffad1b639ad3b9fdb3363967ee5efe83ab7218d1"
+  }
+}

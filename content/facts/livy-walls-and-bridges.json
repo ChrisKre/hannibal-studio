@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Senate charged Fabius and Minucius with strengthening the city's walls and towers, posting guards where they thought fit, and breaking down the bridges over the rivers: they must fight for the city and their homes, since they had not been able to protect Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-8",
+      "words": "ut muros turresque urbis firmarent et praesidia disponerent, quibus locis videretur, pontesque rescinderent fluminum"
+    },
+    {
+      "source": "livy-latin-22-8",
+      "words": "pro urbe ac penatibus dimicandum esse, quando Italiam tueri nequissent"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome gets ready to defend its own walls: the bridges come down",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b2b84ba230ebc35c4ba6d726b625791759a6769106bf99315863328c177e552c"
+  }
+}

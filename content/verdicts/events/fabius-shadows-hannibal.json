@@ -1,8 +1,8 @@
 {
   "event": "fabius-shadows-hannibal",
-  "hash": "568f259ca86f14f121487686e61d7e549a4dd2d961a899409c712083c928f02d",
+  "hash": "75e8d9d83b163a7e33c3b5f969b9b91c4b887144e2fd58eb5b95fc4d0d27441f",
   "verdict": "supported",
-  "reason": "Polybius 3.88 and 3.90 and Goldsworthy p193 have Hannibal ravaging Daunia and Samnium while Fabius follows without fighting. The guessed year 217 is not contradicted, and no place is asserted.",
+  "reason": "Polybius 3.88 and 3.90, Livy 22.12-13 and Goldsworthy p193 tell of Hannibal ravaging Daunia/Apulia and Samnium with Fabius following on the high ground. The guessed 217 is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-21"
 }

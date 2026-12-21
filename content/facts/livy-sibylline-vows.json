@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says the decemvirs reported from the books that the vow made to Mars for this war had not been duly performed and must be made again and on a larger scale, and that great games must be vowed to Jupiter, temples to Venus Erycina and to Mens, a supplication and a lectisternium held, and a sacred spring vowed, if the war went well and the state remained as it had been before the war; the Senate charged the praetor Marcus Aemilius with seeing it all done in good time",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "quod eius belli causa votum Marti foret, id non rite factum de integro atque amplius faciundum esse"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "ludos magnos et aedes Veneri Erycinae ac Menti vovendas esse et supplicationem lectisterniumque habendum et ver sacrum vovendum, si bellatum prospere esset resque publica in eodem quo ante bellum fuisset statu permansisset"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "M. Aemilium praetorem, ex collegii pontificum sententia, omnia ea ut mature fiant curare iubet"
+    },
+    {
+      "source": "livy-spillan-22-9",
+      "words": "the great games must be vowed to Jupiter"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome answers Trasimene with vows: games, temples and a sacred spring",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "0b7b717791a0b9e7dea4cd32b219cc3b64be64c77c2a17b7b0787c88f34d54c6"
+  }
+}

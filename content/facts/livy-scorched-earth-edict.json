@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Fabius ordered by edict that people whose towns and forts were unwalled should move to safe places, and that everyone in the region Hannibal was going to pass through should leave the fields, first burning their buildings and spoiling their crops, so that he would find nothing there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "ut quibus oppida castellaque immunita essent, uti commigrarent in loca tuta, ex agris quoque demigrarent omnes regionis eius qua iturus Hannibal esset"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "tectis prius incensis ac frugibus corruptis, ne cuius rei copia esset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Burn your own farms before Hannibal reaches them",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9ecf739c3fa501ce72e37c8f426b0fb3c168819e1ec091a01853c33aaa912f85"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says Rome turned to a dictator, a remedy long neither wanted nor used; because the consul, who alone seemed able to name one, was away, and no messenger or letter could easily pass through an Italy held by Punic arms, the people created Quintus Fabius Maximus dictator and Marcus Minucius Rufus master of the horse, which had never been done before that day; Spillan's translation calls Fabius pro-dictator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-8",
+      "words": "ad remedium iam diu neque desideratum nec adhibitum, dictatorem dicendum, civitas confugit"
+    },
+    {
+      "source": "livy-latin-22-8",
+      "words": "quia et consul aberat, a quo uno dici posse videbatur"
+    },
+    {
+      "source": "livy-latin-22-8",
+      "words": "nec per occupatam armis Punicis Italiam facile erat aut nuntium aut litteras mitti"
+    },
+    {
+      "source": "livy-latin-22-8",
+      "words": "quod nunquam ante eam diem factum erat, dictatorem populus creavit Q. Fabium Maximum et magistrum equitum M. Minucium Rufum"
+    },
+    {
+      "source": "livy-spillan-22-8",
+      "words": "the people created Quintus Fabius Maximus pro-dictator"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "For the first time, Livy says, the people themselves made a dictator",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c2c4ee65940866ebcecaa44da64ecf5b9586f0705a45b30672848d5a27416aa0"
+  }
+}

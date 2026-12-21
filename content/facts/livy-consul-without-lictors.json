@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Fabius set out along the Via Flaminia to meet the consul and his army, and when, by the Tiber near Ocriculum, he saw the column and the consul riding towards him with the cavalry, he sent an attendant to tell the consul to come to the dictator without his lictors; the consul obeyed, and their meeting showed citizens and allies, who through its age had almost forgotten that power, the great majesty of the dictatorship",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "ipse via Flaminia profectus obviam consuli exercituque, cum ad Tiberim circa Ocriculum prospexisset"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "consulemque cum equitibus ad se progredientem, viatorem misit qui consuli nuntiaret ut sine lictoribus ad dictatorem veniret"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "qui cum dicto paruisset congressusque eorum ingentem speciem dictaturae apud cives sociosque vetustate iam prope oblitos eius imperii fecisset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The consul must come without his lictors: the dictator outranks him",
+  "status": "compared",
+  "disputed_by": [
+    "servilius-sent-to-rome"
+  ],
+  "compared": {
+    "hash": "f7bdfa84683e7d38f61391c674287f288a8333ef5d34d176dd003a4e008e76a3"
+  }
+}

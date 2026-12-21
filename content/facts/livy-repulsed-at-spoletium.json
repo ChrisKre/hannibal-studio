@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Hannibal marched straight through Umbria to Spoletium, laid waste its land and attacked the town, was driven off with heavy losses and, judging from the strength of one colony, not successfully attacked, how great a task the city of Rome would be, turned aside into the territory of Picenum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "Hannibal recto itinere per Umbriam usque ad Spoletium venit"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "cum perpopulato agro urbem oppugnare adortus esset, cum magna caede suorum repulsus"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "coniectans ex unius coloniae haud prospere temptatae viribus quanta moles Romanae urbis esset"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "in agrum Picenum avertit iter"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "One colony beats him off, and Livy has him measure Rome by it",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c01ae00add58f3164fb1cd07f857e1620964f0d6bd51a3f7096dcf810c6a5ac9"
+  }
+}

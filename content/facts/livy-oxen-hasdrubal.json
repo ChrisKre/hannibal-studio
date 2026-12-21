@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says that, unable to break out by Casilinum and having to cross the ridge of Callicula, Hannibal devised a trick to deceive the eye and resolved to approach the mountains by stealth at nightfall: torches gathered from the fields and bundles of rods and dry vine-cuttings were tied to the horns of about two thousand oxen, tame and untamed, that he drove along with the other plunder, and Hasdrubal was given the task of driving the herd with its horns alight towards the mountains at night, above all, if he could, over the passes the enemy held",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-16",
+      "words": "itaque cum per Casilinum evadere non posset petendique montes et iugum Calliculae superandum esset"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "ludibrium oculorum specie terribile ad frustrandum hostem commentus, principio noctis furtim succedere ad montes statuit"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "faces undique ex agris collectae fascesque virgarum atque aridi sarmenti praeligantur cornibus"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "quos domitos indomitosque multos inter ceteram agrestem praedam agebat"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "ad duo milia ferme"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "Hasdrubalique negotium datum ut nocte id armentum accensis cornibus ad montes ageret, maxime, si posset, super saltus ab hoste insessos"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Two thousand oxen with burning horns, and Hasdrubal drives them",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1308f48de59d326e01478c3d4ad7d38fffd2b60b0af6725a3ea1f36343648ce7"
+  }
+}

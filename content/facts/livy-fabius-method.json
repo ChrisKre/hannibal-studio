@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Fabius led his column along high ground at a moderate distance from the enemy, neither losing him nor engaging him; the soldiers stayed in camp except for necessary needs and fetched fodder and wood neither in small parties nor scattered, with a post of cavalry and light troops ready for sudden alarms; he risked no general battle, and small fights begun from safe ground with a retreat close by taught soldiers frightened by earlier defeats to think better at last of their courage and their luck",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "Fabius per loca alta agmen ducebat modico ab hoste intervallo, ut neque omitteret eum neque congrederetur"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "nisi quantum usus necessarii cogerent, tenebatur miles; pabulum et ligna nec pauci petebant nec passim; equitum levisque armaturae statio"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "composita instructaque in subitos tumultus"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "neque universo periculo summa rerum committebatur et parva momenta levium certaminum ex tuto coeptorum finitimoque receptu adsuefaciebant territum pristinis cladibus militem minus iam tandem aut virtutis aut fortunae paenitere suae"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius' method: stay high, stay close, never risk everything at once",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "79a9a0b0d375d0f185019f1fd3605b8fa3b9ddb7a3335ef7fce536eae839c755"
+  }
+}

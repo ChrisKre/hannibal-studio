@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says Hannibal at once led out his army and offered battle; when he saw all quiet in the Roman camp he went back, taunting that the Romans' martial spirit was beaten at last, but was inwardly worried that he now faced a general quite unlike Flaminius and Sempronius; he began to try Fabius by moving camp often and ravaging the allies' lands before his eyes, now marching quickly out of sight, now halting hidden at a bend of the road in case he could catch him coming down onto level ground",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "nulla mora facta quin Poenus educeret in aciem copiamque pugnandi faceret"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "sed ubi quieta omnia apud hostes nec castra ullo tumultu mota videt, increpans quidem, victos tandem illos Martios animos Romanis"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "in castra rediit"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "ceterum tacita cura animum incessit, quod cum duce haudquaquam Flamini Sempronique simili futura sibi res esset"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "movendo crebro castra populandoque in oculis eius agros sociorum coepit"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "et modo citato agmine ex conspectu abibat, modo repente in aliquo flexu viae, si excipere degressum in aequum posset, occultus subsistebat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal mocks the Romans, but Livy says he was worried",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "88f8693f86552b230c9ddd26527a0100aae971379eb18494f19f3fba821464e5"
+  }
+}

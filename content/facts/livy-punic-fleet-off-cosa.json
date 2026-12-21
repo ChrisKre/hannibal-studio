@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says a letter from Rome reported that transport ships carrying supplies from Ostia to the army in Spain had been taken by a Punic fleet near the harbour of Cosa; the consul was at once ordered to Ostia, to man the ships at Rome or Ostia with soldiers and sailors, pursue the enemy fleet and guard the coasts of Italy. A great number of men were enrolled at Rome, even freedmen with children and of military age took the oath, and of this city army those under thirty-five were put on the ships and the rest left to guard the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "naves onerarias commeatum ab Ostia in Hispaniam ad exercitum portantes a classe Punica circa portum Cosanum captas esse"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "itaque extemplo consul Ostiam proficisci iussus navibusque quae ad urbem Romanam aut Ostiae essent completis milite ac navalibus sociis persequi hostium classem ac litora Italiae tutari"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "Magna vis hominum conscripta Romae erat; libertini etiam quibus liberi essent et aetas militaris in verba iuraverant"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "ex hoc urbano exercitu qui minores quinque et triginta annis erant in naves impositi, alii ut urbi praesiderent relicti"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A Punic fleet strikes off Italy, and Rome swears in even freedmen",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5ee2909ae1622fabe566db5ead11993d918ecea11d92c804a83d84b179cc7c3a"
+  }
+}

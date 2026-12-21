@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fabius-adds-two-legions",
+  "hash": "8acdeaf77ccfe636288b84903c1fdbabfdd447bc6d01599782a8f525f31b2cb1",
+  "verdict": "supported",
+  "reason": "22.11.2-3 gives the decree (take the army from Cn. Servilius, enrol horse and foot as he saw fit, do all else as he judged best for the state) and 'duas legiones se adiecturum ad Servilianum exercitum', raised by the master of the horse, with a day set at Tibur.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}
