@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says that among the Italian allies captured at Trasimene and released by Hannibal were three Campanian horsemen, already won by his gifts and promises to bring their people over; they told him he could take Capua if he brought his army into Campania; the matter was bigger than its sponsors and Hannibal was in two minds, but they moved him to make for Campania from Samnium, and he sent them back with orders to prove their promises and return with more men and some leading citizens",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "inter multitudinem sociorum Italici generis qui ad Trasumennum capti ab Hannibale dimissique fuerant tres Campani equites erant, multis iam tum inlecti donis promissisque Hannibalis ad conciliandos popularium animos"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "si in Campaniam exercitum admovisset, Capuae potiendae copiam fore, cum res maior quam auctores esset, dubium Hannibalem alternisque fidentem ac diffidentem tamen ut Campanos ex Samnio peteret moverunt"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "iussosque cum pluribus et aliquibus principum redire ad se dimisit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy traces Hannibal's hopes of Capua to three freed prisoners",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "db5f7f81b2229d2a6df0bbbd455fbc7526b73f337b510ac7bd1281d22f8f4aa1"
+  }
+}

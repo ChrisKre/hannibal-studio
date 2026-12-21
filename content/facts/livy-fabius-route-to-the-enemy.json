@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the dictator took over the consul's army from the legate Fulvius Flaccus, went through Sabine country to Tibur, where the new soldiers were to meet, then to Praeneste and across country to the Via Latina, and led towards the enemy with the roads carefully scouted, meaning to trust himself to fortune nowhere except as far as necessity forced him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "Dictator exercitu consulis accepto a Fulvio Flacco legato per agrum Sabinum Tibur"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "inde Praeneste ac transversis limitibus in viam Latinam est egressus, unde itineribus summa cum cura exploratis ad hostem ducit, nullo loco, nisi quantum necessitas cogeret, fortunae se commissurus"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's Fabius takes nothing on trust, not even the road",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a61fef3272999459672bb4dbeeee543a3f2fddb74c9dec00dea480c091579498"
+  }
+}

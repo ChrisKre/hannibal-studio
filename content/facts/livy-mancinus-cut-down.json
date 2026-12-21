@@ -1,0 +1,45 @@
+{
+  "claim": "Livy says Fabius sent Lucius Hostilius Mancinus with four hundred allied horse to scout, with orders to turn back before he came into the enemy’s sight; Mancinus, one of the young men who often heard the master of horse’s fierce speeches, killed a few scattered Numidians, then was drawn by Numidian parties almost to their camp; Carthalo, who held the cavalry command, charged and chased them about five miles; Mancinus turned to fight and was surrounded and killed with picked horsemen, and the rest fled to Cales and from there to the dictator",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-15",
+      "words": "misso exploratum cum quadringentis equitibus sociorum L. Hostilio Mancino"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ex turba iuvenum audientium saepe ferociter contionantem magistrum equitum"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ubi vagos passim per vicos Numidas prospexit ac per occasionem etiam paucos occidit"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "prius recipere sese iusserat quam in conspectum hostium veniret"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ad castra prope ipsa eum cum fatigatione equorum atque hominum pertraxere"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "Carthalo, penes quem summa equestris imperii erat"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "quinque ferme milia continenti cursu secutus est fugientes"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ipse et delecti equitum circumventi occiduntur; ceteri effuso cursu Cales primum, inde prope inviis callibus ad dictatorem perfugerunt"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's cautionary tale: a young officer who listened to Minucius",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "934a670c9efba8518077194eabfae40e8282ace4dbee39f9a4a15d891a1b66b7"
+  }
+}

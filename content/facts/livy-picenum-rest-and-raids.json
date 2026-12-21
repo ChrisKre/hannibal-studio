@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Picenum was rich in every kind of crop and full of booty; Hannibal kept a standing camp there for some days and his soldiers recovered from the winter marches, the marsh road and the battle; then he laid waste the lands of Praetutia and Hadria, of the Marsi, Marrucini and Paeligni, and the nearest part of Apulia around Arpi and Luceria",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "non copia solum omnis generis frugum abundantem, sed refertum praeda"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "ibi per dies aliquot stativa habita refectusque miles hibernis itineribus ac palustri via proelioque"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "Praetutianum Hadrianumque agrum, Marsos inde Marrucinosque et Paelignos devastat circaque Arpos et Luceriam proximam Apuliae regionem"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy’s route of the raids, from Picenum down into Apulia",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "02625390007f0f35ba00b16a418e2341b44aff36a8d645f27dbabd637ab1b1e2"
+  }
+}

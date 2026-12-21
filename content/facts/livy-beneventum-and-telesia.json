@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Hannibal crossed from the Hirpini into Samnium, laid waste the land of Beneventum and took the town of Telesia, deliberately provoking the Roman commander in the hope that, stung by so many insults and losses among the allies, he could be drawn down to fight on even ground",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "Hannibal ex Hirpinis in Samnium transit, Beneventanum depopulatur agrum, Telesiam urbem capit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "inritat etiam de industria ducem Romanum, si forte accensum tot indignitatibus cladibusque sociorum detrahere ad aequum certamen possit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal's raid through Samnium, in Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "372b90804ead62687922a9223ce8c8f1e5eecaa582a488d91a62e5db2037b8b8"
+  }
+}

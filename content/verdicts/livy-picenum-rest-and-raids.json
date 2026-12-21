@@ -1,0 +1,9 @@
+{
+  "fact": "livy-picenum-rest-and-raids",
+  "hash": "80581a0a8f69f55acfec3d764627465a45058fea0dff7670772023073568ac58",
+  "verdict": "supported",
+  "reason": "Livy Latin 22.9 [3]-[5]: Picenum 'copia ... omnis generis frugum abundantem, sed refertum praeda'; 'per dies aliquot stativa habita refectusque miles hibernis itineribus ac palustri via proelioque'; then he 'Praetutianum Hadrianumque agrum, Marsos inde Marrucinosque et Paelignos devastat circaque Arpos et Luceriam proximam Apuliae regionem'. The hook's route from Picenum into Apulia follows this order.",
+  "by": "fact-verifier",
+  "date": "2026-12-21",
+  "doubted": true
+}

@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says Fabius kept to his plan through the rest of the summer so that Hannibal, without hope of battle, would look for a place to winter, since the district gave food for the present but not for long, being orchards and vineyards; scouts reported this to Fabius. Knowing well that Hannibal would leave by the same narrows by which he had entered the Falernian land, Fabius held Mount Callicula and Casilinum with modest garrisons (Spillan: a pretty strong guard); Casilinum, cut by the river Volturnus, divides the Falernian from the Campanian land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-15",
+      "words": "aestatis reliquum extraxit"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "ut Hannibal destitutus ab spe summa ope petiti certaminis iam hibernis locum circumspectaret, quia ea regio praesentis erat copiae, non perpetuae, arbusta vineaeque"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "haec per exploratores relata Fabio"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "cum satis sciret per easdem angustias quibus intraverat Falernum agrum rediturum, Calliculam montem et Casilinum occupat modicis praesidiis"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "quae urbs Volturno flumine dirempta Falernum a Campano agro dividit"
+    },
+    {
+      "source": "livy-spillan-22-15",
+      "words": "with a pretty strong guard"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy names the trap, Mount Callicula and Casilinum; his Latin says the garrisons were modest, Spillan says strong",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fb0a6575c722e9772ae0573fc3c5a41a357d2deffb337564e4e12a0cc07b0da4"
+  }
+}

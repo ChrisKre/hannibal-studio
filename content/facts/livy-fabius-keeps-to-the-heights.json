@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Fabius led his column along high ground at a moderate distance from the enemy, neither letting him go nor engaging him; the soldiers were kept in camp except for necessary needs, fodder and wood were fetched neither by small parties nor at random, an outpost of horse and light troops stood ready for sudden alarms, and small fights begun from safe ground with a retreat nearby got the soldiers, frightened by the earlier defeats, used to thinking better of their courage and luck",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "Fabius per loca alta agmen ducebat modico ab hoste intervallo, ut neque omitteret eum neque congrederetur"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "pabulum et ligna nec pauci petebant nec passim; equitum levisque armaturae statio"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "parva momenta levium certaminum ex tuto coeptorum finitimoque receptu adsuefaciebant territum pristinis cladibus militem minus iam tandem aut virtutis aut fortunae paenitere suae"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's account of how Fabius fought without fighting a battle",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1b43e796be824d9c0b283c294d2b882d757c68965504a832322765b5bbe3bf53"
+  }
+}

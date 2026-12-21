@@ -89,6 +89,110 @@
         "goldsworthy-flaminius-body"
       ],
       "note": "Read with the Latin. Spillan prints 1,500 enemy dead in [3] where the Latin has 2,500 (duo milia quingenti): rival livy-trasimene-losses <-> trasimene-hannibal-losses (Polybius 1,500). Pomponius' words covered by praetor-great-battle and goldsworthy-pomponius-announces."
+    },
+    "22.8": {
+      "date": "2026-12-21",
+      "hash": "363e8e2e72a0b9874f87358c0bdee353eb3f2fd905d7c2b1dfcdfab56bd562c9",
+      "facts": [
+        "livy-centenius-in-umbria",
+        "livy-people-elect-dictator",
+        "livy-walls-and-bridges"
+      ],
+      "covered": [
+        "centenius-cavalry-taken"
+      ],
+      "note": "Read with the Latin. Spillan has pro-dictator in [6]; the Latin text in the library has dictatorem (written into livy-people-elect-dictator; Goldsworthy p191 doubts the title, goldsworthy-dictator-elected). The people’s mood ([2]-[4]) not written."
+    },
+    "22.9": {
+      "date": "2026-12-21",
+      "hash": "81c0505ca9704229a0b9c7319901c1ea187eab59255e31f1e21aa678e167b707",
+      "facts": [
+        "livy-repulsed-at-spoletium",
+        "livy-picenum-rest-and-raids",
+        "livy-servilius-turns-for-rome",
+        "livy-fabius-blames-neglected-rites",
+        "livy-sibylline-prescriptions"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 3.86-88. Spoletium is in Livy only (new event spoletium-repulsed)."
+    },
+    "22.10": {
+      "date": "2026-12-21",
+      "hash": "8be13d288e766238e767d2ed2add77e45c3d58b37fc6c0d810aa36a980ec6d8c",
+      "facts": [
+        "livy-sacred-spring-vow",
+        "livy-lectisternium-and-temples"
+      ],
+      "covered": [],
+      "note": "Read with the Latin. The cost of the great games ([6]: 333,333 1/3 asses, 300 oxen to Jupiter) not written."
+    },
+    "22.11": {
+      "date": "2026-12-21",
+      "hash": "bc827faa7a17bd059523283fe24bcee630d7109aabce60afd063a2b2bbb4f2aa",
+      "facts": [
+        "livy-fabius-adds-two-legions",
+        "livy-burn-and-leave-edict",
+        "livy-consul-comes-without-lictors",
+        "livy-supply-ships-taken-off-cosa"
+      ],
+      "covered": [
+        "goldsworthy-refuge-order",
+        "goldsworthy-geminus-private-citizen"
+      ],
+      "note": "Read with the Latin. Rival: livy-consul-comes-without-lictors (Ocriculum) <-> servilius-sent-to-rome (Polybius 3.88: Narnia). The city levy with freedmen and the under-35s sent to the ships ([8]-[9]) not written (fact budget)."
+    },
+    "22.12": {
+      "date": "2026-12-21",
+      "hash": "d1a8ada133257ace3cc1610b5b12b449d5ae99f48e0b0c709b08b46984b28566",
+      "facts": [
+        "livy-fabius-route-to-the-enemy",
+        "livy-camp-near-arpi",
+        "livy-hannibal-tests-fabius",
+        "livy-fabius-keeps-to-the-heights",
+        "livy-minucius-calls-fabius-slow"
+      ],
+      "covered": [
+        "fabius-picks-off-foragers"
+      ],
+      "note": "Read with the Latin and Polybius 3.88-90. Rival: livy-camp-near-arpi <-> fabius-camps-near-aecae (Polybius: Aecae)."
+    },
+    "22.13": {
+      "date": "2026-12-21",
+      "hash": "dfc1b4391370a2139ab07aa5f0aae3bac42e7032d5909f374d5732387b67b22f",
+      "facts": [
+        "livy-beneventum-and-telesia",
+        "livy-three-campanian-horsemen",
+        "livy-casinum-casilinum",
+        "livy-maharbal-raids-to-sinuessa"
+      ],
+      "covered": [
+        "goldsworthy-capua-hopes"
+      ],
+      "note": "Read with the Latin and Polybius 3.90-92. Rival: livy-casinum-casilinum (Hannibal reaches the Falernian plain by a guide’s mistake) <-> hannibal-aims-at-capua-plains (Polybius: he went there on purpose)."
+    },
+    "22.14": {
+      "date": "2026-12-21",
+      "hash": "7fbcd85660936d621f25c6e6381d3af907eb01de9734287b7aebc3aedcb0b83b",
+      "facts": [
+        "livy-minucius-on-mount-massicus"
+      ],
+      "covered": [
+        "officers-want-battle"
+      ],
+      "note": "Read with the Latin. Minucius’ speech ([4]-[14], Camillus, Papirius Cursor, Lutatius) given only in outline; officers-want-battle (Polybius 3.92) is the parallel."
+    },
+    "22.15": {
+      "date": "2026-12-21",
+      "hash": "9db7f364ca839772d61c5c2a8926d7dc394ce44bb79ffe5a7f49691fe11da429",
+      "facts": [
+        "livy-fabius-holds-callicula",
+        "livy-mancinus-cut-down",
+        "livy-minucius-guards-tarracina"
+      ],
+      "covered": [
+        "four-thousand-hold-the-pass"
+      ],
+      "note": "Read with the Latin. Spillan has a pretty strong guard in [3] where the Latin has modicis praesidiis; quoted both. Mancinus is in Livy only (new event mancinus-ambushed)."
     }
   }
 }

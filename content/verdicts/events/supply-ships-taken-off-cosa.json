@@ -1,0 +1,8 @@
+{
+  "event": "supply-ships-taken-off-cosa",
+  "hash": "1a789c135ce2feacccabef9ffb3fa27ded05f9fdb61c1ca615c54eeea9e4674c",
+  "verdict": "supported",
+  "reason": "Livy 22.11.6-7: the supply ships taken 'circa portum Cosanum', and the consul Servilius ordered to Ostia to pursue the fleet. The event sets no place, and the guessed 217 BC is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

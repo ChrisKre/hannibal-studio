@@ -1,0 +1,8 @@
+{
+  "event": "spoletium-repulsed",
+  "hash": "f8149e81f6e33150966f309c30b659e4e3e8802cd17ce6bb28ddcad3f51d2fd5",
+  "verdict": "supported",
+  "reason": "Livy 22.9.1-2: Hannibal driven off from Spoletium 'cum magna caede suorum'. The event sets no place, and the guessed 217 BC is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

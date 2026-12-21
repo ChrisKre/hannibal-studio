@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fabius-adds-two-legions",
+  "hash": "720de4183eaf8de1111a4e77f0ed38faddf6f5011e580308da0fbc75a0c94dac",
+  "verdict": "supported",
+  "reason": "22.11.2-3: the decree to take Servilius' army and enrol 'quantum equitum ac peditum videretur'; 'duas legiones se adiecturum', enrolled 'per magistrum equitum', with Tibur named as the place and day to gather.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

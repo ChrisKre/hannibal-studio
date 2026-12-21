@@ -1,8 +1,8 @@
 {
   "event": "fabius-takes-over-the-army",
-  "hash": "3464c9dfcd2d92a9ec62a06c6415187e85c68d4acc09c79cb3c7ebc6263eaca0",
+  "hash": "04e96892b38b96304d60cbe74ac36e155a3a52327c7c7469d68e268a0ab5360e",
   "verdict": "supported",
-  "reason": "Greek 3.88 [8]-[9] and Goldsworthy p192 have Fabius taking over Servilius' troops. The guessed year 217 is not contradicted, and no place is asserted.",
+  "reason": "Livy 22.11.2-6 and Polybius 3.88.8-9 (Greek) have Fabius take over Servilius' army. No place is given, and the guessed 217 BC is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-21"
 }

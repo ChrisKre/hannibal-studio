@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the consul Gnaeus Servilius had fought some light battles with the Gauls and taken one obscure town; when he heard of the slaughter of his colleague and his army, he feared for the city's walls and set out for Rome so as not to be absent in the crisis",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "Cn . Servilius consul levibus proeliis cum Gallis factis et uno oppido ignobili expugnato"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "iam moenibus patriae metuens, ne abesset in discrimine extremo, ad urbem iter intendit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Where the other consul was while Flaminius died, in Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c38217b1ef6f58290f89be69662d161ff95014a3bb120426435dfcf54c863f9c"
+  }
+}

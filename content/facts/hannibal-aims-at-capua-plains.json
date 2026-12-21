@@ -18,7 +18,9 @@
   "when": "217 BC",
   "hook": "Hannibal goes for the plains round Capua to force Fabius' hand",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-casinum-casilinum"
+  ],
   "compared": {
     "hash": "781cb05d2a40ce3efa00b2c773791c530987af1183aeb0a40409492abeeb116d"
   }

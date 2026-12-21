@@ -1,8 +1,8 @@
 {
   "event": "fabius-the-delayer",
-  "hash": "b25bf31ecdbe30b845f44c00af87b99b1327508bd2764fe0ef6e67b1d259f918",
+  "hash": "901e1c9c83c07d7e3d32a6c3b0d2363931ff7c5c7c96750d18f3b45c730dba12",
   "verdict": "supported",
-  "reason": "Shuckburgh 3.87 and Goldsworthy p191 tell of Fabius being made dictator after Trasimene. No place is claimed. The year 217 is marked guessed, and nothing in the passages contradicts it.",
+  "reason": "Livy 22.8.5-6 and Polybius 3.87 report Fabius made dictator, and Polybius 3.89 his refusal to risk battle. No place is given, and the guessed 217 BC is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-21"
 }

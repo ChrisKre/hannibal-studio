@@ -1,0 +1,37 @@
+{
+  "claim": "Livy says that with the enemy camped on the river Volturnus and the farms burning, Fabius led his army along the ridges of Mount Massicus; when they reached the last ridges and saw the enemy burning the houses of the Falernian land and of the colonists of Sinuessa, Minucius, in a speech Livy gives him, asked whether they had come to watch their allies slaughtered and burnt as a show; tribunes and Roman knights crowded round him, and if it had been for the soldiers to vote, they would clearly have preferred Minucius to Fabius as commander",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-14",
+      "words": "postquam ad Volturnum flumen castra sunt posita"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "per iuga Massici montis Fabio ducente"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "hostes sub oculis erant Falerni agri colonorumque Sinuessae tecta urentes"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "spectatum huc inquit Minucius, ut ad rem fruendam oculis, sociorum caedes et incendia, venimus?"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "haec velut contionanti Minucio circumfundebatur tribunorum equitumque Romanorum multitude"
+    },
+    {
+      "source": "livy-latin-22-14",
+      "words": "si militaris suffragii res esset, haud dubie ferebant Minucium Fabio ducem praelaturos"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy writes Minucius a furious speech on the ridge above the burning plain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5540baeb8d8e8ce0ce0839704a420310d658fbd5ec62ab10319e95adf2da1dc5"
+  }
+}

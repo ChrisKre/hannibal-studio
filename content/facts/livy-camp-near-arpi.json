@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that on the day Fabius first camped in sight of the enemy, not far from Arpi, Hannibal at once led his army out into line and offered battle; seeing everything quiet in the Roman camp, he went back to his own, taunting that the Romans' martial spirit was beaten at last and that they had openly given up their claim to courage and glory",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "quo primum die haud procul Arpis in conspectu hostium posuit castra, nulla mora facta quin Poenus educeret in aciem copiamque pugnandi faceret"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "victos tandem illos Martios animos Romanis debellatumque et concessum propalam de virtute ac gloria esse, in castra rediit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Hannibal offers battle on the first day and Fabius does not take it",
+  "status": "compared",
+  "disputed_by": [
+    "fabius-camps-near-aecae"
+  ],
+  "compared": {
+    "hash": "4b901fba5456d6a188e3195b9663a400a21ddb8d5675aececcd24105e9fce669"
+  }
+}

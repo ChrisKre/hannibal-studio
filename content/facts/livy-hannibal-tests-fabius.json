@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Hannibal was secretly troubled that he now faced a general unlike Flaminius and Sempronius, the Romans having at last, taught by disaster, sought a general to match him; not yet knowing Fabius' steadiness, he tried to provoke him by moving camp often and laying waste the allies' fields before his eyes, sometimes marching quickly out of sight, sometimes halting hidden at a bend of the road in case he could catch him coming down to level ground",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "tacita cura animum incessit, quod cum duce haudquaquam Flamini Sempronique simili futura sibi res esset ac tum demum edocti malis Romani parem Hannibali ducem quaesissent"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "constantiam hauddum expertus agitare ac temptare animum movendo crebro castra populandoque in oculis eius agros sociorum coepit"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "modo citato agmine ex conspectu abibat, modo repente in aliquo flexu viae, si excipere degressum in aequum posset, occultus subsistebat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, Hannibal meets an opponent he cannot bait",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "6348d50ba58c6138d150fe3a175f8af02d7d34c5d307a8e30002ee438073348b"
+  }
+}

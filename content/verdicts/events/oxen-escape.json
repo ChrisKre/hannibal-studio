@@ -1,8 +1,8 @@
 {
   "event": "oxen-escape",
-  "hash": "12ccaac90f63cb5e60db172e3ebc71b46f35411042486eae8f9e480836b6f125",
+  "hash": "219b7a2f5bbb019622bc78db86fe9895be46247d18de74fc33d458d71868d448",
   "verdict": "supported",
-  "reason": "Polybius 3.92-94, Goldsworthy p194 and Livy 22.18 tell of the oxen ruse involving Hannibal and Fabius. Goldsworthy p194 says it was late in the season, which agrees with the guessed 217 BC. The event has no place.",
+  "reason": "Hannibal's ruse with the oxen against Fabius is told in Polybius 3.93-3.94 (Greek 3.94 [1]-[6]) and Livy 22.18 [1]. No place is given, and part of day is null. The year 217 is marked guessed with no from_passages: no passage gives a year, and nothing in the passages contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-09"
+  "date": "2026-12-21"
 }

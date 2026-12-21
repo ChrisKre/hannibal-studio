@@ -1,0 +1,26 @@
+{
+  "title": "Mancinus’ scouting horse cut down by Carthalo",
+  "facts": [
+    "livy-mancinus-cut-down"
+  ],
+  "who": [
+    "romans",
+    "numidian-cavalry"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-in-the-falernian-plain"
+  ],
+  "before": [
+    "oxen-escape"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

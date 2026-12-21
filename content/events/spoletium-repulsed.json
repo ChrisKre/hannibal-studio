@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal repulsed at Spoletium",
+  "facts": [
+    "livy-repulsed-at-spoletium"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "centenius-cavalry-lost"
+  ],
+  "before": [
+    "hannibal-on-the-adriatic"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

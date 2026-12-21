@@ -1,8 +1,8 @@
 {
   "event": "hannibal-on-the-adriatic",
-  "hash": "d1cb54663a66c4fe3e5ef0bbb8601aa836c82c3273511ec3fbb608d204334d2a",
+  "hash": "ed770ad962b4304bfd24dfa069560ef846e2e4ad6e5e0839587cf73f70e1d0f5",
   "verdict": "supported",
-  "reason": "Polybius 3.86-3.88 (Greek and Shuckburgh) and Goldsworthy p193 have the army camped and recovering by the Adriatic. The guessed year 217 is not contradicted.",
+  "reason": "Polybius 3.87.1-3 and 3.88.1-2 (Greek) have Hannibal camp by the Adriatic and restore his men and horses; Livy 22.9.4 gives the rest in Picenum. No place is given, and the guessed 217 BC is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-21"
 }

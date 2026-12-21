@@ -1,0 +1,17 @@
+{
+  "claim": "Livy says that, before Rome's plans were settled, news came of another defeat: four thousand horse sent by the consul Servilius to his colleague under the propraetor Gaius Centenius had turned aside into Umbria on hearing of the battle at Trasimene, and were surrounded there by Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-8",
+      "words": "repens alia nuntiatur clades, quattuor milia equitum cum C. Centenio propraetore missa ad collegam ab Servilio consule in Umbria, quo post pugnam ad Trasumennum auditam averterant iter, ab Hannibale circumventa"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, a second blow lands before Rome has recovered from the first",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "90612ac5002e223c22c803a1e6255d05a90340a5921d652090ac5aec0e7359f5"
+  }
+}

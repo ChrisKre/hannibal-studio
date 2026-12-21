@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Fabius, dictator for the second time, called the Senate on the day he took office and began with the gods: he told the fathers that the consul Gaius Flaminius had sinned more by neglecting ceremonies and auspices than by rashness and ignorance, and won a decree, rarely made except when dreadful prodigies were reported, ordering the decemvirs to consult the Sibylline Books",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "Q. Fabius Maximus dictator iterum quo die magistratum iniit vocato senatu, ab dis orsus"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "plus neglegentia caerimoniarum auspiciorumque quam temeritate atque inscitia peccatum a C. Flaminio consule esse"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "quod non ferme decernitur, nisi cum taetra prodigia nuntiata sunt, decemviri libros Sibyllinos adire iuberentur"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's Fabius starts his war with the gods, not the army",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "48a67a9a727ce6b6ed663a9d1bb6e1e75c6049aab205b09a403697d09779752f"
+  }
+}
