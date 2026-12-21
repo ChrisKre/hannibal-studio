@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says a supplication was proclaimed, attended by the city crowd with their wives and children and by country people with property; a lectisternium was held for three days with six couches for pairs of gods (Jupiter and Juno, Neptune and Minerva, Mars and Venus, Apollo and Diana, Vulcan and Vesta, Mercury and Ceres); Fabius vowed a temple to Venus Erycina, because the books said it must be vowed by the holder of the highest power in the state, and the praetor Titus Otacilius vowed one to Mens",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-10",
+      "words": "supplicatumque iere cum coniugibus ac liberis non urbana multitudo tantum sed agrestium etiam"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "tum lectisternium per triduum habitum"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "sex pulvinaria in conspectu fuerunt: iovi lovi ac Iunoni unum, alterum Neptuno ac Minervae, tertium Marti ac Veneri, quartum Apollini ac Dianae, quintum Volcano ac Vestae, sextum Mercurio et Cereri"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "Veneri Erycinae aedem Q. Fabius Maximus dictator vovit, quia ita ex fatalibus libris editum erat, ut is voveret cuius maximum imperium in civitate esset"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "Menti aedem T. Otacilius praetor vovit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Twelve gods on six couches: Rome's banquet for the gods in Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2d9fbadf6c682f4ffa5d68f9356cf3a2756f79f99a3a5f3b5ab6ca94e2722742"
+  }
+}

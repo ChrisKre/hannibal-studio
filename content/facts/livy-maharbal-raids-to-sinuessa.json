@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Hannibal sent Maharbal with the cavalry to plunder the Falernian land, and the raiding reached as far as the waters of Sinuessa; the Numidians did great damage and spread flight and terror more widely, yet even then the allies did not break faith, because, Livy says, they were ruled justly and with moderation and did not refuse to obey their betters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "Maharbalem cum equitibus in agrum Falernum praedatum dimisit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "usque ad aquas Sinuessanas populatio ea pervenit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "ingentem cladem, fugam tamen terroremque latius Numidae fecerunt"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "nec tamen is terror, cum omnia bello flagrarent, fide socios dimovit, videlicet quia iusto et moderato regebantur imperio nec abnuebant"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's reason the allies stayed loyal while their farms burned",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "9930630018854f460d0dedc7bd1c7d1df7096b34c95f7b06454e25f8290144e8"
+  }
+}

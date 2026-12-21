@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that on the same day Minucius rejoined Fabius; he had been sent to hold with a garrison the pass above Tarracina, a narrow gorge overhanging the sea, so that Hannibal could not get from Sinuessa into Roman land by the Appian Way; with their armies joined, the dictator and the master of horse moved their camp onto the road by which Hannibal would lead his army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-15",
+      "words": "eo forte die Minucius se coniunxerat Fabio, missus ad firmandum praesidio saltum qui super Tarracinam in artas coactus fauces imminent mari, ne ab Sinuessa Poenus Appiae limite pervenire in agrum Romanum posset"
+    },
+    {
+      "source": "livy-latin-22-15",
+      "words": "coniunctis exercitibus dictator ac magister equitum castra in viam deferunt qua Hannibal ducturus erat"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy shows Fabius closing the coast road too",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b4145ba970f5af3a376d24a701da74548151e2830364c7b968e5590fa0312d13"
+  }
+}

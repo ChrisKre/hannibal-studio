@@ -1,0 +1,19 @@
+{
+  "title": "The Punic fleet takes Rome’s supply ships for Spain off Cosa",
+  "facts": [
+    "livy-supply-ships-taken-off-cosa"
+  ],
+  "who": [
+    "gnaeus-servilius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-takes-over-the-army"
+  ]
+}

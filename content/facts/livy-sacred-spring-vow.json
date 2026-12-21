@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says the chief pontiff Lucius Cornelius Lentulus held that a sacred spring could not be vowed without the people's order, and gives the question put to them: if the Roman state were kept safe for the next five years in these wars, with the Carthaginians and with the Gauls this side of the Alps, the Roman people would give to Jupiter what the spring brought forth from their herds of swine, sheep, goats and cattle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-10",
+      "words": "L. Cornelius Lentulus pontifex maximus"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "iniussu populi voveri non posse"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "si res publica populi Romani Quiritium ad quinquennium proximum, sicut velim eam salvam, servata erit hisce duellis, quod duellum populo Romano cum Carthaginiensi est, quaeque duella cum Gallis sunt qui cis Alpes sunt"
+    },
+    {
+      "source": "livy-latin-22-10",
+      "words": "quod ver attulerit ex suillo ovillo caprino bovillo grege"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy records the wording of the vow: five years of safety for a spring of young animals",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "bb936edf04bba64ac3e58e9fda12b1f82c56193ec55c87dea4cc4040afc5d41c"
+  }
+}

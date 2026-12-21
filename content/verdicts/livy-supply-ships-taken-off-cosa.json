@@ -1,0 +1,8 @@
+{
+  "fact": "livy-supply-ships-taken-off-cosa",
+  "hash": "479820a1e5370afb1623b131ad43817a706430be69f4feabe41fdadaff64b868",
+  "verdict": "supported",
+  "reason": "22.11.6-7: a letter from the city that cargo ships carrying supplies 'ab Ostia in Hispaniam ad exercitum' had been taken 'a classe Punica circa portum Cosanum'; the consul at once ordered to Ostia, to man the ships at Rome and Ostia, pursue the enemy fleet and guard the coasts of Italy.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

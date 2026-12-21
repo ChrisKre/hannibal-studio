@@ -14,7 +14,9 @@
   "when": "217 BC",
   "hook": "The two armies face each other a few miles apart",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-camp-near-arpi"
+  ],
   "compared": {
     "hash": "75251109a9007afbcd4090b08a3436f6baf7ae7d3e3aa7dac18795364310dfa3"
   }

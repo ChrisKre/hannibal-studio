@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the decemvirs reported from the books that the vow made to Mars for this war had not been properly performed and must be made again on a larger scale; that great games must be vowed to Jupiter and temples to Venus Erycina and to Mens; that a supplication and a lectisternium be held; and that a sacred spring be vowed if the war went well and the state remained as it had been before the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-9",
+      "words": "quod eius belli causa votum Marti foret, id non rite factum de integro atque amplius faciundum esse"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "ludos magnos et aedes Veneri Erycinae ac Menti vovendas esse et supplicationem lectisterniumque habendum et ver sacrum vovendum"
+    },
+    {
+      "source": "livy-latin-22-9",
+      "words": "si bellatum prospere esset resque publica in eodem quo ante bellum fuisset statu permansisset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "What the Sibylline Books asked of Rome in 217, according to Livy",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "4e50ca429c5eff0cd4484555e6e2e7eb703511523de336c527beae71c554d71b"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the Senate charged the dictator and master of horse to strengthen the city's walls and towers, post guards where they saw fit and break down the bridges over the rivers: they would have to fight for the city and their homes, since they had not been able to protect Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-8",
+      "words": "ut muros turresque urbis firmarent et praesidia disponerent, quibus locis videretur, pontesque rescinderent fluminum"
+    },
+    {
+      "source": "livy-latin-22-8",
+      "words": "pro urbe ac penatibus dimicandum esse, quando Italiam tueri nequissent"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "After Trasimene, Livy's Senate prepares to defend Rome itself",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "cea13181e2cf511441f9781a7004cd415d77f69e7f62cd17c0addff92bd3d4a0"
+  }
+}

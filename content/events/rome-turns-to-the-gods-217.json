@@ -1,0 +1,28 @@
+{
+  "title": "Fabius has the Sibylline Books consulted: vows, a sacred spring, a banquet for the gods",
+  "facts": [
+    "livy-fabius-blames-neglected-rites",
+    "livy-sibylline-prescriptions",
+    "livy-sacred-spring-vow",
+    "livy-lectisternium-and-temples"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-the-delayer"
+  ],
+  "before": [
+    "fabius-takes-over-the-army"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

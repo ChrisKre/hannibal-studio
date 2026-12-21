@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the master of horse Minucius opposed Fabius' sound plans as much as Hannibal did; fierce and hasty in counsel and unrestrained in speech, he called Fabius sluggish instead of a delayer and timid instead of cautious, first among a few and then openly to the crowd, raising himself by running down his superior",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-12",
+      "words": "sed non Hannibalem magis infestum tam sanis consiliis habebat quam magistrum equitum"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "ferox rapidusque in consiliis ac lingua immodicus primo inter paucos, dein propalam in volgus pro cunctatore segnem pro cauto timidum"
+    },
+    {
+      "source": "livy-latin-22-12",
+      "words": "premendoque superiorem"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy sets the words against each other: Minucius calls the delayer sluggish and the cautious man timid",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "8083c6b0cb748834e601a1ed7a5f4c19bca76958e7f94f3c5f5b4767a13129f7"
+  }
+}

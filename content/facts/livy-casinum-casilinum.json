@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says Hannibal ordered his guide to take him to the land of Casinum, having learnt that holding that pass would cut the Romans off from helping their allies; but his Punic speech could not pronounce Latin names, so the guide understood Casilinum, and Hannibal came down through the lands of Allifae, Caiatia and Cales into the Stellatian plain; seeing it shut in by mountains and rivers, he asked where on earth he was, learnt that he would stay at Casilinum that day and that Casinum lay far away, had the guide flogged and crucified to frighten the others, and fortified a camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-13",
+      "words": "ipse imperat duci ut se in agrum Casinatem ducat, edoctus a peritis regionum, si eum saltum occupasset, exitum Romano ad opera ferendam sociis interclusurum"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "sed Punicum abhorrens ab Latinorum nominum pronuntiatione os, Casilinum pro Casino dux ut acciperet fecit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "per Allifanum Caiatinumque et Calenum agrum in campum Stellatem descendit"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "vocatum ducem percunctatur ubi terrarum esset"
+    },
+    {
+      "source": "livy-latin-22-13",
+      "words": "virgisque caeso duce et ad reliquorum terrorem in crucem sublato, castris communitis"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In Livy, a mispronounced name leads Hannibal into the wrong plain, and the guide pays with his life",
+  "status": "compared",
+  "disputed_by": [
+    "hannibal-aims-at-capua-plains"
+  ],
+  "compared": {
+    "hash": "4627e90f71e3fb72a6cc643d2fe330c146a9963264c4ca9e684fb6ed0badf029"
+  }
+}

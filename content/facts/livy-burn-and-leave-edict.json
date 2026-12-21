@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says Fabius proclaimed that people whose towns and forts were unwalled should move to safe places, and that everyone in the region Hannibal was going to pass through should leave the fields, first burning their buildings and spoiling their crops, so that he would find nothing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "ut quibus oppida castellaque immunita essent, uti commigrarent in loca tuta, ex agris quoque demigrarent omnes regionis eius qua iturus Hannibal esset"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "tectis prius incensis ac frugibus corruptis, ne cuius rei copia esset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Livy's Fabius orders Italians to burn their own farms",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "48344d8ddeb329806a996610b8d40a9b4e586b220f21e3aa7a13f3c64011452e"
+  }
+}

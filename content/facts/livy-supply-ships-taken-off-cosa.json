@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says a letter came from Rome that cargo ships carrying supplies from Ostia to the army in Spain had been captured by the Punic fleet near the harbour of Cosa; the consul was at once ordered to Ostia, to man the ships at Rome and Ostia with soldiers and seamen, pursue the enemy fleet and guard the coasts of Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-11",
+      "words": "naves onerarias commeatum ab Ostia in Hispaniam ad exercitum portantes a classe Punica circa portum Cosanum captas esse"
+    },
+    {
+      "source": "livy-latin-22-11",
+      "words": "extemplo consul Ostiam proficisci iussus navibusque quae ad urbem Romanam aut Ostiae essent completis milite ac navalibus sociis persequi hostium classem ac litora Italiae tutari"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "While Hannibal raids by land, in Livy a Punic fleet strikes at Rome's supply line to Spain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "997e39e05f256f5010c75bcca59ef983b6f0d35d406c4a302d321c315d6cc312"
+  }
+}

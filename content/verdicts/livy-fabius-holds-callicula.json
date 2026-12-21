@@ -1,0 +1,9 @@
+{
+  "fact": "livy-fabius-holds-callicula",
+  "hash": "cc7e0b89cb1794f0f7808f6d34ed620a5e064d895f1d5c1866c3c83b39b7a85c",
+  "verdict": "supported",
+  "reason": "Livy Latin 22.15 [1]-[4] gives every part: 'aestatis reliquum extraxit', Hannibal 'destitutus ab spe ... certaminis' seeking winter quarters, the region 'praesentis erat copiae, non perpetuae, arbusta vineaeque', 'per exploratores relata Fabio', the return 'per easdem angustias', 'Calliculam montem et Casilinum occupat modicis praesidiis', and Casilinum 'Volturno flumine dirempta' dividing Falernian from Campanian land. Spillan 22.15 [3] has 'a pretty strong guard', so the hook's contrast holds. The hook's word 'trap' is the studio's framing of the positions Fabius held across Hannibal's way out.",
+  "by": "fact-verifier",
+  "date": "2026-12-21",
+  "doubted": true
+}
