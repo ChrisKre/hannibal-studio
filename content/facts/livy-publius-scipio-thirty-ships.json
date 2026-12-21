@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Publius Scipio, his command extended after his consulship, came to Spain with thirty warships, eight thousand soldiers and a large supply of provisions, landed at Tarraco and joined his brother",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-22",
+      "words": "cum triginta longis navibus et octo milibus militum magnoque commeatu advecto"
+    },
+    {
+      "source": "livy-spillan-22-22",
+      "words": "entered safe the port of Tarraco"
+    },
+    {
+      "source": "livy-spillan-22-22",
+      "words": "formed a junction with his brother"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome sends a second Scipio to Spain with thirty warships and eight thousand men",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-publius-scipio-twenty-ships"
+  ],
+  "compared": {
+    "hash": "b39dc53dd279ae3c37e1b200fcaf76a08c90f1262de774a1d9f4b7f4adf51787"
+  }
+}

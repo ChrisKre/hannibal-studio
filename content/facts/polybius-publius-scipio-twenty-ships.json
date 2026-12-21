@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that after hearing of Gnaeus Scipio's victory at sea the Senate sent Publius Scipio to Iberia with twenty ships to carry on the war with his brother, and that he joined him there",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-97",
+      "words": "they prepared a fleet of twenty ships, and put them under the command of Publius Scipio"
+    },
+    {
+      "source": "polybius-greek-3-97",
+      "words": "ναῦς εἴκοσι"
+    },
+    {
+      "source": "polybius-shuckburgh-3-97",
+      "words": "effected a junction with his brother"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Rome answers a victory at sea by sending a second Scipio to Spain",
+  "status": "compared",
+  "disputed_by": [
+    "livy-publius-scipio-thirty-ships"
+  ],
+  "compared": {
+    "hash": "ee0cff1da75eaaee009cc30dc5d36304bb22484feb6674d6e713e00e58f5710f"
+  }
+}

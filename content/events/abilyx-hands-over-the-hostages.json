@@ -1,0 +1,31 @@
+{
+  "title": "Abilyx hands the Spanish hostages at Saguntum to the Romans",
+  "facts": [
+    "abilyx-frees-the-hostages"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "abilyx-frees-the-hostages"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "publius-scipio-joins-gnaeus"
+  ],
+  "topics": [
+    "spain",
+    "diplomacy"
+  ]
+}

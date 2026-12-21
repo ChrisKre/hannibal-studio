@@ -1,0 +1,22 @@
+{
+  "title": "The Celtiberians beat Hasdrubal twice",
+  "facts": [
+    "livy-celtiberians-beat-hasdrubal"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ebro-sea-battle"
+  ],
+  "topics": [
+    "spain"
+  ]
+}

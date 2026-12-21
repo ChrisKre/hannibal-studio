@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says that with the enemy two miles away, the next day the Carthaginians filled the road between the two camps and skirmished with light troops and cavalry before the Roman rampart; the Roman line held its place, and two hundred Romans and eight hundred of the enemy fell",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-16",
+      "words": "duo inde milia hostes aberant"
+    },
+    {
+      "source": "livy-spillan-22-16",
+      "words": "The following day the Carthaginians filled the whole road between the two camps"
+    },
+    {
+      "source": "livy-spillan-22-16",
+      "words": "The Roman line remained in its position"
+    },
+    {
+      "source": "livy-latin-22-16",
+      "words": "ducenti ab Romanis, octingenti hostium cecidere"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A slow fight that went as the dictator wished: two hundred Roman dead to eight hundred",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2390cd33b7097fe12e6d47e89b6c45863bcf2b3c1d89582ee8cace15b0678726"
+  }
+}

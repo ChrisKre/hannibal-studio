@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fabius-sells-his-farm",
+  "hash": "0eb1fac7b3387ce66fd10f3ff6f1ef7adcbdbda9a2aa895d206af01295e6a5ac",
+  "verdict": "supported",
+  "reason": "Livy 22.23.6-8: the agreement as in the First Punic War, 'argenti pondo bina et selibras in militem', 247 more received by Rome, payment slow because 'non consuluisset patres', and Quintus sent to Rome to sell the 'inviolatum ab hoste agrum' and pay the public debt 'impendio privato'.",
+  "by": "fact-verifier",
+  "date": "2026-12-21"
+}

@@ -22,7 +22,9 @@
   "when": "217 BC",
   "hook": "Minucius catches Hannibal's foragers scattered over the country",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-decimius-version"
+  ],
   "compared": {
     "hash": "77752d1208938a531527531fdb52ee42b34830d57cae493d852abc1dcce43435"
   }

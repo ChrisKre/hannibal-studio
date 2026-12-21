@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that when deserters showed Hannibal the dictator's land, he ordered fire, sword and all violence kept from it alone while everything around was levelled, so that it might look like the price of some secret bargain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-23",
+      "words": "the farm of the dictator having been pointed out to him by deserters"
+    },
+    {
+      "source": "livy-latin-22-23",
+      "words": "omnibus circa solo aequatis ab uno eo ferrum ignemque et vim omnem hostilem abstineri iussit, ut occulti alicuius pacti ea merces videri posset"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal fights Fabius with rumours: the one farm left standing is the dictator's",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7d702e2b68d32704da9581610d26082cdd6164149508d98b66ceb9955240f1f3"
+  }
+}

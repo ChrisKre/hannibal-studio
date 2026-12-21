@@ -1,0 +1,29 @@
+{
+  "claim": "Livy says Fabius, called back to Rome for sacred rites, urged Minucius not only with his authority but with advice and almost with prayers to trust planning rather than fortune, to copy him rather than Sempronius and Flaminius, and not to think nothing had been done by wearing out the summer in baffling the enemy, since doctors too sometimes achieve more by rest than by action; the warning was in vain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-18",
+      "words": "inde sacrorum causa Romam revocatus"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "with advice and almost with prayers, that he would trust rather to prudence than fortune; and imitate him as a general rather than Sempronius and Flaminius"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "physicians too sometimes gained more by rest than by motion and action"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "Having thus unavailingly admonished the master of the horse, he set out for Rome"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Fabius leaves for Rome and leaves his army to a master of the horse who will not listen",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "3e3de9abd5205fbc1458adc5886dbee1fe7049aff57ab0f3497e2ff9d9531885"
+  }
+}

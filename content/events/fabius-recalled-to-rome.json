@@ -1,0 +1,26 @@
+{
+  "title": "Fabius is called to Rome and warns Minucius",
+  "facts": [
+    "livy-fabius-warns-minucius"
+  ],
+  "who": [
+    "fabius",
+    "minucius"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-feints-toward-rome"
+  ],
+  "before": [
+    "minucius-strikes-at-geronium"
+  ],
+  "topics": [
+    "command"
+  ]
+}

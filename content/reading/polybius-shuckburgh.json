@@ -92,6 +92,51 @@
         "praetor-great-battle"
       ],
       "note": "Read beside Livy 22.7, with the Greek: Shuckburgh drops the Italians' freedom (ἐλευθερίας) from Hannibal's words. Livy's Latin has 2,500 Punic dead against Polybius' 1,500 (rival linked)."
+    },
+    "3.95": {
+      "date": "2026-12-21",
+      "hash": "4bf38f2203cf822e26564fb9ad30aee173d4e3249994e38a012b35387a2594a0",
+      "facts": [
+        "ebro-mouth-sea-battle"
+      ],
+      "covered": [],
+      "note": "Read as a witness to Livy 22.19 (Greek: Ἀμίλκαν, Hamilcar)."
+    },
+    "3.96": {
+      "date": "2026-12-21",
+      "hash": "e6525fbfc8ab793f2bf54aa2653a45cf0e4f5cf28731e4ff8719b66e0949db39",
+      "facts": [
+        "ebro-mouth-sea-battle"
+      ],
+      "covered": [],
+      "note": "Read as a witness to Livy 22.19-20. The Carthaginian fleet of seventy and Servilius’ cruise to Cercina and Cossyrus not written."
+    },
+    "3.97": {
+      "date": "2026-12-21",
+      "hash": "6d851a6543d260a2c3995176be673817420c9a481fb65dec5404066eb51881c0",
+      "facts": [
+        "polybius-publius-scipio-twenty-ships"
+      ],
+      "covered": [],
+      "note": "Read with the Greek (ναῦς εἴκοσι). The camp near the temple of Aphrodite, forty stades from Saguntum, not written."
+    },
+    "3.98": {
+      "date": "2026-12-21",
+      "hash": "88d9b597a0e91af5769a007b93f953074b16c060b40f73f20c543b4455f7cb74",
+      "facts": [
+        "abilyx-frees-the-hostages"
+      ],
+      "covered": [],
+      "note": "Read as a witness to Livy 22.22."
+    },
+    "3.99": {
+      "date": "2026-12-21",
+      "hash": "4591d0a6b05b804a5061daca8503e76b03c0eb837ce5bfe07c997d3f676d9783",
+      "facts": [
+        "abilyx-frees-the-hostages"
+      ],
+      "covered": [],
+      "note": "Read as a witness to Livy 22.22. Bostar in danger of his life not written."
     }
   }
 }

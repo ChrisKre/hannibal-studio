@@ -1,0 +1,40 @@
+{
+  "claim": "Livy reports that some writers say there was a pitched battle at Geronium: the Carthaginians were driven to their camp, a sally turned the fear onto the Romans, and the fight was restored when the Samnite Numerius Decimius of Bovianum, bringing eight thousand foot and five hundred horse on the dictator's orders, appeared behind Hannibal and seemed to be Fabius coming from Rome; Hannibal withdrew, two forts were stormed, six thousand of the enemy and about five thousand Romans fell, yet Rome heard of a great victory",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-22-24",
+      "words": "iusta quoque acie et conlatis signis dimicatum quidam auctores sunt"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "the battle was restored by the arrival of Numerius Decimius the Samnite"
+    },
+    {
+      "source": "livy-latin-22-24",
+      "words": "octo milia peditum et equites quingentos"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "seemed to both parties to be a fresh reinforcement coming with Quintus Fabius from Rome"
+    },
+    {
+      "source": "livy-latin-22-24",
+      "words": "sex milia hostium caesa, quinque admodum Romanorum"
+    },
+    {
+      "source": "livy-spillan-22-24",
+      "words": "intelligence was conveyed to Rome of a signal victory"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "In another version, a near-equal bloodbath was sold to Rome as a great victory",
+  "status": "compared",
+  "disputed_by": [
+    "livy-minucius-takes-the-hill",
+    "minucius-attacks-foragers"
+  ],
+  "compared": {
+    "hash": "8f43463eccc77da9dcb7fc7b7cacd0df16487bc83a759ac61111aa9777a21de2"
+  }
+}

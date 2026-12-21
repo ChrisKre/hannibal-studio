@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says Fabius also crossed the pass and camped on a high, fortified spot above Allifae; Hannibal, pretending to make for Rome through Samnium, went back plundering as far as the Paeligni, while Fabius marched along the ridges between him and Rome; then Hannibal turned back to Apulia and reached Geronium, and Fabius fortified a camp in the land of Larinum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-22-18",
+      "words": "took up a position above Allifae, in a strong and elevated place"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "Then Hannibal, pretending to march to Rome through Samnium, came back as far as the Peligni, spreading devastation"
+    },
+    {
+      "source": "livy-latin-22-18",
+      "words": "Fabius medius inter hostium agmen urbemque Romam iugis ducebat nec absistens nec congrediens"
+    },
+    {
+      "source": "livy-spillan-22-18",
+      "words": "going back again to Apulia, reached Geronium"
+    },
+    {
+      "source": "livy-latin-22-18",
+      "words": "dictator in Larinati agro castra communiit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Hannibal pretends to march on Rome; Fabius keeps his army between them",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b28e1d251df235c656cff5aca6d4c998def83e44f1260f4409d2410e621540f7"
+  }
+}
