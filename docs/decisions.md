@@ -2,6 +2,15 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 22 December 2026: the script from the beat sheet is good enough to go on
+
+Owner, 22 Dec, on `rhone-uebergang-b`: "ok, not perfect yet", to be refined at a later stage, because scenes and animations need refining as well.
+
+| Decision | Why |
+|---|---|
+| **Work goes on from `rhone-uebergang-b`; its refinement comes later, together with the scenes.** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)) Until then episode 4 keeps pointing at the old script | The scenes, storyboard, voice and music hang on the old script's beat ids; one pass over all of them is less work than two |
+| **Showrunner and Dramaturg are switched on**, Saturdays; the other runs stay paused | He had tied their start to his verdict on this script |
+
 ## 17 December 2026: the routines follow the new steps
 
 Owner, 17 Dec, thread "Apply feedback on script and agent harness": the routines are to make the whole series over time, using the new roles. He picked the second row on a card; the other rows are the proposal that card came with, and merging the pull request that adds this table decides them. The chain is in [routines](routines.md#the-chain).
@@ -9,7 +18,7 @@ Owner, 17 Dec, thread "Apply feedback on script and agent harness": the routines
 | Decision | Why |
 |---|---|
 | **Propose no longer writes script beats** (replaces that part of the 7 Dec decision on [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)). It names the approved stories that new facts touch | A sentence added at night would go round the beat sheet the owner approved |
-| **The Showrunner and a new weekly Dramaturg run are to be switched on** (owner's pick on a card, 17 Dec). The Dramaturg writes one beat sheet a week, at most two episodes ahead of the one in production, and never while a Story pull request is open | At most one Story yes a week; sheets do not go stale. Not scheduled yet: every routine has been paused since 20 Dec, so the owner is asked again first |
+| **The Showrunner and a new weekly Dramaturg run are to be switched on** (owner's pick on a card, 17 Dec). The Dramaturg writes one beat sheet a week, at most two episodes ahead of the one in production, and never while a Story pull request is open | At most one Story yes a week; sheets do not go stale. Switched on 22 Dec |
 | **A Writer run is defined and waits** until he has judged the script written by hand from the first sheet | A role runs unattended only after its work was seen once |
 | **Storyboard, scene and film stay by hand** | They need renders and his eye |
 

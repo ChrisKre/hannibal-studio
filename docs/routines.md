@@ -18,7 +18,7 @@ How the routines make the series, in the order of the [workflow](workflow.md):
 | Script to film | By hand, in threads | — | Yes 2 (Storyboard), 3 (Film), 4 (Release) |
 | All of it | Product owner | Weekly | A report |
 
-**State on 22 Dec 2026:** Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs. Showrunner, Dramaturg and Writer have never run. The owner says when each starts.
+**State on 22 Dec 2026:** Showrunner and Dramaturg are switched on; their first runs are on Saturday, 26 Dec. Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs; the owner says when they start again. The Writer is not switched on.
 
 ## What reaches the owner
 
@@ -110,9 +110,9 @@ Turns one `ready` story or bug into one pull request. **Not scheduled yet.** It 
 
 Hard rules, besides AGENTS.md: one issue per run; never push to `main`; never merge; never start the next plan step; never write German script text; never touch `content/checks/`, `content/verdicts/`, `content/scripts/`, `content/scenes/`.
 
-## Showrunner: weekly (defined, not switched on)
+## Showrunner: weekly
 
-Decided by the owner on 8 Dec 2026 ([decisions](decisions.md), [#226](https://github.com/ChrisKre/hannibal-studio/issues/226)): a weekly routine **after one run by hand** (hand run 1, 8 Dec: episodes 1 to 7, in `content/series/plan.json`). **Not scheduled yet**: the owner switches it on once he has seen the hand run. Planned: Saturdays 06:17 Berlin, after the week's Read, Propose and Verify runs. It needs no library (it reads facts' claims and hooks, not book passages). Role: [showrunner](design/roles/showrunner.md); format: [content](content.md#series-plan-contentseriesplanjson).
+Decided by the owner on 8 Dec 2026 ([decisions](decisions.md), [#226](https://github.com/ChrisKre/hannibal-studio/issues/226)): a weekly routine **after one run by hand** (hand run 1, 8 Dec: episodes 1 to 7, in `content/series/plan.json`). Switched on 22 Dec 2026: Saturdays 06:17 Berlin, after the week's Read, Propose and Verify runs. It needs no library (it reads facts' claims and hooks, not book passages). Role: [showrunner](design/roles/showrunner.md); format: [content](content.md#series-plan-contentseriesplanjson).
 
 1. Read [AGENTS.md](../AGENTS.md), the [series brief](series-brief.md), [storytelling](storytelling.md), the [series structure](design/series-structure.md), the role, and `content/series/plan.json`. **Stop** if a Showrunner pull request (`routine/showrunner-*`) is still open.
 2. **The owner's comments first**: open `lane:script` issues for the showrunner, and comments under `series:` in the Episode pages store. Answer every one in `replies` (`answered` with this run's id in `changed_in`, or `declined` with why) and make the change it asks, within the rules.
@@ -124,9 +124,9 @@ Decided by the owner on 8 Dec 2026 ([decisions](decisions.md), [#226](https://gi
 
 Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues); never write facts, events, verdicts, reviews, beats, briefs, scenes or episode files; never change a title, question, number or status; a cliffhanger or callback names only what its facts say.
 
-## Dramaturg: weekly (defined, not switched on)
+## Dramaturg: weekly
 
-Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Planned: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](design/roles/dramaturg.md); format: [content](content.md#beat-sheets-contentbeatsheetsepisodejson).
+Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Switched on 22 Dec 2026: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](design/roles/dramaturg.md); format: [content](content.md#beat-sheets-contentbeatsheetsepisodejson).
 
 1. Read [AGENTS.md](../AGENTS.md), [workflow](workflow.md), the [series brief](series-brief.md), [storytelling](storytelling.md) and the role.
 2. **Stop** if a Story pull request (a title starting "Yes: story") is still open: the owner gets one at a time.
@@ -142,7 +142,7 @@ Hard rules, besides AGENTS.md: write only `content/beatsheets/` and issues; one 
 
 ## Writer: when a story is approved (defined, not switched on)
 
-Proposed to the owner on 17 Dec 2026, not switched on: it starts only after he has judged the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)). Until then scripts are written in a thread. Planned as a step after the Dramaturg run: an approved sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
+Proposed to the owner on 17 Dec 2026, not switched on: the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)) is "ok, not perfect yet" (owner, 22 Dec), so it waits until that script is refined. Until then scripts are written in a thread. Planned as a step after the Dramaturg run: an approved sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
 
 1. **Stop** if a Writer pull request is still open, or no approved sheet lacks its script.
 2. Write the script from the sheet; a fresh `fact-checker` agent, then the [drama check](design/roles/drama-check.md) by a fresh reader. One revision on their findings, then the `fact-checker` again. An unsupported sentence comes out.
