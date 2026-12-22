@@ -194,9 +194,17 @@ export interface LandTile {
   west: number;
   north: number;
   mpp: number;
-  land: HTMLCanvasElement;
-  hatch: HTMLCanvasElement;
-  woods: HTMLCanvasElement;
+  land: HTMLCanvasElement | ImageBitmap;
+  hatch: HTMLCanvasElement | ImageBitmap;
+  woods: HTMLCanvasElement | ImageBitmap;
+}
+
+/** Paints tiles in the background for a page that must not wait (the editor, paint-store.ts). Never used for a film. */
+export interface TilePainter {
+  /** Asks for a tile. False when it cannot be painted in the background: then the frame paints it itself. */
+  ask(key: string, tx: number, ty: number, mpp: number): boolean;
+  /** Stand-ins cut from coarser tiles until the real ones are in, with the level each was cut from. */
+  rough: Map<string, { from: number; tile: LandTile }>;
 }
 
 const css = (q: Rgb) => `rgb(${q[0] | 0},${q[1] | 0},${q[2] | 0})`;
@@ -285,16 +293,59 @@ export function paintTile(s: LandSource, theme: Theme, tx: number, ty: number, m
   return { west, north, mpp, land, hatch, woods };
 }
 
-/** The tiles a view needs at a level, painted on first use and kept in `cache`. */
-export function tilesFor(s: LandSource, theme: Theme, cache: Map<string, LandTile>, view: { x: number; y: number; mpu: number }, W: number, H: number, scale: number, mpp: number): LandTile[] {
+export const tileKey = (tx: number, ty: number, mpp: number) => `${mpp}:${tx}:${ty}`;
+
+/** Which tiles a view needs at a level: column and row. */
+export function tilesIn(view: { x: number; y: number; mpu: number }, W: number, H: number, scale: number, mpp: number): [number, number][] {
   const side = TILE_PX * mpp;
   const [hw, hh] = [((W / scale) * view.mpu) / 2, ((H / scale) * view.mpu) / 2];
-  const out: LandTile[] = [];
+  const out: [number, number][] = [];
   for (let ty = Math.floor((view.y - hh) / side); ty <= Math.floor((view.y + hh) / side); ty++)
-    for (let tx = Math.floor((view.x - hw) / side); tx <= Math.floor((view.x + hw) / side); tx++) {
-      const key = `${mpp}:${tx}:${ty}`;
-      if (!cache.has(key)) cache.set(key, paintTile(s, theme, tx, ty, mpp));
-      out.push(cache.get(key)!);
+    for (let tx = Math.floor((view.x - hw) / side); tx <= Math.floor((view.x + hw) / side); tx++) out.push([tx, ty]);
+  return out;
+}
+
+/** A tile cut from the finest coarser tile that is in, blown up; null when none covers it. */
+function roughTile(cache: Map<string, LandTile>, rough: TilePainter["rough"], tx: number, ty: number, mpp: number): LandTile | null {
+  const key = tileKey(tx, ty, mpp);
+  for (let k = 2; mpp * k <= 64; k *= 2) {
+    const [px, py] = [Math.floor(tx / k), Math.floor(ty / k)];
+    const parent = cache.get(tileKey(px, py, mpp * k));
+    if (!parent) continue;
+    const old = rough.get(key);
+    if (old?.from === mpp * k) return old.tile;
+    const n = TILE_PX / k;
+    const cut = (from: LandTile["land"]) => {
+      const c = document.createElement("canvas");
+      [c.width, c.height] = [TILE_PX, TILE_PX];
+      c.getContext("2d")!.drawImage(from, (tx - px * k) * n, ((py + 1) * k - ty - 1) * n, n, n, 0, 0, TILE_PX, TILE_PX);
+      return c;
+    };
+    const side = TILE_PX * mpp;
+    const tile = { west: tx * side, north: (ty + 1) * side, mpp, land: cut(parent.land), hatch: cut(parent.hatch), woods: cut(parent.woods) };
+    rough.set(key, { from: mpp * k, tile });
+    return tile;
+  }
+  return null;
+}
+
+/**
+ * The tiles a view needs at a level, painted on first use and kept in `cache`. With a `painter` the missing ones are
+ * asked for instead, and a rough stand-in (or nothing) takes their place in this frame.
+ */
+export function tilesFor(s: LandSource, theme: Theme, cache: Map<string, LandTile>, view: { x: number; y: number; mpu: number }, W: number, H: number, scale: number, mpp: number, painter?: TilePainter): LandTile[] {
+  const out: LandTile[] = [];
+  for (const [tx, ty] of tilesIn(view, W, H, scale, mpp)) {
+    const key = tileKey(tx, ty, mpp);
+    if (!cache.has(key)) {
+      if (painter?.ask(key, tx, ty, mpp)) {
+        const stand = roughTile(cache, painter.rough, tx, ty, mpp);
+        if (stand) out.push(stand);
+        continue;
+      }
+      cache.set(key, paintTile(s, theme, tx, ty, mpp));
     }
+    out.push(cache.get(key)!);
+  }
   return out;
 }

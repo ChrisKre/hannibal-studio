@@ -12,11 +12,13 @@
  *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object
  *   GET  /elements?scene=&target=  what a group could be drawn as instead: released first, drafts marked (#252)
  *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
- *   POST /session/apply            {ops, note?} as one batch by the owner
+ *   POST /session/apply            {ops, note?} as one batch by the owner; with ?checks=later (also undo, redo, discard)
+ *                                  the answer does not wait for the checks, and the page asks /checks itself (#369)
  *   POST /session/undo | /redo     the last batch back, or again
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
  *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
+ *   GET|POST /painted…            the painted map saved on disk, for the editor alone (#371, src/studio/painted.ts)
  *   GET  /sound/plan|stem?scene=   the scene's sound: plan, and a stem per track as WAV (#334, src/sound/serve.ts)
  */
 import { spawn } from "node:child_process";
@@ -35,6 +37,7 @@ import { Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
+import { paintedRoute } from "./painted.ts";
 
 /** One line of the scene list: what the scene is, and whether it can be shown now (and if not, why). */
 export interface SceneEntry {
@@ -213,19 +216,20 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       if (url.pathname.startsWith("/session/") && req.method === "POST") {
         const what = url.pathname.slice(9);
+        const checksNow = (scenes: string[]) => (url.searchParams.get("checks") === "later" ? {} : checksOf(scenes));
         try {
           if (what === "apply") {
             const given = JSON.parse((await body(req)).toString("utf8") || "{}") as { ops?: unknown; note?: unknown };
             const outcome = studio.apply(given.ops as Parameters<Studio["apply"]>[0], "owner", typeof given.note === "string" && given.note ? { note: given.note } : {});
-            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksOf(outcome.scenes), session: sessionState(studio) });
+            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksNow(outcome.scenes), session: sessionState(studio) });
           }
           if (what === "undo" || what === "redo") {
             const outcome = what === "undo" ? studio.undo() : studio.redo();
-            return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksOf(outcome?.scenes ?? []), session: sessionState(studio) });
+            return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksNow(outcome?.scenes ?? []), session: sessionState(studio) });
           }
           if (what === "discard") {
             const scenes = studio.discard({ force: url.searchParams.get("force") === "1" });
-            return send(res, 200, { scenes, checks: checksOf(scenes), session: sessionState(studio) });
+            return send(res, 200, { scenes, checks: checksNow(scenes), session: sessionState(studio) });
           }
           if (what === "keep") {
             // No keep while a touched scene breaks the checks (#253): errors block, warnings do not.
@@ -241,6 +245,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       // The scene's sound (#334): its plan and stems, rendered from the files as they are now.
       if (req.method === "GET" && soundRoute(root, url, res)) return;
+      if (await paintedRoute(root, opts.code ?? root, url, req, res)) return;
       if (req.method !== "GET") {
         res.statusCode = 405;
         res.end();

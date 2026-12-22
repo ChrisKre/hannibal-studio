@@ -6,7 +6,8 @@ import { place, resolve, type RouteFile, type Scene, type SceneFile, type Script
 import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { type Assets, snowSheet, snowSpot } from "./frame.ts";
 import { load, sheet } from "./ground.ts";
-import { LAYERS, paintStage, type RealmsInput } from "./painted.ts";
+import type { PaintStore } from "./paint-store.ts";
+import { LAYERS, type Painted, paintShared, paintStage, type RealmsInput } from "./painted.ts";
 import { loadFonts } from "./signs.ts";
 import { COUNTER_STYLES, type Look, RUNGS, THEMES, themeFor } from "./theme.ts";
 
@@ -33,7 +34,7 @@ const json = async <T>(url: string): Promise<T> => {
   return (await r.json()) as T;
 };
 
-export async function loadScene(name: string, look: Look = { look: "fresco" }): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+export async function loadScene(name: string, look: Look = { look: "fresco" }, store?: PaintStore): Promise<{ scene: Scene; assets: Assets; script: Script }> {
   const file = await json<SceneFile>(`/content/scenes/${name}.json`);
   const [script, route] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
@@ -41,15 +42,29 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }): 
   ]);
   // Beat lengths from the narration where it exists and still matches the script (#116); none yet is no error.
   const voice = !file.timing.voice ? null : await fetch(`/content/voice/${file.script}.json`).then((r) => (r.ok ? (r.json() as Promise<VoiceFile>) : null), () => null);
-  return loadSceneFile(file, script, route, look, voiceSeconds(script, voice, file.timing.pause));
+  return loadSceneFile(file, script, route, look, voiceSeconds(script, voice, file.timing.pause), store);
 }
 
-/** A scene given as its file and script (a card, src/scene/cards.ts), with known beat lengths: its stage, painted. */
-export async function loadSceneFile(file: SceneFile, script: Script, route: RouteFile | null, look: Look = { look: "fresco" }, seconds: Record<string, number> = {}): Promise<{ scene: Scene; assets: Assets; script: Script }> {
-  const map = await load(`/stages/${file.stage}`);
+/**
+ * A scene given as its file and script (a card, src/scene/cards.ts), with known beat lengths: its stage, painted.
+ * With a `store` (the editor) the stage and its paintings are kept from load to load and painted in the background.
+ */
+export async function loadSceneFile(file: SceneFile, script: Script, route: RouteFile | null, look: Look = { look: "fresco" }, seconds: Record<string, number> = {}, store?: PaintStore): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+  const map = store ? await store.stage(file.stage) : await load(`/stages/${file.stage}`);
   const scene = resolve(file, script, route, seconds, stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
-  const assets: Assets = { ...map, stage, ground: sheet(map.stage, map.relief), snow: snowSheet(stage, map.relief, snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }) };
+  const [spot, lying] = [snowSpot(scene), file.snow ?? { above_m: 1e9, soft_m: 1, radius_km: 1 }];
+  const snow = () => snowSheet(stage, map.relief, spot, lying);
+  let ground: HTMLCanvasElement | undefined;
+  const assets: Assets = {
+    ...map,
+    stage,
+    // Only fresco draws this sheet, so it is painted when it is first asked for.
+    get ground() {
+      return (ground ??= store ? store.once("ground", file.stage, () => sheet(map.stage, map.relief)) : sheet(map.stage, map.relief));
+    },
+    snow: store ? store.once("snow", JSON.stringify([file.stage, spot, lying]), snow) : snow(),
+  };
   if (look.look === "painted") {
     const theme = themeFor(THEMES.hannibal!, file.stage);
     await loadFonts(theme);
@@ -58,8 +73,15 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
     // One painting per rung the time track uses; a rung asked for on the command line replaces them all.
     const rungs = look.light ? [look.light] : [...new Set(scene.file.time.map((k) => (k.light === "night" ? "evening" : k.light)))];
     if (!rungs.length) rungs.push(theme.light);
-    assets.paintings = {};
-    for (const r of rungs) assets.paintings[r] = paintStage(map.stage, map.relief, near, theme, r, look.counters, map.rivers);
+    let painted: Painted[];
+    if (store) painted = await store.paintings(file.stage, map, near, theme, rungs, look.counters);
+    else {
+      const shared = paintShared(map.stage, map.relief, theme, map.rivers);
+      painted = rungs.map((r) => paintStage(map.stage, map.relief, near, theme, r, look.counters, map.rivers, shared));
+      // The land knows no light: every rung uses the same tiles.
+      for (const p of painted) p.landTiles = painted[0]!.landTiles;
+    }
+    assets.paintings = Object.fromEntries(rungs.map((r, i) => [r, painted[i]!]));
     assets.painted = assets.paintings[rungs[0]!];
     if (look.light) assets.fixedLight = true;
     // The realms a scene shows (#213): each campaign's realm file and the shared border lines, once.
