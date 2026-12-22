@@ -91,13 +91,15 @@ export function soundPlayer(scene: string, say: (text: string) => void = () => {
     const r = await fetch(`/sound/plan?scene=${encodeURIComponent(scene)}${take ? `&take=${encodeURIComponent(take)}` : ""}`);
     if (!r.ok) throw new Error(`/sound/plan: ${r.status} ${await r.text()}`);
     const body = (await r.json()) as { plan: Plan; takes: { id: string; de: string; what: string }[] };
+    // An edit that leaves the sound as it is needs no new stems.
+    const same = JSON.stringify(body.plan) === JSON.stringify(plan) && tracks.every((t) => buffers[t]);
     plan = body.plan;
     take = plan.take;
     select.replaceChildren(...body.takes.map((x) => el("option", { value: x.id, title: x.what }, `Musik: ${x.de}`)));
     select.value = take;
     select.title = `Gehört wird ${take} (${plan.take_from === "first" ? "die erste Fassung" : plan.take_from === "asked" ? "hier gewählt" : plan.take_from === "picked for this scene" ? "für diese Szene gewählt" : "am häufigsten gewählt"})`;
     note.textContent = plan.placeholders.length ? `Platzhalter: ${plan.placeholders.map((t) => NAMES[t]).join(", ")}` : "";
-    await Promise.all(tracks.map(stem));
+    if (!same) await Promise.all(tracks.map(stem));
     say("");
   };
   const ready = load().catch((e: Error) => {

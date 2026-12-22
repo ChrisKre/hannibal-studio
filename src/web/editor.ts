@@ -9,6 +9,7 @@
 import { momentOf, type Scene, type Script, type View } from "../scene/model.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
+import { PaintStore } from "./paint-store.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease } from "../scene/model.ts";
@@ -130,7 +131,9 @@ export async function main(): Promise<void> {
   const look = lookOf(query);
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
-  let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look);
+  // The stage and its paintings stay from edit to edit; what is missing is painted by workers (#369, #370, #371).
+  const store = new PaintStore((text) => (document.getElementById("status")!.textContent = text));
+  let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look, store);
   document.body.textContent = "";
 
   const canvas = el("canvas");
@@ -194,7 +197,27 @@ export async function main(): Promise<void> {
   let selected: string | null = null;
   let all: Obj[] = [];
   /** What the scene's checks say now (#253): errors, warnings and the object each names. */
-  let checks: Checks = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Checks> }).checks?.[name] ?? { errors: [], warnings: [], objects: {} };
+  let checks: Checks = { errors: [], warnings: [], objects: {} };
+  let checking = 0;
+  /** Asks for the checks after the picture is there (#369); an answer that a later edit overtook is dropped. */
+  const recheck = async () => {
+    const mine = ++checking;
+    checkBox.replaceChildren(el("div", {}, el("b", {}, "Prüfungen "), "laufen …"));
+    let now: Checks | undefined;
+    try {
+      now = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Checks> }).checks?.[name];
+    } catch {
+      /* said below */
+    }
+    if (mine !== checking) return;
+    checks = now ?? { errors: ["die Prüfungen haben nicht geantwortet"], warnings: [], objects: {} };
+    showChecks();
+    showLayers();
+    // A question the inspector asks stays open.
+    if (!inspector.querySelector(".ask")) showInspector();
+    if (session) showSession();
+    redraw();
+  };
   const showChecks = () => {
     const line = (text: string, cls: string) => {
       const d = el("div", { class: cls }, text);
@@ -500,15 +523,29 @@ export async function main(): Promise<void> {
     redraw();
   };
 
-  /** Loads the scene again from its file, keeping the second and the camera: what the page shows is what is on disk. */
+  /** The tiles the scene's own camera will need, painted ahead while nothing else is asked for. */
+  const paintAhead = () => {
+    const views: View[] = [];
+    for (let s = 0; s <= scene.seconds; s++) views.push(momentOf(scene, s).view);
+    store.ahead(views, canvas.width, canvas.height, Math.min(canvas.width, canvas.height) / UNITS);
+  };
+  let loading = 0;
+  /**
+   * Loads the scene again from its file, keeping the second and the camera: what the page shows is what is on disk. The
+   * painted stage stays (paint-store.ts); a stage or realms rebuilt meanwhile show when the page is opened again.
+   */
   const reload = async () => {
-    ({ scene, assets, script } = await loadScene(name, look));
+    const mine = ++loading;
+    const next = await loadScene(name, look, store);
+    if (mine !== loading) return;
+    ({ scene, assets, script } = next);
     slider.max = String(scene.seconds);
     title.textContent = scene.file.title;
     buildBeats();
     showLayers();
     showInspector();
     setTime(t);
+    paintAhead();
     // The beats may have moved: the sound follows the file too.
     void sound.reload();
   };
@@ -574,13 +611,9 @@ export async function main(): Promise<void> {
   };
   /** One session action; the scene is loaded again when the action wrote its file. */
   const act = async (path: string, payload?: unknown) => {
-    const r = await sessionCall(path, payload);
+    const r = await sessionCall(`${path}${path.includes("?") ? "&" : "?"}checks=later`, payload);
     session = r.session;
     message = null;
-    if (r.checks?.[name]) {
-      checks = r.checks[name]!;
-      showChecks();
-    }
     if (r.refused) {
       if (path === "/session/discard" && session.outside.length) {
         ask(`${r.refused}. Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
@@ -594,7 +627,10 @@ export async function main(): Promise<void> {
       message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
     }
     showSession();
-    if (r.scenes?.includes(name)) await reload();
+    if (r.scenes?.includes(name)) {
+      await reload();
+      void recheck();
+    }
     return r;
   };
   session = (await (await fetch("/session")).json()) as Session;
@@ -743,12 +779,15 @@ export async function main(): Promise<void> {
   addEventListener("resize", () => {
     size();
     redraw();
+    paintAhead();
   });
   size();
   setFree(true);
   showLayers();
   showInspector();
-  showChecks();
+  void recheck();
+  store.changed = redraw;
+  paintAhead();
   addEventListener("keydown", (e) => {
     if (e.key === "Escape") select(null);
   });

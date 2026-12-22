@@ -18,7 +18,7 @@ import { riverWidth } from "./ground.ts";
 import { forward, type Projection } from "../geo/projection.ts";
 import { type Borders, FADE_KM, holds, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
 import { drawMoods, type MoodNow } from "./moods.ts";
-import { landIn, type LandSource, type LandTile, levelsFor, tilesFor } from "./land.ts";
+import { landIn, type LandSource, type LandTile, levelsFor, type TilePainter, tilesFor } from "./land.ts";
 import type { CounterStyle, Light, Rgb, Rung, Theme } from "./theme.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -232,7 +232,8 @@ export interface Box {
 }
 /** A painted sheet: a canvas, where its top left corner lies on the stage, and its metres per pixel. */
 export interface Sheet {
-  canvas: HTMLCanvasElement;
+  /** A bitmap where a worker painted the sheet or it was loaded from disk (paint-store.ts). */
+  canvas: HTMLCanvasElement | ImageBitmap;
   west: number;
   north: number;
   mpp: number;
@@ -420,11 +421,18 @@ export interface Painted {
   /** The land of pictures up to about 100 km (land.ts), painted in tiles on first use; none if the theme has no land. */
   landSource: LandSource | null;
   landTiles: Map<string, LandTile>;
+  /** The editor's: paints missing land tiles in the background. Without it (stills, films) a frame waits for its tiles. */
+  tilePainter?: TilePainter;
 }
+
+/** What does not depend on the light, so every rung of a stage uses the same: the river's banks and the land as a mask. */
+export type SharedSheets = Pick<Painted, "banks" | "land">;
+/** What one rung of light changes. */
+export type LitSheets = Pick<Painted, "wideGround" | "wideWoods" | "nearGround" | "nearWoods" | "shade">;
 
 /** Fades a sheet's edges out, so that they never show while it fades in over the wide one. */
 function feather(sh: Sheet): void {
-  const c = sh.canvas.getContext("2d")!;
+  const c = (sh.canvas as HTMLCanvasElement).getContext("2d")!;
   const [cw, ch, f] = [sh.canvas.width, sh.canvas.height, 0.12];
   c.globalCompositeOperation = "destination-in";
   for (const g of [c.createLinearGradient(0, 0, cw, 0), c.createLinearGradient(0, 0, 0, ch)]) {
@@ -442,27 +450,31 @@ function feather(sh: Sheet): void {
  * Paints the sheets. The wide ones cover the stage at its own cell size. The near ones cover the route with 4 km
  * round it at 6 m a pixel (never finer than a third of a cell), and fade in as the camera comes close.
  */
-export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light, counters: CounterStyle = theme.counters, rivers?: Rivers): Painted {
+export function paintStage(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung = theme.light, counters: CounterStyle = theme.counters, rivers?: Rivers, shared: SharedSheets = paintShared(stage, relief, theme, rivers)): Painted {
+  return assemble(stage, relief, theme, rung, counters, shared, paintLit(stage, relief, route, theme, rung));
+}
+
+/** The sheets of a stage and a light, with what is made for the picture as it is drawn. */
+export function assemble(stage: Stage, relief: Uint8Array, theme: Theme, rung: Rung, counters: CounterStyle, shared: SharedSheets, lit: LitSheets): Painted {
+  return { theme, rung, counters, ...shared, ...lit, paper: new Map(), haze: haze(), landSource: theme.land ? { stage, relief } : null, landTiles: new Map() };
+}
+
+export function paintShared(stage: Stage, relief: Uint8Array, theme: Theme, rivers?: Rivers): SharedSheets {
+  return { banks: rivers ? paintBanks(stage, relief, rivers, theme) : null, land: landSheet(stage, relief) };
+}
+
+export function paintLit(stage: Stage, relief: Uint8Array, route: [number, number][], theme: Theme, rung: Rung): LitSheets {
   const light = theme.lights[rung];
   const T = terrain(stage, relief, light);
   const b = stage.box;
   const wide: Box = { west: b.west, north: b.north, width: b.east - b.west, height: b.north - b.south };
   const k = b.cell / 20;
-  const p: Painted = {
-    theme,
-    rung,
-    counters,
+  const p: LitSheets = {
     wideGround: paintGround(T, theme, light, wide, b.cell, 260 * k, 0.5),
     wideWoods: paintWoods(T, theme, wide, b.cell, 110 * k, 55 * k),
     nearGround: null,
     nearWoods: null,
-    paper: new Map(),
-    haze: haze(),
-    banks: rivers ? paintBanks(stage, relief, rivers, theme) : null,
     shade: shadeSheet(T, b),
-    land: landSheet(T, b),
-    landSource: theme.land ? { stage, relief } : null,
-    landTiles: new Map(),
   };
   if (route.length > 1) {
     const margin = 4000;
@@ -918,9 +930,9 @@ export function drawPainted(
   // The land, over the ground: two tile levels crossfaded as the camera zooms (land.ts).
   const lin = p.theme.land && p.landSource ? landIn(p.theme.land, view.mpu) : { land: 0, woods: 0 };
   const lv = levelsFor(view.mpu, scale);
-  const tiles = lin.land > 0.003 ? tilesFor(p.landSource!, p.theme, p.landTiles, view, W, H, scale, lv.fine) : [];
-  const coarse = lin.land > 0.003 && lv.f > 0.003 ? tilesFor(p.landSource!, p.theme, p.landTiles, view, W, H, scale, lv.coarse) : [];
-  const tile = (t: LandTile, c: HTMLCanvasElement, alpha: number) => drawSheet(ctx, { canvas: c, west: t.west, north: t.north, mpp: t.mpp }, P, view, scale, alpha);
+  const tiles = lin.land > 0.003 ? tilesFor(p.landSource!, p.theme, p.landTiles, view, W, H, scale, lv.fine, p.tilePainter) : [];
+  const coarse = lin.land > 0.003 && lv.f > 0.003 ? tilesFor(p.landSource!, p.theme, p.landTiles, view, W, H, scale, lv.coarse, p.tilePainter) : [];
+  const tile = (t: LandTile, c: LandTile["land"], alpha: number) => drawSheet(ctx, { canvas: c, west: t.west, north: t.north, mpp: t.mpp }, P, view, scale, alpha);
   if (on("land")) {
     for (const t of tiles) tile(t, t.land, lin.land * (1 - lv.f));
     for (const t of coarse) tile(t, t.land, lin.land * lv.f);
@@ -1007,11 +1019,12 @@ function shadeSheet(T: Terrain, b: { west: number; north: number; cell: number }
 }
 
 /** Land as an opaque mask, the sea transparent. */
-function landSheet(T: Terrain, b: { west: number; north: number; cell: number }): Sheet {
+function landSheet(stage: Stage, relief: Uint8Array): Sheet {
+  const [w, h, b] = [stage.width, stage.height, stage.box];
   const c = document.createElement("canvas");
-  [c.width, c.height] = [T.w, T.h];
-  const im = new ImageData(T.w, T.h);
-  for (let i = 0; i < T.w * T.h; i++) im.data[4 * i + 3] = T.sea[i] ? 0 : 255;
+  [c.width, c.height] = [w, h];
+  const im = new ImageData(w, h);
+  for (let i = 0; i < w * h; i++) im.data[4 * i + 3] = relief[4 * i + 2]! & 4 ? 0 : 255;
   c.getContext("2d")!.putImageData(im, 0, 0);
   return { canvas: c, west: b.west, north: b.north, mpp: b.cell };
 }
