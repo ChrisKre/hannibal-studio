@@ -1,0 +1,423 @@
+{
+  "title": "Über Rhône und Alpen: die Rhône, zweite Fassung nach dem Beat Sheet (Version 1)",
+  "language": "de",
+  "beats": [
+    {
+      "id": "auf-dem-fluss",
+      "text": "Ein Strom voller Boote. Die Ruderer schreien und kämpfen gegen die Strömung. Hinter den Booten schwimmen Pferde, an Zügeln gezogen.",
+      "see": "Cold open, close on the river at the crossing place: the river full of boat marks midstream, larger boats upstream of the canoes, horse marks swimming behind the sterns; on the far bank a Gallic line at the water's edge. No caption",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks",
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "das-ufer",
+      "text": "Und drüben singen Krieger ihre Kriegslieder und fordern sie heraus. Fast ein ganzes Volk, sagt Livius, steht dort in Waffen und hält das Ufer.",
+      "see": "The view lifts from the boats to the far bank: a Gallic line fills the water's edge from side to side, marks pressing forward toward the river. The picture holds on them; nothing is shown behind them",
+      "facts": [
+        "shouting-on-both-banks",
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "id": "wer-da-uebersetzt",
+      "text": "Das ist Hannibals Heer, an der Rhône. Und das Schwerste muss erst noch über diesen Fluss: siebenunddreißig Elefanten.",
+      "see": "The view pulls back from the boats to the west bank: the army waiting, and 37 elephant marks standing at the water",
+      "facts": [
+        "elephants-thirty-seven"
+      ]
+    },
+    {
+      "id": "die-berge",
+      "text": "Hinter dem Fluss warten die Alpen. Fünfzehn Tage wird er in den Bergen brauchen.",
+      "see": "A quick look ahead on the map: east of the river the Alps rise; a counter of 15 days runs along a dashed way through them",
+      "facts": [
+        "fifteen-days-over-the-alps"
+      ]
+    },
+    {
+      "id": "die-frage-der-folge",
+      "text": "Wie bringt ein Mann ein ganzes Heer mit Elefanten über einen bewachten Fluss und über die Alpen, bevor Rom ihn stellt?",
+      "see": "Back at the river: the boats frozen midstream, the Gallic line on the far bank, and far to the south a Roman mark at the coast",
+      "without_fact": "question"
+    },
+    {
+      "id": "titel",
+      "text": "Folge vier: Über Rhône und Alpen.",
+      "see": "Title card: 'Folge 4 · Über Rhône und Alpen' over the painted campaign map",
+      "without_fact": "label"
+    },
+    {
+      "id": "der-schwur",
+      "text": "Wie ist er hierher gekommen? Als Neunjähriger, so erzählt es Hannibal selbst, hat er am Opfer seines Vaters geschworen, niemals Roms Freund zu sein.",
+      "see": "Campaign map, 218 BC realms: a small flame at New Carthage; the word 'Schwur' appears beside it and fades",
+      "facts": [
+        "oath-at-the-altar"
+      ]
+    },
+    {
+      "id": "sagunt",
+      "text": "Dann nimmt er Sagunt, nach einer Belagerung bis in den achten Monat. In Karthago zeigt ein römischer Gesandter auf die Falten seiner Toga: Darin trage er Frieden und Krieg. Es soll Krieg sein, sagt er. Die meisten Ratsherren rufen, sie nehmen ihn an.",
+      "see": "Saguntum is struck and falls; then the view jumps to Carthage, where a Roman mark stands before the council; the realm colours of Rome and Carthage flare against each other",
+      "facts": [
+        "saguntum-taken-eighth-month",
+        "toga-peace-or-war"
+      ]
+    },
+    {
+      "id": "der-aufbruch",
+      "text": "Hannibal bricht auf. Über den Ebro führt er rund neunzigtausend Mann zu Fuß und zwölftausend Reiter.",
+      "see": "Campaign map: Hannibal's banner leaves New Carthage and crosses the Ebro; a strength column of 90,000 foot and 12,000 horse stands beside it",
+      "facts": [
+        "army-at-the-ebro"
+      ]
+    },
+    {
+      "id": "die-zahl",
+      "text": "Doch über die Pyrenäen gehen noch fünfzigtausend mit und neuntausend Reiter. Ihr Weg führt an die Rhône.",
+      "see": "The banner crosses the Pyrenees and the strength column drops to 50,000 and 9,000, the lost part greying out without a death mark; the route line runs on to the Rhône",
+      "facts": [
+        "army-over-the-pyrenees"
+      ]
+    },
+    {
+      "id": "der-fluss",
+      "text": "Hannibal will sofort hinüber. Er steht an der Rhône, dort, wo sie in einem einzigen Strom fließt, etwa vier Tagesmärsche vor dem Meer.",
+      "see": "The army's column arrives at the west bank of the Rhône, inland from the coast; the river below the place splits into arms towards the sea, above it runs as one broad stream. A small caption: 'etwa vier Tagesmärsche vom Meer'",
+      "facts": [
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "id": "rom",
+      "text": "Und Rom? An einer Mündung desselben Flusses landet Konsul Publius Cornelius Scipio, mit sechzig Schiffen. Er glaubt, Hannibal sei noch weit weg.",
+      "see": "At the coast, sixty ship marks come in along the shore and put an army ashore at a mouth of the Rhône near Massalia; a Roman mark settles there, far downstream of Hannibal's column",
+      "facts": [
+        "scipio-lands-at-massalia",
+        "scipio-thinks-hannibal-far",
+        "scipio-consul"
+      ]
+    },
+    {
+      "id": "rom-sucht",
+      "text": "Dann die Meldung: Der Karthager steht schon am Fluss. Scipio glaubt es nur halb, so schnell kann kein Heer sein. Er schickt dreihundert ausgesuchte Reiter los. Rom sucht Hannibal.",
+      "see": "From the Roman camp at the river mouth, a small mark of 300 horsemen sets off north along the river, towards Hannibal's crossing place; it is still far from it",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "boote",
+      "text": "Hannibal kauft den Leuten am Fluss jedes Boot und jeden Einbaum ab. Was fehlt, wird aus Baumstämmen gehöhlt. Zwei Tage, und unzählige Fahrzeuge liegen bereit.",
+      "see": "Along the west bank boat marks appear one by one, then more and more, until the bank is lined with them; a day counter goes from 1 to 2",
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "das-andere-ufer",
+      "text": "Doch drüben stehen Bewaffnete. Livius nennt sie Volcae: ein Volk von beiden Ufern des Flusses, und fast alle sind jetzt auf der anderen Seite.",
+      "see": "On the east bank, opposite the boats, a long line of Gallic marks gathers and fills the bank. A small caption: 'Livius: Volcae · Polybius: eine Menge Barbaren'",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "id": "zum-ersten-mal",
+      "text": "Zum ersten Mal auf diesem Marsch stellt sich ihm ein gallisches Volk mit Waffen entgegen. Bis hierher hatten Geschenke und Verhandlungen gereicht: So liest es der Historiker Adrian Goldsworthy.",
+      "see": "A thin trail of Hannibal's route runs back west towards the Pyrenees with no fight marks along it; at the Rhône the Gallic line on the far bank stands out as the first armed mark on the route",
+      "facts": [
+        "goldsworthy-gaul-by-diplomacy"
+      ]
+    },
+    {
+      "id": "das-dilemma",
+      "text": "Angreifen? Gegen so viele kommt er nicht hinüber. Warten? Dann drohen ihm Feinde von allen Seiten.",
+      "see": "Two dotted arrows from Hannibal's camp, one straight across the river into the Gallic line, one circling in place, flash and fade one after the other",
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "die-reiter",
+      "text": "Und vom Meer her sind dreihundert römische Reiter ausgeschickt, um ihn zu finden.",
+      "see": "The map widens down the river to the mouth: a small Roman horse mark has left Scipio's camp and moves upstream; the crossing place stays in the frame, far above it",
+      "facts": [
+        "scipio-thinks-hannibal-far",
+        "scipio-lands-at-massalia"
+      ]
+    },
+    {
+      "id": "hanno",
+      "text": "Hannibal wählt einen dritten Weg. In der dritten Nacht schickt er einen Teil des Heeres flussaufwärts, unter Hanno, mit Führern aus der Gegend.",
+      "see": "Night, day counter 3. A smaller Carthaginian mark detaches from the camp and moves north along the west bank, away from the crossing place",
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "der-auftrag",
+      "text": "Vor allem Spanier sind dabei. Ihr Befehl: heimlich übersetzen und dem Feind in den Rücken fallen.",
+      "see": "Hanno's mark moves north in the dark along the west bank; a dotted arrow shows its planned way: across the river upstream, then down the far bank behind the Gallic line",
+      "facts": [
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "geteilt",
+      "text": "Aber damit ist sein Heer geteilt. Einen ganzen Tagesmarsch soll Hanno flussaufwärts ziehen. Und Rom sucht nach Hannibal.",
+      "see": "The gap opens on the map: Hannibal's camp below, Hanno's mark far upstream, a distance bar of one day's march between them; at the lower edge of the frame the small Roman horse mark moves up along the river",
+      "facts": [
+        "livy-hanno-orders",
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "die-insel",
+      "text": "Weiter stromauf teilt eine Insel den Fluss. Hier setzen sie über, auf Flößen, die sie selbst zimmern. Die Spanier, erzählt Livius, brauchen keine: Sie stopfen ihre Kleider in Schläuche, legen den Schild darauf und schwimmen hinüber.",
+      "see": "Upstream, an island splits the river in two; Hanno's mark crosses at the island to the east bank. A small caption: 'Polybius: 200 Stadien · Livius: etwa 25 Meilen'",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "auf-der-anderen-seite",
+      "text": "Drüben besetzen sie einen festen Platz und ruhen einen Tag. Jetzt stehen sie auf derselben Seite wie der Feind. Bemerken die Gallier sie?",
+      "see": "On the east bank above the island, Hanno's mark settles on a rise and stays still; far downstream, the Gallic line still faces west across the river, its back to him",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "id": "rauch",
+      "text": "Die fünfte Nacht, so zählt Polybius. Noch vor dem Morgen ziehen Hannos Männer am Ufer flussabwärts, auf den Feind zu. Dann steigt Rauch auf: das verabredete Zeichen. Hannibal befiehlt: alle in die Boote.",
+      "see": "Night turning to dawn, day counter 5. Hanno's mark moves south along the east bank, behind the Gallic line; a column of smoke rises from it. At the crossing place the boats fill with marks",
+      "facts": [
+        "smoke-signal",
+        "crossing-on-the-fifth-night"
+      ]
+    },
+    {
+      "id": "ueberfahrt",
+      "text": "Die großen Boote fangen die Strömung ab, für die Einbäume unter ihnen. Die Gallier singen ihnen entgegen. Und hinter den Galliern kommt Hanno.",
+      "see": "The cold open's moment again, now seen from behind the Gallic line: the boats come toward the viewer across the river, larger boats upstream of the canoes; in the foreground the backs of the Gallic marks at the water, and behind them, at the frame's near edge, Hanno's line coming down the bank",
+      "facts": [
+        "boats-break-the-current",
+        "shouting-on-both-banks",
+        "crossing-on-the-fifth-night",
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "von-hinten",
+      "text": "Da bricht hinter ihnen das Geschrei los. Vorn steigen Bewaffnete aus den Booten, hinten drängt Hannos Schlachtreihe heran. Die Gallier versuchen es nach beiden Seiten und werden zurückgeworfen. Dann fliehen sie. Ihr Lager ist verloren: erobert, heißt es bei Livius, in Brand gesteckt bei Polybius.",
+      "see": "Hanno's mark strikes the Gallic camp behind the line; the camp mark flares. The first boats reach the east bank and their marks step ashore in front of the Gallic line while Hanno's line closes in from behind; the Gallic line pushes against both, is thrown back on both sides, then breaks and scatters away from the river. A small caption: 'Polybius: Lager in Brand · Livius: Lager erobert'",
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "drueben",
+      "text": "Hannibal holt den Rest seines Heeres hinüber und lagert in dieser Nacht direkt am Fluss. Das Heer ist drüben.",
+      "see": "The boats go back and forth until every Carthaginian mark stands on the east bank; a camp mark is pitched by the river at the crossing place",
+      "facts": [
+        "army-across-and-camped"
+      ]
+    },
+    {
+      "id": "die-elefanten",
+      "text": "Aber nicht alles ist drüben. Siebenunddreißig Elefanten müssen noch über den Fluss. Und wo stehen die Römer?",
+      "see": "The Gallic marks are gone from the east bank; the army's camp stands there; on the west bank, alone now, 37 elephant marks stand at the water's edge",
+      "facts": [
+        "elephants-thirty-seven",
+        "army-across-and-camped",
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "id": "numidier",
+      "text": "Hannibal will es herausfinden. Am nächsten Tag schickt er fünfhundert numidische Reiter los.",
+      "see": "Day counter 6. A small mark of 500 Numidian horsemen leaves the camp and rides south along the river",
+      "facts": [
+        "army-across-and-camped",
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "id": "gesandte",
+      "text": "Unterdessen stehen im Lager Gesandte aus der Poebene. Sie versprechen, das Heer zu führen: auf kurzem, sicherem Weg, mit allem, was es braucht.",
+      "see": "In the camp a small group of envoy marks from the far side of the Alps stands before the army; a thin dotted line leads from them east over the mountains to the plain of the Po",
+      "facts": [
+        "magalus-and-the-boii",
+        "celts-speak-to-the-army"
+      ]
+    },
+    {
+      "id": "angst",
+      "text": "Doch die Männer fürchten die Römer, sagt Livius. Mehr noch fürchten sie den endlosen Marsch und die Alpen, von denen schreckliche Gerüchte gehen.",
+      "see": "The mountains east of the camp darken; the army's marks hold still",
+      "facts": [
+        "soldiers-fear-the-alps"
+      ]
+    },
+    {
+      "id": "die-rede",
+      "text": "Also spricht Hannibal zum Heer. Bei Polybius sagt er, das Schwerste sei geschafft, den Rest sollten sie ihm überlassen. Bei Livius spottet er: Die Alpen seien nur hohe Berge, bewohnt und bebaut. Die Gesandten seien ja auch nicht hinübergeflogen.",
+      "see": "Hannibal's mark stands before the assembled army; a small caption: 'Polybius · Livius: zwei Reden'",
+      "facts": [
+        "polybius-speech-at-the-rhone",
+        "livy-speech-at-the-rhone"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "gefecht",
+      "text": "Da kehren die Numidier zurück, geschlagen. Sie sind auf Scipios dreihundert Reiter gestoßen. Mehr als zweihundert Numidier sind gefallen, auf Scipios Seite rund hundertvierzig Mann.",
+      "see": "South along the river the Numidian mark meets the Roman mark of 300 horsemen; a short clash; the Numidian mark breaks and runs back north to the camp. Small numbers: '~140' by the Romans, '200+' by the Numidians",
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "id": "zweifel",
+      "text": "Vielleicht haben beide Seiten übertrieben, meint Goldsworthy, und die Numidier sollten nur sehen, nicht kämpfen.",
+      "see": "The two loss numbers stay on screen and fade to grey",
+      "facts": [
+        "goldsworthy-skirmish-claims"
+      ]
+    },
+    {
+      "id": "scipio-kommt",
+      "text": "Doch Scipios Reiter folgen den Fliehenden bis an Hannibals Lager. Jetzt weiß Rom, wo er steht. Scipio lädt sein Gepäck auf die Schiffe und marschiert mit dem ganzen Heer flussaufwärts. Er will kämpfen.",
+      "see": "The Roman horsemen ride up to the Carthaginian camp, turn, and ride back south; at the river mouth the Roman camp mark packs onto the ships and the Roman army mark starts north up the river",
+      "facts": [
+        "scipio-marches-to-fight"
+      ]
+    },
+    {
+      "id": "kaempfen-oder-gehen",
+      "text": "Jetzt muss Hannibal wählen: kämpfen oder weiterziehen? Livius zufolge schwankt er. Die Gesandten raten ihm, seine Kräfte zu schonen und zuerst Italien anzugreifen.",
+      "see": "Two arrows from the camp: one south against the approaching Romans, one east towards the Alps; both pulse",
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    },
+    {
+      "id": "warum-nicht-hier",
+      "text": "Ein Sieg hier in Gallien hätte weniger gezählt als einer in Italien. Und jeder Tag Aufschub hieße schlechteres Wetter in den Pässen. So begründet es Goldsworthy.",
+      "see": "The south arrow fades; the east arrow towards the Alps stays and brightens",
+      "facts": [
+        "goldsworthy-why-not-fight-at-the-rhone"
+      ]
+    },
+    {
+      "id": "die-wahl",
+      "text": "Hannibal kämpft nicht. Am Morgen stellt er die ganze Reiterei zum Meer hin auf, als Schutz, und schickt das Fußvolk los. Er selbst bleibt zurück und wartet auf die Elefanten.",
+      "see": "The cavalry marks spread out south of the camp, facing the sea; the infantry column leaves north up the river; Hannibal's mark stays at the river with the 37 elephant marks",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "zwei-uhren",
+      "text": "Ein römisches Heer marschiert den Fluss herauf. Und siebenunddreißig Elefanten müssen noch hinüber.",
+      "see": "One map, both ends of the river: Scipio's army mark moving up from the sea, and at the crossing 37 elephant marks still on the near bank, the infantry column already leaving on the far side",
+      "facts": [
+        "scipio-marches-to-fight",
+        "elephants-thirty-seven"
+      ]
+    },
+    {
+      "id": "die-floesse",
+      "text": "Wie bringt man einen Elefanten auf ein Floß? Man lässt es aussehen wie Land. Hannibal lässt Flöße bauen und mit Erde bedecken. Bei Livius liegt eines fest am Ufer, zweihundert Fuß lang und fünfzig breit. Die Weibchen gehen voran. Dann wird das vordere Floß losgemacht und mit den Tieren hinübergezogen.",
+      "see": "At the west bank a long raft mark lies fixed to the shore with smaller rafts tied beyond it; the elephant marks, females first, walk onto the earth-covered rafts, which are cut loose and towed across by boats",
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "im-wasser",
+      "text": "Doch mitten auf dem Fluss stürzen einige Tiere ins Wasser. Was wird aus ihnen, und aus den Männern auf ihrem Rücken?",
+      "see": "Midstream, some elephant marks tip off a raft into the river",
+      "facts": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "zwei-versionen",
+      "text": "Bei Polybius kommen ihre indischen Treiber um, doch die Elefanten kommen hinüber: Sie strecken die Rüssel aus dem Wasser und laufen über den Grund. Bei Livius werfen sie ihre Reiter ab und tasten sich, vom eigenen Gewicht gehalten, ins Flache.",
+      "see": "The elephant marks in the water move on towards the east bank, trunks raised; a small caption: 'Polybius · Livius'",
+      "facts": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ],
+      "says_disputed": true
+    },
+    {
+      "id": "noch-eine-geschichte",
+      "text": "Livius kennt noch eine andere Geschichte: Ein Treiber reizt den wildesten Elefanten und flieht ins Wasser. Das Tier ihm nach, und die ganze Herde hinterher. Glaubwürdiger findet er die Flöße.",
+      "see": "For a moment a ghosted version plays: one elephant mark plunges after a swimming man and the herd follows; it fades back to the rafts",
+      "facts": [
+        "livy-two-elephant-stories"
+      ]
+    },
+    {
+      "id": "elefanten-drueben",
+      "text": "Die Elefanten sind drüben. Hannibal folgt dem Heer mit Reiterei und Elefanten als Nachhut, flussaufwärts, weg vom Meer.",
+      "see": "The elephant marks reach the east bank; Hannibal's mark, the cavalry and the elephants follow the infantry north up the river",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "leeres-ufer",
+      "text": "Das Ufer ist leer. Und Scipios Heer ist noch auf dem Weg dorthin.",
+      "see": "The crossing place stands empty: no boats, no marks on either bank; far down the river Scipio's army mark is still moving up",
+      "facts": [
+        "scipio-three-days-late",
+        "scipio-marches-to-fight",
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "leeres-lager",
+      "text": "Etwa drei Tage nach Hannibals Abmarsch erreicht Scipio die Übergangsstelle. Er findet ein leeres Lager. Er kommt zu spät.",
+      "see": "The Roman army mark arrives at the crossing place; the camp there is empty, only marks of old fires; a day counter: '+3'",
+      "facts": [
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "id": "nicht-folgen",
+      "text": "Folgen kann er nicht, urteilt Goldsworthy: Sein Gepäck liegt auf den Schiffen, Vorräte hat er nur für wenige Tage, und das Land vor ihm ist fremd.",
+      "see": "The Roman mark stops; north of it the empty river valley; south of it the ships at the mouth",
+      "facts": [
+        "goldsworthy-scipio-could-not-follow"
+      ]
+    },
+    {
+      "id": "die-brueder",
+      "text": "Also trennt er sich von seinem Heer. Sein Bruder Gnaeus zieht mit dem Hauptteil weiter nach Spanien. Er selbst segelt zurück nach Italien. Goldsworthy sieht darin eine Entscheidung, die den Krieg prägt.",
+      "see": "At the river mouth the Roman fleet splits: one arrow of ships west along the coast towards Spain, labelled 'Gnaeus'; one arrow east towards Italy, labelled 'Publius'",
+      "facts": [
+        "gnaeus-sent-to-iberia",
+        "goldsworthy-spain-decision"
+      ]
+    },
+    {
+      "id": "die-alpen-warten",
+      "text": "Und Hannibal zieht ins Landesinnere. Vor ihm liegen die Alpen. Boten hatten ihm gemeldet: Der Weg über die Berge ist mühsam und schwer, aber nicht unmöglich. Haben sie recht?",
+      "see": "Hannibal's column moves north up the river; ahead of it the Alps rise, white at the top; the view holds on the mountains",
+      "facts": [
+        "march-away-from-the-sea",
+        "pass-hard-not-impossible"
+      ]
+    }
+  ]
+}

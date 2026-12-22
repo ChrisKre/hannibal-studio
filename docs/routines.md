@@ -4,6 +4,22 @@ Scheduled cloud agents that keep the knowledge base sound and growing, and (once
 
 Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; if the machine has an older Node, it says so in the pull request and stops.
 
+## The chain
+
+How the routines make the series, in the order of the [workflow](workflow.md):
+
+| Step | Routine | When | Hands on |
+|---|---|---|---|
+| Books to facts | Read, then Verify | Nightly | Verified facts on events |
+| Facts to outline | Propose | Nightly | Each episode's events and gaps; which approved stories new facts touch |
+| Outline to series plan | Showrunner | Weekly | Blocks, arcs, introductions, cliffhangers |
+| Series plan to story | Dramaturg | Weekly, one sheet | A beat sheet: **the owner's yes 1** |
+| Story to script | Writer | On that yes | A German script, fact-checked and drama-checked |
+| Script to film | By hand, in threads | — | Yes 2 (Storyboard), 3 (Film), 4 (Release) |
+| All of it | Product owner | Weekly | A report |
+
+**State on 22 Dec 2026:** Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs. Showrunner, Dramaturg and Writer have never run. The owner says when each starts.
+
 ## What reaches the owner
 
 Only **contradictions**, as GitHub issues labelled `contradiction`, one per question:
@@ -63,7 +79,7 @@ Decided on 6 Dec 2026 ([decisions](decisions.md), [design](design/daily-fact-rou
 
 ## Propose: daily, after Read
 
-Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Switched on 7 Dec 2026 (owner), daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project (`trig_01FQyuR8kcQTtJog38DdDAsv`). It needs no library for outlines; a script beat resting on a book needs `HANNIBAL_LIBRARY`, which it sets like Read.
+Decided by the owner on 7 Dec 2026 ([decisions](decisions.md), [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)); built in [#124](https://github.com/ChrisKre/hannibal-studio/issues/124). A run of its own, right after Read, so that Read stays one job and the proposals see the night's facts. **Switched on 7 Dec 2026 (owner), daily at 05:07 Berlin** (after Read at 03:31, before Verify at 05:41), as a scheduled task of the project (`trig_01FQyuR8kcQTtJog38DdDAsv`). It needs no library for outlines; it writes no script beats (owner, 17 Dec 2026).
 
 New facts never rewrite the story silently: this run turns every episode that new facts have not reached into a proposal, and the size rule decides what merges itself.
 
@@ -71,13 +87,13 @@ New facts never rewrite the story silently: this run turns every episode that ne
 2. `npm run proposals`. If it lists nothing, stop without a pull request.
 3. For each episode it lists, by kind:
    - **outline**: read each new fact and its passage (`npm run find`, `npm run uses`). Update `events` (add an event that the episode now tells, or that `proposals` lists as told by no episode, where the episode's span holds it) and `gaps` (take off or narrow a gap the facts now fill; add one the facts open). Nothing else in the file: a split, a merge, a new question, title, order or part is written in the pull request as a suggestion for the owner, not into the file. Then `npm run seen -- ID outline`.
-   - **script** (`draft` or `review`): write the new or changed beat on the new facts, following [storytelling](storytelling.md); then `npm run -s script-packet -- SCRIPT > FILE` and give that file, and nothing else, to a fresh `fact-checker` agent; record its report with `npm run review -- FILE`. A sentence it finds unsupported is rewritten or the beat is dropped, and checked again, once; what is still unsupported is not proposed (say so). Never change a beat the new facts do not touch. Then `npm run seen -- ID script` (and `outline`).
+   - **script** (`draft` or `review`): write no beat. How an episode is told is decided in its beat sheet, which the owner has approved ([workflow](workflow.md)); a sentence added at night would go round his yes. Say in the pull request which new facts touch which block of the sheet (or, without a sheet, which part), what each would change (a stronger link, a new turn, a claim that no longer holds), and leave the script's `seen` as it is: the Dramaturg run takes it from there. A script sentence that a new fact contradicts is named first, as a `lane:script` issue.
    - **correction** (`locked`, `published`): change nothing. Open one issue per episode labelled `needs-owner` with the correction warnings, unless one is open.
    - Check each change against the [series brief](series-brief.md) and the channel's focus on battles and strategy; say in the pull request where one pulls against it.
-4. **At most two pull requests a night**, from `main`: `routine/propose-DATE` with the changes that may merge themselves (outline-only, loose episodes), and `routine/propose-owner-DATE` with everything that waits for the owner (firm episodes, script beats). Never mix them, so the first is not held up by the second. Each lists every episode it touches and what changed, with the facts behind it.
+4. **At most two pull requests a night**, from `main`: `routine/propose-DATE` with the changes that may merge themselves (outline-only, loose episodes), and `routine/propose-owner-DATE` with everything that waits for the owner (firm episodes). Never mix them, so the first is not held up by the second. Each lists every episode it touches and what changed, with the facts behind it.
 5. `npm run check` and `npm test` must pass. Open the pull requests labelled `routine`. CI sizes them: the outline-only one merges itself when the check passes ([lanes](lanes.md#workflow)); the other is `owner-review`.
 
-Hard rules, besides AGENTS.md: never change a question, title, number, thread, part, status, or a `locked` or `published` episode; never change `content/production.json`; never run `seen` without the change that handles the facts; never write a fact, event or verdict (that is Read's and Verify's work: a missing fact becomes a gap); never write `content/scenes/` or `content/checks/`. Script beats are the one exception to "routines never write `content/scripts/`", and they always wait for the owner.
+Hard rules, besides AGENTS.md: never change a question, title, number, thread, part, status, or a `locked` or `published` episode; never change `content/production.json`; never run `seen` without the change that handles the facts; never write a fact, event or verdict (that is Read's and Verify's work: a missing fact becomes a gap); never write `content/scripts/`, `content/beatsheets/`, `content/scenes/` or `content/checks/`.
 
 ## Build: twice a week (defined, not switched on)
 
@@ -108,6 +124,30 @@ Decided by the owner on 8 Dec 2026 ([decisions](decisions.md), [#226](https://gi
 
 Hard rules, besides AGENTS.md: write only `content/series/plan.json` (and issues); never write facts, events, verdicts, reviews, beats, briefs, scenes or episode files; never change a title, question, number or status; a cliffhanger or callback names only what its facts say.
 
+## Dramaturg: weekly (defined, not switched on)
+
+Decided by the owner on 17 Dec 2026 ([decisions](decisions.md)). Planned: Saturdays 07:23 Berlin, after the Showrunner. It needs `HANNIBAL_LIBRARY`, which it sets like Read, to read a passage where an order or a cause matters. Role: [dramaturg](design/roles/dramaturg.md); format: [content](content.md#beat-sheets-contentbeatsheetsepisodejson).
+
+1. Read [AGENTS.md](../AGENTS.md), [workflow](workflow.md), the [series brief](series-brief.md), [storytelling](storytelling.md) and the role.
+2. **Stop** if a Story pull request (a title starting "Yes: story") is still open: the owner gets one at a time.
+3. Pick **one** piece of work, in this order:
+   - the owner's open comments on a beat sheet: a new version that answers them;
+   - an approved sheet that new facts touch (the Propose pull requests of the week name them): a new version, only if a fact makes a link stronger, wrong or newly possible, and never for an episode that is `locked` or `published`;
+   - the first episode by number, from the one in production (`content/production.json`) to **two after it**, that has a series plan and no sheet for all of its parts.
+   If there is nothing, stop without a pull request.
+4. Write the sheet, in German, as the role says. A fact it needs and does not find becomes a `lane:research` story, and the sheet does without it.
+5. `npm run check` and `npm test` must pass. Branch `routine/story-EPISODE-vN`; a pull request titled "Yes: story of episode N, beat sheet version V", labelled `routine` and `owner-review`, whose body holds **the whole sheet as readable text** (shape, stakes, clock, each block's chain and hook), what changed since the last version, and what does not fit the parts' minutes. The pull request sets `approved` to this version, so that merging it is the owner's yes. Never write `approved` anywhere else, and never merge.
+
+Hard rules, besides AGENTS.md: write only `content/beatsheets/` and issues; one sheet per run.
+
+## Writer: when a story is approved (defined, not switched on)
+
+Proposed to the owner on 17 Dec 2026, not switched on: it starts only after he has judged the script written by hand from the first sheet (episode 4, Rhône half, [#359](https://github.com/ChrisKre/hannibal-studio/issues/359)). Until then scripts are written in a thread. Planned as a step after the Dramaturg run: an approved sheet without a script written from it. Role: [screenwriter](design/roles/script.md).
+
+1. **Stop** if a Writer pull request is still open, or no approved sheet lacks its script.
+2. Write the script from the sheet; a fresh `fact-checker` agent, then the [drama check](design/roles/drama-check.md) by a fresh reader. One revision on their findings, then the `fact-checker` again. An unsupported sentence comes out.
+3. A pull request labelled `routine` and `owner-review`: the text as it is spoken, words per part against the minutes, both reports, what was changed because of them.
+
 ## Product owner: weekly
 
 Approved by the owner on 7 Dec 2026 in the project thread; it combines the Groom and Audit ideas of the workflow plan. **Switched on 7 Dec 2026, Sundays at 19:47 Berlin**, as a scheduled task of the project, so it can see the library's reading logs. Refined over time in [#96](https://github.com/ChrisKre/hannibal-studio/issues/96) and its open [design page](design/product-owner-routine.md).
@@ -128,4 +168,4 @@ Stop without a pull request if the last product owner pull request is still open
 
 ## Not routines
 
-The owner's sample and `checked`, scripts, scenes and films. Routines never touch `content/checks/`, `content/scripts/` or `content/scenes/`, except Propose, which proposes script beats judged by the fact-checker for the owner.
+The owner's sample and `checked`, storyboards, scenes and films. Routines never touch `content/checks/` or `content/scenes/`, and `content/scripts/` only once the Writer is switched on.

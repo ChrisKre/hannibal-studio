@@ -2,6 +2,17 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 17 December 2026: the routines follow the new steps
+
+Owner, 17 Dec, thread "Apply feedback on script and agent harness": the routines are to make the whole series over time, using the new roles. He picked the second row on a card; the other rows are the proposal that card came with, and merging the pull request that adds this table decides them. The chain is in [routines](routines.md#the-chain).
+
+| Decision | Why |
+|---|---|
+| **Propose no longer writes script beats** (replaces that part of the 7 Dec decision on [#121](https://github.com/ChrisKre/hannibal-studio/issues/121)). It names the approved stories that new facts touch | A sentence added at night would go round the beat sheet the owner approved |
+| **The Showrunner and a new weekly Dramaturg run are to be switched on** (owner's pick on a card, 17 Dec). The Dramaturg writes one beat sheet a week, at most two episodes ahead of the one in production, and never while a Story pull request is open | At most one Story yes a week; sheets do not go stale. Not scheduled yet: every routine has been paused since 20 Dec, so the owner is asked again first |
+| **A Writer run is defined and waits** until he has judged the script written by hand from the first sheet | A role runs unattended only after its work was seen once |
+| **Storyboard, scene and film stay by hand** | They need renders and his eye |
+
 ## 17 December 2026: a beat sheet before the script, and four yeses per episode
 
 An outside review of the episode 4 script (owner, 17 Dec, thread "Apply feedback on script and agent harness") found that it reads as a sorted card index: every sentence has its passage, but the parts follow each other as a protocol. The owner followed the recommendation below, and asked that the whole workflow become easy to follow, because he had lost track of where he approves and of the files in `content/`.
