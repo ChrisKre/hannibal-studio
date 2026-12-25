@@ -19,12 +19,23 @@ import { paintedKey, paintedRoute } from "../src/studio/painted.ts";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const made: string[] = [];
 const servers: Server[] = [];
-afterEach(() => {
+afterEach(async () => {
   while (servers.length) servers.pop()!.close();
-  // Chrome's helper processes can still write into its profile after it has gone (main failed on it on 22 Dec with
-  // ENOTEMPTY). A temporary folder left behind is no fault of the editor, so it does not fail the test.
-  while (made.length) try { rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch (e) { if ((e as NodeJS.ErrnoException).code !== "ENOTEMPTY") throw e; }
+  while (made.length) await removed(made.pop()!);
 });
+
+/** Chrome's helper processes outlive it for a moment and still write into the profile. rmSync's own retries only repeat
+ * the last rmdir and never look for the new files, so the whole removal is repeated. */
+async function removed(dir: string): Promise<void> {
+  for (let i = 0; ; i++) {
+    try {
+      return rmSync(dir, { recursive: true, force: true });
+    } catch (e) {
+      if (i >= 25) throw e;
+      await new Promise((r) => setTimeout(r, 200));
+    }
+  }
+}
 
 /** A hilly stage with a river of 20 m cells (so it has banks) and a scene lit by two rungs, all invented. */
 function project(): string {

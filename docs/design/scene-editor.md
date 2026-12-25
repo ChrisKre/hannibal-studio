@@ -1,6 +1,6 @@
 # Design topic: the scene editor
 
-**Status: open.** Decided so far: the Studio app lane builds it, stories under epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) ([decisions](../decisions.md)). The rest is open. The owner's idea of 8 December 2026, with the Studio app lane's proposal, user stories and a plan. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Builds on [agent-scene-authoring](agent-scene-authoring.md) (open) and the 6 Dec decisions (a studio app like After Effects with GeoLayers, but simple; the editor in step 2).
+**Status: open.** Decided so far: the Studio app lane builds it, stories under epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) ([decisions](../decisions.md)). And on 25 December: it is for correcting, and for adding single things. The rest is open. **How it becomes easy to use, with its bugs and the next slices: [editor-usability](editor-usability.md)** (open). The owner's idea of 8 December 2026, with the Studio app lane's proposal, user stories and a plan. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Builds on [agent-scene-authoring](agent-scene-authoring.md) (open) and the 6 Dec decisions (a studio app like After Effects with GeoLayers, but simple; the editor in step 2).
 
 ## The owner's idea (8 December 2026)
 
