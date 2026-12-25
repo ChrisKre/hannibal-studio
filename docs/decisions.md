@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 25 December 2026: what the scene editor is for
+
+| Decision | Why |
+|---|---|
+| **The owner corrects the agent's scenes in the editor, and may add single things himself**: a troop, a sign, a label or an arrow the agent forgot, from a palette on the map (owner's pick on a card, 25 Dec, thread "Make the scene editor understandable", [#403](https://github.com/ChrisKre/hannibal-studio/issues/403)). The agent still makes the whole scene first (15 Dec). Building whole scenes by hand stays out: no empty scenes, drawn routes, copying or grouping | It answers the oldest open question about the editor ([#1](https://github.com/ChrisKre/hannibal-studio/issues/1)). Until now nothing could be added on the map, so a small gap cost a round with the agent |
+
 ## 22 December 2026: the script from the beat sheet is good enough to go on
 
 Owner, 22 Dec, on `rhone-uebergang-b`: "ok, not perfect yet", to be refined at a later stage, because scenes and animations need refining as well.

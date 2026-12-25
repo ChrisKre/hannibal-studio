@@ -6,7 +6,7 @@
 
 An agent builds a scene on its own, from an approved script and its verified facts: the moods, the camera and its tracking shots, the styling of the map, battles and towns (poleis), information boxes, highlights, effects and the other storytelling elements. The owner then watches, corrects and approves.
 
-So the editor may be less a tool to build scenes by hand than a tool to **see, judge and correct** what the agent made. How far that goes is the main open question.
+So the editor may be less a tool to build scenes by hand than a tool to **see, judge and correct** what the agent made. Decided on 25 December: that, plus adding single things.
 
 ## What already points this way
 
@@ -18,9 +18,10 @@ So the editor may be less a tool to build scenes by hand than a tool to **see, j
 
 ## Open questions
 
+Answered on 25 December 2026: *what is the editor for?* Correcting what the agent made, and adding single things ([decisions](../decisions.md)).
+
 | Question | Options to weigh | Settled by |
 |---|---|---|
-| What is the editor for? | Build by hand · correct what the agent made · both | Owner, after the step 1.6 preview |
 | What may the agent decide alone, and what does the owner approve? | Storyboard, layout, look, moods, camera, each approved or not | Owner |
 | Which commands does the agent get? | The old `describe / probe / claims / check / snap / film --draft`, plus what is missing | First scene made by hand (1.6) |
 | What vocabulary of storytelling elements exists? | Moods, highlights, info boxes, labels, captions, tracking shots, effects; each with a meaning and a fact it rests on | Owner, from mock-ups |
