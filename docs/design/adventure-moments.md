@@ -12,7 +12,9 @@
 
 The owner said no the same evening. The terrain of the earlier round was better; the troops had failed there only because they were flat. He wants "an anime 3D style", keeps the adventure scenes, and wants faces and style "serious, dark, fierce", with *Attack on Titan* as the example of the mood. The mood is the reference; no character, uniform or picture of that series is copied.
 
-## Second try: dark anime in 3D (open)
+## Second try: dark anime in 3D (tone liked, men on the map rejected)
+
+The owner likes the dark, serious tone and the adventure scenes and keeps both. On the map the men moved unrealistically, Hannibal was too big, and he could not see how to edit it. The map goes on with [formations of small squares](square-formations.md).
 
 ![Map, river moment, close-up and the 3D figures](adventure-moments/dark-anime.jpg)
 
@@ -62,7 +64,3 @@ Nobody draws by hand. A corrected fact changes the picture without redrawing.
 ## What is invented here
 
 Faces, helmets, crest, clothes and flag sign; the rearing horse and the sword; Hannibal watching the elephant; dusk and clouds; the exact spot. The river on the map is another valley and stands in for the Rhône. That the elephants obey as far as the water, and that earth on the rafts makes them walk on, is Polybius 3.46.
-
-## Question for the owner
-
-**Is dark anime in 3D the look for map and moments?** If yes, the next test is a fight in this look, before anything is rebuilt.
