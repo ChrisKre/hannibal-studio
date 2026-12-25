@@ -22,7 +22,10 @@ for (const s of quick ? ["2560x1440"] : ["2560x1440", "1920x1080"]) {
   run("gl", R, s, "--headed");
 }
 run("layers", K, "2560x1440", "--headed");
+run("clip", R, "2560x1440", "--headed");
+run("clip", R, "2560x1440", "--software");
 run("shots", R, "2560x1440", "--software");
 run("gl", R, "2560x1440", "--headed", "--tag", "-again");
 run("compare", R, "2560x1440", "--headed");
+for (const s of [R, K]) spawnSync(process.execPath, ["--no-warnings", join(import.meta.dirname, "causes.ts"), s], { stdio: "inherit", timeout: 200000 });
 spawnSync(process.execPath, ["--no-warnings", join(import.meta.dirname, "rust.ts")], { stdio: "inherit" });

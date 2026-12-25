@@ -1,6 +1,6 @@
 /** The pages of the throw-away bench: `layers` (today's drawing, layer by layer), `gl` (the prototype), `env`. */
 import { momentOf, type View } from "../scene/model.ts";
-import { drawFrame } from "../web/frame.ts";
+import { drawFrame, PROPS } from "../web/frame.ts";
 import { PaintStore } from "../web/paint-store.ts";
 import { drawPainted, LAYERS } from "../web/painted.ts";
 import { loadScene, lookOf } from "../web/scene-load.ts";
@@ -133,7 +133,15 @@ async function layers() {
   const { drawFrame: kept2 } = (await import("/web/overlay.ts" as string)) as { drawFrame: typeof drawFrame };
   kept2(ctx, assets, scene, m, scale);
   const sprites = await time(() => kept2(ctx, assets, scene, m, scale), 12);
-  await post({ marks_as_kept_pictures: sprites, loaded_ms: r1(x.loaded), tiles_ms: r1(tiles), finish_ms: base, rows, pace, blit, marks_and_words: over, heap_mb: Math.round(((performance as any).memory?.usedJSHeapSize ?? 0) / 1e6) });
+  // Which effect the rest of the marks' time goes to: the same drawing with that effect switched off.
+  const without: Record<string, unknown> = {};
+  for (const [name, props] of [["no filter blur", ["filter"]], ["no shadow blur", ["shadowBlur", "shadowColor"]], ["neither", ["filter", "shadowBlur", "shadowColor"]]] as const) {
+    for (const p of props) Object.defineProperty(ctx, p, { configurable: true, get: () => (p === "shadowBlur" ? 0 : "none"), set() {} });
+    without[`${name}, drawn each frame`] = (await time(() => marks(ctx, assets, scene, m, scale), 6)).all;
+    without[`${name}, kept pictures`] = (await time(() => kept2(ctx, assets, scene, m, scale), 6)).all;
+    for (const p of props) delete (ctx as unknown as Record<string, unknown>)[p];
+  }
+  await post({ marks_without: without, marks_as_kept_pictures: sprites, loaded_ms: r1(x.loaded), tiles_ms: r1(tiles), finish_ms: base, rows, pace, blit, marks_and_words: over, heap_mb: Math.round(((performance as any).memory?.usedJSHeapSize ?? 0) / 1e6) });
 }
 
 async function env() {
@@ -174,6 +182,29 @@ async function compare() {
   await post({ rows });
 }
 
+/** The cheapest cure for the slow marks: the same picture, with each prop's shadow clipped before it is blurred. */
+async function clip() {
+  const x = await open();
+  const { drawFrame: clipped } = (await import("/web/clipped.ts" as string)) as { drawFrame: typeof drawFrame };
+  const times = moments(x);
+  await settle(x, times);
+  const rows = [];
+  for (const t of times) {
+    const m = momentOf(x.scene, t);
+    const one = async (f: typeof drawFrame) => {
+      const ms: number[] = [];
+      for (let i = 0; i < 3; i++) { await next(); const a = performance.now(); f(x.ctx, x.assets, x.scene, m, x.scale); finish(x.canvas); ms.push(performance.now() - a); }
+      return { ms: stats(ms).median, bytes: x.ctx.getImageData(0, 0, W, H).data.slice() };
+    };
+    const [a, b] = [await one(drawFrame), await one(clipped)];
+    let differ = 0;
+    for (let i = 0; i < a.bytes.length; i++) if (a.bytes[i] !== b.bytes[i]) differ++;
+    rows.push({ beat: m.beat.id, marks: m.marks.length, props: m.marks.filter((k) => PROPS.has(k.kind)).length, today_ms: a.ms, clipped_ms: b.ms, bytes_that_differ: differ });
+    await say(JSON.stringify(rows.at(-1)));
+  }
+  await post({ rows });
+}
+
 const page = q.get("page");
-const go = page === "layers" ? layers() : page === "shots" ? shots() : page === "compare" ? compare() : page === "gl" ? import("./gl.ts").then((m) => m.main()) : env();
+const go = page === "layers" ? layers() : page === "clip" ? clip() : page === "shots" ? shots() : page === "compare" ? compare() : page === "gl" ? import("./gl.ts").then((m) => m.main()) : env();
 go.catch((e) => fetch("/fail", { method: "POST", body: String(e?.stack ?? e) }));

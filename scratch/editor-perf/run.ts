@@ -7,6 +7,7 @@
  *   node scratch/editor-perf/run.ts shots   SCENE [WxH] --software   the film's own pictures of the moments `gl` draws
  *   node scratch/editor-perf/run.ts compare SCENE [WxH]       film against today's editor and against the prototype
  *   node scratch/editor-perf/run.ts gl      SCENE [WxH]       the WebGL2 prototype: speed, and the difference to the film's picture
+ *   node scratch/editor-perf/run.ts clip    SCENE [WxH] --software   today's frame against one whose small shadows blur in their own box
  *   options: --software (the film's flags, no graphics card)  --headed (a real window)  --map DIR (built stages elsewhere)
  *            --trace (editor: keep a DevTools trace)  --chrome FILE
  */
@@ -61,6 +62,14 @@ async function benchPage(page: string): Promise<unknown> {
     if (url.pathname === "/web/overlay.ts") {
       res.setHeader("Content-Type", "text/javascript; charset=utf-8");
       return res.end(overlay(url.searchParams.has("plain")));
+    }
+    if (url.pathname === "/web/clipped.ts") {
+      // frame.ts with one line more: a prop's soft shadow is blurred inside its own box, not over the whole picture.
+      const from = '    ctx.fillStyle = "rgba(25, 20, 10, 0.35)";\n    ctx.filter =';
+      const src = readFileSync(join(root, "src/web/frame.ts"), "utf8");
+      if (!src.includes(from)) throw new Error("frame.ts changed: the clip does not fit");
+      res.setHeader("Content-Type", "text/javascript; charset=utf-8");
+      return res.end(stripTypeScriptTypes(src.replace(from, "    ctx.beginPath(); ctx.rect(-32 * u, -32 * u, 64 * u, 64 * u); ctx.clip();\n" + from)));
     }
     if (req.method === "POST") {
       const b = await body(req);
