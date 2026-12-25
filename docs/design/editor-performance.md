@@ -125,7 +125,7 @@ The WebAssembly tiles were the same bytes as today's. The shader's tiles differ 
 |---|---|---|
 | **A. Canvas 2D, repaired** ([#426](https://github.com/ChrisKre/hannibal-studio/issues/426), [#432](https://github.com/ChrisKre/hannibal-studio/issues/432), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433)) | Three times faster crowded frames; a map that stands still costs almost nothing. The film gains too. One renderer | Moving, zooming and light changes still draw the whole ground: about 250 ms without a card, unknown with one |
 | **B. Canvas 2D in a worker** (OffscreenCanvas) | Buttons and timeline stay quick while the map is drawn | No frame gets faster. Clicks and tiles must be sent to and fro. Not measured, judged from how it works |
-| **C. WebGL2 for the ground, Canvas 2D above** | Moving, zooming, light and fades cost almost nothing on the page. Carries the raised mountains and the tilted camera of [#407](https://github.com/ChrisKre/hannibal-studio/issues/407) | Two drawings of the ground to keep alike, a picture test, a fallback without a card. The editor's picture is near the film's, not equal |
+| **C. WebGL2 for the ground, Canvas 2D above** | Moving, zooming, light and fades cost almost nothing on the page. Carries the raised mountains (look B) of [#407](https://github.com/ChrisKre/hannibal-studio/issues/407) | Two drawings of the ground to keep alike, a picture test, a fallback without a card. The editor's picture is near the film's, not equal |
 | **D. WebGPU** | The same as C, with better tools for heavy computing | Same costs as C, fewer computers, nothing here needs its extras. Not measured |
 | **E. One WebGL renderer for editor and film**, the film in software | A look is built once, also with depth | The film's look moves by about 1 ΔE; in software it was slower than a repaired Canvas 2D (315 against about 260 ms at 1920 × 1080); the film then hangs on Chrome's software renderer ([#438](https://github.com/ChrisKre/hannibal-studio/issues/438)) |
 | **F. A smaller picture while moving** | Quick to build: a quarter of the pixels | Blurred while moving. Good as the fallback for A and C |
@@ -140,7 +140,9 @@ On the owner's PC the editor is drawn by the graphics card already today, and th
 2. **A kept ground** (#432) and **cheaper rivers and coasts** (#433).
 3. **One drawing plan** (#434): the scene file, then what a second shows (`momentOf`, shared already), then a list of layers with their numbers. Two drawings read that list. Marks and words stay one drawing for both.
 4. **WebGL2 in the editor** (#435), then tiles by shader (#436).
-5. **Trial E** (#438) before any look with depth is built, because B and C of #407 cannot be drawn in Canvas 2D. If the owner picks one of them, E is worth more than two renderers.
+5. **Trial E** (#438) before anything with depth is built. Two open wishes cannot be drawn in Canvas 2D: mountains that stand up (look B of #407), and troops as small formations that hide between trees and behind stones ([#442](https://github.com/ChrisKre/hannibal-studio/issues/442)). For the second, men, trees and ground must share one depth, so **the troops would move into WebGL too**, and only words stay in Canvas 2D above. The film needs the same picture, so if the owner picks either, E is worth more than two renderers and #438 comes before #435.
+
+The tilted camera (look C) is out: the owner chose a view from high above on 25 December. That makes C and E simpler, because picking, dragging, labels and the choice of tiles stay as they are.
 
 If the PC numbers after step 2 already keep 95 % of frames under 16.7 ms while moving and zooming, step 4 is needed only for the map with depth.
 
@@ -148,7 +150,7 @@ If the PC numbers after step 2 already keep 95 % of frames under 16.7 ms while m
 
 - **Film and stills:** nothing changes. The same scene gives the same bytes on the same setup.
 - **Editor against film:** a picture test on at least 14 fixed moments. Proposed budget, a little wider than the prototype needed: mean ΔE at most 1.5, 99 % of pixels at most 5, at most 1 % of pixels above 5. It runs on the software renderer, so it needs no graphics card and gives the same result every time. A different graphics card can still draw a little differently; that is not tested.
-- **Where things stand:** marks and words come from the same code with the same numbers, so a counter stands on the same pixel in both.
+- **Where things stand:** marks and words come from the same code with the same numbers, so a counter stands on the same pixel in both. Troops drawn in WebGL would lose that and need the picture test too.
 
 ### In the whole workflow
 
@@ -172,14 +174,14 @@ Already there, and touched by this:
 - [#262](https://github.com/ChrisKre/hannibal-studio/issues/262), [#311](https://github.com/ChrisKre/hannibal-studio/issues/311), [#263](https://github.com/ChrisKre/hannibal-studio/issues/263): more stages in one scene mean more tiles, so #430 comes first.
 - [#146](https://github.com/ChrisKre/hannibal-studio/issues/146): light that follows the hour changes the ground in every frame, so a kept ground no longer helps there and WebGL2 does.
 - [#175](https://github.com/ChrisKre/hannibal-studio/issues/175): textures on marks are not affected, because marks stay in Canvas 2D.
-- [#411](https://github.com/ChrisKre/hannibal-studio/issues/411), [#412](https://github.com/ChrisKre/hannibal-studio/issues/412): need C or E.
+- [#411](https://github.com/ChrisKre/hannibal-studio/issues/411), [#442](https://github.com/ChrisKre/hannibal-studio/issues/442) with [#303](https://github.com/ChrisKre/hannibal-studio/issues/303): raised mountains and troops as formations need C or E. [#412](https://github.com/ChrisKre/hannibal-studio/issues/412), the tilted camera, is dropped.
 
 ## Questions for the owner
 
 1. **May the repairs start** (#426 to #431, then #432 and #433)? Recommended: yes, #426 first. It blocks nothing else and needs none of the answers below. #426 changes the hash of every film by a few colour values nobody sees.
 2. **Do you accept the draft decision**, a fast editor picture that is near the film's but not equal? Recommended: yes, after the PC is measured. It blocks #434 and #435.
 3. **Is the picture budget right for you?** Look at the two pairs above. If you see a difference that bothers you, say where, and the budget gets narrower. It blocks the test in #434.
-4. **Should the film move to the same renderer one day** (E)? Recommended: try it first (#438), decide when a look of #407 is chosen.
+4. **Should the film move to the same renderer one day** (E)? Recommended: try it first (#438), decide when look A or B of #407 and the formations of #442 are chosen.
 
 ## How to repeat the measurements
 
