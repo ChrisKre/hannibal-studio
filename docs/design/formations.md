@@ -54,6 +54,24 @@ A main person is a rider about three times as large as his men, with a cloak in 
 
 The owner does not like the first trees ("Now"). Three others were drawn: dense small crowns (closest to his reference pictures, recommended), round leafy trees, ragged firs. Men still hide in all three; in the round trees they are hardest to see.
 
+## The style has to change (third round, open)
+
+The owner, 25 December, after the heroes: formations stay and a hero like this is needed, but "the troops are 2D but the terrain 3D. It doesn't match." He wants a "cartoon almost anime style like look", with "2.5D elements to include depth". He asked to discuss what is possible.
+
+**Why it clashed:** the ground is shaded softly like a photograph, the men are flat stickers with an outline, and they were drawn from the side on a map seen from above. **What fixes it:** one drawing rule for everything on screen (flat colour, one hard shadow, one hard light, an ink edge), figures drawn from higher up, and the measured heights still shaping light and overlap.
+
+![Three directions, close up and in the mountains](formations/styles.jpg)
+
+| Direction | Good | Weak |
+|---|---|---|
+| **1 Clean cartoon (recommended)** | Men and ground match best; readable when small | Can look like a children's game if the heads stay large |
+| 2 Painted anime | Closest to an anime film's backgrounds | Figures stand out less; the yellow light is strong |
+| 3 Ink comic | Serious, historical, close to the present palette | Least anime; hatching may flicker when the camera moves (not tested) |
+
+**What it would replace:** palette A and the evening look (decided 6 and 7 December), and the drawing of the Gilded realms, which would have to be redone in the new rule. The empires' colours can stay; in these mock-ups they are brighter than the decided ones.
+
+**Not tried:** movement in this style, the campaign map, night and the light ladder, wide views, faces for a serious story, 4K. The mountains are a first try: rock and snow follow height and slope by invented limits.
+
 ## Findings
 
 - **A frame still follows from its second.** Nothing is simulated: every man's place is a formula of the scene, his number and the second. The same frame drawn in two separate runs had the same hash (one frame, one computer).
