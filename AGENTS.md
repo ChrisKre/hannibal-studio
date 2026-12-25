@@ -74,7 +74,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 Details in [lanes](docs/lanes.md).
 
 - **One lane per thread** (Library, Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
-- **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready`. Milestones are videos; each lane has its own stories in them, and at most three lanes are active ([plan](docs/plan.md)).
+- **Work starts from a GitHub issue** (story, bug, contradiction, chore), and only from a story labelled `ready`. Milestones are videos; each lane has its own stories in them; which lanes are active is in [plan](docs/plan.md).
 - **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). CI sizes every pull request: a `small` one merges itself when the check passes; a big one is labelled `owner-review` and waits for the owner ([lanes](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
 - **Open ideas are `discussion` issues**, mirrored in a `docs/design/` page marked open. Add findings there; never decide one, build on it or treat it as a rule ([lanes](docs/lanes.md#workflow)).
@@ -92,7 +92,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md); [fact-sources-and-enrichment](docs/design/fact-sources-and-enrichment.md) (open, not decided) |
 | Scripts | [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
-| Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, not built) |
+| Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, largely built; the current steps are in [workflow](docs/workflow.md)) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
 | Map look and moods | [style guide](docs/style.md) (the look the videos are designed in; the film's look since 7 Dec). `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, the old look, `--look fresco`) |

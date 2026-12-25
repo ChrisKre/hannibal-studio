@@ -21,7 +21,9 @@ const made: string[] = [];
 const servers: Server[] = [];
 afterEach(() => {
   while (servers.length) servers.pop()!.close();
-  while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+  // Chrome's helper processes can still write into its profile after it has gone (main failed on it on 22 Dec with
+  // ENOTEMPTY). A temporary folder left behind is no fault of the editor, so it does not fail the test.
+  while (made.length) try { rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch (e) { if ((e as NodeJS.ErrnoException).code !== "ENOTEMPTY") throw e; }
 });
 
 /** A hilly stage with a river of 20 m cells (so it has banks) and a scene lit by two rungs, all invented. */

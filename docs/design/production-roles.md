@@ -1,6 +1,6 @@
 # Design topic: production roles and their hand-offs
 
-**Status: decided on 7 December 2026** ([decisions](../decisions.md), [#148](https://github.com/ChrisKre/hannibal-studio/issues/148)): the owner followed all eight recommendations in "Open questions" below. Nothing is built or scheduled yet. The page stays as the reasoning; where it says "recommendation", read "decided".
+**Status: decided on 7 December 2026** ([decisions](../decisions.md), [#148](https://github.com/ChrisKre/hannibal-studio/issues/148)): the owner followed all eight recommendations in "Open questions" below. Since then: the storyboard format and its rounds are built, the way and the owner's yeses are on [workflow](../workflow.md) (17 Dec), and the Showrunner and Dramaturg runs were switched on on 22 Dec ([routines](../routines.md)). The page stays as the reasoning; where it says "recommendation", read "decided".
 
 ## The idea
 
