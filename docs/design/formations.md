@@ -23,7 +23,13 @@ This would replace two decisions in [decisions](../decisions.md): counters as pa
 
 ![Gauls hidden between trees and behind boulders; they rise and stones roll; they wade the river; two lines fighting](formations/embedded.jpg)
 
-Two clips, 14 and 15 seconds, are in the project files under `map-depth/formations/` (`ambush.mp4`, `fight.mp4`), with the throw-away code. All positions, boulders, trees and losses are invented for the test. The ambush is on the real ground of the Alps stage and in the tilted look; the fight is on the plain in look B.
+Two clips, 14 and 15 seconds, are in the project files under `map-depth/formations/` (`ambush.mp4`, `fight.mp4`), with the throw-away code. All positions, boulders, trees and losses are invented for the test. The ambush is on the real ground of the Alps stage, the fight on the plain. These first ambush pictures use the tilted camera, which the owner has since dropped.
+
+### From high above
+
+![The ambush straight from above (left) and with trees, men and mountains standing up a little (right)](formations/from-above.jpg)
+
+After the owner's decision for a high, top-down view the same ambush was drawn again. Hiding, rising, rolling stones and wading all still work, because men, trees and stones are drawn upright on a map seen from above. Left is look A, right look B with less lift than before (0.45 instead of 0.75). Clip of the right one: `ambush-from-above.mp4`. Recommended: the right one, because the woods read as woods and slopes stay visible.
 
 What the men do with the map:
 

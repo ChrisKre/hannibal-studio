@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 25 December 2026: the map is seen from high above
+
+| Decision | Why |
+|---|---|
+| **No tilted camera. The view is top-down, the camera angle high** (owner, 25 Dec, thread "Explore a map with more depth", on the pictures of [#407](https://github.com/ChrisKre/hannibal-studio/issues/407)). Look C is dropped and its story [#412](https://github.com/ChrisKre/hannibal-studio/issues/412) closed; "later with tilt in 3D" is gone from the vision. Whether mountains and trees stand up a little in that view (look B) or not (look A) is still open | The owner's words: "I'd like to get rid of the tilted camera look. It should be top-down. Camera angle high." |
+
 ## 25 December 2026: what the scene editor is for
 
 | Decision | Why |
