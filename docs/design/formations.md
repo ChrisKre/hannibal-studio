@@ -1,0 +1,73 @@
+# Design topic: troops as small formations that live in the map
+
+**Status: open.** Map lane with the Scene lane, December 2026. Nothing here is built. Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). It follows [a map with depth](map-depth.md); the story that would build it is [#303](https://github.com/ChrisKre/hannibal-studio/issues/303).
+
+## The owner's direction
+
+25 December, on the new map looks: he likes them but sees a style mismatch with the counters. Of three treatments he prefers the **small formations**. His conditions: they must be embedded in the terrain ("some troops hide behind stones in the mountains, or hide between trees in a forest"), and the fights should be "more sophisticated than the cracks of the counter symbol we have today". He asked to explore further, not to build.
+
+This would replace two decisions in [decisions](../decisions.md): counters as painted wood blocks, and the contact fight in which the loser cracks and fades. Both stand until he decides.
+
+## What was compared first
+
+![Today's counter, the counter lit by the map, painted on the ground, small formations; at 640 km, 6.4 km and tilted at 6 km](formations/counters.jpg)
+
+| Treatment | Finding |
+|---|---|
+| 0 Today's counter | A flat sign without the map's sun or shadow |
+| 1 The same counter, lit, with a cast shadow | Fits, works at every zoom |
+| 2 Painted on the ground | Unreadable on slopes |
+| **3 Small formation with a pennant (the owner's pick)** | Closest to the trees in style; on the 640 km map the men are too small to read and only the pennant carries the sign |
+
+## The prototype
+
+![Gauls hidden between trees and behind boulders; they rise and stones roll; they wade the river; two lines fighting](formations/embedded.jpg)
+
+Two clips, 14 and 15 seconds, are in the project files under `map-depth/formations/` (`ambush.mp4`, `fight.mp4`), with the throw-away code. All positions, boulders, trees and losses are invented for the test. The ambush is on the real ground of the Alps stage and in the tilted look; the fight is on the plain in look B.
+
+What the men do with the map:
+
+| Ground | Behaviour in the prototype |
+|---|---|
+| Boulders | Men crouch behind them and stay hidden until they rise |
+| Woods | Men stand between trunks, are covered by the trees in front, and step round trees when they run |
+| Path | The column follows it in pairs and turns to face an attack |
+| River | Men sink to the waist, lose their shadow and leave foam |
+| Slope | Everyone stands on the measured ground; stones roll down it |
+| Light | Men and stones are lit from the map's side and cast shadows its way |
+
+What a fight can show without cracks: spears levelled before contact, each man thrusting in his own slow rhythm, men falling and staying where they fell, the next man stepping up, a line that bends, horse coming into the rear, one body breaking and running while its pennant falls.
+
+## Findings
+
+- **A frame still follows from its second.** Nothing is simulated: every man's place is a formula of the scene, his number and the second. The same frame drawn in two separate runs had the same hash (one frame, one computer).
+- **Cost:** 1.0 s a frame for the fight (203 marks) and 0.85 s for the ambush (98), at 1280 × 720 drawn 1.5 times larger, two browsers per clip and four in parallel on 4 cores without a GPU. A full 80,000-man battle needs groups of figures, not men.
+- **It needs WebGL and height.** Trees can only cover men if trees, men and ground share one depth. Today's layers are painted one over the other, so this waits for the renderer decision ([editor performance, #439](https://github.com/ChrisKre/hannibal-studio/issues/439)).
+- **Men are far larger than life**, about 20 to 25 m tall, like the trees. Real size would be invisible.
+- **Men face left or right only.** Lines that meet from north and south look wrong. Four or eight directions are needed.
+- **Close up only.** Figures read well in pictures up to about 1 km wide, and at 6 km as texture under a pennant.
+
+## What the sources allow
+
+- Rolling stones: `rocks-rolled` (Polybius 3.53, compared). Hidden troops: `ambush-in-the-hollows` (against Minucius, in hollows on a bare hill) and `trasimene-ambush` (mist and higher ground).
+- **No fact says that Gauls hid behind boulders or in woods in the Alps.** Polybius has them moving along the slopes. The clip shows the technique, not that event. In a film each hiding place needs a fact or a mark as assumed, listed in [what no fact backs](../map.md#what-no-fact-backs).
+- **Figures invite counting.** Today one counter is one body and never a number. The same rule has to hold for a formation, or the viewer reads "24 men" as a strength.
+- A body's losses and the moment it breaks are claims too. Where no source tells them, the fight should stay undecided on screen.
+
+## Proposal
+
+1. **Three sizes of one element.** Close (to about 3 km): figures that use the ground. Middle (to about 30 km): a block of few, larger figures under a pennant. Wide: the pennant alone on a small base. The pennant carries side and sign at every size, so the viewer never loses the body. The limits are guesses to test.
+2. **Ground behaviour is automatic**, read from the stage: path, woods, water, slope. Hiding is a choice in the scene, with its fact.
+3. **A small set of verbs** instead of free animation: march, form up, hide, rise, charge, fight, step up, bend, break, flee.
+4. **One light and shadow rule** for everything that stands on the map: men, camps, boats, standards.
+
+## Questions for the owner
+
+1. **Is this the right style of figure?** Small painted men with an ink edge, or less cartoon-like. Blocks the element.
+2. **On wide maps: pennant alone** (recommended), or men there too?
+3. **Fallen men stay on the field** (recommended, no blood), or fade?
+4. **A formation is one body, never a number of men.** Recommended: yes, with strength told by voice or caption.
+
+## Not done
+
+No change of size while zooming, no elephants, boats, camps or standards of persons, no night or snow, no names, no 4K film, no test on the owner's PC. Dead bodies, flight and horses are rough. The clips move some marks faster than the pace rule of the [style guide](../style.md) allows (32 units a second); that was not measured.
