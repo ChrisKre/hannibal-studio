@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 25 December 2026: a cartoon map with adventure moments
+
+| Decision | Why |
+|---|---|
+| **The films go towards a cartoon map seen from above, with adventure moments** (owner's pick on a card, 25 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [design](design/adventure-style.md)): battles stay on the map, with formations and heroes; puzzles, councils and faces come in at two to four moments an episode. Not picked: everything in pixels, everything from the side, the serious look. **This is the direction, not yet the switch:** which cartoon style, how funny, and when the painted look is replaced are open, so the painted look stays the film's look until he decides that | His idea of 25 December, held against what he had already chosen: a channel about battles and strategy, formations instead of counters, a camera high above |
+
 ## 25 December 2026: what the scene editor is for
 
 | Decision | Why |

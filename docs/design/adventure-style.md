@@ -1,6 +1,6 @@
 # Design topic: history told like a point-and-click adventure
 
-**Status: open.** Scene and Script lanes, December 2026. Nothing here is decided or built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
+**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December ([decisions](../decisions.md)); questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
 
 ## The owner's idea
 
@@ -71,13 +71,24 @@ Not legal advice; researched on 25 December 2026.
 
 **Recommendation: 3.** A channel about battles and strategy needs its map. The adventure layer should appear at two to four moments an episode, a puzzle, a council or a pack list, not run through all twenty minutes, or the joke wears out. That number is a judgement, not a measurement. The narrator is dry, the figures never say invented words, and the source stands in the picture.
 
-**Test before any rebuild:** one minute of the Rhône half in option 3 with the studio's voice, beside the same minute in today's look, shown to a few people who do not know the project.
+**Test before any rebuild** (made, see below; the viewers are missing): one minute of the Rhône half in option 3 with the studio's voice, beside the same minute in today's look, shown to a few people who do not know the project.
+
+## The test minute
+
+83 seconds of the Rhône crossing in option 3, with the studio's voice (project files, `adventure-style/rhone-test-minute.mp4`, code beside it). It is a new, drier telling, not the approved script, and longer than the minute of today's film it is compared with, because it also holds the elephants.
+
+![Today's look, the test, and the two adventure moments](adventure-style/test-minute.jpg)
+
+- **Two moments, 16 and 30 seconds**: the choice (attack, wait, send Hanno upstream; Polybius 3.42) and the elephant puzzle (3.46). The rest is the map from above.
+- **Voice and tablet say different things.** The narrator tells what happened, the tablet shows what is tried.
+- **Assumed or invented:** all places, numbers of men and boats, trees, tents, faces, weather; blue for the Gauls is the counters' colour; the third choice stands beside the first two only in our telling: Polybius says Hannibal judged he could neither force the crossing nor stay, and then sent Hanno.
+- **Not checked:** the narration was not given to the fact-checker, and nobody has listened to the voice, music and sounds yet. The ground is a flat drawing, not built from heights.
 
 ## Questions for the owner
 
 Numbers continue the list in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).
 
-39. **Which option?** Recommended: 3.
+39. **Which option?** Answered 25 December: option 3.
 40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December.
 41. **May figures speak invented lines if they are marked as a joke?** Recommended: no.
 42. **Is the source shown in the picture at such moments?** Recommended: yes.
@@ -89,4 +100,4 @@ Not filed, because each option needs different ones. For option 3: the test minu
 
 ## Not done
 
-No voice, no test with viewers, no 4K film, no test on the owner's PC. The music was measured for loudness, not judged by ear. No existing channel in this style was found in two searches, which does not prove there is none. In the sample these are invented: faces, clothes, colours, weather, evening light, tents, trees, numbers of men and boats, the exact spots, and the route, which is only roughly drawn; the river is today's. The sample's facts are compared or read in the passages, not signed by the owner.
+No test with viewers, no 4K film, no test on the owner's PC. The music was measured for loudness, not judged by ear. No existing channel in this style was found in two searches, which does not prove there is none. In the sample these are invented: faces, clothes, colours, weather, evening light, tents, trees, numbers of men and boats, the exact spots, and the route, which is only roughly drawn; the river is today's. The sample's facts are compared or read in the passages, not signed by the owner.
