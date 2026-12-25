@@ -33,6 +33,8 @@ Same measured ground, same paint, same invented woods. "Today" is the studio's o
 ![Ambush in the mountains, 6 km wide](map-depth/berg.jpg)
 ![Battle on the plain, 8 km wide](map-depth/cannae.jpg)
 
+The owner likes these looks but found that the counters clash with them. How troops could fit is explored in [troops as small formations](formations.md).
+
 Full-size pictures and two clips are in the project files under `map-depth/stills/`; the throw-away code is under `map-depth/code/`.
 
 ## Findings
