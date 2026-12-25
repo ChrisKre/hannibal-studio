@@ -6,25 +6,29 @@
 
 25 December: the owner picked "Cartoon map + adventure moments": the map stays the main picture, with formations and heroes from high above, and two to four moments an episode are told like an adventure game. Then he asked how the moments are created, and how the cartoon map can be adjusted so that the style fits.
 
-![The same style as a map by day, a map at dusk, an adventure moment and a close-up](adventure-moments/one-style.jpg)
+## First try: one clean cartoon (rejected)
 
-A clip of 13 seconds goes from the map into a moment and back (`map-depth/one-style/map-to-moment.mp4` in the project files, no sound).
+![The rejected cartoon: map by day, map at dusk, a moment, a close-up](adventure-moments/one-style.jpg)
 
-## What changes on the map
+The owner said no the same evening. The terrain of the earlier round was better; the troops had failed there only because they were flat. He wants "an anime 3D style", keeps the adventure scenes, and wants faces and style "serious, dark, fierce", with *Attack on Titan* as the example of the mood. The mood is the reference; no character, uniform or picture of that series is copied.
 
-![The cartoon map before and after](adventure-moments/before-after.jpg)
+## Second try: dark anime in 3D (open)
 
-| Rule | Map before | Now, both pictures |
-|---|---|---|
-| Line | dark violet ink | the same ink for map, moments and close-ups |
-| Shadow and light | one hard step each | the same step, from the upper left, also on elephant, raft and faces |
-| Colour | bright, light blue water | the moments' deeper greens, blue water, warm grey rock |
-| Time of day | noon only | the map takes the light of the moment it cuts to: here dusk with camp fires |
-| Persons | small eyes, no nose | one head for all sizes: large eyes, large nose, heavy brows. The rider on the map, the standing man and the close-up are drawn by the same code |
-| Things | drawn once per picture | the elephant of the moment is the elephant on the map; the map's trees stand in the moment |
-| The way over | a cut | the light changes, the camera goes closer, a circle closes and opens |
+![Map, river moment, close-up and the 3D figures](adventure-moments/dark-anime.jpg)
 
-This is direction 1, "clean cartoon", of [formations](formations.md#the-style-has-to-change-third-round-open). Directions 2 and 3 would need the moments redrawn.
+A clip of 11 seconds, no sound: `map-depth/dark-anime/dark-anime.mp4` in the project files.
+
+| Rule | What it does |
+|---|---|
+| Real 3D for all | Men, riders, elephants, trees and ground are bodies in one space. They hide each other and throw shadows on each other |
+| The earlier terrain | The shaded ground from the measured heights, with bare earth and grass, darker and with a low, hard sun |
+| Two tones and ink | Light and shade meet in a hard edge; a pen line of changing width; pen strokes in the dark places |
+| Dark palette | Cold shadows, warm low light, muted colours. Only the side colours are strong |
+| Same figures everywhere | The river moment uses the map's figures, seen from the ground. The map itself stays seen from high above (60 degrees) |
+| Close-ups are drawn | A face in ink, half in shade, eyes under the helmet's rim. Settings: where the eyes look, light, distance |
+| The tablet | Black iron instead of the wooden board; the objects in the slots are the 3D models |
+
+**What it costs the studio:** the film and the editor draw in Canvas 2D today. This look needs a 3D renderer for both ([editor performance, #439](https://github.com/ChrisKre/hannibal-studio/issues/439)), so it is a rebuild of the drawing, not a new palette. It would also replace the painted look.
 
 ## How a moment would be made
 
@@ -38,27 +42,27 @@ This is direction 1, "clean cartoon", of [formations](formations.md#the-style-ha
 | 6 Check | Agent, then owner with the storyboard (exists already) | Stills of each click; the usual checks for facts, pace and colour |
 | 7 Film | Studio | Rendered like every other scene |
 
-Nobody draws by hand. An expression is four settings: brow, look, mouth, blink. So a new face for a beat is a line in the scene file, and a corrected fact changes the picture without redrawing.
+Nobody draws by hand. A corrected fact changes the picture without redrawing.
 
 **Four kinds are enough to start:** puzzle (use this with that), council (a list of choices), pack list (what there is, with the source's number), reaction (a close-up alone).
 
 ## Measured
 
-- Map frames at 1920 × 1080: 104 frames in 63 s with three browsers on 4 cores without a graphics card.
-- Moment frames at 1920 × 1080: the whole clip of 317 frames was put together in 17 s with one browser.
-- Not measured: how long an agent needs for a finished, checked moment.
+- 274 frames at 1920 × 1080, drawn 1.25 times larger, 2.7 s a frame and browser, four browsers at once on 4 cores without a graphics card: about three minutes for 11 seconds. On a computer with a graphics card it should be much faster; not tried.
+- Not measured: 4K, the owner's PC, an agent's time for a finished, checked moment, whether two runs give the same bytes.
 
 ## Weak points
 
-- **Faces** are the hardest part for code. A person who draws would do better; three or four expressions per commander could come in as files.
-- **The map's men still stand still** in this style. Walking and fighting exist only in the earlier look.
-- **The large eyes are funny.** A serious scene such as Cannae needs a calmer setting of the same face. Not tried.
+- **Only one drawn face exists**, seen from the front. Other commanders and other angles have to be drawn one by one, and a person who draws would do better.
+- **3D faces are masks.** They hold at the size of the river scene, not closer.
+- **Marching works, fighting is not tried** in 3D. All men march in step.
+- **Small on wide maps.** At more than about 600 m of picture width the men become specks; the pennants have to carry the body.
+- **Dark pictures on phones** need a check in daylight.
 
 ## What is invented here
 
-Face, helmet, crest, clothes and flag sign; the dusk and the camp fires; the exact spot. The river on the map is another valley and stands in for the Rhône, because the Rhône's ground is not prepared in this look. That the elephants obey as far as the water, and that earth on the rafts makes them walk on, is Polybius 3.46. The empires' greens and reds are brighter than the decided ones.
+Faces, helmets, crest, clothes and flag sign; the rearing horse and the sword; Hannibal watching the elephant; dusk and clouds; the exact spot. The river on the map is another valley and stands in for the Rhône. That the elephants obey as far as the water, and that earth on the rafts makes them walk on, is Polybius 3.46.
 
-## Questions for the owner
+## Question for the owner
 
-1. **Is this the style for both?** Recommended: yes. It settles the open choice between the three cartoon directions.
-2. **How funny may the faces be?** Recommended: large eyes in moments, calmer ones when people die.
+**Is dark anime in 3D the look for map and moments?** If yes, the next test is a fight in this look, before anything is rebuilt.

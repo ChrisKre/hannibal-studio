@@ -68,7 +68,7 @@ The owner, 25 December, after the heroes: formations stay and a hero like this i
 | 2 Painted anime | Closest to an anime film's backgrounds | Figures stand out less; the yellow light is strong |
 | 3 Ink comic | Serious, historical, close to the present palette | Least anime; hatching may flicker when the camera moves (not tested) |
 
-**Next round:** direction 1 matched to the adventure moments: [one style for the map and the moments](adventure-moments.md).
+**Next rounds:** direction 1 was matched to the adventure moments and rejected; the owner now wants a dark anime look in real 3D: [one style for the map and the moments](adventure-moments.md).
 
 **What it would replace:** palette A and the evening look (decided 6 and 7 December), and the drawing of the Gilded realms, which would have to be redone in the new rule. The empires' colours can stay; in these mock-ups they are brighter than the decided ones.
 
