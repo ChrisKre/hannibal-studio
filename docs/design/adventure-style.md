@@ -1,6 +1,6 @@
 # Design topic: history told like a point-and-click adventure
 
-**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December ([decisions](../decisions.md)); questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
+**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **The pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
 
 ## The owner's idea
 
@@ -88,8 +88,8 @@ Not legal advice; researched on 25 December 2026.
 
 Numbers continue the list in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).
 
-39. **Which option?** Answered 25 December: option 3.
-40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December.
+39. **Which option?** Answered 25 December: option 3, but not in the cartoon look.
+40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December. His later wish for a serious, dark look speaks for less humour; he has not said whether the narrator changes too.
 41. **May figures speak invented lines if they are marked as a joke?** Recommended: no.
 42. **Is the source shown in the picture at such moments?** Recommended: yes.
 43. **Portraits: drawn by code, or by a person?** Recommended: code for the test, then decide.
