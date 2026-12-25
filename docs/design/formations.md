@@ -44,6 +44,16 @@ What the men do with the map:
 
 What a fight can show without cracks: spears levelled before contact, each man thrusting in his own slow rhythm, men falling and staying where they fell, the next man stepping up, a line that bends, horse coming into the rear, one body breaking and running while its pennant falls.
 
+## Persons and trees (second round, open)
+
+![Hannibal and Scipio as mounted figures with a guard, a standard and a name](formations/heroes.jpg)
+
+A main person is a rider about three times as large as his men, with a cloak in his empire's colour, a crest, a standard and his name on a sheet. He is seen at once among his men, and the figure can point, ride and halt. This is an alternative to the standard with a helmet proposed in [elements on screen](elements-on-screen.md) ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)). On wide maps he would shrink to standard and name, not drawn yet. **Face, beard, armour, clothes, horse and the sign on the standard are invented.** One detail has a source: he lost the sight of an eye in 217 (`hannibal-loses-an-eye`), which could show from then on.
+
+![Today's prototype trees and three others on the same place](formations/trees.jpg)
+
+The owner does not like the first trees ("Now"). Three others were drawn: dense small crowns (closest to his reference pictures, recommended), round leafy trees, ragged firs. Men still hide in all three; in the round trees they are hardest to see.
+
 ## Findings
 
 - **A frame still follows from its second.** Nothing is simulated: every man's place is a formula of the scene, his number and the second. The same frame drawn in two separate runs had the same hash (one frame, one computer).
