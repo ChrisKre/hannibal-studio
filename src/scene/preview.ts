@@ -36,7 +36,8 @@ export async function preview(root: string, name: string, opts: { open: boolean;
         // The page says which look it shows; anything else is fresco.
         const light = url.searchParams.get("light");
         const counters = url.searchParams.get("counters");
-        const look: LookArgs = url.searchParams.get("look") === "painted" ? { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}), ...(counters && COUNTERS.includes(counters) ? { counters } : {}) } : {};
+        const lit = light && LIGHTS.includes(light) ? { light } : {};
+        const look: LookArgs = url.searchParams.get("look") === "blocks" ? { look: "blocks", ...lit } : url.searchParams.get("look") === "painted" ? { look: "painted", ...lit, ...(counters && COUNTERS.includes(counters) ? { counters } : {}) } : {};
         const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, look);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));

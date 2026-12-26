@@ -11,7 +11,8 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 | `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw opens in the painted look, and the page says what it is |
 | Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
 | Films and their cards: `npm run film` | The same ([content](content.md#films-npm-run-film-15-332)) |
-| The preview page, the storyboards on the Episode pages, the element canvases | Not yet: a pin on a storyboard is reckoned with a camera from straight above. Their stills need `--look painted` ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
+| The preview page with the evidence lens, the storyboards on the Episode pages with their pins, the element canvases (`npm run elements -- canvas`) | The same. A pin and a placed thing are reckoned on level ground: at most 1.4 % of the picture's width beside the true spot in four pictures measured. No canvas: volleys, Hannibal's portrait, realm names |
+| The stages' own stills: `npm run map -- stills` | Not yet ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. Scene files cannot name the new pieces yet (Numidians, light troops, Hannibal's portrait, single people).
 

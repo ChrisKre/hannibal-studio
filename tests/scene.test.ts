@@ -306,7 +306,7 @@ test("Storyboard: a card knows when its beat changed, and the board finds its st
     mkdirSync(join(root, "content", "briefs"), { recursive: true });
     mkdirSync(join(root, "renders", "scenes", "sc"), { recursive: true });
     writeFileSync(join(root, "content", "scripts", "s.json"), JSON.stringify({ title: "t", beats }));
-    writeFileSync(join(root, "renders", "scenes", "sc", "sc-painted-2s500.png"), "png");
+    writeFileSync(join(root, "renders", "scenes", "sc", "sc-blocks-2s500.png"), "png");
     const card = (id: string, made: string, still?: number) => ({ id, made_from: made, stage: "x", still, camera: { start: "", end: "", why: "" }, happens: "", layers: [], units: [], time: { light: "evening", hour: "", sure: "assumed" }, effects: [], words: [], sources: [] });
     const brief = { format: 1, script: "s", episode: "ep", version: 2, fidelity: "animatic", scene: "sc", changes: [], approved: null, header: {}, beats: [card("eins", beatHash(beats[0]!), 2.5), card("zwei", "000000000000", 9)] };
     writeFileSync(join(root, "content", "briefs", "s.json"), JSON.stringify(brief));

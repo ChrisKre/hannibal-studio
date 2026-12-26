@@ -134,12 +134,15 @@ test("Pins: a tapped spot becomes the stage point the camera saw there, the same
   const [x, y] = [815_321, 4_868_004];
   const frac: [number, number] = [((x - v.x) / v.mpu / 1280 + 0.5), ((v.y - y) / v.mpu / 720 + 0.5)];
   assert.deepEqual(pinPoint(v, frac), [x, y]);
+  // Seen at a slant (blocks), the same step up the picture is more ground.
+  const slanted = { ...v, lean: 1 / Math.sin(Math.PI / 3) };
+  assert.deepEqual(pinPoint(slanted, [0.5, 0]), [812_000, Math.round(4_870_000 + (360 * 12.5) / Math.sin(Math.PI / 3))]);
   // The page's own copy of the sum gives the same answers.
   const html = readFileSync(join(import.meta.dirname, "..", "src", "app", "episode-page.html"), "utf8");
   const src = html.match(/const pinAt = (\([^)]*\) => [^;]+);/)?.[1];
   assert.ok(src, "the page defines pinAt");
   const pinAt = new Function(`return ${src}`)() as (v: unknown, fx: number, fy: number) => [number, number];
-  for (const f of [[0.5, 0.5], [1, 0], [0.13, 0.87], frac] as [number, number][]) assert.deepEqual(pinAt(v, f[0], f[1]), pinPoint(v, f));
+  for (const f of [[0.5, 0.5], [1, 0], [0.13, 0.87], frac] as [number, number][]) for (const w of [v, slanted]) assert.deepEqual(pinAt(w, f[0], f[1]), pinPoint(w, f));
 });
 
 test("Pins: a round carries each pin's scene, second and stage point; a broken pin is named", async () => {

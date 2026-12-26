@@ -1,235 +1,215 @@
 {
- "code": "94a2b4c3d2c584ef",
+ "code": "d6654c4b65d320c6",
  "elements": {
   "arrow.move": {
    "version": 1,
    "pictures": {
-    "far": "517158eca0d9600985833f17fa094175d2a108e1a1383ee976b8ba6d64395bfc",
-    "middle": "b52d7fcfc89235a0e17ed9b5f33aede744b7b95929df321697e9c8540fb1a778",
-    "close": "6eae427c6577a2b6ee17b05c821367658d9b038236696dc7122048366545dbac"
+    "far": "91385ca65c9e21732d356621f13acfd34513ff0627ed8a81a2d80c4586a90f7f",
+    "middle": "43afc5560b1b99483bdca35eea31b2feadbd5f9eb8775901d2e978313d400e59",
+    "close": "b65bb456365c2f423f7f5c04577a3195f8b45d29adcabab8198f1fbdce19af25"
    },
-   "hash": "f7ed6d32406dcd3d",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "2df19bbacf50d239",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "boat": {
    "version": 1,
    "pictures": {
-    "far": "90a6cc484489706451c8ae1f42b2b555613e56db5f0622bf1399843e430ee94a",
-    "middle": "e1524dc5f6a6093f1ba112a3765b6ecfd390fe5dbdae13443021f1e7e50b15a2",
-    "close": "9484621ee0f485898c7c9f971cfa18df688fd2e1ed739811483dbda370e88f56"
+    "far": "25e08fc2a9736d3639671e60ecc0bdbfdc0615c79bf18998188874efd81e9e6a",
+    "middle": "a13bb87f62e67784957e69d335010b6c732b3a93456b2c714326b08044b5af92",
+    "close": "87735670f8896a060fa6c528c831c8ce8d0754748e9f870e8ec3ccf2d1ef771a"
    },
-   "hash": "dbe7fe73e54f70db",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "673595b140e0ead8",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "camp": {
    "version": 2,
    "pictures": {
-    "far": "ed50bd374aec4a4b68c82128ac308c91ebad57f3dd90f5fe5632a69c1f0d6302",
-    "middle": "0f004da1f0e88e30ed63eea85214645e2190a665166b4d2f0bdc20ae6d1b2a83",
-    "close": "168d5234bacfde15b13e3b25b86ec16e41d05690bbbfad048d789b76bc027139"
+    "far": "0ff7ec7bae4c759c2d6907b575352ef4100ba3618b22eecfb0d9ad17c99a825f",
+    "middle": "0d32162e1838cbcba76cbc884180300a212e5c588628270bcc79dc0b0356e8c0",
+    "close": "f55ae9bb74b57929e2af16324d83f93f728efa38e532ac1278b8c6ca7c4909f9"
    },
-   "hash": "850fab83307decd1",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "0970f1daa22fd21f",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "caption": {
    "version": 1,
    "pictures": {
-    "far": "7ddbd0c990a61b277b10afe4dcc870fa343f8b3168d27cecd4740f68a8eea3b4",
-    "middle": "c032cbcef4a648e79f14c01f4d04eba04b7803346106d464782d76499f8eb8a2",
-    "close": "abdb8b012c181d99370b263734b31c5cea2e545feabc58e07ad386e42c216731"
+    "far": "f9eb89d88a5a9c23f560862bab9afc255a6f755cb5d9c9ea0af0affe92a63e40",
+    "middle": "35571fcff1fcc571cab874fefabe68eee24e2abbd63dbd22888e8c2bbedcf22f",
+    "close": "a86a8996e178d2b07c3f177ea6f30f4a671c1807a466bf2ba1f53977b6148abe"
    },
-   "hash": "bc748e7994150640",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "7a966021db27f494",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "counter.column": {
    "version": 4,
    "pictures": {
-    "far": "8c3af5a07a38bdff9528dc9587790292ea754a40bf09edbe39a62ae0dcd13020",
-    "middle": "9a96f3564433dbf4046c093935602e3e2af1e9779f7934dd0401355c97947fa7",
-    "close": "05e6b9c54167c646c87bb4d9d6d38556a100969c356acaaac2b9811de1585f71"
+    "far": "643013c045775570134465fdb7576bc0994b45b6a0f65017d9297cb7a76b57a1",
+    "middle": "bce3c9ab5343716cb91b273d72b588d0b23603df37bbb52fa4eae07f7a806fac",
+    "close": "7807fbe2055a6600914ed36cc699f6c55625925dc61a044fe6b02d882dcbd186"
    },
-   "hash": "57d4b420801ef3b1",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "1ff7d286132c5268",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "counter.foot": {
    "version": 3,
    "pictures": {
-    "far": "ac2637cb05adbede69a9914e5540b539a1dbea4e5b5dedd49c26fbea511805ce",
-    "middle": "61d49b34ec8404778d9aa7f422736aedc53655b3485b27df710a4a21f4619b54",
-    "close": "b5991718ee711a7ea8788718e49b99862cdf5176bdca7692bd6e14cab20be43e"
+    "far": "ff152202a571fae881890a41d3fc15aec4ab9972887d36134760def9e7a52287",
+    "middle": "d1f8302973a483d8b240685cdf0dcb5e98b5d413ac4391edb503fe49b3e76187",
+    "close": "848be30862a49c60e4b1508d86957b62a1646ce72580d806303f661ca54a772e"
    },
-   "hash": "c8c043f60b6b0151",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "57e27255bfbd6536",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "counter.horse": {
    "version": 3,
    "pictures": {
-    "far": "044c92b6db1b34a688b62708e6e0f4df927b2d1946b0ee7285c6b9db9efce23c",
-    "middle": "097f792c872557bda19af8442d7cad17b64f8fefb93f0aaeab2cfbb677a817a8",
-    "close": "56500e2cbc7e3a379f4d54dea5f80d64aeb773bb8e487d7d6de0424cded2cb9a"
+    "far": "656aeac5e8b05dbfbd5bcc9eb304b8868d46b8276f4eaccbeb2c3189d57d9d34",
+    "middle": "f4391500ea0ce0092bb680bb36b53aafce770d7dfe7747427eec96ff366f9520",
+    "close": "627b0ae4271712eddb31b6603f668b336ed5844d1f480fb2198257c0f592ed07"
    },
-   "hash": "b208f2cc5e6ec21a",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "f4d1c24b2a3f5277",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "elephant": {
    "version": 1,
    "pictures": {
-    "far": "ca044d49d2124959f1594a2ca55ef3424b62f6639931fb0eae722933c6a73c16",
-    "middle": "537f7a8328d7da8f5c31f1481740a94e5b4e1b106cd4c5e88360dd5470b133f4",
-    "close": "8b038065668fd68e8f77442df536eaadb2e7e2ce9eb1f8497e7e59c091aefb37"
+    "far": "e0cd7d5de451759d373dcd405577f1091280f12cea458bbe7904b4b308f659fd",
+    "middle": "45ab463cc5e8c492f260e07e1754add752d0027e623a184da6e1defc0980d187",
+    "close": "62ab075510f5ddd81873db96b5db84b320520288a70c9b68e1a6d126833ccef4"
    },
-   "hash": "9996e800b479e233",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "dc43ad232272e6ba",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "fight": {
    "version": 1,
    "pictures": {
-    "far": "d2ad003d31efbf4946cb5197d59957d94124039b2f10aa7db60901d3631c55e9",
-    "middle": "4324221b2c3eced75dd8725399daebfa6995e134dce99f080dc31532649f1c62",
-    "close": "92deb9f9a590e46cf381b7fb9a7d7066f30f9e0c4adedcde616ba2787e620015"
+    "far": "6356a3c1e849a9de2f527389e6b3f5ce2205b0721fc73b8b3d3ebd080e60ecb3",
+    "middle": "cd817bb707c7a0e26aa687b703e6110ddfd911b0d45b16c0de580f2c4c8abfaa",
+    "close": "6a0a0f2fe8e8df2105e12e6878d3027842b500e6791f366848a9a5717dd1dd83"
    },
-   "hash": "31409f497cded667",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "1cd100fde6eb3a24",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "fire": {
    "version": 1,
    "pictures": {
-    "far": "36253b0826824df97118f612c060a24cbe24633bcc1407b166cb205641cea29a",
-    "middle": "759d8bf9fb8ee0e6d60ffcbbf75bc25e0bcd3df2638b47a2513fb37a0baedba3",
-    "close": "69282589fc33ed5a5d0e302a0cafaee219966e813cc4183d4b8a623d7c8327bb"
+    "far": "a5db3c792015eb76e432a0556f80a08e7d6312c8587e3b2ef512b170b6e177ef",
+    "middle": "8808acc6c62487c731c8d2ea7ba0e03525b61b5285dd212e26b15a950737d786",
+    "close": "eced5a02f397a4b77e3910d41063bdc0febef269f0192c4c5eca2525aeeaa701"
    },
-   "hash": "42a1b05928375d93",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "afe162a0018760d8",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "flash": {
    "version": 2,
    "pictures": {
-    "far": "4ba924a5c9a057341f405e6e0ac484551cc72cb5b04897962c6e5ae6bc419e0f",
-    "middle": "85420f4c449236769493f60a410f624cce8067848dfbca47cd030d83a9a11a87",
-    "close": "9726f0d63d034a094b50a33cfa13d132f1cc301acbdc461a968824cc1dca108e"
+    "far": "5b245f3fbf0674d3d58a17b8d7e8cc0c31c1729986421dd34091cdcf8672d428",
+    "middle": "f158d79a65389ce2033a79e6807429ea7b8d21b2d98324bf71f89af718a263c3",
+    "close": "61f42f01fbf30a05cb4b0de31353a04e0415a0ac93729fa88cf217a29f6c19c2"
    },
-   "hash": "a1cbe62621382561",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "4401613384f9b5e9",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "horse": {
    "version": 1,
    "pictures": {
-    "far": "556d0548ee2f383a06f664ba41a1b293b751bc0e8c7c3b420f23b3c90ef17bfa",
-    "middle": "26af910058abc5b056022daab09710459bbe8201a5dde325ccf1ac8555de18f8",
-    "close": "23371addb7b2f5f222dd96535cdadb958e2ad263f93eea739f94c0686a169f95"
+    "far": "63a9f41cf970c5481325faa3882c45f5d245512b1251fd9dbd0ee2402a6b864c",
+    "middle": "758980424565b31eeaa59c6894cf1810db6034dbca84e3c8481ed5bdb9875377",
+    "close": "a167bb8afd7a3e42580f1a9984f5a47adb499edd87343b4139c6d7f278c8e750"
    },
-   "hash": "695cfc3db1209db3",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "25ffd67ab6d4efdc",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "label": {
    "version": 1,
    "pictures": {
-    "far": "b6ed049d5c61c67104974b749fc816c58cbaf5500dd77387030b14aa53f6ce99",
-    "middle": "d6d41d542368e0f7078a10e768967ec73e3478469f645ab4f02f972100f9bd9e",
-    "close": "8ae07e19681483a180019bc30fca1d6dfcb8267a42fca4c1f3461c1d27872e64"
+    "far": "e4c08e5a5116dd6273cf87409be57764b4b73f8f5267d89e4829779859ae1636",
+    "middle": "d3fcf60f9ff1e40db48bb1c6c0f1251c886bb35b08e91719bf61815442729998",
+    "close": "4b697355a173e1ed88f16f0c7fe5c615300c5af33927da678b84f839a84aae2e"
    },
-   "hash": "fb420434796e270c",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "59bb6fa259f7dbcc",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "light": {
    "version": 1,
    "pictures": {
-    "far": "2eccd0266dd89fb863359596d0e208502094d137e70ac4adc0939ecd4924ec91",
-    "middle": "ec377d43a62f579f71755624fd48716bd6ef9da5dd1676dce0a0e6298970d473",
-    "close": "2406ffc4a45ad442a2fd302d5fcb36666af2eae039427f472cec153f2cd02b53"
+    "far": "6056a21babfda57637843cc232a131720cc27e6681eac199cead435d4ed548e5",
+    "middle": "69a5f58c0621353e7f79b0461c9a8b873bd65cd914d68d2c3a1155416fabe176",
+    "close": "e4cf71dab0d78575c13563695f6eddf6dec7f58663aace375e058bdf571370c0"
    },
-   "hash": "1d03ed323cf88e5f",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "b3e344996a1d565b",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "night": {
    "version": 1,
    "pictures": {
-    "far": "ec377d43a62f579f71755624fd48716bd6ef9da5dd1676dce0a0e6298970d473",
-    "middle": "f4472bc6213ed21758b2c18f69babf9021b25daa9ab03956ba51c405583ea373",
-    "close": "f4472bc6213ed21758b2c18f69babf9021b25daa9ab03956ba51c405583ea373"
+    "far": "e441e75894117d41642f831409c84a3db49ac1cf0bd72567a81fd96e68c0739d",
+    "middle": "3d862162f5af89f7eedf52daa328707360df2c81bfaf3d311e1dbb1ab8d1711e",
+    "close": "0131f22534997f897536bf999fbee96bdc4e27571bd3e9e88a26ed597d422d35"
    },
-   "hash": "7ee7c994605c6f3c",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "1e5bd7897d308266",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "raft": {
    "version": 1,
    "pictures": {
-    "far": "f956f52abee730cb67783d23311944a8ffb635cc9c1a31e8f8b4770c3ade8f6a",
-    "middle": "fa1bcbe0377529e7d80e90ad1875711f1238aac408034122f44540ec53c577da",
-    "close": "2d2b3f4fda142b6a5feba6c9b48299eb2dc429a320c43b70597f0d8b1241e461"
+    "far": "ac8970737e6fa725e585176a12fc6473575ad30c1d8e3f4d41358eee37833f3b",
+    "middle": "495078c1bcf1314fcc49a6373f9689e3883584bdba122312af91d8c4f1e08a1c",
+    "close": "fcc9d666a6433394984e6c062aeb1cb3fbf4b36f14fede3eb01fddcf7358b54d"
    },
-   "hash": "87698db7d9142662",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "512fcf26129cffbd",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "realm.ally": {
    "version": 2,
    "pictures": {
-    "far": "14260a30fb990b9e0419344e928fb6af36a0fdad36b274a8d8292559ccbe6131",
-    "middle": "aa39e31299608b06d5fdcea3c43b04462549129de357d18fb9046616198a12e6",
-    "close": "4fb924418f2581ce461a85e2b899136b9be22be6dcc4e12d987e40ef62786902"
+    "far": "e0395020adbb2112b2d36168b2690375ea467ded79363a9a6513b5ff7fafc73e",
+    "middle": "781e91679bdac166b6bd0b2abdd139d7d0ce4d06b4fa0ea8cf1e36c3f34ce3b6",
+    "close": "392df7001b2a7ec565f692c6070b221529a0870182dce3d19fcb7cd9d3f10a4c"
    },
-   "hash": "c1644d39dadadc4a",
-   "drawn": "2026-12-08T23:02:37.717Z"
-  },
-  "realm.name": {
-   "version": 2,
-   "pictures": {
-    "far": "14260a30fb990b9e0419344e928fb6af36a0fdad36b274a8d8292559ccbe6131",
-    "middle": "a52290bdf5508ce7b3dc0d466374820ed56e0853f220fe0dfedb71af30ce0e11",
-    "close": "37c6366dfcc876c38e641045b556e42de9757b7ad9d1076ea0fef2c73483242a"
-   },
-   "hash": "e932bb3685353c1f",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "6a7d2403df550b00",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "realm.plate": {
    "version": 2,
    "pictures": {
-    "far": "14260a30fb990b9e0419344e928fb6af36a0fdad36b274a8d8292559ccbe6131",
-    "middle": "aa39e31299608b06d5fdcea3c43b04462549129de357d18fb9046616198a12e6",
-    "close": "208201e6fa41351d6ad8910fd0a8cbae2063754f66002530a6dd96806d71d9b5"
+    "far": "e0395020adbb2112b2d36168b2690375ea467ded79363a9a6513b5ff7fafc73e",
+    "middle": "781e91679bdac166b6bd0b2abdd139d7d0ce4d06b4fa0ea8cf1e36c3f34ce3b6",
+    "close": "cbcbdd162fe1809b6ccff3350e65100364017469af2914a7e9aac3b1b7e5b2f3"
    },
-   "hash": "b4ba3e7e1055b6d8",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "3d9ebdf18cd6aa98",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "realm.spotlight": {
    "version": 2,
    "pictures": {
-    "far": "3c06e907ddad394cd34b8d5dddb27412d584c81d70a81345b6c85674b0972686",
-    "middle": "787ed03d77f9bd493b33d882d4a67af59b4fe2f76fd49e5bd4af5f97705f2643",
-    "close": "b1b1709863760f1077629d281320747e3173cbbce65053e8f8777bf33ae43ede"
+    "far": "1a70594c9a1de1affa033d9ed0eaea543577afbb7a3094de09f744e6499eedd0",
+    "middle": "f387b40851342f412e95ebcdaa5d9cc2366be1592b24d709b93296e7b05bedb8",
+    "close": "96fd50708d956c269f92697a16f44693d69936d44e23d1db77a40985f571b864"
    },
-   "hash": "6753e96fd980feab",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "d14365cbae2ffc83",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "ship": {
    "version": 1,
    "pictures": {
-    "far": "109c338bf094d3064fd2bd2ebddea03945908286314e2e5e19b211f6423542c5",
-    "middle": "2d5879effa4af934f539ab92a35641146dc449b325b72879475d97ba7f64a91a",
-    "close": "18abbcc9e499eaa2b40e3d26104132a4034109c17326dd8a7fcc3d5402de5677"
+    "far": "603b73a7c2ee06c087835ebf2dc3946d45670709cc6de2b11f6963b1527a0f52",
+    "middle": "6e896015c7e6faaba98a59833666cc85f71c43ea4957891d83d40f1eb9a28082",
+    "close": "cfa9d331318b98d73519e2075e7be1e42235db394b59aa9b3a92de66703a78f2"
    },
-   "hash": "c87df04c24415a18",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "4835da2c84d0f14d",
+   "drawn": "2026-12-26T20:20:21.390Z"
   },
   "smoke": {
    "version": 1,
    "pictures": {
-    "far": "3ddb2ae8abc20a153fd460e84d7ef9d99ae956c3b6f2bf3bc932c744e5d14a1e",
-    "middle": "e2e20bc04eb0f4276585f6335eeecba50aa41b8d5381aa543b8fc694f6ddb4c3",
-    "close": "e730023d1474dda124f00a7e7858cc2c77d969994e6861746c88384baf7a01dd"
+    "far": "c12aa2feb28c31bfdd8447605b63daa0cfc139206271d4dc55a4242387c4bbb6",
+    "middle": "26086a092292c2457a44b88bb42d6b9ff0b21e50219ebf966bfa74cfbae68d01",
+    "close": "61a59a4c64e874a6f18b9b87551fdf6a19a162dbf833c4e9f488534802b4c248"
    },
-   "hash": "06a0bed877bc3246",
-   "drawn": "2026-12-08T23:02:37.717Z"
-  },
-  "volley": {
-   "version": 1,
-   "pictures": {
-    "far": "a1f65e85ad2c95378cb1fda455269455d5129bb9e0a9d57709f47be6ebd5fe11",
-    "middle": "b4a8d7b373393903afd5e4d9a15bf78af36e40d25dd4496c0221c7a2642c78e3",
-    "close": "d46bbba74bf21bdd15e91a766b6ce71d82e18257df859cc1dab2a4852926f974"
-   },
-   "hash": "4866049c3f9035bc",
-   "drawn": "2026-12-08T23:02:37.717Z"
+   "hash": "818eaba629c5f210",
+   "drawn": "2026-12-26T20:20:21.390Z"
   }
  }
 }

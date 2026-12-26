@@ -3,22 +3,21 @@
  * (src/scene/lens.ts) is outlined in the colour of how sure it is. A click finds the thing under the pointer. Pages
  * only: the film's frame (frame.ts, render.ts) never draws it.
  */
-import type { View } from "../scene/model.ts";
 import { type LensItem, SURE, SURE_COLOUR, SURE_WORD } from "../scene/lens.ts";
-import { projector } from "./frame.ts";
 
 type Ctx = CanvasRenderingContext2D;
+/** Where a place on the ground (stage metres) is in the canvas, in pixels. */
+export type Spot = (p: readonly [number, number]) => [number, number];
 
 /** Screen points of an item, in canvas pixels. */
-function pointsOf(it: LensItem, view: View, W: number, H: number, scale: number): [number, number][] {
+function pointsOf(it: LensItem, px: Spot, W: number, H: number): [number, number][] {
   if (!it.shape) return [];
   if ("screen" in it.shape) return [[it.shape.screen[0] * W, it.shape.screen[1] * H]];
-  const P = projector(view, W, H, scale);
-  return it.shape.ground.map(([x, y]) => [P.x(x), P.y(y)]);
+  return it.shape.ground.map(px);
 }
 
 /** Greys the frame and outlines every item in its colour; the selected one is drawn thicker. */
-export function drawLens(ctx: Ctx, items: LensItem[], view: View, scale: number, selected?: string): void {
+export function drawLens(ctx: Ctx, items: LensItem[], px: Spot, scale: number, selected?: string): void {
   const { width: W, height: H } = ctx.canvas;
   ctx.save();
   ctx.globalCompositeOperation = "saturation";
@@ -29,7 +28,7 @@ export function drawLens(ctx: Ctx, items: LensItem[], view: View, scale: number,
   ctx.fillRect(0, 0, W, H);
   const u = scale;
   for (const it of items) {
-    const pts = pointsOf(it, view, W, H, scale);
+    const pts = pointsOf(it, px, W, H);
     if (!pts.length) continue;
     const on = it.id === selected;
     ctx.strokeStyle = ctx.fillStyle = SURE_COLOUR[it.sure];
@@ -67,7 +66,7 @@ export function drawLens(ctx: Ctx, items: LensItem[], view: View, scale: number,
 }
 
 /** The item nearest to a point of the canvas (pixels), within `reach` pixels; lines count by their nearest segment. */
-export function hitLens(items: LensItem[], view: View, W: number, H: number, scale: number, x: number, y: number, reach = 22 * scale): LensItem | undefined {
+export function hitLens(items: LensItem[], px: Spot, W: number, H: number, scale: number, x: number, y: number, reach = 22 * scale): LensItem | undefined {
   let best: { it: LensItem; d: number } | undefined;
   const seg = (ax: number, ay: number, bx: number, by: number) => {
     const [dx, dy] = [bx - ax, by - ay];
@@ -75,7 +74,7 @@ export function hitLens(items: LensItem[], view: View, W: number, H: number, sca
     return Math.hypot(x - ax - k * dx, y - ay - k * dy);
   };
   for (const it of items) {
-    const pts = pointsOf(it, view, W, H, scale);
+    const pts = pointsOf(it, px, W, H);
     let d = Infinity;
     if (it.shape && "line" in it.shape && it.shape.line) for (let i = 1; i < pts.length; i++) d = Math.min(d, seg(...pts[i - 1]!, ...pts[i]!));
     else for (const [px, py] of pts) d = Math.min(d, Math.hypot(x - px, y - py));

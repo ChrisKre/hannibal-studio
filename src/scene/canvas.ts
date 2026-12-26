@@ -1,7 +1,7 @@
 /**
  * Element canvases (#183, design page docs/design/scene-elements.md): every element of the catalogue drawn alone by the
  * film's own renderer, so the owner judges each look once and not in every storyboard. A canvas is an ordinary scene
- * made in a temporary folder: a quiet patch of painted ground on the Rhône stage, the element on each of its sides,
+ * made in a temporary folder: a quiet patch of ground on the Rhône stage, the element on each of its sides,
  * the ends of its size and its facings in rows below, and three cuts: far, middle and close.
  *
  * `npm run elements -- canvas [ID…]` draws them into renders/elements/ID/ (far.png, middle.png, close.png) and prints
@@ -12,6 +12,7 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync,
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
+import { FILM_LOOK, sceneSite } from "./command.ts";
 import { ELEMENTS, type Element, SIDES } from "./elements.ts";
 import { forward, type Projection } from "../map/projection.ts";
 import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
@@ -30,6 +31,8 @@ const WIDTH_PX = 1280;
 const HEIGHT_PX = 720;
 /** Elements the canvas cannot draw yet, and why. */
 export const NO_CANVAS: Record<string, string> = {
+  volley: "blocks draw no volley yet (#435)",
+  "realm.name": "the block style writes no realm names: the cities carry theirs",
   "counter.hero": "not placeable in a scene yet (#70)",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };
@@ -195,9 +198,10 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
       const name = c.scene.script;
       writeFileSync(join(content, "scenes", `${name}.json`), JSON.stringify(c.scene));
       writeFileSync(join(content, "scripts", `${name}.json`), JSON.stringify(c.script));
-      const site: Site = { dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), voice: join(root, "src", "voice"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map"), content }, entry: "/web/render.ts" };
+      const real = sceneSite(root, c.stage, "/web/render.ts");
+      const site: Site = { ...real, dirs: { ...real.dirs, content } };
       const tmpOut = join(content, "out", name);
-      const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=painted`;
+      const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=${FILM_LOOK}`;
       const lines = await drawInChrome(root, mapDir, tmpOut, query, 300000, site);
       const out = join(root, "renders", "elements", e.id);
       mkdirSync(out, { recursive: true });
