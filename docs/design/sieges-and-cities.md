@@ -1,8 +1,8 @@
 # Design topic: sieges and cities in the block style
 
-**Status: the siege is decided, not built.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The owner accepted the siege of Saguntum the same day ("Yes I like the updates for Saguntum"), read here as: the walled city with units on its walls, the six pieces below, and violet for Saguntum, `#5d3f74` ([decisions](../decisions.md)). The sizes of cities on the wide map are decided in [the campaign map in the block style](campaign-map-blocks.md#size). Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144); the earlier drafts are in [standards-and-cities](standards-and-cities.md#walled-towns).
+**Status: the siege is decided, not built.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The owner accepted the siege of Saguntum the same day ("Yes I like the updates for Saguntum"), read here as: the walled city with units on its walls, the six pieces below, and violet for Saguntum, `#5d3f74` ([decisions](../decisions.md)). The sizes of cities on the wide map are decided in [the campaign map in the block style](campaign-map-blocks.md#size). Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144).
 
-Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. Prototype code and clips are outside git, in the project files under `map-depth/cities/`.
+Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The clips are in the project files under `map-depth/cities/`; the pictures of the campaign map are drawn with the shared map of the block style.
 
 ## The siege stage
 
@@ -39,11 +39,11 @@ What the pictures rest on, all in Livy (Spillan's translation, `library/free/liv
 - A city keeps its share of the picture while the view widens or narrows, so it stays readable.
 - Each has one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. The shapes are simplified from general knowledge and have no source yet.
 - The line under the name and the roof of the main building show who holds the city, in the decided colours.
-- States: free, under siege (units and camps in a ring), burning.
+- States: free, under siege (units in a ring), burning.
 
 ![Eight cities](sieges-and-cities/eight-cities.jpg)
 
-The campaign map can also hand over to the siege: the camera falls on Saguntum and the model fades into the real hill. The clip `zoom.mp4` shows it with the sizes decided on 26 December; the two pictures above still show the older, larger cities.
+The campaign map can also hand over to the siege: the camera falls on Saguntum and the model fades into the real hill. The clip `zoom.mp4` shows it with the decided sizes.
 
 ## Decided
 
