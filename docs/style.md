@@ -26,7 +26,7 @@ Each row says where it stands:
 
 ### Ink plus depth
 
-**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style; the pictures above still show that one. **Not built yet**: the steps are in [ink-plus-depth](design/ink-plus-depth.md), and its numbers go into `data/block-style.json` with the reference pictures (step 2).
+**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style, which only the Rhône crossing above still shows. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. **The studio itself does not draw it yet**: [the steps](design/ink-plus-depth.md).
 
 | Part | Finish |
 |---|---|
@@ -38,7 +38,9 @@ Each row says where it stands:
 | Fire and smoke | Soft and glowing, no lumps with an outline |
 | Blocks, marks, sizes, colours, camera, dark mood | Unchanged |
 
-![A siege: the first finish and a test of ink plus depth](design/ink-plus-depth/siege.jpg)
+![Mountains: snow, rock and grass on the measured heights](style/mountains.jpg)
+![Day, evening, golden hour and night on the same wood](style/lights.jpg)
+![Fire and smoke: Saguntum falls](style/fire.jpg)
 
 ### The rules
 

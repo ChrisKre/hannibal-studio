@@ -11,7 +11,7 @@ Owner, 26 Dec, on three finishes of the same pictures (as today; ink plus depth;
 | **The block style is finished as "ink plus depth"**: thin outlines without hatching, soft light, grain on the ground, darker hollows, leafier trees, stones on walls, soft glowing fire ([style guide](style.md#ink-plus-depth)). Blocks, marks, colours, sizes, camera and the dark mood stay | He missed the depth of the earlier terrain; trees, walls and fire looked painted. Without any ink, blocks stand out less from the ground |
 | **The adventure scenes stay and go on**, in their own drawn look | His words in the same message |
 
-The steps of the switch are a proposal: [ink-plus-depth](design/ink-plus-depth.md).
+The steps of the switch: [ink-plus-depth](design/ink-plus-depth.md), approved with pull request 492. The owner said yes to the nine reference pictures the same evening (card: "Yes, this is the look"); the main ones stand in the [style guide](style.md#ink-plus-depth).
 
 ## 26 December 2026: one renderer; the old scenes come first
 

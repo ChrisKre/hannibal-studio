@@ -1,8 +1,8 @@
 # Ink plus depth: the plan for the switch
 
-**The look is decided** (owner, 26 December 2026, [decisions](../decisions.md)); what it is stands in the [style guide](../style.md#ink-plus-depth), and nowhere else. **The steps below are a proposal** and nothing is built until the owner has seen them. This page goes away when the last step is done.
+**The look is decided** (owner, 26 December 2026, [decisions](../decisions.md)); what it is stands in the [style guide](../style.md#ink-plus-depth), and nowhere else. The owner approved the steps on 26 December (pull request 492). **Step 2 is done**: he said yes to the reference pictures the same evening; they stand in the style guide. This page goes away when the last step is done.
 
-The pictures are throw-away tests, not the goal in detail. Known flaws: dot patterns on flat land in the wide view, smoke too thin, rock too even.
+These pictures are the first tests that the choice was made on, with flaws since repaired (dots on the land, thin smoke, even rock). What counts is the style guide.
 
 ![A siege today and as a test](ink-plus-depth/siege.jpg)
 ![Mountains: the depth look of 25 December, today, the test](ink-plus-depth/alps.jpg)
@@ -51,7 +51,7 @@ At the handover only light and time of day must match on both sides. Both take t
 
 ## Cost, and what is not known
 
-- **Speed.** Measured in the cloud without a graphics card, 1920 × 1080, average of three pictures: the siege 1.6 s today and 4.5 s in the test, the mountains 1.8 s and 3.7 s. The test code is not tuned. At that rate a film without the card takes two to three times as long as today's [reckoned 36 hours](../content.md#what-a-4k-minute-costs) for 20 minutes in 4K, three to four and a half days. **Films in this look practically need the card**, so its test comes before the building. The darker hollows are the first part to make cheaper (32 looks into the depth for every pixel; half the size may do).
+- **Speed.** Measured in the cloud without a graphics card, 1920 × 1080, average of three pictures: the siege 1.6 s today and 4.5 s in the test, the mountains 1.8 s and 3.7 s. With the hollows reckoned at half size the kit now takes 2.7 s and 3.4 s, about 1.8 times the first finish. At the rate of the test a film without the card takes two to three times as long as today's [reckoned 36 hours](../content.md#what-a-4k-minute-costs) for 20 minutes in 4K, three to four and a half days. **Films in this look practically need the card**, so its test comes before the building. The darker hollows are the first part to make cheaper (32 looks into the depth for every pixel; half the size may do).
 - **The owner's PC** has not drawn the new look. The trial of the block style ran there at the screen's limit, 144 pictures a second.
 - **The same second must give the same bytes** in the new look as well; step 4 tests it forwards against backwards and one worker against three. Fire and smoke follow from the scene's second alone; leaves and stones are scattered by their place on the ground, in a fixed order.
 - **Finer measured heights** ([#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410)) help close mountain scenes. They wait for the Alps half.
