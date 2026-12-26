@@ -25,7 +25,7 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
 | Rome and Carthage 3.4 % of the picture's width, a unit 2 % | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
-| The army stretches into a column | Yes, on the way it marches |
+| The army stretches into a column | Yes, on the way it marches: three files of larger blocks, so that it shows beside the glowing line |
 | A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** Scenes show the way as a glowing line |
 | Roads, towns, villages, ports; ships by themselves; a mine | **No.** Ships a scene names are drawn |
 | Fog of not knowing, scars of battles, a city that grows for a moment, a realm that gains ground | **No.** A scene file has no word for the first three yet |

@@ -120,6 +120,15 @@ test("Block map: a firm border is a closed row at every zoom, a reading has gaps
   assert.ok(row(240, "carthage").filter((b) => Math.abs(b.y) < 70000).every((b) => near.has(Math.round(b.y))));
 });
 
+test("Block map: the army on the march is a column of three files, larger than the unit at rest", () => {
+  const m = scene(group("h", "counter.column", "carthage", [{ at: "eins", points: [[-100000, 0]], alpha: 1 }, { at: "eins", seconds: 9, points: [[100000, 0]] }]));
+  const on: Footing = { ...plain, map: true };
+  const [rest, march] = [0, 6].map((t) => planAt(m, on, t, { x: 0, y: 0, mpu: 800 }));
+  const across = new Set(march!.blocks.map((b) => Math.round(b.y / 9000)));
+  assert.equal(across.size, 3);
+  assert.ok(march!.blocks[0]!.L > 1.5 * rest!.blocks[0]!.L);
+});
+
 test("Block map: cities keep their share of the picture and carry their side's colour by year", () => {
   const { g } = inventedMap();
   const places = [{ id: "saguntum", label: "Sagunt", x: 0, y: 0 }, { id: "rome", label: "Rom", x: 50000, y: 0 }, { id: "cannae", label: "Cannae", x: 0, y: 0 }];

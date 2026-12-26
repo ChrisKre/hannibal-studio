@@ -199,7 +199,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
     const name = pieceOf(n.element, n.side);
     const p = PIECES[name]!;
-    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1);
+    // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
+    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
+    const files = on.map ? style.campaign.column.files : 2;
     const track = all.get(keyOf(n));
     const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
     const size = p.block.map((q) => q * k0);
@@ -231,8 +233,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         }
         let [x, y, hd] = [at[0] + (dx * Math.cos(h) + dy * Math.sin(h)) * k0 + ox, at[1] + (-dx * Math.sin(h) + dy * Math.cos(h)) * k0 + oy, h];
         if (column > 0) {
-          const c = along(way, (k >> 1) * p.gap[0]! * k0, h);
-          const side = ((k & 1) - 0.5) * p.gap[1]! * k0;
+          const c = along(way, Math.floor(k / files) * p.gap[0]! * k0, h);
+          const side = ((k % files) - (files - 1) / 2) * p.gap[1]! * k0;
           const [cx, cy] = [c.x + side * Math.sin(c.h), c.y + side * Math.cos(c.h)];
           x += (cx - x) * column;
           y += (cy - y) * column;
@@ -242,8 +244,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
         const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
         const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
-        // On the campaign map a unit covers whole mountains: it stays level, half on its own ground, half on its middle's.
-        const under = on.map ? (on.height(x, y) + 2 * mid) / 3 : on.height(x, y);
+        // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
+        const own = on.height(x, y);
+        const under = on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own;
         block({ x, y, z: under + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, size[0]!)) }) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
       }
     }
@@ -314,7 +317,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       // A counter turns to the water when that is near, along its way when it marches, to its foe in a fight; each takes
       // over little by little, so a unit wheels and never jumps.
       const p = PIECES[pieceOf(n.element, n.side)]!;
-      const long = (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
+      const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu));
       const from = along(way, 12 * mpu, h);
       const come = way.slice(1).reduce((d, q, i) => d + Math.hypot(q[0] - way[i]![0], q[1] - way[i]![1]), 0);
