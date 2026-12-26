@@ -7,7 +7,7 @@ page.onmessage = async (e) => {
   try {
     const { stage, relief, rivers } = await load(e.data);
     const g = blockGround(stage, relief, rivers);
-    page.postMessage({ ground: g }, [g.z.buffer, g.shore.buffer, g.wood.buffer]);
+    page.postMessage({ ground: g }, [g.z.buffer, g.shore.buffer, g.wood.buffer, ...(g.map ? [g.map.river.buffer, g.map.size.buffer] : [])]);
   } catch (x) {
     page.postMessage({ failed: String((x as Error).message ?? x) });
   }

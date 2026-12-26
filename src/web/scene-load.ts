@@ -64,6 +64,11 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
     if (!why) {
       const { blockView } = await import("./block-view.ts");
       const blocks = await blockView(`/stages/${file.stage}`);
+      const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
+      if (campaigns.length) {
+        const [borders, rivers] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`)]);
+        blocks.campaign(stage, Object.fromEntries(await Promise.all(campaigns.map(async (c) => [c, { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers }] as const))));
+      } else blocks.campaign(stage, {});
       return { scene: resolve(file, script, route, seconds, stageNamed(stage)), assets: { stage, blocks } as Assets, script };
     }
     if (!look.orPainted) throw new Error(why);

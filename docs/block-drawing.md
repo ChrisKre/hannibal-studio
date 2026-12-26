@@ -8,11 +8,30 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 
 | Where | In blocks |
 |---|---|
-| `npm run studio` | `rhone-uebergang-nah`, `rhone-uebergang` and the river mouth, `rhone-uebergang-muendung`. The campaign map (`rhone-uebergang-karte`) opens in the painted look, and the page says why ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw opens in the painted look, and the page says what it is |
 | `npm run scene -- stills SCENE --look blocks`, "Standbild speichern" in the editor | The same scenes, without the graphics card. Without `--look`, stills keep the film's look, still the painted one |
 | Films, the preview page, the Episode pages, the agent's own stills | Not yet ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. Scene files cannot name the new pieces yet (Numidians, light troops, Hannibal's portrait, single people).
+
+## The campaign map
+
+![The campaign map from its scene file: realms, border blocks, cities](block-drawing/campaign.jpg)
+
+A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](design/campaign-map-blocks.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
+
+| Decided | Built |
+|---|---|
+| Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
+| Rome and Carthage 3.4 % of the picture's width, a unit 2 % | Yes. Eight cities have a model, always the simplified one |
+| Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
+| The army stretches into a column | Yes, on the way it marches |
+| A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** Scenes show the way as a glowing line |
+| Roads, towns, villages, ports; ships by themselves; a mine | **No.** Ships a scene names are drawn |
+| Fog of not knowing, scars of battles, a city that grows for a moment, a realm that gains ground | **No.** A scene file has no word for the first three yet |
+| Change to a close stage without a jump | **No** ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)) |
+
+Border blocks stand at fixed places. When the camera comes nearer, a new one grows between two others while those get shorter, so a closed row stays closed and nothing slides. Trees and cities keep their size on the picture. The realms' own names (ROMA, HISPANIA PUNICA) of the Gilded look are left out: the decided pictures have none, and they covered the cities' names.
 
 ## How it works
 
@@ -28,11 +47,11 @@ Colours, light, the camera's angle and every size come from `data/block-style.js
 
 The camera looks down at 60 degrees, so a place's pixel depends on its height. Whoever needs one asks `BlockView.px`, and `ground` for the way back; the editor's rings, clicks, drags, pan and zoom do.
 
-The camera stops at the stage's edge: looking down slanted it sees further north and south than the painted look did, so a scene near the edge is moved inwards a little (`held` in `block-ground.ts`).
+The camera stops at the stage's edge: looking down slanted it sees further north and south than the painted look did, so a scene near the edge is moved inwards a little, and one that shows a whole stage comes nearer until it fits: the campaign map shows about 1,980 of its 2,400 km (`held` in `block-ground.ts`).
 
 ## What no fact backs
 
-As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
+As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
 
 ## Known weak points
 

@@ -5,7 +5,7 @@
  * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men.
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { CLOSE, type Footing } from "./block-ground.ts";
+import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { type Mark, type Moment, momentOf, type Pair, type Scene, type SceneFile, type View } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -57,6 +57,8 @@ export interface Plan {
   blocks: Block[];
   props: Prop[];
   flat: Flat;
+  /** Where units stand: woods keep clear of them on the campaign map. */
+  units: Pair[];
 }
 
 /** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
@@ -64,16 +66,12 @@ export const SAIL = { at: 0.06, up: 0.44, lean: 0.75 };
 
 /** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
 const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
-/** The close ground: a crossing (20 m a cell) and the wide stage round it (80 m). The campaign map has a look of its own. */
-const COARSEST = 100;
-
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
-  if (cell > COARSEST) return "the campaign map is not drawn in blocks yet (#463)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
-  const more = (["route", "snow", "realms", "spotlights", "volleys"] as const).filter((k) => {
+  const more = ((cell > MAP_CELL ? ["route", "snow", "grows", "volleys"] : ["route", "snow", "realms", "grows", "spotlights", "volleys"]) as (keyof SceneFile)[]).filter((k) => {
     const v = (file as unknown as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.length > 0 : !!v;
   });
@@ -175,7 +173,7 @@ const PIECES = style.pieces as unknown as Record<string, Piece>;
 export const pieceOf = (element: string, side: string): string =>
   element === "counter.horse" ? "block.horse" : side === "gauls" ? "block.gauls" : side === "rome" ? "block.legion" : "block.foot";
 /** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
-const sideOf = (side: string) => (side in style.sides ? side : "gauls");
+export const sideOf = (side: string) => (side in style.sides ? side : "gauls");
 
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
 export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
@@ -216,6 +214,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const slide = Math.sin(t * 1.25) * 0.12 * deep * n.engage;
       [ox, oy] = [dx * push - dy * slide, dy * push + dx * slide];
     }
+    const mid = on.height(n.x, n.y);
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
       const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y]);
@@ -243,7 +242,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
         const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
         const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
-        block({ x, y, z: on.height(x, y) + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, up: slope(x, y, Math.max(12, size[0]!)) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        // On the campaign map a unit covers whole mountains: it stays level, half on its own ground, half on its middle's.
+        const under = on.map ? (on.height(x, y) + 2 * mid) / 3 : on.height(x, y);
+        block({ x, y, z: under + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, size[0]!)) }) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
       }
     }
   };
@@ -318,7 +319,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const from = along(way, 12 * mpu, h);
       const come = way.slice(1).reduce((d, q, i) => d + Math.hypot(q[0] - way[i]![0], q[1] - way[i]![1]), 0);
       const e = 200;
-      let hd = on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
+      let hd = !on.map && on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
       hd = turned(hd, Math.atan2(-(n.y - from.y), n.x - from.x), smooth(come / (30 * mpu)));
       if (n.foe && n.engage) hd = turned(hd, Math.atan2(-(n.foe[1] - n.y), n.foe[0] - n.x), n.engage);
       // The army on the march is a column; it closes up again within a few seconds of its halt.
@@ -335,5 +336,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat };
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat, units: m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q) => [q.x, q.y]) };
 }

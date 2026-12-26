@@ -3,8 +3,12 @@
  * what is ink and not a thing: wakes, rings on the water, lead lines, fires, strikes, smoke, arrows, highlights, words.
  * Stills, the editor and later the film call it the same way, through drawFrame (frame.ts).
  */
-import { type BlockGround, TILT } from "../scene/block-ground.ts";
-import { clearings, H, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
+import style from "../../data/block-style.json" with { type: "json" };
+import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
+import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
+import { borderBlocks, citiesOf, type CityStand, landUnder, MAP, type Realms, type RealmsInput, realmsOf } from "../scene/block-map.ts";
+import type { Projection } from "../geo/projection.ts";
+import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawSmoke, drawStrike } from "./effects.ts";
@@ -34,7 +38,7 @@ function ground(base: string): Promise<BlockGround> {
 let kept: { base: string; view: Promise<BlockView> } | null = null;
 export function blockView(base: string): Promise<BlockView> {
   if (kept?.base === base) return kept.view;
-  const view = Promise.all([ground(base), (fonts ??= letters())]).then(([g]) => new BlockView(new BlockRenderer(g)));
+  const view = Promise.all([ground(base), (fonts ??= letters())]).then(([g]) => new BlockView(new BlockRenderer(g), g));
   kept = { base, view };
   // A failure is not kept: the next try starts again.
   view.catch(() => kept?.view === view && (kept = null));
@@ -50,10 +54,32 @@ export class BlockView {
   private readonly r: BlockRenderer;
   private planted = "";
   private last: Scene | null = null;
+  private readonly g: BlockGround;
+  private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
+  private readonly years = new Map<string, Realms>();
+  private readonly masks = new Map<string, HTMLCanvasElement>();
 
-  constructor(r: BlockRenderer) {
+  constructor(r: BlockRenderer, g: BlockGround) {
     this.r = r;
+    this.g = g;
     this.card = r.card;
+  }
+
+  /** What a campaign map shows besides its ground: the stage's places and the realm files a scene names. */
+  campaign(stage: Stage, realms: Record<string, RealmsInput>): void {
+    this.world = { stage: stage as Stage & { projection: Projection }, realms };
+    this.years.clear();
+    this.masks.clear();
+  }
+  private realms(m: Moment): Realms | null {
+    if (!m.realms || !this.world) return null;
+    const { campaign, year } = m.realms;
+    const input = this.world.realms[campaign];
+    if (!input) throw new Error(`realms of ${campaign} are not loaded`);
+    const key = `${campaign}:${year}`;
+    let r = this.years.get(key);
+    if (!r) this.years.set(key, (r = realmsOf(this.g, this.world.stage.projection, input, year)));
+    return r;
   }
 
   /** Points the camera without drawing, for `px` and `ground`. */
@@ -67,8 +93,9 @@ export class BlockView {
     return this.r.ground(x, y);
   }
 
-  draw(ctx: Ctx, scene: Scene, m: Moment, u: number, view: View = m.view): void {
+  draw(ctx: Ctx, scene: Scene, m: Moment, u: number, asked: View = m.view): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
+    const view = held(this.g, asked, w, h);
     if (scene !== this.last) {
       this.last = scene;
       const clear = clearings(scene);
@@ -77,16 +104,100 @@ export class BlockView {
       this.planted = key;
     }
     const plan = planAt(scene, this.r.on, m.t, view, m);
-    this.r.draw(plan, w, h, { ss: this.ss });
+    const realms = this.realms(m);
+    let cities: CityStand[] = [];
+    if (this.r.on.map) {
+      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, m.realms?.year ?? 218);
+      this.r.realms(realms, m.realms?.alpha);
+      const up = m.realms?.alpha ?? 0;
+      if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
+    }
+    this.r.draw(plan, w, h, { ss: this.ss, cities });
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.drawImage(this.r.canvas, 0, 0, w, h);
+    if (realms && m.spot) this.spot(ctx, realms, m.spot, u, [
+      ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (0.62 * c.wide * u) / view.mpu] as const),
+      ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), 22 * u] as const),
+    ]);
     this.moods(ctx, m, u, view);
+    if (this.r.on.map) this.names(ctx, cities, u);
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
     credit(ctx, u, undefined, INK.credit);
+  }
+
+  /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/design/campaign-map-blocks.md). */
+  private spot(ctx: Ctx, r: Realms, s: { on: string[]; strength: number }, u: number, own: (readonly [number, number, number])[]): void {
+    const { width: w, height: h } = ctx.canvas;
+    const c = document.createElement("canvas");
+    [c.width, c.height] = [w, h];
+    const x = c.getContext("2d")!;
+    x.filter = `saturate(${1 - 0.85 * s.strength}) brightness(${1 - 0.62 * s.strength})`;
+    x.drawImage(ctx.canvas, 0, 0);
+    x.filter = `blur(${9 * u}px)`;
+    x.globalCompositeOperation = "destination-out";
+    // The camera sees level ground through a plain stretch and shift, so three corners place the whole sheet.
+    const lit = this.lit(r, s.on);
+    const { west, north, w: across, h: down, cell } = this.g;
+    const at = (a: number, b: number) => this.r.px(west + a * across * cell, north - b * down * cell, 1500);
+    const [o, e, d] = [at(0, 0), at(1, 0), at(0, 1)];
+    x.setTransform((e[0] - o[0]) / lit.width, 0, 0, (d[1] - o[1]) / lit.height, o[0], o[1]);
+    x.drawImage(lit, 0, 0);
+    // Their cities and what is theirs on the map stay lit too, also at sea.
+    x.resetTransform();
+    x.beginPath();
+    for (const [px, py, r] of own) x.moveTo(px + r, py), x.arc(px, py, r, 0, 7);
+    x.fill();
+    ctx.drawImage(c, 0, 0);
+  }
+
+  /** The land a spotlight leaves lit, as a mask over the whole stage. */
+  private lit(r: Realms, on: string[]): HTMLCanvasElement {
+    const key = `${r.key} ${on.join()}`;
+    let c = this.masks.get(key);
+    if (!c) {
+      const cells = landUnder(this.g, r, on);
+      c = document.createElement("canvas");
+      [c.width, c.height] = [r.w, r.h];
+      const im = new ImageData(r.w, r.h);
+      for (let i = 0; i < cells.length; i++) im.data[4 * i + 3] = 255 * cells[i]!;
+      c.getContext("2d")!.putImageData(im, 0, 0);
+      this.masks.set(key, c);
+    }
+    return c;
+  }
+
+  /** The cities' names under them, with a line in the side's colour. */
+  private names(ctx: Ctx, cities: CityStand[], u: number): void {
+    const write = (text: string, x: number, y: number, size: number, colour: string, apart: number) => {
+      ctx.font = `700 ${size}px Cinzel`;
+      (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${apart * size}px`;
+      ctx.textAlign = "center";
+      ctx.lineJoin = "round";
+      ctx.lineWidth = 0.24 * size;
+      ctx.strokeStyle = "rgba(12, 9, 10, 0.86)";
+      ctx.strokeText(text, x, y);
+      ctx.fillStyle = colour;
+      ctx.fillText(text, x, y);
+      return ctx.measureText(text).width;
+    };
+    for (const c of cities) {
+      const [x, y] = this.px([c.x, c.y - 0.45 * c.wide]);
+      const size = [20, 16.5, 14][c.rank - 1]! * u;
+      ctx.save();
+      const wide = write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
+      ctx.fillStyle = c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free;
+      ctx.strokeStyle = "rgba(12, 9, 10, 0.9)";
+      ctx.lineWidth = 2.4 * u;
+      ctx.beginPath();
+      ctx.rect(x - wide / 2, y + 1.14 * size, wide, 3.4 * u);
+      ctx.stroke();
+      ctx.fill();
+      ctx.restore();
+    }
   }
 
   /** Danger darkens the picture's edges round its place, relief lights it; night is the renderer's own light. */

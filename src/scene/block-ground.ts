@@ -8,7 +8,7 @@
  */
 import type { View } from "./model.ts";
 import type { Rivers, Stage } from "../web/ground.ts";
-import { boxBlur, forestAt, riverCells, smoothLines, type Woodland } from "../web/ground-shapes.ts";
+import { boxBlur, fbm, forestAt, riverCells, smoothLines, type Woodland } from "../web/ground-shapes.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 
 export const CLOSE = style.close;
@@ -28,9 +28,19 @@ export interface BlockGround {
   shore: Float32Array;
   /** 0 to 1, how much invented wood; one value for WOOD_STEP cells each way. */
   wood: Float32Array;
+  /** The campaign map (cells of 500 m): heights and distances are drawn otherwise than on the close ground. */
+  map?: {
+    /** Metres to the nearest river line, and the root of the land above it in 100,000 km², by cell. */
+    river: Float32Array;
+    size: Float32Array;
+  };
 }
 /** Beyond this many metres from the water the distance is not kept. */
 export const FAR = 3000;
+/** The same on the campaign map. */
+export const MAP_FAR = 12800;
+/** Stages with larger cells than this are campaign maps. */
+export const MAP_CELL = 100;
 export const WOOD_STEP = 4;
 
 const clamp = (t: number) => Math.min(1, Math.max(0, t));
@@ -90,7 +100,10 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
   const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
   const n = w * h;
   const z = heights(relief, w, h, stage.relief.top);
-  const { mask, banked } = riverCells(stage, relief, rivers);
+  const map = cell > MAP_CELL;
+  const far = map ? MAP_FAR : FAR;
+  // A river is a line on the campaign map: a cell of 500 m is wider than it is.
+  const { mask, banked } = map ? { mask: new Uint8Array(n), banked: [] } : riverCells(stage, relief, rivers);
   const lake = new Uint8Array(n);
   const sea = new Uint8Array(n);
   for (let i = 0; i < n; i++) {
@@ -101,11 +114,11 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
   const land = distance(w, h, (i) => mask[i] === 1);
   const deep = distance(w, h, (i) => mask[i] !== 1);
   const raw = land;
-  for (let i = 0; i < n; i++) raw[i] = Math.max(-FAR, Math.min(FAR, (raw[i]! > 0 ? raw[i]! - 0.5 : 0.5 - deep[i]!) * cell));
+  for (let i = 0; i < n; i++) raw[i] = Math.max(-far, Math.min(far, (raw[i]! > 0 ? raw[i]! - 0.5 : 0.5 - deep[i]!) * cell));
   const shore = boxBlur(boxBlur(raw, w, h, 1), w, h, 1);
   // Streams the water cells do not hold: the computed line, with a width of its own.
   const reach = Math.ceil(300 / cell);
-  smoothLines(rivers).forEach((pts, k) => {
+  if (!map) smoothLines(rivers).forEach((pts, k) => {
     if (banked[k]) return;
     for (let q = 0; q + 1 < pts.length; q++) {
       const [[ax, ay, a2], [bx, by]] = [pts[q]!, pts[q + 1]!];
@@ -124,12 +137,49 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
         }
     }
   });
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, wood: new Float32Array(0) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
-  for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) g.wood[j * ww + i] = forestAt(T, g.west + (i + 0.5) * WOOD_STEP * cell, g.north - (j + 0.5) * WOOD_STEP * cell);
+  for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) g.wood[j * ww + i] = (map ? mapForest : forestAt)(T, g.west + (i + 0.5) * WOOD_STEP * cell, g.north - (j + 0.5) * WOOD_STEP * cell);
   return g;
+}
+
+/** Every river line as a field: how far the nearest one is and how large. Where two meet, the larger one's bed wins. */
+function riverField(stage: Stage, rivers: Rivers): NonNullable<BlockGround["map"]> {
+  const [w, h, { cell, west, north }] = [stage.width, stage.height, stage.box];
+  const river = new Float32Array(w * h).fill(MAP_FAR);
+  const size = new Float32Array(w * h);
+  const best = new Float32Array(w * h).fill(1e9);
+  const reach = Math.ceil(9000 / cell);
+  for (const pts of smoothLines(rivers))
+    for (let q = 0; q + 1 < pts.length; q++) {
+      const [[ax, ay, a2], [bx, by]] = [pts[q]!, pts[q + 1]!];
+      const s = Math.sqrt(a2 / 1e5);
+      const [dx, dy] = [bx - ax, by - ay];
+      const len = dx * dx + dy * dy || 1;
+      const [i0, i1] = [Math.min(ax, bx), Math.max(ax, bx)].map((x) => Math.floor((x - west) / cell)) as [number, number];
+      const [j0, j1] = [Math.max(ay, by), Math.min(ay, by)].map((y) => Math.floor((north - y) / cell)) as [number, number];
+      for (let j = Math.max(0, j0 - reach); j <= Math.min(h - 1, j1 + reach); j++)
+        for (let i = Math.max(0, i0 - reach); i <= Math.min(w - 1, i1 + reach); i++) {
+          const [x, y] = [west + (i + 0.5) * cell, north - (j + 0.5) * cell];
+          const u = clamp(((x - ax) * dx + (y - ay) * dy) / len);
+          const d = Math.hypot(x - ax - u * dx, y - ay - u * dy);
+          const o = j * w + i;
+          if (d - 5000 * s >= best[o]!) continue;
+          best[o] = d - 5000 * s;
+          river[o] = d;
+          size[o] = s;
+        }
+    }
+  return { river, size };
+}
+
+/** Invented woods of the campaign map, in clumps of some tens of kilometres; none high up or on the water. */
+function mapForest(T: Woodland, x: number, y: number): number {
+  const i = Math.max(0, Math.min(T.h - 1, Math.floor((T.north - y) / T.cell))) * T.w + Math.max(0, Math.min(T.w - 1, Math.floor((x - T.west) / T.cell)));
+  if (T.lake[i] || T.sea[i]) return 0;
+  return clamp((fbm(x / 1000, y / 1000, 80, 71) * clamp((1700 - T.z[i]!) / 300) - 0.52) / 0.06);
 }
 
 function woodland(g: BlockGround, lake: Uint8Array, sea: Uint8Array): Woodland {
@@ -154,24 +204,35 @@ export function between(a: Float32Array, w: number, h: number, west: number, nor
 }
 
 /** A height as the picture raises it: `heights` times life, and the banks stand over the water. */
-export const raised = (z: number, shore: number) => z * CLOSE.heights - 7 * (1 - clamp((shore + 8) / 36));
+export const raised = (z: number, shore: number, map = false) => {
+  if (!map) return z * CLOSE.heights - 7 * (1 - clamp((shore + 8) / 36));
+  // The campaign map lifts low land strongly and mountains less, and the coast stands over the sea.
+  const up = Math.max(0, z);
+  return shore < 0 ? Math.max(-1600, shore / 2) : 350 + 160 * Math.sqrt(up) + 6.9 * up;
+};
 
 /** What stands on the ground asks these two, in stage metres. */
 export interface Footing {
   height(x: number, y: number): number;
   /** Metres to the water's edge, less than 0 on the water. */
   shore(x: number, y: number): number;
+  /** The ground is a campaign map. */
+  map?: boolean;
 }
 export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
-  return { shore, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y)) };
+  return { shore, map: !!g.map, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map) };
 };
 
 /** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and
- * south than one from straight above. A picture larger than the stage shows its middle. */
+ * south than one from straight above. A picture larger than the stage comes nearer until it fits. */
 export function held(g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell">, v: View, w: number, h: number): View {
-  const wide = v.mpu * 720 * Math.max(1, w / h);
+  const across = 720 * Math.max(1, w / h);
+  const most = Math.min(((g.w - 3) * g.cell) / across, ((g.h - 5) * g.cell * Math.sin(TILT) * w) / (1.02 * h * across));
+  // Reached softly, so that a zoom out of the whole stage does not start with a jerk; far inside it nothing changes.
+  const mpu = v.mpu / (1 + (v.mpu / most) ** 8) ** (1 / 8);
+  const wide = mpu * across;
   const keep = (at: number, lo: number, hi: number) => (lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, at)));
   const [rx, ry] = [wide / 2 + g.cell, ((wide * h) / w / 2 / Math.sin(TILT)) * 1.02 + 2 * g.cell];
-  return { ...v, x: keep(v.x, g.west + rx, g.west + g.w * g.cell - rx), y: keep(v.y, g.north - g.h * g.cell + ry, g.north - ry) };
+  return { ...v, mpu, x: keep(v.x, g.west + rx, g.west + g.w * g.cell - rx), y: keep(v.y, g.north - g.h * g.cell + ry, g.north - ry) };
 }
