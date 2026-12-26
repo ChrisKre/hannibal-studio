@@ -125,7 +125,10 @@ function builtProject(): string {
   const mapDir = join(dir, "data", "cache", "map", "test");
   mkdirSync(mapDir, { recursive: true });
   for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
+  // The drawing code, its library and the block style's numbers are the real ones.
   symlinkSync(join(ROOT, "src"), join(dir, "src"));
+  symlinkSync(join(ROOT, "node_modules"), join(dir, "node_modules"));
+  symlinkSync(join(ROOT, "data", "block-style.json"), join(dir, "data", "block-style.json"));
   return dir;
 }
 

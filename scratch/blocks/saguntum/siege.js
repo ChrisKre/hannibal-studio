@@ -1,4 +1,4 @@
-import*as G from'./sag.js';import{T,H,cl,mix,e,paint,merge,rect,two,toon,box,inst}from'../engine.js';
+import*as G from'./sag.js';import{T,H,cl,mix,e,paint,merge,rect,two,toon,box,inst,portrait}from'../engine.js';
 const{K,W,C,BW,top,ctop,btop,ht,M,S}=G;
 // ---- fire, dust, darts
 const ico=new T.IcosahedronGeometry(1,1);const blob=(()=>{const g=ico.clone(),p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),k=1+.16*Math.sin(x*5+1)*Math.sin(y*6+z*4);p.setXYZ(i,x*k,y*k,z*k)}return g})();
@@ -6,7 +6,7 @@ const dustM=inst(S,paint(blob.clone(),'#7a6a52'),Array(700).fill({x:0,y:0,z:-99,
 const fm=two(new T.MeshBasicMaterial({vertexColors:true}));const fireM=inst(S,paint(blob.clone(),(x,y)=>new T.Color('#ff7a1c').multiplyScalar(1.6).lerp(new T.Color('#ffd27a').multiplyScalar(2),cl(-y*.6+.4))),Array(700).fill({x:0,y:0,z:-99,s:1}),fm);
 const dartM=inst(S,merge([box(7,.55,.55,0,0,0,'#c9b58a'),box(1.6,.9,.9,4,0,0,'#8f98a5')]),Array(400).fill({x:0,y:0,z:-99,s:1}),toon()),stoneM=inst(S,K.rock(3),Array(40).fill({x:0,y:0,z:-99,s:1}),toon());
 // portrait square with its guard
-const tl=new T.TextureLoader(),pic=await tl.loadAsync('/bin/campaign/hero.png');pic.colorSpace=T.SRGBColorSpace;pic.anisotropy=8;const gold=two(new T.MeshToonMaterial({color:'#c08a3c'})),blk=two(new T.MeshToonMaterial({color:'#1a1410'}));const hero=new T.Group();{const b=new T.Mesh(new T.BoxGeometry(24,3,16),blk);b.position.y=1.5;const q=new T.BoxGeometry(26,26,3);q.translate(0,13,0);const o=new T.Mesh(q,[gold,gold,gold,gold,two(new T.MeshBasicMaterial({map:pic})),gold]);o.castShadow=b.castShadow=true;o.position.set(0,3,1);o.rotation.x=-.62;hero.add(b,o);S.add(hero)}
+const hero=await portrait('hannibal',26,'far');S.add(hero);
 // one shot's lists
 const mk=()=>({B:[],vin:[],ram:[],tow:[],st:[],bo:[],man:[],dust:[],smoke:[],fire:[],dart:[],stone:[],glow:[]});
 const on=(x,y,o={})=>({x,y,z:ht(x,y)-.5,s:1.25,h:0,...o});

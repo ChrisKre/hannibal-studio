@@ -8,14 +8,14 @@
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
-import { between, type BlockGround, CLOSE, type Footing, footing, raised, WOOD_STEP } from "../scene/block-ground.ts";
+import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
 import { type Block, H, type Plan, type Prop } from "../scene/blocks.ts";
+import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
+import { CITY_WIDE, cityShape } from "./block-cities.ts";
 import type { View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { boatShape, campShape, markAt, markSheet, raftShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
+import { boatShape, campShape, markAt, markSheet, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
-/** The fixed high camera. */
-export const TILT = (style.camera_degrees * Math.PI) / 180;
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
 type Light = { dir: number[]; sun: number[]; sky: number[]; earth: number[]; tint: number[]; lift: number };
@@ -77,10 +77,28 @@ const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-1
 vec3 c=vec3(0.);if(d>-9.){float sl=1.-normalize(wn).y;c=land(w/grain.x,g.g,sl,wp.y);if(grain.z>0.)c=mix(c,land(w/grain.y,g.g,sl,wp.y),grain.z);
 c=mix(c,vec3(.17,.145,.10)*(.7+.6*fb(w/7.)),1.-smoothstep(8.,42.,d+30.*(fb(w/7.)-.5)));}if(d<9.){
 vec2 F=vec2(dot(wp.xz,flow),dot(wp.xz,vec2(-flow.y,flow.x)))/(5.*grain.x);
-vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),fb(vec2(F.x/26.-tm*.35,F.y/6.)));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
+float open=smoothstep(-250.,-480.,d);vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),mix(fb(vec2(F.x/26.-tm*.35,F.y/6.)),.15+.6*fb(vec2(F.x/50.-tm*.1,F.y/34.)),open));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
 A+=vec3(.26,.31,.35)*step(.86,n1(vec2(F.x/16.-tm*.55,F.y/1.5)))*step(.45,n1(F/40.))*(1.-smoothstep(1.,3.,grain.x));
 A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;
 c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
+
+/** The campaign map's ground, per pixel, in km. gt: km to the coast (R, 100 m a step, 128 is the edge), wood (G), km to the
+ * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. */
+const MAP_FS = `uniform sampler2D rt;uniform float px,ra;uniform vec3 cC,cR;
+vec3 land(vec2 w,float wood){float n=fb(w/5.),b=fb(w/16.+3.),l=fb(w/50.+9.);vec3 c=mix(vec3(.112,.104,.056),vec3(.060,.070,.036),max(smoothstep(.36,.62,l),wood*.8));
+c*=.55+.5*n+.35*b;c*=1.-.3*step(.62,n1(vec2(w.x*1.3,w.y*.5)))*step(.5,n1(w/7.));return mix(c,vec3(.15,.12,.08),smoothstep(.52,.72,fb(w/33.+20.))*.6);}
+float stripes(vec2 k,float p){return step(.5,fract((k.x+k.y)/p));}`;
+const MAP_MAIN = `{vec2 uv=(wp.xz-gb.xy)/gb.zw;vec4 G=texture2D(gt,uv);float d=(G.r*255.-128.)*.1;vec2 k=wp.xz/1000.;float gk=grain.x;vec2 w=k/gk;
+float n=fb(w/5.);if(grain.z>0.)n=mix(n,fb(k/grain.y/5.),grain.z);vec3 c=land(w,G.g);if(grain.z>0.)c=mix(c,land(k/grain.y,G.g),grain.z);
+float sl=1.-normalize(wn).y;c=mix(c,mix(vec3(.075,.070,.078),vec3(.19,.17,.145),n1(vec2(w.x/1.6+w.y/3.,wp.y/1000.))),smoothstep(.05,.16,sl+(n-.5)*.07));
+c=mix(c,vec3(.52,.56,.62),smoothstep(19.,24.,wp.y/1000.+4.*(n-.5)));c=mix(vec3(.20,.17,.12)*(.8+.4*n),c,smoothstep(.2,2.*gk,d+(n-.5)*2.*gk));
+vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool rome=rv.y>rv.x;float lum=dot(c,vec3(.3,.59,.11));
+vec3 rl=rome?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
+float a=(rome?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);
+float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
+if(half_>0.){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
+vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
+A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
 
 // ---------- the ink: edges where depth or direction jumps, hatching in the shade, the grade
 const POST_FS = `varying vec2 v;uniform sampler2D C,N,D;uniform vec2 px;uniform float near,far,lw,mpp,lift;uniform vec3 tint;
@@ -123,10 +141,15 @@ interface Wood {
   c: Float32Array[];
 }
 
+/** What draws WebGL here, as the browser names it: the graphics card, or a program on the processor. */
+function drawerOf(gl: WebGL2RenderingContext): string {
+  const e = gl.getExtension("WEBGL_debug_renderer_info");
+  return String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+}
+
 /** True when the browser draws WebGL with the processor: slow, and said on the page. */
 export function drawsOnProcessor(gl: WebGL2RenderingContext): boolean {
-  const e = gl.getExtension("WEBGL_debug_renderer_info");
-  return /swiftshader|llvmpipe|software|basic render/i.test(String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER)));
+  return /swiftshader|llvmpipe|software|basic render/i.test(drawerOf(gl));
 }
 
 export class BlockRenderer {
@@ -149,10 +172,17 @@ export class BlockRenderer {
   private readonly props: Record<Prop["kind"], T.InstancedMesh>;
   private readonly blocks: T.InstancedMesh;
   private readonly marks: T.InstancedBufferAttribute;
+  private readonly cityMat: T.Material;
+  private readonly cities = new Map<string, T.Mesh>();
+  private shownRealms: string | null = "";
+  private sheets = new Map<string, T.DataTexture>();
+  /** The campaign map's possible trees, the first ones shown first: x, y, height, turn, size, shade. */
+  private map: Float32Array = new Float32Array(0);
   private readonly post: T.ShaderMaterial;
   private readonly flat = new T.Scene();
   private readonly flatCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
+  readonly drawer: string;
   private rt: T.WebGLRenderTarget | null = null;
   private clear = new Set<string>();
   private readonly trees = new Map<string, Wood>();
@@ -165,7 +195,9 @@ export class BlockRenderer {
     this.on = footing(g);
     this.canvas = document.createElement("canvas");
     this.R = new T.WebGLRenderer({ canvas: this.canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: "high-performance" });
-    this.card = !drawsOnProcessor(this.R.getContext() as WebGL2RenderingContext);
+    const gl = this.R.getContext() as WebGL2RenderingContext;
+    this.card = !drawsOnProcessor(gl);
+    this.drawer = drawerOf(gl);
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -179,14 +211,20 @@ export class BlockRenderer {
     while (Math.min(l.w, l.h) > 60) this.levels.push((l = halved(l)));
 
     const nz = noiseSheet();
-    const px = new Uint8Array(g.w * g.h * 2);
+    const map = g.map;
+    const ch = map ? 4 : 2;
+    const px = new Uint8Array(g.w * g.h * ch);
     const [ww, wh] = [Math.ceil(g.w / WOOD_STEP), Math.ceil(g.h / WOOD_STEP)];
     for (let j = 0; j < g.h; j++) for (let i = 0; i < g.w; i++) {
       const o = j * g.w + i;
-      px[2 * o] = Math.max(0, Math.min(255, Math.round(128 + g.shore[o]! / 4)));
-      px[2 * o + 1] = 255 * between(g.wood, ww, wh, 0, 0, WOOD_STEP, i + 0.5, -(j + 0.5));
+      px[ch * o] = Math.max(0, Math.min(255, Math.round(128 + g.shore[o]! / (map ? 100 : 4))));
+      if (map) {
+        px[4 * o + 2] = Math.min(255, Math.round(map.river[o]! / 100));
+        px[4 * o + 3] = 255 * Math.min(1, map.size[o]!);
+      }
+      px[ch * o + 1] = 255 * between(g.wood, ww, wh, 0, 0, WOOD_STEP, i + 0.5, -(j + 0.5));
     }
-    const gt = new T.DataTexture(px, g.w, g.h, T.RGFormat);
+    const gt = new T.DataTexture(px, g.w, g.h, map ? T.RGBAFormat : T.RGFormat);
     gt.magFilter = T.LinearFilter;
     gt.minFilter = T.LinearMipmapLinearFilter;
     gt.generateMipmaps = true;
@@ -195,13 +233,14 @@ export class BlockRenderer {
     this.U = {
       nz: { value: nz }, tm: { value: 0 }, flow: { value: new T.Vector2(-0.69, 0.73) }, gt: { value: gt }, wide: { value: 0 },
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
+      rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(style.sides.carthage.top) }, cR: { value: new T.Color(style.sides.rome.top) },
     };
     this.groundMat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${GROUND_FS}`)
-        .replace("#include <map_fragment>", GROUND_MAIN);
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${map ? MAP_FS : GROUND_FS}`)
+        .replace("#include <map_fragment>", map ? MAP_MAIN : GROUND_MAIN);
     });
     const ix = new Uint16Array(SQUARE * SQUARE * 6);
     for (let j = 0, o = 0; j < SQUARE; j++) for (let i = 0; i < SQUARE; i++, o += 6) {
@@ -216,7 +255,13 @@ export class BlockRenderer {
     const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]) }));
     this.woods = [0, 1, 2, 3].map((k) => this.many(treeShape(k), wood, MAX_TREES / 4));
     this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), wood, MAX_TREES / 4));
-    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
+    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
+
+    if (map) {
+      this.realms(null);
+      this.candidates();
+    }
+    this.cityMat = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]), color: new T.Color(1.25, 1.25, 1.25), side: T.DoubleSide }));
 
     // One cube for every block; its top shows its part of the mark sheet, its sides the side's dark colour.
     const cube = new T.BoxGeometry(1, 1, 1);
@@ -252,6 +297,9 @@ export class BlockRenderer {
     o.castShadow = o.receiveShadow = true;
     o.frustumCulled = false;
     o.count = 0;
+    // three.js sorts what it draws by this sphere and reckons it once, from the things in the first picture. A fixed one
+    // keeps the order, and with it the pixels where two trees meet, the same whatever was drawn before.
+    o.boundingSphere = new T.Sphere();
     this.scene.add(o);
     return o;
   }
@@ -266,15 +314,16 @@ export class BlockRenderer {
   // ---------- the camera
   /** The land under the middle of the picture, evened out over a kilometre or two, so that the camera glides over hills. */
   private floor(x: number, y: number): number {
-    const l = this.levels.find((q) => q.cell >= 600) ?? this.levels.at(-1)!;
+    const l = this.levels.find((q) => q.cell >= (this.g.map ? 16000 : 600)) ?? this.levels.at(-1)!;
     const at = (a: Float32Array) => between(a, l.w, l.h, this.g.west, this.g.north, l.cell, x, y);
-    return raised(at(l.z), at(l.shore));
+    return raised(at(l.z), this.g.map ? Math.max(1, at(l.shore)) : at(l.shore), !!this.g.map);
   }
   /** Points the camera at a view for a picture of w × h; `px` and `ground` answer for the last one. */
-  aim(v: View, w: number, h: number): void {
+  aim(view: View, w: number, h: number): void {
+    const v = held(this.g, view, w, h);
     const wide = v.mpu * 720 * Math.max(1, w / h);
     const tall = (wide * h) / w;
-    const back = 12000 + tall;
+    const back = (this.g.map ? 60000 : 12000) + tall;
     const y0 = this.floor(v.x, v.y);
     Object.assign(this.cam, { left: -wide / 2, right: wide / 2, top: tall / 2, bottom: -tall / 2, near: 100, far: 2 * back });
     this.cam.position.set(v.x, y0 + Math.sin(TILT) * back, -v.y + Math.cos(TILT) * back);
@@ -307,7 +356,7 @@ export class BlockRenderer {
     const [pos, nor] = [new Float32Array(n * n * 3), new Float32Array(n * n * 3)];
     const at = (a: number, b: number) => {
       const o = Math.max(0, Math.min(l.h - 1, b)) * l.w + Math.max(0, Math.min(l.w - 1, a));
-      return raised(l.z[o]!, l.shore[o]!);
+      return raised(l.z[o]!, l.shore[o]!, !!this.g.map);
     };
     for (let b = 0, o = 0; b < n; b++) for (let a = 0; a < n; a++, o += 3) {
       const [u, v] = [Math.min(l.w - 1, i * SQUARE + a), Math.min(l.h - 1, j * SQUARE + b)];
@@ -327,6 +376,9 @@ export class BlockRenderer {
     const mesh = new T.Mesh(geo, this.groundMat);
     mesh.receiveShadow = mesh.castShadow = true;
     mesh.frustumCulled = false;
+    // Drawn in the order of their places. Without it they go in the order they were made, and a pixel on the seam of
+    // two squares depends on where the camera was before.
+    mesh.renderOrder = 1 + j * 4096 + i;
     this.scene.add(mesh);
     q = { mesh, used: 0 };
     this.squares.set(key, q);
@@ -428,9 +480,105 @@ export class BlockRenderer {
     });
   }
 
+  // ---------- the campaign map: realms, cities, its own woods
+  /** The realms the ground is coloured by, and how strongly. */
+  realms(r: Realms | null, alpha = 1): void {
+    this.U.ra!.value = r ? alpha : 0;
+    const key = r?.key ?? null;
+    if (key === this.shownRealms) return;
+    this.shownRealms = key;
+    let t = this.sheets.get(key ?? "");
+    if (!t) {
+      const n = r ? r.w * r.h * 4 : 4;
+      const a = new Uint16Array(n);
+      for (let i = 0; i < n; i++) a[i] = T.DataUtils.toHalfFloat(r ? r.field[i]! : -1000);
+      t = new T.DataTexture(a, r?.w ?? 1, r?.h ?? 1, T.RGBAFormat, T.HalfFloatType);
+      t.magFilter = t.minFilter = T.LinearFilter;
+      t.needsUpdate = true;
+      this.sheets.set(key ?? "", t);
+    }
+    this.U.rt!.value = t;
+  }
+  private showCities(list: CityStand[]): void {
+    for (const o of this.cities.values()) o.visible = false;
+    for (const c of list) {
+      const key = `${c.id} ${c.side}`;
+      let o = this.cities.get(key);
+      if (!o) {
+        o = new T.Mesh(cityShape(c.id, c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free), this.cityMat);
+        o.castShadow = o.receiveShadow = true;
+        o.frustumCulled = false;
+        this.scene.add(o);
+        this.cities.set(key, o);
+      }
+      o.visible = true;
+      o.position.set(c.x, c.z * 0.8, -c.y);
+      // The largest models fill the width of their rank; the others are smaller models as well.
+      o.scale.setScalar(c.wide / CITY_WIDE);
+    }
+  }
+  private candidates(): void {
+    const g = this.g;
+    const [ww, wh] = [Math.ceil(g.w / WOOD_STEP), Math.ceil(g.h / WOOD_STEP)];
+    const L: number[] = [];
+    for (let i = 0; i < 260000; i++) {
+      const [x, y] = [g.west + hash(i, 1, 91) * g.w * g.cell, g.north - hash(i, 2, 91) * g.h * g.cell];
+      if (between(g.wood, ww, wh, g.west, g.north, WOOD_STEP * g.cell, x, y) < 0.5 || this.on.shore(x, y) < 4000) continue;
+      L.push(x, y, this.on.height(x, y) - 150, hash(i, 3, 91) * 6.28, 0.75 + 0.5 * hash(i, 4, 91), 1 + 0.7 * hash(i, 5, 91), i / 260000, i & 3);
+    }
+    this.map = new Float32Array(L);
+  }
+  /** Trees keep their size on the picture: as the camera comes nearer more of them grow between the others. */
+  private showMapWoods(p: Plan, cities: CityStand[], box: number[], wide: number): void {
+    const clear = [...cities.map((c) => [c.x, c.y, c.wide * 0.62]), ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
+    // The exact view: kept trees of a view that is only nearly the same would make a picture depend on the one before.
+    const key = [box, wide, clear].join();
+    if (key === this.shown) return;
+    this.shown = key;
+    const dense = Math.min(1, 0.19 * (820000 / wide) ** 1.15);
+    const size = MAP.tree * wide;
+    const n = [0, 0, 0, 0];
+    const A = this.map;
+    for (const o of this.thin) if (!o.instanceColor) o.setColorAt(0, new T.Color());
+    for (let i = 0; i < A.length; i += 8) {
+      const r = A[i + 6]!;
+      if (r > dense) break;
+      const [x, y] = [A[i]!, A[i + 1]!];
+      if (x < box[0]! || x > box[2]! || y < box[1]! || y > box[3]!) continue;
+      let s = size * A[i + 4]! * clamp((dense - r) / (0.15 * dense));
+      for (const [cx, cy, cr] of clear) if (Math.abs(x - cx) < 1.4 * cr && Math.abs(y - cy) < 1.4 * cr) s *= clamp((Math.hypot(x - cx, y - cy) / cr - 1) / 0.3);
+      if (s < 0.05 * size) continue;
+      const k = A[i + 7]!;
+      if (n[k]! >= MAX_TREES / 4) continue;
+      const o = this.thin[k]!;
+      const m = o.instanceMatrix.array;
+      const at = n[k]!++ * 16;
+      const [c, d] = [Math.cos(A[i + 3]!) * s, Math.sin(A[i + 3]!) * s];
+      m[at] = c; m[at + 1] = 0; m[at + 2] = -d; m[at + 3] = 0;
+      m[at + 4] = 0; m[at + 5] = s; m[at + 6] = 0; m[at + 7] = 0;
+      m[at + 8] = d; m[at + 9] = 0; m[at + 10] = c; m[at + 11] = 0;
+      m[at + 12] = x; m[at + 13] = A[i + 2]!; m[at + 14] = -y; m[at + 15] = 1;
+      o.instanceColor!.array.fill(A[i + 5]!, (at / 16) * 3, (at / 16) * 3 + 3);
+    }
+    this.thin.forEach((o, k) => {
+      o.count = n[k]!;
+      for (const a of [o.instanceMatrix, o.instanceColor!]) {
+        a.clearUpdateRanges();
+        a.addUpdateRange(0, n[k]! * a.itemSize);
+        a.needsUpdate = true;
+      }
+    });
+  }
+
   // ---------- a picture
+  /** Gives the graphics memory back; nothing can be drawn afterwards. */
+  close(): void {
+    this.rt?.dispose();
+    this.R.dispose();
+    this.R.forceContextLoss();
+  }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
-  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number } = {}): void {
+  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[] } = {}): void {
     this.frame++;
     const ss = o.ss ?? 1.5;
     const [W, Hh] = [Math.round(w * ss), Math.round(h * ss)];
@@ -440,7 +588,7 @@ export class BlockRenderer {
       this.rt.textures[1]!.type = T.UnsignedByteType;
     }
     this.aim(p.view, w, h);
-    const { x, y, mpu } = p.view;
+    const { x, y, mpu } = held(this.g, p.view, w, h);
     const { cam, sun, sky, post } = this;
     const [wide, tall] = [cam.right - cam.left, cam.top - cam.bottom];
     const y0 = this.floor(x, y);
@@ -459,12 +607,19 @@ export class BlockRenderer {
     this.U.wide!.value = Math.max(0, 2.2 * mpu - 14);
     const g = Math.max(0, Math.log2(mpu / 7));
     this.U.grain!.value.set(2 ** Math.floor(g), 2 ** (Math.floor(g) + 1), g % 1);
+    if (this.g.map) {
+      const f = Math.max(0, Math.log2(mpu / 485));
+      this.U.grain!.value.set(0.55 * 2 ** Math.floor(f), 0.55 * 2 ** (Math.floor(f) + 1), f % 1);
+      this.U.px!.value = mpu / 1000;
+    }
 
     // Raised land leans in from below the picture, and shadows fall in from outside it.
     const reach = tall / 2 / Math.sin(TILT);
     const box = [x - wide / 2 - 300, y - reach - 500 - 0.1 * tall, x + wide / 2 + 300, y + reach + 300];
     this.showGround(box, mpu);
-    this.showWoods(box, mpu);
+    if (this.g.map) this.showMapWoods(p, o.cities ?? [], box, wide);
+    else this.showWoods(box, mpu);
+    this.showCities(o.cities ?? []);
 
     const sm = o.shadow ?? 3072;
     if (sun.shadow.mapSize.x !== sm) {
@@ -480,7 +635,8 @@ export class BlockRenderer {
     const c = new T.Vector3(x, y0, -y);
     const [cu, cv] = [c.dot(right), c.dot(upv)];
     c.addScaledVector(right, Math.round(cu / st) * st - cu).addScaledVector(upv, Math.round(cv / st) * st - cv);
-    const off = 6000 + r;
+    // The mountains of the campaign map are drawn up to 45 km high.
+    const off = (this.g.map ? 60000 : 6000) + r;
     sun.target.position.copy(c);
     sun.position.copy(c).addScaledVector(dir, off);
     Object.assign(sun.shadow.camera, { left: -r, right: r, top: r, bottom: -r, near: 100, far: 2 * off });
@@ -517,7 +673,7 @@ export class BlockRenderer {
       if (o.roll) qa.multiply(qb.setFromAxisAngle(X, o.roll));
       return qa;
     };
-    const n: Record<string, number> = { canoe: 0, raft: 0, tusk: 0, camp: 0 };
+    const n: Record<string, number> = { canoe: 0, raft: 0, ship: 0, tusk: 0, camp: 0 };
     for (const q of props) this.props[q.kind].setMatrixAt(n[q.kind]!++, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.setScalar(q.s)));
     for (const [k, o] of Object.entries(this.props)) {
       o.count = n[k]!;

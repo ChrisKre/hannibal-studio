@@ -1,0 +1,160 @@
+/**
+ * The campaign map in the block style (#463): what lies on it for a year, worked out without a browser. The realms as
+ * distances to their edges (the ground's colour follows from them) and as rows of small border blocks, and the cities.
+ * The rules are the owner's (docs/design/campaign-map-blocks.md), the sizes are in data/block-style.json, `campaign`.
+ */
+import style from "../../data/block-style.json" with { type: "json" };
+import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
+import type { Projection } from "../geo/projection.ts";
+import { type BlockGround, distance, type Footing } from "./block-ground.ts";
+import type { Block } from "./blocks.ts";
+import type { View } from "./model.ts";
+
+export const MAP = style.campaign;
+
+export interface RealmsInput {
+  file: RealmFile;
+  borders: Borders;
+  rivers?: RiverLines;
+}
+/** The realms of one year on a stage. */
+export interface Realms {
+  key: string;
+  areas: PlacedArea[];
+  /** For each cell of the coarser grid, km to the edge of Carthage's ground and of Rome's (more than 0 inside), whether an
+   * ally holds it, and 0. */
+  field: Float32Array;
+  w: number;
+  h: number;
+}
+/** Cells of the stage along one cell of the realms' grid. */
+const COARSE = 4;
+
+/** Fills the cells whose middle lies in a ring. */
+function fill(out: Uint8Array, w: number, h: number, ring: readonly Xy[], x: (v: number) => number, y: (v: number) => number): void {
+  const p = ring.map(([a, b]) => [x(a), y(b)] as const);
+  for (let j = 0; j < h; j++) {
+    const cuts: number[] = [];
+    for (let i = 0, k = p.length - 1; i < p.length; k = i++) {
+      const [[ax, ay], [bx, by]] = [p[k]!, p[i]!];
+      if (ay > j + 0.5 !== by > j + 0.5) cuts.push(ax + ((j + 0.5 - ay) / (by - ay)) * (bx - ax));
+    }
+    cuts.sort((a, b) => a - b);
+    for (let c = 0; c + 1 < cuts.length; c += 2) for (let i = Math.max(0, Math.ceil(cuts[c]! - 0.5)); i < Math.min(w, cuts[c + 1]! - 0.5); i++) out[j * w + i] = 1;
+  }
+}
+
+const landOf = (g: BlockGround, w: number) => (i: number) => g.shore[Math.min(g.h - 1, (Math.floor(i / w) + 0.5) * COARSE) * g.w + Math.min(g.w - 1, ((i % w) + 0.5) * COARSE)]! > 0;
+
+/** The cells of the realms' grid on the land of the named areas or sides: what a spotlight leaves lit. */
+export function landUnder(g: BlockGround, r: Realms, names: readonly string[]): Uint8Array {
+  const out = new Uint8Array(r.w * r.h);
+  for (const a of r.areas) if (names.includes(a.area.id) || names.includes(a.area.side)) fill(out, r.w, r.h, a.ring, (x) => (x - g.west) / (COARSE * g.cell), (y) => (g.north - y) / (COARSE * g.cell));
+  const land = landOf(g, r.w);
+  return out.map((v, i) => (v && land(i) ? 1 : 0));
+}
+
+export function realmsOf(g: BlockGround, projection: Projection, input: RealmsInput, year: number): Realms {
+  const areas = placeRealms(input.file, input.borders, projection, year, input.rivers);
+  const [w, h] = [Math.ceil(g.w / COARSE), Math.ceil(g.h / COARSE)];
+  const n = w * h;
+  const cell = COARSE * g.cell;
+  const land = landOf(g, w);
+  const held = { carthage: new Uint8Array(n), rome: new Uint8Array(n), ally: new Uint8Array(n) };
+  for (const a of areas) {
+    const side = input.file.sides[a.area.side] ?? a.area.side;
+    if (side !== "carthage" && side !== "rome") throw new Error(`realm ${a.area.id}: the block style has no ground colour for ${side} yet`);
+    for (const out of [held[side], ...(a.area.kind === "allied" ? [held.ally] : [])]) fill(out, w, h, a.ring, (x) => (x - g.west) / cell, (y) => (g.north - y) / cell);
+  }
+  const field = new Float32Array(4 * n);
+  [held.carthage, held.rome].forEach((on, c) => {
+    for (let i = 0; i < n; i++) if (on[i] && !land(i)) on[i] = 0;
+    if (!on.some((v) => v)) {
+      for (let i = 0; i < n; i++) field[4 * i + c] = -1000;
+      return;
+    }
+    const [out, into] = [distance(w, h, (i) => on[i] === 1), distance(w, h, (i) => on[i] !== 1)];
+    for (let i = 0; i < n; i++) field[4 * i + c] = ((on[i] ? into[i]! - 0.5 : 0.5 - out[i]!) * cell) / 1000;
+  });
+  for (let i = 0; i < n; i++) field[4 * i + 2] = held.ally[i]!;
+  return { key: `${input.file.campaign}:${year}`, areas, field, w, h };
+}
+
+/** Metres of border from the middle of one block to the next, and how far the picture has come towards half of that. */
+export function pitch(wide: number, edge: Edge): { step: number; halfway: number } {
+  const e = Math.log2(wide * MAP.border_block * MAP.border_gap[edge]);
+  return { step: 2 ** Math.ceil(e), halfway: Math.ceil(e) - e };
+}
+
+/**
+ * The borders in view as rows of small blocks: closed where a fact fixes them, with gaps for a reading, wide gaps where
+ * disputed. They stand at fixed places: as the camera comes nearer, a new block grows between two others while those get
+ * shorter by as much, so a closed row stays closed and nothing slides along the ground.
+ */
+export function borderBlocks(r: Realms, on: Footing, v: View, sideOf: (side: string) => string): Block[] {
+  const wide = v.mpu * 1280;
+  const s = wide * MAP.border_block;
+  const out: Block[] = [];
+  const [rx, ry] = [wide * 0.55, wide * 0.42];
+  for (const a of r.areas) {
+    // A town's land no larger than its city on the picture gets no wall of its own.
+    const xs = a.ring.map((q) => q[0]);
+    if (Math.max(...xs) - Math.min(...xs) < 0.045 * wide) continue;
+    for (const { points, edge } of a.stretches) {
+      const { step, halfway } = pitch(wide, edge);
+      const long = step / MAP.border_gap[edge];
+      let from = 0;
+      let k = 0;
+      for (let i = 1; i < points.length; i++) {
+        const [[ax, ay], [bx, by]] = [points[i - 1]!, points[i]!];
+        const d = Math.hypot(bx - ax, by - ay);
+        for (; k * (step / 2) < from + d; k++) {
+          const u = (k * (step / 2) - from) / d;
+          const [x, y] = [ax + (bx - ax) * u, ay + (by - ay) * u];
+          const L = long * (k & 1 ? halfway / 2 : 1 - halfway / 2);
+          if (L < 0.02 * long || Math.abs(x - v.x) > rx || Math.abs(y - v.y) > ry || on.shore(x, y) < 1000) continue;
+          out.push({ x, y, z: on.height(x, y) + 0.42 * s, h: Math.atan2(-(by - ay), bx - ax), L: L * 0.95, W: 0.62 * s, H: 0.88 * s, side: sideOf(a.area.side), mark: "none", part: [0, 0, 1, 1] });
+        }
+        from += d;
+      }
+    }
+  }
+  return out;
+}
+
+export interface City {
+  id: string;
+  /** 1: Rome and Carthage; 2 and 3: smaller. */
+  rank: 1 | 2 | 3;
+  /** Whose colour it carries; null: a side the block style has no colour for yet (docs/design/sieges-and-cities.md). */
+  side: (year: number) => string | null;
+}
+/** The cities with a model, by the stage's gazetteer names. */
+export const CITIES: readonly City[] = [
+  { id: "rome", rank: 1, side: () => "rome" },
+  { id: "carthage", rank: 1, side: () => "carthage" },
+  { id: "new-carthage", rank: 2, side: () => "carthage" },
+  // Taken in 219 BC (fact saguntum-taken-eighth-month).
+  { id: "saguntum", rank: 2, side: (year) => (year >= 219 ? "saguntum" : "carthage") },
+  { id: "syracuse", rank: 2, side: () => null },
+  { id: "massalia", rank: 3, side: () => null },
+  { id: "capua", rank: 3, side: () => "rome" },
+  { id: "tarentum", rank: 3, side: () => "rome" },
+];
+export interface CityStand {
+  id: string;
+  label: string;
+  rank: number;
+  x: number;
+  y: number;
+  z: number;
+  /** How wide it is drawn, in metres. */
+  wide: number;
+  side: string | null;
+}
+export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, year: number): CityStand[] {
+  return CITIES.flatMap((c) => {
+    const p = places.find((q) => q.id === c.id);
+    return p ? [{ id: c.id, label: p.label, rank: c.rank, x: p.x, y: p.y, z: on.height(p.x, p.y), wide: v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]!, side: c.side(year) }] : [];
+  });
+}

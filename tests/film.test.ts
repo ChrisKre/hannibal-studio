@@ -133,7 +133,7 @@ function inventedFilm(): string {
   const script: Script = { title: "Invented", beats: [{ id: "eins", text: "Ein zwei drei vier", see: "marks" }, { id: "zwei", text: "fünf sechs", see: "closer" }] };
   const timing = { words_per_minute: 240, pause: 0, tail: 0, how: "test" };
   const base = { format: 1 as const, title: "Invented", script: "s", stage: "test", timing, groups: [], status: "draft" as const };
-  const wide: SceneFile = { ...base, camera: [{ at: "eins", look: [0, 0], width_km: 10 }, { at: "eins", seconds: 1.5, look: [1000, 0], width_km: 8 }], texts: [], groups: [{ id: "g", kind: "romans", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-2000, 0], [2000, 0]] }, { at: "eins", seconds: 1.5, line: [[-1000, 500], [3000, 500]] }] }] };
+  const wide: SceneFile = { ...base, camera: [{ at: "eins", look: [0, 0], width_km: 10 }, { at: "eins", seconds: 1.5, look: [1000, 0], width_km: 8 }], texts: [], groups: [{ id: "g", kind: "romans", element: "counter.foot", side: "rome", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-2000, 0], [2000, 0]] }, { at: "eins", seconds: 1.5, line: [[-1000, 500], [3000, 500]] }] }] };
   const near: SceneFile = { ...base, camera: [{ at: "eins", look: [0, 0], width_km: 3 }], texts: [], on_screen: [{ from: "zwei", to: "zwei.end", why: "test: the cut" }] };
   writeFileSync(join(dir, "content", "scenes", "wide.json"), JSON.stringify(wide));
   writeFileSync(join(dir, "content", "scenes", "near.json"), JSON.stringify(near));
@@ -141,7 +141,7 @@ function inventedFilm(): string {
   return dir;
 }
 
-test("Film: one worker and three give the same bytes; every frame is there, across chunk borders and the cut", { skip: !hasTools && "Chrome or ffmpeg not found" }, async () => {
+for (const look of ["blocks", "painted"]) test(`Film in ${look}: one worker and three give the same bytes; every frame is there, across chunk borders and the cut`, { skip: !hasTools && "Chrome or ffmpeg not found" }, async () => {
   const dir = inventedFilm();
   const { shots, seconds } = scriptCut(dir, "s");
   assert.deepEqual(shots.map((s) => s.scene), ["wide", "near"]);
@@ -149,12 +149,13 @@ test("Film: one worker and three give the same bytes; every frame is there, acro
   const chunks = chunksOf(shots, 30, 10);
   assert.ok(chunks.length >= 5);
   const site = sceneSite(dir, "test", "/web/film.ts", ROOT);
-  const o = { w: 320, h: 180, fps: 30, chunk: 10, look: { look: "painted" }, mark: "DRAFT", stall: 120000 };
+  const o = { w: 320, h: 180, fps: 30, chunk: 10, look: { look }, mark: "DRAFT", stall: 120000 };
   const jobs = chunks.map((c) => ({ scene: c.scene, first: c.first, count: c.count, index: c.index }));
   const one = await renderJobs(dir, site, jobs, join(dir, "one.mp4"), { ...o, workers: 1 });
   const three = await renderJobs(dir, site, jobs, join(dir, "three.mp4"), { ...o, workers: 3 });
   assert.equal(one.sha256, three.sha256, "the number of workers changed the film");
   assert.equal(one.frames, 45);
+  assert.match(one.drawnBy, look === "blocks" ? /SwiftShader/ : /^$/, "a film is drawn without the graphics card");
   const probe = execFileSync("ffprobe", ["-v", "error", "-count_frames", "-show_entries", "stream=nb_read_frames,width,height,r_frame_rate", "-of", "json", one.file], { encoding: "utf8" });
   const s = (JSON.parse(probe) as { streams: { nb_read_frames: string; width: number; height: number; r_frame_rate: string }[] }).streams[0]!;
   assert.deepEqual([Number(s.nb_read_frames), s.width, s.height, s.r_frame_rate], [45, 320, 180, "30/1"]);

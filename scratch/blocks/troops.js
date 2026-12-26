@@ -2,7 +2,7 @@
  * Every kind of troops and people on open ground: sizes and marks from data/block-style.json, the land of the Rhône trial.
  * window.troops(LIST, VIEW, t) draws; LIST: { id: "block.foot", side: "C", x, y, h, s, sign }.
  */
-import { style, T, H, cl, mix, engine, groundMesh, two, U, NOISE, toon, blockMesh, inst, treeGeo, rect, SIDE } from "./engine.js";
+import { style, T, H, cl, mix, engine, groundMesh, two, U, NOISE, toon, blockMesh, inst, treeGeo, rect, SIDE, portrait } from "./engine.js";
 
 const E = engine();
 const m = { west: -900, north: 600, w: 451, h: 301, cell: 4 };
@@ -28,18 +28,8 @@ for (let i = 0; i < 170; i++) {
 const woods = [0, 1, 2, 3].map((k) => inst(E.scene, treeGeo(k), TREES.filter((_, i) => (i & 3) === k), toon()));
 
 // ---------- the portrait square and the round pieces
-const face = await new T.TextureLoader().loadAsync("/bin/campaign/hero.png");
-face.colorSpace = T.SRGBColorSpace;
-const gold = two(new T.MeshToonMaterial({ color: "#c08a3c" }));
 const P = style.pieces["block.commander"].portrait;
-const hero = new T.Group();
-{
-  const plate = new T.Mesh(new T.BoxGeometry(P, P, 5).translate(0, P / 2, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map: face })), gold]);
-  const foot = new T.Mesh(new T.BoxGeometry(P, 5, P * 0.6).translate(0, 2.5, 0), two(new T.MeshToonMaterial({ color: "#2a2026" })));
-  plate.position.set(0, 4, 2);
-  plate.rotation.x = -0.62;
-  for (const o of [plate, foot]) (o.castShadow = true), hero.add(o);
-}
+const hero = await portrait("hannibal", P);
 E.scene.add(hero);
 const signs = {
   messenger: (x) => { x.moveTo(110, 330); x.quadraticCurveTo(260, 340, 350, 170); x.moveTo(265, 190); x.lineTo(360, 160); x.lineTo(385, 260); },
@@ -101,9 +91,10 @@ const commander = (out, o) => {
   hero.position.set(o.x, ht(o.x, o.y), -o.y);
   const p = style.pieces["block.commander"];
   const n = o.guard ?? p.guard;
+  const ring = style.portraits.plate.ring;
   for (let i = 0; i < n; i++) {
     const a = ((i + 0.5) / n) * 2 * Math.PI;
-    const g = { ...o, x: o.x + Math.cos(a) * P * 1.05, y: o.y + Math.sin(a) * P * 1.25, h: -a };
+    const g = { ...o, x: o.x + Math.cos(a) * P * ring[0], y: o.y + Math.sin(a) * P * ring[1], h: -a };
     block(out, g, 0, 0, p.guard_block, rect(o.side, "none"), { rim: true });
   }
 };

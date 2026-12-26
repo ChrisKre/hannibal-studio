@@ -19,8 +19,8 @@ import { episodeEventFacts, staleness, staleText } from "../check/outline.ts";
 import { type Brief, type BriefBeat, beatHash, type CastEntry, castHash } from "../scene/brief.ts";
 import { BOXES, type Box } from "../scene/feedback.ts";
 import { NO_CANVAS, ZOOMS } from "../scene/canvas.ts";
-import { placeBrief } from "../scene/placement.ts";
-import { loadScene } from "../scene/command.ts";
+import { placeBrief, stillView } from "../scene/placement.ts";
+import { FILM_LOOK, loadScene } from "../scene/command.ts";
 import { readTakes, takeClip, takeResult, takeStill } from "../studio/takes.ts";
 import { musicTakes, planOf, type SoundPlan, type Track } from "../sound/plan.ts";
 import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
@@ -348,7 +348,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
 export const stillPath = (episode: string, version: number, beat: string) => `stills/${episode}/v${version}/${beat}.png`;
-const renderOf = (root: string, scene: string, t: number) => join(root, "renders", "scenes", scene, `${scene}-painted-${t.toFixed(3).replace(".", "s")}.png`);
+const renderOf = (root: string, scene: string, t: number) => join(root, "renders", "scenes", scene, `${scene}-${FILM_LOOK}-${t.toFixed(3).replace(".", "s")}.png`);
 
 /** What a cast entry rests on, for the evidence lens (#307): its facts, or its tag and why; untagged is invented. */
 function lensOfCast(c: CastEntry | undefined): { sure: "fact" | "reckoned" | "assumed" | "invented"; facts: string[]; why?: string } {
@@ -383,8 +383,7 @@ export function boardsOf(root: string, episode: string): BoardView[] {
       }
       const sc = scenes[id];
       if (!sc) return null;
-      const v = momentOf(sc, t).view;
-      return { x: v.x, y: v.y, mpu: v.mpu };
+      return stillView(root, sc.file.stage, momentOf(sc, t).view);
     };
     const beats = b.beats.map((x) => {
       const pb = placed.find((y) => y.beat === x.id);

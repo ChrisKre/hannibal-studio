@@ -19,6 +19,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { mainStem } from "../map/upriver.ts";
+import { held, TILT } from "./block-ground.ts";
 import { loadScene } from "./command.ts";
 import { momentOf, type Pair, type View } from "./model.ts";
 
@@ -248,6 +249,19 @@ export function stageGround(root: string, stage: string, named: Record<string, P
   return { named, stem, water: (x, y) => (flag(x, y) & 7) !== 0, sea, cell: s.box.cell };
 }
 
+/**
+ * The camera of a still in blocks: slanted, and kept inside the stage as the renderer keeps it (`held`). Positions
+ * reckoned with it are on level ground; a hill lifts what stands on it up the picture.
+ */
+export function stillView(root: string, stage: string, v: View): View & { lean: number } {
+  const lean = 1 / Math.sin(TILT);
+  const file = join(root, "data", "cache", "map", stage, "stage.json");
+  if (!existsSync(file)) return { x: v.x, y: v.y, mpu: v.mpu, lean };
+  const s = JSON.parse(readFileSync(file, "utf8")) as { width: number; height: number; box: { west: number; north: number; cell: number } };
+  const { x, y, mpu } = held({ west: s.box.west, north: s.box.north, cell: s.box.cell, w: s.width, h: s.height }, v, 1280, 720);
+  return { x, y, mpu, lean };
+}
+
 /** One cast entry placed: its points, how its words were read, where it falls in the card's picture, what is wrong. */
 export interface PlacedEntry {
   id: string;
@@ -275,7 +289,7 @@ export function placeBrief(root: string, brief: BriefLike): { beat: string; view
   return brief.beats.map((b) => {
     const scene = sceneOf(b.scene ?? brief.scene);
     const named = scene?.named ?? {};
-    const view = scene && b.still !== undefined ? momentOf(scene, b.still).view : undefined;
+    const view = scene && b.still !== undefined ? stillView(root, scene.file.stage, momentOf(scene, b.still).view) : undefined;
     const entries: PlacedEntry[] = [];
     const unplaced: string[] = [];
     for (const c of b.cast ?? []) {
@@ -286,7 +300,7 @@ export function placeBrief(root: string, brief: BriefLike): { beat: string; view
       const g = (grounds[`${b.stage}|${b.scene ?? brief.scene}`] ??= stageGround(root, b.stage, named));
       try {
         const r = resolvePlacement(g, c.place);
-        const frac = view ? r.points.map(([x, y]) => [Math.round(((x - view.x) / view.mpu / 1280 + 0.5) * 1000) / 1000, Math.round(((view.y - y) / view.mpu / 720 + 0.5) * 1000) / 1000] as Pair) : [];
+        const frac = view ? r.points.map(([x, y]) => [Math.round(((x - view.x) / view.mpu / 1280 + 0.5) * 1000) / 1000, Math.round(((view.y - y) / view.mpu / view.lean / 720 + 0.5) * 1000) / 1000] as Pair) : [];
         const problems = groundProblems(g, c.element, r.points, c.do);
         if (view && frac.some(([fx, fy]) => fx < 0 || fx > 1 || fy < 0 || fy > 1)) problems.push(`outside the picture at ${b.still} s (${frac.filter(([fx, fy]) => fx < 0 || fx > 1 || fy < 0 || fy > 1).length} of ${frac.length} points)`);
         entries.push({ id: c.id, element: c.element, points: r.points, steps: r.steps, frac, problems });

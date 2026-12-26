@@ -5,7 +5,7 @@
  * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men.
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { CLOSE, type Footing } from "./block-ground.ts";
+import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { type Mark, type Moment, momentOf, type Pair, type Scene, type SceneFile, type View } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -39,7 +39,7 @@ export interface Block extends Stand {
   part: [number, number, number, number];
 }
 export interface Prop extends Stand {
-  kind: "canoe" | "raft" | "tusk" | "camp";
+  kind: "canoe" | "raft" | "ship" | "tusk" | "camp";
   /** How large, in metres; each shape is one unit long (a tusk: the elephant's own units). */
   s: number;
 }
@@ -57,20 +57,21 @@ export interface Plan {
   blocks: Block[];
   props: Prop[];
   flat: Flat;
+  /** Where units stand: woods keep clear of them on the campaign map. */
+  units: Pair[];
 }
 
-/** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
-const DRAWS = new Set(["boat", "raft", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
-/** Stages whose ground is fine enough for the close look: a river there is wider than a cell. */
-const FINEST = 30;
+/** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
+export const SAIL = { at: 0.06, up: 0.44, lean: 0.75 };
 
+/** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
+const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
-  if (cell > FINEST) return "the campaign map and wide stages are not drawn in blocks yet (#463)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
-  const more = (["route", "snow", "realms", "spotlights", "volleys"] as const).filter((k) => {
+  const more = ((cell > MAP_CELL ? ["route", "snow", "grows", "volleys"] : ["route", "snow", "realms", "grows", "spotlights", "volleys"]) as (keyof SceneFile)[]).filter((k) => {
     const v = (file as unknown as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.length > 0 : !!v;
   });
@@ -172,7 +173,7 @@ const PIECES = style.pieces as unknown as Record<string, Piece>;
 export const pieceOf = (element: string, side: string): string =>
   element === "counter.horse" ? "block.horse" : side === "gauls" ? "block.gauls" : side === "rome" ? "block.legion" : "block.foot";
 /** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
-const sideOf = (side: string) => (side in style.sides ? side : "gauls");
+export const sideOf = (side: string) => (side in style.sides ? side : "gauls");
 
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
 export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
@@ -198,7 +199,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
     const name = pieceOf(n.element, n.side);
     const p = PIECES[name]!;
-    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1);
+    // On the campaign map the army on the march is the arrow: three files of larger blocks, or it is lost on the land.
+    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1) * (on.map ? 1 + (style.campaign.column.larger - 1) * column : 1);
+    const files = on.map ? style.campaign.column.files : 2;
     const track = all.get(keyOf(n));
     const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
     const size = p.block.map((q) => q * k0);
@@ -213,6 +216,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const slide = Math.sin(t * 1.25) * 0.12 * deep * n.engage;
       [ox, oy] = [dx * push - dy * slide, dy * push + dx * slide];
     }
+    const mid = on.height(n.x, n.y);
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
       const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y]);
@@ -229,8 +233,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         }
         let [x, y, hd] = [at[0] + (dx * Math.cos(h) + dy * Math.sin(h)) * k0 + ox, at[1] + (-dx * Math.sin(h) + dy * Math.cos(h)) * k0 + oy, h];
         if (column > 0) {
-          const c = along(way, (k >> 1) * p.gap[0]! * k0, h);
-          const side = ((k & 1) - 0.5) * p.gap[1]! * k0;
+          const c = along(way, Math.floor(k / files) * p.gap[0]! * k0, h);
+          const side = ((k % files) - (files - 1) / 2) * p.gap[1]! * k0;
           const [cx, cy] = [c.x + side * Math.sin(c.h), c.y + side * Math.cos(c.h)];
           x += (cx - x) * column;
           y += (cy - y) * column;
@@ -240,7 +244,10 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
         const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
         const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
-        block({ x, y, z: on.height(x, y) + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, up: slope(x, y, Math.max(12, size[0]!)) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
+        const own = on.height(x, y);
+        const under = on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own;
+        block({ x, y, z: under + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, size[0]!)) }) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
       }
     }
   };
@@ -272,6 +279,14 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const s = CLOSE.raft * u0 * a;
       props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob });
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: true, id, alpha: a });
+    } else if (n.element === "ship") {
+      const s = CLOSE.ship * u0 * a * (n.size ?? 1);
+      const roll = { roll: 0.05 * bob, pitch: 0.03 * Math.sin(t * 1.7 + id) };
+      props.push({ kind: "ship", x: n.x, y: n.y, z: z + 0.01 * s * bob, h, s, ...roll });
+      // Whose ship it is: the stripe on its sail and the men on deck. Their number says nothing.
+      block({ x: n.x + SAIL.at * s * cx, y: n.y + SAIL.at * s * cy, z: z + (SAIL.up + 0.01 * bob) * s, h, roll: roll.roll, pitch: SAIL.lean + roll.pitch }, [0.05 * s, 0.18 * s, 0.47 * s], n.side, "none");
+      for (const q of [-0.3, -0.16, 0.26]) block({ x: n.x + q * s * cx, y: n.y + q * s * cy, z: z + 0.23 * s, h, ...roll }, [0.1 * s, 0.14 * s, 0.1 * s], n.side, "none");
+      flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
       const k = (u0 * a * CLOSE.elephant) / e[0]!;
@@ -302,12 +317,12 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       // A counter turns to the water when that is near, along its way when it marches, to its foe in a fight; each takes
       // over little by little, so a unit wheels and never jumps.
       const p = PIECES[pieceOf(n.element, n.side)]!;
-      const long = (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
+      const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu));
       const from = along(way, 12 * mpu, h);
       const come = way.slice(1).reduce((d, q, i) => d + Math.hypot(q[0] - way[i]![0], q[1] - way[i]![1]), 0);
       const e = 200;
-      let hd = on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
+      let hd = !on.map && on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
       hd = turned(hd, Math.atan2(-(n.y - from.y), n.x - from.x), smooth(come / (30 * mpu)));
       if (n.foe && n.engage) hd = turned(hd, Math.atan2(-(n.foe[1] - n.y), n.foe[0] - n.x), n.engage);
       // The army on the march is a column; it closes up again within a few seconds of its halt.
@@ -324,5 +339,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat };
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat, units: m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q) => [q.x, q.y]) };
 }

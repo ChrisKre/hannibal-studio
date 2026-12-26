@@ -6,7 +6,9 @@
  * moment at that second; playing only moves the slider.
  */
 import { momentOf, type View } from "../scene/model.ts";
-import { drawFrame } from "./frame.ts";
+import { drawFrame, projector } from "./frame.ts";
+import { zoomed } from "./free-view.ts";
+import type { Spot } from "./lens.ts";
 import { lensPanel } from "./lens-panel.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
@@ -48,7 +50,7 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string,
 async function main(): Promise<void> {
   const query = new URLSearchParams(location.search);
   const name = query.get("scene")!;
-  const look = lookOf(query);
+  const look = { ...lookOf(query), orPainted: true };
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
   const { scene, assets, script } = await loadScene(name, look);
@@ -82,7 +84,7 @@ async function main(): Promise<void> {
     el("div", {}, el("b", {}, "Belegt: "), "was die Fakten der Beats sagen (Allobroger, Kolonne, Tiere über den Rand, Tag 9, Schnee auf den Gipfeln, die Poebene)."),
     el("div", {}, el("b", {}, "Rekonstruiert: "), "die Route (kurze Striche), der Abschnitt des Überfalls und der Schlucht: Strecken der gezeichneten Route, keine bekannten Orte."),
     el("div", {}, el("b", {}, "Gewählt: "), "Zeiten (130 Wörter/min + 0,6 s), Kamera, Stimmungen, Zahl und Abstand der Zeichen, Schneegrenze 2750 m."),
-    el("div", {}, el("b", {}, "Zeichen: "), "▲ Allobroger · ● rot: Hannibals Trupp · ● braun: Kolonne (kein Zählwert) · Glut: Lagerfeuer."),
+    el("div", {}, el("b", {}, "Blöcke: "), "ihre Zahl ist keine Zahl von Männern."),
   );
   document.body.append(
     el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, free, lensButton, still), el("div", { id: "soundbar" }, sound.bar), status),
@@ -108,12 +110,23 @@ async function main(): Promise<void> {
     canvas.style.width = `${w}px`;
     canvas.style.height = `${h}px`;
   };
+  /** Where a place falls in the canvas: by the slanted camera of the blocks, or straight from above in the old look. */
+  const spot = (v: View, scale: number): Spot => {
+    const blocks = assets.blocks;
+    if (blocks) {
+      blocks.aim(v, canvas.width, canvas.height);
+      return (p) => blocks.px(p);
+    }
+    const P = projector(v, canvas.width, canvas.height, scale);
+    return ([x, y]) => [P.x(x), P.y(y)];
+  };
+  const lean = assets.blocks?.lean ?? 1;
   const render = () => {
     pending = false;
     const m = momentOf(scene, t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
-    lens.draw(ctx, t, view ?? m.view, scale);
+    lens.draw(ctx, t, spot(view ?? m.view, scale), scale);
     time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
     const v = view ?? m.view;
@@ -194,12 +207,13 @@ async function main(): Promise<void> {
     if (!drag || !view) return;
     const unit = canvas.clientHeight / UNITS;
     view.x -= ((e.clientX - drag.x) / unit) * view.mpu;
-    view.y += ((e.clientY - drag.y) / unit) * view.mpu;
+    view.y += ((e.clientY - drag.y) / unit) * view.mpu * lean;
     drag = { x: e.clientX, y: e.clientY };
     redraw();
   });
   canvas.addEventListener("pointerup", (e) => {
-    lens.up(e, canvas, t, view ?? momentOf(scene, t).view, Math.min(canvas.width, canvas.height) / UNITS);
+    const scale = Math.min(canvas.width, canvas.height) / UNITS;
+    lens.up(e, canvas, spot(view ?? momentOf(scene, t).view, scale), scale);
     drag = null;
     canvas.classList.remove("dragging");
   });
@@ -208,14 +222,11 @@ async function main(): Promise<void> {
     (e) => {
       e.preventDefault();
       if (!view) setFree(true);
-      const v = view!;
       const r = canvas.getBoundingClientRect();
       const unit = r.height / UNITS;
       // Keep the point under the pointer where it is.
       const [ux, uy] = [(e.clientX - r.left - r.width / 2) / unit, (e.clientY - r.top - r.height / 2) / unit];
-      const [gx, gy] = [v.x + ux * v.mpu, v.y - uy * v.mpu];
-      v.mpu = Math.min(120, Math.max(3, v.mpu * Math.exp(e.deltaY * 0.0015)));
-      [v.x, v.y] = [gx - ux * v.mpu, gy + uy * v.mpu];
+      view = zoomed(view!, assets.stage.box, e.deltaY, e.deltaMode, ux, uy * lean);
       redraw();
     },
     { passive: false },
@@ -223,7 +234,7 @@ async function main(): Promise<void> {
 
   still.addEventListener("click", async () => {
     status.textContent = `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`;
-    const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+    const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${assets.blocks ? `&look=blocks${look.light ? `&light=${look.light}` : ""}` : assets.painted ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
     const body = r.ok ? ((await r.json()) as { written: string[] }) : null;
     status.textContent = body ? `Gespeichert: ${body.written.join(", ")} (Szenen-Kamera, 1920 × 1080)` : `Fehler: ${await r.text()}`;
   });

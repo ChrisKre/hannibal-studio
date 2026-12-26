@@ -450,7 +450,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
 | **Texts**: `route-label`, `label` (a name on the ground, e.g. a reckoned place), `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
 | **Without a route** (since the Rhône pilot): leave out `route`. Places are then stage metres or **names**: a key of the scene's `places` (`{ "at": [east, north], "why": "…" }`, every one with its reason) or a mark or place of the stage (`data/map/STAGE.json`), written `"crossing"` or `{ "place": "crossing", "shift": [east, north] }`. A group's key takes `line: [from, to]` and spreads its marks evenly between them. `near` lists places for the painted look's finer sheets | An unknown name is refused |
-| **Block style** (26 Dec 2026, drawn for the Rhône crossing in the editor, [block-drawing](block-drawing.md)): troops become units of blocks ([style](style.md#the-block-style)). A group stays one object with the same fields, and the trial drew `rhone-uebergang-nah` from its unchanged file. Planned, no field yet: the kind of troops, a front width, a facing for units, and the intentions form line, give way, break, hide, circle and throw ([square-formations](design/square-formations.md#what-it-changes-in-making-a-scene)). Until then the rows below hold | |
+| **Block style** (26 Dec 2026, drawn for the Rhône scenes and the campaign map in the editor, [block-drawing](block-drawing.md)): troops become units of blocks ([style](style.md#the-block-style)). A group stays one object with the same fields, and the trial drew `rhone-uebergang-nah` from its unchanged file. Planned, no field yet: the kind of troops, a front width, a facing for units, and the intentions form line, give way, break, hide, circle and throw ([square-formations](design/square-formations.md#what-it-changes-in-making-a-scene)). Until then the rows below hold | |
 | **Counter rule** (proposal of the Rhône storyboard v2, the owner decides): one counter per body the sources name (an army, a detachment, a people's line), a line of at most three for one body, at most about eight counters on screen. Boats, ships, horses and elephants are **props**: drawn as small painted objects pointing by `facing` (degrees from north), sized by the group's `size`, larger than life and never a count | |
 | **Who and what** (#182): a group names an `element` of the catalogue (`npm run elements`: `counter.foot`, `counter.horse`, `counter.column`, `counter.hero`, `boat`, `ship`, `raft`, `elephant`, `horse`, `camp`, `fire`), a `side` (`carthage`, `rome`, `gauls`, `neutral`) and, optionally, `for`: the body it stands for (an entity or a name the sources give). The old `kind` (`column`, `carthaginians`, `hanno`, `allobroges`, `gauls`, `romans`, `boats`, `ships`, `elephants`, `horses`, `fire`) still works and is read as an element and a side (`KIND_ELEMENT` in `src/scene/model.ts`). Boat and elephant signs and Roman red are proposals of the Rhône storyboard, not yet in [style](style.md) | An element not in the catalogue, not drawn as a group, or on a side it may not have is refused |
 | **Time track** `time`: `{ at, seconds, light, hour, facts \| assume }`, `light` one of `day`, `evening`, `golden`, `night`. The light moves to that step over `seconds`; night is the evening rung under the night mood. Each step names the facts that give the hour or says in `assume` why it is assumed. A scene without one is in evening light, which claims nothing. The sun stays in the west for now ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)) | Steps without facts or `assume` are refused |
@@ -567,7 +567,7 @@ The whole script's sound, rendered from its scene files, its voice files and its
 
 ## Films: `npm run film` (#15, #332)
 
-`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said. Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
+`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE] [--card]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said, in the [block style](block-drawing.md) (`--look painted` for the old look). Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
 
 - **The cut.** The scenes that tell the script (`"script"`) are cut by their `on_screen` spans; the one scene without spans fills the rest. Overlapping spans, a gap no scene fills, or two scenes without spans are refused. Frame `i` shows second `i / fps` of the script's clock.
 - **Chunks.** Runs of frames of one scene, cut at every change of scene and every `--chunk` frames (300 unless said) counted from the film's first frame. They follow from the scenes and the frame rate only, never from `--workers`.
@@ -575,9 +575,21 @@ The whole script's sound, rendered from its scene files, its voice files and its
 - **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
 - **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
 - **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
+- **`--card` measures.** It draws with the machine's graphics card and marks every frame TEST: films stay off the card until the owner decides ([decisions](decisions.md), 26 Dec). To test a machine, render the same seconds twice with a restart in between and compare the `sha256` in the reports; `drawn_by` says what drew.
 - **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
 
 ### What a 4K minute costs
+
+**In blocks**, measured 26 Dec 2026 on seconds 118 to 120 of the Rhône film (campaign map, cut, river mouth), cloud container with 4 cores and 16 GB, no graphics card. Short samples: the numbers are rough.
+
+| | 1920 × 1080 | 3840 × 2160 |
+|---|---|---|
+| Sample | 60 frames, 1 worker and 3 | 6 frames, 2 workers |
+| A frame per worker | 2.2 s alone, 2.5 s beside two others | about 7 s |
+| 20 minutes, reckoned | about 8 to 9 hours with 3 workers | about 36 hours with 2 workers |
+| Memory | not measured | 4.2 GB for both browsers |
+
+One worker and three gave the same file. **So a 20-minute film at 4K does not fit into one night on this machine without a card.** The owner's PC was not measured: with its card the trial drew a 4K picture in about 29 ms ([trial](design/block-renderer-trial.md)), without it nobody knows. The painted look, for comparison:
 
 Measured 15 Dec 2026 (the decision of 7 Dec: measure before longer films): one minute of the Rhône half (`npm run film -- rhone-uebergang --from 249.88 --to 309.88 --workers 3`, seconds 249.9 to 309.9, a cut from the close crossing to the river, both on the 20 m crossing stage) at 3840 × 2160, 30 fps, in the painted look:
 
@@ -595,7 +607,7 @@ So a 20-minute episode takes about 15 hours on this machine with 3 workers, and,
 
 ### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
 
-Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (painted, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
+Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (in blocks, without the cities' names behind large letters, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
 
 | Card | Length | What it shows |
 |---|---|---|

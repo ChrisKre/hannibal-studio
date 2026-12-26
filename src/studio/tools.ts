@@ -8,7 +8,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { checkProject, type Issue } from "../check/content.ts";
-import { loadScene, sceneStills } from "../scene/command.ts";
+import { FILM_LOOK, loadScene, sceneStills } from "../scene/command.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
@@ -203,7 +203,7 @@ export function historyLines(entries: Entry[]): string[] {
 /** Stills of a scene at seconds, into renders/studio/SCENE/. */
 export async function stills(root: string, scene: string, times: number[], size = { w: 1280, h: 720 }): Promise<string[]> {
   const out = join(root, "renders", "studio", scene);
-  const lines = await sceneStills(root, scene, times, size, out, { look: "painted" });
+  const lines = await sceneStills(root, scene, times, size, out, { look: FILM_LOOK });
   return lines.map((l) => `renders/studio/${scene}/${l}`);
 }
 
@@ -218,7 +218,7 @@ export async function clip(root: string, scene: string, from: number, to: number
   const dir = join(root, "renders", "studio", "clips", `${scene}-${from}-${to}`);
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
-  const lines = await sceneStills(root, scene, times, size, dir, { look: "painted" });
+  const lines = await sceneStills(root, scene, times, size, dir, { look: FILM_LOOK });
   const names = lines.map((l) => l.split(" ")[0]!);
   const frames = names.map((n) => join(dir, n));
   try {

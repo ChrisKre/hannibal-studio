@@ -953,7 +953,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${assets.blocks ? "&look=blocks" : look.look === "painted" || assets.painted ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${assets.blocks ? `&look=blocks${look.light ? `&light=${look.light}` : ""}` : look.look === "painted" || assets.painted ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");

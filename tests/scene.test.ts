@@ -211,7 +211,7 @@ test("Painted look: the command's options; land and woods are the layers marked 
   assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"]).look, {});
   assert.equal(lookQuery({}), "");
   assert.equal(lookQuery({ look: "painted", layer: "woods" }), "&look=painted&layer=woods");
-  assert.throws(() => lookArgs(["--light", "day"], {}), /goes with --look painted/);
+  assert.throws(() => lookArgs(["--light", "day"], {}), /goes with --look blocks or --look painted/);
   assert.throws(() => lookArgs(["--look", "mosaic"], {}), /fresco, painted/);
   assert.deepEqual(lookArgs(["--look", "painted", "--counters", "wood-worn", "--signs"]).look, { look: "painted", counters: "wood-worn", signs: true });
   assert.throws(() => lookArgs(["--counters", "wood-worn"], {}), /go with --look painted/);
@@ -222,13 +222,15 @@ test("Painted look: the command's options; land and woods are the layers marked 
   assert.deepEqual(lookArgs(["s", "--look", "painted"], { npm_config_look: "true" }).rest, ["s"]);
   assert.throws(() => lookArgs(["s"], { npm_config_look: "true" }), /--look takes one of/);
   assert.deepEqual(lookArgs(["s", "2"], {}), { look: {}, rest: ["s", "2"] });
-  // The film's look is painted: a scene's stills and the preview draw it unless told fresco.
-  assert.equal(FILM_LOOK, "painted");
-  assert.deepEqual(lookArgs(["stills", "s"], {}, FILM_LOOK).look, { look: "painted" });
-  assert.deepEqual(lookArgs(["stills", "s", "--light", "day"], {}, FILM_LOOK).look, { look: "painted", light: "day" });
+  // The film's look is blocks: films, stills and the editor draw it unless told otherwise; a light goes with it, layers do not.
+  assert.equal(FILM_LOOK, "blocks");
+  assert.deepEqual(lookArgs(["stills", "s"], {}, FILM_LOOK).look, { look: "blocks" });
+  assert.deepEqual(lookArgs(["stills", "s", "--light", "day"], {}, FILM_LOOK).look, { look: "blocks", light: "day" });
+  assert.deepEqual(lookArgs(["stills", "s", "--layer", "woods"], {}, FILM_LOOK).look, { look: "painted", layer: "woods" });
+  assert.throws(() => lookArgs(["s", "--look", "blocks", "--layer", "woods"], {}), /goes with --look painted/);
   assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"], {}, FILM_LOOK).look, {});
   assert.deepEqual(lookArgs(["stills", "s", "fresco"], { npm_config_look: "true" }, FILM_LOOK).look, {});
-  assert.throws(() => lookArgs(["s", "--look", "fresco", "--light", "day"], {}, FILM_LOOK), /goes with --look painted/);
+  assert.throws(() => lookArgs(["s", "--look", "fresco", "--light", "day"], {}, FILM_LOOK), /goes with --look blocks or --look painted/);
   assert.throws(() => lookArgs(["--look", "painted", "--counters", "bronze"]), /wood-worn, wood-clean/);
   const { counterSize } = await import("../src/web/signs.ts");
   assert.deepEqual([counterSize(40, true), counterSize(40, false)], [15, 19]);
@@ -304,7 +306,7 @@ test("Storyboard: a card knows when its beat changed, and the board finds its st
     mkdirSync(join(root, "content", "briefs"), { recursive: true });
     mkdirSync(join(root, "renders", "scenes", "sc"), { recursive: true });
     writeFileSync(join(root, "content", "scripts", "s.json"), JSON.stringify({ title: "t", beats }));
-    writeFileSync(join(root, "renders", "scenes", "sc", "sc-painted-2s500.png"), "png");
+    writeFileSync(join(root, "renders", "scenes", "sc", "sc-blocks-2s500.png"), "png");
     const card = (id: string, made: string, still?: number) => ({ id, made_from: made, stage: "x", still, camera: { start: "", end: "", why: "" }, happens: "", layers: [], units: [], time: { light: "evening", hour: "", sure: "assumed" }, effects: [], words: [], sources: [] });
     const brief = { format: 1, script: "s", episode: "ep", version: 2, fidelity: "animatic", scene: "sc", changes: [], approved: null, header: {}, beats: [card("eins", beatHash(beats[0]!), 2.5), card("zwei", "000000000000", 9)] };
     writeFileSync(join(root, "content", "briefs", "s.json"), JSON.stringify(brief));

@@ -8,7 +8,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { chromePath } from "../src/map/stills.ts";
-import { blockGround, distance, type Footing, footing, heights } from "../src/scene/block-ground.ts";
+import type { Projection } from "../src/geo/projection.ts";
+import { borderBlocks, citiesOf, landUnder, MAP, realmsOf } from "../src/scene/block-map.ts";
+import { blockGround, distance, type Footing, footing, heights, held, TILT } from "../src/scene/block-ground.ts";
 import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
@@ -85,10 +87,75 @@ test("Block plan: elephants swim in the river and not on a raft; a swimming hors
   assert.ok(way.some((p) => p[0] < 60) && way.some((p) => p[0] > 540));
 });
 
+test("Block plan: a ship carries its side's stripe and leaves a wake; the wide stage round a crossing is drawn", () => {
+  const s = scene(group("s", "ship", "rome", stand(1000, 0)));
+  const p = planAt(s, plain, 1);
+  assert.deepEqual(p.props.map((q) => q.kind), ["ship"]);
+  assert.ok(p.blocks.length > 0 && p.blocks.every((b) => b.side === "rome" && Math.hypot(b.x - 1000, b.y) < p.props[0]!.s / 2));
+  assert.equal(p.flat.wakes.length, 1);
+  assert.equal(notInBlocks(file([group("s", "ship", "rome", stand(0, 0))]), 80), null);
+});
+
+test("Block map: realms as distances to their edge, allies told apart, the sea left out; a spotlight's land", () => {
+  const { r, g } = inventedMap();
+  const at = (x: number, y: number) => 4 * (Math.floor((g.north - y) / 2000) * r.w + Math.floor((x - g.west) / 2000));
+  assert.ok(Math.abs(r.field[at(-60000, 0)]! - 20) < 3, "20 km inside Carthage's ground");
+  assert.ok(r.field[at(-10000, 0)]! < -25 && r.field[at(60000, 0) + 1]! > 0);
+  assert.deepEqual([r.field[at(60000, 0) + 2], r.field[at(-60000, 0) + 2]], [1, 0]);
+  assert.ok(r.field[at(-60000, -95000)]! < 0, "the sea belongs to nobody");
+  const lit = landUnder(g, r, ["carthage"]);
+  assert.deepEqual([lit[at(-60000, 0) / 4], lit[at(60000, 0) / 4], lit[at(-60000, -95000) / 4]], [1, 0, 0]);
+});
+
+test("Block map: a firm border is a closed row at every zoom, a reading has gaps; no block slides along the ground", () => {
+  const { r, g } = inventedMap();
+  const row = (mpu: number, side: string) => borderBlocks(r, footing(g), { x: 0, y: 0, mpu }, (s) => s).filter((b) => b.side === side).sort((a, b) => a.y - b.y);
+  for (const mpu of [150, 170, 190, 215, 240]) {
+    const gaps = (side: string) => ((L) => L.slice(1).map((b, i) => b.y - b.L / 2 - (L[i]!.y + L[i]!.L / 2)))(row(mpu, side));
+    const s = mpu * 1280 * MAP.border_block;
+    assert.ok(Math.max(...gaps("carthage")) < 0.2 * s, `closed at ${mpu}: ${Math.max(...gaps("carthage"))} of ${s}`);
+    assert.ok(Math.max(...gaps("rome")) > 0.3 * s, `gaps at ${mpu}`);
+  }
+  const near = new Set(row(150, "carthage").map((b) => Math.round(b.y)));
+  assert.ok(row(240, "carthage").filter((b) => Math.abs(b.y) < 70000).every((b) => near.has(Math.round(b.y))));
+});
+
+test("Block map: the army on the march is a column of three files, larger than the unit at rest", () => {
+  const m = scene(group("h", "counter.column", "carthage", [{ at: "eins", points: [[-100000, 0]], alpha: 1 }, { at: "eins", seconds: 9, points: [[100000, 0]] }]));
+  const on: Footing = { ...plain, map: true };
+  const [rest, march] = [0, 6].map((t) => planAt(m, on, t, { x: 0, y: 0, mpu: 800 }));
+  const across = new Set(march!.blocks.map((b) => Math.round(b.y / 9000)));
+  assert.equal(across.size, 3);
+  assert.ok(march!.blocks[0]!.L > 1.5 * rest!.blocks[0]!.L);
+});
+
+test("Block map: cities keep their share of the picture and carry their side's colour by year", () => {
+  const { g } = inventedMap();
+  const places = [{ id: "saguntum", label: "Sagunt", x: 0, y: 0 }, { id: "rome", label: "Rom", x: 50000, y: 0 }, { id: "cannae", label: "Cannae", x: 0, y: 0 }];
+  const [rome, saguntum, ...more] = citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1000 }, 218);
+  assert.equal(more.length, 0);
+  assert.equal(rome!.wide, 1280000 * 0.034);
+  assert.deepEqual([rome!.side, saguntum!.side, citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1 }, 220)[1]!.side], ["rome", "carthage", "saguntum"]);
+});
+
+test("Block camera: the stage's edge stays out of the picture; a view inside it is left alone", () => {
+  const g = { west: -5000, north: 4000, w: 1000, h: 800, cell: 10 };
+  const v = { x: 100, y: -200, mpu: 2 };
+  const same = held(g, v, 1280, 720);
+  assert.ok(same.x === v.x && same.y === v.y && Math.abs(same.mpu - v.mpu) < 1e-3);
+  const whole = held(g, { ...v, mpu: 50 }, 1280, 720);
+  assert.ok(whole.mpu * 1280 < 10000 && (whole.mpu * 720) / Math.sin(TILT) < 8000);
+  const low = held(g, { ...v, y: -3900 }, 1280, 720);
+  assert.ok(low.y - 720 / Math.sin(TILT) > -4000 && low.y < -3000);
+});
+
 test("Block plan: a scene blocks cannot draw yet is named, with what is missing", () => {
-  const f = file([group("s", "ship", "rome", stand(0, 0))]);
-  assert.match(notInBlocks(f, 20)!, /^blocks draw no ship yet/);
-  assert.match(notInBlocks({ ...f, groups: [] }, 500)!, /campaign map/);
+  const f = file([group("s", "counter.hero", "carthage", stand(0, 0))]);
+  assert.match(notInBlocks(f, 20)!, /^blocks draw no counter.hero yet/);
+  const realms = { ...f, groups: [], realms: [{ at: "eins", year: 218 }] };
+  assert.match(notInBlocks(realms, 20)!, /^blocks draw no realms yet/);
+  assert.equal(notInBlocks(realms, 500), null);
+  assert.match(notInBlocks({ ...realms, grows: [{ area: "x", at: "eins" }] }, 500)!, /^blocks draw no grows yet/);
   assert.equal(notInBlocks({ ...f, groups: [] }, 20), null);
 });
 
@@ -134,6 +201,24 @@ function hasChrome(): boolean {
     return false;
   }
 }
+/** 400 by 240 km in cells of 500 m, land but for a strip of sea in the south: Carthage's land in the west behind a firm
+ * border, an ally of Rome in the east behind one that is a reading. */
+function inventedMap() {
+  const [w, h, cell] = [800, 480, 500];
+  const stage: Stage = { box: { west: -200000, east: 200000, south: -120000, north: 120000, cell }, width: w, height: h, relief: { flat: 160, top: 4900 }, saddle: null };
+  const relief = new Uint8Array(w * h * 4);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) relief.set([160, 40, j > 400 ? 4 : 0, 255], 4 * (j * w + i));
+  const g = blockGround(stage, relief, { km2Min: 8000, lines: [{ points: [[0, 100000], [0, -80000]], km2: [9000, 90000] }] } as Rivers);
+  const projection = { kind: "transverse mercator, WGS 84", lon0: 0, lat0: 0, k0: 1, why: "test" } as unknown as Projection;
+  const deg = (km: number) => km / 111.3;
+  const line = (id: string, x: number) => ({ id, follows: "line" as const, points: [[deg(x), deg(-110)], [deg(x), deg(110)]] as [number, number][], why: "test" });
+  const area = (id: string, side: string, kind: "ruled" | "allied", edge: "firm" | "approximate", out: number) => ({ id, side, kind, from: "264", facts: [], why: "test", outline: [{ line: id, edge }, { sea: [[deg(out), deg(110)], [deg(out), deg(-110)]] as [number, number][] }] });
+  const r = realmsOf(g, projection, {
+    borders: { lines: [line("west", -40), line("east", 40)] },
+    file: { campaign: "test", sides: { carthage: "carthage", rome: "rome" }, areas: [area("west", "carthage", "ruled", "firm", -190), area("east", "rome", "allied", "approximate", 190)] },
+  }, 218);
+  return { g, r };
+}
 /** A project folder with the real code, the invented stage and a scene on it. */
 function project(): string {
   const dir = mkdtempSync(join(tmpdir(), "studio-blocks-"));
@@ -149,29 +234,29 @@ function project(): string {
   writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
   const f = file([group("a", "counter.foot", "carthage", stand(0, 0)), group("b", "boat", "carthage", stand(1000, 200))]);
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(f));
-  writeFileSync(join(dir, "content", "scenes", "schiff.json"), JSON.stringify({ ...f, groups: [group("s", "ship", "rome", stand(1000, 0))] }));
+  writeFileSync(join(dir, "content", "scenes", "portraet.json"), JSON.stringify({ ...f, groups: [group("s", "counter.hero", "carthage", stand(1000, 0))] }));
   return dir;
 }
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const still = (out: string, times: number[], name = "s") => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), { look: "blocks" });
-  const [one, two, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("no", [1], "schiff").then(() => "", (e: Error) => e.message)]);
+  const [one, two, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("no", [1], "portraet").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
-  assert.match(no, /blocks draw no ship yet/);
+  assert.match(no, /blocks draw no counter.hero yet/);
 });
 
-test("Editor in Chrome: a scene opens in blocks; one with a ship opens in the old look and says why", { skip: !hasChrome() && "Chrome not found" }, async () => {
+test("Editor in Chrome: a scene opens in blocks; one with a portrait opens in the old look and says why", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const [p, q] = await Promise.all([drive(`${url}?look=blocks&scene=s`, { made, servers }), drive(`${url}?look=blocks&scene=schiff`, { made, servers })]);
+  const [p, q] = await Promise.all([drive(`${url}?look=blocks&scene=s`, { made, servers }), drive(`${url}?look=blocks&scene=portraet`, { made, servers })]);
   const says = (page: typeof p) => page.value<string>(`document.querySelector('[data-subject="look"]')?.innerText ?? ""`);
   assert.doesNotMatch(await says(p), /noch im alten Look/);
-  assert.match(await says(q), /noch im alten Look gezeichnet: Blöcke zeichnen noch nicht: ship/);
+  assert.match(await says(q), /noch im alten Look gezeichnet: Blöcke zeichnen noch nicht: counter.hero/);
   // A click on a unit selects it, where the blocks stand on their raised ground; dragging it moves it under the pointer.
   const where = () => p.value<{ x: number; y: number }>(`(async () => { const { blockView } = await import("/web/block-view.ts"); const { momentOf } = await import("/scene/model.ts"); const v = await blockView("/stages/test"); const c = document.querySelector("#stage canvas"); const r = c.getBoundingClientRect(); v.aim(studio.view(), c.width, c.height); const k = momentOf(studio.scene(), studio.time()).marks.find((m) => m.group === "a"); const [x, y] = v.px([k.x, k.y]); return { x: r.x + x * r.width / c.width, y: r.y + y * r.height / c.height }; })()`);
   const at = await where();

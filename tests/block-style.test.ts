@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
 import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
@@ -25,6 +25,13 @@ test("one empire, one colour: the block style takes the theme's", () => {
 test("every kind of troops in data/block-style.json is a planned piece", () => {
   const ids = BLOCK_ELEMENTS.map((b) => b.id);
   for (const id of Object.keys(style.pieces).filter((k) => k !== "about")) assert.ok(ids.includes(id), id);
+});
+
+test("every main character has a side and both portraits", () => {
+  for (const [who, p] of Object.entries<{ side: string }>(style.portraits.people)) {
+    assert.ok(style.sides[p.side], `${who}: no side ${p.side}`);
+    for (const view of ["near", "far"]) assert.ok(existsSync(join(ROOT, "data", "portraits", `${who}-${view}.jpg`)), `${who}-${view}.jpg is missing: python3 scratch/blocks/portrait.py ${who}`);
+  }
 });
 
 test("the drawing code of the block style copies no side's colour", () => {

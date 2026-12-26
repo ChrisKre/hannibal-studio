@@ -1,6 +1,6 @@
 # Style guide
 
-How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The editor draws the Rhône crossing in it ([block-drawing](block-drawing.md)); the campaign map, stills by default and films still come in the painted look, which has a [page of its own](painted-look.md) and is not a model for anything new.
+How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The studio draws every scene in it ([block-drawing](block-drawing.md)). The painted look before it has a [page of its own](painted-look.md) until its code is deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) and is not a model for anything new.
 
 Each row says where it stands:
 
@@ -62,7 +62,7 @@ Size, spacing, mark and movement tell the kinds of troops apart. The planned pie
 | Gauls | 5 × 5, uneven | As foot, heights vary | Crossed diagonals | Less in step (a drawing choice, not a fact) |
 | Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
 | One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
-| Main character | 1 portrait square, about three blocks wide | | The face, in a gold frame | With his guard |
+| Main character | 1 portrait square, about three blocks wide | | The face from the character sheet, before the side's colour, in a gold frame; on the campaign map closer and lighter, so that it reads at 20 pixels (`data/portraits/`) | With his guard |
 
 Sizes count only against each other: proposals, kept in `data/block-style.json`. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
 

@@ -1,8 +1,8 @@
 /**
  * `npm run scene -- stills SCENE [T…]`       stills at those seconds (or three in every beat) into renders/scenes/SCENE
- *      `--look blocks`                       in the block style (docs/style.md); the film still draws the painted look
- *      `--look fresco`                       in the old fresco look instead of the painted one (docs/style.md)
- *      `--light day|evening|golden`          a rung of the light ladder other than the theme's own
+ *                                            in the block style (docs/style.md), as the film draws them
+ *      `--look painted|fresco`               in one of the two old looks (they go with #458)
+ *      `--light day|evening|golden`          one rung of the light ladder all through, whatever the time track says
  *      `--layer woods`                       one painted layer alone, without the signs
  *      `--counters wood-worn|wood-clean`     the counter style, where the theme's own is not wanted
  *      `--signs`                             a sheet of every sign over the frame
@@ -46,11 +46,8 @@ function swallowed(args: string[], env: Record<string, string | undefined>): str
   return out;
 }
 
-/** The look the film is made in (owner, 7 Dec 2026): what a scene's stills and the preview draw unless told `--look fresco`. */
-export const FILM_LOOK = "painted";
-
-/** The look the editor opens in (owner, 26 Dec 2026): blocks, and painted for a scene blocks cannot draw yet. */
-export const EDITOR_LOOK = "blocks";
+/** The look the film is made in (owner, 26 Dec 2026): what films, stills and the editor draw unless told otherwise. */
+export const FILM_LOOK = "blocks";
 
 /** The options of a command line. `unlessSaid` is the look when no `--look` is given; without it that is fresco. */
 export function lookArgs(given: string[], env: Record<string, string | undefined> = process.env, unlessSaid?: string): { look: LookArgs; rest: string[] } {
@@ -71,11 +68,11 @@ export function lookArgs(given: string[], env: Record<string, string | undefined
   if (look.look === "fresco") delete look.look;
   if (look.look === "blocks") {
     // An option of the painted look asks for it, where nobody said blocks.
-    const other = (["light", "layer", "counters", "signs"] as const).find((k) => look[k]);
+    const other = (["layer", "counters", "signs"] as const).find((k) => look[k]);
     if (other && args.includes("--look")) throw new Error(`--${other} goes with --look painted`);
     if (other) look.look = "painted";
   }
-  if (look.light && !look.look) throw new Error("fresco has one light; --light goes with --look painted");
+  if (look.light && !look.look) throw new Error("fresco has one light; --light goes with --look blocks or --look painted");
   if ((look.counters || look.signs) && !look.look) throw new Error("wood counters and the sign sheet belong to the painted look; --counters and --signs go with --look painted");
   if (look.layer && !look.look) throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
   return { look, rest };
@@ -168,7 +165,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--look blocks | --look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--size WxH] [--look painted|fresco] [--layer LAYER | --counters wood-worn|wood-clean | --signs]");
   return 1;
 }
 
