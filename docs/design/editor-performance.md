@@ -2,7 +2,19 @@
 
 **Status: open.** Workshop 1 of the owner's five workshops of December 2026. Nothing here is decided. It becomes a rule only when the owner says so and it is written into [decisions.md](../decisions.md). Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](https://github.com/ChrisKre/hannibal-studio/pull/404) (Workshop 2). How the map could get depth: [map-depth](map-depth.md), discussion [#407](https://github.com/ChrisKre/hannibal-studio/issues/407) (Workshop 4).
 
-**What is not measured yet: the owner's PC.** Every number below comes from a cloud computer with 4 cores and **no graphics card**. That is how films are drawn, so the numbers say much about the film. They say little about how the editor feels on a PC with an RTX 3080. The tool for it is ready (`node scratch/editor-perf/all.ts`), and [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) stays open until it has run there.
+**What is not measured: the owner's PC.** It never ran there, and the trial of the new look measures there instead. Every number below comes from a cloud computer with 4 cores and **no graphics card**. That is how films are drawn, so the numbers say much about the film. They say little about how the editor feels on a PC with an RTX 3080. The tool for it is ready (`node scratch/editor-perf/all.ts`), and [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) stays open until it has run there.
+
+## Update, 26 December 2026: the look changed, and with it the recommendation
+
+The owner set a new look: dark 3D ground from high above, troops as units of blocks ([PR 445](https://github.com/ChrisKre/hannibal-studio/pull/445)). Canvas 2D cannot draw it. So:
+
+- **One WebGL renderer for editor and film (option E) comes first**, as the trial [#438](https://github.com/ChrisKre/hannibal-studio/issues/438). The owner started it on 26 December, on the close Rhône crossing. The thread "Explore a map with more depth" builds it and measures it on the owner's PC.
+- **Worth repairing now**, because it stays true under any look or is one line: [#426](https://github.com/ChrisKre/hannibal-studio/issues/426), [#427](https://github.com/ChrisKre/hannibal-studio/issues/427), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429).
+- **On hold until the trial is judged**, because it only speeds up the drawing that is to be replaced: [#430](https://github.com/ChrisKre/hannibal-studio/issues/430), [#431](https://github.com/ChrisKre/hannibal-studio/issues/431), [#432](https://github.com/ChrisKre/hannibal-studio/issues/432), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435), [#436](https://github.com/ChrisKre/hannibal-studio/issues/436). [#434](https://github.com/ChrisKre/hannibal-studio/issues/434) keeps its idea (one plan for editor and film), but not two drawings.
+- **The film's rule is open again.** "Rendered with the graphics card off" is decided; whether the new look is fast enough that way is what the trial measures.
+- **What stays:** the measurements, the causes of the freezes, and no Rust.
+
+The rest of the page is as written on 25 December, for the painted look.
 
 ## The problem
 
@@ -178,10 +190,10 @@ Already there, and touched by this:
 
 ## Questions for the owner
 
-1. **May the repairs start** (#426 to #431, then #432 and #433)? Recommended: yes, #426 first. It blocks nothing else and needs none of the answers below. #426 changes the hash of every film by a few colour values nobody sees.
-2. **Do you accept the draft decision**, a fast editor picture that is near the film's but not equal? Recommended: yes, after the PC is measured. It blocks #434 and #435.
-3. **Is the picture budget right for you?** Look at the two pairs above. If you see a difference that bothers you, say where, and the budget gets narrower. It blocks the test in #434.
-4. **Should the film move to the same renderer one day** (E)? Recommended: try it first (#438), decide when look A or B of #407 and the formations of #442 are chosen.
+1. **May the four repairs start** ([#426](https://github.com/ChrisKre/hannibal-studio/issues/426) to [#429](https://github.com/ChrisKre/hannibal-studio/issues/429))? Recommended: yes. #426 changes the hash of every film by a few colour values nobody sees.
+2. **Should editor and film share one renderer?** Recommended: yes, if the trial [#438](https://github.com/ChrisKre/hannibal-studio/issues/438) is fast enough and gives the same bytes twice. To be asked with the trial's numbers. It would replace the draft decision above, which was written for two drawings.
+
+The two questions about a picture budget and a near-equal editor picture fall away if there is one renderer.
 
 ## How to repeat the measurements
 
