@@ -1,6 +1,6 @@
 # Design topic: history told like a point-and-click adventure
 
-**Status: open.** Scene and Script lanes, December 2026. Nothing here is decided or built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
+**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **Except for the test minute, the pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
 
 ## The owner's idea
 
@@ -71,14 +71,29 @@ Not legal advice; researched on 25 December 2026.
 
 **Recommendation: 3.** A channel about battles and strategy needs its map. The adventure layer should appear at two to four moments an episode, a puzzle, a council or a pack list, not run through all twenty minutes, or the joke wears out. That number is a judgement, not a measurement. The narrator is dry, the figures never say invented words, and the source stands in the picture.
 
-**Test before any rebuild:** one minute of the Rhône half in option 3 with the studio's voice, beside the same minute in today's look, shown to a few people who do not know the project.
+**Test before any rebuild** (made, see below; the viewers are missing): one minute of the Rhône half in option 3 with the studio's voice, beside the same minute in today's look, shown to a few people who do not know the project.
+
+## The test minute
+
+**Version 2, 26 December** (81 seconds, project files `adventure-style/rhone-test-minute-2.mp4`, throw-away code in `code/minute2/`): the Rhône crossing in the look the owner asked for. The map uses the blocks and the portrait square he picked that morning, on the dark 3D ground of the map thread. The two moments use its dark river scene and drawn face. The narrator is serious, with no jokes.
+
+![The crossing, the choice, the elephants and the raft in the dark look](adventure-style/test-minute-2.jpg)
+
+- **Two moments, 14 and 31 seconds**: the choice (attack, stay, send Hanno upstream; Polybius 3.42) and the elephants (3.46). The camera goes into Hannibal's portrait square and comes out in his close-up, with the same face. For the last 12 seconds the tablet disappears, so that the picture carries the drowning riders.
+- **Voice and tablet say different things.** The narrator tells what happened, the tablet shows what is tried.
+- **No block falls.** The sources used here give no losses for the crossing, so blocks push, break apart and run.
+- **Assumed or invented:** the ground and the river (a stand-in, not the Rhône), all places, the number and order of the units, trees, tents, armour, faces, the evening light; blue for the Gauls is the counters' colour; the third choice stands beside the first two only in our telling: Polybius says Hannibal judged he could neither force the crossing nor stay, and then sent Hanno. That females have no tusks here is a drawing choice.
+- **Shortened:** both rafts were pairs lashed together, and the elephants crossed in several trips. The film shows one of each.
+- **Not checked:** the narration was not given to the fact-checker, and nobody has listened to the voice, music and sounds yet.
+
+Version 1, 25 December, showed the same passage in the bright cartoon style with a dry narrator (`rhone-test-minute.mp4`). The owner turned that style down.
 
 ## Questions for the owner
 
 Numbers continue the list in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).
 
-39. **Which option?** Recommended: 3.
-40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December.
+39. **Which option?** Answered 25 December: option 3, but not in the cartoon look.
+40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December. His later wish for a serious, dark look speaks for less humour; he has not said whether the narrator changes too.
 41. **May figures speak invented lines if they are marked as a joke?** Recommended: no.
 42. **Is the source shown in the picture at such moments?** Recommended: yes.
 43. **Portraits: drawn by code, or by a person?** Recommended: code for the test, then decide.
@@ -89,4 +104,4 @@ Not filed, because each option needs different ones. For option 3: the test minu
 
 ## Not done
 
-No voice, no test with viewers, no 4K film, no test on the owner's PC. The music was measured for loudness, not judged by ear. No existing channel in this style was found in two searches, which does not prove there is none. In the sample these are invented: faces, clothes, colours, weather, evening light, tents, trees, numbers of men and boats, the exact spots, and the route, which is only roughly drawn; the river is today's. The sample's facts are compared or read in the passages, not signed by the owner.
+No test with viewers, no 4K film, no test on the owner's PC. The music was measured for loudness, not judged by ear. No existing channel in this style was found in two searches, which does not prove there is none. In the sample these are invented: faces, clothes, colours, weather, evening light, tents, trees, numbers of men and boats, the exact spots, and the route, which is only roughly drawn; the river is today's. The sample's facts are compared or read in the passages, not signed by the owner.

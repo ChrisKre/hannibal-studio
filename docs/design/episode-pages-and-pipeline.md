@@ -85,8 +85,8 @@ One more page lists every episode in order: number, title, span on the timeline,
 | Stage and extent | Which map (campaign map, the Alps stage, Cannae) and the area shown, from wide to close | The events' places |
 | Camera | Start and end framing and why the camera moves (follow, reveal, compare); a move alone is never the beat | The beat's `see` |
 | What happens | The visible event in one sentence: who moves where, what changes | The beat's `see` and its events |
-| Layers | Which of the scene's layers are on: ground, rivers, route, woods, snow, light, plates, counters, standards, words | Look and style guide (#66, #68) |
-| Units and standards | Which armies and groups as counters, their side colours, which standard rank (Hannibal's banner, minor figures), counts as signs, never as numbers of men | Events' people; entities |
+| Layers | Which of the scene's layers are on: ground, rivers, route, woods, snow, light, plates, units, people, words | Look and style guide (#66, #68) |
+| Units and people | Which armies and groups as units of blocks, their kind of troops and side colour; who is a portrait and who a round piece ([block style](../style.md#the-block-style), 26 Dec); counts as signs, never as numbers of men | Events' people; entities |
 | Time and weather | Time of day on the light ladder, night, snow, season, and how sure: stated by a source, reckoned, or only a mood that claims nothing | Events' `when`; facts for weather ([storytelling](../storytelling.md#honest-pictures)) |
 | Effects | From the catalogue only (arrows, melee, falls, fog, ink spread, source cards, …), each naming the facts it shows | [painted-look-and-effects](painted-look-and-effects.md) |
 | Words on screen | Labels, dates, counters, captions, source cards; never what the voice says at that moment | [storytelling](../storytelling.md#voice-and-words-on-screen) |

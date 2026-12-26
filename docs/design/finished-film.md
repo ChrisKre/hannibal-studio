@@ -14,7 +14,7 @@ The way from script to video has 13 steps ([episode-pages-and-pipeline](episode-
 
 | Part | Today | Proposed |
 |---|---|---|
-| Picture | Painted look, rendered from the scene file | Same. The painted look is already graded by design, so there is **no colour step** |
+| Picture | Painted look, rendered from the scene file | Same, in the [block style](../style.md#the-block-style) once it is built (26 Dec). The look is graded by design, so there is **no colour step** |
 | Voice | Not built (#116) | The studio's German text-to-speech (#116, decided 5 Dec), the master clock of the film |
 | Sound effects | None | Cues pinned to beats, from a licensed **sound catalogue**; elements bring their own (oars when boats move, a clash in a fight) |
 | Music | None | A bed per part from a licensed **music catalogue**, chosen by mood, cut at part boundaries, ducked under the voice |
@@ -53,7 +53,7 @@ It fixes what is measured before the owner hears anything. Numbers to start from
 
 ### 6. Intro, end, subtitles and chapters from the files (#327)
 
-The episode's title, question and parts already exist (`content/episodes/`). From them: an intro sting in the painted look, chapter cards (or none, by the owner's pick), German subtitles from the script's sentences timed by the voice, chapter marks for the YouTube description, and an end screen that leaves room for YouTube's end-screen elements and points to the next episode (the series outline knows which).
+The episode's title, question and parts already exist (`content/episodes/`). From them: an intro sting in the film's look (the [block style](../style.md#the-block-style) since 26 Dec; the cards made so far are in the painted look), chapter cards (or none, by the owner's pick), German subtitles from the script's sentences timed by the voice, chapter marks for the YouTube description, and an end screen that leaves room for YouTube's end-screen elements and points to the next episode (the series outline knows which).
 
 ### 7. One command for the release master, with a release check (#327)
 

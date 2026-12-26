@@ -2,6 +2,8 @@
 
 **Status: open.** Tracked by the discussion issue [#243](https://github.com/ChrisKre/hannibal-studio/issues/243). The owner agreed to the approach (8 December 2026: no fixed structure, a shared toolkit, map moments marked in the script). The tools and the four questions at the end are **not decided**: each recommendation is marked as such and stands only until the owner decides in [#244](https://github.com/ChrisKre/hannibal-studio/issues/244). Agents add findings here; they do not build on the open parts or decide them.
 
+**Since 26 December 2026** troops and people follow the [block style](../style.md#the-block-style) (decided, not built), so three tools below change shape: the **hero banner** becomes the portrait square, the **strength squares** must not be mistaken for a unit's blocks, which are never a number, and the **clash** is two units that meet and push, not two banners whose poles cross. Not redesigned yet.
+
 It folds in [#222](https://github.com/ChrisKre/hannibal-studio/issues/222) (the style sheet for storytelling tools and arrows) and builds on the Gilded campaign map ([campaign-map-gilded](campaign-map-gilded.md)) and realm growth and spotlight (#213, #214). Colours follow the owner's rule of 8 December: one empire, one colour across every element.
 
 ## The rule

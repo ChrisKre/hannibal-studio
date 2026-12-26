@@ -12,14 +12,15 @@ The owner, 25 December: counters must grow and shrink with the camera; Hannibal 
 
 How the ground, mountains, trees and roads look belongs to Workshop 4 ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)). Standing rule for everything below: one empire has one colour across all elements.
 
-## New direction from the owner: small formations
+## Decided since: the block style
 
-On the evening of 25 December, after this page was written, the owner said on the new map looks ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) that he prefers small formations of figures, embedded in the terrain, to wood counters, and asked to explore that further. It is an exploration and not a decision; the findings are in [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). What it does to this page:
+On 26 December 2026 the owner set the [block style](../style.md#the-block-style) ([decisions](../decisions.md)), decided and not built. What it does to this page:
 
-- **Zoom (question 1)** may be answered by the element itself: figures close up, a block under a pennant in the middle, the pennant alone on wide maps. The question rests until he has judged the formations. The measurement stays valid for either: today nothing on the map grows for most of the zoom.
-- **Persons (question 2)**: the standard should share its shape with the formations' pennant.
-- **Camps (question 4)** and boats need the same light and shadow as the formations.
-- **Not touched**: the bugs, who gets a standard, colours of further peoples, towns, routes, weather.
+- **Zoom (question 1): still open, with another shape.** Wide maps show one closed, small unit and near views the kinds of troops. How much a unit grows in between is not decided. The measurement below stays valid.
+- **Persons (question 2): answered.** A main character is a portrait square, any other person a round piece. The designs below are not used.
+- **Who gets a standard (question 3): open as "who gets a portrait".** Whether standards stay at all is open; the recommendation is to drop them.
+- **Camps (question 4) and boats** need the one sun, real shadows and ink edges, so the camp designs below have to be drawn again.
+- **Colours of further peoples (question 5): not touched**, and as open as before. So are towns, routes, weather and the bugs.
 
 ## 1. Counters and zoom
 
@@ -146,8 +147,8 @@ Order for the work: the pilot needs 1, 2 and 3; Cannae needs 6, 8, 9 and 10; the
 
 ## Questions for the owner
 
-1. **How strongly do counters grow when the camera comes closer?** Gentle, strong (recommended) or true to the ground. Blocks #416. **Rests** while the formations (#442) are explored.
-2. **How does a main person look?** Design 1, 2 (recommended) or 3. The helmet stands until portraits are decided in #143. Blocks #417.
+1. **How strongly do counters grow when the camera comes closer?** Gentle, strong (recommended) or true to the ground. Blocks #416. **Rests** until the block renderer can be measured.
+2. **How does a main person look?** **Answered on 26 December:** a portrait square with his guard; other persons are round pieces.
 3. **Who gets a standard?** Recommended: Hannibal always, beside him only the one opponent or commander the beat is about.
 4. **Which camp?** A for Carthage and the Gauls with B for Rome (recommended), or one design for all. Blocks #418.
 5. **What colours do further peoples get?** Recommended: contingents and allies (Numidians and Iberians in Hannibal's army, Rome's Italian allies) keep their empire's colour and get a sign or name of their own; only powers that act for themselves (Syracuse, Macedon, the Numidian kings) get a colour. Blocks #420.

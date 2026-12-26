@@ -1,12 +1,12 @@
 # Design topic: troops as small formations that live in the map
 
-**Status: open.** Map lane with the Scene lane, December 2026. Nothing here is built. Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). It follows [a map with depth](map-depth.md); the story that would build it is [#303](https://github.com/ChrisKre/hannibal-studio/issues/303).
+**Status: answered on 26 December 2026.** The owner chose units of blocks, not figures of men ([square-formations](square-formations.md)). This page stays as the record of the round before; do not build from it. Map lane with the Scene lane. Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). It follows [a map with depth](map-depth.md); the story that would build it is [#303](https://github.com/ChrisKre/hannibal-studio/issues/303).
 
 ## The owner's direction
 
 25 December, on the new map looks: he likes them but sees a style mismatch with the counters. Of three treatments he prefers the **small formations**. His conditions: they must be embedded in the terrain ("some troops hide behind stones in the mountains, or hide between trees in a forest"), and the fights should be "more sophisticated than the cracks of the counter symbol we have today". He asked to explore further, not to build.
 
-This would replace two decisions in [decisions](../decisions.md): counters as painted wood blocks, and the contact fight in which the loser cracks and fades. Both stand until he decides.
+This would replace two decisions in [decisions](../decisions.md): counters as painted wood blocks, and the contact fight in which the loser cracks and fades. He decided on 26 December: both are replaced, by units of blocks instead of small men ([block style](../style.md#the-block-style)).
 
 ## What was compared first
 

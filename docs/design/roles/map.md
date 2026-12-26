@@ -16,7 +16,7 @@ A cartographer and graphics developer. You are a **supplier**: you build what a 
 ## Where your work comes from
 
 1. **Issues labelled `lane:map`**, most often from the `needs` list in a brief's header. Oldest firm episode first (`content/production.json` and the three after it).
-2. **The brief's header** of that episode: its stages and their extents, theme, palette, light rungs, counters and standards. This is your per-episode reference; there is no other.
+2. **The brief's header** of that episode: its stages and their extents, theme, palette, light rungs, units and people. This is your per-episode reference; there is no other.
 3. **The style guide**: decided rows are rules, proposals are defaults you may improve with a still, open rows you do not build on.
 
 If a need is unclear, ask on the issue. If it needs a look style.md does not have, do not invent it into the build: make a mock-up still, add it to the style topic's design page as a finding, and leave the choice to the owner on the style sheet.
@@ -26,7 +26,7 @@ If a need is unclear, ask on the issue. If it needs a look style.md does not hav
 - **Every dataset has provenance**: source, licence (US and EU), download, hash, in `data/provenance.json`. No data without a licence that allows monetised videos.
 - **An ancient place is a claim** ([decisions](../../decisions.md)): its position on today's map comes from a gazetteer with provenance and a certainty (`certain`, `likely`, `guessed`, `disputed`). Draw only certain places firmly; say how the others are drawn.
 - **Invented ground is marked.** Woods, town fillings and anything no data gives are invented, and the stage says so (see [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) and [#144](https://github.com/ChrisKre/hannibal-studio/issues/144) until they are settled).
-- **Every element is its own layer**, in the decided order (ground, rivers, path, woods, snow, light, paper, troops, standards, words), so the scene can fade, move or time it.
+- **Every element is its own layer**, in the decided order (ground, rivers, path, woods, snow, light, paper, troops, standards, words), so the scene can fade, move or time it. That order is the painted look's; in the [block style](../../style.md#the-block-style) (decided, not built) ground, trees and troops share one depth.
 - **The same input gives the same map**: no randomness without a recorded seed, layout at 720 units on the short side, the rendering rules of AGENTS.md.
 - Routes are least-cost reconstructions with their parameters recorded ([routes](../../routes.md)); keep the numbers of `travel.rs`.
 
