@@ -67,7 +67,7 @@ While an army marches, the picture should tell the viewer what matters now: how 
 - **Everything is text.** Anything on screen can be traced to a line in a file that a person can read.
 - **Same file, same picture.** A scene gives the same frames every time on the same setup.
 - **You say what happens and when; the software creates the movement.**
-- **Painted, not photographic.** The Roman fresco look carries through to trees, buildings and troops.
+- **Drawn, not photographic.** One drawn look carries through ground, trees, buildings and troops: the [block style](style.md#the-block-style) since 26 December 2026.
 - **Every effect means something.** Darkness says that nobody knows, blur says look here. An effect that tells nothing stays out.
 - **Easy to restyle.** Colours, emblems and shapes of troops are settings that anyone can change, not code.
 - **As close to history as the evidence allows.** [evidence.md](evidence.md) explains how the project says how sure it is, and [routes.md](routes.md) how marches are drawn.

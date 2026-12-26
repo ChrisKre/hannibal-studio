@@ -3,7 +3,11 @@
  * evidence per entry. Invented briefs and groups with known answers.
  */
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { test } from "node:test";
+import { blockElementsOf } from "../src/app/pages.ts";
+import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
 import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
 import { elementOf, ELEMENTS, SIDES } from "../src/scene/elements.ts";
 import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
@@ -166,4 +170,17 @@ test("Placement in words: anchors and relations resolve on invented ground; the 
   assert.deepEqual(groundProblems(g, "boat", [[0, 3000], [500, 3000]]), ["point 2 (500, 3000) is on land, but a boat floats"]);
   assert.equal(groundProblems(g, "counter.foot", [[0, 3000]]).length, 1);
   assert.equal(groundProblems(g, "counter.foot", [[0, 3000]], ["cross"]).length, 0);
+});
+
+test("The block style's pieces: each names facts that exist or says why not, has its test pictures, and stays out of the catalogue", () => {
+  const root = join(import.meta.dirname, "..");
+  const ids = new Set(ELEMENTS.map((e) => e.id));
+  assert.equal(new Set(BLOCK_ELEMENTS.map((b) => b.id)).size, BLOCK_ELEMENTS.length);
+  for (const b of BLOCK_ELEMENTS) {
+    assert.ok(!ids.has(b.id) && b.id.startsWith("block."), `${b.id}: planned pieces keep their own names`);
+    assert.ok(b.facts.length || b.without_fact, `${b.id}: facts or a reason`);
+    for (const f of b.facts) assert.ok(existsSync(join(root, "content", "facts", `${f}.json`)), `${b.id}: no fact ${f}`);
+    for (const r of b.replaces) assert.ok(ids.has(r), `${b.id}: replaces unknown ${r}`);
+  }
+  for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, b.views.length, `${b.id}: a test picture is missing`);
 });

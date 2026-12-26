@@ -2,7 +2,7 @@
 
 **Status: open.** Nothing here is decided, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), still open for colours, kinds and edges. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
-How realms are drawn is decided: [campaign-map-gilded](campaign-map-gilded.md) (8 December 2026).
+How realms are drawn is decided: colour that fades inwards from a border of small blocks ([campaign-map-blocks](campaign-map-blocks.md), 26 December 2026, not built). The code still draws the [Gilded look](campaign-map-gilded.md) of 8 December.
 
 ## What the owner asked
 
@@ -31,7 +31,7 @@ The reference shows two colours. The war needs a few more, each a fill style:
 - **Independent or hostile to both**: Gauls of the Po valley (Boii, Insubres), Celtiberians, the Numidian kingdoms (Syphax, Gala and later Masinissa), Macedon. Neutral, or a colour of their own when they matter.
 - **Going over**: a place whose side changes in the scene (Capua 216, Tarentum 212, New Carthage 209). This is where the layer earns its keep.
 
-Colours: Rome red and Carthage Tyrian purple, as the style guide already has for the counters (the reference uses green; ours is decided).
+Colours: Rome red and Carthage dark green on every element (decided 8 Dec 2026; this line said Tyrian purple before).
 
 ## Time
 

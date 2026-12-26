@@ -7,7 +7,7 @@
 | | | Whose |
 |---|---|---|
 | Promise | Entertaining and true: every sentence can be traced to a source, or is openly marked as a guess | Owner ([vision](vision.md)) |
-| Language and form | German narration over animated painted campaign maps; scripts are written in German (7 Dec) | Owner |
+| Language and form | German narration over animated campaign maps in the [block style](style.md#the-block-style) (26 Dec; painted before); scripts are written in German (7 Dec) | Owner |
 | Focus | **Battles and strategy**: why a commander chose a route, a ground, a moment, and what it cost | Owner (7 Dec); the second half of the line is a proposal |
 | Length | About 20 minutes an episode; later 20 to 40, once his review time per minute is measured | Owner (7 Dec) |
 | Series | The whole war in about 30 episodes, from Hannibal's oath to his death, with threads and callbacks between episodes | Owner (7 Dec) |

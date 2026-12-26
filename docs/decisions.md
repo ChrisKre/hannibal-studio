@@ -13,7 +13,15 @@ Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of mov
 | **Block means troops, a round piece means one person, a portrait square means a main character.** Hannibal is a portrait with eight small guards, four on wide maps. The guard is a guess and is marked as one | One rule the viewer learns once |
 | **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
 | **Saguntum is violet, `#5d3f74`** (owner's pick on a card, 26 Dec, over orange and stone white, on the pictures in [sieges-and-cities](design/sieges-and-cities.md)) | It stays clear on stone walls, in fire and against Carthage's green |
+| **The siege of Saguntum looks as drawn on 26 Dec:** a walled city on its real hill with units on the walls, a wall that breaks open, and six pieces: ram, siege tower, stone thrower, bolt thrower, wooden screen, burning javelin ([sieges-and-cities](design/sieges-and-cities.md)). Facts for walls and engines come before a real scene | "Yes I like the updates for Saguntum" (owner, 26 Dec) |
 | **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
+
+## 25 December 2026: a map from above with adventure moments, in a dark anime look
+
+| Decision | Why |
+|---|---|
+| **The films go towards a map seen from above, with adventure moments** (owner's pick on a card, 25 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [design](design/adventure-style.md)): battles stay on the map, with formations and heroes; puzzles, councils and faces come in at two to four moments an episode. Not picked: everything in pixels, everything from the side, no adventure moments | His idea of 25 December, held against what he had already chosen: a channel about battles and strategy, formations instead of counters, a camera high above |
+| **The look is serious, dark and fierce, in an anime style with a 3D feel, not a cute cartoon** (owner, 25 Dec, later the same evening, thread "Explore a map with more depth", after he turned down the shared cartoon style). He prefers the earlier 3D terrain, wants troops that match it instead of flat ones, and more serious faces; he named "Attack on Titan" as an example of the mood. On 26 December he set the style: dark 3D ground, units of blocks, a portrait square for Hannibal; see the section above. The code draws the painted look until the new renderer exists | The flat troops did not match the 3D terrain, and the cartoon faces were not serious enough |
 
 ## 25 December 2026: the map is seen from high above
 
