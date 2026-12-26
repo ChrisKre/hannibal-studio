@@ -7,6 +7,7 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | Decision | Why |
 |---|---|
 | **The script of episode 4's Rhône half is refined now; its scenes, voice and music are redone only once blocks can be drawn** (owner, 26 Dec, thread "Refine the Rhône script": "yes please until the blocks are redrawn", [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). It replaces the one pass over both, decided on 22 December. Until the scenes are redone, episode 4 keeps pointing at the old script | The script does not depend on the look; the scenes would be made twice |
+
 ## 26 December 2026: the campaign map in blocks
 
 Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). Decided, not built ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
