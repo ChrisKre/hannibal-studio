@@ -1,33 +1,118 @@
-# Design topic: a faster editor
+# Design topic: a fast editor for the block style
 
-**Status: open.** Workshop 1 of the owner's five workshops of December 2026. Nothing here is decided. It becomes a rule only when the owner says so and it is written into [decisions.md](../decisions.md). Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](https://github.com/ChrisKre/hannibal-studio/pull/404) (Workshop 2). How the map could get depth: [map-depth](map-depth.md), discussion [#407](https://github.com/ChrisKre/hannibal-studio/issues/407) (Workshop 4).
+**Status: open.** Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. **Decided** is the look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). **Not decided** is how it is drawn; that is this page. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
 
-**What is not measured: the owner's PC.** It never ran there, and the trial of the new look measures there instead. Every number below comes from a cloud computer with 4 cores and **no graphics card**. That is how films are drawn, so the numbers say much about the film. They say little about how the editor feels on a PC with an RTX 3080. The tool for it is ready (`node scratch/editor-perf/all.ts`), and [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) stays open until it has run there.
-
-## Update, 26 December 2026: the look changed, and with it the recommendation
-
-The owner set a new look: dark 3D ground from high above, troops as units of blocks ([PR 445](https://github.com/ChrisKre/hannibal-studio/pull/445)). Canvas 2D cannot draw it. So:
-
-- **One WebGL renderer for editor and film (option E) comes first**, as the trial [#438](https://github.com/ChrisKre/hannibal-studio/issues/438). The owner started it on 26 December, on the close Rhône crossing. The thread "Explore a map with more depth" builds it and measures it on the owner's PC.
-- **Worth repairing now**, because it stays true under any look or is one line: [#426](https://github.com/ChrisKre/hannibal-studio/issues/426), [#427](https://github.com/ChrisKre/hannibal-studio/issues/427), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429).
-- **On hold until the trial is judged**, because it only speeds up the drawing that is to be replaced: [#430](https://github.com/ChrisKre/hannibal-studio/issues/430), [#431](https://github.com/ChrisKre/hannibal-studio/issues/431), [#432](https://github.com/ChrisKre/hannibal-studio/issues/432), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435), [#436](https://github.com/ChrisKre/hannibal-studio/issues/436). [#434](https://github.com/ChrisKre/hannibal-studio/issues/434) keeps its idea (one plan for editor and film), but not two drawings.
-- **The film's rule is open again.** "Rendered with the graphics card off" is decided; whether the new look is fast enough that way is what the trial measures.
-- **What stays:** the measurements, the causes of the freezes, and no Rust.
-
-The rest of the page is as written on 25 December, for the painted look.
-
-## The problem
-
-The owner finds the editor too slow to work with and sees it freeze and glitch. [PR 374](https://github.com/ChrisKre/hannibal-studio/pull/374) made opening and editing fast. Moving the map, scrubbing and playing are the rest. On the owner's screen (144 Hz) a frame may take 6.9 ms; at 60 frames a second it may take 16.7 ms.
+**The one thing missing: numbers from the owner's PC.** The page [Block style trial](https://claude.ai/artifact/NBR2vQjkKMiFdEC9EbzGsD) measures them in one to two minutes when it is opened there.
 
 ## The answer in short
 
-1. **One blur is to blame for most of a crowded frame.** Every boat, horse and elephant blurs the whole picture for its small shadow. Clipped to its own box, a frame takes 260 ms instead of 820 ms, and the picture is the same but for 63 of 8.3 million colour values. The film gains as much as the editor: at 3840 × 2160 the same moment goes from 3.8 to 1.05 s ([#426](https://github.com/ChrisKre/hannibal-studio/issues/426)).
-2. **For three quarters of the wide Rhône scene the map stands still**, and yet it is drawn anew for each frame. A kept picture takes 2 ms ([#432](https://github.com/ChrisKre/hannibal-studio/issues/432)).
-3. **For moving, zooming and changing light: WebGL2 for the ground, Canvas 2D on top for marks and words.** The prototype looks like today's picture, and costs the page 0.3 to 0.5 ms a frame ([#435](https://github.com/ChrisKre/hannibal-studio/issues/435)).
-4. **No Rust.** A frame's time is spent in the browser's own drawing, which Rust does not touch.
+1. **One renderer for editor, stills and film**, WebGL2 with three.js. The trial drew a real scene file with it, unchanged ([block-renderer-trial](block-renderer-trial.md)).
+2. **The editor stays.** Its page, operations, journal, undo, lock and checks do not care how the picture is made. What changes is the picture, and what a unit offers.
+3. **A unit is one thing.** The owner turns it, widens it and picks what it does. The blocks follow by a formula.
+4. **The film is the harder part.** Without a graphics card, 20 minutes at 4K would take about two days with one browser in the cloud. Three things can cut that: the PC's many cores, drawing the ground once while the camera stands still, and the graphics card.
+5. **No Rust.**
 
-## Where a frame's time goes
+## Will it work on the owner's PC?
+
+Probably yes for the editor. The PC has a Ryzen 9 5900X, 32 GB and an RTX 3080, and the scene is small for such a card. **That is a guess until the trial page has run there.**
+
+| To pass | Limit | Known so far |
+|---|---|---|
+| Moving, zooming, dragging, playing at 2560 × 1440 | 95 % of frames within 16.7 ms | Not measured with a card. Without one 0.6 to 0.9 s a picture at 640 × 360, so the editor needs the card |
+| Playing with 60 more units (1,500 blocks) | the same | Not measured |
+| A film of 20 minutes at 4K | one night, 10 hours: 1 s a picture | Cloud without a card: 5.2 s with one browser. The PC has three times the cores |
+| The same second gives the same bytes twice | always | Yes, without a card, on one machine. With a card: not measured |
+
+If the editor misses its limit there is room: fewer pixels and coarser shadows while something moves, fewer trees far away, and the kept ground.
+
+## One renderer
+
+| Step | What it does | Today | In the block style |
+|---|---|---|---|
+| Scene file | What happens, written by the agent, corrected by the owner | `content/scenes/` | The same. A unit also gets its front width and its kind of troops, and there are new actions |
+| Moment | Where everything is at a second | `momentOf`, `src/scene/model.ts` | The same |
+| **Drawing plan** | The list of what is drawn: blocks, boats, pieces, words | Mixed into the drawing | A pure function of its own, tested without a browser ([#434](https://github.com/ChrisKre/hannibal-studio/issues/434)) |
+| **Drawing** | Ground, trees, units and shadows in one depth | Canvas 2D, `src/web/painted.ts` | WebGL2 ([#435](https://github.com/ChrisKre/hannibal-studio/issues/435)) |
+| Flat layer above | Words, arrows, the editor's handles | Canvas 2D | Canvas 2D, placed by the height of the ground under it |
+
+**Why one and not two:** the first version of this page proposed a fast picture for the editor and an exact one for the film. In the new look that would mean building ground, shadows, trees and blocks twice, and a test that watches the difference. With one renderer the still in the editor is the film's picture. A graphics card may still draw a few values differently from the processor.
+
+**While it is built, both looks live side by side**, as `painted` and `fresco` do today. A scene moves over when it is ready, and the old drawing is taken out at the end ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
+
+### What a picture costs
+
+The trial's drawing without a graphics card, 1920 × 1080, drawn 1.25 times larger, one browser, with one part switched off at a time (`scratch/editor-perf/block-parts.ts`), in ms:
+
+| Second | Whole picture | No trees | No shadows | No ground | Units alone |
+|---|---|---|---|---|---|
+| 6, the cold open | 1,480 | 1,182 | 971 | 448 | 148 |
+| 252 | 1,695 | 1,270 | 1,076 | 574 | 151 |
+| 266 | 1,506 | 1,201 | 969 | 449 | 150 |
+| 450, the rafts | 1,130 | 942 | 741 | 335 | 153 |
+
+So the ground is what costs, and the blocks are cheap. The ground stands still for much of a film: the camera rests in 57 % of `rhone-uebergang-nah`, 79 % of `rhone-uebergang` and 59 % of `rhone-uebergang-karte`. Keeping it with its depth ([#432](https://github.com/ChrisKre/hannibal-studio/issues/432)) could make those pictures several times cheaper. For the whole film the gain is smaller, about half at best for the first scene, because pictures with a moving camera cost as much as before. Nothing of this is measured: moving water and the shadows of units still have to be drawn.
+
+## What changes in the editor
+
+| The owner does | Today | In the block style | Issue |
+|---|---|---|---|
+| Select | Clicks near the counter's point | Clicks anywhere on the unit, also on a slope or under trees | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) |
+| Move, retime, lock, undo | Works | Works the same, one step for the whole unit | [#435](https://github.com/ChrisKre/hannibal-studio/issues/435) |
+| Turn, make the front wider | Not there | Two handles; the blocks rearrange while pulling | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) |
+| Say what it does | Asks the agent | Picks it from a list, moves it as a bar on the timeline | [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) |
+| Change the kind of troops | Replaces the element | The same; shape and way of moving follow | [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) |
+| Move a single block | | Not possible, on purpose | |
+| Know that something is wrong | The point is checked | The whole area is checked: water, a narrow path, another unit | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) |
+
+**In the whole workflow** nothing moves: the agent writes the scene file, the owner corrects it in the editor, the film draws the same file. The agent's stills get faster only with a graphics card; in the cloud a still takes seconds, as today.
+
+## Plan
+
+| Step | The owner can then … | Issues | Waits for |
+|---|---|---|---|
+| 0. Measure | know whether the PC is fast enough | [#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) | **the owner opens the trial page** |
+| 1. Repair what stays | trust Play, sound, undo and messages | [#384](https://github.com/ChrisKre/hannibal-studio/issues/384) to [#388](https://github.com/ChrisKre/hannibal-studio/issues/388), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429) | the owner's yes |
+| 2. Draw | open the close Rhône crossing in the editor in the new look | [#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435) | 0, and the owner's yes to one renderer |
+| 3. Film | get that scene as a film | [#455](https://github.com/ChrisKre/hannibal-studio/issues/455) | 2 |
+| 4. Handle units | set up and correct units | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) | 2, and the units in the scene file ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), Scene lane) |
+| 5. Speed | make a 4K film in a night | [#432](https://github.com/ChrisKre/hannibal-studio/issues/432) | 2; sooner if step 3 is too slow |
+| 6. All scenes | see every scene and the campaign map in the new look | ground per stage: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#409](https://github.com/ChrisKre/hannibal-studio/issues/409), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) (Map lane) | 2 |
+| 7. Clear out | have one look in the studio | [#458](https://github.com/ChrisKre/hannibal-studio/issues/458) | 6 |
+
+Step 1 touches none of the drawing and can start at once. The layout ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) can be built beside step 2.
+
+**What falls away:** [#430](https://github.com/ChrisKre/hannibal-studio/issues/430), [#431](https://github.com/ChrisKre/hannibal-studio/issues/431), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433) and [#436](https://github.com/ChrisKre/hannibal-studio/issues/436) speed up the old drawing; they are closed as not planned. [#426](https://github.com/ChrisKre/hannibal-studio/issues/426) and [#427](https://github.com/ChrisKre/hannibal-studio/issues/427) help only while the painted look is still used. They are small, so they stay open: worth doing if a painted film is made before step 3.
+
+**What gets harder than before:**
+
+- **Ground for each stage** has to be made: heights in 16 bits, trees, the river's banks and flow. Only one stage has it.
+- **The campaign map** is far larger than the trial's stage, and its realms have not been tried in 3D.
+- **Memory and loading** of several stages in one film are not measured.
+- **three.js is a new package**, with a fixed version, because another version may change the film's bytes.
+
+## Draft decision, for the owner to accept or change
+
+Not in [decisions.md](../decisions.md). To be asked when the PC is measured. Proposed text:
+
+> | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version). The painted and fresco drawing go once every scene has moved. | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
+> | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
+
+Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: only if the PC gives the same bytes twice with the card and the film is too slow without it. The price: another driver may change a film's bytes.
+
+## Questions for the owner
+
+1. **Please open the trial page on your PC and press "Start measuring".** It holds up steps 2 to 7.
+2. **May step 1, the repairs, start?** Recommended: yes. They are needed under any look.
+3. **One renderer for everything?** To be asked with the PC's numbers. Recommended so far: yes.
+4. **May the graphics card draw the film?** To be asked with the numbers, and only if it is needed.
+
+---
+
+# What was measured on the painted look, 25 December 2026
+
+Kept because the causes of the freezes and the verdict on Rust still hold. The numbers come from a cloud computer with 4 cores and no graphics card. The painted look was never measured on the owner's PC.
+
+### Where a frame's time goes
 
 Today's drawing with the film's settings, 1920 × 1080, one frame, in milliseconds. Full table: `run.ts layers`.
 
@@ -62,7 +147,7 @@ Other things that cost a whole picture now and then: the light change draws the 
 | `rhone-uebergang-nah` | 102 | 56 % |
 | `rhone-uebergang-karte` | 137 | 56 % |
 
-### The real editor in the cloud
+#### The real editor in the cloud
 
 `run.ts editor`, canvas 1891 × 1064, no graphics card. Time from one picture to the next, median and slowest 5 %, in ms.
 
@@ -79,11 +164,7 @@ Other things that cost a whole picture now and then: the light change draws the 
 | Realms growing | | 467 / 467 |
 | Memory of Chrome | about 4.3 GB (drawing process, read once) | 1.6 GB, later 3.1 GB |
 
-### The owner's PC
-
-Not measured yet. To be filled in with the same steps at 2560 × 1440 and 1920 × 1080, with a graphics card, the slowest frames and the memory of the card.
-
-## Why it freezes and glitches
+### Why it freezes and glitches
 
 Confirmed with small tests (`scratch/editor-perf/causes.ts`) or by the numbers above:
 
@@ -96,6 +177,8 @@ Confirmed with small tests (`scratch/editor-perf/causes.ts`) or by the numbers a
 | Slower the longer it is open | Map tiles are never let go | [#430](https://github.com/ChrisKre/hannibal-studio/issues/430) |
 | The campaign map freezes the first time | Realms are painted in the page: worst 1.8 s, second time 0.6 s (that it is the realms is read from the code) | [#431](https://github.com/ChrisKre/hannibal-studio/issues/431) |
 
+#426 to #429 are open; #430 and #431 were closed when the look changed.
+
 Seen in the code, not confirmed, so no issue yet:
 
 - The timeline reads its layout in every frame (`src/web/timeline.ts:197`), which can force the browser to lay out the page again.
@@ -105,7 +188,7 @@ Seen in the code, not confirmed, so no issue yet:
 
 The camera that comes loose while playing belongs to Workshop 2 ([#384](https://github.com/ChrisKre/hannibal-studio/issues/384)).
 
-## Would Rust be faster?
+### Would Rust be faster?
 
 | Work | TypeScript | Rust as WebAssembly | Rust, native | Shader |
 |---|---|---|---|---|
@@ -115,9 +198,9 @@ The camera that comes loose while playing belongs to Workshop 2 ([#384](https://
 
 The WebAssembly tiles were the same bytes as today's. The shader's tiles differ by 1 to 2 of 255 steps on average.
 
-[decisions.md](../decisions.md) allows Rust when building the terrain takes over 5 minutes. **Taken word for word, that limit is met:** the campaign stage took 309 s here, and 381 s in its record. But 366 of those 381 s went into reading height files one after the other. Four threads in TypeScript are the cheaper cure ([#437](https://github.com/ChrisKre/hannibal-studio/issues/437)). Routing was not measured, and there is no simulation. **Verdict: no Rust now.**
+[decisions.md](../decisions.md) allows Rust when building the terrain takes over 5 minutes. **Taken word for word, that limit is met:** the campaign stage took 309 s here, and 381 s in its record. But 366 of those 381 s went into reading height files one after the other. Four threads in TypeScript are the cheaper cure ([#437](https://github.com/ChrisKre/hannibal-studio/issues/437)). Routing was not measured, and there is no simulation. **Verdict: no Rust now.** In the block style the same holds: the picture is drawn by the graphics card, and map tiles are no longer painted.
 
-## The prototype
+### The prototype
 
 `scratch/editor-perf/gl.ts` draws the ground of `rhone-uebergang` with WebGL2 from the same painted sheets: land, rivers, woods, light, moods, paper. Marks and words are drawn by the studio's own `frame.ts` on a clear canvas above. Missing: realms, coast, path, snow and the relief mood.
 
@@ -131,70 +214,10 @@ The WebAssembly tiles were the same bytes as today's. The shader's tiles differ 
 - **The same bytes in two runs**, 14 of 14 pictures, on Chrome's software renderer. Workshop 4 found the same with its own prototype.
 - **Memory:** 330 textures, 1.5 GB with all tiles of the scene. It must let old ones go.
 
-## Options
+### Options that were compared
 
-| | What it gives | What it costs |
-|---|---|---|
-| **A. Canvas 2D, repaired** ([#426](https://github.com/ChrisKre/hannibal-studio/issues/426), [#432](https://github.com/ChrisKre/hannibal-studio/issues/432), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433)) | Three times faster crowded frames; a map that stands still costs almost nothing. The film gains too. One renderer | Moving, zooming and light changes still draw the whole ground: about 250 ms without a card, unknown with one |
-| **B. Canvas 2D in a worker** (OffscreenCanvas) | Buttons and timeline stay quick while the map is drawn | No frame gets faster. Clicks and tiles must be sent to and fro. Not measured, judged from how it works |
-| **C. WebGL2 for the ground, Canvas 2D above** | Moving, zooming, light and fades cost almost nothing on the page. Carries the raised mountains (look B) of [#407](https://github.com/ChrisKre/hannibal-studio/issues/407) | Two drawings of the ground to keep alike, a picture test, a fallback without a card. The editor's picture is near the film's, not equal |
-| **D. WebGPU** | The same as C, with better tools for heavy computing | Same costs as C, fewer computers, nothing here needs its extras. Not measured |
-| **E. One WebGL renderer for editor and film**, the film in software | A look is built once, also with depth | The film's look moves by about 1 ΔE; in software it was slower than a repaired Canvas 2D (315 against about 260 ms at 1920 × 1080); the film then hangs on Chrome's software renderer ([#438](https://github.com/ChrisKre/hannibal-studio/issues/438)) |
-| **F. A smaller picture while moving** | Quick to build: a quarter of the pixels | Blurred while moving. Good as the fallback for A and C |
+Canvas 2D with repairs, Canvas 2D in a worker, WebGL2 for the ground only, WebGPU, one WebGL renderer for everything, and a smaller picture while moving. For the painted look the first was recommended, then WebGL2 for the ground. The block style leaves only WebGL2 or WebGPU, because Canvas 2D has no depth. WebGPU was not measured; it runs on fewer computers, and nothing here needs what it adds.
 
-On the owner's PC the editor is drawn by the graphics card already today, and the film is not. So "same pixels" in [scene-editor](scene-editor.md) is probably not true there even now. `run.ts compare` measures it.
+### How to repeat the measurements
 
-## Recommendation
-
-**A first, then C, with E as a trial.**
-
-1. **Repairs** (#426 to #431): small, and they help the film at once.
-2. **A kept ground** (#432) and **cheaper rivers and coasts** (#433).
-3. **One drawing plan** (#434): the scene file, then what a second shows (`momentOf`, shared already), then a list of layers with their numbers. Two drawings read that list. Marks and words stay one drawing for both.
-4. **WebGL2 in the editor** (#435), then tiles by shader (#436).
-5. **Trial E** (#438) before anything with depth is built. Two open wishes cannot be drawn in Canvas 2D: mountains that stand up (look B of #407), and troops as small formations that hide between trees and behind stones ([#442](https://github.com/ChrisKre/hannibal-studio/issues/442)). For the second, men, trees and ground must share one depth, so **the troops would move into WebGL too**, and only words stay in Canvas 2D above. The film needs the same picture, so if the owner picks either, E is worth more than two renderers and #438 comes before #435.
-
-The tilted camera (look C) is out: the owner chose a view from high above on 25 December. That makes C and E simpler, because picking, dragging, labels and the choice of tiles stay as they are.
-
-If the PC numbers after step 2 already keep 95 % of frames under 16.7 ms while moving and zooming, step 4 is needed only for the map with depth.
-
-### What replaces "the same bytes"
-
-- **Film and stills:** nothing changes. The same scene gives the same bytes on the same setup.
-- **Editor against film:** a picture test on at least 14 fixed moments. Proposed budget, a little wider than the prototype needed: mean ΔE at most 1.5, 99 % of pixels at most 5, at most 1 % of pixels above 5. It runs on the software renderer, so it needs no graphics card and gives the same result every time. A different graphics card can still draw a little differently; that is not tested.
-- **Where things stand:** marks and words come from the same code with the same numbers, so a counter stands on the same pixel in both. Troops drawn in WebGL would lose that and need the picture test too.
-
-### In the whole workflow
-
-The agent writes the scene file, the owner corrects it in the editor, the film draws the same file. Nothing of that changes. The rule for the owner: **the editor is for place, timing and words. For the last look at colour there is the still**, which is drawn as the film is. A button for it is there already; it should show the still in the editor beside the live picture.
-
-## Draft decision, for the owner to accept or change
-
-Not in [decisions.md](../decisions.md). Proposed text:
-
-> | **The editor draws the map with the graphics card (WebGL2); stills and films stay with the exact drawing on the processor.** Both follow one drawing plan. The editor may differ from the film within a picture budget (mean ΔE 1.5, 99 % of pixels within 5), which a test keeps. The still in the editor is the film's own picture. Replaces "same pixels" of the scene editor | Moving, zooming and playing without waiting. Byte-identical films stay |
-> | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
-
-## Stories
-
-None is labelled `ready`; only the owner does that. In this order: [#426](https://github.com/ChrisKre/hannibal-studio/issues/426), [#427](https://github.com/ChrisKre/hannibal-studio/issues/427), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429), [#432](https://github.com/ChrisKre/hannibal-studio/issues/432), [#433](https://github.com/ChrisKre/hannibal-studio/issues/433), [#430](https://github.com/ChrisKre/hannibal-studio/issues/430), [#431](https://github.com/ChrisKre/hannibal-studio/issues/431), [#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435), [#436](https://github.com/ChrisKre/hannibal-studio/issues/436). Beside them: [#437](https://github.com/ChrisKre/hannibal-studio/issues/437), [#438](https://github.com/ChrisKre/hannibal-studio/issues/438).
-
-Already there, and touched by this:
-
-- [#246](https://github.com/ChrisKre/hannibal-studio/issues/246): the epic these stories belong to.
-- [#372](https://github.com/ChrisKre/hannibal-studio/issues/372): the measuring on the PC. This page answers it once the PC table is filled.
-- [#262](https://github.com/ChrisKre/hannibal-studio/issues/262), [#311](https://github.com/ChrisKre/hannibal-studio/issues/311), [#263](https://github.com/ChrisKre/hannibal-studio/issues/263): more stages in one scene mean more tiles, so #430 comes first.
-- [#146](https://github.com/ChrisKre/hannibal-studio/issues/146): light that follows the hour changes the ground in every frame, so a kept ground no longer helps there and WebGL2 does.
-- [#175](https://github.com/ChrisKre/hannibal-studio/issues/175): textures on marks are not affected, because marks stay in Canvas 2D.
-- [#411](https://github.com/ChrisKre/hannibal-studio/issues/411), [#442](https://github.com/ChrisKre/hannibal-studio/issues/442) with [#303](https://github.com/ChrisKre/hannibal-studio/issues/303): raised mountains and troops as formations need C or E. [#412](https://github.com/ChrisKre/hannibal-studio/issues/412), the tilted camera, is dropped.
-
-## Questions for the owner
-
-1. **May the four repairs start** ([#426](https://github.com/ChrisKre/hannibal-studio/issues/426) to [#429](https://github.com/ChrisKre/hannibal-studio/issues/429))? Recommended: yes. #426 changes the hash of every film by a few colour values nobody sees.
-2. **Should editor and film share one renderer?** Recommended: yes, if the trial [#438](https://github.com/ChrisKre/hannibal-studio/issues/438) is fast enough and gives the same bytes twice. To be asked with the trial's numbers. It would replace the draft decision above, which was written for two drawings.
-
-The two questions about a picture budget and a near-equal editor picture fall away if there is one renderer.
-
-## How to repeat the measurements
-
-Throw-away code in `scratch/editor-perf/`; `node scratch/editor-perf/all.ts` runs everything in about 15 to 20 minutes and writes to `renders/editor-perf/` (not in git). The clean rule: measure with nothing else running, because the times swing by a quarter otherwise. Median of 2 frames per layer without a card and 12 with one.
+Throw-away code in `scratch/editor-perf/`; `node scratch/editor-perf/all.ts` runs everything in about 15 to 20 minutes and writes to `renders/editor-perf/` (not in git). The clean rule: measure with nothing else running, because the times swing by a quarter otherwise. For the block style: `scratch/editor-perf/block-parts.ts` (needs the trial's baked ground, see `scratch/block-trial/README.md`). Median of 2 frames per layer without a card and 12 with one.
