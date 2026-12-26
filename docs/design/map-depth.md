@@ -2,6 +2,8 @@
 
 **Status: open.** Workshop 4 of December 2026 (Map lane). Nothing here is decided or built. Discussion: [#407](https://github.com/ChrisKre/hannibal-studio/issues/407). To try the looks live and measure them on your own PC: [Map depth looks](https://claude.ai/artifact/XGaci5FxbouiSR5jU6hKnt) (private page).
 
+**Decided on 25 December ([decisions](../decisions.md)): no tilted camera.** Look C is out; it stays below only as a record of what was compared. A or B is open.
+
 ## The problem
 
 The owner finds the map too flat ("too 2D") and asks for 2.5D, with mountains as the test case. The page compares ways to get there, with pictures of the same four places.
@@ -10,7 +12,7 @@ The owner finds the map too flat ("too 2D") and asks for 2.5D, with mountains as
 
 1. **Repaint the ground first** (look A). It gives most of the gain in mountains, keeps today's camera and fits any editor architecture.
 2. **Let the mountains stand up** (look B) on the campaign map and on marches. North stays up, distances stay true, and signs stay easy to read.
-3. **Keep the tilted camera** (look C) for single shots, such as the first sight of the Alps or an ambush.
+3. ~~Keep the tilted camera (look C) for single shots.~~ Dropped by the owner.
 
 All three can come from one renderer, because only the camera's matrix differs. The owner picks from the pictures; the questions are [at the end](#questions-for-the-owner).
 
@@ -32,6 +34,8 @@ Same measured ground, same paint, same invented woods. "Today" is the studio's o
 ![Valley, 26 km wide](map-depth/valley.jpg)
 ![Ambush in the mountains, 6 km wide](map-depth/berg.jpg)
 ![Battle on the plain, 8 km wide](map-depth/cannae.jpg)
+
+The owner likes these looks but found that the counters clash with them. How troops could fit is explored in [troops as small formations](formations.md).
 
 Full-size pictures and two clips are in the project files under `map-depth/stills/`; the throw-away code is under `map-depth/code/`.
 
@@ -128,7 +132,7 @@ Costs of C that Workshop 1 names: labels and marks go through one flat projector
 | Option | For | Against |
 |---|---|---|
 | 1. A only | Smallest step; no new camera; works before the editor is rebuilt | Still a view from above |
-| **2. A, then B as the standing view, C for single shots (recommended)** | Each step is usable alone; most depth where the story needs it | B and C wait for the WebGL renderer |
+| **2. A, then B as the standing view (recommended; C for single shots is dropped)** | Each step is usable alone; most depth where the story needs it | B and C wait for the WebGL renderer |
 | 3. C everywhere | Most cinematic | Hidden troops, uneven distances, new rules for every sign, hardest to edit |
 | 4. Full 3D with modelled towns and props | Could carry sieges | Nearest to the parked look; no video needs it now |
 
@@ -142,16 +146,16 @@ None is `ready`. Order: the bug, then the paint, then the data; B and C after th
 | [#409](https://github.com/ChrisKre/hannibal-studio/issues/409) | Ground with depth, from above (A) | Map | Question 2 |
 | [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) | Finer heights for close stages | Map | Question 5 |
 | [#411](https://github.com/ChrisKre/hannibal-studio/issues/411) | Mountains that stand up (B) | Map | Questions 1 and 3, Workshop 1, [#408](https://github.com/ChrisKre/hannibal-studio/issues/408) |
-| [#412](https://github.com/ChrisKre/hannibal-studio/issues/412) | A tilted camera for single shots (C) | Scene | Questions 1 and 4, [#411](https://github.com/ChrisKre/hannibal-studio/issues/411) |
+| [#412](https://github.com/ChrisKre/hannibal-studio/issues/412) | ~~A tilted camera for single shots (C)~~ | Scene | Dropped by the owner, 25 December |
 
 Related and not repeated: a stage for any place ([#311](https://github.com/ChrisKre/hannibal-studio/issues/311)), close battle stages ([#263](https://github.com/ChrisKre/hannibal-studio/issues/263)), the Cannae stage ([#75](https://github.com/ChrisKre/hannibal-studio/issues/75)), zoom across stages ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)), light by the hour ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)), textures ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)).
 
 ## Questions for the owner
 
-1. **Which look should the map get?** A only, A then B with C for single shots (recommended), or C everywhere. Blocks every story but the bug and the data.
+1. **Which look should the map get?** A only, or A and then B (recommended). C is out. Blocks every story but the bug and the data.
 2. **May the ground's colours move** from today's brown evening towards green meadows, grey rock and white snow, as in the pictures? Recommended: yes. It changes a decided palette. Blocks the paint story.
 3. **May mountains be exaggerated** in B and C, up to about 4.5 times on the campaign map and not at all close up, noted in "What no fact backs"? Recommended: yes. Blocks B and C.
-4. **May a ridge hide troops** in a tilted shot, or do counters always show through? Recommended: they show through. Blocks C.
+4. ~~May a ridge hide troops in a tilted shot?~~ Falls away with look C.
 5. **Should the credits name every national height source** in the video description, with one short line in the picture? Recommended: yes. Blocks the data story.
 6. **What did you dislike about the close-ups of 8 December?** One sentence is enough. Blocks the props of #167 and #221, not the ground.
 

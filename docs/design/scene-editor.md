@@ -33,7 +33,7 @@ The editor is a page over the same scene file the agent writes (`content/scenes/
 Scene times are already written as a beat and an offset (`"at": "die-insel +2.5"`). Keys follow the same rule:
 
 - A key is `{ at: "BEAT +s", value, ease }`. When a real voice makes a beat longer, the keys inside it stretch with it.
-- What can be keyed, in this order: the **camera** (centre, width, tilt), a group's **position** along its path or at its points, **labels, popups and captions** in and out, **light**. More only when a scene needs it.
+- What can be keyed, in this order: the **camera** (centre, width), a group's **position** along its path or at its points, **labels, popups and captions** in and out, **light**. More only when a scene needs it.
 - Eases: linear, ease in, ease out, ease in-out, hold. A curve editor comes later, if the owner asks for it.
 - What the scene already moves by rule (a march along a route at its speed, a fight, a volley) stays a rule; a key overrides it only where set, and the inspector shows which.
 
