@@ -12,7 +12,7 @@
 
 | | What it is | For | Against |
 |---|---|---|---|
-| **A Counter of squares (recommended)** | Today's counter, cut into 25 squares. At rest it is one counter with its sign. On the march it dissolves into a column that bends along the ground. In a fight single squares push, fall and go dark | Keeps the signs the viewer knows; readable from far away, because it closes to a counter; the snap into line is a strong moment | The sign is scrambled while marching |
+| **A Counter of squares (recommended in the first round)** | Today's counter, cut into 25 squares. At rest it is one counter with its sign. On the march it dissolves into a column that bends along the ground. In a fight single squares push, fall and go dark | Keeps the signs the viewer knows; readable from far away, because it closes to a counter; the snap into line is a strong moment | The sign is scrambled while marching |
 | B Shield wall | Every square is a shield that leans towards the viewer | Most warlike; no scrambled sign | Busy; the kind of troops is not visible; invented shield signs; small on wide maps |
 | C Blocks | Plain cubes in the side's colour | Simplest and calmest | Looks like a board game; needs a pennant to say who it is |
 
@@ -27,6 +27,22 @@ A clip of 16 seconds shows version A: march out of a wood, form a line, charge, 
 | **1 Portrait square (recommended)** | About three squares wide, so in proportion; stands out by its face and gold frame; the same face opens the adventure moment | Every commander needs a drawn face |
 | 2 Standard | No face needed; the sign stays readable | Less personal; close to the troops' pennants |
 | 3 Small rider | Most alive | Brings back a man among squares |
+
+## Second round: all the options side by side
+
+26 December, the owner: he likes the counter of squares and wants to see the other ideas too before he chooses. Each unit version now has its own way to march and fight, in the same battle and seen by the same camera; six commanders ride in and give a signal. The moving pictures are on the canvas ["Units and hero options"](https://claude.ai/artifact/QsbtXreyKcNxUaRJrKSc79) (private to the owner) and in the project files (`map-depth/squares-options/`).
+
+![Row by row: units A, B, B2, C, D, then the commanders 1 to 6](square-formations/options.jpg)
+
+| New | What it is | Weak spot |
+|---|---|---|
+| B2 Shield wall, own shapes | As B, with round shields for one side and long ones for the other | No longer squares; the shapes are invented until a source backs them |
+| **D Blocks with the counter's mark** | The solid blocks of C with the sign of A across the top: depth and weight, and foot and horse stay readable | Busier than A once the ranks break |
+| 4 Helmet | A bronze helmet with a light crest on a base; it turns to the enemy | No face; the helmet is invented |
+| 5 Gold square with guard | One gold block among ten small guards; the ring opens into a line | Nobody knows who it is without the name; the guard is invented |
+| 6 Face made of squares | 25 small squares that march with the column and close into his face | Unreadable until they close |
+
+After this round D is recommended over A, because the owner asked for more depth and D loses nothing of the sign. The commander stays 1. Units now have a little light of their own; in the shade of the cliff they are better but still the hardest to read.
 
 ## How editing would work
 
@@ -53,7 +69,7 @@ Measured heights of the same Alpine valley, raised 1.55 times, with cliffs in in
 
 ## Measured
 
-- 5.1 s a frame and browser at 1920 × 1080 (drawn 1.2 times larger), four browsers at once on 4 cores without a graphics card. The trees and the shadows cost most; neither was optimised.
+- 5.1 s a frame and browser at 1920 × 1080 (drawn 1.2 times larger), four browsers at once on 4 cores without a graphics card. The trees and the shadows cost most; neither was optimised. In the second round, with only the trees near the picture drawn, 2.5 s at 1120 × 630 (drawn 1.25 times larger), four browsers at once.
 - Not measured: the owner's PC, 4K, whether two runs give the same bytes, the pace rule for the march and the charge.
 
 ## Rules this needs
@@ -64,11 +80,11 @@ Measured heights of the same Alpine valley, raised 1.55 times, with cliffs in in
 
 ## Weak points
 
-- Units in the shade of a cliff lose their sign. Units need a little light of their own.
+- Units in the shade of a cliff are hard to read, also with the little light of their own they got in the second round.
 - Horse and foot move the same. Horse should be faster and looser.
 - Wide campaign maps were not tried. There a unit should stay a closed counter.
 
 ## Questions for the owner
 
-1. **Which unit?** Recommended: A, the counter of squares.
+1. **Which unit?** Recommended: D, blocks with the counter's mark; A is the flat version of the same idea.
 2. **Which commander?** Recommended: 1, the portrait square.
