@@ -16,7 +16,7 @@ Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-co
 
 - **Without the owner's library the numbers mislead.** `npm run status` then reports 97 facts as "not yet verified" and the Rhône reviews as "lapsed"; with it, 459 of 460 are verified and both reviews are current ([#377](https://github.com/ChrisKre/hannibal-studio/issues/377)). Cloud sessions: `HANNIBAL_LIBRARY=/mnt/project-files/library`.
 - **The repository is public.** Never put words of the owner's books, private links or personal details into it, its issues or its pull requests.
-- `main` is not protected. The shell guard reads the command's text and misses a plain `git push` ([#379](https://github.com/ChrisKre/hannibal-studio/issues/379)).
+- GitHub protects `main` since 26 Dec: a direct push is refused, and a pull request merges only once its `check` has passed. The shell guard alone reads the command's text and misses a plain `git push` ([#379](https://github.com/ChrisKre/hannibal-studio/issues/379)).
 - A fresh clone has no pre-commit check until `git config core.hooksPath .githooks` is set. `npm ci` comes before `npm test`: without it the library tests fail.
 - The guard refuses shell commands that merely mention the folders of the owner's signatures, the verdicts, the reviews or the releases. Use the editing tools for docs that name them.
 - `npm run -s` when writing a packet to a file.
@@ -31,7 +31,6 @@ The owner's PC: Windows 11, Ryzen 9 5900X (12 cores), 32 GB, RTX 3080 (off for r
 
 ## Open questions
 
-- `main` on GitHub: the owner switches its protection on ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)).
 - When the four paused routines start again.
 - Whether one 3D renderer serves editor and film, after the trial's numbers from the owner's PC ([#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#439](https://github.com/ChrisKre/hannibal-studio/issues/439)).
 - The rest, in order: [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).

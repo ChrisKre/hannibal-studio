@@ -56,7 +56,7 @@ Of the 37 real warnings: 15 events no episode tells, 5 moves too fast to follow 
 
 ### Guards and merging
 
-- **`main` is unprotected** (GitHub: "Branch not protected"). The plan said this needs GitHub Pro; that was true while the repository was private. [#378](https://github.com/ChrisKre/hannibal-studio/issues/378).
+- **`main` was unprotected** (GitHub: "Branch not protected") until the owner's ruleset of 26 December. The plan said this needs GitHub Pro; that was true while the repository was private. [#378](https://github.com/ChrisKre/hannibal-studio/issues/378).
 - **The guard reads text** (`src/check/guard.ts`). I gave it 21 commands. Let through: `git push`, `git push origin`, `git push origin HEAD`, `git -C . push origin main`, `git push --all origin`, `git commit -n`, `npm run -s sign`, `npm run -s release`, a `sed` on a scene file, `cd content && echo … > checks/…`, `git config core.hooksPath /dev/null`. `sign` still needs the owner's terminal, so a signature cannot be faked this way. [#379](https://github.com/ChrisKre/hannibal-studio/issues/379).
 - **Locked objects are protected only while Claude edits with its editing tools.** The comments in the code say the check and the pre-commit hook repeat the rule; they do not compare with the version before.
 - **The pre-commit hook is not switched on by a clone**, and no document says how.
@@ -147,7 +147,7 @@ Protect `main` first: five minutes, and it makes the largest gap harmless. Then 
 All answered on 26 December 2026 ([decisions](../decisions.md)): eight on one card, "Yes, but routines stay off", three before it.
 
 1. The locked camera key in `rhone-uebergang.json` on the owner's PC: **gone.** The file there is the same as on `main`. Where the key came from can no longer be found out.
-2. Does the repository stay public? **Yes, with `main` protected** ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378), the owner switches it on).
+2. Does the repository stay public? **Yes, with `main` protected** ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378), the owner switched it on the same day).
 3. Step 1: **closed; the silent test is done on the Rhône half** ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)).
 4. Which lanes work? **Script and Research for episode 4; Map, Scene and Studio app for the block style; Export when a film can be drawn.**
 5. When do Read, Verify, Propose and Product owner start again? **They stay off for now.** Recommended was the Product owner run at once.
