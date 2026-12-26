@@ -14,6 +14,14 @@
     "night": { "dir": [-0.5, 0.62, -0.42], "sun": [1.35, 1.75, 2.4], "sky": [0.66, 0.76, 1], "earth": [0.16, 0.17, 0.24], "tint": [0.88, 0.96, 1.02], "lift": 1.25 },
     "burning": { "dir": [-0.8, 0.38, 0.34], "sun": [5, 2.9, 1.5], "sky": [0.62, 0.62, 0.95], "earth": [0.3, 0.2, 0.24], "tint": [1.03, 0.95, 0.92], "lift": 0.95 }
   },
+  "finish": {
+    "about": "Ink plus depth (docs/style.md): how the surface of everything is finished. ink: line width against the first finish (1), and how dark. shade: the darkest step and the curve of the soft light. hollows: darkening of hollows and corners, reckoned at half size; sizes in pixels at 1080. grain: how strongly rock and grass catch the light. stones: courses and stones of a wall in metres of the drawing. The rest of the numbers are a proposal until the owner has seen the reference pictures",
+    "ink": { "width": 0.62, "strength": 0.55 },
+    "shade": { "darkest": 0.135, "curve": 1.15 },
+    "hollows": { "strength": 0.85, "most": 0.88, "sizes": [5, 14, 36, 90], "colour": [0.16, 0.17, 0.24] },
+    "grain": { "close": 1, "campaign": 0.62, "rock": 1, "grass": 1 },
+    "stones": { "course": 2.9, "length": 5.2, "joint": 0.48 }
+  },
   "close": {
     "about": "Close ground (a crossing, a march, a battle). heights: how many times life the measured heights are raised. Sizes are in layout units (1280 across the picture), so a unit keeps its size on the screen; from near_mpu to far_mpu metres a unit everything shrinks to far of that. unit: how large the pieces below are drawn",
     "heights": 3, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
