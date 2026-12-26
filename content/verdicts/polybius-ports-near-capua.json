@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-ports-near-capua",
+  "hash": "e25c40c523a4533a70b504106e69bdd830660dac73d11c5e07dc939313237059",
+  "verdict": "supported",
+  "reason": "Polybius 3.91 [2] says the plains around Capua lie by the sea and have the trading ports to which those sailing to Italy come 'σχεδὸν ἐκ πάσης τῆς οἰκουμένης'; [4] lists the coastal peoples in the claim's order, with the Nucerians last.",
+  "by": "fact-verifier",
+  "date": "2026-12-26",
+  "doubted": true
+}

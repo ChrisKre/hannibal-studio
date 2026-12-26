@@ -1,0 +1,14 @@
+{
+  "name": "Cremona",
+  "point": [
+    10.02615,
+    45.13364
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "383628",
+    "url": "https://pleiades.stoa.org/places/383628",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

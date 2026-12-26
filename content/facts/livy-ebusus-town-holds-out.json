@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says the Roman fleet crossed to the island of Ebusus and attacked the city that is the island's capital for two days with great effort and in vain, then plundered the countryside and burned some villages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-20",
+      "words": "in Ebusum insulam transmissum"
+    },
+    {
+      "source": "livy-latin-22-20",
+      "words": "urbe, quae caput insulae est, biduum nequiquam summo labore oppugnata"
+    },
+    {
+      "source": "livy-latin-22-20",
+      "words": "direptis aliquot incensisque vicis"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "The town on Ibiza held out against a Roman fleet; the villages around it burned",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b9ce0e453e66dea2d0a8b2fb552ac37ef3f7fd99e293dd48c89ca3c5e4519d9f"
+  }
+}

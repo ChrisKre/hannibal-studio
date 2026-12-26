@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Neapolis",
+  "names": {
+    "polybius": "Νεαπολῖται (the people of Neapolis)"
+  },
+  "facts": [
+    "polybius-ports-near-capua"
+  ]
+}

@@ -2,6 +2,24 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: the Rhône script is refined now, its scenes wait for the blocks
+
+| Decision | Why |
+|---|---|
+| **The script of episode 4's Rhône half is refined now; its scenes, voice and music are redone only once blocks can be drawn** (owner, 26 Dec, thread "Refine the Rhône script": "yes please until the blocks are redrawn", [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). It replaces the one pass over both, decided on 22 December. Until the scenes are redone, episode 4 keeps pointing at the old script | The script does not depend on the look; the scenes would be made twice |
+
+## 26 December 2026: the campaign map in blocks
+
+Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). Decided, not built ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
+
+| Decision | Why |
+|---|---|
+| **Smaller cities and troops on the wide map:** Rome and Carthage 3.4 % of the picture's width, a unit 2 %. A city grows for a moment when the story is about it | He found both too big; the land is the main thing, and there is room for roads and villages |
+| **Realms: the empire's colour is strongest at the border and fades inwards, and the border is a row of small blocks.** Closed row = firm, gaps = a reading, wide gaps = disputed; an ally keeps its stripes. This replaces the gold edges and full plates of the Gilded look (8 Dec) | The land stays visible, and the border speaks the language of the troops |
+| **The army is the arrow:** a column with Hannibal in front, a trodden trail behind, a dashed plan ahead. Stations with numbers as text for a look back; large arrows only for plans | Movement shows the army itself, not a sign for it |
+| **The map shows roads, towns, villages, ports, ships and a mine, each with a job in the story;** villages and ships only when the camera is closer. What no fact backs is marked as invented; roads, ports and towns need facts first ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)) | He wants the viewer to feel that each part is important |
+| **The story lights the map:** spotlight, fog of not knowing, and battle scars that stay come first | The eye is led by the picture, not by circles |
+
 ## 26 December 2026: the look is dark 3D ground with units of blocks
 
 Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of moving pictures: "for now this new style is set. I approve with all your proposals. We need to update that across the whole project." He expects adjustments at later stages. The rules, pictures and weak points are in [square-formations](design/square-formations.md).

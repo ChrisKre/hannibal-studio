@@ -1,0 +1,14 @@
+{
+  "name": "Cirta/Constantina",
+  "point": [
+    6.6133,
+    36.36811
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "305064",
+    "url": "https://pleiades.stoa.org/places/305064",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

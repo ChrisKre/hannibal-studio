@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Lilybaeum",
+  "names": {
+    "livy": "Lilybaeum"
+  },
+  "facts": [
+    {
+      "fact": "livy-messana-and-lilybaeum-ports",
+      "from": "218"
+    }
+  ]
+}

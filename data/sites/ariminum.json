@@ -1,0 +1,14 @@
+{
+  "name": "Ariminum",
+  "point": [
+    12.56319,
+    44.05896
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "393379",
+    "url": "https://pleiades.stoa.org/places/393379",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

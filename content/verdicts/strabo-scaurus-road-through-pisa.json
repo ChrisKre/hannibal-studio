@@ -1,0 +1,9 @@
+{
+  "fact": "strabo-scaurus-road-through-pisa",
+  "hash": "b778cf12a18a58f199b31710e91f514157b1778ced08dbd698fc21ed541d6711",
+  "verdict": "supported",
+  "reason": "Strabo 5.1 [11] says this Scaurus is the one who paved the Aemilian road 'τὴν διὰ Πισῶν καὶ Λούνης μέχρι Σαβάτων κἀντεῦθεν διὰ Δέρθωνος', and that there is another Aemilian road 'διαδεχομένη τὴν Φλαμινίαν'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26",
+  "doubted": true
+}

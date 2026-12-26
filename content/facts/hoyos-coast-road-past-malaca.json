@@ -1,0 +1,16 @@
+{
+  "claim": "Hoyos writes that Hasdrubal could take a coast road from around Lascuta, east of Gades, by way of Malaca and Abdera to Acra Leuce",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.1"
+    }
+  ],
+  "when": "after 229 BC",
+  "hook": "A modern historian reckons with a coast road in Barcid Spain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f04880412bf9a306b393d0b5e265c24bd12a27e7a3b1de21a0aaffadfda61fda"
+  }
+}

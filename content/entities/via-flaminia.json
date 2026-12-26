@@ -1,0 +1,16 @@
+{
+  "kind": "place",
+  "name": "the Flaminian Way",
+  "names": {
+    "strabo": "ἡ Φλαμινία",
+    "livy": "via Flaminia"
+  },
+  "facts": [
+    "goldsworthy-flaminia-rome-to-ariminum",
+    "strabo-flaminia-with-lepidus",
+    {
+      "fact": "livy-consul-comes-without-lictors",
+      "at": "fabius-takes-over-the-army"
+    }
+  ]
+}

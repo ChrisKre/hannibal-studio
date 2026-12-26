@@ -1,0 +1,20 @@
+{
+  "claim": "Strabo says Scaurus paved the Aemilian road that runs through Pisa and Luna as far as Sabata and from there through Dertona, and that another Aemilian road follows on from the Flaminian",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "strabo-greek-5-1",
+      "words": "οὗτος δὲ ὁ Σκαῦρος ἐστὶν ὁ καὶ τὴν Αἰμιλίαν ὁδὸν στρώσας τὴν διὰ Πισῶν καὶ Λούνης μέχρι Σαβάτων κἀντεῦθεν διὰ Δέρθωνος"
+    },
+    {
+      "source": "strabo-greek-5-1",
+      "words": "ἄλλη δʼ ἐστὶν Αἰμιλία διαδεχομένη τὴν Φλαμινίαν"
+    }
+  ],
+  "hook": "In Strabo the paved road through Pisa is the work of a man named Scaurus",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "493a61dfd0dde886c5ae8204ce6ac0ef0a1707486ae420619a0cfea6d025b806"
+  }
+}

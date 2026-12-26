@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Tarraco",
+  "names": {
+    "polybius": "Ταρράκων",
+    "livy": "Tarraco"
+  },
+  "facts": [
+    {
+      "fact": "gnaeus-lands-at-emporion",
+      "from": "218"
+    }
+  ]
+}

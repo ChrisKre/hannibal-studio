@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Carales",
+  "names": {
+    "livy": "Carales"
+  },
+  "facts": [
+    {
+      "fact": "livy-caralis-ships-hauled-up",
+      "from": "215"
+    }
+  ]
+}

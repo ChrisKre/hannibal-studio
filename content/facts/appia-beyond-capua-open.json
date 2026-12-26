@@ -1,0 +1,19 @@
+{
+  "claim": "How far the Appian Way ran beyond Capua in 218 BC is open: Goldsworthy describes the road begun in 312 as running from Rome to Capua, Strabo in his own later time describes it as paved from Rome to Brundisium, and neither passage says when the stretch beyond Capua was built",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    },
+    {
+      "source": "strabo-greek-5-3",
+      "words": "ἐνταῦθα δὲ συνάπτει τῇ θαλάττῃ πρῶτον ἡ Ἀππία ὁδός, ἐστρωμένη μὲν ἀπὸ τῆς Ῥώμης μέχρι Βρεντεσίου"
+    }
+  ],
+  "hook": "A map that draws the whole road to Brundisium for 218 BC may be drawing a later road",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "a39b85323c4985a7f583fbf24254413ec41ba03dae3592ba40ddd0b08788d46d"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says Gnaeus Cornelius sailed with the whole fleet from the mouth of the Rhône to the place in Iberia called Emporion, won or besieged the coast from there as far as the Ebro, and later drew his army and fleet together in Tarraco for the winter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-76",
+      "words": "προσέσχε τῆς Ἰβηρίας πρὸς τοὺς κατὰ τὸ καλούμενον Ἐμπόριον τόπους"
+    },
+    {
+      "source": "polybius-greek-3-76",
+      "words": "τήν τε πεζὴν καὶ τὴν ναυτικὴν στρατιὰν ἐν Ταρράκωνι τὴν παραχειμασίαν ἐποιεῖτο"
+    },
+    {
+      "source": "polybius-shuckburgh-3-76",
+      "words": "came to land with his whole squadron at a place in Iberia called Emporium"
+    },
+    {
+      "source": "polybius-shuckburgh-3-76",
+      "words": "landing and besieging those who refused to submit to him along the seaboard as far as the Iber"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "A Roman fleet worked its way down the coast of Spain, town by town, as far as the Ebro",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "fe8b3fa7e0dca9f4d1ef60213f9f0daf11f18bca703e511bc2c1ee8df509bc31"
+  }
+}

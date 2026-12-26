@@ -1,0 +1,14 @@
+{
+  "name": "Emporiae",
+  "point": [
+    3.11455,
+    42.13342
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "246382",
+    "url": "https://pleiades.stoa.org/places/246382",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

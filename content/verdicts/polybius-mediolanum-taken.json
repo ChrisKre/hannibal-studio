@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-mediolanum-taken",
+  "hash": "ece624b5b3d2d326a6ca8d97a65b6e79431ee9730b359193f7caebcbb763d7c4",
+  "verdict": "supported",
+  "reason": "Polybius 2.34 [10] calls Mediolanum 'κυριώτατος τόπος τῆς τῶν Ἰνσόμβρων χώρας', and [1] names Gnaeus Cornelius as consul. The packet's Greek breaks off at [15], so the capture and submission rest on Shuckburgh: Gnaeus 'took Mediolanum by assault', and the Insubrian chiefs then made 'a complete and absolute submission to Rome'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26",
+  "doubted": true
+}

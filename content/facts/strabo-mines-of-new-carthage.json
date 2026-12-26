@@ -1,0 +1,16 @@
+{
+  "claim": "Strabo reports from Polybius that the silver mines near New Carthage were very large, about twenty stades from the city and spread over a circuit of four hundred stades, where forty thousand workers stayed, bringing the Roman people in those days twenty-five thousand drachmas a day",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "strabo-greek-3-2",
+      "words": "πολύβιος δὲ τῶν περὶ Καρχηδόνα νέαν ἀργυρείων μνησθεὶς μέγιστα μὲν εἶναί φησι, διέχειν δὲ τῆς πόλεως ὅσον εἴκοσι σταδίους, περιειληφότα κύκλον τετρακοσίων σταδίων, ὅπου τέτταρας μυριάδας ἀνθρώπων μένειν τῶν ἐργαζομένων, ἀναφέροντας τότε τῷ δήμῳ τῶν Ῥωμαίων καθʼ ἑκάστην ἡμέραν δισμυρίας καὶ πεντακισχιλίας δραχμάς"
+    }
+  ],
+  "hook": "Forty thousand people at the silver mines by New Carthage; the numbers are for Roman times, not for Hannibal's",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "17b439c76da84c65ebf4e96cc208dd380135ec623ac20c2e530a9106f960bf11"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Ariminum",
+  "names": {
+    "polybius": "Ἀρίμινον",
+    "livy": "Ariminum"
+  },
+  "facts": [
+    "goldsworthy-flaminia-rome-to-ariminum",
+    "livy-eighteen-loyal-colonies"
+  ]
+}

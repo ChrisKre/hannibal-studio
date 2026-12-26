@@ -113,6 +113,55 @@
           50,
           52
         ]
+      },
+      {
+        "book": 9,
+        "chapters": [
+          29,
+          29
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          40,
+          40
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          36,
+          36
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          41,
+          41
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          10,
+          10
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          3,
+          3
+        ]
       }
     ]
   },
@@ -120,6 +169,7 @@
     "A second English witness for Livy, to see where Foster has chosen. A 'literal' Victorian translation: closer to the Latin word order, sometimes to a different reading of the Latin.",
     "Perseus merged this file from four Bohn volumes; book 21 comes from volume 2 (books 9–26, Spillan and Edmonds jointly), dated 1849 in the file's source description.",
     "21.1–21.63 and passages of books 22–30 added on 7 Dec 2026 for the campaign skeleton of the series outline (#107). Books 27–36 come from volume 3 (Cyrus Edmonds alone, 1850), books 37–45 from volume 4 (William A. McDevitte, 1850): public domain on the same grounds as volume 2. Book 39 is here for Hannibal's death (39.51); the Latin file has no book 39.",
-    "24.48–49 added on 8 Dec 2026 for Syphax and Gala, the Numidian kings (#201 follow-up). Same pinned download."
+    "24.48–49 added on 8 Dec 2026 for Syphax and Gala, the Numidian kings (#201 follow-up). Same pinned download.",
+    "9.29, 23.40, 24.1, 24.36, 24.41, 27.10, 29.3 added on 26 Dec 2026 for the roads, ports and towns of 218 BC on the campaign map (#466). Same pinned download; only `more` widened."
   ]
 }

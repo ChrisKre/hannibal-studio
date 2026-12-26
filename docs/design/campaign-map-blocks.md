@@ -1,6 +1,6 @@
 # Design topic: the campaign map in the block style
 
-**Status: open.** Drawn on 26 December 2026 for the owner's points: cities and troops on the campaign map are too big; realms and borders need an update; how is troop movement marked; roads, villages and ports should show; the map should be exciting and guide the eye by visual storytelling. The [block style](square-formations.md) is decided; nothing on this page is. Discussion: [#464](https://github.com/ChrisKre/hannibal-studio/issues/464). Building the map is [#463](https://github.com/ChrisKre/hannibal-studio/issues/463).
+**Status: decided by the owner on 26 December 2026, not built** ([decisions](../decisions.md)). He took all recommendations: size B, realms 5, movement 1 with 2 for a look back and arrows only for plans, life on the map, and spotlight, fog and scars first. The other ideas stay open. Drawn on 26 December 2026 for the owner's points: cities and troops on the campaign map are too big; realms and borders need an update; how is troop movement marked; roads, villages and ports should show; the map should be exciting and guide the eye by visual storytelling. It builds on the [block style](square-formations.md). Discussion: [#464](https://github.com/ChrisKre/hannibal-studio/issues/464). Building the map is [#463](https://github.com/ChrisKre/hannibal-studio/issues/463).
 
 Pictures and clips: the private canvas "Campaign map in blocks", <https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu>. The clips and the throw-away code are outside git, in the project files under `map-depth/campaign/`. City models come from [sieges and cities](sieges-and-cities.md), the rules for units from [the third round](square-formations.md#third-round-the-blocks-in-the-field), the older toolkit from [campaign-map storytelling](campaign-map-storytelling.md).
 
@@ -14,7 +14,7 @@ Share of the picture's width:
 |---|---|---|---|---|
 | Before | 8.3 % | 4.5 % | | Hides the land |
 | A | 5.2 % | 3 % | Easy to read on a phone | Still heavy |
-| **B (recommended)** | **3.4 %** | **2 %** | A city still has a shape, with room for roads and villages | A phone shows the city as a small ring |
+| **B (decided)** | **3.4 %** | **2 %** | A city still has a shape, with room for roads and villages | A phone shows the city as a small ring |
 | C | 2 % | 1.3 % | Most natural | Cities become dots |
 
 - One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
@@ -34,7 +34,7 @@ Top row: 1, 2, 3. Bottom row: 4, 5, and 5 seen closer. All use the decided colou
 | 2 Colour from the border | Strongest at the edge, light inside, a thin dark line | Calm and clear |
 | 3 Light tint, large blocks | The border is a row of blocks | Belongs to the style, but heavy |
 | 4 Glowing border | For night and threat | A mood, not the normal look |
-| **5 Colour and small blocks (recommended)** | 2 and 3 together | The land stays visible, and the border speaks the language of the units |
+| **5 Colour and small blocks (decided)** | 2 and 3 together | The land stays visible, and the border speaks the language of the units |
 
 The border says how sure we are, with the `edge` values the realm file already has: a closed row is firm, a row with gaps is a reading, wide gaps are disputed. An ally keeps its stripes in the colour of the empire it follows. When land is taken, a bright front of blocks runs over the ground and leaves the colour behind.
 
@@ -44,8 +44,8 @@ One risk: border blocks could be taken for troops. In the pictures they are much
 
 ![The column, stations with numbers, arrows, chevrons](campaign-map-blocks/movement.jpg)
 
-1. **The army is the arrow (recommended).** The unit stretches into a column that follows the road, Hannibal in front. Behind it a trodden trail stays; ahead a dashed line shows the plan. The column gets shorter as the army shrinks.
-2. **Stations with numbers (recommended for a look back).** The unit stands at each station, smaller each time, with the number beside it as text. A block is never a number of men, so only the text counts.
+1. **The army is the arrow (decided).** The unit stretches into a column that follows the road, Hannibal in front. Behind it a trodden trail stays; ahead a dashed line shows the plan. The column gets shorter as the army shrinks.
+2. **Stations with numbers (decided for a look back).** The unit stands at each station, smaller each time, with the number beside it as text. A block is never a number of men, so only the text counts.
 3. **Large arrows** for plans and overviews of several armies.
 4. **Small chevrons** for supplies and messengers; too weak for an army.
 
@@ -84,15 +84,13 @@ Everything small has a job in the story, or it stays off the map:
 | Scipio's fleet, the empty camp | `scipio-lands-at-massalia`, `scipio-three-days-late` |
 | Shapes of the realms | Readings, as in [the list for the map](../map.md#what-no-fact-backs) |
 
-**Nothing backs the rest yet.** Towns stand where general knowledge puts them. The roads (Via Appia, Flaminia, Aurelia, the coast tracks of Spain and Gaul) are drawn by hand and were not checked for 218 BC. Villages, fields, ships, the mine, camps, the letter and the smoke are invented. Before the first film, Research has to say which roads and ports existed, and the invented things join the list in [map](../map.md#what-no-fact-backs).
+**Roads, towns, ports and the mine** were checked for 218 BC on 26 December 2026 ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)): [which may be shown, which are open, which are dropped](../map.md#roads-ports-and-towns-of-218-bc). The clips and pictures here are older than that check: their Via Aurelia, the Appia beyond Capua, the inland road from Gades, and Vienna, Nemausus, Tolosa and Aleria have no fact. Villages, fields, ships, camps, the letter and the smoke are invented.
 
-## Open for the owner
+## Still open
 
-1. **Size:** A, **B** or C?
-2. **Realms:** 1 to 5; recommended **5**. This would replace the Gilded look.
-3. **Movement:** **1 with 2 for a look back**, and arrows only for plans?
-4. **Life:** all of it, or fewer things? Recommended: all, but villages and ships only when the camera is closer.
-5. **Storytelling:** spotlight, fog and scars first?
+- The further ideas of the list above: season, a stone for each day, brown fields, growing stripes, two views, storms. Each is decided when a video needs it.
+- How strongly units grow when the camera comes closer ([#416](https://github.com/ChrisKre/hannibal-studio/issues/416)).
+- Colours of further peoples and of Syracuse and Massalia.
 
 ## Measured and not tested
 
