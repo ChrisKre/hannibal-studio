@@ -2,14 +2,14 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec); the new script of the Rhône half, `rhone-uebergang-b`, is fact-checked and "ok, not perfect yet" (owner, 22 Dec); it is refined now, and its scenes wait until they can be drawn in the block style (owner, 26 Dec, [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). Step 1 is built up to 1.7 but not closed: the silent test (1.8, [#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) is missing, see [how to close it](design/quality-and-consistency.md#step-1-what-is-missing). The look changed on 26 Dec to the [block style](design/square-formations.md): decided, **not built**, so stills and films still come out in the painted look. A trial of its renderer waits for numbers from the owner's PC ([trial](design/block-renderer-trial.md)).
+**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec); the new script of the Rhône half, `rhone-uebergang-b`, is fact-checked and "ok, not perfect yet" (owner, 22 Dec); it is refined now, and its scenes wait until they can be drawn in the block style (owner, 26 Dec, [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). Step 1 was closed on 26 Dec by the owner; its silent test (1.8, [#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) moved to the Rhône half. The look changed on 26 Dec to the [block style](design/square-formations.md): decided, **not built**, so stills and films still come out in the painted look. A trial of its renderer waits for numbers from the owner's PC ([trial](design/block-renderer-trial.md)).
 
-Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, without a limit since 15 Dec. By the owner's last decisions **Studio app, Export and Scene** are active (15 Dec); Script and Harness have worked since 17 Dec on his word in their threads, and which lanes work after the workshops is [a question to him](design/quality-and-consistency.md#questions-for-the-owner) ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
+Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, without a limit since 15 Dec. **Active** (owner, 26 Dec): **Script and Research** for episode 4; **Map, Scene and Studio app** for the block style's renderer and units; **Export** once a film can be drawn. Harness works on his word in a thread; Library rests ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
 
 | Gate | State | Holds up |
 |---|---|---|
 | G1 Verifier trusted (1.2b), G2 Script (1.3), G3 Map look (1.5), G4 Scene (1.6) | Closed by the owner, 6 Dec | — |
-| G5 Film identical (1.7) | Built and measured in the cloud: the same bytes with 1, 2 and 3 workers (PR 342). [#15](https://github.com/ChrisKre/hannibal-studio/issues/15) was closed on 22 Dec; a run on the owner's PC was not tried | Silent test |
+| G5 Film identical (1.7) | Built and measured in the cloud: the same bytes with 1, 2 and 3 workers (PR 342). [#15](https://github.com/ChrisKre/hannibal-studio/issues/15) was closed on 22 Dec; a run on the owner's PC was not tried | Silent test (on the Rhône half) |
 | G6 Book ingest trusted (one per book) | *The Punic Wars* (6 Dec) and *Hannibal's Dynasty* (7 Dec) approved; *Roman Warfare*, the Smith thesis and *Mastering the West* wait ([#84](https://github.com/ChrisKre/hannibal-studio/issues/84), [#85](https://github.com/ChrisKre/hannibal-studio/issues/85), [#87](https://github.com/ChrisKre/hannibal-studio/issues/87)) | Research on those books |
 | G7 Alps facts ready | Open ([#30](https://github.com/ChrisKre/hannibal-studio/issues/30)) | The script of the Alps half |
 
@@ -35,7 +35,9 @@ As of 26 Dec 2026, checked against the code. `npm run status` prints today's cou
 
 ## Steps
 
-### 1. One true half minute (milestone "1 Half minute")
+### 1. One true half minute (milestone "1 Half minute") ✔
+
+Closed by the owner on 26 Dec 2026, without the silent test, which moved to step 2.
 
 From the ambush to the top of the pass, using only Polybius 3.50–56 and a map of the western Alps. About 30 seconds, so about 65 German words in 4 to 6 beats.
 
@@ -48,10 +50,10 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.4 Fact checker ✔ | `.claude/agents/fact-checker.md`. It sees only the script and the passages. It must find no unsupported sentence in the real script, and catch three errors planted in a copy. Result: real script 0 unsupported (9 supported, 2 partly); planted copy: all three flagged, the night attack and men-for-animals as unsupported, the snow-storm only as partly. After the owner's rewording: 10 supported, 1 partly (the snow) |
 | 1.5 Map ✔ | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills**. Four stills in `renders/map/alps` (overview with notes, stage, ascent, pass); the owner took every recommendation ([decisions](decisions.md)) |
 | 1.6 Scene and preview ✔ | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet. Approved by the owner (gate G4, 6 Dec). The scene was removed on 26 Dec with the old look |
-| 1.7 Film (built) | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes. Built 15 Dec (`npm run film`), measured in the cloud, not on the owner's PC |
-| 1.8 Silent test | Someone watches without sound and says what happened |
+| 1.7 Film ✔ | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes. Built 15 Dec (`npm run film`), measured in the cloud, not on the owner's PC |
+| 1.8 Silent test, moved | Someone watches without sound and says what happened. Done on the Rhône half, once it can be drawn in the block style ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) |
 
-**Done when:** every sentence is `compared`; the fact checker finds no unsupported sentence and catches three planted errors; two renders are identical; a person who watches without sound can say what happened.
+**Done when:** every sentence is `compared`; the fact checker finds no unsupported sentence and catches three planted errors; two renders are identical. (The fifth criterion, the silent test, moved to step 2.)
 
 ### 2. The whole Alps video (milestone "2 Alps video")
 
@@ -63,7 +65,7 @@ The Alps video is the first **episode** with a status (`outline`, `draft`, `revi
 
 Later videos aim at 20 to 40 minutes, planned from the owner's review time per minute measured on this one ([decisions](decisions.md)).
 
-**Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, the owner has approved every questionable fact it uses, all data licences are cleared, the description lists sources and credits, and five people who do not know the project have watched it. Their reactions decide what is built next.
+**Done when:** every fact it uses is verified, every contradiction is resolved, the owner's random sample of about 10 facts has passed, the owner has approved every questionable fact it uses, all data licences are cleared, the description lists sources and credits, someone who watched the Rhône half without sound could say what happened, and five people who do not know the project have watched the video. Their reactions decide what is built next.
 
 ### 3. Cannae
 
@@ -74,7 +76,8 @@ Troops as units of blocks ([block style](design/square-formations.md)), scenery,
 ## Rules that decide later work
 
 - **Rust** comes in only on a measurement: routing every march takes over 30 s, building the terrain over 5 min, or the simulation returns.
-- **The editor** comes in step 2 and is shaped by the owner's corrections to the step 1 preview, not designed ahead of them.
+- **The editor:** the agent makes the scene, the owner corrects it and may add single things (25 Dec). New editor features come from use in a film in production.
+- **A story without a current film** gets the milestone of its film and no `ready`.
 - **Skills** (`research`, `script`, `scene`, `film-review`) are written only after their work has been done once by hand. The first three after step 1, `film-review` after the first draft film.
 
 ## Left out until a video needs it
@@ -85,9 +88,8 @@ The staff and command styles. Calculated terrain and erosion. E-book files (`.ep
 
 | Question | Assumed for now | Needed by |
 |---|---|---|
-| How step 1 is closed: the silent test on the half minute, or on the Rhône half ([options](design/quality-and-consistency.md#step-1-what-is-missing)) | On the Rhône half; milestone 1 closes with that decision | Now |
 | `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"): reword, or keep as a warning | Kept as a warning | Only if the half minute is ever published, which nothing plans |
 | Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | Only if the half minute is ever published, which nothing plans |
-| The rules that no longer match what happens, one by one ([table](design/quality-and-consistency.md#rules-against-practice)) | Old wording stands | [#381](https://github.com/ChrisKre/hannibal-studio/issues/381) |
+| When Read, Verify, Propose and Product owner start again | They stay off (26 Dec) | The owner says |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |
-| Whether the repository stays public; if so, `main` protected on GitHub ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)) | Public and unprotected; agents are told never to push to `main` or merge | Before the paused routines start again |
+| Switch on GitHub's protection of `main`; the repository stays public ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)) | Unprotected; agents are told never to push to `main` or merge | Before the paused routines start again |

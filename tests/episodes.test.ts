@@ -122,7 +122,7 @@ test("review needs a current review without unsupported sentences; draft says wh
   const t = project();
   t.episode({ status: "draft", script: "s" });
   const due = checkProject(t.root).filter((i) => i.where === "episodes/fictus");
-  assert.match(due[0].text, /move it to review/);
+  assert.match(due[0].text, /ready for review/);
   t.episode({ status: "review", script: "s" });
   assert.deepEqual(t.errors(), []);
   t.review("unsupported");

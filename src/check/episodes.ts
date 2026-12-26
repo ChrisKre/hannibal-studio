@@ -207,7 +207,7 @@ export function checkEpisode(p: Project, id: string, e: Episode): Issue[] {
   }
   checkParts(p, e, err, warn);
   for (const x of packagingProblems(p, e)) (x.level === "error" ? err : warn)(x.text);
-  if (e.status === "draft" && !needsFor(p, e, "review").length) warn("the fact-checker finds no unsupported sentence: move it to review");
+  if (e.status === "draft" && !needsFor(p, e, "review").length) warn("the fact-checker finds no unsupported sentence: ready for review, which comes with the owner's yes to the Film");
   out.push(...checkSeen(p, id, e));
   return out;
 }

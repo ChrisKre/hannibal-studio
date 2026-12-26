@@ -18,7 +18,7 @@ How the routines make the series, in the order of the [workflow](workflow.md):
 | Script to film | By hand, in threads | — | Yes 2 (Storyboard), 3 (Film), 4 (Release) |
 | All of it | Product owner | Weekly | A report |
 
-**State on 22 Dec 2026:** Showrunner and Dramaturg are switched on; their first runs are on Saturday, 26 Dec. Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs; the owner says when they start again. The Writer is not switched on.
+**State on 26 Dec 2026:** Showrunner and Dramaturg are switched on; their first runs were on 26 Dec. Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs. **They stay off** (owner, 26 Dec) until he says otherwise. Before they start, their stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10. The Writer is not switched on.
 
 ## What reaches the owner
 
@@ -150,9 +150,9 @@ Proposed to the owner on 17 Dec 2026, not switched on: the script written by han
 
 ## Product owner: weekly
 
-Approved by the owner on 7 Dec 2026 in the project thread; it combines the Groom and Audit ideas of the workflow plan. **Switched on 7 Dec 2026, Sundays at 19:47 Berlin**, as a scheduled task of the project, so it can see the library's reading logs. Refined over time in [#96](https://github.com/ChrisKre/hannibal-studio/issues/96) and its open [design page](design/product-owner-routine.md).
+Approved by the owner on 7 Dec 2026 in the project thread; it combines the Groom and Audit ideas of the workflow plan. **Switched on 7 Dec 2026, Sundays at 19:47 Berlin; off since 20 Dec**, as a scheduled task of the project, so it can see the library's reading logs. Refined over time in [#96](https://github.com/ChrisKre/hannibal-studio/issues/96) and its open [design page](design/product-owner-routine.md).
 
-It recommends; it does not act. It **creates, closes, relabels or moves nothing** on GitHub and changes no decision until the owner has ticked it. Its pull request carries the label `owner-review`, so it never merges itself.
+It recommends; it does not act. It **creates, closes, relabels or moves nothing** on GitHub and changes no decision until the owner has ticked it. Its pull requests carry the label `owner-review`, so they never merge themselves.
 
 1. Read [AGENTS.md](../AGENTS.md), [vision](vision.md), [decisions](decisions.md), [plan](plan.md), [lanes](lanes.md), [handover](handover.md) and this page; run `npm run status` and `npm run queue`. Read the last report in `docs/product/`.
 2. **Apply what the owner ticked** in the last merged report and has not been done yet: create, close, label or move the issues he ticked, exactly as drafted. Nothing he did not tick.
@@ -160,11 +160,12 @@ It recommends; it does not act. It **creates, closes, relabels or moves nothing*
 4. **Issues.** Stale (no activity for 14 days), duplicates, closed by a merged pull request but still open, missing a lane label or a milestone, `ready` but blocked, `in-progress` without an open pull request, gates waiting for the owner, `discussion` issues waiting on him, and open `contradiction` issues. One line each, with the recommended action.
 5. **New issues.** What the plan, the merged work or the routines' pull requests show is missing: a story, a bug, a chore. Each as a draft (title, lane, milestone, acceptance criteria), not created.
 6. **Success per milestone.** For the milestone in production and the next one: are its "Done when" criteria in plan.md measurable, and where does each stand? Propose criteria that are missing or vague (what is measured, how, the threshold). The owner approves; a pull request he asks for writes them into plan.md.
-7. **Next week's sprint.** The stories to label `ready`, in order, within the active lanes (at most three) and the owner's **8 hours a week** of review: estimate his minutes for each gate, `owner-review` pull request and contradiction, and say what is left out to fit.
+7. **Next week's sprint.** The stories to label `ready`, in order, within the active lanes ([plan](plan.md)) and the owner's **8 hours a week** of review: estimate his minutes for each gate, `owner-review` pull request and contradiction, and say what is left out to fit.
 8. **Health.** The Read and Verify pull requests of the week: runs that failed or stopped, open `routine` pull requests, verdict rates, facts added, the queue's coverage.
 9. Write it all to `docs/product/YYYY-MM-DD.md`, actions as checkboxes the owner ticks. Change no other file. `npm run check` and `npm test` must pass. Branch `routine/product-YYYY-MM-DD`, open a pull request labelled `routine` and `owner-review`, whose body is the report's summary: the five things he should decide first, then the rest.
+10. **Rewrite the plan's "Built" and "Current step" and the handover** (owner, 26 Dec 2026, [decisions](decisions.md)) from what step 3 found and today's `npm run status`, checked against the code, in a second pull request: branch `routine/handover-YYYY-MM-DD`, labelled `routine` and `owner-review`, those two files only. It says what is built and where things stand; it changes no step, rule or decision. If the last one is still open, leave it and say so.
 
-Stop without a pull request if the last product owner pull request is still open; say so in the final message.
+Stop without a pull request if the last report's pull request is still open; say so in the final message.
 
 ## Not routines
 

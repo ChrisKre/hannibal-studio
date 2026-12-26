@@ -1,6 +1,6 @@
 # Design topic: quality and consistency of the repository
 
-**Status: open.** Workshop 5 of the five workshops the owner ordered on 25 December 2026; mirrored in the discussion [#383](https://github.com/ChrisKre/hannibal-studio/issues/383). The findings are facts about the repository; the changes to rules are proposals until the owner decides ([questions](#questions-for-the-owner)). Measured on `main` at `a06a322`, in a cloud session, on 25 December, with and without the owner's library. Brought up to date on 26 December for the new look ([below](#the-block-style-26-december)).
+**Status: decided on 26 December 2026** ([answers](#questions-for-the-owner)). Workshop 5 of the five workshops the owner ordered on 25 December 2026; mirrored in the closed discussion [#383](https://github.com/ChrisKre/hannibal-studio/issues/383). The findings are facts about the repository; the changes to rules are now in [decisions](../decisions.md). Measured on `main` at `a06a322`, in a cloud session, on 25 December, with and without the owner's library. Brought up to date on 26 December for the new look ([below](#the-block-style-26-december)).
 
 ## The problem
 
@@ -19,7 +19,7 @@ Every agent starts from `AGENTS.md`, the plan and the handover, and is told they
 The day after this report the owner decided a new look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). It is decided, not built. What that changes here:
 
 - **The findings stand.** Checks, guards, evidence and issues do not depend on the look. The 15 issues closed on 25 December stay closed: none was closed because the painted look had solved it, and the recipes (#74) live on in [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) and [#306](https://github.com/ChrisKre/hannibal-studio/issues/306).
-- **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4 and 9 have new recommendations; question 7 is answered.
+- **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4, 7 and 9 were answered with that in mind.
 - **The rule on identical pictures** is no longer only about a fast preview: today's drawing cannot show the new look, so the film needs a new renderer too. In the [trial](block-renderer-trial.md) the same second gave the same bytes twice on one machine without a graphics card. With one it is not measured.
 - **The ground check** ([#382](https://github.com/ChrisKre/hannibal-studio/issues/382)) looks at one point per counter. A block unit covers an area, so its whole area must be checked.
 - **Old pictures look current.** Storyboard, element pictures, thumbnail and cards show the painted look. Another pull request marks the pages; until then nobody should read them as the look to build.
@@ -79,7 +79,7 @@ Of the 37 real warnings: 15 events no episode tells, 5 moves too fast to follow 
 
 ### Rules against practice
 
-The proposed wording goes into [decisions](../decisions.md) only with the owner's word ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
+The owner took every row on 26 December; the rules now stand in [decisions](../decisions.md) and where each one lives ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
 
 | Rule | Where | What happens | Proposed |
 |---|---|---|---|
@@ -144,19 +144,19 @@ Protect `main` first: five minutes, and it makes the largest gap harmless. Then 
 
 ## Questions for the owner
 
-In the order of what they hold up. *Recommended answers in italics.*
+All answered on 26 December 2026 ([decisions](../decisions.md)): eight on one card, "Yes, but routines stay off", three before it.
 
-1. ~~The locked camera key in `rhone-uebergang.json` on your PC~~ **Settled 26 Dec:** it is gone. The file there is the same as on `main`, and the editor's session folder is empty. Where the key came from can no longer be found out.
-2. **Does the repository stay public?** Everyone can read the scripts before a film is out. *Yes, and protect `main`* ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)). Private again needs GitHub Pro for the same protection.
-3. **Step 1: the silent test on the Rhône half, and milestone 1 closed?** *Yes, once it can be drawn in the block style. Milestone 1 can close now.*
-4. **Which lanes work after the workshops?** *Script and Research for episode 4; Map, Scene and Studio app for the block style's renderer and units; Export when a film can be drawn.*
-5. **When do Read, Verify, Propose and Product owner start again?** *Product owner now, with plan and handover as its new task. Verify and Read after #377 and #378, reading for the Alps before Cannae. Propose last, with corrected instructions.*
-6. **The rule table above: change the rules as proposed?** *Yes, all rows* ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
-7. **When are script and scenes of the Rhône half refined** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375))? **Answered 26 Dec:** the script now, the scenes once they can be drawn in the block style ([decisions](../decisions.md)).
-8. **Close the discussions #104, #199 and #226 as proposed?** *Yes.*
-9. ~~The half-minute scene breaks the pace rule in five moves~~ **Settled 26 Dec:** the scene was removed with the old look. Its script and review stay.
-10. **Test content** ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19), with #20 and #33) has been `ready` since 6 Dec and nobody needed it. *Take `ready` away until a film does.*
-11. **Eleven old branches:** *delete them once the two Read runs are compared and [#405](https://github.com/ChrisKre/hannibal-studio/issues/405) is settled.* `prompt.md` was removed on 26 Dec.
+1. The locked camera key in `rhone-uebergang.json` on the owner's PC: **gone.** The file there is the same as on `main`. Where the key came from can no longer be found out.
+2. Does the repository stay public? **Yes, with `main` protected** ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378), the owner switches it on).
+3. Step 1: **closed; the silent test is done on the Rhône half** ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)).
+4. Which lanes work? **Script and Research for episode 4; Map, Scene and Studio app for the block style; Export when a film can be drawn.**
+5. When do Read, Verify, Propose and Product owner start again? **They stay off for now.** Recommended was the Product owner run at once.
+6. The rule table above: **changed as proposed, all rows** ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
+7. Script and scenes of the Rhône half ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)): **the script now, the scenes once they can be drawn in blocks.**
+8. The discussions #104, #199 and #226: **closed.**
+9. The half-minute scene that breaks the pace rule: **removed with the old look.** Its script and review stay.
+10. Test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19), with [#20](https://github.com/ChrisKre/hannibal-studio/issues/20) and [#33](https://github.com/ChrisKre/hannibal-studio/issues/33)): **no `ready` until a film needs it.**
+11. The old branches: **they stay for now**, until the two Read runs are compared and [#405](https://github.com/ChrisKre/hannibal-studio/issues/405) is settled.
 
 ## Not done
 
