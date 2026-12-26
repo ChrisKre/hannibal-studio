@@ -1,0 +1,41 @@
+# How the studio draws blocks
+
+The [block style](style.md#the-block-style) in the studio's own code. The look is decided there; this page says what is built, how, and what is missing. The order of the rest is in [decisions](decisions.md) (26 December, "one renderer").
+
+![The Rhône crossing from its scene file: Hanno's troops fall on the Volcae from behind while the boats land](block-drawing/crossing.jpg)
+
+## What is drawn
+
+| Where | In blocks |
+|---|---|
+| `npm run studio` | `rhone-uebergang-nah` and `rhone-uebergang`. The river mouth (`rhone-uebergang-muendung`: ships, a wide stage) and the campaign map (`rhone-uebergang-karte`) open in the painted look, and the page says why ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| `npm run scene -- stills SCENE --look blocks`, "Standbild speichern" in the editor | The same scenes, without the graphics card. Without `--look`, stills keep the film's look, still the painted one |
+| Films, the preview page, the Episode pages, the agent's own stills | Not yet ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
+
+The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. Scene files cannot name the new pieces yet (Numidians, light troops, Hannibal's portrait, single people).
+
+## How it works
+
+| Step | File | Tested |
+|---|---|---|
+| What happens at a second | `src/scene/model.ts`, as before | as before |
+| **The ground**, from the stage's built files: heights without the steps of their one byte, metres to the water, woods. A worker does it once when a stage is opened, about 3 s; nothing has to be built again | `src/scene/block-ground.ts` | without a browser |
+| **The drawing plan**: a list of every block, boat, raft and fire with its place, size, side and mark. From the scene, the second and the ground alone | `src/scene/blocks.ts` | without a browser |
+| **The picture**: WebGL2 through three.js 0.170.0, shapes and marks in `block-shapes.ts` | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
+| **The flat layer**: wakes, rings, lines, fires, strikes, arrows, names, captions | `src/web/block-view.ts`, `effects.ts` | with the picture |
+
+Colours, light, the camera's angle and every size come from `data/block-style.json`. The ground lies in squares that are made when they come into view, coarser on wide pictures; trees grow out of the ground between 29 and 19 km of picture width, so that a zoom shows no jump.
+
+The camera looks down at 60 degrees, so a place's pixel depends on its height. Whoever needs one asks `BlockView.px`, and `ground` for the way back; the editor's rings, clicks, drags, pan and zoom do.
+
+## What no fact backs
+
+As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
+
+## Known weak points
+
+- **Not measured on the owner's PC.** The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
+- **Without a graphics card it is slow** (about half a second to two seconds a picture). The editor says so when the browser draws without one.
+- **The Gauls' cross is hard to read** when the unit is small: their uneven rows move the pieces of the mark apart.
+- **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
+- **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).

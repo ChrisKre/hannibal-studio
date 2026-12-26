@@ -23,6 +23,10 @@ const TABLE: [RegExp, Say][] = [
   [/^a film uses "(.+?)", which the owner has not released$/, (m) => `Ein Film benutzt „${m[1]}“, das du noch nicht freigegeben hast.`],
   [/^intent ([\w-]+): (\d+) km in (\S+) days is (\d+) km a day; no army marches (\d+) km a day$/, (m) => `Absicht ${m[1]}: ${m[2]} km in ${m[3]} Tagen sind ${m[4]} km am Tag; kein Heer marschiert ${m[5]} km am Tag.`],
   [/^the elements' default sound "(.+?)" is (wanted, not taken yet|not in the catalogue): a placeholder plays there$/, (m) => `Der übliche Klang „${m[1]}“ ${m[2]!.startsWith("wanted") ? "fehlt noch" : "steht nicht im Katalog"}; dort läuft ein Platzhalter.`],
+  // Why a scene is not drawn in blocks.
+  [/^the campaign map and wide stages are not drawn in blocks yet \(#463\)$/, () => "Die Feldzugskarte und weite Bühnen werden noch nicht in Blöcken gezeichnet (#463)."],
+  [/^blocks draw no (.+) yet \(#435\)$/, (m) => `Blöcke zeichnen noch nicht: ${m[1]} (#435).`],
+  [/^three\.js is not installed, and blocks are drawn with it\. Run: npm ci$/, () => "three.js fehlt, damit werden die Blöcke gezeichnet. Im Terminal: npm ci"],
   // Why a scene cannot open.
   [/^stage ([\w-]+) is not built(?: here)?(?: \(|\. Run: )(npm run map -- build [\w-]+).*$/s, (m) => `Die Bühne ${m[1]} ist auf diesem Rechner noch nicht gebaut. Im Terminal: ${m[2]}`],
   [/^route ([\w-]+) is not built\. Run: (.+)$/, (m) => `Der Weg ${m[1]} ist auf diesem Rechner noch nicht gebaut. Im Terminal: ${m[2]}`],

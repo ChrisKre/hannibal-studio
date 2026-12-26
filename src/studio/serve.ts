@@ -1,5 +1,5 @@
 /**
- * `npm run studio [-- --no-open] [--look fresco | --light day|evening|golden]`
+ * `npm run studio [-- --no-open] [--look painted|fresco | --light day|evening|golden]`
  *                       the editor on a free port: the scenes in content/scenes/, and each one with play, a time slider,
  *                       its beats, pan and zoom, and stills drawn by headless Chrome exactly as `npm run scene -- stills`
  *
@@ -32,7 +32,7 @@ import { createServer, type Server, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 import { body, serveSite } from "../map/stills.ts";
-import { COUNTERS, FILM_LOOK, LIGHTS, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
+import { COUNTERS, EDITOR_LOOK, LIGHTS, needsThree, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
 import { ELEMENTS } from "../scene/elements.ts";
 import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
@@ -79,6 +79,7 @@ export function sceneList(root: string): SceneEntry[] {
 
 /** The look a still is asked for in: what the page shows. Anything the page does not know is fresco. */
 function stillLook(q: URLSearchParams): LookArgs {
+  if (q.get("look") === "blocks") return { look: "blocks" };
   if (q.get("look") !== "painted") return {};
   const [light, counters] = [q.get("light"), q.get("counters")];
   return { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}), ...(counters && COUNTERS.includes(counters) ? { counters } : {}) };
@@ -189,7 +190,7 @@ export interface StudioServerOptions {
 
 /** Starts the editor's server on a free port of 127.0.0.1. */
 export async function startStudio(root: string, opts: StudioServerOptions = {}): Promise<{ server: Server; url: string; studio: Studio }> {
-  const look = opts.look ?? { look: FILM_LOOK };
+  const look = opts.look ?? { look: EDITOR_LOOK };
   const studio = new Studio(root, opts.journal ? { dir: opts.journal } : {});
   const checksOf = (scenes: string[]) => Object.fromEntries(scenes.map((id) => [id, sceneChecks(root, id)]));
   const send = (res: ServerResponse, status: number, value: unknown) => {
@@ -302,9 +303,10 @@ function open(url: string): void {
 
 export async function serveStudio(root: string, args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    const { look, rest } = lookArgs(args, process.env, EDITOR_LOOK);
     const unknown = rest.filter((a) => a !== "--no-open");
     if (unknown.length) throw new Error(`studio takes --no-open and the look options, not ${unknown.join(" ")}`);
+    if (look.look === "blocks") needsThree(sceneSite(root, "none", ""));
     const { url, studio } = await startStudio(root, { look });
     const scenes = sceneList(root);
     console.log(`Studio at ${url}\n${scenes.length} scenes, ${scenes.filter((s) => !s.problem).length} ready to open. Stop with Ctrl+C.`);

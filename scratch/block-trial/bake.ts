@@ -8,7 +8,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { Grid, mosaic, resample, type StageConfig } from "../../src/map/build.ts";
 import { findInput, readInput, readProvenance } from "../../src/map/provenance.ts";
-import { forestAt, hash, riverCells, terrain } from "../../src/web/painted.ts";
+import { forestAt, hash, riverCells } from "../../src/web/ground-shapes.ts";
+import { terrain } from "../../src/web/painted.ts";
 import { THEMES } from "../../src/web/theme.ts";
 
 /** Smooth noise from the film's own hash (painted.ts keeps its copy to itself). */

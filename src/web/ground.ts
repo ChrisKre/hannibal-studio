@@ -95,10 +95,10 @@ export function texture(ctx: CanvasRenderingContext2D): void {
 }
 
 /** Footer the licence asks for wherever the picture is shown. */
-export function credit(ctx: CanvasRenderingContext2D, scale: number, more?: string): void {
+export function credit(ctx: CanvasRenderingContext2D, scale: number, more?: string, ink = "rgba(50,25,17,0.75)"): void {
   const text = "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved";
   ctx.font = `${8.5 * scale}px sans-serif`;
-  ctx.fillStyle = "rgba(50,25,17,0.75)";
+  ctx.fillStyle = ink;
   ctx.textAlign = "right";
   ctx.fillText(text, ctx.canvas.width - 8 * scale, ctx.canvas.height - 6 * scale);
   // A second notice, for data only some pictures show (place positions from a gazetteer).

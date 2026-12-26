@@ -11,11 +11,16 @@ import { LAYERS, type Painted, paintShared, paintStage, type RealmsInput } from 
 import { loadFonts } from "./signs.ts";
 import { COUNTER_STYLES, type Look, RUNGS, THEMES, themeFor } from "./theme.ts";
 
-/** The look a page asks for in its address: `look=painted`, and `light=day|evening|golden` for a rung other than the theme's
+/** The look a page asks for in its address: `look=blocks`, or `look=painted`, and `light=day|evening|golden` for a rung other than the theme's
  * own, `layer=woods` for one layer alone. */
 export function lookOf(q: URLSearchParams): Look {
   const look = q.get("look") ?? "fresco";
-  if (look !== "fresco" && look !== "painted") throw new Error(`no look "${look}": fresco or painted`);
+  if (look !== "fresco" && look !== "painted" && look !== "blocks") throw new Error(`no look "${look}": blocks, painted or fresco`);
+  if (look === "blocks") {
+    const other = ["light", "layer", "counters", "signs"].find((k) => q.has(k));
+    if (other) throw new Error(`--${other} goes with --look painted`);
+    return { look };
+  }
   const light = q.get("light");
   if (light !== null && !(RUNGS as readonly string[]).includes(light)) throw new Error(`no light "${light}": ${RUNGS.join(", ")}`);
   if (light !== null && look === "fresco") throw new Error("fresco has one light; --light goes with --look painted");
@@ -50,6 +55,20 @@ export async function loadScene(name: string, look: Look = { look: "fresco" }, s
  * With a `store` (the editor) the stage and its paintings are kept from load to load and painted in the background.
  */
 export async function loadSceneFile(file: SceneFile, script: Script, route: RouteFile | null, look: Look = { look: "fresco" }, seconds: Record<string, number> = {}, store?: PaintStore): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+  let why: string | null = null;
+  if (look.look === "blocks") {
+    const stage = await json<Assets["stage"]>(`/stages/${file.stage}/stage.json`);
+    // Loaded only for blocks, so that the older looks need neither three.js nor the block style's numbers.
+    const { notInBlocks } = await import("../scene/blocks.ts");
+    why = notInBlocks(file, stage.box.cell);
+    if (!why) {
+      const { blockView } = await import("./block-view.ts");
+      const blocks = await blockView(`/stages/${file.stage}`);
+      return { scene: resolve(file, script, route, seconds, stageNamed(stage)), assets: { stage, blocks } as Assets, script };
+    }
+    if (!look.orPainted) throw new Error(why);
+    look = { look: "painted" };
+  }
   const map = store ? await store.stage(file.stage) : await load(`/stages/${file.stage}`);
   const scene = resolve(file, script, route, seconds, stageNamed(map.stage));
   const stage = map.stage as Assets["stage"];
@@ -57,6 +76,7 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   const snow = () => snowSheet(stage, map.relief, spot, lying);
   let ground: HTMLCanvasElement | undefined;
   const assets: Assets = {
+    ...(why ? { notInBlocks: why } : {}),
     ...map,
     stage,
     // Only fresco draws this sheet, so it is painted when it is first asked for.

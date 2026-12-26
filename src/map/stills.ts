@@ -17,6 +17,9 @@ export const CHROME_FLAGS = [
   "--headless=new",
   "--disable-gpu",
   "--disable-gpu-compositing",
+  // WebGL (the block style) is drawn by the processor too, so that every machine gives the same picture.
+  "--use-angle=swiftshader",
+  "--enable-unsafe-swiftshader",
   "--disable-accelerated-2d-canvas",
   "--font-render-hinting=none",
   "--disable-lcd-text",
@@ -48,24 +51,30 @@ export const body = (req: IncomingMessage) =>
 /** What a studio page is served from: folders by URL prefix ("web" → src/web …) and the module the page starts. */
 export interface Site {
   dirs: Record<string, string>;
+  /** Single files by address, outside those folders. */
+  files?: Record<string, string>;
   entry: string;
 }
 
 /** The stage pages: the browser code, and one stage's built files. */
 export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), voice: join(root, "src", "voice"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map") }, entry });
 
+/** Where a page finds three.js, by the name its modules use. */
+const IMPORTS = `<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>`;
+
 /** Serves a GET for a site: .ts with its types stripped, other files as they are, nothing outside the folders. */
 export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse): void {
   const path = decodeURIComponent(new URL(req.url ?? "/", "http://localhost").pathname);
   if (path === "/") {
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    res.end(`<!doctype html><meta charset="utf-8"><title>Hannibal studio</title><style>html,body{margin:0;background:#000}</style><script>addEventListener("error",(e)=>fetch("/fail",{method:"POST",body:e.message+" at "+e.filename+":"+e.lineno}))</script><script type="module" src="${site.entry}"></script>`);
+    res.end(`<!doctype html><meta charset="utf-8"><title>Hannibal studio</title><style>html,body{margin:0;background:#000}</style><script>addEventListener("error",(e)=>fetch("/fail",{method:"POST",body:e.message+" at "+e.filename+":"+e.lineno}))</script>${site.dirs.three ? IMPORTS : ""}<script type="module" src="${site.entry}"></script>`);
     return;
   }
   const m = /^\/([\w-]+)\/(.+)$/.exec(path);
   const dir = m ? site.dirs[m[1]!] : undefined;
-  const file = dir && normalize(join(dir, m![2]!));
-  if (!dir || !file || !file.startsWith(normalize(dir) + sep) || !existsSync(file) || !statSync(file).isFile()) {
+  const single = site.files?.[path];
+  const file = single ?? (dir && normalize(join(dir, m![2]!)));
+  if (!file || (!single && !file.startsWith(normalize(dir!) + sep)) || !existsSync(file) || !statSync(file).isFile()) {
     res.statusCode = 404;
     res.end();
     return;
@@ -74,7 +83,7 @@ export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse)
     res.setHeader("Content-Type", "text/javascript; charset=utf-8");
     res.end(stripTypeScriptTypes(readFileSync(file, "utf8")));
   } else {
-    res.setHeader("Content-Type", file.endsWith(".json") ? "application/json" : "application/octet-stream");
+    res.setHeader("Content-Type", file.endsWith(".json") ? "application/json" : file.endsWith(".js") ? "text/javascript; charset=utf-8" : "application/octet-stream");
     res.end(readFileSync(file));
   }
 }

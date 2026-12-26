@@ -1,6 +1,6 @@
 # Design topic: a fast editor for the block style
 
-**Status: open.** Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. **Decided** is the look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). **Not decided** is how it is drawn; that is this page. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
+**Status: decided on 26 December, being built** ([decisions](../decisions.md)); open is only whether the graphics card may draw the film. Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. The look is dark 3D ground from high above, troops as units of blocks ([square-formations](square-formations.md)); this page is about how it is drawn. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
 
 **Measured on the owner's PC on 26 December:** it is fast enough, see [below](#will-it-work-on-the-owners-pc).
 
@@ -163,20 +163,11 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 - **Memory and loading** of several stages in one film are not measured.
 - **three.js is a new package**, with a fixed version, because another version may change the film's bytes.
 
-## Draft decision, for the owner to accept or change
+## Decided
 
-Not in [decisions.md](../decisions.md). Asked on 26 December, with the PC's numbers. Proposed text:
+One renderer, and no Rust for now: [decisions](../decisions.md), 26 December. What is drawn with it so far: [block-drawing](../block-drawing.md).
 
-> | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version). The painted and fresco drawing go once every scene has moved. | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
-> | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
-
-Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended since the second measurement: decide it with the first film (step 3), not now. Before the film moves to the card, two things have to be shown on the owner's PC: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes, every time and after a restart. The wide campaign map already failed this once.
-
-## Questions for the owner
-
-1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 9.
-2. **May the graphics card draw the film?** Recommended: decide at step 3, with a test film. The rule of 5 December (card off) stands until then. The editor uses the card in any case.
-3. ~~May step 1, the repairs, start?~~ **Yes** (owner, 26 December). #428 and #429 are repaired in this page's pull request, #384 to #388 in the usability workshop's.
+**Still open: may the graphics card draw the film?** Recommended: decide it with a test film (step 3). Two things have to be shown on the owner's PC first: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes, every time and after a restart. The wide campaign map already failed this once.
 
 ---
 

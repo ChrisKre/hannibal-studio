@@ -1,5 +1,6 @@
 /**
  * `npm run scene -- stills SCENE [T…]`       stills at those seconds (or three in every beat) into renders/scenes/SCENE
+ *      `--look blocks`                       in the block style (docs/style.md); the film still draws the painted look
  *      `--look fresco`                       in the old fresco look instead of the painted one (docs/style.md)
  *      `--light day|evening|golden`          a rung of the light ladder other than the theme's own
  *      `--layer woods`                       one painted layer alone, without the signs
@@ -24,7 +25,7 @@ export interface LookArgs {
   counters?: string;
   signs?: boolean;
 }
-export const LOOKS = ["fresco", "painted"];
+export const LOOKS = ["fresco", "painted", "blocks"];
 export const LIGHTS = ["day", "evening", "golden"];
 export const COUNTERS = ["wood-worn", "wood-clean"];
 export const LAYER_IDS = ["ground", "land", "rivers", "path", "woods", "realms", "snow", "light", "paper"];
@@ -48,6 +49,9 @@ function swallowed(args: string[], env: Record<string, string | undefined>): str
 /** The look the film is made in (owner, 7 Dec 2026): what a scene's stills and the preview draw unless told `--look fresco`. */
 export const FILM_LOOK = "painted";
 
+/** The look the editor opens in (owner, 26 Dec 2026): blocks, and painted for a scene blocks cannot draw yet. */
+export const EDITOR_LOOK = "blocks";
+
 /** The options of a command line. `unlessSaid` is the look when no `--look` is given; without it that is fresco. */
 export function lookArgs(given: string[], env: Record<string, string | undefined> = process.env, unlessSaid?: string): { look: LookArgs; rest: string[] } {
   const args = swallowed(given, env);
@@ -65,6 +69,12 @@ export function lookArgs(given: string[], env: Record<string, string | undefined
     } else rest.push(a);
   }
   if (look.look === "fresco") delete look.look;
+  if (look.look === "blocks") {
+    // An option of the painted look asks for it, where nobody said blocks.
+    const other = (["light", "layer", "counters", "signs"] as const).find((k) => look[k]);
+    if (other && args.includes("--look")) throw new Error(`--${other} goes with --look painted`);
+    if (other) look.look = "painted";
+  }
   if (look.light && !look.look) throw new Error("fresco has one light; --light goes with --look painted");
   if ((look.counters || look.signs) && !look.look) throw new Error("wood counters and the sign sheet belong to the painted look; --counters and --signs go with --look painted");
   if (look.layer && !look.look) throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
@@ -95,9 +105,15 @@ export function loadScene(root: string, name: string): Scene {
  * `stages` holds every built stage, so that one server can show scenes on different stages; `map` is the scene's own. */
 export function sceneSite(root: string, stage: string, entry: string, code = root): Site {
   return {
-    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content") },
+    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), map: join(root, "data", "cache", "map", stage), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three") },
+    files: { "/data/block-style.json": join(code, "data", "block-style.json") },
     entry,
   };
+}
+
+/** Refuses where the block style's drawing library is missing: a checkout that has not run `npm ci` since it was added. */
+export function needsThree(site: Site): void {
+  if (!existsSync(join(site.dirs.three!, "build", "three.module.js"))) throw new Error("three.js is not installed, and blocks are drawn with it. Run: npm ci");
 }
 
 /** Three moments in every beat: early, middle, late. */
@@ -107,6 +123,7 @@ export async function sceneStills(root: string, name: string, times: number[], s
   const s = loadScene(root, name);
   if (!existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) throw new Error(`stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`);
   const site = sceneSite(root, s.file.stage, "/web/render.ts");
+  if (look.look === "blocks") needsThree(site);
   const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lookQuery(look)}`;
   return drawInChrome(root, site.dirs.map!, out, query, 300000, site);
 }
@@ -151,7 +168,7 @@ export async function scene(root: string, args: string[]): Promise<number> {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--look blocks | --look fresco | --light day|evening|golden | --layer LAYER | --counters wood-worn|wood-clean | --signs]");
   return 1;
 }
 

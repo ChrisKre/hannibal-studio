@@ -158,7 +158,7 @@ const clock = (iso: string | null) => (iso ? new Date(iso).toLocaleString("de-DE
 export async function main(): Promise<void> {
   const query = new URLSearchParams(location.search);
   const name = query.get("scene")!;
-  const look = lookOf(query);
+  const look = { ...lookOf(query), orPainted: true };
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
   // The stage and its paintings stay from edit to edit; what is missing is painted by workers (#369, #370, #371).
@@ -512,9 +512,17 @@ export async function main(): Promise<void> {
     showInspector();
     redraw();
   };
+  /**
+   * Where things are in the picture as it is drawn (blocks stand on raised ground seen from a slant), and how far from
+   * them a click still means them. The camera is pointed first, since a click may come before the next picture.
+   */
+  const spotsNow = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
+    assets.blocks?.aim(v, canvas.width, canvas.height);
+    return spots(scene, m, v, canvas.width, canvas.height, scale, assets.blocks && ((p) => assets.blocks!.px(p)));
+  };
   /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
-    const shown = spots(scene, m, v, canvas.width, canvas.height, scale);
+    const shown = spotsNow(m, scale, v);
     for (const p of shown.filter((x) => checks.objects[x.target])) {
       ctx.save();
       ctx.strokeStyle = "#ff6a4a";
@@ -585,9 +593,18 @@ export async function main(): Promise<void> {
 
   /** The tiles the scene's own camera will need, painted ahead while nothing else is asked for. */
   const paintAhead = () => {
+    if (assets.blocks) return;
     const views: View[] = [];
     for (let s = 0; s <= scene.seconds; s++) views.push(momentOf(scene, s).view);
     store.ahead(views, canvas.width, canvas.height, Math.min(canvas.width, canvas.height) / UNITS);
+  };
+  /** What the owner should know of how this scene is drawn: still the old look, or slowly. */
+  const saysLook = () => {
+    if (assets.notInBlocks) say("look", `Diese Szene ist noch im alten Look gezeichnet: ${german(assets.notInBlocks)}`);
+    else if (assets.blocks && !assets.blocks.card) {
+      assets.blocks.ss = 1;
+      say("look", "Dieser Browser zeichnet ohne Grafikkarte, deshalb ist der Editor langsam. In Chrome unter Einstellungen › System „Grafikbeschleunigung verwenden“ einschalten.", "bad");
+    } else say("look", null);
   };
   let loading = 0;
   /**
@@ -606,6 +623,7 @@ export async function main(): Promise<void> {
     if (mine !== loading) return;
     say("load", null);
     ({ scene, assets, script } = next);
+    saysLook();
     slider.max = String(scene.seconds);
     title.textContent = scene.file.title;
     buildBeats();
@@ -626,7 +644,14 @@ export async function main(): Promise<void> {
     const m = momentOf(scene, t);
     const v = view ?? m.view;
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
-    const by: [number, number] = [Math.round((dx / scale) * v.mpu), Math.round((-dy / scale) * v.mpu)];
+    // On raised ground the way goes from the place under the thing to the place under the pointer.
+    const over = (): [number, number] => {
+      const at = spotsNow(m, scale, v).find((x) => x.target === target);
+      if (!assets.blocks || !at) return [(dx / scale) * v.mpu, (-dy / scale) * v.mpu];
+      const [p, q] = [assets.blocks.ground(at.x, at.y), assets.blocks.ground(at.x + dx, at.y + dy)];
+      return [q[0] - p[0], q[1] - p[1]];
+    };
+    const by = over().map(Math.round) as [number, number];
     const o = all.find((x) => x.target === target)!;
     const ops: Record<string, unknown>[] = [];
     const text = /^texts\/(\d+)$/.exec(target);
@@ -845,6 +870,8 @@ export async function main(): Promise<void> {
   let down: { x: number; y: number } | null = null;
   /** Pixels a pressed pointer may tremble and still be a click. */
   const CLICK = 4;
+  /** Ground metres up the picture for one across: more than one where the camera looks down slanted. */
+  const lean = () => (assets.blocks ? assets.blocks.lean : 1);
   /** Canvas pixels of a pointer event. */
   const canvasAt = (e: PointerEvent) => {
     const r = canvas.getBoundingClientRect();
@@ -858,7 +885,7 @@ export async function main(): Promise<void> {
       const m = momentOf(scene, t);
       const scale = Math.min(canvas.width, canvas.height) / UNITS;
       const p = canvasAt(e);
-      if (hit(spots(scene, m, view ?? m.view, canvas.width, canvas.height, scale).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
+      if (hit(spotsNow(m, scale, view ?? m.view).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
         moving = { dx: 0, dy: 0, alt: e.altKey };
         canvas.setPointerCapture(e.pointerId);
         return;
@@ -883,7 +910,7 @@ export async function main(): Promise<void> {
     if (!view) return;
     const unit = canvas.clientHeight / UNITS;
     view.x -= ((e.clientX - drag.x) / unit) * view.mpu;
-    view.y += ((e.clientY - drag.y) / unit) * view.mpu;
+    view.y += ((e.clientY - drag.y) / unit) * view.mpu * lean();
     drag = { x: e.clientX, y: e.clientY };
     redraw();
   });
@@ -902,7 +929,7 @@ export async function main(): Promise<void> {
       const k = canvas.width / r.width;
       const m = momentOf(scene, t);
       const scale = Math.min(canvas.width, canvas.height) / UNITS;
-      select(hit(spots(scene, m, view ?? m.view, canvas.width, canvas.height, scale), (e.clientX - r.left) * k, (e.clientY - r.top) * k, 22 * scale));
+      select(hit(spotsNow(m, scale, view ?? m.view), (e.clientX - r.left) * k, (e.clientY - r.top) * k, 22 * scale));
     }
     down = null;
     drag = null;
@@ -917,7 +944,7 @@ export async function main(): Promise<void> {
       const unit = r.height / UNITS;
       // Keep the point under the pointer where it is.
       const [ux, uy] = [(e.clientX - r.left - r.width / 2) / unit, (e.clientY - r.top - r.height / 2) / unit];
-      view = zoomed(view!, assets.stage.box, e.deltaY, e.deltaMode, ux, uy);
+      view = zoomed(view!, assets.stage.box, e.deltaY, e.deltaMode, ux, uy * lean());
       redraw();
     },
     { passive: false },
@@ -926,7 +953,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${assets.blocks ? "&look=blocks" : look.look === "painted" || assets.painted ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");
@@ -941,6 +968,7 @@ export async function main(): Promise<void> {
     paintAhead();
   });
   size();
+  saysLook();
   setFree(false);
   setTime(t);
   showLayers();

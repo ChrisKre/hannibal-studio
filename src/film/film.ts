@@ -246,6 +246,7 @@ const option = (rest: string[], name: string): string | undefined => {
 export async function film(root: string, args: string[]): Promise<number> {
   try {
     const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    if (look.look === "blocks") throw new Error("films are not drawn in blocks yet (#455)");
     const size = option(rest, "--size") ?? "3840x2160";
     const m = /^(\d+)x(\d+)$/.exec(size);
     if (!m) throw new Error("--size takes WIDTHxHEIGHT, e.g. 3840x2160");
