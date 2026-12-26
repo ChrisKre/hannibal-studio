@@ -8,6 +8,23 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 |---|---|
 | **The films go towards a map seen from above, with adventure moments** (owner's pick on a card, 25 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [design](design/adventure-style.md)): battles stay on the map, with formations and heroes; puzzles, councils and faces come in at two to four moments an episode. Not picked: everything in pixels, everything from the side, no adventure moments | His idea of 25 December, held against what he had already chosen: a channel about battles and strategy, formations instead of counters, a camera high above |
 | **The look is serious, dark and fierce, in an anime style with a 3D feel, not a cute cartoon** (owner, 25 Dec, later the same evening, thread "Explore a map with more depth", after he turned down the shared cartoon style). He prefers the earlier 3D terrain, wants troops that match it instead of flat ones, and more serious faces; he named "Attack on Titan" as an example of the mood. On 26 December he set the style: dark 3D ground, units of blocks, a portrait square for Hannibal; that decision has its own section (pull request [#445](https://github.com/ChrisKre/hannibal-studio/pull/445)). The code draws the painted look until the new renderer exists | The flat troops did not match the 3D terrain, and the cartoon faces were not serious enough |
+## 26 December 2026: the look is dark 3D ground with units of blocks
+
+Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of moving pictures: "for now this new style is set. I approve with all your proposals. We need to update that across the whole project." He expects adjustments at later stages. The rules, pictures and weak points are in [square-formations](design/square-formations.md).
+
+| Decision | Why |
+|---|---|
+| **The film's look is the dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows.** It replaces the painted evening look (7 Dec) as the look we design in. The code still draws the painted look until the new renderer exists | He liked the 3D ground and the dark tone; flat pieces on it did not match |
+| **Troops are units of solid blocks that carry the counter's mark.** They replace the wood counters, their two styles and the cracking counter in fights (7 and 8 Dec) | Depth and richer movement, while foot and horse stay readable |
+| **Block means troops, a round piece means one person, a portrait square means a main character.** Hannibal is a portrait with eight small guards, four on wide maps. The guard is a guess and is marked as one | One rule the viewer learns once |
+| **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
+| **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
+
+## 25 December 2026: the map is seen from high above
+
+| Decision | Why |
+|---|---|
+| **No tilted camera. The view is top-down, the camera angle high** (owner, 25 Dec, thread "Explore a map with more depth", on the pictures of [#407](https://github.com/ChrisKre/hannibal-studio/issues/407)). Look C is dropped and its story [#412](https://github.com/ChrisKre/hannibal-studio/issues/412) closed; "later with tilt in 3D" is gone from the vision. Whether mountains and trees stand up a little in that view (look B) or not (look A) is still open | The owner's words: "I'd like to get rid of the tilted camera look. It should be top-down. Camera angle high." |
 
 ## 25 December 2026: what the scene editor is for
 
