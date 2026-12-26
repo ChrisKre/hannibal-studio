@@ -154,7 +154,7 @@ The owner asked whether facts should live in a database, perhaps a graph databas
 - **A query index is rebuilt from the files** on each run, in seconds: in memory, or SQLite (Node 22 ships `node:sqlite`, so no new language or server). It is never edited and never committed; deleting it loses nothing.
 - **Agents read through a few read-only query commands** (or one tool that wraps them), for example: `facts --place allobrogian-town`, `timeline --from 218-09 --to 218-12`, `thread elephants`, `callbacks --episode 12`, `uses --fact town-taken` (which scripts and episodes use it).
 - **Agents write only through files and pull requests**, as today, so `npm run check`, the verifier and the owner see every change.
-- **A real graph database** (e.g. Neo4j) is worth it only at tens of thousands of facts across several campaigns. The index can be swapped then without changing the files. Discussed later in [#104](https://github.com/ChrisKre/hannibal-studio/issues/104).
+- **A real graph database** (e.g. Neo4j) is worth it only at tens of thousands of facts across several campaigns. The index can be swapped then without changing the files. Decided so on 7 December; the discussion [#104](https://github.com/ChrisKre/hannibal-studio/issues/104) is closed until that size is in sight.
 
 ## How the screenwriter would use it
 
