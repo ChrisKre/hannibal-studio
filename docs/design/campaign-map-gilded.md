@@ -4,6 +4,8 @@
 
 **Replaced for new pictures on 26 December 2026** by [the campaign map in the block style](campaign-map-blocks.md): colour that fades inwards from a border of small blocks. The shapes, the border lines and how sure each stretch is carry over. The code still draws the Gilded look until the new renderer exists.
 
+**Since 26 December 2026** the film's look is the [block style](../style.md#the-block-style) (decided, not built). Whether these plates and gold edges stay on the dark 3D ground is **open**; the recommendation is to keep them after one test picture. Until then this page holds.
+
 ![The campaign map in the Gilded look, 218 BC; three test realms are invented](campaign-map/hero.jpg)
 
 The test realms on the stills (Regnum Aquilae in Gaul, Foedus Montanum in the Alps, Regnum Solis in Numidia) are **invented** to try colours and edges. They are not history and never go into `data/map/realms/`.

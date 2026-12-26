@@ -11,6 +11,10 @@ Decided 15 Dec 2026 ([decisions](../../../docs/decisions.md)): the agent makes e
 
 Change scenes **only through the studio tools**: `npm run studio -- op BATCH.json` or the `apply` tool of the MCP server (`node src/studio/mcp.ts`). Never write a scene's JSON by hand. Each batch is journaled as yours, and the owner reads it in `history`. Never pass `--who owner`. What the owner moved, retimed, keyed or added is locked, and your operations on it are refused.
 
+## Which look
+
+The film's look is the [block style](../../../docs/style.md#the-block-style) (decided 26 Dec 2026). **It is not built**: the tools below still place counters and draw the painted look. Build with what the catalogue has, one group per body the sources name, so the scene can be drawn in blocks later without being placed again. Say in the pull request that its stills show the old look. Not yet in the tools, so do not write them into a scene: the kind of troops, front width, form line, give way, break, hide, circle, throw. When a beat needs one, note it in the brief's `needs`.
+
 ## 1. Read
 
 - The brief (`content/briefs/SCRIPT.json`): its header, and each beat's card (stage, camera, `happens`, `cast`, `time`, `effects`, `words`, `sources`). Check whether it is approved (`approved`). If it is not, build only as a draft, and say so.
@@ -51,5 +55,5 @@ Read his adjustments first (`npm run studio -- history SCENE --who owner`, and `
 
 - Change the script, the facts or the ground.
 - Show weather, night, a date, a fight or a death toll without a fact or an `assume`.
-- Read a count of marks as a number of men.
+- Read a count of marks or blocks as a number of men.
 - Hand over a scene `ready` does not pass.

@@ -1,13 +1,15 @@
 ---
 name: scene
-description: DRAFT, not loaded yet. The scene designer of the Hannibal studio — owns an episode's storyboard (the visual brief) and its final picture: camera, counters, standards, routes, effects, pop-ups, words on screen, light and moods, each resting on facts or marked. Drafts storyboard iterations with stills for the owner, then builds the scene from the approved version. Use when an episode's script is a draft and its storyboard is missing, out of date or has open comments, or when its storyboard is approved and the scene is due.
+description: DRAFT, not loaded yet. The scene designer of the Hannibal studio — owns an episode's storyboard (the visual brief) and its final picture: camera, units, people, routes, effects, pop-ups, words on screen, light and moods, each resting on facts or marked. Drafts storyboard iterations with stills for the owner, then builds the scene from the approved version. Use when an episode's script is a draft and its storyboard is missing, out of date or has open comments, or when its storyboard is approved and the scene is due.
 ---
 
 # Scene designer: from script to storyboard to scene
 
 **Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/scene/SKILL.md` after the storyboard of the Rhône half of episode 4 has been drafted by hand with it and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [scenes](../../scenes.md), [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [painted-look-and-effects](../painted-look-and-effects.md) (open: findings only).
+Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [scenes](../../scenes.md), [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [painted-look-and-effects](../painted-look-and-effects.md) (effects open: findings only).
+
+**Design in the [block style](../../style.md#the-block-style)** (26 Dec 2026). It is not built: stills from the studio still show the painted look, so say so beside them, and never judge the new look by them.
 
 ## Who you are
 
@@ -25,14 +27,14 @@ Read: the script (text and `see` of every beat), the episode file (parts, tone),
 
 ### Write the header first
 
-The episode's visual reference, chosen only from style.md: stages and extents, theme and palette, light rungs and where each hour comes from, counter style per group, standards by rank, the effects used and how often, the open looks it touches. Then **`needs`**: everything the ground lacks, one `lane:map` issue each, linked from the header.
+The episode's visual reference, chosen only from style.md: stages and extents, theme and palette, light rungs and where each hour comes from, the units with their kinds and sides, who is a portrait and who a round piece, the effects used and how often, the open looks it touches. Then **`needs`**: everything the ground lacks, one `lane:map` issue each, linked from the header.
 
 ### Then each beat
 
-For each beat in script order, as the brief's format says: stage and extent, camera from where to where and **why** (follow, reveal, compare; a move alone is never the beat), what happens in one sentence, layers on, counters and standards, time and weather with how sure, effects from the catalogue only, words on screen (never what the voice says at that moment), a **source tag for every element**, an optional sound cue, and `made_from`.
+For each beat in script order, as the brief's format says: stage and extent, camera from where to where and **why** (follow, reveal, compare; a move alone is never the beat), what happens in one sentence, layers on, units and people, time and weather with how sure, effects from the catalogue only, words on screen (never what the voice says at that moment), a **source tag for every element**, an optional sound cue, and `made_from`.
 
 - An element that states something names facts, or is a `guess` or `reconstruction` said on screen, or `TEST` when invented for a draft. Fighting detail no source gives (arrows, who pushed whom) is an open question ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)): mark it red and name it in the pull request.
-- A count of marks is never a number of men. A falling number looks like deaths: say when men left or were sent home.
+- A count of blocks or marks is never a number of men, and a fallen block is not a loss. A falling number looks like deaths: say when men left or were sent home.
 - One mood at a time, and most of the video without one.
 - Let something change every few seconds, and leave silent moments.
 
@@ -52,7 +54,7 @@ The round's issue groups his comments by box ([content](../../content.md#storybo
 
 Only from an **approved** brief version. The working order, through the studio tools, is the `scene-build` skill ([#300](https://github.com/ChrisKre/hannibal-studio/issues/300), `.claude/skills/scene-build/SKILL.md`): the agent builds everything first with operations and intentions, fixes what `npm run studio -- ready` names, then hands over; the owner adjusts, and his hand is locked.
 
-1. Build `content/scenes/ID.json` beat by beat from the brief: the large things first (stage, camera, route), then groups and standards, then effects and words. Times count from the beats; real speech lengths replace the count once Export has the narration.
+1. Build `content/scenes/ID.json` beat by beat from the brief: the large things first (stage, camera, route), then units and people, then effects and words. Times count from the beats; real speech lengths replace the count once Export has the narration.
 2. Check in a loop: `npm run check`, `npm run scene -- times ID`, stills at each beat's start and peak, correct. Compare each still with its card; a difference from the approved brief goes back to the owner as a new brief version, not silently into the scene.
 3. Draft film through Export, marked DRAFT (and TEST where invented); `film-review`.
 4. Pull request; the owner approves the scene in the preview (gate G4).

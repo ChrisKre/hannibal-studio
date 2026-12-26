@@ -54,13 +54,13 @@ The owner asked whether the map designer needs a style document per episode. **R
 | Header field | Says | Example (Rhône half) |
 |---|---|---|
 | `stages` | Which maps, with the extent each beat range needs | Campaign map (Spain to the Po); a new Rhône stage around the crossing |
-| `theme` | Campaign theme and palette (A by default; the two alternatives only per scene, never mixed) | Hannibal, palette A |
+| `theme` | Campaign theme and palette (A by default; the two alternatives only per scene, never mixed) | Hannibal |
 | `light` | The rungs of the light ladder used, and where the hour comes from | Evening default; night for the crossing only where a fact gives night |
-| `counters` | Worn or clean, plain or hero, per group | Worn; hero for the elephants' rafts |
-| `standards` | Who carries which rank | Hannibal rank 1; Scipio rank 1; Hanno rank 2 |
+| `counters` | The units: kind of troops and side ([block style](../style.md#the-block-style), 26 Dec; before: worn or clean, plain or hero) | Carthage's foot and Numidian horse; the Volcae as Gauls |
+| `standards` | Who is a portrait, who a round piece (26 Dec; before: which rank of standard) | Hannibal a portrait with his guard; Hanno a round piece |
 | `needs` | What the ground lacks, each one an issue for the Map lane | Rhône stage with river width; boats and rafts as signs; the far bank's Gauls' camp |
 | `effects` | Which effects from the catalogue the episode uses, and how often | Arrows once, at the crossing |
-| `open` | Looks still open in style.md that this episode touches, with their issue | Rank 3 standard (#143); tags in film (#145) |
+| `open` | Looks still open in style.md that this episode touches, with their issue | Whether standards stay (#143); tags in film (#145) |
 
 So the map designer always has one place to look per episode, the scene designer fills it, and the owner sees it at the top of the storyboard tab.
 

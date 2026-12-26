@@ -4,6 +4,8 @@
 
 **Brought in line on 26 December** with the owner's decision for the block style ([decisions](../decisions.md), [square-formations](square-formations.md)): the wireframes show units of blocks, and what the owner does with a unit is added as U15 to U17. Handling units is [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) and [#457](https://github.com/ChrisKre/hannibal-studio/issues/457). The findings below were made on 25 December in the editor as it is, which still draws the painted look.
 
+**Since 26 December 2026** the film's look is the [block style](../style.md#the-block-style) (decided, not built). The bugs and slices that are not about drawing stand; those that polish the drawing of counters should wait for the renderer.
+
 ## The problem
 
 The owner finds the editor hard to understand and buggy, and does not know what is possible in it. No session of the editor has ever reached the repository: there is no `edit/…` branch or pull request on GitHub, and `content/corrections/` holds one entry, a music pick, and none by hand. The editor's stories were all closed on 15 December. They were tested piece by piece on invented scenes; there is no record of a person correcting a real scene with it from start to finish.
