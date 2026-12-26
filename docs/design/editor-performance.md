@@ -10,7 +10,8 @@
 2. **The editor stays.** Its page, operations, journal, undo, lock and checks do not care how the picture is made. What changes is the picture, and what a unit offers.
 3. **A unit is one thing.** The owner turns it, widens it and picks what it does. The blocks follow by a formula.
 4. **The film is quick with the graphics card**, about 0.03 s for a 4K picture, and slow without it, about 5 s in the cloud. Whether the card may draw the film is the owner's decision.
-5. **No Rust.**
+5. **It also carries the campaign map and the adventure scenes**, as far as tried without a graphics card: both already run on the same library ([below](#the-campaign-map-and-the-adventure-scenes)). Both are extra work, and neither is measured on the owner's PC yet.
+6. **No Rust.**
 
 ## Will it work on the owner's PC?
 
@@ -36,7 +37,7 @@ The shown pictures come second, on ground already seen. So the first look at a n
 
 By the 4K numbers, 36,000 pictures (20 minutes) take about 16 minutes to draw and read out. Encoding comes on top.
 
-**Not measured:** 2560 × 1440 (1.8 times the pixels; the drawing times leave room), the campaign map, several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
+**Not measured:** 2560 × 1440 (1.8 times the pixels; the drawing times leave room), the campaign map and the adventure scenes (a page for it is ready), several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
 
 ## One renderer
 
@@ -51,6 +52,40 @@ By the 4K numbers, 36,000 pictures (20 minutes) take about 16 minutes to draw an
 **Why one and not two:** the first version of this page proposed a fast picture for the editor and an exact one for the film. In the new look that would mean building ground, shadows, trees and blocks twice, and a test that watches the difference. With one renderer the still in the editor is the film's picture. A graphics card may still draw a few values differently from the processor.
 
 **While it is built, both looks live side by side**, as `painted` and `fresco` do today. A scene moves over when it is ready, and the old drawing is taken out at the end ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
+
+### The campaign map and the adventure scenes
+
+The owner asked on 26 December whether the plan covers them. It did not. Two other workshops had drawn them as tests ([sieges and cities](sieges-and-cities.md); the adventure scenes in [pull request 448](https://github.com/ChrisKre/hannibal-studio/pull/448)), both with the same three.js version as the block trial. Both tests now run in one page. Without a graphics card, 1920 × 1080, drawn 1.25 times larger, two pictures each, the first with its start-up, in ms:
+
+| Picture | Drawing | Kind of view |
+|---|---|---|
+| Campaign map, whole western Mediterranean, raised cities, up to 30,000 trees | 4,060 and 4,230 | From high above |
+| The same map, zooming to Saguntum | 1,360 and 1,300 | From high above |
+| Saguntum under siege, close | 1,180 and 1,540 | From high above |
+| Rhône crossing in blocks, from the test minute | 2,140 and 1,170 | From high above |
+| Council: face and tablet | 910 and 670 | Face and tablet are flat drawings |
+| Elephants on the bank, on the raft, in the water | 660 to 900 | From the ground, with perspective |
+
+The same second drawn twice in one page gave the same bytes in all eight kinds of picture (at 1280 × 720). So the adventure scenes are the cheap part, and the wide campaign map is the dearest picture in the studio.
+
+**What the renderer needs for them, beyond the close Rhône crossing:**
+
+| Need | For | State |
+|---|---|---|
+| A camera that a scene chooses: from high above or from the ground with perspective | Adventure scenes | Works in the test. The decision for the high camera is about maps |
+| Figures and animals that move: men, elephants, raft | Adventure scenes | Works in the test; the elephants are built anew for every picture, which is wasteful |
+| Tablet, choices, close-up face | Adventure scenes | Flat drawings; they fit the flat layer above the picture |
+| City models | Campaign map | Eight work in the test |
+| Trees chosen by zoom | Campaign map | Works, but the list is rebuilt for every picture of a zoom |
+| Finer ground when the camera comes close | Campaign map | **Missing.** At Saguntum the campaign ground is blurred. The film has to change over to a close stage on the way down |
+| Realms: coloured areas, borders, names | Campaign map | **Never tried** in the new light. They can be painted into the ground by the same drawing, which is an assumption; how they look is the owner's choice |
+| Change from map to adventure scene | Both | A short fade or one camera move in the test |
+
+The three tests still have three copies of light, ink lines and shadows. Step 2 has to build that part once, in a way that does not assume one camera or one stage. That is why the question belongs before the owner's yes and not after it.
+
+**In the editor**, the campaign map works like any other scene. An adventure scene does not: there are no units to drag, but figures, clicks on the tablet and their times. How the owner corrects one is not designed; until then the agent changes it.
+
+**To measure on the owner's PC:** the private page [Map and adventure trial](https://claude.ai/artifact/FFarnn4aBDHSa9CMJSQ3Wu), one button, at 2560 × 1440 and as 4K film pictures. The yes to one renderer holds if the map plays without stutter there or if the slow part can be named. Code and data are in the project's files, not in the repository.
 
 ### What a picture costs
 
@@ -89,8 +124,10 @@ So the ground is what costs, and the blocks are cheap. The ground stands still f
 | 3. Film | get that scene as a film | [#455](https://github.com/ChrisKre/hannibal-studio/issues/455) | 2 |
 | 4. Handle units | set up and correct units | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) | 2, and the units in the scene file ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), Scene lane) |
 | 5. Speed | make a film also without the card, if that is wanted | [#432](https://github.com/ChrisKre/hannibal-studio/issues/432) | 2, and the owner's answer on the card |
-| 6. All scenes | see every scene and the campaign map in the new look | ground per stage: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#409](https://github.com/ChrisKre/hannibal-studio/issues/409), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) (Map lane) | 2 |
-| 7. Clear out | have one look in the studio | [#458](https://github.com/ChrisKre/hannibal-studio/issues/458) | 6 |
+| 6. Campaign map | see the campaign map in the new look, with cities and realms, and zoom into a close stage | [#463](https://github.com/ChrisKre/hannibal-studio/issues/463) | 2, and the owner's choice how realms look |
+| 7. Adventure scenes | see and time a moment such as the elephants | stories follow in the adventure workshop ([#446](https://github.com/ChrisKre/hannibal-studio/issues/446)) | 2 and 3, and the owner's yes to how they are made |
+| 8. All scenes | see every other scene in the new look | ground per stage: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#409](https://github.com/ChrisKre/hannibal-studio/issues/409), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) (Map lane) | 2 |
+| 9. Clear out | have one look in the studio | [#458](https://github.com/ChrisKre/hannibal-studio/issues/458) | 6 to 8 |
 
 Step 1 touches none of the drawing and can start at once. The layout ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) can be built beside step 2.
 
@@ -99,7 +136,8 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 **What gets harder than before:**
 
 - **Ground for each stage** has to be made: heights in 16 bits, trees, the river's banks and flow. Only one stage has it.
-- **The campaign map** is far larger than the trial's stage, and its realms have not been tried in 3D.
+- **The campaign map** is the dearest picture, needs finer ground when the camera comes close, and its realms have not been tried in 3D.
+- **Adventure scenes** need figures, a second kind of camera and the tablet. Every new commander needs a drawn face.
 - **Memory and loading** of several stages in one film are not measured.
 - **three.js is a new package**, with a fixed version, because another version may change the film's bytes.
 
@@ -114,7 +152,7 @@ Separate, because it changes a decision of 5 December: whether the graphics card
 
 ## Questions for the owner
 
-1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 7.
+1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 9.
 2. **May the graphics card draw the film?** Recommended: yes. The film rule of 5 December (card off) would change; the price is that another driver may change a film's bytes.
 3. **May step 1, the repairs, start?** Recommended: yes. They are needed under any look.
 
