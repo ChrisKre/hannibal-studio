@@ -20,6 +20,15 @@
     "boat": 34, "large_boat": 58, "raft": 62, "ship": 66, "elephant": 24, "swimming_horse": 17, "camp": 74,
     "tree": 40, "tree_spacing": 46, "trees_from_mpu": 23, "trees_full_mpu": 15
   },
+  "portraits": {
+    "about": "The portrait squares of main characters, frame included. Two pictures each: near for close ground, far for the campaign map, where the square is 20 to 60 pixels wide (tighter on the face, lighter, a wider frame). Every drawing loads them from data/portraits/PERSON-near.jpg and -far.jpg; scratch/blocks/portrait.py cuts them from the picture without background on the character sheet (`from`, project files). near and far of a person: left, top and size of the square as shares of that picture. glow: how light the side's colour is behind the head. A new person is a new entry under people and one run",
+    "size": 512, "frame": "#d3a04c", "ink": "#0c0a10", "contrast": 1.12,
+    "near": { "frame_width": 0.05, "glow": 0.45, "brightness": 1.08 },
+    "far": { "frame_width": 0.085, "glow": 0.95, "brightness": 1.4 },
+    "people": {
+      "hannibal": { "side": "carthage", "from": "adventure-style/characters/hannibal/cut-out.png", "near": [0.255, 0.005, 0.51], "far": [0.3, 0.1, 0.38] }
+    }
+  },
   "campaign": { "city_width": 0.034, "unit_width": 0.02, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: over the whole unit, or on each block; loose: how far a block may stand off its place",

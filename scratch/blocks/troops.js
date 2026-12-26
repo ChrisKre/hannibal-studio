@@ -2,7 +2,7 @@
  * Every kind of troops and people on open ground: sizes and marks from data/block-style.json, the land of the Rhône trial.
  * window.troops(LIST, VIEW, t) draws; LIST: { id: "block.foot", side: "C", x, y, h, s, sign }.
  */
-import { style, T, H, cl, mix, engine, groundMesh, two, U, NOISE, toon, blockMesh, inst, treeGeo, rect, SIDE } from "./engine.js";
+import { style, T, H, cl, mix, engine, groundMesh, two, U, NOISE, toon, blockMesh, inst, treeGeo, rect, SIDE, portrait } from "./engine.js";
 
 const E = engine();
 const m = { west: -900, north: 600, w: 451, h: 301, cell: 4 };
@@ -28,8 +28,7 @@ for (let i = 0; i < 170; i++) {
 const woods = [0, 1, 2, 3].map((k) => inst(E.scene, treeGeo(k), TREES.filter((_, i) => (i & 3) === k), toon()));
 
 // ---------- the portrait square and the round pieces
-const face = await new T.TextureLoader().loadAsync("/bin/campaign/hero.png");
-face.colorSpace = T.SRGBColorSpace;
+const face = await portrait("hannibal");
 const gold = two(new T.MeshToonMaterial({ color: "#c08a3c" }));
 const P = style.pieces["block.commander"].portrait;
 const hero = new T.Group();
