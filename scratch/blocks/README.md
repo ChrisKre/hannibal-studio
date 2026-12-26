@@ -10,7 +10,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 
 | Page | Draws | Example |
 |---|---|---|
-| `campaign/map` | The campaign map with realms, cities, towns, two paved roads, one track, ships, columns, spotlight, fog (`campaign/scenes.js` has ready pictures and clips) | `"still('s2')"`, `"frame('march', 6)"` |
+| `campaign/map` | The campaign map with realms, cities, towns, two paved roads, one track, ships, columns, spotlight, fog, a burning city (`burn`) (`campaign/scenes.js` has ready pictures and clips) | `"still('s2')"`, `"frame('march', 6)"` |
 | `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
 | `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
 | `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |

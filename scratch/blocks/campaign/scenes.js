@@ -21,10 +21,14 @@ const still={
  t3:()=>map({x:640,y:210,width:900},9,{city:.045,...Rec,towns:1,roads:1,geo:0,...scars(1)}),
  t5:()=>map({x:560,y:330,width:820},9,{city:.045,...Rec,...LIFE,ships:0,snow:15,clouds:.8}),
  t4:()=>map({x:-20,y:210,width:1000},9,{city:.04,...Rec,towns:1,roads:1,geo:0,hero:{x:M.at(sRh).x-20,y:M.at(sRh).y,w:.03},pieces:[{x:150,y:425,w:.024,letter:1}],paint:[dash(way([[g('mediolanum')[0],g('mediolanum')[1]],[310,470],[200,455],[110,400],[62,345]]),0,420,{c:'#f1d79a',w:2.6})]}),
+ // Saguntum on its own, under siege, burning (docs/design/sieges-and-cities.md): c1, c2, c3
+ c1:()=>sagunt(),c2:()=>sagunt({units:1}),c3:()=>sagunt({units:1,burn:{saguntum:1}}),
 };
 // where battles were, 218 to 216: broken blocks stay on the map
 const BT=[['Ticinus',9.0,45.2,346,520-49,-1],['Trebia',0,0,404,447,-1],['Trasimenischer See',0,0,640,275,1],['Cannae',0,0,1000,86,1]];
 function scars(a){const B=[];BT.forEach(([n,,,x,y],j)=>{for(let i=0;i<15;i++){const an=H(i,j)*6.28,r=9*Math.sqrt(H(i,j+4));B.push({sd:i%5<1?'C':'R',x:x+Math.cos(an)*r*1.25,y:y+Math.sin(an)*r,h:an*3,s:4.2,z:-1,o:{dead:1,roll:(H(i,j+7)-.5)*1.4,pitch:(H(i,j+8)-.5)*1.4}})}});return{blocks:B,swords:BT.map(b=>[b[3],b[4]+13,.026,a]),over:[({x,P,un,TX})=>BT.forEach(([n,,,X,Y])=>{const q=P(X,Y-13);TX(x,n,q[0],q[1]+10*un,14*un,'#ece0c4')})]}}
+const sagunt=(o={})=>{const C=CITY.saguntum.at,w=190,r=.84*w;return map({x:C[0]+8,y:C[1]+2,width:w},9,{w:1280,city:.05,focus:{saguntum:4.2},nk:.75,towns:1,roads:1,villages:1,...Rec,year:'219',year0:'219',sides:{saguntum:'S'},...o,
+ units:o.units?[[2.75,.85],[3.7,.9],[1.85,.9],[4.55,.85]].map(([a,k])=>({x:C[0]+Math.cos(a)*.2*r*k,y:C[1]+Math.sin(a)*.2*r*k,w:.06,h:Math.PI-a})):[]})};
 window.still=n=>still[n]();
 // ---- clips, 1280 x 720
 const S1={w:1280,ss:1.1,shadow:2048};const lab=(s,px,yy)=>({x,un,w,TX})=>TX(x,s,w/2,yy*un,px*un,'#f1d79a',{sp:.12});
