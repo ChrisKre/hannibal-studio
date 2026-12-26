@@ -8,14 +8,12 @@
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
-import { between, type BlockGround, CLOSE, type Footing, footing, raised, WOOD_STEP } from "../scene/block-ground.ts";
+import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
 import { type Block, H, type Plan, type Prop } from "../scene/blocks.ts";
 import type { View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { boatShape, campShape, markAt, markSheet, raftShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
+import { boatShape, campShape, markAt, markSheet, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
-/** The fixed high camera. */
-export const TILT = (style.camera_degrees * Math.PI) / 180;
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
 type Light = { dir: number[]; sun: number[]; sky: number[]; earth: number[]; tint: number[]; lift: number };
@@ -77,7 +75,7 @@ const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-1
 vec3 c=vec3(0.);if(d>-9.){float sl=1.-normalize(wn).y;c=land(w/grain.x,g.g,sl,wp.y);if(grain.z>0.)c=mix(c,land(w/grain.y,g.g,sl,wp.y),grain.z);
 c=mix(c,vec3(.17,.145,.10)*(.7+.6*fb(w/7.)),1.-smoothstep(8.,42.,d+30.*(fb(w/7.)-.5)));}if(d<9.){
 vec2 F=vec2(dot(wp.xz,flow),dot(wp.xz,vec2(-flow.y,flow.x)))/(5.*grain.x);
-vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),fb(vec2(F.x/26.-tm*.35,F.y/6.)));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
+float open=smoothstep(-250.,-480.,d);vec3 A=mix(vec3(.030,.058,.088),vec3(.062,.118,.158),mix(fb(vec2(F.x/26.-tm*.35,F.y/6.)),.15+.6*fb(vec2(F.x/50.-tm*.1,F.y/34.)),open));A=mix(A,vec3(.075,.12,.13),smoothstep(-70.,0.,d)*.5);
 A+=vec3(.26,.31,.35)*step(.86,n1(vec2(F.x/16.-tm*.55,F.y/1.5)))*step(.45,n1(F/40.))*(1.-smoothstep(1.,3.,grain.x));
 A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;
 c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
@@ -216,7 +214,7 @@ export class BlockRenderer {
     const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]) }));
     this.woods = [0, 1, 2, 3].map((k) => this.many(treeShape(k), wood, MAX_TREES / 4));
     this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), wood, MAX_TREES / 4));
-    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
+    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
 
     // One cube for every block; its top shows its part of the mark sheet, its sides the side's dark colour.
     const cube = new T.BoxGeometry(1, 1, 1);
@@ -271,7 +269,8 @@ export class BlockRenderer {
     return raised(at(l.z), at(l.shore));
   }
   /** Points the camera at a view for a picture of w × h; `px` and `ground` answer for the last one. */
-  aim(v: View, w: number, h: number): void {
+  aim(view: View, w: number, h: number): void {
+    const v = held(this.g, view, w, h);
     const wide = v.mpu * 720 * Math.max(1, w / h);
     const tall = (wide * h) / w;
     const back = 12000 + tall;
@@ -440,7 +439,7 @@ export class BlockRenderer {
       this.rt.textures[1]!.type = T.UnsignedByteType;
     }
     this.aim(p.view, w, h);
-    const { x, y, mpu } = p.view;
+    const { x, y, mpu } = held(this.g, p.view, w, h);
     const { cam, sun, sky, post } = this;
     const [wide, tall] = [cam.right - cam.left, cam.top - cam.bottom];
     const y0 = this.floor(x, y);
@@ -517,7 +516,7 @@ export class BlockRenderer {
       if (o.roll) qa.multiply(qb.setFromAxisAngle(X, o.roll));
       return qa;
     };
-    const n: Record<string, number> = { canoe: 0, raft: 0, tusk: 0, camp: 0 };
+    const n: Record<string, number> = { canoe: 0, raft: 0, ship: 0, tusk: 0, camp: 0 };
     for (const q of props) this.props[q.kind].setMatrixAt(n[q.kind]!++, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.setScalar(q.s)));
     for (const [k, o] of Object.entries(this.props)) {
       o.count = n[k]!;

@@ -3,10 +3,10 @@
  * what is ink and not a thing: wakes, rings on the water, lead lines, fires, strikes, smoke, arrows, highlights, words.
  * Stills, the editor and later the film call it the same way, through drawFrame (frame.ts).
  */
-import type { BlockGround } from "../scene/block-ground.ts";
+import { type BlockGround, TILT } from "../scene/block-ground.ts";
 import { clearings, H, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
-import { BlockRenderer, TILT } from "./blocks.ts";
+import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawSmoke, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
 

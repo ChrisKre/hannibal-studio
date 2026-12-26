@@ -6,7 +6,7 @@
 import * as T from "three";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
-import { H, type MarkSign } from "../scene/blocks.ts";
+import { H, type MarkSign, SAIL } from "../scene/blocks.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 type Colour = string | T.Color | ((x: number, y: number, z: number) => T.Color);
@@ -79,6 +79,23 @@ export function boatShape(wide = 0.42): T.BufferGeometry {
   inside.scale(0.86, 1, 0.74);
   inside.translate(0, 0.153, 0);
   return mergeGeometries([paint(hull, "#6b4c2e"), paint(inside, "#1c130c"), ...[-0.22, 0.02, 0.26].map((x) => box(0.035, 0.02, wide * 0.8, x, 0.165, 0, "#7d5b38"))]);
+}
+
+/** A sea-going ship, 1 long along x: a hull with its deck, raised ends, a mast and a square sail that leans back, so that it is seen from above. */
+export function shipShape(): T.BufferGeometry {
+  const hull = boatShape(0.3);
+  hull.scale(1, 1.1, 1);
+  const sail = new T.BoxGeometry(0.03, 0.46, 0.56);
+  sail.rotateZ(SAIL.lean);
+  sail.translate(SAIL.at, SAIL.up, 0);
+  return mergeGeometries([
+    hull,
+    box(0.72, 0.03, 0.2, 0, 0.17, 0, "#7d5b38"),
+    box(0.1, 0.16, 0.12, -0.44, 0.2, 0, "#5a3f27"),
+    box(0.07, 0.13, 0.06, 0.45, 0.19, 0, "#5a3f27"),
+    box(0.03, 0.62, 0.03, 0.04, 0.46, 0, "#5a3f27"),
+    paint(sail, "#e6d9b4"),
+  ]);
 }
 
 /** A raft, 1 long: logs across, earth on top (Polybius 3.46, Livy 21.28), a rail on both sides (invented). */
