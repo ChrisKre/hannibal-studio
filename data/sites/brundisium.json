@@ -1,0 +1,14 @@
+{
+  "name": "Brundisium/Brentesion",
+  "point": [
+    17.94291,
+    40.63866
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442509",
+    "url": "https://pleiades.stoa.org/places/442509",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

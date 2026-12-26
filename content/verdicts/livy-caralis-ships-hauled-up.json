@@ -1,0 +1,8 @@
+{
+  "fact": "livy-caralis-ships-hauled-up",
+  "hash": "db411e2b39a94f31ccc8da3abbaee17a67915a6a056185af98249d8c29ab072f",
+  "verdict": "supported",
+  "reason": "Livy 23.40 [1]-[3]: the praetor T. Manlius, 'navibus longis ad Carales subductis navalibusque sociis armatis', set out with 22,000 foot and 1,200 horse. He falls back on Carales in [7] and shields it in [8], which bears out the hook's 'base'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

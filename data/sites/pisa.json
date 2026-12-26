@@ -1,0 +1,14 @@
+{
+  "name": "Pisae",
+  "point": [
+    10.40011,
+    43.71942
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "403253",
+    "url": "https://pleiades.stoa.org/places/403253",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Beneventum/Maleventum",
+  "point": [
+    14.78116,
+    41.13044
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432721",
+    "url": "https://pleiades.stoa.org/places/432721",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

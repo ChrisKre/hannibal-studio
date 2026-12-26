@@ -1,0 +1,20 @@
+{
+  "claim": "Livy calls Castulo a strong and famous city of Spain, so closely allied with the Carthaginians that Hannibal had a wife from there, and says it went over to the Romans",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-24-41",
+      "words": "urbs Hispaniae valida ac nobilis et adeo coniuncta societate Poenis ut uxor inde Hannibali esset, ad Romanos defecit"
+    },
+    {
+      "source": "livy-spillan-24-41",
+      "words": "Castulo, a city of Spain, so strong and celebrated"
+    }
+  ],
+  "hook": "Hannibal's wife came from a Spanish town that later left Carthage for Rome",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "c804300cfe2147d55fe4187ecf0c88464f6e9136a2d58749acefb66c521ee8b7"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Parthenope/Neapolis",
+  "point": [
+    14.25287,
+    40.84
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "433014",
+    "url": "https://pleiades.stoa.org/places/433014",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

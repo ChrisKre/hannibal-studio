@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hermandica-and-arbocala",
+  "hash": "a4fc01dd4c1e43c9a0b1d8b5a8c97d91cf160f8df9d31315c7f4f834853544d4",
+  "verdict": "supported",
+  "reason": "Livy 21.5 [5]-[6]: 'vere primo in Vaccaeos promotum bellum. Hermandica et Arbocala, eorum urbes, vi captae', with Arbocala 'diu defensa'. Section [8] has Hannibal returning from the Vaccaei, so one campaign.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

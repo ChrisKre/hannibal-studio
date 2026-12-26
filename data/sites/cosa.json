@@ -1,0 +1,14 @@
+{
+  "name": "Cosa",
+  "point": [
+    11.28853,
+    42.41133
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "413107",
+    "url": "https://pleiades.stoa.org/places/413107",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "rough"
+  }
+}

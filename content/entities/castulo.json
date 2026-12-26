@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Castulo",
+  "names": {
+    "livy": "Castulo"
+  },
+  "facts": [
+    "livy-castulo-strong-town"
+  ]
+}

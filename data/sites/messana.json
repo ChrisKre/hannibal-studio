@@ -1,0 +1,14 @@
+{
+  "name": "Zancle/Messana",
+  "point": [
+    15.55663,
+    38.19225
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462538",
+    "url": "https://pleiades.stoa.org/places/462538",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

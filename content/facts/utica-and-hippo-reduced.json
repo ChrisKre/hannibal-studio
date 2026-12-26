@@ -1,0 +1,25 @@
+{
+  "claim": "Polybius says that after a battle in the Libyan war most places in Libya submitted, but Hippo and Utica still held out, until Hanno besieged one and Barcas the other and quickly forced them to accept Carthage's terms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "Most places in Libya submitted to Carthage after this battle"
+    },
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "the towns of Hippo and Utica still held out"
+    },
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "Hanno invested one and Barcas the other, and quickly reduced them to accept whatever terms the Carthaginians might determine"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Two African towns had to be forced back under Carthage's rule",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "bfead2e94a90167159be3bdd0a3d7b63fcb4cf9158790608651e6d55c2dfb3cf"
+  }
+}

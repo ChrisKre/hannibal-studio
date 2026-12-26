@@ -1,0 +1,29 @@
+{
+  "claim": "Polybius says the consul Gaius Atilius crossed from Sardinia with his legions, landed at Pisa and was marching towards Rome when his advance guard met the foragers of the Celts, who were near Telamon in Etruria; a hill there rose above the road",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-27",
+      "words": "ἐκ Σαρδόνος μετὰ τῶν στρατοπέδων Γάιος Ἀτίλιος ὕπατος εἰς Πίσας καταπεπλευκὼς προῆγε μετὰ τῆς δυνάμεως εἰς Ῥώμην"
+    },
+    {
+      "source": "polybius-greek-2-27",
+      "words": "περὶ Τελαμῶνα τῆς Τυρρηνίας τῶν Κελτῶν ὑπαρχόντων"
+    },
+    {
+      "source": "polybius-greek-2-27",
+      "words": "λόφον κείμενον ὑπὲρ τὴν ὁδόν"
+    },
+    {
+      "source": "polybius-shuckburgh-2-27",
+      "words": "having landed at Pisae was on his way to Rome"
+    }
+  ],
+  "when": "225 BC",
+  "hook": "Whole legions could march from Pisa towards Rome by way of Telamon; the passage names no road",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "394aadf1fbafe9ed942652de1a880f42c92da3255f37999af35d417ef8adece7"
+  }
+}

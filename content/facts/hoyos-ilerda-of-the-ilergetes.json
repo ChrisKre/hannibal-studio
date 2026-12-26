@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos writes that the chief town of the Ilergetes was Ilerda, modern Lleida or Lérida",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.6"
+    }
+  ],
+  "hook": "The town of a powerful Spanish people north of the Ebro can be named on today's map",
+  "status": "compared",
+  "disputed_by": [
+    "livy-atanagrum-of-the-ilergetes"
+  ],
+  "compared": {
+    "hash": "96d86695720014249270834c47858981801f511a9be90dc5f499a0f92e64a513"
+  }
+}

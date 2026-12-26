@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says the praetor Titus Manlius hauled his warships ashore at Carales in Sardinia, armed the crews and marched out with twenty-two thousand foot and twelve hundred horse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-40",
+      "words": "Manlius navibus longis ad Carales subductis navalibusque sociis armatis"
+    },
+    {
+      "source": "livy-latin-23-40",
+      "words": "duo et viginti milia peditum, mille ducentos equites confecit"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Carales was the Roman base against the rising in Sardinia",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e5a1670b7ef6da767c9b1feef86426a5c21cc780c7f076bc4331d51329790feb"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Hermandica",
+  "names": {
+    "livy": "Hermandica"
+  },
+  "facts": [
+    {
+      "fact": "livy-hermandica-and-arbocala",
+      "from": "220"
+    }
+  ]
+}

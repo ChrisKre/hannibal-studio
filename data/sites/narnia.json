@@ -1,0 +1,14 @@
+{
+  "name": "Nequinum/Narnia",
+  "point": [
+    12.51568,
+    42.51876
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "413225",
+    "url": "https://pleiades.stoa.org/places/413225",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

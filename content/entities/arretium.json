@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Arretium",
+  "names": {
+    "livy": "Arretium"
+  },
+  "facts": [
+    {
+      "fact": "livy-hannibal-provokes-flaminius",
+      "from": "217"
+    }
+  ]
+}

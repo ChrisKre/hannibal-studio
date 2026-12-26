@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says a Roman fleet of thirty quinqueremes landed the first legion at Panormus while fifty-five Carthaginian warships under Bomilcar ran into the great harbour of Syracuse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-36",
+      "words": "naves longae quinque et quinquaginta Carthaginiensium cum Bomilcare in magnum portum Syracusas ex alto decurrere"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "Romana item classis, triginta quinqueremes, legionem primam Panormi exposuere"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Two war fleets reach two Sicilian ports at the same time",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "f586b41a473ad47428f03430cc24bfa436ec8e15283c2a0b1a6729291f1fb953"
+  }
+}

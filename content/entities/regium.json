@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Regium",
+  "names": {
+    "livy": "Regium"
+  },
+  "facts": [
+    {
+      "fact": "livy-regium-tried-in-vain",
+      "from": "215"
+    }
+  ]
+}

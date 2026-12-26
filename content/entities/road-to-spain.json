@@ -1,0 +1,9 @@
+{
+  "kind": "place",
+  "name": "the coast way from the Rhône through Spain",
+  "facts": [
+    "polybius-march-distances",
+    "strabo-spanish-road-moved",
+    "hoyos-coast-road-past-malaca"
+  ]
+}

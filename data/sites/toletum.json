@@ -1,0 +1,14 @@
+{
+  "name": "Toletum",
+  "point": [
+    -4.02449,
+    39.85668
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "266066",
+    "url": "https://pleiades.stoa.org/places/266066",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

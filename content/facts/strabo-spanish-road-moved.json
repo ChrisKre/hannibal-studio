@@ -1,0 +1,28 @@
+{
+  "claim": "Strabo says the road from Italy into Spain runs by Tarraco, the Ebro crossing at Dertossa and Saguntum, then leaves the sea; earlier it went through the middle of the esparto plain and Egelasta and was hard and long, but in his time it had been moved towards the coast, still leading to the country around Castulo and Obulco, the way to Corduba and Gades",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "strabo-greek-3-4",
+      "words": "ἐκ δὲ τοῦ Ταρράκωνος ἐπὶ τὸν πόρον τοῦ Ἴβηρος κατὰ Δέρτωσσαν πόλιν"
+    },
+    {
+      "source": "strabo-greek-3-4",
+      "words": "ἐντεῦθεν διὰ Σαγούντου καὶ Σαιτάβιος πόλεως ἐνεχθεῖσα κατὰ μικρὸν ἀφίσταται τῆς θαλάττης"
+    },
+    {
+      "source": "strabo-greek-3-4",
+      "words": "πρότερον μὲν οὖν διὰ μέσου τοῦ πεδίου καὶ Ἐγελάστας συνέβαινεν εἶναι τὴν ὁδὸν χαλεπὴν καὶ πολλήν, νυνὶ δὲ ἐπὶ τὰ πρὸς θαλάττῃ μέρη πεποιήκασιν αὐτήν"
+    },
+    {
+      "source": "strabo-greek-3-4",
+      "words": "τὰ περὶ Καστλῶνα καὶ Ὀβούλκωνα, διʼ ὧν εἴς τε Κορδύβην καὶ εἰς Γάδειρα ἡ ὁδός"
+    }
+  ],
+  "hook": "Strabo knows an older, harder line of the road in south-east Spain, further from the sea",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "807e591b667e360aba2ea1b99d9f4640d188c605726d172e330eff667200c77d"
+  }
+}

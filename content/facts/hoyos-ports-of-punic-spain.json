@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos writes that Acra Leuce, with Gades, Malaca, Abdera, Mastia and the other Phoenician or allied Iberian ports, completed a semicircular chain of secure points around the Punic province in Spain",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.5"
+    }
+  ],
+  "hook": "A half circle of ports secured Carthage's Spain",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "2ec325d549a77fc4341c134eb8c6d0b7cd075d12783534d3cf077c70e1cdfc68"
+  }
+}
