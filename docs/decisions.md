@@ -2,6 +2,18 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: the look is dark 3D ground with units of blocks
+
+Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of moving pictures: "for now this new style is set. I approve with all your proposals. We need to update that across the whole project." He expects adjustments at later stages. The rules, pictures and weak points are in [square-formations](design/square-formations.md).
+
+| Decision | Why |
+|---|---|
+| **The film's look is the dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows.** It replaces the painted evening look (7 Dec) as the look we design in. The code still draws the painted look until the new renderer exists | He liked the 3D ground and the dark tone; flat pieces on it did not match |
+| **Troops are units of solid blocks that carry the counter's mark.** They replace the wood counters, their two styles and the cracking counter in fights (7 and 8 Dec) | Depth and richer movement, while foot and horse stay readable |
+| **Block means troops, a round piece means one person, a portrait square means a main character.** Hannibal is a portrait with eight small guards, four on wide maps. The guard is a guess and is marked as one | One rule the viewer learns once |
+| **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
+| **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
+
 ## 25 December 2026: the map is seen from high above
 
 | Decision | Why |
