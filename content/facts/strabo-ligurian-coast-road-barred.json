@@ -1,0 +1,24 @@
+{
+  "claim": "Strabo says the Ligurians and Sallyes had barred the coastal passages to Iberia and were so strong that the road was scarcely passable even for large armies; only in the eightieth year of war did the Romans, with difficulty, open it to a breadth of twelve stades for those travelling on public business",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "strabo-greek-4-6",
+      "words": "ἀποκεκλεικόσι τὰς εἰς τὴν Ἰβηρίαν παρόδους τὰς διὰ τῆς παραλίας"
+    },
+    {
+      "source": "strabo-greek-4-6",
+      "words": "ὀγδοηκοστὸν δʼ ἔτος πολεμοῦντες διεπράξαντο μόλις ὥστʼ ἐπὶ δώδεκα σταδίους τὸ πλάτος ἀνεῖσθαι τὴν ὁδὸν τοῖς ὁδεύουσι δημοσίᾳ"
+    },
+    {
+      "source": "strabo-jones-4-6",
+      "words": "the road was scarcely practicable even for great armies"
+    }
+  ],
+  "hook": "The coast between Gaul and Italy was long no open highway, if Strabo is right",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b4ae9c505321ca2f08fb58d74d10c0310f6e6cb7bf5ac1e3c0ee065804192ee7"
+  }
+}

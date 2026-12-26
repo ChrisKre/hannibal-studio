@@ -1,0 +1,22 @@
+{
+  "claim": "Strabo says Marcus Lepidus and Gaius Flaminius were consuls together and, after defeating the Ligurians, Flaminius paved the Flaminian Way from Rome through the Tyrrhenians' land and Umbria to the region of Ariminum, and Lepidus the next stretch as far as Bononia and from there to Aquileia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "strabo-greek-5-1",
+      "words": "συνυπάτευσαν γὰρ ἀλλήλοις Μάρκος Λέπιδος καὶ Γάιος Φλαμίνιος"
+    },
+    {
+      "source": "strabo-greek-5-1",
+      "words": "ὁ μὲν τὴν Φλαμινίαν ἔστρωσεν ἐκ Ῥώμης διὰ Τυρρηνῶν καὶ τῆς Ὀμβρικῆς μέχρι τῶν περὶ Ἀρίμινον τόπων, ὁ δὲ τὴν ἑξῆς μέχρι Βονωνίας"
+    }
+  ],
+  "hook": "Strabo ties the road to a consul Flaminius and a war with the Ligurians",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-flaminia-rome-to-ariminum"
+  ],
+  "compared": {
+    "hash": "24d4cd6edd847a003676a002c444f0bce3e2ac4bd8ac0261901b5d87169ee49e"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Lilybaeum",
+  "point": [
+    12.42966,
+    37.80273
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462281",
+    "url": "https://pleiades.stoa.org/places/462281",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

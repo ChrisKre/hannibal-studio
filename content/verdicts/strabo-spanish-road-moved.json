@@ -1,0 +1,8 @@
+{
+  "fact": "strabo-spanish-road-moved",
+  "hash": "959fad5b71e25cbe316a19aaf826e40949ead03e9a672fc9fd3056c62384f0df",
+  "verdict": "supported",
+  "reason": "3.4 [9]: the road from Italy goes to Tarraco, the Ebro crossing at Dertossa and through Saguntum (and Saetabis), then gradually leaves the sea. Earlier it ran through the middle of the plain and Egelasta, 'χαλεπὴν καὶ πολλήν'; 'νυνὶ' it is moved towards the sea, only touching the esparto plain, and leads as before to the parts around Castulo and Obulco, the way to Corduba and Gades. The hook follows from the same sentence.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

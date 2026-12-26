@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Luceria",
+  "names": {
+    "livy": "Luceria"
+  },
+  "facts": [
+    {
+      "fact": "daunia-laid-waste",
+      "from": "217"
+    },
+    {
+      "fact": "livy-eighteen-loyal-colonies",
+      "from": "209"
+    }
+  ]
+}

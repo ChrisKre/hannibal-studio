@@ -1,0 +1,15 @@
+{
+  "kind": "place",
+  "name": "Emporion",
+  "names": {
+    "polybius": "Ἐμπόριον",
+    "livy": "Emporiae"
+  },
+  "facts": [
+    {
+      "fact": "gnaeus-lands-at-emporion",
+      "from": "218"
+    },
+    "polybius-march-distances"
+  ]
+}

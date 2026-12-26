@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Gnaeus Scipio drove the Ilergetes into the city of Atanagrum, which was the capital of that people, besieged it and within a few days had their submission",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-61",
+      "words": "compulsis omnibus Atanagrum urbem, quae caput eius populi erat"
+    },
+    {
+      "source": "livy-latin-21-61",
+      "words": "intraque dies paucos pluribus quam ante obsidibus imperatis Ilergetes pecunia etiam multatos in ius dicionemque recepit"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Livy names the capital of the Ilergetes Atanagrum",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-ilerda-of-the-ilergetes"
+  ],
+  "compared": {
+    "hash": "9eb272a0018607bb17549fb9e8bfd282de26974a90c24ea5cf4158e6f1246e99"
+  }
+}

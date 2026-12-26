@@ -1,0 +1,21 @@
+{
+  "claim": "Livy says that in early spring the war was carried to the Vaccaei and their cities Hermandica and Arbocala were taken by storm, Arbocala only after a long defence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-5",
+      "words": "vere primo in Vaccaeos promotum bellum. [6] Hermandica et Arbocala, eorum urbes, vi captae"
+    },
+    {
+      "source": "livy-spillan-21-5",
+      "words": "Arbocala was defended for a long time by the valour and number of its inhabitants"
+    }
+  ],
+  "when": "220 BC",
+  "hook": "Hannibal stormed two cities of the Vaccaei in one campaign",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "81474800e76b77cac28217ced93781aa828d458a963e93de44f31c80cdf0d90b"
+  }
+}

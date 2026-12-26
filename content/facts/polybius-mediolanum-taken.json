@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius calls Mediolanum the most commanding place in the land of the Insubres and says the consul Gnaeus Cornelius took it by assault, after which the Insubrian chiefs submitted to Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-34",
+      "words": "εἰς τὸ Μεδιόλανον τῶν Γαλατῶν, ὅσπερ ἐστὶ κυριώτατος τόπος τῆς τῶν Ἰνσόμβρων χώρας"
+    },
+    {
+      "source": "polybius-shuckburgh-2-34",
+      "words": "took Mediolanum by assault"
+    }
+  ],
+  "when": "222 BC",
+  "hook": "Rome stormed the main place of the Insubres",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "00ed5e2516a4c9e3e2e5abfe0f3b1b5c87153c098a5eee91b1df6ce44ed51049"
+  }
+}

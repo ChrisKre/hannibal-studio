@@ -1,0 +1,14 @@
+{
+  "name": "Genua",
+  "point": [
+    8.93155,
+    44.40623
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "383664",
+    "url": "https://pleiades.stoa.org/places/383664",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

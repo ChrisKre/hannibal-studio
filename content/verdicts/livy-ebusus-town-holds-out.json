@@ -1,0 +1,8 @@
+{
+  "fact": "livy-ebusus-town-holds-out",
+  "hash": "0b1d1401a5384ab75f89f52044185e0e0382d03b9d7f9e4b5802a717d132cdce",
+  "verdict": "supported",
+  "reason": "Livy 22.20 [6]-[8]: the fleet crossed to Ebusus, the city 'quae caput insulae est' was attacked 'biduum nequiquam summo labore', then they turned to plundering the countryside, 'direptis aliquot incensisque vicis'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

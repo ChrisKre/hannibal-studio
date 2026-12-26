@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Narbo",
+  "names": {
+    "strabo": "Νάρβων"
+  },
+  "facts": [
+    "strabo-narbo-with-massalia"
+  ]
+}

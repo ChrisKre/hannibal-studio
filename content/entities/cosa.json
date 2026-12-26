@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Cosa",
+  "names": {
+    "livy": "Cosa"
+  },
+  "facts": [
+    {
+      "fact": "livy-supply-ships-taken-off-cosa",
+      "from": "217"
+    },
+    {
+      "fact": "livy-eighteen-loyal-colonies",
+      "from": "209"
+    }
+  ]
+}

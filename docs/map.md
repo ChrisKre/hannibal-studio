@@ -102,6 +102,7 @@ A stage file may name `places`: each a site in `data/sites/` and the film's word
 - **That an ancient name belongs to that spot is a claim** ([content](content.md#entities-contententitiesidjson)). A name is `certain` only where the entity is identified with that very site as certain, by a fact with its passage. Until then it is `gazetteer`: Pleiades says so, the studio has no fact. The build works the grade out and writes it onto the stage and into the build record.
 - **On the map's stills** a `certain` name has a filled dot, a `gazetteer` name a ring, with a line that says what the ring means, and the stills carry Pleiades' credit. In a film a name appears only if a scene says so.
 - **Today all nine names are `gazetteer`**: New Carthage, Saguntum, Massalia, Rome, Capua, Cannae, Tarentum, Syracuse, Carthage. No entity has an identification yet; writing them is Research's ([#165](https://github.com/ChrisKre/hannibal-studio/issues/165)). When one is merged, the next build draws that name firmly; nothing in the map changes by hand.
+- **32 more places for the campaign map** ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)) have a site file since 26 December 2026; no stage names them yet. Which of them may be shown, and since when: [below](#roads-ports-and-towns-of-218-bc). Pleiades files a place under its best-known name, often a later one (`Col. Narbo Martius`, `Cirta/Constantina`): the film uses the entity's name, not the site's.
 - **Left out on purpose:** places whose spot scholars dispute or the library has not settled (the battlefields of Zama, Baecula and Ilipa, the Trebia's field, Lake Trasimene's shore of 217 BC), and Massalia has no entity of its own yet.
 
 ## What no fact backs
@@ -135,8 +136,61 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
 | Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard, are invented. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
+| The campaign map's roads, ports, towns, mine (block style, [#463](https://github.com/ChrisKre/hannibal-studio/issues/463), not built) | Partly backed. What is backed, open or **invented**, one by one | [Roads, ports and towns of 218 BC](#roads-ports-and-towns-of-218-bc) |
+| Villages, fields, ships and camps on the campaign map | **Invented** in place and number; a fleet or camp only counts as backed where a scene names its fact | The same section |
 
 Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
+
+## Roads, ports and towns of 218 BC
+
+What Research found for the campaign map in the block style ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466), 26 December 2026). It covers the roads and towns of the prototype. "Nothing found" means: not in the library's Livy, Polybius, Strabo (Greek; books 3 to 5 in English only 4.6) or in the two readable modern books. It does not mean the thing did not exist.
+
+**Roads**
+
+| Road | For 218 BC | Rests on |
+|---|---|---|
+| Via Appia, Rome to Capua | **Show it as a road** | `goldsworthy-appia-rome-to-capua` (begun 312); Livy has it in use in 217 (`livy-minucius-guards-tarracina`) |
+| Via Appia, Capua to Brundisium | **Open.** Leave it out, or draw a track marked invented | `appia-beyond-capua-open`: Strabo knows it paved to Brundisium, in his own time |
+| Via Flaminia, Rome to Ariminum | **Show it as a road** | `goldsworthy-flaminia-rome-to-ariminum` (Flaminius, censor of 220); Livy has Fabius on it in 217 (`livy-consul-comes-without-lictors`). Rival: `strabo-flaminia-with-lepidus` gives it to a consul Flaminius, colleague of Lepidus |
+| Via Aurelia, Rome to Pisa | **Drop the name and the paving**: nothing found | An army did march from Pisa towards Rome by Telamon in 225 (`atilius-marches-from-pisa`): a plain track is a reading. The paved road through Pisa is Scaurus's in Strabo (`strabo-scaurus-road-through-pisa`) |
+| New Carthage to the Ebro, Emporion and the Rhône | **Show a track, not a paved road** | `polybius-march-distances`: the stages of the march. The Romans had measured and marked it by the time Polybius wrote. The exact line is ours |
+| Gades to New Carthage | **Show a track along the coast** by Malaca and Abdera, not the prototype's inland line | `hoyos-coast-road-past-malaca`. Inland by Castulo: `strabo-spanish-road-moved`, an older line of unknown date |
+| Massalia to Italy along the coast | **No road** | `strabo-ligurian-coast-road-barred` |
+| Tracks in Africa, Sicily, the Po valley, inner Spain, up the Rhône, to Aquitaine and to the Taurini | **Invented**: not researched one by one. Leave out, or mark | A march with its own facts draws its own trail |
+
+**Towns and ports.** The year is the earliest one for which a fact names the place; earlier than that the map claims more than the facts do.
+
+| Place | Rests on |
+|---|---|
+| Spain: Gades, Malaca (ports) | `hoyos-ports-of-punic-spain` |
+| Emporion, Tarraco (218) | `gnaeus-lands-at-emporion` |
+| Ebusus (217) | `livy-ebusus-town-holds-out` |
+| Castulo | `livy-castulo-strong-town` |
+| Toletum | `hoyos-toletum-of-the-carpetani`: one modern book |
+| Ilerda | **Two names** for the chief town of the Ilergetes: Hoyos has Ilerda, Livy Atanagrum (`livy-atanagrum-of-the-ilergetes`). Show the spot without a name, or say it |
+| Hermandica (220) | `livy-hermandica-and-arbocala`. Where it lay has no fact yet, so it has no site; Hoyos c7.2 takes it for Salamanca |
+| Gaul: Narbo | `strabo-narbo-with-massalia`: a leading city in Polybius's day. Pleiades' point is the later Roman colony |
+| Genua (218) | `livy-scipio-to-genua` |
+| Mediolanum (222) | `polybius-mediolanum-taken` |
+| Town of the Taurini (218) | `taurini-town-taken`; no writer names it, so no "Taurini" as a town's name |
+| Placentia, Cremona | `colonies-placentia-cremona`: **not before 218** |
+| Ariminum (220), Pisa (225), Arretium (217), Narnia (217), Cosa with its harbour (217) | `goldsworthy-flaminia-rome-to-ariminum`, `atilius-marches-from-pisa`, `livy-hannibal-provokes-flaminius`, `servilius-sent-to-rome`, `livy-supply-ships-taken-off-cosa` |
+| Luceria, Beneventum, Venusia (217) | `daunia-laid-waste`, `livy-beneventum-and-telesia`, `romans-two-days-behind`; colonies in 209: `livy-eighteen-loyal-colonies` |
+| Brundisium, port (229) | `postumius-crosses-from-brundisium` |
+| Neapolis, port | `polybius-ports-near-capua` |
+| Regium (about 215), Messana and Lilybaeum, ports (218), Panormus, port (about 213) | `livy-regium-tried-in-vain`, `livy-messana-and-lilybaeum-ports`, `livy-legion-lands-at-panormus` |
+| Carales (215) | `livy-caralis-ships-hauled-up` |
+| Utica, Hippo Acra (about 238) | `utica-and-hippo-reduced` |
+| Cirta, Siga | `hoyos-towns-of-syphax`: for the last years of the war |
+
+**Dropped or marked invented**
+
+- **Vienna, Nemausus, Tolosa:** only Strabo names them, for later times (4.1). No fact for 218.
+- **Aleria:** nothing found.
+- **Hippo Regius:** the prototype's "Hippo". Livy 29.3 names it for a raid late in the war; Hippo Acra, the other Hippo, has the fact and the site.
+- **Fanum, Arausio, Dianium, Dertosa** are bends in the prototype's roads, not places to show.
+
+**The silver mine near New Carthage:** show it. `hoyos-new-carthage-silver` puts silver in the hills east of the city. The great numbers (40,000 workers) are for Roman times (`strabo-mines-of-new-carthage`), so never for Hannibal's. Its exact spot and look are invented.
 
 ## The painted look
 

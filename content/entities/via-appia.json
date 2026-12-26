@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "the Appian Way",
+  "names": {
+    "strabo": "ἡ Ἀππία ὁδός",
+    "livy": "via Appia"
+  },
+  "facts": [
+    "goldsworthy-appia-rome-to-capua",
+    "appia-beyond-capua-open"
+  ]
+}

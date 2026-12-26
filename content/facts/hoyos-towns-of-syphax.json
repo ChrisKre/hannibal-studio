@@ -1,0 +1,18 @@
+{
+  "claim": "Hoyos writes of Siga as a coastal stronghold of the Numidian king Syphax, to which Scipio sailed, and of Cirta as his capital, which surrendered after Syphax was captured",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.4"
+    }
+  ],
+  "hook": "A Numidian king had a stronghold on the coast and a capital that fell once he was captured",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "5b5020740d944bfccf3f11aedf826ca9472ec63bb94a27e675c608d3d9897cd0"
+  }
+}

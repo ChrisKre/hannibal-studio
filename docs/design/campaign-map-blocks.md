@@ -84,7 +84,7 @@ Everything small has a job in the story, or it stays off the map:
 | Scipio's fleet, the empty camp | `scipio-lands-at-massalia`, `scipio-three-days-late` |
 | Shapes of the realms | Readings, as in [the list for the map](../map.md#what-no-fact-backs) |
 
-**Nothing backs the rest yet.** Towns stand where general knowledge puts them. The roads (Via Appia, Flaminia, Aurelia, the coast tracks of Spain and Gaul) are drawn by hand and were not checked for 218 BC. Villages, fields, ships, the mine, camps, the letter and the smoke are invented. Before the first film, Research has to say which roads and ports existed ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)), and the invented things join the list in [map](../map.md#what-no-fact-backs).
+**Roads, towns, ports and the mine** were checked for 218 BC on 26 December 2026 ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)): [which may be shown, which are open, which are dropped](../map.md#roads-ports-and-towns-of-218-bc). The clips and pictures here are older than that check: their Via Aurelia, the Appia beyond Capua, the inland road from Gades, and Vienna, Nemausus, Tolosa and Aleria have no fact. Villages, fields, ships, camps, the letter and the smoke are invented.
 
 ## Still open
 

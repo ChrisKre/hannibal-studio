@@ -1,0 +1,18 @@
+{
+  "kind": "place",
+  "name": "Brundisium",
+  "names": {
+    "polybius": "Βρεντέσιον",
+    "livy": "Brundisium"
+  },
+  "facts": [
+    {
+      "fact": "postumius-crosses-from-brundisium",
+      "from": "229"
+    },
+    {
+      "fact": "livy-eighteen-loyal-colonies",
+      "from": "209"
+    }
+  ]
+}

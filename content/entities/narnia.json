@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Narnia",
+  "names": {
+    "polybius": "Ναρνία"
+  },
+  "facts": [
+    {
+      "fact": "servilius-sent-to-rome",
+      "from": "217"
+    }
+  ]
+}

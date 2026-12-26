@@ -1,0 +1,8 @@
+{
+  "fact": "livy-eighteen-loyal-colonies",
+  "hash": "a2473c6c28739972eafd6a4f3b9964a275328d9a50fce97187f22c407b704879",
+  "verdict": "supported",
+  "reason": "Livy 27.10 [3] has the eighteen colonies with soldiers ready, [7]-[8] names exactly these eighteen, and [10] mentions the twelve that refused. The hook is [9]: 'harum coloniarum subsidio tum imperium populi Romani stetit'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}
