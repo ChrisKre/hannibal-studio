@@ -31,7 +31,7 @@ The reference shows two colours. The war needs a few more, each a fill style:
 - **Independent or hostile to both**: Gauls of the Po valley (Boii, Insubres), Celtiberians, the Numidian kingdoms (Syphax, Gala and later Masinissa), Macedon. Neutral, or a colour of their own when they matter.
 - **Going over**: a place whose side changes in the scene (Capua 216, Tarentum 212, New Carthage 209). This is where the layer earns its keep.
 
-Colours: Rome red and Carthage Tyrian purple, as the style guide already has for the counters (the reference uses green; ours is decided).
+Colours: Rome red and Carthage dark green on every element (decided 8 Dec 2026; this line said Tyrian purple before).
 
 ## Time
 

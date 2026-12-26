@@ -2,6 +2,8 @@
 
 **Status: open.** One thing is decided: the owner corrects the agent's scenes and may add single things himself (25 December 2026, [decisions](../decisions.md)). Everything else here is a proposal from Workshop 2 of the owner's five workshops of December 2026. Discussion: [#403](https://github.com/ChrisKre/hannibal-studio/issues/403). It builds on [scene-editor](scene-editor.md) (what was built) and [studio-vision](studio-vision.md) (where it goes). Speed and architecture belong to Workshop 1, the look of the elements to Workshop 3.
 
+**Since 26 December 2026** the film's look is the [block style](../style.md#the-block-style) (decided, not built). The bugs and slices that are not about drawing stand; those that polish the drawing of counters should wait for the renderer.
+
 ## The problem
 
 The owner finds the editor hard to understand and buggy, and does not know what is possible in it. No session of the editor has ever reached the repository: there is no `edit/…` branch or pull request on GitHub, and `content/corrections/` holds one entry, a music pick, and none by hand. The editor's stories were all closed on 15 December. They were tested piece by piece on invented scenes; there is no record of a person correcting a real scene with it from start to finish.

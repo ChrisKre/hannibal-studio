@@ -2,6 +2,8 @@
 
 **Status: open.** Nothing here is decided. Tracked by the discussion issues [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) (rank 3 standard, portraits) and [#144](https://github.com/ChrisKre/hannibal-studio/issues/144) (walled towns). Agents add findings here; they do not build on the ideas or decide them. What is decided about standards is in the [style guide](../style.md#standards).
 
+**Since 26 December 2026** the [block style](../style.md#the-block-style) (decided, not built) makes a main character a portrait square and any other person a round piece. That answers the portrait's place and makes the rank 3 standard unnecessary if standards go, which is recommended and **not decided**. Walled towns stay open and are now being designed for the 3D ground.
+
 The mock-ups are outside git: the style sheet, <https://claude.ai/artifact/4zcuTrLCJafrNNyBZGf2y7> (private to the owner), iteration 3.
 
 ## Rank 3 standard
