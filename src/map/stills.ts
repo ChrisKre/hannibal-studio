@@ -33,6 +33,9 @@ export const CHROME_FLAGS = [
   "--mute-audio",
 ];
 
+/** The same browser with the machine's graphics card. Films stay off it until the owner decides (docs/decisions.md). */
+export const CARD_FLAGS = CHROME_FLAGS.filter((f) => !["--disable-gpu", "--disable-gpu-compositing", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"].includes(f));
+
 export function chromePath(): string {
   const candidates = [process.env.CHROME, "C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe", "/usr/bin/google-chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"];
   const found = candidates.find((c) => c && existsSync(c));

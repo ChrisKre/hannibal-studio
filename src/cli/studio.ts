@@ -15,7 +15,7 @@ import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, typ
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
-import { FILM_LOOK, lookArgs, scene } from "../scene/command.ts";
+import { lookArgs, PREVIEW_LOOK, scene } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { studioCommand } from "../studio/cli.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
@@ -381,7 +381,7 @@ function queue(args: string[]): number {
 
 async function previewWith(args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    const { look, rest } = lookArgs(args, process.env, PREVIEW_LOOK);
     if (look.look === "blocks") throw new Error("the preview page draws no blocks; the editor does: npm run studio");
     return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
   } catch (e) {

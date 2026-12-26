@@ -9,6 +9,7 @@
  */
 import { momentOf } from "../scene/model.ts";
 import type { Card } from "../scene/cards.ts";
+import type { BlockView } from "./block-view.ts";
 import { drawCard, loadCard } from "./cards.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
@@ -42,6 +43,7 @@ async function main(): Promise<void> {
   document.body.append(canvas);
   const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
   const scale = Math.min(W, H) / UNITS;
+  let shown: string | null = null;
   let held: { key: string; draw: (t: number) => void } | null = null;
   for (;;) {
     const job = (await (await fetch(`/job?worker=${worker}`)).json()) as Job;
@@ -49,13 +51,21 @@ async function main(): Promise<void> {
     const key = job.scene ? `scene:${job.scene}` : `card:${JSON.stringify(job.card)}`;
     if (held?.key !== key) {
       held = null; // let the last stage go before the next is painted
+      // Several scenes may share a stage: it is kept until a job needs another one.
+      const stage = job.card?.stage ?? (await (await fetch(`/content/scenes/${job.scene}.json`)).json() as { stage: string }).stage;
+      if (look.look === "blocks" && shown !== null && stage !== shown) await (await import("./block-view.ts")).dropBlocks();
+      shown = stage;
+      let blocks: BlockView | undefined;
       if (job.scene) {
         const { scene, assets } = await loadScene(job.scene, look);
+        blocks = assets.blocks;
         held = { key, draw: (t) => drawFrame(ctx, assets, scene, momentOf(scene, t), scale) };
       } else {
         const card = await loadCard(job.card!, look);
+        blocks = card.assets.blocks;
         held = { key, draw: (t) => drawCard(ctx, card, t, W, H) };
       }
+      if (blocks) await fetch("/drawer", { method: "POST", body: blocks.drawer });
     }
     for (let k = 0; k < job.count; k++) {
       // The film's own clock: frame i is second i / fps, whichever worker draws it.

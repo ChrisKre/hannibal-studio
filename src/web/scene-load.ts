@@ -16,14 +16,14 @@ import { COUNTER_STYLES, type Look, RUNGS, THEMES, themeFor } from "./theme.ts";
 export function lookOf(q: URLSearchParams): Look {
   const look = q.get("look") ?? "fresco";
   if (look !== "fresco" && look !== "painted" && look !== "blocks") throw new Error(`no look "${look}": blocks, painted or fresco`);
-  if (look === "blocks") {
-    const other = ["light", "layer", "counters", "signs"].find((k) => q.has(k));
-    if (other) throw new Error(`--${other} goes with --look painted`);
-    return { look };
-  }
   const light = q.get("light");
   if (light !== null && !(RUNGS as readonly string[]).includes(light)) throw new Error(`no light "${light}": ${RUNGS.join(", ")}`);
-  if (light !== null && look === "fresco") throw new Error("fresco has one light; --light goes with --look painted");
+  if (look === "blocks") {
+    const other = ["layer", "counters", "signs"].find((k) => q.has(k));
+    if (other) throw new Error(`--${other} goes with --look painted`);
+    return { look, light: (light as Look["light"]) ?? undefined };
+  }
+  if (light !== null && look === "fresco") throw new Error("fresco has one light; --light goes with --look blocks or --look painted");
   const layer = q.get("layer");
   if (layer !== null && !LAYERS.some((l) => l.id === layer)) throw new Error(`no layer "${layer}": ${LAYERS.map((l) => l.id).join(", ")}`);
   if (layer !== null && look === "fresco") throw new Error("fresco is not drawn in layers; --layer goes with --look painted");
@@ -69,10 +69,10 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
         const [borders, rivers] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`)]);
         blocks.campaign(stage, Object.fromEntries(await Promise.all(campaigns.map(async (c) => [c, { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers }] as const))));
       } else blocks.campaign(stage, {});
-      return { scene: resolve(file, script, route, seconds, stageNamed(stage)), assets: { stage, blocks } as Assets, script };
+      return { scene: resolve(file, script, route, seconds, stageNamed(stage)), assets: { stage, blocks, light: look.light } as Assets, script };
     }
     if (!look.orPainted) throw new Error(why);
-    look = { look: "painted" };
+    look = { look: "painted", light: look.light };
   }
   const map = store ? await store.stage(file.stage) : await load(`/stages/${file.stage}`);
   const scene = resolve(file, script, route, seconds, stageNamed(map.stage));

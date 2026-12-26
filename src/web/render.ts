@@ -1,7 +1,7 @@
 /**
  * Draws seconds of a scene in headless Chrome and sends each picture out as a Blob: `npm run scene -- stills`, and the
- * determinism test. Query: scene=NAME&t=1.5,7,12&w=1920&h=1080, and look=painted with light=day|evening|golden for the
- * painted look (fresco without); layer=woods draws one painted layer alone.
+ * determinism test. Query: scene=NAME&t=1.5,7,12&w=1920&h=1080, and look=blocks or look=painted, both with
+ * light=day|evening|golden (fresco without a look); layer=woods draws one painted layer alone.
  */
 import { momentOf } from "../scene/model.ts";
 import { drawFrame } from "./frame.ts";
@@ -13,7 +13,7 @@ import type { Look } from "./theme.ts";
 
 /** The file name of a second: three decimals, so that 7 and 7.0 are the same picture. */
 export const stillName = (scene: string, t: number, look: Look = { look: "fresco" }) =>
-  `${scene}-${look.look === "blocks" ? "blocks-" : ""}${look.look === "painted" ? `painted-${look.light ? `${look.light}-` : ""}${look.layer ? `${look.layer}-` : ""}${look.counters ? `${look.counters}-` : ""}${look.signs ? "signs-" : ""}` : ""}${t.toFixed(3).replace(".", "s")}.png`;
+  `${scene}-${look.look === "blocks" ? `blocks-${look.light ? `${look.light}-` : ""}` : ""}${look.look === "painted" ? `painted-${look.light ? `${look.light}-` : ""}${look.layer ? `${look.layer}-` : ""}${look.counters ? `${look.counters}-` : ""}${look.signs ? "signs-" : ""}` : ""}${t.toFixed(3).replace(".", "s")}.png`;
 
 async function main(): Promise<void> {
   const q = new URLSearchParams(location.search);

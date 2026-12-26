@@ -141,10 +141,15 @@ interface Wood {
   c: Float32Array[];
 }
 
+/** What draws WebGL here, as the browser names it: the graphics card, or a program on the processor. */
+function drawerOf(gl: WebGL2RenderingContext): string {
+  const e = gl.getExtension("WEBGL_debug_renderer_info");
+  return String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+}
+
 /** True when the browser draws WebGL with the processor: slow, and said on the page. */
 export function drawsOnProcessor(gl: WebGL2RenderingContext): boolean {
-  const e = gl.getExtension("WEBGL_debug_renderer_info");
-  return /swiftshader|llvmpipe|software|basic render/i.test(String(gl.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : gl.RENDERER)));
+  return /swiftshader|llvmpipe|software|basic render/i.test(drawerOf(gl));
 }
 
 export class BlockRenderer {
@@ -177,6 +182,7 @@ export class BlockRenderer {
   private readonly flat = new T.Scene();
   private readonly flatCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
+  readonly drawer: string;
   private rt: T.WebGLRenderTarget | null = null;
   private clear = new Set<string>();
   private readonly trees = new Map<string, Wood>();
@@ -189,7 +195,9 @@ export class BlockRenderer {
     this.on = footing(g);
     this.canvas = document.createElement("canvas");
     this.R = new T.WebGLRenderer({ canvas: this.canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: "high-performance" });
-    this.card = !drawsOnProcessor(this.R.getContext() as WebGL2RenderingContext);
+    const gl = this.R.getContext() as WebGL2RenderingContext;
+    this.card = !drawsOnProcessor(gl);
+    this.drawer = drawerOf(gl);
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -289,6 +297,9 @@ export class BlockRenderer {
     o.castShadow = o.receiveShadow = true;
     o.frustumCulled = false;
     o.count = 0;
+    // three.js sorts what it draws by this sphere and reckons it once, from the things in the first picture. A fixed one
+    // keeps the order, and with it the pixels where two trees meet, the same whatever was drawn before.
+    o.boundingSphere = new T.Sphere();
     this.scene.add(o);
     return o;
   }
@@ -365,6 +376,9 @@ export class BlockRenderer {
     const mesh = new T.Mesh(geo, this.groundMat);
     mesh.receiveShadow = mesh.castShadow = true;
     mesh.frustumCulled = false;
+    // Drawn in the order of their places. Without it they go in the order they were made, and a pixel on the seam of
+    // two squares depends on where the camera was before.
+    mesh.renderOrder = 1 + j * 4096 + i;
     this.scene.add(mesh);
     q = { mesh, used: 0 };
     this.squares.set(key, q);
@@ -517,7 +531,8 @@ export class BlockRenderer {
   /** Trees keep their size on the picture: as the camera comes nearer more of them grow between the others. */
   private showMapWoods(p: Plan, cities: CityStand[], box: number[], wide: number): void {
     const clear = [...cities.map((c) => [c.x, c.y, c.wide * 0.62]), ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
-    const key = [box.map((q) => Math.round(q / (wide / 640))), Math.round(Math.log2(wide) * 200), clear.map((c) => c.map((q) => Math.round(q / (wide / 640))))].join();
+    // The exact view: kept trees of a view that is only nearly the same would make a picture depend on the one before.
+    const key = [box, wide, clear].join();
     if (key === this.shown) return;
     this.shown = key;
     const dense = Math.min(1, 0.19 * (820000 / wide) ** 1.15);
@@ -556,6 +571,12 @@ export class BlockRenderer {
   }
 
   // ---------- a picture
+  /** Gives the graphics memory back; nothing can be drawn afterwards. */
+  close(): void {
+    this.rt?.dispose();
+    this.R.dispose();
+    this.R.forceContextLoss();
+  }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
   draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[] } = {}): void {
     this.frame++;

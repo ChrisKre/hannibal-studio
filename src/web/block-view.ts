@@ -34,7 +34,7 @@ function ground(base: string): Promise<BlockGround> {
   });
 }
 
-/** One stage's renderer for the page: kept from edit to edit, let go when another stage is shown. */
+/** One stage's renderer for the page: kept from edit to edit; another stage takes its place. */
 let kept: { base: string; view: Promise<BlockView> } | null = null;
 export function blockView(base: string): Promise<BlockView> {
   if (kept?.base === base) return kept.view;
@@ -45,10 +45,20 @@ export function blockView(base: string): Promise<BlockView> {
   return view;
 }
 
+/** Lets the kept stage go with its graphics memory. For the film page, which draws one stage after the other. */
+export async function dropBlocks(): Promise<void> {
+  const old = kept;
+  kept = null;
+  (await old?.view)?.close();
+}
+
 export class BlockView {
   /** One layout unit up the picture is this many times the ground metres of one unit across: the camera looks down slanted. */
   readonly lean = 1 / Math.sin(TILT);
   readonly card: boolean;
+  readonly drawer: string;
+  /** Whether the campaign map writes its cities' names: not behind a card's large letters. */
+  named = true;
   /** How many times finer the picture is drawn before it is made smaller. */
   ss = 1.5;
   private readonly r: BlockRenderer;
@@ -63,6 +73,7 @@ export class BlockView {
     this.r = r;
     this.g = g;
     this.card = r.card;
+    this.drawer = r.drawer;
   }
 
   /** What a campaign map shows besides its ground: the stage's places and the realm files a scene names. */
@@ -80,6 +91,19 @@ export class BlockView {
     let r = this.years.get(key);
     if (!r) this.years.set(key, (r = realmsOf(this.g, this.world.stage.projection, input, year)));
     return r;
+  }
+
+  /** The dark plate with its bronze line that words stand on, and their colour. */
+  readonly ink = INK.text;
+  plate(ctx: Ctx, x: number, y: number, w: number, h: number, u: number): void {
+    ctx.fillStyle = INK.plate;
+    ctx.fillRect(x, y, w, h);
+    ctx.fillStyle = INK.line;
+    ctx.fillRect(x, y, w, 1.6 * u);
+  }
+
+  close(): void {
+    this.r.close();
   }
 
   /** Points the camera without drawing, for `px` and `ground`. */
@@ -122,7 +146,7 @@ export class BlockView {
       ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), 22 * u] as const),
     ]);
     this.moods(ctx, m, u, view);
-    if (this.r.on.map) this.names(ctx, cities, u);
+    if (this.r.on.map && this.named) this.names(ctx, cities, u);
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
@@ -317,10 +341,7 @@ export class BlockView {
         const tall = (day ? 38 : 44) * u;
         // A day stands from its place to the right, a caption around its place.
         const [x, y] = [s.screen[0] * w + (day ? wide / 2 : 0), s.screen[1] * h];
-        ctx.fillStyle = INK.plate;
-        ctx.fillRect(x - wide / 2, y - tall / 2, wide, tall);
-        ctx.fillStyle = INK.line;
-        ctx.fillRect(x - wide / 2, y - tall / 2, wide, 1.6 * u);
+        this.plate(ctx, x - wide / 2, y - tall / 2, wide, tall, u);
         ctx.fillStyle = INK.text;
         ctx.fillText(text, x, y + u);
       }

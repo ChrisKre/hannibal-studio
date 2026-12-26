@@ -9,8 +9,9 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 | Where | In blocks |
 |---|---|
 | `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw opens in the painted look, and the page says what it is |
-| `npm run scene -- stills SCENE --look blocks`, "Standbild speichern" in the editor | The same scenes, without the graphics card. Without `--look`, stills keep the film's look, still the painted one |
-| Films, the preview page, the Episode pages, the agent's own stills | Not yet ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
+| Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
+| Films and their cards: `npm run film` | The same ([content](content.md#films-npm-run-film-15-332)) |
+| The preview page, the storyboards on the Episode pages, the element canvases | Not yet: a pin on a storyboard is reckoned with a camera from straight above. Their stills need `--look painted` ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. Scene files cannot name the new pieces yet (Numidians, light troops, Hannibal's portrait, single people).
 
@@ -49,6 +50,8 @@ The camera looks down at 60 degrees, so a place's pixel depends on its height. W
 
 The camera stops at the stage's edge: looking down slanted it sees further north and south than the painted look did, so a scene near the edge is moved inwards a little, and one that shows a whole stage comes nearer until it fits: the campaign map shows about 1,980 of its 2,400 km (`held` in `block-ground.ts`).
 
+**A picture must not depend on the one drawn before it.** A film's workers each draw other parts, so anything left over from an earlier picture changes the film with the number of workers. Three such leftovers were found on 26 December by drawing the same seconds forwards and backwards: the order of the ground's squares, the order three.js sorts the trees in, and trees kept from a view that was only nearly the same. Whatever is kept from picture to picture needs a fixed order and an exact key.
+
 ## What no fact backs
 
 As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
@@ -57,6 +60,7 @@ As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, 
 
 - **Not measured on the owner's PC.** The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
 - **Without a graphics card it is slow** (about half a second to two seconds a picture). The editor says so when the browser draws without one.
+- **A film at 4K takes too long without the card**: [content](content.md#what-a-4k-minute-costs). Whether the card may draw it is open.
 - **The Gauls' cross is hard to read** when the unit is small: their uneven rows move the pieces of the mark apart.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).
