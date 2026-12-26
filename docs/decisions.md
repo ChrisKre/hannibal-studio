@@ -2,6 +2,17 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: the block style gets more depth
+
+Owner, 26 Dec, on three finishes of the same pictures (as today; ink plus depth; depth without ink): "Yes style 2: ink + depth! That's it! That's the style we're going to us moving forward."
+
+| Decision | Why |
+|---|---|
+| **The block style is finished as "ink plus depth"**: thin outlines without hatching, soft light, grain on the ground, darker hollows, leafier trees, stones on walls, soft glowing fire ([style guide](style.md#ink-plus-depth)). Blocks, marks, colours, sizes, camera and the dark mood stay | He missed the depth of the earlier terrain; trees, walls and fire looked painted. Without any ink, blocks stand out less from the ground |
+| **The adventure scenes stay and go on**, in their own drawn look | His words in the same message |
+
+The steps of the switch are a proposal: [ink-plus-depth](design/ink-plus-depth.md).
+
 ## 26 December 2026: one renderer; the old scenes come first
 
 Owner, 26 Dec, after trying the repaired editor: "I guess it works. But we're still using the old scenes. We need to fix that before we continue. We need to get rid of everything obsolete." The agent read this as the yes to the card "build one renderer now" and told him so.

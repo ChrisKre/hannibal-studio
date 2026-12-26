@@ -24,6 +24,22 @@ Each row says where it stands:
 ![Close ground: the Rhône crossing from its real scene file](design/block-renderer-trial/crossing.jpg)
 ![A siege: Saguntum](style/siege.jpg)
 
+### Ink plus depth
+
+**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style; the pictures above still show that one. **Not built yet**: the steps are in [ink-plus-depth](design/ink-plus-depth.md), and its numbers go into `data/block-style.json` with the reference pictures (step 2).
+
+| Part | Finish |
+|---|---|
+| Outlines | Thin ink. No hatching |
+| Light on things | Soft, in place of three hard steps. One low sun and real shadows stay |
+| Ground | Rock and grass have a grain that catches the light; hollows and corners are darker. Both maps |
+| Trees | Fuller, leafy crowns |
+| Walls | Courses of stone |
+| Fire and smoke | Soft and glowing, no lumps with an outline |
+| Blocks, marks, sizes, colours, camera, dark mood | Unchanged |
+
+![A siege: the first finish and a test of ink plus depth](design/ink-plus-depth/siege.jpg)
+
 ### The rules
 
 | Rule | Standing |
