@@ -6,11 +6,14 @@
  * The heights in relief.bin are one byte each, so level land comes in steps of 1 to 3 m. A smoothed height that stays
  * within the step its byte stands for is as true to the file as the byte and shows no terraces. Real 16-bit heights: #408.
  */
+import type { View } from "./model.ts";
 import type { Rivers, Stage } from "../web/ground.ts";
 import { boxBlur, forestAt, riverCells, smoothLines, type Woodland } from "../web/ground-shapes.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 
 export const CLOSE = style.close;
+/** The fixed high camera, in radians. */
+export const TILT = (style.camera_degrees * Math.PI) / 180;
 
 /** The cells of a stage, row by row from the north-west. */
 export interface BlockGround {
@@ -163,3 +166,12 @@ export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
   return { shore, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y)) };
 };
+
+/** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and
+ * south than one from straight above. A picture larger than the stage shows its middle. */
+export function held(g: Pick<BlockGround, "west" | "north" | "w" | "h" | "cell">, v: View, w: number, h: number): View {
+  const wide = v.mpu * 720 * Math.max(1, w / h);
+  const keep = (at: number, lo: number, hi: number) => (lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, at)));
+  const [rx, ry] = [wide / 2 + g.cell, ((wide * h) / w / 2 / Math.sin(TILT)) * 1.02 + 2 * g.cell];
+  return { ...v, x: keep(v.x, g.west + rx, g.west + g.w * g.cell - rx), y: keep(v.y, g.north - g.h * g.cell + ry, g.north - ry) };
+}

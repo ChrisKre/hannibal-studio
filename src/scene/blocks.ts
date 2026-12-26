@@ -39,7 +39,7 @@ export interface Block extends Stand {
   part: [number, number, number, number];
 }
 export interface Prop extends Stand {
-  kind: "canoe" | "raft" | "tusk" | "camp";
+  kind: "canoe" | "raft" | "ship" | "tusk" | "camp";
   /** How large, in metres; each shape is one unit long (a tusk: the elephant's own units). */
   s: number;
 }
@@ -59,14 +59,17 @@ export interface Plan {
   flat: Flat;
 }
 
+/** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
+export const SAIL = { at: 0.06, up: 0.44, lean: 0.75 };
+
 /** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
-const DRAWS = new Set(["boat", "raft", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
-/** Stages whose ground is fine enough for the close look: a river there is wider than a cell. */
-const FINEST = 30;
+const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
+/** The close ground: a crossing (20 m a cell) and the wide stage round it (80 m). The campaign map has a look of its own. */
+const COARSEST = 100;
 
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
-  if (cell > FINEST) return "the campaign map and wide stages are not drawn in blocks yet (#463)";
+  if (cell > COARSEST) return "the campaign map is not drawn in blocks yet (#463)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
@@ -272,6 +275,14 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const s = CLOSE.raft * u0 * a;
       props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob });
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: true, id, alpha: a });
+    } else if (n.element === "ship") {
+      const s = CLOSE.ship * u0 * a * (n.size ?? 1);
+      const roll = { roll: 0.05 * bob, pitch: 0.03 * Math.sin(t * 1.7 + id) };
+      props.push({ kind: "ship", x: n.x, y: n.y, z: z + 0.01 * s * bob, h, s, ...roll });
+      // Whose ship it is: the stripe on its sail and the men on deck. Their number says nothing.
+      block({ x: n.x + SAIL.at * s * cx, y: n.y + SAIL.at * s * cy, z: z + (SAIL.up + 0.01 * bob) * s, h, roll: roll.roll, pitch: SAIL.lean + roll.pitch }, [0.05 * s, 0.18 * s, 0.47 * s], n.side, "none");
+      for (const q of [-0.3, -0.16, 0.26]) block({ x: n.x + q * s * cx, y: n.y + q * s * cy, z: z + 0.23 * s, h, ...roll }, [0.1 * s, 0.14 * s, 0.1 * s], n.side, "none");
+      flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
       const k = (u0 * a * CLOSE.elephant) / e[0]!;

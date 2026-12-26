@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { chromePath } from "../src/map/stills.ts";
-import { blockGround, distance, type Footing, footing, heights } from "../src/scene/block-ground.ts";
+import { blockGround, distance, type Footing, footing, heights, held, TILT } from "../src/scene/block-ground.ts";
 import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
@@ -85,9 +85,27 @@ test("Block plan: elephants swim in the river and not on a raft; a swimming hors
   assert.ok(way.some((p) => p[0] < 60) && way.some((p) => p[0] > 540));
 });
 
+test("Block plan: a ship carries its side's stripe and leaves a wake; the wide stage round a crossing is drawn", () => {
+  const s = scene(group("s", "ship", "rome", stand(1000, 0)));
+  const p = planAt(s, plain, 1);
+  assert.deepEqual(p.props.map((q) => q.kind), ["ship"]);
+  assert.ok(p.blocks.length > 0 && p.blocks.every((b) => b.side === "rome" && Math.hypot(b.x - 1000, b.y) < p.props[0]!.s / 2));
+  assert.equal(p.flat.wakes.length, 1);
+  assert.equal(notInBlocks(file([group("s", "ship", "rome", stand(0, 0))]), 80), null);
+});
+
+test("Block camera: the stage's edge stays out of the picture; a view inside it is left alone", () => {
+  const g = { west: -5000, north: 4000, w: 1000, h: 800, cell: 10 };
+  const v = { x: 100, y: -200, mpu: 2 };
+  assert.deepEqual(held(g, v, 1280, 720), v);
+  const low = held(g, { ...v, y: -3900 }, 1280, 720);
+  assert.ok(low.y - 720 / Math.sin(TILT) > -4000 && low.y < -3000);
+  assert.equal(held(g, { ...v, mpu: 50 }, 1280, 720).x, 0);
+});
+
 test("Block plan: a scene blocks cannot draw yet is named, with what is missing", () => {
-  const f = file([group("s", "ship", "rome", stand(0, 0))]);
-  assert.match(notInBlocks(f, 20)!, /^blocks draw no ship yet/);
+  const f = file([group("s", "counter.hero", "carthage", stand(0, 0))]);
+  assert.match(notInBlocks(f, 20)!, /^blocks draw no counter.hero yet/);
   assert.match(notInBlocks({ ...f, groups: [] }, 500)!, /campaign map/);
   assert.equal(notInBlocks({ ...f, groups: [] }, 20), null);
 });
@@ -149,29 +167,29 @@ function project(): string {
   writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
   const f = file([group("a", "counter.foot", "carthage", stand(0, 0)), group("b", "boat", "carthage", stand(1000, 200))]);
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(f));
-  writeFileSync(join(dir, "content", "scenes", "schiff.json"), JSON.stringify({ ...f, groups: [group("s", "ship", "rome", stand(1000, 0))] }));
+  writeFileSync(join(dir, "content", "scenes", "portraet.json"), JSON.stringify({ ...f, groups: [group("s", "counter.hero", "carthage", stand(1000, 0))] }));
   return dir;
 }
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const still = (out: string, times: number[], name = "s") => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), { look: "blocks" });
-  const [one, two, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("no", [1], "schiff").then(() => "", (e: Error) => e.message)]);
+  const [one, two, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("no", [1], "portraet").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
-  assert.match(no, /blocks draw no ship yet/);
+  assert.match(no, /blocks draw no counter.hero yet/);
 });
 
-test("Editor in Chrome: a scene opens in blocks; one with a ship opens in the old look and says why", { skip: !hasChrome() && "Chrome not found" }, async () => {
+test("Editor in Chrome: a scene opens in blocks; one with a portrait opens in the old look and says why", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const [p, q] = await Promise.all([drive(`${url}?look=blocks&scene=s`, { made, servers }), drive(`${url}?look=blocks&scene=schiff`, { made, servers })]);
+  const [p, q] = await Promise.all([drive(`${url}?look=blocks&scene=s`, { made, servers }), drive(`${url}?look=blocks&scene=portraet`, { made, servers })]);
   const says = (page: typeof p) => page.value<string>(`document.querySelector('[data-subject="look"]')?.innerText ?? ""`);
   assert.doesNotMatch(await says(p), /noch im alten Look/);
-  assert.match(await says(q), /noch im alten Look gezeichnet: Blöcke zeichnen noch nicht: ship/);
+  assert.match(await says(q), /noch im alten Look gezeichnet: Blöcke zeichnen noch nicht: counter.hero/);
   // A click on a unit selects it, where the blocks stand on their raised ground; dragging it moves it under the pointer.
   const where = () => p.value<{ x: number; y: number }>(`(async () => { const { blockView } = await import("/web/block-view.ts"); const { momentOf } = await import("/scene/model.ts"); const v = await blockView("/stages/test"); const c = document.querySelector("#stage canvas"); const r = c.getBoundingClientRect(); v.aim(studio.view(), c.width, c.height); const k = momentOf(studio.scene(), studio.time()).marks.find((m) => m.group === "a"); const [x, y] = v.px([k.x, k.y]); return { x: r.x + x * r.width / c.width, y: r.y + y * r.height / c.height }; })()`);
   const at = await where();

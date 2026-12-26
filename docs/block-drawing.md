@@ -8,7 +8,7 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 
 | Where | In blocks |
 |---|---|
-| `npm run studio` | `rhone-uebergang-nah` and `rhone-uebergang`. The river mouth (`rhone-uebergang-muendung`: ships, a wide stage) and the campaign map (`rhone-uebergang-karte`) open in the painted look, and the page says why ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| `npm run studio` | `rhone-uebergang-nah`, `rhone-uebergang` and the river mouth, `rhone-uebergang-muendung`. The campaign map (`rhone-uebergang-karte`) opens in the painted look, and the page says why ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | `npm run scene -- stills SCENE --look blocks`, "Standbild speichern" in the editor | The same scenes, without the graphics card. Without `--look`, stills keep the film's look, still the painted one |
 | Films, the preview page, the Episode pages, the agent's own stills | Not yet ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)) |
 
@@ -28,9 +28,11 @@ Colours, light, the camera's angle and every size come from `data/block-style.js
 
 The camera looks down at 60 degrees, so a place's pixel depends on its height. Whoever needs one asks `BlockView.px`, and `ground` for the way back; the editor's rings, clicks, drags, pan and zoom do.
 
+The camera stops at the stage's edge: looking down slanted it sees further north and south than the painted look did, so a scene near the edge is moved inwards a little (`held` in `block-ground.ts`).
+
 ## What no fact backs
 
-As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
+As on the painted map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)).
 
 ## Known weak points
 
