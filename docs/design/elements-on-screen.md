@@ -71,9 +71,9 @@ Persons by the number of episodes whose events name them: Hannibal 19, Scipio Af
 
 ## 3. The camp
 
-The three designs drawn in the painted look are gone from this page. What they showed still holds for a camp in blocks: an uneven palisade with tents as they came reads as lively (Carthage, Gauls), a ditch, four gates and streets read as Roman, and small tents blur at 40 km. The plan and the size of a camp are invented unless a fact gives them. The camp in blocks is not designed yet.
+**Decided on 26 December** ([decisions](../decisions.md)): Carthage and the Gauls camp behind an uneven palisade with tents as they came; Rome's camp is a square with ditch, bank, four gates and streets. Both are drawn by the kit in the look "ink plus depth", whole and burning ([style guide](../style.md#ink-plus-depth)). The commander's tent and the pennant carry the side's colour. The plan, the size and the number of tents are invented unless a fact gives them.
 
-The catalogue also promises that a camp can `burn` (`src/scene/elements.ts:82`), but nothing draws it.
+The catalogue promises that a camp can `burn`; the kit draws it, the studio not yet ([#418](https://github.com/ChrisKre/hannibal-studio/issues/418), step 5d of [ink-plus-depth](ink-plus-depth.md)).
 
 ## 4. What the series needs and does not have
 
@@ -115,7 +115,7 @@ Order for the work: the pilot needs 1, 2 and 3; Cannae needs 6, 8, 9 and 10; the
 1. **How strongly do counters grow when the camera comes closer?** Gentle, strong (recommended) or true to the ground. Blocks #416. **Rests** until the block renderer can be measured.
 2. **How does a main person look?** **Answered on 26 December:** a portrait square with his guard; other persons are round pieces.
 3. **Who gets a standard?** Recommended: Hannibal always, beside him only the one opponent or commander the beat is about.
-4. **Which camp?** A for Carthage and the Gauls with B for Rome (recommended), or one design for all. Blocks #418.
+4. **Which camp?** **Answered on 26 December:** the palisade for Carthage and the Gauls, the square with ditch for Rome.
 5. **What colours do further peoples get?** Recommended: contingents and allies (Numidians and Iberians in Hannibal's army, Rome's Italian allies) keep their empire's colour and get a sign or name of their own; only powers that act for themselves (Syracuse, Macedon, the Numidian kings) get a colour. Blocks #420.
 6. **Is the order in the table right,** or is something further down needed sooner?
 

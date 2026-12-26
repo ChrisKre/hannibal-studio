@@ -41,6 +41,9 @@ Each row says where it stands:
 ![Mountains: snow, rock and grass on the measured heights](style/mountains.jpg)
 ![Day, evening, golden hour and night on the same wood](style/lights.jpg)
 ![Fire and smoke: Saguntum falls](style/fire.jpg)
+![Camps close up, whole and burning: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome](style/camp.jpg)
+
+The camps are the owner's pick of 26 December. Their plan, size and number of tents are **invented**; a scene shows a camp only where a fact names one.
 
 ### The rules
 
@@ -111,7 +114,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Do the [hatched fields](painted-look.md#hatched-land) stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
 | How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Hannibal's portrait in the kit is a stand-in. Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
-| How do camps and bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
+| How do bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 
 ## House style and campaign theme
 

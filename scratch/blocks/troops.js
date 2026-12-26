@@ -4,9 +4,9 @@
  */
 import { style, T, H, cl, mix, engine, groundMesh, two, U, NOISE, grain, leaves, GM, toon, blockMesh, inst, treeGeo, rect, SIDE, portrait } from "./engine.js";
 
-const E = engine();
+export const E = engine();
 const m = { west: -900, north: 600, w: 451, h: 301, cell: 4 };
-const ht = (x, y) => 5 * Math.sin(x / 170 + 1) * Math.sin(y / 130) + 1.6 * Math.sin(x / 41) * Math.sin(y / 37 + 2);
+export const ht = (x, y) => 5 * Math.sin(x / 170 + 1) * Math.sin(y / 130) + 1.6 * Math.sin(x / 41) * Math.sin(y / 37 + 2);
 const land = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
   Object.assign(q.uniforms, U);
   q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
@@ -108,6 +108,8 @@ window.troops = (list, v, t = 2, o = {}) => {
   put(out);
   woods.forEach((w) => (w.visible = o.trees !== 0));
   const w = o.w ?? 1920;
-  return E.draw({ ...v, h0: ht(v.x, v.y) }, w, (w * 9) / 16, t, { a: o.light ?? "evening" }, { ss: o.ss ?? 1.5, pad: 60 }).k;
+  const q = E.draw({ ...v, h0: ht(v.x, v.y) }, w, (w * 9) / 16, t, { a: o.light ?? "evening" }, { ss: o.ss ?? 1.5, pad: 60 });
+  o.after?.(q); // what is painted on top, the glow of a fire
+  return q.k;
 };
 window.VIEWS = { far: 900, middle: 400, close: 230 };

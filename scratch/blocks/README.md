@@ -13,6 +13,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 | `campaign/map` | The campaign map with realms, cities, towns, two paved roads, one track, ships, columns, spotlight, fog, a burning city (`burn`) (`campaign/scenes.js` has ready pictures and clips) | `"still('s2')"`, `"frame('march', 6)"` |
 | `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
 | `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
+| `camp` | Camps close up, whole or burning (`burn: 1`): Rome's square, the palisade of everyone else; troops beside them through `troops` | `"camp([{side:'C', x:0, y:0}], {x:0, y:0, width:300})"` |
 | `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |
 
 The close Rhône crossing has its measured ground and real scene file in [`scratch/block-trial`](../block-trial/README.md); it takes its numbers from the same file. Sides in the kit: `C` Carthage, `R` Rome, `G` Gauls, `S` Saguntum.
