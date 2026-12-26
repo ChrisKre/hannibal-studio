@@ -100,7 +100,7 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 5. **Time.** The clicks fall at 53.6, 55.4, 60.2 and 64.9 seconds, set by the voice. The elephant's call follows the refusal.
 6. **Check.** Written up for this guide, the example fails in three places, which shows what the step is for:
    - The voice says the riders drown and the animals reach the bank. That is Polybius ([fact](../../content/facts/elephants-overboard-polybius.json)). Livy only says the riders were thrown ([fact](../../content/facts/elephants-overboard-livy.json)). The voice has to name Polybius, as the beat sheet asks.
-   - "Sie gehorchen ihren Reitern, aber nur bis ans Wasser" is in Polybius 3.46, but no fact of ours claims it yet. The fact comes first.
+   - "Sie gehorchen ihren Reitern, aber nur bis ans Wasser" had no fact. It has one now ([Polybius 3.46](../../content/facts/elephants-obey-to-the-water.json)).
    - The same holds for "von allen Seiten" in the council before it (Polybius 3.42).
 
 ## How a character is made
@@ -160,9 +160,11 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 - [ ] Voice louder than music and sounds; clicks do not cover a word.
 - [ ] Way in and way out seen as moving picture, not only as stills.
 
-## Moments the first episode could have
+## Moments of the first episode
 
-Proposals from the approved beat sheet, for the owner to choose from. The first three are recommended.
+**The owner picked three on 26 December** (card "All three"): the council at the Rhône, earth on the elephant rafts, the empty posts at night. The other two rows were candidates and stay on the map. Tried so far, all in the project files under `adventure-style/`: the council (`thoughts/rhone-moment.mp4`) and the elephants (`elephants/elephants.mp4`), each with voice and sound; the posts as four pictures (`empty-posts/`). None of it is storyboard or script: their sentences have not been through the fact-checker, and the elephant clip does not yet name Livy, whose riders are only thrown.
+
+![The elephants: refusal, earth road, females first, ropes cut, in the river](adventure-scenes/elephants-drawn.jpg)
 
 | Beat | Kind | Moment | Facts |
 |---|---|---|---|

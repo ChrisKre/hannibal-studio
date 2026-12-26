@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says the elephants were used to obeying their Indian riders as far as the water, but would not dare to step into it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-46",
+      "words": "μέχρι μὲν πρὸς τὸ ὑγρὸν ἀεὶ πειθαρχεῖν, εἰς δὲ τὸ ὕδωρ ἐμβαίνειν οὐδαμῶς ἔτι τολμώντων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-46",
+      "words": "accustomed to obey their Indian riders until they came to water, but could never be induced to step into water"
+    }
+  ],
+  "hook": "The army's strongest animals stop at a line their riders cannot talk them over",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "63d5beff6542248686eecdbbc4bc697418e8c2c17172689645173f307e778a08"
+  }
+}
