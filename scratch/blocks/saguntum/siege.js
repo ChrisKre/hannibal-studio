@@ -1,9 +1,8 @@
-import*as G from'./sag.js';import{T,H,cl,mix,e,paint,merge,rect,two,toon,box,inst,portrait}from'../engine.js';
+import*as G from'./sag.js';import{T,H,cl,mix,e,paint,merge,rect,toon,box,inst,puffs,portrait}from'../engine.js';
 const{K,W,C,BW,top,ctop,btop,ht,M,S}=G;
 // ---- fire, dust, darts
 const ico=new T.IcosahedronGeometry(1,1);const blob=(()=>{const g=ico.clone(),p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),k=1+.16*Math.sin(x*5+1)*Math.sin(y*6+z*4);p.setXYZ(i,x*k,y*k,z*k)}return g})();
-const dustM=inst(S,paint(blob.clone(),'#7a6a52'),Array(700).fill({x:0,y:0,z:-99,s:1}),toon()),smokeM=inst(S,paint(blob.clone(),'#4a4450'),Array(700).fill({x:0,y:0,z:-99,s:1}),toon());
-const fm=two(new T.MeshBasicMaterial({vertexColors:true}));const fireM=inst(S,paint(blob.clone(),(x,y)=>new T.Color('#ff7a1c').multiplyScalar(1.6).lerp(new T.Color('#ffd27a').multiplyScalar(2),cl(-y*.6+.4))),Array(700).fill({x:0,y:0,z:-99,s:1}),fm);
+const dustM=inst(S,paint(blob.clone(),'#7a6a52'),Array(700).fill({x:0,y:0,z:-99,s:1}),toon()),smokeM=puffs(S,'smoke',1500),fireM=puffs(S,'fire',1500);
 const dartM=inst(S,merge([box(7,.55,.55,0,0,0,'#c9b58a'),box(1.6,.9,.9,4,0,0,'#8f98a5')]),Array(400).fill({x:0,y:0,z:-99,s:1}),toon()),stoneM=inst(S,K.rock(3),Array(40).fill({x:0,y:0,z:-99,s:1}),toon());
 // portrait square with its guard
 const hero=await portrait('hannibal',26,'far');S.add(hero);

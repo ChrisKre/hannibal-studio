@@ -13,6 +13,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 | `campaign/map` | The campaign map with realms, cities, towns, two paved roads, one track, ships, columns, spotlight, fog, a burning city (`burn`) (`campaign/scenes.js` has ready pictures and clips) | `"still('s2')"`, `"frame('march', 6)"` |
 | `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
 | `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
+| `camp` | Camps close up, whole or burning (`burn: 1`): Rome's square, the palisade of everyone else; troops beside them through `troops` | `"camp([{side:'C', x:0, y:0}], {x:0, y:0, width:300})"` |
 | `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |
 
 The close Rhône crossing has its measured ground and real scene file in [`scratch/block-trial`](../block-trial/README.md); it takes its numbers from the same file. Sides in the kit: `C` Carthage, `R` Rome, `G` Gauls, `S` Saguntum.
@@ -24,6 +25,18 @@ node scratch/blocks/shot.mjs campaign/map out.jpg "still('s2')"
 ```
 
 Heights and realm areas are too large for git: `/mnt/project-files/blocks/` (another folder: `BLOCKS_DIR`). `heights.py`, `campaign/data.mjs` and `campaign/realm.py` made them from the studio's stages.
+
+**The finish, "ink plus depth"** ([style guide](../../docs/style.md#ink-plus-depth)), is in `engine.js` and takes its numbers from `finish` in the numbers file:
+
+| Function | Does |
+|---|---|
+| `grain` | Rock and grass catch the light. It turns the light only; the measured ground stays as it is |
+| `leaves`, `stones` | Tufts on trees, courses on walls |
+| `puffs` | Soft fire and smoke. Shape and place follow from the list for that second alone |
+| `HOLLOW` | Darker hollows and corners, reckoned at half size, smoothed over 4 x 4 pixels |
+| `POST` | Ink, hollows, colour mood. The ink reaches whole pixels: an uneven reach drew dots on slopes |
+
+A picture of 1920 x 1080 takes 2.7 s (siege) and 3.4 s (mountains) in the cloud without a graphics card, against 1.5 s and 1.9 s in the first finish. Two browsers gave the same bytes for nine pictures.
 
 **Portraits of main characters** are in the repo, `data/portraits/`. `python3 scratch/blocks/portrait.py PERSON` cuts two from the character sheet, one for close ground and one for the campaign map; the crops, the side and the frame stand in `data/block-style.json` under `portraits`. A new person is a new entry there and one run. Hannibal's face is one the picture tool drew: nobody knows what he looked like.
 

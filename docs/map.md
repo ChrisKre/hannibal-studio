@@ -137,6 +137,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
 | Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard, are invented. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
 | The campaign map's roads, ports, towns, mine (block style, [#463](https://github.com/ChrisKre/hannibal-studio/issues/463), not built) | Partly backed. What is backed, open or **invented**, one by one | [Roads, ports and towns of 218 BC](#roads-ports-and-towns-of-218-bc) |
+| Camps close up: plan, size, number of tents, which tents burn | **Invented** in every camp; that a camp stood there needs its fact | [Style guide](style.md#ink-plus-depth) |
 | Villages, fields, ships and camps on the campaign map | **Invented** in place and number; a fleet or camp only counts as backed where a scene names its fact | The same section |
 
 Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.

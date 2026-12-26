@@ -24,6 +24,27 @@ Each row says where it stands:
 ![Close ground: the Rhône crossing from its real scene file](design/block-renderer-trial/crossing.jpg)
 ![A siege: Saguntum](style/siege.jpg)
 
+### Ink plus depth
+
+**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style, which only the Rhône crossing above still shows. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. **The studio itself does not draw it yet**: [the steps](design/ink-plus-depth.md).
+
+| Part | Finish |
+|---|---|
+| Outlines | Thin ink. No hatching |
+| Light on things | Soft, in place of three hard steps. One low sun and real shadows stay |
+| Ground | Rock and grass have a grain that catches the light; hollows and corners are darker. Both maps |
+| Trees | Fuller, leafy crowns |
+| Walls | Courses of stone |
+| Fire and smoke | Soft and glowing, no lumps with an outline |
+| Blocks, marks, sizes, colours, camera, dark mood | Unchanged |
+
+![Mountains: snow, rock and grass on the measured heights](style/mountains.jpg)
+![Day, evening, golden hour and night on the same wood](style/lights.jpg)
+![Fire and smoke: Saguntum falls](style/fire.jpg)
+![Camps close up, whole and burning: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome](style/camp.jpg)
+
+The camps are the owner's pick of 26 December. Their plan, size and number of tents are **invented**; a scene shows a camp only where a fact names one.
+
 ### The rules
 
 | Rule | Standing |
@@ -93,7 +114,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Do the [hatched fields](painted-look.md#hatched-land) stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
 | How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Since then a picture tool draws them after a sheet he chose, "not bad as a start" ([how](design/adventure-scenes.md#how-a-character-is-made)); the look of each person waits for his yes. Hannibal's piece on the map is made from that picture. Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
-| How do camps and bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
+| How do bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 
 ## House style and campaign theme
 

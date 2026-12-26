@@ -12,6 +12,18 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 
 Not decided: the look of the characters otherwise (drawn by a picture tool since 26 December, "not bad as a start"), and whether the tablet stays for puzzles.
 
+## 26 December 2026: the block style gets more depth
+
+Owner, 26 Dec, on three finishes of the same pictures (as today; ink plus depth; depth without ink): "Yes style 2: ink + depth! That's it! That's the style we're going to us moving forward."
+
+| Decision | Why |
+|---|---|
+| **The block style is finished as "ink plus depth"**: thin outlines without hatching, soft light, grain on the ground, darker hollows, leafier trees, stones on walls, soft glowing fire ([style guide](style.md#ink-plus-depth)). Blocks, marks, colours, sizes, camera and the dark mood stay | He missed the depth of the earlier terrain; trees, walls and fire looked painted. Without any ink, blocks stand out less from the ground |
+| **The adventure scenes stay and go on**, in their own drawn look | His words in the same message |
+| **Camps seen close up:** an uneven palisade with tents as they came for Carthage and the Gauls, a square with ditch, bank and streets for Rome ([style guide](style.md#ink-plus-depth)) | His pick from three designs (card, 26 Dec). The two outlines tell the sides apart without a label. Dropped: a ring of blocks |
+
+The steps of the switch: [ink-plus-depth](design/ink-plus-depth.md), approved with pull request 492. The owner said yes to the nine reference pictures the same evening (card: "Yes, this is the look"); the main ones stand in the [style guide](style.md#ink-plus-depth).
+
 ## 26 December 2026: one renderer; the old scenes come first
 
 Owner, 26 Dec, after trying the repaired editor: "I guess it works. But we're still using the old scenes. We need to fix that before we continue. We need to get rid of everything obsolete." The agent read this as the yes to the card "build one renderer now" and told him so.
