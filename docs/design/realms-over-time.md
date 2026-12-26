@@ -2,7 +2,7 @@
 
 **Status: open.** Nothing here is decided, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), still open for colours, kinds and edges. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
-How realms are drawn is decided: colour that fades inwards from a border of small blocks ([campaign-map-blocks](campaign-map-blocks.md), 26 December 2026, not built). The code still draws the [Gilded look](campaign-map-gilded.md) of 8 December.
+How realms are drawn is decided: colour that fades inwards from a border of small blocks ([campaign-map-blocks](campaign-map-blocks.md), 26 December 2026, not built). The code still draws the [Gilded look](../painted-look.md#realms-on-the-campaign-map) of 8 December.
 
 ## What the owner asked
 
@@ -46,7 +46,7 @@ Each claim carries `from` and `to` (a year, or an event in the fact base); the l
 | 206 | Spain lost to Carthage |
 | 204-202 | Scipio in Africa; Syphax and Masinissa |
 
-A change can be animated with the ink spread from the effects mock-ups ([painted-look-and-effects](painted-look-and-effects.md)): the colour runs from the town that went over, faster along valleys.
+A change can be animated with the ink spread from the effects mock-ups ([effects](effects.md)): the colour runs from the town that went over, faster along valleys.
 
 ## As a layer
 

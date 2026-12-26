@@ -1,6 +1,6 @@
 # Design topic: history told like a point-and-click adventure
 
-**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **Except for the test minute, the pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
+**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **Except for the test minute, the pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches the voice in the [series brief](../series-brief.md).
 
 ## The owner's idea
 

@@ -1,8 +1,8 @@
 # Design topic: sieges and cities in the block style
 
-**Status: open.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The block style itself is decided; from this page only the size of the cities on the wide map is. Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144); the earlier drafts are in [standards-and-cities](standards-and-cities.md#walled-towns).
+**Status: open.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The block style itself is decided; from this page only the size of the cities on the wide map is. Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144).
 
-Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. Prototype code and clips are outside git, in the project files under `map-depth/cities/`.
+Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The drawing code is `scratch/blocks/saguntum/`; the clips are in the project files under `map-depth/cities/`.
 
 ## The siege stage
 

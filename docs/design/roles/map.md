@@ -7,7 +7,7 @@ description: DRAFT, not loaded yet. The map designer of the Hannibal studio — 
 
 **Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/map/SKILL.md` after the Rhône stage for the pilot has been built by hand with it and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [decisions](../../decisions.md). Read: [map](../../map.md), [style guide](../../style.md), `data/provenance.json`, the open style topics ([standards-and-cities](../standards-and-cities.md), [painted-look-and-effects](../painted-look-and-effects.md)).
+Binding: [AGENTS.md](../../../AGENTS.md), [decisions](../../decisions.md). Read: [map](../../map.md), [style guide](../../style.md), `data/provenance.json`, the drawing kit ([README](../../../scratch/blocks/README.md)), the open topics ([ground-data](../ground-data.md), [effects](../effects.md)).
 
 ## Who you are
 
