@@ -27,7 +27,7 @@
 | Dragging a unit | 2.4 | 2.9 | 6.9 | 7.8 |
 | Playing with 60 more units (1,500 blocks) | 4.0 | 4.6 | 6.9 | 7.1 |
 
-The shown pictures come second, on ground already seen. So the first look at a new spot stutters, the second does not. Probably ground and trees reach the card late; that is a guess.
+The shown pictures come second, on ground already seen. So the first look at a new spot stutters, the second does not. The trial workshop found the cause: the ground is cut into about 500 squares, and three.js measured the whole list of points once for each square when it first came into view. With the sizes given beforehand the first zoom's 60 steps took 137 ms instead of 5,481 ms in the cloud, with drawing switched off. The repair is not measured on the owner's PC.
 
 | Film picture | Drawing | Slowest | Reading it out | Same bytes twice |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ The shown pictures come second, on ground already seen. So the first look at a n
 | 3840 × 2160 | 7.5 | 22.8 | 21.0 | 4 of 4 |
 | 3840 × 2160, drawn 1.5 times larger | 7.3 | 34.1 | 19.4 | 4 of 4 |
 
-By the 4K numbers, 36,000 pictures (20 minutes) take about 16 minutes to draw and read out. Encoding comes on top.
+By the 4K numbers, 36,000 pictures (20 minutes) take about 17 minutes to draw and read out. Encoding comes on top and probably takes longer. These are few pictures each, so trust the sum of drawing and reading (27 to 29 ms) more than its two parts.
 
 **Not measured:** 2560 × 1440 (1.8 times the pixels; the drawing times leave room), the campaign map and the adventure scenes (a page for it is ready), several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
 
@@ -148,7 +148,7 @@ Not in [decisions.md](../decisions.md). Asked on 26 December, with the PC's numb
 > | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version). The painted and fresco drawing go once every scene has moved. | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
 > | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
 
-Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: yes. Before the first published film, the same second has to give the same bytes after a restart too.
+Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: yes. Before the film moves to the card, two things have to be shown on the owner's PC: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes after a restart.
 
 ## Questions for the owner
 
