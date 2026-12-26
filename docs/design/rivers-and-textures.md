@@ -2,6 +2,8 @@
 
 **Status: partly decided.** The river: real banks close, a smoothed painted line wide (owner, 8 December 2026, [decisions](../decisions.md)). Textures: a trial first ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)). Still open: moving water, light on the water, sand banks, other elements of the map. Tracked by the discussion issue [#169](https://github.com/ChrisKre/hannibal-studio/issues/169). Agents add findings here; they do not build on the ideas or decide them. What is decided about the look is in the [style guide](../style.md); what the map shows that no fact backs is listed in [map](../map.md#what-no-fact-backs).
 
+**Since 26 December 2026** the film's look is the [block style](../style.md#the-block-style) (decided, not built). The river's shape, its banks and their data carry over; painted textures on counters and plates do not.
+
 ## What the owner said
 
 7 December 2026, on the storyboard of the Rhône crossing: he does not like some elements of the map, the river above all (a flat blue band with a white line along it, jagged). He asks how the style can get better, and whether realistic seamless patterns he supplies could be laid over elements such as town walls.

@@ -2,13 +2,91 @@
 
 How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. Every rule is a number or a still. Each row says where it stands:
 
-- **Decided**: the owner chose it on the style sheet (6 and 7 December 2026, [decisions](decisions.md)).
+- **Decided**: the owner chose it ([decisions](decisions.md)).
 - **Proposal**: a number from the mock-ups that the owner has seen in a picture but not fixed. It holds until someone brings a better one.
 - **Open**: not clear yet; the row links its discussion. Do not build on it.
 
-**In the code** ([map](map.md#the-painted-look)): all ten layers, with the rungs day, evening and golden hour (night is the scene's night mood), wood counters in both styles, standards of rank 1 and 2, sheets and lettering. The owner chose this look for the film on 7 December 2026, having seen the half minute in both; `--look fresco` still draws the old one. A scene file cannot yet name a hero counter, a standard or a counter style per group; source cards and evidence tags are not built. The mock-up code is outside git ([painted-look-and-effects](design/painted-look-and-effects.md)). Sizes are in layout units: 720 on the short side of the picture.
+**Two looks on this page.** On 26 December 2026 the owner set the **block style** ([decisions](decisions.md)): design every new picture, storyboard and element in it. The code still draws the **painted look** of 7 December, because the block style needs a 3D renderer that does not exist yet. So the page starts with the block style, and everything after it describes what the code draws today. A line at the top of each older section says whether it is replaced, carries over, or is open.
+
+## The block style
+
+Decided 26 December 2026, **not built**. Where the rules, the rounds of pictures and the weak points come from: [square-formations](design/square-formations.md). The first real scene drawn in it: [block-renderer-trial](design/block-renderer-trial.md).
+
+![Valley, mountains, wood, river, missiles, foot, horse, guard, campaign map](design/square-formations/field.jpg)
+![The Rhône crossing from its real scene file, drawn by the trial renderer](design/block-renderer-trial/crossing.jpg)
+
+### The rules
+
+| Rule | Standing |
+|---|---|
+| A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
+| **Block = troops, round piece = one person, portrait square = a main character** | Decided |
+| A unit is one thing made of solid blocks that carry the counter's mark across their tops. One unit is one body the sources name | Decided |
+| No count of blocks is a number of men, and a fallen block is not a loss. Where no source tells losses, blocks are pushed and do not fall | Decided |
+| One empire, one colour, on every element | Decided 8 Dec, unchanged |
+| Hannibal is a portrait with a guard of eight gold-rimmed blocks, four on wide maps. **No fact describes his guard: mark it as a guess** | Decided |
+| Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
+| A block stands on the real height, tilts with the slope, sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
+| On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
+| Who gives way and who breaks is a claim and needs a fact | Decided |
+
+### The pieces
+
+Size, spacing, mark and movement tell the kinds of troops apart. The planned pieces are listed in `src/scene/block-elements.ts` and shown on the Episode pages under Visual elements, each with test pictures and room for comments.
+
+| Piece | Blocks | Block size | Mark | Moves |
+|---|---|---|---|---|
+| Foot | 5 × 5, closed | 14 × 14, 13 high | Crossed diagonals | Slowly, in line, pushes |
+| Light troops | 4 × 3, loose | 10 × 10, 8.5 high | A dart | Out in front, throw, fall back |
+| Balearic slingers | 4 × 3, loose | 10 × 10, 8.5 high | A stone | As light troops |
+| Heavy horse | 4 × 3, closed | 24 × 13, 15 high | One diagonal | Fast, in a mass, round the flank |
+| Numidian horse | 4 × 3, loose | 18 × 9, 11 high | One diagonal on each block | Circle, throw, turn away |
+| Elephants | 2 × 2 | 31 × 24, 27 high | Tusks | Heavily, push others aside |
+| Baggage | 2 × 7, a long line | 13 × 9.5, 9 high | Cords | Cannot fight |
+| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals over the whole unit | In groups; the gaps close in the fight |
+| Gauls | 5 × 5, uneven | As foot, heights vary | Crossed diagonals | Less in step (a drawing choice, not a fact) |
+| Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
+| One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
+| Main character | 1 portrait square, about three blocks wide | | The face, in a gold frame | With his guard |
+
+Sizes are the prototype's own units, which count only against each other: proposals. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
+
+![The kinds of troops](design/square-formations/troops.jpg)
+
+### Colours
+
+The sides keep their decided colours. The first prototype pictures were brighter; the trial showed that the decided ones hold on the dark ground.
+
+| Side | Top | Sides of the block (proposal) | Mark (proposal) |
+|---|---|---|---|
+| Carthage | `#1f4a2c` | `#0f2616` | `#e6d6ac` |
+| Gauls | `#2a5876` | `#132a3a` | `#d9dcc8` |
+| Rome | `#8f2a22` | `#45130f` | `#ecd9b4` |
+| Saguntum | `#5d3f74`, violet (decided 26 Dec 2026) | `#2c1d3a` | `#eadfc4` |
+
+Captions in the trial stand on a dark plate (`rgba(8, 8, 13, 0.78)`) with a bronze line on top (`#8a6a3a`) and light text (`#e6d6ac`): a proposal, instead of the [sheets](#sheets-scroll-cards-tags).
+
+### Still open
+
+Not decided by the owner. The recommendations are the agent's; nothing here is a rule yet.
+
+| Question | Recommendation |
+|---|---|
+| Do the [gilded realms](#realms-on-the-campaign-map) stay on the campaign map? | Keep them, after one test picture in the new light |
+| Do [standards](#standards) stay? | Drop them: the portrait square and the round piece do their work. An officer is a round piece with his name |
+| How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
+| Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
+| Do the [hatched fields](#hatched-land) stay? | Drop them: they are flat paint and compete with the ink edges |
+| How much do units grow when the camera comes near? | Open since [elements-on-screen](design/elements-on-screen.md); to be measured with the real renderer |
+| Towns, camps, bridges and siege works | Being designed with the 3D campaign map ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
+
+## What the code draws today: the painted look
+
+**In the code** ([map](map.md#the-painted-look)): all ten layers, with the rungs day, evening and golden hour (night is the scene's night mood), wood counters in both styles, standards of rank 1 and 2, sheets and lettering. This was the film's look from 7 to 26 December 2026; `--look fresco` still draws the one before. A scene file cannot name a hero counter, a standard or a counter style per group; source cards and evidence tags are not built. The mock-up code is outside git ([painted-look-and-effects](design/painted-look-and-effects.md)). Sizes are in layout units: 720 on the short side of the picture.
 
 ## House style and campaign theme
+
+*Carries over.* Counter signs live on as the marks on the blocks.
 
 The look has two levels (decided). The **house style** is the same in every campaign and makes a video recognisably this channel. A **campaign theme** is a small set of values on top, so a new campaign (Caesar, the Huns, a medieval one) is a new theme and not new drawing code.
 
@@ -20,13 +98,17 @@ The look has two levels (decided). The **house style** is the same in every camp
 | Effects and camera rules | Lettering |
 | Layout sizes and margins | Ornament: standards' finial and emblem, portrait frame |
 
-The rest of this page is the house style and the **Hannibal theme**.
+The rest of this page is the house style and the **Hannibal theme** as the painted look draws them.
 
 ## Layer order
+
+*Replaced in 3D:* ground, woods and troops share one depth there, so a tree can cover a unit. Paper and words still lie on top.
 
 Decided. Bottom to top, each drawn on its own so that it can be faded, moved or timed: ground, land (pictures up to about 100 km, [below](#hatched-land)), rivers, path, woods, snow, light, paper, troops, standards, words. The path belongs to the ground, under the woods.
 
 ## Light
+
+*Open:* recommended to stay.
 
 Decided: a theme has a **ladder of four lights**, and a scene's time track picks the rung. Evening is the default when a scene names no time. The light follows the hour the script names and moves continuously when time is fast-forwarded ([#146](https://github.com/ChrisKre/hannibal-studio/issues/146)). Each hour names its fact or is marked as an assumption; the time plate shows in the preview and is hidden in the film.
 
@@ -40,6 +122,8 @@ Decided: a theme has a **ladder of four lights**, and a scene's time track picks
 The rungs are decided; the numbers are proposals. The stills carry the time plate, which the film hides. Known limit: golden hour lowers the contrast of small signs, so counters in it should not be smaller than 19 units.
 
 ## Palette (Hannibal theme)
+
+*The colours per side carry over. The ground's colours are the painted look's; the dark ground has its own, not fixed yet.*
 
 Decided: palette A, the evening palette. Two alternatives stay on file for later scenes, not for mixing inside one: wall painting (matte ochre and terracotta) and Mediterranean (olive green, pale limestone, deep blue water). Dropped: mosaic ground, the pale old-map palette.
 
@@ -68,6 +152,8 @@ Colours per side, as fill and light edge:
 **One empire, one colour** (decided 8 Dec 2026): an empire's counters, columns and realm plates share one colour, set once in the theme's `empires` table (`src/web/theme.ts`); `npm run check` fails when they differ.
 
 ## Counters
+
+*Replaced by [the pieces](#the-pieces).* The signs for foot and horse carry over as marks.
 
 Decided: counters are **painted wood blocks** in two styles, both kept, and a scene or a single group in it can name which one it uses. Each has a plain state and a hero state. The signs never change between campaigns. Dropped: glazed tile, bronze. [Still](style/counters-wood.jpg).
 
@@ -98,6 +184,8 @@ Sizes by camera distance (proposals, from the mock-ups):
 
 ## Standards
 
+*Open:* recommended to go.
+
 Decided: three ranks, the portrait inside the cloth of rank 1, the wooden pole. [Still](style/standards.jpg).
 
 | Rank | For | Pole | Cloth | Detail | Standing |
@@ -110,6 +198,8 @@ Portraits (source, who, how an illustration is marked) and each side's emblem ar
 
 ## Lettering
 
+*Carries over.*
+
 | Use | Typeface | Size | Standing |
 |---|---|---|---|
 | Names, dates, region names | Cinzel 700, capitals | Date scroll 17, labels 14, region names 30 at half strength | Typeface decided; sizes proposals |
@@ -120,6 +210,8 @@ Portraits (source, who, how an illustration is marked) and each side's emblem ar
 Labels on the map are cream (`#fbf6e8`) with a dark soft shadow.
 
 ## Sheets: scroll, cards, tags
+
+*Open:* the trial uses a dark plate for captions.
 
 Decided: one material for all of them, between parchment and papyrus (lighter than full papyrus), and **no meander** or other border ornament. [Still](style/sheets.jpg): the material lies between AB2 and AB3 there.
 
@@ -137,23 +229,33 @@ The owner liked every effect in the catalogue of the [design page](design/painte
 
 ### Fights (decided 8 Dec)
 
+*Replaced:* in the block style ranks push, bend and give way instead of cracking. Who loses still needs its fact. Volleys stay as an effect, but no unit of archers is drawn without a source ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)).
+
 - **Contact:** the two bodies' counters close until their faces press together, then rub slowly: a slide along the line where they meet about every five seconds, a push about every three, a slight turn. The loser's counter darkens, cracks spread in from the blow's edge and branch, corners chip to bare wood; at the moment it dies it fades to nothing over 0.9 s, and stays gone. A loser's counter that lives (it flees) keeps half its cracks. The winner does not crack. The scene must bring the bodies within three counters of each other: the rub does not carry them across the map. Slow: a fight runs for as long as the voice explains it.
 - **Distance:** a volley of arrows (a few drawn for many) arcs high from the shooters onto their target, each with its shadow on the ground below it, and stays stuck slanting in the ground for 2.5 s.
 - Canvases: `npm run elements -- canvas fight volley`.
 
 ### Counters on busy land (storyboard v7, proposal)
 
+*No longer needed:* blocks stand out by their height and shadow.
+
 On the hatched land (PR 240) the dark green counters sank into green patches. Every `wood-face` counter now sits on a thin cream border (`#efe2bf`, 9 % of the face each side) with a soft shadow; the face keeps its empire's colour. Option A of three shown to the owner (B a dark shadow pool, C a pale clearing in the land); until the owner picks, A stands as a proposal.
 
 ### Highlights (storyboard v7)
+
+*Carries over.*
 
 A warm gold glow (three strokes: wide and faint, middle, thin core) runs along a line in its seconds, then breathes about every two seconds; for naming a river or a road while the voice does.
 
 ### Pace (film cut 1, 9 Dec)
 
+*Carries over:* the rule holds for a unit. How it reads for single blocks is not measured.
+
 The owner on film cut 1: "the troops move way too fast". A mark the eye can see (in the picture, not faded out) moves over the ground at most **32 layout units a second** on screen, about one and a half counters, whatever the camera does: a counter takes at least forty seconds to cross the picture. The number is a proposal; the rule is the owner's. A march too long for its sentence is not raced: the mark sets out at the pace, fades, the camera or a cut carries the time, and it fades in where it arrives (Hanno's day march, Scipio's voyage from Pisa). `npm run scene -- pace SCENE` names every faster move; `npm run check` refuses it (the half-minute Alps film of step 1, made before the rule, only warns).
 
 ## Hatched land
+
+*Open:* recommended to go.
 
 Decided 8 December 2026 (owner's pick, variant C; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). In every picture up to about 100 km wide the bare painted ground comes to life, after the owner's reference stills: irregular patches about 900 m across in ripe, green, fallow and olive tints, each hatched in its own direction (stripes about 18 m apart), lighter and darker meadow mottle, grass tufts in drifts, winding dirt tracks, a dark floor under the woods, and finer, denser woods (crowns about 24 m apart). The layer is `land`, above the ground and below the rivers, and is **invented**: it claims nothing about farming in 218 BC ([map](map.md#what-no-fact-backs)).
 
@@ -173,6 +275,8 @@ The widths go by metres per unit, so 1080p and 4K look the same. Values: `theme.
 ![Film cut 1 before and after #270: der-fluss (50 km), hanno and rauch (night), von-hinten (8 km)](style/land-widths.jpg)
 
 ## Realms on the campaign map
+
+*Open:* recommended to stay, after a test picture in the new light.
 
 Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#211](https://github.com/ChrisKre/hannibal-studio/issues/211)): **Gilded**. Ruled ground is a raised plate in the side's colour, laid on the ground's light and shade, with a soft drop shadow, a darker band inside the edge and a gold edge (#e0b956 to #f0c95e). The land border is solid where a fact fixes it, dashed for a reading, dotted where disputed. Allies are hatched in a lighter shade of the patron's colour. Realm names are gold Cinzel set into the plate. Under the plates: antique evening light, a teal sea, relief about twice the film's, woods as they are.
 

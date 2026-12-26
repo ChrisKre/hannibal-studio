@@ -2,6 +2,8 @@
 
 **Status: open.** Workshop 4 of December 2026 (Map lane). Nothing here is decided or built. Discussion: [#407](https://github.com/ChrisKre/hannibal-studio/issues/407). To try the looks live and measure them on your own PC: [Map depth looks](https://claude.ai/artifact/XGaci5FxbouiSR5jU6hKnt) (private page).
 
+**Since 26 December 2026** the ground is dark, serious and 3D, with ink edges, one low sun and real shadows ([block style](../style.md#the-block-style), decided, not built). Of the looks below that settles the direction towards B. The finer heights and the tree data this page asks for matter more than before.
+
 **Decided on 25 December ([decisions](../decisions.md)): no tilted camera.** Look C is out; it stays below only as a record of what was compared. A or B is open.
 
 ## The problem

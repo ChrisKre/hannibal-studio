@@ -26,7 +26,7 @@ None of this changes a fact. "Therefore" is itself a claim: say it only where th
 
 ## Script first
 
-Write what is said before building what is seen. The owner approves the script, then the storyboard, then the scene. The storyboard is the **visual brief** (`content/briefs/`): per beat the map area, the camera, what happens, the layers, counters and standards, the time of day and weather with how sure, the effects, the words on screen and the source of every element ([design](design/episode-pages-and-pipeline.md#part-2-the-visual-brief)). The video can be built while the script is still a `draft`.
+Write what is said before building what is seen. The owner approves the script, then the storyboard, then the scene. The storyboard is the **visual brief** (`content/briefs/`): per beat the map area, the camera, what happens, the layers, the units and people, the time of day and weather with how sure, the effects, the words on screen and the source of every element ([design](design/episode-pages-and-pipeline.md#part-2-the-visual-brief)). The video can be built while the script is still a `draft`.
 
 A script is a row of **beats**. A beat is one thought: one or two sentences, and one thing to look at. For each, write down:
 

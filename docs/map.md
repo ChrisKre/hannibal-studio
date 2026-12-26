@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the painted campaign map of the [style guide](style.md) (decided 7 December 2026). The owner saw the half minute in both and chose it for the film (7 December 2026, [decisions](decisions.md)): a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md). More depth, 2.5D and finer heights: [map-depth](design/map-depth.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open); drawn in the Gilded look on the campaign stage, which has a theme of its own (`theme.stages.campaign`, picked with `themeFor`): [campaign-map-gilded](design/campaign-map-gilded.md).
+The look the videos are designed in is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)), **not built**: it needs a 3D renderer. Until that exists the code draws the painted campaign map (the film's look from 7 to 26 December), and this page describes it: a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md). More depth, 2.5D and finer heights: [map-depth](design/map-depth.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open); drawn in the Gilded look on the campaign stage, which has a theme of its own (`theme.stages.campaign`, picked with `themeFor`): [campaign-map-gilded](design/campaign-map-gilded.md).
 
 ## Commands
 
@@ -134,11 +134,13 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | [The painted look](#the-painted-look) |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
-| Counters, standards, colours of the sides | Signs, chosen in the style guide. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
+| Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard, are invented. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
 
 Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
 
 ## The painted look
+
+What the code draws today. The [block style](style.md#the-block-style) replaces it once its renderer exists; the measured heights, water and routes below it stay the input. What the new ground needs: heights in 16 bits, finer cells close up and trees with a height of their own ([map-depth](design/map-depth.md), [block-renderer-trial](design/block-renderer-trial.md)).
 
 `npm run scene -- stills SCENE` and `npm run preview -- SCENE` draw a scene on the painted campaign map of the [style guide](style.md); `--look fresco` draws the old look. In PowerShell the `--` before the scene's name is lost and npm keeps options such as `--look` for itself; the commands give them back, so the same line works there too. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
 
