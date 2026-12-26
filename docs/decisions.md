@@ -2,6 +2,12 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: the narrator is fully serious
+
+| Decision | Why |
+|---|---|
+| **The narrator is fully serious, in every episode and in the adventure moments. No jokes, no dry asides.** Where a source is absurd by itself, it is told straight (owner, 26 Dec, answering "should the narrator be fully serious", question 40 in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441)). It replaces "humour only where the sources are absurd by themselves" (9 Dec) and the dry narrator of the adventure idea. With it falls the question of invented joke lines for figures (41): there are none | It fits the serious, dark look he set the same day |
+
 ## 26 December 2026: the look is dark 3D ground with units of blocks
 
 Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of moving pictures: "for now this new style is set. I approve with all your proposals. We need to update that across the whole project." He expects adjustments at later stages. The rules, pictures and weak points are in [square-formations](design/square-formations.md).

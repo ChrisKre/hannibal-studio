@@ -43,7 +43,7 @@ If a fact changes, steps 2 to 6 run again for the lines that rest on it. Nothing
 
 **Truth**
 - Every choice, attempt, object and result names a fact. No fact, no line.
-- Figures never speak invented words. A line over a head describes what is seen ("Er geht nicht weiter."); it is not speech. Whether marked invented lines are allowed is open (question 41 in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441)).
+- Figures never speak invented words. A line over a head describes what is seen ("Er geht nicht weiter."); it is not speech.
 - If two sources disagree, the voice names both, or names the one it follows.
 - The count on an object is the source's number. The number of figures in the picture never is one.
 - Faces, clothes, light and the exact spot are invented. The storyboard lists them.
@@ -52,7 +52,7 @@ If a fact changes, steps 2 to 6 run again for the lines that rest on it. Nothing
 - Voice and tablet never say the same. The voice tells why, the tablet shows the attempt.
 - One tablet line at a time, and time to read it: at least 1.5 seconds *(proposal, not tested with viewers)*.
 - When people die, the tablet disappears. Dying is not a puzzle.
-- The tone is serious. Whether the narrator may be dry now and then is open (question 40).
+- The narrator is fully serious, no jokes ([decided 26 December](../decisions.md)).
 
 **Look**
 - The same dark 3D ground, low sun and ink edges as the map. The side's colour is the same as on its blocks.

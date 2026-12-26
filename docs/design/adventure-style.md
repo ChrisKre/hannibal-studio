@@ -33,7 +33,7 @@ The idea holds two things that can be chosen apart: a **look** (pixels or carica
 |---|---|---|
 | Commanders who talk ("Ach, das wird schon gut gehen, Angriff!") | "Never put words into someone's mouth", and no invented quotation | The narrator jokes, the figures act and pull faces. A figure speaks only what a source reports |
 | Insult duels before a battle | Same. The speeches in Polybius and Livy are the writers' own | Only where a source tells an insult or a retort, such as Hannibal's "in chains" at Cannae (Livy, `livy-dismounted-in-chains`) |
-| Dry, cynical humour throughout | The voice of 9 December is dramatic, with humour "only where the sources are absurd by themselves" ([series brief](../series-brief.md#voice)) | A decision for the owner. Mass death at Cannae needs a switch in tone in any case |
+| Dry, cynical humour throughout | The voice of 9 December is dramatic, with humour "only where the sources are absurd by themselves" ([series brief](../series-brief.md#voice)) | Decided 26 December: no humour, fully serious. Mass death at Cannae needs a switch in tone in any case |
 | Battles from the side | "Top-down, camera angle high" (owner, 25 December) | Battles from above; the side view only for puzzles, councils and faces |
 | "12 annoyed war elephants" in the inventory | A number is a claim | The slot shows the fact's number (37) |
 
@@ -93,8 +93,8 @@ Version 1, 25 December, showed the same passage in the bright cartoon style with
 Numbers continue the list in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).
 
 39. **Which option?** Answered 25 December: option 3, but not in the cartoon look.
-40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December. His later wish for a serious, dark look speaks for less humour; he has not said whether the narrator changes too.
-41. **May figures speak invented lines if they are marked as a joke?** Recommended: no.
+40. **How funny may it be?** Answered 26 December: not at all, the narrator is fully serious ([decisions](../decisions.md)).
+41. **May figures speak invented lines if they are marked as a joke?** Falls away with question 40: there are no jokes.
 42. **Is the source shown in the picture at such moments?** Recommended: yes.
 43. **Portraits: drawn by code, or by a person?** Recommended: code for the test, then decide.
 
