@@ -70,7 +70,7 @@ The page draws with Canvas 2D and needs no graphics card.
 
 ## Content
 
-Every entry is one JSON file in `content/`. [editing.md](editing.md) describes the kinds, [scenes.md](scenes.md) the scene format.
+Every entry is one JSON file in `content/`. [editing.md](editing.md) describes the kinds, [scenes.md](../scenes.md) the scene format.
 
 - **Rules.** `model/schema.ts` lists the fields of each kind once. The forms in the editor and the checks on the command line both come from that list.
 - **Scenes are functions of time.** `momentOf(scene, t)` gives the whole state at second `t` from the file alone. Nothing is accumulated from frame to frame, so any second can be drawn by itself, which films rely on.
@@ -132,4 +132,4 @@ The same inputs give the same map on any number of threads. These rules make it 
 - The viewer knows one map. Scene files already name theirs, but nothing chooses between maps yet.
 - Terrain on a stage is the campaign map enlarged: 125 m cells at best.
 - Map styles and the look of scenery live in code.
-- Marches are possible ways over the land, not proven ones. See [routes.md](routes.md).
+- Marches are possible ways over the land, not proven ones. See [routes.md](../routes.md).

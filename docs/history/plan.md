@@ -1,6 +1,6 @@
 # Plan
 
-The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why.
+The only page that says what is built, what comes next and what is undecided. [vision.md](../vision.md) says what the project is for, and [decisions.md](../decisions.md) what was settled and why.
 
 ## Done
 
