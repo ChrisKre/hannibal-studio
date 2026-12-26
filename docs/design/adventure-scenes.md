@@ -52,9 +52,10 @@ If a fact changes, steps 2 to 6 run again for the lines that rest on it. Nothing
 - Voice and tablet never say the same. The voice tells why, the tablet shows the attempt.
 - One tablet line at a time, and time to read it: at least 1.5 seconds *(proposal, not tested with viewers)*.
 - When people die, the tablet disappears. Dying is not a puzzle.
-- The tone is serious. Whether the narrator may be dry now and then is open (question 40).
+- The narrator's voice is the one of every episode ([series brief](../series-brief.md#voice)). "Serious and dark" is about the pictures, not the script (owner, 26 Dec).
 
 **Look**
+- Pictures, faces and light are serious, dark and fierce, like a dark anime (owner, 25 Dec).
 - The same dark 3D ground, low sun and ink edges as the map. The side's colour is the same as on its blocks.
 - On the map, troops are blocks. On the ground, people and animals are figures. The change happens only while the camera travels, never within one shot.
 - The tablet is our own design: black iron, six verbs. No name, font, picture or music from an existing game.
