@@ -7,8 +7,9 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | Decision | Why |
 |---|---|
 | **When a person weighs what to do, each way out appears as a scene behind their face, and the chosen one then plays on the block map. No list of choices in the style of a video game** (owner's pick on a card, 26 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [how it works](design/adventure-scenes.md#thoughts-and-choices-without-a-menu)) | He was not convinced by the game menu. The face stays in view, and the scene leads back to the map where the battle happens |
+| **Hannibal wears the dark, closed helmet with the green crest** ("lets go with helmet c the closed one", 26 Dec, same thread; [picture](design/adventure-scenes.md#how-a-character-is-made)) | His pick of three. The form is invented: no fact of ours describes his helmet |
 
-Not decided: the look of the characters (drawn by a picture tool since 26 December, "not bad as a start"), Hannibal's helmet, and whether the tablet stays for puzzles.
+Not decided: the look of the characters otherwise (drawn by a picture tool since 26 December, "not bad as a start"), and whether the tablet stays for puzzles.
 
 ## 26 December 2026: the rules follow what happens
 

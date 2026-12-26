@@ -116,7 +116,7 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 3. **Code does the rest:** cuts the figure out, lights it for the scene, and moves breath, hair, cloth, lids and gaze. A close-up needs at least: calm, eyes closed, eyes aside, mouth open, furious.
 4. **Other people** take the first person's picture as the reference for the drawing style only, and are described as clearly someone else. Without that, the tool gave Hanno Hannibal's face.
 5. **Colours come from** [`data/block-style.json`](../../data/block-style.json): one empire, one colour.
-6. **Everything the sources do not say is invented**, and the storyboard lists it: faces, hair, armour, helmets.
+6. **Everything the sources do not say is invented**, and the storyboard lists it: faces, hair, armour, helmets. Hannibal's helmet is the dark, closed one, the owner's pick of three on 26 December.
 
 **Still to build** *(proposal)*: a sheet per person (`content/characters/hannibal.json`) with the base pictures, their hashes, the words they were made with, the date from which a look holds (Hannibal loses the sight of one eye in the marshes, [fact](../../content/facts/hannibal-loses-an-eye.json)) and the owner's release, which lapses when a picture changes. The check then refuses a named person without a released sheet.
 
