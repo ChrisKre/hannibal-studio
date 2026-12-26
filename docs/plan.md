@@ -92,4 +92,3 @@ The staff and command styles. Calculated terrain and erosion. E-book files (`.ep
 | Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | Only if the half minute is ever published, which nothing plans |
 | When Read, Verify, Propose and Product owner start again | They stay off (26 Dec) | The owner says |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |
-| Switch on GitHub's protection of `main`; the repository stays public ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)) | Unprotected; agents are told never to push to `main` or merge | Before the paused routines start again |
