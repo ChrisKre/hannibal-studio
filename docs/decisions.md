@@ -7,6 +7,7 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | Decision | Why |
 |---|---|
 | **The narrator is fully serious, in every episode and in the adventure moments. No jokes, no dry asides.** Where a source is absurd by itself, it is told straight (owner, 26 Dec, answering "should the narrator be fully serious", question 40 in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441)). It replaces "humour only where the sources are absurd by themselves" (9 Dec) and the dry narrator of the adventure idea. With it falls the question of invented joke lines for figures (41): there are none | It fits the serious, dark look he set the same day |
+
 ## 26 December 2026: the campaign map in blocks
 
 Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). Decided, not built ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
