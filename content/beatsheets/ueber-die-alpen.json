@@ -1,24 +1,30 @@
 {
   "episode": "ueber-die-alpen",
-  "version": 1,
-  "date": "2026-12-17",
+  "version": 2,
+  "date": "2026-12-26",
   "language": "de",
-  "covers": "Die Rhône-Hälfte: die Teile einstieg bis drei-tage-zu-spaet (die Titelkarte hat keinen Block). Die Alpen-Hälfte folgt, sobald der Owner zu dieser Hälfte Ja gesagt hat.",
+  "covers": "Die ganze Folge: die Rhône-Hälfte (einstieg bis drei-tage-zu-spaet, vom Owner als Version 1 gebilligt, hier nur an einer Stelle geändert: der letzte Schritt von wie-er-herkam) und neu die Alpen-Hälfte (warum-die-alpen bis was-uebrig-blieb). Die Titelkarte hat keinen Block.",
   "approved": {
     "version": 1,
     "at": "2026-12-17"
   },
   "archetype": "countdown",
-  "why": "Zwei Heere an einem Fluss: Hannibal braucht fünf Nächte, um hinüberzukommen, und an der Mündung ist ein römisches Heer gelandet. Jeder Teil wird gegen diese Uhr erzählt.",
-  "stakes": "Erreicht das römische Heer die Übergangsstelle, solange Hannibals Heer geteilt ist oder seine Elefanten noch am diesseitigen Ufer stehen, muss er in Gallien kämpfen, mit den Alpen und dem Winter noch vor sich.",
+  "why": "Zwei Heere an einem Fluss: Hannibal braucht fünf Nächte, um hinüberzukommen, und an der Mündung ist ein römisches Heer gelandet. Jeder Teil wird gegen diese Uhr erzählt. Hinter dem Fluss wechselt die Uhr: Nicht mehr Rom sitzt Hannibal im Nacken, sondern der Winter, und gezählt werden Tage, Futter und Männer. Der Konsul bleibt im Spiel: Er fährt über das Meer auf die andere Seite derselben Berge.",
+  "stakes": "Erreicht das römische Heer die Übergangsstelle, solange Hannibals Heer geteilt ist oder seine Elefanten noch am diesseitigen Ufer stehen, muss er in Gallien kämpfen, mit den Alpen und dem Winter noch vor sich. In den Alpen steht das Heer selbst auf dem Spiel: Nur wenn er damit zu den Kelten auf der anderen Seite durchkommt und sie als Verbündete gewinnt, kann er, so Polybius, Rom in Italien bekriegen.",
   "clock": {
-    "what": "Scipios Heer an der Mündung der Rhône, etwa vier Tagesmärsche unterhalb der Übergangsstelle; seine 300 Reiter reiten flussaufwärts; Hannibals Übergang, in Nächten gezählt: drei, bis Hanno aufbricht, fünf, bis die Boote ablegen.",
+    "what": "Scipios Heer an der Mündung der Rhône, etwa vier Tagesmärsche unterhalb der Übergangsstelle; seine 300 Reiter reiten flussaufwärts; Hannibals Übergang, in Nächten gezählt: drei, bis Hanno aufbricht, fünf, bis die Boote ablegen. In den Alpen: der Winter. Schnee sammelt sich auf den Höhen, das Siebengestirn geht bald unter; die Vorräte aus der eroberten Stadt reichen zwei oder drei Tage; am neunten Tag ist der Gipfel erreicht, danach hungern am abgerutschten Weg die Elefanten. Kein Zähler von 1 bis 15 im Bild: Polybius' eigene Tage ergeben mehr als fünfzehn.",
     "facts": [
       "scipio-lands-at-massalia",
       "rhone-crossing-place",
       "scipio-thinks-hannibal-far",
       "crossing-on-the-fifth-night",
-      "scipio-three-days-late"
+      "scipio-three-days-late",
+      "town-taken",
+      "nine-days-up",
+      "pleiades-setting",
+      "snow-lying-on-summit",
+      "path-rebuilt",
+      "days-add-up-past-fifteen"
     ]
   },
   "viewer_knows": [
@@ -42,12 +48,43 @@
       "facts": [
         "army-across-and-camped"
       ]
+    },
+    {
+      "what": "Die Posten der Allobroger stehen nachts leer. Hannibal und der Zuschauer wissen es; die Allobroger sehen erst bei Tageslicht, wer jetzt dort oben sitzt.",
+      "facts": [
+        "posts-empty-at-night",
+        "heights-taken-at-night",
+        "column-attacked"
+      ],
+      "until": "die-erste-falle"
+    },
+    {
+      "what": "Die Olivenzweige sind eine Täuschung. Der Zuschauer erfährt es, sobald die Gesandten auftreten; Hannibal traut ihnen nicht, aber dass er den Plan kennt, sagt kein Fakt.",
+      "facts": [
+        "envoys-with-branches",
+        "hostages-and-guides"
+      ],
+      "until": "die-zweite-falle"
+    },
+    {
+      "what": "NICHT sagen: dass Hannibal in den Alpen weiß oder nicht weiß, wo Scipio steckt, und nicht, dass beides am selben Tag geschieht. Der Zuschauer sieht beide Wege; kein Fakt legt sie Tag gegen Tag fest.",
+      "facts": [
+        "scipio-waits-on-the-po"
+      ]
+    },
+    {
+      "what": "NICHT sagen: dass alle 37 Elefanten in der Ebene ankommen. Die Fakten sagen nur, dass die Elefanten über die Bruchstelle kamen, und nennen keine Zahl.",
+      "facts": [
+        "elephants-thirty-seven",
+        "path-rebuilt"
+      ]
     }
   ],
   "arcs": [
     "37-elefanten",
     "der-konsul-der-zu-spaet-kam",
-    "die-zahl-schrumpft"
+    "die-zahl-schrumpft",
+    "hannibal-erzaehlt-selbst"
   ],
   "blocks": [
     {
@@ -125,12 +162,21 @@
         },
         {
           "link": "but",
-          "what": "Über die Pyrenäen führt er nur noch rund 50.000 zu Fuß und 9.000 Reiter. Das Skript nennt die Zahl; dass die Männer gestorben sind, sagt es nur, wenn ein Fakt es sagt.",
+          "what": "Über die Pyrenäen führt er nur noch rund 50.000 zu Fuß und 9.000 Reiter. Nicht alle, die fehlen, sind tot: Einen Teil hat er nördlich des Ebro zurückgelassen, einen Teil nach Hause geschickt. Ein halber Satz, ohne den Namen des Befehlshabers dort: Er heißt Hanno wie der Mann am Fluss.",
           "facts": [
-            "army-over-the-pyrenees"
+            "army-over-the-pyrenees",
+            "polybius-sent-home-by-design",
+            "livy-seven-thousand-sent-home"
           ]
         }
       ],
+      "disputed": {
+        "facts": [
+          "polybius-sent-home-by-design",
+          "livy-seven-thousand-sent-home"
+        ],
+        "how": "Dass er Männer heimschickt, erzählen beide; Zahl und Grund nicht gleich. Bei Polybius ist es Absicht: Freunde zurücklassen, den anderen Hoffnung auf Heimkehr geben. Bei Livius schickt er mehr als 7.000 heim, denen der Dienst zuwider ist. Der Rückblick sagt nur, was beide sagen, und nennt für die Zurückgelassenen Polybius; die zwei Gründe gehören in Folge 3."
+      },
       "hook": {
         "what": "Die Zahl fällt schon, und der Weg führt an einen Fluss.",
         "facts": [
@@ -456,6 +502,502 @@
         "facts": [
           "pass-hard-not-impossible",
           "gnaeus-sent-to-iberia"
+        ]
+      }
+    },
+    {
+      "id": "warum-die-alpen",
+      "part": "warum-die-alpen",
+      "place": "Feldzugskarte: die Rhône hinauf, unten das Meer mit den Römern, vorn die Alpen, dahinter die Poebene",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibals Plan hängt an Menschen auf der anderen Seite der Berge: Nur wenn er zu den Kelten durchkommt und sie als Verbündete gewinnt, kann er, so Polybius, Rom in Italien bekriegen.",
+          "facts": [
+            "messengers-to-the-celts"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Am Meer sind die Römer. Eine Schlacht will er erst in Italien, sagt Livius, und je weiter er vom Meer weg ist, desto weniger, glaubt er, trifft er auf sie.",
+          "facts": [
+            "march-away-from-the-sea"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er nimmt mit Absicht den Weg, der nicht der geradere ist: den Fluss hinauf, ins Landesinnere.",
+          "facts": [
+            "march-away-from-the-sea"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der führt in die Alpen. Ein Gott oder ein Held habe Hannibal den Weg gezeigt, schreiben manche. Falsch, sagt Polybius: Es waren Führer aus der Gegend. Und keltische Heere sind schon über die Alpen gezogen, mehr als einmal, erst vor Kurzem.",
+          "facts": [
+            "polybius-no-divine-guide",
+            "celts-crossed-the-alps-before"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Polybius hat Männer befragt, die dabei waren, und ist selbst über den Pass gegangen.",
+          "facts": [
+            "polybius-went-over-the-pass"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "polybius-no-divine-guide",
+          "army-at-the-rhone"
+        ],
+        "how": "Der göttliche Führer ist der Streit selbst: Manche Schreiber brauchen einen Gott, Polybius nennt es falsch. Dass Livius einen solchen Traum als Geschichte erzählt, bleibt hier weg; er gehört an den Ebro, in Folge 3. Die 38.000 sind Polybius' Zahl und tragen seinen Namen; was Cincius dagegen gehört hat, kommt im letzten Block."
+      },
+      "hook": {
+        "what": "Die Berge sind also eine Straße, keine Mauer. Aber für wie viele? Rund 38.000 Mann zu Fuß und mehr als 8.000 Reiter brechen, so Polybius, an der Rhône auf. Die Zahl bleibt stehen, bis der letzte Block sie einlöst.",
+        "facts": [
+          "army-at-the-rhone",
+          "celts-crossed-the-alps-before"
+        ]
+      }
+    },
+    {
+      "id": "die-insel",
+      "part": "die-insel",
+      "place": "Die Insel zwischen zwei Flüssen; dann den namenlosen Fluss entlang bis an den Fuß der Berge",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Vier Tage flussaufwärts: ein volkreiches Kornland zwischen zwei Flüssen, die Insel.",
+          "facts": [
+            "island-four-days"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zwei Brüder kämpfen dort um die Macht. Hannibal stellt sich auf die Seite des älteren und hilft ihm, den anderen zu vertreiben. Den Stamm nennt das Skript nicht: Livius und Goldsworthy sind sich nicht einig.",
+          "facts": [
+            "polybius-elder-brother",
+            "goldsworthy-braneus-restored",
+            "goldsworthy-braneus-tribe"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Im Gegenzug bekommt sein Heer, was es für die Berge braucht: Getreide, neue Waffen, Stiefel, warme Kleidung. Und Krieger, die ihm den Rücken decken.",
+          "facts": [
+            "goldsworthy-braneus-restored",
+            "polybius-elder-brother"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Zehn Tage geht es einen Fluss entlang. Welchen, sagt Polybius nicht; das Rätsel, wo Hannibal war, beginnt hier.",
+          "facts": [
+            "river-not-named"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Begleiter gehen nur bis an den Fuß des Passes mit.",
+          "facts": [
+            "polybius-elder-brother",
+            "goldsworthy-braneus-rearguard"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Der Rücken ist nicht mehr gedeckt, und vorn, über der Straße, haben die Häuptlinge der Allobroger die Höhen besetzt.",
+        "facts": [
+          "goldsworthy-braneus-rearguard",
+          "allobroges-hold-the-road"
+        ]
+      }
+    },
+    {
+      "id": "die-erste-falle",
+      "part": "die-erste-falle",
+      "place": "Der Engpass: unten der Weg, oben die Posten; Nacht, dann Tag",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Allobroger halten feste Plätze an dem Weg, den das Heer nehmen muss. Auf Hannibals Versuche, den Durchzug auszuhandeln, haben sie, so Goldsworthy, nie geantwortet.",
+          "facts": [
+            "allobroges-hold-the-road",
+            "goldsworthy-allobroges-no-terms"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gallische Kundschafter finden die Lücke: Bei Tag sind die Posten besetzt, nachts gehen die Männer in eine nahe Stadt zurück.",
+          "facts": [
+            "posts-empty-at-night"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "In der Nacht brennen im Lager die Feuer, der größte Teil des Heeres bleibt dort. Hannibal steigt mit ausgesuchten, leicht bewaffneten Männern hinauf und besetzt die leeren Posten.",
+          "facts": [
+            "heights-taken-at-night",
+            "posts-empty-at-night"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Am Morgen sehen die Allobroger, was geschehen ist, und halten erst still. Dann sehen sie die lange, langsame Reihe aus Lasttieren und Reitern auf dem schmalen Pfad und greifen an mehreren Stellen an. Die Höhen zu haben, genügt nicht: Von dort reicht, so liest es Goldsworthy, keine ihrer Waffen weit genug hinunter.",
+          "facts": [
+            "column-attacked",
+            "goldsworthy-no-missiles"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Verwundete Pferde gehen durch, und viele Lasttiere stürzen mit ihrer Ladung in die Tiefe.",
+          "facts": [
+            "animals-over-the-edge",
+            "column-attacked"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal stürmt von oben herab in den Kampf. Die Verluste sind schwer, auf beiden Seiten; die meisten Allobroger fallen, der Rest flieht.",
+          "facts": [
+            "hannibal-charges-down",
+            "allobroges-routed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Den größeren Schaden hat nicht der Feind getan, sondern der Boden.",
+          "facts": [
+            "ground-killed-more"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Er nimmt die fast leere Stadt, aus der die Angreifer kamen, holt Tiere und Gefangene zurück und findet Korn und Vieh. Ein Rasttag.",
+          "facts": [
+            "town-taken",
+            "rest-day-at-the-town"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Das Essen reicht für zwei oder drei Tage. Bis zum Gipfel ist es weiter.",
+        "facts": [
+          "town-taken",
+          "nine-days-up",
+          "envoys-with-branches"
+        ]
+      }
+    },
+    {
+      "id": "die-zweite-falle",
+      "part": "die-zweite-falle",
+      "place": "Der Weg zum Pass; die Schlucht von oben und von unten; der weiße Felsen in der Nacht",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Am vierten Tag kommen Menschen mit Olivenzweigen und Kränzen, Zeichen der Freundschaft. Der Zuschauer erfährt sofort: Es ist eine Täuschung.",
+          "facts": [
+            "envoys-with-branches"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal traut ihnen nicht. Er nimmt trotzdem an: Geiseln, Vieh, und sie als Führer für das nächste schwere Stück.",
+          "facts": [
+            "hostages-and-guides"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Weil er mit einem Angriff rechnet, ordnet er den Zug: Tross und Reiter nach vorn, die schwer Bewaffneten ans Ende. So Polybius; Livius ordnet anders.",
+          "facts": [
+            "baggage-in-front",
+            "livy-column-order"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zwei Tage später, in einer steilen Schlucht, greifen dieselben Leute an. Von den Hängen rollen Felsen herab.",
+          "facts": [
+            "gorge-ambush",
+            "rocks-rolled"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der Stoß trifft auf die schweren Fußtruppen am Ende des Zuges. Trotzdem gehen sehr viele Männer, Lasttiere und Pferde verloren.",
+          "facts": [
+            "baggage-in-front",
+            "losses-in-the-gorge"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In der Nacht ist das Heer wieder in zwei Teilen, wie an der Rhône: Hannibal sitzt mit der Hälfte an einem weißen Felsen fest, getrennt von Pferden und Tross, bis sie sich nach einer ganzen Nacht aus der Schlucht gekämpft haben.",
+          "facts": [
+            "night-at-the-white-rock",
+            "hanno-sent-on-the-third-night"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Am nächsten Tag sind beide Teile wieder zusammen; es kommen nur noch kleine Überfälle. Und wo die Elefanten gehen, wagt sich niemand heran: Solche Tiere sind den Angreifern fremd.",
+          "facts": [
+            "summit-reached",
+            "elephants-kept-them-off"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "baggage-in-front",
+          "livy-column-order"
+        ],
+        "how": "Zwei Aufstellungen auf einem Bild, je ein Satz: Bei Polybius gehen Tross und Reiter vorn und die Schwerbewaffneten hinten; bei Livius gehen Elefanten und Reiter vorn, und Hannibal folgt mit der Masse des Fußvolks. Den Stoß am Ende des Zuges erzählt das Skript nach Polybius, mit seinem Namen bei der Aufstellung."
+      },
+      "hook": {
+        "what": "Gegen Menschen helfen die Elefanten. Gegen den Berg und den Winter auch?",
+        "facts": [
+          "elephants-kept-them-off",
+          "pleiades-setting"
+        ],
+        "without_fact": "question"
+      }
+    },
+    {
+      "id": "gipfel",
+      "part": "gipfel",
+      "place": "Der Lagerplatz auf dem Pass, ringsum Schnee auf den Höhen; dann der Blick über die Karte auf die Ebene des Po",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der neunte Tag. Oben. Zwei Tage Lager, damit die Männer ausruhen und die Nachzügler aufschließen.",
+          "facts": [
+            "nine-days-up"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Und es kommt etwas nach: verlaufene Pferde und Lasttiere, die der Spur des Heeres gefolgt sind.",
+          "facts": [
+            "strays-return"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Auch der Winter kommt. Auf den Höhen ringsum sammelt sich Schnee; bei Livius fällt er auf das Lager. Polybius nennt keinen Tag, nur ein Sternbild: Das Siebengestirn geht bald unter. Goldsworthy lässt den Aufstieg wohl um Anfang November beginnen.",
+          "facts": [
+            "snow-lying-on-summit",
+            "livy-snowfall-on-summit",
+            "pleiades-setting",
+            "pleiades-calendar-open",
+            "goldsworthy-ascent-november"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Männer sind mutlos, nach allem, was sie erlitten haben, und vor dem, was sie noch erwarten.",
+          "facts": [
+            "men-in-low-spirits"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal ruft sie zusammen und zeigt ihnen Italien: die Ebene des Po, dort die Gallier, die Freunde sind, und dort, in dieser Richtung, Rom.",
+          "facts": [
+            "view-of-italy",
+            "men-in-low-spirits"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Bei Livius steht er dabei nicht auf dem Gipfel. Das Heer ist schon wieder auf dem Marsch, und er hält es auf einem Vorsprung mit weiter Sicht an.",
+          "facts": [
+            "livy-view-on-the-march"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Konnte man Italien von dort überhaupt sehen? Mit dieser Frage suchen Gelehrte den Pass, und schon zu Livius' Zeit stritt man, welcher es war. Goldsworthy hält den Streit für unlösbar. Offen gesagt: Niemand weiß es.",
+          "facts": [
+            "goldsworthy-view-uncertain",
+            "livy-pass-disagreement",
+            "goldsworthy-route-cannot-be-settled"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "snow-lying-on-summit",
+          "view-of-italy",
+          "livy-view-on-the-march"
+        ],
+        "how": "Der Blick auf Italien als eine Szene mit zwei Standorten, jeder Autor einmal genannt: bei Polybius auf dem Gipfel, bei Livius auf dem Marsch. Das Skript entscheidet nicht; aus dem Unterschied wird die Frage nach dem Pass. Beim Schnee gilt Polybius (Entscheidung des Owners vom 6. Dezember): Er liegt auf den Höhen ringsum. Dass er sich schon auf dem Pfad selbst sammelt, liest Goldsworthy; das bleibt hier weg."
+      },
+      "hook": {
+        "what": "Das Ziel ist gezeigt. Dazwischen liegt nur noch der Weg hinab, und von dem fehlt ein Stück.",
+        "facts": [
+          "view-of-italy",
+          "landslip-blocks-the-path"
+        ]
+      }
+    },
+    {
+      "id": "der-abgerutschte-weg",
+      "part": "der-abgerutschte-weg",
+      "place": "Die Felswand auf dem Weg hinab, nah; ein Schnitt auf die Feldzugskarte zu Scipio",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Weg hinab kostet Hannibal fast so viele Männer wie der Weg hinauf, und nicht der Feind ist daran schuld: Es sind der Boden und der Schnee.",
+          "facts": [
+            "descent-nearly-as-costly"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dann hört der Weg auf. Der Hang ist abgerutscht, für Elefanten und Lasttiere ist kein Durchkommen; bei Livius halten die Reiter, als wäre hier das Ende der Straße.",
+          "facts": [
+            "landslip-blocks-the-path",
+            "livy-landslip-thousand-feet"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Außen herum geht es auch nicht: Neuer Schnee liegt auf dem alten vom letzten Winter. Die Männer rutschen auf der gefrorenen Schicht, die Tiere brechen ein und stecken mit ihren Lasten fest.",
+          "facts": [
+            "new-snow-on-old"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Umweg wird aufgegeben, das Heer lagert auf dem Grat und baut den Weg an der Felswand aus. Nach einem Tag ist er breit genug für Pferde und Lasttiere.",
+          "facts": [
+            "landslip-blocks-the-path",
+            "path-rebuilt"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Livius erzählt dazu die berühmte Geschichte: Feuer an den Fels, Essig auf den heißen Stein, bis er bröckelt. Bei Polybius steht davon nichts. Vielleicht später erfunden, meint Goldsworthy, aber unmöglich ist es nicht.",
+          "facts": [
+            "livy-fire-and-vinegar",
+            "goldsworthy-vinegar-maybe-invented"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Für die Elefanten reicht es noch nicht. Wie am Fluss sind sie die Letzten. Drei Tage bauen die Numidier, in Schichten, und die Tiere hungern.",
+          "facts": [
+            "path-rebuilt",
+            "cavalry-screen-toward-the-sea"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Und der Konsul? Er ist zurück nach Italien gesegelt, nur mit wenigen Männern, um das Heer in der Poebene zu führen.",
+          "facts": [
+            "scipio-waits-on-the-po",
+            "livy-scipio-to-genua"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "scipio-waits-on-the-po",
+          "livy-scipio-to-genua"
+        ],
+        "how": "Der Hafen ist verschieden: Pisa bei Polybius, Genua bei Livius. Ein Satz mit beiden, oder zwei Punkte auf der Karte; dass er mit wenigen Männern zurücksegelt und das Heer in der Poebene übernimmt oder übernehmen will, haben beide. Kein «zur selben Stunde». Dass er dort auf die Schlacht wartet, hält dieser Schnitt zurück, für den letzten Haken."
+      },
+      "hook": {
+        "what": "Die Elefanten sind hinüber, ausgehungert. Unten liegt die Ebene. Wer kommt dort noch an?",
+        "facts": [
+          "path-rebuilt",
+          "third-day-to-the-plain"
+        ]
+      }
+    },
+    {
+      "id": "was-uebrig-blieb",
+      "part": "was-uebrig-blieb",
+      "place": "Der Fuß der Berge; dann die Feldzugskarte mit der Säule der Zahlen: 90.000, 50.000, 38.000, 20.000",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Am dritten Tag nach der Felswand die Ebene. Fünfzehn Tage für die Alpen, sagen Polybius und Livius.",
+          "facts": [
+            "third-day-to-the-plain",
+            "fifteen-days-over-the-alps"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zählt man Polybius' eigene Etappen zusammen, sind es mehr. Drei bis vier Wochen vielleicht, meint Goldsworthy. Neu gegenüber dem Einstieg: Die Zahl von dort bekommt hier ihren Haken.",
+          "facts": [
+            "days-add-up-past-fifteen",
+            "goldsworthy-fifteen-days-unclear"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Auch wo sie herauskommen, ist verschieden: bei den Insubrern, sagt Polybius; bei den Taurinern, sagt Livius.",
+          "facts": [
+            "down-among-the-insubres",
+            "livy-taurini-first"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und jetzt die Zahl. Rund 38.000 zu Fuß und mehr als 8.000 Reiter waren es, so Polybius, an der Rhône. 20.000 zu Fuß und höchstens 6.000 Reiter sind es hier. Nicht nur Tote: Die meisten, die Hannibal in diesen Monaten verlor, sind nach Goldsworthy wohl davongelaufen oder nicht mitgekommen.",
+          "facts": [
+            "army-at-the-rhone",
+            "army-reaches-italy",
+            "goldsworthy-few-battle-losses"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Woher weiß man das? Von Hannibal selbst: Die Zahl der Ankunft steht auf seiner Inschrift, auf der Säule von Lacinium. Wie beim Schwur ist er sein eigener Zeuge.",
+          "facts": [
+            "army-reaches-italy",
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein römischer Gefangener, Cincius, will von Hannibal selbst etwas anderes gehört haben: 36.000 Mann verloren, seit der Rhône. Zwei Rechnungen, und beide berufen sich auf denselben Mann.",
+          "facts": [
+            "cincius-thirty-six-thousand"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Und die, die da sind, müssen sich erst erholen: ausgehungert, erschöpft, fast wie wilde Tiere anzusehen, sagt Polybius.",
+          "facts": [
+            "army-recovers-at-the-foot"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "down-among-the-insubres",
+          "livy-taurini-first",
+          "army-at-the-rhone",
+          "army-reaches-italy",
+          "cincius-thirty-six-thousand",
+          "scipio-waits-on-the-po"
+        ],
+        "how": "Der Ort: zwei Namen, zwei Punkte auf der Karte, ein Atemzug. Die Zahlen: als Rätsel, zwei Zeugen, die sich beide auf Hannibal berufen; die Säule gibt nur die Ankunft, die 38.000 an der Rhône sind Polybius' eigene Angabe, und Cincius gibt nur den Verlust. Das Skript rechnet sie nicht ineinander um. Dass Livius noch viel höhere Zahlen kennt, bis 100.000, passt in einen halben Satz oder bleibt weg. Scipios Lager in der Ebene ist Polybius' Bericht; der Hafen ist schon erzählt."
+      },
+      "hook": {
+        "what": "In der Ebene lagert ein römisches Heer, begierig auf die Schlacht. Sein Feldherr ist der Konsul, der an der Rhône drei Tage zu spät kam.",
+        "facts": [
+          "scipio-waits-on-the-po",
+          "scipio-three-days-late"
         ]
       }
     }
