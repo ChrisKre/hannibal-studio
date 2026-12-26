@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block style trial</title>
+<meta name="claude:search" content="A live 3D scene of a river crossing in a dark, inked map style: blocks for troops, boats, rafts and elephants. Play it, move and zoom the map, drag units, change the light, and measure how fast this computer draws it as an editor and as film pictures. A renderer benchmark and scene editor trial.">
+<style>
+@font-face{font-family:TrialSans;src:url(fonts/AlegreyaSans-Medium.ttf)}@font-face{font-family:Cinzel;src:url(fonts/Cinzel.ttf)}
+:root{color-scheme:dark;--bg:#0c0b10;--bar:#17151c;--ink:#ece3cc;--dim:#a89f8c;--line:#37313a;--gold:#d8a553;--go:#1f6b3f}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 TrialSans,"Segoe UI",sans-serif}
+#stage{position:relative;width:min(100vw,calc((100vh - 150px)*16/9));min-width:min(100vw,560px);aspect-ratio:16/9;margin:auto;overflow:hidden;background:#050609;touch-action:none;user-select:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}#over{pointer-events:none}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:20px;padding:20px}
+button,select{font:inherit;color:var(--ink);background:#262230;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{border-color:var(--gold)}button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:#3a3040;border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.bar{background:var(--bar);padding:10px max(16px,3vw);display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+#time{flex:1 1 220px;min-height:44px;accent-color:var(--gold)}#spans{display:flex;flex-wrap:wrap;gap:8px}
+.dim{color:var(--dim)}#fps{margin-left:auto}
+main{padding:28px max(16px,3vw) 60px;max-width:1240px;margin:auto}h1{font:400 34px/1.1 Cinzel,serif;margin:0 0 8px}h2{font:400 24px/1.2 Cinzel,serif;margin:32px 0 6px}p{max-width:68ch;margin:0 0 14px}
+#go{background:var(--go);border-color:#3f9a63;font-size:19px;padding:0 24px;min-height:52px}
+#say{margin-left:14px}table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left;padding-left:0}th{color:var(--dim);font-weight:400}.scroll{overflow-x:auto}
+</style>
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/utils/BufferGeometryUtils.js":"./three/BufferGeometryUtils.js"}}</script>
+</head><body>
+<div id="stage"><canvas id="over"></canvas><div id="load" role="status">Loading the ground of the crossing…</div></div>
+<div class="bar"><button id="play">Play</button><input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time in this passage"><span id="beat" class="dim"></span><span id="fps" class="dim"></span></div>
+<div class="bar"><div id="spans"></div><label for="light">Light</label><select id="light"><option value="">As in the scene file</option><option value="evening">Evening</option><option value="night">Night</option><option value="day">Day</option><option value="golden">Golden hour</option></select><button id="cam">Scene camera</button><button id="undo">Undo the last move</button></div>
+<main><h1>The Rhône crossing in the block style</h1>
+<p>This is the real scene file “rhone-uebergang-nah” on the real ground. Drag a unit, a boat or an elephant to move it. Drag the ground to move the map, and use the wheel to zoom. Your moves stay on this page and do not change the scene file.</p>
+<h2>Measure this computer</h2>
+<p>It takes one to two minutes. Keep this tab in front and do not use the computer for other heavy work meanwhile. The numbers are saved with this page, so that Claude can read them.</p>
+<p><button id="go" disabled>Start measuring</button><span id="say" class="dim" role="status"></span></p>
+<p class="dim">Graphics card used by this browser: <span id="card">not known yet</span></p>
+<div id="res" hidden><h2>In the editor, 1920 × 1080</h2><div class="scroll"><table><thead><tr><th>Action</th><th>Drawing</th><th>Slowest 5 %</th><th>Shown every</th></tr></thead><tbody id="ed"></tbody></table></div>
+<h2>As film</h2><div class="scroll"><table><thead><tr><th>Picture</th><th>Drawing</th><th>Reading it out</th><th>Same picture twice</th><th>20 minutes, 30 a second</th></tr></thead><tbody id="fi"></tbody></table></div></div>
+</main>
+<script type="module">
+const $=id=>document.getElementById(id);
+const row=(t,a)=>{const r=document.createElement('tr');for(const q of a){const c=document.createElement('td');c.textContent=q;r.append(c)}t.append(r)};
+const show=o=>{$('res').hidden=false;$('ed').replaceChildren();$('fi').replaceChildren();
+ for(const s of o.steps)row($('ed'),[s.name,s.ms+' ms',s.slow+' ms',s.shown?s.shown+' ms':'–']);
+ for(const f of o.film)row($('fi'),[`${f.w} × ${f.h}${f.ss>1?`, drawn ${f.ss}× larger`:''}`,...(f.error?[f.error,'–','–','–']:[f.draw+' ms',f.file+' ms',f.same,((f.draw+f.file)*36000/3.6e6).toFixed(1)+' hours'])])};
+try{
+ const read=async n=>{const r=await fetch('bake/'+n.replace(/bin$/,'json'));if(!r.ok)throw new Error(n+': '+r.status);if(!n.endsWith('.bin'))return r.arrayBuffer();const b=atob((await r.json()).base64),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a.buffer};
+ const {boot}=await import('./js/scratch/block-trial/app.js');
+ const save=async o=>{show(o);window.result=o;const db=window.claude?await claude.use('db'):null;if(!db){$('say').textContent='Done, but the numbers could not be saved. Please send a picture of the tables below.';return}
+  try{await db.doc('runs/'+Date.now()).set(o);$('say').textContent='Done and saved.'}catch(e){$('say').textContent='Done, but saving failed ('+(e.message||e)+'). Please send a picture of the tables below.'}};
+ const t=window.trial=await boot(read,'content',save);$('load').remove();t.clock();$('go').disabled=false;
+ $('go').onclick=async()=>{$('go').disabled=true;try{await t.measure(s=>{$('say').textContent=s+' …'},window.measureOptions)}catch(e){$('say').textContent='Measuring stopped: '+(e.message||e);t.S.busy=false}$('go').disabled=false};
+}catch(e){$('load').textContent='The 3D picture could not start here: '+(e.message||e);console.log('FAIL',e.stack)}
+</script></body></html>

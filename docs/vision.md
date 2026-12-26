@@ -45,7 +45,7 @@ Each layer points only downwards. A fact knows nothing of cameras, so it can ser
 |---|---|
 | Research notes, facts and scripts | Composing music and recording sounds (they come licensed, from catalogues) |
 | Map shots: pans, zooms, routes, moving armies, captions | Filmed footage, and the finish: final colour, grain, glow, transitions |
-| Camera moves over a map or battlefield, later with tilt in 3D | Preparing pictures |
+| Camera moves over a map or battlefield, seen from high above | Preparing pictures |
 | Moods that tell the story: light, weather, focus, darkness | |
 | Staged battles, later simulated ones | A cut by hand, if one is ever wanted (DaVinci, optional) |
 | The finished film: the studio's voice, sound and music placed and mixed, intro, end, subtitles (decided 15 Dec, [finished-film](design/finished-film.md)) | |
