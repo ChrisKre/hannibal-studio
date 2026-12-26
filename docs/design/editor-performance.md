@@ -10,7 +10,7 @@
 2. **The editor stays.** Its page, operations, journal, undo, lock and checks do not care how the picture is made. What changes is the picture, and what a unit offers.
 3. **A unit is one thing.** The owner turns it, widens it and picks what it does. The blocks follow by a formula.
 4. **The film is quick with the graphics card**, about 0.03 s for a 4K picture, and slow without it, about 5 s in the cloud. Whether the card may draw the film is the owner's decision.
-5. **It also carries the campaign map and the adventure scenes**, as far as tried without a graphics card: both already run on the same library ([below](#the-campaign-map-and-the-adventure-scenes)). Both are extra work, and neither is measured on the owner's PC yet.
+5. **It also carries the campaign map and the adventure scenes**: both already run on the same library ([below](#the-campaign-map-and-the-adventure-scenes)). On the owner's PC the campaign map is smooth; the adventure scenes stutter because of how their test code is written. Both are extra work.
 6. **No Rust.**
 
 ## Will it work on the owner's PC?
@@ -37,7 +37,7 @@ The shown pictures come second, on ground already seen. So the first look at a n
 
 By the 4K numbers, 36,000 pictures (20 minutes) take about 17 minutes to draw and read out. Encoding comes on top and probably takes longer. These are few pictures each, so trust the sum of drawing and reading (27 to 29 ms) more than its two parts.
 
-**Not measured:** 2560 × 1440 (1.8 times the pixels; the drawing times leave room), the campaign map and the adventure scenes (a page for it is ready), several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
+**Not measured:** this scene at 2560 × 1440 (the campaign map [was](#the-campaign-map-and-the-adventure-scenes)), several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
 
 ## One renderer
 
@@ -66,14 +66,35 @@ The owner asked on 26 December whether the plan covers them. It did not. Two oth
 | Council: face and tablet | 910 and 670 | Face and tablet are flat drawings |
 | Elephants on the bank, on the raft, in the water | 660 to 900 | From the ground, with perspective |
 
-The same second drawn twice in one page gave the same bytes in all eight kinds of picture (at 1280 × 720). So the adventure scenes are the cheap part, and the wide campaign map is the dearest picture in the studio.
+The same second drawn twice in one page gave the same bytes in all eight kinds of picture (at 1280 × 720). Without a card the wide campaign map is the dearest picture. **With a card it is the other way round:**
+
+The owner's PC on 26 December, in ms: 2560 × 1440, drawn 1.25 times larger, 90 pictures in the second pass; and 3840 × 2160 with drawing and reading out together.
+
+| Picture | A picture every | Slowest 5 % | Slowest | 4K film picture | Same bytes, 3 times |
+|---|---|---|---|---|---|
+| Campaign map, wide | 7.0 | 7.1 | 27.6 | 43 | **no** |
+| Zoom to Saguntum | 6.9 | 7.1 | 7.5 | 37 | yes |
+| Saguntum under siege, close | 13.0 | 16.3 | 17.1 | 32 | yes |
+| Rhône crossing in blocks | 21.0 | 39.8 | 49.6 | 60 | yes |
+| Council: face and tablet | 59.8 | 82.7 | 98.8 | 269 | yes |
+| Elephant refuses | 35.0 | 50.6 | 68.8 | 55 | yes |
+| Elephants on the raft | 44.3 | 77.4 | 86.5 | 71 | yes |
+| Elephants in the water | 36.2 | 52.9 | 61.7 | 71 | yes |
+
+The goal is 95 % within 16.7 ms. **The campaign map reaches it, the adventure scenes do not.** What holds them up is not the graphics card but the test code, by a profile in the cloud:
+
+- **Elephants:** the body of every animal is computed anew for every picture, about 35 ms with two or three animals. Built once and then only bent at the joints, most of that should fall away. Not tried.
+- **Face:** hundreds of pen strokes are drawn in Canvas 2D for every picture. Drawn once and kept, only eyes and light would change. Not tried.
+- **Rhône crossing:** the test code sends a picture to the card for every frame. The block trial drew its Rhône scene in 2 to 4 ms (1920 × 1080).
+
+**One warning for the film:** the wide campaign map, drawn three times for the same second at 4K, did not give the same bytes each time on the owner's card. Without a card it did, also when tried again at 2560 × 1440. How large the difference is and where it comes from is not known.
 
 **What the renderer needs for them, beyond the close Rhône crossing:**
 
 | Need | For | State |
 |---|---|---|
 | A camera that a scene chooses: from high above or from the ground with perspective | Adventure scenes | Works in the test. The decision for the high camera is about maps |
-| Figures and animals that move: men, elephants, raft | Adventure scenes | Works in the test; the elephants are built anew for every picture, which is wasteful |
+| Figures and animals that move: men, elephants, raft | Adventure scenes | Works in the test, but stutters: the elephants are built anew for every picture |
 | Tablet, choices, close-up face | Adventure scenes | Flat drawings; they fit the flat layer above the picture |
 | City models | Campaign map | Eight work in the test |
 | Trees chosen by zoom | Campaign map | Works, but the list is rebuilt for every picture of a zoom |
@@ -86,7 +107,7 @@ The three tests still have three copies of light, ink lines and shadows. Step 2 
 
 **In the editor**, the campaign map works like any other scene. An adventure scene does not: there are no units to drag, but figures, clicks on the tablet and their times. How the owner corrects one is not designed; until then the agent changes it.
 
-**To measure on the owner's PC:** the private page [Map and adventure trial](https://claude.ai/artifact/FFarnn4aBDHSa9CMJSQ3Wu), one button, at 2560 × 1440 and as 4K film pictures. The yes to one renderer holds if the map plays without stutter there or if the slow part can be named. Code and data are in the project's files, not in the repository.
+Measured with the private page [Map and adventure trial](https://claude.ai/artifact/FFarnn4aBDHSa9CMJSQ3Wu). It has fewer trees and none of the villages, towns and ships chosen since. Code and data are in the project's files, not in the repository.
 
 ### What a picture costs
 
@@ -137,7 +158,7 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 **What gets harder than before:**
 
 - **Ground for each stage** has to be made: heights in 16 bits, trees, the river's banks and flow. Only one stage has it.
-- **The campaign map** is the dearest picture, needs finer ground when the camera comes close, and gets much more on it than the trial had.
+- **The campaign map** needs finer ground when the camera comes close, and gets much more on it than the trial had.
 - **Adventure scenes** need figures, a second kind of camera and the tablet. Every new commander needs a drawn face.
 - **Memory and loading** of several stages in one film are not measured.
 - **three.js is a new package**, with a fixed version, because another version may change the film's bytes.
@@ -149,12 +170,12 @@ Not in [decisions.md](../decisions.md). Asked on 26 December, with the PC's numb
 > | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version). The painted and fresco drawing go once every scene has moved. | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
 > | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
 
-Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: yes. Before the film moves to the card, two things have to be shown on the owner's PC: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes after a restart.
+Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended since the second measurement: decide it with the first film (step 3), not now. Before the film moves to the card, two things have to be shown on the owner's PC: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes, every time and after a restart. The wide campaign map already failed this once.
 
 ## Questions for the owner
 
 1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 9.
-2. **May the graphics card draw the film?** Recommended: yes. The film rule of 5 December (card off) would change; the price is that another driver may change a film's bytes.
+2. **May the graphics card draw the film?** Recommended: decide at step 3, with a test film. The rule of 5 December (card off) stands until then. The editor uses the card in any case.
 3. ~~May step 1, the repairs, start?~~ **Yes** (owner, 26 December). #428 and #429 are repaired in this page's pull request, #384 to #388 in the usability workshop's.
 
 ---
