@@ -1,6 +1,6 @@
 # Design topic: sieges and cities in the block style
 
-**Status: open.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The block style itself is decided; nothing on this page is. Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144); the earlier drafts are in [standards-and-cities](standards-and-cities.md#walled-towns).
+**Status: open.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The block style itself is decided. On this page only one thing is: Saguntum is violet, `#5d3f74` ([decisions](../decisions.md), 26 December 2026). Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144); the earlier drafts are in [standards-and-cities](standards-and-cities.md#walled-towns).
 
 Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. Prototype code and clips are outside git, in the project files under `map-depth/cities/`.
 
@@ -44,9 +44,13 @@ What the pictures rest on, all in Livy (Spillan's translation, `library/free/liv
 
 The campaign map can also hand over to the siege: the camera falls on Saguntum and the model fades into the real hill.
 
+## Decided
+
+**Saguntum is violet** (owner, 26 December 2026). Orange was close to fire and to gold; stone white got lost on the walls.
+
 ## Open for the owner
 
-1. **The colour of Saguntum.** Violet is recommended: it stands out from stone, fire and Carthage's green. Orange is close to fire and to gold; stone white gets lost on the walls. Syracuse and Massalia are stone grey here and also need a colour once they matter.
+1. **The colours of Syracuse and Massalia**, stone grey here, once they matter.
 2. **The size of the cities** on the wide map.
 3. **Which other cities** are important enough for a model.
 
