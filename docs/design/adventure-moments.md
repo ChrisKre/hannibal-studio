@@ -34,19 +34,7 @@ A clip of 11 seconds, no sound: `map-depth/dark-anime/dark-anime.mp4` in the pro
 
 ## How a moment would be made
 
-| Step | Who | What |
-|---|---|---|
-| 1 Find it | Agent, in the beat sheet | A place where the sources hold a choice, a puzzle, a pack list or a strong reaction. Each line of the choice names its fact. No fact, no line |
-| 2 Yes to the moments | Owner, with the beat sheet (a yes that exists already) | He sees two to four moments and why they are there |
-| 3 Words | Agent | The narration, and the line in the tablet. They never say the same. Figures do not speak invented words |
-| 4 Picture | Agent, in code | New per moment: usually one backdrop, one or two props, the person's expressions. Reused: persons, animals, trees, tablet, choice list, pointer |
-| 5 Time | Agent | Clicks and expressions are set on the recorded voice, sounds on the clicks |
-| 6 Check | Agent, then owner with the storyboard (exists already) | Stills of each click; the usual checks for facts, pace and colour |
-| 7 Film | Studio | Rendered like every other scene |
-
-Nobody draws by hand. A corrected fact changes the picture without redrawing.
-
-**Four kinds are enough to start:** puzzle (use this with that), council (a list of choices), pack list (what there is, with the source's number), reaction (a close-up alone).
+The outline that stood here is now the full description: [how an adventure scene is made](adventure-scenes.md).
 
 ## Measured
 

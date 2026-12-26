@@ -33,7 +33,7 @@ The agent writes **what happens**: "Hanno's men cross 25 km upstream on the thir
 
 ### 3. A battle choreography kit
 
-Battle maps are the channel's heart (owner, 7 Dec: battles and strategies). Counters become **formations**: a block with a front, depth and wings that bends, thins, wheels and breaks. On top of that, **manoeuvres** as recipes, each with slots for facts: advance, wheel, flank, envelopment (Cannae), ambush (Trebia, Trasimene), feigned retreat, river crossing, rout, pursuit, siege. Next to it an **order-of-battle panel** built from the facts: who, how many (as a range when the sources disagree), where, commanded by whom. The agent builds Cannae by naming the manoeuvres. The owner tunes the shape of the crescent.
+Battle maps are the channel's heart (owner, 7 Dec: battles and strategies). Counters become **formations**: a unit with a front, depth and wings that bends, thins, wheels and breaks (its look is decided since 26 December: the [block style](../style.md#the-block-style)). On top of that, **manoeuvres** as recipes, each with slots for facts: advance, wheel, flank, envelopment (Cannae), ambush (Trebia, Trasimene), feigned retreat, river crossing, rout, pursuit, siege. Next to it an **order-of-battle panel** built from the facts: who, how many (as a range when the sources disagree), where, commanded by whom. The agent builds Cannae by naming the manoeuvres. The owner tunes the shape of the crescent.
 
 ### 4. The evidence lens
 

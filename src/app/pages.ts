@@ -26,6 +26,7 @@ import { musicTakes, planOf, type SoundPlan, type Track } from "../sound/plan.ts
 import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
+import { BLOCK_ELEMENTS, type BlockElement, replacedBy } from "../scene/block-elements.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath as catalogueFile, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
 import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
@@ -166,6 +167,8 @@ export interface PagesData {
   events: Record<string, EventView>;
   /** The element catalogue with where each is used and its canvas pictures (#183). */
   elements: ElementView[];
+  /** The block style's planned pieces (docs/style.md). */
+  blocks: BlockElementView[];
   /** The sound catalogue (#323) with each sound's licence, release and the player's file beside the page. */
   sounds: CatalogueSoundView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
@@ -340,7 +343,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
+  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), blocks: blockElementsOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -456,12 +459,23 @@ export interface ElementView extends Element {
   used: { scenes: string[]; briefs: string[] };
   canvas: { zoom: string; file: string }[];
   no_canvas?: string;
+  /** The block style's pieces that take its place once they are built. */
+  replaced_by: string[];
   /** The owner's release of its look (#184): released, lapsed (the canvas or version changed) or not released. */
   release: { state: ReleaseState; why: string };
 }
 /** Where a canvas picture is published beside the page, by the element's version, and the render it is copied from. */
 export const canvasPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
 const canvasRender = (root: string, id: string, zoom: string) => join(root, "renders", "elements", id, `${zoom}.png`);
+
+/** A planned piece of the block style (docs/style.md) with its test pictures beside the page. */
+export interface BlockElementView extends BlockElement {
+  pictures: { view: string; file: string }[];
+}
+export const blockPicture = (id: string, view: string) => `stills/blocks/${id.replace("block.", "")}-${view}.jpg`;
+const blockSource = (root: string, id: string, view: string) => join(root, "docs", "style", "blocks", `${id.replace("block.", "")}-${view}.jpg`);
+export const blockElementsOf = (root: string): BlockElementView[] =>
+  BLOCK_ELEMENTS.map((e) => ({ ...e, pictures: e.views.filter((v) => existsSync(blockSource(root, e.id, v))).map((view) => ({ view, file: blockPicture(e.id, view) })) }));
 
 /** The catalogue with the scenes and storyboards that name each element, and the canvas pictures drawn so far. */
 export function elementsOf(root: string): ElementView[] {
@@ -475,6 +489,7 @@ export function elementsOf(root: string): ElementView[] {
   const briefs = read("briefs").map(({ id, v }) => ({ id, els: new Set((v.beats ?? []).flatMap((b: BriefBeat) => (b.cast ?? []).map((c) => c.element))) }));
   return ELEMENTS.map((e) => ({
     ...e,
+    replaced_by: replacedBy(e.id),
     used: { scenes: scenes.filter((x) => x.els.has(e.id)).map((x) => x.id), briefs: briefs.filter((x) => x.els.has(e.id)).map((x) => x.id) },
     canvas: ZOOMS.filter((z) => existsSync(canvasRender(root, e.id, z.id))).map((z) => ({ zoom: z.id, file: canvasPath(e.id, e.version, z.id) })),
     ...(NO_CANVAS[e.id] ? { no_canvas: NO_CANVAS[e.id] } : {}),
@@ -585,6 +600,11 @@ export function writePages(root: string, args: string[]): number {
       mkdirSync(dirname(join(dir, c.file)), { recursive: true });
       copyFileSync(canvasRender(root, e.id, c.zoom), join(dir, c.file));
       canvases++;
+    }
+  for (const e of data.blocks)
+    for (const p of e.pictures) {
+      mkdirSync(dirname(join(dir, p.file)), { recursive: true });
+      copyFileSync(blockSource(root, e.id, p.view), join(dir, p.file));
     }
   if (canvases) console.log(`${canvases} element canvas pictures → ${dir}/stills/elements`);
   // The sounds (#323): each catalogued file as an MP3 beside the page, so the phone can play it.
