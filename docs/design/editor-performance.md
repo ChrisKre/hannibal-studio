@@ -78,7 +78,8 @@ The same second drawn twice in one page gave the same bytes in all eight kinds o
 | City models | Campaign map | Eight work in the test |
 | Trees chosen by zoom | Campaign map | Works, but the list is rebuilt for every picture of a zoom |
 | Finer ground when the camera comes close | Campaign map | **Missing.** At Saguntum the campaign ground is blurred. The film has to change over to a close stage on the way down |
-| Realms: coloured areas, borders, names | Campaign map | **Never tried** in the new light. They can be painted into the ground by the same drawing, which is an assumption; how they look is the owner's choice |
+| Realms per year, borders of blocks, roads and trails, spotlight and fog | Campaign map | Chosen by the owner on 26 December ([#464](https://github.com/ChrisKre/hannibal-studio/issues/464)), drawn as a prototype in that workshop. Painted into the ground, or rows of repeated blocks |
+| Up to 52,000 trees, about 520 villages, 36 towns, 60 ships | Campaign map | Chosen too. Villages and ships only when the camera is closer. **More than the trial page draws**, so its numbers will be too good for the finished map |
 | Change from map to adventure scene | Both | A short fade or one camera move in the test |
 
 The three tests still have three copies of light, ink lines and shadows. Step 2 has to build that part once, in a way that does not assume one camera or one stage. That is why the question belongs before the owner's yes and not after it.
@@ -124,7 +125,7 @@ So the ground is what costs, and the blocks are cheap. The ground stands still f
 | 3. Film | get that scene as a film | [#455](https://github.com/ChrisKre/hannibal-studio/issues/455) | 2 |
 | 4. Handle units | set up and correct units | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) | 2, and the units in the scene file ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), Scene lane) |
 | 5. Speed | make a film also without the card, if that is wanted | [#432](https://github.com/ChrisKre/hannibal-studio/issues/432) | 2, and the owner's answer on the card |
-| 6. Campaign map | see the campaign map in the new look, with cities and realms, and zoom into a close stage | [#463](https://github.com/ChrisKre/hannibal-studio/issues/463) | 2, and the owner's choice how realms look |
+| 6. Campaign map | see the campaign map in the new look, with cities and realms, and zoom into a close stage | [#463](https://github.com/ChrisKre/hannibal-studio/issues/463) | 2 |
 | 7. Adventure scenes | see and time a moment such as the elephants | stories follow in the adventure workshop ([#446](https://github.com/ChrisKre/hannibal-studio/issues/446)) | 2 and 3, and the owner's yes to how they are made |
 | 8. All scenes | see every other scene in the new look | ground per stage: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#409](https://github.com/ChrisKre/hannibal-studio/issues/409), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) (Map lane) | 2 |
 | 9. Clear out | have one look in the studio | [#458](https://github.com/ChrisKre/hannibal-studio/issues/458) | 6 to 8 |
@@ -136,7 +137,7 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 **What gets harder than before:**
 
 - **Ground for each stage** has to be made: heights in 16 bits, trees, the river's banks and flow. Only one stage has it.
-- **The campaign map** is the dearest picture, needs finer ground when the camera comes close, and its realms have not been tried in 3D.
+- **The campaign map** is the dearest picture, needs finer ground when the camera comes close, and gets much more on it than the trial had.
 - **Adventure scenes** need figures, a second kind of camera and the tablet. Every new commander needs a drawn face.
 - **Memory and loading** of several stages in one film are not measured.
 - **three.js is a new package**, with a fixed version, because another version may change the film's bytes.
