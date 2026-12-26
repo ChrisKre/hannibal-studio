@@ -9,7 +9,7 @@
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
-import { type Block, H, type Plan, type Prop } from "../scene/blocks.ts";
+import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CITY_WIDE, cityShape } from "./block-cities.ts";
 import type { View } from "../scene/model.ts";
@@ -55,7 +55,7 @@ const two = <M extends T.Material>(m: M, more?: (q: Shader) => void): M => {
   m.onBeforeCompile = (q: Shader) => {
     q.fragmentShader = q.fragmentShader
       .replace("#include <common>", "layout(location = 1) out highp vec4 outN;\n#include <common>")
-      .replace("#include <opaque_fragment>", "#include <opaque_fragment>\noutN = vec4(normalize(normal) * .5 + .5, 1.);");
+      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, 1.);`);
     more?.(q);
   };
   return m;
@@ -172,6 +172,9 @@ export class BlockRenderer {
   private readonly props: Record<Prop["kind"], T.InstancedMesh>;
   private readonly blocks: T.InstancedMesh;
   private readonly marks: T.InstancedBufferAttribute;
+  /** Each main character's two pictures, loaded before the first picture that shows them. */
+  private readonly faces = new Map<string, Promise<T.Texture>>();
+  private readonly plates = new Map<string, T.Group>();
   private readonly cityMat: T.Material;
   private readonly cities = new Map<string, T.Mesh>();
   private shownRealms: string | null = "";
@@ -499,6 +502,47 @@ export class BlockRenderer {
     }
     this.U.rt!.value = t;
   }
+  /** Loads the portraits a scene shows, both cuts; `draw` refuses a person it has no picture of. */
+  async load(people: readonly string[]): Promise<void> {
+    const p = style.portraits.plate;
+    await Promise.all(people.flatMap((who) => ["near", "far"].map((cut) => [who, cut] as const)).map(async ([who, cut]) => {
+      const key = `${who} ${cut}`;
+      let face = this.faces.get(key);
+      if (!face) {
+        this.faces.set(key, (face = new T.TextureLoader().loadAsync(`/portraits/${who}-${cut}.jpg`).catch(() => {
+          this.faces.delete(key);
+          throw new Error(`the portrait data/portraits/${who}-${cut}.jpg does not load`);
+        })));
+      }
+      const map = await face;
+      if (this.plates.has(key)) return;
+      map.colorSpace = T.SRGBColorSpace;
+      map.anisotropy = 8;
+      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]) }));
+      const gold = toon(p.gold);
+      // One unit wide. The plate leans back round its lower edge, so that the slanted camera looks at it nearly straight.
+      const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map })), gold]);
+      plate.position.set(0, p.lift, p.forward);
+      plate.rotation.x = (-p.tilt_degrees * Math.PI) / 180;
+      const [w, h, d] = p.foot as [number, number, number];
+      const foot = new T.Mesh(new T.BoxGeometry(w, h, d).translate(0, h / 2, 0), toon(p.foot_colour));
+      const g = new T.Group();
+      for (const o of [plate, foot]) o.castShadow = true, (o.frustumCulled = false), g.add(o);
+      g.visible = false;
+      this.scene.add(g);
+      this.plates.set(key, g);
+    }));
+  }
+  private showPortraits(list: Portrait[]): void {
+    for (const o of this.plates.values()) o.visible = false;
+    for (const q of list) {
+      const o = this.plates.get(`${q.person} ${q.cut}`);
+      if (!o) throw new Error(`the portrait of ${q.person} is not loaded`);
+      o.visible = true;
+      o.position.set(q.x, q.z, -q.y);
+      o.scale.setScalar(q.side);
+    }
+  }
   private showCities(list: CityStand[]): void {
     for (const o of this.cities.values()) o.visible = false;
     for (const c of list) {
@@ -646,6 +690,7 @@ export class BlockRenderer {
     this.R.shadowMap.needsUpdate = true;
 
     this.place(p.blocks, p.props);
+    this.showPortraits(p.portraits);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(this.rt);
     this.R.render(this.scene, cam);
@@ -683,7 +728,7 @@ export class BlockRenderer {
     for (let i = 0; i < many; i++) {
       const q = list[i]!;
       this.blocks.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.set(q.L, q.H, q.W)));
-      this.blocks.setColorAt(i, col.set(sideColour(q.side)).multiplyScalar(1.5));
+      this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
     }
     this.blocks.count = many;

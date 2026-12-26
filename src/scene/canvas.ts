@@ -12,6 +12,7 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync,
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
+import style from "../../data/block-style.json" with { type: "json" };
 import { sceneSite } from "./command.ts";
 import { ELEMENTS, type Element, SIDES } from "./elements.ts";
 import { forward, type Projection } from "../map/projection.ts";
@@ -33,7 +34,6 @@ const HEIGHT_PX = 720;
 export const NO_CANVAS: Record<string, string> = {
   volley: "blocks draw no volley yet (#435)",
   "realm.name": "the map writes no realm names: the cities carry theirs",
-  "counter.hero": "not placeable in a scene yet (#70)",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };
 
@@ -52,7 +52,7 @@ const REALM_CUTS: Record<string, { far: [number, number, number]; middle: [numbe
 const realmProjection = (): Projection => JSON.parse(readFileSync(new URL(`../../data/map/${REALM_STAGE}.json`, import.meta.url), "utf8")).projection;
 
 /** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
-const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
+const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
 const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...e.sides]);
 
 /** Twelve words a beat: about six seconds at the film's pace, so each cut holds still for its picture. */
@@ -93,7 +93,9 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   const s = scene as unknown as Record<string, unknown[]>;
   const at = (dx: number, dy: number, km: number): Pair => [Math.round(CANVAS_AT[0] + dx * km * 1000), Math.round(CANVAS_AT[1] + dy * km * 1000)];
   // Each cut re-places everything for its width: columns across, rows down, as fractions of the picture's width.
-  const sides = sidesOf(e);
+  // A portrait shows a person: one column for each who has one.
+  const people = e.id === "counter.hero" ? Object.entries(style.portraits.people) : null;
+  const sides = people ? people.map(([, p]) => p.side) : sidesOf(e);
   const col = (i: number, n: number) => (n === 1 ? 0 : -0.3 + (0.6 * i) / (n - 1));
   const sizeP = e.params.find((p) => p.name === "size");
   const rows: { label: string; size?: number; facings?: number[] }[] = [{ label: "" }];
@@ -107,7 +109,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
       cells.forEach((c, i) => {
         const x = col(i, cells.length);
         const keys = ZOOMS.map((z) => ({ at: z.id, line: [at(x - 0.03, rowY(r), z.km), at(x + 0.03, rowY(r), z.km)], facing: c.facing, alpha: 1 }));
-        s.groups!.push({ id: `r${r}-${i}`, element: e.id, side: c.side, count, basis: "invented", note: "canvas", ...(row.size ? { size: row.size } : {}), keys });
+        s.groups!.push({ id: `r${r}-${i}`, element: e.id, side: c.side, ...(people ? { for: people[i]![0] } : {}), count, basis: "invented", note: "canvas", ...(row.size ? { size: row.size } : {}), keys });
       });
     });
   } else if (e.id === "flash" || e.id === "smoke" || e.id === "arrow.move") {
@@ -156,7 +158,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   for (const z of ZOOMS) {
     if (GROUPED.has(e.id)) {
       rows.forEach((row, r) => {
-        const names = row.facings ? row.facings.map(String) : sides;
+        const names = row.facings ? row.facings.map(String) : people ? people.map(([who]) => who) : sides;
         if (r === 0 || row.facings) names.forEach((n, i) => s.texts!.push({ text: n, from: z.id, to: `${z.id}.end`, kind: "label", on: at(col(i, names.length), rowY(r) - 0.045, z.km), without_fact: "canvas" }));
         if (row.label) s.texts!.push({ text: row.label, from: z.id, to: `${z.id}.end`, kind: "caption", screen: [0.5, Math.min(0.95, 0.5 - rowY(r) * (WIDTH_PX / HEIGHT_PX) + 0.07)], without_fact: "canvas" });
       });

@@ -149,14 +149,33 @@ test("Block camera: the stage's edge stays out of the picture; a view inside it 
   assert.ok(low.y - 720 / Math.sin(TILT) > -4000 && low.y < -3000);
 });
 
+test("Block plan: a main character is one portrait with a guard of eight round it, four on the campaign map", () => {
+  const hero = (more: object = {}) => scene(group("h", "counter.hero", "carthage", stand(0, 0), { for: "hannibal", ...more }));
+  const p = planAt(hero(), plain, 2);
+  assert.deepEqual(p.portraits.map((q) => [q.person, q.x, q.y]), [["hannibal", 0, 0]]);
+  assert.equal(p.blocks.length, 8);
+  assert.ok(p.blocks.every((b) => b.guard && b.side === "carthage" && Math.hypot(b.x, b.y) > p.portraits[0]!.side));
+  // Small on the picture the face alone is shown; a scene that draws it large shows the whole head.
+  assert.deepEqual([p.portraits[0]!.cut, planAt(hero({ size: 3 }), plain, 2).portraits[0]!.cut], ["far", "near"]);
+  const map = planAt(hero(), { ...plain, map: true } as Footing, 2);
+  assert.equal(map.blocks.length, 4);
+  assert.ok(Math.abs(map.portraits[0]!.side / 5000 - 0.028) < 1e-6, "its share of the picture's width");
+  // The person must have a picture, stand on their own side, and stand there once.
+  assert.throws(() => hero({ for: undefined }), /"for" must name the person/);
+  assert.throws(() => hero({ for: "maharbal" }), /no portrait of "maharbal" \(hannibal/);
+  assert.throws(() => hero({ side: "rome" }), /hannibal is on side "carthage", not "rome"/);
+  assert.throws(() => hero({ count: 2 }), /a person is one mark/);
+  assert.throws(() => scene(...["h", "i"].map((id) => group(id, "counter.hero", "carthage", stand(0, 0), { for: "hannibal" }))), /already has a portrait/);
+});
+
 test("Block plan: a scene blocks cannot draw yet is named, with what is missing", () => {
-  const f = file([group("s", "counter.hero", "carthage", stand(0, 0))]);
-  assert.match(notInBlocks(f, 20)!, /^blocks draw no counter.hero yet/);
-  const realms = { ...f, groups: [], realms: [{ at: "eins", year: 218 }] };
+  const f = { ...file([]), snow: [{ at: "eins", strength: 1 }] } as unknown as SceneFile;
+  assert.match(notInBlocks(f, 20)!, /^blocks draw no snow yet/);
+  const realms = { ...file([]), realms: [{ at: "eins", year: 218 }] };
   assert.match(notInBlocks(realms, 20)!, /^blocks draw no realms yet/);
   assert.equal(notInBlocks(realms, 500), null);
   assert.match(notInBlocks({ ...realms, grows: [{ area: "x", at: "eins" }] }, 500)!, /^blocks draw no grows yet/);
-  assert.equal(notInBlocks({ ...f, groups: [] }, 20), null);
+  assert.equal(notInBlocks(file([]), 20), null);
 });
 
 /** A slope of 1 in 100 from west to east with a river from north to south, in the files a built stage has. */
@@ -223,7 +242,8 @@ function inventedMap() {
 function project(): string {
   const dir = mkdtempSync(join(tmpdir(), "studio-blocks-"));
   made.push(dir);
-  for (const d of ["src", "node_modules"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
+  mkdirSync(join(dir, "data"));
+  for (const d of ["src", "node_modules", "data/portraits"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
   const map = join(dir, "data", "cache", "map", "test");
   for (const d of [map, ...["content/scenes", "content/scripts", "data/map"].map((q) => join(dir, q))]) mkdirSync(d, { recursive: true });
   copyFileSync(join(ROOT, "data", "block-style.json"), join(dir, "data", "block-style.json"));
@@ -234,21 +254,23 @@ function project(): string {
   writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
   const f = file([group("a", "counter.foot", "carthage", stand(0, 0)), group("b", "boat", "carthage", stand(1000, 200))]);
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(f));
-  writeFileSync(join(dir, "content", "scenes", "portraet.json"), JSON.stringify({ ...f, groups: [group("s", "counter.hero", "carthage", stand(1000, 0))] }));
+  writeFileSync(join(dir, "content", "scenes", "portraet.json"), JSON.stringify(file([group("h", "counter.hero", "carthage", stand(0, 0), { for: "hannibal" })])));
+  writeFileSync(join(dir, "content", "scenes", "pfeile.json"), JSON.stringify({ ...file([group("a", "counter.foot", "carthage", stand(0, 0)), group("z", "counter.foot", "gauls", stand(500, 0))]), volleys: [{ at: "eins +1", shooters: "a", target: "z", assume: "test" }] }));
   return dir;
 }
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const still = (out: string, times: number[], name = "s", light?: string) => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), light);
-  const [one, two, gold, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("no", [1], "portraet").then(() => "", (e: Error) => e.message)]);
+  const [one, two, gold, face, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("face", [2, 7, 2], "portraet"), still("no", [1], "pfeile").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
   assert.match(gold[0]!, /^s-blocks-golden-2s000\.png /);
   assert.notEqual(gold[0]!.split(" ")[1], one[0]!.split(" ")[1]);
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
-  assert.match(no, /blocks draw no counter.hero yet/);
+  assert.match(no, /blocks draw no volleys yet/);
+  assert.equal(face[0], face[2], "the portrait: the same second drawn twice");
 });
 
 test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot draw is listed with the reason", { skip: !hasChrome() && "Chrome not found" }, async () => {
@@ -256,7 +278,7 @@ test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot
   const { server, url } = await startStudio(dir);
   servers.push(server);
   const p = await drive(`${url}?scene=s`, { made, servers });
-  assert.deepEqual(sceneList(dir).map((s) => [s.id, s.problem]), [["portraet", "blocks draw no counter.hero yet (#435)"], ["s", null]]);
+  assert.deepEqual(sceneList(dir).map((s) => [s.id, s.problem]), [["pfeile", "blocks draw no volleys yet (#435)"], ["portraet", null], ["s", null]]);
   // A click on a unit selects it, where the blocks stand on their raised ground; dragging it moves it under the pointer.
   const where = () => p.value<{ x: number; y: number }>(`(async () => { const { blockView } = await import("/web/block-view.ts"); const { momentOf } = await import("/scene/model.ts"); const v = await blockView("/stages/test"); const c = document.querySelector("#stage canvas"); const r = c.getBoundingClientRect(); v.aim(studio.view(), c.width, c.height); const k = momentOf(studio.scene(), studio.time()).marks.find((m) => m.group === "a"); const [x, y] = v.px([k.x, k.y]); return { x: r.x + x * r.width / c.width, y: r.y + y * r.height / c.height }; })()`);
   const at = await where();

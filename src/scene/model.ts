@@ -8,6 +8,7 @@
  * describes the file.
  */
 
+import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 
@@ -109,7 +110,7 @@ export interface Group extends Lockable {
   element?: string;
   /** Whose it is. Filled in from `kind` when left out. */
   side?: Side;
-  /** Which body it stands for: an entity (content/entities/) or a name the sources give. */
+  /** Which body it stands for: an entity (content/entities/) or a name the sources give. For `counter.hero` the person whose portrait is drawn (data/block-style.json, `portraits`). */
   for?: string;
   count: number;
   /** Where it comes from (docs/evidence.md): `source` if a fact says it was there, `invented` for the picture only. */
@@ -153,6 +154,13 @@ export function whoAndWhat(g: Group): Group {
   if (!SIDES.includes(side)) throw new Error(`group ${g.id}: no side "${side}" (${SIDES.join(", ")})`);
   if (e.sides !== "any" && !e.sides.includes(side)) throw new Error(`group ${g.id}: "${element}" cannot be on side "${side}" (${e.sides.join(", ")})`);
   const who = g.for ?? old?.for;
+  if (element === "counter.hero") {
+    const people = style.portraits.people as Record<string, { side: string }>;
+    const list = Object.keys(people).join(", ");
+    if (!who || !Object.hasOwn(people, who)) throw new Error(`group ${g.id}: ${who ? `no portrait of "${who}"` : `"for" must name the person whose portrait it is`} (${list})`);
+    if (people[who]!.side !== side) throw new Error(`group ${g.id}: ${who} is on side "${people[who]!.side}", not "${side}"`);
+    if (g.count !== 1) throw new Error(`group ${g.id}: a person is one mark, not ${g.count}`);
+  }
   const kind = g.kind ?? kindOf(element, side, who);
   return { ...g, kind, element, side, ...(who ? { for: who } : {}) };
 }
@@ -566,6 +574,9 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     if (!k.facts?.length && !k.assume) throw new Error(`time "${k.at}" (${k.hour}): name the facts that give the hour, or say in "assume" why it is assumed`);
   }
   file.groups = file.groups.map(whoAndWhat);
+  const shown = file.groups.filter((g) => g.element === "counter.hero");
+  const twice = shown.find((g, i) => shown.findIndex((q) => q.for === g.for) < i);
+  if (twice) throw new Error(`group ${twice.id}: ${twice.for} already has a portrait in this scene; one group moves it from place to place`);
   // Intentions become keys and fights here, in memory: the file keeps the intents, hand keys fold after the compiled ones.
   if (file.intents.length) {
     const c = compileIntents(file.intents, file.groups, { time: (w) => timeOf(w, beats), place: (p) => place(route, p, named) });
@@ -667,6 +678,8 @@ export interface Mark {
   from?: Pair;
   /** Degrees from north towards east (props only). */
   facing: number;
+  /** Whom a portrait shows (`counter.hero` only). */
+  person?: string;
   /** The group's `size` (props only). */
   size?: number;
   /** In a fight: where its foe stands, and how far into the clash it is (0 apart, 1 rubbing). */
@@ -874,7 +887,7 @@ export function momentOf(s: Scene, t: number): Moment {
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}) });
+        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.
