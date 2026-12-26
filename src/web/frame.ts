@@ -24,6 +24,8 @@ export interface Assets {
   snow: HTMLCanvasElement;
   /** The block style's picture of this stage (block-view.ts); with it the frame is drawn in blocks and nothing below is used. */
   blocks?: BlockView;
+  /** With `blocks`: this rung all through, whatever the time track says. */
+  light?: Moment["light"]["rung"];
   /** Why a page that asked for blocks got the painted look: what the scene shows that blocks do not draw yet. */
   notInBlocks?: string;
   /** The painted look's sheets (painted.ts). Without them the frame is drawn in fresco. */
@@ -378,7 +380,7 @@ function haloText(ctx: Ctx, text: string, x: number, y: number, size: number, al
 
 /** Draws the moment. `view` is the scene's camera unless the preview's free camera replaces it. */
 export function drawFrame(ctx: Ctx, a: Assets, scene: Scene, m: Moment, scale: number, view: View = m.view): void {
-  if (a.blocks) return a.blocks.draw(ctx, scene, m, scale, view);
+  if (a.blocks) return a.blocks.draw(ctx, scene, a.light ? { ...m, light: { ...m.light, rung: a.light, next: a.light, mix: 0 } } : m, scale, view);
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
   const P = projector(view, W, H, scale);
   const u = scale;

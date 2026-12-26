@@ -1,6 +1,6 @@
 # Style guide
 
-How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The editor draws the Rhône crossing in it ([block-drawing](block-drawing.md)); the campaign map, stills by default and films still come in the painted look, which has a [page of its own](painted-look.md) and is not a model for anything new.
+How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The editor, stills and films draw the Rhône scenes and the campaign map in it ([block-drawing](block-drawing.md)); the preview page and the storyboards still show the painted look, which has a [page of its own](painted-look.md) and is not a model for anything new.
 
 Each row says where it stands:
 

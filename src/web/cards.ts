@@ -1,7 +1,7 @@
 /**
  * Draws the cards of an episode (#333, src/scene/cards.ts): the campaign map under the card, drawn by the scenes'
  * renderer (drawFrame), and the card's words on top in the theme's letters: Cinzel in the realms' gold for the names,
- * the sheet for chapters. Everything follows from the card and its second; the layout is 1280 × 720 units.
+ * a caption plate for chapters (a sheet in the painted look). Everything follows from the card and its second; the layout is 1280 × 720 units.
  */
 import { type Card, cardScene, END_WORDS, wordsIn } from "../scene/cards.ts";
 import { momentOf, type Scene } from "../scene/model.ts";
@@ -22,7 +22,7 @@ export interface LoadedCard {
 /** The card's map: its scene on the campaign stage, painted. */
 export async function loadCard(card: Card, look: Look): Promise<LoadedCard> {
   const { file, script, seconds } = cardScene(card);
-  const { scene, assets } = await loadSceneFile(file, script, null, { ...look, look: "painted" }, seconds);
+  const { scene, assets } = await loadSceneFile(file, script, null, look.look === "fresco" ? { ...look, look: "painted" } : look, seconds);
   return { card, scene, assets, theme: assets.painted?.theme ?? HANNIBAL };
 }
 
@@ -48,6 +48,13 @@ function gold(ctx: Ctx, th: Theme, text: string, x: number, y: number, size: num
   ctx.restore();
   return w;
 }
+
+/** What words stand on: the block style's dark plate with its bronze line, the painted look's sheet. */
+function board(ctx: Ctx, c: LoadedCard, x: number, y: number, w: number, h: number, u: number, seed: number): void {
+  if (c.assets.blocks) c.assets.blocks.plate(ctx, x, y, w, h, u);
+  else sheet(ctx, c.theme, x, y, w, h, u, seed);
+}
+const inkOf = (c: LoadedCard) => (c.assets.blocks ? c.assets.blocks.ink : c.theme.sheet.ink);
 
 /** Cream words with a dark shadow: the small lines over and under the gold. */
 function cream(ctx: Ctx, th: Theme, text: string, x: number, y: number, size: number, alpha: number, align: "left" | "center" = "center", face = th.fonts.captions, weight = 500): void {
@@ -84,7 +91,11 @@ function veil(ctx: Ctx, W: number, H: number, cx: number, cy: number, r: number,
 
 export function drawCard(ctx: Ctx, c: LoadedCard, t: number, W: number, H: number): void {
   const u = Math.min(W, H) / UNITS;
+  const blocks = c.assets.blocks;
+  // Large letters over the whole map need it quiet; a chapter's plate covers only its corner.
+  if (blocks) blocks.named = c.card.kind === "chapter";
   drawFrame(ctx, c.assets, c.scene, momentOf(c.scene, t), u);
+  if (blocks) blocks.named = true;
   const { card, theme: th } = c;
   const f = wordsIn(card, t);
   const [cx, cy] = [W / 2, H / 2];
@@ -99,13 +110,13 @@ export function drawCard(ctx: Ctx, c: LoadedCard, t: number, W: number, H: numbe
       // A sheet unrolls from the middle; the name stands on it in ink-dark gold.
       const open = ease((t - 0.6) / 1.2);
       const [w, h] = [560 * u * open, 190 * u];
-      if (open > 0.02) sheet(ctx, th, cx - w / 2, cy - h / 2, w, h, u, 21);
+      if (open > 0.02) board(ctx, c, cx - w / 2, cy - h / 2, w, h, u, 21);
       ctx.save();
       ctx.beginPath();
       ctx.rect(cx - w / 2, 0, w, H);
       ctx.clip();
-      write(ctx, card.main, cx, cy - 18 * u, `700 ${80 * u}px ${th.fonts.names}`, th.sheet.ink, { spacing: 8 * u });
-      write(ctx, card.under ?? "", cx, cy + 50 * u, `500 ${22 * u}px ${th.fonts.captions}`, th.sheet.ink, { spacing: 1.2 * u });
+      write(ctx, card.main, cx, cy - 18 * u, `700 ${80 * u}px ${th.fonts.names}`, inkOf(c), { spacing: 8 * u });
+      write(ctx, card.under ?? "", cx, cy + 50 * u, `500 ${22 * u}px ${th.fonts.captions}`, inkOf(c), { spacing: 1.2 * u });
       ctx.restore();
     } else {
       // The rule draws first, then the name rises letter by letter above it in the golden light.
@@ -137,9 +148,9 @@ export function drawCard(ctx: Ctx, c: LoadedCard, t: number, W: number, H: numbe
     const [x, y, h] = [80 * u - 30 * u * (1 - f), 470 * u, 120 * u];
     ctx.save();
     ctx.globalAlpha = f;
-    sheet(ctx, th, x, y, w, h, u, 31);
-    write(ctx, (card.over ?? "").toUpperCase(), x + 35 * u, y + 36 * u, `500 ${20 * u}px ${th.fonts.captions}`, th.sheet.ink, { align: "left", spacing: 2 * u });
-    write(ctx, card.main.toUpperCase(), x + 35 * u, y + 78 * u, font, th.sheet.ink, { align: "left", spacing: 2 * u });
+    board(ctx, c, x, y, w, h, u, 31);
+    write(ctx, (card.over ?? "").toUpperCase(), x + 35 * u, y + 36 * u, `500 ${20 * u}px ${th.fonts.captions}`, inkOf(c), { align: "left", spacing: 2 * u });
+    write(ctx, card.main.toUpperCase(), x + 35 * u, y + 78 * u, font, inkOf(c), { align: "left", spacing: 2 * u });
     ctx.restore();
     return;
   }

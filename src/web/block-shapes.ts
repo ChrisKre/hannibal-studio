@@ -12,7 +12,7 @@ const clamp = (u: number) => Math.max(0, Math.min(1, u));
 type Colour = string | T.Color | ((x: number, y: number, z: number) => T.Color);
 
 /** A shape in one colour, or a colour by place, ready to be merged with others. */
-function paint(g: T.BufferGeometry, c: Colour): T.BufferGeometry {
+export function paint(g: T.BufferGeometry, c: Colour): T.BufferGeometry {
   if (!g.attributes.normal) g.computeVertexNormals();
   if (g.index) g = g.toNonIndexed();
   for (const k of Object.keys(g.attributes)) if (k !== "position" && k !== "normal") g.deleteAttribute(k);
@@ -26,13 +26,28 @@ function paint(g: T.BufferGeometry, c: Colour): T.BufferGeometry {
   g.setAttribute("color", new T.BufferAttribute(a, 3));
   return g;
 }
-const box = (l: number, h: number, w: number, x: number, y: number, z: number, c: Colour, turn = 0) => {
+export const box = (l: number, h: number, w: number, x: number, y: number, z: number, c: Colour, turn = 0) => {
   const g = new T.BoxGeometry(l, h, w);
   if (turn) g.rotateY(turn);
   g.translate(x, y, z);
   return paint(g, c);
 };
-const shade = (c: string, k: number) => new T.Color(c).multiplyScalar(k);
+export const shade = (c: string, k: number) => new T.Color(c).multiplyScalar(k);
+export const cylinder = (r: number, top: number, h: number, x: number, y: number, z: number, c: Colour, n = 14) => {
+  const g = new T.CylinderGeometry(top, r, h, n);
+  g.translate(x, y, z);
+  return paint(g, c);
+};
+/** A pitched roof standing on y, its ridge along x. */
+export const roof = (l: number, h: number, w: number, x: number, y: number, z: number, c: Colour, turn = 0) => {
+  const [a, b] = [l / 2, w / 2];
+  const P = [[-a, 0, b], [a, 0, b], [a, h, 0], [-a, h, 0], [a, 0, -b], [-a, 0, -b]];
+  const g = new T.BufferGeometry();
+  g.setAttribute("position", new T.Float32BufferAttribute([0, 1, 2, 0, 2, 3, 4, 5, 3, 4, 3, 2, 1, 4, 2, 5, 0, 3].flatMap((i) => P[i]!), 3));
+  if (turn) g.rotateY(turn);
+  g.translate(x, y, z);
+  return paint(g, c);
+};
 
 /** A tree, about one unit across: four or five crowns, darker below. `k` picks one of a few. */
 export function treeShape(k: number, fine = true): T.BufferGeometry {

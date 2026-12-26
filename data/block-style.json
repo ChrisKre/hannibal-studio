@@ -20,7 +20,7 @@
     "boat": 34, "large_boat": 58, "raft": 62, "ship": 66, "elephant": 24, "swimming_horse": 17, "camp": 74,
     "tree": 40, "tree_spacing": 46, "trees_from_mpu": 23, "trees_full_mpu": 15
   },
-  "campaign": { "city_width": 0.034, "unit_width": 0.02, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
+  "campaign": { "city_width": 0.034, "city_ranks": [1, 0.8, 0.62], "city_free": "#6d6250", "tree": 0.0066, "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: over the whole unit, or on each block; loose: how far a block may stand off its place",
     "block.foot": { "files": 5, "ranks": 5, "gap": [16.4, 16.4], "block": [14.4, 14.4, 13], "mark": "x" },

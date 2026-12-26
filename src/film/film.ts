@@ -3,6 +3,8 @@
  *      the film of a script: its scenes cut by their `on_screen` spans (src/film/cut.ts), every frame drawn in headless
  *      Chrome (GPU off) and sent out as a Blob of raw pixels, encoded chunk by chunk with fixed encoder threads, joined
  *      into one mp4 in renders/films/. Silent: voice and music come with the release master (#327).
+ *      `--card` draws with the graphics card, for measuring only: the frames are marked TEST until the owner lets the
+ *      card draw films (docs/decisions.md, 26 Dec 2026).
  * `npm run film -- cards EPISODE [CARD…] [same options]`
  *      the episode's cards (#333, src/scene/cards.ts), each its own mp4 in renders/films/cards-EPISODE/.
  *
@@ -24,10 +26,10 @@ import { cpus, tmpdir, totalmem } from "node:os";
 import { basename, join } from "node:path";
 import { once } from "node:events";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
-import { FILM_LOOK, loadScene, lookArgs, type LookArgs, lookQuery, sceneSite } from "../scene/command.ts";
+import { FILM_LOOK, loadScene, lookArgs, type LookArgs, lookQuery, needsThree, sceneSite } from "../scene/command.ts";
 import { shownSpans } from "../scene/ground-check.ts";
 import type { SceneFile } from "../scene/model.ts";
-import { body, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
+import { body, CARD_FLAGS, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
 import { type Chunk, chunksOf, cutOf, frameCount, type Shot } from "./cut.ts";
 
 /** The encoder's settings: fixed, so that the same frames give the same bytes. One thread per chunk; workers run in parallel. */
@@ -56,6 +58,8 @@ export interface FilmOptions {
   /** Frames per chunk at most; 10 s at 30 fps unless said. */
   chunk: number;
   look: LookArgs;
+  /** Draw with the graphics card (a measurement, not a release). */
+  card?: boolean;
   /** Burned into every frame: DRAFT while a scene is a draft (#15). */
   mark?: string;
   /** Milliseconds without a frame before the render gives up. */
@@ -74,6 +78,8 @@ export interface Rendered {
   perMinute: number;
   /** Seconds all workers together spent before each chunk's first frame: loading and painting stages. */
   setup: number;
+  /** What drew the block style, as the browser names it; empty for the older looks. */
+  drawnBy: string;
   /** Seconds one worker spends on a frame after the first of its chunk: drawing, reading the pixels, encoding. */
   perFrame: number;
 }
@@ -95,6 +101,7 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
   const running = new Map<number, { proc: ReturnType<typeof spawn>; done: Promise<number>; file: string; got: number; job: Job; err: string[]; served: number; first?: number }>();
   // Per chunk: from being handed out to its first frame (loading and painting a stage, the first frame), and the frames after it.
   const times: { setup: number; frames: number; count: number }[] = [];
+  const drawers = new Set<string>();
   let finished = 0;
   let lastFrame = Date.now();
   let failed: Error | null = null;
@@ -135,6 +142,10 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
         r.first ??= lastFrame;
         return res.end();
       }
+      if (req.method === "POST" && url.pathname === "/drawer") {
+        drawers.add(String(await body(req)));
+        return res.end();
+      }
       if (req.method === "POST" && url.pathname === "/end") {
         const r = running.get(n);
         if (!r) throw new Error(`no chunk ${n}`);
@@ -164,7 +175,7 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
   const query = `w=${o.w}&h=${o.h}&fps=${o.fps}${o.mark ? `&mark=${encodeURIComponent(o.mark)}` : ""}${lookQuery(o.look)}`;
   const pages = Array.from({ length: Math.max(1, Math.min(o.workers, jobs.length)) }, (_, i) => {
     const profile = mkdtempSync(join(tmpdir(), "studio-film-"));
-    const proc = spawn(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${port}/?worker=${i}&${query}`], { stdio: "ignore" });
+    const proc = spawn(chromePath(), [...(o.card ? CARD_FLAGS : CHROME_FLAGS), `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${port}/?worker=${i}&${query}`], { stdio: "ignore" });
     return { proc, profile };
   });
   const stall = o.stall ?? 600000;
@@ -202,6 +213,7 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
     chunks: jobs.length,
     wall,
     perMinute: (wall / (frames / o.fps)) * 60,
+    drawnBy: [...drawers].sort().join("; "),
     setup: times.reduce((a, t) => a + t.setup, 0),
     perFrame: later ? times.reduce((a, t) => a + t.frames, 0) / later : 0,
   };
@@ -246,7 +258,8 @@ const option = (rest: string[], name: string): string | undefined => {
 export async function film(root: string, args: string[]): Promise<number> {
   try {
     const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
-    if (look.look === "blocks") throw new Error("films are not drawn in blocks yet (#455)");
+    const card = rest.includes("--card");
+    if (card) rest.splice(rest.indexOf("--card"), 1);
     const size = option(rest, "--size") ?? "3840x2160";
     const m = /^(\d+)x(\d+)$/.exec(size);
     if (!m) throw new Error("--size takes WIDTHxHEIGHT, e.g. 3840x2160");
@@ -256,19 +269,20 @@ export async function film(root: string, args: string[]): Promise<number> {
     const from = option(rest, "--from");
     const to = option(rest, "--to");
     const outArg = option(rest, "--out");
-    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, look };
+    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, look, card, mark: card ? "TEST" : undefined };
     if (!(fps > 0 && Number.isInteger(fps))) throw new Error("--fps takes a whole number");
     if (!(workers >= 1)) throw new Error("--workers takes a number from 1");
     const [sub, ...names] = rest;
-    if (!sub) throw new Error("Usage: film SCRIPT [--from S] [--to S] [--size WxH] [--fps N] [--workers N] [--chunk FRAMES] [--out FILE] | film cards EPISODE [CARD…]");
+    if (!sub) throw new Error("Usage: film SCRIPT [--from S] [--to S] [--size WxH] [--fps N] [--workers N] [--chunk FRAMES] [--out FILE] [--card] | film cards EPISODE [CARD…]");
     const outDir = join(root, "renders", "films");
     mkdirSync(outDir, { recursive: true });
     const report = (r: Rendered, extra: Record<string, unknown>) => {
-      const rep = { ...extra, file: r.file.slice(root.length + 1), sha256: r.sha256, frames: r.frames, seconds: r.frames / fps, fps, size: `${o.w}x${o.h}`, workers, chunk, chunks: r.chunks, wall_seconds: Math.round(r.wall * 10) / 10, seconds_per_minute: Math.round(r.perMinute), setup_seconds: Math.round(r.setup), seconds_per_frame: Math.round(r.perFrame * 100) / 100, machine: machine() };
+      const rep = { ...extra, file: r.file.slice(root.length + 1), sha256: r.sha256, frames: r.frames, seconds: r.frames / fps, fps, size: `${o.w}x${o.h}`, workers, chunk, chunks: r.chunks, wall_seconds: Math.round(r.wall * 10) / 10, seconds_per_minute: Math.round(r.perMinute), setup_seconds: Math.round(r.setup), seconds_per_frame: Math.round(r.perFrame * 100) / 100, drawn_by: r.drawnBy, machine: machine() };
       writeFileSync(r.file.replace(/\.mp4$/, ".report.json"), JSON.stringify(rep, null, 2) + "\n");
       console.log(`${rep.file}  ${r.frames} frames in ${r.chunks} chunks, ${workers} workers, ${rep.wall_seconds} s (${rep.seconds_per_minute} s a minute of film; setup ${rep.setup_seconds} s, ${rep.seconds_per_frame} s a frame per worker)  sha256 ${r.sha256}`);
     };
     const site = sceneSite(root, "campaign", "/web/film.ts");
+    if (look.look === "blocks") needsThree(site);
     if (sub === "cards") {
       const [episode, ...only] = names;
       if (!episode) throw new Error("film cards EPISODE [CARD…]");
@@ -295,7 +309,7 @@ export async function film(root: string, args: string[]): Promise<number> {
     const used = new Set(chunks.map((c) => c.scene));
     for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) if (!existsSync(join(root, "data", "cache", "map", s, "stage.json"))) throw new Error(`stage ${s} is not built. Run: npm run map -- build ${s}`);
     // A film made of draft scenes says so on every frame (#15); the release check (#327) adds the facts.
-    o.mark = scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
+    o.mark = card ? "TEST" : scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
     const tag = from !== undefined || to !== undefined ? `-${(first / fps).toFixed(1)}-${(last / fps).toFixed(1)}` : "";
     const out = outArg ? join(root, outArg) : join(outDir, `${sub}${tag}-${o.h}p.mp4`);
     report(await renderJobs(root, site, chunks.map((c) => ({ scene: c.scene, first: c.first, count: c.count, index: c.index })), out, o), {

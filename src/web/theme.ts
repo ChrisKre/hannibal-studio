@@ -290,7 +290,7 @@ export const HANNIBAL: Theme = {
 
 export const THEMES: Record<string, Theme> = { hannibal: HANNIBAL };
 
-/** What a page or a command picks: the look, and for the painted one a rung other than the theme's own. */
+/** What a page or a command picks: the look, and a rung of the light ladder other than the scene's own. */
 export interface Look {
   /** `blocks` is the block style (docs/style.md); it replaces the other two once it draws every scene and the film (#458). */
   look: "fresco" | "painted" | "blocks";
