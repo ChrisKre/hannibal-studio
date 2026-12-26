@@ -2,6 +2,14 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: thoughts are shown behind the face, then on the map
+
+| Decision | Why |
+|---|---|
+| **When a person weighs what to do, each way out appears as a scene behind their face, and the chosen one then plays on the block map. No list of choices in the style of a video game** (owner's pick on a card, 26 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [how it works](design/adventure-scenes.md#thoughts-and-choices-without-a-menu)) | He was not convinced by the game menu. The face stays in view, and the scene leads back to the map where the battle happens |
+
+Not decided: the look of the characters (drawn by a picture tool since 26 December, "not bad as a start"), Hannibal's helmet, and whether the tablet stays for puzzles.
+
 ## 26 December 2026: one map, one set of pieces
 
 Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending on the thread. Let's clear that up. All should use the latest block style and also the corresponding map. Let's get the straight and delete what's not true any more". At that moment three looks lay side by side (fresco and painted in the code, blocks as the new one), and within the block style three campaign maps, three kinds of close ground and two sets of colours.
