@@ -1,0 +1,8 @@
+{
+  "fact": "livy-castulo-strong-town",
+  "hash": "bd6a6777b33276e029c200a5889cf0e5b76c63bf2fe4a4ef2ab9bf03dcf35db0",
+  "verdict": "supported",
+  "reason": "Livy 24.41 [7]: 'Castulo, urbs Hispaniae valida ac nobilis et adeo coniuncta societate Poenis ut uxor inde Hannibali esset, ad Romanos defecit.' This covers claim and hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

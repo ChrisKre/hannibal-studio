@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Venusia",
+  "names": {
+    "livy": "Venusia"
+  },
+  "facts": [
+    {
+      "fact": "romans-two-days-behind",
+      "from": "217"
+    },
+    {
+      "fact": "livy-eighteen-loyal-colonies",
+      "from": "209"
+    }
+  ]
+}

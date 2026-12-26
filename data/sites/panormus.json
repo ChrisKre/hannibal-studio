@@ -1,0 +1,14 @@
+{
+  "name": "Pan(h)ormus",
+  "point": [
+    13.35244,
+    38.11123
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462410",
+    "url": "https://pleiades.stoa.org/places/462410",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

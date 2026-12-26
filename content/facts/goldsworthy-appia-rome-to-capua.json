@@ -1,0 +1,20 @@
+{
+  "claim": "Goldsworthy says construction of the Via Appia, the first great Roman road, began in 312 and that it ran from Rome to Capua; Livy says the censor Appius is remembered for having built a road and brought water into the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p38"
+    },
+    {
+      "source": "livy-latin-9-29",
+      "words": "nomen Appi, quod viam munivit et aquam in urbem duxit"
+    }
+  ],
+  "when": "312 BC",
+  "hook": "By Goldsworthy's date the road from Rome to Capua was begun long before Hannibal",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "87e19785c6c5b4c59a819f863719c2e8af9e17dd21ceeae30ef9c91bc5f7edfd"
+  }
+}

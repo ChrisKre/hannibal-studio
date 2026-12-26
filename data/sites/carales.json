@@ -1,0 +1,14 @@
+{
+  "name": "Caralis",
+  "point": [
+    9.10952,
+    39.21489
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "471899",
+    "url": "https://pleiades.stoa.org/places/471899",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Mediolanum",
+  "names": {
+    "polybius": "Μεδιόλανον"
+  },
+  "facts": [
+    {
+      "fact": "polybius-mediolanum-taken",
+      "from": "222"
+    }
+  ]
+}

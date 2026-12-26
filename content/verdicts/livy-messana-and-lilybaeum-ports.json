@@ -1,0 +1,8 @@
+{
+  "fact": "livy-messana-and-lilybaeum-ports",
+  "hash": "53f95794cea1af2474fc0fd07d6b3c2437ef4ff89e616b8da4d0fb80cc08e464",
+  "verdict": "supported",
+  "reason": "Livy 21.49 [1]-[3] gives the Trebia setting and the three ships brought 'Messanam in portum'; [9]-[12] gives the detected approach, the wait outside the harbour till daylight and the withdrawal to sea. The hook rests on [9]: 'quia et luna pernox erat'.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

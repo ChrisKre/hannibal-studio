@@ -1,0 +1,20 @@
+{
+  "claim": "Strabo reports from Polybius that a Scipio questioned people from Massalia, Narbo and Corbilo about Britain and learned nothing worth telling, and that these were the best cities of that region",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "strabo-greek-4-2",
+      "words": "οὐδὲ τῶν ἐκ Νάρβωνος οὐδὲ τῶν ἐκ Κορβιλῶνος, αἵπερ ἦσαν ἄρισται πόλεις τῶν ταύτῃ"
+    },
+    {
+      "source": "polybius-shuckburgh-34-10",
+      "words": "none of its inhabitants, nor those of Massalia or Narbo, could give Scipio any information worth mentioning"
+    }
+  ],
+  "hook": "As Strabo reports him, Polybius counts Narbo among the best cities of its region",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "45633320b479916209fd21128d036c00fb21ed8f0fdf8d1f34fa5865d4860ffe"
+  }
+}

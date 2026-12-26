@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says the plains around Capua lie by the sea with trading ports into which people sail to Italy from nearly the whole world, and that the coast is held by the people of Sinuessa, Cumae, Dicaearchea and Neapolis, and last the Nucerians",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-greek-3-91",
+      "words": "τούτοις χρῆσθαι τοῖς ἐμπορίοις, εἰς ἃ σχεδὸν ἐκ πάσης τῆς οἰκουμένης κατατρέχουσιν οἱ πλέοντες εἰς Ἰταλίαν"
+    },
+    {
+      "source": "polybius-greek-3-91",
+      "words": "τὴν μὲν γὰρ παραλίαν αὐτῶν Σενοεσανοὶ καὶ Κυμαῖοι καὶ Δικαιαρχῖται νέμονται, πρὸς δὲ τούτοις Νεαπολῖται, τελευταῖον δὲ τὸ τῶν Νουκερίνων ἔθνος"
+    }
+  ],
+  "hook": "The plain around Capua had ports that drew ships from nearly the whole known world",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "7c51f1e540faed737786475e5a0fd0024fba26cf3c2d58c388b147e97278e22f"
+  }
+}

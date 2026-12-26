@@ -1,0 +1,14 @@
+{
+  "name": "Rhegion/Regium",
+  "point": [
+    15.64393,
+    38.10928
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452416",
+    "url": "https://pleiades.stoa.org/places/452416",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

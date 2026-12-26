@@ -1,0 +1,14 @@
+{
+  "name": "Gadeira/Gades/Col. Augusta Gaditana",
+  "point": [
+    -6.29312,
+    36.52928
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "256177",
+    "url": "https://pleiades.stoa.org/places/256177",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

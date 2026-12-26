@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos writes that the Carpetani lived on the plains by the Tagus with Toletum as their strongest town, and were outside any real Carthaginian control",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.6"
+    }
+  ],
+  "hook": "In Hoyos's picture the people around Toletum were not really under Carthage's control",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "b36c1482462277eb861d272a969ce059ef6a0626fa0ad5e180821edf9291322a"
+  }
+}

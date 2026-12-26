@@ -1,0 +1,14 @@
+{
+  "name": "Hippo Diarrhytus",
+  "point": [
+    9.87311,
+    37.27615
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "315038",
+    "url": "https://pleiades.stoa.org/places/315038",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

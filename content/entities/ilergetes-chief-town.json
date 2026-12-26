@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "the chief town of the Ilergetes",
+  "names": {
+    "livy": "Atanagrum"
+  },
+  "facts": [
+    "livy-atanagrum-of-the-ilergetes",
+    "hoyos-ilerda-of-the-ilergetes"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says Hanno with the Bruttians first tried Regium for several days without success; later, horsemen pursuing the Romans who had left Locri by ship saw ships crossing the strait from Messana to Regium with Roman soldiers sent to garrison the city, and the attackers withdrew at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-1",
+      "words": "Regium primum temptatum est diesque aliquot ibi nequiquam absumpti"
+    },
+    {
+      "source": "livy-latin-24-1",
+      "words": "alias a Messana traicientis freto Regium naves conspexerunt"
+    },
+    {
+      "source": "livy-latin-24-1",
+      "words": "milites erant Romani a Claudio praetore missi ad obtinendam urbem praesidio. [13] itaque Regio extemplo abscessum est"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "Roman soldiers shipped over from Messana ended the attack on the city at the strait",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "598253585d4148aee86a5d9121eed36e9fc8663d1d7872e866afb8e2f359e8c7"
+  }
+}

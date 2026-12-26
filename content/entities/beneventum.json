@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Beneventum",
+  "names": {
+    "livy": "Beneventum"
+  },
+  "facts": [
+    {
+      "fact": "livy-beneventum-and-telesia",
+      "from": "217"
+    },
+    {
+      "fact": "livy-eighteen-loyal-colonies",
+      "from": "209"
+    }
+  ]
+}

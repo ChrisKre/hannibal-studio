@@ -1,0 +1,8 @@
+{
+  "fact": "strabo-narbo-with-massalia",
+  "hash": "e982bbad68574679aaeb39c888931dec86a4f7c0b8b39f42eac9c85952fe61cb",
+  "verdict": "supported",
+  "reason": "Strabo 4.2 [1], citing Polybius: none of those from Massalia, Narbo or Corbilo could tell Scipio anything worth mention about Britain when he asked, 'αἵπερ ἦσαν ἄρισται πόλεις τῶν ταύτῃ'. Polybius 34.10 in Shuckburgh agrees, and the hook rests on the same words.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

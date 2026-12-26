@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Ebusus",
+  "names": {
+    "livy": "Ebusus insula"
+  },
+  "facts": [
+    {
+      "fact": "livy-ebusus-town-holds-out",
+      "from": "217"
+    }
+  ]
+}

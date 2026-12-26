@@ -1,0 +1,14 @@
+{
+  "name": "Arretium",
+  "point": [
+    11.86305,
+    43.47127
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "413032",
+    "url": "https://pleiades.stoa.org/places/413032",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

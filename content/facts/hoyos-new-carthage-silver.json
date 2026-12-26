@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos writes that New Carthage, founded by Hasdrubal, stood on a safe harbour and that its wealth was multiplied by rich silver deposits in the hills to its east",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.4"
+    }
+  ],
+  "hook": "The Barcid capital in Spain had a good harbour and silver in the hills close by",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "16a54ac28e74bbd4907ae3a06ba950d736987f46762ee006dc8eb6f50109e0b2"
+  }
+}
