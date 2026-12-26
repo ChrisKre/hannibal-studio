@@ -446,7 +446,7 @@ export function buildFrom(
       others: candidates.slice(1),
       startEleMinusFound: start.ele !== undefined && candidates[0] ? round(start.ele - candidates[0].height, 1) : null,
     } } : {}),
-    lakes: { note: "Water body mask value 2 (lake), connected, at least 0.05 km². Painted as level ground at the surface height, never as water; no river is drawn across them.", list: lakes },
+    lakes: { note: "Water body mask value 2 (lake), connected, at least 0.05 km². The heights hold their surface; no river is drawn across them.", list: lakes },
     rivers: { km2Min: cfg.water.riverKm2, lines: riverLines.length, vertices: riverLines.reduce((n, l) => n + l.points.length, 0), maskRiverPixelsOnStage: maskRiver, withinAbout100mOfADrawnRiver: maskRiver ? round(nearDrawn / maskRiver, 3) : null },
   };
   lap("hashes");
@@ -544,7 +544,7 @@ export function buildStage(root: string, name: string): string[] {
   return [
     `${name}: ${st.width}×${st.height} cells in data/cache/map/${name}`,
     sd ? `saddle ${sd.height} m at ${sd.lon} E, ${sd.lat} N, ${sd.fromStart} m from the search start` : cfg.saddle ? "no saddle found near the start" : "no saddle asked for",
-    `${(record.rivers as { lines: number }).lines} river lines; ${(record.lakes as { list: unknown[] }).list.length} lakes painted as ground`,
+    `${(record.rivers as { lines: number }).lines} river lines; ${(record.lakes as { list: unknown[] }).list.length} lakes`,
     `took ${(measured.milliseconds.total! / 1000).toFixed(1)} s; record in data/map/${name}.build.json`,
   ];
 }

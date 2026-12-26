@@ -59,7 +59,7 @@ test("Lens: each visible thing by what it rests on", () => {
 });
 
 test("Lens: the film never draws it", () => {
-  for (const f of ["src/web/frame.ts", "src/web/render.ts", "src/web/painted.ts", "src/web/still.ts"]) {
+  for (const f of ["src/web/frame.ts", "src/web/render.ts", "src/web/block-view.ts", "src/web/still.ts"]) {
     assert.ok(!/lens(-panel)?\.ts/.test(readFileSync(join(REPO, f), "utf8")), `${f} must not import the lens`);
   }
 });

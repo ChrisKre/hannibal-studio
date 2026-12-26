@@ -9,7 +9,7 @@ Owner, 26 Dec, after trying the repaired editor: "I guess it works. But we're st
 | Decision | Why |
 |---|---|
 | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version 0.170.0) | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
-| **The scenes move into blocks before other editor work goes on.** Order (the agent's): the Rhône crossing, close and whole ([#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435)); the river mouth and the campaign map ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)); stills and films ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)); then the painted and the fresco drawing are deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) | Stills and films need the old drawing until the last scene has moved |
+| **The scenes move into blocks before other editor work goes on.** Order (the agent's): the Rhône crossing, close and whole ([#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435)); the river mouth and the campaign map ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)); stills and films ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)); then the painted and the fresco drawing are deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). All done on 26 December | Stills and films need the old drawing until the last scene has moved |
 | **The graphics card draws the editor. Films keep the rule of 5 December, card off,** until a test film shows that the same second gives the same bytes on the card | The wide campaign map failed that test once on his PC |
 | **No Rust for now** | Measured 25 December: the campaign build's time is reading files, which threads in TypeScript cure ([editor-performance](design/editor-performance.md)) |
 ## 26 December 2026: the rules follow what happens
@@ -38,7 +38,7 @@ Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending 
 |---|---|
 | **There is one look, the block style, with one campaign map, one close ground, one siege and one set of pieces** ([style guide](style.md#the-block-style)). Which drawing counts where several existed is the agent's reading: always the latest one he accepted | Each thread had drawn its own |
 | **The numbers live in `data/block-style.json`, and every picture is drawn with the kit in `scratch/blocks/`** (how to do it: the agent's choice) | Copied colours and sizes are how the pictures drifted apart |
-| **Pages about looks that are out are deleted, not kept as records.** What the code still draws until the renderer exists has a page of its own, [painted-look](painted-look.md) | A record beside a rule gets read as a rule; git keeps the history |
+| **Pages about looks that are out are deleted, not kept as records.** The painted look's page went with its code on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) | A record beside a rule gets read as a rule; git keeps the history |
 
 ## 26 December 2026: the Rhône script is refined now, its scenes wait for the blocks
 
@@ -48,7 +48,7 @@ Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending 
 
 ## 26 December 2026: the campaign map in blocks
 
-Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). Decided, not built ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
+Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). What is built: [block-drawing](block-drawing.md#the-campaign-map) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
 
 | Decision | Why |
 |---|---|
@@ -196,7 +196,7 @@ Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannib
 
 | Decision | Why |
 |---|---|
-| **The ground is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Changed 9 Dec on film cut 1 ([#270](https://github.com/ChrisKre/hannibal-studio/issues/270)): the same land at every width up to 100 km pictures, hatching and patches keeping their size on screen ([style](painted-look.md#hatched-land)) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
+| **The ground is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Changed 9 Dec on film cut 1 ([#270](https://github.com/ChrisKre/hannibal-studio/issues/270)): the same land at every width up to 100 km pictures, hatching and patches keeping their size on screen (style) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
 
 ## 8 December 2026: a showrunner for the series, as a weekly routine
 

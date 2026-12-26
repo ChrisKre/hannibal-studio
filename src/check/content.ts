@@ -12,7 +12,6 @@ import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
-import { empireProblems, THEMES } from "../web/theme.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
@@ -538,12 +537,18 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     ...castProblems(b, (f) => factIds.has(f)).map((x) => ({ ...x, where: `briefs/${id}` })),
   ]);
   // A scene's realms (#213): realm files, the areas that grow and the events that drive them, what a spotlight lifts.
-  if (!wanted || wanted.some((w) => /^(content\/(scenes|events)|data\/map\/realms)\//.test(w))) {
+  if (!wanted || wanted.some((w) => /^(content\/(scenes|events)\/|data\/(map\/realms\/|block-style\.json))/.test(w))) {
     const realmFile = (c: string) => {
       const f = join(p.root, "data", "map", "realms", `${c}.json`);
       return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : null;
     };
     const events = new Set(p.ids("events"));
+    // One empire, one colour (the owner's rule, 8 Dec 2026): a realm's ground and border take its side's colour from the block style.
+    const sides = JSON.parse(readFileSync(new URL("../../data/block-style.json", import.meta.url), "utf8")).sides as Record<string, unknown>;
+    const dir = join(p.root, "data", "map", "realms");
+    for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")) : [])
+      for (const [realm, side] of Object.entries((realmFile(f.slice(0, -5)).sides ?? {}) as Record<string, string>))
+        if (!(side in sides)) out.push({ level: "error", where: `data/map/realms/${f}`, text: `${realm}: no side "${side}" in data/block-style.json` });
     each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
   }
   // Hand edits keep their evidence (#254): a locked thing says what backs it.
@@ -614,10 +619,6 @@ export function checkProject(root: string, only?: string[]): Issue[] {
         out.push({ level: "warning", where: `scenes/${id}`, text: `ground not checked: ${(e as Error).message}` });
       }
     }
-  }
-  // One empire, one colour: counters, columns and realm plates of an empire share its colour (the owner's rule, 8 Dec 2026).
-  if (!wanted || wanted.some((w) => /^src\/web\/theme\.ts$/.test(w))) {
-    for (const [id, t] of Object.entries(THEMES)) out.push(...empireProblems(t).map((text) => ({ level: "error" as const, where: `theme ${id}`, text })));
   }
   // An episode's status depends on its script, review, scene, facts and the owner's checks, so any of them checks every episode.
   if (!wanted || wanted.some((w) => /^(content\/(episodes|scripts|scenes|reviews|facts|checks|verdicts|events)|library)\//.test(w))) out.push(...checkEpisodes(p));

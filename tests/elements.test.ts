@@ -12,12 +12,9 @@ import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene
 import { elementOf, ELEMENTS, SIDES } from "../src/scene/elements.ts";
 import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
 
-const DRAWN = ["counter", "heroCounter", "prop", "arrow", "fire", "flash", "smoke", "light", "label", "caption", "scroll", "realms", "camp", "volley"];
-
-test("Catalogue: ids are unique, every element names a known drawing, sides and params are well formed", () => {
+test("Catalogue: ids are unique, sides and params are well formed", () => {
   assert.equal(new Set(ELEMENTS.map((e) => e.id)).size, ELEMENTS.length);
   for (const e of ELEMENTS) {
-    assert.ok(DRAWN.includes(e.draw), `${e.id}: draw "${e.draw}"`);
     if (e.sides !== "any") for (const s of e.sides) assert.ok(SIDES.includes(s), `${e.id}: side ${s}`);
     assert.ok(e.verbs.length, `${e.id}: no verbs`);
     for (const p of e.params) if (p.range) assert.ok(p.range[0] <= p.range[1], `${e.id}.${p.name}`);

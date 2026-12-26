@@ -15,7 +15,7 @@ import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, typ
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
-import { FILM_LOOK, lookArgs, needsThree, scene, sceneSite } from "../scene/command.ts";
+import { lightArg, needsThree, scene, sceneSite } from "../scene/command.ts";
 import { preview } from "../scene/preview.ts";
 import { studioCommand } from "../studio/cli.ts";
 import { coverage, nextToRead, readQueue } from "../check/reading.ts";
@@ -381,9 +381,9 @@ function queue(args: string[]): number {
 
 async function previewWith(args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
-    if (look.look === "blocks") needsThree(sceneSite(ROOT, "none", ""));
-    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
+    const { light, rest } = lightArg(args);
+    needsThree(sceneSite(ROOT, ""));
+    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", light });
   } catch (e) {
     return fail((e as Error).message);
   }
@@ -634,5 +634,5 @@ const code =
   : cmd === "film" ? await (await import("../film/film.ts")).film(ROOT, rest)
   : cmd === "preview" ? await previewWith(rest)
   : cmd === "studio" ? await studioCommand(ROOT, rest)
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT|sound:ID [NOTE], sounds [--json]|record ID…|fetch [ID…]|freesound ID PAGE, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--look painted [--light day|evening|golden]], preview [SCENE] [--look painted], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, package EPISODE OUT [--no-thumbnails], storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT|sound:ID [NOTE], sounds [--json]|record ID…|fetch [ID…]|freesound ID PAGE, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--light day|evening|golden], preview [SCENE], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, package EPISODE OUT [--no-thumbnails], storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
 process.exit(code);

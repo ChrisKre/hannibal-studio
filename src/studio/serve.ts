@@ -1,5 +1,5 @@
 /**
- * `npm run studio [-- --no-open] [--look painted|fresco | --light day|evening|golden]`
+ * `npm run studio [-- --no-open] [--light day|evening|golden]`
  *                       the editor on a free port: the scenes in content/scenes/, and each one with play, a time slider,
  *                       its beats, pan and zoom, and stills drawn by headless Chrome exactly as `npm run scene -- stills`
  *
@@ -23,7 +23,6 @@
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
  *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
- *   GET|POST /painted…            the painted map saved on disk, for the editor alone (#371, src/studio/painted.ts)
  *   GET  /sound/plan|stem?scene=   the scene's sound: plan, and a stem per track as WAV (#334, src/sound/serve.ts)
  */
 import { spawn } from "node:child_process";
@@ -32,7 +31,8 @@ import { createServer, type Server, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 import { body, serveSite } from "../map/stills.ts";
-import { COUNTERS, FILM_LOOK, LIGHTS, needsThree, loadScene, type LookArgs, lookArgs, lookQuery, sceneSite, sceneStills } from "../scene/command.ts";
+import { notInBlocks } from "../scene/blocks.ts";
+import { lightArg, lightQuery, LIGHTS, loadScene, needsThree, sceneSite, sceneStills } from "../scene/command.ts";
 import { ELEMENTS } from "../scene/elements.ts";
 import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
@@ -43,7 +43,6 @@ import { type Entry, NotYours, Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
-import { paintedRoute } from "./painted.ts";
 
 /** One line of the scene list: what the scene is, and whether it can be shown now (and if not, why). */
 export interface SceneEntry {
@@ -69,20 +68,13 @@ export function sceneList(root: string): SceneEntry[] {
       try {
         file = JSON.parse(readFileSync(join(dir, f), "utf8")) as SceneFile;
         const s = loadScene(root, id);
-        const built = existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"));
-        return { id, title: s.file.title, stage: s.file.stage, script: s.file.script, seconds: s.seconds, beats: s.beats.length, problem: built ? null : `stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}` };
+        const stage = join(root, "data", "cache", "map", s.file.stage, "stage.json");
+        const problem = existsSync(stage) ? notInBlocks(s.file, (JSON.parse(readFileSync(stage, "utf8")) as { box: { cell: number } }).box.cell) : `stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`;
+        return { id, title: s.file.title, stage: s.file.stage, script: s.file.script, seconds: s.seconds, beats: s.beats.length, problem };
       } catch (e) {
         return { id, title: file.title ?? id, stage: file.stage ?? "?", script: file.script ?? "?", seconds: null, beats: null, problem: (e as Error).message };
       }
     });
-}
-
-/** The look a still is asked for in: what the page shows. Anything the page does not know is fresco. */
-function stillLook(q: URLSearchParams): LookArgs {
-  const [light, counters] = [q.get("light"), q.get("counters")];
-  if (q.get("look") === "blocks") return { look: "blocks", ...(light && LIGHTS.includes(light) ? { light } : {}) };
-  if (q.get("look") !== "painted") return {};
-  return { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}), ...(counters && COUNTERS.includes(counters) ? { counters } : {}) };
 }
 
 /** One batch as the page names it: who made it, its note, how many operations, and the first thing it changed. */
@@ -179,7 +171,8 @@ export function candidates(root: string, id: string, target: string): Candidate[
 }
 
 export interface StudioServerOptions {
-  look?: LookArgs;
+  /** One rung of the light ladder all through. */
+  light?: string;
   /** Holds src/ (tests serve invented content with the real code). */
   code?: string;
   /** The journal's folder; `.studio/session` in the root unless said (tests). */
@@ -190,7 +183,6 @@ export interface StudioServerOptions {
 
 /** Starts the editor's server on a free port of 127.0.0.1. */
 export async function startStudio(root: string, opts: StudioServerOptions = {}): Promise<{ server: Server; url: string; studio: Studio }> {
-  const look = opts.look ?? { look: FILM_LOOK };
   const studio = new Studio(root, opts.journal ? { dir: opts.journal } : {});
   const checksOf = (scenes: string[]) => Object.fromEntries(scenes.map((id) => [id, sceneChecks(root, id)]));
   const send = (res: ServerResponse, status: number, value: unknown) => {
@@ -198,8 +190,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
     res.setHeader("Content-Type", "application/json");
     res.end(JSON.stringify(value));
   };
-  const site = sceneSite(root, "none", "/web/studio.ts", opts.code ?? root);
-  delete site.dirs.map;
+  const site = sceneSite(root, "/web/studio.ts", opts.code ?? root);
   // The editor's pure modules (inspect.ts …) run in the page too.
   site.dirs.studio = join(opts.code ?? root, "src", "studio");
   const server = createServer(async (req, res) => {
@@ -211,7 +202,8 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         const t = Number(url.searchParams.get("t"));
         if (!/^[\w-]+$/.test(name) || !existsSync(join(root, "content", "scenes", `${name}.json`))) throw new Error(`no scene "${name}"`);
         if (!Number.isFinite(t)) throw new Error("no second given");
-        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, stillLook(url.searchParams));
+        const light = url.searchParams.get("light");
+        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;
@@ -268,7 +260,6 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       // The scene's sound (#334): its plan and stems, rendered from the files as they are now.
       if (req.method === "GET" && soundRoute(root, url, res)) return;
-      if (await paintedRoute(root, opts.code ?? root, url, req, res)) return;
       if (req.method !== "GET") {
         res.statusCode = 405;
         res.end();
@@ -276,13 +267,13 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       if (url.pathname === "/scenes.json") {
         res.setHeader("Content-Type", "application/json");
-        res.end(JSON.stringify({ scenes: sceneList(root), look: lookQuery(look) }));
+        res.end(JSON.stringify({ scenes: sceneList(root) }));
         return;
       }
-      if (url.pathname === "/" && !url.search && look.look) {
-        // The page draws in the look the server was started in.
+      if (url.pathname === "/" && !url.search && opts.light) {
+        // The page draws in the light the server was started in.
         res.statusCode = 302;
-        res.setHeader("Location", `/?${lookQuery(look).slice(1)}`);
+        res.setHeader("Location", `/?${lightQuery(opts.light).slice(1)}`);
         res.end();
         return;
       }
@@ -303,11 +294,11 @@ function open(url: string): void {
 
 export async function serveStudio(root: string, args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    const { light, rest } = lightArg(args);
     const unknown = rest.filter((a) => a !== "--no-open");
-    if (unknown.length) throw new Error(`studio takes --no-open and the look options, not ${unknown.join(" ")}`);
-    if (look.look === "blocks") needsThree(sceneSite(root, "none", ""));
-    const { url, studio } = await startStudio(root, { look });
+    if (unknown.length) throw new Error(`studio takes --no-open and --light, not ${unknown.join(" ")}`);
+    needsThree(sceneSite(root, ""));
+    const { url, studio } = await startStudio(root, light ? { light } : {});
     const scenes = sceneList(root);
     console.log(`Studio at ${url}\n${scenes.length} scenes, ${scenes.filter((s) => !s.problem).length} ready to open. Stop with Ctrl+C.`);
     const session = sessionState(studio);

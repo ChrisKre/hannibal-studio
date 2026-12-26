@@ -1,11 +1,11 @@
 /**
- * The painted rivers: which water cells count as the river's banks, and the smoothed lines. Invented data only.
+ * The rivers: which water cells count as the river's banks, and the smoothed lines. Invented data only.
  */
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Rivers, Stage } from "../src/web/ground.ts";
 import { riverCells, smoothLines } from "../src/web/ground-shapes.ts";
-import { banksIn } from "../src/web/painted.ts";
+import { banksIn } from "../src/scene/ground-check.ts";
 
 /** A stage of 40 by 30 cells of 20 m; `water` marks river cells in the relief's flag byte. */
 function stageWith(water: (x: number, y: number) => boolean): { stage: Stage; relief: Uint8Array } {

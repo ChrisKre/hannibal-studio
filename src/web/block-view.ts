@@ -1,7 +1,7 @@
 /**
  * A scene's picture in the block style (#435): the ground and what stands on it from WebGL (blocks.ts), and over it, flat,
  * what is ink and not a thing: wakes, rings on the water, lead lines, fires, strikes, smoke, arrows, highlights, words.
- * Stills, the editor and later the film call it the same way, through drawFrame (frame.ts).
+ * Stills, the pages and the film call it the same way, through drawFrame (frame.ts).
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
@@ -17,7 +17,7 @@ import { credit } from "./ground.ts";
 type Ctx = CanvasRenderingContext2D;
 
 /** Captions and names (docs/style.md: a dark plate with a bronze line and light text; names cream with a soft shadow). */
-const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)", credit: "rgba(230, 214, 172, 0.55)" };
+const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)" };
 
 async function letters(): Promise<void> {
   for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"]] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
@@ -56,6 +56,8 @@ export class BlockView {
   /** One layout unit up the picture is this many times the ground metres of one unit across: the camera looks down slanted. */
   readonly lean = 1 / Math.sin(TILT);
   readonly card: boolean;
+  /** The campaign map, whose cities carry their names. */
+  readonly map: boolean;
   readonly drawer: string;
   /** Whether the campaign map writes its cities' names: not behind a card's large letters. */
   named = true;
@@ -73,6 +75,7 @@ export class BlockView {
     this.r = r;
     this.g = g;
     this.card = r.card;
+    this.map = !!g.map;
     this.drawer = r.drawer;
   }
 
@@ -150,7 +153,7 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
-    credit(ctx, u, undefined, INK.credit);
+    credit(ctx, u);
   }
 
   /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/design/campaign-map-blocks.md). */
@@ -305,7 +308,7 @@ export class BlockView {
     }
   }
 
-  /** Effects and words, the same moments every look shows. */
+  /** Effects and words. */
   private over(ctx: Ctx, m: Moment, u: number): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
     for (const f of m.flashes) drawStrike(ctx, ...this.px([f.x, f.y]), f.age, u);

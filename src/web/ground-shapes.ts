@@ -1,6 +1,6 @@
 /**
- * What a drawing works out about a stage's ground from its built files, whatever its look: smooth noise, the river's
- * cells, its lines smoothed, where invented woods stand. Pure; no canvas. The painted look and the block style share it.
+ * What the drawing works out about a stage's ground from its built files: smooth noise, the river's
+ * cells, its lines smoothed, where invented woods stand. Pure; no canvas.
  */
 import type { Rivers, Stage } from "./ground.ts";
 

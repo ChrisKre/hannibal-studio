@@ -277,9 +277,9 @@ export interface Smoke extends Lockable {
   facts?: string[];
 }
 /**
- * The realms the map shows (#213, the Gilded look): from this change on, the realms of a year BC from the campaign's
+ * The realms the map shows (#213, docs/content.md): from this change on, the realms of a year BC from the campaign's
  * realm file (data/map/realms/CAMPAIGN.json); `year: null` takes them away. A change of year fades the new one in over
- * its seconds. The areas claim what their own facts say; the year claims nothing more. Painted look only.
+ * its seconds. The areas claim what their own facts say; the year claims nothing more.
  */
 export interface RealmKey extends Change {
   year: number | null;
@@ -346,7 +346,7 @@ export interface SceneFile extends Lockable {
   /** A scene without a route places everything by stage metres or named places. */
   route?: { id: string; keys: (Change & { to: number })[] };
   places?: Record<string, NamedPlace>;
-  /** Where the painted look paints its finer sheets when there is no route: a line of places to paint round. */
+  /** Not drawn since 26 Dec 2026 (it placed the painted look's finer sheets); older scene files still carry it. */
   near?: Pos[];
   time?: TimeKey[];
   camera: CameraKey[];

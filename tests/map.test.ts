@@ -5,7 +5,7 @@
  */
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,6 +16,7 @@ import { parseCsv, sitesFrom } from "../src/map/sites.ts";
 import { flow, localRelief, rivers, saddles, simplify } from "../src/map/hydrology.ts";
 import { forward, inverse, WGS84 } from "../src/map/projection.ts";
 import { chromePath, drawInChrome } from "../src/map/stills.ts";
+import { sceneSite } from "../src/scene/command.ts";
 import { mainStem, pointAt } from "../src/map/upriver.ts";
 import { readTiff } from "../src/map/tiff.ts";
 
@@ -466,57 +467,31 @@ test("Up the river: the largest river from its mouth, across a gap, past a tribu
   assert.equal(mainStem({ lines: [lower, upper] }, 500).at(-1)!.from, 10000);
 });
 
-test("Stills: a stage's own shot in the painted look, with a sea, gives the same bytes in two runs and differs from fresco", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const { cfg, m } = inventedStage();
+test("Stills: a stage's own shot, with a sea, gives the same bytes in two runs; its marks and names are drawn; the saddle has shots of its own", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const { cfg, m, start } = inventedStage();
   const water = new Uint8Array(m.water);
   const z = new Float32Array(m.z);
   for (let c = 0; c < z.length; c++) if (Math.floor(c / m.width) > 130) [z[c], water[c]] = [0, 1];
   const { saddle: _none, ...rest } = cfg;
-  const built = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } } }, { ...m, z, water });
+  const sea = { ...m, z, water };
+  const own = { ...rest, shots: { coast: { x: 0, y: 0, width: 6000 } } };
   const dir = temp();
-  const mapDir = join(dir, "map");
-  mkdirSync(mapDir);
-  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
-  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), "shots=coast&w=640&h=360&look=painted");
-  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), "shots=coast&w=640&h=360&look=painted");
-  const fresco = await drawInChrome(ROOT, mapDir, join(dir, "c"), "shots=coast&w=640&h=360");
+  const stage = (id: string, built: { outputs: Record<string, string | Uint8Array> }) => {
+    mkdirSync(join(dir, "data", "cache", "map", id), { recursive: true });
+    for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(dir, "data", "cache", "map", id, k), v);
+  };
+  stage("bare", buildFrom(own, sea));
+  stage("marked", buildFrom({ ...own, marks: [{ id: "ford", label: "gerechnet", lon: 7.05, lat: 45.0, grade: "reckoned", why: "invented for the test" }] }, sea));
+  stage("named", buildFrom(own, sea, undefined, sea, [{ id: "harbour", label: "Hafen", grade: "gazetteer", lon: 7.05, lat: 45.0 }]));
+  stage("ridge", buildFrom(cfg, m, start));
+  const site = sceneSite(dir, "/web/still.ts", ROOT);
+  const still = async (id: string, out: string, shots: string) => (await drawInChrome(site, join(dir, out), `stage=${id}&shots=${shots}&w=640&h=360`)).map((l) => l.split(" ") as [string, string]);
+  const [a, b, mark, name, pass, none] = await Promise.all([still("bare", "a", "coast"), still("bare", "b", "coast"), still("marked", "c", "coast"), still("named", "d", "coast"), still("ridge", "e", "stage,pass"), still("bare", "f", "pass").then(() => "", (e: Error) => e.message)]);
   assert.deepEqual(a, b);
-  assert.ok(a[0]!.startsWith("coast-painted.png ") && fresco[0]!.startsWith("coast.png "));
-  assert.notEqual(a[0]!.split(" ")[1], fresco[0]!.split(" ")[1]);
-  // A mark of the stage is drawn on its stills.
-  const marked = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } }, marks: [{ id: "ford", label: "gerechnet", lon: 7.05, lat: 45.0, grade: "reckoned", why: "invented for the test" }] }, { ...m, z, water });
-  const markDir = join(dir, "marked");
-  mkdirSync(markDir);
-  for (const [k, v] of Object.entries(marked.outputs)) writeFileSync(join(markDir, k), v);
-  const withMark = await drawInChrome(ROOT, markDir, join(dir, "e"), "shots=coast&w=640&h=360&look=painted");
-  assert.notEqual(withMark[0]!.split(" ")[1], a[0]!.split(" ")[1]);
-  // A name of the stage is drawn too, in both looks.
-  const named = buildFrom({ ...rest, shots: { coast: { x: 0, y: 0, width: 8000 } } }, { ...m, z, water }, undefined, { ...m, z, water }, [{ id: "harbour", label: "Hafen", grade: "gazetteer", lon: 7.05, lat: 45.0 }]);
-  const nameDir = join(dir, "named");
-  mkdirSync(nameDir);
-  for (const [k, v] of Object.entries(named.outputs)) writeFileSync(join(nameDir, k), v);
-  const withName = await drawInChrome(ROOT, nameDir, join(dir, "f"), "shots=coast&w=640&h=360&look=painted");
-  const withNameFresco = await drawInChrome(ROOT, nameDir, join(dir, "g"), "shots=coast&w=640&h=360");
-  assert.notEqual(withName[0]!.split(" ")[1], a[0]!.split(" ")[1]);
-  assert.notEqual(withNameFresco[0]!.split(" ")[1], fresco[0]!.split(" ")[1]);
-  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "shots=pass&w=64&h=36"), /no shot "pass": coast/);
-});
-
-test("Stills: two renders in headless Chrome (GPU off) give the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const { cfg, m, start } = inventedStage();
-  const built = buildFrom(cfg, m, start);
-  const dir = temp();
-  const mapDir = join(dir, "map");
-  mkdirSync(mapDir);
-  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
-  const shots = "shots=overview,pass&w=640&h=360";
-  await drawInChrome(ROOT, mapDir, join(dir, "a"), shots);
-  await drawInChrome(ROOT, mapDir, join(dir, "b"), shots);
-  for (const shot of ["overview", "pass"]) {
-    const [x, y] = [readFileSync(join(dir, "a", `${shot}.png`)), readFileSync(join(dir, "b", `${shot}.png`))];
-    assert.ok(x.length > 1000);
-    assert.ok(x.equals(y), `${shot} differs between two renders`);
-  }
+  assert.equal(a[0]![0], "coast-blocks.png");
+  assert.equal(new Set([a, mark, name].map((x) => x[0]![1])).size, 3, "a mark and a name are drawn");
+  assert.deepEqual(pass.map((x) => x[0]), ["stage-blocks.png", "pass-blocks.png"]);
+  assert.match(none, /no shot "pass": coast/);
 });
 
 function hasChrome(): boolean {

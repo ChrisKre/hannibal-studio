@@ -1,6 +1,6 @@
 /**
  * Ships on water, troops on land (8 Dec 2026): the ground check follows every mark through the scene against the
- * stage's water as the painted look draws it. An invented stage in a temporary folder: land in the west, sea in the
+ * stage's water as the check reckons it. An invented stage in a temporary folder: land in the west, sea in the
  * east, a river line across the land.
  */
 import assert from "node:assert/strict";
@@ -39,7 +39,7 @@ function toyStage(): string {
   return root;
 }
 
-test("Ground: water is the sea and the river as drawn at that camera", () => {
+test("Ground: water is the sea and the river as wide as it is at that camera", () => {
   const root = toyStage();
   try {
     const g = drawnGround(root, "toy");
@@ -47,7 +47,7 @@ test("Ground: water is the sea and the river as drawn at that camera", () => {
     assert.equal(waterAt(g, 2000, 1000, 10), false, "dry land");
     assert.equal(waterAt(g, 2000, 2500, 10), true, "on the river line");
     assert.equal(waterAt(g, 2000, 2500 + 2000, 10), false, "two km off the line");
-    // The line is drawn wider in metres the wider the view: 300 m off it is water at 100 m a unit, not at 10 m.
+    // The line is wider in metres the wider the view: 300 m off it is water at 100 m a unit, not at 10 m.
     assert.equal(waterAt(g, 2000, 2800, 100), true);
     assert.equal(waterAt(g, 2000, 2800, 10), false);
   } finally {

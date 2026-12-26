@@ -8,11 +8,10 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { checkProject, type Issue } from "../check/content.ts";
-import { FILM_LOOK, loadScene, sceneStills } from "../scene/command.ts";
+import { loadScene, sceneStills } from "../scene/command.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
-import { empireProblems, THEMES } from "../web/theme.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
 import { describe, getAt, type Op, pathOf, Refused, type Who } from "./ops.ts";
 
@@ -156,7 +155,6 @@ export function readiness(root: string, scene: string): Readiness {
   const [quick] = quickProblems(root, [scene]);
   for (const e of quick!.errors) if (!out.blockers.includes(`check: ${e}`)) out.blockers.push(e);
   if (!existsSync(join(root, "data", "cache", "map", file.stage, "stage.json"))) out.blockers.push(`ground not checked: stage ${file.stage} is not built here (npm run map -- build ${file.stage})`);
-  for (const [id, t] of Object.entries(THEMES)) out.blockers.push(...empireProblems(t).map((x) => `colour (theme ${id}): ${x}`));
   const briefFile = join(root, "content", "briefs", `${file.script}.json`);
   if (!existsSync(briefFile)) out.notes.push(`no brief content/briefs/${file.script}.json: the scene was not made from an approved storyboard`);
   else {
@@ -203,7 +201,7 @@ export function historyLines(entries: Entry[]): string[] {
 /** Stills of a scene at seconds, into renders/studio/SCENE/. */
 export async function stills(root: string, scene: string, times: number[], size = { w: 1280, h: 720 }): Promise<string[]> {
   const out = join(root, "renders", "studio", scene);
-  const lines = await sceneStills(root, scene, times, size, out, { look: FILM_LOOK });
+  const lines = await sceneStills(root, scene, times, size, out);
   return lines.map((l) => `renders/studio/${scene}/${l}`);
 }
 
@@ -218,7 +216,7 @@ export async function clip(root: string, scene: string, from: number, to: number
   const dir = join(root, "renders", "studio", "clips", `${scene}-${from}-${to}`);
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
-  const lines = await sceneStills(root, scene, times, size, dir, { look: FILM_LOOK });
+  const lines = await sceneStills(root, scene, times, size, dir);
   const names = lines.map((l) => l.split(" ")[0]!);
   const frames = names.map((n) => join(dir, n));
   try {

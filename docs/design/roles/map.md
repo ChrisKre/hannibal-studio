@@ -26,7 +26,7 @@ If a need is unclear, ask on the issue. If it needs a look style.md does not hav
 - **Every dataset has provenance**: source, licence (US and EU), download, hash, in `data/provenance.json`. No data without a licence that allows monetised videos.
 - **An ancient place is a claim** ([decisions](../../decisions.md)): its position on today's map comes from a gazetteer with provenance and a certainty (`certain`, `likely`, `guessed`, `disputed`). Draw only certain places firmly; say how the others are drawn.
 - **Invented ground is marked.** Woods, town fillings and anything no data gives are invented, and the stage says so (see [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) and [#144](https://github.com/ChrisKre/hannibal-studio/issues/144) until they are settled).
-- **Every element is its own layer**, in the decided order (ground, rivers, path, woods, snow, light, paper, troops, standards, words), so the scene can fade, move or time it. That order is the painted look's; in the [block style](../../style.md#the-block-style) (decided, not built) ground, trees and troops share one depth.
+- **Every element is its own layer**, in the decided order (ground, rivers, path, woods, snow, light, paper, troops, standards, words), so the scene can fade, move or time it. In the [block style](../../style.md#the-block-style) ground, trees and troops share one depth; the order holds for what lies flat on top.
 - **The same input gives the same map**: no randomness without a recorded seed, layout at 720 units on the short side, the rendering rules of AGENTS.md.
 - Routes are least-cost reconstructions with their parameters recorded ([routes](../../routes.md)); keep the numbers of `travel.rs`.
 
@@ -34,7 +34,7 @@ If a need is unclear, ask on the issue. If it needs a look style.md does not hav
 
 1. `npm run map -- fetch | build | route | stills` for the stage; stills at the extents the brief names, in each light rung it uses.
 2. `npm run check` and `npm test`; tests on held-out data, in temporary folders.
-3. Pull request with the template: the issue it closes, what is measured and what is invented, the stills, and what the scene designer can now place there. A change to the look code (`style.ts`, `moods.ts`) is big and waits for the owner.
+3. Pull request with the template: the issue it closes, what is measured and what is invented, the stills, and what the scene designer can now place there. A change to the look code (`src/web/blocks.ts`, `data/block-style.json`) is big and waits for the owner.
 4. Tell the scene designer's issue or the brief's needs list that the ground is there.
 
 ## Never

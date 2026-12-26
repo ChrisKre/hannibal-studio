@@ -2,15 +2,27 @@
  * `npm run map -- fetch [--record] [--offline]`   inputs from data/provenance.json into data/cache/dem
  * `npm run map -- build [STAGE]`                   relief, rivers and saddle into data/cache/map/STAGE, record in data/map
  * `npm run map -- stills [STAGE [SHOT…]]`          the owner's stills, drawn by headless Chrome, into renders/map
- *      `--look painted [--light R]`                 in the painted look (docs/style.md) instead of fresco
- *      `--realms YEAR`                              with the realms of that year BC (data/map/realms/hannibal.json over data/map/borders.json), painted only
+ *      `--light day|evening|golden`                 in that light instead of evening
+ *      `--realms YEAR`                              the campaign map with the realms of that year BC (data/map/realms/hannibal.json over data/map/borders.json)
  */
-import { lookArgs } from "../scene/command.ts";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { lightArg, lightQuery, needsThree, sceneSite } from "../scene/command.ts";
 import { fetchInputs } from "./provenance.ts";
+import { drawInChrome } from "./stills.ts";
+
+/** The shots of a stage into renders/map/STAGE (outside git), drawn as the film draws the stage, with the owner's notes over them. */
+async function stills(root: string, stage: string, o: { only: string[]; light?: string; realms?: string }): Promise<string[]> {
+  if (!existsSync(join(root, "data", "cache", "map", stage, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
+  const site = sceneSite(root, "/web/still.ts");
+  needsThree(site);
+  const query = `stage=${stage}${o.only.length ? `&shots=${o.only.join(",")}` : ""}${lightQuery(o.light)}${o.realms ? `&realms=${o.realms}` : ""}`;
+  return (await drawInChrome(site, join(root, "renders", "map", stage), query)).map((w) => `renders/map/${stage}/${w}`);
+}
 
 export async function map(root: string, args: string[]): Promise<number> {
   const [sub, ...all] = args;
-  // --realms YEAR: the realms of a year BC on painted stills.
+  // --realms YEAR: the realms of a year BC on the campaign map's stills.
   const at = all.indexOf("--realms");
   const realms = at >= 0 ? all[at + 1] : undefined;
   if (at >= 0 && !/^\d+$/.test(realms ?? "")) {
@@ -18,11 +30,11 @@ export async function map(root: string, args: string[]): Promise<number> {
     return 1;
   }
   const more = at >= 0 ? [...all.slice(0, at), ...all.slice(at + 2)] : all;
-  // --look and --light take a value (also when npm kept the option for itself); every other --word is a flag.
-  let valued: { look?: string; light?: string } = {};
+  // --light takes a value (also when npm kept the option for itself); every other --word is a flag.
+  let light: string | undefined;
   let rest = more;
   try {
-    ({ look: valued, rest } = lookArgs(more));
+    ({ light, rest } = lightArg(more));
   } catch (e) {
     console.error((e as Error).message);
     return 1;
@@ -55,14 +67,13 @@ export async function map(root: string, args: string[]): Promise<number> {
       return 0;
     }
     if (sub === "stills") {
-      const { stills } = await import("./stills.ts");
-      for (const line of await stills(root, names[0] ?? "alps", { only: names.slice(1), look: valued.look, light: valued.light, realms })) console.log(line);
+      for (const line of await stills(root, names[0] ?? "alps", { only: names.slice(1), light, realms })) console.log(line);
       return 0;
     }
   } catch (e) {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--look painted [--light day|evening|golden] [--realms YEAR]]");
+  console.error("Usage: map fetch [--record] [--offline] | map build [STAGE] | map route [STAGE] | map upriver STAGE KM… | map sites | map stills [STAGE [SHOT…]] [--light day|evening|golden] [--realms YEAR]");
   return 1;
 }

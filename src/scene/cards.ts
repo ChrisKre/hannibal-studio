@@ -25,7 +25,7 @@ export interface Card {
   from: { look: Pair; width_km: number };
   to: { look: Pair; width_km: number };
   light: "day" | "evening" | "golden";
-  /** The realms of this year BC on the map (the Gilded look), or none. */
+  /** The realms of this year BC on the map or none. */
   realms: number | null;
   /** The words: a small line over the main one, the main one, a line under it. */
   over?: string;
@@ -147,8 +147,7 @@ export function cardScene(c: Card): { file: SceneFile; script: Script; seconds: 
     script: "card",
     stage: c.stage,
     timing: { words_per_minute: 130, pause: 0, tail: 0, how: "a card: one beat as long as the card" },
-    near: [c.from.look, c.to.look],
-    time: [{ at: "card", light: c.light, hour: "keine", assume: "A card shows no hour; the light is the theme's look for cards." }],
+    time: [{ at: "card", light: c.light, hour: "keine", assume: "A card shows no hour; the light is the look of the cards." }],
     camera: [
       { at: "card", seconds: 0, look: c.from.look, width_km: c.from.width_km },
       { at: "card", seconds: c.seconds, look: c.to.look, width_km: c.to.width_km, ease: "in-out" },

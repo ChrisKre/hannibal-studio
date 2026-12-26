@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)), drawn so far for the Rhône scenes and the campaign map, in the editor, stills and films ([block-drawing](block-drawing.md)). For everything else the code draws the painted campaign map (the film's look from 7 to 26 December), and this page describes it: a scene's stills draw it with `--look painted` ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. Its rules: [painted-look](painted-look.md); the open questions about effects: [effects](design/effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open); drawn in the Gilded look on the campaign stage, which has a theme of its own (`theme.stages.campaign`, picked with `themeFor`): [painted-look](painted-look.md#realms-on-the-campaign-map).
+The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). The river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md) (open). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open).
 
 ## Commands
 
@@ -13,7 +13,7 @@ The look the videos are designed in is the [block style](style.md#the-block-styl
 | `npm run map -- route [STAGE]` | The routes chosen in `data/map/STAGE.routes.json`, each a least-cost path over the stage's heights, into `data/map/STAGE.route.ID.json` (in git). About 4 s |
 | `npm run map -- upriver STAGE KM…` | The places that many kilometres up the stage's largest river, measured along the drawn line from where it reaches the sea: for reckoning a place a source gives only as a distance ([the crossing stage](#the-crossing-stage)) |
 | `npm run map -- sites` | Writes `data/sites/ID.json` for each place in `data/map/sites.json` from the recorded copy of the Pleiades gazetteer's place table ([place names](#place-names)) |
-| `npm run map -- stills [STAGE [SHOT…]] [--look painted [--light day\|evening\|golden]]` | Draws the shots in headless Chrome (GPU off) into `renders/map/STAGE`: the Alps stage's own four, or the ones a stage names in its `shots`. `--look painted` draws them in the [painted look](#the-painted-look) |
+| `npm run map -- stills [STAGE [SHOT…]] [--light day\|evening\|golden] [--realms YEAR]` | Draws the shots in headless Chrome (GPU off) in the block style into `renders/map/STAGE`: the Alps stage's own four, or the ones a stage names in its `shots`; `--realms 218` lays the realms of that year BC on them |
 
 ## The way through
 
@@ -22,7 +22,7 @@ The look the videos are designed in is the [block style](style.md#the-block-styl
 3. **Projection** (`src/map/projection.ts`): transverse Mercator on WGS 84, centred on the stage. Tested against the meridian arc integrated numerically, and for conformality.
 4. **Water** (`src/map/hydrology.ts`): heights resampled to a 40 m grid over the four tiles (6–8 E, 44–46 N), so each river has its whole catchment. Priority-flood fills depressions; each cell drains to its steepest lower neighbour (D8); upstream area is summed in the flood's order.
 5. **Relief** (`src/map/build.ts`): heights resampled to 20 m cells over the stage, light from the north-west by Horn's slopes, stored as the old relief tiles were: light, height, flags.
-6. **Painting** (`src/web/`): the fresco palette and plaster of `style.ts`, unchanged, in the browser. Rivers as lines that widen with the land above them.
+6. **Drawing** (`src/web/`): three.js draws the heights as a surface, with rivers, woods and troops, in the browser ([block-drawing](block-drawing.md)).
 
 Single-threaded, fixed order, no clock or randomness in any output. Two builds give the same hashes; two renders give the same PNG bytes (tested on invented data in `npm test`, and checked by hand on the real stage).
 
@@ -52,10 +52,10 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **Thinned tiles.** The stage reads 35 tiles (2–9 E, 43–48 N). Each 3 by 3 block of GLO-30 pixels becomes its mean height (`thin` in the stage file), about 90 m: enough for 80 m cells, and the tiles need not all be held at full detail. The water value of a block is that of its middle pixel.
 - **Water on the whole catchment.** Rivers are computed at 120 m over all 35 tiles, so the Rhône arrives with the Saône, Lake Geneva's outflow, the Isère and the Durance: 95,694 km² at the sea in this build. About 15 km of the Saône's head beyond 48 N is left out. Rivers are drawn from 400 km² of land above; on flat land only from 3,000 km².
 - **Today's ground, not 218 BC's.** The lower Rhône is embanked and dammed today and its delta has grown seaward since antiquity; the coast, the lagoons and the harbour moles near Fos are the water body mask's, as they are now. The drawn river is where water would run over today's surface. Nothing on this stage says where the river's arms, islands or banks lay in 218 BC. Lagoons that the mask calls lakes (the Étang de Vaccarès, the Étang de Thau) are painted as level ground like every lake; the Étang de Berre is sea in the mask.
-- **The sea** is new with this stage: the mask's sea cells, one flat colour in fresco, paler towards the shore in the painted look. No river is drawn across it.
+- **The sea** is new with this stage: the mask's sea cells, paler towards the shore. No river is drawn across it.
 - **No places.** No label is on this stage. Names are on the campaign stage so far ([place names](#place-names)).
 
-Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look painted]`.
+Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps]`.
 
 ## The crossing stage
 
@@ -78,7 +78,7 @@ Stills: `npm run map -- stills rhone [stage|lower-rhone|to-the-alps] [--look pai
 - **Water** is computed as on the Rhône stage, at 120 m over the 35 tiles of the catchment (the water's own `tiles` and `thin` in the stage file), so the Rhône and the Durance arrive whole; the ground is at full detail from four tiles. The river's line is therefore coarse beside the ground: within about a cell of where water would run, not the banks.
 - **Not built:** banks, islands, fords or the river's width in 218 BC (no data); a place for the camp or for the Volcae on the far bank (no fact places them closer than "the far bank").
 
-Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno] [--look painted]`.
+Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno]`.
 
 ## The campaign stage
 
@@ -89,10 +89,10 @@ Stills: `npm run map -- stills rhone-crossing [stage|crossing|hanno] [--look pai
 - **Projection.** Transverse Mercator like the other stages, so shapes are true; over 2,400 km it stretches towards the east and west edges. With a scale of 0.992 on the middle meridian (4 E) distances are 0.8 % short in the middle and about 1 % long at the edges. A distance measured on this stage is good to about 1 %.
 - **Rivers** are computed at 1 km on the stage itself and drawn from 8,000 km² of land above: the great rivers only. The line is where water would run over the thinned surface of today, good to a few kilometres on flat land, and no more the river of 218 BC than on the other stages. A river that rises outside the stage is drawn with only the land on the stage above it.
 - **Today's coast.** The sea is the water body mask's of today: harbours, moles, the grown deltas of the Rhône, the Ebro and the Po, and the silted bays (at Carthage and at the Tiber's mouth, for example) are as they are now. Lakes and lagoons are level ground, as everywhere.
-- **Woods are invented here too**, by the same rule as everywhere (below a height, off steep ground, by noise). At this scale they cover whole countries and read as a statement about the land, which they are not ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)). `--layer` and the fresco look draw the stage without them.
+- **Woods are invented here too**, by the same rule as everywhere (below a height, off steep ground, by noise). At this scale they cover whole countries and read as a statement about the land, which they are not ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)).
 - **Not on it:** borders, territories, roads, routes of the march, names of rivers, mountains, peoples or regions. Each needs data or facts the studio does not have yet.
 
-Stills: `npm run map -- stills campaign [stage|march|italy] [--look painted]`.
+Stills: `npm run map -- stills campaign [stage|march|italy]`.
 
 ## Place names
 
@@ -115,12 +115,12 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Rivers | Derived from today's heights; coarse on flat land; from a threshold of land above that the stage chooses | [Honest ground](#honest-ground), each stage file |
 | Realms: the colour of an area | A claim: the area's facts (who held it, from when to when). Ebusus has none yet | `facts` in `data/map/realms/hannibal.json` |
 | Realms: the shape of an area | **A reading**: no ancient writer draws a border. Areas are outlines of shared border lines (`data/map/borders.json`): rivers, ridges and lines of our own, each with its `why`; the sea closes them and today's coast cuts them | `why` of each line and area |
-| Realms: how sure an edge is | Chosen per stretch of border (`edge`): firm (solid gold) only where a fact names the line (the Ebro treaty); a reading is dashed and fades 8 km, a dispute dotted and fades 24 km | `edge` of each piece in `data/map/realms/hannibal.json` |
+| Realms: how sure an edge is | Chosen per stretch of border (`edge`): firm (a closed row of border blocks) only where a fact names the line (the Ebro treaty); a reading has gaps, a dispute wide gaps | `edge` of each piece in `data/map/realms/hannibal.json` |
 | Realms: borders along rivers | Snapped to **today's** drawn river of the stage, so border and river agree; where the stage draws no river (small or dammed stretches) the line runs straight between its guide points | `follows: "river"` in `data/map/borders.json` |
 | Realms: town lands (the Po colonies, Massalia) | **Invented** size: a round of 15 or 25 km stands for a town's land | `round` in `data/map/realms/hannibal.json` |
-| Realms: gold names (ROMA, KARTHAGO, HISPANIA PUNICA) | Chosen labels in Latin for a realm, not a quoted name; place and angle chosen | `names` in `data/map/realms/hannibal.json` |
-| Realm plates' shadow, gold rim, band; the campaign stage's dry south, crisp relief and dark coast line | Decoration of the Gilded look | [The painted look](#the-painted-look), `stages.campaign` and `realms` in `src/web/theme.ts` |
-| The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing. Water joined to a drawn river counts, so a canal joined to it may show | [The painted look](#the-painted-look), `src/web/painted.ts` |
+| Realms: names (ROMA, KARTHAGO, HISPANIA PUNICA) | Chosen labels in Latin for a realm, not a quoted name. The block style does not draw them; they stay in the file | `names` in `data/map/realms/hannibal.json` |
+| Realm borders of blocks, their number and height | Decoration of the block style | [block-drawing](block-drawing.md#the-campaign-map) |
+| The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing | [The crossing stage](#the-crossing-stage) |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |
 | Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
@@ -128,11 +128,10 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Names of places and their spots | The spot is the Pleiades gazetteer's (CC BY 3.0). That the name belongs there is Pleiades' word until a fact identifies the place: `gazetteer` against `certain` | [Place names](#place-names), the ring on the stills, each site file |
 | The campaign stage's sea where the dataset has no tile | Taken as sea at height 0, as the dataset's readme says | [The campaign stage](#the-campaign-stage), `sea` in the stage file |
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
-| The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [The painted look](#the-painted-look), [style guide](style.md) |
-| Woods | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | The `woods` layer, marked `invented` in the code |
-| Hatched land: patches, hatching, mottle, tufts, dirt tracks, the woods' floor (pictures up to 100 km) | **Invented** decoration, placed by noise on level ground below about 700 m, off water and woods. It says nothing about fields, crops or roads in 218 BC ([#236](https://github.com/ChrisKre/hannibal-studio/issues/236)) | The `land` layer, marked `invented` in the code; [style](painted-look.md#hatched-land) |
-| Rock strokes, paper grain, dark corners | Decoration | [The painted look](#the-painted-look) |
-| The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | [The painted look](#the-painted-look) |
+| The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](style.md), `data/block-style.json` |
+| Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [block-drawing](block-drawing.md#what-no-fact-backs) |
+| Ink edges, hatching in the shade, heights raised | Decoration; the heights are raised so that hills read ([style guide](style.md)) | [block-drawing](block-drawing.md#what-no-fact-backs) |
+| The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | `light` in `data/block-style.json` |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
 | Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard, are invented. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
@@ -191,33 +190,6 @@ What Research found for the campaign map in the block style ([#466](https://gith
 - **Fanum, Arausio, Dianium, Dertosa** are bends in the prototype's roads, not places to show.
 
 **The silver mine near New Carthage:** show it. `hoyos-new-carthage-silver` puts silver in the hills east of the city. The great numbers (40,000 workers) are for Roman times (`strabo-mines-of-new-carthage`), so never for Hannibal's. Its exact spot and look are invented.
-
-## The painted look
-
-What the code draws today. The [block style](style.md#the-block-style) replaces it once its renderer exists; the measured heights, water and routes below it stay the input. What the new ground needs: heights in 16 bits, finer cells close up and trees with a height of their own ([ground-data](design/ground-data.md), [block-renderer-trial](design/block-renderer-trial.md)).
-
-`npm run scene -- stills SCENE --look painted` and `npm run preview -- SCENE --look painted` draw a scene in the [painted look](painted-look.md); `--look fresco` draws the old look. In PowerShell the `--` before the scene's name is lost and npm keeps options such as `--look` for itself; the commands give them back, so the same line works there too. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
-
-| Layer, bottom to top | Drawn from | Measured or invented |
-|---|---|---|
-| `ground` | The stage's heights, lit by the rung's sun: colour by height, rock on steep ground, form light, thrown shadows, valley shadow, rock strokes down the fall line | Measured heights. The colours claim nothing about what grew there |
-| `land` | Pictures up to about 100 km: patches of differing tint, each hatched in its own direction, meadow mottle, tufts, dirt tracks, the woods' dark floor, and finer woods that replace the wide ones while it is in ([style](painted-look.md#hatched-land), [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). Each pixel is a function of the stage's heights and flags (`src/web/land.ts`, `landPixel`); painted in tiles of 512 pixels at 2 to 64 m a pixel by the picture's scale, on first use, and kept; the two nearest levels crossfaded. The same land at every width up to 100 km pictures: hatching and patches keep their size on screen; the fine woods give way to the wide ones between 25 and 40 km; the land fades out by 150 km (`theme.land`, [#270](https://github.com/ChrisKre/hannibal-studio/issues/270)) | **Invented**, marked in the code |
-| `rivers` | Close up (on stages of 30 m cells or finer, at 40 m a unit and closer): the river's surface from the water body mask, only where it joins a drawn river, sampled finer than the stage with round banks and a damp bank. Further out: the computed line, simplified to about half a water cell, rounded and stroked as one path per river (damp bank, shallow edge, deep middle, sheen). Between 70 and 40 m a unit the one fades into the other; small streams stay lines ([decisions](decisions.md), [#176](https://github.com/ChrisKre/hannibal-studio/issues/176)) | The banks are measured today (GLO-30's water body mask, 30 m); the line is derived from heights. Neither is the river of 218 BC |
-| `path` | The scene's route as far as the moment says: a stain in the ground and a light dashed line, under the woods | The route's own grade (one theory) |
-| `woods` | Crowns in clumps below about 1,950 m, off steep ground, placed by a noise of ground coordinates | **Invented.** No data says where forest stood in 218 BC ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)); the layer is marked `invented` in the code and can be left out |
-| `realms` | Who held the ground in a year BC, in the Gilded look ([rules](painted-look.md#realms-on-the-campaign-map), [#211](https://github.com/ChrisKre/hannibal-studio/issues/211), [#212](https://github.com/ChrisKre/hannibal-studio/issues/212)). Areas come from one realm file per campaign (`data/map/realms/CAMPAIGN.json`) built of shared border lines (`data/map/borders.json`); `src/map/realms.ts` places them in stage metres for the year, river lines snapped to the stage's drawn river. Each area is a plate in its side's colour (`theme.realms`) on the ground's own relief, with a darker band inside its edge, a soft shadow and a gold rim on the coast; an ally is hatched, with no plate. Its land borders are drawn in gold by how sure each stretch is: solid (firm), dashed (approximate), dotted (disputed); the colour fades into the land over 0, 8 or 24 km. Gold Cinzel names lie inside. Above the woods; the sheets are painted once per stage and year. Stills: `npm run map -- stills campaign --look painted --realms 218`; a page sets the year with `setRealms(painted, stage, {file, borders, rivers}, year)` | The colour rests on the area's facts; shapes, edges and names are readings and choices ([What no fact backs](#what-no-fact-backs)) |
-| `snow` | The scene's snow, with its fact, as in fresco | The scene's claim |
-| `light` | The rung's warm grade; night and the other moods of the scene | A picture's mood; night claims only that it was night |
-| `paper` | Grain and darker corners | Decoration |
-
-- **Each layer draws on its own**: `--layer woods` gives a still of that layer alone, so a later scene can fade, move or time it.
-- **The light ladder**: `--light day|evening|golden` picks a rung; without it the theme's own (evening). Night is the scene's night mood over any rung. Each rung repaints the ground under its sun, so one page shows one rung; light that moves with the script's hour is [#146](https://github.com/ChrisKre/hannibal-studio/issues/146). The sun stands in the west on every rung: thrown shadows are swept along the rows, and a morning sun comes with #146.
-- **A stage without a scene** (`npm run map -- stills STAGE --look painted`) draws ground, rivers, woods, light and paper; there is no path, no snow and no near sheet.
-- **Two sheets**: the whole stage at its cell size, and the route with 4 km around it at 6 m a pixel (never finer than about a third of a cell), fading in between 40 and 25 m a layout unit. Away from the route a close camera sees the coarse sheet.
-- **Same input, same picture**: all noise is a hash of ground coordinates; nothing reads a clock. A test draws the same second twice and in two runs of Chrome and compares the bytes.
-- **Troops and words** lie on top (`src/web/signs.ts`): the scene's marks as painted wood counters (one diagonal for the marching column, crossed diagonals for the others), the route label in Cinzel capitals, the day counter on the date scroll, captions on a sheet. `--counters wood-worn|wood-clean` picks the counter style; the theme's own is `wood-clean`. Embers, strike rings and arrows keep their fresco shapes in the theme's colours.
-- **The sign sheet**: `--signs` lays every sign over a still: both counter styles with the three signs and the hero state, the standards of rank 1 and 2, the scroll, a label, a caption. The hero state and the standards are drawn here only: a scene file cannot name them yet (Scene lane, [#70](https://github.com/ChrisKre/hannibal-studio/issues/70)). Rank 3, portraits and emblems are open ([#143](https://github.com/ChrisKre/hannibal-studio/issues/143)), so the portrait place is empty and the cloth carries no emblem.
-- **Typefaces** are the studio's own files with their licences: [src/web/fonts](../src/web/fonts/README.md).
 
 ## Routes
 

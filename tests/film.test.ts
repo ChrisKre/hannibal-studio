@@ -141,21 +141,21 @@ function inventedFilm(): string {
   return dir;
 }
 
-for (const look of ["blocks", "painted"]) test(`Film in ${look}: one worker and three give the same bytes; every frame is there, across chunk borders and the cut`, { skip: !hasTools && "Chrome or ffmpeg not found" }, async () => {
+test("Film: one worker and three give the same bytes; every frame is there, across chunk borders and the cut", { skip: !hasTools && "Chrome or ffmpeg not found" }, async () => {
   const dir = inventedFilm();
   const { shots, seconds } = scriptCut(dir, "s");
   assert.deepEqual(shots.map((s) => s.scene), ["wide", "near"]);
   assert.equal(seconds, 1.5);
   const chunks = chunksOf(shots, 30, 10);
   assert.ok(chunks.length >= 5);
-  const site = sceneSite(dir, "test", "/web/film.ts", ROOT);
-  const o = { w: 320, h: 180, fps: 30, chunk: 10, look: { look }, mark: "DRAFT", stall: 120000 };
+  const site = sceneSite(dir, "/web/film.ts", ROOT);
+  const o = { w: 320, h: 180, fps: 30, chunk: 10, mark: "DRAFT", stall: 120000 };
   const jobs = chunks.map((c) => ({ scene: c.scene, first: c.first, count: c.count, index: c.index }));
   const one = await renderJobs(dir, site, jobs, join(dir, "one.mp4"), { ...o, workers: 1 });
   const three = await renderJobs(dir, site, jobs, join(dir, "three.mp4"), { ...o, workers: 3 });
   assert.equal(one.sha256, three.sha256, "the number of workers changed the film");
   assert.equal(one.frames, 45);
-  assert.match(one.drawnBy, look === "blocks" ? /SwiftShader/ : /^$/, "a film is drawn without the graphics card");
+  assert.match(one.drawnBy, /SwiftShader/, "a film is drawn without the graphics card");
   const probe = execFileSync("ffprobe", ["-v", "error", "-count_frames", "-show_entries", "stream=nb_read_frames,width,height,r_frame_rate", "-of", "json", one.file], { encoding: "utf8" });
   const s = (JSON.parse(probe) as { streams: { nb_read_frames: string; width: number; height: number; r_frame_rate: string }[] }).streams[0]!;
   assert.deepEqual([Number(s.nb_read_frames), s.width, s.height, s.r_frame_rate], [45, 320, 180, "30/1"]);
