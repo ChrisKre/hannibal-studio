@@ -280,7 +280,7 @@ function soundsPage() {
 
 /** The painted look was replaced by the block style on 26 December 2026; its pictures stay until the new renderer draws them. */
 const OLD_LOOK = `<span class="badge old">old look</span>`;
-const oldLook = (x) => ["counter", "prop", "sign", "line", "effect"].includes(x.family) && !x.id.startsWith("realm.") ? OLD_LOOK : "";
+const oldLook = (x) => ["counter", "prop", "sign", "line", "effect"].includes(x.family) ? OLD_LOOK : "";
 /** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
 function elementsPage() {
   document.getElementById("where").textContent = "Visual elements";
