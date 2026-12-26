@@ -9,13 +9,13 @@ import { join, normalize } from "node:path";
 
 const root = join(import.meta.dirname, "..", "..");
 const three = process.env.THREE_DIR ?? join(root, "scratch/block-trial/node_modules/three");
-const bin = process.env.BLOCKS_DIR ?? "/mnt/project-files/blocks"; // heights, realms and the portrait: too large for git
+const bin = process.env.BLOCKS_DIR ?? "/mnt/project-files/blocks"; // heights and realms: too large for git
 const { chromium } = createRequire(import.meta.url)("playwright");
 const [page, ...jobs] = process.argv.slice(2);
 const HTML = `<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Cinzel;src:url(/src/web/fonts/Cinzel.ttf)}@font-face{font-family:Aleg;src:url(/src/web/fonts/AlegreyaSans-Medium.ttf)}</style>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
 <script type="module">await document.fonts.load("20px Cinzel");await document.fonts.load("20px Aleg");try{await import("/scratch/blocks/${page}.js");window.ok=1}catch(e){console.log("FAIL "+e.stack);window.ok=2}</script>`;
-const TYPES = { js: "text/javascript", json: "application/json", png: "image/png" };
+const TYPES = { js: "text/javascript", json: "application/json", png: "image/png", jpg: "image/jpeg" };
 const server = createServer((q, r) => {
   const p = normalize(decodeURIComponent(q.url.split("?")[0]));
   try {
