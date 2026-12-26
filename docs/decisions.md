@@ -9,6 +9,7 @@ What was settled and why, newest first, so that nobody has to argue it again. To
 | **When a person weighs what to do, each way out appears as a scene behind their face, and the chosen one then plays on the block map. No list of choices in the style of a video game** (owner's pick on a card, 26 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [how it works](design/adventure-scenes.md#thoughts-and-choices-without-a-menu)) | He was not convinced by the game menu. The face stays in view, and the scene leads back to the map where the battle happens |
 
 Not decided: the look of the characters (drawn by a picture tool since 26 December, "not bad as a start"), Hannibal's helmet, and whether the tablet stays for puzzles.
+
 ## 26 December 2026: the rules follow what happens
 
 Owner, 26 Dec, thread "Clean up the studio repo": "Yes, but routines stay off" on the card "Follow my recommendations on the report's open questions?". The questions, with what was weighed, are in [quality-and-consistency](design/quality-and-consistency.md#questions-for-the-owner) ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
