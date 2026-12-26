@@ -570,7 +570,7 @@ export async function main(): Promise<void> {
   /** A second the owner chose: the picture goes there, and the sound plays a snippet of it, or plays on from it (#334). */
   const seek = (s: number) => {
     setTime(s);
-    if (playing) sound.play(t);
+    if (playing) sound.play(t, () => t);
     else sound.scrub(t);
   };
   const setFree = (on: boolean) => {
@@ -795,16 +795,19 @@ export async function main(): Promise<void> {
   toFilm.addEventListener("click", () => setFree(false));
   let playing = false;
   let last = 0;
+  let frame = 0;
   const tick = (now: number) => {
     if (!playing) return;
     // The sound is the clock while it plays (#334); before its stems are in, the frame clock.
     setTime(sound.time() ?? t + (now - last) / 1000);
     last = now;
     if (t >= scene.seconds) stop();
-    else requestAnimationFrame(tick);
+    else frame = requestAnimationFrame(tick);
   };
   const stop = () => {
     playing = false;
+    // Without this, play, pause and play within one frame leaves two loops running (#428).
+    cancelAnimationFrame(frame);
     sound.stop();
     play.textContent = "▶ Abspielen";
   };
@@ -815,9 +818,9 @@ export async function main(): Promise<void> {
     if (t >= scene.seconds) setTime(0);
     playing = true;
     play.textContent = "❚❚ Pause";
-    sound.play(t);
+    sound.play(t, () => t);
     last = performance.now();
-    requestAnimationFrame(tick);
+    frame = requestAnimationFrame(tick);
   });
   addEventListener("keydown", (e) => {
     if ((e.target as HTMLElement).tagName === "INPUT" && (e.target as HTMLInputElement).type !== "range") return;
@@ -829,8 +832,9 @@ export async function main(): Promise<void> {
       redo.click();
     } else if (e.key === " ") {
       e.preventDefault();
-      play.dispatchEvent(new MouseEvent("click", { shiftKey: e.shiftKey }));
-    } else if (e.key.toLowerCase() === "c" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      // A held key repeats: only the first press counts.
+      if (!e.repeat) play.dispatchEvent(new MouseEvent("click", { shiftKey: e.shiftKey }));
+    } else if (e.key.toLowerCase() === "c" && !e.ctrlKey && !e.metaKey && !e.altKey && (e.target as HTMLElement).tagName !== "SELECT") {
       setFree(!view);
     } else if (e.key === "ArrowRight") seek(t + (e.shiftKey ? 1 : 0.1));
     else if (e.key === "ArrowLeft") seek(t - (e.shiftKey ? 1 : 0.1));

@@ -14,6 +14,7 @@ import { buildFrom, type StageConfig } from "../src/map/build.ts";
 import { CHROME_FLAGS, chromePath } from "../src/map/stills.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import type { RouteFile, SceneFile, Script } from "../src/scene/model.ts";
+import { checksInThread } from "../src/studio/checks.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -732,4 +733,21 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
   } finally {
     p.close();
   }
+});
+
+test("Checks: they run in a thread of their own, so the server goes on; an edit during a run gets a run after it (#429)", async () => {
+  const dir = inventedProject();
+  const { server, url, studio } = await startStudio(dir);
+  servers.push(server);
+  // The server's thread is free while the checks run: its own next turn comes before their answer.
+  let free = false;
+  setImmediate(() => (free = true));
+  const first = checksInThread(dir, "s").then(() => assert.ok(free));
+  studio.apply([{ op: "move", scene: "s", target: "groups/g", by: [100, 0] }, { op: "lock", scene: "s", target: "groups/g" }], "owner");
+  const [second, third] = [checksInThread(dir, "s"), checksInThread(dir, "s")];
+  assert.equal(second, third, "all who ask during a run share the one after it");
+  await first;
+  assert.match((await second).errors.join("\n"), /groups\/g: changed by hand/);
+  const page = (await (await fetch(`${url}checks?scene=s`)).json()) as { checks: Record<string, unknown> };
+  assert.deepEqual(page.checks.s, await second);
 });

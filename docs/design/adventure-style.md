@@ -93,7 +93,7 @@ Version 1, 25 December, showed the same passage in the bright cartoon style with
 Numbers continue the list in [#441](https://github.com/ChrisKre/hannibal-studio/issues/441).
 
 39. **Which option?** Answered 25 December: option 3, but not in the cartoon look.
-40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December. His later wish for a serious, dark look speaks for less humour; he has not said whether the narrator changes too.
+40. **How funny may it be?** Recommended: a dry narrator, serious when people die. This would change the voice decided on 9 December. The serious, dark look is about the pictures only, not the script (owner, 26 Dec), so the voice of 9 December stays until he says otherwise.
 41. **May figures speak invented lines if they are marked as a joke?** Recommended: no.
 42. **Is the source shown in the picture at such moments?** Recommended: yes.
 43. **Portraits: drawn by code, or by a person?** Recommended: code for the test, then decide.

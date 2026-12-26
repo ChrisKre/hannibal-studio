@@ -20,8 +20,11 @@ interface Plan {
 export interface SoundPlayer {
   /** The controls: mute per track, the music take, and what is still a placeholder. */
   bar: HTMLElement;
-  /** Plays from second `t` until stopped or the end. */
-  play(t: number): void;
+  /**
+   * Plays from second `t` until stopped or the end. While the stems are still loading the picture runs ahead on its own
+   * clock; the sound then joins at the second `at` gives, where the picture is by then (#428).
+   */
+  play(t: number, at?: () => number): void;
   stop(): void;
   /** A short snippet at second `t`, for dragging the slider; ignored while playing. */
   scrub(t: number): void;
@@ -48,6 +51,8 @@ export function soundPlayer(scene: string, say: (text: string) => void = () => {
   let lastScrub = 0;
   /** Counts play and stop, so a play that waited for the stems does not start after a stop. */
   let asked = 0;
+  /** Where the picture is, while something should be heard; null when stopped. */
+  let picture: (() => number) | null = null;
   let plan: Plan | null = null;
 
   const bar = el("span", { class: "sound", style: "display:flex;gap:4px;align-items:center;font:12px system-ui,sans-serif" });
@@ -102,10 +107,12 @@ export function soundPlayer(scene: string, say: (text: string) => void = () => {
     if (!same) await Promise.all(tracks.map(stem));
     say("");
   };
-  const ready = load().catch((e: Error) => {
-    note.textContent = "Ton nicht verfügbar";
-    say(`Ton: ${e.message}`);
-  });
+  const loaded = (tracks?: Track[]) =>
+    load(tracks).catch((e: Error) => {
+      note.textContent = "Ton nicht verfügbar";
+      say(`Ton: ${e.message}`);
+    });
+  let ready = loaded();
 
   const stopNow = () => {
     for (const s of playing?.sources ?? []) {
@@ -145,34 +152,41 @@ export function soundPlayer(scene: string, say: (text: string) => void = () => {
     return { sources, from: t, at };
   };
 
+  /** Once the stems are in, joins the picture where it is by then; not if play or stop was pressed meanwhile. */
+  const join = () => {
+    const mine = asked;
+    void ready.then(() => {
+      if (mine !== asked || !picture) return;
+      // Read before the old sources stop: until then they are the picture's clock.
+      const t = picture();
+      stopNow();
+      playing = start(t);
+    });
+  };
+
   select.addEventListener("change", () => {
     take = select.value;
-    const at = playing && ctx ? playing.from + ctx.currentTime - playing.at : null;
-    // Only the music changes with the take; voice and sound stay as they are.
-    void load(["music"]).then(() => {
-      if (at !== null) {
-        stopNow();
-        playing = start(at);
-      }
-    });
+    // Only the music changes with the take; voice and sound stay as they are, and are heard until it is in.
+    ready = loaded(["music"]);
+    join();
   });
 
   return {
     bar,
-    play(t) {
+    play(t, at = () => t) {
       stopNow();
-      const mine = ++asked;
-      void ready.then(() => {
-        if (mine === asked) playing = start(t);
-      });
+      asked++;
+      picture = at;
+      join();
     },
     stop() {
       asked++;
+      picture = null;
       stopNow();
     },
     scrub(t) {
       const now = performance.now();
-      if (playing || now - lastScrub < SCRUB_EVERY || !buffers.voice) return;
+      if (picture || now - lastScrub < SCRUB_EVERY || !buffers.voice) return;
       lastScrub = now;
       const s = start(t, SNIPPET);
       setTimeout(() => s.sources.forEach((x) => x.disconnect()), (SNIPPET + 0.1) * 1000);
@@ -182,10 +196,10 @@ export function soundPlayer(scene: string, say: (text: string) => void = () => {
       return Math.max(playing.from, playing.from + ctx.currentTime - playing.at);
     },
     async reload() {
-      const was = this.time();
       stopNow();
-      await load();
-      if (was !== null) playing = start(was);
+      ready = loaded();
+      join();
+      await ready;
     },
   };
 }
