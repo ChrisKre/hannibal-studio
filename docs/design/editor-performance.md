@@ -2,28 +2,41 @@
 
 **Status: open.** Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. **Decided** is the look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). **Not decided** is how it is drawn; that is this page. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
 
-**The one thing missing: numbers from the owner's PC.** The page [Block style trial](https://claude.ai/artifact/NBR2vQjkKMiFdEC9EbzGsD) measures them in one to two minutes when it is opened there.
+**Measured on the owner's PC on 26 December:** it is fast enough, see [below](#will-it-work-on-the-owners-pc).
 
 ## The answer in short
 
 1. **One renderer for editor, stills and film**, WebGL2 with three.js. The trial drew a real scene file with it, unchanged ([block-renderer-trial](block-renderer-trial.md)).
 2. **The editor stays.** Its page, operations, journal, undo, lock and checks do not care how the picture is made. What changes is the picture, and what a unit offers.
 3. **A unit is one thing.** The owner turns it, widens it and picks what it does. The blocks follow by a formula.
-4. **The film is the harder part.** Without a graphics card, 20 minutes at 4K would take about two days with one browser in the cloud. Three things can cut that: the PC's many cores, drawing the ground once while the camera stands still, and the graphics card.
+4. **The film is quick with the graphics card**, about 0.03 s for a 4K picture, and slow without it, about 5 s in the cloud. Whether the card may draw the film is the owner's decision.
 5. **No Rust.**
 
 ## Will it work on the owner's PC?
 
-Probably yes for the editor. The PC has a Ryzen 9 5900X, 32 GB and an RTX 3080, and the scene is small for such a card. **That is a guess until the trial page has run there.**
+**Yes, for the scene that was tried.** The owner ran the trial page on 26 December (GeForce RTX 3080, 24 threads, screen 2560 × 1440, in the Claude app's browser, Chrome 156). `rhone-uebergang-nah`, drawn at 1920 × 1080, times in ms. "Slowest" is the slowest 5 %. The first two columns wait until the card is finished, the last two are what the screen shows; 6.9 ms is its full 144 pictures a second.
 
-| To pass | Limit | Known so far |
-|---|---|---|
-| Moving, zooming, dragging, playing at 2560 × 1440 | 95 % of frames within 16.7 ms | Not measured with a card. Without one 0.6 to 0.9 s a picture at 640 × 360, so the editor needs the card |
-| Playing with 60 more units (1,500 blocks) | the same | Not measured |
-| A film of 20 minutes at 4K | one night, 10 hours: 1 s a picture | Cloud without a card: 5.2 s with one browser. The PC has three times the cores |
-| The same second gives the same bytes twice | always | Yes, without a card, on one machine. With a card: not measured |
+| Step | Drawing | Slowest | Shown every | Slowest |
+|---|---|---|---|---|
+| Playing | 3.1 | 13.2 | 6.9 | 7.0 |
+| Scrubbing | 2.3 | 2.8 | 6.9 | 7.1 |
+| Moving the map | 2.3 | 77.4 | 6.9 | 7.0 |
+| **Zooming from close to the whole stage** | 17.4 | **432.7** | 7.0 | 14.0 |
+| Changing the light | 2.0 | 3.0 | 6.9 | 7.0 |
+| Dragging a unit | 2.4 | 2.9 | 6.9 | 7.8 |
+| Playing with 60 more units (1,500 blocks) | 4.0 | 4.6 | 6.9 | 7.1 |
 
-If the editor misses its limit there is room: fewer pixels and coarser shadows while something moves, fewer trees far away, and the kept ground.
+The shown pictures come second, on ground already seen. So the first look at a new spot stutters, the second does not. Probably ground and trees reach the card late; that is a guess.
+
+| Film picture | Drawing | Slowest | Reading it out | Same bytes twice |
+|---|---|---|---|---|
+| 1920 × 1080, drawn 1.5 times larger | 4.5 | 8.4 | 4.1 | 4 of 4 |
+| 3840 × 2160 | 7.5 | 22.8 | 21.0 | 4 of 4 |
+| 3840 × 2160, drawn 1.5 times larger | 7.3 | 34.1 | 19.4 | 4 of 4 |
+
+By the 4K numbers, 36,000 pictures (20 minutes) take about 16 minutes to draw and read out. Encoding comes on top.
+
+**Not measured:** 2560 × 1440 (1.8 times the pixels; the drawing times leave room), the campaign map, several stages in one film, encoding, how long a card holds this for a whole film, the card's memory, and whether the bytes stay the same after a restart or a driver update. "Same bytes twice" was within one opened page.
 
 ## One renderer
 
@@ -70,12 +83,12 @@ So the ground is what costs, and the blocks are cheap. The ground stands still f
 
 | Step | The owner can then … | Issues | Waits for |
 |---|---|---|---|
-| 0. Measure | know whether the PC is fast enough | [#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) | **the owner opens the trial page** |
+| 0. Measure | know whether the PC is fast enough | [#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) | done on 26 December |
 | 1. Repair what stays | trust Play, sound, undo and messages | [#384](https://github.com/ChrisKre/hannibal-studio/issues/384) to [#388](https://github.com/ChrisKre/hannibal-studio/issues/388), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429) | the owner's yes |
 | 2. Draw | open the close Rhône crossing in the editor in the new look | [#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435) | 0, and the owner's yes to one renderer |
 | 3. Film | get that scene as a film | [#455](https://github.com/ChrisKre/hannibal-studio/issues/455) | 2 |
 | 4. Handle units | set up and correct units | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) | 2, and the units in the scene file ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), Scene lane) |
-| 5. Speed | make a 4K film in a night | [#432](https://github.com/ChrisKre/hannibal-studio/issues/432) | 2; sooner if step 3 is too slow |
+| 5. Speed | make a film also without the card, if that is wanted | [#432](https://github.com/ChrisKre/hannibal-studio/issues/432) | 2, and the owner's answer on the card |
 | 6. All scenes | see every scene and the campaign map in the new look | ground per stage: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#409](https://github.com/ChrisKre/hannibal-studio/issues/409), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410) (Map lane) | 2 |
 | 7. Clear out | have one look in the studio | [#458](https://github.com/ChrisKre/hannibal-studio/issues/458) | 6 |
 
@@ -92,19 +105,18 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 
 ## Draft decision, for the owner to accept or change
 
-Not in [decisions.md](../decisions.md). To be asked when the PC is measured. Proposed text:
+Not in [decisions.md](../decisions.md). Asked on 26 December, with the PC's numbers. Proposed text:
 
 > | **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version). The painted and fresco drawing go once every scene has moved. | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
 > | **No Rust for now.** The campaign build is over the 5 minute limit, but its time is reading files, which threads in TypeScript cure | Measured 25 December 2026 (`docs/design/editor-performance.md`) |
 
-Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: only if the PC gives the same bytes twice with the card and the film is too slow without it. The price: another driver may change a film's bytes.
+Separate, because it changes a decision of 5 December: whether the graphics card may draw the film. Recommended: yes. Before the first published film, the same second has to give the same bytes after a restart too.
 
 ## Questions for the owner
 
-1. **Please open the trial page on your PC and press "Start measuring".** It holds up steps 2 to 7.
-2. **May step 1, the repairs, start?** Recommended: yes. They are needed under any look.
-3. **One renderer for everything?** To be asked with the PC's numbers. Recommended so far: yes.
-4. **May the graphics card draw the film?** To be asked with the numbers, and only if it is needed.
+1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 7.
+2. **May the graphics card draw the film?** Recommended: yes. The film rule of 5 December (card off) would change; the price is that another driver may change a film's bytes.
+3. **May step 1, the repairs, start?** Recommended: yes. They are needed under any look.
 
 ---
 
