@@ -39,7 +39,7 @@
 
 ## Voice
 
-**Owner (9 Dec), after the first pilot film:** the tone of the calm draft was wrong; the series must be exciting, with Hannibal as hero and antagonist. *Proposal, following that:* dramatic is the default: Hannibal's problem first, the danger named, his move, the cost, a hook at the end of each beat; explaining only where the map has to make a strategy clear ([tones](storytelling.md#tones)). The excitement comes from the stakes and the pace, never from adjectives or feelings the sources do not give. Short spoken sentences, no modern slang, no "epic". **Owner (26 Dec):** the narrator is fully serious, no jokes; where a source is absurd by itself, it is told straight.
+**Owner (9 Dec), after the first pilot film:** the tone of the calm draft was wrong; the series must be exciting, with Hannibal as hero and antagonist. *Proposal, following that:* dramatic is the default: Hannibal's problem first, the danger named, his move, the cost, a hook at the end of each beat; explaining only where the map has to make a strategy clear ([tones](storytelling.md#tones)). The excitement comes from the stakes and the pace, never from adjectives or feelings the sources do not give. Short spoken sentences, no modern slang, no "epic". Humour only where the sources are absurd by themselves.
 
 **The owner's voice sample** (7 Dec 2026, his own words, in English): the best guide to the voice ([storytelling](storytelling.md#tones)). Scripts are written in **German** (owner, 7 Dec); the sample guides the style, not the language. Its facts are not checked here: the scripts still rest on facts.
 
