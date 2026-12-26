@@ -11,7 +11,7 @@ So the editor may be less a tool to build scenes by hand than a tool to **see, j
 ## What already points this way
 
 - [vision.md](../vision.md): "You say what happens and when; the software creates the movement." Everything is text, so an agent and a person work on the same files.
-- [scenes.md](../scenes.md) (old build): the assistant gets **numbers to work with and pictures to check with** (`describe`, `probe`, `claims`, `check`, `snap`, `film --draft`), and works in a loop: storyboard, stage, large things, details, check, snap, correct, with the owner approving the storyboard and the layout.
+- The old build's scene page (removed 26 Dec 2026, in git before): the assistant gets **numbers to work with and pictures to check with** (`describe`, `probe`, `claims`, `check`, `snap`, `film --draft`), and works in a loop: storyboard, stage, large things, details, check, snap, correct, with the owner approving the storyboard and the layout.
 - [storytelling.md](../storytelling.md): every beat names something visible that happens; every effect means something (darkness: nobody knows; blur: look here).
 - [decisions.md](../decisions.md): one assistant with a skill per craft, a separate agent only for independent checks; objects marked `"locked": true` belong to the owner.
 - The plan's rule: a skill (`scene`) is written only after its work has been done once by hand (step 1.6).

@@ -72,8 +72,8 @@ Of the 37 real warnings: 15 events no episode tells, 5 moves too fast to follow 
 ### Commands, code and files
 
 - **Every command in the table exists.** I ran 31 forms of 20 commands: 24 worked, 6 stopped because no stage or library is here (or, for `ready`, because the scene is not ready), and `pages` needed over a minute and then worked. `place` and `map -- upriver` stop with a bare Node error instead of naming the missing stage.
-- **Little unused code:** `pdfInfo` (`src/library/pdf.ts`) is used nowhere; `realmProblems`, `staleBeats` and `levelFor` are used only by tests. For `realmProblems` that means the realm rule it checks does not run in `npm run check`. Left as they are.
-- **`prompt.md`** in the root is the note the rebuild started from. Nothing links to it.
+- **Little unused code:** `pdfInfo` (`src/library/pdf.ts`) was used nowhere and is removed; `realmProblems`, `staleBeats` and `levelFor` are used only by tests. For `realmProblems` that means the realm rule it checks does not run in `npm run check`. The others are left as they are.
+- **`prompt.md`** in the root was the note the rebuild started from. Nothing linked to it; removed on 26 December.
 - **Branches:** eleven besides `main`. Eight hold only work whose pull request is merged. **One holds a lost fix:** a Library commit pushed 22 seconds after its pull request had merged itself never reached `main` ([#405](https://github.com/ChrisKre/hannibal-studio/issues/405)). `routine/read-2026-12-14` (30 facts on Cannae) and `routine/read-2026-12-21` (30 facts on Livy 22.8–17) hold runs that later runs replaced; I did not compare them fact by fact. None deleted.
 - **The Propose run's stored instructions** (off) still tell it to propose script sentences, which the owner stopped on 17 Dec. They must be changed before it is switched on. `routines.md` is right.
 
@@ -92,7 +92,7 @@ The proposed wording goes into [decisions](../decisions.md) only with the owner'
 | "Same file, same picture" on the same setup | `vision.md`, `AGENTS.md` | Kept for films. The GPU preview the owner wants would not be identical | Decided after the trial's numbers from the owner's PC ([#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#439](https://github.com/ChrisKre/hannibal-studio/issues/439)) |
 | A milestone closes when the owner approves the video | `lanes.md` | The half minute was left open while the next film was made | Close it with the answer on step 1 |
 | `review` is reached by itself when no sentence is unsupported | `decisions.md` (7 Dec) | Episode 4 stays at `draft`; the check only asks someone to move it | "`npm run status` says *ready for review*; the status changes with the owner's yes to the Film" |
-| Old commands and fields | `evidence.md` (`./studio …`, "No real texts are in the project yet", `where`, `number_from`) | None of it exists | Rewrite those sections |
+| Old commands and fields | `evidence.md` (`./studio …`, "No real texts are in the project yet", `where`, `number_from`) | None of it exists | *Removed on 26 December; no rule was changed* |
 | The Roman fresco look | `vision.md` | The painted look from 7 Dec, the [block style](square-formations.md) since 26 Dec | Say so. *In the pull request that brings the documents to the block style* |
 | A film needs released elements; the owner signs before release | `content.md`, `evidence.md` | 0 of 25 elements and 0 of 30 sounds released, 0 facts signed | Keep. It bites only at the first release, see below |
 
@@ -146,7 +146,7 @@ Protect `main` first: five minutes, and it makes the largest gap harmless. Then 
 
 In the order of what they hold up. *Recommended answers in italics.*
 
-1. **The locked camera key in `rhone-uebergang.json` on your PC, not committed:** keep it, or throw it away? Not looked at yet: this session could not see the PC. It blocks a clean checkout there.
+1. ~~The locked camera key in `rhone-uebergang.json` on your PC~~ **Settled 26 Dec:** it is gone. The file there is the same as on `main`, and the editor's session folder is empty. Where the key came from can no longer be found out.
 2. **Does the repository stay public?** Everyone can read the scripts before a film is out. *Yes, and protect `main`* ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)). Private again needs GitHub Pro for the same protection.
 3. **Step 1: the silent test on the Rhône half, and milestone 1 closed?** *Yes, once it can be drawn in the block style. Milestone 1 can close now.*
 4. **Which lanes work after the workshops?** *Script and Research for episode 4; Map, Scene and Studio app for the block style's renderer and units; Export when a film can be drawn.*
@@ -154,9 +154,9 @@ In the order of what they hold up. *Recommended answers in italics.*
 6. **The rule table above: change the rules as proposed?** *Yes, all rows* ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
 7. **When are script and scenes of the Rhône half refined** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375))? **Answered 26 Dec:** the script now, the scenes once they can be drawn in the block style ([decisions](../decisions.md)).
 8. **Close the discussions #104, #199 and #226 as proposed?** *Yes.*
-9. **The half-minute scene breaks the pace rule in five moves.** *Leave it as a test scene in the old look and mark it a draft, so it stops warning about a film. Do not carry it over to the block style.*
+9. ~~The half-minute scene breaks the pace rule in five moves~~ **Settled 26 Dec:** the scene was removed with the old look. Its script and review stay.
 10. **Test content** ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19), with #20 and #33) has been `ready` since 6 Dec and nobody needed it. *Take `ready` away until a film does.*
-11. **Eleven old branches and `prompt.md`:** *delete the branches once the two Read runs are compared and [#405](https://github.com/ChrisKre/hannibal-studio/issues/405) is settled; move `prompt.md` to `docs/history/`.*
+11. **Eleven old branches:** *delete them once the two Read runs are compared and [#405](https://github.com/ChrisKre/hannibal-studio/issues/405) is settled.* `prompt.md` was removed on 26 Dec.
 
 ## Not done
 

@@ -10,7 +10,7 @@ Some scenes are so close that the map's coordinates stop helping: a few rafts on
 
 ## Is it possible?
 
-Yes, and the format already points that way. Today a scene names a `stage` and puts everything at stage metres `[east, north]` or along a route. The old build had a second vocabulary for small things placed singly or by rule ([scenes](../scenes.md#what-can-stand-there): `ground` river/track/field, `plants`, `buildings`, `units` with `front_m` and `depth_m`, and `move`, `turn`, `form`, `become`). A hand-made close-up is that vocabulary on a set of its own.
+Yes, and the format already points that way. Today a scene names a `stage` and puts everything at stage metres `[east, north]` or along a route. The old build had a second vocabulary for small things placed singly or by rule (its page was removed on 26 Dec 2026: `ground` river/track/field, `plants`, `buildings`, `units` with `front_m` and `depth_m`, and `move`, `turn`, `form`, `become`). A hand-made close-up is that vocabulary on a set of its own.
 
 A sketch of how it could fit, not built:
 

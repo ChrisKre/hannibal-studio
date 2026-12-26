@@ -464,7 +464,7 @@ The project is rebuilt from its docs and a few surviving files. The owner accept
 
 ## 5 December 2026: voice, troops, moods and facts
 
-Settled by the owner after seeing mock-ups. The pictures are in [mockups](history/mockups).
+Settled by the owner after seeing mock-ups. The pictures no longer exist; the scripts that drew them were removed on 26 December 2026.
 
 | Decision | Why |
 |---|---|

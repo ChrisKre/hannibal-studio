@@ -25,9 +25,9 @@ As of 26 Dec 2026, checked against the code. `npm run status` prints today's cou
 - **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
 - **Facts:** 460 facts, 459 verified and 1 partly supported (`ebro-mouth-sea-battle`), **none signed by the owner**; 144 events, all with place and time verified; 89 people, peoples and places. A query index (`find`, `timeline`, `uses`), the reading queue and log.
 - **Series:** 30 episodes, 29 at `outline` and episode 4 at `draft`; a series plan for episodes 1 to 7; nightly proposals; one approved beat sheet (episode 4, both halves).
-- **Scripts:** the half minute `alpen-30s-a` (approved; B and C unused), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite `rhone-uebergang-b` (128 supported, 2 partly).
+- **Scripts:** the half minute `alpen-30s-a` (approved, kept with its review; its scene in the old look and the unused drafts B and C were removed on 26 Dec), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite `rhone-uebergang-b` (128 supported, 2 partly).
 - **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`), rivers with real banks close up, hatched land, realms of 218 BC in the Gilded look. The code draws the painted look; fresco stays for comparison.
-- **Scenes:** five scene files (the half minute, and four for the Rhône half, all drafts); intentions compiled to motion, fights, volleys, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved. An element catalogue of 25 elements, **none released by the owner**.
+- **Scenes:** four scene files for the Rhône half, all drafts in the old look, to be converted to the block style; intentions compiled to motion, fights, volleys, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved. An element catalogue of 25 elements, **none released by the owner**.
 - **Studio app:** the read-only preview with the evidence lens; the scene editor (inspector, timeline, dragging, keys, sessions with undo, discard and keep); the agent's tools on the command line and over MCP (`src/studio/mcp.ts`); takes and corrections; the private Episode pages.
 - **Film:** `npm run film` renders a script in 4K with parallel workers; intro, title, chapter cards and end screen. The studio's German voice (Thorsten, a provisional pick), 30 catalogued sounds and tracks, music per part, a measured mix. Titles, thumbnails and a public sources page per episode.
 - **Not built:** the [block style](design/square-formations.md), its renderer, block units, round pieces and portraits; the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
@@ -44,10 +44,10 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.1 Texts ✔ | Polybius 3.50–56 in three witnesses: Paton (cited), Shuckburgh (second English), Büttner-Wobst's Greek (arbiter). Rivals: Strabo 4.6 (Jones, Meineke's Greek) and Livy 21.31–38 (Foster, Latin). Rebuilt with `npm run library -- rebuild` from pinned, hashed downloads |
 | 1.2 Facts ✔ | 33 facts from Polybius 3.50–54, with rivals from Livy and Strabo, all `compared`; `research` skill written. Each claim the half minute needs, `compared`, with its words, rivals and open questions. Fix the old flaws on the way: the date on the pass (compute the setting of the Pleiades for 218 BC rather than borrow a date), "never names the pass" (Strabo 4.6.12), and "along the Isère" (not in the Greek) |
 | 1.2b Verification and routines ✔ | `verified` status; the fact-verifier run by hand on all 33 facts with 4 planted errors (all caught; 5 partly-supported facts fixed, 33/33 verified); GitHub Actions with auto-merge for routine pull requests; `contradiction` issues; Verify and Grow switched on 5 Dec. See [decisions](decisions.md) |
-| 1.3 Script ✔ | German beats, each with something visible. Read aloud. **Owner approves**. Draft A (`content/scripts/alpen-30s-a.json`), 5 beats, 68 words, about 31–35 s; B and C kept unused |
+| 1.3 Script ✔ | German beats, each with something visible. Read aloud. **Owner approves**. Draft A (`content/scripts/alpen-30s-a.json`), 5 beats, 68 words, about 31–35 s; B and C unused, removed on 26 Dec |
 | 1.4 Fact checker ✔ | `.claude/agents/fact-checker.md`. It sees only the script and the passages. It must find no unsupported sentence in the real script, and catch three errors planted in a copy. Result: real script 0 unsupported (9 supported, 2 partly); planted copy: all three flagged, the night attack and men-for-animals as unsupported, the snow-storm only as partly. After the owner's rewording: 10 supported, 1 partly (the snow) |
 | 1.5 Map ✔ | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills**. Four stills in `renders/map/alps` (overview with notes, stage, ascent, pass); the owner took every recommendation ([decisions](decisions.md)) |
-| 1.6 Scene and preview ✔ | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet. Approved by the owner (gate G4, 6 Dec) |
+| 1.6 Scene and preview ✔ | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet. Approved by the owner (gate G4, 6 Dec). The scene was removed on 26 Dec with the old look |
 | 1.7 Film (built) | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes. Built 15 Dec (`npm run film`), measured in the cloud, not on the owner's PC |
 | 1.8 Silent test | Someone watches without sound and says what happened |
 
@@ -67,7 +67,7 @@ Later videos aim at 20 to 40 minutes, planned from the owner's review time per m
 
 ### 3. Cannae
 
-Troops as units of blocks ([block style](design/square-formations.md)), scenery, the battle. Its choreography (`history/content/scenes/cannae.json`) is unverified.
+Troops as units of blocks ([block style](design/square-formations.md)), scenery, the battle. Its choreography is written new, from facts.
 
 **Done when:** it needed clearly fewer corrections than the Alps.
 
@@ -86,8 +86,8 @@ The staff and command styles. Calculated terrain and erosion. E-book files (`.ep
 | Question | Assumed for now | Needed by |
 |---|---|---|
 | How step 1 is closed: the silent test on the half minute, or on the Rhône half ([options](design/quality-and-consistency.md#step-1-what-is-missing)) | On the Rhône half; milestone 1 closes with that decision | Now |
-| `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"): reword, or keep as a warning | Kept as a warning | If the half minute is ever published |
-| Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | If the half minute is ever published |
+| `poebene` #2 is only partly supported ("bei Livius erst am nächsten Morgen"): reword, or keep as a warning | Kept as a warning | Only if the half minute is ever published, which nothing plans |
+| Length of the half minute: 39.1 s at 130 words a minute (plan: about 30 s) | Accepted for step 1 | Only if the half minute is ever published, which nothing plans |
 | The rules that no longer match what happens, one by one ([table](design/quality-and-consistency.md#rules-against-practice)) | Old wording stands | [#381](https://github.com/ChrisKre/hannibal-studio/issues/381) |
 | Signed commits for `content/checks/` | Terminal-only `sign` | Before publishing |
 | Whether the repository stays public; if so, `main` protected on GitHub ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)) | Public and unprotected; agents are told never to push to `main` or merge | Before the paused routines start again |

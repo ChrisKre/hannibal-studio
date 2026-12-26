@@ -8,12 +8,6 @@ import { createRequire } from "node:module";
 
 GlobalWorkerOptions.workerSrc = createRequire(import.meta.url).resolve("pdfjs-dist/legacy/build/pdf.worker.mjs");
 
-export interface PdfInfo {
-  pages: number;
-  /** Title, author and the like as the file states them. Often wrong: book details come from the title page. */
-  info: Record<string, string>;
-}
-
 interface TextItem {
   str: string;
   hasEOL?: boolean;
@@ -49,18 +43,6 @@ async function open(path: string) {
   const task = getDocument({ data, verbosity: 0, isEvalSupported: false, useSystemFonts: false });
   const doc = await task.promise;
   return { doc, close: () => task.destroy() };
-}
-
-export async function pdfInfo(path: string): Promise<PdfInfo> {
-  const { doc, close } = await open(path);
-  try {
-    const meta = await doc.getMetadata();
-    const info: Record<string, string> = {};
-    for (const [k, v] of Object.entries((meta.info ?? {}) as Record<string, unknown>)) if (typeof v === "string" && v.trim()) info[k] = v.trim();
-    return { pages: doc.numPages, info };
-  } finally {
-    await close();
-  }
 }
 
 /** The text of every page, in reading order as the file gives it, lines ended with "\n". */

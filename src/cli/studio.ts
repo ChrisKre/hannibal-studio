@@ -382,7 +382,7 @@ function queue(args: string[]): number {
 async function previewWith(args: string[]): Promise<number> {
   try {
     const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
-    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "alpen-30s-a", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
+    return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
   } catch (e) {
     return fail((e as Error).message);
   }
