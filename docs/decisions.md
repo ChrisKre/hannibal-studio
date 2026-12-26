@@ -2,6 +2,16 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: thoughts are shown behind the face, then on the map
+
+| Decision | Why |
+|---|---|
+| **When a person weighs what to do, each way out appears as a scene behind their face, and the chosen one then plays on the block map. No list of choices in the style of a video game** (owner's pick on a card, 26 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [how it works](design/adventure-scenes.md#thoughts-and-choices-without-a-menu)) | He was not convinced by the game menu. The face stays in view, and the scene leads back to the map where the battle happens |
+| **Hannibal wears the dark, closed helmet with the green crest** ("lets go with helmet c the closed one", 26 Dec, same thread; [picture](design/adventure-scenes.md#how-a-character-is-made)) | His pick of three. The form is invented: no fact of ours describes his helmet |
+| **Episode 4 gets three adventure scenes: the council at the Rhône, earth on the elephant rafts, the empty posts at night in the Alps** (card "All three", 26 Dec, same thread) | In each a person faces a problem and the sources say how it was solved |
+
+Not decided: the look of the characters otherwise (drawn by a picture tool since 26 December, "not bad as a start"), and whether the tablet stays for puzzles.
+
 ## 26 December 2026: the block style gets more depth
 
 Owner, 26 Dec, on three finishes of the same pictures (as today; ink plus depth; depth without ink): "Yes style 2: ink + depth! That's it! That's the style we're going to us moving forward."

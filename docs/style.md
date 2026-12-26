@@ -113,7 +113,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
-| How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Hannibal's portrait in the kit is a stand-in. Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
+| How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Since then a picture tool draws them after a sheet he chose, "not bad as a start" ([how](design/adventure-scenes.md#how-a-character-is-made)); the look of each person waits for his yes. Hannibal's piece on the map is made from that picture. Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
 | How do bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 
 ## House style and campaign theme

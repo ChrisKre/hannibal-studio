@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says that when the ropes were cut and boats towed the rafts away, the elephants at first turned about and rushed in every direction, but, surrounded by the water, grew afraid and had to stay where they were; most of them crossed this way",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-46",
+      "words": "διαταραχθέντα τὰ ζῷα κατὰ μὲν τὰς ἀρχὰς ἐστρέφετο καὶ κατὰ πάντα τόπον ὥρμα· περιεχόμενα δὲ πανταχόθεν ὑπὸ τοῦ ῥεύματος ἀπεδειλία καὶ μένειν ἠναγκάζετο κατὰ χώραν"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "τοῖς λέμβοις ἐπισπασάμενοι τὰ ῥύματα"
+    },
+    {
+      "source": "polybius-greek-3-46",
+      "words": "τὰ πλεῖστα τῶν θηρίων ἐπὶ τούτων διεκομίσθη"
+    },
+    {
+      "source": "polybius-shuckburgh-3-46",
+      "words": "finding themselves completely surrounded by the water, they were too frightened to do anything, and were obliged to stay where they were"
+    }
+  ],
+  "hook": "The fear of water that kept them on the bank is what keeps them on the raft",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e9890993a38864a418b85ae89e717bef140c92b853ce7590c714a5a85cdd9ea5"
+  }
+}
