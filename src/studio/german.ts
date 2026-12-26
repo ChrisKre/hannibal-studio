@@ -25,7 +25,8 @@ const TABLE: [RegExp, Say][] = [
   [/^the elements' default sound "(.+?)" is (wanted, not taken yet|not in the catalogue): a placeholder plays there$/, (m) => `Der übliche Klang „${m[1]}“ ${m[2]!.startsWith("wanted") ? "fehlt noch" : "steht nicht im Katalog"}; dort läuft ein Platzhalter.`],
   // Why a scene is not drawn in blocks.
   [/^blocks draw no (.+) yet \(#435\)$/, (m) => `Blöcke zeichnen noch nicht: ${m[1]} (#435).`],
-  [/^three\.js is not installed, and blocks are drawn with it\. Run: npm ci$/, () => "three.js fehlt, damit werden die Blöcke gezeichnet. Im Terminal: npm ci"],
+  [/^a group names no element of the catalogue$/, () => "Eine Gruppe nennt kein Element des Katalogs; der Agent muss es eintragen."],
+  [/^three\.js is not installed, and the studio draws with it\. Run: npm ci$/, () => "three.js fehlt, damit werden die Blöcke gezeichnet. Im Terminal: npm ci"],
   // Why a scene cannot open.
   [/^stage ([\w-]+) is not built(?: here)?(?: \(|\. Run: )(npm run map -- build [\w-]+).*$/s, (m) => `Die Bühne ${m[1]} ist auf diesem Rechner noch nicht gebaut. Im Terminal: ${m[2]}`],
   [/^route ([\w-]+) is not built\. Run: (.+)$/, (m) => `Der Weg ${m[1]} ist auf diesem Rechner noch nicht gebaut. Im Terminal: ${m[2]}`],

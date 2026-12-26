@@ -13,7 +13,6 @@ import { momentOf, type Scene, type Script, type View } from "../scene/model.ts"
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
-import { PaintStore } from "./paint-store.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
@@ -158,12 +157,10 @@ const clock = (iso: string | null) => (iso ? new Date(iso).toLocaleString("de-DE
 export async function main(): Promise<void> {
   const query = new URLSearchParams(location.search);
   const name = query.get("scene")!;
-  const look = { ...lookOf(query), orPainted: true };
+  const look = lookOf(query);
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
-  // The stage and its paintings stay from edit to edit; what is missing is painted by workers (#369, #370, #371).
-  const store = new PaintStore((text) => (document.getElementById("status")!.textContent = text));
-  let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look, store);
+  let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look);
   document.body.textContent = "";
 
   // ---- What the page has to say (#387) -----------------------------------------------------------------------------
@@ -517,8 +514,8 @@ export async function main(): Promise<void> {
    * them a click still means them. The camera is pointed first, since a click may come before the next picture.
    */
   const spotsNow = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
-    assets.blocks?.aim(v, canvas.width, canvas.height);
-    return spots(scene, m, v, canvas.width, canvas.height, scale, assets.blocks && ((p) => assets.blocks!.px(p)));
+    assets.blocks.aim(v, canvas.width, canvas.height);
+    return spots(scene, m, canvas.width, canvas.height, (p) => assets.blocks.px(p));
   };
   /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
@@ -591,31 +588,22 @@ export async function main(): Promise<void> {
     redraw();
   };
 
-  /** The tiles the scene's own camera will need, painted ahead while nothing else is asked for. */
-  const paintAhead = () => {
-    if (assets.blocks) return;
-    const views: View[] = [];
-    for (let s = 0; s <= scene.seconds; s++) views.push(momentOf(scene, s).view);
-    store.ahead(views, canvas.width, canvas.height, Math.min(canvas.width, canvas.height) / UNITS);
-  };
-  /** What the owner should know of how this scene is drawn: still the old look, or slowly. */
-  const saysLook = () => {
-    if (assets.notInBlocks) say("look", `Diese Szene ist noch im alten Look gezeichnet: ${german(assets.notInBlocks)}`);
-    else if (assets.blocks && !assets.blocks.card) {
-      assets.blocks.ss = 1;
-      say("look", "Dieser Browser zeichnet ohne Grafikkarte, deshalb ist der Editor langsam. In Chrome unter Einstellungen › System „Grafikbeschleunigung verwenden“ einschalten.", "bad");
-    } else say("look", null);
+  /** Says when the editor draws without the graphics card, and draws less finely then. */
+  const saysSlow = () => {
+    if (assets.blocks.card) return say("slow", null);
+    assets.blocks.ss = 1;
+    say("slow", "Dieser Browser zeichnet ohne Grafikkarte, deshalb ist der Editor langsam. In Chrome unter Einstellungen › System „Grafikbeschleunigung verwenden“ einschalten.", "bad");
   };
   let loading = 0;
   /**
    * Loads the scene again from its file, keeping the second and the camera: what the page shows is what is on disk. The
-   * painted stage stays (paint-store.ts); a stage or realms rebuilt meanwhile show when the page is opened again.
+   * stage stays (block-view.ts); a stage rebuilt meanwhile shows when the page is opened again.
    */
   const reload = async () => {
     const mine = ++loading;
     let next;
     try {
-      next = await loadScene(name, look, store);
+      next = await loadScene(name, look);
     } catch (e) {
       if (mine === loading) say("load", `Die Szene lässt sich nicht neu laden; das Bild zeigt noch den alten Stand. ${reason(e)}`, "bad", again("Nochmal laden", () => void reload()));
       return;
@@ -623,14 +611,13 @@ export async function main(): Promise<void> {
     if (mine !== loading) return;
     say("load", null);
     ({ scene, assets, script } = next);
-    saysLook();
+    saysSlow();
     slider.max = String(scene.seconds);
     title.textContent = scene.file.title;
     buildBeats();
     showLayers();
     showInspector();
     setTime(t);
-    paintAhead();
     // The beats may have moved: the sound follows the file too.
     void sound.reload();
   };
@@ -647,7 +634,7 @@ export async function main(): Promise<void> {
     // On raised ground the way goes from the place under the thing to the place under the pointer.
     const over = (): [number, number] => {
       const at = spotsNow(m, scale, v).find((x) => x.target === target);
-      if (!assets.blocks || !at) return [(dx / scale) * v.mpu, (-dy / scale) * v.mpu];
+      if (!at) return [(dx / scale) * v.mpu, (-dy / scale) * v.mpu];
       const [p, q] = [assets.blocks.ground(at.x, at.y), assets.blocks.ground(at.x + dx, at.y + dy)];
       return [q[0] - p[0], q[1] - p[1]];
     };
@@ -871,7 +858,7 @@ export async function main(): Promise<void> {
   /** Pixels a pressed pointer may tremble and still be a click. */
   const CLICK = 4;
   /** Ground metres up the picture for one across: more than one where the camera looks down slanted. */
-  const lean = () => (assets.blocks ? assets.blocks.lean : 1);
+  const lean = () => assets.blocks.lean;
   /** Canvas pixels of a pointer event. */
   const canvasAt = (e: PointerEvent) => {
     const r = canvas.getBoundingClientRect();
@@ -953,7 +940,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${assets.blocks ? `&look=blocks${look.light ? `&light=${look.light}` : ""}` : look.look === "painted" || assets.painted ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");
@@ -965,17 +952,14 @@ export async function main(): Promise<void> {
   addEventListener("resize", () => {
     size();
     redraw();
-    paintAhead();
   });
   size();
-  saysLook();
+  saysSlow();
   setFree(false);
   setTime(t);
   showLayers();
   showInspector();
   void recheck();
-  store.changed = redraw;
-  paintAhead();
   addEventListener("keydown", (e) => {
     if (e.key === "Escape") select(null);
   });

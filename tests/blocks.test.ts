@@ -14,7 +14,7 @@ import { blockGround, distance, type Footing, footing, heights, held, TILT } fro
 import { type Block, clearings, notInBlocks, planAt, sizeAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
 import { resolve, type Scene, type SceneFile, type Script } from "../src/scene/model.ts";
-import { startStudio } from "../src/studio/serve.ts";
+import { sceneList, startStudio } from "../src/studio/serve.ts";
 import type { Rivers, Stage } from "../src/web/ground.ts";
 import { drive } from "./drive.ts";
 
@@ -240,23 +240,23 @@ function project(): string {
 
 test("Blocks in Chrome: the same second gives the same bytes twice and in two runs; what cannot be drawn is refused", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
-  const still = (out: string, times: number[], name = "s") => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), { look: "blocks" });
-  const [one, two, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("no", [1], "portraet").then(() => "", (e: Error) => e.message)]);
+  const still = (out: string, times: number[], name = "s", light?: string) => sceneStills(dir, name, times, { w: 640, h: 360 }, join(dir, out), light);
+  const [one, two, gold, no] = await Promise.all([still("one", [2, 7, 2]), still("two", [7, 2]), still("gold", [2], "s", "golden"), still("no", [1], "portraet").then(() => "", (e: Error) => e.message)]);
   assert.equal(one[0], one[2]);
   assert.deepEqual([...one.slice(0, 2)].sort(), [...two].sort());
   assert.notEqual(one[0]!.split(" ")[1], one[1]!.split(" ")[1]);
+  assert.match(gold[0]!, /^s-blocks-golden-2s000\.png /);
+  assert.notEqual(gold[0]!.split(" ")[1], one[0]!.split(" ")[1]);
   assert.match(one[0]!, /^s-blocks-2s000\.png /);
   assert.match(no, /blocks draw no counter.hero yet/);
 });
 
-test("Editor in Chrome: a scene opens in blocks; one with a portrait opens in the old look and says why", { skip: !hasChrome() && "Chrome not found" }, async () => {
+test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot draw is listed with the reason", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = project();
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const [p, q] = await Promise.all([drive(`${url}?look=blocks&scene=s`, { made, servers }), drive(`${url}?look=blocks&scene=portraet`, { made, servers })]);
-  const says = (page: typeof p) => page.value<string>(`document.querySelector('[data-subject="look"]')?.innerText ?? ""`);
-  assert.doesNotMatch(await says(p), /noch im alten Look/);
-  assert.match(await says(q), /noch im alten Look gezeichnet: Blöcke zeichnen noch nicht: counter.hero/);
+  const p = await drive(`${url}?scene=s`, { made, servers });
+  assert.deepEqual(sceneList(dir).map((s) => [s.id, s.problem]), [["portraet", "blocks draw no counter.hero yet (#435)"], ["s", null]]);
   // A click on a unit selects it, where the blocks stand on their raised ground; dragging it moves it under the pointer.
   const where = () => p.value<{ x: number; y: number }>(`(async () => { const { blockView } = await import("/web/block-view.ts"); const { momentOf } = await import("/scene/model.ts"); const v = await blockView("/stages/test"); const c = document.querySelector("#stage canvas"); const r = c.getBoundingClientRect(); v.aim(studio.view(), c.width, c.height); const k = momentOf(studio.scene(), studio.time()).marks.find((m) => m.group === "a"); const [x, y] = v.px([k.x, k.y]); return { x: r.x + x * r.width / c.width, y: r.y + y * r.height / c.height }; })()`);
   const at = await where();
@@ -272,5 +272,4 @@ test("Editor in Chrome: a scene opens in blocks; one with a portrait opens in th
   const there = await p.until("the move", async () => ((now) => (Math.abs(now.x - at.x) > 5 ? now : undefined))(await where()));
   assert.ok(Math.hypot(there.x - at.x - 40, there.y - at.y - 30) < 1.5, JSON.stringify([at, there]));
   p.close();
-  q.close();
 });

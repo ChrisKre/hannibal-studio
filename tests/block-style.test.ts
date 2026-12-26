@@ -1,9 +1,8 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
 import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
-import { HANNIBAL } from "../src/web/theme.ts";
 
 const ROOT = join(import.meta.dirname, "..");
 const read = (f: string) => readFileSync(join(ROOT, f), "utf8");
@@ -18,8 +17,8 @@ test("the style guide and data/block-style.json name the same colours", () => {
   }
 });
 
-test("one empire, one colour: the block style takes the theme's", () => {
-  for (const side of ["carthage", "rome"]) assert.equal(style.sides[side].top, HANNIBAL.empires![side].fill, side);
+test("one empire, one colour: every realm takes the colour of a side of the block style", () => {
+  for (const f of readdirSync(join(ROOT, "data", "map", "realms"))) for (const side of Object.values(JSON.parse(read(`data/map/realms/${f}`)).sides as Record<string, string>)) assert.ok(style.sides[side], `${f}: ${side}`);
 });
 
 test("every kind of troops in data/block-style.json is a planned piece", () => {

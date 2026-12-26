@@ -15,7 +15,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { CHROME_FLAGS, chromePath } from "../map/stills.ts";
-import { FILM_LOOK, sceneStills } from "../scene/command.ts";
+import { sceneStills } from "../scene/command.ts";
 import { copiedRun, type Fact, openRivals, Project, type Review, type Script, scriptHash, sentences, type Source } from "../check/content.ts";
 import type { Episode } from "../check/episodes.ts";
 
@@ -448,7 +448,7 @@ export async function packageCommand(root: string, args: string[]): Promise<numb
   for (const t of pk.thumbnails) {
     // Drawn as large as the zoom needs, so the crop stays sharp; the layout is the same at any size (720 units).
     const k = Math.min(2, Math.ceil(t.zoom ?? 1));
-    const [written] = await sceneStills(root, t.scene, [t.at], { w: THUMB_SIZE.w * k, h: THUMB_SIZE.h * k }, join(stills, t.id), { look: FILM_LOOK, ...(t.light ? { light: t.light } : {}) });
+    const [written] = await sceneStills(root, t.scene, [t.at], { w: THUMB_SIZE.w * k, h: THUMB_SIZE.h * k }, join(stills, t.id), t.light);
     if (!written) throw new Error(`no still of ${t.scene} at ${t.at} s`);
     const still = join(stills, t.id, written.split(" ")[0]!);
     const page = join(stills, t.id, "thumbnail.html");

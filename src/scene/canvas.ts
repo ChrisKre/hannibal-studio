@@ -12,7 +12,7 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync,
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
-import { FILM_LOOK, sceneSite } from "./command.ts";
+import { sceneSite } from "./command.ts";
 import { ELEMENTS, type Element, SIDES } from "./elements.ts";
 import { forward, type Projection } from "../map/projection.ts";
 import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
@@ -32,7 +32,7 @@ const HEIGHT_PX = 720;
 /** Elements the canvas cannot draw yet, and why. */
 export const NO_CANVAS: Record<string, string> = {
   volley: "blocks draw no volley yet (#435)",
-  "realm.name": "the block style writes no realm names: the cities carry theirs",
+  "realm.name": "the map writes no realm names: the cities carry theirs",
   "counter.hero": "not placeable in a scene yet (#70)",
   "day-scroll": "the scroll is drawn from the scene's texts in a later slice",
 };
@@ -69,7 +69,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     const scene = {
       format: 1, title: `Canvas: ${e.id}`, script: name, stage: REALM_STAGE, status: "draft",
       timing: { words_per_minute: 130, pause: 0.6, tail: 1.5, how: "Canvas: each cut holds still" },
-      places: {}, near: [], time: [{ at: "far", light: "evening", hour: "canvas", assume: "The theme's default rung, which claims nothing" }],
+      places: {}, time: [{ at: "far", light: "evening", hour: "canvas", assume: "The look's own light, which claims nothing" }],
       camera: ZOOMS.map((z) => {
         const [lon, lat, km] = realm[z.id];
         return { at: z.id, look: forward(realmProjection(), lon, lat).map(Math.round) as Pair, width_km: km };
@@ -85,8 +85,8 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   const scene: SceneFile = {
     format: 1, title: `Canvas: ${e.id}`, script: name, stage: CANVAS_STAGE, status: "draft",
     timing: { words_per_minute: 130, pause: 0.6, tail: 1.5, how: "Canvas: each cut holds still" },
-    places: {}, near: [CANVAS_AT],
-    time: [{ at: "far", light: "evening", hour: "canvas", assume: "The theme's default rung, which claims nothing" }],
+    places: {},
+    time: [{ at: "far", light: "evening", hour: "canvas", assume: "The look's own light, which claims nothing" }],
     camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
     groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [], fights: [], volleys: [],
   } as unknown as SceneFile;
@@ -194,15 +194,14 @@ export async function drawCanvases(root: string, ids: string[]): Promise<number>
         console.log(`${e.id.padEnd(15)} skipped: stage ${c.stage} is not built (npm run map -- build ${c.stage})`);
         continue;
       }
-      const mapDir = join(root, "data", "cache", "map", c.stage);
       const name = c.scene.script;
       writeFileSync(join(content, "scenes", `${name}.json`), JSON.stringify(c.scene));
       writeFileSync(join(content, "scripts", `${name}.json`), JSON.stringify(c.script));
-      const real = sceneSite(root, c.stage, "/web/render.ts");
+      const real = sceneSite(root, "/web/render.ts");
       const site: Site = { ...real, dirs: { ...real.dirs, content } };
       const tmpOut = join(content, "out", name);
-      const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}&look=${FILM_LOOK}`;
-      const lines = await drawInChrome(root, mapDir, tmpOut, query, 300000, site);
+      const query = `scene=${name}&t=${c.stills.map((x) => x.t).join(",")}&w=${WIDTH_PX}&h=${HEIGHT_PX}`;
+      const lines = await drawInChrome(site, tmpOut, query);
       const out = join(root, "renders", "elements", e.id);
       mkdirSync(out, { recursive: true });
       for (const [i, z] of c.stills.entries()) {

@@ -1,11 +1,11 @@
 /**
  * What flashes, smokes, flies or glows over the ground, in picture pixels: strikes, smoke, arrows of a volley, arrows of a
- * plan, highlights. Every look draws them the same; each follows from the second alone.
+ * plan, highlights. Each follows from the second alone.
  */
 type Ctx = CanvasRenderingContext2D;
 
 /**
- * A strike in the painted look (#220): a hot core that flares and dies in the first third, short rays, and a ring that
+ * A strike (#220): a hot core that flares and dies in the first third, short rays, and a ring that
  * widens to 34 units with a dark edge so it reads on light ground. `age` runs 0 to 1. From the second alone.
  */
 export function drawStrike(ctx: Ctx, x: number, y: number, age: number, u: number): void {

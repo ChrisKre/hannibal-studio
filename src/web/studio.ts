@@ -39,7 +39,7 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string,
   return e;
 };
 
-/** The address of a scene's page, in the look of this one. */
+/** The address of a scene's page, in the light of this one. */
 export const sceneHref = (id: string, look: URLSearchParams) => {
   const q = new URLSearchParams(look);
   q.delete("scene");
@@ -71,7 +71,7 @@ async function list(): Promise<void> {
       "main",
       {},
       el("h1", {}, "Hannibal studio · Szenen"),
-      el("div", { class: "sub" }, `${scenes.length} Szenen in content/scenes/, ${scenes.filter((s) => !s.problem).length} bereit · ${look.get("look") ?? "fresco"}`),
+      el("div", { class: "sub" }, `${scenes.length} Szenen in content/scenes/, ${scenes.filter((s) => !s.problem).length} bereit`),
       el("table", {}, el("tr", {}, ...["Titel", "Szene", "Bühne", "Länge", "Beats", "Stand"].map((h) => el("th", {}, h))), ...rows),
     ),
   );
@@ -91,6 +91,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((e: Error) => {
-  document.body.textContent = `Fehler: ${e?.stack ?? e}`;
+  document.body.textContent = `${german(e?.message ?? String(e))}\n\n${e?.stack ?? ""}`;
   document.body.style.cssText = "color:#f0d0c0;background:#300;font:14px monospace;padding:20px;white-space:pre-wrap";
 });

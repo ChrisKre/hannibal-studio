@@ -1,5 +1,5 @@
 /**
- * `npm run preview [-- SCENE] [--no-open] [--look fresco | --light day|evening|golden]`
+ * `npm run preview [-- SCENE] [--no-open] [--light day|evening|golden]`
  *                                           the preview page on a free port: the stage with pan and zoom, the scene
  *                                            with a time slider and its beats, stills through headless Chrome
  */
@@ -9,7 +9,7 @@ import type { AddressInfo } from "node:net";
 import { type Fact, Project } from "../check/content.ts";
 import { serveSite } from "../map/stills.ts";
 import { soundRoute } from "../sound/serve.ts";
-import { loadScene, type LookArgs, COUNTERS, LIGHTS, lookQuery, sceneSite, sceneStills } from "./command.ts";
+import { lightQuery, LIGHTS, loadScene, sceneSite, sceneStills } from "./command.ts";
 
 function open(url: string): void {
   const [cmd, args] = process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : process.platform === "darwin" ? ["open", [url]] : ["xdg-open", [url]];
@@ -23,9 +23,9 @@ export function lensFact(p: Project, id: string): { id: string; claim: string; s
   return { id, claim: f.claim, status: f.status, rivals: f.disputed_by ?? [], sources: (f.sources ?? []).map((s) => ({ source: s.source, words: s.words ?? "", passage: p.passageText(s.source) ?? null })) };
 }
 
-export async function preview(root: string, name: string, opts: { open: boolean; look?: LookArgs }): Promise<number> {
+export async function preview(root: string, name: string, opts: { open: boolean; light?: string }): Promise<number> {
   const s = loadScene(root, name);
-  const site = sceneSite(root, s.file.stage, "/web/preview.ts");
+  const site = sceneSite(root, "/web/preview.ts");
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url ?? "/", "http://localhost");
@@ -33,12 +33,8 @@ export async function preview(root: string, name: string, opts: { open: boolean;
       if (req.method === "POST" && url.pathname === "/still") {
         const t = Number(url.searchParams.get("t"));
         if (!Number.isFinite(t)) throw new Error("no second given");
-        // The page says which look it shows; anything else is fresco.
         const light = url.searchParams.get("light");
-        const counters = url.searchParams.get("counters");
-        const lit = light && LIGHTS.includes(light) ? { light } : {};
-        const look: LookArgs = url.searchParams.get("look") === "blocks" ? { look: "blocks", ...lit } : url.searchParams.get("look") === "painted" ? { look: "painted", ...lit, ...(counters && COUNTERS.includes(counters) ? { counters } : {}) } : {};
-        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, look);
+        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;
@@ -59,7 +55,7 @@ export async function preview(root: string, name: string, opts: { open: boolean;
       }
       if (url.pathname === "/" && !url.searchParams.has("scene")) {
         res.statusCode = 302;
-        res.setHeader("Location", `/?scene=${encodeURIComponent(name)}${lookQuery(opts.look ?? {})}`);
+        res.setHeader("Location", `/?scene=${encodeURIComponent(name)}${lightQuery(opts.light)}`);
         res.end();
         return;
       }
@@ -70,7 +66,7 @@ export async function preview(root: string, name: string, opts: { open: boolean;
     }
   });
   await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
-  const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/?scene=${encodeURIComponent(name)}${lookQuery(opts.look ?? {})}`;
+  const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/?scene=${encodeURIComponent(name)}${lightQuery(opts.light)}`;
   console.log(`Preview of ${name} (${s.seconds} s) at ${url}\nStop with Ctrl+C.`);
   if (opts.open) open(url);
   await new Promise(() => {});

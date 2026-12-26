@@ -1,7 +1,6 @@
 /**
- * Stills for the owner, drawn by the same browser code the film will use: a tiny server on a free port, headless Chrome
- * with the GPU off, and each picture sent back from the page as a Blob. Pictures go to renders/map/STAGE (outside git).
- * The preview page (src/scene/preview.ts) serves its pages the same way.
+ * Pictures drawn by the same browser code the film uses: a tiny server on a free port, headless Chrome with the GPU
+ * off, and each picture sent back from the page as a Blob. The pages (preview, studio) are served the same way.
  */
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -17,7 +16,7 @@ export const CHROME_FLAGS = [
   "--headless=new",
   "--disable-gpu",
   "--disable-gpu-compositing",
-  // WebGL (the block style) is drawn by the processor too, so that every machine gives the same picture.
+  // WebGL is drawn by the processor too, so that every machine gives the same picture.
   "--use-angle=swiftshader",
   "--enable-unsafe-swiftshader",
   "--disable-accelerated-2d-canvas",
@@ -59,9 +58,6 @@ export interface Site {
   entry: string;
 }
 
-/** The stage pages: the browser code, and one stage's built files. */
-export const stageSite = (root: string, mapDir: string, entry = "/web/still.ts"): Site => ({ dirs: { web: join(root, "src", "web"), scene: join(root, "src", "scene"), voice: join(root, "src", "voice"), geo: join(root, "src", "map"), map: mapDir, data: join(root, "data", "map") }, entry });
-
 /** Where a page finds three.js, by the name its modules use. */
 const IMPORTS = `<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>`;
 
@@ -91,8 +87,8 @@ export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse)
   }
 }
 
-/** Serves a site to headless Chrome (GPU off) and receives the pictures it sends back as Blobs. */
-export async function drawInChrome(root: string, mapDir: string, outDir: string, query: string, timeoutMs = 180000, site: Site = stageSite(root, mapDir)): Promise<string[]> {
+/** Serves a site to headless Chrome (GPU off) and receives the pictures it sends back as Blobs: their names and hashes. */
+export async function drawInChrome(site: Site, outDir: string, query: string, timeoutMs = 300000): Promise<string[]> {
   const written: string[] = [];
   let finish!: () => void;
   let fail!: (e: Error) => void;
@@ -140,13 +136,4 @@ export async function drawInChrome(root: string, mapDir: string, outDir: string,
     }
   }
   return written;
-}
-
-export async function stills(root: string, stage: string, opts: { only?: string[]; look?: string; light?: string; realms?: string } = {}): Promise<string[]> {
-  const mapDir = join(root, "data", "cache", "map", stage);
-  if (!existsSync(join(mapDir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
-  const out = join(root, "renders", "map", stage);
-  const query = [`stage=${stage}`, opts.only?.length ? `shots=${opts.only.join(",")}` : "", opts.look ? `look=${opts.look}` : "", opts.light ? `light=${opts.light}` : "", opts.realms ? `realms=${opts.realms}` : ""].filter(Boolean).join("&");
-  const written = await drawInChrome(root, mapDir, out, query);
-  return [...written.map((w) => `renders/map/${stage}/${w}`)];
 }

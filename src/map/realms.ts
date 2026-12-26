@@ -62,7 +62,7 @@ export interface RealmName {
 }
 export interface RealmFile {
   campaign: string;
-  /** Each realm's colour key in the theme (theme.realms.colours). */
+  /** Each realm's side, whose colour it takes (data/block-style.json, `sides`). */
   sides: Record<string, string>;
   areas: RealmArea[];
   names?: RealmName[];

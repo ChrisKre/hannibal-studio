@@ -5,7 +5,7 @@
 import assert from "node:assert/strict";
 import { execFile, spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,7 +13,7 @@ import { afterEach, test } from "node:test";
 import { buildFrom, type StageConfig } from "../src/map/build.ts";
 import { CHROME_FLAGS, chromePath } from "../src/map/stills.ts";
 import { sceneStills } from "../src/scene/command.ts";
-import type { RouteFile, SceneFile, Script } from "../src/scene/model.ts";
+import type { SceneFile, Script } from "../src/scene/model.ts";
 import { checksInThread } from "../src/studio/checks.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
 import { drive } from "./drive.ts";
@@ -34,26 +34,17 @@ const script: Script = {
     { id: "zwei", text: "Sieben acht neun zehn elf zwölf dreizehn.", see: "Marks fall" },
   ],
 };
-const route: RouteFile = {
-  id: "r",
-  label: "test",
-  grade: "reconstructed",
-  points: Array.from({ length: 11 }, (_, i) => [-5000 + 1000 * i, 0, 1000 + 100 * i, 1000 * i] as [number, number, number, number]),
-  high: Array.from({ length: 11 }, () => [0, 1] as [number, number]),
-  length: 10000,
-};
 const sceneFile: SceneFile = {
   format: 1,
   title: "Erfunden",
   script: "s",
   stage: "test",
   timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "test" },
-  route: { id: "r", keys: [{ at: "eins", seconds: 2, to: 1 }] },
   camera: [
-    { at: "eins", look: { route: 0 }, width_km: 4 },
-    { at: "zwei", seconds: 2, look: { route: 1 }, width_km: 16 },
+    { at: "eins", look: [-5000, 0], width_km: 4 },
+    { at: "zwei", seconds: 2, look: [5000, 0], width_km: 16 },
   ],
-  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.21, 0.41] }] }],
+  groups: [{ id: "g", kind: "column", element: "counter.column", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-3000, 0], [-1000, 0]], alpha: 1 }, { at: "zwei", seconds: 2, line: [[-2900, 0], [-900, 0]] }] }],
   texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
 };
 
@@ -61,7 +52,9 @@ const sceneFile: SceneFile = {
 function inventedProject(): string {
   const dir = mkdtempSync(join(tmpdir(), "studio-editor-"));
   made.push(dir);
-  symlinkSync(join(ROOT, "src"), join(dir, "src"), "junction");
+  for (const d of ["src", "node_modules"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
+  mkdirSync(join(dir, "data"));
+  copyFileSync(join(ROOT, "data", "block-style.json"), join(dir, "data", "block-style.json"));
   const step = 1 / 1200;
   const [width, height] = [360, 240];
   const z = new Float32Array(width * height).map((_, c) => {
@@ -82,9 +75,7 @@ function inventedProject(): string {
   for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
   for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
   writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
-  writeFileSync(join(dir, "data", "map", "test.route.r.json"), JSON.stringify(route));
   writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
-  writeFileSync(join(dir, "data", "map", "other.route.r.json"), JSON.stringify(route));
   writeFileSync(join(dir, "content", "scenes", "elsewhere.json"), JSON.stringify({ ...sceneFile, title: "Anderswo", stage: "other" }));
   writeFileSync(join(dir, "content", "scenes", "broken.json"), "{ not json");
   return dir;
@@ -114,10 +105,7 @@ test("Studio: one server serves the list, any built stage and the page; it refus
   const dir = inventedProject();
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const home = await fetch(url, { redirect: "manual" });
-  assert.equal(home.status, 302);
-  assert.equal(home.headers.get("location"), "/?look=blocks");
-  const page = await (await fetch(`${url}?look=painted`)).text();
+  const page = await (await fetch(url, { redirect: "manual" })).text();
   assert.match(page, /src="\/web\/studio.ts"/);
   const listed = (await (await fetch(`${url}scenes.json`)).json()) as { scenes: { id: string }[] };
   assert.equal(listed.scenes.length, 3);
@@ -130,10 +118,10 @@ test("Studio: one server serves the list, any built stage and the page; it refus
   assert.match(await bad.text(), /no scene/);
   assert.equal((await fetch(`${url}still?scene=s&t=x`, { method: "POST" })).status, 500);
   assert.equal((await fetch(`${url}scenes.json`, { method: "DELETE" })).status, 405);
-  // Started in fresco, the page is not sent elsewhere.
-  const fresco = await startStudio(dir, { look: {} });
-  servers.push(fresco.server);
-  assert.equal((await fetch(fresco.url, { redirect: "manual" })).status, 200);
+  // Started in one light, the page is sent to it.
+  const golden = await startStudio(dir, { light: "golden" });
+  servers.push(golden.server);
+  assert.equal((await fetch(golden.url, { redirect: "manual" })).headers.get("location"), "/?light=golden");
 });
 
 const sha = (file: string) => createHash("sha256").update(readFileSync(file)).digest("hex");
@@ -142,20 +130,20 @@ test("Studio: a still taken in the editor is the still of `scene -- stills` for 
   const dir = inventedProject();
   const { server, url } = await startStudio(dir);
   servers.push(server);
-  const r = await fetch(`${url}still?scene=s&t=2.6&look=painted`, { method: "POST" });
+  const r = await fetch(`${url}still?scene=s&t=2.6&light=day`, { method: "POST" });
   assert.equal(r.status, 200, await r.clone().text());
   const { written } = (await r.json()) as { written: string[] };
   assert.equal(written.length, 1);
   const [file, hash] = written[0]!.split(" ");
-  assert.equal(file, "renders/scenes/s/s-painted-2s600.png");
-  const [cli] = await sceneStills(dir, "s", [2.6], undefined, join(dir, "cli"), { look: "painted" });
-  assert.equal(cli, `s-painted-2s600.png ${hash}`);
-  assert.equal(sha(join(dir, "cli", "s-painted-2s600.png")), sha(join(dir, file!)));
+  assert.equal(file, "renders/scenes/s/s-blocks-day-2s600.png");
+  const [cli] = await sceneStills(dir, "s", [2.6], undefined, join(dir, "cli"), "day");
+  assert.equal(cli, `s-blocks-day-2s600.png ${hash}`);
+  assert.equal(sha(join(dir, "cli", "s-blocks-day-2s600.png")), sha(join(dir, file!)));
 });
 
 test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slider, play and an open session to resume", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const dir = inventedProject();
-  const { server, url } = await startStudio(dir, { look: {} });
+  const { server, url } = await startStudio(dir);
   servers.push(server);
   // Chrome runs while this process serves it, so it runs as a child and the dump comes back when it is done.
   const child = (address: string) =>
@@ -168,12 +156,22 @@ test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slid
   assert.match(list, /3 Szenen in content\/scenes\/, 1 bereit/);
   assert.match(list, /href="\/\?scene=s"/);
   assert.match(list, /Die Bühne other ist auf diesem Rechner noch nicht gebaut\. Im Terminal: npm run map -- build other/);
-  const scene = await child(`${url}?scene=s`);
+  // The scene page waits for its ground from a worker, so it is asked when it says it is ready.
+  const shown = async () => {
+    const p = await drive(`${url}?scene=s`, after);
+    try {
+      await p.until("the session", () => p.value<boolean>("!!document.querySelector('#session')?.innerText"));
+      return await p.value<string>("document.documentElement.outerHTML");
+    } finally {
+      p.close();
+    }
+  };
+  const scene = await shown();
   assert.match(scene, /id="back"/);
   assert.match(scene, /Keine offene Sitzung/);
   // A session left open is offered back on the next visit.
   await fetch(`${url}session/apply`, { method: "POST", body: JSON.stringify({ ops: [{ op: "set", scene: "s", target: "texts/0", field: "text", value: "Tag 10" }] }) });
-  const again = await child(`${url}?scene=s`);
+  const again = await shown();
   assert.match(again, /id="resume"/);
   assert.match(again, /1 Änderung an s/);
   assert.match(again, /Sitzung verwerfen/);
@@ -357,7 +355,7 @@ test("Inspector: every object with what it is, whose, when, what backs it and wh
     groups: [{ ...sceneFile.groups[0]!, element: "counter.foot", side: "rome", facts: ["f-1"], assume: "three for many" } as SceneFile["groups"][0]],
     flashes: [{ at: "zwei +1", on: "furt" }],
   };
-  const s = resolveScene(file, script, route, {}, {});
+  const s = resolveScene(file, script, null);
   const all = objects(s);
   assert.deepEqual(all.map((o) => o.target), ["places/furt", "groups/g", "texts/0", "flashes/0", "camera/0", "camera/1"]);
   const g = all.find((o) => o.target === "groups/g")!;
@@ -366,12 +364,12 @@ test("Inspector: every object with what it is, whose, when, what backs it and wh
   const text = all.find((o) => o.target === "texts/0")!;
   assert.deepEqual([text.label, text.without_fact, text.times.map((w) => w.second)], ["„Tag 9“", "label", [0.5, 7.5]]);
   assert.equal(all[0]!.locked, true);
-  assert.equal(objects(resolveScene({ ...file, locked: true }, script, route, {}, {}))[1]!.locked, "file");
-  // At 1 s the three counters stand on the route; a click on one finds the group, a click on nothing finds nothing.
+  assert.equal(objects(resolveScene({ ...file, locked: true }, script, null))[1]!.locked, "file");
+  // At 1 s the three counters stand on their line; a click on one finds the group, a click on nothing finds nothing.
   const m = momentOf(s, 1);
-  const view = { x: 0, y: 0, mpu: 10 };
+  const px = ([x, y]: readonly [number, number]): [number, number] => [640 + x / 10, 360 - y / 10];
   const [W, H] = [1280, 720];
-  const at = spots(s, m, view, W, H, 1);
+  const at = spots(s, m, W, H, px);
   const mark = at.find((p) => p.target === "groups/g")!;
   assert.equal(hit(at, mark.x + 3, mark.y - 2, 20), "groups/g");
   assert.equal(hit(at, 5, 5, 20), null);
@@ -381,7 +379,7 @@ test("Inspector: every object with what it is, whose, when, what backs it and wh
   const furt = at.find((p) => p.target === "places/furt")!;
   assert.deepEqual([furt.x, furt.y], [640 + 200, 360 - 100]);
   assert.equal(at.some((p) => p.target === "flashes/0"), false);
-  assert.equal(spots(s, momentOf(s, 5), view, W, H, 1).some((p) => p.target === "flashes/0"), true);
+  assert.equal(spots(s, momentOf(s, 5), W, H, px).some((p) => p.target === "flashes/0"), true);
 });
 
 // ---- Dragging (#250) -------------------------------------------------------------------------------------------------
@@ -487,7 +485,7 @@ test("Timeline: a track per object, keyed lists on one track; a word's in and ou
   const { objects } = await import("../src/studio/inspect.ts");
   const { fitting, tracks } = await import("../src/web/timeline.ts");
   const { resolve: resolveScene } = await import("../src/scene/model.ts");
-  const s = resolveScene({ ...sceneFile, places: { furt: { at: [0, 0], why: "x" } } }, script, route, {}, {});
+  const s = resolveScene({ ...sceneFile, places: { furt: { at: [0, 0], why: "x" } } }, script, null);
   const all = tracks(objects(s));
   assert.deepEqual(all.map((t) => t.name), ["Kamera", "g · 3 counter.column", "„Tag 9“"]);
   assert.deepEqual(all[1]!.marks.map((m) => [m.field, m.second]), [["keys/0", 0], ["keys/1", 3.5]]);
@@ -516,7 +514,7 @@ test("Keys: a camera key from the picture as it stands, at beat + offset, locked
   assert.deepEqual(file.camera.map((k) => k.at), ["eins", "eins +2.25", "zwei"]);
   assert.deepEqual(file.camera[1], { ...key, locked: true });
   // The picture at that second goes through the key.
-  const s = resolveScene(file, script, route, {}, {});
+  const s = resolveScene(file, script, null);
   const v = momentOf(s, 2.25 + 1).view;
   assert.deepEqual([Math.round(v.x), Math.round(v.y), Math.round(v.mpu * 1280)], [1234, -56, 7500]);
   // A group's key where its marks stand: the inspector line says a key moves it from there.
@@ -526,7 +524,7 @@ test("Keys: a camera key from the picture as it stands, at beat + offset, locked
   assert.equal(g.status, 200, g.refused);
   file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   assert.equal(file.groups[0]!.keys.length, 3);
-  assert.match(whatMoves(resolveScene(file, script, route, {}, {}), "g", 6) ?? "", /^key at zwei \+1\.5/);
+  assert.match(whatMoves(resolveScene(file, script, null), "g", 6) ?? "", /^key at zwei \+1\.5/);
 });
 
 // ---- The five repairs (#384 to #388) -----------------------------------------------------------------------------------
@@ -560,7 +558,7 @@ test("German: what the checks and refusals say reaches the owner in German; what
   const { handEditProblems } = await import("../src/studio/evidence.ts");
   const { resolve: resolveScene } = await import("../src/scene/model.ts");
   const { Studio } = await import("../src/studio/journal.ts");
-  const s = resolveScene(sceneFile, script, route, {}, {});
+  const s = resolveScene(sceneFile, script, null);
   const said = [
     ...paceProblems(s, [{ group: "g", from: 3.5, to: 4.9, top: 149 }] as unknown as Parameters<typeof paceProblems>[1]),
     ...(["water", "land"] as const).flatMap((want) => groundProblems(s, Array.from({ length: 8 }, (_, i) => ({ group: "g", element: "ship", want, mark: 1, from: i, to: i + 0.4, at: [10, 20] })) as unknown as Parameters<typeof groundProblems>[1])),
@@ -616,7 +614,7 @@ test("Session: undo asks before it takes back the agent's step; an action that r
 test("Editor in Chrome: a click never frees the camera and Play shows the film; the agent's change appears, named; a dead server is said, and trying again works", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const { Studio } = await import("../src/studio/journal.ts");
   const dir = inventedProject();
-  const { server, url } = await startStudio(dir, { look: {} });
+  const { server, url } = await startStudio(dir);
   servers.push(server);
   const p = await drive(`${url}?scene=s`, after);
   const free = () => p.value<boolean>("studio.free()");

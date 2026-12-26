@@ -1,17 +1,15 @@
 /**
  * Ships on water, troops on land, along the whole film (the owner's ask, 8 Dec 2026): every mark of a scene is followed
- * ten times a second and the ground under its centre is looked up on the built stage. Water is what the painted
- * picture shows as water at that camera: sea and lake cells (relief flags 4 and 1); a river as the smoothed line the
- * painted look draws, as wide as it is drawn at that camera; and close up, on a stage fine enough for real banks
- * (cells of 30 m or less), the river cells (flag 2) once the banks are drawn. A float (boat, ship, raft, swimming horse) whose centre is on land fails;
+ * ten times a second and the ground under its centre is looked up on the built stage. Water is sea and lake cells
+ * (relief flags 4 and 1); a river as a smoothed line whose width follows the camera; and close up, on a stage of cells of
+ * 30 m or less, the river cells (flag 2), which are what the picture shows as the river. The line's width is the check's
+ * own measure, not read from the picture. A float (boat, ship, raft, swimming horse) whose centre is on land fails;
  * so does a counter, camp, fire or elephant on water, unless its group says it is afloat then (`afloat`, with why).
  * Only what can be seen counts: marks inside the picture, while the scene is on screen (`on_screen`).
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { riverWidth } from "../web/ground.ts";
-import { smoothLines } from "../web/ground-shapes.ts";
-import { BANKS_MAX_CELL, banksIn } from "../web/painted.ts";
+import { smooth, smoothLines } from "../web/ground-shapes.ts";
 import { GROUND_OF } from "./placement.ts";
 import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
 
@@ -20,15 +18,22 @@ export const STEP = 0.1;
 /** The film's layout: 720 units on the short side, 1280 on the long. */
 const [UW, UH] = [1280, 720];
 
-/** The ground of a built stage, as the picture draws it. */
+/** The coarsest stage cell whose river cells are the river: on coarser ones a river a few cells wide wobbles. */
+const BANKS_MAX_CELL = 30;
+/** How far the river cells count instead of the line: 0 at 70 m a unit and beyond, 1 at 40 m and closer. */
+export const banksIn = (mpu: number) => smooth((70 - mpu) / 30);
+/** A river line's width in layout units: thin at the threshold, growing with the logarithm of the land above. */
+const riverWidth = (km2: number, min: number, mpu: number) => (0.45 + 0.42 * Math.log2(Math.max(1, km2 / min))) * Math.min(2.2, Math.max(1, Math.sqrt(70 / mpu)));
+
+/** The ground of a built stage, as the check sees it. */
 export interface DrawnGround {
   cell: number;
-  /** A sea or lake cell (flags 4, 1): drawn as water at every camera. */
+  /** A sea or lake cell (flags 4, 1): water at every camera. */
   wet: (x: number, y: number) => boolean;
-  /** A river cell (flag 2): drawn as water only where the stage paints real banks. */
+  /** A river cell (flag 2): water close up, on a fine stage. */
   riverCell: (x: number, y: number) => boolean;
   banks: boolean;
-  /** Distance in metres to the nearest painted river line, and that line's drainage there (km²). */
+  /** Distance in metres to the nearest river line, and that line's drainage there (km²). */
   river: (x: number, y: number, within: number) => { d: number; km2: number } | null;
   km2Min: number;
 }
@@ -49,7 +54,7 @@ export function drawnGround(root: string, stage: string): DrawnGround {
     : { km2Min: 1, lines: [] };
   const B = 2000;
   const buckets = new Map<string, [number, number, number, number, number][]>();
-  // The lines as the painted look draws them: simplified and rounded (smoothLines), each point with its drainage.
+  // The lines simplified and rounded (smoothLines), each point with its drainage.
   for (const l of rivers.lines.length ? smoothLines(rivers as never) : [])
     for (let i = 0; i + 1 < l.length; i++) {
       const [a, b] = [l[i]!, l[i + 1]!];
@@ -76,12 +81,12 @@ export function drawnGround(root: string, stage: string): DrawnGround {
   return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min };
 }
 
-/** Is the picture water here at this camera: a wet cell, or inside the painted river line as drawn at `mpu`. */
+/** Is it water here at this camera: a wet cell, or inside the river line as wide as it is at `mpu`. */
 export function waterAt(g: DrawnGround, x: number, y: number, mpu: number): boolean {
   if (g.wet(x, y)) return true;
-  // Close up on a stage with real banks, the banks are the river (they fade in as the line fades out).
+  // Close up on a fine stage, the river's cells are the river.
   if (g.banks && banksIn(mpu) >= 0.5) return g.riverCell(x, y);
-  // The widest line the stage draws, to bound the search; then the line's own half-width where it is nearest.
+  // The widest line there is, to bound the search; then the line's own half-width where it is nearest.
   const widest = riverWidth(1e7, g.km2Min, mpu) * 1.6 * mpu / 2;
   const r = g.river(x, y, widest);
   return !!r && r.d <= (riverWidth(r.km2, g.km2Min, mpu) * 1.6 * mpu) / 2;

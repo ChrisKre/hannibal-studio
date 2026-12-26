@@ -9,7 +9,6 @@ import { dirname, join, resolve } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { type Borders, FADE_KM, holds, placeRealms, type RealmFile, realmProblems, smoothLine, snapToRiver, type Xy } from "../src/map/realms.ts";
-import { HANNIBAL, themeFor, THEMES } from "../src/web/theme.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const P = { lon0: 0, lat0: 0, k0: 1 };
@@ -86,22 +85,13 @@ test("Realms: a realm file names lines, sides, kinds and edges that exist", () =
   for (const p of ["east: twice", "east: no border line nowhere", "x: side north not in sides", "x: years", "x: say why the shape is drawn so"]) assert.ok(problems.includes(p), `${p} in ${problems.join("; ")}`);
 });
 
-test("Realms: the Hannibal campaign's realm file holds against data/map/borders.json, the facts and the theme", () => {
+test("Realms: the Hannibal campaign's realm file holds against data/map/borders.json and the facts", () => {
   const b = JSON.parse(readFileSync(join(ROOT, "data", "map", "borders.json"), "utf8")) as Borders;
   const file = JSON.parse(readFileSync(join(ROOT, "data", "map", "realms", "hannibal.json"), "utf8")) as RealmFile;
   assert.deepEqual(realmProblems(file, b), []);
   for (const a of file.areas) for (const f of a.facts) assert.ok(existsSync(join(ROOT, "content", "facts", `${f}.json`)), `${a.id}: no fact ${f}`);
-  for (const key of Object.values(file.sides)) assert.ok(HANNIBAL.realms.colours[key], `no realm colour ${key}`);
   for (const l of b.lines) assert.ok(/^[a-z0-9-]+$/.test(l.id) && l.points.every(([lon, lat]) => Math.abs(lon) <= 180 && Math.abs(lat) <= 90), l.id);
   const campaign = JSON.parse(readFileSync(join(ROOT, "data", "map", "campaign.json"), "utf8"));
   const placed = placeRealms(file, b, campaign.projection, 218);
   assert.ok(placed.length >= 10 && placed.every((a) => a.ring.length >= 3 && a.ring.every((p) => p.every(Number.isFinite))));
-});
-
-test("Realms: the campaign stage gets its own theme, other stages the house theme", () => {
-  const t = themeFor(THEMES.hannibal!, "campaign");
-  assert.ok(t.crisp && t.coast && t.grade, "the Gilded ground");
-  assert.notDeepEqual(t.sea, HANNIBAL.sea);
-  assert.deepEqual(themeFor(THEMES.hannibal!, "alps").sea, HANNIBAL.sea);
-  assert.deepEqual(themeFor(THEMES.hannibal!, null).heights, HANNIBAL.heights);
 });

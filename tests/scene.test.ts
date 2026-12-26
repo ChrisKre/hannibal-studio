@@ -1,29 +1,17 @@
 /**
- * The scene: beat times, the route over the ground, moments from the scene file and the second alone, and frames that
- * come out byte for byte the same. Invented data with known answers, in temporary folders, on free ports.
+ * The scene: beat times, the route over the ground, moments from the scene file and the second alone. Invented data with known answers.
  */
 import assert from "node:assert/strict";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { afterEach, test } from "node:test";
-import { buildFrom, Grid, type StageConfig } from "../src/map/build.ts";
-import { chromePath, drawInChrome } from "../src/map/stills.ts";
+import { test } from "node:test";
+import { Grid } from "../src/map/build.ts";
 import { leastCost, lineOf, tobler } from "../src/map/route.ts";
-import { sceneSite } from "../src/scene/command.ts";
 import { along, beatTimes, FALL, momentOf, resolve as resolveScene, type RouteFile, type SceneFile, type Script, timeOf, words } from "../src/scene/model.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const made: string[] = [];
-afterEach(() => {
-  while (made.length) rmSync(made.pop()!, { recursive: true, force: true });
-});
-const temp = () => {
-  const d = mkdtempSync(join(tmpdir(), "studio-scene-"));
-  made.push(d);
-  return d;
-};
 
 const script: Script = {
   title: "Invented",
@@ -138,125 +126,25 @@ test("Moment: follows from the scene and the second alone, in any order, with kn
   assert.throws(() => resolveScene({ ...sceneFile, camera: [sceneFile.camera[1]!, sceneFile.camera[0]!] }, script, route), /comes before/);
 });
 
-/** An invented stage with the test scene on it, built as the real one is: a ridge with a notch. */
-function inventedSite(): { dir: string; mapDir: string } {
-  const dir = temp();
-  // An invented stage: a ridge with a notch, built as the real one is.
-  const step = 1 / 1200;
-  const [width, height] = [360, 240];
-  const z = new Float32Array(width * height).map((_, c) => {
-    const [x, y] = [(c % width) / width, Math.floor(c / width) / height];
-    return 2000 - 1600 * Math.abs(x - 0.5) * 2 - 300 * Math.exp(-((y - 0.5) ** 2) / 0.01) + 200 * y;
-  });
-  const cfg: StageConfig = {
-    projection: { lon0: 7.05, lat0: 45.0, k0: 1 },
-    stage: { west: -6000, east: 6000, south: -3375, north: 3375, cell: 50 },
-    water: { west: -9000, east: 9000, south: -6000, north: 6000, cell: 100, riverKm2: 1, plain: { radius: 500, relief: 20, km2: 50 } },
-    tiles: [],
-    saddle: { start: "invented", radius: 3000, minDepth: 50 },
-    relief: { azimuth: 315, altitude: 45, flat: 160, top: 4000 },
-  };
-  const built = buildFrom(cfg, { width, height, west: 6.9, north: 45.1, step, z, water: new Uint8Array(width * height) }, { lon: 7.05, lat: 45.0 });
-  const mapDir = join(dir, "data", "cache", "map", "test");
-  mkdirSync(mapDir, { recursive: true });
-  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
-  for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
-  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
-  writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
-  writeFileSync(join(dir, "data", "map", "test.route.r.json"), JSON.stringify(route));
-  return { dir, mapDir };
-}
-
-test("Frames: the same second drawn twice, and in two runs of headless Chrome (GPU off), gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const { dir, mapDir } = inventedSite();
-  const site = sceneSite(dir, "test", "/web/render.ts", ROOT);
-  // 2.6 s: a mark falling, the danger mood breathing, a text; 6 s: the camera moving, the arrow, snow coming.
-  const query = "scene=s&t=2.6,6,2.6&w=640&h=360";
-  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), query, 120000, site);
-  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), query, 120000, site);
-  assert.equal(a.length, 3);
-  assert.equal(a[0], a[2], "the same second drawn twice in one page differs");
-  assert.notEqual(a[0], a[1]);
-  assert.deepEqual(a, b);
-  assert.ok(existsSync(join(dir, "a", "s-2s600.png")));
+test("Options: a light is one of three; npm may have kept its name; the old looks are refused", async () => {
+  const { lightArg, lightQuery } = await import("../src/scene/command.ts");
+  assert.deepEqual(lightArg(["stills", "s", "2", "--light", "day"], {}), { light: "day", rest: ["stills", "s", "2"] });
+  assert.deepEqual(lightArg(["s", "2"], {}), { rest: ["s", "2"] });
+  assert.throws(() => lightArg(["--light", "noon"], {}), /day, evening, golden/);
+  // Without the `--` (PowerShell drops it) npm keeps the option: the value arrives as a bare word, the name in the environment.
+  assert.deepEqual(lightArg(["stills", "s", "2", "day"], { npm_config_light: "true" }), { light: "day", rest: ["stills", "s", "2"] });
+  assert.throws(() => lightArg(["s"], { npm_config_light: "true" }), /--light takes one of/);
+  for (const old of ["--look", "--layer", "--counters", "--signs"]) assert.throws(() => lightArg(["s", old, "painted"], {}), /one look, the block style/);
+  assert.throws(() => lightArg(["s", "painted"], { npm_config_look: "true" }), /one look, the block style/);
+  assert.deepEqual([lightQuery(), lightQuery("golden"), lightQuery("noon")], ["", "&light=golden", ""]);
 });
 
-test("Painted look: the same second gives the same bytes twice and in two runs; it differs from fresco and by light; a layer draws alone", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const { dir, mapDir } = inventedSite();
-  const site = sceneSite(dir, "test", "/web/render.ts", ROOT);
-  const hashOf = (line: string) => line.split(" ")[1];
-  const query = "scene=s&t=2.6,6,2.6&w=640&h=360&look=painted";
-  const a = await drawInChrome(ROOT, mapDir, join(dir, "a"), query, 120000, site);
-  const b = await drawInChrome(ROOT, mapDir, join(dir, "b"), query, 120000, site);
-  assert.equal(a.length, 3);
-  assert.equal(a[0], a[2], "the same second drawn twice in one page differs");
-  assert.notEqual(hashOf(a[0]!), hashOf(a[1]!));
-  assert.deepEqual(a, b);
-  assert.ok(existsSync(join(dir, "a", "s-painted-2s600.png")));
-  const one = async (extra: string) => hashOf((await drawInChrome(ROOT, mapDir, join(dir, "c"), `scene=s&t=2.6&w=640&h=360${extra}`, 120000, site))[0]!);
-  const [fresco, golden, woods, ground] = [await one(""), await one("&look=painted&light=golden"), await one("&look=painted&layer=woods"), await one("&look=painted&layer=ground")];
-  // The other counter style, and the sheet of every sign (counters, hero state, standards, sheets, lettering), twice.
-  const [worn, signs, signsAgain] = [await one("&look=painted&counters=wood-worn"), await one("&look=painted&signs=1"), await one("&look=painted&signs=1")];
-  assert.equal(signs, signsAgain, "the sign sheet differs between two runs");
-  const all = [hashOf(a[0]!), fresco, golden, woods, ground, worn, signs];
-  assert.equal(new Set(all).size, all.length, "fresco, the rungs, the single layers, the counter styles and the sign sheet must be different pictures");
-  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&counters=wood-worn", 120000, site), /go with --look painted/);
-  assert.ok(existsSync(join(dir, "c", "s-painted-golden-2s600.png")) && existsSync(join(dir, "c", "s-painted-woods-2s600.png")));
-  await assert.rejects(drawInChrome(ROOT, mapDir, join(dir, "d"), "scene=s&t=1&w=64&h=36&light=day", 120000, site), /fresco has one light/);
-});
-
-test("Painted look: the command's options; land and woods are the layers marked invented", async () => {
-  const { FILM_LOOK, lookArgs, lookQuery, LAYER_IDS } = await import("../src/scene/command.ts");
-  assert.deepEqual(lookArgs(["stills", "s", "2", "--look", "painted", "--light", "day"]), { look: { look: "painted", light: "day" }, rest: ["stills", "s", "2"] });
-  assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"]).look, {});
-  assert.equal(lookQuery({}), "");
-  assert.equal(lookQuery({ look: "painted", layer: "woods" }), "&look=painted&layer=woods");
-  assert.throws(() => lookArgs(["--light", "day"], {}), /goes with --look blocks or --look painted/);
-  assert.throws(() => lookArgs(["--look", "mosaic"], {}), /fresco, painted/);
-  assert.deepEqual(lookArgs(["--look", "painted", "--counters", "wood-worn", "--signs"]).look, { look: "painted", counters: "wood-worn", signs: true });
-  assert.throws(() => lookArgs(["--counters", "wood-worn"], {}), /go with --look painted/);
-  // Without the `--` (PowerShell drops it) npm keeps the options: the values arrive as bare words, the names in the environment.
-  const kept = { npm_config_look: "true", npm_config_light: "true", npm_config_signs: "true" };
-  assert.deepEqual(lookArgs(["stills", "s", "2", "painted", "day"], kept), { look: { look: "painted", light: "day", signs: true }, rest: ["stills", "s", "2"] });
-  assert.deepEqual(lookArgs(["rhone-uebergang", "painted"], { npm_config_look: "true" }), { look: { look: "painted" }, rest: ["rhone-uebergang"] });
-  assert.deepEqual(lookArgs(["s", "--look", "painted"], { npm_config_look: "true" }).rest, ["s"]);
-  assert.throws(() => lookArgs(["s"], { npm_config_look: "true" }), /--look takes one of/);
-  assert.deepEqual(lookArgs(["s", "2"], {}), { look: {}, rest: ["s", "2"] });
-  // The film's look is blocks: films, stills and the editor draw it unless told otherwise; a light goes with it, layers do not.
-  assert.equal(FILM_LOOK, "blocks");
-  assert.deepEqual(lookArgs(["stills", "s"], {}, FILM_LOOK).look, { look: "blocks" });
-  assert.deepEqual(lookArgs(["stills", "s", "--light", "day"], {}, FILM_LOOK).look, { look: "blocks", light: "day" });
-  assert.deepEqual(lookArgs(["stills", "s", "--layer", "woods"], {}, FILM_LOOK).look, { look: "painted", layer: "woods" });
-  assert.throws(() => lookArgs(["s", "--look", "blocks", "--layer", "woods"], {}), /goes with --look painted/);
-  assert.deepEqual(lookArgs(["stills", "s", "--look", "fresco"], {}, FILM_LOOK).look, {});
-  assert.deepEqual(lookArgs(["stills", "s", "fresco"], { npm_config_look: "true" }, FILM_LOOK).look, {});
-  assert.throws(() => lookArgs(["s", "--look", "fresco", "--light", "day"], {}, FILM_LOOK), /goes with --look blocks or --look painted/);
-  assert.throws(() => lookArgs(["--look", "painted", "--counters", "bronze"]), /wood-worn, wood-clean/);
-  const { counterSize } = await import("../src/web/signs.ts");
-  assert.deepEqual([counterSize(40, true), counterSize(40, false)], [15, 19]);
-  assert.ok(Math.abs(counterSize(6.5, false) - 25.65) < 1e-9 && counterSize(3, false) === counterSize(6.5, false));
+test("Typefaces: each file is the one its README records", async () => {
   const { createHash } = await import("node:crypto");
-  const readme = readFileSync(join(ROOT, "src", "web", "fonts", "README.md"), "utf8");
-  for (const f of (await import("../src/web/theme.ts")).HANNIBAL.fonts.files) {
-    const sha = createHash("sha256").update(readFileSync(join(ROOT, "src", "web", "fonts", f.file))).digest("hex");
-    assert.ok(readme.includes(sha), `${f.file} is not the file its README records`);
-  }
-  const { LAYERS } = await import("../src/web/painted.ts");
-  assert.deepEqual(LAYERS.map((l) => l.id), LAYER_IDS);
-  assert.deepEqual(LAYERS.filter((l) => l.invented).map((l) => l.id), ["land", "woods"]);
-  const { HANNIBAL, RUNGS } = await import("../src/web/theme.ts");
-  assert.equal(HANNIBAL.light, "evening");
-  for (const r of RUNGS) assert.ok(HANNIBAL.lights[r].sun[0] < 0, `${r}: the sun stands in the west`);
+  const dir = join(ROOT, "src", "web", "fonts");
+  const readme = readFileSync(join(dir, "README.md"), "utf8");
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".ttf"))) assert.ok(readme.includes(createHash("sha256").update(readFileSync(join(dir, f))).digest("hex")), f);
 });
-
-function hasChrome(): boolean {
-  try {
-    chromePath();
-    return true;
-  } catch {
-    return false;
-  }
-}
 
 test("A scene without a route: named places, groups on a line, the light track and smoke, from the second alone", () => {
   const file: SceneFile = {

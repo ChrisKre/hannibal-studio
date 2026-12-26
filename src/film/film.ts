@@ -26,7 +26,7 @@ import { cpus, tmpdir, totalmem } from "node:os";
 import { basename, join } from "node:path";
 import { once } from "node:events";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
-import { FILM_LOOK, loadScene, lookArgs, type LookArgs, lookQuery, needsThree, sceneSite } from "../scene/command.ts";
+import { lightArg, lightQuery, loadScene, needsThree, sceneSite } from "../scene/command.ts";
 import { shownSpans } from "../scene/ground-check.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { body, CARD_FLAGS, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
@@ -57,7 +57,8 @@ export interface FilmOptions {
   workers: number;
   /** Frames per chunk at most; 10 s at 30 fps unless said. */
   chunk: number;
-  look: LookArgs;
+  /** One rung of the light ladder all through, whatever the time track says. */
+  light?: string;
   /** Draw with the graphics card (a measurement, not a release). */
   card?: boolean;
   /** Burned into every frame: DRAFT while a scene is a draft (#15). */
@@ -172,7 +173,7 @@ export async function renderJobs(root: string, site: ReturnType<typeof sceneSite
   });
   await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
   const port = (server.address() as AddressInfo).port;
-  const query = `w=${o.w}&h=${o.h}&fps=${o.fps}${o.mark ? `&mark=${encodeURIComponent(o.mark)}` : ""}${lookQuery(o.look)}`;
+  const query = `w=${o.w}&h=${o.h}&fps=${o.fps}${o.mark ? `&mark=${encodeURIComponent(o.mark)}` : ""}${lightQuery(o.light)}`;
   const pages = Array.from({ length: Math.max(1, Math.min(o.workers, jobs.length)) }, (_, i) => {
     const profile = mkdtempSync(join(tmpdir(), "studio-film-"));
     const proc = spawn(chromePath(), [...(o.card ? CARD_FLAGS : CHROME_FLAGS), `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${port}/?worker=${i}&${query}`], { stdio: "ignore" });
@@ -257,7 +258,7 @@ const option = (rest: string[], name: string): string | undefined => {
 
 export async function film(root: string, args: string[]): Promise<number> {
   try {
-    const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    const { light, rest } = lightArg(args);
     const card = rest.includes("--card");
     if (card) rest.splice(rest.indexOf("--card"), 1);
     const size = option(rest, "--size") ?? "3840x2160";
@@ -269,7 +270,7 @@ export async function film(root: string, args: string[]): Promise<number> {
     const from = option(rest, "--from");
     const to = option(rest, "--to");
     const outArg = option(rest, "--out");
-    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, look, card, mark: card ? "TEST" : undefined };
+    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, light, card, mark: card ? "TEST" : undefined };
     if (!(fps > 0 && Number.isInteger(fps))) throw new Error("--fps takes a whole number");
     if (!(workers >= 1)) throw new Error("--workers takes a number from 1");
     const [sub, ...names] = rest;
@@ -281,8 +282,8 @@ export async function film(root: string, args: string[]): Promise<number> {
       writeFileSync(r.file.replace(/\.mp4$/, ".report.json"), JSON.stringify(rep, null, 2) + "\n");
       console.log(`${rep.file}  ${r.frames} frames in ${r.chunks} chunks, ${workers} workers, ${rep.wall_seconds} s (${rep.seconds_per_minute} s a minute of film; setup ${rep.setup_seconds} s, ${rep.seconds_per_frame} s a frame per worker)  sha256 ${r.sha256}`);
     };
-    const site = sceneSite(root, "campaign", "/web/film.ts");
-    if (look.look === "blocks") needsThree(site);
+    const site = sceneSite(root, "/web/film.ts");
+    needsThree(site);
     if (sub === "cards") {
       const [episode, ...only] = names;
       if (!episode) throw new Error("film cards EPISODE [CARD…]");

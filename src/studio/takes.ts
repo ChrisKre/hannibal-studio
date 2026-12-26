@@ -13,6 +13,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, 
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { type SceneFile } from "../scene/model.ts";
+import { stillName } from "../scene/still-name.ts";
 import { Studio } from "./journal.ts";
 import { applyAll, type Change, type Context, type Files, fileText, type Op, Refused, replay, type Seg, type Who } from "./ops.ts";
 
@@ -326,7 +327,7 @@ export const takeClip = (set: string, label: string) => `renders/takes/${set}/${
  * renderer, so a take's frame follows from its files and the second alone, as a scene's does.
  */
 export async function takeStills(root: string, set: string, size = { w: 1280, h: 720 }, clips = false): Promise<string[]> {
-  const { FILM_LOOK, sceneStills } = await import("../scene/command.ts");
+  const { sceneStills } = await import("../scene/command.ts");
   const { clip } = await import("./tools.ts");
   const takes = takeSet(root, set);
   if (!takes.length) throw new Refused(`no takes in set "${set}"`);
@@ -346,10 +347,10 @@ export async function takeStills(root: string, set: string, size = { w: 1280, h:
         } else lines.push(`no clip of ${label}: ffmpeg is not here`);
         if (r === root) rmSync(join(root, "renders", "studio", "clips"), { recursive: true, force: true });
       }
-      await sceneStills(r, scene, seconds, size, tmp, { look: FILM_LOOK });
+      await sceneStills(r, scene, seconds, size, tmp);
       for (const t of seconds) {
         // The name the renderer gives a still (stillName in src/web/render.ts).
-        cpSync(join(tmp, `${scene}-${FILM_LOOK}-${t.toFixed(3).replace(".", "s")}.png`), join(root, takeStill(set, label, t)));
+        cpSync(join(tmp, stillName(scene, t)), join(root, takeStill(set, label, t)));
         lines.push(takeStill(set, label, t));
       }
     } finally {

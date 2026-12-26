@@ -1,4 +1,4 @@
-# Typefaces of the painted look
+# Typefaces
 
 The studio draws with its own copies, so every machine draws the same letters ([style guide](../../../docs/style.md#lettering)). Both are under the SIL Open Font License 1.1, which allows use, bundling and redistribution with its notice; the licence texts lie beside the files.
 

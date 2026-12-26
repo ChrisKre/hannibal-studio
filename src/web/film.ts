@@ -1,15 +1,15 @@
 /**
  * The film page (#15, #332): a worker in headless Chrome that asks the server for chunks of frames, draws each frame
  * from its scene and second alone, and sends its pixels out as a Blob (raw RGBA) to the encoder. It keeps the last
- * scene it loaded, so the chunks of one scene in a row paint its stage once.
+ * scene it loaded, so the chunks of one scene in a row prepare its stage once.
  *
- * Query: worker=N&w=3840&h=2160&fps=30, the look as in render.ts, and mark=DRAFT for the mark burned into every frame.
+ * Query: worker=N&w=3840&h=2160&fps=30, light as in render.ts, and mark=DRAFT for the mark burned into every frame.
  * A job is { id, scene, first, count } (frames of a scene) or { id, card, first, count } (frames of a card, src/scene/cards.ts,
  * counted from the card's start).
  */
 import { momentOf } from "../scene/model.ts";
 import type { Card } from "../scene/cards.ts";
-import type { BlockView } from "./block-view.ts";
+import { type BlockView, dropBlocks } from "./block-view.ts";
 import { drawCard, loadCard } from "./cards.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
@@ -50,12 +50,12 @@ async function main(): Promise<void> {
     if ("done" in job) break;
     const key = job.scene ? `scene:${job.scene}` : `card:${JSON.stringify(job.card)}`;
     if (held?.key !== key) {
-      held = null; // let the last stage go before the next is painted
+      held = null;
       // Several scenes may share a stage: it is kept until a job needs another one.
       const stage = job.card?.stage ?? (await (await fetch(`/content/scenes/${job.scene}.json`)).json() as { stage: string }).stage;
-      if (look.look === "blocks" && shown !== null && stage !== shown) await (await import("./block-view.ts")).dropBlocks();
+      if (shown !== null && stage !== shown) await dropBlocks();
       shown = stage;
-      let blocks: BlockView | undefined;
+      let blocks: BlockView;
       if (job.scene) {
         const { scene, assets } = await loadScene(job.scene, look);
         blocks = assets.blocks;
@@ -65,7 +65,7 @@ async function main(): Promise<void> {
         blocks = card.assets.blocks;
         held = { key, draw: (t) => drawCard(ctx, card, t, W, H) };
       }
-      if (blocks) await fetch("/drawer", { method: "POST", body: blocks.drawer });
+      await fetch("/drawer", { method: "POST", body: blocks.drawer });
     }
     for (let k = 0; k < job.count; k++) {
       // The film's own clock: frame i is second i / fps, whichever worker draws it.
