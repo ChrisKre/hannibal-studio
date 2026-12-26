@@ -32,6 +32,8 @@ Decided 26 December 2026, **not built**. Where the rules, the rounds of pictures
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec; replaces the [Gilded look](#realms-on-the-campaign-map) |
 | A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |
 | Roads and villages show on the campaign map, a spotlight falls on the land the narrator speaks about, and fog covers what the acting side does not know | Decided 26 Dec. **No fact backs the roads and villages drawn so far** |
+| A walled city in close view: a solid wall with a visible face, battlements and towers that follows the real hill, higher and thicker than life so that blocks can stand on it. Units man the walls in a single file and stand on the towers. A breach is made of pieces that fall and leave rubble ([sieges](design/sieges-and-cities.md)) | Decided 26 Dec, on the pictures of Saguntum. **No fact backs walls, towers or engines yet** |
+| Pieces for a siege: battering ram under a shed, siege tower, stone thrower, bolt thrower, wooden screens, burning javelin | Decided 26 Dec. A scene shows one only with a fact |
 | Who gives way and who breaks is a claim and needs a fact | Decided |
 
 ### The pieces
@@ -81,7 +83,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the [hatched fields](#hatched-land) stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | Open since [elements-on-screen](design/elements-on-screen.md); to be measured with the real renderer |
-| Towns, camps, bridges and siege works | Being designed with the 3D campaign map ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
+| How do camps and bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 
 ## What the code draws today: the painted look
 
@@ -293,6 +295,6 @@ Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#
 
 | Element | Where |
 |---|---|
-| Walled towns | Open, [#144](https://github.com/ChrisKre/hannibal-studio/issues/144) |
+| Walled towns | Decided for the [block style](#the-block-style) on 26 December 2026; none in the painted look ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)) |
 | Houses as small signs, camp fires with smoke | Dropped by the owner; embers only where a beat names fires |
 | Themes for other campaigns | When a campaign is planned |

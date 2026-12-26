@@ -9,7 +9,8 @@
  * open by a crash is still on disk; the page offers to resume or discard it.
  *
  *   GET  /scenes.json              the scene list
- *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object
+ *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object; worked out
+ *                                  in a thread of its own (src/studio/checks.ts, #429)
  *   GET  /elements?scene=&target=  what a group could be drawn as instead: released first, drafts marked (#252)
  *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
  *   POST /session/apply            {ops, note?} as one batch by the owner; with ?checks=later (also undo, redo, discard)
@@ -32,6 +33,7 @@ import { ELEMENTS } from "../scene/elements.ts";
 import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
 import { soundRoute } from "../sound/serve.ts";
+import { checksInThread } from "./checks.ts";
 import { getThing } from "./inspect.ts";
 import { Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
@@ -212,7 +214,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       if (url.pathname === "/checks" && req.method === "GET") {
         const id = url.searchParams.get("scene") ?? "";
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
-        return send(res, 200, { checks: checksOf([id]) });
+        return send(res, 200, { checks: { [id]: await checksInThread(root, id) } });
       }
       if (url.pathname.startsWith("/session/") && req.method === "POST") {
         const what = url.pathname.slice(9);
