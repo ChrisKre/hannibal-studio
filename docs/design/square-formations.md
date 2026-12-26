@@ -1,6 +1,6 @@
 # Design topic: formations made of small squares
 
-**Status: open.** Map and Scene lanes, December 2026. Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). It follows [formations](formations.md) and [the adventure moments](adventure-moments.md). Nothing here is decided or built.
+**Status: the look is picked, the rest is open, nothing is built.** On 26 December 2026 the owner chose **D, blocks with the counter's mark, and 1, the portrait square for Hannibal** ("Yes let's go with your recommendation: D 1"). How the pieces march, fight and stand on the campaign map is shown in the [third round](#third-round-the-blocks-in-the-field) and waits for his answer. Map and Scene lanes. Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). It follows [formations](formations.md) and [the adventure moments](adventure-moments.md).
 
 ## The owner's direction
 
@@ -44,6 +44,41 @@ A clip of 16 seconds shows version A: march out of a wood, form a line, charge, 
 
 After this round D is recommended over A, because the owner asked for more depth and D loses nothing of the sign. The commander stays 1. Units now have a little light of their own; in the shade of the cliff they are better but still the hardest to read.
 
+## Third round: the blocks in the field
+
+The owner asked to see D + 1 in several scenes, a guard around Hannibal, single people, the ground, the campaign map and all kinds of troops. The moving pictures are on the canvas ["Blocks in the field"](https://claude.ai/artifact/5gr17yPhRRx2dFSqT6wPvS) (private to the owner) and in the project files (`map-depth/blocks-field/`, with the throw-away code).
+
+![Valley, mountains, wood before and after, river, missiles, foot, horse, guard, campaign map](square-formations/field.jpg)
+
+**Proposed rules, all open:**
+
+- **Block = troops, round piece = one person, portrait = a main character.** A round piece carries a sign (messenger, scout, standard bearer, guide) or a letter for a named person.
+- **Hannibal's guard: eight small gold-rimmed blocks.** They ride before and behind him, stand in a ring when he halts, and open it for a messenger. Four on the campaign map. No fact describes his guard, so it is a guess and must be marked as one.
+- **Hiding:** the blocks go dark and flat, and trees or rocks cover them. A dashed line shows the viewer where they are; it is a sign for the viewer, not a thing on the ground.
+- **Ground:** a block stands on the real height and tilts with it, sinks when it swims, leaves a trodden trail, and shares the one sun. A narrow path makes two files.
+- **Campaign map:** a unit stays closed and small. One unit stands for the whole army on wide maps; the kinds of troops appear when the camera is near.
+
+### The kinds of troops
+
+![Twelve kinds of troops](square-formations/troops.jpg)
+
+| Kind | Blocks | Moves | Rests on |
+|---|---|---|---|
+| Foot | 25, closed, the cross | Slowly, in line, pushes | [punic-line-at-cannae](../../content/facts/punic-line-at-cannae.json) |
+| Light troops | 12 small, loose, a dart | Out in front, throw, fall back | [cannae-cavalry-fight-on-foot](../../content/facts/cannae-cavalry-fight-on-foot.json) |
+| Balearic slingers | As light troops, a stone | Low, fast stones | [africa-spain-troop-exchange](../../content/facts/africa-spain-troop-exchange.json) |
+| Heavy horse | 12 long blocks, the slash | Fast, in a mass, around the flank | [hasdrubal-turns-on-the-rear](../../content/facts/hasdrubal-turns-on-the-rear.json) |
+| Numidian horse | 12 small long blocks, loose | Circle, throw, turn away, never close up | [numidians-keep-allied-horse-busy](../../content/facts/numidians-keep-allied-horse-busy.json) |
+| Elephants | 4 large blocks with tusks | Heavily, push others aside | [livy-column-order](../../content/facts/livy-column-order.json) |
+| Baggage | Small crates in a long line | Cannot fight | [column-attacked](../../content/facts/column-attacked.json) |
+| Legion | 9 groups of 4 with gaps, like a chessboard | In groups; gaps close in the fight | Cannae was deeper than usual: [maniples-deeper-than-usual](../../content/facts/maniples-deeper-than-usual.json) |
+| Gauls | As foot, uneven rows and heights | Less in step | The unevenness is a drawing choice |
+| Archers | 12 small, a bow | High, slow arcs | **No source in the library** ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) |
+
+Roman horse and Roman light troops use the same shapes in red. The numbers of blocks mean nothing.
+
+**What the scenes invent:** the place of the ambush in the mountains, which joins two attacks Polybius tells apart ([column-attacked](../../content/facts/column-attacked.json), [rocks-rolled](../../content/facts/rocks-rolled.json)), and its ledge (the ground was levelled along it), the river (drawn into the plain of Cannae), the whole fight at the wood, the order of the units on the map near Placentia, the order of march behind Hannibal, the route over the Alps (one of the disputed ones), and every number of fallen blocks. The fight of the foot follows Cannae in outline only.
+
 ## How editing would work
 
 **One unit stays one thing**, as today's counter is. The squares are never placed by hand: each one's place follows from the unit's settings and the second. That also keeps the rule that a frame follows from the scene file and its second alone.
@@ -55,7 +90,7 @@ After this round D is recommended over A, because the owner asked for more depth
 | Change the way of a march | Drags points of the path; the column follows the ground by itself | all |
 | Decide what it does | Picks a verb for a time: march, form line, charge, hold, give way, break, regroup | all |
 | Say how a fight goes | Sets who gives way, when, and how hard it is. The squares do the rest | all |
-| Change the kind of troops | Swaps the sign | A; in B and C the pennant |
+| Change the kind of troops | Picks another kind; shape, spacing and way of moving change with it | D (picked) |
 | Move the commander | Drags his square; another face is a setting | portrait |
 | Move a single square | Not possible, on purpose | none |
 
@@ -70,6 +105,7 @@ Measured heights of the same Alpine valley, raised 1.55 times, with cliffs in in
 ## Measured
 
 - 5.1 s a frame and browser at 1920 × 1080 (drawn 1.2 times larger), four browsers at once on 4 cores without a graphics card. The trees and the shadows cost most; neither was optimised. In the second round, with only the trees near the picture drawn, 2.5 s at 1120 × 630 (drawn 1.25 times larger), four browsers at once.
+- Third round, 1120 × 630 (drawn 1.25 times larger), four browsers at once: 0.7 to 1 s a frame on open ground and the campaign map, 1.5 s in the mountains, 2.6 to 3.6 s among many trees.
 - Not measured: the owner's PC, 4K, whether two runs give the same bytes, the pace rule for the march and the charge.
 
 ## Rules this needs
@@ -81,10 +117,14 @@ Measured heights of the same Alpine valley, raised 1.55 times, with cliffs in in
 ## Weak points
 
 - Units in the shade of a cliff are hard to read, also with the little light of their own they got in the second round.
-- Horse and foot move the same. Horse should be faster and looser.
-- Wide campaign maps were not tried. There a unit should stay a closed counter.
+- On a very wide map (640 km across) the kinds of troops can hardly be told apart; the side can.
+- In a dense fight the marks break up, and the two sides are then told apart by colour alone.
+- Straight, even ranks can look stiff when a unit turns.
 
 ## Questions for the owner
 
-1. **Which unit?** Recommended: D, blocks with the counter's mark; A is the flat version of the same idea.
-2. **Which commander?** Recommended: 1, the portrait square.
+Answered on 26 December: the unit is D, the commander is 1.
+
+1. **The proposed rules of the third round:** block for troops, round piece for one person, portrait for main characters, eight guards. Right?
+2. **Archers:** research them first ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)), or leave them out until a video needs them? Recommended: leave them out.
+3. **Next:** a real passage of an episode in this look, as the test before anything is built?
