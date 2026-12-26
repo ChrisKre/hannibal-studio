@@ -47,7 +47,7 @@ The campaign map can also hand over to the siege: the camera falls on Saguntum a
 ## Open for the owner
 
 1. **The colour of Saguntum.** Violet is recommended: it stands out from stone, fire and Carthage's green. Orange is close to fire and to gold; stone white gets lost on the walls. Syracuse and Massalia are stone grey here and also need a colour once they matter.
-2. **The size of the cities** on the wide map.
+2. **The size of the cities** on the wide map: proposals in [the campaign map in the block style](campaign-map-blocks.md#size).
 3. **Which other cities** are important enough for a model.
 
 ## Measured
