@@ -10,7 +10,7 @@ One lane per thread. A thread stays inside its lane's folders, and asks the owni
 |---|---|---|---|
 | Library | The owner's books in the private library (`HANNIBAL_LIBRARY`, never git): Word, PDF, scans and photos turned into page-numbered passages; `library/free/` downloads | Facts | Research: passages to cite |
 | Research | `content/sources/`, `content/facts/`; rivals, open questions, `contradiction` issues | Wording for viewers, where things sit on the map | Script: verified facts. Scene: places and dates as facts |
-| Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list. `content/episodes/` (span, question, threads, status up to `review`) and the pronunciation list for names. `content/series/plan.json`, the series plan (the showrunner, its one writer). `content/beatsheets/`, how each episode is told (the dramaturg, its one writer; approved by the owner before the script) | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
+| Script | `content/scripts/`: German beats, each with `see` and its facts; read aloud; the description's source list. `content/episodes/` (span, question, threads, status `outline` and `draft`; `review` comes with the owner's yes to the Film) and the pronunciation list for names. `content/series/plan.json`, the series plan (the showrunner, its one writer). `content/beatsheets/`, how each episode is told (the dramaturg, its one writer; approved by the owner before the script) | Facts (ask Research), pictures | Scene: beats and their order. Export: subtitle text |
 | Map | Elevation data and `data/provenance.json`, relief, rivers from heights, coastlines, the look of the ground (painted today, [block style](design/square-formations.md) decided); campaign map and stages; stills | What moves, camera, moods, timing, labels and popups placed in a scene | Scene: the ground and the look |
 | Scene | The visual brief (storyboard, `content/briefs/`), approved by the owner before the scene; `content/scenes/` and their drawing: armies, troops, routes, moods, camera, labels, popups, captions, timing from beats | The ground (Map), what is true (Research), the editing interface (Studio app) | Studio app: what can be drawn and changed. Export: a scene that plays |
 | Studio app | The episode pages and the series overview (Artifact pages until the editor exists); the page the owner works in: play button and timeline, scene list, inspector for labels, popups, captions and camera; saving to the scene files | What a scene can hold (Scene), fact text (Research) | The owner |
@@ -42,7 +42,7 @@ Taste (the look, the tone, the final wording) stays with the owner. How the role
 
 ## Workflow
 
-- **Issues** are of five kinds, each with a template: `story`, `bug`, `contradiction`, `chore`, `discussion`. Larger themes are `epic`s that link their stories. An agent starts a story only when it is labelled `ready`.
+- **Issues** are of five kinds, each with a template: `story`, `bug`, `contradiction`, `chore`, `discussion`. Larger themes are `epic`s that link their stories. An agent starts an issue when it is labelled `ready`, or on the owner's word in the thread; the thread then sets the label. A story without a current film gets the milestone of its film and no `ready` ([decisions](decisions.md), 26 Dec).
 - **Open ideas are `discussion` issues.** An idea the owner has but has not defined yet (a new rule, a new role, a change to how facts are checked) gets an issue labelled `discussion` and its lane, mirrored in a page under `docs/design/` marked **open**, like [agent-scene-authoring](design/agent-scene-authoring.md). Work goes on meanwhile under the current rules: agents add findings to the page, but never decide the idea, build on it, or treat it as a rule. The owner decides; the pull request that writes the outcome into [decisions.md](decisions.md) closes the issue. A gate is approved for what exists, so an open idea never holds up a gate: approve it and link the discussion.
 - **Milestones** are videos ("1 Half minute", "2 Alps video", "3 Cannae"). Each lane has its own stories in them; the steps of [plan.md](plan.md) are stories, and hand-overs between lanes are **gates** (label `gate`, `needs-owner`). The active lanes are named in [plan.md](plan.md) (the limit of three was lifted on 15 Dec, [decisions](decisions.md)); a lane stops at its gates, other lanes go on. A milestone closes when the owner approves the video.
 - **Pull requests** fill the template in `.github/pull_request_template.md`. Threads and routines branch and open pull requests; they never push to `main` and never merge (the shell guard in `src/check/guard.ts` refuses both).
@@ -52,7 +52,7 @@ Taste (the look, the tone, the final wording) stays with the owner. How the role
 | Kind | Lives in | Written by |
 |---|---|---|
 | Decisions | [decisions.md](decisions.md), with the issue link | The PR that closes the `decision` issue |
-| Status of steps | [plan.md](plan.md), `npm run status` | The PR that ends a step |
+| Status of steps | [plan.md](plan.md), `npm run status` | See [Shared files](#shared-files) |
 | Lessons and surprises | Facts' hooks; `docs/findings/VIDEO.md` | The PR that learned them |
 | Resolved contradictions | Facts (rival or open question), with the issue link | The resolving PR |
 | Bugs | A test that failed before the fix | The fixing PR |
@@ -65,8 +65,8 @@ Each shared file has one writer, so parallel work does not collide.
 
 | File | Written by | Everyone else |
 |---|---|---|
-| [handover.md](handover.md) | The PR that ends a plan step, or a PR the owner asks for (who keeps it current is open: [quality-and-consistency](design/quality-and-consistency.md#questions-for-the-owner)) | Writes the **Handover** section of their pull request |
-| [plan.md](plan.md) "Built" and "Current step" | The PR that ends a plan step | Leaves it alone |
+| [handover.md](handover.md) | The weekly Product owner run, in a pull request of its own that waits for the owner. While it is off ([routines](routines.md)): the PR that ends a plan step, or one the owner asks for | Writes the **Handover** section of their pull request |
+| [plan.md](plan.md) "Built" and "Current step" | The same as the handover | Leaves it alone |
 | [plan.md](plan.md) steps, "Waiting for the owner" | The owner, or a PR they asked for | Proposes in the pull request |
 | `content/sources/` | The PR that adds a library document (`npm run sources`) | Merges `main` before opening a PR |
 | `content/verdicts/` | `npm run verdict` only | — |

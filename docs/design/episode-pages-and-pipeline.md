@@ -41,11 +41,11 @@ The truth stays in git, as decided on 7 Dec. An **episode file** (`content/episo
 |---|---|---|---|
 | `outline` | The episode has a span, a question and its events; no script yet | Research fills gaps; Script writes beats | Script lane, from the series outline |
 | `draft` | A script exists. Facts may be unverified, beats may be missing | **The video can be built already**: brief, scene, test voice, draft films. Every frame carries DRAFT, and TEST where content is invented | Script lane |
-| `review` | The script is complete. The fact-checker has judged every sentence; no `unsupported` sentence is left | The owner reads it aloud and goes through the questionable facts | Script lane, when the checks pass |
+| `review` | The script is complete. The fact-checker has judged every sentence; no `unsupported` sentence is left | The owner reads it aloud and goes through the questionable facts | The owner's yes to the Film (since 26 Dec) |
 | `locked` | The owner approved the script, every questionable fact and the sample. The script's words do not change any more | Final voice, final render, the DaVinci hand-off. A change reopens `review` | **The owner only**, through a pull request he approves |
 | `published` | The video is online | Facts it used are listed; if one changes later, the page says which published episode needs a correction note | **The owner only**, through a pull request with the release date and link |
 
-The step from `draft` to `review` is automatic once the checks allow it; the two steps that matter for the channel are the owner's.
+The step from `draft` to `review` was to be automatic once the checks allow it; since 26 Dec it comes with the owner's yes to the Film ([decisions](../decisions.md)). `npm run status` says "ready for review" when the checks allow it.
 
 ### What the page shows
 
@@ -104,7 +104,7 @@ Like the script's review, each beat's brief records which version of the beat it
 | 0.5 | **Series plan** for the episode: blocks and minutes, recap, introductions, threads, cliffhanger ([series-structure](series-structure.md), added 8 Dec) | Showrunner (Script lane, weekly run or by hand) | `content/series/plan.json` | Comments on the Series tab; approves the plan with the question | Episode firm |
 | 0.7 | **Beat sheet**: how the episode is told, link by link on its facts, before any sentence ([dramaturg](roles/dramaturg.md), added 17 Dec) | Dramaturg (Script lane) | `content/beatsheets/EPISODE.json` | **Approves the story**: one yes for the question, the series plan and the beat sheet | Series plan |
 | 1 | **Script**: German beats with facts, written from the approved beat sheet | Script lane (`script` skill) | Script, status `draft` | Comments on the page | Beat sheet approved |
-| 2 | **Script check**: every sentence against its passages | `fact-checker` agent | Review; status `review` once nothing is unsupported | — | `draft` |
+| 2 | **Script check**: every sentence against its passages | `fact-checker` agent | Review (status `review` comes later, with the yes to the Film) | — | `draft` |
 | 3 | **Visual brief** (storyboard) | Scene lane, asking Map | Brief per beat | **Approves the storyboard** | `draft` |
 | 4 | **Map work** the brief needs: stages, cities, coastlines | Map lane | Stages and stills | Sees stills when the look is new | `draft` |
 | 5 | **Scene file**: camera, counters, effects, words, timing | Scene lane (`scene` skill) | Scene; checks that every element names its facts | **Approves in the preview** (as gate G4) | Brief approved |
@@ -127,7 +127,7 @@ Steps 3 to 8 run while the script is still a draft: that is what `draft` is for.
 | 1. Where does the page live? | A private Artifact page like the book gate page · the studio app (`npm run preview`, editor in step 2) · GitHub issues only | **An Artifact page now**, because it works from the phone and already saves comments; move it into the studio app once the editor exists |
 | 2. Where does the status live? | On a new episode file · on the script | **On the episode file**: an episode has one status, even with several script drafts (A, B, C) |
 | 3. Who turns comments into issues? | The daily Read run (already does it for gate notes) · a new nightly Episode run · a thread the owner starts | **Add it to the Read run's gate-notes step**: one place that reads the owner's pages, no new schedule |
-| 4. Does `review` need the owner, or only the checks? | Automatic when the fact-checker finds nothing unsupported · the owner moves it | **Automatic**; the owner's work starts at `review` and ends at `locked` |
+| 4. Does `review` need the owner, or only the checks? | Automatic when the fact-checker finds nothing unsupported · the owner moves it | **Automatic** (*changed 26 Dec: with the yes to the Film*); the owner's work starts at `review` and ends at `locked` |
 | 5. Does the owner approve the storyboard beat by beat, or once per episode? | Per beat · per episode · only where the look is new | **Per episode, with ticks per beat for what he wants changed**: fits 8 hours a week |
 | 6. Who owns the narration? | Export (lanes say it renders and hands to DaVinci) · a new Voice lane · Script | **Export**, with names' pronunciation kept by Script; no new lane for one step |
 | 7. Where does the brief live? | Inside the scene file · a file of its own (`content/briefs/ID.json`) · inside the script | **A file of its own**: it is approved before the scene exists, and an agent writes the scene from it |

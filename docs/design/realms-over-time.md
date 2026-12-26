@@ -1,6 +1,6 @@
 # Design topic: realms coloured on the campaign map, over time
 
-**Status: open.** Nothing here is decided, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), still open for colours, kinds and edges. Tracked by the discussion issue [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
+**Status: the look is decided, the years are story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202).** The discussion was closed into it on 26 December 2026. The rest of this page is a proposal, but the owner asked to start with a snapshot of 218 BC (8 December 2026): built in [#205](https://github.com/ChrisKre/hannibal-studio/issues/205), open for kinds and edges. The closed discussion: [#199](https://github.com/ChrisKre/hannibal-studio/issues/199). Agents add findings here; they do not build on the ideas or decide them.
 
 How realms are drawn is decided: colour that fades inwards from a border of small blocks ([campaign-map-blocks](campaign-map-blocks.md), 26 December 2026, not built). The code still draws the [Gilded look](../painted-look.md#realms-on-the-campaign-map) of 8 December.
 
