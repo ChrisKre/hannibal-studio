@@ -67,6 +67,7 @@ Click an object, then **Replace**: a list from the element catalogue (`src/scene
 - **E10** (#256): "◆ Kamera hier" writes the picture as it stands (free camera) as a camera key with `keyHere` (`src/scene/keys.ts`), at beat + offset, with an ease and seconds to get there, locked.
 - **E11** (#257): "◆ Schlüssel hier" on a group keys its marks where they stand at that second, overriding the rule from there; the inspector says what moves it now (`whatMoves`). Words' in and out are their from and to (E5).
 - **E12** (#258): the ease of each camera key in the inspector; new keys take the ease picked beside "Kamera hier".
+- **Repairs** (#384 to #388, 26 December): the scene opens in the film's camera where it is first on screen; only a drag or the wheel begins the free view, which the picture names, and Play goes back to the film (Shift + Play or Shift + space stays; C switches). The wheel's limits follow the stage (`src/web/free-view.ts`). "ganz" fits any length, the camera is the first track. Notices over the picture stay until read. The page shows the agent's changes, and undo asks before it takes them back.
 
 ## User stories
 

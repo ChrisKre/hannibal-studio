@@ -3,6 +3,8 @@
  * shows that scene in the editor's view (src/web/editor.ts, grown out of the preview page): play, the time slider, the
  * beats, pan and zoom, stills drawn by headless Chrome, and the session (#248).
  */
+import { german } from "../studio/german.ts";
+
 interface SceneEntry {
   id: string;
   title: string;
@@ -59,7 +61,7 @@ async function list(): Promise<void> {
       el("td", {}, s.stage),
       el("td", { class: "num" }, s.seconds === null ? "–" : `${s.seconds.toFixed(1)} s`),
       el("td", { class: "num" }, s.beats === null ? "–" : String(s.beats)),
-      el("td", { class: s.problem ? "problem" : "" }, s.problem ?? "bereit"),
+      el("td", { class: s.problem ? "problem" : "" }, s.problem === null ? "bereit" : german(s.problem)),
     );
     if (!s.problem) tr.addEventListener("click", () => (location.href = sceneHref(s.id, look)));
     return tr;

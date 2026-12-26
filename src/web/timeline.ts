@@ -2,7 +2,8 @@
  * The editor's timeline (#255): the beats as a ruler, a track per object (camera, light, moods and realms each one
  * track of keys; every group, word, arrow, fight … its own), the second as a line. Click the ruler to go to a second,
  * a track's name to select its object, a key to select it and go there; drag a key or a bar's end to retime it.
- * Zoom with the buttons or Ctrl and the wheel; scroll sideways. The page owns the scene; this only draws and reports.
+ * Zoom with the buttons or Ctrl and the wheel; scroll sideways. "ganz" shows the whole scene at any
+ * length (#386). The page owns the scene; this only draws and reports.
  */
 import type { BeatTime } from "../scene/model.ts";
 import type { Obj } from "../studio/inspect.ts";
@@ -19,14 +20,14 @@ const CSS = `
 #timeline .head{display:flex;gap:8px;align-items:center;padding:4px 8px;border-bottom:1px solid #3b2a1e}
 #timeline .head b{color:#eadcc0;font-weight:600}
 #timeline .scroll{flex:1;overflow:auto;position:relative}
-#timeline .row{display:flex;height:18px;border-bottom:1px solid #2a1d15}
+#timeline .row{display:flex;width:max-content;min-width:100%;height:18px;border-bottom:1px solid #2a1d15}
 #timeline .row.sel{background:#3a2818}
 #timeline .name{position:sticky;left:0;z-index:2;width:150px;min-width:150px;background:#24190f;padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;box-sizing:border-box;border-right:1px solid #3b2a1e}
 #timeline .row.sel .name{background:#5a3a22;color:#f0d8a8}
 #timeline .lane{position:relative;flex:none;margin-left:8px}
 #timeline .row.ruler{position:sticky;top:0;z-index:3;height:20px;background:#2a1d15}
 #timeline .ruler .name{background:#2a1d15}
-#timeline .beat{position:absolute;top:0;bottom:0;border-left:1px solid #6b4c38;padding:0 4px;line-height:20px;color:#c8a878;white-space:nowrap;overflow:hidden;box-sizing:border-box;cursor:pointer}
+#timeline .beat{position:absolute;top:0;bottom:0;margin:0;border:0;border-left:1px solid #6b4c38;border-radius:0;padding:0 4px;line-height:20px;color:#c8a878;white-space:nowrap;overflow:hidden;box-sizing:border-box;cursor:pointer}
 #timeline .bar{position:absolute;top:4px;height:10px;background:#7a5a36;border-radius:2px}
 #timeline .bar.locked{background:#a07a3a}
 #timeline .end{position:absolute;top:2px;width:6px;height:14px;margin-left:-3px;cursor:ew-resize;touch-action:none}
@@ -54,7 +55,7 @@ export interface Track {
   bars: { o: Obj; from: number; to: number; locked: boolean }[];
 }
 
-/** The tracks of a scene's objects, in the order of the layer list; pure, for the page and the tests. */
+/** The tracks of a scene's objects, the camera first, then in the order of the layer list; pure, for the page and the tests. */
 export function tracks(objs: Obj[]): Track[] {
   const out: Track[] = [];
   const shared = new Map<string, Track>();
@@ -76,12 +77,20 @@ export function tracks(objs: Obj[]): Track[] {
     if (from?.second != null && to?.second != null) tr.bars.push({ o, from: from.second, to: to.second, locked: !!o.locked });
     for (const w of o.times) if (w.second !== null && (w.field !== "from" && w.field !== "to" ? true : !(from?.second != null && to?.second != null))) tr.marks.push({ o, field: w.field, second: w.second, locked: !!o.locked });
   }
-  return out;
+  return [...out.filter((x) => x.target.startsWith("camera/")), ...out.filter((x) => !x.target.startsWith("camera/"))];
 }
+
+/** Pixels left of second 0: a track's name and the gap after it. */
+const LEFT = 158;
+/** Pixels kept free after the last second. */
+const RIGHT = 20;
+/** Pixels a second that show the whole scene in a window this wide. */
+export const fitting = (width: number, seconds: number) => Math.max(0.01, (width - LEFT - RIGHT) / Math.max(1, seconds));
 
 export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
   document.head.append(el("style", {}, CSS));
-  let pps = 0; // pixels a second; 0 fits the width at the next draw
+  let pps = 0; // pixels a second
+  let whole = true; // the whole scene is shown, also after the window or the scene changes
   let seconds = 1;
   let beats: BeatTime[] = [];
   let objs: Obj[] = [];
@@ -95,7 +104,7 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
   host.append(el("div", { class: "head" }, el("b", {}, "Zeitleiste"), zoomOut, zoomIn, fit, extra), scroll);
   let t = 0;
   const x = (s: number) => s * pps;
-  const fitWidth = () => Math.max(20, (scroll.clientWidth - 160) / Math.max(1, seconds));
+  const fitWidth = () => fitting(scroll.clientWidth, seconds);
 
   const drag = (h: HTMLElement, onDrop: (second: number) => void, onClick: () => void) => {
     h.addEventListener("pointerdown", (e) => {
@@ -118,8 +127,8 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
   };
 
   const draw = () => {
-    if (!pps) pps = fitWidth();
-    const W = `${Math.ceil(x(seconds)) + 20}px`;
+    if (whole) pps = fitWidth();
+    const W = `${Math.floor(x(seconds)) + RIGHT}px`;
     const ruler = el("div", { class: "lane", style: `width:${W};height:20px` });
     for (const b of beats) {
       const d = el("div", { class: "beat", style: `left:${x(b.start)}px;width:${x(b.end - b.start)}px`, title: b.text }, b.id);
@@ -154,30 +163,32 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       rows.push(el("div", { class: `row${sel ? " sel" : ""}`, "data-track": tr.target }, name, lane));
     }
     scroll.replaceChildren(...rows, now);
+    now.style.height = `${rows.reduce((h, r) => h + r.offsetHeight, 0)}px`;
     place();
   };
   const place = () => {
-    now.style.left = `${158 + x(t)}px`;
-    now.style.height = `${scroll.scrollHeight}px`;
+    now.style.left = `${LEFT + x(t)}px`;
   };
   const zoom = (f: number, around = t) => {
     const before = x(around) - scroll.scrollLeft;
-    pps = Math.min(400, Math.max(fitWidth() / 2, pps * f));
+    pps = Math.min(400, Math.max(fitWidth(), pps * f));
+    whole = pps <= fitWidth();
     draw();
     scroll.scrollLeft = x(around) - before;
   };
   zoomIn.addEventListener("click", () => zoom(1.5));
   zoomOut.addEventListener("click", () => zoom(1 / 1.5));
   fit.addEventListener("click", () => {
-    pps = 0;
+    whole = true;
     draw();
   });
+  new ResizeObserver(() => whole && Math.abs(pps - fitWidth()) > 1e-3 && draw()).observe(scroll);
   scroll.addEventListener(
     "wheel",
     (e) => {
       if (!e.ctrlKey) return;
       e.preventDefault();
-      zoom(Math.exp(-e.deltaY * 0.002), (e.clientX - scroll.getBoundingClientRect().left + scroll.scrollLeft - 150) / pps);
+      zoom(Math.exp(-e.deltaY * 0.002), (e.clientX - scroll.getBoundingClientRect().left + scroll.scrollLeft - LEFT) / pps);
     },
     { passive: false },
   );
@@ -193,8 +204,8 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       t = second;
       place();
       // Keep the line in sight while playing.
-      const px = 150 + x(t);
-      if (px < scroll.scrollLeft + 150 || px > scroll.scrollLeft + scroll.clientWidth - 20) scroll.scrollLeft = Math.max(0, px - 150 - scroll.clientWidth / 3);
+      const px = LEFT + x(t);
+      if (!whole && (px < scroll.scrollLeft + LEFT || px > scroll.scrollLeft + scroll.clientWidth - RIGHT)) scroll.scrollLeft = Math.max(0, px - LEFT - scroll.clientWidth / 3);
     },
   };
 }

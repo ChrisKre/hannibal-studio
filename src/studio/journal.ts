@@ -79,6 +79,15 @@ export interface StudioOptions {
   context?: Context;
 }
 
+/** An undo of a batch somebody else made, not yet allowed (#388). */
+export class NotYours extends Refused {
+  readonly entries: Entry[];
+  constructor(entries: Entry[]) {
+    super(`the last step is the ${entries[0]!.who}'s, not yours; say that it may be taken back`);
+    this.entries = entries;
+  }
+}
+
 export interface Outcome {
   batch: number;
   entries: Entry[];
@@ -132,6 +141,11 @@ export class Studio {
     return Object.entries(snap.files)
       .filter(([, s]) => shaOf(join(this.root, s.file)) !== s.current)
       .map(([id]) => id);
+  }
+
+  /** A scene's file as it is now, by sha256; "" when there is none. */
+  sha(id: string): string {
+    return /^[\w-]+$/.test(id) ? shaOf(this.sceneFile(id)) : "";
   }
 
   private guardOutside(ids: string[]): void {
@@ -225,12 +239,16 @@ export class Studio {
     return { ids, files, snap: this.snapshot() };
   }
 
-  /** Takes the last batch back. Undefined if there is nothing to undo. */
-  undo(): Outcome | undefined {
+  /**
+   * Takes the last batch back. Undefined if there is nothing to undo. With `by`, a batch somebody else made is refused
+   * (`NotYours`): the editor asks the owner before it takes back what the agent did (#388).
+   */
+  undo(opts: { by?: Who } = {}): Outcome | undefined {
     const j = this.journal();
     const last = j.entries[j.entries.length - 1];
     if (!last) return undefined;
     const entries = j.entries.filter((e) => e.batch === last.batch);
+    if (opts.by && last.who !== opts.by) throw new NotYours(entries);
     const { ids, files, snap } = this.step(entries, true);
     j.entries = j.entries.filter((e) => e.batch !== last.batch);
     j.redo.push(...entries);

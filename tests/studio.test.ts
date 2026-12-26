@@ -164,7 +164,7 @@ test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slid
   const list = await child(url);
   assert.match(list, /3 Szenen in content\/scenes\/, 1 bereit/);
   assert.match(list, /href="\/\?scene=s"/);
-  assert.match(list, /stage other is not built/);
+  assert.match(list, /Die Bühne other ist auf diesem Rechner noch nicht gebaut\. Im Terminal: npm run map -- build other/);
   const scene = await child(`${url}?scene=s`);
   assert.match(scene, /id="back"/);
   assert.match(scene, /Keine offene Sitzung/);
@@ -482,16 +482,18 @@ test("Replace: the elements a group may become, same family first; the replaceme
 
 test("Timeline: a track per object, keyed lists on one track; a word's in and out as a bar", async () => {
   const { objects } = await import("../src/studio/inspect.ts");
-  const { tracks } = await import("../src/web/timeline.ts");
+  const { fitting, tracks } = await import("../src/web/timeline.ts");
   const { resolve: resolveScene } = await import("../src/scene/model.ts");
   const s = resolveScene({ ...sceneFile, places: { furt: { at: [0, 0], why: "x" } } }, script, route, {}, {});
   const all = tracks(objects(s));
-  assert.deepEqual(all.map((t) => t.name), ["g · 3 counter.column", "„Tag 9“", "Kamera"]);
-  assert.deepEqual(all[0]!.marks.map((m) => [m.field, m.second]), [["keys/0", 0], ["keys/1", 3.5]]);
-  assert.deepEqual(all[1]!.bars.map((b) => [b.from, b.to]), [[0.5, 7.5]]);
-  assert.equal(all[1]!.marks.length, 0);
-  assert.deepEqual(all[2]!.marks.map((m) => m.o.target), ["camera/0", "camera/1"]);
-  assert.equal(all[2]!.target, "camera/0");
+  assert.deepEqual(all.map((t) => t.name), ["Kamera", "g · 3 counter.column", "„Tag 9“"]);
+  assert.deepEqual(all[1]!.marks.map((m) => [m.field, m.second]), [["keys/0", 0], ["keys/1", 3.5]]);
+  assert.deepEqual(all[2]!.bars.map((b) => [b.from, b.to]), [[0.5, 7.5]]);
+  assert.equal(all[2]!.marks.length, 0);
+  assert.deepEqual(all[0]!.marks.map((m) => m.o.target), ["camera/0", "camera/1"]);
+  assert.equal(all[0]!.target, "camera/0");
+  // "ganz" shows the whole scene at any length (#386): 158 px of names and 20 px of rest beside it.
+  for (const seconds of [8.5, 553.6, 1200]) assert.ok(Math.abs(fitting(861, seconds) * seconds - (861 - 178)) < 1e-6);
 });
 
 test("Keys: a camera key from the picture as it stands, at beat + offset, locked, in time order; a group key overrides the rule from there", async () => {
@@ -522,4 +524,212 @@ test("Keys: a camera key from the picture as it stands, at beat + offset, locked
   file = JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile;
   assert.equal(file.groups[0]!.keys.length, 3);
   assert.match(whatMoves(resolveScene(file, script, route, {}, {}), "g", 6) ?? "", /^key at zwei \+1\.5/);
+});
+
+// ---- The five repairs (#384 to #388) -----------------------------------------------------------------------------------
+
+test("Wheel: a turn changes the width by a few per cent, out to the whole stage and never with a jump", async () => {
+  const { zoomed, zoomLimits } = await import("../src/web/free-view.ts");
+  // As wide as the campaign stage, where the old limit cut 2,400 km to 154 km at the first turn.
+  const box = { west: -1.2e6, east: 1.2e6, south: -5e5, north: 5e5, cell: 500 };
+  const [near, far] = zoomLimits(box);
+  assert.equal(far * 1280, 2.4e6);
+  const start = { x: 0, y: 0, mpu: far };
+  for (const [delta, mode] of [[-100, 0], [-3, 1], [-1, 0]] as const) {
+    const v = zoomed(start, box, delta, mode, 0, 0);
+    assert.ok(v.mpu < far && v.mpu > far * 0.9, `${delta} in mode ${mode}: ${v.mpu / far}`);
+  }
+  let v = zoomed(start, box, -100, 0, 300, -100);
+  assert.ok(Math.abs(v.x + 300 * v.mpu - 300 * far) < 1e-6 && Math.abs(v.y + 100 * v.mpu - 100 * far) < 1e-6, "the point under the pointer stays");
+  for (let i = 0; i < 200; i++) v = zoomed(v, box, -100, 0, 0, 0);
+  assert.equal(v.mpu, near);
+  for (let i = 0; i < 200; i++) v = zoomed(v, box, 100, 0, 0, 0);
+  assert.equal(v.mpu, far, "and back out again");
+  // A scene camera outside the limits is not pulled to them.
+  assert.equal(zoomed({ x: 0, y: 0, mpu: far * 3 }, box, 100, 0, 0, 0).mpu, far * 3);
+  assert.equal(zoomed({ x: 0, y: 0, mpu: near / 3 }, box, -100, 0, 0, 0).mpu, near / 3);
+});
+
+test("German: what the checks and refusals say reaches the owner in German; what is unknown is shown and marked", async () => {
+  const { german, known } = await import("../src/studio/german.ts");
+  const { paceProblems } = await import("../src/scene/pace-check.ts");
+  const { groundProblems } = await import("../src/scene/ground-check.ts");
+  const { handEditProblems } = await import("../src/studio/evidence.ts");
+  const { resolve: resolveScene } = await import("../src/scene/model.ts");
+  const { Studio } = await import("../src/studio/journal.ts");
+  const s = resolveScene(sceneFile, script, route, {}, {});
+  const said = [
+    ...paceProblems(s, [{ group: "g", from: 3.5, to: 4.9, top: 149 }] as unknown as Parameters<typeof paceProblems>[1]),
+    ...(["water", "land"] as const).flatMap((want) => groundProblems(s, Array.from({ length: 8 }, (_, i) => ({ group: "g", element: "ship", want, mark: 1, from: i, to: i + 0.4, at: [10, 20] })) as unknown as Parameters<typeof groundProblems>[1])),
+    ...handEditProblems({ ...sceneFile, places: { furt: { at: [0, 0], locked: true } }, groups: [{ ...sceneFile.groups[0]!, locked: true }] } as unknown as SceneFile),
+  ];
+  assert.equal(said.length, 5);
+  // The refusals the page's own controls can meet, from the real journal.
+  const dir = inventedProject();
+  const st = new Studio(dir);
+  const refusal = (ops: unknown[]) => {
+    try {
+      st.apply(ops as Parameters<typeof st.apply>[0], "owner");
+    } catch (e) {
+      return said.push((e as Error).message);
+    }
+    assert.fail(`not refused: ${JSON.stringify(ops)}`);
+  };
+  refusal([{ op: "set", scene: "s", target: "texts/9", field: "text", value: "x" }]);
+  refusal([{ op: "move", scene: "s", target: "texts/0", by: [100, 100] }]);
+  refusal([{ op: "retime", scene: "s", target: "texts/0", at: undefined, from: "drei" }]);
+  refusal([{ op: "set", scene: "s", target: "texts/0", field: "text", value: "x" }, { op: "replace", scene: "s", target: "texts/0", element: "ship" }]);
+  refusal([{ op: "set", scene: "nichts", target: "texts/0", field: "text", value: "x" }]);
+  for (const l of sceneList(dir)) if (l.problem && l.id !== "broken") said.push(l.problem);
+  for (const text of said) assert.ok(known(text), `no German for: ${text}`);
+  assert.equal(german("something new"), "Meldung des Studios (englisch): something new");
+});
+
+test("Session: undo asks before it takes back the agent's step; an action that rests on an older file is refused", async () => {
+  const { Studio } = await import("../src/studio/journal.ts");
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  type State = { sha: string; agent: number; batches: number; last: { who: string; note: string | null }[] };
+  const look = async () => (await (await fetch(`${url}session?scene=s`)).json()) as State;
+  const before = (await look()).sha;
+  assert.equal(before, sha(join(dir, "content", "scenes", "s.json")));
+  await post(url, "session/apply", rename("Tag 10"));
+  // The agent works in another process, on the same journal.
+  new Studio(dir).apply([{ op: "set", scene: "s", target: "camera/1", field: "width_km", value: 14 }] as Parameters<InstanceType<typeof Studio>["apply"]>[0], "agent", { note: "näher heran" });
+  const now = await look();
+  assert.deepEqual([now.batches, now.agent, now.last.map((b) => [b.who, b.note])], [2, 1, [["owner", null], ["agent", "näher heran"]]]);
+  const asked = (await post(url, "session/undo")) as Awaited<ReturnType<typeof post>> & { theirs?: { who: string; note: string } };
+  assert.deepEqual([asked.status, asked.theirs?.who, asked.theirs?.note, asked.session.batches], [409, "agent", "näher heran", 2]);
+  assert.equal((await post(url, "session/undo?theirs=1")).session.batches, 1);
+  assert.equal((await post(url, "session/undo")).session.batches, 0);
+  // The same change sent twice, as after a lost answer: the second finds another file and changes nothing.
+  const base = (await look()).sha;
+  assert.equal((await post(url, `session/apply?scene=s&base=${base}`, rename("Tag 12"))).status, 200);
+  const twice = (await post(url, `session/apply?scene=s&base=${base}`, rename("Tag 13"))) as Awaited<ReturnType<typeof post>> & { stale?: boolean };
+  assert.deepEqual([twice.status, twice.stale, textOf(dir)], [409, true, "Tag 12"]);
+});
+
+/** A page in headless Chrome, driven over its debugging port: real clicks, drags, wheel and keys. */
+async function drive(address: string) {
+  const profile = mkdtempSync(join(tmpdir(), "studio-drive-"));
+  made.push(profile);
+  const child = spawn(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--remote-debugging-port=0", "--window-size=1280,900", "about:blank"], { stdio: "ignore" });
+  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 40): Promise<T> => {
+    for (const end = Date.now() + seconds * 1000; Date.now() < end; await new Promise((ok) => setTimeout(ok, 50))) {
+      const v = await f();
+      if (v) return v;
+    }
+    throw new Error(`waited ${seconds} s for ${what}`);
+  };
+  servers.push({ close: () => child.kill("SIGKILL") });
+  const port = await until("Chrome", () => {
+    try {
+      return readFileSync(join(profile, "DevToolsActivePort"), "utf8").split("\n")[0];
+    } catch {
+      return undefined;
+    }
+  });
+  const target = await until("a tab", async () => ((await (await fetch(`http://127.0.0.1:${port}/json`)).json()) as { type: string; webSocketDebuggerUrl: string }[]).find((x) => x.type === "page"));
+  const ws = new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((ok) => ws.addEventListener("open", ok));
+  let id = 0;
+  const open = new Map<number, (v: { result?: never; error?: { message: string } }) => void>();
+  ws.addEventListener("message", (m) => {
+    const v = JSON.parse(String(m.data));
+    open.get(v.id)?.(v);
+  });
+  const call = async (method: string, params: object = {}) => {
+    const n = ++id;
+    const v = await new Promise<{ result?: { result?: { value?: unknown }; exceptionDetails?: unknown }; error?: { message: string } }>((ok) => (open.set(n, ok as never), ws.send(JSON.stringify({ id: n, method, params }))));
+    if (v.error || v.result?.exceptionDetails) throw new Error(`${method}: ${JSON.stringify(v.error ?? v.result?.exceptionDetails)}`);
+    return v.result!;
+  };
+  const value = async <T>(js: string) => (await call("Runtime.evaluate", { expression: js, returnByValue: true, awaitPromise: true })).result!.value as T;
+  const mouse = (type: string, x: number, y: number, more: object = {}) => call("Input.dispatchMouseEvent", { type, x, y, button: "left", clickCount: 1, ...more });
+  const key = async (k: string, code: string, vk: number, modifiers = 0) => {
+    for (const type of ["keyDown", "keyUp"]) await call("Input.dispatchKeyEvent", { type, key: k, code, windowsVirtualKeyCode: vk, modifiers });
+  };
+  await call("Page.navigate", { url: address });
+  await until("the editor", () => value<boolean>("document.body?.dataset.ready === '1'"));
+  return { value, mouse, key, until, close: () => (ws.close(), child.kill("SIGKILL")) };
+}
+
+test("Editor in Chrome: a click never frees the camera and Play shows the film; the agent's change appears, named; a dead server is said, and trying again works", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const { Studio } = await import("../src/studio/journal.ts");
+  const dir = inventedProject();
+  const { server, url } = await startStudio(dir, { look: {} });
+  servers.push(server);
+  const p = await drive(`${url}?scene=s`);
+  const free = () => p.value<boolean>("studio.free()");
+  const view = () => p.value<{ x: number; y: number; mpu: number }>("studio.view()");
+  const notice = (subject: string) => p.value<string>(`document.querySelector('[data-subject="${subject}"]')?.innerText ?? ""`);
+  const widthOf = () => (JSON.parse(readFileSync(join(dir, "content", "scenes", "s.json"), "utf8")) as SceneFile).camera[1]!.width_km;
+  const press = (text: string) => p.value<boolean>(`(() => { const b = [...document.querySelectorAll("button")].find((x) => x.textContent === ${JSON.stringify(text)}); b?.click(); return !!b; })()`);
+  const c = await p.value<{ x: number; y: number }>("(() => { const r = document.querySelector('#stage canvas').getBoundingClientRect(); return { x: r.x + r.width / 4, y: r.y + r.height / 3 }; })()");
+  try {
+    // #384: it opens in the film's camera; a click leaves it there; a drag begins the free view, and the page says so.
+    assert.equal(await free(), false);
+    await p.mouse("mousePressed", c.x, c.y);
+    await p.mouse("mouseReleased", c.x, c.y);
+    assert.equal(await free(), false, "a click");
+    await p.mouse("mousePressed", c.x, c.y);
+    await p.mouse("mouseMoved", c.x + 40, c.y + 10, { buttons: 1 });
+    await p.mouse("mouseReleased", c.x + 40, c.y + 10);
+    assert.equal(await free(), true, "a drag");
+    assert.match(await p.value("document.querySelector('#view').innerText"), /Freie Ansicht · der Film ändert sich nicht/);
+    // #385: one small turn of the wheel is a small change.
+    const wide = (await view()).mpu;
+    await p.mouse("mouseWheel", c.x, c.y, { button: "none", deltaX: 0, deltaY: 100 });
+    const wider = await p.until("the wheel", async () => ((await view()).mpu !== wide ? (await view()).mpu : undefined));
+    assert.ok(wider / wide > 1 && wider / wide < 1.1, String(wider / wide));
+    // Shift and space play in the free view; space alone goes back to the film's camera and stays in it.
+    await p.key(" ", "Space", 32, 8);
+    assert.equal(await free(), true);
+    await p.key(" ", "Space", 32);
+    await p.key(" ", "Space", 32);
+    assert.equal(await free(), false, "Play shows the film");
+    await p.until("the film to run", () => p.value<boolean>("studio.time() > 0.3"));
+    assert.equal(await free(), false);
+    // Turning the wheel while it plays pauses the film.
+    await p.mouse("mouseWheel", c.x, c.y, { button: "none", deltaX: 0, deltaY: 100 });
+    await p.until("the free view", free);
+    assert.match(await p.value("document.querySelector('#bar button').innerText"), /Abspielen/);
+    await p.key("c", "KeyC", 67);
+    assert.equal(await free(), false);
+
+    // #386: the whole scene fits, the camera is the first track.
+    assert.ok(await p.value("(() => { const s = document.querySelector('#timeline .scroll'); return s.scrollWidth <= s.clientWidth; })()"));
+    assert.equal(await p.value("document.querySelectorAll('#timeline .name')[1].innerText"), "Kamera");
+    // Zoomed in and scrolled, the names stay at the left edge.
+    for (let i = 0; i < 6; i++) await press("+");
+    const left = "(() => { const s = document.querySelector('#timeline .scroll'); s.scrollLeft = 1e6; return [s.scrollLeft > 500, ...[...s.querySelectorAll('.name')].map((n) => Math.round(n.getBoundingClientRect().left - s.getBoundingClientRect().left))]; })()";
+    assert.deepEqual([...new Set(await p.value<unknown[]>(left))], [true, 0]);
+
+    // #388: the agent's change shows by itself, with whose it was; undo asks before it takes it back.
+    await p.value(`studio.apply(${JSON.stringify(rename("Tag 10").ops)})`);
+    new Studio(dir).apply([{ op: "set", scene: "s", target: "camera/1", field: "width_km", value: 14 }] as Parameters<InstanceType<typeof Studio>["apply"]>[0], "agent", { note: "näher heran" });
+    await p.until("the agent's change", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 14"), 10);
+    assert.match(await notice("outside"), /Der Agent hat etwas geändert: näher heran/);
+    await p.key("z", "KeyZ", 90, 2);
+    await p.until("the question", async () => /vom Agenten: näher heran.*Trotzdem zurücknehmen/s.test(await notice("change")), 10);
+    assert.equal(widthOf(), 14);
+    await press("Ja, zurücknehmen");
+    await p.until("the undo", () => widthOf() === 16, 10);
+    await p.until("the page after it", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 16"), 10);
+
+    // #387: a server that is gone is said, and stays said; once it is back, trying again makes the change.
+    await p.value("window.realFetch = window.fetch; window.fetch = () => Promise.reject(new TypeError('Failed to fetch')); 1");
+    await p.value(`studio.apply(${JSON.stringify(rename("Tag 12").ops)}).then(() => 1)`);
+    assert.match(await notice("change"), /Nicht gespeichert\. Das Studio antwortet nicht/);
+    await p.value("window.fetch = window.realFetch; 1");
+    assert.equal(textOf(dir), "Tag 10");
+    await p.value("document.querySelector('#bar input').dispatchEvent(new Event('input')); 1");
+    assert.match(await notice("change"), /Nicht gespeichert/, "a redraw does not write over it");
+    await press("Nochmal versuchen");
+    await p.until("the change", () => textOf(dir) === "Tag 12", 10);
+    await p.until("the notice to go", async () => (await notice("change")) === "", 10);
+  } finally {
+    p.close();
+  }
 });
