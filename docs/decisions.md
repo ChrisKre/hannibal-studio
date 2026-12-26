@@ -2,6 +2,17 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: one renderer; the old scenes come first
+
+Owner, 26 Dec, after trying the repaired editor: "I guess it works. But we're still using the old scenes. We need to fix that before we continue. We need to get rid of everything obsolete." The agent read this as the yes to the card "build one renderer now" and told him so.
+
+| Decision | Why |
+|---|---|
+| **One renderer draws the editor, the stills and the film** (WebGL2 with three.js, fixed version 0.170.0) | The block style needs ground, trees and shadows in one depth; two drawings would mean building it twice |
+| **The scenes move into blocks before other editor work goes on.** Order (the agent's): the Rhône crossing, close and whole ([#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435)); the river mouth and the campaign map ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)); stills and films ([#455](https://github.com/ChrisKre/hannibal-studio/issues/455)); then the painted and the fresco drawing are deleted ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) | Stills and films need the old drawing until the last scene has moved |
+| **The graphics card draws the editor. Films keep the rule of 5 December, card off,** until a test film shows that the same second gives the same bytes on the card | The wide campaign map failed that test once on his PC |
+| **No Rust for now** | Measured 25 December: the campaign build's time is reading files, which threads in TypeScript cure ([editor-performance](design/editor-performance.md)) |
+
 ## 26 December 2026: one map, one set of pieces
 
 Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending on the thread. Let's clear that up. All should use the latest block style and also the corresponding map. Let's get the straight and delete what's not true any more". At that moment three looks lay side by side (fresco and painted in the code, blocks as the new one), and within the block style three campaign maps, three kinds of close ground and two sets of colours.

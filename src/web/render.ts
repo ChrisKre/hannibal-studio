@@ -13,7 +13,7 @@ import type { Look } from "./theme.ts";
 
 /** The file name of a second: three decimals, so that 7 and 7.0 are the same picture. */
 export const stillName = (scene: string, t: number, look: Look = { look: "fresco" }) =>
-  `${scene}-${look.look === "painted" ? `painted-${look.light ? `${look.light}-` : ""}${look.layer ? `${look.layer}-` : ""}${look.counters ? `${look.counters}-` : ""}${look.signs ? "signs-" : ""}` : ""}${t.toFixed(3).replace(".", "s")}.png`;
+  `${scene}-${look.look === "blocks" ? "blocks-" : ""}${look.look === "painted" ? `painted-${look.light ? `${look.light}-` : ""}${look.layer ? `${look.layer}-` : ""}${look.counters ? `${look.counters}-` : ""}${look.signs ? "signs-" : ""}` : ""}${t.toFixed(3).replace(".", "s")}.png`;
 
 async function main(): Promise<void> {
   const q = new URLSearchParams(location.search);

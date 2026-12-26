@@ -16,10 +16,12 @@ import { sceneStills } from "../src/scene/command.ts";
 import type { RouteFile, SceneFile, Script } from "../src/scene/model.ts";
 import { checksInThread } from "../src/studio/checks.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
+import { drive } from "./drive.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const made: string[] = [];
 const servers: { close(): void }[] = [];
+const after = { made, servers };
 afterEach(() => {
   while (servers.length) servers.pop()!.close();
   while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
@@ -114,7 +116,7 @@ test("Studio: one server serves the list, any built stage and the page; it refus
   servers.push(server);
   const home = await fetch(url, { redirect: "manual" });
   assert.equal(home.status, 302);
-  assert.equal(home.headers.get("location"), "/?look=painted");
+  assert.equal(home.headers.get("location"), "/?look=blocks");
   const page = await (await fetch(`${url}?look=painted`)).text();
   assert.match(page, /src="\/web\/studio.ts"/);
   const listed = (await (await fetch(`${url}scenes.json`)).json()) as { scenes: { id: string }[] };
@@ -611,57 +613,12 @@ test("Session: undo asks before it takes back the agent's step; an action that r
   assert.deepEqual([twice.status, twice.stale, textOf(dir)], [409, true, "Tag 12"]);
 });
 
-/** A page in headless Chrome, driven over its debugging port: real clicks, drags, wheel and keys. */
-async function drive(address: string) {
-  const profile = mkdtempSync(join(tmpdir(), "studio-drive-"));
-  made.push(profile);
-  const child = spawn(chromePath(), [...CHROME_FLAGS, `--user-data-dir=${profile}`, "--remote-debugging-port=0", "--window-size=1280,900", "about:blank"], { stdio: "ignore" });
-  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 40): Promise<T> => {
-    for (const end = Date.now() + seconds * 1000; Date.now() < end; await new Promise((ok) => setTimeout(ok, 50))) {
-      const v = await f();
-      if (v) return v;
-    }
-    throw new Error(`waited ${seconds} s for ${what}`);
-  };
-  servers.push({ close: () => child.kill("SIGKILL") });
-  const port = await until("Chrome", () => {
-    try {
-      return readFileSync(join(profile, "DevToolsActivePort"), "utf8").split("\n")[0];
-    } catch {
-      return undefined;
-    }
-  });
-  const target = await until("a tab", async () => ((await (await fetch(`http://127.0.0.1:${port}/json`)).json()) as { type: string; webSocketDebuggerUrl: string }[]).find((x) => x.type === "page"));
-  const ws = new WebSocket(target.webSocketDebuggerUrl);
-  await new Promise((ok) => ws.addEventListener("open", ok));
-  let id = 0;
-  const open = new Map<number, (v: { result?: never; error?: { message: string } }) => void>();
-  ws.addEventListener("message", (m) => {
-    const v = JSON.parse(String(m.data));
-    open.get(v.id)?.(v);
-  });
-  const call = async (method: string, params: object = {}) => {
-    const n = ++id;
-    const v = await new Promise<{ result?: { result?: { value?: unknown }; exceptionDetails?: unknown }; error?: { message: string } }>((ok) => (open.set(n, ok as never), ws.send(JSON.stringify({ id: n, method, params }))));
-    if (v.error || v.result?.exceptionDetails) throw new Error(`${method}: ${JSON.stringify(v.error ?? v.result?.exceptionDetails)}`);
-    return v.result!;
-  };
-  const value = async <T>(js: string) => (await call("Runtime.evaluate", { expression: js, returnByValue: true, awaitPromise: true })).result!.value as T;
-  const mouse = (type: string, x: number, y: number, more: object = {}) => call("Input.dispatchMouseEvent", { type, x, y, button: "left", clickCount: 1, ...more });
-  const key = async (k: string, code: string, vk: number, modifiers = 0) => {
-    for (const type of ["keyDown", "keyUp"]) await call("Input.dispatchKeyEvent", { type, key: k, code, windowsVirtualKeyCode: vk, modifiers });
-  };
-  await call("Page.navigate", { url: address });
-  await until("the editor", () => value<boolean>("document.body?.dataset.ready === '1'"));
-  return { value, mouse, key, until, close: () => (ws.close(), child.kill("SIGKILL")) };
-}
-
 test("Editor in Chrome: a click never frees the camera and Play shows the film; the agent's change appears, named; a dead server is said, and trying again works", { skip: !hasChrome() && "Chrome not found" }, async () => {
   const { Studio } = await import("../src/studio/journal.ts");
   const dir = inventedProject();
   const { server, url } = await startStudio(dir, { look: {} });
   servers.push(server);
-  const p = await drive(`${url}?scene=s`);
+  const p = await drive(`${url}?scene=s`, after);
   const free = () => p.value<boolean>("studio.free()");
   const view = () => p.value<{ x: number; y: number; mpu: number }>("studio.view()");
   const notice = (subject: string) => p.value<string>(`document.querySelector('[data-subject="${subject}"]')?.innerText ?? ""`);

@@ -1,6 +1,6 @@
 # Style guide
 
-How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). It is **not built**: the studio's code still draws the painted look, which has a [page of its own](painted-look.md) and is not a model for anything new.
+How the videos look, so that twenty minutes of film look like one hand and nobody has to guess. There is **one look, the block style** (owner, 26 December 2026, [decisions](decisions.md)). The editor draws the Rhône crossing in it ([block-drawing](block-drawing.md)); the campaign map, stills by default and films still come in the painted look, which has a [page of its own](painted-look.md) and is not a model for anything new.
 
 Each row says where it stands:
 
@@ -91,7 +91,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the [hatched fields](painted-look.md#hatched-land) stay? | Drop them: they are flat paint and compete with the ink edges |
-| How much do units grow when the camera comes near? | Open since [elements-on-screen](design/elements-on-screen.md); to be measured with the real renderer |
+| How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
 | How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Hannibal's portrait in the kit is a stand-in. Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
 | How do camps and bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 

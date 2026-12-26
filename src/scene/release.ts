@@ -39,7 +39,7 @@ export interface Release {
 }
 
 /** The files whose change can change a canvas picture. */
-export const DRAWING_CODE = ["src/web/frame.ts", "src/web/signs.ts", "src/web/painted.ts", "src/web/theme.ts", "src/web/ground.ts", "src/scene/model.ts", "src/scene/canvas.ts", "src/scene/elements.ts"];
+export const DRAWING_CODE = ["src/web/frame.ts", "src/web/signs.ts", "src/web/painted.ts", "src/web/ground-shapes.ts", "src/web/effects.ts", "src/web/theme.ts", "src/web/ground.ts", "src/scene/model.ts", "src/scene/canvas.ts", "src/scene/elements.ts"];
 
 export const canvasesFile = (root: string) => join(root, "content", "elements", "canvases.json");
 export const releaseFile = (root: string, id: string) => join(root, "content", "releases", `${id}.json`);

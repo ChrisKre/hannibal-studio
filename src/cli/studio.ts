@@ -382,6 +382,7 @@ function queue(args: string[]): number {
 async function previewWith(args: string[]): Promise<number> {
   try {
     const { look, rest } = lookArgs(args, process.env, FILM_LOOK);
+    if (look.look === "blocks") throw new Error("the preview page draws no blocks; the editor does: npm run studio");
     return await preview(ROOT, rest.find((a) => !a.startsWith("--")) ?? "rhone-uebergang-nah", { open: !rest.includes("--no-open") && process.env.npm_config_open !== "", look });
   } catch (e) {
     return fail((e as Error).message);
