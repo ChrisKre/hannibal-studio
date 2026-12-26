@@ -19,7 +19,7 @@ Every agent starts from `AGENTS.md`, the plan and the handover, and is told they
 The day after this report the owner decided a new look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). It is decided, not built. What that changes here:
 
 - **The findings stand.** Checks, guards, evidence and issues do not depend on the look. The 15 issues closed on 25 December stay closed: none was closed because the painted look had solved it, and the recipes (#74) live on in [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) and [#306](https://github.com/ChrisKre/hannibal-studio/issues/306).
-- **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4, 7 and 9 have new recommendations.
+- **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4 and 9 have new recommendations; question 7 is answered.
 - **The rule on identical pictures** is no longer only about a fast preview: today's drawing cannot show the new look, so the film needs a new renderer too. In the [trial](block-renderer-trial.md) the same second gave the same bytes twice on one machine without a graphics card. With one it is not measured.
 - **The ground check** ([#382](https://github.com/ChrisKre/hannibal-studio/issues/382)) looks at one point per counter. A block unit covers an area, so its whole area must be checked.
 - **Old pictures look current.** Storyboard, element pictures, thumbnail and cards show the painted look. Another pull request marks the pages; until then nobody should read them as the look to build.
@@ -152,7 +152,7 @@ In the order of what they hold up. *Recommended answers in italics.*
 4. **Which lanes work after the workshops?** *Script and Research for episode 4; Map, Scene and Studio app for the block style's renderer and units; Export when a film can be drawn.*
 5. **When do Read, Verify, Propose and Product owner start again?** *Product owner now, with plan and handover as its new task. Verify and Read after #377 and #378, reading for the Alps before Cannae. Propose last, with corrected instructions.*
 6. **The rule table above: change the rules as proposed?** *Yes, all rows* ([#381](https://github.com/ChrisKre/hannibal-studio/issues/381)).
-7. **When are script and scenes of the Rhône half refined** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375))? *The script now, since it does not depend on the look. The scenes after the block style's renderer, so that they are not made twice. This would split the one pass the owner chose on 22 Dec.*
+7. **When are script and scenes of the Rhône half refined** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375))? **Answered 26 Dec:** the script now, the scenes once they can be drawn in the block style ([decisions](../decisions.md)).
 8. **Close the discussions #104, #199 and #226 as proposed?** *Yes.*
 9. **The half-minute scene breaks the pace rule in five moves.** *Leave it as a test scene in the old look and mark it a draft, so it stops warning about a film. Do not carry it over to the block style.*
 10. **Test content** ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19), with #20 and #33) has been `ready` since 6 Dec and nobody needed it. *Take `ready` away until a film does.*

@@ -14,6 +14,12 @@ Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of mov
 | **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
 | **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
 
+## 26 December 2026: the Rhône half's script now, its scenes in blocks later
+
+| Decision | Why |
+|---|---|
+| **The script of the Rhône half is refined now; its scenes wait until they can be drawn in the block style** (owner, 26 Dec, in the project chat, to the question whether the scenes should wait: "yes please until the blocks are redrawn"; [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). It replaces the one pass for both of 22 December | The script does not depend on the look. Scenes refined in the painted look would be made twice |
+
 ## 25 December 2026: a map from above with adventure moments, in a dark anime look
 
 | Decision | Why |
