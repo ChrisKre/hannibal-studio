@@ -23,7 +23,6 @@ Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-co
 - Chrome tests are skipped, not failed, where Chrome is missing: read the count of skipped tests. Some cloud sessions need `CHROME` to name a wrapper that adds `--no-sandbox`.
 - Merge `main` locally, not with GitHub's button: `docs/decisions.md` needs git's `union` driver ([lanes](lanes.md#shared-files)).
 - Node's type stripping refuses constructor parameter properties (`constructor(private x)`): write fields out.
-- Do not trust `docs/history/content/`: written from memory.
 
 ## Machine
 

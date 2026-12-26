@@ -292,4 +292,4 @@ Canvas 2D with repairs, Canvas 2D in a worker, WebGL2 for the ground only, WebGP
 
 ### How to repeat the measurements
 
-Throw-away code in `scratch/editor-perf/`; `node scratch/editor-perf/all.ts` runs everything in about 15 to 20 minutes and writes to `renders/editor-perf/` (not in git). The clean rule: measure with nothing else running, because the times swing by a quarter otherwise. For the block style: `scratch/editor-perf/block-parts.ts` (needs the trial's baked ground, see `scratch/block-trial/README.md`). Median of 2 frames per layer without a card and 12 with one.
+Throw-away code in `scratch/editor-perf/` (removed on 26 December, in git at `fefc4a6`); `node scratch/editor-perf/all.ts` runs everything in about 15 to 20 minutes and writes to `renders/editor-perf/` (not in git). The clean rule: measure with nothing else running, because the times swing by a quarter otherwise. For the block style: `scratch/editor-perf/block-parts.ts` (needs the trial's baked ground, see `scratch/block-trial/README.md`). Median of 2 frames per layer without a card and 12 with one.

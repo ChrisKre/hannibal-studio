@@ -422,7 +422,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 ```json
 {
-  "format": 1, "title": "…", "script": "alpen-30s-a", "stage": "alps",
+  "format": 1, "title": "…", "script": "…", "stage": "alps",
   "timing": { "words_per_minute": 130, "pause": 0.6, "tail": 1.5, "how": "…", "voice": true },
   "route": { "id": "col-clapier", "keys": [{ "at": "sperre +0.2", "seconds": 1.6, "to": 0.4 }] },
   "camera": [{ "at": "angriff +1", "seconds": 5, "look": { "route": 0.2 }, "width_km": 10 }],

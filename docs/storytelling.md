@@ -44,7 +44,7 @@ The videos will have a voice, so write for the ear, although for now captions sh
 - Once there is a voice, never write on screen what is being said at that moment. Subtitles are a separate file, for those who want them.
 - Leave pauses. A picture that changes in silence can be the strongest moment.
 
-The files are described in [scenes.md](scenes.md#scripts-and-times). Write a script in the editor with *Add… → Script*, or as a file. Read it with `./studio script NAME`.
+The files are described in [content.md](content.md). A script is a file in `content/scripts/`.
 
 ## Tones
 

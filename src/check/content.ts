@@ -553,9 +553,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
     for (const id of p.ids("scenes")) {
       try {
         const s = loadScene(p.root, id);
-        // The half-minute film of step 1 was made before the rule: its moves show as warnings until it is redone for episode 4.
-        const level = id === "alpen-30s-a" ? ("warning" as const) : ("error" as const);
-        out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level, where: `scenes/${id}`, text })));
+        out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
         // Intentions that name their story days: no army marches 50 km a day (the old march check).
         const ctx = { time: (w: string) => timeOf(w, s.beats), place: (q: Pos) => place(s.route, q, s.named) };
         out.push(...marchProblems(s.file.intents, s.file.groups, ctx).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));

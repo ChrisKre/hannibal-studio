@@ -218,7 +218,7 @@ test("Painted look: the command's options; land and woods are the layers marked 
   // Without the `--` (PowerShell drops it) npm keeps the options: the values arrive as bare words, the names in the environment.
   const kept = { npm_config_look: "true", npm_config_light: "true", npm_config_signs: "true" };
   assert.deepEqual(lookArgs(["stills", "s", "2", "painted", "day"], kept), { look: { look: "painted", light: "day", signs: true }, rest: ["stills", "s", "2"] });
-  assert.deepEqual(lookArgs(["alpen-30s-a", "painted"], { npm_config_look: "true" }), { look: { look: "painted" }, rest: ["alpen-30s-a"] });
+  assert.deepEqual(lookArgs(["rhone-uebergang", "painted"], { npm_config_look: "true" }), { look: { look: "painted" }, rest: ["rhone-uebergang"] });
   assert.deepEqual(lookArgs(["s", "--look", "painted"], { npm_config_look: "true" }).rest, ["s"]);
   assert.throws(() => lookArgs(["s"], { npm_config_look: "true" }), /--look takes one of/);
   assert.deepEqual(lookArgs(["s", "2"], {}), { look: {}, rest: ["s", "2"] });
