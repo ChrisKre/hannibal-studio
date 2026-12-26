@@ -23,7 +23,13 @@ This would replace two decisions in [decisions](../decisions.md): counters as pa
 
 ![Gauls hidden between trees and behind boulders; they rise and stones roll; they wade the river; two lines fighting](formations/embedded.jpg)
 
-Two clips, 14 and 15 seconds, are in the project files under `map-depth/formations/` (`ambush.mp4`, `fight.mp4`), with the throw-away code. All positions, boulders, trees and losses are invented for the test. The ambush is on the real ground of the Alps stage and in the tilted look; the fight is on the plain in look B.
+Two clips, 14 and 15 seconds, are in the project files under `map-depth/formations/` (`ambush.mp4`, `fight.mp4`), with the throw-away code. All positions, boulders, trees and losses are invented for the test. The ambush is on the real ground of the Alps stage, the fight on the plain. These first ambush pictures use the tilted camera, which the owner has since dropped.
+
+### From high above
+
+![The ambush straight from above (left) and with trees, men and mountains standing up a little (right)](formations/from-above.jpg)
+
+After the owner's decision for a high, top-down view the same ambush was drawn again. Hiding, rising, rolling stones and wading all still work, because men, trees and stones are drawn upright on a map seen from above. Left is look A, right look B with less lift than before (0.45 instead of 0.75). Clip of the right one: `ambush-from-above.mp4`. Recommended: the right one, because the woods read as woods and slopes stay visible.
 
 What the men do with the map:
 
@@ -37,6 +43,36 @@ What the men do with the map:
 | Light | Men and stones are lit from the map's side and cast shadows its way |
 
 What a fight can show without cracks: spears levelled before contact, each man thrusting in his own slow rhythm, men falling and staying where they fell, the next man stepping up, a line that bends, horse coming into the rear, one body breaking and running while its pennant falls.
+
+## Persons and trees (second round, open)
+
+![Hannibal and Scipio as mounted figures with a guard, a standard and a name](formations/heroes.jpg)
+
+A main person is a rider about three times as large as his men, with a cloak in his empire's colour, a crest, a standard and his name on a sheet. He is seen at once among his men, and the figure can point, ride and halt. This is an alternative to the standard with a helmet proposed in [elements on screen](elements-on-screen.md) ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)). On wide maps he would shrink to standard and name, not drawn yet. **Face, beard, armour, clothes, horse and the sign on the standard are invented.** One detail has a source: he lost the sight of an eye in 217 (`hannibal-loses-an-eye`), which could show from then on.
+
+![Today's prototype trees and three others on the same place](formations/trees.jpg)
+
+The owner does not like the first trees ("Now"). Three others were drawn: dense small crowns (closest to his reference pictures, recommended), round leafy trees, ragged firs. Men still hide in all three; in the round trees they are hardest to see.
+
+## The style has to change (third round, open)
+
+The owner, 25 December, after the heroes: formations stay and a hero like this is needed, but "the troops are 2D but the terrain 3D. It doesn't match." He wants a "cartoon almost anime style like look", with "2.5D elements to include depth". He asked to discuss what is possible.
+
+**Why it clashed:** the ground is shaded softly like a photograph, the men are flat stickers with an outline, and they were drawn from the side on a map seen from above. **What fixes it:** one drawing rule for everything on screen (flat colour, one hard shadow, one hard light, an ink edge), figures drawn from higher up, and the measured heights still shaping light and overlap.
+
+![Three directions, close up and in the mountains](formations/styles.jpg)
+
+| Direction | Good | Weak |
+|---|---|---|
+| **1 Clean cartoon (recommended)** | Men and ground match best; readable when small | Can look like a children's game if the heads stay large |
+| 2 Painted anime | Closest to an anime film's backgrounds | Figures stand out less; the yellow light is strong |
+| 3 Ink comic | Serious, historical, close to the present palette | Least anime; hatching may flicker when the camera moves (not tested) |
+
+**Next rounds:** direction 1 was matched to the adventure moments and rejected; then men in dark 3D were rejected too. The current idea is [formations of small squares](square-formations.md). The way there: [one style for the map and the moments](adventure-moments.md).
+
+**What it would replace:** palette A and the evening look (decided 6 and 7 December), and the drawing of the Gilded realms, which would have to be redone in the new rule. The empires' colours can stay; in these mock-ups they are brighter than the decided ones.
+
+**Not tried:** movement in this style, the campaign map, night and the light ladder, wide views, faces for a serious story, 4K. The mountains are a first try: rock and snow follow height and slope by invented limits.
 
 ## Findings
 
