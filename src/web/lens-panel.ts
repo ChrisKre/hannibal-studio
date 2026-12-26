@@ -4,8 +4,8 @@
  * same piece when it exists. Never in the film.
  */
 import { type LensItem, lensOf, SURE_COLOUR, SURE_WORD } from "../scene/lens.ts";
-import type { Scene, View } from "../scene/model.ts";
-import { drawLens, hitLens } from "./lens.ts";
+import type { Scene } from "../scene/model.ts";
+import { drawLens, hitLens, type Spot } from "./lens.ts";
 
 interface LensFact {
   id: string;
@@ -81,11 +81,11 @@ export function lensPanel(scene: Scene, redraw: () => void) {
       return on;
     },
     /** After the frame: the lens over it, and the panel kept to what is in the picture now. */
-    draw(ctx: CanvasRenderingContext2D, t: number, view: View, scale: number): void {
+    draw(ctx: CanvasRenderingContext2D, t: number, px: Spot, scale: number): void {
       if (!on) return;
       items = lensOf(scene, t);
       if (selected && !items.some((x) => x.id === selected!.id)) selected = undefined;
-      drawLens(ctx, items, view, scale, selected?.id);
+      drawLens(ctx, items, px, scale, selected?.id);
       // The panel changes only with what it shows, so a passage stays where it was scrolled while the film plays.
       const key = selected ? `sel:${selected.id}` : items.map((x) => x.id).join(",");
       if (key !== shown) {
@@ -97,11 +97,11 @@ export function lensPanel(scene: Scene, redraw: () => void) {
       downAt = [e.clientX, e.clientY];
     },
     /** A click (not a drag) on the canvas picks the thing under it. */
-    up(e: PointerEvent, canvas: HTMLCanvasElement, _t: number, view: View, scale: number): void {
+    up(e: PointerEvent, canvas: HTMLCanvasElement, px: Spot, scale: number): void {
       if (!on || !downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return;
       const r = canvas.getBoundingClientRect();
       const k = canvas.width / r.width;
-      selected = hitLens(items, view, canvas.width, canvas.height, scale, (e.clientX - r.left) * k, (e.clientY - r.top) * k);
+      selected = hitLens(items, px, canvas.width, canvas.height, scale, (e.clientX - r.left) * k, (e.clientY - r.top) * k);
       redraw();
     },
   };

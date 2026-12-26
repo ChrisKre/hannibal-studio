@@ -93,11 +93,14 @@ export interface PinView {
   x: number;
   y: number;
   mpu: number;
+  /** Metres north a layout unit up the picture is, in units of `mpu`: over 1 where the camera looks down slanted (blocks). */
+  lean?: number;
 }
 /** The stage point under a spot of the picture: the inverse of placement's `frac` (src/scene/placement.ts). The page
- *  runs the same sum (`pinAt` in episode-page.html); a test holds the two together. */
+ *  runs the same sum (`pinAt` in episode-page.html); a test holds the two together.
+ *  Level ground at the height of the picture's middle: on a hill a pin is off by about 0.6 times the difference in drawn height. */
 export function pinPoint(v: PinView, [fx, fy]: [number, number]): [number, number] {
-  return [Math.round(v.x + (fx - 0.5) * 1280 * v.mpu), Math.round(v.y - (fy - 0.5) * 720 * v.mpu)];
+  return [Math.round(v.x + (fx - 0.5) * 1280 * v.mpu), Math.round(v.y - (fy - 0.5) * 720 * v.mpu * (v.lean ?? 1))];
 }
 /** What is wrong with a saved pin; a bad one is a page bug, not something to file. */
 export function badPin(c: Comment): string[] {

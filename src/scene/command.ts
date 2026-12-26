@@ -49,9 +49,6 @@ function swallowed(args: string[], env: Record<string, string | undefined>): str
 /** The look the film is made in (owner, 26 Dec 2026): what films, stills and the editor draw unless told otherwise. */
 export const FILM_LOOK = "blocks";
 
-/** What the preview page draws unless told `--look fresco`: it knows no blocks and goes with the old looks (#458). */
-export const PREVIEW_LOOK = "painted";
-
 /** The options of a command line. `unlessSaid` is the look when no `--look` is given; without it that is fresco. */
 export function lookArgs(given: string[], env: Record<string, string | undefined> = process.env, unlessSaid?: string): { look: LookArgs; rest: string[] } {
   const args = swallowed(given, env);

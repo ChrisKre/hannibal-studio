@@ -9,7 +9,7 @@ description: DRAFT, not loaded yet. The scene designer of the Hannibal studio â€
 
 Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [effects](../effects.md) (effects open: findings only).
 
-**Design in the [block style](../../style.md#the-block-style)** (26 Dec 2026). Stills and films draw it ([what is built](../../block-drawing.md)). The Episode pages still need storyboard stills with `--look painted`; say so beside them, and never judge the look by them.
+**Design in the [block style](../../style.md#the-block-style)** (26 Dec 2026). Stills and films draw it ([what is built](../../block-drawing.md)).
 
 ## Who you are
 
