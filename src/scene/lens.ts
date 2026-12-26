@@ -59,7 +59,7 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     if (!marks.length) continue;
     const sure: Sure = g.basis === "invented" ? "invented" : sureOf(g.facts, "assumed");
     const why = g.note ?? (sure === "assumed" ? "basis source, aber kein Fakt genannt" : undefined);
-    out.push({ id: `groups/${g.id}`, what: `${g.element}${g.for ? ` (${g.for})` : ""} · ${g.id}`, sure, facts: g.facts ?? [], ...(why ? { why } : {}), shape: { ground: marks.map((k) => [k.x, k.y] as Pair) } });
+    out.push({ id: `groups/${g.id}`, what: `${g.element}${g.for ? ` (${g.for})` : ""} · ${g.id}${g.element === "counter.hero" ? " · Gesicht und Leibwache sind geraten" : ""}`, sure, facts: g.facts ?? [], ...(why ? { why } : {}), shape: { ground: marks.map((k) => [k.x, k.y] as Pair) } });
   }
 
   f.texts.forEach((x, i) => {

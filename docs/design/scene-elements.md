@@ -58,7 +58,7 @@ A first catalogue, from what exists and what the pilot asked for (status as it s
 
 | Family | Elements | Status today |
 |---|---|---|
-| counter | `counter.foot`, `counter.horse`, `counter.bow`, `counter.column`, `counter.hero` | Drawn (painted look, PR 154); hero not placeable in a scene |
+| counter | `counter.foot`, `counter.horse`, `counter.bow`, `counter.column`, `counter.hero` | Drawn in blocks, `counter.bow` not |
 | standard | `standard.rank1`, `standard.rank2` (`rank3` open, #143) | Drawn, not placeable (#70) |
 | prop | `boat`, `ship`, `raft`, `elephant`, `horse` | Proposals in PR 168; 2.5D look parked until the owner's reference images |
 | sign | `camp`, `town` (walled, #144), `place-mark`, `crossing-mark` | Camp in PR 168; town open |

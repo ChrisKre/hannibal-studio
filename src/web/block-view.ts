@@ -85,6 +85,10 @@ export class BlockView {
     this.years.clear();
     this.masks.clear();
   }
+  /** The people whose portraits a scene shows: their pictures must be there before the first frame. */
+  load(people: readonly string[]): Promise<void> {
+    return this.r.load(people);
+  }
   private realms(m: Moment): Realms | null {
     if (!m.realms || !this.world) return null;
     const { campaign, year } = m.realms;

@@ -35,6 +35,11 @@ const TABLE: [RegExp, Say][] = [
   // What the scene file refuses, where the editor's own controls can lead to it.
   [/^group ([\w-]+) at "(.+?)": (\d+) points for (\d+) marks$/, (m) => `Gruppe ${m[1]} bei „${m[2]}“: ${m[3]} Punkte für ${m[4]} Zeichen.`],
   [/^group ([\w-]+): "(.+?)" cannot be on side "(.+?)"/, (m) => `Gruppe ${m[1]}: „${m[2]}“ gibt es nicht für die Seite „${m[3]}“.`],
+  [/^group ([\w-]+): no portrait of "(.+?)"/, (m) => `Gruppe ${m[1]}: Für „${m[2]}“ gibt es noch kein Porträt.`],
+  [/^group ([\w-]+): "for" must name the person/, (m) => `Gruppe ${m[1]}: Ein Porträt braucht den Namen der Person; der Agent muss ihn eintragen.`],
+  [/^group ([\w-]+): (\S+) is on side "(.+?)", not "(.+?)"$/, (m) => `Gruppe ${m[1]}: ${m[2]} gehört zur Seite „${m[3]}“, nicht „${m[4]}“.`],
+  [/^group ([\w-]+): a person is one mark/, (m) => `Gruppe ${m[1]}: Eine Person steht nur einmal da.`],
+  [/^group ([\w-]+): (\S+) already has a portrait/, (m) => `Gruppe ${m[1]}: Von ${m[2]} gibt es in dieser Szene schon ein Porträt.`],
   [/^group ([\w-]+): "(.+?)" is not drawn as a group$/, (m) => `Gruppe ${m[1]}: „${m[2]}“ wird nicht als Gruppe gezeichnet.`],
   [/^intent ([\w-]+) begins before ([\w-]+) of the same group ends$/, (m) => `Die Absicht ${m[1]} beginnt, bevor ${m[2]} derselben Gruppe endet.`],
   [/^(.+?): "(.+?)" comes before the change above it$/, (m) => `${m[1]}: „${m[2]}“ läge vor der Änderung davor. Die Reihenfolge muss bleiben.`],

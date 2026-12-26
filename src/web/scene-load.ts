@@ -47,6 +47,7 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   const why = notInBlocks(file, stage.box.cell);
   if (why) throw new Error(why);
   const blocks = await blockView(`/stages/${file.stage}`);
+  await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
   if (campaigns.length) {
     const [borders, rivers] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`)]);

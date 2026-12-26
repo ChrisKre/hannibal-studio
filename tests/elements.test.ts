@@ -2,6 +2,7 @@
  * The element catalogue (#182) and cast lists (#185): who and what split, unknown elements refused, the counter rule,
  * evidence per entry. Invented briefs and groups with known answers.
  */
+import style from "../data/block-style.json" with { type: "json" };
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -85,7 +86,8 @@ test("Canvases: every element but those marked has a scene that resolves, with e
     const s = resolve(c.scene, c.script, null);
     assert.deepEqual(c.stills.map((x) => x.zoom), ZOOMS.map((z) => z.id));
     if (e.family === "counter" || e.family === "prop" || e.id === "camp" || e.id === "fire") {
-      const sides = e.sides === "any" ? SIDES : e.sides;
+      // A portrait stands only on the side of a person who has one.
+      const sides = e.id === "counter.hero" ? Object.values(style.portraits.people).map((p) => p.side) : e.sides === "any" ? SIDES : e.sides;
       for (const side of sides) assert.ok(s.file.groups.some((g) => g.element === e.id && g.side === side), `${e.id}: no ${side}`);
       // Every still shows the element on screen.
       for (const st of c.stills) assert.ok(momentOf(s, st.t).marks.some((m) => m.element === e.id && m.alpha > 0.9), `${e.id} at ${st.zoom}`);

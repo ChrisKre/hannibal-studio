@@ -37,6 +37,18 @@ export interface Block extends Stand {
   mark: MarkSign;
   /** The part of the mark this block carries: from the left, from the top, share of each. */
   part: [number, number, number, number];
+  /** One of a main character's guard: gold-brown sides instead of the side's dark colour. */
+  guard?: boolean;
+}
+/** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
+export interface Portrait {
+  person: string;
+  /** The whole head, or the picture cut close to the face and lighter, which still reads when it is small. */
+  cut: "near" | "far";
+  x: number;
+  y: number;
+  z: number;
+  side: number;
 }
 export interface Prop extends Stand {
   kind: "canoe" | "raft" | "ship" | "tusk" | "camp";
@@ -56,6 +68,7 @@ export interface Plan {
   light: { rung: string; next: string; mix: number; night: number };
   blocks: Block[];
   props: Prop[];
+  portraits: Portrait[];
   flat: Flat;
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
@@ -64,8 +77,11 @@ export interface Plan {
 /** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
 export const SAIL = { at: 0.06, up: 0.44, lean: 0.75 };
 
+/** A portrait narrower than this on the picture (layout units, 720 on the short side) shows the face alone. */
+const FACE = 60;
+
 /** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
-const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
+const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column", "counter.hero"]);
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
@@ -184,6 +200,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const u0 = mpu * sizeAt(mpu);
   const blocks: Block[] = [];
   const props: Prop[] = [];
+  const portraits: Portrait[] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [], fires: [] };
   const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
   const horses: { x: number; y: number; z: number; alpha: number }[] = [];
@@ -306,6 +323,25 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id) }, e.map((q) => q * k), n.side, "slash");
       flat.rings.push({ x: n.x, y: n.y, z, r: 15 * k, id, alpha: a });
       horses.push({ x: n.x, y: n.y, z, alpha: a });
+    } else if (n.element === "counter.hero") {
+      // The portrait faces the camera, whatever its way; the guard stands round it in a ring and goes with it. How many
+      // guards says nothing, and that he had them is a guess (docs/map.md, "What no fact backs").
+      const p = style.pieces["block.commander"];
+      const side = on.map ? style.portraits.plate.far_width * mpu * 1280 * a : p.portrait * CLOSE.unit * u0 * a * (n.size ?? 1);
+      const k = side / p.portrait;
+      portraits.push({ person: n.person!, cut: side / a / mpu < FACE ? "far" : "near", x: n.x, y: n.y, z, side });
+      const guard = on.map ? style.campaign.guard : p.guard;
+      const [across, deep] = style.portraits.plate.ring as [number, number];
+      const wild = 0.55 + Math.min(0.45, speed / 60);
+      for (let i = 0; i < guard; i++) {
+        const w = ((i + 0.5) / guard) * 2 * Math.PI;
+        const [x, y] = [n.x + Math.cos(w) * side * across, n.y + Math.sin(w) * side * deep];
+        const [L, W, tall] = p.guard_block.map((q) => q * k) as [number, number, number];
+        const step = t * 7.5 + H(i, id) * 6;
+        // On the campaign map the ring covers mountains and stays level, like a unit.
+        const own = on.height(x, y);
+        blocks.push({ x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
+      }
     } else if (n.element === "fire") flat.fires.push({ x: n.x, y: n.y, z, id, alpha: a });
     else if (n.element === "camp") {
       const s = CLOSE.camp * u0 * a;
@@ -339,5 +375,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat, units: m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q) => [q.x, q.y]) };
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, flat, units: m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q) => [q.x, q.y]) };
 }
