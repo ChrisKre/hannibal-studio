@@ -1,8 +1,8 @@
 # Ink plus depth: the plan for the switch
 
-**The look is decided** (owner, 26 December 2026, [decisions](../decisions.md)); what it is stands in the [style guide](../style.md#ink-plus-depth), and nowhere else. **The steps below are a proposal** and nothing is built until the owner has seen them. This page goes away when the last step is done.
+**The look is decided** (owner, 26 December 2026, [decisions](../decisions.md)); what it is stands in the [style guide](../style.md#ink-plus-depth), and nowhere else. The owner approved the steps on 26 December (pull request 492). **Step 2 is done**: he said yes to the reference pictures the same evening; they stand in the style guide. This page goes away when the last step is done.
 
-The pictures are throw-away tests, not the goal in detail. Known flaws: dot patterns on flat land in the wide view, smoke too thin, rock too even.
+These pictures are the first tests that the choice was made on, with flaws since repaired (dots on the land, thin smoke, even rock). What counts is the style guide.
 
 ![A siege today and as a test](ink-plus-depth/siege.jpg)
 ![Mountains: the depth look of 25 December, today, the test](ink-plus-depth/alps.jpg)
@@ -20,7 +20,7 @@ The pictures are throw-away tests, not the goal in detail. Known flaws: dot patt
 | **5a Fire and smoke** ([#223](https://github.com/ChrisKre/hannibal-studio/issues/223)) | Flames that glow and smoke that rises, in place of the flat dot | Explore a map with more depth | 4 | Approves |
 | **5b The rest of the campaign map** ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) | Roads, towns, villages, the trail behind the army, the dashed plan, fog | Improve counters and map elements | 4 | Approves |
 | **5c Troops and people** ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#417](https://github.com/ChrisKre/hannibal-studio/issues/417), [#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | Scenes can use Numidians, light troops, a guard and single people | Update everything to block style | 4 | Approves |
-| **5d Camp** ([#418](https://github.com/ChrisKre/hannibal-studio/issues/418)) | A real camp close up, in place of the stand-in | Explore a map with more depth | The design can start after 2, the building after 4 | **Picks the design** |
+| **5d Camp** ([#418](https://github.com/ChrisKre/hannibal-studio/issues/418)) | A real camp close up, in place of the stand-in | Explore a map with more depth | Design picked 26 Dec, drawn by the kit (`scratch/blocks/camp.js`); the building after 4 | Releases it from its canvas |
 | **6 Pages** ([#414](https://github.com/ChrisKre/hannibal-studio/issues/414)) | Visual elements and Episode pages show the new look; thumbnails and title cards are drawn again | Update everything to block style | 4 for the ground and troops; each part of 5 as it lands | Releases the elements; a release given before the switch lapses, because the picture changed |
 | **7 Storyboard 11 of the Rhône half** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)) | Every shot of the refined script in the new look, with the adventure moments | A thread of its own (Scene) | 5, 6 and the picked moments | **Yes to the storyboard** |
 | **8 The Rhône half as a film** ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)) | The first finished film, with voice, sound and music | A thread of its own (Scene, Export) | 3, 7 | **Yes to the film** |
@@ -51,7 +51,7 @@ At the handover only light and time of day must match on both sides. Both take t
 
 ## Cost, and what is not known
 
-- **Speed.** Measured in the cloud without a graphics card, 1920 × 1080, average of three pictures: the siege 1.6 s today and 4.5 s in the test, the mountains 1.8 s and 3.7 s. The test code is not tuned. At that rate a film without the card takes two to three times as long as today's [reckoned 36 hours](../content.md#what-a-4k-minute-costs) for 20 minutes in 4K, three to four and a half days. **Films in this look practically need the card**, so its test comes before the building. The darker hollows are the first part to make cheaper (32 looks into the depth for every pixel; half the size may do).
+- **Speed.** Measured in the cloud without a graphics card, 1920 × 1080, average of three pictures: the siege 1.6 s today and 4.5 s in the test, the mountains 1.8 s and 3.7 s. With the hollows reckoned at half size the kit now takes 2.7 s and 3.4 s, about 1.8 times the first finish. At that rate a film without the card takes about 65 hours for 20 minutes in 4K, against today's [reckoned 36 hours](../content.md#what-a-4k-minute-costs). **Films in this look practically need the card**, so its test comes before the building.
 - **The owner's PC** has not drawn the new look. The trial of the block style ran there at the screen's limit, 144 pictures a second.
 - **The same second must give the same bytes** in the new look as well; step 4 tests it forwards against backwards and one worker against three. Fire and smoke follow from the scene's second alone; leaves and stones are scattered by their place on the ground, in a fixed order.
 - **Finer measured heights** ([#408](https://github.com/ChrisKre/hannibal-studio/issues/408), [#410](https://github.com/ChrisKre/hannibal-studio/issues/410)) help close mountain scenes. They wait for the Alps half.
