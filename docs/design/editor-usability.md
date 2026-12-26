@@ -14,7 +14,9 @@ The owner finds the editor hard to understand and buggy, and does not know what 
 
 The editor ran on a copy of the repository in headless Chrome in the cloud, on two real scenes (`rhone-uebergang` and `rhone-uebergang-muendung`), driven by a script that clicked, scrolled and typed. Every row marked "tried" was seen that way. **Not done:** watching the owner use it, the campaign scene (its stage was not built), Windows, and the owner's PC. How often he does what is therefore reasoned from his written feedback, not counted.
 
-## What the editor does today
+## What the editor did on 25 December
+
+The five bugs in this table (#384 to #388) were repaired on 26 December; the picture and the rows show the state before. A scene now also opens where it is first on screen, the first part of #389.
 
 ![The editor as it opens today: the whole stage, nothing on it, 21 groups in a list](editor/today-open.jpg)
 
@@ -186,7 +188,7 @@ Nothing has been closed or renamed. That waits for question 2.
 
 Answered: *what is the editor for?* Correcting, and adding single things (25 December).
 
-1. **May slice 0, the repairs, start now?** Recommended: yes, all at once: the five from this page and #428 and #429 from Workshop 1. They hold up everything else, including the owner's own test of the editor, and none of them is lost when the new renderer comes.
+1. **May slice 0, the repairs, start now?** Answered on 26 December: yes. All seven are done (#384 to #388 from this page, #428 and #429 from Workshop 1); the owner has not tried them yet.
 2. **May the five overlapping issues become one epic as in the table?** Recommended: yes.
 3. **Is camera option B right:** look around freely with a clear orange frame, and Play always returns to the film? Recommended: yes.
 4. **Does the order of the use cases match what he really does?** The order is reasoned from his feedback, not measured. If something further down matters more to him, its slice moves up.

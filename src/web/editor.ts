@@ -3,19 +3,24 @@
  * stays the read-only page. The stage with pan and zoom, play, the time slider, the beats, stills drawn by headless
  * Chrome; and the session (#248): undo, redo, discard and keep, every change through the server's journal.
  *
- * The page keeps state for the controls only (the second, the free camera). Every picture is drawFrame of the scene's
+ * The film's camera is the normal one; the free view is an excursion the picture names (#384). The page asks the server
+ * every second or two whether somebody else changed the scene (#388), and says what went wrong until it is read (#387).
+ *
+ * The page keeps state for the controls only (the second, the free view). Every picture is drawFrame of the scene's
  * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
  */
 import { momentOf, type Scene, type Script, type View } from "../scene/model.ts";
 import { type Assets, drawFrame } from "./frame.ts";
+import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { PaintStore } from "./paint-store.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
-import { EASES, type Ease } from "../scene/model.ts";
+import { EASES, type Ease, timeOf } from "../scene/model.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
+import { german } from "../studio/german.ts";
 import { getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
@@ -38,9 +43,20 @@ body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;displ
 #stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;position:relative}
 canvas{background:#4a2a1d;cursor:grab;max-width:100%;max-height:100%}
 canvas.dragging{cursor:grabbing}
+#stage.free canvas{outline:4px solid #e08a2c;outline-offset:-4px}
+#view{position:absolute;top:28px;left:104px;right:10px;display:flex;gap:8px;align-items:center;font:13px system-ui,sans-serif;pointer-events:none}
+#view .pill{padding:4px 12px;border-radius:14px;background:#24452fe6;color:#e4f2dc}
+#stage.free #view .pill{background:#e08a2c;color:#24160c;font-weight:600}
+#view button{pointer-events:auto;margin-left:auto}
+#stage:not(.free) #view button{display:none}
+#notices{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:flex;flex-direction:column;gap:6px;align-items:center;font:13px/1.45 system-ui,sans-serif;pointer-events:none}
+#notices .notice{pointer-events:auto;box-sizing:border-box;max-width:720px;max-height:150px;overflow:auto;display:flex;gap:10px;align-items:flex-start;padding:8px 12px;border-radius:4px;border:1px solid #6b4c38;background:#2a1d15f2;box-shadow:0 2px 8px #0008}
+#notices .notice.bad{border-color:#d0603f;background:#4a2015f5;color:#ffe0d0}
+#notices .notice.good{border-color:#6f8f4a}
+#notices .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 #bar{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#2a1d15;border-top:1px solid #4a3426}
 #bar input[type=range]{flex:1}
-#soundbar{padding:4px 12px;background:#2a1d15;border-top:1px solid #3b2a1e}
+#soundbar{display:flex;align-items:center;font:12px system-ui,sans-serif;padding:4px 12px;background:#2a1d15;border-top:1px solid #3b2a1e}
 #soundbar select{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;font:inherit}
 button{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:4px 10px;font:inherit;cursor:pointer}
 button:disabled{opacity:.4;cursor:default}
@@ -109,11 +125,25 @@ export interface Session {
   redo: number;
   scenes: string[];
   outside: string[];
-  last: { who: string; op: string; target: string | null; scene: string; note: string | null }[];
+  /** How many batches are the agent's. */
+  agent: number;
+  last: Batch[];
+  /** This scene's file now, by sha256. */
+  sha: string | null;
+}
+/** A batch as the server names it (src/studio/serve.ts `batchLine`). */
+interface Batch {
+  batch: number;
+  who: string;
+  op: string;
+  target: string | null;
+  scene: string;
+  note: string | null;
+  operations: number;
 }
 
 /** Asks the server for a session action; a refusal comes back as `refused` with the session as it stands. */
-export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; scenes?: string[]; checks?: Record<string, Checks>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; corrections?: number; problems: string[] } }> {
+export async function sessionCall(path: string, payload?: unknown): Promise<{ session: Session; refused?: string; stale?: boolean; theirs?: Batch; scenes?: string[]; checks?: Record<string, Checks>; notes?: string[]; kept?: { branch: string; url: string | null; pushed: boolean; corrections?: number; problems: string[] } }> {
   const r = await fetch(path, payload === undefined ? { method: "POST" } : { method: "POST", body: JSON.stringify(payload) });
   const text = await r.text();
   try {
@@ -136,16 +166,41 @@ export async function main(): Promise<void> {
   let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look, store);
   document.body.textContent = "";
 
+  // ---- What the page has to say (#387) -----------------------------------------------------------------------------
+  // Each subject has one notice over the picture; it stays until it is read (×) or the subject has something newer.
+  const said = new Map<string, HTMLElement>();
+  const say = (subject: string, what: Node | string | null, kind: "" | "bad" | "good" = "", ...actions: HTMLElement[]) => {
+    said.get(subject)?.remove();
+    said.delete(subject);
+    if (!what) return;
+    const close = el("button", { class: "mini", title: "Gelesen", "aria-label": "Gelesen" }, "×");
+    const n = el("div", { class: `notice ${kind}`, "data-subject": subject }, el("div", {}, what, ...(actions.length ? [el("div", { class: "row" }, ...actions)] : [])), close);
+    for (const b of [close, ...actions]) b.addEventListener("click", () => said.get(subject) === n && say(subject, null));
+    said.set(subject, n);
+    notices.append(n);
+  };
+  /** Why something did not work, in the owner's words. */
+  const reason = (e: unknown) => (e instanceof TypeError && /fetch/i.test(e.message) ? "Das Studio antwortet nicht. Läuft „npm run studio“ noch im Terminal?" : german((e as Error).message));
+
   const canvas = el("canvas");
   const slider = el("input", { type: "range", min: "0", max: String(scene.seconds), step: "0.01", value: "0" }) as HTMLInputElement;
   const time = el("span", { id: "time" });
   const play = el("button", {}, "▶ Abspielen");
   const undo = el("button", { title: "Den letzten Schritt zurücknehmen (Strg+Z)" }, "↶");
   const redo = el("button", { title: "Den zurückgenommenen Schritt wieder anwenden (Strg+Umschalt+Z)" }, "↷");
-  const free = el("button", { title: "Karte selbst verschieben (ziehen) und zoomen (Mausrad)" }, "Kamera: frei");
+  const free = el("button", { title: "Zwischen der Filmkamera und der freien Ansicht wechseln (C). Karte ziehen oder Mausrad beginnt die freie Ansicht; der Film ändert sich dabei nicht" }, "Freie Ansicht");
+  const pill = el("span", { class: "pill" });
+  const toFilm = el("button", { title: "Zurück zu dem, was der Zuschauer sieht (C)" }, "Zurück zur Filmkamera (C)");
+  const notices = el("div", { id: "notices", role: "status" });
   const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
   const status = el("div", { id: "status" });
-  const sound = soundPlayer(name, (text) => (status.textContent = text));
+  const soundNote = el("span", { style: "margin-left:8px" });
+  // Work under way is said beside the sound's buttons; a failure is a notice.
+  const sound = soundPlayer(name, (text) => {
+    const working = text.endsWith("…");
+    soundNote.textContent = working ? text : "";
+    say("sound", working ? null : text, "bad");
+  });
   const title = el("h1", {}, scene.file.title);
   const beatList = el("div", {});
   const sessionBox = el("div", { id: "session" });
@@ -172,16 +227,16 @@ export async function main(): Promise<void> {
   };
   buildBeats();
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), el("div", { id: "soundbar" }, sound.bar), timelineHost, status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas, el("div", { id: "view" }, pill, toFilm), notices), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), el("div", { id: "soundbar" }, sound.bar, soundNote), timelineHost, status),
     el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
   );
 
   const timeline = mountTimeline(timelineHost, { seek: (s) => seek(s), select: (target) => select(target), retime: (o, field, second) => void retime(o, field, second) });
   const ctx = canvas.getContext("2d")!;
-  let t = 0;
-  // The free camera starts on the whole stage, for exploring.
-  const box = assets.stage.box;
-  let view: View | null = { x: (box.west + box.east) / 2, y: (box.south + box.north) / 2, mpu: (box.east - box.west) / 1280 };
+  // The scene opens as the viewer sees it, where it is first on screen; before that its camera shows nothing useful.
+  let t = scene.file.on_screen?.length ? Math.min(...scene.file.on_screen.map((x) => timeOf(x.from, scene.beats))) + 0.01 : 0;
+  /** The free view, or null while the film's camera is shown (#384). */
+  let view: View | null = null;
   let pending = false;
 
   const size = () => {
@@ -210,7 +265,7 @@ export async function main(): Promise<void> {
       /* said below */
     }
     if (mine !== checking) return;
-    checks = now ?? { errors: ["die Prüfungen haben nicht geantwortet"], warnings: [], objects: {} };
+    checks = now ?? { errors: ["the checks could not run: no answer"], warnings: [], objects: {} };
     showChecks();
     showLayers();
     // A question the inspector asks stays open.
@@ -220,7 +275,7 @@ export async function main(): Promise<void> {
   };
   const showChecks = () => {
     const line = (text: string, cls: string) => {
-      const d = el("div", { class: cls }, text);
+      const d = el("div", { class: cls, title: text }, german(text));
       const target = problemTarget(text);
       if (target) {
         d.classList.add("link");
@@ -271,7 +326,7 @@ export async function main(): Promise<void> {
     if (o.note) rows.push(["Notiz", o.note]);
     for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
     rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
-    for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad" }, c)]);
+    for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad", title: c }, german(c))]);
     if (o.layer === "groups") {
       let moves: string | null = null;
       try {
@@ -340,7 +395,10 @@ export async function main(): Promise<void> {
 
   // ---- Replace from the catalogue (#252) -------------------------------------------------------------------------------
   const replaceList = async (o: Obj) => {
-    const r = (await (await fetch(`/elements?scene=${encodeURIComponent(name)}&target=${encodeURIComponent(o.target)}`)).json()) as { candidates?: { id: string; family: string; what: string; status: string; release: string; fits: boolean }[]; refused?: string };
+    const answer = await fetch(`/elements?scene=${encodeURIComponent(name)}&target=${encodeURIComponent(o.target)}`).then((x) => x.json()).catch((e: unknown) => ({ failed: e }));
+    if (answer.failed) return say("elements", `Der Katalog lässt sich nicht laden. ${reason(answer.failed)}`, "bad");
+    say("elements", null);
+    const r = answer as { candidates?: { id: string; family: string; what: string; status: string; release: string; fits: boolean }[]; refused?: string };
     const no = el("button", {}, "Abbrechen");
     const rows = (r.candidates ?? []).map((c) => {
       const d = el("div", { class: `o cand${c.fits ? "" : " other"}`, "data-element": c.id }, el("span", {}, el("b", {}, c.id), ` ${c.what}`), el("span", { class: `k ${c.release}` }, c.release === "released" ? "freigegeben" : c.release === "lapsed" ? "Freigabe verfallen" : c.status === "draft" ? "Entwurf" : c.status));
@@ -354,7 +412,7 @@ export async function main(): Promise<void> {
       });
       return d;
     });
-    const box = el("div", { class: "ask", id: "replace" }, el("div", {}, r.refused ?? `${o.label} zeichnen als … (Freigegebene zuerst; die Farbe kommt von der Seite, aus dem Theme)`), ...rows, el("div", { class: "row" }, no));
+    const box = el("div", { class: "ask", id: "replace" }, el("div", {}, r.refused ? german(r.refused) : `${o.label} zeichnen als … (Freigegebene zuerst; die Farbe kommt von der Seite, aus dem Theme)`), ...rows, el("div", { class: "row" }, no));
     no.addEventListener("click", () => box.remove());
     inspector.prepend(box);
   };
@@ -376,8 +434,8 @@ export async function main(): Promise<void> {
     const v = view ?? momentOf(scene, t).view;
     const key = keyHere(t, scene.beats, { x: v.x, y: v.y, width_km: (v.mpu * 1280) / 1000 }, keyEase.value as Ease, Number(keySeconds.value) || 0);
     const index = withKey(scene.file.camera, key, scene.beats).indexOf(key);
-    await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: `Kamera-Schlüssel ${key.at}` });
-    setFree(false);
+    const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: `Kamera-Schlüssel ${key.at}` });
+    if (r && !r.refused) setFree(false);
   });
   /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
   const groupKeyHere = async (o: Obj) => {
@@ -385,8 +443,7 @@ export async function main(): Promise<void> {
     const marks = momentOf(scene, t).marks.filter((k) => k.group === id && k.falling === 0).sort((a, b) => a.index - b.index);
     const g = scene.file.groups.find((x) => x.id === id)!;
     if (marks.length !== g.count) {
-      message = el("div", { class: "ask" }, `${id} zeigt zu dieser Sekunde ${marks.length} von ${g.count} Zeichen; ein Schlüssel braucht alle. Eine Sekunde wählen, zu der die Gruppe ganz zu sehen ist.`);
-      return showSession();
+      return say("change", `${id} zeigt zu dieser Sekunde ${marks.length} von ${g.count} Zeichen; ein Schlüssel braucht alle. Wähle eine Sekunde, zu der die Gruppe ganz zu sehen ist.`, "bad");
     }
     const extra = await evidenceFor(o, "move");
     if (!extra) return;
@@ -497,7 +554,7 @@ export async function main(): Promise<void> {
     timeline.setTime(t);
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
     const v = view ?? m.view;
-    status.textContent = `${view ? "Kamera frei (ziehen, Mausrad; Knopf schaltet zur Szenen-Kamera)" : "Szenen-Kamera"} · Bildbreite ${((v.mpu * 1280) / 1000).toFixed(1)} km · Mitte ${(v.x / 1000).toFixed(1)} / ${(v.y / 1000).toFixed(1)} km`;
+    status.textContent = `${view ? "Freie Ansicht" : "Filmkamera"} · Bildbreite ${((v.mpu * 1280) / 1000).toFixed(1)} km · Mitte ${(v.x / 1000).toFixed(1)} / ${(v.y / 1000).toFixed(1)} km`;
   };
   const redraw = () => {
     if (!pending) {
@@ -517,9 +574,12 @@ export async function main(): Promise<void> {
     else sound.scrub(t);
   };
   const setFree = (on: boolean) => {
+    // Leaving the film's camera while it plays pauses it: the picture would no longer be the film.
+    if (on && !view && playing) stop();
     view = on ? { ...(view ?? momentOf(scene, t).view) } : null;
-    free.textContent = on ? "Kamera: frei" : "Kamera: Szene";
-    free.classList.toggle("on", on);
+    free.textContent = on ? "Filmkamera" : "Freie Ansicht";
+    canvas.parentElement!.classList.toggle("free", on);
+    pill.textContent = on ? "Freie Ansicht · der Film ändert sich nicht" : "Filmkamera · so sieht es der Zuschauer";
     redraw();
   };
 
@@ -536,8 +596,15 @@ export async function main(): Promise<void> {
    */
   const reload = async () => {
     const mine = ++loading;
-    const next = await loadScene(name, look, store);
+    let next;
+    try {
+      next = await loadScene(name, look, store);
+    } catch (e) {
+      if (mine === loading) say("load", `Die Szene lässt sich nicht neu laden; das Bild zeigt noch den alten Stand. ${reason(e)}`, "bad", again("Nochmal laden", () => void reload()));
+      return;
+    }
     if (mine !== loading) return;
+    say("load", null);
     ({ scene, assets, script } = next);
     slider.max = String(scene.seconds);
     title.textContent = scene.file.title;
@@ -580,7 +647,17 @@ export async function main(): Promise<void> {
 
   // ---- The session (#248) -----------------------------------------------------------------------------------------
   let session: Session | null = null;
-  let message: HTMLElement | null = null;
+  /** The newest batch the page has seen, to tell what somebody else did since. */
+  let newest = 0;
+  const again = (text: string, then: () => void) => {
+    const b = el("button", {}, text);
+    b.addEventListener("click", then);
+    return b;
+  };
+  const count = (n: number) => `${n} ${n === 1 ? "Änderung" : "Änderungen"}`;
+  /** Whose changes a session holds, in words. */
+  const whose = (s: Session) => [...(s.batches - s.agent ? [`${count(s.batches - s.agent)} von dir`] : []), ...(s.agent ? [`${count(s.agent)} vom Agenten`] : [])].join(" und ");
+  const batchText = (b: Batch) => `${b.note ?? `${b.op}${b.target ? ` ${b.target}` : ""}`}${b.scene !== name ? ` (${b.scene})` : ""}`;
   const showSession = () => {
     const s = session!;
     undo.toggleAttribute("disabled", !s.batches);
@@ -588,68 +665,134 @@ export async function main(): Promise<void> {
     const kids: (Node | string)[] = [];
     if (!s.open) kids.push(el("div", {}, "Keine offene Sitzung. Jede Änderung beginnt eine; Verwerfen setzt alles zurück, Behalten macht einen Branch und einen Pull Request."));
     else {
-      kids.push(el("div", {}, el("b", {}, "Sitzung "), `seit ${clock(s.started)} · ${s.batches} ${s.batches === 1 ? "Änderung" : "Änderungen"}${s.redo ? ` · ${s.redo} zurückgenommen` : ""} · ${s.scenes.join(", ")}`));
-      if (s.last.length) kids.push(el("ol", { start: String(Math.max(1, s.steps - s.last.length + 1)) }, ...s.last.map((e) => el("li", {}, `${e.op}${e.target ? ` ${e.target}` : ""}${e.scene !== name ? ` (${e.scene})` : ""}${e.note ? `: ${e.note}` : ""}`))));
+      kids.push(el("div", {}, el("b", {}, "Sitzung "), `seit ${clock(s.started)} · ${count(s.batches)}${s.redo ? ` · ${s.redo} zurückgenommen` : ""} · ${s.scenes.join(", ")}`));
+      if (s.last.length) kids.push(el("ol", { start: String(s.batches - s.last.length + 1) }, ...s.last.map((b) => el("li", {}, el("b", {}, b.who === "agent" ? "Agent: " : "Du: "), batchText(b)))));
       if (s.outside.length) kids.push(el("div", { class: "ask" }, `Von außen geändert, seit die Sitzung sie schrieb: ${s.outside.join(", ")}.`));
       const discard = el("button", { class: "warn", title: "Jede berührte Szene so zurückschreiben, wie sie zu Beginn war" }, "Sitzung verwerfen");
       const keepIt = el("button", { title: checks.errors.length ? "Erst die Fehler der Prüfungen beheben (oder zurücknehmen)" : "Die Änderungen auf einem Branch edit/SZENE-DATUM festhalten und einen Pull Request öffnen" }, "Behalten …");
       if (checks.errors.length) keepIt.setAttribute("disabled", "");
-      discard.addEventListener("click", () => ask(`${s.scenes.join(", ")} so zurückschreiben, wie ${s.scenes.length === 1 ? "sie" : "sie alle"} zu Beginn der Sitzung ${s.scenes.length === 1 ? "war" : "waren"}?`, "Ja, verwerfen", () => act("/session/discard")));
-      keepIt.addEventListener("click", () => ask(`${s.batches} ${s.batches === 1 ? "Änderung" : "Änderungen"} an ${s.scenes.join(", ")} auf einem Branch festhalten und einen Pull Request öffnen?`, "Ja, behalten", () => act("/session/keep")));
+      discard.addEventListener("click", askDiscard);
+      keepIt.addEventListener("click", () => ask(`${whose(s)} an ${s.scenes.join(", ")} auf einem Branch festhalten und einen Pull Request öffnen?`, "Ja, behalten", () => act("/session/keep")));
       kids.push(el("div", { class: "row" }, discard, keepIt));
     }
-    if (message) kids.push(message);
     sessionBox.replaceChildren(...kids);
   };
   const ask = (question: string, yes: string, then: () => void) => {
     const ok = el("button", { class: "warn" }, yes);
     const no = el("button", {}, "Abbrechen");
-    message = el("div", { class: "ask" }, el("div", {}, question), el("div", { class: "row" }, ok, no));
-    ok.addEventListener("click", () => ((message = null), then()));
-    no.addEventListener("click", () => ((message = null), showSession()));
-    showSession();
+    ok.addEventListener("click", then);
+    say("change", question, "", ok, no);
   };
-  /** One session action; the scene is loaded again when the action wrote its file. */
-  const act = async (path: string, payload?: unknown) => {
-    const r = await sessionCall(`${path}${path.includes("?") ? "&" : "?"}checks=later`, payload);
-    session = r.session;
-    message = null;
-    if (r.refused) {
-      if (path === "/session/discard" && session.outside.length) {
-        ask(`${r.refused}. Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
-        return r;
-      }
-      message = el("div", { class: "ask" }, r.refused);
-    } else if (r.notes?.length) {
-      message = el("div", { class: "done" }, r.notes.join(" · "));
+  const askDiscard = () => {
+    const s = session!;
+    ask(`Alles verwerfen: ${whose(s)}? ${s.scenes.join(", ")} ${s.scenes.length === 1 ? "wird" : "werden"} so zurückgeschrieben, wie zu Beginn der Sitzung.`, "Ja, verwerfen", () => act("/session/discard"));
+  };
+  /** Takes over the session as the server tells it, and says what somebody else did since the page last looked. */
+  const take = (s: Session, mine: number[] = []) => {
+    // A new session counts its batches from 1 again.
+    if (s.started !== session?.started) newest = 0;
+    const theirs = s.last.filter((b) => b.batch > newest && b.who === "agent" && !mine.includes(b.batch));
+    newest = Math.max(newest, ...s.last.map((b) => b.batch));
+    session = s;
+    showSession();
+    return theirs;
+  };
+  const agentDid = (theirs: Batch[]) => say("outside", `Der Agent hat etwas geändert: ${theirs.map(batchText).join("; ")}`);
+
+  type Answer = Awaited<ReturnType<typeof sessionCall>>;
+  let line: Promise<unknown> = Promise.resolve();
+  let waiting = 0;
+  /**
+   * One session action; the scene is loaded again when the action wrote its file. Actions go one after another, each
+   * with the scene file's sha256 the page last saw: the server refuses one that rests on an older file, so trying again
+   * after a lost answer never makes a change twice (#387). Undefined when the server gave no answer.
+   */
+  const act = (path: string, payload?: unknown, retry?: string): Promise<Answer | undefined> => {
+    waiting++;
+    const mine = line.then(() => send(path, payload, retry)).finally(() => waiting--);
+    line = mine.catch(() => {});
+    return mine;
+  };
+  const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
+    const base = retry ?? session!.sha ?? "";
+    let r: Answer;
+    try {
+      r = await sessionCall(`${path}${path.includes("?") ? "&" : "?"}checks=later&scene=${encodeURIComponent(name)}&base=${base}`, payload);
+    } catch (e) {
+      say("change", `Nicht gespeichert. ${reason(e)}`, "bad", again("Nochmal versuchen", () => void act(path, payload, base)));
+      return undefined;
+    }
+    const changed = r.session.sha !== session!.sha;
+    const theirs = take(r.session, r.refused ? [] : r.session.last.slice(-1).map((b) => b.batch));
+    if (theirs.length) agentDid(theirs);
+    if (r.stale) say("change", retry === undefined ? "Die Szene wurde inzwischen geändert und ist neu geladen. Deine letzte Änderung ist nicht drin; mach sie bitte noch einmal." : "Die Szene hat sich seit dem Fehler geändert und ist neu geladen. Vielleicht war deine Änderung doch angekommen: Sieh nach, bevor du sie noch einmal machst.", "bad");
+    else if (r.theirs) ask(`Der letzte Schritt ist vom Agenten: ${batchText(r.theirs)}${r.theirs.operations > 1 ? ` (${r.theirs.operations} Teile)` : ""}. Trotzdem zurücknehmen?`, "Ja, zurücknehmen", () => act("/session/undo?theirs=1"));
+    else if (r.refused) {
+      if (path === "/session/discard" && r.session.outside.length) ask(`${german(r.refused)} Trotzdem alles zurückschreiben, auch was von außen kam?`, "Ja, alles zurück", () => act("/session/discard?force=1"));
+      else say("change", german(r.refused), "bad");
     } else if (r.kept) {
       const k = r.kept;
-      message = el("div", { class: "done" }, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", { class: "ask" }, k.problems.join(" · "))] : []));
-    }
-    showSession();
-    if (r.scenes?.includes(name)) {
+      say("change", el("div", {}, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", {}, k.problems.map(german).join(" · "))] : [])), k.problems.length ? "bad" : "good");
+    } else say("change", r.notes?.length ? r.notes.join(" · ") : null, "good");
+    if (changed || r.scenes?.includes(name)) {
       await reload();
       void recheck();
     }
     return r;
   };
-  session = (await (await fetch("/session")).json()) as Session;
+
+  // ---- What others change while the page is open (#388) ----------------------------------------------------------------
+  /** The owner's hand is on something, or a question is open: the scene must not change under it. */
+  let held = false;
+  addEventListener("pointerdown", () => (held = true), true);
+  for (const e of ["pointerup", "pointercancel", "blur"]) addEventListener(e, () => (held = false), true);
+  const busy = () => waiting > 0 || held || !!moving || !!inspector.querySelector(".ask");
+  const sessionNow = async () => (await (await fetch(`/session?scene=${encodeURIComponent(name)}`)).json()) as Session;
+  let silent = 0;
+  const watch = async () => {
+    try {
+      let now = await sessionNow();
+      if (silent > 1) say("server", null);
+      silent = 0;
+      if (!busy() && now.sha !== session!.sha) {
+        // The files are written just before the journal: a moment later it says who it was.
+        await new Promise((ok) => setTimeout(ok, 300));
+        now = await sessionNow();
+      }
+      if (!busy()) {
+        const changed = now.sha !== session!.sha;
+        const theirs = take(now);
+        if (theirs.length) agentDid(theirs);
+        else if (changed) say("outside", "Die Szene wurde außerhalb des Editors geändert und ist neu geladen.");
+        if (changed) {
+          await reload();
+          void recheck();
+        }
+      }
+    } catch (e) {
+      if (++silent === 2) say("server", reason(e), "bad");
+    }
+    setTimeout(watch, 1500);
+  };
+
+  session = await sessionNow();
+  take(session);
   if (session.open && session.started) {
     // A session left open (by a crash, or a closed window): resume it, or discard it.
-    const resume = el("button", {}, "Weitermachen");
-    const drop = el("button", { class: "warn" }, "Verwerfen");
-    message = el("div", { class: "ask", id: "resume" }, el("div", {}, `Eine Sitzung von ${clock(session.started)} ist noch offen (${session.batches} ${session.batches === 1 ? "Änderung" : "Änderungen"} an ${session.scenes.join(", ")}).`), el("div", { class: "row" }, resume, drop));
-    resume.addEventListener("click", () => ((message = null), showSession()));
-    drop.addEventListener("click", () => act("/session/discard"));
+    const drop = el("button", { class: "warn" }, "Verwerfen …");
+    const box = el("div", { id: "resume" }, `Eine Sitzung von ${clock(session.started)} ist noch offen (${count(session.batches)} an ${session.scenes.join(", ")}).`);
+    drop.addEventListener("click", askDiscard);
+    say("resume", box, "", el("button", {}, "Weitermachen"), drop);
   }
-  showSession();
+  setTimeout(watch, 1500);
   undo.addEventListener("click", () => act("/session/undo"));
   redo.addEventListener("click", () => act("/session/redo"));
   /** For the editor's tools (#249 on) and tests: one change as one batch of operations by the owner. */
-  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), selected: () => selected };
+  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), selected: () => selected, view: () => view ?? momentOf(scene, t).view, free: () => view !== null };
 
   slider.addEventListener("input", () => seek(Number(slider.value)));
   free.addEventListener("click", () => setFree(!view));
+  toFilm.addEventListener("click", () => setFree(false));
   let playing = false;
   let last = 0;
   let frame = 0;
@@ -668,7 +811,9 @@ export async function main(): Promise<void> {
     sound.stop();
     play.textContent = "▶ Abspielen";
   };
-  play.addEventListener("click", () => {
+  play.addEventListener("click", (click) => {
+    // Play shows the film, so it goes back to its camera; with Shift the free view stays, to watch from there (#384).
+    if (!playing && !click.shiftKey) setFree(false);
     if (playing) return stop();
     if (t >= scene.seconds) setTime(0);
     playing = true;
@@ -688,14 +833,18 @@ export async function main(): Promise<void> {
     } else if (e.key === " ") {
       e.preventDefault();
       // A held key repeats: only the first press counts.
-      if (!e.repeat) play.click();
+      if (!e.repeat) play.dispatchEvent(new MouseEvent("click", { shiftKey: e.shiftKey }));
+    } else if (e.key.toLowerCase() === "c" && !e.ctrlKey && !e.metaKey && !e.altKey && (e.target as HTMLElement).tagName !== "SELECT") {
+      setFree(!view);
     } else if (e.key === "ArrowRight") seek(t + (e.shiftKey ? 1 : 0.1));
     else if (e.key === "ArrowLeft") seek(t - (e.shiftKey ? 1 : 0.1));
   });
 
-  // Pan and zoom: any touch of the map frees the camera.
+  // Pan and zoom: a drag on the map or the wheel begins the free view; a click never does (#384).
   let drag: { x: number; y: number } | null = null;
   let down: { x: number; y: number } | null = null;
+  /** Pixels a pressed pointer may tremble and still be a click. */
+  const CLICK = 4;
   /** Canvas pixels of a pointer event. */
   const canvasAt = (e: PointerEvent) => {
     const r = canvas.getBoundingClientRect();
@@ -715,10 +864,8 @@ export async function main(): Promise<void> {
         return;
       }
     }
-    if (!view) setFree(true);
     drag = { x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
-    canvas.classList.add("dragging");
   });
   canvas.addEventListener("pointermove", (e) => {
     if (moving && down) {
@@ -727,7 +874,13 @@ export async function main(): Promise<void> {
       redraw();
       return;
     }
-    if (!drag || !view) return;
+    if (!drag || !down) return;
+    if (!canvas.classList.contains("dragging")) {
+      if (Math.hypot(e.clientX - down.x, e.clientY - down.y) < CLICK) return;
+      canvas.classList.add("dragging");
+      setFree(true);
+    }
+    if (!view) return;
     const unit = canvas.clientHeight / UNITS;
     view.x -= ((e.clientX - drag.x) / unit) * view.mpu;
     view.y += ((e.clientY - drag.y) / unit) * view.mpu;
@@ -743,7 +896,7 @@ export async function main(): Promise<void> {
       else redraw();
       return;
     }
-    if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 4) {
+    if (down && !canvas.classList.contains("dragging")) {
       // A click, not a drag: select what is under it.
       const r = canvas.getBoundingClientRect();
       const k = canvas.width / r.width;
@@ -760,24 +913,26 @@ export async function main(): Promise<void> {
     (e) => {
       e.preventDefault();
       if (!view) setFree(true);
-      const v = view!;
       const r = canvas.getBoundingClientRect();
       const unit = r.height / UNITS;
       // Keep the point under the pointer where it is.
       const [ux, uy] = [(e.clientX - r.left - r.width / 2) / unit, (e.clientY - r.top - r.height / 2) / unit];
-      const [gx, gy] = [v.x + ux * v.mpu, v.y - uy * v.mpu];
-      v.mpu = Math.min(120, Math.max(3, v.mpu * Math.exp(e.deltaY * 0.0015)));
-      [v.x, v.y] = [gx - ux * v.mpu, gy + uy * v.mpu];
+      view = zoomed(view!, assets.stage.box, e.deltaY, e.deltaMode, ux, uy);
       redraw();
     },
     { passive: false },
   );
 
   still.addEventListener("click", async () => {
-    status.textContent = `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`;
-    const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
-    const body = r.ok ? ((await r.json()) as { written: string[] }) : null;
-    status.textContent = body ? `Gespeichert: ${body.written.join(", ")} (Szenen-Kamera, 1920 × 1080)` : `Fehler: ${await r.text()}`;
+    say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
+    try {
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.look === "painted" ? `&look=painted${look.light ? `&light=${look.light}` : ""}${look.counters ? `&counters=${look.counters}` : ""}` : ""}`, { method: "POST" });
+      if (!r.ok) throw new Error(await r.text());
+      const { written } = (await r.json()) as { written: string[] };
+      say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");
+    } catch (e) {
+      say("still", `Kein Standbild. ${reason(e)}`, "bad");
+    }
   });
 
   addEventListener("resize", () => {
@@ -786,7 +941,8 @@ export async function main(): Promise<void> {
     paintAhead();
   });
   size();
-  setFree(true);
+  setFree(false);
+  setTime(t);
   showLayers();
   showInspector();
   void recheck();

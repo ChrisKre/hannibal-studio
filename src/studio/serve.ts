@@ -12,10 +12,14 @@
  *   GET  /checks?scene=            the scene's part of `npm run check` now: errors, warnings, and by object; worked out
  *                                  in a thread of its own (src/studio/checks.ts, #429)
  *   GET  /elements?scene=&target=  what a group could be drawn as instead: released first, drafts marked (#252)
- *   GET  /session                  the session: open, steps, undone steps, touched scenes, scenes changed from outside
+ *   GET  /session?scene=           the session: open, steps, undone steps, touched scenes, scenes changed from outside, who
+ *                                  made the last batches, and the scene file's sha256; the page asks every second or two (#388)
  *   POST /session/apply            {ops, note?} as one batch by the owner; with ?checks=later (also undo, redo, discard)
  *                                  the answer does not wait for the checks, and the page asks /checks itself (#369)
- *   POST /session/undo | /redo     the last batch back, or again
+ *                                  with ?scene=&base=SHA the action is refused (409, stale) when that scene's file is no
+ *                                  longer the one the page saw, so a change is never made twice or on something else (#387)
+ *   POST /session/undo | /redo     the last batch back, or again; undo asks (409, theirs) before it takes back the
+ *                                  agent's batch, and takes it with ?theirs=1 (#388)
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
  *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
@@ -35,7 +39,7 @@ import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
 import { soundRoute } from "../sound/serve.ts";
 import { checksInThread } from "./checks.ts";
 import { getThing } from "./inspect.ts";
-import { Studio } from "./journal.ts";
+import { type Entry, NotYours, Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
@@ -80,19 +84,29 @@ function stillLook(q: URLSearchParams): LookArgs {
   return { look: "painted", ...(light && LIGHTS.includes(light) ? { light } : {}), ...(counters && COUNTERS.includes(counters) ? { counters } : {}) };
 }
 
-/** The session as the page shows it. */
-export function sessionState(studio: Studio) {
+/** One batch as the page names it: who made it, its note, how many operations, and the first thing it changed. */
+const batchLine = (entries: Entry[]) => {
+  const e = entries[0]!;
+  return { batch: e.batch, who: e.who, op: e.op.op, target: "target" in e.op ? e.op.target : null, scene: e.op.scene, note: e.note ?? null, operations: entries.length };
+};
+
+/** The session as the page shows it; with a scene, also its file's sha256 now. */
+export function sessionState(studio: Studio, scene?: string) {
   const j = studio.journal();
   const snap = studio.snapshot();
+  const batches = [...Map.groupBy(j.entries, (e) => e.batch).values()].map(batchLine);
   return {
     open: studio.open(),
     started: snap.started || null,
     steps: j.entries.length,
-    batches: new Set(j.entries.map((e) => e.batch)).size,
+    batches: batches.length,
     redo: new Set(j.redo.map((e) => e.batch)).size,
     scenes: Object.keys(snap.files).sort(),
     outside: studio.changedOutside(),
-    last: j.entries.slice(-5).map((e) => ({ who: e.who, op: e.op.op, target: "target" in e.op ? e.op.target : null, scene: e.op.scene, note: e.note ?? null })),
+    /** How many batches are the agent's; the rest are the owner's. */
+    agent: batches.filter((b) => b.who === "agent").length,
+    last: batches.slice(-5),
+    sha: scene ? studio.sha(scene) : null,
   };
 }
 
@@ -201,7 +215,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;
       }
-      if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio));
+      if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio, url.searchParams.get("scene") ?? undefined));
       if (url.pathname === "/elements" && req.method === "GET") {
         const id = url.searchParams.get("scene") ?? "";
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
@@ -218,29 +232,35 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       if (url.pathname.startsWith("/session/") && req.method === "POST") {
         const what = url.pathname.slice(9);
+        const seen = url.searchParams.get("scene") ?? undefined;
+        const state = () => sessionState(studio, seen);
         const checksNow = (scenes: string[]) => (url.searchParams.get("checks") === "later" ? {} : checksOf(scenes));
         try {
+          const sent = (await body(req)).toString("utf8");
+          const base = url.searchParams.get("base");
+          if (seen && base && studio.sha(seen) !== base) return send(res, 409, { refused: "the scene changed since you saw it", stale: true, session: state() });
           if (what === "apply") {
-            const given = JSON.parse((await body(req)).toString("utf8") || "{}") as { ops?: unknown; note?: unknown };
+            const given = JSON.parse(sent || "{}") as { ops?: unknown; note?: unknown };
             const outcome = studio.apply(given.ops as Parameters<Studio["apply"]>[0], "owner", typeof given.note === "string" && given.note ? { note: given.note } : {});
-            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksNow(outcome.scenes), session: sessionState(studio) });
+            return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksNow(outcome.scenes), session: state() });
           }
           if (what === "undo" || what === "redo") {
-            const outcome = what === "undo" ? studio.undo() : studio.redo();
-            return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksNow(outcome?.scenes ?? []), session: sessionState(studio) });
+            const outcome = what === "undo" ? studio.undo(url.searchParams.get("theirs") === "1" ? {} : { by: "owner" }) : studio.redo();
+            return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksNow(outcome?.scenes ?? []), session: state() });
           }
           if (what === "discard") {
             const scenes = studio.discard({ force: url.searchParams.get("force") === "1" });
-            return send(res, 200, { scenes, checks: checksNow(scenes), session: sessionState(studio) });
+            return send(res, 200, { scenes, checks: checksNow(scenes), session: state() });
           }
           if (what === "keep") {
             // No keep while a touched scene breaks the checks (#253): errors block, warnings do not.
             const broken = Object.entries(checksOf(sessionState(studio).scenes)).filter(([, c]) => c.errors.length);
             if (broken.length) throw new Refused(`the checks find errors in ${broken.map(([id, c]) => `${id} (${c.errors.length})`).join(", ")}; fix them, undo, or discard`);
-            return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: sessionState(studio) });
+            return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: state() });
           }
         } catch (e) {
-          if (e instanceof Refused || e instanceof SyntaxError) return send(res, 409, { refused: e.message, session: sessionState(studio) });
+          if (e instanceof NotYours) return send(res, 409, { refused: e.message, theirs: batchLine(e.entries), session: state() });
+          if (e instanceof Refused || e instanceof SyntaxError) return send(res, 409, { refused: e.message, session: state() });
           throw e;
         }
         return send(res, 404, { refused: `no session action "${what}"` });
