@@ -95,6 +95,6 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, largely built; the current steps are in [workflow](docs/workflow.md)) |
 | Scenes, camera, films | [scenes](docs/scenes.md), [routes](docs/routes.md) (old build, strong starting point); `docs/history/code/film.ts.txt` |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
-| Map look and moods | [style guide](docs/style.md) (the look the videos are designed in; the film's look since 7 Dec). `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, the old look, `--look fresco`) |
+| Map look and moods | [block style](docs/design/square-formations.md) (the look since 26 Dec: decided, not built); [style guide](docs/style.md). The code still draws the painted look of 7 Dec. `docs/history/code/style.ts.txt`, `moods.ts.txt` (fresco, the old look, `--look fresco`) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [history/](docs/history/) |

@@ -2,7 +2,7 @@
 
 **Status: the look is decided, the effects are open.** The owner settled the look on 7 December 2026: see [decisions](../decisions.md) and the [style guide](../style.md), which replace what this page says about colours, counters and standards. Still open, and tracked by the discussion issue [#145](https://github.com/ChrisKre/hannibal-studio/issues/145): what a picture may show beyond its fact, whether tags show in the film, woods, and which effects a video needs first. The standards' rank 3, portraits and walled towns have their own page, [standards-and-cities](standards-and-cities.md).
 
-**Built since:** the painted look is the look of the film since 7 December ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)), and scenes have fights, volleys and flashes ([content.md](../content.md)). Hero counters and standards cannot be named in a scene yet ([#70](https://github.com/ChrisKre/hannibal-studio/issues/70)). Agents add findings here; they do not build on the open questions or decide them. This page records what the mock-ups of 6 and 7 December showed.
+**The code has not changed:** the studio draws the fresco look until the painted look is built beside it ([#69](https://github.com/ChrisKre/hannibal-studio/issues/69)), and the scene format stays as [content.md](../content.md) describes it. Agents add findings here; they do not build on the open questions or decide them. This page records what the mock-ups of 6 and 7 December showed.
 
 ## The idea
 

@@ -2,7 +2,7 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story is approved (beat sheet version 1, 17 Dec); the new script `rhone-uebergang-b` is fact-checked and "ok, not perfect yet" (owner, 22 Dec); script and scenes are refined together next ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)), when the owner says so. Step 1 is built up to 1.7 but not closed: the silent test (1.8, [#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) is missing, see [how to close it](design/quality-and-consistency.md#step-1-what-is-missing). This week: five workshops on the editor, the look and consistency.
+**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec); the new script of the Rhône half, `rhone-uebergang-b`, is fact-checked and "ok, not perfect yet" (owner, 22 Dec); script and scenes are refined together next ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)), when the owner says so. Step 1 is built up to 1.7 but not closed: the silent test (1.8, [#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) is missing, see [how to close it](design/quality-and-consistency.md#step-1-what-is-missing). The look changed on 26 Dec to the [block style](design/square-formations.md): decided, **not built**, so stills and films still come out in the painted look. A trial of its renderer waits for numbers from the owner's PC ([trial](design/block-renderer-trial.md)).
 
 Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, without a limit since 15 Dec. By the owner's last decisions **Studio app, Export and Scene** are active (15 Dec); Script and Harness have worked since 17 Dec on his word in their threads, and which lanes work after the workshops is [a question to him](design/quality-and-consistency.md#questions-for-the-owner) ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
 
@@ -19,18 +19,18 @@ A lane does not wait for a gate before its own work: it builds against the forma
 
 ## Built
 
-As of 25 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
+As of 26 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
 
 - **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; 295 tests.
 - **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
 - **Facts:** 460 facts, 459 verified and 1 partly supported (`ebro-mouth-sea-battle`), **none signed by the owner**; 144 events, all with place and time verified; 89 people, peoples and places. A query index (`find`, `timeline`, `uses`), the reading queue and log.
-- **Series:** 30 episodes, 29 at `outline` and episode 4 at `draft`; a series plan for episodes 1 to 7; nightly proposals; one approved beat sheet (episode 4, Rhône half).
+- **Series:** 30 episodes, 29 at `outline` and episode 4 at `draft`; a series plan for episodes 1 to 7; nightly proposals; one approved beat sheet (episode 4, both halves).
 - **Scripts:** the half minute `alpen-30s-a` (approved; B and C unused), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite `rhone-uebergang-b` (128 supported, 2 partly).
-- **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`), rivers with real banks close up, hatched land, realms of 218 BC in the Gilded look. The painted look is the film's; fresco stays for comparison.
+- **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`), rivers with real banks close up, hatched land, realms of 218 BC in the Gilded look. The code draws the painted look; fresco stays for comparison.
 - **Scenes:** five scene files (the half minute, and four for the Rhône half, all drafts); intentions compiled to motion, fights, volleys, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved. An element catalogue of 25 elements, **none released by the owner**.
 - **Studio app:** the read-only preview with the evidence lens; the scene editor (inspector, timeline, dragging, keys, sessions with undo, discard and keep); the agent's tools on the command line and over MCP (`src/studio/mcp.ts`); takes and corrections; the private Episode pages.
 - **Film:** `npm run film` renders a script in 4K with parallel workers; intro, title, chapter cards and end screen. The studio's German voice (Thorsten, a provisional pick), 30 catalogued sounds and tracks, music per part, a measured mix. Titles, thumbnails and a public sources page per episode.
-- **Not built:** the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
+- **Not built:** the [block style](design/square-formations.md), its renderer, block units, round pieces and portraits; the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
 - **Routines** ([routines](routines.md)): Showrunner and Dramaturg are on, Saturdays, first runs on 26 Dec. Read, Verify, Propose and Product owner have been off since 20 Dec.
 
 ## Steps
@@ -57,7 +57,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 
 About 20 minutes, from the Rhône to the Po (episodes 4 and 5 of the series outline in one, decided 7 Dec; [decisions](decisions.md)). The owner's own books come in through the **Library** lane (Word, PDF, scans and photos, in the private library on the owner's PC), so that Research has enough to write the facts this video needs. Adds what it needs and nothing else: a campaign map, the port of `travel.rs`, the army card, the other moods, the test viewer, the description with sources and credits, and a German narration voice made by the studio (text-to-speech), with beat lengths taken from the generated audio.
 
-It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; since 15 Dec the studio delivers the finished film itself, and DaVinci is optional ([decisions](decisions.md)). What the editor is for is settled: the agent makes the whole scene first (15 Dec); the owner corrects it and may add single things (25 Dec). The editor is built (15 and 22 Dec); its speed, use and next steps are the subject of the December workshops.
+It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; since 15 Dec the studio delivers the finished film itself, and DaVinci is optional ([decisions](decisions.md)). What the editor is for is settled: the agent makes the whole scene first (15 Dec); the owner corrects it and may add single things (25 Dec). The editor is built (15 and 22 Dec); its speed, use and next steps are the subject of the December workshops, and the [block style](design/square-formations.md) asks for a 3D ground in editor and film.
 
 The Alps video is the first **episode** with a status (`outline`, `draft`, `review`, `locked`, `published`), its own private page, and a **visual brief** (storyboard) the owner approves before the scene; the narration is made by the Export lane. The way from script to release, step by step, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video) (decided 7 Dec, stories [#112](https://github.com/ChrisKre/hannibal-studio/issues/112)–[#116](https://github.com/ChrisKre/hannibal-studio/issues/116)).
 
@@ -67,7 +67,7 @@ Later videos aim at 20 to 40 minutes, planned from the owner's review time per m
 
 ### 3. Cannae
 
-Troops as tiles, scenery, the battle. Its choreography (`history/content/scenes/cannae.json`) is unverified.
+Troops as units of blocks ([block style](design/square-formations.md)), scenery, the battle. Its choreography (`history/content/scenes/cannae.json`) is unverified.
 
 **Done when:** it needed clearly fewer corrections than the Alps.
 
@@ -79,7 +79,7 @@ Troops as tiles, scenery, the battle. Its choreography (`history/content/scenes/
 
 ## Left out until a video needs it
 
-The staff and command styles. Calculated terrain and erosion. E-book files (`.epub`). Imports of roads. Troop tiles and crowds. 3D, simulation, shorts, transparent films. The owner's sample command (`npm run sample`), needed before step 2 is done.
+The staff and command styles. Calculated terrain and erosion. E-book files (`.epub`). Imports of roads. Crowds. A tilted camera, simulation, shorts, transparent films. The owner's sample command (`npm run sample`), needed before step 2 is done.
 
 ## Waiting for the owner
 
