@@ -14,6 +14,8 @@ Decided: a portrait sits inside the cloth of the rank 1 standard, not on a coin 
 
 ## Walled towns
 
+The block style (26 December 2026) has its own drafts: [sieges and cities](sieges-and-cities.md).
+
 The owner's reference stills show towns with packed roofs inside crenellated walls with towers, counters inside and siege camps outside. The first draft built an invented town by rule:
 
 | Layer | How it was drawn |
