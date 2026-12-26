@@ -187,6 +187,6 @@ test("Editor: a saved map lapses with the stage or the painting code, and stays 
   const code = mkdtempSync(join(tmpdir(), "studio-code-"));
   made.push(code);
   mkdirSync(join(code, "src", "web"), { recursive: true });
-  for (const f of ["painted.ts", "land.ts", "theme.ts", "ground.ts", "paint-worker.ts"]) writeFileSync(join(code, "src", "web", f), "x");
+  for (const f of ["painted.ts", "ground-shapes.ts", "land.ts", "theme.ts", "ground.ts", "paint-worker.ts"]) writeFileSync(join(code, "src", "web", f), "x");
   assert.notEqual(paintedKey(dir, code, "test"), c.key);
 });

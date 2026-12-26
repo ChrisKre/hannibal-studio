@@ -1,0 +1,328 @@
+/**
+ * What stands where, second by second, when a scene is drawn in blocks (#434): the drawing plan. A pure list, worked out
+ * from the scene, the second and the ground alone, so it is tested without a browser; src/web/blocks.ts draws it.
+ *
+ * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men.
+ */
+import style from "../../data/block-style.json" with { type: "json" };
+import { CLOSE, type Footing } from "./block-ground.ts";
+import { type Mark, type Moment, momentOf, type Pair, type Scene, type SceneFile, type View } from "./model.ts";
+
+/** A number between 0 and 1 that follows from its place in the list alone. */
+export const H = (i: number, j = 0): number => {
+  const q = Math.sin(i * 127.1 + j * 311.7 + 3.3) * 43758.5453;
+  return q - Math.floor(q);
+};
+const clamp = (t: number) => Math.min(1, Math.max(0, t));
+const smooth = (t: number) => clamp(t) ** 2 * (3 - 2 * clamp(t));
+
+export type MarkSign = "x" | "slash" | "dart" | "stone" | "tusk" | "pack" | "none";
+/** Where something stands: stage metres, height on the raised ground, heading clockwise from east in radians. */
+interface Stand {
+  x: number;
+  y: number;
+  z: number;
+  h: number;
+  roll?: number;
+  pitch?: number;
+  /** The ground's own upright, for what tilts with the slope: east, up, south. */
+  up?: [number, number, number];
+}
+/** A block: its middle, its length along the heading, width and height in metres, and the part of the mark on its top. */
+export interface Block extends Stand {
+  L: number;
+  W: number;
+  H: number;
+  side: string;
+  mark: MarkSign;
+  /** The part of the mark this block carries: from the left, from the top, share of each. */
+  part: [number, number, number, number];
+}
+export interface Prop extends Stand {
+  kind: "canoe" | "raft" | "tusk" | "camp";
+  /** How large, in metres; each shape is one unit long (a tusk: the elephant's own units). */
+  s: number;
+}
+/** What the flat layer over the picture draws, still in stage metres. */
+export interface Flat {
+  wakes: { x: number; y: number; z: number; h: number; s: number; raft: boolean; id: number; alpha: number }[];
+  rings: { x: number; y: number; z: number; r: number; id: number; alpha: number }[];
+  ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
+  fires: { x: number; y: number; z: number; id: number; alpha: number }[];
+}
+export interface Plan {
+  t: number;
+  view: View;
+  light: { rung: string; next: string; mix: number; night: number };
+  blocks: Block[];
+  props: Prop[];
+  flat: Flat;
+}
+
+/** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
+const DRAWS = new Set(["boat", "raft", "elephant", "horse", "fire", "camp", "counter.foot", "counter.horse", "counter.column"]);
+/** Stages whose ground is fine enough for the close look: a river there is wider than a cell. */
+const FINEST = 30;
+
+/** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
+export function notInBlocks(file: SceneFile, cell: number): string | null {
+  if (cell > FINEST) return "the campaign map and wide stages are not drawn in blocks yet (#463)";
+  const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
+  if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
+  if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
+  const more = (["route", "snow", "realms", "spotlights", "volleys"] as const).filter((k) => {
+    const v = (file as unknown as Record<string, unknown>)[k];
+    return Array.isArray(v) ? v.length > 0 : !!v;
+  });
+  return more.length ? `blocks draw no ${more.join(", ")} yet (#435)` : null;
+}
+
+/** The scale of everything that stands on the ground: full size close up, smaller on wide pictures, so units do not cover each other. */
+export function sizeAt(mpu: number): number {
+  const k = clamp(Math.log(mpu / CLOSE.near_mpu) / Math.log(CLOSE.far_mpu / CLOSE.near_mpu));
+  return 1 + (CLOSE.far - 1) * smooth(k);
+}
+
+/** The way each mark has come, one point every STEP seconds; null where it was not in the picture. */
+type Tracks = Map<string, (Pair | null)[]>;
+const STEP = 0.25;
+const kept = new WeakMap<Scene, Tracks>();
+const keyOf = (n: { group: string; index: number }) => `${n.group}/${n.index}`;
+export function tracks(scene: Scene): Tracks {
+  let all = kept.get(scene);
+  if (all) return all;
+  all = new Map();
+  const n = Math.ceil(scene.seconds / STEP) + 1;
+  for (let i = 0; i < n; i++)
+    for (const m of momentOf(scene, Math.min(scene.seconds, i * STEP)).marks) {
+      if (m.alpha <= 0.02) continue;
+      let L = all.get(keyOf(m));
+      if (!L) all.set(keyOf(m), (L = new Array<Pair | null>(n).fill(null)));
+      L[i] = [m.x, m.y];
+    }
+  kept.set(scene, all);
+  return all;
+}
+/** Where a mark was at a second; where it stands now, when it was not in the picture then. */
+function was(track: (Pair | null)[] | undefined, t: number, now: Pair): Pair {
+  const u = Math.max(0, t) / STEP;
+  const i = Math.floor(u);
+  const [a, b] = [track?.[i], track?.[i + 1]];
+  if (!a) return now;
+  if (!b) return a;
+  return [a[0] + (b[0] - a[0]) * (u - i), a[1] + (b[1] - a[1]) * (u - i)];
+}
+/** The way behind a mark, from where it stands back to `length` metres, at most a minute long. */
+function behind(track: (Pair | null)[] | undefined, t: number, now: Pair, length: number): Pair[] {
+  const out: Pair[] = [now];
+  let left = length;
+  for (let i = Math.ceil(t / STEP) - 1; track && i >= 0 && left > 0 && t - i * STEP < 60; i--) {
+    const p = track[i];
+    if (!p) break;
+    const q = out[out.length - 1]!;
+    const d = Math.hypot(p[0] - q[0], p[1] - q[1]);
+    if (d < 0.5) continue;
+    out.push(p);
+    left -= d;
+  }
+  return out;
+}
+/** The point `s` metres back along a way; past its end it goes straight on. */
+function along(way: Pair[], s: number, heading: number): { x: number; y: number; h: number } {
+  let h = heading;
+  for (let i = 0; i + 1 < way.length; i++) {
+    const [[ax, ay], [bx, by]] = [way[i]!, way[i + 1]!];
+    const d = Math.hypot(bx - ax, by - ay);
+    h = Math.atan2(-(ay - by), ax - bx);
+    if (s <= d) return { x: ax + ((bx - ax) * s) / d, y: ay + ((by - ay) * s) / d, h };
+    s -= d;
+  }
+  const [x, y] = way[way.length - 1]!;
+  return { x: x - Math.cos(h) * s, y: y + Math.sin(h) * s, h };
+}
+
+/** A heading part of the way to another, the short way round. */
+const turned = (a: number, b: number, u: number) => a + Math.atan2(Math.sin(b - a), Math.cos(b - a)) * clamp(u);
+
+/** Places every tree keeps clear of: each spot a mark passes, one for every 60 m. */
+export function clearings(scene: Scene): Pair[] {
+  const seen = new Set<string>();
+  const out: Pair[] = [];
+  for (const L of tracks(scene).values())
+    for (const p of L) {
+      if (!p) continue;
+      const k = `${Math.round(p[0] / 60)},${Math.round(p[1] / 60)}`;
+      if (!seen.has(k)) seen.add(k), out.push(p);
+    }
+  return out;
+}
+
+interface Piece {
+  files: number;
+  ranks: number;
+  gap: number[];
+  block: number[];
+  mark: string;
+  each?: boolean;
+  loose?: number;
+  groups_of?: number;
+}
+const PIECES = style.pieces as unknown as Record<string, Piece>;
+/** The kind of unit a counter of the catalogue is drawn as. Which kind of horse is not said by a scene file yet. */
+export const pieceOf = (element: string, side: string): string =>
+  element === "counter.horse" ? "block.horse" : side === "gauls" ? "block.gauls" : side === "rome" ? "block.legion" : "block.foot";
+/** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
+const sideOf = (side: string) => (side in style.sides ? side : "gauls");
+
+/** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
+export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
+  const all = tracks(scene);
+  const v = view ?? m.view;
+  const mpu = v.mpu;
+  // How many metres one of a piece's own units is, here.
+  const u0 = mpu * sizeAt(mpu);
+  const blocks: Block[] = [];
+  const props: Prop[] = [];
+  const flat: Flat = { wakes: [], rings: [], ropes: [], fires: [] };
+  const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
+  const horses: { x: number; y: number; z: number; alpha: number }[] = [];
+  const rafts = m.marks.filter((q) => q.element === "raft" && q.alpha > 0.5);
+  const slope = (x: number, y: number, d: number): [number, number, number] => {
+    const [a, b] = [on.height(x - d, y) - on.height(x + d, y), on.height(x, y + d) - on.height(x, y - d)];
+    const l = Math.hypot(a, 2 * d, b);
+    return [a / l, (2 * d) / l, b / l];
+  };
+  const block = (s: Stand, size: readonly number[], side: string, mark: MarkSign, part: Block["part"] = [0, 0, 1, 1]) => blocks.push({ ...s, L: size[0]!, W: size[1]!, H: size[2]!, side: sideOf(side), mark, part });
+
+  /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
+  const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
+    const name = pieceOf(n.element, n.side);
+    const p = PIECES[name]!;
+    const k0 = CLOSE.unit * u0 * n.alpha * (n.size ?? 1);
+    const track = all.get(keyOf(n));
+    const wild = Math.max(0.55 + Math.min(0.45, speed / 60), n.engage ?? 0);
+    const size = p.block.map((q) => q * k0);
+    // In a fight the unit leans on its foe, slowly to and fro; the one that loses is pushed back and loosens (nobody falls).
+    let [ox, oy] = [0, 0];
+    const crack = n.crack ?? 0;
+    if (n.foe && n.engage) {
+      const D = Math.hypot(n.foe[0] - n.x, n.foe[1] - n.y) || 1;
+      const [dx, dy] = [(n.foe[0] - n.x) / D, (n.foe[1] - n.y) / D];
+      const deep = p.ranks * p.gap[0]! * k0;
+      const push = (Math.sin(t * 2.1 + n.index * 0.9) * 0.07 - crack * 0.5) * deep * n.engage + (D < 3 * deep ? Math.max(0, (D - deep * 0.95) / 2) : 0.3 * deep) * n.engage;
+      const slide = Math.sin(t * 1.25) * 0.12 * deep * n.engage;
+      [ox, oy] = [dx * push - dy * slide, dy * push + dx * slide];
+    }
+    for (let r = 0; r < p.ranks; r++) {
+      // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
+      const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y]);
+      for (let f = 0; f < p.files; f++) {
+        const k = r * p.files + f;
+        const loose = (p.loose ?? 1.8) * (1 + 6 * crack);
+        let dx = -(r - (p.ranks - 1) / 2) * p.gap[0]! + (H(k, 4) - 0.5) * 2 * loose;
+        let dy = ((p.files - 1) / 2 - f) * p.gap[1]! + (H(k, 13) - 0.5) * 2 * loose;
+        if (p.groups_of) {
+          // Groups like a chessboard: the middle row stands off to the side.
+          const [a, b] = [Math.floor(r / p.groups_of), Math.floor(f / p.groups_of)];
+          dx -= (a - 1) * 9;
+          dy -= (b - 1) * 13 + (a === 1 ? 9.5 : -3);
+        }
+        let [x, y, hd] = [at[0] + (dx * Math.cos(h) + dy * Math.sin(h)) * k0 + ox, at[1] + (-dx * Math.sin(h) + dy * Math.cos(h)) * k0 + oy, h];
+        if (column > 0) {
+          const c = along(way, (k >> 1) * p.gap[0]! * k0, h);
+          const side = ((k & 1) - 0.5) * p.gap[1]! * k0;
+          const [cx, cy] = [c.x + side * Math.sin(c.h), c.y + side * Math.cos(c.h)];
+          x += (cx - x) * column;
+          y += (cy - y) * column;
+          hd = h + Math.atan2(Math.sin(c.h - h), Math.cos(c.h - h)) * column;
+        }
+        const w = t * 7.5 + H(k, id) * 6;
+        const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
+        const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
+        const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
+        block({ x, y, z: on.height(x, y) + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, up: slope(x, y, Math.max(12, size[0]!)) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+      }
+    }
+  };
+
+  for (const n of m.marks) {
+    if (n.alpha <= 0.02) continue;
+    const a = n.alpha;
+    const track = all.get(keyOf(n));
+    const h = ((n.facing - 90) * Math.PI) / 180;
+    const id = n.index + n.group.length * 7;
+    const old = was(track, t - 0.25, [n.x, n.y]);
+    const speed = Math.hypot(n.x - old[0], n.y - old[1]) / 0.25;
+    const z = on.height(n.x, n.y);
+    const bob = Math.sin(t * 2.1 + id * 1.7);
+    const [cx, cy] = [Math.cos(h), -Math.sin(h)];
+    if (n.element === "boat") {
+      const big = (n.size ?? 1) > 1.2;
+      const s = (big ? CLOSE.large_boat : CLOSE.boat) * u0 * a;
+      const roll = { roll: 0.05 * Math.sin(t * 2.4 + id), pitch: 0.035 * bob };
+      props.push({ kind: "canoe", x: n.x, y: n.y, z: z - 0.02 * s + 0.01 * s * bob, h, s, ...roll });
+      const seats: Pair[] = big ? [[-0.27, 0.09], [-0.27, -0.09], [-0.05, 0.11], [-0.05, -0.11], [0.17, 0.09], [0.17, -0.09]] : [[-0.2, 0], [0.12, 0]];
+      const b = (big ? 0.155 : 0.23) * s;
+      seats.forEach(([p, q], i) =>
+        block({ x: n.x + p * s * cx + q * s * cy, y: n.y + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none"),
+      );
+      if (!big) canoes.push({ x: n.x, y: n.y, z, h, s, alpha: a });
+      flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
+    } else if (n.element === "raft") {
+      const s = CLOSE.raft * u0 * a;
+      props.push({ kind: "raft", x: n.x, y: n.y, z: z + 0.005 * s * bob, h, s, roll: 0.02 * bob });
+      flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: true, id, alpha: a });
+    } else if (n.element === "elephant") {
+      const e = PIECES["block.elephants"]!.block;
+      const k = (u0 * a * CLOSE.elephant) / e[0]!;
+      const raft = rafts.some((q) => Math.hypot(q.x - n.x, q.y - n.y) < 26 * u0);
+      const swims = !raft && on.shore(n.x, n.y) < 0;
+      const sway = swims ? 0.05 * bob : 0.07 * Math.sin(t * 2.1 + id) * Math.min(1, speed / 8 + 0.25);
+      const mid = z + (raft ? 0.13 * CLOSE.raft * u0 : swims ? (1.2 * bob - 12) * k : 0) + (e[2]! / 2) * k;
+      block({ x: n.x, y: n.y, z: mid, h, roll: sway, pitch: 0.03 * bob }, e.map((q) => q * k), n.side, "tusk");
+      for (const q of [-6, 6]) {
+        const [f, g] = [20 * k, q * k];
+        props.push({ kind: "tusk", x: n.x + f * cx + g * cy, y: n.y + f * cy - g * cx, z: mid - 4 * k, h, s: k, roll: sway });
+      }
+      if (swims) flat.rings.push({ x: n.x, y: n.y, z, r: 20 * k, id, alpha: a });
+    } else if (n.element === "horse") {
+      const e = PIECES["block.horse"]!.block;
+      const k = (u0 * a * CLOSE.swimming_horse) / e[0]!;
+      block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id) }, e.map((q) => q * k), n.side, "slash");
+      flat.rings.push({ x: n.x, y: n.y, z, r: 15 * k, id, alpha: a });
+      horses.push({ x: n.x, y: n.y, z, alpha: a });
+    } else if (n.element === "fire") flat.fires.push({ x: n.x, y: n.y, z, id, alpha: a });
+    else if (n.element === "camp") {
+      const s = CLOSE.camp * u0 * a;
+      props.push({ kind: "camp", x: n.x, y: n.y, z, h: 0, s, up: slope(n.x, n.y, s / 2) });
+      // Whose camp it is: one marked block in the middle, where the tents leave room.
+      const b = 0.17 * s;
+      block({ x: n.x, y: n.y, z: z + b * 0.45, h: 0, up: slope(n.x, n.y, s / 2) }, [b, b, b * 0.9], n.side, "x");
+    } else {
+      // A counter turns to the water when that is near, along its way when it marches, to its foe in a fight; each takes
+      // over little by little, so a unit wheels and never jumps.
+      const p = PIECES[pieceOf(n.element, n.side)]!;
+      const long = (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
+      const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu));
+      const from = along(way, 12 * mpu, h);
+      const come = way.slice(1).reduce((d, q, i) => d + Math.hypot(q[0] - way[i]![0], q[1] - way[i]![1]), 0);
+      const e = 200;
+      let hd = on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
+      hd = turned(hd, Math.atan2(-(n.y - from.y), n.x - from.x), smooth(come / (30 * mpu)));
+      if (n.foe && n.engage) hd = turned(hd, Math.atan2(-(n.foe[1] - n.y), n.foe[0] - n.x), n.engage);
+      // The army on the march is a column; it closes up again within a few seconds of its halt.
+      const late = was(track, t - 8, [n.x, n.y]);
+      const column = n.element === "counter.column" ? smooth(Math.hypot(n.x - late[0], n.y - late[1]) / (90 * mpu)) : 0;
+      unit(n, id, hd, speed, column, way);
+    }
+  }
+  for (const q of horses) {
+    // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
+    const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
+    if (!b || Math.hypot(b.x - q.x, b.y - q.y) > 80 * u0) continue;
+    const [cx, cy] = [Math.cos(b.h), -Math.sin(b.h)];
+    flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
+  }
+  const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, flat };
+}

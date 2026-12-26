@@ -15,7 +15,7 @@ import { join } from "node:path";
 import { body } from "../map/stills.ts";
 
 /** The code a painted sheet or tile follows from. */
-const CODE = ["painted.ts", "land.ts", "theme.ts", "ground.ts", "paint-worker.ts"];
+const CODE = ["painted.ts", "ground-shapes.ts", "land.ts", "theme.ts", "ground.ts", "paint-worker.ts"];
 const known = new Map<string, { stamp: string; key: string }>();
 
 /** What a saved map of the stage must have been painted from; null when the stage is not built. */

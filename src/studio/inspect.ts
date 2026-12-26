@@ -147,9 +147,9 @@ export interface Spot {
 }
 
 /** What the picture shows at this moment, with a point each, in pixels of a W × H picture at `scale` pixels a unit. */
-export function spots(scene: Scene, m: Moment, view: View, W: number, H: number, scale: number): Spot[] {
+export function spots(scene: Scene, m: Moment, view: View, W: number, H: number, scale: number, to?: (p: Pair) => [number, number]): Spot[] {
   const [uw, uh] = [W / scale, H / scale];
-  const px = (p: Pair): [number, number] => [((p[0] - view.x) / view.mpu + uw / 2) * scale, ((view.y - p[1]) / view.mpu + uh / 2) * scale];
+  const px = to ?? ((p: Pair): [number, number] => [((p[0] - view.x) / view.mpu + uw / 2) * scale, ((view.y - p[1]) / view.mpu + uh / 2) * scale]);
   const out: Spot[] = [];
   const live = (from: string | undefined, to: string | undefined) => {
     try {

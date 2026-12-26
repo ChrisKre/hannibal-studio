@@ -14,6 +14,12 @@
     "night": { "dir": [-0.5, 0.62, -0.42], "sun": [1.35, 1.75, 2.4], "sky": [0.66, 0.76, 1], "earth": [0.16, 0.17, 0.24], "tint": [0.88, 0.96, 1.02], "lift": 1.25 },
     "burning": { "dir": [-0.8, 0.38, 0.34], "sun": [5, 2.9, 1.5], "sky": [0.62, 0.62, 0.95], "earth": [0.3, 0.2, 0.24], "tint": [1.03, 0.95, 0.92], "lift": 0.95 }
   },
+  "close": {
+    "about": "Close ground (a crossing, a march, a battle). heights: how many times life the measured heights are raised. Sizes are in layout units (1280 across the picture), so a unit keeps its size on the screen; from near_mpu to far_mpu metres a unit everything shrinks to far of that. unit: how large the pieces below are drawn",
+    "heights": 3, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
+    "boat": 34, "large_boat": 58, "raft": 62, "elephant": 24, "swimming_horse": 17, "camp": 74,
+    "tree": 40, "tree_spacing": 46, "trees_from_mpu": 23, "trees_full_mpu": 15
+  },
   "campaign": { "city_width": 0.034, "unit_width": 0.02, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: over the whole unit, or on each block; loose: how far a block may stand off its place",

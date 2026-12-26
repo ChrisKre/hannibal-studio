@@ -292,7 +292,10 @@ export const THEMES: Record<string, Theme> = { hannibal: HANNIBAL };
 
 /** What a page or a command picks: the look, and for the painted one a rung other than the theme's own. */
 export interface Look {
-  look: "fresco" | "painted";
+  /** `blocks` is the block style (docs/style.md); it replaces the other two once it draws every scene and the film (#458). */
+  look: "fresco" | "painted" | "blocks";
+  /** With `blocks`: a scene that cannot be drawn in blocks yet is painted instead of refused (the editor). */
+  orPainted?: boolean;
   light?: Rung;
   /** One painted layer alone (painted.ts LAYERS), without the signs: for looking at what a layer holds. */
   layer?: string;

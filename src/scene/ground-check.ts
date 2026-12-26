@@ -10,7 +10,8 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { riverWidth } from "../web/ground.ts";
-import { BANKS_MAX_CELL, banksIn, smoothLines } from "../web/painted.ts";
+import { smoothLines } from "../web/ground-shapes.ts";
+import { BANKS_MAX_CELL, banksIn } from "../web/painted.ts";
 import { GROUND_OF } from "./placement.ts";
 import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
 

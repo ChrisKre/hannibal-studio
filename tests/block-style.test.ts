@@ -29,7 +29,7 @@ test("every kind of troops in data/block-style.json is a planned piece", () => {
 
 test("the drawing code of the block style copies no side's colour", () => {
   const own = Object.values<Record<string, string>>(style.sides).flatMap((c) => [c.top, c.side, c.mark]);
-  for (const f of ["scratch/blocks/engine.js", "scratch/blocks/troops.js", "scratch/blocks/campaign/map.js", "scratch/blocks/campaign/scenes.js", "scratch/blocks/saguntum/siege.js", "scratch/block-trial/look.ts", "scratch/block-trial/scene.ts"]) {
+  for (const f of ["scratch/blocks/engine.js", "scratch/blocks/troops.js", "scratch/blocks/campaign/map.js", "scratch/blocks/campaign/scenes.js", "scratch/blocks/saguntum/siege.js", "scratch/block-trial/look.ts", "scratch/block-trial/scene.ts", "src/scene/blocks.ts", "src/web/blocks.ts", "src/web/block-shapes.ts", "src/web/block-view.ts"]) {
     const text = read(f).toLowerCase();
     // Captions share the mark's cream; the tops and sides are what drifted.
     for (const c of own.filter((q) => !Object.values<Record<string, string>>(style.sides).some((s) => s.mark === q))) assert.ok(!text.includes(c), `${f} copies ${c}; take it from data/block-style.json`);

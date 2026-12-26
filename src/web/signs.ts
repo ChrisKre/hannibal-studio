@@ -9,7 +9,7 @@
  * Not here, because they are open: the rank 3 standard, portraits and the sides' emblems (#143), evidence tags in the
  * film (#145). The portrait place of rank 1 stays empty.
  */
-import { hash } from "./painted.ts";
+import { hash } from "./ground-shapes.ts";
 import type { CounterStyle, Side, Theme } from "./theme.ts";
 
 type Ctx = CanvasRenderingContext2D;
