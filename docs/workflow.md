@@ -12,7 +12,7 @@ Everything else is checked by agents and by code. A yes is always given the same
 |---|---|---|---|---|
 | 1 | **Story** | The beat sheet: the episode's shape, its clock, what the viewer knows before the characters, and per part the chain of "but" and "therefore" with the hook it ends on. No sentences yet. Written in German | Episode pages (tab planned, [#358](https://github.com/ChrisKre/hannibal-studio/issues/358)); until then the pull request | The script is written |
 | 2 | **Storyboard** | The visual brief: one card per beat with its still, cast and words on screen | Episode pages, Storyboard tab | The scene is built |
-| 3 | **Film** | The draft film with voice, sound and music, marked DRAFT; the scene in the preview or the editor | The film file; `npm run studio` | Nothing new is built; corrections go round again |
+| 3 | **Film** | The draft film with voice, sound and music, marked DRAFT; the scene in the preview or the editor | The film file; `npm run studio` | The episode goes from `draft` to `review`. Nothing new is built; corrections go round again |
 | 4 | **Release** | The questionable facts and a sample of about ten, which you sign; then the upload | `npm run sign` in your own terminal; the pull request that sets `locked`, later `published` | The final render, the release |
 
 What changed on 17 December: the episode's question, its series plan and its beat sheet used to be three things to approve. They are now **one yes, the Story**: the beat sheet shows the question and the series blocks it uses. The script itself needs no yes of its own before the release check: it must follow the approved beat sheet, the fact-checker judges every sentence, and the drama check judges the telling.

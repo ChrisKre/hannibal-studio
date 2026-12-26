@@ -1,6 +1,6 @@
 # Design topic: the series as one story (recaps, introductions, flashbacks, transitions, callbacks)
 
-**Status: open** ([#226](https://github.com/ChrisKre/hannibal-studio/issues/226), Script lane). The owner liked the direction and answered five questions on 8 Dec 2026 ([below](#the-owners-answers-8-dec-2026)); the rest is a proposal. Nothing is a rule until it is written into [decisions](../decisions.md) and moved into the [series brief](../series-brief.md) and the [script role](roles/script.md). It sits beside the campaign-map storytelling toolkit (open, Map lane): the toolkit says *how the map tells*, this page says *what the series tells across episodes*.
+**Status: direction decided, 8 December 2026** ([#226](https://github.com/ChrisKre/hannibal-studio/issues/226), closed 26 December; the Showrunner works by it, [routines](../routines.md#showrunner-weekly)). The owner liked the direction and answered five questions on 8 Dec 2026 ([below](#the-owners-answers-8-dec-2026)); the rest is a proposal. Nothing is a rule until it is written into [decisions](../decisions.md) and moved into the [series brief](../series-brief.md) and the [script role](roles/script.md). It sits beside the campaign-map storytelling toolkit (open, Map lane): the toolkit says *how the map tells*, this page says *what the series tells across episodes*.
 
 ## Where we are
 

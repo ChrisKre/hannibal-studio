@@ -128,7 +128,7 @@ Each role works only in its lane's folders ([lanes](../lanes.md#who-owns-what)) 
 | Scene designer | `content/briefs/`, `content/scenes/`, the drawing of what moves in `src/scene/` and `src/web/` | Scripts, facts, the ground |
 | Studio app | The storyboard tab in `src/app/` | Briefs' content |
 
-**At most three lanes are active.** The pilot needs Script, Research and Map first, then Scene and Studio app once a script draft exists. Which lanes to pause when is the owner's call (see the open questions).
+**At most three lanes are active** (lifted on 15 Dec; the plan names the active lanes). The pilot needs Script, Research and Map first, then Scene and Studio app once a script draft exists. Which lanes to pause when is the owner's call (see the open questions).
 
 ## The pilot: the Rhône half of episode 4
 
