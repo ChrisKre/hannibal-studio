@@ -62,6 +62,7 @@ The sides keep their decided colours. The first prototype pictures were brighter
 | Carthage | `#1f4a2c` | `#0f2616` | `#e6d6ac` |
 | Gauls | `#2a5876` | `#132a3a` | `#d9dcc8` |
 | Rome | `#8f2a22` | `#45130f` | `#ecd9b4` |
+| Saguntum | `#5d3f74`, violet (decided 26 Dec 2026) | `#2c1d3a` | `#eadfc4` |
 
 Captions in the trial stand on a dark plate (`rgba(8, 8, 13, 0.78)`) with a bronze line on top (`#8a6a3a`) and light text (`#e6d6ac`): a proposal, instead of the [sheets](#sheets-scroll-cards-tags).
 
