@@ -1,6 +1,6 @@
 # Trial: one 3D renderer for the block style
 
-**Status: trial, 26 December 2026. The numbers from the owner's PC are still missing, so nothing is decided.** Asked for by the owner ("Yes start the trial"). It answers the first step of [square-formations](square-formations.md#what-it-changes-in-making-a-scene) and part of [#438](https://github.com/ChrisKre/hannibal-studio/issues/438). Throw-away code: `scratch/block-trial/`.
+**Status: trial, 26 December 2026, measured in the cloud and on the owner's PC. The recommendation and the owner's choice are in the editor performance page, [PR 440](https://github.com/ChrisKre/hannibal-studio/pull/440).** Asked for by the owner ("Yes start the trial"). It answers the first step of [square-formations](square-formations.md#what-it-changes-in-making-a-scene) and part of [#438](https://github.com/ChrisKre/hannibal-studio/issues/438). Throw-away code: `scratch/block-trial/`.
 
 **What was tried.** The scene file `content/scenes/rhone-uebergang-nah.json`, unchanged, is read by the studio's own `resolve()` and `momentOf()` and drawn by WebGL2 (three.js 0.170) on the real ground of the stage `rhone-crossing`. One drawing code serves the editor and the film.
 
@@ -18,6 +18,41 @@
 - **The decided colours hold** (Carthage `#1f4a2c`, Gauls `#2a5876`), by evening, day and night.
 - **The same second gives the same picture**, byte for byte, in two separate browsers on one machine without a graphics card (2 of 2 pictures at 4K; 2 of 2 at 1080p before the last speed-up). Two different machines were not compared.
 
+## Measured on the owner's PC (26 December 2026)
+
+GeForce RTX 3080, 24 processor threads, screen 2560 × 1440 at 144 Hz, in the browser of the Claude desktop app. The page opened in 3.4 s.
+
+Editing, at 1920 × 1080. "Work" is the time until the card has finished a picture, middle value; "slow" is the 95th percentile, so three of 60 pictures were as slow or slower, and the slowest one was not written down. "Between pictures" is a second pass over the same movement; 6.9 ms is the limit of a 144 Hz screen.
+
+| What | Work | Slow, first pass | Between pictures | Slow, second pass |
+|---|---|---|---|---|
+| Playing the crossing | 3.1 ms | 13.2 ms | 6.9 ms | 7 ms |
+| Scrubbing | 2.3 ms | 2.8 ms | 6.9 ms | 7.1 ms |
+| Moving the map | 2.3 ms | 77 ms | 6.9 ms | 7 ms |
+| Zooming from close to the whole stage | 17.4 ms | 433 ms | 7 ms | 14 ms |
+| Changing the light | 2 ms | 3 ms | 6.9 ms | 7 ms |
+| Dragging a unit | 2.4 ms | 2.9 ms | 6.9 ms | 7.8 ms |
+| 60 more units (1,500 blocks) | 4 ms | 4.6 ms | 6.9 ms | 7.1 ms |
+
+Film pictures, eight seconds each, middle value:
+
+| Size | Drawing | Reading out | Together | Same bytes twice |
+|---|---|---|---|---|
+| 1920 × 1080, drawn 1.5 times larger | 4.5 ms | 4.1 ms | 9 ms | 4 of 4 |
+| 3840 × 2160 | 7.5 ms | 21 ms | 29 ms | 4 of 4 |
+| 3840 × 2160, drawn 1.5 times larger | 7.3 ms | 19.4 ms | 27 ms | 4 of 4 |
+
+By reckoning, the 36,000 pictures of 20 minutes at 4K need about 17 minutes for drawing and reading out. Handing them to the encoder and encoding are not in that number and were not measured; they will probably take longer than the drawing.
+
+**Why the first zoom was slow.** A fault in the trial's code, now fixed there. The ground is cut into about 500 squares that share one list of 700,000 points. three.js measured the whole list once for every square, the first time that square came into view. Counted in the cloud with drawing switched off, the 60 steps of the first zoom took 5,481 ms of work, and 137 ms once each square's size was given beforehand. The trees are not the cause: they are sent to the card again in the same amount on the second pass. The fix was not measured on the owner's PC, and the private page still has the old code.
+
+**What the numbers do not say:**
+
+- 4K drawn 1.5 times larger was as fast as 4K at normal size in the middle, but slower at its slowest (34 against 23 ms). The larger drawing did happen, because the pictures differ. With eight pictures, and most of the time not spent on pixels, the two cannot be told apart. The split between drawing and reading out is less certain than the sum.
+- The same bytes were compared within one opened page only, not after a restart, a driver update or on another computer.
+- Editing was measured at 1920 × 1080, without the extra sharpness and with the smaller shadow picture (2048) that the editor uses, not at 2560 × 1440.
+- A film would be drawn by a Chrome without a window. Whether it uses the card as well as this browser did is open.
+
 ## Measured without a graphics card (cloud, 4 cores)
 
 | What | Time for a picture | 20 minutes of film (36,000 pictures) |
@@ -32,8 +67,7 @@ Today's look takes about 12 hours for 20 minutes at 4K by the reckoning in [squa
 
 ## Not measured
 
-- The owner's PC, in the editor and as film pictures. The page writes the numbers down when it is run.
-- Whether pictures drawn by a graphics card are the same bytes twice, and the same on another computer. Films are drawn without the card today ([decisions](../decisions.md)); using it would be the owner's decision.
+- Whether pictures drawn by a graphics card are the same bytes after a restart and on another computer. Films are drawn without the card today ([decisions](../decisions.md)); using it would be the owner's decision.
 - The preview server and the operations journal: dragging changes the scene in the page's memory only.
 
 ## Not in the trial
