@@ -10,7 +10,7 @@ How the videos look, so that twenty minutes of film look like one hand and nobod
 
 ## The block style
 
-Decided 26 December 2026, **not built**. Where the rules, the rounds of pictures and the weak points come from: [square-formations](design/square-formations.md). The first real scene drawn in it: [block-renderer-trial](design/block-renderer-trial.md).
+Decided 26 December 2026, **not built**. Where the rules, the rounds of pictures and the weak points come from: [square-formations](design/square-formations.md); for the campaign map: [campaign-map-blocks](design/campaign-map-blocks.md). The first real scene drawn in it: [block-renderer-trial](design/block-renderer-trial.md).
 
 ![Valley, mountains, wood, river, missiles, foot, horse, guard, campaign map](design/square-formations/field.jpg)
 ![The Rhône crossing from its real scene file, drawn by the trial renderer](design/block-renderer-trial/crossing.jpg)
@@ -28,6 +28,10 @@ Decided 26 December 2026, **not built**. Where the rules, the rounds of pictures
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
 | A block stands on the real height, tilts with the slope, sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
+| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %, a unit 2 % | Decided 26 Dec |
+| Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec; replaces the [Gilded look](#realms-on-the-campaign-map) |
+| A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |
+| Roads and villages show on the campaign map, a spotlight falls on the land the narrator speaks about, and fog covers what the acting side does not know | Decided 26 Dec. **No fact backs the roads and villages drawn so far** |
 | Who gives way and who breaks is a claim and needs a fact | Decided |
 
 ### The pieces
@@ -72,7 +76,6 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 
 | Question | Recommendation |
 |---|---|
-| Do the [gilded realms](#realms-on-the-campaign-map) stay on the campaign map? | Keep them, after one test picture in the new light |
 | Do [standards](#standards) stay? | Drop them: the portrait square and the round piece do their work. An officer is a round piece with his name |
 | How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
@@ -276,7 +279,7 @@ The widths go by metres per unit, so 1080p and 4K look the same. Values: `theme.
 
 ## Realms on the campaign map
 
-*Open:* recommended to stay, after a test picture in the new light.
+*Replaced* on 26 December 2026 by colour that fades inwards from a border of small blocks ([the rules](#the-rules)). The colours of the realms carry over; the plates and gold edges do not. The code still draws what follows.
 
 Decided 8 December 2026 ([design](design/campaign-map-gilded.md), building in [#211](https://github.com/ChrisKre/hannibal-studio/issues/211)): **Gilded**. Ruled ground is a raised plate in the side's colour, laid on the ground's light and shade, with a soft drop shadow, a darker band inside the edge and a gold edge (#e0b956 to #f0c95e). The land border is solid where a fact fixes it, dashed for a reading, dotted where disputed. Allies are hatched in a lighter shade of the patron's colour. Realm names are gold Cinzel set into the plate. Under the plates: antique evening light, a teal sea, relief about twice the film's, woods as they are.
 
