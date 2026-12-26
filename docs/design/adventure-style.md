@@ -1,6 +1,6 @@
 # Design topic: history told like a point-and-click adventure
 
-**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **The pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
+**Status: open, direction picked.** Scene and Script lanes, December 2026. The owner picked option 3 on 25 December, then turned down its cartoon drawing the same evening: the adventure moments stay, the look becomes serious, dark and fierce, anime with a 3D feel ([decisions](../decisions.md)). **Except for the test minute, the pictures on this page show how the moments work, not how they will look.** Questions 40 to 43 are open and nothing is built. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446). It touches [a map with depth](map-depth.md), [formations](formations.md) and the voice in the [series brief](../series-brief.md).
 
 ## The owner's idea
 
@@ -75,14 +75,18 @@ Not legal advice; researched on 25 December 2026.
 
 ## The test minute
 
-83 seconds of the Rhône crossing in option 3, with the studio's voice (project files, `adventure-style/rhone-test-minute.mp4`, code beside it). It is a new, drier telling, not the approved script, and longer than the minute of today's film it is compared with, because it also holds the elephants.
+**Version 2, 26 December** (81 seconds, project files `adventure-style/rhone-test-minute-2.mp4`, throw-away code in `code/minute2/`): the Rhône crossing in the look the owner asked for. The map uses the blocks and the portrait square he picked that morning, on the dark 3D ground of the map thread. The two moments use its dark river scene and drawn face. The narrator is serious, with no jokes.
 
-![Today's look, the test, and the two adventure moments](adventure-style/test-minute.jpg)
+![The crossing, the choice, the elephants and the raft in the dark look](adventure-style/test-minute-2.jpg)
 
-- **Two moments, 16 and 30 seconds**: the choice (attack, wait, send Hanno upstream; Polybius 3.42) and the elephant puzzle (3.46). The rest is the map from above.
+- **Two moments, 14 and 31 seconds**: the choice (attack, stay, send Hanno upstream; Polybius 3.42) and the elephants (3.46). The camera goes into Hannibal's portrait square and comes out in his close-up, with the same face. For the last 12 seconds the tablet disappears, so that the picture carries the drowning riders.
 - **Voice and tablet say different things.** The narrator tells what happened, the tablet shows what is tried.
-- **Assumed or invented:** all places, numbers of men and boats, trees, tents, faces, weather; blue for the Gauls is the counters' colour; the third choice stands beside the first two only in our telling: Polybius says Hannibal judged he could neither force the crossing nor stay, and then sent Hanno.
-- **Not checked:** the narration was not given to the fact-checker, and nobody has listened to the voice, music and sounds yet. The ground is a flat drawing, not built from heights.
+- **No block falls.** The sources used here give no losses for the crossing, so blocks push, break apart and run.
+- **Assumed or invented:** the ground and the river (a stand-in, not the Rhône), all places, the number and order of the units, trees, tents, armour, faces, the evening light; blue for the Gauls is the counters' colour; the third choice stands beside the first two only in our telling: Polybius says Hannibal judged he could neither force the crossing nor stay, and then sent Hanno. That females have no tusks here is a drawing choice.
+- **Shortened:** both rafts were pairs lashed together, and the elephants crossed in several trips. The film shows one of each.
+- **Not checked:** the narration was not given to the fact-checker, and nobody has listened to the voice, music and sounds yet.
+
+Version 1, 25 December, showed the same passage in the bright cartoon style with a dry narrator (`rhone-test-minute.mp4`). The owner turned that style down.
 
 ## Questions for the owner
 
