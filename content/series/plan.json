@@ -1,7 +1,7 @@
 {
-  "run": "hand-1",
-  "date": "2026-12-08",
-  "note": "First run of the showrunner, by hand (owner's decision of 8 Dec: weekly routine after one hand run). Plans episodes 1 to 7, episode 4 part by part. Writes no beats; every block names its facts or a gap.",
+  "run": "2026-12-26",
+  "date": "2026-12-26",
+  "note": "First weekly run. Takes in the facts, outlines, beat sheet and Rhône scripts of 8 to 22 Dec. Blocks of episodes 1 to 3 widened; in the firm episodes 4 to 7 only what is now known, built or closed is brought up to date, and everything new for them stands under ideas. Writes no beats; every block names its facts or a gap.",
   "arcs": [
     {
       "id": "die-zahl-schrumpft",
@@ -10,10 +10,12 @@
       "steps": [
         {
           "episode": "krieg-in-der-toga",
-          "what": "90,000 foot at the Ebro, 50,000 over the Pyrenees",
+          "what": "90,000 foot at the Ebro, 50,000 over the Pyrenees: in Polybius 10,000 left with the commander north of the Ebro and as many sent home (Livy: 7,000 sent home); of the rest, in Goldsworthy's reading, most probably walked away",
           "facts": [
             "army-at-the-ebro",
-            "army-over-the-pyrenees"
+            "army-over-the-pyrenees",
+            "goldsworthy-twenty-thousand-lost",
+            "polybius-sent-home-by-design"
           ]
         },
         {
@@ -66,7 +68,7 @@
       "id": "der-konsul-der-zu-spaet-kam",
       "title": "Der Konsul, der zu spät kam",
       "thread": "scipio-learns",
-      "tells": "Publius Scipio misses Hannibal by three days, waits for him in Italy, is wounded and saved by his son",
+      "tells": "Publius Scipio misses Hannibal by three days, waits for him in Italy, is wounded and saved by his son; he falls in Spain, and the son takes over his war",
       "steps": [
         {
           "episode": "ueber-die-alpen",
@@ -83,6 +85,22 @@
           "facts": [
             "scipio-wounded-at-the-padus",
             "son-saves-father"
+          ]
+        },
+        {
+          "episode": "die-scipionen-fallen",
+          "what": "the consul of the Rhône joins his brother in Spain, and both fall there",
+          "facts": [
+            "polybius-publius-scipio-twenty-ships",
+            "livy-publius-scipio-thirty-ships",
+            "scipio-brothers-killed"
+          ]
+        },
+        {
+          "episode": "der-junge-scipio",
+          "what": "payoff: the son, about twenty-four, is chosen for the command in Spain",
+          "facts": [
+            "scipio-chosen-for-spain"
           ]
         }
       ]
@@ -123,7 +141,7 @@
       "steps": [
         {
           "episode": "krieg-in-der-toga",
-          "what": "Hanno left north of the Ebro",
+          "what": "a commander left behind to hold the country north of the Ebro",
           "facts": [
             "hanno-rules-north-of-the-ebro"
           ]
@@ -133,6 +151,45 @@
           "what": "Gnaeus sails to Spain",
           "facts": [
             "gnaeus-sent-to-iberia"
+          ]
+        },
+        {
+          "episode": "die-scipionen-fallen",
+          "what": "what the brother sent from the Rhône did there: the ships at the mouth of the Ebro, the hostages of Saguntum handed over, Publius arriving. Do not say the Carthaginian fleet was surprised: only Livy has it so",
+          "facts": [
+            "ebro-mouth-sea-battle",
+            "abilyx-frees-the-hostages",
+            "polybius-publius-scipio-twenty-ships",
+            "scipio-brothers-killed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "die-grenze-am-ebro",
+      "title": "Die Grenze am Ebro",
+      "tells": "A river is written into a treaty; then a city beyond it becomes the quarrel; then Hannibal crosses it",
+      "steps": [
+        {
+          "episode": "der-schwur",
+          "what": "Rome and Hasdrubal agree on the river",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "episode": "sagunt",
+          "what": "does the treaty protect Saguntum? Polybius says the rest of Iberia was passed over in silence, Livy says the city was to stay free",
+          "facts": [
+            "ebro-treaty-polybius",
+            "livy-ebro-treaty-saguntum-free"
+          ]
+        },
+        {
+          "episode": "krieg-in-der-toga",
+          "what": "payoff: the army crosses the river",
+          "facts": [
+            "army-at-the-ebro"
           ]
         }
       ]
@@ -154,8 +211,11 @@
       "name": "Hamilcar",
       "episode": "der-schwur",
       "keep": true,
-      "facts": [],
-      "gap": "no entity and no fact naming Hamilcar as Hannibal's father (Polybius 1-2, 3.9-3.15)"
+      "facts": [
+        "hamilcar-made-iberians-subjects",
+        "oath-at-the-altar"
+      ],
+      "gap": "no entity, and no fact that names Hamilcar as Hannibal's father: oath-at-the-altar says only 'his father' (Livy 21.1, in the library)"
     },
     {
       "id": "saguntum",
@@ -163,7 +223,8 @@
       "episode": "sagunt",
       "keep": true,
       "facts": [
-        "saguntum-besieged"
+        "saguntum-besieged",
+        "saguntum-in-romes-faith"
       ]
     },
     {
@@ -182,8 +243,7 @@
       "keep": true,
       "facts": [
         "gnaeus-sent-to-iberia"
-      ],
-      "gap": "a fact that Gnaeus is Publius's brother"
+      ]
     },
     {
       "id": "hanno",
@@ -198,17 +258,20 @@
       "episode": "ticinus",
       "keep": true,
       "facts": [
-        "son-saves-father"
-      ],
-      "gap": "a fact linking the young Publius to the later Scipio"
+        "son-saves-father",
+        "scipio-chosen-for-spain"
+      ]
     },
     {
       "id": "sempronius",
       "name": "Sempronius",
       "episode": "trebia",
       "keep": true,
-      "facts": [],
-      "gap": "Polybius 3.68-3.71 (in the library)"
+      "facts": [
+        "scipio-consul",
+        "hiero-pledges-help-218"
+      ],
+      "gap": "no entity; his office is known (scipio-consul), but not his march from Sicily or who commanded at the Trebia (Polybius 3.61, 3.68-3.71, in the library)"
     },
     {
       "id": "flaminius",
@@ -216,9 +279,9 @@
       "episode": "trasimenischer-see",
       "keep": true,
       "facts": [
-        "trasimene-ambush"
-      ],
-      "gap": "a fact naming his office"
+        "trasimene-ambush",
+        "livy-flaminius-without-auspices"
+      ]
     }
   ],
   "episodes": {
@@ -244,19 +307,33 @@
           "id": "series-opening",
           "kind": "series-opening",
           "minutes": 1.5,
-          "what": "Instead of a recap: the series question on the campaign map, two powers, one sea",
-          "facts": []
+          "what": "Instead of a recap: the series question on the campaign map. Two powers, one sea: Carthage has left Sicily, wins back Libya and then gives up Sardinia to Rome",
+          "facts": [
+            "peace-of-lutatius-sicily",
+            "rome-holds-sicily-but-hieros-part",
+            "carthage-masters-libya-again",
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "A river to remember: by treaty the Carthaginians are not to cross the Ebro in arms",
+          "facts": [
+            "ebro-treaty-polybius"
+          ],
+          "arc": "die-grenze-am-ebro"
         },
         {
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "The army elects him, Carthage confirms; his first march goes against a city Rome calls its friend",
+          "what": "The army elects him, Carthage confirms; then he marches against a city that stands under Rome's protection",
           "facts": [
             "army-elects-hannibal",
-            "saguntum-besieged"
-          ],
-          "gap": "Saguntum as Rome's friend (Polybius 3.21-3.30)"
+            "saguntum-besieged",
+            "saguntum-in-romes-faith"
+          ]
         }
       ]
     },
@@ -290,6 +367,20 @@
           "recalls": [
             "der-schwur"
           ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The treaty of the Ebro again, told two ways: in Polybius it is silent about the rest of Iberia, in Livy it names Saguntum as free. Rome says the city is under its protection",
+          "facts": [
+            "ebro-treaty-polybius",
+            "livy-ebro-treaty-saguntum-free",
+            "saguntum-in-romes-faith"
+          ],
+          "recalls": [
+            "der-schwur"
+          ],
+          "arc": "die-grenze-am-ebro"
         },
         {
           "id": "cliffhanger",
@@ -346,15 +437,52 @@
           ]
         },
         {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Roman envoys look for friends in Spain and are sent away: the Volciani reproach Rome with abandoning Saguntum",
+          "facts": [
+            "volciani-turn-rome-away"
+          ],
+          "recalls": [
+            "sagunt"
+          ]
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "The river of the treaty: now the army crosses it",
+          "facts": [
+            "ebro-treaty-polybius",
+            "army-at-the-ebro"
+          ],
+          "recalls": [
+            "der-schwur",
+            "sagunt"
+          ],
+          "arc": "die-grenze-am-ebro"
+        },
+        {
           "id": "setup",
           "kind": "setup",
-          "what": "Die Zahl schrumpft starts: 90,000 to 50,000; Hanno left north of the Ebro",
+          "what": "Die Zahl schrumpft starts: 90,000 to 50,000, and why: men left behind, men sent home, and in Goldsworthy's reading stragglers and deserters; a commander left north of the Ebro. Do not name him: he is called Hanno, and episode 4 has another Hanno at the Rhône",
           "facts": [
             "army-at-the-ebro",
             "army-over-the-pyrenees",
-            "hanno-rules-north-of-the-ebro"
+            "hanno-rules-north-of-the-ebro",
+            "goldsworthy-twenty-thousand-lost",
+            "polybius-sent-home-by-design"
           ],
           "arc": "die-zahl-schrumpft"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "On the Po: Rome plants Placentia and Cremona, and the Boii revolt. Polybius ties the revolt to the news of the Carthaginians' coming, Livy more to the colonies",
+          "facts": [
+            "colonies-placentia-cremona",
+            "boii-revolt-polybius",
+            "livy-boii-revolt-over-colonies"
+          ]
         },
         {
           "id": "cliffhanger",
@@ -373,8 +501,11 @@
           "id": "cold-open",
           "kind": "cold-open",
           "minutes": 1,
-          "what": "37 elephants, a guarded river, the Alps, a consul on the way",
+          "what": "In the boats, in the middle of the river: warriors sing on the far bank; 37 elephants still to cross; the Alps behind, Rome after him (as in the approved beat sheet)",
           "facts": [
+            "boats-break-the-current",
+            "shouting-on-both-banks",
+            "volcae-hold-the-far-bank",
             "elephants-thirty-seven",
             "fifteen-days-over-the-alps"
           ],
@@ -386,23 +517,22 @@
           "minutes": 0.25,
           "what": "Folge 4 · Über Rhône und Alpen, the question",
           "facts": [],
-          "part": "vorspann",
-          "new_part": true
+          "part": "vorspann"
         },
         {
           "id": "recap",
           "kind": "recap",
           "minutes": 1.25,
-          "what": "Campaign map 218: the oath; Saguntum and the toga; the banner from New Carthage over the Ebro and the Pyrenees, squares 90,000 to 50,000; dive at the Rhône",
+          "what": "Campaign map 218: the oath; Saguntum and the toga; the banner from New Carthage over the Ebro and the Pyrenees, squares 90,000 to 50,000, with half a sentence on the men left behind and sent home, so the drop does not read as deaths; dive at the Rhône",
           "facts": [
             "oath-at-the-altar",
             "saguntum-taken-eighth-month",
             "toga-peace-or-war",
             "army-at-the-ebro",
-            "army-over-the-pyrenees"
+            "army-over-the-pyrenees",
+            "polybius-sent-home-by-design"
           ],
           "part": "wie-er-herkam",
-          "new_part": true,
           "recalls": [
             "der-schwur",
             "sagunt",
@@ -412,9 +542,10 @@
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "Publius Scipio, consul: his banner at Pisa",
+          "what": "Publius Scipio, consul: his banner where he lands, at a mouth of the Rhône",
           "facts": [
-            "scipio-consul"
+            "scipio-consul",
+            "scipio-lands-at-massalia"
           ],
           "part": "der-fluss",
           "entity": "publius-scipio"
@@ -503,12 +634,12 @@
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "A son plunges in to save his wounded father; who he becomes, said once as a promise",
+          "what": "A son plunges in to save his wounded father; who he becomes, said once as a promise: he will be given Rome's command in Spain. Do not say yet that the father falls there. Father and son carry the same name: 'der Konsul' and 'der Sohn' keep them apart",
           "facts": [
-            "son-saves-father"
+            "son-saves-father",
+            "scipio-chosen-for-spain"
           ],
-          "entity": "scipio-africanus",
-          "gap": "a fact naming him later"
+          "entity": "scipio-africanus"
         },
         {
           "id": "cliffhanger",
@@ -516,9 +647,11 @@
           "minutes": 0.5,
           "what": "The consul is wounded and pulls back; a second Roman army is on its way",
           "facts": [
-            "scipio-wounded-at-the-padus"
+            "scipio-wounded-at-the-padus",
+            "scipio-consul",
+            "hiero-pledges-help-218"
           ],
-          "gap": "the second consular army (Polybius 3.68-3.71)"
+          "gap": "that the other consul's army is on its way from Sicily (Polybius 3.61, 3.68-3.71)"
         }
       ]
     },
@@ -557,9 +690,12 @@
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "Sempronius",
-          "facts": [],
-          "gap": "Polybius 3.68-3.71"
+          "what": "Sempronius, the other consul of the year, who was in Sicily",
+          "facts": [
+            "scipio-consul",
+            "hiero-pledges-help-218"
+          ],
+          "gap": "his march north and the command at the Trebia (Polybius 3.61, 3.68-3.71)"
         },
         {
           "id": "callback",
@@ -593,7 +729,9 @@
           "minutes": 1,
           "what": "Mist on a lake shore; enemies on the heights on every side",
           "facts": [
-            "trasimene-ambush"
+            "trasimene-ambush",
+            "flaminius-enters-at-dawn",
+            "livy-mist-thicker-on-plain"
           ]
         },
         {
@@ -632,8 +770,9 @@
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "Flaminius",
+          "what": "Flaminius, consul: at Rome they say he left without taking the auspices",
           "facts": [
+            "livy-flaminius-without-auspices",
             "trasimene-ambush"
           ],
           "entity": "flaminius"
@@ -666,49 +805,173 @@
         "army-reaches-italy"
       ],
       "state": "open"
+    },
+    {
+      "id": "die-boier",
+      "what": "One Gallic people across three episodes: the Boii revolt (3), envoys of theirs stand in Hannibal's camp at the Rhône (4), and the consul who came too late takes over the legions fighting them (4 to 5). Naming the envoys as Boii in episode 4 is Livy's",
+      "episodes": [
+        "krieg-in-der-toga",
+        "ueber-die-alpen",
+        "ticinus"
+      ],
+      "facts": [
+        "boii-revolt-polybius",
+        "magalus-and-the-boii",
+        "scipio-waits-on-the-po"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "sempronius-first-seen-in-sicily",
+      "what": "Show the other consul once in Sicily in episode 3, unnamed, so that the second Roman army at the end of episode 5 does not come from nowhere; name him in episode 6",
+      "episodes": [
+        "krieg-in-der-toga",
+        "ticinus",
+        "trebia"
+      ],
+      "facts": [
+        "hiero-pledges-help-218",
+        "melita-handed-over",
+        "scipio-consul"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "verkleidung-into-the-marshes",
+      "what": "Transition from 6 to 7: among the Gauls Hannibal changes wigs and clothes for fear of plots, and in Livy this fear makes him leave his winter quarters sooner",
+      "episodes": [
+        "trebia",
+        "trasimenischer-see"
+      ],
+      "facts": [
+        "hannibal-disguises",
+        "hannibal-takes-the-marsh-road"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "freed-captives-to-capua",
+      "what": "A new arc on who changes sides: Hannibal sends the captured allies home without ransom (7); in Livy three Campanian horsemen among them promise him Capua, yet no city has gone over (8); after Cannae Capua does (11); and pays for it (17)",
+      "episodes": [
+        "trasimenischer-see",
+        "fabius",
+        "nach-cannae",
+        "capua"
+      ],
+      "facts": [
+        "italian-captives-freed",
+        "livy-three-campanian-horsemen",
+        "no-city-revolted",
+        "capua-treaty"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "maharbal",
+      "what": "Introduce Maharbal at Trasimene, so that his word after Cannae has a face: his promise to the six thousand is not kept (7), he raids the Falernian land (8), he tells Hannibal that he does not know how to use a victory (11). At Cannae (10) only Livy gives him the right wing, Polybius names Hanno",
+      "episodes": [
+        "trasimenischer-see",
+        "fabius",
+        "cannae",
+        "nach-cannae"
+      ],
+      "facts": [
+        "livy-six-thousand-surrender",
+        "polybius-six-thousand-surrender",
+        "livy-maharbal-raids-to-sinuessa",
+        "livy-maharbal-on-the-right",
+        "polybius-hanno-on-the-right",
+        "maharbal-know-how-to-conquer"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "flaminius-and-the-gods",
+      "what": "Setup in 7: Rome is angry that Flaminius left without the auspices. Callback in 8: Fabius begins his office by blaming the neglected rites, not only the rashness",
+      "episodes": [
+        "trasimenischer-see",
+        "fabius"
+      ],
+      "facts": [
+        "livy-flaminius-without-auspices",
+        "livy-fabius-blames-neglected-rites"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "minucius-from-rival-to-cannae",
+      "what": "Minucius calls Fabius timid instead of cautious, is saved by him and greets him as father (8); Livy names him among the dead of Cannae (10)",
+      "episodes": [
+        "fabius",
+        "cannae"
+      ],
+      "facts": [
+        "livy-minucius-calls-fabius-slow",
+        "fabius-rescues-minucius",
+        "livy-minucius-hails-father",
+        "livy-officers-killed-and-captured"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "roman-arms-at-cannae",
+      "what": "Callback in 10: the Libyans stand at Cannae in Roman arms, in Livy those of the Trebia and of Trasimene",
+      "episodes": [
+        "trebia",
+        "trasimenischer-see",
+        "cannae"
+      ],
+      "facts": [
+        "libyans-in-roman-arms"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "paullus-and-fabius",
+      "what": "Callback in 10 to 8: in Livy the dying Paullus sends word to Fabius that he was mindful of his advice. Tell it as Livy's story: Goldsworthy sees no good reason to believe Paullus was Fabius's man",
+      "episodes": [
+        "fabius",
+        "der-weg-nach-cannae",
+        "cannae"
+      ],
+      "facts": [
+        "lentulus-offers-his-horse",
+        "goldsworthy-paullus-not-fabian"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "karthago-hilft-kaum",
+      "what": "Hannibal reaches the sea and sends his first message home; Goldsworthy: little help ever reached him (8). Then Mago pours out the rings at Carthage (11)",
+      "episodes": [
+        "fabius",
+        "nach-cannae"
+      ],
+      "facts": [
+        "first-message-by-sea",
+        "goldsworthy-little-aid",
+        "mago-pours-the-rings"
+      ],
+      "state": "open"
     }
   ],
   "research": [
     {
       "id": "hamilcar",
-      "ask": "Hamilcar and the First Punic War",
+      "ask": "A fact and an entity that name Hamilcar as Hannibal's father; his command in Iberia is a fact now",
       "for": [
         "der-schwur"
       ],
-      "passage": "Polybius 1-2, 3.9-3.15"
-    },
-    {
-      "id": "saguntum-friend-of-rome",
-      "ask": "Saguntum as Rome's friend",
-      "for": [
-        "der-schwur",
-        "sagunt"
-      ],
-      "passage": "Polybius 3.21-3.30"
+      "passage": "Livy 21.1 (in the library)"
     },
     {
       "id": "sempronius",
-      "ask": "Sempronius and the second consular army",
+      "ask": "Sempronius: called back from Sicily, his march north, and who commanded at the Trebia; an entity for him",
       "for": [
         "ticinus",
         "trebia"
       ],
-      "passage": "Polybius 3.68-3.71"
-    },
-    {
-      "id": "son-becomes-scipio",
-      "ask": "Who the son at the Ticinus becomes",
-      "for": [
-        "ticinus"
-      ]
-    },
-    {
-      "id": "entity-facts",
-      "ask": "Entity facts: Gnaeus as Publius's brother; Flaminius's office",
-      "for": [
-        "ueber-die-alpen",
-        "trasimenischer-see"
-      ]
+      "passage": "Polybius 3.61, 3.68-3.71 (in the library)"
     }
   ],
   "replies": []
