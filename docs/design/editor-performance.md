@@ -120,7 +120,7 @@ So the ground is what costs, and the blocks are cheap. The ground stands still f
 | Step | The owner can then … | Issues | Waits for |
 |---|---|---|---|
 | 0. Measure | know whether the PC is fast enough | [#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#372](https://github.com/ChrisKre/hannibal-studio/issues/372) | done on 26 December |
-| 1. Repair what stays | trust Play, sound, undo and messages | [#384](https://github.com/ChrisKre/hannibal-studio/issues/384) to [#388](https://github.com/ChrisKre/hannibal-studio/issues/388), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429) | the owner's yes |
+| 1. Repair what stays | trust Play, sound, undo and messages | [#384](https://github.com/ChrisKre/hannibal-studio/issues/384) to [#388](https://github.com/ChrisKre/hannibal-studio/issues/388), [#428](https://github.com/ChrisKre/hannibal-studio/issues/428), [#429](https://github.com/ChrisKre/hannibal-studio/issues/429) | the owner said yes on 26 December |
 | 2. Draw | open the close Rhône crossing in the editor in the new look | [#434](https://github.com/ChrisKre/hannibal-studio/issues/434), [#435](https://github.com/ChrisKre/hannibal-studio/issues/435) | 0, and the owner's yes to one renderer |
 | 3. Film | get that scene as a film | [#455](https://github.com/ChrisKre/hannibal-studio/issues/455) | 2 |
 | 4. Handle units | set up and correct units | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) | 2, and the units in the scene file ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), Scene lane) |
@@ -155,7 +155,7 @@ Separate, because it changes a decision of 5 December: whether the graphics card
 
 1. **One renderer for everything?** Recommended: yes. It holds up steps 2 to 9.
 2. **May the graphics card draw the film?** Recommended: yes. The film rule of 5 December (card off) would change; the price is that another driver may change a film's bytes.
-3. **May step 1, the repairs, start?** Recommended: yes. They are needed under any look.
+3. ~~May step 1, the repairs, start?~~ **Yes** (owner, 26 December). #428 and #429 are repaired in this page's pull request, #384 to #388 in the usability workshop's.
 
 ---
 
