@@ -10,7 +10,7 @@
  * coordinates, so nothing swims when the camera moves.
  *
  * **Woods are invented.** No data says where forest stood in 218 BC: they grow by noise below a tree line, on ground
- * that is not too steep (docs/design/painted-look-and-effects.md, #145).
+ * that is not too steep (docs/painted-look.md, #145).
  */
 import { type Moment, routeUpTo, type Scene, type View } from "../scene/model.ts";
 import type { Rivers, Stage } from "./ground.ts";

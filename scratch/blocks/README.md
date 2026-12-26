@@ -1,0 +1,28 @@
+# The drawing kit of the block style
+
+The one place where pictures and clips of the [block style](../../docs/style.md) are drawn until the studio's own renderer exists. It is prototype code: no command of the studio uses it, and it goes away when the renderer can draw the same.
+
+**Rules for every thread**
+
+1. Colours, light, camera, sizes and marks come from [`data/block-style.json`](../../data/block-style.json). Do not copy them into a file. A new number is a change there, and a changed look is the owner's decision first.
+2. Do not start a new map, ground or set of troops, and do not copy code from `map-depth/` or `adventure-style/` in the project files: those are the rounds before. What is missing is added here, by pull request.
+3. A place, road, town or army on a picture still needs its fact or is named as invented in the text beside it. Which roads and towns of 218 BC may be shown is in [map](../../docs/map.md).
+
+| Page | Draws | Example |
+|---|---|---|
+| `campaign/map` | The campaign map with realms, cities, towns, two paved roads, one track, ships, columns, spotlight, fog (`campaign/scenes.js` has ready pictures and clips) | `"still('s2')"`, `"frame('march', 6)"` |
+| `campaign/zoom` | From the campaign map down to Saguntum | `"frame('z', 5)"` |
+| `saguntum/siege` | The walled city, its defenders, the siege pieces | `"frame('storm', 6)"` |
+| `troops` | Every kind of troops and people on open ground | `"troops([{id:'block.foot', side:'C', x:0, y:0}], {x:0, y:0, width:400})"` |
+
+The close Rhône crossing has its measured ground and real scene file in [`scratch/block-trial`](../block-trial/README.md); it takes its numbers from the same file. Sides in the kit: `C` Carthage, `R` Rome, `G` Gauls, `S` Saguntum.
+
+```
+cd scratch/block-trial && npm install && cd ../..          # three 0.170.0, once
+export NODE_PATH=$(npm root -g)                            # where playwright is installed
+node scratch/blocks/shot.mjs campaign/map out.jpg "still('s2')"
+```
+
+Heights, realm areas and the portrait are too large for git: `/mnt/project-files/blocks/` (another folder: `BLOCKS_DIR`). `heights.py`, `campaign/data.mjs` and `campaign/realm.py` made them from the studio's stages.
+
+**What the pictures invent:** villages, fields, ships, trees, the exact line of the track along the coast, the outline of Saguntum's wall and houses, the shapes of the cities, and every place of a unit.

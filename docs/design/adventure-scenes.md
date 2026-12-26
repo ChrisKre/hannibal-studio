@@ -1,6 +1,6 @@
 # How an adventure scene is made
 
-**Status: proposal, 26 December 2026. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of the outline in [adventure moments](adventure-moments.md) and one worked example, the [second test minute](adventure-style.md). Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
+**Status: proposal, 26 December 2026. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of one worked example, the [second test minute](adventure-style.md). Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
 
 ## In short
 

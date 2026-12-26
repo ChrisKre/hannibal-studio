@@ -1,0 +1,32 @@
+{
+  "about": "The numbers of the block style (docs/style.md), in one place. Every drawing takes them from here and never copies them: scratch/blocks, scratch/block-trial, and the renderer when it is built. Colours, campaign sizes and the camera are decided; the rest are the prototype's numbers, a proposal.",
+  "camera_degrees": 60,
+  "sides": {
+    "carthage": { "top": "#1f4a2c", "side": "#0f2616", "mark": "#e6d6ac" },
+    "gauls": { "top": "#2a5876", "side": "#132a3a", "mark": "#d9dcc8" },
+    "rome": { "top": "#8f2a22", "side": "#45130f", "mark": "#ecd9b4" },
+    "saguntum": { "top": "#5d3f74", "side": "#2c1d3a", "mark": "#eadfc4" }
+  },
+  "lights": {
+    "day": { "dir": [-0.55, 0.78, 0.36], "sun": [5.6, 5.1, 4.3], "sky": [1.35, 1.5, 1.75], "earth": [0.45, 0.42, 0.4], "tint": [1, 1, 1], "lift": 1 },
+    "evening": { "dir": [-0.72, 0.5, 0.32], "sun": [4.9, 3.8, 2.7], "sky": [0.85, 1, 1.35], "earth": [0.3, 0.26, 0.36], "tint": [1, 0.98, 0.98], "lift": 0.95 },
+    "golden": { "dir": [-0.8, 0.36, 0.3], "sun": [5.8, 4, 2.4], "sky": [1.05, 1.15, 1.5], "earth": [0.4, 0.3, 0.34], "tint": [1.04, 0.99, 0.92], "lift": 1 },
+    "night": { "dir": [-0.5, 0.62, -0.42], "sun": [1.35, 1.75, 2.4], "sky": [0.66, 0.76, 1], "earth": [0.16, 0.17, 0.24], "tint": [0.88, 0.96, 1.02], "lift": 1.25 },
+    "burning": { "dir": [-0.8, 0.38, 0.34], "sun": [5, 2.9, 1.5], "sky": [0.62, 0.62, 0.95], "earth": [0.3, 0.2, 0.24], "tint": [1.03, 0.95, 0.92], "lift": 0.95 }
+  },
+  "campaign": { "city_width": 0.034, "unit_width": 0.02, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
+  "pieces": {
+    "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: over the whole unit, or on each block; loose: how far a block may stand off its place",
+    "block.foot": { "files": 5, "ranks": 5, "gap": [16.4, 16.4], "block": [14.4, 14.4, 13], "mark": "x" },
+    "block.light": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "dart", "each": true, "loose": 5 },
+    "block.slingers": { "files": 4, "ranks": 3, "gap": [24, 23], "block": [10, 10, 8.5], "mark": "stone", "each": true, "loose": 5 },
+    "block.horse": { "files": 4, "ranks": 3, "gap": [27, 17], "block": [24, 12.6, 15], "mark": "slash" },
+    "block.numidians": { "files": 4, "ranks": 3, "gap": [30, 24], "block": [18, 8.6, 11], "mark": "slash", "each": true, "loose": 8 },
+    "block.elephants": { "files": 2, "ranks": 2, "gap": [44, 38], "block": [31, 24, 27], "mark": "tusk", "each": true },
+    "block.baggage": { "files": 2, "ranks": 7, "gap": [19, 15], "block": [13, 9.5, 9], "mark": "pack", "each": true, "loose": 1.6 },
+    "block.legion": { "files": 6, "ranks": 6, "gap": [12.6, 12.6], "block": [11.6, 11.6, 12], "mark": "x", "groups_of": 2 },
+    "block.gauls": { "files": 5, "ranks": 5, "gap": [17.5, 17.5], "block": [14, 14, 13], "mark": "x", "loose": 4.2 },
+    "block.commander": { "portrait": 45, "guard": 8, "guard_block": [9.4, 9.4, 10.5], "guard_rim": "#8a672f" },
+    "block.person": { "round": 30, "rim": "#b98a3a" }
+  }
+}

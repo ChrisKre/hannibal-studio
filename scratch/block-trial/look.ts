@@ -3,11 +3,12 @@
  * A picture follows from the scene, the second, the view and the size alone: no clock, no random numbers.
  */
 // @ts-nocheck: three.js brings no types here
+import style from "../../data/block-style.json" with { type: "json" };
 import * as T from "three";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 
 export const EX = 3; // how much the measured heights are raised
-export const TILT = (60 * Math.PI) / 180; // the fixed high camera
+export const TILT = (style.camera_degrees * Math.PI) / 180; // the fixed high camera
 export const H = (i: number, j = 0) => {
   const q = Math.sin(i * 127.1 + j * 311.7 + 3.3) * 43758.5453;
   return q - Math.floor(q);
@@ -15,19 +16,11 @@ export const H = (i: number, j = 0) => {
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
 
-/** The decided colours (docs/style.md): one empire, one colour. f top, d sides, l the mark. */
-export const SIDES = {
-  carthage: { f: "#1f4a2c", d: "#0f2616", l: "#e6d6ac" },
-  gauls: { f: "#2a5876", d: "#132a3a", l: "#d9dcc8" },
-  rome: { f: "#8f2a22", d: "#45130f", l: "#ecd9b4" },
-};
+/** One empire, one colour (data/block-style.json). f top, d sides, l the mark. */
+const pick = (q) => ({ f: q.top, d: q.side, l: q.mark });
+export const SIDES = { carthage: pick(style.sides.carthage), gauls: pick(style.sides.gauls), rome: pick(style.sides.rome) };
 /** The lights of the time track. Each number is mixed while the track moves. sun: direction towards it. */
-const LIGHTS = {
-  evening: { dir: [-0.72, 0.5, 0.32], sun: [4.9, 3.8, 2.7], sky: [0.85, 1.0, 1.35], earth: [0.3, 0.26, 0.36], tint: [1, 0.98, 0.98], lift: 0.9 },
-  golden: { dir: [-0.8, 0.36, 0.3], sun: [5.8, 4.0, 2.4], sky: [1.05, 1.15, 1.5], earth: [0.4, 0.3, 0.34], tint: [1.04, 0.99, 0.92], lift: 1 },
-  day: { dir: [-0.55, 0.78, 0.36], sun: [5.6, 5.1, 4.3], sky: [1.35, 1.5, 1.75], earth: [0.45, 0.42, 0.4], tint: [1, 1, 1], lift: 1 },
-  night: { dir: [-0.5, 0.62, -0.42], sun: [1.35, 1.75, 2.4], sky: [0.5, 0.62, 0.86], earth: [0.13, 0.14, 0.2], tint: [0.84, 0.94, 1.04], lift: 1.1 },
-};
+const LIGHTS = style.lights;
 
 /** Noise is worked out once into a sheet that repeats every 64 steps; working it out per pixel took most of a picture's time. */
 const NOISE = `uniform sampler2D nz;float n1(vec2 p){return texture2D(nz,p/64.).g;}float fb(vec2 p){return texture2D(nz,p/64.).r;}`;

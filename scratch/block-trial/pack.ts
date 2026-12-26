@@ -19,6 +19,7 @@ const add = (f: string) => {
   writeFileSync(to, js);
 };
 add(join(import.meta.dirname, "app.ts"));
+cpSync(join(root, "data/block-style.json"), join(out, "js/data/block-style.json"));
 cpSync(join(import.meta.dirname, "index.html"), join(out, "index.html"));
 // The artifact service serves .bin files as downloads only, so the ground travels as text.
 mkdirSync(join(out, "bake"), { recursive: true });
