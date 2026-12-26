@@ -1,8 +1,8 @@
 # Design topic: sieges and cities in the block style
 
-**Status: open.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The block style itself is decided; from this page only the size of the cities on the wide map is. Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144).
+**Status: the siege is decided, not built.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The owner accepted the siege of Saguntum the same day ("Yes I like the updates for Saguntum"), read here as: the walled city with units on its walls, the six pieces below, and violet for Saguntum, `#5d3f74` ([decisions](../decisions.md)). The sizes of cities on the wide map are decided in [the campaign map in the block style](campaign-map-blocks.md#size). Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144).
 
-Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The drawing code is `scratch/blocks/saguntum/`; the clips are in the project files under `map-depth/cities/`.
+Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The drawing code is `scratch/blocks/saguntum/` and, for the campaign map, `scratch/blocks/campaign/`; the clips are in the project files under `map-depth/cities/`.
 
 ## The siege stage
 
@@ -25,9 +25,10 @@ What the pictures rest on, all in Livy (Spillan's translation, `library/free/liv
 | Three towers and the wall between them fall; both sides fight in lines between the ruins and the houses | 21.8 |
 | The burning javelin | 21.8 |
 | A movable tower higher than the walls, with engines on every storey | 21.11 |
+| The wall's stones are filled with clay, not lime; men with pickaxes undermine it (not drawn yet) | 21.11 |
 | The city is taken | 21.14 |
 
-**No fact backs any of it yet.** The project has facts for the siege and the fall of the city (Polybius 3.17), but none for walls, towers or engines. A scene needs them first, from the Research lane. Invented: the outline of the wall, the citadel, the houses, where the breach is, where the camps stand, and every movement of a unit. The wall is higher and thicker than life so that blocks can stand on it.
+**No fact backs any of it yet.** The project has facts for the siege and the fall of the city (Polybius 3.17), but none for walls, towers or engines. A scene needs them first, from the Research lane. Invented: the wooden screens (Livy names sheds, no screens), the outline of the wall, the citadel, the houses, where the breach is, where the camps stand, and every movement of a unit. The wall is higher and thicker than life so that blocks can stand on it.
 
 ## Cities on the campaign map
 
@@ -35,20 +36,25 @@ What the pictures rest on, all in Livy (Spillan's translation, `library/free/liv
 
 - Each important city is a small model, far larger than life, on the map's own ground and in the map's own light, with a long shadow.
 - Three sizes by importance: Rome and Carthage; New Carthage, Saguntum and Syracuse; Massalia, Capua and Tarentum. The third size disappears on the widest view.
-- A model grows on the map as the view widens, so it stays readable.
+- A city keeps its share of the picture while the view widens or narrows, so it stays readable.
 - Each has one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. The shapes are simplified from general knowledge and have no source yet.
 - The line under the name and the roof of the main building show who holds the city, in the decided colours.
-- States: free, under siege (units and camps in a ring), burning.
+- States: free, under siege (units in a ring), burning.
 
 ![Eight cities](sieges-and-cities/eight-cities.jpg)
 
-The campaign map can also hand over to the siege: the camera falls on Saguntum and the model fades into the real hill.
+The campaign map can also hand over to the siege: the camera falls on Saguntum and the model fades into the real hill. The clip `zoom.mp4` shows it with the decided sizes.
+
+## Decided
+
+**The siege and its pieces** (owner, 26 December 2026). They stand as planned pieces in `src/scene/block-elements.ts`, with test pictures in `docs/style/blocks/`; no renderer draws them yet.
+
+**Saguntum is violet** (owner, 26 December 2026). Orange was close to fire and to gold; stone white got lost on the walls.
 
 ## Open for the owner
 
-1. **The colour of Saguntum.** Violet is recommended: it stands out from stone, fire and Carthage's green. Orange is close to fire and to gold; stone white gets lost on the walls. Syracuse and Massalia are stone grey here and also need a colour once they matter.
-2. **The size of the cities** on the wide map is decided (26 December): Rome 3.4 % of the picture's width, see [the campaign map in the block style](campaign-map-blocks.md#size).
-3. **Which other cities** are important enough for a model.
+1. **The colours of Syracuse and Massalia**, stone grey here, once they matter.
+2. **Which other cities** are important enough for a model.
 
 ## Measured
 

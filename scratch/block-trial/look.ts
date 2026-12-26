@@ -302,6 +302,8 @@ c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`);
       const q = new T.BufferGeometry();
       for (const k of ["position", "normal"]) q.setAttribute(k, g.attributes[k]);
       q.setIndex(new T.BufferAttribute(ix, 1));
+      // Without this, three.js measures all 700,000 shared points once for every square, the first time it is shown.
+      q.boundingSphere = new T.Sphere(new T.Vector3(), 1e6);
       const o = new T.Mesh(q, mat);
       o.receiveShadow = true;
       o.castShadow = !cut;

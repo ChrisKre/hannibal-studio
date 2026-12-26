@@ -40,6 +40,8 @@ Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of mov
 | **Troops are units of solid blocks that carry the counter's mark.** They replace the wood counters, their two styles and the cracking counter in fights (7 and 8 Dec) | Depth and richer movement, while foot and horse stay readable |
 | **Block means troops, a round piece means one person, a portrait square means a main character.** Hannibal is a portrait with eight small guards, four on wide maps. The guard is a guess and is marked as one | One rule the viewer learns once |
 | **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
+| **Saguntum is violet, `#5d3f74`** (owner's pick on a card, 26 Dec, over orange and stone white, on the pictures in [sieges-and-cities](design/sieges-and-cities.md)) | It stays clear on stone walls, in fire and against Carthage's green |
+| **The siege of Saguntum looks as drawn on 26 Dec:** a walled city on its real hill with units on the walls, a wall that breaks open, and six pieces: ram, siege tower, stone thrower, bolt thrower, wooden screen, burning javelin ([sieges-and-cities](design/sieges-and-cities.md)). Facts for walls and engines come before a real scene | "Yes I like the updates for Saguntum" (owner, 26 Dec) |
 | **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
 
 ## 25 December 2026: a map from above with adventure moments, in a dark anime look

@@ -21,6 +21,8 @@ export interface BlockElement {
 }
 
 const ZOOM = ["far", "middle", "close"];
+const SIEGE = ["siege", "close"];
+const NO_FACT = "No fact in the project names it yet";
 const BODY = "A body the sources name; the number of blocks is never a number of men";
 
 export const BLOCK_ELEMENTS: readonly BlockElement[] = [
@@ -35,6 +37,14 @@ export const BLOCK_ELEMENTS: readonly BlockElement[] = [
   { id: "block.gauls", what: "25 blocks in uneven rows and heights, one cross over all of them", stands_for: `${BODY}. The unevenness is a drawing choice, not a fact`, moves: "Less in step than the others", facts: [], without_fact: "The uneven rows are invented for the picture", replaces: ["counter.foot"], views: ZOOM },
   { id: "block.commander", what: "A portrait square in a gold frame, about three blocks wide, with eight small gold-rimmed guards; four on wide maps", stands_for: "A main character: Hannibal first. His guard is a guess and is marked as one", moves: "Rides with his guard; they stand in a ring when he halts and open it for a messenger", facts: [], without_fact: "No fact describes the guard, and the face is drawn, not handed down", replaces: ["counter.hero"], views: ["wide", "close"] },
   { id: "block.person", what: "One round piece with a sign (messenger, scout, standard bearer, guide) or a letter for a named person", stands_for: "Exactly one person", moves: "Alone, faster than a unit", facts: [], without_fact: "Each use names the fact that puts this person there", replaces: ["counter.hero"], views: ["close"] },
+  // The siege of Saguntum (accepted 26 December 2026, docs/design/sieges-and-cities.md).
+  { id: "block.wall", what: "A walled city on its real hill: a thick wall with a visible face, battlements and towers; units stand on it in one file", stands_for: "A city wall the sources name. Its course, height and thickness are invented where no source or dig gives them", moves: "A stretch of it tips outwards and leaves rubble; units go through the gap", facts: [], without_fact: `${NO_FACT}. Read Livy 21.7, 21.8 and 21.11 (three towers and the wall between them fall; stones set in clay)`, replaces: [], views: ["far", "middle", "close", "breach"] },
+  { id: "block.ram", what: "A battering ram under a long shed, with a few blocks along its sides", stands_for: "A ram the sources name; the number of sheds is a drawing choice", moves: "Rolls slowly up to the wall, then swings; burns", facts: [], without_fact: `${NO_FACT}. Read Livy 21.7 and 21.8 (three rams)`, replaces: [], views: SIEGE },
+  { id: "block.siege-tower", what: "A stepped wooden tower, higher than the wall, with four blocks on top", stands_for: "The movable tower the sources name", moves: "Pushed forward slowly by blocks behind it; engines on it shoot", facts: [], without_fact: `${NO_FACT}. Read Livy 21.11`, replaces: [], views: SIEGE },
+  { id: "block.stone-thrower", what: "A wooden frame with one throwing arm, a block on each side", stands_for: "Stone-throwing engines the sources name (ballistae); the number is a drawing choice", moves: "Stands; the arm swings and a stone flies in a high curve", facts: [], without_fact: `${NO_FACT}. Read Livy 21.11. The shape is simplified and has no source yet`, replaces: [], views: SIEGE },
+  { id: "block.bolt-thrower", what: "A wooden frame with a wide bow, a block on each side", stands_for: "Bolt-shooting engines the sources name (catapults); the number is a drawing choice", moves: "Stands; a bolt flies low and straight", facts: [], without_fact: `${NO_FACT}. Read Livy 21.11. The shape is simplified and has no source yet`, replaces: [], views: ["close"] },
+  { id: "block.screen", what: "A wooden screen on two posts with a light block behind it", stands_for: "Cover for the besiegers", moves: "Carried forward, set down, stands", facts: [], without_fact: `${NO_FACT}. No passage has been found for screens of this kind; Livy 21.7 names sheds. Marked as invented until one is`, replaces: [], views: ["close"] },
+  { id: "block.burning-javelin", what: "A javelin with a burning head and a trail of smoke", stands_for: "The falarica of the Saguntines, one throw at a time", moves: "Flies in a curve from the wall, sticks, sets fire to what it hits", facts: [], without_fact: `${NO_FACT}. Read Livy 21.8`, replaces: [], views: ["close"] },
 ];
 
 /** The block pieces that take the place of a catalogue element. */
