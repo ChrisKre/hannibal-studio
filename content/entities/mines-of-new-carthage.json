@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "the silver mines near New Carthage",
+  "names": {
+    "strabo": "τὰ περὶ Καρχηδόνα νέαν ἀργυρεῖα"
+  },
+  "facts": [
+    "strabo-mines-of-new-carthage",
+    "hoyos-new-carthage-silver"
+  ]
+}

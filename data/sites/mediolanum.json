@@ -1,0 +1,14 @@
+{
+  "name": "Mediolan(i)um",
+  "point": [
+    9.18806,
+    45.46375
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "383706",
+    "url": "https://pleiades.stoa.org/places/383706",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

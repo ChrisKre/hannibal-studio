@@ -1,0 +1,17 @@
+{
+  "kind": "place",
+  "name": "Pisa",
+  "names": {
+    "polybius": "Πίσαι"
+  },
+  "facts": [
+    {
+      "fact": "atilius-marches-from-pisa",
+      "from": "225"
+    },
+    {
+      "fact": "scipio-lands-at-massalia",
+      "from": "218"
+    }
+  ]
+}

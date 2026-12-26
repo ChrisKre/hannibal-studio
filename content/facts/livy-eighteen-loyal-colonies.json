@@ -1,0 +1,21 @@
+{
+  "claim": "Livy names the eighteen colonies that still gave Rome soldiers when twelve others refused: Signia, Norba, Saticula, Fregellae, Luceria, Venusia, Brundisium, Hadria, Firmum, Ariminum, Pontia, Paestum, Cosa, Beneventum, Aesernia, Spoletium, Placentia and Cremona",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-10",
+      "words": "Signini fuere et Norbani Saticulanique et Fregellani, et Lucerini et Venusini, et Brundisini et Hadriani et Firmani et Ariminenses, [8] et ab altero mari Pontiani et Paestani et Cosani, et mediterranei Beneventani et Aesernini et Spoletini, et Placentini et Cremonenses"
+    },
+    {
+      "source": "livy-latin-27-10",
+      "words": "harum coloniarum subsidio tum imperium populi Romani stetit"
+    }
+  ],
+  "when": "209 BC",
+  "hook": "Livy says Rome's power then stood on the help of these eighteen colonies",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "acf551014181def458e4cb40b5e04d06113779a5dd1fec09bdea4d3bb6726619"
+  }
+}

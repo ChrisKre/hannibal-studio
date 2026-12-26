@@ -1,0 +1,14 @@
+{
+  "name": "Ilerda",
+  "point": [
+    0.62594,
+    41.61595
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "246431",
+    "url": "https://pleiades.stoa.org/places/246431",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

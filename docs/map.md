@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look the videos are designed in is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)), **not built**: it needs a 3D renderer. Until that exists the code draws the painted campaign map (the film's look from 7 to 26 December), and this page describes it: a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. What the mock-ups showed, and the open questions about effects: [painted-look-and-effects](design/painted-look-and-effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md). More depth, 2.5D and finer heights: [map-depth](design/map-depth.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open); drawn in the Gilded look on the campaign stage, which has a theme of its own (`theme.stages.campaign`, picked with `themeFor`): [campaign-map-gilded](design/campaign-map-gilded.md).
+The look the videos are designed in is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)), **not built**: it needs a 3D renderer. Until that exists the code draws the painted campaign map (the film's look from 7 to 26 December), and this page describes it: a scene's stills and the preview draw it ([below](#the-painted-look)), and `--look fresco` draws the old look. The map's own stills (`npm run map -- stills`) stay fresco with the owner's notes unless told `--look painted`. Its rules: [painted-look](painted-look.md); the open questions about effects: [effects](design/effects.md). Open questions about the river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open); drawn in the Gilded look on the campaign stage, which has a theme of its own (`theme.stages.campaign`, picked with `themeFor`): [painted-look](painted-look.md#realms-on-the-campaign-map).
 
 ## Commands
 
@@ -102,6 +102,7 @@ A stage file may name `places`: each a site in `data/sites/` and the film's word
 - **That an ancient name belongs to that spot is a claim** ([content](content.md#entities-contententitiesidjson)). A name is `certain` only where the entity is identified with that very site as certain, by a fact with its passage. Until then it is `gazetteer`: Pleiades says so, the studio has no fact. The build works the grade out and writes it onto the stage and into the build record.
 - **On the map's stills** a `certain` name has a filled dot, a `gazetteer` name a ring, with a line that says what the ring means, and the stills carry Pleiades' credit. In a film a name appears only if a scene says so.
 - **Today all nine names are `gazetteer`**: New Carthage, Saguntum, Massalia, Rome, Capua, Cannae, Tarentum, Syracuse, Carthage. No entity has an identification yet; writing them is Research's ([#165](https://github.com/ChrisKre/hannibal-studio/issues/165)). When one is merged, the next build draws that name firmly; nothing in the map changes by hand.
+- **32 more places for the campaign map** ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)) have a site file since 26 December 2026; no stage names them yet. Which of them may be shown, and since when: [below](#roads-ports-and-towns-of-218-bc). Pleiades files a place under its best-known name, often a later one (`Col. Narbo Martius`, `Cirta/Constantina`): the film uses the entity's name, not the site's.
 - **Left out on purpose:** places whose spot scholars dispute or the library has not settled (the battlefields of Zama, Baecula and Ilipa, the Trebia's field, Lake Trasimene's shore of 217 BC), and Massalia has no entity of its own yet.
 
 ## What no fact backs
@@ -113,7 +114,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The ground's heights, the coast, lakes | Measured today (GLO-30), not 218 BC | [What is what](#what-is-what), `data/provenance.json` |
 | Rivers | Derived from today's heights; coarse on flat land; from a threshold of land above that the stage chooses | [Honest ground](#honest-ground), each stage file |
 | Realms: the colour of an area | A claim: the area's facts (who held it, from when to when). Ebusus has none yet | `facts` in `data/map/realms/hannibal.json` |
-| Realms: the shape of an area | **A reading**: no ancient writer draws a border. Areas are outlines of shared border lines (`data/map/borders.json`): rivers, ridges and lines of our own, each with its `why`; the sea closes them and today's coast cuts them | `why` of each line and area; [design](design/campaign-map-gilded.md) |
+| Realms: the shape of an area | **A reading**: no ancient writer draws a border. Areas are outlines of shared border lines (`data/map/borders.json`): rivers, ridges and lines of our own, each with its `why`; the sea closes them and today's coast cuts them | `why` of each line and area |
 | Realms: how sure an edge is | Chosen per stretch of border (`edge`): firm (solid gold) only where a fact names the line (the Ebro treaty); a reading is dashed and fades 8 km, a dispute dotted and fades 24 km | `edge` of each piece in `data/map/realms/hannibal.json` |
 | Realms: borders along rivers | Snapped to **today's** drawn river of the stage, so border and river agree; where the stage draws no river (small or dammed stretches) the line runs straight between its guide points | `follows: "river"` in `data/map/borders.json` |
 | Realms: town lands (the Po colonies, Massalia) | **Invented** size: a round of 15 or 25 km stands for a town's land | `round` in `data/map/realms/hannibal.json` |
@@ -129,29 +130,82 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
 | The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [The painted look](#the-painted-look), [style guide](style.md) |
 | Woods | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | The `woods` layer, marked `invented` in the code |
-| Hatched land: patches, hatching, mottle, tufts, dirt tracks, the woods' floor (pictures up to 100 km) | **Invented** decoration, placed by noise on level ground below about 700 m, off water and woods. It says nothing about fields, crops or roads in 218 BC ([#236](https://github.com/ChrisKre/hannibal-studio/issues/236)) | The `land` layer, marked `invented` in the code; [style](style.md#hatched-land) |
+| Hatched land: patches, hatching, mottle, tufts, dirt tracks, the woods' floor (pictures up to 100 km) | **Invented** decoration, placed by noise on level ground below about 700 m, off water and woods. It says nothing about fields, crops or roads in 218 BC ([#236](https://github.com/ChrisKre/hannibal-studio/issues/236)) | The `land` layer, marked `invented` in the code; [style](painted-look.md#hatched-land) |
 | Rock strokes, paper grain, dark corners | Decoration | [The painted look](#the-painted-look) |
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | [The painted look](#the-painted-look) |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
 | Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
 | Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard, are invented. Emblems and portraits open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
+| The campaign map's roads, ports, towns, mine (block style, [#463](https://github.com/ChrisKre/hannibal-studio/issues/463), not built) | Partly backed. What is backed, open or **invented**, one by one | [Roads, ports and towns of 218 BC](#roads-ports-and-towns-of-218-bc) |
+| Villages, fields, ships and camps on the campaign map | **Invented** in place and number; a fleet or camp only counts as backed where a scene names its fact | The same section |
 
 Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
 
+## Roads, ports and towns of 218 BC
+
+What Research found for the campaign map in the block style ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466), 26 December 2026). It covers the roads and towns of the prototype. "Nothing found" means: not in the library's Livy, Polybius, Strabo (Greek; books 3 to 5 in English only 4.6) or in the two readable modern books. It does not mean the thing did not exist.
+
+**Roads**
+
+| Road | For 218 BC | Rests on |
+|---|---|---|
+| Via Appia, Rome to Capua | **Show it as a road** | `goldsworthy-appia-rome-to-capua` (begun 312); Livy has it in use in 217 (`livy-minucius-guards-tarracina`) |
+| Via Appia, Capua to Brundisium | **Open.** Leave it out, or draw a track marked invented | `appia-beyond-capua-open`: Strabo knows it paved to Brundisium, in his own time |
+| Via Flaminia, Rome to Ariminum | **Show it as a road** | `goldsworthy-flaminia-rome-to-ariminum` (Flaminius, censor of 220); Livy has Fabius on it in 217 (`livy-consul-comes-without-lictors`). Rival: `strabo-flaminia-with-lepidus` gives it to a consul Flaminius, colleague of Lepidus |
+| Via Aurelia, Rome to Pisa | **Drop the name and the paving**: nothing found | An army did march from Pisa towards Rome by Telamon in 225 (`atilius-marches-from-pisa`): a plain track is a reading. The paved road through Pisa is Scaurus's in Strabo (`strabo-scaurus-road-through-pisa`) |
+| New Carthage to the Ebro, Emporion and the Rhône | **Show a track, not a paved road** | `polybius-march-distances`: the stages of the march. The Romans had measured and marked it by the time Polybius wrote. The exact line is ours |
+| Gades to New Carthage | **Show a track along the coast** by Malaca and Abdera, not the prototype's inland line | `hoyos-coast-road-past-malaca`. Inland by Castulo: `strabo-spanish-road-moved`, an older line of unknown date |
+| Massalia to Italy along the coast | **No road** | `strabo-ligurian-coast-road-barred` |
+| Tracks in Africa, Sicily, the Po valley, inner Spain, up the Rhône, to Aquitaine and to the Taurini | **Invented**: not researched one by one. Leave out, or mark | A march with its own facts draws its own trail |
+
+**Towns and ports.** The year is the earliest one for which a fact names the place; earlier than that the map claims more than the facts do.
+
+| Place | Rests on |
+|---|---|
+| Spain: Gades, Malaca (ports) | `hoyos-ports-of-punic-spain` |
+| Emporion, Tarraco (218) | `gnaeus-lands-at-emporion` |
+| Ebusus (217) | `livy-ebusus-town-holds-out` |
+| Castulo | `livy-castulo-strong-town` |
+| Toletum | `hoyos-toletum-of-the-carpetani`: one modern book |
+| Ilerda | **Two names** for the chief town of the Ilergetes: Hoyos has Ilerda, Livy Atanagrum (`livy-atanagrum-of-the-ilergetes`). Show the spot without a name, or say it |
+| Hermandica (220) | `livy-hermandica-and-arbocala`. Where it lay has no fact yet, so it has no site; Hoyos c7.2 takes it for Salamanca |
+| Gaul: Narbo | `strabo-narbo-with-massalia`: a leading city in Polybius's day. Pleiades' point is the later Roman colony |
+| Genua (218) | `livy-scipio-to-genua` |
+| Mediolanum (222) | `polybius-mediolanum-taken` |
+| Town of the Taurini (218) | `taurini-town-taken`; no writer names it, so no "Taurini" as a town's name |
+| Placentia, Cremona | `colonies-placentia-cremona`: **not before 218** |
+| Ariminum (220), Pisa (225), Arretium (217), Narnia (217), Cosa with its harbour (217) | `goldsworthy-flaminia-rome-to-ariminum`, `atilius-marches-from-pisa`, `livy-hannibal-provokes-flaminius`, `servilius-sent-to-rome`, `livy-supply-ships-taken-off-cosa` |
+| Luceria, Beneventum, Venusia (217) | `daunia-laid-waste`, `livy-beneventum-and-telesia`, `romans-two-days-behind`; colonies in 209: `livy-eighteen-loyal-colonies` |
+| Brundisium, port (229) | `postumius-crosses-from-brundisium` |
+| Neapolis, port | `polybius-ports-near-capua` |
+| Regium (about 215), Messana and Lilybaeum, ports (218), Panormus, port (about 213) | `livy-regium-tried-in-vain`, `livy-messana-and-lilybaeum-ports`, `livy-legion-lands-at-panormus` |
+| Carales (215) | `livy-caralis-ships-hauled-up` |
+| Utica, Hippo Acra (about 238) | `utica-and-hippo-reduced` |
+| Cirta, Siga | `hoyos-towns-of-syphax`: for the last years of the war |
+
+**Dropped or marked invented**
+
+- **Vienna, Nemausus, Tolosa:** only Strabo names them, for later times (4.1). No fact for 218.
+- **Aleria:** nothing found.
+- **Hippo Regius:** the prototype's "Hippo". Livy 29.3 names it for a raid late in the war; Hippo Acra, the other Hippo, has the fact and the site.
+- **Fanum, Arausio, Dianium, Dertosa** are bends in the prototype's roads, not places to show.
+
+**The silver mine near New Carthage:** show it. `hoyos-new-carthage-silver` puts silver in the hills east of the city. The great numbers (40,000 workers) are for Roman times (`strabo-mines-of-new-carthage`), so never for Hannibal's. Its exact spot and look are invented.
+
 ## The painted look
 
-What the code draws today. The [block style](style.md#the-block-style) replaces it once its renderer exists; the measured heights, water and routes below it stay the input. What the new ground needs: heights in 16 bits, finer cells close up and trees with a height of their own ([map-depth](design/map-depth.md), [block-renderer-trial](design/block-renderer-trial.md)).
+What the code draws today. The [block style](style.md#the-block-style) replaces it once its renderer exists; the measured heights, water and routes below it stay the input. What the new ground needs: heights in 16 bits, finer cells close up and trees with a height of their own ([ground-data](design/ground-data.md), [block-renderer-trial](design/block-renderer-trial.md)).
 
-`npm run scene -- stills SCENE` and `npm run preview -- SCENE` draw a scene on the painted campaign map of the [style guide](style.md); `--look fresco` draws the old look. In PowerShell the `--` before the scene's name is lost and npm keeps options such as `--look` for itself; the commands give them back, so the same line works there too. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
+`npm run scene -- stills SCENE` and `npm run preview -- SCENE` draw a scene in the [painted look](painted-look.md); `--look fresco` draws the old look. In PowerShell the `--` before the scene's name is lost and npm keeps options such as `--look` for itself; the commands give them back, so the same line works there too. The code is `src/web/painted.ts` (the house style: layers and how each is drawn) and `src/web/theme.ts` (the Hannibal theme: colours, suns, grades).
 
 | Layer, bottom to top | Drawn from | Measured or invented |
 |---|---|---|
 | `ground` | The stage's heights, lit by the rung's sun: colour by height, rock on steep ground, form light, thrown shadows, valley shadow, rock strokes down the fall line | Measured heights. The colours claim nothing about what grew there |
-| `land` | Pictures up to about 100 km: patches of differing tint, each hatched in its own direction, meadow mottle, tufts, dirt tracks, the woods' dark floor, and finer woods that replace the wide ones while it is in ([style](style.md#hatched-land), [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). Each pixel is a function of the stage's heights and flags (`src/web/land.ts`, `landPixel`); painted in tiles of 512 pixels at 2 to 64 m a pixel by the picture's scale, on first use, and kept; the two nearest levels crossfaded. The same land at every width up to 100 km pictures: hatching and patches keep their size on screen; the fine woods give way to the wide ones between 25 and 40 km; the land fades out by 150 km (`theme.land`, [#270](https://github.com/ChrisKre/hannibal-studio/issues/270)) | **Invented**, marked in the code |
+| `land` | Pictures up to about 100 km: patches of differing tint, each hatched in its own direction, meadow mottle, tufts, dirt tracks, the woods' dark floor, and finer woods that replace the wide ones while it is in ([style](painted-look.md#hatched-land), [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)). Each pixel is a function of the stage's heights and flags (`src/web/land.ts`, `landPixel`); painted in tiles of 512 pixels at 2 to 64 m a pixel by the picture's scale, on first use, and kept; the two nearest levels crossfaded. The same land at every width up to 100 km pictures: hatching and patches keep their size on screen; the fine woods give way to the wide ones between 25 and 40 km; the land fades out by 150 km (`theme.land`, [#270](https://github.com/ChrisKre/hannibal-studio/issues/270)) | **Invented**, marked in the code |
 | `rivers` | Close up (on stages of 30 m cells or finer, at 40 m a unit and closer): the river's surface from the water body mask, only where it joins a drawn river, sampled finer than the stage with round banks and a damp bank. Further out: the computed line, simplified to about half a water cell, rounded and stroked as one path per river (damp bank, shallow edge, deep middle, sheen). Between 70 and 40 m a unit the one fades into the other; small streams stay lines ([decisions](decisions.md), [#176](https://github.com/ChrisKre/hannibal-studio/issues/176)) | The banks are measured today (GLO-30's water body mask, 30 m); the line is derived from heights. Neither is the river of 218 BC |
 | `path` | The scene's route as far as the moment says: a stain in the ground and a light dashed line, under the woods | The route's own grade (one theory) |
 | `woods` | Crowns in clumps below about 1,950 m, off steep ground, placed by a noise of ground coordinates | **Invented.** No data says where forest stood in 218 BC ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)); the layer is marked `invented` in the code and can be left out |
-| `realms` | Who held the ground in a year BC, in the Gilded look ([design](design/campaign-map-gilded.md), [#211](https://github.com/ChrisKre/hannibal-studio/issues/211), [#212](https://github.com/ChrisKre/hannibal-studio/issues/212)). Areas come from one realm file per campaign (`data/map/realms/CAMPAIGN.json`) built of shared border lines (`data/map/borders.json`); `src/map/realms.ts` places them in stage metres for the year, river lines snapped to the stage's drawn river. Each area is a plate in its side's colour (`theme.realms`) on the ground's own relief, with a darker band inside its edge, a soft shadow and a gold rim on the coast; an ally is hatched, with no plate. Its land borders are drawn in gold by how sure each stretch is: solid (firm), dashed (approximate), dotted (disputed); the colour fades into the land over 0, 8 or 24 km. Gold Cinzel names lie inside. Above the woods; the sheets are painted once per stage and year. Stills: `npm run map -- stills campaign --look painted --realms 218`; a page sets the year with `setRealms(painted, stage, {file, borders, rivers}, year)` | The colour rests on the area's facts; shapes, edges and names are readings and choices ([What no fact backs](#what-no-fact-backs)) |
+| `realms` | Who held the ground in a year BC, in the Gilded look ([rules](painted-look.md#realms-on-the-campaign-map), [#211](https://github.com/ChrisKre/hannibal-studio/issues/211), [#212](https://github.com/ChrisKre/hannibal-studio/issues/212)). Areas come from one realm file per campaign (`data/map/realms/CAMPAIGN.json`) built of shared border lines (`data/map/borders.json`); `src/map/realms.ts` places them in stage metres for the year, river lines snapped to the stage's drawn river. Each area is a plate in its side's colour (`theme.realms`) on the ground's own relief, with a darker band inside its edge, a soft shadow and a gold rim on the coast; an ally is hatched, with no plate. Its land borders are drawn in gold by how sure each stretch is: solid (firm), dashed (approximate), dotted (disputed); the colour fades into the land over 0, 8 or 24 km. Gold Cinzel names lie inside. Above the woods; the sheets are painted once per stage and year. Stills: `npm run map -- stills campaign --look painted --realms 218`; a page sets the year with `setRealms(painted, stage, {file, borders, rivers}, year)` | The colour rests on the area's facts; shapes, edges and names are readings and choices ([What no fact backs](#what-no-fact-backs)) |
 | `snow` | The scene's snow, with its fact, as in fresco | The scene's claim |
 | `light` | The rung's warm grade; night and the other moods of the scene | A picture's mood; night claims only that it was night |
 | `paper` | Grain and darker corners | Decoration |

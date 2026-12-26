@@ -1,0 +1,25 @@
+{
+  "claim": "Livy says that, while the war on land stood at the Trebia, Hiero's ships brought three captured Carthaginian ships into the port of Messana, and that a Carthaginian fleet approaching Lilybaeum by moonlight was seen, stayed out of the harbour till daylight and then drew off to sea to leave the enemy a free way out of the port",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-49",
+      "words": "nullo repugnante captas naves Messanam in portum deduxerunt"
+    },
+    {
+      "source": "livy-latin-21-49",
+      "words": "praesensum tamen est, quia et luna pernox erat et sublatis armamentis veniebant"
+    },
+    {
+      "source": "livy-latin-21-49",
+      "words": "ut spatium pugnae esset exitumque liberum e portu naves hostium haberent"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "A moon that shone all night helped give the Carthaginian fleet away off Lilybaeum",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "1eb742e3f056ababf21846e317bed11057bf2de935eb8c72b5e171281b5feefa"
+  }
+}

@@ -7,7 +7,7 @@ description: DRAFT, not loaded yet. The scene designer of the Hannibal studio ‚Ä
 
 **Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/scene/SKILL.md` after the storyboard of the Rh√¥ne half of episode 4 has been drafted by hand with it and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [scenes](../../scenes.md), [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [painted-look-and-effects](../painted-look-and-effects.md) (effects open: findings only).
+Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md) (especially "Honest pictures" and "Voice and words on screen"), [style guide](../../style.md). Read: [scenes](../../scenes.md), [content: scenes](../../content.md#scenes-contentscenesidjson), the visual brief ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113)), [agent-scene-authoring](../agent-scene-authoring.md) and [effects](../effects.md) (effects open: findings only).
 
 **Design in the [block style](../../style.md#the-block-style)** (26 Dec 2026). It is not built: stills from the studio still show the painted look, so say so beside them, and never judge the new look by them.
 

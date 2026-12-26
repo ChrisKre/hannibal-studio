@@ -1,6 +1,6 @@
 # How an adventure scene is made
 
-**Status: proposal, 26 December 2026. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of the outline in [adventure moments](adventure-moments.md) and one worked example, the [second test minute](adventure-style.md). Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
+**Status: proposal, 26 December 2026. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of one worked example, the [second test minute](adventure-style.md). Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
 
 ## In short
 
@@ -101,6 +101,31 @@ A published film stays as it is. A later change to a character shows only in fil
 **Who gets a sheet:** main characters a full one (Hannibal first, then the Scipios); people of one episode a small one with the round piece and simple clothes; soldiers one common figure per people.
 
 **Not true yet:** in the test minute the portrait square and the close-up share one drawn face, but the figure at the river is a separate model that was matched by eye. Joining them is the first job.
+
+## Editing characters and scenes by hand
+
+*Proposal. The owner asked on 26 December for "some kind of an editor", at least to refine people such as Hannibal.*
+
+**Same split as everywhere: the agent makes the first version, the owner refines it.** There are two places, because a character lasts for the whole series and a scene does not.
+
+| | Character editor | Scene editor, "moment" view |
+|---|---|---|
+| **What** | A person, once for all episodes | One adventure scene of one episode |
+| **You change** | Face, eyes, hair and beard, helmet, metal, crest, build, scars; looks by date | Which character stands where, pose, expression, where they look, light, camera, props, tablet lines, times of clicks |
+| **You cannot change** | The side's colour (one empire, one colour) | The character. Expression and pose come from what the character can do |
+| **You see** | Close-up, figure and portrait square at once | The scene as in the film, with the time slider |
+| **Checks** | Every trait is a source's or marked invented | Every tablet line names a fact; no click over a missing sentence |
+| **Saved as** | The character sheet | The scene file, with your changes locked against the agent |
+
+**What exists:** a try-out of the character editor as a private page, [Hannibal character editor](https://claude.ai/artifact/JBcpggSny5cSGsrACVhfYM), on phone and computer. The close-up, the figure and the portrait square are drawn from one record of about 30 settings. Versions can be saved with a note and one can be chosen; an agent reads them. It is throw-away code (project files, `adventure-style/code/character-editor/`), not part of the studio.
+
+![The character editor with Hannibal](adventure-scenes/character-editor.jpg)
+
+**What the try-out cannot do yet:** the head only from the front; the 3D figure follows helmet, hair, beard, colours and build, but not the shape of the face, scars, the blind eye or the expression; no horse; no women or children; clothes are one kind. New shapes (another helmet, a tunic, a side view) are drawn by an agent as code and then appear as a choice.
+
+**The scene view does not need a second editor.** The [scene editor](scene-editor.md) already has the time slider, undo, locks and sessions. An adventure scene would open in it like any other, with other handles: people on the ground, a camera at eye height, the tablet. It needs the new renderer first.
+
+**Order:** settle Hannibal in the try-out; write the chosen version as the first character sheet; build the character editor into the studio when the renderer stands; then the moment view.
 
 ## The check before the owner sees it
 

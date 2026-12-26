@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "Gades",
+  "names": {
+    "livy": "Gades"
+  },
+  "facts": [
+    "gades-vows-to-hercules",
+    "hoyos-ports-of-punic-spain"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "author": "Strabo",
-  "title": "Geographica, Book 4, chapter 6",
+  "title": "Geographica, Books 3–5 (chapters)",
   "translator": "none (Greek text)",
   "edition": "ed. August Meineke, Teubner, Leipzig, 1877. Perseus Digital Library, canonical-greekLit tlg0099.tlg001.perseus-grc2",
   "language": "grc",
@@ -14,9 +14,54 @@
     "chapters": [
       6,
       6
+    ],
+    "more": [
+      {
+        "book": 3,
+        "chapters": [
+          2,
+          2
+        ]
+      },
+      {
+        "book": 3,
+        "chapters": [
+          4,
+          4
+        ]
+      },
+      {
+        "book": 4,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 4,
+        "chapters": [
+          2,
+          2
+        ]
+      },
+      {
+        "book": 5,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 5,
+        "chapters": [
+          3,
+          3
+        ]
+      }
     ]
   },
   "notes": [
-    "Meineke's text. Whether 'which Hannibal crossed' in 4.6.12 is Polybius's or Strabo's, and how editors read the passage, needs a modern commentary."
+    "Meineke's text. Whether 'which Hannibal crossed' in 4.6.12 is Polybius's or Strabo's, and how editors read the passage, needs a modern commentary.",
+    "3.2, 3.4, 4.1, 4.2, 5.1, 5.3 added on 26 Dec 2026 for the roads, ports and towns of 218 BC on the campaign map (#466). Same pinned download; only `more` widened."
   ]
 }

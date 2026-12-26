@@ -1,0 +1,9 @@
+{
+  "fact": "hoyos-coast-road-past-malaca",
+  "hash": "329650f66d3294c19fefac55d5230dd4d5b6aae7f8a1ba900cdb4a6cab9355e0",
+  "verdict": "supported",
+  "reason": "Hoyos c6.1 places Lascuta east of Gades and says that from there the coast road by Malaca and Abdera was open to Hasdrubal as a way to Acra Leuce.",
+  "by": "fact-verifier",
+  "date": "2026-12-26",
+  "doubted": true
+}

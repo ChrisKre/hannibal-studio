@@ -2,6 +2,22 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 26 December 2026: one map, one set of pieces
+
+Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending on the thread. Let's clear that up. All should use the latest block style and also the corresponding map. Let's get the straight and delete what's not true any more". At that moment three looks lay side by side (fresco and painted in the code, blocks as the new one), and within the block style three campaign maps, three kinds of close ground and two sets of colours.
+
+| Decision | Why |
+|---|---|
+| **There is one look, the block style, with one campaign map, one close ground, one siege and one set of pieces** ([style guide](style.md#the-block-style)). Which drawing counts where several existed is the agent's reading: always the latest one he accepted | Each thread had drawn its own |
+| **The numbers live in `data/block-style.json`, and every picture is drawn with the kit in `scratch/blocks/`** (how to do it: the agent's choice) | Copied colours and sizes are how the pictures drifted apart |
+| **Pages about looks that are out are deleted, not kept as records.** What the code still draws until the renderer exists has a page of its own, [painted-look](painted-look.md) | A record beside a rule gets read as a rule; git keeps the history |
+
+## 26 December 2026: the Rhône script is refined now, its scenes wait for the blocks
+
+| Decision | Why |
+|---|---|
+| **The script of episode 4's Rhône half is refined now; its scenes, voice and music are redone only once blocks can be drawn** (owner, 26 Dec, thread "Refine the Rhône script": "yes please until the blocks are redrawn", [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). It replaces the one pass over both, decided on 22 December. Until the scenes are redone, episode 4 keeps pointing at the old script | The script does not depend on the look; the scenes would be made twice |
+
 ## 26 December 2026: the campaign map in blocks
 
 Owner, 26 Dec, thread "Improve counters and map elements": "All recommendations" on the card about the canvas "Campaign map in blocks". Pictures, sizes and weak points are in [campaign-map-blocks](design/campaign-map-blocks.md). Decided, not built ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)).
@@ -146,7 +162,7 @@ Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannib
 
 | Decision | Why |
 |---|---|
-| **The ground is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Changed 9 Dec on film cut 1 ([#270](https://github.com/ChrisKre/hannibal-studio/issues/270)): the same land at every width up to 100 km pictures, hatching and patches keeping their size on screen ([style](style.md#hatched-land)) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
+| **The ground is hatched land** (owner, 8 Dec, Map thread, variant C of three mock-ups from his reference stills; [#236](https://github.com/ChrisKre/hannibal-studio/issues/236)): irregular patches of differing tint, each hatched in its own direction, meadow mottle and tufts, dirt tracks, a dark floor under finer woods. A layer of its own, `land`, marked invented. Changed 9 Dec on film cut 1 ([#270](https://github.com/ChrisKre/hannibal-studio/issues/270)): the same land at every width up to 100 km pictures, hatching and patches keeping their size on screen ([style](painted-look.md#hatched-land)) | "The texture of the terrain looks super boring. We need to bring it to life." Wide views keep the plain painted ground, where hatching would flicker |
 
 ## 8 December 2026: a showrunner for the series, as a weekly routine
 
@@ -166,7 +182,7 @@ Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannib
 
 | Decision | Why |
 |---|---|
-| **Realms on the campaign map are drawn Gilded** (owner, 8 Dec, Map thread, on the [design canvas](https://claude.ai/artifact/Bqs5N9oJqMNuS8pUB9gbay); [design](design/campaign-map-gilded.md)): raised plates in the side's colour over antique evening light and a teal sea, a gold edge, stronger relief, the woods kept. Rome crimson, Carthage Tyrian purple | Of six experiments and four mixes he chose this one; the blended colours before looked muddy |
+| **Realms on the campaign map are drawn Gilded** (owner, 8 Dec, Map thread, on the [design canvas](https://claude.ai/artifact/Bqs5N9oJqMNuS8pUB9gbay)): raised plates in the side's colour over antique evening light and a teal sea, a gold edge, stronger relief, the woods kept. Rome crimson, Carthage Tyrian purple | Of six experiments and four mixes he chose this one; the blended colours before looked muddy |
 | **The edge shows how sure we are**, per stretch of border: solid gold where a fact fixes it, dashed for a reading, dotted where disputed. **Allies are hatched**, not plated. **Shapes follow coasts, rivers and ridges.** **Realm names in gold set into the plates.** **Growth and spotlight are animations** tied to events ([#211](https://github.com/ChrisKre/hannibal-studio/issues/211)-[#214](https://github.com/ChrisKre/hannibal-studio/issues/214)) | The promise "true or marked" becomes visible on the map; solid plates expose every edge, so the edges must be drawn with care and say what backs them |
 
 ## 8 December 2026: the storyboard starts from cast lists and element canvases

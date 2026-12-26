@@ -1,0 +1,14 @@
+{
+  "name": "Luceria/Noukeria (Apoulon)",
+  "point": [
+    15.33547,
+    41.50865
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442640",
+    "url": "https://pleiades.stoa.org/places/442640",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

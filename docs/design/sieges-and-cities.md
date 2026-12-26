@@ -2,7 +2,7 @@
 
 **Status: the siege is decided, not built.** Drawn on 26 December 2026 for the owner's question how a big fortified place looks in the [block style](square-formations.md), with Saguntum and many units on the walls, and how the important cities can stand up on the campaign map. The owner accepted the siege of Saguntum the same day ("Yes I like the updates for Saguntum"), read here as: the walled city with units on its walls, the six pieces below, and violet for Saguntum, `#5d3f74` ([decisions](../decisions.md)). The sizes of cities on the wide map are decided in [the campaign map in the block style](campaign-map-blocks.md#size). Walled towns are tracked by [#144](https://github.com/ChrisKre/hannibal-studio/issues/144).
 
-Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The clips are in the project files under `map-depth/cities/`; the pictures of the campaign map are drawn with the shared map of the block style.
+Pictures and clips: the private canvas "Sieges and cities in blocks", <https://claude.ai/artifact/CJLMbuVvth334jfrmk8g43>. The drawing code is `scratch/blocks/saguntum/` and, for the campaign map, `scratch/blocks/campaign/`; the clips are in the project files under `map-depth/cities/`.
 
 ## The siege stage
 

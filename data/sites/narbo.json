@@ -1,0 +1,14 @@
+{
+  "name": "Col. Narbo Martius",
+  "point": [
+    3.0042,
+    43.18362
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "246347",
+    "url": "https://pleiades.stoa.org/places/246347",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

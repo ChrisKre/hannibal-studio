@@ -1,0 +1,18 @@
+{
+  "claim": "Goldsworthy says Flaminius, one of the censors elected in 220, had the Via Flaminia built, running from Rome to Ariminum and connecting the city with newly colonized land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p183"
+    }
+  ],
+  "when": "220 BC",
+  "hook": "On this dating the road to the north was almost new when the war began",
+  "status": "compared",
+  "disputed_by": [
+    "strabo-flaminia-with-lepidus"
+  ],
+  "compared": {
+    "hash": "ebbfb4ffcef73da0333ba274f2d1adaf05a93579e8b27b5099d188b8e4d664bf"
+  }
+}

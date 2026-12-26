@@ -4,7 +4,7 @@
 
 **Since 26 December 2026** troops and people follow the [block style](../style.md#the-block-style) (decided, not built), so three tools below change shape: the **hero banner** becomes the portrait square, the **strength squares** must not be mistaken for a unit's blocks, which are never a number, and the **clash** is two units that meet and push, not two banners whose poles cross. Not redesigned yet.
 
-It folds in [#222](https://github.com/ChrisKre/hannibal-studio/issues/222) (the style sheet for storytelling tools and arrows) and builds on the Gilded campaign map ([campaign-map-gilded](campaign-map-gilded.md)) and realm growth and spotlight (#213, #214). Colours follow the owner's rule of 8 December: one empire, one colour across every element.
+It folds in [#222](https://github.com/ChrisKre/hannibal-studio/issues/222) (the style sheet for storytelling tools and arrows) and builds on the campaign map ([campaign-map-blocks](campaign-map-blocks.md)) and realm growth and spotlight (#213, #214). Colours follow the owner's rule of 8 December: one empire, one colour across every element.
 
 ## The rule
 

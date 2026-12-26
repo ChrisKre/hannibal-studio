@@ -1,0 +1,21 @@
+{
+  "claim": "Polybius says Postumius brought the Roman land forces across from Brundisium, about twenty thousand foot and two thousand horse, for the war against the Illyrians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-11",
+      "words": "Ποστόμιος τὰς πεζικὰς διεβίβαζε δυνάμεις ἐκ τοῦ Βρεντεσίου, πεζοὺς μὲν εἰς δισμυρίους, ἱππεῖς δὲ περὶ δισχιλίους"
+    },
+    {
+      "source": "polybius-shuckburgh-2-11",
+      "words": "conveyed his army across from Brundisium"
+    }
+  ],
+  "when": "229 BC",
+  "hook": "A whole Roman army could be shipped over the sea from Brundisium",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ebbb282c8e5f2f19476469fdacbeebcb905ff9d0fc4984b2f5f882b89f8ee1bf"
+  }
+}

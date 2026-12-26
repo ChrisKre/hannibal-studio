@@ -1,0 +1,8 @@
+{
+  "fact": "atilius-marches-from-pisa",
+  "hash": "377b11c543d4dddcf4b3c33bcdabaf5c5b3cda90f5f6b0abcc2cfa3b11db7da9",
+  "verdict": "supported",
+  "reason": "Polybius 2.27 [1] has the consul Gaius Atilius sail from Sardinia with his legions to Pisa and lead the force towards Rome; [2] has the Celts near Telamon in Etruria and their foragers (οἱ προνομεύοντες) run into his men marching ahead; [5] has a hill lying above the road (λόφον κείμενον ὑπὲρ τὴν ὁδόν). The hook holds: [1] and [4] show the legions on this march, and the road is given no name.",
+  "by": "fact-verifier",
+  "date": "2026-12-26"
+}

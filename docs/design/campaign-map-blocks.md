@@ -2,7 +2,7 @@
 
 **Status: decided by the owner on 26 December 2026, not built** ([decisions](../decisions.md)). He took all recommendations: size B, realms 5, movement 1 with 2 for a look back and arrows only for plans, life on the map, and spotlight, fog and scars first. The other ideas stay open. Drawn on 26 December 2026 for the owner's points: cities and troops on the campaign map are too big; realms and borders need an update; how is troop movement marked; roads, villages and ports should show; the map should be exciting and guide the eye by visual storytelling. It builds on the [block style](square-formations.md). Discussion: [#464](https://github.com/ChrisKre/hannibal-studio/issues/464). Building the map is [#463](https://github.com/ChrisKre/hannibal-studio/issues/463).
 
-Pictures and clips: the private canvas "Campaign map in blocks", <https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu>. The clips and the throw-away code are outside git, in the project files under `map-depth/campaign/`. City models come from [sieges and cities](sieges-and-cities.md), the rules for units from [the third round](square-formations.md#third-round-the-blocks-in-the-field), the older toolkit from [campaign-map storytelling](campaign-map-storytelling.md).
+Pictures and clips: the private canvas "Campaign map in blocks", <https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu>. The drawing code is `scratch/blocks/campaign/`; the clips are in the project files under `map-depth/campaign/`. City models come from [sieges and cities](sieges-and-cities.md), the rules for units from [units of blocks](square-formations.md#the-rules), the older toolkit from [campaign-map storytelling](campaign-map-storytelling.md).
 
 ## Size
 
@@ -30,7 +30,7 @@ Top row: 1, 2, 3. Bottom row: 4, 5, and 5 seen closer. All use the decided colou
 
 | | What it is | Verdict |
 |---|---|---|
-| 1 Full colour, gold edge | The [Gilded look](campaign-map-gilded.md) of 8 December in the new light | Strong, but hides the land |
+| 1 Full colour, gold edge | The Gilded look of 8 December in the new light | Strong, but hides the land |
 | 2 Colour from the border | Strongest at the edge, light inside, a thin dark line | Calm and clear |
 | 3 Light tint, large blocks | The border is a row of blocks | Belongs to the style, but heavy |
 | 4 Glowing border | For night and threat | A mood, not the normal look |
@@ -84,7 +84,7 @@ Everything small has a job in the story, or it stays off the map:
 | Scipio's fleet, the empty camp | `scipio-lands-at-massalia`, `scipio-three-days-late` |
 | Shapes of the realms | Readings, as in [the list for the map](../map.md#what-no-fact-backs) |
 
-**Nothing backs the rest yet.** Towns stand where general knowledge puts them. The roads (Via Appia, Flaminia, Aurelia, the coast tracks of Spain and Gaul) are drawn by hand and were not checked for 218 BC. Villages, fields, ships, the mine, camps, the letter and the smoke are invented. Before the first film, Research has to say which roads and ports existed ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)), and the invented things join the list in [map](../map.md#what-no-fact-backs).
+**Roads, towns, ports and the mine** were checked for 218 BC on 26 December 2026 ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)): [which may be shown, which are open, which are dropped](../map.md#roads-ports-and-towns-of-218-bc). The clips and pictures here are older than that check: their Via Aurelia, the Appia beyond Capua, the inland road from Gades, and Vienna, Nemausus, Tolosa and Aleria have no fact. Villages, fields, ships, camps, the letter and the smoke are invented.
 
 ## Still open
 

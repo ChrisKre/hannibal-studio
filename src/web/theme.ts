@@ -73,9 +73,9 @@ export interface Theme {
   coast?: { width: number; colour: string; alpha: number };
   /** A drier tint towards the south: below `north` stage metres it grows over `span` metres to `strength`. Decoration. */
   dry?: { colour: Rgb; north: number; span: number; strength: number };
-  /** How realms are drawn on a map that shows them (docs/style.md, Realms on the campaign map). */
+  /** How realms are drawn on a map that shows them (docs/painted-look.md, Realms on the campaign map). */
   realms?: RealmStyle;
-  /** The `land` layer of pictures up to about 100 km (docs/style.md, Hatched land); none draws no land. */
+  /** The `land` layer of pictures up to about 100 km (docs/painted-look.md, Hatched land); none draws no land. */
   land?: LandStyle;
   /** A stage's own look over the theme, by stage name: the campaign map is Gilded. */
   stages?: Record<string, Partial<Omit<Theme, "stages">>>;
@@ -259,7 +259,7 @@ export const HANNIBAL: Theme = {
     names: ["#fbe7a6", "#d6a740", "#8f6418"],
   },
   stages: {
-    // The campaign map in the Gilded look (decided 8 December 2026, docs/design/campaign-map-gilded.md): antique
+    // The campaign map in the Gilded look (decided 8 December 2026, docs/painted-look.md): antique
     // evening light over a teal sea, relief about twice the film's, grey rock and pale peaks, drier land in the south.
     campaign: {
       heights: [

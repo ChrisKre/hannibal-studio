@@ -1,0 +1,9 @@
+{
+  "fact": "livy-regium-tried-in-vain",
+  "hash": "bec845e9625e2b97e03c676298d4855cc853f5caa96679192ba82ad6227bb5ae",
+  "verdict": "supported",
+  "reason": "Livy 24.1 [1]-[2] has Hanno with Bruttian helpers try Regium first and waste several days there; [9]-[12] has the pursuing horsemen sight other ships crossing from Messana to Regium with Roman soldiers sent to garrison the city; [13] says 'itaque Regio extemplo abscessum est', which gives the hook its cause.",
+  "by": "fact-verifier",
+  "date": "2026-12-26",
+  "doubted": true
+}

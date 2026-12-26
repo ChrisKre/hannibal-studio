@@ -1,0 +1,10 @@
+{
+  "kind": "place",
+  "name": "Utica",
+  "facts": [
+    {
+      "fact": "utica-and-hippo-reduced",
+      "from": "238"
+    }
+  ]
+}

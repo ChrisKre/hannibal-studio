@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Genua",
+  "names": {
+    "livy": "Genua"
+  },
+  "facts": [
+    {
+      "fact": "livy-scipio-to-genua",
+      "from": "218"
+    }
+  ]
+}

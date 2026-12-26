@@ -65,54 +65,19 @@ What it costs:
 
 ## 2. Named persons on the map
 
-### What blocks Hannibal
-
-| What | Where |
-|---|---|
-| The stated block is out of date: [#70](https://github.com/ChrisKre/hannibal-studio/issues/70) waits for #66, which was closed on 7 December | issue labels |
-| #70 is about effects; the person only stands in a comment there. It needs a story of its own, now [#417](https://github.com/ChrisKre/hannibal-studio/issues/417) | #70 |
-| A scene may name `counter.hero`, and the film then draws a plain counter without a word | `src/scene/model.ts:142`, `src/web/frame.ts:501-505`, bug [#415](https://github.com/ChrisKre/hannibal-studio/issues/415) |
-| A group in a scene has no field for a name | `src/scene/model.ts` |
-| The hero counter and the standards are drawn in code, but only the sheet of signs calls the hero counter | `src/web/signs.ts:327` |
-| Portraits and emblems are undecided | [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) |
-
-So it needs a name on the group, one call in the frame, a canvas, a place in the cast list and the editor, and the owner's release. No research, and no portrait, is needed first.
-
-### Options
-
-![Three designs of a named person at four zooms](elements-on-screen/persons.jpg)
-
-| Design | Good | Weak |
-|---|---|---|
-| **1 Counter with a rim** (built, never used) | Simplest; fits a named troop, such as the Numidians or Hanno's men | From 80 km up it is a counter with a label; a person looks like a unit |
-| **2 Standard rising from the counter** | Seen at once at every zoom, close to the owner's own reference with hero banners; uses the standards he already chose; a portrait can take the helmet's place later | Taller, so it can cover what stands north of it |
-| **3 Helmet on a gold-rimmed counter** | Compact, clearly not a troop | Tiny on the campaign map; gold already means "secure border" there |
-
-**Recommendation: 2 for persons, 1 for named troops, 3 not.** The helmet is a sign and not a likeness, the same for everyone; the name tells who it is. Hannibal carries it always, and beside him only the one opponent or commander the beat is about, so the picture keeps one main character.
+Answered: a main character is a portrait square with his guard, any other person a round piece ([style](../style.md#the-pieces)). It needs a name on the group in the scene file, a place in the cast list and in the editor ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
 
 Persons by the number of episodes whose events name them: Hannibal 19, Scipio Africanus 7, Maharbal 4, Mago 4, Gnaeus Servilius 4, Publius Scipio 3; Fabius, Varro, Paullus, Marcellus, Hasdrubal Barca, Syphax and Masinissa 2 each.
 
 ## 3. The camp
 
-![Today's camp and three alternatives at 40, 12 and 3 km](elements-on-screen/camp.jpg)
-
-| Design | Good | Weak |
-|---|---|---|
-| **A Grown camp**: uneven palisade, round and ridge tents as they came | Lively, close to the owner's reference picture of a camp | Small tents blur at 40 km |
-| **B Laid-out camp**: ditch, four gates, streets, rows, the general's tent | Says "Roman" at a glance; clear at every zoom | Close to today's square sign, which he does not like |
-| **C Simple sign**: three tents, palisade, flag | Reads best from far; cheapest | Seen from the side while the map is seen from above |
-
-**Recommendation: A for Carthage and the Gauls, B for Rome.** The viewer then tells the camps apart by shape as well as by colour. The plan and the size of a camp are invented unless a fact gives them, and `docs/map.md` must say so. The three sides in the picture only show the colours. The larger size close up comes from the "strong" zoom rule.
+The three designs drawn in the painted look are gone from this page. What they showed still holds for a camp in blocks: an uneven palisade with tents as they came reads as lively (Carthage, Gauls), a ditch, four gates and streets read as Roman, and small tents blur at 40 km. The plan and the size of a camp are invented unless a fact gives them. The camp in blocks is not designed yet.
 
 The catalogue also promises that a camp can `burn` (`src/scene/elements.ts:82`), but nothing draws it.
 
 ## 4. What the series needs and does not have
 
 Counted by searching the claims of all facts on each of the 30 episodes' events for words. **This is rough**: it counts words, not pictures, and later episodes have few facts yet, so they are undercounted.
-
-![Sketches of routes, towns, a battle sign and battle lines](elements-on-screen/missing.jpg)
-
-The routes, places and the line-up are sketches, not facts. A green arrow on Carthage's green land needs its cream edge to be seen. A solid edge for what a fact says and a dashed one for a reading repeats what the realm borders already do.
 
 | Rank | Element | Episodes with such facts | Today | Story |
 |---|---|---|---|---|

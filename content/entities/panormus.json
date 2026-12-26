@@ -1,0 +1,13 @@
+{
+  "kind": "place",
+  "name": "Panormus",
+  "names": {
+    "livy": "Panormus"
+  },
+  "facts": [
+    {
+      "fact": "livy-legion-lands-at-panormus",
+      "from": "213"
+    }
+  ]
+}
