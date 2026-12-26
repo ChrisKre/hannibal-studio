@@ -6,7 +6,7 @@ const dustM=inst(S,paint(blob.clone(),'#7a6a52'),Array(700).fill({x:0,y:0,z:-99,
 const fm=two(new T.MeshBasicMaterial({vertexColors:true}));const fireM=inst(S,paint(blob.clone(),(x,y)=>new T.Color('#ff7a1c').multiplyScalar(1.6).lerp(new T.Color('#ffd27a').multiplyScalar(2),cl(-y*.6+.4))),Array(700).fill({x:0,y:0,z:-99,s:1}),fm);
 const dartM=inst(S,merge([box(7,.55,.55,0,0,0,'#c9b58a'),box(1.6,.9,.9,4,0,0,'#8f98a5')]),Array(400).fill({x:0,y:0,z:-99,s:1}),toon()),stoneM=inst(S,K.rock(3),Array(40).fill({x:0,y:0,z:-99,s:1}),toon());
 // portrait square with its guard
-const pic=await portrait('hannibal','far');const gold=two(new T.MeshToonMaterial({color:'#c08a3c'})),blk=two(new T.MeshToonMaterial({color:'#1a1410'}));const hero=new T.Group();{const b=new T.Mesh(new T.BoxGeometry(24,3,16),blk);b.position.y=1.5;const q=new T.BoxGeometry(26,26,3);q.translate(0,13,0);const o=new T.Mesh(q,[gold,gold,gold,gold,two(new T.MeshBasicMaterial({map:pic})),gold]);o.castShadow=b.castShadow=true;o.position.set(0,3,1);o.rotation.x=-.62;hero.add(b,o);S.add(hero)}
+const hero=await portrait('hannibal',26,'far');S.add(hero);
 // one shot's lists
 const mk=()=>({B:[],vin:[],ram:[],tow:[],st:[],bo:[],man:[],dust:[],smoke:[],fire:[],dart:[],stone:[],glow:[]});
 const on=(x,y,o={})=>({x,y,z:ht(x,y)-.5,s:1.25,h:0,...o});
