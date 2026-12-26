@@ -82,6 +82,25 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
    - "Sie gehorchen ihren Reitern, aber nur bis ans Wasser" is in Polybius 3.46, but no fact of ours claims it yet. The fact comes first.
    - The same holds for "von allen Seiten" in the council before it (Polybius 3.42).
 
+## The same character in every episode
+
+*Proposal, not built. The owner asked on 26 December how characters stay consistent across the series.*
+
+**One person, one model.** A character is made once, as code, and every scene of every episode uses that model. No scene draws a person again, and no picture generator is involved, so a face cannot drift from one picture to the next.
+
+1. **A character sheet per person** (proposed place: `content/characters/hannibal.json`), tied to the person's entry in `content/entities/`: face, build, helmet, cloak, colours, the sign on the map, the narrator's word for them. Each trait names its fact or says "invented".
+2. **One source for every size.** The portrait square on the map, the figure on the ground and the close-up all come from that sheet.
+3. **A scene chooses only from the sheet:** pose, expression, where the eyes look, light, one of the looks. It cannot change the face or a colour.
+4. **Looks by date.** People change over the war, and the sheet says from when. Hannibal is a child at the oath and loses the sight of one eye in the marshes ([fact](../../content/facts/hannibal-loses-an-eye.json)); every scene after that date shows it. The scene's date picks the look, not the agent.
+5. **The owner releases a character once**, on one page with all looks, sizes and expressions. If the model changes, the release lapses, as it does for elements today, and he sees old and new side by side.
+6. **The check refuses** a named person without a released sheet, and a look that does not fit the date.
+
+A published film stays as it is. A later change to a character shows only in films drawn after it.
+
+**Who gets a sheet:** main characters a full one (Hannibal first, then the Scipios); people of one episode a small one with the round piece and simple clothes; soldiers one common figure per people.
+
+**Not true yet:** in the test minute the portrait square and the close-up share one drawn face, but the figure at the river is a separate model that was matched by eye. Joining them is the first job.
+
 ## The check before the owner sees it
 
 - [ ] Every tablet line and every sentence has a fact, and the fact-checker has read them.
@@ -90,6 +109,7 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 - [ ] A still of every click: the line can be read, also at phone size.
 - [ ] Voice and tablet say different things; no tablet where people die.
 - [ ] Nobody floats, stands in the river or passes through a thing.
+- [ ] Every named person matches the character sheet, in the look for that date.
 - [ ] Side colours, light and time of day match the map before and after.
 - [ ] Voice louder than music and sounds; clicks do not cover a word.
 - [ ] Way in and way out seen as moving picture, not only as stills.
