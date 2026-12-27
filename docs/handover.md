@@ -22,7 +22,7 @@ Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-co
 - `npm run -s` when writing a packet to a file.
 - Stages are not in git (`data/cache/`), so ground is not checked on GitHub or in a fresh cloud session. `npm run map -- fetch` needs OpenStreetMap and Copernicus hosts that a cloud session may not reach; the tiles are also on the public bucket `copernicus-dem-30m`.
 - Chrome tests are skipped, not failed, where Chrome is missing: read the count of skipped tests. Some cloud sessions need `CHROME` to name a wrapper that adds `--no-sandbox`.
-- Merge `main` locally, not with GitHub's button: `docs/decisions.md` needs git's `union` driver ([lanes](lanes.md#shared-files)).
+- Merge `main` locally, not with GitHub's button: the log in `docs/decisions/` needs git's `union` driver ([lanes](lanes.md#shared-files)).
 - Node's type stripping refuses constructor parameter properties (`constructor(private x)`): write fields out.
 
 ## Machine

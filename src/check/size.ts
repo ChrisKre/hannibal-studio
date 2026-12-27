@@ -26,7 +26,7 @@ export interface Size {
 /** Paths whose change always needs the owner: binding rules, the guards and checks, what viewers see. */
 const BIG_PATHS: [RegExp, string][] = [
   [/^(AGENTS|CLAUDE)\.md$/, "binding rules"],
-  [/^docs\/(decisions|evidence|storytelling|vision)\.md$/, "binding docs"],
+  [/^docs\/((decisions|evidence|storytelling|vision)\.md$|decisions\/)/, "binding docs"],
   [/^\.claude\//, "agents, hooks, skills or settings"],
   [/^\.githooks\//, "git hooks"],
   [/^\.github\//, "CI, templates or workflows"],
