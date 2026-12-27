@@ -67,7 +67,16 @@
       "facts": [
         "army-at-the-ebro",
         "army-over-the-pyrenees"
-      ]
+      ],
+      "pace": {
+        "seconds": 37,
+        "sentences": [
+          0.6,
+          3.2,
+          18.6,
+          29
+        ]
+      }
     },
     {
       "id": "der-fluss",
@@ -260,7 +269,15 @@
       "see": "South along the river the Numidian mark meets the Roman mark of 300 horsemen; a short clash; the Numidian mark breaks and runs back north to the camp. Small numbers: '~140' by the Romans, '200+' by the Numidians",
       "facts": [
         "first-skirmish-at-the-rhone"
-      ]
+      ],
+      "pace": {
+        "seconds": 20,
+        "sentences": [
+          0.8,
+          5.2,
+          12.6
+        ]
+      }
     },
     {
       "id": "zweifel",

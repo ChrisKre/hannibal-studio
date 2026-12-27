@@ -155,18 +155,18 @@
       "seconds": 0,
       "look": [
         150000,
-        390000
+        410000
       ],
-      "width_km": 600
+      "width_km": 800
     },
     {
       "at": "was-noch-kommt +1",
       "seconds": 12,
       "look": [
-        180000,
-        410000
+        170000,
+        415000
       ],
-      "width_km": 520
+      "width_km": 780
     },
     {
       "at": "titel",
@@ -206,29 +206,39 @@
     },
     {
       "at": "der-aufbruch",
+      "seconds": 0,
+      "look": [
+        -240000,
+        30000
+      ],
+      "width_km": 1000
+    },
+    {
+      "at": "der-aufbruch +8",
+      "seconds": 11,
+      "look": [
+        -150000,
+        90000
+      ],
+      "width_km": 1000
+    },
+    {
+      "at": "der-aufbruch +23.6",
+      "seconds": 13,
+      "look": [
+        -30000,
+        235000
+      ],
+      "width_km": 900
+    },
+    {
+      "at": "der-fluss +2",
       "seconds": 3,
       "look": [
-        -200000,
-        -40000
+        60000,
+        300000
       ],
-      "width_km": 1100
-    },
-    {
-      "at": "der-fluss",
-      "look": [
-        0,
-        0
-      ],
-      "width_km": 2400
-    },
-    {
-      "at": "der-fluss +0.8",
-      "seconds": 4,
-      "look": [
-        72300,
-        264800
-      ],
-      "width_km": 520
+      "width_km": 420
     },
     {
       "at": "rom",
@@ -295,9 +305,10 @@
         "rhone-crossing-place",
         "army-at-the-ebro",
         "army-over-the-pyrenees",
-        "march-away-from-the-sea"
+        "march-away-from-the-sea",
+        "army-at-the-rhone"
       ],
-      "note": "Hannibal's army at the reckoned crossing: one counter.",
+      "note": "Hannibal's army, one block for 1,000 men (docs/design/battle-and-units.md, A4).",
       "keys": [
         {
           "at": "was-noch-kommt",
@@ -320,7 +331,7 @@
           "alpha": 0
         },
         {
-          "at": "was-noch-kommt +0.5",
+          "at": "was-noch-kommt +0.3",
           "seconds": 0.8,
           "alpha": 1
         },
@@ -334,137 +345,17 @@
           "seconds": 0,
           "line": [
             [
-              -436394,
-              -332865
+              -316000,
+              -26000
             ],
             [
-              -436394,
-              -332865
+              -316000,
+              -26000
             ]
           ]
         },
         {
-          "at": "der-aufbruch +0.5",
-          "seconds": 0.8,
-          "alpha": 1
-        },
-        {
-          "at": "der-aufbruch +1",
-          "seconds": 3,
-          "line": [
-            [
-              -466705,
-              -315365
-            ],
-            [
-              -466705,
-              -315365
-            ]
-          ]
-        },
-        {
-          "at": "der-aufbruch +4",
-          "seconds": 0.6,
-          "alpha": 0
-        },
-        {
-          "at": "der-aufbruch +4.7",
-          "seconds": 0,
-          "line": [
-            [
-              -284866,
-              -22020
-            ],
-            [
-              -284866,
-              -22020
-            ]
-          ]
-        },
-        {
-          "at": "der-aufbruch +4.8",
-          "seconds": 0.6,
-          "alpha": 1
-        },
-        {
-          "at": "der-aufbruch +5.2",
-          "seconds": 3,
-          "line": [
-            [
-              -267366,
-              8291
-            ],
-            [
-              -267366,
-              8291
-            ]
-          ]
-        },
-        {
-          "at": "der-aufbruch +8.4",
-          "seconds": 0.6,
-          "alpha": 0
-        },
-        {
-          "at": "der-aufbruch +9.1",
-          "seconds": 0,
-          "line": [
-            [
-              -92186,
-              162578
-            ],
-            [
-              -92186,
-              162578
-            ]
-          ]
-        },
-        {
-          "at": "der-aufbruch +9.2",
-          "seconds": 0.6,
-          "alpha": 1
-        },
-        {
-          "at": "der-aufbruch +9.6",
-          "seconds": 3.5,
-          "line": [
-            [
-              -83127,
-              196385
-            ],
-            [
-              -83127,
-              196385
-            ]
-          ]
-        },
-        {
-          "at": "der-aufbruch +13.3",
-          "seconds": 0.6,
-          "alpha": 0
-        },
-        {
-          "at": "der-fluss",
-          "line": [
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            },
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            }
-          ],
-          "alpha": 0
-        },
-        {
-          "at": "der-fluss +2.5",
+          "at": "der-aufbruch +0.4",
           "seconds": 0.8,
           "alpha": 1
         },
@@ -505,6 +396,95 @@
               357948
             ]
           ]
+        }
+      ],
+      "men": [
+        {
+          "at": "was-noch-kommt",
+          "foot": 38000,
+          "horse": 8000,
+          "elephants": true,
+          "facts": [
+            "army-at-the-rhone",
+            "elephants-thirty-seven"
+          ]
+        },
+        {
+          "at": "was-noch-kommt +4",
+          "seconds": 10,
+          "foot": 20000,
+          "horse": 6000,
+          "elephants": true,
+          "facts": [
+            "army-reaches-italy",
+            "army-at-the-rhone"
+          ],
+          "assume": "The blocks fall behind one after another on the way through the mountains; Polybius gives only the numbers at the river and in Italy."
+        },
+        {
+          "at": "titel",
+          "foot": 90000,
+          "horse": 12000,
+          "facts": [
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "at": "der-aufbruch +18.9",
+          "seconds": 3,
+          "foot": 50000,
+          "horse": 9000,
+          "facts": [
+            "army-over-the-pyrenees",
+            "polybius-sent-home-by-design",
+            "goldsworthy-twenty-thousand-lost"
+          ],
+          "leave": [
+            {
+              "foot": 10000,
+              "horse": 1000,
+              "to": [
+                -215000,
+                78000
+              ],
+              "stay": true,
+              "why": "Polybius: Hanno stays north of the Ebro with 10,000 foot and 1,000 horse. Where they stood is chosen."
+            },
+            {
+              "foot": 10000,
+              "horse": 1000,
+              "to": [
+                -330000,
+                25000
+              ],
+              "why": "Polybius: as many are sent home. Their way is chosen."
+            }
+          ],
+          "assume": "The other 20,000 foot and 1,000 horse sink into the ground where the army stands: Polybius does not say what became of them; most were probably stragglers and deserters, Goldsworthy thinks."
+        },
+        {
+          "at": "der-fluss +3",
+          "seconds": 2,
+          "foot": 38000,
+          "horse": 8000,
+          "elephants": true,
+          "facts": [
+            "army-at-the-rhone",
+            "elephants-thirty-seven"
+          ],
+          "assume": "That the men between 50,000 and 38,000 are missed on arrival is chosen; Polybius gives the number for the march on from the crossing."
+        }
+      ],
+      "afloat": [
+        {
+          "from": "was-noch-kommt",
+          "to": "was-noch-kommt.end",
+          "why": "On its way over the mountains the middle of the army passes over rivers; at this scale a river is no obstacle."
+        },
+        {
+          "from": "der-aufbruch +4.8",
+          "to": "der-fluss +2.8",
+          "why": "On the march the middle of the army passes over the Ebro and smaller rivers; how it crossed them is not shown."
         }
       ]
     },
@@ -669,6 +649,16 @@
           "seconds": 0,
           "alpha": 0
         }
+      ],
+      "men": [
+        {
+          "at": "zum-ersten-mal",
+          "unknown": true,
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ],
+          "assume": "Nobody gives their number."
+        }
       ]
     },
     {
@@ -757,6 +747,15 @@
           "at": "der-aufbruch",
           "seconds": 0.5,
           "alpha": 0
+        }
+      ],
+      "men": [
+        {
+          "at": "sagunt",
+          "few": true,
+          "facts": [
+            "toga-peace-or-war"
+          ]
         }
       ]
     },
@@ -978,13 +977,24 @@
       ]
     },
     {
+      "text": "1 Block = 1.000 Mann",
+      "kind": "caption",
+      "from": "der-aufbruch +1.2",
+      "to": "der-aufbruch +8.5",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "without_fact": "label"
+    },
+    {
       "text": "90.000 zu Fuß · 12.000 Reiter",
       "kind": "label",
-      "from": "der-aufbruch +5",
-      "to": "der-aufbruch +9",
+      "from": "der-aufbruch +4",
+      "to": "der-aufbruch +10",
       "on": [
-        -260000,
-        40000
+        -390000,
+        60000
       ],
       "facts": [
         "army-at-the-ebro"
@@ -993,11 +1003,11 @@
     {
       "text": "50.000 zu Fuß · 9.000 Reiter",
       "kind": "label",
-      "from": "der-aufbruch +9.5",
-      "to": "der-aufbruch.end",
+      "from": "der-aufbruch +21",
+      "to": "der-aufbruch +28",
       "on": [
-        -60000,
-        220000
+        -40000,
+        90000
       ],
       "facts": [
         "army-over-the-pyrenees"
@@ -1102,90 +1112,6 @@
       "to": "zum-ersten-mal.end",
       "seconds": 6,
       "why": "Hannibal's way from the Pyrenees to the Rhône, drawn by the studio along today's coast past Ruscino, Narbo and Nemausus to the reckoned crossing (fact rhone-crossing-place). No source in the library gives the road; the line only says 'from there to here'."
-    },
-    {
-      "points": [
-        [
-          51114,
-          305948
-        ],
-        [
-          124928,
-          453076
-        ],
-        [
-          194516,
-          476907
-        ],
-        [
-          233830,
-          467211
-        ],
-        [
-          287484,
-          455074
-        ]
-      ],
-      "from": "was-noch-kommt +1",
-      "to": "die-frage-der-folge",
-      "seconds": 4,
-      "why": "A way from the Rhône over the Alps to the plain of the Po, drawn by the studio: which pass Hannibal took is disputed and no fact here names it; the line says only 'over the mountains'."
-    },
-    {
-      "points": [
-        [
-          -436394,
-          -362865
-        ],
-        [
-          -373102,
-          -159476
-        ],
-        [
-          -284866,
-          -22020
-        ],
-        [
-          -229116,
-          16837
-        ],
-        [
-          -73819,
-          124888
-        ],
-        [
-          -92186,
-          162578
-        ],
-        [
-          -86971,
-          187860
-        ],
-        [
-          -80652,
-          240688
-        ],
-        [
-          -62744,
-          258133
-        ],
-        [
-          -32065,
-          281062
-        ],
-        [
-          28720,
-          313010
-        ],
-        [
-          51114,
-          305948
-        ]
-      ],
-      "from": "der-aufbruch +0.5",
-      "to": "der-fluss",
-      "seconds": 12,
-      "why": "Hannibal's way from New Carthage over the Ebro and the Pyrenees to the Rhône, drawn by the studio along today's coast; no source in the library gives the road."
     }
   ],
   "flashes": [
@@ -1217,6 +1143,118 @@
       "at": "der-schwur +1",
       "until": "der-schwur.end",
       "gain": -26
+    }
+  ],
+  "intents": [
+    {
+      "id": "ueber-die-alpen",
+      "do": "march",
+      "group": "heer",
+      "from": "was-noch-kommt +1",
+      "to": "was-noch-kommt.end",
+      "start": [
+        50114,
+        372000
+      ],
+      "via": [
+        [
+          88000,
+          420000
+        ],
+        [
+          150000,
+          440000
+        ],
+        [
+          196000,
+          452000
+        ],
+        [
+          236000,
+          460000
+        ]
+      ],
+      "assume": "Which pass is disputed; the way is chosen, as in the line drawn over it."
+    },
+    {
+      "id": "zu-den-pyrenaeen",
+      "do": "march",
+      "group": "heer",
+      "from": "der-aufbruch +3.8",
+      "to": "der-aufbruch +18.4",
+      "start": [
+        -316000,
+        -26000
+      ],
+      "via": [
+        [
+          -284866,
+          -22020
+        ],
+        [
+          -229116,
+          16837
+        ],
+        [
+          -150000,
+          70000
+        ],
+        [
+          -103000,
+          116000
+        ]
+      ],
+      "facts": [
+        "army-at-the-ebro"
+      ]
+    },
+    {
+      "id": "zur-rhone",
+      "do": "march",
+      "group": "heer",
+      "from": "der-aufbruch +23.6",
+      "to": "der-fluss +2.8",
+      "start": [
+        -103000,
+        116000
+      ],
+      "via": [
+        [
+          -100000,
+          165000
+        ],
+        [
+          -101000,
+          190000
+        ],
+        [
+          -95000,
+          238000
+        ],
+        [
+          -62744,
+          258133
+        ],
+        [
+          -32065,
+          281062
+        ],
+        [
+          20000,
+          302000
+        ],
+        {
+          "place": "crossing",
+          "shift": [
+            -9000,
+            -1500
+          ]
+        }
+      ],
+      "facts": [
+        "army-over-the-pyrenees",
+        "rhone-crossing-place"
+      ]
     }
   ]
 }
