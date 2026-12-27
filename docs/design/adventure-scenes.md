@@ -162,7 +162,7 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 
 ## Moments of the first episode
 
-**The owner picked three on 26 December** (card "All three"); since his word of 27 December that few scenes are needed, which of them stay is open: the council at the Rhône, earth on the elephant rafts, the empty posts at night. The other two rows were candidates and stay on the map. Tried so far, all in the project files under `adventure-style/`: the council (`thoughts/rhone-moment.mp4`) and the elephants (`elephants/elephants.mp4`), each with voice and sound; the posts as four pictures (`empty-posts/`). None of it is storyboard or script: their sentences have not been through the fact-checker, and the elephant clip does not yet name Livy, whose riders are only thrown.
+**The owner picked three on 26 December** (card "All three"); **on 27 December he kept only the council at the Rhône**; the elephants and the posts are told on the map. The three were: the council at the Rhône, earth on the elephant rafts, the empty posts at night. The other two rows were candidates and stay on the map. Tried so far, all in the project files under `adventure-style/`: the council (`thoughts/rhone-moment.mp4`) and the elephants (`elephants/elephants.mp4`), each with voice and sound; the posts as four pictures (`empty-posts/`). None of it is storyboard or script: their sentences have not been through the fact-checker, and the elephant clip does not yet name Livy, whose riders are only thrown.
 
 ![The elephants: refusal, earth road, females first, ropes cut, in the river](adventure-scenes/elephants-drawn.jpg)
 

@@ -10,8 +10,7 @@ Owner, 27 Dec, on the elephant clip and the faces of the two Scipios (thread "Ex
 |---|---|
 | **The main storytelling happens on the map; an episode needs few adventure scenes.** This replaces "two to four an episode", which was our proposal. No number is set | His words |
 | **The way the elephant scene is made is good for now** | His words. We read them as covering the faces of both Scipios too, because they were asked about in the same message |
-
-Not decided: which of the three scenes picked for episode 4 on 26 December stay.
+| **Episode 4 keeps one adventure scene, the council at the Rhône.** The elephants on the rafts and the empty posts at night are told on the map (card, 27 Dec; replaces "All three" of the day before) | A choice inside a person's head is hard to show on a map; rafts and a night climb are movements |
 
 ## 26 December 2026: thoughts are shown behind the face, then on the map
 
@@ -19,7 +18,7 @@ Not decided: which of the three scenes picked for episode 4 on 26 December stay.
 |---|---|
 | **When a person weighs what to do, each way out appears as a scene behind their face, and the chosen one then plays on the block map. No list of choices in the style of a video game** (owner's pick on a card, 26 Dec, thread "Explore a Monkey Island style", [#446](https://github.com/ChrisKre/hannibal-studio/issues/446), [how it works](design/adventure-scenes.md#thoughts-and-choices-without-a-menu)) | He was not convinced by the game menu. The face stays in view, and the scene leads back to the map where the battle happens |
 | **Hannibal wears the dark, closed helmet with the green crest** ("lets go with helmet c the closed one", 26 Dec, same thread; [picture](design/adventure-scenes.md#how-a-character-is-made)) | His pick of three. The form is invented: no fact of ours describes his helmet |
-| **Episode 4 gets three adventure scenes: the council at the Rhône, earth on the elephant rafts, the empty posts at night in the Alps** (card "All three", 26 Dec, same thread) | In each a person faces a problem and the sources say how it was solved |
+| ~~Episode 4 gets three adventure scenes: the council at the Rhône, earth on the elephant rafts, the empty posts at night in the Alps~~ (card "All three", 26 Dec, same thread; replaced on 27 December, above) | In each a person faces a problem and the sources say how it was solved |
 
 Not decided: the look of the characters otherwise (drawn by a picture tool since 26 December, "not bad as a start"), and whether the tablet stays for puzzles.
 
