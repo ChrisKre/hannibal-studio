@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         A story names what a viewer (or the owner) can see or do afterwards, not a module to build.
-        Agents start it only once it is labelled `ready` and sits in the open milestone. See docs/lanes.md.
+        Agents start it on the owner's word. It carries its lane label and the milestone of its film. See docs/lanes.md.
   - type: input
     id: video
     attributes:

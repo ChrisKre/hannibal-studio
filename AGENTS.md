@@ -63,7 +63,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 
 - Thinnest path to a finished film, then widen it. No feature without a video that needs it now.
 - One language: TypeScript. A second one needs a measurement ([decisions](docs/decisions.md)).
-- A frame follows from the scene file and its second alone. The same input gives the same map and the same film on the same setup.
+- A frame follows from the scene file and its second alone; only a fight may be worked out from its first second, in fixed steps ([decisions](docs/decisions.md), 27 Dec). The same input gives the same map and the same film on the same setup.
 - Every beat names something visible that happens. A camera move alone does not count.
 - Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
 - Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off; frames leave the browser as Blobs.
@@ -73,8 +73,8 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 
 Details in [lanes](docs/lanes.md).
 
-- **One lane per thread** (Library, Research, Script, Map, Scene, Studio app, Export, Harness). Stay inside your lane's folders; ask another lane through an issue.
-- **Work starts from a GitHub issue** (story, bug, contradiction, chore) that is labelled `ready`, or on the owner's word in the thread; the thread then sets the label. A story without a current film gets its film's milestone and no `ready`. Milestones are videos; each lane has its own stories in them; which lanes are active is in [plan](docs/plan.md).
+- **Lanes are labels** (Library, Research, Script, Map, Scene, Studio app, Export, Harness): they show which area an issue or a pull request touches and who is asked about it. None is switched on or off. A thread may touch several; it says so on its issue, and keeps out of files another open pull request changes.
+- **Work starts on the owner's word.** When he says "do it" in a chat, find the issue (story, bug, contradiction, chore) or create it, and begin. Never start a story nobody asked for. **Every pull request links its issue.** Milestones are videos.
 - **Branch, commit and open a pull request** with the template filled in. Never push to `main`, never merge (the shell guard refuses both). CI sizes every pull request: a `small` one merges itself when the check passes; a big one is labelled `owner-review` and waits for the owner ([lanes](docs/lanes.md#workflow)).
 - **The repo is the source of truth.** An issue that decides or teaches something closes only through a pull request that writes the outcome into a file: decisions into [decisions](docs/decisions.md), status into [plan](docs/plan.md), open design questions into `docs/design/`.
 - **Open ideas are `discussion` issues**, mirrored in a `docs/design/` page marked open. Add findings there; never decide one, build on it or treat it as a rule ([lanes](docs/lanes.md#workflow)).
@@ -82,7 +82,7 @@ Details in [lanes](docs/lanes.md).
 
 ## Done
 
-A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop at each gate in your lane; other lanes go on. At the end of every session, write the **Handover** section of your pull request; who rewrites [docs/handover.md](docs/handover.md): [lanes](docs/lanes.md#shared-files). Say plainly what is unverified, what failed and what was skipped.
+A change is done when `npm run check` and `npm test` pass. A step is done when its criteria in [docs/plan.md](docs/plan.md) are met **and the owner approves**. Stop at each gate; other work goes on. At the end of every session, write the **Handover** section of your pull request; who rewrites [docs/handover.md](docs/handover.md): [lanes](docs/lanes.md#shared-files). Say plainly what is unverified, what failed and what was skipped.
 
 ## Read before
 
@@ -90,6 +90,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 |---|---|
 | Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
 | Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
+| Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (open, not decided) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md); [fact-sources-and-enrichment](docs/design/fact-sources-and-enrichment.md) (open, not decided) |
 | Scripts | [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, largely built; the current steps are in [workflow](docs/workflow.md)) |

@@ -30,6 +30,8 @@ interface Stand {
 }
 /** A block: its middle, its length along the heading, width and height in metres, and the part of the mark on its top. */
 export interface Block extends Stand {
+  /** Whose block it is: the group and the mark in it, as "GROUP/INDEX". */
+  of: string;
   L: number;
   W: number;
   H: number;
@@ -100,9 +102,22 @@ export function sizeAt(mpu: number): number {
   return 1 + (CLOSE.far - 1) * smooth(k);
 }
 
-/** The way each mark has come, one point every STEP seconds; null where it was not in the picture. */
-type Tracks = Map<string, (Pair | null)[]>;
+/** One mark through the scene, one entry every STEP seconds; null where it was not in the picture. */
+interface Track {
+  p: (Pair | null)[];
+  /** What turns it: the scene's facing, the foe it fights, the scene camera's metres per unit. */
+  was: ({ facing: number; foe?: Pair; engage: number; mpu: number } | null)[];
+  /** Where it was put somewhere else at once (a cut in the scene file), and when. */
+  cuts: { t: number; from: Pair; to: Pair }[];
+  /** The headings worked out so far, one a step (`headingOf`). */
+  heads: Map<number, number>;
+}
+type Tracks = Map<string, Track>;
 const STEP = 0.25;
+/** Seconds a unit takes to wheel: it begins this long before its way, the bank or its foe asks for it and ends as long after. */
+export const WHEEL = 2;
+/** A column forms by how far the army came within `moved` seconds, evened out over the last `over` seconds. */
+const FORM = { moved: 6, over: 6 };
 const kept = new WeakMap<Scene, Tracks>();
 const keyOf = (n: { group: string; index: number }) => `${n.group}/${n.index}`;
 export function tracks(scene: Scene): Tracks {
@@ -111,34 +126,79 @@ export function tracks(scene: Scene): Tracks {
   all = new Map();
   const n = Math.ceil(scene.seconds / STEP) + 1;
   for (let i = 0; i < n; i++)
-    for (const m of momentOf(scene, Math.min(scene.seconds, i * STEP)).marks) {
-      if (m.alpha <= 0.02) continue;
-      let L = all.get(keyOf(m));
-      if (!L) all.set(keyOf(m), (L = new Array<Pair | null>(n).fill(null)));
-      L[i] = [m.x, m.y];
+  {
+    const m = momentOf(scene, Math.min(scene.seconds, i * STEP));
+    for (const q of m.marks) {
+      if (q.alpha <= 0.02) continue;
+      let L = all.get(keyOf(q));
+      if (!L) all.set(keyOf(q), (L = { p: new Array<Pair | null>(n).fill(null), was: new Array<Track["was"][number]>(n).fill(null), cuts: [], heads: new Map() }));
+      L.p[i] = [q.x, q.y];
+      L.was[i] = { facing: q.facing, ...(q.foe ? { foe: q.foe } : {}), engage: q.engage ?? 0, mpu: m.view.mpu };
     }
+  }
+  for (const [key, L] of all) L.cuts = cutsOf(scene, key, L.p);
   kept.set(scene, all);
   return all;
 }
-/** Where a mark was at a second; where it stands now, when it was not in the picture then. */
-function was(track: (Pair | null)[] | undefined, t: number, now: Pair): Pair {
-  const u = Math.max(0, t) / STEP;
-  const i = Math.floor(u);
-  const [a, b] = [track?.[i], track?.[i + 1]];
-  if (!a) return now;
-  if (!b) return a;
-  return [a[0] + (b[0] - a[0]) * (u - i), a[1] + (b[1] - a[1]) * (u - i)];
+/** The cuts in a mark's way: a step far longer than the ones beside it, of which half falls into a moment, however short. */
+function cutsOf(scene: Scene, key: string, p: (Pair | null)[]): Track["cuts"] {
+  const step = (i: number) => (p[i] && p[i + 1] ? Math.hypot(p[i + 1]![0] - p[i]![0], p[i + 1]![1] - p[i]![1]) : 0);
+  const at = (t: number): Pair | null => {
+    const m = momentOf(scene, t).marks.find((q) => keyOf(q) === key);
+    return m ? [m.x, m.y] : null;
+  };
+  const out: Track["cuts"] = [];
+  for (let i = 0; i + 1 < p.length; i++) {
+    const d = step(i);
+    if (d < 1 || d < 3 * Math.max(step(i - 1), step(i + 1))) continue;
+    let [a, b, from, to] = [i * STEP, Math.min(scene.seconds, (i + 1) * STEP), p[i]!, p[i + 1]!];
+    for (let k = 0; k < 14; k++) {
+      const c = (a + b) / 2;
+      const mid = at(c);
+      if (!mid) break;
+      if (Math.hypot(mid[0] - from[0], mid[1] - from[1]) > Math.hypot(to[0] - mid[0], to[1] - mid[1])) [b, to] = [c, mid];
+      else [a, from] = [c, mid];
+    }
+    if (Math.hypot(to[0] - from[0], to[1] - from[1]) > d / 2) out.push({ t: b, from, to });
+  }
+  return out;
 }
-/** The way behind a mark, from where it stands back to `length` metres, at most a minute long. */
-function behind(track: (Pair | null)[] | undefined, t: number, now: Pair, length: number): Pair[] {
+/** Where a mark was at `t`, seen from `now` (its place at `until`): never before it came into the picture or was last put somewhere else. */
+function was(track: Track | undefined, t: number, now: Pair, until: number): Pair {
+  if (!track) return now;
+  const last = track.cuts.findLast((c) => c.t <= until);
+  if (last && t <= last.t) return last.to;
+  let i = Math.floor(Math.max(0, t) / STEP);
+  let u = Math.max(0, t) / STEP - i;
+  // It was not there yet, or had gone in between: its first place since it came.
+  let since = Math.min(track.p.length - 1, Math.floor(until / STEP));
+  if (!track.p[since]) return now;
+  while (since > i && track.p[since - 1]) since--;
+  if (since > i || !track.p[i]) [i, u] = [since, 0];
+  let [a, b] = [track.p[i]!, track.p[i + 1] ?? track.p[i]!];
+  const cut = track.cuts.find((c) => c.t > i * STEP && c.t <= (i + 1) * STEP);
+  if (cut) {
+    const s = cut.t / STEP - i;
+    if (u < s) [b, u] = [cut.from, u / s];
+    else [a, u] = [cut.to, s < 1 ? (u - s) / (1 - s) : 1];
+  }
+  return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u];
+}
+/** The way behind a mark, from where it stands back to `length` metres, at most a minute long; it ends at a cut, or at a halt of `halt` seconds. */
+function behind(track: Track | undefined, t: number, now: Pair, length: number, halt = Infinity): Pair[] {
   const out: Pair[] = [now];
-  let left = length;
-  for (let i = Math.ceil(t / STEP) - 1; track && i >= 0 && left > 0 && t - i * STEP < 60; i--) {
-    const p = track[i];
+  let [left, still] = [length, 0];
+  const cut = track?.cuts.findLast((c) => c.t <= t)?.t ?? -1;
+  for (let i = Math.ceil(t / STEP) - 1; track && i >= 0 && i * STEP >= cut && left > 0 && t - i * STEP < 60; i--) {
+    const p = track.p[i];
     if (!p) break;
     const q = out[out.length - 1]!;
     const d = Math.hypot(p[0] - q[0], p[1] - q[1]);
-    if (d < 0.5) continue;
+    if (d < 0.5) {
+      if ((still += STEP) >= halt) break;
+      continue;
+    }
+    still = 0;
     out.push(p);
     left -= d;
   }
@@ -158,15 +218,118 @@ function along(way: Pair[], s: number, heading: number): { x: number; y: number;
   return { x: x - Math.cos(h) * s, y: y + Math.sin(h) * s, h };
 }
 
+const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
 /** A heading part of the way to another, the short way round. */
-const turned = (a: number, b: number, u: number) => a + Math.atan2(Math.sin(b - a), Math.cos(b - a)) * clamp(u);
+const turned = (a: number, b: number, u: number) => a + wrap(b - a) * clamp(u);
+
+/**
+ * Where a unit wants to look at one step of its track, clockwise from east: to the water when that is near, along its
+ * way when it marches, to its foe in a fight.
+ */
+function wants(L: Track, i: number, on: Footing): number {
+  const known = L.heads.get(i);
+  if (known !== undefined) return known;
+  const [p, w] = [L.p[i]!, L.was[i]!];
+  const h = ((w.facing - 90) * Math.PI) / 180;
+  const way = behind(L, i * STEP, p, 40 * w.mpu);
+  const from = along(way, 12 * w.mpu, h);
+  const come = way.slice(1).reduce((d, q, k) => d + Math.hypot(q[0] - way[k]![0], q[1] - way[k]![1]), 0);
+  const e = 200;
+  let hd = !on.map && on.shore(p[0], p[1]) < 1500 ? Math.atan2(on.shore(p[0], p[1] + e) - on.shore(p[0], p[1] - e), on.shore(p[0] - e, p[1]) - on.shore(p[0] + e, p[1])) : h;
+  hd = turned(hd, Math.atan2(-(p[1] - from.y), p[0] - from.x), smooth(come / (30 * w.mpu)));
+  if (w.foe && w.engage) hd = turned(hd, Math.atan2(-(w.foe[1] - p[1]), w.foe[0] - p[0]), w.engage);
+  L.heads.set(i, hd);
+  return hd;
+}
+/** The heading of a unit: what it wants over the seconds round `t`, so that it wheels and never spins; only a cut turns it at once. */
+function headingOf(L: Track | undefined, t: number, on: Footing, h: number): number {
+  if (!L) return h;
+  const cut = [L.cuts.findLast((c) => c.t <= t)?.t ?? -Infinity, L.cuts.find((c) => c.t > t)?.t ?? Infinity] as const;
+  const ok = (i: number) => i >= 0 && !!L.p[i] && i * STEP >= cut[0] && i * STEP < cut[1];
+  const here = [Math.floor(t / STEP), Math.ceil(t / STEP)].find(ok);
+  if (here === undefined) return h;
+  const base = wants(L, here, on);
+  let [sum, all] = [0, 0];
+  for (const d of [-1, 1])
+    for (let i = d < 0 ? here : here + 1, a = 0, last = base; ok(i) && Math.abs(i * STEP - t) < WHEEL; i += d) {
+      const b = wants(L, i, on);
+      a += wrap(b - last);
+      last = b;
+      const w = 1 + Math.cos((Math.PI * (i * STEP - t)) / WHEEL);
+      sum += w * a;
+      all += w;
+    }
+  return all > 0 ? base + sum / all : base;
+}
+
+/**
+ * The place of every block of a unit in the column, as [row, file]: rank after rank from the front, and within a rank
+ * the left ones to the left, the inner ones first, so that no block has to pass another when the column forms.
+ */
+const orders = new Map<string, Pair[]>();
+export function columnOrder(ranks: number, wide: number, files: number): Pair[] {
+  const key = `${ranks} ${wide} ${files}`;
+  const known = orders.get(key);
+  if (known) return known;
+  const out: Pair[] = [];
+  for (let r = 0; r < ranks; r++) {
+    const slots = Array.from({ length: wide }, (_, i): Pair => [Math.floor((r * wide + i) / files), (r * wide + i) % files]);
+    out.push(...slots.sort((p, q) => p[1] - q[1] || (p[1] < (files - 1) / 2 ? q[0] - p[0] : p[0] - q[0])));
+  }
+  orders.set(key, out);
+  return out;
+}
+
+/** Blocks making room: how often, the share of what is missing each time, the room they want in block sizes, how gently two that meet head on pass. */
+const ROOM = { rounds: 10, share: 0.4, apart: 1.04, soft: 0.35 };
+interface Man {
+  b: Block;
+  /** 0 a unit standing in its square; 1 halfway between square and column, or broken up in a fight: then its own blocks make room too. */
+  forming: number;
+}
+/**
+ * Blocks make room for each other where units meet or a column forms: each pair that would stand in one another is moved
+ * apart, a little in every round. Two that pass exactly through one another swap sides quickly instead of jumping.
+ */
+function makeRoom(men: Man[]): void {
+  const size = (b: Block) => (b.L + b.W) / 4;
+  const near: [Man, Man, number][] = [];
+  const far = Math.max(0, ...men.map((q) => size(q.b))) * 4;
+  const order = [...men].sort((p, q) => p.b.x - q.b.x);
+  order.forEach((p, i) => {
+    for (let j = i + 1; j < order.length && order[j]!.b.x - p.b.x < far; j++) {
+      const q = order[j]!;
+      if (Math.abs(q.b.y - p.b.y) >= far) continue;
+      const D = (size(p.b) + size(q.b)) * ROOM.apart;
+      // Two of one unit only want the distance they have in its square; while a column forms, room for each.
+      const own = Math.min(D, Math.hypot(q.b.x - p.b.x, q.b.y - p.b.y));
+      near.push([p, q, p.b.of === q.b.of ? own + (D - own) * p.forming : D]);
+    }
+  });
+  if (!near.length) return;
+  const move = new Map<Man, [number, number, number]>(men.map((q) => [q, [0, 0, 1]]));
+  for (let k = 0; k < ROOM.rounds; k++) {
+    for (const [p, q, D] of near) {
+      const [dx, dy] = [q.b.x - p.b.x, q.b.y - p.b.y];
+      const d = Math.hypot(dx, dy);
+      if (d >= D) continue;
+      const by = ((D - d) * ROOM.share) / (d + ROOM.soft * D);
+      const [mp, mq] = [move.get(p)!, move.get(q)!];
+      (mp[0] -= dx * by), (mp[1] -= dy * by), (mq[0] += dx * by), (mq[1] += dy * by);
+      // Pushed from several sides it goes the middle way, not the sum of all.
+      const n = 2 * (1 - d / D);
+      (mp[2] += n), (mq[2] += n);
+    }
+    for (const [q, m] of move) (q.b.x += m[0] / m[2]), (q.b.y += m[1] / m[2]), (m[0] = 0), (m[1] = 0), (m[2] = 1);
+  }
+}
 
 /** Places every tree keeps clear of: each spot a mark passes, one for every 60 m. */
 export function clearings(scene: Scene): Pair[] {
   const seen = new Set<string>();
   const out: Pair[] = [];
   for (const L of tracks(scene).values())
-    for (const p of L) {
+    for (const p of L.p) {
       if (!p) continue;
       const k = `${Math.round(p[0] / 60)},${Math.round(p[1] / 60)}`;
       if (!seen.has(k)) seen.add(k), out.push(p);
@@ -199,6 +362,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   // How many metres one of a piece's own units is, here.
   const u0 = mpu * sizeAt(mpu);
   const blocks: Block[] = [];
+  const men: (Man & { stand: () => void })[] = [];
   const props: Prop[] = [];
   const portraits: Portrait[] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [], fires: [] };
@@ -210,7 +374,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     const l = Math.hypot(a, 2 * d, b);
     return [a / l, (2 * d) / l, b / l];
   };
-  const block = (s: Stand, size: readonly number[], side: string, mark: MarkSign, part: Block["part"] = [0, 0, 1, 1]) => blocks.push({ ...s, L: size[0]!, W: size[1]!, H: size[2]!, side: sideOf(side), mark, part });
+  let of = "";
+  const block = (s: Stand, size: readonly number[], side: string, mark: MarkSign, part: Block["part"] = [0, 0, 1, 1]) => blocks.push({ ...s, of, L: size[0]!, W: size[1]!, H: size[2]!, side: sideOf(side), mark, part });
 
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
@@ -227,16 +392,21 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     const crack = n.crack ?? 0;
     if (n.foe && n.engage) {
       const D = Math.hypot(n.foe[0] - n.x, n.foe[1] - n.y) || 1;
-      const [dx, dy] = [(n.foe[0] - n.x) / D, (n.foe[1] - n.y) / D];
       const deep = p.ranks * p.gap[0]! * k0;
-      const push = (Math.sin(t * 2.1 + n.index * 0.9) * 0.07 - crack * 0.5) * deep * n.engage + (D < 3 * deep ? Math.max(0, (D - deep * 0.95) / 2) : 0.3 * deep) * n.engage;
+      // Between two foes, while it turns from one to the other, it stands upright instead of being thrown across.
+      const k = smooth(D / (0.8 * deep)) / D;
+      const [dx, dy] = [(n.foe[0] - n.x) * k, (n.foe[1] - n.y) * k];
+      // It closes up to a foe within reach, and only leans towards one farther off.
+      const close = Math.max(0, (Math.min(D, 3 * deep) - deep) / 2);
+      const push = ((Math.sin(t * 2.1 + n.index * 0.9) * 0.07 - crack * 0.5) * deep + close + (0.3 * deep - close) * smooth((D - 3 * deep) / (2 * deep))) * n.engage;
       const slide = Math.sin(t * 1.25) * 0.12 * deep * n.engage;
       [ox, oy] = [dx * push - dy * slide, dy * push + dx * slide];
     }
     const mid = on.height(n.x, n.y);
+    const order = columnOrder(p.ranks, p.files, files);
     for (let r = 0; r < p.ranks; r++) {
       // Ranks follow the front rank a moment later, so a unit flows instead of sliding like a stamp.
-      const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y]);
+      const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y], t);
       for (let f = 0; f < p.files; f++) {
         const k = r * p.files + f;
         const loose = (p.loose ?? 1.8) * (1 + 6 * crack);
@@ -250,8 +420,13 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         }
         let [x, y, hd] = [at[0] + (dx * Math.cos(h) + dy * Math.sin(h)) * k0 + ox, at[1] + (-dx * Math.sin(h) + dy * Math.cos(h)) * k0 + oy, h];
         if (column > 0) {
-          const c = along(way, Math.floor(k / files) * p.gap[0]! * k0, h);
-          const side = ((k % files) - (files - 1) / 2) * p.gap[1]! * k0;
+          const [row, file] = order[k]!;
+          const back = row * p.gap[0]! * k0;
+          const c = along(way, back, h);
+          // Round a bend a block turns over its own length and a half, not at the corner.
+          const [front, rear] = [along(way, Math.max(0, back - 1.2 * size[0]!), h), along(way, back + 1.2 * size[0]!, h)];
+          if (Math.hypot(front.x - rear.x, front.y - rear.y) > 1) c.h = Math.atan2(-(front.y - rear.y), front.x - rear.x);
+          const side = ((files - 1) / 2 - file) * p.gap[1]! * k0;
           const [cx, cy] = [c.x + side * Math.sin(c.h), c.y + side * Math.cos(c.h)];
           x += (cx - x) * column;
           y += (cy - y) * column;
@@ -262,9 +437,15 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
         const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
-        const own = on.height(x, y);
-        const under = on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own;
-        block({ x, y, z: under + tall / 2 + hop, h: hd, pitch: 0.09 * Math.cos(w) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, size[0]!)) }) }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        const b = blocks[blocks.length - 1]!;
+        // Its height follows once every block has found its place.
+        const stand = () => {
+          const own = on.height(b.x, b.y);
+          b.z = (on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own) + tall / 2 + hop;
+          if (!on.map) b.up = slope(b.x, b.y, Math.max(12, size[0]!));
+        };
+        men.push({ b, forming: Math.max(4 * column * (1 - column), Math.min(1, 2 * crack)), stand });
       }
     }
   };
@@ -272,10 +453,11 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   for (const n of m.marks) {
     if (n.alpha <= 0.02) continue;
     const a = n.alpha;
+    of = keyOf(n);
     const track = all.get(keyOf(n));
     const h = ((n.facing - 90) * Math.PI) / 180;
     const id = n.index + n.group.length * 7;
-    const old = was(track, t - 0.25, [n.x, n.y]);
+    const old = was(track, t - 0.25, [n.x, n.y], t);
     const speed = Math.hypot(n.x - old[0], n.y - old[1]) / 0.25;
     const z = on.height(n.x, n.y);
     const bob = Math.sin(t * 2.1 + id * 1.7);
@@ -340,7 +522,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const step = t * 7.5 + H(i, id) * 6;
         // On the campaign map the ring covers mountains and stays level, like a unit.
         const own = on.height(x, y);
-        blocks.push({ x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
+        blocks.push({ of, x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
       }
     } else if (n.element === "fire") flat.fires.push({ x: n.x, y: n.y, z, id, alpha: a });
     else if (n.element === "camp") {
@@ -350,23 +532,22 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const b = 0.17 * s;
       block({ x: n.x, y: n.y, z: z + b * 0.45, h: 0, up: slope(n.x, n.y, s / 2) }, [b, b, b * 0.9], n.side, "x");
     } else {
-      // A counter turns to the water when that is near, along its way when it marches, to its foe in a fight; each takes
-      // over little by little, so a unit wheels and never jumps.
       const p = PIECES[pieceOf(n.element, n.side)]!;
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
-      const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu));
-      const from = along(way, 12 * mpu, h);
-      const come = way.slice(1).reduce((d, q, i) => d + Math.hypot(q[0] - way[i]![0], q[1] - way[i]![1]), 0);
-      const e = 200;
-      let hd = !on.map && on.shore(n.x, n.y) < 1500 ? Math.atan2(on.shore(n.x, n.y + e) - on.shore(n.x, n.y - e), on.shore(n.x - e, n.y) - on.shore(n.x + e, n.y)) : h;
-      hd = turned(hd, Math.atan2(-(n.y - from.y), n.x - from.x), smooth(come / (30 * mpu)));
-      if (n.foe && n.engage) hd = turned(hd, Math.atan2(-(n.foe[1] - n.y), n.foe[0] - n.x), n.engage);
-      // The army on the march is a column; it closes up again within a few seconds of its halt.
-      const late = was(track, t - 8, [n.x, n.y]);
-      const column = n.element === "counter.column" ? smooth(Math.hypot(n.x - late[0], n.y - late[1]) / (90 * mpu)) : 0;
+      const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
+      const hd = headingOf(track, t, on, h);
+      // The army on the march is a column; it draws out and closes up again over some seconds, never at once.
+      let column = 0;
+      if (n.element === "counter.column")
+        for (let k = 0; k < FORM.over; k++) {
+          const [a, b] = [was(track, t - k, [n.x, n.y], t), was(track, t - k - FORM.moved, [n.x, n.y], t)];
+          column += smooth(Math.hypot(a[0] - b[0], a[1] - b[1]) / (90 * mpu)) / FORM.over;
+        }
       unit(n, id, hd, speed, column, way);
     }
   }
+  makeRoom(men);
+  for (const q of men) q.stand();
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];

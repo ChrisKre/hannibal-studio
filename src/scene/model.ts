@@ -744,7 +744,11 @@ export function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; 
     if (k.across !== undefined) st.across = lerp(st.across, k.across, u);
     if (k.shift) st.shift = [lerp(st.shift[0], k.shift[0], u), lerp(st.shift[1], k.shift[1], u)];
     if (k.alpha !== undefined) st.alpha = lerp(st.alpha, k.alpha, u);
-    if (k.facing !== undefined) st.facing = lerp(st.facing, k.facing, u);
+    if (k.facing !== undefined) {
+      // The short way round.
+      const d = k.facing - st.facing;
+      st.facing += (d - 360 * Math.ceil(d / 360 - 0.5)) * u;
+    }
   });
   if (st.pts) return st.pts.map(([x, y]) => ({ x: x + st.shift[0], y: y + st.shift[1], alpha: st.alpha, facing: st.facing }));
   // Before its first place is set a group without a route stands nowhere.
@@ -768,6 +772,8 @@ export function deathsOf(s: Scene, x: Fight): Map<number, number> {
 
 /** Fights change the marks in place: foes close and rub, the loser's marks crack, die and fade, and stay gone. */
 function fightMarks(s: Scene, t: number, marks: Mark[]): void {
+  // What pulls each mark, over all its fights: how strongly, and whereto.
+  const pulls = new Map<Mark, { free: number; w: number; x: number; y: number }>();
   for (const x of s.file.fights) {
     const [a, b] = [timeOf(x.from, s.beats), timeOf(x.to, s.beats)];
     if (t < a) continue;
@@ -781,27 +787,32 @@ function fightMarks(s: Scene, t: number, marks: Mark[]): void {
     }
     const side = (id: string) => marks.filter((m) => m.group === id).sort((p, q) => p.index - q.index);
     const [ma, mb] = [side(x.a), side(x.b)];
-    const living = (m: Mark) => !(m.group === x.loser && deaths.has(m.index) && t >= deaths.get(m.index)!);
+    const life = (m: Mark) => (m.group === x.loser && deaths.has(m.index) ? 1 - ease((t - deaths.get(m.index)!) / FIGHT.fade) : 1);
     const pair = (mine: Mark[], theirs: Mark[]) =>
       mine.forEach((m) => {
-        // Each mark fights the nearest living foe.
-        const foe = theirs.filter(living).sort((p, q) => Math.hypot(p.x - m.x, p.y - m.y) - Math.hypot(q.x - m.x, q.y - m.y))[0];
-        const out = Math.min(1, (b - t) / FIGHT.close);
-        if (foe) [m.foe, m.engage] = [[foe.x, foe.y], ease(Math.min((t - a) / FIGHT.close, out))];
+        // Each mark fights the nearest living foe. When that one dies it turns to the next as the dead one fades, not at once.
+        const near = theirs.map((q) => ({ q, w: life(q) / (1 + Math.hypot(q.x - m.x, q.y - m.y)) ** 8 }));
+        const all = near.reduce((n, v) => n + v.w, 0);
+        const e = ease(Math.min((t - a) / FIGHT.close, (b - t) / FIGHT.close, 1)) * Math.max(0, ...theirs.map(life)) * life(m);
+        if (all > 0 && e > 0) {
+          const p = pulls.get(m) ?? { free: 1, w: 0, x: 0, y: 0 };
+          for (const { q, w } of near) (p.x += (e * w * q.x) / all), (p.y += (e * w * q.y) / all);
+          p.w += e;
+          p.free *= 1 - e;
+          pulls.set(m, p);
+        }
         if (m.group !== x.loser) return;
         const death = deaths.get(m.index);
         // Cracks spread through the fight; a mark that lives keeps them at half.
         // A mark cracked in an earlier fight starts from there.
         const was = m.crack ?? 0;
         m.crack = death === undefined ? Math.max(was, 0.5 * ease((t - a) / (b - a))) : Math.max(was, Math.min(1, (t - a) / (death - a)));
-        if (death !== undefined && t >= death) {
-          m.alpha *= 1 - ease((t - death) / FIGHT.fade);
-          m.engage = 0;
-        }
+        if (death !== undefined) m.alpha *= life(m);
       });
     pair(ma, mb);
     pair(mb, ma);
   }
+  for (const [m, p] of pulls) [m.foe, m.engage] = [[p.x / p.w, p.y / p.w], 1 - p.free];
 }
 
 /** The arrows of every volley in the air or stuck in the ground at `t`. */

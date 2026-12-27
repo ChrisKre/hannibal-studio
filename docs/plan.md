@@ -2,9 +2,9 @@
 
 The only page that says what is built, what comes next and what is undecided. [vision.md](vision.md) says what the project is for, and [decisions.md](decisions.md) what was settled and why. The old plan is in [history/plan.md](history/plan.md): it describes what was built once, not what exists.
 
-**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec); the new script of the Rhône half, `rhone-uebergang-b`, is fact-checked and "ok, not perfect yet" (owner, 22 Dec); it is refined now, and its scenes wait until they can be drawn in the block style (owner, 26 Dec, [#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). Step 1 was closed on 26 Dec by the owner; its silent test (1.8, [#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) moved to the Rhône half. The look changed on 26 Dec to the [block style](design/square-formations.md): decided, **not built**, so stills and films still come out in the painted look. A trial of its renderer waits for numbers from the owner's PC ([trial](design/block-renderer-trial.md)).
+**Current step:** 2, the whole Alps video, on its pilot: the Rhône half of episode 4. The story of the whole episode is approved (beat sheet version 2, 26 Dec). The new script of the Rhône half, `rhone-uebergang-b`, is fact-checked and in its third version. The [block style](style.md) is decided and **built for the four Rhône scenes**: editor, stills and films draw it ([block-drawing](block-drawing.md)); its finish, "ink plus depth", waits for the owner's review (pull request 496). The scenes still play the old script; they are redone from the refined one ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)). First come tempo, glitches and basic fights ([#503](https://github.com/ChrisKre/hannibal-studio/issues/503)): no further animation is built before the owner has answered the tempo clip.
 
-Milestones are videos; each lane works its own track of stories inside them on GitHub ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes run in parallel, without a limit since 15 Dec. **Active** (owner, 26 Dec): **Script and Research** for episode 4; **Map, Scene and Studio app** for the block style's renderer and units; **Export** once a film can be drawn. Harness works on his word in a thread; Library rests ([lanes](lanes.md), [decisions](decisions.md)). A lane stops at each **gate** until the owner approves; other lanes go on.
+Milestones are videos; each holds the stories its film needs ([milestones](https://github.com/ChrisKre/hannibal-studio/milestones)). Lanes are labels and none is switched on or off ([lanes](lanes.md), owner, 27 Dec). Work stops at each **gate** until the owner approves; other work goes on.
 
 | Gate | State | Holds up |
 |---|---|---|
@@ -15,22 +15,22 @@ Milestones are videos; each lane works its own track of stories inside them on G
 
 Since 17 Dec an episode also has the owner's **four yeses** (Story, Storyboard, Film, Release): [workflow](workflow.md).
 
-A lane does not wait for a gate before its own work: it builds against the formats with invented test content ([evidence](evidence.md#test-content)). Only the hand-over waits.
+Nobody waits for a gate before their own work: they build against the formats with invented test content ([evidence](evidence.md#test-content)). Only the hand-over waits.
 
 ## Built
 
-As of 26 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
+As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
 
-- **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; 295 tests.
+- **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; more than 300 tests.
 - **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
-- **Facts:** 460 facts, 459 verified and 1 partly supported (`ebro-mouth-sea-battle`), **none signed by the owner**; 144 events, all with place and time verified; 89 people, peoples and places. A query index (`find`, `timeline`, `uses`), the reading queue and log.
+- **Facts:** 492 facts, 489 verified, 1 partly supported (`ebro-mouth-sea-battle`), 2 waiting for the verifier; **none signed by the owner**; 144 events; 125 people, peoples and places. A query index (`find`, `timeline`, `uses`), the reading queue and log.
 - **Series:** 30 episodes, 29 at `outline` and episode 4 at `draft`; a series plan for episodes 1 to 7; nightly proposals; one approved beat sheet (episode 4, both halves).
-- **Scripts:** the half minute `alpen-30s-a` (approved, kept with its review; its scene in the old look and the unused drafts B and C were removed on 26 Dec), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite `rhone-uebergang-b` (128 supported, 2 partly).
-- **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`), rivers with real banks close up, hatched land, realms of 218 BC in the Gilded look. The code draws the painted look; fresco stays for comparison.
-- **Scenes:** four scene files for the Rhône half, all drafts in the old look, to be converted to the block style; intentions compiled to motion, fights, volleys, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved. An element catalogue of 25 elements, **none released by the owner**.
+- **Scripts:** the half minute `alpen-30s-a` (approved, kept with its review; its scene in the old look and the unused drafts B and C were removed on 26 Dec), the Rhône half `rhone-uebergang` (118 sentences supported; the scenes, voice and music hang on it) and its rewrite `rhone-uebergang-b` (132 supported).
+- **Map:** four stages (`alps`, `rhone`, `rhone-crossing`, `campaign`) drawn in the block style on measured heights; on the campaign map the realms of 218 BC with borders of small blocks, eight city models, a spotlight ([what is built, what is not](block-drawing.md)). The painted and the fresco look are deleted.
+- **Scenes:** four scene files for the Rhône half, all drafts, all drawn in blocks: units of foot, horse, legion and Gauls, the marching column, Hannibal's and the elder Scipio's portraits; intentions compiled to motion, fights, light, sound cues; checks for ground, pace and one colour per empire. A storyboard at version 10, not approved, with stills in the old look. An element catalogue of 25 elements, **none released by the owner**.
 - **Studio app:** the read-only preview with the evidence lens; the scene editor (inspector, timeline, dragging, keys, sessions with undo, discard and keep); the agent's tools on the command line and over MCP (`src/studio/mcp.ts`); takes and corrections; the private Episode pages.
 - **Film:** `npm run film` renders a script in 4K with parallel workers; intro, title, chapter cards and end screen. The studio's German voice (Thorsten, a provisional pick), 30 catalogued sounds and tracks, music per part, a measured mix. Titles, thumbnails and a public sources page per episode.
-- **Not built:** the [block style](design/square-formations.md), its renderer, block units, round pieces and portraits; the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
+- **Not built:** of the block style: Numidians, light troops, slingers and baggage as units, round pieces for single persons, walls and siege pieces, a camp close up, glowing fire and smoke, roads, towns, villages and trails on the campaign map ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#417](https://github.com/ChrisKre/hannibal-studio/issues/417), [#418](https://github.com/ChrisKre/hannibal-studio/issues/418), [#223](https://github.com/ChrisKre/hannibal-studio/issues/223), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)); the release command ([#327](https://github.com/ChrisKre/hannibal-studio/issues/327)); a finished film from end to end ([#336](https://github.com/ChrisKre/hannibal-studio/issues/336)), so far one minute of the Rhône half exists in 4K with sound, in the old look; scenes timed by the voice; test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19)); the sample command ([#37](https://github.com/ChrisKre/hannibal-studio/issues/37)); the drama check ([#283](https://github.com/ChrisKre/hannibal-studio/issues/283)).
 - **Routines** ([routines](routines.md)): Showrunner and Dramaturg are on, Saturdays, first runs on 26 Dec. Read, Verify, Propose and Product owner have been off since 20 Dec.
 
 ## Steps
@@ -51,7 +51,7 @@ From the ambush to the top of the pass, using only Polybius 3.50–56 and a map 
 | 1.5 Map ✔ | GLO-30 tiles for the stage, recorded in `data/provenance.json`, turned into relief and painted in the fresco style (`style.ts`). Rivers derived from the measured heights. **Owner sees stills**. Four stills in `renders/map/alps` (overview with notes, stage, ascent, pass); the owner took every recommendation ([decisions](decisions.md)) |
 | 1.6 Scene and preview ✔ | One scene file with times from beats, the route dashed as one theory, the danger mood. A read-only preview page: play button, time slider, beat list. No editing yet. Approved by the owner (gate G4, 6 Dec). The scene was removed on 26 Dec with the old look |
 | 1.7 Film ✔ | Frames from Chrome (GPU off) as Blobs, ffmpeg with fixed threads, 720 units on the short side. Two renders give the same bytes. Built 15 Dec (`npm run film`), measured in the cloud, not on the owner's PC |
-| 1.8 Silent test, moved | Someone watches without sound and says what happened. Done on the Rhône half, once it can be drawn in the block style ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) |
+| 1.8 Silent test, moved | Someone watches without sound and says what happened. Done on the Rhône half, once its scenes play the refined script ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)) |
 
 **Done when:** every sentence is `compared`; the fact checker finds no unsupported sentence and catches three planted errors; two renders are identical. (The fifth criterion, the silent test, moved to step 2.)
 
@@ -77,7 +77,7 @@ Troops as units of blocks ([block style](design/square-formations.md)), scenery,
 
 - **Rust** comes in only on a measurement: routing every march takes over 30 s, building the terrain over 5 min, or the simulation returns.
 - **The editor:** the agent makes the scene, the owner corrects it and may add single things (25 Dec). New editor features come from use in a film in production.
-- **A story without a current film** gets the milestone of its film and no `ready`.
+- **A story without a current film** gets the milestone of its film and waits for the owner's word.
 - **Skills** (`research`, `script`, `scene`, `film-review`) are written only after their work has been done once by hand. The first three after step 1, `film-review` after the first draft film.
 
 ## Left out until a video needs it

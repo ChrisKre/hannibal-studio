@@ -45,7 +45,7 @@ One risk: border blocks could be taken for troops. In the pictures they are much
 ![The column, stations with numbers, arrows, chevrons](campaign-map-blocks/movement.jpg)
 
 1. **The army is the arrow (decided).** The unit stretches into a column that follows the road, Hannibal in front. Behind it a trodden trail stays; ahead a dashed line shows the plan. The column gets shorter as the army shrinks.
-2. **Stations with numbers (decided for a look back).** The unit stands at each station, smaller each time, with the number beside it as text. A block is never a number of men, so only the text counts.
+2. **Stations with numbers (decided for a look back).** The unit stands at each station, smaller each time, with the number beside it as text. Since 27 December the blocks count too: 1 block stands for 1,000 men ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), not built).
 3. **Large arrows** for plans and overviews of several armies.
 4. **Small chevrons** for supplies and messengers; too weak for an army.
 

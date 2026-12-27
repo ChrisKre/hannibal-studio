@@ -11,6 +11,35 @@ Owner, 27 Dec, on the elephant clip and the faces of the two Scipios (thread "Ex
 | **The main storytelling happens on the map; an episode needs few adventure scenes.** This replaces "two to four an episode", which was our proposal. No number is set | His words |
 | **The way the elephant scene is made is good for now** | His words. We read them as covering the faces of both Scipios too, because they were asked about in the same message |
 | **Episode 4 keeps one adventure scene, the council at the Rhône.** The elephants on the rafts and the empty posts at night are told on the map (card, 27 Dec; replaces "All three" of the day before) | A choice inside a person's head is hard to show on a map; rafts and a night climb are movements |
+## 27 December 2026, evening: the tempo of the test clip
+
+Owner, 27 Dec, 16:55, after the tempo test clip of workshop A: "1 to 6 as recommended" ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501), [#503](https://github.com/ChrisKre/hannibal-studio/issues/503)). How it works: [battle-and-units](design/battle-and-units.md).
+
+| Decision | Why |
+|---|---|
+| **The tempo of the test clip is the tempo of the films.** Speed is counted in block lengths, so it looks as heavy at every zoom, and all speeds stand in one small file | He sees early how the film feels, and can change the tempo of every fight in one place |
+| **Only fights that decide something get their full length (30 to 90 seconds); a skirmish gets 15 to 20.** A beat may last longer than its words | Four full fights cost an episode about five minutes with little speech |
+| **A fight may be worked out block by block from its first second**, in fixed steps. The same scene still gives the same film. An exception, for fights only, to "a frame follows from the scene file and its second alone" | Only so can a line close its gaps and give way to a neighbour |
+| **No standards beside the block style** ([#143](https://github.com/ChrisKre/hannibal-studio/issues/143)): a main character is a portrait, any other person a round piece | The two pieces do their work |
+| **Three older questions are closed as answered by the block style:** what the editor is for ([#1](https://github.com/ChrisKre/hannibal-studio/issues/1), settled 25 Dec), close-ups composed by hand ([#167](https://github.com/ChrisKre/hannibal-studio/issues/167)), his own textures on counters and roofs ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)) | |
+| **CI refuses a pull request that names no issue**, except the scheduled routines' ([#499](https://github.com/ChrisKre/hannibal-studio/issues/499)) | So that the list of issues stays true by itself |
+
+## 27 December 2026: slow battles, blocks that count on the campaign map, lanes as labels
+
+Owner, 27 Dec, his task for battles, the campaign map and troops in the terrain ([#503](https://github.com/ChrisKre/hannibal-studio/issues/503), which lists every point of it). His words, translated from his notes.
+
+| Decision | Why |
+|---|---|
+| **Tempo: fights are slow and heavy, not literally real time.** A fight lasts about 30 to 90 seconds. True walking and fighting speed is used only very close up. **A test clip at final-episode tempo comes before any further animation is built** ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Episodes last 20 to 25 minutes. Animations must not be built for a tempo the film will not have |
+| **On the campaign map 1 block stands for 1,000 men.** Hannibal's foot goes from 90 blocks (Ebro) to 50 (over the Pyrenees), 38 (Rhône) and 20 (Italy). This replaces "a block is not a number of men" there ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502)) | The viewer sees the army shrink |
+| **In battle scenes a block has no fixed value.** Only the ratio between the two armies is right, and a fallen block is not a counted loss | A fight has to be readable, and the sources rarely give numbers for its parts |
+| **Blocks may carry weapons and shields, but only when the camera is close.** Farther away they stay plain blocks with their mark. A formation such as a shield wall needs a source for that army | |
+| **A city's normal size shows its historical importance and changes only when a fact supports it.** The story controls everything else: hidden, visible, named, highlighted, enlarged for a moment | |
+| **What the Rhône film needs comes first: tempo, glitches, basic fights.** Shield walls and large battles are designed now and built for Cannae | |
+| **Lanes are labels that show which area is affected. They are no longer switched on or off.** When the owner says "do it" in chat, the agent finds or creates the issue, and every pull request links one ([#499](https://github.com/ChrisKre/hannibal-studio/issues/499)). Replaces the lists of active lanes, and the rule that work waits for the label `ready` | The work has become very dynamic; the rules follow how he really works |
+| **The Episode pages get a separate page for legacy elements** ([#500](https://github.com/ChrisKre/hannibal-studio/issues/500)). An exception to "pages about looks that are out are deleted" (26 Dec). It is a record for the owner: **no agent takes anything on it as a model** | He wants to look back at them, while the Visual elements page shows only what is in use |
+
+How horse, elephants, small armies and disputed numbers are counted, and how 90 blocks stay readable, is settled in [#502](https://github.com/ChrisKre/hannibal-studio/issues/502). Until then no picture claims it.
 
 ## 26 December 2026: thoughts are shown behind the face, then on the map
 
@@ -50,14 +79,14 @@ Owner, 26 Dec, thread "Clean up the studio repo": "Yes, but routines stay off" o
 
 | Decision | Why |
 |---|---|
-| **Work starts from an issue labelled `ready`, or on the owner's word in the thread; the thread then sets the label.** Replaces "only from a story labelled `ready`" (6 Dec). An agent never sets the label on its own judgement | 37 of 103 finished stories never had the label, mostly because he had said go in a thread |
+| (**Replaced on 27 Dec:** his word is enough, no label.) **Work starts from an issue labelled `ready`, or on the owner's word in the thread; the thread then sets the label.** Replaces "only from a story labelled `ready`" (6 Dec). An agent never sets the label on its own judgement | 37 of 103 finished stories never had the label, mostly because he had said go in a thread |
 | **The weekly Product owner run rewrites the plan's "Built" and "Current step" and the handover, in a pull request of its own that waits for the owner.** While that run is off, a pull request that ends a step or that he asks for does it, as before | Tied to the end of a step, both froze for three weeks |
 | **The editor: the agent makes the scene, the owner corrects it and may add single things (25 Dec). New editor features come from use in a film in production.** Replaces "shaped by the corrections to the step 1 preview, not designed ahead" | It was designed as a whole and built before the first finished film |
 | **"No feature without a video that needs it now" stays.** A story without a current film gets the milestone of its film and no `ready`. The first case is test content ([#19](https://github.com/ChrisKre/hannibal-studio/issues/19), with [#20](https://github.com/ChrisKre/hannibal-studio/issues/20) and [#33](https://github.com/ChrisKre/hannibal-studio/issues/33)): `ready` is taken away until a film needs it | The label is what starts work, so it is where the rule can hold |
 | **`review` comes with the owner's yes to the Film**, in that pull request. Until then `npm run status` says "ready for review". Replaces "reached automatically" (7 Dec) | Nothing ever moved it, and a script may still change while its film is made |
 | **Step 1 is closed without its silent test, and milestone 1 with it. The test is run on the Rhône half**, once it can be drawn in the block style ([#17](https://github.com/ChrisKre/hannibal-studio/issues/17)). It stays a condition of step 2 | It is then a test of a film that will be published, in the look it will have |
 | **The repository stays public, and `main` gets GitHub's protection**, which only the owner can switch on ([#378](https://github.com/ChrisKre/hannibal-studio/issues/378)) | Everyone can read the scripts before a film is out; protection is free only while it is public |
-| **Active lanes: Script and Research for episode 4; Map, Scene and Studio app for the block style's renderer and units; Export once a film can be drawn.** Harness works on the owner's word | The film needs the new look, and the words do not wait for it |
+| (**Replaced on 27 Dec:** lanes are labels.) **Active lanes: Script and Research for episode 4; Map, Scene and Studio app for the block style's renderer and units; Export once a film can be drawn.** Harness works on the owner's word | The film needs the new look, and the words do not wait for it |
 | **Read, Verify, Propose and Product owner stay off** until the owner says otherwise. The old branches stay for now too | His choice, against the recommendation to start the Product owner run now |
 | **Kept as they are:** Rust only on a measurement (Workshop 1 found no case for the editor), a film needs released elements and signed facts. **"Same file, same picture" stays until the new renderer is measured** ([#438](https://github.com/ChrisKre/hannibal-studio/issues/438), [#439](https://github.com/ChrisKre/hannibal-studio/issues/439)) | No new reason against them |
 | **Three discussions are closed:** the series as one story ([#226](https://github.com/ChrisKre/hannibal-studio/issues/226), decided 8 Dec, the Showrunner works by it), a graph database ([#104](https://github.com/ChrisKre/hannibal-studio/issues/104), decided 7 Dec: only at tens of thousands of facts), realms over time ([#199](https://github.com/ChrisKre/hannibal-studio/issues/199): how realms look is decided, the map for every year is story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202)) | Nothing in them waited for an answer |
@@ -70,7 +99,7 @@ Owner, 26 Dec, project chat: "I have the feeling we're drifting a lot depending 
 |---|---|
 | **There is one look, the block style, with one campaign map, one close ground, one siege and one set of pieces** ([style guide](style.md#the-block-style)). Which drawing counts where several existed is the agent's reading: always the latest one he accepted | Each thread had drawn its own |
 | **The numbers live in `data/block-style.json`, and every picture is drawn with the kit in `scratch/blocks/`** (how to do it: the agent's choice) | Copied colours and sizes are how the pictures drifted apart |
-| **Pages about looks that are out are deleted, not kept as records.** The painted look's page went with its code on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) | A record beside a rule gets read as a rule; git keeps the history |
+| **Pages about looks that are out are deleted, not kept as records** (one exception since 27 Dec: the legacy elements). The painted look's page went with its code on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)) | A record beside a rule gets read as a rule; git keeps the history |
 
 ## 26 December 2026: the Rhône script is refined now, its scenes wait for the blocks
 
@@ -102,7 +131,7 @@ Owner, 26 Dec, thread "Explore a map with more depth", after three rounds of mov
 | **Kinds of troops differ by size, spacing, mark and movement.** Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | No passage in the library names them |
 | **Saguntum is violet, `#5d3f74`** (owner's pick on a card, 26 Dec, over orange and stone white, on the pictures in [sieges-and-cities](design/sieges-and-cities.md)) | It stays clear on stone walls, in fire and against Carthage's green |
 | **The siege of Saguntum looks as drawn on 26 Dec:** a walled city on its real hill with units on the walls, a wall that breaks open, and six pieces: ram, siege tower, stone thrower, bolt thrower, wooden screen, burning javelin ([sieges-and-cities](design/sieges-and-cities.md)). Facts for walls and engines come before a real scene | "Yes I like the updates for Saguntum" (owner, 26 Dec) |
-| **Unchanged:** one empire, one colour; no count of blocks is a number of men; the view from high above; the adventure moments | |
+| **Unchanged:** one empire, one colour; no count of blocks is a number of men (**replaced for the campaign map on 27 Dec**); the view from high above; the adventure moments | |
 
 ## 26 December 2026: the Rhône half's script now, its scenes in blocks later
 

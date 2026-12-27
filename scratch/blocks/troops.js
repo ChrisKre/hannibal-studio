@@ -31,8 +31,8 @@ const woods = [0, 1, 2, 3].map((k) => inst(E.scene, treeGeo(k), TREES.filter((_,
 
 // ---------- the portrait square and the round pieces
 const P = style.pieces["block.commander"].portrait;
-const hero = await portrait("hannibal", P);
-E.scene.add(hero);
+const heroes = {};
+for (const who of Object.keys(style.portraits.people)) E.scene.add((heroes[who] = await portrait(who, P)));
 const signs = {
   messenger: (x) => { x.moveTo(110, 330); x.quadraticCurveTo(260, 340, 350, 170); x.moveTo(265, 190); x.lineTo(360, 160); x.lineTo(385, 260); },
   scout: (x) => { x.moveTo(100, 256); x.quadraticCurveTo(256, 90, 412, 256); x.quadraticCurveTo(256, 422, 100, 256); x.moveTo(300, 256); x.arc(256, 256, 44, 0, 7); },
@@ -89,6 +89,7 @@ export const unit = (out, o) => {
   }
 };
 const commander = (out, o) => {
+  const hero = heroes[o.who ?? "hannibal"];
   hero.visible = true;
   hero.position.set(o.x, ht(o.x, o.y), -o.y);
   const p = style.pieces["block.commander"];
@@ -101,7 +102,7 @@ const commander = (out, o) => {
   }
 };
 window.troops = (list, v, t = 2, o = {}) => {
-  hero.visible = false;
+  for (const h of Object.values(heroes)) h.visible = false;
   rounds.clear();
   const out = [];
   for (const q of list) q.id === "block.person" ? round(q) : q.id === "block.commander" ? commander(out, q) : unit(out, q);

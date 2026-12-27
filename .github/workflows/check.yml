@@ -3,14 +3,15 @@
 # change the rule that judges it) and labelled "small" or "owner-review".
 # A small pull request merges itself when the check passes, unless it carries "contradiction", "owner-review",
 # "needs-owner" or "hold". Everything else waits for the owner. "owner-review" is never removed by CI: the owner
-# removes it to let a pull request merge itself. See docs/lanes.md.
+# removes it to let a pull request merge itself. A pull request that names no issue is refused (src/check/names-issue.ts,
+# also from the base branch), unless a routine opened it. See docs/lanes.md.
 name: check
 
 on:
   push:
     branches: [main]
   pull_request:
-    types: [opened, synchronize, reopened, labeled, unlabeled]
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
 
 permissions:
   contents: write
@@ -81,8 +82,32 @@ jobs:
             gh api -X DELETE "repos/$REPO/issues/$PR/labels/small" > /dev/null 2>&1 || true
           fi
 
+  issue:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the base branch, not the pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - name: The pull request names its issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # Until the base branch knows the rule, there is nothing to ask.
+          [ -f src/check/names-issue.ts ] || exit 0
+          # Read now, not from the event: the text may have been corrected since.
+          gh api "repos/$REPO/pulls/$PR" > pull.json
+          node src/cli/studio.ts names-issue < pull.json | tee -a "$GITHUB_STEP_SUMMARY"
+
   automerge:
-    needs: [check, size]
+    needs: [check, size, issue]
     if: >-
       github.event_name == 'pull_request' &&
       needs.size.outputs.size == 'small' &&

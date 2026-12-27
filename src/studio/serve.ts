@@ -25,7 +25,6 @@
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
  *   GET  /sound/plan|stem?scene=   the scene's sound: plan, and a stem per track as WAV (#334, src/sound/serve.ts)
  */
-import { spawn } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { createServer, type Server, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
@@ -43,6 +42,7 @@ import { type Entry, NotYours, Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { Refused } from "./ops.ts";
+import { openPage } from "../scene/open.ts";
 
 /** One line of the scene list: what the scene is, and whether it can be shown now (and if not, why). */
 export interface SceneEntry {
@@ -287,11 +287,6 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
   return { server, url: `http://127.0.0.1:${(server.address() as AddressInfo).port}/`, studio };
 }
 
-function open(url: string): void {
-  const [cmd, args] = process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : process.platform === "darwin" ? ["open", [url]] : ["xdg-open", [url]];
-  spawn(cmd, args as string[], { stdio: "ignore", detached: true }).unref();
-}
-
 export async function serveStudio(root: string, args: string[]): Promise<number> {
   try {
     const { light, rest } = lightArg(args);
@@ -304,7 +299,7 @@ export async function serveStudio(root: string, args: string[]): Promise<number>
     const session = sessionState(studio);
     if (session.open) console.log(`A session from ${session.started} is still open (${session.batches} changes to ${session.scenes.join(", ")}): the page offers to resume or discard it.`);
     for (const s of scenes.filter((s) => s.problem)) console.log(`  ${s.id}: ${s.problem}`);
-    if (!rest.includes("--no-open") && process.env.npm_config_open !== "") open(url);
+    if (!rest.includes("--no-open") && process.env.npm_config_open !== "") openPage(url);
     await new Promise(() => {});
     return 0;
   } catch (e) {

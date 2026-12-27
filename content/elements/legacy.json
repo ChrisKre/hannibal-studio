@@ -1,0 +1,29 @@
+{
+ "about": "The elements of the painted look, a record for the owner (docs/decisions.md, 27 Dec 2026). No agent takes anything here as a model: docs/style.md is the look. The drawing code is gone; the pictures live only on the Episode pages, at stills/elements/ID/vVERSION/PICTURE.png.",
+ "until": "2026-12-26",
+ "elements": [
+  {"id": "arrow.move", "version": 1, "what": "An arched arrow that grows from a start to an end: where a body goes", "pictures": ["close", "middle", "far"]},
+  {"id": "boat", "version": 1, "what": "A river boat or a dugout canoe with its crew and oars, seen from above", "pictures": ["close", "middle", "far"]},
+  {"id": "camp", "version": 2, "what": "A square camp: earth bank, palisade, tents in four blocks, a pennant in the side's colour", "pictures": ["close", "middle", "far"]},
+  {"id": "caption", "version": 1, "what": "A short line on a sheet near the lower edge", "pictures": ["close", "middle", "far"]},
+  {"id": "counter.column", "version": 4, "what": "A smaller wood counter with one diagonal, in the marching column's colour: an army on the march", "pictures": ["close", "middle", "far"]},
+  {"id": "counter.foot", "version": 3, "what": "A wood counter with crossed diagonals: a body of foot soldiers", "pictures": ["close", "middle", "far"]},
+  {"id": "counter.horse", "version": 3, "what": "A wood counter with one diagonal: a body of horsemen", "pictures": ["close", "middle", "far"]},
+  {"id": "elephant", "version": 1, "what": "An elephant from above, with a cloth in the side's colour", "pictures": ["close", "middle", "far"]},
+  {"id": "fight", "version": 1, "what": "Two opposed counters close until their faces touch and rub slowly against each other; the loser's counter cracks more and more and fades to nothing the moment it dies", "pictures": ["close", "middle", "far"]},
+  {"id": "fire", "version": 1, "what": "Embers that flicker", "pictures": ["close", "middle", "far"]},
+  {"id": "flash", "version": 2, "what": "A burst of light with short rays, then a ring with a dark edge that widens and fades: a strike", "pictures": ["close", "middle", "far"]},
+  {"id": "horse", "version": 1, "what": "A horse's head above the water with ripples: horses swimming", "pictures": ["close", "middle", "far"]},
+  {"id": "label", "version": 1, "what": "A name in capitals on the map, cream with a soft shadow", "pictures": ["close", "middle", "far"]},
+  {"id": "light", "version": 1, "what": "A rung of the light ladder: day, evening, golden", "pictures": ["close", "middle", "far"]},
+  {"id": "night", "version": 1, "what": "The night grade over the evening rung", "pictures": ["close"]},
+  {"id": "raft", "version": 1, "what": "A small raft or craft crossing with a detachment", "pictures": ["close", "middle", "far"]},
+  {"id": "realm.ally", "version": 2, "what": "An ally's ground hatched in a lighter shade of its patron's colour, with a thin pale edge and no plate", "pictures": ["close"]},
+  {"id": "realm.name", "version": 2, "what": "A realm's name in gold capitals, set into its plate", "pictures": ["close", "middle"]},
+  {"id": "realm.plate", "version": 2, "what": "A realm's ruled ground as a raised plate in its colour, a darker band inside the edge, a gold edge: solid where a fact fixes it, dashed for a reading, dotted where disputed", "pictures": ["close", "middle", "far"]},
+  {"id": "realm.spotlight", "version": 2, "what": "The world greys and darkens; the named realms' plates lift towards the light, their shadows falling further", "pictures": ["close", "middle", "far"]},
+  {"id": "ship", "version": 1, "what": "A sea-going ship under a square sail with a stripe in the side's colour", "pictures": ["close", "middle", "far"]},
+  {"id": "smoke", "version": 1, "what": "A column of smoke that rises and thins", "pictures": ["close", "middle", "far"]},
+  {"id": "volley", "version": 1, "what": "Arrows that arc high from one body onto another, their shadows on the ground below, and stay stuck a moment", "pictures": ["close", "middle", "far"]}
+ ]
+}

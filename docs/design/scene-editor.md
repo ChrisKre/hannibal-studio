@@ -2,7 +2,7 @@
 
 **Status: open.** Decided so far: the Studio app lane builds it, stories under epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) ([decisions](../decisions.md)). And on 25 December: it is for correcting, and for adding single things. The rest is open. **How it becomes easy to use, with its bugs and the next slices: [editor-usability](editor-usability.md)** (open). The owner's idea of 8 December 2026, with the Studio app lane's proposal, user stories and a plan. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Builds on [agent-scene-authoring](agent-scene-authoring.md) (open) and the 6 Dec decisions (a studio app like After Effects with GeoLayers, but simple; the editor in step 2).
 
-**Since 26 December 2026** the elements to edit are units of blocks, round pieces and portraits in the [block style](../style.md#the-block-style) (decided, not built). A unit stays one object, so moving, retiming, replacing and locking stay as described; new are a handle to turn and one to widen a unit. Where this page says "counter", read "unit".
+**Since 26 December 2026** the elements to edit are units of blocks, round pieces and portraits in the [block style](../style.md#the-block-style) (built for the Rhône scenes). A unit stays one object, so moving, retiming, replacing and locking stay as described; new are a handle to turn and one to widen a unit. Where this page says "counter", read "unit".
 
 ## The owner's idea (8 December 2026)
 

@@ -54,9 +54,11 @@ export interface Intent {
 
 /** The old march numbers (travel.rs and the old model's judgeMarch): a land march needing 50 km a day or more could not have happened. */
 export const MARCH = { km_a_day: 50 };
-/** Seconds a group seen for the first time takes to fade in; seconds a prop takes to turn, at most. */
+/** Seconds a group seen for the first time takes to fade in; seconds a prop takes to turn right round. */
 const FIRST_FADE = 0.8;
-const TURN = 1;
+const TURN = 3;
+/** Seconds for a turn, less for a small one; never more than `most`. */
+const turnFor = (from: number, to: number, most: number) => round(Math.min(most, TURN * Math.max(0.3, Math.abs(((to - from + 540) % 360) - 180) / 180)));
 /** Elements that move on water by themselves: a crossing does not make them afloat, the ground check already wants them wet. */
 const WATER_PROPS = new Set(["boat", "ship", "raft"]);
 /** Props that have a bow (the model's `facing`). */
@@ -188,7 +190,9 @@ export function compileIntents(intents: Intent[], groups: Group[], ctx: IntentCo
             const face = x.facing === undefined ? null : k % 2 === 0 ? x.facing : (x.facing + 180) % 360;
             if (face !== null && face !== st.facing) {
               // A prop seen for the first time already points its way; one that was seen turns.
-              key({ at: at(t0), ...(st.facing === null ? {} : { seconds: Math.min(TURN, share / 4) }), facing: face });
+              const long = st.facing === null ? 0 : turnFor(st.facing, face, 0.6 * share);
+              // It already turns while it slows down at the bank.
+              key({ at: at(Math.max(0, t0 - long / 2)), ...(long ? { seconds: long } : {}), facing: face });
               st.facing = face;
             }
             legs(there.slice(1).map((p) => ({ points: p })), t0, t0 + share, st, key, g, x.facing === undefined, where);
@@ -254,7 +258,7 @@ export function compileIntents(intents: Intent[], groups: Group[], ctx: IntentCo
       if (face && BOWED.has(g.element!) && d[i]! > 1) {
         const f = round(bearing(from, centre(p)));
         if (f !== st.facing) {
-          key({ at: at(t), ...(st.facing === null ? {} : { seconds: Math.min(TURN, len / 4) }), facing: f });
+          key({ at: at(t), ...(st.facing === null ? {} : { seconds: turnFor(st.facing, f, len / 4) }), facing: f });
           st.facing = f;
         }
       }

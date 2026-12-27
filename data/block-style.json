@@ -44,7 +44,7 @@
     "block.person": { "round": 30, "rim": "#b98a3a" }
   },
   "portraits": {
-    "about": "The portrait squares of main characters, frame included. Two pictures each: near for close ground, far for the campaign map, where the square is 20 to 60 pixels wide (tighter on the face, lighter, a wider frame). Every drawing loads them from data/portraits/PERSON-near.jpg and -far.jpg; scratch/blocks/portrait.py cuts them from the picture without background on the character sheet (`from`, project files). near and far of a person: left, top and size of the square as shares of that picture. glow: how light the side's colour is behind the head. A new person is a new entry under people and one run",
+    "about": "The portrait squares of main characters, frame included. Two pictures each: near for close ground, far for the campaign map, where the square is 20 to 60 pixels wide (tighter on the face, lighter, a wider frame). Every drawing loads them from data/portraits/PERSON-near.jpg and -far.jpg; scratch/blocks/portrait.py cuts them from the picture without background on the character sheet (`from`, project files). near and far of a person: left, top and size of the square as shares of that picture. glow: how light the side's colour is behind the head. brightness: of a view, or of one person's view where a bare face needs less than a dark helmet. A new person is a new entry under people, by the id of their entity, and one run",
     "size": 512, "frame": "#d3a04c", "ink": "#0c0a10", "contrast": 1.12,
     "near": { "frame_width": 0.05, "glow": 0.45, "brightness": 1.08 },
     "far": { "frame_width": 0.085, "glow": 0.95, "brightness": 1.4 },
@@ -54,7 +54,8 @@
       "gold": "#c08a3c", "foot_colour": "#2a2026"
     },
     "people": {
-      "hannibal": { "side": "carthage", "from": "adventure-style/characters/hannibal/cut-out.png", "near": [0.255, 0.005, 0.51], "far": [0.3, 0.1, 0.38] }
+      "hannibal": { "side": "carthage", "from": "adventure-style/characters/hannibal/cut-out.png", "near": [0.255, 0.005, 0.51], "far": [0.3, 0.1, 0.38] },
+      "publius-scipio": { "side": "rome", "from": "adventure-style/characters/scipio/cut-out.png", "near": [0.24, 0.045, 0.51], "far": [0.265, 0.075, 0.46], "brightness": { "far": 1.12 } }
     }
   }
 }
