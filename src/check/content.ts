@@ -339,15 +339,16 @@ export const headingAnchor = (h: string): string =>
     .replace(/[^\p{L}\p{N}\s_-]/gu, "")
     .replace(/\s/g, "-");
 
-/** The anchors of the headings in docs/decisions.md. */
+/** The anchors of the headings in docs/decisions.md and in the full log, docs/decisions/. */
 function decisionAnchors(p: Project): Set<string> {
-  const file = join(p.root, "docs", "decisions.md");
-  if (!existsSync(file)) return new Set();
-  return new Set([...readFileSync(file, "utf8").matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1])));
+  const log = join(p.root, "docs", "decisions");
+  const files = [join(p.root, "docs", "decisions.md"), ...(existsSync(log) ? readdirSync(log).map((f) => join(log, f)) : [])];
+  const text = files.filter((f) => f.endsWith(".md") && existsSync(f)).map((f) => readFileSync(f, "utf8"));
+  return new Set(text.flatMap((t) => [...t.matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1]))));
 }
 
 /**
- * A ruling is the owner's: `by` is "owner", `decision` names a heading in docs/decisions.md (which only the owner's
+ * A ruling is the owner's: `by` is "owner", `decision` names a heading in docs/decisions.md or its log (which only the owner's
  * approval changes), and `over` names rivals of this fact that do not rule back over it.
  */
 function checkRuling(p: Project, id: string, f: Fact): string[] {
@@ -363,7 +364,7 @@ function checkRuling(p: Project, id: string, f: Fact): string[] {
   if (r.by !== "owner") out.push('ruling needs "by": "owner". Only the owner rules between rival facts');
   const m = typeof r.decision === "string" ? /^decisions\.md#(.+)$/.exec(r.decision) : null;
   if (!m) out.push('ruling needs "decision": "decisions.md#<heading>", the owner\'s decision it records');
-  else if (!decisionAnchors(p).has(m[1])) out.push(`ruling names "${r.decision}", but docs/decisions.md has no such heading`);
+  else if (!decisionAnchors(p).has(m[1])) out.push(`ruling names "${r.decision}", but neither docs/decisions.md nor its log has such a heading`);
   return out;
 }
 

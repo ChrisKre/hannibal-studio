@@ -19,7 +19,7 @@ Nobody waits for a gate before their own work: they build against the formats wi
 
 ## Built
 
-As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
+As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [commands.md](commands.md) lists every command.
 
 - **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; more than 300 tests.
 - **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
