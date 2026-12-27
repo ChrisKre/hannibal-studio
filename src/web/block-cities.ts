@@ -1,7 +1,7 @@
 /**
  * The cities of the campaign map: models far larger than life, each with the shape that tells it apart, simplified for a
  * wide picture (few large houses, thick walls). One unit is one part of 41 across Rome or Carthage. Every outline, hill,
- * temple and house is invented (docs/map.md, "What no fact backs").
+ * temple and house is invented (docs/features/map-and-terrain/formats.md, "What no fact backs").
  */
 import * as T from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";

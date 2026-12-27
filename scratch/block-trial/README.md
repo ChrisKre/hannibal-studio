@@ -1,6 +1,6 @@
 # Block trial (throw-away)
 
-One 3D renderer for editor and film, tried on the close Rhône crossing. Results: [docs/design/block-renderer-trial.md](../../docs/design/block-renderer-trial.md).
+One 3D renderer for editor and film, tried on the close Rhône crossing. Results: [the renderer's evidence](../../docs/features/renderer/evidence/README.md).
 
 ```
 npm run map -- build rhone-crossing                                # the stage, once

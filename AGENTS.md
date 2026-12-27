@@ -65,10 +65,10 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Scripts, beat sheets, the series | [series story](docs/features/series-story/README.md), [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
 | Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); [production-roles](docs/design/production-roles.md) (decided 7 Dec, largely built) |
 | Any picture, map, troops, mock-up | [style guide](docs/style.md): one look, the block style. Draw it with the kit in [scratch/blocks](scratch/blocks/README.md) and the numbers in `data/block-style.json`; never start your own |
-| How the code draws blocks, and what it cannot yet | [block-drawing](docs/block-drawing.md) |
+| How the code draws blocks, and what it cannot yet | [renderer](docs/features/renderer/README.md), [effects](docs/features/effects/README.md) |
 | Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (says what is decided and what is open) |
 | The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
-| Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
+| Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [content formats](docs/content.md#scenes-contentscenesidjson); [routes](docs/routes.md) (old build, strong starting point) |
 | Scenes made by an agent, the editor | The `scene-build` skill; [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
 | Voice, sound, music, the mix | [voice and sound](docs/features/voice-and-sound/README.md) |

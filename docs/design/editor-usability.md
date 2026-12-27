@@ -108,7 +108,7 @@ Ranked by how much of the list above each one unlocks.
 
 ## Wireframes
 
-Sketches, not a design: positions and words count, colours and icons do not. Times, widths, names and the place of Hanno's men in them are examples. The ground under them is a picture of the [renderer trial](block-renderer-trial/crossing.jpg); handles, outlines and panels are drawn on top, nothing of it is built.
+Sketches, not a design: positions and words count, colours and icons do not. Times, widths, names and the place of Hanno's men in them are examples. The ground under them is a picture of the [renderer trial](../features/renderer/evidence/trial-crossing.jpg); handles, outlines and panels are drawn on top, nothing of it is built.
 
 ![Wireframe: the editor while correcting](editor/wireframe-overview.jpg)
 

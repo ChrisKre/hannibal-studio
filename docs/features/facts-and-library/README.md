@@ -61,4 +61,4 @@ What the scheduled runs do with it, step by step: [routines](../../routines.md).
 ## Other features
 
 - **Needs:** nothing in the studio. It is the ground everything else stands on.
-- **Used by:** the [series story](../series-story/README.md) (beat sheets and scripts), [scenes](../../content.md#scenes-contentscenesidjson) and the [map](../../map.md) (places, dates, borders), the sources page of [film and packaging](../film-and-packaging/README.md).
+- **Used by:** the [series story](../series-story/README.md) (beat sheets and scripts), [scenes](../../content.md#scenes-contentscenesidjson) and the [map](../map-and-terrain/README.md) (places, dates, borders), the sources page of [film and packaging](../film-and-packaging/README.md).

@@ -20,7 +20,7 @@ The day after this report the owner decided a new look: dark 3D ground from high
 
 - **The findings stand.** Checks, guards, evidence and issues do not depend on the look. The 15 issues closed on 25 December stay closed: none was closed because the painted look had solved it, and the recipes (#74) live on in [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) and [#306](https://github.com/ChrisKre/hannibal-studio/issues/306).
 - **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4, 7 and 9 were answered with that in mind.
-- **The rule on identical pictures** is no longer only about a fast preview: today's drawing cannot show the new look, so the film needs a new renderer too. In the [trial](block-renderer-trial.md) the same second gave the same bytes twice on one machine without a graphics card. With one it is not measured.
+- **The rule on identical pictures** is no longer only about a fast preview: today's drawing cannot show the new look, so the film needs a new renderer too. In the [trial](../features/renderer/evidence/README.md) the same second gave the same bytes twice on one machine without a graphics card. With one it is not measured.
 - **The ground check** ([#382](https://github.com/ChrisKre/hannibal-studio/issues/382)) looks at one point per counter. A block unit covers an area, so its whole area must be checked.
 - **Old pictures look current.** Storyboard, element pictures, thumbnail and cards show the painted look. Another pull request marks the pages; until then nobody should read them as the look to build.
 

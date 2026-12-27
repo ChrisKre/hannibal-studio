@@ -1,6 +1,6 @@
 # Design topic: units of blocks
 
-**Status: decided by the owner on 26 December 2026, partly built** ([what is, what is not](../block-drawing.md)) ([decisions](../decisions.md)). How the pieces look, their sizes and colours: [style guide](../style.md#the-pieces). This page has the rules behind them, how a unit is edited and what it changes in making a scene. Open: [how it is built](#what-it-changes-in-making-a-scene). Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). The versions that were not picked are in git's history of this page.
+**Status: decided by the owner on 26 December 2026, partly built** ([what is, what is not](../features/renderer/README.md)) ([decisions](../decisions.md)). How the pieces look, their sizes and colours: [style guide](../style.md#the-pieces). This page has the rules behind them, how a unit is edited and what it changes in making a scene. Open: [how it is built](#what-it-changes-in-making-a-scene). Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). The versions that were not picked are in git's history of this page.
 
 ![All kinds of troops and Hannibal with his guard](../style/troops.jpg)
 
@@ -76,7 +76,7 @@ Asked by the owner on 26 December. A proposal, not built. Read from today's code
 
 **Order proposed:**
 
-1. Trial: the close Rhône crossing (`rhone-uebergang-nah`), drawn by the new renderer from its real scene file, and timed on the owner's PC in the editor and as film. Drawn on 26 December: [block-renderer-trial](block-renderer-trial.md).
+1. Trial: the close Rhône crossing (`rhone-uebergang-nah`), drawn by the new renderer from its real scene file, and timed on the owner's PC in the editor and as film. Drawn on 26 December: [the renderer's trial](../features/renderer/evidence/README.md).
 2. The renderer for editor and film.
 3. Block units, round pieces and the portrait in the element catalogue, with the new intentions and checks.
 4. The handles in the editor.

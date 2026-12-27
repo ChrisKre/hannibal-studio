@@ -56,7 +56,7 @@ A picture tool draws, code brings to life. The tool is Google's `gemini-nano-ban
 4. **Code does the rest:** it cuts the figure out, lights it, and moves breath, hair, cloth, lids and gaze. Turning the head, walking and fighting need new pictures or a cut.
 5. **The pictures are kept, not only the words,** because the same words give another picture the next time.
 
-The portrait squares on the map are cut from the same pictures ([block-drawing](../../block-drawing.md#what-is-drawn)).
+The portrait squares on the map are cut from the same pictures ([renderer](../renderer/README.md#what-is-drawn)).
 
 ## Other features
 

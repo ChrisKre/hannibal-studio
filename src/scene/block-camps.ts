@@ -3,7 +3,7 @@
  * smoke is at a second. Pure lists like the rest of the plan (blocks.ts), worked out from the second and the ground alone.
  *
  * Rome's camp is a square with ditch, bank and streets; everyone else's an uneven palisade with tents as they came (the
- * owner's pick, docs/style.md). The plan, the size and the number of tents of a camp are invented (docs/map.md).
+ * owner's pick, docs/style.md). The plan, the size and the number of tents of a camp are invented (docs/features/map-and-terrain/formats.md).
  */
 import style from "../../data/block-style.json" with { type: "json" };
 

@@ -2,11 +2,11 @@
 
 **The wide map of the western Mediterranean: who rules what, where the armies march, and which cities matter. It tells most of the story between the battles.**
 
-![The campaign map from its scene file: realms, border blocks, cities](../../block-drawing/campaign.jpg)
+![The campaign map from its scene file: realms, border blocks, cities](../renderer/evidence/campaign.jpg)
 
 | | |
 |---|---|
-| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../../block-drawing.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | **Still open** | [proposal.md](proposal.md): signs for the story, the realms year by year, map moments in scripts; [cities and borders over the series](../../design/places-over-time.md) (waits for the owner) |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
@@ -54,7 +54,7 @@ Each important city is a small model with one shape that tells it apart: the rou
 | Forest, river, snow | Hides, stops, kills |
 | Town lights at night | Life; one that goes dark has fallen |
 
-What has no job stays off the map. [Which roads, ports and towns of 218 BC a source backs](../../map.md#roads-ports-and-towns-of-218-bc).
+What has no job stays off the map. [Which roads, ports and towns of 218 BC a source backs](../map-and-terrain/formats.md#roads-ports-and-towns-of-218-bc).
 
 ## The story lights the map
 
@@ -67,20 +67,20 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 ## Rules
 
 - **No fixed structure.** Each episode decides when the map appears, how long it stays and what it uses.
-- **Every sign stands for something a fact says.** What no fact backs is marked as invented, on [the one list](../../map.md#what-no-fact-backs).
+- **Every sign stands for something a fact says.** What no fact backs is marked as invented, on [the one list](../map-and-terrain/formats.md#what-no-fact-backs).
 - **All map explaining happens on the map,** never in an [adventure scene](../adventure-scenes/README.md).
 
 ## How it is made
 
 | Step | Where | Format |
 |---|---|---|
-| The ground | `npm run map -- build campaign`, about 7 minutes | [The campaign stage](../../map.md#the-campaign-stage) |
+| The ground | `npm run map -- build campaign`, about 7 minutes | [The campaign stage](../map-and-terrain/formats.md#the-campaign-stage) |
 | Realms and borders | `data/map/realms/hannibal.json` over the shared lines in `data/map/borders.json` | The `about` of each file |
 | A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../../content.md#scenes-contentscenesidjson) |
-| The drawing | `src/scene/block-map.ts`, `src/web/block-cities.ts` | [block-drawing](../../block-drawing.md#the-campaign-map) |
+| The drawing | `src/scene/block-map.ts`, `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
 | One picture with realms | `npm run map -- stills campaign --realms 218` | |
 
 ## Other features
 
-- **Needs:** [facts, events and entities](../facts-and-library/README.md), [the map's ground](../../map.md).
+- **Needs:** [facts, events and entities](../facts-and-library/README.md), [the map's ground](../map-and-terrain/README.md).
 - **Used by:** the scenes, [the film](../film-and-packaging/README.md); a siege begins here ([sieges](../sieges/README.md)).
