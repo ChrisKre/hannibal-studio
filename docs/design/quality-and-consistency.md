@@ -16,7 +16,7 @@ Every agent starts from `AGENTS.md`, the plan and the handover, and is told they
 
 ## The block style, 26 December
 
-The day after this report the owner decided a new look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). It is decided, not built. What that changes here:
+The day after this report the owner decided a new look: dark 3D ground from high above, troops as units of blocks ([decisions](../decisions.md), [square-formations](square-formations.md)). It was decided, not built, that day; since 26 December evening the four Rhône scenes are drawn in it. What that changes here:
 
 - **The findings stand.** Checks, guards, evidence and issues do not depend on the look. The 15 issues closed on 25 December stay closed: none was closed because the painted look had solved it, and the recipes (#74) live on in [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) and [#306](https://github.com/ChrisKre/hannibal-studio/issues/306).
 - **Order changes.** Scenes of the Rhône half refined now would be drawn in a look that is being replaced. The script does not depend on the look. Questions 3, 4, 7 and 9 were answered with that in mind.

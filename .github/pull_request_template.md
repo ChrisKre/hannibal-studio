@@ -8,7 +8,7 @@ Nothing (merges itself) | Approve | Decide: question, options, recommendation | 
 
 ## Story
 
-Closes #. Milestone: . Lane: .
+Closes #N, or Part of #N when the issue goes on (every pull request links one). Milestone: . Lane: .
 
 ## What changed
 

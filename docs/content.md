@@ -445,7 +445,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Texts** fade in at `from` and out at `to` over `fade_in` and `fade_out` seconds (half a second unless said; 0 is a cut, #257) | |
 | **Places** are stage metres `[east, north]`, or `{ "route": f, "across": m }`: a fraction of the route's length, and metres across it towards the higher ground (negative: the lower side) | |
 | **The route** is a built reconstruction (`data/map/STAGE.route.ID.json`, [map](map.md#routes)), drawn with short dashes and labelled by a `route-label` text | The file must exist |
-| **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals. `basis` is `source` when the facts named say it was there | |
+| **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals; the one exception, decided 27 December and not built, is the campaign map, where one block will stand for 1,000 men ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502)). `basis` is `source` when the facts named say it was there | |
 | **Falls**: a mark goes over the edge to the lower side and is gone after 1.6 s. Use them only where a fact says animals or men were lost that way | |
 | **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
 | **Texts**: `route-label`, `label` (a name on the ground, e.g. a reckoned place), `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |

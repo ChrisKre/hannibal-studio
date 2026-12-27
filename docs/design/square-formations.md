@@ -1,6 +1,6 @@
 # Design topic: units of blocks
 
-**Status: decided by the owner on 26 December 2026, not built** ([decisions](../decisions.md)). How the pieces look, their sizes and colours: [style guide](../style.md#the-pieces). This page has the rules behind them, how a unit is edited and what it changes in making a scene. Open: [how it is built](#what-it-changes-in-making-a-scene). Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). The versions that were not picked are in git's history of this page.
+**Status: decided by the owner on 26 December 2026, partly built** ([what is, what is not](../block-drawing.md)) ([decisions](../decisions.md)). How the pieces look, their sizes and colours: [style guide](../style.md#the-pieces). This page has the rules behind them, how a unit is edited and what it changes in making a scene. Open: [how it is built](#what-it-changes-in-making-a-scene). Discussion: [#442](https://github.com/ChrisKre/hannibal-studio/issues/442). The versions that were not picked are in git's history of this page.
 
 ![All kinds of troops and Hannibal with his guard](../style/troops.jpg)
 
@@ -13,7 +13,7 @@ Approved on 26 December:
 - **Hiding:** the blocks go dark and flat, and trees or rocks cover them. A dashed line shows the viewer where they are; it is a sign for the viewer, not a thing on the ground.
 - **Ground:** a block stands on the real height and tilts with it, sinks when it swims, leaves a trodden trail, and shares the one sun. A narrow path makes two files.
 - **Campaign map:** a unit stays closed and small. One unit stands for the whole army on wide maps; the kinds of troops appear when the camera is near.
-- **A block is not a number of men**, and a fallen block is not a loss. Where no source tells losses, blocks are pushed and do not fall. Who gives way and who breaks is a claim and needs a fact.
+- **In a battle scene a block is not a fixed number of men**, and a fallen block is not a counted loss; only the ratio between the armies is right. **On the campaign map 1 block stands for 1,000 men** (owner, 27 December, [#502](https://github.com/ChrisKre/hannibal-studio/issues/502)). Where no source tells losses, blocks are pushed and do not fall. Who gives way and who breaks is a claim and needs a fact.
 
 How units march, hide, cross a river and fight can be seen moving on the canvas ["Blocks in the field"](https://claude.ai/artifact/5gr17yPhRRx2dFSqT6wPvS) (private to the owner). Only the movement counts there: its colours are brighter than the decided ones, and its campaign map is replaced by [campaign-map-blocks](campaign-map-blocks.md).
 
@@ -31,7 +31,7 @@ How units march, hide, cross a river and fight can be seen moving on the canvas 
 | Legion | 9 groups of 4 with gaps, like a chessboard | In groups; gaps close in the fight | Cannae was deeper than usual: [maniples-deeper-than-usual](../../content/facts/maniples-deeper-than-usual.json) |
 | Gauls | As foot, uneven rows and heights | Less in step | The unevenness is a drawing choice |
 
-No archers: no source in the library names them ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and Roman light troops use the same shapes in red. The numbers of blocks mean nothing.
+No archers: no source in the library names them ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and Roman light troops use the same shapes in red. These numbers of blocks hold for close views and mean nothing by themselves.
 
 ## How editing would work
 
