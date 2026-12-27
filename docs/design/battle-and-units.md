@@ -167,7 +167,9 @@ These are readings, not facts yet; the research goes through the usual steps bef
 
 **My view against the plan:** decision 5 designs shield walls for Cannae. I found no source for one there. I propose tight, deep lines at Cannae, and the raised shields as a piece of their own for New Carthage.
 
-## A4 How many blocks (decided)
+## A4 How many blocks (decided, built)
+
+Built with [#502](https://github.com/ChrisKre/hannibal-studio/issues/502) in `src/scene/counts.ts`; how a scene says it: [content](../content.md#scenes-contentscenesidjson). First used in the beats `was-noch-kommt`, `der-aufbruch` and `der-fluss`. Not built: the blocks of a rival number lying flat beside the army, and the check of the ratio in battle scenes; no scene needs either yet.
 
 ### The rule of 2 % does not hold with 1,000 men a block
 
@@ -211,7 +213,7 @@ Once, in the first film that has the campaign map: at the Ebro the words "1 Bloc
 
 ## First stories, in this order
 
-The owner said yes to 1, 2 and 3 on 27 December.
+The owner said yes to 1, 2 and 3 on 27 December; all three are built.
 
 1. [#510](https://github.com/ChrisKre/hannibal-studio/issues/510) The Rhône's fights at the decided tempo, every block followed. The film needs it first.
 2. [#502](https://github.com/ChrisKre/hannibal-studio/issues/502) One block for 1,000 men on the campaign map, with the army that shrinks.

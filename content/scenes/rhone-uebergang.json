@@ -291,6 +291,33 @@
       "width_km": 12
     },
     {
+      "at": "gefecht",
+      "seconds": 0,
+      "look": [
+        -2500,
+        -20500
+      ],
+      "width_km": 3.4
+    },
+    {
+      "at": "gefecht +3.5",
+      "seconds": 5.5,
+      "look": [
+        -2500,
+        -20490
+      ],
+      "width_km": 1.9
+    },
+    {
+      "at": "gefecht +12.8",
+      "seconds": 4.5,
+      "look": [
+        -2560,
+        -20150
+      ],
+      "width_km": 3.4
+    },
+    {
       "at": "die-wahl",
       "seconds": 0,
       "look": [
@@ -582,6 +609,34 @@
       ],
       "note": "Scipio's army: one counter, up the east bank to the crossing place.",
       "keys": []
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ],
+      "note": "Scipio's 300 horsemen, with Gallic horse among them (Livy): one unit. Seen here only in the skirmish.",
+      "keys": [
+        {
+          "at": "gefecht",
+          "line": [
+            [
+              -2500,
+              -20500
+            ],
+            [
+              -2500,
+              -20500
+            ]
+          ],
+          "alpha": 0
+        }
+      ]
     }
   ],
   "intents": [
@@ -2423,6 +2478,45 @@
       "facts": [
         "scipio-three-days-late"
       ]
+    },
+    {
+      "text": "~140 Römer und Gallier",
+      "kind": "label",
+      "from": "gefecht +12.8",
+      "to": "zweifel.end",
+      "on": [
+        -2080,
+        -20650
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "200+ Numidier",
+      "kind": "label",
+      "from": "gefecht +12.8",
+      "to": "zweifel.end",
+      "on": [
+        -3050,
+        -20050
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Goldsworthy: übertrieben?",
+      "kind": "caption",
+      "from": "zweifel +1",
+      "to": "zweifel.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "goldsworthy-skirmish-claims"
+      ]
     }
   ],
   "on_screen": [
@@ -2450,6 +2544,11 @@
       "from": "geschrei.end",
       "to": "die-rede.end",
       "why": "After the crossing close up: Hanno's attack, the army over, the camp, the Numidians sent out, the envoys, the speech."
+    },
+    {
+      "from": "gefecht",
+      "to": "zweifel.end",
+      "why": "The skirmish close up, block by block, on the 20 m stage south of the camp; the numbers stay over it while Goldsworthy doubts them."
     },
     {
       "from": "die-wahl",
@@ -3264,6 +3363,130 @@
               ]
             ]
           ]
+        }
+      ]
+    },
+    {
+      "id": "erstes-gefecht",
+      "from": "gefecht",
+      "until": "scipio-kommt",
+      "at": [
+        -2500,
+        -20500
+      ],
+      "ahead": 0,
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ],
+      "assume": "Where they met, how they rode at each other and who falls where. The ratio is right: 10 blocks for 500 Numidians, 6 for 300 Romans; more Numidians fall than Romans.",
+      "units": [
+        {
+          "id": "num",
+          "group": "numidier",
+          "piece": "block.numidians",
+          "blocks": 10,
+          "files": 5,
+          "at": [
+            0,
+            480
+          ],
+          "facing": 180
+        },
+        {
+          "id": "rom",
+          "group": "reiter",
+          "blocks": 6,
+          "files": 4,
+          "at": [
+            0,
+            -480
+          ],
+          "facing": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": "gefecht +0.3",
+          "units": [
+            "num"
+          ],
+          "do": "attack",
+          "on": [
+            "rom"
+          ],
+          "pace": "charge"
+        },
+        {
+          "at": "gefecht +0.3",
+          "units": [
+            "rom"
+          ],
+          "do": "attack",
+          "on": [
+            "num"
+          ],
+          "pace": "charge"
+        },
+        {
+          "at": "gefecht +8.3",
+          "units": [
+            "num"
+          ],
+          "do": "lose",
+          "blocks": 4,
+          "until": "gefecht +13.2"
+        },
+        {
+          "at": "gefecht +8.9",
+          "units": [
+            "rom"
+          ],
+          "do": "lose",
+          "blocks": 3,
+          "until": "gefecht +13"
+        },
+        {
+          "at": "gefecht +13.6",
+          "units": [
+            "num"
+          ],
+          "do": "flee",
+          "ways": [
+            [
+              [
+                -150,
+                500
+              ],
+              [
+                -350,
+                3500
+              ]
+            ],
+            [
+              [
+                200,
+                500
+              ],
+              [
+                -100,
+                3500
+              ]
+            ]
+          ]
+        },
+        {
+          "at": "gefecht +15",
+          "units": [
+            "rom"
+          ],
+          "do": "march",
+          "to": [
+            [
+              -50,
+              1500
+            ]
+          ],
+          "pace": "walk"
         }
       ]
     }

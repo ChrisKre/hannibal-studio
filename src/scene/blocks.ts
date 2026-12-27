@@ -2,13 +2,14 @@
  * What stands where, second by second, when a scene is drawn in blocks (#434): the drawing plan. A pure list, worked out
  * from the scene, the second and the ground alone, so it is tested without a browser; src/web/blocks.ts draws it.
  *
- * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men.
+ * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men, but on the campaign map (src/scene/counts.ts).
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, battlePlaces } from "./battle.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
-import { type Mark, type Moment, momentOf, type Pair, type Scene, type SceneFile, type View } from "./model.ts";
+import { army, lengthOf, type Pose, staying } from "./counts.ts";
+import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -553,18 +554,34 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const side = sideOf(n.side) as keyof typeof style.sides;
       addCamp(camps, H, on.height, t, { x: n.x, y: n.y, k: (CLOSE.camp * u0 * a) / CAMP_WIDE, side, colours: style.sides[side], burn, id });
     } else {
+      /** The army on the march is a column; it draws out and closes up again over some seconds, never at once. */
+      const columnAt = (t: number, now: Pair) => {
+        let column = 0;
+        if (n.element === "counter.column")
+          for (let k = 0; k < FORM.over; k++) {
+            const [a, b] = [was(track, t - k, now, t), was(track, t - k - FORM.moved, now, t)];
+            column += smooth(Math.hypot(a[0] - b[0], a[1] - b[1]) / (90 * mpu)) / FORM.over;
+          }
+        return column;
+      };
+      if (scene.file.groups.find((g) => g.id === n.group)!.men) {
+        const wide = 1280 * mpu;
+        const pose = (T: number): Pose => {
+          const at = T === t ? ([n.x, n.y] as Pair) : was(track, T, [n.x, n.y], T);
+          const hd = headingOf(track, T, on, h);
+          const way = behind(track, T, at, lengthOf(scene, n.group, wide), FORM.moved + FORM.over + 1);
+          return { at, h: hd, column: columnAt(T, at), back: (s) => along(way, s, hd) };
+        };
+        const all = army(scene, n, t, wide, on, sideOf(n.side), pose, (p) => place(scene.route, p, scene.named), (b, forming, stand) => men.push({ b, forming, stand }));
+        blocks.push(...all.blocks);
+        props.push(...all.props);
+        continue;
+      }
       const p = PIECES[pieceOf(n.element, n.side)]!;
       const long = (on.map ? style.campaign.column.larger : 1) * (Math.ceil((p.ranks * p.files) / 2) + 1) * p.gap[0]! * CLOSE.unit * u0;
       const way = behind(track, t, [n.x, n.y], Math.max(long, 40 * mpu), FORM.moved + FORM.over + 1);
       const hd = headingOf(track, t, on, h);
-      // The army on the march is a column; it draws out and closes up again over some seconds, never at once.
-      let column = 0;
-      if (n.element === "counter.column")
-        for (let k = 0; k < FORM.over; k++) {
-          const [a, b] = [was(track, t - k, [n.x, n.y], t), was(track, t - k - FORM.moved, [n.x, n.y], t)];
-          column += smooth(Math.hypot(a[0] - b[0], a[1] - b[1]) / (90 * mpu)) / FORM.over;
-        }
-      unit(n, id, hd, speed, column, way);
+      unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
     }
   }
   m.smoke.forEach((q, i) => {
@@ -574,6 +591,11 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   });
   makeRoom(men);
   for (const q of men) q.stand();
+  const counted = on.map ? men.map((q) => q.b) : [];
+  // An army stands on pale trodden ground, or it is lost on land of its own colour; it covers no more than the army's edge.
+  const pale = style.campaign.trodden;
+  const b = style.campaign.count.share * 1280 * mpu;
+  blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   blocks.push(...battleBlocks(scene, on, t));
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
@@ -583,5 +605,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, camps, flat, units: m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q) => [q.x, q.y]) };
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y])] };
 }

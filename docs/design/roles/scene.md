@@ -44,7 +44,7 @@ Draw stills of each beat on the stage as it is (`board`), or from a rough scene 
 
 ### Reading the owner's boxes
 
-The round's issue groups his comments by box ([content](../../content.md#storyboard-feedback)). Each box says what kind of change: **keep** (do not touch), **do more** (write it down as a lesson for this role), **more than the facts** (remove, or mark guess or TEST, or ask Research), **wrong on the map** (the Map lane fixes the ground; you fix what stands on it), **unclear**, **logic**, **picture and narration**, **not our look** (back to style.md; a new look goes to the owner's style sheet), **pace**, **camera**, **reading time**, **render error** (a bug), **sound** (Export). A time range and an element narrow where; his text says what. When the box and the text disagree, the text wins; when you cannot tell what he means, ask on the issue before drawing.
+The round's issue groups his comments by box ([content](../../features/episode-pages/formats.md#storyboard-feedback)). Each box says what kind of change: **keep** (do not touch), **do more** (write it down as a lesson for this role), **more than the facts** (remove, or mark guess or TEST, or ask Research), **wrong on the map** (the Map lane fixes the ground; you fix what stands on it), **unclear**, **logic**, **picture and narration**, **not our look** (back to style.md; a new look goes to the owner's style sheet), **pace**, **camera**, **reading time**, **render error** (a bug), **sound** (Export). A time range and an element narrow where; his text says what. When the box and the text disagree, the text wins; when you cannot tell what he means, ask on the issue before drawing.
 
 ### Hand over
 
