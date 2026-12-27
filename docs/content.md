@@ -593,7 +593,7 @@ One worker and three gave the same file. **So a 20-minute film at 4K does not fi
 
 **With ink plus depth** (27 Dec, the same container, 12 frames from second 118, one worker, 4K): 12.3 s a frame against 7.2 s before, 1.7 times as long. Reckoned, 20 minutes take about 60 hours.
 
-**On the owner's PC with the graphics card** (26 Dec, first finish, seconds 118 to 120, 4 workers): 60 frames in 31.5 s, 13 s of it setup, 0.33 s a frame per worker. Reckoned, 20 minutes take about 3 hours. Not measured there: the new finish, and whether the bytes stay the same after a restart.
+**On the owner's PC with the graphics card** (26 Dec, first finish, seconds 118 to 120, 4 workers): 60 frames in 31.5 s, 13 s of it setup, 0.33 s a frame per worker. Reckoned, 20 minutes take about 3 hours. A second run on 27 December, after a restart, gave the same file (`3990bcef…6762`) in the same time. Not measured there: ink plus depth, neither its speed nor its bytes.
 
 ### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
 
