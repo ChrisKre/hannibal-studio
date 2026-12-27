@@ -66,7 +66,7 @@ export function serveSite(site: Site, req: IncomingMessage, res: ServerResponse)
   const path = decodeURIComponent(new URL(req.url ?? "/", "http://localhost").pathname);
   if (path === "/") {
     res.setHeader("Content-Type", "text/html; charset=utf-8");
-    res.end(`<!doctype html><meta charset="utf-8"><title>Hannibal studio</title><style>html,body{margin:0;background:#000}</style><script>addEventListener("error",(e)=>fetch("/fail",{method:"POST",body:e.message+" at "+e.filename+":"+e.lineno}))</script>${site.dirs.three ? IMPORTS : ""}<script type="module" src="${site.entry}"></script>`);
+    res.end(`<!doctype html><meta charset="utf-8"><title>Hannibal studio</title><style>html,body{margin:0;background:#000}</style><script>addEventListener("error",(e)=>fetch("/fail",{method:"POST",body:e.message+" at "+e.filename+":"+e.lineno}))</script>${site.dirs.three ? IMPORTS : ""}<script type="module" src="${site.entry}" onerror="fetch('/fail',{method:'POST',body:'a file the page needs is missing or cannot be read'})"></script>`);
     return;
   }
   const m = /^\/([\w-]+)\/(.+)$/.exec(path);

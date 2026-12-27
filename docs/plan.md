@@ -19,7 +19,7 @@ Nobody waits for a gate before their own work: they build against the formats wi
 
 ## Built
 
-As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [AGENTS.md](../AGENTS.md#commands) lists every command.
+As of 27 Dec 2026, checked against the code. `npm run status` prints today's counts, and [commands.md](commands.md) lists every command.
 
 - **Harness:** the evidence check, the guards and hooks, the size rule and self-merging small pull requests, GitHub Actions on every pull request; more than 300 tests.
 - **Library:** fourteen free documents (Polybius, Livy, Appian and Strabo, in translation and in Greek or Latin); six books of the owner registered in the private library, two of them approved for reading. Page text, text recognition, chapters, figures kept apart.
@@ -61,7 +61,7 @@ About 20 minutes, from the Rhône to the Po (episodes 4 and 5 of the series outl
 
 It also adds the studio app's editor, built from the owner's corrections to the step 1 preview: a scene list, an inspector for labels, popups, captions and camera, then the timeline; since 15 Dec the studio delivers the finished film itself, and DaVinci is optional ([decisions](decisions.md)). What the editor is for is settled: the agent makes the whole scene first (15 Dec); the owner corrects it and may add single things (25 Dec). The editor is built (15 and 22 Dec); its speed, use and next steps are the subject of the December workshops, and the [block style](design/square-formations.md) asks for a 3D ground in editor and film.
 
-The Alps video is the first **episode** with a status (`outline`, `draft`, `review`, `locked`, `published`), its own private page, and a **visual brief** (storyboard) the owner approves before the scene; the narration is made by the Export lane. The way from script to release, step by step, is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video) (decided 7 Dec, stories [#112](https://github.com/ChrisKre/hannibal-studio/issues/112)–[#116](https://github.com/ChrisKre/hannibal-studio/issues/116)).
+The Alps video is the first **episode** with a status (`outline`, `draft`, `review`, `locked`, `published`), its own private page, and a **visual brief** (storyboard) the owner approves before the scene; the narration is made by the Export lane. The way from script to release, step by step, is in [workflow](workflow.md#the-steps) (stories [#112](https://github.com/ChrisKre/hannibal-studio/issues/112)–[#116](https://github.com/ChrisKre/hannibal-studio/issues/116)).
 
 Later videos aim at 20 to 40 minutes, planned from the owner's review time per minute measured on this one ([decisions](decisions.md)).
 

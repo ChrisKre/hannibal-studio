@@ -16,6 +16,8 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. `counter.hero` is a main character: the portrait square of the person its `for` names (`data/block-style.json`, `portraits`; so far Hannibal and Publius Scipio, the consul of 218) with a guard of eight round it, four on the campaign map. It always faces the camera; narrower than 60 layout units it shows the picture cut close to the face, and a group's `size` draws it larger. Scene files cannot name the other new pieces yet (Numidians, light troops, single people).
 
+**The mark** ([27 December](decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](content.md#battles-block-by-block)); a fallen block lies flat and dark.
+
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
 There is no other look in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
@@ -69,6 +71,5 @@ As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the gr
 - **A film at 4K takes too long without the card**: [content](content.md#what-a-4k-minute-costs). Whether the card may draw it is open.
 - **Walls have no courses of stone yet, fire and camps are the old ones**: [the steps](design/ink-plus-depth.md).
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
-- **The Gauls' cross is hard to read** when the unit is small: their uneven rows move the pieces of the mark apart.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).

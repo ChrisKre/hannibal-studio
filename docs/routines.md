@@ -6,19 +6,9 @@ Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; i
 
 ## The chain
 
-How the routines make the series, in the order of the [workflow](workflow.md):
+Which routine runs when, whether it is on, what it hands on and what the owner does with it: [workflow](workflow.md#the-routines), on one drawing.
 
-| Step | Routine | When | Hands on |
-|---|---|---|---|
-| Books to facts | Read, then Verify | Nightly | Verified facts on events |
-| Facts to outline | Propose | Nightly | Each episode's events and gaps; which approved stories new facts touch |
-| Outline to series plan | Showrunner | Weekly | Blocks, arcs, introductions, cliffhangers |
-| Series plan to story | Dramaturg | Weekly, one sheet | A beat sheet: **the owner's yes 1** |
-| Story to script | Writer | On that yes | A German script, fact-checked and drama-checked |
-| Script to film | By hand, in threads | — | Yes 2 (Storyboard), 3 (Film), 4 (Release) |
-| All of it | Product owner | Weekly | A report |
-
-**State on 26 Dec 2026:** Showrunner and Dramaturg are switched on; their first runs were on 26 Dec. Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs. **They stay off** (owner, 26 Dec) until he says otherwise. Before they start, their stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10. The Writer is not switched on.
+**Before a paused routine starts again** (they stay off until the owner says otherwise, 26 Dec), its stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10.
 
 ## What reaches the owner
 
@@ -156,7 +146,7 @@ It recommends; it does not act. It **creates, closes, relabels or moves nothing*
 
 1. Read [AGENTS.md](../AGENTS.md), [vision](vision.md), [decisions](decisions.md), [plan](plan.md), [lanes](lanes.md), [handover](handover.md) and this page; run `npm run status` and `npm run queue`. Read the last report in `docs/product/`.
 2. **Apply what the owner ticked** in the last merged report and has not been done yet: create, close, label or move the issues he ticked, exactly as drafted. Nothing he did not tick.
-3. **Docs against what was merged.** List the pull requests merged and the issues closed since the last report. For each, check that the docs say it: plan.md (Built, Current step, gates), handover.md, routines.md against the project's scheduled tasks, lanes.md, the command table in AGENTS.md, `docs/design/` pages marked open whose issue was decided, and decisions taken in a thread or an issue but missing from decisions.md. List each gap with the file, the line and the fix.
+3. **Docs against what was merged.** List the pull requests merged and the issues closed since the last report. For each, check that the docs say it: plan.md (Built, Current step, gates), handover.md, routines.md against the project's scheduled tasks, lanes.md, the command table in [commands.md](commands.md), `docs/design/` pages marked open whose issue was decided, and decisions taken in a thread or an issue but missing from decisions.md or its log. List each gap with the file, the line and the fix.
 4. **Issues.** Stale (no activity for 14 days), duplicates, closed by a merged pull request but still open, missing a lane label or a milestone, pull requests that link no issue, `in-progress` without an open pull request, gates waiting for the owner, `discussion` issues waiting on him, and open `contradiction` issues. One line each, with the recommended action.
 5. **New issues.** What the plan, the merged work or the routines' pull requests show is missing: a story, a bug, a chore. Each as a draft (title, lane, milestone, acceptance criteria), not created.
 6. **Success per milestone.** For the milestone in production and the next one: are its "Done when" criteria in plan.md measurable, and where does each stand? Propose criteria that are missing or vague (what is measured, how, the threshold). The owner approves; a pull request he asks for writes them into plan.md.

@@ -9,12 +9,13 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { sentencesOf } from "../sound/measure.ts";
 import { type Pronunciation, spokenText, type VoiceFile } from "./lengths.ts";
 import { ENGINE, speak, speaker, wav, wavSeconds } from "./speak.ts";
 import { SETTINGS, voiceById, VOICES } from "./voices.ts";
 
 interface Script {
-  beats: { id: string; text: string }[];
+  beats: { id: string; text: string; pace?: { seconds: number; sentences: number[] } }[];
 }
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
@@ -70,6 +71,19 @@ export async function beats(root: string, id: string, opts: { voice?: string; fi
   };
   for (const b of script.beats) {
     const spoken = spokenText(b.text, list);
+    if (b.pace) {
+      // A beat with a pace of its own (#510): one file per sentence, each spoken at its own second.
+      let seconds = 0;
+      for (const [i, text] of sentencesOf(b.text).entries()) {
+        const bytes = speak(root, tts, v, SETTINGS, spokenText(text, list));
+        writeFileSync(join(out, `${b.id}.${i + 1}.wav`), bytes);
+        const [from, next] = [b.pace.sentences[i]!, b.pace.sentences[i + 1] ?? b.pace.seconds];
+        if (from + wavSeconds(bytes) > next) console.error(`${b.id}, sentence ${i + 1}: spoken in ${wavSeconds(bytes).toFixed(1)} s, but the next begins ${(next - from).toFixed(1)} s after it; move the beat's sentences apart (pace)`);
+        seconds += wavSeconds(bytes);
+      }
+      file.beats.push({ id: b.id, text: b.text, spoken, seconds: Math.round(seconds * 1000) / 1000 });
+      continue;
+    }
     const bytes = speak(root, tts, v, SETTINGS, spoken);
     writeFileSync(join(out, `${b.id}.wav`), bytes);
     file.beats.push({ id: b.id, text: b.text, spoken, seconds: Math.round(wavSeconds(bytes) * 1000) / 1000 });

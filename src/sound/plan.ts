@@ -17,10 +17,11 @@ import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadScene } from "../scene/command.ts";
-import { type Scene } from "../scene/model.ts";
+import { type Scene, words } from "../scene/model.ts";
 import { readCorrections } from "../studio/corrections.ts";
 import { readSounds, type Sound, soundPath, usable } from "./catalogue.ts";
 import { sceneCues } from "./cues.ts";
+import { sentencesOf } from "./measure.ts";
 import { startsOutOfWords } from "./words.ts";
 import { FADE, musicClips, musicPicks, readMusic, sectionsPlayed, takesOf } from "./music.ts";
 
@@ -46,6 +47,8 @@ export interface Clip {
   end: number;
   /** Decibels against full scale before the mix. */
   gain: number;
+  /** For a sentence of a beat with a pace of its own: its words. */
+  text?: string;
   /** A file of the studio's (the real voice, a sound of the catalogue), or a placeholder. */
   source: { file: string; sha: string } | { placeholder: Placeholder };
   /** A sound cue (#324): its sound, the cue ids it stands for, how long it fades in and out, and, for a gesture, why. */
@@ -86,7 +89,7 @@ export function musicTakes(root: string, script: string): readonly { id: string;
   return [...(picks.size ? [{ id: "picked", label: "Picked", de: "Gewählt", what: "The owner's pick per part, the first take where none" }] : []), ...takesOf(m)];
 }
 
-/** Levels to start from (docs/design/finished-film.md, piece 5): voice on top, music well below, cues between. */
+/** Levels to start from (docs/features/voice-and-sound/): voice on top, music well below, cues between. */
 export const LEVELS = { voice: -3, sound: -14, ambience: -24, sting: -12, music: -16, duck: -12, ramp: 0.3 } as const;
 /** How long a cue fades in and out: short for a sound, long for a bed of ambience. */
 const FADES = { effect: 0.05, sting: 0.02, ambience: 1.5, music: 1 } as const;
@@ -139,6 +142,21 @@ export function planOf(root: string, name: string, s: Scene, take?: string): Sou
   const clips: Clip[] = [];
   let realVoice = 0;
   for (const b of s.beats) {
+    if (b.sentences) {
+      // A beat with a pace of its own (#510): each sentence is a clip at its own second, the rest is the picture's.
+      const texts = sentencesOf(b.text);
+      let real = 0;
+      b.sentences.forEach((from, i) => {
+        const f = voiceFile(root, s.file.script, `${b.id}.${i + 1}`);
+        const len = existsSync(f) ? wavSeconds(readFileSync(f)) : null;
+        if (len !== null) real++;
+        const n = words(texts[i] ?? "");
+        const [start, long] = [b.start + from, len ?? Math.max(0.2, (n / s.file.timing.words_per_minute) * 60)];
+        clips.push({ track: "voice", id: `${b.id}.${i + 1}`, start: Math.round(start * 1000) / 1000, end: Math.round((start + long) * 1000) / 1000, gain: LEVELS.voice, text: texts[i] ?? "", source: len !== null ? { file: f.slice(root.length + 1), sha: sha(f) } : { placeholder: { kind: "murmur", seed: seedOf(`${s.file.script}/${b.id}.${i + 1}/${texts[i]}`), words: n } } });
+      });
+      if (real === b.sentences.length) realVoice++;
+      continue;
+    }
     const f = voiceFile(root, s.file.script, b.id);
     const len = existsSync(f) ? wavSeconds(readFileSync(f)) : null;
     if (len !== null) {

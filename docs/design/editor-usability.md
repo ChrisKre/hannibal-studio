@@ -16,9 +16,7 @@ The editor ran on a copy of the repository in headless Chrome in the cloud, on t
 
 ## What the editor did on 25 December
 
-The five bugs in this table (#384 to #388) were repaired on 26 December; the picture and the rows show the state before. A scene now also opens where it is first on screen, the first part of #389.
-
-![The editor as it opens today: the whole stage, nothing on it, 21 groups in a list](editor/today-open.jpg)
+The five bugs in this table (#384 to #388) were repaired on 26 December; the rows show the state before. A scene now also opens where it is first on screen, the first part of #389.
 
 | Finding | Evidence |
 |---|---|

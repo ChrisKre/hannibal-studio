@@ -269,10 +269,6 @@ The WebAssembly tiles were the same bytes as today's. The shader's tiles differ 
 
 `scratch/editor-perf/gl.ts` draws the ground of `rhone-uebergang` with WebGL2 from the same painted sheets: land, rivers, woods, light, moods, paper. Marks and words are drawn by the studio's own `frame.ts` on a clear canvas above. Missing: realms, coast, path, snow and the relief mood.
 
-![Today's picture left, the prototype right, at "die-insel" and "drueben"](editor-performance/prototype-beside-today.jpg)
-
-*Left today's drawing, right the prototype.*
-
 - **It looks the same.** Over 14 moments, 1280 × 720: mean colour difference 0.87 to 1.07 (ΔE, CIE76; about 2 is where an eye begins to notice), 99 % of pixels under 3.75, at most 0.6 % over 5.
 - **The page hardly works:** 0.2 to 0.5 ms a frame for the ground, 0.1 to 0.8 ms for the marks. The rest is the graphics card's.
 - **Without a graphics card it is not much faster than a repaired Canvas 2D:** about 150 ms a frame at 1280 × 720 and 315 ms at 1920 × 1080, where Canvas 2D without the blur takes 250 to 280 ms and draws more layers.

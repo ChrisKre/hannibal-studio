@@ -218,6 +218,8 @@ export class BlockRenderer {
   private readonly props: Record<Prop["kind"], T.InstancedMesh>;
   private readonly blocks: T.InstancedMesh;
   private readonly marks: T.InstancedBufferAttribute;
+  /** How far each block has fallen: its top darkens with its sides. */
+  private readonly fallen: T.InstancedBufferAttribute;
   /** Each main character's two pictures, loaded before the first picture that shows them. */
   private readonly faces = new Map<string, Promise<T.Texture>>();
   private readonly plates = new Map<string, T.Group>();
@@ -327,12 +329,14 @@ export class BlockRenderer {
     for (let i = 0; i < 24; i++) i >= 8 && i < 12 ? uv.setXY(i, uv.getX(i), 1 - uv.getY(i)) : uv.setXY(i, -1, -1);
     this.marks = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS * 4), 4);
     cube.setAttribute("rect", this.marks);
+    this.fallen = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS), 1);
+    cube.setAttribute("low", this.fallen);
     const mat = two(new T.MeshToonMaterial({ gradientMap: shade, color: 0xffffff }), (q) => {
       q.uniforms.at = { value: sheet };
-      q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;varying vec2 tuv;varying float top;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;");
+      q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;attribute float low;varying vec2 tuv;varying float top;varying float lit;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;lit=1.-.68*low;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", "#include <common>\nuniform sampler2D at;varying vec2 tuv;varying float top;")
-        .replace("#include <map_fragment>", "vec3 mk=vec3(0.);if(top>.5){mk=texture2D(at,tuv).rgb;diffuseColor.rgb=mk;}")
+        .replace("#include <common>", "#include <common>\nuniform sampler2D at;varying vec2 tuv;varying float top;varying float lit;")
+        .replace("#include <map_fragment>", "vec3 mk=vec3(0.);if(top>.5){mk=texture2D(at,tuv).rgb*lit;diffuseColor.rgb=mk;}")
         .replace("#include <color_fragment>", "if(top<.5){\n#include <color_fragment>\n}")
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
     });
@@ -801,13 +805,14 @@ export class BlockRenderer {
     for (let i = 0; i < many; i++) {
       const q = list[i]!;
       this.blocks.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.set(q.L, q.H, q.W)));
-      this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5));
+      this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
+      this.fallen.array[i] = q.fallen ?? 0;
     }
     this.blocks.count = many;
     this.blocks.instanceMatrix.needsUpdate = true;
     this.blocks.instanceColor!.needsUpdate = true;
-    this.marks.needsUpdate = true;
+    this.marks.needsUpdate = this.fallen.needsUpdate = true;
   }
 }
 

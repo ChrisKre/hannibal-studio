@@ -190,7 +190,17 @@
       "see": "Hanno's mark strikes the Gallic camp behind the line; the camp mark flares. The first boats reach the east bank and their marks step ashore in front of the Gallic line while Hanno's line closes in from behind; the Gallic line pushes against both, is thrown back on both sides, then breaks and scatters away from the river. A small caption: 'Polybius: Lager in Brand · Livius: Lager erobert'",
       "facts": [
         "gauls-caught-from-behind"
-      ]
+      ],
+      "pace": {
+        "seconds": 82,
+        "sentences": [
+          1,
+          4.6,
+          13,
+          38.5,
+          68.6
+        ]
+      }
     },
     {
       "id": "drueben",

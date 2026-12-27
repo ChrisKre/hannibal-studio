@@ -10,11 +10,14 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { smooth, smoothLines } from "../web/ground-shapes.ts";
+import { fighters } from "./battle.ts";
 import { GROUND_OF } from "./placement.ts";
 import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
 
 /** How often the film is sampled, seconds. */
 export const STEP = 0.1;
+/** Seconds a block that lands may still be over the water. */
+const ASHORE = 6;
 /** The film's layout: 720 units on the short side, 1280 on the long. */
 const [UW, UH] = [1280, 720];
 
@@ -139,7 +142,17 @@ export function groundSpans(s: Scene, g: DrawnGround, step = STEP): GroundSpan[]
         if (sp) sp.to = t;
         else open.set(key, { group: k.group, element: k.element, mark: k.index + 1, want, from: t, to: t, at: [Math.round(k.x), Math.round(k.y)] });
       }
-      for (const key of [...open.keys()]) if (!bad.has(key)) close(key);
+      // The blocks of a battle stand on land too, but for those just stepping out of a boat.
+      if (s.file.battles.length && i % 5 === 0)
+        for (const k of fighters(s, t)) {
+          if (k.since < ASHORE || !inPicture(m, k.x, k.y) || !waterAt(g, k.x, k.y, m.view.mpu)) continue;
+          const key = `${k.of}#${k.id}`;
+          bad.add(key);
+          const sp = open.get(key);
+          if (sp) sp.to = t;
+          else open.set(key, { group: k.of.split("/")[0]!, element: "block", mark: k.id + 1, want: "land", from: t, to: t, at: [Math.round(k.x), Math.round(k.y)] });
+        }
+      for (const key of [...open.keys()]) if (!bad.has(key) && !(i % 5 && key.includes("/"))) close(key);
     }
     for (const key of [...open.keys()]) close(key);
   }
