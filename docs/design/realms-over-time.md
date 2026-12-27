@@ -105,6 +105,6 @@ Findings, 8 December 2026, on the owner's question whether the events that recol
 
 ## The first snapshot (8 December 2026)
 
-![The campaign stage with the realms of 218 BC](realms/campaign-218.jpg)
+The realms as they are drawn today: [picture](../block-drawing/campaign.jpg).
 
 Thirteen areas in `data/map/realms.json`, all but Ebusus resting on facts from [#201](https://github.com/ChrisKre/hannibal-studio/issues/201) (PR 207). Sharp where the edge is the coast and a fact backs the holder (Sicily, Sardinia, Melita); soft where the shape or the holder is a reading: Corsica (Hoyos alone), Carthage's Africa (how far inland is not said in the library; the Numidian kingdoms are left unfilled), Barcid Spain's inland edge, Italy's northern edge, Massalia, Hiero's part, the Po colonies. The colour is laid with the canvas `color` blend (the side's hue on the ground's own light) and a little multiply; a plain multiply turned both sides brown on the meadow. Woods stay above the fill, as in the reference.

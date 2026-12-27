@@ -86,7 +86,7 @@ export function musicTakes(root: string, script: string): readonly { id: string;
   return [...(picks.size ? [{ id: "picked", label: "Picked", de: "Gewählt", what: "The owner's pick per part, the first take where none" }] : []), ...takesOf(m)];
 }
 
-/** Levels to start from (docs/design/finished-film.md, piece 5): voice on top, music well below, cues between. */
+/** Levels to start from (docs/features/voice-and-sound/): voice on top, music well below, cues between. */
 export const LEVELS = { voice: -3, sound: -14, ambience: -24, sting: -12, music: -16, duck: -12, ramp: 0.3 } as const;
 /** How long a cue fades in and out: short for a sound, long for a bed of ambience. */
 const FADES = { effect: 0.05, sting: 0.02, ambience: 1.5, music: 1 } as const;

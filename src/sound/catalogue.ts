@@ -1,5 +1,5 @@
 /**
- * The sound catalogue (#323, design page docs/design/finished-film.md): every sound effect, ambience, sting and
+ * The sound catalogue (#323, docs/features/voice-and-sound/): every sound effect, ambience, sting and
  * music track a film may use, with where it came from, who made it and a licence that allows videos that earn
  * money. A sound is treated like a source: recorded, hashed, licensed, released.
  *

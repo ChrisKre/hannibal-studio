@@ -10,7 +10,7 @@ The coordinator recommended, and the owner accepted as the direction for this pa
 
 ## What already exists, and what this page adds
 
-Most of the chain was decided on 7 December ([episode-pages-and-pipeline](episode-pages-and-pipeline.md), [decisions](../decisions.md)): the episode file and its status, the episode pages, the visual brief, the 13 steps from outline to release and the owner's six yeses. This page does not reopen any of that. It adds four things:
+Most of the chain was decided on 7 December ([decisions](../decisions.md)): the episode file and its status, the episode pages, the visual brief, the 13 steps from outline to release and the owner's six yeses. This page does not reopen any of that. It adds four things:
 
 1. **The roles as written instructions**: three drafts, one per craft, in [roles/](roles/).
 2. **Tone**: where it is set and how the screenwriter reads it.

@@ -199,7 +199,7 @@ An outside review of the episode 4 script (owner, 17 Dec, thread "Apply feedback
 
 ## 15 December 2026: the finished film, without DaVinci
 
-Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannibal-studio/issues/322) ([finished-film](design/finished-film.md)), all five questions as recommended.
+Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannibal-studio/issues/322) (what came of it: [voice and sound](features/voice-and-sound/README.md), [films](content.md#films-npm-run-film-15-332)), all five questions as recommended.
 
 | Decision | Why |
 |---|---|
@@ -296,7 +296,7 @@ Settled by the owner on the open topic [#322](https://github.com/ChrisKre/hannib
 
 | Decision | Why |
 |---|---|
-| **Close views draw the river's real banks, wide views a smoothed painted line** (owner, 8 Dec, on [#169](https://github.com/ChrisKre/hannibal-studio/issues/169); built in [#176](https://github.com/ChrisKre/hannibal-studio/issues/176); options in [design](design/rivers-and-textures.md)). Close: the river surface from the Copernicus water body mask, only water joined to the river, with round banks. Wide: the computed line simplified and rounded, one stroke per river, painted (damp bank, shallow edge, deep middle, no white edge line). The banks fade into the line as the camera pulls out | The owner disliked the jagged band with a white edge; the river being crossed should look like a river. The banks are today's river, so they go into [What no fact backs](map.md#what-no-fact-backs) when built |
+| **Close views draw the river's real banks, wide views a smoothed painted line** (owner, 8 Dec, on [#169](https://github.com/ChrisKre/hannibal-studio/issues/169); built in [#176](https://github.com/ChrisKre/hannibal-studio/issues/176)). Close: the river surface from the Copernicus water body mask, only water joined to the river, with round banks. Wide: the computed line simplified and rounded, one stroke per river, painted (damp bank, shallow edge, deep middle, no white edge line). The banks fade into the line as the camera pulls out | The owner disliked the jagged band with a white edge; the river being crossed should look like a river. The banks are today's river, so they go into [What no fact backs](map.md#what-no-fact-backs) when built |
 | **Textures from the owner get a trial first** ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)): walls, roofs, wood, papyrus, tinted and lit by our own light, compared with the flat painting | He will supply them later; whether they become part of the look is decided on the trial stills |
 
 ## 7 December 2026: the film is made in the painted look
@@ -375,7 +375,7 @@ Settled by the owner on [#107](https://github.com/ChrisKre/hannibal-studio/issue
 
 ## 7 December 2026: episode pages, the visual brief, and the way from script to video
 
-Settled by the owner on the open topic [#110](https://github.com/ChrisKre/hannibal-studio/issues/110) ([design](design/episode-pages-and-pipeline.md)). The owner agreed to the proposal and followed every recommendation. Nothing is built until a story is labelled `ready`: [#112](https://github.com/ChrisKre/hannibal-studio/issues/112) episode files, [#113](https://github.com/ChrisKre/hannibal-studio/issues/113) visual brief, [#114](https://github.com/ChrisKre/hannibal-studio/issues/114) episode page and series overview, [#115](https://github.com/ChrisKre/hannibal-studio/issues/115) comments into issues, [#116](https://github.com/ChrisKre/hannibal-studio/issues/116) narration.
+Settled by the owner on the open topic [#110](https://github.com/ChrisKre/hannibal-studio/issues/110). The owner agreed to the proposal and followed every recommendation. Nothing is built until a story is labelled `ready`: [#112](https://github.com/ChrisKre/hannibal-studio/issues/112) episode files, [#113](https://github.com/ChrisKre/hannibal-studio/issues/113) visual brief, [#114](https://github.com/ChrisKre/hannibal-studio/issues/114) episode page and series overview, [#115](https://github.com/ChrisKre/hannibal-studio/issues/115) comments into issues, [#116](https://github.com/ChrisKre/hannibal-studio/issues/116) narration.
 
 | Decision | Why |
 |---|---|
@@ -384,7 +384,7 @@ Settled by the owner on the open topic [#110](https://github.com/ChrisKre/hannib
 | **One private page per episode, and one series overview**, rebuilt from the files after every change: status and what it still needs, the script beat by beat with facts, events and inline warnings, open questions, threads, callbacks and links. An Artifact page now, like the book gate page; it moves into the studio app once the editor exists. The first real page is the Alps video, with its outline ([#28](https://github.com/ChrisKre/hannibal-studio/issues/28)) | Works from the phone and already saves comments; the editor comes in step 2 |
 | **The owner's comments and ticks on the page are saved in its store; the daily Read run turns new ones into issues**, in its gate-notes step. It never ticks, approves or changes a status | One run reads the owner's pages; no new schedule |
 | **A visual brief (the storyboard) per script, beat by beat**, in its own file (`content/briefs/ID.json`): stage and extent, camera, what happens, layers, counters and standards, time of day and weather with how sure, effects from the catalogue, words on screen, a source tag per element. Written by the Scene lane, which asks Map for missing ground. **The owner approves it once per episode**, ticking beats he wants changed | A one-line `see` per beat is enough for half a minute, not for twenty; the brief is approved before a scene exists, and an agent builds the scene from it |
-| **The way from script to video** has 13 steps (outline, script, fact-checker, brief, map work, scene, narration, draft film, silent test, release check, final render, final cut in DaVinci, release), listed with who does each in the [design](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video). The owner says yes six times: the episode's question, the storyboard, the scene in the preview, the voice once, the facts before release, and the release | His 8 hours a week go where only he can decide |
+| **The way from script to video** has 13 steps (outline, script, fact-checker, brief, map work, scene, narration, draft film, silent test, release check, final render, final cut in DaVinci, release), listed with who does each (today's steps: [workflow](workflow.md)). The owner says yes six times: the episode's question, the storyboard, the scene in the preview, the voice once, the facts before release, and the release | His 8 hours a week go where only he can decide |
 | **The Export lane owns the narration** (the studio's German text-to-speech, beat lengths from its audio); the Script lane keeps a pronunciation list for names | One lane for one step; no new lane |
 
 ## 7 December 2026: events above facts, files in git with a query index, and what comes first
