@@ -82,6 +82,24 @@ This is worked out from the scenes in the order of the episodes, never written d
 
 Every change needs its event and its fact first, so a map of 212 BC cannot be drawn before Research has read about it. In the five cities tested, 4 of 14 holders have no fact: Capua and Tarentum before they change sides, Syracuse's change in 214 BC and Rome's return to Saguntum. Known in general, not yet read in the project's sources.
 
+## Cities look pinned on the map
+
+The owner's remark of 27 December, and he is right. The cities are 3D models, but they are tiny and low, seen almost straight from above, paler than the land, without surroundings, and their name with its coloured bar is larger than they are.
+
+![Rome and Capua, today above, a test below](places-over-time/cities-grounded.jpg)
+
+Proposal: the model about 1.75 times larger and clearly taller, walls in the land's colours, fields, farmsteads and roads around it, a smaller name without the bar, and the holder shown by the ground (question 4). Drawbacks: cities take more room next to the armies, and the size decided on 26 December changes. Fields and farmsteads are invented and belong on the list of [what no fact backs](../map.md#what-no-fact-backs). In the test the fields are too bright and the roads too jagged.
+
+## Borders that show the relation
+
+Also asked for by the owner: is the neighbour hostile, neutral or friendly?
+
+![Hostile, neutral and friendly border](places-over-time/borders.jpg)
+
+Proposal ([#528](https://github.com/ChrisKre/hannibal-studio/issues/528)): **hostile** is two rows facing each other with stakes and a few watchtowers, **neutral** one plain row, **friendly** two low rows with roads through. Shown only while the story is about that border, and fed by the events like the holders of cities. Two limits: gaps in a border already mean "not sure", so a friendly gap needs a visible road. And we know of no source for a guarded line of towers along a border, so they are a sign and not a claim.
+
+More that would help, in this order: borders that move when land changes hands, rivers as borders where a source says so (the Ebro), forts and colonies at the edge (Placentia, Cremona), names of the realms on the land.
+
 ## Proposed stories
 
 | Order | Story | First needed by |
