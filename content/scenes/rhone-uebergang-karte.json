@@ -436,7 +436,8 @@
           "horse": 9000,
           "facts": [
             "army-over-the-pyrenees",
-            "polybius-sent-home-by-design"
+            "polybius-sent-home-by-design",
+            "goldsworthy-twenty-thousand-lost"
           ],
           "leave": [
             {
@@ -459,7 +460,7 @@
               "why": "Polybius: as many are sent home. Their way is chosen."
             }
           ],
-          "assume": "The other 20,000 foot and 1,000 horse sink into the ground where the army stands: Polybius does not say what became of them."
+          "assume": "The other 20,000 foot and 1,000 horse sink into the ground where the army stands: Polybius does not say what became of them; most were probably stragglers and deserters, Goldsworthy thinks."
         },
         {
           "at": "der-fluss +3",
