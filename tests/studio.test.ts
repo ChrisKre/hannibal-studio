@@ -616,6 +616,7 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
   const dir = inventedProject();
   const { server, url } = await startStudio(dir);
   servers.push(server);
+  // No limit shorter than drive's: without a graphics card a picture takes seconds, and the page answers after it.
   const p = await drive(`${url}?scene=s`, after);
   const free = () => p.value<boolean>("studio.free()");
   const view = () => p.value<{ x: number; y: number; mpu: number }>("studio.view()");
@@ -665,14 +666,14 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
     // #388: the agent's change shows by itself, with whose it was; undo asks before it takes it back.
     await p.value(`studio.apply(${JSON.stringify(rename("Tag 10").ops)})`);
     new Studio(dir).apply([{ op: "set", scene: "s", target: "camera/1", field: "width_km", value: 14 }] as Parameters<InstanceType<typeof Studio>["apply"]>[0], "agent", { note: "näher heran" });
-    await p.until("the agent's change", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 14"), 10);
+    await p.until("the agent's change", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 14"));
     assert.match(await notice("outside"), /Der Agent hat etwas geändert: näher heran/);
     await p.key("z", "KeyZ", 90, 2);
-    await p.until("the question", async () => /vom Agenten: näher heran.*Trotzdem zurücknehmen/s.test(await notice("change")), 10);
+    await p.until("the question", async () => /vom Agenten: näher heran.*Trotzdem zurücknehmen/s.test(await notice("change")));
     assert.equal(widthOf(), 14);
     await press("Ja, zurücknehmen");
-    await p.until("the undo", () => widthOf() === 16, 10);
-    await p.until("the page after it", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 16"), 10);
+    await p.until("the undo", () => widthOf() === 16);
+    await p.until("the page after it", () => p.value<boolean>("studio.scene().file.camera[1].width_km === 16"));
 
     // #387: a server that is gone is said, and stays said; once it is back, trying again makes the change.
     await p.value("window.realFetch = window.fetch; window.fetch = () => Promise.reject(new TypeError('Failed to fetch')); 1");
@@ -683,8 +684,8 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
     await p.value("document.querySelector('#bar input').dispatchEvent(new Event('input')); 1");
     assert.match(await notice("change"), /Nicht gespeichert/, "a redraw does not write over it");
     await press("Nochmal versuchen");
-    await p.until("the change", () => textOf(dir) === "Tag 12", 10);
-    await p.until("the notice to go", async () => (await notice("change")) === "", 10);
+    await p.until("the change", () => textOf(dir) === "Tag 12");
+    await p.until("the notice to go", async () => (await notice("change")) === "");
   } finally {
     p.close();
   }
