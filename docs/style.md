@@ -71,7 +71,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 
 ### The pieces
 
-Size, spacing, mark and movement tell the kinds of troops apart. The planned pieces are listed in `src/scene/block-elements.ts` and shown on the Episode pages under Visual elements, each with test pictures and room for comments.
+Size, spacing, mark and movement tell the kinds of troops apart. The pieces are listed in `src/scene/block-elements.ts`; those not built yet are shown on the Episode pages at the end of Visual elements, each with test pictures and room for comments.
 
 | Piece | Blocks | Block size | Mark | Moves |
 |---|---|---|---|---|

@@ -27,7 +27,7 @@ import { musicTakes, planOf, type SoundPlan, type Track } from "../sound/plan.ts
 import { canEncode, encodeAac, mixdown, renderStems } from "../sound/render.ts";
 import { describe, diff } from "../studio/ops.ts";
 import { readCanvases, readReleases, releaseState, type ReleaseState } from "../scene/release.ts";
-import { BLOCK_ELEMENTS, type BlockElement, replacedBy } from "../scene/block-elements.ts";
+import { type BlockElement, PLANNED } from "../scene/block-elements.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath as catalogueFile, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
 import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
@@ -170,6 +170,7 @@ export interface PagesData {
   elements: ElementView[];
   /** The block style's planned pieces (docs/style.md). */
   blocks: BlockElementView[];
+  legacy: LegacyView | null;
   /** The sound catalogue (#323) with each sound's licence, release and the player's file beside the page. */
   sounds: CatalogueSoundView[];
   /** The storyboard feedback boxes (#158), so the page and the commands share one list. */
@@ -344,7 +345,7 @@ export function pagesData(p: Project, built: string, issues: Issue[] = checkProj
       facts: usedList, events: strings(e.events) ? e.events : [], boards: boardsWithFacts(boardsOf(p.root, id)),
     };
   });
-  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), blocks: blockElementsOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
+  return { built, repo: REPO_URL, episodes, facts, events, elements: elementsOf(p.root), blocks: blockElementsOf(p.root), legacy: legacyOf(p.root), sounds: soundsOf(p.root), feedback: BOXES, series: seriesView(p, episodes, fact) };
 }
 
 /** Where a board's still is published beside the page, and the render it is copied from (`npm run scene -- stills`). */
@@ -459,14 +460,32 @@ export interface ElementView extends Element {
   used: { scenes: string[]; briefs: string[] };
   canvas: { zoom: string; file: string }[];
   no_canvas?: string;
-  /** The block style's pieces that take its place once they are built. */
-  replaced_by: string[];
+  /** The studio draws it today and a scene may name it: what the Visual elements page shows. */
+  in_use: boolean;
   /** The owner's release of its look (#184): released, lapsed (the canvas or version changed) or not released. */
   release: { state: ReleaseState; why: string };
 }
-/** Where a canvas picture is published beside the page, by the element's version, and the render it is copied from. */
-export const canvasPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
+/** Where a canvas picture is published beside the page, by the element's version, as JPEG (the page's size is limited),
+ * and the render it is made from. The old look's pictures are at `legacyPath`: never publish over them. */
+export const canvasPath = (id: string, version: number, zoom: string) => `stills/canvas/${id}/v${version}/${zoom}.jpg`;
 const canvasRender = (root: string, id: string, zoom: string) => join(root, "renders", "elements", id, `${zoom}.png`);
+
+/**
+ * The elements of the painted look (content/elements/legacy.json, #500): a record for the owner on a page of its own.
+ * Nothing in the code or the roles reads it as a model. The pictures live only on the published pages.
+ */
+export interface LegacyView {
+  /** The last day the look was in use; comments up to then are about it. */
+  until: string;
+  elements: { id: string; version: number; what: string; pictures: { zoom: string; file: string }[] }[];
+}
+export const legacyPath = (id: string, version: number, zoom: string) => `stills/elements/${id}/v${version}/${zoom}.png`;
+export function legacyOf(root: string): LegacyView | null {
+  const file = join(root, "content", "elements", "legacy.json");
+  if (!existsSync(file)) return null;
+  const { until, elements } = JSON.parse(readFileSync(file, "utf8")) as { until: string; elements: { id: string; version: number; what: string; pictures: string[] }[] };
+  return { until, elements: elements.map((e) => ({ ...e, pictures: e.pictures.map((zoom) => ({ zoom, file: legacyPath(e.id, e.version, zoom) })) })) };
+}
 
 /** A planned piece of the block style (docs/style.md) with its test pictures beside the page. */
 export interface BlockElementView extends BlockElement {
@@ -475,7 +494,7 @@ export interface BlockElementView extends BlockElement {
 export const blockPicture = (id: string, view: string) => `stills/blocks/${id.replace("block.", "")}-${view}.jpg`;
 const blockSource = (root: string, id: string, view: string) => join(root, "docs", "style", "blocks", `${id.replace("block.", "")}-${view}.jpg`);
 export const blockElementsOf = (root: string): BlockElementView[] =>
-  BLOCK_ELEMENTS.map((e) => ({ ...e, pictures: e.views.filter((v) => existsSync(blockSource(root, e.id, v))).map((view) => ({ view, file: blockPicture(e.id, view) })) }));
+  PLANNED.map((e) => ({ ...e, pictures: e.views.filter((v) => existsSync(blockSource(root, e.id, v))).map((view) => ({ view, file: blockPicture(e.id, view) })) }));
 
 /** The catalogue with the scenes and storyboards that name each element, and the canvas pictures drawn so far. */
 export function elementsOf(root: string): ElementView[] {
@@ -489,7 +508,7 @@ export function elementsOf(root: string): ElementView[] {
   const briefs = read("briefs").map(({ id, v }) => ({ id, els: new Set((v.beats ?? []).flatMap((b: BriefBeat) => (b.cast ?? []).map((c) => c.element))) }));
   return ELEMENTS.map((e) => ({
     ...e,
-    replaced_by: replacedBy(e.id),
+    in_use: !NO_CANVAS[e.id],
     used: { scenes: scenes.filter((x) => x.els.has(e.id)).map((x) => x.id), briefs: briefs.filter((x) => x.els.has(e.id)).map((x) => x.id) },
     canvas: ZOOMS.filter((z) => existsSync(canvasRender(root, e.id, z.id))).map((z) => ({ zoom: z.id, file: canvasPath(e.id, e.version, z.id) })),
     ...(NO_CANVAS[e.id] ? { no_canvas: NO_CANVAS[e.id] } : {}),
@@ -592,15 +611,20 @@ export function writePages(root: string, args: string[]): number {
     }
   if (args.includes("--no-sound")) for (const e of data.episodes) for (const b of e.boards) if (b.sound) b.sound.takes.forEach((t) => (t.file = null));
   if (sounds.size) console.log(`${sounds.size} sound mixes → ${dir}/sound`);
-  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
   // The element canvases (#183), drawn by `npm run elements -- canvas`.
   let canvases = 0;
+  if (data.elements.some((e) => e.canvas.length) && !canEncode()) {
+    console.log("No element pictures on the pages: ffmpeg is not here.");
+    for (const e of data.elements) e.canvas = [];
+  }
   for (const e of data.elements)
     for (const c of e.canvas) {
       mkdirSync(dirname(join(dir, c.file)), { recursive: true });
-      copyFileSync(canvasRender(root, e.id, c.zoom), join(dir, c.file));
+      const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-i", canvasRender(root, e.id, c.zoom), "-q:v", "3", join(dir, c.file)], { encoding: "utf8" });
+      if (r.status !== 0) throw new Error(`${e.id}: ffmpeg could not make the page's picture: ${r.stderr.trim()}`);
       canvases++;
     }
+  writeFileSync(join(dir, "data", "pages.json"), JSON.stringify(data));
   for (const e of data.blocks)
     for (const p of e.pictures) {
       mkdirSync(dirname(join(dir, p.file)), { recursive: true });

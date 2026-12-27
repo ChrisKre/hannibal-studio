@@ -90,6 +90,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 |---|---|
 | Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
 | Scenes made by an agent, the editor | [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
+| Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (open, not decided) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [content formats](docs/content.md); [fact-sources-and-enrichment](docs/design/fact-sources-and-enrichment.md) (open, not decided) |
 | Scripts | [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
 | Episodes, statuses, the visual brief, the way from script to release | [episode-pages-and-pipeline](docs/design/episode-pages-and-pipeline.md), [production-roles](docs/design/production-roles.md) (both decided 7 Dec, largely built; the current steps are in [workflow](docs/workflow.md)) |
