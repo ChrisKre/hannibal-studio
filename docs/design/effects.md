@@ -45,7 +45,7 @@ Arrows say there were archers; a rout says one side fled. An effect therefore na
 
 All for the owner, in [#145](https://github.com/ChrisKre/hannibal-studio/issues/145):
 
-1. May a picture show fighting detail that no source gives, marked as interpretation? The same question for words: [fact-sources-and-enrichment](fact-sources-and-enrichment.md).
+1. May a picture show fighting detail that no source gives, marked as interpretation? The same question for words: [the open question on interpretation](../features/facts-and-library/proposal.md).
 2. Do evidence marks show in the film, or only in the preview and the description?
 3. Are woods invented and marked, as today, or researched for each stage?
 4. Which of the wishes does the Rhône and Alps episode need first?

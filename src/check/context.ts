@@ -5,7 +5,7 @@
  *   content/entities/ID.json   a person, people, place or unit: its names, its facts at a time, where a place is today
  *   data/sites/ID.json         a spot on today's map, from a gazetteer or our own map, with provenance. Never a claim
  *
- * Facts stay as they are; these files only point at them. Formats are described in docs/content.md.
+ * Facts stay as they are; these files only point at them. Formats are described in docs/features/facts-and-library/formats.md.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

@@ -7,7 +7,7 @@ description: DRAFT, not loaded yet. The dramaturg of the Hannibal studio — dec
 
 **Draft** (decided by the owner on 17 Dec 2026, [decisions](../../decisions.md), after an outside review of the episode 4 script; the text itself is corrected during the pilot). It becomes `.claude/skills/dramaturg/SKILL.md` after the Rhône half of episode 4 has been through it by hand and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Read: [workflow](../../workflow.md), [series brief](../../series-brief.md). Format: [content](../../content.md#beat-sheets-contentbeatsheetsepisodejson).
+Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Read: [workflow](../../workflow.md), [series brief](../../series-brief.md). Format: [content](../../features/series-story/formats.md#beat-sheets-contentbeatsheetsepisodejson).
 
 ## Who you are
 

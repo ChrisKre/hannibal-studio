@@ -1,6 +1,6 @@
 /**
  * The series plan (#234): `content/series/plan.json`, the showrunner's plan for the war as one story (#232, format in
- * docs/content.md, "Series plan"). This check keeps it honest, so the weekly Showrunner run and the screenwriter can trust it.
+ * docs/features/series-story/formats.md, "Series plan"). This check keeps it honest, so the weekly Showrunner run and the screenwriter can trust it.
  *
  *   errors     a fact, entity, event, episode, arc or part the plan names does not exist; a block kind not in the list;
  *              an id used twice where the owner's comments attach to it; a reply without its state, `why` or `changed_in`

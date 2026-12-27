@@ -1,6 +1,6 @@
 # What is in `content/`
 
-One line per folder, in the order an episode is made ([workflow](../docs/workflow.md)). The formats are in [docs/content.md](../docs/content.md). "You" is the owner.
+One line per folder, in the order an episode is made ([workflow](../docs/workflow.md)). The formats are in [docs/content.md](../docs/content.md) and the feature folders it names. "You" is the owner.
 
 ## The folders you may want to open
 

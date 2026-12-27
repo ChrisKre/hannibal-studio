@@ -7,7 +7,7 @@
  * A title and a thumbnail's words are claims like a script's sentences: each names the facts it rests on, or says that it
  * is a question or a label. The sources page quotes the free texts (the supporting words of each fact) and cites the
  * owner's books by page only, with the fact's claim as the channel's own paraphrase, never the book's words.
- * Formats are described in docs/content.md.
+ * Formats are described in docs/features/film-and-packaging/formats.md.
  */
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";

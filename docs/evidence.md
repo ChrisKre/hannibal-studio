@@ -55,7 +55,7 @@ The beats of a script, and captions and notes in a scene, name the `facts` they 
 
 ## Sources and documents
 
-A **source** in `content/sources` is one passage, such as Polybius 3.50-56. A **document** is a whole book or article in the library, from which sources take their passages. How a document comes in: [content.md](content.md#documents-library).
+A **source** in `content/sources` is one passage, such as Polybius 3.50-56. A **document** is a whole book or article in the library, from which sources take their passages. How a document comes in: [content.md](features/facts-and-library/formats.md#documents-library).
 
 - Free texts lie in `library/free`, which is in git. The owner's books lie in the private library (`HANNIBAL_LIBRARY`), outside git. From them, a source only gets the document's name and the pages. The words stay in the library.
 - **Scanned pages** are read by machine and contain mistakes, and every passage from them says so.

@@ -6,7 +6,7 @@
  * The status lives here, not on the script: an episode has one status, even with several script drafts.
  * `outline` → `draft` → `review` → `locked` → `published`. `review` is reached when the checks allow it;
  * `locked` and `published` only through a pull request the owner approves (the size rule makes this folder big).
- * Formats are described in docs/content.md.
+ * Formats are described in docs/features/series-story/formats.md.
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
