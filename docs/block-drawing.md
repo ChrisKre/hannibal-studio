@@ -16,6 +16,8 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. `counter.hero` is a main character: the portrait square of the person its `for` names (`data/block-style.json`, `portraits`; so far Hannibal and Publius Scipio, the consul of 218) with a guard of eight round it, four on the campaign map. It always faces the camera; narrower than 60 layout units it shows the picture cut close to the face, and a group's `size` draws it larger. Scene files cannot name the other new pieces yet (Numidians, light troops, single people).
 
+**Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
+
 There is no other look in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
 
 ## The campaign map
