@@ -45,7 +45,7 @@ export const BOXES: readonly Box[] = [
 ];
 const BOX = new Map(BOXES.map((b) => [b.id, b]));
 
-/** A comment as the page saves it in `episodes/ID` (docs/content.md#episode-pages). Older comments have only id, on, text, at. */
+/** A comment as the page saves it in `episodes/ID` (docs/features/episode-pages/formats.md#episode-pages). Older comments have only id, on, text, at. */
 export interface Comment {
   id: string;
   on: string;

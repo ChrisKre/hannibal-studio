@@ -10,7 +10,7 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 |---|---|
 | `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw does not open, and the list says why |
 | Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
-| Films and their cards: `npm run film` | The same ([content](content.md#films-npm-run-film-15-332)) |
+| Films and their cards: `npm run film` | The same ([content](features/film-and-packaging/formats.md#films-npm-run-film-15-332)) |
 | The preview page with the evidence lens, the storyboards on the Episode pages with their pins, the element canvases (`npm run elements -- canvas`) | The same. A pin and a placed thing are reckoned on level ground: at most 1.4 % of the picture's width beside the true spot in four pictures measured. No canvas: volleys, realm names |
 | The stages' own stills: `npm run map -- stills` | The same, with `--realms YEAR` for the campaign map. The Alps stage's four were tested on invented ground only |
 
@@ -67,6 +67,6 @@ As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the gr
 
 - **Not measured on the owner's PC.** The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
 - **Without a graphics card it is slow** (about half a second to two seconds a picture). The editor says so when the browser draws without one.
-- **A film at 4K takes too long without the card**: [content](content.md#what-a-4k-minute-costs). Whether the card may draw it is open.
+- **A film at 4K takes too long without the card**: [content](features/film-and-packaging/evidence/README.md#what-a-4k-minute-costs). Whether the card may draw it is open.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).

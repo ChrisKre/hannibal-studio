@@ -78,7 +78,7 @@ Fidelity rises with the iterations; the owner can stop it at any level. Version 
 
 ### 3. On the episode page, as a board
 
-A **Storyboard** tab on the existing "Episode pages" artifact ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114), [content](../content.md#episode-pages)), beside the script, so each episode has one page:
+A **Storyboard** tab on the existing "Episode pages" artifact ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114), [content](../features/episode-pages/formats.md#episode-pages)), beside the script, so each episode has one page:
 
 - The header above (stages, theme, light, needs, open looks).
 - A grid of **beat cards**, in script order: the still (or stills), the German text, what happens, camera, layers, effects, words on screen, time and weather with how sure, and the source tags (green: verified or compared fact; amber: unverified, DRAFT; red: invented, TEST; grey: guess or reconstruction said on screen).
@@ -93,7 +93,7 @@ The owner asked for "a canvas". A board of cards in a tab gives the same: everyt
 
 1. The scene designer opens a pull request with brief version N, draws its stills and republishes the page.
 2. The owner comments on cards and ticks the ones that are fine.
-3. He sends the round ("Send to the designer"). The Read run's step 7 turns the round into one `lane:scene` story, a `lane:map` story for the ground and a bug for render errors (`npm run storyboard -- round`; built 8 Dec, [#158](https://github.com/ChrisKre/hannibal-studio/issues/158), [content](../content.md#storyboard-feedback)). For the pilot, the thread does it by hand right away instead of waiting for the night.
+3. He sends the round ("Send to the designer"). The Read run's step 7 turns the round into one `lane:scene` story, a `lane:map` story for the ground and a bug for render errors (`npm run storyboard -- round`; built 8 Dec, [#158](https://github.com/ChrisKre/hannibal-studio/issues/158), [content](../features/episode-pages/formats.md#storyboard-feedback)). For the pilot, the thread does it by hand right away instead of waiting for the night.
 4. The scene designer answers every comment in version N+1 in `changes[].replies` (`answered`, or `declined` with why; every must-change is answered or declined), marks the cards it changed (`changed_in`) and the ones he said to keep (`kept`), and tells him with `npm run storyboard -- note`.
 5. When he is content, he asks for approval on the page; his approval of the pull request sets `approved`. Then the scene is built.
 
