@@ -3,5 +3,6 @@
 Throw-away code of workshops: measurements and prototypes, kept only so that their numbers can be repeated. Nothing here is part of the studio, no command uses it, and all but the kit may be deleted once its workshop is decided.
 
 - `blocks/`: **the drawing kit of the block style.** Every picture of the new look is drawn with it ([README](blocks/README.md)). It stays until the renderer can draw the same.
+- `tempo/`, `drills/`: the fights and units of workshop A ([design page](../docs/design/battle-and-units.md)).
 - `block-trial/`: the trial of one 3D renderer on the close Rhône crossing ([design page](../docs/design/block-renderer-trial.md)); the close ground of the kit.
 The measurements of the editor workshop (`editor-perf/`) were removed on 26 December 2026; they are in git at `fefc4a6`.

@@ -12,6 +12,7 @@ import { dirname, join, resolve } from "node:path";
 import { createInterface } from "node:readline/promises";
 import { fileURLToPath } from "node:url";
 import { beatSources, checkFact, checkProject, copiedFromPrivate, type Fact, type Issue, privateLibrary, Project, type Review, type Script, scriptHash, sentences, type Source, VERDICTS } from "../check/content.ts";
+import { missingIssue, type PullRequest } from "../check/names-issue.ts";
 import { type ChangedFile, classify, type ReadFile } from "../check/size.ts";
 import { rebuild } from "../library/fetch.ts";
 import { map } from "../map/command.ts";
@@ -579,6 +580,13 @@ function showProposals(args: string[]): number {
   return 0;
 }
 
+/** `names-issue`: reads a pull request (GitHub's JSON) on stdin; exit code 1 if it names no issue. CI runs it. */
+function namesIssue(): number {
+  const wrong = missingIssue(JSON.parse(readFileSync(0, "utf8")) as PullRequest);
+  console.log(wrong ?? "The pull request names its issue, or comes from a routine.");
+  return wrong ? 1 : 0;
+}
+
 /**
  * `size`: reads a pull request's changed files (GitHub's list, as JSON) on stdin, prints `small` or `big`, then why.
  * CI runs it from the base branch, so a pull request cannot change the rule that judges it.
@@ -622,6 +630,7 @@ const code =
   : cmd === "seen" ? seen(rest)
   : cmd === "proposals" ? showProposals(rest)
   : cmd === "size" ? size(rest)
+  : cmd === "names-issue" ? namesIssue()
   : cmd === "pages" ? writePages(ROOT, rest)
   : cmd === "sound" ? soundCommand(ROOT, rest)
   : cmd === "sounds" ? await soundsCommand(ROOT, rest)
@@ -634,5 +643,5 @@ const code =
   : cmd === "film" ? await (await import("../film/film.ts")).film(ROOT, rest)
   : cmd === "preview" ? await previewWith(rest)
   : cmd === "studio" ? await studioCommand(ROOT, rest)
-  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT|sound:ID [NOTE], sounds [--json]|record ID…|fetch [ID…]|freesound ID PAGE, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--light day|evening|golden], preview [SCENE], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, package EPISODE OUT [--no-thumbnails], storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json");
+  : fail("Commands: check [FILE…], status, queue [N], compare FACT…, sources, packet FACT…|EVENT…|--unverified, verdict FILE, find [--place P] [--who E] [--topic T] [--campaign C] [--day 1-9] [--from 218-09] [--to 218-12] [--json], timeline [same], uses FACT…, seen EPISODE [outline|script], script-packet SCRIPT|FILE, review FILE, sign FACT, release ELEMENT|sound:ID [NOTE], sounds [--json]|record ID…|fetch [ID…]|freesound ID PAGE, library rebuild [DOC…]|add DOC INFO.json|pages DOC [--ocr], map fetch|build|route|stills, scene times|stills SCENE [--light day|evening|golden], preview [SCENE], film SCRIPT [--from S] [--to S] [--size WxH] [--workers N] | film cards EPISODE [CARD…], voice list|beats SCRIPT [--voice V] [--final]|samples SCRIPT BEAT…, studio [list|inspect|op|history|undo|redo|discard|check|still|clip], pages OUT [--no-sound], sound plan|wav|pick|lessons, package EPISODE OUT [--no-thumbnails], storyboard round STORE.json|note BRIEF|lessons BRIEF|series STORE.json, elements [--json] | canvas [ID…], place BRIEF, proposals [--json], size [--base SHA --head SHA] < FILES.json, names-issue < PULL.json");
 process.exit(code);

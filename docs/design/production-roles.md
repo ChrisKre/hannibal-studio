@@ -60,7 +60,7 @@ The owner asked whether the map designer needs a style document per episode. **R
 | `standards` | Who is a portrait, who a round piece (26 Dec; before: which rank of standard) | Hannibal a portrait with his guard; Hanno a round piece |
 | `needs` | What the ground lacks, each one an issue for the Map lane | Rhône stage with river width; boats and rafts as signs; the far bank's Gauls' camp |
 | `effects` | Which effects from the catalogue the episode uses, and how often | Arrows once, at the crossing |
-| `open` | Looks still open in style.md that this episode touches, with their issue | Whether standards stay (#143); tags in film (#145) |
+| `open` | Looks still open in style.md that this episode touches, with their issue | Tags in film (#145) |
 
 So the map designer always has one place to look per episode, the scene designer fills it, and the owner sees it at the top of the storyboard tab.
 
