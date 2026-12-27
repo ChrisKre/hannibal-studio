@@ -1,73 +1,51 @@
-# Design topic: effects a scene can call
+# Effects: what a scene can call
 
-**Status: open.** What an effect may show beyond its fact, whether tags show in the film and which effects a video needs first are tracked by [#145](https://github.com/ChrisKre/hannibal-studio/issues/145). The owner liked every effect listed here in the mock-up films of 6 and 7 December 2026. They were drawn on the older, flat map; in the [block style](../style.md) each has to be drawn again, and wherever the list says counter, read unit of blocks. Built for the flat map: arrows, fights, volleys, smoke, falls and highlights ([content](../content.md#scenes-contentscenesidjson)).
+What happens over the ground in the [block style](../style.md): what is built, what is wished for, and what is still open. Fights, wounds and flight belong to [battles and units](battle-and-units.md), the look of fire and smoke to the [style guide](../style.md#ink-plus-depth), the words of a scene file to the [content formats](../content.md#scenes-contentscenesidjson).
 
-## Effects
+An effect follows from its second and a few numbers (where, when, how strong) alone, so the same second always gives the same picture.
 
-Each is a pure function of its second and a few numbers (where, when, how many, how strong), so it fits the rule that a frame follows from the scene file and its second alone.
+## Built
 
-| Group | Effect | What the viewer sees |
+| Effect | In a scene file | What the viewer sees |
 |---|---|---|
-| Fight | Arrow volley | Arcs with ground shadows; arrows stay stuck; dust at each landing |
-| Fight | Hit and wear | A counter that is hit shakes; scratches and chipped corners build up |
-| Fight | Melee | Overlapping counters push back and forth; sparks, dust, pulsing crossed swords |
-| Fight | Break | A counter cracks, splits, greys out and leaves debris |
-| Fight | Rockfall | Rocks bounce down the slope; dust at each bounce; scree scars |
-| Fight | Fall | A counter tips, shrinks and fades over the edge (exists in the scene model) |
-| Fight | Charge | Speed lines, dust trail, impact ring, camera shake |
-| Fight | Rout | A counter dissolves into fleeing dots |
-| Fight | Wheel and envelop | Blocks turn in on a flank; horse rides round the rear |
-| Movement | Bottleneck | A stream of dots slows and squeezes at a narrow place |
-| Movement | Thinning column | Stragglers drop out and turn grey |
-| Movement | Supply train | Pack animals in a dust haze |
-| Movement | Drop in | Counters appear line by line with a small bounce |
-| Map | Night sweep | Night runs across the map, then lifts |
-| Map | Valley fog | Fog fills the ground below a height line and thins |
-| Map | Camp | Tents pop up and glow at night |
-| Map | Snow line | The line sinks down the heights; flakes drift at three depths |
-| Map | Territory | A colour spreads like ink, faster along valleys than over ridges, with a light frontier |
-| Map | Ink reveal | The route is inked with a wet head; a label writes itself out of a blur |
-| Map | Region name | A wash blooms and a large translucent name fades in |
-| Map | Tilted flight | The painted map over the real heights in 2.5D; counters on poles |
-| Story | Date scroll | Year and day top left; turns over when the day changes |
-| Story | Source card | A card with the passage and the fact slides in |
-| Story | Two sources | A pin and a card per writer, and a sign that they differ |
-| Story | Quotation | The source's own words write themselves |
-| Story | Running counter | A number and a bar run down with what the map shows |
-| Story | Height profile | An inset of the route's heights with a moving marker |
-| Story | Evidence tag | Green: rests on a compared fact. Red: shown without a source |
-| Camera | Shake | A short jolt on an impact |
-| Camera | Push in to a portrait | The lead counter opens into a medallion |
-| Camera | Split screen | Two places in one picture behind a slanted edge |
-| Camera | Burn cut | The old picture burns away to the next scene |
+| Fire | group, element `fire` | Soft flames and the light they throw on the ground |
+| Fire with smoke | group, element `blaze` | The same, with smoke that rises and drifts east |
+| Burning camp | a `fire` or `blaze` that stands in a `camp` | The camp's tents burn and char |
+| Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
+| Strike | `flashes` | A burst of light and a ring that widens |
+| Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
+| Movement | `arrows` | An arched arrow that grows |
+| Highlight | `highlights` | A warm glow runs along a line, such as a river |
+| Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
+| Night, danger, relief | `moods` | Moonlight; the edges darken; a warm light |
 
-Not built: cavalry as a spreading fan, formations that change shape, a zoom from a globe (no world map data), a lake glint, a folding map.
+![Camps whole and burning](../block-drawing/camps.jpg)
+
+How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
+
+**In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
+
+## Wished for, not built
+
+The owner liked these in the mock-up films of 6 and 7 December 2026, on the older flat map. Each would have to be drawn anew in blocks, and only when a video needs it.
+
+| Group | Effects |
+|---|---|
+| March | A stream that slows at a narrow place; stragglers that drop out; a supply train in dust |
+| Mountains | Rocks that roll down the slope; fog in the valleys; a snow line that sinks |
+| Map | Night that runs across the map; a colour that spreads like ink over land that changes hands; a region's name that fades in |
+| Story | A card with the passage; two cards where the sources differ; a quotation that writes itself; a number that runs down; the route's heights as a small profile |
+| Camera | A jolt on an impact; a push in to a portrait; two places in one picture; a cut that burns away |
 
 ## Effects make claims
 
-Arrows say there were archers; a rout says one side fled. The mock-ups therefore tagged every clip.
+Arrows say there were archers; a rout says one side fled. An effect therefore names its facts, or says that it is assumed. The preview's evidence lens shows which is which. What is invented in every picture (woods, wind, the plan of a camp) is listed in [map](../map.md#what-no-fact-backs).
 
-| Shown | Standing | Basis |
-|---|---|---|
-| Rockfall | Backed | `rocks-rolled`, compared |
-| Charge from the slope, rout | Backed | `hannibal-charges-down`, `allobroges-routed`, compared |
-| Camp on the summit | Backed | `nine-days-up`; tents and fog are picture, not source |
-| Snow lying / snow falling | Backed; falling is Livy only | `snow-lying-on-summit`, `livy-snowfall-on-summit` |
-| View of Italy at two places | Backed, writers differ | `view-of-italy`, `livy-view-on-the-march` |
-| Arrow volleys | Guess | No fact names archers |
-| Melee details | Guess | `column-attacked` says they attacked, not how |
-| Army numbers running down | Unverified | Not in the fact base |
-| Territories and frontiers | Invented | Test content |
-| Woods | Invented | Noise |
+## Open
 
-How far a picture may go beyond its fact is the same question as marked interpretation in [the open question on interpretation](../features/facts-and-library/proposal.md).
+All for the owner, in [#145](https://github.com/ChrisKre/hannibal-studio/issues/145):
 
-## Open questions
-
-| Question | Who decides |
-|---|---|
-| May fighting detail no source gives be shown as marked interpretation? | Owner, with #46 and [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) |
-| Are evidence tags visible in the film, or only in the preview and the description? (The time plate is hidden in the film.) | Owner, #145 |
-| Woods: invented and marked, or researched per stage? | Owner, #145 |
-| Which effects does the Rhône and Alps episode need first, and how long may each last? | Owner, from the script, #145 |
-| Sound, pacing (effects per beat), vertical cuts and thumbnails | Not looked at yet |
+1. May a picture show fighting detail that no source gives, marked as interpretation? The same question for words: [the open question on interpretation](../features/facts-and-library/proposal.md).
+2. Do evidence marks show in the film, or only in the preview and the description?
+3. Are woods invented and marked, as today, or researched for each stage?
+4. Which of the wishes does the Rhône and Alps episode need first?

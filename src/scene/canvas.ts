@@ -52,7 +52,7 @@ const REALM_CUTS: Record<string, { far: [number, number, number]; middle: [numbe
 const realmProjection = (): Projection => JSON.parse(readFileSync(new URL(`../../data/map/${REALM_STAGE}.json`, import.meta.url), "utf8")).projection;
 
 /** Which group kinds an element draws as, per side (the drawing code still keys on the old kinds). */
-const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
+const GROUPED = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
 const sidesOf = (e: Element): string[] => (e.sides === "any" ? [...SIDES] : [...e.sides]);
 
 /** Twelve words a beat: about six seconds at the film's pace, so each cut holds still for its picture. */
@@ -98,17 +98,19 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
   const sides = people ? people.map(([, p]) => p.side) : sidesOf(e);
   const col = (i: number, n: number) => (n === 1 ? 0 : -0.3 + (0.6 * i) / (n - 1));
   const sizeP = e.params.find((p) => p.name === "size");
-  const rows: { label: string; size?: number; facings?: number[] }[] = [{ label: "" }];
+  const rows: { label: string; size?: number; facings?: number[]; burns?: boolean }[] = [{ label: "" }];
   if (sizeP?.range) rows.push({ label: `size ${sizeP.range[0]}`, size: sizeP.range[0] }, { label: `size ${sizeP.range[1]}`, size: sizeP.range[1] });
   if (e.params.some((p) => p.name === "facing")) rows.push({ label: "facing 0 · 90 · 180 · 270", facings: [0, 90, 180, 270] });
+  if (e.id === "camp") rows.push({ label: "burning", burns: true });
   const rowY = (r: number) => 0.12 - (0.26 * r) / Math.max(1, rows.length - 1) - (rows.length === 1 ? 0.06 : 0);
   if (GROUPED.has(e.id)) {
-    const count = e.count_means === "nothing" ? 3 : e.id === "fire" ? 3 : 1;
+    const count = e.count_means === "nothing" ? 3 : 1;
     rows.forEach((row, r) => {
       const cells = row.facings ? row.facings.map((f) => ({ side: sides[0]!, facing: f })) : sides.map((side) => ({ side, facing: 90 }));
       cells.forEach((c, i) => {
         const x = col(i, cells.length);
         const keys = ZOOMS.map((z) => ({ at: z.id, line: [at(x - 0.03, rowY(r), z.km), at(x + 0.03, rowY(r), z.km)], facing: c.facing, alpha: 1 }));
+        if (row.burns) s.groups!.push({ id: `fire${r}-${i}`, element: "blaze", side: "neutral", count: 1, basis: "invented", note: "canvas", keys });
         s.groups!.push({ id: `r${r}-${i}`, element: e.id, side: c.side, ...(people ? { for: people[i]![0] } : {}), count, basis: "invented", note: "canvas", ...(row.size ? { size: row.size } : {}), keys });
       });
     });
