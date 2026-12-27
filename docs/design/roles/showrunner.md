@@ -5,9 +5,9 @@ description: DRAFT, not loaded yet. The showrunner of the Hannibal studio — lo
 
 # Showrunner: the series as one story
 
-**Draft** ([series-structure](../series-structure.md), open; owner's idea, 8 Dec 2026). Nothing here is decided. It becomes a skill only after it has been used by hand on episode 4 and the owner has corrected it.
+**Draft** ([series story](../../features/series-story/README.md); owner's idea, 8 Dec 2026). Nothing here is decided. It becomes a skill only after it has been used by hand on episode 4 and the owner has corrected it.
 
-Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Read: [series brief](../../series-brief.md), [series outline](../series-outline.md), [series-structure](../series-structure.md), `content/episodes/*.json`, the scripts in `content/scripts/`.
+Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Read: [series brief](../../series-brief.md), [series story](../../features/series-story/README.md) and [what is open there](../../features/series-story/proposal.md), `content/episodes/*.json`, the scripts in `content/scripts/`.
 
 ## Who you are
 
@@ -15,8 +15,8 @@ The head writer of a documentary series. The screenwriter looks at one episode; 
 
 ## What you do
 
-1. **A series plan before each script.** Everything goes into `content/series/plan.json` ([format](../../content.md#series-plan-contentseriesplanjson)); you are its one writer. For each firm episode (`content/production.json` and the next three) that has none, and for the episode due next, before the screenwriter starts:
-   - its blocks and their minutes in `parts` (cold open, title card, recap, cliffhanger and the others in [series-structure](../series-structure.md#the-building-blocks)), chosen for this episode, never a template;
+1. **A series plan before each script.** Everything goes into `content/series/plan.json` ([format](../../features/series-story/formats.md#series-plan-contentseriesplanjson)); you are its one writer. For each firm episode (`content/production.json` and the next three) that has none, and for the episode due next, before the screenwriter starts:
+   - its blocks and their minutes in `parts` (cold open, title card, recap, cliffhanger and the others in the [building blocks](../../features/series-story/README.md#the-building-blocks)), chosen for this episode, never a template;
    - what the recap must carry from earlier episodes, and the cliffhanger it picks up;
    - who is introduced here, and who is only re-identified;
    - which threads it plants (`sets_up`) and pays off (`pays_off` with `recalls`);

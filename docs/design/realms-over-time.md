@@ -8,7 +8,7 @@ How realms are drawn is decided: colour that fades inwards from a border of smal
 
 8 December 2026, with a still from a reference channel: Rome's lands in red and Carthage's in another colour, filled over the campaign map, with labels and standards on top. He asks what it takes to be historically correct, how to track it over time, whether it is a layer of its own, and what else is needed.
 
-Earlier notes: political colour fills were among his reference-look wishes on 6 December (`docs/style.md`); the library design ([book-ingest-and-fact-labels](book-ingest-and-fact-labels.md#images-and-maps)) already says a modern map is a reading, not a witness, and that two modern maps of 218 BC disagree on Carthage's Africa.
+Earlier notes: political colour fills were among his reference-look wishes on 6 December (`docs/style.md`); the library's notes on maps ([facts and library](../features/facts-and-library/proposal.md#maps-and-pictures-as-sources-77)) already says a modern map is a reading, not a witness, and that two modern maps of 218 BC disagree on Carthage's Africa.
 
 ## What "historically correct" can mean here
 
@@ -98,7 +98,7 @@ How they combine: the claim gives the colour, our coast and heights give the nat
 
 Findings, 8 December 2026, on the owner's question whether the events that recolour the map are tracked, by day.
 
-- **Keyed to events, not to dates.** The fact base already has the pieces: an event has a `when` with how sure it is, and an entity (a people, a town) can carry a fact `{ "fact", "at": EVENT, "from", "to" }` for the time it holds, allegiance included ([content](../content.md#entities-contententitiesidjson)); `saguntum-friend-of-rome` holds from 220 to 219 already. So "Capua goes over" is an event, Capua's side is a fact on the entity that starts at that event, and the realms layer recolours when the scene reaches that event. A scene's beat names the event, and the colour changes on that beat, whatever the calendar says.
+- **Keyed to events, not to dates.** The fact base already has the pieces: an event has a `when` with how sure it is, and an entity (a people, a town) can carry a fact `{ "fact", "at": EVENT, "from", "to" }` for the time it holds, allegiance included ([content](../features/facts-and-library/formats.md#entities-contententitiesidjson)); `saguntum-friend-of-rome` holds from 220 to 219 already. So "Capua goes over" is an event, Capua's side is a fact on the entity that starts at that event, and the realms layer recolours when the scene reaches that event. A scene's beat names the event, and the colour changes on that beat, whatever the calendar says.
 - **By day only where a source gives the day.** The ancient writers mostly give the year (often the consular year), sometimes the season, rarely a day. Cannae has a Roman calendar date (Livy, Gellius, Macrobius), which is not a day in our calendar without a reckoning. Most changes of side (the towns of the south after Cannae, Livy 22.61) are given only as "after the battle" or "in that year". So each change carries the precision its passage gives (`year`, `season`, `after EVENT`, `day`), and the order of events matters more than the day.
 - **The yearly snapshots of the routine (#202)** are then just the state at the end of each year; a scene uses the state at its event, which can fall between two snapshots.
 - **Wars won and treaties** (the peace of 241 and the loss of Sicily, Sardinia in 238, the treaty of 201) are events like any other, with the treaty's terms as facts.

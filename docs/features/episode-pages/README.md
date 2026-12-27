@@ -43,5 +43,5 @@
 
 ## Other features
 
-- **Needs:** [episodes](../../content.md#episodes-contentepisodesidjson), [the series plan](../../content.md#series-plan-contentseriesplanjson), [scripts](../../content.md#scripts-contentscriptsidjson) and their [reviews](../../content.md#reviews-contentreviewsscriptjson), [storyboards](../../content.md#briefs-contentbriefsidjson), [elements](../../content.md#elements), [voice and sound](../voice-and-sound/README.md).
+- **Needs:** [episodes](../series-story/formats.md#episodes-contentepisodesidjson), [the series plan](../series-story/formats.md#series-plan-contentseriesplanjson), [scripts](../series-story/formats.md#scripts-contentscriptsidjson) and their [reviews](../series-story/formats.md#reviews-contentreviewsscriptjson), [storyboards](../../content.md#briefs-contentbriefsidjson), [elements](../../content.md#elements), [voice and sound](../voice-and-sound/README.md).
 - **Used by:** the storyboard's next version, which answers the comments, and the [owner's corrections](../../content.md#the-owners-corrections-teach-the-agent-contentcorrectionsbriefjson-260).

@@ -2,7 +2,7 @@
  * The evidence rules, in one place. `studio check`, the editing hooks and the pre-commit hook all call these,
  * so a rule cannot be bypassed by editing through the shell instead of the editor.
  *
- * Formats are described in docs/content.md.
+ * Formats: docs/content.md and the feature folders it names.
  */
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";

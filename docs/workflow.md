@@ -68,7 +68,7 @@ What changed on 17 December: the episode's question, its series plan and its bea
 | A book may be read (its gate) | `content/queue.json`, a gate issue per book | Given for the books in the queue |
 | The voice | Samples page | Picked |
 | The look of an element, and a sound | `npm run release -- ELEMENT` or `sound:ID`, in your own terminal | Per element and sound; lapses when it changes |
-| The series brief and the series outline | [series-brief](series-brief.md), [series-outline](design/series-outline.md) | Stand until you change them |
+| The series brief and the outline of the 30 episodes | [series-brief](series-brief.md), the overview of the Episode pages ([series story](features/series-story/README.md)) | Stand until you change them |
 
 ### Choices, not approvals
 
@@ -96,7 +96,7 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 9 | Release check | The owner | `content/checks/`; the episode goes to `locked` | — | **4 Release** |
 | 10 | Final render, packaging, upload | Export; the owner | The upload file, the sources page; the episode goes to `published` | Code: identical renders | With 4 |
 
-Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](content.md#episodes-contentepisodesidjson). When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
+Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](features/series-story/formats.md#episodes-contentepisodesidjson). When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
 
 ## Who is who
 

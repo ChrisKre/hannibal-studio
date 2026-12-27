@@ -466,7 +466,7 @@ export function tileCorner(id: string): { west: number; south: number } {
 
 /**
  * A stage's names, each with its spot from `data/sites/` and its grade. A name is `certain` only where the entity it
- * stands for is identified with that very site as certain, which takes a fact (docs/content.md); every other name
+ * stands for is identified with that very site as certain, which takes a fact (docs/features/facts-and-library/formats.md); every other name
  * rests on the gazetteer alone.
  */
 export function placesOf(root: string, cfg: StageConfig, inputs: Record<string, string> = {}): { id: string; label: string; grade: "certain" | "gazetteer"; lon: number; lat: number; from: string }[] {

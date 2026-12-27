@@ -5,7 +5,7 @@ description: Turn ancient source passages into facts for the Hannibal studio —
 
 # Research: from passage to facts
 
-Binding rules: [evidence.md](../../../docs/evidence.md). Formats: [content.md](../../../docs/content.md). This skill is the working order, learned on Polybius 3.50–54 (step 1.2).
+Binding rules: [evidence.md](../../../docs/evidence.md). Formats: [facts and library](../../../docs/features/facts-and-library/formats.md). This skill is the working order, learned on Polybius 3.50–54 (step 1.2).
 
 ## 1. Get the texts in
 
@@ -41,11 +41,11 @@ What step 1.2 found by doing this, and would have missed otherwise:
 One file per claim in `content/facts/`, with `"status": "placeholder"` until compared.
 
 - **The claim is no larger than its words.** If you need "they marched along the Isère", and the words say "the river", the claim is "the river". Never widen a claim to fit a script.
-- **Quote the shortest exact words** that carry the claim, several quotes if needed, each a substring of the passage. For the owner's books the words go into `HANNIBAL_LIBRARY/words/FACT.json`, never into the fact ([content](../../../docs/content.md#facts-contentfactsidjson)). Where a translation could mislead, quote the original as well (or only), and say so in the `hook`.
+- **Quote the shortest exact words** that carry the claim, several quotes if needed, each a substring of the passage. For the owner's books the words go into `HANNIBAL_LIBRARY/words/FACT.json`, never into the fact ([content](../../../docs/features/facts-and-library/formats.md#facts-contentfactsidjson)). Where a translation could mislead, quote the original as well (or only), and say so in the `hook`.
 - **Rivals:** where another writer says something else, write that as its own fact and link both through `disputed_by`. Example: `view-of-italy` (Polybius: on the summit) and `livy-view-on-the-march` (Livy: a promontory, the next morning).
 - **Open questions** are facts too (`"kind": "open question"`), with the words that raise them: what the text does not settle, what needs a modern scholar, what must be calculated (e.g. which days "the setting of the Pleiades" means: compute it, do not borrow a date from memory).
 - **Hooks** say why a viewer would care, and are only as strong as the text. A hook may point out a translation's mistake when the library shows it.
-- **Every fact gets an event.** Add it to the `facts` of the event it tells, or write a new event; if it fits none, say why in `content/unlinked.json` (`outside`). A fact without an event reaches no episode ([content](../../../docs/content.md#every-fact-has-an-event-contentunlinkedjson)).
+- **Every fact gets an event.** Add it to the `facts` of the event it tells, or write a new event; if it fits none, say why in `content/unlinked.json` (`outside`). A fact without an event reaches no episode ([content](../../../docs/features/facts-and-library/formats.md#every-fact-has-an-event-contentunlinkedjson)).
 - Never write modern scholarship as fact without its text in the library. "Scholars think…" needs a source like anything else.
 
 ## 4. Compare
