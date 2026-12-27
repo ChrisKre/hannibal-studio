@@ -39,6 +39,12 @@ So there are **two new pieces, not seven**: rampart and wall. Bulwark, palisade,
 
 ![A narrow way: a column between two heights](troops-in-terrain/pass.jpg)
 
+### Straight rows on uneven ground
+
+The owner found the units on the hill cluttered (27 December). Three things bent them: a bump lifts a block up the picture, because the camera looks down slanted; every block tilted with the slope right under it; and waiting blocks drifted as much as fighting ones. Now ([#531](https://github.com/ChrisKre/hannibal-studio/issues/531)) a unit keeps its rows straight for the eye, leans only with the wide shape of the land, and stands nearly still while it waits. Each block still stands on the real ground.
+
+![Before and after, on a hill and in a narrow way](troops-in-terrain/rows.jpg)
+
 **What does not work yet.** Seen from the high camera a hill hardly looks high. In the left picture above only the shadow and the bare rock tell it. The light should come lower for such scenes, and the camera should start farther down the valley side. Not tried.
 
 ## Wide map and close view

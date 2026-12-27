@@ -149,7 +149,7 @@ export const KIND_ELEMENT: Record<GroupKind, { element: string; side: Side; for?
 };
 /** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
 const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
-const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire"]);
+const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
 
 /** A group with its element, side and kind all filled in; an element not in the catalogue, or a side it may not have, is refused. */
 export function whoAndWhat(g: Group): Group {
@@ -180,7 +180,7 @@ function kindOf(element: string, side: Side, who?: string): GroupKind {
   if (element === "ship") return "ships";
   if (element === "elephant") return "elephants";
   if (element === "horse") return "horses";
-  if (element === "fire") return "fire";
+  if (element === "fire" || element === "blaze") return "fire";
   if (side === "rome") return "romans";
   if (side === "gauls") return who === "allobroges" ? "allobroges" : "gauls";
   return who === "hanno" ? "hanno" : "carthaginians";

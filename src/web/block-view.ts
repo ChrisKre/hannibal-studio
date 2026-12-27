@@ -1,6 +1,6 @@
 /**
  * A scene's picture in the block style (#435): the ground and what stands on it from WebGL (blocks.ts), and over it, flat,
- * what is ink and not a thing: wakes, rings on the water, lead lines, fires, strikes, smoke, arrows, highlights, words.
+ * what is ink and not a thing: wakes, rings on the water, lead lines, the glow of fires, strikes, arrows, highlights, words.
  * Stills, the pages and the film call it the same way, through drawFrame (frame.ts).
  */
 import style from "../../data/block-style.json" with { type: "json" };
@@ -11,7 +11,7 @@ import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
-import { drawArrow, drawHighlight, drawShot, drawSmoke, drawStrike } from "./effects.ts";
+import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -294,20 +294,18 @@ export class BlockView {
       x.quadraticCurveTo((a[0] + d[0]) / 2, (a[1] + d[1]) / 2 + 5 * fine, ...d);
       x.stroke();
     }
-    for (const f of p.flat.fires) {
+    // What a fire lights round it; its flames are in the picture itself.
+    for (const f of p.camps.glows) {
       const [X, Y] = this.r.px(f.x, f.y, f.z);
-      const flicker = 0.78 + 0.22 * Math.sin(t * 9.1 + f.id * 1.7) * Math.sin(t * 5.3 + f.id * 0.9);
+      const r = (f.r / p.view.mpu) * u;
+      const flicker = 0.85 + 0.15 * Math.sin(t * 3.1 + f.id * 1.7) * Math.sin(t * 1.9 + f.id * 0.9);
+      const g = x.createRadialGradient(X, Y, 0, X, Y, r);
+      g.addColorStop(0, `rgba(255, 140, 50, ${(0.2 * flicker * f.alpha).toFixed(4)})`);
+      g.addColorStop(1, "rgba(255, 90, 20, 0)");
       x.save();
-      x.globalAlpha = f.alpha;
       x.globalCompositeOperation = "lighter";
-      for (const [r, a] of [[30, 0.35], [9, 0.95]] as const) {
-        const g = x.createRadialGradient(X, Y, 0, X, Y, r * u);
-        g.addColorStop(0, `rgba(255, 214, 130, ${(a * flicker).toFixed(4)})`);
-        g.addColorStop(0.35, `rgba(240, 120, 40, ${(a * 0.6 * flicker).toFixed(4)})`);
-        g.addColorStop(1, "rgba(200, 60, 20, 0)");
-        x.fillStyle = g;
-        x.fillRect(X - r * u, Y - r * u, 2 * r * u, 2 * r * u);
-      }
+      x.fillStyle = g;
+      x.fillRect(X - r, Y - r, 2 * r, 2 * r);
       x.restore();
     }
   }
@@ -317,7 +315,6 @@ export class BlockView {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
     for (const f of m.flashes) drawStrike(ctx, ...this.px([f.x, f.y]), f.age, u);
     ctx.globalAlpha = 1;
-    for (const s of m.smoke) drawSmoke(ctx, ...this.px([s.x, s.y]), s.age, s.fade, u);
     for (const a of m.arrows) drawArrow(ctx, this.px(a.from), this.px(a.to), a.grow, u, INK.halo, INK.name);
     for (const l of m.highlights ?? []) drawHighlight(ctx, l.points.map((p) => this.px(p)), l.grow, l.alpha, m.t, u);
     for (const s of m.shots ?? []) drawShot(ctx, ...this.px(s.from), ...this.px(s.to), s.u, s.stuck, s.seed, u);
