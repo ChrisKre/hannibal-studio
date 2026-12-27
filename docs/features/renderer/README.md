@@ -1,8 +1,16 @@
-# How the studio draws blocks
+# Renderer
 
-The [block style](style.md#the-block-style) in the studio's own code. The look is decided there; this page says what is built, how, and what is missing. The order of the rest is in [decisions](decisions.md) (26 December, "one renderer").
+**The one drawing code that turns a scene file into a picture: in the editor, in stills and in the film.**
 
-![The Rhône crossing from its scene file: Hanno's troops fall on the Volcae from behind while the boats land](block-drawing/crossing.jpg)
+| | |
+|---|---|
+| **State** | Built. All four Rhône scenes are drawn in the [block style](../../style.md#the-block-style) with its finish, ink plus depth |
+| **Still open** | [proposal.md](proposal.md): whether the graphics card may draw films, and the steps up to the first film. What blocks cannot draw yet: [below](#known-weak-points) |
+| **Decided in** | [decisions](../../decisions.md#the-studios-code) |
+
+The look is decided in the style guide; this page says what is built, how, and what is missing.
+
+![The Rhône crossing from its scene file: Hanno's troops fall on the Volcae from behind while the boats land](evidence/crossing.jpg)
 
 ## What is drawn
 
@@ -10,29 +18,25 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 |---|---|
 | `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw does not open, and the list says why |
 | Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
-| Films and their cards: `npm run film` | The same ([content](features/film-and-packaging/formats.md#films-npm-run-film-15-332)) |
+| Films and their cards: `npm run film` | The same ([content](../film-and-packaging/formats.md#films-npm-run-film-15-332)) |
 | The preview page with the evidence lens, the storyboards on the Episode pages with their pins, the element canvases (`npm run elements -- canvas`) | The same. A pin and a placed thing are reckoned on level ground: at most 1.4 % of the picture's width beside the true spot in four pictures measured. No canvas: volleys, realm names |
 | The stages' own stills: `npm run map -- stills` | The same, with `--realms YEAR` for the campaign map. The Alps stage's four were tested on invented ground only |
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. `counter.hero` is a main character: the portrait square of the person its `for` names (`data/block-style.json`, `portraits`; so far Hannibal and Publius Scipio, the consul of 218) with a guard of eight round it, four on the campaign map. It always faces the camera; narrower than 60 layout units it shows the picture cut close to the face, and a group's `size` draws it larger. Scene files cannot name the other new pieces yet (Numidians, light troops, single people).
 
-**The mark** ([27 December](decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](content.md#battles-block-by-block)); a fallen block lies flat and dark.
+**The mark** ([27 December](../../decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](../../content.md#battles-block-by-block)); a fallen block lies flat and dark.
 
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
-**Camps, fire and smoke** (#418, #223; `src/scene/block-camps.ts`). Rome's `camp` is a square with ditch and streets, everyone else's an uneven palisade ([style guide](style.md#ink-plus-depth)). A `fire` or `blaze` whose place lies inside a camp sets its tents alight, as strongly as it is shown itself; no word in the scene file is needed.
-
-![A Roman camp whole and burning, and the Gauls' camp on fire in the Rhône scene](block-drawing/camps.jpg)
-
-`fire` is flames alone, `blaze` flames with smoke, the scene's `smoke` a signal that keeps its height on the picture. Every puff follows from the second alone; how fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
+**Camps, fire, smoke and everything else that happens over the ground:** [effects](../effects/README.md).
 
 There is no other look in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
 
 ## The campaign map
 
-![The campaign map from its scene file: realms, border blocks, cities](block-drawing/campaign.jpg)
+![The campaign map from its scene file: realms, border blocks, cities](evidence/campaign.jpg)
 
-A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](features/campaign-map/README.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
+A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](../campaign-map/README.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
 
 | Decided | Built |
 |---|---|
@@ -55,7 +59,7 @@ Border blocks stand at fixed places. When the camera comes nearer, a new one gro
 | **The ground**, from the stage's built files: heights without the steps of their one byte, metres to the water, woods. A worker does it once when a stage is opened, about 3 s; nothing has to be built again | `src/scene/block-ground.ts` | without a browser |
 | **The drawing plan**: a list of every block, boat, raft and fire with its place, size, side and mark. From the scene, the second and the ground alone | `src/scene/blocks.ts` | without a browser |
 | **The picture**: WebGL2 through three.js 0.170.0, shapes and marks in `block-shapes.ts` | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
-| **The finish**, [ink plus depth](style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/blocks.ts` | with the picture |
+| **The finish**, [ink plus depth](../../style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/blocks.ts` | with the picture |
 | **The flat layer**: wakes, rings, lines, the glow of fires, strikes, arrows, names, captions | `src/web/block-view.ts`, `effects.ts` | with the picture |
 
 Colours, light, the camera's angle and every size come from `data/block-style.json`. The ground lies in squares that are made when they come into view, coarser on wide pictures; trees grow out of the ground between 29 and 19 km of picture width, so that a zoom shows no jump.
@@ -68,15 +72,20 @@ The camera stops at the stage's edge: looking down slanted it sees far north and
 
 ## What no fact backs
 
-As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
+As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
 
 ## Known weak points
 
-- **The new finish is not measured on the owner's PC.** With the first finish the film's 4K pictures took about 0.33 s each per worker there with the card (the test film of 26 December, 4 workers); the editor's speed is not measured. The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
+- **The finish is not measured on the owner's PC**, neither its speed nor its bytes ([what is measured](evidence/README.md)).
 - **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
-- **A film at 4K takes too long without the card**: [content](features/film-and-packaging/evidence/README.md#what-a-4k-minute-costs). Whether the card may draw it is open.
-- **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](design/ink-plus-depth.md)).
+- **A film at 4K takes too long without the card** ([what it costs](../film-and-packaging/evidence/README.md#what-a-4k-minute-costs)).
+- **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](proposal.md)).
 - **No unit stands inside a camp yet**: the tents fill it. How troops take a place behind a rampart is workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503). At most eight camps fit in one picture.
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).
+
+## Other features
+
+- **Needs:** the built ground ([map and terrain](../map-and-terrain/README.md)), a [scene file](../../content.md#scenes-contentscenesidjson), `data/block-style.json`.
+- **Used by:** the editor, stills, [films](../film-and-packaging/README.md), the [campaign map](../campaign-map/README.md), [effects](../effects/README.md), the element pictures.

@@ -530,7 +530,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       horses.push({ x: n.x, y: n.y, z, alpha: a });
     } else if (n.element === "counter.hero") {
       // The portrait faces the camera, whatever its way; the guard stands round it in a ring and goes with it. How many
-      // guards says nothing, and that he had them is a guess (docs/map.md, "What no fact backs").
+      // guards says nothing, and that he had them is a guess (docs/features/map-and-terrain/formats.md, "What no fact backs").
       const p = style.pieces["block.commander"];
       const side = on.map ? style.portraits.plate.far_width * mpu * 1280 * a : p.portrait * CLOSE.unit * u0 * a * (n.size ?? 1);
       const k = side / p.portrait;

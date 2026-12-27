@@ -88,7 +88,7 @@ The owner's remark of 27 December, and he is right. The cities are 3D models, bu
 
 ![Rome and Capua, today above, a test below](places-over-time/cities-grounded.jpg)
 
-Proposal: the model about 1.75 times larger and clearly taller, walls in the land's colours, fields, farmsteads and roads around it, a smaller name without the bar, and the holder shown by the ground (question 4). Drawbacks: cities take more room next to the armies, and the size decided on 26 December changes. Fields and farmsteads are invented and belong on the list of [what no fact backs](../map.md#what-no-fact-backs). In the test the fields are too bright and the roads too jagged.
+Proposal: the model about 1.75 times larger and clearly taller, walls in the land's colours, fields, farmsteads and roads around it, a smaller name without the bar, and the holder shown by the ground (question 4). Drawbacks: cities take more room next to the armies, and the size decided on 26 December changes. Fields and farmsteads are invented and belong on the list of [what no fact backs](../features/map-and-terrain/formats.md#what-no-fact-backs). In the test the fields are too bright and the roads too jagged.
 
 ## Borders that show the relation
 
@@ -122,6 +122,6 @@ The realms for every year ([#202](https://github.com/ChrisKre/hannibal-studio/is
 ## Not verified
 
 - The general pieces were looked at from one distance, on one spot, without a moving film.
-- The outlines of all cities are invented, as before ([map](../map.md#what-no-fact-backs)).
+- The outlines of all cities are invented, as before ([map](../features/map-and-terrain/formats.md#what-no-fact-backs)).
 - The table of places follows the present outlines; episodes without a script may still change.
 - Syracuse and Massalia still have no colour of their own ([campaign map](../features/campaign-map/proposal.md#smaller-questions)); Syracuse needs one by episode 13.

@@ -1,8 +1,6 @@
-# The map
+# Map and terrain: the exact details
 
-How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
-
-The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [campaign map, what is open](features/campaign-map/proposal.md#realms-through-the-war) (open).
+How each stage's ground is made, and what in it is measured, derived, chosen or unknown. The short version is the [front page](README.md). The numbers of a stage are in `data/map/STAGE.json` (choices) and `data/map/STAGE.build.json` (what came out).
 
 ## Commands
 
@@ -22,7 +20,7 @@ The look is the [block style](style.md#the-block-style) (decided 26 December 202
 3. **Projection** (`src/map/projection.ts`): transverse Mercator on WGS 84, centred on the stage. Tested against the meridian arc integrated numerically, and for conformality.
 4. **Water** (`src/map/hydrology.ts`): heights resampled to a 40 m grid over the four tiles (6–8 E, 44–46 N), so each river has its whole catchment. Priority-flood fills depressions; each cell drains to its steepest lower neighbour (D8); upstream area is summed in the flood's order.
 5. **Relief** (`src/map/build.ts`): heights resampled to 20 m cells over the stage, light from the north-west by Horn's slopes, stored as the old relief tiles were: light, height, flags.
-6. **Drawing** (`src/web/`): three.js draws the heights as a surface, with rivers, woods and troops, in the browser ([block-drawing](block-drawing.md)).
+6. **Drawing** (`src/web/`): three.js draws the heights as a surface, with rivers, woods and troops, in the browser ([renderer](../renderer/README.md)).
 
 Single-threaded, fixed order, no clock or randomness in any output. Two builds give the same hashes; two renders give the same PNG bytes (tested on invented data in `npm test`, and checked by hand on the real stage).
 
@@ -39,9 +37,9 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 - **Lakes and reservoirs.** GLO-30 flattens water surfaces (handbook 5.0, p. 8), so the floor under the Lac du Mont-Cenis, a 20th-century reservoir next to Col Clapier, is unknown. Every lake of the water body mask (value 2) is painted as level ground at its surface height, and no river is drawn across it. The mask cannot tell a reservoir from a natural lake: the lakes of Avigliana are painted as ground too.
 - **Rivers on the plain.** Where the land within 1 km varies by less than 60 m, the surface model cannot tell where water runs, and rivers there have moved since 218 BC. Only rivers with at least 250 km² above them are drawn there.
-- **The river is today's.** Close views show the real banks from the water body mask, wide views a smoothed line ([decisions](decisions.md), 8 Dec 2026). Both are today's Rhône, dammed and straightened; no fact in the library says how it looked in 218 BC. Ideas nobody has decided: water that moves, light on the water, sand and gravel banks.
+- **The river is today's.** Close views show the real banks from the water body mask, wide views a smoothed line ([decisions](../../decisions.md), 8 Dec 2026). Both are today's Rhône, dammed and straightened; no fact in the library says how it looked in 218 BC. Ideas nobody has decided: water that moves, light on the water, sand and gravel banks.
 - **No names.** No river or place is named on the map. Polybius names no river here.
-- **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](content.md#scenes-contentscenesidjson)), not by the map.
+- **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](../../content.md#scenes-contentscenesidjson)), not by the map.
 - **Modern things.** The surface model holds today's buildings and forests. At the scale of the whole stage they read as texture; close to Turin they may show.
 - **The pass.** The saddle is found in the heights, not taken from a list: the saddle nearest the search start (OpenStreetMap's Col Clapier) whose two sides both fall at least 50 m within 3 km. The route over it is one theory (decisions, 5 Dec 2026).
 
@@ -100,7 +98,7 @@ Stills: `npm run map -- stills campaign [stage|march|italy]`.
 A stage file may name `places`: each a site in `data/sites/` and the film's word for it, and the entity in `content/entities/` the name stands for.
 
 - **Where a place is comes from a gazetteer, never from the studio.** `data/map/sites.json` lists the places and their ids in the [Pleiades](https://pleiades.stoa.org) gazetteer of ancient places (CC BY 3.0); `npm run map -- sites` writes each site file from the recorded, hashed copy of Pleiades' place table (`data/provenance.json`, pinned to one commit of its published dataset). A site file carries Pleiades' own word on how precise its point is: `rough` for Rome, Tarentum and Syracuse, where the point stands for a whole city.
-- **That an ancient name belongs to that spot is a claim** ([content](features/facts-and-library/formats.md#entities-contententitiesidjson)). A name is `certain` only where the entity is identified with that very site as certain, by a fact with its passage. Until then it is `gazetteer`: Pleiades says so, the studio has no fact. The build works the grade out and writes it onto the stage and into the build record.
+- **That an ancient name belongs to that spot is a claim** ([content](../facts-and-library/formats.md#entities-contententitiesidjson)). A name is `certain` only where the entity is identified with that very site as certain, by a fact with its passage. Until then it is `gazetteer`: Pleiades says so, the studio has no fact. The build works the grade out and writes it onto the stage and into the build record.
 - **On the map's stills** a `certain` name has a filled dot, a `gazetteer` name a ring, with a line that says what the ring means, and the stills carry Pleiades' credit. In a film a name appears only if a scene says so.
 - **Today all nine names are `gazetteer`**: New Carthage, Saguntum, Massalia, Rome, Capua, Cannae, Tarentum, Syracuse, Carthage. No entity has an identification yet; writing them is Research's ([#165](https://github.com/ChrisKre/hannibal-studio/issues/165)). When one is merged, the next build draws that name firmly; nothing in the map changes by hand.
 - **32 more places for the campaign map** ([#466](https://github.com/ChrisKre/hannibal-studio/issues/466)) have a site file since 26 December 2026; no stage names them yet. Which of them may be shown, and since when: [below](#roads-ports-and-towns-of-218-bc). Pleiades files a place under its best-known name, often a later one (`Col. Narbo Martius`, `Cirta/Constantina`): the film uses the entity's name, not the site's.
@@ -120,24 +118,24 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Realms: borders along rivers | Snapped to **today's** drawn river of the stage, so border and river agree; where the stage draws no river (small or dammed stretches) the line runs straight between its guide points | `follows: "river"` in `data/map/borders.json` |
 | Realms: town lands (the Po colonies, Massalia) | **Invented** size: a round of 15 or 25 km stands for a town's land | `round` in `data/map/realms/hannibal.json` |
 | Realms: names (ROMA, KARTHAGO, HISPANIA PUNICA) | Chosen labels in Latin for a realm, not a quoted name. The block style does not draw them; they stay in the file | `names` in `data/map/realms/hannibal.json` |
-| Realm borders of blocks, their number and height | Decoration of the block style | [block-drawing](block-drawing.md#the-campaign-map) |
+| Realm borders of blocks, their number and height | Decoration of the block style | [renderer](../renderer/README.md#the-campaign-map) |
 | The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing | [The crossing stage](#the-crossing-stage) |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |
 | Lakes, reservoirs and lagoons as level ground | Unknown, shown as unknown | [Honest ground](#honest-ground) |
 | Extent, projection, cell size, thinning of each stage | Chosen | Each stage file |
-| The pass and the route over it (Col Clapier) | One theory. The saddle is found in the heights; the route is a least-cost path | [Honest ground](#honest-ground), [routes](routes.md), the label on screen |
+| The pass and the route over it (Col Clapier) | One theory. The saddle is found in the heights; the route is a least-cost path | [Honest ground](#honest-ground), [routes](../../routes.md), the label on screen |
 | Names of places and their spots | The spot is the Pleiades gazetteer's (CC BY 3.0). That the name belongs there is Pleiades' word until a fact identifies the place: `gazetteer` against `certain` | [Place names](#place-names), the ring on the stills, each site file |
 | The campaign stage's sea where the dataset has no tile | Taken as sea at height 0, as the dataset's readme says | [The campaign stage](#the-campaign-stage), `sea` in the stage file |
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
-| The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](style.md), `data/block-style.json` |
-| Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [block-drawing](block-drawing.md#what-no-fact-backs) |
-| Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](style.md)) | [block-drawing](block-drawing.md#what-no-fact-backs) |
+| The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](../../style.md), `data/block-style.json` |
+| Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [renderer](../renderer/README.md#what-no-fact-backs) |
+| Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](../../style.md)) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | `light` in `data/block-style.json` |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
-| Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](content.md#scenes-contentscenesidjson) |
-| Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard and face, are invented. Emblems, and how portraits are drawn, are open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](style.md) |
+| Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](../../content.md#scenes-contentscenesidjson) |
+| Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard and face, are invented. Emblems, and how portraits are drawn, are open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](../../style.md) |
 | The campaign map's roads, ports, towns, mine (block style, [#463](https://github.com/ChrisKre/hannibal-studio/issues/463), not drawn by the studio yet) | Partly backed. What is backed, open or **invented**, one by one | [Roads, ports and towns of 218 BC](#roads-ports-and-towns-of-218-bc) |
-| Camps close up: plan, size, number of tents, which tents burn; the wind that carries smoke east | **Invented** in every camp; that a camp stood there needs its fact | [Style guide](style.md#ink-plus-depth) |
+| Camps close up: plan, size, number of tents, which tents burn; the wind that carries smoke east | **Invented** in every camp; that a camp stood there needs its fact | [Style guide](../../style.md#ink-plus-depth) |
 | Villages, fields, ships and camps on the campaign map | **Invented** in place and number; a fleet or camp only counts as backed where a scene names its fact | The same section |
 
 Not on the map, because nothing backs it: names of rivers, mountains, peoples and regions, borders and territories, places whose spot is disputed, towns and walls ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)), weather.
@@ -195,7 +193,7 @@ What Research found for the campaign map in the block style ([#466](https://gith
 
 ## Routes
 
-A route is a reconstruction over the measured ground, never a source. It has the grade `reconstructed` (short dashes, [evidence](evidence.md#grades-for-stops-and-routes)) and is labelled on screen.
+A route is a reconstruction over the measured ground, never a source. It has the grade `reconstructed` (short dashes, [evidence](../../evidence.md#grades-for-stops-and-routes)) and is labelled on screen.
 
 - **Choices** in `data/map/STAGE.routes.json`: the start (a recorded input, e.g. an OpenStreetMap node in `data/provenance.json`), the end (the derived saddle), the box, the cost rules, the label.
 - **Method** (`src/map/route.ts`): heights resampled to 20 m cells as for the stage; Dijkstra over eight neighbours; walking time by Tobler's hiking function, 6·exp(−3.5·|slope + 0.05|) km/h; lake cells impassable (the ground beneath is unknown), river surface cells five times as slow; ties broken by cell number. Smoothed and thinned like the rivers. At each point the side whose ground 400 m across is higher, summed over 1 km of line either way, is "the higher side" that scenes place marks by.

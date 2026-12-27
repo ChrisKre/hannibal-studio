@@ -776,7 +776,7 @@
           "facts": [
             "rhone-crossing-place"
           ],
-          "why": "The crossing stage's mark: reckoned from Polybius's distances (docs/map.md, The crossing stage)"
+          "why": "The crossing stage's mark: reckoned from Polybius's distances (docs/features/map-and-terrain/formats.md, The crossing stage)"
         },
         {
           "element": "The column's way in from the west",

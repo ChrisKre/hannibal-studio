@@ -2,7 +2,7 @@
  * Places along a stage's largest river, measured up the drawn line from where it reaches the sea:
  * `npm run map -- upriver STAGE KM…`. For reckoning a place that a source gives only as a distance from the sea.
  *
- * The line is the one the build drew: where water would run over today's surface (docs/map.md). A distance along it
+ * The line is the one the build drew: where water would run over today's surface (docs/features/map-and-terrain/formats.md). A distance along it
  * is a distance along today's river, not along the river of 218 BC.
  */
 import { readFileSync } from "node:fs";

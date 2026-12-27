@@ -43,5 +43,5 @@
 
 ## Other features
 
-- **Needs:** [scenes](../../content.md#scenes-contentscenesidjson) and how [blocks are drawn](../../block-drawing.md) (the pictures), [voice and sound](../voice-and-sound/README.md) (what is heard), [episodes](../series-story/formats.md#episodes-contentepisodesidjson) (title, parts, picks), [facts](../facts-and-library/formats.md#facts-contentfactsidjson) and [reviews](../series-story/formats.md#reviews-contentreviewsscriptjson) (the sources page).
+- **Needs:** [scenes](../../content.md#scenes-contentscenesidjson) and how [blocks are drawn](../renderer/README.md) (the pictures), [voice and sound](../voice-and-sound/README.md) (what is heard), [episodes](../series-story/formats.md#episodes-contentepisodesidjson) (title, parts, picks), [facts](../facts-and-library/formats.md#facts-contentfactsidjson) and [reviews](../series-story/formats.md#reviews-contentreviewsscriptjson) (the sources page).
 - **Used by:** nothing in the studio. What leaves here goes to YouTube and to the [public repository of sources pages](https://github.com/ChrisKre/Hannibal-Quellen).

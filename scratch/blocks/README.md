@@ -6,7 +6,7 @@ The one place where pictures and clips of the [block style](../../docs/style.md)
 
 1. Colours, light, camera, sizes and marks come from [`data/block-style.json`](../../data/block-style.json). Do not copy them into a file. A new number is a change there, and a changed look is the owner's decision first.
 2. Do not start a new map, ground or set of troops, and do not copy code from `map-depth/` or `adventure-style/` in the project files: those are the rounds before. What is missing is added here, by pull request.
-3. A place, road, town or army on a picture still needs its fact or is named as invented in the text beside it. Which roads and towns of 218 BC may be shown is in [map](../../docs/map.md).
+3. A place, road, town or army on a picture still needs its fact or is named as invented in the text beside it. Which roads and towns of 218 BC may be shown is in [map](../../docs/features/map-and-terrain/README.md).
 
 | Page | Draws | Example |
 |---|---|---|
