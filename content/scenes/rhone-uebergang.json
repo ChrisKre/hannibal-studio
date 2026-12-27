@@ -456,7 +456,7 @@
       "facts": [
         "gauls-caught-from-behind"
       ],
-      "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (place gallic-camp). Shown only when it is struck.",
+      "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (600 m north of the place gallic-camp, so that Hanno's men pass beside it). Shown from the moment it is struck to the next day.",
       "keys": []
     },
     {
@@ -492,14 +492,14 @@
     },
     {
       "id": "feuer",
-      "element": "fire",
+      "element": "blaze",
       "side": "neutral",
-      "count": 3,
+      "count": 1,
       "basis": "source",
       "facts": [
         "gauls-caught-from-behind"
       ],
-      "note": "Polybius: the camp set on fire (Livy: captured). Drawn where the camp is invented to stand.",
+      "note": "Polybius: the camp set on fire (Livy: captured). Drawn in the camp, where that is invented to stand: its tents burn.",
       "keys": []
     },
     {
@@ -1654,12 +1654,17 @@
       "do": "camp",
       "group": "lager",
       "from": "von-hinten",
-      "at": "gallic-camp",
+      "at": {
+        "place": "gallic-camp",
+        "shift": [
+          0,
+          600
+        ]
+      },
       "fade": 0.5,
-      "alpha": 0.8,
       "vanish": {
-        "at": "von-hinten +2",
-        "seconds": 1.5
+        "at": "numidier",
+        "seconds": 1
       }
     },
     {
@@ -1668,24 +1673,13 @@
       "group": "feuer",
       "from": "von-hinten +1",
       "at": {
-        "line": [
-          {
-            "place": "gallic-camp",
-            "shift": [
-              -400,
-              -500
-            ]
-          },
-          {
-            "place": "gallic-camp",
-            "shift": [
-              400,
-              500
-            ]
-          }
+        "place": "gallic-camp",
+        "shift": [
+          0,
+          600
         ]
       },
-      "fade": 0.8
+      "fade": 3
     },
     {
       "id": "feuer-glimmt",
@@ -1693,7 +1687,11 @@
       "group": "feuer",
       "from": "die-elefanten +2",
       "alpha": 0.4,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "numidier",
+        "seconds": 1
+      }
     },
     {
       "id": "hanno-bricht-auf",

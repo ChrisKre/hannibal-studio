@@ -347,3 +347,47 @@ test("Editor in Chrome: a unit is taken where it is drawn; a scene blocks cannot
   assert.ok(Math.hypot(there.x - at.x - 40, there.y - at.y - 30) < 1.5, JSON.stringify([at, there]));
   p.close();
 });
+
+test("Camps: each side's own, everything on the ground; a fire standing in one burns its tents and nothing else, and leaves no trace of the picture before", () => {
+  const camp = (side: string) => group("lager", "camp", side, stand(-1000, 0));
+  const hill: Footing = { height: (x, y) => 0.2 * x + 0.1 * y + 500, shore: () => -1000 };
+  const at = (...g: object[]) => planAt(scene(...g), hill, 4).camps;
+  const [rome, gauls] = [at(camp("rome")), at(camp("gauls"))];
+  assert.deepEqual([rome.soil[0]!.square, gauls.soil[0]!.square], [true, false]);
+  assert.deepEqual([rome.flames.length, rome.smoke.length, rome.glows.length], [0, 0, 0]);
+  const k = rome.soil[0]!.k;
+  for (const c of [rome, gauls]) for (const p of c.parts) {
+    assert.ok(Math.hypot(p.x + 1000, p.y) < 85 * k, "within the camp");
+    const up = p.z - hill.height(p.x, p.y);
+    assert.ok(up >= 0 && up < 30 * k, `${p.shape} ${up / k} above the ground`);
+  }
+  // A blaze in the camp: the same pieces, some of them charred; the fire is the tents' and not one of its own.
+  const lit = at(camp("gauls"), group("feuer", "blaze", "neutral", stand(-1000, 10)));
+  assert.deepEqual(lit.parts.map((p) => [p.shape, p.x, p.y]), gauls.parts.map((p) => [p.shape, p.x, p.y]));
+  assert.ok(lit.parts.some((p, i) => p.shade < gauls.parts[i]!.shade) && lit.glows.length > 3 && lit.smoke.length > 0);
+  // Beside the camp it burns alone, and only a blaze has smoke.
+  const [beside, fire] = [at(camp("gauls"), group("feuer", "blaze", "neutral", stand(1500, 0))), at(group("feuer", "fire", "neutral", stand(0, 0)))];
+  assert.deepEqual([beside.parts, beside.glows.length], [gauls.parts, 1]);
+  assert.ok(beside.smoke.length > 0 && fire.flames.length > 0 && fire.smoke.length === 0);
+  const s = scene(camp("gauls"), group("feuer", "blaze", "neutral", stand(-1000, 10)));
+  const first = planAt(s, hill, 6.2);
+  for (const t of [1, 14, 0]) planAt(s, hill, t);
+  assert.deepEqual(planAt(s, hill, 6.2), first);
+});
+
+test("Smoke: a signal starts from nothing, rises without a jump and thins away", () => {
+  const f = { ...file([group("a", "counter.foot", "carthage", stand(-1000, 0))]), smoke: [{ at: "eins +2", on: [0, 0], seconds: 5, facts: [] }] } as unknown as SceneFile;
+  const s = resolve(f, script, null);
+  const smoke = (t: number) => planAt(s, plain, t).camps.smoke;
+  const top = (t: number) => Math.max(0, ...smoke(t).map((p) => p.z));
+  assert.equal(smoke(1.9).length, 0);
+  assert.ok(top(2.2) < 0.15 * top(7) && top(4) < top(6), `${top(2.2)} ${top(4)} ${top(7)}`);
+  assert.equal(smoke(9.1).length, 0);
+  let before = new Map(smoke(2).map((p) => [p.id, p]));
+  for (let t = 2; t < 9; t += 1 / 30) {
+    const now = new Map(smoke(t).map((p) => [p.id, p]));
+    // A puff that is gone was as good as invisible, and a new one begins at the foot.
+    for (const [id, p] of now) if (before.has(id)) assert.ok(Math.abs(p.z - before.get(id)!.z) < 0.03 * top(7) || p.z < 0.05 * top(7), `puff ${id} at ${t}`);
+    before = now;
+  }
+});

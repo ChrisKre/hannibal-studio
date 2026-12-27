@@ -9,12 +9,13 @@
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
+import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CITY_WIDE, cityShape } from "./block-cities.ts";
 import type { View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { boatShape, campShape, markAt, markSheet, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
+import { boatShape, markAt, markSheet, partShape, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
@@ -137,6 +138,20 @@ if(half_>0.){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*p
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
 
+/** The trodden ground of up to eight camps: a place in the camp's own units (xy), metres of one of them, 1 a palisade, 2 a square. */
+const CAMPS = 8;
+const SOIL_FS = `uniform vec4 cp[${CAMPS}];
+vec3 soil(vec3 c,vec2 w){for(int i=0;i<${CAMPS};i++){vec4 o=cp[i];if(o.w<.5)break;vec2 q=(w-o.xy)/o.z*vec2(1.,-1.);if(max(abs(q.x),abs(q.y))>66.)continue;float d;
+if(o.w>1.5)d=59.-max(abs(q.x),abs(q.y));else{q.y*=1.12;float a=atan(q.y,q.x);d=53.*(1.+.045*sin(a*2.+1.2)+.03*sin(a*5.+1.))-length(q);}
+float n=fb(q/5.+7.);c=mix(c,vec3(.150,.099,.051)*(.62+.7*n),smoothstep(-1.5,1.5,d+4.*(n-.5)));}return c;}`;
+
+/** Flames glow and smoke covers: soft puffs that face the camera, shaped by their number alone. */
+const PUFF_VS = "in vec2 own;out vec2 u;out vec2 k;void main(){u=uv*2.-1.;k=own;vec4 c=modelViewMatrix*instanceMatrix*vec4(0.,0.,0.,1.);float s=length(instanceMatrix[0].xyz);c.xy+=position.xy*s*SIZE;c.z+=s*2.;gl_Position=projectionMatrix*c;}";
+const PUFF_FS = `precision highp float;in vec2 u;in vec2 k;layout(location=0) out highp vec4 oc;layout(location=1) out highp vec4 on;uniform sampler2D nz;uniform float pale;
+void main(){vec2 q=u*.045+vec2(k.x*.137,k.x*.291);float n=texture(nz,q).r,r=length(u*vec2(1.1,.95))+(n-.5)*1.5,a=1.-smoothstep(.05,.8,r);a*=(1.-smoothstep(.75,1.,length(u)))*k.y;on=vec4(0.);`;
+const FLAME_FS = `${PUFF_FS}vec3 c=mix(vec3(.75,.10,.015),vec3(1.9,.95,.28),a*a);oc=vec4(c*a*.45,0.);}`;
+const SMOKE_FS = `${PUFF_FS}float l=clamp(.5+2.6*(n-texture(nz,q+vec2(-.012,.014)).r)+.28*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.022,.020,.026),vec3(.175,.150,.140),l)*pale*a*.8,a*.8);}`;
+
 // ---------- hollows, ink and the grade, over the finished picture
 const DEPTH = "uniform sampler2D D;uniform vec2 px;uniform float near,far,lw,mpp;float z(vec2 u){return near+texture2D(D,u).r*(far-near);}";
 /**
@@ -169,6 +184,8 @@ const KEEP = 500;
 /** Trees stand in squares of 1 km. */
 const KM = 1000;
 const MAX_BLOCKS = 6000;
+const MAX_PARTS = 2000;
+const MAX_PUFFS = 3000;
 const MAX_TREES = 100000;
 
 interface Level {
@@ -216,6 +233,9 @@ export class BlockRenderer {
   private readonly woods: T.InstancedMesh[];
   private readonly thin: T.InstancedMesh[];
   private readonly props: Record<Prop["kind"], T.InstancedMesh>;
+  private readonly parts: Record<Part["shape"], T.InstancedMesh>;
+  private readonly flames: T.InstancedMesh;
+  private readonly smoke: T.InstancedMesh;
   private readonly blocks: T.InstancedMesh;
   private readonly marks: T.InstancedBufferAttribute;
   /** Each main character's two pictures, loaded before the first picture that shows them. */
@@ -286,14 +306,15 @@ export class BlockRenderer {
     this.U = {
       nz: { value: nz }, tm: { value: 0 }, flow: { value: new T.Vector2(-0.69, 0.73) }, gt: { value: gt }, wide: { value: 0 },
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
+      cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(style.sides.carthage.top) }, cR: { value: new T.Color(style.sides.rome.top) },
     };
     this.groundMat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}`)
-        .replace("#include <map_fragment>", map ? MAP_MAIN : GROUND_MAIN)
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}`)
+        .replace("#include <map_fragment>", `${map ? MAP_MAIN : GROUND_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
@@ -313,7 +334,13 @@ export class BlockRenderer {
     const leaf = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), leaves(nz));
     this.woods = [0, 1, 2, 3].map((k) => this.many(treeShape(k), leaf, MAX_TREES / 4));
     this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), leaf, MAX_TREES / 4));
-    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
+    this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400) };
+    const plain = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }));
+    const part = (k: Part["shape"]) => this.many(partShape(k), plain, MAX_PARTS);
+    this.parts = { stake: part("stake"), pole: part("pole"), tent: part("tent"), box: part("box") };
+    for (const q of Object.values(this.parts)) q.setColorAt(0, new T.Color());
+    this.smoke = this.puffs(SMOKE_FS, "5.6", false, nz);
+    this.flames = this.puffs(FLAME_FS, "4.6", true, nz);
 
     if (map) {
       this.realms(null);
@@ -368,6 +395,21 @@ export class BlockRenderer {
     // keeps the order, and with it the pixels where two trees meet, the same whatever was drawn before.
     o.boundingSphere = new T.Sphere();
     this.scene.add(o);
+    return o;
+  }
+
+  private puffs(fragmentShader: string, size: string, glows: boolean, nz: T.Texture): T.InstancedMesh {
+    const g = new T.PlaneGeometry(1, 1);
+    g.setAttribute("own", new T.InstancedBufferAttribute(new Float32Array(MAX_PUFFS * 2), 2));
+    const m = new T.ShaderMaterial({
+      glslVersion: T.GLSL3, transparent: true, depthWrite: false, defines: { SIZE: size },
+      blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: glows ? T.OneFactor : T.OneMinusSrcAlphaFactor,
+      uniforms: { nz: { value: nz }, pale: { value: 1 } }, vertexShader: PUFF_VS, fragmentShader,
+    });
+    const o = this.many(g, m, MAX_PUFFS);
+    o.castShadow = o.receiveShadow = false;
+    // Smoke first, flames shine over it.
+    o.renderOrder = glows ? 2 : 1;
     return o;
   }
 
@@ -757,6 +799,10 @@ export class BlockRenderer {
     this.R.shadowMap.needsUpdate = true;
 
     this.place(p.blocks, p.props);
+    this.camps(p.camps);
+    // Smoke has no light of its own: it is as bright as the hour, but stays readable at night.
+    const [q, e] = [[...m3("sun"), ...m3("sky")], [...LIGHTS.evening!.sun, ...LIGHTS.evening!.sky]].map((l) => l.reduce((s, v) => s + v, 0)) as [number, number];
+    (this.smoke.material as T.ShaderMaterial).uniforms.pale!.value = style.fire.smoke * Math.max(0.8, q / e);
     this.showPortraits(p.portraits);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(this.rt);
@@ -780,6 +826,38 @@ export class BlockRenderer {
     this.R.render(this.flat, this.flatCam);
   }
 
+  private camps(c: Camps): void {
+    const [M, P, S, Y, qa, qb, up, col] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Quaternion(), new T.Quaternion(), new T.Vector3(), new T.Color()];
+    const n = { stake: 0, pole: 0, tent: 0, box: 0 };
+    for (const q of c.parts) {
+      if (n[q.shape] === MAX_PARTS) throw new Error("too many camps in one picture");
+      if (q.up) qa.setFromUnitVectors(Y, up.set(...q.up));
+      else qa.identity();
+      const o = this.parts[q.shape];
+      o.setMatrixAt(n[q.shape], M.compose(P.set(q.x, q.z, -q.y), qa.multiply(qb.setFromAxisAngle(Y, -q.h)), S.set(q.L, q.H, q.W)));
+      o.setColorAt(n[q.shape]++, col.set(q.colour).multiplyScalar(q.shade));
+    }
+    for (const [k, o] of Object.entries(this.parts)) {
+      o.count = n[k as Part["shape"]];
+      o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = true;
+    }
+    if (c.soil.length > CAMPS) throw new Error(`more than ${CAMPS} camps in one picture`);
+    (this.U.cp!.value as T.Vector4[]).forEach((v, i) => {
+      const q: Soil | undefined = c.soil[i];
+      q ? v.set(q.x, -q.y, q.k, q.square ? 2 : 1) : v.set(0, 0, 1, 0);
+    });
+    for (const [o, list] of [[this.smoke, c.smoke], [this.flames, c.flames]] as [T.InstancedMesh, Puff[]][]) {
+      if (list.length > MAX_PUFFS) throw new Error("too much fire and smoke in one picture");
+      const own = o.geometry.attributes.own;
+      list.forEach((q, i) => {
+        o.setMatrixAt(i, M.compose(P.set(q.x, q.z, -q.y), qa.identity(), S.setScalar(q.s)));
+        own.array.set([q.id, q.alpha], i * 2);
+      });
+      o.count = list.length;
+      o.instanceMatrix.needsUpdate = own.needsUpdate = true;
+    }
+  }
+
   private place(list: Block[], props: Prop[]): void {
     const [M, P, S, Y, X, Z, up] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Vector3(1, 0, 0), new T.Vector3(0, 0, 1), new T.Vector3()];
     const [qa, qb, col] = [new T.Quaternion(), new T.Quaternion(), new T.Color()];
@@ -791,7 +869,7 @@ export class BlockRenderer {
       if (o.roll) qa.multiply(qb.setFromAxisAngle(X, o.roll));
       return qa;
     };
-    const n: Record<string, number> = { canoe: 0, raft: 0, ship: 0, tusk: 0, camp: 0 };
+    const n: Record<string, number> = { canoe: 0, raft: 0, ship: 0, tusk: 0 };
     for (const q of props) this.props[q.kind].setMatrixAt(n[q.kind]!++, M.compose(P.set(q.x, q.z, -q.y), turn(q), S.setScalar(q.s)));
     for (const [k, o] of Object.entries(this.props)) {
       o.count = n[k]!;

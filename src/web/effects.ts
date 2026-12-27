@@ -1,5 +1,5 @@
 /**
- * What flashes, smokes, flies or glows over the ground, in picture pixels: strikes, smoke, arrows of a volley, arrows of a
+ * What flashes, flies or glows over the ground, in picture pixels: strikes, arrows of a volley, arrows of a
  * plan, highlights. Each follows from the second alone.
  */
 type Ctx = CanvasRenderingContext2D;
@@ -44,27 +44,6 @@ export function drawStrike(ctx: Ctx, x: number, y: number, age: number, u: numbe
   ctx.strokeStyle = "#fff4d6";
   ctx.lineWidth = (3.2 - 1.8 * age) * u;
   ctx.stroke();
-  ctx.restore();
-}
-
-/** A column of smoke: soft puffs that rise and drift east, thinning as they go. From the second alone. */
-export function drawSmoke(ctx: Ctx, x: number, y: number, age: number, fade: number, u: number): void {
-  ctx.save();
-  for (let i = 0; i < 14; i++) {
-    const born = i * 0.35;
-    const life = age - born;
-    if (life < 0) continue;
-    const k = (life % 4.9) / 4.9;
-    const r = (8 + 26 * k) * u;
-    const px = x + (6 * k + 3 * Math.sin(i * 1.7 + life)) * u * 2;
-    const py = y - (8 + 150 * k) * u;
-    const g = ctx.createRadialGradient(px, py, 0, px, py, r);
-    const al = 0.8 * (1 - k) * fade;
-    g.addColorStop(0, `rgba(222, 214, 200, ${al.toFixed(4)})`);
-    g.addColorStop(1, "rgba(222, 214, 200, 0)");
-    ctx.fillStyle = g;
-    ctx.fillRect(px - r, py - r, 2 * r, 2 * r);
-  }
   ctx.restore();
 }
 

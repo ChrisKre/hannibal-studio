@@ -1,5 +1,5 @@
 /**
- * The shapes of the block style: trees, boats, rafts, tusks, a camp, and the sheet of marks on the blocks' tops. Each is
+ * The shapes of the block style: trees, boats, rafts, tusks, the parts of a camp, and the sheet of marks on the blocks' tops. Each is
  * made once from numbers alone. Wood, earth and leaves have their own colours; a side's colour comes from
  * data/block-style.json and nowhere else.
  */
@@ -131,27 +131,14 @@ export function tuskShape(): T.BufferGeometry {
   return paint(new T.TubeGeometry(c, 6, 1.8, 5), "#d8cba6");
 }
 
-/** A camp, 1 across: a ring of stakes and rows of tents with room in the middle. A stand-in: how camps look close up is open (#407). */
-export function campShape(): T.BufferGeometry {
-  const L: T.BufferGeometry[] = [];
-  const n = 34;
-  for (let i = 0; i < n; i++) {
-    // Room for a gate.
-    if (i < 2) continue;
-    const a = ((i + 0.5) / n) * 2 * Math.PI;
-    L.push(box(0.075, 0.07 + 0.02 * H(i), 0.02, 0.48 * Math.cos(a), 0.03, 0.48 * Math.sin(a), shade("#5e4229", 0.8 + 0.4 * H(i, 2)), -a + Math.PI / 2));
-  }
-  for (let i = -3; i <= 3; i++) for (let j = -3; j <= 3; j++) {
-    const [x, z] = [i * 0.112, j * 0.112];
-    if (Math.hypot(x, z) > 0.4 || (Math.abs(i) < 2 && Math.abs(j) < 2)) continue;
-    const g = new T.CylinderGeometry(0.052, 0.052, 0.088, 3);
-    g.rotateX(Math.PI / 2);
-    g.rotateZ(Math.PI / 6);
-    g.scale(1, 0.85, 1);
-    g.translate(x, 0.024, z);
-    L.push(paint(g, shade("#9b8c6c", 0.8 + 0.35 * H(i * 7 + j, 5))));
-  }
-  return mergeGeometries(L);
+/** The plain shapes a camp is put together from (src/scene/block-camps.ts), each 1 by 1 by 1 and white; a tent stands on its floor. */
+export function partShape(kind: "stake" | "pole" | "tent" | "box"): T.BufferGeometry {
+  if (kind === "box") return paint(new T.BoxGeometry(1, 1, 1), "#ffffff");
+  if (kind !== "tent") return paint(new T.CylinderGeometry(kind === "stake" ? 0.12 : 0.5, 0.5, 1, 5), "#ffffff");
+  const P = [[-0.5, 0, 0.5], [0.5, 0, 0.5], [0.5, 1, 0], [-0.5, 1, 0], [0.5, 0, -0.5], [-0.5, 0, -0.5]];
+  const g = new T.BufferGeometry();
+  g.setAttribute("position", new T.Float32BufferAttribute([0, 1, 2, 0, 2, 3, 4, 5, 3, 4, 3, 2, 1, 4, 2, 5, 0, 3].flatMap((i) => P[i]!), 3));
+  return paint(g, "#ffffff");
 }
 
 // ---------- the marks, one picture for all sides
