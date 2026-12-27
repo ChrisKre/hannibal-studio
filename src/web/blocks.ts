@@ -60,18 +60,55 @@ const two = <M extends T.Material>(m: M, more?: (q: Shader) => void): M => {
   };
   return m;
 };
-const ramp = (a: number[]) => {
-  const t = new T.DataTexture(new Uint8Array(a.flatMap((v) => [v, v, v, 255])), a.length, 1);
-  t.minFilter = t.magFilter = T.NearestFilter;
+/** A number of data/block-style.json as GLSL. */
+const F = (v: number) => v.toFixed(4);
+const FINISH = style.finish;
+/** Soft light on things: 64 shades from the darkest up, in place of a few hard steps. */
+const shade = (() => {
+  const { darkest, curve } = FINISH.shade;
+  const n = 64;
+  const a = new Uint8Array(n * 4);
+  for (let i = 0; i < n; i++) {
+    const v = 255 * (darkest + (1 - darkest) * (i / (n - 1)) ** curve);
+    a.set([v, v, v, 255], i * 4);
+  }
+  const t = new T.DataTexture(a, n, 1);
+  t.minFilter = t.magFilter = T.LinearFilter;
   t.needsUpdate = true;
   return t;
+})();
+
+/**
+ * The grain of rock and grass: a height for a place p, in steps of the drawing. It only turns the light; the ground stays
+ * as it was measured. `rough`: the slope of that height at a place, for one size of grain.
+ */
+const GRAIN = `float gRock(vec2 p){vec2 k=vec2(fb(p/29.+5.),fb(p/33.+17.))-.5;vec2 q=p+20.*k;float big=fb(p/37.+3.),part=smoothstep(.34,.66,fb(p/61.+11.));
+float ri=1.-abs(fb(vec2(q.x+q.y*.45,q.y*.9-q.x*.3)/vec2(17.,25.)+3.)-.5)*3.2;return 11.*big+mix(1.2,3.8,part)*ri*(.35+.65*fb(p/9.+40.))+mix(1.8,5.,part)*fb(q/7.)+mix(.7,1.5,part)*fb(p/2.4);}
+float gGrass(vec2 p){return .75*fb(p/2.3)+2.2*fb(p/8.)+3.2*fb(p/25.+7.);}
+vec2 rough(vec2 w,float steep,vec2 rocky){float rk=smoothstep(rocky.x,rocky.y,steep+(fb(w/23.)-.5)*.05);vec2 e=vec2(.9,0.),r=vec2(0.),g=vec2(0.);
+if(rk>.01){float o=gRock(w);r=vec2(gRock(w+e),gRock(w+e.yx))-o;}if(rk<.99){float o=gGrass(w);g=vec2(gGrass(w+e),gGrass(w+e.yx))-o;}
+return mix(g*${F(FINISH.grain.grass)},r*${F(FINISH.grain.rock)},rk)/.9;}`;
+/** Two sizes of grain mixed as the camera moves away, like the land's colour. unit: metres of the ground for one step. */
+const grained = (unit: number, rocky: [number, number], amount: number, land: string) => `#include <normal_fragment_maps>
+{float dry=${land};if(dry>0.){float st=1.-normalize(wn).y;vec2 rk=vec2(${F(rocky[0])},${F(rocky[1])}),dh=rough(wp.xz/(${F(unit)}*grain.x),st,rk);
+if(grain.z>0.)dh=mix(dh,rough(wp.xz/(${F(unit)}*grain.y),st,rk),grain.z);dh*=dry*${F(amount)};normal=normalize(normal-(viewMatrix*vec4(dh.x,0.,dh.y,0.)).xyz);}}`;
+
+/** Leaves: a tree's crowns catch the light in small tufts. */
+const leaves = (nz: T.Texture) => (q: Shader) => {
+  q.uniforms.nz = { value: nz };
+  q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 op;").replace("#include <begin_vertex>", "#include <begin_vertex>\nop=position;");
+  q.fragmentShader = q.fragmentShader
+    .replace("#include <common>", `#include <common>\nvarying vec3 op;${NOISE}`)
+    .replace("#include <color_fragment>", "#include <color_fragment>\ndiffuseColor.rgb*=.62+.76*n1(op.xz*13.+op.y*9.);")
+    .replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
+{vec2 a=op.xz*15.+vec2(op.y*11.,-op.y*7.);normal=normalize(normal+1.5*(vec3(n1(a),n1(a+31.7),n1(a+63.1))-.5)+.6*(vec3(n1(a*2.3),n1(a*2.3+17.),n1(a*2.3+41.))-.5));}`);
 };
 
 /** The land and the water, per pixel. gt: metres to the water (R, 4 m a step, 128 is the edge) and wood (G). */
 const GROUND_FS = `vec3 land(vec2 w,float wood,float steep,float y){float n=fb(w/7.),b=fb(vec2(w.x/3.,w.y/9.)+4.),l=fb(w/42.+9.);
 vec3 c=mix(vec3(.088,.090,.046),vec3(.052,.062,.034),smoothstep(.35,.65,fb(w/90.+2.)));c=mix(c,vec3(.034,.05,.026),wood*.8);
 c*=.42+.55*n+.42*b+.5*(l-.4);c=mix(c,vec3(.12,.10,.065),smoothstep(.52,.72,fb(w/31.+20.))*.6);
-c*=1.-.32*step(.66,n1(vec2(w.x*1.4,w.y*.34)))*step(.45,n1(w/6.));
+c*=.86+.28*n1(w*1.3);
 return mix(c,mix(vec3(.075,.072,.082),vec3(.20,.185,.17),n1(vec2(w.x/5.+w.y/9.,y/30.))),smoothstep(.16,.24,steep+(fb(w/23.)-.5)*.1));}`;
 const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-128./255.)*1020.-wide;vec2 w=wp.xz/5.;
 vec3 c=vec3(0.);if(d>-9.){float sl=1.-normalize(wn).y;c=land(w/grain.x,g.g,sl,wp.y);if(grain.z>0.)c=mix(c,land(w/grain.y,g.g,sl,wp.y),grain.z);
@@ -86,7 +123,7 @@ c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
  * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. */
 const MAP_FS = `uniform sampler2D rt;uniform float px,ra;uniform vec3 cC,cR;
 vec3 land(vec2 w,float wood){float n=fb(w/5.),b=fb(w/16.+3.),l=fb(w/50.+9.);vec3 c=mix(vec3(.112,.104,.056),vec3(.060,.070,.036),max(smoothstep(.36,.62,l),wood*.8));
-c*=.55+.5*n+.35*b;c*=1.-.3*step(.62,n1(vec2(w.x*1.3,w.y*.5)))*step(.5,n1(w/7.));return mix(c,vec3(.15,.12,.08),smoothstep(.52,.72,fb(w/33.+20.))*.6);}
+c*=.55+.5*n+.35*b;c*=.88+.24*n1(w*.9);return mix(c,vec3(.15,.12,.08),smoothstep(.52,.72,fb(w/33.+20.))*.6);}
 float stripes(vec2 k,float p){return step(.5,fract((k.x+k.y)/p));}`;
 const MAP_MAIN = `{vec2 uv=(wp.xz-gb.xy)/gb.zw;vec4 G=texture2D(gt,uv);float d=(G.r*255.-128.)*.1;vec2 k=wp.xz/1000.;float gk=grain.x;vec2 w=k/gk;
 float n=fb(w/5.);if(grain.z>0.)n=mix(n,fb(k/grain.y/5.),grain.z);vec3 c=land(w,G.g);if(grain.z>0.)c=mix(c,land(k/grain.y,G.g),grain.z);
@@ -100,20 +137,29 @@ if(half_>0.){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*p
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
 A+=vec3(.07,.10,.11)*smoothstep(-min(9.*gk,12.),-1.,d)*(.6+.4*step(.5,fract(d/(2.4*gk)+n*.9)));c=mix(A,c,smoothstep(-.35,.35,d+(n-.5)*gk));diffuseColor.rgb=c*1.6;}`;
 
-// ---------- the ink: edges where depth or direction jumps, hatching in the shade, the grade
-const POST_FS = `varying vec2 v;uniform sampler2D C,N,D;uniform vec2 px;uniform float near,far,lw,mpp,lift;uniform vec3 tint;
+// ---------- hollows, ink and the grade, over the finished picture
+const DEPTH = "uniform sampler2D D;uniform vec2 px;uniform float near,far,lw,mpp;float z(vec2 u){return near+texture2D(D,u).r*(far-near);}";
+/**
+ * Hollows and corners, at half size: how much of the land around rises above a place, in four rings. The turn of the rings
+ * repeats every 4 x 4 pixels, so that the mean over 4 x 4 in POST_FS leaves no pattern.
+ */
+const HOLLOW_FS = `varying vec2 v;${DEPTH}
+void main(){vec2 f=floor(mod(gl_FragCoord.xy,4.));float turn=(mod(f.x+f.y*4.,16.)+.5)/16.,d=z(v),oc=0.;vec4 R4=vec4(${FINISH.hollows.sizes.map(F)})*lw;
+for(int k=0;k<4;k++){float R=k==0?R4.x:k==1?R4.y:k==2?R4.z:R4.w,s=0.;for(int i=0;i<4;i++){float an=(float(i)+turn+float(k)*.25)*.7854;vec2 g=vec2(cos(an),sin(an))*px*R;
+s+=clamp((d-.5*(z(v+g)+z(v-g)))/(R*mpp)*1.5-.07,-.25,1.);}oc+=max(0.,s/4.);}
+gl_FragColor=vec4(clamp(oc*${F(FINISH.hollows.strength)},0.,${F(FINISH.hollows.most)}));}`;
+/** The last pass. The ink reaches whole pixels: depth is not smoothed between pixels, and an uneven reach drew dots on slopes. */
+const POST_FS = `varying vec2 v;uniform sampler2D C,N,A;uniform float lift;uniform vec3 tint;${DEPTH}
 ${NOISE}
-float z(vec2 u){return near+texture2D(D,u).r*(far-near);}
 vec3 nn(vec2 u){return texture2D(N,u).xyz*2.-1.;}
-void main(){vec2 q=v/px;float w=lw*(.7+.75*n1(q/(46.*lw)));vec2 e=px*w;
+void main(){vec2 q=v/px;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=px*w;
 float d=z(v),a=z(v+vec2(e.x,0.)),b=z(v-vec2(e.x,0.)),c=z(v+vec2(0.,e.y)),f=z(v-vec2(0.,e.y));
 float dd=(abs(a+b-2.*d)+abs(c+f-2.*d))/mpp;float E=smoothstep(2.2,6.,dd/w);
 float dn=max(length(nn(v+vec2(e.x,0.))-nn(v-vec2(e.x,0.))),length(nn(v+vec2(0.,e.y))-nn(v-vec2(0.,e.y))));E=max(E,smoothstep(.75,1.15,dn)*.9);
-vec3 o=texture2D(C,v).rgb*tint*lift;float L=dot(o,vec3(.3,.59,.11));
-float hz=(q.x*.62+q.y)/(5.2*lw),wob=n1(q/(26.*lw))*2.2,s1=step(fract(hz+wob),.30+.25*n1(q/(9.*lw)));
-float dark=1.-smoothstep(.035,.105,L);o=mix(o,vec3(.018,.016,.028),s1*dark*.5*step(.35,n1(q/(38.*lw))+dark*.35));
-o=mix(o,vec3(.016,.012,.022),E);o=pow(max(o,0.),vec3(1./2.2));
-L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,.84);o=mix(o*vec3(.84,.94,1.12),o*vec3(1.1,1.0,.86),smoothstep(.12,.6,L));o=mix(o,o*o*(3.-2.*o),.55);
+float oc=0.,ow=1e-4;for(int j=0;j<4;j++)for(int i=0;i<4;i++){vec2 u=v+(vec2(float(i),float(j))-1.5)*2.*px;float k=1./(1.+max(0.,abs(z(u)-d)/(mpp*lw)-9.));oc+=k*texture2D(A,u).r;ow+=k;}
+vec3 o=texture2D(C,v).rgb*tint*lift*mix(vec3(1.),vec3(${FINISH.hollows.colour.map(F)}),oc/ow);
+o=mix(o,vec3(.016,.012,.022),E*${F(FINISH.ink.strength)});o=pow(clamp(o,0.,1.),vec3(1./2.2));
+float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,.84);o=mix(o*vec3(.84,.94,1.12),o*vec3(1.1,1.0,.86),smoothstep(.12,.6,L));o=mix(o,o*o*(3.-2.*o),.55);
 vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-.5*smoothstep(.3,.9,length(r));o+=(fract(sin(dot(q,vec2(12.9898,78.233)))*43758.5453)-.5)*.018;gl_FragColor=vec4(o,1.);}`;
 
 /** Cells along one side of a square of ground. */
@@ -184,11 +230,15 @@ export class BlockRenderer {
   /** The campaign map's possible trees, the first ones shown first: x, y, height, turn, size, shade. */
   private map: Float32Array = new Float32Array(0);
   private readonly post: T.ShaderMaterial;
+  private readonly hollow: T.ShaderMaterial;
+  private readonly sheet: T.Mesh;
   private readonly flat = new T.Scene();
   private readonly flatCam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   private readonly cam = new T.OrthographicCamera(-1, 1, 1, -1, 10, 1);
   readonly drawer: string;
   private rt: T.WebGLRenderTarget | null = null;
+  /** The hollows, at half the size of `rt`. */
+  private half: T.WebGLRenderTarget | null = null;
   private clear = new Set<string>();
   private readonly trees = new Map<string, Wood>();
   private shown = "";
@@ -244,8 +294,12 @@ export class BlockRenderer {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${map ? MAP_FS : GROUND_FS}`)
-        .replace("#include <map_fragment>", map ? MAP_MAIN : GROUND_MAIN);
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}`)
+        .replace("#include <map_fragment>", map ? MAP_MAIN : GROUND_MAIN)
+        // Water has no grain. The land's rock begins where its colour does.
+        .replace("#include <normal_fragment_maps>", map
+          ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
+          : grained(2.5, [0.16, 0.24], FINISH.grain.close, "smoothstep(0.,8.,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide)"));
     });
     const ix = new Uint16Array(SQUARE * SQUARE * 6);
     for (let j = 0, o = 0; j < SQUARE; j++) for (let i = 0; i < SQUARE; i++, o += 6) {
@@ -257,16 +311,17 @@ export class BlockRenderer {
     this.sun.castShadow = true;
     this.scene.add(this.sun, this.sun.target, this.sky);
 
-    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]) }));
-    this.woods = [0, 1, 2, 3].map((k) => this.many(treeShape(k), wood, MAX_TREES / 4));
-    this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), wood, MAX_TREES / 4));
+    const wood = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }));
+    const leaf = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade }), leaves(nz));
+    this.woods = [0, 1, 2, 3].map((k) => this.many(treeShape(k), leaf, MAX_TREES / 4));
+    this.thin = [0, 1, 2, 3].map((k) => this.many(treeShape(k, false), leaf, MAX_TREES / 4));
     this.props = { canoe: this.many(boatShape(), wood, 400), raft: this.many(raftShape(), wood, 200), ship: this.many(shipShape(), wood, 100), tusk: this.many(tuskShape(), wood, 400), camp: this.many(campShape(), wood, 40) };
 
     if (map) {
       this.realms(null);
       this.candidates();
     }
-    this.cityMat = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]), color: new T.Color(1.25, 1.25, 1.25), side: T.DoubleSide }));
+    this.cityMat = two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, color: new T.Color(1.25, 1.25, 1.25), side: T.DoubleSide }));
 
     // One cube for every block; its top shows its part of the mark sheet, its sides the side's dark colour.
     const cube = new T.BoxGeometry(1, 1, 1);
@@ -276,7 +331,7 @@ export class BlockRenderer {
     cube.setAttribute("rect", this.marks);
     this.fallen = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS), 1);
     cube.setAttribute("low", this.fallen);
-    const mat = two(new T.MeshToonMaterial({ gradientMap: ramp([60, 60, 130, 130, 255, 255, 255, 255]), color: 0xffffff }), (q) => {
+    const mat = two(new T.MeshToonMaterial({ gradientMap: shade, color: 0xffffff }), (q) => {
       q.uniforms.at = { value: sheet };
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;attribute float low;varying vec2 tuv;varying float top;varying float lit;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;lit=1.-.68*low;");
       q.fragmentShader = q.fragmentShader
@@ -290,13 +345,22 @@ export class BlockRenderer {
     this.blocks.setColorAt(0, new T.Color());
 
     this.post = new T.ShaderMaterial({
-      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, D: { value: null }, px: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) } },
+      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, px: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) } },
       vertexShader: "varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}",
       fragmentShader: POST_FS,
       depthTest: false,
       depthWrite: false,
     });
-    this.flat.add(new T.Mesh(new T.PlaneGeometry(2, 2), this.post));
+    // The hollows read the same depth, camera and line width: one set of values for both passes.
+    this.hollow = new T.ShaderMaterial({
+      uniforms: Object.fromEntries(["D", "px", "near", "far", "lw", "mpp"].map((k) => [k, this.post.uniforms[k]!])),
+      vertexShader: this.post.vertexShader,
+      fragmentShader: HOLLOW_FS,
+      depthTest: false,
+      depthWrite: false,
+    });
+    this.sheet = new T.Mesh(new T.PlaneGeometry(2, 2), this.post);
+    this.flat.add(this.sheet);
   }
 
   private many(geo: T.BufferGeometry, mat: T.Material, n: number): T.InstancedMesh {
@@ -522,7 +586,7 @@ export class BlockRenderer {
       if (this.plates.has(key)) return;
       map.colorSpace = T.SRGBColorSpace;
       map.anisotropy = 8;
-      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: ramp([40, 40, 40, 130, 130, 255, 255, 255]) }));
+      const toon = (color: string) => two(new T.MeshToonMaterial({ color, gradientMap: shade }));
       const gold = toon(p.gold);
       // One unit wide. The plate leans back round its lower edge, so that the slanted camera looks at it nearly straight.
       const plate = new T.Mesh(new T.BoxGeometry(1, 1, p.thick).translate(0, 0.5, 0), [gold, gold, gold, gold, two(new T.MeshBasicMaterial({ map })), gold]);
@@ -622,6 +686,7 @@ export class BlockRenderer {
   /** Gives the graphics memory back; nothing can be drawn afterwards. */
   close(): void {
     this.rt?.dispose();
+    this.half?.dispose();
     this.R.dispose();
     this.R.forceContextLoss();
   }
@@ -634,6 +699,8 @@ export class BlockRenderer {
       this.rt?.dispose();
       this.rt = new T.WebGLRenderTarget(W, Hh, { count: 2, type: T.HalfFloatType, depthTexture: new T.DepthTexture(W, Hh, T.FloatType), minFilter: T.LinearFilter });
       this.rt.textures[1]!.type = T.UnsignedByteType;
+      this.half?.dispose();
+      this.half = new T.WebGLRenderTarget(W >> 1, Hh >> 1, { minFilter: T.NearestFilter, magFilter: T.NearestFilter, depthBuffer: false });
     }
     this.aim(p.view, w, h);
     const { x, y, mpu } = held(this.g, p.view, w, h);
@@ -707,6 +774,12 @@ export class BlockRenderer {
     u.far!.value = cam.far;
     u.lw!.value = (1.15 * Hh) / 1080;
     u.mpp!.value = wide / W;
+    u.A!.value = null;
+    this.sheet.material = this.hollow;
+    this.R.setRenderTarget(this.half);
+    this.R.render(this.flat, this.flatCam);
+    this.sheet.material = post;
+    u.A!.value = this.half!.texture;
     this.R.setRenderTarget(null);
     this.R.render(this.flat, this.flatCam);
   }
