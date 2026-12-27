@@ -158,8 +158,9 @@ export function campShape(): T.BufferGeometry {
 const MARKS = ["x", "slash", "dart", "stone", "tusk", "pack", "none", "x small", "slash small"] as const;
 /** The marks that are drawn lighter where every block carries a whole one: the side's colour has to stay the strongest thing. */
 const SMALL: Partial<Record<MarkSign, (typeof MARKS)[number]>> = { x: "x small", slash: "slash small" };
-const SIDES = Object.keys(style.sides);
-const COLOURS = style.sides as Record<string, { top: string; side: string; mark: string }>;
+// "trodden" is no side: the pale ground under an army on the campaign map, drawn as low plates.
+const COLOURS: Record<string, { top: string; side: string; mark: string }> = { ...style.sides, trodden: style.campaign.trodden };
+const SIDES = Object.keys(COLOURS);
 export const sideColour = (side: string) => COLOURS[side]!.side;
 
 export function markSheet(): T.CanvasTexture {
