@@ -1,5 +1,5 @@
 /**
- * The release of element looks (#184, design page docs/design/scene-elements.md): the owner approves an element by
+ * The release of element looks (#184, design page docs/features/storyboard-and-elements/README.md): the owner approves an element by
  * its canvas pictures, and the approval lapses as soon as a picture changes, like `compared` for facts.
  *
  *   content/elements/canvases.json   written by `npm run elements -- canvas`: per element its version and the sha256

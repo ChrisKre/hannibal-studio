@@ -217,7 +217,7 @@ export function rounds(docs: StoreDocs, pageUrl: string, corrections: OpenCorrec
     mine.forEach((c) => taken.add(c.id));
     const link = `${pageUrl}#${docs.episode}/storyboard`;
     const head = (what: string) =>
-      `From the owner's feedback round on storyboard \`${r.brief}\` version ${r.version}, sent ${r.at} on the [Episode pages](${link}). Answer each in the next version's \`changes\` (\`answered\`, or \`declined\` with why; docs/content.md#briefs-contentbriefsidjson).\n\n${what}\n`;
+      `From the owner's feedback round on storyboard \`${r.brief}\` version ${r.version}, sent ${r.at} on the [Episode pages](${link}). Answer each in the next version's \`changes\` (\`answered\`, or \`declined\` with why; docs/features/storyboard-and-elements/formats.md#briefs-contentbriefsidjson).\n\n${what}\n`;
     const order = (xs: Comment[]) => [...xs].sort((a, b) => Number(!!b.must) - Number(!!a.must) || a.at.localeCompare(b.at));
     const bug = mine.filter((c) => (c.boxes ?? []).some((b) => BOX.get(b)?.bug));
     const work = mine.filter((c) => lanesOf(c).length);

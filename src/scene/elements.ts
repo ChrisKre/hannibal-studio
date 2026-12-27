@@ -1,5 +1,5 @@
 /**
- * The element catalogue (#182, design page docs/design/scene-elements.md): every kind of thing a scene can show,
+ * The element catalogue (#182, design page docs/features/storyboard-and-elements/README.md): every kind of thing a scene can show,
  * defined once. A cast list (content/briefs/) and a scene file (content/scenes/) may only name elements listed here.
  * Who and what are split: an element says what is drawn; a side says whose it is; an entity says which body it stands
  * for. `npm run elements` prints this list; the scene skill reads it from there.

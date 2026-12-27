@@ -1,0 +1,58 @@
+# Storyboard and elements
+
+**Before a scene is built you see it as a board: one card per part of the script, with a picture and a plain list of everything in it. The things on that list come from one catalogue.**
+
+```mermaid
+flowchart LR
+  A[Script] --> B[Cast list: what is there, whose it is, what it does]
+  C[Catalogue: every element the studio can draw] --> B
+  B --> D[Storyboard: a card per beat with its picture]
+  D --> E{Your yes: Storyboard}
+  E --> F[Scene]
+```
+
+| | |
+|---|---|
+| **State** | Built and used for the Rhône half: ten versions of its storyboard, 44 cards. The catalogue holds 26 elements. **None of them is released, and the storyboard's pictures still show the old look** |
+| **Still open** | [proposal.md](proposal.md): which elements the thirty episodes need, who gets a portrait, how things grow when the camera comes nearer |
+| **Decided in** | [decisions](../../decisions.md#from-a-book-to-a-film) |
+
+## What there is
+
+1. **The cast list.** Per beat, everything on screen, one line per thing: what it is, whose it is, which body or person it stands for, what it does, where it stands, and the fact it rests on.
+2. **The card.** The picture, the German text, what happens, camera, light, words on screen, and for each thing whether it is a fact, worked out, assumed or invented.
+3. **The header.** What the whole episode needs: its stages, its light, its units, and what the ground still lacks. There is no style document per episode; the [style guide](../../style.md) is the one rulebook.
+4. **The catalogue.** Every element with a name, what it stands for and what its number means, and test pictures from near and far. You see it on the [Episode pages](../episode-pages/README.md) under "Visual elements".
+
+## What you do
+
+| When | You | Where |
+|---|---|---|
+| Per storyboard | Comment card by card, then send the round. The next version answers every comment | Episode pages, Storyboard |
+| Per storyboard | Say yes | **Yes 2, the Storyboard** ([workflow](../../workflow.md#the-owners-four-yeses-per-episode)) |
+| Once per element | Release its look. The release lapses when the picture changes | `npm run release -- ELEMENT`, in your own terminal |
+
+**Comments that help most:** name the thing by the name in its list; say what you want to see, not how to build it; say must or suggestion; collect a round and send it together. A wrong number belongs to the cast list, a wrong look to the element, a wrong moment or place to the card.
+
+## Rules
+
+- **A scene designer picks from the catalogue only.** What is missing is asked for, never drawn into one scene on the side.
+- **Every thing on screen names its facts, or is marked** as worked out, assumed or invented.
+- **Every beat has something that visibly happens.** A camera move alone does not count.
+- **The designer never writes a coordinate.** A place is said in words ("on the east bank, 300 m inland"), and code finds the spot and checks it: no ship on land, no unit in the river.
+- **A film needs every element released.** A storyboard may use drafts.
+- **An approved cast that changes is reported** and goes back to you.
+
+## How it is made
+
+| Step | Command | Code | Format |
+|---|---|---|---|
+| The storyboard's file | written by the scene designer | `src/scene/brief.ts` | [Briefs](formats.md#briefs-contentbriefsidjson), [cast lists](formats.md#cast-lists) |
+| Find and check the places | `npm run place -- BRIEF` | `src/scene/placement.ts` | [Cast lists](formats.md#cast-lists) |
+| Print the catalogue | `npm run elements` | `src/scene/elements.ts` | [Elements](formats.md#elements) |
+| Draw each element alone | `npm run elements -- canvas` | `src/scene/canvas.ts` | [Elements](formats.md#elements) |
+
+## Other features
+
+- **Needs:** the [script](../series-story/README.md), [facts](../facts-and-library/README.md), the [renderer](../renderer/README.md), the [map's stages](../map-and-terrain/README.md).
+- **Used by:** the [Episode pages](../episode-pages/README.md) and the [scenes](../../content.md#scenes-contentscenesidjson).

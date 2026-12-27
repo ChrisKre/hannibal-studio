@@ -1,5 +1,5 @@
 /**
- * The visual brief, the storyboard of one script (content/briefs/ID.json, docs/content.md#briefs-contentbriefsidjson):
+ * The visual brief, the storyboard of one script (content/briefs/ID.json, docs/features/storyboard-and-elements/formats.md#briefs-contentbriefsidjson):
  * a header for the episode's look and a card per beat. Each card records the beat it was drawn from, so the page can
  * say when the script moved on.
  */
@@ -64,7 +64,7 @@ export interface CastEntry {
   tag?: "reckoned" | "assumed" | "invented";
   why?: string;
 }
-/** The proposed counter rule (docs/content.md#cast-lists): at most this many counters on screen in a beat. */
+/** The proposed counter rule (docs/features/storyboard-and-elements/formats.md#cast-lists): at most this many counters on screen in a beat. */
 export const MAX_COUNTERS = 8;
 
 /** What a cast list was approved as: its entries in order. */

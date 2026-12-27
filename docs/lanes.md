@@ -38,7 +38,7 @@ Each craft is a skill of the one assistant; only independent checks are separate
 | Export | Render engineer | Commands and tests | Step 1.7 |
 | Export, check | A first-time viewer | `film-review` skill, and a real person | After the first draft film |
 
-Taste (the look, the tone, the final wording) stays with the owner. How the roles hand over and who picks up what: [production-roles](design/production-roles.md) (decided 7 Dec).
+Taste (the look, the tone, the final wording) stays with the owner. How the roles hand over: [what starts each role](workflow.md#what-starts-each-role).
 
 ## Workflow
 

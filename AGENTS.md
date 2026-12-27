@@ -63,7 +63,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Anything | [vision](docs/vision.md), [decisions](docs/decisions.md) (binding), [workflow](docs/workflow.md), [lanes](docs/lanes.md) |
 | Research, facts, sources | The `research` skill; [evidence](docs/evidence.md) (binding), [facts and library](docs/features/facts-and-library/README.md) |
 | Scripts, beat sheets, the series | [series story](docs/features/series-story/README.md), [series brief](docs/series-brief.md), [storytelling](docs/storytelling.md) (binding); the episode's beat sheet (`content/beatsheets/`), approved by the owner before a script is written: [dramaturg](docs/design/roles/dramaturg.md), [screenwriter](docs/design/roles/script.md) |
-| Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); [production-roles](docs/design/production-roles.md) (decided 7 Dec, largely built) |
+| Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); storyboards: [storyboard and elements](docs/features/storyboard-and-elements/README.md) |
 | Any picture, map, troops, mock-up | [style guide](docs/style.md): one look, the block style. Draw it with the kit in [scratch/blocks](scratch/blocks/README.md) and the numbers in `data/block-style.json`; never start your own |
 | How the code draws blocks, and what it cannot yet | [renderer](docs/features/renderer/README.md), [effects](docs/features/effects/README.md) |
 | Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (says what is decided and what is open) |
