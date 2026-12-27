@@ -10,7 +10,7 @@
  *   longest pauses, one pause fewer than it has sentences.
  */
 
-/** The numbers the mix aims at; the starting points of docs/design/finished-film.md, checked on the Rhône half. */
+/** The numbers the mix aims at; docs/features/voice-and-sound/, set on the Rhône half. */
 export const TARGETS = {
   /** YouTube plays everything at about −14 LUFS: a louder master is turned down, a quieter one is not turned up. */
   lufs: -14,

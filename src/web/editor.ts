@@ -288,7 +288,7 @@ export async function main(): Promise<void> {
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
+  const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", battles: "Schlachten", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", grows: "Wachsen", spotlights: "Scheinwerfer" };
   const showLayers = () => {
     all = objects(scene);
     timeline.update(scene, all, selected);

@@ -4,9 +4,53 @@ The one page that says how an episode is made, who does what, and **where the ow
 
 `npm run status` prints the same thing for today: what waits for your yes, and where each episode stands.
 
+## On one drawing
+
+Orange is you. Everything else runs without you.
+
+```mermaid
+flowchart TD
+  subgraph night["Every night, all off since 20 Dec"]
+    read["Read, 03:31<br/>books become facts"] --> propose["Propose, 05:07<br/>new facts reach the outlines"]
+    read --> verify["Verify, 05:41<br/>a second agent judges the facts"]
+  end
+  subgraph saturday["Every Saturday, on"]
+    showrunner["Showrunner, 06:17<br/>the series plan"] --> dramaturg["Dramaturg, 07:23<br/>one beat sheet"]
+  end
+  script["In a thread, when you ask:<br/>script and its fact check, storyboard"]
+  scene["In a thread:<br/>scene, voice, sound, music, draft film"]
+  render["In a thread:<br/>final render, titles, sources page"]
+  propose --> showrunner
+  dramaturg --> y1(["YES 1: Story"])
+  y1 --> script --> y2(["YES 2: Storyboard"])
+  y2 --> scene --> y3(["YES 3: Film"])
+  y3 --> y4(["YES 4: Release<br/>you sign the facts"])
+  y4 --> render --> upload(["You upload"])
+  showrunner -.-> plan(["You approve<br/>the series plan"])
+  verify -. "sources disagree" .-> decide(["You decide<br/>a contradiction"])
+  classDef you fill:#f2a93b,stroke:#8a5a10,color:#1d1405
+  class y1,y2,y3,y4,upload,decide,plan you
+```
+
+## The routines
+
+A routine is an agent that starts by itself. Times are Berlin time. The full instructions of each are behind its name.
+
+| Routine | When | State | Reads | Leaves behind | What you do |
+|---|---|---|---|---|---|
+| [Read](routines.md#read-daily) | Daily 03:31 | **Off** since 20 Dec | The books in your order (`content/queue.json`); your comments on the Episode pages | Facts and events; one issue per comment | Nothing; it merges itself |
+| [Propose](routines.md#propose-daily-after-read) | Daily 05:07 | **Off** since 20 Dec | New facts, the outlines | Outlines with the new facts | Approve only what touches the episode in production or the next three |
+| [Verify](routines.md#verify-daily) | Daily 05:41 | **Off** since 20 Dec | Facts nobody has judged, with their passages | Verdicts, repaired facts | Decide a contradiction, if it finds one |
+| [Showrunner](routines.md#showrunner-weekly) | Saturday 06:17 | On | The week's facts, your comments on the series plan | The series plan (`content/series/plan.json`) | Approve its pull request |
+| [Dramaturg](routines.md#dramaturg-weekly) | Saturday 07:23 | On | The series plan, facts, your comments | One beat sheet (`content/beatsheets/`) | **Yes 1: Story** |
+| [Product owner](routines.md#product-owner-weekly) | Sunday 19:47 | **Off** since 20 Dec | The week's work, the docs | A report (`docs/product/`) | Tick what shall be done |
+| [Writer](routines.md#writer-when-a-story-is-approved-defined-not-switched-on), [Build](routines.md#build-twice-a-week-defined-not-switched-on) | Never yet | Written down, never switched on | | | |
+
+While Read is off, nobody turns your comments on the Episode pages into issues at night: say in a thread that you have commented.
+
 ## The owner's four yeses per episode
 
-Everything else is checked by agents and by code. A yes is always given the same way: **you merge one pull request labelled `owner-review` whose title starts with "Yes:"**. A comment on the Episode pages is never a yes; it is feedback, and the next version answers it.
+For making an episode, these four are all. Everything else is checked by agents and by code. A yes is always given the same way: **you merge one pull request labelled `owner-review` whose title starts with "Yes:"**. A comment on the Episode pages is never a yes; it is feedback, and the next version answers it.
 
 | # | Your yes | What you look at | Where | What it unlocks |
 |---|---|---|---|---|
@@ -35,6 +79,7 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 - **Contradictions**: sources disagree on something a video needs. A GitHub issue labelled `contradiction`.
 - **The nightly owner pull request** of the Propose run, when new facts touch an episode that is firm.
 - **The weekly Product owner report**: what to tick is in the report itself.
+- **Pull requests about the studio itself**, labelled `owner-review`: changed rules, checks, code or pages, or more than 400 changed lines ([the size rule](lanes.md#workflow)). They are no step of an episode, and most of what waits for you on GitHub is of this kind.
 
 ## The steps
 
@@ -51,7 +96,7 @@ Picking one of several offers is a choice: a music take, a title, a thumbnail, a
 | 9 | Release check | The owner | `content/checks/`; the episode goes to `locked` | — | **4 Release** |
 | 10 | Final render, packaging, upload | Export; the owner | The upload file, the sources page; the episode goes to `published` | Code: identical renders | With 4 |
 
-Steps 6 to 8 may start while the script is a draft. When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
+Steps 6 to 8 may start while the script is a draft; every picture then carries DRAFT. What the statuses `outline`, `draft`, `review`, `locked` and `published` mean: [content](content.md#episodes-contentepisodesidjson). When the beat sheet changes after your yes, `npm run status` says so, and the script waits for the new version's yes.
 
 ## Who is who
 

@@ -108,7 +108,7 @@ It starts small: episode 4's series plan (recap of 1 to 3, cliffhanger into 5) a
 
 ## When the showrunner acts
 
-The order of work per episode is decided ([episode-pages-and-pipeline](episode-pages-and-pipeline.md#part-3-from-script-to-published-video)); the showrunner adds two steps to it and a weekly run over the whole series:
+The order of work per episode is decided ([workflow](../workflow.md#the-steps)); the showrunner adds two steps to it and a weekly run over the whole series:
 
 | When | Step | Showrunner does | Then |
 |---|---|---|---|
@@ -124,7 +124,7 @@ The owner asked that the series plan be linked from the Episode pages, be part o
 
 | Piece | Story | Lane |
 |---|---|---|
-| **The plan's home** (built, [content](../content.md#series-plan-contentseriesplanjson)): `content/series/plan.json` (arcs, introductions, blocks per episode, ideas, replies to the owner's comments), the showrunner its one writer; the series plan as a step between outline and script in [episode-pages-and-pipeline](episode-pages-and-pipeline.md) and [production-roles](production-roles.md); the weekly Showrunner routine in [routines](../routines.md); the script role reads the plan first | [#232](https://github.com/ChrisKre/hannibal-studio/issues/232) | Script |
+| **The plan's home** (built, [content](../content.md#series-plan-contentseriesplanjson)): `content/series/plan.json` (arcs, introductions, blocks per episode, ideas, replies to the owner's comments), the showrunner its one writer; the series plan as a step between outline and script in [workflow](../workflow.md) and [production-roles](production-roles.md); the weekly Showrunner routine in [routines](../routines.md); the script role reads the plan first | [#232](https://github.com/ChrisKre/hannibal-studio/issues/232) | Script |
 | **On the Episode pages**: a Series tab (arcs across episodes, introductions, open setups, ideas), each episode's part of the plan on its page, comments and ticks per arc, block and idea in the store; the Read run turns open series comments into one issue for the showrunner each night, and the plan's `replies` answer each comment (`answered`, or `declined` with why) | [#233](https://github.com/ChrisKre/hannibal-studio/issues/233) | Studio app |
 | **The check**: what the plan names exists; people introduced twice or named too early; setups never paid off; blocks past the episode's minutes; firm episodes without a plan | [#234](https://github.com/ChrisKre/hannibal-studio/issues/234) | Harness |
 

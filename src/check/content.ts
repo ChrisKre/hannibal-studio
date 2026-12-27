@@ -23,7 +23,7 @@ import { handEditProblems } from "../studio/evidence.ts";
 import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
 import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
-import { beatTimes } from "../scene/model.ts";
+import { beatTimes, words } from "../scene/model.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
@@ -339,15 +339,16 @@ export const headingAnchor = (h: string): string =>
     .replace(/[^\p{L}\p{N}\s_-]/gu, "")
     .replace(/\s/g, "-");
 
-/** The anchors of the headings in docs/decisions.md. */
+/** The anchors of the headings in docs/decisions.md and in the full log, docs/decisions/. */
 function decisionAnchors(p: Project): Set<string> {
-  const file = join(p.root, "docs", "decisions.md");
-  if (!existsSync(file)) return new Set();
-  return new Set([...readFileSync(file, "utf8").matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1])));
+  const log = join(p.root, "docs", "decisions");
+  const files = [join(p.root, "docs", "decisions.md"), ...(existsSync(log) ? readdirSync(log).map((f) => join(log, f)) : [])];
+  const text = files.filter((f) => f.endsWith(".md") && existsSync(f)).map((f) => readFileSync(f, "utf8"));
+  return new Set(text.flatMap((t) => [...t.matchAll(/^#{1,6}\s+(.+)$/gm)].map((m) => headingAnchor(m[1]))));
 }
 
 /**
- * A ruling is the owner's: `by` is "owner", `decision` names a heading in docs/decisions.md (which only the owner's
+ * A ruling is the owner's: `by` is "owner", `decision` names a heading in docs/decisions.md or its log (which only the owner's
  * approval changes), and `over` names rivals of this fact that do not rule back over it.
  */
 function checkRuling(p: Project, id: string, f: Fact): string[] {
@@ -363,7 +364,7 @@ function checkRuling(p: Project, id: string, f: Fact): string[] {
   if (r.by !== "owner") out.push('ruling needs "by": "owner". Only the owner rules between rival facts');
   const m = typeof r.decision === "string" ? /^decisions\.md#(.+)$/.exec(r.decision) : null;
   if (!m) out.push('ruling needs "decision": "decisions.md#<heading>", the owner\'s decision it records');
-  else if (!decisionAnchors(p).has(m[1])) out.push(`ruling names "${r.decision}", but docs/decisions.md has no such heading`);
+  else if (!decisionAnchors(p).has(m[1])) out.push(`ruling names "${r.decision}", but neither docs/decisions.md nor its log has such a heading`);
   return out;
 }
 
@@ -392,6 +393,8 @@ export interface Beat {
   facts?: string[];
   without_fact?: string;
   says_disputed?: boolean;
+  /** Longer than its words (#510): its seconds, and when each sentence begins. */
+  pace?: { seconds: number; sentences: number[] };
 }
 export interface Script {
   title: string;
@@ -465,6 +468,17 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
     if (!b.id || seen.has(b.id)) out.push({ level: "error", where: w, text: "every beat needs its own id" });
     seen.add(b.id);
     if (!b.see?.trim()) out.push({ level: "error", where: w, text: 'needs "see": something visible that happens. A camera move alone does not count' });
+    if (b.pace) {
+      // A beat longer than its words (#510): every sentence has its second, and is spoken before the next one begins.
+      const [said, { seconds, sentences: at }] = [sentences(b.text), b.pace];
+      if (at.length !== said.length) out.push({ level: "error", where: w, text: `"pace" gives ${at.length} beginnings for ${said.length} sentences` });
+      else
+        said.forEach((q, i) => {
+          const [from, next] = [at[i]!, at[i + 1] ?? seconds];
+          const need = (words(q) / 130) * 60;
+          if (!(from >= 0 && from + need <= next)) out.push({ level: "error", where: w, text: `"pace": sentence ${i + 1} needs about ${need.toFixed(1)} s from ${from} s on, but ${i + 1 < at.length ? "the next begins" : "the beat ends"} at ${next} s` });
+        });
+    }
     const facts = b.facts ?? [];
     if (!facts.length && !WITHOUT_FACT.includes(b.without_fact as never))
       out.push({ level: "error", where: w, text: `rests on nothing: name its "facts", or set "without_fact" to ${WITHOUT_FACT.join(", ")}` });

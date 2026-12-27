@@ -51,7 +51,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 |---|---|
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
-| A unit is one thing made of solid blocks that carry the counter's mark across their tops. One unit is one body the sources name | Decided |
+| A unit is one thing made of solid blocks. In close pictures every block carries the unit's mark; on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
 | **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), the details are open and it is not built). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
 | Blocks carry weapons and shields only when the camera is close; a formation such as a shield wall needs a source for that army | Decided 27 Dec, not built |
@@ -61,7 +61,8 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
 | A block stands on the real height, tilts with the slope, sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
-| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %, a unit 2 % | Decided 26 Dec |
+| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %; every block of an army 0.5 %, one for 1,000 men | Decided 26 and 27 Dec; the blocks are not built (#502) |
+| A fallen block tips over and lies dark and flat until the scene ends | Decided 27 Dec (#510) |
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec |
 | A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |
 | Roads and villages show on the campaign map, a spotlight falls on the land the narrator speaks about, and fog covers what the acting side does not know | Decided 26 Dec. Only the roads in [map](map.md#roads-ports-and-towns-of-218-bc) are drawn: two paved ones and the coast track; **no fact backs the villages** |
@@ -82,7 +83,7 @@ Size, spacing, mark and movement tell the kinds of troops apart. The pieces are 
 | Numidian horse | 4 × 3, loose | 18 × 9, 11 high | One diagonal on each block | Circle, throw, turn away |
 | Elephants | 2 × 2 | 31 × 24, 27 high | Tusks | Heavily, push others aside |
 | Baggage | 2 × 7, a long line | 13 × 9.5, 9 high | Cords | Cannot fight |
-| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals over the whole unit | In groups; the gaps close in the fight |
+| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals on every block | In groups; the gaps close in the fight |
 | Gauls | 5 × 5, uneven | As foot, heights vary | Crossed diagonals | Less in step (a drawing choice, not a fact) |
 | Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
 | One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |

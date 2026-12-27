@@ -23,7 +23,7 @@ test("small: tests, one lane's code, routine fact fixes, non-binding docs", () =
 });
 
 test("big: binding rules, guards, CI, scripts, scenes, the approved look", () => {
-  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "src/map/style.ts"]) {
+  for (const f of ["AGENTS.md", "CLAUDE.md", "docs/decisions.md", "docs/decisions/2026-12.md", "docs/evidence.md", ".claude/hooks/hook.ts", ".claude/agents/x.md", ".githooks/pre-commit", ".github/workflows/check.yml", "src/check/size.ts", "package.json", "content/scripts/alps.json", "content/scenes/alps.json", "src/map/style.ts"]) {
     assert.equal(classify([file(f)]).size, "big", f);
   }
 });
@@ -78,11 +78,22 @@ function docs(files: Record<string, string>): string {
 test("the docs check finds broken links and a command table out of step with package.json", () => {
   const pkg = JSON.stringify({ scripts: { check: "x", test: "y" } });
   const table = "| Command | Does |\n|---|---|\n| `npm run check` | a |\n| `npm test` | b |\n";
-  assert.deepEqual(checkDocs(docs({ "AGENTS.md": `${table}[plan](docs/plan.md) [web](https://x.y) [here](#top)`, "docs/plan.md": "[back](../AGENTS.md#x)", "package.json": pkg })), []);
+  assert.deepEqual(checkDocs(docs({ "AGENTS.md": "[plan](docs/plan.md) [web](https://x.y)", "docs/commands.md": table, "docs/plan.md": "[back](../AGENTS.md)", "package.json": pkg })), []);
 
-  const broken = checkDocs(docs({ "AGENTS.md": `${table}[gone](docs/gone.md)`, "package.json": pkg, "docs/history/old.md": "[old](nowhere.md)" }));
+  const broken = checkDocs(docs({ "AGENTS.md": "[gone](docs/gone.md)", "docs/commands.md": table, "package.json": pkg, "docs/history/old.md": "[old](nowhere.md)" }));
   assert.deepEqual(broken.map((i) => i.text), ["links to docs/gone.md, which does not exist"], "history is skipped");
 
-  const drift = checkDocs(docs({ "AGENTS.md": "| `npm run check` | a |\n| `npm run old` | c |\n", "package.json": pkg }));
+  const drift = checkDocs(docs({ "docs/commands.md": "| `npm run check` | a |\n| `npm run old` | c |\n", "package.json": pkg }));
   assert.deepEqual(drift.map((i) => i.text).sort(), ["lists `npm run old`, which package.json does not have", "the command table lacks `npm run test` from package.json"]);
+});
+
+test("the docs check follows links to the section, as GitHub names it", () => {
+  const plan = "# The plan\n\n## Films: `npm run film` (#15, #332)\n\n## Über den Fluss\n\n## Notes\n\n## Notes\n\n```\n## In code\n```\n";
+  const ok = "# Top\n\n[a](docs/plan.md#films-npm-run-film-15-332) [b](docs/plan.md#über-den-fluss) [c](docs/plan.md#notes-1) [d](#top) [e][x]\n\n[x]: docs/plan.md#the-plan\n";
+  assert.deepEqual(checkDocs(docs({ "AGENTS.md": ok, "docs/plan.md": plan })), []);
+  const bad = "[a](docs/plan.md#film) [b](docs/plan.md#in-code) [c](#nowhere) [d](docs/history/old.md#gone)\n\n[x]: docs/plan.md#notes-2\n";
+  assert.deepEqual(
+    checkDocs(docs({ "AGENTS.md": bad, "docs/plan.md": plan, "docs/history/old.md": "# Old\n" })).map((i) => i.text),
+    ["docs/plan.md#film", "docs/plan.md#in-code", "#nowhere", "docs/plan.md#notes-2"].map((l) => `links to ${l}, but that page has no such section`),
+  );
 });

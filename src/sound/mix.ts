@@ -200,7 +200,7 @@ export function filmStems(root: string, script: string, from = 0, to?: number, t
       // Voice: the clip belongs to the shot it starts in. Sounds and music: every clip heard in the shot.
       const inShot = c.track === "voice" ? c.start >= sa && c.start < sz : c.end > sa && c.start < sz;
       if (!inShot) continue;
-      const text = c.track === "voice" ? scene.beats.find((b) => b.id === c.id)?.text : undefined;
+      const text = c.track === "voice" ? c.text ?? scene.beats.find((b) => b.id === c.id)?.text : undefined;
       clips.push({ ...c, scene: shot.scene, start: Math.max(c.start, c.track === "voice" ? c.start : sa) - from, end: Math.min(c.end, c.track === "voice" ? c.end : sz) - from, ...(text ? { text } : {}) });
     }
   }

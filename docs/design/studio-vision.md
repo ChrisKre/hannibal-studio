@@ -64,7 +64,7 @@ An agent sees stills, not motion. So the studio measures what a viewer would fee
 
 The narration track sits on top of the timeline with words and waveform. Change a sentence, the voice is redone, the beats get longer or shorter, and every key pinned to them moves along. Out of the studio come identical 4K renders in layers (ground, bodies, signs, words), subtitles, and a timeline file for DaVinci, where the final cut stays (decided 6 Dec).
 
-Widened on 15 Dec in [finished-film](finished-film.md) (open, #322): the studio would deliver the finished, mixed episode itself, with DaVinci optional.
+Widened on 15 Dec ([decisions](../decisions.md)): the studio delivers the finished, mixed episode itself, with DaVinci optional.
 
 ## What a session would look like
 

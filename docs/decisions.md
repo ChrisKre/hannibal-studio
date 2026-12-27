@@ -604,3 +604,168 @@ The owner asked for research, script writing and a knowledge base to become part
 | **No modern roads for ancient marches** | They say nothing about 218 BC. Ways are found over the land, between places that the sources name |
 | **No geospatial MCP server** | General ones offer geometry that the project already has, and map services give modern roads. An assistant is helped most by tools that know this map, which is what `./studio` is. It can itself be offered as an MCP server later |
 | **Only a person sets `checked`** | Otherwise the word would mean nothing |
+# Decisions that hold
+
+What the owner has settled and what is true today, by subject. **Binding.** Each date opens the [full log](decisions/2026-12.md), with the reason, what was not chosen and the owner's words; decisions that were replaced stand only there. To reopen one, bring a new reason to the owner. What is still open is in [plan.md](plan.md#waiting-for-the-owner).
+
+**Writing down a new decision:** a section at the top of the log, and here one line, in place of the line it replaces.
+
+## The channel
+
+- The videos are in German, for viewers of 35 and over; facts, roles and docs are in English. [5 Dec][5c] [17 Dec][17a]
+- The focus is on battles and strategy. [7 Dec][7c]
+- An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
+- The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
+- Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
+- The narrator is dramatic and tense, with a few explaining lines where the sources disagree. [5 Dec][5e]
+- Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
+
+## Truth
+
+- An agent verifies facts, another one checks scripts, and neither has seen how they were written. Only the owner signs a fact as `checked`. [5 Dec][5d] [5 Dec][5a] [earlier][0]
+- The owner is asked about contradictions between sources, about every questionable fact before release, and about a random sample of about 10 facts per video. [5 Dec][5d] [6 Dec][6f] [6 Dec][6g]
+- Questionable is a fact with a rival, one that rests on a single modern book, one the verifier ever doubted, one read by text recognition, and an interpretation. [6 Dec][6g]
+- A modern historian's view is told as his reading. [6 Dec][6g]
+- Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
+- Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
+- Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
+- Snow lies on the peaks around the pass, not on the pass: Polybius rules there. The route's label is "eine mögliche Route: Col Clapier". [6 Dec][6c] [6 Dec][6d] [6 Dec][6f]
+
+## From a book to a film
+
+- **The owner says yes four times per episode: Story, Storyboard, Film, Release.** A yes is always the merge of a pull request whose title starts with "Yes:". A comment is never a yes. The steps: [workflow](workflow.md). [17 Dec][17a]
+- A beat sheet comes before the script. The dramaturg writes it, the screenwriter turns it into German. The showrunner looks after the whole series and writes no beats. [17 Dec][17a] [8 Dec][8g]
+- New facts never change a story silently. Only an outline's events and gaps may change without the owner, and the episode in production and the next three are firm. [7 Dec][7c] [17 Dec][17b]
+- An episode's status is `outline`, `draft`, `review`, `locked` or `published`. `review` comes with the owner's yes to the Film; the last two are his. [7 Dec][7b] [26 Dec][26f]
+- A storyboard starts from a list of what each beat shows and comes in versions. The owner comments card by card, and each new version answers every comment. [8 Dec][8d] [7 Dec][7g] [8 Dec][8b]
+- All the owner's comments on the pages are picked up, wherever he leaves them. [8 Dec][8c]
+- **The agent makes the whole scene first; the owner corrects it and may add single things.** What he changed by hand is locked. [15 Dec][15a] [25 Dec][25a]
+- The script of episode 4's Rhône half was refined first; its scenes, voice and music are redone from it. [26 Dec][26a] [22 Dec][22a]
+
+## The look
+
+- **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
+- Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted; the one exception is the page of old elements, which nobody takes as a model. [26 Dec][26e] [27 Dec][27a]
+- **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
+- A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards. [26 Dec][26b] [27 Dec][27b]
+- The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
+- The lettering is Cinzel. [7 Dec][7f]
+
+## The campaign map
+
+- **One block stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
+- An army carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
+- A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
+- A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, named or highlighted. [27 Dec][27a]
+- The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
+- The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
+
+## Battles
+
+- **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
+- In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
+- A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
+- In battles every block carries the sign of its unit. [27 Dec][27c]
+- Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, shields overhead only at New Carthage in 209 BC. [27 Dec][27c]
+- Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
+- A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
+- Camps close up: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome. [26 Dec][26h]
+- What the Rhône film needs is built first. Large battles are designed now and built for Cannae, the film that tests the battle kit. [27 Dec][27a] [15 Dec][15a]
+
+## Adventure scenes
+
+- **The map tells the story; adventure scenes are few,** and an adventure scene never explains the map. A normal map scene does that afterwards. [27 Dec][27d] [25 Dec][25c]
+- They are drawn, serious, dark and fierce, like a dark anime. [25 Dec][25c] [26 Dec][26h]
+- When a person weighs what to do, each way out appears as a scene behind the face. There is no menu of choices. [26 Dec][26i]
+- Hannibal wears the dark, closed helmet with the green crest. [26 Dec][26i]
+
+## Ground and rivers
+
+- Heights are measured data (Copernicus GLO-30); the same data gives the same map. No modern roads for ancient marches. [5 Dec][5c] [earlier][0]
+- Lakes and reservoirs are drawn as level ground, never as water. [5 Dec][5f]
+- Close pictures show the river's real banks, wide ones a smoothed line. [8 Dec][8a]
+- The pass is shown no closer than about 15 km across. [5 Dec][5f]
+
+## Voice, sound and film
+
+- The studio delivers the finished film. DaVinci is an option. [15 Dec][15c]
+- The studio makes the German voice. [5 Dec][5c]
+- Music is free music for now, with the credit in the description. Sound starts sparse. [15 Dec][15c]
+- Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
+- Every episode opens with intro C, for now. [16 Dec][16a]
+- Films aim at 4K with 30 pictures a second. [7 Dec][7g]
+- **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films are rendered with the graphics card off. [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
+- Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
+
+## The studio's code
+
+- One language: TypeScript on Node. Rust or another language only after a measurement. [5 Dec][5c] [26 Dec][26g]
+- One renderer (three.js 0.170.0) draws the editor, the stills and the film. [26 Dec][26g]
+- No feature without a video that needs it now. New editor features come from use in a film. [26 Dec][26f]
+- Packages are allowed for reading books, each with its licence and a measurement. [6 Dec][6a]
+- No graph database before tens of thousands of facts, and no simulation before about three videos. [7 Dec][7a] [5 Dec][5a]
+
+## The library
+
+- The owner's books stay in the private library, never in git and never in anything published. Its cloud folder is the master, the PC a mirror. [6 Dec][6a] [5 Dec][5b]
+- A book is read only after the owner has compared about ten of its pages. Books are cited by printed page. [6 Dec][6g] [6 Dec][6a]
+- Reading for later happens only while nothing waits for the film in production. [6 Dec][6g]
+- Maps in books are leads, never facts, and are never shown. [6 Dec][6a]
+
+## Working together
+
+- **Work starts on the owner's word.** The agent finds or creates the issue, and every pull request names one, except those of the scheduled routines. [27 Dec][27a] [27 Dec][27b]
+- **Lanes are labels;** none is switched on or off. [27 Dec][27a]
+- Small pull requests merge themselves when the check passes, big ones wait for the owner, and nobody pushes to `main`, which GitHub protects. [6 Dec][6a] [26 Dec][26f]
+- The repository is public and is the source of truth. [26 Dec][26f] [6 Dec][6a]
+- One assistant with skills; only independent checks are separate agents. A skill is written after its work was done once by hand. [5 Dec][5a] [7 Dec][7g]
+- Read, Verify, Propose and Product owner are off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
+- Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
+- The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
+
+[27d]: decisions/2026-12.md#27-december-2026-1846-one-folder-per-feature
+[27c]: decisions/2026-12.md#27-december-2026-1807-how-units-meet-look-and-count
+[27b]: decisions/2026-12.md#27-december-2026-evening-the-tempo-of-the-test-clip
+[27a]: decisions/2026-12.md#27-december-2026-slow-battles-blocks-that-count-on-the-campaign-map-lanes-as-labels
+[26i]: decisions/2026-12.md#26-december-2026-thoughts-are-shown-behind-the-face-then-on-the-map
+[26h]: decisions/2026-12.md#26-december-2026-the-block-style-gets-more-depth
+[26g]: decisions/2026-12.md#26-december-2026-one-renderer-the-old-scenes-come-first
+[26f]: decisions/2026-12.md#26-december-2026-the-rules-follow-what-happens
+[26e]: decisions/2026-12.md#26-december-2026-one-map-one-set-of-pieces
+[26c]: decisions/2026-12.md#26-december-2026-the-campaign-map-in-blocks
+[26b]: decisions/2026-12.md#26-december-2026-the-look-is-dark-3d-ground-with-units-of-blocks
+[26a]: decisions/2026-12.md#26-december-2026-the-rhône-halfs-script-now-its-scenes-in-blocks-later
+[25c]: decisions/2026-12.md#25-december-2026-a-map-from-above-with-adventure-moments-in-a-dark-anime-look
+[25b]: decisions/2026-12.md#25-december-2026-the-map-is-seen-from-high-above
+[25a]: decisions/2026-12.md#25-december-2026-what-the-scene-editor-is-for
+[22a]: decisions/2026-12.md#22-december-2026-the-script-from-the-beat-sheet-is-good-enough-to-go-on
+[17b]: decisions/2026-12.md#17-december-2026-the-routines-follow-the-new-steps
+[17a]: decisions/2026-12.md#17-december-2026-a-beat-sheet-before-the-script-and-four-yeses-per-episode
+[16a]: decisions/2026-12.md#16-december-2026-the-intro-sting
+[15d]: decisions/2026-12.md#15-december-2026-where-the-sources-pages-live
+[15c]: decisions/2026-12.md#15-december-2026-the-finished-film-without-davinci
+[15a]: decisions/2026-12.md#15-december-2026-the-studio-thought-big
+[8j]: decisions/2026-12.md#8-december-2026-one-empire-one-colour
+[8g]: decisions/2026-12.md#8-december-2026-a-showrunner-for-the-series-as-a-weekly-routine
+[8d]: decisions/2026-12.md#8-december-2026-the-storyboard-starts-from-cast-lists-and-element-canvases
+[8c]: decisions/2026-12.md#8-december-2026-every-piece-of-the-owners-feedback-is-picked-up
+[8b]: decisions/2026-12.md#8-december-2026-storyboard-feedback-for-the-scene-designer
+[8a]: decisions/2026-12.md#8-december-2026-how-the-river-is-drawn
+[7g]: decisions/2026-12.md#7-december-2026-production-roles-the-storyboard-in-versions-and-who-picks-up-what
+[7f]: decisions/2026-12.md#7-december-2026-the-look-of-the-videos
+[7e]: decisions/2026-12.md#7-december-2026-the-alps-video-becomes-20-minutes-from-the-rhône-to-italy
+[7c]: decisions/2026-12.md#7-december-2026-the-series-outline-and-keeping-it-current
+[7b]: decisions/2026-12.md#7-december-2026-episode-pages-the-visual-brief-and-the-way-from-script-to-video
+[7a]: decisions/2026-12.md#7-december-2026-events-above-facts-files-in-git-with-a-query-index-and-what-comes-first
+[6g]: decisions/2026-12.md#6-december-2026-a-daily-routine-reads-the-library
+[6f]: decisions/2026-12.md#6-december-2026-verified-facts-in-drafts-the-owners-approval-before-release
+[6d]: decisions/2026-12.md#6-december-2026-the-routes-label
+[6c]: decisions/2026-12.md#6-december-2026-snow-on-the-peaks-not-on-the-pass
+[6a]: decisions/2026-12.md#6-december-2026-parallel-lanes-github-workflow-video-length-editor
+[5f]: decisions/2026-12.md#5-december-2026-step-15-approved-the-map
+[5e]: decisions/2026-12.md#5-december-2026-step-12b-approved-the-tone-of-the-narration
+[5d]: decisions/2026-12.md#5-december-2026-facts-verified-by-an-agent-routines-in-the-cloud
+[5c]: decisions/2026-12.md#5-december-2026-starting-fresh
+[5b]: decisions/2026-12.md#5-december-2026-voice-troops-moods-and-facts
+[5a]: decisions/2026-12.md#5-december-2026-from-map-studio-to-video-studio
+[0]: decisions/2026-12.md#earlier
