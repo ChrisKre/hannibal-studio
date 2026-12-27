@@ -14,7 +14,6 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Smoke signal | `smoke` | A column that keeps its height on the picture and thins at the end |
 | Strike | `flashes` | A burst of light and a ring that widens |
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
-| Fall | `falls` | One mark of a group slips away and fades |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
@@ -24,7 +23,7 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 
 How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
 
-**In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
+**In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.
 
 ## Wished for, not built
 
