@@ -1,0 +1,48 @@
+# Film and packaging: the exact formats
+
+What this feature is and what holds: [README](README.md). Here are the commands and fields, exactly.
+
+## Films: `npm run film` (#15, #332)
+
+`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE] [--card]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said, in the [block style](../../block-drawing.md). Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
+
+- **The cut.** The scenes that tell the script (`"script"`) are cut by their `on_screen` spans; the one scene without spans fills the rest. Overlapping spans, a gap no scene fills, or two scenes without spans are refused. Frame `i` shows second `i / fps` of the script's clock.
+- **Chunks.** Runs of frames of one scene, cut at every change of scene and every `--chunk` frames (300 unless said) counted from the film's first frame. They follow from the scenes and the frame rate only, never from `--workers`.
+- **Workers.** Each worker is one headless Chrome (GPU off, the rendering flags of AGENTS.md) that asks for a chunk, draws its frames from the scene file and the second alone, and sends each frame out as a Blob of raw pixels; its encoder (ffmpeg, libx264, one thread, fixed settings, bt709, a key frame at the chunk's start) writes the chunk. Workers take the chunks of one scene in a row, so a page paints a stage as seldom as it can.
+- **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
+- **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
+- **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
+- **`--card` measures.** It draws with the machine's graphics card and marks every frame TEST: films stay off the card until the owner decides ([decisions](../../decisions.md), 26 Dec). To test a machine, render the same seconds twice with a restart in between and compare the `sha256` in the reports; `drawn_by` says what drew.
+- **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
+
+## Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
+
+Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (in blocks, without the cities' names behind large letters, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
+
+| Card | Length | What it shows |
+|---|---|---|
+| `intro` | 6 s | The intro sting of every episode: take C (the owner's pick, 16 Dec, for now). `film -- cards EPISODE intro-a intro-b intro-c` draws the three takes to compare: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
+| `title` | 5 s | "Folge N" over the episode's title in gold |
+| `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
+| `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |
+
+Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. The release master (#327) places them between the shots.
+
+## Packaging: titles, thumbnails and the sources page
+
+Built in [#335](https://github.com/ChrisKre/hannibal-studio/issues/335) ([decisions](../../decisions.md)). An episode file may hold `packaging`: what a viewer sees before and beside the film.
+
+```json
+"packaging": {
+  "titles": [{ "id": "a", "text": "37 Elefanten, ein Fluss voller Feinde", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "thumbnails": [{ "id": "a", "scene": "rhone-uebergang-nah", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
+  "picked": { "title": "a", "thumbnail": "b" },
+  "sources_url": "https://…"
+}
+```
+
+- **Three of each** for the owner to pick from (a warning otherwise). The agent writes the options; `picked` records the owner's pick when he says it.
+- **A title and a thumbnail's words are claims.** Each names its `facts`, or sets `without_fact` to `question` or `label`, like a beat. A disputed fact is a warning: a title cannot say that the sources disagree. A title over 100 characters is an error (YouTube's limit), over 60 a warning (what search shows). A thumbnail with more than four words is a warning.
+- **A thumbnail** is the scene's still at `at` seconds in the film's look (`light` optional), cropped around `focus` (fractions of the picture) by `zoom` (1 to 4), with `words` in gold Cinzel and an optional smaller `line`. 1280×720, drawn in headless Chrome like every still.
+- **`npm run package -- EPISODE OUT`** writes the options sheet `index.html` with `thumbnails/ID.png` (big and at phone size), the sources page `quellen/index.html` and `beschreibung-quellen.txt`, the line the description draft (#327) carries (`sourcesLine` in `src/app/packaging.ts`). `--no-thumbnails` skips Chrome. It refuses while the packaging fails the check.
+- **The sources page** is public and German: each beat's sentences as spoken, then the facts they rest on, each with its citations. A **free text** is cited with author, passage and translator, linked to its edition, and the fact's supporting words are quoted. **The owner's books** are cited by author, title, year and page, never quoted: the fact's claim stands as the channel's paraphrase, and where the library is visible a claim that copies ten or more words of its page is left out and named. Beats without facts are marked (`guess` as Vermutung, question, transition, label), a disputed fact and a beat that says the sources disagree are marked. The page carries an **ENTWURF** banner while the fact-checker's review is missing or lapsed, a sentence is not fully supported, a fact is unverified, or the owner's books could not be compared with their pages. The page lives on GitHub Pages, from a small public repository of its own (decided 15 Dec, [decisions](../../decisions.md)); `sources_url` is set when the episode's page is published there.

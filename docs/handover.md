@@ -27,7 +27,7 @@ Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-co
 
 ## Machine
 
-The owner's PC: Windows 11, Ryzen 9 5900X (12 cores), 32 GB, RTX 3080 (off for films until the owner says otherwise), Node 22.20, Chrome 158, ffmpeg 8.1.2. The film has not been rendered there yet; in the cloud a 20-minute episode in 4K takes about 15 hours with 3 workers ([content](content.md#films-npm-run-film-15-332)).
+The owner's PC: Windows 11, Ryzen 9 5900X (12 cores), 32 GB, RTX 3080 (off for films until the owner says otherwise), Node 22.20, Chrome 158, ffmpeg 8.1.2. The film has not been rendered there yet; in the cloud a 20-minute episode in 4K takes about 15 hours with 3 workers ([content](features/film-and-packaging/formats.md#films-npm-run-film-15-332)).
 
 ## Open questions
 
