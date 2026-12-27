@@ -26,7 +26,7 @@ Each row says where it stands:
 
 ### Ink plus depth
 
-**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style, which only the Rhône crossing above still shows. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. **The studio itself does not draw it yet**: [the steps](design/ink-plus-depth.md).
+**Decided** (owner, 26 December 2026: "ink + depth! That's it!"): how the surface of everything is finished. It replaces the first finish of the block style, which the Rhône crossing above still shows. The owner said yes to the reference pictures on this page the same evening ("Yes, this is the look"). The kit draws them; the numbers are under `finish` in `data/block-style.json`. The studio draws it too, except stones on walls, the soft fire and smoke, and the camps ([how](block-drawing.md), [the steps](design/ink-plus-depth.md)).
 
 | Part | Finish |
 |---|---|
