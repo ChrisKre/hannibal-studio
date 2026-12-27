@@ -6,6 +6,7 @@
  * units a second. A march too long for its sentence is not raced: the mark fades out, the camera or a cut carries the
  * time, and it fades in where it arrives (docs/style.md "Pace").
  */
+import { battleProblems } from "./battle.ts";
 import { type Moment, momentOf, type Scene } from "./model.ts";
 import { shownSpans, STEP } from "./ground-check.ts";
 
@@ -61,9 +62,9 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
   return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group));
 }
 
-/** The spans as sentences: which group, when, how fast, and in which beat. */
+/** The spans as sentences: which group, when, how fast, and in which beat; and what a battle promises but does not do in its time. */
 export function paceProblems(s: Scene, spans: PaceSpan[], max = PACE.max): string[] {
   const beatAt = (t: number) => s.beats.find((b) => t >= b.start && t < b.end)?.id ?? s.beats.at(-1)?.id;
-  return spans.map((sp) =>
-    `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${max}. Give the move more seconds, or fade the group out and in where it arrives`);
+  return [...battleProblems(s), ...spans.map((sp) =>
+    `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${max}. Give the move more seconds, or fade the group out and in where it arrives`)];
 }

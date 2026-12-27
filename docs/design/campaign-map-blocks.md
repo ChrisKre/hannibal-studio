@@ -14,7 +14,7 @@ Share of the picture's width:
 |---|---|---|---|---|
 | Before | 8.3 % | 4.5 % | | Hides the land |
 | A | 5.2 % | 3 % | Easy to read on a phone | Still heavy |
-| **B (decided)** | **3.4 %** | **2 %** | A city still has a shape, with room for roads and villages | A phone shows the city as a small ring |
+| **B (decided; the unit replaced on 27 December by 0.5 % a block)** | **3.4 %** | **2 %** | A city still has a shape, with room for roads and villages | A phone shows the city as a small ring |
 | C | 2 % | 1.3 % | Most natural | Cities become dots |
 
 - One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.

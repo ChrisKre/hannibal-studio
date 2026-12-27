@@ -10,6 +10,7 @@
 
 import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
+import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 
 export type { Intent } from "./intents.ts";
@@ -24,6 +25,11 @@ export interface ScriptBeat {
   see: string;
   facts?: string[];
   without_fact?: string;
+  /**
+   * A beat that lasts longer than its words (#510, decided 27 Dec 2026): its whole length in seconds, and the second at
+   * which each of its sentences begins. Between them the picture tells the story alone, as in a fight.
+   */
+  pace?: { seconds: number; sentences: number[] };
 }
 export interface Script {
   title: string;
@@ -368,6 +374,8 @@ export interface SceneFile extends Lockable {
   arrows?: Arrow[];
   fights?: Fight[];
   volleys?: Volley[];
+  /** Fights worked out block by block (#510, src/scene/battle.ts); while one lasts, its blocks stand in for the marks of the groups in it. */
+  battles?: Battle[];
   highlights?: Highlight[];
   realms?: RealmKey[];
   grows?: Grow[];
@@ -401,6 +409,8 @@ export interface BeatTime {
   see: string;
   /** Its length at the scene's pace from its words, before a real voice: offsets into the beat stretch by `(end - start) / planned`. */
   planned: number;
+  /** When each of its sentences begins, seconds into the beat, for a beat with a pace of its own. */
+  sentences?: number[];
 }
 
 /**
@@ -411,9 +421,10 @@ export function beatTimes(script: Script, timing: SceneFile["timing"], seconds: 
   let t = 0;
   return script.beats.map((b, index) => {
     const n = words(b.text);
-    const planned = (n / timing.words_per_minute) * 60 + timing.pause;
-    const len = seconds[b.id] ?? planned;
-    const beat = { id: b.id, index, start: round(t), end: round(t + len), words: n, text: b.text, see: b.see, planned: round(planned) };
+    // A beat with a pace of its own keeps it whatever the voice does: the fight in it is worked out for that length.
+    const planned = b.pace?.seconds ?? (n / timing.words_per_minute) * 60 + timing.pause;
+    const len = b.pace ? planned : (seconds[b.id] ?? planned);
+    const beat = { id: b.id, index, start: round(t), end: round(t + len), words: n, text: b.text, see: b.see, planned: round(planned), ...(b.pace ? { sentences: b.pace.sentences } : {}) };
     t += len;
     return beat;
   });
@@ -536,7 +547,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], highlights: [], realms: [], grows: [], spotlights: [], sounds: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], sounds: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -614,6 +625,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     for (const d of x.dies ?? []) if (!Number.isInteger(d) || d < 0 || d >= n) throw new Error(`fight "${x.from}": no mark ${d} in ${x.loser} (${n} marks)`);
     if (!x.facts?.length && !x.assume) throw new Error(`fight "${x.from}": name the facts for the fight, or say in "assume" why it is shown`);
   }
+  checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
   for (const x of file.highlights) {
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
     if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
@@ -894,6 +906,8 @@ export function momentOf(s: Scene, t: number): Moment {
 
   const marks: Mark[] = [];
   for (const g of f.groups) {
+    // In a battle its blocks stand in for its marks (src/scene/battle.ts).
+    if (f.battles.length && inBattle(s, g.id, t)) continue;
     const now = groupAt(s, g, t);
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);

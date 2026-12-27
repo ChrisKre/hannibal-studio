@@ -9,7 +9,7 @@
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "highlights" | "camera" | "moods" | "time" | "realms" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "highlights" | "camera" | "moods" | "time" | "realms" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -48,6 +48,7 @@ const LAYERS: { layer: Layer; label: (x: Record<string, unknown>, i: number) => 
   { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
   { layer: "fights", label: (x) => `Kampf ${x.a} gegen ${x.b}`, times: ["from", "to"] },
   { layer: "volleys", label: (x) => `Salve von ${x.shooters}`, times: ["at"] },
+  { layer: "battles", label: (x) => `Schlacht ${x.id}`, times: ["from", "until"] },
   { layer: "highlights", label: (_, i) => `Hervorhebung ${i + 1}`, times: ["from", "to"] },
   { layer: "camera", label: (x, i) => `Kamera ${i + 1}: ${x.width_km} km`, times: ["at"] },
   { layer: "moods", label: (x) => `Stimmung ${x.mood}`, times: ["at"] },

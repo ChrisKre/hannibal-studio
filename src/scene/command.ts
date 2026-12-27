@@ -59,7 +59,7 @@ export function loadScene(root: string, name: string): Scene {
 export function sceneSite(root: string, entry: string, code = root): Site {
   return {
     dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three"), portraits: join(code, "data", "portraits") },
-    files: { "/data/block-style.json": join(code, "data", "block-style.json") },
+    files: Object.fromEntries(["block-style.json", "battle-tempo.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
     entry,
   };
 }
