@@ -47,6 +47,7 @@ Border blocks stand at fixed places. When the camera comes nearer, a new one gro
 | **The ground**, from the stage's built files: heights without the steps of their one byte, metres to the water, woods. A worker does it once when a stage is opened, about 3 s; nothing has to be built again | `src/scene/block-ground.ts` | without a browser |
 | **The drawing plan**: a list of every block, boat, raft and fire with its place, size, side and mark. From the scene, the second and the ground alone | `src/scene/blocks.ts` | without a browser |
 | **The picture**: WebGL2 through three.js 0.170.0, shapes and marks in `block-shapes.ts` | `src/web/blocks.ts` | in headless Chrome: the same second, the same bytes |
+| **The finish**, [ink plus depth](style.md#ink-plus-depth): soft light, a grain on rock and grass that only turns the light, leaves on the trees; then two passes over the picture: darker hollows at half size, and thin ink with the colour mood. Numbers under `finish` in `data/block-style.json` | `src/web/blocks.ts` | with the picture |
 | **The flat layer**: wakes, rings, lines, fires, strikes, arrows, names, captions | `src/web/block-view.ts`, `effects.ts` | with the picture |
 
 Colours, light, the camera's angle and every size come from `data/block-style.json`. The ground lies in squares that are made when they come into view, coarser on wide pictures; trees grow out of the ground between 29 and 19 km of picture width, so that a zoom shows no jump.
@@ -59,13 +60,15 @@ The camera stops at the stage's edge: looking down slanted it sees far north and
 
 ## What no fact backs
 
-As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)). A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
+As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the camp is a stand-in, because how camps look close up is open ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)). A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
 
 ## Known weak points
 
-- **Not measured on the owner's PC.** The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
-- **Without a graphics card it is slow** (about half a second to two seconds a picture). The editor says so when the browser draws without one.
+- **The new finish is not measured on the owner's PC.** With the first finish the film's 4K pictures took about 0.33 s each per worker there with the card (the test film of 26 December, 4 workers); the editor's speed is not measured. The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
+- **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
 - **A film at 4K takes too long without the card**: [content](content.md#what-a-4k-minute-costs). Whether the card may draw it is open.
+- **Walls have no courses of stone yet, fire and camps are the old ones**: [the steps](design/ink-plus-depth.md).
+- **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
 - **The Gauls' cross is hard to read** when the unit is small: their uneven rows move the pieces of the mark apart.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
 - **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).

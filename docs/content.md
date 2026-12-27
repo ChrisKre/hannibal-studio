@@ -580,7 +580,7 @@ The whole script's sound, rendered from its scene files, its voice files and its
 
 ### What a 4K minute costs
 
-**In blocks**, measured 26 Dec 2026 on seconds 118 to 120 of the Rhône film (campaign map, cut, river mouth), cloud container with 4 cores and 16 GB, no graphics card. Short samples: the numbers are rough.
+**In blocks with the first finish**, measured 26 Dec 2026 on seconds 118 to 120 of the Rhône film (campaign map, cut, river mouth), cloud container with 4 cores and 16 GB, no graphics card. Short samples: the numbers are rough.
 
 | | 1920 × 1080 | 3840 × 2160 |
 |---|---|---|
@@ -589,7 +589,11 @@ The whole script's sound, rendered from its scene files, its voice files and its
 | 20 minutes, reckoned | about 8 to 9 hours with 3 workers | about 36 hours with 2 workers |
 | Memory | not measured | 4.2 GB for both browsers |
 
-One worker and three gave the same file. **So a 20-minute film at 4K does not fit into one night on this machine without a card.** The owner's PC was not measured: with its card the trial drew a 4K picture in about 29 ms ([trial](design/block-renderer-trial.md)), without it nobody knows.
+One worker and three gave the same file. **So a 20-minute film at 4K does not fit into one night on this machine without a card.** 
+
+**With ink plus depth** (27 Dec, the same container, 12 frames from second 118, one worker, 4K): 12.3 s a frame against 7.2 s before, 1.7 times as long. Reckoned, 20 minutes take about 60 hours.
+
+**On the owner's PC with the graphics card** (26 Dec, first finish, seconds 118 to 120, 4 workers): 60 frames in 31.5 s, 13 s of it setup, 0.33 s a frame per worker. Reckoned, 20 minutes take about 3 hours. A second run on 27 December, after a restart, gave the same file (`3990bcef…6762`) in the same time. Not measured there: ink plus depth, neither its speed nor its bytes.
 
 ### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
 

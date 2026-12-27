@@ -57,14 +57,14 @@ export function treeShape(k: number, fine = true): T.BufferGeometry {
     const a = (i / n) * 6.283 + k;
     const r = i ? 0.3 + 0.12 * H(i, k) : 0;
     const s = i ? 0.3 + 0.1 * H(i, k + 9) : 0.42;
-    const g = new T.IcosahedronGeometry(1, fine ? 1 : 0);
+    const g = new T.IcosahedronGeometry(1, fine ? 2 : 0);
     g.deleteAttribute("normal");
     g.deleteAttribute("uv");
     const q = mergeVertices(g);
     const p = q.attributes.position;
     for (let j = 0; j < p.count; j++) {
       const [x, y, z] = [p.getX(j), p.getY(j), p.getZ(j)];
-      const e = 1 + 0.22 * Math.sin(x * 7 + i * 3 + k) * Math.sin(y * 8 + i) + 0.1 * Math.sin(z * 11 + k);
+      const e = 1 + 0.22 * Math.sin(x * 7 + i * 3 + k) * Math.sin(y * 8 + i) + 0.1 * Math.sin(z * 11 + k) + 0.1 * (H(j, i + k) - 0.5);
       p.setXYZ(j, x * e * s + Math.cos(a) * r, y * e * s * 0.85 + (i ? 0.5 + 0.2 * H(i, k + 4) : 0.8), z * e * s + Math.sin(a) * r);
     }
     q.computeVertexNormals();
