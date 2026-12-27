@@ -367,39 +367,13 @@ How one episode is told, decided before its script is written (owner, 17 Dec 202
 
 `npm run status` lists under "Waiting for your yes" every sheet that is new or changed since the owner's yes.
 
-## Episode pages
+## Episode pages, storyboard feedback
 
-One private Artifact page, "Episode pages" ([#114](https://github.com/ChrisKre/hannibal-studio/issues/114), built 7 Dec 2026), holds the **series overview** (`#` alone) and **one page per episode** (`#ID`, e.g. `#ueber-die-alpen`). `npm run pages -- OUT` builds it from the files alone (`src/app/pages.ts`, page code in `src/app/episode-page.html`); the files stay the truth, and the page is published again after a change ([routines](routines.md#read-daily), step 7).
+The owner's private page, what it saves, and how his comments reach the agents: [Episode pages](features/episode-pages/README.md), exactly in its [formats](features/episode-pages/formats.md).
 
-| Where | Shows |
-|---|---|
-| Overview | Every episode: number, title, span, status, length, facts still to approve (questionable, not signed), open questions, setups no later episode pays off yet (`sets_up` without a later `pays_off` that `recalls` it) |
-| Episode, top | Status on the way `outline` → `published`, what it still needs for the next one (as `npm run status`), what new facts have not reached it, counts (parts or beats, facts, not yet verified, questionable, open questions) and length (the parts' minutes, or the script's words at 130 a minute) |
-| Episode, body | With a script: each beat's sentences underlined by the fact-checker's verdict (only while its review is current), what is seen, its facts. Without one: the outline's parts, their events (place and time, how sure) and questions with the facts that answer them or what is missing. Each fact with its status (`checked`, `verified`, `verifier: partly`, `compared`, …) and its warnings: questionable and why, a rival, a disputed fact the beat does not say is disputed, a guess |
-| Episode, side panel | Open questions and what the library lacks, threads with what it sets up (and where it is paid off) and calls back to, what the checks say about it, links to the episode file, script, brief, scene, the issues its notes name, and its pull requests; the status request |
-| Series plan (`#series`, [#233](https://github.com/ChrisKre/hannibal-studio/issues/233)) | The showrunner's plan (`content/series/plan.json`, [series plan](#series-plan-contentseriesplanjson)), linked from the overview and every episode: arcs as rows across the episodes they touch, then each arc with its steps and facts; who is introduced where (to keep or said once); setups nothing pays off yet (an outline's `sets_up` without a later `pays_off`, and the plan's `setup` blocks whose arc has no later step); ideas not yet placed; what the plan needs from research; each planned episode's blocks and frame minutes. Plan entries that name an episode with no file are listed in red. Without the file the tab is not shown |
-| Episode, Series plan tab (`#ID/series`) | The episode's blocks in the order they play (kind, minutes or "inside a part", the part or the new part proposed, what, the episodes a recap or callback draws on, its arc, its facts and gaps); beside them who is introduced, the arcs through it, its threads, ideas that touch it, research it needs |
+## Films, cards and packaging
 
-**What it holds:** claims, ids, statuses and the episode's own words. Never a passage's text or the words a fact quotes, so a private book's words never reach the page. **What the owner writes there** (comments on a part, beat, fact, the episode or the series; ticks; a request for `locked` or `published`) stays in the page's store until the Read run turns it into issues; a tick is a note, not a signature, and a request changes no status. The visual brief and stills are not shown yet: they come with #113 and the episode's scene. The page moves into the studio app once the editor exists (#34).
-
-## Packaging: titles, thumbnails and the sources page
-
-Built in [#335](https://github.com/ChrisKre/hannibal-studio/issues/335) ([decisions](decisions.md)). An episode file may hold `packaging`: what a viewer sees before and beside the film.
-
-```json
-"packaging": {
-  "titles": [{ "id": "a", "text": "37 Elefanten, ein Fluss voller Feinde", "facts": ["elephants-thirty-seven"], "why": "…" }],
-  "thumbnails": [{ "id": "a", "scene": "rhone-uebergang-nah", "at": 458, "light": "golden", "focus": [0.5, 0.5], "zoom": 2, "words": "37 Elefanten", "line": "über die Rhône", "facts": ["elephants-thirty-seven"], "why": "…" }],
-  "picked": { "title": "a", "thumbnail": "b" },
-  "sources_url": "https://…"
-}
-```
-
-- **Three of each** for the owner to pick from (a warning otherwise). The agent writes the options; `picked` records the owner's pick when he says it.
-- **A title and a thumbnail's words are claims.** Each names its `facts`, or sets `without_fact` to `question` or `label`, like a beat. A disputed fact is a warning: a title cannot say that the sources disagree. A title over 100 characters is an error (YouTube's limit), over 60 a warning (what search shows). A thumbnail with more than four words is a warning.
-- **A thumbnail** is the scene's still at `at` seconds in the film's look (`light` optional), cropped around `focus` (fractions of the picture) by `zoom` (1 to 4), with `words` in gold Cinzel and an optional smaller `line`. 1280×720, drawn in headless Chrome like every still.
-- **`npm run package -- EPISODE OUT`** writes the options sheet `index.html` with `thumbnails/ID.png` (big and at phone size), the sources page `quellen/index.html` and `beschreibung-quellen.txt`, the line the description draft (#327) carries (`sourcesLine` in `src/app/packaging.ts`). `--no-thumbnails` skips Chrome. It refuses while the packaging fails the check.
-- **The sources page** is public and German: each beat's sentences as spoken, then the facts they rest on, each with its citations. A **free text** is cited with author, passage and translator, linked to its edition, and the fact's supporting words are quoted. **The owner's books** are cited by author, title, year and page, never quoted: the fact's claim stands as the channel's paraphrase, and where the library is visible a claim that copies ten or more words of its page is left out and named. Beats without facts are marked (`guess` as Vermutung, question, transition, label), a disputed fact and a beat that says the sources disagree are marked. The page carries an **ENTWURF** banner while the fact-checker's review is missing or lapsed, a sentence is not fully supported, a fact is unverified, or the owner's books could not be compared with their pages. The page lives on GitHub Pages, from a small public repository of its own (decided 15 Dec, [decisions](decisions.md)); `sources_url` is set when the episode's page is published there.
+The film, its intro and chapter cards, titles, thumbnails and the public sources page: [film and packaging](features/film-and-packaging/README.md), exactly in its [formats](features/film-and-packaging/formats.md).
 
 ## Scenes: `content/scenes/ID.json`
 
@@ -430,7 +404,8 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Texts** fade in at `from` and out at `to` over `fade_in` and `fade_out` seconds (half a second unless said; 0 is a cut, #257) | |
 | **Places** are stage metres `[east, north]`, or `{ "route": f, "across": m }`: a fraction of the route's length, and metres across it towards the higher ground (negative: the lower side) | |
 | **The route** is a built reconstruction (`data/map/STAGE.route.ID.json`, [map](map.md#routes)), drawn with short dashes and labelled by a `route-label` text | The file must exist |
-| **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals; the one exception, decided 27 December and not built, is the campaign map, where one block will stand for 1,000 men ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502)). `basis` is `source` when the facts named say it was there | |
+| **Groups** are signs, not soldiers: `count` marks spread `along` a stretch of the route. A count of marks is never a number of men or animals; the one exception is `men` on the campaign map. `basis` is `source` when the facts named say it was there | |
+| **An army counted** `men` on a group, campaign map only ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), `src/scene/counts.ts`): `[{ at, foot?, horse?, elephants?, few?, unknown?, seconds?, leave?, facts \| assume }]`, the army's number from a second on. One block stands for 1,000 men, to the nearest thousand, and every block is 0.5 % of the picture's width: foot in a square with one big sign, horse on both wings, `elephants` one block with tusks as a sign; on the march (`counter.column`) three files with half the horse before and half behind. Fewer than 1,000 men, or `few`, are one small piece whose number stands in words; `unknown` is a plain slab. When the number falls, `leave: [{ foot?, horse?, to, stay?, why }]` walk to a place; the rest fall behind one after another over `seconds` and sink where they stood, and the ranks close up. The numbers follow one named source through a whole march | On a map with cells above 100 m every counter of troops needs `men`, and nowhere else may it have them; no number without facts or `assume`; no more leave than the army loses |
 | **Falls**: a mark goes over the edge to the lower side and is gone after 1.6 s. Use them only where a fact says animals or men were lost that way | |
 | **Snow, night, dates and weather** are claims ([storytelling](storytelling.md#honest-pictures)) and name their facts. Moods (`danger`, `relief`) claim nothing | |
 | **Texts**: `route-label`, `label` (a name on the ground, e.g. a reckoned place), `counter` (on screen, e.g. a day), `caption` (a short line, e.g. where the sources disagree). Each names `facts` or `without_fact` | |
@@ -479,8 +454,9 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 }]
 ```
 
-- **Places** inside a battle are metres `[to the right, ahead]` of its middle `at`, looking `ahead` (degrees from north towards east); a unit's `at` is the middle of its front rank and may also be `{ "place": … }`. `facing` counts from `ahead`: 180 looks back.
+- **Places** inside a battle are metres `[to the right, ahead]` of its middle `at`, looking `ahead` (degrees from north towards east); a unit's `at` is the middle of its front rank and may also be `{ "place": … }`. `facing` counts from `ahead`: 180 looks back. `piece` names a kind of unit of `data/block-style.json` when it is not the usual one of its side (`block.numidians`).
 - **Steps**, in time order: `march` `to` places (`pace`: `walk` or `charge`); `attack` `on` foes, the first unit at the first foe and so on; `split`: the last `ranks` turn round and are units of their own (`as`); `give` ground by `lengths` until then (below 0: gain it), whoever fights them follows; `lose` so many `blocks` until then, one here, one there; `flee` along the nearest of `ways`, each block for itself; `land` out of the marks of the groups in `from` once these lie still, and `form` up.
+- **Horse** ([#511](https://github.com/ChrisKre/hannibal-studio/issues/511)) has a tempo of its own (`horse` in the tempo file): it rides faster, wheels in and out of the line instead of standing in it, strikes and falls sooner, and goes over on its side. Units with a `loose` distance keep their open order in the fight.
 - **The fallen** lie where they fell, flat and dark, until the battle's `until` (the scene's end unless said). Put `until` on a cut, so that nothing vanishes before the viewer's eyes.
 - **What it claims.** `facts` say that the fight took place; `assume` always says what the picture adds. No number of blocks is a number of men, and a fallen block is not a counted loss. Only the ratio between the armies is right, where the sources give one.
 - **The check** names a loss before the lines have met, an attack that never arrives, and blocks standing in the water (those just landing have 6 s to get ashore). A battle that cannot be read is refused when the scene loads.
@@ -551,49 +527,6 @@ When the owner keeps a session in the editor (#248), keep records his correction
 
 Narration, the sound catalogue, sound cues, music per part and the mix: [voice and sound](features/voice-and-sound/README.md), their files in its [formats](features/voice-and-sound/formats.md).
 
-## Films: `npm run film` (#15, #332)
-
-`npm run film -- SCRIPT [--from S] [--to S] [--size 3840x2160] [--fps 30] [--workers N] [--chunk FRAMES] [--out FILE] [--card]` renders the film of a script into `renders/films/` (outside git), silent, at 4K and 30 frames a second unless said, in the [block style](block-drawing.md). Code: `src/film/` (cut and chunks pure in `cut.ts`, the runner in `film.ts`), the page `src/web/film.ts`.
-
-- **The cut.** The scenes that tell the script (`"script"`) are cut by their `on_screen` spans; the one scene without spans fills the rest. Overlapping spans, a gap no scene fills, or two scenes without spans are refused. Frame `i` shows second `i / fps` of the script's clock.
-- **Chunks.** Runs of frames of one scene, cut at every change of scene and every `--chunk` frames (300 unless said) counted from the film's first frame. They follow from the scenes and the frame rate only, never from `--workers`.
-- **Workers.** Each worker is one headless Chrome (GPU off, the rendering flags of AGENTS.md) that asks for a chunk, draws its frames from the scene file and the second alone, and sends each frame out as a Blob of raw pixels; its encoder (ffmpeg, libx264, one thread, fixed settings, bt709, a key frame at the chunk's start) writes the chunk. Workers take the chunks of one scene in a row, so a page paints a stage as seldom as it can.
-- **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
-- **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
-- **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
-- **`--card` measures.** It draws with the machine's graphics card and marks every frame TEST: films stay off the card until the owner decides ([decisions](decisions.md), 26 Dec). To test a machine, render the same seconds twice with a restart in between and compare the `sha256` in the reports; `drawn_by` says what drew.
-- **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
-
-### What a 4K minute costs
-
-**In blocks with the first finish**, measured 26 Dec 2026 on seconds 118 to 120 of the Rhône film (campaign map, cut, river mouth), cloud container with 4 cores and 16 GB, no graphics card. Short samples: the numbers are rough.
-
-| | 1920 × 1080 | 3840 × 2160 |
-|---|---|---|
-| Sample | 60 frames, 1 worker and 3 | 6 frames, 2 workers |
-| A frame per worker | 2.2 s alone, 2.5 s beside two others | about 7 s |
-| 20 minutes, reckoned | about 8 to 9 hours with 3 workers | about 36 hours with 2 workers |
-| Memory | not measured | 4.2 GB for both browsers |
-
-One worker and three gave the same file. **So a 20-minute film at 4K does not fit into one night on this machine without a card.** 
-
-**With ink plus depth** (27 Dec, the same container, 12 frames from second 118, one worker, 4K): 12.3 s a frame against 7.2 s before, 1.7 times as long. Reckoned, 20 minutes take about 60 hours.
-
-**On the owner's PC with the graphics card** (26 Dec, first finish, seconds 118 to 120, 4 workers): 60 frames in 31.5 s, 13 s of it setup, 0.33 s a frame per worker. Reckoned, 20 minutes take about 3 hours. A second run on 27 December, after a restart, gave the same file (`3990bcef…6762`) in the same time. Not measured there: ink plus depth, neither its speed nor its bytes.
-
-### Cards: `npm run film -- cards EPISODE [CARD…]` (#333)
-
-Every episode opens and ends the same way, made from its episode file and the series outline alone (`src/scene/cards.ts`, drawn by `src/web/cards.ts`). A card is a short scene on the campaign stage: the scenes' renderer draws the map (in blocks, without the cities' names behind large letters, the realms of 218 BC, a slow camera move), and the card's words stand on top in the theme's letters. It claims nothing: the words are the episode's own number, title and part titles.
-
-| Card | Length | What it shows |
-|---|---|---|
-| `intro` | 6 s | The intro sting of every episode: take C (the owner's pick, 16 Dec, for now). `film -- cards EPISODE intro-a intro-b intro-c` draws the three takes to compare: (a) HANNIBAL in gold closing up, a gold rule drawing under it; (b) a sheet unrolling with the name in ink; (c) the golden light, the rule first, the letters rising one by one |
-| `title` | 5 s | "Folge N" over the episode's title in gold |
-| `chapter-PART` | 3 s | A sheet in the lower left: "Kapitel N" and the part's title, for every part but the cold open and the title |
-| `end` | 20 s | "Nächste Folge", the next episode's title and number (by `number` in `content/episodes/`) in the upper left; the boxes YouTube's end-screen elements take stay free (`END_FREE`: two videos on the right, subscribe at the lower left; our layout, placed by hand in YouTube Studio) |
-
-Each card goes to `renders/films/cards-EPISODE/CARD.mp4` with its report. The release master (#327) places them between the shots.
-
 ## Briefs: `content/briefs/ID.json`
 
 The visual brief, the storyboard of one script ([#113](https://github.com/ChrisKre/hannibal-studio/issues/113), [production-roles](design/production-roles.md#the-storyboard)); first written for the Rhône pilot (`rhone-uebergang`). Types in `src/scene/brief.ts`.
@@ -636,21 +569,6 @@ A card's `cast` lists everything on screen in its beat, one entry per thing (#18
 **Canvases** (#183): `npm run elements -- canvas [ID…]` draws each element alone with the film's own renderer (`src/scene/canvas.ts`): an ordinary scene made in a temporary folder on open ground east of the Rhône crossing (stage `rhone`, which must be built), cut three times, `far` (40 km wide), `middle` (12 km) and `close` (3 km), with the element on every side it may have, the ends of its `size` and its four facings in rows below, each cell named. Flashes, smoke and arrows are struck or grown just before the picture; `light` shows day, evening and golden, `night` evening then night. The pictures go to `renders/elements/ID/ZOOM.png` (not in git) with their hashes; `npm run pages` puts them as WebP at `stills/canvas/ID/vVERSION/ZOOM.webp` beside the page (ffmpeg needed), and the Episode pages show them on the **Visual elements** page (`#elements`, `#elements/ID`): the overview (status, version, where used, comments), then a card per element with its canvas, a tick "Looks right" and comments (`on: "element:ID"` in the store's `episodes/elements`; read by hand until the Read run reads them). The realm elements (`realm.plate`, `realm.ally`, `realm.name`, `realm.spotlight`, #214) are drawn on the `campaign` stage instead, at the 218 BC snapshot, cut at the whole western Mediterranean, Italy and a close place of their own; the spotlight's cuts lift Carthage, Rome and Roman Italy (a realm element is skipped while that stage is not built). `day-scroll`, `volley` and `realm.name` have none: nothing draws them at the moment. Props now take the colour of their side (`neutral` is plain wood, a proposal). Each run records the pictures' sha256 in `content/elements/canvases.json` (in git), with a hash of the drawing code they were drawn with (`DRAWING_CODE` in `src/scene/release.ts`). The canvases are the same bytes on the same setup, so a redraw without a change of code gives the same hashes. Not built yet: each verb as a short loop, the history of versions side by side.
 
 **Release** (#184): the owner approves an element's look with `npm run release -- ELEMENT [NOTE]` in his own terminal (it refuses to run without one, and the guard refuses it and `content/releases/` to assistants). It shows the element's pictures and their hashes, asks for the element's name, and writes `content/releases/ELEMENT.json` (`element`, `version`, `hash` of its pictures, `at`, `note`). An element is **released** while its release names the catalogue's version and the pictures in `canvases.json`; a changed picture or a new version makes it **lapsed**, and it goes back to the owner. A tick "Looks right" on the page is a note, not a release. `npm run check` warns at a lapsed release, at canvases drawn with older drawing code or another version, and at a scene that is not a `draft` (a film) using an element not released; the last becomes an error when the first film of the Alps video is cut. The Elements page shows each element's release state and the command.
-
-### Storyboard feedback
-
-Decided by the owner on 8 Dec 2026 ([#158](https://github.com/ChrisKre/hannibal-studio/issues/158)); the boxes live in one list, `BOXES` in `src/scene/feedback.ts`, which the page reads through `data/pages.json`. The tab opens directly at `#ID/storyboard`.
-
-- **Per card**, "Feedback" opens a form: boxes in six groups (Keep; True to the sources; Story and clarity; Look; Motion and timing; Technical, shown only from `animatic` on), each saying what the designer does with it; Pace asks too fast or too slow; **Must change** or **Suggestion**; **About**: the whole card or one element its "Rests on" names; at `animatic` and `film`, **from** and **to** in the scene's seconds (prefilled with the beat's span); free text. A comment needs a box or text.
-- Saved like other comments (since 8 Dec 2026 as their own document under `notes/`, see below), with more fields: `{ id, on: "board:BEAT", text, at, boxes, choice?, must, element?, t?: [from, to], brief, version }`.
-- **Pins** (#301, decided 15 Dec 2026: pins and takes on the Episode pages first): "Pin a spot" on a card's picture (its still, or its second picture), then a tap on the spot, on the phone or the desktop. The pin goes with that card's feedback comment as `pin: { scene, t, at: [east, north] (stage metres), frac: [across, down] (0 to 1), picture: "still" | "also" }`: the scene and second of the picture, and the stage point the scene's camera saw under the tap (`pinPoint` in `src/scene/feedback.ts`; the page runs the same sum, a test holds them together). The page data gives each picture its camera (`view`, `also_view`); a picture whose scene cannot be loaded when the page is built takes no pins. Saved pins are drawn on the picture, numbered, for everyone who opens the page; they go to the designer with the round like any comment, and the round's issue names each pin's scene, second and stage point. `storyboard round` names a broken pin.
-- **A round** ends with "Send to the designer": a request `{ to: "storyboard-round", brief, version, at }`. Comments wait on the page, marked "not sent yet", until then.
-- Each comment then shows its state: not sent, sent, in issue #N, and once a version answers it, `answered in vN`, `declined in vN: why`, or `still open`. Comments on cards that no longer exist are listed above the board. Cards show "changed in vN" and "kept".
-- **Where the page saves (since 8 Dec 2026):** each comment, tick and request is its own document, `notes/PAGE~KEY` = `{ page, kind: "comment" | "tick" | "request", on? (a tick's), item, saved }` (KEY: the comment's id, `tick~ON`, or `req~TO~AT`). The page never rewrites a whole `episodes/ID` document any more, so one save cannot overwrite another, and it loads with three reads (`episodes`, `issues`, `notes`), because dozens of reads at once can trip the store's rate limit; that is the likely reason the owner's storyboard feedback of 8 Dec never arrived. The older `episodes/ID` documents stay and are read as before; a page's notes are both together. A save that fails names the store's error code on screen, with Retry.
-- **The series plan** (#233): each arc, block and idea has a comment box and a tick **Agree**, saved like the storyboard's as `notes/series~KEY` with page `series`, whichever page they were written on, on `series:ARC`, `series:EPISODE:BLOCK` or `series:idea:ID`. Under each comment the page shows the issue it went into and the showrunner's answer from the plan's `replies` (answered, with the run that changed it, or declined, with why). `npm run storyboard -- series STORE.json [DATE]` drafts the night's one issue for the showrunner (`{ title, labels, body, comments, ticks }`, or `null` when nothing is new; STORE.json is `{ notes: <episodes/series>, issues: <issues/series>, items: <every document of notes/> }`): every series comment not yet in `issues/series`, grouped by arcs, episode blocks and ideas, with the plan's names and a link to the place on the page, and the ticks not yet listed. A comment on the whole overview (`on: "series"`) is about renaming, merging or reordering episodes and follows the general rule.
-- `npm run storyboard -- round STORE.json` turns the open rounds into issue drafts (`[{ request, issues: [{ title, labels, body, comments }], kept }]`): one story per lane with work (Scene; Map for `wrong-ground`; Export for `sound`), must-change first and grouped by box, the Scene one listing the cards to keep; one `bug` for `render-bug`. STORE.json is `{ episode, notes: <episodes/ID>, issues: <issues/ID>, items: <every document of notes/> }`; the command adds the episode's `notes/` items to its old document (`pageNotes` in `src/scene/feedback.ts`). A round takes the brief's board comments saved before its request and not yet in an issue.
-- `npm run storyboard -- lessons BRIEF` prints the owner's studio corrections on the brief as rules ([above](#the-owners-corrections-teach-the-agent-contentcorrectionsbriefjson-260)).
-- `npm run storyboard -- note BRIEF` prints the message for the owner when a version is published: answered, declined (with why) and open counts, changed cards, what changed, and the link to the tab.
 
 ## Locked objects
 

@@ -52,7 +52,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
 | A unit is one thing made of solid blocks. In close pictures every block carries the unit's mark; on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
-| **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), the details are open and it is not built). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
+| **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), `src/scene/counts.ts`). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
 | Blocks carry weapons and shields only when the camera is close; a formation such as a shield wall needs a source for that army | Decided 27 Dec, not built |
 | A city's normal size shows its historical importance and changes only with a fact. The story hides, shows, names, highlights or enlarges it for a moment | Decided 27 Dec |
@@ -61,7 +61,8 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
 | A block stands on the real height, tilts with the slope, sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
-| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %; every block of an army 0.5 %, one for 1,000 men | Decided 26 and 27 Dec; the blocks are not built (#502) |
+| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %; every block of an army 0.5 %, one for 1,000 men | Decided 26 and 27 Dec |
+| An army on the campaign map stands on pale trodden ground, clear of trees, so that it shows on land of its own colour | Built 27 Dec, waits for the owner |
 | A fallen block tips over and lies dark and flat until the scene ends | Decided 27 Dec (#510) |
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec |
 | A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |

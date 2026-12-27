@@ -10,7 +10,7 @@ The [block style](style.md#the-block-style) in the studio's own code. The look i
 |---|---|
 | `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw does not open, and the list says why |
 | Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
-| Films and their cards: `npm run film` | The same ([content](content.md#films-npm-run-film-15-332)) |
+| Films and their cards: `npm run film` | The same ([content](features/film-and-packaging/formats.md#films-npm-run-film-15-332)) |
 | The preview page with the evidence lens, the storyboards on the Episode pages with their pins, the element canvases (`npm run elements -- canvas`) | The same. A pin and a placed thing are reckoned on level ground: at most 1.4 % of the picture's width beside the true spot in four pictures measured. No canvas: volleys, realm names |
 | The stages' own stills: `npm run map -- stills` | The same, with `--realms YEAR` for the campaign map. The Alps stage's four were tested on invented ground only |
 
@@ -31,10 +31,10 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | Decided | Built |
 |---|---|
 | Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
-| Rome and Carthage 3.4 % of the picture's width, a unit 2 % | Yes. Eight cities have a model, always the simplified one |
+| Rome and Carthage 3.4 % of the picture's width, every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`), on pale trodden ground, clear of trees, so that a green army shows on green land (`campaign.trodden`) | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
-| The army stretches into a column | Yes, on the way it marches: three files of larger blocks, so that it shows beside the glowing line |
-| A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** Scenes show the way as a glowing line |
+| The army stretches into a column | Yes, on the way it marches: three files, half the horse before the foot and half behind |
+| A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** A look back shows the way as a glowing line; in `der-aufbruch` the army alone does |
 | Roads, towns, villages, ports; ships by themselves; a mine | **No.** Ships a scene names are drawn |
 | Fog of not knowing, scars of battles, a city that grows for a moment, a realm that gains ground | **No.** A scene file has no word for the first three yet |
 | Change to a close stage without a jump | **No** ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)) |
@@ -68,7 +68,7 @@ As on every map ([map](map.md#what-no-fact-backs)): the woods and groves, the gr
 
 - **The new finish is not measured on the owner's PC.** With the first finish the film's 4K pictures took about 0.33 s each per worker there with the card (the test film of 26 December, 4 workers); the editor's speed is not measured. The trial with the same drawing ran at 144 pictures a second there at 1920 × 1080; the wide views of `rhone-uebergang` have more trees than it had.
 - **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
-- **A film at 4K takes too long without the card**: [content](content.md#what-a-4k-minute-costs). Whether the card may draw it is open.
+- **A film at 4K takes too long without the card**: [content](features/film-and-packaging/evidence/README.md#what-a-4k-minute-costs). Whether the card may draw it is open.
 - **Walls have no courses of stone yet, fire and camps are the old ones**: [the steps](design/ink-plus-depth.md).
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.

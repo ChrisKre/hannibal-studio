@@ -11,6 +11,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
+import { checkMen, type Men } from "./counts.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 
 export type { Intent } from "./intents.ts";
@@ -125,6 +126,8 @@ export interface Group extends Lockable {
   note?: string;
   /** How large its props are drawn, 1 by default (e.g. 1.5 for the larger boats). Claims nothing about a size. */
   size?: number;
+  /** On the campaign map: how many men it is, from a second on. One block stands for 1,000 (src/scene/counts.ts). */
+  men?: Men[];
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
@@ -626,6 +629,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     if (!x.facts?.length && !x.assume) throw new Error(`fight "${x.from}": name the facts for the fight, or say in "assume" why it is shown`);
   }
   checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
+  checkMen(file.groups, beats, (p) => place(route, p, named));
   for (const x of file.highlights) {
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
     if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);

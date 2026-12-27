@@ -111,6 +111,28 @@ test("Battle: what never happens in its time is named; what cannot be read is re
   bad({ units: [{ id: "r", group: "rom", blocks: 10, files: 5 }], steps: [] }, /says where it stands/);
 });
 
+test("Battle: horse rides faster than foot walks, meets in open order, and more of the losers fall", () => {
+  const horse = scene({
+    units: [{ id: "n", group: "gallier", piece: "block.numidians", blocks: 10, files: 5, at: [0, 480], facing: 180 }, { id: "r", group: "rom", blocks: 6, files: 4, at: [0, -480] }],
+    steps: [
+      { at: "kampf", units: ["n"], do: "attack", on: ["r"], pace: "charge" },
+      { at: "kampf", units: ["r"], do: "attack", on: ["n"], pace: "charge" },
+      { at: "kampf +9", units: ["n"], do: "lose", blocks: 4, until: "kampf +14" },
+      { at: "kampf +9.5", units: ["r"], do: "lose", blocks: 3, until: "kampf +14" },
+      { at: "kampf +15", units: ["n"], do: "flee", ways: [[[0, 500], [0, 4000]]] },
+      { at: "kampf +16", units: ["r"], do: "march", to: [[0, 1500]] },
+    ],
+  });
+  for (const g of horse.groups) if (g.id !== "boote") g.element = "counter.horse";
+  const s = load(horse);
+  assert.deepEqual(battleProblems(s), []);
+  assert.ok(battleFilms(s)[0]!.clash![0] < 9, "960 m in under 9 seconds");
+  const down = (g: string) => fighters(s, 18).filter((q) => q.of.startsWith(g) && q.fallen === 1).length;
+  assert.deepEqual([down("gallier"), down("rom")], [4, 3]);
+  assert.ok(battleBlocks(s, plain, 6).every((b) => b.mark === "slash"));
+  assert.throws(() => load(scene({ units: [{ ...base.units[0]!, piece: "block.camels" }, base.units[1]!] })), /no kind of unit/);
+});
+
 test("Pace: a beat with a pace of its own keeps its length whatever the voice does, and its sentences their seconds", () => {
   const s = resolve(scene(), script, null, { kampf: 9, danach: 7 });
   assert.deepEqual([s.beats[0]!.end, s.beats[1]!.end], [40, 47]);
