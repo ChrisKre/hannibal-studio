@@ -17,7 +17,7 @@ How work is split so that several threads and routines can run at once without g
 | Export | The narration (the studio's German text-to-speech, beat lengths from its audio); frames from Chrome, ffmpeg, identical renders, `.srt`, sound, music and mix, the finished film; transparent layers for DaVinci as an option; description with sources and credits | Anything shown in a frame | The owner |
 | Harness | `npm run` commands, `src/check/`, hooks, `.github/`, routines, templates | Content of any kind | Every lane: the checks they run |
 
-**The whole way from a book to a film, and where the owner says yes, is on one page: [workflow](workflow.md).** The older step table is in [episode-pages-and-pipeline](design/episode-pages-and-pipeline.md#part-3-from-script-to-published-video). The studio delivers the finished film, with sound and music; DaVinci is optional (decided 15 Dec, [finished-film](design/finished-film.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
+**The whole way from a book to a film, and where the owner says yes, is on one page: [workflow](workflow.md).** The studio delivers the finished film, with sound and music; DaVinci is optional (decided 15 Dec, [decisions](decisions.md)). Work that needs the owner's PC (renders, `HANNIBAL_LIBRARY`) runs in a session there; two sessions at once each use their own `git worktree`.
 
 ## Roles
 

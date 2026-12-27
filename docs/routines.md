@@ -6,19 +6,9 @@ Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; i
 
 ## The chain
 
-How the routines make the series, in the order of the [workflow](workflow.md):
+Which routine runs when, whether it is on, what it hands on and what the owner does with it: [workflow](workflow.md#the-routines), on one drawing.
 
-| Step | Routine | When | Hands on |
-|---|---|---|---|
-| Books to facts | Read, then Verify | Nightly | Verified facts on events |
-| Facts to outline | Propose | Nightly | Each episode's events and gaps; which approved stories new facts touch |
-| Outline to series plan | Showrunner | Weekly | Blocks, arcs, introductions, cliffhangers |
-| Series plan to story | Dramaturg | Weekly, one sheet | A beat sheet: **the owner's yes 1** |
-| Story to script | Writer | On that yes | A German script, fact-checked and drama-checked |
-| Script to film | By hand, in threads | — | Yes 2 (Storyboard), 3 (Film), 4 (Release) |
-| All of it | Product owner | Weekly | A report |
-
-**State on 26 Dec 2026:** Showrunner and Dramaturg are switched on; their first runs were on 26 Dec. Read, Verify, Propose and Product owner have been paused since the night of 20 Dec, after the usage limit had stopped their runs. **They stay off** (owner, 26 Dec) until he says otherwise. Before they start, their stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10. The Writer is not switched on.
+**Before a paused routine starts again** (they stay off until the owner says otherwise, 26 Dec), its stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10.
 
 ## What reaches the owner
 
