@@ -300,7 +300,7 @@ function elementsPage() {
     <dt>Size</dt><dd>${esc(x.scale)}</dd><dt>Look</dt><dd>${esc(x.look)}</dd><dt>Used in</dt><dd>${esc(used(x))}</dd></dl>
     ${say(x)}</div></article>`).join("");
   const planned = (data.blocks || []).map((x) => `<article class="card" id="element-${esc(x.id)}">
-    <div class="canv">${x.pictures.slice(-1).map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.view)}" loading="lazy"><figcaption>${esc(c.view)}, test picture without the ink and depth finish</figcaption></figure>`).join("")}</div>
+    <div class="canv">${x.pictures.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.view)}" loading="lazy"><figcaption>${esc(c.view)}, test picture without the ink and depth finish</figcaption></figure>`).join("")}</div>
     <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">planned</span></header>
     <p><b>${esc(x.what)}</b></p>
     <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Moves</dt><dd>${esc(x.moves)}</dd><dt>Rests on</dt><dd>${x.facts.length ? x.facts.map((f) => `<code>${esc(f)}</code>`).join(", ") : esc(x.without_fact)}</dd></dl>

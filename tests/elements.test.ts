@@ -183,7 +183,8 @@ test("The block style's pieces: each names facts that exist or says why not, has
     if (b.built_as) assert.ok(ids.has(b.built_as), `${b.id}: built as unknown ${b.built_as}`);
     for (const r of b.replaces) assert.ok(ids.has(r), `${b.id}: replaces unknown ${r}`);
   }
-  for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, b.views.length, `${b.id}: a test picture is missing`);
+  for (const b of BLOCK_ELEMENTS) for (const v of b.views) assert.ok(existsSync(join(root, "docs", "style", "blocks", `${b.id.replace("block.", "")}-${v}.jpg`)), `${b.id}: the test picture ${v} is missing`);
+  for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, 1, `${b.id}: a planned piece shows one picture`);
 });
 
 test("The pages show an element as in use only if the studio draws it, planned pieces apart, the old look on its own page (#500)", () => {

@@ -465,9 +465,9 @@ export interface ElementView extends Element {
   /** The owner's release of its look (#184): released, lapsed (the canvas or version changed) or not released. */
   release: { state: ReleaseState; why: string };
 }
-/** Where a canvas picture is published beside the page, by the element's version, as JPEG (the page's size is limited),
+/** Where a canvas picture is published beside the page, by the element's version, as WebP (the pages together may hold 256 MiB),
  * and the render it is made from. The old look's pictures are at `legacyPath`: never publish over them. */
-export const canvasPath = (id: string, version: number, zoom: string) => `stills/canvas/${id}/v${version}/${zoom}.jpg`;
+export const canvasPath = (id: string, version: number, zoom: string) => `stills/canvas/${id}/v${version}/${zoom}.webp`;
 const canvasRender = (root: string, id: string, zoom: string) => join(root, "renders", "elements", id, `${zoom}.png`);
 
 /**
@@ -487,14 +487,14 @@ export function legacyOf(root: string): LegacyView | null {
   return { until, elements: elements.map((e) => ({ ...e, pictures: e.pictures.map((zoom) => ({ zoom, file: legacyPath(e.id, e.version, zoom) })) })) };
 }
 
-/** A planned piece of the block style (docs/style.md) with its test pictures beside the page. */
+/** A planned piece of the block style (docs/style.md) with its closest test picture beside the page. */
 export interface BlockElementView extends BlockElement {
   pictures: { view: string; file: string }[];
 }
 export const blockPicture = (id: string, view: string) => `stills/blocks/${id.replace("block.", "")}-${view}.jpg`;
 const blockSource = (root: string, id: string, view: string) => join(root, "docs", "style", "blocks", `${id.replace("block.", "")}-${view}.jpg`);
 export const blockElementsOf = (root: string): BlockElementView[] =>
-  PLANNED.map((e) => ({ ...e, pictures: e.views.filter((v) => existsSync(blockSource(root, e.id, v))).map((view) => ({ view, file: blockPicture(e.id, view) })) }));
+  PLANNED.map((e) => ({ ...e, pictures: e.views.slice(-1).filter((v) => existsSync(blockSource(root, e.id, v))).map((view) => ({ view, file: blockPicture(e.id, view) })) }));
 
 /** The catalogue with the scenes and storyboards that name each element, and the canvas pictures drawn so far. */
 export function elementsOf(root: string): ElementView[] {
@@ -620,7 +620,7 @@ export function writePages(root: string, args: string[]): number {
   for (const e of data.elements)
     for (const c of e.canvas) {
       mkdirSync(dirname(join(dir, c.file)), { recursive: true });
-      const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-i", canvasRender(root, e.id, c.zoom), "-q:v", "3", join(dir, c.file)], { encoding: "utf8" });
+      const r = spawnSync("ffmpeg", ["-v", "error", "-y", "-i", canvasRender(root, e.id, c.zoom), "-c:v", "libwebp", "-quality", "70", join(dir, c.file)], { encoding: "utf8" });
       if (r.status !== 0) throw new Error(`${e.id}: ffmpeg could not make the page's picture: ${r.stderr.trim()}`);
       canvases++;
     }
