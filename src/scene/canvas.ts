@@ -1,5 +1,5 @@
 /**
- * Element canvases (#183, design page docs/design/scene-elements.md): every element of the catalogue drawn alone by the
+ * Element canvases (#183, design page docs/features/storyboard-and-elements/README.md): every element of the catalogue drawn alone by the
  * film's own renderer, so the owner judges each look once and not in every storyboard. A canvas is an ordinary scene
  * made in a temporary folder: a quiet patch of ground on the Rhône stage, the element on each of its sides,
  * the ends of its size and its facings in rows below, and three cuts: far, middle and close.

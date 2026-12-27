@@ -109,6 +109,21 @@ Steps 6 to 8 may start while the script is a draft; every picture then carries D
 | Fact-verifier, fact-checker, drama check | Only the packet they are given | Edits anything |
 | Map designer, scene designer, Export | The ground, the pictures, the film | Decides what is true |
 
+## What starts each role
+
+Decided on 7 December: a role's work is read from the files, not from an extra status. No command lists it yet, so today each step starts in a thread or on a Saturday. The working instructions of the crafts are drafts in [roles](design/roles/); each becomes a skill after its step has been done by hand and corrected.
+
+| Role | Starts when | Hands over |
+|---|---|---|
+| Showrunner | It is Saturday; an episode comes near and has no series plan; you left comments on it | The plan to the dramaturg, gaps to Research |
+| Dramaturg | An episode has its plan and no beat sheet | The beat sheet, to you |
+| Researcher | A part names something missing, or a sentence is not fully supported | Verified facts to the screenwriter |
+| Screenwriter | You approved the beat sheet; or the script has open comments | The script to the scene designer, gaps to Research |
+| Scene designer | A script has no storyboard, or an older one; or the storyboard has open comments | The storyboard, to you; what the ground lacks (`needs`), to the map designer |
+| Map designer | A storyboard's `needs` | The ground to the scene designer |
+| Scene designer | You approved the storyboard | The scene and the draft film |
+| Export | The draft film is approved | The final film and its packaging |
+
 ## The files
 
 A map of `content/` by step, with who writes each folder: [content/README.md](../content/README.md). The exact formats: [content](content.md).

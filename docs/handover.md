@@ -1,6 +1,6 @@
 # Handover
 
-Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-consistency](design/quality-and-consistency.md)). The version of 6 Dec is in git history. What is built and what comes next: [plan.md](plan.md). How an episode is made: [workflow.md](workflow.md). Today's counts: `npm run status`.
+Rewritten 25 and 26 Dec 2026 at the owner's request (Workshop 5, [quality-and-consistency](https://github.com/ChrisKre/hannibal-studio/blob/5ec5c2d/docs/design/quality-and-consistency.md)). The version of 6 Dec is in git history. What is built and what comes next: [plan.md](plan.md). How an episode is made: [workflow.md](workflow.md). Today's counts: `npm run status`.
 
 ## Where things stand
 

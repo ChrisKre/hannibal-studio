@@ -1,10 +1,10 @@
 /**
- * Placement in words (#187, design page docs/design/scene-elements.md): the scene designer says where a thing is the
+ * Placement in words (#187, design page docs/features/storyboard-and-elements/README.md): the scene designer says where a thing is the
  * way a storyboard says it ("on the east bank at the crossing", "two km upstream, on the water, a line of six") and
  * the code turns it into stage metres. The designer never invents a coordinate; the owner corrects a place by its
  * words. Every point is checked against the ground: boats on water, counters on land.
  *
- * A placement (`place` on a cast entry, docs/content.md#cast-lists):
+ * A placement (`place` on a cast entry, docs/features/storyboard-and-elements/formats.md#cast-lists):
  *   at        an anchor: a named place of the scene or the stage ("crossing"), or "river:KM", KM up the stage's main
  *             river from the sea (`npm run map -- upriver`)
  *   side      "east-bank" | "west-bank" | "on-water": where, across the river from the anchor; "at-sea": out on

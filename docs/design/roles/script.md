@@ -5,7 +5,7 @@ description: DRAFT, not loaded yet. The screenwriter of the Hannibal studio — 
 
 # Screenwriter: from outline to German beats
 
-**Draft** ([production-roles](../production-roles.md), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/script/SKILL.md` after the Rhône half of episode 4 has been written by hand with it and the owner has corrected it.
+**Draft** ([what starts each role](../../workflow.md#what-starts-each-role), decided 7 Dec 2026; the text itself is corrected during the pilot). It becomes `.claude/skills/script/SKILL.md` after the Rhône half of episode 4 has been written by hand with it and the owner has corrected it.
 
 Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../evidence.md), [storytelling](../../storytelling.md). Formats: [content](../../features/series-story/formats.md#scripts-contentscriptsidjson), [episodes](../../features/series-story/formats.md#episodes-contentepisodesidjson).
 
