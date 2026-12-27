@@ -68,7 +68,9 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 ## Adventure scenes
 
-- **The map tells the story; adventure scenes are few,** and an adventure scene never explains the map. A normal map scene does that afterwards. [27 Dec][27d] [25 Dec][25c]
+- **The map tells the story; adventure scenes are few.** [27 Dec][27e] [25 Dec][25c]
+- An adventure scene never shows or explains the map. It ends with the chosen way, and a normal map scene explains the plan. [27 Dec][27e]
+- Episode 4 has one, the council at the Rhône. The elephants on the rafts and the empty posts at night are told on the map. [27 Dec][27e]
 - They are drawn, serious, dark and fierce, like a dark anime. [25 Dec][25c] [26 Dec][26h]
 - When a person weighs what to do, each way out appears as a scene behind the face. There is no menu of choices. [26 Dec][26i]
 - Hannibal wears the dark, closed helmet with the green crest. [26 Dec][26i]
@@ -117,6 +119,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[27e]: decisions/2026-12.md#27-december-2026-the-map-tells-the-story-adventure-scenes-are-the-exception
 [27d]: decisions/2026-12.md#27-december-2026-1846-one-folder-per-feature
 [27c]: decisions/2026-12.md#27-december-2026-1807-how-units-meet-look-and-count
 [27b]: decisions/2026-12.md#27-december-2026-evening-the-tempo-of-the-test-clip

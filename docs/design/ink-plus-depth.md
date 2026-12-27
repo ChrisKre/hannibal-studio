@@ -42,7 +42,7 @@ They keep their own look: drawn people with fine lines ([adventure-scenes](adven
 | Step | What you see afterwards | Needs first | The owner |
 |---|---|---|---|
 | **A People** | Hannibal and Scipio, father and son, each with a full set of pictures | – | **Yes to both Scipio faces** |
-| **B Moments** | Two to four places in episode 4 that become adventure scenes. Recommended: the council at the Rhône, earth on the elephant rafts, the empty posts at night in the Alps | – | **Picks them** |
+| **B Moments** | The few places in episode 4 that become adventure scenes; the main story stays on the map (owner, 27 Dec). Picked on 27 December: only the council at the Rhône | – | Picked |
 | **C Words and pictures** | Script and drawn pictures of each moment | B; missing facts first (Polybius 3.46, how far the elephants obey) | With the storyboard |
 | **D Adventure scenes in the studio** | They open in the editor and come out in the film, with light and small movements | Step 1 | Approves |
 | **E The handover to the map** | The picture goes from the face over to the block map at the same place, in the same light, and back | D and step 4 | With the storyboard |
