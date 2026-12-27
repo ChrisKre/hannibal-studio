@@ -1,10 +1,12 @@
 # How an adventure scene is made
 
-**Status: 26 December 2026. Decided: thoughts and choices are shown [without a game menu](#thoughts-and-choices-without-a-menu). The rest is a proposal. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of one worked example, the [second test minute](adventure-style.md). Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
+**Status: 26 December 2026. Decided: thoughts and choices are shown [without a game menu](#thoughts-and-choices-without-a-menu). The rest is a proposal. Nothing here is built in the studio.** The owner asked for this description after he set the look ([decisions](../decisions.md)). It grows out of one worked example, a test minute of 26 December. Discussion: [#446](https://github.com/ChrisKre/hannibal-studio/issues/446).
 
 ## In short
 
-**The map tells the story; an adventure scene is the exception** (owner, 27 Dec: "we won't need many of the scenes"). Where the map can show it, the map shows it. Only now and then the camera goes down into the scene, and for 10 to 30 seconds the film is a drawn, dark scene with people in it: a person has a problem, we see what they weigh or try, and it works or fails. Then the camera goes back up. There is no menu.
+**The map tells the story; an adventure scene is the exception** (owner, 27 Dec: "we won't need many of the scenes"). Where the map can show it, the map shows it. Only now and then the camera goes down into the scene, and for 10 to 30 seconds the film is a drawn, dark scene with people in it: a person has a problem, we see what they weigh or try, and it works or fails. Then the scene ends, and the map goes on. There is no menu.
+
+**An adventure scene never shows or explains the map** (owner, 27 Dec: "Adventure Scenes should never make Scenes about the map. All map explainers are done with the map"). Plans, routes and troops belong to the map scene that follows.
 
 An agent makes the scene in code from facts. **The owner says yes twice, both times inside a yes he already gives:** to the choice of moments with the Story, and to words and pictures with the Storyboard. He sees the result with the Film.
 
@@ -21,29 +23,29 @@ All three must be true. If one is missing, the passage stays on the map. An epis
 | Kind | Use it when | What the viewer sees | Example |
 |---|---|---|---|
 | **Puzzle** | A thing solves a problem | A failed attempt, then the one that works. The tablet with verbs is on hold (see below) | Elephants, earth, raft |
-| **Council** | A person weighs ways out | [Each way as a scene behind the face](#thoughts-and-choices-without-a-menu), then the chosen one on the map | Attack, stay, or send Hanno |
+| **Council** | A person weighs ways out | [Each way as a scene behind the face](#thoughts-and-choices-without-a-menu), then the chosen one full screen | Attack, stay, or send Hanno |
 | **Pack list** | What they have decides what comes next | The objects fill one by one, with a number only where a source gives one | Grain, weapons, boots before the Alps |
 | **Reaction** | One turn needs a face | Close-up for a few seconds, no tablet | Hannibal sees the smoke |
 
 ## Thoughts and choices without a menu
 
-**Decided by the owner on 26 December** (card, thread "Explore a Monkey Island style"). He was not convinced by the list of choices in the style of a video game. Of four ways shown side by side he picked two together: *behind him, then the map*.
+**Decided by the owner on 26 December** (card, thread "Explore a Monkey Island style"). He was not convinced by the list of choices in the style of a video game. Of four ways shown side by side he picked two together: *behind him, then the map*. Since 27 December the map is no part of the adventure scene: the scene ends with the chosen way, and an ordinary map scene follows.
 
-![The council at the Rhône: each way out behind the face, the chosen one full screen, then on the map](adventure-scenes/council.jpg)
+![The council at the Rhône: each way out behind the face, the chosen one full screen](adventure-scenes/council.jpg)
 
 1. **The face stays in the picture**, large, at one side. The person looks at the thought, so the viewer does too.
 2. **Each way out grows out of the dark behind the face** as a drawn scene, on the sentence that names it. When the voice says why it fails, the scene turns red and goes.
 3. **The chosen way keeps its colours.** The face leaves the picture and the scene fills it.
-4. **The camera goes over to the map**, and the plan runs there with the blocks, the portrait square and the round piece of the named person.
+4. **There the adventure scene ends.** How the plan runs is told by the next scene, a normal map scene with its own card in the storyboard.
 
 **Rules**
 - The narrator asks and answers. The person never speaks or thinks in words of ours.
 - A way out is shown only if a source names it. At the Rhône Polybius does: neither force the crossing nor stay ([fact](../../content/facts/hanno-sent-on-the-third-night.json), 3.42). A way we add ourselves is a guess and is marked in the picture.
-- A path that leaves the picture is drawn leaving it. Hanno crossed 200 stadia upstream, so his line goes out at the top and comes back in.
+- No map, route, arrow or block appears in the scene, also not as a thought behind the face.
 
 **The iron tablet** is no longer used for choices. Whether it stays for puzzles such as the elephants, or goes there too, is open; the worked example below still shows it.
 
-**Try-out:** 27.5 seconds with voice, sound and music, in the project files (`adventure-style/thoughts/rhone-moment.mp4`, throw-away code beside it). The map in it is a still of the renderer trial with the boats painted out, not a drawing of the real place.
+**Try-out:** 27.5 seconds with voice, sound and music, in the project files (`adventure-style/thoughts/rhone-moment.mp4`, throw-away code beside it). Its last part still runs on a map; that part is out of date and does not go into the film.
 
 ## The seven steps
 
@@ -77,17 +79,17 @@ If a fact changes, steps 2 to 6 run again for the lines that rest on it. Nothing
 **Look**
 - Pictures, faces and light are serious, dark and fierce, like a dark anime (owner, 25 Dec).
 - The same dark 3D ground, low sun and ink edges as the map. The side's colour is the same as on its blocks.
-- On the map, troops are blocks. On the ground, people and animals are figures. The change happens only while the camera travels, never within one shot.
+- On the map, troops are blocks. On the ground, people and animals are figures. The two never share a shot.
 - The tablet, where it is still used, is our own design: black iron, six verbs. No name, font, picture or music from an existing game.
 
 ## The way in and out
 
-1. The map holds on the place, so the viewer knows the place.
-2. The camera goes down into the portrait square of the main character, or onto the round piece of a named person. The picture changes there.
-3. The moment plays.
-4. It ends on the thing that changed (smoke, a raft, an open path). The map comes back at the same place, and the change can be seen there.
+1. The map scene before it ends on the place, so the viewer knows where we are.
+2. The camera goes down into the portrait square of the main character, or onto the round piece of a named person. The picture changes there, and the adventure scene begins.
+3. The moment plays and ends on the thing that changed (smoke, a raft, an open path) or on the chosen way.
+4. The next map scene opens at the same place. Everything that has to be explained is explained there.
 
-In the test minute the way in is one move of two seconds. The way out is a short fade; showing the change on the map is not tried.
+In the test minute the way in is one move of two seconds, and the way out a short fade.
 
 ## Worked example: the elephants
 
@@ -182,6 +184,14 @@ In this order, and only after the owner's yes. No story is filed yet.
 2. **Shared parts** in the element catalogue: tablet, choice list, objects, close-up, the way in and out. The owner releases each look once.
 3. **A place in the files.** *Proposal:* a beat in the beat sheet gets `moment` with its kind; the storyboard card gets the tablet lines, each with its fact; the scene stores each click relative to a sentence, so it moves with the voice.
 4. **Two checks** in `npm run check`: a tablet line without a fact is an error, and so is a tablet line that repeats the voice.
+
+## Rights
+
+*Not legal advice; researched on 25 December 2026.* The idea came from the owner's wish for scenes like in *The Secret of Monkey Island*.
+
+- A style is free, its works are not: scenes, figures, music, logo and names of the game belong to Lucasfilm, that is Disney, which [stopped a fan-made game in 2013](https://www.cheatcc.com/articles/monkey-island-fan-game-announced-then-immediately-canceled/).
+- The channel does not rest on parody or pastiche: the [European exception](https://www.gtlaw.com/en/insights/2026/9/german-federal-court-of-justice-applies-cjeus-pastiche-doctrine-and-confirms-lawful-music-sampling) is narrow and decided case by case. [An interface can be protected too](https://www.fieldfisher.com/en/insights/graphical-user-interfaces-can-be-protected-by-copyright-rules-european-court).
+- The game's name stays out of titles, thumbnails, tags and the channel's description. Not checked: which marks are registered in the EU.
 
 ## Measured and not measured
 
