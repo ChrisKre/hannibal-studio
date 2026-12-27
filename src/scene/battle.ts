@@ -12,6 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Block, H, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
 import type { Footing } from "./block-ground.ts";
+import { inRow, level } from "./block-rows.ts";
 import { type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
 
 // ---- The file --------------------------------------------------------------------------------------------------------
@@ -420,11 +421,13 @@ function workOut(s: Scene, b: Battle): Film {
           if (m.died < Infinity) return;
           up.push(m);
           // Nobody stands like a stone: he drifts a little about his place; the Gauls keep less in step.
-          const wild = u.piece === "block.gauls" ? 1 : 0.3;
+          // While a unit waits it keeps its rows; the drift grows once it is in a fight.
+          const calm = u.on || u.met < Infinity ? 1 : 0.35;
+          const wild = (u.piece === "block.gauls" ? 1 : 0.3) * calm;
           const pace = tempoOf(u);
           let [tx, ty] = slot(u, i, f);
           // Horse at its foe never stands: it wheels in and out of the line.
-          const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [0.1, 1];
+          const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [0.1 * calm, 1];
           tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * H(m.id, 1)) + (H(m.id, 2) - 0.5) * 0.34 * wild);
           ty += L * (mill * Math.sin(t * 0.47 * beat + 6 * H(m.id, 6)) + (H(m.id, 3) - 0.5) * 0.34 * wild);
           let most = Math.max(pace.walk, u.on || u.path.length ? u.pace : 0) * 1.18;
@@ -565,7 +568,8 @@ export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
     const p = PIECES[q.unit.piece]!;
     const horse = rides(q.unit.piece);
     const reach = q.lunge * tempo.strike.reach * L;
-    const [x, y] = [q.x + Math.cos(q.h) * reach, q.y - Math.sin(q.h) * reach];
+    const x = q.x + Math.cos(q.h) * reach;
+    const y = inRow(on, x, q.y - Math.sin(q.h) * reach, L);
     // It steps as far as it goes, one step a block's length; who stands, stands, and only shifts his weight.
     const step = (q.walked / q.unit.L + H(q.id, 4)) * Math.PI;
     const go = Math.min(1, q.speed / 0.35);
@@ -573,17 +577,16 @@ export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
     const down = q.fallen * q.fallen;
     const size = K * q.shown * (1 + 0.12 * down);
     const tall = p.block[2]! * (q.unit.piece === "block.gauls" ? 0.85 + 0.4 * H(q.id, 21) : 1) * K * q.shown * (1 - 0.8 * down);
-    const e = Math.max(12, L / 2);
-    const [a, c] = [on.height(x - e, y) - on.height(x + e, y), on.height(x, y + e) - on.height(x, y - e)];
-    const l = Math.hypot(a, 2 * e, c);
+    const { up, foot: deep } = level(on, x, y, L);
+    const foot = deep * (1 - down);
     return {
       of: q.of, x, y, h: q.h,
-      z: on.height(x, y) + tall / 2 + Math.abs(Math.sin(step)) * 2.6 * K * go * (1 - q.fallen),
+      z: on.height(x, y) + (tall - foot) / 2 + Math.abs(Math.sin(step)) * 2.6 * K * go * (1 - q.fallen),
       pitch: 0.05 * Math.sin(step) * go + 0.03 * Math.sin(t * 0.9 + 6 * H(q.id, 5)) * (1 - go) + 0.2 * q.lunge * (1 - q.fallen) - (horse ? 0 : 0.5) * Math.sin(Math.PI * Math.min(1, down * 1.05)),
       // Horse goes over on its side, to the left or the right.
       ...(horse && q.fallen > 0 ? { roll: (H(q.id, 7) < 0.5 ? -0.8 : 0.8) * Math.sin(Math.PI * Math.min(1, down * 1.05)) } : {}),
-      up: [a / l, (2 * e) / l, c / l],
-      L: p.block[0]! * size, W: p.block[1]! * size, H: tall,
+      up,
+      L: p.block[0]! * size, W: p.block[1]! * size, H: tall + foot,
       side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down,
     };
   });

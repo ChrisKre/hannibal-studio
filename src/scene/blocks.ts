@@ -7,6 +7,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, battlePlaces } from "./battle.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
+import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, type Pose, staying } from "./counts.ts";
 import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View } from "./model.ts";
 
@@ -446,9 +447,12 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const b = blocks[blocks.length - 1]!;
         // Its height follows once every block has found its place.
         const stand = () => {
+          if (!on.map) b.y = inRow(on, b.x, b.y, size[0]!);
           const own = on.height(b.x, b.y);
           b.z = (on.map ? own + ((mid - own) * 2 * (1 - column)) / 3 : own) + tall / 2 + hop;
-          if (!on.map) b.up = slope(b.x, b.y, Math.max(12, size[0]!));
+          if (on.map) return;
+          const { up, foot } = level(on, b.x, b.y, size[0]!);
+          [b.up, b.H, b.z] = [up, tall + foot, b.z - foot / 2];
         };
         men.push({ b, forming: Math.max(4 * column * (1 - column), Math.min(1, 2 * crack)), stand });
       }
