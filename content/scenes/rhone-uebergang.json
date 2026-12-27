@@ -471,7 +471,7 @@
       "facts": [
         "gauls-caught-from-behind"
       ],
-      "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (600 m north of the place gallic-camp, so that Hanno's men pass beside it). Shown from the moment it is struck to the next day.",
+      "note": "The Gauls' camp, one sign: that there was one is the fact's; where it stood is invented (800 m west of the place gallic-camp, so that it stays in the picture during the fight and clear of the ground the units cross). Shown from the moment it is struck to the next day.",
       "keys": []
     },
     {
@@ -1766,8 +1766,8 @@
       "at": {
         "place": "gallic-camp",
         "shift": [
-          0,
-          600
+          -800,
+          -100
         ]
       },
       "fade": 0.5,
@@ -1784,8 +1784,8 @@
       "at": {
         "place": "gallic-camp",
         "shift": [
-          0,
-          600
+          -800,
+          -100
         ]
       },
       "fade": 3
@@ -2160,7 +2160,13 @@
   "flashes": [
     {
       "at": "von-hinten +1",
-      "on": "gallic-camp",
+      "on": {
+        "place": "gallic-camp",
+        "shift": [
+          -800,
+          -100
+        ]
+      },
       "facts": [
         "gauls-caught-from-behind"
       ]
