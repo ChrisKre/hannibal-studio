@@ -624,14 +624,14 @@
             {
               "place": "mouth",
               "shift": [
-                700,
+                1000,
                 4600
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                700,
+                1000,
                 4600
               ]
             }
@@ -644,14 +644,14 @@
             {
               "place": "mouth",
               "shift": [
-                700,
+                1000,
                 4600
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                700,
+                1000,
                 4600
               ]
             }
@@ -2439,45 +2439,6 @@
       ]
     },
     {
-      "text": "~140",
-      "kind": "label",
-      "from": "gefecht +6",
-      "to": "zweifel.end",
-      "on": [
-        -5800,
-        -57900
-      ],
-      "facts": [
-        "first-skirmish-at-the-rhone"
-      ]
-    },
-    {
-      "text": "200+",
-      "kind": "label",
-      "from": "gefecht +6",
-      "to": "zweifel.end",
-      "on": [
-        -6300,
-        -54600
-      ],
-      "facts": [
-        "first-skirmish-at-the-rhone"
-      ]
-    },
-    {
-      "text": "Goldsworthy: übertrieben?",
-      "kind": "caption",
-      "from": "zweifel +1",
-      "to": "zweifel.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "goldsworthy-skirmish-claims"
-      ]
-    },
-    {
       "text": "kämpfen",
       "kind": "label",
       "from": "kaempfen-oder-gehen +2",
@@ -2529,9 +2490,9 @@
       "why": "Scipio's fleet off the river mouth, about 60 km south of the crossing, and his 300 horsemen setting off north (rom-sucht): outside the 20 m crossing stage, so on the wide Rhône stage."
     },
     {
-      "from": "gefecht",
+      "from": "scipio-kommt",
       "to": "die-wahl",
-      "why": "The skirmish of the horsemen south of the camp, Scipio coming up the river, and the choice between fighting and going: on the wide stage, which reaches from the sea to the Alps."
+      "why": "Scipio coming up the river, and the choice between fighting and going: on the wide stage, which reaches from the sea to the Alps."
     },
     {
       "from": "nicht-folgen",
@@ -2562,17 +2523,6 @@
       ],
       "facts": [
         "gauls-caught-from-behind"
-      ]
-    },
-    {
-      "a": "reiter",
-      "b": "numidier",
-      "from": "gefecht +0.5",
-      "to": "gefecht +7",
-      "loser": "numidier",
-      "dies": [],
-      "facts": [
-        "first-skirmish-at-the-rhone"
       ]
     }
   ],
