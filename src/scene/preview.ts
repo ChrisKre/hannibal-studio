@@ -3,18 +3,13 @@
  *                                           the preview page on a free port: the stage with pan and zoom, the scene
  *                                            with a time slider and its beats, stills through headless Chrome
  */
-import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { type Fact, Project } from "../check/content.ts";
 import { serveSite } from "../map/stills.ts";
 import { soundRoute } from "../sound/serve.ts";
 import { lightQuery, LIGHTS, loadScene, sceneSite, sceneStills } from "./command.ts";
-
-function open(url: string): void {
-  const [cmd, args] = process.platform === "win32" ? ["cmd", ["/c", "start", "", url]] : process.platform === "darwin" ? ["open", [url]] : ["xdg-open", [url]];
-  spawn(cmd, args as string[], { stdio: "ignore", detached: true }).unref();
-}
+import { openPage } from "./open.ts";
 
 /** A fact for the lens: its claim, status and rivals, and each source with its words and the passage's text. */
 export function lensFact(p: Project, id: string): { id: string; claim: string; status: string; rivals: string[]; sources: { source: string; words: string; passage: string | null }[] } {
@@ -68,7 +63,7 @@ export async function preview(root: string, name: string, opts: { open: boolean;
   await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
   const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/?scene=${encodeURIComponent(name)}${lightQuery(opts.light)}`;
   console.log(`Preview of ${name} (${s.seconds} s) at ${url}\nStop with Ctrl+C.`);
-  if (opts.open) open(url);
+  if (opts.open) openPage(url);
   await new Promise(() => {});
   return 0;
 }

@@ -7,8 +7,9 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { test } from "node:test";
-import { blockElementsOf } from "../src/app/pages.ts";
+import { blockElementsOf, canvasPath, elementsOf, legacyOf } from "../src/app/pages.ts";
 import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
+import { NO_CANVAS, ZOOMS } from "../src/scene/canvas.ts";
 import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
 import { elementOf, ELEMENTS, SIDES } from "../src/scene/elements.ts";
 import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
@@ -179,7 +180,22 @@ test("The block style's pieces: each names facts that exist or says why not, has
     assert.ok(!ids.has(b.id) && b.id.startsWith("block."), `${b.id}: planned pieces keep their own names`);
     assert.ok(b.facts.length || b.without_fact, `${b.id}: facts or a reason`);
     for (const f of b.facts) assert.ok(existsSync(join(root, "content", "facts", `${f}.json`)), `${b.id}: no fact ${f}`);
+    if (b.built_as) assert.ok(ids.has(b.built_as), `${b.id}: built as unknown ${b.built_as}`);
     for (const r of b.replaces) assert.ok(ids.has(r), `${b.id}: replaces unknown ${r}`);
   }
-  for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, b.views.length, `${b.id}: a test picture is missing`);
+  for (const b of BLOCK_ELEMENTS) for (const v of b.views) assert.ok(existsSync(join(root, "docs", "style", "blocks", `${b.id.replace("block.", "")}-${v}.jpg`)), `${b.id}: the test picture ${v} is missing`);
+  for (const b of blockElementsOf(root)) assert.equal(b.pictures.length, 1, `${b.id}: a planned piece shows one picture`);
+});
+
+test("The pages show an element as in use only if the studio draws it, planned pieces apart, the old look on its own page (#500)", () => {
+  const root = join(import.meta.dirname, "..");
+  const elements = elementsOf(root);
+  assert.deepEqual(elements.filter((e) => !e.in_use).map((e) => e.id), Object.keys(NO_CANVAS).sort((a, b) => elements.findIndex((e) => e.id === a) - elements.findIndex((e) => e.id === b)));
+  const planned = blockElementsOf(root).map((b) => b.id);
+  assert.ok(planned.includes("block.ram") && !planned.includes("block.foot") && !planned.includes("block.commander"), "a built piece is no longer planned");
+  const old = legacyOf(root)!;
+  assert.ok(old.elements.length > 20);
+  // A new picture never lands on an old one: the old ones exist nowhere else.
+  const paths = new Set(old.elements.flatMap((e) => e.pictures.map((p) => p.file)));
+  for (const e of ELEMENTS) for (const z of ZOOMS) assert.ok(!paths.has(canvasPath(e.id, e.version, z.id)));
 });
