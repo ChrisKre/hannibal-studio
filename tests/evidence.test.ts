@@ -140,7 +140,7 @@ test("a script rests on facts, shows something, and says when a fact is disputed
 
 test("the owner's ruling between rival facts silences the script warning for the ruling side only (#83)", () => {
   const { root, put } = project();
-  put("docs/decisions.md", "# Decisions\n\n## 6 December 2026: Fictus's sheep, counted\n\n| Decision | Why |\n|---|---|\n| a rules | b is later |\n");
+  put("docs/decisions/2026-12.md", "# The log\n\n## 6 December 2026: Fictus's sheep, counted\n\n| Decision | Why |\n|---|---|\n| a rules | b is later |\n");
   const ruling = { over: ["b"], by: "owner", decision: "decisions.md#6-december-2026-fictuss-sheep-counted" };
   put("content/facts/a.json", fact({ disputed_by: ["b"], ruling }));
   put("content/facts/b.json", fact({ kind: "disagreement", disputed_by: ["a"] }));
@@ -166,7 +166,7 @@ test("a ruling is refused unless it is the owner's, names a decision that exists
   assert.match(e, /facts\/a: ruling is over "z", which is not in this fact's disputed_by/);
   assert.match(e, /facts\/a: ruling is over "b", which rules over this fact too/);
   assert.match(e, /facts\/a: ruling needs "by": "owner"/);
-  assert.match(e, /facts\/a: ruling names "decisions.md#7-december-2026-goats", but docs\/decisions.md has no such heading/);
+  assert.match(e, /facts\/a: ruling names "decisions.md#7-december-2026-goats", but neither docs\/decisions.md nor its log has such a heading/);
   put("content/facts/a.json", fact({ disputed_by: ["b"], ruling: "a wins" as never }));
   assert.match(errors(root).join("\n"), /facts\/a: "ruling" must be/);
 });

@@ -1,0 +1,14 @@
+{
+  "about": "Every speed of a fight in one place (the owner's tempo, 27 Dec 2026, docs/design/battle-and-units.md). Lengths count in blocks, so a number looks the same at every zoom; times are seconds. Change a number and every fight follows; no scene is touched.",
+  "unit_m": 3.3,
+  "walk": 0.8,
+  "charge": 1.25,
+  "flee": 1.5,
+  "weight": 1.5,
+  "turn": 80,
+  "strike": { "every": [2.8, 4.6], "out": 0.32, "back": 1.1, "reach": 0.3 },
+  "gap": 0.34,
+  "fall": { "seconds": 1.3, "step_up_after": 1.8 },
+  "land": { "after": 0.4, "every": 0.62 },
+  "gone": { "after": 26, "seconds": 2 }
+}

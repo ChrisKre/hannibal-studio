@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). The river's look and textures from the owner: [rivers-and-textures](design/rivers-and-textures.md) (open). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open).
+The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open).
 
 ## Commands
 
@@ -39,6 +39,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 
 - **Lakes and reservoirs.** GLO-30 flattens water surfaces (handbook 5.0, p. 8), so the floor under the Lac du Mont-Cenis, a 20th-century reservoir next to Col Clapier, is unknown. Every lake of the water body mask (value 2) is painted as level ground at its surface height, and no river is drawn across it. The mask cannot tell a reservoir from a natural lake: the lakes of Avigliana are painted as ground too.
 - **Rivers on the plain.** Where the land within 1 km varies by less than 60 m, the surface model cannot tell where water runs, and rivers there have moved since 218 BC. Only rivers with at least 250 km² above them are drawn there.
+- **The river is today's.** Close views show the real banks from the water body mask, wide views a smoothed line ([decisions](decisions.md), 8 Dec 2026). Both are today's Rhône, dammed and straightened; no fact in the library says how it looked in 218 BC. Ideas nobody has decided: water that moves, light on the water, sand and gravel banks.
 - **No names.** No river or place is named on the map. Polybius names no river here.
 - **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](content.md#scenes-contentscenesidjson)), not by the map.
 - **Modern things.** The surface model holds today's buildings and forests. At the scale of the whole stage they read as texture; close to Turin they may show.

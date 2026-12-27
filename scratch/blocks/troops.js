@@ -70,7 +70,7 @@ const block = (out, o, dx, dy, [L, W, h], r, extra) => {
   const [x, y] = [o.x + dx * c + dy * s, o.y - dx * s + dy * c];
   out.push({ x, y, z: ht(x, y) + h / 2, h: o.h ?? 0, L, W, H: h, sd: o.side, r, ...extra });
 };
-/** The blocks of one unit, as data/block-style.json says. */
+/** The blocks of one unit, as data/block-style.json says. Every block carries the mark; `whole` lays one over the unit (campaign map). */
 export const unit = (out, o) => {
   const p = style.pieces[o.id];
   for (let r = 0; r < p.ranks; r++) for (let f = 0; f < p.files; f++) {
@@ -84,7 +84,7 @@ export const unit = (out, o) => {
     if (p.loose) (dx += (H(k, 5) - 0.5) * 2 * p.loose), (dy += (H(k, 14) - 0.5) * 2 * p.loose);
     const size = [...p.block];
     if (o.id === "block.gauls") size[2] *= 0.85 + 0.4 * H(k, 21);
-    block(out, o, dx, dy, size, p.each ? rect(o.side, p.mark) : rect(o.side, p.mark, (p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files));
+    block(out, o, dx, dy, size, p.each || !o.whole ? rect(o.side, p.mark) : rect(o.side, p.mark, (p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files));
     if (p.mark === "tusk") for (const v of [-6, 6]) block(out, o, dx + p.block[0] / 2 + 6, dy + v, [13, 3.4, 3.4], rect(o.side, "x", 0.49, 0.49, 0.02, 0.02), { tusk: true });
   }
 };

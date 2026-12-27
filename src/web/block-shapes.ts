@@ -142,7 +142,9 @@ export function partShape(kind: "stake" | "pole" | "tent" | "box"): T.BufferGeom
 }
 
 // ---------- the marks, one picture for all sides
-const MARKS: readonly MarkSign[] = ["x", "slash", "dart", "stone", "tusk", "pack", "none"];
+const MARKS = ["x", "slash", "dart", "stone", "tusk", "pack", "none", "x small", "slash small"] as const;
+/** The marks that are drawn lighter where every block carries a whole one: the side's colour has to stay the strongest thing. */
+const SMALL: Partial<Record<MarkSign, (typeof MARKS)[number]>> = { x: "x small", slash: "slash small" };
 const SIDES = Object.keys(style.sides);
 const COLOURS = style.sides as Record<string, { top: string; side: string; mark: string }>;
 export const sideColour = (side: string) => COLOURS[side]!.side;
@@ -178,14 +180,17 @@ export function markSheet(): T.CanvasTexture {
       x.lineWidth = 78;
       x.beginPath();
       if (mk === "x") { x.moveTo(90, 90); x.lineTo(710, 710); x.moveTo(710, 90); x.lineTo(90, 710); }
+      if (mk === "x small") { x.lineWidth = 66; x.moveTo(190, 190); x.lineTo(610, 610); x.moveTo(610, 190); x.lineTo(190, 610); }
+      if (mk === "slash small") { x.lineWidth = 66; x.moveTo(190, 610); x.lineTo(610, 190); }
       if (mk === "slash") { x.moveTo(110, 690); x.lineTo(690, 110); }
       if (mk === "dart") { x.moveTo(140, 400); x.lineTo(650, 400); x.moveTo(480, 250); x.lineTo(660, 400); x.lineTo(480, 550); }
       if (mk === "tusk") { x.moveTo(330, 250); x.quadraticCurveTo(640, 230, 690, 350); x.moveTo(330, 550); x.quadraticCurveTo(640, 570, 690, 450); }
       if (mk === "pack") { x.moveTo(270, 60); x.lineTo(270, 740); x.moveTo(530, 60); x.lineTo(530, 740); }
       x.stroke();
       if (mk === "stone") { x.beginPath(); dot(400, 400, 170); x.fill(); }
-      x.lineWidth = 34;
-      x.strokeRect(17, 17, 766, 766);
+      const rim = mk.endsWith("small") ? 14 : 34;
+      x.lineWidth = rim;
+      x.strokeRect(rim / 2, rim / 2, 800 - rim, 800 - rim);
       x.restore();
     }),
   );
@@ -197,5 +202,5 @@ export function markSheet(): T.CanvasTexture {
 }
 /** Where a block's part of its mark lies on that picture: left, top, width, height. */
 export const markAt = (side: string, mark: MarkSign, [u, v, su, sv]: readonly number[]) => [
-  (MARKS.indexOf(mark) + u!) / MARKS.length, (SIDES.indexOf(side) + v!) / SIDES.length, su! / MARKS.length, sv! / SIDES.length,
+  (MARKS.indexOf((su === 1 && SMALL[mark]) || mark) + u!) / MARKS.length, (SIDES.indexOf(side) + v!) / SIDES.length, su! / MARKS.length, sv! / SIDES.length,
 ];

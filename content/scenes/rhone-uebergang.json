@@ -213,25 +213,40 @@
       "width_km": 11
     },
     {
-      "at": "von-hinten +0.5",
-      "seconds": 2,
-      "look": {
-        "place": "crossing",
-        "shift": [
-          1500,
-          600
-        ]
-      },
-      "width_km": 17
+      "at": "von-hinten",
+      "seconds": 0,
+      "look": [
+        -5300,
+        -13000
+      ],
+      "width_km": 7
     },
     {
-      "at": "von-hinten +5.5",
-      "seconds": 2.5,
+      "at": "von-hinten +11",
+      "seconds": 13,
       "look": [
-        -5859,
-        -12869
+        -5984,
+        -13250
       ],
-      "width_km": 8
+      "width_km": 4.4
+    },
+    {
+      "at": "von-hinten +31",
+      "seconds": 16,
+      "look": [
+        -5984,
+        -13282
+      ],
+      "width_km": 3.1
+    },
+    {
+      "at": "von-hinten +67",
+      "seconds": 9,
+      "look": [
+        -5880,
+        -13330
+      ],
+      "width_km": 4.8
     },
     {
       "at": "drueben",
@@ -259,7 +274,7 @@
     },
     {
       "at": "numidier",
-      "seconds": 2.5,
+      "seconds": 0,
       "look": [
         -3800,
         -13300
@@ -430,7 +445,7 @@
         "volcae-hold-the-far-bank",
         "gauls-caught-from-behind"
       ],
-      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as a line of three counters along the far bank. In von-hinten they are caught between two fronts: first the men off the boats (group vorn), then Hanno's line from behind; their counters crack, the middle one breaks against Hanno, the other two flee east (a picture of the rout; no fact gives losses).",
+      "note": "The Volcae (Livy) or 'a crowd of barbarians' (Polybius): one body, drawn as three units along the far bank. In von-hinten they are caught between two fronts and fight block by block (battles, am-ufer): the rear ranks turn round against Hanno, both sides are thrown back, then they flee (a picture of the rout; no fact gives losses).",
       "keys": []
     },
     {
@@ -443,7 +458,7 @@
       "facts": [
         "gauls-caught-from-behind"
       ],
-      "note": "The armed men who step off the first boats in front of the Gallic line (Livy 21.28; the script's 'Vorn steigen Bewaffnete aus den Booten'): one counter facing each Gallic counter. Where they land is the picture's.",
+      "note": "The armed men who step off the first boats in front of the Gallic line (Livy 21.28; the script's 'Vorn steigen Bewaffnete aus den Booten'): in the battle am-ufer they step ashore block by block and form three units. Where they land is the picture's.",
       "keys": []
     },
     {
@@ -473,7 +488,7 @@
         "smoke-signal",
         "gauls-caught-from-behind"
       ],
-      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten it strikes the camp, then presses on the Gauls' backs ('Hanno's battle line', Livy), beside the middle of their line (the place is the picture's; the fact says only 'from behind').",
+      "note": "Hanno's detachment, one counter. Its way north on the near bank and south on the far bank is drawn along the river; no fact gives the road. In von-hinten the camp burns and his battle line ('Hanno's battle line', Livy) presses on the Gauls' backs, there drawn as three units (battles, am-ufer; how many says nothing, and where is the picture's; the fact says only 'from behind').",
       "keys": []
     },
     {
@@ -625,8 +640,8 @@
           -12822
         ],
         [
-          -5800,
-          -12818
+          -5450,
+          -12200
         ]
       ],
       "facts": [
@@ -737,47 +752,89 @@
       "facing": 110
     },
     {
-      "id": "boote-1-pendeln",
+      "id": "boote-1-landen",
       "do": "cross",
       "group": "boote-1",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
-      "trips": 2,
+      "from": "von-hinten",
+      "to": "von-hinten +6.4",
       "via": [
         {
           "points": [
             [
-              -6101,
-              -12405
+              -6982,
+              -13380
             ],
             [
-              -6513,
-              -12893
+              -6711,
+              -13068
             ],
             [
-              -6948,
-              -13431
+              -6423,
+              -12766
             ]
           ]
         },
         {
           "points": [
             [
-              -6087,
-              -12366
+              -6809,
+              -13340
             ],
             [
-              -6564,
-              -12970
+              -6526,
+              -13037
             ],
             [
-              -7088,
-              -13586
+              -6242,
+              -12733
             ]
           ]
         }
       ],
-      "facing": 290
+      "facing": 129
+    },
+    {
+      "id": "boote-1-pendeln",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6809,
+              -13340
+            ],
+            [
+              -6526,
+              -13037
+            ],
+            [
+              -6242,
+              -12733
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6982,
+              -13380
+            ],
+            [
+              -6711,
+              -13068
+            ],
+            [
+              -6423,
+              -12766
+            ]
+          ]
+        }
+      ],
+      "facing": 309
     },
     {
       "id": "boote-1-zurueck",
@@ -854,47 +911,89 @@
       "facing": 110
     },
     {
-      "id": "boote-2-pendeln",
+      "id": "boote-2-landen",
       "do": "cross",
       "group": "boote-2",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
-      "trips": 2,
+      "from": "von-hinten",
+      "to": "von-hinten +8.6",
       "via": [
         {
           "points": [
             [
-              -5626,
-              -11155
+              -6919,
+              -13294
             ],
             [
-              -5720,
-              -11636
+              -6632,
+              -12993
             ],
             [
-              -5905,
-              -12128
+              -6372,
+              -12688
             ]
           ]
         },
         {
           "points": [
             [
-              -5726,
-              -10772
+              -6742,
+              -13257
             ],
             [
-              -5713,
-              -11618
+              -6446,
+              -12963
             ],
             [
-              -6009,
-              -12252
+              -6179,
+              -12663
             ]
           ]
         }
       ],
-      "facing": 290
+      "facing": 129
+    },
+    {
+      "id": "boote-2-pendeln",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6742,
+              -13257
+            ],
+            [
+              -6446,
+              -12963
+            ],
+            [
+              -6179,
+              -12663
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6919,
+              -13294
+            ],
+            [
+              -6632,
+              -12993
+            ],
+            [
+              -6372,
+              -12688
+            ]
+          ]
+        }
+      ],
+      "facing": 309
     },
     {
       "id": "boote-2-zurueck",
@@ -971,47 +1070,89 @@
       "facing": 110
     },
     {
-      "id": "boote-3-pendeln",
+      "id": "boote-3-landen",
       "do": "cross",
       "group": "boote-3",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
-      "trips": 2,
+      "from": "von-hinten",
+      "to": "von-hinten +7.4",
       "via": [
         {
           "points": [
             [
-              -7179,
-              -13735
+              -6855,
+              -13222
             ],
             [
-              -7457,
-              -14287
+              -6583,
+              -12917
             ],
             [
-              -7660,
-              -15113
+              -6316,
+              -12602
             ]
           ]
         },
         {
           "points": [
             [
-              -7181,
-              -13739
+              -6677,
+              -13185
             ],
             [
-              -7495,
-              -14349
+              -6382,
+              -12899
             ],
             [
-              -7645,
-              -14870
+              -6104,
+              -12594
             ]
           ]
         }
       ],
-      "facing": 290
+      "facing": 129
+    },
+    {
+      "id": "boote-3-pendeln",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6677,
+              -13185
+            ],
+            [
+              -6382,
+              -12899
+            ],
+            [
+              -6104,
+              -12594
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6855,
+              -13222
+            ],
+            [
+              -6583,
+              -12917
+            ],
+            [
+              -6316,
+              -12602
+            ]
+          ]
+        }
+      ],
+      "facing": 309
     },
     {
       "id": "boote-3-zurueck",
@@ -1091,8 +1232,8 @@
       "id": "boote-4-pendeln",
       "do": "cross",
       "group": "boote-4",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
       "trips": 2,
       "via": [
         {
@@ -1208,8 +1349,8 @@
       "id": "boote-5-pendeln",
       "do": "cross",
       "group": "boote-5",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
       "trips": 2,
       "via": [
         {
@@ -1322,47 +1463,89 @@
       "facing": 110
     },
     {
-      "id": "boote-6-pendeln",
+      "id": "boote-6-landen",
       "do": "cross",
       "group": "boote-6",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
-      "trips": 2,
+      "from": "von-hinten",
+      "to": "von-hinten +9.8",
       "via": [
         {
           "points": [
             [
-              -5673,
-              -11536
+              -6784,
+              -13150
             ],
             [
-              -5929,
-              -12160
+              -6515,
+              -12840
             ],
             [
-              -6337,
-              -12694
+              -6249,
+              -12519
             ]
           ]
         },
         {
           "points": [
             [
-              -5708,
-              -11606
+              -6607,
+              -13113
             ],
             [
-              -6046,
-              -12299
+              -6322,
+              -12816
             ],
             [
-              -6461,
-              -12829
+              -6032,
+              -12514
             ]
           ]
         }
       ],
-      "facing": 290
+      "facing": 129
+    },
+    {
+      "id": "boote-6-pendeln",
+      "do": "cross",
+      "group": "boote-6",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
+      "trips": 2,
+      "via": [
+        {
+          "points": [
+            [
+              -6607,
+              -13113
+            ],
+            [
+              -6322,
+              -12816
+            ],
+            [
+              -6032,
+              -12514
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6784,
+              -13150
+            ],
+            [
+              -6515,
+              -12840
+            ],
+            [
+              -6249,
+              -12519
+            ]
+          ]
+        }
+      ],
+      "facing": 309
     },
     {
       "id": "boote-6-zurueck",
@@ -1442,8 +1625,8 @@
       "id": "grosse-boote-pendeln",
       "do": "cross",
       "group": "grosse-boote",
-      "from": "drueben +0.3",
-      "to": "drueben +5",
+      "from": "drueben +2",
+      "to": "drueben +6.7",
       "trips": 2,
       "via": [
         {
@@ -1517,7 +1700,7 @@
       "facing": 110,
       "fade": 0.6,
       "vanish": {
-        "at": "von-hinten.end",
+        "at": "von-hinten +4",
         "seconds": 1.5
       }
     },
@@ -1548,105 +1731,31 @@
       "to": "ueberfahrt +7",
       "via": [
         {
-          "line": [
-            [
-              -6733,
-              -15420
-            ],
-            [
-              -4739,
-              -10218
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gallier-fliehen",
-      "do": "retreat",
-      "group": "gallier",
-      "from": "von-hinten +19.5",
-      "to": "von-hinten +24",
-      "via": [
-        {
-          "line": [
-            [
-              -6233,
-              -15420
-            ],
-            [
-              -4239,
-              -10218
-            ]
-          ]
-        }
-      ],
-      "facts": [
-        "gauls-caught-from-behind"
-      ]
-    },
-    {
-      "id": "vorn-landen",
-      "do": "hold",
-      "group": "vorn",
-      "from": "von-hinten +6.5",
-      "at": {
-        "points": [
-          [
-            -7288,
-            -15541
-          ],
-          [
-            -6290,
-            -12940
-          ],
-          [
-            -5294,
-            -10339
-          ]
-        ]
-      },
-      "fade": 0.8
-    },
-    {
-      "id": "vorn-ans-ufer",
-      "do": "march",
-      "group": "vorn",
-      "from": "von-hinten +7",
-      "to": "von-hinten +9.5",
-      "via": [
-        {
           "points": [
             [
-              -7078,
-              -15501
+              -5793,
+              -13050
             ],
             [
-              -6080,
-              -12900
+              -5982,
+              -13284
             ],
             [
-              -5084,
-              -10299
+              -6170,
+              -13517
             ]
           ]
         }
       ]
     },
     {
-      "id": "vorn-kampf",
-      "do": "attack",
-      "group": "vorn",
-      "from": "von-hinten +11",
-      "target": "gallier",
-      "to": "von-hinten +16",
-      "dies": [],
-      "facts": [
-        "gauls-caught-from-behind"
-      ],
+      "id": "gallier-fort",
+      "do": "hold",
+      "group": "gallier",
+      "from": "von-hinten +1",
       "vanish": {
-        "at": "drueben +2",
-        "seconds": 1.5
+        "at": "von-hinten +1",
+        "seconds": 0
       }
     },
     {
@@ -1876,34 +1985,13 @@
       ]
     },
     {
-      "id": "hanno-ins-lager",
-      "do": "march",
+      "id": "hanno-am-ufer",
+      "do": "hold",
       "group": "hanno",
-      "from": "von-hinten +0.2",
-      "to": "von-hinten +4.2",
-      "via": [
-        "gallic-camp"
-      ],
-      "facts": [
-        "gauls-caught-from-behind"
-      ]
-    },
-    {
-      "id": "hanno-angriff",
-      "do": "attack",
-      "group": "hanno",
-      "from": "von-hinten +4.2",
-      "target": "gallier",
-      "via": [
-        [
-          -5300,
-          -12780
-        ]
-      ],
-      "contact": "von-hinten +14.8",
-      "to": "von-hinten +19.8",
-      "dies": [
-        1
+      "from": "numidier",
+      "at": [
+        -5300,
+        -12780
       ],
       "facts": [
         "gauls-caught-from-behind"
@@ -2229,7 +2317,7 @@
       "text": "Polybius: Lager in Brand · Livius: Lager erobert",
       "kind": "caption",
       "from": "von-hinten +2",
-      "to": "von-hinten.end",
+      "to": "von-hinten +13",
       "screen": [
         0.5,
         0.88
@@ -2784,7 +2872,7 @@
     {
       "sound": "crowd-shout",
       "at": "von-hinten",
-      "until": "von-hinten +4",
+      "until": "von-hinten +6",
       "gain": -18
     },
     {
@@ -2795,7 +2883,7 @@
     {
       "sound": "fire-crackle",
       "at": "von-hinten +1",
-      "until": "von-hinten.end",
+      "until": "von-hinten +24",
       "gain": -22
     },
     {
@@ -2803,6 +2891,375 @@
       "at": "drueben +4",
       "until": "die-rede.end",
       "gain": -28
+    },
+    {
+      "sound": "march-column",
+      "at": "von-hinten +3",
+      "until": "von-hinten +24",
+      "gain": -22
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "von-hinten +69",
+      "until": "von-hinten +78",
+      "gain": -20
+    }
+  ],
+  "battles": [
+    {
+      "id": "am-ufer",
+      "from": "von-hinten",
+      "until": "numidier",
+      "at": [
+        -6370,
+        -12970
+      ],
+      "ahead": 129,
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "assume": "The sources say that Hanno's men fell on the Gauls from behind while others stepped off the boats, that they tried both ways, were thrown back and fled (Livy 21.28, Polybius 3.43). Everything finer is the picture's: three units on each side, where they stand, how long it lasts, who falls and which way they run. No number of blocks is a number of men, and no fact gives losses.",
+      "units": [
+        {
+          "id": "g1",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g2",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            0,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g3",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h1",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -800,
+            1330
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h2",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -620,
+            1610
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h3",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -420,
+            1780
+          ],
+          "facing": 127
+        },
+        {
+          "id": "v1",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v2",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v3",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        }
+      ],
+      "steps": [
+        {
+          "at": "von-hinten +2",
+          "units": [
+            "h1"
+          ],
+          "do": "march",
+          "to": [
+            [
+              -335,
+              1190
+            ]
+          ]
+        },
+        {
+          "at": "von-hinten +2",
+          "units": [
+            "h2"
+          ],
+          "do": "march",
+          "to": [
+            [
+              0,
+              1190
+            ]
+          ]
+        },
+        {
+          "at": "von-hinten +2",
+          "units": [
+            "h3"
+          ],
+          "do": "march",
+          "to": [
+            [
+              335,
+              1190
+            ]
+          ]
+        },
+        {
+          "at": "von-hinten +4",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "land",
+          "from": [
+            "boote-1",
+            "boote-2",
+            "boote-3",
+            "boote-6"
+          ],
+          "form": [
+            [
+              -300,
+              335
+            ],
+            [
+              0,
+              290
+            ],
+            [
+              300,
+              290
+            ]
+          ]
+        },
+        {
+          "at": "von-hinten +14",
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "do": "split",
+          "ranks": 2,
+          "as": [
+            "b1",
+            "b2",
+            "b3"
+          ]
+        },
+        {
+          "at": "von-hinten +19",
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "do": "attack",
+          "on": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "pace": "charge"
+        },
+        {
+          "at": "von-hinten +24.5",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "attack",
+          "on": [
+            "g1",
+            "g2",
+            "g3"
+          ]
+        },
+        {
+          "at": "von-hinten +30",
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "do": "lose",
+          "blocks": 19,
+          "until": "von-hinten +69"
+        },
+        {
+          "at": "von-hinten +30",
+          "units": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "do": "lose",
+          "blocks": 15,
+          "until": "von-hinten +69"
+        },
+        {
+          "at": "von-hinten +33",
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "do": "give",
+          "lengths": -1.6,
+          "until": "von-hinten +42"
+        },
+        {
+          "at": "von-hinten +33",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "lose",
+          "blocks": 8,
+          "until": "von-hinten +68"
+        },
+        {
+          "at": "von-hinten +40",
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "do": "lose",
+          "blocks": 5,
+          "until": "von-hinten +66"
+        },
+        {
+          "at": "von-hinten +42",
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "do": "give",
+          "lengths": 1.8,
+          "until": "von-hinten +51"
+        },
+        {
+          "at": "von-hinten +44",
+          "units": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "do": "give",
+          "lengths": -1.3,
+          "until": "von-hinten +53"
+        },
+        {
+          "at": "von-hinten +53",
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "do": "give",
+          "lengths": 1.2,
+          "until": "von-hinten +69"
+        },
+        {
+          "at": "von-hinten +53",
+          "units": [
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "do": "give",
+          "lengths": 1.6,
+          "until": "von-hinten +63"
+        },
+        {
+          "at": "von-hinten +69",
+          "units": [
+            "g1",
+            "g2",
+            "g3",
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "do": "flee",
+          "ways": [
+            [
+              [
+                650,
+                570
+              ],
+              [
+                950,
+                1500
+              ],
+              [
+                1200,
+                3200
+              ]
+            ],
+            [
+              [
+                -650,
+                570
+              ],
+              [
+                -850,
+                1400
+              ],
+              [
+                -500,
+                3200
+              ]
+            ]
+          ]
+        }
+      ]
     }
   ]
 }

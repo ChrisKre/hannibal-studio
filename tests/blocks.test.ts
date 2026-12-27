@@ -50,8 +50,9 @@ test("Block plan: a second gives the same list whatever was asked before it; eve
   assert.deepEqual(planAt(scene(...groups), plain, 3.3), first, "a scene loaded again");
   // data/block-style.json: foot and Gauls 5 × 5, a legion 6 × 6, heavy horse 4 × 3.
   assert.deepEqual(first.blocks.reduce<Record<string, number>>((n, b) => ({ ...n, [`${b.side} ${b.mark}`]: (n[`${b.side} ${b.mark}`] ?? 0) + 1 }), {}), { "carthage x": 25, "gauls x": 25, "rome x": 36, "carthage slash": 12 });
-  // The parts of a mark over a whole unit cover it once.
-  assert.equal(new Set(first.blocks.slice(0, 25).map((b) => b.part.join())).size, 25);
+  // Close up every block carries the whole mark; on the campaign map the parts of one mark cover the unit once (27 Dec 2026).
+  assert.ok(first.blocks.every((b) => b.part.join() === "0,0,1,1"));
+  assert.equal(new Set(planAt(s, { ...plain, map: true }, 3.3).blocks.slice(0, 25).map((b) => b.part.join())).size, 25);
 });
 
 test("Block plan: units keep their size on the screen close up, and are smaller on wide pictures, without a jump", () => {
@@ -298,7 +299,7 @@ function project(): string {
   for (const d of ["src", "node_modules", "data/portraits"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
   const map = join(dir, "data", "cache", "map", "test");
   for (const d of [map, ...["content/scenes", "content/scripts", "data/map"].map((q) => join(dir, q))]) mkdirSync(d, { recursive: true });
-  copyFileSync(join(ROOT, "data", "block-style.json"), join(dir, "data", "block-style.json"));
+  for (const f of ["block-style.json", "battle-tempo.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
   const { stage, relief, rivers } = inventedStage();
   writeFileSync(join(map, "stage.json"), JSON.stringify(stage));
   writeFileSync(join(map, "relief.bin"), relief);

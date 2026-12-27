@@ -10,7 +10,7 @@ The coordinator recommended, and the owner accepted as the direction for this pa
 
 ## What already exists, and what this page adds
 
-Most of the chain was decided on 7 December ([episode-pages-and-pipeline](episode-pages-and-pipeline.md), [decisions](../decisions.md)): the episode file and its status, the episode pages, the visual brief, the 13 steps from outline to release and the owner's six yeses. This page does not reopen any of that. It adds four things:
+Most of the chain was decided on 7 December ([decisions](../decisions.md)): the episode file and its status, the episode pages, the visual brief, the 13 steps from outline to release and the owner's six yeses. This page does not reopen any of that. It adds four things:
 
 1. **The roles as written instructions**: three drafts, one per craft, in [roles/](roles/).
 2. **Tone**: where it is set and how the screenwriter reads it.
@@ -60,7 +60,7 @@ The owner asked whether the map designer needs a style document per episode. **R
 | `standards` | Who is a portrait, who a round piece (26 Dec; before: which rank of standard) | Hannibal a portrait with his guard; Hanno a round piece |
 | `needs` | What the ground lacks, each one an issue for the Map lane | Rhône stage with river width; boats and rafts as signs; the far bank's Gauls' camp |
 | `effects` | Which effects from the catalogue the episode uses, and how often | Arrows once, at the crossing |
-| `open` | Looks still open in style.md that this episode touches, with their issue | Whether standards stay (#143); tags in film (#145) |
+| `open` | Looks still open in style.md that this episode touches, with their issue | Tags in film (#145) |
 
 So the map designer always has one place to look per episode, the scene designer fills it, and the owner sees it at the top of the storyboard tab.
 

@@ -6,7 +6,7 @@
 import type { SceneFile } from "../scene/model.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
-const STATING = ["groups", "texts", "arrows", "flashes", "smoke", "fights", "volleys"] as const;
+const STATING = ["groups", "texts", "arrows", "flashes", "smoke", "fights", "volleys", "battles"] as const;
 
 type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string };
 

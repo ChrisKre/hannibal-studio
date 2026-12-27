@@ -13,6 +13,7 @@
  *
  * Pure: no files. The catalogue comes in as a list (src/sound/catalogue.ts `readSounds`).
  */
+import { battleFilms } from "../scene/battle.ts";
 import { ELEMENTS, type ElementSound } from "../scene/elements.ts";
 import { groupAt, type Scene, timeOf } from "../scene/model.ts";
 import type { Sound } from "./catalogue.ts";
@@ -119,6 +120,11 @@ export function defaultCues(s: Scene): PlacedCue[] {
       out.push({ id: n === 1 ? base : `${base}#${n}`, ids: [], sound: r.sound, start: timeOf(f.from, s.beats), end: timeOf(f.to, s.beats), ...(r.gain !== undefined ? { gain: r.gain } : {}), from: "element", cause: `fight ${f.a}–${f.b}` });
     }
   }
+  // A battle clashes from the moment its lines meet until the last foe breaks.
+  battleFilms(s).forEach((film, i) => {
+    for (const r of film.clash ? rules("fight") : [])
+      out.push({ id: `auto:${r.sound}:${s.file.battles[i]!.id}`, ids: [], sound: r.sound, start: round(film.clash![0]), end: round(film.clash![1]), ...(r.gain !== undefined ? { gain: r.gain } : {}), from: "element", cause: `battle ${s.file.battles[i]!.id}` });
+  });
   return out;
 }
 
