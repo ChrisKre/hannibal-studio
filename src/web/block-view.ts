@@ -160,7 +160,7 @@ export class BlockView {
     credit(ctx, u);
   }
 
-  /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/design/campaign-map-blocks.md). */
+  /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/features/campaign-map/README.md). */
   private spot(ctx: Ctx, r: Realms, s: { on: string[]; strength: number }, u: number, own: (readonly [number, number, number])[]): void {
     const { width: w, height: h } = ctx.canvas;
     const c = document.createElement("canvas");

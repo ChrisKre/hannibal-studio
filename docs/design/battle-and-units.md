@@ -2,7 +2,7 @@
 
 **Status: decided, being built.** A2 to A4 were decided as recommended here on 27 December 2026, 18:07; at 18:13 also that every block carries its unit's sign in battles. Decided by the owner on 27 December 2026 ([decisions](../decisions.md)): fights are slow and heavy at the tempo of the test clip; only deciding fights get their full length; weapons and shields appear only when the camera is close; the Rhône film's basic fights come first, shield walls and large battles are designed now and built for Cannae. Tracking issue [#503](https://github.com/ChrisKre/hannibal-studio/issues/503).
 
-How units look: [style guide](../style.md#the-pieces). What a unit is and how it is edited: [square-formations](square-formations.md). Positions in terrain: [sieges-and-cities](sieges-and-cities.md).
+How units look: [style guide](../style.md#the-pieces). What a unit is and how it is edited: [square-formations](square-formations.md). Positions in terrain: [sieges](../features/sieges/README.md).
 
 ## A1 Tempo ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501))
 

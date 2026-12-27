@@ -1,6 +1,6 @@
 # Design topic: troops in the terrain (workshop C)
 
-**Status: open, waits for the owner.** Workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503), 27 December 2026. Decided before it: units stand on the walls of Saguntum ([sieges and cities](sieges-and-cities.md)); tempo and fights as in [battles and units](battle-and-units.md). Everything here is a proposal. The pictures come from a throw-away copy of the studio, but with its real renderer and its real fights.
+**Status: open, waits for the owner.** Workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503), 27 December 2026. Decided before it: units stand on the walls of Saguntum ([sieges](../features/sieges/README.md)); tempo and fights as in [battles and units](battle-and-units.md). Everything here is a proposal. The pictures come from a throw-away copy of the studio, but with its real renderer and its real fights.
 
 ## The idea: a position is raised ground
 

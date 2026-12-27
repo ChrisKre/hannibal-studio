@@ -21,7 +21,7 @@ const still={
  t3:()=>map({x:640,y:210,width:900},9,{city:.045,...Rec,towns:1,roads:1,geo:0,...scars(1)}),
  t5:()=>map({x:560,y:330,width:820},9,{city:.045,...Rec,...LIFE,ships:0,snow:15,clouds:.8}),
  t4:()=>map({x:-20,y:210,width:1000},9,{city:.04,...Rec,towns:1,roads:1,geo:0,hero:{x:M.at(sRh).x-20,y:M.at(sRh).y,w:.03},pieces:[{x:150,y:425,w:.024,letter:1}],paint:[dash(way([[g('mediolanum')[0],g('mediolanum')[1]],[310,470],[200,455],[110,400],[62,345]]),0,420,{c:'#f1d79a',w:2.6})]}),
- // Saguntum on its own, under siege, burning (docs/design/sieges-and-cities.md): c1, c2, c3
+ // Saguntum on its own, under siege, burning (docs/features/sieges/README.md): c1, c2, c3
  c1:()=>sagunt(),c2:()=>sagunt({units:1}),c3:()=>sagunt({units:1,burn:{saguntum:1}}),
 };
 // where battles were, 218 to 216: broken blocks stay on the map
