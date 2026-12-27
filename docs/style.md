@@ -111,7 +111,6 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 
 | Question | Recommendation |
 |---|---|
-| Do standards stay? | Drop them: the portrait square and the round piece do their work. An officer is a round piece with his name |
 | How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |

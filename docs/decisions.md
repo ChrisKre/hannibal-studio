@@ -2,6 +2,19 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 27 December 2026, evening: the tempo of the test clip
+
+Owner, 27 Dec, 16:55, after the tempo test clip of workshop A: "1 to 6 as recommended" ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501), [#503](https://github.com/ChrisKre/hannibal-studio/issues/503)). How it works: [battle-and-units](design/battle-and-units.md).
+
+| Decision | Why |
+|---|---|
+| **The tempo of the test clip is the tempo of the films.** Speed is counted in block lengths, so it looks as heavy at every zoom, and all speeds stand in one small file | He sees early how the film feels, and can change the tempo of every fight in one place |
+| **Only fights that decide something get their full length (30 to 90 seconds); a skirmish gets 15 to 20.** A beat may last longer than its words | Four full fights cost an episode about five minutes with little speech |
+| **A fight may be worked out block by block from its first second**, in fixed steps. The same scene still gives the same film. An exception, for fights only, to "a frame follows from the scene file and its second alone" | Only so can a line close its gaps and give way to a neighbour |
+| **No standards beside the block style** ([#143](https://github.com/ChrisKre/hannibal-studio/issues/143)): a main character is a portrait, any other person a round piece | The two pieces do their work |
+| **Three older questions are closed as answered by the block style:** what the editor is for ([#1](https://github.com/ChrisKre/hannibal-studio/issues/1), settled 25 Dec), close-ups composed by hand ([#167](https://github.com/ChrisKre/hannibal-studio/issues/167)), his own textures on counters and roofs ([#175](https://github.com/ChrisKre/hannibal-studio/issues/175)) | |
+| **CI refuses a pull request that names no issue**, except the scheduled routines' ([#499](https://github.com/ChrisKre/hannibal-studio/issues/499)) | So that the list of issues stays true by itself |
+
 ## 27 December 2026: slow battles, blocks that count on the campaign map, lanes as labels
 
 Owner, 27 Dec, his task for battles, the campaign map and troops in the terrain ([#503](https://github.com/ChrisKre/hannibal-studio/issues/503), which lists every point of it). His words, translated from his notes.

@@ -1,6 +1,6 @@
 # Design topic: battles and units (workshop A)
 
-**Status: open, not decided.** Decided by the owner on 27 December 2026 ([decisions](../decisions.md)): fights are slow and heavy, about 30 to 90 seconds each; weapons and shields appear only when the camera is close; the Rhône film's basic fights come first, shield walls and large battles are designed now and built for Cannae. Everything below is a proposal until he says yes. Tracking issue [#503](https://github.com/ChrisKre/hannibal-studio/issues/503).
+**Status: A1 decided, A2 to A4 open.** Decided by the owner on 27 December 2026 ([decisions](../decisions.md)): fights are slow and heavy at the tempo of the test clip; only deciding fights get their full length; weapons and shields appear only when the camera is close; the Rhône film's basic fights come first, shield walls and large battles are designed now and built for Cannae. Tracking issue [#503](https://github.com/ChrisKre/hannibal-studio/issues/503).
 
 How units look: [style guide](../style.md#the-pieces). What a unit is and how it is edited: [square-formations](square-formations.md). Positions in terrain: [sieges-and-cities](sieges-and-cities.md).
 
@@ -14,7 +14,7 @@ The test clip is one fight at the tempo proposed for the film: 84 seconds, the a
 - **Fights were over before they were seen.** In the scene `rhone-uebergang` the two fights last 5 seconds each, and the units reach each other, crack and run within the 20 seconds of the narration.
 - **Blocks hop all the time**, about once a second, also in a unit that stands. It makes them look light.
 
-### The proposed rule
+### The rule (decided)
 
 **Speed is counted in block lengths, not in metres.** The eye judges weight by how long a thing takes to pass its own length. One rule then holds at every zoom.
 

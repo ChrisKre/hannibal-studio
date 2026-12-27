@@ -63,7 +63,7 @@ Node 22.18 or later runs the TypeScript directly. `npm ci` installs the packages
 
 - Thinnest path to a finished film, then widen it. No feature without a video that needs it now.
 - One language: TypeScript. A second one needs a measurement ([decisions](docs/decisions.md)).
-- A frame follows from the scene file and its second alone. The same input gives the same map and the same film on the same setup.
+- A frame follows from the scene file and its second alone; only a fight may be worked out from its first second, in fixed steps ([decisions](docs/decisions.md), 27 Dec). The same input gives the same map and the same film on the same setup.
 - Every beat names something visible that happens. A camera move alone does not count.
 - Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
 - Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off; frames leave the browser as Blobs.
