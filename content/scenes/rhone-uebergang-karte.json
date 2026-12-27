@@ -345,12 +345,12 @@
           "seconds": 0,
           "line": [
             [
-              -300000,
-              -38000
+              -316000,
+              -26000
             ],
             [
-              -300000,
-              -38000
+              -316000,
+              -26000
             ]
           ]
         },
@@ -1180,11 +1180,11 @@
       "id": "zu-den-pyrenaeen",
       "do": "march",
       "group": "heer",
-      "from": "der-aufbruch +4.8",
+      "from": "der-aufbruch +3.8",
       "to": "der-aufbruch +18.4",
       "start": [
-        -300000,
-        -38000
+        -316000,
+        -26000
       ],
       "via": [
         [

@@ -569,6 +569,11 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   }
   makeRoom(men);
   for (const q of men) q.stand();
+  const counted = on.map ? men.map((q) => q.b) : [];
+  // An army stands on pale trodden ground, or it is lost on land of its own colour; it covers no more than the army's edge.
+  const pale = style.campaign.trodden;
+  const b = style.campaign.count.share * 1280 * mpu;
+  blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   blocks.push(...battleBlocks(scene, on, t));
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
@@ -578,5 +583,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named))] };
+  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y])] };
 }

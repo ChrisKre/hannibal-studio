@@ -18,13 +18,18 @@ const army = (men: Men[], more: Partial<Group> = {}) =>
     script,
     null,
   );
-const at = (s: ReturnType<typeof army>, t: number) => planAt(s, on, t).blocks;
+const drawn = (s: ReturnType<typeof army>, t: number) => planAt(s, on, t).blocks;
+/** The army's own blocks, without the pale ground under them. */
+const at = (s: ReturnType<typeof army>, t: number) => drawn(s, t).filter((b) => b.side !== "trodden");
 const foot = (b: Block[]) => b.filter((q) => q.mark !== "slash" && q.mark !== "tusk");
 const horse = (b: Block[]) => b.filter((q) => q.mark === "slash");
 const MARCH: Men[] = [{ at: "a", foot: 90000, horse: 12000, assume: "test" }, { at: "a +5", seconds: 3, foot: 50000, horse: 9000, assume: "test", leave: [{ foot: 10000, horse: 1000, to: "hanno", stay: true, why: "test" }] }];
 
 test("Counting: one block for 1,000 men, to the nearest thousand, every one the same size: 0.5 % of the picture", () => {
   assert.deepEqual([0, 200, 1499, 1500, 38000].map(blocksFor), [0, 1, 1, 2, 38]);
+  const start = drawn(army(MARCH), 0.5);
+  const pale = start.filter((b) => b.side === "trodden");
+  assert.ok(pale.length > 0 && pale.every((p) => start.some((b) => b.side !== "trodden" && b.x === p.x && b.y === p.y && b.L < p.L && b.H > p.H)), "pale ground lies under blocks, wider and flatter than they are");
   const b = at(army(MARCH), 1);
   assert.equal(foot(b).length, 90);
   assert.equal(horse(b).length, 12);

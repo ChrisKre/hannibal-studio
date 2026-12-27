@@ -62,6 +62,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | A block stands on the real height, tilts with the slope, sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
 | Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %; every block of an army 0.5 %, one for 1,000 men | Decided 26 and 27 Dec |
+| An army on the campaign map stands on pale trodden ground, clear of trees, so that it shows on land of its own colour | Built 27 Dec, waits for the owner |
 | A fallen block tips over and lies dark and flat until the scene ends | Decided 27 Dec (#510) |
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec |
 | A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |

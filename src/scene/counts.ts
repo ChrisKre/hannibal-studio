@@ -176,7 +176,8 @@ export function army(s: Scene, n: Mark, t: number, wide: number, on: Footing, si
   const level = (x: number, y: number, column: number, from = mid) => {
     // A block is kilometres wide here: it lies on the highest ground under it, or a ridge would swallow it.
     const own = Math.max(...[[0, 0], [0.5, 0.5], [0.5, -0.5], [-0.5, 0.5], [-0.5, -0.5]].map(([p, q]) => on.height(x + p! * b, y + q! * b)));
-    return own + ((from - own) * 2 * (1 - column)) / 3;
+    // Standing it may lie a little in the hills, so that the big sign stays whole; marching it may not.
+    return own + ((from > own ? 1 - column : clamp(1 - 6 * column)) * (from - own) * 2) / 3;
   };
   const put = (p: Pose, q: Slot, size: readonly number[], mark: Block["mark"], part: Block["part"] = [0, 0, 1, 1]): Block => {
     const [x, y] = [p.at[0] + (q.e * Math.cos(p.h) - q.r * Math.sin(p.h)) * b, p.at[1] - (q.e * Math.sin(p.h) + q.r * Math.cos(p.h)) * b];

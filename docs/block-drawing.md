@@ -31,7 +31,7 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | Decided | Built |
 |---|---|
 | Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
-| Rome and Carthage 3.4 % of the picture's width, every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`) | Yes. Eight cities have a model, always the simplified one |
+| Rome and Carthage 3.4 % of the picture's width, every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`), on pale trodden ground, clear of trees, so that a green army shows on green land (`campaign.trodden`) | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
 | The army stretches into a column | Yes, on the way it marches: three files, half the horse before the foot and half behind |
 | A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** A look back shows the way as a glowing line; in `der-aufbruch` the army alone does |
