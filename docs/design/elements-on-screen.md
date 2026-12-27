@@ -14,7 +14,7 @@ How the ground, mountains, trees and roads look belongs to Workshop 4 ([#407](ht
 
 ## Decided since: the block style
 
-On 26 December 2026 the owner set the [block style](../style.md#the-block-style) ([decisions](../decisions.md)), decided and not built. What it does to this page:
+On 26 December 2026 the owner set the [block style](../style.md#the-block-style) ([decisions](../decisions.md)); it is built for the Rhône scenes ([block-drawing](../block-drawing.md)). What it does to this page:
 
 - **Zoom (question 1): still open, with another shape.** Wide maps show one closed, small unit and near views the kinds of troops. How much a unit grows in between is not decided. The measurement below stays valid.
 - **Persons (question 2): answered.** A main character is a portrait square, any other person a round piece. The designs below are not used.

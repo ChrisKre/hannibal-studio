@@ -75,6 +75,58 @@ test("Block plan: the army marches as a column along its way and closes up after
   }
 });
 
+/** Block by block from picture to picture, 30 a second: the longest step in metres and the largest turn in degrees. */
+function motion(s: Scene, from: number, to: number, n = Infinity): { step: number; turn: number } {
+  const out = { step: 0, turn: 0 };
+  let before = planAt(s, plain, from).blocks.slice(0, n);
+  for (let t = from + 1 / 30; t < to; t += 1 / 30) {
+    const now = planAt(s, plain, t).blocks.slice(0, n);
+    if (now.length === before.length)
+      now.forEach((b, i) => {
+        const o = before[i]!;
+        out.step = Math.max(out.step, Math.hypot(b.x - o.x, b.y - o.y));
+        out.turn = Math.max(out.turn, (Math.abs(Math.atan2(Math.sin(b.h - o.h), Math.cos(b.h - o.h))) * 180) / Math.PI);
+      });
+    before = now;
+  }
+  return out;
+}
+
+test("Block plan: a unit put somewhere else at once is there whole; no rank trails across the map (#505)", () => {
+  const s = scene(group("a", "counter.foot", "carthage", [{ at: "eins", points: [[-9000, 0]], alpha: 1 }, { at: "eins +5.1", points: [[-3000, 0]] }]));
+  assert.ok(spread(planAt(s, plain, 5.05).blocks, "x") < 400);
+  for (const t of [5.15, 5.3, 5.6]) assert.ok(spread(planAt(s, plain, t).blocks, "x") < 400, `at ${t}`);
+  const back = scene(group("a", "counter.foot", "carthage", [{ at: "eins", points: [[-9000, 0]], alpha: 1 }, { at: "eins +5", alpha: 0 }, { at: "eins +5.3", points: [[-3000, 0]], alpha: 1 }]));
+  for (const t of [5.35, 5.6, 5.9]) assert.ok(spread(planAt(back, plain, t).blocks, "x") < 400, `gone and back, at ${t}`);
+});
+
+test("Block plan: a unit that turns back wheels, it never spins (#506)", () => {
+  const s = scene(group("a", "counter.foot", "carthage", [{ at: "eins", points: [[-6000, 0]], alpha: 1 }, { at: "eins", seconds: 6, points: [[-5200, 0]] }, { at: "eins +6", seconds: 6, points: [[-6000, 0]] }]));
+  assert.ok(motion(s, 0, 12).turn < 5, String(motion(s, 0, 12).turn));
+});
+
+test("Block plan: a column forms without one block passing through another (#508)", () => {
+  const s = scene(group("h", "counter.column", "carthage", [{ at: "eins", points: [[-9000, 0]], alpha: 1 }, { at: "eins +1", seconds: 14, points: [[-7600, 0]] }]));
+  let least = Infinity;
+  for (let t = 1; t < s.seconds; t += 0.1) {
+    const L = planAt(s, plain, t).blocks;
+    L.forEach((b, i) => L.slice(i + 1).forEach((c) => (least = Math.min(least, Math.hypot(b.x - c.x, b.y - c.y) / b.L))));
+  }
+  assert.ok(least > 0.75, `two middles ${least.toFixed(2)} of a block apart`);
+});
+
+test("Block plan: a unit whose foe dies, or who meets a second one, turns and leans over; it never jumps (#507)", () => {
+  const f = file([group("a", "counter.foot", "carthage", stand(-6000, 0)), group("b", "counter.foot", "gauls", [{ at: "eins", points: [[-5740, 60], [-6100, -320]], alpha: 1 }], { count: 2 }), group("c", "counter.foot", "carthage", stand(-5480, 0))]);
+  f.fights = [
+    { a: "a", b: "b", from: "eins +2", to: "eins +12", loser: "b", assume: "invented" },
+    { a: "c", b: "b", from: "eins +5", to: "eins +14", loser: "b", dies: [0], assume: "invented" },
+  ];
+  const s = resolve(f, script, null);
+  // The first unit alone, so that its foes' fading does not matter.
+  const m = motion(s, 1, 15, 25);
+  assert.ok(m.step < 45 && m.turn < 6, JSON.stringify(m));
+});
+
 test("Block plan: elephants swim in the river and not on a raft; a swimming horse is led by a canoe; trees keep clear of the way", () => {
   const swims = planAt(scene(group("e", "elephant", "carthage", stand(1000, 0))), plain, 1);
   const rides = planAt(scene(group("e", "elephant", "carthage", stand(1000, 0)), group("f", "raft", "carthage", stand(1000, 0))), plain, 1);

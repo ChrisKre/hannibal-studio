@@ -52,7 +52,10 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
 | A unit is one thing made of solid blocks that carry the counter's mark across their tops. One unit is one body the sources name | Decided |
-| No count of blocks is a number of men, and a fallen block is not a loss. Where no source tells losses, blocks are pushed and do not fall | Decided |
+| **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), the details are open and it is not built). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
+| Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
+| Blocks carry weapons and shields only when the camera is close; a formation such as a shield wall needs a source for that army | Decided 27 Dec, not built |
+| A city's normal size shows its historical importance and changes only with a fact. The story hides, shows, names, highlights or enlarges it for a moment | Decided 27 Dec |
 | One empire, one colour, on every element | Decided 8 Dec, unchanged |
 | Hannibal is a portrait with a guard of eight gold-rimmed blocks, four on wide maps. **No fact describes his guard: mark it as a guess** | Decided |
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
@@ -68,7 +71,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 
 ### The pieces
 
-Size, spacing, mark and movement tell the kinds of troops apart. The planned pieces are listed in `src/scene/block-elements.ts` and shown on the Episode pages under Visual elements, each with test pictures and room for comments.
+Size, spacing, mark and movement tell the kinds of troops apart. The pieces are listed in `src/scene/block-elements.ts`; those not built yet are shown on the Episode pages at the end of Visual elements, each with test pictures and room for comments.
 
 | Piece | Blocks | Block size | Mark | Moves |
 |---|---|---|---|---|
@@ -85,7 +88,7 @@ Size, spacing, mark and movement tell the kinds of troops apart. The planned pie
 | One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
 | Main character | 1 portrait square, about three blocks wide | | The face from the character sheet, before the side's colour, in a gold frame; on the campaign map closer and lighter, so that it reads at 20 pixels (`data/portraits/`) | With his guard |
 
-Sizes count only against each other: proposals, kept in `data/block-style.json`. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
+How many blocks each has is for close views; on the campaign map the number of blocks will follow the number of men. Sizes count only against each other: proposals, kept in `data/block-style.json`. Archers stay out until a video needs them and a source is found ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and light troops use the same shapes in red.
 
 ![Foot, heavy horse, Numidian horse, elephants, baggage; light troops, slingers, a legion, Gauls, Hannibal with his guard](style/troops.jpg)
 

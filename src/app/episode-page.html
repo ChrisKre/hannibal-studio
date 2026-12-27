@@ -132,9 +132,11 @@ function pill(f) {
   const cls = f.status === "checked" || f.status === "verified" ? f.status : /verifier|missing/.test(f.status) ? "bad" : "";
   return `<span class="pill ${cls}">${esc(f.status)}</span>`;
 }
-function comments(id, on, word) {
+/** `span.after` and `span.until` (days) keep the comments of that time; `span.closed` leaves the box out. */
+function comments(id, on, word, span = {}) {
   const n = mine(id), m = made[id] || {};
-  const list = n.comments.filter((c) => c.on === on).map((c) => {
+  const day = (c) => String(c.at).slice(0, 10);
+  const list = n.comments.filter((c) => c.on === on && !(span.after && day(c) <= span.after) && !(span.until && day(c) > span.until)).map((c) => {
     const i = m.comments && m.comments[c.id];
     const r = id === "series" ? showrunnerReply(c.id) : null;
     const issue = i && i.issue ? ` · ${r ? "in" : "became"} <a href="${esc(data.repo)}/issues/${Number(i.issue)}">#${Number(i.issue)}</a>` : id === "series" && on !== "series" ? " · goes to the showrunner with the next run" : " · not yet an issue";
@@ -142,7 +144,7 @@ function comments(id, on, word) {
   }).join("");
   const box = open === on ? `<textarea data-c="${esc(on)}" placeholder="Your comment: what should change, or what is wrong"></textarea><button class="small" data-save="${esc(on)}" data-page="${esc(id)}">Save comment</button> <button class="small" data-cancel>Cancel</button>`
     : `<button class="small" data-open="${esc(on)}">${esc(word || "Comment")}</button>`;
-  return list + box;
+  return span.closed ? list : list + box;
 }
 function tick(id, on, label) {
   const t = mine(id).ticks[on];
@@ -170,7 +172,7 @@ function overview() {
   return `<h1>The series</h1><p class="lead">Every episode in order, rebuilt from the files in git on ${esc(stamp(data.built))}. Open one for its outline or script, its facts and its open questions. Comment below to rename, merge or reorder episodes: the comment becomes an issue the next morning.</p>
     <table class="stack"><thead><tr><th>#</th><th>Title</th><th>Span</th><th>Status</th><th>Length</th><th>Facts to approve</th><th>Open questions</th><th>Setups not paid off yet</th></tr></thead><tbody>${rows}</tbody></table>
     ${data.series ? `<h3>Series plan</h3><p><a href="#series">The showrunner's plan for the whole war</a>: ${data.series.arcs.length} arcs, ${data.series.introductions.length} introductions, ${Object.keys(data.series.episodes).length} episodes planned${data.series.openSetups.length ? `, ${data.series.openSetups.length} setups nothing pays off yet` : ""}. Comment on it there; the showrunner answers.</p>` : ""}
-    ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show, each on its own canvas</a>: ${data.elements.length} elements, ${data.elements.filter((x) => x.status === "approved").length} approved.</p>` : ""}
+    ${data.elements ? `<h3>Visual elements</h3><p><a href="#elements">Every thing a scene can show today</a>: ${data.elements.filter((x) => x.in_use).length} in use, ${data.elements.filter((x) => x.release && x.release.state === "released").length} released by you, ${(data.blocks || []).length} planned.${data.legacy ? ` <a href="#legacy">The old painted look</a> is kept apart.` : ""}</p>` : ""}
     ${data.sounds && data.sounds.length ? `<h3>Sounds</h3><p><a href="#sounds">Every sound and music track the films may use, to listen to</a>: ${data.sounds.length} in the catalogue, ${data.sounds.filter((x) => x.status === "wanted").length} still wanted, ${data.sounds.filter((x) => x.release.state === "released").length} released by you.</p>` : ""}
     <h3>About the whole series</h3>${comments("series", "series")}`;
 }
@@ -278,31 +280,49 @@ function soundsPage() {
     <div class="board">${cards}</div><h3>About the sound as a whole</h3>${comments("sounds", "sounds")}`;
 }
 
-/** The element book (#183): the catalogue as an overview, then a canvas per element with a tick and comments. */
+/** The element book (#183): what the studio draws today, then what is planned. The old look has its own page. */
 function elementsPage() {
   document.getElementById("where").textContent = "Visual elements";
   const used = (x) => [...x.used.scenes.map((s) => "scene " + s), ...x.used.briefs.map((b) => "storyboard " + b)].join(", ") || "not used yet";
-  const open = (x) => mine("elements").comments.filter((c) => c.on === "element:" + x.id).length;
-  const rows = data.elements.map((x) => `<tr class="go" data-go="elements/${esc(x.id)}"><td><a href="#elements/${esc(x.id)}">${esc(x.id)}</a></td><td>${esc(x.family)}</td><td>${esc(x.status)} v${Number(x.version)}${x.release ? `<br><span class="rel ${esc(x.release.state)}">${esc(x.release.state)}</span>` : ""}</td><td>${esc(used(x))}</td><td class="n">${open(x) || ""}</td><td>${x.canvas.length ? "yes" : esc(x.no_canvas || "not drawn yet")}</td></tr>`).join("");
-  const blocks = (data.blocks || []).map((x) => `<article class="card" id="element-${esc(x.id)}">
-    <div class="canv">${x.pictures.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.view)}" loading="lazy"><figcaption>${esc(c.view)}, test picture</figcaption></figure>`).join("")}</div>
-    <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">decided, not built</span>${tick("elements", "element:" + x.id, "Looks right")}</header>
-    <p><b>${esc(x.what)}</b></p>
-    <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Moves</dt><dd>${esc(x.moves)}</dd><dt>Rests on</dt><dd>${x.facts.length ? x.facts.map((f) => `<code>${esc(f)}</code>`).join(", ") : esc(x.without_fact)}</dd><dt>Replaces</dt><dd>${esc(x.replaces.join(", ") || "nothing: new")}</dd></dl>
-    ${comments("elements", "element:" + x.id)}</div></article>`).join("");
-  const cards = data.elements.map((x) => `<article class="card" id="element-${esc(x.id)}">
-    ${x.canvas.length ? `<div class="canv">${x.canvas.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.zoom)}" loading="lazy"><figcaption>${esc(c.zoom)}</figcaption></figure>`).join("")}</div>` : `<div class="noimg">No canvas: ${esc(x.no_canvas || "not drawn yet")}</div>`}
+  // Remarks on the old look stand with the old pictures; the ones here are about the current look.
+  const since = { after: data.legacy ? data.legacy.until : "" };
+  const say = (x) => comments("elements", "element:" + x.id, undefined, since);
+  const open = (x) => mine("elements").comments.filter((c) => c.on === "element:" + x.id && String(c.at).slice(0, 10) > since.after).length;
+  const inUse = data.elements.filter((x) => x.in_use), waiting = data.elements.filter((x) => !x.in_use);
+  const rows = inUse.map((x) => `<tr class="go" data-go="elements/${esc(x.id)}"><td><a href="#elements/${esc(x.id)}">${esc(x.id)}</a></td><td>${esc(x.family)}</td><td>${esc(x.status)} v${Number(x.version)}${x.release ? `<br><span class="rel ${esc(x.release.state)}">${esc(x.release.state)}</span>` : ""}</td><td>${esc(used(x))}</td><td class="n">${open(x) || ""}</td></tr>`).join("");
+  const cards = inUse.map((x) => `<article class="card" id="element-${esc(x.id)}">
+    ${x.canvas.length ? `<div class="canv">${x.canvas.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.zoom)}" loading="lazy"><figcaption>${esc(c.zoom)}</figcaption></figure>`).join("")}</div>` : `<div class="noimg">No picture yet</div>`}
     <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">${esc(x.status)} v${Number(x.version)}</span>${x.release ? `<span class="rel ${esc(x.release.state)}">${esc(x.release.state)}</span>` : ""}${tick("elements", "element:" + x.id, "Looks right")}</header>
     ${x.release ? `<p class="meta">${esc(x.release.why)}.${x.release.state !== "released" && x.canvas.length ? ` To release this look as the pictures show it, run <code>npm run release -- ${esc(x.id)}</code> in your own terminal.` : ""}</p>` : ""}
-    ${(x.replaced_by || []).length ? `<p class="meta">Replaced in the block style by ${x.replaced_by.map((b) => `<a href="#elements/${esc(b)}">${esc(b)}</a>`).join(", ")}.</p>` : ""}
     <p><b>${esc(x.what)}</b></p>
     <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Count</dt><dd>${esc(x.count_means)}</dd><dt>Sides</dt><dd>${esc(x.sides === "any" ? "any" : x.sides.join(", "))}</dd>
     <dt>Does</dt><dd>${esc(x.verbs.join(", "))}</dd>${x.params.length ? `<dt>Params</dt><dd>${x.params.map((p) => `${esc(p.name)}${p.range ? ` ${p.range[0]}–${p.range[1]}` : p.values ? ` (${p.values.map(esc).join(", ")})` : ""}: ${esc(p.what)}`).join("<br>")}</dd>` : ""}
     <dt>Size</dt><dd>${esc(x.scale)}</dd><dt>Look</dt><dd>${esc(x.look)}</dd><dt>Used in</dt><dd>${esc(used(x))}</dd></dl>
-    ${comments("elements", "element:" + x.id)}</div></article>`).join("");
-  return `<a class="back" href="#">← Series overview</a><h1>Visual elements</h1>${blocks ? `<h2>The block style</h2><p class="lead">The film's look since 26 December 2026: solid blocks for troops, a round piece for one person, a portrait for a main character. These are test pictures from the prototype in the decided colours. The studio cannot draw them in a scene yet. The siege pieces are the last ones. Comment on what should change; new pieces join here once you like their design.</p><div class="board">${blocks}</div><h2>What the studio draws today</h2>` : ""}<p class="lead">Every thing a scene or a storyboard can show, from the catalogue in the code (<code>npm run elements</code>). Each canvas is drawn by the film's own renderer on open ground beside the Rhône: far, middle and close, every side the element can have, and the ends of its size and its facings in rows below. Tick what looks right; comment on what should change. A tick here is your note: a look is approved only by its release (<code>npm run release -- ELEMENT</code> in your own terminal), which lapses as soon as its pictures change. A film may only use released elements.</p>
-    <table class="stack"><thead><tr><th>Element</th><th>Family</th><th>Status</th><th>Used in</th><th>Comments</th><th>Canvas</th></tr></thead><tbody>${rows}</tbody></table>
-    <div class="board">${cards}</div><h3>About the elements as a whole</h3>${comments("elements", "elements")}`;
+    ${say(x)}</div></article>`).join("");
+  const planned = (data.blocks || []).map((x) => `<article class="card" id="element-${esc(x.id)}">
+    <div class="canv">${x.pictures.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)}, ${esc(c.view)}" loading="lazy"><figcaption>${esc(c.view)}, test picture without the ink and depth finish</figcaption></figure>`).join("")}</div>
+    <div class="in"><header style="display:flex;flex-wrap:wrap;gap:6px;align-items:baseline"><h2>${esc(x.id)}</h2><span class="badge">planned</span></header>
+    <p><b>${esc(x.what)}</b></p>
+    <dl><dt>Stands for</dt><dd>${esc(x.stands_for)}</dd><dt>Moves</dt><dd>${esc(x.moves)}</dd><dt>Rests on</dt><dd>${x.facts.length ? x.facts.map((f) => `<code>${esc(f)}</code>`).join(", ") : esc(x.without_fact)}</dd></dl>
+    ${say(x)}</div></article>`).join("");
+  return `<a class="back" href="#">← Series overview</a><h1>Visual elements</h1><p class="lead"><b>In use means: the studio draws it today and a scene may name it.</b> These are the ${inUse.length} elements in use, drawn by the film's own renderer on open ground beside the Rhône: far, middle and close, on every side the element can have. Tick what looks right; comment on what should change. A tick is your note: a look is approved only by its release (<code>npm run release -- ELEMENT</code> in your own terminal), which lapses as soon as its pictures change. A film may only use released elements.</p>
+    ${data.legacy ? `<p class="meta">The elements of the old painted look are on <a href="#legacy">a page of their own</a>.</p>` : ""}
+    <table class="stack"><thead><tr><th>Element</th><th>Family</th><th>Status</th><th>Used in</th><th>Comments</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="board">${cards}</div>
+    <h2 id="planned">Planned, not in use</h2><p class="lead">You decided on these; the studio cannot draw them yet, so no scene can name them.${waiting.length ? ` The studio also knows ${waiting.length} words and effects it does not draw at the moment: ${waiting.map((x) => `<b>${esc(x.id)}</b> (${esc(x.no_canvas)})`).join("; ")}.` : ""}</p>
+    <div class="board">${planned}</div><h3>About the elements as a whole</h3>${comments("elements", "elements")}`;
+}
+
+/** The painted look's elements (#500): a record for the owner. Nothing here is a model for new work. */
+function legacyPage() {
+  document.getElementById("where").textContent = "Old elements";
+  const L = data.legacy;
+  const cards = L.elements.map((x) => `<article class="card" id="element-${esc(x.id)}">
+    <div class="canv">${x.pictures.map((c) => `<figure><img src="${esc(c.file)}" alt="${esc(x.id)} in the old look, ${esc(c.zoom)}" loading="lazy"><figcaption>${esc(c.zoom)}</figcaption></figure>`).join("")}</div>
+    <div class="in"><header><h2>${esc(x.id)}</h2> <span class="badge">out since ${esc(new Date(L.until + "T12:00:00Z").toLocaleDateString([], { dateStyle: "medium" }))}</span></header><p>${esc(x.what)}</p>
+    ${comments("elements", "element:" + x.id, "", { until: L.until, closed: true })}</div></article>`).join("");
+  return `<a class="back" href="#elements">← Visual elements</a><h1>Old elements</h1><p class="w"><b>Out of use, kept only to look back at.</b> This is the painted look, replaced by the block style on 26 December 2026. No scene can use any of it, and nobody takes it as a model: the look is on <a href="#elements">Visual elements</a>.</p>
+    <p class="lead">${L.elements.length} elements as they last looked, with your remarks from that time.</p><div class="board">${cards}</div>`;
 }
 
 function episode(e) {
@@ -611,7 +631,7 @@ function orphans(e, b) {
 function render() {
   const e = cur && ep(cur);
   const y = window.scrollY;
-  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "sounds" && data.sounds ? soundsPage() : cur === "series" && data.series ? seriesPage() : overview();
+  document.getElementById("view").innerHTML = e ? episode(e) : cur === "elements" && data.elements ? elementsPage() : cur === "legacy" && data.legacy ? legacyPage() : cur === "sounds" && data.sounds ? soundsPage() : cur === "series" && data.series ? seriesPage() : overview();
   if (!db) st("Saving is not available here: comments and ticks are lost when you leave. Open the page on claude.ai, signed in.");
   window.scrollTo(0, y);
   if (focus) { const el = document.getElementById(cur === "series" ? focus : (cur === "sounds" ? "sound-" : "element-") + focus); focus = null; if (el) el.scrollIntoView(); }

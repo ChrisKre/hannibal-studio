@@ -2,7 +2,7 @@
 
 **Status: open.** Nothing here is decided. Tracked by the discussion issue [#167](https://github.com/ChrisKre/hannibal-studio/issues/167). The owner raised it on 7 December 2026, when he accepted the Rhône and crossing stages ([#32](https://github.com/ChrisKre/hannibal-studio/issues/32)).
 
-**Since 26 December 2026** the film's ground is 3D ([block style](../style.md#the-block-style), decided, not built), and the trial drew rafts and swimming horses on the measured ground at a close distance ([block-renderer-trial](block-renderer-trial.md)). Whether hand-made sets are still needed should be asked again with the real renderer.
+**Since 26 December 2026** the film's ground is 3D ([block style](../style.md#the-block-style), built for the Rhône scenes), and the trial drew rafts and swimming horses on the measured ground at a close distance ([block-renderer-trial](block-renderer-trial.md)). Whether hand-made sets are still needed should be asked again with the real renderer.
 
 ## The idea
 

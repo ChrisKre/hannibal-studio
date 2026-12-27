@@ -12,7 +12,7 @@ Pictures and clips: the private canvas "Sieges and cities in blocks", <https://c
 |---|---|
 | Hill | The real hill of Saguntum from free height data, 4 m a cell, heights × 1.8; modern roads and terraces on the plain are smoothed away |
 | Wall | A solid wall about 18 m high and 9 m thick that follows the ground, with a visible face, battlements and towers. This answers the owner's point of 7 December that walls lacked depth |
-| Units on the walls | Blocks in one file on the walk of the wall, nine on the corner tower, four on each tower of the citadel. A block is never a number of men |
+| Units on the walls | Blocks in one file on the walk of the wall, nine on the corner tower, four on each tower of the citadel. A block has no fixed value here: this is a battle scene |
 | Breach | Three towers and the wall between them are separate pieces that tip outwards and leave rubble; units go through the gap |
 | Pieces for sieges | Ram under a shed, siege tower, stone thrower, bolt thrower, wooden screen, burning javelin |
 | Fire | Flames, smoke and a glow on burning houses |

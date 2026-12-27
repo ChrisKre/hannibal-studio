@@ -5,6 +5,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { marchProblems, type Intent } from "../src/scene/intents.ts";
+import { opener } from "../src/scene/open.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../src/scene/keys.ts";
 import { beatTimes, ease, eased, type Group, momentOf, type Pair, resolve, type SceneFile, type Script, timeOf } from "../src/scene/model.ts";
 
@@ -118,6 +119,20 @@ test("A crossing is afloat, goes back and forth for its trips, and props turn th
   assert.equal(s.file.groups.find((g) => g.id === "b")!.afloat, undefined, "a boat is wet anyway");
 });
 
+test("Boats that go back and forth turn over some seconds and the short way round (#506)", () => {
+  const boat = (id: string) => ({ id, element: "boat", side: "carthage", count: 1, basis: "invented", keys: [] }) as unknown as Group;
+  const f = scene({
+    groups: [boat("b"), { ...boat("k"), keys: [{ at: "a", points: [[0, 500]], alpha: 1, facing: 350 }, { at: "a +2", seconds: 2, facing: 10 }] }],
+    intents: [{ id: "faehrt", do: "cross", group: "b", from: "a +1", to: "a +9", via: [[0, 0], [0, 1000]], trips: 2, facing: 0 }],
+  });
+  const s = resolve(f, script, null);
+  const facing = (id: string, t: number) => momentOf(s, t).marks.find((x) => x.group === id)!.facing;
+  let most = 0;
+  for (let t = 1.2; t < 8.9; t += 1 / 30) most = Math.max(most, Math.abs(facing("b", t + 1 / 30) - facing("b", t)));
+  assert.ok(most < 5, `${most} degrees in one picture`);
+  assert.equal(Math.round(facing("k", 3)) % 360, 0, "from 350 to 10 over north");
+});
+
 test("An attack marches to the foe and makes the fight; its errors name the intent", () => {
   const intents: Intent[] = [
     { id: "wartet", do: "hold", group: "gallier", from: "a", at: [2000, 0] },
@@ -212,4 +227,13 @@ test("The operations layer changes intents like any other part of the file; the 
   near(xy(files.s, "x", 15), [0, 500]);
   assert.throws(() => applyOp(files, { scene: "s", op: "remove", target: "groups/x/keys/0" }, "agent", ctx), Refused);
   assert.throws(() => applyOp(files, { scene: "s", op: "set", target: "intents/los", field: "via", value: [] }, "agent", ctx), /would not hold: intent los: a march names the places/);
+});
+
+test("A page opens with its whole address, also on Windows (#156)", () => {
+  const url = "http://127.0.0.1:4000/?scene=a&light=day";
+  for (const p of ["win32", "darwin", "linux"]) {
+    const [cmd, args] = opener(p, url);
+    assert.notEqual(cmd, "cmd");
+    assert.equal(args.at(-1), url);
+  }
 });
