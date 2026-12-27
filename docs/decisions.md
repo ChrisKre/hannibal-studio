@@ -2,6 +2,17 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 27 December 2026: the map tells the story, adventure scenes are the exception
+
+Owner, 27 Dec, on the elephant clip and the faces of the two Scipios (thread "Explore a Monkey Island style"): "I think they are good for now. But I also believe we won't need many of the scenes. The main storytelling should happen on the map".
+
+| Decision | Why |
+|---|---|
+| **The main storytelling happens on the map; an episode needs few adventure scenes.** This replaces "two to four an episode", which was our proposal. No number is set | His words |
+| **The way the elephant scene is made is good for now** | His words. We read them as covering the faces of both Scipios too, because they were asked about in the same message |
+
+Not decided: which of the three scenes picked for episode 4 on 26 December stay.
+
 ## 26 December 2026: thoughts are shown behind the face, then on the map
 
 | Decision | Why |

@@ -4,7 +4,7 @@
 
 ## In short
 
-The map tells the battle. Two to four times an episode the camera goes down into the scene, and for 10 to 30 seconds the film is a drawn, dark scene with people in it: a person has a problem, we see what they weigh or try, and it works or fails. Then the camera goes back up. There is no menu.
+**The map tells the story; an adventure scene is the exception** (owner, 27 Dec: "we won't need many of the scenes"). Where the map can show it, the map shows it. Only now and then the camera goes down into the scene, and for 10 to 30 seconds the film is a drawn, dark scene with people in it: a person has a problem, we see what they weigh or try, and it works or fails. Then the camera goes back up. There is no menu.
 
 An agent makes the scene in code from facts. **The owner says yes twice, both times inside a yes he already gives:** to the choice of moments with the Story, and to words and pictures with the Storyboard. He sees the result with the Film.
 
@@ -12,7 +12,7 @@ An agent makes the scene in code from facts. **The owner says yes twice, both ti
 
 ## What makes a good moment
 
-All three must be true. If one is missing, the passage stays on the map.
+All three must be true. If one is missing, the passage stays on the map. An episode may have no adventure scene at all.
 
 1. **Somebody wants something and something is in the way.** Troops moving from here to there belong on the map.
 2. **The source gives the attempts.** What was tried, considered or refused is in a fact. We never add a wrong choice to fill the list.
@@ -49,7 +49,7 @@ All three must be true. If one is missing, the passage stays on the map.
 
 | Step | Who | What happens | Result, and where it is kept |
 |---|---|---|---|
-| **1 Find** | Dramaturg | Looks through the beat sheet for passages that pass the three tests, and names the kind and the facts | Two to four moments marked in the beat sheet. **Owner: yes 1, Story** |
+| **1 Find** | Dramaturg | Looks through the beat sheet for passages that pass the three tests, and names the kind and the facts | The few moments, or none, marked in the beat sheet. **Owner: yes 1, Story** |
 | **2 Words** | Screenwriter | Writes the voice. Then the tablet lines: verb, object, result, each with its fact | The script. The fact-checker reads voice and tablet lines alike |
 | **3 Shots** | Scene designer | Three to six shots: what is seen, where the camera stands, which click, which sound. Lists what is reused, what is new and what is invented | The storyboard, with a still per shot. **Owner: yes 2, Storyboard** |
 | **4 Build** | Scene designer | Builds backdrop, figures and objects in code from the shared parts | The scene |
@@ -162,7 +162,7 @@ Beat `elefanten-auf-floessen` of [the first episode](../../content/beatsheets/ue
 
 ## Moments of the first episode
 
-**The owner picked three on 26 December** (card "All three"): the council at the Rhône, earth on the elephant rafts, the empty posts at night. The other two rows were candidates and stay on the map. Tried so far, all in the project files under `adventure-style/`: the council (`thoughts/rhone-moment.mp4`) and the elephants (`elephants/elephants.mp4`), each with voice and sound; the posts as four pictures (`empty-posts/`). None of it is storyboard or script: their sentences have not been through the fact-checker, and the elephant clip does not yet name Livy, whose riders are only thrown.
+**The owner picked three on 26 December** (card "All three"); since his word of 27 December that few scenes are needed, which of them stay is open: the council at the Rhône, earth on the elephant rafts, the empty posts at night. The other two rows were candidates and stay on the map. Tried so far, all in the project files under `adventure-style/`: the council (`thoughts/rhone-moment.mp4`) and the elephants (`elephants/elephants.mp4`), each with voice and sound; the posts as four pictures (`empty-posts/`). None of it is storyboard or script: their sentences have not been through the fact-checker, and the elephant clip does not yet name Livy, whose riders are only thrown.
 
 ![The elephants: refusal, earth road, females first, ropes cut, in the river](adventure-scenes/elephants-drawn.jpg)
 

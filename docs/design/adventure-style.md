@@ -69,7 +69,7 @@ Not legal advice; researched on 25 December 2026.
 | **3 Cartoon map from above, with the adventure layer for chosen moments** (recommended) | Keeps formations, heroes, high camera and strategy; adds humour, puzzles and faces where the sources offer them | Two kinds of picture need one drawing rule; less radical |
 | **4 Keep the serious look** | Nothing to rebuild | Looks like many other channels |
 
-**Recommendation: 3.** A channel about battles and strategy needs its map. The adventure layer should appear at two to four moments an episode, a puzzle, a council or a pack list, not run through all twenty minutes, or the joke wears out. That number is a judgement, not a measurement. The narrator is dry, the figures never say invented words, and the source stands in the picture.
+**Recommendation: 3.** A channel about battles and strategy needs its map. The adventure layer should appear at two to four moments an episode (since 27 December: [few, the map tells the story](../decisions.md)), a puzzle, a council or a pack list, not run through all twenty minutes, or the joke wears out. That number is a judgement, not a measurement. The narrator is dry, the figures never say invented words, and the source stands in the picture.
 
 **Test before any rebuild** (made, see below; the viewers are missing): one minute of the Rhône half in option 3 with the studio's voice, beside the same minute in today's look, shown to a few people who do not know the project.
 
