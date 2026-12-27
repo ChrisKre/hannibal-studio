@@ -2,6 +2,19 @@
 
 What was settled and why, newest first, so that nobody has to argue it again. To reopen one, bring a new reason to the owner. Questions that are still open are in [plan.md](plan.md#waiting-for-the-owner).
 
+## 27 December 2026, 18:07: how units meet, look and count
+
+Settled by the owner ("1 to 6 as recommended") after the clip of seven situations. Pictures, reasons and drawbacks: [battle-and-units](design/battle-and-units.md).
+
+| Decision | Why |
+|---|---|
+| **A fallen block tips over and lies there, dark and flat, until the scene ends** | The only way of dying that still tells of the fight when it is over |
+| **On the campaign map every block has the same size, 0.5 % of the picture's width.** Replaces "a unit is 2 % wide" of 26 December there | With 1,000 men a block, an army of 90 blocks must look larger than one of 20 |
+| **Horse are longer blocks of 1,000 on the wings; elephants one block with tusks, as a sign; fewer than 1,000 men one small piece with the number in words; an unknown number a plain slab** | What cannot be counted must not look counted |
+| **No shield wall at the Rhône or at Cannae: tight lines there. Shields raised overhead only at New Carthage, 209 BC** | Only there does a source describe it (Polybius 10.14) |
+| **Shields and weapons only in the front rank, once the picture is narrower than about 2.5 km; units grow when the camera comes near** | A close shot is about soldiers, and nothing jumps |
+| **Built in this order:** the Rhône's fights (#510), the block count (#502), the first skirmish (#511) | The Rhône film needs them first |
+
 ## 27 December 2026, evening: the tempo of the test clip
 
 Owner, 27 Dec, 16:55, after the tempo test clip of workshop A: "1 to 6 as recommended" ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501), [#503](https://github.com/ChrisKre/hannibal-studio/issues/503)). How it works: [battle-and-units](design/battle-and-units.md).
