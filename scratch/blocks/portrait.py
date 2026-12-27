@@ -37,7 +37,7 @@ def draw(who, view):
     pic = behind(style["sides"][p["side"]], n, v["glow"])
     # A soft dark edge round the head, then the head itself, a little harder than drawn: the square is small on the map.
     pic = Image.composite(Image.new("RGB", (n, n), P["ink"]), pic, alpha.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(3)))
-    im = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(v["brightness"])).enhance(P["contrast"])).enhance(1.1)
+    im = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(im).enhance(p.get("brightness", {}).get(view, v["brightness"]))).enhance(P["contrast"])).enhance(1.1)
     pic.paste(im, (0, 0), alpha)
     d = ImageDraw.Draw(pic)
     f, k = round(n * v["frame_width"]), round(n * 0.012)
