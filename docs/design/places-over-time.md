@@ -124,4 +124,4 @@ The realms for every year ([#202](https://github.com/ChrisKre/hannibal-studio/is
 - The general pieces were looked at from one distance, on one spot, without a moving film.
 - The outlines of all cities are invented, as before ([map](../map.md#what-no-fact-backs)).
 - The table of places follows the present outlines; episodes without a script may still change.
-- Syracuse and Massalia still have no colour of their own ([sieges and cities](sieges-and-cities.md#open-for-the-owner)); Syracuse needs one by episode 13.
+- Syracuse and Massalia still have no colour of their own ([campaign map](../features/campaign-map/proposal.md#smaller-questions)); Syracuse needs one by episode 13.

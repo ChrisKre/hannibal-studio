@@ -37,7 +37,7 @@ Step 2 draws them in the new look, stones on the walls included, so that the loo
 
 ## The adventure scenes
 
-They keep their own look: drawn people with fine lines ([adventure-scenes](adventure-scenes.md)). They run on a line of their own, in the thread "Explore a Monkey Island style".
+They keep their own look: drawn people with fine lines ([adventure-scenes](../features/adventure-scenes/README.md)). They run on a line of their own, in the thread "Explore a Monkey Island style".
 
 | Step | What you see afterwards | Needs first | The owner |
 |---|---|---|---|

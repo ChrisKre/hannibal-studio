@@ -14,9 +14,9 @@ Each row says where it stands:
 
 | The one | Shows | Drawn by |
 |---|---|---|
-| Campaign map | From the whole western Mediterranean to one coast, about 300 km | `scratch/blocks/campaign/`; rules in [campaign-map-blocks](design/campaign-map-blocks.md) |
+| Campaign map | From the whole western Mediterranean to one coast, about 300 km | `scratch/blocks/campaign/`; rules in [campaign map](features/campaign-map/README.md) |
 | Close ground | A river crossing, a march, a battle, on measured heights | `scratch/block-trial/` for the Rhône; [block-renderer-trial](design/block-renderer-trial.md) |
-| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`; [sieges-and-cities](design/sieges-and-cities.md) |
+| Siege | A walled city on its real hill | `scratch/blocks/saguntum/`; [sieges](features/sieges/README.md) |
 | Set of troops and people | The pieces below | `scratch/blocks/troops.js`; rules in [square-formations](design/square-formations.md) |
 
 ![The campaign map: realms, cities and the army at the decided sizes](style/map-wide.jpg)
@@ -67,7 +67,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec |
 | A march is shown by the army itself: the unit stretches into a column along the road, a trail behind it, a dashed line ahead for the plan | Decided 26 Dec |
 | Roads and villages show on the campaign map, a spotlight falls on the land the narrator speaks about, and fog covers what the acting side does not know | Decided 26 Dec. Only the roads in [map](map.md#roads-ports-and-towns-of-218-bc) are drawn: two paved ones and the coast track; **no fact backs the villages** |
-| A walled city in close view: a solid wall with a visible face, battlements and towers that follows the real hill, higher and thicker than life so that blocks can stand on it. Units man the walls in a single file and stand on the towers. A breach is made of pieces that fall and leave rubble ([sieges](design/sieges-and-cities.md)) | Decided 26 Dec, on the pictures of Saguntum. **No fact backs walls, towers or engines yet** |
+| A walled city in close view: a solid wall with a visible face, battlements and towers that follows the real hill, higher and thicker than life so that blocks can stand on it. Units man the walls in a single file and stand on the towers. A breach is made of pieces that fall and leave rubble ([sieges](features/sieges/README.md)) | Decided 26 Dec, on the pictures of Saguntum. **No fact backs walls, towers or engines yet** |
 | Pieces for a siege: battering ram under a shed, siege tower, stone thrower, bolt thrower, wooden screens, burning javelin | Decided 26 Dec. A scene shows one only with a fact |
 | Who gives way and who breaks is a claim and needs a fact | Decided |
 
@@ -117,7 +117,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
-| How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Since then a picture tool draws them after a sheet he chose, "not bad as a start" ([how](design/adventure-scenes.md#how-a-character-is-made)); the look of each person waits for his yes. Hannibal's and the elder Scipio's pieces on the map are made from those pictures ("good for now", 27 Dec). Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
+| How are the characters drawn, in the portrait square and in adventure scenes? | **Open again** (owner, 26 Dec: he wants to try more styles, "something anime looking"). Since then a picture tool draws them after a sheet he chose, "not bad as a start" ([how](features/adventure-scenes/README.md#how-a-character-is-made)); the look of each person waits for his yes. Hannibal's and the elder Scipio's pieces on the map are made from those pictures ("good for now", 27 Dec). Worked on in [#446](https://github.com/ChrisKre/hannibal-studio/issues/446) |
 | How do bridges look in close view? | Not designed yet ([#407](https://github.com/ChrisKre/hannibal-studio/issues/407)) |
 
 ## House style and campaign theme

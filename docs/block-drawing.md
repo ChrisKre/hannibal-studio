@@ -26,7 +26,7 @@ There is no other look in the code: the painted and the fresco drawing were dele
 
 ![The campaign map from its scene file: realms, border blocks, cities](block-drawing/campaign.jpg)
 
-A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](design/campaign-map-blocks.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
+A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](features/campaign-map/README.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
 
 | Decided | Built |
 |---|---|

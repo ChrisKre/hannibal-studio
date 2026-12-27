@@ -2,7 +2,7 @@
 
 How a stage's ground is made, and what in it is measured, derived, chosen or unknown. The numbers of the Alps stage are in `data/map/alps.json` (choices) and `data/map/alps.build.json` (what came out).
 
-The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [realms-over-time](design/realms-over-time.md) (open).
+The look is the [block style](style.md#the-block-style) (decided 26 December 2026, [decisions](decisions.md)); how the code draws it: [block-drawing](block-drawing.md). The two looks before it, painted and fresco, are out of the code since 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)); git keeps them. The open questions about effects: [effects](design/effects.md). Finer heights: [ground-data](design/ground-data.md) (open). Realms coloured over time: [campaign map, what is open](features/campaign-map/proposal.md#realms-through-the-war) (open).
 
 ## Commands
 

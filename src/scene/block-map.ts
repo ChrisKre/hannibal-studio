@@ -1,7 +1,7 @@
 /**
  * The campaign map in the block style (#463): what lies on it for a year, worked out without a browser. The realms as
  * distances to their edges (the ground's colour follows from them) and as rows of small border blocks, and the cities.
- * The rules are the owner's (docs/design/campaign-map-blocks.md), the sizes are in data/block-style.json, `campaign`.
+ * The rules are the owner's (docs/features/campaign-map/README.md), the sizes are in data/block-style.json, `campaign`.
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
@@ -126,7 +126,7 @@ export interface City {
   id: string;
   /** 1: Rome and Carthage; 2 and 3: smaller. */
   rank: 1 | 2 | 3;
-  /** Whose colour it carries; null: a side the block style has no colour for yet (docs/design/sieges-and-cities.md). */
+  /** Whose colour it carries; null: a side the block style has no colour for yet (docs/features/campaign-map/proposal.md). */
   side: (year: number) => string | null;
 }
 /** The cities with a model, by the stage's gazetteer names. */

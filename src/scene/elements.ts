@@ -64,7 +64,7 @@ const MOVE = ["appear", "move", "fade"];
 const COUNTER_SIZE = "keeps its size on the picture, smaller on wide pictures (data/block-style.json, `close` and `campaign`); never true to scale";
 const PROP_SIZE = "larger than life; keeps its size on the picture, smaller on wide pictures; never a size or a count";
 const UNIT_LOOK = "docs/style.md, the block style (decided 26 Dec)";
-const REALM_LOOK = "docs/design/campaign-map-blocks.md (decided 26 Dec)";
+const REALM_LOOK = "docs/features/campaign-map/README.md (decided 26 Dec)";
 const PROP_LOOK = "docs/style.md, the block style; its numbers in data/block-style.json, `close`, are a proposal";
 
 export const ELEMENTS: readonly Element[] = [

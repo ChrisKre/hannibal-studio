@@ -67,6 +67,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Any picture, map, troops, mock-up | [style guide](docs/style.md): one look, the block style. Draw it with the kit in [scratch/blocks](scratch/blocks/README.md) and the numbers in `data/block-style.json`; never start your own |
 | How the code draws blocks, and what it cannot yet | [block-drawing](docs/block-drawing.md) |
 | Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (says what is decided and what is open) |
+| The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
 | Map, terrain, rivers | [map](docs/map.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [content formats](docs/content.md#scenes-contentscenesidjson); [routes](docs/routes.md) (old build, strong starting point) |
 | Scenes made by an agent, the editor | The `scene-build` skill; [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |

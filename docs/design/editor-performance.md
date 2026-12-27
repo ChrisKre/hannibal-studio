@@ -57,7 +57,7 @@ By the 4K numbers, 36,000 pictures (20 minutes) take about 17 minutes to draw an
 
 ### The campaign map and the adventure scenes
 
-The owner asked on 26 December whether the plan covers them. It did not. Two other workshops had drawn them as tests ([sieges and cities](sieges-and-cities.md); the adventure scenes in [pull request 448](https://github.com/ChrisKre/hannibal-studio/pull/448)), both with the same three.js version as the block trial. Both tests now run in one page. Without a graphics card, 1920 × 1080, drawn 1.25 times larger, two pictures each, the first with its start-up, in ms:
+The owner asked on 26 December whether the plan covers them. It did not. Two other workshops had drawn them as tests ([sieges and cities](../features/sieges/README.md); the adventure scenes in [pull request 448](https://github.com/ChrisKre/hannibal-studio/pull/448)), both with the same three.js version as the block trial. Both tests now run in one page. Without a graphics card, 1920 × 1080, drawn 1.25 times larger, two pictures each, the first with its start-up, in ms:
 
 | Picture | Drawing | Kind of view |
 |---|---|---|

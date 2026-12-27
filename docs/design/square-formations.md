@@ -15,7 +15,7 @@ Approved on 26 December:
 - **Campaign map:** a unit stays closed and small. One unit stands for the whole army on wide maps; the kinds of troops appear when the camera is near.
 - **In a battle scene a block is not a fixed number of men**, and a fallen block is not a counted loss; only the ratio between the armies is right. **On the campaign map 1 block stands for 1,000 men** (owner, 27 December, [#502](https://github.com/ChrisKre/hannibal-studio/issues/502)). Where no source tells losses, blocks are pushed and do not fall. Who gives way and who breaks is a claim and needs a fact.
 
-How units march, hide, cross a river and fight can be seen moving on the canvas ["Blocks in the field"](https://claude.ai/artifact/5gr17yPhRRx2dFSqT6wPvS) (private to the owner). Only the movement counts there: its colours are brighter than the decided ones, and its campaign map is replaced by [campaign-map-blocks](campaign-map-blocks.md).
+How units march, hide, cross a river and fight can be seen moving on the canvas ["Blocks in the field"](https://claude.ai/artifact/5gr17yPhRRx2dFSqT6wPvS) (private to the owner). Only the movement counts there: its colours are brighter than the decided ones, and its campaign map is replaced by [campaign map](../features/campaign-map/README.md).
 
 ## The kinds of troops
 
