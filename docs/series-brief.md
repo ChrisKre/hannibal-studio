@@ -11,7 +11,7 @@
 | Focus | **Battles and strategy**: why a commander chose a route, a ground, a moment, and what it cost | Owner (7 Dec); the second half of the line is a proposal |
 | Length | About 20 minutes an episode; later 20 to 40, once his review time per minute is measured | Owner (7 Dec) |
 | Series | The whole war in about 30 episodes, from Hannibal's oath to his death, with threads and callbacks between episodes | Owner (7 Dec) |
-| The series question | *Wie konnte Rom fast jede Schlacht verlieren und trotzdem den Krieg gewinnen?* | Proposal ([series outline](design/series-outline.md)) |
+| The series question | *Wie konnte Rom fast jede Schlacht verlieren und trotzdem den Krieg gewinnen?* | Proposal ([open questions](features/series-story/proposal.md)) |
 
 ## What an episode does
 

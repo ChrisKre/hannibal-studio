@@ -60,7 +60,7 @@ Arrows say there were archers; a rout says one side fled. The mock-ups therefore
 | Territories and frontiers | Invented | Test content |
 | Woods | Invented | Noise |
 
-How far a picture may go beyond its fact is the same question as marked interpretation in [fact-sources-and-enrichment](fact-sources-and-enrichment.md).
+How far a picture may go beyond its fact is the same question as marked interpretation in [the open question on interpretation](../features/facts-and-library/proposal.md).
 
 ## Open questions
 

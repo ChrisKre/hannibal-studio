@@ -3,7 +3,7 @@
  *
  * `data/map/sites.json` names each site and its Pleiades place; this writes `data/sites/ID.json` from the recorded,
  * hashed copy of Pleiades' place table (data/provenance.json, "pleiades/places"). A site is map data, never a claim of
- * the studio: that an ancient name belongs to the spot is Pleiades' word until a fact says so (docs/content.md).
+ * the studio: that an ancient name belongs to the spot is Pleiades' word until a fact says so (docs/features/facts-and-library/formats.md).
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

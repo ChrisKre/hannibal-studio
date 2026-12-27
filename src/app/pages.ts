@@ -179,7 +179,7 @@ export interface PagesData {
   series: SeriesView | null;
 }
 
-/** `content/series/plan.json` (docs/content.md#series-plan-contentseriesplanjson), as far as the page reads it. */
+/** `content/series/plan.json` (docs/features/series-story/formats.md#series-plan-contentseriesplanjson), as far as the page reads it. */
 export interface PlanBlock { id: string; kind: string; minutes?: number; what: string; facts?: string[]; recalls?: string[]; part?: string; new_part?: boolean; entity?: string; arc?: string; gap?: string }
 export interface SeriesPlan {
   run?: string;

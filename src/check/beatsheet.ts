@@ -1,6 +1,6 @@
 /**
  * The beat sheet: `content/beatsheets/EPISODE.json`, the dramaturg's plan of how one episode is told, written before
- * any sentence of its script (decided by the owner on 17 Dec 2026, docs/decisions.md; format in docs/content.md,
+ * any sentence of its script (decided by the owner on 17 Dec 2026, docs/decisions.md; format in docs/features/series-story/formats.md,
  * "Beat sheets"). It holds no spoken words: per block a chain of links, each resting on facts, joined by "but" and
  * "therefore", and the hook the block ends on.
  *

@@ -85,7 +85,7 @@ export function seriesIssue(store: SeriesStore, pageUrl: string, night: string, 
   if (agree.length) byKind.push(`### Ticked "Agree" (no work: keep these as they are)\n\n${agree.join("\n")}`);
   if (unticked.length) byKind.push(`### Tick taken back (look again)\n\n${unticked.join("\n")}`);
   const body = [
-    `The owner's comments on the series plan, from the [Episode pages](${pageUrl}#series) (#233). For the showrunner's next run: answer every comment in \`content/series/plan.json\` \`replies\` by its comment id, \`answered\` (with \`changed_in\`) or \`declined\` with why (docs/content.md#series-plan-contentseriesplanjson). The page shows each answer under the comment.`,
+    `The owner's comments on the series plan, from the [Episode pages](${pageUrl}#series) (#233). For the showrunner's next run: answer every comment in \`content/series/plan.json\` \`replies\` by its comment id, \`answered\` (with \`changed_in\`) or \`declined\` with why (docs/features/series-story/formats.md#series-plan-contentseriesplanjson). The page shows each answer under the comment.`,
     ...byKind,
   ].join("\n\n");
   return {

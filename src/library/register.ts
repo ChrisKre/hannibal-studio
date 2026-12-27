@@ -3,7 +3,7 @@
  * in, go into DOC/meta.json in HANNIBAL_LIBRARY, never into git. The files themselves are never changed: they are
  * hashed, measured, and compared page by page, so splits and duplicates are listed rather than trusted or deleted.
  *
- * Design: docs/design/book-ingest-and-fact-labels.md; decisions in docs/decisions.md (#49).
+ * Design: docs/features/facts-and-library/formats.md; decisions in docs/decisions.md (#49).
  */
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
