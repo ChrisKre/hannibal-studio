@@ -13,6 +13,7 @@ Settled by the owner ("1 to 6 as recommended") after the clip of seven situation
 | **Horse are longer blocks of 1,000 on the wings; elephants one block with tusks, as a sign; fewer than 1,000 men one small piece with the number in words; an unknown number a plain slab** | What cannot be counted must not look counted |
 | **No shield wall at the Rhône or at Cannae: tight lines there. Shields raised overhead only at New Carthage, 209 BC** | Only there does a source describe it (Polybius 10.14) |
 | **Shields and weapons only in the front rank, once the picture is narrower than about 2.5 km; units grow when the camera comes near** | A close shot is about soldiers, and nothing jumps |
+| **In battles every block carries its unit's sign; the campaign map keeps one big sign over an army** (his pick on a card, 18:13, after four versions side by side). Replaces "the counter's mark across the tops of a unit" in close pictures | The big sign fell apart as soon as a unit turned, fought or lost blocks. On the campaign map small signs blur into a pattern |
 | **Built in this order:** the Rhône's fights (#510), the block count (#502), the first skirmish (#511) | The Rhône film needs them first |
 
 ## 27 December 2026, evening: the tempo of the test clip

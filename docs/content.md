@@ -227,6 +227,7 @@ Written only by `npm run verdict FILE`, from the fact-verifier's report. Never b
 | A beat names `facts`, or `without_fact`: `guess`, `question`, `transition` or `label` | yes |
 | A fact that is not `compared` gives a warning | yes |
 | A disputed fact gives a warning unless the beat says so and sets `says_disputed`, or the owner has ruled it over every rival (`ruling`). The overruled side still warns | yes |
+| **A beat may last longer than its words** (`pace`, decided 27 Dec 2026, [#510](https://github.com/ChrisKre/hannibal-studio/issues/510)): `"pace": { "seconds": 82, "sentences": [1, 4.6, 13, 38.5, 68.6] }` gives the beat's whole length and the second at which each sentence begins; between them the picture tells the story alone. The length holds whatever the voice does, and offsets into the beat are plain seconds. `voice -- beats` writes one file per sentence (`BEAT.1.wav`, `BEAT.2.wav`, …) and says when one is longer than its room. It is timing, not content: a review does not lapse by it | One beginning per sentence, each with room for its words at 130 a minute |
 
 ## Narration: `content/voice/` and `content/pronunciation.json`
 
@@ -461,6 +462,7 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **On screen** `on_screen`: `[{ from, to, why }]`, when this scene is in the film if not always. A script told on two stages has a scene per stage (the Rhône pilot: `rhone-uebergang` on `rhone`, `rhone-uebergang-karte` on `campaign`); the one with `on_screen` is cut in for its spans, the other fills the rest. Both use the same `timing`, so they share the script's clock. A brief card that cuts shows a second picture: `also: { scene, still, why }` | Spans out of order or without `why` |
 | **Each mark its own place** `points` on a group key: one place per mark (`count` of them) in place of a `line`; what code writes when it puts every mark on its ground, e.g. the Rhône boats on the river as drawn (8 Dec 2026) | `points` must give one place per mark |
 | **Fights** `fights`: `[{ a, b, from, to, loser, dies?, facts \| assume }]`, a contact fight between two groups. Each mark fights the nearest living foe; the `loser`'s marks crack, and those in `dies` (all unless said) die one after another through the fight's last two thirds and fade; the dead stay gone | A group not in the scene, a loser that is neither side, `to` before `from`, neither facts nor assume |
+| **Battles** `battles` ([#510](https://github.com/ChrisKre/hannibal-studio/issues/510), [below](#battles-block-by-block)): a fight worked out block by block at the tempo of `data/battle-tempo.json`; while it lasts, its blocks stand in for the marks of its groups. `fights` stays for a quick clash of two counters | See below |
 | **Volleys** `volleys`: `[{ at, shooters, target \| on, seconds?, arrows?, facts \| assume }]`, arrows from one group onto another group's marks or a place; 1.8 s in the air and 14 arrows unless said; a count claims nothing | Both or neither of target and on, neither facts nor assume |
 | **Highlights** `highlights`: `[{ points, from, to, seconds?, why }]`, a warm glow that runs along a line of places (a river as drawn) in `seconds` (3 unless said), breathes while the voice names it and fades by `to`; a gesture, it claims no more than its line (storyboard v7: the Rhône in der-fluss) | Fewer than two places, `to` before `from`, no `why` |
 | **A card on another scene** `scene` on a brief beat: the card's still is drawn from that scene, not the brief's (storyboard v8: rom's river mouth on the wide stage while the rest plays on the 20 m crossing stage); `npm run place` sees the card through that scene's camera | |
@@ -470,6 +472,35 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 | **Spotlight** `spotlights`: `{ on, from, to, seconds }`: the world greys and darkens and the plates of `on` (area ids or the realm file's sides) lift, their shadows falling further, while the voice names them; it falls and lifts over `seconds` (1 unless said). A mood: it claims nothing | A name that is neither an area nor a side |
 
 `npm run scene -- stills SCENE T… --size 1280x720` draws smaller pictures, for the storyboard.
+
+### Battles, block by block
+
+`src/scene/battle.ts` works a battle out once from its first second, in fixed steps of 1/30 s: every block walks to its own place as a heavy body, strikes, gives way, falls and is replaced by the one behind it. The scene says **what** happens; how fast a block walks, turns, strikes and falls is in `data/battle-tempo.json` alone, counted in block lengths. The same file gives the same film.
+
+```json
+"battles": [{
+  "id": "am-ufer", "from": "von-hinten", "until": "numidier",
+  "at": [-6370, -12970], "ahead": 129,
+  "facts": ["gauls-caught-from-behind"], "assume": "How many units, where they stand, who falls.",
+  "units": [
+    { "id": "g1", "group": "gallier", "blocks": 25, "files": 5, "at": [-300, 430], "facing": 180 },
+    { "id": "v1", "group": "vorn", "blocks": 25, "files": 5 }
+  ],
+  "steps": [
+    { "at": "von-hinten +4", "units": ["v1"], "do": "land", "from": ["boote-1"], "form": [[-300, 335]] },
+    { "at": "von-hinten +24.5", "units": ["v1"], "do": "attack", "on": ["g1"] },
+    { "at": "von-hinten +30", "units": ["g1"], "do": "lose", "blocks": 7, "until": "von-hinten +69" },
+    { "at": "von-hinten +69", "units": ["g1"], "do": "flee", "ways": [[[650, 570], [950, 1500]]] }
+  ]
+}]
+```
+
+- **Places** inside a battle are metres `[to the right, ahead]` of its middle `at`, looking `ahead` (degrees from north towards east); a unit's `at` is the middle of its front rank and may also be `{ "place": … }`. `facing` counts from `ahead`: 180 looks back.
+- **Steps**, in time order: `march` `to` places (`pace`: `walk` or `charge`); `attack` `on` foes, the first unit at the first foe and so on; `split`: the last `ranks` turn round and are units of their own (`as`); `give` ground by `lengths` until then (below 0: gain it), whoever fights them follows; `lose` so many `blocks` until then, one here, one there; `flee` along the nearest of `ways`, each block for itself; `land` out of the marks of the groups in `from` once these lie still, and `form` up.
+- **The fallen** lie where they fell, flat and dark, until the battle's `until` (the scene's end unless said). Put `until` on a cut, so that nothing vanishes before the viewer's eyes.
+- **What it claims.** `facts` say that the fight took place; `assume` always says what the picture adds. No number of blocks is a number of men, and a fallen block is not a counted loss. Only the ratio between the armies is right, where the sources give one.
+- **The check** names a loss before the lines have met, an attack that never arrives, and blocks standing in the water (those just landing have 6 s to get ashore). A battle that cannot be read is refused when the scene loads.
+- **Sound.** The clash plays from the first contact until the foe breaks (`auto:fight-clash:ID`).
 
 ### Operations and the journal (`src/studio/`)
 

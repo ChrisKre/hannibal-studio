@@ -23,7 +23,7 @@ import { handEditProblems } from "../studio/evidence.ts";
 import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
 import { musicPicks, musicProblems, type MusicFile } from "../sound/music.ts";
-import { beatTimes } from "../scene/model.ts";
+import { beatTimes, words } from "../scene/model.ts";
 import { checkUnlinked } from "./outline.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
@@ -392,6 +392,8 @@ export interface Beat {
   facts?: string[];
   without_fact?: string;
   says_disputed?: boolean;
+  /** Longer than its words (#510): its seconds, and when each sentence begins. */
+  pace?: { seconds: number; sentences: number[] };
 }
 export interface Script {
   title: string;
@@ -465,6 +467,17 @@ export function checkScript(p: Project, id: string, s: Script): Issue[] {
     if (!b.id || seen.has(b.id)) out.push({ level: "error", where: w, text: "every beat needs its own id" });
     seen.add(b.id);
     if (!b.see?.trim()) out.push({ level: "error", where: w, text: 'needs "see": something visible that happens. A camera move alone does not count' });
+    if (b.pace) {
+      // A beat longer than its words (#510): every sentence has its second, and is spoken before the next one begins.
+      const [said, { seconds, sentences: at }] = [sentences(b.text), b.pace];
+      if (at.length !== said.length) out.push({ level: "error", where: w, text: `"pace" gives ${at.length} beginnings for ${said.length} sentences` });
+      else
+        said.forEach((q, i) => {
+          const [from, next] = [at[i]!, at[i + 1] ?? seconds];
+          const need = (words(q) / 130) * 60;
+          if (!(from >= 0 && from + need <= next)) out.push({ level: "error", where: w, text: `"pace": sentence ${i + 1} needs about ${need.toFixed(1)} s from ${from} s on, but ${i + 1 < at.length ? "the next begins" : "the beat ends"} at ${next} s` });
+        });
+    }
     const facts = b.facts ?? [];
     if (!facts.length && !WITHOUT_FACT.includes(b.without_fact as never))
       out.push({ level: "error", where: w, text: `rests on nothing: name its "facts", or set "without_fact" to ${WITHOUT_FACT.join(", ")}` });

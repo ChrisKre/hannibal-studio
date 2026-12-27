@@ -1,12 +1,12 @@
 # Design topic: battles and units (workshop A)
 
-**Status: decided, being built.** A2 to A4 were decided as recommended here on 27 December 2026, 18:07. Decided by the owner on 27 December 2026 ([decisions](../decisions.md)): fights are slow and heavy at the tempo of the test clip; only deciding fights get their full length; weapons and shields appear only when the camera is close; the Rhône film's basic fights come first, shield walls and large battles are designed now and built for Cannae. Tracking issue [#503](https://github.com/ChrisKre/hannibal-studio/issues/503).
+**Status: decided, being built.** A2 to A4 were decided as recommended here on 27 December 2026, 18:07; at 18:13 also that every block carries its unit's sign in battles. Decided by the owner on 27 December 2026 ([decisions](../decisions.md)): fights are slow and heavy at the tempo of the test clip; only deciding fights get their full length; weapons and shields appear only when the camera is close; the Rhône film's basic fights come first, shield walls and large battles are designed now and built for Cannae. Tracking issue [#503](https://github.com/ChrisKre/hannibal-studio/issues/503).
 
 How units look: [style guide](../style.md#the-pieces). What a unit is and how it is edited: [square-formations](square-formations.md). Positions in terrain: [sieges-and-cities](sieges-and-cities.md).
 
 ## A1 Tempo ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501))
 
-The test clip is one fight at the tempo proposed for the film: 84 seconds, the attack at the Rhône with the studio's voice, sound and music. The prototype is `scratch/tempo/`; nothing of it is in the studio.
+The test clip is one fight at the tempo proposed for the film: 84 seconds, the attack at the Rhône with the studio's voice, sound and music. The prototype is `scratch/tempo/`; the studio's own engine is `src/scene/battle.ts` (#510, [how a scene uses it](../content.md#battles-block-by-block)), first used for the beat `von-hinten`.
 
 ### What was wrong
 
@@ -52,7 +52,7 @@ The narration of this fight takes 17 seconds. The clip gives it 84: the sentence
 
 ### One place for the tempo
 
-All speeds stand in one small file (in the prototype `scratch/tempo/tempo.ts`): walking, charging, fleeing, weight, turning, beat of the blows, falling. A change there changes every fight, and no scene is touched. Scenes say **what** happens and when lines meet, give way and break; they do not say how fast a block moves. A scene whose times leave too little room for the tempo is named by the pace check instead of being raced.
+All speeds stand in one small file, `data/battle-tempo.json`: walking, charging, fleeing, weight, turning, beat of the blows, falling. A change there changes every fight, and no scene is touched. Scenes say **what** happens and when lines meet, give way and break; they do not say how fast a block moves. A scene whose times leave too little room for the tempo is named by the pace check instead of being raced.
 
 **How it is worked out:** the prototype follows every block from the first second in fixed steps of a thirtieth of a second. The same scene gives the same film, but second 60 needs the 60 seconds before it (2 seconds of computing for the whole fight, once per change). It gives the living lines of the clip. Today's formula (each second on its own) can wheel and lean, but not fill gaps or give way to a neighbour. That bends the building rule "a frame follows from the scene file and its second alone": it stays true in its result, not in its way.
 

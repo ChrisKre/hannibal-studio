@@ -51,7 +51,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 |---|---|
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
-| A unit is one thing made of solid blocks that carry the counter's mark across their tops. One unit is one body the sources name | Decided |
+| A unit is one thing made of solid blocks. In close pictures every block carries the unit's mark; on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
 | **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), the details are open and it is not built). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
 | Blocks carry weapons and shields only when the camera is close; a formation such as a shield wall needs a source for that army | Decided 27 Dec, not built |
@@ -83,7 +83,7 @@ Size, spacing, mark and movement tell the kinds of troops apart. The pieces are 
 | Numidian horse | 4 × 3, loose | 18 × 9, 11 high | One diagonal on each block | Circle, throw, turn away |
 | Elephants | 2 × 2 | 31 × 24, 27 high | Tusks | Heavily, push others aside |
 | Baggage | 2 × 7, a long line | 13 × 9.5, 9 high | Cords | Cannot fight |
-| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals over the whole unit | In groups; the gaps close in the fight |
+| Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals on every block | In groups; the gaps close in the fight |
 | Gauls | 5 × 5, uneven | As foot, heights vary | Crossed diagonals | Less in step (a drawing choice, not a fact) |
 | Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
 | One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |

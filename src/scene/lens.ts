@@ -9,6 +9,7 @@
  */
 
 import { momentOf, place, routeUpTo, timeOf, type Pair, type Scene } from "./model.ts";
+import { middles } from "./battle.ts";
 
 export type Sure = "fact" | "reckoned" | "assumed" | "invented";
 export const SURE: readonly Sure[] = ["fact", "reckoned", "assumed", "invented"];
@@ -73,6 +74,10 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     out.push({ id: `arrows/${i}`, what: "Pfeil", sure: sureOf(a.facts, "assumed"), facts: a.facts ?? [], shape: { ground: [pos(a.from), pos(a.to)], line: true } });
   });
 
+  f.battles.forEach((x, i) => {
+    if (t < at(x.from) || (x.until !== undefined && t >= at(x.until))) return;
+    out.push({ id: `battles/${i}`, what: `Schlacht ${x.id}`, sure: sureOf(x.facts, "assumed"), facts: x.facts ?? [], why: x.assume, shape: { ground: middles(s, i, t) } });
+  });
   f.fights.forEach((x, i) => {
     if (t < at(x.from) || t > at(x.to)) return;
     const pts = m.marks.filter((k) => k.group === x.a || k.group === x.b).map((k) => [k.x, k.y] as Pair);

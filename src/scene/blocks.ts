@@ -5,6 +5,7 @@
  * Sizes, colours and the make-up of each unit come from data/block-style.json. No number of blocks is a number of men.
  */
 import style from "../../data/block-style.json" with { type: "json" };
+import { battleBlocks, battlePlaces } from "./battle.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { type Mark, type Moment, momentOf, type Pair, type Scene, type SceneFile, type View } from "./model.ts";
 
@@ -41,6 +42,8 @@ export interface Block extends Stand {
   part: [number, number, number, number];
   /** One of a main character's guard: gold-brown sides instead of the side's dark colour. */
   guard?: boolean;
+  /** Fallen in a battle: 0 standing, 1 lying flat, and darker the more it lies. */
+  fallen?: number;
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
 export interface Portrait {
@@ -327,7 +330,7 @@ function makeRoom(men: Man[]): void {
 /** Places every tree keeps clear of: each spot a mark passes, one for every 60 m. */
 export function clearings(scene: Scene): Pair[] {
   const seen = new Set<string>();
-  const out: Pair[] = [];
+  const out: Pair[] = battlePlaces(scene);
   for (const L of tracks(scene).values())
     for (const p of L.p) {
       if (!p) continue;
@@ -435,7 +438,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const w = t * 7.5 + H(k, id) * 6;
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
         const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
-        const part: Block["part"] = p.each ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
+        // Close up every block carries the sign, so that it cannot scramble; the campaign map keeps one over the army.
+        const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
         const b = blocks[blocks.length - 1]!;
@@ -548,6 +552,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   }
   makeRoom(men);
   for (const q of men) q.stand();
+  blocks.push(...battleBlocks(scene, on, t));
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
