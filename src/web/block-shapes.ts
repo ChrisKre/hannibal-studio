@@ -6,6 +6,7 @@
 import * as T from "three";
 import { mergeGeometries, mergeVertices } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
+import { UX } from "../scene/ux.ts";
 import { H, type MarkSign, SAIL } from "../scene/blocks.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
@@ -191,7 +192,7 @@ export function markSheet(): T.CanvasTexture {
       if (mk === "stone") { x.beginPath(); dot(400, 400, 170); x.fill(); }
       const rim = mk.endsWith("small") ? 14 : 34;
       x.lineWidth = rim;
-      x.strokeRect(rim / 2, rim / 2, 800 - rim, 800 - rim);
+      if (!UX.edge) x.strokeRect(rim / 2, rim / 2, 800 - rim, 800 - rim);
       x.restore();
     }),
   );

@@ -9,6 +9,7 @@ import { battleBlocks, battlePlaces } from "./battle.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
+import { UX } from "./ux.ts";
 import { army, lengthOf, type Pose, staying } from "./counts.ts";
 import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View } from "./model.ts";
 
@@ -47,6 +48,9 @@ export interface Block extends Stand {
   guard?: boolean;
   /** Fallen in a battle: 0 standing, 1 lying flat, and darker the more it lies. */
   fallen?: number;
+  /** Trial: how much of its sign shows; and its place on a sign over the whole unit. */
+  sign?: number;
+  frame?: [number, number, number, number, number] | undefined;
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
 export interface Portrait {
@@ -429,7 +433,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const at = was(track, t - 0.18 * r * p.ranks / 5, [n.x, n.y], t);
       for (let f = 0; f < p.files; f++) {
         const k = r * p.files + f;
-        const loose = (p.loose ?? 1.8) * (1 + 6 * crack);
+        const loose = (UX.order ? 0.25 : p.loose ?? 1.8) * (1 + 6 * crack);
         let dx = -(r - (p.ranks - 1) / 2) * p.gap[0]! + (H(k, 4) - 0.5) * 2 * loose;
         let dy = ((p.files - 1) / 2 - f) * p.gap[1]! + (H(k, 13) - 0.5) * 2 * loose;
         if (p.groups_of) {
@@ -454,12 +458,14 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         }
         const w = t * 7.5 + H(k, id) * 6;
         const hop = Math.max(0, Math.sin(w)) * 4.2 * wild * k0;
-        const tall = name === "block.gauls" ? size[2]! * (0.85 + 0.4 * H(k, 21)) : size[2]!;
+        const tall = name === "block.gauls" ? size[2]! * (UX.order ? 0.97 + 0.06 * H(k, 21) : 0.85 + 0.4 * H(k, 21)) : size[2]!;
         // Close up every block carries the sign, so that it cannot scramble; the campaign map keeps one over the army.
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
         const b = blocks[blocks.length - 1]!;
+        if (UX.mark === "front") b.sign = r === 0 ? 1 : 0;
+        if (UX.mark === "unit" && !on.map) b.frame = [dx / (p.files * p.gap[1]!), -dy / (p.files * p.gap[1]!), p.block[0]! / (p.files * p.gap[1]!), p.block[1]! / (p.files * p.gap[1]!), 0];
         // Its height follows once every block has found its place.
         const stand = () => {
           if (!on.map) b.y = inRow(on, b.x, b.y, size[0]!);

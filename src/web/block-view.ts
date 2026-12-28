@@ -13,6 +13,7 @@ import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
+import { UX } from "../scene/ux.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -159,7 +160,7 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
-    credit(ctx, u);
+    if (!UX.crop) credit(ctx, u);
   }
 
   /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/features/campaign-map/README.md). */

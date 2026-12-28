@@ -6,6 +6,7 @@ import { momentOf } from "../scene/model.ts";
 import { stillName } from "../scene/still-name.ts";
 import { drawFrame } from "./frame.ts";
 import { UNITS } from "./ground.ts";
+import { UX } from "../scene/ux.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 
 async function main(): Promise<void> {
@@ -20,7 +21,7 @@ async function main(): Promise<void> {
   document.body.append(canvas);
   const ctx = canvas.getContext("2d")!;
   for (const t of times) {
-    drawFrame(ctx, assets, scene, momentOf(scene, t), Math.min(W, H) / UNITS);
+    drawFrame(ctx, assets, scene, momentOf(scene, t), (UX.crop ? UX.crop[3] : Math.min(W, H)) / UNITS);
     const blob = await new Promise<Blob>((ok) => canvas.toBlob((b) => ok(b!), "image/png"));
     await fetch(`/out/${stillName(name, t, look.light)}`, { method: "POST", body: blob });
   }
