@@ -88,9 +88,26 @@ Twelve versions of one order, compared in threes: the front lines lie 1.0 to 1.6
 | Sound | Horse and foot need clashes of their own; today every fight has the same one |
 | An encounter made again by the agent | What the owner has locked stays; the rest is worked out around it |
 
+## 8. Curves, turning round, and from the march into the fight
+
+![Above an army of three units in a bend, below two units swinging into their attack; left today, right the trial](evidence/curves.jpg)
+
+The owner found curves "a bit clunky" and wants the change from marching to fighting to be seamless (notes of 28 December). The causes in today's code: every unit spins on its own middle while it slides sideways to its goal, so neighbours form steps and overlap; a march ends in a halt before the attack begins; and a whole front lands in one instant. The trial does this instead:
+
+| Moment | Proposal | Tried |
+|---|---|---|
+| A line in a bend | Units side by side turn as **one** line, and the ranks behind follow the same way. The outer end never runs, so a wide line needs a wide bend | yes |
+| A long or narrow bent way | As a column, one block behind the other. It exists since the Alps; forming the line again before contact is the part to look at | no |
+| A short sideways way | The line keeps its front and only shifts | no |
+| Turning round | Every block turns on its own place, and the last rank becomes the first. No unit swings round as a whole | yes |
+| Into the fight | March and attack are one movement without a halt. The pace rises from walk to charge only over the last 5 to 6 block lengths | yes |
+| First touch | One file after another meets the foe, within about 2.6 seconds. The line that is struck gives a good half block length and comes back | yes |
+
+The speeds stay those of `data/battle-tempo.json`. A formation changed before contact is an event of its own, with a fact or `assume`. Known fault of the trial: at the inner end of a tight bend a few blocks of the last rank trail behind for some seconds.
+
 ## Order of building
 
-1. Unit against unit with four sides and versions; then the two Rhône fights rewritten as orders, as a test.
+1. The movement of section 8, and unit against unit with four sides and versions; then the two Rhône fights rewritten as orders, as a test.
 2. Ramparts and walls ([#526](https://github.com/ChrisKre/hannibal-studio/issues/526)) with the first episode that needs one.
 3. Light troops, elephants and the closed ring with the Trebia and Cannae ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), [#421](https://github.com/ChrisKre/hannibal-studio/issues/421)).
 
@@ -99,5 +116,5 @@ The editor side (drawing a path, dropping a unit on another) belongs to the edit
 ## What it needs in the code
 
 - A new file that turns an order into the steps that exist. The fight engine, the tempo and the dying stay.
-- In `src/scene/battle.ts`: a `side` for an attack, a `version` for a battle, and the place along the front for losses and flight. Without a version everything stays exactly as it is today, with a test that shows it.
+- In `src/scene/battle.ts`: a `side` for an attack, a `version` for a battle, and the place along the front for losses and flight. A unit follows a leading point that always goes where it looks, and units side by side share one. Without a version everything stays exactly as it is today, with a test that shows it.
 - The check refuses an encounter without a fact or `assume`, a unit that cannot arrive in time, and losses at a place without a foe.
