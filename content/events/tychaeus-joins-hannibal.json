@@ -1,0 +1,26 @@
+{
+  "title": "Tychaeus brings Hannibal two thousand horsemen",
+  "facts": [
+    "polybius-tychaeus-joins-hannibal"
+  ],
+  "who": [
+    "hannibal",
+    "numidians"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "truce-broken"
+  ],
+  "before": [
+    "camp-near-zama"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

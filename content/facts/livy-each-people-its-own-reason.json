@@ -1,0 +1,39 @@
+{
+  "claim": "Livy says Hannibal's army had no common language, custom or reason to fight, so each people was urged on in its own way, mostly through interpreters: the Gauls by their hatred of Rome, the Ligurians by the rich fields of Italy, the Moors and Numidians by fear of Masinissa's rule, the Carthaginians by their city, their gods, their children and wives",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-33",
+      "words": "quibus non lingua, non mos, non lex"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "non causa militandi eadem esset"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "Galli proprio atque insito in Romanos odio accenduntur"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "Liguribus campi uberes Italiae"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "mauros Numidasque Masinissae inpotenti futuro dominatu terret"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "moenia patriae, di penates, sepulcra maiorum, liberi cum parentibus coniugesque pavidae"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "pleraque per interpretes"
+    }
+  ],
+  "hook": "One army, and each people is given its own reason to fight",
+  "status": "compared",
+  "compared": {
+    "hash": "e4e005410686cfd2d94344e973a3502eed60dda35c2081ee5e9c026c0aa107aa"
+  }
+}

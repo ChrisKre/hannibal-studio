@@ -1,0 +1,25 @@
+{
+  "title": "Laelius and Masinissa come back and decide the battle",
+  "facts": [
+    "cavalry-returns-at-zama"
+  ],
+  "who": [
+    "laelius",
+    "masinissa",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-one-long-line"
+  ],
+  "topics": [
+    "battles"
+  ],
+  "part_of": "zama-battle"
+}

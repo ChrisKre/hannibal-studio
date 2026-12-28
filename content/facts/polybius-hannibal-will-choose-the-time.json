@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the people of Carthage, seeing the towns in their territory sacked, begged Hannibal to seek a decisive battle without delay; he told them to mind other matters and leave this to him, for he would choose the time to fight himself, but some days later he marched from Adrumetum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "begging him to act without delay"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "to confine their attention to other matters, and to leave such things to him, for he would choose the time for fighting himself"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "Some days afterwards he broke up his quarters at Adrumetum"
+    }
+  ],
+  "hook": "Carthage begs for a battle, and Hannibal tells it to leave that to him",
+  "status": "compared",
+  "compared": {
+    "hash": "7de5a84dfe319f3aff06726900e8f45f68fbe94059c169eb73528187b69365a4"
+  }
+}

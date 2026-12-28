@@ -1,0 +1,23 @@
+{
+  "title": "Scipio forms one line, and the last fight begins",
+  "facts": [
+    "polybius-scipio-reforms-in-the-battle"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-first-lines-break"
+  ],
+  "topics": [
+    "battles"
+  ],
+  "part_of": "zama-battle"
+}

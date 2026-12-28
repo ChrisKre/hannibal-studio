@@ -3711,6 +3711,78 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.29": {
+      "date": "2026-12-28",
+      "hash": "f2ad4a655957b4e3f5f74b78a3c1c81fc2eafb30b9d8d8be0db92a004814e608",
+      "facts": [
+        "masinissa-arrival-disputed",
+        "spies-shown-round-scipios-camp"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.30": {
+      "date": "2026-12-28",
+      "hash": "d3e466819770b2462754fda8494b11219678d77b209933177a061da8d1401d02",
+      "facts": [
+        "generals-silent-before-each-other",
+        "hannibal-offers-what-the-war-was-about"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.31": {
+      "date": "2026-12-28",
+      "hash": "5d524288301f552e786711b33aaa8da7d3008b27e03232373d8a14f7a0ac7acf",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.32": {
+      "date": "2026-12-28",
+      "hash": "b5ef456569387591b63ed05920aa82ec31941ff9ab9402c87aa0fc33b8b94433",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.33": {
+      "date": "2026-12-28",
+      "hash": "82e1d4afcf5b33aff19df9410a4d4b180945fb5fb65bb2ee3e91e1b82550614f",
+      "facts": [
+        "livy-booty-of-zama",
+        "livy-each-people-its-own-reason",
+        "macedonians-at-zama-disputed",
+        "men-from-italy-willing-or-not"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.34": {
+      "date": "2026-12-28",
+      "hash": "c1b4170b89a5d44193663a3272886193e21b90ebb65d0a84fbdbe055eb7f2ea2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.35": {
+      "date": "2026-12-28",
+      "hash": "b24e6cec5e506b9e7de173d5d60cdf7093bcd7f17c286ed339a57988449fd908",
+      "facts": [
+        "cavalry-returns-at-zama",
+        "livy-booty-of-zama"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.36": {
+      "date": "2026-12-28",
+      "hash": "03fac4719e0e181aa6e221f758fea1e4a3e547d9bf1a2d52514fe5cfe0e56824",
+      "facts": [
+        "livy-vermina-comes-too-late"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

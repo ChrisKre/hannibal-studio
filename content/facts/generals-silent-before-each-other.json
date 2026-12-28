@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when Hannibal and Scipio met, each with one interpreter, they were silent for a while, almost stunned by wonder at each other, until Hannibal spoke first",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-30",
+      "words": "cum singulis interpretibus congressi sunt"
+    },
+    {
+      "source": "livy-latin-30-30",
+      "words": "paulisper alter alterius conspectu, admiratione mutua prope attoniti, conticuere"
+    },
+    {
+      "source": "livy-latin-30-30",
+      "words": "tum Hannibal prior"
+    }
+  ],
+  "hook": "They stand before each other, and for a while neither speaks",
+  "status": "compared",
+  "compared": {
+    "hash": "b98f73ec24327180669a6e0e18fd6e8e9910d7ed8ad40b2a3112169bb30e0116"
+  }
+}

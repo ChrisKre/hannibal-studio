@@ -1,0 +1,8 @@
+{
+  "fact": "generals-silent-before-each-other",
+  "hash": "b5466995cf70fa2ddaff5eb7eb033cc2a62e4671e79a67d9bfe9859db26e70a6",
+  "verdict": "supported",
+  "reason": "Livy 30.30 [1]-[2] gives one interpreter each, the short silence in near-stunned mutual wonder, and Hannibal speaking first.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

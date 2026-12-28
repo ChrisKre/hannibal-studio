@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal's spies are shown Scipio's camp",
+  "facts": [
+    "spies-shown-round-scipios-camp"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "camp-near-zama"
+  ],
+  "before": [
+    "hannibal-meets-scipio"
+  ]
+}

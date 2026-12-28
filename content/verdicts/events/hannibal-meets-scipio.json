@@ -1,8 +1,8 @@
 {
   "event": "hannibal-meets-scipio",
-  "hash": "39fb3239f21730b34775e94e3649f5a8924149bf7c526d9be91b64697a05d09e",
+  "hash": "da7c3eea03e28efb84aca14cdb0e9e87d0de65bbb899ae6d92329fec51497739",
   "verdict": "supported",
-  "reason": "Polybius 15.5 has Hannibal asking Scipio for a parley, and 15.6 has the two meeting 'in the intervening space'. No place is claimed. The year 202 is marked guessed, and nothing in the passages contradicts it.",
+  "reason": "Polybius 15.6-15.8 and Livy 30.30 tell the meeting of these two; 202 BC is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

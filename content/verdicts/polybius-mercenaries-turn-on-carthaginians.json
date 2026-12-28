@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-mercenaries-turn-on-carthaginians",
+  "hash": "bd24c296aa924f6682edebd5fa4267d1e4c4b2212729a50dee827f03d8ecae8e",
+  "verdict": "supported",
+  "reason": "Polybius 15.13 gives the mercenaries' early advantage, the missing support, their belief that they were abandoned, the killing of the men behind, and many Carthaginians fighting both sides at once.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
