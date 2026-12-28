@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says writers disagree whether Tarentum went over in the year he is telling or the year before, and that more of them, and those closer in time to the events, put it in the year he is telling",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-25-11",
+      "words": "defectio Tarentinorum utrum priore anno an hoc facta sit, in diversum auctores trahunt; plures propioresque aetate memoriae rerum hoc anno factam tradunt"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "polybius-tarentum-at-once",
+    "livy-peoples-who-went-over"
+  ],
+  "hook": "Even Livy's own sources argue about the year",
+  "compared": {
+    "hash": "c5f9a1582ccbdb869951a38f5aac6ebdbc5f766f8ae8599ce5f67ecf8f6b1b78"
+  }
+}

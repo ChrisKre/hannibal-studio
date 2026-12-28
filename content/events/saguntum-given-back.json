@@ -1,0 +1,26 @@
+{
+  "title": "Rome takes Saguntum back for its people",
+  "facts": [
+    "livy-saguntum-given-back"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-saguntum-given-back"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-falls"
+  ]
+}

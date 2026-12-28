@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-double-ring",
+  "hash": "e558c8ea24495244947ac970cdba049f1d5a4e914cec95f9ed46f8df53249f65",
+  "verdict": "supported",
+  "reason": "Livy 25.22 [15]-[16] says the envoys sent away by Hannibal \"vix regredi Capuam iam duplici fossa valloque cinctam potuerunt\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,8 @@
+{
+  "event": "capua-loses-its-state",
+  "hash": "e69a15c97d7a3091f43dca523300e9865cf404c1bb54a9804adb0e4db38cdefe",
+  "verdict": "supported",
+  "reason": "Livy 26.16 [6]-[10] tells the punishment of the Campanians and the end of senate, assembly and magistrates at Capua, and 26.34 adds the senate's later decrees. The dates 211-210 are marked guessed, and nothing in the passages contradicts them.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

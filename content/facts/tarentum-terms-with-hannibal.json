@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the conspirators of Tarentum and Hannibal agreed that Tarentum should be free and pay the Carthaginians no tribute of any kind, and that the Carthaginians might plunder the houses of the Romans; Livy adds that the city should keep its own laws and take no garrison against its will",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-8-25",
+      "words": "Ταραντίνους ἐλευθερώσειν καὶ μήτε φόρους πράξεσθαι κατὰ μηδένα τρόπον"
+    },
+    {
+      "source": "polybius-shuckburgh-8-27",
+      "words": "the houses and lodgings occupied by Romans should, on their taking possession of the town, be given up to the Carthaginians to plunder"
+    },
+    {
+      "source": "livy-latin-25-8",
+      "words": "liberos Tarentinos leges suas suaque omnia habituros neque ullum vectigal Poeno pensuros praesidiumve invitos recepturos"
+    }
+  ],
+  "status": "compared",
+  "hook": "Tarentum bargains for its freedom before the gate opens",
+  "compared": {
+    "hash": "8abd16be91bbd9f468243ea6b2c756a9e530dcbcb7f892f50cf2aec1f671ddfc"
+  }
+}

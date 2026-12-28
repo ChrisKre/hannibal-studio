@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-starved",
+  "hash": "b3c2b84fb1192a1404722f3959f29fea97a0c69cd8e0a216c1d99a3d47d0c00e",
+  "verdict": "supported",
+  "reason": "26.4 [1] says 'obsidebatur tamen acrius quam oppugnabatur', that slaves and plebs could not bear the famine, and that no messengers could be sent to Hannibal 'per custodias tam artas'; [2] has the Numidian take the letter and go out by night 'per media Romana castra'. The hook fits the blockade and famine of [1].",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the senate decreed that none of the Campanians set free should be a Roman citizen or have Latin rights, and that those who had been in Capua while its gates were shut must leave the city and its land by a set day and live beyond the Tiber",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-34",
+      "words": "ita ut nemo eorum civis Romanus aut Latini nominis esset"
+    },
+    {
+      "source": "livy-latin-26-34",
+      "words": "qui Capuae fuisset, dum portae clausae essent, in urbe agrove Campano intra certam diem maneret"
+    },
+    {
+      "source": "livy-latin-26-34",
+      "words": "locus ubi habitarent trans Tiberim"
+    },
+    {
+      "source": "livy-spillan-26-34",
+      "words": "none of those who had been at Capua while the gates were shut should remain in the city or territory of Capua after a certain day"
+    }
+  ],
+  "status": "compared",
+  "hook": "Whoever was inside the closed gates must leave",
+  "compared": {
+    "hash": "ae5421f924bb5a992c87f30c6b9c97e0f059a3d3fb2046ecbec0ef9b0620231b"
+  }
+}

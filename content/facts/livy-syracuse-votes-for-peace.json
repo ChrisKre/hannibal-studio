@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the king's death it was decided at Syracuse, after long and heated debate, to make peace with Rome, because no way of waging war against the Romans could be seen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-28",
+      "words": "cum saepe acta res esset magnis certaminibus, postremo, quia belli cum Romanis gerendi ratio nulla apparebat, pacem fieri placuit"
+    },
+    {
+      "source": "livy-spillan-24-27",
+      "words": "the death of the tyrants"
+    },
+    {
+      "source": "livy-spillan-24-28",
+      "words": "it was resolved to call an assembly"
+    }
+  ],
+  "status": "compared",
+  "hook": "Syracuse chooses peace with Rome",
+  "compared": {
+    "hash": "1cbfe195412fa2f39f5d8457946ccad4e6b9da6c657ce59447468ad8168108fd"
+  }
+}

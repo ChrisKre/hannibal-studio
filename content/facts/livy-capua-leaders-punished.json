@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says about seventy leading senators of the Campanian cities that had surrendered were put to death and about three hundred Campanian nobles imprisoned; others were given in custody to Latin towns, where they died in various ways, and the mass of the Campanian citizens was sold",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-16",
+      "words": "ad septuaginta principes senatus interfecti, trecenti ferme nobiles Campani in carcerem conditi, alii per sociorum Latini nominis urbes in custodias dati, variis casibus interierunt"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "alia civium Campanorum venum data"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "Atellaque et Calatia in deditionem acceptae"
+    }
+  ],
+  "status": "compared",
+  "when": "211 BC",
+  "hook": "Rome destroys the people who led Capua",
+  "compared": {
+    "hash": "699452f898a2cc499a5a0a3b1cc7598966e8d26fa72326978b3b9a3085dfa253"
+  }
+}

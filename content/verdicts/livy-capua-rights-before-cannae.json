@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-rights-before-cannae",
+  "hash": "4f4c7696d0157b3524f972c4803d26b5c0391a006b8af54cd7c63dec3f307e9f",
+  "verdict": "supported",
+  "reason": "Livy 23.5 [9] has the consul name all three: \"foedus aequum\", \"leges vestras\" and \"civitatem nostram magnae parti vestrum dedimus\". Sections [5]-[8] place the speech after Cannae and list the other help Rome gave.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

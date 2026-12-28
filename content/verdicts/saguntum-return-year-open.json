@@ -1,0 +1,8 @@
+{
+  "fact": "saguntum-return-year-open",
+  "hash": "29e700ce3a333d7503b1ae0e7f12cd2094e5d8a24adf7cbb8e37045efac6ee4f",
+  "verdict": "supported",
+  "reason": "Livy 24.42 [9] dates the recovery only by the eighth year under the enemy's power; the passage names no consuls or other year, so it does not settle the question.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

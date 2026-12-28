@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after Epicydes shut the gates on the Roman envoys, the Romans began to attack Syracuse by land and sea at once: by land at the Hexapylum, by sea at Achradina, whose wall the waves washed, and brought all kinds of siege equipment up to the walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-33",
+      "words": "ita legatis relictis portas clausit"
+    },
+    {
+      "source": "livy-latin-24-33",
+      "words": "inde terra marique simul coeptae oppugnari Syracusae, terra ab Hexapylo, mari ab Achradina, cuius murus fluctu adluitur"
+    },
+    {
+      "source": "livy-latin-24-33",
+      "words": "omnem apparatum oppugnandarum urbium muris admoverunt"
+    }
+  ],
+  "status": "compared",
+  "hook": "The siege begins on land and at sea at the same time",
+  "compared": {
+    "hash": "9b21bbec35557f5cbcac813966119252781b6c2bffd6b2f821c0858a08824be1"
+  }
+}

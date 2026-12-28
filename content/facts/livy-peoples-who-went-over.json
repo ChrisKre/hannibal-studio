@@ -1,0 +1,26 @@
+{
+  "claim": "Livy lists the peoples who went over to the Carthaginians after Cannae, among them the Campanians, part of the Apulians, the Samnites except the Pentri, the Bruttians, the Lucanians, almost the whole Greek coast with the Tarentines, and all Cisalpine Gauls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-61",
+      "words": "defecere autem ad Poenos hi populi: Campani, Atellani, Calatini, Hirpini, Apulorum pars, Samnites praeter Pentros, Bruttii omnes, Lucani"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "Graecorum omnis ferme ora, Tarentini, Metapontini, Crotonienses Locrique, et Cisalpini omnes Galli"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "fides sociorum, quae ad eam diem firma steterat, tum labare coepit"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-tarentum-year-disputed"
+  ],
+  "hook": "The loyalty of the allies, firm until that day, begins to waver",
+  "compared": {
+    "hash": "c82696601dc29e1209eb3b15fdf835794dcf4481aef3cd28032d20df7c95c97e"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says that when Capua's envoys came back from Hannibal, they could hardly get into the city, because it was already surrounded by a double ditch and rampart",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-22",
+      "words": "vix regredi Capuam iam duplici fossa valloque cinctam potuerunt"
+    },
+    {
+      "source": "livy-spillan-25-22",
+      "words": "surrounded by a double trench and rampart"
+    }
+  ],
+  "status": "compared",
+  "when": "212 BC",
+  "hook": "The envoys can hardly get back into their own city",
+  "compared": {
+    "hash": "e390b5951a28328ed5e814f8f3826f88a5bde40606cac705487860f33e112145"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the Romans did not tear Capua down but kept it as a home for those who worked its land; all its land and public buildings became property of the Roman people, and it was to have no senate, no assembly and no magistrates, only a prefect sent from Rome every year to give judgment",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-16",
+      "words": "urbs servata est, ut esset aliqua aratorum sedes"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "ager omnis et tecta publica populi Romani facta"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "corpus nullum civitatis nec senatum nec plebis concilium nec magistratus esse"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "praefectum ad iura reddenda ab Roma quotannis missuros"
+    }
+  ],
+  "status": "compared",
+  "when": "211 BC",
+  "hook": "The houses of Capua stand, but the city no longer governs itself",
+  "compared": {
+    "hash": "7f1e54352a67af08f7792e9f1fa5130ad0f1ca2e0e06148641da779874ca8c42"
+  }
+}

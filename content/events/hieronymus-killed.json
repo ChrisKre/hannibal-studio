@@ -1,0 +1,20 @@
+{
+  "title": "Hieronymus, the young king of Syracuse, is killed at Leontini",
+  "facts": [
+    "livy-hieronymus-killed"
+  ],
+  "who": [],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-joins-hannibal"
+  ],
+  "before": [
+    "syracuse-turns-on-rome"
+  ]
+}

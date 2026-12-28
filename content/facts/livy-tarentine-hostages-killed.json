@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says hostages from Tarentum and Thurii were kept at Rome; they fled with a Tarentine named Phileas, were caught at Tarracina, beaten with rods and thrown from the rock, and this roused the two cities against Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-7",
+      "words": "aditum sibi ad obsides Tarentinos et Thurinos invenit"
+    },
+    {
+      "source": "livy-latin-25-7",
+      "words": "ab Tarracina comprensos omnis retraxerunt"
+    },
+    {
+      "source": "livy-latin-25-7",
+      "words": "virgisque adprobante populo caesi de saxo deiciuntur"
+    },
+    {
+      "source": "livy-latin-25-8",
+      "words": "duarum nobilissimarum in Italia Graecarum civitatium animos inritavit"
+    }
+  ],
+  "status": "compared",
+  "hook": "Rome kills its hostages and loses the hearts of two cities",
+  "compared": {
+    "hash": "4f4163be993d707dc1878fbc773b60a7105461e40a33690d488911e1341400f3"
+  }
+}

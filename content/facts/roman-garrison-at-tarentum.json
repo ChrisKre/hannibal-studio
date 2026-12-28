@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that after a battle lost to the Carthaginians under Tiberius the Romans sent garrisons to Tarentum and other well-placed spots, and legions to Sardinia and Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-75",
+      "words": "πέμποντες εἰς Σαρδόνα καὶ Σικελίαν στρατόπεδα, πρὸς δὲ τούτοις εἰς Τάραντα προφυλακὰς καὶ τῶν ἄλλων τόπων εἰς τοὺς εὐκαίρους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-75",
+      "words": "as well as garrisons to Tarentum"
+    },
+    {
+      "source": "polybius-shuckburgh-3-75",
+      "words": "the storm had deprived them of the victory"
+    }
+  ],
+  "status": "compared",
+  "hook": "After a lost battle, Rome puts soldiers into Tarentum",
+  "compared": {
+    "hash": "5cfc4cdad708c6506021041e68c9d5f4da2a19cb8d744f8f14dda344a1407994"
+  }
+}

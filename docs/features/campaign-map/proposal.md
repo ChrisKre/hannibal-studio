@@ -62,12 +62,12 @@ Every tool names its facts and may show only what they say. `npm run check` coul
 
 ![Capua in 217, 216, 212 and 211 BC](evidence/capua-over-the-war.jpg)
 
-Colour shows who holds the city, the ring shows the siege, size shows its weight. In the last picture Capua is smaller because Rome took its self-government. That still needs a fact, and so do the siege lines.
+Colour shows who holds the city, the ring shows the siege, size shows its weight. In the last picture Capua is smaller because Rome took its self-government (`livy-capua-city-without-a-state`). The siege lines are a double ditch and rampart with forts between, dug by three armies (`livy-capua-ringed-by-three-armies`, `livy-capua-double-ring`).
 
 | Order | What | First needed by |
 |---|---|---|
 | 1 | [#522](https://github.com/ChrisKre/hannibal-studio/issues/522): an event says what it changes, and the map and the check read it | Episode 2, Saguntum |
-| 2 | [#523](https://github.com/ChrisKre/hannibal-studio/issues/523): facts for the missing holders and for Capua's siege | Episodes 11 to 17 |
+| 2 | Facts for the holders and for Capua's siege: collected ([#523](https://github.com/ChrisKre/hannibal-studio/issues/523)). Open: the year Saguntum came back to Rome, and Tarentum's year, on which Livy's own sources disagree | Episodes 11 to 17 |
 | 3 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): the states besieged, taken and burnt, and four general pieces | Episode 2 for the states, 5 for the pieces |
 
 **How an event says it.** The entity only says how the city stood at the beginning of the series:

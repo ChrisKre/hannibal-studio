@@ -1,0 +1,8 @@
+{
+  "fact": "livy-syracuse-votes-for-peace",
+  "hash": "5fb3412883c5f3c51c18dca57349ad1110798d69e7b52c1577787ea596092d6e",
+  "verdict": "supported",
+  "reason": "Livy 24.28 [9] says it: \"cum saepe acta res esset magnis certaminibus, postremo, quia belli cum Romanis gerendi ratio nulla apparebat, pacem fieri placuit\", which gives the repeated, heated debate, the reason and the decision. That it came after the ruler's death is in 24.27 [5] (\"the commotion raised at Syracuse by the death of the tyrants\"), and the hook says no more than 24.28 [9].",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

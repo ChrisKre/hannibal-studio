@@ -1,0 +1,8 @@
+{
+  "fact": "livy-peoples-who-went-over",
+  "hash": "d83b83711e14d64b996d9b39d8e81ebde6b1fd1c17a80c3de0e69ab556a457c2",
+  "verdict": "supported",
+  "reason": "Livy 22.61 [11]-[12] lists every people named, with the same limits (\"Apulorum pars\", \"Samnites praeter Pentros\", \"Graecorum omnis ferme ora\", \"Cisalpini omnes Galli\"). Section [10] says the allies' loyalty, firm to that day, then began to waver.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

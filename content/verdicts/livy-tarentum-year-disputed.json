@@ -1,0 +1,8 @@
+{
+  "fact": "livy-tarentum-year-disputed",
+  "hash": "8c1fe58d0eceaf420c4824bc8855cb739edfe6ce08a778a08b9a404b8a2d8d86",
+  "verdict": "supported",
+  "reason": "Livy 25.11 [20] says writers differ whether the defection fell in the previous year or this one, and that more of them, and those nearer in time to the events, put it in this year.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
