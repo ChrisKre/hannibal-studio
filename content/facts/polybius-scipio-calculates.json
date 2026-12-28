@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius rejects the other writers who make Scipio a favourite of fortune: he says Scipio always acted on calculation and foresight, and let the people believe that his plans came from the gods so that his men would face danger with more courage",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-2",
+      "words": "all other writers represent him as a man favoured by fortune"
+    },
+    {
+      "source": "polybius-shuckburgh-10-2",
+      "words": "an opinion of his acting on some divine suggestion"
+    },
+    {
+      "source": "polybius-shuckburgh-10-2",
+      "words": "he invariably acted on calculation and with foresight"
+    }
+  ],
+  "hook": "Luck, gods, or a clear head? Polybius says a clear head",
+  "status": "compared",
+  "compared": {
+    "hash": "492dfa74e0cb6a01a5b22eb20f8442074e772778870fe4125ec3a1bdf103dadc"
+  }
+}

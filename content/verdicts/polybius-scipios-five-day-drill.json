@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-scipios-five-day-drill",
+  "hash": "c289f9bfd63cfdba47c46ae4c7e9de10511f160de21aaed7456c954efc81069d",
+  "verdict": "supported",
+  "reason": "10.20 gives all five days in this order, the fleet training at sea, the townspeople making weapons, and the \"workshop of war\" comparison (which Polybius credits to Xenophon).",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

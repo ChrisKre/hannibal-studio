@@ -1,0 +1,8 @@
+{
+  "fact": "livy-scipio-and-the-snake",
+  "hash": "03054c2805aeef1b2146b9151c8166c0b3f321e277729bffec36349f06f078fe",
+  "verdict": "supported",
+  "reason": "Livy 26.19 [7]-[8] gives the Alexander comparison (\"et vanitate et fabula parem\"), the huge snake often seen in the bedroom, and Scipio neither denying nor openly affirming.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

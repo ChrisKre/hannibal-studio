@@ -1,0 +1,19 @@
+{
+  "claim": "Livy reports a tale, which he calls as empty as the one told of Alexander the Great, that Scipio was fathered by a huge snake often seen in his mother's bedroom; Scipio neither denied such stories nor openly confirmed them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-19",
+      "words": "et vanitate et fabula parem, anguis immanis concubitu conceptum"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "nec abnuendi tale quicquam nec palam adfirmandi"
+    }
+  ],
+  "hook": "A snake for a father? Scipio does not say no",
+  "status": "compared",
+  "compared": {
+    "hash": "ff96ef0c292633c811618fcee63bd375ce3acdf96fe84cfaff758dc6ffec0d33"
+  }
+}

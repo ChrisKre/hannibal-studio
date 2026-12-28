@@ -8,18 +8,47 @@
   },
   "question": "Wie nimmt Scipio Karthagos Stadt in Spanien?",
   "events": [
-    "new-carthage-falls"
+    "scipio-plans-against-new-carthage",
+    "scipio-at-the-walls-of-new-carthage",
+    "new-carthage-falls",
+    "scipio-and-the-captives-of-new-carthage",
+    "scipio-drills-at-new-carthage"
   ],
   "threads": [
     "scipio-learns",
     "spain"
   ],
-  "gaps": [
-    "Scipio's plan and the lagoon (Polybius 10.8-10.14 are in the library): no facts yet"
-  ],
   "seen": {
     "outline": [
-      "new-carthage-stormed"
+      "appian-new-carthage-engines",
+      "appian-scipio-takes-a-ladder",
+      "livy-allucius-gets-his-bride",
+      "livy-generals-play-down-the-loss",
+      "livy-ladders-too-short",
+      "livy-lagoon-north-wind",
+      "livy-one-city-all-spain",
+      "livy-quarrel-over-the-wall-crown",
+      "livy-writers-disagree-on-new-carthage",
+      "new-carthage-gate-hacked",
+      "new-carthage-ladder-party",
+      "new-carthage-ladders-break",
+      "new-carthage-lagoon-party",
+      "new-carthage-second-assault",
+      "new-carthage-sortie",
+      "new-carthage-stormed",
+      "polybius-craftsmen-promised-freedom",
+      "polybius-fishermen-know-the-lagoon",
+      "polybius-girl-given-to-her-father",
+      "polybius-hostages-get-gifts",
+      "polybius-only-laelius-knows",
+      "polybius-poseidon-in-a-dream",
+      "polybius-scipio-writes-to-philip",
+      "polybius-scipios-five-day-drill",
+      "polybius-seven-days-to-new-carthage",
+      "polybius-three-armies-ten-days-away",
+      "polybius-why-new-carthage",
+      "polybius-wife-of-mandonius",
+      "scipio-behind-three-shields"
     ]
   }
 }

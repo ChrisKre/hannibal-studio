@@ -1,0 +1,15 @@
+{
+  "claim": "Livy has Scipio tell his men before New Carthage that they will attack the walls of one city, but in that one city will take all Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-43",
+      "words": "in una urbe universam ceperitis Hispaniam"
+    }
+  ],
+  "hook": "\"In one city you will take all Spain\"",
+  "status": "compared",
+  "compared": {
+    "hash": "ad2283e3396ae5b317753e96dbec3ac45c58135b5a3fb54ae8f97a31490223e1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says Scipio told his mother he had dreamt twice that he and his brother Lucius came home elected aediles; he then stood beside his brother, and both were elected; Polybius says there had been no dream at all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-4",
+      "words": "he had seen the same dream twice"
+    },
+    {
+      "source": "polybius-shuckburgh-10-5",
+      "words": "both brothers returned home Aediles designate"
+    },
+    {
+      "source": "polybius-shuckburgh-10-5",
+      "words": "in point of fact there was no dream at all"
+    }
+  ],
+  "hook": "Scipio tells his mother a dream he never had",
+  "status": "compared",
+  "disputed_by": [
+    "livy-scipio-old-enough"
+  ],
+  "compared": {
+    "hash": "232a84b7d5ea9e76217f3da819a8e4a75ead4fb491d1b67c7fa6804608958dfc"
+  }
+}

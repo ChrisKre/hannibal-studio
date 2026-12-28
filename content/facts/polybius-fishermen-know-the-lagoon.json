@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Scipio had found out from fishermen that the lagoon at New Carthage was shallow and in most places could be waded, and that the water usually drew back every day towards evening",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "certain fishermen who had worked there he had ascertained that the lagoon was quite shallow"
+    },
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "the water ebbed every day towards evening"
+    }
+  ],
+  "hook": "Fishermen tell Scipio the secret of the lagoon",
+  "status": "compared",
+  "compared": {
+    "hash": "f8054fccac780fd4b5ba834467fd295422b5731971c966d42143ffe05307281b"
+  }
+}

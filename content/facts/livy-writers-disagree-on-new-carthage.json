@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the writers disagree on nearly every number at New Carthage: about three hundred hostages or 3,724, a garrison of ten, seven or not more than two thousand, some sixty captured dart-throwers in Silenus or nineteen thousand in Valerius Antias; there is no limit to lying, he says",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-26-49",
+      "words": "alibi trecentos ferme, alibi tria milia septingentos viginti quattuor"
+    },
+    {
+      "source": "livy-latin-26-49",
+      "words": "alius decem, alius septem, alius haud plus quam duum milium"
+    },
+    {
+      "source": "livy-latin-26-49",
+      "words": "ad sexaginta captos scripserim, si auctorem Graecum sequar Silenum"
+    },
+    {
+      "source": "livy-latin-26-49",
+      "words": "maiorum scorpionum sex milia, minorum tredecim milia; adeo nullus mentiendi modus est"
+    }
+  ],
+  "hook": "Sixty machines or nineteen thousand? Livy loses patience",
+  "status": "compared",
+  "compared": {
+    "hash": "407379be8d62a8353c69e867d122c9e99ae25338ba923ca7004469e5b4305f1e"
+  }
+}

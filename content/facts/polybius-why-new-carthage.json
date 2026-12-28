@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio learnt that New Carthage held most of the Carthaginians' money and war material and the hostages from all of Iberia, had a harbour fit for a fleet, and was guarded by only about a thousand fighting men, since nobody imagined that anyone would attack it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "a harbour suitable for a fleet"
+    },
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "the bulk of their money and war material in it, as well as their hostages"
+    },
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "only amounted to a thousand"
+    }
+  ],
+  "hook": "Carthage's treasure house in Spain has a thousand guards",
+  "status": "compared",
+  "compared": {
+    "hash": "4f1ff9a5fff638e9160cabbc05dcdb6c51bed59cc316dde66bab31bc7680cd6c"
+  }
+}

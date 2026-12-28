@@ -1,0 +1,23 @@
+{
+  "title": "Scipio lands in Spain and goes to Tarraco",
+  "facts": [
+    "livy-scipio-lands-at-emporiae",
+    "livy-scipio-honours-marcius"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-takes-command-in-spain"
+  ],
+  "before": [
+    "new-carthage-falls"
+  ]
+}

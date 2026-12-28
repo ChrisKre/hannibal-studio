@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the vote for Scipio a sudden silence fell and people asked themselves whether favour had counted more than reason; what troubled them most was his age, and some dreaded sending him to make war among the graves of his father and his uncle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-18",
+      "words": "silentium subito ortum et tacita cogitatio quidnam egissent"
+    },
+    {
+      "source": "livy-latin-26-18",
+      "words": "aetatis maxime paenitebat"
+    },
+    {
+      "source": "livy-latin-26-18",
+      "words": "ubi inter sepulcra patris patruique res gerendae essent"
+    }
+  ],
+  "hook": "First the cheers, then the silence",
+  "status": "compared",
+  "compared": {
+    "hash": "738a8dfbf68b98ce0a432825643f401f0339ad47fa672ec393c1819a5a4769aa"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Scipio promised gold crowns to those who mounted the wall before the rest, and told his men that Poseidon had appeared to him in his sleep, suggested the plan and promised help that all would see",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-11",
+      "words": "promising crowns of gold to those who first mounted the walls"
+    },
+    {
+      "source": "polybius-shuckburgh-10-11",
+      "words": "Poseidon had appeared to him in his sleep"
+    }
+  ],
+  "hook": "Gold crowns, and a promise from the god of the sea",
+  "status": "compared",
+  "compared": {
+    "hash": "e44bcfecf7da3c4237f1f291f1192257cda3dd4ab42e30fcb0d0ebc5b663446e"
+  }
+}

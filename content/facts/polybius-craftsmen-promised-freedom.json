@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio let the citizens of New Carthage go home, and told about two thousand craftsmen that they were public slaves of Rome for now, but would be free after the war with Carthage if they worked loyally",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-17",
+      "words": "allowed them all to depart to their own houses"
+    },
+    {
+      "source": "polybius-shuckburgh-10-17",
+      "words": "he promised them their freedom"
+    },
+    {
+      "source": "polybius-shuckburgh-10-17",
+      "words": "their whole number being about two thousand"
+    }
+  ],
+  "hook": "Work for Rome until the war is won, then go free",
+  "status": "compared",
+  "compared": {
+    "hash": "a2bfa8fa6f5b18c88daf178ee6512f9afd780eeaffee94bfc996ddd8c0cfa6f9"
+  }
+}

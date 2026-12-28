@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says a centurion, Quintus Trebellius, and a man of the fleet, Sextus Digitius, both claimed the crown for climbing the wall of New Carthage before anyone else; soldiers and seamen almost came to blows, so Scipio declared that both had climbed it at the same time and gave each a crown",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-48",
+      "words": "Q. Trebellius, centurio legionis quartae, et Sex. Digitius"
+    },
+    {
+      "source": "livy-latin-26-48",
+      "words": "ea contentio cum prope seditionem veniret"
+    },
+    {
+      "source": "livy-latin-26-48",
+      "words": "pariter in murum escendisse"
+    }
+  ],
+  "hook": "Two men claim the same crown, and both get it",
+  "status": "compared",
+  "compared": {
+    "hash": "a9dd686467c572aec892ff0b8fe19ce20578e8a588ea5a34c6c9919f14b380f8"
+  }
+}

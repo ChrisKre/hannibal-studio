@@ -639,6 +639,185 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.2": {
+      "date": "2026-12-28",
+      "hash": "eb1c77762af9247be06822cb52b616b4b99c24a7e9b31ec0b69999711cce6620",
+      "facts": [
+        "polybius-scipio-calculates"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.3": {
+      "date": "2026-12-28",
+      "hash": "12471e30f0d5df9ef6e0123bfba4eeb593f61f74c45e462080561da8659bb2ee",
+      "facts": [],
+      "covered": [
+        "son-saves-father"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.4": {
+      "date": "2026-12-28",
+      "hash": "454d144e91972a5e057f3f62988d7cfef1d739ef51bf1f49c68d69b8e44c333c",
+      "facts": [
+        "polybius-scipio-elected-with-his-brother"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.5": {
+      "date": "2026-12-28",
+      "hash": "78a2a8293b6b2474396f9c0d99270f83de72c87c9100f3f72af581c4ddfed282",
+      "facts": [
+        "polybius-scipio-elected-with-his-brother"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.6": {
+      "date": "2026-12-28",
+      "hash": "5654cbd29f52caf84115a3267b4f9941061b346a0f2fe50e4193d06b2aaf680a",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.7": {
+      "date": "2026-12-28",
+      "hash": "c27876d4f8633889a9f2d9f05d80d837337aa58b415599c400ed771dcde07472",
+      "facts": [
+        "polybius-three-armies-ten-days-away"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.8": {
+      "date": "2026-12-28",
+      "hash": "4ee9d0a6379e21d1d43f55ac6bc424ec91bd661c99f0d00510ddfd9f33404b97",
+      "facts": [
+        "polybius-fishermen-know-the-lagoon",
+        "polybius-only-laelius-knows",
+        "polybius-three-armies-ten-days-away",
+        "polybius-why-new-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.9": {
+      "date": "2026-12-28",
+      "hash": "1518813fad88aae03ad8b96a03b5ac82a2059b6c35879dd0bed72c5cf060cca8",
+      "facts": [
+        "polybius-only-laelius-knows",
+        "polybius-scipio-writes-to-philip",
+        "polybius-seven-days-to-new-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.10": {
+      "date": "2026-12-28",
+      "hash": "3d463782f43878ce2f020603f2afebed3d5eb4158824bb46de4be883f70a51db",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.11": {
+      "date": "2026-12-28",
+      "hash": "c8d8bda5048138c092a951e4900cce590f77e74babfbb3a5fab40e525693013a",
+      "facts": [
+        "polybius-poseidon-in-a-dream"
+      ],
+      "covered": [
+        "new-carthage-wall-circuit"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.12": {
+      "date": "2026-12-28",
+      "hash": "f24eae2e02cdb47a79f6b50f56f868ebe4b8ee015e78a6dcfb68a917c084e3b2",
+      "facts": [],
+      "covered": [
+        "new-carthage-ladder-party",
+        "new-carthage-sortie"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.13": {
+      "date": "2026-12-28",
+      "hash": "acc2d08458764ecc00e9d066dfc1fdda694ed199b6e659decb0ae42f7c582cfb",
+      "facts": [],
+      "covered": [
+        "new-carthage-ladders-break",
+        "new-carthage-second-assault",
+        "scipio-behind-three-shields"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.14": {
+      "date": "2026-12-28",
+      "hash": "39370b80ab1922f37c20c9d0f39f836db776298ccd5ebf37e0f49f1a19df3183",
+      "facts": [],
+      "covered": [
+        "new-carthage-gate-hacked",
+        "new-carthage-lagoon-party",
+        "new-carthage-second-assault"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.15": {
+      "date": "2026-12-28",
+      "hash": "84f4fc5a52136009b2dac8965a42048ac66427968d3e3765769b110e08df0afc",
+      "facts": [],
+      "covered": [
+        "new-carthage-gate-hacked",
+        "new-carthage-stormed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.16": {
+      "date": "2026-12-28",
+      "hash": "700d392b564c8ecadf1962f20bc73e0f3a96c84724b91f77742adcb677c47d56",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.17": {
+      "date": "2026-12-28",
+      "hash": "c66b18a6051f5498fe8e847c8a1896386fb011de50f4b414b39026cba170712a",
+      "facts": [
+        "polybius-craftsmen-promised-freedom"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.18": {
+      "date": "2026-12-28",
+      "hash": "24302f4b7f975c28a8deb0c942a2b21f64770770c241844d2243d20d5adad193",
+      "facts": [
+        "polybius-hostages-get-gifts",
+        "polybius-wife-of-mandonius"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.19": {
+      "date": "2026-12-28",
+      "hash": "822f4f440dace917fc3b1de2c333157b00e8cff6145165019f7d1c0672adc3ab",
+      "facts": [
+        "polybius-girl-given-to-her-father"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.20": {
+      "date": "2026-12-28",
+      "hash": "5c76c619a331ceca84d7ba2a89caa3da1c4dcca1dd1acd760f20022e9fdc0573",
+      "facts": [
+        "polybius-scipios-five-day-drill"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

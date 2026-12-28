@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the wife of Mandonius begged Scipio to protect the captive women better than the Carthaginians had; he thought she meant food, until she told him he misunderstood; then he wept and promised to guard them like his own sisters and daughters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "the wife of Mandonius, brother of Andobalus king of the"
+    },
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "if you think that we are asking you for food"
+    },
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "as he would over his own sisters and daughters"
+    }
+  ],
+  "hook": "She is not asking for food",
+  "status": "compared",
+  "compared": {
+    "hash": "bc2d1fdfd5be189fe643a4b25afcc97a379178aee193c13c2cf5fc321ee61523"
+  }
+}

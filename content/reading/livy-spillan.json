@@ -2177,6 +2177,139 @@
         "livy-capua-leaders-punished"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.17": {
+      "date": "2026-12-28",
+      "hash": "aa3e434d56dd8b8958f00acf3ceab9318d1eae506dcf38f135df05a54c451e85",
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.18": {
+      "date": "2026-12-28",
+      "hash": "15643087a962a36cb2ad38be92cb4b380898f1250dd4e10415dde7e840d2b3e9",
+      "facts": [
+        "livy-nobody-dares-take-spain",
+        "livy-rome-worries-about-its-choice"
+      ],
+      "covered": [
+        "scipio-chosen-for-spain"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.19": {
+      "date": "2026-12-28",
+      "hash": "8d2e27d8933308e1d85a42e7e334ea6caa7c2dfe96315313fdb947e1eac1d703",
+      "facts": [
+        "livy-scipio-alone-on-the-capitol",
+        "livy-scipio-and-the-snake",
+        "livy-scipio-lands-at-emporiae"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.20": {
+      "date": "2026-12-28",
+      "hash": "ecf85b570b8d6ac7b7ede75eb47e462154885414806979ab8e2aa7c81e77e04f",
+      "facts": [
+        "livy-scipio-honours-marcius"
+      ],
+      "covered": [],
+      "note": "Scipio's winter (#552). Left unwritten: the Carthaginian fleet before Tarentum (7-11), for episode 20."
+    },
+    "26.41": {
+      "date": "2026-12-28",
+      "hash": "f643f9b17a852439f6301d669fdba5c13b3d52a0e32029de51dd677b0e8c58b0",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.42": {
+      "date": "2026-12-28",
+      "hash": "ea52616bbeb9a34ae38324f8d7810809713c03c2d75c5549bff96884a0f27d65",
+      "facts": [
+        "polybius-seven-days-to-new-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.43": {
+      "date": "2026-12-28",
+      "hash": "75c404d3f93124a835172dbd099f8eb9969f27f2ce0ef119103d923b340cc459",
+      "facts": [
+        "livy-one-city-all-spain"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.44": {
+      "date": "2026-12-28",
+      "hash": "65e1303e712f66b33eb16579d1c6ef7eff266d93a574364d2f7545309be02cad",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.45": {
+      "date": "2026-12-28",
+      "hash": "9ab06755a5a9aa02e0dcfc2dc3e7ab133cf9ab062fb68d9fa628d366afe5f4a7",
+      "facts": [],
+      "covered": [
+        "livy-ladders-too-short",
+        "livy-lagoon-north-wind"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.46": {
+      "date": "2026-12-28",
+      "hash": "f78aed9be1226ebe9eb8f3cf2127231a3b1f31b80fabd8d8e9e6fd3808779dbe",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.47": {
+      "date": "2026-12-28",
+      "hash": "c419a3f4d3eadfef07e21a3ea302ca2b0a71d2cee1adc8f2c4786dada2eb3d3c",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.48": {
+      "date": "2026-12-28",
+      "hash": "769d342518a05d892ef8a651cebeae6614fc5404a47c9b41804128fea6dc5829",
+      "facts": [
+        "livy-quarrel-over-the-wall-crown"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.49": {
+      "date": "2026-12-28",
+      "hash": "2d9063505b7c0a181103d67d8e097322cc2a815e89a2c01b133650705f4fd6d9",
+      "facts": [
+        "livy-writers-disagree-on-new-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.50": {
+      "date": "2026-12-28",
+      "hash": "24bd891078ce2692fdb72df7464441ebdd6c65f4529cd02f7abbae8ab66c5e9f",
+      "facts": [
+        "livy-allucius-gets-his-bride"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.51": {
+      "date": "2026-12-28",
+      "hash": "6c8703ba8f33a380e593ad03ebd190b2aeec668702b36de957d268369ab5cc29",
+      "facts": [
+        "livy-generals-play-down-the-loss"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

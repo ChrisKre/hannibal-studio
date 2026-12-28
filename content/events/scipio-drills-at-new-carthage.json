@@ -1,0 +1,27 @@
+{
+  "title": "Scipio drills army and fleet at New Carthage",
+  "facts": [
+    "polybius-scipios-five-day-drill",
+    "livy-generals-play-down-the-loss"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "new-carthage",
+    "sure": "stated",
+    "from": [
+      "polybius-scipios-five-day-drill"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-and-the-captives-of-new-carthage"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says historians credited the gods and fortune with the taking of New Carthage, although Scipio himself set out in a letter to Philip that he had undertaken the attack upon calculation",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "but to the gods and to Fortune"
+    },
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "Publius himself in a letter addressed to Philip has distinctly set forth"
+    }
+  ],
+  "hook": "Scipio explains in a letter that it was planned",
+  "status": "compared",
+  "compared": {
+    "hash": "6cd638d7308bb1373133c2cefb147ba399f01cd678d63119c9189588da05dc7a"
+  }
+}

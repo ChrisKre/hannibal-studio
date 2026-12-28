@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio marched with twenty-five thousand foot and two thousand five hundred horse, and pitched his camp north of New Carthage on the seventh day, while Laelius went there by sea; Livy counts the seven days from the Ebro",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "twenty-five thousand infantry and two thousand five hundred cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "on the seventh day he pitched his camp on the north of the town"
+    },
+    {
+      "source": "livy-latin-26-42",
+      "words": "septimo die ab Hibero Carthaginem ventum est simul terra marique"
+    }
+  ],
+  "hook": "On the seventh day the army stands before the town",
+  "status": "compared",
+  "compared": {
+    "hash": "cc2d85e3a418ebe6a1fd2bdcc1e4afc18ab98f062cef7621f719a5c01cf0c0a7"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-writers-disagree-on-new-carthage",
+  "hash": "abae1e67979bc2b597157c8f3f2aaf22e9ef9ed69ac6b8d8ddffb9ab29df1a67",
+  "verdict": "supported",
+  "reason": "Livy 26.49 [1]-[3] and [6] give all the figures (19,000 is the sum of Antias' 6,000 larger and 13,000 smaller scorpions) and \"adeo nullus mentiendi modus est\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

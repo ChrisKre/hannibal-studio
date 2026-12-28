@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says the tribunes opposed Scipio's bid to be aedile, because he had not reached the lawful age; he answered that if all the citizens wanted to make him aedile he was old enough, and the tribunes gave up; his colleague was Marcus Cornelius Cethegus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-2",
+      "words": "aedilis curulis fuit eo anno cum M. Cornelio Cethego P. Cornelius Scipio"
+    },
+    {
+      "source": "livy-latin-25-2",
+      "words": "quod nondum ad petendum legitima aetas esset"
+    },
+    {
+      "source": "livy-latin-25-2",
+      "words": "aedilem facere volunt, satis annorum habeo"
+    }
+  ],
+  "hook": "\"If all the citizens want me, I am old enough\"",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-scipio-elected-with-his-brother"
+  ],
+  "compared": {
+    "hash": "025b11df8abb19b705ccc7e3d1a2f6dcf8f8d1645d4271103871ae0e515cb05c"
+  }
+}
