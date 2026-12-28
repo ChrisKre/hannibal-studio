@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Compsa",
+  "names": {
+    "livy": "Compsa"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "Its party of friends of Rome led the town until Hannibal came (Livy 23.1); an ally of Rome by the common reading."
+  }
+}

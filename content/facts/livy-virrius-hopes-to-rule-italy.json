@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Vibius Virrius, one of the envoys on their way home from the consul, argued that Capua could now win back the land Rome had taken and even gain the rule of Italy, since Hannibal would go home to Africa once he had won",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-6",
+      "words": "unus ex iis, Vibius Virrius, tempus venisse ait quo Campani non agrum solum ab Romanis quondam per iniuriam ademptum recuperare, sed imperio etiam Italiae potiri possint"
+    },
+    {
+      "source": "livy-latin-23-6",
+      "words": "cum ipse confecto bello Hannibal victor in Africam decedat exercitumque deportet, Italiae imperium Campanis relinquatur"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal will win and go home, and Italy will be ours",
+  "status": "compared",
+  "compared": {
+    "hash": "bdb1d8bd3526ef410acc1dcbc8812be2501f5f2c1df5973f1520e238c5edf033"
+  }
+}

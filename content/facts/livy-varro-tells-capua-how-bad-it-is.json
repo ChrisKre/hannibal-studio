@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says envoys from Capua found the consul at Venusia with a few half-armed men and offered all that the war needed; he laid the disaster too bare and made them think less of him, telling them that legions, horsemen, arms and money were gone and that Capua must all but take up the war on Rome's behalf",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-5",
+      "words": "Venusiae cum paucis ac semiermibus consulem invenerunt"
+    },
+    {
+      "source": "livy-latin-23-5",
+      "words": "auxit rerum suarum suique contemptum consul nimis detegendo cladem nudandoque"
+    },
+    {
+      "source": "livy-latin-23-5",
+      "words": "non iuvetis nos in bello oportet, Campani, sed paene bellum pro nobis suscipiatis"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The consul lays the disaster bare, and Capua thinks less of him",
+  "status": "compared",
+  "compared": {
+    "hash": "cd50952c002e994a20185a99f2fe3cee2951a2e39bb89bbc81f3193daec033b3"
+  }
+}

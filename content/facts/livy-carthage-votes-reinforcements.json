@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says few were moved by Hanno; the senate of Carthage voted to send Hannibal four thousand Numidians and forty elephants, and Mago was to go to Spain to hire twenty thousand foot and four thousand horse for the armies in Italy and Spain, but it was all done slowly",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-13",
+      "words": "haud multos movit Hannonis oratio"
+    },
+    {
+      "source": "livy-latin-23-13",
+      "words": "quattuor milia Numidarum in supplementum mitterentur et quadraginta elephanti"
+    },
+    {
+      "source": "livy-latin-23-13",
+      "words": "in Hispaniam praemissus est ad conducenda viginti milia peditum, quattuor milia equitum, quibus exercitus qui in Italia quique in Hispania erant supplerentur"
+    },
+    {
+      "source": "livy-latin-23-14",
+      "words": "segniter otioseque gesta"
+    }
+  ],
+  "hook": "Carthage votes for help, and then takes its time",
+  "status": "compared",
+  "compared": {
+    "hash": "4259f20f3452eb73f6b9594931c0ee01673a056058fa91e6d52cdf1690e697f8"
+  }
+}

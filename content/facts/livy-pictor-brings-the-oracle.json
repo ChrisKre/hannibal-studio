@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Quintus Fabius Pictor came back to Rome from Delphi and read out the oracle's answer: which gods to pray to and how, that victory in the war would then be the Roman people's, and that they should send Apollo a gift from the gains and keep wantonness away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-11",
+      "words": "Q. Fabius Pictor legatus a Delphis Romam rediit responsumque ex scripto recitavit"
+    },
+    {
+      "source": "livy-latin-23-11",
+      "words": "victoriaque duelli populi Romani erit"
+    },
+    {
+      "source": "livy-latin-23-11",
+      "words": "Pythio Apollini re publica vestra bene gesta servataque e lucris meritis donum mittitote"
+    },
+    {
+      "source": "livy-latin-23-11",
+      "words": "lasciviam a vobis prohibetote"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Delphi tells Rome that it will win, if it behaves",
+  "status": "compared",
+  "compared": {
+    "hash": "a938221e418e1d9a18cde9d69fa401a0ce24b19badde240bf32d50144ffc9568"
+  }
+}

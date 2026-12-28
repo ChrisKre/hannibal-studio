@@ -1,0 +1,42 @@
+{
+  "title": "Compsa opens its gates to Hannibal",
+  "facts": [
+    "livy-compsa-given-up",
+    "livy-mago-sent-to-collect-towns"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "compsa",
+    "sure": "stated",
+    "from": [
+      "livy-compsa-given-up"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "after-cannae-no-march-on-rome"
+  ],
+  "before": [
+    "hannibal-tries-naples"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "compsa",
+      "holder": "carthage",
+      "facts": [
+        "livy-compsa-given-up"
+      ]
+    }
+  ]
+}

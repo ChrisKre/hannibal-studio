@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Marcellus drew up his men behind three closed gates of Nola and left the walls empty; when Hannibal's men went for siege gear and came up to the walls, the Romans burst out, first from the middle gate and then from the two beside it, while the baggage servants added their shouts",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-16",
+      "words": "ad tris portas in hostes versas tripertito exercitum instruxit"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "nec armatus quisquam in muris esset"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "patefacta repente porta Marcellus signa canere clamoremque tolli ac pedites primum, deinde equites, quanto maximo possent impetu in hostem erumpere iubet"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "cum duabus circa portis P. Valerius Flaccus et C. Aurelius legati in cornua hostium erupere"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "addidere clamorem lixae calonesque"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "No man on the walls, no army outside, and then the Romans burst out",
+  "status": "compared",
+  "compared": {
+    "hash": "370a4a2a85bc94e40de1701bebb3d54592fbc616182e54faae3928ddb52dae25"
+  }
+}

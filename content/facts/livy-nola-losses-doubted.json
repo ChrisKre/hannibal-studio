@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says some writers give 2,800 enemies killed at Nola against no more than five hundred Romans, but he hardly dares to vouch for it; however big the victory, he thinks the day mattered greatly, because not being beaten by Hannibal was harder then than beating him was later",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-23-16",
+      "words": "vix equidem ausim adfirmare, quod quidam auctores sunt, duo milia et octingentos hostium caesos non plus quingentis Romanorum amissis"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "non vinci enim ab Hannibale difficilius fuit quam postea vincere"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "At Nola, not losing to Hannibal already counts as a victory",
+  "status": "compared",
+  "compared": {
+    "hash": "6118cd7e1b260be61aa7f217a5304d27d64a2ea31ab71f372147b8795c460aa0"
+  }
+}

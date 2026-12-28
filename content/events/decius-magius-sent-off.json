@@ -1,0 +1,20 @@
+{
+  "title": "Decius Magius is led out of Capua in chains",
+  "facts": [
+    "livy-decius-magius-taken-away",
+    "livy-magius-reaches-egypt"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-enters-capua"
+  ]
+}

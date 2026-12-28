@@ -1,0 +1,38 @@
+{
+  "title": "Acerrae flees in the night and is burnt",
+  "facts": [
+    "livy-acerrae-slips-away"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "acerrae",
+    "sure": "stated",
+    "from": [
+      "livy-acerrae-slips-away"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-sallies-at-nola"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "acerrae",
+      "holder": "carthage",
+      "facts": [
+        "livy-acerrae-slips-away"
+      ]
+    }
+  ]
+}

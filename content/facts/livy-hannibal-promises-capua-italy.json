@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Hannibal thanked the senate of Capua for choosing his friendship over the alliance with Rome and promised that Capua would soon be the head of all Italy, from which the Roman people too would take its law",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-10",
+      "words": "gratias egit Campanis quod amicitiam suam Romanae societati praeposuissent"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "pollicitus est brevi caput Italiae omni Capuam fore iuraque inde cum ceteris populis Romanum etiam petiturum"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal promises Capua the rule over Rome itself",
+  "status": "compared",
+  "compared": {
+    "hash": "751dc3a50b4d7a76a76542476ca5618f9a2de56eb9d48fffd6d6ccc3ca95a8fc"
+  }
+}

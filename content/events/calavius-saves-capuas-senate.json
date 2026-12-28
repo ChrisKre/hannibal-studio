@@ -1,0 +1,33 @@
+{
+  "title": "Calavius locks up the senate of Capua and saves it",
+  "facts": [
+    "livy-calavius-locks-up-the-senate",
+    "livy-calavius-lets-the-people-judge"
+  ],
+  "who": [
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-calavius-locks-up-the-senate"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ],
+  "before": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

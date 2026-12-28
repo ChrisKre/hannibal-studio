@@ -1,0 +1,33 @@
+{
+  "title": "Nola's senate calls in Marcellus",
+  "facts": [
+    "livy-nola-senate-plays-for-time",
+    "livy-bantius-won-by-marcellus"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "where": {
+    "place": "nola",
+    "sure": "stated",
+    "from": [
+      "livy-nola-senate-plays-for-time"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "before": [
+    "marcellus-sallies-at-nola"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

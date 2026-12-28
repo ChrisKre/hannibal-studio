@@ -885,6 +885,182 @@
         "livy-false-deserters"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.1": {
+      "date": "2026-12-28",
+      "hash": "ee52780aebaabe8a540ca624ea29f38b10dd739d5bafbfb31e42ea9a3b6dd1e4",
+      "facts": [
+        "livy-ambush-before-naples",
+        "livy-compsa-given-up",
+        "livy-mago-sent-to-collect-towns"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.2": {
+      "date": "2026-12-28",
+      "hash": "312d705f8aac5754192c0fca9ef31c8e3694e0b983725b15a1851f5891a637c9",
+      "facts": [
+        "livy-calavius-locks-up-the-senate"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.3": {
+      "date": "2026-12-28",
+      "hash": "d2b6d331ef20a8dd4bf3725f3f1365f175a9707b3efae64451f45b6a6aaf001d",
+      "facts": [
+        "livy-calavius-lets-the-people-judge"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.4": {
+      "date": "2026-12-28",
+      "hash": "fdf12520d4eda74c614cdcc87fb4cd1369ca13dd8037ae6e1e7b9ec4ed357a59",
+      "facts": [],
+      "covered": [
+        "livy-capua-held-by-marriages"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.5": {
+      "date": "2026-12-28",
+      "hash": "f32b69ea83ebfd75a0d153e22a72d7239a853bd34809ee7d1ef2c6c4976136ab",
+      "facts": [
+        "livy-varro-tells-capua-how-bad-it-is"
+      ],
+      "covered": [
+        "livy-capua-rights-before-cannae"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.6": {
+      "date": "2026-12-28",
+      "hash": "2c1160384af927172b4abffd4d02da0c02495349080a27ad0c1cd45e675cf38f",
+      "facts": [
+        "livy-capua-asks-for-a-consul-doubted",
+        "livy-virrius-hopes-to-rule-italy"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.7": {
+      "date": "2026-12-28",
+      "hash": "c98f2b823c4919ea13d1cb955e0ac04e644fbc79e19887ac4ca86d1e9e24275e",
+      "facts": [
+        "livy-capua-comes-out-to-see-hannibal",
+        "livy-capua-treaty-terms",
+        "livy-decius-magius-taken-away",
+        "livy-romans-killed-in-the-baths"
+      ],
+      "covered": [
+        "capua-treaty"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.8": {
+      "date": "2026-12-28",
+      "hash": "3dd119200c0c6329184ae55b483c2ff4087761c4de15bc227e8c136ccd65b717",
+      "facts": [
+        "livy-young-calavius-and-the-sword"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.9": {
+      "date": "2026-12-28",
+      "hash": "eaca6b0bfcd3565112673c257c44411959eca1ade4c8876f58add46cd6197d17",
+      "facts": [
+        "livy-young-calavius-and-the-sword"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.10": {
+      "date": "2026-12-28",
+      "hash": "162ab2a3de68a1993f52a5ee6696c655cd3bc5f7787e7686181feba67798c05b",
+      "facts": [
+        "livy-decius-magius-taken-away",
+        "livy-hannibal-promises-capua-italy",
+        "livy-magius-reaches-egypt"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.11": {
+      "date": "2026-12-28",
+      "hash": "fdfef119fa5fd556300b38bc331bb0abc974df59e76f2e6699afcbe2bd85dcd9",
+      "facts": [
+        "livy-pictor-brings-the-oracle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.12": {
+      "date": "2026-12-28",
+      "hash": "04be524baba2e7242f9dd2c2154b87135c88490c04a8fd985f56ecd9f69b31c0",
+      "facts": [
+        "livy-hanno-asks-mago",
+        "livy-hanno-mocks-the-requests"
+      ],
+      "covered": [
+        "mago-pours-the-rings"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.13": {
+      "date": "2026-12-28",
+      "hash": "a631dc7eef5ef4a51208ea384c7fdb88ed5c2bc31ba863571597ecf9a93005a5",
+      "facts": [
+        "livy-carthage-votes-reinforcements",
+        "livy-hanno-asks-mago"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.14": {
+      "date": "2026-12-28",
+      "hash": "016f5e022cb7512cf5f3d100ae75c44f816e6e8f49f0cdf918f0d5fdac5c69d4",
+      "facts": [
+        "livy-carthage-votes-reinforcements",
+        "livy-nola-senate-plays-for-time",
+        "livy-pera-arms-prisoners"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.15": {
+      "date": "2026-12-28",
+      "hash": "230e9647beb6eda8841834c3a9878a84cf0f3c74eeadf48e1fea5cd9da8573fa",
+      "facts": [
+        "livy-bantius-won-by-marcellus"
+      ],
+      "covered": [
+        "livy-nuceria-starved-and-burnt"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.16": {
+      "date": "2026-12-28",
+      "hash": "a88451c4361f001e1e96bd2756de0e5030a840b915ae5eb16941401b22524f03",
+      "facts": [
+        "livy-bantius-won-by-marcellus",
+        "livy-marcellus-sallies-from-nola",
+        "livy-nola-losses-doubted"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.17": {
+      "date": "2026-12-28",
+      "hash": "4036e5240dd3e71a83832d76ae70f1eabf1d3f1a2db3690b920b558f5f78a7f3",
+      "facts": [
+        "livy-acerrae-slips-away",
+        "livy-marcellus-punishes-nola"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

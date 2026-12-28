@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Hannibal left all his booty and baggage at Compsa, divided his army, and ordered Mago to take over the towns of that region that were leaving Rome and to force those that refused, while he himself marched through Campania to the sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-1",
+      "words": "ibi praeda omni atque impedimentis relictis, exercitu partito Magonem regionis eius urbes aut deficientis ab Romanis accipere aut detractantis cogere ad defectionem iubet"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "ipse per agrum Campanum mare inferum petit, oppugnaturus Neapolim, ut urbem maritimam haberet"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The army splits: Mago collects towns, Hannibal heads for the sea",
+  "status": "compared",
+  "compared": {
+    "hash": "55937fe021ddb57b7a41cb6d2b4675e324e578da258c39c39bed900e3a17d35b"
+  }
+}

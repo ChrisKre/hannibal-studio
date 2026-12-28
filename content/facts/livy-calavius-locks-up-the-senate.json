@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that in the year of Lake Trasimene Pacuvius Calavius, chief magistrate of Capua, persuaded the city's senators to let him lock them in their senate house, telling them that the commons meant to kill them and hand the city to Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-2",
+      "words": "cum eo forte anno quo res male gesta ad Trasumennum est in summo magistratu esset"
+    },
+    {
+      "source": "livy-latin-23-2",
+      "words": "per caedem senatus vacuam rem publicam tradere Hannibali ac Poenis velle"
+    },
+    {
+      "source": "livy-latin-23-2",
+      "words": "fide data egressus claudi curiam iubet, praesidiumque in vestibulo relinquit"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "A magistrate locks up his own senate, to save it",
+  "status": "compared",
+  "compared": {
+    "hash": "28885f808b113daa3a52c1f146b71599fc293ab3677b1cbe2cfe9efd3d637c93"
+  }
+}

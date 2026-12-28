@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says the people of Capua suddenly seized the Roman officers and other Roman citizens in the city and shut them up in the baths as if to guard them, where they died in the heat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-7",
+      "words": "plebs repente omnis conprehensos velut custodiae causa balneis includi iussit, ubi fervore atque aestu anima interclusa foedum in modum exspirarent"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "The Romans in Capua are locked in the baths and die there",
+  "status": "compared",
+  "compared": {
+    "hash": "daca46ee322864c8e57a0b7ac707eb509ddec6e011cb37374feceadf78d112de"
+  }
+}

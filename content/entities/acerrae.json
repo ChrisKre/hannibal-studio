@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Acerrae",
+  "names": {
+    "livy": "Acerrae"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "It refused to surrender to Hannibal (Livy 23.17); on Rome's side by the common reading."
+  }
+}

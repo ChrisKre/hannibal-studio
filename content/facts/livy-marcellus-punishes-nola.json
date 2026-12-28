@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Marcellus, once Hannibal had withdrawn, closed the gates of Nola, held an inquiry in the forum, beheaded more than seventy people for secret talks with the enemy, left the government to the senate and camped above Suessula",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-17",
+      "words": "supra septuaginta damnatos proditionis securi percussit"
+    },
+    {
+      "source": "livy-latin-23-17",
+      "words": "summa rerum senatui tradita cum exercitu omni profectus supra Suessulam castris positis consedit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Marcellus closes the gates and hunts for traitors",
+  "status": "compared",
+  "compared": {
+    "hash": "c340222a8d1fb43b35ab8c98f2c6e7d85fb62d732a09ff90b3b42d2d6a3e148d"
+  }
+}

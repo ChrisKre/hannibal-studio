@@ -1,8 +1,8 @@
 {
   "event": "capua-goes-over",
-  "hash": "8a8e4184cd086c1650792411ef2b48b4fd682170a1141266324f9af9af13359c",
+  "hash": "a2d5513fde754a3973a6d61f55a76588bd5cf3dd5a548c7ac1d82d02db812f8d",
   "verdict": "supported",
-  "reason": "Livy 23.7 [1]-[2] gives the Campanians' treaty with Hannibal, and [8]-[11] his arrival and reception in Capua. The year 216 is marked guessed, and nothing in the passages contradicts it; 23.4-23.5 and 22.61 put the revolt after Cannae.",
+  "reason": "23.7 gives the Campanians' treaty with Hannibal and names Capua, and the guessed year 216 is not contradicted by the passages, which put it after Cannae.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Nola",
+  "names": {
+    "livy": "Nola"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "Its senate stood by the alliance with Rome (Livy 23.14)."
+  }
+}
