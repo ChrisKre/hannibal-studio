@@ -1,0 +1,29 @@
+{
+  "title": "Masinissa wins back his father's kingdom and loses it to Syphax",
+  "facts": [
+    "livy-masinissa-wins-his-fathers-kingdom",
+    "livy-masinissa-lives-by-robbery",
+    "livy-masinissa-swims-for-his-life",
+    "livy-masinissa-breaks-out-with-two-hundred"
+  ],
+  "who": [
+    "masinissa",
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-meets-scipio"
+  ],
+  "before": [
+    "masinissa-joins-scipio-in-africa"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

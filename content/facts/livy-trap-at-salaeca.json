@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Masinissa rode up to the gates of Salaeca and gave way little by little until Hanno's cavalry had followed him to the hills where Scipio's horsemen were hidden; Hanno and about a thousand men were cut off and killed, and up to two thousand more were killed or captured in the pursuit",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-34",
+      "words": "cum Salaecam nomine"
+    },
+    {
+      "source": "livy-latin-29-34",
+      "words": "sed cedendo sensim impetus eorum excipiebat, donec ad tumulos tegentes Romanum equitatum pertraxit"
+    },
+    {
+      "source": "livy-latin-29-34",
+      "words": "mille fere qui primi agminis fuerant"
+    },
+    {
+      "source": "livy-latin-29-34",
+      "words": "cum ipso duce Hannone interclusi atque interfecti sunt"
+    },
+    {
+      "source": "livy-latin-29-34",
+      "words": "ad duo praeterea milia equitum aut ceperunt aut occiderunt"
+    }
+  ],
+  "hook": "Masinissa gives way, and that is the plan",
+  "status": "compared",
+  "compared": {
+    "hash": "85a0554be59d3e36162a760e321f34d7be85bbdd56d81513252d70ec50ff4759"
+  }
+}

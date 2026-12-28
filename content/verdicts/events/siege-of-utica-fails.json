@@ -1,0 +1,8 @@
+{
+  "event": "siege-of-utica-fails",
+  "hash": "4c9b8729860a28e11f88ebb397ed02bc02171d454f1cd193d04568c35415060d",
+  "verdict": "supported",
+  "reason": "29.35 [6]-[13] names Utica as the place of the failed siege and then tells of the winter camp; 204 is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "The Senate punishes the twelve colonies",
+  "facts": [
+    "livy-twelve-colonies-pay-the-price"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "twelve-colonies-refuse"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

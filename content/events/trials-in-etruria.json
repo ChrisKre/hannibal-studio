@@ -1,0 +1,22 @@
+{
+  "title": "Rome tries Etruscan nobles for dealing with Mago",
+  "facts": [
+    "livy-trials-in-etruria"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-reinforces-mago"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

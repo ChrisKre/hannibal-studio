@@ -1,0 +1,8 @@
+{
+  "event": "syphax-warns-scipio-off",
+  "hash": "bc7e0f299c70a51ec4e14ddfc13cf9bca7614c3470d51ef75bb7887c5b930a00",
+  "verdict": "supported",
+  "reason": "29.23 [4]-[10] tells the wedding and the warning, and 29.24 [1] its delivery to Scipio at Syracuse; 204 is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

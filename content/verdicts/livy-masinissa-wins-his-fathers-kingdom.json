@@ -1,0 +1,9 @@
+{
+  "fact": "livy-masinissa-wins-his-fathers-kingdom",
+  "hash": "8baddf30cd11251bac5349d4ff7a9678ac2a66521064a654a55b86ba162b18d5",
+  "verdict": "supported",
+  "reason": "29.29 [6]-[10] gives Gala's death while Masinissa fought for Carthage in Spain and the throne passing to others; 29.30 [1]-[3] gives Mauretania, the 4,000 Moors lent as escort and \"quingenti ferme Numidae\" at the kingdom's border (also the hook); 29.30 [7]-[10] gives Gala's veterans, the larger enemy army and \"recuperato regno paterno\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

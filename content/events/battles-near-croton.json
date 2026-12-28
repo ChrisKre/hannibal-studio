@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal and Sempronius fight near Croton",
+  "facts": [
+    "livy-two-battles-near-croton"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "plague-in-bruttium"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

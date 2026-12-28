@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says fear of the landed Romans emptied the country: men, women and children filled the roads and drove their cattle before them, as if Africa were being abandoned; Carthage, which had seen no Roman army but raiding fleets for almost fifty years, shut its gates and manned its walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-28",
+      "words": "mulierum puerorumque agminibus immixta, omnes passim compleverat vias, sed pecora quoque prae se agrestes agebant, ut relinqui subito Africam diceres"
+    },
+    {
+      "source": "livy-latin-29-28",
+      "words": "annis prope quinquaginta, nullum Romanum exercitum viderant praeter praedatorias classes"
+    },
+    {
+      "source": "livy-latin-29-28",
+      "words": "portaeque raptim clausae et armati in muris"
+    }
+  ],
+  "hook": "As if all Africa were leaving",
+  "status": "compared",
+  "compared": {
+    "hash": "8b64118ac02fbc3466695108b87ae2920e4c15894da8993f02060ca791e8b819"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "The country people flee, and Carthage shuts its gates",
+  "facts": [
+    "livy-africa-takes-to-the-roads"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "livy-africa-takes-to-the-roads"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-crosses-to-africa"
+  ],
+  "before": [
+    "camps-burned"
+  ]
+}
