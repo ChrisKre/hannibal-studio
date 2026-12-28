@@ -260,6 +260,8 @@ export interface Film {
   clash: Pair | null;
   /** Which unit touched which foe, and when, in a battle with a version. */
   touched: { unit: string; foe: string; t: number }[];
+  /** The steps it was worked out from: the written ones, and those that follow from who meets whom. */
+  steps: readonly BattleStep[];
   /** Units of blocks that should have fallen, but found no foe before them any more. */
   spared: string[];
   /** What went wrong or was never reached, as sentences. */
@@ -905,7 +907,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     for (const d of deaths) spared.push(d.units[0]!.id);
     for (const id of new Set(spared)) problems.push(`${spared.filter((q) => q === id).length} more of ${id} should fall, but no foe is before them any more: begin the losses earlier, or name fewer`);
   }
-  return { from, men, frames, clash, touched, spared, problems };
+  return { from, men, frames, clash, touched, steps: b.steps, spared, problems };
 }
 
 /** Worked out once for each battle as it stands: the editor resolves a scene again after every change, most of which leave its battles alone. */
@@ -963,6 +965,13 @@ export function fighters(s: Scene, t: number): Fighter[] {
   });
   const b = s.file.battles;
   return out.filter((q) => b[q.battle]!.until === undefined || t < timeOf(b[q.battle]!.until!, s.beats));
+}
+
+/** How fast a unit's standing blocks go at `t`, in block lengths a second; null while none is there. */
+export function speedOf(film: Film, unit: string, t: number): number | null {
+  const p = film.frames[Math.min(film.frames.length - 1, Math.max(0, Math.round((t - film.from) * FPS)))]!;
+  const mine = film.men.filter((m) => m.u.id === unit && m.id * N < p.length && p[m.id * N + 5]! > 0.02 && p[m.id * N + 6]! === 0);
+  return mine.length ? mine.reduce((a, m) => a + p[m.id * N + 7]!, 0) / mine.length : null;
 }
 
 /** The middle of each group's standing blocks in one battle, for the evidence lens. */

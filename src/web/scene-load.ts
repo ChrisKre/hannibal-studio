@@ -27,8 +27,9 @@ const json = async <T>(url: string): Promise<T> => {
   return (await r.json()) as T;
 };
 
-export async function loadScene(name: string, look: Look = {}): Promise<{ scene: Scene; assets: Assets; script: Script }> {
-  const file = await json<SceneFile>(`/content/scenes/${name}.json`);
+/** `given`: another version of the scene's file, shown in its place (before a change, a take of the agent's). */
+export async function loadScene(name: string, look: Look = {}, given?: SceneFile): Promise<{ scene: Scene; assets: Assets; script: Script }> {
+  const file = given ?? (await json<SceneFile>(`/content/scenes/${name}.json`));
   const [script, route] = await Promise.all([
     json<Script>(`/content/scripts/${file.script}.json`),
     file.route ? json<RouteFile>(`/data/${file.stage}.route.${file.route.id}.json`) : Promise.resolve(null),

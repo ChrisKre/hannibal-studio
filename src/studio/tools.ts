@@ -13,6 +13,7 @@ import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.
 import { momentOf, type SceneFile } from "../scene/model.ts";
 import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
+import { noteLines, readNotes } from "./notes.ts";
 import { describe, getAt, type Op, pathOf, Refused, type Who } from "./ops.ts";
 
 export interface SceneSummary {
@@ -85,7 +86,7 @@ export function inspect(root: string, scene: string, target?: string, at?: numbe
   const f = st.read(scene);
   const s = loadScene(root, scene);
   const beats = s.beats.map((b) => ({ id: b.id, start: b.start, end: b.end, text: b.text }));
-  if (!target) return { scene, outline: outline(f), beats };
+  if (!target) return { scene, outline: [...outline(f), ...noteLines([readNotes(root, `scenes/${scene}`)], true)], beats };
   const path = pathOf(f, target);
   const out: Inspection = { scene, target, value: getAt(f, path), beats };
   if (at !== undefined && path[0] === "groups") {

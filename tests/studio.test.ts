@@ -5,18 +5,18 @@
 import assert from "node:assert/strict";
 import { execFile, spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, test } from "node:test";
-import { buildFrom, type StageConfig } from "../src/map/build.ts";
 import { CHROME_FLAGS, chromePath } from "../src/map/stills.ts";
 import { sceneStills } from "../src/scene/command.ts";
-import type { SceneFile, Script } from "../src/scene/model.ts";
+import type { SceneFile } from "../src/scene/model.ts";
 import { checksInThread } from "../src/studio/checks.ts";
 import { sceneList, startStudio } from "../src/studio/serve.ts";
 import { drive } from "./drive.ts";
+import { hasChrome, inventedProject as invented, sceneFile, script } from "./invented.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const made: string[] = [];
@@ -27,68 +27,7 @@ afterEach(() => {
   while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
 });
 
-const script: Script = {
-  title: "Invented",
-  beats: [
-    { id: "eins", text: "Ein zwei drei vier – fünf sechs.", see: "Marks appear" },
-    { id: "zwei", text: "Sieben acht neun zehn elf zwölf dreizehn.", see: "Marks fall" },
-  ],
-};
-const sceneFile: SceneFile = {
-  format: 1,
-  title: "Erfunden",
-  script: "s",
-  stage: "test",
-  timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "test" },
-  camera: [
-    { at: "eins", look: [-5000, 0], width_km: 4 },
-    { at: "zwei", seconds: 2, look: [5000, 0], width_km: 16 },
-  ],
-  groups: [{ id: "g", kind: "column", element: "counter.column", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-3000, 0], [-1000, 0]], alpha: 1 }, { at: "zwei", seconds: 2, line: [[-2900, 0], [-900, 0]] }] }],
-  texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
-};
-
-/** A project folder with the real code (src/ linked), an invented built stage, a scene on it, one on a stage not built and one broken file. */
-function inventedProject(): string {
-  const dir = mkdtempSync(join(tmpdir(), "studio-editor-"));
-  made.push(dir);
-  for (const d of ["src", "node_modules"]) symlinkSync(join(ROOT, d), join(dir, d), "junction");
-  mkdirSync(join(dir, "data"));
-  for (const f of ["block-style.json", "battle-tempo.json"]) copyFileSync(join(ROOT, "data", f), join(dir, "data", f));
-  const step = 1 / 1200;
-  const [width, height] = [360, 240];
-  const z = new Float32Array(width * height).map((_, c) => {
-    const [x, y] = [(c % width) / width, Math.floor(c / width) / height];
-    return 2000 - 1600 * Math.abs(x - 0.5) * 2 - 300 * Math.exp(-((y - 0.5) ** 2) / 0.01) + 200 * y;
-  });
-  const cfg: StageConfig = {
-    projection: { lon0: 7.05, lat0: 45.0, k0: 1 },
-    stage: { west: -6000, east: 6000, south: -3375, north: 3375, cell: 50 },
-    water: { west: -9000, east: 9000, south: -6000, north: 6000, cell: 100, riverKm2: 1, plain: { radius: 500, relief: 20, km2: 50 } },
-    tiles: [],
-    saddle: { start: "invented", radius: 3000, minDepth: 50 },
-    relief: { azimuth: 315, altitude: 45, flat: 160, top: 4000 },
-  };
-  const built = buildFrom(cfg, { width, height, west: 6.9, north: 45.1, step, z, water: new Uint8Array(width * height) }, { lon: 7.05, lat: 45.0 });
-  const mapDir = join(dir, "data", "cache", "map", "test");
-  mkdirSync(mapDir, { recursive: true });
-  for (const [k, v] of Object.entries(built.outputs)) writeFileSync(join(mapDir, k), v);
-  for (const sub of ["content/scenes", "content/scripts", "data/map"]) mkdirSync(join(dir, sub), { recursive: true });
-  writeFileSync(join(dir, "content", "scripts", "s.json"), JSON.stringify(script));
-  writeFileSync(join(dir, "content", "scenes", "s.json"), JSON.stringify(sceneFile));
-  writeFileSync(join(dir, "content", "scenes", "elsewhere.json"), JSON.stringify({ ...sceneFile, title: "Anderswo", stage: "other" }));
-  writeFileSync(join(dir, "content", "scenes", "broken.json"), "{ not json");
-  return dir;
-}
-
-function hasChrome(): boolean {
-  try {
-    chromePath();
-    return true;
-  } catch {
-    return false;
-  }
-}
+const inventedProject = () => invented(made);
 
 test("Studio: the scene list says which scenes open and why the others do not", () => {
   const dir = inventedProject();
@@ -487,14 +426,14 @@ test("Timeline: a track per object, keyed lists on one track; a word's in and ou
   const { resolve: resolveScene } = await import("../src/scene/model.ts");
   const s = resolveScene({ ...sceneFile, places: { furt: { at: [0, 0], why: "x" } } }, script, null);
   const all = tracks(objects(s));
-  assert.deepEqual(all.map((t) => t.name), ["Kamera", "g · 3 counter.column", "„Tag 9“"]);
+  assert.deepEqual(all.map((t) => t.name), ["Kamera", "Marschkolonnen der Karthager", "„Tag 9“"]);
   assert.deepEqual(all[1]!.marks.map((m) => [m.field, m.second]), [["keys/0", 0], ["keys/1", 3.5]]);
   assert.deepEqual(all[2]!.bars.map((b) => [b.from, b.to]), [[0.5, 7.5]]);
   assert.equal(all[2]!.marks.length, 0);
   assert.deepEqual(all[0]!.marks.map((m) => m.o.target), ["camera/0", "camera/1"]);
   assert.equal(all[0]!.target, "camera/0");
-  // "ganz" shows the whole scene at any length (#386): 158 px of names and 20 px of rest beside it.
-  for (const seconds of [8.5, 553.6, 1200]) assert.ok(Math.abs(fitting(861, seconds) * seconds - (861 - 178)) < 1e-6);
+  // "ganz" shows the whole scene at any length (#386): 218 px of names and 14 px of rest beside it.
+  for (const seconds of [8.5, 553.6, 1200]) assert.ok(Math.abs(fitting(861, seconds) * seconds - (861 - 232)) < 1e-6);
 });
 
 test("Keys: a camera key from the picture as it stands, at beat + offset, locked, in time order; a group key overrides the rule from there", async () => {
@@ -681,7 +620,7 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
     assert.match(await notice("change"), /Nicht gespeichert\. Das Studio antwortet nicht/);
     await p.value("window.fetch = window.realFetch; 1");
     assert.equal(textOf(dir), "Tag 10");
-    await p.value("document.querySelector('#bar input').dispatchEvent(new Event('input')); 1");
+    await p.value("document.querySelector('#film input').dispatchEvent(new Event('input')); 1");
     assert.match(await notice("change"), /Nicht gespeichert/, "a redraw does not write over it");
     await press("Nochmal versuchen");
     await p.until("the change", () => textOf(dir) === "Tag 12");

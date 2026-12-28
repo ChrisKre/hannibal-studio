@@ -4,6 +4,7 @@
  * beats, pan and zoom, stills drawn by headless Chrome, and the session (#248).
  */
 import { german } from "../studio/german.ts";
+import { el, minutes } from "./dom.ts";
 
 interface SceneEntry {
   id: string;
@@ -13,6 +14,8 @@ interface SceneEntry {
   seconds: number | null;
   beats: number | null;
   problem: string | null;
+  /** When the film shows it, in seconds. */
+  shown: [number, number][] | null;
 }
 
 const CSS = `
@@ -26,18 +29,14 @@ td{border-bottom:1px solid #3b2a1e;padding:8px}
 tr.scene{cursor:pointer}
 tr.scene:hover td{background:#33241a}
 td.title{font-family:Georgia,serif;font-size:15px;color:#eadcc0}
-td.num{font-variant-numeric:tabular-nums;text-align:right}
+h2{font-size:18px;margin:26px 0 2px}
+.id{color:#8f7f66;font:12px system-ui,sans-serif;margin-top:3px}
+.strip{position:relative;height:12px;width:300px;border-radius:3px;background:repeating-linear-gradient(135deg,#1b130d 0 5px,#33251a 5px 10px)}
+.strip i{position:absolute;top:0;bottom:0;background:#c88a3c;border-radius:2px}
 .problem{color:#e0a080}
 a{color:#e0b070}
 `;
-const BACK = "#back{position:fixed;left:10px;top:30px;z-index:5;background:#2a1d15cc;border:1px solid #6b4c38;border-radius:3px;padding:3px 9px;font:13px system-ui,sans-serif;color:#eadcc0;text-decoration:none}";
-
-const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: (Node | string)[]) => {
-  const e = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
-  e.append(...kids);
-  return e;
-};
+const BACK = "#back{position:fixed;left:10px;top:9px;z-index:5;background:#33251a;border:1px solid #4d3a2a;border-radius:6px;padding:3px 9px;font:13px system-ui,sans-serif;color:#eadcc0;text-decoration:none}";
 
 /** The address of a scene's page, in the light of this one. */
 export const sceneHref = (id: string, look: URLSearchParams) => {
@@ -52,19 +51,24 @@ async function list(): Promise<void> {
   if (!r.ok) throw new Error(`/scenes.json: ${r.status} ${await r.text()}`);
   const { scenes } = (await r.json()) as { scenes: SceneEntry[] };
   const look = new URLSearchParams(location.search);
-  const rows = scenes.map((s) => {
+  const row = (s: SceneEntry, i: number, film: SceneEntry[]) => {
+    const long = (s.shown ?? []).reduce((a, [p, q]) => a + q - p, 0);
+    const strip = el("div", { class: "strip" }, ...(s.shown ?? []).map(([a, b]) => el("i", { style: `left:${(a / s.seconds!) * 100}%;width:${((b - a) / s.seconds!) * 100}%`, title: `${minutes(a)} bis ${minutes(b)}` })));
     const tr = el(
       "tr",
       { class: s.problem ? "broken" : "scene", "data-scene": s.id },
-      el("td", { class: "title" }, s.problem ? s.title : el("a", { href: sceneHref(s.id, look) }, s.title)),
-      el("td", {}, s.id),
-      el("td", {}, s.stage),
-      el("td", { class: "num" }, s.seconds === null ? "–" : `${s.seconds.toFixed(1)} s`),
-      el("td", { class: "num" }, s.beats === null ? "–" : String(s.beats)),
+      el("td", { class: "title" }, film.length > 1 ? `${i + 1}. ` : "", s.problem ? s.title : el("a", { href: sceneHref(s.id, look) }, s.title), el("div", { class: "id" }, `${s.id} · Bühne ${s.stage}`)),
+      el("td", {}, s.shown?.length ? strip : "", el("div", { class: "id" }, s.shown === null ? "–" : s.shown.length ? `${minutes(long)} im Film, zuerst bei ${minutes(s.shown[0]![0])}` : "nie im Film")),
       el("td", { class: s.problem ? "problem" : "" }, s.problem === null ? "bereit" : german(s.problem)),
     );
     if (!s.problem) tr.addEventListener("click", () => (location.href = sceneHref(s.id, look)));
     return tr;
+  };
+  // The scenes of one script are one film, in the order the viewer first sees them.
+  const films = [...Map.groupBy(scenes, (s) => s.script)].map(([script, list]) => {
+    const film = list.sort((a, b) => (a.shown?.[0]?.[0] ?? 1e9) - (b.shown?.[0]?.[0] ?? 1e9) || a.id.localeCompare(b.id));
+    const seconds = Math.max(0, ...film.map((s) => s.seconds ?? 0));
+    return el("section", { "data-film": script }, el("h2", {}, script === "?" ? "Ohne lesbares Skript" : `Film „${script}“`), el("div", { class: "sub" }, `${seconds ? `${minutes(seconds)} lang · ` : ""}${film.length === 1 ? "eine Szene" : `${film.length} Szenen, in der Reihenfolge, in der sie zum ersten Mal zu sehen sind`}`), el("table", {}, el("tr", {}, ...["Szene", "Wann der Film sie zeigt", "Stand"].map((h) => el("th", {}, h))), ...film.map((s, i) => row(s, i, film))));
   });
   document.body.append(
     el(
@@ -73,7 +77,7 @@ async function list(): Promise<void> {
       el("h1", {}, "Hannibal studio · Szenen"),
       el("p", {}, el("a", { href: "/?map" }, "Kampagnenkarte im Lauf des Krieges")),
       el("div", { class: "sub" }, `${scenes.length} Szenen in content/scenes/, ${scenes.filter((s) => !s.problem).length} bereit`),
-      el("table", {}, el("tr", {}, ...["Titel", "Szene", "Bühne", "Länge", "Beats", "Stand"].map((h) => el("th", {}, h))), ...rows),
+      ...films,
     ),
   );
 }
