@@ -6,7 +6,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey } from "../scene/block-map.ts";
+import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
@@ -73,6 +73,8 @@ export class BlockView {
   private readonly r: BlockRenderer;
   private planted = "";
   private last: Scene | null = null;
+  /** The small towns in the last picture, for a page that lets them be clicked. */
+  townsShown: TownStand[] = [];
   private readonly g: BlockGround;
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
@@ -116,18 +118,30 @@ export class BlockView {
   }
   /** The land under a point of the map: the topmost area held then, or null at sea and on nobody's ground. */
   areaAt(campaign: string, then: Then, x: number, y: number): string | null {
-    if (this.r.on.shore(x, y) <= 0) return null;
+    return this.r.on.shore(x, y) <= 0 ? null : this.under(this.realmsAt(campaign, then), x, y)?.area.id ?? null;
+  }
+  private under(r: Realms, x: number, y: number): Realms["areas"][number] | undefined {
     const inside = (p: readonly (readonly [number, number])[]) => p.reduce((c, a, i) => {
       const b = p[(i || p.length) - 1]!;
       return a[1] > y !== b[1] > y && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0] ? !c : c;
     }, false);
-    return this.realmsAt(campaign, then).areas.findLast((a) => inside(a.ring))?.area.id ?? null;
+    return r.areas.findLast((a) => inside(a.ring));
   }
 
   /** Whose colours the cities carry then; a scene without realms shows them as in 218 BC, the year the series' map began with. */
   private sides(m: Moment): Record<string, string | null> {
     const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
     return input ? citySides(input, stateOf(input, m.realms?.then ?? { year: 218 })) : {};
+  }
+
+  /** The small towns as this moment has them, their ground in the holder's colour as far as the realms show. */
+  private towns(m: Moment, view: View, cities: CityStand[]): TownStand[] {
+    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    if (!input) return [];
+    const at = (then: Then) => townsOf(input, this.world!.stage.projection, this.r.on, view, then, cities, m.realms?.alpha ?? 1);
+    const now = at(m.realms?.then ?? { year: 218 });
+    const from = m.realms?.from;
+    return from && from.u < 1 ? townsBetween(at(from.then), now, from.u) : now;
   }
 
   /** The dark plate with its bronze line that words stand on, and their colour. */
@@ -167,14 +181,18 @@ export class BlockView {
     const plan = planAt(scene, this.r.on, m.t, view, m);
     const realms = this.realms(m);
     let cities: CityStand[] = [];
+    let towns: TownStand[] = [];
     if (this.r.on.map) {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       plan.camps.parts.push(...cities.flatMap((c) => farmsteads(this.r.on, c)));
+      towns = this.towns(m, view, cities);
+      plan.camps.parts.push(...towns.flatMap((t) => townParts(this.r.on, t, (s) => style.sides[s as "rome"].top)));
       this.r.realms(realms, m.realms?.alpha);
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
     }
-    this.r.draw(plan, w, h, { ss: this.ss, cities });
+    this.r.draw(plan, w, h, { ss: this.ss, cities, clear: towns.map((t) => [t.x, t.y, 0.62 * t.wide * t.shown]) });
+    this.townsShown = towns;
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
@@ -185,7 +203,17 @@ export class BlockView {
     ]);
     this.moods(ctx, m, u, view);
     this.light(ctx, cities, u, view);
-    if (this.r.on.map && this.named) this.names(ctx, cities, u);
+    // What a spotlight leaves dark does not call out its name either.
+    if (realms && m.spot) for (const t of towns) {
+      const land = this.under(realms, t.x, t.y);
+      if (!land || !(m.spot.on.includes(land.side) || m.spot.on.includes(land.area.id))) t.named *= 1 - m.spot.strength;
+    }
+    const lamp = cities.reduce((k, c) => Math.max(k, c.lit), 0);
+    if (lamp > 0.003) for (const t of towns) {
+      const near = cities.reduce((k, c) => Math.max(k, c.lit * Math.min(1, Math.max(0, 1.2 - Math.hypot(t.x - c.x, t.y - c.y) / (5 * c.reach)))), 0);
+      t.named *= 1 - 0.8 * Math.max(0, lamp - near);
+    }
+    if (this.r.on.map && this.named) this.names(ctx, cities, towns, u);
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
@@ -260,8 +288,9 @@ export class BlockView {
     ctx.restore();
   }
 
-  /** The cities' names under them. Who holds a city shows in the ground around it. */
-  private names(ctx: Ctx, cities: CityStand[], u: number): void {
+  /** The cities' names under them, then the towns' where there is room. Who holds a place shows in the ground around it. */
+  private names(ctx: Ctx, cities: CityStand[], towns: TownStand[], u: number): void {
+    const taken: [number, number, number, number][] = [];
     const write = (text: string, x: number, y: number, size: number, colour: string, apart: number) => {
       ctx.font = `700 ${size}px Cinzel`;
       (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${apart * size}px`;
@@ -281,8 +310,27 @@ export class BlockView {
       const size = [16.5, 14, 12.5][c.rank - 1]! * u;
       ctx.save();
       ctx.globalAlpha = up;
-      write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
+      const wide = write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
       ctx.restore();
+      if (up > 0.5) taken.push([x - wide / 2, y, x + wide / 2, y + 1.1 * size]);
+    }
+    for (const t of towns) {
+      if (t.named < 0.01) continue;
+      const [x, y] = this.px([t.x, t.y - 0.62 * t.wide]);
+      const size = 9.5 * u;
+      ctx.font = `700 ${size}px Cinzel`;
+      (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${0.05 * size}px`;
+      const half = ctx.measureText(t.label).width / 2;
+      const box: [number, number, number, number] = [x - half, y, x + half, y + 1.1 * size];
+      // A name fades before it runs into another one.
+      const free = taken.reduce((k, b) => Math.min(k, Math.max(b[0] - box[2], box[0] - b[2], b[1] - box[3], box[1] - b[3])), Infinity);
+      const alpha = t.named * Math.min(1, Math.max(0, free / (4 * u)));
+      if (alpha < 0.01) continue;
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      write(t.label, x, y + 0.9 * size, size, INK.name, 0.05);
+      ctx.restore();
+      taken.push(box);
     }
   }
 

@@ -48,6 +48,12 @@ export function worldProblems(p: Project): Issue[] {
   const sides = [...new Set(files.flatMap((f) => Object.keys(f.sides)))];
   const isFact = (id: string) => p.ids("facts").includes(id);
   const out: Issue[] = changeProblems(world, files.flatMap((f) => f.areas), sides, isFact).map((x) => ({ level: x.level, where: `events/${x.event}`, text: x.text }));
+  for (const f of files) for (const t of f.towns ?? []) {
+    const err = (text: string) => out.push({ level: "error", where: `data/map/realms/${f.campaign}.json`, text: `town "${t.id}": ${text}` });
+    if (!world.places[t.id]?.at) err("no place with a spot in data/sites/");
+    if (!t.label) err("no label");
+    if (t.after && !world.steps.some((e) => e.id === t.after)) err(`no event "${t.after}"`);
+  }
   for (const [id, x] of Object.entries(world.places)) {
     if (!x.begins) continue;
     const err = (text: string) => out.push({ level: "error", where: `entities/${id}`, text });

@@ -5,8 +5,8 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
-import { type State, stateAfter, stateInYear, type World } from "../geo/world.ts";
-import type { Projection } from "../geo/projection.ts";
+import { isPast, type State, stateAfter, stateInYear, type World } from "../geo/world.ts";
+import { forward, type Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
 import { type Block, H } from "./blocks.ts";
@@ -197,6 +197,82 @@ export function citiesOf(places: readonly { id: string; label: string; x: number
     const wide = v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]! * (1 + (MAP.city_large - 1) * large);
     return [{ id: c.id, label: p.label, rank: c.rank, seed, x: p.x, y: p.y, z: on.height(p.x, p.y), wide, reach: (wide * c.reach) / CITY_WIDE, side: sides[c.id] ?? null, shown, named, lit }];
   });
+}
+
+export interface TownStand {
+  id: string;
+  label: string;
+  x: number;
+  y: number;
+  z: number;
+  /** How wide its ground is, in metres. */
+  wide: number;
+  /** 0 to 1: how far it stands; less where it would run into a city or a town that matters more. */
+  shown: number;
+  /** 0 to 1: how far its name shows; only a near camera reads it. */
+  named: number;
+  /** Whose colour its ground carries, and how strongly; null: no fact says who held it. */
+  side: string | null;
+  tint: number;
+}
+const ramp = (a: number, b: number, v: number) => Math.min(1, Math.max(0, (v - a) / (b - a)));
+/** The small towns in this view: like a city, a town keeps its share of the picture. Which ones there are says the realm file. */
+export function townsOf(input: RealmsInput, projection: Projection, on: Footing, v: View, then: Then, cities: readonly CityStand[], tint = 1): TownStand[] {
+  const T = MAP.town;
+  const s = stateOf(input, then);
+  const wide = v.mpu * 1280 * T.width;
+  const named = ramp(T.name_from, T.name_full, v.mpu);
+  const taken = cities.map((c) => ({ x: c.x, y: c.y, r: 1.35 * c.reach, shown: c.shown }));
+  const out: TownStand[] = [];
+  for (const t of input.file.towns ?? []) {
+    const at = input.world.places[t.id]?.at;
+    if (!at || (t.after && !isPast(input.world, t.after, then))) continue;
+    const [x, y] = forward(projection, ...at);
+    // It gives way softly while the camera moves out, so that none comes or goes at once.
+    const shown = taken.reduce((k, c) => k * (1 - c.shown * (1 - ramp(0.75, 1, Math.hypot(x - c.x, y - c.y) / (c.r + 0.45 * wide)))), 1);
+    if (shown < 0.02) continue;
+    taken.push({ x, y, r: 0.45 * wide, shown });
+    out.push({ id: t.id, label: t.label, x, y, z: on.height(x, y), wide, shown, named: named * shown, side: input.file.sides[s.places[t.id]?.holder ?? ""] ?? null, tint });
+  }
+  return out;
+}
+
+/** A town on its way from one holder to the next: the colour goes out and the new one comes. */
+export function townsBetween(a: readonly TownStand[], b: readonly TownStand[], u: number): TownStand[] {
+  const [old, now] = [new Map(a.map((t) => [t.id, t])), new Set(b.map((t) => t.id))];
+  return [
+    ...b.map((t) => {
+      const was = old.get(t.id);
+      if (!was) return { ...t, shown: t.shown * u, named: t.named * u };
+      return was.side === t.side ? t : u < 0.5 ? { ...was, tint: was.tint * (1 - 2 * u) } : { ...t, tint: t.tint * (2 * u - 1) };
+    }),
+    ...a.filter((t) => !now.has(t.id)).map((t) => ({ ...t, shown: t.shown * (1 - u), named: t.named * (1 - u) })),
+  ];
+}
+
+const mixed = (a: string, b: string, u: number) => "#" + [1, 3, 5].map((i) => Math.round(Number.parseInt(a.slice(i, i + 2), 16) * (1 - u) + Number.parseInt(b.slice(i, i + 2), 16) * u).toString(16).padStart(2, "0")).join("");
+/** A few houses on a low round ground in the holder's colour. Which houses stand where is invented, the same for a town each time. */
+export function townParts(on: Footing, t: TownStand, colourOf: (side: string) => string): Part[] {
+  const T = MAP.town;
+  const seed = [...t.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7);
+  const m = (t.wide / 19) * t.shown;
+  const up = m * T.tall;
+  const out: Part[] = [];
+  const ground = t.side ? mixed(T.ground, colourOf(t.side), t.tint) : T.ground;
+  // Two five-sided plates, one turned against the other, make it round; they reach into the slope below.
+  for (const h of [0, Math.PI / 5]) out.push({ shape: "pole", x: t.x, y: t.y, z: t.z - 1.1 * up, h, L: 21 * m, H: 4 * up, W: 21 * m, colour: ground, shade: t.side ? 1.15 + 0.65 * t.tint : 1.15 });
+  const n = 5 + Math.floor(3 * H(1, seed));
+  for (let i = 0; i < n; i++) {
+    const a = (i / (n - 1)) * 2 * Math.PI + 0.7 * H(i, seed + 1);
+    const r = i ? 4.7 + 1.1 * H(i, seed + 2) : 0;
+    const [x, y] = [t.x + Math.cos(a) * r * m, t.y + Math.sin(a) * r * m];
+    const [L, W, high] = [3 + 0.9 * H(i, seed + 3), 2.2 + 0.5 * H(i, seed + 4), 2.2 + H(i, seed + 5) + (i ? 0 : 2)];
+    const h = a + 0.8 * H(i, seed + 6);
+    const foot = t.z + 0.9 * up;
+    out.push({ shape: "box", x, y, z: foot + (high / 2) * up, h, L: L * m, H: high * up, W: W * m, colour: T.wall, shade: 1.2 + 0.35 * H(i, seed + 7) });
+    out.push({ shape: "tent", x, y, z: foot + high * up, h, L: 1.15 * L * m, H: 1.6 * up, W: 1.25 * W * m, colour: T.roofs[H(i, seed + 8) < 0.65 ? 0 : 1]!, shade: 1.15 + 0.35 * H(i, seed + 9) });
+  }
+  return out;
 }
 
 /**

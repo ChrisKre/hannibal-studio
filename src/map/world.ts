@@ -79,6 +79,14 @@ function state(world: World, areas: BeginningAreas, steps: readonly Step[]): Sta
   return s;
 }
 
+/** Whether an event is over: after an event of the story, or at the end of a year BC. */
+export function isPast(world: World, event: string, then: { after: string | null } | { year: number }): boolean {
+  const i = world.steps.findIndex((e) => e.id === event);
+  if ("after" in then) return i >= 0 && then.after !== null && i <= world.steps.findIndex((e) => e.id === then.after);
+  const date = world.steps[i]?.date;
+  return !!date && Number.parseInt(date.to ?? date.from) >= then.year;
+}
+
 /** The state after an event of the story; `null` for the beginning, before the first one. */
 export function stateAfter(world: World, areas: BeginningAreas, event: string | null): State {
   if (event === null) return state(world, areas, []);

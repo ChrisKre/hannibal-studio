@@ -52,7 +52,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
 - A city changes only through an event of the story that names its fact. [28 Dec][28a]
-- Cities sit in the land: large and tall, in the land's colours, with fields, farmsteads and roads around them, on ground in their holder's colour, with a small name. Eight have models of their own, four general pieces stand for the rest. [28 Dec][28a]
+- Cities sit in the land: large and tall, in the land's colours, with fields, farmsteads and roads around them, on ground in their holder's colour, with a small name. Eight have models of their own; a town that matters to an episode may get one of four general pieces. [28 Dec][28a]
+- All other towns are a few small houses on the ground of their holder's colour. Without a fact about the holder the ground is plain earth. [28 Dec][28i]
 - A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
@@ -138,6 +139,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28i]: decisions/2026-12.md#28-december-2026-1953-small-towns-as-a-few-houses
 [28h]: decisions/2026-12.md#28-december-2026-1743-the-books-are-read-in-the-order-of-the-war
 [28g]: decisions/2026-12.md#28-december-2026-1728-what-the-owner-may-change-on-the-campaign-map-directly
 [28f]: decisions/2026-12.md#28-december-2026-1608-short-orders-for-fights-and-how-units-go

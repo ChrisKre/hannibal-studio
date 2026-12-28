@@ -55,7 +55,19 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 | Decided by | An **event** of the story, which names its fact | The **scene** |
 | Written by | Research, judged by the fact-verifier | The scene designer |
 
-**Eight cities have a model of their own.** All other places will share four general pieces ([proposal](proposal.md#cities-through-the-war)).
+**Eight cities have a model of their own.** A town that matters to an episode may get a general piece ([proposal](proposal.md#cities-through-the-war)); all others are small towns.
+
+### Small towns
+
+![Small towns in 212 BC, the whole map and closer](evidence/small-towns.jpg)
+
+45 towns stand as a few houses on a round piece of ground. **The ground has the holder's colour where a fact says who held the town, and is plain earth where none does.** It changes with the same events as the land and the cities.
+
+- **Which towns:** the list `towns` in `data/map/realms/hannibal.json`, each with its spot from the gazetteer. The houses are invented, that the town was there is not. Placentia and Cremona appear with the event that founds them.
+- **Where two do not fit,** the later one in the list gives way, and all give way to the cities. Closer up they come back.
+- **Names** show from closer up, and fade where they would run into another name or where a light leaves them in the dark.
+- A scene cannot hide, name or light a small town by itself yet. A name the story needs from far away is a text of the scene.
+- The numbers stand in `data/block-style.json`, `campaign.town`.
 
 ## The map over time
 
@@ -64,7 +76,6 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 `npm run studio`, then "Kampagnenkarte im Lauf des Krieges" (`/?map`). A slider runs over all events of the story; the map shows the state after each.
 
 - **What moves:** land and cities take the colour of their new holder. A city appears at the first event that reaches it; Rome and Carthage are always there. "Änderung" jumps to the next event that changes something.
-- **Towns without a model** (Locri, Croton, Agrigentum …) are dots in the colour of their holder, from the first event that reaches them; their names show from closer up. The film does not draw them.
 - **A click** on a city, a town or an area says who holds it, since which event, by which facts, and what no fact says yet. A ring marks where the event happens, a dashed one a siege; the film draws neither.
 - **What the owner may change here:** what the viewer sees of a city from an event on (hidden, visible, named, lit, large). Who holds it changes only through an event and its fact.
 - **Notes for the agent** at a city, an area, any spot, or the event itself: [one format](../scene-editor/formats.md#notes-for-the-agent-contentnotes) with the scene editor.
