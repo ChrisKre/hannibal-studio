@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says that after Cannae Gelo, the eldest son of King Hiero of Syracuse, went over to the Carthaginians, and that he was arming the people and stirring up the allies when he died, so conveniently that suspicion fell even on his father",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-30",
+      "words": "namque Gelo, maximus stirpis, contempta simul senectute patris simul post Cannensem cladem Romana societate ad Poenos defecit"
+    },
+    {
+      "source": "livy-latin-23-30",
+      "words": "nisi mors adeo opportuna ut patrem quoque suspicione aspergeret, armantem eum multitudinem sollicitantemque socios absumpsisset"
+    }
+  ],
+  "hook": "The king's son dies, and people look at the king",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-gelo-obeyed-his-father"
+  ],
+  "compared": {
+    "hash": "7b742d95ec483efd63a5c3675e295dfcdaebf26f27ba956caad10e54db99618f"
+  }
+}

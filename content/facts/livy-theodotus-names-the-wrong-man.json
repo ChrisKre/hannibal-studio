@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says a plot against Hieronymus was betrayed, and that Theodotus, under torture, confessed for himself but falsely named Thraso, the man at court who stood for the alliance with Rome; Thraso was executed, and none of the real plotters hid or fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-5",
+      "words": "thrasonem esse auctorem consilii mentitus"
+    },
+    {
+      "source": "livy-latin-24-5",
+      "words": "consciorum nemo, cum diu socius consilii torqueretur, aut latuit aut fugit"
+    },
+    {
+      "source": "livy-latin-24-6",
+      "words": "quod unum vinculum cum Romanis societatis erat, Thrasone sublato e medio"
+    }
+  ],
+  "hook": "A lie under torture removes Rome's last friend at court",
+  "status": "compared",
+  "compared": {
+    "hash": "9b41b60ea8bc8e7e78ca6e1567e5f3f6af2d2e7bfb17ee37a32344dcd4181b0a"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-harp-ships",
+  "hash": "05dd64354d21395fe16bda0db4bebc20f2ccf5aea1459c741d43f478ee268830",
+  "verdict": "supported",
+  "reason": "Polybius 8.6 describes paired ships, covered four-foot ladder, mast ropes, stage with four men.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

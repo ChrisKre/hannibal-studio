@@ -1,0 +1,24 @@
+{
+  "claim": "Livy calls the killing at Henna either a wicked deed or a necessary one; Marcellus did not condemn it, hoping that fear would keep the Sicilians from betraying garrisons, but it had the opposite effect, and towns that had wavered went over to the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-39",
+      "words": "ita Henna aut malo aut necessario facinore retenta"
+    },
+    {
+      "source": "livy-latin-24-39",
+      "words": "nec factum inprobavit"
+    },
+    {
+      "source": "livy-latin-24-39",
+      "words": "tum tur vero etiam qui ante dubii fuerant defecere ad Poenos"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Marcellus hopes for fear, and gets revolt",
+  "status": "compared",
+  "compared": {
+    "hash": "45034c2e6dd78c44db253655b1642352cea89689519ca71cd718e41c31e0d476"
+  }
+}

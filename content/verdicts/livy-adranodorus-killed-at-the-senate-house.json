@@ -1,0 +1,9 @@
+{
+  "fact": "livy-adranodorus-killed-at-the-senate-house",
+  "hash": "0f1c1a5d9315f362e2d1dac2ce8305005683cc0aa385e5a9ebdbb1890b1c8d1a",
+  "verdict": "supported",
+  "reason": "Livy 24.23.1-2 gives keys, money, election; 24.24.2-4 gives plot, Aristo's report, killings.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

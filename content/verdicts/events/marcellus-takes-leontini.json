@@ -1,0 +1,8 @@
+{
+  "event": "marcellus-takes-leontini",
+  "hash": "f50cd6a1b090429eedfca532d42b96f5ccee1ab07f6e749aa4946499e99b5f68",
+  "verdict": "supported",
+  "reason": "Livy 24.30.1-4 gives capture and false report; no passage shows Polybius's place name.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

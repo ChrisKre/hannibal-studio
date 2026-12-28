@@ -1,0 +1,9 @@
+{
+  "fact": "livy-dinomenes-and-the-shoe",
+  "hash": "2fb6f06a5af4c7a5b3ef9d69faada1e98e521c1a95c1a7ef2026e6e1b70184e3",
+  "verdict": "supported",
+  "reason": "Livy 24.7.2-5 gives Leontini, house, narrow street, guard, knot and stabbing.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

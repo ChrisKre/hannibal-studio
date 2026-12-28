@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius says some historians made Hieronymus worse than any tyrant, but that he came to power as a mere boy and lived only thirteen months more; a few people may have been tortured or killed, but he finds extreme cruelty unlikely",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-7",
+      "words": "Yet he was a mere boy when he succeeded to power, and only lived thirteen months after"
+    },
+    {
+      "source": "polybius-shuckburgh-7-7",
+      "words": "it is improbable that his tyranny could have been extravagantly wicked"
+    }
+  ],
+  "hook": "A monster? Polybius sees a reckless boy",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hieronymus-dressed-as-a-king"
+  ],
+  "compared": {
+    "hash": "6556075593c13cfefb679c1e27e11b77d772d314246b39dccd6c168d48aea9ab"
+  }
+}

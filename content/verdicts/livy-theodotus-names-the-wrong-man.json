@@ -1,0 +1,8 @@
+{
+  "fact": "livy-theodotus-names-the-wrong-man",
+  "hash": "ef9eb661e006373699fe377c27824fd538ab5ff7084a0a7bff1c56fe42ec0107",
+  "verdict": "supported",
+  "reason": "Livy 24.5.8-14 gives plot, torture, false naming, execution; 24.6.1 calls Thraso the only bond.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

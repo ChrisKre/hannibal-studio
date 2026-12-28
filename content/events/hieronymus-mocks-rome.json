@@ -1,0 +1,29 @@
+{
+  "title": "The boy king mocks Rome's envoys",
+  "facts": [
+    "livy-theodotus-names-the-wrong-man",
+    "livy-hieronymus-asks-about-cannae",
+    "polybius-hieronymus-wants-all-sicily",
+    "polybius-hieronymus-demands-the-gold-back"
+  ],
+  "who": [
+    "hieronymus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hiero-dies"
+  ],
+  "before": [
+    "hieronymus-killed"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}
