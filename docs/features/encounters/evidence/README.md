@@ -13,6 +13,11 @@ Tests run on 28 December 2026 with commit `4c455d4`, in the cloud container.
 | Nobody stands inside another, and no block is faster than the tempo allows | The same tests | ✔ |
 | Horse rides faster, in open order, and more of the losers fall | The same tests | ✔ |
 | A column goes the way its front went and is struck on its flank | The same tests | ✔ |
+| A line takes a bend as one, one behind the other, without turning, or each for itself; turning round happens on the spot | `tests/encounter.test.ts` | ✔ |
+| The first touch falls on its second, without a halt before it; as many fall as said, none before a foe has reached him | The same tests | ✔ |
+| Another version bends the line elsewhere; who wins and how many fall stay | The same tests | ✔ |
+| Horse comes round to flank and rear, rides off and strikes again | The same tests | ✔ |
+| Without a version a battle stays block for block as it was | The same tests, against the code before versions | ✔ |
 | A fight seen from nearer than 4 km is named | `tests/pace.test.ts` | ✔ |
 | One block is 1,000 men on the campaign map; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Rows stay straight on uneven ground | `tests/rows.test.ts` | ✔ |
@@ -61,7 +66,7 @@ Code: [`scratch/drills/`](../../../../scratch/drills/README.md) and [`scratch/te
 **To make it again:**
 
 ```
-node --test tests/battle.test.ts tests/pace.test.ts tests/counts.test.ts tests/rows.test.ts
+node --test tests/battle.test.ts tests/encounter.test.ts tests/pace.test.ts tests/counts.test.ts tests/rows.test.ts
 ```
 
 Make it again when `src/scene/battle.ts`, `counts.ts`, `block-rows.ts` or `data/battle-tempo.json` changes.
@@ -94,7 +99,7 @@ Make it again when `src/scene/battle.ts`, `counts.ts`, `block-rows.ts` or `data/
 **What failed or was not tried**
 
 - Three blocks in ten encounters fell a moment before a foe stood beside them; the check names them. The editor workshop's versions had the same fault. Losses must begin at the real contact and be tied to the nearest foe.
-- Not tried: the Rhône's real fights rewritten as orders, a closed ring, light troops, elephants, woods, walls, sound.
+- Not tried: a closed ring, light troops, elephants, woods, walls, sound.
 - Working out all ten encounters took about 6 seconds on this machine, once per change. A single fight of 600 blocks, about the size of Cannae, takes 5 seconds for a minute of film.
 
 **To make it again:** the trial code and the clip are in the project files, `battle/encounters-code/` (with a README) and `battle/encounters-trial.mp4`.

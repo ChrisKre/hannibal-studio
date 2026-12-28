@@ -84,6 +84,20 @@ What is seen, second by second, for one script on one stage. `src/scene/model.ts
 
 - **Places** inside a battle are metres `[to the right, ahead]` of its middle `at`, looking `ahead` (degrees from north towards east); a unit's `at` is the middle of its front rank and may also be `{ "place": … }`. `facing` counts from `ahead`: 180 looks back. `piece` names a kind of unit of `data/block-style.json` when it is not the usual one of its side (`block.numidians`).
 - **Steps**, in time order: `march` `to` places (`pace`: `walk` or `charge`); `attack` `on` foes, the first unit at the first foe and so on; `split`: the last `ranks` turn round and are units of their own (`as`); `give` ground by `lengths` until then (below 0: gain it), whoever fights them follows; `lose` so many `blocks` until then, one here, one there; `flee` along the nearest of `ways`, each block for itself; `land` out of the marks of the groups in `from` once these lie still, and `form` up.
+- **Who meets whom** ([#539](https://github.com/ChrisKre/hannibal-studio/issues/539)): with a `version` a battle may say `meet`, `ends` and `losses` instead of most steps. The studio works the steps out ([how](../encounters/formats.md#who-meets-whom)); `steps` then holds only what the scene wants to say itself, and may be empty. This is the whole big fight at the Rhône:
+
+  ```json
+  "version": 1,
+  "steps": [{ "at": "von-hinten +4", "units": ["v1", "v2", "v3"], "do": "land", "from": ["boote-1"], "form": [[-300, 335], [0, 290], [300, 290]] }],
+  "meet": [
+    { "units": ["h1", "h2", "h3"], "on": ["g1", "g2", "g3"], "from": "rear", "pace": "charge", "contact": "von-hinten +26" },
+    { "units": ["v1", "v2", "v3"], "on": ["g1", "g2", "g3"], "contact": "von-hinten +30" }
+  ],
+  "ends": [{ "units": ["g1", "g2", "g3"], "at": "von-hinten +69", "how": "flee" }],
+  "losses": { "g1": 12, "v1": 3 }
+  ```
+
+- **Only with a `version`:** a `march` may say how several units take the `bends`, an `attack` from which `side` (`left`, `right`, `rear`, seen from the foe), `lose` and `flee` at which `spot` of the front (-1 its left end, 1 its right end). Without a version a battle stays block for block as it was made.
 - **A column** ([#525](https://github.com/ChrisKre/hannibal-studio/issues/525)): `march` with `"column": true` puts a unit in two files, and every block goes the way the front went, round every bend. Instead of `to` it may name a fraction of the scene's route (`"route": 0.35`); a unit whose `at` is `{ "place": { "route": 0.28, "across": 140 } }` keeps that distance beside the route all the way, on the same side. A unit with `"column": true` stands in a column from the start: along the route it came by, or along the places it lists. Attacked, a column is struck on its flank, each attacker at a stretch of its own, and its blocks turn to their foes. Any other step puts the unit back into its files. A route named only for its places (`"keys": []`) is not drawn.
 - **Horse** ([#511](https://github.com/ChrisKre/hannibal-studio/issues/511)) has a tempo of its own (`horse` in the tempo file): it rides faster, wheels in and out of the line instead of standing in it, strikes and falls sooner, and goes over on its side. Units with a `loose` distance keep their open order in the fight.
 - **The fallen** lie where they fell, flat and dark, until the battle's `until` (the scene's end unless said). Put `until` on a cut, so that nothing vanishes before the viewer's eyes.

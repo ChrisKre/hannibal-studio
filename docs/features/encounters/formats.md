@@ -46,6 +46,46 @@ A beat with a fight gets a time of its own, longer than its words, and each sent
 
 **How it is worked out:** every block is followed from the first second in fixed steps of a thirtieth of a second. So second 60 needs the 60 seconds before it, worked out once per change (2 seconds for the fight on the bank).
 
+## Going together
+
+Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march follow one point that always goes where it looks; the blocks behind tread where the first ones trod.
+
+| `bends` | On screen | What the viewer sees | Good for | Limit |
+|---|---|---|---|---|
+| `wheel` (the usual) | Als Reihe schwenken | The whole line turns as one, the outer end walks the longest way | A wide field, coming on for a battle | The bend needs a radius of half the line and 2.5 block lengths. The check names a line that is too wide for its way |
+| `file` | Hintereinander | One unit behind the other, the outer one first; at the end they form their line again | Long, narrow or winding ways | The last arrives about 15 seconds after the first |
+| `front` | Front behalten | The line shifts and looks the same way all along | A short way sideways | On a long way it looks like sliding |
+| `each` | Jede für sich | Every unit takes the bend for itself, their places to each other stay | Loose troops, horse | Needs gaps of about half a unit, or corners overlap |
+
+- **Turning round** needs no word: whoever is sent to a place behind him turns about, every block on its own spot, and the last rank is the first.
+- **Another way in the middle:** a second `march` step while they are still going takes them on without a halt.
+- **Into the fight:** march and attack are one movement. Foot goes at a walk and faster only over the last 5 to 6 block lengths; its front comes on uneven and closes up within about 2.6 seconds. The line that is struck gives a good half length and comes back.
+
+![The same bend taken in four ways](evidence/four-ways.jpg)
+
+## Who meets whom
+
+`src/scene/encounter.ts` turns `meet`, `ends` and `losses` into steps. What a battle writes down itself in `steps` wins: for a unit with its own `lose` or `give` none is made up.
+
+| Field | Says | Unless said |
+|---|---|---|
+| `version` | A whole number above 0. The same number gives the same fight. **Once a film is approved, its numbers stay** | It must be there |
+| `meet[].units`, `on` | Who goes at whom: the first unit at the first foe, and so on; several may go at one | They must be there |
+| `meet[].from` | `left`, `right` or `rear`, seen from the foe | The front |
+| `meet[].contact` | The second of the first touch, hung on a beat | It must be there |
+| `meet[].pace` | `walk` or `charge` | Horse charges, foot walks |
+| `meet[].stays` | `true`: horse stays in the fight. Needs a fact, as at Cannae | It rides off, gathers and strikes again |
+| `ends[]` | Which units break `at` which second, and `how`: `flee` or `withdraw`; `ways` out; `follow`: whoever fought them goes after them a little | The fight goes on to the battle's end; they leave to where nobody presses them |
+| `losses` | Blocks that fall in all, by unit | 42 in 100 of a unit that breaks, 16 in 100 of any other |
+
+- **The story fixes the moments, never the pace.** From the touch the studio reckons back when a unit sets off, plays the fight, and moves the start until they touch within 0.3 seconds. The check names a touch that is more than 1.5 seconds off.
+- **What the version decides:** which unit arrives first (up to 1.6 seconds, when they do not come as one line), where and how far the line bends and sways, where along it blocks fall and in which bouts, at which end the flight begins and which way it goes.
+- **Never by the version:** who meets whom and from where, the first touch, who breaks and when, how many fall.
+- **Nobody falls before a foe has reached him.** Who finds no foe any more late in the fight falls in its first bout instead, so that the number stays. If that does not work either, the check says so.
+- **A neighbour does not flee** because the unit beside him does. That would be an invented event; the order may say it.
+- **A unit keeps what it has lost** within a battle. From one battle to the next the number of `blocks` is still written by hand.
+- **Cost:** the big fight at the Rhône takes about 9 seconds to work out instead of 2.5, once per change.
+
 ## How many blocks
 
 **On the campaign map** every block has the same size, 0.5 % of the picture's width, and stands for 1,000 men. The army is as large as it is strong: 90 blocks are about 5.6 % wide, 38 are 4 %, 20 are 2.8 %. It must stand clear of coasts, names and cities; two armies of 80 blocks do not fit side by side at one place.
