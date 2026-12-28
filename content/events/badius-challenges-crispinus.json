@@ -1,0 +1,23 @@
+{
+  "title": "Two old friends fight a duel before Capua",
+  "facts": [
+    "livy-badius-and-crispinus"
+  ],
+  "who": [
+    "romans",
+    "campanians"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gracchus-killed"
+  ],
+  "before": [
+    "capua-ringed"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy tells that Flavus, a Lucanian leader and Gracchus' own host, changed sides and led him, with his lictors and a troop of horse, to a supposed meeting in a wooded valley where Mago lay in ambush; Gracchus jumped off his horse, wrapped his cloak round his left arm and died fighting",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-16",
+      "words": "flavus Lucanus fuit"
+    },
+    {
+      "source": "livy-latin-25-16",
+      "words": "cum lictoribus ac turma equitum e castris profectus duce hospite in insidias praecipitat"
+    },
+    {
+      "source": "livy-latin-25-16",
+      "words": "paludamento circa laevum brachium intorto"
+    },
+    {
+      "source": "livy-latin-25-16",
+      "words": "exanimem eum Mago extemplo ad Hannibalem misit"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "His own host leads Gracchus into the valley",
+  "status": "compared",
+  "disputed_by": [
+    "livy-gracchus-killed-while-washing"
+  ],
+  "compared": {
+    "hash": "10fc7bee4772f737b644a63ebe9d5f0af0f1fed39b7ae931beb3c446c8d959de"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says a plague broke out in both camps at Syracuse in the autumn heat; it hit the Carthaginians harder, their Sicilian allies slipped away to their home towns, and the Carthaginians died to the last man with their generals Hippocrates and Himilco",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-26",
+      "words": "tempore autumni et locis natura gravibus"
+    },
+    {
+      "source": "livy-latin-25-26",
+      "words": "multo tamen vis maior pestis Poenorum castra quam Romana invaserat"
+    },
+    {
+      "source": "livy-latin-25-26",
+      "words": "cum ipsis ducibus Hippocrate atque Himilcone ad internecionem omnes perierunt"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "A plague wipes out the army that came to save Syracuse",
+  "status": "compared",
+  "compared": {
+    "hash": "92d8b7ea861178a1f70fa6577167562735ee874a9d67cbe3f2cfe53c5aac223f"
+  }
+}

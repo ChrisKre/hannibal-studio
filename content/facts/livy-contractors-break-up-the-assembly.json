@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when the people were about to vote on a fine for Postumius, the contractors pushed into the assembly in a wedge; the consul had it dissolved, Postumius did not appear at his new trial, and many of the others went into exile",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-3",
+      "words": "publicani per vacuum summoto locum cuneo inruperunt"
+    },
+    {
+      "source": "livy-latin-25-4",
+      "words": "Postumius vadibus datis non adfuit"
+    },
+    {
+      "source": "livy-latin-25-4",
+      "words": "plerique in exilium abierunt"
+    }
+  ],
+  "hook": "Contractors storm the vote that is to punish one of their own",
+  "status": "compared",
+  "compared": {
+    "hash": "a5c94dbb198a46dd51c56ce61921707a47bb44322653d6b52e720fdf99db1723"
+  }
+}

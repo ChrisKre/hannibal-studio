@@ -1,0 +1,8 @@
+{
+  "event": "centenius-destroyed",
+  "hash": "527dd1d10896a47b392690cfa0c7144feac7b0804c7fa0d4f1b44b1df773646c",
+  "verdict": "supported",
+  "reason": "25.19 [9]-[17] tells the defeat by Hannibal; guessed 212 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

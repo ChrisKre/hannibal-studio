@@ -1,0 +1,9 @@
+{
+  "fact": "livy-moericus-opens-the-gate",
+  "hash": "8d6e9640930d1ce0aa224bab62d396d84a4f3975069bb8608374391df8db4198",
+  "verdict": "supported",
+  "reason": "Livy 25.30 [2]-[8] gives Moericus, countryman, division, stretch and gate before dawn; [10] Nasus taken.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

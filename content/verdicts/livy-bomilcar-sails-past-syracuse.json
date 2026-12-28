@@ -1,0 +1,9 @@
+{
+  "fact": "livy-bomilcar-sails-past-syracuse",
+  "hash": "35b9d75401cd2e3af0d395c8b81c0820d9107d78bf50b5743c4a1542fafd8a46",
+  "verdict": "supported",
+  "reason": "25.27 [2]-[4], [8], [12] give the numbers, his larger fleet, the transports' recall, and Tarentum.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

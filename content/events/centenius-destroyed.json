@@ -1,0 +1,22 @@
+{
+  "title": "A centurion leads an army against Hannibal and loses it",
+  "facts": [
+    "livy-centenius-asks-for-an-army"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "badius-challenges-crispinus"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

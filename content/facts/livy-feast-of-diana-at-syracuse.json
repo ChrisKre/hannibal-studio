@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says a deserter told Marcellus that Syracuse was keeping a three-day feast of Diana with plenty of wine because other food was short; by night about a thousand men climbed the wall, found most of the guards in the towers drunk or asleep, and at dawn Marcellus came in through the broken Hexapylon gate",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-23",
+      "words": "diem festum Dianae per triduum agi et, quia alia in obsidione desint, vino largius epulas celebrari"
+    },
+    {
+      "source": "livy-latin-25-23",
+      "words": "ad mille fere armati"
+    },
+    {
+      "source": "livy-latin-25-24",
+      "words": "magna pars in turribus epulati aut sopiti vino erant"
+    },
+    {
+      "source": "livy-latin-25-24",
+      "words": "sub lucem Hexapylo effracto Marcellus omnibus copiis urbem ingressus"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Syracuse drinks to Diana, and ladders go up in the dark",
+  "status": "compared",
+  "compared": {
+    "hash": "41eeb6c73448d78373dd7e66ed24a1482a133cf59b43f56294769aa29faffcc0"
+  }
+}

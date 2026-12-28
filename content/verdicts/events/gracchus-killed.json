@@ -1,0 +1,8 @@
+{
+  "event": "gracchus-killed",
+  "hash": "106997e25ea1f02d288b51142289e77fc32e84905ac218ee52dd7accfc296561",
+  "verdict": "supported",
+  "reason": "25.16 [15]-[24] and 25.17 tell the death; Hannibal receives the body; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

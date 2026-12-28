@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Bomilcar came from Carthage with 130 warships and 700 supply ships to save Syracuse, and had more warships than Marcellus; but when the Roman ships moved toward him he sailed out to sea, sent the supply ships back to Africa and went past Sicily to Tarentum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-27",
+      "words": "centum triginta navibus longis, septingentis onerariis"
+    },
+    {
+      "source": "livy-latin-25-27",
+      "words": "quippe etiam plures habebat"
+    },
+    {
+      "source": "livy-latin-25-27",
+      "words": "ipse Siciliam praetervectus Tarentum petit"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Seven hundred supply ships never reach Syracuse",
+  "status": "compared",
+  "compared": {
+    "hash": "34adaa6a0874a8274dfd90df44875ab4bdd4a6b0c73ff74f52d7588a70c2d78e"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Badius of Capua, who had once been nursed at Rome in the house of Titus Quinctius Crispinus, challenged his former host to a duel before the city and publicly gave up their friendship; Crispinus wounded him with his spear, and Badius left his shield and horse behind and fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-18",
+      "words": "aeger Romae apud Crispinum Badius"
+    },
+    {
+      "source": "livy-latin-25-18",
+      "words": "renuntiare hospitium"
+    },
+    {
+      "source": "livy-latin-25-18",
+      "words": "sinistrum umerum Badio hasta transfixit"
+    },
+    {
+      "source": "livy-latin-25-18",
+      "words": "parma atque equo relicto ad suos aufugit"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "He nursed him back to health; now they fight a duel",
+  "status": "compared",
+  "compared": {
+    "hash": "f79f8f0411bc4131ffaaf96dbd098287f28919863a1b05cc290c8fd302e5705d"
+  }
+}

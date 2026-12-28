@@ -1,0 +1,19 @@
+{
+  "title": "The survivors of Cannae ask to fight; the senate does not trust them",
+  "facts": [
+    "livy-cannae-men-ask-to-fight"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "archimedes-holds-syracuse"
+  ]
+}

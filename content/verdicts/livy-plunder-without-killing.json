@@ -1,0 +1,8 @@
+{
+  "fact": "livy-plunder-without-killing",
+  "hash": "62de79c61c97e0813d1a258361a76b7b9a377bd1ccd93a4bdf4eb71529e479d7",
+  "verdict": "supported",
+  "reason": "25.25.5-9 gives the envoys' plea, the order, broken doors, and plunder without killing.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
