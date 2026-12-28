@@ -51,7 +51,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 |---|---|
 | A dark, serious 3D ground seen from high above, with ink edges, one low sun and real shadows. The camera does not tilt | Decided |
 | **Block = troops, round piece = one person, portrait square = a main character** | Decided |
-| A unit is one thing made of solid blocks. In close pictures every block carries the unit's mark; on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
+| A unit is one thing made of solid blocks. In close pictures the front row carries the unit's mark, in a marching column every block (28 Dec); on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
 | **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), `src/scene/counts.ts`). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
 | **Fights are seen from a distance:** the picture is at least 4 km wide. The check refuses less (`nearest_km` in `data/battle-tempo.json`); the width itself stands in the scene file, `width_km` of each camera key | Decided 28 Dec |

@@ -201,7 +201,7 @@ interface Man {
   walked: number;
   next: number;
   hit: number;
-  /** 1 in its unit's front row, and on the way there or back something between. */
+  /** 1 for who carries his unit's sign: the front row, in a column everyone; on the way there or back something between. */
   front: number;
 }
 interface Follow {
@@ -893,7 +893,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     for (const m of men) {
       const a = t - m.hit;
       const { out, back } = tempo.strike;
-      m.front += ((m.u.files[m.file]?.[0] === m && t < m.flees ? 1 : 0) - m.front) * (k ? 0.06 : 1);
+      m.front += (((m.u.trail || m.u.files[m.file]?.[0] === m) && t < m.flees ? 1 : 0) - m.front) * (k ? 0.06 : 1);
       const lunge = a < 0 ? 0 : a < out ? Math.sin((a / out) * (Math.PI / 2)) ** 2 : a < out + back ? Math.cos(((a - out) / back) * (Math.PI / 2)) ** 2 : 0;
       const gone = Math.min(1, Math.max(0, (t - m.flees - tempo.gone.after) / tempo.gone.seconds));
       x.set([m.x, m.y, m.h, m.walked, lunge, Math.min(1, (t - m.born) / 0.5) * (1 - gone), Math.min(1, Math.max(0, (t - m.died) / tempoOf(m.u).fall.seconds)), Math.hypot(m.vx, m.vy) / L, m.front], m.id * N);

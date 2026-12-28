@@ -68,6 +68,11 @@ test("Block plan: the army marches as a column along its way and closes up after
   const [march, rest] = [planAt(s, plain, 8).blocks, planAt(s, plain, s.seconds).blocks];
   assert.ok(spread(march, "x") > 2 * spread(march, "y"), "a column on the march");
   assert.ok(spread(rest, "x") < 1.5 * spread(rest, "y"), "a square at rest");
+  // The sign: on every block of the column, on the front row of the square (#551).
+  assert.ok(march.every((b) => b.front! > 0.95), "a column carries its sign on every block");
+  const front = rest.filter((b) => b.front! > 0.99);
+  assert.ok(front.length < rest.length / 2 && rest.every((b) => b.front! > 0.99 || b.front! < 0.01), `${front.length} of ${rest.length} carry it at rest`);
+  assert.ok(Math.min(...front.map((b) => b.x)) > Math.max(...rest.filter((b) => !front.includes(b)).map((b) => b.x)), "the front looks where it went");
   let before = planAt(s, plain, 0).blocks;
   for (let t = 1 / 30; t < s.seconds; t += 1 / 30) {
     const now = planAt(s, plain, t).blocks;
