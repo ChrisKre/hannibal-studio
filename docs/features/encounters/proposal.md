@@ -96,12 +96,26 @@ The owner found curves "a bit clunky" and wants the change from marching to figh
 
 | Moment | Proposal | Tried |
 |---|---|---|
-| A line in a bend | Units side by side turn as **one** line, and the ranks behind follow the same way. The outer end never runs, so a wide line needs a wide bend | yes |
-| A long or narrow bent way | As a column, one block behind the other. It exists since the Alps; forming the line again before contact is the part to look at | no |
-| A short sideways way | The line keeps its front and only shifts | no |
 | Turning round | Every block turns on its own place, and the last rank becomes the first. No unit swings round as a whole | yes |
 | Into the fight | March and attack are one movement without a halt. The pace rises from walk to charge only over the last 5 to 6 block lengths | yes |
 | First touch | One file after another meets the foe, within about 2.6 seconds. The line that is struck gives a good half block length and comes back | yes |
+
+### How it takes the bend is a choice
+
+The owner, on the curves in the editor's wireframe (28 December): it depends on the manoeuvre; it must be possible to say precisely and easily how a curve is marched, perhaps from a menu. So a march gets a field for it, and it may change at a point of the way. The same choice is one word for the agent and one entry in the editor's menu.
+
+![The same bend taken in four ways](evidence/four-ways.jpg)
+
+| On screen | What the viewer sees | Good for | Limit found in the trial |
+|---|---|---|---|
+| Automatisch | The studio picks one of the four from the way and the width of the line | the usual case | rule not tried |
+| Als Reihe schwenken | The whole army turns as one line; the outer end walks the longest way | a wide field, coming on for a battle | the bend needs a radius of half the line plus 2.5 block lengths; if it is tighter, the check should say so |
+| Hintereinander | The units go one behind the other and form their line again at the end | long, narrow or winding ways | the last unit arrives about 15 seconds after the first; before a fight this time must be there |
+| Front behalten | The army shifts and looks the same way all along | a short way sideways, near the enemy | on a long way it looks like sliding |
+| Jede für sich | Every unit takes the bend for itself, the places stay | loose troops, horse | needs gaps of about half a unit, otherwise the corners overlap |
+| Kehrt | Turning round on the spot | going back | none |
+
+How tight the bend is follows from the drawn way; a second setting for it is not needed at first. Which way a real army marched in a certain battle is a claim like any other: a fact, or `assume`.
 
 The speeds stay those of `data/battle-tempo.json`. A formation changed before contact is an event of its own, with a fact or `assume`. Known fault of the trial: at the inner end of a tight bend a few blocks of the last rank trail behind for some seconds.
 
@@ -116,5 +130,5 @@ The editor side (drawing a path, dropping a unit on another) belongs to the edit
 ## What it needs in the code
 
 - A new file that turns an order into the steps that exist. The fight engine, the tempo and the dying stay.
-- In `src/scene/battle.ts`: a `side` for an attack, a `version` for a battle, and the place along the front for losses and flight. A unit follows a leading point that always goes where it looks, and units side by side share one. Without a version everything stays exactly as it is today, with a test that shows it.
+- In `src/scene/battle.ts`: a `side` for an attack, a `version` for a battle, and the place along the front for losses and flight. A unit follows a leading point that always goes where it looks, and units side by side share one. A march gets the field for how it takes a bend. Without a version everything stays exactly as it is today, with a test that shows it.
 - The check refuses an encounter without a fact or `assume`, a unit that cannot arrive in time, and losses at a place without a foe.

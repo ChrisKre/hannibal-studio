@@ -78,6 +78,8 @@ Make it again when `src/scene/battle.ts`, `counts.ts`, `block-rows.ts` or `data/
 | Versions look different | ![](three-versions.jpg) | ✔ Measured (below); the owner has not judged it yet |
 | The same version gives the same fight | `vary.ts` with versions 7, 7, 7 | ✔ 0.00 apart |
 | More than two, one after the other | ![](chain.jpg) | ✔ |
+| Curves and the march into a fight: today and the trial | ![](curves.jpg) | ✔ |
+| The same bend taken in four ways | ![](four-ways.jpg) | ✔ |
 | A rampart takes part | ![](rampart.jpg) | ✔ With the prototype of workshop C |
 
 **How far apart the versions are**, in block lengths, the front line of one against another, from 11 to 26 seconds after the order begins:
