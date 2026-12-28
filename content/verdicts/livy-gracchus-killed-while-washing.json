@@ -1,0 +1,9 @@
+{
+  "fact": "livy-gracchus-killed-while-washing",
+  "hash": "624907c9c54d944a3e13ac1f55176077f7788732eea587485f3daca637ab518c",
+  "verdict": "supported",
+  "reason": "25.17 [1]-[3] gives both versions: Calor, lictors, three slaves, stones; Numidians during the rite.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

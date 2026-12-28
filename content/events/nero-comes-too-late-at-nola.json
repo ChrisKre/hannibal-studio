@@ -1,0 +1,30 @@
+{
+  "title": "Marcellus fights Hannibal at Nola, and Nero comes too late",
+  "facts": [
+    "livy-nero-misses-the-battle"
+  ],
+  "who": [
+    "marcellus",
+    "hannibal"
+  ],
+  "where": {
+    "place": "nola",
+    "sure": "stated",
+    "from": [
+      "livy-nero-misses-the-battle"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-at-lake-avernus"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

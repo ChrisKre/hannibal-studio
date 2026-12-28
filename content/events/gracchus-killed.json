@@ -1,0 +1,26 @@
+{
+  "title": "Tiberius Gracchus is killed",
+  "facts": [
+    "livy-gracchus-ambushed-in-lucania",
+    "livy-gracchus-killed-while-washing",
+    "livy-hannibal-buries-gracchus",
+    "livy-freed-slaves-go-home"
+  ],
+  "who": [
+    "tiberius-gracchus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannos-grain-camp-taken"
+  ],
+  "before": [
+    "capua-ringed"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "slave-volunteers-win-at-beneventum",
+  "hash": "79dd42af964095e644836d5063dc674b2cb49da9f59d47e975df900adb5ecf1f",
+  "verdict": "supported",
+  "reason": "Livy 24.14 [1]-[2], 24.15, 24.16 [1]-[9]: victory and freedom near Beneventum; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

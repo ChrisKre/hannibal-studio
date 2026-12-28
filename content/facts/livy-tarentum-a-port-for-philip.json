@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hannibal longed to win Tarentum because it was a rich and famous port that faced Macedonia, and King Philip would make for it if he crossed to Italy, since the Romans held Brundisium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-13",
+      "words": "ipsum ingens cupido incesserat Tarenti potiundi"
+    },
+    {
+      "source": "livy-latin-24-13",
+      "words": "in Macedoniam opportune versam, regemque Philippum hunc portum, si transiret in Italiam, quoniam Brundisium Romani haberent, petiturum"
+    }
+  ],
+  "hook": "Why Hannibal wants Tarentum: a port for a king's army",
+  "status": "compared",
+  "compared": {
+    "hash": "f576731be8eac0784f5001105cc736d0978c80d4aa906214694d868df4a4fa9a"
+  }
+}

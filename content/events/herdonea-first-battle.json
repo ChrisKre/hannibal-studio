@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal destroys Fulvius' army at Herdonea",
+  "facts": [
+    "livy-fulvius-runs-from-herdonea"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "herdonea",
+    "sure": "stated",
+    "from": [
+      "livy-fulvius-runs-from-herdonea"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "centenius-destroyed"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

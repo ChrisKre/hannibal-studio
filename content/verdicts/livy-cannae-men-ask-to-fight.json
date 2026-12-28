@@ -1,0 +1,9 @@
+{
+  "fact": "livy-cannae-men-ask-to-fight",
+  "hash": "d3deaed5a77284190b2bdc9302eea7c531445000c38f76a41d23248d24773477",
+  "verdict": "supported",
+  "reason": "25.6 [1], [17]-[23] give the plea; 25.7 [2]-[4] gives the senate's answer.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

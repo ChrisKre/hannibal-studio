@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the state bore the risk of storms for supplies shipped to the armies, so contractors such as Marcus Postumius of Pyrgi invented shipwrecks, or loaded old ships with a few cheap goods, sank them at sea and claimed large losses; the senate knew and did not act, because it did not want to offend the contractors at such a time",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-3",
+      "words": "M. Postumii Pyrgensis"
+    },
+    {
+      "source": "livy-latin-25-3",
+      "words": "in veteres quassasque naves paucis et parvi pretii rebus impositis, cum mersissent eas in alto"
+    },
+    {
+      "source": "livy-latin-25-3",
+      "words": "patres ordinem publicanorum in tali tempore offensum nolebant"
+    }
+  ],
+  "hook": "Contractors sink old ships and send Rome the bill",
+  "status": "compared",
+  "compared": {
+    "hash": "59b869e499f605b4d0f455041474f446f083bf2a83c6bb7cb180168d0f21bead"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the price of freedom hindered the Romans at Beneventum: the bravest lost time cutting off heads and then held them in their right hands instead of swords, until Gracchus ordered them to throw the heads away and attack",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-15",
+      "words": "nec alia magis Romanum impediebat res quam capita hostium pretia libertatis facta"
+    },
+    {
+      "source": "livy-latin-24-15",
+      "words": "in dextris militum pro gladiis humana capita esse, signum dari propere iussit, proicerent capita invaderentque hostem"
+    },
+    {
+      "source": "livy-latin-24-14",
+      "words": "mille ferme passus ab hoste castra locat"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "The bravest men have their hands full, with heads",
+  "status": "compared",
+  "compared": {
+    "hash": "bcaf85e34684a7a99aa51561efb5d453c51c8e9114b49303a27154437b773cb1"
+  }
+}

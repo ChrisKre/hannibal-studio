@@ -1,0 +1,8 @@
+{
+  "fact": "livy-postumius-sinks-ships-for-money",
+  "hash": "aee1364218610db045d633148435ee31bbdf26eb4fcb866223ec12ad6c6ff0fa",
+  "verdict": "supported",
+  "reason": "25.3.9-12 gives state risk, false wrecks, old ships sunk, senate's knowledge and inaction.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

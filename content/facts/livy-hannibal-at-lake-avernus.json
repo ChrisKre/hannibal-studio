@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Hannibal went down to Lake Avernus as if to sacrifice, but in truth to try the Roman garrison at Puteoli; six thousand men held it, and after three days of attempts he left and plundered the land of Naples",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-12",
+      "words": "ad lacum Averni per speciem sacrificandi, re ipsa ut temptaret Puteolos"
+    },
+    {
+      "source": "livy-latin-24-13",
+      "words": "sex milia hominum erant"
+    },
+    {
+      "source": "livy-latin-24-13",
+      "words": "triduum ibi moratus"
+    },
+    {
+      "source": "livy-latin-24-13",
+      "words": "ad populandum agrum Neapolitanum"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "A sacrifice at Lake Avernus hides an attack",
+  "status": "compared",
+  "compared": {
+    "hash": "5b0cf33aeb903d8d6fa450edc5a9b55caed4f01eaaf3a3c9df466ef522d6789c"
+  }
+}

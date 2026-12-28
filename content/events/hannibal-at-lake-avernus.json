@@ -1,0 +1,24 @@
+{
+  "title": "Young Tarentines come to Hannibal at Lake Avernus",
+  "facts": [
+    "livy-hannibal-at-lake-avernus",
+    "livy-five-young-tarentines",
+    "livy-tarentum-a-port-for-philip"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-arms-for-214"
+  ],
+  "before": [
+    "tarentum-taken-by-night"
+  ]
+}

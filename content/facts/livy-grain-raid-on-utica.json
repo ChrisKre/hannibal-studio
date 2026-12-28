@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Titus Otacilius crossed from Lilybaeum to Utica with eighty warships a few days before Syracuse was taken, captured loaded grain ships in the harbour and was back on the third day; he sent the grain to Syracuse at once, where victors and defeated alike were facing famine",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-31",
+      "words": "T. Otacilius cum quinqueremibus octoginta Uticam ab Lilybaeo transmisit"
+    },
+    {
+      "source": "livy-latin-25-31",
+      "words": "victoribus victisque pariter perniciosa fames instabat"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Stolen African grain saves the Romans in Syracuse",
+  "status": "compared",
+  "compared": {
+    "hash": "2978b6005045e6579dbbea0ed079e4fad88db9fc64b3c067a04aa17aad8a2d7d"
+  }
+}

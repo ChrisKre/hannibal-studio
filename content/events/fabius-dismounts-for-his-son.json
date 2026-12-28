@@ -1,0 +1,22 @@
+{
+  "title": "Old Fabius gets off his horse for his son, the consul",
+  "facts": [
+    "livy-fabius-dismounts-for-his-son"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-retakes-samnite-towns"
+  ],
+  "before": [
+    "arpi-returns-to-rome"
+  ]
+}

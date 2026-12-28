@@ -8,11 +8,21 @@
   },
   "question": "Was nützt eine Stadt, wenn der Feind ihre Burg behält?",
   "events": [
+    "hannibal-at-lake-avernus",
+    "slave-volunteers-win-at-beneventum",
+    "nero-comes-too-late-at-nola",
+    "casilinum-retaken",
     "hannibal-winters-at-salapia",
+    "fabius-dismounts-for-his-son",
     "arpi-returns-to-rome",
     "two-bruttian-peoples-return",
     "tarentum-taken-by-night",
-    "metapontum-and-thurii-go-over"
+    "metapontum-and-thurii-go-over",
+    "hannos-grain-camp-taken",
+    "gracchus-killed",
+    "badius-challenges-crispinus",
+    "centenius-destroyed",
+    "herdonea-first-battle"
   ],
   "threads": [
     "allies-change-sides"
@@ -25,19 +35,45 @@
       ]
     }
   ],
-  "gaps": [
-    "Hannibal and the Romans in the south 215-212 (Nola, Beneventum, the hostages at Lake Avernus): only the towns that changed sides have facts"
-  ],
   "seen": {
     "outline": [
       "hannibal-takes-tarentum",
       "livy-arpi-turns-back-to-rome",
+      "livy-badius-and-crispinus",
+      "livy-capua-sends-too-few-wagons",
+      "livy-casilinum-retaken",
+      "livy-centenius-asks-for-an-army",
+      "livy-fabius-dismounts-for-his-son",
+      "livy-feast-of-the-freed",
+      "livy-five-young-tarentines",
+      "livy-freed-slaves-go-home",
+      "livy-freedom-for-a-head",
+      "livy-fulvius-runs-from-herdonea",
+      "livy-gracchus-ambushed-in-lucania",
+      "livy-gracchus-killed-while-washing",
+      "livy-hannibal-at-lake-avernus",
+      "livy-hannibal-buries-gracchus",
+      "livy-hanno-loses-his-army-at-beneventum",
+      "livy-heads-stall-the-battle",
       "livy-metapontum-and-thurii-go-over",
+      "livy-nero-misses-the-battle",
+      "livy-paelignians-throw-the-banner",
       "livy-salapia-winter-quarters",
+      "livy-slow-fighters-eat-standing",
       "livy-tarentine-hostages-killed",
+      "livy-tarentum-a-port-for-philip",
       "livy-tarentum-cut-off-from-its-citadel",
       "livy-tarentum-year-disputed",
       "livy-two-bruttian-peoples-return",
+      "polybius-boar-at-the-gate",
+      "polybius-cattle-raid-by-agreement",
+      "polybius-fires-among-the-tombs",
+      "polybius-hannibal-plays-ill",
+      "polybius-livius-goes-to-bed-drunk",
+      "polybius-names-on-the-doors",
+      "polybius-philemenus-the-hunter",
+      "polybius-roman-bugles-in-the-theatre",
+      "polybius-ships-on-wheels",
       "polybius-tarentum-at-once",
       "tarentum-terms-with-hannibal"
     ]

@@ -1,0 +1,8 @@
+{
+  "event": "contractors-on-trial",
+  "hash": "91d0e37868b7ae56d0aa8105909d59d584a060fb8cb6eeefc79bc513eac82636",
+  "verdict": "supported",
+  "reason": "25.3 [14]-[19] and 25.4 [1] tell the disruption; guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

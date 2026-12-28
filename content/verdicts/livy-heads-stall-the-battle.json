@@ -1,0 +1,9 @@
+{
+  "fact": "livy-heads-stall-the-battle",
+  "hash": "8ec3eaa0442007cf87101a661e49a4f9793de486971d0b86676de144824d02fa",
+  "verdict": "supported",
+  "reason": "Livy 24.15 [3]-[6] says all of it; 24.14 [7] gives the promise.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

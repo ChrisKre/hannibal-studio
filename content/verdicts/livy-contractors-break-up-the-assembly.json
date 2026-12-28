@@ -1,0 +1,9 @@
+{
+  "fact": "livy-contractors-break-up-the-assembly",
+  "hash": "364b6e555b21c0acbcde51d2ccbb9dd408e2e2b34513d46c21355f1aa30c4240",
+  "verdict": "supported",
+  "reason": "25.3 [13]-[19] gives fine, wedge and consul; 25.4 [1], [8]-[11] dismissal, non-appearance, exiles.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Marcellus is said to have wept when he looked down on Syracuse from the heights, then perhaps the most beautiful city of all, partly for joy at his success, partly for the city's old glory; then it struck him that all this might burn within the hour, and he sent Syracusans ahead to talk the defenders into surrender",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-24",
+      "words": "urbem omnium ferme illa tempestate pulcherrimam subiectam oculis vidit, inlacrimasse dicitur partim gaudio tantae perpetratae rei, partim vetusta gloria urbis"
+    },
+    {
+      "source": "livy-latin-25-24",
+      "words": "iam illa momento horae arsura omnia"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Marcellus looks down on Syracuse and weeps",
+  "status": "compared",
+  "compared": {
+    "hash": "8e775dfa85f08700064b561f395216a7285d136880627d2809b2c81b550385a5"
+  }
+}

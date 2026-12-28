@@ -1,0 +1,8 @@
+{
+  "event": "carthage-fails-to-save-syracuse",
+  "hash": "d80b53e3ec082ed7891cf9f86aca3d283ebefc48d1d585acdaf9b2c0c3c88249",
+  "verdict": "supported",
+  "reason": "25.26 [12]-[14] plague kills army and Hippocrates; 25.27 [12] fleet leaves; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

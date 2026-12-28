@@ -1,0 +1,19 @@
+{
+  "title": "Fabius stops an election and becomes consul again",
+  "facts": [
+    "livy-fabius-stops-the-vote"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-wins-at-nola-again"
+  ]
+}

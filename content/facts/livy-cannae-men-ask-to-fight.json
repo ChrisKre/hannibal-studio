@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the survivors of Cannae, banished to Sicily, sent men to Marcellus and asked for hard and dangerous work, so that they could wipe out their disgrace; the senate answered that it saw no reason to trust the state to men who had left their comrades at Cannae, that Marcellus might do as he thought best, and that none of them might return to Italy while the enemy was there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-6",
+      "words": "asperrima quaeque ad laborem periculumque deposcimus"
+    },
+    {
+      "source": "livy-latin-25-7",
+      "words": "qui ad Cannas commilitones suos pugnantis deseruissent"
+    },
+    {
+      "source": "livy-latin-25-7",
+      "words": "neu in Italiam reportaretur donec hostis in terra Italia esset"
+    }
+  ],
+  "hook": "The men of Cannae beg for danger, and the senate does not trust them",
+  "status": "compared",
+  "compared": {
+    "hash": "7dee26a5e22d860a18eff2be7804e27ea4d8e7f63ee1b144fa2347ac6b3b61fe"
+  }
+}

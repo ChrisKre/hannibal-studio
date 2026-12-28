@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Roman commander of Tarentum, Gaius Livius, had been drinking with friends since early in the day when news of the Numidians came; he only ordered half the cavalry out against them, and young conspirators playing revellers joked with him on his way home to bed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-29",
+      "words": "just when the drinking was at its height, that the Numidians were scouring the country"
+    },
+    {
+      "source": "polybius-shuckburgh-8-29",
+      "words": "bidding them take half the cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-8-29",
+      "words": "a company returning from a carouse"
+    },
+    {
+      "source": "polybius-shuckburgh-8-29",
+      "words": "where he went to bed full of wine"
+    }
+  ],
+  "hook": "The commander of Tarentum is walked home by the plotters",
+  "status": "compared",
+  "compared": {
+    "hash": "fc1b05ba1709fd395df6281b84f8b523340879516946db6edc35f942d5771872"
+  }
+}

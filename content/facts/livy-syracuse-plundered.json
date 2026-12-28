@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Marcellus sent an officer to secure the king's treasure and then let his soldiers plunder Syracuse; the booty was so great that Carthage itself, had it been taken then, would hardly have yielded as much",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-31",
+      "words": "ad accipiendam pecuniam regiam custodiendamque missus. urbs diripienda militi data est"
+    },
+    {
+      "source": "livy-latin-25-31",
+      "words": "praedae tantum fuit, quantum vix capta Carthagine tum fuisset"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Syracuse yields as much booty as Carthage might have",
+  "status": "compared",
+  "compared": {
+    "hash": "40f0ecb44767bd6d1d6711ad6dab3962c27614404468f2cca68bde9e7aed4085"
+  }
+}

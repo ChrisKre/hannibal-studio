@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says that when the first voting group named Titus Otacilius and Marcus Aemilius Regillus as consuls, Fabius, who held the election, told the voters to choose someone who was a match for Hannibal, spoke against Otacilius although he was married to his own niece, and had the group vote again; it chose Fabius and Marcellus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-7",
+      "words": "eaque T. Otacilium M. Aemilium Regillum consules diceret"
+    },
+    {
+      "source": "livy-latin-24-8",
+      "words": "Hannibali imperatori parem consulem nomino"
+    },
+    {
+      "source": "livy-latin-24-8",
+      "words": "T. Otacilius sororis meae filiam uxorem"
+    },
+    {
+      "source": "livy-latin-24-8",
+      "words": "Aniensem iuniorum in suffragium revoca"
+    },
+    {
+      "source": "livy-latin-24-9",
+      "words": "creatique in ea consules Q. Fabius Maximus quartum M. Marcellus tertium"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Fabius stops an election that his niece's husband is winning",
+  "status": "compared",
+  "compared": {
+    "hash": "bc1a57bd53caa39917c40d935d007ef4e9797da0dd6d5dabb264a20b9ccc3091"
+  }
+}

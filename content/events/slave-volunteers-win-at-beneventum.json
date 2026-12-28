@@ -1,0 +1,33 @@
+{
+  "title": "Gracchus' slave soldiers win their freedom at Beneventum",
+  "facts": [
+    "livy-freedom-for-a-head",
+    "livy-heads-stall-the-battle",
+    "livy-hanno-loses-his-army-at-beneventum",
+    "livy-slow-fighters-eat-standing",
+    "livy-feast-of-the-freed"
+  ],
+  "who": [
+    "tiberius-gracchus"
+  ],
+  "where": {
+    "place": "beneventum",
+    "sure": "stated",
+    "from": [
+      "livy-hanno-loses-his-army-at-beneventum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-arms-for-214"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

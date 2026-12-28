@@ -1,0 +1,9 @@
+{
+  "fact": "livy-eighteen-legions",
+  "hash": "78a7cb4595f9af309d9f91e537198100d14305cd26610e6458e4a2e1743f8b6b",
+  "verdict": "supported",
+  "reason": "Livy 24.11 [2]-[5]: eighteen legions, six new, 150 warships; 24.9 [3], [7] names the consuls.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

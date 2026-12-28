@@ -1519,6 +1519,378 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.8": {
+      "date": "2026-12-28",
+      "hash": "72cc78b14534225a12d72f117a8f3ae2847d310f41abaa69a711a8d73d671a77",
+      "facts": [
+        "livy-fabius-stops-the-vote"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.9": {
+      "date": "2026-12-28",
+      "hash": "39e5d567b253a64f583cf25a04df1a4dd2080eae43703e0f6887a101f270a6c2",
+      "facts": [
+        "livy-eighteen-legions",
+        "livy-fabius-stops-the-vote"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.11": {
+      "date": "2026-12-28",
+      "hash": "9a45163ed3727e67dd37fab8fc21febc60ec436979480c0457bd213ae25f32c9",
+      "facts": [
+        "livy-eighteen-legions",
+        "livy-rich-pay-the-sailors"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.12": {
+      "date": "2026-12-28",
+      "hash": "c055eb7988a3a8d3c0bb136e0f187805943ca6a8585af80d11785b0b3897a5ae",
+      "facts": [
+        "livy-hannibal-at-lake-avernus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.13": {
+      "date": "2026-12-28",
+      "hash": "0cfd990457dea544cccaef713523514ce9ffb0ad97c59631fc6e8303b5cf0a5a",
+      "facts": [
+        "livy-five-young-tarentines",
+        "livy-hannibal-at-lake-avernus",
+        "livy-tarentum-a-port-for-philip"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.14": {
+      "date": "2026-12-28",
+      "hash": "8f5db9d3abced0ecd4c5ace482ee13326a48811db133902e88a1f190b1c4aea5",
+      "facts": [
+        "livy-freedom-for-a-head",
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-heads-stall-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.15": {
+      "date": "2026-12-28",
+      "hash": "56390eaa7661f04cd5b1044850aa439ad23ce4d05fd191f7e16c8aa2e7efd988",
+      "facts": [
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-heads-stall-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.16": {
+      "date": "2026-12-28",
+      "hash": "b8d666a3a700fa6e1347ca5867f478105411b33a9729efa910df1c3dd90be48e",
+      "facts": [
+        "livy-feast-of-the-freed",
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-slow-fighters-eat-standing"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.17": {
+      "date": "2026-12-28",
+      "hash": "af3066b85f0180e664842b7e8138b1401320bb4c1d06842bf5a9704ef3f15f96",
+      "facts": [
+        "livy-nero-misses-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.18": {
+      "date": "2026-12-28",
+      "hash": "0736b96262a415e5fcadc3290a278762bbd789f5f7c411779fa2b8ee2df762e9",
+      "facts": [
+        "livy-censors-punish-shirkers",
+        "livy-rome-lives-on-credit"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.19": {
+      "date": "2026-12-28",
+      "hash": "b68bf616a0aef26e671bdeb51cad4d85a4b5b17ba8434b63a65c9fc3468bc55a",
+      "facts": [
+        "livy-casilinum-retaken"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.40": {
+      "date": "2026-12-28",
+      "hash": "2c7abdc3604d87a4fce3ae218d3562cc6ecb37df76968f9505a2022710286dcf",
+      "facts": [
+        "livy-philip-burns-his-ships",
+        "livy-philip-flees-half-dressed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.44": {
+      "date": "2026-12-28",
+      "hash": "bd3d6ffd6721a06b1b12d9ebb55f708e066f2d1af58ea429ab604138e7ab50bc",
+      "facts": [
+        "livy-fabius-dismounts-for-his-son"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.2": {
+      "date": "2026-12-28",
+      "hash": "46765ffd896fd7d748e16aea008a8476e63519e389b9fff0e2bad65eddfbd477",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: young Scipio elected aedile below the usual age (25.2 [6]-[7]), for the episodes on Scipio."
+    },
+    "25.3": {
+      "date": "2026-12-28",
+      "hash": "bbf22b9c3a2ea19391e26c538c1c77558720bd698162175edec3de24d7be57bc",
+      "facts": [
+        "livy-contractors-break-up-the-assembly",
+        "livy-postumius-sinks-ships-for-money"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.4": {
+      "date": "2026-12-28",
+      "hash": "252b502825c5b6b8e6da31715cb866e69ac96609af921c709c1f519624cc277d",
+      "facts": [
+        "livy-contractors-break-up-the-assembly"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.5": {
+      "date": "2026-12-28",
+      "hash": "30c33b99ab50e0d1667078c914150ad2d5e3b323d0aa3add1e79abead0c473f4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: boys under seventeen may be enrolled; Crassus elected chief priest."
+    },
+    "25.6": {
+      "date": "2026-12-28",
+      "hash": "bc948bfe503d99b778b26dc5fe2f4b78ef9711790f098c791954b2747ef5bb6c",
+      "facts": [
+        "livy-cannae-men-ask-to-fight"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.7": {
+      "date": "2026-12-28",
+      "hash": "6ce5662d355153d68e1b65ff103c780a66de0691bdd9669d87440d3fdb644294",
+      "facts": [
+        "livy-cannae-men-ask-to-fight"
+      ],
+      "covered": [
+        "livy-tarentine-hostages-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.8": {
+      "date": "2026-12-28",
+      "hash": "1273b9ba304304626feb80f3e31184612b8c3e0287c99e41cbc0651dcf254d42",
+      "facts": [],
+      "covered": [
+        "livy-tarentine-hostages-killed",
+        "tarentum-terms-with-hannibal"
+      ],
+      "note": "Read with the Latin and Polybius 8.26-27 (#552). Livy says the cattle belonged to the Carthaginians."
+    },
+    "25.9": {
+      "date": "2026-12-28",
+      "hash": "8eb73585690712c3f318f3aa1625da570c34cf573261d1e40c3884c38403458d",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 8.28-31 (#552); the night is cited from Polybius."
+    },
+    "25.10": {
+      "date": "2026-12-28",
+      "hash": "f3a471553f4936420b10a0e8114025d84a176b977d5852a576c013019b42d039",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 8.32-33 (#552); the night is cited from Polybius."
+    },
+    "25.12": {
+      "date": "2026-12-28",
+      "hash": "87441d61ab4d087cfffb252b24ac8502686cdabd23e0da53bfaad4c547bebeea",
+      "facts": [
+        "livy-games-for-apollo"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.13": {
+      "date": "2026-12-28",
+      "hash": "f5359f5622eac48005f109425af33ec482b3d7b2e84429cf540dda53e1aa7b65",
+      "facts": [
+        "livy-capua-sends-too-few-wagons",
+        "livy-paelignians-throw-the-banner"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.14": {
+      "date": "2026-12-28",
+      "hash": "f7e2f16c0a1b72217da9870976f60633e1fe777886bba19c1d05f30a192b5b41",
+      "facts": [
+        "livy-paelignians-throw-the-banner"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.16": {
+      "date": "2026-12-28",
+      "hash": "00de3afcb0694bd0934a8a9323b4f6c8ae158035520b29ad08009dae6e7e9b6d",
+      "facts": [
+        "livy-gracchus-ambushed-in-lucania"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.17": {
+      "date": "2026-12-28",
+      "hash": "4a0bdb58f46bdfa7cb957741dfc3ac9c6a93865fa0d388ca4d58e1dee791966f",
+      "facts": [
+        "livy-gracchus-killed-while-washing",
+        "livy-hannibal-buries-gracchus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.18": {
+      "date": "2026-12-28",
+      "hash": "4bb56d4d67695f3504d44c81e71fca6c0e01d285bf1ee8e4321df1b57c58ed97",
+      "facts": [
+        "livy-badius-and-crispinus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.19": {
+      "date": "2026-12-28",
+      "hash": "0fe3f0b77bd2535a3c473828a813ee925aabfd43aeb311122be92ece1e833a03",
+      "facts": [
+        "livy-centenius-asks-for-an-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.20": {
+      "date": "2026-12-28",
+      "hash": "c49a7828a031d3603db7360194ead4151009f8306397b3251f21e7552c5b346c",
+      "facts": [
+        "livy-freed-slaves-go-home",
+        "livy-fulvius-runs-from-herdonea"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.21": {
+      "date": "2026-12-28",
+      "hash": "3104b61de0656b9068429b1791ef99b1716a97229daf96a80481eedb464b0187",
+      "facts": [
+        "livy-fulvius-runs-from-herdonea"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.23": {
+      "date": "2026-12-28",
+      "hash": "6ed46ede79ae41c11157beac056a2302806d67cab98ccffaf7a95d08c31c99d8",
+      "facts": [
+        "livy-counting-the-stones-of-syracuse",
+        "livy-feast-of-diana-at-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.24": {
+      "date": "2026-12-28",
+      "hash": "711805e250bcacb44079d448a53a7ef5c2ffc9632828aba5d43d7de4f0478749",
+      "facts": [
+        "livy-feast-of-diana-at-syracuse",
+        "livy-marcellus-weeps-over-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.25": {
+      "date": "2026-12-28",
+      "hash": "6470b6de79f9338dbf5a54a3c781098ff29388a549a6a8376a4e6f25ff6d8440",
+      "facts": [
+        "livy-plunder-without-killing"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.26": {
+      "date": "2026-12-28",
+      "hash": "da37b989ebc092033f755641344b5606afbb7dc30ac0f1b51baa55a1537b0228",
+      "facts": [
+        "livy-plague-at-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.27": {
+      "date": "2026-12-28",
+      "hash": "2c2c0b1f159b76f26f24ec4e6a0b6a9cc6d7eb976e16aee1bba0b2048cc4fee6",
+      "facts": [
+        "livy-bomilcar-sails-past-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.28": {
+      "date": "2026-12-28",
+      "hash": "2659f25cb2ddf4208999b00bde56a7cddb881df2ff22127b8027ccb22bf3f17e",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: the citizens kill the officers of Epicydes and talk of surrender."
+    },
+    "25.29": {
+      "date": "2026-12-28",
+      "hash": "ca8ac2b9ca5035d9603e25f90ef01c23bde8eef48a7753c75816862afd8ad093",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: mercenaries kill the new magistrates of Syracuse."
+    },
+    "25.30": {
+      "date": "2026-12-28",
+      "hash": "9823f5351336baa804936edf541991e3aa83d3754dfd1bfc378cea73d3cde879",
+      "facts": [
+        "livy-moericus-opens-the-gate"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.31": {
+      "date": "2026-12-28",
+      "hash": "f8ad1e626be880e5ba959122c77e4875997be364a4a42f5040b7a1df8d9f853e",
+      "facts": [
+        "livy-grain-raid-on-utica",
+        "livy-marcellus-honours-archimedes",
+        "livy-syracuse-plundered"
+      ],
+      "covered": [
+        "archimedes-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says two sayings of a seer named Marcius came to light; one had, so it was said, foretold the defeat at Cannae, and because the other promised victory over the foreign enemy, Rome vowed games to Apollo, to which the people were told to give what they could, and which they watched with wreaths on their heads",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-12",
+      "words": "priore carmine Cannensis praedicta clades"
+    },
+    {
+      "source": "livy-latin-25-12",
+      "words": "Romani, si expellere vultis"
+    },
+    {
+      "source": "livy-latin-25-12",
+      "words": "haec est origo ludorum Apollinarium, victoriae"
+    },
+    {
+      "source": "livy-latin-25-12",
+      "words": "populus coronatus spectavit"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "An old saying tells Rome how to win: hold games for Apollo",
+  "status": "compared",
+  "compared": {
+    "hash": "d3a09a654742c922b8c31fdc32b26b993a85b308e143567f738da4bf11160a68"
+  }
+}

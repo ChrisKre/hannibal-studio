@@ -1,0 +1,9 @@
+{
+  "fact": "livy-freed-slaves-go-home",
+  "hash": "8708b124eb4c23c8999894c2987b96cfa1d6dff528c167c8a41c93f238c52ac2",
+  "verdict": "supported",
+  "reason": "25.20 [4] says they left as if discharged; 25.22 [2]-[4] orders search and return.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

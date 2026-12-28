@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says that when Fabius and Marcellus were consuls together, the senate decided to wage the war with eighteen legions, and six new ones had to be raised for it; the fleet was to be brought up to 150 warships",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-24-11",
+      "words": "duodeviginti legionibus bellum geri placuit"
+    },
+    {
+      "source": "livy-latin-24-11",
+      "words": "sex novae legiones erant scribendae"
+    },
+    {
+      "source": "livy-latin-24-11",
+      "words": "centum quinquaginta longarum classis navium eo anno expleretur"
+    },
+    {
+      "source": "livy-latin-24-9",
+      "words": "Q. Fabius Maximus quartum M. Claudius Marcellus tertium consulatum ineuntes"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Rome puts eighteen legions in the field",
+  "status": "compared",
+  "compared": {
+    "hash": "1cbea465fc91c87cd79c5d678a0576e82446ed50c6642321be4c721e93d4baff"
+  }
+}

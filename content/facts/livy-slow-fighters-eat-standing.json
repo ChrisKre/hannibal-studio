@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Gracchus freed all the slave volunteers after the battle, even four thousand who had fought slackly and withdrawn to a hill for fear of punishment; those had to swear to eat and drink only standing up for as long as they served, unless they were ill",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-16",
+      "words": "quattuor milia ferme volonum militum, quae pugnaverant segnius"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "omnes eos liberos esse iubere"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "non aliter quam stantes cibum potionemque, quoad stipendia facient, capturos esse"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Free, but you eat standing up",
+  "status": "compared",
+  "compared": {
+    "hash": "3fc44a1fe850a101deee68a32002341917b7218fc684e9c5b152af4e6bd10e88"
+  }
+}

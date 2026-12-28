@@ -1,0 +1,8 @@
+{
+  "event": "censors-punish-shirkers",
+  "hash": "eda137ff2188db9f4340a7c9b3f51114f09a0b27f3e9c771ba8319f7b5580f38",
+  "verdict": "supported",
+  "reason": "Livy 24.18 [2]-[9] punishments, [10]-[15] payment deferred and credit; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

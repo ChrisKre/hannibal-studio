@@ -1,0 +1,42 @@
+{
+  "title": "Fabius and Marcellus take Casilinum back",
+  "facts": [
+    "livy-casilinum-retaken"
+  ],
+  "who": [
+    "fabius",
+    "marcellus"
+  ],
+  "where": {
+    "place": "casilinum",
+    "sure": "stated",
+    "from": [
+      "livy-casilinum-retaken"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "nero-comes-too-late-at-nola"
+  ],
+  "before": [
+    "fabius-retakes-samnite-towns"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "casilinum",
+      "holder": "rome",
+      "facts": [
+        "livy-casilinum-retaken"
+      ]
+    }
+  ]
+}

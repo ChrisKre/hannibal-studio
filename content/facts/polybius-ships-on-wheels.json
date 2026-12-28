@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that because the Romans in the citadel blocked the harbour mouth of Tarentum, Hannibal had the Tarentines' ships put on wheeled trucks and pulled through a broad street to the open sea, so that they could cut the citadel off from supplies by sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "the citadel commanded the entrance to the harbour"
+    },
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "Trucks on wheels were quickly constructed"
+    },
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "dragged their ships across into the open sea"
+    },
+    {
+      "source": "polybius-shuckburgh-8-36",
+      "words": "blockade the Romans on the citadel"
+    }
+  ],
+  "hook": "A fleet rolls through the streets of Tarentum",
+  "status": "compared",
+  "compared": {
+    "hash": "61eea1647377498dc61d245d437c52523438c0b3c3f564d7642c987f720f1d72"
+  }
+}

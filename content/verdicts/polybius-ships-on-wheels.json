@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-ships-on-wheels",
+  "hash": "0974d86770d7f42a8b6c35931e0481786edf6fb4118795647f732561b49bc655",
+  "verdict": "supported",
+  "reason": "8.36 gives the commanded harbour entrance, wheeled trucks, broad street and sea blockade.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

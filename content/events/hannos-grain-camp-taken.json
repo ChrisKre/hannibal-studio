@@ -1,0 +1,34 @@
+{
+  "title": "The Romans take Hanno's grain camp near Beneventum",
+  "facts": [
+    "livy-capua-sends-too-few-wagons",
+    "livy-paelignians-throw-the-banner"
+  ],
+  "who": [
+    "romans",
+    "campanians"
+  ],
+  "where": {
+    "place": "beneventum",
+    "sure": "stated",
+    "from": [
+      "livy-paelignians-throw-the-banner"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "tarentum-taken-by-night"
+  ],
+  "before": [
+    "capua-ringed"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

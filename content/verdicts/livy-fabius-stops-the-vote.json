@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fabius-stops-the-vote",
+  "hash": "2d157f7a06b91fd992a7faca98e4c63f431e1c31b5ad8d41b57e944c6266eb4f",
+  "verdict": "supported",
+  "reason": "24.7.12, 24.8.2, 24.8.11, 24.8.20 and 24.9.3 give vote, speech, niece and new result.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

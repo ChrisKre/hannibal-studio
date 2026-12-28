@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that when the Roman fleet blocked the mouth of the river, Philip did not trust himself to fight on land or at sea; he pulled his ships ashore, burned them, and went home to Macedonia by land with an army that had largely lost its weapons, while the Roman fleet wintered at Oricum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-40",
+      "words": "ne navibus capessere fugam rex posset"
+    },
+    {
+      "source": "livy-latin-24-40",
+      "words": "subductis navibus atque incensis terra Macedoniam petiit magna ex parte inermi exercitu spoliatoque"
+    },
+    {
+      "source": "livy-latin-24-40",
+      "words": "Romana classis cum M. Valerio Orici hibernavit"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "The king of Macedon burns his own fleet",
+  "status": "compared",
+  "compared": {
+    "hash": "762e10b1012687eae17e4a1ca1aa1395baf00972e46753d6668467943b2d4dc8"
+  }
+}
