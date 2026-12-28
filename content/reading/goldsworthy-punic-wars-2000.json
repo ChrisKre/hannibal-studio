@@ -729,6 +729,102 @@
       ],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p188": {
+      "date": "2026-12-28",
+      "hash": "73902444063477100ba0a52360f4198d5739ea8bb6b1439335756040f2f3c9c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read (#552). Silius' scalp on Flaminius' helmet is not written yet: episode 7 is firm, so it waits for its beat sheet."
+    },
+    "p189": {
+      "date": "2026-12-28",
+      "hash": "ac38a4831f2ac1b43d59d4651f9de84fcbd7c6bd8ce4982a5d4c2c289e1d4dfc",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552): no new fact, the numbers are in Polybius and Livy."
+    },
+    "p215": {
+      "date": "2026-12-28",
+      "hash": "605601a7d0272968d17f05aaaa6065e98b36480ae22dadbe71bd61bdc942678f",
+      "facts": [
+        "goldsworthy-maharbal-scene-doubted",
+        "goldsworthy-rome-too-far-for-cavalry"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p216": {
+      "date": "2026-12-28",
+      "hash": "a13871f66325d5747d3a9f15faf2eae3fbfbd935e815e48a8352bda91c4e8a74",
+      "facts": [
+        "goldsworthy-march-on-rome-open"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p217": {
+      "date": "2026-12-28",
+      "hash": "a7ce923b814da78b085cf2492ff1366a2d3ca00b801881eeabe9e911fee295ad",
+      "facts": [
+        "goldsworthy-carthalo-hints-at-peace",
+        "goldsworthy-hundred-thousand-lost"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p218": {
+      "date": "2026-12-28",
+      "hash": "60f2f8218f38992f4410cbdb163d2d98740f7f822850a3159367e2c9fa8f61ec",
+      "facts": [
+        "goldsworthy-most-serious-crisis",
+        "goldsworthy-survivors-sent-to-sicily"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p219": {
+      "date": "2026-12-28",
+      "hash": "1781f522180710b4645c530c454b2735d3abadb9614e282bc7e447d0edb1f4cc",
+      "facts": [
+        "goldsworthy-varro-thanked"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p220": {
+      "date": "2026-12-28",
+      "hash": "c187679fcc626c9796bfb38fa242b6076f77683ff663cc55b2be9e22eae2eb8b",
+      "facts": [
+        "goldsworthy-war-of-towns"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p221": {
+      "date": "2026-12-28",
+      "hash": "28b629fbe2e7f383fc942f650bafe2a421316f7e3e274bfb1107aadb6b7969c4",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552): the march on Rome of 211 belongs to episode 16."
+    },
+    "p222": {
+      "date": "2026-12-28",
+      "hash": "f750c33fcd930d6b62b00c6e780917e7b6bcc632a9966cecc4e0910599a5d487",
+      "facts": [
+        "goldsworthy-livy-inflated-battles"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p223": {
+      "date": "2026-12-28",
+      "hash": "f623b5adb5ba20366f21d49deeafaa8c13111ff4fbc423b5a07b07f6872c5f2e",
+      "facts": [
+        "goldsworthy-most-allies-stay"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

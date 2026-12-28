@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the survivors of Cannae were formed into two legions and sent to Sicily, not to be discharged or to come back to Italy before the war was over, and that some were still serving twenty years later",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p218"
+    }
+  ],
+  "hook": "The survivors of Cannae may not come home",
+  "status": "compared",
+  "compared": {
+    "hash": "7249036edf1cf5042f018126226bf7675b558a79b105a9ddbbe6677640122f49"
+  }
+}

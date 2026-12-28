@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that although much of southern Italy went over to Hannibal or was taken by him, most of Rome's allies stayed loyal, the Latin towns above all, and seldom did a whole region rebel at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p223"
+    }
+  ],
+  "hook": "Most of Rome's allies do not move",
+  "status": "compared",
+  "compared": {
+    "hash": "d17ca2368079547286b81235647537c26b45e3f8bf9f2e1c90ab3fd7dedbb0f7"
+  }
+}

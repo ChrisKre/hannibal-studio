@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-rome-too-far-for-cavalry",
+  "hash": "881ae3371386df585e8585073286ce74b860ff24e61b89866b053a642628dde0",
+  "verdict": "supported",
+  "reason": "p215 gives the distance as just under 250 miles and doubts that even a few horsemen could cover it in five days.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

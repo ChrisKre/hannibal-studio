@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos reads the treaty with Philip as a hint that Hannibal did not mean to destroy Rome: it expects a Rome that could still wage war against a great power, and he sees the alliances as a way to hold it down after the peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.3"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Hannibal plans for a Rome that is beaten, not gone",
+  "status": "compared",
+  "compared": {
+    "hash": "473f11a1e65b518e1ae4613adae042bf5e2bab67bd61f8ceb3d8b6a8b3b19882"
+  }
+}

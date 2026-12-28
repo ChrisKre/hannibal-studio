@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the war in Italy changed after 216: Hannibal now had bases that could feed his army but also allies he had to protect, and the fighting turned on fortified towns, with pitched battles rarer than sieges, raids and skirmishes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p220"
+    }
+  ],
+  "hook": "New friends feed Hannibal, and tie him down",
+  "status": "compared",
+  "compared": {
+    "hash": "d88ec55b3a64949674ebb8c96d61100bf52ee08cfb8a7aa397143125a90f3efd"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Varro was received with praise when he was called back to Rome, for not having given up on the state; he held further commands in the war but never again led an army in a major battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p219"
+    }
+  ],
+  "hook": "The beaten consul is thanked for not giving up",
+  "status": "compared",
+  "compared": {
+    "hash": "2dc658997e107f654e91f7fee89bb417cc644190eb3525c86234189512810a4b"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos judges that the treaty with Capua gave Hannibal little: Capua promised no troops, supplies or money, so that he had in effect won its neutrality and no more",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.1"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal wins Capua, and gets very little for it",
+  "status": "compared",
+  "compared": {
+    "hash": "e7fa7fac9054cb209375b3298c536b650d91af40b41aa333be9c2fa3d88b0586"
+  }
+}

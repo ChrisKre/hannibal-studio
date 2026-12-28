@@ -1,0 +1,26 @@
+{
+  "title": "The war in Italy turns into a war of towns",
+  "facts": [
+    "goldsworthy-war-of-towns",
+    "goldsworthy-most-allies-stay",
+    "hoyos-allies-in-patches",
+    "hoyos-italians-fill-the-army"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "strategy",
+    "allegiance"
+  ]
+}

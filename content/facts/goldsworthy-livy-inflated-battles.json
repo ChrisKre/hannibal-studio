@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy warns that after 216 much rests on Livy, who often cannot be trusted: many of his battles seem to be small skirmishes blown up, perhaps to flatter the families of Roman senators",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p222"
+    }
+  ],
+  "hook": "Some of Livy's battles may have been small skirmishes",
+  "status": "compared",
+  "compared": {
+    "hash": "2930d6a4f8e9f9fff748adc66174e8def283ed0c63fce9319ef1380386f1db57"
+  }
+}

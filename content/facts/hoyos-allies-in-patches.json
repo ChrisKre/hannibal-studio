@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos calls Hannibal's alliance in southern Italy a flawed mosaic: his new allies did not form one block, Roman strongholds lay scattered between them, and while he could not be everywhere, Roman armies in several places wore his allies down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.6"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Hannibal's Italy is full of holes",
+  "status": "compared",
+  "compared": {
+    "hash": "3e96c2ecf3683641ee072c8fa59f84b200a80473209a7b9702389d24c215bd61"
+  }
+}

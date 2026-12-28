@@ -1,0 +1,14 @@
+{
+  "claim": "Livy says that all over Italy the common people were for Carthage and the senates for Rome; Hoyos objects that Livy's own account keeps contradicting this, since nobles led nearly every change of side that is recorded, as at Capua, Locri and Tarentum",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.1"
+    }
+  ],
+  "hook": "Did the poor open the gates to Hannibal? Mostly it was nobles",
+  "status": "compared",
+  "compared": {
+    "hash": "7bc8d3994cf1f662d40c954eeb5c1dc1c403cdf88f2e2de762bdf380fc38889a"
+  }
+}

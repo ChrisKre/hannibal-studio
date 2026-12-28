@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the troops brought by Bomilcar, the four thousand Numidian horsemen and forty elephants sent over in 215, were the only reinforcement Hannibal ever got from abroad; the larger force meant to follow went to Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.4"
+    }
+  ],
+  "hook": "Carthage sends Hannibal help from overseas just once",
+  "status": "compared",
+  "compared": {
+    "hash": "82e90b6c7408d97cbac27662d3256f6f68c9ea283826538d054bb3c94be23491"
+  }
+}

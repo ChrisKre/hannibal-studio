@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks Hannibal could probably not have taken Rome if it had resisted at all, but that nobody can answer whether the Romans would have fought or asked for peace with him at their walls after Cannae",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p216"
+    }
+  ],
+  "hook": "Would Rome have fought? Nobody can know",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-blockade-would-have-worked"
+  ],
+  "compared": {
+    "hash": "dec1b3d24c56be26486095d137c51122f2b66bdbf8e4c56b2ecd1f0ab73b2000"
+  }
+}

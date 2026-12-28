@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the treaty between Hannibal and Philip stayed a paper promise: Philip was never asked for help, and Macedon later paid dearly for it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.3"
+    }
+  ],
+  "hook": "An alliance that never sends a single soldier",
+  "status": "compared",
+  "compared": {
+    "hash": "13ee546b7ffc3c2ef5d9492b65bb848c009ac1cf9bdb0120b8f5423a2e921d0b"
+  }
+}

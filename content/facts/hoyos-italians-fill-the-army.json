@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal kept up his army after Cannae mainly by taking Italian recruits into his own ranks, and that he may have had 60,000 to 70,000 men under arms in southern Italy between 216 and 211",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c10.4"
+    }
+  ],
+  "hook": "Italians fill the gaps in Hannibal's army",
+  "status": "compared",
+  "compared": {
+    "hash": "b46150ca3a67f780f3fb19adf0518f521502aababc28ccbf679fee1eb331a8ff"
+  }
+}

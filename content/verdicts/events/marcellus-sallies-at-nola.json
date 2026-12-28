@@ -1,8 +1,8 @@
 {
   "event": "marcellus-sallies-at-nola",
-  "hash": "8cded591e1b2307d280062442290598341b6e709ed9c8081023deb621c07f935",
+  "hash": "c6676175b3a3b63ed36ae274c88318f17603f41fe0adfe21a49e08ad50edb486",
   "verdict": "supported",
-  "reason": "23.16 [2]-[13] has Marcellus burst out of the gates of Nola against Hannibal, and nothing in 23.16 or 23.17 contradicts the guessed year 216.",
+  "reason": "Livy 23.16 places the sudden sortie by Marcellus through the gates at Nola against Hannibal; nothing contradicts the guessed year 216.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
