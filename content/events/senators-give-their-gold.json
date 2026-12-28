@@ -1,0 +1,25 @@
+{
+  "title": "Rome's senators give their gold for the fleet",
+  "facts": [
+    "livy-senators-give-up-their-gold"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sicilians-accuse-marcellus"
+  ],
+  "before": [
+    "salapia-betrayed"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

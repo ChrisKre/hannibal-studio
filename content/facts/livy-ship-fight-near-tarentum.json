@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Decimus Quinctius, bringing grain to the Romans in the citadel of Tarentum with some twenty ships, met as many Tarentine ships about fifteen miles from the city; Nico, one of those who had betrayed Tarentum, ran him through with a spear, and the Roman fleet was scattered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-39",
+      "words": "classis viginti ferme navium"
+    },
+    {
+      "source": "livy-latin-26-39",
+      "words": "cum pari navium Tarentinarum numero quindecim milia ferme ab urbe"
+    },
+    {
+      "source": "livy-latin-26-39",
+      "words": "eius factionis erat quae Tarentum Hannibali prodiderat"
+    },
+    {
+      "source": "livy-latin-26-39",
+      "words": "incautum hasta transfigit"
+    },
+    {
+      "source": "livy-latin-26-39",
+      "words": "Romana navis capitur"
+    }
+  ],
+  "hook": "One of those who betrayed Tarentum kills a Roman captain",
+  "status": "compared",
+  "compared": {
+    "hash": "812f22d693bb1a64ae5d078a379f7dd0456db2c53d75ea32e9df908ae8553656"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-three-generals-confer",
+  "hash": "02057b7bf69fd750ff299ec389326ff1030435d5dfbc8bc6b624ff4e3e76d29e",
+  "verdict": "supported",
+  "reason": "Livy 27.20 [3]-[8] gives the late arrival and every part of the plan (Italy, the Balearics, Lusitania without battle).",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

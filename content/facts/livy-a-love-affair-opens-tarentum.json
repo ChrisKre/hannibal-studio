@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the commander of a Bruttian troop guarding Tarentum for Hannibal was in love with a woman whose brother served under Fabius; the brother went over as if deserting, won the officer's friendship and talked him into giving up his stretch of the wall",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-15",
+      "words": "deperibat amore mulierculae cuius frater in exercitu Fabii consulis erat"
+    },
+    {
+      "source": "livy-latin-27-15",
+      "words": "pro perfuga iussus Tarentum transire"
+    },
+    {
+      "source": "livy-latin-27-15",
+      "words": "perpulit eum ad proditionem custodiae loci"
+    }
+  ],
+  "hook": "Tarentum is lost through a love affair",
+  "status": "compared",
+  "compared": {
+    "hash": "7c5984f852af1180994abc4519aaf054894ccb9bfdf8541d5f23beca5d18717d"
+  }
+}

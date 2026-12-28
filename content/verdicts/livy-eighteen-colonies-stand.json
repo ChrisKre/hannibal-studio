@@ -1,0 +1,8 @@
+{
+  "fact": "livy-eighteen-colonies-stand",
+  "hash": "72b2ffba07d112717fef9d9605b6a0aadca57284256f0219fbe1ad4f144a87da",
+  "verdict": "supported",
+  "reason": "27.10 [3]-[4] gives Sextilius' answer, [7]-[8] names eighteen peoples (counted), and [10] gives the silent rebuke.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

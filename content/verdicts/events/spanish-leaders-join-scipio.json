@@ -1,8 +1,8 @@
 {
   "event": "spanish-leaders-join-scipio",
-  "hash": "54bf08674702c839faacd363edd30cc09af02ed03e58440b70beda5bb896699a",
+  "hash": "5f9c45419e3a35f63b181ee3136ecadc846a3c0bf501daefa5af55dac647dca2",
   "verdict": "supported",
-  "reason": "27.17 [1]-[3], [9]-[17] gives the leaders leaving Hasdrubal and joining Scipio in Spain; the date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 27.17 [1]-[3] and Polybius 10.35 put the desertion of Indibilis (Andobales) and Mandonius in Spain, and nothing contradicts the guessed 209-208 BC; the event's \"who\" list omits the two leaders themselves.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

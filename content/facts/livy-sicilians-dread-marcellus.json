@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when the lot gave Marcellus Sicily again, Sicilians in Rome went round the senators' houses in mourning clothes and said it would be better for the island to be buried by the fires of Etna; Marcellus then exchanged provinces with his colleague Laevinus and got the war against Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-29",
+      "words": "circumibant enim senatorum domos cum veste sordida"
+    },
+    {
+      "source": "livy-latin-26-29",
+      "words": "obrui Aetnae ignibus aut mergi freto satius illi insulae esse"
+    },
+    {
+      "source": "livy-latin-26-29",
+      "words": "inter ipsos consules permutatio provinciarum"
+    }
+  ],
+  "hook": "Rather buried by Etna than ruled by Marcellus",
+  "status": "compared",
+  "compared": {
+    "hash": "a2fcb8f40f7e658bf1727e0aebc5fc6366e6e4db7423f2f82a6ad3e885b381aa"
+  }
+}

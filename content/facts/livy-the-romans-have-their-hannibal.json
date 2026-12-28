@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hannibal was hurrying to Tarentum by day and night when he heard that it was taken, and said that the Romans too had their Hannibal: his own side had lost Tarentum by the same trick by which it had won it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-16",
+      "words": "dies noctesque cursim agmine acto"
+    },
+    {
+      "source": "livy-latin-27-16",
+      "words": "et Romani suum Hannibalem inquit habent; eadem qua ceperamus arte Tarentum amisimus"
+    }
+  ],
+  "hook": "\"The Romans have their Hannibal too\"",
+  "status": "compared",
+  "compared": {
+    "hash": "1ba0053856adc807654ec691be0ddb3956b7fcdafc7092b554dfac4d5098f1ee"
+  }
+}

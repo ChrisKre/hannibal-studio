@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the senate debated the Syracusans' complaint that Marcellus had stripped their city and its temples, and let all his acts stand; the envoys then threw themselves at Marcellus' knees and asked him to take them and Syracuse under his protection, which he promised",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-30",
+      "words": "exhausta urbis et refracta ac spoliata deum delubra"
+    },
+    {
+      "source": "livy-latin-26-32",
+      "words": "rata habenda esse"
+    },
+    {
+      "source": "livy-latin-26-32",
+      "words": "ad genua se Marcelli consulis proiecerunt"
+    },
+    {
+      "source": "livy-latin-26-32",
+      "words": "in fidem clientelamque se urbemque Syracusas acciperet"
+    }
+  ],
+  "hook": "They accuse the conqueror, then kneel before him",
+  "status": "compared",
+  "compared": {
+    "hash": "1931cacf5f1e33cbe41179b5310c172b303b744094f8c45a9a6b9a1b4e38887e"
+  }
+}

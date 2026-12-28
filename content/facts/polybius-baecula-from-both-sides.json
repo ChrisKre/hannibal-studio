@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Scipio sent his light troops up the hill at Baecula, and while Hasdrubal was still leading his men out, Scipio himself climbed on the enemy's left and Laelius on the right, and they struck an army that had not yet formed up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "assault the brow of the hill and attack the enemy’s pickets"
+    },
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "going round the brow of the hill to the enemy’s left"
+    },
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "to make a similar attack on the right of the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "confusion and bustle of falling in"
+    }
+  ],
+  "hook": "Hasdrubal trusts his hill, and Scipio climbs it",
+  "status": "compared",
+  "compared": {
+    "hash": "71af265dc35ccef45f226e208f6fe3f1b48bba8a5f7709d6fb7f7dd83a71de01"
+  }
+}

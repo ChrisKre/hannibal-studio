@@ -1,0 +1,25 @@
+{
+  "title": "Marcellus is accused in Rome and elected consul",
+  "facts": [
+    "livy-marcellus-accused-and-elected"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-fights-hannibal-near-canusium"
+  ],
+  "before": [
+    "marcellus-ambushed"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

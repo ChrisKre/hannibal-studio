@@ -1,8 +1,8 @@
 {
   "event": "baecula-battle",
-  "hash": "1f4f6baa81a450e0d4cd56950c5b3721b03ac51281312dd4a7f4f0e4358becd4",
+  "hash": "d4bd3d4268584376b474263ccc88b2c170168f73b012fdf6af3e02a8191cd8f1",
   "verdict": "supported",
-  "reason": "Polybius 10.38 says Hasdrubal was encamped at Baecula and shifted to a nearby position, so the guessed 'Baecula' and the title's 'near' fit. 10.38-40 give the Iberians' part, Scipio's win and Hasdrubal's escape. The guessed 208 BC is not contradicted (10.40: late in the season).",
+  "reason": "Polybius 10.38-39 and Livy 27.18-19 put Scipio's win and Hasdrubal's escape at or near Baecula, and nothing in the passages contradicts the date 209-208 BC, which they do not state and the event marks as guessed.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

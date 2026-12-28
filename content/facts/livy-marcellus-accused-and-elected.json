@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says a tribune of the people, Gaius Publicius Bibulus, wanted to take Marcellus' command away, because his army had been beaten and spent the summer under roofs at Venusia; Marcellus answered with his deeds, the motion failed, and the day after he was elected consul",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-20",
+      "words": "C. Publicius Bibulus tribunus plebis"
+    },
+    {
+      "source": "livy-latin-27-20",
+      "words": "de imperio abrogando eius agebat"
+    },
+    {
+      "source": "livy-latin-27-21",
+      "words": "aestiva Venusiae sub tectis agere"
+    },
+    {
+      "source": "livy-latin-27-21",
+      "words": "sed postero die consulem eum ingenti consensu centuriae omnes crearent"
+    }
+  ],
+  "hook": "One day accused, the day after elected consul",
+  "status": "compared",
+  "compared": {
+    "hash": "2c8a984328af3ad46df54b6e1d482a1b9098d11d0e1f6dc1f98c9aa79d7f55c8"
+  }
+}

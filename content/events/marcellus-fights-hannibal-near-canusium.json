@@ -1,0 +1,25 @@
+{
+  "title": "Marcellus follows Hannibal from Canusium and fights him for three days",
+  "facts": [
+    "livy-marcellus-beaten-near-canusium",
+    "livy-barley-for-the-beaten",
+    "livy-elephants-turn-near-canusium"
+  ],
+  "who": [
+    "marcellus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "twelve-colonies-refuse"
+  ],
+  "before": [
+    "fabius-retakes-tarentum"
+  ]
+}

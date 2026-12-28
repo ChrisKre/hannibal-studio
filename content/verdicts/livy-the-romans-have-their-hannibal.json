@@ -1,0 +1,9 @@
+{
+  "fact": "livy-the-romans-have-their-hannibal",
+  "hash": "f4115a4735aed96a5583e086ffdfa0d966915dad2f4ef2b423614a67b01bafd2",
+  "verdict": "supported",
+  "reason": "Livy 27.16 [10] gives the march by day and night, the news that the city was taken, and both halves of the remark.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

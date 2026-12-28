@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal had men from Metapontum offer Fabius their town, and lay in ambush on the way; but the birds and the sacrifice warned Fabius, he did not come on the day agreed, and when the men were sent again and seized, they gave the trap away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-16",
+      "words": "haud procul Metaponto insidias ponit"
+    },
+    {
+      "source": "livy-latin-27-16",
+      "words": "aves semel atque iterum non addixerunt"
+    },
+    {
+      "source": "livy-latin-27-16",
+      "words": "ab insidiis praedixit"
+    },
+    {
+      "source": "livy-latin-27-16",
+      "words": "metu gravioris quaestionis detegunt insidias"
+    }
+  ],
+  "hook": "The birds warn Fabius, and Hannibal waits in vain",
+  "status": "compared",
+  "compared": {
+    "hash": "2e04e116efaf6a9588e891a18441d1152e0277c379341ee347a8a0ed793e025e"
+  }
+}

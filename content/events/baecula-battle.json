@@ -2,7 +2,13 @@
   "title": "Near Baecula: Scipio wins, Hasdrubal gets away",
   "facts": [
     "baecula-hasdrubal-escapes",
-    "scipio-called-king"
+    "scipio-called-king",
+    "polybius-hasdrubal-plans-for-defeat",
+    "polybius-baecula-from-both-sides",
+    "livy-stones-on-the-slope-of-baecula",
+    "polybius-scipio-lets-hasdrubal-go",
+    "livy-king-is-unbearable-in-rome",
+    "livy-massiva-sent-home"
   ],
   "who": [
     "scipio-africanus",
@@ -15,12 +21,12 @@
   },
   "when": {
     "date": {
-      "from": "208",
+      "from": "209",
       "to": "208",
       "sure": "guessed"
     }
   },
   "after": [
-    "marcellus-ambushed"
+    "spanish-leaders-join-scipio"
   ]
 }

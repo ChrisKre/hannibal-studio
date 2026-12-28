@@ -1,0 +1,8 @@
+{
+  "fact": "livy-twelve-colonies-refuse",
+  "hash": "dacb36d5ba028da6d3515e1a533c80ddcb5f40cc5b1db3db56ca4df3652d186f",
+  "verdict": "supported",
+  "reason": "27.9 [7], [13] gives twelve of thirty colonies saying they have no soldiers or money, and [14] the panic in which a great part of the senate said the empire was finished.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio did not pursue Hasdrubal at once after Baecula, for fear that the other Carthaginian generals would attack him; he sent a troop to the passes of the Pyrenees to watch for Hasdrubal and wintered at Tarraco",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-39",
+      "words": "Scipio did not think it advisable to pursue Hasdrubal at once, for fear of being attacked"
+    },
+    {
+      "source": "polybius-shuckburgh-10-40",
+      "words": "to the passes of the Pyrenees to keep a look-out for Hasdrubal"
+    },
+    {
+      "source": "polybius-shuckburgh-10-40",
+      "words": "he retired with his army to Tarraco"
+    }
+  ],
+  "hook": "Scipio wins and lets his enemy march away",
+  "status": "compared",
+  "compared": {
+    "hash": "64f340c5fc53458533188139b6a3761f0ace5152c7efdd7307412780fa950006"
+  }
+}

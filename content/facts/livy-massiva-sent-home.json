@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says a boy among the prisoners of Baecula turned out to be Massiva, nephew of Masinissa, who had ridden into the battle without his uncle's knowledge; Scipio gave him a gold ring, a tunic, a Spanish cloak and a horse and sent him back to Masinissa",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-19",
+      "words": "cum avunculo Masinissa"
+    },
+    {
+      "source": "livy-latin-27-19",
+      "words": "inscio avunculo, clam armis equoque sumpto in aciem exisse"
+    },
+    {
+      "source": "livy-latin-27-19",
+      "words": "tum puero anulum aureum, tunicam lato clavo cum Hispano sagulo"
+    },
+    {
+      "source": "livy-latin-27-20",
+      "words": "proelium factum ad Baeculam"
+    }
+  ],
+  "hook": "A captured boy goes back to his uncle with a gold ring",
+  "status": "compared",
+  "compared": {
+    "hash": "14cf39b10ff170cc399640184ff9564de89527b3862cfd70c19fb05b0ba35154"
+  }
+}

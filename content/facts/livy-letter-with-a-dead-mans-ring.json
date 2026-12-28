@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal buried Marcellus, kept his signet ring and wrote to Salapia in his name; but the town had been warned, let some six hundred deserters in Roman arms through the gate, dropped the portcullis behind them and attacked them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-28",
+      "words": "ibi inventum Marcelli corpus sepelit"
+    },
+    {
+      "source": "livy-latin-27-28",
+      "words": "anulis Marcelli simul cum corpore Hannibal potitus erat"
+    },
+    {
+      "source": "livy-latin-27-28",
+      "words": "litterae ab Hannibale allatae sunt Marcelli nomine compositae"
+    },
+    {
+      "source": "livy-latin-27-28",
+      "words": "cum sescenti ferme intrassent, remisso fune quo suspensa erat cataracta"
+    }
+  ],
+  "hook": "A letter in a dead man's name",
+  "status": "compared",
+  "compared": {
+    "hash": "61668204cbb180fa45c0af1f583c4bb37da8a79764c6bc6fd61624fdc524fb9d"
+  }
+}

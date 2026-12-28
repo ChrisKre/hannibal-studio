@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Marcellus met Hannibal at Canusium, followed him and pressed him until he had to fight; on the second day Marcellus moved a legion forward in the middle of the fight, the line fell into disorder and fled, and about 2,700 Romans and allies fell",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-12",
+      "words": "ad Canusium Hannibali occurrit"
+    },
+    {
+      "source": "livy-latin-27-12",
+      "words": "legionem in primam aciem inducit"
+    },
+    {
+      "source": "livy-latin-27-12",
+      "words": "turbata tota acies est, dein prorsus fusa"
+    },
+    {
+      "source": "livy-latin-27-12",
+      "words": "ad duo milia et septingenti civium sociorumque"
+    }
+  ],
+  "hook": "Marcellus moves a legion in mid-battle, and his line breaks",
+  "status": "compared",
+  "compared": {
+    "hash": "6382422bc1a28de8cdfd3d48121e672fd31672631251440f5926d84b0eb9916b"
+  }
+}

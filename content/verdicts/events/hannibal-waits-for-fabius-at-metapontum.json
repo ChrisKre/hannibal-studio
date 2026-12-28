@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-waits-for-fabius-at-metapontum",
+  "hash": "66aa8a7b19e9a8ed4c65f4f8a11ccf68e9a880c577b80bb34bc8941121ebe6f3",
+  "verdict": "supported",
+  "reason": "27.16 [12]-[16] sets the trap not far from Metapontum, and nothing contradicts the guessed 209.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal lays a trap for Fabius near Metapontum",
+  "facts": [
+    "livy-birds-save-fabius"
+  ],
+  "who": [
+    "hannibal",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-retakes-tarentum"
+  ],
+  "before": [
+    "marcellus-ambushed"
+  ]
+}

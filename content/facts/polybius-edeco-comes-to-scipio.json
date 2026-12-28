@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Edeco, prince of the Edetani, heard that Scipio had his wife and children, and came to Tarraco of his own will to offer friendship; Scipio gave his family back, and all the peoples north of the Ebro that had not yet joined the Romans now did",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-34",
+      "words": "Scipio had got his wife and children into his hands"
+    },
+    {
+      "source": "polybius-shuckburgh-10-34",
+      "words": "he came to Tarraco, accompanied by his kinsfolk and friends"
+    },
+    {
+      "source": "polybius-shuckburgh-10-35",
+      "words": "all the tribes living north of the Ebro"
+    }
+  ],
+  "hook": "A prince comes for his family and brings his people over",
+  "status": "compared",
+  "compared": {
+    "hash": "2b998347386827e46362ac607347e98d92fa27b6e0c77235c5b29175d09f83d2"
+  }
+}
