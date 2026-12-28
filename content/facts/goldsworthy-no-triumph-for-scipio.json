@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Scipio was refused a triumph for Spain because he had never held a magistracy, but easily won the consulship of 205, although he was well below the usual age",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p285"
+    }
+  ],
+  "hook": "No triumph for Spain, but the consulship",
+  "status": "compared",
+  "compared": {
+    "hash": "eecf352804c185f7e449a1920576e69fb76d1cedfa33721decf29c685ca42ac0"
+  }
+}

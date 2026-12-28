@@ -1313,6 +1313,61 @@
       "facts": [],
       "covered": [],
       "note": "Read (#552). Mago in Liguria and Hannibal's departure from Italy are left for episodes 24 to 27."
+    },
+    "p280": {
+      "date": "2026-12-28",
+      "hash": "3d09c122ee0de182afd997200cc98bbf9427b5a98440e7a48695cc41fdd5b01d",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p281": {
+      "date": "2026-12-28",
+      "hash": "e272d6c6800532b304da9eea4e33a902f9306eb731894f30e57326c47e509b87",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p282": {
+      "date": "2026-12-28",
+      "hash": "404652bef29f2c4e88e6c94e7f52a17bb1dbe1755cf2c129b211138fb3989682",
+      "facts": [
+        "goldsworthy-column-in-the-enemys-face",
+        "goldsworthy-hasdrubal-had-no-good-answer"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p283": {
+      "date": "2026-12-28",
+      "hash": "aabc346e9b1c20e2bf7da74150496f22b2d3e15093585ef42b7d84bb51c6f11e",
+      "facts": [
+        "goldsworthy-hasdrubal-had-no-good-answer",
+        "goldsworthy-ilipa-is-no-cannae",
+        "goldsworthy-no-dead-counted-at-ilipa"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p284": {
+      "date": "2026-12-28",
+      "hash": "afa493104aa2b44aba7b97c1b71f49ea514b280d6692a8bfd5de59fdbf400cae",
+      "facts": [
+        "goldsworthy-idle-soldiers-mutiny"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p285": {
+      "date": "2026-12-28",
+      "hash": "c90806da9d1f7a61a3f059e9057c46bfa75f5594c7a0f700d24ab96a9004cfe7",
+      "facts": [
+        "goldsworthy-indibilis-later-killed",
+        "goldsworthy-no-triumph-for-scipio",
+        "goldsworthy-spain-turned-in-four-campaigns"
+      ],
+      "covered": [],
+      "note": "Read (#552)."
     }
   }
 }

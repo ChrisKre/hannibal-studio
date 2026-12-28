@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Scipio's manoeuvre at Ilipa was a variation of the usual way a Roman army formed up, but had never been carried out so close to an enemy already in line; only very high discipline and training made it possible",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p282"
+    }
+  ],
+  "hook": "They change formation right in front of the enemy",
+  "status": "compared",
+  "compared": {
+    "hash": "6b4bff6446bae19a0965b3ecbdaa9f3ffec9bbdb4e96aeabc4dd830c1bf2437b"
+  }
+}

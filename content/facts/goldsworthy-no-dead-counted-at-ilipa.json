@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy points out that the sources give no numbers of the dead for Ilipa, and says scholars still debate the details of Scipio's manoeuvre endlessly",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p283"
+    }
+  ],
+  "hook": "Nobody says how many died at Ilipa",
+  "status": "compared",
+  "compared": {
+    "hash": "0e0c710dafdd99cd23bbd1de8f2af08baccafd2e2ffe854e2ace0c9641ec9a81"
+  }
+}
