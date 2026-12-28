@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Scipio himself led five hundred armed men to the lagoon at about midday, and that besides the ebb a sharp north wind drove the water out, until it reached the navel in some places and barely the knees in others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-45",
+      "words": "eo secum armatos quingentos duxit"
+    },
+    {
+      "source": "livy-latin-26-45",
+      "words": "medium ferme diei erat"
+    },
+    {
+      "source": "livy-latin-26-45",
+      "words": "acer etiam septentrio"
+    },
+    {
+      "source": "livy-spillan-26-45",
+      "words": "in some parts the water reached only to the navel, while in others it scarcely rose above the knees"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "disputed_by": [
+    "new-carthage-lagoon-party"
+  ],
+  "hook": "In Livy a north wind helps the ebb",
+  "compared": {
+    "hash": "ae98b36f26f38a4aa540513138dcd6618c58e180c0a8194538ce59f44bf14e3e"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that in a Roman camp the palisade stands two hundred feet from the tents on every side; the empty strip serves the troops for marching in and out, holds cattle and booty at night, and keeps fire and missiles from the tents in a night attack, except for a very few",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-31",
+      "words": "Between the line of the tents and the agger there is an empty space of two hundred feet on every side of the square"
+    },
+    {
+      "source": "polybius-greek-6-31",
+      "words": "τὸν δὲ χάρακα τῶν σκηνῶν ἀφιστᾶσι κατὰ πάσας τὰς ἐπιφανείας διακοσίους πόδας"
+    },
+    {
+      "source": "polybius-shuckburgh-6-31",
+      "words": "exceedingly convenient for the marching in and out of the legions"
+    },
+    {
+      "source": "polybius-shuckburgh-6-31",
+      "words": "all cattle brought into the camp, as well as booty of all sorts taken from the enemy, are deposited in this space"
+    },
+    {
+      "source": "polybius-greek-6-31",
+      "words": "οὔτε πῦρ οὔτε βέλος ἐξικνεῖται πρὸς αὐτοὺς πλὴν τελείως ὀλίγων"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two hundred feet of nothing protect the tents from fire and missiles",
+  "compared": {
+    "hash": "8b18c8122e7fa0d48db64f519c6f21e8219a828e8119d857f67fe19730c2b920"
+  }
+}

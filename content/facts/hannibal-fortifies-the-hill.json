@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says that after the fight with Minucius the Carthaginians dug a ditch across the ground between the captured hill and their camp, put a palisade round its summit and set a guard on it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-105",
+      "words": "τὸν μὲν μεταξὺ τόπον τοῦ βουνοῦ καὶ τῆς σφετέρας παρεμβολῆς διετάφρευσαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "threw up a palisade round the crest of the captured hill"
+    },
+    {
+      "source": "polybius-shuckburgh-3-105",
+      "words": "having placed a guard upon it"
+    }
+  ],
+  "status": "compared",
+  "when": "217 BC",
+  "hook": "Even a captured hill gets a palisade and a guard",
+  "compared": {
+    "hash": "d6fa3a93e6abdd544dcf48981a70b76a11b43e08858faee5b10fd4a66b21843f"
+  }
+}

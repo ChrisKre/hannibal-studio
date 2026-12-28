@@ -1,0 +1,19 @@
+{
+  "claim": "What plan a Carthaginian camp had: in the passages quoted here Polybius names ditch, palisade and huts, but neither the shape of the camp nor the number of its entrances",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-greek-3-100",
+      "words": "ὠχυρώσατο τάφρῳ καὶ χάρακι τὴν στρατοπεδείαν"
+    },
+    {
+      "source": "polybius-greek-14-1",
+      "words": "τὰς προσόδους καὶ τὰς εἰσόδους τὰς εἰς ἑκατέραν τὴν παρεμβολὴν"
+    }
+  ],
+  "status": "compared",
+  "hook": "We hear of ditch and palisade, not of the plan",
+  "compared": {
+    "hash": "7e85f2667084c0f6592be0e34d48821d788a567e3887b95f953c65c145651ac4"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the finished Roman camp is a square with equal sides, with streets and other arrangements laid out like a city",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-31",
+      "words": "the whole camp is a square, with streets and other constructions regularly planned like a town"
+    },
+    {
+      "source": "polybius-greek-6-31",
+      "words": "σχῆμα γίνεται τῆς στρατοπεδείας τετράγωνον ἰσόπλευρον"
+    },
+    {
+      "source": "polybius-greek-6-31",
+      "words": "πόλει παραπλησίαν ἔχει τὴν διάθεσιν"
+    }
+  ],
+  "status": "compared",
+  "hook": "A Roman camp is laid out like a town",
+  "compared": {
+    "hash": "ec4f764912f1180aa47d214331b3a657a7c5d99f0139ee6bb91ef0f4912dfd2f"
+  }
+}

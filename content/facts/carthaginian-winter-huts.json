@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Carthaginians near Utica had built their winter huts of all kinds of wood and foliage, without earth; Livy says they were almost entirely of wood, put together from what the fields offered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "the Carthaginians had constructed their huts in their winter camp of various kinds of wood and boughs without any earth"
+    },
+    {
+      "source": "polybius-greek-14-1",
+      "words": "ἐκ παντοδαπῶν ξύλων καὶ φυλλάδος ἄνευ γῆς"
+    },
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "the siege of Utica"
+    },
+    {
+      "source": "livy-latin-30-3",
+      "words": "congesta temere ex agris materia exaedificata, lignea ferme tota erant"
+    }
+  ],
+  "status": "compared",
+  "hook": "A winter camp built of wood and foliage",
+  "compared": {
+    "hash": "0429fddec4d143ec664c40eca65c5be4a69d0faa63005c8b1279e1a1f8b65794"
+  }
+}

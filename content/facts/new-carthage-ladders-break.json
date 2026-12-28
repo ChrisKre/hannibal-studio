@@ -1,0 +1,36 @@
+{
+  "claim": "Polybius says the height of the walls of New Carthage was more dangerous than the number of defenders: some ladders broke under the many men on them, the first men up grew dizzy and threw themselves off, and beams thrown from the battlements swept everyone down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-10-13",
+      "words": "οὐχ οὕτως τὸ πλῆθος τῶν ἀμυνομένων ἐπικίνδυνον ἐποίει τὴν προσβολὴν ὡς τὸ μέγεθος τῶν τειχῶν"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "some of the ladders were breaking under the weight of the numbers"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "the first to mount turned giddy"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "threw themselves from the ladders"
+    },
+    {
+      "source": "polybius-greek-10-13",
+      "words": "ὁμοῦ πάντες ἀπεσύροντο καὶ κατεφέροντο πρὸς τὴν γῆν"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "when beams, or anything of that sort, were hurled upon them from the battlements"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "The wall is the worst enemy: ladders snap and men fall from dizziness",
+  "compared": {
+    "hash": "b3d8951ff8b3aadaab5e1c5d831dbdfd8847d2b7c760273a0db79c7a40513dfa"
+  }
+}

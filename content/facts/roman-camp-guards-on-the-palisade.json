@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the light-armed velites man the outer face of a Roman camp, keeping watch along the whole palisade every day, and ten of them stand guard at each entrance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-35",
+      "words": "The vallum is lined by the velites, who are on guard all along it from day to day"
+    },
+    {
+      "source": "polybius-greek-6-35",
+      "words": "παρʼ ὅλον καθʼ ἡμέραν τὸν χάρακα παρακοιτοῦντες"
+    },
+    {
+      "source": "polybius-greek-6-35",
+      "words": "ἐπί τε τῶν εἰσόδων ἀνὰ δέκα ποιοῦνται τούτων αὐτῶν τὰς προκοιτίας"
+    }
+  ],
+  "status": "compared",
+  "hook": "The light troops hold the palisade, ten at every entrance",
+  "compared": {
+    "hash": "9f32a0afa0481db41c73b5540b3124bdb387293d502085d466051d82cac6c533"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says Mago sent about two thousand armed townsmen out through the gate as the trumpets sounded; reinforcements from the Roman camp pushed them back, more were crushed in the gateway than fell in the fight, and the Romans set their ladders against the wall unhindered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "he accoutred about two thousand of the strongest men with such arms as there were in the city"
+    },
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "Mago caused those whom he had armed to sally from the gate"
+    },
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "owing to the constant reinforcements from the camp"
+    },
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "the greater number were trampled to death by each other as they crowded through the gate"
+    },
+    {
+      "source": "polybius-greek-10-12",
+      "words": "τάς γε κλίμακας τῷ τείχει μετʼ ἀσφαλείας προσήρεισαν"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "disputed_by": [
+    "appian-new-carthage-engines"
+  ],
+  "hook": "The gate kills more of the defenders than the fight does",
+  "compared": {
+    "hash": "eb00c0fe993a2a0305410995617ba5603847dd797139cd75669b9a9d57d06a86"
+  }
+}

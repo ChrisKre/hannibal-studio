@@ -1,8 +1,8 @@
 {
   "event": "new-carthage-falls",
-  "hash": "b0336fef5fcf93b260a25582703358b7eabbe51bdb1be09d13a98e154391d519",
+  "hash": "f01cd0dcb6c263c3f0c1484f5c74a4ad7e8780e66f95a69a972b062ec83d3473",
   "verdict": "supported",
-  "reason": "Polybius 10.15 tells of Scipio's storming and Mago's surrender, ending 'masters of Carthage in Iberia'. That agrees with the guessed place. The guessed 209 BC is not contradicted.",
+  "reason": "Polybius 10.12-15 tells how Publius Scipio took the city by assault and Mago, who was in charge of it, surrendered the citadel; 10.15 ends with the Romans masters of Carthage in Iberia, and Appian 4 [18]-[22] names Scipio as son of Publius Cornelius. Place and year 209 BC are marked guessed; the passages confirm the place, give no year and contradict neither.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

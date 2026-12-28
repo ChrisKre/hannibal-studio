@@ -1,0 +1,8 @@
+{
+  "fact": "roman-camp-always-the-same",
+  "hash": "273695864a3b022ed12cfe86daec587cd65811a1618e364b694b5e0b4b3c07b7",
+  "verdict": "supported",
+  "reason": "6.42 [2]-[3]: Greeks follow the natural strength of the ground, partly to avoid the toil of ditches, and so must take on every shape; [5]: Romans choose to bear that toil to have one and the same familiar camp always. Polybius also gives the Greeks a second reason, which the claim omits but does not deny.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

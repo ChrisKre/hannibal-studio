@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says Scipio sent about two thousand of his strongest men with the ladder-bearers against New Carthage from the land, set ships full of missiles along the sea side, and began at about the third hour",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-10-12",
+      "words": "τοὺς εὐρωστοτάτους τῶν ἀνδρῶν εἰς δισχιλίους ὁμόσε τοῖς κλιμακοφόροις"
+    },
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "stationed ships supplied with missiles of every sort, all along the seaboard"
+    },
+    {
+      "source": "polybius-shuckburgh-10-12",
+      "words": "he begun the assault about the third hour"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "Two thousand of the strongest go in with the ladders",
+  "compared": {
+    "hash": "0a061959227a48ed47e82a0e04aad22e25470fdd90298d2adbdeadc7a6636b43"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "new-carthage-ladders-break",
+  "hash": "4d8dc9107c2e50f282a9e9a1558ac55eafec2090b6f26735faf71be2c9ba4a2a",
+  "verdict": "supported",
+  "reason": "Polybius 10.13 [6] says the size of the walls made the assault more dangerous than the number of defenders; [8] some ladders broke under the many climbers and on others the first men grew dizzy and threw themselves off; [9] beams thrown from the battlements swept all down together.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

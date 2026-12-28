@@ -1,0 +1,8 @@
+{
+  "fact": "roman-camp-two-consuls",
+  "hash": "95caee88b3a056a061a1beee8b766a470005d7af3b26db0ce6261daf37692927",
+  "verdict": "supported",
+  "reason": "6.32 [6]-[7]: with four legions and both consuls in one palisade, two armies are joined back to back; the shape is oblong, the area double, the perimeter one and a half times. The hook's two squares follow from these proportions.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

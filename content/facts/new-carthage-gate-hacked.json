@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says the men before the gate of New Carthage closed up together, pushed to it and hacked at its doors with axes from outside; those already on the wall came down inside and cut through the bars",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-10-14",
+      "words": "συμφράξαντες καὶ βιασάμενοι πρὸς τὴν πύλην ἔξωθεν ἐπεχείρουν διακόπτειν τοῖς πελέκεσι καὶ ταῖς ἀξίναις τὰς θύρας"
+    },
+    {
+      "source": "polybius-greek-10-15",
+      "words": "οἱ μὲν καταβάντες διέκοπτον τοὺς μοχλούς"
+    },
+    {
+      "source": "polybius-shuckburgh-10-15",
+      "words": "when they arrived at the gate they descended and began cutting through the bolts"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "Axes outside the gate, and men cutting the bars within",
+  "compared": {
+    "hash": "2f46f7acad5d2cb358c847a4fd937ca0e3204bf21401f5818327ab114cfa7aed"
+  }
+}

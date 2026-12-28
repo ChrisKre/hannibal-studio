@@ -1,0 +1,8 @@
+{
+  "fact": "new-carthage-wall-circuit",
+  "hash": "acc100737c799ef66d0c5965f0ac94dac63c575bca3d40b8a0214aa393ccc3b4",
+  "verdict": "supported",
+  "reason": "Polybius 10.11 [4] says the circuit was formerly not more than twenty stades, that many have said forty and this is false, that he speaks as an eyewitness, and that it is now contracted still more.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

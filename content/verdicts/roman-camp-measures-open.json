@@ -1,0 +1,8 @@
+{
+  "fact": "roman-camp-measures-open",
+  "hash": "ace3aedb6d11311b2d3ac1e5c2f68b543007700e4b5976439a65a8f64f5add77",
+  "verdict": "supported",
+  "reason": "6.34 [1] names the ditch and palisade work, 6.35 [5] and 6.36 [2] the palisade and entrances; none gives a depth, a height or a count of entrances. The 'ten' in 6.35 [5] counts guards at each entrance.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

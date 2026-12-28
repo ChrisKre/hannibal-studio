@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the wall of New Carthage had been no more than twenty stades round, not forty as many said; he had seen the place himself, and in his day it was smaller still",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-11",
+      "words": "The circuit of the city wall was not more than twenty stades formerly"
+    },
+    {
+      "source": "polybius-greek-10-11",
+      "words": "αὐτόπται γεγονότες"
+    },
+    {
+      "source": "polybius-shuckburgh-10-11",
+      "words": "in our day it has been still farther contracted"
+    }
+  ],
+  "status": "compared",
+  "hook": "Polybius has seen the place and halves the number others gave",
+  "compared": {
+    "hash": "2f50b2e989d2d2440bc7bee1aa9efd19063e3f78b8ab888f50a8e7990070636e"
+  }
+}

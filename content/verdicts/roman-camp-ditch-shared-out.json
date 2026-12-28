@@ -1,0 +1,8 @@
+{
+  "fact": "roman-camp-ditch-shared-out",
+  "hash": "32ca48b026747c6f14b885d30904d5a3af5bd37a0c553b167a8143105a65206c",
+  "verdict": "supported",
+  "reason": "6.34 [1]-[2]: two sides fall to the allies and one to each Roman legion; each side is divided by maniple with the centurions standing by, and two tribunes approve the side as a whole.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

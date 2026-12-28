@@ -1,0 +1,8 @@
+{
+  "fact": "livy-lagoon-north-wind",
+  "hash": "1027191cd13b35a6314d9b4eb3efb27715316c1ecc626f9fc74c02a1fdd006fb",
+  "verdict": "supported",
+  "reason": "Livy 26.45 [7] (Latin) says Scipio himself led five hundred armed men there; [8] gives about midday, the ebb, the sharp north wind driving the lagoon the same way as the tide, and water up to the navel in some places and scarcely above the knees in others.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

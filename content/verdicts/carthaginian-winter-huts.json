@@ -1,0 +1,8 @@
+{
+  "fact": "carthaginian-winter-huts",
+  "hash": "936a1e3445b527c99b9d826c7412839389ac85fc56fa55dcb926ab379142bd02",
+  "verdict": "supported",
+  "reason": "Polybius 14.1 [6]: huts of all kinds of wood and foliage without earth, in the winter camp; [2]-[3] set this during the siege of Utica with the forces not far apart. Livy 30.3 [8]: 'congesta temere ex agris materia exaedificata, lignea ferme tota erant'.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

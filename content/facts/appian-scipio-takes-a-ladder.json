@@ -1,0 +1,27 @@
+{
+  "claim": "Appian says Scipio himself was the first to seize a ladder at the lagoon and began to climb, until his shield-bearers and the other soldiers held him back and set many ladders at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "appian-iberica-white-4",
+      "words": "He was the first to seize a ladder and carry it into the lagoon"
+    },
+    {
+      "source": "appian-iberica-greek-4",
+      "words": "περισχόντες αὐτὸν οἵ τε ὑπασπισταὶ καὶ ἡ ἄλλη στρατιὰ"
+    },
+    {
+      "source": "appian-iberica-white-4",
+      "words": "held him back, while they brought a great number of ladders together"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "disputed_by": [
+    "new-carthage-lagoon-party"
+  ],
+  "hook": "In Appian the general grabs a ladder himself",
+  "compared": {
+    "hash": "65d72d52784fa1b5ea6895c1a8ee65f3a3f6f48b665da348c3bb62fe0a7a58ab"
+  }
+}

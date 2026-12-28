@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the ditch and palisade of a Roman camp are shared out by sides: the allies make two, each of the two legions one; every side is divided among the maniples, whose centurions stand by, and two tribunes inspect the whole side",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-6-34",
+      "words": "τῆς δὲ ταφρείας καὶ χαρακοποιίας δύο μὲν ἐπιβάλλουσι πλευραὶ τοῖς συμμάχοις"
+    },
+    {
+      "source": "polybius-greek-6-34",
+      "words": "δύο δὲ τοῖς Ῥωμαίοις, ἑκατέρῳ τῷ στρατοπέδῳ μία"
+    },
+    {
+      "source": "polybius-shuckburgh-6-34",
+      "words": "Each side is divided into portions according to the number of maniples, and the centurions stand by and superintend the work of each maniple"
+    },
+    {
+      "source": "polybius-shuckburgh-6-34",
+      "words": "two of the Tribunes superintend the construction of the whole side"
+    }
+  ],
+  "status": "compared",
+  "hook": "Every maniple has its own stretch, and officers inspect it",
+  "compared": {
+    "hash": "2d430987e07495c5b7d00bc053f9736b6e8ce4ad7df13242bd77a496e53465af"
+  }
+}
