@@ -1,0 +1,20 @@
+{
+  "claim": "Goldsworthy says the allies who came over did not add greatly to Hannibal's soldiers: most were unwilling to send many troops to fight outside their own land, and only Hannibal's own main army could beat Roman armies in battle time after time",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p225"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p226"
+    }
+  ],
+  "hook": "Hannibal wins allies, but few soldiers",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-italians-fill-the-army"
+  ],
+  "compared": {
+    "hash": "b59feee0e8da903c912ecfa71d24c9135c488e18f836a30393c09c04186dbb91"
+  }
+}

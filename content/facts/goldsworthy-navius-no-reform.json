@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the light-armed men who rode behind the Roman horsemen at Capua have sometimes been seen as a great reform of the army, but that it was a local answer to one situation; he sees in it the growing experience of the Roman armies",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p234"
+    }
+  ],
+  "hook": "A clever trick at Capua, not a reform of the army",
+  "status": "compared",
+  "compared": {
+    "hash": "f50ac061a99b454372b438aec0e271ccb09725d39470ee48cfbdf758b199a85a"
+  }
+}

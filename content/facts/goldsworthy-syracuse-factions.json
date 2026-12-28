@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy warns against sorting the rival groups in Syracuse by whether they favoured Rome or Carthage: more often a group simply took the side opposed to its rivals",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p261"
+    }
+  ],
+  "hook": "In Syracuse, many choose a side against their rivals",
+  "status": "compared",
+  "compared": {
+    "hash": "2e5412ba7b997346bff59e3e0783788bacf05ff3408d7ca480ceb94388f07933"
+  }
+}

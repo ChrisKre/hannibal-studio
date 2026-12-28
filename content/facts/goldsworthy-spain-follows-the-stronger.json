@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says most Spanish troops on both sides were allies who stayed as long as they believed their side was the stronger, and that Abilyx handed the hostages to the Romans because he thought them more likely to win",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p247"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p249"
+    }
+  ],
+  "hook": "In Spain, loyalty follows strength",
+  "status": "compared",
+  "compared": {
+    "hash": "e8a30726a8f3cc92155ab2168e736c507fcebdc4515afaf2b961046e4a945dc2"
+  }
+}

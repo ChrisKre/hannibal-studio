@@ -825,6 +825,292 @@
       ],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p224": {
+      "date": "2026-12-28",
+      "hash": "e18628ee28525678268f3e28c13e8c20a5987be0b789ce41907b8f036bd2a4a4",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p225": {
+      "date": "2026-12-28",
+      "hash": "6bf47a13c2f3f4b8ac51787581aab80ebb31730cc152e2623f2e545ea675b200",
+      "facts": [
+        "goldsworthy-few-italians-for-hannibal"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p226": {
+      "date": "2026-12-28",
+      "hash": "5aeaa6908476a96c51248e94aadef84cbaea748879b2e75a9d6454fbdd836b0a",
+      "facts": [
+        "goldsworthy-bomilcar-in-214",
+        "goldsworthy-few-italians-for-hannibal"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p227": {
+      "date": "2026-12-28",
+      "hash": "966a7565d9aaf688935001cf309762559865d73653e42b991831b9fe3d80433b",
+      "facts": [
+        "goldsworthy-twenty-five-legions"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p228": {
+      "date": "2026-12-28",
+      "hash": "a5c2dcaf9a8a592de98dd689606728c9d327106d4d41016b28a6b72fba1d039f",
+      "facts": [
+        "goldsworthy-thunder-and-fabius"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p229": {
+      "date": "2026-12-28",
+      "hash": "56cac7ca8b21ed9ace6d9c3958080c0517d2ca7a094f73d78660a5294f8563d4",
+      "facts": [
+        "goldsworthy-desertions-striking"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p230": {
+      "date": "2026-12-28",
+      "hash": "249557eccaed6f9087ab3fe478bed95122bf6e78050da968e29bae431ca1cb8b",
+      "facts": [
+        "goldsworthy-one-place-at-a-time"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p231": {
+      "date": "2026-12-28",
+      "hash": "40ff77064bd0e284844e303022bdea3abb2e7d8f1802a765d251d888b05db1ee",
+      "facts": [
+        "goldsworthy-gauls-in-the-picked-column"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p232": {
+      "date": "2026-12-28",
+      "hash": "e912d43b877ec587726c215626d70b3f1c1b72175ac575754e63fe5ebfab4c9a",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p233": {
+      "date": "2026-12-28",
+      "hash": "53a7924ec6a8d539d5244b20a1234c21dc468ca1ea5b74b7ecab5deb8650cfbd",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p234": {
+      "date": "2026-12-28",
+      "hash": "e7c4c66bc53622a718c6b3d92337bd3eddc93704dfa62e08198e7e18d963474e",
+      "facts": [
+        "goldsworthy-navius-no-reform"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p245": {
+      "date": "2026-12-28",
+      "hash": "62028a7d006ef268309605d8b1692314a02f0bfc7b0c665f9a2cbe6351b9d036",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p246": {
+      "date": "2026-12-28",
+      "hash": "e88a2fad65f23c1827d1a7014c8696bbfc461c3f57a9ab19d0c6cb085b3f2f7a",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p247": {
+      "date": "2026-12-28",
+      "hash": "d961f15f5f344a9b6bebefa25ea242a12595f723688eb35506e7e33ff57c8d4a",
+      "facts": [
+        "goldsworthy-spain-follows-the-stronger"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p248": {
+      "date": "2026-12-28",
+      "hash": "8412706330e8d4feca4d85fa95c233a575708380a6b84b1a7b31fe3ec5c4f0d3",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p249": {
+      "date": "2026-12-28",
+      "hash": "1c9b4460c173f024e24f9db62c5b996fe48f0c332ba80f91398100ff5eefe874",
+      "facts": [
+        "goldsworthy-spain-follows-the-stronger"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p250": {
+      "date": "2026-12-28",
+      "hash": "affebdbc5e7364fecccda363f0f5713f7a8e4ecb7cd7d8d6c944ee5bc3a5f23f",
+      "facts": [
+        "goldsworthy-hibera-not-cannae"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p251": {
+      "date": "2026-12-28",
+      "hash": "e8882dd8adfaee983209cf2f1727e015bb1654084e070dd4cac22c1839ba0101",
+      "facts": [
+        "scholars-scipios-fell-in-211"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p252": {
+      "date": "2026-12-28",
+      "hash": "f6413f87128844d82445a8d657ab33e539c792f918b3e99ee97dee60d5901737",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p253": {
+      "date": "2026-12-28",
+      "hash": "9a09820819e372228e778f321c4aad8209211ce6a928444131ddf3714985350d",
+      "facts": [
+        "goldsworthy-why-spain-mattered",
+        "scholars-doubt-marcius-victories"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p254": {
+      "date": "2026-12-28",
+      "hash": "982855c6ca7f518a41784db3f9bbafae2c2655fa02049e557048b602d0d9d3a8",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p255": {
+      "date": "2026-12-28",
+      "hash": "6f9e4fc93d30b95142c4831de085a22dccb88b0ed9532a447b3c076c338ed5a9",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p256": {
+      "date": "2026-12-28",
+      "hash": "540062f7ae5a5a011980c71f5a3cb1012898502c8741bfa99b5ab24c31568a66",
+      "facts": [
+        "goldsworthy-philip-limited-war"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p257": {
+      "date": "2026-12-28",
+      "hash": "77a3f96c6bb9d8bf53d9aa5364c1f59cba390f68a8c1c4f07897335153ac17f3",
+      "facts": [
+        "goldsworthy-aetolians-join-rome"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p258": {
+      "date": "2026-12-28",
+      "hash": "590f10f4ed773652fb05aced2a2246cf76dfc15a0cb6d9c2708579340190d13c",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p259": {
+      "date": "2026-12-28",
+      "hash": "1ee463c1cb2c02cf495e72d5a516c21d9b5c036a3e7b1e8a6350130661d33baf",
+      "facts": [
+        "goldsworthy-aetolians-make-peace",
+        "goldsworthy-peace-of-phoinike"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p260": {
+      "date": "2026-12-28",
+      "hash": "208b857a18415cac532bb06e729d308a1202106fe735910dd607e55e869ea49a",
+      "facts": [
+        "goldsworthy-peace-of-phoinike"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p261": {
+      "date": "2026-12-28",
+      "hash": "d94fce3036b0b948edc3c3bea5b98662d25c1683906a557772761b5413aca703",
+      "facts": [
+        "goldsworthy-syracuse-factions"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p262": {
+      "date": "2026-12-28",
+      "hash": "4b7cba5803495ed79e62bc9944f40a3f131566b8fc608b64d62ad1d33ad54fbb",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p263": {
+      "date": "2026-12-28",
+      "hash": "35f82aaae2d34ee2eab10558d90eb4f58fdf6ca460a6e0f3f83aeb4b967667f7",
+      "facts": [
+        "goldsworthy-archimedes-mirror-late"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p264": {
+      "date": "2026-12-28",
+      "hash": "8a4f6a7f164dac7b74e709dc31fa0de714f9b4e55832429abb1633494589bbd3",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p265": {
+      "date": "2026-12-28",
+      "hash": "b159b55982efb86f4e8cc92298a3e2b64fe35f70e5be8b7862254ce0fa6636d8",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p266": {
+      "date": "2026-12-28",
+      "hash": "3adb627973f183e9028090735dd2f50b1499b1e7b07ec2ff0c281f5e54fbf4fc",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p267": {
+      "date": "2026-12-28",
+      "hash": "893e7d88287c2255d3ada0498a320349cb02c7015fde55cba253a39c27ae0744",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p268": {
+      "date": "2026-12-28",
+      "hash": "3fe8343940adc8531e5b41b26aa9b33efde5195d35d9ab74221a6af26196920a",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

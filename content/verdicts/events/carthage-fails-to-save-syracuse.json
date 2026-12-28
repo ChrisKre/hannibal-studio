@@ -1,8 +1,8 @@
 {
   "event": "carthage-fails-to-save-syracuse",
-  "hash": "d80b53e3ec082ed7891cf9f86aca3d283ebefc48d1d585acdaf9b2c0c3c88249",
+  "hash": "be37626b303c9e251fbfcf2bab6898b1bf4e49e2fe5ab18a47fd6a0d8cdcd611",
   "verdict": "supported",
-  "reason": "25.26 [12]-[14] plague kills army and Hippocrates; 25.27 [12] fleet leaves; guessed date uncontradicted.",
+  "reason": "Livy 25.26.14 has the army and Hippocrates die of disease, 25.27.12 has Bomilcar sail off, and Hoyos c11.2 fits the guessed 212.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

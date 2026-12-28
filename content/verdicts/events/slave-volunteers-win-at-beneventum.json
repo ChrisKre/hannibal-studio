@@ -1,8 +1,8 @@
 {
   "event": "slave-volunteers-win-at-beneventum",
-  "hash": "79dd42af964095e644836d5063dc674b2cb49da9f59d47e975df900adb5ecf1f",
+  "hash": "bf73035f61023e56af2dbbc1a617317f9413021fd79fb513d8c3966e440ec0dc",
   "verdict": "supported",
-  "reason": "Livy 24.14 [1]-[2], 24.15, 24.16 [1]-[9]: victory and freedom near Beneventum; guessed date uncontradicted.",
+  "reason": "Livy 24.14-16 has Gracchus' slave volunteers win near Beneventum, about three miles off at the Calor, and be freed, and Goldsworthy p226 fits the guessed 214.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

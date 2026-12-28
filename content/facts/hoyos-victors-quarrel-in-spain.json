@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hasdrubal, his brother Mago and Hasdrubal, son of Gisco, quarrelled furiously after their victory over the Scipios and each went his own way, and that this fatally weakened Carthage's position in Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.4"
+    }
+  ],
+  "hook": "Three generals win together, then quarrel",
+  "status": "compared",
+  "compared": {
+    "hash": "8ef9eac7210a6d736e6ab12ef5d55d0703d28f4edd2d97e07bc95f11b2f98e28"
+  }
+}

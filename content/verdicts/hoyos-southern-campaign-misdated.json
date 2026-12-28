@@ -1,0 +1,8 @@
+{
+  "fact": "hoyos-southern-campaign-misdated",
+  "hash": "6243c1acdfb829858634ec85dc89cf8723d158a78f141a760081cd496f8bfb6d",
+  "verdict": "supported",
+  "reason": "c11.4 thinks a shift from 212 very likely, citing both the seven-year Saguntum interval and Appian.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

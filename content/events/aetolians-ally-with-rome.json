@@ -1,0 +1,21 @@
+{
+  "title": "The Aetolian League allies with Rome against Philip",
+  "facts": [
+    "goldsworthy-aetolians-join-rome"
+  ],
+  "who": [
+    "aetolians",
+    "romans",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "philip-surprised-at-apollonia"
+  ]
+}

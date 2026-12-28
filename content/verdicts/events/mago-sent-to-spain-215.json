@@ -1,8 +1,8 @@
 {
   "event": "mago-sent-to-spain-215",
-  "hash": "6fb7234e84d8c1c4f140e2f101e0278e272977569333e71c95852882df4b9d6b",
+  "hash": "36cf8a96468b502b4a0d5a088b89071df3d5a43062ed3bfead21380394113627",
   "verdict": "supported",
-  "reason": "Livy 23.32 [5]-[11] has the news reach Carthage and Mago, Hannibal's brother, sent with his fleet and troops to Spain instead of Italy; Hoyos 10.4 fits 215, though neither passage names his father Hamilcar.",
+  "reason": "Livy 23.32 has the news reach Carthage and Mago's force redirected from Italy to Spain, and Hoyos c10.4 fits the guessed 215; Goldsworthy p226, listed as telling it, does not mention Mago.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

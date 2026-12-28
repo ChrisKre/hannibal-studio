@@ -1,8 +1,8 @@
 {
   "event": "syracuse-kills-the-royal-family",
-  "hash": "73ab71b72ccbaef2edbe66934d94b1f95923c085afb7c141a5e00a744142384f",
+  "hash": "aa8a95f072137d03f8f7833d4fc182c82752b4518301a84bf30fe83276e33a95",
   "verdict": "supported",
-  "reason": "Livy 24.21 sets events in Syracuse; 24.25.10 and 24.26 give killings; 214 uncontradicted.",
+  "reason": "Livy 24.25 has the assembly at Syracuse pass a motion to kill everyone of royal blood, and 24.26 tells of further killings; the guessed 214 fits Goldsworthy p261.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

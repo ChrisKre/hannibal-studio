@@ -1,0 +1,8 @@
+{
+  "fact": "hoyos-herdonea-if-livy-is-right",
+  "hash": "670118edb5c6858723d812d6210001caa0a57de9aa0809a7e0121660105ca831",
+  "verdict": "supported",
+  "reason": "c11.1 makes the 212 defeat depend on Livy's accuracy and adds a heavier one in 210.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

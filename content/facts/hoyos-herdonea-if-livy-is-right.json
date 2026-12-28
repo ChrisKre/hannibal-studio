@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos counts the defeat of a Roman army at Herdonea in 212 among Hannibal's victories only on the condition that Livy's report is correct; a second one there followed in 210",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.1"
+    }
+  ],
+  "hook": "Two defeats at Herdonea, and a doubt about the earlier one",
+  "status": "compared",
+  "compared": {
+    "hash": "505b3bb38a53beb4c54ac5beee0ecf746e1527c79ef60b9028ae6ad2d721b596"
+  }
+}

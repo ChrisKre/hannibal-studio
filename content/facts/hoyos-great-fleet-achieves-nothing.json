@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos calls the fleet of 212 the most powerful that Carthage sent out during the war, and says it achieved nothing: it sailed away rather than fight an outnumbered Roman force off Cape Pachynus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.2"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Carthage's strongest fleet of the war sails away",
+  "status": "compared",
+  "compared": {
+    "hash": "2d846faaf336f8a5b2f2a5ddc9c01b5c0f4422c2d7a9d07d14e7e62439039954"
+  }
+}

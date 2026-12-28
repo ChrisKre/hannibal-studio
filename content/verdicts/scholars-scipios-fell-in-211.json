@@ -1,0 +1,8 @@
+{
+  "fact": "scholars-scipios-fell-in-211",
+  "hash": "3d164704d2655e7da8d25d5db270cd87eac7892583063270e6590ff2dc775a0c",
+  "verdict": "supported",
+  "reason": "p251 prefers 211 and finds Livy's 212 less likely; c11.4 says Livy's year needs correcting.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

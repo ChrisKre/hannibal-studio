@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Hannibal's army had to stay together to threaten the Romans and so could be in only one place at a time; where it appeared they grew careful, and elsewhere they attacked his unprotected allies and raided their fields",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p230"
+    }
+  ],
+  "hook": "Hannibal can only be in one place at a time",
+  "status": "compared",
+  "compared": {
+    "hash": "31c537c7055a0b9540d1204bd4258ee19557dab3fc67c8361c2407998106e4f8"
+  }
+}

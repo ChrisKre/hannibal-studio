@@ -1,8 +1,8 @@
 {
   "event": "alliance-with-philip",
-  "hash": "1d5d8bcddf404a39a3756b12e0e5d77317a19b10f9c099c6733dd9ddf2c9c027",
+  "hash": "c055467a9e519e55d2a33d229482fd7a4347c8f44020906721ceb1347049bdce",
   "verdict": "supported",
-  "reason": "Polybius 7.9 gives the sworn treaty between Hannibal and Philip's envoy Xenophanes, Livy 23.33 [9] confirms the pact, and Hoyos 10.3 names Philip V and fits 215.",
+  "reason": "Polybius 7.9 gives the sworn treaty between Hannibal and Philip's envoy, and Hoyos c10.3 fits the guessed 215.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

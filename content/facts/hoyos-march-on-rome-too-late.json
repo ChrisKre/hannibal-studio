@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos calls Hannibal's approach to the walls of Rome in 211 a futile gesture that came five or six years too late; it was the only time he ever saw the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.2"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Hannibal sees Rome this one time, years too late",
+  "status": "compared",
+  "compared": {
+    "hash": "ae68893478bc4a9aea4c1b2903c3e3525349737501a7c4b5e59311d8cbf9d41b"
+  }
+}

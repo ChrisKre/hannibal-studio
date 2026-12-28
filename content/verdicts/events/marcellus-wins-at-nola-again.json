@@ -1,8 +1,8 @@
 {
   "event": "marcellus-wins-at-nola-again",
-  "hash": "96f945002a4468ae3c03df011fccdb8d3ec3526ffd51ddf998fc53e646ef3695",
+  "hash": "6b02fb2fd4090dbf59fa7a90aaeaa419240b151de46326d502a9f1be2a694fb1",
   "verdict": "supported",
-  "reason": "23.45 [1], [10] and 23.46 [2]-[4] put Marcellus' victory over Hannibal at Nola; the 215 date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 23.45-46 has both commanders fighting by Nola and recalls a repulse there the year before, which backs \"again\"; the guessed 215 fits Hoyos c11.1; the title claims no winner.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

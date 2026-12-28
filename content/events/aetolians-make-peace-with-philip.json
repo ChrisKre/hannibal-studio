@@ -1,0 +1,20 @@
+{
+  "title": "The Aetolian League makes peace with Philip",
+  "facts": [
+    "goldsworthy-aetolians-make-peace"
+  ],
+  "who": [
+    "aetolians",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aetolians-ally-with-rome"
+  ]
+}
