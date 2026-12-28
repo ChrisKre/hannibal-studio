@@ -1,0 +1,38 @@
+{
+  "title": "Carthage lands an army in Sicily and takes Agrigentum",
+  "facts": [
+    "livy-himilco-takes-agrigentum"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "where": {
+    "place": "agrigentum",
+    "sure": "stated",
+    "from": [
+      "livy-himilco-takes-agrigentum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-turns-on-rome"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "agrigentum",
+      "holder": "carthage",
+      "facts": [
+        "livy-himilco-takes-agrigentum"
+      ]
+    }
+  ]
+}

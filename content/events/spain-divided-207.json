@@ -1,0 +1,32 @@
+{
+  "title": "Eastern Spain is Roman, Carthage holds the Ocean coast",
+  "facts": [
+    "livy-spain-divided-207"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-spain-divided-207"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "baecula-battle"
+  ],
+  "before": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

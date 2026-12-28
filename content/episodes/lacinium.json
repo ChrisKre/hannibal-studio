@@ -8,8 +8,11 @@
   },
   "question": "Was schreibt Hannibal über sich selbst, und warum glaubt Polybius ihm?",
   "events": [
+    "hannibal-keeps-only-bruttium",
+    "po-colonies-call-for-help",
     "altar-at-lacinium",
-    "mago-in-liguria"
+    "mago-in-liguria",
+    "scipio-retakes-locri"
   ],
   "threads": [
     "who-tells-it",
@@ -30,6 +33,10 @@
   "seen": {
     "outline": [
       "lacinium-altar-livy",
+      "livy-hannibal-left-with-bruttium",
+      "livy-locri-retaken",
+      "livy-lucanians-return-without-a-fight",
+      "livy-po-colonies-half-empty",
       "mago-lands-in-italy"
     ]
   }

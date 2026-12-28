@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "Agrigentum",
+  "names": {
+    "livy": "Agrigentum"
+  },
+  "begins": {
+    "holder": "rome",
+    "assume": "Sicily outside Hiero's part was Roman since 241; Livy says Himilco won Agrigentum back (24.35)."
+  }
+}

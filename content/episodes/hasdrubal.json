@@ -9,6 +9,8 @@
   "question": "Erreicht Hasdrubal seinen Bruder in Italien?",
   "events": [
     "hasdrubal-over-the-alps",
+    "hasdrubal-besieges-placentia",
+    "hasdrubal-leaves-placentia",
     "metaurus-battle",
     "hasdrubals-head"
   ],
@@ -34,7 +36,8 @@
     "outline": [
       "hasdrubal-crosses-the-alps",
       "hasdrubal-dies-fighting",
-      "hasdrubal-head-thrown"
+      "hasdrubal-head-thrown",
+      "livy-hasdrubal-besieges-placentia"
     ]
   }
 }

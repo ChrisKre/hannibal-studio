@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says that Hamilcar's horsemen cut off the many Locrians who were outside their town; Locri then gave itself up to the Carthaginians after secretly putting the Roman garrison on ships for Regium, and by Hannibal's order got a peace: its people were to live free under their own laws, the town was to stand open to the Carthaginians and the harbour to stay with the Locrians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-1",
+      "words": "Hamilcar Poenus equites emisit"
+    },
+    {
+      "source": "livy-latin-24-1",
+      "words": "haud dubio in speciem consensu fit ad Poenos deditio"
+    },
+    {
+      "source": "livy-latin-24-1",
+      "words": "clam in portum deductis atque impositis in navis, ut Regium deveherentur"
+    },
+    {
+      "source": "livy-latin-24-1",
+      "words": "iussu Hannibalis data pax ut liberi suis legibus viverent, urbs pateret Poenis, portus in potestate Locrensium esset"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "Locri changes sides and first helps its Roman garrison onto the ships",
+  "status": "compared",
+  "compared": {
+    "hash": "37a84f11dd1d46a4d4b165d6b8cb356990e04d4cc8f4b6cd7276f281006c89cd"
+  }
+}

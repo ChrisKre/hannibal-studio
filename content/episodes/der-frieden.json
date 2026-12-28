@@ -8,7 +8,8 @@
   },
   "question": "Was kostet Karthago die Niederlage?",
   "events": [
-    "peace-of-201"
+    "peace-of-201",
+    "masinissa-gets-cirta"
   ],
   "threads": [
     "elephants",
@@ -27,6 +28,7 @@
   ],
   "seen": {
     "outline": [
+      "livy-masinissa-gets-cirta",
       "peace-terms-201"
     ]
   }

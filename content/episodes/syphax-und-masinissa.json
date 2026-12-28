@@ -8,7 +8,8 @@
   },
   "question": "Warum entscheiden zwei numidische Könige den Krieg?",
   "events": [
-    "syphax-taken"
+    "syphax-taken",
+    "cirta-opens-its-gates"
   ],
   "threads": [
     "allies-change-sides"
@@ -18,6 +19,7 @@
   ],
   "seen": {
     "outline": [
+      "livy-cirta-opens-its-gates",
       "syphax-captured"
     ]
   }

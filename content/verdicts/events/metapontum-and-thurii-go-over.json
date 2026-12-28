@@ -1,0 +1,8 @@
+{
+  "event": "metapontum-and-thurii-go-over",
+  "hash": "b74ba38695af7622c1592edd285e3aa6bcf0d2046b3f5cb74eee8174e28a3dce",
+  "verdict": "supported",
+  "reason": "25.15 [6]-[7] says Metapontum defected to Hannibal and Thurii did the same, and nothing contradicts the guessed 212.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

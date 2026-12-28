@@ -1,0 +1,38 @@
+{
+  "title": "Petelia falls after a siege of months",
+  "facts": [
+    "livy-petelia-falls-by-hunger"
+  ],
+  "who": [
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "petelia",
+    "sure": "stated",
+    "from": [
+      "livy-petelia-falls-by-hunger"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "petelia",
+      "holder": "carthage",
+      "facts": [
+        "livy-petelia-falls-by-hunger"
+      ]
+    }
+  ]
+}

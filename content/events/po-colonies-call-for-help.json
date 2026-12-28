@@ -1,0 +1,29 @@
+{
+  "title": "Placentia and Cremona call for help",
+  "facts": [
+    "livy-po-colonies-half-empty"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-po-colonies-half-empty"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubals-head"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

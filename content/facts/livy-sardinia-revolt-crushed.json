@@ -1,0 +1,44 @@
+{
+  "claim": "Livy says Titus Manlius beat Sardinians and Carthaginians together in a battle of four hours, killed twelve thousand and took about three thousand seven hundred; Hasdrubal was captured, Hampsicora's son fell and Hampsicora killed himself; the town of Cornus was taken within days and the other towns that had gone over gave hostages and surrendered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-40",
+      "words": "iusto proelio per quattuor horas pugnatum"
+    },
+    {
+      "source": "livy-latin-23-40",
+      "words": "duodecim milia hostium caesa, Sardorum simul Poenorumque, ferme tria milia et septingenti capti"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "Hasdrubal imperator captus"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "filius Hampsicorae Hostus in acie cecidit"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "mortem sibi conscivit"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "urbs Cornus"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "intra dies paucos recepit"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "aliae quoque civitates, quae ad Hampsicoram Poenosque defecerant, obsidibus datis dediderunt sese"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "Four hours of battle, and Sardinia stays Roman",
+  "status": "compared",
+  "compared": {
+    "hash": "863ff2895d07060cce4ee04edf54dda382e7fc6191cfb67f9f97ada3c44ecfab"
+  }
+}

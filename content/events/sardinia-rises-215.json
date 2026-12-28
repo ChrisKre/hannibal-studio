@@ -1,0 +1,31 @@
+{
+  "title": "Sardinia rises against Rome and is beaten",
+  "facts": [
+    "livy-sardinians-call-carthage",
+    "livy-sardinia-revolt-crushed",
+    "livy-caralis-ships-hauled-up"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "sardinia",
+    "sure": "stated",
+    "from": [
+      "livy-sardinians-call-carthage"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rings-in-the-senate-house"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

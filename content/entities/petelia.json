@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Petelia",
+  "names": {
+    "livy": "Petelia"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "It held out for months against Hannibal's officer (Livy 23.30); an ally of Rome by the common reading."
+  }
+}

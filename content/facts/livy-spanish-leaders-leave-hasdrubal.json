@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the feeling in Spain had turned from Punic to Roman rule: Edesco came over to Scipio, whose wife and children were in Roman hands, and Indibilis and Mandonius, whom Livy calls without doubt the leading men of all Spain, left Hasdrubal's camp with all their people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-17",
+      "words": "Edesco ad eum clarus inter duces Hispanos venit. erant coniunx liberique eius apud Romanos"
+    },
+    {
+      "source": "livy-latin-27-17",
+      "words": "velut fortuita inclinatio animorum, quae Hispaniam omnem averterat ad Romanum a Punico imperio"
+    },
+    {
+      "source": "livy-latin-27-17",
+      "words": "eadem causa Indibili Mandonioque fuit, haud dubie omnis Hispaniae principibus, cum omni popularium manu relicto Hasdrubale secedendi"
+    }
+  ],
+  "when": "about 208 BC",
+  "hook": "The Spanish leaders walk out of Hasdrubal's camp",
+  "status": "compared",
+  "compared": {
+    "hash": "58dcedb3e05cedd3823b68c74d53466cc716dce62888529b14dce4374a188dc4"
+  }
+}

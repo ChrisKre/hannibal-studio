@@ -1,0 +1,24 @@
+{
+  "title": "Lucania returns to Rome; Hannibal keeps only Bruttium",
+  "facts": [
+    "livy-hannibal-left-with-bruttium",
+    "livy-lucanians-return-without-a-fight"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubals-head"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

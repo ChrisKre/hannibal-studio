@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that after Hasdrubal's army was destroyed Hannibal gave up the rest of Italy and withdrew into the corner of Bruttium, where the land alone was too small to feed so large an army and nothing was sent from home; Livy marvels that there was still no mutiny in his camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-12",
+      "words": "cedendoque in angulum Bruttium cetera Italia concessum, cui non videatur mirabile nullum motum in castris factum"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "exiguus tamen tanto alendo exercitui erat"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "nec ab domo quicquam mittebatur"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "Of all Italy one corner is left to Hannibal, and his army still follows him",
+  "status": "compared",
+  "compared": {
+    "hash": "5654cf33a76bbffe088570cea87a37b0511e99b9dbc7f5361ac3905a08bdc627"
+  }
+}

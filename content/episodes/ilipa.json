@@ -8,7 +8,9 @@
   },
   "question": "Wie verliert Karthago Spanien?",
   "events": [
-    "ilipa-battle"
+    "spain-divided-207",
+    "ilipa-battle",
+    "carthage-leaves-spain"
   ],
   "threads": [
     "spain",
@@ -26,11 +28,13 @@
     }
   ],
   "gaps": [
-    "Masinissa's change of side and Gades: no facts yet"
+    "Masinissa's change of side (Livy 28.16, 28.35): no facts yet"
   ],
   "seen": {
     "outline": [
-      "ilipa-flight"
+      "ilipa-flight",
+      "livy-carthage-driven-from-spain",
+      "livy-spain-divided-207"
     ]
   }
 }

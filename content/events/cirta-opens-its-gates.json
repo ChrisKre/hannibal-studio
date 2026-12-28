@@ -1,0 +1,41 @@
+{
+  "title": "Cirta opens its gates to Masinissa",
+  "facts": [
+    "livy-cirta-opens-its-gates"
+  ],
+  "who": [
+    "masinissa",
+    "laelius",
+    "syphax"
+  ],
+  "where": {
+    "place": "cirta",
+    "sure": "stated",
+    "from": [
+      "livy-cirta-opens-its-gates"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syphax-taken"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "cirta",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "livy-cirta-opens-its-gates"
+      ]
+    }
+  ]
+}

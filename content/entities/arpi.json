@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Arpi",
+  "names": {
+    "livy": "Arpi"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "facts": [
+      "livy-arpi-drawn-over-by-dasius"
+    ]
+  }
+}

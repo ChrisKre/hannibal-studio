@@ -1,0 +1,46 @@
+{
+  "title": "Carthage is driven out of Spain; Gades gives itself up",
+  "facts": [
+    "livy-carthage-driven-from-spain"
+  ],
+  "who": [
+    "scipio-africanus",
+    "mago"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-carthage-driven-from-spain"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "gades",
+      "holder": "rome",
+      "facts": [
+        "livy-carthage-driven-from-spain"
+      ]
+    },
+    {
+      "area": "barcid-spain",
+      "holder": "rome",
+      "facts": [
+        "livy-carthage-driven-from-spain"
+      ]
+    }
+  ]
+}

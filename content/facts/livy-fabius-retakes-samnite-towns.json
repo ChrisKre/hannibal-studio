@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the consul Fabius went into Samnium to lay waste the fields and win back by arms the towns that had gone over; within a few days he took a list of them, among them Telesia and Compsa and, in Apulia, Aecae, and twenty-five thousand of the enemy were killed or captured in them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-20",
+      "words": "Fabius in Samnites ad populandos agros recipiendasque armis quae defecerant urbes processit"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "Telesia, Compsa"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "Apulorum Aecae oppugnatae"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "milia hostium in his urbibus viginti quinque capta aut occisa"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "haec a Q. Fabio intra paucos dies gesta"
+    }
+  ],
+  "when": "about 214 BC",
+  "hook": "Town by town Rome takes Samnium back",
+  "status": "compared",
+  "compared": {
+    "hash": "fb6bd401032666aca2ad8c64f8d8164b109191898e03cc37c9879c6a7f2ccbb0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says one disease, as it were, had seized all the states of Italy: the commons were at odds with the nobles, and the councils favoured the Romans while the commons drew towards the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-2",
+      "words": "unus velut morbus invaserat omnes Italiae civitates ut plebes ab optimatibus dissentirent, senatus Romanis faveret, plebs ad Poenos rem traheret"
+    }
+  ],
+  "hook": "Inside the towns of Italy, nobles and commons choose different sides",
+  "status": "compared",
+  "compared": {
+    "hash": "9edee2553d5435254b0f793b561b8ba134ab48ff0f48483244fdbeb69ee8dec9"
+  }
+}

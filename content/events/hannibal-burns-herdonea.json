@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal beats Fulvius and burns Herdonea",
+  "facts": [
+    "livy-herdonea-revolts-and-is-burnt"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "herdonea",
+    "sure": "stated",
+    "from": [
+      "livy-herdonea-revolts-and-is-burnt"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "salapia-betrayed"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

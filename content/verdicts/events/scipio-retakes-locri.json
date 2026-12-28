@@ -1,0 +1,8 @@
+{
+  "event": "scipio-retakes-locri",
+  "hash": "7b3a07dde601f8ebe31839eaa2daf1d00d53d68add9314cb622598d24a2b16c6",
+  "verdict": "supported",
+  "reason": "29.6 [9]-[17] and 29.7 [7]-[10] give Scipio, Hannibal and Locri; the date is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

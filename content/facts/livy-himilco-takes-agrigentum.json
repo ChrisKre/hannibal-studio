@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Himilco landed twenty-five thousand foot, three thousand horse and twelve elephants at Heraclea Minoa in Sicily and within a few days won back Agrigentum, which so raised the hopes of the other towns on Carthage's side that even the besieged Syracusans took heart",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-35",
+      "words": "ad Heracleam, quam vocant Minoam, quinque et viginti milia peditum, tria equitum, duodecim elephantos exposuit"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "intra paucos inde dies Agrigentum recepit"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "aliarumque civitatium, quae partis Carthaginiensium erant, adeo accensae sunt spes"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "etiam qui obsidebantur Syracusis animos sustulerint"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Carthage lands an army in Sicily and takes back Agrigentum",
+  "status": "compared",
+  "compared": {
+    "hash": "45871c27dfe8fbfa5bc79d2ee737609bd5289934938e96be5582a7ea6ec7d877"
+  }
+}

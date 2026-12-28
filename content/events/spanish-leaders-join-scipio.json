@@ -1,0 +1,33 @@
+{
+  "title": "Indibilis and Mandonius leave Hasdrubal",
+  "facts": [
+    "livy-spanish-leaders-leave-hasdrubal"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hasdrubal-barca"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-spanish-leaders-leave-hasdrubal"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "new-carthage-falls"
+  ],
+  "before": [
+    "baecula-battle"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

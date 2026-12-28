@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the Carthaginians were driven out of Spain under Publius Scipio's lead in the fourteenth year after the war began and the fifth since he took over the province; when Mago had left the Ocean coast, Gades too gave itself up to the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-16",
+      "words": "ductu atque auspicio P. Scipionis pulsi Hispania Carthaginienses sunt, quarto decimo anno post bellum initum, quinto quam P. Scipio provinciam et exercitum accepit"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "post Magonis ab Oceani ora discessum Gaditani Romanis deduntur"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "In five years Scipio takes Spain, and Gades gives itself up",
+  "status": "compared",
+  "compared": {
+    "hash": "43b7c3707c3c0a4958d191c6ff3829c131572831cc66e2ac6644b3aaac125abf"
+  }
+}

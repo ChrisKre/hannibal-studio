@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says that after Syphax was captured Masinissa rode ahead to Cirta, whose leading men would not listen until they were shown their king in chains; then the gates were opened, and Laelius, with Masinissa's help, took the other towns of Numidia that the king's garrisons held",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-12",
+      "words": "praegressus Cirtam evocari ad conloquium principes Cirtensium iubet"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "quam rex vinctus in conspectum datus est"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "partim repentino consensu gratiam apud victorem quaerentium patefactae portae"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "ceteras urbes Numidiae quae praesidiis regiis tenebantur adiuvante Masinissa recipit"
+    }
+  ],
+  "when": "203 BC",
+  "hook": "A king in chains opens the gates of his own capital",
+  "status": "compared",
+  "compared": {
+    "hash": "2a3dc2b374a57961c341a31bb77d3f8af461e7bbcd61c5520329ee0bbe38fee1"
+  }
+}

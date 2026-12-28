@@ -1,0 +1,8 @@
+{
+  "fact": "livy-croton-emptied",
+  "hash": "0c7676191d75cd2f9f9ffd993fc4f246c89db05e6aa7cfe69bef4506b2e8afbf",
+  "verdict": "supported",
+  "reason": "24.2 [10]-[11] and 24.3 [12]-[15] give the capture of all but the citadel, the nobles' refusal, the persuasion by the Locrians and the departure to Locri.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Salapia",
+  "names": {
+    "livy": "Salapia"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "Livy counts part of the Apulians among those who went over (22.61) without naming the town."
+  }
+}

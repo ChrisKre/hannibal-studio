@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Numidians opened a sea gate of Agrigentum to the consul Laevinus, and the Carthaginian commanders fled to Africa in a small ship; soon twenty towns in Sicily were betrayed to the Romans, six were taken by force and about forty gave themselves up, and with that the war in Sicily was over",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-40",
+      "words": "portam ad mare ferentem Numidae cum occupassent pulsis inde custodibus aut caesis, Romanos ad id ipsum missos in urbem acceperunt"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "relicta hostibus Sicilia, de qua per tot annos certatum erat, in Africam traiecerunt"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "prodita brevi sunt viginti oppida, sex vi capta; voluntaria deditione in fidem venerunt ad quadraginta"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "quod ad Siciliam attinet eo anno debellatum est"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "A gate by the sea opens, and Carthage has lost Sicily",
+  "status": "compared",
+  "compared": {
+    "hash": "012b7cff8c7ea70fad15ae98425e1e491c11853ba8932342900799e441de8807"
+  }
+}

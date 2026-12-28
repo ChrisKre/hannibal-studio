@@ -1,0 +1,9 @@
+{
+  "fact": "livy-cirta-opens-its-gates",
+  "hash": "5acebcd09879d657472eda88aa10a4b64c6e8b5f1ffc89c9aab2e981c60e8c33",
+  "verdict": "supported",
+  "reason": "30.12 [5]-[9] gives Cirta as Syphax's capital, the leading men unmoved until the king is shown in chains and the gates opened, and [22] has Laelius take the other garrisoned towns with Masinissa's help.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

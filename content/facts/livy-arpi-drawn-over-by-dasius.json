@@ -1,0 +1,16 @@
+{
+  "claim": "Livy has Romans in a war council say that Dasius Altinius of Arpi had gone over to Hannibal after the defeat at Cannae and drawn Arpi into the revolt",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-45",
+      "words": "qui post Cannensem cladem, tamquam cum fortuna fidem stare oporteret, ad Hannibalem descisset traxissetque ad defectionem Arpos"
+    }
+  ],
+  "when": "after Cannae, 216 BC",
+  "hook": "One man takes his town of Arpi over to Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "b4dac567c301929b70c58c1505ba93ad6379161629a03b9452e423657af2d2f8"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Salapia is betrayed to Marcellus",
+  "facts": [
+    "livy-salapia-betrayed-to-marcellus"
+  ],
+  "who": [
+    "marcellus",
+    "numidian-cavalry"
+  ],
+  "where": {
+    "place": "salapia",
+    "sure": "stated",
+    "from": [
+      "livy-salapia-betrayed-to-marcellus"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-falls"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "salapia",
+      "holder": "rome",
+      "facts": [
+        "livy-salapia-betrayed-to-marcellus"
+      ]
+    }
+  ]
+}
