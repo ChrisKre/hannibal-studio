@@ -23,8 +23,8 @@
 
 **What failed or was not tried**
 
-- Three blocks in ten encounters fell a moment before a foe stood beside them; the check names them. Losses must be tied to the nearest foe.
+- Three blocks in ten encounters fell a moment before a foe stood beside them; the check names them. The editor workshop's versions had the same fault. Losses must begin at the real contact and be tied to the nearest foe.
 - Not tried: the Rhône's real fights rewritten as orders, a closed ring, light troops, elephants, woods, walls, sound.
-- Working out all ten encounters took about 6 seconds on this machine, once per change. Cannae's size was not measured.
+- Working out all ten encounters took about 6 seconds on this machine, once per change. A single fight of 600 blocks, about the size of Cannae, takes 5 seconds for a minute of film.
 
 **To make it again:** the code is in [`scratch/encounters/`](../../../../scratch/encounters/README.md). The clip is in the project files, `battle/encounters-trial.mp4`.

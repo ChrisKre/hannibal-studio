@@ -73,7 +73,7 @@ The rampart is raised ground, as decided on 28 December. The defenders go up at 
 | Where along the front blocks fall, and in which bouts | How many blocks fall |
 | At which end the flight begins, and the way out | Who wins |
 
-Twelve versions of one order, compared in threes: the front lines lie 1.0 to 1.6 blocks apart on average, at the closest moment 0.2. Two fights with the same number lie 0.0 apart. The owner's eye decides whether that is enough. **Once a film is approved, its numbers stay.**
+Twelve versions of one order, compared in threes: the front lines lie 1.0 to 1.6 blocks apart on average, at the closest moment 0.2. Two fights with the same number lie 0.0 apart. What reads from 4 km is the large: which unit gives way first, a line that bends, where the flight goes. Small unrest of single blocks hardly shows; the editor workshop found the same on a fight of its own. The owner's eye decides whether that is enough. **Once a film is approved, its numbers stay.**
 
 ## 7. What else belongs to it
 

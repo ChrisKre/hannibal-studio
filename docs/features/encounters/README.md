@@ -12,9 +12,9 @@
 
 | What | Where |
 |---|---|
-| Units of foot and horse march, attack, give ground, lose blocks, flee, split and step ashore | [battles and units](../../design/battle-and-units.md), `src/scene/battle.ts` |
+| Units of foot and horse march (also as a column through a valley), attack, give ground, lose blocks, flee, split and step ashore | [battles and units](../../design/battle-and-units.md), `src/scene/battle.ts` |
 | Every speed of a fight in one file, horse with its own | `data/battle-tempo.json` |
-| How a scene writes a fight down | [battles, block by block](../../content.md#battles-block-by-block) |
+| How a scene writes a fight down | [battles, block by block](../scenes/formats.md#battles-block-by-block) |
 | Troops on heights, ramparts and walls: decided, ramparts and walls not built | [troops in the terrain](../../design/troops-in-terrain.md) |
 | What a unit is and looks like | [square formations](../../design/square-formations.md), [style guide](../../style.md#the-pieces) |
 
@@ -23,4 +23,4 @@
 - **Who wins, who flees and who falls on whom is a claim.** It names a fact or says `assume`.
 - **No number of blocks is a number of men** in a battle; only the ratio of the two sides is right.
 - **The same scene file gives the same film.**
-- **A fight is slow and heavy,** and the picture is usually wide.
+- **A fight is slow and heavy,** and the picture is at least 4 km wide.
