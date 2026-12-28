@@ -1,0 +1,33 @@
+{
+  "title": "Rome calls the consul Sempronius back from Sicily",
+  "facts": [
+    "sempronius-recalled"
+  ],
+  "who": [
+    "romans",
+    "sempronius"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "sempronius-recalled"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sicily-held-for-rome-218"
+  ],
+  "before": [
+    "sempronius-goes-north"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

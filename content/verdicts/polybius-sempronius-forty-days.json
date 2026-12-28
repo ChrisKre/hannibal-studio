@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-sempronius-forty-days",
+  "hash": "80bc868e33fc445b792d20f2c8baa9496b0ecdbadbd0563a163b78cdff30e06e",
+  "verdict": "supported",
+  "reason": "Polybius 3.61 [10] gives the fleet sent home and the oath for a fixed day at Ariminum; 3.68 [12]-[14] gives the passage through Rome and the forty continuous days on foot from Lilybaeum.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

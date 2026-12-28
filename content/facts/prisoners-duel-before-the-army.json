@@ -1,0 +1,43 @@
+{
+  "claim": "Polybius and Livy say that Hannibal, as he and Scipio drew near each other (so Polybius), had prisoners taken in the Alps brought in chains before the whole army and asked who would fight another, with Gallic arms and a horse for the winner; all wanted to, and lots were drawn; Polybius adds that the loser's prize was to be freed from his misery by death, and that he had starved and beaten the prisoners on purpose beforehand",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-62",
+      "words": "caused some youthful prisoners whom he had caught when they were attempting to hinder his march on the Alpine passes, to be brought forward"
+    },
+    {
+      "source": "polybius-shuckburgh-3-62",
+      "words": "They had been subjected to great severities with this very object, loaded with heavy chains, half-starved, and their bodies a mass of bruises from scourging"
+    },
+    {
+      "source": "polybius-shuckburgh-3-62",
+      "words": "the vanquished escaping all his present miseries by death"
+    },
+    {
+      "source": "polybius-greek-3-62",
+      "words": "τούτους δὲ κακῶς διετίθετο, παρασκευαζόμενος πρὸς τὸ μέλλον"
+    },
+    {
+      "source": "polybius-greek-3-62",
+      "words": "πρὸς δὲ τούτοις ἵππους παρέστησε"
+    },
+    {
+      "source": "livy-latin-21-42",
+      "words": "circumdato ad spectaculum exercitu captivos montanos vinctos in medio statuit armisque Gallicis ante pedes eorum proiectis"
+    },
+    {
+      "source": "livy-latin-21-42",
+      "words": "armaque et equum victor acciperet, decertare ferro vellet"
+    },
+    {
+      "source": "livy-latin-21-42",
+      "words": "cum ad unum omnes ferrum pugnamque poscerent et deiecta in id sors esset"
+    }
+  ],
+  "hook": "Polybius says the soldiers pitied the prisoners who were left alive, not the one who had died",
+  "status": "compared",
+  "compared": {
+    "hash": "35c9ca5d9e5456219780b26f8a348a68a4c7ad7551756d3962dc41fcf90d4fee"
+  }
+}

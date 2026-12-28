@@ -1,0 +1,35 @@
+{
+  "title": "Scipio moves to the hills by the Trebia",
+  "facts": [
+    "scipio-moves-to-the-trebia"
+  ],
+  "who": [
+    "publius-scipio",
+    "romans",
+    "numidian-cavalry"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "stated",
+    "from": [
+      "scipio-moves-to-the-trebia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    },
+    "part": "night",
+    "from": [
+      "scipio-moves-to-the-trebia"
+    ]
+  },
+  "after": [
+    "celts-desert-to-hannibal"
+  ],
+  "before": [
+    "trebia-battle"
+  ]
+}

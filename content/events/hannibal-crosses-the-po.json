@@ -1,0 +1,31 @@
+{
+  "title": "Hannibal crosses the Po",
+  "facts": [
+    "hannibal-bridges-the-po",
+    "livy-coelius-elephants-in-the-po"
+  ],
+  "who": [
+    "hannibal",
+    "mago"
+  ],
+  "where": {
+    "place": "padus",
+    "sure": "stated",
+    "from": [
+      "hannibal-bridges-the-po"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ticinus-cavalry-fight"
+  ],
+  "before": [
+    "celts-desert-to-hannibal"
+  ]
+}

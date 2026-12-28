@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal then told his soldiers that the prisoners showed them their own position: they must win, die, or fall alive into the enemy's hands, and nobody who remembered the length of the road, the enemies between and the size of the rivers could hope to reach home by flight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-63",
+      "words": "For they must either conquer, or die, or fall alive into the hands of their enemies"
+    },
+    {
+      "source": "polybius-shuckburgh-3-63",
+      "words": "when he remembered the length of the journey he had performed from his native land, and the number of enemies that lay between him and it, and the size of the rivers he had crossed, as to cherish the hope of being able to reach his home by flight"
+    }
+  ],
+  "hook": "In Polybius, Hannibal turns a duel of prisoners into a lesson: there is no way home",
+  "status": "compared",
+  "compared": {
+    "hash": "cff879389829c4241c4c02b5d55c0993a49a366209efa32fbee518c9105b207e"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "The Celts near the Po join Hannibal",
+  "facts": [
+    "celts-join-after-the-first-fight"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "plain-of-the-po",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ticinus-cavalry-fight"
+  ],
+  "topics": [
+    "allegiance",
+    "gauls"
+  ]
+}

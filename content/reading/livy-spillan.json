@@ -289,6 +289,123 @@
       ],
       "covered": [],
       "note": "Read with the Latin. The variant with Numerius Decimius is a rival of Livy's main account and of Polybius 3.102 (minucius-attacks-foragers)."
+    },
+    "21.39": {
+      "date": "2026-12-28",
+      "hash": "208160ecdcd67b0c0566fad2a0f6a6c4a25bf58aa5eddbc1a8ab99684e971d4a",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.40": {
+      "date": "2026-12-28",
+      "hash": "693448d394d2604e768ac520cf8e994442307afc015b039a18f8b09772cb713d",
+      "facts": [],
+      "covered": [],
+      "note": "Scipio's speech, read with the Latin. No fact written."
+    },
+    "21.41": {
+      "date": "2026-12-28",
+      "hash": "d873c6c0179906bbc12ff928700e670d183f53b77d3746704e8393c47c371578",
+      "facts": [],
+      "covered": [],
+      "note": "Scipio's speech, read with the Latin. No fact written."
+    },
+    "21.42": {
+      "date": "2026-12-28",
+      "hash": "391a54c02095d1e73f23be55ae0a1cc30a984294d435625a430d83250b8f2204",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.43": {
+      "date": "2026-12-28",
+      "hash": "0fe83348dd63fd8ba6bccd2732b921a54e6c00db3f32f9ecbeb9010655128ee2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.44": {
+      "date": "2026-12-28",
+      "hash": "4e1ac3e6ff693d1f3ef9b94375174b69d45062e8c9c5fa090e504c68cd4a4468",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.45": {
+      "date": "2026-12-28",
+      "hash": "8e41274cfb0bee4154b00e6bd75f6564487e28e92a539fa94fc02bc91f26ee41",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.46": {
+      "date": "2026-12-28",
+      "hash": "b7632313dacb75de260edbb8e9acb16ce9c32de99e029c73dae86e6bb3a9c468",
+      "facts": [
+        "livy-coelius-ligurian-slave",
+        "ticinus-numidians-behind"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.47": {
+      "date": "2026-12-28",
+      "hash": "80ba2cbf9a9e2e4b7993739563613b855bca809ebf50b828af1c124710ab7e81",
+      "facts": [
+        "hannibal-bridges-the-po",
+        "livy-coelius-elephants-in-the-po",
+        "livy-coelius-ligurian-slave",
+        "livy-six-hundred-at-the-po",
+        "livy-ticinus-lesson",
+        "ticinus-numidians-behind"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.48": {
+      "date": "2026-12-28",
+      "hash": "a5717915dcdc2cdce5d8a44764d73f65e3d6b5a56de9b9948be379790fda81a4",
+      "facts": [
+        "celts-desert-from-the-roman-camp",
+        "clastidium-betrayed",
+        "scipio-moves-to-the-trebia"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.49": {
+      "date": "2026-12-28",
+      "hash": "fd06f419c4e2941ba175d44a3c719320d3f2e0439c3671c571c8c8a93b7428ba",
+      "facts": [],
+      "covered": [
+        "livy-messana-and-lilybaeum-ports",
+        "sicily-a-praetors-province"
+      ],
+      "note": "The sea fight off Lilybaeum, read with the Latin."
+    },
+    "21.50": {
+      "date": "2026-12-28",
+      "hash": "10f9fd59e8813dad22eabf47ea22b8d3e6d7276ba4f46c3be5321c847247f1ee",
+      "facts": [],
+      "covered": [
+        "hiero-pledges-help-218"
+      ],
+      "note": "The sea fight off Lilybaeum, read with the Latin."
+    },
+    "21.51": {
+      "date": "2026-12-28",
+      "hash": "5f5185dc1288b554f8a345bdd36f31b7b8f393e7be5578e538ceadeb02cdbff0",
+      "facts": [
+        "livy-sempronius-by-sea",
+        "sempronius-recalled"
+      ],
+      "covered": [
+        "melita-handed-over"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

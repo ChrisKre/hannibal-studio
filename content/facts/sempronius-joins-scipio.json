@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Sempronius led his soldiers on from Ariminum, joined Publius Scipio and camped beside him, let the mass of his men recover and made all preparations for a battle, while he sat with Scipio asking what had happened and thinking over the present with him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-68",
+      "words": "συμμίξας δὲ καὶ καταστρατοπεδεύσας παρʼ αὐτοῖς ταῖς οἰκείαις δυνάμεσι τὸ μὲν πλῆθος ἀνελάμβανε τῶν ἀνδρῶν"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "τὰς δὲ παρασκευὰς ἐποιεῖτο πάσας ὡς πρὸς μάχην"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "was continually in conference with Scipio, asking questions as to what had happened in the past, and discussing with him the measures to be taken in the present"
+    }
+  ],
+  "hook": "Now both consuls and both armies stand together against Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "b747a255186f4ac29ba79a723791a5805f9e783298068471968726659e922503"
+  }
+}

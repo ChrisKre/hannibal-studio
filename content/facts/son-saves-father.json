@@ -17,6 +17,9 @@
   ],
   "status": "compared",
   "hook": "Polybius calls it the young Publius's first brilliant exploit, and heard it from Laelius",
+  "disputed_by": [
+    "livy-coelius-ligurian-slave"
+  ],
   "compared": {
     "hash": "44ee2cff9129cb10ad708bdfe57f4c282aa03c4a03b4411c384e86a886dfdeb0"
   }

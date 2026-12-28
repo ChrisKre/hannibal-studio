@@ -1,0 +1,34 @@
+{
+  "title": "Clastidium and its corn are betrayed to Hannibal",
+  "facts": [
+    "clastidium-betrayed"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "where": {
+    "place": "clastidium",
+    "sure": "stated",
+    "from": [
+      "clastidium-betrayed"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-behind-the-trebia"
+  ],
+  "before": [
+    "trebia-battle"
+  ],
+  "topics": [
+    "supply",
+    "allegiance"
+  ]
+}

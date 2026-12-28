@@ -1,0 +1,34 @@
+{
+  "claim": "Polybius says Sempronius sent the men of the fleet off to sail home and had the tribunes make the soldiers swear to be at Ariminum by a fixed day; he himself passed through Rome with his troops, and the soldiers who gathered at Ariminum had been on the march from Lilybaeum for forty days without a break",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-61",
+      "words": "τὰς δὲ πεζικὰς δυνάμεις ἐξώρκισε διὰ τῶν χιλιάρχων, τάξας ἡμέραν ἐν ᾗ δεήσει πάντας ἐν Ἀριμίνῳ γενέσθαι κοιταίους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "Tiberius at once collected the men of the fleet and sent them off, with orders to go home by sea"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "διαπορευομένων διὰ τῆς Ῥώμης"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "ὡς ἂν ἐκ Λιλυβαίου τετταράκοντα συνεχῶς ἡμέρας πεπεζοπορηκότων εἰς Ἀρίμινον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "forty days’ continuous march between Ariminum and Lilybaeum"
+    }
+  ],
+  "hook": "Polybius: forty days on foot from Lilybaeum in Sicily to Ariminum",
+  "status": "compared",
+  "disputed_by": [
+    "livy-sempronius-by-sea"
+  ],
+  "compared": {
+    "hash": "7c6b28fe5aac9e9b495311bd4f4b1933925eeaeea5ddb8daa477924c2982ca7c"
+  }
+}

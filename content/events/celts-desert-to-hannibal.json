@@ -1,0 +1,36 @@
+{
+  "title": "Celts in the Roman camp kill Romans and go over to Hannibal",
+  "facts": [
+    "celts-desert-from-the-roman-camp"
+  ],
+  "who": [
+    "romans",
+    "hannibal"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    },
+    "part": "night",
+    "from": [
+      "celts-desert-from-the-roman-camp"
+    ]
+  },
+  "after": [
+    "scipio-escapes-over-the-po",
+    "hannibal-crosses-the-po"
+  ],
+  "before": [
+    "scipio-behind-the-trebia"
+  ],
+  "topics": [
+    "allegiance",
+    "gauls"
+  ]
+}

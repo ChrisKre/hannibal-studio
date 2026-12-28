@@ -1,0 +1,30 @@
+{
+  "claim": "Polybius says Hannibal followed the retreating Romans as far as the first river and its bridge (Shuckburgh names it the Ticinus), found most of the planks torn up and captured the men still guarding the bridge, almost six hundred; hearing that the rest were already far ahead, he turned round and marched back along the river to look for a place on the Padus that was easy to bridge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-66",
+      "words": "ἕως μὲν τοῦ πρώτου ποταμοῦ καὶ τῆς ἐπὶ τούτῳ γεφύρας ἠκολούθει"
+    },
+    {
+      "source": "polybius-greek-3-66",
+      "words": "σχεδὸν ἑξακοσίων ὄντων τὸν ἀριθμόν"
+    },
+    {
+      "source": "polybius-greek-3-66",
+      "words": "μεταβαλόμενος αὖθις εἰς τἀναντία παρὰ τὸν ποταμὸν ἐποιεῖτο τὴν πορείαν, σπεύδων ἐπὶ τόπον εὐγεφύρωτον ἀφικέσθαι τοῦ Πάδου"
+    },
+    {
+      "source": "polybius-shuckburgh-3-66",
+      "words": "he went in pursuit of him as far as the bridge over the Ticinus"
+    }
+  ],
+  "hook": "Hannibal finds the planks torn up, and the rest of the Romans already far ahead",
+  "status": "compared",
+  "disputed_by": [
+    "livy-six-hundred-at-the-po"
+  ],
+  "compared": {
+    "hash": "38eb91e3e4ed3ce455384389872de2506c93eb2a5cf769b543735edd56d301b5"
+  }
+}

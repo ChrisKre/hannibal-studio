@@ -6,6 +6,11 @@
       "fact": "boii-revolt-polybius",
       "at": "boii-revolt",
       "from": "218"
+    },
+    {
+      "fact": "boii-ally-with-hannibal",
+      "at": "boii-join-hannibal",
+      "from": "218"
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says Hannibal at first would not believe that Publius Scipio had already crossed the Padus with his army, since he had left him near the crossing of the Rhône only a few days before and thought the voyage from Massalia to Etruria long and hard; and that Scipio, who had thought Hannibal would perish if he dared the Alps, was astonished at his daring on hearing that he was safe and already besieging towns in Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "he was at first inclined to disbelieve the fact, reflecting that it was not many days since he had left him near the passage of the Rhone"
+    },
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "the voyage from Marseilles to Etruria was a long and difficult one"
+    },
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "he was immensely astonished at his courage and adventurous daring"
+    },
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "actually besieging certain towns in Italy"
+    },
+    {
+      "source": "polybius-greek-3-61",
+      "words": "τὸ μὲν πρῶτον ἠπίστει τοῖς προσαγγελλομένοις"
+    },
+    {
+      "source": "polybius-greek-3-61",
+      "words": "κατεπέπληκτο τὴν τόλμαν καὶ τὸ παράβολον τἀνδρός"
+    }
+  ],
+  "hook": "Each general is astonished that the other is already there",
+  "status": "compared",
+  "compared": {
+    "hash": "d9c3d35f97855060dedefbd9456e0426fb659f52182b0fb4743802d41fc47643"
+  }
+}
