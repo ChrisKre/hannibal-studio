@@ -1,0 +1,23 @@
+{
+  "title": "Livius goes to war still angry with Rome",
+  "facts": [
+    "livy-glory-or-revenge"
+  ],
+  "who": [
+    "livius-salinator",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "livius-and-nero-elected"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

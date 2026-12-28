@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius praises Hasdrubal because, unlike most generals and kings, he thought before the battle not only of victory but also of how to meet defeat without doing anything unworthy of his past",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-2",
+      "words": "but they do not go on to review the chances of failure"
+    },
+    {
+      "source": "polybius-shuckburgh-11-2",
+      "words": "considered how, in case of total overthrow, he might face his fate and suffer nothing unworthy of his past career"
+    }
+  ],
+  "hook": "Most generals plan for victory. Hasdrubal also plans for defeat",
+  "status": "compared",
+  "compared": {
+    "hash": "ea7ce632fdf8872c9a10470f22181fa5c24273869b4bb5fb8f019f9ec60f6c1e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Rome drafts more men against two enemy armies",
+  "facts": [
+    "livy-sea-colonies-must-serve"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "livius-and-nero-elected"
+  ],
+  "before": [
+    "livius-leaves-rome-in-anger"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

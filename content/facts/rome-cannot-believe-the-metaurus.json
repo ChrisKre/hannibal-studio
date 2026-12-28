@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says no senator left the senate house and the people did not leave the forum from sunrise to sunset while Rome waited for news of Nero; when it came, Polybius and Livy both say, people could not at first believe it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-50",
+      "words": "ab orto sole ad occidentem aut senator quisquam a curia atque ab magistratibus abscessit aut populus e foro"
+    },
+    {
+      "source": "livy-latin-27-50",
+      "words": "ut maius laetiusque quam quod mente capere aut satis credere possent"
+    },
+    {
+      "source": "polybius-shuckburgh-11-3",
+      "words": "people at first could not believe it, from the intensity of their wish that it might be true"
+    }
+  ],
+  "hook": "Rome wants the news so badly that it cannot believe it",
+  "status": "compared",
+  "compared": {
+    "hash": "612c05880734cddb3e0d8c57866ab9ccde8a100e3ff5e0546e700f8a719144ef"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that on the day after the battle Livius was told that Gauls and Ligurians were marching off without leader or order and could all be destroyed by one wing of horse; he answered that some should be left to tell of the enemy's defeat and of Roman courage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-49",
+      "words": "posse, si una equitum ala mittatur, omnes deleri"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "quin supersint inquit aliqui nuntii et hostium cladis et nostrae virtutis"
+    }
+  ],
+  "hook": "Let some of them live, to carry the news",
+  "status": "compared",
+  "compared": {
+    "hash": "ef07a5370903a28f3982c63ffbc5fef2862950007f71031dd5889fa2b3bab5d3"
+  }
+}

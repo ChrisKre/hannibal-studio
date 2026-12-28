@@ -1,0 +1,27 @@
+{
+  "claim": "Livy counts fifty-six thousand enemy dead at the Metaurus, against about eight thousand Romans and allies, and sets the defeat beside Cannae; Polybius says not less than ten thousand Carthaginians and Celts were killed, and about two thousand Romans",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-27-49",
+      "words": "quinquaginta sex milia hostium occisa"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "octo ferme milia Romanorum sociorumque occisa"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "redditaque aequa Cannensi clades"
+    },
+    {
+      "source": "polybius-shuckburgh-11-3",
+      "words": "not less than ten thousand were killed, and about two thousand Romans"
+    }
+  ],
+  "hook": "Ten thousand dead, or fifty-six thousand?",
+  "status": "compared",
+  "compared": {
+    "hash": "a10fcc3621af304c9069fbea5d5325d213173461e3012b3b538f11805044733e"
+  }
+}

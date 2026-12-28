@@ -1,0 +1,8 @@
+{
+  "fact": "livy-nero-rides-behind-the-chariot",
+  "hash": "e525b1a36e90c79f2e3c27aef1a782b1ceadf4a34c7eb2950e44b9f056c93cb4",
+  "verdict": "supported",
+  "reason": "Livy 28.9 [10] gives chariot with soldiers and horse without, [15] the crowd's talk following Nero to the Capitol, [17] more soldiers' jesting songs at Claudius than at their own consul.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

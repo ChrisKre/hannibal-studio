@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says more of Hasdrubal's elephants were killed by their own drivers than by the enemy: when an animal raged and turned on its own side, the driver hammered a chisel into the joint between head and neck; Hasdrubal, he says, had been the first to introduce this",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-49",
+      "words": "elephanti plures ab ipsis rectoribus quam ab hoste interfecti"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "fabrile scalprum cum malleo habebant"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "primusque id Hasdrubal instituerat"
+    }
+  ],
+  "hook": "Every driver carries a chisel, to kill his own elephant",
+  "status": "compared",
+  "compared": {
+    "hash": "80f20f26cfbd5a86c3d9a87e7088d5a2edb187a83fe50f4704d6898f620a3357"
+  }
+}

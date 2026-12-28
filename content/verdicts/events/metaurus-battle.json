@@ -1,8 +1,8 @@
 {
   "event": "metaurus-battle",
-  "hash": "8cd45b927080c94083c386cd6b4ec106dfde123e9614f6aa2c0a92e3c9bc6aaf",
+  "hash": "2154d5fd7dbe2e5bc5d7a6ddac92b391f4fb5285610e930f76c797b8d1aedb96",
   "verdict": "supported",
-  "reason": "Polybius 11.1-11.2 tell the battle with Claudius and Hasdrubal's death in it. No place is given, and the guessed 207 BC is not contradicted. 'Metaurus' in the title is a label.",
+  "reason": "Livy 27.49 [4] and Polybius 11.2 have Hasdrubal die fighting, Livy 27.48 [12]-[15] and Polybius 11.1 give Claudius's flank attack, and nothing contradicts the guessed 207 BC; the name \"Metaurus\" is in none of the passages, so it is treated as the studio's label.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

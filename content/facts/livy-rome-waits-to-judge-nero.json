@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Rome did not know whether to praise or blame Nero's daring march, and that it was plain it would be judged by its outcome, which he calls the greatest injustice; people feared for the camp left near Hannibal without its general and its best men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-44",
+      "words": "neque satis constabat animis tam audax iter consulis laudarent vituperarentne"
+    },
+    {
+      "source": "livy-latin-27-44",
+      "words": "quo nihil iniquius est, ex eventu famam habiturum"
+    },
+    {
+      "source": "livy-latin-27-44",
+      "words": "castra prope Hannibalem hostem relicta sine duce"
+    }
+  ],
+  "hook": "Hero or fool? Rome will decide when it is over",
+  "status": "compared",
+  "compared": {
+    "hash": "f295ee33c4eb31b78563721c9196c7d1d8b5d1210b7710cac61f314c533b91a1"
+  }
+}

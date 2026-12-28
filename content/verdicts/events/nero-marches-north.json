@@ -1,0 +1,8 @@
+{
+  "event": "nero-marches-north",
+  "hash": "8ccc3247fc8ce20145dbd93ba6e1cfc253f4ed79d73fc5fbda7f72ca8cf78130",
+  "verdict": "supported",
+  "reason": "27.43 [11]-[12] and 27.45 [1], [12] tell the concealed march to his colleague; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

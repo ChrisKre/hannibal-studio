@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal noticed old shields he had not seen before and leaner horses among the Romans; the camps had not grown, but his scouts reported that the signal sounded once in the praetor's camp and twice in the consul's, and from this he understood that both consuls were there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-47",
+      "words": "scuta vetera hostium notavit, quae ante non viderat, et strigosiores equos"
+    },
+    {
+      "source": "livy-latin-27-47",
+      "words": "semel in praetoriis castris signum, bis in consularibus referebant cecinisse"
+    },
+    {
+      "source": "livy-latin-27-47",
+      "words": "duos profecto consules esse"
+    }
+  ],
+  "hook": "One trumpet call too many gives the secret away",
+  "status": "compared",
+  "compared": {
+    "hash": "77fd3c1cd19adbe4213d87bce0b7db779e733ae5207f071016e91e31d064f006"
+  }
+}

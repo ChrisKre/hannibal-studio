@@ -1,0 +1,8 @@
+{
+  "fact": "livy-chisel-and-mallet",
+  "hash": "afa96afef05815475aae4ee408c045727448d8d7eb9e30c44b56a63d316a3a79",
+  "verdict": "supported",
+  "reason": "27.49 [1]-[2] says all of it; the hook's \"every driver\" rests on the unqualified plural \"habebant\" (the drivers had them), not on an explicit \"every\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal sent four Gallic and two Numidian horsemen with a letter to Hannibal; they rode almost the whole length of Italy through the enemy, missed him, lost their way near Tarentum and were caught by Roman foragers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-43",
+      "words": "quattuor Galli equites, duo Numidae cum litteris missi ad Hannibalem"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "totam ferme longitudinem Italiae emensi essent"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "a vagis per agros pabulatoribus Romanis"
+    }
+  ],
+  "hook": "Six riders cross Italy with a letter that never arrives",
+  "status": "compared",
+  "compared": {
+    "hash": "9d1a156dfc1b2bf47606c50c4846b58bf07e318f128b125ce99ed2f5b54f673b"
+  }
+}

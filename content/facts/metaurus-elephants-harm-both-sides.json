@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hasdrubal put his ten elephants in front, and that under javelins from both sides they threw both lines into confusion; six were killed with the men on them and four were captured; Livy compares them to ships drifting without rudders",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "He therefore stationed his ten elephants on the front"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "they kept throwing both the Carthaginian and Roman lines into confusion"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "Six of the elephants were killed with the men on them"
+    },
+    {
+      "source": "livy-latin-27-48",
+      "words": "haud dissimiliter navibus sine gubernaculo vagis"
+    }
+  ],
+  "hook": "Ten elephants, like ships without rudders",
+  "status": "compared",
+  "compared": {
+    "hash": "7e886faa8bbd39dac260708d337d3f4216f9134694624d23bcf7616b6ce62ea0"
+  }
+}
