@@ -10,7 +10,7 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
-import { type Block, H, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
+import { type Block, gaulish, H, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
 import type { Footing } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { checkMeetings, type End, type Meet, ordered } from "./encounter.ts";
@@ -201,6 +201,8 @@ interface Man {
   walked: number;
   next: number;
   hit: number;
+  /** 1 in its unit's front row, and on the way there or back something between. */
+  front: number;
 }
 interface Follow {
   l: Lead;
@@ -212,8 +214,6 @@ interface Unit {
   lead?: Follow | undefined;
   /** Its ranks still lie on a bent way: from then on they straighten. */
   settle?: (Follow & { t: number }) | undefined;
-  /** How uneven its front comes on: 0 to 1. */
-  uneven: number;
   /** It keeps its front whatever way it goes. */
   keeps?: boolean;
   id: string;
@@ -250,8 +250,8 @@ interface Unit {
   /** On the scene's route: how many metres to its right. */
   across: number;
 }
-/** What a block is at one step: place, heading, way gone, lunge, how much of it is there, how far it has fallen, speed. */
-const N = 8;
+/** What a block is at one step: place, heading, way gone, lunge, how much of it is there, how far it has fallen, speed, how far it is in front. */
+const N = 9;
 export interface Film {
   from: number;
   men: Man[];
@@ -266,6 +266,58 @@ export interface Film {
   problems: string[];
 }
 
+interface Spot {
+  f: number;
+  i: number;
+  m: Man;
+  at: Pair;
+}
+/** Exchanges the places of two blocks wherever that shortens their ways together. */
+function swapPlaces(all: Spot[], files: Man[][]): void {
+  const far = (m: Man, [x, y]: Pair) => (m.x - x) ** 2 + (m.y - y) ** 2;
+  all.forEach((p, a) => {
+    for (let b = a + 1; b < all.length; b++) {
+      const q = all[b]!;
+      if (far(p.m, p.at) + far(q.m, q.at) <= far(p.m, q.at) + far(q.m, p.at) + 0.3 * LENGTH * LENGTH) continue;
+      [p.m, q.m] = [q.m, p.m];
+      [files[p.f]![p.i], files[q.f]![q.i], p.m.file, q.m.file] = [p.m, q.m, p.f, q.f];
+    }
+  });
+}
+/** Room for each as a circle, in a battle without a version, which stays as it was made. */
+function roomInCircles(up: Man[], widest: number, L: number): void {
+  for (let round = 0; round < 3; round++)
+    for (let i = 0; i < up.length; i++)
+      for (let j = i + 1; j < up.length && up[j]!.x - up[i]!.x < 1.1 * widest; j++) {
+        const [p, q] = [up[i]!, up[j]!];
+        const [dx, dy] = [q.x - p.x, q.y - p.y];
+        const r = Math.hypot(dx, dy);
+        const want = (1.04 * (p.u.L + q.u.L)) / 2;
+        // Horse of one unit ride closer beside each other than they are long.
+        if (r >= (p.u === q.u ? Math.min(want, 0.95 * Math.min(p.u.gap[0], p.u.gap[1])) : want)) continue;
+        const by = ((want - r) * 0.22) / (r + 0.2 * L);
+        (p.x -= dx * by), (p.y -= dy * by), (q.x += dx * by), (q.y += dy * by);
+      }
+}
+/** Half a block's length and width, with a little room round it. */
+const half = (m: Man): Pair => [0.525 * m.u.L, (0.525 * m.u.L * PIECES[m.u.piece]!.block[1]!) / PIECES[m.u.piece]!.block[0]!];
+/** Moves two blocks apart when they stand in one another, corners and all: along the way on which they cross least. */
+function part(p: Man, q: Man): void {
+  const [dx, dy] = [q.x - p.x, q.y - p.y];
+  const [a, b] = [half(p), half(q)];
+  let [least, nx, ny] = [Infinity, 0, 0];
+  for (const h of [p.h, p.h + Math.PI / 2, q.h, q.h + Math.PI / 2]) {
+    const [x, y] = dir(h);
+    const reach = (e: Pair, g: number) => e[0] * Math.abs(Math.cos(g - h)) + e[1] * Math.abs(Math.sin(g - h));
+    const d = dx * x + dy * y;
+    const over = reach(a, p.h) + reach(b, q.h) - Math.abs(d);
+    if (over <= 0) return;
+    if (over < least) [least, nx, ny] = [over, d < 0 ? -x : x, d < 0 ? -y : y];
+  }
+  const by = 0.3 * least;
+  (p.x -= nx * by), (p.y -= ny * by), (q.x += nx * by), (q.y += ny * by);
+}
+
 const COLUMN_FILES = 2;
 /** `stop`: no further than this second, to see when they touch. */
 export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
@@ -273,8 +325,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const free = b.version !== undefined;
   /** Chance as this version has it; without a version, the one of every battle so far. */
   const R = (a: number, c: number) => H(a + 131 * V, c + 17 * V);
-  /** The line between two fronts is never straight: it bends to and fro, differently in each version. */
-  const sway = (x: number, t: number) => 0.9 * Math.sin(x * (0.42 + 0.3 * R(1, 90)) + 6.28 * R(2, 90) + t * 0.16 * (R(3, 90) - 0.5) * 2) + 0.5 * Math.sin(x * (0.9 + 0.5 * R(4, 90)) + 6.28 * R(5, 90) + t * 0.12);
+  /** The line between two fronts is never straight: it bends to and fro in long curves, so that neighbours stay in row, differently in each version. */
+  const sway = (x: number, t: number) => 1.1 * Math.sin(x * (0.16 + 0.1 * R(1, 90)) + 6.28 * R(2, 90) + t * 0.16 * (R(3, 90) - 0.5) * 2);
   const time = (w: string) => timeOf(w, s.beats);
   const [from, until] = [time(b.from), b.until === undefined ? s.seconds : time(b.until)];
   const o = place(s.route, b.at, s.named);
@@ -283,6 +335,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const here = ([a, d]: Pair): Pair => [o[0] + a * A[0] + d * D[0], o[1] + a * A[1] + d * D[1]];
   const facing = (deg: number | undefined) => ahead + ((deg ?? 0) * Math.PI) / 180;
   const L = LENGTH;
+  /** From one block in line to the next, in blocks. */
+  const room = free ? 1.17 : 1.12;
   const men: Man[] = [];
   const problems: string[] = [];
   const touched: Film["touched"] = [];
@@ -316,7 +370,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const units = new Map<string, Unit>();
   const each = (ids: string[]) => ids.map((id) => units.get(id)!);
   const add = (u: Unit, file: number, at: Pair, h: number, born: number): Man => {
-    const m: Man = { id: men.length, u, file, of: `${u.group}/${[...units.values()].filter((q) => q.group === u.group).indexOf(u)}`, x: at[0], y: at[1], vx: 0, vy: 0, h, born, died: Infinity, flees: Infinity, way: null, leg: 0, walked: 0, next: 0, hit: -99 };
+    const m: Man = { id: men.length, u, file, of: `${u.group}/${[...units.values()].filter((q) => q.group === u.group).indexOf(u)}`, x: at[0], y: at[1], vx: 0, vy: 0, h, born, died: Infinity, flees: Infinity, way: null, leg: 0, walked: 0, next: 0, hit: -99, front: 0 };
     men.push(m);
     return m;
   };
@@ -340,8 +394,6 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     refile(u, u.wide);
   };
   let now = from;
-  /** No front comes on like a ruler: some files are up to a length behind as it closes. */
-  const ragged = (u: Unit, file: number) => (u.uneven ? u.uneven * L * 0.95 * (0.5 + 0.5 * Math.sin(file * 1.1 + 6.28 * R(u.wide, 71))) : 0);
   /** Turns a unit about without wheeling: every block turns on its place, the last rank is the first. */
   const about = (u: Unit) => {
     const deep = Math.max(...u.files.map((x) => x.length));
@@ -430,7 +482,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     }
     const [f, r] = [dir(u.h), right(u.h)];
     const side = (file - (u.files.length - 1) / 2) * u.gap[1];
-    let back = rank * u.gap[0] + 0.56 * u.L + ragged(u, file);
+    let back = rank * u.gap[0] + 0.56 * u.L;
     const following = (q: Follow) => beside(q.l, q.off + side, q.back + back, now, L).at;
     if (u.lead) return following(u.lead);
     const straight = back;
@@ -459,7 +511,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     const size = p.block[0]! * tempo.unit_m;
     const at = !g.at ? o : Array.isArray(g.at) ? here(g.at) : place(s.route, g.at.place, s.named);
     const on = g.at && !Array.isArray(g.at) && typeof g.at.place === "object" && "route" in g.at.place ? g.at.place : null;
-    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [1.12 * size, 1.12 * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, uneven: 0, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
+    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [room * size, room * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
     units.set(g.id, u);
     if (g.column) {
       u.trail = [at, ...(Array.isArray(g.column) ? g.column.map(here) : on ? routeWay(on.route, 0, u.across) : [])];
@@ -698,7 +750,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
         const to: Pair = [fx + f[0] * gap + r[0] * u.on.side, fy + f[1] * gap + r[1] * u.on.side];
         const d = Math.hypot(to[0] - u.x, to[1] - u.y);
         if (free && u.met === Infinity) {
-          // March and attack are one: it goes on as it goes, comes in square, takes the last stretch faster, its front uneven.
+          // March and attack are one: it goes on as it goes, comes in square, takes the last stretch faster.
           const line = u.lead?.l.joint ? [...units.values()].filter((v) => v.lead?.l === u.lead!.l && v.on) : [u];
           if (line[0] !== u) continue;
           // As one line the middle of all goes for the middle of their foes.
@@ -725,7 +777,6 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
           } else {
             [l.way, l.onto] = [[goal], { to: goal, h: fh + Math.PI }];
             l.pace = u.pace > walk ? u.pace : walk + (charge - walk) * gentle((5.5 * L - out) / (2.5 * L));
-            if (!rides(u.piece)) for (const v of line) v.uneven = gentle((5 * L - out) / (3 * L));
             if (out < (foe.on?.u === u ? 1.2 : 0.35) * L && (Math.abs(beside) < 2.5 * L || n > 1))
               // Whoever goes at the one that reaches him has met him too.
               for (const v of [...line, ...line.map((q) => q.on!.u).filter((q) => q.on && q.met === Infinity && line.includes(q.on.u))]) {
@@ -743,7 +794,6 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
         }
         // Its foe turns his back and goes: it stands, and does not run round him.
         if (free && foe.lead && !foe.on) continue;
-        if (u.met < Infinity && u.uneven) u.uneven = 1 - gentle((t - u.met) / 2.6);
         // From far off it looks where it goes; near its foe it squares up to him.
         turn(d > 7 * L ? headingTo(to[0] - u.x, to[1] - u.y) : fh + Math.PI);
         if (go(to, u.met < Infinity ? tempoOf(u).walk : u.pace) < 0.1 * L && u.met === Infinity) (u.met = t), reached.add(u.id);
@@ -768,20 +818,21 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
         if (go(to, u.pace) < 1) u.path.shift();
       } else if (u.end !== null) turn(u.end, true);
     }
+    // Two of a unit that would have to pass each other change places instead, so that nobody jams on the way in.
+    if (free && k % 5 === 0) for (const u of units.values()) if (!u.trail && t < u.broke) swapPlaces(u.files.flatMap((l, f) => l.flatMap((m, i) => (m.died === Infinity ? [{ f, i, m, at: slot(u, i, f) }] : []))), u.files);
     const up: Man[] = [];
     for (const u of units.values())
       u.files.forEach((file, f) =>
         file.forEach((m, i) => {
           if (m.died < Infinity) return;
           up.push(m);
-          // Nobody stands like a stone: he drifts a little about his place; the Gauls keep less in step.
-          // While a unit waits it keeps its rows; the drift grows once it is in a fight.
+          // Nobody stands like a stone: he drifts a very little about his place, more once his unit is in a fight; the rows stay.
           const calm = u.on || u.met < Infinity ? 1 : 0.35;
-          const wild = (u.piece === "block.gauls" ? 1 : 0.3) * calm;
+          const wild = (free ? 0.12 : u.piece === "block.gauls" ? 1 : 0.3) * calm;
           const pace = tempoOf(u);
           let [tx, ty] = slot(u, i, f);
           // Horse at its foe never stands: it wheels in and out of the line.
-          const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [0.1 * calm, 1];
+          const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [(free ? 0.03 : 0.1) * calm, 1];
           tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * R(m.id, 1)) + (R(m.id, 2) - 0.5) * 0.34 * wild);
           ty += L * (mill * Math.sin(t * 0.47 * beat + 6 * R(m.id, 6)) + (R(m.id, 3) - 0.5) * 0.34 * wild);
           let most = Math.max(pace.walk, u.on || u.path.length ? u.pace : 0, u.lead?.l.pace ?? 0) * (u.lead || u.settle ? 1.7 : 1.18);
@@ -809,7 +860,9 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
           const v = Math.hypot(m.vx, m.vy);
           m.walked += v * dt;
           // He looks where he goes only on a longer way; a step back into line he takes facing the foe.
-          if ((e > 1.2 * L && v > 0.3 * L && !(u.met < Infinity && u.on)) || t >= m.flees) hd = headingTo(m.vx, m.vy);
+          if ((e > (free ? 3 : 1.2) * L && v > 0.3 * L && !(u.met < Infinity && u.on)) || t >= m.flees) hd = headingTo(m.vx, m.vy);
+          // Struck from the side or behind, a unit in line turns to its foe in quarter turns only: square to square, the rows stay.
+          if (free && t < m.flees && !u.trail && !u.lead && u.sided !== undefined) hd = u.h + (Math.PI / 2) * Math.round(wrap(hd - u.h) / (Math.PI / 2));
           const dh = wrap(hd - m.h);
           m.h += Math.sign(dh) * Math.min(Math.abs(dh) * 0.12, ((pace.turn * Math.PI) / 180) * dt);
         }),
@@ -817,18 +870,12 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     // Room for each.
     up.sort((p, q) => p.x - q.x || p.id - q.id);
     const widest = Math.max(L, ...[...units.values()].map((u) => u.L));
-    for (let round = 0; round < 3; round++)
+    // Two squares cannot touch past the sum of their half diagonals.
+    const reach = 1.5 * widest;
+    if (!free) roomInCircles(up, widest, L);
+    else for (let round = 0; round < 8; round++)
       for (let i = 0; i < up.length; i++)
-        for (let j = i + 1; j < up.length && up[j]!.x - up[i]!.x < 1.1 * widest; j++) {
-          const [p, q] = [up[i]!, up[j]!];
-          const [dx, dy] = [q.x - p.x, q.y - p.y];
-          const r = Math.hypot(dx, dy);
-          const want = (1.04 * (p.u.L + q.u.L)) / 2;
-          // Horse of one unit ride closer beside each other than they are long.
-          if (r >= (p.u === q.u ? Math.min(want, 0.95 * Math.min(p.u.gap[0], p.u.gap[1])) : want)) continue;
-          const by = ((want - r) * 0.22) / (r + 0.2 * L);
-          (p.x -= dx * by), (p.y -= dy * by), (q.x += dx * by), (q.y += dy * by);
-        }
+        for (let j = i + 1; j < up.length && up[j]!.x - up[i]!.x < reach; j++) if (Math.abs(up[j]!.y - up[i]!.y) < reach) part(up[i]!, up[j]!);
     // Blows: whoever has a foe before him strikes, each at his own slow beat; the one struck is shaken.
     for (const m of up) {
       if (t < m.next || t >= m.flees) continue;
@@ -846,9 +893,10 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     for (const m of men) {
       const a = t - m.hit;
       const { out, back } = tempo.strike;
+      m.front += ((m.u.files[m.file]?.[0] === m && t < m.flees ? 1 : 0) - m.front) * (k ? 0.06 : 1);
       const lunge = a < 0 ? 0 : a < out ? Math.sin((a / out) * (Math.PI / 2)) ** 2 : a < out + back ? Math.cos(((a - out) / back) * (Math.PI / 2)) ** 2 : 0;
       const gone = Math.min(1, Math.max(0, (t - m.flees - tempo.gone.after) / tempo.gone.seconds));
-      x.set([m.x, m.y, m.h, m.walked, lunge, Math.min(1, (t - m.born) / 0.5) * (1 - gone), Math.min(1, Math.max(0, (t - m.died) / tempoOf(m.u).fall.seconds)), Math.hypot(m.vx, m.vy) / L], m.id * N);
+      x.set([m.x, m.y, m.h, m.walked, lunge, Math.min(1, (t - m.born) / 0.5) * (1 - gone), Math.min(1, Math.max(0, (t - m.died) / tempoOf(m.u).fall.seconds)), Math.hypot(m.vx, m.vy) / L, m.front], m.id * N);
     }
     frames.push(x);
   }
@@ -897,6 +945,7 @@ export interface Fighter {
   speed: number;
   /** Seconds since it stepped ashore; endless for one that was there from the start. */
   since: number;
+  front: number;
 }
 export function fighters(s: Scene, t: number): Fighter[] {
   const out: Fighter[] = [];
@@ -909,7 +958,7 @@ export function fighters(s: Scene, t: number): Fighter[] {
       if (m.id * N >= p.length) continue;
       const g = (j: number) => p[m.id * N + j]! + (q[m.id * N + j]! - p[m.id * N + j]!) * u;
       if (g(5) < 0.02) continue;
-      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born });
+      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born, front: g(8) });
     }
   });
   const b = s.file.battles;
@@ -939,7 +988,7 @@ export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
     // It falls: tips away from the blow, faster and faster, and lies flat and dark where it fell.
     const down = q.fallen * q.fallen;
     const size = K * q.shown * (1 + 0.12 * down);
-    const tall = p.block[2]! * (q.unit.piece === "block.gauls" ? 0.85 + 0.4 * H(q.id, 21) : 1) * K * q.shown * (1 - 0.8 * down);
+    const tall = p.block[2]! * (q.unit.piece === "block.gauls" ? gaulish(q.id) : 1) * K * q.shown * (1 - 0.8 * down);
     const { up, foot: deep } = level(on, x, y, L);
     const foot = deep * (1 - down);
     return {
@@ -950,7 +999,7 @@ export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
       ...(horse && q.fallen > 0 ? { roll: (H(q.id, 7) < 0.5 ? -0.8 : 0.8) * Math.sin(Math.PI * Math.min(1, down * 1.05)) } : {}),
       up,
       L: p.block[0]! * size, W: p.block[1]! * size, H: tall + foot,
-      side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down,
+      side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down, ...(p.loose ? {} : { front: q.front }),
     };
   });
 }

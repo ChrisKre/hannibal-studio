@@ -26,6 +26,10 @@ The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a
 
 **The mark** ([27 December](../../decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](../scenes/formats.md#battles-block-by-block)); a fallen block lies flat and dark.
 
+**Tidy blocks** ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)). A block has one dark edge of its own, smoothed and equally wide everywhere (`blocks.edge` in `data/block-style.json`); the ink leaves blocks alone. The campaign map keeps its light rims, so that a green army shows on green land. In a battle with a `version`, blocks make room as the squares they are, corners and all; two of a unit change places instead of passing each other; a front bends in long curves. Units keep straight rows until their line is broken.
+
+**Which blocks carry the sign is not decided yet:** every block, or the front row only, which also shows where a unit looks. The button "Zeichen" in the editor switches its picture between the two; stills and the film follow `blocks.signs` in `data/block-style.json`, today `every`, the decision of 27 December. A page also takes `signs=front` in its address. Loose units have no rows and keep the sign on every block.
+
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
 **Camps, fire, smoke and everything else that happens over the ground:** [effects](../effects/README.md).

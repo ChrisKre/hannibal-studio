@@ -150,7 +150,8 @@ const COLOURS: Record<string, { top: string; side: string; mark: string }> = { .
 const SIDES = Object.keys(COLOURS);
 export const sideColour = (side: string) => COLOURS[side]!.side;
 
-export function markSheet(): T.CanvasTexture {
+/** `rimmed`: with a light rim round every top, for the campaign map, where a small green block has to show on green land. */
+export function markSheet(rimmed: boolean): T.CanvasTexture {
   const S = 256;
   const c = document.createElement("canvas");
   [c.width, c.height] = [S * MARKS.length, S * SIDES.length];
@@ -189,9 +190,11 @@ export function markSheet(): T.CanvasTexture {
       if (mk === "pack") { x.moveTo(270, 60); x.lineTo(270, 740); x.moveTo(530, 60); x.lineTo(530, 740); }
       x.stroke();
       if (mk === "stone") { x.beginPath(); dot(400, 400, 170); x.fill(); }
-      const rim = mk.endsWith("small") ? 14 : 34;
-      x.lineWidth = rim;
-      x.strokeRect(rim / 2, rim / 2, 800 - rim, 800 - rim);
+      if (rimmed) {
+        const rim = mk.endsWith("small") ? 14 : 34;
+        x.lineWidth = rim;
+        x.strokeRect(rim / 2, rim / 2, 800 - rim, 800 - rim);
+      }
       x.restore();
     }),
   );
@@ -201,6 +204,8 @@ export function markSheet(): T.CanvasTexture {
   t.flipY = false;
   return t;
 }
+/** The empty top on that picture: its column and the number of columns. */
+export const PLAIN = [MARKS.indexOf("none"), MARKS.length] as const;
 /** Where a block's part of its mark lies on that picture: left, top, width, height. */
 export const markAt = (side: string, mark: MarkSign, [u, v, su, sv]: readonly number[]) => [
   (MARKS.indexOf((su === 1 && SMALL[mark]) || mark) + u!) / MARKS.length, (SIDES.indexOf(side) + v!) / SIDES.length, su! / MARKS.length, sv! / SIDES.length,

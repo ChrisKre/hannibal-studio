@@ -16,7 +16,7 @@ import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.
 import { cityShape } from "./block-cities.ts";
 import type { View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { boatShape, markAt, markSheet, partShape, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
+import { boatShape, markAt, markSheet, partShape, PLAIN, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
@@ -52,12 +52,12 @@ function noiseSheet(): T.DataTexture {
 }
 
 type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
-/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. */
-const two = <M extends T.Material>(m: M, more?: (q: Shader) => void): M => {
+/** Every material writes its colour and its normal in one pass: the ink needs both, and drawing twice costs twice. `inked`: false for what has edges of its own. */
+const two = <M extends T.Material>(m: M, more?: (q: Shader) => void, inked = true): M => {
   m.onBeforeCompile = (q: Shader) => {
     q.fragmentShader = q.fragmentShader
       .replace("#include <common>", "layout(location = 1) out highp vec4 outN;\n#include <common>")
-      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, 1.);`);
+      .replace("#include <opaque_fragment>", `#include <opaque_fragment>\noutN = vec4(${m instanceof T.MeshBasicMaterial ? ".5,.5,1." : "normalize(normal) * .5 + .5"}, ${inked ? "1." : ".5"});`);
     more?.(q);
   };
   return m;
@@ -184,17 +184,23 @@ void main(){vec2 q=gl_FragCoord.xy*2.-.5,f=floor(mod(gl_FragCoord.xy,4.));float 
 for(int k=0;k<4;k++){float R=k==0?R4.x:k==1?R4.y:k==2?R4.z:R4.w,s=0.;for(int i=0;i<4;i++){float an=(float(i)+turn+float(k)*.25)*.7854;vec2 g=vec2(cos(an),sin(an))*R;
 s+=clamp((d-.5*(z(q+g)+z(q-g)))/(R*mpp)*1.5-.07,-.25,1.);}oc+=max(0.,s/4.);}
 gl_FragColor=vec4(clamp(oc*${F(FINISH.hollows.strength)},0.,${F(FINISH.hollows.most)}));}`;
+/** A block's top: its sign as far as it carries one, and one edge that is smoothed and equally wide everywhere (own: sign, gold rim). */
+const TOP_FS = `vec3 mk=vec3(0.);if(top>.5){vec3 plain=texture2D(at,vec2((${F(PLAIN[0])}+cell.x)/${F(PLAIN[1])},tuv.y)).rgb;mk=mix(plain,texture2D(at,tuv).rgb,own.x);
+vec2 one=max(fwidth(cell),vec2(1e-5)),d=min(cell,1.-cell)/one;float e=1.-smoothstep(ew-.8,ew+.8,min(d.x,d.y));e*=ew>0.?smoothstep(4.,9.,min(1./one.x,1./one.y)/ew):0.;
+mk=mix(mk,mix(plain*${F(style.blocks.edge.tone)},rim,own.y),e*.85)*lit;diffuseColor.rgb=mk;}`;
 /** The last pass. The ink reaches whole pixels: depth is not smoothed between pixels, and an uneven reach drew dots on slopes. */
 const POST_FS = `uniform sampler2D C,N,A;uniform float lift;uniform vec2 ss;uniform vec3 tint;${DEPTH}
 ${NOISE}
 vec3 soft(sampler2D S,vec2 q){vec2 i=floor(q-.5),f=q-.5-i;i+=.5;
 return mix(mix(texelFetch(S,at(i),0).xyz,texelFetch(S,at(i+vec2(1.,0.)),0).xyz,f.x),mix(texelFetch(S,at(i+vec2(0.,1.)),0).xyz,texelFetch(S,at(i+1.),0).xyz,f.x),f.y);}
 vec3 nn(vec2 q){return soft(N,q)*2.-1.;}
+float ink(vec2 q){return texelFetch(N,at(q),0).a;}
 float grit(uvec2 p){uint h=p.x*1597334677u^p.y*3812015801u;h=(h^(h>>15u))*2246822519u;h^=h>>13u;return float(h&65535u)/65535.;}
 void main(){vec2 q=gl_FragCoord.xy*ss,v=q/size;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=vec2(w);
 float d=z(q),a=z(q+vec2(e.x,0.)),b=z(q-vec2(e.x,0.)),c=z(q+vec2(0.,e.y)),f=z(q-vec2(0.,e.y));
 float dd=(abs(a+b-2.*d)+abs(c+f-2.*d))/mpp;float E=smoothstep(2.2,6.,dd/w);
 float dn=max(length(nn(q+vec2(e.x,0.))-nn(q-vec2(e.x,0.))),length(nn(q+vec2(0.,e.y))-nn(q-vec2(0.,e.y))));E=max(E,smoothstep(.75,1.15,dn)*.9);
+float own=min(ink(q),min(min(ink(q+vec2(e.x,0.)),ink(q-vec2(e.x,0.))),min(ink(q+vec2(0.,e.y)),ink(q-vec2(0.,e.y)))));if(own>.25&&own<.75)E=0.;
 float oc=0.,ow=1e-4;for(int j=0;j<4;j++)for(int i=0;i<4;i++){vec2 u=q+(vec2(float(i),float(j))-1.5)*2.;float k=1./(1.+max(0.,abs(z(u)-d)/(mpp*lw)-9.));oc+=k*texelFetch(A,at(u)/2,0).r;ow+=k;}
 vec3 o=soft(C,q)*tint*lift*mix(vec3(1.),vec3(${FINISH.hollows.colour.map(F)}),oc/ow);
 o=mix(o,vec3(.016,.012,.022),E*${F(FINISH.ink.strength)});o=pow(clamp(o,0.,1.),vec3(1./2.2));
@@ -239,8 +245,12 @@ export function drawsOnProcessor(gl: WebGL2RenderingContext): boolean {
   return /swiftshader|llvmpipe|software|basic render/i.test(drawerOf(gl));
 }
 
+export type Signs = "every" | "front";
+
 export class BlockRenderer {
   readonly canvas: HTMLCanvasElement;
+  /** Which blocks of a unit with rows carry its sign close up. */
+  signs = style.blocks.signs as Signs;
   readonly on: Footing;
   /** Whether the graphics card draws. */
   readonly card: boolean;
@@ -266,6 +276,10 @@ export class BlockRenderer {
   private readonly marks: T.InstancedBufferAttribute;
   /** How far each block has fallen: its top darkens with its sides. */
   private readonly fallen: T.InstancedBufferAttribute;
+  /** How much of its sign each block carries, and whether its edge is gold. */
+  private readonly own: T.InstancedBufferAttribute;
+  /** How wide a block's edge is, in pixels of the finer picture. */
+  private readonly edge = { value: 1 };
   /** Each main character's two pictures, loaded before the first picture that shows them. */
   private readonly faces = new Map<string, Promise<T.Texture>>();
   private readonly plates = new Map<string, T.Group>();
@@ -391,16 +405,18 @@ export class BlockRenderer {
     cube.setAttribute("rect", this.marks);
     this.fallen = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS), 1);
     cube.setAttribute("low", this.fallen);
+    this.own = new T.InstancedBufferAttribute(new Float32Array(MAX_BLOCKS * 2), 2);
+    cube.setAttribute("carries", this.own);
     const mat = two(new T.MeshToonMaterial({ gradientMap: shade, color: 0xffffff }), (q) => {
-      q.uniforms.at = { value: sheet };
-      q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;attribute float low;varying vec2 tuv;varying float top;varying float lit;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;lit=1.-.68*low;");
+      Object.assign(q.uniforms, { at: { value: sheet }, ew: this.edge, rim: { value: new T.Color(style.pieces["block.commander"].guard_rim) } });
+      q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 rect;attribute float low;attribute vec2 carries;varying vec2 tuv,cell,own;varying float top;varying float lit;").replace("#include <begin_vertex>", "#include <begin_vertex>\ntop=step(0.,uv.x);tuv=rect.xy+uv*rect.zw;lit=1.-.68*low;cell=uv;own=carries;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", "#include <common>\nuniform sampler2D at;varying vec2 tuv;varying float top;varying float lit;")
-        .replace("#include <map_fragment>", "vec3 mk=vec3(0.);if(top>.5){mk=texture2D(at,tuv).rgb*lit;diffuseColor.rgb=mk;}")
+        .replace("#include <common>", "#include <common>\nuniform sampler2D at;uniform float ew;uniform vec3 rim;varying vec2 tuv,cell,own;varying float top;varying float lit;")
+        .replace("#include <map_fragment>", TOP_FS)
         .replace("#include <color_fragment>", "if(top<.5){\n#include <color_fragment>\n}")
         .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=mk*.16;");
-    });
-    const sheet = markSheet();
+    }, !!map);
+    const sheet = markSheet(!!map);
     this.blocks = this.many(cube, mat, MAX_BLOCKS);
     this.blocks.setColorAt(0, new T.Color());
 
@@ -862,6 +878,7 @@ export class BlockRenderer {
     sun.shadow.normalBias = st * 1.5;
     this.R.shadowMap.needsUpdate = true;
 
+    this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * Hh) / 1080;
     this.place(p.blocks, p.props);
     this.camps(p.camps);
     // Smoke has no light of its own: it is as bright as the hour, but stays readable at night.
@@ -947,11 +964,12 @@ export class BlockRenderer {
       this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
       this.fallen.array[i] = q.fallen ?? 0;
+      this.own.array.set([this.signs === "front" ? (q.front ?? 1) : 1, q.guard ? 1 : 0], i * 2);
     }
     this.blocks.count = many;
     this.blocks.instanceMatrix.needsUpdate = true;
     this.blocks.instanceColor!.needsUpdate = true;
-    this.marks.needsUpdate = this.fallen.needsUpdate = true;
+    this.marks.needsUpdate = this.fallen.needsUpdate = this.own.needsUpdate = true;
   }
 }
 

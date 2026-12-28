@@ -190,6 +190,8 @@ export async function main(): Promise<void> {
   const toFilm = el("button", { title: "Zurück zu dem, was der Zuschauer sieht (C)" }, "Zurück zur Filmkamera (C)");
   const notices = el("div", { id: "notices", role: "status" });
   const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
+  // Two ways to show a unit's sign, side by side in his own scenes until the owner has picked (#551).
+  const signs = el("button", { title: "Welche Blöcke das Zeichen ihrer Einheit tragen. Ändert nur diese Ansicht, nicht den Film" });
   const status = el("div", { id: "status" });
   const soundNote = el("span", { style: "margin-left:8px" });
   // Work under way is said beside the sound's buttons; a failure is a notice.
@@ -224,7 +226,7 @@ export async function main(): Promise<void> {
   };
   buildBeats();
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas, el("div", { id: "view" }, pill, toFilm), notices), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), el("div", { id: "soundbar" }, sound.bar, soundNote), timelineHost, status),
+    el("div", { id: "left" }, el("div", { id: "stage" }, canvas, el("div", { id: "view" }, pill, toFilm), notices), el("div", { id: "bar" }, play, slider, time, undo, redo, free, signs, still), el("div", { id: "soundbar" }, sound.bar, soundNote), timelineHost, status),
     el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
   );
 
@@ -805,6 +807,13 @@ export async function main(): Promise<void> {
   slider.addEventListener("input", () => seek(Number(slider.value)));
   free.addEventListener("click", () => setFree(!view));
   toFilm.addEventListener("click", () => setFree(false));
+  const showSigns = () => (signs.textContent = assets.blocks.signs === "front" ? "Zeichen: vordere Reihe" : "Zeichen: jeder Block");
+  showSigns();
+  signs.addEventListener("click", () => {
+    assets.blocks.signs = assets.blocks.signs === "front" ? "every" : "front";
+    showSigns();
+    redraw();
+  });
   let playing = false;
   let last = 0;
   let frame = 0;
