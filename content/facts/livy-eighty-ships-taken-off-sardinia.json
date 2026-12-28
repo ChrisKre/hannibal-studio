@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says about eighty Carthaginian transports were captured off Sardinia, and that his sources disagree about their cargo: Coelius says they carried grain and supplies to Hannibal, Valerius that they were bringing Etruscan loot and prisoners to Carthage",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-28-46",
+      "words": "naves onerariae Poenorum ad octoginta circa Sardiniam"
+    },
+    {
+      "source": "livy-latin-28-46",
+      "words": "eas Coelius frumento misso ad Hannibalem commeatuque onustas, Valerius praedam Etruscam Ligurumque et Montanorum captivos Carthaginem portantes captas tradit"
+    }
+  ],
+  "hook": "Eighty ships are lost. Were they meant for Hannibal?",
+  "status": "compared",
+  "compared": {
+    "hash": "1fefc512a9e6826b4ae0c16fb4542cd63286f19c2121b7b4596ff6cd85fa2aab"
+  }
+}

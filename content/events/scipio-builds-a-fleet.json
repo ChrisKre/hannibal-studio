@@ -1,0 +1,24 @@
+{
+  "title": "Scipio builds a fleet and sails to Sicily with volunteers",
+  "facts": [
+    "livy-etruscan-towns-equip-the-fleet",
+    "livy-fleet-built-in-forty-five-days",
+    "livy-seven-thousand-volunteers"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-and-scipio-argue-over-africa"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

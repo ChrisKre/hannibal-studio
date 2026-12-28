@@ -1,0 +1,27 @@
+{
+  "title": "Scipio prepares his army in Sicily",
+  "facts": [
+    "livy-sicilians-hand-over-their-horses",
+    "livy-scipio-picks-the-men-of-syracuse"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "livy-scipio-picks-the-men-of-syracuse"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-builds-a-fleet"
+  ]
+}

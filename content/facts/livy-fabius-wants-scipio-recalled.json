@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says ten envoys from Locri threw themselves down before the consuls in rags and with olive branches; Fabius wanted Scipio recalled as well as Pleminius brought to Rome in chains, and it was held against Scipio that he walked about the gymnasium in a Greek cloak and sandals",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-16",
+      "words": "decem legati Locrensium, obsiti squalore et sordibus"
+    },
+    {
+      "source": "livy-latin-29-16",
+      "words": "ramos oleae"
+    },
+    {
+      "source": "livy-latin-29-19",
+      "words": "Pleminium legatum vinctum Romam deportari placere"
+    },
+    {
+      "source": "livy-latin-29-19",
+      "words": "quod de provincia decessisset iniussu senatus, revocari"
+    },
+    {
+      "source": "livy-latin-29-19",
+      "words": "cum pallio crepidisque inambulare in gymnasio"
+    }
+  ],
+  "hook": "Fabius wants Scipio called home",
+  "status": "compared",
+  "compared": {
+    "hash": "453025207f4bc906bf765c99fb081f5a27e096712ed2cdb6b51f95e0a39745c1"
+  }
+}

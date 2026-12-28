@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hannibal rode around the walls of Locri with his Numidian horse to look for the best place to attack; when a bolt from an engine hit the man standing next to him, he was alarmed, had the retreat sounded and fortified a camp out of range",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-7",
+      "words": "cum equitibus Numidis circumequitat urbem"
+    },
+    {
+      "source": "livy-latin-29-7",
+      "words": "scorpione icto qui proximus eum forte steterat, territus inde tam periculoso casu receptui canere cum iussisset, castra procul ab ictu teli communit"
+    }
+  ],
+  "hook": "The bolt hits the man beside Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "6b8c2324c726eb8d5ac110247efeb4b3c149bd9d90737bb51c4baea3c3a5770a"
+  }
+}

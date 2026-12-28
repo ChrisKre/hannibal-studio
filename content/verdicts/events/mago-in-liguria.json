@@ -1,8 +1,8 @@
 {
   "event": "mago-in-liguria",
-  "hash": "01cc50fcd7fe35a6ff5535caaef32591420cc0de68b134997967f684119e9ac8",
+  "hash": "0f95bc3b3e6b15f3b2ff1d3fdda13af15357215ced5a4aaae178bebb9d7bdbab",
   "verdict": "supported",
-  "reason": "Livy 28.46.7-8 has Mago bring a force by sea to Italy and take Genoa; the guessed 205 agrees with Hoyos c13.1.",
+  "reason": "28.46.7-8 (Latin and Spillan) has Mago, Hamilcar's son, landing 12,000 foot and about 2,000 horse in Italy; Hoyos c13.1 also dates the taking of Genoa to 205, which fits the guessed date.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

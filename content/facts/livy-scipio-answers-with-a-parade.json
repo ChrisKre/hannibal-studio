@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio cleared himself before the Senate's commission with deeds and not words: he showed it his army manoeuvring, a mock sea battle in the harbour of Syracuse, and the arsenals and granaries; the envoys told him to cross as soon as he could",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-22",
+      "words": "venientibus iis Syracusas Scipio res, non verba ad purgandum sese paravit"
+    },
+    {
+      "source": "livy-latin-29-22",
+      "words": "classem in portu simulacrum et ipsam edentem navalis pugnae ostendit"
+    },
+    {
+      "source": "livy-latin-29-22",
+      "words": "armamentaria et horrea"
+    },
+    {
+      "source": "livy-latin-29-22",
+      "words": "iuberentque, quod di bene verterent, traicere"
+    }
+  ],
+  "hook": "They come to judge Scipio. He shows them a fleet",
+  "status": "compared",
+  "compared": {
+    "hash": "1cacef1a7ed7d43948abb6a28c32416eeabf9bf5417125fc86e25a383eaf448f"
+  }
+}

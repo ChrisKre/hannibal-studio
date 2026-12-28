@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fleet-built-in-forty-five-days",
+  "hash": "5adca9527380197f86378f5596bf47b55a45a8dca6031430bbcdc3646102d4fc",
+  "verdict": "supported",
+  "reason": "28.45.21 gives thirty ships, twenty quinqueremes and ten quadriremes, launched equipped and armed on the forty-fifth day after the timber left the forests.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

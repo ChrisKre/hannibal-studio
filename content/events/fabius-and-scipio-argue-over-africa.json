@@ -1,0 +1,28 @@
+{
+  "title": "Fabius and Scipio argue in the Senate over Africa",
+  "facts": [
+    "livy-fabius-against-the-africa-plan",
+    "livy-fabius-kept-hannibal-from-winning",
+    "livy-fabius-warns-of-the-numidian-kings",
+    "livy-scipio-will-drag-hannibal-to-africa",
+    "livy-let-africa-burn-in-turn",
+    "livy-scipio-gets-sicily-with-leave-to-cross"
+  ],
+  "who": [
+    "scipio-africanus",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-thanks-rome"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

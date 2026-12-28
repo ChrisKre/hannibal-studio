@@ -1,8 +1,8 @@
 {
   "event": "scipio-retakes-locri",
-  "hash": "7b3a07dde601f8ebe31839eaa2daf1d00d53d68add9314cb622598d24a2b16c6",
+  "hash": "b6280f4dbbbfd09b39a74156b355407650d0f3b8450574e21faf2cf878213db7",
   "verdict": "supported",
-  "reason": "29.6 [9]-[17] and 29.7 [7]-[10] give Scipio, Hannibal and Locri; the date is marked guessed and nothing contradicts it.",
+  "reason": "29.6.9-14 and 29.7.7-10 give the capture at Locri and Hannibal's withdrawal; nothing in the passages contradicts the guessed 205.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

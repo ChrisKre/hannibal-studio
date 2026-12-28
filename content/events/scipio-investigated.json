@@ -1,0 +1,24 @@
+{
+  "title": "The Senate has Scipio investigated",
+  "facts": [
+    "livy-fabius-wants-scipio-recalled",
+    "livy-scipio-answers-with-a-parade"
+  ],
+  "who": [
+    "scipio-africanus",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "pleminius-at-locri"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ]
+}

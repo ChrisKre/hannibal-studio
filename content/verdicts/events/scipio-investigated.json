@@ -1,0 +1,8 @@
+{
+  "event": "scipio-investigated",
+  "hash": "d2bf1b2db2ec8a46b856fc6cf07933f888a0d7ab49348649a39722cb6fccb811",
+  "verdict": "supported",
+  "reason": "29.19.3-6 has Fabius attacking Scipio in the Senate, 29.22.1-5 the praetor and envoys before whom he clears himself, 29.22.11 the matter settled in the Senate; the decree sending them is not in the packet but nothing conflicts, and 204 BC is marked guessed and uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

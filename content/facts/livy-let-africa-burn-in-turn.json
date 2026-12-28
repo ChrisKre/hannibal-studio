@@ -1,0 +1,15 @@
+{
+  "claim": "Livy has Scipio tell the Senate that Italy, tormented for so long, should have some rest, and that Africa should burn and be laid waste in its turn",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-44",
+      "words": "requiescat aliquando vexata tam diu Italia; uratur evasteturque in vicem Africa"
+    }
+  ],
+  "hook": "Now let Africa burn, says Scipio",
+  "status": "compared",
+  "compared": {
+    "hash": "744fda9972172411e40ce3c2ccff3c9a791d2f17550da210804f12a2d92ba9bf"
+  }
+}

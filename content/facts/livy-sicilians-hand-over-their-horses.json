@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio ordered three hundred well-born Sicilians to appear with horses and weapons; when one dared to say he would rather not serve, Scipio let him go if he gave his gear to a Roman and trained him, all the others did the same, and Scipio had three hundred horsemen at no cost to the state",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-1",
+      "words": "trecentos equites qui secure in Africam traicerent legit"
+    },
+    {
+      "source": "livy-latin-29-1",
+      "words": "unus ausus est dicere se prorsus, si sibi utrum vellet liberum esset, nolle militare"
+    },
+    {
+      "source": "livy-latin-29-1",
+      "words": "ita trecentis Siculis Romani equites substituti sine publica inpensa"
+    }
+  ],
+  "hook": "How Scipio gets three hundred horsemen for nothing",
+  "status": "compared",
+  "compared": {
+    "hash": "0339a5d5b3ed4f01b386efd1c3531258c5813897a26a802c74a019cf3bb80a9a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Masinissa, driven from his kingdom, came to Laelius with a few horsemen and complained that Scipio was acting too slowly: he should cross while Carthage was shaken and Syphax was busy with wars against his neighbours",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-4",
+      "words": "Masinissa, fama Romanae classis excitus, cum equitibus paucis venit"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "is segniter rem agi ab Scipione questus"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "Syphace impedito finitumis bellis"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "quamquam regno pulsus esset"
+    }
+  ],
+  "hook": "What is Scipio waiting for? asks an exiled prince",
+  "status": "compared",
+  "compared": {
+    "hash": "f843110cd77bd0ba0597cc428604c5c20cdf7b2bdb4cbbbeb5874cba43f53471"
+  }
+}
