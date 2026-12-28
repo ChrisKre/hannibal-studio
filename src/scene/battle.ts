@@ -258,7 +258,7 @@ export interface Film {
   frames: Float32Array[];
   /** From when to when lines are at each other; null if none ever met. */
   clash: Pair | null;
-  /** Which unit touched which foe, and when, in a battle with a version. */
+  /** Which unit touched which foe, and when. */
   touched: { unit: string; foe: string; t: number }[];
   /** The steps it was worked out from: the written ones, and those that follow from who meets whom. */
   steps: readonly BattleStep[];
@@ -798,7 +798,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
         if (free && foe.lead && !foe.on) continue;
         // From far off it looks where it goes; near its foe it squares up to him.
         turn(d > 7 * L ? headingTo(to[0] - u.x, to[1] - u.y) : fh + Math.PI);
-        if (go(to, u.met < Infinity ? tempoOf(u).walk : u.pace) < 0.1 * L && u.met === Infinity) (u.met = t), reached.add(u.id);
+        if (go(to, u.met < Infinity ? tempoOf(u).walk : u.pace) < 0.1 * L && u.met === Infinity) (u.met = t), reached.add(u.id), touched.push({ unit: u.id, foe: foe.id, t });
         if (foe.broke < Infinity) u.on = null;
       } else if (u.trail) {
         // The front goes from place to place without a halt; whoever is behind treads where it trod.
@@ -948,6 +948,22 @@ export interface Fighter {
   /** Seconds since it stepped ashore; endless for one that was there from the start. */
   since: number;
   front: number;
+  /** Seconds since it fell and since it ran; below 0 before. */
+  dead: number;
+  fled: number;
+  /** How much its unit is in the fight, 0 to 1. */
+  war: number;
+}
+/** How near a foe must be to be fought: in full up to the first, not at all from the second, in block lengths. */
+const NEAR = [3, 6] as const;
+/** Where a block was at a second; before its time, where it came in. */
+function placeAt(film: Film, id: number, t: number): { x: number; y: number; h: number } {
+  const e = Math.min(film.frames.length - 1, Math.max(0, (t - film.from) * FPS, Math.ceil((film.men[id]!.born - film.from) * FPS)));
+  const j = Math.min(film.frames.length - 2, Math.floor(e));
+  const [c, d] = [film.frames[j]!, film.frames[j + 1]!];
+  const k = id * N < c.length ? c : d;
+  const at = (n: number) => k[id * N + n]! + (d[id * N + n]! - k[id * N + n]!) * (e - j);
+  return { x: at(0), y: at(1), h: at(2) };
 }
 export function fighters(s: Scene, t: number): Fighter[] {
   const out: Fighter[] = [];
@@ -956,11 +972,30 @@ export function fighters(s: Scene, t: number): Fighter[] {
     if (f < 0 || f > film.frames.length - 1) return;
     const i = Math.min(film.frames.length - 2, Math.floor(f));
     const [p, q, u] = [film.frames[i]!, film.frames[i + 1]!, f - i];
+    const at = (m: Man, j: number) => p[m.id * N + j]! + (q[m.id * N + j]! - p[m.id * N + j]!) * u;
+    const there = film.men.filter((m) => m.id * N < p.length && at(m, 5) >= 0.02).map((m) => ({ m, x: at(m, 0), y: at(m, 1), stands: 1 - at(m, 6) }));
+    const part = (v: number) => Math.min(1, Math.max(0, v));
+    /** 1 while a unit holds, 0 soon after it breaks. */
+    const holds = (unit: Man["u"]) => 1 - part((t - unit.broke) / 0.8);
+    const wars = new Map<Man["u"], number>();
+    for (const unit of new Set(there.map((a) => a.m.u))) {
+      // It gets ready a moment before the first touch, whoever came at whom, and stops when it breaks or no standing foe is near.
+      const met = Math.min(unit.met, ...film.touched.filter((x) => x.foe === unit.id || x.unit === unit.id).map((x) => x.t));
+      const ready = part((t - met + 2.5) / 1.6) * holds(unit);
+      let near = 0;
+      if (ready > 0)
+        for (const b of there) {
+          const most = b.m.u.side === unit.side ? 0 : b.stands * holds(b.m.u);
+          if (most <= near) continue;
+          for (const a of there) if (a.m.u === unit && a.stands > 0.5) near = Math.max(near, most * part((NEAR[1] - Math.hypot(a.x - b.x, a.y - b.y) / LENGTH) / (NEAR[1] - NEAR[0])));
+        }
+      wars.set(unit, ready * near);
+    }
     for (const m of film.men) {
       if (m.id * N >= p.length) continue;
-      const g = (j: number) => p[m.id * N + j]! + (q[m.id * N + j]! - p[m.id * N + j]!) * u;
+      const g = (j: number) => at(m, j);
       if (g(5) < 0.02) continue;
-      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born, front: g(8) });
+      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born, front: g(8), dead: t - m.died, fled: t - m.flees, war: wars.get(m.u)! });
     }
   });
   const b = s.file.battles;
@@ -983,10 +1018,15 @@ export function middles(s: Scene, battle: number, t: number): Pair[] {
 
 /** How much later than its block the last piece of a living mass goes its way, in seconds. */
 const TRAIL = [0.18, 0.36, 0.54];
-/** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago. */
+/** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago, for single men it can be asked. */
 export function battleBlocks(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): Block[] {
   const now = blocksAt(s, on, t);
-  if (troops !== "mass" || !now.length) return now;
+  if (!now.length) return now;
+  if (troops === "men") {
+    const films = battleFilms(s);
+    return fighters(s, t).map((q, i) => ({ ...now[i]!, act: { ...now[i]!.act!, then: (ago: number) => placeAt(films[q.battle]!, q.id, t - ago) } }));
+  }
+  if (troops !== "mass") return now;
   const key = (b: Block) => `${b.of}/${b.act!.id}`;
   const then = TRAIL.map((d) => new Map(blocksAt(s, on, t - d).map((b) => [key(b), b])));
   return now.map((b) => ({ ...b, trail: [b, ...then.map((m) => m.get(key(b)) ?? b)] }));
@@ -1022,9 +1062,8 @@ function blocksAt(s: Scene, on: Footing, t: number): Block[] {
       side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down,
       act: {
         kind: horse ? "rider" : "man", id: q.id, rank: Math.floor(q.id / 5) % 5, unit: numberOf(q.unit.id), shown: q.shown, walked: q.walked, go,
-        // It gets ready a moment before it meets its foe, and stops when its unit breaks.
-        war: Math.min(1, Math.max(0, (t - q.unit.met + 2.5) / 1.6)) * (1 - Math.min(1, Math.max(0, (t - q.unit.broke) / 0.8))),
-        flee: t >= q.unit.broke ? 1 : 0, lunge: q.lunge * (1 - q.fallen),
+        war: q.war, flee: t >= q.unit.broke ? 1 : 0,
+        lunge: q.lunge * (1 - q.fallen), pace: q.speed, dead: q.dead, fled: q.fled,
       },
       ...(p.loose ? {} : { front: q.front }),
     };

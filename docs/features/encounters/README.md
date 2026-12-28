@@ -36,6 +36,8 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 **Units go together.** Side by side they turn as one line, or go one behind the other, keep their front, or each for itself. From the march they go into the fight without a halt ([how](formats.md#going-together)).
 
+**Drawn as real men,** each one goes his own way within the fight: he steps back facing the foe, falls after his neighbour, and runs when he sees the others run ([how](formats.md#single-men)).
+
 ## Rules
 
 - **Who wins, who flees and who falls on whom is a claim.** It names a fact or says `assume`. So does a shape that claims something: a wedge, a ring, a crescent.
@@ -66,6 +68,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 |---|---|---|
 | Every block's way in a fight | `src/scene/battle.ts` | [Battles in a scene file](../scenes/formats.md#battles-block-by-block) |
 | How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
+| How the men of a block move one by one | `src/scene/men.ts` | [Single men](formats.md#single-men) |
 | From a short order to the steps | `src/scene/encounter.ts` | [Who meets whom](formats.md#who-meets-whom) |
 | Every speed, horse with its own | `data/battle-tempo.json` | [Tempo](formats.md#tempo) |
 | An army counted on the campaign map | `src/scene/counts.ts` | [How many blocks](formats.md#how-many-blocks) |

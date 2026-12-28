@@ -240,8 +240,57 @@
       "width_km": 4
     },
     {
-      "at": "von-hinten +67",
+      "at": "von-hinten +36",
+      "seconds": 0,
+      "look": [
+        -5870,
+        -13290
+      ],
+      "width_km": 2.2,
+      "nearer": "The owner's yes to this moment in real men, 28 Dec 2026, 22:05 (docs/decisions/2026-12.md)"
+    },
+    {
+      "at": "von-hinten +36.01",
+      "seconds": 12,
+      "look": [
+        -5930,
+        -13330
+      ],
+      "width_km": 1.9,
+      "nearer": "The owner's yes to this moment in real men, 28 Dec 2026, 22:05 (docs/decisions/2026-12.md)"
+    },
+    {
+      "at": "von-hinten +49",
+      "seconds": 0,
+      "look": [
+        -5984,
+        -13282
+      ],
+      "width_km": 4
+    },
+    {
+      "at": "von-hinten +68",
+      "seconds": 0,
+      "look": [
+        -6200,
+        -13480
+      ],
+      "width_km": 2.4,
+      "nearer": "The owner's yes to this moment in real men, 28 Dec 2026, 22:05 (docs/decisions/2026-12.md)"
+    },
+    {
+      "at": "von-hinten +68.01",
       "seconds": 9,
+      "look": [
+        -6250,
+        -13530
+      ],
+      "width_km": 2.7,
+      "nearer": "The owner's yes to this moment in real men, 28 Dec 2026, 22:05 (docs/decisions/2026-12.md)"
+    },
+    {
+      "at": "von-hinten +78",
+      "seconds": 0,
       "look": [
         -5880,
         -13330
@@ -3312,6 +3361,28 @@
         "num": 4,
         "rom": 3
       }
+    }
+  ],
+  "troops": [
+    {
+      "at": "von-hinten",
+      "look": "mass"
+    },
+    {
+      "at": "von-hinten +36",
+      "look": "men"
+    },
+    {
+      "at": "von-hinten +49",
+      "look": "mass"
+    },
+    {
+      "at": "von-hinten +68",
+      "look": "men"
+    },
+    {
+      "at": "von-hinten +78",
+      "look": "mass"
     }
   ]
 }

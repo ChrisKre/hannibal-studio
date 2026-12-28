@@ -18,6 +18,7 @@ Tests run on 28 December 2026 with commit `4c455d4`, in the cloud container.
 | Another version bends the line elsewhere; who wins and how many fall stay | The same tests | ✔ |
 | Horse comes round to flank and rear, rides off and strikes again | The same tests | ✔ |
 | Without a version a battle stays block for block as it was | The same tests, against the code before versions | ✔ |
+| Single men step back facing the foe, turn to the side, fall one by one, spread in flight and never jump; both sides fight | `tests/men.test.ts` | ✔ |
 | A fight seen from nearer than 4 km is named | `tests/pace.test.ts` | ✔ |
 | One block is 1,000 men on the campaign map; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Rows stay straight on uneven ground | `tests/rows.test.ts` | ✔ |
@@ -66,10 +67,10 @@ Code: [`scratch/drills/`](../../../../scratch/drills/README.md) and [`scratch/te
 **To make it again:**
 
 ```
-node --test tests/battle.test.ts tests/encounter.test.ts tests/pace.test.ts tests/counts.test.ts tests/rows.test.ts
+node --test tests/battle.test.ts tests/encounter.test.ts tests/men.test.ts tests/pace.test.ts tests/counts.test.ts tests/rows.test.ts
 ```
 
-Make it again when `src/scene/battle.ts`, `counts.ts`, `block-rows.ts` or `data/battle-tempo.json` changes.
+Make it again when `src/scene/battle.ts`, `men.ts`, `counts.ts`, `block-rows.ts` or `data/battle-tempo.json` changes.
 
 ## The trial: one order for an encounter
 
