@@ -30,13 +30,14 @@ Be strict on numbers, days, order of events, who did what, and weather. Be stric
 
 ## Judge each event's place and time
 
-The packet may also hold `events`: something that happened, with `title`, `who`, `where` (the place's `name`, what each writer `called` it, how `sure`, and `from_passages`), `when` (`clock`: a day of a campaign; `date`: years **before Christ**; `part` of the day; each with `sure`; and `from_passages`), `told_by_passages` and all its `passages`. You judge only what the event adds to its facts: that it happened to these people, at this place, at this time.
+The packet may also hold `events`: something that happened, with `title`, `who`, `where` (the place's `name`, what each writer `called` it, how `sure`, and `from_passages`), `when` (`clock`: a day of a campaign; `date`: years **before Christ**; `part` of the day; each with `sure`; and `from_passages`), `there` (who stood at the place, with `from_passages`; often missing), `told_by_passages` and all its `passages`. You judge only what the event adds to its facts: that it happened to these people, at this place, at this time.
 
 - `stated`: the passages in `from_passages` must say it, as for a claim.
 - `reckoned`: check the arithmetic. Count the days or work out the date from what `from_passages` say, step by step; the result must fall inside the event's day or date span.
 - `guessed`: supported if the event marks it `guessed` and nothing in the passages contradicts it. A guess the passages contradict is `unsupported`.
 - `part` (time of day) must be said by a passage. A place a writer only describes (no name) is supported when the passages describe it so; what the studio calls it is a label, not a claim.
-- `supported`: every part holds. `partly`: what happened holds, but a day, date, time of day or place goes further than the passages, or is marked surer than it is. `unsupported`: the passages put it elsewhere or at another time.
+- `there`, if the event has it: the people the event says stood at its place at that time. For each, the passages in their `from_passages` must put **that person themselves** there then. An order, a letter, an envoy or their troops alone do not. An empty list is supported when no passage puts any of `who` there; if one does, the event is `partly`. Say nothing about `there` when the event does not have it.
+- `supported`: every part holds. `partly`: what happened holds, but a day, date, time of day, place or somebody's presence goes further than the passages, or is marked surer than it is. `unsupported`: the passages put it elsewhere or at another time.
 
 ## Output
 
