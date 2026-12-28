@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos calls it odd that Mago landed with 14,000 men in Liguria, some 550 miles from Hannibal: had he tried for Bruttium, even a part of his troops would have helped his brother more",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    }
+  ],
+  "hook": "A brother lands in Italy, 550 miles too far away",
+  "status": "compared",
+  "compared": {
+    "hash": "ca4514a890e9195352ed12ec53c6ab167b6af9c3924df86e3a2b4286bde5d5c2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Indibilis escaped when his revolt was crushed, but was killed when he rebelled once more after Scipio had left Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p285"
+    }
+  ],
+  "hook": "Indibilis rebels once more, and this time he dies",
+  "status": "compared",
+  "compared": {
+    "hash": "2b1bc2f61dac03ec0dabfa32bf5b78c080da30a08a4308d51930d8dd2b0b9308"
+  }
+}

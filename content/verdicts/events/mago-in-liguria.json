@@ -1,8 +1,8 @@
 {
   "event": "mago-in-liguria",
-  "hash": "60a6a2fc2da7f7d349e8c293b39ee39da9e0449ace9306a694a942739f3692d4",
+  "hash": "01cc50fcd7fe35a6ff5535caaef32591420cc0de68b134997967f684119e9ac8",
   "verdict": "supported",
-  "reason": "Livy 28.46 [7]-[11] tells of Mago's crossing. The event gives no place, and the guessed date 205 is not contradicted ([12] has Hasdrubal's destruction two years before).",
+  "reason": "Livy 28.46.7-8 has Mago bring a force by sea to Italy and take Genoa; the guessed 205 agrees with Hoyos c13.1.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

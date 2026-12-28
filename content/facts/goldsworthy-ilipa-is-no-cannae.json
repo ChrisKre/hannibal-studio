@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy calls it a mistake to measure Scipio at Ilipa against Hannibal at Cannae, because the battles were very different; but he says Scipio showed over Hasdrubal the same kind of superiority as Hannibal had over the Roman commanders of 218 to 216",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p283"
+    }
+  ],
+  "hook": "Is Ilipa Scipio's Cannae? One historian says no",
+  "status": "compared",
+  "compared": {
+    "hash": "35e17a2dfd30b7a8e3606ccdff55fca2fa31ac506df6a14d3bcc2f7f68c397bb"
+  }
+}

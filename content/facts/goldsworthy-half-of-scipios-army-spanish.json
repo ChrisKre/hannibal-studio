@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says only just over half of Scipio's army of about 45,000 foot and 3,000 horse at Ilipa were Romans or Italians; the rest were allies, many newly raised from the Spanish tribes",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p279"
+    }
+  ],
+  "hook": "Nearly half of Scipio's army is not Roman or Italian",
+  "status": "compared",
+  "compared": {
+    "hash": "793143352b684f8908f7c2f0286cf5a376b8e5dd92135464362c19deddb73add"
+  }
+}

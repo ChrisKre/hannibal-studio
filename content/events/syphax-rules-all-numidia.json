@@ -1,0 +1,26 @@
+{
+  "title": "Syphax drives out Masinissa and unites Numidia",
+  "facts": [
+    "hoyos-syphax-takes-all-numidia"
+  ],
+  "who": [
+    "syphax",
+    "masinissa"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-meets-scipio"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "event": "carthage-leaves-spain",
-  "hash": "d7e6b65618e5aff18089ef5a269c65ca08141286bbb82f7590359fcb92f9ad6c",
+  "hash": "a14152b3e92c3bb6c159b7e8cdf5586dcda651d452b1f86be724d843b1c6b1ea",
   "verdict": "supported",
-  "reason": "28.16 [14] and 28.37 [10] give the expulsion from Spain and the surrender of Gades; the date is marked guessed and not contradicted.",
+  "reason": "Livy 28.16.14 says the Carthaginians were driven from Spain under Scipio, and 28.37.10 has Gades surrender after Mago left; 206 is marked guessed and nothing listed contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

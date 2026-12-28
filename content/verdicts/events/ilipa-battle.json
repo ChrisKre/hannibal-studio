@@ -1,8 +1,8 @@
 {
   "event": "ilipa-battle",
-  "hash": "40a00177584f036caa8c93c80da90648fc408a0d0c8a716ee9f048e6789f657d",
+  "hash": "c16b50c874e82148a5752623922e17faf5afeefc3c5325b8354e7a8edbafb62d",
   "verdict": "supported",
-  "reason": "Polybius 11.20 places the armies a short distance from Ilipa, Livy 28.16.14 backs the title, and the date 206 BC is marked guessed and no passage contradicts it.",
+  "reason": "Polybius 11.20 places the camp near Ilipa and 11.24 describes the rout; the guessed 206 agrees with Goldsworthy p279 and Hoyos c13.1.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
