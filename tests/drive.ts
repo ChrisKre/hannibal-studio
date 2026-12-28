@@ -19,7 +19,8 @@ export async function drive(address: string, after: { made: string[]; servers: {
       // Already gone.
     }
   };
-  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 40): Promise<T> => {
+  // Two minutes: Chrome draws on the processor here, and the slowest CI machines need more than 40 s for one change of the editor's picture.
+  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 120): Promise<T> => {
     for (const end = Date.now() + seconds * 1000; Date.now() < end; await new Promise((ok) => setTimeout(ok, 50))) {
       const v = await f();
       if (v) return v;
