@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks it probably best to reject Livy's embassy to Hannibal during the siege of Saguntum: Livy's order of events is confused here and Polybius does not mention it",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p145"
+    }
+  ],
+  "hook": "Goldsworthy doubts Livy's embassy in the middle of the siege",
+  "status": "compared",
+  "compared": {
+    "hash": "fcefeb49119843bbb953d7e08473cc7ea064c85851923787686f9d1e62dd8061"
+  }
+}

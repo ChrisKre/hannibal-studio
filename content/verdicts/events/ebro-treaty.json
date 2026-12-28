@@ -1,8 +1,8 @@
 {
   "event": "ebro-treaty",
-  "hash": "cd5ab0a3021543e82d7d5929cdcab699511e056a2cbb1d5c3da4233ee7dad58a",
+  "hash": "3a4e880de0fac527c6485518adb9b841f7673b8b8f092f95bbad2bab6a111725",
   "verdict": "supported",
-  "reason": "Shuckburgh 3.27 says the treaty was 'negotiated with Hasdrubal in Iberia', and 2.13 [7] has envoys sent to Hasdrubal, so the guessed place holds. The guessed 229-221 falls within Hasdrubal's command of about eight years (Livy 21.2 [3]), and nothing contradicts it.",
+  "reason": "Polybius 2.13 and 3.27 and Livy 21.2 tell the treaty with Hasdrubal; the guessed place and span fit them, and the modern dates (226 on p143, early 225 in c6.5) fall inside the span.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-28"
 }

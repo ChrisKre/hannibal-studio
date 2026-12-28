@@ -1,8 +1,8 @@
 {
   "event": "oath-at-the-altar-237",
-  "hash": "9fb9ddcb25e1c8e26db7f7510b68d7200d2c674b722b45d160882af8694564cd",
+  "hash": "784633e409788ee5d4482ab57205c5e320bfccd1d420dd7dc9a460627c380515",
   "verdict": "supported",
-  "reason": "Polybius 3.11 and Livy 21.1 [4] tell the oath, which comes before Hamilcar's crossing to Iberia. The event marks the date 238-237 BC as guessed, the passages give no date and nothing contradicts it, and no place is claimed.",
+  "reason": "Polybius 3.11 gives the age of nine and the oath at the altar, and Livy 21.1 [4] says \"about nine\" and places it after the African war, before the crossing to Spain; nothing contradicts the guessed 238-237.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

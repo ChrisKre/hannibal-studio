@@ -5,7 +5,12 @@
     "saguntines-wronged-carthages-subjects",
     "new-carthage-the-capital",
     "polybius-hannibal-spared-saguntum-at-first",
-    "polybius-saguntum-keeps-sending-envoys"
+    "polybius-saguntum-keeps-sending-envoys",
+    "goldsworthy-saguntum-far-south-of-the-ebro",
+    "hoyos-romans-execute-saguntines",
+    "hoyos-two-demands-not-to-provoke",
+    "hoyos-hannibal-hears-a-trap",
+    "hoyos-anger-with-a-purpose"
   ],
   "who": [
     "hannibal",
@@ -19,6 +24,14 @@
       "new-carthage-the-capital"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "new-carthage-the-capital"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "220",

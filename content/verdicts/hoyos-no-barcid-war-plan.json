@@ -1,0 +1,9 @@
+{
+  "fact": "hoyos-no-barcid-war-plan",
+  "hash": "53c8b55842aa43375dca369479671f334fa40eefe1e0cc2dbe754cfe9fe22c22",
+  "verdict": "supported",
+  "reason": "Hoyos c5.4 infers that no Roman war was ever in their plans, notes that neither Hamilcar nor Hasdrubal had such allies and that Hannibal approached the Gauls only just before war, and gives 105 against 220 quinqueremes; slight nuance: he says the first two made no alliances, and \"sought\" follows from his contrast with Hannibal.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

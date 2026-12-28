@@ -10,6 +10,7 @@
   "events": [
     "rome-hears-of-saguntum",
     "war-declared-at-carthage",
+    "hannibal-asks-the-gauls",
     "roman-envoys-in-spain",
     "over-the-ebro",
     "colonies-on-the-po",
@@ -22,7 +23,7 @@
     "rome-does-not-break"
   ],
   "gaps": [
-    "Why Hannibal went by land: nothing in the library says it. On his plan the library has one modern reading so far: Goldsworthy holds that the sources do not support a first plan to wait west of the Pyrenees for a Roman invasion of Spain (goldsworthy-meant-to-go-on)"
+    "Why Hannibal went by land: no ancient writer in the library gives his reasons. Two modern readings: Hoyos's reasons for going to Italy at all (hoyos-why-invade-italy), and Goldsworthy, who holds that the sources do not support a first plan to wait west of the Pyrenees for a Roman invasion of Spain (goldsworthy-meant-to-go-on)"
   ],
   "seen": {
     "outline": [
@@ -36,9 +37,14 @@
       "goldsworthy-living-off-the-harvest",
       "goldsworthy-meant-to-go-on",
       "goldsworthy-month-beyond-the-ebro",
+      "goldsworthy-rome-never-an-equal",
       "goldsworthy-twenty-thousand-lost",
+      "goldsworthy-war-perhaps-voted-before",
+      "goldsworthy-who-led-the-last-embassy",
       "hanno-rules-north-of-the-ebro",
       "hiero-pledges-help-218",
+      "hoyos-agents-to-the-gauls",
+      "hoyos-why-invade-italy",
       "livy-bargusii-tired-of-punic-rule",
       "livy-boii-revolt-over-colonies",
       "livy-five-old-envoys",
@@ -46,8 +52,10 @@
       "livy-three-columns",
       "livy-tribes-beyond-the-ebro",
       "melita-handed-over",
+      "polybius-against-fabius-on-hannibals-war",
       "polybius-carthage-pleads-the-treaty",
       "polybius-four-tribes",
+      "polybius-three-causes",
       "polybius-who-is-to-blame",
       "senate-debate-after-saguntum-disputed",
       "sicily-a-praetors-province",

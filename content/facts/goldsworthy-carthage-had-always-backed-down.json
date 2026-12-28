@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that until 219 the Carthaginians had always backed down before Roman demands, and thinks it highly probable that the Senate expected the same from Hannibal over Saguntum; its surprise partly explains why no help was sent",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p149"
+    }
+  ],
+  "hook": "Rome expects Carthage to give way once more",
+  "status": "compared",
+  "compared": {
+    "hash": "021b5cb690a5b5d111bac286d50dcb25f738b2d94bba8c129953f6d4f982addb"
+  }
+}

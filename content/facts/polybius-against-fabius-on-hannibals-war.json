@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius reports that the Roman writer Fabius blamed Hasdrubal's ambition for the war and said that none of the notable men in Carthage approved of the attack on Saguntum; Polybius objects that they could have handed Hannibal over, and instead kept up his war for seventeen years",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-8",
+      "words": "the encroaching and ambitious spirit of Hasdrubal"
+    },
+    {
+      "source": "polybius-shuckburgh-3-8",
+      "words": "none of the men of note in Carthage approved of his attack upon Saguntum"
+    },
+    {
+      "source": "polybius-shuckburgh-3-8",
+      "words": "surrendering the author of the injury"
+    },
+    {
+      "source": "polybius-shuckburgh-3-8",
+      "words": "they maintained the war in accordance with Hannibal’s policy for seventeen years"
+    }
+  ],
+  "hook": "Was it Hannibal's war alone? Polybius has a question for Fabius",
+  "status": "compared",
+  "compared": {
+    "hash": "c914a2fb59115a0935a6d8b5099b938b2c2e13a87f67901a341183c02a1b8954"
+  }
+}
