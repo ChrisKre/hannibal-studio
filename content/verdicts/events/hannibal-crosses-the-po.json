@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-crosses-the-po",
+  "hash": "3d970c1da79375857dd5bb8c39ef7e03ccabda4ee4d05decf62fe3085ea1915d",
+  "verdict": "supported",
+  "reason": "Polybius 3.66.5-6 and Livy 21.47.4-7 name the Padus as the river Hannibal crossed, and Livy has Mago cross with the cavalry. The date is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

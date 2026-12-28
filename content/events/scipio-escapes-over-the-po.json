@@ -1,0 +1,31 @@
+{
+  "title": "Scipio retreats over the Po to Placentia",
+  "facts": [
+    "polybius-six-hundred-at-the-first-river",
+    "livy-six-hundred-at-the-po",
+    "scipio-at-placentia-refuses-battle"
+  ],
+  "who": [
+    "publius-scipio",
+    "hannibal",
+    "romans"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "scipio-at-placentia-refuses-battle",
+      "livy-six-hundred-at-the-po"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ticinus-cavalry-fight"
+  ]
+}

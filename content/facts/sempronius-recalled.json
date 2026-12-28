@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that when the news came that Hannibal was in Italy with an army and besieging towns, Rome was alarmed and sent at once to Tiberius Sempronius at Lilybaeum to drop his plans and come to the help of his own country with all speed; Livy says a letter from the senate was handed to him on his way back to Sicily from the islands of Vulcan, telling him of Hannibal's passage into Italy and to bring help to his colleague as soon as he could",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "the Roman government sent at once to Tiberius at Lilybaeum, telling him of the presence of the enemy in Italy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-61",
+      "words": "news came that Hannibal had arrived in Italy with his army, and was already besieging certain towns in it"
+    },
+    {
+      "source": "polybius-greek-3-61",
+      "words": "οἰόμενοι δὲ δεῖν ἀφέμενον τῶν προκειμένων κατὰ σπουδὴν βοηθεῖν τοῖς ἰδίοις πράγμασιν"
+    },
+    {
+      "source": "livy-latin-21-51",
+      "words": "litteraeque ab senatu de transitu in Italiam Hannibalis, et ut primo quoque tempore collegae ferret auxilium, missae traduntur"
+    }
+  ],
+  "hook": "The consul who was meant to attack Carthage is called home to defend Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "1a078cc1e0b386eb1dac39b14fe611ce8d6740a7c4df05597d929a19f4ba6d2e"
+  }
+}

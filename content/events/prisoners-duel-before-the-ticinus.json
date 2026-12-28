@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal lets prisoners fight before his army",
+  "facts": [
+    "prisoners-duel-before-the-army",
+    "hannibal-win-or-die"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-and-scipio-close-in"
+  ],
+  "before": [
+    "ticinus-cavalry-fight"
+  ]
+}

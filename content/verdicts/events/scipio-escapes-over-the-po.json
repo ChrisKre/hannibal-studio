@@ -1,0 +1,8 @@
+{
+  "event": "scipio-escapes-over-the-po",
+  "hash": "72f71b6dde4678b93363cc35b9417d6f5ee13d649a826598b22beca6101a4dd9",
+  "verdict": "supported",
+  "reason": "Polybius 3.66.1 and 3.66.9 and Livy 21.47.2-3 give the retreat over the Padus to Placentia, with Hannibal following. The date is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

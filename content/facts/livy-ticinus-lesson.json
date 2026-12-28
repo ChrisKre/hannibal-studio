@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says this first battle with Hannibal easily showed that the Carthaginian was the better in cavalry, and that open plains like those between the Padus and the Alps were therefore not suited to the Romans for waging war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-47",
+      "words": "quo facile apparuit et equitatu meliorem Poenum esse et ob id campos patentes, quales sunt inter Padum Alpesque, bello gerendo Romanis aptos non esse"
+    },
+    {
+      "source": "livy-spillan-21-47",
+      "words": "This was the first battle with Hannibal"
+    }
+  ],
+  "hook": "Livy draws the lesson of the first fight: keep off the open plain",
+  "status": "compared",
+  "compared": {
+    "hash": "a8086ccdae310387e9f350a361c37d1d5b3cd4b00170b8394803f56fbffd1354"
+  }
+}

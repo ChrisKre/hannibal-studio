@@ -1,0 +1,9 @@
+{
+  "fact": "ticinus-numidians-behind",
+  "hash": "679d1188dcd7d446e975bb3a4a89a2646a0a2c8730bf9f9dcfc647d92518c4fd",
+  "verdict": "supported",
+  "reason": "Polybius 3.65 [7]-[11] and Livy 21.46 [6]-[9] give every step, including the Numidians in the rear before the Roman flight (Livy's \"aliquamdiu anceps\" is a little weaker than Polybius' \"ἐπὶ πολὺν χρόνον\" but can carry a long time), and Livy 21.47 [1] calls it the first battle with Hannibal.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

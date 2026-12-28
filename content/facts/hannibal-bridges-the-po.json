@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says Hannibal halted on the second day of his march along the river, bridged the Padus with river boats, left Hasdrubal to bring the army over and crossed at once himself to receive envoys from the places nearby; Livy also trusts most the authors who say that a place for a bridge of rafts was found only with difficulty within two days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-66",
+      "words": "καταλύσας δὲ δευτεραῖος καὶ γεφυρώσας τοῖς ποταμίοις πλοίοις τὴν διάβασιν Ἀσδρούβᾳ μὲν ἐπέταξεν διακομίζειν τὸ πλῆθος, αὐτὸς δὲ διαβὰς εὐθέως ἐχρημάτιζε τοῖς παραγεγονόσι πρεσβευταῖς ἀπὸ τῶν σύνεγγυς τόπων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-66",
+      "words": "constructed a bridge over the river by means of boats"
+    },
+    {
+      "source": "livy-latin-21-47",
+      "words": "potiores apud me auctores sunt qui biduo vix locum rate iungendo flumini inventum tradunt"
+    }
+  ],
+  "hook": "Two days upstream, a bridge of boats, and envoys already waiting",
+  "status": "compared",
+  "disputed_by": [
+    "livy-coelius-elephants-in-the-po"
+  ],
+  "compared": {
+    "hash": "7d5d347e6adfbe1f27f870e65f51064655d3a55a830a2be923e59dbbbbce4dde"
+  }
+}
