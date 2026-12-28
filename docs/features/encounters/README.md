@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **State** | Marching, columns, fights of foot and horse, falling and fleeing are built and used for the Rhône crossing. Ramparts and walls that troops can stand on are decided, **not built**. Giving one order for a whole encounter is an idea with a trial clip, **not built** |
-| **Still open** | [proposal.md](proposal.md): the result of the workshop of 28 December 2026, waits for the owner. |
+| **State** | Marching, columns, fights of foot and horse, falling and fleeing are built and used for the Rhône crossing. Ramparts and walls that troops can stand on are decided, **not built**. A whole encounter can be given as one short order |
+| **Still open** | [proposal.md](proposal.md): the kinds of encounter that come later |
 | **Decided in** | [decisions](../../decisions.md#battles) |
 
 ## What you see
@@ -30,6 +30,12 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 
 **On uneven ground** the rows stay straight for the eye, and each block stands on the real height. A column follows its valley.
 
+**A fight is ordered in a few lines:** who meets whom, from which side, when they touch, who breaks when. The studio finds the steps, and a version number makes one fight look different from the next ([how](formats.md#who-meets-whom)).
+
+![Attack from the flank, from the rear and from both sides: the trial](evidence/sides.jpg)
+
+**Units go together.** Side by side they turn as one line, or go one behind the other, keep their front, or each for itself. From the march they go into the fight without a halt ([how](formats.md#going-together)).
+
 ## Rules
 
 - **Who wins, who flees and who falls on whom is a claim.** It names a fact or says `assume`. So does a shape that claims something: a wedge, a ring, a crescent.
@@ -49,6 +55,7 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | More shapes than the closed line and the column: staggered, wedge, crescent, ring | [#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#304](https://github.com/ChrisKre/hannibal-studio/issues/304) | Trebia (6), Cannae (10) |
 | A fresh unit closes up behind a worn one; two lines change places | [#304](https://github.com/ChrisKre/hannibal-studio/issues/304), [#513](https://github.com/ChrisKre/hannibal-studio/issues/513) | Trebia, Cannae, Zama |
 | Units that grow when the camera comes near, then shields and weapons in the front rank. They would show only below 2.5 km, and fights are seen from 4 km, so this rests | [#416](https://github.com/ChrisKre/hannibal-studio/issues/416), [#512](https://github.com/ChrisKre/hannibal-studio/issues/512) | No film yet |
+| Losses that carry over by themselves from one battle of a film to the next | [#539](https://github.com/ChrisKre/hannibal-studio/issues/539) | The first film where a unit fights twice |
 | Light troops that throw and turn away, elephants among foot, troops that hide | [#421](https://github.com/ChrisKre/hannibal-studio/issues/421), [#303](https://github.com/ChrisKre/hannibal-studio/issues/303) | Trebia, Trasimene, Zama |
 
 ![A camp's rampart, manned, then stormed: a test](evidence/camp-rampart.jpg)
@@ -58,6 +65,8 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | What | Where | Exactly |
 |---|---|---|
 | Every block's way in a fight | `src/scene/battle.ts` | [Battles in a scene file](../scenes/formats.md#battles-block-by-block) |
+| How units go along a way, together or one by one | `src/scene/lead.ts` | [Going together](formats.md#going-together) |
+| From a short order to the steps | `src/scene/encounter.ts` | [Who meets whom](formats.md#who-meets-whom) |
 | Every speed, horse with its own | `data/battle-tempo.json` | [Tempo](formats.md#tempo) |
 | An army counted on the campaign map | `src/scene/counts.ts` | [How many blocks](formats.md#how-many-blocks) |
 | Straight rows on uneven ground | `src/scene/block-rows.ts` | |

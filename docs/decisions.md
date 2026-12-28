@@ -62,6 +62,11 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
 - **Fights are seen from a distance,** not close up: the picture is at least 4 km wide. [28 Dec][28b]
 - In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
+- **A fight is written as a short order:** who meets whom, from which side, when they first touch, who breaks when. The studio works out the steps; what is set by hand wins. [28 Dec][28f]
+- The order's version number decides where the line bends, where blocks fall and which way they flee. Who wins, when, and how many fall never depend on it. [28 Dec][28f]
+- March and attack are one movement without a halt. Units side by side turn as one line, or as the order says. [28 Dec][28f] [28 Dec][28e]
+- Horse rides off and strikes again, except where a source says that it stayed, as at Cannae. [28 Dec][28f]
+- What a unit has lost it lacks in its next fight. Tiredness is not shown. [28 Dec][28f]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In battles every block carries the sign of its unit. [27 Dec][27c]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
@@ -132,6 +137,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28f]: decisions/2026-12.md#28-december-2026-1608-short-orders-for-fights-and-how-units-go
 [28e]: decisions/2026-12.md#28-december-2026-how-the-editor-is-arranged-and-what-is-built-first
 [28d]: decisions/2026-12.md#28-december-2026-no-shields-overhead-at-new-carthage
 [28c]: decisions/2026-12.md#28-december-2026-the-graphics-card-may-draw-films

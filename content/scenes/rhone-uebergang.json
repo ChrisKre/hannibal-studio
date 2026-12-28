@@ -3112,45 +3112,6 @@
       ],
       "steps": [
         {
-          "at": "von-hinten +2",
-          "units": [
-            "h1"
-          ],
-          "do": "march",
-          "to": [
-            [
-              -335,
-              1190
-            ]
-          ]
-        },
-        {
-          "at": "von-hinten +2",
-          "units": [
-            "h2"
-          ],
-          "do": "march",
-          "to": [
-            [
-              0,
-              1190
-            ]
-          ]
-        },
-        {
-          "at": "von-hinten +2",
-          "units": [
-            "h3"
-          ],
-          "do": "march",
-          "to": [
-            [
-              335,
-              1190
-            ]
-          ]
-        },
-        {
           "at": "von-hinten +4",
           "units": [
             "v1",
@@ -3178,161 +3139,48 @@
               290
             ]
           ]
-        },
+        }
+      ],
+      "version": 1,
+      "meet": [
         {
-          "at": "von-hinten +14",
-          "units": [
-            "g1",
-            "g2",
-            "g3"
-          ],
-          "do": "split",
-          "ranks": 2,
-          "as": [
-            "b1",
-            "b2",
-            "b3"
-          ]
-        },
-        {
-          "at": "von-hinten +19",
           "units": [
             "h1",
             "h2",
             "h3"
           ],
-          "do": "attack",
           "on": [
-            "b1",
-            "b2",
-            "b3"
+            "g1",
+            "g2",
+            "g3"
           ],
-          "pace": "charge"
+          "from": "rear",
+          "pace": "charge",
+          "contact": "von-hinten +26"
         },
         {
-          "at": "von-hinten +24.5",
           "units": [
             "v1",
             "v2",
             "v3"
           ],
-          "do": "attack",
           "on": [
             "g1",
             "g2",
             "g3"
-          ]
-        },
+          ],
+          "contact": "von-hinten +30"
+        }
+      ],
+      "ends": [
         {
-          "at": "von-hinten +30",
           "units": [
             "g1",
             "g2",
             "g3"
           ],
-          "do": "lose",
-          "blocks": 19,
-          "until": "von-hinten +69"
-        },
-        {
-          "at": "von-hinten +30",
-          "units": [
-            "b1",
-            "b2",
-            "b3"
-          ],
-          "do": "lose",
-          "blocks": 15,
-          "until": "von-hinten +69"
-        },
-        {
-          "at": "von-hinten +33",
-          "units": [
-            "g1",
-            "g2",
-            "g3"
-          ],
-          "do": "give",
-          "lengths": -1.6,
-          "until": "von-hinten +42"
-        },
-        {
-          "at": "von-hinten +33",
-          "units": [
-            "v1",
-            "v2",
-            "v3"
-          ],
-          "do": "lose",
-          "blocks": 8,
-          "until": "von-hinten +68"
-        },
-        {
-          "at": "von-hinten +40",
-          "units": [
-            "h1",
-            "h2",
-            "h3"
-          ],
-          "do": "lose",
-          "blocks": 5,
-          "until": "von-hinten +66"
-        },
-        {
-          "at": "von-hinten +42",
-          "units": [
-            "g1",
-            "g2",
-            "g3"
-          ],
-          "do": "give",
-          "lengths": 1.8,
-          "until": "von-hinten +51"
-        },
-        {
-          "at": "von-hinten +44",
-          "units": [
-            "b1",
-            "b2",
-            "b3"
-          ],
-          "do": "give",
-          "lengths": -1.3,
-          "until": "von-hinten +53"
-        },
-        {
-          "at": "von-hinten +53",
-          "units": [
-            "g1",
-            "g2",
-            "g3"
-          ],
-          "do": "give",
-          "lengths": 1.2,
-          "until": "von-hinten +69"
-        },
-        {
-          "at": "von-hinten +53",
-          "units": [
-            "b1",
-            "b2",
-            "b3"
-          ],
-          "do": "give",
-          "lengths": 1.6,
-          "until": "von-hinten +63"
-        },
-        {
           "at": "von-hinten +69",
-          "units": [
-            "g1",
-            "g2",
-            "g3",
-            "b1",
-            "b2",
-            "b3"
-          ],
-          "do": "flee",
+          "how": "flee",
           "ways": [
             [
               [
@@ -3364,7 +3212,18 @@
             ]
           ]
         }
-      ]
+      ],
+      "losses": {
+        "g1": 12,
+        "g2": 11,
+        "g3": 11,
+        "v1": 3,
+        "v2": 3,
+        "v3": 2,
+        "h1": 2,
+        "h2": 2,
+        "h3": 1
+      }
     },
     {
       "id": "erstes-gefecht",
@@ -3404,53 +3263,26 @@
           "facing": 0
         }
       ],
-      "steps": [
+      "steps": [],
+      "version": 1,
+      "meet": [
         {
-          "at": "gefecht +0.3",
           "units": [
             "num"
           ],
-          "do": "attack",
           "on": [
             "rom"
           ],
-          "pace": "charge"
-        },
+          "contact": "gefecht +7"
+        }
+      ],
+      "ends": [
         {
-          "at": "gefecht +0.3",
-          "units": [
-            "rom"
-          ],
-          "do": "attack",
-          "on": [
-            "num"
-          ],
-          "pace": "charge"
-        },
-        {
-          "at": "gefecht +8.3",
           "units": [
             "num"
           ],
-          "do": "lose",
-          "blocks": 4,
-          "until": "gefecht +13.2"
-        },
-        {
-          "at": "gefecht +8.9",
-          "units": [
-            "rom"
-          ],
-          "do": "lose",
-          "blocks": 3,
-          "until": "gefecht +13"
-        },
-        {
           "at": "gefecht +13.6",
-          "units": [
-            "num"
-          ],
-          "do": "flee",
+          "how": "flee",
           "ways": [
             [
               [
@@ -3472,23 +3304,14 @@
                 3500
               ]
             ]
-          ]
-        },
-        {
-          "at": "gefecht +15",
-          "units": [
-            "rom"
           ],
-          "do": "march",
-          "to": [
-            [
-              -50,
-              1500
-            ]
-          ],
-          "pace": "walk"
+          "follow": true
         }
-      ]
+      ],
+      "losses": {
+        "num": 4,
+        "rom": 3
+      }
     }
   ]
 }

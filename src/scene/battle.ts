@@ -13,6 +13,8 @@ import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Block, H, type MarkSign, pieceOf, sideOf } from "./blocks.ts";
 import type { Footing } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
+import { checkMeetings, type End, type Meet, ordered } from "./encounter.ts";
+import { advance, alongTrail, BENDS, type Bends, behind, beside, dir, gentle, headingTo, type Lead, right, setOut, softened, wayInFile, wrap } from "./lead.ts";
 import { along, type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
 
 // ---- The file --------------------------------------------------------------------------------------------------------
@@ -48,14 +50,17 @@ export type BattleStep = StepOf &
         facing?: number;
         /** Two files, one block behind the other, each on the way the front came: through a valley, round a bend (#525). */
         column?: true;
+        /** How several units take the bends: as one line (wheel, the usual), one behind the other (file), without turning (front), each for itself (each). */
+        bends?: Bends;
       }
-    | { /** Goes at its foes and stays on them: the first unit at the first of `on`, and so on; one foe may have several. */ do: "attack"; on: string[]; pace?: "walk" | "charge" }
+    | { /** Goes at its foes and stays on them: the first unit at the first of `on`, and so on; one foe may have several. */ do: "attack"; on: string[]; pace?: "walk" | "charge"; /** From which side of its foe, seen from him; else his front. */ side?: Side }
     | { /** The last ranks turn round and become a unit of their own, to fight behind the first. */ do: "split"; ranks: number; as: string[] }
     | { /** Gives ground (or gains it, below 0) by this many blocks until then; whoever fights it follows. */ do: "give"; lengths: number; until: string }
-    | { /** So many blocks of these units fall, one here, one there, until then. */ do: "lose"; blocks: number; until: string }
-    | { /** Breaks: each block runs for itself, along the way whose first place is nearest. */ do: "flee"; ways: Pair[][] }
+    | { /** So many blocks of these units fall, one here, one there, until then. */ do: "lose"; blocks: number; until: string; /** Where along the front they fall most, -1 left end to 1 right end. */ spot?: number }
+    | { /** Breaks: each block runs for itself, along the way whose first place is nearest. */ do: "flee"; ways: Pair[][]; /** The end that breaks first. */ spot?: number }
     | { /** Steps ashore from the marks of these groups, one block after the other from each, and forms up at `form`. */ do: "land"; from: string[]; form: Pair[]; facing?: number }
   );
+export type Side = "left" | "right" | "rear";
 export interface Battle extends Lockable {
   id: string;
   from: string;
@@ -64,8 +69,19 @@ export interface Battle extends Lockable {
   /** The battle's middle, and which way is ahead (degrees from north towards east). */
   at: Pos;
   ahead: number;
+  /**
+   * The version (Fassung): the same number gives the same fight, another one bends the line, loses its blocks and flees
+   * differently. With a number units also go as src/scene/lead.ts says; without one a battle stays as it was made.
+   */
+  version?: number;
   units: BattleUnit[];
+  /** What happens, step by step. What stands here wins over what `meet` works out. */
   steps: BattleStep[];
+  /** Who meets whom: the steps follow from it (src/scene/encounter.ts). */
+  meet?: Meet[];
+  ends?: End[];
+  /** Blocks that fall in all, by unit; the usual share where a unit is not named. */
+  losses?: Record<string, number>;
   facts?: string[];
   /** What the picture shows that no fact says: how many units, where they stand, who falls. */
   assume: string;
@@ -97,6 +113,7 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
       if (u.at && !Array.isArray(u.at)) at(u.at.place);
       if (u.column && !u.at) throw new Error(`${where}: unit ${u.id}: a column says where its front stands (at)`);
     }
+    if (b.version !== undefined && !(Number.isInteger(b.version) && b.version > 0)) throw new Error(`${where}: a version is a whole number above 0`);
     let last = from;
     for (const s of b.steps) {
       const what = `${where}: ${s.do} at "${s.at}"`;
@@ -113,6 +130,10 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
         at({ route: s.route });
         if (s.units.length > 1) throw new Error(`${what}: along the route one unit marches at a time; give each a step of its own`);
       }
+      const chosen = ["side", "spot", "bends"].find((k) => k in s);
+      if (chosen && b.version === undefined) throw new Error(`${what}: "${chosen}" needs a battle with a version`);
+      if (s.do === "march" && s.bends !== undefined && (!BENDS.includes(s.bends) || !s.to || s.column)) throw new Error(`${what}: units that march to places (to), not in a column, take the bends in one of these ways: ${BENDS.join(", ")}`);
+      if (s.do === "attack" && s.side !== undefined && !["left", "right", "rear"].includes(s.side)) throw new Error(`${what}: a side is left, right or rear; without one it goes at the front`);
       if (s.do === "flee" && !s.ways?.every((w) => w.length)) throw new Error(`${what}: say which ways lead out (ways)`);
       if (s.do === "attack") {
         if (!s.on?.length) throw new Error(`${what}: name its foes (on)`);
@@ -131,6 +152,7 @@ export function checkBattles(list: readonly Battle[], groups: readonly Group[], 
         if (!s.from?.length) throw new Error(`${what}: say which boats (from)`);
       }
     }
+    checkMeetings(b, known, (w) => timeOf(w, beats));
   }
 }
 
@@ -154,8 +176,8 @@ const PIECES = style.pieces as unknown as Record<string, Piece>;
 export const LENGTH = PIECES["block.foot"]!.block[0]! * tempo.unit_m;
 
 /** Horse has a tempo of its own: faster, wider turns of the wheel, blows and falls in quicker order (#511). */
-const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
-const tempoOf = (u: { piece: string }) => (rides(u.piece) ? { ...tempo, ...tempo.horse } : { ...tempo, mill: 0.1 });
+export const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
+export const tempoOf = (u: { piece: string }) => (rides(u.piece) ? { ...tempo, ...tempo.horse } : { ...tempo, mill: 0.1 });
 
 interface Man {
   id: number;
@@ -180,7 +202,20 @@ interface Man {
   next: number;
   hit: number;
 }
+interface Follow {
+  l: Lead;
+  off: number;
+  back: number;
+}
 interface Unit {
+  /** The point it follows, and its own place to the right of it and behind it. */
+  lead?: Follow | undefined;
+  /** Its ranks still lie on a bent way: from then on they straighten. */
+  settle?: (Follow & { t: number }) | undefined;
+  /** How uneven its front comes on: 0 to 1. */
+  uneven: number;
+  /** It keeps its front whatever way it goes. */
+  keeps?: boolean;
   id: string;
   group: string;
   side: string;
@@ -196,6 +231,13 @@ interface Unit {
   pace: number;
   /** The heading it ends its march with. */
   end: number | null;
+  /** Which side of its foe it goes at, and whether it has come round to that side. */
+  edge?: Side | undefined;
+  round?: boolean;
+  /** Since when a foe is at its own side or rear. */
+  sided?: number;
+  /** Where along its front most fall. */
+  spot?: number | undefined;
   /** The unit it goes at, where along that one's front, and since when it touches it. */
   on: { u: Unit; side: number; /** On a column: how far behind its front, and on which side of it. */ flank?: [number, 1 | -1] } | null;
   met: number;
@@ -210,40 +252,27 @@ interface Unit {
 }
 /** What a block is at one step: place, heading, way gone, lunge, how much of it is there, how far it has fallen, speed. */
 const N = 8;
-interface Film {
+export interface Film {
   from: number;
   men: Man[];
   frames: Float32Array[];
   /** From when to when lines are at each other; null if none ever met. */
   clash: Pair | null;
+  /** Which unit touched which foe, and when, in a battle with a version. */
+  touched: { unit: string; foe: string; t: number }[];
   /** What went wrong or was never reached, as sentences. */
   problems: string[];
 }
 
-const dir = (h: number): Pair => [Math.cos(h), -Math.sin(h)];
-const right = (h: number): Pair => [-Math.sin(h), -Math.cos(h)];
-const headingTo = (dx: number, dy: number) => Math.atan2(-dy, dx);
-const wrap = (a: number) => Math.atan2(Math.sin(a), Math.cos(a));
-/** The place `s` metres back along a trail and the heading there; past its end it goes straight on. */
-function alongTrail(trail: Pair[], s: number, h: number): { at: Pair; h: number } {
-  for (let i = 0; i + 1 < trail.length; i++) {
-    const [a, b] = [trail[i]!, trail[i + 1]!];
-    const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-    if (d < 1e-6) continue;
-    h = headingTo(a[0] - b[0], a[1] - b[1]);
-    if (s <= d) return { at: [a[0] + ((b[0] - a[0]) * s) / d, a[1] + ((b[1] - a[1]) * s) / d], h };
-    s -= d;
-  }
-  const [end, f] = [trail[trail.length - 1]!, dir(h)];
-  return { at: [end[0] - f[0] * s, end[1] - f[1] * s], h };
-}
 const COLUMN_FILES = 2;
-const gentle = (u: number) => {
-  const c = Math.min(1, Math.max(0, u));
-  return c * c * (3 - 2 * c);
-};
-
-function workOut(s: Scene, b: Battle): Film {
+/** `stop`: no further than this second, to see when they touch. */
+export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
+  const V = b.version ?? 0;
+  const free = b.version !== undefined;
+  /** Chance as this version has it; without a version, the one of every battle so far. */
+  const R = (a: number, c: number) => H(a + 131 * V, c + 17 * V);
+  /** The line between two fronts is never straight: it bends to and fro, differently in each version. */
+  const sway = (x: number, t: number) => 0.9 * Math.sin(x * (0.42 + 0.3 * R(1, 90)) + 6.28 * R(2, 90) + t * 0.16 * (R(3, 90) - 0.5) * 2) + 0.5 * Math.sin(x * (0.9 + 0.5 * R(4, 90)) + 6.28 * R(5, 90) + t * 0.12);
   const time = (w: string) => timeOf(w, s.beats);
   const [from, until] = [time(b.from), b.until === undefined ? s.seconds : time(b.until)];
   const o = place(s.route, b.at, s.named);
@@ -254,6 +283,7 @@ function workOut(s: Scene, b: Battle): Film {
   const L = LENGTH;
   const men: Man[] = [];
   const problems: string[] = [];
+  const touched: Film["touched"] = [];
   /** Which side of the route is the higher one at a fraction of it: 1 the right, looking along it, -1 the left. */
   const higher = (f: number) => {
     const { high } = along(s.route!, f);
@@ -307,6 +337,88 @@ function workOut(s: Scene, b: Battle): Film {
     u.trail = null;
     refile(u, u.wide);
   };
+  let now = from;
+  /** No front comes on like a ruler: some files are up to a length behind as it closes. */
+  const ragged = (u: Unit, file: number) => (u.uneven ? u.uneven * L * 0.95 * (0.5 + 0.5 * Math.sin(file * 1.1 + 6.28 * R(u.wide, 71))) : 0);
+  /** Turns a unit about without wheeling: every block turns on its place, the last rank is the first. */
+  const about = (u: Unit) => {
+    const deep = Math.max(...u.files.map((x) => x.length));
+    const d = dir(u.h);
+    // The fronts are half a block before the first rank, so the new one lies before the last.
+    [u.x, u.y] = [u.x - d[0] * ((deep - 1) * u.gap[0] + 1.12 * u.L), u.y - d[1] * ((deep - 1) * u.gap[0] + 1.12 * u.L)];
+    u.h += Math.PI;
+    u.files = u.files.map((x) => [...x].reverse()).reverse();
+    u.files.forEach((x, i) => x.forEach((m) => (m.file = i)));
+  };
+  const leads = new Map<Lead, Unit[]>();
+  /** Sets units off along a way behind one lead, side by side as they stand. */
+  const setOff = (us: Unit[], way: Pair[], end: number | null, pace: number): Lead => {
+    const middle = () => us.reduce((a, v) => [a[0] + v.x / us.length, a[1] + v.y / us.length] as Pair, [0, 0] as Pair);
+    const old = us[0]!.lead?.l;
+    // Already on their way together: they go on without a halt.
+    if (old && leads.get(old)?.length === us.length && us.every((u) => u.lead?.l === old)) return Object.assign(old, { onto: undefined, square: false, way: [...way], goal: way[way.length - 1]!, end, pace, stopped: Infinity });
+    let c = middle();
+    // To somewhere behind them they turn about on the spot, and do not wheel.
+    if (Math.abs(wrap(headingTo(way[0]![0] - c[0], way[0]![1] - c[1]) - us[0]!.h)) > 1.95) us.forEach(about), (c = middle());
+    const h = us[0]!.h;
+    const [f, q] = [dir(h), right(h)];
+    const places = us.map((u) => ({ off: (u.x - c[0]) * q[0] + (u.y - c[1]) * q[1], back: -((u.x - c[0]) * f[0] + (u.y - c[1]) * f[1]) }));
+    const l = setOut(c, h, way, end, pace, Math.max(...us.map((u, i) => Math.abs(places[i]!.off) + (u.files.length / 2) * u.gap[1])), L);
+    us.forEach((u, i) => ([u.lead, u.settle] = [{ l, ...places[i]! }, undefined]));
+    leads.set(l, us);
+    return l;
+  };
+  const release = (u: Unit) => {
+    if (u.lead) [u.settle, u.lead] = [{ t: now, ...u.lead }, undefined];
+  };
+  /** Several units on a way, in one of the four manners. */
+  const goTogether = (us: Unit[], to: Pair[], end: number | null, bends: Bends, pace: "walk" | "charge") => {
+    const mid = us.reduce((a, v) => [a[0] + v.x / us.length, a[1] + v.y / us.length] as Pair, [0, 0] as Pair);
+    const from = (u: Unit): Pair => [u.x - mid[0], u.y - mid[1]];
+    for (const u of us) {
+      if (u.lead && !us.every((v) => v.lead?.l === u.lead!.l)) release(u);
+      [u.path, u.on, u.met, u.end, u.keeps] = [[], null, Infinity, null, bends === "front"];
+    }
+    if (bends === "front") {
+      const way = softened([mid, ...to]);
+      for (const u of us) release(u), (u.path = way.map(([x, y]) => [x + from(u)[0], y + from(u)[1]])), (u.pace = tempoOf(u)[pace]);
+    } else if (bends === "wheel" || us.length === 1) setOff(us, to, end, tempoOf(us[0]!)[pace]);
+    else if (bends === "each") for (const u of us.map((v) => ({ v, d: from(v) }))) setOff([u.v], to.map(([x, y]) => [x + u.d[0], y + u.d[1]]), end, tempoOf(u.v)[pace]);
+    else {
+      const [a, z] = [[mid, ...to][to.length - 1]!, to[to.length - 1]!];
+      const h = end ?? headingTo(z[0] - a[0], z[1] - a[1]);
+      const row = us.map((u) => ({ u, off: from(u)[0] * right(u.h)[0] + from(u)[1] * right(u.h)[1] }));
+      // The one on the outer side of the first bend leads, so that no two ways cross.
+      const turn = to.length > 1 ? Math.sign(wrap(headingTo(to[1]![0] - to[0]![0], to[1]![1] - to[0]![1]) - headingTo(to[0]![0] - mid[0], to[0]![1] - mid[1]))) || 1 : 1;
+      let before: Lead | undefined;
+      for (const { u, off } of row.sort((p, q) => turn * (p.off - q.off))) {
+        const l = setOff([u], wayInFile(to, h, off, L), h, tempoOf(u)[pace]);
+        l.after = before;
+        before = l;
+      }
+    }
+  };
+  /** The middle of what a unit goes at, and which way that looks: its foe's front, side or rear; on a column the flank. */
+  const struck = (u: Unit): [number, number, number] => {
+    const { u: foe, flank } = u.on!;
+    if (flank && foe.trail) {
+      const c = inColumn(foe, flank[0]);
+      const [q, out] = [right(c.h), flank[1] * (((foe.files.length - 1) / 2) * foe.gap[1] + 0.5 * foe.L)];
+      return [c.at[0] + q[0] * out, c.at[1] + q[1] * out, c.h + (flank[1] * Math.PI) / 2];
+    }
+    if (!u.edge || foe.trail) return [foe.x, foe.y, foe.h];
+    const [q, front] = [right(foe.h), dir(foe.h)];
+    const deep = Math.max(...foe.files.map((x) => x.length)) * foe.gap[0];
+    const half = ((foe.files.length - 1) / 2) * foe.gap[1] + 0.5 * foe.L;
+    const way = u.edge === "left" ? -1 : u.edge === "right" ? 1 : 0;
+    const [out, back] = way ? [way * half, 0.5 * deep] : [0, deep];
+    return [foe.x + q[0] * out - front[0] * back, foe.y + q[1] * out - front[1] * back, foe.h + (way ? (way * Math.PI) / 2 : Math.PI)];
+  };
+  /** The line that is struck gives half a length and comes back. */
+  const shock = (u: Unit) => {
+    const foe = u.on!.u;
+    if (!u.edge && !rides(foe.piece) && !foe.trail && !foe.lead) foe.give.push({ a: now, b: now + 1.3, m: 0.6 * L, done: 0 }, { a: now + 1.6, b: now + 5, m: -0.55 * L, done: 0 });
+  };
   /** Where the block at this rank and file of a unit belongs. */
   const slot = (u: Unit, rank: number, file: number): Pair => {
     if (u.trail) {
@@ -315,8 +427,27 @@ function workOut(s: Scene, b: Battle): Film {
       return [c.at[0] + r[0] * side, c.at[1] + r[1] * side];
     }
     const [f, r] = [dir(u.h), right(u.h)];
-    const [back, side] = [rank * u.gap[0] + 0.56 * u.L, (file - (u.files.length - 1) / 2) * u.gap[1]];
-    return [u.x - f[0] * back + r[0] * side, u.y - f[1] * back + r[1] * side];
+    const side = (file - (u.files.length - 1) / 2) * u.gap[1];
+    let back = rank * u.gap[0] + 0.56 * u.L + ragged(u, file);
+    const following = (q: Follow) => beside(q.l, q.off + side, q.back + back, now, L).at;
+    if (u.lead) return following(u.lead);
+    const straight = back;
+    if (free && !rides(u.piece)) {
+      // Reckoned from the one attacked, so that both fronts bend together.
+      const by = u.on && !u.edge && u.met < Infinity ? u : [...units.values()].find((v) => v.on?.u === u && !v.edge && v.met < Infinity);
+      if (by === u) back += u.L * sway(-side / u.L + 40 * H(u.on!.u.wide, 3), now) * gentle((now - u.met) / 6);
+      else if (by) back -= u.L * sway(side / u.L + 40 * H(u.wide, 3), now) * gentle((now - by.met) / 6);
+    }
+    const at: Pair = [u.x - f[0] * back + r[0] * side, u.y - f[1] * back + r[1] * side];
+    if (u.settle) {
+      const k = gentle((now - u.settle.t) / 4);
+      if (k >= 1) u.settle = undefined;
+      else {
+        const p = beside(u.settle.l, u.settle.off + side, u.settle.back + straight, now, L).at;
+        return [p[0] + (at[0] - p[0]) * k, p[1] + (at[1] - p[1]) * k];
+      }
+    }
+    return at;
   };
   for (const g of b.units) {
     const group = s.file.groups.find((q) => q.id === g.group)!;
@@ -326,7 +457,7 @@ function workOut(s: Scene, b: Battle): Film {
     const size = p.block[0]! * tempo.unit_m;
     const at = !g.at ? o : Array.isArray(g.at) ? here(g.at) : place(s.route, g.at.place, s.named);
     const on = g.at && !Array.isArray(g.at) && typeof g.at.place === "object" && "route" in g.at.place ? g.at.place : null;
-    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [1.12 * size, 1.12 * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
+    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [1.12 * size, 1.12 * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, uneven: 0, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
     units.set(g.id, u);
     if (g.column) {
       u.trail = [at, ...(Array.isArray(g.column) ? g.column.map(here) : on ? routeWay(on.route, 0, u.across) : [])];
@@ -350,6 +481,8 @@ function workOut(s: Scene, b: Battle): Film {
     if (q.do === "march") {
       // Several units keep their places to each other: the way is their middle's.
       const mid = us.reduce((a, v) => [a[0] + v.x / us.length, a[1] + v.y / us.length] as Pair, [0, 0] as Pair);
+      if (free && q.to && !q.column) return goTogether(us, q.to.map(here), q.facing === undefined ? null : facing(q.facing), q.bends ?? "wheel", q.pace ?? "walk");
+      if (free) us.forEach(release);
       us.forEach((u) => {
         const off: Pair = us.length > 1 ? [u.x - mid[0], u.y - mid[1]] : [0, 0];
         u.path = q.to ? q.to.map(here).map(([x, y]) => [x + off[0], y + off[1]]) : routeWay(onRoute([u.x, u.y]), q.route!, u.across);
@@ -363,6 +496,8 @@ function workOut(s: Scene, b: Battle): Film {
     } else if (q.do === "attack") {
       const foes = each(q.on);
       us.forEach(line);
+      // Units side by side against foes side by side come on as one line.
+      if (free && us.length > 1 && (!q.side || q.side === "rear") && us.length === foes.length && [us, foes].every((l) => l.every((v) => Math.abs(wrap(v.h - l[0]!.h)) < 0.25))) setOff(us, [[foes[0]!.x, foes[0]!.y]], null, tempoOf(us[0]!)[q.pace ?? "walk"]).joint = true;
       us.forEach((u, i) => {
         const foe = foes[Math.min(foes.length - 1, us.length > foes.length ? Math.floor((i * foes.length) / us.length) : i)]!;
         // Several units on one foe stand side by side before it.
@@ -388,6 +523,10 @@ function workOut(s: Scene, b: Battle): Film {
           const s = (free.length ? free : all).reduce((a, d) => (far(d) < far(a) ? d : a));
           flank = [s, sideAt(s)];
         }
+        u.edge = foe.trail ? undefined : q.side;
+        u.round = false;
+        // Its foe is behind it: about on the spot, not round in a wide bend.
+        if (free && u.lead && !u.lead.l.joint && Math.abs(wrap(headingTo(foe.x - u.x, foe.y - u.y) - u.h)) > 1.95) [u.lead, u.settle] = [undefined, undefined];
         [u.on, u.met, u.path, u.pace] = [{ u: foe, side: !flank && same.length > 1 ? (k - (same.length - 1) / 2) * wide * 1.08 : 0, ...(flank ? { flank } : {}) }, Infinity, [], tempoOf(u)[q.pace ?? "walk"]];
       });
     } else if (q.do === "split") {
@@ -409,8 +548,9 @@ function workOut(s: Scene, b: Battle): Film {
     } else if (q.do === "give") for (const u of us) line(u), u.give.push({ a: t, b: time(q.until), m: q.lengths * L, done: 0 });
     else if (q.do === "lose") {
       const span = time(q.until) - t;
+      for (const u of us) u.spot = q.spot;
       // One here, one there, not at an even beat.
-      for (let i = 0; i < q.blocks; i++) deaths.push({ t: t + (span * (i + 0.15 + 0.7 * H(i, q.units.length + 5))) / q.blocks, units: us });
+      for (let i = 0; i < q.blocks; i++) deaths.push({ t: t + (span * (i + 0.15 + 0.7 * R(i, q.units.length + 5))) / q.blocks, units: us });
       deaths.sort((p, r) => p.t - r.t);
     } else if (q.do === "flee") {
       for (const u of us) {
@@ -418,8 +558,8 @@ function workOut(s: Scene, b: Battle): Film {
         for (const m of u.files.flat()) {
           if (m.died < Infinity) continue;
           const ways = q.ways.map((w) => w.map(here));
-          m.way = ways.reduce((p, w) => (Math.hypot(w[0]![0] - m.x, w[0]![1] - m.y) < Math.hypot(p[0]![0] - m.x, p[0]![1] - m.y) ? w : p)).map(([x, y], k) => [x + (H(m.id, 11 + k) - 0.5) * 5 * L, y + (H(m.id, 31 + k) - 0.5) * 5 * L]);
-          m.flees = t + (rides(u.piece) ? 1.2 : 2.6) * H(m.id, 8);
+          m.way = ways.reduce((p, w) => (Math.hypot(w[0]![0] - m.x, w[0]![1] - m.y) < Math.hypot(p[0]![0] - m.x, p[0]![1] - m.y) ? w : p)).map(([x, y], k) => [x + (R(m.id, 11 + k) - 0.5) * 5 * L, y + (R(m.id, 31 + k) - 0.5) * 5 * L]);
+          m.flees = t + (rides(u.piece) ? 1.2 : 2.6) * R(m.id, 8) + (q.spot === undefined ? 0 : (rides(u.piece) ? 0.8 : 2.4) * Math.abs((2 * m.file) / Math.max(1, u.files.length - 1) - 1 - q.spot) / 2);
         }
       }
     } else if (q.do === "land") {
@@ -447,10 +587,11 @@ function workOut(s: Scene, b: Battle): Film {
 
   let clash: Pair | null = null;
   const frames: Float32Array[] = [];
-  const last = Math.ceil((until - from) * FPS);
+  const last = Math.ceil((Math.min(until, stop) - from) * FPS);
   for (let k = 0; k <= last + 1; k++) {
     const t = from + k / FPS;
     const dt = 1 / FPS;
+    now = t;
     while (steps.length && steps[0]!.t <= t + 1e-6) begin(steps.shift()!.q, t);
     // Whoever steps ashore takes the place nearest to him, the front ones first.
     while (landings.length && landings[0]!.t <= t) {
@@ -473,19 +614,43 @@ function workOut(s: Scene, b: Battle): Film {
       const later = () => us.some((u) => u.broke === Infinity) && (deaths.push({ t: t + 0.25, units: us }), deaths.sort((p, q) => p.t - q.t));
       // Whoever has a foe before him falls first: in a wide line the ends may have none.
       const faced = (m: Man) => men.some((q) => q.u.side !== m.u.side && q.died === Infinity && q.born <= t && Math.hypot(q.x - m.x, q.y - m.y) < (m.u.trail ? 1.7 : 2.4) * L);
-      const front = us.flatMap((u) => (u.trail ? u.files.flatMap((f) => f.map((m) => [m])) : u.files).filter((f) => f.length && f[0]!.died === Infinity && f[0]!.born <= t && t - f[0]!.hit > 1.6).map((f) => ({ m: f[0]!, n: f.length + 1.4 * H(f[0]!.id, k) - (faced(f[0]!) ? 0 : 99) })));
+      const front = us.flatMap((u) => (u.trail || u.sided !== undefined ? u.files.flatMap((f) => f.map((m) => [m])) : u.files).filter((f) => f.length && f[0]!.died === Infinity && f[0]!.born <= t && t - f[0]!.hit > 1.6).map((f) => ({ m: f[0]!, n: f.length + 1.4 * R(f[0]!.id, k) - (u.spot === undefined ? 0 : 1.5 * Math.abs((2 * f[0]!.file) / Math.max(1, u.files.length - 1) - 1 - u.spot)) - (faced(f[0]!) ? 0 : 99) })));
       // (In a column every block is a front.) Everyone in front has just struck: it falls a moment later.
       if (!front.length) {
         later();
         continue;
       }
       const m = front.reduce((p, q) => (q.n > p.n ? q : p)).m;
+      // With a version nobody falls before a foe has reached him: he falls as soon as one has.
+      if (free && !faced(m)) {
+        if (!later()) problems.push(`a block of ${m.u.id} should fall, but no foe is before it any more at ${t.toFixed(1)} s: begin the losses earlier, or name fewer`);
+        continue;
+      }
       m.died = t;
       m.vx = m.vy = 0;
       // The blow that fells it.
       const foe = men.filter((q) => q.u.side !== m.u.side && q.died === Infinity && q.born <= t).reduce<Man | null>((p, q) => (!p || Math.hypot(q.x - m.x, q.y - m.y) < Math.hypot(p.x - m.x, p.y - m.y) ? q : p), null);
       if (foe && Math.hypot(foe.x - m.x, foe.y - m.y) < 2.4 * L) foe.hit = foe.next = t - tempo.strike.out;
       else problems.push(`a block of ${m.u.id} falls at ${t.toFixed(1)} s with no foe before it: the lines have not met yet; begin the losses later, or the attack earlier`);
+    }
+    for (const [l, all] of leads) {
+      const live = all.filter((u) => u.lead?.l === l);
+      if (!live.length) {
+        leads.delete(l);
+        continue;
+      }
+      advance(l, t, dt, L, all.length === 1, live.some((u) => u.on));
+      for (const u of live) {
+        const { off, back } = u.lead!;
+        const c = behind(l, Math.max(0, back), L);
+        const [f, q, ahead] = [dir(c.h), right(c.h), Math.max(0, -back)];
+        [u.x, u.y, u.h] = [c.at[0] + q[0] * off + f[0] * ahead, c.at[1] + q[1] * off + f[1] * ahead, c.h];
+      }
+      if (l.stopped < Infinity) {
+        const [x, y] = l.goal;
+        if (all.length > 1 && Math.hypot(l.x - x, l.y - y) > 3 * L) problems.push(`${all.map((u) => u.id).join(", ")} are too wide a line for their way: they end ${Math.round(Math.hypot(l.x - x, l.y - y))} m from where it leads. Give it a wider bend, or let them take it one behind the other ("bends": "file")`);
+        live.forEach(release);
+      }
     }
     for (const u of units.values()) {
       // The one behind steps up; a file that runs dry gets the last of the longest.
@@ -520,17 +685,61 @@ function workOut(s: Scene, b: Battle): Film {
       };
       if (u.on) {
         const foe = u.on.u;
-        // Its foe's front; on a column the flank it goes at.
-        let [fx, fy, fh] = [foe.x, foe.y, foe.h];
-        if (u.on.flank && foe.trail) {
-          const c = inColumn(foe, u.on.flank[0]);
-          const [q, out] = [right(c.h), u.on.flank[1] * (((foe.files.length - 1) / 2) * foe.gap[1] + 0.5 * foe.L)];
-          [fx, fy, fh] = [c.at[0] + q[0] * out, c.at[1] + q[1] * out, c.h + (u.on.flank[1] * Math.PI) / 2];
-        }
+        const [fx, fy, looks] = struck(u);
+        // Two who go at each other meet head on.
+        const fh = free && u.met === Infinity && !u.edge && foe.on?.u === u ? headingTo(u.x - fx, u.y - fy) : looks;
+        if (u.edge && !foe.trail && u.met < Infinity) foe.sided ??= t;
         const [f, r] = [dir(fh), right(fh)];
         const gap = tempoOf(u).gap * L;
         const to: Pair = [fx + f[0] * gap + r[0] * u.on.side, fy + f[1] * gap + r[1] * u.on.side];
         const d = Math.hypot(to[0] - u.x, to[1] - u.y);
+        if (free && u.met === Infinity) {
+          // March and attack are one: it goes on as it goes, comes in square, takes the last stretch faster, its front uneven.
+          const line = u.lead?.l.joint ? [...units.values()].filter((v) => v.lead?.l === u.lead!.l && v.on) : [u];
+          if (line[0] !== u) continue;
+          // As one line the middle of all goes for the middle of their foes.
+          const n = line.length;
+          const c = line.reduce((a, v) => [a[0] + struck(v)[0] / n, a[1] + struck(v)[1] / n] as Pair, [0, 0] as Pair);
+          const goal: Pair = n > 1 ? [c[0] + f[0] * gap, c[1] + f[1] * gap] : to;
+          if (!u.lead || (!u.lead.l.joint && leads.get(u.lead.l)!.length > 1)) release(u), setOff([u], [goal], null, u.pace);
+          const l = u.lead!.l;
+          /** How far off that side of its foe it is, and how far beside its line of attack. */
+          const [out, beside] = [(l.x - goal[0]) * f[0] + (l.y - goal[1]) * f[1], (l.x - goal[0]) * r[0] + (l.y - goal[1]) * r[1]];
+          const { walk, charge } = tempoOf(u);
+          // Far enough off on that side it can come in square without going round.
+          if (u.edge && out > 6 * L && out > 1.2 * Math.abs(beside)) u.round = true;
+          if (u.edge && !u.round) {
+            // Not through its foe: round his corner first, to a place from which it can come in square.
+            const stage: Pair = [goal[0] + f[0] * 8 * L, goal[1] + f[1] * 8 * L];
+            const clear = l.half + 0.5 * Math.max(foe.files.length * foe.gap[1], Math.max(...foe.files.map((x) => x.length)) * foe.gap[0]) + 2 * L;
+            const corner = Math.sign(beside || 1) * clear;
+            const behindHim = out < 2 * L && Math.abs(beside) < clear + 6 * L;
+            l.onto = undefined;
+            l.way = behindHim ? [[goal[0] + f[0] * 3 * L + r[0] * corner, goal[1] + f[1] * 3 * L + r[1] * corner], stage] : [stage];
+            l.pace = u.pace;
+            if (Math.hypot(stage[0] - l.x, stage[1] - l.y) < 4 * L || (Math.abs(beside) < 2 * L && out > 3 * L)) u.round = true;
+          } else {
+            [l.way, l.onto] = [[goal], { to: goal, h: fh + Math.PI }];
+            l.pace = u.pace > walk ? u.pace : walk + (charge - walk) * gentle((5.5 * L - out) / (2.5 * L));
+            if (!rides(u.piece)) for (const v of line) v.uneven = gentle((5 * L - out) / (3 * L));
+            if (out < (foe.on?.u === u ? 1.2 : 0.35) * L && (Math.abs(beside) < 2.5 * L || n > 1))
+              // Whoever goes at the one that reaches him has met him too.
+              for (const v of [...line, ...line.map((q) => q.on!.u).filter((q) => q.on && q.met === Infinity && line.includes(q.on.u))]) {
+                v.met = t;
+                reached.add(v.id);
+                touched.push({ unit: v.id, foe: v.on!.u.id, t });
+                shock(v);
+                release(v);
+              }
+            // It came past him: once more round to his side.
+            else if (out < -2 * L) u.edge ? (u.round = false) : (release(u), setOff([u], [goal], null, u.pace));
+          }
+          if (foe.broke < Infinity && u.on) (u.on = null), release(u);
+          continue;
+        }
+        // Its foe turns his back and goes: it stands, and does not run round him.
+        if (free && foe.lead && !foe.on) continue;
+        if (u.met < Infinity && u.uneven) u.uneven = 1 - gentle((t - u.met) / 2.6);
         // From far off it looks where it goes; near its foe it squares up to him.
         turn(d > 7 * L ? headingTo(to[0] - u.x, to[1] - u.y) : fh + Math.PI);
         if (go(to, u.met < Infinity ? tempoOf(u).walk : u.pace) < 0.1 * L && u.met === Infinity) (u.met = t), reached.add(u.id);
@@ -550,7 +759,7 @@ function workOut(s: Scene, b: Battle): Film {
       } else if (u.path.length) {
         const to = u.path[0]!;
         const d = Math.hypot(to[0] - u.x, to[1] - u.y);
-        if (d > 2 * L) turn(headingTo(to[0] - u.x, to[1] - u.y));
+        if (!u.keeps && d > 2 * L) turn(headingTo(to[0] - u.x, to[1] - u.y));
         else if (u.path.length === 1 && u.end !== null) turn(u.end, true);
         if (go(to, u.pace) < 1) u.path.shift();
       } else if (u.end !== null) turn(u.end, true);
@@ -569,12 +778,12 @@ function workOut(s: Scene, b: Battle): Film {
           let [tx, ty] = slot(u, i, f);
           // Horse at its foe never stands: it wheels in and out of the line.
           const [mill, beat] = rides(u.piece) && u.met < Infinity && u.on ? [pace.mill, 2.6] : [0.1 * calm, 1];
-          tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * H(m.id, 1)) + (H(m.id, 2) - 0.5) * 0.34 * wild);
-          ty += L * (mill * Math.sin(t * 0.47 * beat + 6 * H(m.id, 6)) + (H(m.id, 3) - 0.5) * 0.34 * wild);
-          let most = Math.max(pace.walk, u.on || u.path.length ? u.pace : 0) * 1.18;
-          let hd = u.trail ? inColumn(u, i * u.gap[0]).h : u.h;
+          tx += L * (mill * Math.sin(t * 0.55 * beat + 6 * R(m.id, 1)) + (R(m.id, 2) - 0.5) * 0.34 * wild);
+          ty += L * (mill * Math.sin(t * 0.47 * beat + 6 * R(m.id, 6)) + (R(m.id, 3) - 0.5) * 0.34 * wild);
+          let most = Math.max(pace.walk, u.on || u.path.length ? u.pace : 0, u.lead?.l.pace ?? 0) * (u.lead || u.settle ? 1.7 : 1.18);
+          let hd = u.trail ? inColumn(u, i * u.gap[0]).h : u.lead ? beside(u.lead.l, u.lead.off, u.lead.back + i * u.gap[0], now, L).h : u.h;
           // In a column whoever has a foe beside him turns to him.
-          if (u.trail) {
+          if (u.trail || u.sided !== undefined) {
             const foe = men.reduce<Man | null>((p, q) => (q.u.side !== u.side && q.died === Infinity && q.born <= t && Math.hypot(q.x - m.x, q.y - m.y) < Math.min(2.2 * L, p ? Math.hypot(p.x - m.x, p.y - m.y) : Infinity) ? q : p), null);
             if (foe) hd = headingTo(foe.x - m.x, foe.y - m.y);
           }
@@ -582,7 +791,7 @@ function workOut(s: Scene, b: Battle): Film {
             let to = m.way[m.leg]!;
             if (Math.hypot(to[0] - m.x, to[1] - m.y) < 1.5 * L && m.leg < m.way.length - 1) to = m.way[++m.leg]!;
             [tx, ty] = to;
-            most = pace.flee * (0.85 + 0.3 * H(m.id, 13));
+            most = pace.flee * (0.85 + 0.3 * R(m.id, 13));
           }
           const [ex, ey] = [tx - m.x, ty - m.y];
           const e = Math.hypot(ex, ey);
@@ -623,10 +832,10 @@ function workOut(s: Scene, b: Battle): Film {
       if (foe) {
         m.hit = t;
         const [lo, hi] = tempoOf(m.u).strike.every as Pair;
-        m.next = t + lo + (hi - lo) * H(m.id, k);
+        m.next = t + lo + (hi - lo) * R(m.id, k);
         foe.vx += ((foe.x - m.x) / L) * 5;
         foe.vy += ((foe.y - m.y) / L) * 5;
-      } else m.next = t + 0.4 * H(m.id, k);
+      } else m.next = t + 0.4 * R(m.id, k);
     }
     if ([...units.values()].some((u) => u.on && u.met <= t)) clash = [clash?.[0] ?? t, t];
     const x = new Float32Array(men.length * N);
@@ -640,7 +849,7 @@ function workOut(s: Scene, b: Battle): Film {
     frames.push(x);
   }
   for (const q of b.steps) if (q.do === "attack") for (const id of q.units) if (!reached.has(id)) problems.push(`${id} never reaches its foe: begin its attack earlier, or let it start nearer`);
-  return { from, men, frames, clash, problems };
+  return { from, men, frames, clash, touched, problems };
 }
 
 /** Worked out once for each battle as it stands: the editor resolves a scene again after every change, most of which leave its battles alone. */
@@ -654,7 +863,7 @@ export function battleFilms(s: Scene): Film[] {
     const key = JSON.stringify([b, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
     let film = films.get(key);
     if (!film) {
-      film = workOut(s, b);
+      film = ordered(s, b);
       if (films.size > 7) films.delete(films.keys().next().value!);
       films.set(key, film);
     }
