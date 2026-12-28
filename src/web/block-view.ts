@@ -9,6 +9,7 @@ import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks
 import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
+import type { LeaderStand } from "../scene/host.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
@@ -18,6 +19,9 @@ type Ctx = CanvasRenderingContext2D;
 
 /** Captions and names (docs/style.md: a dark plate with a bronze line and light text; names cream with a soft shadow). */
 const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)" };
+
+/** A leader's portrait: how tall it is for its width. */
+const LEADER = { tall: style.portraits.bust.size[1]! / style.portraits.bust.size[0]! };
 
 async function letters(): Promise<void> {
   for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"]] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
@@ -90,6 +94,23 @@ export class BlockView {
   /** The people whose portraits a scene shows: their pictures must be there before the first frame. */
   load(people: readonly string[]): Promise<void> {
     return this.r.load(people);
+  }
+  private readonly busts = new Map<string, Promise<ImageBitmap>>();
+  private readonly bust: Record<string, ImageBitmap> = {};
+  /** The people who lead an army on the campaign map: cut out, without a frame. */
+  async leaders(people: readonly string[]): Promise<void> {
+    await Promise.all(people.map(async (who) => {
+      let b = this.busts.get(who);
+      if (!b) {
+        const file = `data/portraits/${who}-bust.png`;
+        b = fetch(`/portraits/${who}-bust.png`).then((r) => (r.ok ? r.blob() : Promise.reject(new Error(`${r.status}`)))).then((x) => createImageBitmap(x)).catch((e: Error) => {
+          this.busts.delete(who);
+          throw new Error(`the portrait ${file} does not load: ${e.message}`);
+        });
+        this.busts.set(who, b);
+      }
+      this.bust[who] = await b;
+    }));
   }
   private input(campaign: string): RealmsInput {
     const input = this.world?.realms[campaign];
@@ -192,7 +213,7 @@ export class BlockView {
     ctx.drawImage(this.r.canvas, 0, 0, w, h);
     if (realms && m.spot) this.spot(ctx, realms, m.spot, u, [
       ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (2.2 * c.reach * u) / view.mpu] as const),
-      ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), 22 * u] as const),
+      ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), (plan.leaders.some((l) => l.of === `${q.group}/${q.index}`) ? 100 : 22) * u] as const),
     ]);
     this.moods(ctx, m, u, view);
     this.light(ctx, cities, u, view);
@@ -206,7 +227,9 @@ export class BlockView {
       const near = cities.reduce((k, c) => Math.max(k, c.lit * Math.min(1, Math.max(0, 1.2 - Math.hypot(t.x - c.x, t.y - c.y) / (5 * c.reach)))), 0);
       t.named *= 1 - 0.8 * Math.max(0, lamp - near);
     }
-    if (this.r.on.map && this.named) this.names(ctx, cities, towns, u);
+    const heads = plan.leaders.map((l) => this.head(l, view, u));
+    if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
+    for (const q of heads) this.lead(ctx, q, u);
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
@@ -282,8 +305,10 @@ export class BlockView {
   }
 
   /** The cities' names under them, then the towns' where there is room. Who holds a place shows in the ground around it. */
-  private names(ctx: Ctx, cities: CityStand[], towns: TownStand[], u: number): void {
-    const taken: [number, number, number, number][] = [];
+  private names(ctx: Ctx, cities: CityStand[], towns: TownStand[], u: number, heads: [number, number, number, number][]): void {
+    const taken: [number, number, number, number][] = [...heads];
+    /** How far a name is from what stands there already: it fades before it runs into it. */
+    const room = (box: [number, number, number, number], from: typeof taken) => Math.min(1, Math.max(0, from.reduce((k, b) => Math.min(k, Math.max(b[0] - box[2], box[0] - b[2], b[1] - box[3], box[1] - b[3])), Infinity) / (4 * u)));
     const write = (text: string, x: number, y: number, size: number, colour: string, apart: number) => {
       ctx.font = `700 ${size}px Cinzel`;
       (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${apart * size}px`;
@@ -297,10 +322,12 @@ export class BlockView {
       return ctx.measureText(text).width;
     };
     for (const c of cities) {
-      const up = c.shown * c.named;
-      if (up < 0.01) continue;
       const [x, y] = this.px([c.x, c.y - 1.3 * c.reach]);
       const size = [16.5, 14, 12.5][c.rank - 1]! * u;
+      // A city's name gives way only to who stands before it.
+      const half = 0.36 * size * c.label.length;
+      const up = c.shown * c.named * room([x - half, y, x + half, y + 1.1 * size], heads);
+      if (up < 0.01) continue;
       ctx.save();
       ctx.globalAlpha = up;
       const wide = write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
@@ -315,9 +342,7 @@ export class BlockView {
       (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${0.05 * size}px`;
       const half = ctx.measureText(t.label).width / 2;
       const box: [number, number, number, number] = [x - half, y, x + half, y + 1.1 * size];
-      // A name fades before it runs into another one.
-      const free = taken.reduce((k, b) => Math.min(k, Math.max(b[0] - box[2], box[0] - b[2], b[1] - box[3], box[1] - b[3])), Infinity);
-      const alpha = t.named * Math.min(1, Math.max(0, free / (4 * u)));
+      const alpha = t.named * room(box, taken);
       if (alpha < 0.01) continue;
       ctx.save();
       ctx.globalAlpha = alpha;
@@ -325,6 +350,52 @@ export class BlockView {
       ctx.restore();
       taken.push(box);
     }
+  }
+
+  /** Where a leader's portrait stands on the picture: his foot, his width, and the box that names keep clear of. */
+  private head(l: LeaderStand, view: View, u: number): { l: LeaderStand; x: number; y: number; w: number; h: number; box: [number, number, number, number] } {
+    const [x, y] = this.r.px(l.x, l.y, l.z);
+    const w = (l.side / view.mpu) * u;
+    const h = w * LEADER.tall;
+    return { l, x, y, w, h, box: [x - w / 2, y - h - 34 * u, x + w / 2, y] };
+  }
+  /** Who leads an army: his portrait stands on the ground at its head, his name and the number of his men over him. */
+  private lead(ctx: Ctx, { l, x, y, w, h }: ReturnType<BlockView["head"]>, u: number): void {
+    const face = this.bust[l.person];
+    if (!face) throw new Error(`the portrait of ${l.person} is not loaded`);
+    ctx.save();
+    ctx.globalAlpha = l.alpha;
+    // The ground he stands on: a soft dark spot, so that he belongs to the land and not to the glass.
+    ctx.save();
+    ctx.translate(x, y - 0.03 * h);
+    ctx.scale(1, 0.24);
+    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 0.58 * w);
+    g.addColorStop(0, "rgba(10, 8, 10, 0.62)");
+    g.addColorStop(1, "rgba(10, 8, 10, 0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(-0.6 * w, -0.6 * w, 1.2 * w, 1.2 * w);
+    ctx.restore();
+    ctx.imageSmoothingQuality = "high";
+    ctx.shadowColor = "rgba(8, 6, 8, 0.8)";
+    ctx.shadowBlur = 5 * u;
+    ctx.drawImage(face, x - w / 2, y - h, w, h);
+    ctx.shadowBlur = 0;
+    ctx.textAlign = "center";
+    ctx.lineJoin = "round";
+    const write = (text: string, at: number, size: number, colour: string, font: string) => {
+      ctx.font = `${font.replace("%", `${size}px`)}`;
+      (ctx as Ctx & { letterSpacing: string }).letterSpacing = `${0.05 * size}px`;
+      ctx.lineWidth = 0.26 * size;
+      ctx.strokeStyle = "rgba(12, 9, 10, 0.86)";
+      ctx.strokeText(text, x, at);
+      ctx.fillStyle = colour;
+      ctx.fillText(text, x, at);
+    };
+    const [a, b] = [(11 + 5 * l.large) * u, (10 + 4 * l.large) * u];
+    const top = y - h + 0.01 * h;
+    if (l.number) write(l.number, top - 0.25 * b, b, INK.name, '500 % "Alegreya Sans"');
+    write(l.name.toUpperCase(), top - (l.number ? 1.4 * b : 0) - 0.2 * a, a, "#f1d79a", "700 % Cinzel");
+    ctx.restore();
   }
 
   /** Danger darkens the picture's edges round its place, relief lights it; night is the renderer's own light. */

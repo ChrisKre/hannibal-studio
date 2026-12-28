@@ -64,6 +64,14 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     out.push({ id: `groups/${g.id}`, what: `${g.element}${g.for ? ` (${g.for})` : ""} · ${g.id}${g.element === "counter.hero" ? " · Gesicht und Leibwache sind geraten" : ""}`, sure, facts: g.facts ?? [], ...(why ? { why } : {}), shape: { ground: marks.map((k) => [k.x, k.y] as Pair) } });
   }
 
+  // An army of small men with its leader: what of it nobody handed down.
+  for (const g of f.groups) {
+    const marks = m.marks.filter((k) => k.group === g.id && k.alpha > 0.05);
+    if (!g.men || !marks.length || (m.troops !== "men" && !g.leader)) continue;
+    const what = [...(g.leader ? ["das Gesicht des Feldherrn"] : []), ...(m.troops === "men" ? ["Haufen, Reiter und wer wo geht"] : [])].join(", ");
+    out.push({ id: `groups/${g.id}/look`, what: `Geraten: ${what} · ${g.id}`, sure: "invented", facts: [], shape: { ground: marks.map((q) => [q.x, q.y] as Pair) } });
+  }
+
   // How many blocks an army has on the campaign map: a number the sources give, or a sign that says it is none.
   for (const g of f.groups) {
     const marks = m.marks.filter((k) => k.group === g.id && k.alpha > 0.05);

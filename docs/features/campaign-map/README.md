@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | **Still open** | [proposal.md](proposal.md): signs for the story, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
@@ -15,7 +15,8 @@
 One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
 
 - **Rome and Carthage are about 5 % of the picture's width,** other cities less, by their historical importance, and all are drawn half as tall again as true to scale, so that the high camera sees their walls. A city keeps its share of the picture while the camera moves, and may grow by a third for a moment when the narrator speaks about it.
-- **One block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../encounters/formats.md#how-many-blocks)).
+- **A small man of an army is 0.85 % tall and stands for 250 men,** its commander's portrait 10 % wide, or 6.2 % beside others ([below](#the-army-and-its-commander)).
+- **Shown as blocks, one block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../encounters/formats.md#how-many-blocks)).
 - The numbers stand in `data/block-style.json`, `campaign`.
 
 ## Realms and borders
@@ -34,6 +35,24 @@ One order of size: capital, large city, army, town, village, tree. Each is clear
 3. **Large arrows** only for plans and overviews.
 
 At sea the same holds: a few ships, a dashed wake behind them.
+
+## The army and its commander
+
+![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column](evidence/army-and-commander.jpg)
+
+**The commander stands on the map himself**, cut out and without a frame, with his name and the number of his men over him. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
+
+- **Loose is the normal way.** Bands of about 17 go in three columns that spread in open land and close at a sharp bend and at the end; riders range ahead and beside them and sweep out once at a longer halt. At the halt the bands camp round the commander.
+- **Closed is for a moment of the story:** a pass, or a foe nearby. The army stands in one square, leaves it rank by rank as one column and forms again. The change takes about four seconds.
+- **Nobody jumps.** Every man walks the way of the army with a delay of his own, from his place in the last halt to his place in the next.
+- **Nobody stands in the sea.** An army on a coast camps inland, and draws in where its way runs along the water.
+- **When the number falls,** the lost fall behind one after another, tip over and are gone after two seconds; those who leave walk to their place.
+- **Numbers no source gives** stay the plain slab, and fewer than 1,000 men are a handful of five, whose size says nothing.
+- **A scene without it** keeps its counted blocks; a commander can stand with those too. How to write it: [scenes](../scenes/formats.md#scenes-contentscenesidjson), `men`, `orders`, `leader`, `troops`.
+
+**What is a guess:** the face; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
+
+**Portraits exist for Hannibal and Publius Scipio.** A new one is an entry in `data/block-style.json`, `portraits.people`, and one run of `scratch/blocks/portrait.py`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/block-view.ts` (the portrait).
 
 ## Cities
 

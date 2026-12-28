@@ -47,8 +47,10 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 ## The campaign map
 
-- **One block stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
-- An army carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
+- **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
+- **Who leads an army stands on the map himself:** his portrait, cut out and without a frame, large while the story is about him. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal; others get a round piece with a name. [28 Dec][28m]
+- **His men are small, one for 250.** They go in loose bands; a scene can ask for the closed column. The army told about is shown whole, the others small and quiet. [28 Dec][28m]
+- An army shown as blocks carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
 - A city changes only through an event of the story that names its fact. [28 Dec][28a]
@@ -142,6 +144,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what
 [28k]: decisions/2026-12.md#28-december-2026-2128-three-looks-for-troops
 [28j]: decisions/2026-12.md#28-december-2026-1953-small-towns-as-a-few-houses

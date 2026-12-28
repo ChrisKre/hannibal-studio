@@ -4,7 +4,7 @@ python3 scratch/blocks/portrait.py [PERSON…]      (needs pillow, numpy)
 
 What it does stands in data/block-style.json, "portraits": the picture (`from`, in the project files), the square of it that
 shows close up (`near`) and on the campaign map (`far`), the side whose colour lies behind the head. A new person is a new
-entry there and one run.
+entry there and one run. `bust` is the same person without square and frame, for the head of an army on the campaign map.
 """
 import json, os, sys
 import numpy as np
@@ -50,7 +50,22 @@ def draw(who, view):
     print(path)
 
 
+def bust(who):
+    """Head and shoulders without a background, running out at the lower edge."""
+    p, b = P["people"][who], P["bust"]
+    cut = Image.open(os.path.join(FILES, p["from"])).convert("RGBA")
+    (w, h), (left, top, wide) = b["size"], b["box"]
+    n = wide * cut.width
+    box = (round(left * cut.width), round(top * cut.width), round(left * cut.width + n), round(top * cut.width + n * h / w))
+    pic = np.array(cut.crop(box).resize((w, h), Image.LANCZOS)).astype(float)
+    pic[..., 3] *= np.clip((h - np.arange(h)) / (b["fade"] * h), 0, 1)[:, None]
+    path = os.path.normpath(os.path.join(ROOT, "data", "portraits", f"{who}-bust.png"))
+    Image.fromarray(pic.astype("uint8")).quantize(255, method=Image.Quantize.FASTOCTREE).save(path, optimize=True)
+    print(path)
+
+
 if __name__ == "__main__":
     for who in sys.argv[1:] or P["people"]:
         for view in ("near", "far"):
             draw(who, view)
+        bust(who)

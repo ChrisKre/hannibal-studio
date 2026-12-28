@@ -1,0 +1,127 @@
+/**
+ * The small men of the campaign map (#417): one for 250, each on a way of his own; nobody jumps, nobody stands in the
+ * sea; the same second gives the same men; a leader's portrait goes with them.
+ */
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import type { Footing } from "../src/scene/block-ground.ts";
+import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
+import type { Men } from "../src/scene/counts.ts";
+import { closedAt, outline } from "../src/scene/host.ts";
+import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
+
+const WIDE = 1e6;
+const open: Footing = { map: true, height: () => 0, shore: () => 12800 };
+/** The sea lies south of a coast that runs just below the army's way, with a bay in it; as on the real map its distance ends at 12.8 km. */
+const coast: Footing = { map: true, height: () => 0, shore: (x, y) => Math.max(-12800, Math.min(12800, y + 25000 - 20000 * Math.exp(-((x / 60000) ** 2)))) };
+const script: Script = { title: "T", language: "de", beats: [{ id: "a", text: Array(80).fill("Wort").join(" "), see: "…", without_fact: "label" }] };
+const file = (men: Men[], more: Partial<Group> = {}, keys?: unknown[]): SceneFile =>
+  ({
+    format: 1, title: "T", script: "t", stage: "campaign", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "…" },
+    places: { hanno: { at: [-200000, 90000], why: "…" } },
+    camera: [{ at: "a", look: [0, 0], width_km: WIDE / 1000 }], moods: [], texts: [], falls: [], flashes: [], arrows: [],
+    troops: [{ at: "a", look: "men" }],
+    groups: [{ id: "h", element: "counter.column", side: "carthage", for: "x", count: 1, basis: "invented", men, keys: keys ?? [{ at: "a", line: [[-300000, 0], [-300000, 0]], alpha: 1 }, { at: "a +3", seconds: 20, line: [[250000, 0], [250000, 0]] }], ...more }],
+  }) as unknown as SceneFile;
+const army = (...a: Parameters<typeof file>) => resolve(file(...a), script, null);
+type S = ReturnType<typeof army>;
+const men = (s: S, t: number, on = open) => marching(s, s.file.groups[0]!, momentOf(s, t).marks[0]!, t, WIDE, on);
+const MEN: Men[] = [{ at: "a", foot: 40000, horse: 6000, assume: "test" }];
+const LOSE: Men[] = [{ at: "a", foot: 40000, horse: 6000, elephants: true, assume: "test" }, { at: "a +8", seconds: 3, foot: 30000, horse: 5000, elephants: true, assume: "test", leave: [{ foot: 5000, to: "hanno", stay: true, why: "test" }] }];
+const both = (["loose", "closed"] as const).map((order) => ({ orders: [{ at: "a", order }] }));
+
+test("Men on the map: one for 250, in both orders; a handful for few; a plain slab where nobody knows", () => {
+  for (const o of both) {
+    const m = men(army(MEN, o), 1);
+    assert.deepEqual([m.filter((q) => !q.horse).length, m.filter((q) => q.horse).length], [160, 24]);
+  }
+  assert.equal(men(army([{ at: "a", few: true, assume: "test" }]), 1).length, 5);
+  const slab = planAt(army([{ at: "a", unknown: true, assume: "test" }]), open, 1).blocks.filter((b) => b.side !== "trodden");
+  assert.deepEqual([slab.length, slab[0]!.act], [1, undefined]);
+  const p = planAt(army(MEN), open, 1);
+  assert.equal(p.blocks.filter((b) => b.act?.tall).length, 184);
+  assert.ok(p.units.length < 200, "woods keep clear of some of them, not of all");
+});
+
+test("Men on the map: nobody jumps, and all of them walk no faster than about twice the army", () => {
+  for (const o of [...both, { orders: [{ at: "a +8", order: "closed" as const }] }]) {
+    const s = army(MEN, o);
+    const pace = 550000 / 20 * 1.5;
+    let last = new Map(men(s, 0).map((q) => [q.id, q]));
+    const fast = new Set<number>();
+    for (let t = 0.1; t < 39; t += 0.1) {
+      const now = new Map(men(s, t).map((q) => [q.id, q]));
+      for (const [id, q] of now) {
+        const v = Math.hypot(q.x - last.get(id)!.x, q.y - last.get(id)!.y) / 0.1;
+        assert.ok(v < 3 * pace, `man ${id} at ${t.toFixed(1)}: ${(v / pace).toFixed(1)} times the army's fastest`);
+        if (v > 2 * pace) fast.add(id);
+      }
+      last = now;
+    }
+    assert.ok(fast.size < 0.1 * 184, `${fast.size} men hurry`);
+  }
+});
+
+test("Men on the map: along a coast nobody walks or camps in the sea; the way itself may run close to it", () => {
+  for (const o of both) {
+    const s = army(MEN, o);
+    for (let t = 0.5; t < 39; t += 0.5) {
+      const wet = men(s, t, coast).filter((q) => coast.shore(q.x, q.y) < -1500);
+      assert.equal(wet.length, 0, `${o.orders[0]!.order} at ${t}: ${wet.length} in the sea`);
+    }
+  }
+});
+
+test("Men on the map: the same second gives the same men, whatever was asked before", () => {
+  const [a, b] = [army(LOSE), army(LOSE)];
+  const seconds = [1, 7, 9, 14, 30];
+  const first = seconds.map((t) => men(a, t));
+  for (const [i, t] of [...seconds.entries()].reverse()) assert.deepEqual(men(b, t), first[i]);
+});
+
+test("Men on the map: some leave for their place and stay, the lost fall behind and vanish, one elephant is a sign", () => {
+  const s = army(LOSE);
+  const falling = men(s, 10).filter((q) => q.low > 0).length;
+  assert.ok(falling > 0);
+  const late = men(s, 35);
+  assert.equal(late.filter((q) => q.id < 0).length, 1);
+  assert.equal(late.filter((q) => q.low > 0).length, 0);
+  assert.equal(late.filter((q) => q.id >= 0 && Math.hypot(q.x + 200000, q.y - 90000) < 60000).length, 20);
+  assert.equal(late.filter((q) => q.id >= 0).length, 120 + 20 + 20);
+});
+
+test("Men on the map: an army walks loose unless said, and changes over some seconds", () => {
+  const s = army(MEN, { orders: [{ at: "a +10", order: "closed" }] });
+  const g = s.file.groups[0]!;
+  assert.deepEqual([closedAt(s, g, 5), closedAt(s, g, 20)], [0, 1]);
+  assert.ok(closedAt(s, g, 12) > 0.2 && closedAt(s, g, 12) < 0.8);
+  // Closed it is a narrow column on the way, loose it is broad.
+  const broad = (t: number, o: (typeof both)[number]) => Math.max(...men(army(MEN, o), t).map((q) => Math.abs(q.y)));
+  assert.ok(broad(13, both[1]!) < 0.6 * broad(13, both[0]!));
+});
+
+test("Leaders: the portrait goes with the army, large, small or not at all, with the men's number", () => {
+  const s = army(LOSE, { leader: { person: "hannibal", keys: [{ at: "a +5", show: "small" }, { at: "a +25", show: "hidden" }] } });
+  const at = (t: number) => planAt(s, open, t).leaders[0];
+  assert.deepEqual([at(2)!.name, at(2)!.number, Math.round(at(2)!.side)], ["Hannibal", "46.000 Mann", 100000]);
+  assert.deepEqual([Math.round(at(10)!.side), at(15)!.number], [62000, "35.000 Mann"]);
+  assert.equal(at(27), undefined);
+  assert.equal(at(12)!.x, momentOf(s, 12).marks[0]!.x);
+  const box = outline(men(s, 2), at(2)!)!;
+  assert.ok(box.x[0] < -300000 && box.x[1] > -300000 && box.y[1] >= 100000);
+  // As counted blocks the army has its leader too.
+  const f = file(MEN, { leader: { person: "hannibal" } });
+  assert.equal(planAt(resolve({ ...f, troops: [] }, script, null), open, 2).leaders.length, 1);
+});
+
+test("Armies: what cannot be read is refused", () => {
+  const no = (more: Partial<Group>, why: RegExp, m: Men[] = MEN) => assert.throws(() => army(m, more), why);
+  no({ leader: { person: "nobody" } }, /no portrait of "nobody"/);
+  no({ leader: { person: "publius-scipio" } }, /on side "rome"/);
+  no({ leader: { person: "hannibal", keys: [{ at: "a", show: "huge" as "large" }] } }, /cannot be "huge"/);
+  no({ orders: [{ at: "a", order: "neat" as "loose" }] }, /no order "neat"/);
+  no({ orders: [{ at: "a +2", order: "closed" }, { at: "a +1", order: "loose" }] }, /comes after the one before it/);
+  assert.throws(() => resolve({ ...file(MEN), groups: [{ ...file(MEN).groups[0]!, men: undefined, leader: { person: "hannibal" } }] } as unknown as SceneFile, script, null), /says its "men"/);
+  assert.match(notInBlocks(file(MEN, { leader: { person: "hannibal" } }), 25)!, /campaign map only/);
+  assert.equal(notInBlocks(file(MEN, { leader: { person: "hannibal" } }), 500), null);
+});

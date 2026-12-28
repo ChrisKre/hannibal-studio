@@ -15,13 +15,13 @@ export interface Assets {
   blocks: BlockView;
   /** This rung all through, whatever the time track says. */
   light?: Moment["light"]["rung"];
-  /** Troops in this look all through, whatever the scene says. A campaign map has blocks only. */
+  /** Troops in this look all through, whatever the scene says. A campaign map has blocks and men, no mass. */
   troops?: Troops;
 }
 
 /** Draws the moment. `view` is the scene's camera unless the preview's or the editor's free camera replaces it. */
 export function drawFrame(ctx: CanvasRenderingContext2D, a: Assets, scene: Scene, m: Moment, scale: number, view: View = m.view): void {
   const light = a.light ? { ...m.light, rung: a.light, next: a.light, mix: 0 } : m.light;
-  const troops = a.troops && !a.blocks.map ? a.troops : m.troops;
+  const troops = a.troops && !(a.blocks.map && a.troops === "mass") ? a.troops : m.troops;
   a.blocks.draw(ctx, scene, { ...m, light, troops }, scale, view);
 }

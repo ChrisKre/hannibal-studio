@@ -212,6 +212,12 @@
       }
     }
   ],
+  "troops": [
+    {
+      "at": "auf-dem-fluss",
+      "look": "men"
+    }
+  ],
   "spotlights": [
     {
       "on": [
@@ -390,25 +396,34 @@
         "march-away-from-the-sea",
         "army-at-the-rhone"
       ],
-      "note": "Hannibal's army, one block for 1,000 men (docs/features/encounters/formats.md, How many blocks).",
+      "note": "Hannibal's army, one small man for 250, in loose bands, with Hannibal at its head (docs/features/campaign-map/README.md, The army and its commander). The bands, their number and who walks where are drawn, not handed down.",
+      "leader": {
+        "person": "hannibal",
+        "keys": [
+          {
+            "at": "rom",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "zum-ersten-mal",
+            "seconds": 0,
+            "show": "large"
+          }
+        ]
+      },
       "keys": [
         {
           "at": "was-noch-kommt",
           "line": [
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            },
-            {
-              "place": "crossing",
-              "shift": [
-                -3200,
-                -700
-              ]
-            }
+            [
+              50114,
+              372000
+            ],
+            [
+              50114,
+              372000
+            ]
           ],
           "alpha": 0
         },
@@ -1059,7 +1074,7 @@
       ]
     },
     {
-      "text": "1 Block = 1.000 Mann",
+      "text": "1 Figur = 250 Mann",
       "kind": "caption",
       "from": "der-aufbruch +1.2",
       "to": "der-aufbruch +8.5",
@@ -1075,8 +1090,8 @@
       "from": "der-aufbruch +4",
       "to": "der-aufbruch +10",
       "on": [
-        -390000,
-        60000
+        -400000,
+        150000
       ],
       "facts": [
         "army-at-the-ebro"
@@ -1088,8 +1103,8 @@
       "from": "der-aufbruch +21",
       "to": "der-aufbruch +28",
       "on": [
-        -40000,
-        90000
+        40000,
+        20000
       ],
       "facts": [
         "army-over-the-pyrenees"
@@ -1272,6 +1287,10 @@
         [
           -284866,
           -22020
+        ],
+        [
+          -268000,
+          8000
         ],
         [
           -229116,
