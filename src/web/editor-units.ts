@@ -50,6 +50,7 @@ export const UNITS_CSS = `
 #grips .wide{border-radius:4px;background:#8fd0ff}
 #grips .go{background:#ffd23a;width:26px;height:26px;margin:-13px 0 0 -13px;font-size:15px}
 #grips .more{width:12px;height:12px;margin:-6px 0 0 -6px;opacity:.75}
+#grips.on button{opacity:.3}
 #grips output{position:absolute;transform:translate(16px,-28px);background:#1b120aee;border:1px solid #ffd27a;border-radius:6px;padding:3px 8px;white-space:nowrap;pointer-events:none}
 `;
 
@@ -113,6 +114,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
     const move = (ev: PointerEvent) => {
       if (!moved && Math.hypot(ev.clientX - from[0], ev.clientY - from[1]) < 4) return;
       moved = true;
+      grips.classList.add("on");
       const text = on(place(ev));
       const r = wrap.getBoundingClientRect();
       [words.hidden, words.textContent] = [!text, text];
@@ -123,6 +125,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       for (const [k, f] of [["pointermove", move], ["pointerup", end], ["pointercancel", end]] as const) removeEventListener(k, f as EventListener);
       removeEventListener("keydown", stop, true);
       pulling = false;
+      grips.classList.remove("on");
       words.hidden = true;
       if (!moved || ev.type === "pointercancel") return clear();
       void drop(place(ev)).finally(clear);

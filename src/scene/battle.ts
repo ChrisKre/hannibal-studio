@@ -251,6 +251,8 @@ interface Unit {
   round?: boolean;
   /** Since when a foe is at its own side or rear. */
   sided?: number;
+  /** Half a block of it, with a little room round it (part). */
+  room?: Pair;
   /** Where along its front most fall. */
   spot?: number | undefined;
   /** The unit it goes at, where along that one's front, and since when it touches it. */
@@ -318,21 +320,33 @@ function roomInCircles(up: Man[], widest: number, L: number): void {
 }
 /** Half a block's length and width, with a little room round it. */
 const half = (m: Man): Pair => [0.525 * m.u.L, (0.525 * m.u.L * PIECES[m.u.piece]!.block[1]!) / PIECES[m.u.piece]!.block[0]!];
-/** Moves two blocks apart when they stand in one another, corners and all: along the way on which they cross least. */
-function part(p: Man, q: Man): void {
-  const [dx, dy] = [q.x - p.x, q.y - p.y];
-  const [a, b] = [half(p), half(q)];
+/**
+ * Moves two blocks apart when they stand in one another, corners and all: along the way on which they cross least. False
+ * when they do not. It runs millions of times for one battle, so it makes no lists; the order of its sums is part of the
+ * film, which must stay the same to the last bit.
+ */
+function part(p: Man, q: Man): boolean {
+  const [dx, dy, a, b] = [q.x - p.x, q.y - p.y, p.u.room!, q.u.room!];
   let [least, nx, ny] = [Infinity, 0, 0];
-  for (const h of [p.h, p.h + Math.PI / 2, q.h, q.h + Math.PI / 2]) {
-    const [x, y] = dir(h);
-    const reach = (e: Pair, g: number) => e[0] * Math.abs(Math.cos(g - h)) + e[1] * Math.abs(Math.sin(g - h));
+  for (let i = 0; i < 4; i++) {
+    const h = i === 0 ? p.h : i === 1 ? p.h + Math.PI / 2 : i === 2 ? q.h : q.h + Math.PI / 2;
+    const x = Math.cos(h);
+    const y = -Math.sin(h);
     const d = dx * x + dy * y;
-    const over = reach(a, p.h) + reach(b, q.h) - Math.abs(d);
-    if (over <= 0) return;
-    if (over < least) [least, nx, ny] = [over, d < 0 ? -x : x, d < 0 ? -y : y];
+    const over = a[0] * Math.abs(Math.cos(p.h - h)) + a[1] * Math.abs(Math.sin(p.h - h)) + (b[0] * Math.abs(Math.cos(q.h - h)) + b[1] * Math.abs(Math.sin(q.h - h))) - Math.abs(d);
+    if (over <= 0) return false;
+    if (over < least) {
+      least = over;
+      nx = d < 0 ? -x : x;
+      ny = d < 0 ? -y : y;
+    }
   }
   const by = 0.3 * least;
-  (p.x -= nx * by), (p.y -= ny * by), (q.x += nx * by), (q.y += ny * by);
+  p.x -= nx * by;
+  p.y -= ny * by;
+  q.x += nx * by;
+  q.y += ny * by;
+  return true;
 }
 
 const COLUMN_FILES = 2;
@@ -886,9 +900,17 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     // Two squares cannot touch past the sum of their half diagonals.
     const reach = 1.5 * widest;
     if (!free) roomInCircles(up, widest, L);
-    else for (let round = 0; round < 8; round++)
-      for (let i = 0; i < up.length; i++)
-        for (let j = i + 1; j < up.length && up[j]!.x - up[i]!.x < reach; j++) if (Math.abs(up[j]!.y - up[i]!.y) < reach) part(up[i]!, up[j]!);
+    else {
+      for (const m of up) m.u.room ??= half(m);
+      // Once nobody stands in anybody, another round would change nothing.
+      for (let round = 0, moved = true; round < 8 && moved; round++) {
+        moved = false;
+        for (let i = 0; i < up.length; i++) {
+          const p = up[i]!;
+          for (let j = i + 1; j < up.length && up[j]!.x - p.x < reach; j++) if (Math.abs(up[j]!.y - p.y) < reach && part(p, up[j]!)) moved = true;
+        }
+      }
+    }
     // Blows: whoever has a foe before him strikes, each at his own slow beat; the one struck is shaken.
     for (const m of up) {
       if (t < m.next || t >= m.flees) continue;

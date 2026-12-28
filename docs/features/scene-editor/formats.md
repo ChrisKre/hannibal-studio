@@ -11,8 +11,8 @@ A target is a path into the file, segments joined by `/`. In a list a segment ma
 | Operation | Fields | Does |
 |---|---|---|
 | `new` | `scene`, `value` (a whole scene file) | A new scene: the agent's first pass from a brief (#300). Refused if the scene exists or holds anything locked; undo and discard take it away again |
-| `move` | `target`, `to` (a place) or `by` (metres east, north) | A place's `at`, a camera key's `look`, a text's or flash's `on`, a text's `screen`, an arrow's two ends, a group key's `line` or `points` as a whole (a route key: its `shift`), or a whole group in every key and every place its intentions name (`start`, `at`, `via`) |
-| `retime` | `target`, `at`/`from`/`to`/`seconds`, or `by` seconds | Sets times, or shifts them and keeps them written as beat plus offset (`"zwei +1.5"`). A group shifts with all its keys, `afloat` spans and intentions (`from`, `to`, `contact`, `vanish.at`); an intention with its `contact` and `vanish.at`. A keyed list stays in time order |
+| `move` | `target`, `to` (a place) or `by` (metres east, north) | A place's `at`, a camera key's `look`, a text's or flash's `on`, a text's `screen`, an arrow's two ends, a battle as a whole, a unit of a battle where it starts or lands (`battles/N/units/ID`), the last place of a battle's march (`battles/N/steps/I`; these three only `by`), a group key's `line` or `points` as a whole (a route key: its `shift`), or a whole group in every key and every place its intentions name (`start`, `at`, `via`) |
+| `retime` | `target`, `at`/`from`/`to`/`until`/`contact`/`seconds`, or `by` seconds | Sets times, or shifts them and keeps them written as beat plus offset (`"zwei +1.5"`). A group shifts with all its keys, `afloat` spans and intentions (`from`, `to`, `contact`, `vanish.at`); an intention with its `contact` and `vanish.at`. A battle shifts with everything in it. A keyed list and a battle's `steps` stay in time order |
 | `replace` | `target` (`groups/ID`), `element`, `side?` | Draws the group as another catalogue element and keeps place, times, side and evidence. A counter drops `size`, and the note says so |
 | `key` | `target` (`camera`, `time`, `realms`, `moods`, `route/keys`, `snow/keys`, `groups/ID/keys`), `key` | Merges into the key with the same `at`, or puts it in time order |
 | `fight`, `volley` | `fight` / `volley` as in the scene file | Adds one |
@@ -24,7 +24,7 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 
 `src/studio/journal.ts` (`Studio`) applies operations as a **batch**, all or none, and writes each one to the journal with who made it (`owner` or `agent`), when, and each old and new value. The journal lives in `.studio/session/`, outside git: `journal.json` holds the applied entries and the undone ones, and `snapshot.json` holds each touched scene's text and sha256 from its first touch. With `skipLocked`, an agent's operations on what the owner locked are left out and listed, and the rest of the batch applies: the agent's later pass over a scene the owner adjusted. **Undo** takes back the last batch whole, and **redo** applies it again. In the editor, undo asks before it takes back a batch the agent made (`undo({ by })`), and every action carries the sha256 of the scene file the page last saw: the server refuses one that rests on an older file, so trying again after a lost answer never makes a change twice. The page asks the server every second or two, loads a scene that changed, and says who changed it. The checks and refusals stay English in the command line and the files; the editor says them in German through `src/studio/german.ts`, so a new message gets a line there. **Discard** writes every touched scene back as it began and ends the session. **History** lists the entries, by scene or by author. A scene changed from outside since the journal last wrote it is never overwritten unasked; only `discard --force` puts it back.
 
-**What the editor keeps.** The ground is worked out in a background worker (`src/web/block-worker.ts`) and kept while you edit; an edit only reads the scene again. Nothing drawn is saved to disk: `data/cache/painted` of the old look may be deleted. The sound is worked out in a thread of its own (`src/sound/thread.ts`), and so are the checks after an edit (`src/studio/checks.ts`).
+**What the editor keeps.** The ground is worked out in a background worker (`src/web/block-worker.ts`) and kept while you edit; an edit only reads the scene again. A fight that changed is worked out in a worker of its own (`src/web/films.ts`) and kept, so taking a step back shows at once; a reason or a lock asks for no new one. Nothing drawn is saved to disk: `data/cache/painted` of the old look may be deleted. The sound is worked out in a thread of its own (`src/sound/thread.ts`), and so are the checks after an edit (`src/studio/checks.ts`).
 
 **Studio tools** (#298): `npm run studio -- list`, `inspect SCENE [TARGET] [--at S]`, `op BATCH.json [--dry] [--note TEXT] [--skip-locked]`, `ready SCENE…` (whether the scene may go to the owner: the check, pace, ground on the built stage, one empire in one colour; and whether its brief is approved), `history`, `undo`, `redo`, `discard`, `check SCENE…`, `still SCENE S…` (into `renders/studio/`), `clip SCENE FROM TO [--fps N]` (frames and an mp4 where ffmpeg is). A batch is a list of operations, or `{ "note", "ops" }`. It applies as the agent's, all or none, then pace and ground are checked on what changed. You review the agent's batches with `history` before you keep the session. `--who owner` needs the owner's own terminal. `node src/studio/mcp.ts` serves the same tools to an agent over MCP (stdio). Through it everything is the agent's, so it can never unlock or change what the owner locked. Register it with `claude mcp add studio -- node src/studio/mcp.ts`.
 
@@ -40,13 +40,28 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 | `GET /takes?scene=ID`, `GET /takes/scene?scene=ID&set=SET&label=A` | The agent's takes of a scene, and the scene as one take leaves it |
 | `POST /session/pick` `{ set, picks }` | Applies the owner's picks, as `studio -- pick` |
 | `POST /session/keep` `{ why? }` | Hands in; `why` goes on each correction |
+| `POST /water` `{ stage, points, mpu }` | `{ at }`: the first of these places that is water, or null |
 | `GET /notes?in=scenes/ID`, `POST /notes?in=…` | The notes ([below](#notes-for-the-agent-contentnotes)) |
 
 What the owner refuses or picks is not locked by it, unlike what he changes by hand.
 
 ## Units of a fight and their deeds
 
-A unit of a battle is a thing of its own on the page: `battles/N/units/ID`, belonging to `groups/ID`. It can be selected and noted, not yet changed.
+A unit of a battle is a thing of its own on the page: `battles/N/units/ID`, belonging to `groups/ID`. The editor changes it through the operations above; `src/studio/unit-ops.ts` makes them, one batch for one pull:
+
+| By hand | Operation |
+|---|---|
+| Move a unit | `move` on the unit; where a march led it there, on the march: all who marched together move together |
+| Turn it | `set facing` on the unit, on its landing or on its march |
+| Front, kind of troops | `set files`, `set piece` on the unit, for the whole battle |
+| A new way, or another one | `add` a `march` to `steps`; `set to` on the march |
+| How it takes the bends | `set bends`; from one of its places on, the march is cut in two |
+| A bar, or one of its ends | `retime` on the step, the meeting (`contact`) or the end it follows from. A march keeps its pace, so its end moves the whole march |
+| Give way, push | `add` a `give` step with `why` |
+| Withdraw, flee | `add` to `ends` with `why`; an earlier end of the same unit goes |
+| One unit for itself | It is taken out of the step or end and gets a copy of its own |
+
+Units, steps, meetings and ends may carry `locked`, steps and ends also `why`. A locked `ends`, `give` or `flee` without `why` is an error of the check. A deed that only the battle's version makes has no line in the file, so its bar cannot be pulled. Units that would stand in one another where the file puts them are named by the check too (`crowded` in `src/scene/unit-hand.ts`).
 
 `battleDeeds(scene, N)` in `src/scene/deeds.ts` says what each unit does from when to when: `stand`, `land`, `march`, `attack`, `fight`, `push`, `give`, `flee`. It reads the steps the battle is worked out from and who touched whom, and writes nothing. The deeds of a unit follow each other without a gap. Ground given or gained of less than a quarter of a block is left out, because nobody sees it.
 

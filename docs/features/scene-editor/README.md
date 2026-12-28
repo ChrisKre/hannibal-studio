@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | The first of three steps is built: you find things, replay a sentence, click units in a fight, leave notes for the agent and compare what it changed. **No real scene has been corrected with it from start to finish yet.** Moving units in a fight and drawing paths are not built |
+| **State** | Two of three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do. **No real scene has been corrected with it from start to finish yet.** Making a fight by ending a path on the enemy is not built |
 | **Still open** | [proposal.md](proposal.md): what comes next, in which order, and the questions left |
 | **Decided in** | [decisions](../../decisions.md#the-scene-editor) |
 
@@ -28,6 +28,10 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Tell the agent what is wrong | N, then click the spot and write a sentence. "Notizen" sends all notes together and shows the answers; you say "Passt" or "Passt nicht" |
 | See what the agent changed | "Offen": each changed thing before and after, at the same second, and "Ablehnen". Several proposals of the agent are compared the same way |
 | Move something that is not in a fight | Drag it. A group moves as a whole; with Alt only at this second |
+| Move, turn or widen a unit in a fight | Click it, then drag it. The round handle behind it turns it, the two blue ones make its front wider or narrower |
+| Send units on a way | Pull the yellow arrow; while you pull you read how far it is and when they arrive. Shift + click takes more units along. Then drag the numbered places; the small dots between them make a bend; a double click takes a place out. Water is refused |
+| Say how they take a bend | "Kurven" at the right, for the whole way or from one of its places on: als Reihe schwenken, hintereinander, Front behalten, jede für sich |
+| Choose what a unit does in a fight, and when | Drag its bar on the timeline, or the bar's ends. At the right: weichen, vorstoßen, zurückziehen, fliehen, delete, another kind of troops, or "Nur diese Einheit für sich" when several do it together |
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
@@ -40,15 +44,19 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 **The timeline** shows the spoken sentences on top and below them what each unit does: halten, landen, marschieren, angreifen, kämpfen, drängen, weichen, fliehen. The strip above it is the whole scene; hatched parts are not in the film.
 
+![A way for three units, with a bend, and the menu that says how they take it](evidence/path.jpg)
+
+**When a unit has handles.** It has them as long as it stands where you or the agent put it, or on its way there. Once the fight decides where it stands, the panel says so and takes you to the last second you can move it. The front's width and the kind of troops hold for the whole fight. A change to a fight is worked out in the background; until then the picture shows the old state (15 to 60 seconds for the big fight on the Rhône in the cloud), and the next change waits for it.
+
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 
-**What it cannot do yet:** move, turn or widen a unit that is in a fight, draw a path, add or delete a thing, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
+**What it cannot do yet:** make a new fight or attack, let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
 
 - **The picture is the film's picture.** Editor, stills and film are drawn by the same code from the same scene file.
 - **What you change is locked,** and the agent leaves it alone.
-- **Nothing says something new by accident.** When you change a thing by hand that nothing backs, it asks for a reason; when a fact backs it, it asks whether that still holds.
+- **Nothing says something new by accident.** When you change a thing by hand that nothing backs, it asks for a reason; when a fact backs it, it asks whether that still holds. Who gives way or breaks in a fight always needs a reason or a fact.
 - **Every change is checked at once.** With an error, for example a ship on land, you cannot hand in.
 - **Nothing reaches `main` without a pull request.**
 - **Your corrections are kept as rules** for the next version of the scene.
@@ -63,6 +71,9 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Notes for the agent | `src/web/editor-notes.ts`, `src/studio/notes.ts` | [Notes](formats.md#notes-for-the-agent-contentnotes) |
 | Before and after, and the agent's proposals | `src/web/editor-changes.ts` | [Session](formats.md#what-changed-in-a-session-259) |
 | What each unit of a fight does, and when | `src/scene/deeds.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| Taking hold of a unit: where it stands, its way, which line of the file a deed follows from | `src/scene/unit-hand.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| Its handles in the picture, and its panel | `src/web/editor-units.ts`, `editor-deeds.ts`; the steps they make: `src/studio/unit-ops.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| Working a fight out beside the page | `src/web/films.ts`, `battle-worker.ts` | |
 | When the film shows a scene | `src/scene/shown.ts` | |
 | German names of things | `src/studio/names.ts` | |
 | The server behind it | `src/studio/serve.ts` | |

@@ -918,9 +918,12 @@ export async function main(): Promise<void> {
   });
 
   /** Says when the editor draws without the graphics card, and draws less finely then. */
+  let toldSlow = false;
   const saysSlow = () => {
     if (assets.blocks.card) return say("slow", null);
     assets.blocks.ss = 1;
+    if (toldSlow) return;
+    toldSlow = true;
     say("slow", "Dieser Browser zeichnet ohne Grafikkarte, deshalb ist der Editor langsam. In Chrome unter Einstellungen › System „Grafikbeschleunigung verwenden“ einschalten.", "bad");
   };
   let loading = 0;
