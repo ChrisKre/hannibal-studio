@@ -1,0 +1,8 @@
+{
+  "fact": "livy-wall-of-packsaddles",
+  "hash": "174c479d365b0a73423b56fcd1233854b675e78bbeec13fc0154406d94322852",
+  "verdict": "supported",
+  "reason": "25.36.5-11 gives the bare hill, packsaddle wall, enemy's amazement, poles and captured camp.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

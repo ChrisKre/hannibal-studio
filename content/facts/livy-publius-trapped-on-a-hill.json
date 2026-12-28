@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Publius Scipio went out secretly with light troops to look at the country, was noticed by the enemy, and would have been overwhelmed in the open plain if he had not seized a hill; he was surrounded there until his brother came and freed him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-41",
+      "words": "P. Scipio cum expeditis clam profectus ad loca circa visenda haud fefellit hostes"
+    },
+    {
+      "source": "livy-latin-24-41",
+      "words": "adventu fratris obsidione eximitur"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "One Scipio is trapped on a hill, the other gets him out",
+  "status": "compared",
+  "compared": {
+    "hash": "ed144b6396bce8452dd5333221e2f06a5612527f640ff81a0b7c885be0a7feb9"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Livy reports two versions of Gnaeus Scipio's death: some said he fell on the hill in the first attack, others that he fled with a few men to a tower near the camp, whose doors the enemy burned down, and that he was killed there with everyone inside",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-25-36",
+      "words": "alii in tumulo primo impetu hostium caesum tradunt, alii cum paucis in propinquam castris turrim perfugisse"
+    }
+  ],
+  "hook": "On the hill, or in a burning tower?",
+  "status": "compared",
+  "compared": {
+    "hash": "20cf4b1d3939bb212be307c9f5152a84a321b0ce104e4cc7e6099972e540ed3f"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hannibal sent Muttines, a Libyphoenician whom he had trained himself, to Sicily to take the place of Hippocrates; with Numidian horsemen he raided the enemy's land and helped Carthage's friends, until his name was known all over the island",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-40",
+      "words": "Libyphoenicum generis Hippacritanus"
+    },
+    {
+      "source": "livy-latin-25-40",
+      "words": "sub Hannibale magistro omnis belli artes edoctus"
+    },
+    {
+      "source": "livy-latin-25-40",
+      "words": "brevi tempore totam Siciliam impleret nominis sui"
+    }
+  ],
+  "hook": "A pupil of Hannibal keeps the war in Sicily alive",
+  "status": "compared",
+  "compared": {
+    "hash": "1be9a1d596133fb1123293f9b353dc1d01aafb52c328787d91e08bbfcb8b8f57"
+  }
+}

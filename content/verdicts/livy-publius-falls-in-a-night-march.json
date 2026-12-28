@@ -1,0 +1,8 @@
+{
+  "fact": "livy-publius-falls-in-a-night-march",
+  "hash": "aaa4ca522ed27d253f4f602e7875c5d2c34653bd0264e04cf9fa3ab0bc42429b",
+  "verdict": "supported",
+  "reason": "25.34 [6]-[8] gives Indibilis and midnight; [9]-[11] three enemies and lance; [14] nightfall.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

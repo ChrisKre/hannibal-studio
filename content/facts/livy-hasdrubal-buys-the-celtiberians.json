@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal, who knew the peoples of Spain well, secretly offered the Celtiberian leaders a large sum just to go home; they took up their standards and left, saying that a war at home called them, and Gnaeus was too weak without them to fight or to reach his brother",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-33",
+      "words": "paciscitur magna mercede cum Celtiberorum principibus ut copias inde abducant"
+    },
+    {
+      "source": "livy-latin-25-33",
+      "words": "domestico se avocari bello"
+    },
+    {
+      "source": "livy-latin-25-33",
+      "words": "nec se aut parem sine illis hosti esse aut fratri rursus coniungi vidit posse"
+    }
+  ],
+  "hook": "Hasdrubal pays an army to go home",
+  "status": "compared",
+  "compared": {
+    "hash": "064d2a0045f553bea0c0f2d5b9b182db889361f03226ded036287015e7f59c99"
+  }
+}

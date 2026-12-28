@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the senate found Marcius' deeds splendid, but many were offended that he signed his letter as if he held a command from the state; generals chosen by armies were a bad example; the senate put the question off, and its answer left out his title so as not to decide it in advance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-2",
+      "words": "res gestae magnificae senatui visae"
+    },
+    {
+      "source": "livy-latin-26-2",
+      "words": "rem mali exempli esse imperatores legi ab exercitibus"
+    },
+    {
+      "source": "livy-latin-26-2",
+      "words": "adscribi autem propraetori L. Marcio non placuit"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "The senate admires his deeds and leaves out his title",
+  "status": "compared",
+  "compared": {
+    "hash": "aec04c4c0ce9d7685a93d47ee37aee8d60a178b68e31a51a400bdb041321f0e0"
+  }
+}

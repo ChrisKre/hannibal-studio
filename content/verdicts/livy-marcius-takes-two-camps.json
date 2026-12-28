@@ -1,0 +1,8 @@
+{
+  "fact": "livy-marcius-takes-two-camps",
+  "hash": "6529aa630e4600c4d4bed4ae642c279634dd18fc4cc83c8f3f1ef18163e16b17",
+  "verdict": "supported",
+  "reason": "25.39 [1]-[3] gives ambush and first camp; [8]-[11] the second, by night and day.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

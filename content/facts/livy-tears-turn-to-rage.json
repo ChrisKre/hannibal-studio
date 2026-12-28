@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when Hasdrubal, son of Gisgo, came to finish off the rest, Marcius' men wept and called on their dead generals by name; then the trumpets sounded, their grief turned to rage, they ran out of the gates and drove back an enemy who had come on carelessly",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-37",
+      "words": "flere omnes repente et offensare capita"
+    },
+    {
+      "source": "livy-latin-25-37",
+      "words": "suum quisque nominatim ducem implorare"
+    },
+    {
+      "source": "livy-latin-25-37",
+      "words": "verso repente in iram luctu discurrunt ad arma"
+    }
+  ],
+  "hook": "They weep for their generals, then they charge",
+  "status": "compared",
+  "compared": {
+    "hash": "cd994ec2fc5b5b511b785092ff76f65883ceda6195a0fffb39924b61436ac440"
+  }
+}

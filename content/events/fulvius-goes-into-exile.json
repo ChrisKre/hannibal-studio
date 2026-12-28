@@ -1,0 +1,22 @@
+{
+  "title": "Fulvius is tried for his lost army and goes into exile",
+  "facts": [
+    "livy-fulvius-on-trial"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "herdonea-first-battle"
+  ],
+  "before": [
+    "capua-falls"
+  ]
+}

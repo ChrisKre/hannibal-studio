@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Gnaeus' men were caught on a bare hill, with nothing to cut for a palisade and ground too hard to dig, and built a wall out of packsaddles and baggage; the enemy stood amazed at first, then pushed it aside with poles and took the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-36",
+      "words": "clitellas inligatas oneribus velut struentes ad altitudinem solitam circumdabant"
+    },
+    {
+      "source": "livy-latin-25-36",
+      "words": "munitionis facies nova primo eos velut miraculo quodam tenuit"
+    },
+    {
+      "source": "livy-latin-25-36",
+      "words": "trudibus cum amoliti obiecta onera"
+    }
+  ],
+  "hook": "The last wall of Gnaeus Scipio is made of packsaddles",
+  "status": "compared",
+  "compared": {
+    "hash": "9ca3a727910cefef6d4493b358244e4c1bf4494670b2545f21a3b8f34cf3cade"
+  }
+}

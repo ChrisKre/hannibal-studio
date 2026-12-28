@@ -1,0 +1,8 @@
+{
+  "fact": "livy-gnaeus-wounded-at-munda",
+  "hash": "9fe377ae74af6ee2cf655c1f01e992d3b0504371a70a6ba48c62c7d53f5b9720",
+  "verdict": "supported",
+  "reason": "24.42 [2]-[3] gives wound, retreat and untaken camp; [5] the litter in the next battle.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

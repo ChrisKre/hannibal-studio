@@ -1,0 +1,8 @@
+{
+  "fact": "livy-soldiers-elect-marcius",
+  "hash": "c5a29c98b8ee7dac6d734d5c3e3e78fe44be05d1b5d6171bcf27abb3d28171a4",
+  "verdict": "supported",
+  "reason": "25.37.2-6 gives his origin, training, gathered army and unanimous election; 25.37.12 the dead generals.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-scipios-divide-their-army",
+  "hash": "09251c84fcbaa1ea3695cf4a7e7a2e6eeed13fccd69b79b79a6c8d8f244c75e0",
+  "verdict": "supported",
+  "reason": "Livy 25.32.2-3 gives aim and Celtiberians, 32.6 the fear, 32.7-8 the division.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

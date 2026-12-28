@@ -1,0 +1,27 @@
+{
+  "title": "The soldiers elect Marcius, and he strikes back",
+  "facts": [
+    "livy-soldiers-elect-marcius",
+    "livy-tears-turn-to-rage",
+    "livy-marcius-takes-two-camps",
+    "livy-writers-disagree-on-marcius",
+    "livy-marcius-flame-and-shield",
+    "livy-senate-dislikes-an-elected-general"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipios-fall-in-spain"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

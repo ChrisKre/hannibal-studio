@@ -1,0 +1,23 @@
+{
+  "title": "The Scipios win at Iliturgi and Intibili",
+  "facts": [
+    "livy-iliturgi-and-intibili"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "contractors-supply-spain"
+  ],
+  "topics": [
+    "battles"
+  ]
+}
