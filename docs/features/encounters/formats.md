@@ -103,7 +103,7 @@ Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [rend
 
 - **The same second gives the same men,** whatever was drawn before.
 - **Counted men say nothing.** A block of foot is four men and a block of horse one rider, so one rider stands beside four men on foot. Only the ratio of the blocks is right.
-- **What each look is for:** blocks for marches and maps, living mass for large fights from 4 km, real men for short closer moments. The check still refuses a fight nearer than 4 km; such a moment needs the owner's yes.
+- **What each look is for:** blocks for marches and maps, living mass for large fights from 4 km, real men for short closer moments. The check refuses a fight nearer than 4 km. Such a moment needs the owner's yes: its camera key says so in `nearer`, with the date, and it counts only while the look is `men` and until the next key.
 - **What the men wear and carry** is a guess where no fact speaks: [the renderer](../renderer/README.md#what-no-fact-backs).
 
 ## How many blocks

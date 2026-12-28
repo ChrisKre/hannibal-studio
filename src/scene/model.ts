@@ -83,6 +83,8 @@ export interface CameraKey extends Change {
   look: Pos;
   /** Width of the picture in kilometres. */
   width_km: number;
+  /** Why this shot may show a fight from nearer than usual: the owner's word, with its date. Only for real men, until the next key. */
+  nearer?: string;
 }
 export interface MoodKey extends Change {
   mood: "danger" | "relief" | "night";
