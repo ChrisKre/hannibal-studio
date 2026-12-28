@@ -342,6 +342,14 @@ export const CITY_SHOWS = ["hidden", "visible", "named", "lit", "large"] as cons
 export interface CityKey extends Change {
   show: Record<string, (typeof CITY_SHOWS)[number]>;
 }
+/** How troops are drawn close up (#551): the blocks of the style guide, a living mass of small pieces, or small figures. */
+export const TROOPS = ["blocks", "mass", "men"] as const;
+export type Troops = (typeof TROOPS)[number];
+/** From `at` on troops are drawn so, until a later entry says otherwise: a cut, no blend. Only the drawing changes, never what happens. */
+export interface TroopsKey extends Lockable {
+  at: string;
+  look: Troops;
+}
 /** How far a city is shown, named, lit and enlarged, each 0 to 1. */
 export type CityLook = [shown: number, named: number, lit: number, large: number];
 
@@ -403,6 +411,8 @@ export interface SceneFile extends Lockable {
   grows?: Grow[];
   spotlights?: Spotlight[];
   cities?: CityKey[];
+  /** How troops are drawn, from when on; blocks unless said. */
+  troops?: TroopsKey[];
   /** Sound cues pinned to beats (#324); the elements' default cues come on top (src/sound/cues.ts). */
   sounds?: Cue[];
   /**
@@ -570,7 +580,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], sounds: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], troops: [], sounds: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -589,6 +599,8 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   ordered("time", file.time);
   ordered("realms", file.realms);
   ordered("cities", file.cities);
+  ordered("troops", file.troops);
+  for (const k of file.troops) if (!TROOPS.includes(k.look)) throw new Error(`troops "${k.at}": no look "${k.look}" (${TROOPS.join(", ")})`);
   for (const k of file.cities) {
     if (!Object.keys(k.show ?? {}).length) throw new Error(`cities "${k.at}": name in "show" what each city becomes`);
     for (const [id, how] of Object.entries(k.show)) {
@@ -758,6 +770,8 @@ export interface Moment {
   spot: { on: string[]; strength: number } | null;
   /** How each city with a model is shown. */
   cities: Record<string, CityLook>;
+  /** How troops are drawn now. */
+  troops: Troops;
 }
 
 export const UNITS_ACROSS = 1280;
@@ -1031,7 +1045,7 @@ export function momentOf(s: Scene, t: number): Moment {
     return [id, look];
   }));
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot, cities };
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

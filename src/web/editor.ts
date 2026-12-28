@@ -323,7 +323,7 @@ export async function main(): Promise<void> {
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
+  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
   /** What the picture shows now, as targets; a group in a fight is there through its units. */
   const inPicture = () => {
     const m = momentOf(scene, t);
