@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hannibal in 207 did little to join his brother: he sent him no messengers, or none got through, left no guides where Hasdrubal's riders might look for him, and in effect moved about in circles in southern Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.4"
+    }
+  ],
+  "hook": "While his brother comes, Hannibal goes in circles",
+  "status": "compared",
+  "compared": {
+    "hash": "ddbe9eb2ee2961ed937787b2f1a9db95cbcd1a555fca47927404c96de6284c72"
+  }
+}

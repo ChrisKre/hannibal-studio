@@ -98,6 +98,20 @@
       "facts": [],
       "covered": [],
       "note": "Read (#552). Hasdrubal's march and the consuls of 207 are left for the Metaurus."
+    },
+    "c12.4": {
+      "date": "2026-12-28",
+      "hash": "6660e5755b81c4ff2981ebecd8a9ef5b5307b785ef978233643939742c8d3e05",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c12.5": {
+      "date": "2026-12-28",
+      "hash": "52b7391e55fe04b3e9e8dfe52b89a8027fa0dab983ed80eae662f6afd9207962",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

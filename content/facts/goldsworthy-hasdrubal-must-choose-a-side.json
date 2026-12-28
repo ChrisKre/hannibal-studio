@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that, like Hannibal in 217, Hasdrubal had to choose on which side of the Apennines to march south, and that the Senate again placed armies against both possibilities",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p239"
+    }
+  ],
+  "hook": "Which side of the mountains? Rome guards both",
+  "status": "compared",
+  "compared": {
+    "hash": "a96d92a4b1a2bc6d030b8f6188477f05f5c674933fd5ec537d5057b9b61c6ee4"
+  }
+}

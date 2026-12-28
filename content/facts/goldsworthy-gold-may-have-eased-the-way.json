@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Hasdrubal seems to have followed a route like his brother's but, as it appears, had to fight the local tribes less often, and that it perhaps helped that he spent gold freely to hire Gauls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p239"
+    }
+  ],
+  "hook": "Gold may have opened the road that Hannibal had to fight for",
+  "status": "compared",
+  "compared": {
+    "hash": "1112f1942dab0d5ca032513209de049677e33c1f6a33cf16982cad6749491b87"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos dates the battle of the Metaurus to 22 June",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.5"
+    }
+  ],
+  "when": "22 June",
+  "hook": "A date for the Metaurus: 22 June",
+  "status": "compared",
+  "compared": {
+    "hash": "d1e68d6270e35c8b4691a5ea47329da71f2fb002ef380bdf0d685a03556d47e7"
+  }
+}

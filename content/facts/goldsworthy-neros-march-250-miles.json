@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy puts Nero's forced march at about 250 miles and notes that Livy does not say how long it took, though he claims that the way back was even faster, in only six days",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p240"
+    }
+  ],
+  "hook": "About 250 miles, and Livy does not say how fast",
+  "status": "compared",
+  "compared": {
+    "hash": "3f28f4c9189d42c17c1b2f86be839cc66f7385eb31ddff35df680e674f5613f8"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Hasdrubal died fighting heroically or, according to another tradition, killed himself",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p242"
+    }
+  ],
+  "hook": "Did Hasdrubal fall in the fight, or by his own hand?",
+  "status": "compared",
+  "compared": {
+    "hash": "ec92f25f0fe49544dcd7327b37b30a9967e7c172ab10d72a7f732a103542e77a"
+  }
+}
