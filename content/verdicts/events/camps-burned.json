@@ -1,8 +1,8 @@
 {
   "event": "camps-burned",
-  "hash": "1b701e40b3fd1d79b79b38a5c31bfb7d2c209c6e574e8c2bc647817fe1a92b3e",
+  "hash": "4e9e0553a390860fc54e8e41265efcabc3113ff0f35fc25407712f8e645f77d2",
   "verdict": "supported",
-  "reason": "Polybius 14.4-14.5 tells the night attack and the burning of the Numidian and the Carthaginian camp, with Scipio and Syphax present. Africa and 203 BC are marked guessed; 14.1 puts Scipio in Libya, and nothing contradicts the year.",
+  "reason": "Polybius 14.4-5 tells the night attack and the burning of both camps, and 14.1 puts Scipio in Libya; the place and the year 203 are marked guessed and nothing contradicts them.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

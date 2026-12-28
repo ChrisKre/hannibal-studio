@@ -990,6 +990,111 @@
         "ilipa-flight"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.1": {
+      "date": "2026-12-28",
+      "hash": "059f6cd4e7624605cb67b8b1ad7294b5ede71967f9289983830e0f2ef2e5f828",
+      "facts": [
+        "centurions-dressed-as-slaves",
+        "scipio-pretends-to-want-peace"
+      ],
+      "covered": [
+        "carthaginian-camp-plan-open",
+        "carthaginian-winter-huts",
+        "numidian-huts-outside-the-ditch"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.2": {
+      "date": "2026-12-28",
+      "hash": "e48b75c05f05c155fb2250df228ece2c1390507c86b5d097817a0e593f4bf3b5",
+      "facts": [
+        "scipio-ends-the-talks-with-a-trick",
+        "utica-as-a-cover"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.3": {
+      "date": "2026-12-28",
+      "hash": "6a9705a5d41cf6bf768cfe4778d3ac731a1193b9c8df88c56952650ad0ddf3c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.4": {
+      "date": "2026-12-28",
+      "hash": "c41a1a5b5521a977603860b952c51405d1c4610ac581bb5cf7dbf6601631a19d",
+      "facts": [
+        "numidians-think-the-fire-an-accident"
+      ],
+      "covered": [
+        "camps-set-on-fire"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.5": {
+      "date": "2026-12-28",
+      "hash": "b37d2566c9051bf3e467dabb458ee575b7f8dd9f514e83f4cbe1127a8322a9c7",
+      "facts": [
+        "carthaginians-stand-and-watch-the-fire",
+        "polybius-most-daring-deed-of-scipio"
+      ],
+      "covered": [
+        "camps-set-on-fire"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.6": {
+      "date": "2026-12-28",
+      "hash": "8439ab4f30d68a2420c7dbd43311c847008910cdc9082d93142d8bf582156271",
+      "facts": [
+        "carthage-chooses-to-fight-on"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.7": {
+      "date": "2026-12-28",
+      "hash": "bb1b34652099535f5fcf858d7c2cdfc6500e7736342e0fd51e916001cf8acda7",
+      "facts": [
+        "great-plains-wings-break-at-once",
+        "polybius-rumour-makes-ten-thousand-celtiberians",
+        "syphax-stays-for-his-wife"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.8": {
+      "date": "2026-12-28",
+      "hash": "45496f375e139155e850de2c123c76ce1d21b0821f6214095e8ff7667c2adda0",
+      "facts": [
+        "celtiberians-die-where-they-stand",
+        "great-plains-wings-break-at-once"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.9": {
+      "date": "2026-12-28",
+      "hash": "8f1b0ff73bf8bda1045a682a753651283ce98ba157d7522672625ac299d4f796",
+      "facts": [
+        "carthage-recalls-hannibal-after-the-great-plains",
+        "polybius-libyan-towns-ripe-for-change"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "14.10": {
+      "date": "2026-12-28",
+      "hash": "086419a8b649c64b3a21ea8f7ec99025fd0f09d84741e6d83f9187154ca32a5f",
+      "facts": [
+        "carthage-recalls-hannibal-after-the-great-plains",
+        "scipio-camps-in-sight-of-carthage",
+        "scipio-chains-his-ships-together"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

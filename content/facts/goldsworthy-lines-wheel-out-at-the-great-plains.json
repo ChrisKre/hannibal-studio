@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that at the Great Plains Scipio did not feed his second and third lines into the fight from behind: they formed columns, marched out from behind the first line and struck the Celtiberians in both flanks; how exactly they divided is unclear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p296"
+    }
+  ],
+  "hook": "Two lines step out from behind the first",
+  "status": "compared",
+  "compared": {
+    "hash": "d28b8602b48201d54c4307ff72d95c9e113e02450c415175806fb28fe493cd52"
+  }
+}

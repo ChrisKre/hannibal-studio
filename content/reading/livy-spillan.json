@@ -3448,6 +3448,85 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.2": {
+      "date": "2026-12-28",
+      "hash": "1639236a4b90950b5c60713593ea0a6144b6d1001138eb5177c3185165ecea11",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.3": {
+      "date": "2026-12-28",
+      "hash": "db60b8b54ec127ef1486eb1cf4568c2e8218bd5964a82b894543bb9fdcb7e6a7",
+      "facts": [],
+      "covered": [
+        "carthaginian-winter-huts"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.4": {
+      "date": "2026-12-28",
+      "hash": "1ed57ab0ec503bb1600543370efb87f8b4669ecdbbd252ede2114ecb2518b7d5",
+      "facts": [
+        "centurions-dressed-as-slaves",
+        "utica-as-a-cover"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.5": {
+      "date": "2026-12-28",
+      "hash": "0eecf456c431a8140de1166d260fe4a9bb20a8aad2465dbe950ae54e8e39a9a2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.6": {
+      "date": "2026-12-28",
+      "hash": "a0519e9e8b905af618931fe12df7f9e00968517771d39c6c0f571d26fb56a638",
+      "facts": [
+        "livy-losses-in-the-burning-camps"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.7": {
+      "date": "2026-12-28",
+      "hash": "865e92e942ccbc6aaa97fbdd057e98531cb0736c74536f889015c7139e89bf6a",
+      "facts": [
+        "carthage-chooses-to-fight-on",
+        "syphax-stays-for-his-wife"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.8": {
+      "date": "2026-12-28",
+      "hash": "c2651beeb8ecb4163f6aa6bcae42668e8eb649d7a8fa3d6dd0a442066bcd79be",
+      "facts": [
+        "celtiberians-die-where-they-stand"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.9": {
+      "date": "2026-12-28",
+      "hash": "055de6427db73682ca4476b305c5d1c5ed2274b9a6e57a79f42a90e6ac316583",
+      "facts": [
+        "scipio-camps-in-sight-of-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.10": {
+      "date": "2026-12-28",
+      "hash": "0be0120a4d151ec0c81006ea3a052a19cba033f17210b98df4001dd1c6833c68",
+      "facts": [
+        "livy-sixty-transports-towed-to-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

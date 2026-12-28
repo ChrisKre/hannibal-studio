@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal missed a great chance at Locri: Scipio was there with only a few thousand Romans and was surely outnumbered, and destroying him would have prevented Zama; instead Hannibal withdrew",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.3"
+    }
+  ],
+  "hook": "A chance to stop Scipio, and Hannibal lets it go",
+  "status": "compared",
+  "compared": {
+    "hash": "152081342c66bb947f2ba6046918b6ca2141a564ee634068036e0f718a6012ed"
+  }
+}

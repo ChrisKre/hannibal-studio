@@ -1,0 +1,8 @@
+{
+  "fact": "carthage-chooses-to-fight-on",
+  "hash": "a4ab684fc54aebd4b60cb92fd323aff4686b40767f6d7c6544aa4908d7942167",
+  "verdict": "supported",
+  "reason": "Polybius 14.6 and Livy 30.7.6-8 both give the three proposals and say that the one for a new army and holding on to Syphax won.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

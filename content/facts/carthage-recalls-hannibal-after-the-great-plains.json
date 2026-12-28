@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that after the second defeat Carthage's council adopted all the proposals together: attack the Roman ships at Utica, call Hannibal home, prepare the city for a siege, and think about terms of peace; the envoys to Italy went straight from the council to the sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-9",
+      "words": "that they should recall Hannibal"
+    },
+    {
+      "source": "polybius-shuckburgh-14-9",
+      "words": "After a long debate, all these proposals were adopted together"
+    },
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "those who were to sail to Italy went straight from the council chamber to the sea"
+    }
+  ],
+  "hook": "Straight from the council to the ship: fetch Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "0e54cafe3838cf21113f9d07a8448bff3a49209efd90af93db38a48edc41aac7"
+  }
+}

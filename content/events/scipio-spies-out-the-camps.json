@@ -1,0 +1,33 @@
+{
+  "title": "Scipio talks peace and spies out the two camps",
+  "facts": [
+    "centurions-dressed-as-slaves",
+    "scipio-pretends-to-want-peace",
+    "scipio-ends-the-talks-with-a-trick",
+    "utica-as-a-cover",
+    "goldsworthy-camp-numbers-unlikely",
+    "goldsworthy-deception-legally-doubtful",
+    "hoyos-syphax-terms-status-quo",
+    "hoyos-why-scipio-broke-off-the-talks"
+  ],
+  "who": [
+    "scipio-africanus",
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "siege-of-utica-fails"
+  ],
+  "before": [
+    "camps-burned"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy both say Scipio launched ships with siege engines and occupied the hill above Utica as if he meant to storm the town; this hid his real plan and kept the garrison from attacking his camp while he was away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-2",
+      "words": "as though with the purpose of assaulting Utica by sea"
+    },
+    {
+      "source": "polybius-shuckburgh-14-2",
+      "words": "He wished the enemy to believe that he was doing this for the sake of carrying on the siege"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "velut a mari adgressurus Uticam"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "in alterius rei curam converteret hostium animos"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "eruptio ex urbe"
+    }
+  ],
+  "hook": "Scipio wants everyone to look at Utica",
+  "status": "compared",
+  "compared": {
+    "hash": "df5a971cab287da197d004cb64a937078cd5081f764a45da06224562b6e6a09f"
+  }
+}

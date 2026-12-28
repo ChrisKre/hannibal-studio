@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos finds it hard to see why Hannibal did not go home when Scipio landed in Africa; he thinks the reason was more likely political than military, because the command in Africa was Hasdrubal's price for supporting the Barcids",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.3"
+    }
+  ],
+  "hook": "Scipio is in Africa. Why does Hannibal stay in Italy?",
+  "status": "compared",
+  "compared": {
+    "hash": "276234e5706431234762f54c60e0cf9c220ceeb35c72886e312b2cdd73c0931d"
+  }
+}

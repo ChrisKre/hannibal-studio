@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy both say that after the fire some in Carthage's senate wanted to call Hannibal back and others to ask Scipio for peace, but that those won who wanted to raise a new army and keep Syphax in the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-6",
+      "words": "they ought to send for Hannibal"
+    },
+    {
+      "source": "polybius-shuckburgh-14-6",
+      "words": "Others were for an embassy to Scipio"
+    },
+    {
+      "source": "polybius-shuckburgh-14-6",
+      "words": "This last suggestion was the one which ultimately prevailed"
+    },
+    {
+      "source": "livy-latin-30-7",
+      "words": "tribus sententiis certatum"
+    },
+    {
+      "source": "livy-latin-30-7",
+      "words": "reparandum exercitum Syphacemque hortandum"
+    }
+  ],
+  "hook": "Peace, Hannibal, or a new army?",
+  "status": "compared",
+  "compared": {
+    "hash": "844a788941268085b376d81c8dc9b86b315ea99d2f236e194b73e7c2766f50ec"
+  }
+}

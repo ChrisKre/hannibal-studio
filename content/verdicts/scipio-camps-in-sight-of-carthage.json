@@ -1,0 +1,9 @@
+{
+  "fact": "scipio-camps-in-sight-of-carthage",
+  "hash": "72ed863f33bca8c58e0a9c0b34b29aace2a30ae8e67f147715c3349739fd8f1b",
+  "verdict": "supported",
+  "reason": "Polybius 14.10 and Livy 30.9.10-12 both give the fled garrison, the strong site and the view from Carthage; the hope of frightening the city is in Polybius 14.10.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

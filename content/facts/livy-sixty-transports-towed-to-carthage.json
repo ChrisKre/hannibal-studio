@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Carthaginians wasted time on the way to Utica and that the fight was less a sea battle than an attack of ships on walls; at last they tore loose about sixty transports with hooked beams and towed them to Carthage, where the joy was greater than the success deserved",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-10",
+      "words": "die segni navigatione absumpto"
+    },
+    {
+      "source": "livy-latin-30-10",
+      "words": "proxime speciem muros oppugnantium navium"
+    },
+    {
+      "source": "livy-latin-30-10",
+      "words": "asseres ferreo unco praefixi"
+    },
+    {
+      "source": "livy-latin-30-10",
+      "words": "sexaginta ferme onerariae puppibus abstractae Carthaginem sunt. Maior quam pro re laetitia"
+    }
+  ],
+  "hook": "Carthage cheers for sixty transports",
+  "status": "compared",
+  "compared": {
+    "hash": "04983b1b3859eeea2f8b731041910a613b8656bd1996367aef5b01a966ad8033"
+  }
+}

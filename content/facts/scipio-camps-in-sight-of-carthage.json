@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy both say Scipio took Tunes, whose garrison had fled; the place was strong and could be seen from Carthage, and Polybius says he hoped the sight of his camp would frighten the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "the garrison flying at his approach, occupied the town"
+    },
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "more than anything else to strike terror into their hearts"
+    },
+    {
+      "source": "livy-latin-30-9",
+      "words": "relictum fuga custodum Tyneta"
+    },
+    {
+      "source": "livy-latin-30-9",
+      "words": "ab Carthagine conspici"
+    }
+  ],
+  "hook": "Carthage can see Scipio's camp",
+  "status": "compared",
+  "compared": {
+    "hash": "1d442f5e5bb3bad501550c821fc3e1ee5c93d067c05fa4aab121f3ba697bb3b0"
+  }
+}

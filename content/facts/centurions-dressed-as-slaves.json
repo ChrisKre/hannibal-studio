@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy both say Scipio sent experienced men disguised as slaves along with his envoys to Syphax; while the envoys talked, these men looked over the entrances and layout of the two camps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "some men of tried experience or of military knowledge, dressed up as slaves in rough and common clothes"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "calonum loco primos"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "spectatae virtutis atque prudentiae servili habitu mittebat"
+    },
+    {
+      "source": "livy-latin-30-4",
+      "words": "aditus exitusque omnes, situm formamque"
+    }
+  ],
+  "hook": "The slaves in Scipio's embassy are not slaves",
+  "status": "compared",
+  "compared": {
+    "hash": "dcbf91d49feb855df2e4a35f16eb1740c17eaf12bd72b960abef3d7841cc5572"
+  }
+}

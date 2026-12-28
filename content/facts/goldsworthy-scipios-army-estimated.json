@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy estimates that Scipio took about 25,000 to 30,000 soldiers to Africa, with few horsemen because horses are hard to carry by sea; he calls the estimate a conjecture",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p287"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p288"
+    }
+  ],
+  "hook": "How many men crossed with Scipio? A guess",
+  "status": "compared",
+  "compared": {
+    "hash": "d7e7e068670fea4b19150a0ca79c36c957cc4533dd119d62704e0006f5749704"
+  }
+}
