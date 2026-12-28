@@ -1,0 +1,14 @@
+{
+  "name": "Casilinum",
+  "point": [
+    14.21708,
+    41.10346
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432763",
+    "url": "https://pleiades.stoa.org/places/432763",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

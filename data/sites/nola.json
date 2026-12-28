@@ -1,0 +1,14 @@
+{
+  "name": "Nola",
+  "point": [
+    14.52455,
+    40.92682
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432981",
+    "url": "https://pleiades.stoa.org/places/432981",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

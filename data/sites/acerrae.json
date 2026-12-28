@@ -1,0 +1,14 @@
+{
+  "name": "Acerrae",
+  "point": [
+    14.37123,
+    40.94609
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432621",
+    "url": "https://pleiades.stoa.org/places/432621",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
