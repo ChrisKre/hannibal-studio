@@ -1,0 +1,134 @@
+/**
+ * How troops look close up (#551): blocks, a living mass or small men, named by the scene from a second on. The fight is
+ * the same in every look; the dust and the trodden ground follow from the second alone; blocks are what they were.
+ */
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { afterEach, test } from "node:test";
+import type { Footing } from "../src/scene/block-ground.ts";
+import { type Block, notInBlocks, planAt } from "../src/scene/blocks.ts";
+import { sceneStills } from "../src/scene/command.ts";
+import { dustAt, trodden } from "../src/scene/dust.ts";
+import { momentOf, resolve, type SceneFile, type TroopsKey } from "../src/scene/model.ts";
+import { applyOp } from "../src/studio/ops.ts";
+import { objects } from "../src/studio/inspect.ts";
+import { startStudio } from "../src/studio/serve.ts";
+import { drive } from "./drive.ts";
+import { hasChrome, inventedProject, sceneFile, script } from "./invented.ts";
+
+const made: string[] = [];
+const servers: { close(): void }[] = [];
+afterEach(() => {
+  while (servers.length) servers.pop()!.close();
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+});
+
+const stand = (id: string, element: string, side: string, y: number, x = 0) => ({ id, element, side, count: 1, basis: "invented", assume: "invented", keys: [{ at: "eins", points: [[x, y]], alpha: 1 }] });
+/** Foot against foot, a unit of horse and a boat that are in no fight. */
+const file = (troops?: TroopsKey[]): SceneFile => ({
+  ...sceneFile,
+  camera: [{ at: "eins", look: [0, 0], width_km: 4.5 }],
+  texts: [],
+  groups: [stand("nord", "counter.foot", "gauls", 300), stand("sued", "counter.foot", "rome", -300), stand("reiter", "counter.horse", "carthage", 0, 900), stand("boot", "boat", "carthage", 0, -900), stand("elefant", "elephant", "carthage", 500, 900)],
+  battles: [{
+    id: "treffen", from: "eins", at: [0, 0], ahead: 0, version: 1, assume: "all of it is invented",
+    units: [{ id: "n", group: "nord", blocks: 9, files: 3, at: [0, 60], facing: 180 }, { id: "s", group: "sued", blocks: 9, files: 3, at: [0, -60], facing: 0 }],
+    steps: [{ at: "eins +0.5", units: ["n"], do: "attack", on: ["s"] }, { at: "zwei +2", units: ["n"], do: "flee", ways: [[[0, 3000]]] }],
+  }],
+  ...(troops ? { troops } : {}),
+}) as unknown as SceneFile;
+const load = (troops?: TroopsKey[]) => resolve(file(troops), script, null);
+const plain: Footing = { height: () => 0, shore: () => 5000 };
+const seconds = [0.4, 2, 4.2, 6.9];
+const sum = (a: Float32Array) => a.reduce((x, v) => x + v, 0);
+
+test("Troops: blocks unless the scene says otherwise; a look holds from its second until the next one", () => {
+  assert.equal(momentOf(load(), 3).troops, "blocks");
+  const s = load([{ at: "eins +1", look: "mass" }, { at: "zwei", look: "men" }, { at: "zwei +2", look: "blocks" }]);
+  assert.deepEqual([0.9, 1, 3.4, 3.5, 5.4, 5.5].map((t) => momentOf(s, t).troops), ["blocks", "mass", "mass", "men", "men", "blocks"]);
+  assert.throws(() => load([{ at: "eins", look: "tiny" as never }]), /no look "tiny"/);
+  assert.throws(() => load([{ at: "zwei", look: "men" }, { at: "eins", look: "mass" }]), /comes before/);
+});
+
+test("Troops: a campaign map keeps its blocks, and says so", () => {
+  assert.match(notInBlocks({ ...file([{ at: "eins", look: "men" }]), battles: [] }, 500)!, /campaign map troops are always blocks/);
+  assert.equal(notInBlocks({ ...file([{ at: "eins", look: "blocks" }]), battles: [] }, 500), null);
+});
+
+test("Troops: the look changes the drawing only: every block stands, falls and strikes the same", () => {
+  const bare = (b: Block) => ({ ...b, act: undefined, trail: undefined });
+  for (const t of seconds) {
+    const [a, b, c] = [undefined, "mass", "men"].map((look) => planAt(load(look ? [{ at: "eins", look: look as "men" }] : undefined), plain, t)) as [ReturnType<typeof planAt>, ReturnType<typeof planAt>, ReturnType<typeof planAt>];
+    assert.deepEqual(b.blocks.map(bare), a.blocks.map(bare));
+    assert.deepEqual(c.blocks.map(bare), a.blocks.map(bare));
+    assert.ok(b.blocks.some((q) => q.trail) && !c.blocks.some((q) => q.trail));
+  }
+});
+
+test("Troops: men, riders and a boat's crew are told apart; an elephant stays a block", () => {
+  const all = planAt(load(), plain, 2).blocks;
+  const kinds = (of: string) => [...new Set(all.filter((b) => b.of?.startsWith(of)).map((b) => b.act?.kind))];
+  assert.deepEqual([kinds("nord"), kinds("reiter"), kinds("boot"), kinds("elefant")], [["man"], ["rider"], ["crew"], [undefined]]);
+});
+
+test("Dust and trodden ground: the same second is the same whatever was asked before; the ground only wears more; none where all are blocks", () => {
+  const s = load([{ at: "eins", look: "men" }]);
+  const first = seconds.map((t) => [dustAt(s, plain, t), trodden(s, plain, t)!.worn] as const);
+  for (const [i, t] of [...seconds.entries()].reverse()) assert.deepEqual([dustAt(s, plain, t), trodden(s, plain, t)!.worn], first[i]);
+  const again = load([{ at: "eins", look: "men" }]);
+  assert.deepEqual(trodden(again, plain, 6.9)!.worn, first[3]![1]);
+  assert.ok(first[3]![0].length > 0, "somebody raises dust");
+  for (let i = 1; i < first.length; i++) {
+    assert.ok(sum(first[i]![1]) > sum(first[i - 1]![1]));
+    assert.ok(first[i]![1].every((v, c) => v >= first[i - 1]![1][c]! && v <= 1));
+  }
+  const blocks = planAt(load(), plain, 4);
+  assert.deepEqual([blocks.dust, blocks.trodden], [[], null]);
+  // A scene that changes its look keeps its ground when the troops are blocks again.
+  assert.ok(planAt(load([{ at: "eins", look: "men" }, { at: "zwei", look: "blocks" }]), plain, 6).trodden);
+});
+
+test("Troops: a key begins the list where a scene has none, and the list names it in German", () => {
+  const files = { a: file() };
+  applyOp(files, { op: "key", scene: "a", target: "troops", key: { at: "zwei", look: "mass" } }, "agent", { script: () => script });
+  applyOp(files, { op: "key", scene: "a", target: "troops", key: { at: "eins", look: "men" } }, "agent", { script: () => script });
+  assert.deepEqual(files.a.troops, [{ at: "eins", look: "men" }, { at: "zwei", look: "mass" }]);
+  assert.deepEqual(objects(resolve(files.a, script, null)).filter((o) => o.layer === "troops").map((o) => o.label), ["Truppen als echte Männer", "Truppen als lebende Masse"]);
+});
+
+const inScene = (dir: string, f: SceneFile) => writeFileSync(join(dir, "content", "scenes", "f.json"), JSON.stringify(f));
+const hash = (dir: string, out: string, written: string) => createHash("sha256").update(readFileSync(join(dir, out, written.split(" ")[0]!))).digest("hex");
+
+test("Troops in Chrome: one scene goes through all looks; forwards, backwards and alone a second gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject(made);
+  inScene(dir, file([{ at: "eins +1", look: "mass" }, { at: "eins +3", look: "men" }, { at: "zwei +2", look: "blocks" }]));
+  const still = async (out: string, times: number[]) => Object.fromEntries((await sceneStills(dir, "f", times, { w: 640, h: 360 }, join(dir, out))).map((w, i) => [times[i]!, hash(dir, out, w)]));
+  const [on, back, ...alone] = await Promise.all([still("on", [0.8, 2, 4.2, 6]), still("back", [6, 4.2, 2, 0.8]), still("two", [2]), still("four", [4.2])]);
+  assert.deepEqual(back, on);
+  assert.deepEqual(Object.assign({}, ...alone), { 2: on[2], 4.2: on[4.2] });
+  const as = (look: string) => sceneStills(dir, "f", [2], { w: 640, h: 360 }, join(dir, look), undefined, look).then(([w]) => hash(dir, look, w!));
+  const [mass, men, blocks] = await Promise.all(["mass", "men", "blocks"].map(as));
+  assert.equal(mass, on[2]);
+  assert.equal(new Set([mass, men, blocks]).size, 3);
+});
+
+test("Editor in Chrome: a look is tried on without touching the file, then kept from this second on", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject(made);
+  inScene(dir, file());
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const p = await drive(`${url}?scene=f`, { made, servers });
+  const kept = () => (JSON.parse(readFileSync(join(dir, "content", "scenes", "f.json"), "utf8")) as SceneFile).troops;
+  const button = `[...document.querySelectorAll("button")].find((b) => b.textContent.includes("Ab hier im Film so"))`;
+  assert.equal(await p.value(`${button}.hidden`), true);
+  await p.value(`(() => { const s = document.querySelector("#troops"); s.value = "men"; s.dispatchEvent(new Event("change")); })()`);
+  assert.equal(await p.value(`${button}.hidden`), false);
+  assert.equal(kept(), undefined);
+  await p.value(`${button}.click()`);
+  await p.until("the look in the file", () => kept()?.length === 1);
+  assert.equal(kept()![0]!.look, "men");
+  await p.until("the picker back on the film", () => p.value<boolean>(`document.querySelector("#troops").value === "" && ${button}.hidden`));
+  p.close();
+});

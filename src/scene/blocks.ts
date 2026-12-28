@@ -6,11 +6,12 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, battlePlaces } from "./battle.ts";
+import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, type Pose, staying } from "./counts.ts";
-import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View } from "./model.ts";
+import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -52,6 +53,26 @@ export interface Block extends Stand {
   fallen?: number;
   /** How much of its unit's sign a block shows. In units that keep rows: 1 in the front row, 0 behind it; in a marching column 1 for every block. */
   front?: number;
+  /** What the men of a block do, for the looks that draw them (src/web/troops.ts); a block without it stays a block in every look. */
+  act?: Act;
+  /** In a living mass: the block now and a little earlier, for the pieces that follow later. */
+  trail?: Block[];
+}
+export interface Act {
+  /** `crew` sits in a boat, `horse` has no rider. */
+  kind: "man" | "rider" | "horse" | "crew";
+  /** Its number in its unit, the rank it began in (0 in front) and a number for the unit: they give chance and rhythm, nothing else. */
+  id: number;
+  rank: number;
+  unit: number;
+  /** How far it has come up out of nothing, 0 to 1. */
+  shown: number;
+  /** Metres gone, and how much it walks (`go`), fights (`war`), runs away (`flee`) and strikes (`lunge`), each 0 to 1. */
+  walked: number;
+  go: number;
+  war: number;
+  flee: number;
+  lunge: number;
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
 export interface Portrait {
@@ -86,6 +107,10 @@ export interface Plan {
   flat: Flat;
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
+  troops: Troops;
+  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men. */
+  dust: Dust[];
+  trodden: Trodden | null;
 }
 
 /** A ship's sail in lengths of the ship: how far before its middle, how high, how far it leans back (radians). */
@@ -98,6 +123,7 @@ const FACE = 60;
 const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "blaze", "camp", "counter.foot", "counter.horse", "counter.column", "counter.hero"]);
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
+  if (cell > MAP_CELL && file.troops?.some((k) => k.look !== "blocks")) return "on a campaign map troops are always blocks: \"troops\" is for close scenes (#551)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
@@ -401,6 +427,11 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   };
   let of = "";
   const block = (s: Stand, size: readonly number[], side: string, mark: MarkSign, part: Block["part"] = [0, 0, 1, 1]) => blocks.push({ ...s, of, L: size[0]!, W: size[1]!, H: size[2]!, side: sideOf(side), mark, part });
+  /** What the block pushed last does. Without a battle nobody counts its steps: it walks at a steady beat. */
+  const acts = (kind: Act["kind"], id: number, unit: number, rest: Partial<Act> = {}) => {
+    const b = blocks[blocks.length - 1]!;
+    b.act = { kind, id, rank: 0, unit, shown: 1, walked: 0.9 * b.L * t, go: 0, war: 0, flee: 0, lunge: 0, ...rest };
+  };
 
   /** A unit standing in its square, or stretched into two files along the way it came (`column` 0 to 1). */
   const unit = (n: Mark, id: number, h: number, speed: number, column: number, way: Pair[]) => {
@@ -464,6 +495,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const part: Block["part"] = p.each || !on.map ? [0, 0, 1, 1] : [(p.ranks - 1 - r) / p.ranks, f / p.files, 1 / p.ranks, 1 / p.files];
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
+        if (!on.map) acts(n.element === "counter.horse" ? "rider" : "man", k, id, { rank: r, go: Math.min(1, speed / size[0]! / 0.35), war: n.engage ?? 0 });
         const b = blocks[blocks.length - 1]!;
         if (!on.map && !p.each) b.front = r === 0 ? 1 : column;
         // Its height follows once every block has found its place.
@@ -499,9 +531,10 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       props.push({ kind: "canoe", x: n.x, y: n.y, z: z - 0.02 * s + 0.01 * s * bob, h, s, ...roll });
       const seats: Pair[] = big ? [[-0.27, 0.09], [-0.27, -0.09], [-0.05, 0.11], [-0.05, -0.11], [0.17, 0.09], [0.17, -0.09]] : [[-0.2, 0], [0.12, 0]];
       const b = (big ? 0.155 : 0.23) * s;
-      seats.forEach(([p, q], i) =>
-        block({ x: n.x + p * s * cx + q * s * cy, y: n.y + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none"),
-      );
+      seats.forEach(([p, q], i) => {
+        block({ x: n.x + p * s * cx + q * s * cy, y: n.y + p * s * cy - q * s * cx, z: z + 0.135 * s + b * 0.45 + 0.012 * s * Math.max(0, Math.sin(t * 3.2 + i * 0.9 + id)), h, ...roll }, [b, b, b * 0.9], n.side, "none");
+        acts("crew", i, id);
+      });
       if (!big) canoes.push({ x: n.x, y: n.y, z, h, s, alpha: a });
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "raft") {
@@ -514,7 +547,10 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       props.push({ kind: "ship", x: n.x, y: n.y, z: z + 0.01 * s * bob, h, s, ...roll });
       // Whose ship it is: the stripe on its sail and the men on deck. Their number says nothing.
       block({ x: n.x + SAIL.at * s * cx, y: n.y + SAIL.at * s * cy, z: z + (SAIL.up + 0.01 * bob) * s, h, roll: roll.roll, pitch: SAIL.lean + roll.pitch }, [0.05 * s, 0.18 * s, 0.47 * s], n.side, "none");
-      for (const q of [-0.3, -0.16, 0.26]) block({ x: n.x + q * s * cx, y: n.y + q * s * cy, z: z + 0.23 * s, h, ...roll }, [0.1 * s, 0.14 * s, 0.1 * s], n.side, "none");
+      for (const [i, q] of [-0.3, -0.16, 0.26].entries()) {
+        block({ x: n.x + q * s * cx, y: n.y + q * s * cy, z: z + 0.23 * s, h, ...roll }, [0.1 * s, 0.14 * s, 0.1 * s], n.side, "none");
+        acts("crew", i, id);
+      }
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
@@ -533,6 +569,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const e = PIECES["block.horse"]!.block;
       const k = (u0 * a * CLOSE.swimming_horse) / e[0]!;
       block({ x: n.x, y: n.y, z: z + (bob - 3.4) * k, h, pitch: 0.1 * Math.sin(t * 2.8 + id) }, e.map((q) => q * k), n.side, "slash");
+      acts("horse", 0, id, { go: 0.5 });
       flat.rings.push({ x: n.x, y: n.y, z, r: 15 * k, id, alpha: a });
       horses.push({ x: n.x, y: n.y, z, alpha: a });
     } else if (n.element === "counter.hero") {
@@ -607,7 +644,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const pale = style.campaign.trodden;
   const b = style.campaign.count.share * 1280 * mpu;
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
-  blocks.push(...battleBlocks(scene, on, t));
+  blocks.push(...battleBlocks(scene, on, t, m.troops));
   for (const q of horses) {
     // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
@@ -616,5 +653,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     flat.ropes.push({ from: [b.x - 0.45 * b.s * cx, b.y - 0.45 * b.s * cy, b.z + 0.12 * b.s], to: [q.x + 6 * u0 * cx, q.y + 6 * u0 * cy, q.z + 3 * u0], alpha: Math.min(q.alpha, b.alpha) });
   }
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
-  return { t, view: v, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y])] };
+  // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
+  const alive = !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y])] };
 }

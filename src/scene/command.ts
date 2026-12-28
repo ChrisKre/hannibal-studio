@@ -12,7 +12,7 @@ import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import { readWorld, worldFacts } from "../check/world.ts";
 import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
-import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "./model.ts";
+import { beatTimes, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed, TROOPS } from "./model.ts";
 
 export const LIGHTS = ["day", "evening", "golden"];
 
@@ -32,6 +32,8 @@ export function lightArg(given: string[], env: Record<string, string | undefined
   rest.splice(i < 0 ? at : i, i < 0 ? 1 : 2);
   return { light, rest };
 }
+/** Troops in one look all through (#551); the scene file stays as it is. */
+export const troopsQuery = (troops?: string | null) => (troops && (TROOPS as readonly string[]).includes(troops) ? `&troops=${troops}` : "");
 export const lightQuery = (light?: string | null) => (light && LIGHTS.includes(light) ? `&light=${light}` : "");
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
@@ -75,12 +77,12 @@ export function needsThree(site: Site): void {
 /** Three moments in every beat: early, middle, late. */
 export const beatStills = (s: Scene) => s.beats.flatMap((b) => [0.3, 0.65, 0.95].map((f) => Math.round((b.start + f * (b.end - b.start)) * 10) / 10));
 
-export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name), light?: string): Promise<string[]> {
+export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name), light?: string, troops?: string): Promise<string[]> {
   const s = loadScene(root, name);
   if (!existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) throw new Error(`stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`);
   const site = sceneSite(root, "/web/render.ts");
   needsThree(site);
-  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lightQuery(light)}`;
+  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lightQuery(light)}${troopsQuery(troops)}`;
   return drawInChrome(site, out, query);
 }
 

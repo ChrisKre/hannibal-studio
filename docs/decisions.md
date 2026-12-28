@@ -71,6 +71,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - What a unit has lost it lacks in its next fight. Tiredness is not shown. [28 Dec][28f]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In close pictures the front row of a unit carries its sign, in a marching column every block. [28 Dec][28i]
+- Blocks stay the main look. A close scene may draw its troops as a living mass or as small men instead, from any second on. [28 Dec][28k]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
@@ -139,6 +140,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28k]: decisions/2026-12.md#28-december-2026-2128-three-looks-for-troops
 [28j]: decisions/2026-12.md#28-december-2026-1953-small-towns-as-a-few-houses
 [28i]: decisions/2026-12.md#28-december-2026-1924-the-front-row-carries-the-sign
 [28h]: decisions/2026-12.md#28-december-2026-1743-the-books-are-read-in-the-order-of-the-war

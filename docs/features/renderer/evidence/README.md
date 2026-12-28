@@ -8,6 +8,8 @@ Tests run on 27 December 2026 in the cloud container, without a graphics card. T
 | A picture does not depend on the one before it | 24 pictures of the four scenes forwards and backwards; a 4 s film with one worker and with three (27 Dec, by hand, no card) | ✔ all the same |
 | Units never jump, spin or pass through each other | `tests/blocks.test.ts` | ✔ |
 | What cannot be drawn is refused with the reason | The same tests | ✔ |
+| A second is the same in every look of the troops, whatever was drawn before it; every block does the same in all three | `tests/troops.test.ts`, 28 Dec | ✔ |
+| Blocks look as they did before the two new looks came | Three pictures of `rhone-uebergang` (60, 300, 330 s, 1920 × 1080) against the code before, 28 Dec, by hand | ✔ no pixel differs |
 | A unit is taken where it is drawn | The same tests, editor in Chrome | ✔ |
 | The same film twice on the owner's PC with the card | [1,800 pictures compared](../../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film), 28 Dec | **Nearly:** 2 differ, each by one pixel and one step |
 | Two different computers give the same bytes | | Not tested |
@@ -77,3 +79,9 @@ npm run film -- rhone-uebergang --from 118 --to 120 --size 3840x2160 # needs the
 ```
 
 Make it again when `src/web/blocks.ts`, `src/scene/blocks.ts`, `src/scene/block-ground.ts` or `finish` in `data/block-style.json` changes. The trial: `scratch/block-trial/` and its [private page](https://claude.ai/artifact/NBR2vQjkKMiFdEC9EbzGsD).
+
+## Three looks for troops
+
+**Time for a picture** (28 December, cloud container with 4 cores, no graphics card, 3840 × 2160, one worker, the mean of three pictures of a battle with 18 units, with the figures of the trial): blocks 8.3 s, living mass 9.4 s, men 9.7 s. The dust and trodden ground are in all three. Not measured with a card.
+
+**The picture** [troop-looks.jpg](troop-looks.jpg) shows seconds 13.5 and 23.5 of an invented battle that is not in the repo.

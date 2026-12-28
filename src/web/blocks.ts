@@ -14,8 +14,10 @@ import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blo
 import { CITY_IDS } from "../scene/model.ts";
 import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { cityShape } from "./block-cities.ts";
-import type { View } from "../scene/model.ts";
+import type { Troops, View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
+import { TRODDEN } from "../scene/dust.ts";
+import { TroopFigures } from "./troops.ts";
 import { boatShape, markAt, markSheet, partShape, PLAIN, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
@@ -161,9 +163,14 @@ if(o.w>1.5)d=59.-max(abs(q.x),abs(q.y));else{q.y*=1.12;float a=atan(q.y,q.x);d=5
 float n=fb(q/5.+7.);c=mix(c,vec3(.150,.099,.051)*(.62+.7*n),smoothstep(-1.5,1.5,d+4.*(n-.5)));}return c;}`;
 
 /** Flames glow and smoke covers: soft puffs that face the camera, shaped by their number alone. */
+/** Ground that fights have trodden bare. */
+const TRODDEN_MAIN = "\nif(tro>.5){vec2 k=(wp.xz-trb.xy)/trb.zw;if(k.x>0.&&k.x<1.&&k.y>0.&&k.y<1.){float q=texture2D(tr,k).r;q=smoothstep(.06,.95,q*(.55+.9*fb(wp.xz/26.))+.12*(q>0.?n1(wp.xz/7.)-.5:0.));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.150,.105,.062)*(.6+.8*fb(wp.xz/14.+3.)),.78*q);}}";
 const PUFF_VS = "in vec2 own;out vec2 u;out vec2 k;void main(){u=uv*2.-1.;k=own;vec4 c=modelViewMatrix*instanceMatrix*vec4(0.,0.,0.,1.);float s=length(instanceMatrix[0].xyz);c.xy+=position.xy*s*SIZE;c.z+=s*2.;gl_Position=projectionMatrix*c;}";
 const PUFF_FS = `precision highp float;in vec2 u;in vec2 k;layout(location=0) out highp vec4 oc;layout(location=1) out highp vec4 on;uniform sampler2D nz;uniform float pale;
 void main(){vec2 q=u*.045+vec2(k.x*.137,k.x*.291);float n=texture(nz,q).r,r=length(u*vec2(1.1,.95))+(n-.5)*1.5,a=1.-smoothstep(.05,.8,r);a*=(1.-smoothstep(.75,1.,length(u)))*k.y;on=vec4(0.);`;
+const DUST_FS = `${PUFF_FS}float l=clamp(.55+2.2*(n-texture(nz,q+vec2(-.012,.014)).r)+.25*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.105,.078,.048),vec3(.33,.265,.175),l)*pale*a,a);}`;
+/** Dust lies flat, low over the ground: the men stand out of it. */
+const DUST_VS = "in vec2 own;out vec2 u;out vec2 k;void main(){u=uv*2.-1.;k=own;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position.x*SIZE,0.,-position.y*SIZE,1.);}";
 const FLAME_FS = `${PUFF_FS}vec3 c=mix(vec3(.75,.10,.015),vec3(1.9,.95,.28),a*a);oc=vec4(c*a*.45,0.);}`;
 const SMOKE_FS = `${PUFF_FS}float l=clamp(.5+2.6*(n-texture(nz,q+vec2(-.012,.014)).r)+.28*(u.y-u.x),0.,1.);oc=vec4(mix(vec3(.022,.020,.026),vec3(.175,.150,.140),l)*pale*a*.8,a*.8);}`;
 
@@ -216,6 +223,7 @@ const KM = 1000;
 const MAX_BLOCKS = 6000;
 const MAX_PARTS = 2000;
 const MAX_PUFFS = 3000;
+const MAX_DUST = 6000;
 const MAX_TREES = 100000;
 
 interface Level {
@@ -352,14 +360,15 @@ export class BlockRenderer {
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
       tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
+      tr: { value: null }, trb: { value: new T.Vector4(0, 0, 1, 1) }, tro: { value: 0 },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(style.sides.carthage.top) }, cR: { value: new T.Color(style.sides.rome.top) },
     };
     this.groundMat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
       Object.assign(q.uniforms, this.U);
       q.vertexShader = q.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 wp;varying vec3 wn;").replace("#include <begin_vertex>", "#include <begin_vertex>\nwp=position;wn=normal;");
       q.fragmentShader = q.fragmentShader
-        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}`)
-        .replace("#include <map_fragment>", `${map ? MAP_MAIN : GROUND_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
+        .replace("#include <common>", `#include <common>\nvarying vec3 wp;varying vec3 wn;uniform float tm,wide;uniform vec2 flow;uniform vec3 grain;uniform sampler2D gt;uniform vec4 gb;uniform sampler2D tr;uniform vec4 trb;uniform float tro;${NOISE}\n${GRAIN}\n${map ? MAP_FS : GROUND_FS}\n${SOIL_FS}`)
+        .replace("#include <map_fragment>", `${map ? MAP_MAIN : GROUND_MAIN + TRODDEN_MAIN}\ndiffuseColor.rgb=soil(diffuseColor.rgb,wp.xz);`)
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
@@ -435,6 +444,51 @@ export class BlockRenderer {
     this.flat.add(this.sheet);
   }
 
+  /** The figures of each look, made when a picture first asks for them. */
+  private readonly figures = new Map<Troops, TroopFigures>();
+  /** Draws the troops in the plan's look and gives back what stays a block. */
+  private troops(p: Plan): Block[] {
+    if (p.troops !== "blocks" && !this.figures.has(p.troops)) {
+      this.figures.set(p.troops, new TroopFigures(p.troops, (g, n) => this.many(g, two(new T.MeshToonMaterial({ vertexColors: true, gradientMap: shade, side: T.DoubleSide }), undefined, false), n)));
+    }
+    let rest = p.blocks;
+    for (const [look, f] of this.figures) {
+      if (look === p.troops) rest = f.draw(p.blocks, this.on, p.t);
+      else f.clear();
+    }
+    return rest;
+  }
+  private dusty: T.InstancedMesh | null = null;
+  private trod: T.DataTexture | null = null;
+  /** Dust over the fight and the ground it has trodden bare. */
+  private dust(p: Plan): void {
+    if (p.dust.length > MAX_DUST) throw new Error(`too much dust: ${p.dust.length} puffs, at most ${MAX_DUST}`);
+    if (p.dust.length && !this.dusty) {
+      this.dusty = this.puffs(DUST_FS, "2.4", false, this.U.nz!.value, MAX_DUST, DUST_VS);
+      (this.dusty.material as T.Material).side = T.DoubleSide;
+    }
+    if (this.dusty) {
+      const [o, M] = [this.dusty, new T.Matrix4()];
+      const own = o.geometry.attributes.own!;
+      p.dust.forEach((q, i) => {
+        o.setMatrixAt(i, M.makeScale(q.r, q.r, q.r).setPosition(q.x, this.on.height(q.x, q.y) + 13, -q.y));
+        own.setXY(i, q.id, q.alpha);
+      });
+      o.count = p.dust.length;
+      o.instanceMatrix.needsUpdate = own.needsUpdate = true;
+    }
+    this.trod?.dispose();
+    this.trod = null;
+    this.U.tro!.value = p.trodden ? 1 : 0;
+    if (!p.trodden) return void (this.U.tr!.value = null);
+    const { n, wide } = TRODDEN;
+    this.trod = new T.DataTexture(Uint8Array.from(p.trodden.worn, (v) => Math.round(255 * v)), n, n, T.RedFormat);
+    this.trod.minFilter = this.trod.magFilter = T.LinearFilter;
+    this.trod.unpackAlignment = 1;
+    this.trod.needsUpdate = true;
+    this.U.tr!.value = this.trod;
+    this.U.trb!.value.set(p.trodden.at[0] - wide / 2, -p.trodden.at[1] - wide / 2, wide, wide);
+  }
   private many(geo: T.BufferGeometry, mat: T.Material, n: number): T.InstancedMesh {
     const o = new T.InstancedMesh(geo, mat, n);
     o.castShadow = o.receiveShadow = true;
@@ -447,15 +501,15 @@ export class BlockRenderer {
     return o;
   }
 
-  private puffs(fragmentShader: string, size: string, glows: boolean, nz: T.Texture): T.InstancedMesh {
+  private puffs(fragmentShader: string, size: string, glows: boolean, nz: T.Texture, n = MAX_PUFFS, vertexShader = PUFF_VS): T.InstancedMesh {
     const g = new T.PlaneGeometry(1, 1);
-    g.setAttribute("own", new T.InstancedBufferAttribute(new Float32Array(MAX_PUFFS * 2), 2));
+    g.setAttribute("own", new T.InstancedBufferAttribute(new Float32Array(n * 2), 2));
     const m = new T.ShaderMaterial({
       glslVersion: T.GLSL3, transparent: true, depthWrite: false, defines: { SIZE: size },
       blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: glows ? T.OneFactor : T.OneMinusSrcAlphaFactor,
-      uniforms: { nz: { value: nz }, pale: { value: 1 } }, vertexShader: PUFF_VS, fragmentShader,
+      uniforms: { nz: { value: nz }, pale: { value: 1 } }, vertexShader, fragmentShader,
     });
-    const o = this.many(g, m, MAX_PUFFS);
+    const o = this.many(g, m, n);
     o.castShadow = o.receiveShadow = false;
     // Smoke first, flames shine over it.
     o.renderOrder = glows ? 2 : 1;
@@ -875,7 +929,8 @@ export class BlockRenderer {
     this.R.shadowMap.needsUpdate = true;
 
     this.edge.value = this.g.map ? 0 : (style.blocks.edge.width * Hh) / 1080;
-    this.place(p.blocks, p.props);
+    this.place(this.troops(p), p.props);
+    this.dust(p);
     this.camps(p.camps);
     // Smoke has no light of its own: it is as bright as the hour, but stays readable at night.
     const [q, e] = [[...m3("sun"), ...m3("sky")], [...LIGHTS.evening!.sun, ...LIGHTS.evening!.sky]].map((l) => l.reduce((s, v) => s + v, 0)) as [number, number];

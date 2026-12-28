@@ -15,7 +15,7 @@ import type { Footing } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { checkMeetings, type End, type Meet, ordered } from "./encounter.ts";
 import { advance, alongTrail, BENDS, type Bends, behind, beside, dir, gentle, headingTo, type Lead, right, setOut, softened, wayInFile, wrap } from "./lead.ts";
-import { along, type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
+import { along, type BeatTime, type Group, groupAt, type Lockable, type Pair, place, type Pos, type Scene, timeOf, type Troops } from "./model.ts";
 
 // ---- The file --------------------------------------------------------------------------------------------------------
 
@@ -981,8 +981,19 @@ export function middles(s: Scene, battle: number, t: number): Pair[] {
   return [...by.values()].map((l) => [l.reduce((a, q) => a + q.x, 0) / l.length, l.reduce((a, q) => a + q.y, 0) / l.length]);
 }
 
-/** The battles of a scene as the renderer's blocks. */
-export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
+/** How much later than its block the last piece of a living mass goes its way, in seconds. */
+const TRAIL = [0.18, 0.36, 0.54];
+/** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago. */
+export function battleBlocks(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): Block[] {
+  const now = blocksAt(s, on, t);
+  if (troops !== "mass" || !now.length) return now;
+  const key = (b: Block) => `${b.of}/${b.act!.id}`;
+  const then = TRAIL.map((d) => new Map(blocksAt(s, on, t - d).map((b) => [key(b), b])));
+  return now.map((b) => ({ ...b, trail: [b, ...then.map((m) => m.get(key(b)) ?? b)] }));
+}
+/** A number that stands for a name, the same every time. */
+const numberOf = (id: string) => [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 9973, 7);
+function blocksAt(s: Scene, on: Footing, t: number): Block[] {
   if (!s.file.battles.length) return [];
   const [K, L] = [tempo.unit_m, LENGTH];
   return fighters(s, t).map((q) => {
@@ -1008,7 +1019,14 @@ export function battleBlocks(s: Scene, on: Footing, t: number): Block[] {
       ...(horse && q.fallen > 0 ? { roll: (H(q.id, 7) < 0.5 ? -0.8 : 0.8) * Math.sin(Math.PI * Math.min(1, down * 1.05)) } : {}),
       up,
       L: p.block[0]! * size, W: p.block[1]! * size, H: tall + foot,
-      side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down, ...(p.loose ? {} : { front: q.front }),
+      side: sideOf(q.unit.side), mark: p.mark as MarkSign, part: [0, 0, 1, 1], fallen: down,
+      act: {
+        kind: horse ? "rider" : "man", id: q.id, rank: Math.floor(q.id / 5) % 5, unit: numberOf(q.unit.id), shown: q.shown, walked: q.walked, go,
+        // It gets ready a moment before it meets its foe, and stops when its unit breaks.
+        war: Math.min(1, Math.max(0, (t - q.unit.met + 2.5) / 1.6)) * (1 - Math.min(1, Math.max(0, (t - q.unit.broke) / 0.8))),
+        flee: t >= q.unit.broke ? 1 : 0, lunge: q.lunge * (1 - q.fallen),
+      },
+      ...(p.loose ? {} : { front: q.front }),
     };
   });
 }
