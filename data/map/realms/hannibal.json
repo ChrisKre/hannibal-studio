@@ -21,21 +21,21 @@
       "id": "samnium",
       "name": "Samnium und die Hirpiner",
       "why": "The Samnites without the Pentri, and the Hirpini, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The colony of Beneventum inside it stayed with Rome and is not shown.",
-      "open": "Wann diese Völker zu Rom zurückkehrten. Bis dahin bleibt die Fläche grün.",
+      "open": "Wann jedes dieser Völker zu Rom zurückkehrte: Die Karte zeigt alle auf einmal, erst mit Hannibals Rückzug nach Bruttium.",
       "outline": [{"line": "samnium-north", "edge": "approximate"}, {"line": "samnium-lucania", "edge": "approximate"}, {"line": "samnium-south", "edge": "approximate"}, {"line": "campania-samnium", "reverse": true, "edge": "approximate"}]
     },
     {
       "id": "lucania",
       "name": "Lukanien",
       "why": "The Lucanians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on the gulf (Metapontum, Thurii) lie at its edge and went over at times of their own.",
-      "open": "Wann die Lukaner zu Rom zurückkehrten. Bis dahin bleibt die Fläche grün.",
+      "open": "Wann Metapont und Thurioi am Rand der Fläche an Rom zurückfielen.",
       "outline": [{"line": "lucania-north", "edge": "approximate"}, {"sea": [[17.3, 40.2], [17.1, 39.75]]}, {"line": "lucania-bruttium", "reverse": true, "edge": "approximate"}, {"sea": [[15.4, 39.8], [14.7, 40.1], [14.7, 40.4]]}, {"line": "silarus-lower", "edge": "approximate"}, {"line": "samnium-lucania", "reverse": true, "edge": "approximate"}]
     },
     {
       "id": "bruttium",
       "name": "Bruttium",
       "why": "The Bruttians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on its coast (Locri, Croton) went over at times of their own; Regium stayed with Rome and is not shown.",
-      "open": "Wann Bruttium zu Rom zurückkehrte. Bis dahin bleibt die Fläche grün.",
+      "open": "Wann Kroton und Petelia an Rom zurückfielen. Die Karte zeigt ganz Bruttium auf einmal römisch, mit Hannibals Abfahrt.",
       "outline": [{"line": "lucania-bruttium", "edge": "approximate"}, {"sea": [[17.3, 39.75], [17.6, 39.0], [16.7, 37.6], [15.62, 37.65], [15.6, 38.2], [15.62, 38.3], [15.5, 38.6], [15.5, 39.5]]}]
     },
     {
@@ -98,28 +98,28 @@
       "id": "massylii",
       "name": "Reich der Massyler",
       "why": "The eastern Numidian kingdom, later Masinissa's: Hoyos has the Massyli in the east (fact hoyos-two-numidian-kingdoms). Bare until an event gives it a holder. All edges are readings; to the south it runs off the picture.",
-      "open": "Wer das Reich vor Masinissa hielt und wann es die Seite wechselte.",
+      "open": "Wer das Reich vor 201 v. Chr. hielt und wann es die Seite wechselte.",
       "outline": [{"line": "carthage-numidia", "edge": "disputed"}, {"sea": [[10.2, 34.3]]}, {"line": "numidia-ampsaga", "reverse": true, "edge": "disputed"}, {"sea": [[6.1, 37.4], [8.75, 37.4]]}]
     },
     {
       "id": "masaesylii",
       "name": "Reich der Masäsyler",
       "why": "The larger western Numidian kingdom under Syphax (fact hoyos-two-numidian-kingdoms). Bare until an event gives it a holder. All edges are readings; to the south it runs off the picture.",
-      "open": "Wann Syphax zu Rom und wann zu Karthago hielt.",
+      "open": "Wann Syphax zu Rom und wann zu Karthago hielt, und wer das Land nach ihm bekam.",
       "outline": [{"line": "numidia-ampsaga", "edge": "disputed"}, {"sea": [[5.9, 34.2], [-2.6, 34.2]]}, {"line": "numidia-west", "edge": "disputed"}, {"sea": [[-2.33, 35.7], [0, 36.6], [3, 37.4], [6.1, 37.4]]}]
     },
     {
       "id": "barcid-spain",
       "name": "Karthagos Spanien",
       "why": "Carthage's Spain up to the Ebro, with New Carthage its seat: Hamilcar made many Iberians subjects, by Hasdrubal's death Carthage held most of Iberia, and after Hannibal's campaigns all south of the Ebro but Saguntum was Punic (Livy). The inland edge is a reading; Livy says the Olcades were within reach more than under rule. The town of Saguntum lies inside it and has a holder of its own.",
-      "open": "Wann welcher Teil Spaniens an Rom fiel. Nach 209 v. Chr. zeigt die Karte hier zu viel Grün.",
+      "open": "Wann welcher Teil Spaniens an Rom fiel. Die Karte zeigt es auf einmal, 206 v. Chr.; von 209 bis dahin ist hier zu viel Grün.",
       "outline": [{"line": "ebro-lower", "edge": "firm"}, {"line": "barcid-inland", "edge": "approximate"}, {"line": "tagus", "edge": "approximate"}, {"line": "tagus-guadiana", "edge": "approximate"}, {"line": "guadiana-lower", "edge": "approximate"}, {"sea": [[-7.45, 36.9], [-6, 35.8], [-5.3, 35.9], [-2, 36.5], [0.5, 38.6], [-0.2, 39.4], [1.2, 40.6]]}]
     },
     {
       "id": "beyond-the-ebro",
       "name": "Land zwischen Ebro und Pyrenäen",
       "why": "The peoples between the Ebro and the Pyrenees whom Hannibal subdued in 218 and left under Hanno (Polybius and Livy name them differently; the Bargusii were restless). The area they lived in is a reading.",
-      "open": "Wer das Land hielt, nachdem Gnaeus Scipio gelandet war. Nach 218 v. Chr. zeigt die Karte hier wohl zu viel Grün.",
+      "open": "Wer das Land hielt, nachdem Gnaeus Scipio gelandet war. Von 218 bis 206 v. Chr. zeigt die Karte hier wohl zu viel Grün.",
       "outline": [{"line": "ebro-lower", "edge": "firm"}, {"line": "segre", "edge": "approximate"}, {"line": "pyrenees-east", "edge": "approximate"}, {"sea": [[3.5, 42.3], [3.5, 41.0], [1.2, 40.5]]}]
     },
     {

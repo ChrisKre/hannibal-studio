@@ -94,7 +94,9 @@ export function when(s: Step | undefined): string {
 }
 const LOOK_NAMES: Record<(typeof CITY_SHOWS)[number], string> = { hidden: "unsichtbar", visible: "sichtbar, ohne Namen", named: "mit Namen", lit: "im Licht", large: "groß und im Licht" };
 const lookOf = (how: string): CityLook => [0, 1, 2, 3].map((i) => (CITY_SHOWS.indexOf(how as "lit") > i ? 1 : 0)) as CityLook;
-const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago" };
+const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", agrigentum: "Agrigent", croton: "Kroton", locri: "Lokri", metapontum: "Metapont", thurii: "Thurioi", tarentum: "Tarent", spain: "Spanien", italy: "Italien" };
+/** From this close on (metres a unit), the small towns carry their names. */
+const TOWN_NAMES = 1100;
 const KIND = { ruled: "", allied: ", als Verbündeter" };
 const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschickt", answered: "beantwortet", kept: "übernommen", refused: "verworfen" };
 const [CROSSING, STEP, HOLD] = [900, 900, 2400];
@@ -166,6 +168,11 @@ export async function main(store: Store = serverStore()): Promise<void> {
     return p ? [p.x, p.y] : site ? forward(stage.projection, ...site) : null;
   };
 
+  /** The towns that have no model yet: a dot of this page from the first event that reaches them, never in a film. */
+  const towns = Object.keys(world.places)
+    .filter((id) => !ids.includes(id) && spotOf(id) && steps.some((s) => s.changes?.some((c) => c.place === id)))
+    .map((id) => ({ id, name: nameOf(id), spot: spotOf(id)!, from: introducedAt(world, id) }));
+
   // ---------- the picture
   let looksShown = looksNow();
   let due = false;
@@ -198,7 +205,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     if (f < 1) draw();
     else moving = null;
   }
-  /** Rings that are the preview's, not the film's: where the event happens, a siege (dashed), what is chosen (blue). */
+  /** What is the preview's, not the film's: the towns without a model, and rings where the event happens, a siege (dashed), what is chosen (blue). */
   function marks(ctx: CanvasRenderingContext2D, u: number): void {
     const ring = (p: [number, number], r: number, colour: string, dash: number[] = []) => {
       const [x, y] = blocks.px(p);
@@ -214,8 +221,33 @@ export async function main(store: Store = serverStore()): Promise<void> {
       ctx.restore();
       return [x, y] as const;
     };
+    const write = (text: string, x: number, y: number, size: number) => {
+      ctx.font = `700 ${size * u}px Cinzel`;
+      ctx.textAlign = "center";
+      ctx.lineWidth = 3.4 * u;
+      ctx.strokeStyle = "rgba(12, 9, 10, 0.86)";
+      ctx.fillStyle = "#fbf6e8";
+      ctx.strokeText(text, x, y);
+      ctx.fillText(text, x, y);
+    };
     const s = stateNow();
     const place = steps[at]?.place;
+    for (const t of towns) {
+      if (at < t.from) continue;
+      const [x, y] = blocks.px(t.spot);
+      const h = s.places[t.id];
+      const now = steps[at]?.changes?.some((c) => c.place === t.id);
+      ctx.beginPath();
+      ctx.arc(x, y, 4.6 * u, 0, 7);
+      ctx.fillStyle = h ? colourOf(h.holder) : style.campaign.city_free;
+      ctx.fill();
+      ctx.lineWidth = 1.6 * u;
+      ctx.strokeStyle = "#fbf6e8";
+      ctx.stroke();
+      if (h?.besieged) ring(t.spot, 9, "#ff9a5a", [4, 3]);
+      else if (now && t.id !== place) ring(t.spot, 9, "#f1d79a");
+      if (t.id !== place && (now || seen().mpu < TOWN_NAMES)) write(t.name, x, y + 17 * u, now ? 13 : 10);
+    }
     for (const id of ids) {
       if (looksShown[id]![0] < 0.5) continue;
       if (s.places[id]?.besieged) ring(spotOf(id)!, 34, "#ff9a5a", [7, 5]);
@@ -224,13 +256,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const p = place && !ids.includes(place) ? spotOf(place) : null;
     if (p) {
       const [x, y] = ring(p, 9, "#f1d79a");
-      ctx.font = `700 ${13 * u}px Cinzel`;
-      ctx.textAlign = "center";
-      ctx.lineWidth = 3.4 * u;
-      ctx.strokeStyle = "rgba(12, 9, 10, 0.86)";
-      ctx.fillStyle = "#fbf6e8";
-      ctx.strokeText(nameOf(place!), x, y + 25 * u);
-      ctx.fillText(nameOf(place!), x, y + 25 * u);
+      write(nameOf(place!), x, y + 25 * u, 13);
     }
     const spot = chosen?.spot ?? (chosen?.on.startsWith("places/") ? spotOf(chosen.on.slice(7)) : null);
     if (spot) ring(spot, chosen!.on === "map" ? 7 : 27, "#4aa0f0");
@@ -439,6 +465,8 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const u = Math.min(canvas.width, canvas.height) / UNITS;
     const near = (stage.places ?? []).filter((p) => (looksShown[p.id]?.[0] ?? 0) > 0.5).map((p) => ({ id: p.id, d: Math.hypot(blocks.px([p.x, p.y])[0] - x, blocks.px([p.x, p.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
     if (near && near.d < 32 * u) return { on: `places/${near.id}` };
+    const town = towns.filter((t) => at >= t.from).map((t) => ({ id: t.id, d: Math.hypot(blocks.px(t.spot)[0] - x, blocks.px(t.spot)[1] - y) })).sort((a, b) => a.d - b.d)[0];
+    if (town && town.d < 13 * u) return { on: `places/${town.id}` };
     const spot = blocks.ground(x, y);
     const area = blocks.areaAt("hannibal", mapAt(at), ...spot);
     return { on: area ? `areas/${area}` : "map", spot };
