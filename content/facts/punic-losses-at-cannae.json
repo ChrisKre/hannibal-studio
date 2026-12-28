@@ -14,7 +14,9 @@
   "when": "216 BC",
   "hook": "The winner's price: most of Hannibal's dead were Gauls, as Polybius counts",
   "status": "compared",
-  "disputed_by": [],
+  "disputed_by": [
+    "livy-hannibal-buries-his-dead"
+  ],
   "compared": {
     "hash": "f87e748c1cdd8e40b7cfe2aa480c9c1be3642490365d0ea10a018330af0e99da"
   }

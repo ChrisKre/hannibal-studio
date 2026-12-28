@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after Cannae a letter from the propraetor Titus Otacilius in Sicily told Rome that a Carthaginian fleet was laying waste the kingdom of Hiero and that another stood ready at the Aegates islands to attack Lilybaeum and the Roman province as soon as he went to help",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-56",
+      "words": "regnum Hieronis classe Punica vastari"
+    },
+    {
+      "source": "livy-latin-22-56",
+      "words": "aliam classem ad Aegates insulas stare paratam instructamque"
+    },
+    {
+      "source": "livy-latin-22-56",
+      "words": "Lilybaeum extemplo provinciamque aliam Romanam adgrederentur"
+    }
+  ],
+  "hook": "In the days of Cannae the war is at the gates of Syracuse too",
+  "status": "compared",
+  "compared": {
+    "hash": "e628c7f14c998fd007bd98b49cf883ee2670332710f75cd0f05cf5c52664e7de"
+  }
+}

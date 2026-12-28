@@ -1,0 +1,9 @@
+{
+  "fact": "livy-young-scipio-at-canusium",
+  "hash": "94fd245a391d66051abb070c113009a4fb027f82f3ca0d1893adb32e7740735a",
+  "verdict": "supported",
+  "reason": "22.53 [1]-[3] names the four tribunes and gives the command by common consent to the very young Scipio and Appius Claudius Pulcher; 22.54 [4]-[5] places them at Canusium.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says one of the ten envoys had gone back into Hannibal's camp as if he had forgotten something, to be free of his oath, and then went home in Rome; the senate had him seized and taken back to Hannibal; Livy also gives a different account, in which more envoys stayed behind and were only just not handed over, and wonders that the authors disagree so much",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-58",
+      "words": "veluti aliquid oblitus, iuris iurandi solvendi causa cum in castra redisset"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "custodibus publice datis deducendum ad Hannibalem esse"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "est et alia de captivis fama"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "victosque paucis sententiis qui dedendos censuerint"
+    }
+  ],
+  "hook": "A trick with an oath, and Rome sends the man back to Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "46c60788681cae0aaf6270e5b1e4f09a90c27e5da3728b7680213e5291937f81"
+  }
+}

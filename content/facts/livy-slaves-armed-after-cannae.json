@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Marcus Junius was named dictator with Tiberius Sempronius as master of the horse; they enrolled men from seventeen up and some still younger, four legions and a thousand horse, took old spoils down from temples and porticoes, and bought and armed eight thousand strong young slaves with public money, asking each one first whether he wished to serve",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-57",
+      "words": "dilectu edicto iuniores ab annis septendecim et quosdam praetextatos scribunt"
+    },
+    {
+      "source": "livy-latin-22-57",
+      "words": "quattuor ex his legiones et mille equites effecti"
+    },
+    {
+      "source": "livy-latin-22-57",
+      "words": "vetera spolia hostium detrahunt templis porticibusque"
+    },
+    {
+      "source": "livy-latin-22-57",
+      "words": "octo milia iuvenum validorum ex servitiis prius sciscitantes singulos, vellentne militare, empta publice armaverunt"
+    }
+  ],
+  "hook": "Rome arms boys, slaves and weapons off its temple walls",
+  "status": "compared",
+  "compared": {
+    "hash": "3834355b2bfddc738a9bde48f9be96dad88aa3d5e5f8e5843d227e4fc2865093"
+  }
+}

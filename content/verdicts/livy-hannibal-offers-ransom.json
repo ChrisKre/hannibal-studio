@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-offers-ransom",
+  "hash": "596ec1de5731ced3a567667baeb411e72640c81d9d910dc70af12a1dba66bd0e",
+  "verdict": "supported",
+  "reason": "22.58 [1]-[3] gives the freed allies and the mild speech, [4]-[6] the ransom and the ten men, [7] Carthalo with terms if Rome inclined to peace, which carries the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,25 @@
+{
+  "title": "The survivors gather at Canusium under young Scipio",
+  "facts": [
+    "livy-busa-of-canusium",
+    "livy-young-scipio-at-canusium",
+    "livy-scipio-draws-his-sword"
+  ],
+  "who": [
+    "scipio-africanus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-night-breakout"
+  ],
+  "before": [
+    "varro-joins-the-survivors"
+  ]
+}

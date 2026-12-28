@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says relatives of the prisoners stretched out their hands towards the senate house and begged, but after a speech of Titus Manlius Torquatus, who held against them that they had not broken out with Sempronius Tuditanus, the senate refused to ransom them; Livy also names the money, since much had already gone to buy and arm the slaves and nobody wanted to make Hannibal rich",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-60",
+      "words": "manusque ad curiam tendebant orantes ut sibi liberos fratres cognatos redderent"
+    },
+    {
+      "source": "livy-latin-22-60",
+      "words": "T. Manlius Torquatus"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "nec Hannibalem maxime huiusce rei, ut fama erat, egentem locupletari volebant"
+    },
+    {
+      "source": "livy-latin-22-61",
+      "words": "triste responsum, non redimi captivos, redditum esset"
+    }
+  ],
+  "hook": "Rome buys slaves for its army and leaves its own soldiers to Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "478c7e4871311a2aab96c8f6ccf89b511edd09186f6a521f4c427ec89eb78222"
+  }
+}

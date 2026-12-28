@@ -341,6 +341,16 @@
         "hannibal-camps-by-larger-roman-camp"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "6.58": {
+      "date": "2026-12-28",
+      "hash": "638447ceb75a6f6a216a913e22446327ef7c87ebc187c06e5e7f6fd63cbb6e02",
+      "facts": [
+        "polybius-hannibal-struck-by-rome",
+        "polybius-ten-envoys-of-the-prisoners"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

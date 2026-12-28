@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the smaller Roman camp gave itself up sooner than Hannibal had hoped, for a price of three hundred silver coins for each Roman, two hundred for each ally and a hundred for each slave, each man to leave with one garment; the larger camp was surrendered on the same terms by the wounded and the timid, after about four thousand foot and two hundred horse had fled to Canusium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-52",
+      "words": "in capita Romana trecenis nummis quadrigatis, in socios ducenis, in servos centenis"
+    },
+    {
+      "source": "livy-latin-22-52",
+      "words": "cum singulis abirent vestimentis"
+    },
+    {
+      "source": "livy-latin-22-52",
+      "words": "ad quattuor milia hominum et ducenti equites"
+    },
+    {
+      "source": "livy-latin-22-52",
+      "words": "castra ipsa ab sauciis timidisque eadem condicione qua altera tradita hosti"
+    }
+  ],
+  "hook": "A Roman costs three hundred coins, a slave one hundred",
+  "status": "compared",
+  "compared": {
+    "hash": "44444b8ab0642b351ea8c3061c738c5229aca5e363a4048027c1d9461c555be8"
+  }
+}

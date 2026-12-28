@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hannibal took eight thousand men who had been left to guard the Roman camp and let them send ten of their leading men to Rome on oath, asking three minae for each; the senate saw that he wanted money and wanted to take the fighting spirit from his enemies by showing that the beaten could still hope to be saved, and refused, making it a rule for its own soldiers to win or die; the one envoy who had tried to trick the oath was bound and given back to the enemy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-6-58",
+      "words": "ἐγκρατὴς ἐγένετο τῶν τὸν χάρακα φυλαττόντων ὀκτακισχιλίων"
+    },
+    {
+      "source": "polybius-greek-6-58",
+      "words": "τρεῖς μνᾶς ἕκαστον"
+    },
+    {
+      "source": "polybius-greek-6-58",
+      "words": "τὸ φιλότιμον ἐν ταῖς μάχαις ἐξελέσθαι τῶν ἀντιταττομένων"
+    },
+    {
+      "source": "polybius-greek-6-58",
+      "words": "ἢ νικᾶν μαχομένους ἢ θνήσκειν"
+    },
+    {
+      "source": "polybius-greek-6-58",
+      "words": "τὸν δὲ σοφισάμενον πρὸς τὸ λῦσαι τὸν ὅρκον δήσαντες ἀποκατέστησαν πρὸς τοὺς πολεμίους"
+    }
+  ],
+  "hook": "Win or die: Rome will not buy back a beaten soldier",
+  "status": "compared",
+  "compared": {
+    "hash": "b28154a533eb177412ed095de496d09a465aea8f4553acbf3ea54bbf808b3d64"
+  }
+}

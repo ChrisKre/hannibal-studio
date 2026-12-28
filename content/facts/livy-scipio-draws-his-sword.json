@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when word came that young nobles led by Marcus Caecilius Metellus were thinking of leaving Italy by ship for some king, Scipio went to Metellus' quarters with a few men, held his drawn sword over them and swore, and made all of them swear, not to desert the Roman people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-53",
+      "words": "quorum principem M. Caecilium Metellum, mare ac naves spectare, ut deserta Italia ad regum aliquem transfugiant"
+    },
+    {
+      "source": "livy-latin-22-53",
+      "words": "stricto super capita consultantium gladio"
+    },
+    {
+      "source": "livy-latin-22-53",
+      "words": "ego rem publicam populi Romani non deseram neque alium civem Romanum deserere patiar"
+    }
+  ],
+  "hook": "Scipio draws his sword on Romans who want to give up Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "0f737243b0c3ce8bf59e82a4dae2a433334e941cd31c7ff09304be0d504a0740"
+  }
+}

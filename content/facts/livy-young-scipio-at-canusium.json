@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says four military tribunes were with the survivors at Canusium, and by common consent the command went to the very young Publius Scipio and to Appius Claudius Pulcher",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-53",
+      "words": "tribuni militum quattuor essent"
+    },
+    {
+      "source": "livy-latin-22-53",
+      "words": "omnium consensu ad P. Scipionem admodum adulescentem et ad Ap. Claudium summa imperii delata est"
+    },
+    {
+      "source": "livy-latin-22-54",
+      "words": "Appiusque et Scipio"
+    }
+  ],
+  "hook": "Among the survivors of Cannae a very young man is given command, with one other: Scipio",
+  "status": "compared",
+  "compared": {
+    "hash": "b90f8bf21212d0a19d1d804a717d0a9afe40f696a388f65735cfa9dd9571f1ec"
+  }
+}

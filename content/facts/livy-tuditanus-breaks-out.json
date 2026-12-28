@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that in the night after Cannae the military tribune Publius Sempronius Tuditanus told the men in the smaller camp to break out before daylight rather than be priced by the enemy; about six hundred followed him in a wedge through the Numidians, moving their shields to the right side, first to the larger camp and then with others to Canusium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-50",
+      "words": "P. Sempronius Tuditanus tribunus militum"
+    },
+    {
+      "source": "livy-latin-22-50",
+      "words": "stringit gladium cuneoque facto per medios vadit hostes"
+    },
+    {
+      "source": "livy-latin-22-50",
+      "words": "translatis in dextrum scutis in maiora castra ad sescenti evaserunt"
+    },
+    {
+      "source": "livy-latin-22-50",
+      "words": "Canusium incolumes perveniunt"
+    }
+  ],
+  "hook": "Six hundred men cut their way out through the enemy by night",
+  "status": "compared",
+  "compared": {
+    "hash": "b282c00691e4464b4789ac439f219f4f8f1fb2db94b24c033d6b1aeb4d31a053"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says about four thousand five hundred foot and horse came to the consul at Venusia, where the townsmen gave them clothes, money and weapons; Varro then led them to Canusium, where some ten thousand had gathered, and it was again something like a consul's army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-54",
+      "words": "ad quattuor milia et quingenti pedites equitesque"
+    },
+    {
+      "source": "livy-latin-22-54",
+      "words": "Varro ipse Canusium copias traduxit; et iam aliqua species consularis exercitus erat"
+    },
+    {
+      "source": "livy-latin-22-54",
+      "words": "ad decem milia hominum"
+    }
+  ],
+  "hook": "From the wreck of Cannae comes an army that can at least hold a wall",
+  "status": "compared",
+  "compared": {
+    "hash": "163949d178b749c3be7ac522a3e1224ce07ed7c668e96204fcd2311e35646797"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after Cannae Fabius Maximus advised the senate to send light horsemen out on the Appian and Latin roads to learn what was left and what Hannibal was doing, and to keep the women indoors, stop the wailing, impose silence and put guards at the gates so that nobody left the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-55",
+      "words": "Q. Fabius Maximus censuit equites expeditos et Appia et Latina via mittendos"
+    },
+    {
+      "source": "livy-latin-22-55",
+      "words": "matronas publico arceant"
+    },
+    {
+      "source": "livy-latin-22-55",
+      "words": "custodesque praeterea ad portas ponant, qui prohibeant quemquam egredi urbe"
+    }
+  ],
+  "hook": "Fabius tells Rome what to do: silence, and guards at the gates",
+  "status": "compared",
+  "compared": {
+    "hash": "6ed3ec2326bf8919e9a46b2990d424c66f63cd97b691c7b0eae2d2fa9c66c1da"
+  }
+}

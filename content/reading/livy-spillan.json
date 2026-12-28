@@ -686,6 +686,145 @@
         "livy-hannibal-thinks-of-gaul"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.49": {
+      "date": "2026-12-28",
+      "hash": "532e0ae700607ada25146b9ab522a4a5adef7d30e0f26f7771891c197168c688",
+      "facts": [],
+      "covered": [
+        "aemilius-fights-in-the-centre",
+        "cannae-dead-livy",
+        "lentulus-offers-his-horse",
+        "livy-dismounted-in-chains",
+        "livy-fugitives-to-the-camps",
+        "livy-officers-killed-and-captured",
+        "livy-varro-fifty-or-seventy"
+      ],
+      "note": "Read with the Latin; already covered."
+    },
+    "22.50": {
+      "date": "2026-12-28",
+      "hash": "f90b953d0b810bc936f3831942ed26e06bc304b6842bc0bd0fb7fc158be3e14b",
+      "facts": [
+        "livy-tuditanus-breaks-out"
+      ],
+      "covered": [
+        "livy-varro-fifty-or-seventy"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.51": {
+      "date": "2026-12-28",
+      "hash": "d6057d38ecf1f98283605f2a2c13ba920c3c61ff4d0a58b8e3e4cd4128b5c19c",
+      "facts": [],
+      "covered": [
+        "livy-field-the-next-day",
+        "maharbal-know-how-to-conquer"
+      ],
+      "note": "Read with the Latin; already covered (Maharbal, the field the next day)."
+    },
+    "22.52": {
+      "date": "2026-12-28",
+      "hash": "b5ad9f6a83beab7a93eb8933c33caf684cef5274093af091b4bf5d17be8fa4df",
+      "facts": [
+        "livy-busa-of-canusium",
+        "livy-camps-surrender-for-ransom",
+        "livy-hannibal-buries-his-dead"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.53": {
+      "date": "2026-12-28",
+      "hash": "7242e2fd3d98255f0ff6ec7ac69b9aa8758be63e4149e9ba0dbd249ad87e29c9",
+      "facts": [
+        "livy-scipio-draws-his-sword",
+        "livy-young-scipio-at-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.54": {
+      "date": "2026-12-28",
+      "hash": "fb63bec5b6461d108db9092b63573a021ae65b6aa96080621c8d710b7bed704a",
+      "facts": [
+        "livy-busa-of-canusium",
+        "livy-rome-believes-all-lost",
+        "livy-varro-gathers-the-survivors",
+        "livy-young-scipio-at-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.55": {
+      "date": "2026-12-28",
+      "hash": "908a06039bbfd9f2ed5bfe9b2899748749377a1fae3e01f149b98233d2cd305d",
+      "facts": [
+        "livy-fabius-calms-rome-after-cannae"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.56": {
+      "date": "2026-12-28",
+      "hash": "de512b74a753ce0eec2bf264992587c723001ef098be7864aff62dcc26397c9a",
+      "facts": [
+        "livy-hiero-attacked-after-cannae",
+        "livy-mourning-limited-to-thirty-days",
+        "livy-varros-letter-from-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.57": {
+      "date": "2026-12-28",
+      "hash": "5e868f8711ad7911be45a7d47245850c0fb3b7698a1f40ccee6a1a5248026654",
+      "facts": [
+        "livy-marcellus-takes-over-at-canusium",
+        "livy-slaves-armed-after-cannae",
+        "livy-vestals-and-buried-alive"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.58": {
+      "date": "2026-12-28",
+      "hash": "6178e28d78c37794af56760bede4dc719cfcb564029f8e3354cc811b8efc12e0",
+      "facts": [
+        "livy-carthalo-turned-away",
+        "livy-hannibal-offers-ransom",
+        "livy-prisoner-who-went-home"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.59": {
+      "date": "2026-12-28",
+      "hash": "e5c245ff92a8507ed16c1adbd1a0736ad9b04dd0eb17fd528ad79febfa7cfd73",
+      "facts": [],
+      "covered": [],
+      "note": "The prisoners speak in the senate, read with the Latin. No fact written."
+    },
+    "22.60": {
+      "date": "2026-12-28",
+      "hash": "42e5c2ab41eae8e9f88052636cf5a97dbb74b888b9ae9d3b52244bf4679b92cc",
+      "facts": [
+        "livy-senate-refuses-the-ransom"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.61": {
+      "date": "2026-12-28",
+      "hash": "7b4d1870ca5e44096f67d77c3c0ece792f576d61289b280bac828f1c8eb57336",
+      "facts": [
+        "livy-prisoner-who-went-home",
+        "livy-senate-refuses-the-ransom"
+      ],
+      "covered": [
+        "livy-peoples-who-went-over"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }
