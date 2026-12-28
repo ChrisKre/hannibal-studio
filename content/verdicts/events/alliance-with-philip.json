@@ -1,8 +1,8 @@
 {
   "event": "alliance-with-philip",
-  "hash": "c09160001a8208943dd17d9bb7dd985a2c95f5c81710b34fa6f982dc318b060b",
+  "hash": "f7dab80e90d927d78c5e912f700778b525f0b7fe9b3d23c1c44db1fc3ae8dfab",
   "verdict": "supported",
-  "reason": "Polybius 7.9 gives the treaty between Hannibal and King Philip's envoy. The event names no place, and the guessed date of 215 is not contradicted.",
+  "reason": "Polybius 7.9 gives the sworn treaty and Livy 23.33 [9] the pact made with Philip's envoy; the year is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

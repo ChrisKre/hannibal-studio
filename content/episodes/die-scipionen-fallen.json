@@ -9,7 +9,13 @@
   "question": "Warum kämpft Rom in Spanien, während Hannibal in Italien steht?",
   "events": [
     "gnaeus-goes-to-spain",
+    "ebro-sea-battle",
+    "celtiberians-invade-217",
+    "publius-scipio-joins-gnaeus",
+    "abilyx-hands-over-the-hostages",
     "saguntum-given-back",
+    "battle-of-hibera",
+    "contractors-supply-spain",
     "scipios-fall-in-spain"
   ],
   "threads": [
@@ -28,13 +34,22 @@
     }
   ],
   "gaps": [
-    "The war in Spain 218-212 (the Ebro sea battle, Dertosa): no facts yet. Livy 25.32-25.36 are in the library"
+    "The war in Spain 214-212 (Iliturgi, Intibili, Livy 23.49 and 24.41-42): no facts yet"
   ],
   "seen": {
     "outline": [
+      "abilyx-frees-the-hostages",
+      "ebro-mouth-sea-battle",
       "gnaeus-sent-to-iberia",
       "goldsworthy-spain-decision",
+      "livy-celtiberians-beat-hasdrubal",
+      "livy-contractors-lend-to-the-state",
+      "livy-hasdrubal-ordered-to-italy",
+      "livy-hibera-keeps-hasdrubal-out",
+      "livy-hibera-the-centre-gives-way",
+      "livy-publius-scipio-thirty-ships",
       "livy-saguntum-given-back",
+      "polybius-publius-scipio-twenty-ships",
       "scipio-brothers-killed"
     ]
   }

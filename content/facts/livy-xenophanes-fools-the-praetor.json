@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says King Philip's envoys, on their way to Hannibal, were caught by Roman outposts; their leader Xenophanes calmly told the praetor Valerius Laevinus that he was sent to make friends with Rome, and Laevinus gave them guides who showed them which roads the Romans and which the enemy held",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-33",
+      "words": "media in praesidia Romana inlati sunt deductique ad Valerium Laevinum praetorem"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "ibi intrepide Xenophanes legationis princeps a Philippo rege se missum ait ad amicitiam societatemque iungendam cum populo Romano"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "dat qui prosequantur, itinera cum cura demonstrent, quae loca quosque saltus aut Romanus aut hostes teneant"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "A Roman praetor shows Hannibal's new friends the way",
+  "status": "compared",
+  "compared": {
+    "hash": "84cbe6974d8c847758bad0b18286666550a685d77965d0fdc18410a1b11cfa3d"
+  }
+}

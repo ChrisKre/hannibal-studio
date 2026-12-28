@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the Campanians planned to trap the senate of Cumae at a festival at Hamae; warned by Cumae, the consul Gracchus attacked the Campanian camp there in the middle of the night, killed more than two thousand with their leader Marius Alfius, and was back in Cumae before Hannibal came",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-35",
+      "words": "dolum ad capiendos eos comparant"
+    },
+    {
+      "source": "livy-latin-23-35",
+      "words": "cum ad Hamas media nocte pervenisset, castra Campana ut in pervigilio neglecta simul omnibus portis invadit"
+    },
+    {
+      "source": "livy-latin-23-35",
+      "words": "caesa plus duo milia cum ipso duce Mario Alfio"
+    },
+    {
+      "source": "livy-latin-23-36",
+      "words": "Cumas se propere recepit"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Capua sets a trap at a festival and falls into one",
+  "status": "compared",
+  "compared": {
+    "hash": "ece129b5a63f42557f75b9cc4b2ed724e56c7c421006996ff372f358d806d31a"
+  }
+}

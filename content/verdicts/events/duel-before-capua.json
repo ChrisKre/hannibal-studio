@@ -1,0 +1,8 @@
+{
+  "event": "duel-before-capua",
+  "hash": "2262abfe287e3014c9e754bd95a77a8a5c0c0f7680f72800ad72c7af52cb1516",
+  "verdict": "supported",
+  "reason": "23.46 [10]-[14] and 23.47 [2]-[7] put the duel by the camps before the city of Capua, and the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hibera-the-centre-gives-way",
+  "hash": "c2148e61605a1cf54abe81676920c60b29da997135c3500a560c76e02737958b",
+  "verdict": "supported",
+  "reason": "23.28 [10]-[12] gives the abandoned siege of Hibera near the river, and 23.29 [4], [8]-[12] the battle order, the Spaniards' reluctance and flight, and the defeat of both wings.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

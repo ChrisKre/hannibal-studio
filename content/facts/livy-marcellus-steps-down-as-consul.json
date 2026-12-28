@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Marcellus was chosen consul by great agreement in place of the dead Postumius, but it thundered as he took office; the augurs called the election faulty, senators said the gods disliked two plebeian consuls, and Marcellus stepped down for Fabius Maximus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-31",
+      "words": "creatur ingenti consensu Marcellus, qui extemplo magistratum occiperet"
+    },
+    {
+      "source": "livy-latin-23-31",
+      "words": "vocati augures vitio creatum videri pronuntiaverunt"
+    },
+    {
+      "source": "livy-latin-23-31",
+      "words": "tum primum duo plebeii consules facti essent, id deis cordi non esse"
+    },
+    {
+      "source": "livy-latin-23-31",
+      "words": "suffectus Q. Fabius Maximus tertium"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Thunder costs Marcellus the consulship",
+  "status": "compared",
+  "compared": {
+    "hash": "7e3277c2d6f954713aa522da04c14799312dd8ebe5ca1ef1ed933639bff5e497"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says the Gauls cut the trees beside the road through the Litana forest so that they stood until pushed; when Lucius Postumius, chosen as consul, marched in with twenty-five thousand men, the trees fell on them one against the other, and hardly ten men got away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-24",
+      "words": "L. Postumium consulem designatum in Gallia ipsum atque exercitum deletes"
+    },
+    {
+      "source": "livy-latin-23-24",
+      "words": "Litanam Galli vocabant"
+    },
+    {
+      "source": "livy-latin-23-24",
+      "words": "arbores ita inciderunt ut inmotae starent, momento levi inpulsae occiderent"
+    },
+    {
+      "source": "livy-latin-23-24",
+      "words": "viginti quinque milia armatorum in agros hostium induxerit"
+    },
+    {
+      "source": "livy-latin-23-24",
+      "words": "ut vix decem homines effugerent"
+    }
+  ],
+  "when": "winter 216/215 BC",
+  "hook": "The Gauls let a forest fall on a Roman army",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-gaul-army-lost-after-cannae"
+  ],
+  "compared": {
+    "hash": "6378aecd2de84f31c7f8416ee3d74a85a2f9a8cdf49d926fedd65a15d370d6a7"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "philips-envoys-caught",
+  "hash": "0324d79b0579a30ee26bcb1c98c055d47950890546fca03119dd48728b1584be",
+  "verdict": "supported",
+  "reason": "23.34 [3]-[7] tells of the capture on the open sea, 23.38 and 23.39 confirm it, and the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

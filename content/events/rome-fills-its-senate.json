@@ -1,0 +1,30 @@
+{
+  "title": "Rome fills up its senate",
+  "facts": [
+    "livy-latins-in-the-senate-refused",
+    "livy-buteo-fills-the-senate"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-latins-in-the-senate-refused"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "casilinum-falls"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

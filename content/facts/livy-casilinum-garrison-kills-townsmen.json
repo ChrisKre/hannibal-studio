@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says some five hundred men of Praeneste, late for the army, turned back to Casilinum at the news of Cannae; sure that Capua was going over, they killed the townspeople in one night and held the part of the town on their side of the Volturnus, joined later by four hundred and sixty men of Perusia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-17",
+      "words": "Casilinum eo tempore quingenti Praenestini habebant"
+    },
+    {
+      "source": "livy-latin-23-17",
+      "words": "interfectis nocte oppidanis partem urbis, quae cis Volturnum est—eo enim dividitur amni— occupavere"
+    },
+    {
+      "source": "livy-latin-23-17",
+      "words": "additur et Perusina cohors, homines quadringenti sexaginta"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome's allies hold Casilinum, after a night of killing",
+  "status": "compared",
+  "compared": {
+    "hash": "af054ddd0496dd089cf58056d021dccaa283ee46bdde346bb364cf4548f41a25"
+  }
+}

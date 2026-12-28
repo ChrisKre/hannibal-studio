@@ -1,0 +1,30 @@
+{
+  "title": "Hannibal's army spends the winter in Capua",
+  "facts": [
+    "livy-winter-in-capua"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-winter-in-capua"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "casilinum-holds-out"
+  ],
+  "before": [
+    "casilinum-falls"
+  ]
+}

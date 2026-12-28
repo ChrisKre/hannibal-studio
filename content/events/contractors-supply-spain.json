@@ -1,0 +1,30 @@
+{
+  "title": "Nineteen businessmen supply the army in Spain",
+  "facts": [
+    "livy-contractors-lend-to-the-state"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-contractors-lend-to-the-state"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "philips-envoys-caught"
+  ],
+  "topics": [
+    "rome",
+    "supply"
+  ]
+}

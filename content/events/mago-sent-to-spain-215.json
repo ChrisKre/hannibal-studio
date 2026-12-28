@@ -1,0 +1,30 @@
+{
+  "title": "Mago's army goes to Spain, not to Italy",
+  "facts": [
+    "livy-magos-army-sent-to-spain"
+  ],
+  "who": [
+    "mago"
+  ],
+  "where": {
+    "place": "carthage",
+    "sure": "stated",
+    "from": [
+      "livy-magos-army-sent-to-spain"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rings-in-the-senate-house",
+    "battle-of-hibera"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

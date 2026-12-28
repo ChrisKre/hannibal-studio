@@ -1,0 +1,8 @@
+{
+  "event": "mago-sent-to-spain-215",
+  "hash": "37487edac80472cf33bdd553d9042936747084715986564fa90e335ad4cfcbf9",
+  "verdict": "supported",
+  "reason": "23.32 [5]-[11] has the news reach Carthage and Mago sent to Spain instead of Italy; it calls him Hannibal's brother without naming Hamilcar, and nothing contradicts the guessed date.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

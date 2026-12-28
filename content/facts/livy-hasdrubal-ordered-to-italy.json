@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Carthage ordered Hasdrubal to lead his army from Spain to Italy as soon as he could; the news alone turned almost all of Spain toward the Romans, and Hasdrubal wrote back that Spain would be Roman before he had crossed the Ebro",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-27",
+      "words": "ab Carthagine allatum est ut Hasdrubal primo quoque tempore in Italiam exercitum duceret, quae volgata res per Hispaniam omnium ferme animos ad Romanos avertit"
+    },
+    {
+      "source": "livy-latin-23-27",
+      "words": "priusquam Hiberum transiret Romanorum Hispaniam fore"
+    }
+  ],
+  "hook": "Hasdrubal is called to Italy, and warns that Spain will be lost",
+  "status": "compared",
+  "compared": {
+    "hash": "23add56c8f8bdec66942a88077556b8f80b9d9274a52902a489facd3aad29441"
+  }
+}

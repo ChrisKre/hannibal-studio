@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal escaped with a few men and lost his camp in the battle with the Scipios, and with it the hope of bringing an army over to Italy; in Rome people were glad less about the victory than about his being kept from Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-29",
+      "words": "e media caede cum paucis effugit. Castra Romani cepere atque diripuere"
+    },
+    {
+      "source": "livy-latin-23-29",
+      "words": "non modo in Italiam traducendi exercitus sed ne manendi quidem satis tuto in Hispania spes reliqua erat"
+    },
+    {
+      "source": "livy-latin-23-29",
+      "words": "non tam victoria quam prohibito Hasdrubalis in Italiam transitu laetabantur"
+    }
+  ],
+  "hook": "A lost battle in Spain keeps Hasdrubal's army out of Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "1be4ef60355b70e4204863307deb1c22c73f87803f791265da15d7868bd609a4"
+  }
+}

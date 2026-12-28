@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Casilinum was given back to the Campanians with seven hundred of Hannibal's soldiers as garrison; the Roman senate voted the men of Praeneste double pay and five years free of service, and when it offered them Roman citizenship for their courage they did not make the change",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-20",
+      "words": "Casilinum oppidum redditum Campanis est, firmatum septingentorum militum de exercitu Hannibalis praesidio"
+    },
+    {
+      "source": "livy-latin-23-20",
+      "words": "duplex stipendium et quinquennii militiae vacationem decrevit; civitate cum donarentur ob virtutem, non mutaverunt"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Offered Roman citizenship, the men of Praeneste stay what they are",
+  "status": "compared",
+  "compared": {
+    "hash": "91e391e5d8056155f4c21981534e79ba35b51808aa8d5cb09ed02c4066371095"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Gracchus falls on the Campanians by night",
+  "facts": [
+    "livy-gracchus-strikes-at-hamae"
+  ],
+  "who": [
+    "tiberius-gracchus",
+    "campanians"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-gives-up-the-consulship"
+  ],
+  "before": [
+    "hannibal-besieges-cumae"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

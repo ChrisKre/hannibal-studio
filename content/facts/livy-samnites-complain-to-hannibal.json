@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says envoys of the Hirpini and Samnites complained to Hannibal that Marcellus was laying waste their land with the small garrison of Nola while their own young men served in Hannibal's army; one would think, they said, that Marcellus and not Hannibal had won at Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-42",
+      "words": "ut M. Marcellus, non Hannibal, vicisse ad Cannas videatur"
+    },
+    {
+      "source": "livy-latin-23-42",
+      "words": "nostra iuventus, quae si domi esset tutaretur, omnis sub signis militat tuis"
+    },
+    {
+      "source": "livy-latin-23-41",
+      "words": "in agrum Hirpinum"
+    },
+    {
+      "source": "livy-latin-23-42",
+      "words": "unius et parvi ad tuendam Nolam praesidii praeda sumus"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Hannibal's new allies ask who won at Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "2133aac56845f9e3eea552cd75a27a3ffad5654914109d1afea25735967ba36f"
+  }
+}

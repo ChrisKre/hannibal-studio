@@ -1,0 +1,33 @@
+{
+  "title": "Casilinum holds out against Hannibal",
+  "facts": [
+    "livy-casilinum-garrison-kills-townsmen",
+    "livy-casilinum-throws-hannibal-back"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "casilinum",
+    "sure": "stated",
+    "from": [
+      "livy-casilinum-throws-hannibal-back"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "acerrae-burnt"
+  ],
+  "before": [
+    "winter-in-capua"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

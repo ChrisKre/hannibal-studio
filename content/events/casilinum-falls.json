@@ -1,0 +1,41 @@
+{
+  "title": "Casilinum starves and is ransomed",
+  "facts": [
+    "livy-jars-and-nuts-to-casilinum",
+    "livy-casilinum-ransomed",
+    "livy-praenestines-refuse-citizenship"
+  ],
+  "who": [
+    "hannibal",
+    "tiberius-gracchus"
+  ],
+  "where": {
+    "place": "casilinum",
+    "sure": "stated",
+    "from": [
+      "livy-casilinum-ransomed"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "winter-in-capua"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "casilinum",
+      "holder": "carthage",
+      "facts": [
+        "livy-praenestines-refuse-citizenship"
+      ]
+    }
+  ]
+}

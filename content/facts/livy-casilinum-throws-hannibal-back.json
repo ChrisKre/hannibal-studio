@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the small garrison of Casilinum threw back a first troop of Gaetulians and then Maharbal with a stronger one; Hannibal promised a golden crown for the wall and brought up sheds and tunnels, but the defenders met tunnel with tunnel, and he left a small camp there and went to Capua for the winter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-18",
+      "words": "Maharbal cum maiore robore virorum missus nec ipse eruptionem cohortium sustinuit"
+    },
+    {
+      "source": "livy-latin-23-18",
+      "words": "corona aurea muralis proposita est"
+    },
+    {
+      "source": "livy-latin-23-18",
+      "words": "transversis cuniculis hostium cuniculos excipere"
+    },
+    {
+      "source": "livy-latin-23-18",
+      "words": "praesidio modico inposito, ne omissa res videretur, in hiberna Capuam concessit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A small garrison sends Hannibal away without the town",
+  "status": "compared",
+  "compared": {
+    "hash": "7ab605cbd023df054d64d3e4e75fc1c355ff5241abf45c830d7263df2c74d492"
+  }
+}

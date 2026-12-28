@@ -1,0 +1,26 @@
+{
+  "title": "The Romans catch Philip's envoys at sea",
+  "facts": [
+    "livy-philips-envoys-caught-at-sea",
+    "livy-rome-sends-a-fleet-against-philip",
+    "livy-philip-loses-a-summer"
+  ],
+  "who": [
+    "romans",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "alliance-with-philip"
+  ],
+  "topics": [
+    "diplomacy",
+    "navy"
+  ]
+}
