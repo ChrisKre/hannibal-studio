@@ -17,6 +17,9 @@
   ],
   "hook": "Before the battle, Hasdrubal plans what to do if he loses",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-italy-planned-before-baecula"
+  ],
   "compared": {
     "hash": "625eda4b72211ac4a812816a6d65ee1d2a2d42a538a22cf73589b18c776a6d8a"
   }

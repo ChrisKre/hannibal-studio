@@ -1,0 +1,15 @@
+{
+  "claim": "In 209 the censors moved men of the equestrian class down to a lower class if they had been seventeen or older in 218 and had not served in a single campaign of the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p238"
+    }
+  ],
+  "when": "209 BC",
+  "hook": "No campaign in the war? Then you lose your rank",
+  "status": "compared",
+  "compared": {
+    "hash": "b8c8f0f4513b0f0f2780aa29e6585c5aec49c7305d851a6568d02eca745cb5a9"
+  }
+}

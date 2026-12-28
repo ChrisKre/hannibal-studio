@@ -1,8 +1,8 @@
 {
   "event": "hirpini-and-lucanians-surrender",
-  "hash": "a4824694f3355799961091c129bd8034c41e4ca937024a9970f98f650a139d85",
+  "hash": "493a05a819c5f48b69e32a33e185a0b14e20dfebec299cc38cd6e9f560b06248",
   "verdict": "supported",
-  "reason": "27.15 [2] says Hirpini and Lucanians surrendered to the consul Fulvius; the date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 27.15 [2] tells the surrender to the consul Fulvius, and Goldsworthy p237 dates it to 209.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

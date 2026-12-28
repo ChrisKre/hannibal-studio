@@ -1,8 +1,8 @@
 {
   "event": "marcellus-fights-hannibal-near-canusium",
-  "hash": "c508ea4a3720b8aa9e154c0f7de97e55869479af177b07f6b182e5b1fadcba59",
+  "hash": "bea1118cc21171cf9c91c2c870d5b24c3d1ecea6936171403486ceb7fd3eda4f",
   "verdict": "supported",
-  "reason": "Livy 27.12 [7]-[11], 27.13 [11] and 27.14 [2] give the pursuit from Canusium and three successive days of fighting, and nothing contradicts the guessed date of 209 BC, which the passages do not state.",
+  "reason": "Livy 27.12-14 has the meeting at Canusium, the pursuit and fighting on three successive days; no passage given states the year, but none contradicts the guessed 209.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

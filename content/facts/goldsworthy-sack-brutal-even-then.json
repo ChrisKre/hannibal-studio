@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the Roman sack of a city was brutal even by ancient standards; that the men had suffered in two failed assaults on New Carthage explains it in part, he says, but does not excuse it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p275"
+    }
+  ],
+  "hook": "Brutal even by ancient standards: a Roman sack",
+  "status": "compared",
+  "compared": {
+    "hash": "46a15030de1e6fea3381f41b4f0600a6d06a1ea234cd17bb74d14c6ecdf1c4c1"
+  }
+}

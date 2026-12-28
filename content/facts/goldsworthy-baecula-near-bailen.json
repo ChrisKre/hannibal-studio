@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Baecula was almost certainly the modern town of Bailén, in a region famous for its silver mines",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p277"
+    }
+  ],
+  "hook": "Baecula: almost certainly today's Bailén",
+  "status": "compared",
+  "compared": {
+    "hash": "6e9f1e09210c36ed01f39bea27fa16eb714c14c552d7d366aee3958555559d99"
+  }
+}

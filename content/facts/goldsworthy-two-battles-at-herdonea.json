@@ -1,0 +1,14 @@
+{
+  "claim": "Two Roman commanders called Cnaeus Fulvius are beaten near Herdonea, in 212 and in 210, which has led some to think that Livy tells one battle twice; Goldsworthy sees no good reason to accept that",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p236"
+    }
+  ],
+  "hook": "Two men called Fulvius, beaten at the same town. One battle or two?",
+  "status": "compared",
+  "compared": {
+    "hash": "a788a7b1d9bd8d94e0da345e9e910263710cb2fdf03ef4c615f3937d04927f9c"
+  }
+}

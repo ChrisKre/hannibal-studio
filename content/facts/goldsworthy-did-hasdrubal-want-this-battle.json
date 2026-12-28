@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy asks whether Hasdrubal really wanted to fight at Baecula: his hill was a place no general would like to attack, and Livy and Polybius have him begin to withdraw very early in the fighting, or even before it",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p277"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p278"
+    }
+  ],
+  "hook": "Did Hasdrubal want this battle at all?",
+  "status": "compared",
+  "compared": {
+    "hash": "e25bec3e5331baa4f487385d0df8ef4ed5c4ca64596ac9f1aa021d8fb6ecf1e1"
+  }
+}

@@ -1111,6 +1111,150 @@
       "facts": [],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p235": {
+      "date": "2026-12-28",
+      "hash": "a412cbfdb42c8caac28fbbe198475910a5e6d0b4448613dd068a3137eaf0ce71",
+      "facts": [
+        "goldsworthy-two-armies-keep-hannibal-busy"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p236": {
+      "date": "2026-12-28",
+      "hash": "ae9090294c2d0ca2e00962625760c1c64efdb57f4f2625346f063f966385c225",
+      "facts": [
+        "goldsworthy-fabius-former-mistress",
+        "goldsworthy-legions-one-behind-another",
+        "goldsworthy-livy-may-hide-defeats",
+        "goldsworthy-two-battles-at-herdonea"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p237": {
+      "date": "2026-12-28",
+      "hash": "d64c0fe48b02b8eddeed1d0f35d4cc367620e039cd1640060ae7b553e0b680da",
+      "facts": [
+        "goldsworthy-legions-one-behind-another",
+        "goldsworthy-mild-terms-bring-towns-back"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p238": {
+      "date": "2026-12-28",
+      "hash": "2c1e2fb55d89433ba9b5b632788517fb54328fc02569d080295acca9736a3b16",
+      "facts": [
+        "goldsworthy-censors-downgrade-horsemen",
+        "goldsworthy-colonies-tired-not-disloyal"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p269": {
+      "date": "2026-12-28",
+      "hash": "4c9795db0b3f3d182c14e1cabb71f271a175cb548fe437999a3dce321329c2f4",
+      "facts": [
+        "goldsworthy-scipio-command-without-precedent"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p270": {
+      "date": "2026-12-28",
+      "hash": "2f60c3a335493895878693aec3bce876c64e8935d1d40495c531df0ae9ac1940",
+      "facts": [
+        "goldsworthy-scipio-command-without-precedent",
+        "goldsworthy-scipio-election-strange",
+        "goldsworthy-scipios-name-in-spain"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p271": {
+      "date": "2026-12-28",
+      "hash": "e14ba67ee79e6a72f86cbc3983a0c20ae3f9686c8f84291adf21c0324f3ba726",
+      "facts": [
+        "goldsworthy-did-scipio-believe-in-his-dreams",
+        "goldsworthy-scipios-army-in-spain",
+        "goldsworthy-scipios-name-in-spain"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p272": {
+      "date": "2026-12-28",
+      "hash": "cfce5de21bb25bc4dbc1737fa529dec9e924d02a204f8169a813a6b7573245a0",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p273": {
+      "date": "2026-12-28",
+      "hash": "39a115b0c9961ab5be28f25288e54568b064158d4b555527ca69821309bb8b2f",
+      "facts": [
+        "goldsworthy-seven-days-too-short"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p274": {
+      "date": "2026-12-28",
+      "hash": "d0e04bf4fbf1a6ee39b92c94280b034b95ded2181636670a47301d011fb59197",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p275": {
+      "date": "2026-12-28",
+      "hash": "d19483ea4367122e864b69b5da30c24d10ec13be917bf541074d8ceab2bb922f",
+      "facts": [
+        "goldsworthy-sack-brutal-even-then"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p276": {
+      "date": "2026-12-28",
+      "hash": "881ec1a035d2be440b8456577379620a14839da7d467a129d56b8995b4d00133",
+      "facts": [
+        "goldsworthy-attack-on-the-walls-as-a-lure",
+        "goldsworthy-lagoon-never-settled"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p277": {
+      "date": "2026-12-28",
+      "hash": "6a3562702b4e9af02d13b5cec3120c1754708f949c767adf7ba7bdba7b55dcf7",
+      "facts": [
+        "goldsworthy-baecula-near-bailen",
+        "goldsworthy-did-hasdrubal-want-this-battle",
+        "goldsworthy-italy-planned-before-baecula"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p278": {
+      "date": "2026-12-28",
+      "hash": "3a31b3568d701c1c19db2df6a1412f6f6ec62aed8b4a31929ada220672013395",
+      "facts": [
+        "goldsworthy-baecula-perhaps-exaggerated",
+        "goldsworthy-did-hasdrubal-want-this-battle"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p279": {
+      "date": "2026-12-28",
+      "hash": "016533e8df3576787cc09035ebf22f8bf7f7e6b592dd8227fdb859d39e2bedee",
+      "facts": [
+        "goldsworthy-baecula-perhaps-exaggerated"
+      ],
+      "covered": [],
+      "note": "Read (#552). The battle of Ilipa and the year 207 in Spain are left for episodes 24 and 25."
     }
   }
 }

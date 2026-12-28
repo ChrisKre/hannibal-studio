@@ -1,8 +1,8 @@
 {
   "event": "twelve-colonies-refuse",
-  "hash": "1e03266928dbb6ed4f6c5569a79914bbd4b2d81b2548133cfdfec4c6d1ccf668",
+  "hash": "ebc4ebf0bba1a86941be1d2fefb204ecc40392e18b4c1d155deded9759d7dd20",
   "verdict": "supported",
-  "reason": "27.9 [7] says twelve of thirty colonies told the consuls they had no soldiers or money to give, and nothing contradicts the guessed 209.",
+  "reason": "Livy 27.9 [7] has twelve of the thirty colonies telling the consuls they have no men or money to give, and Goldsworthy p238 states 209.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

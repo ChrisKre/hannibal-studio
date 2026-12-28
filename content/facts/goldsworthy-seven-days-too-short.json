@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says seven days seem a very short time for Scipio's march to New Carthage, from Tarraco or anywhere else north of the Ebro, and that Polybius does not say where it began",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p273"
+    }
+  ],
+  "hook": "Seven days to New Carthage? That seems very fast",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-seven-days-to-new-carthage"
+  ],
+  "compared": {
+    "hash": "029dfce037d988a31274547264c50af7dd5dcf3116dcc635065a2c585979bafc"
+  }
+}

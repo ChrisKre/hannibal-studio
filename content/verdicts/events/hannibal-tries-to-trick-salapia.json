@@ -1,8 +1,8 @@
 {
   "event": "hannibal-tries-to-trick-salapia",
-  "hash": "12717dfac7204a08271eb7cf4ae06b5a3496b8ace3b495368b1fccb2f0497898",
+  "hash": "e204acf1274e566d154eda744a942f0f453cebd478349ca13b7c16591623dc0f",
   "verdict": "supported",
-  "reason": "Livy 27.28 [5]-[13] names Salapia and tells the trick; 208 BC is marked guessed and nothing in the passage contradicts it.",
+  "reason": "Livy 27.28 [5]-[13] states the letter forged in Marcellus' name, the approach to Salapia and its failure, and Hoyos c12.3 places it in 208.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

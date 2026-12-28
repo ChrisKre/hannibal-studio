@@ -1,0 +1,17 @@
+{
+  "claim": "Livy says that in battles of these years whole legions stood in reserve; Goldsworthy says that, if this is accurate, the hilly country may simply have left too little open ground to draw up a whole army side by side",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p236"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p237"
+    }
+  ],
+  "hook": "Whole legions wait in reserve, perhaps for want of space",
+  "status": "compared",
+  "compared": {
+    "hash": "61749af667c0589011ed05bc53fe55a6bbe93651dbfcb2fc61f2e8c86c8bf48d"
+  }
+}

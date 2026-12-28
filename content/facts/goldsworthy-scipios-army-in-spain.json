@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says Scipio brought ten thousand more foot to Spain and probably some horse, which made the Roman army there 28,000 foot and 3,000 horse: barely as many as any one of Carthage's three armies",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p271"
+    }
+  ],
+  "when": "210 BC",
+  "hook": "Scipio's whole army barely matches one of the three against him",
+  "status": "compared",
+  "compared": {
+    "hash": "b2e20d812957a15b27ccb4dbdafd47199d34b7c107b61de8e7da7fee537973d1"
+  }
+}

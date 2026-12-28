@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Scipio did not pursue Hasdrubal after Baecula because the other Carthaginian armies might have attacked him, and that this shows what the three generals might have achieved had they worked closely together from the start",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.2"
+    }
+  ],
+  "hook": "What three generals might have done together",
+  "status": "compared",
+  "compared": {
+    "hash": "e2d06edf6cc88e8cf16885b61332e8599500c9abf65f3e43a57efaa7ae993290"
+  }
+}

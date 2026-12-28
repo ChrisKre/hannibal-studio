@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the ambush that killed Marcellus gained Hannibal little, and thinks what happened then may even have cost him a victory over both consuls' armies: the consuls had reportedly wanted a battle, and afterwards Crispinus took care not to fight",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.3"
+    }
+  ],
+  "hook": "Marcellus is dead, yet Hannibal may have lost a bigger victory",
+  "status": "compared",
+  "compared": {
+    "hash": "44a98d19110121cac8f3f009be9e84abba242a88f92d8c2f75be8272ad64a79f"
+  }
+}

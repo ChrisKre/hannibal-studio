@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says that in 209 two of Rome's seven two-legion armies in Italy were sent to keep Hannibal busy while Fabius marched on Tarentum, and that raiders based at Rhegium made a further diversion",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p235"
+    }
+  ],
+  "when": "209 BC",
+  "hook": "Two armies keep Hannibal busy while Fabius marches",
+  "status": "compared",
+  "compared": {
+    "hash": "e9f4b7d5f8719d5ea64cee0cb3b26c0c66d22083f8a0332e6c05ce87cc9ae48f"
+  }
+}

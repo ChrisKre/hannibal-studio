@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos says the war reached stalemate in 211: the Romans might not be able to crush Hannibal, but he could no longer threaten them, nor even protect all the allies he had left",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.1"
+    }
+  ],
+  "when": "211-210 BC",
+  "hook": "Nobody can win: the war is stuck",
+  "status": "compared",
+  "compared": {
+    "hash": "edc3f3538864b4e94d4c5d1f45240e7a7616fcc768e7a5025367f7f339c205a4"
+  }
+}

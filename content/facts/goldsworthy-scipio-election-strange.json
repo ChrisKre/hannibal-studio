@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy finds it very strange that the people should have elected Scipio for Spain, as Livy tells it, because the Senate appointed such commanders; perhaps, he says, the vote only made a decision lawful that had already been taken",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p270"
+    }
+  ],
+  "hook": "Was Scipio's election already decided?",
+  "status": "compared",
+  "compared": {
+    "hash": "7f71b965e0a6ca4c333979f27dec329e72869a6d1c08f3ea50b61e461d8c41d8"
+  }
+}

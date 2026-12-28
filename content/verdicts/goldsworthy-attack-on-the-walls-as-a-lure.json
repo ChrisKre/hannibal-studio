@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-attack-on-the-walls-as-a-lure",
+  "hash": "45d53017e1f64a0d7047c831995a2be886e93d40a97d825c093f119c609977c7",
+  "verdict": "supported",
+  "reason": "p276 says Scipio accepted heavy casualties in the frontal assaults so that the defenders would look away from the lagoon-side wall; the hook says the same.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}
