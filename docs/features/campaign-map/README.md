@@ -61,7 +61,7 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 
 ![Small towns in 212 BC, the whole map and closer](evidence/small-towns.jpg)
 
-45 towns stand as a few houses on a round piece of ground. **The ground has the holder's colour where a fact says who held the town, and is plain earth where none does.** It changes with the same events as the land and the cities.
+47 towns stand as a few houses on a round piece of ground. **The ground has the holder's colour where a fact says who held the town, and is plain earth where none does.** It changes with the same events as the land and the cities.
 
 - **Which towns:** the list `towns` in `data/map/realms/hannibal.json`, each with its spot from the gazetteer. The houses are invented, that the town was there is not. Placentia and Cremona appear with the event that founds them.
 - **Where two do not fit,** the later one in the list gives way, and all give way to the cities. Closer up they come back.

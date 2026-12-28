@@ -1,0 +1,14 @@
+{
+  "name": "(H)Enna",
+  "point": [
+    14.28015,
+    37.5672
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462236",
+    "url": "https://pleiades.stoa.org/places/462236",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
