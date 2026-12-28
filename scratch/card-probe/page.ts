@@ -29,6 +29,11 @@ async function main(): Promise<void> {
   };
   if (off.includes("shadow")) r.sun.castShadow = false;
   if (off.includes("woods")) for (const m of [...r.woods, ...r.thin]) m.visible = false;
+  // A card that rounds a hair differently, made on purpose: the picture must hardly notice.
+  if (off.includes("nudge")) {
+    const { post, hollow } = r;
+    for (const m of [post, hollow]) m.vertexShader = m.vertexShader.replace("v=uv;", "v=uv*1.0000002;"), (m.fragmentShader = m.fragmentShader.replace("v=q*px;", "v=q*px*1.0000002;").replace("*px,f=", "*px*1.0000002,f="));
+  }
   await fetch("/drawer", { method: "POST", body: assets.blocks.drawer });
   for (let pass = 0; pass < n("passes"); pass++)
     for (let k = 0; k < n("count"); k++) {

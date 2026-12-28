@@ -3,7 +3,7 @@
  *   node scratch/card-probe/probe.ts [--from 300] [--frames 20] [--runs 3] [--passes 2] [--size 3840x2160] [--off LIST[;LIST…]] [--angle NAME] [--cpu]
  * Every run is a new Chrome that draws the frames `passes` times. The first pass of the first run is the measure; every
  * other picture is compared with it pixel by pixel. `--off` leaves things out: smoke, flames, parts (tents and stakes),
- * soil, blocks, props, shadow, woods; several lists apart by ";" are tried one after the other ("" is the whole picture).
+ * soil, blocks, props, shadow, woods; nudge moves what the last passes read by a ten-millionth and compares with the picture without it; several lists apart by ";" are tried one after the other ("" is the whole picture).
  * It writes into the system's temp folder only and says where the pictures of the first difference lie.
  */
 import { spawn, spawnSync } from "node:child_process";
@@ -89,7 +89,7 @@ async function variant(off: string): Promise<void> {
     });
     await new Promise<void>((ok) => server.listen(0, "127.0.0.1", ok));
     const profile = mkdtempSync(join(tmpdir(), "card-probe-chrome-"));
-    const query = new URLSearchParams({ scene: opt("scene", "rhone-uebergang"), first: String(from * 30), count: String(frames), passes: String(passes), w: String(w), h: String(h), off });
+    const query = new URLSearchParams({ scene: opt("scene", "rhone-uebergang"), first: String(from * 30), count: String(frames), passes: String(passes), w: String(w), h: String(h), off: off === "nudge" && run === 0 ? "" : off });
     const chrome = spawn(chromePath(), [...flags, `--user-data-dir=${profile}`, "--window-size=800,600", `http://127.0.0.1:${(server.address() as AddressInfo).port}/?${query}`], { stdio: "ignore" });
     const timer = setTimeout(() => fail(new Error("no end within 15 minutes")), 900000);
     try {

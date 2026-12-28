@@ -3,7 +3,7 @@
  * and an invented stage; the picture and the editor in headless Chrome.
  */
 import assert from "node:assert/strict";
-import { copyFileSync, mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
@@ -390,5 +390,14 @@ test("Smoke: a signal starts from nothing, rises without a jump and thins away",
     // A puff that is gone was as good as invisible, and a new one begins at the foot.
     for (const [id, p] of now) if (before.has(id)) assert.ok(Math.abs(p.z - before.get(id)!.z) < 0.03 * top(7) || p.z < 0.05 * top(7), `puff ${id} at ${t}`);
     before = now;
+  }
+});
+
+test("Block picture: the last passes take a pixel's place from its whole number, so a card that rounds a hair differently draws the same grain", () => {
+  const code = readFileSync(join(import.meta.dirname, "..", "src", "web", "blocks.ts"), "utf8");
+  for (const name of ["HOLLOW_FS", "POST_FS"]) {
+    const shader = new RegExp(`const ${name} = \`([^\`]+)\``).exec(code)![1]!;
+    assert.match(shader, /gl_FragCoord/);
+    assert.doesNotMatch(shader, /varying|fract\(\s*sin/, name);
   }
 });
