@@ -1,0 +1,24 @@
+{
+  "title": "Nero's men slip into Livius's camp near Sena",
+  "facts": [
+    "livy-camp-that-does-not-grow",
+    "livy-nero-refuses-to-rest"
+  ],
+  "who": [
+    "claudius-nero",
+    "livius-salinator"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "nero-marches-north"
+  ],
+  "before": [
+    "metaurus-battle"
+  ]
+}

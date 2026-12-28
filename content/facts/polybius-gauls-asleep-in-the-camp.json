@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that when the Romans plundered the camp of Hasdrubal's army after the battle they killed a number of Celts who lay on their beds stupefied with drink; the booty brought more than three hundred talents into the treasury",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-3",
+      "words": "killed a number of the Celts, as they lay stupefied with drunkenness in their beds"
+    },
+    {
+      "source": "polybius-shuckburgh-11-3",
+      "words": "more than three hundred talents were paid into the treasury"
+    },
+    {
+      "source": "polybius-shuckburgh-11-2",
+      "words": "Hasdrubal had behaved on this occasion"
+    }
+  ],
+  "hook": "Some men die drunk in their beds, like helpless victims",
+  "status": "compared",
+  "compared": {
+    "hash": "3a4e4209a48224362b800aa2ddc65c3a8917e312d24782b4472d0b8a551dba20"
+  }
+}

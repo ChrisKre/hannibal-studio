@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hasdrubal broke up in silence by night, but his guides ran away; his army straggled through the fields, and he followed the bends of the Metaurus without finding a ford, because the banks grew higher the farther he went from the sea, and so gave the enemy time to follow",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-47",
+      "words": "signo ut taciti vasa colligerent"
+    },
+    {
+      "source": "livy-latin-27-47",
+      "words": "ita desertum ab ducibus agmen"
+    },
+    {
+      "source": "livy-latin-27-47",
+      "words": "tanto altioribus coercentibus amnem ripis non inveniret vada"
+    },
+    {
+      "source": "livy-latin-27-47",
+      "words": "per vada nota Metaurum"
+    }
+  ],
+  "hook": "No guides, no ford: an army lost along a river",
+  "status": "compared",
+  "compared": {
+    "hash": "c91338c9a9155e2dcecc943292105372bfba20e95cc00d0a04f2bc50cf7ffdfe"
+  }
+}

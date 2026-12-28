@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Nero also had African prisoners shown to Hannibal's outposts in chains and set two free to tell him what had happened; Hannibal, struck by a public and a family loss at once, is said to have remarked that he recognised the fortune of Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-51",
+      "words": "captivosque Afros vinctos ut erant ostendi"
+    },
+    {
+      "source": "livy-latin-27-51",
+      "words": "tanto simul publico familiarique ictus luctu, agnoscere se fortunam Carthaginis fertur dixisse"
+    },
+    {
+      "source": "livy-latin-27-49",
+      "words": "Hannibale fratre dignum erat"
+    }
+  ],
+  "hook": "Hannibal loses a brother, and sees what Carthage has lost",
+  "status": "compared",
+  "compared": {
+    "hash": "15c14b2d0029a99eea49185276efd16b924ed7ca1d147de30cd694f4239bc0d7"
+  }
+}

@@ -903,6 +903,42 @@
         "scipio-called-king"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.1": {
+      "date": "2026-12-28",
+      "hash": "6d846cc6313d4bc8f53bd4efcd6a27b26ae4f7dbdab8ad8be5170a75c3d247d3",
+      "facts": [
+        "metaurus-elephants-harm-both-sides",
+        "nero-marches-around-the-battle"
+      ],
+      "covered": [
+        "hasdrubal-crosses-the-alps",
+        "hasdrubal-dies-fighting"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.2": {
+      "date": "2026-12-28",
+      "hash": "e71d35ab904840d2666848cbb2f8bb2b586184c00e3652a1715c183abbc016f4",
+      "facts": [
+        "polybius-gauls-asleep-in-the-camp",
+        "polybius-hasdrubal-thought-of-defeat"
+      ],
+      "covered": [
+        "hasdrubal-dies-fighting"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.3": {
+      "date": "2026-12-28",
+      "hash": "92e54c889bcedaa0d88c0c07f01e768d53812dfaa38cfdbad664f1d8113018d1",
+      "facts": [
+        "metaurus-dead-disputed",
+        "polybius-gauls-asleep-in-the-camp",
+        "rome-cannot-believe-the-metaurus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

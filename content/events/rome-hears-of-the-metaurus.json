@@ -1,0 +1,23 @@
+{
+  "title": "Rome hears of the victory over Hasdrubal",
+  "facts": [
+    "rome-cannot-believe-the-metaurus",
+    "livy-business-as-in-peace"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "metaurus-battle"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The Romans catch Hasdrubal's letter to Hannibal",
+  "facts": [
+    "livy-six-riders-with-a-letter"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubal-leaves-placentia",
+    "battle-of-grumentum"
+  ]
+}

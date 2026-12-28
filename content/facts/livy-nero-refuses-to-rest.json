@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says many in the council of war wanted to wait until Nero's tired men had rested, but Nero begged them not to make his plan reckless by delay: it was speed that had made it safe",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-46",
+      "words": "dum fessum via ac vigiliis reficeret militem Nero"
+    },
+    {
+      "source": "livy-latin-27-46",
+      "words": "ne consilium suum, quod tutum celeritas fecisset, temerarium morando facerent"
+    },
+    {
+      "source": "livy-latin-27-46",
+      "words": "confestimque in aciem procedunt"
+    }
+  ],
+  "hook": "His men are worn out, and Nero wants to fight at once",
+  "status": "compared",
+  "compared": {
+    "hash": "fe90c6fc86ab19d4836dab8e17a4832cab57df35ce8f982ae7d802d222bffd7e"
+  }
+}

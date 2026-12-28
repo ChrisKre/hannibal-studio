@@ -1,0 +1,8 @@
+{
+  "fact": "nero-marches-around-the-battle",
+  "hash": "deb3c885b2ae8dc4d333c23bf83e2732dac7e05b70987740f28b80bd3a4037d8",
+  "verdict": "supported",
+  "reason": "Polybius 11.1 (rough ground, march behind the line past the Roman left, flank then rear, battle no longer equal) and Livy 27.48 [8], [12]-[15] (hill, some cohorts, flank then rear) agree.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

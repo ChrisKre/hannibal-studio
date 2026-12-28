@@ -1,0 +1,25 @@
+{
+  "title": "Two enemies, Livius and Nero, become consuls",
+  "facts": [
+    "livy-salinator-does-not-want-to-be-consul",
+    "livy-enemies-made-to-work-together"
+  ],
+  "who": [
+    "livius-salinator",
+    "claudius-nero",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "208",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-ambushed"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

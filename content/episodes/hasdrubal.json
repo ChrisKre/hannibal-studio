@@ -8,12 +8,23 @@
   },
   "question": "Erreicht Hasdrubal seinen Bruder in Italien?",
   "events": [
+    "massilia-warns-rome-of-hasdrubal",
+    "livius-and-nero-elected",
+    "rome-drafts-for-207",
+    "livius-leaves-rome-in-anger",
     "hasdrubal-over-the-alps",
     "hasdrubal-besieges-placentia",
+    "battle-of-grumentum",
     "hasdrubal-leaves-placentia",
+    "hasdrubals-letter-caught",
+    "nero-marches-north",
+    "nero-slips-into-livius-camp",
+    "hasdrubal-retreats-to-the-metaurus",
     "metaurus-battle",
+    "rome-hears-of-the-metaurus",
     "hasdrubals-head",
-    "metapontum-emptied"
+    "metapontum-emptied",
+    "triumph-of-livius-and-nero"
   ],
   "threads": [
     "the-brothers",
@@ -31,15 +42,43 @@
     }
   ],
   "gaps": [
-    "Claudius's march north and the battle at the Metaurus: Livy 27.43-27.49 are in the library, few facts yet"
+    "Where exactly the battle was fought on the Metaurus: no fact yet"
   ],
   "seen": {
     "outline": [
       "hasdrubal-crosses-the-alps",
       "hasdrubal-dies-fighting",
       "hasdrubal-head-thrown",
+      "livy-business-as-in-peace",
+      "livy-camp-that-does-not-grow",
+      "livy-chisel-and-mallet",
+      "livy-crowds-line-neros-road",
+      "livy-enemies-made-to-work-together",
+      "livy-glory-or-revenge",
+      "livy-hannibal-sees-carthages-fortune",
       "livy-hasdrubal-besieges-placentia",
-      "livy-metapontines-moved-to-bruttium"
+      "livy-hasdrubal-lost-at-the-river",
+      "livy-hasdrubal-more-than-hannibal",
+      "livy-let-some-carry-the-news",
+      "livy-massilia-warns-of-hasdrubal",
+      "livy-metapontines-moved-to-bruttium",
+      "livy-nero-back-in-six-days",
+      "livy-nero-leaves-his-province",
+      "livy-nero-refuses-to-rest",
+      "livy-nero-rides-behind-the-chariot",
+      "livy-nero-uses-hannibals-trick",
+      "livy-numidians-at-the-empty-camp",
+      "livy-one-trumpet-too-many",
+      "livy-rome-waits-to-judge-nero",
+      "livy-salinator-does-not-want-to-be-consul",
+      "livy-sea-colonies-must-serve",
+      "livy-six-riders-with-a-letter",
+      "metaurus-dead-disputed",
+      "metaurus-elephants-harm-both-sides",
+      "nero-marches-around-the-battle",
+      "polybius-gauls-asleep-in-the-camp",
+      "polybius-hasdrubal-thought-of-defeat",
+      "rome-cannot-believe-the-metaurus"
     ]
   }
 }

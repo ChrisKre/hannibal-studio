@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Nero's men came into Livius's camp near Sena by night and in silence, and each was taken into the tent of a man of his own rank, so that the camp did not have to be made larger and the enemy would not notice",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-46",
+      "words": "ut tribunus tribunum, centurio centurionem, eques equitem, pedes peditem acciperet"
+    },
+    {
+      "source": "livy-latin-27-46",
+      "words": "ne hostis adventum alterius consulis sentiret"
+    },
+    {
+      "source": "livy-latin-27-46",
+      "words": "ad Senam castra alterius consulis erant"
+    },
+    {
+      "source": "livy-latin-27-46",
+      "words": "silentio ingressi"
+    }
+  ],
+  "hook": "An army vanishes into another army's tents",
+  "status": "compared",
+  "compared": {
+    "hash": "b2a7f14f4f3976749ceb47870f00c2a0a4dbac5f8ce1e0efdf2574b39af9113f"
+  }
+}

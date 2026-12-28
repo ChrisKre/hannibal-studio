@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Marcus Livius, once consul and then condemned by the people, had left Rome for the country for years and come back with ragged clothes and long hair and beard; when he was wanted as consul beside Nero he refused, asking why they had condemned him if they thought him a good man",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-34",
+      "words": "multis ante annis ex consulatu populi iudicio damnatus"
+    },
+    {
+      "source": "livy-latin-27-34",
+      "words": "sed erat veste obsoleta capilloque et barba promissa"
+    },
+    {
+      "source": "livy-latin-27-34",
+      "words": "si virum bonum ducerent, quid ita pro malo ac noxio damnassent?"
+    }
+  ],
+  "when": "208 BC",
+  "hook": "Rome wants a consul who no longer wants Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "3c90f561c962d1954322f6ecadde3ad06982c5da209333712f783d5f64c6029b"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-enemies-made-to-work-together",
+  "hash": "d0efa9dfe3aa6a387cb20f6b062b8d8eca725419e5105ae8b3a94f34e9cfa134",
+  "verdict": "supported",
+  "reason": "Livy 27.35 [6]-[9] gives the known enmity, Fabius Maximus opening the matter in the senate, Livius's argument against reconciliation and the senate prevailing, and 27.34 [15] gives their election.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

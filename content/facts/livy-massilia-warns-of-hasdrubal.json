@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says envoys from Massilia first reported that Hasdrubal had come into Gaul and that the Gauls were stirred because he was said to bring much gold to hire soldiers; Roman envoys then learned that he would cross the Alps in the next spring and that only the winter held him back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-36",
+      "words": "Massiliensium primum legati nuntiaverant eum in Galliam transgressum"
+    },
+    {
+      "source": "livy-latin-27-36",
+      "words": "magnum pondus auri attulisse diceretur ad mercede auxilia conducenda"
+    },
+    {
+      "source": "livy-latin-27-36",
+      "words": "proximo vere Alpes traiecturum"
+    }
+  ],
+  "hook": "Hasdrubal is coming over the Alps, and he is said to bring gold",
+  "status": "compared",
+  "compared": {
+    "hash": "48ce8ea67118c45e9bc153c8c834cbdd00dd25b7db3bd5844f3765d20df5a541"
+  }
+}

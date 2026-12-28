@@ -1,0 +1,24 @@
+{
+  "title": "Nero ambushes Hannibal's army at Grumentum",
+  "facts": [
+    "livy-nero-uses-hannibals-trick",
+    "livy-numidians-at-the-empty-camp"
+  ],
+  "who": [
+    "claudius-nero",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "livius-and-nero-elected"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

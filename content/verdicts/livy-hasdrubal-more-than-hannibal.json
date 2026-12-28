@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hasdrubal-more-than-hannibal",
+  "hash": "27392ec51d92969e8bf7a53d0cde209888ee200595d4afa88191190efa1e28ac",
+  "verdict": "supported",
+  "reason": "27.44 [4]-[8] says \"duos prope Hannibales\" and that Hasdrubal could boast more, for the reason the claim gives (it also adds his speed and his raising of the Gauls).",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

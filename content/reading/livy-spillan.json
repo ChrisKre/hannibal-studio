@@ -2559,6 +2559,187 @@
       ],
       "covered": [],
       "note": "Read (#552). Left unwritten: how Mago's sally freed Locri."
+    },
+    "27.34": {
+      "date": "2026-12-28",
+      "hash": "37d47f4de3b4f46757cd625d98983a987e80f0318afda9da096b7a6f09c889d1",
+      "facts": [
+        "livy-enemies-made-to-work-together",
+        "livy-salinator-does-not-want-to-be-consul"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.35": {
+      "date": "2026-12-28",
+      "hash": "643fe1da3c23f5b0897394f04b1dd5e02fc4deae952b81a013df63f292b2df16",
+      "facts": [
+        "livy-enemies-made-to-work-together"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.36": {
+      "date": "2026-12-28",
+      "hash": "00064ded7d9263297187627555678ab885a54fca2e4a4550cc4b02c2c7285cfe",
+      "facts": [
+        "livy-massilia-warns-of-hasdrubal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.38": {
+      "date": "2026-12-28",
+      "hash": "0e24297c4a60e8967790a71feddc8229efa08d41d9d886e8a41e36e5a6274aa7",
+      "facts": [
+        "livy-sea-colonies-must-serve"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.39": {
+      "date": "2026-12-28",
+      "hash": "2fa9a5dd606c77f9d0b9a20c0fc40814b891976a5330c7c72e5e2df48349d9dc",
+      "facts": [],
+      "covered": [
+        "hasdrubal-crosses-the-alps",
+        "livy-hasdrubal-besieges-placentia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.40": {
+      "date": "2026-12-28",
+      "hash": "1fcf535a70122222dba57d9d0ac7f538b5142d8688e522ac11bcc0828ce17560",
+      "facts": [
+        "livy-glory-or-revenge"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the clash of Hostilius with Hannibal on the march."
+    },
+    "27.41": {
+      "date": "2026-12-28",
+      "hash": "2e1f24755856331e8e95e9dc902937f2957d65160ce2b7bcc79c61dc1e2f8009",
+      "facts": [
+        "livy-nero-uses-hannibals-trick",
+        "livy-numidians-at-the-empty-camp"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.42": {
+      "date": "2026-12-28",
+      "hash": "521146f1da206df957264c136681d394dade4961a061743553b22e94c75af694",
+      "facts": [
+        "livy-nero-uses-hannibals-trick",
+        "livy-numidians-at-the-empty-camp"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.43": {
+      "date": "2026-12-28",
+      "hash": "ad41b55971eb42c90e75169150addd72c4527e608462744c7e993e4088227ee5",
+      "facts": [
+        "livy-nero-leaves-his-province",
+        "livy-six-riders-with-a-letter"
+      ],
+      "covered": [
+        "livy-hasdrubal-besieges-placentia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.44": {
+      "date": "2026-12-28",
+      "hash": "9076262fc08ffb6d9a28ac17ede60557876efc99d0c02bf171aa684786649823",
+      "facts": [
+        "livy-hasdrubal-more-than-hannibal",
+        "livy-rome-waits-to-judge-nero"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.45": {
+      "date": "2026-12-28",
+      "hash": "381abf6338aa8d212bebf0cf2ecd9f793b3a5bc7cfc3ece9fcb0717c11f7d4df",
+      "facts": [
+        "livy-crowds-line-neros-road"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.46": {
+      "date": "2026-12-28",
+      "hash": "c449d347e3d23efb4af6232e2ba0906d7f79bb26311a6db878fdd5933b5b301d",
+      "facts": [
+        "livy-camp-that-does-not-grow",
+        "livy-nero-refuses-to-rest"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.47": {
+      "date": "2026-12-28",
+      "hash": "618a04b53cbb6057c0750eb0a4bee8d439c50193668d30e0dac8d269a982dd55",
+      "facts": [
+        "livy-hasdrubal-lost-at-the-river",
+        "livy-one-trumpet-too-many"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.48": {
+      "date": "2026-12-28",
+      "hash": "ff8316070980a60154c49631d3838c4c892c9dfdd83b4128c1035619b68d9f76",
+      "facts": [
+        "metaurus-elephants-harm-both-sides",
+        "nero-marches-around-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.49": {
+      "date": "2026-12-28",
+      "hash": "1e9312a541d69eb6c089aeaa7086fe41dd6d89411849b4e154f93a89d17a3fe9",
+      "facts": [
+        "livy-chisel-and-mallet",
+        "livy-hannibal-sees-carthages-fortune",
+        "livy-let-some-carry-the-news",
+        "metaurus-dead-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.50": {
+      "date": "2026-12-28",
+      "hash": "86229e52b46eae4e877e96b23502634a6d32d96449c529d6d6240daad74f62ca",
+      "facts": [
+        "livy-nero-back-in-six-days",
+        "rome-cannot-believe-the-metaurus"
+      ],
+      "covered": [],
+      "note": "Read (#552)."
+    },
+    "27.51": {
+      "date": "2026-12-28",
+      "hash": "12ce0bb610d37b80eff221e046ce6228194999a0b6abed9620c7213811533441",
+      "facts": [
+        "livy-business-as-in-peace",
+        "livy-hannibal-sees-carthages-fortune"
+      ],
+      "covered": [
+        "hasdrubal-head-thrown",
+        "livy-metapontines-moved-to-bruttium"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.9": {
+      "date": "2026-12-28",
+      "hash": "307a20c63e9f8d95b5db036506c10ebcc2b7678cf8b65f4a9d6e58b3aad6679c",
+      "facts": [
+        "livy-nero-rides-behind-the-chariot"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the money and the soldiers' share."
     }
   }
 }

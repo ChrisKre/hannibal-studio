@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Nero, once he had read Hasdrubal's letter, decided to dare something new and unforeseen: he left his command against Hannibal in secret, by night, with six thousand picked foot and a thousand horse, to join his colleague; his men had been told they were going to take a town in Lucania",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-43",
+      "words": "audendum ac novandum aliquid inprovisum, inopinatum"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "sex milia peditum, mille equites"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "pronuntiat occupare se in Lucanis proximam urbem"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "profectus nocte flexit in Picenum"
+    }
+  ],
+  "hook": "A consul leaves Hannibal behind and tells his men a lie",
+  "status": "compared",
+  "compared": {
+    "hash": "a18e16bd79f6aaf5d06350514526033d85e89ccc60d3dba882c4107658bda573"
+  }
+}

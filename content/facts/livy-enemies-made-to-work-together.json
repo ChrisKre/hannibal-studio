@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says the newly elected consuls, Livius and Nero, were enemies, and that Livius saw no need to be reconciled, since each would work harder if he feared that his colleague and enemy might rise at his expense; the senate, with Fabius Maximus speaking first, prevailed on them to act together",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-35",
+      "words": "principio facto a Q. Fabio Maximo"
+    },
+    {
+      "source": "livy-latin-27-35",
+      "words": "inimicitiae autem nobiles inter eos erant"
+    },
+    {
+      "source": "livy-latin-27-35",
+      "words": "acrius et intentius omnia gesturos timentes ne crescendi ex se inimico conlegae potestas fieret"
+    },
+    {
+      "source": "livy-latin-27-35",
+      "words": "vicit tamen auctoritas senatus"
+    },
+    {
+      "source": "livy-latin-27-34",
+      "words": "cum C. Claudio M. Livium consulem fecerunt"
+    }
+  ],
+  "hook": "Two men who cannot stand each other must lead Rome together",
+  "status": "compared",
+  "compared": {
+    "hash": "f53fe5d02ba1e80833a1474a2722b3bf91858a77896b24ee6febcc14e9dba407"
+  }
+}
