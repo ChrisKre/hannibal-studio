@@ -84,4 +84,14 @@ Make it again when `src/web/blocks.ts`, `src/scene/blocks.ts`, `src/scene/block-
 
 **Time for a picture** (28 December, cloud container with 4 cores, no graphics card, 3840 × 2160, one worker, the mean of three pictures of a battle with 18 units, with the figures of the trial): blocks 8.3 s, living mass 9.4 s, men 9.7 s. The dust and trodden ground are in all three. Not measured with a card.
 
+**Flicker while the camera moves in** (28 December, the invented battle, six pictures 0.05 seconds apart from second 18, on standing men; the camera's own movement is taken out first). The number is the share of pixels whose brightness jumps by more than 15 of 255 from picture to picture:
+
+| Picture | Before | Now | Drawn as finely as 5120 × 2880, made smaller |
+|---|---|---|---|
+| Men, 1280 × 720 | 16.0 % | 3.2 % | 2.5 % |
+| Living mass, 1280 × 720 | 14.7 % | 1.9 % | 1.5 % |
+| Men, 3840 × 2160 (three pictures) | 6.3 % | 2.1 % | not measured |
+
+A picture of the men then takes longer without a graphics card: at 4K 11.8 instead of 8.6 seconds, at 720p about two and a half times as long. Three block pictures of the same battle are byte for byte what they were.
+
 **The picture** [troop-looks.jpg](troop-looks.jpg) shows seconds 13.5 and 23.5 of an invented battle that is not in the repo.
