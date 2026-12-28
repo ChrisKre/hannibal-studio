@@ -2,7 +2,7 @@
   "fact": "polybius-seven-days-to-new-carthage",
   "hash": "dd183c0156fe0638d8f0234926ac5c3306b02d4a7caaada2c14ee5bf47fcfc7f",
   "verdict": "supported",
-  "reason": "10.9 gives the 25,000 foot, 2,500 horse, seventh day, camp on the north and Laelius sailing there; Livy 26.42 [6] counts \"septimo die ab Hibero\".",
+  "reason": "Polybius 10.9 gives both troop numbers, the seventh day, the camp to the north and Laelius sailing; Livy 26.42 [6] counts \"septimo die ab Hibero\".",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

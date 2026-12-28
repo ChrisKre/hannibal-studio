@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says sources favourable to Scipio's family may have exaggerated his success at Baecula, and that the defeat does not seem to have been serious enough to upset Hasdrubal's plans",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p278"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p279"
+    }
+  ],
+  "hook": "Baecula may have been a smaller victory than it sounds",
+  "status": "compared",
+  "compared": {
+    "hash": "b8787895d54117509b13ee3251b01d91b8ae3b86557473b678a2cc17c9b1ca32"
+  }
+}

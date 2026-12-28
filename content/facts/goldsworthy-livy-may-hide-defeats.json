@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy suspects that behind Livy's many small Roman victories in these years, and his battles broken off by nightfall or weather, lie tactical defeats of the Romans",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p236"
+    }
+  ],
+  "hook": "Livy's small victories may hide Roman defeats",
+  "status": "compared",
+  "compared": {
+    "hash": "e8b6fa39b6d72d87e2e1c5d656488e6e0be1e304289fad5a6348f1e3d74d2723"
+  }
+}

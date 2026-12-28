@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy mentions another version of the betrayal of Tarentum, which he calls even more romantic: in it the Bruttian officer was in love with a former mistress of Fabius",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p236"
+    }
+  ],
+  "hook": "In another version, the officer loves a former mistress of Fabius",
+  "status": "compared",
+  "compared": {
+    "hash": "c16136093c34911f40c4cbf4392a587501767902bd6e6e5360ba88ee19696c77"
+  }
+}

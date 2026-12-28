@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says more and more people and whole communities went back to Rome, encouraged because those who came over were treated well compared with states taken by force: in 209 the Hirpini and Lucanians were only reprimanded",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p237"
+    }
+  ],
+  "hook": "Come back in time, and Rome only scolds you",
+  "status": "compared",
+  "compared": {
+    "hash": "4abf65c1987c27ce87dc777a10df6516208615502bb79a62da5357d8e1dbaf28"
+  }
+}

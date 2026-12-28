@@ -1,0 +1,8 @@
+{
+  "event": "censors-downgrade-horsemen-209",
+  "hash": "8d12c420530907c0839788caecf8be9a357c8343243990de9777a06c9439b9f7",
+  "verdict": "supported",
+  "reason": "p238 states the demotion, its reason and the year 209.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

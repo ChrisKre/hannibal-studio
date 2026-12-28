@@ -1,8 +1,8 @@
 {
   "event": "new-carthage-falls",
-  "hash": "695e617283f1b237b443cb0559fa25962cae0c519fea11fbbe5cba42452accb6",
+  "hash": "4c3dbcabe48374c575f025bb16eccc58f97dbb2cbbd1debfb5da1e71e8dfb5f9",
   "verdict": "supported",
-  "reason": "Polybius 10.9 and 10.12-10.15 and Appian [20]-[23] tell of the storming of New Carthage and Mago's surrender; 209 BC is marked guessed and not contradicted (Livy 26.49 [5] notes that Valerius Antias names Arines, not Mago, as commander).",
+  "reason": "Polybius 10.12-10.15 tells of Scipio's assault, the city's capture and Mago's surrender, and Appian 4 agrees; no passage gives the year, but 209 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

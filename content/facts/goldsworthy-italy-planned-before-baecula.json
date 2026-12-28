@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Hasdrubal was clearly already planning his march to Italy before Baecula, and finds it hard to believe Polybius that he meant to go only if he lost the battle",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p277"
+    }
+  ],
+  "hook": "Italy was the plan before the battle, says one historian",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-hasdrubal-plans-for-defeat"
+  ],
+  "compared": {
+    "hash": "52a3d969f317ee3e00a842612cd8af246ee2ccf82b82f1af24793dceb458fb08"
+  }
+}

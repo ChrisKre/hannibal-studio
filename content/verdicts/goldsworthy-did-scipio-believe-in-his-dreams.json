@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-did-scipio-believe-in-his-dreams",
+  "hash": "45cc766aa53582f027828580ca7cb4c717af3e9b8bcbacc2a6380b381a730225",
+  "verdict": "supported",
+  "reason": "p271 reports Polybius' view that Scipio did not believe the stories, allows that it may be right, and sets other sources against it; the hook only asks the question.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

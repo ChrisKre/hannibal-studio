@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says the Spanish tribes gave their loyalty to single leaders rather than to states, so Scipio's name might win back allies who had followed his father or uncle; whether the Senate thought of this cannot be known",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p270"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p271"
+    }
+  ],
+  "hook": "In Spain, the name Scipio may be worth more than experience",
+  "status": "compared",
+  "compared": {
+    "hash": "28f9bb8ad27064dd13768a30bb761a1e94f1be68164011aa01fc8292d65c236d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Carthage's generals in Spain must have heard of Scipio's appointment or of his arrival at Tarraco, yet sent not even a detachment to watch the Ebro and left barely a thousand soldiers in New Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.2"
+    }
+  ],
+  "hook": "Three armies in Spain, and nobody watches the Ebro",
+  "status": "compared",
+  "compared": {
+    "hash": "f32be463bad7bc7b5fcbe47ced5aacdc6fb32fabf8b690d239c16eeae133421b"
+  }
+}

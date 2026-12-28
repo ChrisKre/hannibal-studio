@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos suggests that by 208, if not earlier, Carthage was run not by Hannibal's family and supporters alone but by a coalition of his group and that of Hasdrubal, son of Gisco",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.1"
+    }
+  ],
+  "hook": "Hannibal's family may no longer rule Carthage alone",
+  "status": "compared",
+  "compared": {
+    "hash": "898d6284cf181e6d932151afad65987e53bb38c3957d6f7f81150d8df16f840f"
+  }
+}
