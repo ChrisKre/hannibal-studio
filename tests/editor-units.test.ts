@@ -179,7 +179,9 @@ test("A changed fight goes on from what was worked out before, and is the same t
     f(g.battles![0]!);
     const s = scene(g);
     const [kept, alone] = [filmOf(s, 0, runs), filmOf(s, 0)];
-    assert.deepEqual({ ...kept, men: kept.men.length }, { ...alone, men: alone.men.length }, what);
+    // Men read from the finished film whom their unit met, when it broke and when they fell (#539).
+    const bare = (x: ReturnType<typeof filmOf>) => ({ ...x, men: x.men.map((m) => [m.id, m.born, m.died, m.flees, m.u.id, m.u.met, m.u.broke]) });
+    assert.deepEqual(bare(kept), bare(alone), what);
   };
   change("as it is", () => {});
   const went = () => runs.at(-1)!.states.at(-1)!;
@@ -188,6 +190,7 @@ test("A changed fight goes on from what was worked out before, and is the same t
   change("a later end", (b) => (b.ends![0]!.at = "zwei +3.4"));
   assert.ok(runs.at(-1)!.states.some((x) => first.has(x)), "it did not begin again from the start");
   change("another march", (b) => b.steps.push({ at: "eins +2", units: ["a"], do: "march", to: [[-450, 200]] }));
+  change("nobody breaks any more", (b) => (b.ends = []));
   change("the same as at first", () => {});
   assert.equal(went().k, kept.k);
   change("another unit", (b) => (b.units[0]!.files = 4));

@@ -47,11 +47,13 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![A way for three units, with a bend, and the menu that says how they take it](evidence/path.jpg)
 
+**The same handles in every look.** Whether the troops are drawn as blocks, as a living mass or as men, you pull the same unit and the same path; the yellow shape under your hand is always blocks. A pull changes the fight, never the look.
+
 **When a unit has handles.** It has them as long as it stands where you or the agent put it, or on its way there. Once the fight decides where it stands, the panel says so and takes you to the last second you can move it. The front's width and the kind of troops hold for the whole fight. A change to a fight is worked out in the background; until then the picture shows the old state (about 3 to 20 seconds for the big fight on the Rhône, [measured](evidence/README.md) in the cloud), and the next change waits for it.
 
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 
-**What it cannot do yet:** make a new fight or attack, let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
+**What it cannot do yet:** make a new fight or attack, move an army on the campaign map along a drawn path, let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
 
