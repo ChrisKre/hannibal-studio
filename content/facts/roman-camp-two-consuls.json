@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that when both consuls and all four legions share one palisade, two camps are joined back to back: the shape becomes oblong, the area double, and the way round it one and a half times as long",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-32",
+      "words": "if all four legions and both Consuls are in the same camp"
+    },
+    {
+      "source": "polybius-shuckburgh-6-32",
+      "words": "In this case the shape of the camp becomes an oblong, the area double, and the length of the entire agger half as much again"
+    },
+    {
+      "source": "polybius-greek-6-32",
+      "words": "τὸ μὲν σχῆμα παράμηκες, τὸ δὲ χωρίον διπλάσιον τοῦ πρόσθεν, τὴν δὲ περίμετρον ἡμιόλιον"
+    }
+  ],
+  "status": "compared",
+  "hook": "Two consuls in one camp make a rectangle of two squares",
+  "compared": {
+    "hash": "4a40775c6b6e016669b56e9314266166004e4762b102280ecc746a414085ee77"
+  }
+}

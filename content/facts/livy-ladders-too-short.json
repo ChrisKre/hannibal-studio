@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says hardly any ladder was as high as the walls of New Carthage, and the higher a ladder was, the weaker; the topmost men could not get over while others climbed after them, and the ladders broke under the weight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-45",
+      "words": "rarae enim scalae altitudini aequari poterant, et quo quaeque altiores, eo infirmiores erant"
+    },
+    {
+      "source": "livy-spillan-26-45",
+      "words": "very few of the ladders were equal to the height of them"
+    },
+    {
+      "source": "livy-latin-26-45",
+      "words": "onere ipso frangebantur"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "The ladders are too short, and the long ones are too weak",
+  "compared": {
+    "hash": "294dc5e4b54ff2b4d3e5e09c1293824e6736e127ef2989dbca4c0bd7b3ce85b9"
+  }
+}

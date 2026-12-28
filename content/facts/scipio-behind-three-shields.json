@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says Scipio went along the fighting at New Carthage with three men who held their large shields before him against the wall, so that he saw everything and was seen by all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-10-13",
+      "words": "τρεῖς ἄνδρας θυρεοφοροῦντας"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "completely protect him from the side of the wall"
+    },
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "he was enabled to see all that was going on, and at the same time, by being himself in view of all, inspired great zeal"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "The general stands behind three shields where everyone can see him",
+  "compared": {
+    "hash": "4cbfd38d91323824bb36b3d504883428f0b5d0c1ee86f9c41ed9ee532950e45b"
+  }
+}

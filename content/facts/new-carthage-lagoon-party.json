@@ -1,0 +1,36 @@
+{
+  "claim": "Polybius says five hundred men with ladders waited by the lagoon; when the ebb drained its edges, guides led them through the marsh to a stretch of wall they found empty, and they climbed and held it without a fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-10-14",
+      "words": "κατὰ μὲν τὴν λίμνην ἡτοίμασε πεντακοσίους ἄνδρας μετὰ κλιμάκων"
+    },
+    {
+      "source": "polybius-shuckburgh-10-14",
+      "words": "The water began gradually to leave the edges of the lagoon"
+    },
+    {
+      "source": "polybius-shuckburgh-10-14",
+      "words": "Being provided with guides"
+    },
+    {
+      "source": "polybius-greek-10-14",
+      "words": "καταλαβόντες ἐρήμους τὰς ἐπάλξεις"
+    },
+    {
+      "source": "polybius-greek-10-14",
+      "words": "κατέσχον ἀναβάντες ἀμαχητὶ τὸ τεῖχος"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "disputed_by": [
+    "appian-scipio-takes-a-ladder",
+    "livy-lagoon-north-wind"
+  ],
+  "hook": "Five hundred men wade to a wall that nobody is watching",
+  "compared": {
+    "hash": "fb26aa76875470be45812f47647e4640916e21ecf6bba229b2b5a326bfb2a522"
+  }
+}

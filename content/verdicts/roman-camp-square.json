@@ -1,0 +1,8 @@
+{
+  "fact": "roman-camp-square",
+  "hash": "5008ec27c5c4e7caf6e3fe259aa84447a02f843d0fca5d5b29a053668ecf95f8",
+  "verdict": "supported",
+  "reason": "6.31 [10]: the whole figure of the camp becomes an equal-sided square (tetragonon isopleuron), and its street plan and other arrangement are like those of a city.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

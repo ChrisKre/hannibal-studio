@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says the Romans drawn up before Hannibal's camp near Geronium grew so contemptuous that they pulled at his palisade and all but besieged him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-102",
+      "words": "grew so contemptuous of the enemy, that they even began to pull down their palisade, and all but assaulted the Carthaginians"
+    },
+    {
+      "source": "polybius-greek-3-102",
+      "words": "διασπᾶν τὸν χάρακα καὶ μόνον οὐ πολιορκεῖν τοὺς Καρχηδονίους"
+    }
+  ],
+  "status": "compared",
+  "when": "217 BC",
+  "hook": "Roman soldiers pull at the stakes of Hannibal's own camp",
+  "compared": {
+    "hash": "adba8ca1deff2a8651713693c027cc3e6f4eaff0fad29153824cb38fd856e83d"
+  }
+}

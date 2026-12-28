@@ -88,10 +88,10 @@ Every structure names a fact or says that it is a guess. What there is:
 
 | Structure | What the project has | Missing |
 |---|---|---|
-| Camp ramparts | Hannibal barely holds his rampart at Geronium (`minucius-attacks-foragers`); the Romans attack his camp guard at Cannae (`roman-camp-assault-fails`) | Ditch, stakes and plan of a Roman camp (Polybius 6.27 to 6.42); how a Carthaginian camp looked. Nothing known to us: a guess |
+| Camp ramparts | Roman: a square with streets, two hundred feet clear inside the palisade, each side dug by its own troops, light troops on the palisade and ten men at each entrance (`roman-camp-square`, `-empty-strip`, `-ditch-shared-out`, `-guards-on-the-palisade`); two consuls together make an oblong (`roman-camp-two-consuls`). Hannibal: ditch and palisade at Geronium, where the Romans pulled at the stakes (`hannibal-digs-in-at-geronium`, `romans-tear-at-hannibals-palisade`). The Romans attack his camp guard at Cannae (`roman-camp-assault-fails`) | How deep, how high and how many entrances (`roman-camp-measures-open`); the plan of a Carthaginian camp (`carthaginian-camp-plan-open`). Drawn, both are a guess |
 | Heights | Hannibal charges down (`hannibal-charges-down`); four thousand hold the narrow way (`four-thousand-hold-the-pass`) | – |
 | Saguntum's wall | – | [#472](https://github.com/ChrisKre/hannibal-studio/issues/472), Livy 21.7 to 21.14 |
-| New Carthage: ladders against a high wall | The storming (`new-carthage-stormed`) | Polybius 10.12 to 10.15 is in our library, the ladders are not a fact yet |
+| New Carthage: ladders against a high wall | Ladders break, the first men grow dizzy, beams sweep them down (`new-carthage-ladders-break`); a second wave with more ladders; five hundred men climb an empty stretch from the lagoon (`new-carthage-lagoon-party`); axes at the gate (`new-carthage-gate-hacked`). Livy: the ladders were too short (`livy-ladders-too-short`). Appian alone names engines | How high the wall was |
 | Capua's siege lines | – | [#523](https://github.com/ChrisKre/hannibal-studio/issues/523) |
 
 ## Where I see it differently

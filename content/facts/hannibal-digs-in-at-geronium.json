@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says Hannibal encamped his army in front of Geronium and fortified the camp with a ditch and a palisade",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-100",
+      "words": "having encamped his army in front of it, he fortified his position with trench and palisade"
+    },
+    {
+      "source": "polybius-greek-3-100",
+      "words": "ὠχυρώσατο τάφρῳ καὶ χάρακι τὴν στρατοπεδείαν"
+    }
+  ],
+  "status": "compared",
+  "when": "217 BC",
+  "hook": "Hannibal too digs a ditch and sets a palisade",
+  "compared": {
+    "hash": "39a792ae944f359567ee6bac14e5cdb1e3646ef64e1657cd20bca2fbcbe881f7"
+  }
+}

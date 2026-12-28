@@ -1,0 +1,23 @@
+{
+  "claim": "How deep the ditch and how high the bank of a Roman camp were, and how many entrances it had: in the passages quoted here Polybius speaks of ditch, palisade and entrances without giving a measure or a number",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "polybius-greek-6-34",
+      "words": "τῆς δὲ ταφρείας καὶ χαρακοποιίας"
+    },
+    {
+      "source": "polybius-greek-6-35",
+      "words": "ἐπί τε τῶν εἰσόδων ἀνὰ δέκα"
+    },
+    {
+      "source": "polybius-greek-6-36",
+      "words": "οὐ μόνον τοὺς περὶ τὸν χάρακα καὶ τὰς εἰσόδους"
+    }
+  ],
+  "status": "compared",
+  "hook": "Here Polybius names ditch and entrances, but no depth and no count",
+  "compared": {
+    "hash": "2eeea919799bf7590c384d8f26f89c06c65ef788f75f4ccbb3a573b468830f29"
+  }
+}

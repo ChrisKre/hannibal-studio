@@ -39,7 +39,7 @@ const TEI = `<text><body>
 <div n="2" subtype="book" type="textpart"><div n="1" subtype="chapter" type="textpart"><p>Not this book.</p></div></div>
 <div type="textpart" subtype="book" n="3">
  <div n="7" type="textpart" subtype="chapter"><head>A title an editor added</head>
-  <div type="textpart" subtype="section" n="1"><p>Fictus marched<note>A translator's aside.</note> on.</p></div>
+  <div type="textpart" subtype="section" n="1"><p>Fictus marched<note>A translator's <note>marginal</note> aside.</note> on.</p></div>
   <div subtype="section" n="2" type="textpart"><p>The sheep
   were cold.</p></div>
  </div>

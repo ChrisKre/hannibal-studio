@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says a tribune and chosen centurions go ahead of a marching Roman army to mark out the camp: a white flag where the general's tent will stand, red flags for the main lines, and spears for the streets",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-41",
+      "words": "a Tribune, and those of the centurions who have been from time to time selected for that duty, are sent forward to survey the place of encampment"
+    },
+    {
+      "source": "polybius-greek-6-41",
+      "words": "ταύτας μὲν ποιοῦσι φοινικιᾶς"
+    },
+    {
+      "source": "polybius-greek-6-41",
+      "words": "τὴν δὲ τοῦ στρατηγοῦ λευκήν"
+    },
+    {
+      "source": "polybius-shuckburgh-6-41",
+      "words": "fixing spears at each via"
+    }
+  ],
+  "status": "compared",
+  "hook": "One white flag shows an arriving army where everything goes",
+  "compared": {
+    "hash": "37b7e938eb65ac52de32b535d01f623acf4ac09a98f706d07e4f44486abd973c"
+  }
+}

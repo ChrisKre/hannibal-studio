@@ -82,6 +82,16 @@ function attrs(tag: string): Record<string, string> {
   return Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map((m) => [m[1]!, m[2]!]));
 }
 
+/** Without the notes of translators and encoders. A note may hold a note (Shuckburgh's Polybius 6.34), so the innermost go first. */
+function withoutNotes(xml: string): string {
+  const inner = /<note\b[^>]*>(?:(?!<note\b)[\s\S])*?<\/note>/g;
+  for (let before = ""; before !== xml; ) {
+    before = xml;
+    xml = xml.replace(inner, "");
+  }
+  return xml;
+}
+
 /**
  * Perseus TEI (github.com/PerseusDL): `<div type="textpart" subtype="book|chapter|section" n="…">`, attributes in any order.
  * Book 0 is a work without books (Appian's Iberica: chapters and sections only); it is refused where the file has books.
@@ -97,9 +107,7 @@ export function perseusTei(xml: string, book: number, from: number, to: number):
   for (const [i, c] of chapters.entries()) {
     const n = Number(c.a.n);
     if (!(n >= from && n <= to)) continue;
-    let body = xml
-      .slice(c.end, chapters[i + 1]?.at ?? bookEnd)
-      .replace(/<note\b[\s\S]*?<\/note>/g, "") // notes by translators and encoders
+    let body = withoutNotes(xml.slice(c.end, chapters[i + 1]?.at ?? bookEnd))
       .replace(/<head\b[\s\S]*?<\/head>/g, ""); // chapter titles added by editors
     // With sections, every section is its own <p> in TEI, which says nothing about printed paragraphs: run them on.
     const sections = /subtype="section"/.test(body);

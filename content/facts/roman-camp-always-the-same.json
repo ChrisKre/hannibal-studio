@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Greeks choose a camp by the natural strength of the ground, to spare themselves the digging, so that its shape keeps changing; the Romans accept the toil of the ditches to have one and the same camp always",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-6-42",
+      "words": "Greeks, in choosing a place for a camp, think primarily of security from the natural strength of the position"
+    },
+    {
+      "source": "polybius-greek-6-42",
+      "words": "ἐκκλίνοντες τὴν περὶ τὰς ταφρείας ταλαιπωρίαν"
+    },
+    {
+      "source": "polybius-greek-6-42",
+      "words": "πᾶν ἀναγκάζονται σχῆμα μεταλαμβάνειν"
+    },
+    {
+      "source": "polybius-greek-6-42",
+      "words": "μίαν ἔχειν καὶ τὴν αὐτὴν αἰεὶ παρεμβολήν"
+    }
+  ],
+  "status": "compared",
+  "hook": "The Romans dig so that every camp is the same",
+  "compared": {
+    "hash": "a31479b3efbf3a0ba06d28157ca3c555e97a859d5585c6ec15cec6b466f98a14"
+  }
+}

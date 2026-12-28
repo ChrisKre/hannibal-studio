@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Syphax' Numidians lived in huts of reeds, the men newly gathered from the towns in huts of leaves alone, some inside the ditch and palisade but most of them outside",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-14-1",
+      "words": "τῶν δὲ Νομάδων τοὺς μὲν ἐξ ἀρχῆς ἐκ καλάμων"
+    },
+    {
+      "source": "polybius-greek-14-1",
+      "words": "τοὺς μὲν ἐντός, τοὺς δὲ πλείους αὐτῶν ἐκτὸς τῆς τάφρου καὶ τοῦ χάρακος"
+    },
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "some of them inside the trench and palisade, but the greater number outside"
+    }
+  ],
+  "status": "compared",
+  "hook": "Most of the newcomers sleep outside their own ditch",
+  "compared": {
+    "hash": "70b9ea86cb36dcf4c2b28832b04270ad78ac794dcfd80cc28cdf62a46f0ded08"
+  }
+}

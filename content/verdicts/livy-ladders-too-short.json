@@ -1,0 +1,8 @@
+{
+  "fact": "livy-ladders-too-short",
+  "hash": "97f7ce3007c59da6ee11b1bb9bb64ac8ab7b1e5c4422ce35250e0b0e61ee89d7",
+  "verdict": "supported",
+  "reason": "Livy 26.45 [2] says few ladders could match the height and the higher they were the weaker; [3] the topmost men could not get over, others still climbed up, and the ladders broke under the weight itself.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

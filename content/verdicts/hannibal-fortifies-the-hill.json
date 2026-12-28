@@ -1,0 +1,8 @@
+{
+  "fact": "hannibal-fortifies-the-hill",
+  "hash": "80400121df6e83478feba97604b25d74a43acc010292c52af12d338637bb3d78",
+  "verdict": "supported",
+  "reason": "Polybius 3.105 [11] says the Carthaginians dug a ditch across the ground between the hill and their own camp, put a palisade round the summit of the captured hill and set a guard on it. It follows the account of the fight with Minucius in [1]-[7]. The hook repeats the palisade and guard.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

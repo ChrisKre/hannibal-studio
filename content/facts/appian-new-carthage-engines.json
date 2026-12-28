@@ -1,0 +1,31 @@
+{
+  "claim": "Appian says that at New Carthage Scipio used ladders and engines, and that Mago had ten thousand men at the gates, who sallied out with swords alone against the men pushing the engines, and set stones, missiles and catapults on the walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "appian-iberica-greek-4",
+      "words": "κλίμακάς τε καὶ μηχανὰς πάντῃ περιτιθείς"
+    },
+    {
+      "source": "appian-iberica-white-4",
+      "words": "Mago stationed his 10,000 men at the gates, some to sally out at a favorable opportunity with swords alone"
+    },
+    {
+      "source": "appian-iberica-white-4",
+      "words": "fell upon those who were working the engines"
+    },
+    {
+      "source": "appian-iberica-greek-4",
+      "words": "μηχανήματα καὶ λίθους καὶ βέλη καὶ καταπέλτας ἐπιστήσας"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "disputed_by": [
+    "new-carthage-sortie"
+  ],
+  "hook": "Appian tells the storm with engines and ten thousand defenders",
+  "compared": {
+    "hash": "4c849451842a387f4680c79a2c3a39642201ccdea943f010053db2c0a9754a46"
+  }
+}

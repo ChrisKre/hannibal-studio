@@ -1,4 +1,14 @@
 {
   "kind": "people",
-  "name": "the Romans"
+  "name": "the Romans",
+  "facts": [
+    "roman-camp-square",
+    "roman-camp-empty-strip",
+    "roman-camp-ditch-shared-out",
+    "roman-camp-guards-on-the-palisade",
+    "roman-camp-marked-with-flags",
+    "roman-camp-always-the-same",
+    "roman-camp-two-consuls",
+    "roman-camp-measures-open"
+  ]
 }

@@ -1,0 +1,8 @@
+{
+  "fact": "carthaginian-camp-plan-open",
+  "hash": "21480a597afe476ddcf68b30f7f360040b3a2f338e580a02ffa7da646f825e9e",
+  "verdict": "supported",
+  "reason": "3.100 [5] names ditch and palisade; 14.1 [6]-[7] names huts, ditch and palisade, and [13] mentions entrances without a number. Neither passage gives the shape of the camp.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

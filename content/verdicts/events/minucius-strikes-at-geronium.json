@@ -1,8 +1,8 @@
 {
   "event": "minucius-strikes-at-geronium",
-  "hash": "5a7236023899bc5cd4aecdcf29f9f99db77e3b36b11700723cf976269f2c7fe6",
+  "hash": "a8c533e2abe6412a5c49ff936d7b052a6e9fdaaf70d26cf843e4f80c473f6836",
   "verdict": "supported",
-  "reason": "Polybius 3.102 and Livy 22.24 [8] have Minucius' cavalry and light troops cutting down Hannibal's scattered foragers near Geronium; the guessed 217 is not contradicted.",
+  "reason": "Polybius 3.102 [1]-[4] and Livy 22.24 [8] tell how Minucius sent cavalry and light troops against the scattered foragers and killed many, near Hannibal's camps by Geronium. The year 217 BC is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-28"
 }

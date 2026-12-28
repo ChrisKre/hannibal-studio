@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Scipio called the first assault back as the day wore on, then sent rested men against gate and isthmus with more ladders than before, so that the wall filled with climbers, while the defenders were running out of missiles",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-13",
+      "words": "as the day was far advanced, and the soldiers were worn out with fatigue, Scipio sounded a recall"
+    },
+    {
+      "source": "polybius-greek-10-14",
+      "words": "νεαλεῖς ποιήσας τοὺς στρατιώτας"
+    },
+    {
+      "source": "polybius-greek-10-14",
+      "words": "προσανέδωκε κλίμακας πλείους τῶν πρότερον, ὥστε συνεχῶς πλῆρες γενέσθαι τὸ τεῖχος τῶν προσβαινόντων"
+    },
+    {
+      "source": "polybius-shuckburgh-10-14",
+      "words": "their missiles were beginning to fall short"
+    }
+  ],
+  "status": "compared",
+  "when": "209 BC",
+  "hook": "The defenders are celebrating when the second wave comes",
+  "compared": {
+    "hash": "68705ae6dc3b97466a51bd91794059fa28164391d189bfe68464daaea4f049c5"
+  }
+}
