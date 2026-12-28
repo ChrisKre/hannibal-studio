@@ -748,8 +748,8 @@ export class BlockRenderer {
     this.map = new Float32Array(L);
   }
   /** Trees keep their size on the picture: as the camera comes nearer more of them grow between the others. */
-  private showMapWoods(p: Plan, cities: CityStand[], box: number[], wide: number): void {
-    const clear = [...cities.map((c) => [c.x, c.y, c.reach * 1.9 * c.shown]), ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
+  private showMapWoods(p: Plan, cities: CityStand[], towns: [number, number, number][], box: number[], wide: number): void {
+    const clear = [...cities.map((c) => [c.x, c.y, c.reach * 1.9 * c.shown]), ...towns, ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
     // The exact view: kept trees of a view that is only nearly the same would make a picture depend on the one before.
     const key = [box, wide, clear].join();
     if (key === this.shown) return;
@@ -798,7 +798,7 @@ export class BlockRenderer {
     this.R.forceContextLoss();
   }
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
-  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[] } = {}): void {
+  draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][] } = {}): void {
     this.frame++;
     const ss = o.ss ?? 1.5;
     const [W, Hh] = [Math.round(w * ss), Math.round(h * ss)];
@@ -846,7 +846,7 @@ export class BlockRenderer {
       box[1] = Math.min(box[1]!, y - reach - Math.max(up / Math.tan(TILT), d * dir.z));
     }
     this.showGround(box, mpu);
-    if (this.g.map) this.showMapWoods(p, o.cities ?? [], box, wide);
+    if (this.g.map) this.showMapWoods(p, o.cities ?? [], o.clear ?? [], box, wide);
     else this.showWoods(box, mpu);
     this.showCities(o.cities ?? []);
 

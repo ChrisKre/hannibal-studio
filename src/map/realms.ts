@@ -57,6 +57,16 @@ export interface RealmFile {
   sides: Record<string, string>;
   /** Where two areas overlap, the later one in the list lies on top. */
   areas: RealmArea[];
+  /** The small towns the map draws as a few houses, the ones that matter most first: where two do not fit, the later one goes. */
+  towns?: Town[];
+}
+export interface Town {
+  /** An entity with a spot from the gazetteer (data/sites/). */
+  id: string;
+  /** Its name on the map, in German. */
+  label: string;
+  /** The event that founded it: before it the town is not there. */
+  after?: string;
 }
 
 /** A stretch of land border, in stage metres, with how sure it is. */
