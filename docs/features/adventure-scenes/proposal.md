@@ -34,7 +34,7 @@ In this order, after the owner's word. No story is filed.
 
 ## An editor for people
 
-The owner asked on 26 December for "some kind of an editor", at least to refine people such as Hannibal. For now he says in words what to change and an agent makes the edit. A person would be edited once for all episodes; a scene in the ordinary [scene editor](../../design/scene-editor.md), with other handles. A [try-out](https://claude.ai/artifact/JBcpggSny5cSGsrACVhfYM) exists as a private page; it still shows a code-drawn face, and he has turned those down.
+The owner asked on 26 December for "some kind of an editor", at least to refine people such as Hannibal. For now he says in words what to change and an agent makes the edit. A person would be edited once for all episodes; a scene in the ordinary [scene editor](../scene-editor/README.md), with other handles. A [try-out](https://claude.ai/artifact/JBcpggSny5cSGsrACVhfYM) exists as a private page; it still shows a code-drawn face, and he has turned those down.
 
 ## Rights
 

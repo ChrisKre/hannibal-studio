@@ -5,7 +5,7 @@ description: Build a whole scene of the Hannibal studio from its storyboard (the
 
 # Scene build: from the brief to a scene the owner only adjusts
 
-Decided 15 Dec 2026 ([decisions](../../../docs/decisions.md)): the agent makes everything first, and the owner adjusts afterwards. Story [#300](https://github.com/ChrisKre/hannibal-studio/issues/300). This is Part 2 of the scene designer's role ([roles/scene.md](../../../docs/design/roles/scene.md)). Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../../docs/evidence.md), [storytelling](../../../docs/storytelling.md), [style](../../../docs/style.md). Formats: [scenes](../../../docs/features/scenes/formats.md#scenes-contentscenesidjson), [operations](../../../docs/content.md#operations-and-the-journal-srcstudio).
+Decided 15 Dec 2026 ([decisions](../../../docs/decisions.md)): the agent makes everything first, and the owner adjusts afterwards. Story [#300](https://github.com/ChrisKre/hannibal-studio/issues/300). This is Part 2 of the scene designer's role ([roles/scene.md](../../../docs/design/roles/scene.md)). Binding: [AGENTS.md](../../../AGENTS.md), [evidence](../../../docs/evidence.md), [storytelling](../../../docs/storytelling.md), [style](../../../docs/style.md). Formats: [scenes](../../../docs/features/scenes/formats.md#scenes-contentscenesidjson), [operations](../../../docs/features/scene-editor/formats.md#operations-and-the-journal-srcstudio).
 
 ## The rule of the hand
 

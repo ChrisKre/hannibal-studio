@@ -4,7 +4,7 @@
  * the take he likes or the scene as it was. The same per-object view shows what the agent changed in a studio session
  * since it began (the last kept version), with reject per object.
  *
- * A take is `content/takes/ID.json` (docs/content.md#takes-contenttakesidjson). It never changes a scene by itself:
+ * A take is `content/takes/ID.json` (docs/features/scene-editor/formats.md#takes-contenttakesidjson). It never changes a scene by itself:
  * the scene changes only when the owner's picks are applied, as one batch in the journal (journal.ts).
  */
 

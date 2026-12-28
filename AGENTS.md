@@ -71,6 +71,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [scenes](docs/features/scenes/README.md); [routes](docs/routes.md) (old build, strong starting point) |
 | Building a scene | The `scene-build` skill |
+| The scene editor, operations, takes, corrections | [scene editor](docs/features/scene-editor/README.md), exactly in its [formats](docs/features/scene-editor/formats.md) |
 | Voice, sound, music, the mix | [voice and sound](docs/features/voice-and-sound/README.md) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [the old plan](docs/history/plan.md) |

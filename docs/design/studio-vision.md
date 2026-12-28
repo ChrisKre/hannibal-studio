@@ -1,6 +1,6 @@
 # Design topic: the studio, thought big
 
-**Status: open.** Nothing here is decided. This is the Studio app lane's answer to the owner's question of 15 December 2026: "It should be like After Effects and GeoLayers 3. It should let an agent create amazing battle-map videos easily and let a human and an agent work together. What would you do? Think big, assume implementation is 10x cheaper." It widens [scene-editor](scene-editor.md) (stories #247-#263) and does not replace it. Each part becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
+**Status: open.** Nothing here is decided. This is the Studio app lane's answer to the owner's question of 15 December 2026: "It should be like After Effects and GeoLayers 3. It should let an agent create amazing battle-map videos easily and let a human and an agent work together. What would you do? Think big, assume implementation is 10x cheaper." It widens the [scene editor](../features/scene-editor/README.md) (stories #247-#263) and does not replace it. Each part becomes a decision in [decisions.md](../decisions.md) only when the owner says so.
 
 ## The idea in one sentence
 

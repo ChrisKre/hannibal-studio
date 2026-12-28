@@ -25,7 +25,7 @@ A script that plays on two maps has a scene for each, and the film cuts between 
 
 | When | You | Where |
 |---|---|---|
-| When a scene is ready | Watch it, correct it, add single things. What you change is locked for the agent | The [editor](../../design/scene-editor.md) |
+| When a scene is ready | Watch it, correct it, add single things. What you change is locked for the agent | The [editor](../scene-editor/README.md) |
 | Per film | Say yes to the film | [Workflow](../../workflow.md#the-owners-four-yeses-per-episode) |
 
 ## Rules
@@ -42,7 +42,7 @@ A script that plays on two maps has a scene for each, and the film cuts between 
 
 | Step | Command | Code | Format |
 |---|---|---|---|
-| Build a scene from its storyboard | the `scene-build` skill | `src/studio/` | [Operations](../../content.md#operations-and-the-journal-srcstudio) |
+| Build a scene from its storyboard | the `scene-build` skill | `src/studio/` | [Operations](../scene-editor/formats.md#operations-and-the-journal-srcstudio) |
 | Read the scene at a second | `npm run scene -- times SCENE` | `src/scene/model.ts`, `intents.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
 | Work out a battle | by itself, when the scene loads | `src/scene/battle.ts`, `data/battle-tempo.json` | [Battles](formats.md#battles-block-by-block) |
 | Check ground and pace | `npm run scene -- ground SCENE`, `pace SCENE` | `src/scene/ground-check.ts`, `pace-check.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
@@ -53,4 +53,4 @@ How units meet, look and count: [encounters](../encounters/README.md).
 ## Other features
 
 - **Needs:** the approved [storyboard](../storyboard-and-elements/README.md), the [script](../series-story/README.md), the [map's stages](../map-and-terrain/README.md), the [renderer](../renderer/README.md), [voice and sound](../voice-and-sound/README.md).
-- **Used by:** the [film](../film-and-packaging/README.md), the editor.
+- **Used by:** the [film](../film-and-packaging/README.md), the [editor](../scene-editor/README.md).

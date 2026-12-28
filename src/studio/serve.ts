@@ -3,7 +3,7 @@
  *                       the editor on a free port: the scenes in content/scenes/, and each one with play, a time slider,
  *                       its beats, pan and zoom, and stills drawn by headless Chrome exactly as `npm run scene -- stills`
  *
- * Slice 1 of the scene editor (docs/design/scene-editor.md, stories E1 and E2, #247 and #248). Every change is an
+ * Slice 1 of the scene editor (docs/features/scene-editor/README.md, stories E1 and E2, #247 and #248). Every change is an
  * operation (src/studio/ops.ts) applied by the owner through the session journal (src/studio/journal.ts): undo and
  * redo, discard back to how the files began, keep as a branch and a pull request (src/studio/keep.ts). A session left
  * open by a crash is still on disk; the page offers to resume or discard it.

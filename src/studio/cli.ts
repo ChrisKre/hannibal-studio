@@ -25,7 +25,7 @@
  *                                                  content/corrections/BRIEF.json (on keep, #260)
  *
  * A batch is `{ "note": "…", "ops": [ { "scene": "…", "op": "move", … }, … ] }` or a list of operations
- * (docs/content.md#operations-and-the-journal-srcstudio). From here the operations are the agent's; `--who owner`
+ * (docs/features/scene-editor/formats.md#operations-and-the-journal-srcstudio). From here the operations are the agent's; `--who owner`
  * needs the owner's own terminal, as `sign` does. The editor applies the owner's.
  */
 

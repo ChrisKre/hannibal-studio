@@ -98,6 +98,14 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
 
+## The scene editor
+
+- The settings of the selected thing are always at the right. [28 Dec][28e]
+- It is built in this order: finding things and notes to the agent, moving units and drawing their paths, encounters. [28 Dec][28e]
+- The owner may draw the path of a unit. How the troops take a curve is chosen from a menu, for the whole path or for each section. [28 Dec][28e]
+- Things that meet become an encounter that makes its own movement, somewhat different each time; the owner and the agent can both order it. How it works is open. [28 Dec][28e]
+- Whole scenes are not built by hand. [25 Dec][25a]
+
 ## The studio's code
 
 - One language: TypeScript on Node. Rust or another language only after a measurement. [5 Dec][5c] [26 Dec][26g]
@@ -124,6 +132,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28e]: decisions/2026-12.md#28-december-2026-how-the-editor-is-arranged-and-what-is-built-first
 [28d]: decisions/2026-12.md#28-december-2026-no-shields-overhead-at-new-carthage
 [28c]: decisions/2026-12.md#28-december-2026-the-graphics-card-may-draw-films
 [28b]: decisions/2026-12.md#28-december-2026-fights-from-further-away-and-the-alps
