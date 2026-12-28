@@ -33,8 +33,12 @@ Without a place in the order: change words, delete, unlock ([#392](https://githu
 - **A click anywhere on it selects the whole unit.** Single blocks cannot be moved.
 - **One handle turns it, two at its ends make the front wider.** The blocks rearrange while you pull.
 - **What it does is a row of bars** on the timeline. A bar is moved, stretched, replaced or deleted.
+- **Its kind of troops can be changed:** shape, spacing and way of moving change with it.
+- **For a fight you set who gives way and when.** That names a fact or a reason; the blocks do the rest.
+- **A commander is moved by his portrait square.**
 - **The ground is checked under the whole unit:** water, steep rock, another unit.
 - **A hidden unit has a dashed outline,** only in the editor.
+- **What a unit is, and how its blocks are counted:** [encounters](../encounters/formats.md#what-a-unit-is).
 - **A number of blocks is not a number of men,** and the panel says so.
 
 ## Paths

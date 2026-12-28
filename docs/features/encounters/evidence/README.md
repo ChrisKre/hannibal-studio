@@ -1,5 +1,73 @@
 # Encounters: evidence
 
+Two kinds of proof: what the studio does today, and the trial of the workshop on one order for an encounter.
+
+## What the studio does today
+
+Tests run on 28 December 2026 with commit `4c455d4`, in the cloud container.
+
+| What must hold | Shown by | Result |
+|---|---|---|
+| A second gives the same blocks whatever was asked before | `tests/battle.test.ts` | ✔ |
+| The lines meet, the front falls and lies there, the file behind steps up, the rest runs | The same tests | ✔ |
+| Nobody stands inside another, and no block is faster than the tempo allows | The same tests | ✔ |
+| Horse rides faster, in open order, and more of the losers fall | The same tests | ✔ |
+| A column goes the way its front went and is struck on its flank | The same tests | ✔ |
+| A fight seen from nearer than 4 km is named | `tests/pace.test.ts` | ✔ |
+| One block is 1,000 men on the campaign map; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
+| Rows stay straight on uneven ground | `tests/rows.test.ts` | ✔ |
+| Troops stand on ramparts and walls | Pictures from a throw-away copy only | ✘ not built |
+| The ratio of a battle fits the facts | No check | ✘ not built |
+
+![Before and after, on a hill and in a narrow way](rows.jpg)
+
+**Distance.** The same fight at 1.8 to 5.5 km; the owner chose at least 4 km:
+
+![The same fight from four distances](distance.jpg)
+
+### Heights that look high
+
+In the first test a hill hardly looked high from the high camera. Tried on the real Alps ground ([#525](https://github.com/ChrisKre/hannibal-studio/issues/525)):
+
+| Tried | Result |
+|---|---|
+| **Low sun** (`golden`) | Works best. The valley lies in shadow, the heights stand in the sun, and the edge of the shadow shows how deep it is |
+| **Raising the mountains less** (1.6 times instead of 3) | Needed. Raised three times, the near side of a valley hides its floor |
+| **A lower camera** (47 instead of 60 degrees) | Dropped. The near slope covers the troops, and nothing is gained |
+| **Lighter shadows, green meadows, grey rock** | Needed, or the troops are lost in the dark and the Alps look like a desert |
+
+### Tried in a prototype, 27 December
+
+Code: [`scratch/drills/`](../../../../scratch/drills/README.md) and [`scratch/tempo/`](../../../../scratch/tempo/README.md).
+
+![A fallen block lies, sinks after five seconds, breaks into pieces, or fades](dying.jpg)
+
+![The front line goes back through the gaps, the second takes its place](relief.jpg)
+
+![Eight shapes of one and the same unit](shapes.jpg)
+
+- **Dying:** lying there was chosen. Breaking into pieces draws the eye away from the lines and costs six blocks for one; fading is over before it is noticed.
+- **Lines changing places:** the gaps are backed by Polybius 15.9; the exchange itself needs a passage before a film shows it.
+- **Changing shape** takes four to six seconds and looks untidy in between. The sign must be given by place, not by block, or it stays scrambled.
+- **Cost:** 75 to 200 blocks took 1.0 to 1.25 seconds a picture at 1280 × 720 without a graphics card. The ground costs most.
+
+**Not tried or not known**
+
+- About 600 fallen blocks on the ground, as at Cannae, and fights of more than eight units at once.
+- A ladder, an engine or a wall that falls, and a unit that bends round a corner.
+- Lengths and paces are judged by eye on short clips; the owner has judged the tempo clip, the clip in the Alps and the distances. Heights of rampart and wall are judged by eye too.
+- Every test picture stands on the Rhône's ground, also Cannae's; none shows a historical fight there.
+
+**To make it again:**
+
+```
+node --test tests/battle.test.ts tests/pace.test.ts tests/counts.test.ts tests/rows.test.ts
+```
+
+Make it again when `src/scene/battle.ts`, `counts.ts`, `block-rows.ts` or `data/battle-tempo.json` changes.
+
+## The trial: one order for an encounter
+
 **A trial of 28 December 2026 in a throw-away copy, on top of pull request 538.** Real renderer, real ground at the Rhône, invented troops: nothing in the clip is a claim about history. Nothing of it is in the studio.
 
 | What must hold | Shown by | Result |

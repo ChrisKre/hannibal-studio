@@ -48,7 +48,7 @@ A script that plays on two maps has a scene for each, and the film cuts between 
 | Check ground and pace | `npm run scene -- ground SCENE`, `pace SCENE` | `src/scene/ground-check.ts`, `pace-check.ts` | [Scenes](formats.md#scenes-contentscenesidjson) |
 | Draw single pictures | `npm run scene -- stills SCENE 12 40` | `src/web/` | |
 
-How units meet, look and count: [battle and units](../../design/battle-and-units.md).
+How units meet, look and count: [encounters](../encounters/README.md).
 
 ## Other features
 

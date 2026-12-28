@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **State** | The look is decided with Saguntum as the example. **Not built in the studio, and no fact backs its walls, towers or engines yet** |
-| **Still open** | Walled towns as a stage ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)); how a position on a wall works in a fight ([troops in terrain](../../design/troops-in-terrain.md), waits for the owner); the colours of Syracuse and Massalia, once they matter |
+| **Still open** | Walled towns as a stage ([#144](https://github.com/ChrisKre/hannibal-studio/issues/144)); ramparts and walls that troops can stand on: decided, not built ([encounters](../encounters/README.md#decided-not-built-yet)); the colours of Syracuse and Massalia, once they matter |
 | **Decided in** | [decisions](../../decisions.md#battles) |
 
 ## What the viewer sees
@@ -44,5 +44,5 @@ The kit in `scratch/blocks/saguntum/` draws it. The wall and the six pieces stan
 
 ## Other features
 
-- **Needs:** facts for walls and engines ([facts and library](../facts-and-library/README.md)), [battles and units](../../design/battle-and-units.md), the [style guide](../../style.md).
+- **Needs:** facts for walls and engines ([facts and library](../facts-and-library/README.md)), [encounters](../encounters/README.md), the [style guide](../../style.md).
 - **Used by:** the Saguntum episode, first of all.

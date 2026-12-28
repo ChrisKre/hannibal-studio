@@ -17,7 +17,7 @@ Each row says where it stands:
 | Campaign map | From the whole western Mediterranean to one coast, about 300 km | `scratch/blocks/campaign/`; rules in [campaign map](features/campaign-map/README.md) |
 | Close ground | A river crossing, a march, a battle, on measured heights | `scratch/block-trial/` for the Rhône; [the renderer's trial](features/renderer/evidence/README.md) |
 | Siege | A walled city on its real hill | `scratch/blocks/saguntum/`; [sieges](features/sieges/README.md) |
-| Set of troops and people | The pieces below | `scratch/blocks/troops.js`; rules in [square-formations](design/square-formations.md) |
+| Set of troops and people | The pieces below | `scratch/blocks/troops.js`; rules in [encounters](features/encounters/formats.md#what-a-unit-is) |
 
 ![The campaign map: realms, cities and the army at the decided sizes](style/map-wide.jpg)
 ![The same map closer: roads, villages, ships, the army on the road](style/map-near.jpg)

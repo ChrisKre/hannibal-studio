@@ -66,7 +66,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Episodes, statuses, the visual brief | [workflow](docs/workflow.md); [content formats](docs/features/series-story/formats.md#episodes-contentepisodesidjson); storyboards: [storyboard and elements](docs/features/storyboard-and-elements/README.md) |
 | Any picture, map, troops, mock-up | [style guide](docs/style.md): one look, the block style. Draw it with the kit in [scratch/blocks](scratch/blocks/README.md) and the numbers in `data/block-style.json`; never start your own |
 | How the code draws blocks, and what it cannot yet | [renderer](docs/features/renderer/README.md), [effects](docs/features/effects/README.md) |
-| Fights, how units move and look in battle | [battle-and-units](docs/design/battle-and-units.md) (says what is decided and what is open) |
+| Fights, how units move, meet, look in battle and stand on walls | [encounters](docs/features/encounters/README.md), exactly in its [formats](docs/features/encounters/formats.md) |
 | The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
 | Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [scenes](docs/features/scenes/README.md); [routes](docs/routes.md) (old build, strong starting point) |
