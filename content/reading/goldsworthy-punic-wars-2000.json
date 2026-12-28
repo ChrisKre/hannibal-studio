@@ -1368,6 +1368,96 @@
       ],
       "covered": [],
       "note": "Read (#552)."
+    },
+    "p286": {
+      "date": "2026-12-28",
+      "hash": "21e14438c7c14a2d8928564d6befc0bdd9602310ee75dcad3a4af6581a86ed44",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p287": {
+      "date": "2026-12-28",
+      "hash": "3a3b58305d9600c5dd6a30aa15a5a19d80a62924496ecb7b05fee59e2db8f787",
+      "facts": [
+        "goldsworthy-scipios-army-estimated"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p288": {
+      "date": "2026-12-28",
+      "hash": "b69d20f61ca253e96ac2216da5bac0fe424cba6b03e9d70b1b17d5c1094414cd",
+      "facts": [
+        "goldsworthy-a-year-to-get-ready",
+        "goldsworthy-scipios-army-estimated"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p289": {
+      "date": "2026-12-28",
+      "hash": "b6e7a36c78020f7eef7285af5d4519dc132ad81687557327ba3d7afd968a9faa",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p290": {
+      "date": "2026-12-28",
+      "hash": "f4c7d7d5febc4461ece545224855cea6a352d202ce2e2748db38e44640607c22",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p291": {
+      "date": "2026-12-28",
+      "hash": "a525042c8a966ed2077c028a62db515c25e0681b60b40819f225eb59af95c559",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p292": {
+      "date": "2026-12-28",
+      "hash": "0e666bf3e8273d5e568e12c3c33fe16d5c908ce4e38783f4822d447fc67b2076",
+      "facts": [
+        "goldsworthy-camp-numbers-unlikely"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p293": {
+      "date": "2026-12-28",
+      "hash": "77a3d63fabcf7cdafd91ef2b65b4c961f7df94bfe958e808069bb38184d770bc",
+      "facts": [
+        "goldsworthy-camp-numbers-unlikely"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p294": {
+      "date": "2026-12-28",
+      "hash": "c940d4a585869454dbe2776c6c866f46cd3cd201f5b74e058fd720ba9f1c4adc",
+      "facts": [
+        "goldsworthy-deception-legally-doubtful"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p295": {
+      "date": "2026-12-28",
+      "hash": "ffd953b79039b5b3d0166012551351b590f12cceff952564f1f89c4e3a183e84",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p296": {
+      "date": "2026-12-28",
+      "hash": "3bd73ef9476146b035bb253cf1b9c7693ce11bcc7a37267e9852675db8cda741",
+      "facts": [
+        "goldsworthy-lines-wheel-out-at-the-great-plains"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

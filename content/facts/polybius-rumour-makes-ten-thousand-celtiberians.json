@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that in Carthage the four thousand Celtiberians were reported to be ten thousand men whom nobody could resist, and that this rumour strengthened the will to fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-7",
+      "words": "for instead of four thousand, it was reported at Carthage that they were ten thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-14-7",
+      "words": "made them irresistible in the field"
+    }
+  ],
+  "hook": "Four thousand men become ten thousand on the way",
+  "status": "compared",
+  "compared": {
+    "hash": "927f42dd56135f2bcfa609b3db93753744a232da25985055baa49fa57051bcc0"
+  }
+}

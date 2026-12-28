@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos asks why Scipio broke off the talks, since Syphax's terms came close to those he offered later; Hoyos thinks Scipio may have taken the risk for lasting fame",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.4"
+    }
+  ],
+  "hook": "Why did Scipio not take the peace?",
+  "status": "compared",
+  "compared": {
+    "hash": "ecbf1bcc2028ae0624570ab41238e1afffb571bc50de05c29fab8a4483757141"
+  }
+}

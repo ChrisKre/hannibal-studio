@@ -119,6 +119,27 @@
       "facts": [],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "c13.2": {
+      "date": "2026-12-28",
+      "hash": "41fc518583dbcbe061f9b43d20e8cfcd6c32cf4f454cc3da89f28d1df1109809",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c13.3": {
+      "date": "2026-12-28",
+      "hash": "61688e80d42a869d08ce3fbe205d1fa3f90eca71320e62ae5d374f147dc36eea",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c13.4": {
+      "date": "2026-12-28",
+      "hash": "ad07a7eb9d990007d47733b74ff65fc65346d1be5cfad9e68fe56f4ec003443c",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

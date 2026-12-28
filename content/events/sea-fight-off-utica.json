@@ -1,0 +1,30 @@
+{
+  "title": "Carthage's fleet attacks Scipio's ships at Utica",
+  "facts": [
+    "scipio-chains-his-ships-together",
+    "livy-sixty-transports-towed-to-carthage"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "utica",
+    "sure": "stated",
+    "from": [
+      "scipio-chains-his-ships-together"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-takes-tunis"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

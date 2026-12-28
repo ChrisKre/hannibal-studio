@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that after the battle some towns gave themselves up to Scipio out of fear and others he took by storm; the whole country was ready for a change, worn out by the burdens and payments of the long war in Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-9",
+      "words": "terrified into a voluntary submission to the Romans"
+    },
+    {
+      "source": "polybius-shuckburgh-14-9",
+      "words": "The whole country was ripe for a change, owing to the constant series of miseries and contributions"
+    }
+  ],
+  "hook": "Carthage's own country is tired of paying",
+  "status": "compared",
+  "compared": {
+    "hash": "fda5b9897956cd47fab1f87f14f2d06a8cd8cfeceed26f79b480f6d436d0a492"
+  }
+}

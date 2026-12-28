@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that when Syphax sent word that Carthage agreed, Scipio had him told that he himself wanted the peace but his council was against it; he did this so that he would not seem to break a truce when he attacked",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-2",
+      "words": "that Scipio was quite satisfied and was anxious for the peace; but that the members of his council differed from him"
+    },
+    {
+      "source": "polybius-shuckburgh-14-2",
+      "words": "to avoid the appearance of a breach of truce"
+    }
+  ],
+  "hook": "It is not me, says Scipio, it is my council",
+  "status": "compared",
+  "compared": {
+    "hash": "f63b925f55b8ef88c201168103ac0568b376cc73d2b5c712d32086dbdf046170"
+  }
+}

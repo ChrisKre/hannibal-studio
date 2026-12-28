@@ -1,8 +1,8 @@
 {
   "event": "scipio-retakes-locri",
-  "hash": "b6280f4dbbbfd09b39a74156b355407650d0f3b8450574e21faf2cf878213db7",
+  "hash": "82750e3588f6089d461991f4fe4859ddf46d62ee73aab76ad4fcdd543303dc5d",
   "verdict": "supported",
-  "reason": "29.6.9-14 and 29.7.7-10 give the capture at Locri and Hannibal's withdrawal; nothing in the passages contradicts the guessed 205.",
+  "reason": "Livy 29.6-7 states the recovery of Locri, with Scipio's sortie and Hannibal's departure; the guessed 205 fits Hoyos ch. 13.3.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

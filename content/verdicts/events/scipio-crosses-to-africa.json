@@ -1,8 +1,8 @@
 {
   "event": "scipio-crosses-to-africa",
-  "hash": "1e9704a693bbe69515ce075778a51900a3332aaf3689fed6394caddbdeeb0719",
+  "hash": "e06171f6e72e663110f0b2692cf9ef5772402597cb2f466983b9eed051ef4570",
   "verdict": "supported",
-  "reason": "29.27.5-13, in both the Latin and the English, has the crossing and the landing in Africa; the year 204 is marked guessed and nothing contradicts it.",
+  "reason": "Livy 29.27 (Latin and Spillan) states the voyage and the landing in Africa; the guessed 204 matches Hoyos ch. 13.3.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

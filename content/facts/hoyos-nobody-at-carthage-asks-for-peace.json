@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos notes that after the Metaurus and Ilipa nobody at Carthage seems to have proposed asking for peace, although a compromise might have been in its interest; he argues that Roman writers would not have left out such a sign of weakness",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.2"
+    }
+  ],
+  "hook": "Spain is lost, and Carthage does not ask for peace",
+  "status": "compared",
+  "compared": {
+    "hash": "d4b10c42a53e27c722382d1326849f30457d9492b23578c8c74ae43edf38880b"
+  }
+}

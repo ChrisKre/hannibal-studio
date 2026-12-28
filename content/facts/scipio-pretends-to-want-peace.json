@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Syphax kept proposing that the Carthaginians leave Italy and the Romans leave Africa; Scipio had refused, but once he planned to burn the camps he let the king believe the terms were possible, and the envoys came and went more often",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "the Carthaginians should evacuate Italy and the Romans Libya"
+    },
+    {
+      "source": "polybius-shuckburgh-14-1",
+      "words": "he now gave Syphax a hint by the mouth of his messengers that the course he wished to see followed was not impossible"
+    }
+  ],
+  "hook": "Scipio talks peace and plans a fire",
+  "status": "compared",
+  "compared": {
+    "hash": "213fa3cd8cd546a7b088ca04a8d1df748101bb1770a89ec5d952a1afd6d9fa5b"
+  }
+}

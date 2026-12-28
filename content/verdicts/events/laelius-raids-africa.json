@@ -1,8 +1,8 @@
 {
   "event": "laelius-raids-africa",
-  "hash": "9d957a364028f4de7a8dfc1a7235e7e81ff8bf8900de690c95d5b44dfd2c4102",
+  "hash": "094624f690f1aa2f777f9004148183750df1db6634f30d804c353ea54ef5f526",
   "verdict": "supported",
-  "reason": "29.3.7 gives the raid at Hippo Regius and 29.4.7-9 Masinissa's visit to Laelius in Africa; the guessed 205 is not contradicted.",
+  "reason": "Livy 29.3.7-8 states the raid near Hippo Regius and 29.4.7 Masinissa's coming to Laelius; the guessed 205 matches Hoyos ch. 13.2.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

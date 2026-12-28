@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says the two armies met on the Great Plains with no fewer than thirty thousand men on the Carthaginian side; at the first charge both of its wings gave way, the Numidians to the Italian horse and the Carthaginians to Masinissa, because their many defeats had broken their spirit",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-7",
+      "words": "what are called the Great Plains, with an army amounting to no less than thirty thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-14-8",
+      "words": "At the very first charge the Numidians reeled before the Italian cavalry, and the Carthaginians before those under Massanissa"
+    }
+  ],
+  "hook": "Both wings give way at the first charge",
+  "status": "compared",
+  "compared": {
+    "hash": "a6a96c3d82dc975521c6426f139f21e1888a5daf12df0e8ecb84b40f05468134"
+  }
+}

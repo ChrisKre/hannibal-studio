@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks it unlikely that Hasdrubal had 33,000 and Syphax 60,000 men near Utica, as Polybius and Livy say, because so many could hardly have been fed through the winter; but he thinks the Romans were probably clearly outnumbered",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p292"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p293"
+    }
+  ],
+  "hook": "How do you feed ninety thousand men in winter?",
+  "status": "compared",
+  "compared": {
+    "hash": "9cfc4b247af4b8be0659c86411843823f0bc2cea756e8d53307d650ab4ef3464"
+  }
+}

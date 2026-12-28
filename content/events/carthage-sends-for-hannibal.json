@@ -1,0 +1,22 @@
+{
+  "title": "Carthage sends for Hannibal",
+  "facts": [
+    "carthage-recalls-hannibal-after-the-great-plains"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "battle-of-the-great-plains"
+  ],
+  "before": [
+    "scipio-takes-tunis"
+  ]
+}

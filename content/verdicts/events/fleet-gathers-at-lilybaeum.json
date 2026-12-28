@@ -1,8 +1,8 @@
 {
   "event": "fleet-gathers-at-lilybaeum",
-  "hash": "fdaea3ad139e7cd216508cea1b3b947f7c9480404e8f43421c4c8a1825b6f2a8",
+  "hash": "db03b5462b8bc6badac2998a238d696177c548aaa62d812b182c46fafafa9794",
   "verdict": "supported",
-  "reason": "29.24.7-10 states that soldiers and ships gathered at Lilybaeum on Scipio's plan; 204 BC is marked guessed and nothing contradicts it.",
+  "reason": "Livy 29.24.7-10 states that the soldiers and ships gathered at Lilybaeum; the guessed 204 fits Goldsworthy p. 288, which puts the invasion in the year after 205.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
