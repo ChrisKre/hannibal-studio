@@ -1,0 +1,23 @@
+{
+  "title": "A plague strikes both armies in Bruttium",
+  "facts": [
+    "livy-plague-and-hunger-in-bruttium"
+  ],
+  "who": [
+    "romans",
+    "carthaginian-army"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-and-scipio-argue-over-africa"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ]
+}

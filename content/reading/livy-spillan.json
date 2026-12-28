@@ -3019,6 +3019,247 @@
         "livy-carthage-driven-from-spain"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.38": {
+      "date": "2026-12-28",
+      "hash": "dafa0e2821713b4baaac28d24ed9854abc49affe4fff3951f3ea525e11a478bc",
+      "facts": [
+        "livy-crowds-come-to-see-scipio"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.39": {
+      "date": "2026-12-28",
+      "hash": "a589a4329c1070ed1aa533c7b3e7add2e51f26641c58a66409b28be49c550063",
+      "facts": [
+        "livy-saguntum-thanks-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.40": {
+      "date": "2026-12-28",
+      "hash": "a5cb6a860b462d3dcc2ce96faa9bdfceb347ee155f3623ded66f634188b72a0d",
+      "facts": [
+        "livy-fabius-kept-hannibal-from-winning"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.41": {
+      "date": "2026-12-28",
+      "hash": "771ad59909c83c19dc1d960cd7806d666c9f7337b761a0248ef167c4e8fcbebc",
+      "facts": [
+        "livy-fabius-against-the-africa-plan"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.42": {
+      "date": "2026-12-28",
+      "hash": "fc72fcd72be852e9c37ba6a11e1c0f30db4532d311781392e8fcd655336ae64e",
+      "facts": [
+        "livy-fabius-warns-of-the-numidian-kings"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.43": {
+      "date": "2026-12-28",
+      "hash": "d5207121131dfd00ae17feb7ba24c6f4be710a7d33962ff72ce755d08b9c12a7",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.44": {
+      "date": "2026-12-28",
+      "hash": "9b1aea2ea7ccc540352b2f83d0f2933fd256a593d9eb9db3768c24341602c126",
+      "facts": [
+        "livy-let-africa-burn-in-turn",
+        "livy-scipio-will-drag-hannibal-to-africa"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.45": {
+      "date": "2026-12-28",
+      "hash": "235e36e943733be82f633c6c40db5aa12128395d89c927a2393aa1525031d033",
+      "facts": [
+        "livy-etruscan-towns-equip-the-fleet",
+        "livy-fleet-built-in-forty-five-days",
+        "livy-scipio-gets-sicily-with-leave-to-cross"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.46": {
+      "date": "2026-12-28",
+      "hash": "5974d456e4deb1f30b96703a245dc99f3892c719cad16aa3f81ac12c61dc17bf",
+      "facts": [
+        "livy-eighty-ships-taken-off-sardinia",
+        "livy-mago-takes-genoa",
+        "livy-plague-and-hunger-in-bruttium",
+        "livy-rome-sells-campanian-land",
+        "livy-seven-thousand-volunteers"
+      ],
+      "covered": [
+        "lacinium-altar-livy",
+        "mago-lands-in-italy"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.1": {
+      "date": "2026-12-28",
+      "hash": "aef67bc755d8fe277fe734178898b220fda2f320b4251fde10d6e64e769c4067",
+      "facts": [
+        "livy-scipio-picks-the-men-of-syracuse",
+        "livy-sicilians-hand-over-their-horses"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.4": {
+      "date": "2026-12-28",
+      "hash": "965e3153257a0075869e5374c8fbdefc26e6fd20dc626c2ec8fd53f927f1c614",
+      "facts": [
+        "livy-carthage-reinforces-mago",
+        "livy-laelius-raid-panics-carthage",
+        "livy-masinissa-urges-haste"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.5": {
+      "date": "2026-12-28",
+      "hash": "d596fe947ad6ac09ebe4829b101d45e2ffdc1790d6f092029a99084646c44522",
+      "facts": [
+        "livy-gauls-help-mago-in-secret"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.6": {
+      "date": "2026-12-28",
+      "hash": "64bac2ef93438e87acfd3e94551011c6d36d06b9835dc78d94a3d91dafcf489f",
+      "facts": [
+        "livy-craftsmen-open-the-citadel-of-locri"
+      ],
+      "covered": [
+        "livy-locri-retaken"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.7": {
+      "date": "2026-12-28",
+      "hash": "da9b1b968a573d83feba3a3d5609fbe328b70b207a923f188f2f62d37d25ed1a",
+      "facts": [
+        "livy-a-bolt-beside-hannibal"
+      ],
+      "covered": [
+        "livy-locri-retaken"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.8": {
+      "date": "2026-12-28",
+      "hash": "ced8bb6bcf566f5de3f512aeba13da617b105b440e50ccd64d27d924e84afab6",
+      "facts": [
+        "livy-pleminius-worse-than-the-enemy"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.9": {
+      "date": "2026-12-28",
+      "hash": "f5aaf1265a56806f856d24285a1b55ae41b915f94376b653284dbc88da7d8265",
+      "facts": [
+        "livy-pleminius-and-the-silver-cup"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.10": {
+      "date": "2026-12-28",
+      "hash": "731165fafdefb9f906fac06bd05e4ad2b28bdcaa94a7dd14997c3cd57e353721",
+      "facts": [
+        "livy-stone-that-will-drive-out-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.11": {
+      "date": "2026-12-28",
+      "hash": "4951eed106cefa0172a2245d67b09aaa4a16139556e2757b823212ce19296d8a",
+      "facts": [
+        "livy-stone-that-will-drive-out-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.14": {
+      "date": "2026-12-28",
+      "hash": "8abf05aea9228d5f75f116650edc3d5c7739da6abca69dd55f1d0fd4c42a43a2",
+      "facts": [
+        "livy-goddess-carried-through-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.16": {
+      "date": "2026-12-28",
+      "hash": "949adffb1166549be87cc33c83c3ca892f8306266b3251757906b7249aec321e",
+      "facts": [
+        "livy-fabius-wants-scipio-recalled"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.17": {
+      "date": "2026-12-28",
+      "hash": "850d633e2ea8b5601e6087372fa3db5069dd45a55a30412d038c53f07b129183",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.18": {
+      "date": "2026-12-28",
+      "hash": "ef063d9eafbd7954561387c120a75178a235ffab6c0a749570cedf22947434e8",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.19": {
+      "date": "2026-12-28",
+      "hash": "7708061b920c4ac1ced45a5947d1e8ec9e9a76389313011f93e749a37626196c",
+      "facts": [
+        "livy-fabius-wants-scipio-recalled"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.20": {
+      "date": "2026-12-28",
+      "hash": "f3f55d6cb816312f9bb2bdf509b5e6a2e68bd87ec8285566dd900fc912313e12",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.21": {
+      "date": "2026-12-28",
+      "hash": "3c9e6604c2f9eacc9515eddcab0e9c905ad6b882fb18622cb24f6a5d3f858c57",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.22": {
+      "date": "2026-12-28",
+      "hash": "3632313712445e4e2f95569c742752069e6800ded9080a67567c29ca5c0ca8c3",
+      "facts": [
+        "livy-scipio-answers-with-a-parade"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

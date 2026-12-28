@@ -100,6 +100,8 @@ test("Studio: in Chrome the list shows the scenes; a scene shows its beats, slid
     const p = await drive(`${url}?scene=s`, after);
     try {
       await p.until("the session", () => p.value<boolean>("!!document.querySelector('#session')?.innerText"));
+      // The sound bar asks the server for its plan on its own, so it can fill in after the session does.
+      await p.until("the sound plan", () => p.value<boolean>("/Platzhalter|nicht verfügbar/.test(document.querySelector('#soundbar')?.textContent ?? '')"));
       return await p.value<string>("document.documentElement.outerHTML");
     } finally {
       p.close();

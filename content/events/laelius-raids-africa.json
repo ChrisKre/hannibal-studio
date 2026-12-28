@@ -1,0 +1,34 @@
+{
+  "title": "Laelius raids Africa and meets Masinissa",
+  "facts": [
+    "livy-laelius-raid-panics-carthage",
+    "livy-masinissa-urges-haste"
+  ],
+  "who": [
+    "laelius",
+    "masinissa"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "livy-laelius-raid-panics-carthage"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-prepares-in-sicily"
+  ],
+  "before": [
+    "scipio-retakes-locri"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

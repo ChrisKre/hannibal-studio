@@ -73,6 +73,11 @@ export interface Act {
   war: number;
   flee: number;
   lunge: number;
+  /** For single men (men.ts): how fast it goes in block lengths a second, seconds since it fell and since it ran (below 0 before), and where it was a moment ago. */
+  pace?: number;
+  dead?: number;
+  fled?: number;
+  then?: (ago: number) => { x: number; y: number; h: number };
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
 export interface Portrait {

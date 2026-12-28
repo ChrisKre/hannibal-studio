@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Senate chose the young Publius Scipio, son of the Gnaeus who had fallen in Spain, as the best man in the state to receive the goddess; he took her from the ship, and the leading women of Rome, Claudia Quinta among them, passed her from hand to hand to the Palatine, past burning incense at the doors",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-14",
+      "words": "P. Scipionem Cn. filium eius qui in Hispania ceciderat, adulescentem nondum quaestorium, iudicaverunt in tota civitate virum bonorum optimum esse"
+    },
+    {
+      "source": "livy-latin-29-14",
+      "words": "inter quas unius Claudiae Quintae insigne est nomen"
+    },
+    {
+      "source": "livy-latin-29-14",
+      "words": "turibulis ante ianuas positis"
+    },
+    {
+      "source": "livy-latin-29-14",
+      "words": "in aedem Victoriae quae est in Palatio, pertulere deam"
+    }
+  ],
+  "hook": "A goddess passes from hand to hand through Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "f1b0131b941314da4ebadb1545ebb5db937dfdfdaadbc516d6a956366487dfce"
+  }
+}

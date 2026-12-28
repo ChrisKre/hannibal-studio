@@ -65,14 +65,20 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
   return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group));
 }
 
-/** Battles seen from nearer than allowed (`nearest_km` in data/battle-tempo.json), as sentences: from how near, and when. */
+/**
+ * Battles seen from nearer than allowed (`nearest_km` in data/battle-tempo.json), as sentences: from how near, and when.
+ * A shot in real men may be nearer if its camera key says who allowed it (`nearer`).
+ */
 export function nearFights(s: Scene, step = 0.5): string[] {
+  const keys = s.file.camera.map((k) => ({ from: timeOf(k.at, s.beats), allowed: Boolean(k.nearer) }));
   return s.file.battles.flatMap((b) => {
     const [from, until] = [timeOf(b.from, s.beats), b.until === undefined ? s.seconds : timeOf(b.until, s.beats)];
     let near = { km: Infinity, t: from };
     for (const [a, e] of shownSpans(s))
       for (let t = Math.max(a, from); t < Math.min(e, until); t += step) {
-        const km = (momentOf(s, t).view.mpu * UW) / 1000;
+        const m = momentOf(s, t);
+        if (m.troops === "men" && keys.filter((k) => k.from <= t).at(-1)?.allowed) continue;
+        const km = (m.view.mpu * UW) / 1000;
         if (km < near.km - 1e-6) near = { km, t };
       }
     return near.km < tempo.nearest_km - 0.01 ? [`battle ${b.id} is seen from too near: the picture is ${near.km.toFixed(1)} km wide at ${near.t.toFixed(1)} s, at least ${tempo.nearest_km} km (docs/style.md)`] : [];

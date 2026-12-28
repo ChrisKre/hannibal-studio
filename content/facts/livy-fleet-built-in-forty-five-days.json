@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Scipio pushed the work so hard that thirty new warships, twenty quinqueremes and ten quadriremes, were launched, equipped and armed, on the forty-fifth day after the timber had been taken from the forests",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-45",
+      "words": "viginti quinqueremes, decem quadriremes"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "ut die quadragesimo quinto quam ex silvis detracta materia erat naves instructae armataeque in aquam deductae sint"
+    }
+  ],
+  "hook": "From forest to fleet in forty-five days",
+  "status": "compared",
+  "compared": {
+    "hash": "787a589d3d8b6fc76e8e7439324ca0ce735bf253564ee2235ee87e3efe608e59"
+  }
+}

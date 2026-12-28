@@ -1,8 +1,8 @@
 {
   "event": "scipio-elected-consul-for-205",
-  "hash": "239072531f97f7122e52d3b85059f0b64e7f4704abde03fb9f78e4604ec45ba6",
+  "hash": "dd9b7a176e2f5e318268855e77af984393041aeb034c2c63e98e07c8c9f357fa",
   "verdict": "supported",
-  "reason": "Goldsworthy p285 has the return, the denied triumph and the election for 205; a vote in 206 is marked guessed and fits.",
+  "reason": "28.38.1-6 gives the return, no triumph and the election; Goldsworthy p285 says the consulship was that of 205, so the guessed 206 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

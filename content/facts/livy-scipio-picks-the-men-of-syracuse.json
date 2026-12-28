@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio chose the longest-serving soldiers in Sicily, above all those who had fought under Marcellus, because the long siege of Syracuse had taught them how to attack cities: he already had the destruction of Carthage in mind",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-1",
+      "words": "plurimorum stipendiorum ex iis milites delegit, maxime qui sub duce Marcello militaverant"
+    },
+    {
+      "source": "livy-latin-29-1",
+      "words": "ab longa Syracusarum obsidione peritissimos esse urbium oppugnandarum"
+    },
+    {
+      "source": "livy-latin-29-1",
+      "words": "sed Carthaginis iam excidia agitabat animo"
+    }
+  ],
+  "hook": "Scipio picks men who know how to take a city",
+  "status": "compared",
+  "compared": {
+    "hash": "43bb90453322f285f87a5ea71dc7f60e2ca83d1ec7963cfa289a4fd9200f1d2d"
+  }
+}

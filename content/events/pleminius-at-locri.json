@@ -1,0 +1,27 @@
+{
+  "title": "Pleminius robs Locri and is maimed by Roman soldiers",
+  "facts": [
+    "livy-pleminius-worse-than-the-enemy",
+    "livy-pleminius-and-the-silver-cup"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "locri",
+    "sure": "stated",
+    "from": [
+      "livy-pleminius-worse-than-the-enemy"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-retakes-locri"
+  ]
+}

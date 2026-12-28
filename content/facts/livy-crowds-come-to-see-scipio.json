@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says more people came to the consular elections than to any others in this war, not only to vote but to see Scipio; they crowded to his house and to the Capitol, where he sacrificed a hundred oxen he had vowed to Jupiter in Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-38",
+      "words": "comitia maiore quam ulla per id bellum celebrata frequentia"
+    },
+    {
+      "source": "livy-latin-28-38",
+      "words": "non suffragandi modo, sed etiam spectandi causa P. Scipionis"
+    },
+    {
+      "source": "livy-latin-28-38",
+      "words": "cum centum bubus votis in Hispania Iovi sacrificaret"
+    }
+  ],
+  "hook": "They come to vote, and to look at Scipio",
+  "status": "compared",
+  "compared": {
+    "hash": "31b2687e0856e48c8e3c48ffc1b80be2eeb9d9a5003f20d4c643ece56a4a3ac4"
+  }
+}

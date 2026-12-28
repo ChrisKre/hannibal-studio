@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says ten envoys from Saguntum thanked the Senate: the Romans had given them back their town and searched all Spain for its people who had been sold, to free them from slavery; they brought a golden crown for Jupiter on the Capitol",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-39",
+      "words": "oppidum nobis restituerunt"
+    },
+    {
+      "source": "livy-latin-28-39",
+      "words": "cives nostros venum datos dimissis qui conquirerent, ex servitute in libertatem restituerunt"
+    },
+    {
+      "source": "livy-latin-28-39",
+      "words": "coronam auream in Capitolium"
+    },
+    {
+      "source": "livy-latin-28-39",
+      "words": "decem legatos Saguntinus senatus populusque"
+    }
+  ],
+  "hook": "Saguntum is alive again, and says thank you",
+  "status": "compared",
+  "compared": {
+    "hash": "0e7ddb616165e9806cf06cacefbbb7e312af7d40b334239e3a66ba0815635985"
+  }
+}

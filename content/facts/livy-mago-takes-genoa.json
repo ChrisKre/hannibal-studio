@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Mago took Genoa by surprise, because no troops guarded that coast; his army grew daily as Gauls streamed to him, and the senators feared the same war as Hasdrubal's was rising again with only the general changed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-46",
+      "words": "Genuamque nullis praesidiis maritumam oram tutantibus repentino adventu cepit"
+    },
+    {
+      "source": "livy-latin-28-46",
+      "words": "Gallis undique confluentibus"
+    },
+    {
+      "source": "livy-latin-28-46",
+      "words": "si par aliud inde bellum, duce tantum mutato, oreretur, curam ingentem accendit patribus"
+    }
+  ],
+  "hook": "Rome fears the same war again under a new general",
+  "status": "compared",
+  "compared": {
+    "hash": "add48299f69395d05c9d152bc5e7dc58e5bb16e0fd4ead6fd24f46955fec3d6c"
+  }
+}

@@ -8,6 +8,7 @@
   },
   "question": "Wie schlägt man zwei Heere in einer Nacht?",
   "events": [
+    "scipio-investigated",
     "syphax-rules-all-numidia",
     "scipio-crosses-to-africa",
     "camps-burned"
@@ -20,6 +21,8 @@
       "camps-set-on-fire",
       "carthaginian-winter-huts",
       "hoyos-syphax-takes-all-numidia",
+      "livy-fabius-wants-scipio-recalled",
+      "livy-scipio-answers-with-a-parade",
       "numidian-huts-outside-the-ditch",
       "scipio-sights-africa"
     ]

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy has Fabius warn that Syphax and Masinissa are rivals only while no foreign army threatens them: show them Roman arms, and they will come running together as if to put out a common fire",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-42",
+      "words": "nunc illos aemulatio inter se"
+    },
+    {
+      "source": "livy-latin-28-42",
+      "words": "ostende Romana arma et exercitum alienigenam; iam velut ad commune restinguendum incendium concurrent"
+    }
+  ],
+  "hook": "Do not trust the kings of Numidia, warns Fabius",
+  "status": "compared",
+  "compared": {
+    "hash": "144bdcc50f8a090c580280a149bf60d929a5f6f39d1e97327f06908f670864ff"
+  }
+}

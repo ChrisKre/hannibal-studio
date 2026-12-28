@@ -1,0 +1,8 @@
+{
+  "fact": "livy-rome-sells-campanian-land",
+  "hash": "9ced245b6329ef4477e626a7c4c8fe608ebf3f5768e0efdbca4836be76803990",
+  "verdict": "supported",
+  "reason": "28.46.4-5 gives the lack of war money, the quaestors' order to sell a stretch of Campanian land, and the informer's tenth; \"Capua's land\" in the hook renders \"ager Campanus\", as the city itself is not named.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio was not granted a levy, but might take volunteers and gifts from the allies; the towns of Etruria promised what they could: Populonia iron, Tarquinii sailcloth, Caere grain, and Arretium three thousand shields and as many helmets",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-45",
+      "words": "ut voluntarios ducere sibi milites liceret tenuit"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "caerites frumentum sociis navalibus"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "Populonenses ferrum, Tarquinienses lintea in vela"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "Arretini tria milia scutorum"
+    }
+  ],
+  "hook": "One town gives iron, another gives sails",
+  "status": "compared",
+  "compared": {
+    "hash": "6e702deca74361cd305320535584afff14ac7e81d0665017ceae8c3be3e4c926"
+  }
+}

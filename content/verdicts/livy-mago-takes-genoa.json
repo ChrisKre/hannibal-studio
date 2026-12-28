@@ -1,0 +1,9 @@
+{
+  "fact": "livy-mago-takes-genoa",
+  "hash": "1670b36c5ef7394f298873d35d93e9da1e6cfcd650abd186f8b856787212637c",
+  "verdict": "supported",
+  "reason": "28.46.8 gives the surprise capture with no garrisons on the coast, 28.46.11 the army growing daily as Gauls streamed in, 28.46.12 the senators' fear of an equal war with only the leader changed.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

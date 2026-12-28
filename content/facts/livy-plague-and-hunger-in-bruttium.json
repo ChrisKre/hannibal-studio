@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says almost nothing worth telling was done in Bruttium that year: a plague struck Romans and Carthaginians alike, and Hannibal's army also suffered hunger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-46",
+      "words": "In Bruttiis nihil ferme anno eo memorabile gestum. pestilentia incesserat pari clade in Romanos Poenosque, nisi quod Punicum exercitum super morbum etiam fames adfecit"
+    }
+  ],
+  "hook": "Plague in both camps, and hunger in Hannibal's",
+  "status": "compared",
+  "compared": {
+    "hash": "dce71f476c888eda640ec154f9147a90e9c81783e8fad2e125a04d18f592ec7c"
+  }
+}

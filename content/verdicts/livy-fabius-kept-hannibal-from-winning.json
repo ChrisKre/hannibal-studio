@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fabius-kept-hannibal-from-winning",
+  "hash": "eed7e2ff15d93e600611ecf566f4964f60fa8e6e08810a4ac1c281c8de3cad7d",
+  "verdict": "supported",
+  "reason": "28.40.14 says exactly this, and 28.40.3 names Fabius as the speaker.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

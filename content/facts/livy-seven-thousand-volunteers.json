@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says Scipio sailed for Sicily with thirty warships and about seven thousand volunteers",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-28-46",
+      "words": "profectus in Siciliam est triginta navibus longis, voluntariorum septem ferme milibus in naves impositis"
+    }
+  ],
+  "hook": "Seven thousand men who chose to go",
+  "status": "compared",
+  "compared": {
+    "hash": "6106bf53c097b5736a4c273e604247b3e44b505ccc84014a38447cd189ab70e0"
+  }
+}

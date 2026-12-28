@@ -9,6 +9,7 @@ import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
 import { type Act, type Block, H } from "../scene/blocks.ts";
+import { manAt, noise, smooth } from "../scene/men.ts";
 import { paint } from "./block-shapes.ts";
 
 type Many = (g: T.BufferGeometry, n: number) => T.InstancedMesh;
@@ -18,10 +19,6 @@ const MAX = { pieces: 24000, men: 5000, horses: 2000 };
 const MEN_TALL = 1.65;
 const C = style.sides as unknown as Record<string, { top: string; side: string; mark: string }>;
 const TAU = Math.PI * 2;
-const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-const smooth = (v: number) => { const u = clamp(v); return u * u * (3 - 2 * u); };
-/** Smooth chance over time or place, -1 to 1. */
-const noise = (v: number, k: number) => { const i = Math.floor(v), f = smooth(v - i); return 2 * (H(i, k) * (1 - f) + H(i + 1, k) * f) - 1; };
 
 const SKIN = "#8f6846", BRONZE = "#7d6236", IRON = "#9aa0a2", WOOD = "#7a5836", LEATHER = "#4a3524", HORSE = "#4a3021";
 const at = (g: T.BufferGeometry, x: number, y: number, z: number, c: string, turn?: [number, number, number]) => {
@@ -162,20 +159,26 @@ export class TroopFigures {
     const { go, war, walked, lunge, flee } = act;
     for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
       const k = id * 4 + a * 2 + b;
-      const low = smooth((q.fallen ?? 0) * 1.8 - H(k, 4) * 0.8);
       const u = (a - (N - 1) / 2 + (H(k, 5) - 0.5) * (N > 1 ? 0.36 : 0)) * step, v = (b - (N - 1) / 2 + (H(k, 6) - 0.5) * (N > 1 ? 0.36 : 0)) * step;
       const first = a === N - 1 ? 1 : 0.35;
+      // In a battle each man goes, falls and flees for himself; a man on a map stands where his block does.
+      const own = N > 1 && act.then ? manAt(act.then, { dead: act.dead ?? -1, fled: act.fled ?? -1, war, front, L: q.L, step }, k, u, v, a === N - 1, t) : null;
+      const low = own?.low ?? smooth((q.fallen ?? 0) * 1.8 - H(k, 4) * 0.8);
       // Each strikes in his own time; the one the fight picked strikes hardest.
       const beat = t * (0.85 + 0.4 * H(k, 11)) + 9 * H(k, 12);
       const cut = war * (1 - low) * Math.max(lunge * first, front * first * Math.max(0, Math.sin(beat * TAU * 0.55)) ** 6);
-      const h = q.h + (H(k, 7) - 0.5) * (0.22 + 0.5 * war * (1 - go)) + 0.12 * noise(t * 0.5, k);
+      const h = (own?.h ?? q.h) + (H(k, 7) - 0.5) * (0.22 + 0.5 * war * (1 - go)) + 0.12 * noise(t * 0.5, k);
       const [ch, sh] = [Math.cos(q.h), Math.sin(q.h)];
-      const [x, y] = [q.x + (u + cut * 0.22 * step) * ch - v * sh, q.y - (u + cut * 0.22 * step) * sh - v * ch];
+      const [x0, y0] = own ? [own.x, own.y] : [q.x + u * ch - v * sh, q.y - u * sh - v * ch];
+      const [x, y] = [x0 + cut * 0.22 * step * ch, y0 - cut * 0.22 * step * sh];
       const s = (walked / (tall * 0.42) + H(k, 8) * 2) * Math.PI;
-      const swing = Math.sin(s) * 0.62 * go;
-      const bob = Math.abs(Math.cos(s)) * 0.035 * go * tall;
+      // Stepping back, the legs go the other way, in shorter steps.
+      const swing = Math.sin(s * (own?.gait ?? 1)) * 0.62 * go * (own?.gait === -1 ? 0.6 : 1);
+      // A horse nods at a walk; at a gallop it rocks, and its legs reach further.
+      const fast = rides ? smooth(((act.pace ?? 0) - 1.1) / 0.5) : 0;
+      const bob = Math.abs(Math.cos(rides ? s / 2 : s)) * (0.035 + 0.03 * fast) * go * tall;
       const side = H(k, 9) < 0.5 ? -1 : 1;
-      const lean = -0.1 * go - 0.22 * cut - 0.2 * flee;
+      const lean = (rides ? 0.3 : 1) * (-0.1 * go - 0.2 * flee) - 0.22 * cut + (rides ? Math.sin(s / 2) * (0.03 + 0.1 * fast) * go : 0);
       const z = boat || alone ? q.z - q.H / 2 : on.height(x, y);
       const T0 = tall * (0.94 + 0.12 * H(k, 10));
       // He falls to a side, as one piece, and lies in the grass.
@@ -187,7 +190,7 @@ export class TroopFigures {
         const g = this.joint(base, 0, 0, 0, 0).clone();
         this.put("h.blanket", g, c.top, 1.7 * dark);
         this.put("h.body", g, null, dark * (0.8 + 0.9 * H(k, 14)));
-        for (const [px, ph] of [[0.28, 0], [-0.3, 2.2]] as const) this.put("h.left", this.joint(g, px, 0.6, 0, Math.sin(s * 0.5 + ph) * 0.7 * go), null, dark);
+        for (const [px, ph] of [[0.28, 0], [-0.3, 2.2]] as const) this.put("h.left", this.joint(g, px, 0.6, 0, Math.sin(s / 2 + ph * (1 - 0.35 * fast)) * (0.7 + 0.35 * fast) * go), null, dark);
         seat = this.joint(base, -0.04, 0.42, 0, 0).clone();
       }
       if (alone) continue;

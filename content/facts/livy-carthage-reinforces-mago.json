@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Carthage sent Mago twenty-five warships, six thousand foot, eight hundred horse, seven elephants and much money for hiring troops, so that he could move closer to Rome and join Hannibal; it also promised King Philip two hundred talents if he crossed to Sicily or Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-4",
+      "words": "ducenta argenti talenta pollicerentur, ut in Siciliam aut in Italiam traiceret"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "sed viginti quinque longae naves, sex milia peditum"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "octingenti equites, septem elephanti, ad hoc magna pecunia ad conducenda auxilia, quibus fretus propius urbem Romanam exercitum admoveret coniungeretque se Hannibali"
+    }
+  ],
+  "hook": "Elephants for Mago, silver for Philip",
+  "status": "compared",
+  "compared": {
+    "hash": "56e183c5d822c66f0504cc8a209b57d5bb3bc01d84a9f756a8257a55545d88c5"
+  }
+}

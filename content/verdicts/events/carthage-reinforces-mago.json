@@ -1,0 +1,8 @@
+{
+  "event": "carthage-reinforces-mago",
+  "hash": "d688b1db9c3d093f665a5ab5ac422e7f3231e943751e2457979833a4c6d4ee59",
+  "verdict": "supported",
+  "reason": "29.4.5-6 gives the sending and 29.5.2 the arrival of the ships; nothing in the passages contradicts the guessed 205.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
