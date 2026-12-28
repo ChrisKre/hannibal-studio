@@ -23,24 +23,32 @@ const smooth = (v: number) => { const u = clamp(v); return u * u * (3 - 2 * u); 
 /** Smooth chance over time or place, -1 to 1. */
 const noise = (v: number, k: number) => { const i = Math.floor(v), f = smooth(v - i); return 2 * (H(i, k) * (1 - f) + H(i + 1, k) * f) - 1; };
 
-const SKIN = "#8f6846", HAIR = "#3a2517", LEATHER = "#4a3524", HORSE = "#4a3021";
+const SKIN = "#8f6846", BRONZE = "#7d6236", IRON = "#9aa0a2", WOOD = "#7a5836", LEATHER = "#4a3524", HORSE = "#4a3021";
 const at = (g: T.BufferGeometry, x: number, y: number, z: number, c: string, turn?: [number, number, number]) => {
   if (turn) g.rotateX(turn[0]).rotateY(turn[1]).rotateZ(turn[2]);
   return paint(g.translate(x, y, z), c);
 };
 /**
- * A man one unit tall, looking along x; every part turns about its own joint, and white takes the side's colour. He is
- * plain on purpose: a helmet, a shield or a weapon says something about the past, so it comes with a fact (#512).
+ * A man one unit tall, looking along x; every part turns about its own joint, and white takes the side's colour. Helmet,
+ * shield and weapon are a guess (docs/features/renderer/README.md, "What no fact backs"); only the Gauls' long sword has a
+ * fact, for Cannae (`cannae-swords-and-shields`). `gaul`: long shield and sword, else round shield and spear; `bare`: no helmet.
  */
-function man() {
+function man(gaul: boolean, bare: boolean) {
   const W = "#ffffff";
+  const head = bare
+    ? [at(new T.SphereGeometry(0.095, 10, 8), 0, 0.89, 0, SKIN), at(new T.SphereGeometry(0.108, 10, 7, 0, TAU, 0, 1.7), -0.02, 0.905, 0, "#70451f")]
+    : [at(new T.SphereGeometry(0.095, 10, 8), 0, 0.88, 0, SKIN), at(new T.SphereGeometry(0.125, 12, 8, 0, TAU, 0, 1.7), 0, 0.9, 0, BRONZE), at(new T.BoxGeometry(0.26, 0.1, 0.035), -0.02, 1.03, 0, LEATHER)];
   const leg = (z: number) => mergeGeometries([at(new T.CylinderGeometry(0.062, 0.045, 0.44, 7), 0, -0.22, z, SKIN), at(new T.BoxGeometry(0.17, 0.06, 0.09), 0.035, -0.43, z, LEATHER)])!;
   return {
-    body: mergeGeometries([at(new T.SphereGeometry(0.1, 10, 8), 0, 0.89, 0, SKIN), at(new T.SphereGeometry(0.113, 10, 7, 0, TAU, 0, 1.7), -0.025, 0.905, 0, HAIR)])!,
-    cloth: mergeGeometries([at(new T.CylinderGeometry(0.17, 0.15, 0.36, 10).scale(0.75, 1, 1.12), 0, 0.62, 0, W), at(new T.CylinderGeometry(0.15, 0.21, 0.2, 10).scale(0.85, 1, 1), 0, 0.4, 0, W), at(new T.SphereGeometry(0.2, 10, 6).scale(0.9, 0.45, 1.45), -0.01, 0.77, 0, W)])!,
-    left: leg(-0.085),
-    right: leg(0.085),
-    arm: at(new T.CylinderGeometry(0.05, 0.036, 0.4, 7), 0, -0.2, 0, SKIN),
+    body: mergeGeometries([...head, at(new T.CylinderGeometry(0.035, 0.035, 0.3, 6), 0.1, 0.66, 0.2, SKIN, [0, 0, -1.1])])!,
+    cloth: mergeGeometries([at(new T.CylinderGeometry(0.17, 0.15, 0.36, 10).scale(0.75, 1, 1.12), 0, 0.62, 0, W), at(new T.CylinderGeometry(0.15, 0.21, 0.2, 10).scale(0.85, 1, 1), 0, 0.4, 0, W), at(new T.SphereGeometry(0.2, 10, 6).scale(0.8, 0.45, 1.25), -0.02, 0.77, 0, W), at(new T.BoxGeometry(0.07, 0.5, 0.36), -0.16, 0.52, 0, W, [0, 0, -0.22])])!,
+    left: leg(-0.085), right: leg(0.085),
+    // The shield leans back a little, so that it shows from above; a drawing choice.
+    shield: paint((gaul ? new T.CylinderGeometry(0.2, 0.2, 0.045, 14).scale(1.6, 1, 1) : new T.CylinderGeometry(0.25, 0.25, 0.045, 16)).rotateZ(-Math.PI / 2 + 0.6), W),
+    rim: mergeGeometries([at(gaul ? new T.BoxGeometry(0.4, 0.05, 0.04) : new T.SphereGeometry(0.05, 8, 6), 0, 0, 0, W, [0, 0, -Math.PI / 2 + 0.6]).translate(0.03, 0.02, 0)])!,
+    arm: gaul
+      ? mergeGeometries([at(new T.BoxGeometry(0.46, 0.02, 0.055), 0.28, 0, 0, "#8f9698"), at(new T.BoxGeometry(0.05, 0.05, 0.16), 0.05, 0, 0, BRONZE)])!
+      : mergeGeometries([at(new T.CylinderGeometry(0.016, 0.02, 1.35, 5), 0.2, 0, 0, WOOD, [0, 0, -Math.PI / 2]), at(new T.ConeGeometry(0.04, 0.17, 5), 0.95, 0, 0, "#d5d9da", [0, 0, -Math.PI / 2])])!,
   };
 }
 /** A horse one unit tall, looking along x. */
@@ -79,7 +87,7 @@ export class TroopFigures {
       add("foot", paint(new T.CylinderGeometry(0.5, 0.55, 0.5, 9, 1, true).translate(0, 0.22, 0), "#8a8a8a"), MAX.pieces);
       return;
     }
-    for (const [k, g] of Object.entries(man())) add(`m.${k}`, g, k === "arm" ? 2 * MAX.men : MAX.men);
+    for (const [p, gaul, bare] of [["f", false, false], ["g", true, true], ["r", true, false]] as const) for (const [k, g] of Object.entries(man(gaul, bare))) add(`${p}.${k}`, g, MAX.men);
     for (const [k, g] of Object.entries(horse())) add(`h.${k}`, g, MAX.horses);
   }
   /** Nothing of this look is in the picture. */
@@ -147,6 +155,7 @@ export class TroopFigures {
   private men(q: Block, act: Act, on: Footing, t: number): void {
     const c = C[q.side]!, id = act.id, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
+    const kind = q.side === "gauls" ? "g" : q.side === "rome" ? "r" : "f";
     const N = rides || boat ? 1 : 2;
     const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
     const tall = boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL;
@@ -182,14 +191,16 @@ export class TroopFigures {
         seat = this.joint(base, -0.04, 0.42, 0, 0).clone();
       }
       if (alone) continue;
-      this.put("m.body", seat, null, 1.0 * dark);
-      this.put("m.cloth", seat, c.top, 1.75 * dark);
-      this.put("m.left", this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
-      this.put("m.right", this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
-      // Arms swing against the legs on the march; at blows both come up, and the right one strikes.
-      const up = war * (1 - low) * (0.9 + 0.35 * front * first);
-      this.put("m.arm", this.joint(seat, 0.02, 0.76, -0.23, -swing * 0.8 * (1 - war) + up), null, 1.1 * dark);
-      this.put("m.arm", this.joint(seat, 0.02 + 0.1 * cut, 0.76, 0.23, swing * 0.8 * (1 - war) + up + 0.75 * cut + 0.1 * noise(t * 0.8, k + 2)), null, 1.1 * dark);
+      this.put(`${kind}.body`, seat, null, 1.0 * dark);
+      this.put(`${kind}.cloth`, seat, c.top, 1.75 * dark);
+      this.put(`${kind}.left`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : swing), null, dark);
+      this.put(`${kind}.right`, this.joint(seat, 0, 0.45, 0, rides ? 0.5 : -swing), null, dark);
+      // Marching: shield at the side, spear up. At blows: shield before him, spear levelled.
+      const sh2 = this.joint(seat, 0.1 + 0.12 * war, 0.6, -0.2 + 0.1 * war, 0, 0.5 * (1 - war)).clone();
+      this.put(`${kind}.shield`, sh2, c.top, 2.1 * dark);
+      this.put(`${kind}.rim`, sh2, c.mark, 0.7 * dark);
+      const up = kind !== "f" ? -1.1 + war * front * (2 - 1.3 * cut + 0.35 * noise(t * 0.8, k + 2)) : 1.35 - 1.2 * war * (a === 0 && !front ? 0.35 : 1) + 0.06 * noise(t, k);
+      this.put(`${kind}.arm`, this.joint(seat, 0.08 + 0.34 * cut, kind !== "f" ? 0.72 : 0.7, 0.2, up), null, 1.2 * dark);
     }
   }
 }
