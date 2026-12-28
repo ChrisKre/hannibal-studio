@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that when Sempronius' horsemen and javelin men had driven the raiders back to their camp, Hannibal, not prepared for a decisive battle, stopped his men near the rampart and forbade them to pursue or engage, calling them back by orderlies and trumpeters; Polybius calls it the work of a good general never to risk a decisive battle on just any occasion and without a plan",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-69",
+      "words": "ἀπαράσκευος ὢν πρὸς τὸ κρίνειν τὰ ὅλα καὶ νομίζων δεῖν μηδέποτε χωρὶς προθέσεως μηδʼ ἐκ πάσης ἀφορμῆς ποιεῖσθαι τοὺς ὁλοσχερεῖς κινδύνους, ὅπερ εἶναι φατέον ἡγεμόνος ἔργον ἀγαθοῦ"
+    },
+    {
+      "source": "polybius-greek-3-69",
+      "words": "διώκειν δὲ καὶ συμπλέκεσθαι τοῖς πολεμίοις ἐκώλυσε, διὰ τῶν ὑπηρετῶν καὶ σαλπιγκτῶν ἀνακαλούμενος"
+    }
+  ],
+  "hook": "Hannibal breaks off a fight that he did not plan",
+  "status": "compared",
+  "compared": {
+    "hash": "78af09a7d280c87e0d52f52e4504803eb5deaa09756f2eb6ffa06487a41b66eb"
+  }
+}

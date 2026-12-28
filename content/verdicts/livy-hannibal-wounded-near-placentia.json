@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-wounded-near-placentia",
+  "hash": "65d746f23303bddcf1f786612170fc577c50bdab601abbf74da49166d0693058",
+  "verdict": "supported",
+  "reason": "Livy 21.57 [5]-[8] gives the winter setting, the fortified emporium, the night attack noticed by the guards, the wound in the cavalry fight and the successful defence.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

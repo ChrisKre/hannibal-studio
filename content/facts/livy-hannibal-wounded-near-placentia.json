@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that in the winter Hannibal attacked by night a strongly fortified trading post near Placentia with cavalry and light troops, was noticed by the guards, and left the cavalry fight wounded, so that the post was held",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-57",
+      "words": "Emporium prope Placentiam fuit et opere magno munitum et valido firmatum praesidio"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "nocte adortus non fefellit vigiles"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "quia saucius Hannibal pugna excessit, pavore hostibus iniecto defensum egregie praesidium est"
+    }
+  ],
+  "hook": "Livy tells of a failed night raid in which Hannibal himself is wounded",
+  "status": "compared",
+  "compared": {
+    "hash": "ded2ea193213ab799f8b4a51422f70ba7095b4815e8d50c4c2b2ddeb196eac72"
+  }
+}

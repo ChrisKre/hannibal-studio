@@ -1,0 +1,29 @@
+{
+  "title": "Mago hides two thousand men by the stream",
+  "facts": [
+    "mago-hidden-by-the-stream"
+  ],
+  "who": [
+    "mago",
+    "hannibal"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    },
+    "part": "night",
+    "from": [
+      "mago-hidden-by-the-stream"
+    ]
+  },
+  "after": [
+    "consuls-disagree-at-the-trebia"
+  ],
+  "part_of": "trebia-battle"
+}

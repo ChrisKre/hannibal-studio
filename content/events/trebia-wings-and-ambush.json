@@ -1,0 +1,28 @@
+{
+  "title": "The Roman wings break and Mago attacks from behind",
+  "facts": [
+    "trebia-wings-break",
+    "livy-velites-turn-the-elephants"
+  ],
+  "who": [
+    "romans",
+    "elephants",
+    "numidian-cavalry",
+    "mago"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trebia-ambush-laid"
+  ],
+  "part_of": "trebia-battle"
+}

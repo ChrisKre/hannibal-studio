@@ -1,0 +1,8 @@
+{
+  "fact": "trebia-punic-numbers",
+  "hash": "cea325e2b6962db9c9ec35d03e7141f0bbf5a9c306b4c716da21e2c796842e29",
+  "verdict": "supported",
+  "reason": "Polybius 3.72 [7]-[9] and [13] and Livy 21.55 [2] give all numbers and positions.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

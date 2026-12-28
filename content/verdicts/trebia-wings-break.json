@@ -1,0 +1,8 @@
+{
+  "fact": "trebia-wings-break",
+  "hash": "15f6e40a70ebfc08bbce83892d62ac2cd159e835bbe15e2d105f300f85b303ba",
+  "verdict": "supported",
+  "reason": "Polybius 3.73 [6]-[7] and 3.74 [1]-[4] give each step in this order.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

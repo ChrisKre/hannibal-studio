@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says it is clear that the Romans had considerably more infantry at the Trebia, but that Sempronius had only four thousand horsemen, fewer than half of what the enemy put on the field",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p179"
+    }
+  ],
+  "hook": "More foot soldiers against more horsemen",
+  "status": "compared",
+  "compared": {
+    "hash": "83d112febd113a3b65ae0c716f4d4b4e544c009f7406ede33819eb43839d875b"
+  }
+}

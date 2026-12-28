@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the defeat brought such terror to Rome that people believed Hannibal was already coming against the city; Sempronius got through the enemy's scattered horsemen at great risk, held the election, in which Gnaeus Servilius and Gaius Flaminius were made consuls, and went back to the winter quarters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-57",
+      "words": "ut iam ad urbem Romanam crederent infestis signis hostem venturum"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "ingenti periculo per effusos passim ad praedandum hostium equites"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "comitiis consularibus habitis, in hiberna rediit. creati consules Cn. Servilius et C. Flaminius iterum"
+    }
+  ],
+  "hook": "Rome fears for its own gates, and elects Flaminius",
+  "status": "compared",
+  "compared": {
+    "hash": "8da4021801c2493d106f06433f7195c5b0fad344c57d72ed018d5b4e3ce5d95f"
+  }
+}

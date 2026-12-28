@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Polybius suggests little fighting during the winter after the Trebia, and thinks the battle Livy describes, in which Sempronius first had the upper hand, is most probably invented, perhaps out of Sempronius' own account of the Trebia",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p181"
+    }
+  ],
+  "hook": "For Goldsworthy the winter battle in Livy probably never happened",
+  "status": "compared",
+  "disputed_by": [
+    "livy-drawn-battle-near-placentia"
+  ],
+  "compared": {
+    "hash": "a0aa152b6045ef4d56b6a00b7cb744215009eca71a0ce626ccb7b23df62b5de7"
+  }
+}

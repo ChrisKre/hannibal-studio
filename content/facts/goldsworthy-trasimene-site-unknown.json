@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says it is now impossible to know exactly where on the northern or eastern shore of Lake Trasimene the ambush was set: the sources are unclear and sometimes contradict each other, and the shoreline may have lain quite differently in the third century",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p187"
+    }
+  ],
+  "hook": "Nobody can point to the exact spot of the ambush today",
+  "status": "compared",
+  "compared": {
+    "hash": "aab9c4524e4b560e7341d745ff7d4d34b2143669666e4088b0978dcec82fd528"
+  }
+}

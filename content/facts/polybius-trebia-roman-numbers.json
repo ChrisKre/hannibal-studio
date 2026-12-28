@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius gives the Roman line at the Trebia as about sixteen thousand Romans and about twenty thousand allies on foot, with about four thousand horse on the two wings, and says this is the size of a full Roman army for great undertakings when circumstances bring both consuls together",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-72",
+      "words": "τοὺς μὲν Ῥωμαίους εἰς μυρίους ἑξακισχιλίους, τοὺς δὲ συμμάχους εἰς δισμυρίους"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "ὅταν ὁμοῦ τοὺς ὑπάτους ἑκατέρους οἱ καιροὶ συνάγωσιν"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "ὄντας εἰς τετρακισχιλίους"
+    }
+  ],
+  "hook": "Both consular armies in one line",
+  "status": "compared",
+  "disputed_by": [
+    "livy-trebia-roman-numbers"
+  ],
+  "compared": {
+    "hash": "164f6c996f3f007f0623716125bc10a31ebbddf88c89942f2ffb744225f0d874"
+  }
+}

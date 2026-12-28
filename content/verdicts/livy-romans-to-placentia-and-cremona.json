@@ -1,0 +1,9 @@
+{
+  "fact": "livy-romans-to-placentia-and-cremona",
+  "hash": "3296901e9f8ce0390383172b0175d73d8a7fc4cbc32c88953f781b4448627716",
+  "verdict": "supported",
+  "reason": "Livy 21.56 [7] says every part: the following night, the rafts, the mostly unarmed men, the inactive Carthaginians, the silent march, and Cremona to spare one colony.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

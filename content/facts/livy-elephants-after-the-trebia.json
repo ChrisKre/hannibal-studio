@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says that rain mixed with snow and unbearable cold killed many men and pack animals and nearly all the elephants at the Trebia, and that seven more of the elephants that had survived the battle died afterwards in the storm on the Apennines",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-56",
+      "words": "imber nive mixtus et intoleranda vis frigoris et homines multos et iumenta et elephantos prope omnes absumpsit"
+    },
+    {
+      "source": "livy-latin-21-58",
+      "words": "elephanti quoque ex iis qui proelio ad Trebiam facto superfuerant septem absumpti"
+    }
+  ],
+  "hook": "Livy still counts elephants after the battle: seven more die in the mountains",
+  "status": "compared",
+  "disputed_by": [
+    "elephants-die-after-trebia"
+  ],
+  "compared": {
+    "hash": "aa37bda5ac67c01581e2a1bd05442d852ef6b90e6c25b6849e49fdf6e5555b9a"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "carthaginians-warm-and-fed",
+  "hash": "558a88dc1d921c66259ff31459741c3ab2c29a0853274eb7134a6b58e8eed54b",
+  "verdict": "supported",
+  "reason": "Polybius 3.72 [4]-[7] and Livy 21.54 [8]-[9] with 21.55 [1] give the food, oil, fires, breast-deep water, cold and hunger; Livy 21.54 [9] and 21.55 [1], [8] give the leisurely meal, the fresh men and the weapons hardly held.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-trebia-roman-numbers",
+  "hash": "32c80672b67f3122bede6585475863b9cd5e3fbc9da0cf377ee02212422315da",
+  "verdict": "supported",
+  "reason": "Polybius 3.72 [11]-[13] gives all three numbers and the remark on a full army when both consuls are together.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

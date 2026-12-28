@@ -1,0 +1,35 @@
+{
+  "title": "A cavalry fight over plunder beyond the Trebia",
+  "facts": [
+    "gauls-by-the-trebia-raided",
+    "hannibal-holds-his-men-back"
+  ],
+  "who": [
+    "hannibal",
+    "sempronius",
+    "numidian-cavalry"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "stated",
+    "from": [
+      "gauls-by-the-trebia-raided"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-join-at-the-trebia"
+  ],
+  "before": [
+    "trebia-battle"
+  ],
+  "topics": [
+    "gauls"
+  ]
+}

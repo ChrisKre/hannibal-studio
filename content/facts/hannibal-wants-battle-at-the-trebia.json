@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal judged the position much as Scipio did and for that reason was in a hurry to fight: he wanted to use the Celts' zeal while it was fresh, to meet Roman legions that were newly raised and untrained, and to fight while Scipio was still unfit; above all he wanted to act and not let time slip away; Livy gives him the first three reasons as well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-70",
+      "words": "ἀκεραίοις ἀποχρήσασθαι ταῖς τῶν Κελτῶν ὁρμαῖς"
+    },
+    {
+      "source": "polybius-greek-3-70",
+      "words": "δεύτερον ἀνασκήτοις καὶ νεοσυλλόγοις συμβαλεῖν τοῖς τῶν Ῥωμαίων στρατοπέδοις, τρίτον ἀδυνατοῦντος ἔτι τοῦ Ποπλίου ποιήσασθαι τὸν κίνδυνον, τὸ δὲ μέγιστον, πράττειν τι καὶ μὴ προΐεσθαι διὰ κενῆς τὸν χρόνον"
+    },
+    {
+      "source": "livy-latin-21-53",
+      "words": "dum tiro hostium miles esset, dum meliorem ex ducibus inutilem volnus faceret, dum Gallorum animi vigerent"
+    }
+  ],
+  "hook": "What Scipio says against the battle are Hannibal's reasons for it",
+  "status": "compared",
+  "compared": {
+    "hash": "7b9733c324991130f33c87f461e2579725b48d5f12dcb01821cda5a808325ee0"
+  }
+}

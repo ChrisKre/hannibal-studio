@@ -1,0 +1,8 @@
+{
+  "event": "hannibals-winter-raids",
+  "hash": "70ff619b9bdc1a84df258cba42b24cbb9c2c013da9b174e0886ae7d7a78729ba",
+  "verdict": "supported",
+  "reason": "Livy 21.57 [5]-[14] tells the raids and calls them Hannibal's winter expeditions, which fits the guessed span.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that at the Trebia light troops posted for that very purpose threw javelins at the elephants, made them turn and stabbed them under the tail, where the skin is softest; when the elephants, in terror, were near turning on their own men, Hannibal had them driven from the centre to the far left wing against the Gauls on the Roman side, who fled at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-55",
+      "words": "eos velites ad id ipsum locati verutis coniectis et avertere et insecuti aversos sub caudis, qua maxime molli cute volnera accipiunt, fodiebant"
+    },
+    {
+      "source": "livy-latin-21-56",
+      "words": "e media acie in extremam ad sinistrum cornu adversus Gallos auxiliares agi iussit Hannibal. ibi extemplo haud dubiam fecere fugam"
+    }
+  ],
+  "hook": "In Livy the Romans at the Trebia already know how to fight elephants",
+  "status": "compared",
+  "compared": {
+    "hash": "23b5f0796ba2ef4eca9ba6be91dbaf9156d83fb71af4aab74c7b9c3bb98e56b0"
+  }
+}

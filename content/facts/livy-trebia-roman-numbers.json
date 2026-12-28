@@ -1,0 +1,22 @@
+{
+  "claim": "Livy gives the Roman side at the Trebia eighteen thousand Romans and twenty thousand allies of the Latin name, besides auxiliaries of the Cenomani, the only Gallic people that had stayed loyal, and four thousand horse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-55",
+      "words": "duodeviginti milia Romana erant, socium nominis Latini viginti, auxilia praeterea Cenomanorum; ea sola in fide manserat Gallica gens"
+    },
+    {
+      "source": "livy-latin-21-55",
+      "words": "decem milibus equitum quattuor milia"
+    }
+  ],
+  "hook": "One Gallic people still fights on Rome's side, the Cenomani",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-trebia-roman-numbers"
+  ],
+  "compared": {
+    "hash": "eca60055847534959c6422ee7be05338b62914039109dca02271dc4d63341190"
+  }
+}

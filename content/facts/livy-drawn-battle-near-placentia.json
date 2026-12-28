@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Hannibal and Sempronius then fought near Placentia with changing fortune until night parted them, with equal losses, not more than six hundred foot and half as many horse on either side; afterwards Hannibal went off to the Ligurians and Sempronius to Luca",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-59",
+      "words": "nox accensum ingentibus animis proelium diremit"
+    },
+    {
+      "source": "livy-latin-21-59",
+      "words": "ab neutra parte sescentis plus peditibus et dimidium eius equitum cecidit"
+    },
+    {
+      "source": "livy-latin-21-59",
+      "words": "Hannibal in Ligures, Sempronius Lucam concessit"
+    }
+  ],
+  "hook": "A second battle, with no winner, that only night breaks off",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-winter-battle-invented"
+  ],
+  "compared": {
+    "hash": "60165823ad3929be7a374f98e524a082056a93b875d644f40abc70cbf3b35501"
+  }
+}
