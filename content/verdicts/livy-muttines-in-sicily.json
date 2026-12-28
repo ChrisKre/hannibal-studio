@@ -1,0 +1,9 @@
+{
+  "fact": "livy-muttines-in-sicily",
+  "hash": "7977b150ab073a41cef6d687b4012f1725a12d37a1487b927123e9ff0162813c",
+  "verdict": "supported",
+  "reason": "25.40.5-7 says all of it; the hook fits the remaining war there.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

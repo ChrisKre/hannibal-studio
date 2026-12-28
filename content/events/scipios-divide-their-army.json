@@ -1,0 +1,25 @@
+{
+  "title": "The Scipios divide their army, and the Celtiberians go home",
+  "facts": [
+    "livy-scipios-divide-their-army",
+    "livy-hasdrubal-buys-the-celtiberians"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio",
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-given-back"
+  ],
+  "before": [
+    "scipios-fall-in-spain"
+  ]
+}

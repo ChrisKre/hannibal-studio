@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says a young Roman horseman, Lucius Marcius, trained under Gnaeus Scipio, gathered the fugitives and the garrisons into an army; north of the Ebro the soldiers voted for a commander and all of them chose him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-37",
+      "words": "L. Marcius Septimi filius, eques Romanus"
+    },
+    {
+      "source": "livy-latin-25-37",
+      "words": "castris citra Hiberum communitis, cum ducem exercitus comitiis militaribus creari placuisset"
+    },
+    {
+      "source": "livy-latin-25-37",
+      "words": "ad L. Marcium cuncti summam imperii detulerint"
+    }
+  ],
+  "hook": "The generals are dead, and the soldiers elect a new one",
+  "status": "compared",
+  "compared": {
+    "hash": "93d00fae4bca031a50aea7770358ba5526968dde4c305b8065dd149b42a3370c"
+  }
+}

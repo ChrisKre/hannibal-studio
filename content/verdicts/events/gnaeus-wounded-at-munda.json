@@ -1,0 +1,8 @@
+{
+  "event": "gnaeus-wounded-at-munda",
+  "hash": "95203ceaae05bc9a851ceb87498505be6e3a6185723125f4350493662cd99698",
+  "verdict": "supported",
+  "reason": "24.41.1-6 and 24.42.1-2 tell it; 214 is marked guessed, not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

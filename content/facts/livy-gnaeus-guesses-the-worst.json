@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says no news of Publius' death had reached Gnaeus' camp, but a gloomy silence lay over it; Gnaeus suspected a defeat, because the two enemy generals could not have come to join Hasdrubal without a fight unless they had finished their own war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-35",
+      "words": "maestum quoddam silentium erat et tacita divinatio"
+    },
+    {
+      "source": "livy-latin-25-35",
+      "words": "quonam modo enim Hasdrubalem ac Magonem, nisi defunctos suo bello, sine certamine adducere exercitum potuisse"
+    }
+  ],
+  "hook": "Gnaeus counts the enemy and fears the worst",
+  "status": "compared",
+  "compared": {
+    "hash": "64e02e52467906402edaa430a857858d9f561f3d6a70de7933f2bf3acdca05f8"
+  }
+}

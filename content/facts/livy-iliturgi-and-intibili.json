@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Scipio brothers fought their way through three Carthaginian camps into besieged Iliturgi with grain, then beat sixty thousand enemies with about sixteen thousand Romans, and won again at Intibili; after that nearly all the peoples of Spain went over to Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-49",
+      "words": "sexaginta hostium milia eo die in pugna fuerunt, sedecim circa a Romanis"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "ad Intibili oppugnandum"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "omnes prope Hispaniae populi ad Romanos defecerunt"
+    }
+  ],
+  "hook": "Sixteen thousand against sixty thousand, says Livy",
+  "status": "compared",
+  "compared": {
+    "hash": "45f7a7bb898c3fbe4cc89f897dc5fe76e3b46118df8ac271c20eb7dd570cc06b"
+  }
+}

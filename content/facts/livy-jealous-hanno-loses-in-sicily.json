@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hanno, jealous of Muttines, drew Epicydes into battle against Marcellus at the Himera while Muttines was away; the Numidians had told Marcellus that they would not fight, they stood still, and the Carthaginians were beaten and lost eight elephants",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-40",
+      "words": "ad Himeram amnem posuerunt castra"
+    },
+    {
+      "source": "livy-latin-25-40",
+      "words": "nam si Muttinem opperirentur, et secunda pugnae fortuna evenisset, haud dubie Muttinis gloriam fore"
+    },
+    {
+      "source": "livy-latin-25-41",
+      "words": "quieturos in pugna"
+    },
+    {
+      "source": "livy-latin-25-41",
+      "words": "octo elephanti"
+    },
+    {
+      "source": "livy-latin-25-41",
+      "words": "haec ultima in Sicilia Marcelli pugna fuit"
+    }
+  ],
+  "hook": "Hanno will not share the glory, and so there is none",
+  "status": "compared",
+  "compared": {
+    "hash": "9a07e48d3297fa9c5ee0b20bfcf83f0ea1b5b396f07f8f54e8dd46b7169560c0"
+  }
+}

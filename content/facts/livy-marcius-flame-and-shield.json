@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says writers added wonders to Marcius' real fame: a flame came from his head while he was speaking, without his noticing it; and until the Capitol burned down, a captured silver shield with Hasdrubal's portrait hung in the temple there and was called the Marcian shield",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-39",
+      "words": "flammam ei contionanti fusam e capite sine ipsius sensu"
+    },
+    {
+      "source": "livy-latin-25-39",
+      "words": "in templo clipeum, Marcium appellatum, cum imagine Hasdrubalis"
+    }
+  ],
+  "hook": "They say a flame rose from his head while he spoke",
+  "status": "compared",
+  "compared": {
+    "hash": "3351aa9900580ee943fccca0f8fdabd5b0e76dc805990a77023d6397a2538987"
+  }
+}

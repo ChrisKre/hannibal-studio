@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says his sources disagreed about Marcius' victory: Claudius gave about 37,000 enemies killed, Valerius Antias had one camp taken with 7,000 killed and another battle with 10,000, and Piso only an ambush in which Mago lost five thousand men",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-25-39",
+      "words": "ad triginta septem milia hostium caesa auctor est Claudius"
+    },
+    {
+      "source": "livy-latin-25-39",
+      "words": "Valerius Antias una castra Magonis capta tradit, septem milia caesa hostium"
+    },
+    {
+      "source": "livy-latin-25-39",
+      "words": "Piso quinque milia hominum, cum Mago cedentis nostros effuse sequeretur, caesa ex insidiis scribit"
+    }
+  ],
+  "hook": "37,000 dead, or five thousand? Livy's sources do not agree",
+  "status": "compared",
+  "disputed_by": [
+    "livy-marcius-takes-two-camps"
+  ],
+  "compared": {
+    "hash": "5a08d7d72a5b3e21601e02c7020e1eeb6bb904a0d0a9f6f242ad4123112b4588"
+  }
+}

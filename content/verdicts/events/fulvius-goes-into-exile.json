@@ -1,0 +1,8 @@
+{
+  "event": "fulvius-goes-into-exile",
+  "hash": "53edc0ec63a6c51f4a4dd23023babe23af66af5997543cc0cda1418f6d817dc5",
+  "verdict": "supported",
+  "reason": "26.2.7 and 26.3.1-12 tell trial and exile; 211 marked guessed, not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

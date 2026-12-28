@@ -1,0 +1,8 @@
+{
+  "event": "scipios-divide-their-army",
+  "hash": "0920f1bf6ae15e192bbfccb5b59f5fbca4df190378cf4484bd9f61ceed249ae9",
+  "verdict": "supported",
+  "reason": "25.32.7-8 division, 25.33.3-7 Celtiberians bribed and leaving; guessed date not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

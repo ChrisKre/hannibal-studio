@@ -1,8 +1,8 @@
 {
   "event": "scipios-fall-in-spain",
-  "hash": "fb1191b9f1074f0d46c086535fec875582bef348fc33fc97208a8127881ad5ee",
+  "hash": "fd11844471c9364700e06de84fb95dbc1e32dce0c94c26305cded96abc0744c9",
   "verdict": "supported",
-  "reason": "Livy 25.36 [14]-[16] places both deaths in Spain (\"the eighth year after his arrival in Spain\"; \"in Spain they mourned ... the generals\"). The guessed dates are not contradicted.",
+  "reason": "25.34 [11] and 25.36 [13]-[14] give both deaths, in Spain; guessed date uncontradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

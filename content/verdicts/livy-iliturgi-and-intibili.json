@@ -1,0 +1,8 @@
+{
+  "fact": "livy-iliturgi-and-intibili",
+  "hash": "5f82611a85298bc04ab4c30d53f7c2308729deb485ad4ac818088f633b5cf1f7",
+  "verdict": "supported",
+  "reason": "23.49 [5]-[6] gives camps and grain; [9]-[10] the numbers; [12]-[14] Intibili and defections.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
