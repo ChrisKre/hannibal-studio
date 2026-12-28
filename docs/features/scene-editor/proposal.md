@@ -43,10 +43,6 @@ How a commander and his army look there is being tried out and is not in the stu
 - **Where it stood and where it is drawn are two things.** An army set aside because there is no room keeps its true place, and the editor shows both.
 - **How many men it has** is a fact with its source. The editor shows it and does not let you pull it.
 
-## A shot nearer than 4 km
-
-Fights nearer than 4 km are refused; short shots of real men may be an exception, if you allow them. When you set the camera nearer by hand while the troops are men, the editor should ask once and write down your yes with the date. It should also offer a cut at the next camera key, because a slow way out is still too near for its first seconds. An agent can never give this yes. It comes after the exception itself is in the studio ([#539](https://github.com/ChrisKre/hannibal-studio/issues/539)).
-
 ## Questions still open
 
 1. **May the question "what backs this?" wait until you hand in?** Today it interrupts you before the change. *Recommended:* yes; such questions would stand under "Offen", and handing in waits for the answers.

@@ -9,8 +9,10 @@
  * The page keeps state for the controls only (the second, the free view). Every picture is drawFrame of the scene's
  * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
  */
+import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { filmsMissing } from "../scene/battle.ts";
 import { momentOf, type Scene, type SceneFile, type Script, type Troops, TROOPS, type View } from "../scene/model.ts";
+import { nearShot } from "../scene/near-shot.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
@@ -31,7 +33,7 @@ import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
-import { DEED, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
+import { DEED, km, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
@@ -611,9 +613,21 @@ export async function main(): Promise<void> {
   keyCam.addEventListener("click", async () => {
     const v = view ?? momentOf(scene, t).view;
     const key = keyHere(t, scene.beats, { x: v.x, y: v.y, width_km: (v.mpu * 1280) / 1000 }, keyEase.value as Ease, Number(keySeconds.value) || 0);
-    const index = withKey(scene.file.camera, key, scene.beats).indexOf(key);
-    const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: "Kamera hier gesetzt" });
-    if (r && !r.refused) setFree(false);
+    const old = scene.file.camera.find((k) => k.at === key.at);
+    const camera = withKey(scene.file.camera, { ...old, ...key }, scene.beats);
+    const index = camera.findIndex((k) => k.at === key.at);
+    const set = async (nearer?: string, cut = false) => {
+      const ops: Op[] = [{ op: "key", scene: name, target: "camera", key: { ...key, ...(nearer ? { nearer } : {}) } }, { op: "lock", scene: name, target: `camera/${index}` }];
+      if (cut) for (const field of ["seconds", "until"] as const) if (camera[index + 1]![field] !== undefined) ops.push({ op: "set", scene: name, target: `camera/${index + 1}`, field, value: null });
+      const r = await act("/session/apply", { ops, note: "Kamera hier gesetzt" });
+      if (r && !r.refused) setFree(false);
+    };
+    // A fight nearer than usual: only in real men, and only when the owner says so for this shot (#539).
+    const { ask: near, other, cut } = nearShot({ ...scene, file: { ...scene.file, camera } }, index);
+    if (!near) return set();
+    const wide = `${tempo.nearest_km} km`;
+    if (other) return say("change", `So nah (${km(other.km.toFixed(1))} breit) geht ein Gefecht nur mit echten Männern, und bei ${stamp(other.t)} sind die Truppen ${TROOP_LOOKS[other.troops]}. Geh auf ${wide} heraus, oder schalte sie für diese Einstellung um: „Truppen als echte Männer“, dann „◆ Ab hier im Film so“.`, "bad");
+    ask(`Dieses Bild zeigt ein Gefecht aus der Nähe: ${km(near.km.toFixed(1))} breit statt mindestens ${wide}. Für diese Einstellung erlauben?${cut ? " Das nächste Kamerabild kommt dann als Schnitt, sonst wäre es am Anfang noch zu nah." : ""}`, "Ja, erlauben", () => void set(`The owner's yes in the editor, ${new Date().toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" })}`, cut));
   });
   // ---- How troops look (#551) ----------------------------------------------------------------------------------------
   // The picker only tries a look on; the button writes it into the scene from this second on.

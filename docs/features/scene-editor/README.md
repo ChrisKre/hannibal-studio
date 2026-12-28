@@ -35,6 +35,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
+| Show a fight nearer than 4 km | Go closer, then "◆ Kamera hier". Only with real men, and it asks you once for this shot. If the next camera key leads out slowly, it becomes a cut |
 | See the troops as blocks, as a living mass or as men, and keep it for the film from this second on (close scenes) | The picker "Truppen wie im Film", "◆ Ab hier im Film so" |
 | Take a step back | Ctrl+Z, and Ctrl+Shift+Z forwards again. It asks before it takes back something the agent did |
 | Save a picture | "Standbild speichern" |
@@ -60,6 +61,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 - **The picture is the film's picture.** Editor, stills and film are drawn by the same code from the same scene file.
 - **What you change is locked,** and the agent leaves it alone.
 - **Nothing says something new by accident.** When you change a thing by hand that nothing backs, it asks for a reason; when a fact backs it, it asks whether that still holds. Who gives way or breaks in a fight always needs a reason or a fact.
+- **A shot of a fight nearer than 4 km needs your yes.** It is written into the camera key with the date (`nearer`); an agent's change that adds one is refused.
 - **Every change is checked at once.** With an error, for example a ship on land, you cannot hand in.
 - **Nothing reaches `main` without a pull request.**
 - **Your corrections are kept as rules** for the next version of the scene.
@@ -78,6 +80,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Its handles in the picture, and its panel | `src/web/editor-units.ts`, `editor-deeds.ts`; the steps they make: `src/studio/unit-ops.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
 | Working a fight out beside the page | `src/web/films.ts`, `battle-worker.ts` | |
 | When the film shows a scene | `src/scene/shown.ts` | |
+| Which shots of a fight are too near | `src/scene/near-shot.ts` | [Style](../../style.md) |
 | German names of things | `src/studio/names.ts` | |
 | The server behind it | `src/studio/serve.ts` | |
 | Every change as a named step; undo, redo, discard | `src/studio/ops.ts`, `journal.ts` | [Operations](formats.md#operations-and-the-journal-srcstudio) |

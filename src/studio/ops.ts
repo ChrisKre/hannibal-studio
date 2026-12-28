@@ -646,6 +646,17 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lo
     throw e instanceof Refused ? e : new Refused(`${op.op}: ${(e as Error).message}`);
   }
   const changes = Object.keys(work).flatMap((id) => diff(id, before[id], work[id]));
+  // `nearer` is the owner's yes to one shot; no agent gives it or words it anew.
+  const allowed = (f: SceneFile) => (f.camera ?? []).flatMap((k) => (k.nearer ? [k.nearer] : [])).sort();
+  if (who === "agent")
+    for (const id of Object.keys(work)) {
+      const had = allowed(before[id]!);
+      for (const yes of allowed(work[id]!)) {
+        const i = had.indexOf(yes);
+        if (i < 0) throw new Refused(`${op.op} ${id}: only the owner allows a shot nearer than usual ("nearer")`);
+        had.splice(i, 1);
+      }
+    }
   if (who === "agent")
     for (const c of changes) {
       const by = lockedBy(before[c.scene], c.path, c.old);

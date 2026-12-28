@@ -5,6 +5,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { resolve, type SceneFile, type Script } from "../src/scene/model.ts";
+import { nearShot } from "../src/scene/near-shot.ts";
 import { nearFights, PACE, paceProblems, paceSpans } from "../src/scene/pace-check.ts";
 
 const script = {
@@ -48,4 +49,19 @@ test("Pace: a fight seen from nearer than 4 km is named, one from 4 km is not", 
   assert.deepEqual(nearFights(fight(1.9, { nearer: "test" }, "men")), [], "real men, and somebody allowed it");
   assert.equal(nearFights(fight(1.9, { nearer: "test" })).length, 1, "only for real men");
   assert.equal(nearFights(fight(1.9, {}, "men")).length, 1, "only where somebody allowed it");
+});
+
+test("Pace: before a near shot is written it is known whether the owner must be asked, whether men are missing, and whether the next key must cut", () => {
+  const shot = (keys: object[], look = "men") => resolve({ ...scene([{ at: "eins", line: [[0, 0], [0, 0]], alpha: 1 }]), camera: keys, troops: [{ at: "eins", look }],
+    battles: [{ id: "b", from: "eins", at: [0, 0], ahead: 0, assume: "test", units: [{ id: "u", group: "heer", blocks: 4, files: 2, at: [0, 0] }], steps: [] }] } as unknown as SceneFile, script, null);
+  const [wide, near, out] = [{ at: "eins", look: [0, 0], width_km: 5 }, { at: "eins +1", look: [0, 0], width_km: 2 }, { at: "eins +3", look: [0, 0], width_km: 5 }];
+  const said = (s: ReturnType<typeof shot>) => { const n = nearShot(s, 1); return [n.ask && Number(n.ask.t.toFixed(1)), Boolean(n.other), n.cut]; };
+  assert.deepEqual(said(shot([wide, near, out])), [1, false, false]);
+  assert.deepEqual(said(shot([wide, near, { ...out, seconds: 2 }])), [1, false, true]);
+  assert.deepEqual(said(shot([wide, { ...near, nearer: "yes" }, out])), [null, false, false]);
+  assert.deepEqual(said(shot([wide, near, out], "mass")), [1, true, false]);
+  assert.deepEqual(said(shot([wide, { ...near, width_km: 4 }, out])), [null, false, false]);
+  // With the yes and the cut the check has nothing left to say.
+  assert.deepEqual(nearFights(shot([wide, { ...near, nearer: "yes" }, out])), []);
+  assert.equal(nearFights(shot([wide, { ...near, nearer: "yes" }, { ...out, seconds: 2 }])).length, 1);
 });
