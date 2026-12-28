@@ -38,8 +38,8 @@ const battle: Battle = {
   units: [{ id: "r", group: "rom", blocks: 25, files: 5, at: at(0, -7), facing: 0 }, { id: "g", group: "gallier", blocks: 25, files: 5, at: at(0, 4), facing: 180 }],
   steps: [], meet: [{ units: ["r"], on: ["g"], contact: "a +13" }], ends: [{ units: ["g"], at: "a +30", how: "flee" }],
 };
-const load = () => resolve({
-  format: 1, title: "t", script: "t", stage: "toy", timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "t" }, camera: [{ at: "a", look: [0, 0], width_km: 4 }], texts: [], battles: [structuredClone(battle)],
+const load = (other: Partial<Battle> = {}) => resolve({
+  format: 1, title: "t", script: "t", stage: "toy", timing: { words_per_minute: 120, pause: 0.5, tail: 1, how: "t" }, camera: [{ at: "a", look: [0, 0], width_km: 4 }], texts: [], battles: [{ ...structuredClone(battle), ...other }],
   groups: [["rom", "rome"], ["gallier", "gauls"]].map(([id, side]) => ({ id, element: "counter.foot", side, count: 1, basis: "source", keys: [{ at: "a", points: [[0, 0]], alpha: 1 }] })),
 } as unknown as SceneFile, script, null);
 const plain: Footing = { height: () => 0, shore: () => 5000 };
@@ -69,4 +69,13 @@ test("Both sides fight: who is struck fights as well as who struck; the blocks' 
   assert.ok(["rom", "gallier"].every((g) => war(g, 20).every((v) => v === 1) && war(g, 5).every((v) => v === 0)));
   assert.ok(battleBlocks(s, plain, 20).every((q) => q.act!.then === undefined));
   assert.equal(fighters(s, 20).length, battleBlocks(s, plain, 20, "men").length);
+});
+
+test("Who has no standing foe near him any more stops striking; without a version the struck side fights too", () => {
+  const war = (s: ReturnType<typeof load>, g: string, t: number) => Math.max(...battleBlocks(s, plain, t).filter((q) => q.of.startsWith(g) && !q.fallen).map((q) => q.act!.war));
+  const s = load();
+  assert.equal(war(s, "rom", 29), 1);
+  assert.equal(war(s, "rom", 33), 0, "the Gauls ran at 30");
+  const old = load({ version: undefined, meet: undefined, ends: undefined, steps: [{ at: "a", units: ["r"], do: "attack", on: ["g"] }] } as unknown as Partial<Battle>);
+  assert.deepEqual(["rom", "gallier"].map((g) => war(old, g, 25)), [1, 1]);
 });

@@ -97,6 +97,7 @@ Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [rend
 | Goes sideways | Turns towards his way, in a fight only a little | Up to four fifths of the turn |
 | Turns on its spot | Follows it and does not turn by himself | |
 | Fights in the front row | Goes at the foe and comes back, now one man, now the next. Both sides do it, whoever struck first | About half his room |
+| Has no standing foe within 6 block lengths any more | Lowers his weapon and stops striking | Full up to 3 lengths, then less |
 | Falls | Falls one after the other | Within 2.2 seconds |
 | Flees | Sets off when he sees the others run, and leaves his row | Up to 2.2 seconds later, up to 1.5 places aside |
 
