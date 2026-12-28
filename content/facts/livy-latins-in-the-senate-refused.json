@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that when the senate had to be filled up, Spurius Carvilius proposed to give citizenship to two senators from each Latin people and take them in; the hall roared with anger, Manlius said that a man still lived of the family whose consul had once threatened to kill any Latin he saw there, and Fabius asked that the words be hushed up as if never spoken",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-22",
+      "words": "ex singulis populis Latinorum binis senatoribus, quibus patres Romani censuissent, civitas daretur"
+    },
+    {
+      "source": "livy-latin-23-22",
+      "words": "quem Latinum in curia vidisset eum sua manu se interfecturum"
+    },
+    {
+      "source": "livy-latin-23-22",
+      "words": "pro non dicto habendum esse"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A proposal that the senate wants never to have heard",
+  "status": "compared",
+  "compared": {
+    "hash": "05373c0a33ed95aaaa7e13e5ed47ca8a4958c5ecdae9715acdc5258973eea414"
+  }
+}

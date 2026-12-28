@@ -1,0 +1,34 @@
+{
+  "title": "The Scipios keep Hasdrubal in Spain",
+  "facts": [
+    "livy-hasdrubal-ordered-to-italy",
+    "livy-hibera-the-centre-gives-way",
+    "livy-hibera-keeps-hasdrubal-out"
+  ],
+  "who": [
+    "hasdrubal-barca",
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-hibera-keeps-hasdrubal-out"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-battle"
+  ],
+  "topics": [
+    "spain",
+    "battles"
+  ]
+}

@@ -8,16 +8,37 @@
   },
   "question": "Warum verbündet sich Makedonien mit Hannibal, und was bringt es ihm?",
   "events": [
-    "alliance-with-philip"
+    "marcellus-gives-up-the-consulship",
+    "xenophanes-passes-the-roman-lines",
+    "alliance-with-philip",
+    "philips-envoys-caught",
+    "mago-sent-to-spain-215",
+    "gracchus-at-hamae",
+    "hannibal-besieges-cumae",
+    "marcellus-wins-at-nola-again",
+    "duel-before-capua"
   ],
   "threads": [
     "allies-change-sides"
   ],
   "gaps": [
-    "What came of the alliance (the First Macedonian War): no facts yet. A thin episode: maybe merge"
+    "What came of the alliance after 215 (the First Macedonian War): no facts yet"
   ],
   "seen": {
     "outline": [
+      "livy-cumae-burns-the-tower",
+      "livy-gracchus-strikes-at-hamae",
+      "livy-magos-army-sent-to-spain",
+      "livy-marcellus-steps-down-as-consul",
+      "livy-nola-second-year",
+      "livy-philip-loses-a-summer",
+      "livy-philip-treaty-terms",
+      "livy-philips-envoys-caught-at-sea",
+      "livy-rome-sends-a-fleet-against-philip",
+      "livy-samnites-complain-to-hannibal",
+      "livy-taurea-and-asellus",
+      "livy-xenophanes-fools-the-praetor",
+      "polybius-philip-treaty-after-victory",
       "treaty-with-philip"
     ]
   }

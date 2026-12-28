@@ -1,0 +1,31 @@
+{
+  "claim": "In the treaty text that Polybius gives, victory does not end Rome: if Hannibal makes terms with the Romans, they shall not make war on Philip, shall give up Corcyra, Apollonia, Epidamnus and other places, and if they ever make war on either side, the partners help each other",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "if Hannibal shall deem it right to make terms with the Romans, these terms shall include the same friendship with you"
+    },
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "the Romans not to be allowed to make war on you"
+    },
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "not to have power over Corcyra, Apollonia, Epidamnum"
+    },
+    {
+      "source": "polybius-shuckburgh-7-9",
+      "words": "If the Romans ever make war on you or on us we will aid each other in such war"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "In Polybius' text, Rome is still there after Hannibal's victory",
+  "status": "compared",
+  "disputed_by": [
+    "livy-philip-treaty-terms"
+  ],
+  "compared": {
+    "hash": "4a6b31ff89cc4f7ee43b5fadf074b083bf3f82697787a01a3ddfd425582b32ae"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the captured letters worried the senate, since Rome could hardly bear the war with Carthage, yet it decided to keep the enemy away from Italy by attacking first: fifty-five ships at Tarentum were to guard the coast and look into Philip's plans, and if they were true, Laevinus was to keep the king in his own kingdom",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-38",
+      "words": "quanta vix tolerantibus Punicum bellum Macedonici belli moles instaret"
+    },
+    {
+      "source": "livy-latin-23-38",
+      "words": "quem ad modum ultro inferendo bello averterent ab Italia hostem"
+    },
+    {
+      "source": "livy-latin-23-38",
+      "words": "quinquaginta quinque navium classe non tueri modo Italiae oram sed explorare de Macedonico bello"
+    },
+    {
+      "source": "livy-latin-23-38",
+      "words": "daretque operam ut Philippum in regno contineret"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Rome can hardly bear one war, and prepares for a second",
+  "status": "compared",
+  "compared": {
+    "hash": "13bf5a637320fe1ab0771a4bdfc2013de442777535d8a93d0adbf0a4a8b806e6"
+  }
+}

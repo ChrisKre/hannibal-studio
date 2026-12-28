@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says envoys of Petelia, the one Bruttian town still true to Rome, begged for help and wept in the entrance of the senate house; the senate had to admit that it could no longer protect allies so far away and told them to look after themselves, and the town chose to strengthen its walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-20",
+      "words": "Petelinos, qui uni ex Bruttiis manserant in amicitia Romana"
+    },
+    {
+      "source": "livy-latin-23-20",
+      "words": "fateri coacti nihil iam longinquis sociis in se praesidii esse"
+    },
+    {
+      "source": "livy-latin-23-20",
+      "words": "ut convectis omnibus ex agris urbem ac muros firmarent"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome tells a loyal town: we cannot help you",
+  "status": "compared",
+  "compared": {
+    "hash": "fdbed31152df9218a79a0bed32b3db9aa4d43a7aa0cb19f102c75ba2e5ce0cf2"
+  }
+}

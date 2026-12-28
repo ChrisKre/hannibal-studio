@@ -1,0 +1,36 @@
+{
+  "claim": "Livy says Marcellus beat Hannibal before Nola again, a year after the first time, killing more than five thousand and losing fewer than a thousand; two days later 272 horsemen, Numidians and Spaniards, went over to him, and they served Rome well and were given land after the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-46",
+      "words": "hostium plus quinque milia caesa eo die"
+    },
+    {
+      "source": "livy-latin-23-46",
+      "words": "Romanorum minus mille interfecti"
+    },
+    {
+      "source": "livy-latin-23-46",
+      "words": "tertio post die"
+    },
+    {
+      "source": "livy-latin-23-46",
+      "words": "ducenti septuaginta duo equites, mixti Numidae et Hispani, ad Marcellum transfugerunt"
+    },
+    {
+      "source": "livy-latin-23-46",
+      "words": "ager Hispanis in Hispania et Numidis in Africa post bellum virtutis causa datus est"
+    },
+    {
+      "source": "livy-latin-23-45",
+      "words": "pulsis priore anno ab Nola ab eodem se duce"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Horsemen of Hannibal ride over to Marcellus",
+  "status": "compared",
+  "compared": {
+    "hash": "6be403c15e0af1f1dae5e1434555a9f21607cf28f275bbde6975ddf42c58f137"
+  }
+}

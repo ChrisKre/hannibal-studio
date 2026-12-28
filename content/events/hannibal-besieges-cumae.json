@@ -1,0 +1,30 @@
+{
+  "title": "Hannibal fails before Cumae",
+  "facts": [
+    "livy-cumae-burns-the-tower"
+  ],
+  "who": [
+    "hannibal",
+    "tiberius-gracchus"
+  ],
+  "where": {
+    "place": "cumae",
+    "sure": "stated",
+    "from": [
+      "livy-cumae-burns-the-tower"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gracchus-at-hamae"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

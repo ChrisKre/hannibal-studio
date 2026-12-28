@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Tiberius Sempronius Gracchus, forbidden to fight while the dictator was away, floated jars of grain down the Volturnus to starving Casilinum for three nights, until high water washed them against the bank Hannibal's men were guarding; after that the Romans poured nuts into the river, which the garrison caught with hurdles",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-19",
+      "words": "praedictum erat dictatoris ne quid absente eo rei gereret"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "dolia medio missa amni defluxerunt"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "id postero quoque die ac tertio factum est"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "transverso vertice dolia impulit ad ripam quam"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "nuces tamen fusae ab Romanis castris, cum medio amni ad Casilinum defluerent, cratibus excipiebantur"
+    }
+  ],
+  "when": "winter 216/215 BC",
+  "hook": "Grain in jars, then nuts, drift down the river to a starving town",
+  "status": "compared",
+  "compared": {
+    "hash": "e56c27ae4c35abf2c580dfd67e55c5b49f1a360aa436fe396dc8e338d2dbf551"
+  }
+}

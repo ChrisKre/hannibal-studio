@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says the Romans gave up their siege of Hibera, near the Ebro, to face Hasdrubal; in the battle he put his Spaniards in the centre, Carthaginians on the right and Africans on the left; the Spaniards, who would rather lose in Spain than win their way to Italy, gave way almost at once, and the Romans in the middle then beat back both wings",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-28",
+      "words": "urbem a propinquo flumine Hiberam appellatam"
+    },
+    {
+      "source": "livy-latin-23-29",
+      "words": "Hasdrubal mediam aciem Hispanis firmat; in cornibus, dextro Poenos locat, laevo Afros mercennariorumque auxilia"
+    },
+    {
+      "source": "livy-latin-23-29",
+      "words": "qui vinci in Hispania quam victores in Italiam trahi malebant"
+    },
+    {
+      "source": "livy-latin-23-29",
+      "words": "satis virium ad dimovenda hostium cornua habuit"
+    },
+    {
+      "source": "livy-latin-23-28",
+      "words": "ita iam coepta obsidio omissa ab Romanis est et in ipsum Hasdrubalem versum bellum"
+    }
+  ],
+  "hook": "Hasdrubal's centre would rather lose than march to Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "b939845ca1a5e555d4947f7e046c9dfde0b96d514f85cf945977bcc2212e4741"
+  }
+}

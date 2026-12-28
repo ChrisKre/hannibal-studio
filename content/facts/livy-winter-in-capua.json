@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Hannibal's army spent most of the winter under roofs in Capua, and that sleep, wine, feasts, women, baths and idleness made the men so soft that they were never the same again; he reports that experts in war thought this a worse mistake than not marching on Rome after Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-18",
+      "words": "ibi partem maiorem hiemis exercitum in tectis habuit"
+    },
+    {
+      "source": "livy-latin-23-18",
+      "words": "somnus enim et vinum et epulae et scorta balineaque et otium"
+    },
+    {
+      "source": "livy-latin-23-18",
+      "words": "maiusque id peccatum ducis apud peritos artium militarium haberetur quam quod non ex Cannensi acie protinus ad urbem Romanam duxisset"
+    }
+  ],
+  "when": "winter 216/215 BC",
+  "hook": "Livy blames the soft beds of Capua",
+  "status": "compared",
+  "compared": {
+    "hash": "0cc9c4250ccf213ea2e9f21053ce7e38f18689f471cc5c721e86d25920a6e99b"
+  }
+}

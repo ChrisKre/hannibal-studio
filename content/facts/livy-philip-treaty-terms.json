@@ -1,0 +1,27 @@
+{
+  "claim": "Livy gives the treaty of Philip and Hannibal like this: Philip would cross to Italy with as large a fleet as he could, perhaps two hundred ships; all Italy with Rome itself would go to Carthage and Hannibal; then they would sail to Greece and make war on whomever the king chose",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-33",
+      "words": "ut Philippus rex quam maxima classe—ducentas autem naves videbatur effecturus—in Italiam traiceret"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "Italia omnis cum ipsa urbe Roma Carthaginiensium atque Hannibalis esset praedaque omnis Hannibali cederet"
+    },
+    {
+      "source": "livy-latin-23-33",
+      "words": "perdomita Italia navigarent in Graeciam bellumque cum quibus regi placeret gererent"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "In Livy, the treaty shares out Italy and Greece",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-philip-treaty-after-victory"
+  ],
+  "compared": {
+    "hash": "cd88723dd53a20a50c97d146e93b95c5411114d5357689d88007d4150bc794c9"
+  }
+}

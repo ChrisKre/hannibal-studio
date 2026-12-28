@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Casilinum",
+  "names": {
+    "livy": "Casilinum"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "A garrison of Rome's allies held it against Hannibal (Livy 23.17); on Rome's side by the common reading."
+  }
+}

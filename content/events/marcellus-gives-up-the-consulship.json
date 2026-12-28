@@ -1,0 +1,24 @@
+{
+  "title": "Marcellus steps down as consul",
+  "facts": [
+    "livy-marcellus-steps-down-as-consul"
+  ],
+  "who": [
+    "marcellus",
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "litana-ambush"
+  ],
+  "topics": [
+    "rome",
+    "religion"
+  ]
+}

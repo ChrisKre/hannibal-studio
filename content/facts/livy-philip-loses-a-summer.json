@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says one of the captured ships escaped to Philip and told him that his envoys were taken; not knowing what had been agreed, he sent a second embassy, which got through and back, but the summer was over before the king could do anything",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-39",
+      "words": "ad Philippum captiva navis una, ex iis quae Romam missae erant, ex cursu refugit"
+    },
+    {
+      "source": "livy-latin-23-39",
+      "words": "ignarus rex quae cum Hannibale legatis suis convenissent"
+    },
+    {
+      "source": "livy-latin-23-39",
+      "words": "prius se aestas circumegit quam movere ac moliri quicquam rex posset"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "One captured ship costs the king a whole summer",
+  "status": "compared",
+  "compared": {
+    "hash": "0858e7768c2e9c7d3e0d4029d5b380c59310ceedb3534f226a6e9e811c7f3df6"
+  }
+}

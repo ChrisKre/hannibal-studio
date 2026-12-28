@@ -1,0 +1,8 @@
+{
+  "event": "rome-fills-its-senate",
+  "hash": "8af2b5d06fd59727ef4b13f72a9ea743dd470025a0382a81db90a21278d9fbc6",
+  "verdict": "supported",
+  "reason": "23.22 [10]-[11] has the consul return to Rome to name the dictator, and 23.23 [5]-[7] fills the senate; the date is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

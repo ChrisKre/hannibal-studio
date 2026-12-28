@@ -1,0 +1,9 @@
+{
+  "fact": "livy-buteo-fills-the-senate",
+  "hash": "eb956ea7a9184ae98cedfa324f6859efb68262b16e3b24cc0fd06c30403df956",
+  "verdict": "supported",
+  "reason": "23.22 [10]-[11] and 23.23 [1]-[8] give the appointment to fill the senate, his objections, nobody removed, the order of choice, 177 men, and the immediate resignation into the crowd.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

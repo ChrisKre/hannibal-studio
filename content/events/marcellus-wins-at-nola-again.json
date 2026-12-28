@@ -1,0 +1,31 @@
+{
+  "title": "Marcellus beats Hannibal before Nola again",
+  "facts": [
+    "livy-samnites-complain-to-hannibal",
+    "livy-nola-second-year"
+  ],
+  "who": [
+    "marcellus",
+    "hannibal"
+  ],
+  "where": {
+    "place": "nola",
+    "sure": "stated",
+    "from": [
+      "livy-nola-second-year"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-besieges-cumae"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

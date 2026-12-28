@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Marcus Fabius Buteo, named dictator only to fill the senate, disapproved of his own appointment; he struck nobody off, chose 177 new senators, former magistrates first and then men with spoils of the enemy at home or a civic crown, laid down his office at once and mixed with the crowd as a private man",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-23",
+      "words": "probare se dixit, neque dictatorem sine magistro equitum"
+    },
+    {
+      "source": "livy-latin-23-23",
+      "words": "qui spolia ex hoste fixa domi haberent aut civicam coronam accepissent"
+    },
+    {
+      "source": "livy-latin-23-23",
+      "words": "ita centum septuaginta septem cum ingenti adprobatione hominum in senatum lectis, extemplo se magistratu abdicavit"
+    },
+    {
+      "source": "livy-latin-23-22",
+      "words": "M. Fabium Buteonem ex senatus consulto sine magistro equitum dictatorem in sex menses dixit"
+    },
+    {
+      "source": "livy-latin-23-22",
+      "words": "dictatorem , qui censor ante fuisset vetustissimusque ex iis qui viverent censoriis esset, creari placuit qui senatum legeret"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A dictator for one task, who then walks off into the crowd",
+  "status": "compared",
+  "compared": {
+    "hash": "d99cff47195cec9e4aa2db1a3c2999b07df29f6dab0b4af76a93300c30d70453"
+  }
+}

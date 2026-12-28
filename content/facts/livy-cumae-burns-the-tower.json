@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Hannibal brought a great wooden tower up to Cumae; Gracchus built a higher one on the wall, set the enemy's tower on fire with torches and broke out of two gates at once, and Hannibal, who could not draw him into open battle the next day, went back to his camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-37",
+      "words": "adversus ligneam ingentem admotam urbi turrem aliam ex ipso muro excitavit consul Romanus, aliquanto altiorem"
+    },
+    {
+      "source": "livy-latin-23-37",
+      "words": "facibus ardentibus plurimum simul ignem coniecerunt"
+    },
+    {
+      "source": "livy-latin-23-37",
+      "words": "eruptio ex oppido simul duabus portis stationes hostium fudit fugavitque in castra"
+    },
+    {
+      "source": "livy-latin-23-37",
+      "words": "ad Tifata redit infecta re"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Tower against tower at Cumae, until Hannibal's burns",
+  "status": "compared",
+  "compared": {
+    "hash": "6b1cbc9774fb766d8d593dadd2525e0e64663540b8ec8355af87866638af455a"
+  }
+}

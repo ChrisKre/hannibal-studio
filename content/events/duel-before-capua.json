@@ -1,0 +1,26 @@
+{
+  "title": "Two horsemen and a sunken road",
+  "facts": [
+    "livy-taurea-and-asellus"
+  ],
+  "who": [
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-taurea-and-asellus"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-wins-at-nola-again"
+  ]
+}

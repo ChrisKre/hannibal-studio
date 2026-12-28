@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Cumae",
+  "names": {
+    "livy": "Cumae"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "It refused to leave Rome and warned the consul Gracchus (Livy 23.35)."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the Boii carried the head of the dead Postumius to their holiest temple, cleaned it, covered the skull with gold and used it as a vessel for sacred drink offerings and as a cup for the priests",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-24",
+      "words": "caputque praecisum ducis Boii ovantes templo quod sanctissimum est apud eos intulere"
+    },
+    {
+      "source": "livy-latin-23-24",
+      "words": "calvam auro caelavere, idque sacrum vas iis erat quo sollemnibus libarent poculumque idem sacerdotibus esset ac templi antistitibus"
+    }
+  ],
+  "when": "winter 216/215 BC",
+  "hook": "A Roman general's skull becomes a golden cup",
+  "status": "compared",
+  "compared": {
+    "hash": "d9c65d7f2f379e148a1c9852d7c0bd4fa69b4d8e28738a25e15492bf61093eae"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the ship that carried Philip's envoys home, with three envoys of Hannibal, was caught by the Roman fleet off Calabria; Xenophanes tried his lie again, but the dress, manners and speech of the Carthaginians gave them away, and Hannibal's letter and the treaty were found",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-34",
+      "words": "Gisgo et Bostar et Mago"
+    },
+    {
+      "source": "livy-latin-23-34",
+      "words": "conspecti a classe Romana sunt quae praesidio erat Calabriae litoribus"
+    },
+    {
+      "source": "livy-latin-23-34",
+      "words": "Punicus cultus habitusque suspectos legatos fecit Hannibalis interrogatosque sermo prodidit"
+    },
+    {
+      "source": "livy-latin-23-34",
+      "words": "litterae quoque ab Hannibale ad Philippum inventae et pacta inter regem Macedonum Poenumque ducem"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "The same lie does not work twice",
+  "status": "compared",
+  "compared": {
+    "hash": "affb67426a4bf332bed8d0613568dd5b59f28524e2ce16c83b19bff5280b2071"
+  }
+}

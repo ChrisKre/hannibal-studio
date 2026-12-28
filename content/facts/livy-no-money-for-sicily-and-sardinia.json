@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the commanders in Sicily and Sardinia wrote that pay and grain were missing, and Rome answered that it had nothing to send; Titus Otacilius got money and six months of grain from King Hiero, and the allied towns of Sardinia helped the commander there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-21",
+      "words": "responsum utrique non esse unde mitteretur"
+    },
+    {
+      "source": "livy-latin-23-21",
+      "words": "T. Otacilius ad unicum subsidium populi Romani, Hieronem, legatos cum misisset, in stipendium quanti argenti opus fuit et sex mensum frumentum accepit"
+    },
+    {
+      "source": "livy-latin-23-21",
+      "words": "Cornelio in Sardinia civitates sociae benigne contulerunt"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Rome cannot pay its armies, so a king does",
+  "status": "compared",
+  "compared": {
+    "hash": "9307636bbff794c7d47f0721cdf16a319e38cc4777324ca78f86e68e2ed46081"
+  }
+}

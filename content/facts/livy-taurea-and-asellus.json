@@ -1,0 +1,28 @@
+{
+  "claim": "Livy tells that the Campanian horseman Cerrinus Vibellius Taurea challenged the Roman Claudius Asellus to single combat before Capua, then proposed to fight down in a sunken road; Asellus rode in at once, Taurea stayed out with a joke that became a country proverb",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-46",
+      "words": "ubi esset Claudius Asellus quaesivit"
+    },
+    {
+      "source": "livy-latin-23-47",
+      "words": "nisi e campo in cavam hanc viam demittimus equos"
+    },
+    {
+      "source": "livy-latin-23-47",
+      "words": "dicto prope citius equum in viam Claudius deiecit"
+    },
+    {
+      "source": "livy-latin-23-47",
+      "words": "quae vox in rusticum inde proverbium prodita est"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "The loudest rider of Capua stays out of the ditch",
+  "status": "compared",
+  "compared": {
+    "hash": "2f3f9068bb4d3b886a9a47f67fce780ef579f4697e7fd21b4ee209cf7cafc5bc"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the men in Casilinum chewed straps and shield leather and ate mice, herbs and roots; when they sowed turnip seed under the walls, Hannibal asked whether he was to sit there until it came up, and agreed to let them go for seven ounces of gold a man; of 570 men fewer than half had died",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-19",
+      "words": "detractasque scutis pelles, ubi fervida mollissent aqua, mandere conarentur nec muribus aliove animali abstinerent"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "raporum semen iniecerunt, ut Hannibal eone usque dum ea nascuntur ad Casilinum sessurus sum? exclamaret"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "septunces auri in singulos pretium convenit"
+    },
+    {
+      "source": "livy-latin-23-19",
+      "words": "ex quingentis septuaginta qui in praesidio fuerunt minus dimidium ferrum famesque absumpsit"
+    }
+  ],
+  "when": "winter 216/215 BC",
+  "hook": "Turnip seed tells Hannibal that the garrison means to stay",
+  "status": "compared",
+  "compared": {
+    "hash": "01a5e1f494b0dc466d6ecd34695bed3852afac2cc753ef03c93962042dca725a"
+  }
+}

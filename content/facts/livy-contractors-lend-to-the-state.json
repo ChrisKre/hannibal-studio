@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the Scipios wrote that their army in Spain lacked money, clothes and grain, and the treasury was empty; three companies, nineteen men in all, supplied everything on credit, asking to be free of army service and to have the state bear the risk of enemy and storm for the cargoes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-48",
+      "words": "pecuniam in stipendium vestimentaque et frumentum exercitui et sociis navalibus omnia deesse"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "tres societates aderant hominum undeviginti"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "unum ut militia vacarent"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "ab hostium tempestatisque vi publico periculo essent"
+    },
+    {
+      "source": "livy-latin-23-49",
+      "words": "privataque pecunia res publica administrata est"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Nineteen businessmen pay for the war in Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "bf5c0e9a7fd87cbe006d5ea46170164a1df00dd87d7565e324f29d00b696fe69"
+  }
+}

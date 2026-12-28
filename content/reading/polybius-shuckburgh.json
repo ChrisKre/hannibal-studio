@@ -351,6 +351,17 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "7.9": {
+      "date": "2026-12-28",
+      "hash": "4bda704c8ffbc347e4979e90ec19a0a8fa1a32341dd5f13edeb17a5f848cb9fb",
+      "facts": [
+        "polybius-philip-treaty-after-victory"
+      ],
+      "covered": [
+        "treaty-with-philip"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

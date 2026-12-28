@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Mago was about to bring twelve thousand foot, fifteen hundred horse, twenty elephants and a thousand talents of silver to Italy when news of the defeat in Spain came to Carthage; with his fleet and troops he was sent to Spain instead",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-32",
+      "words": "duodecim milia peditum et mille quingentos equites, viginti elephantos, mille argenti talenta in Italiam transmissurus erat"
+    },
+    {
+      "source": "livy-latin-23-32",
+      "words": "nuntius adfertur in Hispania rem male gestam"
+    },
+    {
+      "source": "livy-latin-23-32",
+      "words": "Magonem cum classe sua copiisque in Hispaniam mittunt"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "The army meant for Hannibal sails to Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "baec49598ac67f1e9e553d9ff5d15d60978af1682ba8ead2e7ddf02ae43f90c1"
+  }
+}

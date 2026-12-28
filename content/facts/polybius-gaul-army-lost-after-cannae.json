@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that only a few days after Cannae, while the city was still in terror, the army sent into Gaul under the praetor was ambushed by the Celts and destroyed to the last man",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-118",
+      "words": "was utterly annihilated by the Celts"
+    },
+    {
+      "source": "polybius-shuckburgh-3-118",
+      "words": "fell unexpectedly into an ambush and perished"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A few days after Cannae, the next Roman army is gone",
+  "status": "compared",
+  "disputed_by": [
+    "livy-litana-the-falling-forest"
+  ],
+  "compared": {
+    "hash": "63fdc594e62f2a10f4698656769d7f36778c3a0c84286acb2eb4456b66d1846e"
+  }
+}

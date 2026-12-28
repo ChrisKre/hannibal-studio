@@ -1061,6 +1061,290 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.18": {
+      "date": "2026-12-28",
+      "hash": "219221816d964a5af9d26d0c25b85b8b13fee60c7707b00c8183183ff520590e",
+      "facts": [
+        "livy-casilinum-throws-hannibal-back",
+        "livy-winter-in-capua"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.19": {
+      "date": "2026-12-28",
+      "hash": "c88d87c1962ded4bffc851c15dfa6f4bfe65ebbab925cc93b80b388e2593e212",
+      "facts": [
+        "livy-casilinum-ransomed",
+        "livy-jars-and-nuts-to-casilinum"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.20": {
+      "date": "2026-12-28",
+      "hash": "32203abfd280b0860aaf29f9385c4ffa5789e8f9310520c6eb7e1fda289282c0",
+      "facts": [
+        "livy-petelia-begs-in-vain",
+        "livy-praenestines-refuse-citizenship"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.21": {
+      "date": "2026-12-28",
+      "hash": "9d20017510d82aa8b006aa176d0182182fb477793c84eda1529dcf4442a38178",
+      "facts": [
+        "livy-no-money-for-sicily-and-sardinia"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.22": {
+      "date": "2026-12-28",
+      "hash": "711e6346b7f7c3068679a930c734b09e8fdbc14db4b55ca476b5e3758d035e56",
+      "facts": [
+        "livy-buteo-fills-the-senate",
+        "livy-latins-in-the-senate-refused"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.23": {
+      "date": "2026-12-28",
+      "hash": "90fa745a63abb004adaf9aa413165b3464af4998e0f8b799399b8b205286bbf2",
+      "facts": [
+        "livy-buteo-fills-the-senate"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.24": {
+      "date": "2026-12-28",
+      "hash": "308d354fc30906688260d850127416fce3e161115606fa8887a8489c50308942",
+      "facts": [
+        "livy-litana-the-falling-forest",
+        "livy-postumius-skull-cup"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.25": {
+      "date": "2026-12-28",
+      "hash": "29de6835e43b5db6c75830a2fad52443c4b8b61ea372c1de146157ae99167b55",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.26": {
+      "date": "2026-12-28",
+      "hash": "9634be3a5caa5b46c9335a3afbb3b869f682c3be6ae81f31475e98f7769f964c",
+      "facts": [],
+      "covered": [],
+      "note": "The revolt of the Tartessians against Hasdrubal is not written yet: no episode needs it now (#552)."
+    },
+    "23.27": {
+      "date": "2026-12-28",
+      "hash": "5eb8d8ac37bdd17e67a88551fb1effdb97aee02d392e1315911d949cf9fe8f66",
+      "facts": [
+        "livy-hasdrubal-ordered-to-italy"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.28": {
+      "date": "2026-12-28",
+      "hash": "b52147cb6ae5d2c77191a3bf122fc268ff2ebec12d6d2bde8d40d84499854b7a",
+      "facts": [
+        "livy-hibera-the-centre-gives-way"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.29": {
+      "date": "2026-12-28",
+      "hash": "4500da5857937c757a116163ad0afca95dba78aa0088d7e2ec7420de0e6af35f",
+      "facts": [
+        "livy-hibera-keeps-hasdrubal-out",
+        "livy-hibera-the-centre-gives-way"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.31": {
+      "date": "2026-12-28",
+      "hash": "c93c9c9464a745deac05acf3912d439b73e3abe769d359501ecac99eb23b9899",
+      "facts": [
+        "livy-marcellus-steps-down-as-consul"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.32": {
+      "date": "2026-12-28",
+      "hash": "c77b52c29d972796da31fa1def755fb288c650ad519dcbb4f278ea0a43a2597a",
+      "facts": [
+        "livy-magos-army-sent-to-spain"
+      ],
+      "covered": [
+        "livy-sardinians-call-carthage"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.33": {
+      "date": "2026-12-28",
+      "hash": "5af035be9f66e1d5b45804b4b034feff357bc7918e6c7afd8855c70c48aa5861",
+      "facts": [
+        "livy-philip-treaty-terms",
+        "livy-xenophanes-fools-the-praetor"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.34": {
+      "date": "2026-12-28",
+      "hash": "3d8429bbb76fb4add35acddd6d7b4dd7a350d1a54583ab40ea603faa88fe2b9b",
+      "facts": [
+        "livy-philips-envoys-caught-at-sea"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.35": {
+      "date": "2026-12-28",
+      "hash": "eccdb53144f80687719b59ae07b8736afc09606f03139f4ace1a1be72a00dcbf",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.36": {
+      "date": "2026-12-28",
+      "hash": "9fa18bd950b784c33e0fdb30fa5452b7b348d8ac8406b6795ffa0f0adb72e8b9",
+      "facts": [
+        "livy-gracchus-strikes-at-hamae"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.37": {
+      "date": "2026-12-28",
+      "hash": "f90c22050a373090efd9ab5db02905c695073b5bab9c1a97a9ed787b0c2718f4",
+      "facts": [
+        "livy-cumae-burns-the-tower"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.38": {
+      "date": "2026-12-28",
+      "hash": "b41906af691802ebebed98e9743a64216e978be497cbe3b5e51a37fe21093f8d",
+      "facts": [
+        "livy-rome-sends-a-fleet-against-philip"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.39": {
+      "date": "2026-12-28",
+      "hash": "342cd43af005bf4d5782cb64b9b7482fd26bd6e2582389e8828548549d732406",
+      "facts": [
+        "livy-philip-loses-a-summer"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.40": {
+      "date": "2026-12-28",
+      "hash": "7dc14d4567b2e34925c35281580d695256ee5a4b8dabe22eadd5c9192439e144",
+      "facts": [],
+      "covered": [
+        "livy-caralis-ships-hauled-up",
+        "livy-sardinia-revolt-crushed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.41": {
+      "date": "2026-12-28",
+      "hash": "c954d8790c1f97a7bef72dd1aee9a476bcbedcc6986711d219db79655685e629",
+      "facts": [
+        "livy-samnites-complain-to-hannibal"
+      ],
+      "covered": [
+        "livy-sardinia-revolt-crushed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.42": {
+      "date": "2026-12-28",
+      "hash": "7939d65686dedb037a2f2bae7f66c4983a36559c74cfb3fabc8e1d282753d656",
+      "facts": [
+        "livy-samnites-complain-to-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.43": {
+      "date": "2026-12-28",
+      "hash": "6647d7cfff6023f1bf901b135fe5ca13e9c569e0d7b2e75c834b31ad54f470cf",
+      "facts": [],
+      "covered": [],
+      "note": "Hannibal's answer and Hanno's talk at Nola: read, no fact needed (#552)."
+    },
+    "23.44": {
+      "date": "2026-12-28",
+      "hash": "dc76cfb814b2b73ab5c94d847dc32c3e5be5cc0d681f3697741bf8cf58f2e838",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.45": {
+      "date": "2026-12-28",
+      "hash": "23ea258536b812d8fbbd8351f7ea631f91811afa8be35f129c13e7a8b6cc10e7",
+      "facts": [
+        "livy-nola-second-year"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.46": {
+      "date": "2026-12-28",
+      "hash": "289a9fef77226317423457f9030981186bfc65b483ed7905678ba08991cd5a79",
+      "facts": [
+        "livy-nola-second-year",
+        "livy-taurea-and-asellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.47": {
+      "date": "2026-12-28",
+      "hash": "f88e46a6174f8bab20ca6fde6063ca68621fad4b6238c06588f5798ed07c3ba2",
+      "facts": [
+        "livy-taurea-and-asellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.48": {
+      "date": "2026-12-28",
+      "hash": "f3589bdf537c9715618455305a1de3046d0ba863372c00d92695e15cda5579de",
+      "facts": [
+        "livy-contractors-lend-to-the-state"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "23.49": {
+      "date": "2026-12-28",
+      "hash": "b1bf52b6c077009d050966ade670eed95661340c99f6ea0f790c268578ce518a",
+      "facts": [
+        "livy-contractors-lend-to-the-state"
+      ],
+      "covered": [],
+      "note": "The contractors are written; the fights at Iliturgi and Intibili wait for the Spanish episode (#552)."
     }
   }
 }
