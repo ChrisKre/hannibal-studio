@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Romans expected to have their siege works ready against Syracuse within five days, but did not reckon with Archimedes, who had prepared defences on the land and sea sides so that the garrison had everything at hand",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "they would in five days get their works in such an advanced state"
+    },
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "they did not take into account the abilities of Archimedes"
+    },
+    {
+      "source": "polybius-shuckburgh-8-5",
+      "words": "the garrison would have everything at hand"
+    }
+  ],
+  "hook": "Five days, the Romans think, and they will be ready",
+  "status": "compared",
+  "compared": {
+    "hash": "d104a638439a66ea1a58ab91af5471099a4cf129daacc7f9ce0f17d2f1969697"
+  }
+}

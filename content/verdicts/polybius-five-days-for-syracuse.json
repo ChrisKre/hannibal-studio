@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-five-days-for-syracuse",
+  "hash": "8c71ac109a2c866fcfb75d0bd66f417f3721944f04f8ece173dbbb35d4501962",
+  "verdict": "supported",
+  "reason": "Polybius 8.5 gives five days, the misjudged Archimedes, and defences in town and seaward.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

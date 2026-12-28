@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Leontini",
+  "names": {
+    "livy": "Leontini",
+    "polybius": "Leontini"
+  },
+  "begins": {
+    "holder": "syracuse",
+    "assume": "Syracuse's king marched there with his army (Livy 24.7); part of the kingdom of Syracuse by the common reading."
+  }
+}

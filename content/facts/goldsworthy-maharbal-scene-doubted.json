@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the talk between Maharbal and Hannibal after Cannae was probably made up; he points out that Polybius does not name Maharbal in his account of the battle",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p215"
+    }
+  ],
+  "hook": "The famous rebuke to Hannibal was probably never spoken",
+  "status": "compared",
+  "compared": {
+    "hash": "6e9bc7bff3d5ca7a0bb143e99ba129969c3c7fe4ce2d9660ef07fbc66c080080"
+  }
+}

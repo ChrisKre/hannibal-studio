@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hippocrates and Epicydes, hunted by the generals of Syracuse, went to meet the army with olive branches in their hands; the first men they met were six hundred Cretans whom Hannibal had captured at Lake Trasimene and set free, and these called out that they would share their fate",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-30",
+      "words": "sescentorum Cretensium erant, qui apud Hieronymum meruerant sub eis et Hannibalis beneficium habebant, capti ad Trasumennum inter Romanorum auxilia dimissique"
+    },
+    {
+      "source": "livy-latin-24-30",
+      "words": "ramos oleae ac velamenta alia supplicum porrigentes"
+    },
+    {
+      "source": "livy-latin-24-31",
+      "words": "omnem se cum illis fortunam subituros"
+    }
+  ],
+  "hook": "Hannibal's mercy at Lake Trasimene pays off in Sicily",
+  "status": "compared",
+  "compared": {
+    "hash": "c18fb66f2544713eea8c099b9f8f602a655b1824c851a9e2193643a5c36ef011"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-iron-hand",
+  "hash": "cc1768af921e04cf1e43f51370267be2b67b5678534ab81ad34edebb39badb88",
+  "verdict": "supported",
+  "reason": "Polybius 8.8 gives hand, chain, lever, ship on stern, sudden release, and the results.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

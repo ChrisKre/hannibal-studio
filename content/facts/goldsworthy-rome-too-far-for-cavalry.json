@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Cannae lies nearly 250 miles from Rome, and that even a small body of horsemen may not have managed the way in five days",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p215"
+    }
+  ],
+  "hook": "Five days to Rome? Even horsemen may not have made it",
+  "status": "compared",
+  "compared": {
+    "hash": "cc1f5348d4d4107a9d500592e7d7fcfa5355c9f69528b90720e0e4da910bc32b"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hieronymus first agreed to share Sicily with Carthage along the river Himera, then, his head turned by Hippocrates, sent new envoys to claim the whole island; the Carthaginians saw how fickle he was, but agreed, so as not to lose their hold on Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-4",
+      "words": "so as to have the river Himera, which divides Sicily almost exactly in half, as the boundary"
+    },
+    {
+      "source": "polybius-shuckburgh-7-4",
+      "words": "saying that all Sicily belonged to him"
+    },
+    {
+      "source": "polybius-shuckburgh-7-4",
+      "words": "they assented to his demands"
+    }
+  ],
+  "hook": "First half of Sicily, then all of it",
+  "status": "compared",
+  "compared": {
+    "hash": "80b5a557357f6651f7f051a6e1a28bfdb4a411f71fd96717da274d5a2aaf3253"
+  }
+}

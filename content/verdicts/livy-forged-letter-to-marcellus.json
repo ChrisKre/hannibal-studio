@@ -1,0 +1,9 @@
+{
+  "fact": "livy-forged-letter-to-marcellus",
+  "hash": "be07b87d0acf7bec391e10d3ac3d42ebd5a8f545407bc6a8383f10ffbe6682ad",
+  "verdict": "supported",
+  "reason": "Livy 24.31.6-10 gives forged letter, its contents, rush to arms, generals' flight.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

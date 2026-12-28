@@ -1,0 +1,22 @@
+{
+  "title": "The survivors of Cannae are sent to Sicily",
+  "facts": [
+    "goldsworthy-survivors-sent-to-sicily"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-refuses-the-ransom"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

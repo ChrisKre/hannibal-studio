@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Damarata, Hiero's daughter, urged her husband Adranodorus not to give up the fortified Island of Syracuse, and reminded him of a saying of the tyrant Dionysius: that a man should leave a tyranny dragged by the feet, not sitting on a horse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-22",
+      "words": "Damarata uxor, filia Hieronis"
+    },
+    {
+      "source": "livy-latin-24-22",
+      "words": "qua pedibus tractum, non insidentem equo relinquere tyrannidem dixerit debere"
+    }
+  ],
+  "hook": "Leave power only when they drag you out by the feet",
+  "status": "compared",
+  "compared": {
+    "hash": "4c4f5107c098eab402299617643247f11146c2dfcb67b19ecee8e9d0452ab66e"
+  }
+}

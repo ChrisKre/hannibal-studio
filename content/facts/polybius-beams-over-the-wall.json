@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Archimedes had engines for every distance, holes in the wall through which archers shot, and beams that rose from behind the wall and dropped stones of up to ten talents or lumps of lead on the harps, smashing the machine and putting the ship in danger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-7",
+      "words": "catapults to suit every range"
+    },
+    {
+      "source": "polybius-shuckburgh-8-7",
+      "words": "He had pierced the wall as high as a man’s stature with numerous loop-holes"
+    },
+    {
+      "source": "polybius-shuckburgh-8-7",
+      "words": "stones weighing as much as ten talents, and others great masses of lead"
+    }
+  ],
+  "hook": "Beams swing out over the wall and drop stones on the ships",
+  "status": "compared",
+  "compared": {
+    "hash": "6a139ae1b7a177c6fc7dcd2ee113a2868fa4dc3cc5fd75828348065c3d54fb9c"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "hieronymus-killed",
-  "hash": "c9577a9fc1a5f64c61e6487069406969bcb4f0079f1ef57f44b521c026295b6d",
+  "hash": "0977e64517f8a55624bbd0cb12d3a4a69718d449867a54e12d110ca96c4e8d3c",
   "verdict": "supported",
-  "reason": "24.7 [2]-[7] tell how the king went to Leontini and was stabbed there in a narrow way on his usual route to the forum. 24.7 itself says only 'rex'; 24.4 and 24.6 in the packet identify him as the young Hieronymus of Syracuse. The date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 24.7.2-7 gives the killing at Leontini; guessed 215-214 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

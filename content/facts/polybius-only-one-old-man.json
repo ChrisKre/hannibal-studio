@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Romans were sure they could take Syracuse if only one old man were removed; while he was there they no longer dared to storm the city, and in the eight months that followed they tried everything but an assault and set out to starve it by land and sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-9",
+      "words": "if only one old man could be got rid of"
+    },
+    {
+      "source": "polybius-shuckburgh-8-9",
+      "words": "during the eight months of siege which followed"
+    },
+    {
+      "source": "polybius-shuckburgh-8-9",
+      "words": "they never again ventured to attempt a storm"
+    },
+    {
+      "source": "polybius-shuckburgh-8-9",
+      "words": "tried to cut off their supplies by sea, and with their army by land"
+    }
+  ],
+  "hook": "Rome's army waits, because of one old man",
+  "status": "compared",
+  "compared": {
+    "hash": "83e41feab0bbfdc051e8a8c42cb043eaedd25eb141f14e3b3e5ce619086e2de5"
+  }
+}

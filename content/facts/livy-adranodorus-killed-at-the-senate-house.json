@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Adranodorus gave up the keys and the king's money and was elected one of the new magistrates of Syracuse; then he plotted to seize power with Themistus, a tragic actor named Aristo reported it, and both were killed as they entered the senate house",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-23",
+      "words": "claves portarum pecuniaeque regiae ante pedes eorum posuit"
+    },
+    {
+      "source": "livy-latin-24-23",
+      "words": "creatus in primis Adranodorus"
+    },
+    {
+      "source": "livy-latin-24-24",
+      "words": "Aristoni cuidam tragico actori"
+    },
+    {
+      "source": "livy-latin-24-24",
+      "words": "ingressos curiam Themistum atque Adranodorum interfecerunt"
+    }
+  ],
+  "hook": "An actor gives away a plot in Syracuse",
+  "status": "compared",
+  "compared": {
+    "hash": "167f02f6ae2218c3fe1a01d349ab21731503d5852ba0319f6700298bd35d8c43"
+  }
+}

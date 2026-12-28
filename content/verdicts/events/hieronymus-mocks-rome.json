@@ -1,0 +1,8 @@
+{
+  "event": "hieronymus-mocks-rome",
+  "hash": "4444b31d7b2fc1d90cde3640193e480e18b37164c7258d6288f62ab539db4e55",
+  "verdict": "supported",
+  "reason": "Livy 24.6.4-5 gives the mockery, 24.4.1 the boy; guessed 215 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

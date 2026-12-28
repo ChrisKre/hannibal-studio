@@ -8,11 +8,16 @@
   },
   "question": "Wie hält ein einziger Ingenieur eine römische Flotte auf?",
   "events": [
+    "hiero-dies",
     "syracuse-joins-hannibal",
+    "hieronymus-mocks-rome",
     "hieronymus-killed",
+    "syracuse-kills-the-royal-family",
+    "marcellus-takes-leontini",
     "syracuse-turns-on-rome",
     "archimedes-holds-syracuse",
     "himilco-takes-agrigentum",
+    "henna-massacre",
     "syracuse-falls"
   ],
   "threads": [
@@ -22,13 +27,40 @@
     "outline": [
       "archimedes-engines",
       "archimedes-killed",
+      "livy-adranodorus-killed-at-the-senate-house",
+      "livy-bloody-robe-in-syracuse",
+      "livy-cretans-shelter-the-brothers",
+      "livy-damarata-on-tyranny",
+      "livy-dinomenes-and-the-shoe",
+      "livy-false-news-from-leontini",
+      "livy-forged-letter-to-marcellus",
+      "livy-gelo-leaves-rome",
+      "livy-henna-turns-sicily",
       "livy-hiero-asks-for-loyalty",
+      "livy-hiero-wanted-syracuse-free",
+      "livy-hieronymus-asks-about-cannae",
+      "livy-hieronymus-dressed-as-a-king",
       "livy-hieronymus-joins-hannibal",
       "livy-hieronymus-killed",
+      "livy-hieros-family-wiped-out",
       "livy-himilco-takes-agrigentum",
+      "livy-one-man-in-syracuse",
+      "livy-pinarius-strikes-at-henna",
       "livy-siege-of-syracuse-begins",
       "livy-syracuse-gates-broken-open",
-      "livy-syracuse-votes-for-peace"
+      "livy-syracuse-votes-for-peace",
+      "livy-theodotus-names-the-wrong-man",
+      "polybius-beams-over-the-wall",
+      "polybius-five-days-for-syracuse",
+      "polybius-gelo-obeyed-his-father",
+      "polybius-harp-ships",
+      "polybius-hieronymus-demands-the-gold-back",
+      "polybius-hieronymus-only-a-boy",
+      "polybius-hieronymus-wants-all-sicily",
+      "polybius-hippocrates-and-epicydes",
+      "polybius-iron-hand",
+      "polybius-marcellus-jokes",
+      "polybius-only-one-old-man"
     ]
   }
 }

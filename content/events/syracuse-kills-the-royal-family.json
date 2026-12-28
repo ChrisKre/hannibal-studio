@@ -1,0 +1,32 @@
+{
+  "title": "Syracuse wipes out Hiero's family",
+  "facts": [
+    "livy-bloody-robe-in-syracuse",
+    "livy-damarata-on-tyranny",
+    "livy-adranodorus-killed-at-the-senate-house",
+    "livy-hieros-family-wiped-out"
+  ],
+  "who": [
+    "syracusans"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "livy-bloody-robe-in-syracuse"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hieronymus-killed"
+  ],
+  "before": [
+    "syracuse-turns-on-rome"
+  ]
+}

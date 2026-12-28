@@ -1345,6 +1345,180 @@
       ],
       "covered": [],
       "note": "The contractors are written; the fights at Iliturgi and Intibili wait for the Spanish episode (#552)."
+    },
+    "23.30": {
+      "date": "2026-12-28",
+      "hash": "247993de2f800579278707c330295fd90a5db6140c619e5729a2aba0a654d4a7",
+      "facts": [
+        "livy-gelo-leaves-rome"
+      ],
+      "covered": [
+        "livy-petelia-falls-by-hunger"
+      ],
+      "note": "Read for Gelo (batch 3, #552); Petelia, Croton and Locri were read in batch 2."
+    },
+    "24.4": {
+      "date": "2026-12-28",
+      "hash": "540c25aa09b6e370b0ad003b70db471b3c3c6cd981e139c300991169460d32c1",
+      "facts": [
+        "livy-hiero-wanted-syracuse-free"
+      ],
+      "covered": [
+        "livy-hiero-asks-for-loyalty",
+        "livy-hieronymus-joins-hannibal"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.5": {
+      "date": "2026-12-28",
+      "hash": "c9e5543e02ecdfda82d5b3eb314588a6531b6a5526c84178f2e93bbb50070aca",
+      "facts": [
+        "livy-hieronymus-dressed-as-a-king",
+        "livy-theodotus-names-the-wrong-man"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.6": {
+      "date": "2026-12-28",
+      "hash": "917592b7c194ed1c04d408c22879bbdc3f7b44f0ddf3f12da2a5c7978e7ec3e6",
+      "facts": [
+        "livy-hieronymus-asks-about-cannae",
+        "livy-theodotus-names-the-wrong-man"
+      ],
+      "covered": [
+        "livy-hieronymus-joins-hannibal"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.7": {
+      "date": "2026-12-28",
+      "hash": "7d9abaf05d59b801c0b2fb0a2db65c520b3f397fd3380b2c78c26a5b676c79e2",
+      "facts": [
+        "livy-dinomenes-and-the-shoe"
+      ],
+      "covered": [
+        "livy-hieronymus-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.21": {
+      "date": "2026-12-28",
+      "hash": "ed5fd380ca1461266ddc5a3c41e8565ac638c90f74904114d002ee722accc222",
+      "facts": [
+        "livy-bloody-robe-in-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.22": {
+      "date": "2026-12-28",
+      "hash": "08fb7700b3385908a75dc88629829c90df9d1622891532627b102e3e549dfdda",
+      "facts": [
+        "livy-damarata-on-tyranny"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.23": {
+      "date": "2026-12-28",
+      "hash": "7dfba23c77a9ca41ab27930391ab0b9f5efa737ad7b7d2ead997d8926c7f4546",
+      "facts": [
+        "livy-adranodorus-killed-at-the-senate-house"
+      ],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: Hippocrates and Epicydes ask for an escort home and stir up the deserters."
+    },
+    "24.24": {
+      "date": "2026-12-28",
+      "hash": "ed0859b6d3cb115791506c724d1e6c3a099651dae29370abc8c21f8e4815d1fd",
+      "facts": [
+        "livy-adranodorus-killed-at-the-senate-house"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.25": {
+      "date": "2026-12-28",
+      "hash": "11a122e92f768d3f26f2def1ccaa7dfc1477b027e665a797eecb3c3e1d0446ae",
+      "facts": [
+        "livy-hieros-family-wiped-out"
+      ],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: Livy's remark on the crowd that serves humbly or rules harshly."
+    },
+    "24.26": {
+      "date": "2026-12-28",
+      "hash": "ec9e447865a2e3a6951f698ac6379dbbcb07f497041c88c26dc0173a19698fd1",
+      "facts": [
+        "livy-hieros-family-wiped-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.29": {
+      "date": "2026-12-28",
+      "hash": "e82614a0755cd1633ccf881945b5ba4f9ce67ddd205488822e0a00d9e0ef2c36",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Hippocrates at Leontini; told in 24.30-31, no fact of its own."
+    },
+    "24.30": {
+      "date": "2026-12-28",
+      "hash": "5cbb7a93e61aaa93db0a5affd9fcd20bbe02cd1c8e2fa9a1d53b6f4ccd048fe8",
+      "facts": [
+        "livy-cretans-shelter-the-brothers",
+        "livy-false-news-from-leontini"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.31": {
+      "date": "2026-12-28",
+      "hash": "a22d6962b4e0adad0892e59d9a2c3e5fabb61247a66aa30f618d153daa89a78d",
+      "facts": [
+        "livy-cretans-shelter-the-brothers",
+        "livy-forged-letter-to-marcellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.34": {
+      "date": "2026-12-28",
+      "hash": "40f572a62af217d5a3b050ca66d6fbfb12a8e5fa57f6f4cae4e844389bbb843d",
+      "facts": [
+        "livy-one-man-in-syracuse"
+      ],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 8.5-8.9 (#552). Polybius tells the machines in more detail, so the machines are cited from him."
+    },
+    "24.37": {
+      "date": "2026-12-28",
+      "hash": "c63c4b99be5b2695f2747bf0ad01af9f27c4c3d507cb2c974746069fd49f031b",
+      "facts": [
+        "livy-pinarius-strikes-at-henna"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.38": {
+      "date": "2026-12-28",
+      "hash": "faf52d80cae3aca22067340dc75a2f8e108192c436fc856c38e9368d27778d16",
+      "facts": [
+        "livy-pinarius-strikes-at-henna"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.39": {
+      "date": "2026-12-28",
+      "hash": "5c8b0aa904e098e676d0cdd3054664f083da7ff32a2ca769d696bc4290b03917",
+      "facts": [
+        "livy-henna-turns-sicily",
+        "livy-pinarius-strikes-at-henna"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hippocrates read the soldiers a letter he had written himself, as if it had been intercepted: in it the magistrates of Syracuse praised Marcellus for sparing nobody at Leontini and asked him to get rid of the hired soldiers too; the troops ran for their weapons, and the generals fled to Syracuse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-31",
+      "words": "velut interceptas litteras quas ipse composuerat"
+    },
+    {
+      "source": "livy-latin-24-31",
+      "words": "quod in Leontinis nulli pepercisset"
+    },
+    {
+      "source": "livy-latin-24-31",
+      "words": "ut praetores inter tumultum pavidi abequitaverint Syracusas"
+    }
+  ],
+  "hook": "A forged letter turns an army against its own generals",
+  "status": "compared",
+  "compared": {
+    "hash": "2b280390097e597de35b88dab2c07d35dbb0a3037d4b1dab09b4e7301f94c33c"
+  }
+}
