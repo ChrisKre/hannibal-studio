@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Masinissa sent Sophoniba a cup of poison, so that he could at least keep his promise that she would not fall alive into Roman hands; she accepted the wedding gift, had him told that she would have died better if she had not married at her own funeral, and drank it without a sign of fear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-15",
+      "words": "secundam fidem praestare ne viva in potestatem Romanorum veniat"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "accipio inquit nuptiale munus"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "melius me morituram fuisse, si non in funere meo nupsissem"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "acceptum poculum nullo trepidationis signo dato inpavide hausit"
+    }
+  ],
+  "hook": "His wedding gift is a cup of poison",
+  "status": "compared",
+  "compared": {
+    "hash": "53eaf50fd33a443b3ff5e9b35b89685d7f46b786007092995e65986fa7b7822e"
+  }
+}

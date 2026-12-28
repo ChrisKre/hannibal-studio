@@ -1,0 +1,8 @@
+{
+  "fact": "livy-scipios-peace-terms-of-203",
+  "hash": "b3a1d12542a426f0b18dbb88487395172e290580dd555033f05b804932949c94",
+  "verdict": "supported",
+  "reason": "Livy 30.16.10-12 lists every one of these terms, twenty warships excepted, and says the sum of money is not agreed.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

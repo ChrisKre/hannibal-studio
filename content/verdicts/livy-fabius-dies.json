@@ -1,0 +1,9 @@
+{
+  "fact": "livy-fabius-dies",
+  "hash": "4627a9989fde99d6c78f169e57359b3c35a640ce6af2260c216c9d463c0e04e8",
+  "verdict": "supported",
+  "reason": "Livy 30.26.7 gives the death at an advanced age, and 30.26.9 gives the doubt about nature or suitability, the certainty that one man restored the state by delaying, and Ennius.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

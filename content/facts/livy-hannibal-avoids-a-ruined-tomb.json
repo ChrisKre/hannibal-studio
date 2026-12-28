@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hannibal, nearing land, sent a sailor up the mast to see what land lay ahead; he answered that the bow pointed at a ruined tomb, and Hannibal, who took this for a bad sign, had the ships steer past and landed at Leptis",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-25",
+      "words": "iussus e nauticis unus escendere in malum"
+    },
+    {
+      "source": "livy-latin-30-25",
+      "words": "sepulchrum dirutum proram spectare, abominatus praetervehi iusso gubernatore ad Leptim adpulit classem"
+    }
+  ],
+  "hook": "A ruined tomb ahead, and Hannibal steers past it",
+  "status": "compared",
+  "compared": {
+    "hash": "875c7bf0245363e286a0b6c0e9f4ecb1a637a24b1faa0bd5155778e1ae4c01fb"
+  }
+}

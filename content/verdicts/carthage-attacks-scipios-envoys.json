@@ -1,0 +1,9 @@
+{
+  "fact": "carthage-attacks-scipios-envoys",
+  "hash": "e4b290b337b8f38cb85256d320f47d8c16013b6d0fb963c8425bcfa203ece042",
+  "verdict": "supported",
+  "reason": "Livy 30.25.2 names three envoys; Polybius 15.2 and Livy 30.25.5-8 both give three attacking ships, the grounding and the escape; Polybius blames the war party, Livy 30.25.5 offers two alternatives (seu... seu), and 30.25.9 calls the truce broken.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

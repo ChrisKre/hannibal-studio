@@ -1,0 +1,8 @@
+{
+  "event": "mago-beaten-in-gaul",
+  "hash": "2c01e791192042c08ec4502d78602a0491b9e7e26ecef63ce7df90129fb9d523",
+  "verdict": "supported",
+  "reason": "Livy 30.18.1 sets the battle in Insubrian territory, and 30.18.12-15 tells Mago's thigh wound and the defeat; the year is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

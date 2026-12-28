@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hannibal is said to have heard the order to come home gnashing his teeth and barely holding back tears; not the Roman people, so often beaten, had defeated him, he said, but the envy of Carthage's senate, which had long refused him men and money",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-20",
+      "words": "frendens gemensque ac vix lacrimis temperans dicitur legatorum verba audisse"
+    },
+    {
+      "source": "livy-latin-30-20",
+      "words": "vicit ergo Hannibalem non populus Romanus totiens caesus fugatusque, sed senatus Carthaginiensis obtrectatione atque invidia"
+    }
+  ],
+  "hook": "Rome did not beat me, says Hannibal. Carthage did",
+  "status": "compared",
+  "compared": {
+    "hash": "c46005879a8b64e5c81675888f54a4db5c917f893af88ee36ea5a69cac2a41ef"
+  }
+}

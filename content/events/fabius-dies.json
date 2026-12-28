@@ -1,0 +1,25 @@
+{
+  "title": "Fabius Maximus dies",
+  "facts": [
+    "livy-fabius-dies"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-and-scipio-argue-over-africa"
+  ],
+  "before": [
+    "rome-hears-hannibal-is-gone"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says most of the politicians and senators of Carthage disliked the treaty and did not want to give back the ships and the food, but above all they had a firm hope of winning after all with Hannibal; Scipio's envoys were sent away without an answer",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-2",
+      "words": "their main motive was a confident hope that they might yet conquer by means of Hannibal"
+    },
+    {
+      "source": "polybius-shuckburgh-15-2",
+      "words": "voted to dismiss the envoys without an answer"
+    }
+  ],
+  "hook": "Carthage counts on Hannibal, and sends no answer",
+  "status": "compared",
+  "compared": {
+    "hash": "6626a6aa2e3e48f93299a3461469b4706db18d32e65c33f2c04f404fe22e485a"
+  }
+}

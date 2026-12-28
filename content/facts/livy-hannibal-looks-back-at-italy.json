@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says people tell that hardly any exile ever left his homeland as sadly as Hannibal left the enemy's country: he looked back often at the shores of Italy and cursed himself for not having led his soldiers to Rome straight from the victory at Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-20",
+      "words": "tam maestum abisse ferunt quam Hannibalem hostium terra excedentem. respexisse saepe Italiae litora"
+    },
+    {
+      "source": "livy-latin-30-20",
+      "words": "quod non cruentum ab Cannensi victoria militem Romam duxisset"
+    }
+  ],
+  "hook": "Hannibal looks back, and thinks of Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "cc0a38beb58d9374fd8b67ca0d5ddd6e22653133a276485360d4e611190aaae5"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "The consul Servilius brings his father home from slavery",
+  "facts": [
+    "livy-prisoner-of-sixteen-years-comes-home"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mago-dies"
+  ],
+  "topics": [
+    "prisoners"
+  ]
+}

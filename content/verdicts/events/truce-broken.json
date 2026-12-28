@@ -1,0 +1,8 @@
+{
+  "event": "truce-broken",
+  "hash": "5e418f0c320bd5e4bfd7034dfd3894f07115c2d59fa29b5cf224864ced1a36df",
+  "verdict": "supported",
+  "reason": "Livy 30.24.10-12 tells the seizure, Livy 30.25 and Polybius 15.2 the attack on the envoys; the date 203-202 is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

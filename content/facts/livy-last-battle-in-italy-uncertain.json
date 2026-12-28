@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says a last battle between Hannibal and the consul Servilius near Croton is obscure; Valerius Antias gives five thousand enemy dead, and Livy thinks that so great a success was either shamelessly invented or carelessly left out by others",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-30-19",
+      "words": "idem consul cum Hannibale in agro Crotoniensi acie conflixit. obscura eius pugnae fama est"
+    },
+    {
+      "source": "livy-latin-30-19",
+      "words": "aut impudenter ficta sit aut neglegenter praetermissa"
+    }
+  ],
+  "hook": "Hannibal's last battle in Italy, and nobody knows how it went",
+  "status": "compared",
+  "compared": {
+    "hash": "580a660ec0db50f3b9c102e8a9540dccebcc10445cdb02e41a68519951d9cf9e"
+  }
+}

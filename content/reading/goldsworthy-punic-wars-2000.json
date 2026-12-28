@@ -1458,6 +1458,27 @@
       ],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p297": {
+      "date": "2026-12-28",
+      "hash": "68d9757d87c1c6dd35f3d99e62fc1de6ca3936f5ad5f4de8193313a22bfe5099",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p298": {
+      "date": "2026-12-28",
+      "hash": "4ed644046b8a3ecb90213e5f5f2060dea4aa2e907da3ffdaf318a46430d91ae9",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p299": {
+      "date": "2026-12-28",
+      "hash": "82bce7209b6d2286756f8a5986730563f27a19b616a9a8d8fdd4b2fd324bf5bb",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

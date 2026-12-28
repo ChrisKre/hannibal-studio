@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos does not believe Livy's story that the Senate refused the peace of 203; he follows Polybius and a papyrus fragment, which say that Rome approved Scipio's terms",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.3"
+    }
+  ],
+  "hook": "A scrap of papyrus against Livy",
+  "status": "compared",
+  "compared": {
+    "hash": "42415196f4ec3a56dffcbfc477eed36756ffbc7e59b2cb4222374772a323415a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that the next day, to turn Masinissa's mind from his grief, Scipio called him king before the assembled army for the first time and gave him a golden crown, an ivory staff and the robes of a triumphing general; this raised his hope of ruling all Numidia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-15",
+      "words": "ut a praesenti motu averteret animum eius"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "primum regem appellatum"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "aurea corona, aurea patera, sella curuli et scipione eburneo, toga picta et palmata tunica"
+    },
+    {
+      "source": "livy-latin-30-15",
+      "words": "spem propinquam sublato Syphace omnis Numidiae potiundae"
+    }
+  ],
+  "hook": "The next day Scipio calls him king",
+  "status": "compared",
+  "compared": {
+    "hash": "dfa9891e68433461b018e4e7d362a43d526445900921f251b4f154dbc077088b"
+  }
+}

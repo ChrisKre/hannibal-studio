@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Carthage's envoys in Rome put all the blame on Hannibal and asked for the old peace treaty of Lutatius back; when the older senators questioned them about it, they said they were too young to remember it, and the Senate cried out that this was Punic trickery",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-22",
+      "words": "culpam omnem belli a publico consilio in Hannibalem vertentes"
+    },
+    {
+      "source": "livy-latin-30-22",
+      "words": "quae postremo cum C. Lutatio facta esset"
+    },
+    {
+      "source": "livy-latin-30-22",
+      "words": "conclamatum ex omni parte curiae est Punica fraude electos qui veterem pacem repeterent cuius ipsi non meminissent"
+    }
+  ],
+  "hook": "They want the old treaty back and cannot remember it",
+  "status": "compared",
+  "compared": {
+    "hash": "74f84d8fbf9c00ff09c8f650244a3330dfe0df666c830fac7146531ca2daef01"
+  }
+}

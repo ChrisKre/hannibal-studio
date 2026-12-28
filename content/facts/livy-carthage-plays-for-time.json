@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says the Carthaginians accepted all of Scipio's terms because they were playing for time until Hannibal could cross to Africa",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-16",
+      "words": "nullas recusandas condiciones pacis cum censuissent, quippe qui moram temporis quaererent, dum Hannibal in Africam traiceret"
+    }
+  ],
+  "hook": "They say yes to everything, and wait for Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "7e89257dd7d3bb67da59a81cc5a320be37fd6aa57e6922cd4747489962c18246"
+  }
+}

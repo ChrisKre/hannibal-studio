@@ -1,0 +1,8 @@
+{
+  "event": "carthage-asks-scipio-for-peace",
+  "hash": "b0f055ed656cbd6dbd01136600b3b2694f0de4f385bd1ca77931100eccbcee54",
+  "verdict": "supported",
+  "reason": "30.16.3-15 tells the embassy to Scipio's camp; the year is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

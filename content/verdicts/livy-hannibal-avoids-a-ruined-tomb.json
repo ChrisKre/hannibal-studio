@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-avoids-a-ruined-tomb",
+  "hash": "f9a6e7fa88e661ac7b52ae4e6901240fb86f98d543d9afc1fb1c4f5e90e5aae3",
+  "verdict": "supported",
+  "reason": "Livy 30.25.11-12 has the sailor up the mast, the ruined tomb off the bow, the bad omen, the order to steer past and the landing at Leptis.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -10,21 +10,27 @@
   "events": [
     "masinissa-wins-and-loses-his-kingdom",
     "syphax-taken",
-    "cirta-opens-its-gates"
+    "cirta-opens-its-gates",
+    "sophoniba-dies"
   ],
   "threads": [
     "allies-change-sides"
-  ],
-  "gaps": [
-    "Sophonisba: no facts yet. A thin episode: maybe merge"
   ],
   "seen": {
     "outline": [
       "livy-cirta-opens-its-gates",
       "livy-masinissa-breaks-out-with-two-hundred",
+      "livy-masinissa-honoured-as-king",
       "livy-masinissa-lives-by-robbery",
+      "livy-masinissa-marries-the-captive-queen",
       "livy-masinissa-swims-for-his-life",
       "livy-masinissa-wins-his-fathers-kingdom",
+      "livy-roman-foot-stops-the-numidian-horse",
+      "livy-scipio-takes-sophoniba-from-masinissa",
+      "livy-sophoniba-begs-masinissa",
+      "livy-sophoniba-drinks-the-poison",
+      "livy-syphax-blames-his-wife",
+      "livy-syphax-drills-a-raw-army",
       "syphax-captured"
     ]
   }

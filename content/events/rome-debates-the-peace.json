@@ -1,0 +1,24 @@
+{
+  "title": "Rome's Senate hears Carthage's envoys",
+  "facts": [
+    "livy-young-envoys-know-no-old-treaty",
+    "treaty-of-203-approved-or-refused",
+    "hoyos-senate-did-approve-the-peace"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-asks-scipio-for-peace"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

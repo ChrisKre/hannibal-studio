@@ -8,8 +8,15 @@
   },
   "question": "Warum verlässt Hannibal Italien?",
   "events": [
+    "carthage-asks-scipio-for-peace",
+    "mago-beaten-in-gaul",
     "mago-dies",
-    "hannibal-leaves-italy"
+    "consuls-father-freed",
+    "hannibal-leaves-italy",
+    "fabius-dies",
+    "rome-hears-hannibal-is-gone",
+    "rome-debates-the-peace",
+    "hannibal-lands-in-africa"
   ],
   "threads": [
     "carthage-at-home",
@@ -38,8 +45,26 @@
   "seen": {
     "outline": [
       "hannibal-recalled",
+      "hoyos-senate-did-approve-the-peace",
+      "hoyos-temple-massacre-doubtful",
+      "hoyos-transports-came-from-carthage",
+      "livy-carthage-plays-for-time",
+      "livy-carthages-elders-throw-themselves-down",
+      "livy-fabius-dies",
+      "livy-fabius-warned-of-hannibal-at-home",
+      "livy-hannibal-avoids-a-ruined-tomb",
+      "livy-hannibal-blames-carthages-senate",
+      "livy-hannibal-looks-back-at-italy",
+      "livy-killing-at-the-temple-of-juno-lacinia",
+      "livy-last-battle-in-italy-uncertain",
       "livy-last-towns-in-bruttium",
-      "mago-dies-at-sea"
+      "livy-mago-falls-from-the-line",
+      "livy-prisoner-of-sixteen-years-comes-home",
+      "livy-rome-forgets-to-give-thanks",
+      "livy-scipios-peace-terms-of-203",
+      "livy-young-envoys-know-no-old-treaty",
+      "mago-dies-at-sea",
+      "treaty-of-203-approved-or-refused"
     ]
   }
 }

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Fabius Maximus died at a great age; he doubts whether Fabius was a delayer by nature or because it suited that war, but nothing is more certain, he says, than that one man saved the state by delaying, as Ennius wrote",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-26",
+      "words": "eodem anno Q. Fabius Maximus moritur, exactae aetatis"
+    },
+    {
+      "source": "livy-latin-30-26",
+      "words": "sic nihil certius est quam unum hominem nobis cunctando rem restituisse, sicut Ennius ait"
+    }
+  ],
+  "hook": "One man saved Rome by waiting",
+  "status": "compared",
+  "compared": {
+    "hash": "57ad5fcfdc8647f63658abfc59dcd65e5406524a8555a06237e42dcaa4dd5bf5"
+  }
+}

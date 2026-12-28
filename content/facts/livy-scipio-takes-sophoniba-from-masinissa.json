@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio took Masinissa aside and told him that Syphax, his wife, his kingdom and everything he had owned were booty of the Roman people; the queen had to go to Rome, for she was said to have turned an allied king against it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-14",
+      "words": "abductum in secretum Masinissam"
+    },
+    {
+      "source": "livy-latin-30-14",
+      "words": "praeda populi Romani est"
+    },
+    {
+      "source": "livy-latin-30-14",
+      "words": "Romam oporteret mitti"
+    },
+    {
+      "source": "livy-latin-30-14",
+      "words": "quae regem socium nobis alienasse"
+    }
+  ],
+  "hook": "Your wife, says Scipio, belongs to Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "d22de3f1f662b0fabc5efe43771af2b95f25a7cb05604c45bb1f9a32d78889a2"
+  }
+}

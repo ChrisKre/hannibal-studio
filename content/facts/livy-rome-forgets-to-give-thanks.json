@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Rome's joy at Hannibal's departure was mixed with worry, because the whole weight of the war now lay on one army and one general; older senators had to remind the others to thank the gods, and five days of thanksgiving were decreed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-21",
+      "words": "omni belli mole in unum exercitum ducemque inclinata"
+    },
+    {
+      "source": "livy-latin-30-21",
+      "words": "segnius homines bona quam mala sentire"
+    },
+    {
+      "source": "livy-latin-30-21",
+      "words": "ut quinque dies circa omnia pulvinaria supplicaretur"
+    }
+  ],
+  "hook": "Hannibal is gone, and nobody thinks of saying thanks",
+  "status": "compared",
+  "compared": {
+    "hash": "27a8c2f16eb87f93ba42d501dd6d0f0ca95d28f866971d1a3b15d93d427a71f4"
+  }
+}

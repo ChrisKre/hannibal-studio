@@ -1095,6 +1095,25 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.1": {
+      "date": "2026-12-28",
+      "hash": "c3a727bce777c4130827ad6715a93435ede9562334843b145d9451ba9679bf43",
+      "facts": [
+        "treaty-of-203-approved-or-refused"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.2": {
+      "date": "2026-12-28",
+      "hash": "fa3ca37dd97f447337c6e01fa82a9dbe235503402519a202305f4c4fce46cd03",
+      "facts": [
+        "carthage-attacks-scipios-envoys",
+        "polybius-carthage-trusts-in-hannibal-again"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }
