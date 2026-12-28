@@ -56,7 +56,7 @@ Taste (the look, the tone, the final wording) stays with the owner. How the role
 | Lessons and surprises | Facts' hooks; `docs/findings/VIDEO.md` | The PR that learned them |
 | Resolved contradictions | Facts (rival or open question), with the issue link | The resolving PR |
 | Bugs | A test that failed before the fix | The fixing PR |
-| Open design topics and `discussion` issues | `docs/design/`, one page per topic, marked open | Any PR that learns something about them |
+| Open design topics and `discussion` issues | `docs/features/NAME/proposal.md`; without a feature, a page in `docs/design/` marked open | Any PR that learns something about them |
 | What is next | GitHub issues and milestones | The owner |
 
 ## Shared files
