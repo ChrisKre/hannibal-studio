@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy finds the Roman wish for a battle at the Trebia, on balance, entirely reasonable: the Romans had more men and were defending their own land, refusing battle would have looked weak, and beating Hannibal so soon would have cost him his new allies; he doubts that any other Roman magistrate would have acted differently",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p176"
+    }
+  ],
+  "hook": "Goldsworthy does not think Sempronius was simply rash",
+  "status": "compared",
+  "compared": {
+    "hash": "ae97dcfd9f37191d2091a4ada33af25efef5b17f2beedb95e9dd458bb32c7dca"
+  }
+}

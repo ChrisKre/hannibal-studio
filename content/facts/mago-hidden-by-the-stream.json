@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy say Hannibal had found, between the camps, a stream whose bank (Livy: very high banks on both sides) was overgrown with thorns and brambles, and sent his brother Mago there by night with a thousand horse and a thousand foot; Polybius calls the ground flat and bare of trees and says the Romans suspected woods, where the Celts always laid their ambushes, but not such open places",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-71",
+      "words": "μεταξὺ τῶν στρατοπέδων τόπον ἐπίπεδον μὲν καὶ ψιλόν, εὐφυῆ δὲ πρὸς ἐνέδραν"
+    },
+    {
+      "source": "polybius-greek-3-71",
+      "words": "διὰ τὸ τοὺς Κελτοὺς ἀεὶ τιθέναι τὰς ἐνέδρας ἐν τοῖς τοιούτοις χωρίοις, τοῖς δʼ ἐπιπέδοις καὶ ψιλοῖς ἀπεπίστευον"
+    },
+    {
+      "source": "polybius-greek-3-71",
+      "words": "ἱππεῖς χιλίους καὶ πεζοὺς ἄλλους τοσούτους ἐξαπέστειλε νυκτὸς εἰς τὴν ἐνέδραν"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "erat in medio rivus praealtis utrimque clausus ripis et circa obsitus palustribus herbis, et quibus inculta ferme vestiuntur, virgultis vepribusque"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "mille equitibus Magone, mille peditibus dimisso"
+    }
+  ],
+  "hook": "An ambush where nobody looks for one: in open country",
+  "status": "compared",
+  "compared": {
+    "hash": "6f946896d746f207a4c5aeacab119db5be1412fd94438ce66379277563351c56"
+  }
+}

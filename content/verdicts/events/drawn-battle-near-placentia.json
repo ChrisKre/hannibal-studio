@@ -1,0 +1,8 @@
+{
+  "event": "drawn-battle-near-placentia",
+  "hash": "c4bc423578c02076e915395a48d807638678e34f2dcab7da597658a141deb4e8",
+  "verdict": "supported",
+  "reason": "Livy 21.59 [1]-[8] puts the drawn battle near Placentia, and the guessed year 217 is not contradicted by 21.58 [2], which has Hannibal set out at the first doubtful signs of spring.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

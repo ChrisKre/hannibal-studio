@@ -1,0 +1,35 @@
+{
+  "title": "Rome hears of the Trebia",
+  "facts": [
+    "sempronius-blames-the-storm",
+    "livy-terror-at-rome-after-the-trebia"
+  ],
+  "who": [
+    "romans",
+    "sempronius"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "sempronius-blames-the-storm",
+      "livy-terror-at-rome-after-the-trebia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trebia-battle"
+  ],
+  "before": [
+    "rome-without-a-consul-217"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

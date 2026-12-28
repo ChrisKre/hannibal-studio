@@ -220,6 +220,102 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.69": {
+      "date": "2026-12-28",
+      "hash": "0214949ad15024448e813a9a8fb3055511511d0a202697805ffa1fec946d5564",
+      "facts": [
+        "clastidium-betrayed",
+        "gauls-by-the-trebia-raided",
+        "hannibal-holds-his-men-back"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.70": {
+      "date": "2026-12-28",
+      "hash": "c6c3b548c5415d5078a286f776f9d9ae65cbefbefa2a5955e17fb5605ddbbb93",
+      "facts": [
+        "hannibal-wants-battle-at-the-trebia",
+        "scipio-advises-against-battle",
+        "sempronius-wants-the-glory"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.71": {
+      "date": "2026-12-28",
+      "hash": "0f7a40c2bf791b215bf2f3b25027127b7256f78dbd5aa3e5cc8fbadf48f66085",
+      "facts": [
+        "mago-hidden-by-the-stream",
+        "numidians-lure-the-romans-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.72": {
+      "date": "2026-12-28",
+      "hash": "6b2ee0437a2b83fe49481c0908dba66900a3600707597b2c00438abcb4ad8534",
+      "facts": [
+        "carthaginians-warm-and-fed",
+        "numidians-lure-the-romans-out",
+        "polybius-trebia-roman-numbers",
+        "trebia-punic-numbers"
+      ],
+      "covered": [
+        "trebia-mid-winter"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.73": {
+      "date": "2026-12-28",
+      "hash": "99820b25d7318900507708b6c1cbf5030bd89cde2b16e1bdaea1367b09a4f409",
+      "facts": [
+        "trebia-wings-break"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.74": {
+      "date": "2026-12-28",
+      "hash": "d006f2b5822360351a5a0f661c38216bd4e731b4d2215e394243b4a5ad2b0e11",
+      "facts": [
+        "trebia-wings-break"
+      ],
+      "covered": [
+        "elephants-die-after-trebia",
+        "trebia-rout"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.75": {
+      "date": "2026-12-28",
+      "hash": "def620a6b6f9d4befc4c075abb068e78934e8ef180114ac68033ce47081c2545",
+      "facts": [
+        "sempronius-blames-the-storm"
+      ],
+      "covered": [
+        "roman-garrison-at-tarentum"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.76": {
+      "date": "2026-12-28",
+      "hash": "5f67e6b8857f376edb04683feaf00d7f228a5cd10c12d225b6107944298a057b",
+      "facts": [],
+      "covered": [
+        "gnaeus-lands-at-emporion"
+      ],
+      "note": "Gnaeus Scipio in Spain, read with the Greek; already covered."
+    },
+    "3.77": {
+      "date": "2026-12-28",
+      "hash": "e05521add5d4566742d4bddfb9938a61f270cfad8d8a9f5b328c9878b5696275",
+      "facts": [
+        "allies-freed-in-winter-quarters"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

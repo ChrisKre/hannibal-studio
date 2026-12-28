@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy say that at first light Hannibal sent the Numidian horse across the Trebia to skirmish at the Roman camp and draw the enemy out (Polybius: before they had eaten); Sempronius sent all his cavalry against them, then about six thousand foot, and then the rest of the army; Polybius puts the day around the winter solstice",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-71",
+      "words": "ἅμα τῷ φωτὶ τοὺς Νομαδικοὺς ἱππεῖς συναγαγών"
+    },
+    {
+      "source": "polybius-greek-3-71",
+      "words": "βουλόμενος ἀναρίστους καὶ πρὸς τὸ μέλλον ἀπαρασκεύους λαβεῖν τοὺς ὑπεναντίους"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "ἐξέπεμπε τοὺς πεζακοντιστὰς εἰς ἑξακισχιλίους"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "οὔσης δὲ τῆς ὥρας περὶ χειμερινὰς τροπὰς"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "prima luce Numidas equites transgressos Trebiam flumen obequitare iubet hostium portis"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "primum omnem equitatum, ferox ea parte virium, deinde sex milia peditum, postremo omnes copias"
+    }
+  ],
+  "hook": "Hannibal wants the Romans out of their camp before breakfast, and gets them",
+  "status": "compared",
+  "compared": {
+    "hash": "e6dc856b762001e92471d0425c27b3e900fff04006c5fa5cf475a3a1dd56b29e"
+  }
+}

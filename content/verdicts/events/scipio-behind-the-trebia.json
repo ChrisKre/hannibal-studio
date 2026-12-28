@@ -1,8 +1,8 @@
 {
   "event": "scipio-behind-the-trebia",
-  "hash": "3be398dcfee9daded16d56bcbe85fb82c7aba263c208643e6c2fcde8fb7af083",
+  "hash": "3b40dd161d0d4a682d31fe8c351e0ffaf32f83cdb0e98da75df824a86a81db48",
   "verdict": "supported",
-  "reason": "Polybius 3.67.9 and 3.68.4-5 and Livy 21.48.4 give the move to the Trebia and its hills, by night towards morning (Livy: fourth watch), with the Numidians sent after him. The date is marked guessed.",
+  "reason": "Polybius 3.67 [9] and 3.68 [1]-[5] and Livy 21.48 [4]-[6] give the night departure before dawn, the hills by the Trebia and the Numidian pursuit; the date is marked guessed and nothing in the passages contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

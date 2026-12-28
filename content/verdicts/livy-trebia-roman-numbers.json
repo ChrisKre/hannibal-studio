@@ -1,0 +1,8 @@
+{
+  "fact": "livy-trebia-roman-numbers",
+  "hash": "91e883d348d7959d5e76d3794957f0f1d22f375a9f6d0fb0597c301b18f24599",
+  "verdict": "supported",
+  "reason": "Livy 21.55 [4] gives the foot and the Cenomani as the only loyal Gallic people, and 21.55 [6] the four thousand horse.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

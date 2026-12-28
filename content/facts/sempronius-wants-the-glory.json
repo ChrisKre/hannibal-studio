@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Sempronius knew that all of Scipio's reasons were true and sound, but, driven by love of fame, hurried to decide the matter by himself, before Scipio could be present at the battle and before the new consuls came to take over; Livy also names the coming elections and the chance to turn the glory to himself alone while his colleague was ill",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-70",
+      "words": "ᾔδει μὲν ἕκαστα τούτων ἀληθινῶς λεγόμενα καὶ δεόντως, ὑπὸ δὲ τῆς φιλοδοξίας ἐλαυνόμενος"
+    },
+    {
+      "source": "polybius-greek-3-70",
+      "words": "μήτε τὸν Πόπλιον δύνασθαι παρατυχεῖν τῇ μάχῃ μήτε τοὺς ἐπικαθισταμένους στρατηγοὺς φθάσαι παραλαβόντας τὴν ἀρχήν"
+    },
+    {
+      "source": "livy-latin-21-53",
+      "words": "stimulabat et tempus propinquum comitiorum, ne in novos consules bellum differretur, et occasio in se unum vertendae gloriae, dum aeger collega erat"
+    }
+  ],
+  "hook": "In Polybius he knows the advice is right and fights all the same",
+  "status": "compared",
+  "compared": {
+    "hash": "d092fdb2b8e5d663702dd02b6f7b2e6b963ed0f05eb957ebd2ae7fbbc43d47f1"
+  }
+}

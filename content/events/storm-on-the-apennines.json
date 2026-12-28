@@ -1,0 +1,22 @@
+{
+  "title": "Livy: a storm drives Hannibal back from the Apennines",
+  "facts": [
+    "livy-storm-on-the-apennines"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibals-winter-raids"
+  ],
+  "before": [
+    "drawn-battle-near-placentia"
+  ]
+}

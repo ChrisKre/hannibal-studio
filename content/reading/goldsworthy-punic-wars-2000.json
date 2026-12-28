@@ -593,6 +593,142 @@
         "livy-varro-fifty-or-seventy"
       ],
       "note": "Endnotes 22-23 (p382): Livy 22.51.5-9 (covered by livy-field-the-next-day), Polybius 3.117.4-5 (covered by polybius-cavalry-lesson). Goldsworthy's own analysis of Cannae written as his reading (three facts). The aftermath section starts here (3 August, burial of Paullus 'said'); Varro's seventy horsemen to Venusia runs onto p215 and is covered by livy-varro-fifty-or-seventy; its endnote 24 (Livy 22.52.4, 7, 53.1-54.6) is read with p215. Queue range p190-p214 now complete."
+    },
+    "p171": {
+      "date": "2026-12-28",
+      "hash": "8d470ad4d03db05f2601110c9f5f8ff37051d95804ff35d43958c03c4018f291",
+      "facts": [],
+      "covered": [],
+      "note": "The Ticinus fight; follows Polybius and Livy, no fact needed."
+    },
+    "p172": {
+      "date": "2026-12-28",
+      "hash": "e741edd1eda0eada6ab567eca7c64e1724c6fbe400507180417b9f698890a16f",
+      "facts": [
+        "goldsworthy-camp-near-rivergaro"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p173": {
+      "date": "2026-12-28",
+      "hash": "e910ffb58871e2a488fa59c071c8f5dfcbb6a43418b40a72ef1827fbb6a86bd3",
+      "facts": [],
+      "covered": [],
+      "note": "The Ticinus and the bridges; follows the ancient accounts."
+    },
+    "p174": {
+      "date": "2026-12-28",
+      "hash": "2afead0fd5cf2aba8742e5be760b71d02eec2e5b1f55f3994f83b1eca53c17a5",
+      "facts": [],
+      "covered": [],
+      "note": "Places Clastidium at modern Casteggio: not yet a fact."
+    },
+    "p175": {
+      "date": "2026-12-28",
+      "hash": "512c25f02ce480715e87a3fdbc14f49721dbf1da7114f62b4441bd1e01ecb55b",
+      "facts": [
+        "goldsworthy-scipio-advice-doubted"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p176": {
+      "date": "2026-12-28",
+      "hash": "ef3c4f223f42ec0ef08cfaf170205b8a3f18efe218b18cc28bbecfe452376727",
+      "facts": [
+        "goldsworthy-camp-near-rivergaro",
+        "goldsworthy-sempronius-reasonable"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p177": {
+      "date": "2026-12-28",
+      "hash": "5aa8e8d192e6a63e17a2f56e4bdc4c4d34a681fb8f7345b3a4ea22bee06a86ed",
+      "facts": [],
+      "covered": [],
+      "note": "The ambush and the crossing; follows Polybius and Livy."
+    },
+    "p178": {
+      "date": "2026-12-28",
+      "hash": "d9e21ffa2c2d19ace5e99c13e7b3ec778c1976dd46eefe92b13bbd4ae616cc05",
+      "facts": [],
+      "covered": [],
+      "note": "Hannibal's line; the numbers follow Polybius."
+    },
+    "p179": {
+      "date": "2026-12-28",
+      "hash": "ad91715ff7951bb314389fa957b92338119273284ab9a1b0ed077733b03408f0",
+      "facts": [
+        "goldsworthy-trebia-odds"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p180": {
+      "date": "2026-12-28",
+      "hash": "174e6f1962495ebbb15b4ec5e0fe60b1594e91569ca3c42b97e2effe778d02df",
+      "facts": [],
+      "covered": [],
+      "note": "The fight itself; follows Polybius."
+    },
+    "p181": {
+      "date": "2026-12-28",
+      "hash": "2790a8ae53b5c0063673c33bcf2cac81d23d50e54fde6f2a7f09e2319409366c",
+      "facts": [
+        "goldsworthy-winter-battle-invented"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p182": {
+      "date": "2026-12-28",
+      "hash": "0524973a8966b398851e17976b78f96345e264f2d212a6766b6af7747893bbe3",
+      "facts": [],
+      "covered": [],
+      "note": "Hannibal's choices for the spring of 217, and the disguises: no new fact written."
+    },
+    "p183": {
+      "date": "2026-12-28",
+      "hash": "83f1c1ec69fc0992969d937cd43ee6a8ef49a0f3c15c46582473df936f6c8cc4",
+      "facts": [],
+      "covered": [
+        "goldsworthy-flaminia-rome-to-ariminum"
+      ],
+      "note": "Flaminius' career before 217 (land law, circus, road): not yet a fact, wanted if a video introduces Flaminius."
+    },
+    "p184": {
+      "date": "2026-12-28",
+      "hash": "ff544a36c1d257c57d4f98b82762ac806bcc98f5cdae57e0078d5753844a0a36",
+      "facts": [
+        "goldsworthy-porretta-pass"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p185": {
+      "date": "2026-12-28",
+      "hash": "3937c4ab0a249e66ed6c9d43cd70e8c65eeaa1b8a452b41cca281db1323191cc",
+      "facts": [],
+      "covered": [],
+      "note": "Why the march past Flaminius worked, an army that lived off the land: not yet a fact."
+    },
+    "p186": {
+      "date": "2026-12-28",
+      "hash": "4a10a24edb1f7c880054111a9be30d707821cb5f14b22ee9e12350fa004f5b59",
+      "facts": [],
+      "covered": [],
+      "note": "The march to the lake; follows Polybius and Livy."
+    },
+    "p187": {
+      "date": "2026-12-28",
+      "hash": "882c200771e89fabc0982a01cad7044d5833973cfdb87021f3f19f6118c2bcf1",
+      "facts": [
+        "goldsworthy-trasimene-site-unknown"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

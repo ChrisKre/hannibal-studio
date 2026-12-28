@@ -1,0 +1,30 @@
+{
+  "title": "The beaten armies winter in Placentia and Cremona",
+  "facts": [
+    "livy-romans-to-placentia-and-cremona"
+  ],
+  "who": [
+    "romans",
+    "publius-scipio"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "livy-romans-to-placentia-and-cremona"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trebia-battle"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

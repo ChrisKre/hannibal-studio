@@ -1,0 +1,8 @@
+{
+  "fact": "livy-victumulae-sacked",
+  "hash": "1b216197c3bd9c7935fd868b07a700c824c6860bfa79d3cabe470f710b3aab28",
+  "verdict": "supported",
+  "reason": "Livy 21.57 [9]-[13] gives every step; the fortifying by the Romans in the Gallic war is plain in Spillan and a possible reading of the Latin 'id emporium Romanis Gallico bello fuerat; munitum', though the printed punctuation ties the war to the trading post.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

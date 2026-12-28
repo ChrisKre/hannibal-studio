@@ -1,8 +1,8 @@
 {
   "event": "trebia-battle",
-  "hash": "6d552d6c968015ff66425f0f440e20a40b5ae50de802df503188d04eda3ebdff",
+  "hash": "304210fd06121cbfd2b9fdae0e1ef0cb4757b67ffbeb8accc25083f54af0bc7a",
   "verdict": "supported",
-  "reason": "Polybius 3.72 has the Romans cross the Trebia to meet Hannibal, whose elephants stand on both wings, and 3.74 has most of the Romans killed 'on the bank of the Trebia'. The December 218 BC date is marked guessed and fits 3.72's 'it was now mid-winter and the day was snowy'.",
+  "reason": "Polybius 3.72 and 3.74 place the battle, with the elephants, at the Trebia; the December date is marked guessed and fits the winter solstice season in Polybius 3.72 [3] and Livy 21.54 [7].",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

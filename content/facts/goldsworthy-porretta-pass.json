@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Hannibal crossed the Apennines in the spring of 217 probably by the Porretta pass, or perhaps by the Colline pass, and came through the flooded marshes around the river Arno, resting his men afterwards somewhere near Faesulae",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p184"
+    }
+  ],
+  "hook": "Two passes are possible for the way into Etruria; Goldsworthy leans to one",
+  "status": "compared",
+  "compared": {
+    "hash": "ba7b5ffcee1483b9c86d1ef9d542e5a12e131c73d6a735168b3b1711b1a8cfae"
+  }
+}

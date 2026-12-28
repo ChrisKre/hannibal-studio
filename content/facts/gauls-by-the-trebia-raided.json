@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy say the Gauls (Polybius: Celts) between the Trebia and the Padus tried to stand well with both sides; Hannibal sent two thousand foot and about a thousand horse, Numidians and Gauls among them, to plunder their land, and they begged the Romans for help",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-69",
+      "words": "οἳ κατῴκουν μεταξὺ τοῦ Πάδου καὶ τοῦ Τρεβία ποταμοῦ"
+    },
+    {
+      "source": "polybius-greek-3-69",
+      "words": "ἐξαποστέλλει πεζοὺς μὲν δισχιλίους, ἱππεῖς δὲ Κελτοὺς καὶ Νομάδας εἰς χιλίους"
+    },
+    {
+      "source": "polybius-shuckburgh-3-69",
+      "words": "while pretending to have made terms with him, were sending messages to the Romans at the same time"
+    },
+    {
+      "source": "polybius-shuckburgh-3-69",
+      "words": "the Celts appeared at the Roman camp beseeching their aid"
+    },
+    {
+      "source": "livy-latin-21-52",
+      "words": "quod inter Trebiam Padumque agri est Galli tum incolebant, in duorum praepotentium populorum certamine per ambiguum favorem"
+    },
+    {
+      "source": "livy-latin-21-52",
+      "words": "duo milia peditum et mille equites, Numidas plerosque, mixtos quosdam et Gallos"
+    }
+  ],
+  "hook": "Whoever lives between two armies tries to please both, and is plundered for it",
+  "status": "compared",
+  "compared": {
+    "hash": "f61b50a97b569a3ebd0520655f339a6922dddd34642e5bbc50fd1a88f835d46f"
+  }
+}

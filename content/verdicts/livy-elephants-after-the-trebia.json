@@ -1,0 +1,8 @@
+{
+  "fact": "livy-elephants-after-the-trebia",
+  "hash": "506f0c11795d2284325fef48ecd9437196a1bc4fc30dc4f911e9aa09c61e4079",
+  "verdict": "supported",
+  "reason": "Livy 21.56 [5] gives the losses at the Trebia with nearly all the elephants, and 21.58 [3] and [11] the seven more lost in the Apennine storm.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

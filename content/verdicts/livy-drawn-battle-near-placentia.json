@@ -1,0 +1,9 @@
+{
+  "fact": "livy-drawn-battle-near-placentia",
+  "hash": "b4c2a2ab41729dc00bd36b1e8ad42b5988cb684558bb892accbb61115a060585",
+  "verdict": "supported",
+  "reason": "Livy 21.59 [1]-[3] gives the place and the changing fortune, [8] night, the equal losses and the numbers, [10] the Ligurians and Luca.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

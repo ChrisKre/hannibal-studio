@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that in the night after the battle at the Trebia the camp guard and what was left of the soldiers, for the most part unarmed, crossed the river on rafts, unhindered by the Carthaginians, and that Scipio led the army in silence to Placentia and from there over the Padus to Cremona, so that one colony should not have to bear the winter quarters of two armies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-56",
+      "words": "ratibus Trebiam traicerent"
+    },
+    {
+      "source": "livy-latin-21-56",
+      "words": "quietisque Poenis tacito agmine ab Scipione consule exercitus Placentiam est perductus, inde Pado traiecto Cremonam, ne duorum exercituum hibernis una colonia premeretur"
+    }
+  ],
+  "hook": "After the defeat the Romans still hold two towns on the Po, Placentia and Cremona",
+  "status": "compared",
+  "compared": {
+    "hash": "a636d9c6a4cc5d51341ada3210ef4f645bb67bd629364b4914309d36d7e1738c"
+  }
+}

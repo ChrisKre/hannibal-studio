@@ -1,0 +1,34 @@
+{
+  "claim": "Polybius says the wounded Scipio advised Sempronius to wait: a winter of drill would make the legions better, the fickle Celts would not stay loyal if the Carthaginians had to sit idle, and he himself hoped to be of real use once his wound was healed; Livy too says that Scipio wanted to put things off and argued against the battle in vain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-70",
+      "words": "τὰ γὰρ στρατόπεδα χειμασκήσαντα βελτίω"
+    },
+    {
+      "source": "polybius-greek-3-70",
+      "words": "τήν τε τῶν Κελτῶν ἀθεσίαν οὐκ ἐμμενεῖν ἐν τῇ πίστει, τῶν Καρχηδονίων ἀπραγούντων"
+    },
+    {
+      "source": "polybius-greek-3-70",
+      "words": "αὐτὸς ὑγιασθεὶς ἐκ τοῦ τραύματος ἀληθινὴν παρέξεσθαι χρείαν ἤλπιζε"
+    },
+    {
+      "source": "livy-latin-21-52",
+      "words": "trahi rem malebat"
+    },
+    {
+      "source": "livy-latin-21-53",
+      "words": "nequiquam dissentiente Cornelio parari ad propinquum certamen milites iubet"
+    }
+  ],
+  "hook": "One consul wants to wait for spring; the other does not",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-scipio-advice-doubted"
+  ],
+  "compared": {
+    "hash": "7c97617b3bf36aed8e650ed29bb57cc16cdb61b35b23a217e15ada78a9595d33"
+  }
+}

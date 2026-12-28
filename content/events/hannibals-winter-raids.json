@@ -1,0 +1,21 @@
+{
+  "title": "Livy: Hannibal's raids in the winter",
+  "facts": [
+    "livy-hannibal-wounded-near-placentia",
+    "livy-victumulae-sacked"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "romans-winter-in-placentia-and-cremona"
+  ]
+}

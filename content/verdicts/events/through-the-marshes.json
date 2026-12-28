@@ -1,8 +1,8 @@
 {
   "event": "through-the-marshes",
-  "hash": "96c41341270c7e01914dae1f253eee45609f4e25839971c3cc8a706cdb698ca3",
+  "hash": "0dfa530712938e499ed88693cc998a442ceb494decd792af7d6bd585a61f9213",
   "verdict": "supported",
-  "reason": "Polybius 3.79 and Livy 22.2 [2] state the march through the marshes, which Livy puts where the Arno had flooded; 'of Etruria' is the studio's label for the place. The guessed span of March to May 217 fits Livy's 'verna intemperie' in 22.2 [10].",
+  "reason": "Polybius 3.78-79 and Livy 22.2 describe the marshes on the way into Etruria and the lost eye; the guessed spring date fits Livy 22.2 [10] and p184.",
   "by": "fact-verifier",
-  "date": "2026-12-17"
+  "date": "2026-12-28"
 }

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says that during the winter among the Celts Hannibal kept his Roman prisoners from the battle under guard and gave them moderate rations (Shuckburgh: very sparing ones), but treated their allies kindly, told them he had come to fight Rome and not them, to give the Italians back their freedom and the towns and land they had lost to Rome, and sent them all home without ransom",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-77",
+      "words": "οὐκ ἐκείνοις ἥκειν πολεμήσων, ἀλλὰ Ῥωμαίοις ὑπὲρ ἐκείνων"
+    },
+    {
+      "source": "polybius-greek-3-77",
+      "words": "παρεῖναι γὰρ πρῶτον μὲν τὴν ἐλευθερίαν ἀνακτησόμενος Ἰταλιώταις"
+    },
+    {
+      "source": "polybius-greek-3-77",
+      "words": "ἀφῆκε πάντας χωρὶς λύτρων εἰς τὴν οἰκείαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-77",
+      "words": "Hannibal kept his Roman prisoners in close confinement, supplying them very sparingly with food"
+    },
+    {
+      "source": "polybius-greek-3-77",
+      "words": "τὰ μέτρια τῶν ἐπιτηδείων διδούς"
+    }
+  ],
+  "hook": "The allied prisoners go home with a message: Hannibal fights Rome, not Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "6cc76d61c3e87d62587df423f8f73539b46201e5b9c4c7d5a94e22c54fc7bf94"
+  }
+}
