@@ -1,6 +1,6 @@
 # Campaign map: what is open
 
-Nothing here is decided. A point that is settled moves into the [README](README.md). Cities, places and borders over the 30 episodes are a page of their own while the owner reads it: [places over time](../../design/places-over-time.md).
+Nothing here is decided. A point that is settled moves into the [README](README.md).
 
 ## Signs that tell the story
 
@@ -56,9 +56,70 @@ Every tool names its facts and may show only what they say. `npm run check` coul
 | Scipio marches up | A small fight: 500 Numidian against 300 Roman horse | `first-skirmish-at-the-rhone`, `goldsworthy-skirmish-claims` |
 | End of the half | Hannibal turns up the river; Scipio comes three days late; his army sails to Spain, he himself goes back | `army-at-the-rhone`, `march-away-from-the-sea`, `scipio-three-days-late`, `gnaeus-sent-to-iberia`, `livy-scipio-to-genua` |
 
+## Cities through the war
+
+*Decided on 28 December, not built.* The rules stand in the [README](README.md#cities); here is what is still to be made. The pictures are tests.
+
+![Capua in 217, 216, 212 and 211 BC](evidence/capua-over-the-war.jpg)
+
+Colour shows who holds the city, the ring shows the siege, size shows its weight. In the last picture Capua is smaller because Rome took its self-government. That still needs a fact, and so do the siege lines.
+
+| Order | What | First needed by |
+|---|---|---|
+| 1 | [#522](https://github.com/ChrisKre/hannibal-studio/issues/522): an event says what it changes, and the map and the check read it | Episode 2, Saguntum |
+| 2 | [#523](https://github.com/ChrisKre/hannibal-studio/issues/523): facts for the missing holders and for Capua's siege | Episodes 11 to 17 |
+| 3 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): the states besieged, taken and burnt, and four general pieces | Episode 2 for the states, 5 for the pieces |
+
+**How an event says it.** The entity only says how the city stood at the beginning of the series:
+
+```json
+"changes": [{ "place": "capua", "holder": "carthage", "facts": ["capua-treaty"] }]
+```
+
+What earlier episodes have shown is worked out from the scenes in the order of the episodes, never written down by hand.
+
+**What the check should find**
+
+1. **Error:** a scene shows a holder or state that is not true at its moment. A scene only names the event it plays after.
+2. **Error:** two events contradict each other, or a change has no fact.
+3. **Error:** the coloured area and the city in it have different sides, unless a fact says so.
+4. **Warning:** a city is large or named before the episode that introduces it.
+5. **Warning:** the map goes back in time without a year on screen.
+6. **Warning:** an episode recalls something about a place that no earlier episode showed.
+
+**The drawback:** a map of 212 BC cannot be drawn before Research has read about it.
+
+### Which places the series needs
+
+From the [series plan](../../../content/series/plan.json) and the episodes; it may change with episodes that have no script yet.
+
+| Job | Places (episodes) | What the map needs |
+|---|---|---|
+| Capital | Rome (3, 7, 8, 16, 18), Carthage (3, 11, 29) | Own model, built |
+| City that is besieged or changes hands | Saguntum (2), Capua (11, 17), Syracuse (13), Tarentum (14, 20), New Carthage (19) | Own model, built; states |
+| Town with one job in the story | Placentia, Cremona (5, 6), Geronium (8), Cannae as a store (9), Utica (25), the Taurini's town (5) | A general piece |
+| Harbour, landing | Lilybaeum, the Rhône mouth, Massalia (4), Africa (25) | A general piece |
+| Camp | 4, 6, 8, 9, 10, 16, 17, 23, 25, 28 | The camp sign ([#418](https://github.com/ChrisKre/hannibal-studio/issues/418)) |
+| Place of an oath or a speech | The altar (1), Juno Lacinia (24), the council of Carthage (3, 11, 29) | A name on the map; the scene itself is close or an adventure picture |
+| Pass, ford, narrow way | Rhône, Alps, Trasimene, Metaurus | Ground, not a piece ([troops in the terrain](../../design/troops-in-terrain.md)) |
+
+![Walled town, Roman colony, harbour town, hill village, burnt town](evidence/general-places.jpg)
+
+First drafts: the harbour and the square colony read at once, the hill village is too bare, and the burnt town needs smoke.
+
+## Borders that show the relation
+
+*Not decided; it waits for an episode about a border* ([#528](https://github.com/ChrisKre/hannibal-studio/issues/528)).
+
+![Hostile, neutral and friendly border](evidence/borders.jpg)
+
+**Hostile** is two rows facing each other with stakes and a few watchtowers, **neutral** one plain row, **friendly** two low rows with roads through. Shown only while the story is about that border, and fed by the events like the holders of cities. Two limits: gaps in a border already mean "not sure", so a friendly gap needs a visible road. And we know of no source for a line of towers along a border, so they are a sign and not a claim.
+
+More that would help, in this order: borders that move when land changes hands, rivers as borders where a source says so (the Ebro), forts and colonies at the edge (Placentia, Cremona), names of the realms on the land.
+
 ## Realms through the war
 
-Today there is one state, 218 BC. A routine that keeps the realms of every year in step with the facts is story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202).
+Today there is one state, 218 BC. A routine that keeps the realms of every year in step with the facts is story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202). It should read the same events as the cities, so that areas and cities cannot drift apart.
 
 | Years BC | What changes |
 |---|---|

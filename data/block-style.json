@@ -28,11 +28,11 @@
   },
   "close": {
     "about": "Close ground (a crossing, a march, a battle). heights: how many times life the measured heights are raised. Sizes are in layout units (1280 across the picture), so a unit keeps its size on the screen; from near_mpu to far_mpu metres a unit everything shrinks to far of that. unit: how large the pieces below are drawn",
-    "heights": 3, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
+    "heights": 3, "mountains": { "from_m": 2500, "cells_to_m": 40, "heights": 1.6, "rock_from": [0.23, 0.37], "sky": 2.5 }, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
     "boat": 34, "large_boat": 58, "raft": 62, "ship": 66, "elephant": 24, "swimming_horse": 17, "camp": 74, "fire": 7,
     "tree": 40, "tree_spacing": 46, "trees_from_mpu": 23, "trees_full_mpu": 15
   },
-  "campaign": { "city_width": 0.034, "city_ranks": [1, 0.8, 0.62], "city_free": "#6d6250", "tree": 0.0066, "count": { "about": "one block for 1,000 men, every block the same size: share of the picture's width; gap from middle to middle, small piece, slab [length, width, height] in blocks; seconds the others need to close up, seconds those who leave walk", "share": 0.005, "gap": 1.13, "small": 1.25, "slab": [4.6, 5.2, 0.9], "going": 2.4, "going_away": 4 },
+  "campaign": { "city_width": 0.06, "city_tall": 1.5, "city_large": 1.35, "city_ranks": [1, 0.8, 0.62], "city_free": "#6d6250", "tree": 0.0066, "count": { "about": "one block for 1,000 men, every block the same size: share of the picture's width; gap from middle to middle, small piece, slab [length, width, height] in blocks; seconds the others need to close up, seconds those who leave walk", "share": 0.005, "gap": 1.13, "small": 1.25, "slab": [4.6, 5.2, 0.9], "going": 2.4, "going_away": 4 },
     "trodden": { "about": "the pale ground under an army, so that it stands out on land of its own colour: plates [width, height] in blocks", "size": [2.1, 0.12], "top": "#c9ab74", "side": "#7d6538", "mark": "#c9ab74" },
     "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {

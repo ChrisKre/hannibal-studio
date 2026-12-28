@@ -7,14 +7,14 @@
 | | |
 |---|---|
 | **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
-| **Still open** | [proposal.md](proposal.md): signs for the story, the realms year by year, map moments in scripts; [cities and borders over the series](../../design/places-over-time.md) (waits for the owner) |
+| **Still open** | [proposal.md](proposal.md): signs for the story, the realms year by year, map moments in scripts; cities that change through the war; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
 ## Size
 
 One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
 
-- **Rome and Carthage are 3.4 % of the picture's width,** other cities less, by their historical importance. A city keeps its share of the picture while the camera moves, and may grow for a moment when the narrator speaks about it (not built).
+- **Rome and Carthage are about 5 % of the picture's width,** other cities less, by their historical importance, and all are drawn half as tall again as true to scale, so that the high camera sees their walls. A city keeps its share of the picture while the camera moves, and may grow by a third for a moment when the narrator speaks about it.
 - **One block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../../design/battle-and-units.md)).
 - The numbers stand in `data/block-style.json`, `campaign`.
 
@@ -39,7 +39,25 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ![Eight cities](evidence/eight-cities.jpg)
 
-Each important city is a small model with one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. These shapes come from general knowledge and have no source yet. The line under the name and the roof of the main building show who holds the city.
+Each important city is a small model with one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. These shapes come from general knowledge and have no source yet. The ground at its walls and the roof of the main building show who holds the city.
+
+![A city in the land, before and after 28 December](evidence/cities-in-the-land.jpg)
+
+A city sits in the land: walls in the land's colours, fields, farmsteads and roads around it, a small name. **The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../scenes/formats.md#scenes-contentscenesidjson)). A scene cannot change who holds a city.
+
+![Hidden, visible, named, lit, large](evidence/what-the-viewer-sees.jpg)
+
+**What was true and what the viewer sees are two things.** History decides the first, storytelling the second:
+
+| | What was true | What the viewer sees |
+|---|---|---|
+| Example | From 216 BC Capua is Hannibal's | In episode 11 Capua appears, large and named; in episode 12 small, without a name |
+| Decided by | An **event** of the story, which names its fact | The **scene** |
+| Written by | Research, judged by the fact-verifier | The scene designer |
+
+**Not built yet:** today the code holds the sides by year, which is right for 218 BC only. They will come from the events ([#522](https://github.com/ChrisKre/hannibal-studio/issues/522)).
+
+**Eight cities have a model of their own.** All other places will share four general pieces ([proposal](proposal.md#cities-through-the-war)).
 
 ## Everything small has a job
 
@@ -76,7 +94,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 |---|---|---|
 | The ground | `npm run map -- build campaign`, about 7 minutes | [The campaign stage](../map-and-terrain/formats.md#the-campaign-stage) |
 | Realms and borders | `data/map/realms/hannibal.json` over the shared lines in `data/map/borders.json` | The `about` of each file |
-| A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../../content.md#scenes-contentscenesidjson) |
+| A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../scenes/formats.md#scenes-contentscenesidjson) |
 | The drawing | `src/scene/block-map.ts`, `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
 | One picture with realms | `npm run map -- stills campaign --realms 218` | |
 

@@ -240,7 +240,7 @@ export function shiftTime(when: string, by: number): string {
 }
 
 /** The lists whose entries are keys in time order, by path in words (`*` any group). */
-const KEYED = [/^camera$/, /^time$/, /^realms$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/keys$/];
+const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/keys$/];
 const isKeyed = (path: Seg[]) => KEYED.some((r) => r.test(path.join("/")));
 
 /** Sorts a keyed list by time, stably: keys at the same time keep their order. */
@@ -431,7 +431,7 @@ function replace(f: SceneFile, op: ReplaceOp): string[] {
 function key(f: SceneFile, op: KeyOp, beats: BeatTime[]): void {
   const path = pathOf(f, op.target);
   const list = getAt(f, path) as { at: string }[];
-  if (!Array.isArray(list) || !isKeyed(path)) throw new Refused(`key ${op.target}: not a list of keys (camera, time, realms, moods, route/keys, snow/keys, groups/ID/keys)`);
+  if (!Array.isArray(list) || !isKeyed(path)) throw new Refused(`key ${op.target}: not a list of keys (camera, time, realms, cities, moods, route/keys, snow/keys, groups/ID/keys)`);
   if (typeof op.key?.at !== "string") throw new Refused(`key ${op.target}: a key says when ("at")`);
   timeOf(op.key.at, beats);
   const there = list.find((k) => k.at === op.key.at);
@@ -474,7 +474,7 @@ export interface Applied {
 }
 
 /** The lists a scene file may leave out until it needs them. */
-const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "battles", "highlights", "realms", "grows", "spotlights", "on_screen", "near", "sounds"];
+const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "battles", "highlights", "realms", "grows", "spotlights", "cities", "on_screen", "near", "sounds"];
 
 /** The operation itself, on working copies. */
 function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {

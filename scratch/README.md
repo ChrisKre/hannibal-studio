@@ -4,6 +4,6 @@ Throw-away code of workshops: measurements and prototypes, kept only so that the
 
 - `blocks/`: **the drawing kit of the block style.** Every picture of the new look is drawn with it ([README](blocks/README.md)). It stays until the renderer can draw the same.
 - `tempo/`, `drills/`: the fights and units of workshop A ([design page](../docs/design/battle-and-units.md)).
-- `cities/`: who holds a city at each episode, tested for workshop B ([design page](../docs/design/places-over-time.md)).
+- `cities/`: who holds a city at each episode, tested for workshop B ([what it showed](../docs/features/campaign-map/evidence/README.md#who-holds-a-city-tested-over-the-series)).
 - `block-trial/`: the trial of one 3D renderer on the close Rhône crossing ([design page](../docs/features/renderer/evidence/README.md)); the close ground of the kit.
 The measurements of the editor workshop (`editor-perf/`) were removed on 26 December 2026; they are in git at `fefc4a6`.

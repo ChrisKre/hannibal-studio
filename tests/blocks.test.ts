@@ -187,7 +187,7 @@ test("Block map: cities keep their share of the picture and carry their side's c
   const places = [{ id: "saguntum", label: "Sagunt", x: 0, y: 0 }, { id: "rome", label: "Rom", x: 50000, y: 0 }, { id: "cannae", label: "Cannae", x: 0, y: 0 }];
   const [rome, saguntum, ...more] = citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1000 }, 218);
   assert.equal(more.length, 0);
-  assert.equal(rome!.wide, 1280000 * 0.034);
+  assert.equal(rome!.wide, 1280000 * MAP.city_width);
   assert.deepEqual([rome!.side, saguntum!.side, citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1 }, 220)[1]!.side], ["rome", "carthage", "saguntum"]);
 });
 
@@ -244,6 +244,20 @@ function inventedStage(w = 300, h = 200): { stage: Stage; relief: Uint8Array; ri
   const line = (x: number, km2: number, n = 40) => ({ points: Array.from({ length: n }, (_, k) => [x, 1990 - k * 100] as [number, number]), km2: Array.from({ length: n }, () => km2) });
   return { stage, relief, rivers: { km2Min: 50, lines: [line(1000, 90000), line(-2000, 100)] } };
 }
+
+test("Block ground: a stage that keeps what the byte rounds away has no steps high up (#408)", () => {
+  const [w, h, top] = [200, 40, 4000];
+  const relief = new Uint8Array(w * h * 4);
+  const true_ = (i: number) => 2000 + i * 1.5 + 6 * Math.sin(i / 4);
+  for (let c = 0; c < w * h; c++) {
+    const q = Math.sqrt(true_(c % w) / top) * 255;
+    relief[4 * c + 1] = Math.round(q);
+    relief[4 * c + 3] = Math.round((q - Math.round(q) + 0.5) * 250);
+  }
+  const worst = (z: Float32Array) => Math.max(...Array.from({ length: 160 }, (_, i) => Math.abs(z[20 * w + 20 + i]! - true_(20 + i))));
+  assert.ok(worst(heights(relief, w, h, top)) > 2, "whole bytes are off by metres");
+  assert.ok(worst(heights(relief, w, h, top, true)) < 0.5, String(worst(heights(relief, w, h, top, true))));
+});
 
 test("Block ground: heights lose the steps of their byte and stay true to it; distances to the water have the right sign", () => {
   const { stage, relief, rivers } = inventedStage();

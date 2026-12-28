@@ -39,6 +39,6 @@ Arrows say there were archers; a rout says one side fled. An effect therefore na
 
 ## Other features
 
-- **Needs:** the [renderer](../renderer/README.md), the words of a [scene file](../../content.md#scenes-contentscenesidjson).
+- **Needs:** the [renderer](../renderer/README.md), the words of a [scene file](../scenes/formats.md#scenes-contentscenesidjson).
 - **Used by:** the scenes, and [sieges](../sieges/README.md) later.
 - **Its sound** is a cue of its own: [voice and sound](../voice-and-sound/README.md).

@@ -6,7 +6,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { borderBlocks, citiesOf, type CityStand, landUnder, MAP, type Realms, type RealmsInput, realmsOf } from "../scene/block-map.ts";
+import { borderBlocks, citiesOf, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
@@ -138,7 +138,8 @@ export class BlockView {
     const realms = this.realms(m);
     let cities: CityStand[] = [];
     if (this.r.on.map) {
-      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, m.realms?.year ?? 218);
+      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, m.realms?.year ?? 218, m.cities);
+      plan.camps.parts.push(...cities.flatMap((c) => farmsteads(this.r.on, c)));
       this.r.realms(realms, m.realms?.alpha);
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));
@@ -149,10 +150,11 @@ export class BlockView {
     ctx.globalAlpha = 1;
     ctx.drawImage(this.r.canvas, 0, 0, w, h);
     if (realms && m.spot) this.spot(ctx, realms, m.spot, u, [
-      ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (0.62 * c.wide * u) / view.mpu] as const),
+      ...cities.filter((c) => c.side && m.spot!.on.includes(c.side)).map((c) => [...this.px([c.x, c.y]), (2.2 * c.reach * u) / view.mpu] as const),
       ...m.marks.filter((q) => q.alpha > 0.5 && m.spot!.on.includes(q.side)).map((q) => [...this.px([q.x, q.y]), 22 * u] as const),
     ]);
     this.moods(ctx, m, u, view);
+    this.light(ctx, cities, u, view);
     if (this.r.on.map && this.named) this.names(ctx, cities, u);
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
@@ -201,7 +203,34 @@ export class BlockView {
     return c;
   }
 
-  /** The cities' names under them, with a line in the side's colour. */
+  /** A city the narrator speaks about stands in warm light, and the rest of the picture goes a little darker. */
+  private light(ctx: Ctx, cities: CityStand[], u: number, view: View): void {
+    const lit = cities.filter((c) => c.lit > 0.003);
+    if (!lit.length) return;
+    const { width: w, height: h } = ctx.canvas;
+    const c = document.createElement("canvas");
+    [c.width, c.height] = [w, h];
+    const x = c.getContext("2d")!;
+    x.fillStyle = `rgba(8, 6, 12, ${0.46 * Math.max(...lit.map((q) => q.lit))})`;
+    x.fillRect(0, 0, w, h);
+    x.globalCompositeOperation = "destination-out";
+    const pool = (to: CanvasRenderingContext2D | Ctx, q: CityStand, r: number, stops: [number, string][]) => {
+      const [px, py] = this.px([q.x, q.y]);
+      const g = to.createRadialGradient(px, py, 0, px, py, r);
+      for (const [at, colour] of stops) g.addColorStop(at, colour);
+      to.fillStyle = g;
+      to.fillRect(px - r, py - r, 2 * r, 2 * r);
+    };
+    const r = (q: CityStand) => (q.reach * u) / view.mpu;
+    for (const q of lit) pool(x, q, 5.5 * r(q), [[0.3, `rgba(0, 0, 0, ${q.lit})`], [1, "rgba(0, 0, 0, 0)"]]);
+    ctx.drawImage(c, 0, 0);
+    ctx.save();
+    ctx.globalCompositeOperation = "soft-light";
+    for (const q of lit) pool(ctx, q, 3 * r(q), [[0, `rgba(255, 214, 130, ${0.6 * q.lit})`], [1, "rgba(255, 214, 130, 0)"]]);
+    ctx.restore();
+  }
+
+  /** The cities' names under them. Who holds a city shows in the ground around it. */
   private names(ctx: Ctx, cities: CityStand[], u: number): void {
     const write = (text: string, x: number, y: number, size: number, colour: string, apart: number) => {
       ctx.font = `700 ${size}px Cinzel`;
@@ -216,17 +245,13 @@ export class BlockView {
       return ctx.measureText(text).width;
     };
     for (const c of cities) {
-      const [x, y] = this.px([c.x, c.y - 0.45 * c.wide]);
-      const size = [20, 16.5, 14][c.rank - 1]! * u;
+      const up = c.shown * c.named;
+      if (up < 0.01) continue;
+      const [x, y] = this.px([c.x, c.y - 1.3 * c.reach]);
+      const size = [16.5, 14, 12.5][c.rank - 1]! * u;
       ctx.save();
-      const wide = write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
-      ctx.fillStyle = c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free;
-      ctx.strokeStyle = "rgba(12, 9, 10, 0.9)";
-      ctx.lineWidth = 2.4 * u;
-      ctx.beginPath();
-      ctx.rect(x - wide / 2, y + 1.14 * size, wide, 3.4 * u);
-      ctx.stroke();
-      ctx.fill();
+      ctx.globalAlpha = up;
+      write(c.label, x, y + 0.9 * size, size, c.rank === 1 ? "#f1d79a" : INK.name, 0.06);
       ctx.restore();
     }
   }

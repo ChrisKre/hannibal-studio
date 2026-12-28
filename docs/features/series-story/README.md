@@ -76,4 +76,4 @@ Cold open, title, recap and cliffhanger together take about 2 to 4 of the 20 min
 ## Other features
 
 - **Needs:** [facts and library](../facts-and-library/README.md) (what may be said).
-- **Used by:** [voice and sound](../voice-and-sound/README.md) (what is spoken), [storyboards](../storyboard-and-elements/formats.md#briefs-contentbriefsidjson) and [scenes](../../content.md#scenes-contentscenesidjson) (what is shown), [film and packaging](../film-and-packaging/README.md) (titles, parts, the sources page), the [Episode pages](../episode-pages/README.md).
+- **Used by:** [voice and sound](../voice-and-sound/README.md) (what is spoken), [storyboards](../storyboard-and-elements/formats.md#briefs-contentbriefsidjson) and [scenes](../scenes/formats.md#scenes-contentscenesidjson) (what is shown), [film and packaging](../film-and-packaging/README.md) (titles, parts, the sources page), the [Episode pages](../episode-pages/README.md).

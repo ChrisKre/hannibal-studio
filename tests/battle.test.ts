@@ -138,3 +138,59 @@ test("Pace: a beat with a pace of its own keeps its length whatever the voice do
   assert.deepEqual([s.beats[0]!.end, s.beats[1]!.end], [40, 47]);
   assert.deepEqual(s.beats[0]!.sentences, [0, 30]);
 });
+
+/** A route in a wide bend: 3 km east, a quarter circle, then north; the ground is higher to its left. */
+const bend = (() => {
+  const pts: [number, number][] = [];
+  for (let x = -3000; x < 0; x += 50) pts.push([x, 0]);
+  for (let a = 0; a <= 90; a += 5) pts.push([600 * Math.sin((a * Math.PI) / 180), 600 - 600 * Math.cos((a * Math.PI) / 180)]);
+  for (let y = 650; y <= 3000; y += 50) pts.push([600, y]);
+  let d = 0;
+  const points = pts.map(([x, y], i) => [x, y, 0, (d += i ? Math.hypot(x - pts[i - 1]![0], y - pts[i - 1]![1]) : 0)] as [number, number, number, number]);
+  const high = points.map((_, i) => {
+    const [a, b] = [pts[Math.max(0, i - 1)]!, pts[Math.min(pts.length - 1, i + 1)]!];
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    return [-(b[1] - a[1]) / l, (b[0] - a[0]) / l] as [number, number];
+  });
+  return { id: "bend", label: "t", grade: "reconstructed", points, high, length: d };
+})();
+const fromBend = (x: number, y: number) => Math.min(...bend.points.map((p) => Math.hypot(p[0] - x, p[1] - y)));
+const column = (steps: Battle["steps"], more: Battle["units"] = [], across = 0) =>
+  resolve(scene({ units: [{ id: "r", group: "rom", blocks: 40, files: 5, at: { place: { route: 0.45, across } }, column: true }, ...more], steps }, { route: { id: "bend", keys: [] } }), script, bend);
+
+test("Column: every block goes the way the front went, two by two, round the bend and beside the route", () => {
+  for (const across of [0, 150]) {
+    const s = column([{ at: "kampf", units: ["r"], do: "march", route: 0.7, column: true }], [], across);
+    for (const t of [0, 10, 20, 35]) {
+      const all = fighters(s, t);
+      assert.equal(all.length, 40);
+      for (const q of all) assert.ok(Math.abs(fromBend(q.x, q.y) - across) < 1.3 * LENGTH, `${t}: ${fromBend(q.x, q.y)}`);
+      for (const p of all) for (const q of all) if (p.id < q.id) assert.ok(Math.hypot(p.x - q.x, p.y - q.y) > 0.8 * LENGTH, "none in another");
+    }
+  }
+});
+
+test("Column: it is struck on its flank, each attacker at a stretch of its own; it draws up in its files again when it attacks", () => {
+  const foe = (id: string, y: number) => ({ id, group: "gallier", blocks: 10, files: 5, at: { place: [y, 700] as [number, number] }, facing: 90 });
+  const s = column([
+    { at: "kampf", units: ["g1", "g2"], do: "attack", on: ["r"] },
+    { at: "kampf +20", units: ["r"], do: "lose", blocks: 4, until: "kampf +34" },
+  ], [foe("g1", -500), foe("g2", -500)]);
+  assert.deepEqual(battleProblems(s), []);
+  const at = fighters(s, 33).filter((q) => q.of[0] === "g");
+  const middle = (n: number) => { const l = at.filter((q) => q.of === `gallier/${n}`); return l.reduce((a, q) => a + q.x, 0) / l.length; };
+  assert.ok(Math.abs(middle(0) - middle(1)) > 4 * LENGTH, `${middle(0)} ${middle(1)}`);
+  assert.ok(at.every((q) => q.y > 0), "from the side they came from");
+  // Who falls had a foe beside him: nobody dies on the far side of the column.
+  const down = fighters(s, 36).filter((q) => q.of[0] === "r" && q.fallen > 0);
+  assert.equal(down.length, 4);
+  assert.ok(down.every((q) => q.y > 0), String(down.map((q) => q.y)));
+  const wide = column([{ at: "kampf", units: ["r"], do: "attack", on: ["g"] }], [foe("g", -100)]);
+  const r = fighters(wide, 30).filter((q) => q.of[0] === "r");
+  assert.equal(new Set(r.map((q) => q.unit.files.length)).values().next().value, 5);
+});
+
+test("Column: a march says where to in one way; along the route it is one unit's", () => {
+  assert.throws(() => column([{ at: "kampf", units: ["r"], do: "march" }]), /one of them/);
+  assert.throws(() => column([{ at: "kampf", units: ["r"], do: "march", route: 0.6, to: [[0, 0]] }]), /one of them/);
+});

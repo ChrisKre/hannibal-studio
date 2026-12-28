@@ -33,7 +33,7 @@ The sound catalogue (#323): every sound effect, ambience, sting and music track 
 
 ## Sound cues in a scene
 
-The field `sounds` of a scene file (`content/scenes/ID.json`, [scenes](../../content.md#scenes-contentscenesidjson)):
+The field `sounds` of a scene file (`content/scenes/ID.json`, [scenes](../scenes/formats.md#scenes-contentscenesidjson)):
 
 - **A cue**: `[{ id?, sound, at, until? | seconds?, gain?, why? }]` and `{ id: "auto:…", off: true }` (#324): a sound of the catalogue from `at` until `until` (or for `seconds`, or for the sound's own length), at `gain` dB (the kind's level unless said: effects −14, ambience −24, stings −12). Times are beats with offsets, so cues stretch with the beats like keys.
 - **Elements bring default cues** (`sounds` in `src/scene/elements.ts`): a boat rows (`oars-steady`) and a ship sails (`ship-sea`) and a raft creaks (`wood-creak`) while it moves, a horse swims (`horses-swimming`) while seen, an elephant trumpets once per scene at most, a fight clashes; counters bring nothing (sparse, decided 15 Dec). A default's id is `auto:SOUND:GROUP` (`auto:SOUND` for a once-per-scene one, `auto:SOUND:A-B` for a fight); a hand cue with that id replaces it, `off: true` takes it away. A scene is heard only while it is on screen; the same element sound from several groups at once is one stretch.

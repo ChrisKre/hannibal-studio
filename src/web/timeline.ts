@@ -45,7 +45,7 @@ const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string,
 };
 
 /** Layers whose objects are keys of one list, drawn as one track. */
-const ONE_TRACK: Record<string, string> = { camera: "Kamera", time: "Licht", moods: "Stimmungen", realms: "Reiche" };
+const ONE_TRACK: Record<string, string> = { camera: "Kamera", time: "Licht", moods: "Stimmungen", realms: "Reiche", cities: "Städte" };
 
 export interface Track {
   name: string;

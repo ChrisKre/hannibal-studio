@@ -50,16 +50,21 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **One block stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
 - An army carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
-- A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, named or highlighted. [27 Dec][27a]
+- A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
+- A city changes only through an event of the story that names its fact. [28 Dec][28a]
+- Cities sit in the land: large and tall, in the land's colours, with fields, farmsteads and roads around them, on ground in their holder's colour, with a small name. Eight have models of their own, four general pieces stand for the rest. [28 Dec][28a]
+- A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
 
 ## Battles
 
 - **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
+- **Fights are seen from a distance,** not close up: the picture is at least 4 km wide. [28 Dec][28b]
 - In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In battles every block carries the sign of its unit. [27 Dec][27c]
+- A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
 - Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, shields overhead only at New Carthage in 209 BC. [27 Dec][27c]
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
 - A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
@@ -119,6 +124,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28b]: decisions/2026-12.md#28-december-2026-fights-from-further-away-and-the-alps
+[28a]: decisions/2026-12.md#28-december-2026-places-over-time-cities-in-the-land-troops-in-the-terrain
 [27e]: decisions/2026-12.md#27-december-2026-the-map-tells-the-story-adventure-scenes-are-the-exception
 [27d]: decisions/2026-12.md#27-december-2026-1846-one-folder-per-feature
 [27c]: decisions/2026-12.md#27-december-2026-1807-how-units-meet-look-and-count

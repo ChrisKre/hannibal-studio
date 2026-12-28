@@ -1,7 +1,7 @@
 /**
  * The cut of a film and its chunks, from the scene files alone (#15, #332). Pure TypeScript, no browser and no Node.
  *
- * A script told on several stages has a scene per stage (docs/content.md, `on_screen`): a scene with spans is on screen
+ * A script told on several stages has a scene per stage (docs/features/scenes/formats.md, `on_screen`): a scene with spans is on screen
  * in them, a scene without spans fills the rest. Frame `i` shows second `i / fps` of the script's clock, in the scene on
  * screen then.
  *

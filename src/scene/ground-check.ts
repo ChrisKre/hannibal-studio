@@ -5,6 +5,7 @@
  * 30 m or less, the river cells (flag 2), which are what the picture shows as the river. The line's width is the check's
  * own measure, not read from the picture. A float (boat, ship, raft, swimming horse) whose centre is on land fails;
  * so does a counter, camp, fire or elephant on water, unless its group says it is afloat then (`afloat`, with why).
+ * The blocks of a battle stand on land too, off rock steeper than 45 degrees, and wade a brook only to cross it (#525).
  * Only what can be seen counts: marks inside the picture, while the scene is on screen (`on_screen`).
  */
 import { existsSync, readFileSync } from "node:fs";
@@ -18,6 +19,12 @@ import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts
 export const STEP = 0.1;
 /** Seconds a block that lands may still be over the water. */
 const ASHORE = 6;
+/** Seconds a block may stand in a brook the river cells do not hold: long enough to cross it, not to march in it. */
+const WADING = 8;
+/** Seconds a block may be on steep rock: a march over a ledge, not a stand on it. */
+const LEDGE = 1.5;
+/** Metres each way over which the ground's steepness is taken, and the rise over run from which it is rock no unit stands on. */
+const [AROUND, STEEP] = [25, 1];
 /** The film's layout: 720 units on the short side, 1280 on the long. */
 const [UW, UH] = [1280, 720];
 
@@ -39,19 +46,29 @@ export interface DrawnGround {
   /** Distance in metres to the nearest river line, and that line's drainage there (km²). */
   river: (x: number, y: number, within: number) => { d: number; km2: number } | null;
   km2Min: number;
+  /** Rise over run of the ground round a place. */
+  slope: (x: number, y: number) => number;
+  /** The stage keeps its heights finer than whole bytes (#408). */
+  fine: boolean;
 }
 
 /** Reads a built stage's water: its relief flags and its river lines, the lines bucketed by 2 km for a quick lookup. */
 export function drawnGround(root: string, stage: string): DrawnGround {
   const dir = join(root, "data", "cache", "map", stage);
   if (!existsSync(join(dir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
-  const s = JSON.parse(readFileSync(join(dir, "stage.json"), "utf8")) as { width: number; height: number; box: { west: number; north: number; cell: number } };
+  const s = JSON.parse(readFileSync(join(dir, "stage.json"), "utf8")) as { width: number; height: number; relief?: { top: number; fine?: boolean }; box: { west: number; north: number; cell: number } };
   const relief = readFileSync(join(dir, "relief.bin"));
   const flag = (x: number, y: number) => {
     const c = Math.floor((x - s.box.west) / s.box.cell), r = Math.floor((s.box.north - y) / s.box.cell);
     if (c < 0 || r < 0 || c >= s.width || r >= s.height) return 0;
     return relief[(r * s.width + c) * 4 + 2]!;
   };
+  const height = (x: number, y: number) => {
+    const c = Math.max(0, Math.min(s.width - 1, Math.floor((x - s.box.west) / s.box.cell))), r = Math.max(0, Math.min(s.height - 1, Math.floor((s.box.north - y) / s.box.cell)));
+    const o = (r * s.width + c) * 4;
+    return ((relief[o + 1]! + (s.relief?.fine ? relief[o + 3]! / 250 - 0.5 : 0)) / 255) ** 2 * (s.relief?.top ?? 0);
+  };
+  const slope = (x: number, y: number) => Math.hypot(height(x + AROUND, y) - height(x - AROUND, y), height(x, y + AROUND) - height(x, y - AROUND)) / (2 * AROUND);
   const rivers = existsSync(join(dir, "rivers.json"))
     ? (JSON.parse(readFileSync(join(dir, "rivers.json"), "utf8")) as { km2Min: number; lines: { points: number[][]; km2: number[] }[] })
     : { km2Min: 1, lines: [] };
@@ -81,7 +98,7 @@ export function drawnGround(root: string, stage: string): DrawnGround {
         }
     return best;
   };
-  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min };
+  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min, slope, fine: !!s.relief?.fine };
 }
 
 /** Is it water here at this camera: a wet cell, or inside the river line as wide as it is at `mpu`. */
@@ -99,7 +116,7 @@ export interface GroundSpan {
   group: string;
   element: string;
   mark: number;
-  want: "water" | "land";
+  want: "water" | "land" | "no rock" | "no brook";
   from: number;
   to: number;
   /** Stage metres where it was first wrong. */
@@ -145,18 +162,21 @@ export function groundSpans(s: Scene, g: DrawnGround, step = STEP): GroundSpan[]
       // The blocks of a battle stand on land too, but for those just stepping out of a boat.
       if (s.file.battles.length && i % 5 === 0)
         for (const k of fighters(s, t)) {
-          if (k.since < ASHORE || !inPicture(m, k.x, k.y) || !waterAt(g, k.x, k.y, m.view.mpu)) continue;
-          const key = `${k.of}#${k.id}`;
+          if (k.since < ASHORE || k.fallen > 0 || !inPicture(m, k.x, k.y)) continue;
+          // Steepness needs the fine heights: whole bytes make steps of 20 m high up.
+          const want = waterAt(g, k.x, k.y, m.view.mpu) ? "land" : g.fine && g.slope(k.x, k.y) > STEEP ? "no rock" : g.banks && g.river(k.x, k.y, 15) ? "no brook" : null;
+          if (!want) continue;
+          const key = `${k.of}#${k.id}/${want}`;
           bad.add(key);
           const sp = open.get(key);
           if (sp) sp.to = t;
-          else open.set(key, { group: k.of.split("/")[0]!, element: "block", mark: k.id + 1, want: "land", from: t, to: t, at: [Math.round(k.x), Math.round(k.y)] });
+          else open.set(key, { group: k.of.split("/")[0]!, element: "block", mark: k.id + 1, want, from: t, to: t, at: [Math.round(k.x), Math.round(k.y)] });
         }
       for (const key of [...open.keys()]) if (!bad.has(key) && !(i % 5 && key.includes("/"))) close(key);
     }
     for (const key of [...open.keys()]) close(key);
   }
-  return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group) || p.mark - q.mark);
+  return out.filter((q) => q.to - q.from > (q.want === "no brook" ? WADING : q.want === "no rock" ? LEDGE : -1)).sort((p, q) => p.from - q.from || p.group.localeCompare(q.group) || p.mark - q.mark);
 }
 
 /** The spans as sentences, one per group and kind of wrong, with its marks and seconds. */
@@ -170,7 +190,7 @@ export function groundProblems(s: Scene, spans: GroundSpan[]): string[] {
   return [...by.values()].map((list) => {
     const f = list[0]!;
     const secs = list.map((x) => (x.from === x.to ? `${x.from.toFixed(1)}` : `${x.from.toFixed(1)}–${x.to.toFixed(1)}`) + ` s (mark ${x.mark}, ${beatAt(x.from)})`);
-    const what = f.want === "water" ? `a ${f.element} floats, but stands on land` : `a ${f.element} stands on land, but is in the water (say \`afloat\` on the group with why, if it crosses)`;
+    const what = f.want === "no rock" ? "a block stands on rock steeper than 45 degrees" : f.want === "no brook" ? `a block marches in a brook for more than ${WADING} s; move the way beside it (\`across\`)` : f.want === "water" ? `a ${f.element} floats, but stands on land` : `a ${f.element} stands on land, but is in the water (say \`afloat\` on the group with why, if it crosses)`;
     return `group ${f.group}: ${what} at ${secs.slice(0, 6).join(", ")}${secs.length > 6 ? `, and ${secs.length - 6} more` : ""}; first at ${f.at.join(", ")}`;
   });
 }

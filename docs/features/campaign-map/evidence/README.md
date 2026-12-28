@@ -8,22 +8,36 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 | Which areas hold follows the year | The same tests | ✔ |
 | One empire has one colour | `tests/block-style.test.ts` | ✔ |
 | Cities keep their share of the picture and carry the colour of who holds them that year | `tests/blocks.test.ts` | ✔ |
+| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it; farmsteads keep off walls, water and slopes | `tests/cities.test.ts` (28 Dec) | ✔ |
 | One block is 1,000 men and 0.5 % of the picture; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Spotlight and a change of year run over their seconds | `tests/realm-motion.test.ts` | ✔ |
 | A realm that gains ground (`grows`) is drawn | The code refuses it: "blocks draw no grows yet" | ✘ not built |
 
 40 of 40 tests passed in 17 seconds.
 
-**The pictures are older than this page.** The one from the studio is from 27 December, 1 o'clock at night, before the counted armies. Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
+**The pictures are older than this page.** The two from the studio are from 28 December (`npm run scene -- stills rhone-uebergang-karte 54 75`). Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
 
 **Measured on 26 December with the kit:** 2 to 3 seconds a picture at 1280 × 720 without a graphics card, three running at once.
 
 **Not tested:** reading it on a phone, and whether a viewer takes border blocks for troops. In the pictures they are much smaller, dark and still, and carry no mark.
 
+## Who holds a city, tested over the series
+
+Tested on 27 December over all 30 episodes and five cities, 150 cases ([test](../../../../scratch/cities/truth.ts)): how should the map know who holds a city?
+
+| Way | Result |
+|---|---|
+| By year | ✘ Wrong in 10 of 150. Capua would be Hannibal's in episodes 9 and 10, before the battle of Cannae, and it goes over only after it |
+| By episode number | ✘ Breaks because the series goes back in time: episode 15 starts six years before the end of episode 14 |
+| By the events of the story | Chosen; not built. 4 of 14 holders have no fact yet: Capua and Tarentum before they change sides, Syracuse in 214 BC, Rome's return to Saguntum |
+| What the code does now, sides written in by hand | ✘ Right in 218 BC only. Capua stays Roman through its whole time with Hannibal, New Carthage stays Carthaginian after Scipio takes it, Saguntum after Rome gets it back in 212 BC |
+
+The pictures of Capua, the general places, the borders and the five steps of a city come from a throw-away copy of the studio, looked at from one distance and never in a moving film.
+
 ## Make it again
 
 ```
-node --test tests/realms.test.ts tests/realm-motion.test.ts tests/counts.test.ts tests/block-style.test.ts tests/blocks.test.ts    # 17 seconds
+node --test tests/realms.test.ts tests/realm-motion.test.ts tests/cities.test.ts tests/counts.test.ts tests/block-style.test.ts tests/blocks.test.ts    # 17 seconds
 npm run map -- build campaign                       # about 7 minutes, needs the height tiles
 npm run map -- stills campaign --realms 218
 ```
