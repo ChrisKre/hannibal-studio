@@ -64,10 +64,11 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 `npm run studio`, then "Kampagnenkarte im Lauf des Krieges" (`/?map`). A slider runs over all events of the story; the map shows the state after each.
 
 - **What moves:** land and cities take the colour of their new holder. A city appears at the first event that reaches it; Rome and Carthage are always there. "Änderung" jumps to the next event that changes something.
-- **A click** on a city or an area says who holds it, since which event, by which facts, and what no fact says yet. A ring marks where the event happens, a dashed one a siege; the film draws neither.
+- **Towns without a model** (Locri, Croton, Agrigentum …) are dots in the colour of their holder, from the first event that reaches them; their names show from closer up. The film does not draw them.
+- **A click** on a city, a town or an area says who holds it, since which event, by which facts, and what no fact says yet. A ring marks where the event happens, a dashed one a siege; the film draws neither.
 - **What the owner may change here:** what the viewer sees of a city from an event on (hidden, visible, named, lit, large). Who holds it changes only through an event and its fact.
 - **Notes for the agent** at a city, an area, any spot, or the event itself: [one format](../scene-editor/formats.md#notes-for-the-agent-contentnotes) with the scene editor.
-- **What it cannot show yet:** armies and marches, and every change no event carries so far. The panel lists the known gaps ("Was die Karte noch nicht weiß"): among them Spain after 209 BC and when southern Italy came back to Rome.
+- **What it cannot show yet:** armies and marches, and every change no event carries so far. The panel lists the known gaps ("Was die Karte noch nicht weiß"): among them Spain from 218 to 206 BC, and when each people and town of southern Italy came back to Rome.
 
 Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files.
 
