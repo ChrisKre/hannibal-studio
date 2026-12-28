@@ -825,6 +825,66 @@
         "livy-peoples-who-went-over"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.44": {
+      "date": "2026-12-28",
+      "hash": "7e330b1a15e72f6058cd927ec9e2afda790569719f790b7f71a3460c9e38dc89",
+      "facts": [],
+      "covered": [
+        "livy-consuls-quarrel-at-cannae",
+        "livy-two-camps-at-geronium"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.45": {
+      "date": "2026-12-28",
+      "hash": "4de50060fb1eb94fda44a37577eee240b6f1a3e52886160d72cc6b0af3671be0",
+      "facts": [],
+      "covered": [
+        "livy-varro-without-consulting",
+        "numidians-raid-the-watering",
+        "roman-commanders-at-cannae",
+        "roman-wings-at-cannae",
+        "romans-cross-and-form-one-line"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.46": {
+      "date": "2026-12-28",
+      "hash": "adad3c2ffb03004e880833872d01ab68d8ad8d07f675a7cfeb0bee8821c2e23f",
+      "facts": [],
+      "covered": [
+        "cannae-dress-of-celts-and-iberians",
+        "cannae-sun-from-the-side",
+        "cannae-swords-and-shields",
+        "hannibal-crosses-at-two-places",
+        "libyans-in-roman-arms",
+        "livy-maharbal-on-the-right",
+        "livy-volturnus-dust",
+        "punic-army-at-cannae",
+        "punic-line-at-cannae"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.47": {
+      "date": "2026-12-28",
+      "hash": "376bd28c82a8657a2a30428dce918977dbcc18efb57f8b532db8a2d0a4fc3ce4",
+      "facts": [],
+      "covered": [
+        "cannae-cavalry-fight-on-foot",
+        "livy-romans-push-long"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.48": {
+      "date": "2026-12-28",
+      "hash": "b916372a1d0acca440bf92e01b81cd66b2cc91c66e07eacfbec031e46b7e299f",
+      "facts": [],
+      "covered": [
+        "hasdrubal-turns-on-the-rear",
+        "livy-false-deserters"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

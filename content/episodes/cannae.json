@@ -17,7 +17,8 @@
     "cannae-roman-left-routed",
     "cannae-centre-gives-way",
     "cannae-romans-destroyed",
-    "cannae-flight"
+    "cannae-flight",
+    "cannae-night-breakout"
   ],
   "threads": [
     "rome-does-not-break",
@@ -78,6 +79,7 @@
       "livy-maharbal-on-the-right",
       "livy-officers-killed-and-captured",
       "livy-romans-push-long",
+      "livy-tuditanus-breaks-out",
       "livy-varro-fifty-or-seventy",
       "livy-varro-without-consulting",
       "livy-volturnus-dust",
@@ -97,8 +99,5 @@
       "romans-circle-shrinks",
       "romans-cross-and-form-one-line"
     ]
-  },
-  "gaps": [
-    "The Romans in the two camps and in the village after the battle (Livy 22.50-52): no fact from Livy yet tells what became of them; only livy-fugitives-to-the-camps, Goldsworthy's count of about 17,000 who surrendered in the camps by the next day (goldsworthy-livy-dead-more-plausible) and his note that the survivors in the camps surrendered with little resistance on 3 August (goldsworthy-camps-surrender, told in nach-cannae) touch it"
-  ]
+  }
 }
