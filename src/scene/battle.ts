@@ -260,6 +260,8 @@ export interface Film {
   clash: Pair | null;
   /** Which unit touched which foe, and when, in a battle with a version. */
   touched: { unit: string; foe: string; t: number }[];
+  /** Units of blocks that should have fallen, but found no foe before them any more. */
+  spared: string[];
   /** What went wrong or was never reached, as sentences. */
   problems: string[];
 }
@@ -474,6 +476,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const steps = b.steps.map((q) => ({ q, t: time(q.at) }));
   /** Who falls when: [second, one of these units]. */
   const deaths: { t: number; units: Unit[] }[] = [];
+  /** Units of blocks that should have fallen, but no foe was before them any more. */
+  const spared: string[] = [];
   const landings: { t: number; group: string; mark: number; want: { u: Unit; rank: number; file: number }[] }[] = [];
 
   const begin = (q: BattleStep, t: number) => {
@@ -617,13 +621,13 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
       const front = us.flatMap((u) => (u.trail || u.sided !== undefined ? u.files.flatMap((f) => f.map((m) => [m])) : u.files).filter((f) => f.length && f[0]!.died === Infinity && f[0]!.born <= t && t - f[0]!.hit > 1.6).map((f) => ({ m: f[0]!, n: f.length + 1.4 * R(f[0]!.id, k) - (u.spot === undefined ? 0 : 1.5 * Math.abs((2 * f[0]!.file) / Math.max(1, u.files.length - 1) - 1 - u.spot)) - (faced(f[0]!) ? 0 : 99) })));
       // (In a column every block is a front.) Everyone in front has just struck: it falls a moment later.
       if (!front.length) {
-        later();
+        if (!later() && free) spared.push(us[0]!.id);
         continue;
       }
       const m = front.reduce((p, q) => (q.n > p.n ? q : p)).m;
       // With a version nobody falls before a foe has reached him: he falls as soon as one has.
       if (free && !faced(m)) {
-        if (!later()) problems.push(`a block of ${m.u.id} should fall, but no foe is before it any more at ${t.toFixed(1)} s: begin the losses earlier, or name fewer`);
+        if (!later()) spared.push(m.u.id);
         continue;
       }
       m.died = t;
@@ -849,7 +853,11 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     frames.push(x);
   }
   for (const q of b.steps) if (q.do === "attack") for (const id of q.units) if (!reached.has(id)) problems.push(`${id} never reaches its foe: begin its attack earlier, or let it start nearer`);
-  return { from, men, frames, clash, touched, problems };
+  if (free && stop === Infinity) {
+    for (const d of deaths) spared.push(d.units[0]!.id);
+    for (const id of new Set(spared)) problems.push(`${spared.filter((q) => q === id).length} more of ${id} should fall, but no foe is before them any more: begin the losses earlier, or name fewer`);
+  }
+  return { from, men, frames, clash, touched, spared, problems };
 }
 
 /** Worked out once for each battle as it stands: the editor resolves a scene again after every change, most of which leave its battles alone. */

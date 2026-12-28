@@ -81,7 +81,7 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 - **The story fixes the moments, never the pace.** From the touch the studio reckons back when a unit sets off, plays the fight, and moves the start until they touch within 0.3 seconds. The check names a touch that is more than 1.5 seconds off.
 - **What the version decides:** which unit arrives first (up to 1.6 seconds, when they do not come as one line), where and how far the line bends and sways, where along it blocks fall and in which bouts, at which end the flight begins and which way it goes.
 - **Never by the version:** who meets whom and from where, the first touch, who breaks and when, how many fall.
-- **Nobody falls before a foe has reached him.** If one cannot fall before his side breaks, the check says so.
+- **Nobody falls before a foe has reached him.** Who finds no foe any more late in the fight falls in its first bout instead, so that the number stays. If that does not work either, the check says so.
 - **A neighbour does not flee** because the unit beside him does. That would be an invented event; the order may say it.
 - **A unit keeps what it has lost** within a battle. From one battle to the next the number of `blocks` is still written by hand.
 - **Cost:** the big fight at the Rhône takes about 9 seconds to work out instead of 2.5, once per change.

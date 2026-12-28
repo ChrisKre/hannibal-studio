@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { test } from "node:test";
 import tempo from "../data/battle-tempo.json" with { type: "json" };
 import { type Battle, battleFilms, battleProblems, fighters, LENGTH } from "../src/scene/battle.ts";
+import { stepsOf } from "../src/scene/encounter.ts";
 import { resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const script = { title: "t", beats: [
@@ -129,6 +130,15 @@ test("Encounter: horse comes round to the flank or the rear, not through its foe
   assert.deepEqual(battleProblems(s), []);
   assert.deepEqual(battleFilms(s)[0]!.touched.map((q) => q.unit).sort(), ["n", "n", "r", "r"], "they ride off and meet again");
   assert.equal(battleFilms(run({ ...horse, meet: [{ ...horse.meet[0]!, stays: true }] }))[0]!.touched.length, 2, "unless a fact says that they stayed");
+});
+
+test("Encounter: struck by horse in the rear first, a line still sways, and whatever the version as many fall", () => {
+  for (const [version, horse, foot] of [[1, 26, 30], [4, 34, 30]] as const) {
+    const s = run({ version, units: [...duel.units!, U("n", "reiter", 16, 10, 0, 12, 4)], meet: [{ units: ["n"], on: ["g"], from: "rear", contact: `kampf +${horse}` }, { units: ["r"], on: ["g"], contact: `kampf +${foot}` }], ends: [{ units: ["g"], at: "kampf +55", how: "flee" }] });
+    assert.deepEqual(battleProblems(s), []);
+    assert.ok(stepsOf(s, s.file.battles![0]!).steps.some((q) => q.do === "give"), `it sways in version ${version}`);
+    assert.deepEqual(["rom", "gallier", "reiter"].map((g) => battleFilms(s)[0]!.men.filter((m) => m.of.startsWith(g) && m.died < Infinity).length), [4, 11, 2]);
+  }
 });
 
 test("Encounter: a step the scene writes wins; what cannot be in time or cannot be read is named", () => {

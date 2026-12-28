@@ -121,8 +121,8 @@ function unitsOf(s: Scene, b: Battle, time: (w: string) => number): Map<string, 
 
 type Loose = { t: number; until?: number; s: Record<string, unknown> & { do: string; units: string[] } };
 
-/** The steps of a battle, those the scene writes and those that follow from its meetings. `sooner`: by how many seconds each meeting sets off earlier than reckoned. */
-export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = []): { steps: BattleStep[]; problems: string[] } {
+/** The steps of a battle, those the scene writes and those that follow from its meetings. `sooner`: by how many seconds each meeting sets off earlier than reckoned; `first`: how many blocks of a unit fall in its first bout instead of its last, because no foe was there any more. */
+export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = [], first: ReadonlyMap<string, number> = new Map()): { steps: BattleStep[]; problems: string[] } {
   const time = (w: string) => timeOf(w, s.beats);
   const [from, until] = [time(b.from), b.until === undefined ? s.seconds : time(b.until)];
   const L = LENGTH;
@@ -144,7 +144,7 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = []): { 
     return Math.min(e ? time(e.at) : Infinity, flees ? time(flees.at) : Infinity);
   };
   const meets = b.meet!.map((m, i) => ({ ...m, i, t: time(m.contact) })).sort((p, q) => p.t - q.t);
-  const counted = new Set<string>();
+  const [counted, swayed] = [new Set<string>(), new Set<string>()];
   const round = (p: Pair): Pair => [Math.round(p[0]), Math.round(p[1])];
 
   for (const m of meets) {
@@ -200,11 +200,14 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = []): { 
     // Foot: the line goes to and fro, each time for its own while and as far as it likes; the loser more back than forth.
     if (!horse && !m.from && stop - m.t > 6)
       for (const id of m.on) {
-        if (counted.has(id) || own("give", id)) continue;
+        if (swayed.has(id) || own("give", id)) continue;
+        swayed.add(id);
+        // With a foe at its back too it has only half the room.
+        const room = meets.some((q) => q.from === "rear" && q.on.includes(id)) ? 0.5 : 1;
         const lean = breaks(id) < Infinity ? 0.55 : m.units.some((u) => breaks(u) < Infinity) ? -0.55 : 0;
         for (let t = m.t + chance(5, 8), sign = chance() < 0.5 ? -1 : 1; t < stop - 4; sign = -sign) {
           const d = Math.min(chance(5, 10), stop - t);
-          put(t, { do: "give", units: [id], lengths: Number((sign * chance(0.7, 2) + lean).toFixed(2)) }, t + d);
+          put(t, { do: "give", units: [id], lengths: Number(((sign * chance(0.7, 2) + lean) * room).toFixed(2)) }, t + d);
           t += d + chance(0, 2.5);
         }
       }
@@ -221,11 +224,16 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = []): { 
         return Array.from({ length: n }, (_, i): Pair => [p + ((q - p) * i) / n, p + ((q - p) * (i + 0.94)) / n]);
       });
       if (left && !bouts.length) problems.push(`${id} should lose ${left} blocks, but the fight is over before anyone can fall`);
-      bouts.forEach(([p, q], i) => {
+      const falls = bouts.map((_, i) => {
         const n = i === bouts.length - 1 ? left : Math.min(left, Math.round((left / (bouts.length - i)) * chance(0.5, 1.5)));
-        if (n) put(p, { do: "lose", units: [id], blocks: n, spot: Number(chance(-1, 1).toFixed(2)) }, q);
         left -= n;
+        return { n, spot: Number(chance(-1, 1).toFixed(2)) };
       });
+      for (let i = falls.length - 1, more = first.get(id) ?? 0; i > 0; i--) {
+        const n = Math.min(more, falls[i]!.n);
+        [falls[i]!.n, falls[0]!.n, more] = [falls[i]!.n - n, falls[0]!.n + n, more - n];
+      }
+      bouts.forEach(([p, q], i) => falls[i]!.n && put(p, { do: "lose", units: [id], blocks: falls[i]!.n, spot: falls[i]!.spot }, q));
     }
     // The next meeting starts from where this one took place: horse against horse half way between them.
     if (both) {
@@ -298,7 +306,16 @@ export function ordered(s: Scene, b: Battle): Film {
     if (JSON.stringify(next.steps) === JSON.stringify(made.steps)) break;
     made = next;
   }
-  const film = workOut(s, { ...b, steps: made.steps });
+  let film = workOut(s, { ...b, steps: made.steps });
+  // As many fall as the order says, whatever the version: who found no foe any more falls in the first bout.
+  const first = new Map<string, number>();
+  for (let round = 0; round < 3 && film.spared.length; round++) {
+    for (const id of film.spared) first.set(id, (first.get(id) ?? 0) + 1);
+    const next = stepsOf(s, b, sooner, first);
+    if (JSON.stringify(next.steps) === JSON.stringify(made.steps)) break;
+    made = next;
+    film = workOut(s, { ...b, steps: made.steps });
+  }
   const early = b.meet.flatMap((m) => {
     const t = touchOf(film, m);
     const d = t - time(m.contact);
