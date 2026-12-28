@@ -17,6 +17,7 @@ import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { armyOf } from "../scene/army-hand.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
 import { shownFrom, shownSpans } from "../scene/shown.ts";
@@ -25,6 +26,7 @@ import { mountChanges } from "./editor-changes.ts";
 import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
 import { mountNotes } from "./editor-notes.ts";
 import { mountDeeds } from "./editor-deeds.ts";
+import { mountArmies } from "./editor-army.ts";
 import { mountUnits, UNIT, unitAt } from "./editor-units.ts";
 import { CSS } from "./editor-style.ts";
 import { filmWorker } from "./films.ts";
@@ -183,14 +185,31 @@ export async function main(): Promise<void> {
     act: (ops: Op[], note: string) => act("/session/apply", { ops, note }),
     clock: (s: number) => stamp(s),
   };
-  const units = mountUnits(wrap, {
+  const handHooks = {
     ...unitHooks,
-    picked,
     idle: () => !playing && !other && !working && tool === "select",
-    px: (p) => assets.blocks.px(p).map((v) => v / dense()) as [number, number],
-    ground: ([x, y]) => assets.blocks.ground(x * dense(), y * dense()),
+    px: (p: [number, number]) => assets.blocks.px(p).map((v) => v / dense()) as [number, number],
+    ground: ([x, y]: [number, number]) => assets.blocks.ground(x * dense(), y * dense()),
     mpu: () => (view ?? momentOf(scene, t).view).mpu,
-    say: (what) => say("change", what, "bad"),
+    say: (what: string | null) => say("change", what, "bad"),
+  };
+  const units = mountUnits(wrap, { ...handHooks, picked });
+  /** An army of the campaign map by its target: its men and its commander are one thing (editor-army.ts). */
+  const armyId = (target: string | null) => (assets.blocks.map && target?.startsWith("groups/") && armyOf(scene, target.slice(7)) ? target.slice(7) : null);
+  /** Things the owner was asked about since the page opened: once is enough. */
+  const answered = new Set<string>();
+  const armies = mountArmies(wrap, {
+    ...handHooks,
+    // The men are worked out from the ground the renderer stands on, or they would not be where it draws them.
+    on: () => assets.blocks["r"].on,
+    picked: () => armyId(selected),
+    why: (question) => askWhy(question),
+    backed: async (target, label) => {
+      if (answered.has(target)) return [];
+      const extra = await evidenceFor({ target, label }, "move");
+      if (extra) answered.add(target);
+      return extra as Op[] | null;
+    },
   });
   const deeds = mountDeeds({ ...unitHooks, why: (question) => askWhy(question), seek: (s) => seek(s) });
   wrap.append(pins, el("div", { id: "view" }, pill, toFilm), hint, tip, notices);
@@ -246,9 +265,11 @@ export async function main(): Promise<void> {
     seek: (s) => seek(s),
     select: (target) => select(target),
     retime: (o, field, second) => void retime(o, field, second),
-    hold: (target, d) => (UNIT.test(target) ? deeds.holdOf(target, d) : { move: false, start: false, end: false }),
+    hold: (target, d) => (UNIT.test(target) ? deeds.holdOf(target, d) : { move: true, start: true, end: true }),
     pulled: (target, d, part, by) => {
       if (selected !== target) select(target);
+      const army = armyId(target);
+      if (army) return armies.pulled(army, d, part, by), showLayers();
       void deeds.pulled(target, d, part, by).finally(() => showLayers());
     },
     present: (from, to) => {
@@ -469,19 +490,20 @@ export async function main(): Promise<void> {
     const o = all.find((x) => x.target === selected);
     if (!o) return inspector.replaceChildren(nextThings());
     const unit = o.layer === "units";
-    const hand = unit ? deeds.panel(o.target) : null;
+    const army = armyId(o.target);
+    const hand = unit ? deeds.panel(o.target) : army ? armies.panel(army) : null;
     const rows: [string, string | Node][] = [];
     if (unit) {
       const now = o.deeds!.find((d) => t >= d.from && t < d.to);
       rows.push(["Tut jetzt", now ? `${DEED[now.do]} (${minutes(now.from)} bis ${minutes(now.to)})` : "ist nicht da"]);
       if (o.fields.blocks) rows.push(["Größe", `${o.fields.blocks} Blöcke. Das ist keine Zahl von Menschen`]);
-      if (hand) rows.push(...hand.rows);
     }
+    if (hand) rows.push(...hand.rows);
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
     const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };
     const often = o.times.filter((w) => TIMES[w.field]);
     for (const w of often) rows.push([TIMES[w.field]!, timeRow(o, w)]);
-    if (o.layer === "groups") {
+    if (o.layer === "groups" && !army) {
       let moves: string | null = null;
       try {
         moves = whatMoves(scene, o.target.slice(7), t);
@@ -508,7 +530,7 @@ export async function main(): Promise<void> {
     const element = o.element ? `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}. Steht für: ${o.element.stands_for}` : null;
     const technical: [string, string | Node][] = [["Pfad", o.target], ...(element ? [["Element", element] as [string, string]] : []), ...o.times.filter((w) => !TIMES[w.field]).map((w) => [w.field, timeRow(o, w)] as [string, Node]), ...Object.entries(o.fields).filter(([, v]) => typeof v !== "object" || v === null || JSON.stringify(v).length < 80).map(([k, v]) => [k, JSON.stringify(v)] as [string, string])];
     const dl = (list: [string, string | Node][]) => el("dl", {}, ...list.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]));
-    const drag = MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : (hand?.words ?? "");
+    const drag = !army && MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : (hand?.words ?? "");
     inspector.replaceChildren(el("h2", {}, also.length ? `${also.length + 1} Einheiten, zuerst: ${o.label}` : o.label), el("div", { class: "dim" }, /^\d+$/.test(o.id) ? (LAYER_NAMES[o.layer] ?? "") : o.id), ...(often.length && !unit ? [strip(o)] : []), dl(rows), el("div", { class: "row" }, ...actions), ...(drag ? [el("p", { class: "dim" }, drag)] : []), el("details", {}, el("summary", {}, "Technisches"), dl(technical)));
   };
   /** Asks for a reason in one line, at the top of the panel; null when the owner cancels. */
@@ -536,7 +558,7 @@ export async function main(): Promise<void> {
    * for the new place. Resolves to the extra operations (a `set why`), or null when the owner cancels. The editor never
    * writes a fact or a citation.
    */
-  const evidenceFor = (o: Obj, what: string): Promise<Record<string, unknown>[] | null> => {
+  const evidenceFor = (o: Pick<Obj, "target" | "label">, what: string): Promise<Record<string, unknown>[] | null> => {
     const raw = getThing(scene.file, o.target);
     const has = raw ? backing(raw) : null;
     if (has === "assume" || has === "why" || has === "without_fact" || (has === "facts" && what !== "move")) return Promise.resolve([]);
@@ -730,11 +752,19 @@ export async function main(): Promise<void> {
   };
   /**
    * Where things are in the picture as it is drawn (blocks stand on raised ground seen from a slant), and how far from
-   * them a click still means them. The camera is pointed first, since a click may come before the next picture.
+   * them a click still means them. The camera is pointed first, since a click may come before the next picture. With
+   * `men`, an army of the campaign map is each of its men and its commander, not just its middle.
    */
-  const spotsNow = (m: ReturnType<typeof momentOf>, v: View, of: Scene = scene) => {
+  const spotsNow = (m: ReturnType<typeof momentOf>, v: View, of: Scene = scene, men = false) => {
     assets.blocks.aim(v, canvas.width, canvas.height);
-    return spots(of, m, canvas.width, canvas.height, (p) => assets.blocks.px(p));
+    const out = spots(of, m, canvas.width, canvas.height, (p) => assets.blocks.px(p));
+    if (!men || !assets.blocks.map || of !== scene) return out;
+    for (const g of of.file.groups) {
+      if (!g.men) continue;
+      const { near, others } = armies.points(g.id, m);
+      for (const [list, part] of [[near, "body"], [others, "apart"]] as const) for (const p of list) out.push({ target: `groups/${g.id}`, ...(([x, y]) => ({ x, y }))(assets.blocks.px(p)), part });
+    }
+    return out;
   };
   /** A line round a unit's blocks, `out` pixels away from them. */
   const outline = (points: Spot[], out: number) => {
@@ -759,19 +789,20 @@ export async function main(): Promise<void> {
   };
   /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
-    const shown = spotsNow(m, v, drawn());
+    const shown = spotsNow(m, v, drawn(), true);
     const dpr = window.devicePixelRatio || 1;
     ctx.save();
     ctx.lineWidth = 2 * dpr;
     ctx.strokeStyle = "#ff6a4a";
-    for (const p of shown.filter((x) => checks.objects[x.target])) {
+    for (const p of shown.filter((x) => !x.part && checks.objects[x.target])) {
       ctx.beginPath();
       ctx.arc(p.x, p.y, 12 * scale, 0, Math.PI * 2);
       ctx.stroke();
     }
     const units = new Set(all.filter((o) => o.layer === "units" && (o.target === selected || also.includes(o.target) || o.of === selected || (selected?.startsWith("battles/") && o.target.startsWith(`${selected}/`)))).map((o) => o.target));
     ctx.setLineDash([6 * dpr, 4 * dpr]);
-    for (const mine of Map.groupBy(shown.filter((p) => units.has(p.target)), (p) => p.target).values()) {
+    if (armyId(selected)) units.add(selected!);
+    for (const mine of Map.groupBy(shown.filter((p) => units.has(p.target) && p.part !== "apart"), (p) => p.target).values()) {
       const line = (colour: string, width: number) => {
         [ctx.strokeStyle, ctx.lineWidth] = [colour, width * dpr];
         ctx.stroke();
@@ -829,6 +860,7 @@ export async function main(): Promise<void> {
     if (!playing) ring(m, scale, v);
     showPins(v);
     units.draw();
+    armies.draw();
     time.textContent = `${stamp(t)} von ${minutes(scene.seconds)}`;
     timeline.setTime(t);
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
@@ -997,7 +1029,8 @@ export async function main(): Promise<void> {
     buildBeats();
     showView();
     showLayers();
-    showInspector();
+    // A question asked while the last change was still being read stays open.
+    if (!inspector.querySelector(".ask")) showInspector();
     setTime(t);
     // The beats may have moved: the sound follows the file too.
     void sound.reload();
@@ -1165,7 +1198,7 @@ export async function main(): Promise<void> {
   let held = false;
   addEventListener("pointerdown", () => (held = true), true);
   for (const e of ["pointerup", "pointercancel", "blur"]) addEventListener(e, () => (held = false), true);
-  const busy = () => waiting > 0 || held || !!moving || units.pulling() || !!inspector.querySelector(".ask");
+  const busy = () => waiting > 0 || held || !!moving || units.pulling() || armies.pulling() || !!inspector.querySelector(".ask");
   const sessionNow = async () => (await (await fetch(`/session?scene=${encodeURIComponent(name)}`)).json()) as Session;
   let silent = 0;
   let looked = 0;
@@ -1326,20 +1359,20 @@ export async function main(): Promise<void> {
   };
   const under = (p: { x: number; y: number }) => {
     const m = momentOf(scene, t);
-    return hit(spotsNow(m, view ?? m.view), p.x, p.y, (22 * Math.min(canvas.width, canvas.height)) / UNITS);
+    return hit(spotsNow(m, view ?? m.view, scene, true), p.x, p.y, (22 * Math.min(canvas.width, canvas.height)) / UNITS);
   };
   /** What a click here would select, beside the pointer (#390). */
   let hovering = 0;
   const hover = (e: PointerEvent) => {
     cancelAnimationFrame(hovering);
-    if (playing || other || units.pulling()) return void (tip.hidden = true);
+    if (playing || other || units.pulling() || armies.pulling()) return void (tip.hidden = true);
     hovering = requestAnimationFrame(() => {
       const p = canvasAt(e);
       const target = under(p);
       tip.hidden = !target;
       canvas.classList.toggle("thing", !!target);
       if (!target) return;
-      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? (MOVABLE.test(target) || (UNIT.test(target) && units.free()) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
+      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? ((armyId(target) ? armies.free() : MOVABLE.test(target)) || (UNIT.test(target) && units.free()) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
       const [x, y] = [p.x / p.k, p.y / p.k];
       tip.style.left = `${Math.min(x + 14, canvas.width / p.k - tip.offsetWidth - 6)}px`;
       tip.style.top = `${y > 60 ? y - 34 : y + 20}px`;
@@ -1354,7 +1387,7 @@ export async function main(): Promise<void> {
     down = { x: e.clientX, y: e.clientY };
     // On the selected thing, a drag moves it (#250); anywhere else it pans.
     if (e.button !== 0 || other) return;
-    if (tool === "select" && selected && MOVABLE.test(selected)) {
+    if (tool === "select" && selected && MOVABLE.test(selected) && !armyId(selected)) {
       const m = momentOf(scene, t);
       const scale = Math.min(canvas.width, canvas.height) / UNITS;
       const p = canvasAt(e);
@@ -1365,6 +1398,10 @@ export async function main(): Promise<void> {
       }
     }
     if (tool === "select" && !e.shiftKey && picked().includes(under(canvasAt(e)) ?? "") && units.grab(e)) {
+      down = null;
+      return;
+    }
+    if (tool === "select" && armyId(selected) && under(canvasAt(e)) === selected && armies.grab(e)) {
       down = null;
       return;
     }

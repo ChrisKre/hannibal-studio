@@ -243,7 +243,15 @@ export function shiftTime(when: string, by: number): string {
 }
 
 /** The lists whose entries are keys in time order, by path in words (`*` any group). */
-const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^troops$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/keys$/];
+const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^troops$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/(keys|orders|leader\/keys)$/];
+/** The lists a group may leave out until it needs them: an army's marching order, how large its leader stands, when it is over water. */
+const GROUP_LISTS = /^(groups\/[\w-]+)\/(?:(leader)\/)?(orders|keys|afloat)$/;
+function madeForGroup(f: SceneFile, target: string): void {
+  const m = GROUP_LISTS.exec(target);
+  if (!m || (m[3] === "keys") !== !!m[2]) return;
+  const at = getAt(f, pathOf(f, m[2] ? `${m[1]}/${m[2]}` : m[1]!));
+  if (isObj(at)) at[m[3]!] ??= [];
+}
 const isKeyed = (path: Seg[]) => KEYED.some((r) => r.test(path.join("/")));
 /** Lists in time order: the keyed ones, and a battle's steps, of which several may begin at once. */
 const isTimed = (path: Seg[]) => isKeyed(path) || /^battles\/\d+\/steps$/.test(path.join("/"));
@@ -317,8 +325,10 @@ function move(f: SceneFile, op: MoveOp, ctx: Context): void {
   if (!op.to === !op.by) throw new Refused(`move ${op.target}: give "to" (a place) or "by" (metres east and north), one of them`);
   const path = pathOf(f, op.target);
   const t = getAt(f, path) as Record<string, unknown>;
-  if (!isObj(t)) throw new Refused(`move ${op.target}: not a thing that stands somewhere`);
   const w = whereOf(f, ctx);
+  // One place of an intention: where it sets off, or one it passes.
+  if (path[0] === "intents" && ((path.length === 3 && (path[2] === "start" || path[2] === "at")) || (path.length === 4 && path[2] === "via"))) return void setAt(f, path, op.to ?? shiftSpot(t as unknown as Spot, op.by!, w));
+  if (!isObj(t)) throw new Refused(`move ${op.target}: not a thing that stands somewhere`);
   const at = (p: Pos) => place(w.route, p, w.named);
   const delta = (from: Pair): Pair => (op.by ? op.by : (() => {
     const to = at(op.to!);
@@ -465,9 +475,10 @@ function replace(f: SceneFile, op: ReplaceOp): string[] {
 
 function key(f: SceneFile, op: KeyOp, beats: BeatTime[]): void {
   if (OPTIONAL_LISTS.includes(op.target) && KEYED.some((r) => r.test(op.target)) && !(op.target in f)) (f as unknown as Record<string, unknown[]>)[op.target] = [];
+  madeForGroup(f, op.target);
   const path = pathOf(f, op.target);
   const list = getAt(f, path) as { at: string }[];
-  if (!Array.isArray(list) || !isKeyed(path)) throw new Refused(`key ${op.target}: not a list of keys (camera, time, realms, cities, troops, moods, route/keys, snow/keys, groups/ID/keys)`);
+  if (!Array.isArray(list) || !isKeyed(path)) throw new Refused(`key ${op.target}: not a list of keys (camera, time, realms, cities, troops, moods, route/keys, snow/keys, groups/ID/keys, groups/ID/orders, groups/ID/leader/keys)`);
   if (typeof op.key?.at !== "string") throw new Refused(`key ${op.target}: a key says when ("at")`);
   timeOf(op.key.at, beats);
   const there = list.find((k) => k.at === op.key.at);
@@ -556,6 +567,7 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
     case "add": {
       // A list the scene does not have yet is made on the first add.
       if (OPTIONAL_LISTS.includes(op.target) && !(op.target in g)) (g as unknown as Record<string, unknown[]>)[op.target] = [];
+      madeForGroup(g, op.target);
       const inBattle = /^battles\/([\w-]+)\/(steps|meet|ends)$/.exec(op.target);
       if (inBattle) (getAt(g, pathOf(g, `battles/${inBattle[1]}`)) as Record<string, unknown>)[inBattle[2]!] ??= [];
       const path = pathOf(g, op.target);
@@ -584,6 +596,9 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
     }
   }
 }
+
+/** What is locked when something at a path is touched: a place of an intention is no thing of its own. */
+const thingOf = (path: Seg[]): Seg[] => (path[0] === "intents" ? path.slice(0, 2) : path);
 
 /**
  * The owner's hand wins (#299, scene-editor principle 5): what the owner moves, retimes, replaces, keys, sets or adds
@@ -638,7 +653,7 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lo
   const beats = beatTimes(ctx.script(g.script), g.timing);
   const notes: string[] = [];
   // What the owner's hand touches, found before the operation moves it in its list.
-  const touched: unknown = who === "owner" && opts.lockOwner !== false && ["move", "retime", "set"].includes(op.op) ? getAt(g, pathOf(g, (op as MoveOp).target)) : undefined;
+  const touched: unknown = who === "owner" && opts.lockOwner !== false && ["move", "retime", "set"].includes(op.op) ? getAt(g, thingOf(pathOf(g, (op as MoveOp).target))) : undefined;
   try {
     run(work, g, op, who, ctx, beats, notes);
     if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, touched);

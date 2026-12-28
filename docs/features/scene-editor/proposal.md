@@ -14,7 +14,7 @@ Decided on 28 December. The film in production says when a step is needed.
 | **2. Move units and draw their paths** | Built. **Not done** until you have corrected one real fight with it. Left out: form line, regroup, hide | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) |
 | **3. Encounters** | end a path on the enemy, get a fight, and pick among its versions | [#539](https://github.com/ChrisKre/hannibal-studio/issues/539) |
 
-Without a place in the order: armies on the campaign map ([below](#armies-on-the-campaign-map)); change words, delete, unlock ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)); light and mood ([#393](https://github.com/ChrisKre/hannibal-studio/issues/393)); add signs and troops ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395), [#396](https://github.com/ChrisKre/hannibal-studio/issues/396)); the camera's path ([#397](https://github.com/ChrisKre/hannibal-studio/issues/397)); the whole film ([#401](https://github.com/ChrisKre/hannibal-studio/issues/401)); sound on the timeline ([#402](https://github.com/ChrisKre/hannibal-studio/issues/402)). *Recommended:* #392 next, because it is small and missing everywhere.
+Without a place in the order: what is left for [armies on the campaign map](#armies-on-the-campaign-map); change words, delete, unlock ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)); light and mood ([#393](https://github.com/ChrisKre/hannibal-studio/issues/393)); add signs and troops ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395), [#396](https://github.com/ChrisKre/hannibal-studio/issues/396)); the camera's path ([#397](https://github.com/ChrisKre/hannibal-studio/issues/397)); the whole film ([#401](https://github.com/ChrisKre/hannibal-studio/issues/401)); sound on the timeline ([#402](https://github.com/ChrisKre/hannibal-studio/issues/402)). *Recommended:* #392 next, because it is small and missing everywhere.
 
 **A step is done** when you have corrected one real scene with it, without help, and said what stopped you. A test in Chrome walks the same way.
 
@@ -36,12 +36,12 @@ How troops clash, and what the agent writes for it, is worked out in [encounters
 
 ## Armies on the campaign map
 
-How a commander and his army look there is being tried out and is not in the studio yet. Once it is, the editor treats an army like a unit of a fight:
+Armies are pulled and sent on marches ([README](README.md#what-you-can-do-today)). Left:
 
-- **One army is one thing.** You click the commander or his men and get both.
-- **Its way has numbered places** you pull, add and take out, with the time at each station. Where the way follows a road the sources back, the editor says so before you leave it.
-- **Where it stood and where it is drawn are two things.** An army set aside because there is no room keeps its true place, and the editor shows both.
-- **How many men it has** is a fact with its source. The editor shows it and does not let you pull it.
+- **The time at each station** of a way. Today a way has one beginning and one end.
+- **Roads.** Where the way follows a road the sources back, the editor says so before you leave it. It needs roads in the map's data.
+- **Where it stood and where it is drawn are two things.** An army set aside because there is no room keeps its true place, and the editor shows both. The scene file has no words for it yet.
+- **Several armies at once,** and adding a new army.
 
 ## Questions still open
 

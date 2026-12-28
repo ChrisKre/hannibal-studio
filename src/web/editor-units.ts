@@ -9,9 +9,9 @@ import { battleDeeds } from "../scene/deeds.ts";
 import { ahead, beside, blocksOf, type March, marchesOf, pieceOfUnit, type Pose, secondsFor, sizeOf, type Standing, standing } from "../scene/unit-hand.ts";
 import type { Op } from "../studio/ops.ts";
 import { marchOps, moveOps, turnOps, unitField, wayOps } from "../studio/unit-ops.ts";
-import { el } from "./dom.ts";
+import { type GripHooks, headingOf, mountGrips, towards } from "./editor-grips.ts";
 
-export interface UnitHooks {
+export interface UnitHooks extends GripHooks {
   name: string;
   scene(): Scene;
   time(): number;
@@ -19,12 +19,7 @@ export interface UnitHooks {
   picked(): string[];
   /** Handles are out: nothing plays, nothing is compared. */
   idle(): boolean;
-  /** From the stage to the picture's CSS pixels, and back. */
-  px(p: Pair): Pair;
-  ground(p: Pair): Pair;
-  mpu(): number;
   act(ops: Op[], note: string): Promise<unknown>;
-  say(what: string | null): void;
   clock(s: number): string;
 }
 export const UNIT = /^battles\/(\d+)\/units\/([\w-]+)$/;
@@ -32,49 +27,14 @@ export const unitAt = (target: string) => {
   const m = UNIT.exec(target);
   return m ? { battle: Number(m[1]), id: m[2]! } : null;
 };
-/** Where a way ends, in words of the compass. */
-const COMPASS = ["Osten", "Südosten", "Süden", "Südwesten", "Westen", "Nordwesten", "Norden", "Nordosten"];
-const towards = (h: number) => COMPASS[((Math.round((h * 4) / Math.PI) % 8) + 8) % 8]!;
-const headingOf = (from: Pair, to: Pair) => Math.atan2(-(to[1] - from[1]), to[0] - from[0]);
-
-export const UNITS_CSS = `
-#units{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-#units .ghost{fill:#ffd27a55;stroke:#ffd27a;stroke-width:1}
-#units .way{fill:none;stroke:#1b120acc;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
-#units .way.top{stroke:#ffd23a;stroke-width:3}
-#units .way.top.later{stroke-dasharray:7 6}
-#units .stem{stroke:#ffd27a;stroke-width:1.5;stroke-dasharray:3 3}
-#grips button{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;padding:0;border-radius:50%;border:2px solid #1b120a;background:#ffd27a;color:#1b120a;font:700 11px/16px system-ui;cursor:grab;touch-action:none;display:grid;place-items:center}
-#grips button:active{cursor:grabbing}
-#grips .turn{background:#fff2c0}
-#grips .wide{border-radius:4px;background:#8fd0ff}
-#grips .go{background:#ffd23a;width:26px;height:26px;margin:-13px 0 0 -13px;font-size:15px}
-#grips .more{width:12px;height:12px;margin:-6px 0 0 -6px;opacity:.75}
-#grips.on button{opacity:.3}
-#grips output{position:absolute;transform:translate(16px,-28px);background:#1b120aee;border:1px solid #ffd27a;border-radius:6px;padding:3px 8px;white-space:nowrap;pointer-events:none}
-`;
-
 /** What can be taken hold of: the chosen units where they stand, the way they go or will go, and whether they can be sent on one now. */
 type Look = { poses: { id: string; on: Standing }[]; way: March | null; canGo: boolean };
 
 export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
-  document.head.append(el("style", {}, UNITS_CSS));
-  const NS = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(NS, "svg");
-  svg.id = "units";
-  const grips = el("div", { id: "grips" });
-  const words = el("output", { hidden: "" });
-  wrap.append(svg, grips);
-
-  const shape = (tag: string, cls: string, points: Pair[]) => {
-    const e = document.createElementNS(NS, tag);
-    e.setAttribute("class", cls);
-    e.setAttribute("points", points.map((p) => p.map((v) => v.toFixed(1)).join(",")).join(" "));
-    return e;
-  };
   /** What a pull shows, on the stage; it stays until the scene has been worked out anew. */
   let preview: { ghosts: Pose[]; way?: Pair[] } | null = null;
-  let pulling = false;
+  const { pull: follow, wet, grip, line, polygons, wipe, pulling } = mountGrips(wrap, "units", hooks, () => paint());
+  const pull = (e: PointerEvent, on: (to: Pair) => string, drop: (to: Pair) => Promise<void>) => follow(e, on, drop, () => (preview = null));
 
   let known: { key: string; scene: Scene; look: Look } | null = null;
   const look = (): Look => {
@@ -99,64 +59,6 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
     const free = poses.length > 0 && poses.every(({ id }) => ["stand", "land"].includes(battleDeeds(scene, battle).get(id)?.find((d) => t >= d.from && t < d.to)?.do ?? ""));
     known = { key, scene, look: { poses, way, canGo: free } };
     return known.look;
-  };
-  /** Follows the pointer from a handle until it is let go; `on` gets the place on the stage under it. */
-  const pull = (e: PointerEvent, on: (to: Pair) => string, drop: (to: Pair) => Promise<void>) => {
-    e.preventDefault();
-    e.stopPropagation();
-    const from: Pair = [e.clientX, e.clientY];
-    let moved = false;
-    pulling = true;
-    const place = (ev: PointerEvent): Pair => {
-      const r = wrap.getBoundingClientRect();
-      return hooks.ground([ev.clientX - r.left, ev.clientY - r.top]);
-    };
-    const move = (ev: PointerEvent) => {
-      if (!moved && Math.hypot(ev.clientX - from[0], ev.clientY - from[1]) < 4) return;
-      moved = true;
-      grips.classList.add("on");
-      const text = on(place(ev));
-      const r = wrap.getBoundingClientRect();
-      [words.hidden, words.textContent] = [!text, text];
-      [words.style.left, words.style.top] = [`${ev.clientX - r.left}px`, `${ev.clientY - r.top}px`];
-      paint();
-    };
-    const end = (ev: PointerEvent) => {
-      for (const [k, f] of [["pointermove", move], ["pointerup", end], ["pointercancel", end]] as const) removeEventListener(k, f as EventListener);
-      removeEventListener("keydown", stop, true);
-      pulling = false;
-      grips.classList.remove("on");
-      words.hidden = true;
-      if (!moved || ev.type === "pointercancel") return clear();
-      void drop(place(ev)).finally(clear);
-    };
-    /** Esc lets go without a change. */
-    const stop = (k: KeyboardEvent) => {
-      if (k.key !== "Escape") return;
-      k.preventDefault();
-      k.stopPropagation();
-      end(new PointerEvent("pointercancel"));
-    };
-    for (const [k, f] of [["pointermove", move], ["pointerup", end], ["pointercancel", end]] as const) addEventListener(k, f as EventListener);
-    addEventListener("keydown", stop, true);
-  };
-  const clear = () => {
-    preview = null;
-    paint();
-  };
-  /** Is one of these places water? Then the pull does not count, and the owner reads why. */
-  const wet = async (points: Pair[], what: string): Promise<boolean> => {
-    hooks.say(null);
-    try {
-      const r = await fetch("/water", { method: "POST", body: JSON.stringify({ stage: hooks.scene().file.stage, points, mpu: hooks.mpu() }) });
-      const { at } = (await r.json()) as { at?: Pair | null };
-      if (!at) return false;
-      hooks.say(`${what} Ohne Boote geht das nicht, deshalb ist nichts geändert.`);
-      return true;
-    } catch {
-      // The checks look at it again after the change.
-      return false;
-    }
   };
   /** A line as wide as the ones who go it, every 20 metres. */
   const alongWay = (points: Pair[], half: number): Pair[] =>
@@ -204,7 +106,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       preview = { ghosts: moved(to) };
       return `${Math.round(Math.hypot(to[0] - start[0], to[1] - start[1]))} m nach ${towards(headingOf(start, to))}`;
     }, async (to) => {
-      if (await wet(moved(to).flatMap((p) => blocksOf(p).map((b) => b[0]!)), "Dort steht die Einheit im Wasser.")) return;
+      if (await wet(moved(to).flatMap((p) => blocksOf(p).map((b) => b[0]!)), "Dort steht die Einheit im Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
       // Who marched there together moves together, once.
       const ops = poses.flatMap(({ id, on }) => moveOps(hooks.name, battle, id, on, [to[0] - start[0], to[1] - start[1]]));
       const once = [...new Map(ops.map((o) => [JSON.stringify(o), o])).values()];
@@ -213,14 +115,6 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
     return true;
   };
 
-  const grip = (cls: string, text: string, title: string, at: Pair, down: (e: PointerEvent) => void) => {
-    const b = el("button", { class: cls, title, "aria-label": title }, text);
-    const [x, y] = hooks.px(at);
-    [b.style.left, b.style.top] = [`${x}px`, `${y}px`];
-    b.addEventListener("pointerdown", (e) => e.button === 0 && down(e));
-    grips.append(b);
-    return b;
-  };
   /** Pulls one place of a way; `add` puts a new one before it. */
   const pullPoint = (e: PointerEvent, w: March, i: number, add: boolean, poses: Look["poses"], battle: number) => {
     const bends = (hooks.scene().file.battles[battle]!.steps[w.step] as { bends?: Bends }).bends;
@@ -230,24 +124,19 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       preview = { ghosts: arrived(poses, way(to), bends), way: way(to) };
       return `${Math.round(lengthOf(way(to)))} m · kommt etwa ${hooks.clock(w.from + secondsFor(way(to), piece))} an`;
     }, async (to) => {
-      if (await wet(alongWay(way(to), halfOf(poses)), "Der Weg führt durchs Wasser.")) return;
+      if (await wet(alongWay(way(to), halfOf(poses)), "Der Weg führt durchs Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
       await hooks.act(wayOps(hooks.scene(), hooks.name, battle, w.step, way(to).slice(1)), "Weg geändert");
     });
   };
 
   const paint = () => {
-    svg.replaceChildren();
-    const line = (points: Pair[], cls = "") => {
-      const q = points.map(hooks.px);
-      svg.append(shape("polyline", "way", q), shape("polyline", `way top ${cls}`, q));
-    };
     if (preview) {
+      wipe(pulling());
       if (preview.way) line(preview.way);
-      for (const p of preview.ghosts) for (const b of blocksOf(p)) svg.append(shape("polygon", "ghost", b.map(hooks.px)));
-      if (!pulling) grips.replaceChildren(words);
+      polygons(preview.ghosts.flatMap(blocksOf));
       return;
     }
-    grips.replaceChildren(words);
+    wipe();
     if (!hooks.idle() || !hooks.picked().length) return;
     const { poses, way, canGo } = look();
     const battle = unitAt(hooks.picked()[0]!)?.battle;
@@ -274,7 +163,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       const [f, r] = [ahead(on.h), beside(on.h)];
       const back = deep + 2.2 * L;
       const behind: Pair = [on.at[0] - f[0] * back, on.at[1] - f[1] * back];
-      svg.append(shape("polyline", "stem", [hooks.px([on.at[0] - f[0] * deep, on.at[1] - f[1] * deep]), hooks.px(behind)]));
+      line([[on.at[0] - f[0] * deep, on.at[1] - f[1] * deep], behind], "stem");
       // Behind the unit: so that the arrow has the room before it.
       grip("turn", "↻", "Ziehen dreht die Einheit", behind, (e) => {
         const turned = (to: Pair) => headingOf(to, on.at);
@@ -306,7 +195,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
           preview = { ghosts: arrived(poses, [c, to]), way: [c, to] };
           return `${Math.round(lengthOf([c, to]))} m · kommt etwa ${hooks.clock(t + secondsFor([c, to], piece))} an`;
         }, async (to) => {
-          if (await wet(alongWay([c, to], halfOf(poses)), "Der Weg führt durchs Wasser.")) return;
+          if (await wet(alongWay([c, to], halfOf(poses)), "Der Weg führt durchs Wasser. Ohne Boote geht das nicht, deshalb ist nichts geändert.")) return;
           await hooks.act(marchOps(scene, hooks.name, battle, poses.map((p) => p.id), t, [to]), `${label(poses.length, "Einheit")} auf den Weg geschickt`);
         })).style.rotate = `${(first.on.h * 180) / Math.PI}deg`;
     }
@@ -314,7 +203,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
   return {
     /** Puts everything where it is now; called with every picture. */
     draw: () => {
-      if (!pulling) paint();
+      if (!pulling()) paint();
     },
     grab,
     /** Can the chosen units be moved where they stand now? */
@@ -322,6 +211,6 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
       const { poses } = look();
       return poses.length > 0 && poses.every((p) => p.on.anchor);
     },
-    pulling: () => pulling,
+    pulling,
   };
 }

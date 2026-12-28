@@ -11,14 +11,14 @@ A target is a path into the file, segments joined by `/`. In a list a segment ma
 | Operation | Fields | Does |
 |---|---|---|
 | `new` | `scene`, `value` (a whole scene file) | A new scene: the agent's first pass from a brief (#300). Refused if the scene exists or holds anything locked; undo and discard take it away again |
-| `move` | `target`, `to` (a place) or `by` (metres east, north) | A place's `at`, a camera key's `look`, a text's or flash's `on`, a text's `screen`, an arrow's two ends, a battle as a whole, a unit of a battle where it starts or lands (`battles/N/units/ID`), the last place of a battle's march (`battles/N/steps/I`; these three only `by`), a group key's `line` or `points` as a whole (a route key: its `shift`), or a whole group in every key and every place its intentions name (`start`, `at`, `via`) |
+| `move` | `target`, `to` (a place) or `by` (metres east, north) | A place's `at`, a camera key's `look`, a text's or flash's `on`, a text's `screen`, an arrow's two ends, a battle as a whole, a unit of a battle where it starts or lands (`battles/N/units/ID`), the last place of a battle's march (`battles/N/steps/I`; these three only `by`), a group key's `line` or `points` as a whole (a route key: its `shift`), one place of an intention (`intents/ID/start`, `/at`, `/via/N`; this locks the intention), or a whole group in every key and every place its intentions name (`start`, `at`, `via`) |
 | `retime` | `target`, `at`/`from`/`to`/`until`/`contact`/`seconds`, or `by` seconds | Sets times, or shifts them and keeps them written as beat plus offset (`"zwei +1.5"`). A group shifts with all its keys, `afloat` spans and intentions (`from`, `to`, `contact`, `vanish.at`); an intention with its `contact` and `vanish.at`. A battle shifts with everything in it. A keyed list and a battle's `steps` stay in time order |
 | `replace` | `target` (`groups/ID`), `element`, `side?` | Draws the group as another catalogue element and keeps place, times, side and evidence. A counter drops `size`, and the note says so |
-| `key` | `target` (`camera`, `time`, `realms`, `moods`, `route/keys`, `snow/keys`, `groups/ID/keys`), `key` | Merges into the key with the same `at`, or puts it in time order. A camera key's `nearer` is the owner's yes: refused from the agent |
+| `key` | `target` (`camera`, `time`, `realms`, `moods`, `route/keys`, `snow/keys`, `groups/ID/keys`, `groups/ID/orders`, `groups/ID/leader/keys`), `key` | Merges into the key with the same `at`, or puts it in time order. The last two lists are made if the group has none. A camera key's `nearer` is the owner's yes: refused from the agent |
 | `fight`, `volley` | `fight` / `volley` as in the scene file | Adds one |
 | `cut-to-stage` | `from`, `to`, `why` | This scene gets an `on_screen` span, and the other scenes of the same script that have spans give that time up |
 | `lock`, `unlock` | `target` | **Owner only** |
-| `add`, `remove`, `set` | `target` (a list or an object), `value`, `index?` / `field`, `value` (null removes it) | Anything else: a text, a group, a note, a fact on an element |
+| `add`, `remove`, `set` | `target` (a list or an object), `value`, `index?` / `field`, `value` (null removes it) | Anything else: a text, a group, a note, a fact on an element. `add` to `groups/ID/afloat` makes the list if there is none |
 
 Every operation leaves a scene the renderer can read (`resolve` in `src/scene/model.ts`), or it is refused and changes nothing. An agent's operation that would change, reach into or remove a `"locked": true` object is refused. **The owner's hand is locked** (#299, #300): what the owner moves, retimes, replaces, keys, sets or adds gets `"locked": true`, so the agent's next pass leaves it.
 
@@ -40,7 +40,7 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 | `GET /takes?scene=ID`, `GET /takes/scene?scene=ID&set=SET&label=A` | The agent's takes of a scene, and the scene as one take leaves it |
 | `POST /session/pick` `{ set, picks }` | Applies the owner's picks, as `studio -- pick` |
 | `POST /session/keep` `{ why? }` | Hands in; `why` goes on each correction |
-| `POST /water` `{ stage, points, mpu }` | `{ at }`: the first of these places that is water, or null |
+| `POST /water` `{ stage, points, mpu, sea? }` | `{ at }`: the first of these places that is water, or null; with `sea: true` only the sea counts |
 | `GET /notes?in=scenes/ID`, `POST /notes?in=…` | The notes ([below](#notes-for-the-agent-contentnotes)) |
 
 What the owner refuses or picks is not locked by it, unlike what he changes by hand.
@@ -64,6 +64,23 @@ A unit of a battle is a thing of its own on the page: `battles/N/units/ID`, belo
 Units, steps, meetings and ends may carry `locked`, steps and ends also `why`. A locked `ends`, `give` or `flee` without `why` is an error of the check. A deed that only the battle's version makes has no line in the file, so its bar cannot be pulled. Units that would stand in one another where the file puts them are named by the check too (`crowded` in `src/scene/unit-hand.ts`).
 
 `battleDeeds(scene, N)` in `src/scene/deeds.ts` says what each unit does from when to when: `stand`, `land`, `march`, `attack`, `fight`, `push`, `give`, `flee`. It reads the steps the battle is worked out from and who touched whom, and writes nothing. The deeds of a unit follow each other without a gap. Ground given or gained of less than a quarter of a block is left out, because nobody sees it.
+
+## Armies on the campaign map
+
+An army is a group with `men` ([format](../scenes/formats.md#scenes-contentscenesidjson)); it is one thing on the page, `groups/ID`. `src/scene/army-hand.ts` reads its **ways** (an intention `march`, or a hand key that leads from one place to another) and its **halts** between them. `src/studio/army-ops.ts` makes the operations, one batch for one pull:
+
+| By hand | Operation |
+|---|---|
+| Move it where it halts | `move` on every line that puts it there: the end of the way before, its keys, the start of the way after |
+| Move a place of its way | `move` on `intents/ID/via/N`; the last place moves the halt |
+| A bend, or a place less | `set via` on the intention. A way made by a key becomes a `march` (`marsch-N`, `fade: 0`) and asks for `assume` |
+| A new march | `add` a `march` to `intents`, with `assume`; what leaves from there later leaves from its end |
+| Delete a march | `remove`; what left from its end leaves from where the army stayed. Not offered where nothing else puts the army on the map |
+| When it leaves and arrives | `retime` with `from` and `to` (a key: `at` and `seconds`), kept between the ways before and after |
+| Loose or closed | `key` on `groups/ID/orders`; choosing what held before removes the change at this second |
+| The commander large, small or not shown | `key` on `groups/ID/leader/keys` |
+
+A way over a river gets an `afloat` span with its reason, because at this scale a river is no obstacle; the sea is refused. A way is too fast when it passes `PACE.max` (`src/scene/pace.ts`), judged by the film's camera, not by the view on the page: the editor says so while you pull, and the check names it. Intentions may carry `locked` and `why`; a locked intention without a fact, `why` or `assume` is an error of the check.
 
 ## Takes: `content/takes/ID.json`
 

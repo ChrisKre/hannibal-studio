@@ -41,6 +41,8 @@ export interface DrawnGround {
   cell: number;
   /** A sea or lake cell (flags 4, 1): water at every camera. */
   wet: (x: number, y: number) => boolean;
+  /** A sea cell (flag 4). */
+  sea: (x: number, y: number) => boolean;
   /** A river cell (flag 2): water close up, on a fine stage. */
   riverCell: (x: number, y: number) => boolean;
   banks: boolean;
@@ -99,7 +101,7 @@ export function drawnGround(root: string, stage: string): DrawnGround {
         }
     return best;
   };
-  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min, slope, fine: !!s.relief?.fine };
+  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, sea: (x, y) => (flag(x, y) & 4) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min, slope, fine: !!s.relief?.fine };
 }
 
 /** Is it water here at this camera: a wet cell, or inside the river line as wide as it is at `mpu`. */
