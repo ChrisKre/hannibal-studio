@@ -1,0 +1,8 @@
+{
+  "event": "marcellus-last-battle-in-sicily",
+  "hash": "cfc28aab1939a8f55adf639c569c800926eec921644c9788901456411214c127",
+  "verdict": "supported",
+  "reason": "25.40.13 and 25.41.1-7 tell it, \"ultima\" at 25.41.7; 212 marked guessed, not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Marcellus' last battle in Sicily",
+  "facts": [
+    "livy-muttines-in-sicily",
+    "livy-jealous-hanno-loses-in-sicily"
+  ],
+  "who": [
+    "marcellus",
+    "epicydes"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-falls"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

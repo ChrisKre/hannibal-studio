@@ -1,0 +1,27 @@
+{
+  "title": "The Scipios fight on in Spain, and Gnaeus is wounded at Munda",
+  "facts": [
+    "livy-publius-trapped-on-a-hill",
+    "livy-gnaeus-wounded-at-munda"
+  ],
+  "who": [
+    "publius-scipio",
+    "gnaeus-scipio"
+  ],
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "iliturgi-and-intibili"
+  ],
+  "before": [
+    "saguntum-given-back"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

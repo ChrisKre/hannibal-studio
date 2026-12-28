@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Marcellus took the statues and paintings of Syracuse to Rome as spoils of war, and that this was the beginning of the Romans' admiration for Greek art, and of their habit of plundering everything, sacred or not",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-40",
+      "words": "signa tabulasque quibus abundabant Syracusae, Romam devexit"
+    },
+    {
+      "source": "livy-latin-25-40",
+      "words": "inde primum initium mirandi Graecarum artium opera licentiaeque huius sacra profanaque omnia vulgo spoliandi factum est"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Rome learns to love Greek art, by taking it",
+  "status": "compared",
+  "compared": {
+    "hash": "26461380c90201cdfd844e414426067f3454554a0fbc88d71262e5d035262b7d"
+  }
+}

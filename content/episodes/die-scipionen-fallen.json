@@ -13,10 +13,14 @@
     "celtiberians-invade-217",
     "publius-scipio-joins-gnaeus",
     "abilyx-hands-over-the-hostages",
-    "saguntum-given-back",
     "battle-of-hibera",
     "contractors-supply-spain",
-    "scipios-fall-in-spain"
+    "iliturgi-and-intibili",
+    "gnaeus-wounded-at-munda",
+    "saguntum-given-back",
+    "scipios-divide-their-army",
+    "scipios-fall-in-spain",
+    "marcius-saves-spain"
   ],
   "threads": [
     "spain",
@@ -33,9 +37,6 @@
       ]
     }
   ],
-  "gaps": [
-    "The war in Spain 214-212 (Iliturgi, Intibili, Livy 23.49 and 24.41-42): no facts yet"
-  ],
   "seen": {
     "outline": [
       "abilyx-frees-the-hostages",
@@ -44,11 +45,28 @@
       "goldsworthy-spain-decision",
       "livy-celtiberians-beat-hasdrubal",
       "livy-contractors-lend-to-the-state",
+      "livy-gnaeus-guesses-the-worst",
+      "livy-gnaeus-wounded-at-munda",
+      "livy-hasdrubal-buys-the-celtiberians",
       "livy-hasdrubal-ordered-to-italy",
       "livy-hibera-keeps-hasdrubal-out",
       "livy-hibera-the-centre-gives-way",
+      "livy-iliturgi-and-intibili",
+      "livy-marcius-flame-and-shield",
+      "livy-marcius-takes-two-camps",
+      "livy-masinissa-hunts-publius",
+      "livy-publius-falls-in-a-night-march",
       "livy-publius-scipio-thirty-ships",
+      "livy-publius-trapped-on-a-hill",
       "livy-saguntum-given-back",
+      "livy-scipios-divide-their-army",
+      "livy-senate-dislikes-an-elected-general",
+      "livy-soldiers-elect-marcius",
+      "livy-spain-mourns-the-scipios",
+      "livy-tears-turn-to-rage",
+      "livy-two-stories-of-gnaeus-death",
+      "livy-wall-of-packsaddles",
+      "livy-writers-disagree-on-marcius",
       "polybius-publius-scipio-twenty-ships",
       "scipio-brothers-killed"
     ]

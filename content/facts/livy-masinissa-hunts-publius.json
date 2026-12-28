@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says young Masinissa, then still an ally of Carthage, harassed Publius Scipio's army day and night with his Numidian horsemen, rode up to the camp and into the guard posts, and shut the Romans up behind their rampart almost as if besieged",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-34",
+      "words": "Masinissa erat iuvenis, eo tempore socius Carthaginiensium"
+    },
+    {
+      "source": "livy-latin-25-34",
+      "words": "adsidue dies noctesque infestus aderat"
+    },
+    {
+      "source": "livy-latin-25-34",
+      "words": "cum prope iusta obsidio esset"
+    }
+  ],
+  "hook": "Masinissa, who will one day be Rome's friend, hunts a Roman army",
+  "status": "compared",
+  "compared": {
+    "hash": "7e3f8294490a775b954f3cd27e8ca06775433d44268c5e3349e2ba2e88d41d41"
+  }
+}

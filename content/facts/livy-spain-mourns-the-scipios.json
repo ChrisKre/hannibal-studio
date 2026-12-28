@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the brothers were mourned no less all over Spain than at Rome, and Gnaeus most, because he had led there longer, had won people's favour earlier, and had given the first example of Roman justice and moderation",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-36",
+      "words": "luctus ex morte eorum non Romae maior quam per totam Hispaniam fuit"
+    },
+    {
+      "source": "livy-latin-25-36",
+      "words": "specimen iustitiae temperantiaeque Romanae primus dederat"
+    }
+  ],
+  "hook": "Spain mourns two Roman generals",
+  "status": "compared",
+  "compared": {
+    "hash": "a1611807659fb37cfce14e85a070d6475a7a0f92a8354c793399e9bbdbe2ea07"
+  }
+}

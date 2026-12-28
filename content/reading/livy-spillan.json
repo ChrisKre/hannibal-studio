@@ -1341,7 +1341,8 @@
       "date": "2026-12-28",
       "hash": "b1bf52b6c077009d050966ade670eed95661340c99f6ea0f790c268578ce518a",
       "facts": [
-        "livy-contractors-lend-to-the-state"
+        "livy-contractors-lend-to-the-state",
+        "livy-iliturgi-and-intibili"
       ],
       "covered": [],
       "note": "The contractors are written; the fights at Iliturgi and Intibili wait for the Spanish episode (#552)."
@@ -1890,6 +1891,155 @@
       "covered": [
         "archimedes-killed"
       ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.41": {
+      "date": "2026-12-28",
+      "hash": "a4de145adbdb792ee523418aca31cf491f06146bb18acbf70142550c8d9c5f89",
+      "facts": [
+        "livy-publius-trapped-on-a-hill"
+      ],
+      "covered": [
+        "livy-castulo-strong-town"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.42": {
+      "date": "2026-12-28",
+      "hash": "0cbc212684ed4d48d165a4b60be8f43b46e25942fe7f012292f6f33bc8b0c24c",
+      "facts": [
+        "livy-gnaeus-wounded-at-munda"
+      ],
+      "covered": [
+        "livy-saguntum-given-back",
+        "saguntum-return-year-open"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.32": {
+      "date": "2026-12-28",
+      "hash": "7518b50f6f6d0780a276c0d24db418058b69113ca3328f06a0f40b6571e87fca",
+      "facts": [
+        "livy-scipios-divide-their-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.33": {
+      "date": "2026-12-28",
+      "hash": "2b7ca54bdba5fa5ea5e1c71d6b328f952fc4f0800efb318226fd11286fffa296",
+      "facts": [
+        "livy-hasdrubal-buys-the-celtiberians"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.34": {
+      "date": "2026-12-28",
+      "hash": "288c5a322807420b0cc871483a80b4f040752e63185d982a776db84b8063976c",
+      "facts": [
+        "livy-masinissa-hunts-publius",
+        "livy-publius-falls-in-a-night-march"
+      ],
+      "covered": [
+        "scipio-brothers-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.35": {
+      "date": "2026-12-28",
+      "hash": "465b6aa3c1f6da6f788622b72cc129af544d8bd3d9d0e3eb175efd898aa473ab",
+      "facts": [
+        "livy-gnaeus-guesses-the-worst"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.36": {
+      "date": "2026-12-28",
+      "hash": "a96945d0fb16143530499ee6013510d893c98d794a6aa92282ae6672cbaec19b",
+      "facts": [
+        "livy-spain-mourns-the-scipios",
+        "livy-two-stories-of-gnaeus-death",
+        "livy-wall-of-packsaddles"
+      ],
+      "covered": [
+        "scipio-brothers-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.37": {
+      "date": "2026-12-28",
+      "hash": "c5db735c5f5e81bae1b4f789989a2fd3d274672116863ca9f0a59e309293e343",
+      "facts": [
+        "livy-soldiers-elect-marcius",
+        "livy-tears-turn-to-rage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.38": {
+      "date": "2026-12-28",
+      "hash": "373b5df1387ba80fc5b2dba4bd1180d53ee5d97ceb630575bb554112c283fd43",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Marcius' speech; no fact."
+    },
+    "25.39": {
+      "date": "2026-12-28",
+      "hash": "991306d8659b13466afbfa82e9b52a91ec205bf42858d82cef4efae27fb58c26",
+      "facts": [
+        "livy-marcius-flame-and-shield",
+        "livy-marcius-takes-two-camps",
+        "livy-writers-disagree-on-marcius"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.40": {
+      "date": "2026-12-28",
+      "hash": "12f2de2293dabfa5e22dc63fbad36b17adc7d5e0286417ca360a74d987aa7fb4",
+      "facts": [
+        "livy-jealous-hanno-loses-in-sicily",
+        "livy-muttines-in-sicily",
+        "livy-syracusan-art-goes-to-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "25.41": {
+      "date": "2026-12-28",
+      "hash": "7d97194110e89d94a6e30a1b786814ce3cdc8c7be1e946c66167e84856eed05f",
+      "facts": [
+        "livy-jealous-hanno-loses-in-sicily"
+      ],
+      "covered": [],
+      "note": "Read with the Latin (#552). The elections for 211 at the end are left."
+    },
+    "26.1": {
+      "date": "2026-12-28",
+      "hash": "0d311efc2098264657d9837abe562c354f648f39c376472fe6ae1abd7f08f339",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin (#552). Left: the army of Fulvius shares the punishment of the men of Cannae."
+    },
+    "26.2": {
+      "date": "2026-12-28",
+      "hash": "0f52c22769aeae4942570cdcb1e612d59f8201f6527fe0fe532d6a4dfa4ebe89",
+      "facts": [
+        "livy-fulvius-on-trial",
+        "livy-senate-dislikes-an-elected-general"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.3": {
+      "date": "2026-12-28",
+      "hash": "f224ddf8013f61e33d2242ff95a5f7d586e368ee01a3fef15cc4e93ab5ed1003",
+      "facts": [
+        "livy-fulvius-on-trial"
+      ],
+      "covered": [],
       "note": "Read with the original and the parallel account (#552)."
     }
   }

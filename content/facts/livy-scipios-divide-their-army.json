@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Scipios wanted to end the war in Spain and trusted in twenty thousand Celtiberians who had joined them that winter; because they feared that the other Carthaginian generals would draw out the war in the mountains once Hasdrubal Barca was beaten, they split up: Publius took two thirds of the Roman and allied army against Mago and Hasdrubal, son of Gisgo, Gnaeus the other third and the Celtiberians against Hasdrubal Barca",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-32",
+      "words": "viginti milia Celtiberorum ea hieme ad arma excita"
+    },
+    {
+      "source": "livy-latin-25-32",
+      "words": "P. Cornelius duas partes exercitus Romanorum sociorumque adversus Magonem duceret atque Hasdrubalem"
+    },
+    {
+      "source": "livy-latin-25-32",
+      "words": "cum tertia parte veteris exercitus Celtiberis adiunctis cum Hasdrubale Barcino bellum gereret"
+    }
+  ],
+  "hook": "Two generals divide their army to win the war at a stroke",
+  "status": "compared",
+  "compared": {
+    "hash": "eb21b6dbe8387cab6769a0276d372709c32255f4139731b7401a840bee7600d0"
+  }
+}

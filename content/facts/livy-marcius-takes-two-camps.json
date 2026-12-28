@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Marcius attacked before dawn: he hid a cohort and horsemen in a wooded valley between two Carthaginian camps, broke into the nearer one without meeting a guard, set the straw-roofed huts on fire, and took the second on the same morning, where the men lay about unarmed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-39",
+      "words": "cohors Romana arte Punica abditur et equites"
+    },
+    {
+      "source": "livy-latin-25-39",
+      "words": "ignes casis stramento arido tectis iniciunt"
+    },
+    {
+      "source": "livy-latin-25-39",
+      "words": "ita nocte ac die bina castra hostium expugnata ductu L. Marcii"
+    }
+  ],
+  "hook": "Beaten men take two enemy camps in a night and a day",
+  "status": "compared",
+  "disputed_by": [
+    "livy-writers-disagree-on-marcius"
+  ],
+  "compared": {
+    "hash": "f8ae1713c2726e3f647fc5340c4f143556fce1acf16895e012b66808c807c9ca"
+  }
+}

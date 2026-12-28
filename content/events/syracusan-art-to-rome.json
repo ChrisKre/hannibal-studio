@@ -1,0 +1,19 @@
+{
+  "title": "Marcellus sends the art of Syracuse to Rome",
+  "facts": [
+    "livy-syracusan-art-goes-to-rome"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-falls"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-writers-disagree-on-marcius",
+  "hash": "2b036a548c653fa3de31368692a5ab94e1d13578093a7a48428d192359e8720f",
+  "verdict": "supported",
+  "reason": "25.39.12-15 gives the figures of Claudius, Valerius Antias and Piso as claimed.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the Romans were winning a battle at Munda when a javelin pierced Gnaeus Scipio's thigh; the soldiers feared for his life, the signal to retreat was given, and so the Carthaginian camp was not taken that day; in the next battle he was carried into the line on a litter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-42",
+      "words": "Cn. Scipionis femur tragula confixum erat"
+    },
+    {
+      "source": "livy-latin-24-42",
+      "words": "castra eo die Punica capi potuerint"
+    },
+    {
+      "source": "livy-latin-24-42",
+      "words": "Scipio lecticula in aciem inlatus conflixit"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Wounded in the thigh, Gnaeus has himself carried into battle",
+  "status": "compared",
+  "compared": {
+    "hash": "ae8422d66d32386e516e6522181211af841023b44aeeefc4bf5514f800d5b46c"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Publius Scipio marched out at midnight to meet Indibilis, who was coming with 7,500 Suessetani; while he fought them, first the Numidians and then the Carthaginian generals fell on him, he was run through with a lance as he urged his men on, and only nightfall saved the rest from destruction",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-34",
+      "words": "cum septem milibus et quingentis Suessetanorum"
+    },
+    {
+      "source": "livy-latin-25-34",
+      "words": "media nocte profectus"
+    },
+    {
+      "source": "livy-latin-25-34",
+      "words": "latus dextrum lancea traicitur"
+    },
+    {
+      "source": "livy-latin-25-34",
+      "words": "nec superfuisset quisquam, ni praecipiti iam ad vesperum die nox intervenisset"
+    }
+  ],
+  "hook": "A night march into three enemies at once",
+  "status": "compared",
+  "compared": {
+    "hash": "89bbc9b0991b8e8241de7b35e61ce5065dfd069bacd249ee009f4753e64acfca"
+  }
+}

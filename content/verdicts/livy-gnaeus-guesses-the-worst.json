@@ -1,0 +1,9 @@
+{
+  "fact": "livy-gnaeus-guesses-the-worst",
+  "hash": "89c55975aadcddd3cf7591f880aa7182917ba7c2452648a4f2d7ca09ec3bfebe",
+  "verdict": "supported",
+  "reason": "25.35 [3]-[5] gives the silence, no news yet, the enlarged enemy and his reasoning.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

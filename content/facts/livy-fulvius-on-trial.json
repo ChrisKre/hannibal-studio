@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Gnaeus Fulvius was tried for the army he had lost in Apulia; he blamed his soldiers, but many swore that the panic and flight had begun with him, his brother was not allowed to leave Capua to speak for him, and he went into exile at Tarquinii",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-3",
+      "words": "reus ab se culpam in milites transferebat"
+    },
+    {
+      "source": "livy-latin-26-3",
+      "words": "fugae pavorisque initium a praetore ortum"
+    },
+    {
+      "source": "livy-latin-26-3",
+      "words": "exsulatum Tarquinios abiit"
+    },
+    {
+      "source": "livy-latin-26-2",
+      "words": "ob exercitum in Apulia amissum"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "The general blames his soldiers, and many swear that he ran first",
+  "status": "compared",
+  "compared": {
+    "hash": "fe9829f3eed455ad00e59a079d9f450aad829fbb9f5be83302e5c74b31e1d87b"
+  }
+}
