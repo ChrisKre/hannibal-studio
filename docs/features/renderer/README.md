@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **State** | Built. All four Rhône scenes are drawn in the [block style](../../style.md#the-block-style) with its finish, ink plus depth |
-| **Still open** | [proposal.md](proposal.md): whether the graphics card may draw films, and the steps up to the first film. What blocks cannot draw yet: [below](#known-weak-points) |
+| **Still open** | [proposal.md](proposal.md): the steps up to the first film. What blocks cannot draw yet: [below](#known-weak-points) |
 | **Decided in** | [decisions](../../decisions.md#the-studios-code) |
 
 The look is decided in the style guide; this page says what is built, how, and what is missing.

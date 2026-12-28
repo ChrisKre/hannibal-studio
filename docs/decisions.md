@@ -95,7 +95,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Subtitles are a German file beside the video, not in the picture. [15 Dec][15c]
 - Every episode opens with intro C, for now. [16 Dec][16a]
 - Films aim at 4K with 30 pictures a second. [7 Dec][7g]
-- **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films are rendered with the graphics card off. [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
+- **The same files give the same film** on the same setup. A picture follows from the scene file and its second; only a fight may be worked out from its first second. Films may be drawn with the graphics card (`--card`); a pixel may then differ now and then by one step of 255. [28 Dec][28c] [26 Dec][26g] [27 Dec][27b] [5 Dec][5c]
 - Each video's public sources page lives on GitHub Pages, in a repository of its own. [15 Dec][15d]
 
 ## The studio's code
@@ -124,6 +124,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28c]: decisions/2026-12.md#28-december-2026-the-graphics-card-may-draw-films
 [28b]: decisions/2026-12.md#28-december-2026-fights-from-further-away-and-the-alps
 [28a]: decisions/2026-12.md#28-december-2026-places-over-time-cities-in-the-land-troops-in-the-terrain
 [27e]: decisions/2026-12.md#27-december-2026-the-map-tells-the-story-adventure-scenes-are-the-exception
