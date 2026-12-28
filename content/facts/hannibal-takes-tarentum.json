@@ -15,5 +15,8 @@
   "hook": "Hannibal holds the town; the Romans hold the citadel",
   "compared": {
     "hash": "8271e5dbbc172ff11ee07ae2873e546811ff8ff3bd7c8f9a09b90351643ad963"
-  }
+  },
+  "disputed_by": [
+    "polybius-tarentum-at-once"
+  ]
 }

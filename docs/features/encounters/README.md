@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **State** | Marching, columns, fights of foot and horse, falling and fleeing are built and used for the Rhône crossing. Ramparts and walls that troops can stand on are decided, **not built**. Giving one order for a whole encounter is an idea with a trial clip, **not built** |
-| **Still open** | [proposal.md](proposal.md): the result of the workshop of 28 December 2026, waits for the owner. One question on a source: [shields at New Carthage](formats.md#shields-which-army-has-a-source) |
+| **Still open** | [proposal.md](proposal.md): the result of the workshop of 28 December 2026, waits for the owner. |
 | **Decided in** | [decisions](../../decisions.md#battles) |
 
 ## What you see

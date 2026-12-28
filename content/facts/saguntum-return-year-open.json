@@ -1,0 +1,15 @@
+{
+  "claim": "In which year Rome took Saguntum back: Livy says only that the town was then in its eighth year in the enemy's hands, and names no year here",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "livy-latin-24-42",
+      "words": "octavum iam annum sub hostium potestate esse"
+    }
+  ],
+  "status": "compared",
+  "hook": "Livy counts the years but does not name one here",
+  "compared": {
+    "hash": "d991ee96ca91c44c187ef877adf4ad8921217f501bbce9320943ff327d6977ad"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "The young king of Syracuse joins Hannibal",
+  "facts": [
+    "livy-hieronymus-joins-hannibal",
+    "livy-hiero-asks-for-loyalty"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "before": [
+    "hieronymus-killed"
+  ]
+}

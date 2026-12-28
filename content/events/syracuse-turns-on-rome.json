@@ -1,0 +1,31 @@
+{
+  "title": "Syracuse first decides for peace, then turns on Rome",
+  "facts": [
+    "livy-syracuse-gates-broken-open",
+    "livy-syracuse-votes-for-peace",
+    "livy-siege-of-syracuse-begins"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "livy-syracuse-gates-broken-open"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hieronymus-killed"
+  ],
+  "before": [
+    "archimedes-holds-syracuse"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says two things kept Capua from revolting at once after Cannae: old marriages between its great families and Romans, and above all three hundred Campanian horsemen of the noblest families, whom the Romans had sent to garrison cities in Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-4",
+      "words": "conubium vetustum multas familias claras ac potentis Romanis miscuerat"
+    },
+    {
+      "source": "livy-latin-23-4",
+      "words": "maximum vinculum erant trecenti equites, nobilissimus quisque Campanorum, in praesidia Sicularum urbium"
+    },
+    {
+      "source": "livy-spillan-23-4",
+      "words": "after the disaster of Cannae"
+    },
+    {
+      "source": "livy-spillan-23-4",
+      "words": "The only obstacles to immediate revolt were the intermarriages"
+    }
+  ],
+  "status": "compared",
+  "when": "216 BC",
+  "hook": "Three hundred sons of noble houses stand between Capua and revolt",
+  "compared": {
+    "hash": "85b2a8965b3da656dc518d8d539ae2fd5738e346b3cbf16bd01aa4e9d8817a67"
+  }
+}

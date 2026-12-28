@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Capua was blockaded more sharply than it was stormed: the slaves and the common people could not bear the hunger, and the guards stood close around it, until a Numidian got out by night through the Roman camp with a letter to Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-4",
+      "words": "obsidebatur tamen acrius quam oppugnabatur, nec aut famem tolerare servitia ac plebs poterant aut mittere nuntios ad Hannibalem per custodias tam artas"
+    },
+    {
+      "source": "livy-spillan-26-4",
+      "words": "more strictly blockaded than besieged"
+    },
+    {
+      "source": "livy-spillan-26-4",
+      "words": "going out by night, through the midst of the Roman camp"
+    }
+  ],
+  "status": "compared",
+  "when": "211 BC",
+  "hook": "Rome lets hunger do the work",
+  "compared": {
+    "hash": "e0f58cdd994704f798d7891bc4a88213100f52a8ab7b249f93f8e42ad70eba68"
+  }
+}

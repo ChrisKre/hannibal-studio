@@ -1,0 +1,8 @@
+{
+  "event": "syracuse-joins-hannibal",
+  "hash": "00f25ee007e064d5f5e1d4659f56b20dfe484414bb26cbbed5cf384137467493",
+  "verdict": "supported",
+  "reason": "Livy 24.6 [2]-[3] says the alliance between Hannibal and the Syracusan tyrant was joined through Hannibal's envoys (\"iuncta societas Hannibali ac Syracusano tyranno\"), and 24.4 [6] makes Hieronymus a king of about fifteen. Place and date are marked guessed and nothing in the passages contradicts them; 24.6 [4] only puts it after Cannae.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-campanians-moved-away",
+  "hash": "007fc52d19a8d07988b63d1772594081b6b82742268f997df848e2fd006ef540",
+  "verdict": "supported",
+  "reason": "Livy 26.34 [6]-[7] says those declared free were not to be Roman citizens or of the Latin name, and that those who had been in Capua while the gates were shut might not stay in the city or its land past a fixed day and were given a place to live across the Tiber.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

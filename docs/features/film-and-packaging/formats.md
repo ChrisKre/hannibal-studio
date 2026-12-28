@@ -12,7 +12,7 @@ What this feature is and what holds: [README](README.md). Here are the commands 
 - **Join.** The chunks are joined in film order without encoding again (ffmpeg's concat, `-c copy`). No frame is dropped or doubled at a border, and the frames on both sides are the ones a single run encodes, so a border cannot show.
 - **The same bytes.** One worker and eight give the same file on the same setup (`tests/film.test.ts` renders with one and three).
 - **DRAFT.** While a scene of the cut is a `draft`, every frame carries a red DRAFT mark at the top right. Facts below verified and test content are checked by the release command (#327), not here.
-- **`--card` measures.** It draws with the machine's graphics card and marks every frame TEST: films stay off the card until the owner decides ([decisions](../../decisions.md), 26 Dec). To test a machine, render the same seconds twice with a restart in between and compare the `sha256` in the reports; `drawn_by` says what drew.
+- **`--card` draws with the machine's graphics card** ([decisions](../../decisions.md#voice-sound-and-film)). It is the way to render a long film in 4K. Without it the same command gives the same `sha256` every time; with it a pixel may differ now and then by one step of 255, and then the `sha256` differs too. `drawn_by` in the report says what drew.
 - **The report.** `FILM.report.json` beside the film: the shots, frames, chunks, workers, wall time, seconds of rendering per minute of film, the machine (cores, memory, Chrome, ffmpeg) and the film's sha256.
 
 ## Cards: `npm run film -- cards EPISODE [CARD…]` (#333)

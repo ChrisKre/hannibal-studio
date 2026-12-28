@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Romans, ashamed that Saguntum had already been in the enemy's hands for the eighth year, drove out the Carthaginian garrison by force, took the town back and restored it to those of its old inhabitants who had survived the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-42",
+      "words": "verecundia Romanos tandem cepit, Saguntum oppidum, quae causa belli esset, octavum iam annum sub hostium potestate esse"
+    },
+    {
+      "source": "livy-latin-24-42",
+      "words": "id oppidum vi pulso praesidio Punico receperunt cultoribusque antiquis, quos ex iis vis reliquerat belli, restituerunt"
+    },
+    {
+      "source": "livy-spillan-24-42",
+      "words": "for now the eighth year in the power of the enemy"
+    }
+  ],
+  "status": "compared",
+  "hook": "The survivors get their town back",
+  "compared": {
+    "hash": "91427aa39d5e964301c317f9b77751f27a56d0da20e1c152c1ea897039e8e19d"
+  }
+}

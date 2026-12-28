@@ -1,0 +1,29 @@
+{
+  "title": "Rome punishes Capua and takes its self-government",
+  "facts": [
+    "livy-capua-city-without-a-state",
+    "livy-capua-leaders-punished",
+    "livy-campanians-moved-away"
+  ],
+  "who": [
+    "campanians",
+    "romans"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-capua-city-without-a-state"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-falls"
+  ]
+}

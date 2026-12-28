@@ -17,7 +17,7 @@ import { loadScene, lookOf } from "./scene-load.ts";
 
 type Job = { id: number; scene?: string; card?: Card; first: number; count: number } | { done: true };
 
-/** The mark of a film that may not be published (DRAFT, TEST): top right, in the frame, never in the release master. */
+/** The mark of a film that may not be published (DRAFT): top right, in the frame, never in the release master. */
 export function drawMark(ctx: CanvasRenderingContext2D, text: string, W: number, H: number): void {
   const u = Math.min(W, H) / UNITS;
   ctx.save();

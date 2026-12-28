@@ -1,0 +1,8 @@
+{
+  "fact": "livy-tarentum-cut-off-from-its-citadel",
+  "hash": "421658a53ddfd9c09843029b879872127eef42ee157829336789252d24f16291",
+  "verdict": "supported",
+  "reason": "Livy 25.11 [1]-[3] gives the Roman-held citadel and the plan to wall the city off from it; [7] gives the huge ditch, the rampart inside it, the wall he prepared to add, and the aim that they could defend themselves even without a garrison.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

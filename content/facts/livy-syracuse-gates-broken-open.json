@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the crowd broke open the gates of the Hexapylum from inside and outside and let in Hippocrates and Epicydes with the army; the praetors were killed, except those who escaped in the confusion, and the next day the two were made praetors",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-32",
+      "words": "nec minore intus vi quam foris portae effringebantur, effractisque omnibus toto Hexapylo agmen receptum est"
+    },
+    {
+      "source": "livy-latin-24-32",
+      "words": "praetorumque nisi qui inter tumultum effugerunt omnes interficiuntur"
+    },
+    {
+      "source": "livy-latin-24-32",
+      "words": "Hippocraten atque Epicyden creant praetores"
+    }
+  ],
+  "status": "compared",
+  "hook": "The gates break from both sides, and Syracuse changes hands",
+  "compared": {
+    "hash": "62de9a91c4f36bc6378d64c451a1e2fb685ab6f31f07d331546f3942c56e9da7"
+  }
+}

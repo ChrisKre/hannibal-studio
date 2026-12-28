@@ -1,0 +1,24 @@
+{
+  "claim": "Livy has the consul remind the Capuans after Cannae of what Rome had given them: a treaty on equal terms, their own laws, and Roman citizenship for a great part of them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-5",
+      "words": "foedus aequum deditis, quod leges vestras"
+    },
+    {
+      "source": "livy-latin-23-5",
+      "words": "civitatem nostram magnae parti vestrum dedimus communicavimusque vobiscum"
+    },
+    {
+      "source": "livy-spillan-23-5",
+      "words": "we granted you an alliance on equal terms, that we allowed you your own laws"
+    }
+  ],
+  "status": "compared",
+  "when": "216 BC",
+  "hook": "The consul counts up what Capua owes to Rome",
+  "compared": {
+    "hash": "8f99f9e82dbb91f684626d18e60ea17e73ae3a9b28014897649061a11d2f5d09"
+  }
+}

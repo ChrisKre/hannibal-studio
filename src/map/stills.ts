@@ -32,7 +32,7 @@ export const CHROME_FLAGS = [
   "--mute-audio",
 ];
 
-/** The same browser with the machine's graphics card. Films stay off it until the owner decides (docs/decisions.md). */
+/** The same browser with the machine's graphics card. Only films use it, and only with `--card` (docs/decisions.md). */
 export const CARD_FLAGS = CHROME_FLAGS.filter((f) => !["--disable-gpu", "--disable-gpu-compositing", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"].includes(f));
 
 export function chromePath(): string {

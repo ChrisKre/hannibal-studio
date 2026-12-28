@@ -76,6 +76,8 @@ A beat with a fight gets a time of its own, longer than its words, and each sent
 
 ![Tight line, shields in front, shields overhead](evidence/shields.jpg)
 
+*From the trial of 27 December. The third one, shields overhead, is dropped.*
+
 These are readings; the research goes through the usual steps before a film uses them.
 
 | Army and place | What the source says | So the film may show |
@@ -83,7 +85,7 @@ These are readings; the research goes through the usual steps before a film uses
 | Gauls at the Rhône, 218 BC | They clash their shields over their heads and shout (fact `shouting-on-both-banks`) | Shields raised in the noise; **no wall** |
 | Romans at Cannae, 216 BC | Maniples closer and deeper than usual (Polybius 3.113, fact `maniples-deeper-than-usual`) | A tight, deep block; **no wall** |
 | Libyans at Cannae | Roman arms (fact `libyans-in-roman-arms`); no word on locked shields | A tight line |
-| Romans at New Carthage, 209 BC | At the gate they "locked their shields above their heads" (Polybius 10.14). **Found on 28 December 2026: "above their heads" is the translator's; the Greek (συμφράξαντες) says only that they closed up together** (fact `new-carthage-gate-hacked`) | Decided: shields overhead. By the Greek: a tight group at the gate. **Open until the owner decides** ([#513](https://github.com/ChrisKre/hannibal-studio/issues/513)) |
+| Romans at New Carthage, 209 BC | At the gate they "locked their shields above their heads" (Polybius 10.14). "Above their heads" is the translator's; the Greek (συμφράξαντες) says only that they closed up together (fact `new-carthage-gate-hacked`) | **A tight group with shields in front.** Decided on 28 December ([#513](https://github.com/ChrisKre/hannibal-studio/issues/513)); shields overhead are dropped |
 | Romans at Capua, 211 BC | They stand under javelins behind their heavy shields (Polybius 9.3) | Shields in front, standing still |
 | Gauls at Sentinum, 295 BC | A close front behind shields (Livy 10.29, read only in a summary, not in our library) | Nothing yet; another war |
 

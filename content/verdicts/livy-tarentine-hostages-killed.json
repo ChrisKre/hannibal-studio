@@ -1,0 +1,8 @@
+{
+  "fact": "livy-tarentine-hostages-killed",
+  "hash": "3b328ed233d5e98e426fa9c2a1296ddcabee8dcf7b9fb36193c0a0f9fd37e898",
+  "verdict": "supported",
+  "reason": "Livy 25.7 [11]-[13] gives the hostages of Tarentum and Thurii held at Rome, the flight with Phileas, the capture at Tarracina, the rods and the rock; 25.8 [1] says the harshness of the punishment angered the two cities.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

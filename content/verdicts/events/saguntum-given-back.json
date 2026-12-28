@@ -1,0 +1,8 @@
+{
+  "event": "saguntum-given-back",
+  "hash": "29cf4543cba3b94082a76e397a56f2246663a337466c0353256c513602d0fcca",
+  "verdict": "supported",
+  "reason": "Livy 24.42 [9]-[10] names Saguntum and has the Romans retake it and restore it to its old inhabitants. The date is marked guessed, and the eighth year in enemy hands does not contradict it within the passages.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

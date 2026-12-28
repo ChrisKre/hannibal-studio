@@ -33,7 +33,7 @@ Node 22.18 or later runs the TypeScript directly; `npm ci` installs the packages
 - A frame follows from the scene file and its second alone; only a fight may be worked out from its first second, in fixed steps. The same input gives the same map and the same film on the same setup.
 - Every beat names something visible that happens. A camera move alone does not count.
 - Test against held-out data, never against data used for fitting. Tests use temporary folders and free ports.
-- Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off; frames leave the browser as Blobs.
+- Rendering: fixed encoder threads; layout at 720 units on the short side; Chrome with `--font-render-hinting=none --disable-lcd-text`, GPU off (only `film --card` uses it); frames leave the browser as Blobs.
 - Never skip hooks (`--no-verify`).
 
 ## Working in parallel

@@ -26,7 +26,7 @@
 
 ## Rules
 
-- **The same files give the same film** on the same setup, however many workers draw it. Films are drawn without the graphics card.
+- **The same files give the same film** on the same setup, however many workers draw it. With the graphics card (`--card`) a pixel may differ now and then by one step of 255 ([measured](evidence/README.md#does-the-graphics-card-give-the-same-film)).
 - **A title and the words on a thumbnail are claims.** Each names its facts, or is a question or a label. Titles stay under 100 characters.
 - **Words of your books never appear on the sources page.** They are cited by page, and a fact whose wording copies ten words in a row is left out there and reported.
 - **The sources page carries ENTWURF** while its script is not fully checked.

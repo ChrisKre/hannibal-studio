@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-held-by-marriages",
+  "hash": "1b8eab9623ab33497ec698d15e919056ff06fb88430fd180f9a86ba0e2944f16",
+  "verdict": "supported",
+  "reason": "Livy 23.4 [7]-[8] names the old intermarriage as what delayed an immediate revolt, and as \"maximum vinculum\" the \"trecenti equites, nobilissimus quisque Campanorum\", sent by the Romans to garrison Sicilian cities. Section [6] places this after Cannae.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
