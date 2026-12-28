@@ -2,11 +2,11 @@
 
 **The page where you watch a scene the agent made, correct it, and hand your corrections in.**
 
-![The editor today: the picture, the timeline below, what is selected at the right](evidence/today.jpg)
+![The editor today: the picture in the middle, tools at the left, the selected unit's settings at the right, sentences and deeds below](evidence/today.jpg)
 
 | | |
 |---|---|
-| **State** | Built, and it opens all four Rhône scenes. It is hard to use, and so far no real scene has been corrected with it from start to finish. A new arrangement is chosen as a clickable wireframe, **not built** |
+| **State** | The first of three steps is built: you find things, replay a sentence, click units in a fight, leave notes for the agent and compare what it changed. **No real scene has been corrected with it from start to finish yet.** Moving units in a fight and drawing paths are not built |
 | **Still open** | [proposal.md](proposal.md): what comes next, in which order, and the questions left |
 | **Decided in** | [decisions](../../decisions.md#the-scene-editor) |
 
@@ -16,24 +16,33 @@ The agent makes the whole scene. You correct it, and you may add single things. 
 
 ## What you can do today
 
-Start it with `npm run studio` and pick a scene.
+Start it with `npm run studio` and pick a scene. The start page puts scenes that make one film together, in the order the film shows them.
 
 | You | How |
 |---|---|
-| Watch the scene as the viewer will see it | Space, the slider, or a click on a sentence. It opens where the scene is first on screen |
+| Watch what the viewer will see | Space. Play jumps over the parts where the film shows another scene; "Verdecktes mitspielen" plays them too. It opens where the film first shows the scene |
+| See one sentence again | S, or "Diesen Satz noch einmal" |
 | Look around freely | Drag the map or turn the wheel. An orange frame says that this is not the film. C or Play goes back |
-| See what a thing is, what backs it, and who may change it | Click it in the picture or in the list |
-| Move something | Drag it. A group moves as a whole; with Alt only at this second |
+| See what a thing is, what it does now and what backs it | Click it. **In a fight you click the whole unit.** Under the pointer stands what a click would take |
+| Find a thing by its name | "Liste", with a search and "nur, was jetzt im Bild ist". A click goes to the first second the thing can be seen |
+| Tell the agent what is wrong | N, then click the spot and write a sentence. "Notizen" sends all notes together and shows the answers; you say "Passt" or "Passt nicht" |
+| See what the agent changed | "Offen": each changed thing before and after, at the same second, and "Ablehnen". Several proposals of the agent are compared the same way |
+| Move something that is not in a fight | Drag it. A group moves as a whole; with Alt only at this second |
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
 | Take a step back | Ctrl+Z, and Ctrl+Shift+Z forwards again. It asks before it takes back something the agent did |
 | Save a picture | "Standbild speichern" |
-| Throw everything away, or hand it in | "Verwerfen" puts every file back. "Behalten" makes a pull request |
+| Hand it in | "Fertig, abgeben" asks for one sentence of why, if you like, and makes a pull request |
+| Throw everything away | "Sitzung verwerfen" puts every file back |
 
-Keys: space plays, Shift + space plays in the free view, the arrows go 0.1 s (with Shift 1 s), C changes the camera, Esc selects nothing.
+**All keys** stand on the help page: press "?".
 
-**What it cannot do yet:** touch a unit that is in a fight, add or delete a thing, change a text, unlock something, take a note for the agent, turn a unit or make it wider, draw a path. The list shows technical names, and choosing something in it does not take you there.
+**The timeline** shows the spoken sentences on top and below them what each unit does: halten, landen, marschieren, angreifen, kämpfen, drängen, weichen, fliehen. The strip above it is the whole scene; hatched parts are not in the film.
+
+![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
+
+**What it cannot do yet:** move, turn or widen a unit that is in a fight, draw a path, add or delete a thing, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
 
@@ -49,7 +58,13 @@ Keys: space plays, Shift + space plays in the free view, the arrows go 0.1 s (wi
 
 | What | Code | Exactly |
 |---|---|---|
-| The page and its timeline | `src/web/editor.ts`, `timeline.ts`, `free-view.ts` | |
+| The page and its timeline | `src/web/editor.ts`, `timeline.ts`, `editor-style.ts`, `free-view.ts` | |
+| Keys, tools and the help page, from one table | `src/web/editor-keys.ts` | |
+| Notes for the agent | `src/web/editor-notes.ts`, `src/studio/notes.ts` | [Notes](formats.md#notes-for-the-agent-contentnotes) |
+| Before and after, and the agent's proposals | `src/web/editor-changes.ts` | [Session](formats.md#what-changed-in-a-session-259) |
+| What each unit of a fight does, and when | `src/scene/deeds.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| When the film shows a scene | `src/scene/shown.ts` | |
+| German names of things | `src/studio/names.ts` | |
 | The server behind it | `src/studio/serve.ts` | |
 | Every change as a named step; undo, redo, discard | `src/studio/ops.ts`, `journal.ts` | [Operations](formats.md#operations-and-the-journal-srcstudio) |
 | The same steps for the agent | `npm run studio -- …`, `src/studio/mcp.ts` | [Operations](formats.md#operations-and-the-journal-srcstudio), [commands](../../commands.md) |
