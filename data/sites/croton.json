@@ -1,0 +1,14 @@
+{
+  "name": "Croto(n)",
+  "point": [
+    17.12797,
+    39.08117
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452317",
+    "url": "https://pleiades.stoa.org/places/452317",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

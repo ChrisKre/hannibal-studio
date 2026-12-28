@@ -1,0 +1,14 @@
+{
+  "name": "Sybaris/Thurii/Copia",
+  "point": [
+    16.49426,
+    39.71733
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452457",
+    "url": "https://pleiades.stoa.org/places/452457",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -62,10 +62,64 @@
       "why": "Where Carthage's land in Africa met the Numidian kingdoms: disputed between modern maps (the Tusca river, the Fossa Regia of later times, Theveste further west); drawn as a core."
     },
     {
-      "id": "italy-gone-over-edge",
+      "id": "campania-outer",
       "follows": "line",
-      "points": [[14.75, 40.62], [14.62, 40.88], [14.2, 40.98], [14.08, 41.17], [14.45, 41.33], [14.9, 41.42], [15.25, 41.3], [15.55, 41.02], [16.05, 40.82], [16.6, 40.62], [17.0, 40.45]],
-      "why": "The inland edge of the peoples who went over after Cannae (fact livy-peoples-who-went-over): Capua's land, the Hirpini and southern Samnium, Lucania down to the gulf of Tarentum. Drawn by us round the countries common modern maps give these peoples; no source draws it."
+      "points": [[14.72, 40.98], [14.5, 41.0], [14.25, 40.93], [14.1, 41.0], [14.08, 41.15], [14.25, 41.22], [14.45, 41.2]],
+      "why": "Capua's land with Atella and Calatia against Nola, Naples and Latium, which stayed with Rome (fact livy-peoples-who-went-over names the towns). Drawn by us round the towns; no source draws it."
+    },
+    {
+      "id": "campania-samnium",
+      "follows": "line",
+      "points": [[14.45, 41.2], [14.6, 41.1], [14.72, 40.98]],
+      "why": "The foot of the mountains east of Capua, between the Campanians and the Samnites. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "samnium-north",
+      "follows": "line",
+      "points": [[14.45, 41.2], [14.5, 41.33], [14.9, 41.42], [15.25, 41.3], [15.55, 41.02]],
+      "why": "The Samnites who went over (Livy: all but the Pentri, who lived further north) and the Hirpini against the Pentri and Apulia. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "samnium-south",
+      "follows": "line",
+      "points": [[15.12, 40.66], [14.9, 40.82], [14.72, 40.98]],
+      "why": "The Hirpini against the coast land of Nuceria and Salernum, whose people Livy does not name among those who went over. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "samnium-lucania",
+      "follows": "line",
+      "points": [[15.55, 41.02], [15.35, 40.85], [15.22, 40.78], [15.12, 40.66]],
+      "why": "The Hirpini against the Lucanians, from the upper Aufidus to the Silarus. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "silarus-lower",
+      "follows": "line",
+      "points": [[14.9, 40.47], [15.0, 40.55], [15.12, 40.66]],
+      "why": "The lower Silarus (Sele), commonly taken as Lucania's edge in the north-west; a reading."
+    },
+    {
+      "id": "lucania-north",
+      "follows": "line",
+      "points": [[15.55, 41.02], [16.05, 40.82], [16.6, 40.62], [17.0, 40.45]],
+      "why": "Lucania against Apulia and Venusia, down to the gulf of Tarentum by Metapontum. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "lucania-bruttium",
+      "follows": "line",
+      "points": [[15.8, 39.77], [16.2, 39.8], [16.6, 39.72]],
+      "why": "Lucania against the Bruttians, from the Laus to Thurii, across the narrow of the peninsula. A reading after common modern maps; no ancient writer draws it."
+    },
+    {
+      "id": "numidia-ampsaga",
+      "follows": "line",
+      "points": [[6.1, 36.95], [6.2, 36.5], [6.05, 36.1], [5.9, 35.5], [5.9, 34.3]],
+      "why": "The Massylians against the Masaesylians, near the river Ampsaga west of Cirta, as common modern maps have it; a reading. The edge moved: Hoyos calls Cirta the capital of Syphax, king of the Masaesylians (fact hoyos-towns-of-syphax)."
+    },
+    {
+      "id": "numidia-west",
+      "follows": "line",
+      "points": [[-2.6, 34.3], [-2.45, 34.8], [-2.33, 35.2]],
+      "why": "The Masaesylians against the Moors, near today's Moulouya (Mulucha), as common modern maps have it; a reading."
     }
   ]
 }

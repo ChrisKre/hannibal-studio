@@ -1,0 +1,14 @@
+{
+  "name": "Argos Hippium/Arpi/Argyripa",
+  "point": [
+    15.55544,
+    41.47565
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442476",
+    "url": "https://pleiades.stoa.org/places/442476",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

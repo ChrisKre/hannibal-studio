@@ -1,0 +1,14 @@
+{
+  "name": "Herdoniae/Ardaneae/Civitas Serdonis",
+  "point": [
+    15.62239,
+    41.31044
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442613",
+    "url": "https://pleiades.stoa.org/places/442613",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

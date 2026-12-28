@@ -1,0 +1,14 @@
+{
+  "name": "Nuceria (Alfaterna)",
+  "point": [
+    14.67393,
+    40.74313
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432985",
+    "url": "https://pleiades.stoa.org/places/432985",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -25,5 +25,15 @@
   },
   "after": [
     "capua-falls"
+  ],
+  "changes": [
+    {
+      "area": "campania",
+      "holder": "rome",
+      "kind": "ruled",
+      "facts": [
+        "livy-capua-city-without-a-state"
+      ]
+    }
   ]
 }
