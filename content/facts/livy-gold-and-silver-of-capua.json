@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the senators of Capua were put in chains in the Roman camp and ordered to declare their gold and silver: it came to 2,070 pounds of gold and 31,200 pounds of silver",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-26-14",
+      "words": "extemplo iis omnibus catenae iniectae"
+    },
+    {
+      "source": "livy-latin-26-14",
+      "words": "auri pondo duo milia septuaginta fuit, argenti triginta milia pondo et mille ducenta"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "What Capua's senators owned, down to the pound",
+  "status": "compared",
+  "compared": {
+    "hash": "a0ff89d1d92eab3e76c717c3752e60a330fa810bc4c3b53e22ebf0bd67654513"
+  }
+}

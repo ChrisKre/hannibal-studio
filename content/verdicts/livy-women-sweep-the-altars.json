@@ -1,0 +1,8 @@
+{
+  "fact": "livy-women-sweep-the-altars",
+  "hash": "7cb45b9825af5d6a3c60f6c5d0d06568f1d43271f659f889047718f6e0b39bde",
+  "verdict": "supported",
+  "reason": "Livy 26.9 [6]-[8] gives messenger, altars, prayers; Polybius 9.6 gives temple pavements.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

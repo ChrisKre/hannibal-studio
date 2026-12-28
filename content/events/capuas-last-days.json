@@ -1,0 +1,32 @@
+{
+  "title": "Capua's last days",
+  "facts": [
+    "livy-last-magistrate-of-capua",
+    "livy-garrison-accuses-hannibal",
+    "livy-letter-carriers-lose-their-hands",
+    "livy-last-banquet-of-capua"
+  ],
+  "who": [
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-last-banquet-of-capua"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-turns-away-from-rome"
+  ],
+  "before": [
+    "capua-falls"
+  ]
+}

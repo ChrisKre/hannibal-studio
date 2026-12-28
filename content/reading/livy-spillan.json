@@ -2041,6 +2041,142 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.4": {
+      "date": "2026-12-28",
+      "hash": "89b4267c05067530ee76c8918cbe517c239bacf566ccc6871096c2aebf06268f",
+      "facts": [
+        "livy-foot-soldiers-on-horseback"
+      ],
+      "covered": [
+        "livy-capua-starved"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.5": {
+      "date": "2026-12-28",
+      "hash": "409c1d6687de577d705cb4bbb3d26347a991edb23f5beb0441b037f5988c803b",
+      "facts": [
+        "livy-capua-clashes-bronze",
+        "livy-navius-carries-the-standard"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.6": {
+      "date": "2026-12-28",
+      "hash": "062910c4637f15a001839d771953772310a1b2e1ba45e0d342c128d483c0843e",
+      "facts": [
+        "livy-bridge-of-dead-elephants",
+        "livy-last-magistrate-of-capua",
+        "livy-more-fright-than-fight-at-capua"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.7": {
+      "date": "2026-12-28",
+      "hash": "420b1d80af4ffe5cbce02ec1c4e1a9f3f6b3dabba81a26fd001215b245401b17",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin and Polybius 9.4-9.5 (#552). Livy has a Numidian carry the letter, Polybius a Libyan; the plan is cited from Polybius."
+    },
+    "26.8": {
+      "date": "2026-12-28",
+      "hash": "33c760c42372c4762ed26019e8833a3ffff3e263fa2770377fb86a09e2b51406",
+      "facts": [
+        "livy-senate-debates-leaving-capua"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.9": {
+      "date": "2026-12-28",
+      "hash": "2072f7802bbc7cd11dffadd0f8180118f19931d9b7586bd1a9dee7dd08ae0996",
+      "facts": [
+        "livy-routes-to-rome-disagree",
+        "livy-women-sweep-the-altars"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.10": {
+      "date": "2026-12-28",
+      "hash": "1b7fd470dd21fe69a9c3e9a5f20709afaa1bf9fde7fa570987b8d66539997c8a",
+      "facts": [
+        "livy-numidians-ride-through-rome"
+      ],
+      "covered": [
+        "hannibal-near-rome"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.11": {
+      "date": "2026-12-28",
+      "hash": "5fdb6001690bf06153fc0cae491a5fa2e5930a16176d479ec0f52655780aa059",
+      "facts": [
+        "livy-banks-of-rome-for-sale",
+        "livy-routes-to-rome-disagree",
+        "livy-temple-of-feronia-plundered",
+        "livy-will-and-luck-before-rome"
+      ],
+      "covered": [
+        "rome-hail-and-the-sold-field"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.12": {
+      "date": "2026-12-28",
+      "hash": "e9e973eeb47332d136adbf16559d87897aceb077b0f26bd5d91a5ff6216ea33b",
+      "facts": [
+        "livy-garrison-accuses-hannibal",
+        "livy-letter-carriers-lose-their-hands"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.13": {
+      "date": "2026-12-28",
+      "hash": "f0b6e192ba3cdeb2f975c3e87d4ebbe136ca34ab161769f106f3f8a2ddc411bd",
+      "facts": [
+        "livy-last-banquet-of-capua"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.14": {
+      "date": "2026-12-28",
+      "hash": "82ca529d890243c7b33ca63eb4b42d2d2482eba38417d15e044d8b501e96f83b",
+      "facts": [
+        "livy-gold-and-silver-of-capua",
+        "livy-last-banquet-of-capua"
+      ],
+      "covered": [
+        "capua-surrenders"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.15": {
+      "date": "2026-12-28",
+      "hash": "3b6a100eb881aa24677bbb19be9f6a5b5b359e5b73ebed76b7c3b07fa3210dc7",
+      "facts": [
+        "livy-fulvius-keeps-the-letter-closed",
+        "livy-taurea-stabs-himself"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.16": {
+      "date": "2026-12-28",
+      "hash": "ee354125428373f6b9ec39c01f17c960e5ed382f40cb44759154c5f456762da2",
+      "facts": [
+        "livy-taurea-executed-in-another-version"
+      ],
+      "covered": [
+        "livy-capua-city-without-a-state",
+        "livy-capua-leaders-punished"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

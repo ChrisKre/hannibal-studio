@@ -1,0 +1,8 @@
+{
+  "fact": "livy-routes-to-rome-disagree",
+  "hash": "63badd3654b82ad9690f338a3c3a4fd1a93d370a9142488bec712b29a4e7e07f",
+  "verdict": "supported",
+  "reason": "26.9 [2]-[3], 26.11 [10]-[13] and Polybius 9.5 give both routes and Livy's question.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

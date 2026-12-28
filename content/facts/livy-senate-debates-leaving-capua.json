@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says one senator wanted every army in Italy called back to save Rome, while Fabius said it would be a disgrace to be scared away from Capua: Hannibal was coming not to besiege Rome but to free Capua; the senate left it to the generals at Capua, and Quintus Fulvius set out for Rome with about 15,000 foot and 1,000 horse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-8",
+      "words": "omnes duces exercitusque ex tota Italia"
+    },
+    {
+      "source": "livy-latin-26-8",
+      "words": "non ad Romam obsidendam, sed ad Capuae liberandam obsidionem ire"
+    },
+    {
+      "source": "livy-latin-26-8",
+      "words": "ad quindecim milia peditum, mille equites Volturnum traducit"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "He is not coming for Rome, says Fabius",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-capua-siege-goes-on"
+  ],
+  "compared": {
+    "hash": "2c9617aeca508ff9018f3b59279c2f14b4ac71c46cb986e7e4222f59cd0cfbf9"
+  }
+}

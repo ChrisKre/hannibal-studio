@@ -1,0 +1,8 @@
+{
+  "fact": "livy-will-and-luck-before-rome",
+  "hash": "09c2743134afecffe3ba8c92d1708710e1d1e1d5c928208a53bc54c6fba639fd",
+  "verdict": "supported",
+  "reason": "Livy 26.11 [2]-[5] gives both storms, the reported remark and the Spanish reinforcements.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says it was told that Hannibal, after two storms had stopped the battle before Rome, remarked that he was refused now the will, now the luck to take the city; what discouraged him too was the news that soldiers had marched off to reinforce Spain while he stood armed before the walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-11",
+      "words": "potiundae sibi urbis Romae modo mentem non dari, modo fortunam"
+    },
+    {
+      "source": "livy-latin-26-11",
+      "words": "milites sub vexillis in supplementum Hispaniae profectos audiit"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Hannibal stands before Rome, and Rome sends troops to Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "6e85d38f2c521fbba2ae2ecfcae74a801bf51bc6c0d95896a18026877c0cb247"
+  }
+}

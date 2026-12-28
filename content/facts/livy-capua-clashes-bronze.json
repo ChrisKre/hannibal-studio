@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says that when Hannibal and the Campanians attacked the Roman siege lines from both sides, the people on Capua's walls beat on bronze, as was done during an eclipse of the moon, so loudly that even the fighters were distracted",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-5",
+      "words": "cum aeris crepitu, qualis in defectu lunae silenti nocte cieri solet"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Capua beats on bronze as if the moon were going dark",
+  "status": "compared",
+  "compared": {
+    "hash": "c02739e4cd080f9e54bbb350cef4021a3adcf76e97f02b8cbdf7c2ba562c8d30"
+  }
+}

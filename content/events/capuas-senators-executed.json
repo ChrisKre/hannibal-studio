@@ -1,0 +1,26 @@
+{
+  "title": "Fulvius executes the senators of Capua",
+  "facts": [
+    "livy-gold-and-silver-of-capua",
+    "livy-fulvius-keeps-the-letter-closed",
+    "livy-taurea-stabs-himself",
+    "livy-taurea-executed-in-another-version"
+  ],
+  "who": [
+    "romans",
+    "campanians"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-falls"
+  ],
+  "before": [
+    "capua-loses-its-state"
+  ]
+}

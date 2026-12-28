@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Hannibal went on to the grove of Feronia and stripped its temple, which was famous for its riches, of all its gold and silver; no writer doubts the plundering, but Coelius placed it on Hannibal's way to Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-11",
+      "words": "ad lucum Feroniae pergit ire"
+    },
+    {
+      "source": "livy-latin-26-11",
+      "words": "iis omnibus donis tum spoliatum templum"
+    },
+    {
+      "source": "livy-latin-26-11",
+      "words": "huius populatio templi haud dubia inter scriptores est. coelius Romam euntem ab Ereto devertisse eo Hannibalem tradit"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Hannibal empties a rich temple",
+  "status": "compared",
+  "compared": {
+    "hash": "ad193a0d66d206a4ac1266ec97affe009ae0a2a0a30200630e5b45faf68a6e7a"
+  }
+}

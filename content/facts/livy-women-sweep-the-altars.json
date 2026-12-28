@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that when a messenger from Fregellae brought the news to Rome, women ran out to the temples, swept the altars with their loosened hair, and prayed on their knees that the gods would save the city, its mothers and its children; Polybius too has women sweep the temple floors with their hair",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-9",
+      "words": "Romam Fregellanus nuntius, diem noctemque itinere continuato, ingentem attulit terrorem"
+    },
+    {
+      "source": "livy-latin-26-9",
+      "words": "crinibus passis aras verrentes, nixae genibus"
+    },
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "sweeping the pavements of the temples with their hair"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "The women of Rome sweep the temples with their hair",
+  "status": "compared",
+  "compared": {
+    "hash": "0706a68c426a0909a85740c417d1d49168c063efa8459a5ef92ecd462aba022e"
+  }
+}

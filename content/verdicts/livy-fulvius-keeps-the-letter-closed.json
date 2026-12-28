@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fulvius-keeps-the-letter-closed",
+  "hash": "d6baf217afd89922e8df2458f70f6cea5960bfbbfa5c64d659c92d2e1250ce83",
+  "verdict": "supported",
+  "reason": "26.15 [1], [7]-[10]: Teanum, Cales, unopened letter in lap, executions, then reading.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

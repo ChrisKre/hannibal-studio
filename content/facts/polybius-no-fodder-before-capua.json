@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal could not stay before Capua with his horsemen, because the Romans had destroyed all the pasture around, and without them he did not dare attack a fortified camp; the Romans stayed behind their rampart, where his horsemen could not hurt them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "all the pastures in the surrounding country had been utterly destroyed by the Romans"
+    },
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "when encamped without their cavalry, to attack an enemy protected by a palisade and fosse"
+    },
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "remained resolutely within their entrenchment"
+    }
+  ],
+  "hook": "No fodder, no horsemen, no attack",
+  "status": "compared",
+  "compared": {
+    "hash": "96af4c7fdb2c3565ef5ab77072becb408caea5beebc4daf2e110f01492df46de"
+  }
+}

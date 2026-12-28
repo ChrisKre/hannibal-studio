@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal reckoned that if he suddenly appeared before Rome, he might achieve something against the city itself, or at least force Appius to leave Capua or to divide his army, which would make it easier to beat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "by a secret march he could suddenly appear in the neighbourhood of Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "force Appius either to raise the siege of Capua"
+    },
+    {
+      "source": "polybius-shuckburgh-9-4",
+      "words": "to divide the Roman forces"
+    }
+  ],
+  "hook": "Hannibal marches on Rome to save Capua",
+  "status": "compared",
+  "compared": {
+    "hash": "2303d8c3e6d437faf606c760a6e59247e0a4c57bd2816c09ebf9b6df2d4dc125"
+  }
+}

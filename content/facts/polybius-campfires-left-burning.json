@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal sent a Libyan who pretended to desert to the Romans with a letter to Capua, so that the city would not lose heart when he left; on the fifth day his men ate as usual, left their fires burning and marched off so secretly that the enemy noticed nothing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-5",
+      "words": "persuading one of his Libyans to desert to the Roman camp, and thence to Capua"
+    },
+    {
+      "source": "polybius-shuckburgh-9-5",
+      "words": "leave their watch-fires burning"
+    },
+    {
+      "source": "polybius-shuckburgh-9-5",
+      "words": "none of the enemy knew what was happening"
+    }
+  ],
+  "hook": "The fires burn on, but the army is gone",
+  "status": "compared",
+  "compared": {
+    "hash": "e33718c2d87719c303c72eed73a27873873917f23a5f9d4c99759662d8f21034"
+  }
+}

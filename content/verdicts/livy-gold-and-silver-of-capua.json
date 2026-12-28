@@ -1,0 +1,8 @@
+{
+  "fact": "livy-gold-and-silver-of-capua",
+  "hash": "087ce33bcd111728137dce71fd01a67443e861e96b61d2322626a406a8b1ae51",
+  "verdict": "supported",
+  "reason": "26.14 [7]-[8]: chains in the camp, 2,070 pounds gold, 31,200 pounds silver.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

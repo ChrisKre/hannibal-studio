@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Numidians posing as deserters were to carry the letter from Capua to Hannibal; the woman of one of them told the Romans, more than seventy were caught in the Roman camp, whipped and sent back to Capua with their hands cut off",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-12",
+      "words": "mulier repente Campana in castra venit"
+    },
+    {
+      "source": "livy-latin-26-12",
+      "words": "supra septuaginta comprensi"
+    },
+    {
+      "source": "livy-latin-26-12",
+      "words": "mulcati virgis manibusque praecisis Capuam rediguntur"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Seventy men come back to Capua without their hands",
+  "status": "compared",
+  "compared": {
+    "hash": "d995e169f8c99eed0d8e8d937ef8db9580b89cb12106777c057198c1690e5a5f"
+  }
+}

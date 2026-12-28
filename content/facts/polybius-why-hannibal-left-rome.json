@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius gives three reasons why Hannibal left Rome before daylight: he had enormous booty, he had given up hope of taking the city, and he reckoned that Appius must by now have heard of the danger and left Capua",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "he had collected an enormous booty"
+    },
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "he had given up all hope of taking Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "Appius would have learnt the danger threatening Rome"
+    }
+  ],
+  "hook": "Three reasons to turn away from Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "3c29c4b8a72dc9856a592a018041266e5464a13f3f42b34fbed23b6c73342b94"
+  }
+}

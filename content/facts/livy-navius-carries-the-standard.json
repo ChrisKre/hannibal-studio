@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says a Spanish cohort with three elephants broke through a Roman legion up to the rampart; the centurion Navius, a very big man, took the standard from its bearer, threatened to throw it among the enemy if his men did not follow, and went forward under a rain of spears",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-5",
+      "words": "cohors Hispanorum cum tribus elephantis usque ad vallum pervasit"
+    },
+    {
+      "source": "livy-latin-26-5",
+      "words": "iacturum in medios eos minitans, ni se propere sequantur milites"
+    },
+    {
+      "source": "livy-latin-26-5",
+      "words": "ingens corpus erat"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "A giant centurion walks at the enemy with the standard",
+  "status": "compared",
+  "compared": {
+    "hash": "422fb64e02f020ef7552b5c7d7446d49ee63e9e9e2bbf17904f03044b0b7fcf1"
+  }
+}

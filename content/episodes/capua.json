@@ -9,7 +9,10 @@
   "question": "Was geschieht mit einer Stadt, die die Seite gewechselt hat?",
   "events": [
     "capua-ringed",
+    "foot-soldiers-ride-at-capua",
+    "capuas-last-days",
     "capua-falls",
+    "capuas-senators-executed",
     "capua-loses-its-state"
   ],
   "threads": [
@@ -34,7 +37,16 @@
       "livy-capua-double-ring",
       "livy-capua-leaders-punished",
       "livy-capua-ringed-by-three-armies",
-      "livy-capua-starved"
+      "livy-capua-starved",
+      "livy-foot-soldiers-on-horseback",
+      "livy-fulvius-keeps-the-letter-closed",
+      "livy-garrison-accuses-hannibal",
+      "livy-gold-and-silver-of-capua",
+      "livy-last-banquet-of-capua",
+      "livy-last-magistrate-of-capua",
+      "livy-letter-carriers-lose-their-hands",
+      "livy-taurea-executed-in-another-version",
+      "livy-taurea-stabs-himself"
     ]
   }
 }

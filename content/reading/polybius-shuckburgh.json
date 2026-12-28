@@ -570,6 +570,75 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "9.3": {
+      "date": "2026-12-28",
+      "hash": "d71170126157e043d63a90caccce8bf54b7949669d11a8d1694319c099aab47f",
+      "facts": [],
+      "covered": [],
+      "note": "Read with Livy 26.4-6 (#552). Polybius tells of no break-in at the Roman camp; no fact of its own."
+    },
+    "9.4": {
+      "date": "2026-12-28",
+      "hash": "0c0f76c6500b6a5c8c7256caa51dc6897d59a6915568013efd695aa7c92375e9",
+      "facts": [
+        "polybius-no-fodder-before-capua",
+        "polybius-rome-as-a-lever-for-capua"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "9.5": {
+      "date": "2026-12-28",
+      "hash": "35af153f0fb757b70e91db25226ad1fa37bf69a795f79bfbd50ca861c8bfbb32",
+      "facts": [
+        "livy-routes-to-rome-disagree",
+        "polybius-campfires-left-burning"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "9.6": {
+      "date": "2026-12-28",
+      "hash": "c083c1fcee3da550ad09c7d95ccaf68839fdf000cf9743d5c10645dcb87b1abe",
+      "facts": [
+        "livy-women-sweep-the-altars",
+        "polybius-capua-siege-goes-on",
+        "polybius-legions-by-chance-in-rome"
+      ],
+      "covered": [
+        "hannibal-near-rome"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "9.7": {
+      "date": "2026-12-28",
+      "hash": "5878e213e15f58c95513372c4b735605d2d2b386589dcb3d9814fe89fa98810e",
+      "facts": [
+        "polybius-capua-siege-goes-on",
+        "polybius-hannibal-turns-on-his-pursuers",
+        "polybius-regium-almost-taken",
+        "polybius-why-hannibal-left-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "9.8": {
+      "date": "2026-12-28",
+      "hash": "2cf9390813b0abe2e42b5c1c4c767d543e3b8362409f22b2681af6b923834e73",
+      "facts": [],
+      "covered": [],
+      "note": "Read (#552). The comparison with Epaminondas; no fact for this war."
+    },
+    "9.9": {
+      "date": "2026-12-28",
+      "hash": "e9f874e6cfab1836f2a404935b4f6fd58f9193840e6c46a232217f282c2b3bca",
+      "facts": [
+        "polybius-admires-both-sides",
+        "polybius-capua-siege-goes-on"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }
