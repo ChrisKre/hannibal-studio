@@ -53,9 +53,9 @@ test("Troops: blocks unless the scene says otherwise; a look holds from its seco
   assert.throws(() => load([{ at: "zwei", look: "men" }, { at: "eins", look: "mass" }]), /comes before/);
 });
 
-test("Troops: a campaign map keeps its blocks, and says so", () => {
-  assert.match(notInBlocks({ ...file([{ at: "eins", look: "men" }]), battles: [] }, 500)!, /campaign map troops are always blocks/);
-  assert.equal(notInBlocks({ ...file([{ at: "eins", look: "blocks" }]), battles: [] }, 500), null);
+test("Troops: a campaign map draws blocks or men, never a mass, and says so", () => {
+  assert.match(notInBlocks({ ...file([{ at: "eins", look: "mass" }]), battles: [] }, 500)!, /campaign map troops are blocks or men/);
+  for (const look of ["blocks", "men"] as const) assert.equal(notInBlocks({ ...file([{ at: "eins", look }]), battles: [] }, 500), null);
 });
 
 test("Troops: the look changes the drawing only: every block stands, falls and strikes the same", () => {

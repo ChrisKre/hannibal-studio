@@ -143,6 +143,8 @@ function rank(kind: Kind, k: number, h: Hold, elephants: boolean): { s: number; 
   return { s: front + (Math.floor(k / 3) + 0.5) * gap, r: ((k % 3) - 1) * gap };
 }
 
+/** An army's numbers in order: from when each holds (the first from the start), over how many seconds it comes, and what the file says. */
+export const numbersOf = (s: Scene, id: string): readonly { t: number; seconds: number; k: Men }[] => holdsOf(s, id);
 /** The number an army has at a second, and which entry of its `men` says so. */
 export function menAt(s: Scene, id: string, t: number): { k: Men; i: number } {
   const i = holdsOf(s, id).findLastIndex((h) => h.t <= t);

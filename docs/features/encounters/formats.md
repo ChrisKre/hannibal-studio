@@ -108,7 +108,7 @@ Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [rend
 
 ## How many blocks
 
-**On the campaign map** every block has the same size, 0.5 % of the picture's width, and stands for 1,000 men. The army is as large as it is strong: 90 blocks are about 5.6 % wide, 38 are 4 %, 20 are 2.8 %. It must stand clear of coasts, names and cities; two armies of 80 blocks do not fit side by side at one place.
+**On the campaign map, where an army is shown as blocks,** every block has the same size, 0.5 % of the picture's width, and stands for 1,000 men. The army is as large as it is strong: 90 blocks are about 5.6 % wide, 38 are 4 %, 20 are 2.8 %. It must stand clear of coasts, names and cities; two armies of 80 blocks do not fit side by side at one place.
 
 | Case | Rule | Drawback |
 |---|---|---|

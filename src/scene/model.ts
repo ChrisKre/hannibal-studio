@@ -12,6 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
+import { checkHosts, type Leader, type OrderKey } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import type { Then } from "./block-map.ts";
 
@@ -131,6 +132,10 @@ export interface Group extends Lockable {
   size?: number;
   /** On the campaign map: how many men it is, from a second on. One block stands for 1,000 (src/scene/counts.ts). */
   men?: Men[];
+  /** How those men go where they are drawn as men: in loose bands unless said, or closed (src/scene/host.ts). */
+  orders?: OrderKey[];
+  /** Whose portrait stands at the head of those men on the map. */
+  leader?: Leader;
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
@@ -344,7 +349,7 @@ export const CITY_SHOWS = ["hidden", "visible", "named", "lit", "large"] as cons
 export interface CityKey extends Change {
   show: Record<string, (typeof CITY_SHOWS)[number]>;
 }
-/** How troops are drawn close up (#551): the blocks of the style guide, a living mass of small pieces, or small figures. */
+/** How troops are drawn (#551; on the campaign map blocks or men, #417): the blocks of the style guide, a living mass of small pieces, or small figures. */
 export const TROOPS = ["blocks", "mass", "men"] as const;
 export type Troops = (typeof TROOPS)[number];
 /** From `at` on troops are drawn so, until a later entry says otherwise: a cut, no blend. Only the drawing changes, never what happens. */
@@ -672,6 +677,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   }
   checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
   checkMen(file.groups, beats, (p) => place(route, p, named));
+  checkHosts(file.groups, beats);
   for (const x of file.highlights) {
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
     if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);

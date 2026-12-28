@@ -10,8 +10,9 @@ import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
-import { army, lengthOf, type Pose, staying } from "./counts.ts";
-import { type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
+import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
+import { type Course, leaderAt, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -78,6 +79,8 @@ export interface Act {
   dead?: number;
   fled?: number;
   then?: (ago: number) => { x: number; y: number; h: number };
+  /** One man of an army on the campaign map (host.ts): how tall he stands, in metres; then the block is he alone. */
+  tall?: number;
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
 export interface Portrait {
@@ -107,6 +110,8 @@ export interface Plan {
   blocks: Block[];
   props: Prop[];
   portraits: Portrait[];
+  /** Who leads an army on the campaign map, drawn over the picture (block-view.ts). */
+  leaders: LeaderStand[];
   /** Camps with their trodden ground, flames, smoke and glow. */
   camps: Camps;
   flat: Flat;
@@ -128,7 +133,8 @@ const FACE = 60;
 const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "blaze", "camp", "counter.foot", "counter.horse", "counter.column", "counter.hero"]);
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
-  if (cell > MAP_CELL && file.troops?.some((k) => k.look !== "blocks")) return "on a campaign map troops are always blocks: \"troops\" is for close scenes (#551)";
+  if (cell > MAP_CELL && file.troops?.some((k) => k.look === "mass")) return "on a campaign map troops are blocks or men, never a mass (#551, #417)";
+  if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
@@ -404,6 +410,14 @@ export const pieceOf = (element: string, side: string): string =>
 /** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
 export const sideOf = (side: string) => (side in style.sides ? side : "gauls");
 
+/** The men of an army where a campaign map draws them as men (host.ts), from its way through the scene. */
+export function marching(scene: Scene, g: Group, n: Mark, t: number, wide: number, on: Footing): Walker[] {
+  const track = tracks(scene).get(keyOf(n))!;
+  const course: Course = { step: STEP, at: track.p, cuts: track.cuts.map((c) => c.t) };
+  const wideAt = (T: number) => 1280 * (track.was[Math.min(track.was.length - 1, Math.max(0, Math.round(T / STEP)))]?.mpu ?? wide / 1280);
+  return walkers(scene, g, n, t, wide, on, course, wideAt, (p) => place(scene.route, p, scene.named));
+}
+
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
 export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Moment = momentOf(scene, t)): Plan {
   const all = tracks(scene);
@@ -415,6 +429,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const men: (Man & { stand: () => void })[] = [];
   const props: Prop[] = [];
   const portraits: Portrait[] = [];
+  const leaders: LeaderStand[] = [];
+  const walking: Pair[] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
   const burning = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
@@ -617,8 +633,35 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
           }
         return column;
       };
-      if (scene.file.groups.find((g) => g.id === n.group)!.men) {
+      const g = scene.file.groups.find((g) => g.id === n.group)!;
+      if (g.men) {
         const wide = 1280 * mpu;
+        const leader = on.map ? leaderAt(scene, g, n, t, wide, on) : null;
+        if (leader) leaders.push(leader);
+        if (on.map && m.troops === "men" && !menAt(scene, g.id, t).k.unknown) {
+          const list = marching(scene, g, n, t, wide, on);
+          const c = style.campaign.men;
+          const tall = c.tall * wide;
+          for (const w of list) {
+            if (w.id < 0) {
+              const e = PIECES["block.elephants"]!.block;
+              const k = (style.campaign.count.share * 2.3 * wide * w.shown) / e[0]!;
+              const mid = on.height(w.x, w.y) + (e[2]! / 2) * k;
+              block({ x: w.x, y: w.y, z: mid, h: w.h }, e.map((q) => q * k), n.side, "tusk");
+              for (const q of [-6, 6]) props.push({ kind: "tusk", x: w.x + (20 * Math.cos(w.h) + q * Math.sin(w.h)) * k, y: w.y - (20 * Math.sin(w.h) - q * Math.cos(w.h)) * k, z: mid - 4 * k, h: w.h, s: k });
+              continue;
+            }
+            const L = c.gap * wide;
+            block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + tall / 2, h: w.h }, [L, L, tall], n.side, w.horse ? "slash" : "none");
+            // At his size steps in true to his speed would be a blur: he walks at a steady beat.
+            acts(w.horse ? "rider" : "man", w.id, id, { shown: w.shown, go: w.go, walked: 1.3 * tall * t, tall: w.horse ? 1.25 * tall : tall });
+            if (w.low) blocks[blocks.length - 1]!.fallen = w.low;
+          }
+          // Woods keep clear of some of them; of all of them would cost a second a picture.
+          const every = Math.max(1, Math.ceil(list.length / 90));
+          walking.push(...list.filter((_, i) => i % every === 0).map((w): Pair => [w.x, w.y]));
+          continue;
+        }
         const pose = (T: number): Pose => {
           const at = T === t ? ([n.x, n.y] as Pair) : was(track, T, [n.x, n.y], T);
           const hd = headingOf(track, T, on, h);
@@ -660,5 +703,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const night = Math.min(1, Math.max(0, ...m.moods.filter((q) => q.mood === "night").map((q) => q.strength)));
   // Dust and trodden ground belong to a scene that shows its troops alive, also in the seconds it draws them as blocks.
   const alive = !on.map && (m.troops !== "blocks" || scene.file.troops.some((k) => k.look !== "blocks"));
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y])] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
 }

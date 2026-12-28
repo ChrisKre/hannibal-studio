@@ -153,9 +153,11 @@ export class TroopFigures {
     const c = C[q.side]!, id = act.id, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
     const kind = q.side === "gauls" ? "g" : q.side === "rome" ? "r" : "f";
-    const N = rides || boat ? 1 : 2;
+    const N = rides || boat || act.tall ? 1 : 2;
     const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
-    const tall = boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL;
+    const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);
+    // The small men of the campaign map are lighter, or they are lost on land of their own colour.
+    const light = act.tall ? style.campaign.men.light : 1;
     const { go, war, walked, lunge, flee } = act;
     for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
       const k = id * 4 + a * 2 + b;
@@ -183,7 +185,7 @@ export class TroopFigures {
       const T0 = tall * (0.94 + 0.12 * H(k, 10));
       // He falls to a side, as one piece, and lies in the grass.
       this.M.compose(this.P.set(x, z + bob + low * 0.1 * T0, -y), this.Q.setFromEuler(this.E.set(low * side * 1.5, -h, lean * (1 - low))), this.S.setScalar(T0 * act.shown));
-      const dark = (1 - 0.6 * low) * (0.9 + 0.25 * H(k, 13));
+      const dark = light * (1 - 0.6 * low) * (0.9 + 0.25 * H(k, 13));
       const base = this.M.clone();
       let seat = base;
       if (rides) {
