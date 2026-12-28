@@ -46,7 +46,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![A way for three units, with a bend, and the menu that says how they take it](evidence/path.jpg)
 
-**When a unit has handles.** It has them as long as it stands where you or the agent put it, or on its way there. Once the fight decides where it stands, the panel says so and takes you to the last second you can move it. The front's width and the kind of troops hold for the whole fight. A change to a fight is worked out in the background; until then the picture shows the old state (15 to 60 seconds for the big fight on the Rhône in the cloud), and the next change waits for it.
+**When a unit has handles.** It has them as long as it stands where you or the agent put it, or on its way there. Once the fight decides where it stands, the panel says so and takes you to the last second you can move it. The front's width and the kind of troops hold for the whole fight. A change to a fight is worked out in the background; until then the picture shows the old state (about 3 to 20 seconds for the big fight on the Rhône, [measured](evidence/README.md) in the cloud), and the next change waits for it.
 
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 

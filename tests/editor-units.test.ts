@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
-import { type Battle, battleFilms, filmOf, filmsMissing, keepFilm } from "../src/scene/battle.ts";
+import { type Battle, battleFilms, filmOf, filmsMissing, keepFilm, type Runs } from "../src/scene/battle.ts";
 import { battleDeeds } from "../src/scene/deeds.ts";
 import { resolve, type SceneFile, timeOf } from "../src/scene/model.ts";
 import { battleProblems } from "../src/scene/battle.ts";
@@ -170,6 +170,29 @@ test("A film worked out beside the page is the same one, and a reason or a lock 
   assert.deepEqual(filmsMissing(scene(g)), []);
   g.battles![0]!.units[0]!.files = 4;
   assert.deepEqual(filmsMissing(scene(g)), [0]);
+});
+
+test("A changed fight goes on from what was worked out before, and is the same to the last bit as worked out alone", () => {
+  const runs: Runs = [];
+  const change = (what: string, f: (b: Battle) => void) => {
+    const g = structuredClone(file);
+    f(g.battles![0]!);
+    const s = scene(g);
+    const [kept, alone] = [filmOf(s, 0, runs), filmOf(s, 0)];
+    assert.deepEqual({ ...kept, men: kept.men.length }, { ...alone, men: alone.men.length }, what);
+  };
+  change("as it is", () => {});
+  const went = () => runs.at(-1)!.states.at(-1)!;
+  const kept = went();
+  const first = new Set(runs.flatMap((r) => r.states));
+  change("a later end", (b) => (b.ends![0]!.at = "zwei +3.4"));
+  assert.ok(runs.at(-1)!.states.some((x) => first.has(x)), "it did not begin again from the start");
+  change("another march", (b) => b.steps.push({ at: "eins +2", units: ["a"], do: "march", to: [[-450, 200]] }));
+  change("the same as at first", () => {});
+  assert.equal(went().k, kept.k);
+  change("another unit", (b) => (b.units[0]!.files = 4));
+  change("fewer fall", (b) => (b.losses = { r: 1 }));
+  change("another version", (b) => (b.version = 2));
 });
 
 test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar moved, each one step to undo", { skip: !hasChrome() && "Chrome not found" }, async () => {

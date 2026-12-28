@@ -13,14 +13,26 @@ The tests exist for each part. **What is missing is the proof that counts: no re
 | One whole correction works: a unit in a fight found and clicked, a sentence replayed, a note sent and answered, before and after compared, the change refused, handed in with a reason | `tests/editor.test.ts`, in Chrome, on an invented scene | ✔ |
 | A unit is pulled, turned and widened, a way moved and drawn, a bar pulled, the bends chosen, a flight set with its reason; each is one step, and one undo takes it back | `tests/editor-units.test.ts`, the last one in Chrome, on an invented scene | ✔ |
 | Each deed names the line of the file it follows from; units in one another and a flight without a reason are named, in German | `tests/editor-units.test.ts` | ✔ |
-| A fight worked out beside the page is the same fight | `tests/editor-units.test.ts` | ✔ |
+| A fight worked out beside the page, or on from an earlier one, is the same fight | `tests/editor-units.test.ts` | ✔ |
 | The handles on a real fight: `am-ufer` in `rhone-uebergang`, 1920 × 950 | Tried by a script on 28 December: turn, widen, a way through the river refused, a way for one unit and for three with a bend, taken back | ✔ without page errors |
 | The help page lists every key that is bound, and no key twice | `tests/editor.test.ts` | ✔ |
 | The same on a real scene: `rhone-uebergang`, 645 seconds, 44 sentences, at 2560 × 1330 and 1920 × 950 | Tried by a script on 28 December: click a unit in the fight, note, list, help, before and after | ✔ without page errors |
 | It is clear to the owner | Needs a try by the owner | open ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) |
 | It is quick enough on the owner's PC | The trial page of 26 December: [renderer](../../renderer/evidence/README.md#speed) | ✔ for the drawing. The editor itself is not measured there |
 
-Without a graphics card the editor is too slow to work with; the page says so. There the Rhône scene opens after about 21 seconds, 14 of them for working out its fights; after a change to its big fight the new picture comes after 15 to 60 seconds: longest when the change makes the two sides miss each other, because their meeting is then reckoned again and again. The page stays usable meanwhile, but the next change waits. **Too slow for trying things out**, also on a quicker computer; not measured on the owner's PC.
+Without a graphics card the editor is too slow to work with; the page says so. There the Rhône scene opens after about 14 seconds.
+
+**Waiting after a change to a fight.** Working out the big fight on the Rhône again, measured on 28 December in the cloud, without the drawing. The film is the same to the last bit in all five trials.
+
+| Change | At first | Now |
+|---|---|---|
+| Nothing kept yet (opening the scene) | 10.9 s | 9.1 s |
+| The flight begins 2 seconds later | 8.8 s | 3.2 s |
+| A unit gets a wider front | 11.4 s | 6.0 s |
+| Three units are sent on a new way | 20.2 s | 13.8 s |
+| That way changed, and the two sides miss each other | 31.4 s | 20.4 s |
+
+Drawing without a graphics card adds several seconds. The page stays usable meanwhile, but the next change waits. Not measured on the owner's PC.
 
 ## The pictures
 

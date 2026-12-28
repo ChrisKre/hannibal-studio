@@ -20,7 +20,7 @@ Without a place in the order: change words, delete, unlock ([#392](https://githu
 
 ## What step 2 leaves open
 
-- **Waiting less after a change to a fight.** The big fight on the Rhône takes 15 to 60 seconds to work out again ([evidence](evidence/README.md)). *Recommended* as the next thing here, because each try costs that wait.
+- **Waiting less when the two sides miss each other.** Then their meeting is reckoned up to eight times, about 20 seconds for the big fight on the Rhône ([evidence](evidence/README.md)).
 - **Form line, regroup and hide** as deeds of a unit: the scene file has no words for them yet. They come when an episode needs them.
 - **"Automatisch" for bends,** where the studio picks: not built. Without a choice they wheel as one line.
 - **A tight bend is not named.** A line needs a radius of half its width plus 2.5 block lengths; a tighter one looks crowded, and the editor does not say so.
