@@ -1,0 +1,8 @@
+{
+  "event": "iliturgi-destroyed",
+  "hash": "8e0f5ab22a564e407ead95f2cf2ba2df156ac56acff3b74042d316f89dcf7ea8",
+  "verdict": "supported",
+  "reason": "Livy 28.19.4-18 and 28.20.6-7 give the capture under Scipio and the destruction; the guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

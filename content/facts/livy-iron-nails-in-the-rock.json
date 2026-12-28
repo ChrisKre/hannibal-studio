@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says African deserters in Roman service climbed the undefended cliff at Iliturgi: light, practised men drove iron nails into the rock where it was too steep and smooth, and used them as steps",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-20",
+      "words": "transfugae Afri, qui tum inter auxilia Romana erant"
+    },
+    {
+      "source": "livy-latin-28-20",
+      "words": "clavos secum ferreos portantes"
+    },
+    {
+      "source": "livy-latin-28-20",
+      "words": "clavos per modica intervalla figentes cum velut gradus fecissent"
+    }
+  ],
+  "hook": "Climbing a cliff on iron nails",
+  "status": "compared",
+  "compared": {
+    "hash": "1293319de475b4cf83b2010793a1f2126cc4199ec35364d2725e463ee0031c74"
+  }
+}

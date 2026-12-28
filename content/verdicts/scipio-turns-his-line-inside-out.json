@@ -1,0 +1,9 @@
+{
+  "fact": "scipio-turns-his-line-inside-out",
+  "hash": "e3d2fd58c456ef401e6e6021e6cb10502b603d710923713ddc94dfad0da6cfac",
+  "verdict": "supported",
+  "reason": "Polybius 11.22 and Livy 28.14.4-9 both give the usual order, the reversal on the chosen day and the early start; Polybius 11.20 sets it near Ilipa, and Livy 28.14.5-9 backs the hook (both camps expected the usual order, and the change was against the enemy's expectation).",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

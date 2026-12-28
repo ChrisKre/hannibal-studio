@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says Scipio lured the mutineers of Sucro to New Carthage with their pay, had the thirty-five leaders seized by night over wine, and the next day had armed men surround the unarmed crowd; the leaders were flogged and beheaded, and the rest swore a new oath and were paid man by man",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-25",
+      "words": "ut ad stipendium petendum convenirent Carthaginem"
+    },
+    {
+      "source": "livy-latin-28-26",
+      "words": "haud plus quam quinque et triginta"
+    },
+    {
+      "source": "livy-latin-28-26",
+      "words": "sopitosque vino vincirent"
+    },
+    {
+      "source": "livy-latin-28-26",
+      "words": "inermi contioni se ab tergo circumfuderunt"
+    },
+    {
+      "source": "livy-latin-28-29",
+      "words": "virgisque caesi et securi percussi"
+    },
+    {
+      "source": "livy-latin-28-29",
+      "words": "in verba P. Scipionis iurarunt, stipendiumque ad nomen singulis persolutum est"
+    }
+  ],
+  "hook": "They come for their pay, and find themselves surrounded",
+  "status": "compared",
+  "compared": {
+    "hash": "b5033a1e4b938973fa68114226e532f581de11abe3f9258d69c8468e6f6a1a98"
+  }
+}

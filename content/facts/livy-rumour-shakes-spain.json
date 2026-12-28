@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio fell seriously ill, and rumour made it worse, until his whole province was in turmoil: Mandonius and Indibilis, who had hoped to be kings of Spain once the Carthaginians were gone, raided Rome's allies, and an army of his own rose too",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-24",
+      "words": "Scipio ipse gravi morbo implicitus, graviore tamen fama"
+    },
+    {
+      "source": "livy-latin-28-24",
+      "words": "non socii in fide, non exercitus in officio mansit"
+    },
+    {
+      "source": "livy-latin-28-24",
+      "words": "regnum sibi Hispaniae pulsis inde Carthaginiensibus destinarant animis"
+    }
+  ],
+  "hook": "A false rumour about Scipio sets Spain on fire",
+  "status": "compared",
+  "compared": {
+    "hash": "e13de71b5b5380ddd30623cc7a3751f1914b839fc71df31a4ecbe3aee0cbb6bd"
+  }
+}

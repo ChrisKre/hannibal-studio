@@ -1,8 +1,8 @@
 {
   "event": "ilipa-battle",
-  "hash": "47cf92526bfea21a596dfc43875b1757913dc7517d7b8bf8fe2370371d8ed48b",
+  "hash": "40a00177584f036caa8c93c80da90648fc408a0d0c8a716ee9f048e6789f657d",
   "verdict": "supported",
-  "reason": "Polybius 11.20 puts the armies \"within a short distance of Ilipa\" and names Scipio. The date 206 is guessed and is not contradicted.",
+  "reason": "Polybius 11.20 places the armies a short distance from Ilipa, Livy 28.16.14 backs the title, and the date 206 BC is marked guessed and no passage contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

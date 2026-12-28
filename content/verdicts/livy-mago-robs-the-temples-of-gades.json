@@ -1,0 +1,9 @@
+{
+  "fact": "livy-mago-robs-the-temples-of-gades",
+  "hash": "0aac1a1bd9ca6c179929b8cdb44abc3e61b19a343f6c9ec081ba9efb0e35e28c",
+  "verdict": "supported",
+  "reason": "Livy 28.36.1-3 gives the senate's order, the money from Carthage and the plundered treasury, temples and private citizens; 28.37.1 has Mago call himself ally and friend of Gades, which backs the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

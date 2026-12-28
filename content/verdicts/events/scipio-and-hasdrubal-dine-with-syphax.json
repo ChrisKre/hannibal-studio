@@ -1,0 +1,8 @@
+{
+  "event": "scipio-and-hasdrubal-dine-with-syphax",
+  "hash": "02644329832be641e7e29a8c3c1a45265564a3bab67ce988028b4260c55f26ed",
+  "verdict": "supported",
+  "reason": "Livy 28.18.4-5 says they dined together with the king; the guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

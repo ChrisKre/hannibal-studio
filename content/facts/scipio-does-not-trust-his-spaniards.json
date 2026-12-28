@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius and Livy both say Scipio needed his Spanish allies to look strong enough but thought it dangerous to rely on them, and Livy recalls that their desertion had been his father's and uncle's ruin; Polybius adds that he meant to use them for show and to fight with his own legions",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-20",
+      "words": "to make a show of numbers to the enemy, while he really fought the action with his own legions"
+    },
+    {
+      "source": "livy-latin-28-13",
+      "words": "ut non in speciem saltem opponerentur barbarorum auxilia"
+    },
+    {
+      "source": "livy-latin-28-13",
+      "words": "quae cladis causa fuisset patri patruoque"
+    }
+  ],
+  "hook": "Scipio brings allies he does not trust",
+  "status": "compared",
+  "compared": {
+    "hash": "bb21d47fbace4db4f4ef7d80b0b241d8b522ad028a8ca02e8d373e879cf85b39"
+  }
+}

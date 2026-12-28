@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio pardoned Mandonius and Indibilis after their defeat and asked neither for their weapons nor for hostages, only for money to pay his soldiers: if they broke their word, he said, he would punish not innocent hostages but them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-34",
+      "words": "ceterum se neque arma iis adempturum neque obsides imperaturum"
+    },
+    {
+      "source": "livy-latin-28-34",
+      "words": "neque se in obsides innoxios, sed in ipsos, si defecerint, saeviturum"
+    },
+    {
+      "source": "livy-latin-28-34",
+      "words": "pecunia tantummodo imperata ex qua stipendium militi praestari posset"
+    }
+  ],
+  "hook": "Keep your weapons, says Scipio. I want no hostages",
+  "status": "compared",
+  "compared": {
+    "hash": "df1272d3089b231ecde9b5a5791751b121b5542d45f26f9804613d0c80b7e5a6"
+  }
+}

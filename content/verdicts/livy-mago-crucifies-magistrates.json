@@ -1,0 +1,8 @@
+{
+  "fact": "livy-mago-crucifies-magistrates",
+  "hash": "919d4a4e2a8933c13192a9eb2b2bb242028745d4e5d72aab71d5ba76a03b8251",
+  "verdict": "supported",
+  "reason": "Livy 28.37.1-2 gives the closed gates, the sufetes and quaestor lured out to talk, the whipping and the crucifixion.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio had cattle, most of it stolen from the enemy's own fields, driven into the valley to provoke Indibilis's men; when they came down for it his light troops held them there until Laelius and the horsemen broke out from behind a hill",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-33",
+      "words": "In eam vallem Scipio cum pecora, rapta pleraque ex ipsorum hostium agris, propelli"
+    },
+    {
+      "source": "livy-latin-28-33",
+      "words": "Laelium cum equitatu impetum ex occulto facere iubet"
+    },
+    {
+      "source": "livy-latin-28-33",
+      "words": "ni equites supervenissent"
+    },
+    {
+      "source": "livy-latin-28-31",
+      "words": "Mandonius et Indibilis"
+    }
+  ],
+  "hook": "Stolen cattle as bait",
+  "status": "compared",
+  "compared": {
+    "hash": "f54c3b9856cf071335ff1ece86281be0bdca0bc0a87b3f0088671c1a41f63796"
+  }
+}

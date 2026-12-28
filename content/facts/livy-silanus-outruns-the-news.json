@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio sent Silanus with no more than ten thousand foot and five hundred horse against Hanno and Mago, who were raising an army in Celtiberia; Silanus marched faster than any report of his coming, beat the untrained Celtiberians and took Hanno alive, while Mago got away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-1",
+      "words": "cum decem haud amplius milibus militum, equitibus quingentis misit"
+    },
+    {
+      "source": "livy-latin-28-1",
+      "words": "non solum nuntios sed etiam famam adventus sui praegressus"
+    },
+    {
+      "source": "livy-latin-28-2",
+      "words": "cum Magone effugerunt"
+    },
+    {
+      "source": "livy-latin-28-2",
+      "words": "vivus capitur"
+    }
+  ],
+  "hook": "Silanus marches faster than the news of him",
+  "status": "compared",
+  "compared": {
+    "hash": "5308fd713c8287ad50c0a13471f3ddbe6bb77efd035cd72bbee1d3f2dc393cd0"
+  }
+}

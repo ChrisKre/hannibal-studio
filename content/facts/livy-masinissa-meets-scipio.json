@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Masinissa met Scipio in secret from Mago, whom he had told that his horses were wasting away on the island; he thanked him for sending back his brother's son and promised that, if Rome sent Scipio to Africa, Carthage would not last long",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-35",
+      "words": "causando corrumpi equos inclusos in insula"
+    },
+    {
+      "source": "livy-latin-28-35",
+      "words": "gratias de fratris filio remisso agit"
+    },
+    {
+      "source": "livy-latin-28-35",
+      "words": "si quidem eundem Scipionem ducem in Africam Romani mittant, satis sperare perbrevis aevi Carthaginem esse"
+    }
+  ],
+  "hook": "Send Scipio to Africa, and Carthage will not last long",
+  "status": "compared",
+  "compared": {
+    "hash": "8331c4ab39a718b5efbe1d4c23d4e556c781c7de43233c8824ab7fe603055758"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the battle the Romans caught up with Hasdrubal's retreating army and slaughtered it like cattle; he escaped to a hill with about six thousand half-armed men, then left them by night and fled to Gades by ship",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-16",
+      "words": "trucidatio velut pecorum fieri"
+    },
+    {
+      "source": "livy-latin-28-16",
+      "words": "cum sex milibus ferme semermium evasit"
+    },
+    {
+      "source": "livy-latin-28-16",
+      "words": "nocte relicto exercitu Gades perfugit"
+    }
+  ],
+  "hook": "The general leaves by night. His army stays behind",
+  "status": "compared",
+  "compared": {
+    "hash": "e89b88963c8c4186c884d36c417459b2512757d7510639ccd16beecf108f4859"
+  }
+}

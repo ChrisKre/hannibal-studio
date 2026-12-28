@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hasdrubal-sees-africa-in-danger",
+  "hash": "3be464191fdef2d5dbccf3d484ce08db38dd4d7262936a1ab107bbdbc5adb4a8",
+  "verdict": "supported",
+  "reason": "Livy 28.18.7 and 28.18.9 say both parts almost word for word.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Gades shut its gates to Mago when he came back; he lured its chief magistrates, the sufetes, and the treasurer out to talk, and had them whipped and crucified",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-37",
+      "words": "Mago cum Gades repetisset, exclusus inde"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "ad conloquium sufetes eorum"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "laceratosque verberibus cruci adfigi iussit"
+    }
+  ],
+  "hook": "Come out and talk, says Mago, and has them crucified",
+  "status": "compared",
+  "compared": {
+    "hash": "7f0fdf92716208c6fcc5de5c57ccc9b9ef67271d1b5c12f8ef8af0dfcc955b52"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-enemies-on-one-couch",
+  "hash": "66d4a05e8baea72d36370589fa53ded627fa7bba36911d8b89aaa3a548a2eb28",
+  "verdict": "supported",
+  "reason": "Livy 28.17.12-16 gives the two ships and the simultaneous arrival; 28.18.4-6 gives the dinner, the shared couch and the charmed enemy.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,8 @@
+{
+  "event": "scipio-beats-and-pardons-indibilis",
+  "hash": "4b938f060d0eff10ab945115b8b8ce3d2721299f366f169969460cd5338c5e0b",
+  "verdict": "supported",
+  "reason": "Livy 28.33.7-17 gives the defeat and 28.34.3-11 the pardon, with Mandonius pleading in person for himself and the absent Indibilis; the guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

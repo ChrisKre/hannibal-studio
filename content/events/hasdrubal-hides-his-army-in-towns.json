@@ -1,0 +1,26 @@
+{
+  "title": "Hasdrubal spreads his army over the towns, and Scipio turns back",
+  "facts": [
+    "livy-hasdrubal-hides-his-army-in-towns"
+  ],
+  "who": [
+    "hasdrubal-son-of-gisgo",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "silanus-beats-hanno-and-mago"
+  ],
+  "before": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}
