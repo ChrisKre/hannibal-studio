@@ -164,6 +164,7 @@ test("Column: every block goes the way the front went, two by two, round the ben
     for (const t of [0, 10, 20, 35]) {
       const all = fighters(s, t);
       assert.equal(all.length, 40);
+      assert.ok(all.every((q) => q.front > 0.99), "every block of a column carries the sign (#551)");
       for (const q of all) assert.ok(Math.abs(fromBend(q.x, q.y) - across) < 1.3 * LENGTH, `${t}: ${fromBend(q.x, q.y)}`);
       for (const p of all) for (const q of all) if (p.id < q.id) assert.ok(Math.hypot(p.x - q.x, p.y - q.y) > 0.8 * LENGTH, "none in another");
     }
@@ -188,6 +189,7 @@ test("Column: it is struck on its flank, each attacker at a stretch of its own; 
   const wide = column([{ at: "kampf", units: ["r"], do: "attack", on: ["g"] }], [foe("g", -100)]);
   const r = fighters(wide, 30).filter((q) => q.of[0] === "r");
   assert.equal(new Set(r.map((q) => q.unit.files.length)).values().next().value, 5);
+  assert.ok(r.filter((q) => q.front > 0.9).length <= 5, "drawn up, only its front row carries the sign");
 });
 
 test("Column: a march says where to in one way; along the route it is one unit's", () => {

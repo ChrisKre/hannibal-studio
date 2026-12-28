@@ -245,12 +245,8 @@ export function drawsOnProcessor(gl: WebGL2RenderingContext): boolean {
   return /swiftshader|llvmpipe|software|basic render/i.test(drawerOf(gl));
 }
 
-export type Signs = "every" | "front";
-
 export class BlockRenderer {
   readonly canvas: HTMLCanvasElement;
-  /** Which blocks of a unit with rows carry its sign close up. */
-  signs = style.blocks.signs as Signs;
   readonly on: Footing;
   /** Whether the graphics card draws. */
   readonly card: boolean;
@@ -964,7 +960,7 @@ export class BlockRenderer {
       this.blocks.setColorAt(i, q.guard ? col.set(style.pieces["block.commander"].guard_rim) : col.set(sideColour(q.side)).multiplyScalar(1.5 * (1 - 0.45 * (q.fallen ?? 0))));
       this.marks.array.set(markAt(q.side, q.mark, q.part), i * 4);
       this.fallen.array[i] = q.fallen ?? 0;
-      this.own.array.set([this.signs === "front" ? (q.front ?? 1) : 1, q.guard ? 1 : 0], i * 2);
+      this.own.array.set([q.front ?? 1, q.guard ? 1 : 0], i * 2);
     }
     this.blocks.count = many;
     this.blocks.instanceMatrix.needsUpdate = true;
