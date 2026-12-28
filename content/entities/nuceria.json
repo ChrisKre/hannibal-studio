@@ -1,0 +1,12 @@
+{
+  "kind": "place",
+  "name": "Nuceria",
+  "names": {
+    "livy": "Nuceria"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "assume": "It closed its gates to Hannibal (Livy 23.15); an ally of Rome by the common reading."
+  }
+}

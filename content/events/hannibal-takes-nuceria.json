@@ -1,0 +1,38 @@
+{
+  "title": "Hannibal starves out Nuceria and burns it",
+  "facts": [
+    "livy-nuceria-starved-and-burnt"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "nuceria",
+    "sure": "stated",
+    "from": [
+      "livy-nuceria-starved-and-burnt"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "nuceria",
+      "holder": "carthage",
+      "facts": [
+        "livy-nuceria-starved-and-burnt"
+      ]
+    }
+  ]
+}

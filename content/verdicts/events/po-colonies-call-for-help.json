@@ -1,0 +1,8 @@
+{
+  "event": "po-colonies-call-for-help",
+  "hash": "8358332a16fac817137b20bcc1179557f48f387a5409ecc741529edee1afa0ff",
+  "verdict": "supported",
+  "reason": "28.11 [10]-[11] gives the envoys' complaint and the response by senate decree, and nothing contradicts the guessed 206; Rome is marked \"stated\" but is only implied by the senate setting.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

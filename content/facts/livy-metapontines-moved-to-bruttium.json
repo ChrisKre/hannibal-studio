@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says that after his brother's death Hannibal drew all his allied troops, which he could not protect when spread wide, together into Bruttium, the farthest corner of Italy, and moved there the whole people of Metapontum from their homes and those Lucanians who were still under his rule",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-51",
+      "words": "ut omnia auxilia quae diffusa latius tueri non poterat in extremum Italiae angulum Bruttios contraheret, et Metapontinos, civitatem universam, excitos sedibus suis, et Lucanorum qui suae dicionis erant in Bruttium agrum traduxit"
+    }
+  ],
+  "when": "207 BC",
+  "hook": "Hannibal takes a whole town with him into the last corner of Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "f06553d1c0fdf70781e0524313f7e431aad0034ab08c4730e30583b1e23704be"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Petelia in Bruttium was taken by Hannibal's officer Himilco some months after the siege began; when corn and meat were gone its people lived on hides, herbs, roots, soft bark and leaves, and it fell only when they had no strength left to stand on the walls and carry weapons; Consentia, less stubbornly defended, surrendered within a few days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-30",
+      "words": "Petelia in Bruttiis aliquot post mensibus quam coepta oppugnari erat ab Himilcone praefecto Hannibalis expugnata est"
+    },
+    {
+      "source": "livy-latin-23-30",
+      "words": "coriis herbisque et radicibus et corticibus teneris strictisque foliis vixere"
+    },
+    {
+      "source": "livy-latin-23-30",
+      "words": "nec ante quam vires ad standum in muris ferendaque arma deerant expugnati sunt"
+    },
+    {
+      "source": "livy-latin-23-30",
+      "words": "ad Consentiam copias traducit, quam minus pertinaciter defensam intra paucos dies in deditionem accepit"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "Petelia eats leather and bark before it falls",
+  "status": "compared",
+  "compared": {
+    "hash": "d21a85db0d7cd4be23858b7f98317dcfac4e380f396397d069e97f979567538e"
+  }
+}

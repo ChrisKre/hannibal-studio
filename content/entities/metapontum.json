@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Metapontum",
+  "names": {
+    "livy": "Metapontum"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "facts": [
+      "livy-peoples-who-went-over"
+    ]
+  }
+}

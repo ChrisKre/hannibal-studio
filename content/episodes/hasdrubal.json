@@ -9,8 +9,11 @@
   "question": "Erreicht Hasdrubal seinen Bruder in Italien?",
   "events": [
     "hasdrubal-over-the-alps",
+    "hasdrubal-besieges-placentia",
+    "hasdrubal-leaves-placentia",
     "metaurus-battle",
-    "hasdrubals-head"
+    "hasdrubals-head",
+    "metapontum-emptied"
   ],
   "threads": [
     "the-brothers",
@@ -34,7 +37,9 @@
     "outline": [
       "hasdrubal-crosses-the-alps",
       "hasdrubal-dies-fighting",
-      "hasdrubal-head-thrown"
+      "hasdrubal-head-thrown",
+      "livy-hasdrubal-besieges-placentia",
+      "livy-metapontines-moved-to-bruttium"
     ]
   }
 }

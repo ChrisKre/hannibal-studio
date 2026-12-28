@@ -7,5 +7,11 @@
   "facts": [
     "gades-vows-to-hercules",
     "hoyos-ports-of-punic-spain"
-  ]
+  ],
+  "begins": {
+    "holder": "carthage",
+    "facts": [
+      "hoyos-ports-of-punic-spain"
+    ]
+  }
 }

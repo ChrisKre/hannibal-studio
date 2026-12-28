@@ -1,7 +1,8 @@
 {
   "title": "Hannibal is called home",
   "facts": [
-    "hannibal-recalled"
+    "hannibal-recalled",
+    "livy-last-towns-in-bruttium"
   ],
   "who": [
     "hannibal"
@@ -15,5 +16,14 @@
   },
   "after": [
     "mago-dies"
+  ],
+  "changes": [
+    {
+      "area": "bruttium",
+      "holder": "rome",
+      "facts": [
+        "livy-last-towns-in-bruttium"
+      ]
+    }
   ]
 }

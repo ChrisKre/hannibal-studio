@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says leading Sardinians, with Hampsicora as the driving force, secretly sent to Carthage: they were tired of Roman rule, pressed by a heavy tribute and unfair demands for grain, and lacked only someone to go over to; Carthage sent Hasdrubal to Sardinia with about as many troops as it gave Mago for Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-32",
+      "words": "fessos iam animos Sardorum esse diuturnitate imperii Romani"
+    },
+    {
+      "source": "livy-latin-23-32",
+      "words": "gravi tributo et conlatione iniqua frumenti pressos; nihil deesse aliud quam auctorem ad quem deficerent"
+    },
+    {
+      "source": "livy-latin-23-32",
+      "words": "maxime eam rem moliente Hampsicora"
+    },
+    {
+      "source": "livy-latin-23-32",
+      "words": "in Sardiniam Hasdrubalem deligunt ducem et tantum ferme copiarum quantum Magoni decernunt"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "Sardinia is tired of Rome and asks Carthage for help",
+  "status": "compared",
+  "compared": {
+    "hash": "30d9be62c8bf14f235d58289bdc4ddf1a17f73d2e12a1cdfdb641729a8eee4e5"
+  }
+}

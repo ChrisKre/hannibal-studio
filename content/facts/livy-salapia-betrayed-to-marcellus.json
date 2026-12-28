@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Blattius, one of the two leading men of Salapia, brought the other round to hand the town and its garrison of five hundred Numidians to Marcellus; the Numidians fought though taken by surprise, and Livy calls their loss a greater harm to Hannibal than that of the town, since he was never again superior in cavalry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-38",
+      "words": "Salapiae principes erant Dasius et Blattius"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "pervicit ut praesidium Punicum"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "quingenti autem Numidae erant"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "Salapiaque traderetur Marcello"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "plusque aliquanto damni haec ala equitum amissa Hannibali quam Salapia fuit; nec deinde umquam Poenus, quo longe plurimum valuerat, equitatu superior fuit"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "Five hundred horsemen lost weigh more than a town",
+  "status": "compared",
+  "compared": {
+    "hash": "642bc05f58240171d5b65b08395c8ea93bc8e3a815901295e09880d45d2faed5"
+  }
+}

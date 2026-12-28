@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Croton",
+  "names": {
+    "livy": "Croto"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "facts": [
+      "livy-peoples-who-went-over"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Fabius wins back towns in Samnium",
+  "facts": [
+    "livy-fabius-retakes-samnite-towns"
+  ],
+  "who": [
+    "fabius"
+  ],
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "croton-given-up"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

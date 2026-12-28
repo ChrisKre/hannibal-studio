@@ -8,7 +8,9 @@
   },
   "question": "Was geschieht mit einer Stadt, die die Seite gewechselt hat?",
   "events": [
-    "capua-falls"
+    "capua-ringed",
+    "capua-falls",
+    "capua-loses-its-state"
   ],
   "threads": [
     "allies-change-sides"
@@ -26,7 +28,13 @@
   ],
   "seen": {
     "outline": [
-      "capua-surrenders"
+      "capua-surrenders",
+      "livy-campanians-moved-away",
+      "livy-capua-city-without-a-state",
+      "livy-capua-double-ring",
+      "livy-capua-leaders-punished",
+      "livy-capua-ringed-by-three-armies",
+      "livy-capua-starved"
     ]
   }
 }

@@ -1,0 +1,33 @@
+{
+  "title": "Scipio gives Masinissa Cirta and part of Syphax's kingdom",
+  "facts": [
+    "livy-masinissa-gets-cirta"
+  ],
+  "who": [
+    "masinissa",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "peace-of-201"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "massylii",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "livy-masinissa-gets-cirta"
+      ]
+    }
+  ]
+}

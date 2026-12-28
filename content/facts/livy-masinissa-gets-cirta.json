@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says Scipio, before an assembly after the peace, gave Masinissa, besides his father's kingdom, the town of Cirta and the other towns and lands of Syphax's kingdom that had come into the power of the Roman people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-44",
+      "words": "Masinissam ad regnum paternum Cirta oppido et ceteris urbibus agrisque quae ex regno Syphacis in populi Romani potestatem venissent adiectis donavit"
+    }
+  ],
+  "when": "201 BC",
+  "hook": "Scipio hands Masinissa the town of Cirta and land that was Syphax's",
+  "status": "compared",
+  "compared": {
+    "hash": "fd5b345f5596dd2526708819a6435afaed386d244526de30b4c159a335f23e60"
+  }
+}

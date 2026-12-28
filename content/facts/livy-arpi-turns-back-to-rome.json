@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says that when the Romans had got into Arpi by night, some townsmen and Romans recognised each other and began to talk; the townsmen said their leading men had sold them to the Carthaginians, and then turned their weapons for the Romans against the garrison, which was let out unharmed and went to Hannibal at Salapia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-47",
+      "words": "cogniti inter se quidam Arpinique et Romani atque inde conloquia coepta fieri"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "se venum a principibus datos Poeno"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "Arpini repente pro Romanis adversus Carthaginiensem arma verterunt"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "emissique cum fide incolumes ad Hannibalem Salapiam venerunt"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "Arpi sine clade ullius praeterquam unius veteris proditoris, novi perfugae, restituti ad Romanos"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "In the middle of a night battle both sides start to talk",
+  "status": "compared",
+  "compared": {
+    "hash": "3988f8ffcd031f0fb2cfdd05d151f522f50d202b02f3d27b2c540113d0e22d21"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hasdrubal-besieges-placentia",
+  "hash": "c68996e09e01abcdce4f585a30e5dfc64b3fc029efb3af8c024683454ad3edee",
+  "verdict": "supported",
+  "reason": "27.39 [10]-[12] gives the lost lead, the vain siege and his reasons; 27.43 [1] gives the riders sent with a letter after he left the siege.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

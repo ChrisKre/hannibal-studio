@@ -1,0 +1,40 @@
+{
+  "title": "The people of Croton leave their city",
+  "facts": [
+    "livy-croton-emptied",
+    "livy-commons-and-nobles-divided"
+  ],
+  "who": [
+    "bruttians"
+  ],
+  "where": {
+    "place": "croton",
+    "sure": "stated",
+    "from": [
+      "livy-croton-emptied"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "locri-goes-over"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "croton",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-croton-emptied"
+      ]
+    }
+  ]
+}

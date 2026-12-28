@@ -1,0 +1,40 @@
+{
+  "title": "Locri makes a treaty with Hannibal",
+  "facts": [
+    "livy-locri-makes-a-treaty",
+    "livy-regium-tried-in-vain"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "locri",
+    "sure": "stated",
+    "from": [
+      "livy-locri-makes-a-treaty"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "petelia-falls"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "locri",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-locri-makes-a-treaty"
+      ]
+    }
+  ]
+}

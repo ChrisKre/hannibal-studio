@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says that when the Roman soldiers at Metapontum had been brought to the citadel of Tarentum, the Metapontines, freed from their fear, went over to Hannibal at once; Thurii did the same, angry above all that Rome had just killed the hostages, and after a fight outside the walls let the Carthaginians in",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-15",
+      "words": "traductis ad arcem Tarenti tuendam qui Metaponti erant militibus"
+    },
+    {
+      "source": "livy-latin-25-15",
+      "words": "Metapontini extemplo metu quo tenebantur liberati ad Hannibalem defecere"
+    },
+    {
+      "source": "livy-latin-25-15",
+      "words": "eadem ora maris et Thurini fecerunt"
+    },
+    {
+      "source": "livy-latin-25-15",
+      "words": "quam ira in Romanos propter obsides nuper interfectos"
+    },
+    {
+      "source": "livy-latin-25-15",
+      "words": "Carthaginienses in urbem accipiunt"
+    }
+  ],
+  "when": "about 212 BC",
+  "hook": "Rome kills its hostages, and Thurii opens its gates to Hannibal's men",
+  "status": "compared",
+  "compared": {
+    "hash": "bbf5b36008b908b4b9d029ca480bdc8e413d87ab9d294f9402941809fa332b50"
+  }
+}

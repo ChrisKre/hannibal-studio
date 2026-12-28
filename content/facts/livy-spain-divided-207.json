@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says that when Hasdrubal had gone to Italy Spain stood so: Hasdrubal son of Gisgo had drawn back to the Ocean and Gades, while the Mediterranean coast and nearly all of Spain that faces east was under Scipio and Roman rule",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-1",
+      "words": "Hasdrubal Gisgonis filius ad Oceanum penitus Gadesque concesserat"
+    },
+    {
+      "source": "livy-latin-28-1",
+      "words": "nostri maris ora omnisque ferme Hispania qua in orientem vergit Scipionis ac Romanae dicionis erat"
+    }
+  ],
+  "when": "about 207 BC",
+  "hook": "The Mediterranean coast of Spain is Rome's; Carthage's general stands at the Ocean",
+  "status": "compared",
+  "compared": {
+    "hash": "537cd49060c64547c09b97b56e4e9cc098f00e4b015dac63624652196811dafb"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Hirpini, the Lucanians and the Volceientes gave themselves up to the consul Quintus Fulvius and handed over Hannibal's garrisons in their towns; he took them back with no more than words of blame, and the Bruttians, whose two noblest men came to ask for the same terms, were given the same hope",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-15",
+      "words": "ad Q. Fulvium consulem Hirpini et Lucani et Volceientes traditis praesidiis Hannibalis quae in urbibus habebant dediderunt sese"
+    },
+    {
+      "source": "livy-latin-27-15",
+      "words": "cum verborum tantum castigatione ob errorem praeteritum accepti sunt"
+    },
+    {
+      "source": "livy-latin-27-15",
+      "words": "et Bruttiis similis spes veniae facta est"
+    }
+  ],
+  "when": "about 209 BC",
+  "hook": "Whole peoples leave Hannibal and get away with a scolding",
+  "status": "compared",
+  "disputed_by": [
+    "livy-lucanians-return-without-a-fight"
+  ],
+  "compared": {
+    "hash": "7916292afb4019b946d9e63ff6c7459bdb2386de0001c3621a379e82ac420d19"
+  }
+}

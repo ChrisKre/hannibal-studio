@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that when both consuls marched into Lucania after Hasdrubal and his army had been destroyed, the whole people came back under the rule of the Roman people without a fight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-11",
+      "words": "inde in Lucanos profecti; ea sine certamine tota gens in dicionem populi Romani rediit"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "post Hasdrubalis vero exercitum cum duce, in quibus spes omnis reposita victoriae fuerat, deletum"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "Lucania goes back to Rome without a blow",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hirpini-and-lucanians-surrender"
+  ],
+  "compared": {
+    "hash": "9ed296a89752fee84084e27651f9283b2b679351707a1a7b1ea97d17928a0dff"
+  }
+}

@@ -9,6 +9,7 @@
   "question": "Warum kämpft Rom in Spanien, während Hannibal in Italien steht?",
   "events": [
     "gnaeus-goes-to-spain",
+    "saguntum-given-back",
     "scipios-fall-in-spain"
   ],
   "threads": [
@@ -33,6 +34,7 @@
     "outline": [
       "gnaeus-sent-to-iberia",
       "goldsworthy-spain-decision",
+      "livy-saguntum-given-back",
       "scipio-brothers-killed"
     ]
   }

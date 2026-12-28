@@ -8,19 +8,27 @@
   },
   "question": "Wie hält ein einziger Ingenieur eine römische Flotte auf?",
   "events": [
+    "syracuse-joins-hannibal",
+    "hieronymus-killed",
+    "syracuse-turns-on-rome",
     "archimedes-holds-syracuse",
+    "himilco-takes-agrigentum",
     "syracuse-falls"
   ],
   "threads": [
     "allies-change-sides"
   ],
-  "gaps": [
-    "Why Syracuse changed sides (Hieronymus, Polybius 7.2-7.8 are in the library): no facts yet"
-  ],
   "seen": {
     "outline": [
       "archimedes-engines",
-      "archimedes-killed"
+      "archimedes-killed",
+      "livy-hiero-asks-for-loyalty",
+      "livy-hieronymus-joins-hannibal",
+      "livy-hieronymus-killed",
+      "livy-himilco-takes-agrigentum",
+      "livy-siege-of-syracuse-begins",
+      "livy-syracuse-gates-broken-open",
+      "livy-syracuse-votes-for-peace"
     ]
   }
 }

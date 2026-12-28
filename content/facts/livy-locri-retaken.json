@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Scipio sent three thousand men from Regium to win back Locri, which had gone over to the Carthaginians when Italy did; for a time each side held one of the town's two citadels; the townsmen, embittered by Carthaginian arrogance and greed, leaned to the Romans, and when Hannibal saw that the consul himself was there he withdrew by night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-6",
+      "words": "Locros urbem recipiendi, quae sub defectionem Italiae desciverat et ipsa ad Poenos"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "tria milia militum Locros ducere"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "nec sustinuissent Romani, nisi Locrensium multitudo, exacerbata superbia atque avaritia Poenorum, ad Romanos inclinasset"
+    },
+    {
+      "source": "livy-latin-29-7",
+      "words": "ceteros Hannibal, ut consulem adesse sensit"
+    },
+    {
+      "source": "livy-latin-29-7",
+      "words": "nocte motis castris abiit"
+    }
+  ],
+  "when": "about 205 BC",
+  "hook": "Hannibal and Scipio at the same town, and Hannibal leaves by night",
+  "status": "compared",
+  "compared": {
+    "hash": "cc72a8777159d32a964a31669f51505e56c06bcdb26ec7c6ce25d647f2c93a78"
+  }
+}

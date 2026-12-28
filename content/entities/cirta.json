@@ -3,5 +3,11 @@
   "name": "Cirta",
   "facts": [
     "hoyos-towns-of-syphax"
-  ]
+  ],
+  "begins": {
+    "holder": "cirta",
+    "facts": [
+      "hoyos-towns-of-syphax"
+    ]
+  }
 }

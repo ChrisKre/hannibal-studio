@@ -1,0 +1,42 @@
+{
+  "title": "Hasdrubal besieges Placentia in vain",
+  "facts": [
+    "livy-hasdrubal-besieges-placentia"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "livy-hasdrubal-besieges-placentia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubal-over-the-alps"
+  ],
+  "before": [
+    "hasdrubal-leaves-placentia"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "placentia",
+      "holder": "rome",
+      "besieged": true,
+      "facts": [
+        "livy-hasdrubal-besieges-placentia"
+      ]
+    }
+  ]
+}

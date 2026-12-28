@@ -8,7 +8,7 @@ Every run first reads [AGENTS.md](../AGENTS.md). It needs Node 22.18 or later; i
 
 Which routine runs when, whether it is on, what it hands on and what the owner does with it: [workflow](workflow.md#the-routines), on one drawing.
 
-**Before a paused routine starts again** (they stay off until the owner says otherwise, 26 Dec), its stored instructions must match this page: Propose's still let it write script beats, Product owner's do not know step 10.
+**Before a paused routine starts again** (Product owner; it stays off until the owner says otherwise), its stored instructions must match this page: they do not know step 10. Read, Propose and Verify run again since 28 Dec ([#552](https://github.com/ChrisKre/hannibal-studio/issues/552)).
 
 ## What reaches the owner
 

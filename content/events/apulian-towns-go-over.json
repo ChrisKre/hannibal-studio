@@ -1,0 +1,41 @@
+{
+  "title": "Arpi and Herdonea in Apulia go over to Hannibal",
+  "facts": [
+    "livy-arpi-drawn-over-by-dasius",
+    "livy-herdonea-revolts-and-is-burnt"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "arpi",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-arpi-drawn-over-by-dasius"
+      ]
+    },
+    {
+      "place": "herdonea",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-herdonea-revolts-and-is-burnt"
+      ]
+    }
+  ]
+}

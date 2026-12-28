@@ -1,0 +1,41 @@
+{
+  "title": "Hasdrubal gives up the siege and writes to his brother",
+  "facts": [
+    "livy-hasdrubal-besieges-placentia"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "livy-hasdrubal-besieges-placentia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubal-besieges-placentia"
+  ],
+  "before": [
+    "metaurus-battle"
+  ],
+  "topics": [
+    "sieges"
+  ],
+  "changes": [
+    {
+      "place": "placentia",
+      "besieged": false,
+      "facts": [
+        "livy-hasdrubal-besieges-placentia"
+      ]
+    }
+  ]
+}

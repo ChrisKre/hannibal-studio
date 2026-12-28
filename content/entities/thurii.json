@@ -1,0 +1,14 @@
+{
+  "kind": "place",
+  "name": "Thurii",
+  "names": {
+    "livy": "Thurii"
+  },
+  "begins": {
+    "holder": "rome",
+    "kind": "allied",
+    "facts": [
+      "livy-metapontum-and-thurii-go-over"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Agrigentum is betrayed: all Sicily is Roman",
+  "facts": [
+    "livy-agrigentum-betrayed-sicily-roman"
+  ],
+  "who": [
+    "romans",
+    "numidian-cavalry"
+  ],
+  "where": {
+    "place": "agrigentum",
+    "sure": "stated",
+    "from": [
+      "livy-agrigentum-betrayed-sicily-roman"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-falls"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "agrigentum",
+      "holder": "rome",
+      "facts": [
+        "livy-agrigentum-betrayed-sicily-roman"
+      ]
+    }
+  ]
+}

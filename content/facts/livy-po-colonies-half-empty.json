@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says envoys of Placentia and Cremona complained at Rome that the Gauls nearby were raiding and wasting their land, that many of their settlers had scattered and their towns were thinly peopled; a praetor was told to protect the colonies, and the consuls ordered their citizens to go back by a set day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-11",
+      "words": "querentes agrum suum ab accolis Gallis incursari ac vastari, magnamque partem colonorum suorum dilapsam esse, et iam infrequentis se urbes, agrum vastum ac desertum habere"
+    },
+    {
+      "source": "livy-latin-28-11",
+      "words": "Mamilio praetori mandatum ut colonias ab hoste tueretur"
+    },
+    {
+      "source": "livy-latin-28-11",
+      "words": "ante certam diem in colonias reverterentur"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "Two Roman colonies still stand, but their people are running away",
+  "status": "compared",
+  "compared": {
+    "hash": "4420e7c26f92c77b20a8e4cccf5d9e074320c180194566fce08aaff31721edf0"
+  }
+}

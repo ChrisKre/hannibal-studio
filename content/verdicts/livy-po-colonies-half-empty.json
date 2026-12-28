@@ -1,0 +1,9 @@
+{
+  "fact": "livy-po-colonies-half-empty",
+  "hash": "995904b8b9ed9db227ee75979b3741ed1ca71222e656d16c66d257fa07b81389",
+  "verdict": "supported",
+  "reason": "28.11 [10]-[11] gives the raids, scattered settlers, thinly peopled towns, praetor's order and set day; \"at Rome\" is only implied by the senate setting.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

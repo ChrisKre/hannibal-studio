@@ -8,6 +8,11 @@
   },
   "question": "Wie holt sich Rom in Italien zurück, was Hannibal gewonnen hat?",
   "events": [
+    "fabius-retakes-samnite-towns",
+    "salapia-betrayed",
+    "hannibal-burns-herdonea",
+    "sicily-wholly-roman",
+    "hirpini-and-lucanians-surrender",
     "fabius-retakes-tarentum",
     "marcellus-ambushed"
   ],
@@ -38,6 +43,11 @@
   "note": "The title 'Schild und Schwert' is a later Roman saying about Fabius and Marcellus, not in the library yet: a working title until it has a source.",
   "seen": {
     "outline": [
+      "livy-agrigentum-betrayed-sicily-roman",
+      "livy-fabius-retakes-samnite-towns",
+      "livy-herdonea-revolts-and-is-burnt",
+      "livy-hirpini-and-lucanians-surrender",
+      "livy-salapia-betrayed-to-marcellus",
       "marcellus-killed",
       "tarentum-retaken"
     ]

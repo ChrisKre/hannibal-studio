@@ -1,0 +1,40 @@
+{
+  "title": "Metapontum and Thurii go over to Hannibal",
+  "facts": [
+    "livy-metapontum-and-thurii-go-over"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "tarentum-taken-by-night"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "metapontum",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-metapontum-and-thurii-go-over"
+      ]
+    },
+    {
+      "place": "thurii",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-metapontum-and-thurii-go-over"
+      ]
+    }
+  ]
+}

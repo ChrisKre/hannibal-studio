@@ -1,0 +1,39 @@
+{
+  "title": "Hannibal makes Salapia his winter quarters",
+  "facts": [
+    "livy-salapia-winter-quarters"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "salapia",
+    "sure": "stated",
+    "from": [
+      "livy-salapia-winter-quarters"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-retakes-samnite-towns"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "salapia",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-salapia-winter-quarters"
+      ]
+    }
+  ]
+}

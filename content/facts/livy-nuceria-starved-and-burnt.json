@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Hannibal besieged Nuceria, tried force and tried to win over now the commons, now the leading men, and at last took it by hunger on terms that the people leave unarmed with one garment each; the town was plundered and burnt",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-15",
+      "words": "saepe vi saepe sollicitandis nequiquam nunc plebe, nunc principibus, fame demum in deditionem accepit, pactus ut inermes cum singulis abirent vestimentis"
+    },
+    {
+      "source": "livy-latin-23-15",
+      "words": "Nuceriae praeda militi data est, urbs direpta atque incensa"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Nuceria holds out until the food is gone",
+  "status": "compared",
+  "compared": {
+    "hash": "433a1ef1dff6f1606d02caec5dd08e327d3b604e20e61ce9bf96c3e65eb9c60a"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "fabius-retakes-samnite-towns",
+  "hash": "c8f08172adfe86bb43de44187519d7c20ee386c83a31418478915a680d53b3f2",
+  "verdict": "supported",
+  "reason": "24.20 [3]-[7] gives Fabius taking the towns; the date is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

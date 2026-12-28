@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Herdonea had gone over from the Romans after Cannae; when Hannibal learned that it meant to go back and would not stay loyal once he left, he moved all its people to Metapontum and Thurii, burnt the town and killed the leading men who had held secret talks with the Roman commander Gnaeus Fulvius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-1",
+      "words": "Herdoneae, quae post Cannensem cladem ab Romanis defecerat"
+    },
+    {
+      "source": "livy-latin-27-1",
+      "words": "quia et defecturam fuisse ad Romanos comperit nec mansuram in fide, si inde abscessisset, multitudine omni Metapontum ac Thurios traducta incendit"
+    },
+    {
+      "source": "livy-latin-27-1",
+      "words": "occidit principes qui cum Fulvio conloquia occulta habuisse comperti sunt"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "Hannibal burns a town of his own allies",
+  "status": "compared",
+  "compared": {
+    "hash": "7c70c752363535e0e776628ca32f8828afcd8cbdbe0198e03a72d2507e8427f7"
+  }
+}

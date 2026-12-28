@@ -1,0 +1,39 @@
+{
+  "title": "Scipio wins back Locri",
+  "facts": [
+    "livy-locri-retaken"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hannibal"
+  ],
+  "where": {
+    "place": "locri",
+    "sure": "stated",
+    "from": [
+      "livy-locri-retaken"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mago-in-liguria"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "locri",
+      "holder": "rome",
+      "facts": [
+        "livy-locri-retaken"
+      ]
+    }
+  ]
+}

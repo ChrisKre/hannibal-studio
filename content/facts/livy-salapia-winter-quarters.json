@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that when Hannibal came to Salapia he had grain brought there from the lands of Metapontum and Heraclea, since summer was already over and he liked the place for winter quarters",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-20",
+      "words": "Salapiam ut venit, frumentum ex agris Metapontino atque Heracleensi"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "iam enim aestas exacta erat et hibernis placebat locus"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "conportat"
+    }
+  ],
+  "when": "about 214 BC",
+  "hook": "Hannibal fills Salapia with grain for the winter",
+  "status": "compared",
+  "compared": {
+    "hash": "137409520795a9ac47a52af531f1ae5589a41b3ab2502fc8659c58ae83bd3a47"
+  }
+}

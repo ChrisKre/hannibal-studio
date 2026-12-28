@@ -1,0 +1,38 @@
+{
+  "title": "Arpi turns back to Rome in a night fight",
+  "facts": [
+    "livy-arpi-turns-back-to-rome"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "arpi",
+    "sure": "stated",
+    "from": [
+      "livy-arpi-turns-back-to-rome"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-winters-at-salapia"
+  ],
+  "topics": [
+    "allegiance"
+  ],
+  "changes": [
+    {
+      "place": "arpi",
+      "holder": "rome",
+      "facts": [
+        "livy-arpi-turns-back-to-rome"
+      ]
+    }
+  ]
+}

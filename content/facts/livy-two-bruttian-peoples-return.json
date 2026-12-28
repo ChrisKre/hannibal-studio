@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says that of the twelve Bruttian peoples that had gone over to the Carthaginians the year before, two, those of Consentia and the Tauriani, came back into the protection of the Roman people, and that more would have done so if Titus Pomponius had not fought Hanno with a disorderly army and lost",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-1",
+      "words": "ex duodecim populis qui anno priore ad Poenos desciverant Consentini et Tauriani in fidem populi Romani redierunt"
+    },
+    {
+      "source": "livy-latin-25-1",
+      "words": "et plures redissent, ni T. Pomponius Veientanus"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "A few of Hannibal's allies go back to Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "6bcc30b05121708bece5365a5a6f678f3fe7036348c9d7d609bd2ae4965d9357"
+  }
+}

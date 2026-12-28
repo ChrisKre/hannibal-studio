@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Hasdrubal lost the time he had won by his quick march in a vain siege of Placentia: he had thought a town in the plain easy to take and expected the fall of so well-known a colony to frighten the rest; then he gave up the siege and sent riders with a letter to Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-39",
+      "words": "mora ad Placentiam, dum frustra obsidet magis quam oppugnat, conrupit"
+    },
+    {
+      "source": "livy-latin-27-39",
+      "words": "crediderat campestris oppidi facilem expugnationem esse, et nobilitas coloniae induxerat eum, magnum se excidio eius urbis terrorem ceteris ratum iniecturum"
+    },
+    {
+      "source": "livy-latin-27-43",
+      "words": "ab Hasdrubale, postquam a Placentiae obsidione abscessit, quattuor Galli equites, duo Numidae cum litteris missi ad Hannibalem"
+    }
+  ],
+  "when": "207 BC",
+  "hook": "Hasdrubal is fast over the Alps and then loses his lead before one town",
+  "status": "compared",
+  "compared": {
+    "hash": "bdc0edebe558ad1bdf28912586ff3da4f7673bb554900d7bb19805814c168810"
+  }
+}

@@ -211,6 +211,174 @@
           33,
           34
         ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          14,
+          20
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          26,
+          30
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          32,
+          34
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          37,
+          37
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          41,
+          41
+        ]
+      },
+      {
+        "book": 23,
+        "chapters": [
+          46,
+          49
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          2,
+          3
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          14,
+          20
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          37,
+          39
+        ]
+      },
+      {
+        "book": 24,
+        "chapters": [
+          45,
+          47
+        ]
+      },
+      {
+        "book": 25,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 25,
+        "chapters": [
+          15,
+          15
+        ]
+      },
+      {
+        "book": 25,
+        "chapters": [
+          40,
+          41
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          21,
+          21
+        ]
+      },
+      {
+        "book": 26,
+        "chapters": [
+          38,
+          40
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          1,
+          1
+        ]
+      },
+      {
+        "book": 27,
+        "chapters": [
+          17,
+          20
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          1,
+          4
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          11,
+          11
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          19,
+          23
+        ]
+      },
+      {
+        "book": 28,
+        "chapters": [
+          30,
+          37
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          6,
+          9
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          29,
+          33
+        ]
+      },
+      {
+        "book": 29,
+        "chapters": [
+          38,
+          38
+        ]
       }
     ]
   },

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the Bruttians, let in by the commons, took all of Croton but the citadel, where the nobles held out; these would rather die than be mixed with Bruttians and take on foreign rites, customs, laws and soon a foreign language, but let themselves be persuaded to move to Locri, and so Croton was left",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-2",
+      "words": "acceptique ab plebe primo impetu omnem praeter arcem cepere"
+    },
+    {
+      "source": "livy-latin-24-3",
+      "words": "morituros se adfirmabant citius quam inmixti Bruttiis in alienos ritus mores legesque ac mox linguam etiam verterentur"
+    },
+    {
+      "source": "livy-latin-24-3",
+      "words": "persuadent ut traduci se in Locros paterentur"
+    },
+    {
+      "source": "livy-latin-24-3",
+      "words": "ita Crotone excessum est deductique Crotoniatae ad mare naves conscendunt"
+    }
+  ],
+  "when": "about 215 BC",
+  "hook": "The last people of Croton leave rather than live with their new neighbours",
+  "status": "compared",
+  "compared": {
+    "hash": "9bde187d705a8a15f400ebadcb9e69b2e1132f92ae5e554e59ab0ece3d522b0e"
+  }
+}

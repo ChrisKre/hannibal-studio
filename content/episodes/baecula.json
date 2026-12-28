@@ -8,6 +8,7 @@
   },
   "question": "Warum will Scipio nach seinem Sieg nicht König heißen?",
   "events": [
+    "spanish-leaders-join-scipio",
     "baecula-battle"
   ],
   "threads": [
@@ -26,6 +27,7 @@
   "seen": {
     "outline": [
       "baecula-hasdrubal-escapes",
+      "livy-spanish-leaders-leave-hasdrubal",
       "scipio-called-king"
     ]
   }
