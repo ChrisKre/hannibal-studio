@@ -1,0 +1,27 @@
+{
+  "title": "A spy in Rome, and Roman envoys to Philip, the Ligurians and Illyria",
+  "facts": [
+    "livy-spy-in-rome",
+    "livy-rome-asks-for-demetrius"
+  ],
+  "who": [
+    "romans",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-take-over-from-fabius"
+  ],
+  "before": [
+    "consuls-elected-216"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

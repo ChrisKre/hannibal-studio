@@ -1,8 +1,8 @@
 {
   "event": "minucius-trapped",
-  "hash": "cc3b23256a423bbc3bc120328718a7ab4f20f4dc6acc9a36bc7b262d091f1278",
+  "hash": "3d502911088498214250fb5a27ae46454d5faba548984d3b85f72c826dc25d56",
   "verdict": "supported",
-  "reason": "Polybius 3.104 [3]-[7] has Hannibal hide troops and seize the hill to draw Minucius out; 3.105 [4]-[7] has the ambush sprung and Fabius coming to the rescue, and in Livy 22.30 [2]-[3] the master of the horse thanks Fabius for his life. The year 217 BC is marked guessed; no passage gives a year or contradicts it, and no place is claimed.",
+  "reason": "Polybius 3.104-105 and Livy 22.28 [4]-[14] tell the ambush, and Polybius 3.105 [5]-[7] and Livy 22.30 [3] the rescue; the guessed year is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

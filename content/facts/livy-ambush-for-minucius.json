@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal wanted the hill between his camp and that of Minucius less for itself than as a cause for a fight; in the bare valley, which had not even brambles, there were hollows in the rocks, some large enough for two hundred men, and in them he hid five thousand foot and horse, and then sent a few men at dawn to take the hill",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-28",
+      "words": "eum non tam capere sine certamine volebat Hannibal"
+    },
+    {
+      "source": "livy-latin-22-28",
+      "words": "in anfractibus cavae rupes, ut quaedam earum ducenos armatos possent capere"
+    },
+    {
+      "source": "livy-latin-22-28",
+      "words": "quinque milia conduntur peditum equitumque"
+    },
+    {
+      "source": "livy-latin-22-28",
+      "words": "missis paucis prima luce ad capiendum quem ante diximus tumulum"
+    }
+  ],
+  "hook": "The bait is a hill, and a handful of men to take it",
+  "status": "compared",
+  "compared": {
+    "hash": "66a179e28fe71fcbb4bedd9927bcdc85fb529d4e769aca644dd8518caac97e1f"
+  }
+}

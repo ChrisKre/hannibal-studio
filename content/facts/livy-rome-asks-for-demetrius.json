@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the campaign of 217 Rome sent envoys to King Philip of Macedon to demand Demetrius of Pharos, who had fled to him after losing a war; others went to the Ligurians to complain that they had helped the Carthaginians and to see from close by what the Boii and Insubres were doing; others to the Illyrian king Pineus to ask for tribute that was overdue",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-33",
+      "words": "ad Philippum Macedonum regem missi ad deposcendum Demetrium Pharium"
+    },
+    {
+      "source": "livy-latin-22-33",
+      "words": "quod Poenum opibus auxiliisque suis iuvissent, simul ad visendum ex propinquo quae in Bois atque Insubribus gererentur"
+    },
+    {
+      "source": "livy-latin-22-33",
+      "words": "ad stipendium, cuius dies exierat, poscendum"
+    }
+  ],
+  "hook": "Before Cannae Rome already looks across the sea, at Macedon",
+  "status": "compared",
+  "compared": {
+    "hash": "51a1da2b93af83d0b41992f311194dc9584281fc3c532b546e26e0d9a530a7d7"
+  }
+}

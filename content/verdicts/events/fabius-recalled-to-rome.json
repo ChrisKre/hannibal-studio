@@ -1,8 +1,8 @@
 {
   "event": "fabius-recalled-to-rome",
-  "hash": "c5d4becbda6a5938f4c4ba95789c267d7aa20e317cc1b2f12734726cbe7b0720",
+  "hash": "2251514fce4599a288e9d8d442705f5f629439adb97cf4b6a24c02ee95462b5d",
   "verdict": "supported",
-  "reason": "Livy 22.18.8-10 tells the recall and the warning to Minucius, and nothing contradicts the guessed 217.",
+  "reason": "Livy 22.18 [8]-[10] and Polybius 3.94 tell the recall for sacred rites and the warning; the guessed year is not contradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-28"
 }

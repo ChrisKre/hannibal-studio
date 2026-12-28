@@ -1,0 +1,8 @@
+{
+  "fact": "livy-chickens-and-two-slaves",
+  "hash": "fba5db30583d3ade7596f58883f5efaff3e6432e1ead589217f083d8e0f17850",
+  "verdict": "supported",
+  "reason": "22.42 [8]-[9] gives the chickens, the message at the gate and Varro's religious fear, [10]-[12] the disobedient soldiers, the two escaped slaves, their report and the disaster put off.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

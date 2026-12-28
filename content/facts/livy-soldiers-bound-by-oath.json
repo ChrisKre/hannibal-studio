@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that before the army of 216 marched out, the military tribunes for the first time made the soldiers swear an oath; until then they had only promised by their service oath to gather when called and not to leave without orders, and had sworn to one another of their own will not to run away and not to leave the ranks except to fetch a weapon, strike an enemy or save a citizen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-38",
+      "words": "quod nunquam antea factum erat, iure iurando ab tribunis militum adacti milites"
+    },
+    {
+      "source": "livy-latin-22-38",
+      "words": "sua voluntate ipsi inter sese"
+    },
+    {
+      "source": "livy-latin-22-38",
+      "words": "nisi teli sumendi aut petendi et aut hostis feriendi aut civis servandi causa"
+    },
+    {
+      "source": "livy-latin-22-38",
+      "words": "ex voluntario inter ipsos foedere ad tribunos"
+    }
+  ],
+  "hook": "A promise between comrades becomes a duty that can be demanded",
+  "status": "compared",
+  "compared": {
+    "hash": "0dbbf0c11f47a978010ec4eec1fae0e3857be5b10a2e8eeaa1155181f1fe97a5"
+  }
+}

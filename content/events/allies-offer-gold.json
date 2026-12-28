@@ -1,0 +1,32 @@
+{
+  "title": "Naples and Paestum offer Rome their gold",
+  "facts": [
+    "livy-naples-golden-bowls"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-naples-golden-bowls"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-take-over-from-fabius"
+  ],
+  "before": [
+    "cannae-battle"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after the fight with the foragers in 216 Hannibal led his army out by night with nothing but its weapons, left the camp full of goods with many fires burning, and hid foot and horse behind the nearest hills to fall on the Romans while they plundered it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-41",
+      "words": "nocte proxima nihil praeter arma ferente secum milite"
+    },
+    {
+      "source": "livy-latin-22-41",
+      "words": "castra plena omnis fortunae publicae privataeque relinquit transque proximos montes laeva pedites instructos condit, dextra equites"
+    },
+    {
+      "source": "livy-latin-22-41",
+      "words": "ut diripiendis velut desertis fuga dominorum castris occupatum impeditumque hostem opprimeret"
+    }
+  ],
+  "hook": "A camp full of treasure and nobody in it",
+  "status": "compared",
+  "compared": {
+    "hash": "5dcc9a60ce35bc760e5ffcdea9b8d1aa9ef0249c712eb344d010b4e17363210b"
+  }
+}

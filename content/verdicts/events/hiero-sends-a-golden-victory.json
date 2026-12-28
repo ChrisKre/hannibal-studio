@@ -1,0 +1,8 @@
+{
+  "event": "hiero-sends-a-golden-victory",
+  "hash": "5bb67574ac651e957f2113b6287d1a2764156c9e66b7a95998e8179929b58509",
+  "verdict": "supported",
+  "reason": "Livy 22.37 [1]-[2], [5]-[8] and [12] has the fleet at Ostia, the envoys before the senate and the Victory placed on the Capitol in Rome; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

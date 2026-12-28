@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that Fabius, who kept away from the assemblies and was not heard kindly even in the senate, had Marcus Atilius Regulus made consul and left for the army in the night before the vote on his command, so as not to be there to argue about it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-25",
+      "words": "Dictator contionibus se abstinuit in actione minime populari"
+    },
+    {
+      "source": "livy-latin-22-25",
+      "words": "consule creato M. Atilio Regulo, ne praesens de iure imperii dimicaret, pridie quam rogationis ferendae dies adesset, nocte ad exercitum abiit"
+    }
+  ],
+  "hook": "Fabius does not even wait for the vote",
+  "status": "compared",
+  "compared": {
+    "hash": "b136600585d65ef0b61f3d5052136dcb3fb970afe075c26e78e40a5b74ed1443"
+  }
+}

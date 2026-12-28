@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal speaks to his army before Cannae",
+  "facts": [
+    "hannibal-speaks-before-cannae"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "skirmish-before-cannae"
+  ],
+  "before": [
+    "hannibal-camps-across-the-aufidus"
+  ]
+}

@@ -316,6 +316,31 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.94": {
+      "date": "2026-12-28",
+      "hash": "bf1eab91c7ba378b0bd39246dc9256c518e2a1f831cb7816b8ce2f0d85cdf51e",
+      "facts": [
+        "fabius-called-away-for-sacrifices"
+      ],
+      "covered": [
+        "fabius-in-disrepute",
+        "fabius-stays-in-camp",
+        "guards-leave-the-gorge",
+        "iberians-kill-a-thousand"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.111": {
+      "date": "2026-12-28",
+      "hash": "58ecaf6249a9584273bf84f0646c28d0c764e77f52f6809b2e2a67846d30bc31",
+      "facts": [
+        "hannibal-speaks-before-cannae"
+      ],
+      "covered": [
+        "hannibal-camps-by-larger-roman-camp"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

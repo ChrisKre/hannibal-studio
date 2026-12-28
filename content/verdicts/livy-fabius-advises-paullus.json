@@ -1,0 +1,9 @@
+{
+  "fact": "livy-fabius-advises-paullus",
+  "hash": "2ee1a588ad5bd3e5a6ed476223df657f9aa8562c27950df8a91ca09c1bc6144d",
+  "verdict": "supported",
+  "reason": "22.38 [13] gives the reported speech at the departure (\"proficiscentem adlocutus fertur\"); 22.39 [4]-[5], [8] and [13]-[15] give Varro as opponent, Trasimene, the third of the army and winning by sitting still.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says it is reported that Fabius spoke to Paullus as he set out: he would have to fight Varro as much as Hannibal; if Varro fought at once, some place would become more famous than Trasimene for a Roman disaster; Hannibal lived from day to day in enemy country with hardly a third of the army he had led over the Ebro, and could be beaten by sitting still",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-38",
+      "words": "Q. Fabius Maximus sic eum proficiscentem adlocutus fertur"
+    },
+    {
+      "source": "livy-latin-22-39",
+      "words": "si tibi minus certaminis cum C. Terentio quam cum Hannibale futurum censes"
+    },
+    {
+      "source": "livy-latin-22-39",
+      "words": "nobilior alius Trasumenno locus nostris cladibus erit"
+    },
+    {
+      "source": "livy-latin-22-39",
+      "words": "partem vix tertiam exercitus eius habet quem Hiberum amnem traiecit"
+    },
+    {
+      "source": "livy-latin-22-39",
+      "words": "dubitas ergo quin sedendo superaturi simus eum"
+    }
+  ],
+  "hook": "In Livy Fabius foresees a place more famous than Trasimene for a Roman disaster",
+  "status": "compared",
+  "compared": {
+    "hash": "05493953f8e77a0e03ce3e38e53b1c2efaa7e2e7bfb136cfb2bee45b4f21de71"
+  }
+}

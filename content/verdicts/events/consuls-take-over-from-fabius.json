@@ -1,0 +1,8 @@
+{
+  "event": "consuls-take-over-from-fabius",
+  "hash": "5c57d388e29f9aa1102deda0297d8d48ce6a93382d6cf8742b0a1e1d6d5a9428",
+  "verdict": "supported",
+  "reason": "Livy 22.32 [1]-[3] says that Atilius and Servilius took over the armies and fought on by Fabius' methods; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

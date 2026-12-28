@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that a Carthaginian spy who had gone unnoticed in Rome for two years was caught, had his hands cut off and was let go, and that twenty-five slaves were crucified for a plot on the Field of Mars",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-33",
+      "words": "speculato Carthaginiensis qui per biennium fefellerat Romae deprensus praecisisque manibus dimissus"
+    },
+    {
+      "source": "livy-latin-22-33",
+      "words": "servi quinque et viginti in crucem acti, quod in campo Martio coniurassent"
+    }
+  ],
+  "hook": "For two years Hannibal's side had an eye in Rome itself",
+  "status": "compared",
+  "compared": {
+    "hash": "3f4969c5781009309c6abd474e993e4b43a0278d66971b5a370448c8e342d613"
+  }
+}

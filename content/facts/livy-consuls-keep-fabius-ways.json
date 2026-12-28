@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that late in the autumn of 217 the consuls Atilius and Servilius took over the armies of Fabius and Minucius and fought on with Fabius' methods and in full agreement; Hannibal was brought to such want that he would have gone back to Gaul if he had not feared that it would look like flight",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-32",
+      "words": "quod reliquum autumni erat Fabi artibus cum summa inter se concordia bellum gesserunt"
+    },
+    {
+      "source": "livy-latin-22-32",
+      "words": "nisi cum fugae specie abeundum timuisset, Galliam repetiturus fuerit nulla relicta spe alendi exercitus in eis locis"
+    }
+  ],
+  "hook": "Fabius is gone, his way of war stays, and Livy's Hannibal goes hungry",
+  "status": "compared",
+  "compared": {
+    "hash": "fe6a85e314dc0697f988dddaf1f5909b801b039c933080c8e7ef06c7bd7c22ca"
+  }
+}

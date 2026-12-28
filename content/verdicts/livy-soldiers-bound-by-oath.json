@@ -1,0 +1,8 @@
+{
+  "fact": "livy-soldiers-bound-by-oath",
+  "hash": "b9f8bd7b33b565bb60b47625affb606fb670f52b42b44a0903e17b0f8ec709d3",
+  "verdict": "supported",
+  "reason": "Livy 22.38 [2]-[4] gives the new oath before the tribunes, the older service oath and the voluntary one; [5] says the voluntary pact became a legal obligation.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Rome and Hannibal respect Fabius",
+  "facts": [
+    "livy-hannibal-respects-fabius",
+    "livy-cloud-on-the-mountains"
+  ],
+  "who": [
+    "fabius",
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-trapped"
+  ],
+  "before": [
+    "consuls-take-over-from-fabius"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

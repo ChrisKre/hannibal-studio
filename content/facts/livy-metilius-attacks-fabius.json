@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the tribune Marcus Metilius attacked Fabius before the people: he dragged out the war to stay longer in office, had sat at Casilinum guarding his own land while Samnium and Campania were laid waste, and had kept an army eager to fight and his master of the horse almost locked up inside the rampart",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-25",
+      "words": "in ducendo bello sedulo tempus terere, quo diutius in magistratu sit"
+    },
+    {
+      "source": "livy-latin-22-25",
+      "words": "sedente Casilini dictatore et legionibus populi Romani agrum suum tutante"
+    },
+    {
+      "source": "livy-latin-22-25",
+      "words": "exercitum cupientem pugnare et magistrum equitum clausos prope intra vallum retentos"
+    }
+  ],
+  "hook": "In Rome the man who avoids battle is accused of making the war last",
+  "status": "compared",
+  "compared": {
+    "hash": "96fbd9162b66dafe0dbc4e1af271a216966929bc687b55dcff0af46f4d0a3675"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-naples-golden-bowls",
+  "hash": "6051f8c14039861f1695f24d6f68f0e50dd1cd7e254067f7d55a97648aa0ec2b",
+  "verdict": "supported",
+  "reason": "22.32 [4]-[9] gives the forty heavy bowls, the drained treasury, the thanks and the lightest bowl taken; 22.36 [8] gives Paestum thanked and its gold not accepted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

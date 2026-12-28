@@ -1,0 +1,33 @@
+{
+  "title": "Hiero sends Rome grain, archers and a golden Victory",
+  "facts": [
+    "livy-hiero-sends-help-216"
+  ],
+  "who": [
+    "hiero",
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-hiero-sends-help-216"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-elected-216"
+  ],
+  "before": [
+    "consuls-join-the-army"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

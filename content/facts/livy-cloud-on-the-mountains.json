@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says that people report a saying of Hannibal as he came back from the fight in which Fabius had saved Minucius: at last the cloud that used to sit on the mountain ridges had sent down a storm of rain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-30",
+      "words": "Hannibalemque ex acie redeuntem dixisse ferunt tandem eam nubem quae sedere in iugis montium solita sit cum procella imbrem dedisse"
+    }
+  ],
+  "hook": "The cloud on the mountains is Fabius, and this once it rained",
+  "status": "compared",
+  "compared": {
+    "hash": "ff7fcb7af44b52bcff6facc81ffad8c4c95ead7f07f75e95ab5398aa68b52eee"
+  }
+}

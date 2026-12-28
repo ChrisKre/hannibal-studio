@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hannibal gathered his men before Cannae, told them to look round at the ground and asked what better they could have wished from the gods, being so far superior in cavalry, than to decide everything in such a place; three battles won were a better encouragement than any speech; until now they had won the country, now it was for the cities, and victory would make them lords of all",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-111",
+      "words": "περιβλέψαι κελεύσας πάντας εἰς τοὺς πέριξ τόπους, ἤρετο τί μεῖζον εὔξασθαι τοῖς θεοῖς"
+    },
+    {
+      "source": "polybius-greek-3-111",
+      "words": "τοῦ παρὰ πολὺ τῶν πολεμίων ἱπποκρατοῦντας"
+    },
+    {
+      "source": "polybius-greek-3-111",
+      "words": "τρισὶ μάχαις τηλικαύταις ἐξ ὁμολογουμένου νενικήκατε Ῥωμαίους"
+    },
+    {
+      "source": "polybius-greek-3-111",
+      "words": "ὁ δὲ νῦν ἀγὼν ἐνέστηκεν περὶ τῶν πόλεων"
+    }
+  ],
+  "hook": "Look around you, says Hannibal: could you ask the gods for a better place?",
+  "status": "compared",
+  "compared": {
+    "hash": "9765cbcdc49c7944d8211539b9c7189a213f7af4f00c179f3f7a9b9297eda09f"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Paullus answered Fabius that what he said was true rather than easy; he had come out of his first consulship half burnt by the anger of the people, and if things went wrong he would rather meet the enemy's weapons than the votes of angry citizens; the leading senators went with him out of the city, and Varro's plebeians with Varro",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-40",
+      "words": "magis fatentis ea quae diceret vera quam facilia factu esse"
+    },
+    {
+      "source": "livy-latin-22-40",
+      "words": "se populare incendium priore consulatu semustum effugisse"
+    },
+    {
+      "source": "livy-latin-22-40",
+      "words": "hostium se telis potius quam suffragiis iratorum civium caput obiecturum"
+    },
+    {
+      "source": "livy-latin-22-40",
+      "words": "plebeium consulem sua plebes prosecuta"
+    }
+  ],
+  "hook": "Paullus sets out saying he would rather die by the enemy than face the voters again",
+  "status": "compared",
+  "compared": {
+    "hash": "1ad4fbcd9db91ce9401e0c56b47d92af354a330ceb1f87bd5d6ea115c57d4c0f"
+  }
+}

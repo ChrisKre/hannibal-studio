@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Paullus sent the prefect Marius Statilius with a Lucanian troop to look into the empty camp; he rode in with two horsemen and reported a trap: fires only on the side facing the Romans, tents open, silver thrown about on the paths; but this only made the soldiers greedier, and Varro gave the signal to march",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-42",
+      "words": "Marium Statilium praefectum cum turma Lucana exploratum mittit"
+    },
+    {
+      "source": "livy-latin-22-42",
+      "words": "ignes in parte castrorum quae vergat in hostem relictos, tabernacula aperta et omnia cara in promptu relicta; argentum quibusdam locis temere per vias velut obiectum ad praedam"
+    },
+    {
+      "source": "livy-latin-22-42",
+      "words": "extemplo Varro signum dedit proficiscendi"
+    }
+  ],
+  "hook": "The scout says trap, the soldiers hear silver",
+  "status": "compared",
+  "compared": {
+    "hash": "686db5f3cdb4a8d09be4c5fd60c23f4587cd19bcc33a365f347cf2b78de0b7b8"
+  }
+}

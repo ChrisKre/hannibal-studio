@@ -1,0 +1,30 @@
+{
+  "title": "Livy: hunger drives Hannibal to Cannae",
+  "facts": [
+    "livy-hannibal-marches-to-cannae"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "where": {
+    "place": "cannae",
+    "sure": "stated",
+    "from": [
+      "livy-hannibal-marches-to-cannae"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "abandoned-camp-trap"
+  ],
+  "before": [
+    "cannae-battle"
+  ]
+}
