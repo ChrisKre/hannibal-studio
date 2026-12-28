@@ -65,7 +65,7 @@ A column keeps to the valley and beside the brook, and the check names blocks on
 | | Wide campaign map | Close |
 |---|---|---|
 | Camp | The army stands inside a square bank | Bank, ditch, stakes, tents, troops on the bank |
-| Siege | A ring of the besieger's blocks round the city (Capua, [places over time](places-over-time.md)) | Wall, breach, engines |
+| Siege | A ring of the besieger's blocks round the city (Capua, [campaign map](../features/campaign-map/proposal.md#cities-through-the-war)) | Wall, breach, engines |
 | Height, bank, pass | Only by where the army stands | The real ground |
 | Troops on a wall | No: too small | Yes |
 

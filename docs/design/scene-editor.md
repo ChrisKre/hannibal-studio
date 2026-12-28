@@ -1,6 +1,6 @@
 # Design topic: the scene editor
 
-**Status: open.** Decided so far: the Studio app lane builds it, stories under epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) ([decisions](../decisions.md)). And on 25 December: it is for correcting, and for adding single things. The rest is open. **How it becomes easy to use, with its bugs and the next slices: [editor-usability](editor-usability.md)** (open). The owner's idea of 8 December 2026, with the Studio app lane's proposal, user stories and a plan. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Builds on [agent-scene-authoring](agent-scene-authoring.md) (open) and the 6 Dec decisions (a studio app like After Effects with GeoLayers, but simple; the editor in step 2).
+**Status: open.** Decided so far: the Studio app lane builds it, stories under epic [#246](https://github.com/ChrisKre/hannibal-studio/issues/246) ([decisions](../decisions.md)). And on 25 December: it is for correcting, and for adding single things. The rest is open. **How it becomes easy to use, with its bugs and the next slices: [editor-usability](editor-usability.md)** (open). The owner's idea of 8 December 2026, with the Studio app lane's proposal, user stories and a plan. It becomes a decision in [decisions.md](../decisions.md) only when the owner says so. Builds on [agent-scene-authoring](../features/scenes/proposal.md) (open) and the 6 Dec decisions (a studio app like After Effects with GeoLayers, but simple; the editor in step 2).
 
 **Since 26 December 2026** the elements to edit are units of blocks, round pieces and portraits in the [block style](../style.md#the-block-style) (built for the Rhône scenes). A unit stays one object, so moving, retiming, replacing and locking stay as described; new are a handle to turn and one to widen a unit. Where this page says "counter", read "unit".
 
@@ -112,7 +112,7 @@ Proposed stories, all for the owner. Slices go in order; each slice is usable on
 
 ## Plan
 
-1. **Settle the open questions** of [agent-scene-authoring](agent-scene-authoring.md) that the editor depends on. Proposed answers: the editor is for **correcting** what the agent made (building by hand later, if at all); locked hand edits; corrections flow back as feedback (E14).
+1. **Settle the open questions** of [agent-scene-authoring](../features/scenes/proposal.md) that the editor depends on. Proposed answers: the editor is for **correcting** what the agent made (building by hand later, if at all); locked hand edits; corrections flow back as feedback (E14).
 2. **Lane** (decided 8 Dec): the Studio app lane already owns "the page the owner works in: play button and timeline, scene list, inspector, saving to the scene files" ([lanes](../lanes.md)), so no new lane is needed; it restarts with the editor as its work. Map takes M1 to M3. Which lane pauses, or whether four may run, is the owner's choice.
 3. **Slice 1** (E1 to E8), from the preview page: about two weeks. Owner gate: he corrects one real scene (the Rhône pilot) with it.
 4. **Slice 2** (E9 to E12): about two weeks, shaped by what he did by hand in slice 1.

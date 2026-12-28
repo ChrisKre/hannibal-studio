@@ -178,7 +178,7 @@ Effects (fire, smoke, fight, volley) join the palette when their looks are settl
 | [#296](https://github.com/ChrisKre/hannibal-studio/issues/296) agent first, owner adjusts | Epic; the shared studio parts are built, battle, recipe, review and map stories open | Keep, but only for what the scenes can show: #303 to #306, #308 to #311. Rename it to the battle and campaign kit |
 | [#241](https://github.com/ChrisKre/hannibal-studio/issues/241) discussion of the editor | Its three questions are answered (8, 15 and 25 December) | Close; this page's discussion takes over |
 | [#34](https://github.com/ChrisKre/hannibal-studio/issues/34) scene list, inspector, timeline | Built as #247 to #258; "change labels" is not | Close; the rest is #392 |
-| [#1](https://github.com/ChrisKre/hannibal-studio/issues/1) scenes made by an agent | "What is the editor for" is answered | Close; what is still open there (how the agent's taste is judged and tested) stays in [agent-scene-authoring](agent-scene-authoring.md) and #309 |
+| [#1](https://github.com/ChrisKre/hannibal-studio/issues/1) scenes made by an agent | "What is the editor for" is answered | Close; what is still open there (how the agent's taste is judged and tested) stays in [agent-scene-authoring](../features/scenes/proposal.md) and #309 |
 
 Nothing has been closed or renamed. That waits for question 2.
 

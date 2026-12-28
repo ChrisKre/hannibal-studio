@@ -24,7 +24,7 @@ The look is decided in the style guide; this page says what is built, how, and w
 
 The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a legion by its side, `counter.horse` as heavy horse, `counter.column` as foot that stretches into a column along its way and closes up after the halt. `counter.hero` is a main character: the portrait square of the person its `for` names (`data/block-style.json`, `portraits`; so far Hannibal and Publius Scipio, the consul of 218) with a guard of eight round it, four on the campaign map. It always faces the camera; narrower than 60 layout units it shows the picture cut close to the face, and a group's `size` draws it larger. Scene files cannot name the other new pieces yet (Numidians, light troops, single people).
 
-**The mark** ([27 December](../../decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](../../content.md#battles-block-by-block)); a fallen block lies flat and dark.
+**The mark** ([27 December](../../decisions.md)): close up every block carries its unit's whole mark, drawn lighter so that the side's colour stays the strongest thing; on a campaign map one mark lies over the whole unit. **Battles** are worked out block by block in `src/scene/battle.ts` ([content](../scenes/formats.md#battles-block-by-block)); a fallen block lies flat and dark.
 
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
@@ -90,5 +90,5 @@ As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the w
 
 ## Other features
 
-- **Needs:** the built ground ([map and terrain](../map-and-terrain/README.md)), a [scene file](../../content.md#scenes-contentscenesidjson), `data/block-style.json`.
+- **Needs:** the built ground ([map and terrain](../map-and-terrain/README.md)), a [scene file](../scenes/formats.md#scenes-contentscenesidjson), `data/block-style.json`.
 - **Used by:** the editor, stills, [films](../film-and-packaging/README.md), the [campaign map](../campaign-map/README.md), [effects](../effects/README.md), the element pictures.
