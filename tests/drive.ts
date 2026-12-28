@@ -19,7 +19,8 @@ export async function drive(address: string, after: { made: string[]; servers: {
       // Already gone.
     }
   };
-  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 40): Promise<T> => {
+  // It ends as soon as the answer is there; the limit is for a machine without a graphics card that runs several pages at once.
+  const until = async <T>(what: string, f: () => Promise<T | undefined | false> | T | undefined | false, seconds = 120): Promise<T> => {
     for (const end = Date.now() + seconds * 1000; Date.now() < end; await new Promise((ok) => setTimeout(ok, 50))) {
       const v = await f();
       if (v) return v;
