@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hieronymus-joins-hannibal",
+  "hash": "f7eb5c451774139feda8d735bcad7eb6ebc6f6c4462ce646bd30e6e7fc14b422",
+  "verdict": "supported",
+  "reason": "Livy 24.6 [3] gives the alliance with Hannibal, [7] the envoys to Carthage and the Himera as border once the Romans were driven out, and [8] the later demand for all Sicily; 24.4 [1] calls him Hiero's grandson and a boy.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

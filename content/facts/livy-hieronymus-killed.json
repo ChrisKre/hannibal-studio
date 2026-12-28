@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hieronymus marched to Leontini with about fifteen thousand foot and horse and was stabbed there by conspirators in a narrow street, on his way to the forum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-7",
+      "words": "ipse in Leontinos cum cetero omni exercitu—erant autem ad quindecim milia peditum equitumque—profectus erat"
+    },
+    {
+      "source": "livy-latin-24-7",
+      "words": "imminentes viae angustae, qua descendere ad forum rex solebat"
+    },
+    {
+      "source": "livy-spillan-24-7",
+      "words": "he was pierced with several wounds before any assistance could be brought"
+    }
+  ],
+  "status": "compared",
+  "hook": "A guard stops to loosen a knot, and the king is alone",
+  "compared": {
+    "hash": "da7ab204f0be935028e791689c1ca74276be1d941b3a30747d413d1a52e09295"
+  }
+}

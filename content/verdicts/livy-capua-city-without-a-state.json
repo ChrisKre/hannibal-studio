@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-city-without-a-state",
+  "hash": "581af8b0c604d06dea94c5484a6acd35f5fb05c0790af624f2db4b921657fae3",
+  "verdict": "supported",
+  "reason": "Livy 26.16 [7]-[10] says the city was kept as an \"aratorum sedes\", all land and public buildings became the Roman people's, and there was to be no senate, assembly or magistrates, with a prefect sent yearly from Rome to give judgment. Section [12] says the buildings and walls were spared.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

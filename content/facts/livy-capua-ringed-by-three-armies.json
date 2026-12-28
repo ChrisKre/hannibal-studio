@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says three Roman headquarters stood round Capua, and three armies began to surround the city from different sides with a ditch and a rampart and to raise forts at moderate intervals; the Campanians fought to stop the work and were at last shut up behind their gates and wall",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-22",
+      "words": "tria praetoria circa Capuam erecta; tres et exercitus diversis partibus opus adgressi fossa valloque circumdare urbem parant et castella excitant modicis"
+    },
+    {
+      "source": "livy-spillan-25-22",
+      "words": "erecting forts at moderate intervals"
+    },
+    {
+      "source": "livy-latin-25-22",
+      "words": "ut postremo portis muroque se contineret Campanus"
+    }
+  ],
+  "status": "compared",
+  "when": "212 BC",
+  "hook": "Three armies dig a ring round one city",
+  "compared": {
+    "hash": "6c2095b614474175ed0a04d58b013be93f37cbda8761e605793ae1f1d96e719e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Three Roman armies ring Capua",
+  "facts": [
+    "livy-capua-ringed-by-three-armies",
+    "livy-capua-double-ring",
+    "livy-capua-starved"
+  ],
+  "who": [
+    "campanians",
+    "romans"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-capua-ringed-by-three-armies"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "before": [
+    "capua-falls"
+  ]
+}

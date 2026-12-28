@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hiero's grandson Hieronymus made an alliance with Hannibal and sent envoys to Carthage; they agreed that, once the Romans were driven from Sicily, the river Himera should be the border between Syracuse's kingdom and Carthage's power, and later he asked for all Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-6",
+      "words": "per hos iuncta societas Hannibali ac Syracusano tyranno"
+    },
+    {
+      "source": "livy-latin-24-6",
+      "words": "cum Romanos Sicilia expulissent"
+    },
+    {
+      "source": "livy-latin-24-6",
+      "words": "Himera amnis, qui ferme mediam dividit, finis regni Syracusani ac Punici imperii esset"
+    },
+    {
+      "source": "livy-latin-24-6",
+      "words": "qua aecum censebat Sicilia sibi omni cedi"
+    },
+    {
+      "source": "livy-spillan-24-4",
+      "words": "the transfer of the government to his grandson, Hieronymus"
+    }
+  ],
+  "status": "compared",
+  "hook": "The boy king divides Sicily, then wants all of it",
+  "compared": {
+    "hash": "d78e9c1a30ac726624676475dfee6febf3cc83f9702676d2244ebf0cc037eee2"
+  }
+}

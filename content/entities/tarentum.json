@@ -1,4 +1,7 @@
 {
   "kind": "place",
-  "name": "Tarentum"
+  "name": "Tarentum",
+  "facts": [
+    "roman-garrison-at-tarentum"
+  ]
 }

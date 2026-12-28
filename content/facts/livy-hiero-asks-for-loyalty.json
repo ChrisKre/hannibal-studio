@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the dying Hiero begged the guardians of his young heir to keep unbroken the loyalty to the Roman people that he himself had kept for fifty years",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-4",
+      "words": "quos precatus est moriens ut fidem erga populum Romanum quinquaginta annos ab se cultam inviolatam servarent"
+    },
+    {
+      "source": "livy-spillan-24-4",
+      "words": "which he had himself cultivated for fifty years"
+    }
+  ],
+  "status": "compared",
+  "hook": "Fifty years of loyalty hang on a boy",
+  "compared": {
+    "hash": "c95993a7aad19604c1e95fa02ebc8a5b9e8ad284c82919fd252d434dfae3dc6c"
+  }
+}

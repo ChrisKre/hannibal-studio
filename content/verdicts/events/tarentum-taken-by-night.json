@@ -1,8 +1,8 @@
 {
   "event": "tarentum-taken-by-night",
-  "hash": "2313c0a2d0a9836d7dabab95228b2068c7809ca37f56cb1c3c0967fe8c8f2bdb",
+  "hash": "ccecd5798334b5a59117c0b9422588b524d06840634fffa7f55659a0f4600415",
   "verdict": "supported",
-  "reason": "Polybius 8.33 places Hannibal in the market-place, addressing the Tarentines, while the Romans hold the citadel. The guessed date is not contradicted.",
+  "reason": "Polybius 8.33 has Hannibal's forces in the market-place of the Tarentines and the Romans withdrawn into the citadel. The date is marked guessed, and its two years fit the two-year doubt in Livy 25.11 [20]; Polybius 3.118 [3] says in summary that the Tarentines gave themselves up at once after a battle, which pulls towards an earlier time, but it gives neither the battle's name nor a year for the capture.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

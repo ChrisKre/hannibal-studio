@@ -1,0 +1,8 @@
+{
+  "fact": "livy-syracuse-gates-broken-open",
+  "hash": "d0078d9a97de94b774488f2b4b212c25996cfe31426e1ac08644d22bbae3c9a3",
+  "verdict": "supported",
+  "reason": "Livy 24.32 [4]-[6] has Hippocrates and Epicydes at the Hexapylum, the gates broken with equal force from inside and outside, and the army let in; [8] has the praetors killed except those who escaped in the tumult; [9] has the two made praetors the next day.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

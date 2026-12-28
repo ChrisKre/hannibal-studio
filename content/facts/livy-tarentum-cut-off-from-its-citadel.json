@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that, because the Romans held the citadel of Tarentum, Hannibal had a great ditch dug between city and citadel, with a rampart inside it, and prepared to add a wall, so that the Tarentines could defend themselves even without a garrison",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-11",
+      "words": "vallo urbem ab arce intersaepire statuit"
+    },
+    {
+      "source": "livy-latin-25-11",
+      "words": "fossa ingens ducta, et vallum intra eam erigitur, modicoque post intervallo murum etiam eadem regione addere parat, ut vel sine praesidio tueri se adversus Romanos possent"
+    }
+  ],
+  "status": "compared",
+  "hook": "One city, two masters, and a ditch between them",
+  "compared": {
+    "hash": "11257d7b349733c60992a95991c74b1d54d4987076ab30778da4789e8ca1bc50"
+  }
+}

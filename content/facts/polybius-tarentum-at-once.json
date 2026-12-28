@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that after Cannae the Tarentines at once put themselves into the hands of the Carthaginians, that the Argyrippans and some of the Capuans called for Hannibal, and that all the rest now looked toward the Carthaginians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-118",
+      "words": "Ταραντῖνοί τε γὰρ εὐθέως ἐνεχείριζον αὑτούς, Ἀργυριππανοὶ δὲ καὶ Καπυανῶν τινες ἐκάλουν τὸν Ἀννίβαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-118",
+      "words": "Thus the Tarentines immediately submitted"
+    }
+  ],
+  "status": "compared",
+  "disputed_by": [
+    "livy-tarentum-year-disputed",
+    "hannibal-takes-tarentum"
+  ],
+  "hook": "In this summary Tarentum falls to Hannibal at once",
+  "compared": {
+    "hash": "19115017f8169fb146d49c73384a3f09c9fb96a3d8eaaa7f2589c30a503b92c7"
+  }
+}
