@@ -2,7 +2,7 @@
 
 **Status: open.** One thing is decided: the owner corrects the agent's scenes and may add single things himself (25 December 2026, [decisions](../decisions.md)). Everything else here is a proposal from Workshop 2 of the owner's five workshops of December 2026. Discussion: [#403](https://github.com/ChrisKre/hannibal-studio/issues/403). It builds on [scene-editor](scene-editor.md) (what was built) and [studio-vision](studio-vision.md) (where it goes). Speed and architecture belong to Workshop 1 ([#439](https://github.com/ChrisKre/hannibal-studio/issues/439), [pull request 440](https://github.com/ChrisKre/hannibal-studio/pull/440)), the look of the elements to Workshop 3.
 
-**Brought in line on 26 December** with the owner's decision for the block style ([decisions](../decisions.md), [square-formations](square-formations.md)): the wireframes show units of blocks, and what the owner does with a unit is added as U15 to U17. Handling units is [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) and [#457](https://github.com/ChrisKre/hannibal-studio/issues/457). The findings below were made on 25 December in the editor as it is, which still draws the painted look.
+**Brought in line on 26 December** with the owner's decision for the block style ([decisions](../decisions.md), [encounters](../features/encounters/README.md)): the wireframes show units of blocks, and what the owner does with a unit is added as U15 to U17. Handling units is [#456](https://github.com/ChrisKre/hannibal-studio/issues/456) and [#457](https://github.com/ChrisKre/hannibal-studio/issues/457). The findings below were made on 25 December in the editor as it is, which still draws the painted look.
 
 **Since 26 December 2026** the film's look is the [block style](../style.md#the-block-style) (built for the Rhône scenes). The bugs and slices that are not about drawing stand; those that polish the drawing of counters should wait for the renderer.
 
@@ -80,7 +80,7 @@ The words are "Filmkamera" and "Freie Ansicht" on the page; in the code they sta
 
 ## A unit of blocks
 
-In the block style a unit is one thing, however many blocks it has. So it is handled like one ([square-formations](square-formations.md)):
+In the block style a unit is one thing, however many blocks it has. So it is handled like one ([encounters](../features/encounters/README.md)):
 
 - **A click anywhere on it selects the whole unit.** Single blocks cannot be selected or moved.
 - **Dragging moves it, one handle turns it, two at its ends make the front wider.** The blocks rearrange while the owner pulls. The panel shows the same values as fields.

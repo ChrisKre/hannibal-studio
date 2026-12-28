@@ -101,7 +101,7 @@ From the [series plan](../../../content/series/plan.json) and the episodes; it m
 | Harbour, landing | Lilybaeum, the Rhône mouth, Massalia (4), Africa (25) | A general piece |
 | Camp | 4, 6, 8, 9, 10, 16, 17, 23, 25, 28 | The camp sign ([#418](https://github.com/ChrisKre/hannibal-studio/issues/418)) |
 | Place of an oath or a speech | The altar (1), Juno Lacinia (24), the council of Carthage (3, 11, 29) | A name on the map; the scene itself is close or an adventure picture |
-| Pass, ford, narrow way | Rhône, Alps, Trasimene, Metaurus | Ground, not a piece ([troops in the terrain](../../design/troops-in-terrain.md)) |
+| Pass, ford, narrow way | Rhône, Alps, Trasimene, Metaurus | Ground, not a piece ([encounters](../encounters/README.md)) |
 
 ![Walled town, Roman colony, harbour town, hill village, burnt town](evidence/general-places.jpg)
 

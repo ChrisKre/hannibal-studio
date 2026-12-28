@@ -603,7 +603,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   blocks.push(...counted.map((q): Block => ({ ...q, z: q.z - q.H / 2 + (pale.size[1]! * b) / 2, L: q.L + (pale.size[0]! - 1) * b, W: q.W + (pale.size[0]! - 1) * b, H: pale.size[1]! * b, side: "trodden", mark: "none", part: [0, 0, 1, 1] })));
   blocks.push(...battleBlocks(scene, on, t));
   for (const q of horses) {
-    // A swimming horse is led by a line from the nearest canoe (docs/features/storyboard-and-elements/formats.md, element "horse").
+    // A swimming horse is led by a line from the nearest canoe (docs/content.md, element "horse").
     const b = canoes.sort((i, j) => Math.hypot(i.x - q.x, i.y - q.y) - Math.hypot(j.x - q.x, j.y - q.y))[0];
     if (!b || Math.hypot(b.x - q.x, b.y - q.y) > 80 * u0) continue;
     const [cx, cy] = [Math.cos(b.h), -Math.sin(b.h)];

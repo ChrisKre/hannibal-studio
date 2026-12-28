@@ -1,0 +1,134 @@
+# Encounters: the exact rules
+
+Decided by the owner on 26, 27 and 28 December 2026 ([decisions](../../decisions.md#battles)). How a scene file writes a battle down stands with the [scenes](../scenes/formats.md#battles-block-by-block). How the pieces look and their sizes: [style guide](../../style.md#the-pieces).
+
+## What a unit is
+
+- **Block = troops, round piece = one person, portrait = a main character.** A round piece carries a sign (messenger, scout, standard bearer, guide) or a letter for a named person.
+- **A unit stays one thing.** Its blocks are never placed by hand: each one's place follows from the unit's settings and the second.
+- **Hannibal's guard: eight small gold-rimmed blocks,** four on the campaign map. They ride before and behind him, stand in a ring when he halts, and open it for a messenger. No fact describes his guard, so it is marked as a guess.
+- **Hiding:** the blocks go dark and flat, and trees or rocks cover them. A dashed line shows the viewer where they are.
+- **Ground:** a block stands on the real height, sinks when it swims and leaves a trodden trail. A narrow path makes two files.
+- **Losses:** where no source tells them, blocks are pushed and do not fall.
+- **Front:** a scene sets the number of files; the depth follows from the number of blocks.
+
+| Kind | Blocks | Moves | Rests on |
+|---|---|---|---|
+| Foot | 25, closed, the cross | Slowly, in line, pushes | [punic-line-at-cannae](../../../content/facts/punic-line-at-cannae.json) |
+| Light troops | 12 small, loose, a dart | Out in front, throw, fall back | [cannae-cavalry-fight-on-foot](../../../content/facts/cannae-cavalry-fight-on-foot.json) |
+| Balearic slingers | As light troops, a stone | Low, fast stones | [africa-spain-troop-exchange](../../../content/facts/africa-spain-troop-exchange.json) |
+| Heavy horse | 12 long blocks, the slash | Fast, in a mass, around the flank | [hasdrubal-turns-on-the-rear](../../../content/facts/hasdrubal-turns-on-the-rear.json) |
+| Numidian horse | 12 small long blocks, loose | Circle, throw, turn away, never close up | [numidians-keep-allied-horse-busy](../../../content/facts/numidians-keep-allied-horse-busy.json) |
+| Elephants | 4 large blocks with tusks | Heavily, push others aside | [livy-column-order](../../../content/facts/livy-column-order.json) |
+| Baggage | Small crates in a long line | Cannot fight | [column-attacked](../../../content/facts/column-attacked.json) |
+| Legion | 9 groups of 4 with gaps, like a chessboard | In groups; gaps close in the fight | Cannae was deeper than usual: [maniples-deeper-than-usual](../../../content/facts/maniples-deeper-than-usual.json) |
+| Gauls | As foot, uneven rows and heights | Less in step | The unevenness is a drawing choice |
+
+No archers: no source in the library names them ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and Roman light troops use the same shapes in red. These numbers of blocks mean nothing by themselves.
+
+## Tempo
+
+All speeds stand in `data/battle-tempo.json`; a change there changes every fight, and no scene is touched.
+
+| Camera | Marching | Charging | Fleeing | Steps |
+|---|---|---|---|---|
+| Campaign map | At most 20 layout units a second (the check still allows 32); the march is a sign for days | – | – | None; the column slides |
+| Battle (picture 4 to 15 km wide) | 0.8 lengths a second | 1.25, only for the last stretch | 1.5 | One step for every length walked; who stands, stands |
+
+**What makes it heavy**, in the order of effect:
+
+1. A block gathers way and comes to rest over about a second; it never starts or stops at once.
+2. Blows are slow and rare: every 3 to 4.5 seconds for each block, quick forward, long back.
+3. The line gives ground over 8 to 10 seconds, and the other way again.
+4. A fallen block stays on the ground, and the one behind it steps up two seconds later.
+
+A beat with a fight gets a time of its own, longer than its words, and each sentence a second at which it starts. A boat in view crosses once, in 5 to 11 seconds.
+
+**How it is worked out:** every block is followed from the first second in fixed steps of a thirtieth of a second. So second 60 needs the 60 seconds before it, worked out once per change (2 seconds for the fight on the bank).
+
+## How many blocks
+
+**On the campaign map** every block has the same size, 0.5 % of the picture's width, and stands for 1,000 men. The army is as large as it is strong: 90 blocks are about 5.6 % wide, 38 are 4 %, 20 are 2.8 %. It must stand clear of coasts, names and cities; two armies of 80 blocks do not fit side by side at one place.
+
+| Case | Rule | Drawback |
+|---|---|---|
+| Horse | One longer block for 1,000 riders, on both wings; in the column in front and behind | 6 blocks of horse look like more than 6 of foot |
+| Elephants | One block with tusks as a sign that there are some; the number stands in words | It is not to scale, and must never be counted along |
+| Fewer than 1,000 men | One small piece with its number in words. The size says nothing | 500 Numidians and 300 Romans look alike; the battle scene shows them as 10 against 6 |
+| Rounding | To the nearest thousand; the film's text shows the source's number | Small losses are not seen |
+| Sources disagree | The film follows one named source through a whole march. If the voice names the other number, those blocks lie flat beside it for a moment (**not built**) | Needs a line in the script |
+| Sources are silent | A slab without single blocks | The voice says "how many, nobody knows" |
+| On the march | Three files, horse two abreast; the length shows the size | Bends need care |
+
+![Small pieces, and an army counted, unknown and disputed](evidence/count-small.jpg)
+
+![38 blocks of foot and 8 of horse on the march](evidence/count-column.jpg)
+
+**What the numbers hide:** between the Ebro and the Pyrenees Hannibal's foot goes from 90,000 to 50,000. Polybius says that 10,000 stay with Hanno and as many are sent home (fact `polybius-sent-home-by-design`). About 20,000 are missing without a word; the voice should say that the sources do not explain it.
+
+**In a battle** the ratio is kept by the number of units, and a unit may have fewer or more blocks where that is not enough. A check that compares both sides with the facts, and complains when the ratio is off by more than a tenth, is **not built**.
+
+![Cannae's ratio: 16 units of Roman foot against 8, 30 blocks of horse against 50](evidence/ratio-cannae.jpg)
+
+**How the viewer learns it:** once, in the first film with the campaign map. The words "1 Block = 1.000 Mann" stand beside the army for a few seconds, then the blocks leave one group after the other while the voice names them. In battle scenes there is no such line, and the voice speaks of the ratio ("twice as many").
+
+## Shields: which army has a source
+
+![Tight line, shields in front, shields overhead](evidence/shields.jpg)
+
+These are readings; the research goes through the usual steps before a film uses them.
+
+| Army and place | What the source says | So the film may show |
+|---|---|---|
+| Gauls at the Rhône, 218 BC | They clash their shields over their heads and shout (fact `shouting-on-both-banks`) | Shields raised in the noise; **no wall** |
+| Romans at Cannae, 216 BC | Maniples closer and deeper than usual (Polybius 3.113, fact `maniples-deeper-than-usual`) | A tight, deep block; **no wall** |
+| Libyans at Cannae | Roman arms (fact `libyans-in-roman-arms`); no word on locked shields | A tight line |
+| Romans at New Carthage, 209 BC | At the gate they "locked their shields above their heads" (Polybius 10.14). **Found on 28 December 2026: "above their heads" is the translator's; the Greek (συμφράξαντες) says only that they closed up together** (fact `new-carthage-gate-hacked`) | Decided: shields overhead. By the Greek: a tight group at the gate. **Open until the owner decides** ([#513](https://github.com/ChrisKre/hannibal-studio/issues/513)) |
+| Romans at Capua, 211 BC | They stand under javelins behind their heavy shields (Polybius 9.3) | Shields in front, standing still |
+| Gauls at Sentinum, 295 BC | A close front behind shields (Livy 10.29, read only in a summary, not in our library) | Nothing yet; another war |
+
+## Positions
+
+*Decided on 28 December; heights and the narrow way are built, rampart and wall are not.* **A position is raised ground:** a piece of land that the scene adds, with a top one can stand on. Units use it with the movements that exist.
+
+| Position | Needed by (episodes) | How it is made |
+|---|---|---|
+| **Height** | Alps (4), Trasimene (7), Geronium and the narrow pass (8) | The real land |
+| **Narrow way** | Alps (4), Trasimene (7), Campania (8) | The real land; the column follows the valley |
+| **River bank** | Rhône (4), Trebia (6), Metaurus (22) | Built for the Rhône |
+| **Rampart** with ditch and stakes | Geronium (8), Cannae's camps (10), Capua (16, 17), Scipio's night attack (25) | One new piece: a line with a bank. A camp is that line, closed, with gates |
+| **Wall** with towers, breach | Saguntum (2), Syracuse (13), Tarentum (14, 20), New Carthage (19) | The same piece in stone: higher, narrower, with towers |
+
+![A manned wall with a breach: a test](evidence/manned-wall.jpg)
+
+| Question | Rule |
+|---|---|
+| How a unit stands | One file on a wall, up to two ranks on and behind a rampart; four blocks on a tower. Front to the outside |
+| How it arrives | It walks up from the inside at marching pace. On a wall it needs a stair or a tower, so it starts there |
+| How it leaves | The same way back; or it breaks and flees over the inside |
+| How it is attacked | At a **gate or breach** as in any fight. At a **rampart** the attacker stays one step lower, at the ditch. At a **whole wall** only with ladders, a ram or a tower, and only where a source names them |
+| Who has the advantage | The picture shows it by height only. Who holds and who gives way follows from a fact or `assume` |
+| How it stays readable | Defenders one block higher than attackers; bank and wall in earth and stone, never in a side's colour; nothing of the structure in front of the defenders |
+
+| | Wide campaign map | Close |
+|---|---|---|
+| Camp | The army stands inside a square bank, about 1.6 times its room, never across a coast | Bank, ditch, stakes, tents, troops on the bank |
+| Siege | A ring of the besieger's blocks round the city ([campaign map](../campaign-map/proposal.md#cities-through-the-war)) | Wall, breach, engines |
+| Height, bank, pass | Only by where the army stands | The real ground |
+| Troops on a wall | No: too small | Yes |
+
+![Wide map: an army in the open, two in camp](evidence/camps-wide.jpg)
+
+**Order of building:** rampart and wall as pieces of land, in the scene file and the check; the ground of Saguntum from free height data; a section of wall that falls at a second of the scene; ladder, ram, tower and throwers one by one.
+
+### What the sources give for structures
+
+Every structure names a fact or says that it is a guess.
+
+| Structure | What the project has | Missing |
+|---|---|---|
+| Camp ramparts | Roman: a square with streets, two hundred feet clear inside the palisade, each side dug by its own troops, light troops on the palisade and ten men at each entrance (`roman-camp-square`, `-empty-strip`, `-ditch-shared-out`, `-guards-on-the-palisade`); two consuls together make an oblong (`roman-camp-two-consuls`). Hannibal: ditch and palisade at Geronium, where the Romans pulled at the stakes (`hannibal-digs-in-at-geronium`, `romans-tear-at-hannibals-palisade`). The Romans attack his camp guard at Cannae (`roman-camp-assault-fails`) | How deep, how high and how many entrances (`roman-camp-measures-open`); the plan of a Carthaginian camp (`carthaginian-camp-plan-open`). Drawn, both are a guess |
+| Heights | Hannibal charges down (`hannibal-charges-down`); four thousand hold the narrow way (`four-thousand-hold-the-pass`) | – |
+| Saguntum's wall | – | [#472](https://github.com/ChrisKre/hannibal-studio/issues/472), Livy 21.7 to 21.14 |
+| New Carthage: ladders against a high wall | Ladders break, the first men grow dizzy, beams sweep them down (`new-carthage-ladders-break`); a second wave with more ladders; five hundred men climb an empty stretch from the lagoon (`new-carthage-lagoon-party`); axes at the gate (`new-carthage-gate-hacked`). Livy: the ladders were too short (`livy-ladders-too-short`). Appian alone names engines | How high the wall was |
+| Capua's siege lines | – | [#523](https://github.com/ChrisKre/hannibal-studio/issues/523) |

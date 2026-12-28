@@ -14,7 +14,7 @@ Settled: the agent makes the whole scene first, the owner corrects it, and his h
 
 ## Movements that are missing
 
-A scene cannot say these yet, and no video has needed them so far: the kind of troops and a front width for a group, and the actions form line, give way, break, hide, circle and throw outside a battle ([block style](../../design/square-formations.md#what-it-changes-in-making-a-scene), [#303](https://github.com/ChrisKre/hannibal-studio/issues/303)).
+A scene cannot say these yet, and no video has needed them so far: the kind of troops and a front width for a group, and the actions form line, give way, break, hide, circle and throw outside a battle ([block style](../encounters/README.md#decided-not-built-yet), [#303](https://github.com/ChrisKre/hannibal-studio/issues/303)).
 
 ## Map moments in a script
 

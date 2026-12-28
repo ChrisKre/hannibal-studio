@@ -2,7 +2,7 @@
  * Armies counted on the campaign map (#502): one block for every 1,000 men, every block the same size on the picture.
  * A group says its numbers in `men`; here follows which blocks it has at a second, where each stands in the square or
  * in the column, and how those that are left behind go. Drawn by src/scene/blocks.ts; battle scenes never count
- * (docs/design/battle-and-units.md, A4).
+ * (docs/features/encounters/formats.md, How many blocks).
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "./block-ground.ts";

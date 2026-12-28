@@ -8,7 +8,7 @@
 | **Still open** | [proposal.md](proposal.md): what a picture may show beyond its fact, and a list of wishes |
 | **Decided in** | [style guide](../../style.md#ink-plus-depth) (how fire, smoke and camps look) |
 
-An effect follows from its second and a few numbers (where, when, how strong) alone, so the same second always gives the same picture. Fights, wounds and flight belong to [battles and units](../../design/battle-and-units.md).
+An effect follows from its second and a few numbers (where, when, how strong) alone, so the same second always gives the same picture. Fights, wounds and flight belong to [encounters](../encounters/README.md).
 
 ## Built
 

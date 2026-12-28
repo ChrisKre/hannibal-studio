@@ -390,7 +390,7 @@
         "march-away-from-the-sea",
         "army-at-the-rhone"
       ],
-      "note": "Hannibal's army, one block for 1,000 men (docs/design/battle-and-units.md, A4).",
+      "note": "Hannibal's army, one block for 1,000 men (docs/features/encounters/formats.md, How many blocks).",
       "keys": [
         {
           "at": "was-noch-kommt",

@@ -1,6 +1,6 @@
 # Design topic: a fast editor for the block style
 
-**Status: decided on 26 December, being built** ([decisions](../decisions.md)); open is only whether the graphics card may draw the film. Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. The look is dark 3D ground from high above, troops as units of blocks ([square-formations](square-formations.md)); this page is about how it is drawn. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
+**Status: decided on 26 December, being built** ([decisions](../decisions.md)); open is only whether the graphics card may draw the film. Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. The look is dark 3D ground from high above, troops as units of blocks ([encounters](../features/encounters/README.md)); this page is about how it is drawn. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
 
 **Built since:** the one renderer draws the editor, stills and films ([renderer](../features/renderer/README.md)); the painted code that the file and line numbers below name was deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
 
