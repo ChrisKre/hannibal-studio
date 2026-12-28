@@ -1,0 +1,20 @@
+{
+  "title": "Rome goes to war with eighteen legions and a bigger fleet",
+  "facts": [
+    "livy-eighteen-legions",
+    "livy-rich-pay-the-sailors"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fabius-stops-the-vote"
+  ]
+}

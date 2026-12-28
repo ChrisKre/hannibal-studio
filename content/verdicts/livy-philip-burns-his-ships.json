@@ -1,0 +1,9 @@
+{
+  "fact": "livy-philip-burns-his-ships",
+  "hash": "26431bc52131820aad8f46ab9a4efe7a528190ec753dfdebc128bebe0e286302",
+  "verdict": "supported",
+  "reason": "Livy 24.40 [16]-[17]: river mouth, ships burned, land retreat mostly unarmed, fleet winters at Oricum.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

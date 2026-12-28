@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hanno-loses-his-army-at-beneventum",
+  "hash": "f18afcd1e5ef982d5ae245c7ad1c19fa51d8ee22b61a76c83f52719673d2e303",
+  "verdict": "supported",
+  "reason": "Livy 24.15 [2], [8] and 24.16 [1]-[4], [9]; Beneventum and slave volunteers in 24.14.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

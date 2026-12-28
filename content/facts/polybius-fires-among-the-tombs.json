@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hannibal lit a fire at a tomb outside the eastern side of Tarentum, and the conspirators answered with a fire from among the graves that the Tarentines keep inside their walls; when his fire went out they ran to the gate, killed the guards and cut the bolts, and he arrived without having to stop",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-30",
+      "words": "was to light a fire on the tomb"
+    },
+    {
+      "source": "polybius-shuckburgh-8-30",
+      "words": "as soon as they saw the fire of the Carthaginians being put out, they ran to the gates"
+    },
+    {
+      "source": "polybius-shuckburgh-8-30",
+      "words": "others were cutting the bolts"
+    },
+    {
+      "source": "polybius-shuckburgh-8-30",
+      "words": "he never had to stop on the way to the town at all"
+    }
+  ],
+  "hook": "Two fires in the dark open Tarentum's gate",
+  "status": "compared",
+  "compared": {
+    "hash": "012b70aa283e304c956894453a535e429d3bc6e25be966a05b45cf60cf21be57"
+  }
+}

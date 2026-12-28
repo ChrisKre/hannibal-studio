@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal told the young conspirators of Tarentum to drive off, on their way back, the first cattle they found going out to pasture, and promised that nobody would harm them; so their trips looked like raids for booty, and he had time to look into their story",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-26",
+      "words": "take possession of the first cattle you find being driven out to pasture"
+    },
+    {
+      "source": "polybius-shuckburgh-8-26",
+      "words": "give himself time to inquire into the tale of the young men"
+    },
+    {
+      "source": "polybius-shuckburgh-8-26",
+      "words": "by making it appear that their expedition had really been for the purpose of foraging"
+    }
+  ],
+  "hook": "Hannibal makes the plotters look like raiders",
+  "status": "compared",
+  "compared": {
+    "hash": "933247fd28cdbfae276249ae74089b07ac596e771336ca155227593cc8caa2e4"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says old Fabius came to the camp at Suessula to serve under his son, who was consul, and rode past eleven lictors who kept silent out of respect; when the son had the last lictor order him off his horse, he jumped down and said he had wanted to find out whether his son knew that he was consul",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-44",
+      "words": "pater filio legatus ad Suessulam in castra venit"
+    },
+    {
+      "source": "livy-latin-24-44",
+      "words": "praeter undecim fasces equo praevectus senex"
+    },
+    {
+      "source": "livy-latin-24-44",
+      "words": "satin' scires consulem te esse"
+    }
+  ],
+  "when": "213 BC",
+  "hook": "The father tests whether his son knows who is consul",
+  "status": "compared",
+  "compared": {
+    "hash": "bd3136a497d8f9dac632b33cfb46fc94185bfe858abcf2c7b55944cf878d00dd"
+  }
+}

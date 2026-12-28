@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that because sailors were lacking, citizens had to supply them and their pay according to their wealth, from one sailor up to seven, and senators eight each with a year's pay; it was the first time that a Roman fleet was manned at private expense",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-11",
+      "words": "cum deessent nautae"
+    },
+    {
+      "source": "livy-latin-24-11",
+      "words": "senatores octo nautas cum annuo stipendio darent"
+    },
+    {
+      "source": "livy-latin-24-11",
+      "words": "tum primum est factum ut classis Romana sociis navalibus privata inpensa paratis conpleretur"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Every senator owes the fleet eight sailors",
+  "status": "compared",
+  "compared": {
+    "hash": "295d1bc02cb7140cc85aeeb98acae960fc9f61639f651994507fcb8ff35e8d24"
+  }
+}

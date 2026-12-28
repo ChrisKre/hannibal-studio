@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the treasury was empty, and that contractors offered to work and be paid only after the war, the owners of the slaves freed at Beneventum did not want their money before then, the money of orphans and widows was lent to the state, and in the camp horsemen and centurions refused their pay",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-18",
+      "words": "neminem nisi bello confecto pecuniam ab aerario petiturum esse"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "non ante quam bello confecto accepturos esse"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "pecuniae quoque pupillares primo"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "deinde viduarum coeptae conferri"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "non eques, non centurio stipendium acciperet"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "The treasury is empty, and widows lend to the state",
+  "status": "compared",
+  "compared": {
+    "hash": "989f23945aeff74ff054c6960233b779027bab119d391d5de80bae56705dc17c"
+  }
+}

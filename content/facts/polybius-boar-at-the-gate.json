@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Philemenus came to another gate with a wild boar on a litter and whistled; the guard opened the small door, was killed while he was feeling the boar, and thirty Libyans slipped in and opened the gate for the rest",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-31",
+      "words": "with his boar on a litter, and a thousand Libyans, to the next gate"
+    },
+    {
+      "source": "polybius-shuckburgh-8-31",
+      "words": "they struck and killed the man who opened it, as he was unsuspiciously examining and feeling the boar"
+    },
+    {
+      "source": "polybius-shuckburgh-8-31",
+      "words": "to the number of thirty"
+    }
+  ],
+  "hook": "A guard admires a wild boar, and it costs him his life",
+  "status": "compared",
+  "compared": {
+    "hash": "3382aa62f251448e2b62609999fa7c9266a5220565d1e14ecd46e5bbea2f6721"
+  }
+}

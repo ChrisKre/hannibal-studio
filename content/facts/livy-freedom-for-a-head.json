@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Tiberius Gracchus, whose army near Beneventum was largely made up of slave volunteers, told them, with the senate's leave, that whoever brought back an enemy's head would be free at once, and whoever gave way would be punished as a slave",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-14",
+      "words": "legiones magna ex parte volonum habebat"
+    },
+    {
+      "source": "livy-latin-24-14",
+      "words": "qui caput hostis rettulisset, eum se extemplo liberum iussurum esse; qui loco cessisset, in eum servili supplicio animadversurum"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Freedom has a price: one enemy head",
+  "status": "compared",
+  "compared": {
+    "hash": "f9bbf9b0f56a78d6186a1c2f9393ec89a6fe2e45385629a1b07ec850ee17bc5b"
+  }
+}

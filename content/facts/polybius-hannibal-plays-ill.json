@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hannibal pretended to be ill, three days' march from Tarentum, so that nobody would wonder why he stayed so long; then he set out with about ten thousand picked men and sent eighty Numidian horsemen ahead, so that it would look like a mere raid",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-28",
+      "words": "Hannibal had given out that he was ill"
+    },
+    {
+      "source": "polybius-shuckburgh-8-28",
+      "words": "encamped three days’ march from Tarentum"
+    },
+    {
+      "source": "polybius-shuckburgh-8-28",
+      "words": "about ten thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-8-28",
+      "words": "eighty Numidian horsemen"
+    },
+    {
+      "source": "polybius-shuckburgh-8-28",
+      "words": "as if it were merely a raid of Numidian horsemen"
+    }
+  ],
+  "hook": "A sick man gets up and marches on Tarentum",
+  "status": "compared",
+  "compared": {
+    "hash": "cebebaadf3f98859d8398b04f5d5d47d7eba3f4d3978c2fb8133217ce37c13e3"
+  }
+}

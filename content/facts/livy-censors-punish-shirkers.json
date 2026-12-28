@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the censors punished the men around Metellus who were said to have wanted to leave Italy after Cannae, and the prisoners who had tried to trick their way out of their oath to Hannibal; they also struck more than two thousand men who had not served for four years without good reason, and these had to serve as foot soldiers with the survivors of Cannae in Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-18",
+      "words": "princeps eorum M. Caecilius Metellus quaestor tum forte erat"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "quo coniuratio deserendae Italiae causa fieret"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "qui quadriennio non militassent"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "supra duo milia nominum"
+    },
+    {
+      "source": "livy-latin-24-18",
+      "words": "mitterenturque in Siciliam ad Cannensis exercitus reliquias"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Two thousand men who dodged the war are sent to Sicily",
+  "status": "compared",
+  "compared": {
+    "hash": "866fa6338943b04e66fa140f7e79b48412998622c40a713bacb09bc49f5324ab"
+  }
+}

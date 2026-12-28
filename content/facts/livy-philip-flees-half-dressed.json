@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says King Philip of Macedon attacked Apollonia and took Oricum, that a Roman force of two thousand men slipped into Apollonia and broke by night into his badly guarded camp, and that the king ran to his ships straight from his sleep, almost half naked",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-40",
+      "words": "Philippum primum Apolloniam temptasse"
+    },
+    {
+      "source": "livy-latin-24-40",
+      "words": "mille hominum vallum intrasse quam quisquam sentiret"
+    },
+    {
+      "source": "livy-latin-24-40",
+      "words": "ipse rex, sicut somno excitus erat, prope seminudus fugiens"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "A king runs for his ships, half dressed",
+  "status": "compared",
+  "compared": {
+    "hash": "62f417ec16f2cd8b5f048c758682059ee4f9f33fcd8d3f3f26213cba49aab738"
+  }
+}

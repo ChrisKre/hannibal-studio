@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Hanno came to Beneventum with 17,000 foot, mostly Bruttians and Lucanians, and 1,200 horse; when Gracchus told his men that they would not be free unless the enemy was routed that day, they broke Hanno's line and took his camp, and fewer than two thousand got away with him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-15",
+      "words": "decem septem milia peditum erant, maxima ex parte Bruttii ac Lucani, equites mille ducenti"
+    },
+    {
+      "source": "livy-latin-24-15",
+      "words": "nihil quod de libertate sperarent, nisi eo die fusi fugatique hostes essent"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "minus duo milia hominum ex tanto exercitu"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "cum ipso duce effugerunt"
+    },
+    {
+      "source": "livy-latin-24-14",
+      "words": "ad Beneventum velut ex composito parte altera Hanno ex Bruttiis cum magna peditum equitumque manu"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Slave soldiers destroy an army and win their freedom",
+  "status": "compared",
+  "compared": {
+    "hash": "5bff6e1a62894e1409fc48328aec3ce9e096845e01a1e1896b0178c87ce2f278"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "rome-arms-for-214",
+  "hash": "b3a854f16ea50b97a0bfcad1bb026c1222df489aa6bd215abb1e6cd804066570",
+  "verdict": "supported",
+  "reason": "Livy 24.11 [2]-[6]: eighteen legions, hundred new ships; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

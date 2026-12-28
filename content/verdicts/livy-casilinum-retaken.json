@@ -1,0 +1,9 @@
+{
+  "fact": "livy-casilinum-retaken",
+  "hash": "a11925353a66696635122aca22ef02603c36c28b1d8c51fb54dddd3bf2a4fe14",
+  "verdict": "supported",
+  "reason": "Livy 24.19 [6]-[10]: Fabius wavers, Marcellus insists, seizes the gate; about fifty reach Capua.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

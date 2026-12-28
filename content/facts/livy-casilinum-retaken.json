@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Fabius wanted to give up the costly siege of Casilinum, but Marcellus held him to it; while the Campanians were asking Fabius for a safe way to Capua, Marcellus seized the gate by which they were leaving, the killing began, and about fifty reached Fabius and were brought to Capua under his guard",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-19",
+      "words": "Fabius omittendam rem parvam ac iuxta magnis difficilem"
+    },
+    {
+      "source": "livy-latin-24-19",
+      "words": "Marcellus portam qua egrediebantur occupavit"
+    },
+    {
+      "source": "livy-latin-24-19",
+      "words": "quinquaginta fere primo egressi Campanorum"
+    },
+    {
+      "source": "livy-latin-24-19",
+      "words": "Casilinum inter conloquia cunctationemque petentium fidem per occasionem captum est"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "They talk to one consul, and the other seizes the gate",
+  "status": "compared",
+  "compared": {
+    "hash": "7168ac033a1399ac6f10768eb10e2166eb8aefa70f58621055f3fcf5b8da02fd"
+  }
+}

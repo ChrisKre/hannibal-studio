@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-at-lake-avernus",
+  "hash": "2bf78cc620e25cd573fc8f1cd6e20eecbd8354ec2d2ef07c7c0796fca693e768",
+  "verdict": "supported",
+  "reason": "24.12.4 and 24.13.6-7 give the pretext, six thousand men, three days, Naples.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

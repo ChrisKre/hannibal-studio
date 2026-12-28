@@ -1519,6 +1519,134 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.8": {
+      "date": "2026-12-28",
+      "hash": "72cc78b14534225a12d72f117a8f3ae2847d310f41abaa69a711a8d73d671a77",
+      "facts": [
+        "livy-fabius-stops-the-vote"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.9": {
+      "date": "2026-12-28",
+      "hash": "39e5d567b253a64f583cf25a04df1a4dd2080eae43703e0f6887a101f270a6c2",
+      "facts": [
+        "livy-eighteen-legions",
+        "livy-fabius-stops-the-vote"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.11": {
+      "date": "2026-12-28",
+      "hash": "9a45163ed3727e67dd37fab8fc21febc60ec436979480c0457bd213ae25f32c9",
+      "facts": [
+        "livy-eighteen-legions",
+        "livy-rich-pay-the-sailors"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.12": {
+      "date": "2026-12-28",
+      "hash": "c055eb7988a3a8d3c0bb136e0f187805943ca6a8585af80d11785b0b3897a5ae",
+      "facts": [
+        "livy-hannibal-at-lake-avernus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.13": {
+      "date": "2026-12-28",
+      "hash": "0cfd990457dea544cccaef713523514ce9ffb0ad97c59631fc6e8303b5cf0a5a",
+      "facts": [
+        "livy-five-young-tarentines",
+        "livy-hannibal-at-lake-avernus",
+        "livy-tarentum-a-port-for-philip"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.14": {
+      "date": "2026-12-28",
+      "hash": "8f5db9d3abced0ecd4c5ace482ee13326a48811db133902e88a1f190b1c4aea5",
+      "facts": [
+        "livy-freedom-for-a-head",
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-heads-stall-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.15": {
+      "date": "2026-12-28",
+      "hash": "56390eaa7661f04cd5b1044850aa439ad23ce4d05fd191f7e16c8aa2e7efd988",
+      "facts": [
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-heads-stall-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.16": {
+      "date": "2026-12-28",
+      "hash": "b8d666a3a700fa6e1347ca5867f478105411b33a9729efa910df1c3dd90be48e",
+      "facts": [
+        "livy-feast-of-the-freed",
+        "livy-hanno-loses-his-army-at-beneventum",
+        "livy-slow-fighters-eat-standing"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.17": {
+      "date": "2026-12-28",
+      "hash": "af3066b85f0180e664842b7e8138b1401320bb4c1d06842bf5a9704ef3f15f96",
+      "facts": [
+        "livy-nero-misses-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.18": {
+      "date": "2026-12-28",
+      "hash": "0736b96262a415e5fcadc3290a278762bbd789f5f7c411779fa2b8ee2df762e9",
+      "facts": [
+        "livy-censors-punish-shirkers",
+        "livy-rome-lives-on-credit"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.19": {
+      "date": "2026-12-28",
+      "hash": "b68bf616a0aef26e671bdeb51cad4d85a4b5b17ba8434b63a65c9fc3468bc55a",
+      "facts": [
+        "livy-casilinum-retaken"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.40": {
+      "date": "2026-12-28",
+      "hash": "2c7abdc3604d87a4fce3ae218d3562cc6ecb37df76968f9505a2022710286dcf",
+      "facts": [
+        "livy-philip-burns-his-ships",
+        "livy-philip-flees-half-dressed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.44": {
+      "date": "2026-12-28",
+      "hash": "bd3d6ffd6721a06b1b12d9ebb55f708e066f2d1af58ea429ab604138e7ab50bc",
+      "facts": [
+        "livy-fabius-dismounts-for-his-son"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says five young nobles from Tarentum, whom Hannibal had captured at Lake Trasimene or Cannae and sent home kindly, came to him at Lake Avernus and promised that their city would surrender as soon as his standards and camp were seen from it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-13",
+      "words": "quinque nobiles iuvenes ab Tarento venerunt, partim ad Trasumennum lacum, partim ad Cannas capti dimissique domos"
+    },
+    {
+      "source": "livy-latin-24-13",
+      "words": "haud ullam intercessuram moram quin in deditionem veniat urbs"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "Five prisoners he once let go come back with an offer",
+  "status": "compared",
+  "compared": {
+    "hash": "629c70642d76916a0c901129eb6b81c1cd6b87a9fe8100cc9b6a4737111bb915"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "nero-comes-too-late-at-nola",
+  "hash": "ae079116aa910f24635c73910a9dd538996411fcb540115a228f27b6a062ad55",
+  "verdict": "supported",
+  "reason": "Livy 24.17 [1]-[7]: battle at Nola, Nero not there in time; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

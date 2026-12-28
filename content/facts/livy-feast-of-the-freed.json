@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the people of Beneventum met the victors at the gates and set out tables before their doors; the freed men feasted with felt caps or white wool on their heads, some lying, some standing, and Gracchus later had the scene painted in the temple of Liberty in Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-16",
+      "words": "adparata convivia omnibus in propatulo aedium fuerant"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "pilleati aut lana alba velatis capitibus volones epulati sunt, alii accubantes, alii stantes"
+    },
+    {
+      "source": "livy-latin-24-16",
+      "words": "pingi iuberet in aede Libertatis"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "A street feast for freed slaves ends up as a painting",
+  "status": "compared",
+  "compared": {
+    "hash": "fd8cce7b80ee19bc3532b4902db143b8be58630d139bef1adb3270f505b5c81d"
+  }
+}
