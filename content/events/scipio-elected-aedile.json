@@ -1,0 +1,23 @@
+{
+  "title": "Young Scipio is elected aedile in Rome",
+  "facts": [
+    "livy-scipio-old-enough",
+    "polybius-scipio-elected-with-his-brother"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "scipio-takes-command-in-spain"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

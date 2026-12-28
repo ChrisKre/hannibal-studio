@@ -1,0 +1,30 @@
+{
+  "claim": "Livy says the captive girl was betrothed to Allucius, a leading man of the Celtiberians; Scipio gave her back untouched, added her parents' ransom gold to the dowry, and asked only that Allucius be a friend of Rome; Allucius came back within days with 1,400 picked horsemen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-50",
+      "words": "adulescenti Allucio nomen erat"
+    },
+    {
+      "source": "livy-latin-26-50",
+      "words": "amicus populo Romano sis"
+    },
+    {
+      "source": "livy-latin-26-50",
+      "words": "haec tibi a me dotalia dona accedent"
+    },
+    {
+      "source": "livy-latin-26-50",
+      "words": "cum delectis mille et quadringentis equitibus intra paucos dies ad Scipionem revertit"
+    }
+  ],
+  "hook": "Scipio gives a bride back and gains 1,400 horsemen",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-girl-given-to-her-father"
+  ],
+  "compared": {
+    "hash": "b00883ab3307f7530c2181bf801ecb6c0a4e9abe4bb9a0f13a0f10ee58233b5e"
+  }
+}

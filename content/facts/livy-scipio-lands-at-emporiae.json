@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio got ten thousand foot and a thousand horse to add to the army in Spain, sailed from the mouth of the Tiber with thirty ships of the kind called quinqueremes, landed at Emporiae and went on to Tarraco on foot",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-19",
+      "words": "decem milia militum et mille equites adduntur"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "triginta navium classe"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "Emporiis, urbe Graeca"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "Tarraconem pedibus profectus"
+    }
+  ],
+  "hook": "Thirty ships carry the young general to Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "36608ea0d57ac4b459a342d345e2caa3194921696cd0a6c07997a2418688d09c"
+  }
+}

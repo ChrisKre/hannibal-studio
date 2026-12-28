@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio had his legions run thirty stades in full arms, clean their gear the day after, then rest, then fight with covered wooden swords and buttoned javelins, and on the fifth day run again, while the fleet trained at sea and the town made weapons, like a workshop of war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-20",
+      "words": "go at the double for thirty stades in their full arms"
+    },
+    {
+      "source": "polybius-shuckburgh-10-20",
+      "words": "wooden swords covered with leather and with a button at the end"
+    },
+    {
+      "source": "polybius-shuckburgh-10-20",
+      "words": "a workshop of war"
+    }
+  ],
+  "hook": "New Carthage turns into a workshop of war",
+  "status": "compared",
+  "compared": {
+    "hash": "516c33cb21a0394ae77bc35ed1842add4a6bd6ea717a8b82d6baa8d9dae9b8bd"
+  }
+}

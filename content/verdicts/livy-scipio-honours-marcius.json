@@ -1,0 +1,9 @@
+{
+  "fact": "livy-scipio-honours-marcius",
+  "hash": "50a796ffbe85894d2eee113aaa635834ba1e64728626e5519a3bc07e3badb9e6",
+  "verdict": "supported",
+  "reason": "Livy 26.20 [1] has the praise for holding the province after two disasters, and [3] has Marcius kept beside him with such honour that he plainly feared nothing less than a rival to his glory.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

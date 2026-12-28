@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Carthaginian generals kept the news of New Carthage's fall quiet, and when that was no longer possible belittled it as one town snatched in a day, almost by theft, though they knew well how much strength they had lost with it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-51",
+      "words": "famam captae Carthaginis conpresserunt"
+    },
+    {
+      "source": "livy-latin-26-51",
+      "words": "ac prope furto unius diei urbem unam Hispaniae interceptam"
+    },
+    {
+      "source": "livy-latin-26-51",
+      "words": "haudquaquam ipsi ignari quantum sibi ad omnia virium Carthagine amissa decessisset"
+    }
+  ],
+  "hook": "Just one town, say the generals, and know better",
+  "status": "compared",
+  "compared": {
+    "hash": "00dbf621b91556a0d75255dae84a2258921439e495df4861ff86bf659f8f379b"
+  }
+}

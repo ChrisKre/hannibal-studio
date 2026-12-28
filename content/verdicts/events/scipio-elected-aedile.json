@@ -1,0 +1,8 @@
+{
+  "event": "scipio-elected-aedile",
+  "hash": "058502a0bab4a7e1b686118bcb70f72feb50f7caa628c85181aff0186928d918",
+  "verdict": "supported",
+  "reason": "Polybius 10.4-5 gives the election in the Forum, and Livy 25.2.6 (\"eo anno\") the aedileship; 213 BC is marked guessed and no passage contradicts it outright, but none states a BC year.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

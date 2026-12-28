@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says no one came forward when Rome was to elect a commander for Spain; on the day of the vote the people looked at the leading men, who looked at one another, and murmured that things were so desperate that nobody dared take the command",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-18",
+      "words": "circumspectant ora principum aliorum alios intuentium"
+    },
+    {
+      "source": "livy-latin-26-18",
+      "words": "ut nemo audeat in Hispaniam imperium accipere"
+    }
+  ],
+  "hook": "Rome needs a general for Spain, and nobody steps forward",
+  "status": "compared",
+  "compared": {
+    "hash": "c417227f802356ac7b5551118d8fe8c85179e5d89d79a42a841feb2a5f6272d1"
+  }
+}

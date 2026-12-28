@@ -1,0 +1,23 @@
+{
+  "title": "Scipio decides what happens to the captives and hostages of New Carthage",
+  "facts": [
+    "polybius-craftsmen-promised-freedom",
+    "polybius-hostages-get-gifts",
+    "polybius-wife-of-mandonius",
+    "polybius-girl-given-to-her-father",
+    "livy-allucius-gets-his-bride"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "new-carthage-falls"
+  ]
+}

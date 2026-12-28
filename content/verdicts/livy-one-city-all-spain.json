@@ -1,0 +1,8 @@
+{
+  "fact": "livy-one-city-all-spain",
+  "hash": "ba49bed29c3168b94985601f7bbe7082ea92a353d90330dfc37b02c074f3233e",
+  "verdict": "supported",
+  "reason": "Livy 26.43 [3] has \"moenia unius urbis, sed in una urbe universam ceperitis Hispaniam\", spoken to the soldiers in the camp before the city.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

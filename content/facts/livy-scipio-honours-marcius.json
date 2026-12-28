@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Scipio praised the soldiers who had held the province after two disasters, and kept Marcius beside him with such honour that he plainly feared nothing less than that someone might stand in the way of his own fame",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-20",
+      "words": "conlaudavitque milites quod duabus tantis deinceps cladibus icti provinciam obtinuissent"
+    },
+    {
+      "source": "livy-latin-26-20",
+      "words": "cum tanto honore ut facile appareret nihil minus vereri"
+    }
+  ],
+  "hook": "The new general shows he fears no rival",
+  "status": "compared",
+  "compared": {
+    "hash": "0cfc6a258e45adcaa3b1c1bd69d3ee02fd1e9a908c974b68ab7ee2f268f721bc"
+  }
+}

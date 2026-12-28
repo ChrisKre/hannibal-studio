@@ -1,0 +1,26 @@
+{
+  "title": "Scipio secretly plans to attack New Carthage",
+  "facts": [
+    "polybius-three-armies-ten-days-away",
+    "polybius-why-new-carthage",
+    "polybius-fishermen-know-the-lagoon",
+    "polybius-only-laelius-knows"
+  ],
+  "who": [
+    "scipio-africanus",
+    "laelius"
+  ],
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-lands-in-spain"
+  ],
+  "before": [
+    "new-carthage-falls"
+  ]
+}

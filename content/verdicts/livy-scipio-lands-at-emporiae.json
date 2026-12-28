@@ -1,0 +1,8 @@
+{
+  "fact": "livy-scipio-lands-at-emporiae",
+  "hash": "502cc74aac9694cc130fa2ba4931c89d14d9c607014e6eb0a14745ed85afdff6",
+  "verdict": "supported",
+  "reason": "Livy 26.19 [10]-[12] gives the ten thousand soldiers and thousand horse, thirty quinqueremes from the Tiber mouth, the landing at Emporiae and the way to Tarraco on foot.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

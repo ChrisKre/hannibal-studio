@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-three-armies-ten-days-away",
+  "hash": "6ad009b7eb1de7124d2021563111f1007428a46c6d7b9b7e1de7eecfa36e76f5",
+  "verdict": "supported",
+  "reason": "Polybius 10.7 gives the three-way split, \"none of the three were less than ten days' march from the New Town\" and the fear of a disaster like his uncle's and father's, and 10.8 says he rejected the idea.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

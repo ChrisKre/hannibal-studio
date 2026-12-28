@@ -1,0 +1,8 @@
+{
+  "fact": "livy-generals-play-down-the-loss",
+  "hash": "3b18f35d15f9697f8b3195c63bc83ff7c51b2bd75f3f5ca3f37af90961af0dc0",
+  "verdict": "supported",
+  "reason": "Livy 26.51 [11]-[12] and [14] give the suppressed news, the \"one town\" taken in one day \"prope furto\", and the generals' own knowledge of how much strength they had lost.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

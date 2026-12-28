@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Scipio prepared the attack on New Carthage all through the winter and told nobody but Gaius Laelius, who commanded the fleet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "he concealed it from all except Gaius Laelius"
+    },
+    {
+      "source": "polybius-shuckburgh-10-9",
+      "words": "who was in command of the fleet"
+    }
+  ],
+  "hook": "One man besides Scipio knows the target",
+  "status": "compared",
+  "compared": {
+    "hash": "023156daf018f9b401713ceeb4477fa2e2be75b72a06ca06a812e516e0dce4b9"
+  }
+}

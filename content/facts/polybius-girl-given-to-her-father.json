@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says young Romans brought Scipio a girl of great beauty as a present; he said that as a private man he would have welcomed no gift more, but as a general none less, and handed her to her father to marry to whichever citizen he chose",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-19",
+      "words": "they desired to present the damsel to him"
+    },
+    {
+      "source": "polybius-shuckburgh-10-19",
+      "words": "as general it was the last in the world which he could receive"
+    },
+    {
+      "source": "polybius-shuckburgh-10-19",
+      "words": "told him to bestow her in marriage on whichever of the citizens he chose"
+    }
+  ],
+  "hook": "A gift that a general cannot accept",
+  "status": "compared",
+  "disputed_by": [
+    "livy-allucius-gets-his-bride"
+  ],
+  "compared": {
+    "hash": "bcba87d2ef53583eb09f07a98ce4517f9f20ed50f2618d997885cd9e5267e289"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Scipio learnt that the Carthaginian army in Spain was split in three, and that none of the three was less than ten days' march from New Carthage; he would not fight one of them, for fear the others would come up and he would end like his father and uncle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-7",
+      "words": "the forces of the Carthaginians were divided into three"
+    },
+    {
+      "source": "polybius-shuckburgh-10-7",
+      "words": "none of the three were less than ten days’ march"
+    },
+    {
+      "source": "polybius-shuckburgh-10-7",
+      "words": "a disaster like that of his uncle Gnaeus and his father"
+    },
+    {
+      "source": "polybius-shuckburgh-10-8",
+      "words": "He therefore rejected that idea altogether"
+    }
+  ],
+  "hook": "Three armies, and none nearer than ten days' march",
+  "status": "compared",
+  "compared": {
+    "hash": "93fb888b61c05e6be157976912fc5c77917637fe92c3b5e97051ee6c418c2f8f"
+  }
+}

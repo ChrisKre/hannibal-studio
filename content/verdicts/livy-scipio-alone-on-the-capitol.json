@@ -1,0 +1,8 @@
+{
+  "fact": "livy-scipio-alone-on-the-capitol",
+  "hash": "59510af15caed1b3c81aa0c0c5cb43d17ab92cdb1e158f6674bf1f47d63a3ce2",
+  "verdict": "supported",
+  "reason": "Livy 26.19 [5]-[6] says all of it, including \"plerumque solus\" and \"per omnem vitam\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

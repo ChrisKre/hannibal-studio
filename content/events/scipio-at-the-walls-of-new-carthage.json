@@ -1,0 +1,32 @@
+{
+  "title": "Scipio camps before New Carthage and speaks to his men",
+  "facts": [
+    "polybius-seven-days-to-new-carthage",
+    "polybius-poseidon-in-a-dream",
+    "livy-one-city-all-spain"
+  ],
+  "who": [
+    "scipio-africanus",
+    "laelius"
+  ],
+  "where": {
+    "place": "new-carthage",
+    "sure": "stated",
+    "from": [
+      "polybius-seven-days-to-new-carthage"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "209",
+      "to": "209",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-plans-against-new-carthage"
+  ],
+  "before": [
+    "new-carthage-falls"
+  ]
+}

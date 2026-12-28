@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio called the children among more than three hundred hostages to him one by one, stroked their heads and told them they would soon see their parents; he gave the girls ear-rings and bracelets and the young men daggers and swords",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "who numbered more than three hundred"
+    },
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "stroking their heads told them not to be afraid"
+    },
+    {
+      "source": "polybius-shuckburgh-10-18",
+      "words": "the girls with ear-rings and bracelets, the young men with daggers and swords"
+    }
+  ],
+  "hook": "Scipio gives Carthage's hostages presents",
+  "status": "compared",
+  "compared": {
+    "hash": "32723b6c8e8945d062340eabe67425e9418253bcd37f41d79792250a5f506ad8"
+  }
+}

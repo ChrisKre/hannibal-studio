@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that from the day he put on the toga of a man Scipio did no public or private business without going to the Capitol before it, where he sat in the temple, mostly alone, and that he kept this habit all his life",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-19",
+      "words": "ex quo togam virilem sumpsit"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "in Capitolium iret ingressusque aedem consideret et plerumque solus"
+    },
+    {
+      "source": "livy-latin-26-19",
+      "words": "per omnem vitam servabat"
+    }
+  ],
+  "hook": "Before any business, Scipio sits alone in the temple",
+  "status": "compared",
+  "compared": {
+    "hash": "b41a5249150925a40983e340acc42372ae446979938432d38cf92f4b1ecc24e0"
+  }
+}
