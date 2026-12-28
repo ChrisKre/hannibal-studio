@@ -23,8 +23,8 @@
     "stones": { "course": 2.9, "length": 5.2, "joint": 0.48 }
   },
   "blocks": {
-    "about": "How a block is finished (#551). edge: the one dark line round its top, its width in pixels at 1080 and how much of the block's colour is left in it; it goes on blocks too small to carry it. signs: which blocks of a unit in close view carry its sign: every, or front (the front row; loose units without rows keep it on every block)",
-    "edge": { "width": 1.07, "tone": 0.45 }, "signs": "every"
+    "about": "How a block is finished (#551). edge: the one dark line round its top, its width in pixels at 1080 and how much of the block's colour is left in it; it goes on blocks too small to carry it",
+    "edge": { "width": 1.07, "tone": 0.45 }
   },
   "fire": {
     "about": "Fire and smoke: how fast they go, in lives a second of one flame and one puff of smoke, how many times its own radius a fire shines, and how light smoke is by evening. The tempo belongs to the slow fights (docs/features/encounters/formats.md, Tempo)",

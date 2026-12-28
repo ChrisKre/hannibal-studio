@@ -50,7 +50,7 @@ export interface Block extends Stand {
   guard?: boolean;
   /** Fallen in a battle: 0 standing, 1 lying flat, and darker the more it lies. */
   fallen?: number;
-  /** In units that keep rows: 1 in the front row, 0 behind it. Where only the front row carries the sign, this much of it shows. */
+  /** How much of its unit's sign a block shows. In units that keep rows: 1 in the front row, 0 behind it; in a marching column 1 for every block. */
   front?: number;
 }
 /** A main character's portrait square: the place of its foot on the ground and the portrait's side in metres. */
@@ -465,7 +465,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         // On the campaign map a unit covers whole mountains: it stays nearly level; only a column follows the land.
         block({ x, y, z: 0, h: hd, pitch: 0.09 * Math.cos(w) * wild }, [size[0]!, size[1]!, tall], n.side, p.mark as MarkSign, part);
         const b = blocks[blocks.length - 1]!;
-        if (!on.map && !p.each) b.front = r === 0 ? 1 : 0;
+        if (!on.map && !p.each) b.front = r === 0 ? 1 : column;
         // Its height follows once every block has found its place.
         const stand = () => {
           if (!on.map) b.y = inRow(on, b.x, b.y, size[0]!);

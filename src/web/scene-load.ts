@@ -7,23 +7,18 @@ import { notInBlocks } from "../scene/blocks.ts";
 import { type Moment, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
 import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { blockView } from "./block-view.ts";
-import type { Signs } from "./blocks.ts";
 import type { Assets } from "./frame.ts";
 import type { Stage } from "./ground.ts";
 
 /** What a page asks for in its address besides the scene: `light=day|evening|golden` draws that rung all through. */
 export interface Look {
   light?: Moment["light"]["rung"];
-  /** Which blocks of a unit carry its sign, instead of what data/block-style.json says: `signs=every|front` (#551). */
-  signs?: Signs;
 }
 const RUNGS = ["day", "evening", "golden"];
 export function lookOf(q: URLSearchParams): Look {
   const light = q.get("light");
   if (light !== null && !RUNGS.includes(light)) throw new Error(`no light "${light}": ${RUNGS.join(", ")}`);
-  const signs = q.get("signs");
-  if (signs !== null && signs !== "every" && signs !== "front") throw new Error(`no signs "${signs}": every, front`);
-  return { ...(light === null ? {} : { light: light as Look["light"] }), ...(signs === null ? {} : { signs }) };
+  return light === null ? {} : { light: light as Look["light"] };
 }
 
 const json = async <T>(url: string): Promise<T> => {
@@ -52,7 +47,6 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   const why = notInBlocks(file, stage.box.cell);
   if (why) throw new Error(why);
   const blocks = await blockView(`/stages/${file.stage}`);
-  if (look.signs) blocks.signs = look.signs;
   await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
   // The cities take their colours from the story too, also where no realms are shown.
