@@ -56,6 +56,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
+- On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 
 ## Battles
 
@@ -137,6 +138,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28g]: decisions/2026-12.md#28-december-2026-1728-what-the-owner-may-change-on-the-campaign-map-directly
 [28f]: decisions/2026-12.md#28-december-2026-1608-short-orders-for-fights-and-how-units-go
 [28e]: decisions/2026-12.md#28-december-2026-how-the-editor-is-arranged-and-what-is-built-first
 [28d]: decisions/2026-12.md#28-december-2026-no-shields-overhead-at-new-carthage
