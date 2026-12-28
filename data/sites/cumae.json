@@ -1,0 +1,14 @@
+{
+  "name": "Cumae/Kyme (Campanian)",
+  "point": [
+    14.05638,
+    40.84795
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "432808",
+    "url": "https://pleiades.stoa.org/places/432808",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

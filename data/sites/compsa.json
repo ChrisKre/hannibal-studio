@@ -1,0 +1,14 @@
+{
+  "name": "Compsa",
+  "point": [
+    15.33048,
+    40.87045
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "442550",
+    "url": "https://pleiades.stoa.org/places/442550",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
