@@ -1,0 +1,8 @@
+{
+  "event": "sempronius-goes-north",
+  "hash": "b7d4edec9f630f89063278590f5f0cac3a0148ea9913bd42f83af02c9e0b7292",
+  "verdict": "supported",
+  "reason": "Polybius 3.61.10 and 3.68.13-14 and Livy 21.51.6-7 bring the army from Lilybaeum or Sicily to Ariminum, and both name the town. The year is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

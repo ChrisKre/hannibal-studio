@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that as soon as Hannibal had won the cavalry fight, all the Celts living nearby hurried, as they had planned from the start, to become friends of the Carthaginians, to supply them and to serve in their army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-66",
+      "words": "ἅμα γὰρ τῷ γενέσθαι τὸ προτέρημα πάντες ἔσπευδον οἱ παρακείμενοι Κελτοὶ κατὰ τὴν ἐξ ἀρχῆς πρόθεσιν καὶ φίλοι γίνεσθαι καὶ χορηγεῖν καὶ συστρατεύειν τοῖς Καρχηδονίοις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-66",
+      "words": "no sooner had he gained the advantage in the cavalry engagement, than all the Celts in the vicinity hastened to fulfil their original engagement"
+    }
+  ],
+  "hook": "One won cavalry fight brings the neighbours over to Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "3d1d250f95c70115ce4d0fd830237b69e4e0ef08dc11b40cf0cce83512f6d527"
+  }
+}

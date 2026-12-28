@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy say Clastidium, where the Romans had stored corn, was handed over to Hannibal by its commander, a man from Brundisium (Livy: Dasius, bribed with four hundred gold pieces); Hannibal used the corn and did the captured garrison no harm, so as to be seen as merciful",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-69",
+      "words": "Ἀννίβας πραξικοπήσας πόλιν Κλαστίδιον, ἐνδόντος αὐτῷ τοῦ πεπιστευμένου παρὰ Ῥωμαίων, ἀνδρὸς Βρεντεσίνου, κατέσχε"
+    },
+    {
+      "source": "polybius-shuckburgh-3-69",
+      "words": "took the men whom he had captured with him, without doing them any harm, being desirous of showing by an example the policy he meant to pursue"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "ad Clastidium vicum, quo magnum frumenti numerum congesserant Romani"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "nummis aureis quadringentis, Dasio Brundisino, praefecto praesidii, corrupto traditur Hannibali Clastidium"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "ut fama clementiae in principio rerum colligeretur, nihil saevitum est"
+    }
+  ],
+  "hook": "Rome's corn store falls without a fight: Livy names the man and his price, four hundred gold pieces",
+  "status": "compared",
+  "compared": {
+    "hash": "9d7c2f410e9f6ca5944578201b3e2683058257aff686700661fb4bf17194a6b6"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "The Boii make an alliance with Hannibal",
+  "facts": [
+    "boii-ally-with-hannibal"
+  ],
+  "who": [
+    "boii",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "218-11",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "boii-revolt",
+    "ticinus-cavalry-fight"
+  ],
+  "before": [
+    "trebia-battle"
+  ],
+  "topics": [
+    "allegiance",
+    "gauls"
+  ]
+}

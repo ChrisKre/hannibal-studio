@@ -1,0 +1,22 @@
+{
+  "claim": "Livy reports from Coelius that Mago at once swam the Padus with the cavalry and the Spanish infantry, while Hannibal led the army over by fords higher up, with the elephants set in a row to break the force of the river; Livy says those who know that river will hardly believe it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-47",
+      "words": "Coelius auctor est Magonem cum equitatu et Hispanis peditibus flumen extemplo tranasse, ipsum Hannibalem per superiora Padi vada exercitum traduxisse elephantis in ordinem ad sustinendum impetum fluminis oppositis"
+    },
+    {
+      "source": "livy-latin-21-47",
+      "words": "ea peritis amnis eius vix fidem fecerint"
+    }
+  ],
+  "hook": "A row of elephants as a breakwater in the Po: Livy tells the story and does not believe it",
+  "status": "compared",
+  "disputed_by": [
+    "hannibal-bridges-the-po"
+  ],
+  "compared": {
+    "hash": "c17b30c0423554d8f0ebeca0072be36fcd3e4e18ea29bc2d009119693992791d"
+  }
+}

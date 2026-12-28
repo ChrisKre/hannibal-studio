@@ -1,0 +1,43 @@
+{
+  "claim": "Polybius and Livy say that Scipio, sure after the desertion that all the Gauls would go over, broke camp the next night before dawn (Livy: in the fourth watch) and moved to the river Trebia and its hills; the Numidians sent after him lost their time in the empty camp (Polybius: they set it on fire; Livy: they searched it for booty), so that most of the Romans were across the Trebia before they were caught",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-67",
+      "words": "ὑπὸ τὴν ἑωθινὴν ἀναζεύξας ἐποιεῖτο τὴν πορείαν ὡς ἐπὶ τὸν Τρεβίαν ποταμὸν καὶ τοὺς τούτῳ συνάπτοντας γεωλόφους"
+    },
+    {
+      "source": "polybius-greek-3-67",
+      "words": "πάντας τοὺς πέριξ Γαλάτας συμβήσεται πρὸς τοὺς Καρχηδονίους ἀπονεύειν"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "εἰς ἔρημον τὴν στρατοπεδείαν ἐμπεσόντες ταύτην ἐνεπίμπρασαν"
+    },
+    {
+      "source": "polybius-greek-3-68",
+      "words": "νῦν δʼ οἱ πλείους ἔφθασαν διαβάντες τὸν Τρεβίαν ποταμόν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-68",
+      "words": "the greater part of them got across the River Trebia in time"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "signum defectionis omnium Gallorum esse ratus"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "quarta vigilia noctis insequentis tacito agmine profectus ad Trebiam fluvium"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "ni aviditate praedae in vacua Romana castra Numidae devertissent"
+    }
+  ],
+  "hook": "The pursuers stop at an empty camp, and most of the Romans get over the river",
+  "status": "compared",
+  "compared": {
+    "hash": "5300b8327dfddd48f75c762828e5ffd4ca91d1890f7194f05b2d5c0f283df0bd"
+  }
+}

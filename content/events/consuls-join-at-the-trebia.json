@@ -1,0 +1,29 @@
+{
+  "title": "Sempronius joins Scipio",
+  "facts": [
+    "sempronius-joins-scipio"
+  ],
+  "who": [
+    "sempronius",
+    "publius-scipio",
+    "romans"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sempronius-goes-north",
+    "scipio-behind-the-trebia"
+  ],
+  "before": [
+    "trebia-battle"
+  ]
+}

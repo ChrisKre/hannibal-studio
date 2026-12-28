@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Scipio crossed the Padus, camped by Placentia, a Roman colony, and kept quiet there to heal his own wound and the other wounded; Hannibal came near on the second day after his crossing, drew up his army in full view on the third, and, when nobody came out, camped about fifty stades from the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-66",
+      "words": "ὁ δὲ Πόπλιος περαιωθεὶς τὸν Πάδον καὶ στρατοπεδεύσας περὶ πόλιν Πλακεντίαν, ἥτις ἦν ἀποικία Ῥωμαίων"
+    },
+    {
+      "source": "polybius-greek-3-66",
+      "words": "τῇ τρίτῃ παρέταξε τὴν δύναμιν ἐν συνόψει τοῖς ὑπεναντίοις"
+    },
+    {
+      "source": "polybius-greek-3-66",
+      "words": "λαβὼν περὶ πεντήκοντα στάδια τὸ μεταξὺ διάστημα τῶν στρατοπέδων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-66",
+      "words": "he was engaged in trying to heal his own wound and those of his men"
+    }
+  ],
+  "hook": "Hannibal offers battle; the Romans stay in their camp",
+  "status": "compared",
+  "compared": {
+    "hash": "f3ced6297b27e8fb9c666858f806ab03bab568457f92c541d19e11d59d4afdae"
+  }
+}

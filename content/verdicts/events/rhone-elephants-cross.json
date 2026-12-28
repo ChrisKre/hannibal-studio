@@ -1,8 +1,8 @@
 {
   "event": "rhone-elephants-cross",
-  "hash": "c8b27eafdb1bc3482f24e2bf0ed4634321864fbc4dbdc5f65ced6d9aefc5cf13",
+  "hash": "4caa052a5ea1c6fe48fc77a19429ad239a9f239adacc0b8b508e4d280e00ce84",
   "verdict": "supported",
-  "reason": "Polybius 3.42 [1] places the crossing 'κατὰ τὴν ἁπλῆν ῥύσιν, σχεδὸν ἡμερῶν τεττάρων ὁδὸν ... τῆς θαλάττης', and [11] names the elephants as the difficulty there. Polybius 3.46 [6] and Livy 21.28 [7] describe the earth-covered rafts. No time is claimed.",
+  "reason": "Polybius 3.46.1-10 tells the crossing on rafts covered with earth, and Livy 21.28.5-9 prefers this version. Polybius 3.42.1 places the crossing where the stream is single, about four days' march from the sea, and 3.42.11 links the elephants to it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

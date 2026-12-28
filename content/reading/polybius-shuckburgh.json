@@ -137,6 +137,89 @@
       ],
       "covered": [],
       "note": "Read as a witness to Livy 22.22. Bostar in danger of his life not written."
+    },
+    "3.61": {
+      "date": "2026-12-28",
+      "hash": "32527ee21cde7c703fac0f72e2e332fdfdc92340dbea5a34610f3f1ec9f8ce0c",
+      "facts": [
+        "hannibal-and-scipio-astonished",
+        "polybius-sempronius-forty-days",
+        "sempronius-recalled"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.62": {
+      "date": "2026-12-28",
+      "hash": "ad85e6d2b310cdc3f9c13ca43e6ab87aab9b7d14b8c50d833a6c7d5c6ee82fbd",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.63": {
+      "date": "2026-12-28",
+      "hash": "7c986587e3bd398516e8b89a13ff58152e78e17455731881aeabb41dd45d1f81",
+      "facts": [
+        "hannibal-win-or-die"
+      ],
+      "covered": [],
+      "note": "Read with the Greek. The speeches of both generals: only what Hannibal argues is a fact; Scipio's speech (3.64) is not written."
+    },
+    "3.64": {
+      "date": "2026-12-28",
+      "hash": "0a089dad1b67bbb48808fce87f20d2b3eae0c1421c550b72bce6ec85deb66efe",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Greek. Scipio's speech: no fact written, nothing in it that a video needs yet."
+    },
+    "3.65": {
+      "date": "2026-12-28",
+      "hash": "3f402531b4602e025a250b8584d927334e82d6959aa62df1a472f0299af60be9",
+      "facts": [
+        "ticinus-numidians-behind"
+      ],
+      "covered": [
+        "ticinus-cavalry-battle"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.66": {
+      "date": "2026-12-28",
+      "hash": "9c17795dce8392a7ffa49fe597d33b5511dfe44b7eede560b7104cb8de2e7217",
+      "facts": [
+        "celts-join-after-the-first-fight",
+        "hannibal-bridges-the-po",
+        "polybius-six-hundred-at-the-first-river",
+        "scipio-at-placentia-refuses-battle"
+      ],
+      "covered": [
+        "scipio-wounded-at-the-padus"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.67": {
+      "date": "2026-12-28",
+      "hash": "4410801c8fd8600e3d7eb7b5ec9e6347cc5f00ee0c211a8d1958091091e75e94",
+      "facts": [
+        "boii-ally-with-hannibal",
+        "celts-desert-from-the-roman-camp",
+        "scipio-moves-to-the-trebia"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.68": {
+      "date": "2026-12-28",
+      "hash": "6645591709056b227f50f15fad521762d7fdadb2b5c25db6b8dc17d48e9fd0fa",
+      "facts": [
+        "polybius-sempronius-forty-days",
+        "scipio-moves-to-the-trebia",
+        "sempronius-joins-scipio"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "fact": "prisoners-duel-before-the-army",
+  "hash": "f43a0c7ff4afe66e7dc227091bd669fad41414d89b25f6703fec6b7682db485c",
+  "verdict": "supported",
+  "reason": "Polybius 3.62 [1]-[7] and Livy 21.42 [1]-[2] give the chained captives, prizes, general consent and lots; Polybius 3.62 [4], [6] and [11] give the deliberate ill-treatment, death as release and the soldiers' pity for the living.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

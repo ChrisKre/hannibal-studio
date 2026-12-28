@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says Coelius gives the honour of saving the consul in the first cavalry fight with Hannibal to a slave, a Ligurian by birth; Livy himself would rather believe it was the son, as more authors hand down and as fame has it",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-46",
+      "words": "servati consulis decus Coelius ad servum natione Ligurem delegat. malim equidem de filio verum esse, quod et plures tradidere auctores et fama obtinuit"
+    },
+    {
+      "source": "livy-spillan-21-46",
+      "words": "Cœlius attributes the honour of saving the consul to a slave, by nation a Ligurian"
+    },
+    {
+      "source": "livy-latin-21-47",
+      "words": "hoc primum cum Hannibale proelium fuit"
+    }
+  ],
+  "hook": "Not the famous son but a slave: Livy knows the other version and says which one he would rather have true",
+  "status": "compared",
+  "disputed_by": [
+    "son-saves-father"
+  ],
+  "compared": {
+    "hash": "0168dd1a360b36a3545cae7a771cc0641d383bec8080f927184bc6a6dc3729e5"
+  }
+}
