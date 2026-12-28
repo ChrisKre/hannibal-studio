@@ -1,0 +1,9 @@
+{
+  "fact": "livy-bloody-robe-in-syracuse",
+  "hash": "8fae26a1751c7e66677a28537ca73eaa75c0dadf99adb4a3cadb656710ef9f90",
+  "verdict": "supported",
+  "reason": "Livy 24.21.4, 7 gives ride, dusk, robe, crown; 24.21.9-10 gives the temple armour.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

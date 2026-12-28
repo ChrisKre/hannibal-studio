@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Marcellus took Leontini at the first assault and had about two thousand deserters beaten and beheaded, but harmed no other people of the town or soldiers after it was taken; the troops of Syracuse, however, were told that everyone old enough to fight had been massacred",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-30",
+      "words": "primo impetu urbem expugnarent"
+    },
+    {
+      "source": "livy-latin-24-30",
+      "words": "nec quicquam puberum arbitrari superesse"
+    },
+    {
+      "source": "livy-latin-24-30",
+      "words": "verberati ac securi percussi transfugae ad duo milia hominum"
+    },
+    {
+      "source": "livy-latin-24-30",
+      "words": "Leontinorum militumque aliorum nemo post captam urbem violatus fuerat"
+    }
+  ],
+  "hook": "A false report of a massacre turns an army",
+  "status": "compared",
+  "compared": {
+    "hash": "df9967309058b70a99d338cd721f2a4697763f0cfedff3350fab1277e67c679d"
+  }
+}

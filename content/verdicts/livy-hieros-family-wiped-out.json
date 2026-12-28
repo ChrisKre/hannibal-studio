@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hieros-family-wiped-out",
+  "hash": "e5611d4e3d8b9b0e56b76c281a0c4f197a495b4d84f812f39dc1d50e5e3b86d5",
+  "verdict": "supported",
+  "reason": "Livy 24.25.7-10 gives the vote; 24.26.1-2, 12-14 gives Heraclia, daughters, late message.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

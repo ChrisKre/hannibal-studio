@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hieronymus-asks-about-cannae",
+  "hash": "31338b0df2ba9bbbdc9db34c8476abaef453420a73f168f5ca7248242bf7d774",
+  "verdict": "supported",
+  "reason": "Livy 24.6.4-5 gives renewal mission, mocking question and hardly believable reports.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

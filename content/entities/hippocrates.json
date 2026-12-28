@@ -1,0 +1,8 @@
+{
+  "kind": "person",
+  "name": "Hippocrates of Syracuse",
+  "names": {
+    "livy": "Hippocrates",
+    "polybius": "Hippocrates"
+  }
+}

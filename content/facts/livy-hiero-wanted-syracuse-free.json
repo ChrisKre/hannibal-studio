@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says it was told that Hiero, in extreme old age, wished to leave Syracuse a free city, so that his kingdom would not perish under a boy; his daughters worked against it day and night, hoping that the boy would have the name of king and their husbands the power",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-4",
+      "words": "Hiero ultima senecta voluisse dicitur liberas Syracusas relinquere"
+    },
+    {
+      "source": "livy-latin-24-4",
+      "words": "nomen regium penes puerum futurum ratae, regimen rerum omnium penes se virosque suos Adranodorum et Zoippum"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "An old king wants to free his city, his daughters do not",
+  "status": "compared",
+  "compared": {
+    "hash": "33c246a6d9415d03c45f75b79aee94c7583035522fbc73f052878d7f2a05cc37"
+  }
+}

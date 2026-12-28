@@ -1,0 +1,31 @@
+{
+  "title": "Hiero dies and a boy becomes king",
+  "facts": [
+    "livy-hiero-wanted-syracuse-free",
+    "livy-hieronymus-dressed-as-a-king",
+    "polybius-hieronymus-only-a-boy",
+    "livy-gelo-leaves-rome",
+    "polybius-gelo-obeyed-his-father"
+  ],
+  "who": [
+    "hiero",
+    "hieronymus"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "215",
+      "to": "215",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-battle"
+  ],
+  "before": [
+    "syracuse-joins-hannibal"
+  ]
+}

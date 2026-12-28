@@ -1,0 +1,30 @@
+{
+  "title": "The Roman garrison kills the people of Henna",
+  "facts": [
+    "livy-pinarius-strikes-at-henna",
+    "livy-henna-turns-sicily"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "henna",
+    "sure": "stated",
+    "from": [
+      "livy-pinarius-strikes-at-henna"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "archimedes-holds-syracuse"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

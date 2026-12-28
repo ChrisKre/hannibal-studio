@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Lucius Pinarius, commander of the Roman garrison in Henna, expected to be betrayed; he let the townspeople gather in the theatre to demand the keys, gave a signal with his toga, and his soldiers killed the unarmed crowd",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-37",
+      "words": "L. Pinarius erat, vir acer et qui plus in eo ne posset decipi quam in fide Siculorum reponeret"
+    },
+    {
+      "source": "livy-latin-24-38",
+      "words": "cum toga signum dedero"
+    },
+    {
+      "source": "livy-latin-24-39",
+      "words": "caeduntur Hennenses cavea inclusi"
+    },
+    {
+      "source": "livy-latin-24-39",
+      "words": "turbam inermem caedebant"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "A movement of the toga, and the theatre of Henna becomes a trap",
+  "status": "compared",
+  "compared": {
+    "hash": "0822b7db79616b16b0c28873a0ce9784693928882c044c5f9a76eda5f6b2bcfc"
+  }
+}

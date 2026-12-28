@@ -1,0 +1,18 @@
+{
+  "claim": "Polybius says Gelo, who lived more than fifty years, made it his highest aim to obey his father Hiero, and set neither wealth nor royal power above love and loyalty to his parents",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-8",
+      "words": "in a life of more than fifty years regarded it as the most honourable object of ambition to obey his father"
+    }
+  ],
+  "hook": "In Polybius, Hiero's son is a model of obedience",
+  "status": "compared",
+  "disputed_by": [
+    "livy-gelo-leaves-rome"
+  ],
+  "compared": {
+    "hash": "3950bc8a05cb4a197afc0f5f4ea3232157d6b11c08911053b20013931bef1eca"
+  }
+}

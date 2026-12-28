@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says an iron hand on a chain seized the bow of a ship, a lever lifted it until the ship stood on its stern, and then the hand was suddenly let go; some ships fell on their sides, some capsized, and most took in a great deal of water",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-8",
+      "words": "let down an iron hand swung on a chain"
+    },
+    {
+      "source": "polybius-shuckburgh-8-8",
+      "words": "lifted the prow and made the vessel rest upright on its stern"
+    },
+    {
+      "source": "polybius-shuckburgh-8-8",
+      "words": "many of the vessels heeled over and fell on their sides: some completely capsized"
+    }
+  ],
+  "hook": "An iron hand stands a warship on its stern",
+  "status": "compared",
+  "compared": {
+    "hash": "d7dbeed40e6b47df233c6371463d027b73813c9a6d0e493c5a8dd4c6a15a8a26"
+  }
+}

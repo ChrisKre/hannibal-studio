@@ -1,0 +1,8 @@
+{
+  "event": "syracuse-kills-the-royal-family",
+  "hash": "73ab71b72ccbaef2edbe66934d94b1f95923c085afb7c141a5e00a744142384f",
+  "verdict": "supported",
+  "reason": "Livy 24.21 sets events in Syracuse; 24.25.10 and 24.26 give killings; 214 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

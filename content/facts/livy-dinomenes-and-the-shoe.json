@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the plotters waited for Hieronymus in an empty house above a narrow street in Leontini; Dinomenes, one of his own guards, stopped as if to loosen a tight knot on his foot, held up the men behind, and the king was stabbed before help could reach him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-7",
+      "words": "liberas aedis coniurati"
+    },
+    {
+      "source": "livy-latin-24-7",
+      "words": "imminentes viae angustae"
+    },
+    {
+      "source": "livy-latin-24-7",
+      "words": "tamquam laxaret elatum pedem ab stricto nodo, moratus turbam Dinomenes tantum intervalli fecit ut, cum in praetereuntem sine armatis regem impetus fieret, confoderetur aliquot prius vulneribus quam succurri posset"
+    }
+  ],
+  "hook": "A guard stops in a narrow street, and the king is cut off",
+  "status": "compared",
+  "compared": {
+    "hash": "036240d6776ce3b8fadc94d5d1011502a606330cfc494fb194746cb6f92f9399"
+  }
+}

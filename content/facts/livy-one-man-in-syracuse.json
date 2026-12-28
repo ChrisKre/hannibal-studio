@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the assault on Syracuse would have succeeded if one man had not been there: Archimedes, a watcher of the sky and stars, who is even more admirable as an inventor of war machines that made a mockery of the enemy's huge efforts with a light touch",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-34",
+      "words": "nisi unus homo Syracusis ea tempestate fuisset"
+    },
+    {
+      "source": "livy-latin-24-34",
+      "words": "Archimedes is erat, unicus spectator caeli siderumque, mirabilior tamen inventor ac machinator bellicorum tormentorum operumque"
+    }
+  ],
+  "hook": "One man in Syracuse stops the assault",
+  "status": "compared",
+  "compared": {
+    "hash": "1f8adb3b1f24c5e1beb12263a5fe73943d65b9185c8fb2b57470de79b6d14e6d"
+  }
+}

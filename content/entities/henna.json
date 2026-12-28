@@ -1,0 +1,11 @@
+{
+  "kind": "place",
+  "name": "Henna",
+  "names": {
+    "livy": "Henna"
+  },
+  "begins": {
+    "holder": "rome",
+    "assume": "A Roman garrison held its citadel (Livy 24.37)."
+  }
+}

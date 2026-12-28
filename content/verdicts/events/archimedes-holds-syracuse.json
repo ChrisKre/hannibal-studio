@@ -1,8 +1,8 @@
 {
   "event": "archimedes-holds-syracuse",
-  "hash": "11a00af9fa5323f545337f67f52aec0c36dda87135ce521dee28e0c74398ba43",
+  "hash": "c0fc89b9018a2881c055b1974664f57de02a4126c016d6e21c73fed059433ed2",
   "verdict": "supported",
-  "reason": "Polybius 8.5 places the siege at Syracuse, with Marcellus commanding the fleet and Archimedes building the defences; 8.7 has Archimedes' engines checking Marcellus' ships. The date 214-213 is marked guessed, and nothing in the passages contradicts it.",
+  "reason": "Polybius 8.5, 8.7-8.9 and Livy 24.34 give Syracuse and repulse; guessed date uncontradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

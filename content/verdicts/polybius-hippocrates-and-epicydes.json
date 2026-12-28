@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-hippocrates-and-epicydes",
+  "hash": "670904b1e19af73e4fb17c4de14fe9542a7eecdd340afdf168f8f77b6bbc913f",
+  "verdict": "supported",
+  "reason": "Polybius 7.2 gives mission with envoys, army service, Carthage domicile, grandfather's banishment.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

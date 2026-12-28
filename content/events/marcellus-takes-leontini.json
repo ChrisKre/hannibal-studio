@@ -1,0 +1,33 @@
+{
+  "title": "Marcellus takes Leontini, and a lie runs ahead of him",
+  "facts": [
+    "livy-false-news-from-leontini",
+    "livy-cretans-shelter-the-brothers",
+    "livy-forged-letter-to-marcellus"
+  ],
+  "who": [
+    "marcellus",
+    "hippocrates",
+    "epicydes"
+  ],
+  "where": {
+    "place": "leontini",
+    "sure": "stated",
+    "from": [
+      "livy-false-news-from-leontini"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-kills-the-royal-family"
+  ],
+  "before": [
+    "syracuse-turns-on-rome"
+  ]
+}

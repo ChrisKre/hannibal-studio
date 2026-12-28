@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says Marcellus, near despair, still joked that Archimedes was using his ships to ladle water out of the sea, and that his harps had been beaten and thrown out like guests nobody had invited",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-8",
+      "words": "Archimedes was using his ships to ladle out the sea-water, but that his harps not having been invited to the party were buffeted and turned out with disgrace"
+    }
+  ],
+  "hook": "Marcellus loses to an engineer and makes a joke of it",
+  "status": "compared",
+  "compared": {
+    "hash": "f1b29b390c101412e1253baa5896624f0c7b8b0b04e72719d7cb7e19de416ec7"
+  }
+}

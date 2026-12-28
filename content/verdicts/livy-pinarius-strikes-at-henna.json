@@ -1,0 +1,8 @@
+{
+  "fact": "livy-pinarius-strikes-at-henna",
+  "hash": "9af0ccbcda72fc99a8bb52f78631c721e6da180aee370fe2e21a2066f5a202eb",
+  "verdict": "supported",
+  "reason": "Livy 24.37.3 and 37.11, 24.38.7, 24.39.1-6: distrust, assembly, keys, toga signal, unarmed crowd killed.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

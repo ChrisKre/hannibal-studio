@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that when Roman envoys came to renew the alliance, Hieronymus asked them mockingly how the battle at Cannae had gone for them, since Hannibal's envoys told hardly believable things about it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-6",
+      "words": "per ludibrium auditi dimissique sunt ab quaerente per iocum Hieronymo quae fortuna eis pugnae ad Cannas fuisset"
+    },
+    {
+      "source": "livy-latin-24-6",
+      "words": "vix credibilia enim legatos Hannibalis narrare"
+    }
+  ],
+  "hook": "A young king asks Rome's envoys how Cannae went",
+  "status": "compared",
+  "compared": {
+    "hash": "9c646e709ab6846969e503dce656be416cef335643d91768081f77e1d00fe0e5"
+  }
+}

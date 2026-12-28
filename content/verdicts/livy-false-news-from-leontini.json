@@ -1,0 +1,8 @@
+{
+  "fact": "livy-false-news-from-leontini",
+  "hash": "48d210b02c5842ff7a5c5117ca1a8ef3bae82099e1e8392a7327ca5c9b13b28f",
+  "verdict": "supported",
+  "reason": "24.30.1 and 24.30.3-9 give the assault, deserters, false report and the army's refusal.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

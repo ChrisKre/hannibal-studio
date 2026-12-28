@@ -1,0 +1,8 @@
+{
+  "event": "hiero-dies",
+  "hash": "858c2ade4000d19503082f4367f99803d22f97cf900d763a28489803e5a84397",
+  "verdict": "supported",
+  "reason": "Livy 24.4.1-7 gives death and succession; guessed Syracuse and 215 are not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

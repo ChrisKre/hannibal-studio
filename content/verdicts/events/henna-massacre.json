@@ -1,0 +1,8 @@
+{
+  "event": "henna-massacre",
+  "hash": "bbe01a1d9b19b09a686ab2a79a325a9fadfe1324e8d59eaf2c6cabfd31a7116d",
+  "verdict": "supported",
+  "reason": "Livy 24.37-39 names Henna and the Roman garrison's killing; guessed date not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

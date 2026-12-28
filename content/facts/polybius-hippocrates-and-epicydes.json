@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says Hannibal sent the brothers Hippocrates and Epicydes to Syracuse with the king's envoys; they had served in his army for some time and lived in Carthage, because their grandfather had been banished from Syracuse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-2",
+      "words": "the Syracusan Hippocrates and his younger brother Epicydes. These men had been for some time serving in Hannibal’s army, being domiciled at Carthage, owing to their grandfather having been banished from Syracuse"
+    }
+  ],
+  "hook": "Hannibal sends two brothers home to a city that banished their grandfather",
+  "status": "compared",
+  "compared": {
+    "hash": "f269e664f1b113afac49b74bc77a5456c89aa5b3e1528c3b84599eecab1a4901"
+  }
+}

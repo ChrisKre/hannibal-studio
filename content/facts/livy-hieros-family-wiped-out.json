@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the people of Syracuse voted at once to kill the whole royal family; Hiero's daughter Heraclia, whose husband had gone into exile, fled to the household altar with her two young daughters; all three were killed, and the message to spare them came just too late",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-25",
+      "words": "ut omnes regiae stirpis interficerentur"
+    },
+    {
+      "source": "livy-latin-24-26",
+      "words": "in sacrarium ad penates confugit cum duabus filiis virginibus"
+    },
+    {
+      "source": "livy-latin-24-26",
+      "words": "paulo post nuntius venit, mutatis repente ad misericordiam animis, ne interficerentur"
+    }
+  ],
+  "hook": "Mercy reaches Hiero's daughter a moment too late",
+  "status": "compared",
+  "compared": {
+    "hash": "8c0c8cee34e1fa3d4e52f34204fa9ee166bd716715275ce3c1d178c0fe3b722d"
+  }
+}

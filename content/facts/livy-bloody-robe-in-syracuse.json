@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Theodotus and Sosis raced to Syracuse on the king's horses and rode through the streets at dusk with his bloody robe and crown, calling the people to freedom and to arms; unarmed citizens took down the Gallic and Illyrian armour that Rome had given Hiero and he had hung up in the temple of Zeus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-21",
+      "words": "Theodotus et Sosis regiis equis quanto maximo cursu poterant"
+    },
+    {
+      "source": "livy-latin-24-21",
+      "words": "cum cruentam regiam vestem atque insigne capitis ostentarent, travecti per Tycham simul ad libertatem simul ad arma vocantes"
+    },
+    {
+      "source": "livy-latin-24-21",
+      "words": "spolia Gallorum Illyriorumque, dono data Hieroni a populo Romano"
+    }
+  ],
+  "hook": "At dusk two riders carry a king's bloody robe through Syracuse",
+  "status": "compared",
+  "compared": {
+    "hash": "06ffdac287cae9e42d5fec693c2698253c32202fa98ffa98c244a7f25cd62500"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that Hiero and his son Gelo had never dressed differently from other citizens, but that Hieronymus at once showed himself in purple with a diadem and armed guards, sometimes behind four white horses, and was arrogant, hard to reach and cruel",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-5",
+      "words": "nec vestis habitu nec alio ullo insigni differentes a ceteris civibus vidissent, ei conspexere purpuram ac diadema ac satellites armatos"
+    },
+    {
+      "source": "livy-latin-24-5",
+      "words": "quadrigisque etiam alborum equorum"
+    },
+    {
+      "source": "livy-latin-24-5",
+      "words": "inhumana crudelitas"
+    }
+  ],
+  "when": "215 BC",
+  "hook": "Purple, a crown and white horses: the new king of Syracuse",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-hieronymus-only-a-boy"
+  ],
+  "compared": {
+    "hash": "71011c87f7bbb304a0c1fefe36db9f123b9763574acbe94853f9822f7457b0c8"
+  }
+}

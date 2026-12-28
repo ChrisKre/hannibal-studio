@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hieronymus told the Romans he would keep the treaty if they gave back all the gold, grain and other gifts they had had from his grandfather Hiero and accepted that Sicily east of the Himera belonged to Syracuse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-7-5",
+      "words": "if the Romans would repay all the gold they had received from his grandfather Hiero"
+    },
+    {
+      "source": "polybius-shuckburgh-7-5",
+      "words": "if they would return the corn and other presents"
+    },
+    {
+      "source": "polybius-shuckburgh-7-5",
+      "words": "if they would acknowledge all Sicily east of the Himera to be Syracusan territory"
+    }
+  ],
+  "hook": "Peace, says the king, if Rome returns grandfather's presents",
+  "status": "compared",
+  "compared": {
+    "hash": "280796130d0001fa3d0e0c864122ab47c241ce6e92603667241d52600b0d93d5"
+  }
+}

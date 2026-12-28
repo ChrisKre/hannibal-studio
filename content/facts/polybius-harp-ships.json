@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius describes the harps, or sambucae, of Marcellus: two warships tied side by side carried a covered ladder four feet wide, which was pulled up by ropes from the masts and laid against the wall, with four men on a platform at its top",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-6",
+      "words": "A ladder was made four feet broad"
+    },
+    {
+      "source": "polybius-shuckburgh-8-6",
+      "words": "lashed-together vessels"
+    },
+    {
+      "source": "polybius-shuckburgh-8-6",
+      "words": "upon which stood four men"
+    },
+    {
+      "source": "polybius-shuckburgh-8-6",
+      "words": "This construction has got the name of Sambuca, or Harp"
+    }
+  ],
+  "hook": "Two ships and a ladder make a harp",
+  "status": "compared",
+  "compared": {
+    "hash": "99938e1a7a7fed1f0d001c18e3a311992388ede0e54721607965d8fcd9e33f62"
+  }
+}
