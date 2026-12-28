@@ -393,11 +393,11 @@ test("Smoke: a signal starts from nothing, rises without a jump and thins away",
   }
 });
 
-test("Block picture: the last passes take a pixel's place from its whole number, so a card that rounds a hair differently draws the same grain", () => {
+test("Block picture: the last passes read whole pixels only, so a card that rounds a hair differently draws the same picture", () => {
   const code = readFileSync(join(import.meta.dirname, "..", "src", "web", "blocks.ts"), "utf8");
   for (const name of ["HOLLOW_FS", "POST_FS"]) {
     const shader = new RegExp(`const ${name} = \`([^\`]+)\``).exec(code)![1]!;
     assert.match(shader, /gl_FragCoord/);
-    assert.doesNotMatch(shader, /varying|fract\(\s*sin/, name);
+    assert.doesNotMatch(shader, /varying|texture2D|fract\(\s*sin/, name);
   }
 });
