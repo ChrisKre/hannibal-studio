@@ -3,6 +3,7 @@
  * The id stays beside it, because the agent and the files use it.
  */
 import type { Deed } from "../scene/deeds.ts";
+import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 
 /** One of it, and several. */
@@ -51,6 +52,11 @@ export function groupName(g: Pick<Group, "element" | "side" | "for" | "count">):
 }
 
 export const DEED: Record<Deed["do"], string> = { stand: "halten", land: "landen", march: "marschieren", attack: "angreifen", fight: "kämpfen", push: "vorstoßen", give: "weichen", flee: "fliehen" };
+
+/** How several units take the bends of their way (src/scene/lead.ts). */
+export const BEND: Record<Bends, string> = { wheel: "als Reihe schwenken", file: "hintereinander", front: "Front behalten", each: "jede für sich" };
+/** The kinds of troops a unit of a fight can be drawn as. */
+export const PIECE: Record<string, string> = { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.numidians": "Numidische Reiter", "block.elephants": "Elefanten", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" };
 
 const SHOWN: Record<string, string> = { hidden: "verborgen", visible: "sichtbar", named: "mit Namen", lit: "hervorgehoben", large: "groß" };
 export const cityName = (id: string, how: string) => `${id === "*" ? "alle" : words(id)} ${SHOWN[how] ?? how}`;

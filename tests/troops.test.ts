@@ -115,6 +115,52 @@ test("Troops in Chrome: one scene goes through all looks; forwards, backwards an
   assert.equal(new Set([mass, men, blocks]).size, 3);
 });
 
+test("A shot nearer than usual: only the owner allows it; the agent may keep the yes, not give one", () => {
+  const files = { a: { ...file(), camera: [{ at: "eins", look: [0, 0], width_km: 2, nearer: "yes" }] } as unknown as SceneFile };
+  const ctx = { script: () => script };
+  const near = { at: "zwei", look: [0, 0] as [number, number], width_km: 2, nearer: "yes" };
+  assert.throws(() => applyOp(files, { op: "key", scene: "a", target: "camera", key: near }, "agent", ctx), /only the owner allows/);
+  assert.throws(() => applyOp(files, { op: "set", scene: "a", target: "camera/0", field: "nearer", value: "I say so" }, "agent", ctx), /only the owner allows/);
+  applyOp(files, { op: "set", scene: "a", target: "camera/0", field: "width_km", value: 2.5 }, "agent", ctx);
+  applyOp(files, { op: "key", scene: "a", target: "camera", key: near }, "owner", ctx);
+  assert.equal(files.a.camera.length, 2);
+});
+
+test("Editor in Chrome: a camera nearer than 4 km asks once, writes the yes, and makes the next key a cut", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject(made);
+  inScene(dir, { ...file([{ at: "eins", look: "men" }, { at: "zwei +3", look: "mass" }]), camera: [{ at: "eins", look: [0, 0], width_km: 4.5 }, { at: "zwei", seconds: 2, look: [0, 0], width_km: 5 }] } as unknown as SceneFile);
+  const { server, url } = await startStudio(dir, { keep: { push: false } });
+  servers.push(server);
+  const p = await drive(`${url}?scene=f`, { made, servers });
+  const camera = () => (JSON.parse(readFileSync(join(dir, "content", "scenes", "f.json"), "utf8")) as SceneFile).camera;
+  const click = (text: string) => p.until(text, () => p.value<boolean>(`(() => { const b = [...document.querySelectorAll("button")].find((x) => x.textContent.includes(${JSON.stringify(text)})); b?.click(); return !!b; })()`));
+  const at = (t: number) => p.value(`(() => { const s = document.querySelector("#film input"); s.value = ${t}; s.dispatchEvent(new Event("input")); })()`);
+  const closer = () => p.value(`(() => { const c = document.querySelector("#stage canvas"), r = c.getBoundingClientRect(); for (let i = 0; i < 12; i++) c.dispatchEvent(new WheelEvent("wheel", { deltaY: -120, clientX: r.x + r.width / 2, clientY: r.y + r.height / 2, bubbles: true, cancelable: true })); })()`);
+  const said = (what: RegExp) => p.until(String(what), async () => what.test(await p.value<string>(`document.querySelector("[data-subject=change]")?.textContent ?? ""`)));
+  try {
+    await at(1);
+    await closer();
+    await click("Kamera hier");
+    await said(/aus der Nähe.*Schnitt/);
+    assert.equal(camera().length, 2, "nothing is written before the yes");
+    await click("Ja, erlauben");
+    await p.until("the yes in the file", () => camera().length === 3);
+    const [, near, out] = camera();
+    assert.match(near!.nearer!, /^The owner's yes in the editor, \d+ \w+ \d{4}/);
+    assert.ok(near!.width_km < 4 && near!.locked);
+    assert.equal(out!.seconds, undefined);
+    // Where the troops are no men, no yes helps.
+    await p.until("the page after the change", () => p.value<boolean>(`studio.scene().file.camera.length === 3 && !document.querySelector("[data-subject=work]")`));
+    await at(7);
+    await closer();
+    await click("Kamera hier");
+    await said(/nur mit echten Männern/);
+    assert.equal(camera().length, 3);
+  } finally {
+    p.close();
+  }
+});
+
 /** How light each pixel of a PNG with 8 bits a channel is, 0 to 255, averaged over squares of k × k pixels. */
 function light(file: string, k: number): { w: number; v: Float64Array } {
   const b = readFileSync(file);

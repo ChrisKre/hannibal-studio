@@ -29,5 +29,10 @@ export function handEditProblems(f: SceneFile): string[] {
       if (x.locked && !backing(x)) out.push(`${list}/${list === "groups" ? x.id : i}: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)`);
     });
   }
+  // Who gives way and who breaks is an event: set by hand, it says why, or the battle's facts would seem to say it.
+  (f.battles ?? []).forEach((b, i) => {
+    for (const [list, xs] of [["ends", b.ends ?? []], ["steps", (b.steps ?? []).filter((q) => q.do === "give" || q.do === "flee")]] as const)
+      for (const x of xs) if (x.locked && !x.why?.trim()) out.push(`battles/${i}: ${x.units.join(", ")} at "${x.at}" (${list}) set by hand; say in one line why they give way or break (why)`);
+  });
   return out;
 }

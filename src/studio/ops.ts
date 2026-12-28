@@ -13,6 +13,7 @@
  * inside it, or remove it, is refused. Lock and unlock are the owner's alone.
  */
 
+import type { Battle, BattleStep, BattleUnit } from "../scene/battle.ts";
 import { place, resolve, type RouteFile, type SceneFile, type Script, timeOf, whoAndWhat, type BeatTime, beatTimes, type Pair, type Pos } from "../scene/model.ts";
 
 export type Who = "owner" | "agent";
@@ -48,6 +49,8 @@ export interface RetimeOp extends Base {
   to?: string;
   /** For a change or a sound cue that lasts until a time of the script. */
   until?: string;
+  /** When two units of a battle first touch (battles/N/meet/I). */
+  contact?: string;
   seconds?: number;
   by?: number;
 }
@@ -242,6 +245,8 @@ export function shiftTime(when: string, by: number): string {
 /** The lists whose entries are keys in time order, by path in words (`*` any group). */
 const KEYED = [/^camera$/, /^time$/, /^realms$/, /^cities$/, /^troops$/, /^moods$/, /^route\/keys$/, /^snow\/keys$/, /^groups\/\d+\/keys$/];
 const isKeyed = (path: Seg[]) => KEYED.some((r) => r.test(path.join("/")));
+/** Lists in time order: the keyed ones, and a battle's steps, of which several may begin at once. */
+const isTimed = (path: Seg[]) => isKeyed(path) || /^battles\/\d+\/steps$/.test(path.join("/"));
 
 /** Sorts a keyed list by time, stably: keys at the same time keep their order. */
 function sortKeys(list: { at: string }[], beats: BeatTime[]): void {
@@ -285,6 +290,29 @@ function shiftSpot(s: Spot, by: Pair, w: Where): Spot {
 const intentsOf = (f: SceneFile, group: string): Record<string, unknown>[] =>
   (((f as unknown as { intents?: unknown[] }).intents ?? []) as unknown[]).filter((x): x is Record<string, unknown> => isObj(x) && x.group === group);
 
+/**
+ * A battle as a whole, a unit where it starts (or lands), or where a march leads: written in metres right and ahead of the
+ * battle's middle, so the way over the map is turned into those.
+ */
+function moveInBattle(f: SceneFile, op: MoveOp, path: Seg[], t: Record<string, unknown>, w: Where): void {
+  const b = f.battles![path[1] as number]!;
+  if (!op.by) throw new Refused(`move ${op.target}: things of a battle move "by" metres`);
+  const by = op.by;
+  if (path.length === 2) return void (b.at = shiftPos(b.at, by, w));
+  const [e, n] = [Math.sin((b.ahead * Math.PI) / 180), Math.cos((b.ahead * Math.PI) / 180)];
+  const over = ([x, y]: Pair): Pair => [Math.round(x + by[0] * n - by[1] * e), Math.round(y + by[0] * e + by[1] * n)];
+  if (path[2] === "units" && path.length === 4) {
+    const u = t as unknown as BattleUnit;
+    if (Array.isArray(u.at)) return void (u.at = over(u.at));
+    if (u.at) return void (u.at = { place: shiftPos(u.at.place, by, w) });
+    for (const q of b.steps) if (q.do === "land" && q.units.includes(u.id)) q.form[q.units.indexOf(u.id)] = over(q.form[q.units.indexOf(u.id)]!);
+    return;
+  }
+  const q = t as unknown as BattleStep;
+  if (path[2] === "steps" && path.length === 4 && q.do === "march" && q.to) return void (q.to[q.to.length - 1] = over(q.to[q.to.length - 1]!));
+  throw new Refused(`move ${op.target}: this is not a thing that stands somewhere`);
+}
+
 function move(f: SceneFile, op: MoveOp, ctx: Context): void {
   if (!op.to === !op.by) throw new Refused(`move ${op.target}: give "to" (a place) or "by" (metres east and north), one of them`);
   const path = pathOf(f, op.target);
@@ -297,6 +325,7 @@ function move(f: SceneFile, op: MoveOp, ctx: Context): void {
     return [to[0] - from[0], to[1] - from[1]];
   })());
   const top = path[0];
+  if (top === "battles") return moveInBattle(f, op, path, t, w);
   if (top === "places") {
     const to = op.by ? [(t.at as Pair)[0] + op.by[0], (t.at as Pair)[1] + op.by[1]] : at(op.to!);
     t.at = [Math.round(to[0]!), Math.round(to[1]!)];
@@ -367,7 +396,8 @@ function retime(f: SceneFile, op: RetimeOp): void {
   const path = pathOf(f, op.target);
   const t = getAt(f, path) as Record<string, unknown>;
   if (!isObj(t)) throw new Refused(`retime ${op.target}: not a thing with times`);
-  const fields = ["at", "from", "to", "until"] as const;
+  // In a meeting "from" is a side, and in a march "to" is a way.
+  const fields = path[0] === "battles" && path.length === 4 ? (["at", "until", "contact"] as const) : (["at", "from", "to", "until"] as const);
   let did = false;
   for (const k of fields) {
     if (op[k] !== undefined) {
@@ -387,6 +417,11 @@ function retime(f: SceneFile, op: RetimeOp): void {
     for (const k of fields) if (typeof t[k] === "string" && op[k] === undefined) t[k] = shiftTime(t[k] as string, op.by);
     // An intention (#299): when it meets and when it fades move with it.
     if (path[0] === "intents" && path.length === 2) shiftIntent(t, op.by, false);
+    // A battle: everything that happens in it.
+    if (path[0] === "battles" && path.length === 2) {
+      const b = t as unknown as Battle;
+      for (const x of [...b.steps, ...(b.meet ?? []), ...(b.ends ?? [])] as unknown as Record<string, unknown>[]) for (const k of ["at", "until", "contact"]) if (typeof x[k] === "string") x[k] = shiftTime(x[k] as string, op.by);
+    }
     // A group: every key and every span afloat moves with it.
     if (path[0] === "groups" && path.length === 2) {
       for (const k of t.keys as { at: string }[]) k.at = shiftTime(k.at, op.by);
@@ -396,7 +431,7 @@ function retime(f: SceneFile, op: RetimeOp): void {
     }
     did = true;
   }
-  if (!did) throw new Refused(`retime ${op.target}: give at, from, to, until, seconds or by`);
+  if (!did) throw new Refused(`retime ${op.target}: give at, from, to, until, contact, seconds or by`);
 }
 
 function replace(f: SceneFile, op: ReplaceOp): string[] {
@@ -487,7 +522,7 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
       retime(g, op);
       const path = pathOf(g, op.target);
       const parent = path.slice(0, -1);
-      if (isKeyed(parent)) sortKeys(getAt(g, parent) as { at: string }[], beats);
+      if (isTimed(parent)) sortKeys(getAt(g, parent) as { at: string }[], beats);
       if (path[0] === "groups" && path.length === 2) sortKeys((getAt(g, path) as { keys: { at: string }[] }).keys, beats);
       break;
     }
@@ -521,12 +556,14 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
     case "add": {
       // A list the scene does not have yet is made on the first add.
       if (OPTIONAL_LISTS.includes(op.target) && !(op.target in g)) (g as unknown as Record<string, unknown[]>)[op.target] = [];
+      const inBattle = /^battles\/([\w-]+)\/(steps|meet|ends)$/.exec(op.target);
+      if (inBattle) (getAt(g, pathOf(g, `battles/${inBattle[1]}`)) as Record<string, unknown>)[inBattle[2]!] ??= [];
       const path = pathOf(g, op.target);
       const list = getAt(g, path);
       if (!Array.isArray(list)) throw new Refused(`add ${op.target}: not a list`);
       if (op.index !== undefined && !(Number.isInteger(op.index) && op.index >= 0 && op.index <= list.length)) throw new Refused(`add ${op.target}: no place ${op.index} in a list of ${list.length}`);
       list.splice(op.index ?? list.length, 0, clone(op.value));
-      if (isKeyed(path)) sortKeys(list as { at: string }[], beats);
+      if (isTimed(path)) sortKeys(list as { at: string }[], beats);
       break;
     }
     case "remove": {
@@ -609,6 +646,17 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lo
     throw e instanceof Refused ? e : new Refused(`${op.op}: ${(e as Error).message}`);
   }
   const changes = Object.keys(work).flatMap((id) => diff(id, before[id], work[id]));
+  // `nearer` is the owner's yes to one shot; no agent gives it or words it anew.
+  const allowed = (f: SceneFile) => (f.camera ?? []).flatMap((k) => (k.nearer ? [k.nearer] : [])).sort();
+  if (who === "agent")
+    for (const id of Object.keys(work)) {
+      const had = allowed(before[id]!);
+      for (const yes of allowed(work[id]!)) {
+        const i = had.indexOf(yes);
+        if (i < 0) throw new Refused(`${op.op} ${id}: only the owner allows a shot nearer than usual ("nearer")`);
+        had.splice(i, 1);
+      }
+    }
   if (who === "agent")
     for (const c of changes) {
       const by = lockedBy(before[c.scene], c.path, c.old);

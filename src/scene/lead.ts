@@ -50,14 +50,17 @@ const clamp = (v: number, most: number) => Math.max(-most, Math.min(most, v));
 
 /** The place `s` metres back along a trail and the heading there; past its end it goes straight on. */
 export function alongTrail(trail: Pair[], s: number, h: number): { at: Pair; h: number } {
+  let from: [Pair, Pair] | null = null;
   for (let i = 0; i + 1 < trail.length; i++) {
-    const [a, b] = [trail[i]!, trail[i + 1]!];
+    const a = trail[i]!;
+    const b = trail[i + 1]!;
     const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
     if (d < 1e-6) continue;
-    h = headingTo(a[0] - b[0], a[1] - b[1]);
-    if (s <= d) return { at: [a[0] + ((b[0] - a[0]) * s) / d, a[1] + ((b[1] - a[1]) * s) / d], h };
+    if (s <= d) return { at: [a[0] + ((b[0] - a[0]) * s) / d, a[1] + ((b[1] - a[1]) * s) / d], h: headingTo(a[0] - b[0], a[1] - b[1]) };
     s -= d;
+    from = [a, b];
   }
+  if (from) h = headingTo(from[0][0] - from[1][0], from[0][1] - from[1][1]);
   const [end, f] = [trail[trail.length - 1]!, dir(h)];
   return { at: [end[0] - f[0] * s, end[1] - f[1] * s], h };
 }

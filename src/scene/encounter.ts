@@ -5,7 +5,7 @@
  * line sways, where along it blocks fall and which way they flee. A step the scene writes itself wins.
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
-import { type Battle, type BattleStep, type BattleUnit, type Film, LENGTH, rides, type Side, workOut } from "./battle.ts";
+import { type Battle, type BattleStep, type BattleUnit, type Film, LENGTH, rides, type Runs, type Side, workOut } from "./battle.ts";
 import { H, pieceOf } from "./blocks.ts";
 import { type Pair, place, type Scene, timeOf } from "./model.ts";
 
@@ -21,6 +21,7 @@ export interface Meet {
   pace?: "walk" | "charge";
   /** Horse usually rides off, gathers and strikes again. True where a fact says that it stayed, as at Cannae. */
   stays?: true;
+  locked?: boolean;
 }
 export interface End {
   units: string[];
@@ -30,6 +31,9 @@ export interface End {
   ways?: Pair[][];
   /** The ones who fought them go after them a little. */
   follow?: true;
+  /** Why the owner has it so, where he set it by hand. */
+  why?: string;
+  locked?: boolean;
 }
 
 /** Refuses meetings that cannot be read, with a sentence that says why. */
@@ -287,14 +291,14 @@ export function stepsOf(s: Scene, b: Battle, sooner: readonly number[] = [], fir
 const touchOf = (film: Film, m: Meet) => Math.min(...film.touched.filter((q) => (m.units.includes(q.unit) && m.on.includes(q.foe)) || (m.on.includes(q.unit) && m.units.includes(q.foe))).map((q) => q.t));
 
 /** Works a battle out. Where it says who meets whom, each meeting is moved until they touch at their second. */
-export function ordered(s: Scene, b: Battle): Film {
-  if (!b.meet?.length) return workOut(s, b);
+export function ordered(s: Scene, b: Battle, runs: Runs = []): Film {
+  if (!b.meet?.length) return workOut(s, b, Infinity, runs);
   const time = (w: string) => timeOf(w, s.beats);
   const sooner = b.meet.map(() => 0);
   const end = Math.max(...b.meet.map((m) => time(m.contact))) + 3;
   let made = stepsOf(s, b, sooner);
   for (let round = 0; round < 4; round++) {
-    const film = workOut(s, { ...b, steps: made.steps }, end);
+    const film = workOut(s, { ...b, steps: made.steps }, end, runs);
     const late = b.meet.map((m) => {
       const t = touchOf(film, m);
       return t === Infinity ? 3 : t - time(m.contact);
@@ -306,7 +310,7 @@ export function ordered(s: Scene, b: Battle): Film {
     if (JSON.stringify(next.steps) === JSON.stringify(made.steps)) break;
     made = next;
   }
-  let film = workOut(s, { ...b, steps: made.steps });
+  let film = workOut(s, { ...b, steps: made.steps }, Infinity, runs);
   // As many fall as the order says, whatever the version: who found no foe any more falls in the first bout.
   const first = new Map<string, number>();
   for (let round = 0; round < 3 && film.spared.length; round++) {
@@ -314,7 +318,7 @@ export function ordered(s: Scene, b: Battle): Film {
     const next = stepsOf(s, b, sooner, first);
     if (JSON.stringify(next.steps) === JSON.stringify(made.steps)) break;
     made = next;
-    film = workOut(s, { ...b, steps: made.steps });
+    film = workOut(s, { ...b, steps: made.steps }, Infinity, runs);
   }
   const early = b.meet.flatMap((m) => {
     const t = touchOf(film, m);

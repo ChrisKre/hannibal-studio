@@ -31,6 +31,8 @@ export interface BattleUnit {
   at?: Pair | { place: Pos };
   /** Degrees from the battle's `ahead`, clockwise: 0 looks ahead, 180 back. */
   facing?: number;
+  /** Changed by the owner's hand. */
+  locked?: boolean;
   /** It begins as a column: the places it came by, from its front back; or true, along the scene's route when it stands on it, else straight behind it. */
   column?: true | Pair[];
 }
@@ -38,6 +40,9 @@ interface StepOf {
   at: string;
   /** Which units do it. */
   units: string[];
+  /** Why the owner has it so, where he set it by hand. */
+  why?: string;
+  locked?: boolean;
 }
 export type BattleStep = StepOf &
   (
@@ -179,6 +184,16 @@ export const LENGTH = PIECES["block.foot"]!.block[0]! * tempo.unit_m;
 export const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
 export const tempoOf = (u: { piece: string }) => (rides(u.piece) ? { ...tempo, ...tempo.horse } : { ...tempo, mill: 0.1 });
 
+/** How a unit's blocks stand: a block's length, the way from one to the next (behind, beside) and a block's own size, in metres. */
+export function spacing(piece: string, free: boolean): { L: number; gap: Pair; block: Pair } {
+  const p = PIECES[piece]!;
+  const block: Pair = [p.block[0]! * tempo.unit_m, p.block[1]! * tempo.unit_m];
+  /** From one block in line to the next, in blocks. */
+  const room = free ? 1.17 : 1.12;
+  // In a fight the lines close up to the foot's distance, whatever the unit's own is.
+  return { L: block[0], gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [room * block[0], room * block[1]], block };
+}
+
 interface Man {
   id: number;
   u: Unit;
@@ -301,28 +316,111 @@ function roomInCircles(up: Man[], widest: number, L: number): void {
         (p.x -= dx * by), (p.y -= dy * by), (q.x += dx * by), (q.y += dy * by);
       }
 }
+/** Are two blocks nearer to each other than this? Most are far apart, which two differences tell. */
+const closer = (p: Man, q: Man, than: number) => Math.abs(p.x - q.x) < than && Math.abs(p.y - q.y) < than && Math.hypot(p.x - q.x, p.y - q.y) < than;
 /** Half a block's length and width, with a little room round it. */
 const half = (m: Man): Pair => [0.525 * m.u.L, (0.525 * m.u.L * PIECES[m.u.piece]!.block[1]!) / PIECES[m.u.piece]!.block[0]!];
-/** Moves two blocks apart when they stand in one another, corners and all: along the way on which they cross least. */
-function part(p: Man, q: Man): void {
-  const [dx, dy] = [q.x - p.x, q.y - p.y];
-  const [a, b] = [half(p), half(q)];
-  let [least, nx, ny] = [Infinity, 0, 0];
-  for (const h of [p.h, p.h + Math.PI / 2, q.h, q.h + Math.PI / 2]) {
-    const [x, y] = dir(h);
-    const reach = (e: Pair, g: number) => e[0] * Math.abs(Math.cos(g - h)) + e[1] * Math.abs(Math.sin(g - h));
-    const d = dx * x + dy * y;
-    const over = reach(a, p.h) + reach(b, q.h) - Math.abs(d);
-    if (over <= 0) return;
-    if (over < least) [least, nx, ny] = [over, d < 0 ? -x : x, d < 0 ? -y : y];
-  }
+/** What `part` asks of each block again and again while the blocks of one frame make room: they do not turn meanwhile. */
+interface Square {
+  m: Man;
+  /** Half its sides, and how far its corners reach. */
+  a: Pair;
+  r: number;
+  /** Its two ways, along and across, and how much of itself lies on the second. */
+  h2: number;
+  x1: number;
+  y1: number;
+  x2: number;
+  y2: number;
+  self: number;
+}
+const squareOf = (m: Man): Square => {
+  const a = half(m);
+  const h2 = m.h + Math.PI / 2;
+  return { m, a, r: Math.hypot(a[0], a[1]), h2, x1: Math.cos(m.h), y1: -Math.sin(m.h), x2: Math.cos(h2), y2: -Math.sin(h2), self: a[0] * Math.abs(Math.cos(m.h - h2)) + a[1] * Math.abs(Math.sin(m.h - h2)) };
+};
+const across = (a: Pair, turned: number) => a[0] * Math.abs(Math.cos(turned)) + a[1] * Math.abs(Math.sin(turned));
+/**
+ * Moves two blocks apart when they stand in one another, corners and all: along the way on which they cross least. False
+ * when they do not. It runs millions of times for one battle, so it reckons nothing twice; the order of its sums is part
+ * of the film, which must stay the same to the last bit.
+ */
+function part(s: Square, z: Square): boolean {
+  const [p, q] = [s.m, z.m];
+  const dx = q.x - p.x;
+  const dy = q.y - p.y;
+  const far = s.r + z.r + 1e-3;
+  if (dx * dx + dy * dy > far * far) return false;
+  const turned = p.h - q.h;
+  let d = dx * s.x1 + dy * s.y1;
+  let least = s.a[0] + across(z.a, turned) - Math.abs(d);
+  if (least <= 0) return false;
+  let nx = d < 0 ? -s.x1 : s.x1;
+  let ny = d < 0 ? -s.y1 : s.y1;
+  d = dx * s.x2 + dy * s.y2;
+  let over = s.self + across(z.a, q.h - s.h2) - Math.abs(d);
+  if (over <= 0) return false;
+  if (over < least) (least = over), (nx = d < 0 ? -s.x2 : s.x2), (ny = d < 0 ? -s.y2 : s.y2);
+  d = dx * z.x1 + dy * z.y1;
+  over = across(s.a, turned) + z.a[0] - Math.abs(d);
+  if (over <= 0) return false;
+  if (over < least) (least = over), (nx = d < 0 ? -z.x1 : z.x1), (ny = d < 0 ? -z.y1 : z.y1);
+  d = dx * z.x2 + dy * z.y2;
+  over = across(s.a, p.h - z.h2) + z.self - Math.abs(d);
+  if (over <= 0) return false;
+  if (over < least) (least = over), (nx = d < 0 ? -z.x2 : z.x2), (ny = d < 0 ? -z.y2 : z.y2);
   const by = 0.3 * least;
-  (p.x -= nx * by), (p.y -= ny * by), (q.x += nx * by), (q.y += ny * by);
+  p.x -= nx * by;
+  p.y -= ny * by;
+  q.x += nx * by;
+  q.y += ny * by;
+  return true;
 }
 
 const COLUMN_FILES = 2;
-/** `stop`: no further than this second, to see when they touch. */
-export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
+/** Everything a battle carries from one frame to the next. */
+interface State {
+  units: Map<string, Unit>;
+  men: Man[];
+  leads: Map<Lead, Unit[]>;
+  reached: Set<string>;
+  touched: Film["touched"];
+  problems: string[];
+  deaths: { t: number; units: Unit[] }[];
+  spared: string[];
+  landings: { t: number; group: string; mark: number; want: { u: Unit; rank: number; file: number }[] }[];
+  clash: Pair | null;
+}
+/** A battle worked out before, with its state now and then on the way. */
+interface Run {
+  key: string;
+  steps: { t: number; text: string }[];
+  frames: Float32Array[];
+  /** The state just before frame `k`; `done`: how many steps had begun by `t0`, the second of the frame before. Never changed: who goes on from it takes a copy. */
+  states: { k: number; t0: number; done: number; state: State }[];
+}
+/**
+ * Runs of battles to go on from. Until the first step that differs, two runs of the same units are the same to the last
+ * bit, so only the rest is worked out. The caller keeps the list as long as he wants to use it.
+ */
+export type Runs = Run[];
+const STATE_EVERY = 30;
+const RUNS_KEPT = 12;
+/** The run that is the same as this one for longest, and the state to go on from. */
+function onward(runs: Runs, key: string, steps: Run["steps"]): { run: Run; at: Run["states"][number] } | null {
+  let best: { run: Run; at: Run["states"][number] } | null = null;
+  for (const run of runs) {
+    if (run.key !== key) continue;
+    let same = 0;
+    while (same < steps.length && same < run.steps.length && steps[same]!.text === run.steps[same]!.text) same++;
+    const at = run.states.findLast((x) => x.done <= same && (same >= steps.length || steps[same]!.t > x.t0) && (same >= run.steps.length || run.steps[same]!.t > x.t0));
+    if (at && at.k > (best?.at.k ?? 0)) best = { run, at };
+  }
+  return best;
+}
+
+/** `stop`: no further than this second, to see when they touch. `runs`: earlier runs to go on from; this one is added. */
+export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): Film {
   const V = b.version ?? 0;
   const free = b.version !== undefined;
   /** Chance as this version has it; without a version, the one of every battle so far. */
@@ -337,8 +435,6 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const here = ([a, d]: Pair): Pair => [o[0] + a * A[0] + d * D[0], o[1] + a * A[1] + d * D[1]];
   const facing = (deg: number | undefined) => ahead + ((deg ?? 0) * Math.PI) / 180;
   const L = LENGTH;
-  /** From one block in line to the next, in blocks. */
-  const room = free ? 1.17 : 1.12;
   const men: Man[] = [];
   const problems: string[] = [];
   const touched: Film["touched"] = [];
@@ -508,12 +604,10 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   for (const g of b.units) {
     const group = s.file.groups.find((q) => q.id === g.group)!;
     const piece = g.piece ?? pieceOf(group.element!, group.side!);
-    // In a fight the lines close up to the foot's distance, whatever the unit's own is.
-    const p = PIECES[piece]!;
-    const size = p.block[0]! * tempo.unit_m;
+    const { L: size, gap } = spacing(piece, free);
     const at = !g.at ? o : Array.isArray(g.at) ? here(g.at) : place(s.route, g.at.place, s.named);
     const on = g.at && !Array.isArray(g.at) && typeof g.at.place === "object" && "route" in g.at.place ? g.at.place : null;
-    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [room * size, room * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
+    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap, files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
     units.set(g.id, u);
     if (g.column) {
       u.trail = [at, ...(Array.isArray(g.column) ? g.column.map(here) : on ? routeWay(on.route, 0, u.across) : [])];
@@ -646,8 +740,26 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   let clash: Pair | null = null;
   const frames: Float32Array[] = [];
   const last = Math.ceil((Math.min(until, stop) - from) * FPS);
-  for (let k = 0; k <= last + 1; k++) {
+  const run: Run = { key: runKey(s, b), steps: steps.map(({ q, t }) => ({ t, text: JSON.stringify(q) })), frames, states: [] };
+  const before = onward(runs, run.key, run.steps);
+  if (before) {
+    const { at, run: old } = before;
+    // One copy of all of it, so that who is the same in two places stays the same.
+    const c = structuredClone(at.state);
+    for (const [mine, its] of [[units, c.units], [leads, c.leads]] as [Map<unknown, unknown>, Map<unknown, unknown>][]) {
+      mine.clear();
+      for (const [k, v] of its) mine.set(k, v);
+    }
+    for (const id of c.reached) reached.add(id);
+    for (const [mine, its] of [[men, c.men], [touched, c.touched], [problems, c.problems], [deaths, c.deaths], [spared, c.spared], [landings, c.landings]] as [unknown[], unknown[]][]) mine.splice(0, mine.length, ...its);
+    clash = c.clash;
+    steps.splice(0, at.done);
+    frames.push(...old.frames.slice(0, at.k));
+    run.states.push(...old.states.filter((x) => x.k <= at.k));
+  }
+  for (let k = before?.at.k ?? 0; k <= last + 1; k++) {
     const t = from + k / FPS;
+    if (k && k % STATE_EVERY === 0 && k !== before?.at.k) run.states.push({ k, t0: from + (k - 1) / FPS + 1e-6, done: run.steps.length - steps.length, state: structuredClone<State>({ units, men, leads, reached, touched, problems, deaths, spared, landings, clash }) });
     const dt = 1 / FPS;
     now = t;
     while (steps.length && steps[0]!.t <= t + 1e-6) begin(steps.shift()!.q, t);
@@ -671,7 +783,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
       const { units: us } = deaths.shift()!;
       const later = () => us.some((u) => u.broke === Infinity) && (deaths.push({ t: t + 0.25, units: us }), deaths.sort((p, q) => p.t - q.t));
       // Whoever has a foe before him falls first: in a wide line the ends may have none.
-      const faced = (m: Man) => men.some((q) => q.u.side !== m.u.side && q.died === Infinity && q.born <= t && Math.hypot(q.x - m.x, q.y - m.y) < (m.u.trail ? 1.7 : 2.4) * L);
+      const faced = (m: Man) => men.some((q) => closer(q, m, (m.u.trail ? 1.7 : 2.4) * L) && q.u.side !== m.u.side && q.died === Infinity && q.born <= t);
       const front = us.flatMap((u) => (u.trail || u.sided !== undefined ? u.files.flatMap((f) => f.map((m) => [m])) : u.files).filter((f) => f.length && f[0]!.died === Infinity && f[0]!.born <= t && t - f[0]!.hit > 1.6).map((f) => ({ m: f[0]!, n: f.length + 1.4 * R(f[0]!.id, k) - (u.spot === undefined ? 0 : 1.5 * Math.abs((2 * f[0]!.file) / Math.max(1, u.files.length - 1) - 1 - u.spot)) - (faced(f[0]!) ? 0 : 99) })));
       // (In a column every block is a front.) Everyone in front has just struck: it falls a moment later.
       if (!front.length) {
@@ -841,7 +953,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
           let hd = u.trail ? inColumn(u, i * u.gap[0]).h : u.lead ? beside(u.lead.l, u.lead.off, u.lead.back + i * u.gap[0], now, L).h : u.h;
           // In a column whoever has a foe beside him turns to him.
           if (u.trail || u.sided !== undefined) {
-            const foe = men.reduce<Man | null>((p, q) => (q.u.side !== u.side && q.died === Infinity && q.born <= t && Math.hypot(q.x - m.x, q.y - m.y) < Math.min(2.2 * L, p ? Math.hypot(p.x - m.x, p.y - m.y) : Infinity) ? q : p), null);
+            let [foe, near]: [Man | null, number] = [null, 2.2 * L];
+            for (const q of men) if (closer(q, m, near) && q.u.side !== u.side && q.died === Infinity && q.born <= t) [foe, near] = [q, Math.hypot(q.x - m.x, q.y - m.y)];
             if (foe) hd = headingTo(foe.x - m.x, foe.y - m.y);
           }
           if (t >= m.flees && m.way) {
@@ -875,13 +988,21 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     // Two squares cannot touch past the sum of their half diagonals.
     const reach = 1.5 * widest;
     if (!free) roomInCircles(up, widest, L);
-    else for (let round = 0; round < 8; round++)
-      for (let i = 0; i < up.length; i++)
-        for (let j = i + 1; j < up.length && up[j]!.x - up[i]!.x < reach; j++) if (Math.abs(up[j]!.y - up[i]!.y) < reach) part(up[i]!, up[j]!);
+    else {
+      const all = up.map(squareOf);
+      // Once nobody stands in anybody, another round would change nothing.
+      for (let round = 0, moved = true; round < 8 && moved; round++) {
+        moved = false;
+        for (let i = 0; i < all.length; i++) {
+          const p = all[i]!;
+          for (let j = i + 1; j < all.length && all[j]!.m.x - p.m.x < reach; j++) if (Math.abs(all[j]!.m.y - p.m.y) < reach && part(p, all[j]!)) moved = true;
+        }
+      }
+    }
     // Blows: whoever has a foe before him strikes, each at his own slow beat; the one struck is shaken.
     for (const m of up) {
       if (t < m.next || t >= m.flees) continue;
-      const foe = up.find((q) => q.u.side !== m.u.side && Math.hypot(q.x - m.x, q.y - m.y) < 0.75 * L + (m.u.L + q.u.L) / 2);
+      const foe = up.find((q) => q.u.side !== m.u.side && closer(q, m, 0.75 * L + (m.u.L + q.u.L) / 2));
       if (foe) {
         m.hit = t;
         const [lo, hi] = tempoOf(m.u).strike.every as Pair;
@@ -902,6 +1023,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
     }
     frames.push(x);
   }
+  runs.push(run);
+  if (runs.length > RUNS_KEPT) runs.shift();
   for (const q of b.steps) if (q.do === "attack") for (const id of q.units) if (!reached.has(id)) problems.push(`${id} never reaches its foe: begin its attack earlier, or let it start nearer`);
   if (free && stop === Infinity) {
     for (const d of deaths) spared.push(d.units[0]!.id);
@@ -913,18 +1036,29 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
 /** Worked out once for each battle as it stands: the editor resolves a scene again after every change, most of which leave its battles alone. */
 const films = new Map<string, Film>();
 const kept = new WeakMap<Scene, Film[]>();
+/** What a battle's film follows from. Its reasons and locks are not among it. */
+function filmKey(s: Scene, b: Battle): string {
+  const boats = new Set(b.steps.flatMap((q) => (q.do === "land" ? q.from : [])));
+  const plain = JSON.stringify(b, (k, v: unknown) => (["why", "locked", "facts", "assume"].includes(k) ? undefined : v));
+  return JSON.stringify([plain, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
+}
+/** What a run rests on besides its steps; whoever lands counts with his boats. */
+const runKey = (s: Scene, b: Battle) => filmKey(s, { ...b, steps: b.steps.filter((q) => q.do === "land"), meet: undefined, ends: undefined, losses: undefined } as unknown as Battle);
+/** Takes over a film worked out somewhere else, for the battle of that number. */
+export function keepFilm(s: Scene, battle: number, film: Film): void {
+  if (films.size > 7) films.delete(films.keys().next().value!);
+  films.set(filmKey(s, s.file.battles[battle]!), film);
+}
+/** The battles that still have to be worked out: seconds of work, which the editor does beside the page. */
+export const filmsMissing = (s: Scene): number[] => s.file.battles.flatMap((b, i) => (kept.has(s) || films.has(filmKey(s, b)) ? [] : [i]));
+/** `runs`: what the caller keeps from the times before, so that a small change is quick. */
+export const filmOf = (s: Scene, battle: number, runs?: Runs): Film => ordered(s, s.file.battles[battle]!, runs);
 export function battleFilms(s: Scene): Film[] {
   const known = kept.get(s);
   if (known) return known;
-  const all = s.file.battles.map((b) => {
-    const boats = new Set(b.steps.flatMap((q) => (q.do === "land" ? q.from : [])));
-    const key = JSON.stringify([b, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
-    let film = films.get(key);
-    if (!film) {
-      film = ordered(s, b);
-      if (films.size > 7) films.delete(films.keys().next().value!);
-      films.set(key, film);
-    }
+  const all = s.file.battles.map((b, i) => {
+    const film = films.get(filmKey(s, b)) ?? filmOf(s, i);
+    keepFilm(s, i, film);
     return film;
   });
   kept.set(s, all);

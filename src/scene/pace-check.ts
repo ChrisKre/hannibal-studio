@@ -7,8 +7,10 @@
  * time, and it fades in where it arrives (docs/style.md "Pace").
  */
 import { battleProblems } from "./battle.ts";
+import { crowded } from "./unit-hand.ts";
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
-import { type Moment, momentOf, type Scene, timeOf } from "./model.ts";
+import { type Moment, momentOf, type Scene } from "./model.ts";
+import { type NearSpot, nearSpots } from "./near-shot.ts";
 import { STEP } from "./ground-check.ts";
 import { shownSpans } from "./shown.ts";
 
@@ -69,24 +71,14 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
  * A shot in real men may be nearer if its camera key says who allowed it (`nearer`).
  */
 export function nearFights(s: Scene, step = 0.5): string[] {
-  const keys = s.file.camera.map((k) => ({ from: timeOf(k.at, s.beats), allowed: Boolean(k.nearer) }));
-  return s.file.battles.flatMap((b) => {
-    const [from, until] = [timeOf(b.from, s.beats), b.until === undefined ? s.seconds : timeOf(b.until, s.beats)];
-    let near = { km: Infinity, t: from };
-    for (const [a, e] of shownSpans(s))
-      for (let t = Math.max(a, from); t < Math.min(e, until); t += step) {
-        const m = momentOf(s, t);
-        if (m.troops === "men" && keys.filter((k) => k.from <= t).at(-1)?.allowed) continue;
-        const km = (m.view.mpu * UW) / 1000;
-        if (km < near.km - 1e-6) near = { km, t };
-      }
-    return near.km < tempo.nearest_km - 0.01 ? [`battle ${b.id} is seen from too near: the picture is ${near.km.toFixed(1)} km wide at ${near.t.toFixed(1)} s, at least ${tempo.nearest_km} km (docs/style.md)`] : [];
-  });
+  const nearest = new Map<string, NearSpot>();
+  for (const x of nearSpots(s, step)) if (x.km < (nearest.get(x.battle)?.km ?? Infinity) - 1e-6) nearest.set(x.battle, x);
+  return [...nearest.values()].map((x) => `battle ${x.battle} is seen from too near: the picture is ${x.km.toFixed(1)} km wide at ${x.t.toFixed(1)} s, at least ${tempo.nearest_km} km (docs/style.md)`);
 }
 
 /** The spans as sentences: which group, when, how fast, and in which beat; and what a battle promises but does not do in its time. */
 export function paceProblems(s: Scene, spans: PaceSpan[], max = PACE.max): string[] {
   const beatAt = (t: number) => s.beats.find((b) => t >= b.start && t < b.end)?.id ?? s.beats.at(-1)?.id;
-  return [...battleProblems(s), ...spans.map((sp) =>
+  return [...battleProblems(s), ...crowded(s), ...spans.map((sp) =>
     `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${max}. Give the move more seconds, or fade the group out and in where it arrives`)];
 }
