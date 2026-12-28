@@ -10,10 +10,9 @@ import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads,
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
-import { BlockRenderer } from "./blocks.ts";
+import { BlockRenderer, type Signs } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
-import { UX } from "../scene/ux.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -60,6 +59,13 @@ export class BlockView {
   /** The campaign map, whose cities carry their names. */
   readonly map: boolean;
   readonly drawer: string;
+  /** Which blocks of a unit carry its sign, until the owner has picked (#551). */
+  get signs(): Signs {
+    return this.r.signs;
+  }
+  set signs(s: Signs) {
+    this.r.signs = s;
+  }
   /** Whether the campaign map writes its cities' names: not behind a card's large letters. */
   named = true;
   /** How many times finer the picture is drawn before it is made smaller. */
@@ -183,7 +189,7 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     ctx.restore();
-    if (!UX.crop) credit(ctx, u);
+    credit(ctx, u);
   }
 
   /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/features/campaign-map/README.md). */

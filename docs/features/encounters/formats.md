@@ -22,7 +22,7 @@ Decided by the owner on 26, 27 and 28 December 2026 ([decisions](../../decisions
 | Elephants | 4 large blocks with tusks | Heavily, push others aside | [livy-column-order](../../../content/facts/livy-column-order.json) |
 | Baggage | Small crates in a long line | Cannot fight | [column-attacked](../../../content/facts/column-attacked.json) |
 | Legion | 9 groups of 4 with gaps, like a chessboard | In groups; gaps close in the fight | Cannae was deeper than usual: [maniples-deeper-than-usual](../../../content/facts/maniples-deeper-than-usual.json) |
-| Gauls | As foot, uneven rows and heights | Less in step | The unevenness is a drawing choice |
+| Gauls | As foot, heights a little uneven | As foot | The unevenness is a drawing choice |
 
 No archers: no source in the library names them ([#421](https://github.com/ChrisKre/hannibal-studio/issues/421)). Roman horse and Roman light troops use the same shapes in red. These numbers of blocks mean nothing by themselves.
 
@@ -59,7 +59,7 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 
 - **Turning round** needs no word: whoever is sent to a place behind him turns about, every block on its own spot, and the last rank is the first.
 - **Another way in the middle:** a second `march` step while they are still going takes them on without a halt.
-- **Into the fight:** march and attack are one movement. Foot goes at a walk and faster only over the last 5 to 6 block lengths; its front comes on uneven and closes up within about 2.6 seconds. The line that is struck gives a good half length and comes back.
+- **Into the fight:** march and attack are one movement. Foot goes at a walk and faster only over the last 5 to 6 block lengths; its front comes on in a straight row. The line that is struck gives a good half length and comes back.
 
 ![The same bend taken in four ways](evidence/four-ways.jpg)
 

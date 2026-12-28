@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { test } from "node:test";
 import tempo from "../data/battle-tempo.json" with { type: "json" };
-import { type Battle, battleFilms, battleProblems, fighters, LENGTH } from "../src/scene/battle.ts";
+import { type Battle, battleFilms, battleProblems, type Fighter, fighters, LENGTH } from "../src/scene/battle.ts";
 import { stepsOf } from "../src/scene/encounter.ts";
 import { resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
@@ -158,4 +158,24 @@ test("Without a version a battle stays block for block as it was before versions
   const h = createHash("sha256");
   for (let t = 0; t <= 40; t += 2.5) h.update(JSON.stringify(fighters(s, t).map((q) => [q.id, Math.round(q.x), Math.round(q.y), Math.round(q.fallen * 10)])));
   assert.equal(h.digest("hex").slice(0, 16), "3e14e313743871d9");
+});
+
+test("Tidy blocks: in a fight no block stands in another, corners and all, and the front row is known (#551)", () => {
+  const s = run({
+    units: [U("r", "rom", 0, -10), U("g", "gallier", 0, 4, 180), U("n", "reiter", 16, 10, 0, 12, 4)],
+    meet: [{ units: ["r"], on: ["g"], contact: "kampf +22" }, { units: ["n"], on: ["g"], from: "rear", contact: "kampf +34" }],
+    ends: [{ units: ["g"], at: "kampf +55", how: "flee" }], losses: { r: 3, g: 9 },
+  });
+  /** How deep two squares of foot stand in one another, in blocks: 0 when some line parts them. */
+  const deep = (p: Fighter, q: Fighter) =>
+    Math.min(...[p.h, p.h + Math.PI / 2, q.h, q.h + Math.PI / 2].map((h) => {
+      const reach = (m: Fighter) => (m.unit.L * (Math.abs(Math.cos(m.h - h)) + Math.abs(Math.sin(m.h - h)))) / 2;
+      return Math.max(0, reach(p) + reach(q) - Math.abs((q.x - p.x) * Math.cos(h) - (q.y - p.y) * Math.sin(h))) / LENGTH;
+    }));
+  for (let t = 1; t < 69; t += 0.5) {
+    const up = fighters(s, t).filter((q) => !q.fallen && q.unit.id !== "n");
+    up.forEach((p, i) => up.slice(i + 1).forEach((q) => assert.ok(deep(p, q) < 0.05, `${p.id} and ${q.id} at ${t}: ${deep(p, q)}`)));
+  }
+  assert.equal(fighters(s, 5).filter((q) => q.unit.id === "r" && q.front > 0.9).length, 5);
+  assert.ok(fighters(s, 60).filter((q) => q.of[0] === "g").every((q) => q.front < 0.2), "who runs has no front row");
 });

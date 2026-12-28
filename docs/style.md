@@ -86,7 +86,7 @@ Size, spacing, mark and movement tell the kinds of troops apart. The pieces are 
 | Elephants | 2 × 2 | 31 × 24, 27 high | Tusks | Heavily, push others aside |
 | Baggage | 2 × 7, a long line | 13 × 9.5, 9 high | Cords | Cannot fight |
 | Legion | 9 groups of 4 with gaps | 12 × 12, 12 high | Crossed diagonals on every block | In groups; the gaps close in the fight |
-| Gauls | 5 × 5, uneven | As foot, heights vary | Crossed diagonals | Less in step (a drawing choice, not a fact) |
+| Gauls | 5 × 5, closed | As foot, heights vary a little | Crossed diagonals | As foot (the heights are a drawing choice, not a fact) |
 | Guard | 8, or 4 on wide maps | 9 × 9, 10.5 high | None; gold rim | Rides round Hannibal, opens for a messenger |
 | One person | 1 round piece | | A sign (messenger, scout, standard bearer, guide) or a letter for a named person | Alone |
 | Main character | 1 portrait square, about three blocks wide | | The face from the character sheet, before the side's colour, in a gold frame; on the campaign map closer and lighter, so that it reads at 20 pixels (`data/portraits/`) | With his guard |
