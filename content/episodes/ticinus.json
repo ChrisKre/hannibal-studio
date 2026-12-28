@@ -9,7 +9,17 @@
   "question": "Wer rettet dem römischen Feldherrn im ersten Gefecht das Leben?",
   "events": [
     "taurini-chief-town-falls",
-    "ticinus-cavalry-fight"
+    "sempronius-recalled-from-sicily",
+    "hannibal-and-scipio-close-in",
+    "prisoners-duel-before-the-ticinus",
+    "ticinus-cavalry-fight",
+    "scipio-escapes-over-the-po",
+    "hannibal-crosses-the-po",
+    "celts-of-the-po-join-hannibal",
+    "celts-desert-to-hannibal",
+    "boii-join-hannibal",
+    "scipio-behind-the-trebia",
+    "clastidium-falls"
   ],
   "threads": [
     "scipio-learns"
@@ -24,13 +34,31 @@
   ],
   "seen": {
     "outline": [
+      "boii-ally-with-hannibal",
+      "celts-desert-from-the-roman-camp",
       "celts-held-back-by-rome",
+      "celts-join-after-the-first-fight",
+      "clastidium-betrayed",
+      "goldsworthy-camp-near-rivergaro",
       "goldsworthy-taurini-town-food",
       "goldsworthy-ticinus-bridge",
+      "hannibal-and-scipio-astonished",
+      "hannibal-bridges-the-po",
+      "hannibal-win-or-die",
+      "livy-coelius-elephants-in-the-po",
+      "livy-coelius-ligurian-slave",
+      "livy-six-hundred-at-the-po",
+      "livy-ticinus-lesson",
+      "polybius-six-hundred-at-the-first-river",
+      "prisoners-duel-before-the-army",
+      "scipio-at-placentia-refuses-battle",
+      "scipio-moves-to-the-trebia",
       "scipio-wounded-at-the-padus",
+      "sempronius-recalled",
       "son-saves-father",
       "taurini-town-taken",
-      "ticinus-cavalry-battle"
+      "ticinus-cavalry-battle",
+      "ticinus-numidians-behind"
     ]
   }
 }

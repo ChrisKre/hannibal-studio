@@ -124,8 +124,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - The owner's books stay in the private library, never in git and never in anything published. Its cloud folder is the master, the PC a mirror. [6 Dec][6a] [5 Dec][5b]
 - A book is read only after the owner has compared about ten of its pages. Books are cited by printed page. [6 Dec][6g] [6 Dec][6a]
-- Reading for later happens only while nothing waits for the film in production. [6 Dec][6g]
 - Maps in books are leads, never facts, and are never shown. [6 Dec][6a]
+- **The books are read in the order of the war,** in batches by blocks of episodes, so that the timeline and the series plan fill early. Read, Propose and Verify run every night. [28 Dec][28h]
 
 ## Working together
 
@@ -134,10 +134,11 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Small pull requests merge themselves when the check passes, big ones wait for the owner, and nobody pushes to `main`, which GitHub protects. [6 Dec][6a] [26 Dec][26f]
 - The repository is public and is the source of truth. [26 Dec][26f] [6 Dec][6a]
 - One assistant with skills; only independent checks are separate agents. A skill is written after its work was done once by hand. [5 Dec][5a] [7 Dec][7g]
-- Read, Verify, Propose and Product owner are off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
+- Product owner is off until the owner says otherwise. Showrunner and Dramaturg run on Saturdays. [26 Dec][26f] [22 Dec][22a]
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28h]: decisions/2026-12.md#28-december-2026-1743-the-books-are-read-in-the-order-of-the-war
 [28g]: decisions/2026-12.md#28-december-2026-1728-what-the-owner-may-change-on-the-campaign-map-directly
 [28f]: decisions/2026-12.md#28-december-2026-1608-short-orders-for-fights-and-how-units-go
 [28e]: decisions/2026-12.md#28-december-2026-how-the-editor-is-arranged-and-what-is-built-first
