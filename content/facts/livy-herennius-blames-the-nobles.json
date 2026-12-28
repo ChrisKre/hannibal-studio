@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the tribune Quintus Baebius Herennius, a kinsman of Varro, told the people before the election for 216 that the nobles had brought Hannibal into Italy and were dragging out the war by fraud when it could be ended, and that it would have no end until they made a true plebeian, a new man, consul",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-34",
+      "words": "Baebius Herennius tribunus plebis, cognatus C. Terenti"
+    },
+    {
+      "source": "livy-latin-22-34",
+      "words": "ab hominibus nobilibus per multos annos bellum quaerentibus Hannibalem in Italiam adductum; ab iisdem, cum debellari possit, fraude bellum trahi"
+    },
+    {
+      "source": "livy-latin-22-34",
+      "words": "consulem vere plebeium, id est hominem novum"
+    }
+  ],
+  "hook": "Campaign speech for Varro: the nobles want this war to last",
+  "status": "compared",
+  "compared": {
+    "hash": "e3cb056432aa6e003169cf0f678759126099878f6aa57eaa6982dc3fc5bd34fd"
+  }
+}

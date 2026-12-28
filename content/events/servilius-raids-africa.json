@@ -1,0 +1,30 @@
+{
+  "title": "Servilius raids the African coast and is driven off",
+  "facts": [
+    "livy-servilius-raids-africa"
+  ],
+  "who": [
+    "gnaeus-servilius",
+    "romans"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "livy-servilius-raids-africa"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trasimene-battle"
+  ],
+  "before": [
+    "consuls-take-over-from-fabius"
+  ]
+}

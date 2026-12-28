@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says that only one man was found to speak for the law that made Minucius equal to Fabius: Gaius Terentius Varro, praetor the year before; Livy adds that people said his father had been a butcher who sold his own meat and used his son for the work of that trade",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-25",
+      "words": "unus inventus est suasor legis C. Terentius Varro, qui priore anno praetor fuerat"
+    },
+    {
+      "source": "livy-latin-22-25",
+      "words": "patrem lanium fuisse ferunt, ipsum institorem mercis"
+    }
+  ],
+  "hook": "Only one man dares to speak for the law against Fabius, and it is Varro",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-butcher-invective"
+  ],
+  "compared": {
+    "hash": "9f9c5bd06e60c2e64abb4dfc8409c846514ae5c9db51e01e9a9059594f551e58"
+  }
+}

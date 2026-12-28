@@ -1,0 +1,26 @@
+{
+  "title": "Livy: the trap of the abandoned camp",
+  "facts": [
+    "livy-hannibal-leaves-his-camp-full",
+    "livy-statilius-smells-a-trap",
+    "livy-chickens-and-two-slaves"
+  ],
+  "who": [
+    "hannibal",
+    "terentius-varro",
+    "aemilius-paullus"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "foragers-fight-216"
+  ],
+  "before": [
+    "hannibal-marches-to-cannae"
+  ]
+}

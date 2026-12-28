@@ -1,0 +1,8 @@
+{
+  "event": "abandoned-camp-trap",
+  "hash": "ea9a9b16bc5c9bc6805856266e2acb8a194d0fccafc75762e0221a890e0bfd5a",
+  "verdict": "supported",
+  "reason": "Livy 22.41 [6]-[9] and 22.42 [1]-[11] tell the trap with all three men; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

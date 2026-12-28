@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Paullus had it reported to Varro, already leading the troops out of the gate, that the sacred chickens gave no good sign, and Varro held back out of religious fear; the soldiers did not obey him until two slaves whom the Numidians had caught the year before came back and said that Hannibal's whole army lay in ambush behind the nearest hills",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-42",
+      "words": "pulli quoque non addixissent, nuntiari iam efferenti porta signa collegae iussit"
+    },
+    {
+      "source": "livy-latin-22-42",
+      "words": "religionem animo incussit"
+    },
+    {
+      "source": "livy-latin-22-42",
+      "words": "cum referri signa in castra iubenti consuli milites non parerent"
+    },
+    {
+      "source": "livy-latin-22-42",
+      "words": "omnem exercitum Hannibalis trans proximos montes sedere in insidiis"
+    }
+  ],
+  "hook": "Chickens and two runaway slaves put off the disaster",
+  "status": "compared",
+  "compared": {
+    "hash": "3f8bd05685e410171b073aceddb5924801b4fa29df1064908e0838b6bcefeadb"
+  }
+}

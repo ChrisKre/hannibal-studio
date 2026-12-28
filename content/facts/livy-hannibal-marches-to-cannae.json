@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal's soldiers then demanded their pay and complained of hunger, the Spanish mercenaries were said to be planning to go over, and Hannibal himself is said to have thought of escaping to Gaul with the horsemen alone; he marched by night to warmer Apulia, where the harvest came earlier, and the Romans, most of them agreeing with Varro, followed him to Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-43",
+      "words": "exposcentium stipendium debitum querentiumque annonam primo, postremo famem"
+    },
+    {
+      "source": "livy-latin-22-43",
+      "words": "relicto peditatu omni cum equitibus se proriperet"
+    },
+    {
+      "source": "livy-latin-22-43",
+      "words": "in calidiora atque eo maturiora messibus Apuliae loca"
+    },
+    {
+      "source": "livy-latin-22-43",
+      "words": "ad nobilitandas clade Romana Cannas urgente fato profecti sunt"
+    }
+  ],
+  "hook": "In Livy hunger drives Hannibal to Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "a9753c5bef631ca5005720e118384a7f4d300cca471113725007395237877acf"
+  }
+}

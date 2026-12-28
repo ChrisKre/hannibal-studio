@@ -492,6 +492,200 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.25": {
+      "date": "2026-12-28",
+      "hash": "3a1d1ffdc80c06542a1e48d7c76e59be23ea9beb155ebaa303137463379b725c",
+      "facts": [
+        "livy-fabius-leaves-before-the-vote",
+        "livy-metilius-attacks-fabius",
+        "livy-varro-backs-the-bill"
+      ],
+      "covered": [
+        "livy-equal-command"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.26": {
+      "date": "2026-12-28",
+      "hash": "75f3fe14328741592b4b38125155857b6579e34092e502d96ef1a9c36636ec48",
+      "facts": [],
+      "covered": [
+        "livy-equal-command"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.27": {
+      "date": "2026-12-28",
+      "hash": "b71baa3b6610deaead589dc339cd2bb832a0083a9ff2d55cecf500dc5a3eee58",
+      "facts": [],
+      "covered": [
+        "livy-alternate-days-refused"
+      ],
+      "note": "Read with the Latin; already covered."
+    },
+    "22.28": {
+      "date": "2026-12-28",
+      "hash": "63d3e62710bc805694a92dc85b1c266f5874dec42257df7dc3039e033a40ea1b",
+      "facts": [
+        "livy-ambush-for-minucius"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.29": {
+      "date": "2026-12-28",
+      "hash": "6724f013b220cb099fea10294d7af6982e12dd217477c9b4d547c8c4a69102b8",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the Latin; already covered (Fabius rescues Minucius)."
+    },
+    "22.30": {
+      "date": "2026-12-28",
+      "hash": "d25ab7f61c218e05c7ae8f3132f9fa0b20a1424d99afd9bc271b9007887f08e9",
+      "facts": [
+        "livy-cloud-on-the-mountains",
+        "livy-hannibal-respects-fabius"
+      ],
+      "covered": [
+        "livy-minucius-hails-father"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.31": {
+      "date": "2026-12-28",
+      "hash": "427f2001d04532a50ab5a9a72466110861fc24710fdf49c0fae631f899cfbf7f",
+      "facts": [
+        "livy-fabius-not-really-dictator",
+        "livy-servilius-raids-africa"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.32": {
+      "date": "2026-12-28",
+      "hash": "6a6543c8e348dbf025186aaefada2099aa5c114cd582db98ddea92fca58d93a8",
+      "facts": [
+        "livy-consuls-keep-fabius-ways",
+        "livy-naples-golden-bowls"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.33": {
+      "date": "2026-12-28",
+      "hash": "ddbf3f5bfdb102ef25d7d829c9c6ef29b9a58765631a685d902422e494389a88",
+      "facts": [
+        "livy-rome-asks-for-demetrius",
+        "livy-spy-in-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.34": {
+      "date": "2026-12-28",
+      "hash": "78278b1f605cb1b7f78f05301d133f0679befb84f6573b5ebcea6e10609b9c91",
+      "facts": [
+        "livy-herennius-blames-the-nobles"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.35": {
+      "date": "2026-12-28",
+      "hash": "ba89fc3ad359b1ba91ea325cf945c66b36b2280337ed9b055797ca55fcb56521",
+      "facts": [],
+      "covered": [
+        "paullus-a-match",
+        "varro-alone-elected"
+      ],
+      "note": "Read with the Latin; the praetors of 216 not written."
+    },
+    "22.36": {
+      "date": "2026-12-28",
+      "hash": "c8fcb0f01c5d13ecfa4b9dd5a7e40838ee4ba2bf3ccf007652dae3f7f17ab910",
+      "facts": [
+        "livy-naples-golden-bowls"
+      ],
+      "covered": [
+        "livy-allies-twice-horse",
+        "livy-levy-uncertain"
+      ],
+      "note": "Read with the Latin; the prodigies of 216 not written."
+    },
+    "22.37": {
+      "date": "2026-12-28",
+      "hash": "6f3e696f83c891afa3a34caf6b0f9c41a6d6e3f9984c64178855d67f055d6d1a",
+      "facts": [
+        "livy-hiero-sends-help-216"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.38": {
+      "date": "2026-12-28",
+      "hash": "4fc56ccc848937ed3abd0c068a90d1bcce90bd5f290c0957b9364869d12eb9ac",
+      "facts": [
+        "livy-fabius-advises-paullus",
+        "livy-soldiers-bound-by-oath",
+        "livy-varro-promises-a-quick-end"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.39": {
+      "date": "2026-12-28",
+      "hash": "26ef8e7ca93406c42713e5687c03cbb1fe01274aed52c01908dc2748b35c9ecc",
+      "facts": [
+        "livy-fabius-advises-paullus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.40": {
+      "date": "2026-12-28",
+      "hash": "06324995597a32eebae437cc6524dc8300eef321d73e9aa4d482d372edafed43",
+      "facts": [
+        "livy-paullus-fears-the-voters"
+      ],
+      "covered": [
+        "hannibal-ten-days-corn",
+        "livy-atilius-sent-home",
+        "livy-two-camps-at-geronium"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.41": {
+      "date": "2026-12-28",
+      "hash": "25e0679c1089b654f132a830f63bbd4688696c9c14fa461d88d0aac132b8b4d9",
+      "facts": [
+        "livy-hannibal-leaves-his-camp-full"
+      ],
+      "covered": [
+        "livy-skirmish-1700"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.42": {
+      "date": "2026-12-28",
+      "hash": "3ee40831742265fc01f9f8c4ea5536d5fbe328202666bcc57911bc29cd580386",
+      "facts": [
+        "livy-chickens-and-two-slaves",
+        "livy-statilius-smells-a-trap"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "22.43": {
+      "date": "2026-12-28",
+      "hash": "e0586ca3fab36b015b017f3b175ff48b2d164e5a54f77c1208dad1f004b4e6b5",
+      "facts": [
+        "livy-hannibal-marches-to-cannae"
+      ],
+      "covered": [
+        "livy-hannibal-thinks-of-gaul"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

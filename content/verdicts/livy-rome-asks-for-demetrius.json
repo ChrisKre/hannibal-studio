@@ -1,0 +1,8 @@
+{
+  "fact": "livy-rome-asks-for-demetrius",
+  "hash": "913c0eee7b6875990d4c3fe2751159e668abbe2f0a70ffcc8dee1cca2d974b02",
+  "verdict": "supported",
+  "reason": "Livy 22.33 [3]-[5] gives all three embassies and their purposes, and [6] says that no distant concern escaped the Romans.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

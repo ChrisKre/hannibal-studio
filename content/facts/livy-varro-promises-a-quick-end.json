@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Varro made many fierce speeches before he left Rome: the nobles had called the war into Italy, it would stay there if Rome had more generals like Fabius, and he himself would end it on the day he saw the enemy; Paullus made a single speech and wondered how a general still in his toga could know what he would have to do in arms",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-38",
+      "words": "bellum arcessitum in Italiam ab nobilibus mansurumque in visceribus rei publicae"
+    },
+    {
+      "source": "livy-latin-22-38",
+      "words": "se quo die hostem vidisset perfecturum"
+    },
+    {
+      "source": "livy-latin-22-38",
+      "words": "iam nunc togatus in urbe sciret quae sibi agenda armato forent"
+    }
+  ],
+  "hook": "Varro promises to end the war on the day he sees Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "f3deef75bcf378068b6fdd4472c8c7e1aa3b21b1c558780bcb70ffcacc9e5e97"
+  }
+}

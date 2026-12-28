@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that in 217 the consul Gnaeus Servilius Geminus sailed with a hundred and twenty ships round Sardinia and Corsica, laid waste the island of Meninx, took ten talents of silver from the people of Cercina and landed in Africa, where his scattered plunderers ran into an ambush and about a thousand men with the quaestor Sempronius Blaesus were lost",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-31",
+      "words": "cum classe centum viginti"
+    },
+    {
+      "source": "livy-latin-22-31",
+      "words": "insula vastata et ab incolentibus Cercinam, ne et ipsorum ureretur diripereturque ager, decem talentis argenti acceptis"
+    },
+    {
+      "source": "livy-latin-22-31",
+      "words": "ad mille hominum cum Ti. Sempronio Blaeso quaestore amissum"
+    },
+    {
+      "source": "livy-spillan-22-31",
+      "words": "having laid waste the island of Meninx"
+    }
+  ],
+  "hook": "A Roman consul lands in Africa in the second year of the war, and is thrown back",
+  "status": "compared",
+  "compared": {
+    "hash": "0a966165b5cedf7455a9f180a3b74459376879fd4898999b0e7be7ffa8f23749"
+  }
+}

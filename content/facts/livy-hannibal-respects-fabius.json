@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that after the rescue of Minucius all Rome praised Fabius, and that he stood in equal honour with Hannibal and the Carthaginians, who only now felt that they were at war with Romans and in Italy, having despised Roman generals and soldiers in the two years before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-30",
+      "words": "pari gloria apud Hannibalem hostesque Poenos erat; ac tum demum sentire cum Romanis atque in Italia bellum"
+    },
+    {
+      "source": "livy-latin-22-30",
+      "words": "biennio ante adeo et duces Romanos et milites spreverant"
+    }
+  ],
+  "hook": "Fabius is now honoured on both sides of the war",
+  "status": "compared",
+  "compared": {
+    "hash": "809051c05680640e55a12f522859ef45b6ac71c46189a1f6d4f8d6fd1ae82933"
+  }
+}

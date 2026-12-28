@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-marches-to-cannae",
+  "hash": "53c1fe5ce8b90402ab5c0bf0f07b7c032e0fa53e0ae8bd7bd007304a7b234472",
+  "verdict": "supported",
+  "reason": "Livy 22.43 [2]-[6] gives the lack of grain as the reason for moving and [9]-[10] the camp near Cannae; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

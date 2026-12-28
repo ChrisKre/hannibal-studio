@@ -1,0 +1,37 @@
+{
+  "title": "Varro and Paullus leave Rome",
+  "facts": [
+    "livy-soldiers-bound-by-oath",
+    "livy-varro-promises-a-quick-end",
+    "livy-fabius-advises-paullus",
+    "livy-paullus-fears-the-voters"
+  ],
+  "who": [
+    "terentius-varro",
+    "aemilius-paullus",
+    "fabius"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-varro-promises-a-quick-end"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "consuls-elected-216"
+  ],
+  "before": [
+    "consuls-join-the-army"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

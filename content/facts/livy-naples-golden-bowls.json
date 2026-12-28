@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says envoys from Naples brought forty heavy golden bowls into the Roman senate, because they knew that the war was emptying Rome's treasury; the senate thanked them and took only the lightest one; it also thanked Paestum for golden bowls and did not take the gold",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-32",
+      "words": "quadraginta paterae aureae magni ponderis in curiam inlatae"
+    },
+    {
+      "source": "livy-latin-22-32",
+      "words": "patera quae ponderis minimi fuit accepta"
+    },
+    {
+      "source": "livy-latin-22-36",
+      "words": "legati a Paesto pateras aureas Romam attulerunt. iis sicut Neapolitanis gratiae actae, aurum non acceptum"
+    }
+  ],
+  "hook": "Two towns in Italy offer Rome their gold, and Rome takes one bowl",
+  "status": "compared",
+  "compared": {
+    "hash": "68d19117126bb1af23e4539dab569229d402a366f776e853c0a74c5c6be7fb39"
+  }
+}

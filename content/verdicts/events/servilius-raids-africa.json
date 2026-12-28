@@ -1,0 +1,8 @@
+{
+  "event": "servilius-raids-africa",
+  "hash": "a427ee57d24b1bf938feb7263ba2bd0b2dcbc7c2e05345ca046520601121252c",
+  "verdict": "supported",
+  "reason": "Livy 22.31 [1]-[5] gives the landing on the African shore and the flight back to the ships; the guessed year is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

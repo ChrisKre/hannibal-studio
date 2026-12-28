@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says nearly all annals call Fabius dictator against Hannibal, but holds that only the consul Servilius, then far away in Gaul, had the right to name one, so that the people, unable to wait, elected a man to act in place of a dictator; his deeds and the lettering that his descendants enlarged under his portrait made people believe later that he had been dictator",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-22-31",
+      "words": "omnium prope annales Fabium dictatorem adversum Hannibalem rem gessisse tradunt"
+    },
+    {
+      "source": "livy-latin-22-31",
+      "words": "eo decursum esse ut a populo crearetur qui pro dictatore esset"
+    },
+    {
+      "source": "livy-latin-22-31",
+      "words": "augentes titulum imaginis posteros"
+    }
+  ],
+  "hook": "Was Fabius a dictator at all? Livy has his doubts",
+  "status": "compared",
+  "compared": {
+    "hash": "9c073e044a9ca5adc77d76bc9ed76d5ae703574a41af77f5e95dd5643d729723"
+  }
+}

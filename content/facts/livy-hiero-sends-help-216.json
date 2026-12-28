@@ -1,0 +1,27 @@
+{
+  "claim": "Livy's Latin says that before Cannae a fleet of King Hiero of Syracuse came to Ostia with a golden Victory of two hundred and twenty pounds, three hundred thousand modii of wheat, two hundred thousand of barley, and a thousand archers and slingers against Hannibal's Balearic men and Moors, together with the advice to carry the war to Africa; Spillan's translation gives the Victory three hundred pounds",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-37",
+      "words": "Victoriam auream pondo ducentum ac viginti"
+    },
+    {
+      "source": "livy-latin-22-37",
+      "words": "trecenta milia modium tritici, ducenta hordei"
+    },
+    {
+      "source": "livy-latin-22-37",
+      "words": "mille sagittariorum ac funditorum, aptam manum adversus Baliares ac Mauros"
+    },
+    {
+      "source": "livy-spillan-22-37",
+      "words": "a golden statue of Victory, of three hundred pounds' weight"
+    }
+  ],
+  "hook": "Syracuse sends Rome a golden Victory in the year of Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "351fd4bf0e4b3237606decae6b933b6ed3ebbe3d9aa637ab3459274797b15fd8"
+  }
+}

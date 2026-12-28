@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-leaves-his-camp-full",
+  "hash": "3cd3fce3c41ce603a22fae2c0d9356c7d1a2963f41d3633c92c9b13cb56d4209",
+  "verdict": "supported",
+  "reason": "22.41 [1]-[2] gives the fight with the raiding party, [6]-[8] the night departure with weapons only, the full camp and the foot and horse hidden behind the nearest hills, [9] the many fires.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "The consuls take over and keep to Fabius' way",
+  "facts": [
+    "livy-consuls-keep-fabius-ways"
+  ],
+  "who": [
+    "gnaeus-servilius",
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "minucius-trapped"
+  ],
+  "before": [
+    "consuls-elected-216"
+  ]
+}

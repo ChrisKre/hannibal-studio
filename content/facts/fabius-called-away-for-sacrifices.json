@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Fabius had to go to Rome for certain sacrifices soon after the escape from the Falernian plain and handed the army to Minucius with many warnings to think less of harming the enemy than of coming to no harm; Minucius, while Fabius was still speaking, had his whole mind on risking a decisive battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "being shortly afterwards obliged to go to Rome to perform certain sacrifices, he handed over the command of his legions to his master of the horse"
+    },
+    {
+      "source": "polybius-shuckburgh-3-94",
+      "words": "even while Fabius was speaking, had wholly resolved to risk a general engagement"
+    }
+  ],
+  "hook": "Fabius leaves for a sacrifice, and his deputy is no longer listening",
+  "status": "compared",
+  "compared": {
+    "hash": "c0b7283a0d2f2489f8d57c706716128723a54a0e9299ebc739584bc89824a23e"
+  }
+}
