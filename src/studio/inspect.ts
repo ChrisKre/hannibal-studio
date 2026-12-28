@@ -6,10 +6,13 @@
  * layer's paths (src/studio/ops.ts): "groups/hanno", "texts/2", "places/crossing", so a selection can be changed by an
  * operation as it is.
  */
+import { fighters } from "../scene/battle.ts";
+import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
+import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES } from "./names.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -22,8 +25,14 @@ export interface Obj {
   /** The operation layer's path to it. */
   target: string;
   layer: Layer;
-  /** What the owner reads in the layer list. */
+  /** What the owner reads: what it is and whose. */
   label: string;
+  /** Its id in the file, or its number in its list, as the agent calls it. */
+  id: string;
+  /** The group a unit of a battle belongs to, as a target. */
+  of?: string;
+  /** What a unit of a battle does, from when to when. */
+  deeds?: Deed[];
   /** The catalogue element, where it has one. */
   element: { id: string; family: string; what: string; stands_for: string; status: string } | null;
   side: string | null;
@@ -40,25 +49,34 @@ export interface Obj {
   fields: Record<string, unknown>;
 }
 
-const LAYERS: { layer: Layer; label: (x: Record<string, unknown>, i: number) => string; times: string[] }[] = [
-  { layer: "groups", label: (g) => `${g.id}`, times: [] },
+type Name = (x: Record<string, unknown>, i: number, groups: readonly Group[]) => string;
+const who = (groups: readonly Group[], id: unknown) => {
+  const g = groups.find((q) => q.id === id);
+  return g ? groupName(g) : String(id);
+};
+const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
+  { layer: "groups", label: (g) => groupName(g as unknown as Group), times: [] },
   { layer: "texts", label: (x) => `„${x.text}“`, times: ["from", "to"] },
   { layer: "arrows", label: (_, i) => `Pfeil ${i + 1}`, times: ["at"] },
   { layer: "flashes", label: (_, i) => `Blitz ${i + 1}`, times: ["at"] },
   { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
-  { layer: "fights", label: (x) => `Kampf ${x.a} gegen ${x.b}`, times: ["from", "to"] },
-  { layer: "volleys", label: (x) => `Salve von ${x.shooters}`, times: ["at"] },
-  { layer: "battles", label: (x) => `Schlacht ${x.id}`, times: ["from", "until"] },
+  { layer: "fights", label: (x, _, g) => `Kampf: ${who(g, x.a)} gegen ${who(g, x.b)}`, times: ["from", "to"] },
+  { layer: "volleys", label: (x, _, g) => `Salve: ${who(g, x.shooters)}`, times: ["at"] },
+  { layer: "battles", label: (x, _, g) => battleName(x as { units: { group: string }[] }, g), times: ["from", "until"] },
   { layer: "highlights", label: (_, i) => `Hervorhebung ${i + 1}`, times: ["from", "to"] },
-  { layer: "camera", label: (x, i) => `Kamera ${i + 1}: ${x.width_km} km`, times: ["at"] },
-  { layer: "moods", label: (x) => `Stimmung ${x.mood}`, times: ["at"] },
-  { layer: "time", label: (x) => `Licht ${x.light}, ${x.hour}`, times: ["at"] },
-  { layer: "realms", label: (x) => `Reiche ${x.year ?? "aus"}`, times: ["at"] },
-  { layer: "cities", label: (x) => `Städte ${Object.entries((x.show ?? {}) as Record<string, string>).map(([id, how]) => `${id === "*" ? "alle" : id} ${how}`).join(", ")}`, times: ["at"] },
-  { layer: "grows", label: (x) => `Wachsen ${x.area}`, times: ["at"] },
-  { layer: "spotlights", label: (x) => `Scheinwerfer ${(x.on as string[]).join(", ")}`, times: ["from", "to"] },
-  { layer: "sounds", label: (x) => (x.off ? `Ton aus: ${x.id}` : `Ton ${x.sound}`), times: ["at", "until"] },
+  { layer: "camera", label: (x, i) => `Kamera ${i + 1}: ${km(x.width_km)} breit`, times: ["at"] },
+  { layer: "moods", label: (x) => `Stimmung: ${MOODS[String(x.mood)] ?? x.mood}`, times: ["at"] },
+  { layer: "time", label: (x) => `Licht: ${LIGHT[String(x.light)] ?? x.light}`, times: ["at"] },
+  { layer: "realms", label: (x) => (x.after ? `Reiche nach ${x.after}` : x.year === null ? "Reiche aus" : `Reiche ${x.year} v. Chr.`), times: ["at"] },
+  { layer: "cities", label: (x) => `Städte: ${Object.entries((x.show ?? {}) as Record<string, string>).map(([id, how]) => cityName(id, how)).join(", ")}`, times: ["at"] },
+  { layer: "grows", label: (x) => `Wachsendes Gebiet ${x.area}`, times: ["at"] },
+  { layer: "spotlights", label: (x) => `Scheinwerfer: ${(x.on as string[]).map((q) => SIDES[q] ?? q).join(", ")}`, times: ["from", "to"] },
+  { layer: "sounds", label: (x) => (x.off ? `Ton aus: ${x.id}` : `Ton: ${x.sound}`), times: ["at", "until"] },
 ];
+function battleName(b: { units: { group: string }[] }, groups: readonly Group[]): string {
+  const sides = [...new Set(b.units.map((u) => groups.find((g) => g.id === u.group)?.side ?? "neutral"))];
+  return `Gefecht: ${sides.map((q) => SIDES[q] ?? q).join(" gegen ")}`;
+}
 const NAMED = new Set(["at", "from", "to", "text", "id", "facts", "assume", "why", "note", "without_fact", "locked", "element", "side", "keys"]);
 
 const str = (v: unknown) => (typeof v === "string" && v ? v : null);
@@ -89,6 +107,7 @@ function obj(scene: Scene, target: string, layer: Layer, label: string, x: Recor
     target,
     layer,
     label,
+    id: typeof x.id === "string" ? x.id : target.slice(target.indexOf("/") + 1),
     element: null,
     side: null,
     times,
@@ -103,11 +122,30 @@ function obj(scene: Scene, target: string, layer: Layer, label: string, x: Recor
   };
 }
 
+/** The units of a battle, each a thing of its own to look at; what backs them is written on the battle. */
+function units(scene: Scene, battle: number, of: string): Obj[] {
+  const b = scene.file.battles[battle]!;
+  const deeds = battleDeeds(scene, battle);
+  const written = new Map(b.units.map((u) => [u.id, u]));
+  const group = new Map(b.units.map((u) => [u.id, u.group]));
+  // Units that split off belong to the group they came from.
+  for (const q of b.steps) if (q.do === "split") q.as.forEach((id, i) => group.set(id, group.get(q.units[i]!)!));
+  const ids = [...new Set([...group.keys(), ...deeds.keys()])];
+  return ids.map((id) => {
+    const g = scene.file.groups.find((q) => q.id === group.get(id))!;
+    const mine = ids.filter((q) => group.get(q) === g.id);
+    const u = written.get(id);
+    const { facts, assume, why, note, without_fact, locked } = b as unknown as Record<string, unknown>;
+    const name = `${groupName({ ...g, count: 1 })}${mine.length > 1 ? `, ${mine.indexOf(id) + 1}. von ${mine.length}` : ""}`;
+    return obj(scene, `${of}/units/${id}`, "units", name, { id, facts, assume, why, note, without_fact, locked, battle: b.id, ...(u ? { blocks: u.blocks, files: u.files } : {}) }, [], { element: element(g.element), side: g.side ?? null, of: `groups/${g.id}`, deeds: deeds.get(id) ?? [] });
+  });
+}
+
 /** Every object of the scene, in the order of the layer list: places, groups, then the timed things. */
 export function objects(scene: Scene): Obj[] {
   const f = scene.file;
   const out: Obj[] = [];
-  for (const [id, p] of Object.entries(f.places ?? {})) out.push(obj(scene, `places/${id}`, "places", id, p as unknown as Record<string, unknown>, [], { fields: { "Ort (m)": p.at } }));
+  for (const [id, p] of Object.entries(f.places ?? {})) out.push(obj(scene, `places/${id}`, "places", placeName(id), p as unknown as Record<string, unknown>, [], { fields: { "Ort (m)": p.at } }));
   for (const L of LAYERS) {
     const list = (f as unknown as Record<string, unknown>)[L.layer];
     if (!Array.isArray(list)) continue;
@@ -124,8 +162,9 @@ export function objects(scene: Scene): Obj[] {
         }
         const keyTimes = g.keys.map((k, n) => when(scene, `keys/${n}`, k.at)).filter((w): w is When => w !== null);
         const afloat = (g.afloat ?? []).flatMap((s, n) => [when(scene, `afloat/${n}/from`, s.from), when(scene, `afloat/${n}/to`, s.to)]).filter((w): w is When => w !== null);
-        out.push(obj(scene, target, "groups", `${g.id} · ${g.count} ${full.element ?? g.kind}`, x, [...keyTimes, ...afloat], { element: element(full.element), side: full.side ?? null }));
-      } else out.push(obj(scene, target, L.layer, L.label(x, i), x, times));
+        out.push(obj(scene, target, "groups", groupName(full), x, [...keyTimes, ...afloat], { element: element(full.element), side: full.side ?? null }));
+      } else out.push(obj(scene, target, L.layer, L.label(x, i, f.groups), x, times));
+      if (L.layer === "battles") out.push(...units(scene, i, target));
     });
   }
   return out;
@@ -159,6 +198,8 @@ export function spots(scene: Scene, m: Moment, W: number, H: number, px: (p: Pai
     }
   };
   for (const k of m.marks) if (k.alpha > 0.05) out.push({ target: `groups/${k.group}`, ...xy(px([k.x, k.y])) });
+  // In a battle a unit's blocks stand in for the marks: each block still up is the unit.
+  if (scene.file.battles.length) for (const q of fighters(scene, m.t)) if (q.fallen < 0.5) out.push({ target: `battles/${q.battle}/units/${q.unit.id}`, ...xy(px([q.x, q.y])) });
   scene.file.texts.forEach((t, i) => {
     if (!live(t.from, t.to)) return;
     if (t.screen) out.push({ target: `texts/${i}`, x: t.screen[0] * W, y: t.screen[1] * H });
@@ -189,6 +230,17 @@ export function hit(all: Spot[], x: number, y: number, reach: number): string | 
   }
   return best?.target ?? null;
 }
+
+/** The seconds from `from` to `to` in steps, each asked whether the thing is there; the first that says yes. */
+export function firstSecond(spans: readonly (readonly [number, number])[], there: (t: number) => boolean, step = 0.5): number | null {
+  for (const [from, to] of spans) {
+    for (let t = from + 0.01; t < to; t += step) if (there(t)) return t;
+  }
+  return null;
+}
+
+/** Times the editor can move: a battle's end and what a unit does are not among them yet. */
+export const movable = (field: string) => /^(at|from|to|keys\/\d+|afloat\/\d+\/(from|to))$/.test(field);
 
 /** The retime operation that sets one time of an object (a field as `objects` names it: at, from, to, keys/N, afloat/N/from). */
 export function retimeOp(scene: string, target: string, field: string, written: string): { op: "retime"; scene: string; target: string } & Record<string, string> {

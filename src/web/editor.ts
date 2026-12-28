@@ -1,7 +1,7 @@
 /**
- * The editor's scene view (`npm run studio`, then a scene): grown out of the preview page (src/web/preview.ts), which
- * stays the read-only page. The stage with pan and zoom, play, the time slider, the beats, stills drawn by headless
- * Chrome; and the session (#248): undo, redo, discard and keep, every change through the server's journal.
+ * The editor's scene view (`npm run studio`, then a scene): few tools at the left, the picture in the middle, what is
+ * selected always at the right, the sentences and what the troops do below (#391). Every change goes through the server's
+ * journal as a session (#248): undo, redo, discard, hand in.
  *
  * The film's camera is the normal one; the free view is an excursion the picture names (#384). The page asks the server
  * every second or two whether somebody else changed the scene (#388), and says what went wrong until it is read (#387).
@@ -9,18 +9,25 @@
  * The page keeps state for the controls only (the second, the free view). Every picture is drawFrame of the scene's
  * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
  */
-import { momentOf, type Scene, type Script, type View } from "../scene/model.ts";
+import { momentOf, type Scene, type SceneFile, type Script, type View } from "../scene/model.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
+import { shownFrom, shownSpans } from "../scene/shown.ts";
+import { button, el, minutes } from "./dom.ts";
+import { mountChanges } from "./editor-changes.ts";
+import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
+import { mountNotes } from "./editor-notes.ts";
+import { CSS } from "./editor-style.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
-import { getThing, hit, type Obj, objects, retimeOp, spots } from "../studio/inspect.ts";
+import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
+import { DEED, partName, SIDES } from "../studio/names.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
 interface Checks {
@@ -36,83 +43,17 @@ const problemTarget = (text: string): string | null => {
   return group ? `groups/${group[1]}` : null;
 };
 
-const CSS = `
-body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.4 Georgia,serif;display:flex;height:100vh;overflow:hidden}
-#left{flex:1;display:flex;flex-direction:column;min-width:0}
-#stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;position:relative}
-canvas{background:#4a2a1d;cursor:grab;max-width:100%;max-height:100%}
-canvas.dragging{cursor:grabbing}
-#stage.free canvas{outline:4px solid #e08a2c;outline-offset:-4px}
-#view{position:absolute;top:28px;left:104px;right:10px;display:flex;gap:8px;align-items:center;font:13px system-ui,sans-serif;pointer-events:none}
-#view .pill{padding:4px 12px;border-radius:14px;background:#24452fe6;color:#e4f2dc}
-#stage.free #view .pill{background:#e08a2c;color:#24160c;font-weight:600}
-#view button{pointer-events:auto;margin-left:auto}
-#stage:not(.free) #view button{display:none}
-#notices{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;display:flex;flex-direction:column;gap:6px;align-items:center;font:13px/1.45 system-ui,sans-serif;pointer-events:none}
-#notices .notice{pointer-events:auto;box-sizing:border-box;max-width:720px;max-height:150px;overflow:auto;display:flex;gap:10px;align-items:flex-start;padding:8px 12px;border-radius:4px;border:1px solid #6b4c38;background:#2a1d15f2;box-shadow:0 2px 8px #0008}
-#notices .notice.bad{border-color:#d0603f;background:#4a2015f5;color:#ffe0d0}
-#notices .notice.good{border-color:#6f8f4a}
-#notices .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
-#bar{display:flex;gap:10px;align-items:center;padding:8px 12px;background:#2a1d15;border-top:1px solid #4a3426}
-#bar input[type=range]{flex:1}
-#soundbar{display:flex;align-items:center;font:12px system-ui,sans-serif;padding:4px 12px;background:#2a1d15;border-top:1px solid #3b2a1e}
-#soundbar select{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;font:inherit}
-button{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:4px 10px;font:inherit;cursor:pointer}
-button:disabled{opacity:.4;cursor:default}
-button.on{background:#8a5a2b}
-button.warn{background:#6b2f22;border-color:#a0503a}
-#time{font-variant-numeric:tabular-nums;min-width:120px}
-#status{padding:4px 12px;font-size:12px;color:#b8a789;background:#22180f;min-height:18px}
-#side{width:390px;overflow:auto;background:#24190f;border-left:1px solid #4a3426;padding:10px 14px}
-h1{font-size:16px;margin:4px 0 10px 70px}
-.beat{padding:8px;margin:0 0 8px;border:1px solid #3b2a1e;border-radius:4px;cursor:pointer}
-.beat.now{border-color:#c88a3c;background:#33241a}
-.beat .h{display:flex;justify-content:space-between;color:#c8a878;font-size:12px}
-.beat .text{margin:4px 0}
-.beat .see{font-size:12px;color:#a8977a;font-family:system-ui,sans-serif}
-.beat .facts{font-size:11px;color:#8f7f66;font-family:system-ui,sans-serif;margin-top:3px}
-#session{font:12px/1.5 system-ui,sans-serif;border:1px solid #4a3426;border-radius:4px;padding:8px;margin:0 0 12px;background:#2a1d15}
-#session .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
-#session .ask{margin-top:6px;padding:6px;border:1px solid #a0503a;border-radius:3px;background:#3a1f17}
-#session .done{margin-top:6px;color:#c8e0a0}
-#session ol{margin:4px 0 0 18px;padding:0;color:#b8a789}
-#checks{font:12px/1.45 system-ui,sans-serif;border:1px solid #4a3426;border-radius:4px;padding:8px;margin:0 0 12px;background:#2a1d15;max-height:180px;overflow:auto}
-#checks .err{color:#ff9a7a;margin-top:3px}
-#checks .warn{color:#d8c48a;margin-top:3px}
-#checks .link{cursor:pointer;text-decoration:underline dotted}
-#inspector{font:12px/1.5 system-ui,sans-serif;border:1px solid #6b4c38;border-radius:4px;padding:8px;margin:0 0 12px;background:#2e2017}
-#inspector h2{font:bold 13px system-ui,sans-serif;margin:0 0 4px;color:#f0d8a8}
-#inspector dl{display:grid;grid-template-columns:90px 1fr;gap:2px 8px;margin:0}
-#inspector dt{color:#a8977a}
-#inspector dd{margin:0;word-break:break-word}
-#inspector .lock{color:#e0b070}
-#inspector .bad{color:#ff9a7a}
-button.mini{padding:0 5px;font:11px system-ui,sans-serif;margin-left:3px}
-.strip{position:relative;height:30px;margin:6px 0 8px;background:#1c140f;border:1px solid #4a3426;border-radius:3px}
-.strip .seg{position:absolute;top:0;bottom:0;border-right:1px solid #4a3426;font:10px system-ui,sans-serif;color:#8f7f66;padding:2px 3px;overflow:hidden;white-space:nowrap;box-sizing:border-box}
-.strip .now{position:absolute;top:0;bottom:0;width:1px;background:#4a90e2}
-.strip .handle{position:absolute;top:14px;width:10px;height:14px;margin-left:-5px;background:#e0b070;border-radius:2px;cursor:ew-resize;touch-action:none}
-#layers{font:12px/1.4 system-ui,sans-serif;margin:0 0 12px}
-#layers summary{cursor:pointer;color:#c8a878}
-#layers .o{padding:2px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
-#layers .o:hover{background:#33241a}
-#layers .o.sel{background:#5a3a22}
-#layers .o .k{color:#8f7f66}
-#replace .o{padding:3px 6px;border-radius:3px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;font-size:12px}
-#replace .o:hover{background:#4a3426}
-#replace .o.other{opacity:.7}
-#replace .k{white-space:nowrap;color:#a8977a}
-#replace .k.released{color:#c8e0a0}
-`;
-
 /** What a drag can move: a place, a group, a word, an arrow, a flash. */
 const MOVABLE = /^(places|groups|texts|arrows|flashes)\//;
-
-const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: (Node | string)[]) => {
-  const e = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
-  e.append(...kids);
-  return e;
+/** What stands somewhere in the picture, so that it can be found there. */
+const STANDS = /^(places|groups|texts|arrows|flashes|battles\/\d+\/units)\//;
+/** What the owner has read and does not want to read again. A cookie, because the studio's port is another one each time. */
+const read = {
+  has: (id: string) => document.cookie.split("; ").some((c) => c.startsWith("gelesen=") && c.slice(8).split(".").includes(id)),
+  add(id: string) {
+    const all = document.cookie.split("; ").find((c) => c.startsWith("gelesen="))?.slice(8);
+    document.cookie = `gelesen=${[...new Set([...(all ? all.split(".") : []), id])].join(".")}; max-age=31536000; path=/; samesite=lax`;
+  },
 };
 
 /** The session as the server tells it (src/studio/serve.ts `sessionState`). */
@@ -159,7 +100,7 @@ export async function main(): Promise<void> {
   const name = query.get("scene")!;
   const look = lookOf(query);
   document.head.append(el("style", {}, CSS));
-  document.body.append(el("div", { id: "status" }, "Lade die Bühne …"));
+  document.body.append(el("div", { id: "status", style: "grid-column:1/-1;padding:60px 20px" }, "Die Bühne wird geladen …"));
   let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look);
   document.body.textContent = "";
 
@@ -179,18 +120,23 @@ export async function main(): Promise<void> {
   /** Why something did not work, in the owner's words. */
   const reason = (e: unknown) => (e instanceof TypeError && /fetch/i.test(e.message) ? "Das Studio antwortet nicht. Läuft „npm run studio“ noch im Terminal?" : german((e as Error).message));
 
+  // ---- The page (#391) ----------------------------------------------------------------------------------------------
   const canvas = el("canvas");
-  const slider = el("input", { type: "range", min: "0", max: String(scene.seconds), step: "0.01", value: "0" }) as HTMLInputElement;
   const time = el("span", { id: "time" });
-  const play = el("button", {}, "▶ Abspielen");
-  const undo = el("button", { title: "Den letzten Schritt zurücknehmen (Strg+Z)" }, "↶");
-  const redo = el("button", { title: "Den zurückgenommenen Schritt wieder anwenden (Strg+Umschalt+Z)" }, "↷");
-  const free = el("button", { title: "Zwischen der Filmkamera und der freien Ansicht wechseln (C). Karte ziehen oder Mausrad beginnt die freie Ansicht; der Film ändert sich dabei nicht" }, "Freie Ansicht");
+  const spoken = el("span", { id: "spoken" });
+  const play = el("button", { id: "play", class: "go" }, "▶ Abspielen");
+  const again1 = button("Diesen Satz noch einmal (S)", () => sentence(), { title: "Spielt den Satz, bei dem du stehst, von vorn und hält dann an" });
+  const everything = el("input", { type: "checkbox" });
+  const everythingLabel = el("label", { title: "Schraffiert ist, wo der Film eine andere Szene zeigt. Beim Abspielen wird das übersprungen" }, everything, "Verdecktes mitspielen");
+  const undo = el("button", { title: "Den letzten Schritt zurücknehmen (Strg+Z)" }, "Zurück");
+  const redo = el("button", { title: "Den zurückgenommenen Schritt wieder machen (Strg+Umschalt+Z)" }, "Wieder");
+  const changed = button("0 Änderungen", () => show("open"), { title: "Was sich geändert hat, Ding für Ding" });
+  const done = button("Fertig, abgeben …", () => handIn(), { class: "go" });
   const pill = el("span", { class: "pill" });
-  const toFilm = el("button", { title: "Zurück zu dem, was der Zuschauer sieht (C)" }, "Zurück zur Filmkamera (C)");
+  const toFilm = button("Zurück zur Filmkamera (C)", () => (changes.end(), setFree(false)), { title: "Zurück zu dem, was der Zuschauer sieht" });
   const notices = el("div", { id: "notices", role: "status" });
-  const still = el("button", { title: "Dieses Bild in Chrome ohne Grafikkarte zeichnen lassen, wie der Film" }, "Standbild speichern");
-  const status = el("div", { id: "status" });
+  const still = el("button", { class: "mini", title: "Dieses Bild zeichnen lassen, wie der Film es zeichnet, und als Datei speichern" }, "Standbild speichern");
+  const status = el("span", { id: "status" });
   const soundNote = el("span", { style: "margin-left:8px" });
   // Work under way is said beside the sound's buttons; a failure is a notice.
   const sound = soundPlayer(name, (text) => {
@@ -201,60 +147,148 @@ export async function main(): Promise<void> {
   const title = el("h1", {}, scene.file.title);
   const beatList = el("div", {});
   const sessionBox = el("div", { id: "session" });
+  const changeBox = el("div", { id: "changes" });
   const inspector = el("div", { id: "inspector" });
   const checkBox = el("div", { id: "checks" });
   const timelineHost = el("div", { id: "timeline" });
   const layerList = el("div", { id: "layers" });
+  const search = el("input", { type: "search", placeholder: "Suchen …", "aria-label": "In der Liste suchen" });
+  const nowOnly = el("input", { type: "checkbox" });
+  const wrap = el("div", { id: "wrap" }, canvas);
+  const pins = el("div", { id: "pins" });
+  const tip = el("div", { id: "tip", hidden: "" });
+  const hint = el("div", { id: "hint", hidden: "" });
+  wrap.append(pins, el("div", { id: "view" }, pill, toFilm), hint, tip, notices);
+  const stageBox = el("div", { id: "stage" }, wrap);
+
+  const TABS = { props: "Eigenschaften", list: "Liste", script: "Skript", notes: "Notizen", open: "Offen" } as const;
+  type Tab = keyof typeof TABS;
+  const noteBox = el("div", {});
+  const panels: Record<Tab, HTMLElement> = {
+    props: el("div", { class: "panel" }, inspector),
+    list: el("div", { class: "panel" }, el("div", { id: "find" }, search, el("label", {}, nowOnly, " nur, was jetzt im Bild ist")), layerList),
+    script: el("div", { class: "panel" }, beatList),
+    notes: el("div", { class: "panel" }, noteBox),
+    open: el("div", { class: "panel" }, el("h3", {}, "Prüfungen"), checkBox, el("h3", {}, "Geändert"), changeBox, el("h3", {}, "Sitzung"), sessionBox),
+  };
+  let tab: Tab = "props";
+  const tabs = el("div", { id: "tabs", role: "tablist" }, ...Object.entries(TABS).map(([id, text]) => button(text, () => show(id as Tab), { role: "tab", "data-tab": id })));
+  const show = (to: Tab) => {
+    if (tab === "open" && to !== "open") changes.end();
+    tab = to;
+    for (const [id, p] of Object.entries(panels)) p.hidden = id !== to;
+    for (const b of tabs.children) b.setAttribute("aria-selected", String((b as HTMLElement).dataset.tab === to));
+    if (to === "list") showLayers();
+    if (to === "script") beats[beatNow()]?.scrollIntoView({ block: "nearest" });
+  };
+
+  /** The second in the owner's words: 5:35, and in which sentence. */
+  const stamp = (s: number) => `${minutes(s)},${Math.floor((s % 1) * 10)}`;
+  const sentenceAt = (s: number) => scene.beats.find((b) => s < b.end) ?? scene.beats.at(-1)!;
+  const beatNow = () => scene.beats.indexOf(sentenceAt(t));
+  let spans = shownSpans(scene);
   let beats: HTMLElement[] = [];
   const buildBeats = () => {
     beats = scene.beats.map((b, i) => {
       const facts = script.beats[i]?.facts ?? [];
+      const seen = spans.some(([p, q]) => p < b.end && q > b.start);
       const d = el(
         "div",
-        { class: "beat" },
-        el("div", { class: "h" }, el("span", {}, `${i + 1}. ${b.id}`), el("span", {}, `${b.start.toFixed(1)}–${b.end.toFixed(1)} s · ${b.words} Wörter`)),
+        { class: `sentence${seen ? "" : " off"}` },
+        el("div", { class: "h" }, el("span", {}, `${i + 1}. ${b.id}`), el("span", {}, `${minutes(b.start)} · ${(b.end - b.start).toFixed(1).replace(".", ",")} s${seen ? "" : " · andere Szene im Bild"}`)),
         el("div", { class: "text" }, b.text),
         el("div", { class: "see" }, b.see),
-        el("div", { class: "facts" }, facts.length ? `Fakten: ${facts.join(", ")}` : `ohne Fakt: ${script.beats[i]?.without_fact ?? "?"}`),
+        el("div", { class: "facts" }, facts.length ? `Belegt durch: ${facts.join(", ")}` : `ohne Fakt: ${script.beats[i]?.without_fact ?? "?"}`),
       );
       d.addEventListener("click", () => seek(b.start + 0.01));
       return d;
     });
     beatList.replaceChildren(...beats);
+    everythingLabel.hidden = spans.length === 1 && spans[0]![0] < 0.05 && spans[0]![1] > scene.seconds - 0.05;
   };
-  buildBeats();
+
+  const timeline = mountTimeline(timelineHost, {
+    seek: (s) => seek(s),
+    select: (target) => select(target),
+    retime: (o, field, second) => void retime(o, field, second),
+    present: (from, to) => {
+      const out = new Set<string>();
+      for (const s of [from + 0.01, (from + to) / 2, to - 0.01]) for (const k of momentOf(scene, s).marks) if (k.alpha > 0.05) out.add(`groups/${k.group}`);
+      return out;
+    },
+  });
+  const slider = timeline.slider;
+
+  // ---- The tools ----------------------------------------------------------------------------------------------------
+  let tool: Tool = "select";
+  const rail = el("nav", { id: "rail", "aria-label": "Werkzeuge" });
+  for (const x of TOOLS) {
+    const b = button("", () => use(x.id), { "data-tool": x.id, title: x.hint });
+    b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${x.icon}"/></svg>`;
+    b.append(x.name, el("i", {}, x.key));
+    rail.append(b);
+  }
+  const closed = new Set<Tool>();
+  const showTool = () => {
+    const now: Tool = tool === "note" ? "note" : view ? "look" : "select";
+    for (const b of rail.children) {
+      b.classList.toggle("on", (b as HTMLElement).dataset.tool === now);
+      b.setAttribute("aria-pressed", String((b as HTMLElement).dataset.tool === now));
+    }
+    stageBox.classList.toggle("noting", now === "note");
+    const x = TOOLS.find((q) => q.id === now)!;
+    hint.hidden = read.has(x.id) || closed.has(x.id);
+    if (!hint.hidden) hint.replaceChildren(el("b", {}, `${x.name}: `), x.hint, el("div", { class: "row" }, button("Verstanden", () => (closed.add(x.id), showTool())), button("Nicht mehr zeigen", () => (read.add(x.id), showTool()))));
+  };
+  const use = (to: Tool) => {
+    if (to === "look") return setFree(!view);
+    tool = to;
+    if (to === "select" && view) setFree(false);
+    showTool();
+  };
+  const help = helpPage();
+
   document.body.append(
-    el("div", { id: "left" }, el("div", { id: "stage" }, canvas, el("div", { id: "view" }, pill, toFilm), notices), el("div", { id: "bar" }, play, slider, time, undo, redo, free, still), el("div", { id: "soundbar" }, sound.bar, soundNote), timelineHost, status),
-    el("div", { id: "side" }, title, sessionBox, checkBox, inspector, layerList, beatList),
+    el("header", { id: "head" }, title, status, undo, redo, changed, done, button("? Hilfe", () => help.showModal(), { title: "Werkzeuge, Maus und Tasten (?)" })),
+    rail,
+    stageBox,
+    el("aside", { id: "side" }, tabs, ...Object.values(panels)),
+    el("div", { id: "low" }, el("div", { id: "bar" }, play, again1, spoken, everythingLabel, el("span", { id: "soundbar" }, sound.bar, soundNote), time), timeline.film, timelineHost),
+    help,
   );
 
-  const timeline = mountTimeline(timelineHost, { seek: (s) => seek(s), select: (target) => select(target), retime: (o, field, second) => void retime(o, field, second) });
   const ctx = canvas.getContext("2d")!;
   // The scene opens as the viewer sees it, where it is first on screen; before that its camera shows nothing useful.
-  let t = scene.file.on_screen?.length ? Math.min(...scene.file.on_screen.map((x) => timeOf(x.from, scene.beats))) + 0.01 : 0;
+  let t = scene.file.on_screen?.length ? spans[0]![0] + 0.01 : 0;
   /** The free view, or null while the film's camera is shown (#384). */
   let view: View | null = null;
   let pending = false;
+  /** Another version of the scene in the picture, to compare: before a change, or a take of the agent's (#399). */
+  let other: { label: string; scene: Scene } | null = null;
+  const drawn = () => other?.scene ?? scene;
+  buildBeats();
 
   const size = () => {
-    const host = canvas.parentElement!.getBoundingClientRect();
+    const host = stageBox.getBoundingClientRect();
     const w = Math.max(320, Math.floor(Math.min(host.width, (host.height * 16) / 9)));
     const h = Math.round((w * 9) / 16);
     const dpr = window.devicePixelRatio || 1;
     [canvas.width, canvas.height] = [Math.round(w * dpr), Math.round(h * dpr)];
-    canvas.style.width = `${w}px`;
-    canvas.style.height = `${h}px`;
+    for (const e of [canvas, wrap]) [e.style.width, e.style.height] = [`${w}px`, `${h}px`];
   };
   // ---- Selection and the inspector (#249) ---------------------------------------------------------------------------
   let selected: string | null = null;
   let all: Obj[] = [];
+  const nameOf = (target: string) => all.find((o) => o.target === target)?.label ?? partName(target, scene.file.groups);
+  /** One of the things that are kept or put back whole (takes.ts). */
+  const objectName = (object: string) => partName(object, scene.file.groups);
   /** What the scene's checks say now (#253): errors, warnings and the object each names. */
   let checks: Checks = { errors: [], warnings: [], objects: {} };
   let checking = 0;
   /** Asks for the checks after the picture is there (#369); an answer that a later edit overtook is dropped. */
   const recheck = async () => {
     const mine = ++checking;
-    checkBox.replaceChildren(el("div", {}, el("b", {}, "Prüfungen "), "laufen …"));
+    checkBox.replaceChildren("laufen …");
     let now: Checks | undefined;
     try {
       now = ((await (await fetch(`/checks?scene=${encodeURIComponent(name)}`)).json()) as { checks?: Record<string, Checks> }).checks?.[name];
@@ -276,54 +310,129 @@ export async function main(): Promise<void> {
       const target = problemTarget(text);
       if (target) {
         d.classList.add("link");
-        d.addEventListener("click", () => select(target));
+        d.addEventListener("click", () => goTo(target));
       }
       return d;
     };
+    tabs.querySelector("[data-tab=open]")!.textContent = checks.errors.length ? `Offen (${checks.errors.length})` : "Offen";
     checkBox.replaceChildren(
-      el("div", {}, el("b", {}, "Prüfungen "), checks.errors.length || checks.warnings.length ? `${checks.errors.length} Fehler, ${checks.warnings.length} Warnungen` : "alles in Ordnung"),
+      el("div", {}, checks.errors.length || checks.warnings.length ? `${checks.errors.length} Fehler, ${checks.warnings.length} Warnungen` : "alles in Ordnung"),
       ...checks.errors.map((x) => line(x, "err")),
       ...checks.warnings.map((x) => line(x, "warn")),
     );
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Record<string, string> = { places: "Orte", groups: "Gruppen", texts: "Texte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", battles: "Schlachten", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", grows: "Wachsen", spotlights: "Scheinwerfer" };
+  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
+  /** What the picture shows now, as targets; a group in a fight is there through its units. */
+  const inPicture = () => {
+    const m = momentOf(scene, t);
+    const out = new Set(spotsNow(m, view ?? m.view).filter(inside).map((p) => p.target));
+    for (const o of all) if (o.of && out.has(o.target)) out.add(o.of);
+    return out;
+  };
   const showLayers = () => {
     all = objects(scene);
-    timeline.update(scene, all, selected);
-    const byLayer = new Map<string, Obj[]>();
-    for (const o of all) byLayer.set(o.layer, [...(byLayer.get(o.layer) ?? []), o]);
+    timeline.update(scene, all, selected, spans);
+    if (tab === "list") showList();
+  };
+  const showList = () => {
+    const wanted = search.value.trim().toLowerCase();
+    const seen = nowOnly.checked ? inPicture() : null;
+    // The units of a fight stand under it; what stands nowhere counts as now when its time is on.
+    const on = (o: Obj) => !seen || seen.has(o.target) || (!STANDS.test(o.target) && o.times.length === 2 && (o.times[0]!.second ?? 1e9) <= t && t <= (o.times[1]!.second ?? 0));
+    const by = Map.groupBy(all.filter((o) => (!wanted || `${o.label} ${o.id}`.toLowerCase().includes(wanted)) && on(o)), (o) => (o.layer === "units" ? "battles" : o.layer));
+    const order = Object.keys(LAYER_NAMES);
     layerList.replaceChildren(
-      ...[...byLayer].map(([layer, list]) => {
+      ...[...by].sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])).map(([layer, list]) => {
         const d = el("details", { open: "" }, el("summary", {}, `${LAYER_NAMES[layer] ?? layer} (${list.length})`));
         for (const o of list) {
-          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${checks.objects[o.target] ? "⚠ " : ""}${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k" }, o.times[0]?.written ?? ""));
-          row.addEventListener("click", () => select(o.target));
+          const row = el("div", { class: `o${o.target === selected ? " sel" : ""}`, "data-target": o.target }, el("span", {}, `${checks.objects[o.target] ? "⚠ " : ""}${o.locked ? "🔒 " : ""}${o.label}`), el("span", { class: "k", title: o.id }, /^\d+$/.test(o.id) ? (o.times[0]?.second != null ? minutes(o.times[0].second) : "") : o.id));
+          row.addEventListener("click", () => goTo(o.target));
           d.append(row);
         }
         return d;
       }),
     );
+    if (!by.size) layerList.append(el("p", { class: "dim" }, seen ? "Nichts davon ist jetzt im Bild." : "Nichts gefunden."));
+  };
+  search.addEventListener("input", () => showList());
+  nowOnly.addEventListener("change", () => showList());
+
+  const inside = (p: Spot) => p.x >= 0 && p.y >= 0 && p.x <= canvas.width && p.y <= canvas.height;
+  /**
+   * Selects a thing and makes sure it is seen (#394): it stays at this second if it is in the picture now, else it goes to
+   * the first second the film shows it; what the film's camera never shows is offered in the free view.
+   */
+  const goTo = (target: string) => {
+    select(target);
+    say("where", null);
+    const o = all.find((x) => x.target === target);
+    if (!o) return;
+    const mine = new Set([target, ...all.filter((x) => x.of === target || (target.startsWith("battles/") && x.target.startsWith(`${target}/`))).map((x) => x.target)]);
+    const at = (s: number, v?: View | null) => {
+      const m = momentOf(scene, s);
+      return spotsNow(m, v ?? m.view).filter((p) => mine.has(p.target));
+    };
+    if (!STANDS.test(target) && !target.startsWith("battles/")) {
+      const [from, to] = [o.times[0]?.second, o.times[1]?.second];
+      if (from != null && !(from <= t && to != null && t <= to)) seek(from + 0.01);
+      return;
+    }
+    if (at(t, view).some(inside)) return;
+    const film = firstSecond(spans, (s) => at(s).some(inside));
+    if (film !== null) {
+      setFree(false);
+      return seek(film);
+    }
+    const any = at(t).length ? t : firstSecond([[0, scene.seconds]], (s) => at(s).length > 0);
+    if (any === null) return say("where", `${o.label} ist in dieser Szene nie zu sehen.`);
+    say("where", `${o.label} ist nie im Bild der Filmkamera.`, "", button("In der freien Ansicht zeigen", () => {
+      seek(any);
+      const m = momentOf(scene, t);
+      const spot = at(t)[0];
+      setFree(true);
+      if (spot) {
+        assets.blocks.aim(m.view, canvas.width, canvas.height);
+        const [x, y] = assets.blocks.ground(spot.x, spot.y);
+        view = { ...m.view, x, y };
+      }
+      redraw();
+    }), el("button", {}, "Nicht nötig"));
+  };
+
+  /** With nothing selected: the three things most useful now. */
+  const nextThings = () => {
+    const go = (what: string, small: string, then: () => void) => {
+      const b = button(what, then);
+      b.append(el("small", {}, small));
+      return b;
+    };
+    const answered = notes.notes().filter((n) => n.state === "answered").length;
+    const three = [
+      ...(checks.errors.length ? [go(`${checks.errors.length} Fehler ansehen`, "Vorher lässt sich nichts abgeben", () => show("open"))] : []),
+      ...(answered ? [go(`${answered} ${answered === 1 ? "Antwort" : "Antworten"} des Agenten ansehen`, "Du sagst, ob es passt", () => show("notes"))] : []),
+      go("Diesen Satz noch einmal ansehen", "Taste S. Die Leertaste spielt weiter", () => sentence()),
+      go("Dem Agenten eine Notiz schreiben", "Taste N, dann auf die Stelle klicken", () => use("note")),
+      go("Zeigen, was jetzt im Bild ist", "Als Liste, mit Namen. Oder klick gleich ins Bild", () => ((nowOnly.checked = true), show("list"))),
+      ...(session?.batches ? [go(`${count(session.batches)} ansehen`, "Vorher und nachher, Ding für Ding", () => show("open"))] : []),
+    ].slice(0, 3);
+    return el("div", { class: "next" }, el("h2", {}, "Nichts ausgewählt"), el("p", { class: "dim" }, "Das hilft jetzt am meisten:"), ...three);
   };
   const showInspector = () => {
     const o = all.find((x) => x.target === selected);
-    if (!o) {
-      inspector.replaceChildren(el("div", {}, "Klick auf ein Ding im Bild oder in der Liste: was es ist, was es belegt, ob es gesperrt ist."));
-      return;
-    }
+    if (!o) return inspector.replaceChildren(nextThings());
+    const unit = o.layer === "units";
     const rows: [string, string | Node][] = [];
-    if (o.element) rows.push(["Element", `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}`], ["steht für", o.element.stands_for]);
-    if (o.side) rows.push(["Seite", o.side]);
-    for (const w of o.times) rows.push([w.field, timeRow(o, w)]);
-    rows.push(["Fakten", o.facts.length ? o.facts.join(", ") : "keine"]);
-    if (o.assume) rows.push(["angenommen", o.assume]);
-    if (o.why) rows.push(["warum", o.why]);
-    if (o.without_fact) rows.push(["ohne Fakt", o.without_fact]);
-    if (o.note) rows.push(["Notiz", o.note]);
-    for (const [k, v] of Object.entries(o.fields)) if (typeof v !== "object" || v === null || JSON.stringify(v).length < 80) rows.push([k, JSON.stringify(v)]);
-    rows.push(["gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, von Hand (der Agent lässt es)" : "nein")]);
-    for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad", title: c }, german(c))]);
+    if (unit) {
+      const now = o.deeds!.find((d) => t >= d.from && t < d.to);
+      rows.push(["Tut jetzt", now ? `${DEED[now.do]} (${minutes(now.from)} bis ${minutes(now.to)})` : "ist nicht da"]);
+      if (o.fields.blocks) rows.push(["Größe", `${o.fields.blocks} Blöcke, ${o.fields.files} nebeneinander. Das ist keine Zahl von Menschen`]);
+    }
+    if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
+    const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };
+    const often = o.times.filter((w) => TIMES[w.field]);
+    for (const w of often) rows.push([TIMES[w.field]!, timeRow(o, w)]);
     if (o.layer === "groups") {
       let moves: string | null = null;
       try {
@@ -331,22 +440,28 @@ export async function main(): Promise<void> {
       } catch {
         moves = null;
       }
-      rows.push(["jetzt bewegt", moves ? (moves.startsWith("intent") ? `von der Absicht: ${moves.slice(7)}` : `vom Schlüssel ${moves.slice(7)}`) : "steht noch nirgends"]);
-      const k = el("button", { class: "mini", title: "Die Gruppe genau da festhalten, wo sie jetzt steht: ein Schlüssel zu dieser Sekunde, der die Regel (Marsch, Absicht) hier überschreibt" }, "◆ Schlüssel hier");
-      k.addEventListener("click", () => void groupKeyHere(o));
-      rows.push(["Schlüssel", k]);
+      rows.push(["Bewegung", all.some((u) => u.of === o.target && u.deeds!.some((d) => t >= d.from && t < d.to)) ? "kämpft; klick im Bild auf eine ihrer Einheiten" : moves ? (moves.startsWith("intent") ? "folgt einer Absicht des Agenten" : moves.includes("locked") ? "von Hand gesetzt" : "vom Agenten gesetzt") : "steht noch nirgends"]);
     }
+    /** A long English reasoning opens on a click. */
+    const long = (text: string) => (text.length < 130 ? text : el("details", {}, el("summary", {}, `${text.slice(0, text.lastIndexOf(" ", 90))} …`), text));
+    rows.push(["Belegt durch", o.facts.length ? o.facts.join(", ") : (o.without_fact ?? "keinen Fakt")]);
+    if (o.assume) rows.push(["Angenommen", long(o.assume)]);
+    if (o.why) rows.push(["Warum", long(o.why)]);
+    if (o.note) rows.push(["Bemerkung", long(o.note)]);
+    rows.push(["Gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, der Agent lässt es so" : "nein")]);
+    for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad", title: c }, german(c))]);
     if (o.layer === "camera" || o.layer === "groups") {
       const raw = getThing(scene.file, o.target);
       if (o.layer === "camera" && raw) rows.push(["Übergang", easePick(o.target, raw.ease as string | undefined)]);
     }
-    if (o.layer === "groups") {
-      const b = el("button", { class: "mini", title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }, "Ersetzen …");
-      b.addEventListener("click", () => void replaceList(o));
-      rows.push(["Element", b]);
-    }
-    if (MOVABLE.test(o.target)) rows.push(["ziehen", "Ausgewähltes im Bild ziehen verschiebt es (eine Gruppe ganz; mit Alt nur ihren Schlüssel zu dieser Sekunde) und sperrt es."]);
-    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "k" }, o.target), ...(o.times.length ? [strip(o)] : []), el("dl", {}, ...rows.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])));
+    const actions: HTMLElement[] = [];
+    if (o.layer === "groups") actions.push(button("◆ Hier festhalten", () => void groupKeyHere(o), { title: "Die Gruppe ab dieser Sekunde genau da festhalten, wo sie jetzt steht, auch gegen ihren Marsch" }), button("Ersetzen …", () => void replaceList(o), { title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }));
+    actions.push(button("Notiz an den Agenten", () => writeNote(o.target)));
+    const element = o.element ? `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}. Steht für: ${o.element.stands_for}` : null;
+    const technical: [string, string | Node][] = [["Pfad", o.target], ...(element ? [["Element", element] as [string, string]] : []), ...o.times.filter((w) => !TIMES[w.field]).map((w) => [w.field, timeRow(o, w)] as [string, Node]), ...Object.entries(o.fields).filter(([, v]) => typeof v !== "object" || v === null || JSON.stringify(v).length < 80).map(([k, v]) => [k, JSON.stringify(v)] as [string, string])];
+    const dl = (list: [string, string | Node][]) => el("dl", {}, ...list.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]));
+    const drag = MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : unit ? "Verschieben, Drehen und Wege kommen mit dem nächsten Schritt des Editors. Bis dahin: eine Notiz an den Agenten." : "";
+    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "dim" }, /^\d+$/.test(o.id) ? (LAYER_NAMES[o.layer] ?? "") : o.id), ...(often.length && !unit ? [strip(o)] : []), dl(rows), el("div", { class: "row" }, ...actions), ...(drag ? [el("p", { class: "dim" }, drag)] : []), el("details", {}, el("summary", {}, "Technisches"), dl(technical)));
   };
   // ---- Evidence for hand edits (#254) ----------------------------------------------------------------------------------
   /**
@@ -359,7 +474,7 @@ export async function main(): Promise<void> {
     const has = raw ? backing(raw) : null;
     if (has === "assume" || has === "why" || has === "without_fact" || (has === "facts" && what !== "move")) return Promise.resolve([]);
     return new Promise((done) => {
-      const input = el("input", { type: "text", placeholder: "warum hier und so, in einem Satz", style: "width:100%;box-sizing:border-box;margin-top:4px" }) as HTMLInputElement;
+      const input = el("input", { type: "text", placeholder: "warum hier und so, in einem Satz", style: "width:100%;margin-top:5px" }) as HTMLInputElement;
       const ok = el("button", {}, "Mit diesem Warum");
       const still = el("button", {}, "Die Fakten gelten noch");
       const no = el("button", {}, "Abbrechen");
@@ -385,6 +500,7 @@ export async function main(): Promise<void> {
       });
       still.addEventListener("click", () => finish([]));
       no.addEventListener("click", () => finish(null));
+      show("props");
       inspector.prepend(box);
       input.focus();
     });
@@ -426,12 +542,12 @@ export async function main(): Promise<void> {
   const keyEase = el("select", { title: "Wie die Kamera zum neuen Bild kommt" }, ...EASES.map((e) => el("option", { value: e, ...(e === "in-out" ? { selected: "" } : {}) }, e)));
   const keySeconds = el("input", { type: "number", min: "0", step: "0.5", value: "2", style: "width:46px", title: "Sekunden bis zum neuen Bild (0: Schnitt)" }) as HTMLInputElement;
   const keyCam = el("button", { title: "Das Bild, wie es jetzt ist (frei verschoben und gezoomt), als Kamera-Schlüssel zu dieser Sekunde" }, "◆ Kamera hier");
-  timeline.extra.append(keyCam, keyEase, keySeconds, el("span", {}, "s"));
+  timeline.extra.append(keyCam, keyEase, keySeconds, el("span", {}, "s"), still);
   keyCam.addEventListener("click", async () => {
     const v = view ?? momentOf(scene, t).view;
     const key = keyHere(t, scene.beats, { x: v.x, y: v.y, width_km: (v.mpu * 1280) / 1000 }, keyEase.value as Ease, Number(keySeconds.value) || 0);
     const index = withKey(scene.file.camera, key, scene.beats).indexOf(key);
-    const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: `Kamera-Schlüssel ${key.at}` });
+    const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: "Kamera hier gesetzt" });
     if (r && !r.refused) setFree(false);
   });
   /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
@@ -440,14 +556,14 @@ export async function main(): Promise<void> {
     const marks = momentOf(scene, t).marks.filter((k) => k.group === id && k.falling === 0).sort((a, b) => a.index - b.index);
     const g = scene.file.groups.find((x) => x.id === id)!;
     if (marks.length !== g.count) {
-      return say("change", `${id} zeigt zu dieser Sekunde ${marks.length} von ${g.count} Zeichen; ein Schlüssel braucht alle. Wähle eine Sekunde, zu der die Gruppe ganz zu sehen ist.`, "bad");
+      return say("change", `${o.label} zeigt zu dieser Sekunde ${marks.length} von ${g.count} Zeichen; ein Schlüssel braucht alle. Wähle eine Sekunde, zu der die Gruppe ganz zu sehen ist.`, "bad");
     }
     const extra = await evidenceFor(o, "move");
     if (!extra) return;
     const key = { at: beatTimeOfAt(t), points: marks.map((k) => [Math.round(k.x), Math.round(k.y)]), alpha: 1, ease: keyEase.value };
     const ops: Record<string, unknown>[] = [{ op: "key", scene: name, target: `${o.target}/keys`, key }, ...extra];
     if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
-    await act("/session/apply", { ops, note: `Schlüssel für ${id} bei ${key.at}` });
+    await act("/session/apply", { ops, note: `Schlüssel für ${o.label}` });
   };
 
   // ---- Retiming (#251): a time is set as beat + offset, one undo step with the lock ----------------------------------
@@ -457,11 +573,11 @@ export async function main(): Promise<void> {
     if (!extra) return showInspector();
     const ops: Record<string, unknown>[] = [retimeOp(name, o.target, field, written), ...extra];
     if (!o.locked) ops.push({ op: "lock", scene: name, target: o.target });
-    return act("/session/apply", { ops, note: `${field} auf ${written}` });
+    return act("/session/apply", { ops, note: `${o.label}: neue Zeit` });
   };
   const timeRow = (o: Obj, w: Obj["times"][number]) => {
-    const kids: (Node | string)[] = [`${w.written}${w.second === null ? " (nicht lesbar)" : ` = ${w.second.toFixed(2)} s`} `];
-    if (w.second !== null) {
+    const kids: (Node | string)[] = [w.second === null ? `${w.written} (nicht lesbar)` : `${stamp(w.second)} `];
+    if (w.second !== null && movable(w.field)) {
       const s0 = w.second;
       const b = (label: string, title: string, to: () => number) => {
         const x = el("button", { class: "mini", title }, label);
@@ -470,7 +586,7 @@ export async function main(): Promise<void> {
       };
       kids.push(b("−0,5", "eine halbe Sekunde früher", () => s0 - 0.5), b("+0,5", "eine halbe Sekunde später", () => s0 + 0.5), b("jetzt", "auf die Sekunde des Schiebers", () => t));
     }
-    return el("span", {}, ...kids);
+    return el("span", { title: w.written }, ...kids);
   };
   /** The scene's beats as a bar, with a handle for each of the object's times; dragging a handle retimes it. */
   const strip = (o: Obj) => {
@@ -478,7 +594,7 @@ export async function main(): Promise<void> {
     for (const b of scene.beats) bar.append(el("div", { class: "seg", style: `left:${(b.start / scene.seconds) * 100}%;width:${((b.end - b.start) / scene.seconds) * 100}%`, title: b.id }, b.id));
     bar.append(el("div", { class: "now", style: `left:${(t / scene.seconds) * 100}%` }));
     for (const w of o.times) {
-      if (w.second === null) continue;
+      if (w.second === null || !movable(w.field)) continue;
       const h = el("div", { class: "handle", style: `left:${(w.second / scene.seconds) * 100}%`, title: `${w.field}: ${w.written}` });
       h.addEventListener("pointerdown", (e) => {
         e.preventDefault();
@@ -488,7 +604,7 @@ export async function main(): Promise<void> {
         const move = (ev: PointerEvent) => {
           h.style.left = `${(at(ev.clientX) / scene.seconds) * 100}%`;
           h.title = beatTimeOfAt(at(ev.clientX));
-          status.textContent = `${w.field} → ${h.title}`;
+          status.textContent = `→ ${stamp(at(ev.clientX))}`;
         };
         const up = (ev: PointerEvent) => {
           h.removeEventListener("pointermove", move);
@@ -505,6 +621,7 @@ export async function main(): Promise<void> {
 
   const select = (target: string | null) => {
     selected = target;
+    if (target) show("props");
     showLayers();
     showInspector();
     redraw();
@@ -513,29 +630,59 @@ export async function main(): Promise<void> {
    * Where things are in the picture as it is drawn (blocks stand on raised ground seen from a slant), and how far from
    * them a click still means them. The camera is pointed first, since a click may come before the next picture.
    */
-  const spotsNow = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
+  const spotsNow = (m: ReturnType<typeof momentOf>, v: View, of: Scene = scene) => {
     assets.blocks.aim(v, canvas.width, canvas.height);
-    return spots(scene, m, canvas.width, canvas.height, (p) => assets.blocks.px(p));
+    return spots(of, m, canvas.width, canvas.height, (p) => assets.blocks.px(p));
+  };
+  /** A line round a unit's blocks, `out` pixels away from them. */
+  const outline = (points: Spot[], out: number) => {
+    const cross = (o: Spot, a: Spot, b: Spot) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
+    const sorted = [...points].sort((a, b) => a.x - b.x || a.y - b.y);
+    const half = (list: Spot[]) => {
+      const h: Spot[] = [];
+      for (const p of list) {
+        while (h.length > 1 && cross(h[h.length - 2]!, h[h.length - 1]!, p) <= 0) h.pop();
+        h.push(p);
+      }
+      return h.slice(0, -1);
+    };
+    const hull = [...half(sorted), ...half(sorted.reverse())];
+    ctx.beginPath();
+    // Round each corner, so that the line stays as far from the blocks everywhere.
+    hull.forEach((p, i) => {
+      const [a, b] = [hull[(i || hull.length) - 1]!, hull[(i + 1) % hull.length]!];
+      ctx.arc(p.x, p.y, out, Math.atan2(p.y - a.y, p.x - a.x) - Math.PI / 2, Math.atan2(b.y - p.y, b.x - p.x) - Math.PI / 2);
+    });
+    ctx.closePath();
   };
   /** Rings round the selected thing and round what a check finds wrong, drawn over the frame; never part of a still. */
   const ring = (m: ReturnType<typeof momentOf>, scale: number, v: View) => {
-    const shown = spotsNow(m, scale, v);
+    const shown = spotsNow(m, v, drawn());
+    const dpr = window.devicePixelRatio || 1;
+    ctx.save();
+    ctx.lineWidth = 2 * dpr;
+    ctx.strokeStyle = "#ff6a4a";
     for (const p of shown.filter((x) => checks.objects[x.target])) {
-      ctx.save();
-      ctx.strokeStyle = "#ff6a4a";
-      ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
       ctx.beginPath();
       ctx.arc(p.x, p.y, 12 * scale, 0, Math.PI * 2);
       ctx.stroke();
-      ctx.restore();
     }
-    if (!selected) return;
-    for (const p of shown.filter((x) => x.target === selected)) {
+    const units = new Set(all.filter((o) => o.layer === "units" && (o.target === selected || o.of === selected || (selected?.startsWith("battles/") && o.target.startsWith(`${selected}/`)))).map((o) => o.target));
+    ctx.setLineDash([6 * dpr, 4 * dpr]);
+    for (const mine of Map.groupBy(shown.filter((p) => units.has(p.target)), (p) => p.target).values()) {
+      const line = (colour: string, width: number) => {
+        [ctx.strokeStyle, ctx.lineWidth] = [colour, width * dpr];
+        ctx.stroke();
+      };
+      if (mine.length > 2) outline(mine, 15 * scale);
+      else for (const p of mine) ctx.beginPath(), ctx.arc(p.x, p.y, 15 * scale, 0, Math.PI * 2);
+      line("#1b120aaa", 5);
+      line("#ffd27a", 2.5);
+    }
+    for (const p of selected ? shown.filter((x) => x.target === selected && !units.has(x.target)) : []) {
       const [dx, dy] = moving ? [moving.dx, moving.dy] : [0, 0];
-      ctx.save();
       ctx.strokeStyle = moving ? "#fff2c0" : "#ffd27a";
-      ctx.lineWidth = 2 * (window.devicePixelRatio || 1);
-      ctx.setLineDash([5, 4]);
+      ctx.lineWidth = 2 * dpr;
       ctx.beginPath();
       ctx.arc(p.x + dx, p.y + dy, 16 * scale, 0, Math.PI * 2);
       ctx.stroke();
@@ -545,21 +692,59 @@ export async function main(): Promise<void> {
         ctx.lineTo(p.x + dx, p.y + dy);
         ctx.stroke();
       }
-      ctx.restore();
     }
+    ctx.restore();
+  };
+  /** The notes of the sentence spoken now, each at its spot. */
+  const showPins = (v: View) => {
+    assets.blocks.aim(v, canvas.width, canvas.height);
+    const k = canvas.width / (parseFloat(canvas.style.width) || canvas.width);
+    const here = sentenceAt(t);
+    const second = (when: string) => {
+      try {
+        return timeOf(when, scene.beats);
+      } catch {
+        return -1;
+      }
+    };
+    const w = notes.writing();
+    const list = notes.notes().filter((n) => n.spot && n.id !== w?.id && sentenceAt(second(n.when)) === here);
+    pins.replaceChildren(...[...list, ...(w?.spot ? [{ ...w, id: "", state: "draft" as const }] : [])].map((n) => {
+      const [x, y] = assets.blocks.px(n.spot!.at);
+      const b = button(n.state === "answered" ? "!" : "", () => show("notes"), { class: `pin${n.state === "kept" || n.state === "refused" ? " done" : ""}${n.id ? "" : " on"}`, title: n.text, "aria-label": `Notiz: ${n.text}` });
+      [b.style.left, b.style.top] = [`${x / k}px`, `${y / k}px`];
+      return b;
+    }));
   };
 
+  let panelBeat = -1;
   const render = () => {
     pending = false;
-    const m = momentOf(scene, t);
+    const m = momentOf(drawn(), t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
-    drawFrame(ctx, assets, scene, m, scale, view ?? m.view);
-    ring(m, scale, view ?? m.view);
-    time.textContent = `${t.toFixed(2)} / ${scene.seconds.toFixed(2)} s`;
+    const v = view ?? m.view;
+    drawFrame(ctx, assets, drawn(), m, scale, v);
+    if (!playing) ring(m, scale, v);
+    showPins(v);
+    time.textContent = `${stamp(t)} von ${minutes(scene.seconds)}`;
     timeline.setTime(t);
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
-    const v = view ?? m.view;
-    status.textContent = `${view ? "Freie Ansicht" : "Filmkamera"} · Bildbreite ${((v.mpu * 1280) / 1000).toFixed(1)} km · Mitte ${(v.x / 1000).toFixed(1)} / ${(v.y / 1000).toFixed(1)} km`;
+    if (m.beat.index !== panelBeat) {
+      panelBeat = m.beat.index;
+      spoken.textContent = `„${scene.beats[panelBeat]?.text ?? ""}“`;
+      spoken.title = scene.beats[panelBeat]?.text ?? "";
+    }
+    status.textContent = `Bild ${((v.mpu * 1280) / 1000).toFixed(1).replace(".", ",")} km breit`;
+  };
+  /** After the time stands still again: what the panel says about this second. */
+  let settled = 0;
+  const settle = () => {
+    clearTimeout(settled);
+    settled = window.setTimeout(() => {
+      if (playing) return;
+      if (tab === "list" && nowOnly.checked) showList();
+      if (tab === "props" && selected && !inspector.querySelector(".ask") && /^(groups|battles)\//.test(selected)) showInspector();
+    }, 250);
   };
   const redraw = () => {
     if (!pending) {
@@ -569,12 +754,13 @@ export async function main(): Promise<void> {
   };
   const setTime = (s: number) => {
     t = Math.min(scene.seconds, Math.max(0, s));
-    slider.value = String(t);
     redraw();
+    settle();
   };
   /** A second the owner chose: the picture goes there, and the sound plays a snippet of it, or plays on from it (#334). */
   const seek = (s: number) => {
     setTime(s);
+    until = null;
     if (playing) sound.play(t, () => t);
     else sound.scrub(t);
   };
@@ -582,11 +768,87 @@ export async function main(): Promise<void> {
     // Leaving the film's camera while it plays pauses it: the picture would no longer be the film.
     if (on && !view && playing) stop();
     view = on ? { ...(view ?? momentOf(scene, t).view) } : null;
-    free.textContent = on ? "Filmkamera" : "Freie Ansicht";
-    canvas.parentElement!.classList.toggle("free", on);
-    pill.textContent = on ? "Freie Ansicht · der Film ändert sich nicht" : "Filmkamera · so sieht es der Zuschauer";
+    if (on && tool === "note") tool = "note";
+    showView();
     redraw();
   };
+  const showView = () => {
+    stageBox.classList.toggle("free", !!view);
+    stageBox.classList.toggle("compare", !!other);
+    pill.textContent = other ? `${other.label} · noch nichts geändert` : view ? "Freie Ansicht · der Film ändert sich nicht" : "Filmkamera · so sieht es der Zuschauer";
+    toFilm.textContent = other ? "Zurück zur Szene (Esc)" : "Zurück zur Filmkamera (C)";
+    showTool();
+  };
+
+  // ---- Notes for the agent, and what changed (#398, #399) -------------------------------------------------------------
+  const notes = mountNotes(name, noteBox, {
+    when: () => beatTimeOf(t, scene.beats),
+    moment: (when) => {
+      try {
+        const s = timeOf(when, scene.beats);
+        const text = sentenceAt(s).text;
+        return `${minutes(s)}, „${text.length > 46 ? `${text.slice(0, 44)} …` : text}“`;
+      } catch {
+        return when;
+      }
+    },
+    nameOf: (on) => nameOf(on),
+    go: (n) => {
+      try {
+        seek(timeOf(n.when, scene.beats));
+      } catch {
+        // Its sentence is gone from the script: the note still says what it is about.
+      }
+      if (n.on !== "map" && all.some((o) => o.target === n.on)) {
+        selected = n.on;
+        showLayers();
+        showInspector();
+      }
+    },
+    changes: () => show("open"),
+    pick: () => use("note"),
+    say: (what, bad) => {
+      const link = /^(.*?)(https:\S+)$/.exec(what);
+      say("notes", link ? el("span", {}, link[1]!, el("a", { href: link[2]!, target: "_blank", rel: "noopener" }, "Pull Request ansehen")) : what, bad ? "bad" : "good");
+    },
+    changed: () => {
+      const waiting = notes?.notes().filter((n) => n.state === "answered").length;
+      tabs.querySelector("[data-tab=notes]")!.textContent = waiting ? `Notizen (${waiting})` : "Notizen";
+      if (!selected && !inspector.querySelector(".ask")) showInspector();
+      redraw();
+    },
+  });
+  /** Opens a note about a thing, or about a spot of the picture in canvas pixels. */
+  const writeNote = (on: string, at?: { x: number; y: number }) => {
+    if (playing) stop();
+    const m = momentOf(scene, t);
+    const mine = at ? [at] : spotsNow(m, view ?? m.view).filter((p) => p.target === on);
+    assets.blocks.aim(view ?? m.view, canvas.width, canvas.height);
+    const middle = mine.length ? assets.blocks.ground(mine.reduce((a, p) => a + p.x, 0) / mine.length, mine.reduce((a, p) => a + p.y, 0) / mine.length) : null;
+    tool = "select";
+    showTool();
+    show("notes");
+    notes.write(on, middle ? { stage: scene.file.stage, at: [Math.round(middle[0]), Math.round(middle[1])] } : undefined);
+  };
+  let asked = 0;
+  const changes = mountChanges(name, changeBox, {
+    nameOf: objectName,
+    go: (object) => goTo(object),
+    compare: async (label, file?: SceneFile) => {
+      const mine = ++asked;
+      if (label === null || !file) other = null;
+      else {
+        const next = await loadScene(name, look, file);
+        if (mine !== asked) return;
+        other = { label, scene: next.scene };
+      }
+      showView();
+      redraw();
+    },
+    act: (path, payload) => act(path, payload),
+    seek: (s) => seek(s),
+    say: (what) => say("change", what, "bad"),
+  });
 
   /** Says when the editor draws without the graphics card, and draws less finely then. */
   const saysSlow = () => {
@@ -612,9 +874,12 @@ export async function main(): Promise<void> {
     say("load", null);
     ({ scene, assets, script } = next);
     saysSlow();
-    slider.max = String(scene.seconds);
+    other = null;
+    spans = shownSpans(scene);
     title.textContent = scene.file.title;
+    panelBeat = -1;
     buildBeats();
+    showView();
     showLayers();
     showInspector();
     setTime(t);
@@ -633,7 +898,7 @@ export async function main(): Promise<void> {
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     // On raised ground the way goes from the place under the thing to the place under the pointer.
     const over = (): [number, number] => {
-      const at = spotsNow(m, scale, v).find((x) => x.target === target);
+      const at = spotsNow(m, v).find((x) => x.target === target);
       if (!at) return [(dx / scale) * v.mpu, (-dy / scale) * v.mpu];
       const [p, q] = [assets.blocks.ground(at.x, at.y), assets.blocks.ground(at.x + dx, at.y + dy)];
       return [q[0] - p[0], q[1] - p[1]];
@@ -654,7 +919,7 @@ export async function main(): Promise<void> {
     if (!extra) return redraw();
     ops.push(...extra);
     if (!o.locked) ops.push({ op: "lock", scene: name, target });
-    await act("/session/apply", { ops, note: `gezogen um ${by[0]} m Ost, ${by[1]} m Nord` });
+    await act("/session/apply", { ops, note: `${o.label} verschoben` });
   };
 
   // ---- The session (#248) -----------------------------------------------------------------------------------------
@@ -669,23 +934,28 @@ export async function main(): Promise<void> {
   const count = (n: number) => `${n} ${n === 1 ? "Änderung" : "Änderungen"}`;
   /** Whose changes a session holds, in words. */
   const whose = (s: Session) => [...(s.batches - s.agent ? [`${count(s.batches - s.agent)} von dir`] : []), ...(s.agent ? [`${count(s.agent)} vom Agenten`] : [])].join(" und ");
-  const batchText = (b: Batch) => `${b.note ?? `${b.op}${b.target ? ` ${b.target}` : ""}`}${b.scene !== name ? ` (${b.scene})` : ""}`;
+  /** A step in the owner's words: his own note, or what it did to what. */
+  const batchText = (b: Batch) => {
+    const back = /^Rejected: (.+)$/.exec(b.note ?? "");
+    const what = back ? `zurückgesetzt: ${back[1]!.split(", ").map((k) => objectName(k.slice(k.indexOf(":") + 1))).join(", ")}` : b.note?.startsWith("The owner's picks") ? "Vorschläge übernommen" : (b.note ?? `${b.op}${b.target ? ` ${nameOf(b.target)}` : ""}`);
+    return `${what}${b.scene !== name ? ` (${b.scene})` : ""}`;
+  };
   const showSession = () => {
     const s = session!;
     undo.toggleAttribute("disabled", !s.batches);
     redo.toggleAttribute("disabled", !s.redo);
+    changed.textContent = count(s.batches);
+    changed.toggleAttribute("disabled", !s.batches);
+    done.toggleAttribute("disabled", !s.open);
     const kids: (Node | string)[] = [];
-    if (!s.open) kids.push(el("div", {}, "Keine offene Sitzung. Jede Änderung beginnt eine; Verwerfen setzt alles zurück, Behalten macht einen Branch und einen Pull Request."));
+    if (!s.open) kids.push(el("div", {}, "Keine offene Sitzung. Deine erste Änderung beginnt eine."));
     else {
       kids.push(el("div", {}, el("b", {}, "Sitzung "), `seit ${clock(s.started)} · ${count(s.batches)}${s.redo ? ` · ${s.redo} zurückgenommen` : ""} · ${s.scenes.join(", ")}`));
       if (s.last.length) kids.push(el("ol", { start: String(s.batches - s.last.length + 1) }, ...s.last.map((b) => el("li", {}, el("b", {}, b.who === "agent" ? "Agent: " : "Du: "), batchText(b)))));
       if (s.outside.length) kids.push(el("div", { class: "ask" }, `Von außen geändert, seit die Sitzung sie schrieb: ${s.outside.join(", ")}.`));
       const discard = el("button", { class: "warn", title: "Jede berührte Szene so zurückschreiben, wie sie zu Beginn war" }, "Sitzung verwerfen");
-      const keepIt = el("button", { title: checks.errors.length ? "Erst die Fehler der Prüfungen beheben (oder zurücknehmen)" : "Die Änderungen auf einem Branch edit/SZENE-DATUM festhalten und einen Pull Request öffnen" }, "Behalten …");
-      if (checks.errors.length) keepIt.setAttribute("disabled", "");
       discard.addEventListener("click", askDiscard);
-      keepIt.addEventListener("click", () => ask(`${whose(s)} an ${s.scenes.join(", ")} auf einem Branch festhalten und einen Pull Request öffnen?`, "Ja, behalten", () => act("/session/keep")));
-      kids.push(el("div", { class: "row" }, discard, keepIt));
+      kids.push(el("div", { class: "row" }, discard));
     }
     sessionBox.replaceChildren(...kids);
   };
@@ -694,6 +964,21 @@ export async function main(): Promise<void> {
     const no = el("button", {}, "Abbrechen");
     ok.addEventListener("click", then);
     say("change", question, "", ok, no);
+  };
+  /** Hands the session in: a branch and a pull request, with one sentence of why for the agent, if he wants to (#400). */
+  const handIn = () => {
+    const s = session!;
+    if (checks.errors.length) {
+      show("open");
+      return say("change", `Abgeben geht noch nicht: Die Prüfungen finden ${checks.errors.length} Fehler (rechts unter „Offen“). Behebe sie, oder nimm die Änderung zurück.`, "bad");
+    }
+    const why = el("input", { type: "text", id: "reason", placeholder: "Warum? Ein Satz für den Agenten, wenn du magst", style: "width:100%;margin-top:7px" });
+    const waiting = notes.notes().filter((n) => n.state === "draft").length;
+    const ok = el("button", { class: "go" }, "Abgeben");
+    ok.addEventListener("click", () => void act("/session/keep", { why: why.value }));
+    why.addEventListener("keydown", (e) => e.key === "Enter" && ok.click());
+    say("change", el("div", {}, `${whose(s)} an ${s.scenes.join(", ")} abgeben? Daraus wird ein Pull Request.${waiting ? ` ${waiting} ${waiting === 1 ? "Notiz ist" : "Notizen sind"} noch nicht geschickt.` : ""}`, why), "", ok, el("button", {}, "Noch nicht"));
+    why.focus();
   };
   const askDiscard = () => {
     const s = session!;
@@ -705,8 +990,10 @@ export async function main(): Promise<void> {
     if (s.started !== session?.started) newest = 0;
     const theirs = s.last.filter((b) => b.batch > newest && b.who === "agent" && !mine.includes(b.batch));
     newest = Math.max(newest, ...s.last.map((b) => b.batch));
+    const moved = s.steps !== session?.steps || s.started !== session?.started || s.sha !== session?.sha;
     session = s;
     showSession();
+    if (moved) void changes.load();
     return theirs;
   };
   const agentDid = (theirs: Batch[]) => say("outside", `Der Agent hat etwas geändert: ${theirs.map(batchText).join("; ")}`);
@@ -726,6 +1013,7 @@ export async function main(): Promise<void> {
     return mine;
   };
   const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
+    changes.end();
     const base = retry ?? session!.sha ?? "";
     let r: Answer;
     try {
@@ -744,7 +1032,7 @@ export async function main(): Promise<void> {
       else say("change", german(r.refused), "bad");
     } else if (r.kept) {
       const k = r.kept;
-      say("change", el("div", {}, `Behalten auf ${k.branch}${k.pushed ? " (hochgeladen)" : ""}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", {}, k.problems.map(german).join(" · "))] : [])), k.problems.length ? "bad" : "good");
+      say("change", el("div", {}, `Abgegeben${k.pushed ? "" : `, aber nur auf diesem Rechner (Branch ${k.branch})`}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", {}, k.problems.map(german).join(" · "))] : [])), k.problems.length ? "bad" : "good");
     } else say("change", r.notes?.length ? r.notes.join(" · ") : null, "good");
     if (changed || r.scenes?.includes(name)) {
       await reload();
@@ -761,6 +1049,7 @@ export async function main(): Promise<void> {
   const busy = () => waiting > 0 || held || !!moving || !!inspector.querySelector(".ask");
   const sessionNow = async () => (await (await fetch(`/session?scene=${encodeURIComponent(name)}`)).json()) as Session;
   let silent = 0;
+  let looked = 0;
   const watch = async () => {
     try {
       let now = await sessionNow();
@@ -784,6 +1073,7 @@ export async function main(): Promise<void> {
     } catch (e) {
       if (++silent === 2) say("server", reason(e), "bad");
     }
+    if (++looked % 6 === 0) void notes.load();
     setTimeout(watch, 1500);
   };
 
@@ -797,24 +1087,38 @@ export async function main(): Promise<void> {
     say("resume", box, "", el("button", {}, "Weitermachen"), drop);
   }
   setTimeout(watch, 1500);
+  void notes.load();
   undo.addEventListener("click", () => act("/session/undo"));
   redo.addEventListener("click", () => act("/session/redo"));
   /** For the editor's tools (#249 on) and tests: one change as one batch of operations by the owner. */
-  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), selected: () => selected, view: () => view ?? momentOf(scene, t).view, free: () => view !== null };
+  (window as unknown as { studio: unknown }).studio = { apply: (ops: unknown[], note?: string) => act("/session/apply", { ops, ...(note ? { note } : {}) }), time: () => t, scene: () => scene, select: (target: string | null) => select(target), goTo: (target: string) => goTo(target), at: (target: string) => ((m) => spotsNow(m, view ?? m.view).filter((p) => p.target === target))(momentOf(scene, t)), selected: () => selected, view: () => view ?? momentOf(scene, t).view, free: () => view !== null };
 
   slider.addEventListener("input", () => seek(Number(slider.value)));
-  free.addEventListener("click", () => setFree(!view));
-  toFilm.addEventListener("click", () => setFree(false));
   let playing = false;
   let last = 0;
   let frame = 0;
+  /** Where to stop, when only one sentence plays. */
+  let until: number | null = null;
+  /** Plays what the film does not show too: the switch, or a sentence that is never on screen. */
+  let hidden = false;
   const tick = (now: number) => {
     if (!playing) return;
     // The sound is the clock while it plays (#334); before its stems are in, the frame clock.
-    setTime(sound.time() ?? t + (now - last) / 1000);
+    const s = sound.time() ?? t + (now - last) / 1000;
     last = now;
-    if (t >= scene.seconds) stop();
-    else frame = requestAnimationFrame(tick);
+    if (until !== null && s >= until) {
+      setTime(until - 0.02);
+      return stop();
+    }
+    const shown = hidden || everything.checked ? s : shownFrom(spans, s);
+    if (shown === null || shown >= scene.seconds) {
+      setTime(shown === null ? spans.at(-1)![1] : scene.seconds);
+      return stop();
+    }
+    setTime(shown);
+    // Over to where the film shows this scene again.
+    if (shown > s) sound.play(t, () => t);
+    frame = requestAnimationFrame(tick);
   };
   const stop = () => {
     playing = false;
@@ -822,34 +1126,70 @@ export async function main(): Promise<void> {
     cancelAnimationFrame(frame);
     sound.stop();
     play.textContent = "▶ Abspielen";
+    redraw();
+    settle();
+  };
+  const start = (from: number, to: number | null) => {
+    changes.end();
+    until = to;
+    setTime(from);
+    playing = true;
+    play.textContent = "❚❚ Anhalten";
+    sound.play(t, () => t);
+    last = performance.now();
+    frame = requestAnimationFrame(tick);
   };
   play.addEventListener("click", (click) => {
     // Play shows the film, so it goes back to its camera; with Shift the free view stays, to watch from there (#384).
     if (!playing && !click.shiftKey) setFree(false);
     if (playing) return stop();
-    if (t >= scene.seconds) setTime(0);
-    playing = true;
-    play.textContent = "❚❚ Pause";
-    sound.play(t, () => t);
-    last = performance.now();
-    frame = requestAnimationFrame(tick);
+    hidden = false;
+    const from = everything.checked ? (t >= scene.seconds ? 0 : t) : (shownFrom(spans, t) ?? spans[0]![0]);
+    start(from, null);
   });
+  /** This sentence once more, from its start, as the film shows it. */
+  const sentence = () => {
+    if (playing) stop();
+    const b = sentenceAt(t);
+    const from = shownFrom(spans, b.start + 0.01);
+    hidden = from === null || from >= b.end;
+    setFree(false);
+    start(hidden ? b.start + 0.01 : from!, b.end);
+  };
+
+  // ---- Keys: what each does; which key it is stands in editor-keys.ts (#390) -----------------------------------------
+  const DO: Record<KeyId, () => void> = {
+    play: () => play.click(),
+    playFree: () => play.dispatchEvent(new MouseEvent("click", { shiftKey: true })),
+    again: () => sentence(),
+    back: () => seek(t - 0.1),
+    on: () => seek(t + 0.1),
+    backFar: () => seek(t - 1),
+    onFar: () => seek(t + 1),
+    select: () => use("select"),
+    note: () => use("note"),
+    look: () => setFree(!view),
+    none: () => {
+      if (other) return changes.end();
+      if (tool === "note") return use("select");
+      notes.stop();
+      select(null);
+    },
+    undo: () => undo.click(),
+    redo: () => redo.click(),
+    redoToo: () => redo.click(),
+    help: () => help.showModal(),
+  };
+  /** These may repeat while the key is held; the others count once. */
+  const HOLDS: KeyId[] = ["back", "on", "backFar", "onFar"];
   addEventListener("keydown", (e) => {
-    if ((e.target as HTMLElement).tagName === "INPUT" && (e.target as HTMLInputElement).type !== "range") return;
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
-      e.preventDefault();
-      (e.shiftKey ? redo : undo).click();
-    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") {
-      e.preventDefault();
-      redo.click();
-    } else if (e.key === " ") {
-      e.preventDefault();
-      // A held key repeats: only the first press counts.
-      if (!e.repeat) play.dispatchEvent(new MouseEvent("click", { shiftKey: e.shiftKey }));
-    } else if (e.key.toLowerCase() === "c" && !e.ctrlKey && !e.metaKey && !e.altKey && (e.target as HTMLElement).tagName !== "SELECT") {
-      setFree(!view);
-    } else if (e.key === "ArrowRight") seek(t + (e.shiftKey ? 1 : 0.1));
-    else if (e.key === "ArrowLeft") seek(t - (e.shiftKey ? 1 : 0.1));
+    const on = e.target as HTMLElement;
+    // Somebody is writing, or reading the help.
+    if (help.open || on.tagName === "TEXTAREA" || on.tagName === "SELECT" || (on.tagName === "INPUT" && !["range", "checkbox"].includes((on as HTMLInputElement).type))) return;
+    const id = keyOf(e);
+    if (!id) return;
+    e.preventDefault();
+    if (!e.repeat || HOLDS.includes(id)) DO[id]();
   });
 
   // Pan and zoom: a drag on the map or the wheel begins the free view; a click never does (#384).
@@ -865,14 +1205,41 @@ export async function main(): Promise<void> {
     const k = canvas.width / r.width;
     return { x: (e.clientX - r.left) * k, y: (e.clientY - r.top) * k, k };
   };
+  const under = (p: { x: number; y: number }) => {
+    const m = momentOf(scene, t);
+    return hit(spotsNow(m, view ?? m.view), p.x, p.y, (22 * Math.min(canvas.width, canvas.height)) / UNITS);
+  };
+  /** What a click here would select, beside the pointer (#390). */
+  let hovering = 0;
+  const hover = (e: PointerEvent) => {
+    cancelAnimationFrame(hovering);
+    if (playing || other) return void (tip.hidden = true);
+    hovering = requestAnimationFrame(() => {
+      const p = canvasAt(e);
+      const target = under(p);
+      tip.hidden = !target;
+      canvas.classList.toggle("thing", !!target);
+      if (!target) return;
+      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? (MOVABLE.test(target) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
+      const [x, y] = [p.x / p.k, p.y / p.k];
+      tip.style.left = `${Math.min(x + 14, canvas.width / p.k - tip.offsetWidth - 6)}px`;
+      tip.style.top = `${y > 60 ? y - 34 : y + 20}px`;
+    });
+  };
+  canvas.addEventListener("pointerleave", () => {
+    cancelAnimationFrame(hovering);
+    tip.hidden = true;
+  });
   canvas.addEventListener("pointerdown", (e) => {
+    tip.hidden = true;
     down = { x: e.clientX, y: e.clientY };
     // On the selected thing, a drag moves it (#250); anywhere else it pans.
-    if (selected && MOVABLE.test(selected)) {
+    if (e.button !== 0 || other) return;
+    if (tool === "select" && selected && MOVABLE.test(selected)) {
       const m = momentOf(scene, t);
       const scale = Math.min(canvas.width, canvas.height) / UNITS;
       const p = canvasAt(e);
-      if (hit(spotsNow(m, scale, view ?? m.view).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
+      if (hit(spotsNow(m, view ?? m.view).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
         moving = { dx: 0, dy: 0, alt: e.altKey };
         canvas.setPointerCapture(e.pointerId);
         return;
@@ -888,7 +1255,7 @@ export async function main(): Promise<void> {
       redraw();
       return;
     }
-    if (!drag || !down) return;
+    if (!drag || !down) return hover(e);
     if (!canvas.classList.contains("dragging")) {
       if (Math.hypot(e.clientX - down.x, e.clientY - down.y) < CLICK) return;
       canvas.classList.add("dragging");
@@ -912,17 +1279,20 @@ export async function main(): Promise<void> {
     }
     if (down && !canvas.classList.contains("dragging")) {
       // A click, not a drag: select what is under it.
-      const r = canvas.getBoundingClientRect();
-      const k = canvas.width / r.width;
-      const m = momentOf(scene, t);
-      const scale = Math.min(canvas.width, canvas.height) / UNITS;
-      select(hit(spotsNow(m, scale, view ?? m.view), (e.clientX - r.left) * k, (e.clientY - r.top) * k, 22 * scale));
+      const p = canvasAt(e);
+      const target = under(p);
+      if (tool === "note") writeNote(target ?? "map", p);
+      else {
+        if (playing) stop();
+        select(target);
+      }
     }
     down = null;
     drag = null;
     canvas.classList.remove("dragging");
   });
-  canvas.addEventListener(
+  // On everything that lies over the picture too: a hint under the pointer does not stop the zoom.
+  wrap.addEventListener(
     "wheel",
     (e) => {
       e.preventDefault();
@@ -957,11 +1327,10 @@ export async function main(): Promise<void> {
   saysSlow();
   setFree(false);
   setTime(t);
+  show("props");
   showLayers();
   showInspector();
+  void changes.load();
   void recheck();
-  addEventListener("keydown", (e) => {
-    if (e.key === "Escape") select(null);
-  });
   document.body.dataset.ready = "1";
 }

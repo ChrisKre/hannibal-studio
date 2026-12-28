@@ -28,6 +28,28 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 
 **Studio tools** (#298): `npm run studio -- list`, `inspect SCENE [TARGET] [--at S]`, `op BATCH.json [--dry] [--note TEXT] [--skip-locked]`, `ready SCENE…` (whether the scene may go to the owner: the check, pace, ground on the built stage, one empire in one colour; and whether its brief is approved), `history`, `undo`, `redo`, `discard`, `check SCENE…`, `still SCENE S…` (into `renders/studio/`), `clip SCENE FROM TO [--fps N]` (frames and an mp4 where ffmpeg is). A batch is a list of operations, or `{ "note", "ops" }`. It applies as the agent's, all or none, then pace and ground are checked on what changed. You review the agent's batches with `history` before you keep the session. `--who owner` needs the owner's own terminal. `node src/studio/mcp.ts` serves the same tools to an agent over MCP (stdio). Through it everything is the agent's, so it can never unlock or change what the owner locked. Register it with `claude mcp add studio -- node src/studio/mcp.ts`.
 
+## What the page asks the server for
+
+`src/studio/serve.ts`, only on the owner's own computer. Every change goes through the journal as the owner's, with the sha256 of the scene the page last saw.
+
+| Route | Gives or does |
+|---|---|
+| `GET /session/changes` | What changed since the session began, thing by thing, as `studio -- changes` |
+| `GET /session/before?scene=ID&object=OBJECT` | The scene as it is, with that one thing as it was at the start |
+| `POST /session/reject` `{ keys: ["SCENE:OBJECT"] }` | Puts those things back, as `studio -- reject` |
+| `GET /takes?scene=ID`, `GET /takes/scene?scene=ID&set=SET&label=A` | The agent's takes of a scene, and the scene as one take leaves it |
+| `POST /session/pick` `{ set, picks }` | Applies the owner's picks, as `studio -- pick` |
+| `POST /session/keep` `{ why? }` | Hands in; `why` goes on each correction |
+| `GET /notes?in=scenes/ID`, `POST /notes?in=…` | The notes ([below](#notes-for-the-agent-contentnotes)) |
+
+What the owner refuses or picks is not locked by it, unlike what he changes by hand.
+
+## Units of a fight and their deeds
+
+A unit of a battle is a thing of its own on the page: `battles/N/units/ID`, belonging to `groups/ID`. It can be selected and noted, not yet changed.
+
+`battleDeeds(scene, N)` in `src/scene/deeds.ts` says what each unit does from when to when: `stand`, `land`, `march`, `attack`, `fight`, `push`, `give`, `flee`. It reads the steps the battle is worked out from and who touched whom, and writes nothing. The deeds of a unit follow each other without a gap. Ground given or gained of less than a quarter of a block is left out, because nobody sees it.
+
 ## Takes: `content/takes/ID.json`
 
 The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and takes on the Episode pages first). A take is a branch of a scene written as an operation batch; it never changes the scene by itself. Types and functions in `src/studio/takes.ts`.
@@ -53,7 +75,7 @@ The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and tak
 
 ## Notes for the agent: `content/notes/`
 
-What the owner writes at a spot, for a scene or for the campaign map: one format (`src/studio/note-format.ts`), one file each (`scenes~ID.json`, `map~campaign.json`). Built for [the map over time](../campaign-map/README.md#the-map-over-time); the scene editor takes it over with [#398](https://github.com/ChrisKre/hannibal-studio/issues/398).
+What the owner writes at a spot, for a scene or for the campaign map: one format (`src/studio/note-format.ts`), one file each (`scenes~ID.json`, `map~campaign.json`). The scene editor and [the map over time](../campaign-map/README.md#the-map-over-time) use it.
 
 ```json
 {
@@ -71,7 +93,7 @@ What the owner writes at a spot, for a scene or for the campaign map: one format
 | `state` | `draft` (the owner is still writing), `sent`, then the agent's `answered`, `kept` or `refused`, each with an `answer` (`text`, and `what` holds it: a batch, a pull request) |
 | `shows` | Only on the map: what the viewer sees of a city from an event on, in the words of `cities` in a scene. The preview uses it; a scene does not read it yet |
 
-The page saves after each step. Sending hands over all drafts at once, as a branch `edit/notes-…` with a pull request. The agent reads them with `npm run studio -- notes [--json]` or the tool `notes` over MCP, and writes its answer into the file.
+The page saves after each step. Sending hands over all drafts at once, as a branch `edit/notes-…` with a pull request. The agent reads them with `npm run studio -- notes [--json]` or the tool `notes` over MCP; `inspect SCENE` names them too. It answers with `npm run studio -- answer scenes/ID NOTE --text "…" [--what "…"]` or the tool `answer_note`; a draft cannot be answered. The owner then keeps or refuses the answer on the page.
 
 ## What changed in a session (#259)
 
@@ -79,7 +101,7 @@ The page saves after each step. Sending hands over all drafts at once, as a bran
 
 ## The owner's corrections teach the agent: `content/corrections/BRIEF.json` (#260)
 
-When the owner keeps a session in the editor (#248), keep records his corrections in it and puts the files in the same commit as the scenes (`recordCorrections` in `src/studio/corrections.ts`); the editor says how many. `npm run studio -- corrections [--why TEXT]` does the same by hand. It adds the owner's corrections in it to the file of each brief the scene is drawn for: `{ format: 1, brief, corrections: [{ id, brief, version, scene, object, how, boxes, what, why?, at }] }`. A correction is one object and one kind: `hand` (the owner's own operations), `pick` (his picks from takes), `reject` (the agent's change he rejected) or `lock`. `boxes` are the storyboard feedback boxes it falls under (a move: `logic`; a retime: `pace`; a replace: `off-style`; the camera: `camera`; texts: `read-time`; a lock: `keep`; an edit of the owner's also gets `keep`, because it locks what it touches, #300); `what` lists the changes. Ids come from what changed and when, so recording the same session twice adds nothing; `--dry` shows them without writing.
+When the owner keeps a session in the editor (#248), keep records his corrections in it and puts the files in the same commit as the scenes (`recordCorrections` in `src/studio/corrections.ts`); the editor says how many and asks for one optional sentence, `why`. `npm run studio -- corrections [--why TEXT]` does the same by hand. It adds the owner's corrections in it to the file of each brief the scene is drawn for: `{ format: 1, brief, corrections: [{ id, brief, version, scene, object, how, boxes, what, why?, at }] }`. A correction is one object and one kind: `hand` (the owner's own operations), `pick` (his picks from takes), `reject` (the agent's change he rejected) or `lock`. `boxes` are the storyboard feedback boxes it falls under (a move: `logic`; a retime: `pace`; a replace: `off-style`; the camera: `camera`; texts: `read-time`; something added or removed: `mismatch`; a lock: `keep`; an edit of the owner's also gets `keep`, because it locks what it touches, #300); `what` lists the changes. Ids come from what changed and when, so recording the same session twice adds nothing; `--dry` shows them without writing.
 
 - `npm run storyboard -- round STORE.json` adds the corrections no version has answered yet to the Scene issue of the brief's next round, under "What the owner corrected in the studio", with their ids among the issue's `comments`.
 - A version answers a correction as it answers a comment: in `changes[].replies`, by the correction's id.

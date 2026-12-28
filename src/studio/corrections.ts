@@ -41,7 +41,7 @@ export interface CorrectionsFile {
 }
 
 /** The box an operation falls under: where things stand, when they move, how they look, what the camera does. */
-function boxesOf(op: Op, object: string): string[] {
+export function boxesOf(op: Op, object: string): string[] {
   if (object === "camera" || object === "on_screen") return ["camera"];
   if (object === "texts") return ["read-time"];
   switch (op.op) {
@@ -53,6 +53,10 @@ function boxesOf(op: Op, object: string): string[] {
       return ["off-style"];
     case "lock":
       return ["keep"];
+    // Something was missing, or something was too much: the picture did not show what is told.
+    case "add":
+    case "remove":
+      return ["mismatch"];
     case "fight":
     case "volley":
       return ["unclear"];
@@ -70,10 +74,10 @@ function boxesOf(op: Op, object: string): string[] {
 function howOf(e: Entry): Correction["how"] | null {
   if (e.op.op === "lock") return e.who === "owner" ? "lock" : null;
   if (e.op.op === "unlock") return null;
-  if (e.who === "owner") return "hand";
+  // Picked and refused in the editor by himself, or by the agent on his word.
   if (e.note?.startsWith("The owner's picks")) return "pick";
   if (e.note?.startsWith("Rejected:")) return "reject";
-  return null;
+  return e.who === "owner" ? "hand" : null;
 }
 
 const hash = (s: string) => {

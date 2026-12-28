@@ -49,7 +49,7 @@ Details in [lanes](docs/lanes.md).
 
 ## Writing docs
 
-- One folder per feature, `docs/features/NAME/`: `README.md` (only what is true now, in plain words), `formats.md` (exact formats), `proposal.md` (only what is open), `evidence/` (proof that it works, and how to make it again). The features move there step by step ([#515](https://github.com/ChrisKre/hannibal-studio/issues/515)); the pattern is [voice and sound](docs/features/voice-and-sound/README.md).
+- One folder per feature, `docs/features/NAME/`: `README.md` (only what is true now, in plain words), `formats.md` (exact formats), `proposal.md` (only what is open), `evidence/` (proof that it works, and how to make it again). The pattern is [voice and sound](docs/features/voice-and-sound/README.md).
 - A rule stands in one place; other pages link to it. What is out is deleted: git keeps the history.
 
 ## Done

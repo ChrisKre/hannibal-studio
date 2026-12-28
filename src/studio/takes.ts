@@ -282,6 +282,14 @@ function touches(before: SceneFile, now: SceneFile, c: Change, object: string): 
 /** An error per object the agent (or an edit from outside) changed although the owner locked it. */
 export const lockErrors = (xs: SessionChange[]) => xs.filter((x) => x.locked && x.by.some((w) => w !== "owner")).map((x) => `${x.scene}:${x.object} is locked by the owner, and ${x.by.filter((w) => w !== "owner").join(" and ")} changed it`);
 
+/** A scene as the session found it, or as it is now with only one object as it was then: the "before" of a comparison. */
+export function asBefore(st: Studio, scene: string, object?: string): SceneFile {
+  const snap = st.snapshot().files[scene];
+  if (!snap) return st.read(scene);
+  const then = JSON.parse(snap.text) as SceneFile;
+  return object ? takeObjects(st.read(scene), then, [object]) : then;
+}
+
 /** The batch that puts the named objects (`SCENE:OBJECT`) back as they were when the session began. */
 export function rejectBatch(st: Studio, keys: string[]): { note: string; ops: Op[] } {
   const snap = st.snapshot();

@@ -9,7 +9,8 @@
 import { battleProblems } from "./battle.ts";
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Moment, momentOf, type Scene, timeOf } from "./model.ts";
-import { shownSpans, STEP } from "./ground-check.ts";
+import { STEP } from "./ground-check.ts";
+import { shownSpans } from "./shown.ts";
 
 /** Layout units a second: about one and a half counters (19 to 26 units wide), or a fortieth of the picture's width. */
 export const PACE = { max: 32 };

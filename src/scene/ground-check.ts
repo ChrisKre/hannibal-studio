@@ -14,6 +14,7 @@ import { smooth, smoothLines } from "../web/ground-shapes.ts";
 import { fighters } from "./battle.ts";
 import { GROUND_OF } from "./placement.ts";
 import { type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
+import { shownSpans } from "./shown.ts";
 
 /** How often the film is sampled, seconds. */
 export const STEP = 0.1;
@@ -121,12 +122,6 @@ export interface GroundSpan {
   to: number;
   /** Stage metres where it was first wrong. */
   at: Pair;
-}
-
-/** The spans of seconds in which the scene is shown (`on_screen`), or all of it. */
-export function shownSpans(s: Scene): [number, number][] {
-  const list = s.file.on_screen ?? [];
-  return list.length ? list.map((x) => [timeOf(x.from, s.beats), timeOf(x.to, s.beats)]) : [[0, s.seconds]];
 }
 
 const inPicture = (m: Moment, x: number, y: number) =>

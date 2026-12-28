@@ -22,6 +22,8 @@
  *   changes [--json]                               what changed in the session, object by object, and who (#259)
  *   reject SCENE:OBJECT…                           those objects back as the session began (#259)
  *   notes [--json]                                 the owner's notes that wait for the agent (content/notes/)
+ *   answer scenes/ID NOTE --text TEXT [--what TEXT]
+ *                                                  answers a note that was sent; --what holds the change (#398)
  *   corrections [--why TEXT] [--dry]               the owner's corrections in this session, added to each brief's
  *                                                  content/corrections/BRIEF.json (on keep, #260)
  *
@@ -234,6 +236,14 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
       else print(noteLines(books));
       return 0;
     }
+    if (sub === "answer") {
+      const { answerNote } = await import("./notes.ts");
+      const [text, what] = [option(args, "--text"), option(args, "--what")];
+      if (args.length !== 2 || !text) throw new Refused("answer scenes/ID NOTE --text SENTENCE [--what BATCH|TAKES|PULL-REQUEST]");
+      answerNote(root, args[0]!, args[1]!, text, what);
+      console.log(`Answered ${args[1]} in ${args[0]}: the owner sees it on the note, and keeps or refuses it.`);
+      return 0;
+    }
     if (sub === "corrections") {
       const why = option(args, "--why");
       const dry = flag(args, "--dry");
@@ -260,6 +270,6 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] [--skip-locked] | ready SCENE… | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT… | corrections [--why TEXT]");
+  console.error("Usage: studio [serve] | list | inspect SCENE [TARGET] [--at S] | op BATCH.json [--dry] [--skip-locked] | ready SCENE… | history [SCENE] | undo | redo | discard [--force] | check SCENE… | still SCENE S… | clip SCENE FROM TO | takes [SET] | take-stills SET | pick PICKS.json | changes | reject SCENE:OBJECT… | corrections [--why TEXT] | notes [--json] | answer scenes/ID NOTE --text TEXT [--what TEXT]");
   return 1;
 }

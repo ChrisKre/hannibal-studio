@@ -27,7 +27,7 @@ import { basename, join } from "node:path";
 import { once } from "node:events";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
 import { lightArg, lightQuery, loadScene, needsThree, sceneSite } from "../scene/command.ts";
-import { shownSpans } from "../scene/ground-check.ts";
+import { shownSpans } from "../scene/shown.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { body, CARD_FLAGS, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
 import { type Chunk, chunksOf, cutOf, frameCount, type Shot } from "./cut.ts";

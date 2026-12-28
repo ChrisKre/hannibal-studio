@@ -21,7 +21,14 @@
  *   POST /session/undo | /redo     the last batch back, or again; undo asks (409, theirs) before it takes back the
  *                                  agent's batch, and takes it with ?theirs=1 (#388)
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
- *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
+ *   POST /session/keep             {why?}: the branch edit/SCENE-DATE, pushed, and the pull request; the reason goes to
+ *                                  the scene designer with the corrections (#400)
+ *   GET  /session/changes          each thing changed since the session began, and by whom (#399)
+ *   GET  /session/before?scene=&object=  the scene with that thing as the session found it, to compare
+ *   POST /session/reject           {keys: ["SCENE:OBJECT"]}: those things back as the session found them
+ *   GET  /takes?scene=             the agent's takes that change this scene, by set, with what each changes
+ *   GET  /takes/scene?scene=&set=&label=  the scene as a take leaves it
+ *   POST /session/pick             {set, picks}: the owner's picks, thing by thing (takes.ts)
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
  *   GET  /notes?in=                the notes for the agent of "scenes/ID" or "map/campaign"; POST a step (note-format.ts),
  *                                  {send:true} hands them in as a pull request
@@ -36,12 +43,15 @@ import { body, serveSite } from "../map/stills.ts";
 import { notInBlocks } from "../scene/blocks.ts";
 import { lightArg, lightQuery, LIGHTS, loadScene, needsThree, sceneSite, sceneStills } from "../scene/command.ts";
 import { ELEMENTS } from "../scene/elements.ts";
+import { shownSpans } from "../scene/shown.ts";
 import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
+import { cutOf } from "../film/cut.ts";
 import { soundRoute } from "../sound/serve.ts";
 import { checksInThread } from "./checks.ts";
 import { getThing } from "./inspect.ts";
 import { type Entry, NotYours, Studio } from "./journal.ts";
+import { asBefore, pickBatch, type Picks, readTakes, rejectBatch, sessionChanges, takeResult } from "./takes.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
 import { type NoteStep, noteStep } from "./note-format.ts";
@@ -59,12 +69,27 @@ export interface SceneEntry {
   beats: number | null;
   /** Why the scene cannot be opened, as the command line would say it; null when it can. */
   problem: string | null;
+  /** When the film shows it: spans of seconds of its script. Null when it does not load, or the film's cut does not hold. */
+  shown: [number, number][] | null;
+}
+
+/** Fills in when the film of each script shows which of its scenes (src/film/cut.ts). */
+function withCut(list: (SceneEntry & { spans?: [number, number][] | null })[]): SceneEntry[] {
+  for (const mine of Map.groupBy(list.filter((s) => s.seconds !== null), (s) => s.script).values()) {
+    try {
+      const { shots } = cutOf(mine.map((s) => ({ id: s.id, spans: s.spans ?? null, seconds: s.seconds! })));
+      for (const s of mine) s.shown = shots.filter((x) => x.scene === s.id).map((x) => [x.from, x.to]);
+    } catch {
+      // The film's own command says what is wrong with the cut.
+    }
+  }
+  return list.map(({ spans: _, ...s }) => s);
 }
 
 export function sceneList(root: string): SceneEntry[] {
   const dir = join(root, "content", "scenes");
   if (!existsSync(dir)) return [];
-  return readdirSync(dir)
+  return withCut(readdirSync(dir)
     .filter((f) => f.endsWith(".json"))
     .sort()
     .map((f) => {
@@ -75,11 +100,11 @@ export function sceneList(root: string): SceneEntry[] {
         const s = loadScene(root, id);
         const stage = join(root, "data", "cache", "map", s.file.stage, "stage.json");
         const problem = existsSync(stage) ? notInBlocks(s.file, (JSON.parse(readFileSync(stage, "utf8")) as { box: { cell: number } }).box.cell) : `stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`;
-        return { id, title: s.file.title, stage: s.file.stage, script: s.file.script, seconds: s.seconds, beats: s.beats.length, problem };
+        return { id, title: s.file.title, stage: s.file.stage, script: s.file.script, seconds: s.seconds, beats: s.beats.length, problem, shown: null, spans: s.file.on_screen?.length ? shownSpans(s) : null };
       } catch (e) {
-        return { id, title: file.title ?? id, stage: file.stage ?? "?", script: file.script ?? "?", seconds: null, beats: null, problem: (e as Error).message };
+        return { id, title: file.title ?? id, stage: file.stage ?? "?", script: file.script ?? "?", seconds: null, beats: null, problem: (e as Error).message, shown: null };
       }
-    });
+    }));
 }
 
 /** One batch as the page names it: who made it, its note, how many operations, and the first thing it changed. */
@@ -122,6 +147,17 @@ export function problemTarget(text: string): string | null {
   if (path) return `${path[1]}/${path[2]}`;
   const group = /^group ([\w-]+)/.exec(text);
   return group ? `groups/${group[1]}` : null;
+}
+
+/** The agent's takes that change a scene, by set: what the page needs to show them in place and take them over (#399). */
+export function takesOf(root: string, scene: string) {
+  return [...Map.groupBy(readTakes(root).filter((t) => t.scene === scene), (t) => t.set)].map(([set, takes]) => ({
+    set,
+    takes: takes.sort((a, b) => a.label.localeCompare(b.label)).map((t) => {
+      const r = takeResult(root, t);
+      return { label: t.label, note: t.note, seconds: t.seconds, errors: r.errors, warnings: r.warnings, objects: r.objects.map(({ scene, object, how }) => ({ scene, object, how })) };
+    }),
+  }));
 }
 
 /** The scene's part of `npm run check` (evidence, realms, pace, ground where the stage is built, hand edits), by object (#253). */
@@ -214,6 +250,19 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         return;
       }
       if (url.pathname === "/session" && req.method === "GET") return send(res, 200, sessionState(studio, url.searchParams.get("scene") ?? undefined));
+      if (req.method === "GET" && ["/session/changes", "/session/before", "/takes", "/takes/scene"].includes(url.pathname)) {
+        const [scene, object] = [url.searchParams.get("scene") ?? "", url.searchParams.get("object")];
+        try {
+          if (url.pathname === "/session/changes") return send(res, 200, { changes: studio.open() ? sessionChanges(studio).map(({ scene, object, how, by, locked }) => ({ scene, object, how, by, locked })) : [] });
+          if (url.pathname === "/session/before") return send(res, 200, asBefore(studio, scene, object ?? undefined));
+          if (url.pathname === "/takes") return send(res, 200, { sets: takesOf(root, scene) });
+          const take = readTakes(root).find((t) => t.set === url.searchParams.get("set") && t.label === url.searchParams.get("label"));
+          const file = take && takeResult(root, take).files?.[scene];
+          return file ? send(res, 200, file) : send(res, 404, { refused: "no such take of this scene" });
+        } catch (e) {
+          return send(res, 409, { refused: (e as Error).message });
+        }
+      }
       if (url.pathname === "/elements" && req.method === "GET") {
         const id = url.searchParams.get("scene") ?? "";
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
@@ -242,6 +291,13 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
             const outcome = studio.apply(given.ops as Parameters<Studio["apply"]>[0], "owner", typeof given.note === "string" && given.note ? { note: given.note } : {});
             return send(res, 200, { scenes: outcome.scenes, notes: outcome.entries.flatMap((e) => e.notes ?? []), checks: checksNow(outcome.scenes), session: state() });
           }
+          if (what === "reject" || what === "pick") {
+            // What he refuses goes back to what it was, so it carries no lock of his hand.
+            const { note, ops } = what === "reject" ? rejectBatch(studio, (JSON.parse(sent || "{}") as { keys?: string[] }).keys ?? []) : pickBatch(root, JSON.parse(sent || "{}") as Picks);
+            if (!ops.length) return send(res, 200, { scenes: [], session: state() });
+            const outcome = studio.apply(ops, "owner", { note, lockOwner: false });
+            return send(res, 200, { scenes: outcome.scenes, checks: checksNow(outcome.scenes), session: state() });
+          }
           if (what === "undo" || what === "redo") {
             const outcome = what === "undo" ? studio.undo(url.searchParams.get("theirs") === "1" ? {} : { by: "owner" }) : studio.redo();
             return send(res, 200, { scenes: outcome?.scenes ?? [], checks: checksNow(outcome?.scenes ?? []), session: state() });
@@ -254,7 +310,8 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
             // No keep while a touched scene breaks the checks (#253): errors block, warnings do not.
             const broken = Object.entries(checksOf(sessionState(studio).scenes)).filter(([, c]) => c.errors.length);
             if (broken.length) throw new Refused(`the checks find errors in ${broken.map(([id, c]) => `${id} (${c.errors.length})`).join(", ")}; fix them, undo, or discard`);
-            return send(res, 200, { kept: keep(studio, opts.keep ?? {}), session: state() });
+            const why = (JSON.parse(sent || "{}") as { why?: unknown }).why;
+            return send(res, 200, { kept: keep(studio, { ...opts.keep, ...(typeof why === "string" && why.trim() ? { why: why.trim() } : {}) }), session: state() });
           }
         } catch (e) {
           if (e instanceof NotYours) return send(res, 409, { refused: e.message, theirs: batchLine(e.entries), session: state() });
