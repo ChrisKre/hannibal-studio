@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio sent Syphax's envoys home quickly and hid the bad news: he told his soldiers that Syphax, like Masinissa before him, was asking why they were taking so long to come to Africa",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-24",
+      "words": "legatis propere, priusquam res volgaretur, remissis"
+    },
+    {
+      "source": "livy-latin-29-24",
+      "words": "avertit a vero falsis praeoccupando mentes hominum"
+    },
+    {
+      "source": "livy-latin-29-24",
+      "words": "nunc Syphacem mittere legatos idem admirantem, quae tam diuturnae morae sit causa"
+    }
+  ],
+  "hook": "Scipio loses an ally and tells his men the opposite",
+  "status": "compared",
+  "compared": {
+    "hash": "735bb525ab0c337f3a0645f18d6f6813919ca9f372d447314be8ef6887a6ced4"
+  }
+}

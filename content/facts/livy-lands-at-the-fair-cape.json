@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says that when the fog cleared Scipio asked the name of the nearest headland; hearing it was called the Cape of the Beautiful One, he said he liked the omen and had the ships steer there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-27",
+      "words": "cum Pulchri promunturium id vocari audisset, placet omen inquit; huc dirigite naves"
+    }
+  ],
+  "hook": "Scipio lands where the name sounds good",
+  "status": "compared",
+  "compared": {
+    "hash": "b9b653b4ce541cda1611d59bd524057488fdd6d8098142c7d0b8b892f2445f19"
+  }
+}

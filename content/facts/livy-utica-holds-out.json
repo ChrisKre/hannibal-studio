@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio besieged Utica for about forty days, from sea and land and with siege engines, without success; when Hasdrubal and Syphax arrived with very large armies he withdrew and, as winter was near, built a camp on a headland joined to the mainland by a narrow ridge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-35",
+      "words": "et a classe navales socii"
+    },
+    {
+      "source": "livy-latin-29-35",
+      "words": "tormenta machinasque"
+    },
+    {
+      "source": "livy-latin-29-35",
+      "words": "cum quadraginta ferme dies nequiquam omnia experiens obsedisset Uticam, abscederet"
+    },
+    {
+      "source": "livy-latin-29-35",
+      "words": "castra hiberna in promunturio, quod tenui iugo continenti adhaerens in aliquantum maris spatium extenditur"
+    }
+  ],
+  "hook": "Forty days at Utica, and nothing to show for it",
+  "status": "compared",
+  "compared": {
+    "hash": "6cdd956a9f9b0fce2c7cd69a00557388b38daf4fa435d4be381c5049b574180d"
+  }
+}

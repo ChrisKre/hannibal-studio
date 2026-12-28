@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal, son of Gisgo, won King Syphax for Carthage by giving him his daughter in marriage and hurrying the wedding; then he pressed him, with the girl's coaxing to help, to warn Scipio not to cross to Africa counting on his old promises",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-23",
+      "words": "virginem a Carthagine arcessit maturatque nuptias"
+    },
+    {
+      "source": "livy-latin-29-23",
+      "words": "perpellit blanditiis quoque puellae adhibitis ut legatos in Siciliam ad Scipionem mittat"
+    },
+    {
+      "source": "livy-latin-29-23",
+      "words": "ne prioribus suis promissis fretus in Africam traiciat"
+    }
+  ],
+  "hook": "A wedding costs Scipio his ally",
+  "status": "compared",
+  "compared": {
+    "hash": "002816c349849b3b748e72e41a6a8a4c3bd8efd84a2fb98fbecb97b53191a1ff"
+  }
+}

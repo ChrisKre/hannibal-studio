@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Masinissa's arrival pleased the Romans above all; some say he came with no more than two hundred horsemen, most say with two thousand, and Livy thinks the small number fits an exile better",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-29-29",
+      "words": "laetissimus tamen Romanis in principio rerum gerendarum adventus fuit Masinissae; quem quidam cum ducentis haud amplius equitibus, plerique cum duum milium equitatu"
+    },
+    {
+      "source": "livy-latin-29-33",
+      "words": "cum modico potius quam cum magno praesidio equitum ad Scipionem quoque postea venisse Masinissam credam"
+    },
+    {
+      "source": "livy-latin-29-33",
+      "words": "haec paucitas exsulis fortunae conveniens est"
+    }
+  ],
+  "hook": "A king without a kingdom rides into camp",
+  "status": "compared",
+  "compared": {
+    "hash": "95effd204a752d8ad6814a7c194e344c016d6f3d1fc4dfb95b13627492a820ee"
+  }
+}

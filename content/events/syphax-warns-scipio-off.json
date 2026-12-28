@@ -1,0 +1,28 @@
+{
+  "title": "Syphax marries Hasdrubal's daughter and warns Scipio off",
+  "facts": [
+    "livy-syphax-marries-hasdrubals-daughter",
+    "livy-scipio-lies-to-his-army"
+  ],
+  "who": [
+    "syphax",
+    "hasdrubal-son-of-gisgo",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-investigated"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

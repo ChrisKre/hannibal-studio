@@ -1,0 +1,34 @@
+{
+  "title": "Scipio gathers army and fleet at Lilybaeum",
+  "facts": [
+    "livy-men-of-cannae-go-to-africa",
+    "livy-size-of-the-africa-army-unknown",
+    "livy-lights-of-the-fleet-at-night"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "lilybaeum",
+    "sure": "stated",
+    "from": [
+      "livy-men-of-cannae-go-to-africa"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syphax-warns-scipio-off"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

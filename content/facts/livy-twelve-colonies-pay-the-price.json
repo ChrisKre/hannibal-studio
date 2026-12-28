@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Senate now punished the twelve Latin colonies that had refused soldiers for nearly six years: each had to give twice as many foot soldiers as it had ever given since the enemy came to Italy, and a hundred and twenty horsemen, chosen from its richest men, for service outside Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-15",
+      "words": "colonias Latinas duodecim"
+    },
+    {
+      "source": "livy-latin-29-15",
+      "words": "annum iam ferme sextum vacationem militiae"
+    },
+    {
+      "source": "livy-latin-29-15",
+      "words": "duplicatum eius summae numerum peditum daret et equites centenos vicenos"
+    },
+    {
+      "source": "livy-latin-29-15",
+      "words": "quam locupletissimi legerentur mitterenturque ubicumque extra Italiam"
+    }
+  ],
+  "hook": "Twelve colonies said no. Now comes the bill",
+  "status": "compared",
+  "compared": {
+    "hash": "96ee0c19f547d8c8a3f995889ae2cf8911b85e2f09bfdfddc7bf8e52d8c26917"
+  }
+}

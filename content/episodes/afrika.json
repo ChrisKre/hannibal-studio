@@ -9,8 +9,15 @@
   "question": "Wie schlägt man zwei Heere in einer Nacht?",
   "events": [
     "scipio-investigated",
+    "battles-near-croton",
     "syphax-rules-all-numidia",
+    "syphax-warns-scipio-off",
+    "fleet-gathers-at-lilybaeum",
     "scipio-crosses-to-africa",
+    "panic-in-africa",
+    "masinissa-joins-scipio-in-africa",
+    "hanno-trapped-at-salaeca",
+    "siege-of-utica-fails",
     "camps-burned"
   ],
   "threads": [
@@ -21,8 +28,20 @@
       "camps-set-on-fire",
       "carthaginian-winter-huts",
       "hoyos-syphax-takes-all-numidia",
+      "livy-africa-takes-to-the-roads",
+      "livy-crossing-in-fog-disputed",
       "livy-fabius-wants-scipio-recalled",
+      "livy-lands-at-the-fair-cape",
+      "livy-lights-of-the-fleet-at-night",
+      "livy-masinissa-joins-with-few-horsemen",
+      "livy-men-of-cannae-go-to-africa",
       "livy-scipio-answers-with-a-parade",
+      "livy-scipio-lies-to-his-army",
+      "livy-size-of-the-africa-army-unknown",
+      "livy-syphax-marries-hasdrubals-daughter",
+      "livy-trap-at-salaeca",
+      "livy-two-battles-near-croton",
+      "livy-utica-holds-out",
       "numidian-huts-outside-the-ditch",
       "scipio-sights-africa"
     ]

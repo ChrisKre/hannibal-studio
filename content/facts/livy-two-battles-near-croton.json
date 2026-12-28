@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the consul Sempronius clashed with Hannibal on the march near Croton and lost about twelve hundred men; joined by Licinius' army he fought again and won, more than four thousand of Hannibal's men were killed, and Hannibal led his army back to Croton",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-36",
+      "words": "in agro Crotoniensi cum Hannibale in ipso itinere tumultuario proelio conflixit"
+    },
+    {
+      "source": "livy-latin-29-36",
+      "words": "ad mille et ducenti de exercitu consulis interfecti"
+    },
+    {
+      "source": "livy-latin-29-36",
+      "words": "supra quattuor milia armatorum caesa"
+    },
+    {
+      "source": "livy-latin-29-36",
+      "words": "Hannibal Crotonem exercitum reduxit"
+    }
+  ],
+  "hook": "Two fights near Croton: Hannibal wins one and loses one",
+  "status": "compared",
+  "compared": {
+    "hash": "2d3f2334d4c7c7ed68fc59803f9d24b7f0e1e1cdcc7a6521bead4e72090b5ea1"
+  }
+}

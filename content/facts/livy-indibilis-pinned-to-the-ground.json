@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Indibilis started a great war, because he thought Rome had no general left but Scipio, and gathered thirty thousand foot and almost four thousand horse; he fought on foot in front, half dead, until a javelin pinned him to the ground, and his men fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-1",
+      "words": "esse unum ducem Romanis"
+    },
+    {
+      "source": "livy-latin-29-1",
+      "words": "triginta milia peditum, quattuor ferme equitum"
+    },
+    {
+      "source": "livy-latin-29-2",
+      "words": "cum equitibus ad pedes degressis ante prima signa peditum se obiecisset"
+    },
+    {
+      "source": "livy-latin-29-2",
+      "words": "regem seminecem restantem, deinde pilo terrae adfixum pugnabant"
+    }
+  ],
+  "hook": "A javelin pins Indibilis to the ground",
+  "status": "compared",
+  "compared": {
+    "hash": "a4063f7597e71ca6c10dec3b8911b7b49382ce15e875337ae8e156b9a8a11482"
+  }
+}

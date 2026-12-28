@@ -1,0 +1,26 @@
+{
+  "title": "Masinissa joins Scipio in Africa",
+  "facts": [
+    "livy-masinissa-joins-with-few-horsemen"
+  ],
+  "who": [
+    "masinissa",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "panic-in-africa"
+  ],
+  "before": [
+    "camps-burned"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

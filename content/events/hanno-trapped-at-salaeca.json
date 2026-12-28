@@ -1,0 +1,26 @@
+{
+  "title": "Hanno's cavalry rides into a trap",
+  "facts": [
+    "livy-trap-at-salaeca"
+  ],
+  "who": [
+    "masinissa",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-joins-scipio-in-africa"
+  ],
+  "before": [
+    "camps-burned"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

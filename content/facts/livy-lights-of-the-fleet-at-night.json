@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio crossed with forty warships and about four hundred transports: twenty warships guarded each side of the transports, and at night each warship was to show one light, each transport two and the flagship three",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-25",
+      "words": "cum viginti rostratis se ac L. Scipionem ab dextro cornu, ab laevo totidem rostratas"
+    },
+    {
+      "source": "livy-latin-29-25",
+      "words": "lumina in navibus singula rostratae, bina onerariae haberent; in praetoria nave insigne nocturnum trium luminum fore"
+    },
+    {
+      "source": "livy-latin-29-26",
+      "words": "praeter quadraginta longas naves quadringentis ferme onerariis exercitum"
+    }
+  ],
+  "hook": "Three lights at night mean: here is Scipio",
+  "status": "compared",
+  "compared": {
+    "hash": "8e52139b926014ede48507791ac75f19781d6cbd8e8d1efbeb1cf4940ac0ab87"
+  }
+}

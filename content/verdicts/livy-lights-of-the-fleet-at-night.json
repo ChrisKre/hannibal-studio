@@ -1,0 +1,8 @@
+{
+  "fact": "livy-lights-of-the-fleet-at-night",
+  "hash": "dc18b85c1131e0eca43397b5832a60d584dfbaba692e2724f42ff66a9e32b7f2",
+  "verdict": "supported",
+  "reason": "29.26.3 gives forty warships and about four hundred transports; 29.25.10-11 gives twenty on each wing as guard and the one, two and three lights.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hasdrubal talked Syphax into attacking Masinissa, who lost and fled with a few horsemen to a mountain; from there his men raided, above all on Carthaginian land, and sold their plunder to merchants on the coast",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-31",
+      "words": "instando stimulandoque pervincit"
+    },
+    {
+      "source": "livy-latin-29-31",
+      "words": "cum paucis equitibus ex acie in montem"
+    },
+    {
+      "source": "livy-latin-29-31",
+      "words": "maxime uri Carthaginiensis ager"
+    },
+    {
+      "source": "livy-latin-29-31",
+      "words": "ut ad mare devectam praedam venderent mercatoribus"
+    }
+  ],
+  "hook": "The king becomes a robber in the mountains",
+  "status": "compared",
+  "compared": {
+    "hash": "2b765fc87de3bd7ba0d08e275dadb96102569c04cfc31545f3e0b2b327edcdb7"
+  }
+}

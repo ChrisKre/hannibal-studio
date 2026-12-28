@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says writers disagree widely about how many men Scipio took to Africa: he finds ten thousand foot and twenty-two hundred horse, sixteen thousand foot and sixteen hundred horse, or thirty-five thousand in all, and prefers to count himself among those who leave the number open",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-29-25",
+      "words": "decem milia peditum, duo milia et ducentos equites, alibi sedecim milia peditum, mille et sescentos equites"
+    },
+    {
+      "source": "livy-latin-29-25",
+      "words": "quinque et triginta milia peditum equitumque"
+    },
+    {
+      "source": "livy-latin-29-25",
+      "words": "quidam non adiecere numerum, inter quos me ipse in re dubia poni malim"
+    }
+  ],
+  "hook": "How big was Scipio's army? Livy will not say",
+  "status": "compared",
+  "compared": {
+    "hash": "d0ebc200412e46c619391e7d6a2ee5564126f0ad98cb7455aaccd40a4b7b667f"
+  }
+}

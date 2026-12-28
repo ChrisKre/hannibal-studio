@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Romans would accept the surrender only if Mandonius and the other leaders of the revolt were handed over alive; the Spaniards seized them at a council and gave them up for execution, and had to pay double tribute and grain and give hostages",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-3",
+      "words": "si Mandonium ceterosque belli concitores tradidissent vivos"
+    },
+    {
+      "source": "livy-latin-29-3",
+      "words": "conprehensi et traditi ad supplicium"
+    },
+    {
+      "source": "livy-latin-29-3",
+      "words": "stipendium eius anni duplex et frumentum sex mensum imperatum"
+    },
+    {
+      "source": "livy-latin-29-3",
+      "words": "obsides ab triginta ferme populis accepti"
+    }
+  ],
+  "hook": "The price of peace is Mandonius",
+  "status": "compared",
+  "compared": {
+    "hash": "01f79e30a6d2899ce1757a97a47e962b76565427bb508c59f3f992cf062d6a32"
+  }
+}
