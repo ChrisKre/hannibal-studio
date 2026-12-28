@@ -245,6 +245,20 @@ function inventedStage(w = 300, h = 200): { stage: Stage; relief: Uint8Array; ri
   return { stage, relief, rivers: { km2Min: 50, lines: [line(1000, 90000), line(-2000, 100)] } };
 }
 
+test("Block ground: a stage that keeps what the byte rounds away has no steps high up (#408)", () => {
+  const [w, h, top] = [200, 40, 4000];
+  const relief = new Uint8Array(w * h * 4);
+  const true_ = (i: number) => 2000 + i * 1.5 + 6 * Math.sin(i / 4);
+  for (let c = 0; c < w * h; c++) {
+    const q = Math.sqrt(true_(c % w) / top) * 255;
+    relief[4 * c + 1] = Math.round(q);
+    relief[4 * c + 3] = Math.round((q - Math.round(q) + 0.5) * 250);
+  }
+  const worst = (z: Float32Array) => Math.max(...Array.from({ length: 160 }, (_, i) => Math.abs(z[20 * w + 20 + i]! - true_(20 + i))));
+  assert.ok(worst(heights(relief, w, h, top)) > 2, "whole bytes are off by metres");
+  assert.ok(worst(heights(relief, w, h, top, true)) < 0.5, String(worst(heights(relief, w, h, top, true))));
+});
+
 test("Block ground: heights lose the steps of their byte and stay true to it; distances to the water have the right sign", () => {
   const { stage, relief, rivers } = inventedStage();
   const z = heights(relief, stage.width, stage.height, 2500);

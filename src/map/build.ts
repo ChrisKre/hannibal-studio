@@ -48,7 +48,7 @@ export interface StageConfig {
    * how it was arrived at; the stills show them with their label, a film only as a scene decides.
    */
   marks?: { id: string; label: string; lon: number; lat: number; grade: "reckoned" | "chosen"; why: string }[];
-  relief: { azimuth: number; altitude: number; flat: number; top: number };
+  relief: { azimuth: number; altitude: number; flat: number; top: number; fine?: boolean };
 }
 
 /** A grid of cells over a box, row by row from the north-west. */
@@ -310,7 +310,9 @@ export function buildFrom(
     relief[4 * c] = light[c]!;
     relief[4 * c + 1] = Math.min(255, Math.round(Math.sqrt(Math.max(0, sr.z[c]!) / cfg.relief.top) * 255));
     relief[4 * c + 2] = (wbm === 2 ? FLAG.lake : 0) | (wbm === 3 ? FLAG.river : 0) | (wbm === 1 ? FLAG.ocean : 0);
-    relief[4 * c + 3] = 255;
+    // What the byte rounds away, in 250 steps, or 255 for a stage that does not keep it (#408).
+    const exact = Math.sqrt(Math.max(0, sr.z[c]!) / cfg.relief.top) * 255;
+    relief[4 * c + 3] = cfg.relief.fine ? Math.max(0, Math.min(250, Math.round((exact - relief[4 * c + 1]! + 0.5) * 250))) : 255;
   }
   lap("relief");
 
@@ -412,7 +414,7 @@ export function buildFrom(
     box: s,
     width: g.w,
     height: g.h,
-    relief: { format: "RGBA bytes, row by row from the north-west: R light (flat = level ground), G sqrt(height/top)*255, B flags (1 lake, 2 river surface, 4 sea), A 255", ...cfg.relief },
+    relief: { format: "RGBA bytes, row by row from the north-west: R light (flat = level ground), G sqrt(height/top)*255, B flags (1 lake, 2 river surface, 4 sea), A what G rounds away: (exact - G + 0.5)*250, or 255 when the stage does not keep it", ...cfg.relief },
     heights: { min: round(lo, 1), max: round(hi, 1) },
     saddle: candidates[0] ?? null,
     ...(cfg.shots ? { shots: cfg.shots } : {}),

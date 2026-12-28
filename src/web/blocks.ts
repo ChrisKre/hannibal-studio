@@ -107,11 +107,11 @@ const leaves = (nz: T.Texture) => (q: Shader) => {
 };
 
 /** The land and the water, per pixel. gt: metres to the water (R, 4 m a step, 128 is the edge) and wood (G). */
-const GROUND_FS = `vec3 land(vec2 w,float wood,float steep,float y){float n=fb(w/7.),b=fb(vec2(w.x/3.,w.y/9.)+4.),l=fb(w/42.+9.);
+const GROUND_FS = `uniform vec2 rocky;uniform float alp;vec3 land(vec2 w,float wood,float steep,float y){float n=fb(w/7.),b=fb(vec2(w.x/3.,w.y/9.)+4.),l=fb(w/42.+9.);
 vec3 c=mix(vec3(.088,.090,.046),vec3(.052,.062,.034),smoothstep(.35,.65,fb(w/90.+2.)));c=mix(c,vec3(.034,.05,.026),wood*.8);
 c*=.42+.55*n+.42*b+.5*(l-.4);c=mix(c,vec3(.12,.10,.065),smoothstep(.52,.72,fb(w/31.+20.))*.6);
 c*=.86+.28*n1(w*1.3);
-return mix(c,mix(vec3(.075,.072,.082),vec3(.20,.185,.17),n1(vec2(w.x/5.+w.y/9.,y/30.))),smoothstep(.16,.24,steep+(fb(w/23.)-.5)*.1));}`;
+return mix(c,mix(vec3(.075,.072,.082),mix(vec3(.20,.185,.17),vec3(.150,.152,.160),alp),n1(vec2(w.x/5.+w.y/9.,y/30.))),smoothstep(rocky.x,rocky.y,steep+(fb(w/23.)-.5)*.1));}`;
 const GROUND_MAIN = `{vec2 g=texture2D(gt,(wp.xz-gb.xy)/gb.zw).rg;float d=(g.r-128./255.)*1020.-wide;vec2 w=wp.xz/5.;
 vec3 c=vec3(0.);if(d>-9.){float sl=1.-normalize(wn).y;c=land(w/grain.x,g.g,sl,wp.y);if(grain.z>0.)c=mix(c,land(w/grain.y,g.g,sl,wp.y),grain.z);
 c=mix(c,vec3(.17,.145,.10)*(.7+.6*fb(w/7.)),1.-smoothstep(8.,42.,d+30.*(fb(w/7.)-.5)));}if(d<9.){
@@ -243,6 +243,8 @@ export class BlockRenderer {
   private readonly index: T.BufferAttribute;
   private readonly groundMat: T.Material;
   private readonly U: Record<string, { value: any }>;
+  /** How strongly the sky lights the picture, times the light's own. */
+  private readonly fill: number;
   private readonly sun = new T.DirectionalLight(0xffffff, 1);
   private readonly sky = new T.HemisphereLight(0xffffff, 0xffffff, 1);
   private readonly woods: T.InstancedMesh[];
@@ -320,7 +322,12 @@ export class BlockRenderer {
     gt.generateMipmaps = true;
     gt.unpackAlignment = 1;
     gt.needsUpdate = true;
+    // Mountains: meadows reach up steeper slopes, the rock is grey, and the sky lights what the sun does not reach.
+    const high = !map && g.raise !== CLOSE.heights;
+    const rocky = (high ? CLOSE.mountains.rock_from : [0.16, 0.24]) as [number, number];
+    this.fill = high ? CLOSE.mountains.sky : 1;
     this.U = {
+      rocky: { value: new T.Vector2(...rocky) }, alp: { value: high ? 1 : 0 },
       nz: { value: nz }, tm: { value: 0 }, flow: { value: new T.Vector2(-0.69, 0.73) }, gt: { value: gt }, wide: { value: 0 },
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
@@ -336,7 +343,7 @@ export class BlockRenderer {
         // Water has no grain. The land's rock begins where its colour does.
         .replace("#include <normal_fragment_maps>", map
           ? grained(800, [0.03, 0.14], FINISH.grain.campaign, "smoothstep(-.3,.7,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r*255.-128.)*.1)")
-          : grained(2.5, [0.16, 0.24], FINISH.grain.close, "smoothstep(0.,8.,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide)"));
+          : grained(2.5, rocky, FINISH.grain.close, "smoothstep(0.,8.,(texture2D(gt,(wp.xz-gb.xy)/gb.zw).r-128./255.)*1020.-wide)"));
     });
     const ix = new Uint16Array(SQUARE * SQUARE * 6);
     for (let j = 0, o = 0; j < SQUARE; j++) for (let i = 0; i < SQUARE; i++, o += 6) {
@@ -445,7 +452,16 @@ export class BlockRenderer {
   private floor(x: number, y: number): number {
     const l = this.levels.find((q) => q.cell >= (this.g.map ? 16000 : 600)) ?? this.levels.at(-1)!;
     const at = (a: Float32Array) => between(a, l.w, l.h, this.g.west, this.g.north, l.cell, x, y);
-    return raised(at(l.z), this.g.map ? Math.max(1, at(l.shore)) : at(l.shore), !!this.g.map);
+    return raised(at(l.z), this.g.map ? Math.max(1, at(l.shore)) : at(l.shore), !!this.g.map, this.g.raise);
+  }
+  /** How far the land in and round a box stands over a height. */
+  private above(box: number[], y0: number): number {
+    const l = this.levels.find((q) => q.cell >= 160) ?? this.levels.at(-1)!;
+    const [i0, i1] = [box[0]! - 3000, box[2]!].map((x) => Math.max(0, Math.min(l.w - 1, Math.floor((x - this.g.west) / l.cell)))) as [number, number];
+    const [j0, j1] = [box[3]!, box[1]! - 3000].map((y) => Math.max(0, Math.min(l.h - 1, Math.floor((this.g.north - y) / l.cell)))) as [number, number];
+    let top = 0;
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) top = Math.max(top, l.z[j * l.w + i]!);
+    return Math.max(0, top * this.g.raise - y0);
   }
   /** Points the camera at a view for a picture of w × h; `px` and `ground` answer for the last one. */
   aim(view: View, w: number, h: number): void {
@@ -485,7 +501,7 @@ export class BlockRenderer {
     const [pos, nor] = [new Float32Array(n * n * 3), new Float32Array(n * n * 3)];
     const at = (a: number, b: number) => {
       const o = Math.max(0, Math.min(l.h - 1, b)) * l.w + Math.max(0, Math.min(l.w - 1, a));
-      return raised(l.z[o]!, l.shore[o]!, !!this.g.map);
+      return raised(l.z[o]!, l.shore[o]!, !!this.g.map, this.g.raise);
     };
     for (let b = 0, o = 0; b < n; b++) for (let a = 0; a < n; a++, o += 3) {
       const [u, v] = [Math.min(l.w - 1, i * SQUARE + a), Math.min(l.h - 1, j * SQUARE + b)];
@@ -779,6 +795,7 @@ export class BlockRenderer {
     sun.color.setRGB(...m3("sun"));
     sky.color.setRGB(...m3("sky"));
     sky.groundColor.setRGB(...m3("earth"));
+    sky.intensity = this.fill;
     post.uniforms.tint!.value.set(...m3("tint"));
     post.uniforms.lift!.value = mix(mix(a.lift, b.lift, p.light.mix), n.lift, p.light.night);
     this.U.tm!.value = p.t;
@@ -795,6 +812,12 @@ export class BlockRenderer {
     // Raised land leans in from below the picture, and shadows fall in from outside it.
     const reach = tall / 2 / Math.sin(TILT);
     const box = [x - wide / 2 - 300, y - reach - 500 - 0.1 * tall, x + wide / 2 + 300, y + reach + 300];
+    if (!this.g.map) {
+      const up = this.above(box, y0);
+      const d = up / Math.max(0.2, dir.y);
+      box[0] = Math.min(box[0]!, x - wide / 2 + Math.min(0, d * dir.x));
+      box[1] = Math.min(box[1]!, y - reach - Math.max(up / Math.tan(TILT), d * dir.z));
+    }
     this.showGround(box, mpu);
     if (this.g.map) this.showMapWoods(p, o.cities ?? [], box, wide);
     else this.showWoods(box, mpu);

@@ -5,7 +5,7 @@ export interface Stage {
   box: { west: number; east: number; south: number; north: number; cell: number };
   width: number;
   height: number;
-  relief: { flat: number; top: number };
+  relief: { flat: number; top: number; /** Its heights are kept finer than whole bytes (#408). */ fine?: boolean };
   saddle: { x: number; y: number; height: number } | null;
   /** Views for the map's stills: centre in stage metres, the picture's width in metres. */
   shots?: Record<string, { x: number; y: number; width: number }>;

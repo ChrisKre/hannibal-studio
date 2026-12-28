@@ -5,7 +5,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { PACE, paceProblems, paceSpans } from "../src/scene/pace-check.ts";
+import { nearFights, PACE, paceProblems, paceSpans } from "../src/scene/pace-check.ts";
 
 const script = {
   title: "t",
@@ -38,4 +38,11 @@ test("Pace: a jump while faded out, or a move outside the picture, is not counte
   assert.deepEqual(paceSpans(jump), []);
   const away = resolve(scene([{ at: "eins", line: [[20000, 0], [20000, 0]], alpha: 1 }, { at: "eins +1", seconds: 1, line: [[40000, 0], [40000, 0]] }]), script, null);
   assert.deepEqual(paceSpans(away), []);
+});
+
+test("Pace: a fight seen from nearer than 4 km is named, one from 4 km is not", () => {
+  const fight = (width_km: number) => resolve({ ...scene([{ at: "eins", line: [[0, 0], [0, 0]], alpha: 1 }]), camera: [{ at: "eins", look: [0, 0], width_km }],
+    battles: [{ id: "b", from: "eins", at: [0, 0], ahead: 0, assume: "test", units: [{ id: "u", group: "heer", blocks: 4, files: 2, at: [0, 0] }], steps: [] }] } as SceneFile, script, null);
+  assert.match(nearFights(fight(1.9)).join(), /battle b is seen from too near: the picture is 1.9 km wide/);
+  assert.deepEqual(nearFights(fight(4)), []);
 });

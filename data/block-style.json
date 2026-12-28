@@ -28,7 +28,7 @@
   },
   "close": {
     "about": "Close ground (a crossing, a march, a battle). heights: how many times life the measured heights are raised. Sizes are in layout units (1280 across the picture), so a unit keeps its size on the screen; from near_mpu to far_mpu metres a unit everything shrinks to far of that. unit: how large the pieces below are drawn",
-    "heights": 3, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
+    "heights": 3, "mountains": { "from_m": 2500, "cells_to_m": 40, "heights": 1.6, "rock_from": [0.23, 0.37], "sky": 2.5 }, "unit": 0.66, "near_mpu": 5, "far_mpu": 14, "far": 0.46,
     "boat": 34, "large_boat": 58, "raft": 62, "ship": 66, "elephant": 24, "swimming_horse": 17, "camp": 74, "fire": 7,
     "tree": 40, "tree_spacing": 46, "trees_from_mpu": 23, "trees_full_mpu": 15
   },
