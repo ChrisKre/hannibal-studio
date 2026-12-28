@@ -196,14 +196,14 @@ const TOP_FS = `vec3 mk=vec3(0.);if(top>.5){vec3 plain=texture2D(at,vec2((${F(PL
 vec2 one=max(fwidth(cell),vec2(1e-5)),d=min(cell,1.-cell)/one;float e=1.-smoothstep(ew-.8,ew+.8,min(d.x,d.y));e*=ew>0.?smoothstep(4.,9.,min(1./one.x,1./one.y)/ew):0.;
 mk=mix(mk,mix(plain*${F(style.blocks.edge.tone)},rim,own.y),e*.85)*lit;diffuseColor.rgb=mk;}`;
 /** The last pass. The ink reaches whole pixels: depth is not smoothed between pixels, and an uneven reach drew dots on slopes. */
-const POST_FS = `uniform sampler2D C,N,A;uniform float lift;uniform vec2 ss;uniform vec3 tint;${DEPTH}
+const POST_FS = `uniform sampler2D C,N,A;uniform float lift;uniform vec2 ss;uniform int sub;uniform vec3 tint;${DEPTH}
 ${NOISE}
 vec3 soft(sampler2D S,vec2 q){vec2 i=floor(q-.5),f=q-.5-i;i+=.5;
 return mix(mix(texelFetch(S,at(i),0).xyz,texelFetch(S,at(i+vec2(1.,0.)),0).xyz,f.x),mix(texelFetch(S,at(i+vec2(0.,1.)),0).xyz,texelFetch(S,at(i+1.),0).xyz,f.x),f.y);}
 vec3 nn(vec2 q){return soft(N,q)*2.-1.;}
 float ink(vec2 q){return texelFetch(N,at(q),0).a;}
 float grit(uvec2 p){uint h=p.x*1597334677u^p.y*3812015801u;h=(h^(h>>15u))*2246822519u;h^=h>>13u;return float(h&65535u)/65535.;}
-void main(){vec2 q=gl_FragCoord.xy*ss,v=q/size;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=vec2(w);
+vec3 finish(vec2 q){vec2 v=q/size;float w=max(1.,floor(lw*${F(FINISH.ink.width)}*(.7+.75*n1(q/(46.*lw)))+.5));vec2 e=vec2(w);
 float d=z(q),a=z(q+vec2(e.x,0.)),b=z(q-vec2(e.x,0.)),c=z(q+vec2(0.,e.y)),f=z(q-vec2(0.,e.y));
 float dd=(abs(a+b-2.*d)+abs(c+f-2.*d))/mpp;float E=smoothstep(2.2,6.,dd/w);
 float dn=max(length(nn(q+vec2(e.x,0.))-nn(q-vec2(e.x,0.))),length(nn(q+vec2(0.,e.y))-nn(q-vec2(0.,e.y))));E=max(E,smoothstep(.75,1.15,dn)*.9);
@@ -212,7 +212,20 @@ float oc=0.,ow=1e-4;for(int j=0;j<4;j++)for(int i=0;i<4;i++){vec2 u=q+(vec2(floa
 vec3 o=soft(C,q)*tint*lift*mix(vec3(1.),vec3(${FINISH.hollows.colour.map(F)}),oc/ow);
 o=mix(o,vec3(.016,.012,.022),E*${F(FINISH.ink.strength)});o=pow(clamp(o,0.,1.),vec3(1./2.2));
 float L=dot(o,vec3(.3,.59,.11));o=mix(vec3(L),o,.84);o=mix(o*vec3(.84,.94,1.12),o*vec3(1.1,1.0,.86),smoothstep(.12,.6,L));o=mix(o,o*o*(3.-2.*o),.55);
-vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-.5*smoothstep(.3,.9,length(r));o+=(grit(uvec2(gl_FragCoord.xy))-.5)*.018;gl_FragColor=vec4(o,1.);}`;
+vec2 r=(v-.5)*vec2(1.25,1.1);o*=1.-.5*smoothstep(.3,.9,length(r));return o;}
+void main(){vec3 o=vec3(0.);for(int j=0;j<sub;j++)for(int i=0;i<sub;i++)o+=finish((floor(gl_FragCoord.xy)+(vec2(float(i),float(j))+.5)/float(sub))*ss);
+o/=float(sub*sub);o+=(grit(uvec2(gl_FragCoord.xy))-.5)*.018;gl_FragColor=vec4(o,1.);}`;
+
+/**
+ * How many times finer a picture of h rows is drawn, and at how many points along each side of a pixel it is finished.
+ * Men and the living mass are a few pixels wide: finished at one point, they flicker as soon as the camera moves in.
+ * Small pictures are drawn up to three times finer for them. Blocks keep one point, and so does the editor without a graphics card.
+ */
+export function fineness(look: Troops, ss: number, h: number): [ss: number, points: number] {
+  if (look === "blocks" || ss <= 1) return [ss, 1];
+  const fine = Math.max(ss, Math.min(3, 2160 / h));
+  return [fine, Math.ceil(fine)];
+}
 
 /** Cells along one side of a square of ground. */
 const SQUARE = 100;
@@ -426,7 +439,7 @@ export class BlockRenderer {
     this.blocks.setColorAt(0, new T.Color());
 
     this.post = new T.ShaderMaterial({
-      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, tint: { value: new T.Vector3(1, 1, 1) } },
+      uniforms: { nz: { value: nz }, C: { value: null }, N: { value: null }, A: { value: null }, D: { value: null }, size: { value: new T.Vector2() }, near: { value: 1 }, far: { value: 2 }, lw: { value: 1 }, mpp: { value: 1 }, lift: { value: 1 }, ss: { value: new T.Vector2() }, sub: { value: 1 }, tint: { value: new T.Vector3(1, 1, 1) } },
       vertexShader: "void main(){gl_Position=vec4(position.xy,0.,1.);}",
       fragmentShader: POST_FS,
       depthTest: false,
@@ -854,7 +867,7 @@ export class BlockRenderer {
   /** Draws the plan into this.canvas, w × h pixels. `ss`: how many times finer it is drawn before it is made smaller. */
   draw(p: Plan, w: number, h: number, o: { ss?: number; shadow?: number; cities?: CityStand[]; clear?: [number, number, number][] } = {}): void {
     this.frame++;
-    const ss = o.ss ?? 1.5;
+    const [ss, sub] = fineness(p.troops, o.ss ?? 1.5, h);
     const [W, Hh] = [Math.round(w * ss), Math.round(h * ss)];
     if (!this.rt || this.rt.width !== W || this.rt.height !== Hh) {
       this.rt?.dispose();
@@ -947,6 +960,7 @@ export class BlockRenderer {
     u.near!.value = cam.near;
     u.far!.value = cam.far;
     u.ss!.value.set(W / w, Hh / h);
+    u.sub!.value = sub;
     u.lw!.value = (1.15 * Hh) / 1080;
     u.mpp!.value = wide / W;
     u.A!.value = null;
