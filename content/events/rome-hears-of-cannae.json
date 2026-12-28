@@ -1,0 +1,33 @@
+{
+  "title": "Rome hears of Cannae",
+  "facts": [
+    "livy-rome-believes-all-lost",
+    "livy-fabius-calms-rome-after-cannae",
+    "livy-mourning-limited-to-thirty-days"
+  ],
+  "who": [
+    "romans",
+    "fabius"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-rome-believes-all-lost",
+      "livy-fabius-calms-rome-after-cannae"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-battle"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

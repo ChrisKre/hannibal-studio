@@ -1,0 +1,18 @@
+{
+  "claim": "Livy says Hannibal had his own dead at Cannae brought together and buried, about eight thousand of his bravest men, and that some writers say the Roman consul too was searched for and buried",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-22-52",
+      "words": "sepeliendi causa conferri in unum corpora suorum iussit. ad octo milia fuisse dicuntur fortissimorum virorum. consulem quoque Romanum conquisitum sepultumque quidam auctores sunt"
+    }
+  ],
+  "hook": "The victory cost Hannibal thousands of his best men",
+  "status": "compared",
+  "disputed_by": [
+    "punic-losses-at-cannae"
+  ],
+  "compared": {
+    "hash": "f24e9d55016c3a5b8c0d1099ba5ff289eb53e2c1edc25611adc60d6226be5a57"
+  }
+}

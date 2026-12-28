@@ -10,6 +10,14 @@
   "events": [
     "after-cannae-no-march-on-rome",
     "cannae-field-next-day",
+    "cannae-camps-surrender",
+    "survivors-gather-at-canusium",
+    "varro-joins-the-survivors",
+    "rome-hears-of-cannae",
+    "rome-buries-people-alive-216",
+    "rome-arms-slaves-216",
+    "marcellus-sent-to-canusium-216",
+    "rome-refuses-the-ransom",
     "capua-goes-over",
     "rings-in-the-senate-house"
   ],
@@ -44,9 +52,31 @@
       "capua-treaty",
       "goldsworthy-camps-surrender",
       "goldsworthy-paullus-buried",
+      "livy-busa-of-canusium",
+      "livy-camps-surrender-for-ransom",
+      "livy-capua-held-by-marriages",
+      "livy-capua-rights-before-cannae",
+      "livy-carthalo-turned-away",
+      "livy-fabius-calms-rome-after-cannae",
       "livy-field-the-next-day",
+      "livy-hannibal-buries-his-dead",
+      "livy-hannibal-offers-ransom",
+      "livy-marcellus-takes-over-at-canusium",
+      "livy-mourning-limited-to-thirty-days",
+      "livy-peoples-who-went-over",
+      "livy-prisoner-who-went-home",
+      "livy-rome-believes-all-lost",
+      "livy-scipio-draws-his-sword",
+      "livy-senate-refuses-the-ransom",
+      "livy-slaves-armed-after-cannae",
+      "livy-varro-gathers-the-survivors",
+      "livy-varros-letter-from-canusium",
+      "livy-vestals-and-buried-alive",
+      "livy-young-scipio-at-canusium",
       "mago-pours-the-rings",
-      "maharbal-know-how-to-conquer"
+      "maharbal-know-how-to-conquer",
+      "polybius-hannibal-struck-by-rome",
+      "polybius-ten-envoys-of-the-prisoners"
     ]
   }
 }

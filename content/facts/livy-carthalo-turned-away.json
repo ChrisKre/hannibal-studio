@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says that when Carthalo was reported to be coming, an official was sent to meet him and told him in the dictator's name to be out of Roman territory before night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-58",
+      "words": "Carthaloni obviam lictor missus qui dictatoris verbis denuntiaret ut ante noctem excederet finibus Romanis"
+    }
+  ],
+  "hook": "Rome does not even listen to Hannibal's envoy",
+  "status": "compared",
+  "compared": {
+    "hash": "7c60c91241c9df83a389d21827a6cf6ee4288f7cb55a3e6858cb5087ed182ae1"
+  }
+}

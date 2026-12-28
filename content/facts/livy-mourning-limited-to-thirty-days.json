@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that after Cannae the yearly festival of Ceres was left out, because mourners may not hold it and no married woman was free of mourning; so that other rites would not be dropped as well, the senate limited mourning to thirty days",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-56",
+      "words": "sacrum anniversarium Cereris intermissum sit, quia nec lugentibus id facere est fas nec ulla in illa tempestate matrona expers luctus fuerat"
+    },
+    {
+      "source": "livy-latin-22-56",
+      "words": "diebus triginta luctus est finitus"
+    }
+  ],
+  "hook": "Every family mourns, and the senate gives them thirty days",
+  "status": "compared",
+  "compared": {
+    "hash": "1883a12e04b58507583080af742fa3a55078c3e6640a51fd82ad74026408384a"
+  }
+}

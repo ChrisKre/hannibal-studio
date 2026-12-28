@@ -1,0 +1,29 @@
+{
+  "title": "A Carthaginian fleet lays waste Hiero's land",
+  "facts": [
+    "livy-hiero-attacked-after-cannae"
+  ],
+  "who": [
+    "hiero"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "livy-hiero-attacked-after-cannae"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-battle"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

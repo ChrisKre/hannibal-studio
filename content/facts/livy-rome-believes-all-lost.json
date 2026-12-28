@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the first news at Rome was that both consuls and all their troops had been wiped out; never, with the city itself unharmed, had there been such fear and confusion inside the walls",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-54",
+      "words": "occidione occisum cum duobus consulibus exercitum deletasque omnes copias allatum fuerat"
+    },
+    {
+      "source": "livy-latin-22-54",
+      "words": "nunquam salva urbe tantum pavoris tumultusque intra moenia Romana fuit"
+    }
+  ],
+  "hook": "For a time Rome believes that it has no army left at all",
+  "status": "compared",
+  "compared": {
+    "hash": "5b5629dfcf00df2ba956df45fb1c6c23bba9157648f08702ce84203737493689"
+  }
+}

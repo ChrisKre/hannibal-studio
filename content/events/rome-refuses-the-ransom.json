@@ -1,0 +1,37 @@
+{
+  "title": "Rome refuses to ransom the prisoners of Cannae",
+  "facts": [
+    "livy-hannibal-offers-ransom",
+    "livy-carthalo-turned-away",
+    "livy-senate-refuses-the-ransom",
+    "livy-prisoner-who-went-home",
+    "polybius-ten-envoys-of-the-prisoners",
+    "polybius-hannibal-struck-by-rome"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-senate-refuses-the-ransom"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-camps-surrender",
+    "rome-arms-slaves-216"
+  ],
+  "topics": [
+    "prisoners",
+    "rome"
+  ]
+}

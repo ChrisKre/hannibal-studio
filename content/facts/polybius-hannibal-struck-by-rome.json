@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says that when the senate refused to ransom the prisoners of Cannae, Hannibal's joy at his victory was not so great as his dismay at how steadfast and high-minded the Romans were in their counsels",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-6-58",
+      "words": "μὴ τοσοῦτον χαρῆναι νικήσαντα τῇ μάχῃ Ῥωμαίους ὡς συντριβῆναι καταπλαγέντα τὸ στάσιμον καὶ τὸ μεγαλόψυχον τῶν ἀνδρῶν ἐν τοῖς διαβουλίοις"
+    }
+  ],
+  "hook": "The answer from Rome spoils Hannibal's victory for him",
+  "status": "compared",
+  "compared": {
+    "hash": "039ffdc00ef4af61bcb32d7ab2ddc826bc60817e3a6274e036ae8c8a87d08418"
+  }
+}

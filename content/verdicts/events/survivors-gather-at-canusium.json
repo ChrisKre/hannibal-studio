@@ -1,0 +1,8 @@
+{
+  "event": "survivors-gather-at-canusium",
+  "hash": "ded123f4806a286342f7be59644ac757acf1644528d1190bda435f665c9ae2e0",
+  "verdict": "supported",
+  "reason": "22.52 [4] and [7] and 22.54 [4]-[5] give the gathering at Canusium, 22.53 [3] Scipio's command (shared with Appius Claudius); the year is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

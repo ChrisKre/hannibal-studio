@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the people of Canusium gave the fugitives from Cannae only walls and roofs, but a noble and rich Apulian woman named Busa helped them with grain, clothes and money for the road, and after the war the senate honoured her for it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-52",
+      "words": "mulier Apula nomine Busa, genere clara ac divitiis, moenibus tantum tectisque a Canusinis acceptos, frumento veste viatico etiam iuvit"
+    },
+    {
+      "source": "livy-latin-22-54",
+      "words": "ad decem milia hominum"
+    }
+  ],
+  "hook": "One rich woman feeds and clothes the men who reached Canusium",
+  "status": "compared",
+  "compared": {
+    "hash": "935dfa75c9b9c124c4740e71cf2449f591d7ffaeaf6e65a8097b7dbc36295a24"
+  }
+}

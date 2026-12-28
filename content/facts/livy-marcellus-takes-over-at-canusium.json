@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the senate sent the praetor Marcus Claudius Marcellus, who was with the fleet at Ostia, to take over the army at Canusium and called Varro back to Rome; Marcellus sent one thousand five hundred men of the fleet to guard Rome and hurried to Canusium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-57",
+      "words": "praetorem M. Claudium, qui classi ad Ostiam stanti praeesset, Canusium ad exercitum mittendum"
+    },
+    {
+      "source": "livy-latin-22-57",
+      "words": "mille et quingentos milites, quos in classem scriptos habebat, Romam, ut urbi praesidio essent, mittit"
+    },
+    {
+      "source": "livy-latin-22-57",
+      "words": "paucos post dies Canusium magnis itineribus contendit"
+    }
+  ],
+  "hook": "Marcellus is sent to the men who survived Cannae",
+  "status": "compared",
+  "compared": {
+    "hash": "63b906ac5bbfa2f67a6e0988ec866ca6d2aec38a23d1c9e9015f26ac9be02bf6"
+  }
+}

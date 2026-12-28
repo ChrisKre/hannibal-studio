@@ -1,0 +1,28 @@
+{
+  "title": "The Roman camps surrender, Hannibal buries his dead",
+  "facts": [
+    "livy-camps-surrender-for-ransom",
+    "livy-hannibal-buries-his-dead"
+  ],
+  "who": [
+    "romans",
+    "hannibal"
+  ],
+  "where": {
+    "place": "cannae",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "cannae-field-next-day"
+  ],
+  "topics": [
+    "prisoners"
+  ]
+}

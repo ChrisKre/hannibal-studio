@@ -1,0 +1,24 @@
+{
+  "title": "Marcellus is sent to take over the army at Canusium",
+  "facts": [
+    "livy-marcellus-takes-over-at-canusium"
+  ],
+  "who": [
+    "marcellus",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "varro-joins-the-survivors",
+    "rome-hears-of-cannae"
+  ],
+  "topics": [
+    "command"
+  ]
+}

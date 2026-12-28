@@ -1,0 +1,9 @@
+{
+  "fact": "livy-marcellus-takes-over-at-canusium",
+  "hash": "269a2b365284ae8f73a7850dc96ae15a4ef3820e939d4959fa0eb7392d388d3f",
+  "verdict": "supported",
+  "reason": "22.57 [1] gives the senate's order and Varro's recall, [7]-[8] the 1,500 men sent to guard Rome and the forced marches to Canusium; the army there is that of the survivors.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

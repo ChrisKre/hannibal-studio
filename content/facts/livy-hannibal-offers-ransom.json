@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says that after Cannae Hannibal again sent the allied prisoners home without a price and for once spoke mildly to the Romans too: he was not fighting Rome to the death but for honour and power; he let the Roman prisoners send ten men to the senate about their ransom, and sent the noble Carthalo with them to offer terms if Rome leaned towards peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-58",
+      "words": "benigne adlocutus sine pretio dimisisset"
+    },
+    {
+      "source": "livy-latin-22-58",
+      "words": "non internecivum sibi esse cum Romanis bellum"
+    },
+    {
+      "source": "livy-latin-22-58",
+      "words": "de dignitate atque imperio certare"
+    },
+    {
+      "source": "livy-latin-22-58",
+      "words": "placuit suffragio ipsorum decem deligi qui Romam ad senatum irent"
+    },
+    {
+      "source": "livy-latin-22-58",
+      "words": "qui, si forte ad pacem inclinare cerneret animos, condiciones ferret"
+    }
+  ],
+  "hook": "After Cannae Hannibal holds out a hand for peace",
+  "status": "compared",
+  "compared": {
+    "hash": "deb447b767676990dc2ba724badc1be8bafc6e948c3e3a404a9fe4caf23806e1"
+  }
+}

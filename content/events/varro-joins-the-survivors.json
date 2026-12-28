@@ -1,0 +1,21 @@
+{
+  "title": "Varro brings his men to Canusium and writes to Rome",
+  "facts": [
+    "livy-varro-gathers-the-survivors",
+    "livy-varros-letter-from-canusium"
+  ],
+  "who": [
+    "terentius-varro",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "survivors-gather-at-canusium"
+  ]
+}

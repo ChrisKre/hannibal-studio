@@ -1,0 +1,26 @@
+{
+  "title": "A dictator arms boys and slaves",
+  "facts": [
+    "livy-slaves-armed-after-cannae"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-hears-of-cannae"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

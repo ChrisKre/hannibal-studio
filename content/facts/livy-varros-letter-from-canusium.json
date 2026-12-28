@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says a letter from Varro told the senate that Paullus and the army were lost and that he was at Canusium gathering the remains, about ten thousand men in no order; Hannibal, he wrote, was sitting at Cannae haggling over the price of prisoners and other plunder, neither like a victor nor like a great general",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-22-56",
+      "words": "reliquias tantae cladis velut ex naufragio colligentem"
+    },
+    {
+      "source": "livy-latin-22-56",
+      "words": "Poenum sedere ad Cannas in captivorum pretiis praedaque alia nec victoris animo nec magni ducis more nundinantem"
+    }
+  ],
+  "hook": "Varro writes home: Hannibal is counting money, not marching",
+  "status": "compared",
+  "compared": {
+    "hash": "c626fb29912017e4e71f73ac4125d5b8a8ffb09d91d0c647bbc32e7b84a58c23"
+  }
+}
