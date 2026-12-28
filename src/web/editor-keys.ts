@@ -42,10 +42,13 @@ export type KeyId = (typeof KEYS)[number]["id"];
 
 export const MOUSE: readonly (readonly [string, string])[] = [
   ["Klick im Bild", "Wählt aus, was dort steht. In einem Kampf ist es die ganze Einheit"],
-  ["Ausgewähltes ziehen", "Verschiebt es (noch nicht: Einheiten in einem Kampf). Eine Gruppe bewegt sich ganz, mit Alt nur zu dieser Sekunde"],
+  ["Umschalt + Klick auf Einheiten", "Nimmt weitere Einheiten desselben Gefechts dazu, um sie zusammen loszuschicken"],
+  ["Griffe an einer Einheit", "Der hinter ihr dreht sie, die blauen machen ihre Front breiter, der gelbe Pfeil gibt ihr einen Weg"],
+  ["Punkte eines Weges", "Ziehen verschiebt sie, die kleinen dazwischen machen einen Bogen, ein Doppelklick nimmt einen weg"],
+  ["Ausgewähltes ziehen", "Verschiebt es. Eine Gruppe bewegt sich ganz, mit Alt nur zu dieser Sekunde"],
   ["Karte ziehen, Mausrad", "Frei umsehen. Der Film ändert sich nicht"],
   ["Klick auf Satz, Balken oder Raute unten", "Springt dorthin"],
-  ["Raute oder Balkenende ziehen", "Macht es früher oder später"],
+  ["Raute, Balken oder Balkenende ziehen", "Macht es früher oder später"],
   ["Strg + Mausrad unten", "Zeitleiste größer oder kleiner"],
 ];
 

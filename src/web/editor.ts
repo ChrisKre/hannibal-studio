@@ -9,6 +9,7 @@
  * The page keeps state for the controls only (the second, the free view). Every picture is drawFrame of the scene's
  * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
  */
+import { filmsMissing } from "../scene/battle.ts";
 import { momentOf, type Scene, type SceneFile, type Script, type View } from "../scene/model.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -21,13 +22,17 @@ import { button, el, minutes } from "./dom.ts";
 import { mountChanges } from "./editor-changes.ts";
 import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
 import { mountNotes } from "./editor-notes.ts";
+import { mountDeeds } from "./editor-deeds.ts";
+import { mountUnits, UNIT, unitAt } from "./editor-units.ts";
 import { CSS } from "./editor-style.ts";
+import { filmWorker } from "./films.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
 import { DEED, partName, SIDES } from "../studio/names.ts";
+import type { Op } from "../studio/ops.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
 interface Checks {
@@ -37,7 +42,7 @@ interface Checks {
 }
 /** The object a problem names (as src/studio/serve.ts `problemTarget`). */
 const problemTarget = (text: string): string | null => {
-  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys)\/([\w-]+)/.exec(text);
+  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys|battles)\/([\w-]+)/.exec(text);
   if (path) return `${path[1]}/${path[2]}`;
   const group = /^group ([\w-]+)/.exec(text);
   return group ? `groups/${group[1]}` : null;
@@ -102,6 +107,10 @@ export async function main(): Promise<void> {
   document.head.append(el("style", {}, CSS));
   document.body.append(el("div", { id: "status", style: "grid-column:1/-1;padding:60px 20px" }, "Die Bühne wird geladen …"));
   let { scene, assets, script }: { scene: Scene; assets: Assets; script: Script } = await loadScene(name, look);
+  const worked = filmWorker();
+  const compared = filmWorker();
+  if (scene.file.battles?.length) document.getElementById("status")!.textContent = "Das Gefecht wird berechnet …";
+  await worked(scene);
   document.body.textContent = "";
 
   // ---- What the page has to say (#387) -----------------------------------------------------------------------------
@@ -158,6 +167,30 @@ export async function main(): Promise<void> {
   const pins = el("div", { id: "pins" });
   const tip = el("div", { id: "tip", hidden: "" });
   const hint = el("div", { id: "hint", hidden: "" });
+  /** A battle is being worked out: until then the picture and the handles rest on the scene before the change. */
+  let working = false;
+  /** More units chosen beside the selected one, to send off together. */
+  let also: string[] = [];
+  const picked = () => (selected && UNIT.test(selected) ? [selected, ...also] : []);
+  /** From canvas pixels to the page's. */
+  const dense = () => canvas.width / (parseFloat(canvas.style.width) || canvas.width);
+  const unitHooks = {
+    name,
+    scene: () => scene,
+    time: () => t,
+    act: (ops: Op[], note: string) => act("/session/apply", { ops, note }),
+    clock: (s: number) => stamp(s),
+  };
+  const units = mountUnits(wrap, {
+    ...unitHooks,
+    picked,
+    idle: () => !playing && !other && !working && tool === "select",
+    px: (p) => assets.blocks.px(p).map((v) => v / dense()) as [number, number],
+    ground: ([x, y]) => assets.blocks.ground(x * dense(), y * dense()),
+    mpu: () => (view ?? momentOf(scene, t).view).mpu,
+    say: (what) => say("change", what, "bad"),
+  });
+  const deeds = mountDeeds({ ...unitHooks, why: (question) => askWhy(question), seek: (s) => seek(s) });
   wrap.append(pins, el("div", { id: "view" }, pill, toFilm), hint, tip, notices);
   const stageBox = el("div", { id: "stage" }, wrap);
 
@@ -211,6 +244,11 @@ export async function main(): Promise<void> {
     seek: (s) => seek(s),
     select: (target) => select(target),
     retime: (o, field, second) => void retime(o, field, second),
+    hold: (target, d) => (UNIT.test(target) ? deeds.holdOf(target, d) : { move: false, start: false, end: false }),
+    pulled: (target, d, part, by) => {
+      if (selected !== target) select(target);
+      void deeds.pulled(target, d, part, by).finally(() => showLayers());
+    },
     present: (from, to) => {
       const out = new Set<string>();
       for (const s of [from + 0.01, (from + to) / 2, to - 0.01]) for (const k of momentOf(scene, s).marks) if (k.alpha > 0.05) out.add(`groups/${k.group}`);
@@ -296,6 +334,11 @@ export async function main(): Promise<void> {
       /* said below */
     }
     if (mine !== checking) return;
+    // A battle's sentences name it and its units by their ids.
+    for (const text of [...(now?.errors ?? []), ...(now?.warnings ?? [])]) {
+      const two = /^battle ([\w-]+): ([\w-]+) and ([\w-]+) stand/.exec(text);
+      if (two) for (const id of two.slice(2)) (now!.objects[`battles/${scene.file.battles.findIndex((b) => b.id === two[1])}/units/${id}`] ??= []).push(text);
+    }
     checks = now ?? { errors: ["the checks could not run: no answer"], warnings: [], objects: {} };
     showChecks();
     showLayers();
@@ -307,7 +350,8 @@ export async function main(): Promise<void> {
   const showChecks = () => {
     const line = (text: string, cls: string) => {
       const d = el("div", { class: cls, title: text }, german(text));
-      const target = problemTarget(text);
+      const fight = scene.file.battles.findIndex((b) => text.startsWith(`battle ${b.id}: `));
+      const target = fight < 0 ? problemTarget(text) : (Object.keys(checks.objects).find((k) => checks.objects[k]!.includes(text)) ?? `battles/${fight}`);
       if (target) {
         d.classList.add("link");
         d.addEventListener("click", () => goTo(target));
@@ -423,11 +467,13 @@ export async function main(): Promise<void> {
     const o = all.find((x) => x.target === selected);
     if (!o) return inspector.replaceChildren(nextThings());
     const unit = o.layer === "units";
+    const hand = unit ? deeds.panel(o.target) : null;
     const rows: [string, string | Node][] = [];
     if (unit) {
       const now = o.deeds!.find((d) => t >= d.from && t < d.to);
       rows.push(["Tut jetzt", now ? `${DEED[now.do]} (${minutes(now.from)} bis ${minutes(now.to)})` : "ist nicht da"]);
-      if (o.fields.blocks) rows.push(["Größe", `${o.fields.blocks} Blöcke, ${o.fields.files} nebeneinander. Das ist keine Zahl von Menschen`]);
+      if (o.fields.blocks) rows.push(["Größe", `${o.fields.blocks} Blöcke. Das ist keine Zahl von Menschen`]);
+      if (hand) rows.push(...hand.rows);
     }
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
     const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };
@@ -454,15 +500,34 @@ export async function main(): Promise<void> {
       const raw = getThing(scene.file, o.target);
       if (o.layer === "camera" && raw) rows.push(["Übergang", easePick(o.target, raw.ease as string | undefined)]);
     }
-    const actions: HTMLElement[] = [];
+    const actions: HTMLElement[] = [...(hand?.actions ?? [])];
     if (o.layer === "groups") actions.push(button("◆ Hier festhalten", () => void groupKeyHere(o), { title: "Die Gruppe ab dieser Sekunde genau da festhalten, wo sie jetzt steht, auch gegen ihren Marsch" }), button("Ersetzen …", () => void replaceList(o), { title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }));
     actions.push(button("Notiz an den Agenten", () => writeNote(o.target)));
     const element = o.element ? `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}. Steht für: ${o.element.stands_for}` : null;
     const technical: [string, string | Node][] = [["Pfad", o.target], ...(element ? [["Element", element] as [string, string]] : []), ...o.times.filter((w) => !TIMES[w.field]).map((w) => [w.field, timeRow(o, w)] as [string, Node]), ...Object.entries(o.fields).filter(([, v]) => typeof v !== "object" || v === null || JSON.stringify(v).length < 80).map(([k, v]) => [k, JSON.stringify(v)] as [string, string])];
     const dl = (list: [string, string | Node][]) => el("dl", {}, ...list.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]));
-    const drag = MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : unit ? "Verschieben, Drehen und Wege kommen mit dem nächsten Schritt des Editors. Bis dahin: eine Notiz an den Agenten." : "";
-    inspector.replaceChildren(el("h2", {}, o.label), el("div", { class: "dim" }, /^\d+$/.test(o.id) ? (LAYER_NAMES[o.layer] ?? "") : o.id), ...(often.length && !unit ? [strip(o)] : []), dl(rows), el("div", { class: "row" }, ...actions), ...(drag ? [el("p", { class: "dim" }, drag)] : []), el("details", {}, el("summary", {}, "Technisches"), dl(technical)));
+    const drag = MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : (hand?.words ?? "");
+    inspector.replaceChildren(el("h2", {}, also.length ? `${also.length + 1} Einheiten, zuerst: ${o.label}` : o.label), el("div", { class: "dim" }, /^\d+$/.test(o.id) ? (LAYER_NAMES[o.layer] ?? "") : o.id), ...(often.length && !unit ? [strip(o)] : []), dl(rows), el("div", { class: "row" }, ...actions), ...(drag ? [el("p", { class: "dim" }, drag)] : []), el("details", {}, el("summary", {}, "Technisches"), dl(technical)));
   };
+  /** Asks for a reason in one line, at the top of the panel; null when the owner cancels. */
+  const askWhy = (question: string): Promise<string | null> =>
+    new Promise((done) => {
+      show("props");
+      inspector.querySelector("#why")?.remove();
+      const input = el("input", { type: "text", placeholder: "in einem Satz", style: "width:100%;margin-top:5px" });
+      const finish = (v: string | null) => {
+        box.remove();
+        done(v);
+      };
+      const ok = button("Mit diesem Warum", () => (input.value.trim() ? finish(input.value.trim()) : input.focus()));
+      const box = el("div", { class: "ask", id: "why" }, el("div", {}, question), input, el("div", { class: "row" }, ok, button("Abbrechen", () => finish(null))));
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") ok.click();
+        e.stopPropagation();
+      });
+      inspector.prepend(box);
+      input.focus();
+    });
   // ---- Evidence for hand edits (#254) ----------------------------------------------------------------------------------
   /**
    * Before a hand edit: a thing nothing backs needs a one-line why; a thing backed by facts asks whether they still hold
@@ -619,8 +684,9 @@ export async function main(): Promise<void> {
     return bar;
   };
 
-  const select = (target: string | null) => {
+  const select = (target: string | null, more: string[] = []) => {
     selected = target;
+    also = more;
     if (target) show("props");
     showLayers();
     showInspector();
@@ -667,7 +733,7 @@ export async function main(): Promise<void> {
       ctx.arc(p.x, p.y, 12 * scale, 0, Math.PI * 2);
       ctx.stroke();
     }
-    const units = new Set(all.filter((o) => o.layer === "units" && (o.target === selected || o.of === selected || (selected?.startsWith("battles/") && o.target.startsWith(`${selected}/`)))).map((o) => o.target));
+    const units = new Set(all.filter((o) => o.layer === "units" && (o.target === selected || also.includes(o.target) || o.of === selected || (selected?.startsWith("battles/") && o.target.startsWith(`${selected}/`)))).map((o) => o.target));
     ctx.setLineDash([6 * dpr, 4 * dpr]);
     for (const mine of Map.groupBy(shown.filter((p) => units.has(p.target)), (p) => p.target).values()) {
       const line = (colour: string, width: number) => {
@@ -726,6 +792,7 @@ export async function main(): Promise<void> {
     drawFrame(ctx, assets, drawn(), m, scale, v);
     if (!playing) ring(m, scale, v);
     showPins(v);
+    units.draw();
     time.textContent = `${stamp(t)} von ${minutes(scene.seconds)}`;
     timeline.setTime(t);
     beats.forEach((d, i) => d.classList.toggle("now", i === m.beat.index));
@@ -800,7 +867,7 @@ export async function main(): Promise<void> {
         // Its sentence is gone from the script: the note still says what it is about.
       }
       if (n.on !== "map" && all.some((o) => o.target === n.on)) {
-        selected = n.on;
+        [selected, also] = [n.on, []];
         showLayers();
         showInspector();
       }
@@ -839,7 +906,7 @@ export async function main(): Promise<void> {
       if (label === null || !file) other = null;
       else {
         const next = await loadScene(name, look, file);
-        if (mine !== asked) return;
+        if (!(await compared(next.scene)) || mine !== asked) return;
         other = { label, scene: next.scene };
       }
       showView();
@@ -866,7 +933,17 @@ export async function main(): Promise<void> {
     let next;
     try {
       next = await loadScene(name, look);
+      if (mine !== loading) return;
+      if (filmsMissing(next.scene).length) {
+        working = true;
+        redraw();
+        say("work", "Das Gefecht wird neu berechnet. Bis dahin zeigt das Bild den alten Stand …");
+      }
+      if (!(await worked(next.scene))) return;
+      working = false;
+      say("work", null);
     } catch (e) {
+      if (mine === loading) working = false;
       if (mine === loading) say("load", `Die Szene lässt sich nicht neu laden; das Bild zeigt noch den alten Stand. ${reason(e)}`, "bad", again("Nochmal laden", () => void reload()));
       return;
     }
@@ -1001,6 +1078,7 @@ export async function main(): Promise<void> {
   type Answer = Awaited<ReturnType<typeof sessionCall>>;
   let line: Promise<unknown> = Promise.resolve();
   let waiting = 0;
+  let reloading: Promise<unknown> = Promise.resolve();
   /**
    * One session action; the scene is loaded again when the action wrote its file. Actions go one after another, each
    * with the scene file's sha256 the page last saw: the server refuses one that rests on an older file, so trying again
@@ -1008,12 +1086,17 @@ export async function main(): Promise<void> {
    */
   const act = (path: string, payload?: unknown, retry?: string): Promise<Answer | undefined> => {
     waiting++;
-    const mine = line.then(() => send(path, payload, retry)).finally(() => waiting--);
+    // The next one need not wait for the picture: a step can be taken back while its fight is still being worked out.
+    const mine = line.then(() => send(path, payload, retry));
     line = mine.catch(() => {});
-    return mine;
+    return mine.then(async (r) => (await reloading, r)).finally(() => waiting--);
   };
   const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
     changes.end();
+    if (working && path === "/session/apply") {
+      say("change", "Das Gefecht wird noch berechnet. Einen Moment, dann noch einmal.", "bad");
+      return undefined;
+    }
     const base = retry ?? session!.sha ?? "";
     let r: Answer;
     try {
@@ -1034,10 +1117,7 @@ export async function main(): Promise<void> {
       const k = r.kept;
       say("change", el("div", {}, `Abgegeben${k.pushed ? "" : `, aber nur auf diesem Rechner (Branch ${k.branch})`}. ${k.corrections ? `${k.corrections} ${k.corrections === 1 ? "Korrektur" : "Korrekturen"} für den Szenen-Designer festgehalten. ` : ""}`, ...(k.url ? [el("a", { href: k.url, target: "_blank" }, k.url.includes("/pull/") ? "Pull Request" : "Pull Request öffnen")] : []), ...(k.problems.length ? [el("div", {}, k.problems.map(german).join(" · "))] : [])), k.problems.length ? "bad" : "good");
     } else say("change", r.notes?.length ? r.notes.join(" · ") : null, "good");
-    if (changed || r.scenes?.includes(name)) {
-      await reload();
-      void recheck();
-    }
+    if (changed || r.scenes?.includes(name)) reloading = reload().then(() => void recheck());
     return r;
   };
 
@@ -1046,7 +1126,7 @@ export async function main(): Promise<void> {
   let held = false;
   addEventListener("pointerdown", () => (held = true), true);
   for (const e of ["pointerup", "pointercancel", "blur"]) addEventListener(e, () => (held = false), true);
-  const busy = () => waiting > 0 || held || !!moving || !!inspector.querySelector(".ask");
+  const busy = () => waiting > 0 || held || !!moving || units.pulling() || !!inspector.querySelector(".ask");
   const sessionNow = async () => (await (await fetch(`/session?scene=${encodeURIComponent(name)}`)).json()) as Session;
   let silent = 0;
   let looked = 0;
@@ -1213,14 +1293,14 @@ export async function main(): Promise<void> {
   let hovering = 0;
   const hover = (e: PointerEvent) => {
     cancelAnimationFrame(hovering);
-    if (playing || other) return void (tip.hidden = true);
+    if (playing || other || units.pulling()) return void (tip.hidden = true);
     hovering = requestAnimationFrame(() => {
       const p = canvasAt(e);
       const target = under(p);
       tip.hidden = !target;
       canvas.classList.toggle("thing", !!target);
       if (!target) return;
-      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? (MOVABLE.test(target) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
+      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? (MOVABLE.test(target) || (UNIT.test(target) && units.free()) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
       const [x, y] = [p.x / p.k, p.y / p.k];
       tip.style.left = `${Math.min(x + 14, canvas.width / p.k - tip.offsetWidth - 6)}px`;
       tip.style.top = `${y > 60 ? y - 34 : y + 20}px`;
@@ -1244,6 +1324,10 @@ export async function main(): Promise<void> {
         canvas.setPointerCapture(e.pointerId);
         return;
       }
+    }
+    if (tool === "select" && !e.shiftKey && picked().includes(under(canvasAt(e)) ?? "") && units.grab(e)) {
+      down = null;
+      return;
     }
     drag = { x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
@@ -1284,7 +1368,12 @@ export async function main(): Promise<void> {
       if (tool === "note") writeNote(target ?? "map", p);
       else {
         if (playing) stop();
-        select(target);
+        const mine = picked();
+        const [a, b] = [target && UNIT.test(target) ? unitAt(target) : null, mine[0] ? unitAt(mine[0]) : null];
+        if (e.shiftKey && a && b && a.battle === b.battle) {
+          const next = mine.includes(target!) ? mine.filter((x) => x !== target) : [...mine, target!];
+          select(next[0] ?? null, next.slice(1));
+        } else select(target);
       }
     }
     down = null;

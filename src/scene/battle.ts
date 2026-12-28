@@ -31,6 +31,8 @@ export interface BattleUnit {
   at?: Pair | { place: Pos };
   /** Degrees from the battle's `ahead`, clockwise: 0 looks ahead, 180 back. */
   facing?: number;
+  /** Changed by the owner's hand. */
+  locked?: boolean;
   /** It begins as a column: the places it came by, from its front back; or true, along the scene's route when it stands on it, else straight behind it. */
   column?: true | Pair[];
 }
@@ -38,6 +40,9 @@ interface StepOf {
   at: string;
   /** Which units do it. */
   units: string[];
+  /** Why the owner has it so, where he set it by hand. */
+  why?: string;
+  locked?: boolean;
 }
 export type BattleStep = StepOf &
   (
@@ -178,6 +183,16 @@ export const LENGTH = PIECES["block.foot"]!.block[0]! * tempo.unit_m;
 /** Horse has a tempo of its own: faster, wider turns of the wheel, blows and falls in quicker order (#511). */
 export const rides = (piece: string) => piece === "block.horse" || piece === "block.numidians";
 export const tempoOf = (u: { piece: string }) => (rides(u.piece) ? { ...tempo, ...tempo.horse } : { ...tempo, mill: 0.1 });
+
+/** How a unit's blocks stand: a block's length, the way from one to the next (behind, beside) and a block's own size, in metres. */
+export function spacing(piece: string, free: boolean): { L: number; gap: Pair; block: Pair } {
+  const p = PIECES[piece]!;
+  const block: Pair = [p.block[0]! * tempo.unit_m, p.block[1]! * tempo.unit_m];
+  /** From one block in line to the next, in blocks. */
+  const room = free ? 1.17 : 1.12;
+  // In a fight the lines close up to the foot's distance, whatever the unit's own is.
+  return { L: block[0], gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [room * block[0], room * block[1]], block };
+}
 
 interface Man {
   id: number;
@@ -337,8 +352,6 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   const here = ([a, d]: Pair): Pair => [o[0] + a * A[0] + d * D[0], o[1] + a * A[1] + d * D[1]];
   const facing = (deg: number | undefined) => ahead + ((deg ?? 0) * Math.PI) / 180;
   const L = LENGTH;
-  /** From one block in line to the next, in blocks. */
-  const room = free ? 1.17 : 1.12;
   const men: Man[] = [];
   const problems: string[] = [];
   const touched: Film["touched"] = [];
@@ -508,12 +521,10 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
   for (const g of b.units) {
     const group = s.file.groups.find((q) => q.id === g.group)!;
     const piece = g.piece ?? pieceOf(group.element!, group.side!);
-    // In a fight the lines close up to the foot's distance, whatever the unit's own is.
-    const p = PIECES[piece]!;
-    const size = p.block[0]! * tempo.unit_m;
+    const { L: size, gap } = spacing(piece, free);
     const at = !g.at ? o : Array.isArray(g.at) ? here(g.at) : place(s.route, g.at.place, s.named);
     const on = g.at && !Array.isArray(g.at) && typeof g.at.place === "object" && "route" in g.at.place ? g.at.place : null;
-    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap: rides(piece) && p.loose ? [0.95 * p.gap[0]! * tempo.unit_m, 0.9 * p.gap[1]! * tempo.unit_m] : [room * size, room * p.block[1]! * tempo.unit_m], files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
+    const u: Unit = { id: g.id, group: g.group, side: group.side!, piece, L: size, gap, files: Array.from({ length: g.files }, () => []), x: at[0], y: at[1], h: facing(g.facing), path: [], pace: tempoOf({ piece }).walk, end: null, on: null, met: Infinity, give: [], broke: Infinity, trail: null, wide: g.files, across: on?.across ? on.across * higher(on.route) : 0 };
     units.set(g.id, u);
     if (g.column) {
       u.trail = [at, ...(Array.isArray(g.column) ? g.column.map(here) : on ? routeWay(on.route, 0, u.across) : [])];
@@ -913,18 +924,26 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
 /** Worked out once for each battle as it stands: the editor resolves a scene again after every change, most of which leave its battles alone. */
 const films = new Map<string, Film>();
 const kept = new WeakMap<Scene, Film[]>();
+/** What a battle's film follows from. Its reasons and locks are not among it. */
+function filmKey(s: Scene, b: Battle): string {
+  const boats = new Set(b.steps.flatMap((q) => (q.do === "land" ? q.from : [])));
+  const plain = JSON.stringify(b, (k, v: unknown) => (["why", "locked", "facts", "assume"].includes(k) ? undefined : v));
+  return JSON.stringify([plain, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
+}
+/** Takes over a film worked out somewhere else, for the battle of that number. */
+export function keepFilm(s: Scene, battle: number, film: Film): void {
+  if (films.size > 7) films.delete(films.keys().next().value!);
+  films.set(filmKey(s, s.file.battles[battle]!), film);
+}
+/** The battles that still have to be worked out: seconds of work, which the editor does beside the page. */
+export const filmsMissing = (s: Scene): number[] => s.file.battles.flatMap((b, i) => (kept.has(s) || films.has(filmKey(s, b)) ? [] : [i]));
+export const filmOf = (s: Scene, battle: number): Film => ordered(s, s.file.battles[battle]!);
 export function battleFilms(s: Scene): Film[] {
   const known = kept.get(s);
   if (known) return known;
-  const all = s.file.battles.map((b) => {
-    const boats = new Set(b.steps.flatMap((q) => (q.do === "land" ? q.from : [])));
-    const key = JSON.stringify([b, s.beats.map((x) => [x.id, x.start, x.end, x.planned]), s.seconds, s.named, s.file.groups.filter((g) => boats.has(g.id) || b.units.some((u) => u.group === g.id)).map((g) => [g.id, g.element, g.side, g.count, boats.has(g.id) ? g.keys : 0])]);
-    let film = films.get(key);
-    if (!film) {
-      film = ordered(s, b);
-      if (films.size > 7) films.delete(films.keys().next().value!);
-      films.set(key, film);
-    }
+  const all = s.file.battles.map((b, i) => {
+    const film = films.get(filmKey(s, b)) ?? filmOf(s, i);
+    keepFilm(s, i, film);
     return film;
   });
   kept.set(s, all);

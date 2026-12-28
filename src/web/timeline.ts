@@ -5,7 +5,7 @@
  * the sentence spoken now.
  *
  * Click a sentence or an empty spot to go there, a name to select the thing, a key to select it and go there; drag a key
- * or a bar's end to retime it. Zoom with the buttons or Ctrl and the wheel; scroll sideways. "ganz" shows the whole scene
+ * or a bar's end to retime it, or the bar of a deed to have it earlier or later. Zoom with the buttons or Ctrl and the wheel; scroll sideways. "ganz" shows the whole scene
  * at any length (#386). The page owns the scene; this only draws and reports.
  */
 import type { Deed } from "../scene/deeds.ts";
@@ -20,6 +20,9 @@ export interface TimelineHooks {
   select(target: string): void;
   /** A key or a bar end dragged to another second. */
   retime(o: Obj, field: string, second: number): void;
+  /** What of a bar of a fight can be pulled, and that it was: by so many seconds, the whole of it or one end. */
+  hold(target: string, d: Deed): { move: boolean; start: boolean; end: boolean };
+  pulled(target: string, d: Deed, part: "move" | "start" | "end", by: number): void;
   /** Which groups stand somewhere on the map between two seconds, as targets. */
   present(from: number, to: number): Set<string>;
 }
@@ -51,6 +54,9 @@ const CSS = `
 #timeline .bar.locked{background:#a07a3a}
 #timeline .deed{position:absolute;top:2px;height:18px;border-radius:4px;box-sizing:border-box;padding:0 6px;line-height:18px;color:#fff;white-space:nowrap;overflow:clip;cursor:pointer;border-right:1px solid #1c140f}
 .deed.stand{background:#6d5a35}.deed.land,.deed.march{background:#3a7a50}.deed.attack{background:#a85a2a}.deed.fight{background:#9c4030}.deed.push{background:#a85a2a}.deed.give{background:#44719a}.deed.flee{background:#6a5f96}
+#timeline .deed.free{cursor:grab;touch-action:none}
+#timeline .grip{position:absolute;top:0;bottom:0;width:7px;cursor:ew-resize;touch-action:none;background:#fff5}
+#timeline .grip.first{left:0}#timeline .grip.last{right:0}
 #timeline .end{position:absolute;top:3px;width:7px;height:16px;margin-left:-3px;cursor:ew-resize;touch-action:none}
 #timeline .key{position:absolute;top:6px;width:9px;height:9px;margin-left:-5px;background:#e0b070;transform:rotate(45deg);cursor:ew-resize;touch-action:none}
 #timeline .key.fixed{cursor:pointer}
@@ -173,6 +179,34 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
     });
   };
 
+  /** The click that follows a pull means nothing. */
+  let wasPulled = false;
+  /** Pulls a bar of a fight, or one of its ends; tells by how many seconds. */
+  const pull = (h: HTMLElement, bar: HTMLElement, part: "move" | "start" | "end", onDrop: (by: number) => void) => {
+    h.addEventListener("pointerdown", (e) => {
+      wasPulled = false;
+      if (e.button !== 0) return;
+      e.stopPropagation();
+      h.setPointerCapture(e.pointerId);
+      const [left, width] = [parseFloat(bar.style.left), parseFloat(bar.style.width)];
+      let by = 0;
+      const move = (ev: PointerEvent) => {
+        by = ev.clientX - e.clientX;
+        if (Math.abs(by) < 3) by = 0;
+        if (part !== "end") bar.style.left = `${left + by}px`;
+        if (part !== "move") bar.style.width = `${Math.max(4, part === "end" ? width + by : width - by)}px`;
+      };
+      const up = (ev: PointerEvent) => {
+        for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.removeEventListener(k, f);
+        if (!by) return;
+        wasPulled = true;
+        if (ev.type === "pointerup") onDrop(by / pps);
+        else draw();
+      };
+      for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.addEventListener(k, f);
+    });
+  };
+
   /** What happens in the sentence spoken now: something of the track lies in it, or its group stands on the map. */
   const inSentence = (tr: Track, there: Set<string>) => {
     if (all.checked || !sentence) return true;
@@ -192,16 +226,29 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
     for (const d of tr.deeds) {
       const b = el("div", { class: `deed ${d.do}`, style: `left:${x(d.from)}px;width:${Math.max(2, x(d.to - d.from))}px`, title: `${tr.name}: ${DEED[d.do]}` }, el("span", {}, x(d.to - d.from) > 24 ? DEED[d.do] : ""));
       b.addEventListener("click", () => {
+        if (wasPulled) return;
         hooks.select(tr.target);
         hooks.seek(d.from + 0.01);
       });
+      const hold = hooks.hold(tr.target, d);
+      if (hold.move) {
+        b.classList.add("free");
+        b.title += ": ziehen macht es früher oder später";
+        pull(b, b, "move", (by) => hooks.pulled(tr.target, d, "move", by));
+      }
+      for (const part of ["start", "end"] as const) {
+        if (!hold[part]) continue;
+        const h = el("i", { class: `grip ${part === "start" ? "first" : "last"}`, title: part === "start" ? "Anfang ziehen" : d.do === "march" ? "Ankunft ziehen: Der Marsch verschiebt sich, das Tempo bleibt" : "Ende ziehen" });
+        pull(h, b, part, (by) => hooks.pulled(tr.target, d, part, by));
+        b.append(h);
+      }
       things.push(b);
     }
     for (const b of tr.bars) {
       const bar = el("div", { class: `bar${b.locked ? " locked" : ""}`, style: `left:${x(b.from)}px;width:${Math.max(2, x(b.to - b.from))}px`, title: b.o.label });
       bar.addEventListener("click", () => hooks.select(b.o.target));
       things.push(bar);
-      for (const [field, s] of [["from", b.from], ["to", b.to]] as const) {
+      for (const [field, s] of [["from", b.from], [b.o.layer === "battles" ? "until" : "to", b.to]] as const) {
         if (!b.o.times.some((w) => w.field === field)) continue;
         const h = el("div", { class: "end", style: `left:${x(s)}px`, title: field === "from" ? "Anfang: ziehen zum Verschieben" : "Ende: ziehen zum Verschieben" });
         drag(h, (second) => hooks.retime(b.o, field, second), () => hooks.select(b.o.target));

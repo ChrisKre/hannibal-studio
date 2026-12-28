@@ -6,6 +6,7 @@
  * layer's paths (src/studio/ops.ts): "groups/hanno", "texts/2", "places/crossing", so a selection can be changed by an
  * operation as it is.
  */
+import { pieceOf } from "../scene/blocks.ts";
 import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
@@ -135,9 +136,10 @@ function units(scene: Scene, battle: number, of: string): Obj[] {
     const g = scene.file.groups.find((q) => q.id === group.get(id))!;
     const mine = ids.filter((q) => group.get(q) === g.id);
     const u = written.get(id);
-    const { facts, assume, why, note, without_fact, locked } = b as unknown as Record<string, unknown>;
+    const { facts, assume, why, note, without_fact } = b as unknown as Record<string, unknown>;
+    const locked = b.locked || u?.locked;
     const name = `${groupName({ ...g, count: 1 })}${mine.length > 1 ? `, ${mine.indexOf(id) + 1}. von ${mine.length}` : ""}`;
-    return obj(scene, `${of}/units/${id}`, "units", name, { id, facts, assume, why, note, without_fact, locked, battle: b.id, ...(u ? { blocks: u.blocks, files: u.files } : {}) }, [], { element: element(g.element), side: g.side ?? null, of: `groups/${g.id}`, deeds: deeds.get(id) ?? [] });
+    return obj(scene, `${of}/units/${id}`, "units", name, { id, facts, assume, why, note, without_fact, locked, battle: b.id, ...(u ? { blocks: u.blocks, files: u.files, piece: u.piece ?? pieceOf(g.element!, g.side!) } : {}) }, [], { element: element(g.element), side: g.side ?? null, of: `groups/${g.id}`, deeds: deeds.get(id) ?? [] });
   });
 }
 
@@ -239,8 +241,8 @@ export function firstSecond(spans: readonly (readonly [number, number])[], there
   return null;
 }
 
-/** Times the editor can move: a battle's end and what a unit does are not among them yet. */
-export const movable = (field: string) => /^(at|from|to|keys\/\d+|afloat\/\d+\/(from|to))$/.test(field);
+/** Times the editor can move; what a unit of a fight does moves by its bars (src/scene/unit-hand.ts). */
+export const movable = (field: string) => /^(at|from|to|until|keys\/\d+|afloat\/\d+\/(from|to))$/.test(field);
 
 /** The retime operation that sets one time of an object (a field as `objects` names it: at, from, to, keys/N, afloat/N/from). */
 export function retimeOp(scene: string, target: string, field: string, written: string): { op: "retime"; scene: string; target: string } & Record<string, string> {
@@ -248,7 +250,7 @@ export function retimeOp(scene: string, target: string, field: string, written: 
   if (key) return { op: "retime", scene, target: `${target}/keys/${key[1]}`, at: written };
   const span = /^afloat\/(\d+)\/(from|to)$/.exec(field);
   if (span) return { op: "retime", scene, target: `${target}/afloat/${span[1]}`, [span[2]!]: written };
-  if (field !== "at" && field !== "from" && field !== "to") throw new Error(`no time "${field}" to set`);
+  if (field !== "at" && field !== "from" && field !== "to" && field !== "until") throw new Error(`no time "${field}" to set`);
   return { op: "retime", scene, target, [field]: written };
 }
 

@@ -29,6 +29,7 @@
  *   GET  /takes?scene=             the agent's takes that change this scene, by set, with what each changes
  *   GET  /takes/scene?scene=&set=&label=  the scene as a take leaves it
  *   POST /session/pick             {set, picks}: the owner's picks, thing by thing (takes.ts)
+ *   POST /water                    {stage, points, mpu}: the first of the places that is water, or null (#456)
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
  *   GET  /notes?in=                the notes for the agent of "scenes/ID" or "map/campaign"; POST a step (note-format.ts),
  *                                  {send:true} hands them in as a pull request
@@ -44,7 +45,8 @@ import { notInBlocks } from "../scene/blocks.ts";
 import { lightArg, lightQuery, LIGHTS, loadScene, needsThree, sceneSite, sceneStills } from "../scene/command.ts";
 import { ELEMENTS } from "../scene/elements.ts";
 import { shownSpans } from "../scene/shown.ts";
-import { type Group, type SceneFile, whoAndWhat } from "../scene/model.ts";
+import { type DrawnGround, drawnGround, waterAt } from "../scene/ground-check.ts";
+import { type Group, type Pair, type SceneFile, whoAndWhat } from "../scene/model.ts";
 import { readCanvases, readReleases, releaseState } from "../scene/release.ts";
 import { cutOf } from "../film/cut.ts";
 import { soundRoute } from "../sound/serve.ts";
@@ -234,6 +236,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
   const site = sceneSite(root, "/web/studio.ts", opts.code ?? root);
   // The editor's pure modules (inspect.ts …) run in the page too.
   site.dirs.studio = join(opts.code ?? root, "src", "studio");
+  const grounds = new Map<string, DrawnGround>();
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url ?? "/", "http://localhost");
@@ -268,6 +271,18 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });
         try {
           return send(res, 200, { candidates: candidates(root, id, url.searchParams.get("target") ?? "") });
+        } catch (e) {
+          return send(res, 409, { refused: (e as Error).message });
+        }
+      }
+      // The first of these places that is water on the built stage, as the ground check sees it (#456).
+      if (url.pathname === "/water" && req.method === "POST") {
+        const { stage, points, mpu } = JSON.parse((await body(req)).toString("utf8")) as { stage: string; points: Pair[]; mpu: number };
+        if (!/^[\w-]+$/.test(stage)) return send(res, 404, { refused: `no stage "${stage}"` });
+        try {
+          const g = grounds.get(stage) ?? drawnGround(root, stage);
+          grounds.set(stage, g);
+          return send(res, 200, { at: points.find(([x, y]) => waterAt(g, x, y, mpu)) ?? null });
         } catch (e) {
           return send(res, 409, { refused: (e as Error).message });
         }

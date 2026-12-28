@@ -62,7 +62,7 @@ export function boxesOf(op: Op, object: string): string[] {
       return ["unclear"];
     case "set":
       // Picks and rejects come as whole fields: where things stand.
-      return object.startsWith("groups/") || object.startsWith("places/") ? ["logic"] : [];
+      return object.startsWith("groups/") || object.startsWith("places/") || op.target.startsWith("battles/") ? ["logic"] : [];
     case "key":
       return op.target.startsWith("groups/") ? ["logic"] : op.target === "time" || op.target === "moods" ? ["off-style"] : [];
     default:

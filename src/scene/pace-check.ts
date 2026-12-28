@@ -7,6 +7,7 @@
  * time, and it fades in where it arrives (docs/style.md "Pace").
  */
 import { battleProblems } from "./battle.ts";
+import { crowded } from "./unit-hand.ts";
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Moment, momentOf, type Scene, timeOf } from "./model.ts";
 import { STEP } from "./ground-check.ts";
@@ -81,6 +82,6 @@ export function nearFights(s: Scene, step = 0.5): string[] {
 /** The spans as sentences: which group, when, how fast, and in which beat; and what a battle promises but does not do in its time. */
 export function paceProblems(s: Scene, spans: PaceSpan[], max = PACE.max): string[] {
   const beatAt = (t: number) => s.beats.find((b) => t >= b.start && t < b.end)?.id ?? s.beats.at(-1)?.id;
-  return [...battleProblems(s), ...spans.map((sp) =>
+  return [...battleProblems(s), ...crowded(s), ...spans.map((sp) =>
     `group ${sp.group} moves too fast to follow, ${sp.from.toFixed(1)}–${sp.to.toFixed(1)} s (${beatAt(sp.from)}): up to ${Math.round(sp.top)} units a second on screen, at most ${max}. Give the move more seconds, or fade the group out and in where it arrives`)];
 }

@@ -21,6 +21,7 @@ export interface Meet {
   pace?: "walk" | "charge";
   /** Horse usually rides off, gathers and strikes again. True where a fact says that it stayed, as at Cannae. */
   stays?: true;
+  locked?: boolean;
 }
 export interface End {
   units: string[];
@@ -30,6 +31,9 @@ export interface End {
   ways?: Pair[][];
   /** The ones who fought them go after them a little. */
   follow?: true;
+  /** Why the owner has it so, where he set it by hand. */
+  why?: string;
+  locked?: boolean;
 }
 
 /** Refuses meetings that cannot be read, with a sentence that says why. */
