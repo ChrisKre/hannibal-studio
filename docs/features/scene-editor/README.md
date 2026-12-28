@@ -31,6 +31,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
+| See the troops as blocks, as a living mass or as men, and keep it for the film from this second on (close scenes) | The picker "Truppen wie im Film", "◆ Ab hier im Film so" |
 | Take a step back | Ctrl+Z, and Ctrl+Shift+Z forwards again. It asks before it takes back something the agent did |
 | Save a picture | "Standbild speichern" |
 | Hand it in | "Fertig, abgeben" asks for one sentence of why, if you like, and makes a pull request |

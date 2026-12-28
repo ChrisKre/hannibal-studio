@@ -10,7 +10,7 @@ import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
-import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES } from "./names.ts";
+import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, TROOP_LOOKS } from "./names.ts";
 
 export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
 

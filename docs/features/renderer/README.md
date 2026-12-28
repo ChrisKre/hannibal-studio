@@ -30,11 +30,25 @@ The scene files are unchanged. `counter.foot` is drawn as foot, as Gauls or as a
 
 **Which blocks carry the sign.** In close pictures the front row alone, which also shows where a unit looks; in a marching column every block; who runs away carries none. Loose units have no rows and keep it on every block. The plan says how much of its sign a block shows (`front` of a `Block`), so it comes and goes softly when blocks change rows or a column forms.
 
+### Three looks for troops
+
+![The same two seconds of an invented battle as blocks, as a living mass and as men](evidence/troop-looks.jpg)
+
+Close up a scene can draw its troops in three ways ([#551](https://github.com/ChrisKre/hannibal-studio/issues/551)). Blocks are the default; `troops` in the [scene file](../scenes/formats.md#scenes-contentscenesidjson) names another look from a second on, and in the editor the picker beside "Standbild speichern" tries one on and "◆ Ab hier im Film so" writes it down.
+
+| Look | What stands for a block | Best from |
+|---|---|---|
+| `blocks` | The block | Any distance |
+| `mass` | 16 small round pieces that follow the block up to half a second late, surge and tear; the front ones are light | About 4 km |
+| `men` | 4 men with moving legs and arms, or one rider | 4 km and closer; farther away they turn into dark squares |
+
+The fight is worked out once and is the same in every look: the plan says what each block's men do (`act` of a `Block`), `src/web/troops.ts` draws them. In a scene that names one of the two new looks, fights also raise dust and tread the ground bare (`src/scene/dust.ts`). Elephants, a ship's sail, a portrait's guard and the campaign map stay blocks in every look.
+
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
 **Camps, fire, smoke and everything else that happens over the ground:** [effects](../effects/README.md).
 
-There is no other look in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
+There is no other look of the map in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
 
 ## The campaign map
 
@@ -82,13 +96,14 @@ The camera stops at the stage's edge: looking down slanted it sees far north and
 
 ## What no fact backs
 
-As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times, on a mountain stage seen from near 1.6 times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
+As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times, on a mountain stage seen from near 1.6 times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked. In the looks `mass` and `men`: how many pieces or men a block has, their clothes, skin and hair, the horses' coats, the dust and the trodden ground. The men carry no helmet, shield or weapon, because each would need a fact.
 
 ## Known weak points
 
 - **On the graphics card a single pixel may differ now and then** by one step of 255 ([measured](../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film)). Without the card the same second gives the same bytes. The editor's speed with this finish is not measured on the owner's PC.
 - **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
 - **A film at 4K takes too long without the card** ([what it costs](../film-and-packaging/evidence/README.md#what-a-4k-minute-costs)).
+- **The two new looks for troops are young.** While the camera moves in, their small shapes shimmer. Four men fall nearly together, the men step forward even when a line gives ground, horses do not gallop. At most 1,500 blocks fit in one picture as a mass, 1,250 as men. Trodden ground is kept for the battle that began last, within 4.6 km. Not looked at on a graphics card.
 - **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](proposal.md)).
 - **No unit stands inside a camp yet**: the tents fill it. How troops take a place behind a rampart is workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503). At most eight camps fit in one picture.
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
