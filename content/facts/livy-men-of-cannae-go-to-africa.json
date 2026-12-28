@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio announced that he would take the fifth and sixth legions, the legions of Cannae, to Africa, and replaced only the men he found unfit; he knew the defeat had not been due to their cowardice and that no soldiers in the army were as experienced, and they believed that under him they could end their shameful service",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-24",
+      "words": "qui superabant ex Cannensi exercitu milites illo, non alio duce credebant"
+    },
+    {
+      "source": "livy-latin-29-24",
+      "words": "finire se militiam ignominiosam posse"
+    },
+    {
+      "source": "livy-latin-29-24",
+      "words": "neque ad Cannas ignavia eorum cladem acceptam sciret neque ullos aeque veteres milites"
+    },
+    {
+      "source": "livy-latin-29-24",
+      "words": "Quinta et sexta Cannenses erant legiones"
+    }
+  ],
+  "hook": "The survivors of Cannae get their second chance",
+  "status": "compared",
+  "compared": {
+    "hash": "0d5ce408256a351330957c15e0539ad4366a537f208b354f09e9d05209896282"
+  }
+}

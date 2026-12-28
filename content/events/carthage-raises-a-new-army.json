@@ -1,0 +1,24 @@
+{
+  "title": "Carthage decides to fight on and raises a new army with Syphax",
+  "facts": [
+    "carthage-chooses-to-fight-on",
+    "syphax-stays-for-his-wife",
+    "polybius-rumour-makes-ten-thousand-celtiberians"
+  ],
+  "who": [
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "camps-burned"
+  ],
+  "before": [
+    "battle-of-the-great-plains"
+  ]
+}

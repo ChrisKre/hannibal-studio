@@ -1,0 +1,9 @@
+{
+  "fact": "livy-size-of-the-africa-army-unknown",
+  "hash": "cf000dc8f0ce6de4d382f9635d4a3031d76ebd7fbfffdbc4114d386e37065728",
+  "verdict": "supported",
+  "reason": "29.25.1-3 gives all three figures and Livy's wish to be counted with those who add no number.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

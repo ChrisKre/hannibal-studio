@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that no Numidian, not even Syphax, suspected an attack: they took the fire for an accident, some rose from bed, others ran out from their drinking with the cup at their lips; many were trampled at the exits or burned, and Masinissa's men waited where those who fled would come out",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-4",
+      "words": "Not a single Numidian had any suspicion of the true state of the case, not even Syphax himself"
+    },
+    {
+      "source": "polybius-shuckburgh-14-4",
+      "words": "with the cup actually at their lips"
+    },
+    {
+      "source": "polybius-shuckburgh-14-4",
+      "words": "stationed his own soldiers at those spots"
+    }
+  ],
+  "hook": "They run out with the cup still at their lips",
+  "status": "compared",
+  "compared": {
+    "hash": "9d7177b0e9176d2babf7c98b91fdbc2814ec5faefd10465d91ed0dcfa3f28cc9"
+  }
+}

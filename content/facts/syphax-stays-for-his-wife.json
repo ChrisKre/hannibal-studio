@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy both say that Syphax's wife, Hasdrubal's daughter, begged him not to abandon Carthage, and that he took up the war again; both also name the arrival of about four thousand Celtiberian mercenaries as an encouragement",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-7",
+      "words": "certain Celtiberes, over four thousand in number"
+    },
+    {
+      "source": "polybius-shuckburgh-14-7",
+      "words": "daughter of Hasdrubal and wife of Syphax, added her earnest entreaties"
+    },
+    {
+      "source": "livy-latin-30-7",
+      "words": "plena lacrimarum obtestans ne patrem suum patriamque proderet"
+    },
+    {
+      "source": "livy-latin-30-7",
+      "words": "quattuor milia Celtiberorum"
+    }
+  ],
+  "hook": "She begs him to stay, and the king stays",
+  "status": "compared",
+  "compared": {
+    "hash": "79186e14f0b71ea589732693f07b98226b8a5146cd19f01e8850cd508b425387"
+  }
+}

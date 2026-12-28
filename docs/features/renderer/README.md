@@ -44,6 +44,8 @@ Close up a scene can draw its troops in three ways ([#551](https://github.com/Ch
 
 The fight is worked out once and is the same in every look: the plan says what each block's men do (`act` of a `Block`), `src/web/troops.ts` draws them. In a scene that names one of the two new looks, fights also raise dust and tread the ground bare (`src/scene/dust.ts`). Elephants, a ship's sail, a portrait's guard and the campaign map stay blocks in every look.
 
+**A steady picture.** Men and the mass are a few pixels wide and flickered while the camera moved in, because each pixel was finished at one point. In these two looks a pixel is finished at 4 or 9 points, and small pictures are drawn up to three times finer (`fineness` in `src/web/blocks.ts`). Blocks keep one point. It costs time ([numbers](evidence/README.md#three-looks-for-troops)); the editor without a graphics card leaves it out.
+
 **Moving without jumps** (#505 to #508). A unit's heading is what it wants over the two seconds before and after (`WHEEL` in `src/scene/blocks.ts`), so it wheels and never spins. A cut in a scene file puts the whole unit at its new place. A column forms over about six seconds, rank after rank. Where units meet, their blocks make room for each other (`makeRoom`); two units that a scene places right on top of one another still touch (#509). `scratch/glitch/find.ts SCENE` goes through a scene and lists every jump, spin, float and overlap.
 
 **Camps, fire, smoke and everything else that happens over the ground:** [effects](../effects/README.md).
@@ -103,7 +105,7 @@ As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the w
 - **On the graphics card a single pixel may differ now and then** by one step of 255 ([measured](../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film)). Without the card the same second gives the same bytes. The editor's speed with this finish is not measured on the owner's PC.
 - **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
 - **A film at 4K takes too long without the card** ([what it costs](../film-and-packaging/evidence/README.md#what-a-4k-minute-costs)).
-- **The two new looks for troops are young.** While the camera moves in, their small shapes shimmer. A man who runs with others may overlap with them for a moment. At most 1,500 blocks fit in one picture as a mass, 1,250 as men. Trodden ground is kept for the battle that began last, within 4.6 km. Not looked at on a graphics card.
+- **The two new looks for troops are young.** A man who runs with others may overlap with them for a moment. At most 1,500 blocks fit in one picture as a mass, 1,250 as men. Trodden ground is kept for the battle that began last, within 4.6 km. Not looked at on a graphics card.
 - **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](proposal.md)).
 - **No unit stands inside a camp yet**: the tents fill it. How troops take a place behind a rampart is workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503). At most eight camps fit in one picture.
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.

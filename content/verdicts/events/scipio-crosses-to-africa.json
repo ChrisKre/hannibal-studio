@@ -1,8 +1,8 @@
 {
   "event": "scipio-crosses-to-africa",
-  "hash": "d4cbdc7cc1a3ebb84f3a23b2e833e43e356d66ded0f9ec7f97d032fb2e555de6",
+  "hash": "e06171f6e72e663110f0b2692cf9ef5772402597cb2f466983b9eed051ef4570",
   "verdict": "supported",
-  "reason": "Livy 29.27 [7]-[12] says Scipio's fleet reached and landed in Africa. The date 204 is guessed and not contradicted.",
+  "reason": "Livy 29.27 (Latin and Spillan) states the voyage and the landing in Africa; the guessed 204 matches Hoyos ch. 13.3.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

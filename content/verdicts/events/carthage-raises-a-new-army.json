@@ -1,0 +1,8 @@
+{
+  "event": "carthage-raises-a-new-army",
+  "hash": "31839b42b209c15d8b76174f1b2f1cdbf580e89b7d5b690bfe32ded893c4428d",
+  "verdict": "supported",
+  "reason": "Polybius 14.6-7 and Livy 30.7.6-13 tell the decision, the levy and the joining of forces with Syphax; 203 is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

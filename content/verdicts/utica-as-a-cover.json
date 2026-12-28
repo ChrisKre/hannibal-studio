@@ -1,0 +1,9 @@
+{
+  "fact": "utica-as-a-cover",
+  "hash": "720bf407173a43ad8380e9301ba9c938976193fb734bb199200cf0f9813f008d",
+  "verdict": "supported",
+  "reason": "Polybius 14.2 and Livy 30.4.10-12 both give the ships with engines, the hill above Utica, the feint, and the aim of stopping a sally against the camp.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

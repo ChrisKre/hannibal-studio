@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Masinissa's father Gala died while his son fought for Carthage in Spain, and others took the throne; Masinissa came home by way of Mauretania with a borrowed escort, about five hundred Numidians met him at the border, and with his father's old soldiers he beat a larger army and won back the kingdom",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-29",
+      "words": "militanti pro Carthaginiensibus in Hispania pater ei moritur; Galae nomen erat"
+    },
+    {
+      "source": "livy-latin-29-30",
+      "words": "quattuor milia Maurorum impetravit"
+    },
+    {
+      "source": "livy-latin-29-30",
+      "words": "quingenti ferme Numidae ad eum convenerunt"
+    },
+    {
+      "source": "livy-latin-29-30",
+      "words": "veteres milites Galae"
+    },
+    {
+      "source": "livy-latin-29-30",
+      "words": "ita recuperato regno paterno Masinissa"
+    }
+  ],
+  "hook": "Five hundred Numidians come to meet him at the border",
+  "status": "compared",
+  "compared": {
+    "hash": "dd1b13dc8ec879df6e27b1a0f26560b863fffefcd2a1f993865a874e0d63187f"
+  }
+}

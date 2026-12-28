@@ -1,0 +1,8 @@
+{
+  "event": "battles-near-croton",
+  "hash": "e8fa1a970d1e6e74fd306515b660f48d351a6022ae72faa5ddadbaa20fcaa945",
+  "verdict": "supported",
+  "reason": "29.36 [4]-[9] tells both fights in Croton's territory; 204 is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

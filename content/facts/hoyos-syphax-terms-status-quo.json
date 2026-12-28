@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal would surely have approved the terms Syphax offered: the Romans leave Africa, the Carthaginians leave Italy, and each side keeps what it holds in between, which meant giving up Spain; nothing suggests that he was consulted",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.3"
+    }
+  ],
+  "hook": "Would Hannibal have taken this peace?",
+  "status": "compared",
+  "compared": {
+    "hash": "1606eeac779811c997c836cdbea2b959644e9581be906ba469c0e39ae6165996"
+  }
+}

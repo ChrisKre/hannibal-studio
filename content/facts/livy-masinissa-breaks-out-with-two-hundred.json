@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Masinissa came back, and within days ten thousand men joined him; Syphax attacked from the front and his son Vermina from behind, and Masinissa ordered about two hundred horsemen to break out in three groups; two groups were lost, but he got through, shook off Vermina by turning again and again, and reached the lesser Syrtis with sixty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-32",
+      "words": "sex milia peditum armatorum, quattuor equitum ad eum convenirent"
+    },
+    {
+      "source": "livy-latin-29-33",
+      "words": "nomen Vermina erat"
+    },
+    {
+      "source": "livy-latin-29-33",
+      "words": "ducentos ferme equites Masinissa circa se conglobatos divisosque turmatim in tres partes erumpere iubet"
+    },
+    {
+      "source": "livy-latin-29-33",
+      "words": "ipse cum sexaginta equitibus ad minorem Syrtim pervenit"
+    }
+  ],
+  "hook": "Beaten again, he escapes with sixty riders",
+  "status": "compared",
+  "compared": {
+    "hash": "e61654b1ce04a18e92dbb42fa7358d0d2aee55829247bfc1e81d32c0e995acc4"
+  }
+}

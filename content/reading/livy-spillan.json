@@ -3260,6 +3260,273 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.2": {
+      "date": "2026-12-28",
+      "hash": "87338f9947775af0ac0395eee21c2f9eb8263a1a5d9e535c45f6660917918cdd",
+      "facts": [
+        "livy-indibilis-pinned-to-the-ground"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.3": {
+      "date": "2026-12-28",
+      "hash": "b8e4fbaae0ece3a4075e07c5e7517ea0d1de104be7a30f84221b2d7929a370f2",
+      "facts": [
+        "livy-laelius-raid-panics-carthage",
+        "livy-mandonius-handed-over"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.12": {
+      "date": "2026-12-28",
+      "hash": "ea7a8cf6aef43c9e821e66ccd731e8dadf853c6de8100e1b8e7f71f63eb36ac4",
+      "facts": [
+        "livy-peace-with-philip"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.13": {
+      "date": "2026-12-28",
+      "hash": "188f3634309672329d2ffd4e8c5dccb58f381c7db7c2e9e4fcb6474fc4ba87f0",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.15": {
+      "date": "2026-12-28",
+      "hash": "96f10c13d3db30f141d548565fb1b0c9d86d1515942be41d5142faaf497c67d4",
+      "facts": [
+        "livy-twelve-colonies-pay-the-price"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.23": {
+      "date": "2026-12-28",
+      "hash": "d300872932376e613f979878730b2ccbfee066a3628944d6a92e4ddee223f97c",
+      "facts": [
+        "livy-syphax-marries-hasdrubals-daughter"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.24": {
+      "date": "2026-12-28",
+      "hash": "9513b30001cb95b78d781044ca903be61b38fbf02caf26864e9a324b3beff777",
+      "facts": [
+        "livy-men-of-cannae-go-to-africa",
+        "livy-scipio-lies-to-his-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.25": {
+      "date": "2026-12-28",
+      "hash": "2facc33b21f8e364c3008c86aed37dc37e671eca9a289ca2a7af5543282835c7",
+      "facts": [
+        "livy-lights-of-the-fleet-at-night",
+        "livy-size-of-the-africa-army-unknown"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.26": {
+      "date": "2026-12-28",
+      "hash": "81496d746951b810b48125e2419f9eb9f25cbf7db4317f141e2c8dc0baa4496b",
+      "facts": [
+        "livy-lights-of-the-fleet-at-night"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.27": {
+      "date": "2026-12-28",
+      "hash": "9cf78d1c5db5f3df480cb0e7441667d9d1f4911fa50a884f147c922cae7a787d",
+      "facts": [
+        "livy-crossing-in-fog-disputed",
+        "livy-lands-at-the-fair-cape"
+      ],
+      "covered": [
+        "scipio-sights-africa"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.28": {
+      "date": "2026-12-28",
+      "hash": "54dcb8a037dcf9a59bcdb05eaab9381df2a55b6ad6803c8952a1fe4d1d037cdb",
+      "facts": [
+        "livy-africa-takes-to-the-roads"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.29": {
+      "date": "2026-12-28",
+      "hash": "7c71a54c93186f6f1f3e137bf49ee8a21bbb9942a0ace3ed8ad7adddee112439",
+      "facts": [
+        "livy-masinissa-joins-with-few-horsemen",
+        "livy-masinissa-wins-his-fathers-kingdom"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.30": {
+      "date": "2026-12-28",
+      "hash": "83ae582a879d91b8a0d9f71fc6b8c81e6b9ff31a1f498a507995bae92bfd9484",
+      "facts": [
+        "livy-masinissa-wins-his-fathers-kingdom"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.31": {
+      "date": "2026-12-28",
+      "hash": "1173b16cb463baa22a2d3e577b0f739675b71233d711f1c192899c49e241bf0c",
+      "facts": [
+        "livy-masinissa-lives-by-robbery"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.32": {
+      "date": "2026-12-28",
+      "hash": "439fee060676e6fd8e00e0b7bd80c01a0f999aacbf5a84605bb57a72d0fc9c76",
+      "facts": [
+        "livy-masinissa-breaks-out-with-two-hundred",
+        "livy-masinissa-swims-for-his-life"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.33": {
+      "date": "2026-12-28",
+      "hash": "02f62d22295d4789340df75fdd735e9f268666ff2d59afeed7a3c20b2a02f4a2",
+      "facts": [
+        "livy-masinissa-breaks-out-with-two-hundred",
+        "livy-masinissa-joins-with-few-horsemen"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.34": {
+      "date": "2026-12-28",
+      "hash": "9892dd0a3a6a93b953111f05e12c7e34e5c6aa658f43de519310dee86860b3ae",
+      "facts": [
+        "livy-trap-at-salaeca"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.35": {
+      "date": "2026-12-28",
+      "hash": "75b6a073dab311eb5fcd408eceeb3d025d2b385422d3ed47e403180d6f64674a",
+      "facts": [
+        "livy-utica-holds-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.36": {
+      "date": "2026-12-28",
+      "hash": "862373212cab299f1d1082ac83af4cd3417e3b80ce4447fa5655768267297dbc",
+      "facts": [
+        "livy-trials-in-etruria",
+        "livy-two-battles-near-croton"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "29.37": {
+      "date": "2026-12-28",
+      "hash": "576cd54808dfa2eabf98a735602f4deeaab25bc13b199e2591583917bff70732",
+      "facts": [
+        "livy-two-censors-punish-each-other"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.2": {
+      "date": "2026-12-28",
+      "hash": "1639236a4b90950b5c60713593ea0a6144b6d1001138eb5177c3185165ecea11",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.3": {
+      "date": "2026-12-28",
+      "hash": "db60b8b54ec127ef1486eb1cf4568c2e8218bd5964a82b894543bb9fdcb7e6a7",
+      "facts": [],
+      "covered": [
+        "carthaginian-winter-huts"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.4": {
+      "date": "2026-12-28",
+      "hash": "1ed57ab0ec503bb1600543370efb87f8b4669ecdbbd252ede2114ecb2518b7d5",
+      "facts": [
+        "centurions-dressed-as-slaves",
+        "utica-as-a-cover"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.5": {
+      "date": "2026-12-28",
+      "hash": "0eecf456c431a8140de1166d260fe4a9bb20a8aad2465dbe950ae54e8e39a9a2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.6": {
+      "date": "2026-12-28",
+      "hash": "a0519e9e8b905af618931fe12df7f9e00968517771d39c6c0f571d26fb56a638",
+      "facts": [
+        "livy-losses-in-the-burning-camps"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.7": {
+      "date": "2026-12-28",
+      "hash": "865e92e942ccbc6aaa97fbdd057e98531cb0736c74536f889015c7139e89bf6a",
+      "facts": [
+        "carthage-chooses-to-fight-on",
+        "syphax-stays-for-his-wife"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.8": {
+      "date": "2026-12-28",
+      "hash": "c2651beeb8ecb4163f6aa6bcae42668e8eb649d7a8fa3d6dd0a442066bcd79be",
+      "facts": [
+        "celtiberians-die-where-they-stand"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.9": {
+      "date": "2026-12-28",
+      "hash": "055de6427db73682ca4476b305c5d1c5ed2274b9a6e57a79f42a90e6ac316583",
+      "facts": [
+        "scipio-camps-in-sight-of-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.10": {
+      "date": "2026-12-28",
+      "hash": "0be0120a4d151ec0c81006ea3a052a19cba033f17210b98df4001dd1c6833c68",
+      "facts": [
+        "livy-sixty-transports-towed-to-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

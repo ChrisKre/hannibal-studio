@@ -1,0 +1,33 @@
+{
+  "title": "Scipio besieges Utica in vain and builds a winter camp",
+  "facts": [
+    "livy-utica-holds-out"
+  ],
+  "who": [
+    "scipio-africanus",
+    "syphax"
+  ],
+  "where": {
+    "place": "utica",
+    "sure": "stated",
+    "from": [
+      "livy-utica-holds-out"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "204",
+      "to": "204",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hanno-trapped-at-salaeca"
+  ],
+  "before": [
+    "camps-burned"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

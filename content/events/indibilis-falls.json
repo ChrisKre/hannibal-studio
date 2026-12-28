@@ -1,0 +1,28 @@
+{
+  "title": "Indibilis falls, and Mandonius is handed over",
+  "facts": [
+    "livy-indibilis-pinned-to-the-ground",
+    "livy-mandonius-handed-over"
+  ],
+  "who": [
+    "iberians",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-elected-consul-for-205"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "battles",
+    "spain"
+  ]
+}

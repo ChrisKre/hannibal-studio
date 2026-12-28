@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says almost all Etruria was looking to Mago and to a change of sides through him; the consul Cornelius kept it quiet less by arms than by fear of the courts, and many Etruscan nobles who had gone or sent to Mago were condemned or went into exile",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-36",
+      "words": "non tam armis quam iudiciorum terrore Etruriam continuit, totam ferme ad Magonem"
+    },
+    {
+      "source": "livy-latin-29-36",
+      "words": "aut ipsi ierant aut miserant ad Magonem"
+    },
+    {
+      "source": "livy-latin-29-36",
+      "words": "sibimet ipsi exsilium consciscentes"
+    }
+  ],
+  "hook": "Rome keeps Etruria quiet with fear of the courts",
+  "status": "compared",
+  "compared": {
+    "hash": "a485932da489f1e92599d8a11b9aad179a9f4ec6a5bc68edb8a5778c004cbe95"
+  }
+}

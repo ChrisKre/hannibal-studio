@@ -1,0 +1,8 @@
+{
+  "event": "carthage-sends-for-hannibal",
+  "hash": "db9fcc8a16784076c6c15705f625ce99f29e25724c3014fea19fb750dbccc0a5",
+  "verdict": "supported",
+  "reason": "Polybius 14.9-10 tells the decision to recall Hannibal and the departure of the envoys; 203 is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy both say the Celtiberians in the centre fought on alone, because they did not know the country and expected no mercy from Scipio, against whom they had come to fight although he had done them no harm; they were surrounded and cut down, and this gave Syphax and Hasdrubal time to escape",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-8",
+      "words": "for they had no hope of saving themselves by flight, being entirely unacquainted with the country"
+    },
+    {
+      "source": "polybius-shuckburgh-14-8",
+      "words": "cut to pieces on the field almost to a man"
+    },
+    {
+      "source": "polybius-shuckburgh-14-8",
+      "words": "effected their retreat"
+    },
+    {
+      "source": "livy-latin-30-8",
+      "words": "Celtiberum acies stabat"
+    },
+    {
+      "source": "livy-latin-30-8",
+      "words": "neque spes veniae ab Scipione erat"
+    },
+    {
+      "source": "livy-latin-30-8",
+      "words": "ad fugam temporis Syphax et Hasdrubal praeceperunt"
+    }
+  ],
+  "hook": "They cannot run and cannot surrender",
+  "status": "compared",
+  "compared": {
+    "hash": "9c20ed06a384b05951bf69b3c904914d13d71d2becc9b8fabb1de642c44089d6"
+  }
+}

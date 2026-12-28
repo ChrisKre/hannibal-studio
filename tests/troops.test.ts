@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
+import { inflateSync } from "node:zlib";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { type Block, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import { sceneStills } from "../src/scene/command.ts";
@@ -158,6 +159,44 @@ test("Editor in Chrome: a camera nearer than 4 km asks once, writes the yes, and
   } finally {
     p.close();
   }
+});
+
+/** How light each pixel of a PNG with 8 bits a channel is, 0 to 255, averaged over squares of k × k pixels. */
+function light(file: string, k: number): { w: number; v: Float64Array } {
+  const b = readFileSync(file);
+  const [w, h, n] = [b.readUInt32BE(16), b.readUInt32BE(20), b[25] === 6 ? 4 : 3];
+  const parts: Buffer[] = [];
+  for (let o = 8; o < b.length; o += 12 + b.readUInt32BE(o)) if (b.toString("latin1", o + 4, o + 8) === "IDAT") parts.push(b.subarray(o + 8, o + 8 + b.readUInt32BE(o)));
+  const raw = inflateSync(Buffer.concat(parts));
+  const row = w * n;
+  const px = new Uint8Array(row * h);
+  const v = new Float64Array((w / k) * (h / k));
+  for (let y = 0; y < h; y++) for (let x = 0; x < row; x++) {
+    const o = y * row + x;
+    const [left, up, slant] = [x >= n ? px[o - n]! : 0, y ? px[o - row]! : 0, x >= n && y ? px[o - row - n]! : 0];
+    const [p, q, r] = [Math.abs(up - slant), Math.abs(left - slant), Math.abs(left + up - 2 * slant)];
+    const guess = [0, left, up, (left + up) >> 1, p <= q && p <= r ? left : q <= r ? up : slant][raw[y * (row + 1)]!]!;
+    px[o] = raw[y * (row + 1) + 1 + x]! + guess;
+    if (x % n < 3) v[Math.floor(y / k) * (w / k) + Math.floor(x / n / k)]! += px[o]! / (3 * k * k);
+  }
+  return { w: w / k, v };
+}
+
+test("Troops in Chrome: a small picture shows the men as a large one made smaller does, so they do not flicker while the camera moves in", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject(made);
+  inScene(dir, file());
+  const drawn = async (look: string, k: number) => {
+    const [w] = await sceneStills(dir, "f", [2], { w: 480 * k, h: 270 * k }, join(dir, `${look}${k}`), undefined, look);
+    return light(join(dir, `${look}${k}`, w!.split(" ")[0]!), k);
+  };
+  await Promise.all(["mass", "men"].map(async (look) => {
+    const [small, large] = await Promise.all([drawn(look, 1), drawn(look, 6)]);
+    let off = 0;
+    // The middle of the picture, where the two units fight.
+    for (let y = 105; y < 165; y++) for (let x = 210; x < 270; x++) off += Math.abs(small.v[y * small.w + x]! - large.v[y * small.w + x]!) / 3600;
+    // It was 4.3 and 4.8 while each pixel was finished at one point.
+    assert.ok(off < 3.6, `${look}: ${off.toFixed(1)} of 255 away from the large picture`);
+  }));
 });
 
 test("Editor in Chrome: a look is tried on without touching the file, then kept from this second on", { skip: !hasChrome() && "Chrome not found" }, async () => {

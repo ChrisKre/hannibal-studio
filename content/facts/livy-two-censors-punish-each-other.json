@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the censors Livius and Nero each ordered the other to sell the horse the state gave him and each put the other on the list of downgraded citizens; Livius downgraded thirty-four of the thirty-five tribes too, because they had once condemned him and later elected him all the same",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-37",
+      "words": "vendere equum C. Claudium iussit"
+    },
+    {
+      "source": "livy-latin-29-37",
+      "words": "inter nomina eorum quos aerarios relinquebat dedit conlegae nomen"
+    },
+    {
+      "source": "livy-latin-29-37",
+      "words": "praeter Maeciam tribum"
+    },
+    {
+      "source": "livy-latin-29-37",
+      "words": "populum Romanum omnem, quattuor et triginta tribus, aerarios reliquit"
+    }
+  ],
+  "hook": "Two censors take away each other's horse",
+  "status": "compared",
+  "compared": {
+    "hash": "e882d42c8060312fd721783639a3f33ce8a2a8dae78bb54a39eab120f4873081"
+  }
+}

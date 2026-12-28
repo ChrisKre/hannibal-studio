@@ -8,6 +8,7 @@
   },
   "question": "Warum entscheiden zwei numidische Könige den Krieg?",
   "events": [
+    "masinissa-wins-and-loses-his-kingdom",
     "syphax-taken",
     "cirta-opens-its-gates"
   ],
@@ -15,11 +16,15 @@
     "allies-change-sides"
   ],
   "gaps": [
-    "Masinissa and Syphax before 203, Sophonisba: no facts yet. A thin episode: maybe merge"
+    "Sophonisba: no facts yet. A thin episode: maybe merge"
   ],
   "seen": {
     "outline": [
       "livy-cirta-opens-its-gates",
+      "livy-masinissa-breaks-out-with-two-hundred",
+      "livy-masinissa-lives-by-robbery",
+      "livy-masinissa-swims-for-his-life",
+      "livy-masinissa-wins-his-fathers-kingdom",
       "syphax-captured"
     ]
   }

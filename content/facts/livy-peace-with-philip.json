@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Rome and King Philip made peace at Phoenice in Epirus, where the Epirots, tired of the long war, had brought them together; in Rome all the tribes agreed, because the war had turned to Africa and they wanted to be rid of all other wars for now",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-12",
+      "words": "taedio diutini belli Epirotae"
+    },
+    {
+      "source": "livy-latin-29-12",
+      "words": "phoenice urbs est Epiri"
+    },
+    {
+      "source": "livy-latin-29-12",
+      "words": "quia verso in Africam bello omnibus aliis in praesentia levari bellis volebant"
+    }
+  ],
+  "hook": "Rome makes peace with Philip to be free for Africa",
+  "status": "compared",
+  "compared": {
+    "hash": "887ca9c63474b5427a3e2145cc5e7c6a66bf11dead120bfeb296b15b1e6d9b05"
+  }
+}

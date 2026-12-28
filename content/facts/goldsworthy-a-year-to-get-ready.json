@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that those who wonder why Scipio waited until the next year misjudge how large the task was: ships had to be gathered, and new volunteers and the old soldiers of the Cannae legions, who had known raids and sieges for ten years but hardly any pitched battle, trained together",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p288"
+    }
+  ],
+  "hook": "Why does Scipio wait until the next year?",
+  "status": "compared",
+  "compared": {
+    "hash": "de860c74c6e1a449a40c664ccfd24363fef772ba60c870188761a16155b4165f"
+  }
+}

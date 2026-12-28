@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says a wounded Masinissa fled from Syphax's officer Bucar with four horsemen into a great river; two drowned before the enemy's eyes, and all Africa believed Masinissa dead, but he was hiding in a cave, treating his wound with herbs while two horsemen fed him by robbery",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-32",
+      "words": "praeter quattuor equites omnes ad unum interfecerit"
+    },
+    {
+      "source": "livy-latin-29-32",
+      "words": "duobus in conspectu hostium in praerapidum gurgitem haustis"
+    },
+    {
+      "source": "livy-latin-29-32",
+      "words": "totaque Africa fama mortis Masinissae repleta"
+    },
+    {
+      "source": "livy-latin-29-32",
+      "words": "Masinissa in spelunca occulta cum herbis curaret volnus, duorum equitum latrocinio"
+    }
+  ],
+  "hook": "All Africa thinks him dead. He is lying in a cave",
+  "status": "compared",
+  "compared": {
+    "hash": "b6dba9d4183cfa7b1daf228deba24c901dd7de579d98d6a3d5a0fff037a13c69"
+  }
+}

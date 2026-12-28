@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says about forty thousand men were killed or burned in the two camps and more than five thousand captured, and that both generals escaped with two thousand foot and five hundred horse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-30-6",
+      "words": "caesa aut hausta flammis ad quadraginta milia hominum sunt, capta supra quinque milia"
+    },
+    {
+      "source": "livy-latin-30-6",
+      "words": "duces tamen ambo"
+    },
+    {
+      "source": "livy-latin-30-6",
+      "words": "duo milia peditum et quingenti equites semermes"
+    }
+  ],
+  "hook": "Forty thousand dead in one night, writes Livy",
+  "status": "compared",
+  "compared": {
+    "hash": "7f46ff84242e3c6ea7c994ab2c9122fa3c9d9be1fddb9687d8bcb07aba064d32"
+  }
+}

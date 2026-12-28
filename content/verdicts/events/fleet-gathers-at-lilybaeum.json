@@ -1,0 +1,8 @@
+{
+  "event": "fleet-gathers-at-lilybaeum",
+  "hash": "db03b5462b8bc6badac2998a238d696177c548aaa62d812b182c46fafafa9794",
+  "verdict": "supported",
+  "reason": "Livy 29.24.7-10 states that the soldiers and ships gathered at Lilybaeum; the guessed 204 fits Goldsworthy p. 288, which puts the invasion in the year after 205.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

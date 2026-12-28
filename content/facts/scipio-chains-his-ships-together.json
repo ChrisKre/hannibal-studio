@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Scipio saw Carthage's fleet put out against his ships at Utica and hurried back; his warships were fitted out for carrying siege engines and not for a sea fight, so he moored the transports around them three or four deep and lashed them together with masts and yards",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "not in the least in the trim for a sea-fight"
+    },
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "he moored the transports round them, three or four deep"
+    },
+    {
+      "source": "polybius-shuckburgh-14-10",
+      "words": "he lashed the vessels together firmly by means of these"
+    }
+  ],
+  "hook": "Scipio turns his ships into a wall",
+  "status": "compared",
+  "compared": {
+    "hash": "6684be4aca5f48a6c95030c5ad0be138f6e88236158d692fe5d05a00ae12a7c8"
+  }
+}

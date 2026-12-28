@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that some of the Carthaginians ran to help put out the fire in the Numidian camp and the rest stood unarmed outside their own camp, staring at it, until Scipio fell on them there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "Some of them therefore started at once to render assistance"
+    },
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "hurried outside their own camp unarmed, and stood there gazing in astonishment at the spectacle"
+    },
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "Scipio fell upon these men outside their camp"
+    }
+  ],
+  "hook": "They stare at the fire, and Scipio is behind it",
+  "status": "compared",
+  "compared": {
+    "hash": "1fed859c89d8df25d08dba482476baed461b3bbebc077885d5c3c85c85e1d62e"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Rome and Philip make peace at Phoenice",
+  "facts": [
+    "livy-peace-with-philip"
+  ],
+  "who": [
+    "romans",
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aetolians-make-peace-with-philip"
+  ],
+  "before": [
+    "scipio-crosses-to-africa"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

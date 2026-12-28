@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says fog lay on the sea during the crossing, so that the ships barely avoided running into each other; he believes the many Greek and Latin writers who tell of a landing without fright, against Coelius alone, who tells of a storm and soldiers rowing ashore in boats without their weapons",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-29-27",
+      "words": "nebula occepit ita vix ut concursus navium inter se vitarent"
+    },
+    {
+      "source": "livy-latin-29-27",
+      "words": "prosperam navigationem sine terrore ac tumultu fuisse permultis Graecis Latinisque auctoribus credidi"
+    },
+    {
+      "source": "livy-latin-29-27",
+      "words": "Coelius unus"
+    }
+  ],
+  "hook": "A quiet landing, or a shipwreck?",
+  "status": "compared",
+  "compared": {
+    "hash": "9c92cb3f4fb9ef1cb6ef7ef021fdc425a9752bac2197f959aa85305435addcec"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Scipio wins on the Great Plains",
+  "facts": [
+    "great-plains-wings-break-at-once",
+    "celtiberians-die-where-they-stand",
+    "goldsworthy-lines-wheel-out-at-the-great-plains"
+  ],
+  "who": [
+    "scipio-africanus",
+    "syphax",
+    "hasdrubal-son-of-gisgo",
+    "masinissa"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-raises-a-new-army"
+  ],
+  "before": [
+    "syphax-taken"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

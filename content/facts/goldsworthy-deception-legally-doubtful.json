@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Polybius thought Scipio's last message to Syphax made it clear that they were still at war, but that by the standards of the time this was legally doubtful",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p294"
+    }
+  ],
+  "hook": "Was that still a stratagem, or already a broken word?",
+  "status": "compared",
+  "compared": {
+    "hash": "896a34747528a02b480e8dfba04830cb78b83cccd0f0237f7db2aeef3bf41bd0"
+  }
+}

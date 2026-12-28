@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that of all Scipio's brilliant deeds the burning of the camps seems to him the most brilliant and the most daring, and that its horror surpassed everything recorded before",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "so completely did it surpass in horror everything hitherto recorded"
+    },
+    {
+      "source": "polybius-shuckburgh-14-5",
+      "words": "this appears to me to have been the most brilliant and the most daring"
+    }
+  ],
+  "hook": "Polybius is horrified, and full of admiration",
+  "status": "compared",
+  "compared": {
+    "hash": "a00ac2c0c99f0140e32df6f3f4873724096b4767e1b0bf9ef87a539f219a6f23"
+  }
+}

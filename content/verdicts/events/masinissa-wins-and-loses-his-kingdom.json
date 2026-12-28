@@ -1,0 +1,8 @@
+{
+  "event": "masinissa-wins-and-loses-his-kingdom",
+  "hash": "f0e24717f9d2b7a10734f3d2d21eece45edfd0db650a4b21b49f2f1c63703d51",
+  "verdict": "supported",
+  "reason": "29.30 [9]-[10] has him win the kingdom back, and 29.31 [7] and 29.33 [5]-[9] have Syphax defeat him and drive him out; the date 206-204 BC is marked guessed, and the passages give no year and nothing that contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
