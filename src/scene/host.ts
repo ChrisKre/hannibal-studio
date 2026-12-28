@@ -7,7 +7,7 @@
  * (docs/features/campaign-map/README.md, "The army and its commander").
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import type { Footing } from "./block-ground.ts";
+import { type Footing, TILT } from "./block-ground.ts";
 import { type Men, numbersOf } from "./counts.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
 
@@ -18,9 +18,9 @@ export interface OrderKey {
 }
 export const ORDERS = ["loose", "closed"] as const;
 export type Order = (typeof ORDERS)[number];
-/** Who leads an army: his portrait stands on the map at its head, without a frame, and goes with it. */
+/** Who leads an army: his banner stands on the map at its head and goes with it. */
 export interface Leader {
-  /** One of the people with a portrait (data/block-style.json, `portraits`). */
+  /** One of the people with a banner (data/block-style.json: `portraits.people`, and `banner.letters` for whom nobody has drawn yet). */
   person: string;
   /** How large he stands there: large while the story is about him (from the start, unless said), small beside others, or not at all. */
   keys?: LeaderKey[];
@@ -33,6 +33,10 @@ export interface LeaderKey extends Change {
 }
 
 const S = style.campaign.men;
+/** Everyone who can lead an army on the campaign map. */
+export const COMMANDERS: Record<string, { name: string; side: string }> = { ...style.portraits.people, ...style.banner.letters };
+/** A banner's half width at its bar and its height to the tip of the spear, in widths of its cloth. */
+export const BANNER = { half: 0.65, tall: 2.51 };
 const g = S.gap;
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;
@@ -44,7 +48,6 @@ const R = (i: number, j: number) => {
 
 /** Refuses an army whose order or leader cannot be read. */
 export function checkHosts(groups: readonly Group[], beats: BeatTime[]): void {
-  const people = style.portraits.people as Record<string, { side: string }>;
   const led = new Map<string, string>();
   for (const x of groups) {
     for (const what of ["orders", "leader"] as const) if (x[what] && !x.men) throw new Error(`group ${x.id}: "${what}" is for an army that says its "men"`);
@@ -57,8 +60,8 @@ export function checkHosts(groups: readonly Group[], beats: BeatTime[]): void {
     }
     if (!x.leader) continue;
     const who = x.leader.person;
-    if (!Object.hasOwn(people, who)) throw new Error(`group ${x.id}: no portrait of "${who}" to lead it (${Object.keys(people).join(", ")})`);
-    if (people[who]!.side !== x.side) throw new Error(`group ${x.id}: ${who} is on side "${people[who]!.side}", not "${x.side}"`);
+    if (!Object.hasOwn(COMMANDERS, who)) throw new Error(`group ${x.id}: no banner of "${who}" to lead it (${Object.keys(COMMANDERS).join(", ")})`);
+    if (COMMANDERS[who]!.side !== x.side) throw new Error(`group ${x.id}: ${who} is on side "${COMMANDERS[who]!.side}", not "${x.side}"`);
     const twice = led.get(who) ?? groups.find((q) => q.element === "counter.hero" && q.for === who)?.id;
     if (twice) throw new Error(`group ${x.id}: ${who} already stands in this scene (${twice})`);
     led.set(who, x.id);
@@ -74,7 +77,7 @@ export function checkHosts(groups: readonly Group[], beats: BeatTime[]): void {
 
 // ---- The leader ----------------------------------------------------------------------------------------------------
 
-/** A leader's portrait on the map: its foot on the ground, its width in metres, how strongly it shows, how large his name is (0 small to 1). */
+/** A leader's banner on the map: its foot on the ground, the width of its cloth in metres, how far it is set up, how large it is (0 small to 1), how much it goes (0 stands, 1 marches). */
 export interface LeaderStand {
   of: string;
   person: string;
@@ -87,12 +90,13 @@ export interface LeaderStand {
   side: number;
   alpha: number;
   large: number;
+  go: number;
 }
 const numberOf = (k: Men): string => {
   const n = (k.foot ?? 0) + (k.horse ?? 0);
   return n ? `${n.toLocaleString("de-DE")} Mann` : "";
 };
-export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing): LeaderStand | null {
+export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, speed = 0): LeaderStand | null {
   const who = group.leader;
   if (!who) return null;
   // Shown and large, each 0 to 1.
@@ -110,8 +114,11 @@ export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: numbe
   const holds = numbersOf(s, group.id);
   // The new number stands there once the men are gone.
   const now = holds.findLast((h) => t >= h.t + 0.7 * h.seconds) ?? holds[0]!;
-  const name = (style.portraits.people as Record<string, { name: string }>)[who.person]!.name;
-  return { of: `${n.group}/${n.index}`, person: who.person, name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z: on.height(n.x, n.y), side: mix(S.leader.small, S.leader.large, large) * wide, alpha, large };
+  const side = mix(S.leader.small, S.leader.large, large) * wide;
+  // Among mountains it stands nearly as high as the land round it, so that no ridge cuts the cloth.
+  const round = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, 0.7], [0.7, -0.7], [-0.7, -0.7]].map(([p, q]) => on.height(n.x + 0.6 * side * p!, n.y + 0.6 * side * q!));
+  const z = mix(round.reduce((a, b) => a + b, 0) / round.length, Math.max(...round), 0.6);
+  return { of: `${n.group}/${n.index}`, person: who.person, name: COMMANDERS[who.person]!.name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z, side, alpha, large, go: ease(speed / (0.025 * wide)) };
 }
 
 // ---- The men -------------------------------------------------------------------------------------------------------
@@ -720,11 +727,11 @@ export function walkers(s: Scene, group: Group, n: Mark, t: number, wide: number
   return out;
 }
 
-/** What an army covers at a second, in stage metres: its men and its leader's portrait. For a page that lets it be clicked or shows where it would go. */
+/** What an army covers at a second, in stage metres: its men and its leader's banner. For a page that lets it be clicked or shows where it would go. */
 export function outline(men: readonly Walker[], leader: LeaderStand | null): { x: [number, number]; y: [number, number] } | null {
   const pts: Pair[] = men.filter((m) => m.shown > 0.3 && !m.low).map((m) => [m.x, m.y]);
-  // The portrait stands upright: on the slanted picture it covers the ground north of its foot.
-  if (leader) pts.push([leader.x - leader.side / 2, leader.y], [leader.x + leader.side / 2, leader.y + leader.side]);
+  // The banner stands upright: on the slanted picture it covers the ground north of its foot.
+  if (leader) pts.push([leader.x - BANNER.half * leader.side, leader.y], [leader.x + BANNER.half * leader.side, leader.y + (BANNER.tall / Math.sin(TILT)) * leader.side]);
   if (!pts.length) return null;
   const [xs, ys] = [pts.map((p) => p[0]), pts.map((p) => p[1])];
   return { x: [Math.min(...xs), Math.max(...xs)], y: [Math.min(...ys), Math.max(...ys)] };

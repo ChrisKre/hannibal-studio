@@ -11,6 +11,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
 import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
+import { Banners } from "./banners.ts";
 import { CITY_IDS } from "../scene/model.ts";
 import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { cityShape } from "./block-cities.ts";
@@ -300,6 +301,8 @@ export class BlockRenderer {
   /** Each main character's two pictures, loaded before the first picture that shows them. */
   private readonly faces = new Map<string, Promise<T.Texture>>();
   private readonly plates = new Map<string, T.Group>();
+  /** Who leads an army on the campaign map; the page writes names round them. */
+  readonly banners: Banners;
   private readonly cityMat: T.Material;
   private readonly cities = new Map<string, T.Mesh>();
   private shownRealms: string | null = "";
@@ -331,6 +334,10 @@ export class BlockRenderer {
     const gl = this.R.getContext() as WebGL2RenderingContext;
     this.card = !drawsOnProcessor(gl);
     this.drawer = drawerOf(gl);
+    this.banners = new Banners(this.scene, {
+      toon: (color) => two(new T.MeshToonMaterial({ color, gradientMap: shade })),
+      flat: (map) => two(new T.MeshBasicMaterial({ map, side: T.DoubleSide })),
+    });
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;
     this.R.shadowMap.autoUpdate = false;
@@ -949,6 +956,7 @@ export class BlockRenderer {
     const [q, e] = [[...m3("sun"), ...m3("sky")], [...LIGHTS.evening!.sun, ...LIGHTS.evening!.sky]].map((l) => l.reduce((s, v) => s + v, 0)) as [number, number];
     (this.smoke.material as T.ShaderMaterial).uniforms.pale!.value = style.fire.smoke * Math.max(0.8, q / e);
     this.showPortraits(p.portraits);
+    this.banners.draw(p.leaders, p.t);
     this.R.setSize(w, h, false);
     this.R.setRenderTarget(this.rt);
     this.R.render(this.scene, cam);

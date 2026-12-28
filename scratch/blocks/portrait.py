@@ -4,11 +4,11 @@ python3 scratch/blocks/portrait.py [PERSON…]      (needs pillow, numpy)
 
 What it does stands in data/block-style.json, "portraits": the picture (`from`, in the project files), the square of it that
 shows close up (`near`) and on the campaign map (`far`), the side whose colour lies behind the head. A new person is a new
-entry there and one run. `bust` is the same person without square and frame, for the head of an army on the campaign map.
+entry there and one run. `banner` is the cloth of whoever leads an army on the campaign map; someone nobody has drawn yet gets a letter.
 """
 import json, os, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 FILES = os.environ.get("PROJECT_FILES", "/mnt/project-files")
@@ -50,22 +50,40 @@ def draw(who, view):
     print(path)
 
 
-def bust(who):
-    """Head and shoulders without a background, running out at the lower edge."""
-    p, b = P["people"][who], P["bust"]
-    cut = Image.open(os.path.join(FILES, p["from"])).convert("RGBA")
-    (w, h), (left, top, wide) = b["size"], b["box"]
-    n = wide * cut.width
-    box = (round(left * cut.width), round(top * cut.width), round(left * cut.width + n), round(top * cut.width + n * h / w))
-    pic = np.array(cut.crop(box).resize((w, h), Image.LANCZOS)).astype(float)
-    pic[..., 3] *= np.clip((h - np.arange(h)) / (b["fade"] * h), 0, 1)[:, None]
-    path = os.path.normpath(os.path.join(ROOT, "data", "portraits", f"{who}-bust.png"))
-    Image.fromarray(pic.astype("uint8")).quantize(255, method=Image.Quantize.FASTOCTREE).save(path, optimize=True)
+def banner(who):
+    """The cloth of a commander's banner: the person, or the first letter of the name, before the side's colour."""
+    b = style["banner"]
+    p = P["people"].get(who) or b["letters"][who]
+    w, h = (2 * q for q in b["size"])
+    mark, top, dark = (rgb(style["sides"][p["side"]][k]) for k in ("mark", "top", "side"))
+    y, x = np.mgrid[0:h, 0:w]
+    u = np.clip(np.hypot(x / w - 0.5, y / h - 0.45) / 0.75, 0, 1)[..., None]
+    pic = Image.fromarray(((top * 0.55 + mark * 0.45) * (1 - u) + dark * u).astype("uint8"))
+    if "from" in p:
+        cut = Image.open(os.path.join(FILES, p["from"])).convert("RGBA")
+        left, up, wide = (q * cut.width for q in p.get("banner", b["box"]))
+        cut = cut.crop((round(left), round(up), round(left + wide), round(up + wide * h / w))).resize((w, h), Image.LANCZOS)
+        alpha = cut.getchannel("A")
+        pic.paste(Image.new("RGB", (w, h), P["ink"]), (0, 0), alpha.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(6)))
+        pic.paste(ImageEnhance.Contrast(ImageEnhance.Brightness(cut.convert("RGB")).enhance(b["brightness"])).enhance(1.08), (0, 0), alpha)
+    else:
+        font = ImageFont.truetype(os.path.join(ROOT, "src", "web", "fonts", "Cinzel.ttf"), round(0.62 * w))
+        font.set_variation_by_axes([800])
+        ImageDraw.Draw(pic).text((w / 2, 0.49 * h), p["name"][0], font=font, fill=b["letter"], anchor="mm", stroke_width=round(0.017 * w), stroke_fill=P["ink"])
+    d = ImageDraw.Draw(pic)
+    f, k = round(b["border"] * w), round(b["seam"] * w)
+    d.rectangle((0, 0, w - 1, h - 1), outline=tuple((dark * 0.55).astype(int)), width=f)
+    d.rectangle((f, f, w - 1 - f, h - 1 - f), outline=b["seam_colour"], width=k)
+    # Soft folds, deeper towards the lower edge.
+    fold = np.sin(x / w * 2 * np.pi * 2.6 + 0.6) + 0.4 * np.sin(x / w * 2 * np.pi * 6.1)
+    pic = Image.fromarray(np.clip(np.asarray(pic) * (1 + b["fold"] * fold * (0.45 + 0.55 * y / h))[..., None], 0, 255).astype("uint8"))
+    path = os.path.normpath(os.path.join(ROOT, "data", "portraits", f"{who}-banner.jpg"))
+    pic.resize(b["size"], Image.LANCZOS).save(path, quality=88)
     print(path)
 
 
 if __name__ == "__main__":
-    for who in sys.argv[1:] or P["people"]:
-        for view in ("near", "far"):
+    for who in sys.argv[1:] or [*P["people"], *style["banner"]["letters"]]:
+        for view in ("near", "far") if who in P["people"] else ():
             draw(who, view)
-        bust(who)
+        banner(who)

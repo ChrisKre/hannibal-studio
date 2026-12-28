@@ -636,7 +636,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const g = scene.file.groups.find((g) => g.id === n.group)!;
       if (g.men) {
         const wide = 1280 * mpu;
-        const leader = on.map ? leaderAt(scene, g, n, t, wide, on) : null;
+        const leader = on.map ? leaderAt(scene, g, n, t, wide, on, speed) : null;
         if (leader) leaders.push(leader);
         if (on.map && m.troops === "men" && !menAt(scene, g.id, t).k.unknown) {
           const list = marching(scene, g, n, t, wide, on);

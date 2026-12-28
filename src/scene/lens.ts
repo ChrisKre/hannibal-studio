@@ -68,7 +68,7 @@ export function lensOf(s: Scene, t: number): LensItem[] {
   for (const g of f.groups) {
     const marks = m.marks.filter((k) => k.group === g.id && k.alpha > 0.05);
     if (!g.men || !marks.length || (m.troops !== "men" && !g.leader)) continue;
-    const what = [...(g.leader ? ["das Gesicht des Feldherrn"] : []), ...(m.troops === "men" ? ["Haufen, Reiter und wer wo geht"] : [])].join(", ");
+    const what = [...(g.leader ? ["das Banner des Feldherrn"] : []), ...(m.troops === "men" ? ["Haufen, Reiter und wer wo geht"] : [])].join(", ");
     out.push({ id: `groups/${g.id}/look`, what: `Geraten: ${what} · ${g.id}`, sure: "invented", facts: [], shape: { ground: marks.map((q) => [q.x, q.y] as Pair) } });
   }
 
