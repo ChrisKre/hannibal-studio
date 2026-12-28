@@ -86,6 +86,25 @@ Holds for every battle with a `version` (`src/scene/lead.ts`). Units on a march 
 - **A unit keeps what it has lost** within a battle. From one battle to the next the number of `blocks` is still written by hand.
 - **Cost:** the big fight at the Rhône takes about 9 seconds to work out instead of 2.5, once per change.
 
+## Single men
+
+Holds for the look `men` (`src/scene/men.ts`); how a scene names its look: [renderer](../renderer/README.md). **The fight is worked out by blocks, whatever the look.** Each man then follows the way of his own block, with a delay of his own.
+
+| When the block | The man | How much |
+|---|---|---|
+| Goes ahead | Walks | |
+| Is pushed back | Steps back and keeps facing the foe | From 109 degrees off where the block looks |
+| Goes sideways | Turns towards his way, in a fight only a little | Up to four fifths of the turn |
+| Turns on its spot | Follows it and does not turn by himself | |
+| Fights in the front row | Goes at the foe and comes back, now one man, now the next. Both sides do it, whoever struck first | About half his room |
+| Falls | Falls one after the other | Within 2.2 seconds |
+| Flees | Sets off when he sees the others run, and leaves his row | Up to 2.2 seconds later, up to 1.5 places aside |
+
+- **The same second gives the same men,** whatever was drawn before.
+- **Counted men say nothing.** A block of foot is four men and a block of horse one rider, so one rider stands beside four men on foot. Only the ratio of the blocks is right.
+- **What each look is for:** blocks for marches and maps, living mass for large fights from 4 km, real men for short closer moments. The check still refuses a fight nearer than 4 km; such a moment needs the owner's yes.
+- **What the men wear and carry** is a guess where no fact speaks: [the renderer](../renderer/README.md#what-no-fact-backs).
+
 ## How many blocks
 
 **On the campaign map** every block has the same size, 0.5 % of the picture's width, and stands for 1,000 men. The army is as large as it is strong: 90 blocks are about 5.6 % wide, 38 are 4 %, 20 are 2.8 %. It must stand clear of coasts, names and cities; two armies of 80 blocks do not fit side by side at one place.

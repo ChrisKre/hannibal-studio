@@ -948,6 +948,20 @@ export interface Fighter {
   /** Seconds since it stepped ashore; endless for one that was there from the start. */
   since: number;
   front: number;
+  /** Seconds since it fell and since it ran; below 0 before. */
+  dead: number;
+  fled: number;
+  /** When its unit and a foe first touched, whoever came at whom. */
+  met: number;
+}
+/** Where a block was at a second; before its time, where it came in. */
+function placeAt(film: Film, id: number, t: number): { x: number; y: number; h: number } {
+  const e = Math.min(film.frames.length - 1, Math.max(0, (t - film.from) * FPS, Math.ceil((film.men[id]!.born - film.from) * FPS)));
+  const j = Math.min(film.frames.length - 2, Math.floor(e));
+  const [c, d] = [film.frames[j]!, film.frames[j + 1]!];
+  const k = id * N < c.length ? c : d;
+  const at = (n: number) => k[id * N + n]! + (d[id * N + n]! - k[id * N + n]!) * (e - j);
+  return { x: at(0), y: at(1), h: at(2) };
 }
 export function fighters(s: Scene, t: number): Fighter[] {
   const out: Fighter[] = [];
@@ -956,11 +970,14 @@ export function fighters(s: Scene, t: number): Fighter[] {
     if (f < 0 || f > film.frames.length - 1) return;
     const i = Math.min(film.frames.length - 2, Math.floor(f));
     const [p, q, u] = [film.frames[i]!, film.frames[i + 1]!, f - i];
+    const met = (unit: Man["u"]) => Math.min(unit.met, ...film.touched.filter((x) => x.foe === unit.id || x.unit === unit.id).map((x) => x.t));
+    const mets = new Map(film.men.map((m) => [m.u, 0]));
+    for (const unit of mets.keys()) mets.set(unit, met(unit));
     for (const m of film.men) {
       if (m.id * N >= p.length) continue;
       const g = (j: number) => p[m.id * N + j]! + (q[m.id * N + j]! - p[m.id * N + j]!) * u;
       if (g(5) < 0.02) continue;
-      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born, front: g(8) });
+      out.push({ battle, of: m.of, id: m.id, unit: m.u, x: g(0), y: g(1), h: g(2), walked: g(3), lunge: g(4), shown: g(5), fallen: g(6), speed: g(7), since: t - m.born, front: g(8), dead: t - m.died, fled: t - m.flees, met: mets.get(m.u)! });
     }
   });
   const b = s.file.battles;
@@ -983,10 +1000,15 @@ export function middles(s: Scene, battle: number, t: number): Pair[] {
 
 /** How much later than its block the last piece of a living mass goes its way, in seconds. */
 const TRAIL = [0.18, 0.36, 0.54];
-/** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago. */
+/** The battles of a scene as the renderer's blocks. For a living mass each block also says where it was a moment ago, for single men it can be asked. */
 export function battleBlocks(s: Scene, on: Footing, t: number, troops: Troops = "blocks"): Block[] {
   const now = blocksAt(s, on, t);
-  if (troops !== "mass" || !now.length) return now;
+  if (!now.length) return now;
+  if (troops === "men") {
+    const films = battleFilms(s);
+    return fighters(s, t).map((q, i) => ({ ...now[i]!, act: { ...now[i]!.act!, then: (ago: number) => placeAt(films[q.battle]!, q.id, t - ago) } }));
+  }
+  if (troops !== "mass") return now;
   const key = (b: Block) => `${b.of}/${b.act!.id}`;
   const then = TRAIL.map((d) => new Map(blocksAt(s, on, t - d).map((b) => [key(b), b])));
   return now.map((b) => ({ ...b, trail: [b, ...then.map((m) => m.get(key(b)) ?? b)] }));
@@ -1023,8 +1045,8 @@ function blocksAt(s: Scene, on: Footing, t: number): Block[] {
       act: {
         kind: horse ? "rider" : "man", id: q.id, rank: Math.floor(q.id / 5) % 5, unit: numberOf(q.unit.id), shown: q.shown, walked: q.walked, go,
         // It gets ready a moment before it meets its foe, and stops when its unit breaks.
-        war: Math.min(1, Math.max(0, (t - q.unit.met + 2.5) / 1.6)) * (1 - Math.min(1, Math.max(0, (t - q.unit.broke) / 0.8))),
-        flee: t >= q.unit.broke ? 1 : 0, lunge: q.lunge * (1 - q.fallen),
+        war: Math.min(1, Math.max(0, (t - q.met + 2.5) / 1.6)) * (1 - Math.min(1, Math.max(0, (t - q.unit.broke) / 0.8))),
+        flee: t >= q.unit.broke ? 1 : 0, lunge: q.lunge * (1 - q.fallen), pace: q.speed, dead: q.dead, fled: q.fled,
       },
       ...(p.loose ? {} : { front: q.front }),
     };
