@@ -1,6 +1,6 @@
 # Design topic: a fast editor for the block style
 
-**Status: decided on 26 December, being built** ([decisions](../decisions.md)); open is only whether the graphics card may draw the film. Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. The look is dark 3D ground from high above, troops as units of blocks ([square-formations](square-formations.md)); this page is about how it is drawn. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
+**Status: decided on 26 December, being built** ([decisions](../decisions.md)). Workshop 1 of the owner's five workshops of December 2026, reworked on 26 December for the block style. The look is dark 3D ground from high above, troops as units of blocks ([square-formations](square-formations.md)); this page is about how it is drawn. Discussion: [#439](https://github.com/ChrisKre/hannibal-studio/issues/439). How the editor is used: [editor-usability](editor-usability.md).
 
 **Built since:** the one renderer draws the editor, stills and films ([renderer](../features/renderer/README.md)); the painted code that the file and line numbers below name was deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)).
 
@@ -11,7 +11,7 @@
 1. **One renderer for editor, stills and film**, WebGL2 with three.js. The trial drew a real scene file with it, unchanged ([the renderer's trial](../features/renderer/evidence/README.md)).
 2. **The editor stays.** Its page, operations, journal, undo, lock and checks do not care how the picture is made. What changes is the picture, and what a unit offers.
 3. **A unit is one thing.** The owner turns it, widens it and picks what it does. The blocks follow by a formula.
-4. **The film is quick with the graphics card**, about 0.03 s for a 4K picture, and slow without it, about 5 s in the cloud. Whether the card may draw the film is the owner's decision.
+4. **The film is quick with the graphics card**, about 0.03 s for a 4K picture, and slow without it, about 5 s in the cloud. The card may draw films ([decisions](../decisions.md#voice-sound-and-film)).
 5. **It also carries the campaign map and the adventure scenes**: both already run on the same library ([below](#the-campaign-map-and-the-adventure-scenes)). On the owner's PC the campaign map is smooth; the adventure scenes stutter because of how their test code is written. Both are extra work.
 6. **No Rust.**
 
@@ -169,7 +169,7 @@ Step 1 touches none of the drawing and can start at once. The layout ([#391](htt
 
 One renderer, and no Rust for now: [decisions](../decisions.md), 26 December. What is drawn with it so far: [renderer](../features/renderer/README.md).
 
-**Still open: may the graphics card draw the film?** Recommended: decide it with a test film (step 3). Two things have to be shown on the owner's PC first: that the film command's own Chrome, which has no window, can use the card at all (only the Claude app's browser was tried), and that the same second gives the same bytes, every time and after a restart. The wide campaign map already failed this once.
+**The graphics card may draw the film** ([decisions](../decisions.md#voice-sound-and-film), [measured](../features/film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film)).
 
 ---
 

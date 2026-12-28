@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **State** | Built. All four Rhône scenes are drawn in the [block style](../../style.md#the-block-style) with its finish, ink plus depth |
-| **Still open** | [proposal.md](proposal.md): whether the graphics card may draw films, and the steps up to the first film. What blocks cannot draw yet: [below](#known-weak-points) |
+| **Still open** | [proposal.md](proposal.md): the steps up to the first film. What blocks cannot draw yet: [below](#known-weak-points) |
 | **Decided in** | [decisions](../../decisions.md#the-studios-code) |
 
 The look is decided in the style guide; this page says what is built, how, and what is missing.
@@ -73,13 +73,15 @@ The camera stops at the stage's edge: looking down slanted it sees far north and
 
 **A picture must not depend on the one drawn before it.** A film's workers each draw other parts, so anything left over from an earlier picture changes the film with the number of workers. Three such leftovers were found on 26 December by drawing the same seconds forwards and backwards: the order of the ground's squares, the order three.js sorts the trees in, and trees kept from a view that was only nearly the same. Whatever is kept from picture to picture needs a fixed order and an exact key.
 
+**The last passes read whole pixels.** They take a pixel's place from its whole number (`gl_FragCoord`), read with `texelFetch` and blend with their own weights. A graphics card may round what it interpolates or smooths a hair differently from one run to the next, and the film grain once magnified that ([measured](../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film)).
+
 ## What no fact backs
 
 As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times, on a mountain stage seen from near 1.6 times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
 
 ## Known weak points
 
-- **The finish is not measured on the owner's PC**, neither its speed nor its bytes ([what is measured](evidence/README.md)).
+- **On the graphics card a single pixel may differ now and then** by one step of 255 ([measured](../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film)). Without the card the same second gives the same bytes. The editor's speed with this finish is not measured on the owner's PC.
 - **Without a graphics card it is slow** (about one to three seconds a picture at 1920 × 1080, 1.7 times as long as before ink plus depth, measured at 4K). The editor says so when the browser draws without one.
 - **A film at 4K takes too long without the card** ([what it costs](../film-and-packaging/evidence/README.md#what-a-4k-minute-costs)).
 - **Walls have no courses of stone yet**: they come with the Saguntum episode ([the steps](proposal.md)).

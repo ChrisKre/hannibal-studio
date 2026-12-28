@@ -9,7 +9,7 @@ Tests run on 27 December 2026 in the cloud container, without a graphics card. T
 | Units never jump, spin or pass through each other | `tests/blocks.test.ts` | ✔ |
 | What cannot be drawn is refused with the reason | The same tests | ✔ |
 | A unit is taken where it is drawn | The same tests, editor in Chrome | ✔ |
-| The same film twice on the owner's PC with the card | First finish: two runs, a restart between | ✔ With ink plus depth: **not tested** |
+| The same film twice on the owner's PC with the card | [1,800 pictures compared](../../film-and-packaging/evidence/README.md#does-the-graphics-card-give-the-same-film), 28 Dec | **Nearly:** 2 differ, each by one pixel and one step |
 | Two different computers give the same bytes | | Not tested |
 
 ![The close Rhône crossing in the trial, with the first finish](trial-crossing.jpg)

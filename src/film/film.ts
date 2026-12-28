@@ -3,8 +3,8 @@
  *      the film of a script: its scenes cut by their `on_screen` spans (src/film/cut.ts), every frame drawn in headless
  *      Chrome (GPU off) and sent out as a Blob of raw pixels, encoded chunk by chunk with fixed encoder threads, joined
  *      into one mp4 in renders/films/. Silent: voice and music come with the release master (#327).
- *      `--card` draws with the graphics card, for measuring only: the frames are marked TEST until the owner lets the
- *      card draw films (docs/decisions.md, 26 Dec 2026).
+ *      `--card` draws with the machine's graphics card, many times faster (docs/decisions.md, 28 Dec 2026). Now and then
+ *      a pixel then differs by one step of 255, so the same film may get another checksum.
  * `npm run film -- cards EPISODE [CARD…] [same options]`
  *      the episode's cards (#333, src/scene/cards.ts), each its own mp4 in renders/films/cards-EPISODE/.
  *
@@ -59,7 +59,7 @@ export interface FilmOptions {
   chunk: number;
   /** One rung of the light ladder all through, whatever the time track says. */
   light?: string;
-  /** Draw with the graphics card (a measurement, not a release). */
+  /** Draw with the graphics card: fast, but now and then a pixel differs by one step of 255. */
   card?: boolean;
   /** Burned into every frame: DRAFT while a scene is a draft (#15). */
   mark?: string;
@@ -270,7 +270,7 @@ export async function film(root: string, args: string[]): Promise<number> {
     const from = option(rest, "--from");
     const to = option(rest, "--to");
     const outArg = option(rest, "--out");
-    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, light, card, mark: card ? "TEST" : undefined };
+    const o: FilmOptions = { w: Number(m[1]), h: Number(m[2]), fps, workers, chunk, light, card };
     if (!(fps > 0 && Number.isInteger(fps))) throw new Error("--fps takes a whole number");
     if (!(workers >= 1)) throw new Error("--workers takes a number from 1");
     const [sub, ...names] = rest;
@@ -310,7 +310,7 @@ export async function film(root: string, args: string[]): Promise<number> {
     const used = new Set(chunks.map((c) => c.scene));
     for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) if (!existsSync(join(root, "data", "cache", "map", s, "stage.json"))) throw new Error(`stage ${s} is not built. Run: npm run map -- build ${s}`);
     // A film made of draft scenes says so on every frame (#15); the release check (#327) adds the facts.
-    o.mark = card ? "TEST" : scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
+    o.mark = scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
     const tag = from !== undefined || to !== undefined ? `-${(first / fps).toFixed(1)}-${(last / fps).toFixed(1)}` : "";
     const out = outArg ? join(root, outArg) : join(outDir, `${sub}${tag}-${o.h}p.mp4`);
     report(await renderJobs(root, site, chunks.map((c) => ({ scene: c.scene, first: c.first, count: c.count, index: c.index })), out, o), {
