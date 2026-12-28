@@ -38,15 +38,13 @@ A routine is an agent that starts by itself. Times are Berlin time. The full ins
 
 | Routine | When | State | Reads | Leaves behind | What you do |
 |---|---|---|---|---|---|
-| [Read](routines.md#read-daily) | Daily 03:31 | **Off** since 20 Dec | The books in your order (`content/queue.json`); your comments on the Episode pages | Facts and events; one issue per comment | Nothing; it merges itself |
-| [Propose](routines.md#propose-daily-after-read) | Daily 05:07 | **Off** since 20 Dec | New facts, the outlines | Outlines with the new facts | Approve only what touches the episode in production or the next three |
-| [Verify](routines.md#verify-daily) | Daily 05:41 | **Off** since 20 Dec | Facts nobody has judged, with their passages | Verdicts, repaired facts | Decide a contradiction, if it finds one |
+| [Read](routines.md#read-daily) | Daily 03:31 | On since 28 Dec | The books in your order (`content/queue.json`); your comments on the Episode pages | Facts and events; one issue per comment | Nothing; it merges itself |
+| [Propose](routines.md#propose-daily-after-read) | Daily 05:07 | On since 28 Dec | New facts, the outlines | Outlines with the new facts | Approve only what touches the episode in production or the next three |
+| [Verify](routines.md#verify-daily) | Daily 05:41 | On since 28 Dec | Facts nobody has judged, with their passages | Verdicts, repaired facts | Decide a contradiction, if it finds one |
 | [Showrunner](routines.md#showrunner-weekly) | Saturday 06:17 | On | The week's facts, your comments on the series plan | The series plan (`content/series/plan.json`) | Approve its pull request |
 | [Dramaturg](routines.md#dramaturg-weekly) | Saturday 07:23 | On | The series plan, facts, your comments | One beat sheet (`content/beatsheets/`) | **Yes 1: Story** |
 | [Product owner](routines.md#product-owner-weekly) | Sunday 19:47 | **Off** since 20 Dec | The week's work, the docs | A report (`docs/product/`) | Tick what shall be done |
 | [Writer](routines.md#writer-when-a-story-is-approved-defined-not-switched-on), [Build](routines.md#build-twice-a-week-defined-not-switched-on) | Never yet | Written down, never switched on | | | |
-
-While Read is off, nobody turns your comments on the Episode pages into issues at night: say in a thread that you have commented.
 
 ## The owner's four yeses per episode
 
