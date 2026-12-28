@@ -1,0 +1,8 @@
+{
+  "event": "badius-challenges-crispinus",
+  "hash": "18113b56d297a53785fa8870c972ee59737afd86cedfec982e8e554e333ff48c",
+  "verdict": "supported",
+  "reason": "25.18 [4]-[14] gives the duel at the Campanians' gate; guessed 212 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

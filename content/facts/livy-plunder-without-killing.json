@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says envoys from Tycha and Neapolis, two parts of Syracuse, begged Marcellus to spare them murder and fire; he forbade his soldiers to harm any free person but let them take everything else, and they broke down the doors and plundered without killing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-25",
+      "words": "legati eo ab Tycha et Neapoli"
+    },
+    {
+      "source": "livy-latin-25-25",
+      "words": "ne quis liberum corpus violaret: cetera praedae futura"
+    },
+    {
+      "source": "livy-latin-25-25",
+      "words": "a caedibus tamen temperatum est"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "No killing, says Marcellus, but take what you like",
+  "status": "compared",
+  "compared": {
+    "hash": "51fe47d346c19709856a0e31e2833ad0f534ed397091025ff3d2603d8e2aebb1"
+  }
+}

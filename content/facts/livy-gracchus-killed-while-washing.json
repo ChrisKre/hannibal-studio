@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says writers disagreed about Gracchus' death: some placed it in Beneventum's land at the river Calor, where he had gone to wash with his lictors and three slaves and was killed naked and unarmed, defending himself with stones, others had him surrounded by Numidians after he had gone out to perform a rite against bad omens",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-25-17",
+      "words": "sunt qui in agro Beneventano prope Calorem fluvium contendant"
+    },
+    {
+      "source": "livy-latin-25-17",
+      "words": "lavandi causa progressum"
+    },
+    {
+      "source": "livy-latin-25-17",
+      "words": "nudum atque inermem saxisque quae volvit amnis propugnantem interfectum"
+    },
+    {
+      "source": "livy-latin-25-17",
+      "words": "ab insidentibus forte locum duabus turmis Numidarum circumventum scribant"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "A river, no clothes, and stones for weapons: the other story",
+  "status": "compared",
+  "disputed_by": [
+    "livy-gracchus-ambushed-in-lucania"
+  ],
+  "compared": {
+    "hash": "be7761964e649ec8fcfbd534d436a26b29d4448aab30c950f1648ba606f0be30"
+  }
+}

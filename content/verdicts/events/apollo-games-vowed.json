@@ -1,0 +1,8 @@
+{
+  "event": "apollo-games-vowed",
+  "hash": "ce80e9ffa96a74ffb98aacc0d1cac53b8b95c85cd5dd9228129ae22abd25d428",
+  "verdict": "supported",
+  "reason": "25.12 [11]-[15] has the senate decree the vow and games; guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

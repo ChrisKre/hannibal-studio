@@ -1,0 +1,8 @@
+{
+  "event": "hannos-grain-camp-taken",
+  "hash": "dd67a02380b4a048603254cc967ef870e0bc10f20fa38ca45870b059971fc861",
+  "verdict": "supported",
+  "reason": "25.13.4 puts the camp three miles from Beneventum; 25.14.10-11 its capture; guessed 212 uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

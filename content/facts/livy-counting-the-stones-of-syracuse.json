@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that during talks about ransoming a prisoner, a Roman near a tower called Galeagra counted the stones of the wall of Syracuse, worked out how high it was, and found it lower than everyone had thought, within reach of ladders of moderate length",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-23",
+      "words": "propter turrim quam vocant Galeagram"
+    },
+    {
+      "source": "livy-latin-25-23",
+      "words": "numerando lapides"
+    },
+    {
+      "source": "livy-latin-25-23",
+      "words": "vel mediocribus scalis superabilem"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "A Roman counts the stones of a wall",
+  "status": "compared",
+  "compared": {
+    "hash": "556c78a42651a8f7d59d1c15539df1cdf33a0e303ec72861051c1cce0aa1d371"
+  }
+}

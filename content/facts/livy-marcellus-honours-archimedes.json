@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says Marcellus was troubled by Archimedes' death, saw to his burial, and had his relatives searched out, for whom the name and memory of Archimedes meant honour and protection",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-31",
+      "words": "aegre id Marcellum tulisse sepulturaeque curam habitam, et propinquis etiam inquisitis honori praesidioque nomen ac memoriam eius fuisse"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Marcellus sees to the grave of Archimedes",
+  "status": "compared",
+  "compared": {
+    "hash": "895446f7a6d05eb235536c46612685dcb3c475228e49cb886d2a10b6483e979b"
+  }
+}

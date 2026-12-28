@@ -1,0 +1,8 @@
+{
+  "fact": "livy-capua-sends-too-few-wagons",
+  "hash": "75c6d15b1f48369cb39ddeface315f531281ac8b8a3f2e5fa20cf6d70d63d3d4",
+  "verdict": "supported",
+  "reason": "25.13 [1], [4]-[7] give the hunger, prevented sowing, camp, four hundred wagons and new day.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

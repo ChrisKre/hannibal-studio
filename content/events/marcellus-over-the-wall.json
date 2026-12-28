@@ -1,0 +1,36 @@
+{
+  "title": "Marcellus gets over the wall of Syracuse",
+  "facts": [
+    "livy-counting-the-stones-of-syracuse",
+    "livy-feast-of-diana-at-syracuse",
+    "livy-marcellus-weeps-over-syracuse",
+    "livy-plunder-without-killing"
+  ],
+  "who": [
+    "marcellus",
+    "syracusans"
+  ],
+  "where": {
+    "place": "syracuse",
+    "sure": "stated",
+    "from": [
+      "livy-feast-of-diana-at-syracuse"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "henna-massacre"
+  ],
+  "before": [
+    "syracuse-falls"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

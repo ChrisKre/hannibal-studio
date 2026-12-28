@@ -1,0 +1,23 @@
+{
+  "title": "Plague destroys Carthage's army at Syracuse, and its fleet sails away",
+  "facts": [
+    "livy-plague-at-syracuse",
+    "livy-bomilcar-sails-past-syracuse"
+  ],
+  "who": [
+    "hippocrates"
+  ],
+  "when": {
+    "date": {
+      "from": "212",
+      "to": "212",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-over-the-wall"
+  ],
+  "before": [
+    "syracuse-falls"
+  ]
+}

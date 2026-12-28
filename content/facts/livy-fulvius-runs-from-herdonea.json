@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the praetor Gnaeus Fulvius met Hannibal at Herdonea with an army that had lost all discipline and drew itself up as it pleased; Hannibal had hidden three thousand men and posted Mago's horsemen on the roads, Fulvius fled with about two hundred riders, and of eighteen thousand men no more than two thousand escaped",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-21",
+      "words": "circa Herdoneam Romanae legiones et praetor Fulvius erat"
+    },
+    {
+      "source": "livy-latin-25-21",
+      "words": "tria milia expeditorum militum in villis circa vepribusque et silvis disponit"
+    },
+    {
+      "source": "livy-latin-25-21",
+      "words": "cum ducentis ferme equitibus effugit"
+    },
+    {
+      "source": "livy-latin-25-21",
+      "words": "ex duodeviginti milibus hominum duo milia haud amplius evaserint"
+    },
+    {
+      "source": "livy-latin-25-20",
+      "words": "ut nulla disciplina militiae esset"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "An army does as it pleases, and Hannibal is waiting",
+  "status": "compared",
+  "compared": {
+    "hash": "38a0c650d679049c47d7134a6162a06001c5d1e91d2286da8add204a1e1455cf"
+  }
+}

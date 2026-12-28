@@ -1,0 +1,9 @@
+{
+  "fact": "livy-fulvius-runs-from-herdonea",
+  "hash": "d88821ec90a52a4f0c176ba659a4fa6abfbf5b7c0c69b71b07a468d2d2cfc5d1",
+  "verdict": "supported",
+  "reason": "25.20 [6] gives the indiscipline; 25.21 [3]-[5], [9]-[10] the ambush, flight and numbers.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

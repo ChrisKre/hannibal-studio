@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Marcus Centenius Paenula, a tall and brave former centurion, promised the senate success with five thousand men against Hannibal and was given eight thousand, half citizens and half allies; in Lucania his army, nearly doubled by volunteers, fought for more than two hours, he fell, and hardly a thousand men got away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-19",
+      "words": "M. Centenius fuit cognomine Paenula"
+    },
+    {
+      "source": "livy-latin-25-19",
+      "words": "data pro quinque octo milia militum"
+    },
+    {
+      "source": "livy-latin-25-19",
+      "words": "duas amplius horas constitit pugna"
+    },
+    {
+      "source": "livy-latin-25-19",
+      "words": "vix mille evaserint"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "A centurion asks the senate for an army and gets it",
+  "status": "compared",
+  "compared": {
+    "hash": "f2b68ed4e36e38ccfa4a76fa5ae47d442abc6ab99b379ccaa30b74a5afacb6c1"
+  }
+}

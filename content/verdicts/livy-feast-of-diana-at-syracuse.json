@@ -1,0 +1,8 @@
+{
+  "fact": "livy-feast-of-diana-at-syracuse",
+  "hash": "5b99df663c76f774acf7a5dab42b4de89d0c5a609d7c3e31757765bc652a94d4",
+  "verdict": "supported",
+  "reason": "25.23 [14]-[17] and 25.24 [1]-[2], [7] give feast, wine, thousand men, drunken guards, Hexapylon.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

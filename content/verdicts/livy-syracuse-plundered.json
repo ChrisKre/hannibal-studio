@@ -1,0 +1,8 @@
+{
+  "fact": "livy-syracuse-plundered",
+  "hash": "f3dba9f9a29fe94dd2e208922695bf9d6f8ecb79e7ba4f8a4d9bc9bff915ba95",
+  "verdict": "supported",
+  "reason": "25.31.8 gives the quaestor and the plundering; 25.31.11 the comparison with Carthage.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

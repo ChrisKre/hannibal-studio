@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Moericus, a Spaniard and one of three commanders in the quarter of Achradina, was won over by a countryman who served the Romans; he had the posts divided among the commanders, was given the stretch from the spring Arethusa to the great harbour, let Roman soldiers in there before dawn, and the Island of Syracuse fell",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-30",
+      "words": "Hispanus, Moericus nomine"
+    },
+    {
+      "source": "livy-latin-25-30",
+      "words": "ab Arethusa fonte usque ad ostium magni portus"
+    },
+    {
+      "source": "livy-latin-25-30",
+      "words": "quarta vigilia factum esset expositosque milites porta, ut convenerat, recepisset Moericus"
+    },
+    {
+      "source": "livy-latin-25-30",
+      "words": "haud magno certamine Nasum cepere"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "A Spaniard opens the gate by the spring Arethusa",
+  "status": "compared",
+  "compared": {
+    "hash": "76dd1791591b3949734db6648c4de7eaa6f7e9b06502caa32eeba1aed0ebdcec"
+  }
+}

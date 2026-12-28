@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the army of slave volunteers, which had served loyally as long as Gracchus lived, left the standards at his death as if it had been discharged; Rome had the men searched for and brought back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-20",
+      "words": "volonum quoque exercitus, qui vivo Graccho summa fide stipendia fecerat, velut exauctoratus morte ducis ab signis discessit"
+    },
+    {
+      "source": "livy-latin-25-22",
+      "words": "conquisitio volonum fieret iique ad signa reducerentur"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Their general is dead, and his soldiers walk away",
+  "status": "compared",
+  "compared": {
+    "hash": "56643de9a23714ac0d26e4f4a4b9e57124e03a7331fe044ba2aae565375f19ce"
+  }
+}

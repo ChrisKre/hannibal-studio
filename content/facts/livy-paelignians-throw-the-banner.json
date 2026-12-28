@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the consul Fulvius already wanted to call off the attack on Hanno's steep camp near Beneventum, when Vibius Accaus, the leader of a Paelignian cohort, threw its banner over the enemy's rampart; his men went after it, the Romans followed for shame, and the camp was taken with the grain fetchers from Capua and all their wagons",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-14",
+      "words": "Vibius Accaus arreptum vexillum trans vallum hostium traiecit"
+    },
+    {
+      "source": "livy-latin-25-14",
+      "words": "exprobrante Romanis ignaviam, qui sociis captorum castrorum concederent decus"
+    },
+    {
+      "source": "livy-latin-25-14",
+      "words": "supra septem milia capitum cum frumentatoribus Campanis omnique plaustrorum et iumentorum apparatu capta"
+    },
+    {
+      "source": "livy-latin-25-13",
+      "words": "Fulvius, cui ea provincia obvenerat, profectus nocte Beneventi moenia est ingressus"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "He throws the banner over the wall, and they have to get it back",
+  "status": "compared",
+  "compared": {
+    "hash": "f7eaf2ed5a932a7da5eced855e6b9b8d2064f4c37213ecdce9b1f8c8341e3397"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Capua was already hungry because the Romans had kept it from sowing; Hanno collected grain in a camp near Beneventum and told the Campanians to fetch it with every wagon they had, but they sent little more than four hundred, and he had to set another day",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-13",
+      "words": "iam famem Campani sentiebant, quia sementem facere prohibuerant eos Romani exercitus"
+    },
+    {
+      "source": "livy-latin-25-13",
+      "words": "paulo plus quadringenta vehicula missa"
+    },
+    {
+      "source": "livy-latin-25-13",
+      "words": "alia prodicta dies ad frumentum maiore apparatu petendum"
+    }
+  ],
+  "when": "212 BC",
+  "hook": "Capua is starving and sends too few wagons",
+  "status": "compared",
+  "compared": {
+    "hash": "c241c1842f9223b40af3362df84a12a48d0228bf7c4cf58474cd4eafcfa6f4c0"
+  }
+}
