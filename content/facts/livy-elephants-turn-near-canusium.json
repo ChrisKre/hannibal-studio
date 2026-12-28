@@ -1,0 +1,39 @@
+{
+  "claim": "Livy says that Marcellus met Hannibal at Canusium and followed him, and that on the third day of the fighting the tribune Gaius Decimius Flavus seized a standard, led its men against Hannibal's elephants and had them throw their spears; the wounded animals turned on their own side; some eight thousand of the enemy and three thousand Romans and allies fell",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-14",
+      "words": "C. Decimius Flavus tribunus militum signo arrepto"
+    },
+    {
+      "source": "livy-latin-27-14",
+      "words": "eo magis ruere in suos beluae"
+    },
+    {
+      "source": "livy-latin-27-14",
+      "words": "caesa ad octo milia hominum, quinque elephanti"
+    },
+    {
+      "source": "livy-latin-27-14",
+      "words": "mille ferme et septingenti de duabus legionibus et sociorum supra mille et trecentos occisi"
+    },
+    {
+      "source": "livy-latin-27-12",
+      "words": "ad Canusium Hannibali occurrit"
+    },
+    {
+      "source": "livy-latin-27-12",
+      "words": "postero die luce prima Marcellus in aciem copias eduxit"
+    },
+    {
+      "source": "livy-latin-27-13",
+      "words": "postero die armati ornatique ad edictum aderant"
+    }
+  ],
+  "hook": "Hannibal's elephants run over his own men",
+  "status": "compared",
+  "compared": {
+    "hash": "786a5f16dbefecaf82b6c5206b406beee1bd0b98b40bbb2d6406e03bf432bbe8"
+  }
+}

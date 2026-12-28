@@ -1,0 +1,23 @@
+{
+  "title": "Tarentine ships beat a Roman supply fleet",
+  "facts": [
+    "livy-ship-fight-near-tarentum"
+  ],
+  "who": [
+    "tarentines",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-falls"
+  ],
+  "before": [
+    "hannibal-burns-herdonea"
+  ]
+}

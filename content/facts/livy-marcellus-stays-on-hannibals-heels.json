@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Marcellus fought Hannibal at Numistro from the third hour until night parted them undecided; Hannibal did not come out in the morning, left in the dark for Apulia, and Marcellus followed him, marching only by daylight for fear of an ambush",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-2",
+      "words": "ab hora tertia cum ad noctem pugnam extendissent"
+    },
+    {
+      "source": "livy-latin-27-2",
+      "words": "nox incerta victoria diremit pugnantis"
+    },
+    {
+      "source": "livy-latin-27-2",
+      "words": "silentio movit castra et in Apuliam abiit"
+    },
+    {
+      "source": "livy-latin-27-2",
+      "words": "nisi certa luce et explorato ante non sequeretur"
+    }
+  ],
+  "hook": "Marcellus follows Hannibal, but only by daylight",
+  "status": "compared",
+  "compared": {
+    "hash": "cf62c6742393ecf4d516e4148897c0c0ced3a6884f6302614a3959e42fa28c10"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "senators-give-their-gold",
+  "hash": "a06db4e6f58d558a2b0ff717a4ba059d96da8e99c8b61985bedd7cda9633709e",
+  "verdict": "supported",
+  "reason": "Livy 26.35 [10] and 26.36 [4]-[12] tell the giving for the fleet, and nothing contradicts the guessed 210 BC.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

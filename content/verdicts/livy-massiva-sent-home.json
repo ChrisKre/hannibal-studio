@@ -1,0 +1,9 @@
+{
+  "fact": "livy-massiva-sent-home",
+  "hash": "3fe7b1183591fb15f581bcd515f0ba5a51a74a16ad2581ebcf01b0242ac6cdc2",
+  "verdict": "supported",
+  "reason": "Livy 27.19 [8]-[12] gives the captured boy, his uncle Masinissa, the secret ride into battle, all the gifts and the release.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

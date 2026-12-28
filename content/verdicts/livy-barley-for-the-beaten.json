@@ -1,0 +1,9 @@
+{
+  "fact": "livy-barley-for-the-beaten",
+  "hash": "3eef454c54499e262fccb37676d2a396442fdc3f585f3794044506f8eb71d0f6",
+  "verdict": "supported",
+  "reason": "Livy 27.13 [1] and [9] give the speech worse than the battle, the barley, the ungirt centurions with drawn swords and the order for the next day.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Hannibal tries to take Salapia with a false letter",
+  "facts": [
+    "livy-letter-with-a-dead-mans-ring"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "salapia",
+    "sure": "stated",
+    "from": [
+      "livy-letter-with-a-dead-mans-ring"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "208",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-ambushed"
+  ]
+}

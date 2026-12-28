@@ -9,7 +9,8 @@
   "question": "Warum will Scipio nach seinem Sieg nicht König heißen?",
   "events": [
     "spanish-leaders-join-scipio",
-    "baecula-battle"
+    "baecula-battle",
+    "carthages-generals-confer-after-baecula"
   ],
   "threads": [
     "scipio-learns",
@@ -27,7 +28,16 @@
   "seen": {
     "outline": [
       "baecula-hasdrubal-escapes",
+      "livy-king-is-unbearable-in-rome",
+      "livy-massiva-sent-home",
       "livy-spanish-leaders-leave-hasdrubal",
+      "livy-stones-on-the-slope-of-baecula",
+      "livy-three-generals-confer",
+      "polybius-baecula-from-both-sides",
+      "polybius-edeco-comes-to-scipio",
+      "polybius-hasdrubal-plans-for-defeat",
+      "polybius-power-lost-by-tyranny",
+      "polybius-scipio-lets-hasdrubal-go",
       "scipio-called-king"
     ]
   }

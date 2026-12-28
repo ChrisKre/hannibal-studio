@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Marcus Sextilius of Fregellae answered for the other eighteen colonies that their soldiers were ready, and more if needed; Livy names all eighteen, so that they are not cheated of their praise after so many centuries, and the senate punished the other twelve with silence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-10",
+      "words": "pro duodeviginti coloniis M. Sextilius Fregellanus respondit"
+    },
+    {
+      "source": "livy-latin-27-10",
+      "words": "ne nunc quidem post tot saecula sileantur fraudenturve laude sua"
+    },
+    {
+      "source": "livy-latin-27-10",
+      "words": "ea tacita castigatio"
+    }
+  ],
+  "hook": "Eighteen say yes, and the senate does not mention the others",
+  "status": "compared",
+  "compared": {
+    "hash": "ecfb03071fc4169a98d762e3b4c3d9617225ce634282168747776e8b80a99639"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "tarentine-ships-beat-a-roman-fleet",
+  "hash": "96d6655fad8f443b5f8aff0e0ea3ef92bea00741e1f6aac6fb9ead215afe494b",
+  "verdict": "supported",
+  "reason": "Livy 26.39 [6]-[18] tells of the Tarentine victory over the fleet escorting supplies; 210 BC is marked guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

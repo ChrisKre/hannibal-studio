@@ -818,6 +818,91 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.32": {
+      "date": "2026-12-28",
+      "hash": "f4099a24718c8e045a40097f50cdd687d428c45901493cf5d433b51a6f00936a",
+      "facts": [],
+      "covered": [
+        "marcellus-killed"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.33": {
+      "date": "2026-12-28",
+      "hash": "6bdbe29dec57d3e9dd67338bffaba9af9063d644319c589c2dff218cbc91dd4a",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.34": {
+      "date": "2026-12-28",
+      "hash": "0c644ff21a21b4d2dfa10f6576dedc8a4fd5ee8e12c36bce9cd9624d6d090102",
+      "facts": [
+        "polybius-edeco-comes-to-scipio"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.35": {
+      "date": "2026-12-28",
+      "hash": "ab26daf348a46682f587e31d2e3f553c9085cab21d3132798b28e0595780e4a4",
+      "facts": [
+        "polybius-edeco-comes-to-scipio"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.36": {
+      "date": "2026-12-28",
+      "hash": "e0649ee17810f1e7e4e070d285dbcce04cbc614254d7bd6a0d8986ab06734c89",
+      "facts": [
+        "polybius-power-lost-by-tyranny"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.37": {
+      "date": "2026-12-28",
+      "hash": "77bbf5735b22f85b026a0419c75d5a0f3a42e242a5ebc5685e475be0ea60ad58",
+      "facts": [
+        "livy-three-generals-confer",
+        "polybius-hasdrubal-plans-for-defeat"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.38": {
+      "date": "2026-12-28",
+      "hash": "54db0c5a64aa07304629a675dff02418d84ec6b11ddb521c5e018ad76b20b0d3",
+      "facts": [],
+      "covered": [
+        "baecula-hasdrubal-escapes"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.39": {
+      "date": "2026-12-28",
+      "hash": "cd224448dc3553d20f107c0b8b256469e9433d6d3f9492d477c1918baebb5478",
+      "facts": [
+        "polybius-baecula-from-both-sides",
+        "polybius-scipio-lets-hasdrubal-go"
+      ],
+      "covered": [
+        "baecula-hasdrubal-escapes"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "10.40": {
+      "date": "2026-12-28",
+      "hash": "8802f907b2a4937b40374a04e220b170092d8f8ce78a62ecf39a3c7e479af0d3",
+      "facts": [
+        "polybius-scipio-lets-hasdrubal-go"
+      ],
+      "covered": [
+        "scipio-called-king"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

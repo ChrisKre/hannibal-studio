@@ -1,0 +1,19 @@
+{
+  "claim": "Livy has Scipio tell the Spaniards that his greatest title is general, the one his soldiers gave him; the name of king, great elsewhere, is unbearable in Rome; if they find a king's spirit in him, let them think so in silence",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-19",
+      "words": "sibi maximum nomen imperatoris esse dixit, quo se milites sui appellassent; regium nomen alibi magnum, Romae intolerabile esse"
+    },
+    {
+      "source": "livy-latin-27-19",
+      "words": "tacite iudicarent"
+    }
+  ],
+  "hook": "\"The name of king is unbearable in Rome\"",
+  "status": "compared",
+  "compared": {
+    "hash": "c112cc81e29e105a44e67126e92c8a9fa535dc6812c6a5d112f65015396b090f"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal marched on Herdonea almost ahead of the news, sent his horsemen round into the rear and the camp while the foot fought, and killed the proconsul Gnaeus Fulvius with eleven military tribunes; some writers gave thirteen thousand Roman dead, others no more than seven thousand",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-1",
+      "words": "ita ut famam prope praeveniret"
+    },
+    {
+      "source": "livy-latin-27-1",
+      "words": "pars castra hostium, pars terga trepidantium invaderent"
+    },
+    {
+      "source": "livy-latin-27-1",
+      "words": "Cn. Fulvius cum undecim tribunis militum cecidit"
+    },
+    {
+      "source": "livy-latin-27-1",
+      "words": "tredecim milia alibi, alibi haud plus quam septem inveniam"
+    }
+  ],
+  "hook": "Another Fulvius loses an army at Herdonea",
+  "status": "compared",
+  "compared": {
+    "hash": "32f3450dc5ef47aee9e50bfdecb4c664bfecd45884425b9122e0445c95f5514c"
+  }
+}

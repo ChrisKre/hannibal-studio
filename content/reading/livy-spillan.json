@@ -2310,6 +2310,255 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.21": {
+      "date": "2026-12-28",
+      "hash": "70fb61035cbceb088bff5fce82a692b84bf7c903ac8fddf28d74a89e6cd3b749",
+      "facts": [],
+      "covered": [],
+      "note": "Marcellus comes back from Sicily (#552). Left unwritten: his ovation with the spoils of Syracuse, the new landing in Sicily, Muttines' raids."
+    },
+    "26.29": {
+      "date": "2026-12-28",
+      "hash": "4ad345ffe4a37c01463ee36f12171f09edce24a42b5aca309ddb1b8285c0492c",
+      "facts": [
+        "livy-sicilians-dread-marcellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.30": {
+      "date": "2026-12-28",
+      "hash": "5bcaaf360b8a169a15fe59dc33719cefea7d804b3a0aef595392d884865f3bed",
+      "facts": [
+        "livy-syracusans-kneel-before-marcellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.32": {
+      "date": "2026-12-28",
+      "hash": "ec40c1de642f9b7c05694adf1d45f4d173f2332b8452798e6330fa83f9feddc8",
+      "facts": [
+        "livy-syracusans-kneel-before-marcellus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.35": {
+      "date": "2026-12-28",
+      "hash": "8c5f3284c974f8220467021c8f08be37f05c04762cd697823245de4ce7002667",
+      "facts": [
+        "livy-senators-give-up-their-gold"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.36": {
+      "date": "2026-12-28",
+      "hash": "570df127902018aabac6ed928910973c060ec42288102336674640ba0d194fab",
+      "facts": [
+        "livy-senators-give-up-their-gold"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.38": {
+      "date": "2026-12-28",
+      "hash": "d67042de029dbde7ef7d5b60c71e1674b5a6b54cbca89df72ae6e2fc95ac35ce",
+      "facts": [
+        "livy-blattius-accuses-the-truth-away",
+        "livy-hannibal-plunders-what-he-cannot-hold"
+      ],
+      "covered": [
+        "livy-salapia-betrayed-to-marcellus"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "26.39": {
+      "date": "2026-12-28",
+      "hash": "d78d1f0b47e5c56be2c4052ed28cceda8a96f37f8419eb8af4b01d88de0b9aff",
+      "facts": [
+        "livy-ship-fight-near-tarentum"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.1": {
+      "date": "2026-12-28",
+      "hash": "cb8fce1cf95efe0e34cdeaaad1c168998209428282191c16949152ca0b2077a0",
+      "facts": [
+        "livy-second-herdonea"
+      ],
+      "covered": [
+        "livy-herdonea-revolts-and-is-burnt"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.2": {
+      "date": "2026-12-28",
+      "hash": "fb38e2821f772534b800719f2fcc12b7f49465624797f7f48e9867e660161715",
+      "facts": [
+        "livy-marcellus-stays-on-hannibals-heels"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.9": {
+      "date": "2026-12-28",
+      "hash": "1f2371eeca4d2c598883d4f845ebf6c09d7a8b67754e6421146f1a2b0d9aac29",
+      "facts": [
+        "livy-twelve-colonies-refuse"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.10": {
+      "date": "2026-12-28",
+      "hash": "067f4e2d583a544be868e56f1f9eb5aa54093c70ebaecf8671f4398363d690d3",
+      "facts": [
+        "livy-eighteen-colonies-stand"
+      ],
+      "covered": [
+        "livy-eighteen-loyal-colonies"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.12": {
+      "date": "2026-12-28",
+      "hash": "8e5e92e7dc1234dca198192ed23deee4797da852a1aeb0908281257e5d78bed7",
+      "facts": [
+        "livy-elephants-turn-near-canusium",
+        "livy-marcellus-beaten-near-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.13": {
+      "date": "2026-12-28",
+      "hash": "143ca6555034e0d8b32ed7d9c5ee7f6837e18baa9ceaff8d48b3cdc0ed8b5935",
+      "facts": [
+        "livy-barley-for-the-beaten",
+        "livy-elephants-turn-near-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.14": {
+      "date": "2026-12-28",
+      "hash": "63e20dae45fdaad16ad498e976793564ae2d72232a97ba99a643cc42280bbb94",
+      "facts": [
+        "livy-elephants-turn-near-canusium"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.15": {
+      "date": "2026-12-28",
+      "hash": "d159aee19d915e02a72c735ce9bdf361d7e8db891023286d06cac2176b9d2a16",
+      "facts": [
+        "livy-a-love-affair-opens-tarentum"
+      ],
+      "covered": [
+        "livy-hirpini-and-lucanians-surrender",
+        "tarentum-retaken"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.16": {
+      "date": "2026-12-28",
+      "hash": "608c47a6dc28f601f4eda718ca971291d8b9b421779f92f1b0671267b162255c",
+      "facts": [
+        "livy-birds-save-fabius",
+        "livy-the-romans-have-their-hannibal"
+      ],
+      "covered": [
+        "tarentum-retaken"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.17": {
+      "date": "2026-12-28",
+      "hash": "07023337970b7ca1372f48c6508935e89b777f6640c9b1968618deb63de0fec3",
+      "facts": [],
+      "covered": [
+        "livy-spanish-leaders-leave-hasdrubal"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.18": {
+      "date": "2026-12-28",
+      "hash": "ca95e6cb89690dbe2cb82447094cbb86a8560b89ebb3d2f17191233132ffde3a",
+      "facts": [
+        "livy-stones-on-the-slope-of-baecula"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.19": {
+      "date": "2026-12-28",
+      "hash": "407cbdb9a737bf78f2f3d8888651726dbbefd7d3512809e569471467148c538d",
+      "facts": [
+        "livy-king-is-unbearable-in-rome",
+        "livy-massiva-sent-home"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.20": {
+      "date": "2026-12-28",
+      "hash": "f6dc1f6d8b16697b1d7469dff914dc4b206c0bba5f0c29437238626b9554f82a",
+      "facts": [
+        "livy-marcellus-accused-and-elected",
+        "livy-massiva-sent-home",
+        "livy-three-generals-confer"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.21": {
+      "date": "2026-12-28",
+      "hash": "fae133d6f5a1a98f6aeb6439f787f5694181c20749b9b4e63f5ae0adaa2443e0",
+      "facts": [
+        "livy-marcellus-accused-and-elected"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.25": {
+      "date": "2026-12-28",
+      "hash": "43a51340e0b675b451f450231835e058c638bb9e202714818c8bfe0a31e5a6cd",
+      "facts": [],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the senate on Tarentum and Livius, the first attempt on Locri."
+    },
+    "27.26": {
+      "date": "2026-12-28",
+      "hash": "d4bc52fa890126a31b36d0410411ce069adf7151d23a9b3ae71b7f02ec965089",
+      "facts": [
+        "livy-marcellus-rides-to-the-wooded-hill"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the ambush below Petelia."
+    },
+    "27.27": {
+      "date": "2026-12-28",
+      "hash": "9c0b1c836387ad157376cb094f23842bd0192f9e996f72dde453e55f0648fd75",
+      "facts": [
+        "livy-many-stories-of-marcellus-death",
+        "livy-marcellus-rides-to-the-wooded-hill"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.28": {
+      "date": "2026-12-28",
+      "hash": "d72f1d7df8a9c8685307e2d3e13731391a7957c95bef8fb5ecbe5cb63d6af09e",
+      "facts": [
+        "livy-letter-with-a-dead-mans-ring"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: how Mago's sally freed Locri."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says there was no money in Rome to pay rowers and the people refused to pay more, so the consul Laevinus proposed that the senators bring in their own gold, silver and bronze, keeping only a little; so many hurried to give that the clerks could not keep up with the writing",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-36",
+      "words": "aurum , argentum, aes signatum omne senatores crastino die in publicum conferamus"
+    },
+    {
+      "source": "livy-latin-26-36",
+      "words": "ut nec triumviri accipiundo nec scribae referundo sufficerent"
+    },
+    {
+      "source": "livy-latin-26-35",
+      "words": "pecuniae quicquam ea tempestate in publico esset"
+    }
+  ],
+  "hook": "Rome's senators pay for the fleet out of their own houses",
+  "status": "compared",
+  "compared": {
+    "hash": "1378300c0f9d52badc5f00579ccd8aa633898ab813d208a878a63c9f1f58ff66"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hasdrubal, son of Gisgo, and Mago joined Hannibal's brother Hasdrubal after Baecula, too late to help; they agreed that Hasdrubal should go to Italy, also to get his Spanish soldiers out of reach of Scipio's name, Mago should hire men in the Balearic islands, and the son of Gisgo should avoid battle in Lusitania",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-20",
+      "words": "serum post male gestam rem auxilium"
+    },
+    {
+      "source": "livy-latin-27-20",
+      "words": "ut Hispanos omnes procul ab nomine Scipionis ex Hispania abduceret"
+    },
+    {
+      "source": "livy-latin-27-20",
+      "words": "in Baliares traicere"
+    },
+    {
+      "source": "livy-latin-27-20",
+      "words": "in Lusitaniam abire, nec cum Romano manus conserere"
+    },
+    {
+      "source": "polybius-shuckburgh-10-37",
+      "words": "take his share in the same fortune as his brother Hannibal"
+    }
+  ],
+  "hook": "Too late for the battle, in time for a new plan",
+  "status": "compared",
+  "compared": {
+    "hash": "a180a2806800629e27b053b593eee5c54105be561efe05a4c62f20bad2f47980"
+  }
+}

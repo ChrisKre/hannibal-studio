@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Blattius of Salapia, who was plotting for the Romans, was accused before Hannibal by his rival Dasius; Blattius accused Dasius of the same treason, and Hannibal took it all for a quarrel between rivals and let both go",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-38",
+      "words": "rem Hannibali aperit"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "Blattius de proditione Dasium appellat"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "aemulationem profecto atque odium esse"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "ita inde dimissi sunt"
+    }
+  ],
+  "hook": "The accusation is true, and Hannibal does not believe it",
+  "status": "compared",
+  "compared": {
+    "hash": "b610834a4f92311d404ac7005afbe5ecd31f27e4b8723b609c8ad7fa63bbc8aa"
+  }
+}

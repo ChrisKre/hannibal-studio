@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that of Rome's thirty colonies twelve told the consuls that they had no more soldiers or money to give; the senate was so frightened that many said the empire was finished",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-9",
+      "words": "triginta tum coloniae populi Romani erant"
+    },
+    {
+      "source": "livy-latin-27-9",
+      "words": "negaverunt consulibus esse unde milites pecuniamque darent"
+    },
+    {
+      "source": "livy-latin-27-9",
+      "words": "ut magna pars actum de imperio diceret"
+    }
+  ],
+  "hook": "Twelve of Rome's own colonies say: we have nothing left",
+  "status": "compared",
+  "compared": {
+    "hash": "03510f435eeda75536450e2d8a071957dbd9e62248dc754245e637a7c64a4db9"
+  }
+}

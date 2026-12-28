@@ -1,0 +1,9 @@
+{
+  "fact": "livy-elephants-turn-near-canusium",
+  "hash": "d1d0713bf209e8fc3763011f703555fa30363c819952f3db60b4a67f9c30bec5",
+  "verdict": "supported",
+  "reason": "Livy 27.12 [7]-[11] gives the meeting at Canusium, the pursuit and the first two days, and 27.13 [11] to 27.14 [14] gives the third day with Flavus, the elephants rushing \"in suos\", about 8,000 enemy dead, and 1,700 Romans plus over 1,300 allies; the hook rests on 27.14 [10].",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}
