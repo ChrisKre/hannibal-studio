@@ -3,7 +3,7 @@
  * on their camp"), and this compiler turns it into the keys and fights the model already draws. It runs inside
  * `resolve()`, so a frame still follows from the scene file and its second alone; nothing it makes is written back to
  * the file, which keeps the intents. Keys written by hand in a group's `keys` override the compiled motion only where
- * they are set: they fold after it (docs/design/studio-vision.md, two levels of control).
+ * they are set: they fold after it (docs/features/scenes/formats.md, Intentions).
  *
  * Pure TypeScript with no browser and no Node APIs, like the model. Only types come from model.ts, so the two files do
  * not load each other.
