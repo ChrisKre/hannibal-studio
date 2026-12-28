@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos argues against most modern historians that Hannibal should have marched on Rome after Cannae: he could have blockaded the city even without storming it, more allies would probably have come over, and the result would very likely have changed the history of the Mediterranean",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c9.4"
+    }
+  ],
+  "hook": "One historian says Maharbal was right after all",
+  "status": "compared",
+  "disputed_by": [
+    "goldsworthy-march-on-rome-open"
+  ],
+  "compared": {
+    "hash": "76f6233224d836301c0b09ec1b0012503e5fdb97a798531082e2a3684afc1dea"
+  }
+}

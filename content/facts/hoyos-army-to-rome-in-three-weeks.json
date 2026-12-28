@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos reckons that Hannibal's whole army could have reached Rome from Cannae in three weeks, or sooner by forced marches, and could have found its food on the way, since it was high summer",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c9.4"
+    }
+  ],
+  "hook": "Three weeks to the gates of Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "a179aecf6cbe22995b86c1d8452fe382fbf097efefa803d13307ef17df217a8d"
+  }
+}

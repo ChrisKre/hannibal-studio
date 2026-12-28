@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy calls the time after Cannae the gravest crisis of the war for Rome and the moment when it came nearest to defeat",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p218"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "After Cannae, Rome is nearer to defeat than at any other time",
+  "status": "compared",
+  "compared": {
+    "hash": "5e25858c1a2667c20ce00a2654ca82b7f09db92f2f0506642e02eb21c9b18523"
+  }
+}

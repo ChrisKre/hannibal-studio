@@ -1,0 +1,29 @@
+{
+  "title": "Rome thanks the beaten consul",
+  "facts": [
+    "goldsworthy-varro-thanked"
+  ],
+  "who": [
+    "terentius-varro"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "goldsworthy-varro-thanked"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "varro-joins-the-survivors"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

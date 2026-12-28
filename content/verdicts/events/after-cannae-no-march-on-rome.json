@@ -1,8 +1,8 @@
 {
   "event": "after-cannae-no-march-on-rome",
-  "hash": "79afa415d4e031aefb867f0e71cab23e0d68145d0bb7f6a28a82924b73b53358",
+  "hash": "ddf79a634546112744e0237282eff4f837264b553ed668be357a7b9e4dd55175",
   "verdict": "supported",
-  "reason": "Livy 22.51 [1]-[4] has Maharbal and Hannibal's delay just after the battle. The year 216 is marked guessed and is not contradicted, and no place is claimed.",
+  "reason": "Livy 22.51 has Hannibal put off Maharbal's proposal, and p216 says he did not try to march on Rome in 216, which fits the guessed date.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

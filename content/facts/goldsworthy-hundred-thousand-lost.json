@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy counts at least 100,000 dead, wounded or captured on the Roman side in the first two years of the war, more than a tenth of the men who could serve, and at least a third of the senate killed in battle",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p217"
+    }
+  ],
+  "hook": "In two years, a third of the senate falls in battle",
+  "status": "compared",
+  "compared": {
+    "hash": "71adc9a610da85ec345652ca1d838f77cd00159e53af805029e15f671825d09a"
+  }
+}

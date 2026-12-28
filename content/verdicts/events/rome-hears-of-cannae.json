@@ -1,8 +1,8 @@
 {
   "event": "rome-hears-of-cannae",
-  "hash": "9c26b93cdb0f35b2f19825b0b16237db50066d31370e781d0c0b49d219096625",
+  "hash": "63a405bf426be1f7603e77a50b1587b450915e41d62ef0dd339c6f7a49af7c54",
   "verdict": "supported",
-  "reason": "22.54 [7]-[8] gives the news and the panic within Rome's walls, 22.55 [1]-[8] the senate and Fabius; the year is marked guessed and not contradicted.",
+  "reason": "Livy 22.54-55 describes the news and panic inside Rome and the advice of Fabius Maximus; the guessed year 216 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

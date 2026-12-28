@@ -1,0 +1,54 @@
+{
+  "document": "hoyos-hannibals-dynasty-2003",
+  "passages": {
+    "c9.4": {
+      "date": "2026-12-28",
+      "hash": "773dc5486549408d304e562d30fc4ca6174618b1a3bfd39fd10584871f1425c3",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c10.1": {
+      "date": "2026-12-28",
+      "hash": "69e710572e1b82819fdfae6378f9e5f10d6daccedae723a24e4f086bfb76b99f",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c10.2": {
+      "date": "2026-12-28",
+      "hash": "6f95b64f551cd6f99dd5b1c8b6a46abc96d209b1f81e46b1ad4dfc69458fc42e",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552): Gelo and Hieronymus wait for episode 13."
+    },
+    "c10.3": {
+      "date": "2026-12-28",
+      "hash": "43a792c5f81fc887f44585470fbe9aaf2c7ac776b11e8a0ef0aa090d18617b1f",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c10.4": {
+      "date": "2026-12-28",
+      "hash": "617bb2ddb5343fcbb7a1d1a44ddaa33a58fb638ba57d2bd6a1b5de28209a5cb5",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "c10.5": {
+      "date": "2026-12-28",
+      "hash": "f85675a0fa6ec452179b3b67c13e33b5a2b9417af2838e23898ef639138f28c3",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552): who commanded and who decided; no fact needed yet."
+    },
+    "c10.6": {
+      "date": "2026-12-28",
+      "hash": "2e57d094a38de717d17c9ddd9ba2aef2c09a23a3ec4075465e1045c1b3402e77",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    }
+  }
+}

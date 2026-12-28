@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy takes Carthalo's journey with the prisoners' envoys as a sign that Hannibal expected peace talks with the Roman senate, because by the customs of the time he had clearly won the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p217"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "By the rules of his time, Hannibal has already won",
+  "status": "compared",
+  "compared": {
+    "hash": "efb73dd83d93e66ab24fae876ad3e7d6f5fb54f2cb49ab087b07d22850d4062d"
+  }
+}
