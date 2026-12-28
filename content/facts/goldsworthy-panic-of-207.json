@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the news of Hasdrubal caused panic in Rome: after a decade of war Hannibal was still undefeated, and what the twelve colonies had declared in 209 might suggest that the state was near the end of its resources",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p239"
+    }
+  ],
+  "hook": "Ten years of war, and now a second army is on its way",
+  "status": "compared",
+  "compared": {
+    "hash": "a5247356164be9db1250dfdc3c81ce820ed692ffa9f21d822103d6a894afc44e"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Livy implies that Nero's march, the battle and the march back took only twelve or fifteen days; Hoyos agrees with scholars who find so short a time hardly believable, and says that the longer Nero was away, the graver was Hannibal's failure to act",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.5"
+    }
+  ],
+  "hook": "There and back in fifteen days? Hardly believable",
+  "status": "compared",
+  "compared": {
+    "hash": "c4273c10ddd016914bac8815ab584b49c37bd5f439ae23a3d09108889193a95d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hasdrubal's death, which Polybius and Livy admired, was arguably a bad decision: five to fifteen thousand of his men got away, and with them he might have gone on fighting in the north of Italy",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.5"
+    }
+  ],
+  "hook": "A brave death, but was it wise?",
+  "status": "compared",
+  "compared": {
+    "hash": "560c0eede56c70761c3dd4a08500ac159cbd8e0b177b22677e45892e0da2011d"
+  }
+}

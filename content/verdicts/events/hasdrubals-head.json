@@ -1,8 +1,8 @@
 {
   "event": "hasdrubals-head",
-  "hash": "b1e57b425ede96c35d008568108b59d2d6780da2035b659192b8d78406eccb22",
+  "hash": "8a37274ad99fb5d7500a5166817e5067fd25605aa9746a00f56a753ef3985c5f",
   "verdict": "supported",
-  "reason": "27.51 [11] says Claudius had the head thrown before the enemy's outposts; the guessed year is not contradicted.",
+  "reason": "Livy 27.51 [11]-[12] has the consul Claudius order the head thrown before the enemy outposts and gives Hannibal's reaction; Hoyos c12.5 agrees, and nothing contradicts 207.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

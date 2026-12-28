@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy finds Polybius's figures for the dead at the Metaurus, 10,000 of Hasdrubal's men and 2,000 Romans, far more believable than the huge numbers in Livy",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p242"
+    }
+  ],
+  "hook": "Livy's huge number of dead is hard to believe",
+  "status": "compared",
+  "disputed_by": [
+    "metaurus-dead-disputed"
+  ],
+  "compared": {
+    "hash": "62b98184433686ca5c6aac96d266db86dae9882b6e9c0a77325d0367f2dafeb3"
+  }
+}

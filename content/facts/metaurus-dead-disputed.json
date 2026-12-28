@@ -21,6 +21,9 @@
   ],
   "hook": "Ten thousand dead, or fifty-six thousand?",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-ten-thousand-more-likely"
+  ],
   "compared": {
     "hash": "a10fcc3621af304c9069fbea5d5325d213173461e3012b3b538f11805044733e"
   }

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos suggests that the capture of Hasdrubal's riders, Numidians and Gauls, might have been avoided if he had sent Roman or Italian deserters instead",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.4"
+    }
+  ],
+  "hook": "Were these the wrong men to carry the letter?",
+  "status": "compared",
+  "compared": {
+    "hash": "88039ec7a2d7ff35c2f610edf2dab1111bc0a81a9e51f88694a9a674c4d6e1c2"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-metaurus-army-sizes-guessed",
+  "hash": "04baa94bb687f9fba03c2aedc646afe00266deb8bc9b22448071d67ffa6cd209",
+  "verdict": "supported",
+  "reason": "p242 gives the 40,000 ceiling, a clearly smaller Punic army, and the warning that both figures are conjecture.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

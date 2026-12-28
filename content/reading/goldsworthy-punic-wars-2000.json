@@ -1255,6 +1255,64 @@
       ],
       "covered": [],
       "note": "Read (#552). The battle of Ilipa and the year 207 in Spain are left for episodes 24 and 25."
+    },
+    "p239": {
+      "date": "2026-12-28",
+      "hash": "2768e9737cc017fe63ee32e8ae9d833c4c726b7c3744c1e684d66a0a253bff67",
+      "facts": [
+        "goldsworthy-gold-may-have-eased-the-way",
+        "goldsworthy-hasdrubal-must-choose-a-side",
+        "goldsworthy-panic-of-207"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p240": {
+      "date": "2026-12-28",
+      "hash": "edcdb7c0a57d5b94c32dd9106b89a3f6fb1502fa17fdca7554b8d1e646ee73e2",
+      "facts": [
+        "goldsworthy-meeting-place-unknown",
+        "goldsworthy-neros-march-250-miles"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p241": {
+      "date": "2026-12-28",
+      "hash": "da89e3fdcdd299b89eed53f42041c7f161ea9fab1d6d27e0eefa67f3def63af0",
+      "facts": [
+        "goldsworthy-guides-perhaps-just-lost",
+        "goldsworthy-metaurus-site-unknown"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p242": {
+      "date": "2026-12-28",
+      "hash": "f030c5fbd7deaf02b4a31b181ccd2941f71720c3223037b90e39cbe807c420aa",
+      "facts": [
+        "goldsworthy-hasdrubal-another-end",
+        "goldsworthy-metaurus-army-sizes-guessed",
+        "goldsworthy-ten-thousand-more-likely"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p243": {
+      "date": "2026-12-28",
+      "hash": "9eea495127d5d1f30d8eff9c5ee164d24745ffa212c4edd326cb5365104b4f51",
+      "facts": [
+        "goldsworthy-legions-of-218-could-not"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p244": {
+      "date": "2026-12-28",
+      "hash": "fadaf7766e1c68456873704931a45a9b8c421a6c86e2d1f1c3a0b27c62a85567",
+      "facts": [],
+      "covered": [],
+      "note": "Read (#552). Mago in Liguria and Hannibal's departure from Italy are left for episodes 24 to 27."
     }
   }
 }

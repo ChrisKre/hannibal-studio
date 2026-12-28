@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the exact place of the battle of the Metaurus is unknown and that the suggestions differ widely",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p241"
+    }
+  ],
+  "hook": "Nobody knows exactly where the battle was fought",
+  "status": "compared",
+  "compared": {
+    "hash": "149e56be0cb2925e18f4ca8cf40fa5fd6dbe9b7fc2e9894a3f703327af004adf"
+  }
+}

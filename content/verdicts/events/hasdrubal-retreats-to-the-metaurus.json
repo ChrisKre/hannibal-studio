@@ -1,8 +1,8 @@
 {
   "event": "hasdrubal-retreats-to-the-metaurus",
-  "hash": "c88153b7f5385ebafcdff94c30207aac7f9a9de82a405de90e116d482c8224bb",
+  "hash": "fc95f5510b01be692bca753d8ac5e514a60776a2644733b2e4de5bc863fe0dbe",
   "verdict": "supported",
-  "reason": "27.47 [5]-[10] has him conclude that both consuls are present and leave in the first watch for the river, named as the Metaurus; the guessed year is not contradicted.",
+  "reason": "Livy 27.47 [5], [8]-[10] has him infer the second consul from the trumpet signals and leave at the first watch for the river, p241 agrees, and nothing contradicts 207.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

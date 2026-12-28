@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-neros-march-250-miles",
+  "hash": "9083ea2e69bbf39e1ad35c32678ab2c6cb3a5b3a5301885f84a323ca5a227cd6",
+  "verdict": "supported",
+  "reason": "p240 gives the rough distance, says Livy leaves the duration of the march north open, and reports his claim of a quicker six-day return; the hook repeats only this.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

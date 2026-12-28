@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the Romans at the Metaurus are unlikely to have had many more than 40,000 men and Hasdrubal clearly fewer, but says that these numbers must remain guesses",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p242"
+    }
+  ],
+  "hook": "Perhaps 40,000 Romans. The rest is guesswork",
+  "status": "compared",
+  "compared": {
+    "hash": "b6731e33eac4b9b4144949a0fd23a6bda7641b5f7c31c93476c0916848be0601"
+  }
+}

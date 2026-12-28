@@ -2,7 +2,7 @@
   "fact": "metaurus-dead-disputed",
   "hash": "6939cd3f950b87bbddfcf778ced83b21cbce88b2b329aa59bc59d7b8335aa33e",
   "verdict": "supported",
-  "reason": "Livy 27.49 [5]-[7] gives 56,000 enemy dead, about 8,000 Romans and allies and the comparison with Cannae; Polybius 11.3 gives not less than 10,000 and about 2,000.",
+  "reason": "Livy 27.49 [5]-[7] gives 56,000 enemy dead, about 8,000 Romans and allies, and the comparison with Cannae; Polybius 11.3 gives not less than 10,000 and about 2,000.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
