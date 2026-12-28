@@ -861,8 +861,8 @@ export function workOut(s: Scene, b: Battle, stop = Infinity): Film {
           m.walked += v * dt;
           // He looks where he goes only on a longer way; a step back into line he takes facing the foe.
           if ((e > (free ? 3 : 1.2) * L && v > 0.3 * L && !(u.met < Infinity && u.on)) || t >= m.flees) hd = headingTo(m.vx, m.vy);
-          // Struck from the side or behind, a unit in line turns as one, not block by block.
-          if (free && t < m.flees && !u.trail && !u.lead && u.sided !== undefined) hd = u.h;
+          // Struck from the side or behind, a unit in line turns to its foe in quarter turns only: square to square, the rows stay.
+          if (free && t < m.flees && !u.trail && !u.lead && u.sided !== undefined) hd = u.h + (Math.PI / 2) * Math.round(wrap(hd - u.h) / (Math.PI / 2));
           const dh = wrap(hd - m.h);
           m.h += Math.sign(dh) * Math.min(Math.abs(dh) * 0.12, ((pace.turn * Math.PI) / 180) * dt);
         }),
