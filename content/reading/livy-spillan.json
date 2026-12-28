@@ -3527,6 +3527,190 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.1": {
+      "date": "2026-12-28",
+      "hash": "16372f1d57dada6b0b40f435c82f6be3d8ec5d97eca1ab269a78205139d98220",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.11": {
+      "date": "2026-12-28",
+      "hash": "2eb3ec3485f6d581600d63a1aa7dddf3cfa1ef58edabf85a02eb1e2558f9df8e",
+      "facts": [
+        "livy-roman-foot-stops-the-numidian-horse",
+        "livy-syphax-drills-a-raw-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.12": {
+      "date": "2026-12-28",
+      "hash": "3e8e23cfb63abd87c48733ec92be1fb4f52ca757787fb90113bb4f1665a498b6",
+      "facts": [
+        "livy-masinissa-marries-the-captive-queen",
+        "livy-sophoniba-begs-masinissa"
+      ],
+      "covered": [
+        "livy-cirta-opens-its-gates",
+        "syphax-captured"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.13": {
+      "date": "2026-12-28",
+      "hash": "9c4bdaff497dbe12eddccf5dcbd3c87542b514ff94bb39aecc4523e448917f42",
+      "facts": [
+        "livy-syphax-blames-his-wife"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.14": {
+      "date": "2026-12-28",
+      "hash": "69ed588dae0b7a5122a2c6a8539859dc926ae3af250cd8a33352aea73e898b02",
+      "facts": [
+        "livy-scipio-takes-sophoniba-from-masinissa"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.15": {
+      "date": "2026-12-28",
+      "hash": "f56b2ecd7056f29da1bf4b2c9af6c032692b0d9f193d866c7209ce3caecc5e32",
+      "facts": [
+        "livy-masinissa-honoured-as-king",
+        "livy-sophoniba-drinks-the-poison"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.16": {
+      "date": "2026-12-28",
+      "hash": "ac3c324be63bc36823655076c799a38acfbc2146e5d0c6d6a020fcb95e49d94b",
+      "facts": [
+        "livy-carthage-plays-for-time",
+        "livy-carthages-elders-throw-themselves-down",
+        "livy-scipios-peace-terms-of-203"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.17": {
+      "date": "2026-12-28",
+      "hash": "57af4b1dcd2ab552777484da10f361510586a65006d60e328b2f72e208f4a587",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.18": {
+      "date": "2026-12-28",
+      "hash": "e7aeb12872a02d659553597be5a9f4b906f7b5154ebb2626fc9ec9d0da39b6f4",
+      "facts": [
+        "livy-mago-falls-from-the-line"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.19": {
+      "date": "2026-12-28",
+      "hash": "37cb6514f809739a668445db265bbe082cf404df107420e49f178464d0399cc6",
+      "facts": [
+        "livy-last-battle-in-italy-uncertain",
+        "livy-prisoner-of-sixteen-years-comes-home"
+      ],
+      "covered": [
+        "livy-last-towns-in-bruttium",
+        "mago-dies-at-sea"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.20": {
+      "date": "2026-12-28",
+      "hash": "159ca50eebd4d6787b308df357f025f049b7e8fd25144e9643b5f22165100695",
+      "facts": [
+        "hoyos-transports-came-from-carthage",
+        "livy-hannibal-blames-carthages-senate",
+        "livy-hannibal-looks-back-at-italy",
+        "livy-killing-at-the-temple-of-juno-lacinia"
+      ],
+      "covered": [
+        "hannibal-recalled",
+        "livy-last-towns-in-bruttium"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.21": {
+      "date": "2026-12-28",
+      "hash": "c9d6d9ed6d2c8f3bcb414f3b81f333eab60cd4c7474862aca5ac416f7ee7f493",
+      "facts": [
+        "livy-rome-forgets-to-give-thanks"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.22": {
+      "date": "2026-12-28",
+      "hash": "5ab88562947ad92a65050c1760f86c9a1b8dfefcb56874c8ffc24e14a00076a9",
+      "facts": [
+        "livy-young-envoys-know-no-old-treaty"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.23": {
+      "date": "2026-12-28",
+      "hash": "34adc9b68b314eca1a1ff9eafcbaf36629b87384d1de10212aac3703513c9b0a",
+      "facts": [
+        "treaty-of-203-approved-or-refused"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.24": {
+      "date": "2026-12-28",
+      "hash": "6e27cffaaff0429aaf2843d00d4610f85dd1ee31bffee2dd89322c77261850f1",
+      "facts": [
+        "livy-storm-drives-grain-ships-to-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.25": {
+      "date": "2026-12-28",
+      "hash": "7d521f02d1704bdc7e1d6bf9dd2163473d4abff2827c03625ad21a048c946d91",
+      "facts": [
+        "carthage-attacks-scipios-envoys",
+        "livy-hannibal-avoids-a-ruined-tomb"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.26": {
+      "date": "2026-12-28",
+      "hash": "5150b50801a3823ac61d32892b6214ef0bce32754ae7cfeef2d1e10a7abea270",
+      "facts": [
+        "livy-fabius-dies"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.27": {
+      "date": "2026-12-28",
+      "hash": "68d6495ef49ab15181b5e2d4e60ebe3cc4248ba1776fa1451761e7f06e17d8a6",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.28": {
+      "date": "2026-12-28",
+      "hash": "5e570979bb26d5db0c77c3da6b972fa4039f32e2186ed8b9753ba03a18d20ac5",
+      "facts": [
+        "livy-fabius-warned-of-hannibal-at-home"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

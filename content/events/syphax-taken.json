@@ -1,7 +1,9 @@
 {
   "title": "Syphax is captured",
   "facts": [
-    "syphax-captured"
+    "syphax-captured",
+    "livy-syphax-drills-a-raw-army",
+    "livy-roman-foot-stops-the-numidian-horse"
   ],
   "who": [
     "syphax",
@@ -10,10 +12,7 @@
   ],
   "where": {
     "place": "africa",
-    "sure": "stated",
-    "from": [
-      "syphax-captured"
-    ]
+    "sure": "guessed"
   },
   "when": {
     "date": {

@@ -1,0 +1,18 @@
+{
+  "claim": "Livy says Hannibal had got ships ready beforehand because he expected the recall; Hoyos thinks it more likely that most of the transports came from Carthage with the escort, since the Romans would hardly have watched him build a fleet",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-30-20",
+      "words": "iam hoc ipsum praesagiens animo praeparaverat ante naves"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.4"
+    }
+  ],
+  "hook": "Where does Hannibal get his ships?",
+  "status": "compared",
+  "compared": {
+    "hash": "09ba9f1319233ad271df20e273518ee018b2c18f769d5f7dc7905d8fb78fd9ff"
+  }
+}

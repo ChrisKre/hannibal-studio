@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Syphax gathered another army as large as the one before, but almost all of it new and untrained; he divided horsemen and foot soldiers into units the way Roman centurions had once taught him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-11",
+      "words": "sicut quondam ab Romanis centurionibus didicerat, distribuit"
+    },
+    {
+      "source": "livy-latin-30-11",
+      "words": "exercitu haud minore quam quem prius habuerat, ceterum omni prope. novo atque incondito"
+    }
+  ],
+  "hook": "Syphax orders his men the Roman way, against Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "082e6140e18b0c5ef68d757414bb8bfb8ec4ae120e80b6ff53c3a2ce4406ba99"
+  }
+}

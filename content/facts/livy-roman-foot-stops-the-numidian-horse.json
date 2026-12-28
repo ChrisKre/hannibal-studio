@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Syphax's masses of horsemen could hardly be held, until Roman foot soldiers ran in between the squadrons on their own side and made the line firm; the Numidians, unused to this way of fighting, slowed, wavered and at last fled at the mere sight of the legions' standards",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-11",
+      "words": "sustineri vix poterat"
+    },
+    {
+      "source": "livy-latin-30-11",
+      "words": "ut pedes Romanus repentino per turmas suas viam dantes intercursu stabilem aciem fecit"
+    },
+    {
+      "source": "livy-latin-30-11",
+      "words": "ne conspectum quidem signorum atque armorum tulerunt"
+    }
+  ],
+  "hook": "Foot soldiers step in between the horses",
+  "status": "compared",
+  "compared": {
+    "hash": "4349c05d9747f97b05c929ac25aba6e1324ceca776eb7a7166143545b987749a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal lands in Africa",
+  "facts": [
+    "livy-hannibal-avoids-a-ruined-tomb"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-leaves-italy"
+  ]
+}

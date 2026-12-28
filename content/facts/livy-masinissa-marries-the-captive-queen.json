@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Masinissa fell in love with his captive and married her the same day, so that neither Laelius nor Scipio could still decide about her; Laelius wanted to send her to Scipio with the prisoners, but gave way to Masinissa's plea to let Scipio settle it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-12",
+      "words": "amore captivae victor captus"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "nuptias in eum ipsum diem parari repente iubet"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "ad Scipionem reiceret"
+    }
+  ],
+  "hook": "He takes the city, and the same day he marries its queen",
+  "status": "compared",
+  "compared": {
+    "hash": "4a67e65467ec2927afdc975e37327009c07f60127c89acb941becfc75296bd93"
+  }
+}

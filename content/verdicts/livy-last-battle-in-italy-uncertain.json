@@ -1,0 +1,9 @@
+{
+  "fact": "livy-last-battle-in-italy-uncertain",
+  "hash": "33b486e225802ccd1744f7f5c2908e56bf0cc4691477d29e351b9de17496eb9d",
+  "verdict": "supported",
+  "reason": "Livy 30.19.11 gives the battle in Croton's territory, its obscure report, Antias' five thousand and the invented-or-omitted choice; 30.19.12 says Hannibal did nothing further in Italy.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

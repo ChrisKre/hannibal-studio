@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Scipio sent three envoys to Carthage; Polybius and Livy both say that three Carthaginian ships attacked the envoys' ship on the way back and that it was run ashore and the envoys escaped. Polybius says it was planned by those who wanted war at any price; Livy leaves open who gave the order",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-2",
+      "words": "whose aim it was to bring on the war at all hazards"
+    },
+    {
+      "source": "polybius-shuckburgh-15-2",
+      "words": "three Carthaginian vessels suddenly started out to attack them"
+    },
+    {
+      "source": "polybius-shuckburgh-15-2",
+      "words": "ran their ships upon land"
+    },
+    {
+      "source": "livy-latin-30-25",
+      "words": "L. Baebium, L. Sergium, L. Fabium"
+    },
+    {
+      "source": "livy-latin-30-25",
+      "words": "tres quadriremes, seu clam misso a Carthagine nuntio ut id fieret, seu Hasdrubale"
+    }
+  ],
+  "hook": "An attack on envoys, and the truce is dead",
+  "status": "compared",
+  "compared": {
+    "hash": "f3d2d8ba821389cac64d8dcc4df0ef6e2e18c526dad692e6e47e36a99491c1d1"
+  }
+}

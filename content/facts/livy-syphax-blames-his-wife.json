@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Syphax, brought before Scipio in chains, said his madness had begun when he took a Carthaginian wife into his house, that her wedding torches had set his palace on fire, and that it comforted him that the same ruin had now moved into the house of his worst enemy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-13",
+      "words": "cum Carthaginiensem matronam domum acceperit"
+    },
+    {
+      "source": "livy-latin-30-13",
+      "words": "illis nuptialibus facibus regiam conflagrasse suam"
+    },
+    {
+      "source": "livy-latin-30-13",
+      "words": "in omnium hominum inimicissimi sibi domum ac penates eandem pestem ac furiam transisse"
+    }
+  ],
+  "hook": "The king in chains blames his wedding",
+  "status": "compared",
+  "compared": {
+    "hash": "1f3136eda68d137685998e4b328dfa06f59a39936d576d9c3005beb6ac64d5b1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says people in Rome did not know whether to be glad or afraid that Hannibal had crossed to Africa with his army unbeaten: Fabius, who had just died, had often warned that Hannibal would be a harder enemy in his own country than in a foreign one",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-28",
+      "words": "incolumi exercitu in Africam transisset"
+    },
+    {
+      "source": "livy-latin-30-28",
+      "words": "Q. Fabium haud frustra canere solitum graviorem in sua terra futurum hostem Hannibalem quam in aliena fuisset"
+    }
+  ],
+  "hook": "At home, Fabius warned, Hannibal will be more dangerous",
+  "status": "compared",
+  "compared": {
+    "hash": "0aeb039435445c2c444d8eaefdaf85c95e79f23010c80e74872b66138e9147e8"
+  }
+}

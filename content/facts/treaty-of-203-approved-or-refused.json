@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Rome approved the peace treaty with Carthage; Livy says the Senate sent the envoys away without peace and almost without an answer",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-1",
+      "words": "to announce that the Roman people had ratified the treaty"
+    },
+    {
+      "source": "livy-latin-30-23",
+      "words": "legati pace infecta ac prope sine responso dimissi"
+    }
+  ],
+  "hook": "Was there a peace in 203, or not?",
+  "status": "compared",
+  "compared": {
+    "hash": "0b1be8bea3c1de393ac62f2670caa4b453fefc260f479bbb848a99cc02534fbe"
+  }
+}

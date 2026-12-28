@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Carthage sent the thirty leading elders of its innermost council to Scipio's camp; they threw themselves to the ground, blamed Hannibal and his supporters for the war and offered to serve and do whatever they were told",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-16",
+      "words": "oratores ad pacem petendam mittunt triginta seniorum principes"
+    },
+    {
+      "source": "livy-latin-30-16",
+      "words": "procubuerunt"
+    },
+    {
+      "source": "livy-latin-30-16",
+      "words": "transferentium initium culpae in Hannibalem potentiaeque eius fautores"
+    }
+  ],
+  "hook": "Thirty old men on the ground: it was Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "694248e419d53a15f8ca8583edf8baef9e0318b9a32c4428ad6e9b1b79327b03"
+  }
+}

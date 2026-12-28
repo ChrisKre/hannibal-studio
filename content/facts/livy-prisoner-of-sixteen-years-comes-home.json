@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the consul Gaius Servilius freed his father and Gaius Lutatius, whom the Boii had captured near Tannetum, after more than fifteen years of slavery, and came back to Rome with the two men at his sides",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-19",
+      "words": "patre C. Servilio et C. Lutatio ex servitute post sextum decimum annum receptis, qui ad vicum Tannetum a Boiis capti fuerant"
+    },
+    {
+      "source": "livy-latin-30-19",
+      "words": "lateri circumdatis"
+    }
+  ],
+  "hook": "A consul brings his father home from slavery",
+  "status": "compared",
+  "compared": {
+    "hash": "aaa31632d4a1b7df761250f0f9c7493882ea41fcc5cf59a29155042a3d527c23"
+  }
+}

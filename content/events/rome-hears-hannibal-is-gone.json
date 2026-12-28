@@ -1,0 +1,24 @@
+{
+  "title": "Rome hears that Hannibal has left Italy",
+  "facts": [
+    "livy-rome-forgets-to-give-thanks",
+    "livy-fabius-warned-of-hannibal-at-home"
+  ],
+  "who": [
+    "romans",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-leaves-italy"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

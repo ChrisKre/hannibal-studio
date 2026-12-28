@@ -1,0 +1,8 @@
+{
+  "event": "fabius-dies",
+  "hash": "e63e1dd797739c20d6c4539f8f1039f7a77f5b08eb267d0174082cdc00ed7b8e",
+  "verdict": "supported",
+  "reason": "Livy 30.26.7 reports the death in the year he is closing; 203 is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

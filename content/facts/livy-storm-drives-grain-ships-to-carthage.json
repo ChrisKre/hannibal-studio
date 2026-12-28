@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says a storm scattered two hundred Roman transports on the way from Sicily to Africa, within sight of Carthage; the people ran together and shouted not to let such a prize escape, and although the truce was still running, fifty ships were sent to bring the abandoned transports in",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-24",
+      "words": "ducentis onerariis, triginta longis navibus"
+    },
+    {
+      "source": "livy-latin-30-24",
+      "words": "omnia in conspectu Carthaginis erant"
+    },
+    {
+      "source": "livy-latin-30-24",
+      "words": "fremere ne tanta ex oculis manibusque amitteretur praeda"
+    },
+    {
+      "source": "livy-latin-30-24",
+      "words": "necdum enim dies exierat"
+    },
+    {
+      "source": "livy-latin-30-24",
+      "words": "ut classem quinquaginta navium Hasdrubal Aegimurum traiceret"
+    }
+  ],
+  "hook": "The storm lays a prize before Carthage's eyes",
+  "status": "compared",
+  "compared": {
+    "hash": "65f6de40c3a498efd6b9039d263c0a2d0a60ac655393e19b8261fc199df0f073"
+  }
+}

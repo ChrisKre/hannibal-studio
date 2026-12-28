@@ -1,0 +1,9 @@
+{
+  "fact": "livy-storm-drives-grain-ships-to-carthage",
+  "hash": "99824ed6dd01e92831950c77887adf1eae15c81daaae45afa0247dfaab4f423b",
+  "verdict": "supported",
+  "reason": "Livy 30.24.6-12 gives two hundred transports from Sicily scattered by the wind, all in view of Carthage, the crowd's clamour, the truce not yet expired and fifty ships sent for the deserted transports.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

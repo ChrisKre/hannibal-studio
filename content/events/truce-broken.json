@@ -1,0 +1,25 @@
+{
+  "title": "Carthage seizes Roman transports and attacks Scipio's envoys",
+  "facts": [
+    "livy-storm-drives-grain-ships-to-carthage",
+    "carthage-attacks-scipios-envoys",
+    "polybius-carthage-trusts-in-hannibal-again"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-asks-scipio-for-peace"
+  ],
+  "topics": [
+    "navy",
+    "diplomacy"
+  ]
+}

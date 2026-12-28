@@ -1,0 +1,27 @@
+{
+  "title": "Carthage asks Scipio for peace",
+  "facts": [
+    "livy-carthages-elders-throw-themselves-down",
+    "livy-scipios-peace-terms-of-203",
+    "livy-carthage-plays-for-time"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sophoniba-dies"
+  ],
+  "before": [
+    "hannibal-leaves-italy"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

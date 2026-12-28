@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Sophoniba, Syphax's wife and Hasdrubal's daughter, met Masinissa on the threshold of the palace at Cirta and begged him on her knees to decide over her himself and never to hand her to a Roman; if there was no other way, he should kill her",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-12",
+      "words": "in ipso limine Sophoniba, uxor Syphacis, filia Hasdrubalis Poeni, occurrit"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "neque me in cuiusquam Romani superbum et crudele arbitrium venire sinas"
+    },
+    {
+      "source": "livy-latin-30-12",
+      "words": "morte me ut vindices ab Romanorum arbitrio oro obtestorque"
+    }
+  ],
+  "hook": "Decide yourself, she begs, but do not give me to a Roman",
+  "status": "compared",
+  "compared": {
+    "hash": "cddae7e34382984ab22c3d7d703e0572673991f14ae3cf53b46e2657ca6a1401"
+  }
+}

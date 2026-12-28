@@ -1,0 +1,28 @@
+{
+  "title": "Mago is beaten and wounded in the land of the Insubres",
+  "facts": [
+    "livy-mago-falls-from-the-line"
+  ],
+  "who": [
+    "mago",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "203",
+      "to": "203",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syphax-taken"
+  ],
+  "before": [
+    "mago-dies"
+  ],
+  "topics": [
+    "battles",
+    "gauls",
+    "elephants"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio demanded that Carthage give back prisoners and deserters, withdraw its armies from Italy and Gaul, stay out of Spain and leave all islands between Italy and Africa, hand over all warships but twenty, deliver grain, and pay money, though his sources do not agree how much",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-16",
+      "words": "exercitus ex Italia et Gallia deducant; Hispania abstineant; insulis omnibus quae inter Italiam atque Africam sint, decedant"
+    },
+    {
+      "source": "livy-latin-30-16",
+      "words": "naves longas praeter viginti omnes tradant"
+    },
+    {
+      "source": "livy-latin-30-16",
+      "words": "pecuniae summam quantam imperaverit parum convenit"
+    }
+  ],
+  "hook": "Twenty warships are all Carthage may keep",
+  "status": "compared",
+  "compared": {
+    "hash": "3b6adf52f69c9654bf972c4fcfbd531647fed393f2a5cef30162e12ec1663f80"
+  }
+}

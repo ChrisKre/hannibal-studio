@@ -1,0 +1,8 @@
+{
+  "fact": "livy-carthage-plays-for-time",
+  "hash": "ccdff21992f099b893628b33b3e4ecaeb0b1fac21ed9e3a7d4a98de5b83fa213",
+  "verdict": "supported",
+  "reason": "30.16.14 says they resolved to refuse no terms because they sought delay until Hannibal crossed to Africa.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says many Italians in Hannibal's army refused to follow him to Africa and fled into the temple of Juno Lacinia, which had never been violated until that day; they were killed in the temple itself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-20",
+      "words": "multis Italici generis, quia in Africam secuturos abnuentes concesserant in Iunonis Laciniae delubrum inviolatum ad eam diem, in templo ipso foede interfectis"
+    }
+  ],
+  "hook": "They will not leave Italy, and die in the temple",
+  "status": "compared",
+  "compared": {
+    "hash": "dfbc7abeb0c01a34eb2877c3425a0bc2ceb9a83aa48f85123d2548eca9491f3f"
+  }
+}

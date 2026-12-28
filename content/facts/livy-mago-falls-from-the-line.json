@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the praetor Quinctilius and the proconsul Cornelius fought Mago in the land of the Insubres; Mago's elephants frightened the Roman horses, but javelins turned the beasts back into his own line; his men still gave way step by step in good order until he fell, a weapon through his thigh, and then all fled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-18",
+      "words": "in agro Insubrum Gallorum cum Magone Poeno signis conlatis pugnarunt"
+    },
+    {
+      "source": "livy-latin-30-18",
+      "words": "ad quorum stridorem odoremque et aspectum territi equi"
+    },
+    {
+      "source": "livy-latin-30-18",
+      "words": "omnes retro in aciem suorum averterunt"
+    },
+    {
+      "source": "livy-latin-30-18",
+      "words": "postquam femine transfixo cadentem auferrique ex proelio prope exsanguem videre, extemplo in fugam omnes versi"
+    }
+  ],
+  "hook": "As long as Mago stands, his line stands",
+  "status": "compared",
+  "compared": {
+    "hash": "a038aad24a328da414bd729e6143f56b3ec999f2210fbe1ac4ee5a17f87cd3de"
+  }
+}
