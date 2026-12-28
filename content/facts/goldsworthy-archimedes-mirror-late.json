@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the story that Archimedes set Roman ships on fire with a kind of mirror comes from much later sources; Polybius, who wrote less than a century after the siege, believed in the claws that smashed the ships' ladders and in other engines that lifted ships out of the water",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p263"
+    }
+  ],
+  "hook": "The burning mirrors of Archimedes come from much later writers",
+  "status": "compared",
+  "compared": {
+    "hash": "6296b9a17854d833e75154a983c381c456cccd15b398679348f441ca3271d5a5"
+  }
+}

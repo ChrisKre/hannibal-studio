@@ -8,6 +8,9 @@
   ],
   "hook": "Italians fill the gaps in Hannibal's army",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-few-italians-for-hannibal"
+  ],
   "compared": {
     "hash": "b46150ca3a67f780f3fb19adf0518f521502aababc28ccbf679fee1eb331a8ff"
   }

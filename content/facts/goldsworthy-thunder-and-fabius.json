@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says it is hard to know what lay behind the thunder that cost Marcellus the consulship of 215, though the use of religion for politics was not unknown in Rome; Fabius was chosen in his place, yet the next year took Marcellus as his colleague",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p228"
+    }
+  ],
+  "hook": "Thunder unseats a consul. Was it politics?",
+  "status": "compared",
+  "compared": {
+    "hash": "adc331421dd1d56866817f31d435ff48696182cacda28d43b0cfb2e06c3950f0"
+  }
+}

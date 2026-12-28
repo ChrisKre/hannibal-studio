@@ -1,8 +1,8 @@
 {
   "event": "battle-of-hibera",
-  "hash": "ef829672fbe104988db725892e6d064852ef78532e4d04f15821a7cd7d782014",
+  "hash": "9214157123fad627b8a0189e23746bec6cfc43823b9c10e56f32ea5c40400d27",
   "verdict": "supported",
-  "reason": "23.29 [16]-[17] puts the defeat in Hispania and credits the Scipios, and the date is marked guessed; the passages say only \"ambo duces\" and \"Scipionum\", without the first names or that Hasdrubal is Hannibal's brother, which I took as identifying labels.",
+  "reason": "Livy 23.29 has the Scipios win in Spain and end Hasdrubal's march to Italy, and Goldsworthy p250 and Hoyos c11.3 fit the guessed 216-215.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

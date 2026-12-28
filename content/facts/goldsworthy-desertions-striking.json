@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy counts two serious desertions from Hannibal's army, 272 Spanish and Numidian horsemen at Nola and nearly a thousand Spaniards at Arpi, and finds them striking at the height of his strength; but on the whole, he says, Hannibal's soldiers were remarkably loyal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p229"
+    }
+  ],
+  "hook": "Nearly a thousand Spaniards leave Hannibal at Arpi",
+  "status": "compared",
+  "compared": {
+    "hash": "95884da0adc3a1a87c63011361fdcbf45009bba7202147afb12ee9d33791ed39"
+  }
+}

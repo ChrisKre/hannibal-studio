@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the fighting in Illyria went on after the Romans surprised Philip's camp in 214 and made him burn his ships, but that Philip's usefulness as an ally was over",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.1"
+    }
+  ],
+  "hook": "Hannibal's royal ally is finished as a help",
+  "status": "compared",
+  "compared": {
+    "hash": "467e2c56f98731b514debeefc5b16b1ca436c93b1af740f3297c2d4395e1ebf7"
+  }
+}

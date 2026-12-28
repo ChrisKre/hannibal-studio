@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy thinks the campaign in which the Scipio brothers fell was more probably in 211 than in 212, the year Livy gives, and Hoyos says Livy's 212 has to be corrected",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p251"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.4"
+    }
+  ],
+  "hook": "Livy probably has the wrong year for the end of the Scipios",
+  "status": "compared",
+  "compared": {
+    "hash": "89852ba1c62074301fca705847724f4a9491bd32172d60a8f6cd576ead7c2898"
+  }
+}

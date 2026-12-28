@@ -1,8 +1,8 @@
 {
   "event": "marcellus-gives-up-the-consulship",
-  "hash": "5f7e4722979b9e4bfe1f5ee6ced8c053622173b352e01121543ef01dfddcb4a6",
+  "hash": "cf1c14775d899737f8a937e8267477998e9542847c529b31bd0106c0c24fedfb",
   "verdict": "supported",
-  "reason": "23.31 [13]-[14] says Marcellus resigned and Quintus Fabius Maximus replaced him, and nothing contradicts the guessed date.",
+  "reason": "Livy 23.31.13-14 has the thunder, the augurs' ruling, the resignation and Fabius as replacement; p228 fits the guessed 215.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

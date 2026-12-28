@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos judges after the defeats at the mouth of the Ebro and at Hibera that Hasdrubal was not a master of war like his brother, and says that if Livy is right about his orders to march to Italy, Hibera saved Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.3"
+    }
+  ],
+  "hook": "Hasdrubal is not his brother",
+  "status": "compared",
+  "compared": {
+    "hash": "bcfa4cb699c5a67913802a6e1707dd972af2c72415e8dd28f7ab0252f3ac9708"
+  }
+}

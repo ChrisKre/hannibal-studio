@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Livy may well exaggerate the successes of Marcius, who rallied the survivors and held some land north of the Ebro; Hoyos calls the Roman victories in the pursuit fictions, but says the surviving Romans were plainly not driven out of the land north of the Ebro",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p253"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.4"
+    }
+  ],
+  "hook": "The victories of Marcius may be made up, but his men hold on",
+  "status": "compared",
+  "compared": {
+    "hash": "536a8789a2dfa6c5363045eec1250b52b2ec80dbc07493c974414d87e0ccdcc1"
+  }
+}

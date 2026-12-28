@@ -1,8 +1,8 @@
 {
   "event": "foot-soldiers-ride-at-capua",
-  "hash": "5d6661a798ae200023dcde1bb66fc408891244c821648eae7dc06a5ba87959d9",
+  "hash": "698214db5cfb000c766cadd9ecc099975afb4e304bc14e7480f4130e4b835830",
   "verdict": "supported",
-  "reason": "26.4 [1], [4]-[8] tells it before Capua; guessed year uncontradicted.",
+  "reason": "Livy 26.4 describes light troops riding behind the horsemen against the Campanian cavalry before the city, and Goldsworthy p234 fits the guessed 211.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

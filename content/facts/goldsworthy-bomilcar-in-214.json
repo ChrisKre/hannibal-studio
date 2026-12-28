@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Hannibal received a significant reinforcement only once, and puts it in 214, when Bomilcar and a Carthaginian fleet landed troops, elephants and supplies at Locri",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p226"
+    }
+  ],
+  "hook": "Troops and elephants land at Locri, in 214 by this count",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-one-reinforcement"
+  ],
+  "compared": {
+    "hash": "ab5337b2c773d2e86ea24f4b1372938c4b71f0fb34c90d457478ee39892180bb"
+  }
+}

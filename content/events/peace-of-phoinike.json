@@ -1,0 +1,20 @@
+{
+  "title": "Rome and Philip make the Peace of Phoinike",
+  "facts": [
+    "goldsworthy-peace-of-phoinike"
+  ],
+  "who": [
+    "philip-v",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "aetolians-make-peace-with-philip"
+  ]
+}

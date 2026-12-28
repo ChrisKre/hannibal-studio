@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy points out that Hannibal's picked column for Tarentum included 2,000 Gauls, and takes this as a sign of how well they had been absorbed into the army since 217, when their marching had been criticised",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p231"
+    }
+  ],
+  "hook": "Two thousand Gauls march in Hannibal's picked column",
+  "status": "compared",
+  "compared": {
+    "hash": "d393a5e20e7d4ae211918ebcd5ff7458338195e263848d6c7497a096d58bc21f"
+  }
+}

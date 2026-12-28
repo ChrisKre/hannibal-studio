@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-gauls-in-the-picked-column",
+  "hash": "5209e5e970969750659236f33e395d851a7061138b9993bc9c06900149ec5ebf",
+  "verdict": "supported",
+  "reason": "p231 counts 2,000 Gauls in the selected column for Tarentum and reads this as proof of their integration, set against complaints about their marching in 217; the hook matches.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

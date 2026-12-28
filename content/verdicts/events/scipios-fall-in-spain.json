@@ -1,8 +1,8 @@
 {
   "event": "scipios-fall-in-spain",
-  "hash": "fd11844471c9364700e06de84fb95dbc1e32dce0c94c26305cded96abc0744c9",
+  "hash": "232d6cac277bbf778cc84228b77f8f3021624be3206845c447494a5940bfb23a",
   "verdict": "supported",
-  "reason": "25.34 [11] and 25.36 [13]-[14] give both deaths, in Spain; guessed date uncontradicted.",
+  "reason": "Livy 25.34.11 and 25.36.13-14 record both deaths, 25.36 names Spain, and the guessed 212-211 covers both Livy's year and the modern correction.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

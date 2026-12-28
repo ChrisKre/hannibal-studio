@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says Rome had twenty-five legions at the peak of its effort in 212 and 211: on paper at least 100,000 foot and 7,500 horse, with a similar number of allied soldiers beside them, most of them in Italy",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p227"
+    }
+  ],
+  "when": "212-211 BC",
+  "hook": "Twenty-five legions under arms",
+  "status": "compared",
+  "compared": {
+    "hash": "21572a44e5f69912076f1633da00a5aa388c27bd6fe0a88b7ca4e1478a2d671d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks the Scipios' campaign in southern Spain, which Livy puts in 214, was very likely fought in 212: Livy says Saguntum was given back seven years after Hannibal took it, and Appian has the brothers winning in the south in 212",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c11.4"
+    }
+  ],
+  "hook": "Livy may have put a whole campaign two years too early",
+  "status": "compared",
+  "compared": {
+    "hash": "19b4e04997376159903cd85e46753281ed0ed0f4a4230aa889d946e59c89fc85"
+  }
+}

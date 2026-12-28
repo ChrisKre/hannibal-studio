@@ -1,8 +1,8 @@
 {
   "event": "marcius-saves-spain",
-  "hash": "111545f91c23ecd553b617eeb7df467747ef741f0f0b34247dceec04c2c81a82",
+  "hash": "d54542b8a3aaa4daa88dd60914815a0b76898fcb8adbcc0d033d20115ff3b814",
   "verdict": "supported",
-  "reason": "25.37.5-6 election, 25.37.11-13 and 25.39 counter-attacks; date marked guessed, not contradicted.",
+  "reason": "Livy 25.37.5-6 has the soldiers' election and 25.37-39 the counter-attacks, and the guessed 212-211 fits; Hoyos c11.4 disputes the victories, but the title claims none.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

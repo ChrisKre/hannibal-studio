@@ -1,8 +1,8 @@
 {
   "event": "capua-ringed",
-  "hash": "da3bc1a3f5d0c97428872efd520c655bec1db74b653ca3ee122ebfa7db1f0f3c",
+  "hash": "c6dd869541cbd9c03ccbc7239c4049a4a8a98a17bd3897a9d83c7f3e5092e42a",
   "verdict": "supported",
-  "reason": "25.22 [7]-[8] says 'tria praetoria circa Capuam erecta; tres et exercitus' set about surrounding the city with ditch and rampart, and [16] has it already ringed by a double ditch and rampart. The place is stated; the date is marked guessed and not contradicted.",
+  "reason": "Livy 25.22.7-9 has three armies enclosing Capua against Campanian resistance, and nothing contradicts the guessed 212-211.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

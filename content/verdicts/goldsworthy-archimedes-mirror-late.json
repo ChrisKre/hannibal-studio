@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-archimedes-mirror-late",
+  "hash": "3857ac6a380b1a1990baf6ad8e13fc15dbb62534e6915085ad26aabd423a5097",
+  "verdict": "supported",
+  "reason": "p263 attributes the ship-burning mirror to considerably later writers, places Polybius within a century of the siege, and has him accept both the claws that wrecked the ladder devices and the ship-lifting engines.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

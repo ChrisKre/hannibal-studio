@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says the Aetolian League agreed on peace with Philip in 206, after Philip had raided its land and the Achaean League had shattered the Spartans at Mantineia in 207",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p259"
+    }
+  ],
+  "when": "206 BC",
+  "hook": "Rome's main ally in Greece makes peace without it",
+  "status": "compared",
+  "compared": {
+    "hash": "aaf9ff7cbf16cd59688cb65eb47ed7c150431d7048a148a6d2a8c42bf15e03a4"
+  }
+}

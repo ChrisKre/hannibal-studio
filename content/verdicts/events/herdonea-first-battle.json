@@ -1,8 +1,8 @@
 {
   "event": "herdonea-first-battle",
-  "hash": "243b0f3065c0bda7e7d862f17bd56bbbdde9cfc84ab1f8d393d8deeccaf8c903",
+  "hash": "81ee1d051f9a8c4a2bfdf7306ea9fb52cba0b99a39b71723d7a20fdf78a4d9c3",
   "verdict": "supported",
-  "reason": "25.21 [1]-[10] places Fulvius' destruction by Hannibal around Herdonea; guessed date is not contradicted.",
+  "reason": "Livy 25.21 places the battle near Herdonea with barely 2,000 of 18,000 men escaping; Hoyos c11.1 gives 212, though only if Livy is right.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

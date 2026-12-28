@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Philip saw his part in the war as a limited one for particular goals, above all to drive the Romans from Illyria, and not as a fight to the death with Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p256"
+    }
+  ],
+  "hook": "Philip wants Illyria, not the end of Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "657b379048852a3aa94815d53833778e4df02e9b2dc4d1f5e6f4ff916650b204"
+  }
+}

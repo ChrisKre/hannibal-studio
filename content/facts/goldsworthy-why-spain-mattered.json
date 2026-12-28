@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the Scipios' war in Spain cost Rome fairly little, but drew a disproportionate share of the enemy's resources there and prevented another invasion of Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p253"
+    }
+  ],
+  "hook": "The Scipios kept a second army out of Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "7653882ec4c88bec777bb35a7f6f0b6720ac37db4e4cf0faa478e7c1cf997da5"
+  }
+}

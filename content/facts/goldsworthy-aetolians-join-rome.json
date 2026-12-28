@@ -1,0 +1,15 @@
+{
+  "claim": "Goldsworthy says Rome made a treaty with the Aetolian League, a recent enemy of Philip, in 211: the Aetolians would fight Philip with at least twenty-five Roman warships in support, the land and cities taken would go to the League, and the Romans could take the movable booty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p257"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "The Greeks take the towns, the Romans take the loot",
+  "status": "compared",
+  "compared": {
+    "hash": "7a6047c984f795d0a7068983890f9c1f16d3e63960fb84c987221902fb85433e"
+  }
+}

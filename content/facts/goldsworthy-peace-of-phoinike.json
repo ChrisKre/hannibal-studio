@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says envoys from Epirus brought about the Peace of Phoinike between Rome and Philip: Philip gave up some of the towns he had captured but kept many of his other conquests, and the two made peace as equals",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p259"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p260"
+    }
+  ],
+  "hook": "Rome makes peace with Philip as an equal",
+  "status": "compared",
+  "compared": {
+    "hash": "68115c1d3ce5fbe317b9dbe30bc92868f4bad914caec430589fa3b73882949b3"
+  }
+}

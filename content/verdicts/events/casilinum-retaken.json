@@ -1,8 +1,8 @@
 {
   "event": "casilinum-retaken",
-  "hash": "4e8eef0f92bc4fe64f56804e4ff8eba178bfde69c79920f2d3e514064fac7cf9",
+  "hash": "3e9c18bd9d83e635db58745a5e0ece390e01124c618e3885e0bc4b61903591b5",
   "verdict": "supported",
-  "reason": "Livy 24.19 [1], [6]-[10]: both consuls besiege and take Casilinum; guessed date uncontradicted.",
+  "reason": "Livy 24.19 has both consuls besiege and take Casilinum, and nothing contradicts the guessed 214; Goldsworthy p230, listed as telling it, does not mention the event.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

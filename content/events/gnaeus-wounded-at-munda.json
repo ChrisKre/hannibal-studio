@@ -2,7 +2,8 @@
   "title": "The Scipios fight on in Spain, and Gnaeus is wounded at Munda",
   "facts": [
     "livy-publius-trapped-on-a-hill",
-    "livy-gnaeus-wounded-at-munda"
+    "livy-gnaeus-wounded-at-munda",
+    "hoyos-southern-campaign-misdated"
   ],
   "who": [
     "publius-scipio",
@@ -11,7 +12,7 @@
   "when": {
     "date": {
       "from": "214",
-      "to": "214",
+      "to": "212",
       "sure": "guessed"
     }
   },

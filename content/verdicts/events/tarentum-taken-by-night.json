@@ -1,8 +1,8 @@
 {
   "event": "tarentum-taken-by-night",
-  "hash": "d61cad33e51de151b02f88a8e06049feb003ccc5819a086c34615e468d90b832",
+  "hash": "9a7fafa500336089544b6aaff05a7148b88f37d759aecaec32184f572a906a1b",
   "verdict": "supported",
-  "reason": "8.30-8.33 give entry and citadel; 25.11 leaves the year disputed, so guessed date stands.",
+  "reason": "Polybius 8.28-8.33 gives the night entry, the Tarentines and the Romans holding the citadel; 213-212 is marked guessed and fits Goldsworthy p231 (212) and Livy 25.11, who reports writers split between two successive years.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

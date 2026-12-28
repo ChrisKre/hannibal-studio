@@ -1,8 +1,8 @@
 {
   "event": "philip-surprised-at-apollonia",
-  "hash": "3741d0b19ed32371a6aa640224d278fce44c9bd15140fb4ff1ea25228527affe",
+  "hash": "6528c09232067ad699a835a9c4e4716ad1b4f3abc518889529e42fbaf7abb9a1",
   "verdict": "supported",
-  "reason": "Livy 24.40 [7]-[17]: night attack on his camp, ships burned; guessed date uncontradicted.",
+  "reason": "Livy 24.40.9-17 has the night raid from Apollonia on Philip's camp and the burning of his ships; Hoyos c11.1 gives 214.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

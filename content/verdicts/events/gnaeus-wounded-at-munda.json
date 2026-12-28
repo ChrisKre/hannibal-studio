@@ -1,8 +1,8 @@
 {
   "event": "gnaeus-wounded-at-munda",
-  "hash": "95203ceaae05bc9a851ceb87498505be6e3a6185723125f4350493662cd99698",
+  "hash": "4d70790aad04fadc774d6d7e9e982fb6dd4252e799098cb873d9ab7f2e4e7aae",
   "verdict": "supported",
-  "reason": "24.41.1-6 and 24.42.1-2 tell it; 214 is marked guessed, not contradicted.",
+  "reason": "Livy 24.41 has both brothers campaigning in Spain and 24.42 has Gnaeus hit in the thigh at Munda; the guessed 214-212 covers both the traditional 214 and the 212 that Hoyos c11.4 prefers.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }
