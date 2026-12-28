@@ -1,0 +1,25 @@
+{
+  "title": "Scipio sends Carthage's envoys home",
+  "facts": [
+    "polybius-scipio-sends-the-envoys-home"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "truce-broken"
+  ],
+  "before": [
+    "camp-near-zama"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

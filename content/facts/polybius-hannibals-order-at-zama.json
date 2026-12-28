@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says Hannibal put more than eighty elephants in front, then twelve thousand mercenaries, Ligurians, Celts, Balearic men and Moors, behind them Libyans and Carthaginians, and last, more than a stade further back, the men he had brought from Italy; his Numidian allies rode on the left wing and the Carthaginian horse on the right",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "His elephants, which numbered more than eighty, he placed in the van of the whole army"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "his mercenaries, amounting to twelve thousand, and consisting of Ligurians, Celts, Baliarians, and Mauretani; behind them the native Libyans and Carthaginians; and on the rear of the whole the men whom he had brought from Italy, at a distance of somewhat more than a stade"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "stationing the Numidian allies on the left wing, and the Carthaginian horsemen on the right"
+    }
+  ],
+  "hook": "Eighty elephants, and three lines of foot behind them",
+  "status": "compared",
+  "disputed_by": [
+    "macedonians-at-zama-disputed"
+  ],
+  "compared": {
+    "hash": "e6fb0384ab827fe0604a7f8e2a309fd06cfc1d41fd744d45adb4ac3dad25d0c9"
+  }
+}

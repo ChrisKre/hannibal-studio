@@ -1,0 +1,19 @@
+{
+  "claim": "Both writers give Masinissa six thousand foot and about four thousand horse, but Polybius has him join Scipio the day after Hannibal's herald had gone back, while Livy has the released spies already report to Hannibal that he had come that very day",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "The herald returned to Hannibal with this answer. Next day Massanissa arrived with six thousand infantry and about four thousand cavalry"
+    },
+    {
+      "source": "livy-latin-30-29",
+      "words": "Masinissam cum sex milibus peditum, quattuor equitum venisse eo ipso forte die adferebant"
+    }
+  ],
+  "hook": "Did Hannibal know that Masinissa had come?",
+  "status": "compared",
+  "compared": {
+    "hash": "6820d84cd5c356e66cdfcf24d0a7a1b1954e11b2a4f67311e763d0b49ed24c6a"
+  }
+}

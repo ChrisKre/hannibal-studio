@@ -1,0 +1,8 @@
+{
+  "fact": "hannibal-offers-what-the-war-was-about",
+  "hash": "c41c0cd511095745fe31a205b2e3b4ec94228742532236a8864ec4594a44585b",
+  "verdict": "supported",
+  "reason": "Polybius 15.7 and Livy 30.30 [25] both list Sicily, Sardinia, Spain and the islands between Italy and Africa; Livy [25] calls them everything the war was begun over.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

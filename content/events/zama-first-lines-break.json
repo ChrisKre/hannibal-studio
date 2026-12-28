@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal's first two lines break",
+  "facts": [
+    "polybius-mercenaries-turn-on-carthaginians",
+    "polybius-spears-against-their-own"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-elephants-and-cavalry-gone"
+  ],
+  "topics": [
+    "battles"
+  ],
+  "part_of": "zama-battle"
+}

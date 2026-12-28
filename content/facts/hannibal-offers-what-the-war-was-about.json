@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius and Livy both have Hannibal offer Scipio that Rome keep Sicily, Sardinia, Spain and all the islands between Italy and Africa; in Livy he calls these everything for which the two had gone to war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-7",
+      "words": "the Romans should retain all the countries for which we have hitherto contended—I mean Sicily, Sardinia, and Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-15-7",
+      "words": "all the islands lying between Italy and Libya should belong to Rome"
+    },
+    {
+      "source": "livy-latin-30-30",
+      "words": "non recusamus quin omnia propter quae ad bellum itum est vestra sint, Sicilia, Sardinia, Hispania, quidquid insularum toto inter Africam Italiamque continetur mari"
+    }
+  ],
+  "hook": "Hannibal offers Rome the lands they fought over",
+  "status": "compared",
+  "compared": {
+    "hash": "791fdbf8b06d021149274afbe406ca21e8a4d4dc507988276e9c3d0bfa3f2f18"
+  }
+}

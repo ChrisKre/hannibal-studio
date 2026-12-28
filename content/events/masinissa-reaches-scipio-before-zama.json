@@ -1,0 +1,26 @@
+{
+  "title": "Masinissa joins Scipio before the battle",
+  "facts": [
+    "masinissa-arrival-disputed"
+  ],
+  "who": [
+    "masinissa",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "camp-near-zama"
+  ],
+  "before": [
+    "hannibal-meets-scipio"
+  ],
+  "topics": [
+    "peoples"
+  ]
+}

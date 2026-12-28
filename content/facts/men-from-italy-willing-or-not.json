@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius calls the men in Hannibal's last line the most warlike and steady part of his army; Livy says most of them were Bruttians, and that more had followed him out of Italy by force and need than of their own will",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-16",
+      "words": "the most warlike and steady part of his army he held in reserve at some distance"
+    },
+    {
+      "source": "livy-latin-30-33",
+      "words": "Bruttii plerique erant, vi ac necessitate plures quam sua voluntate decedentem ex Italia secuti"
+    }
+  ],
+  "hook": "Hannibal's best men, or men he dragged along?",
+  "status": "compared",
+  "compared": {
+    "hash": "fd0c994409e5df455d2f3703a411dbc29820d2d8b849c27bfe527b54363fff37"
+  }
+}
