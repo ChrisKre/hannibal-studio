@@ -58,7 +58,7 @@ Every tool names its facts and may show only what they say. `npm run check` coul
 
 ## Cities through the war
 
-*Decided on 28 December, not built.* The rules stand in the [README](README.md#cities); here is what is still to be made. The pictures are tests.
+The rules stand in the [README](README.md#cities), and the holders follow the events since #522; here is what is still to be made. The pictures are tests.
 
 ![Capua in 217, 216, 212 and 211 BC](evidence/capua-over-the-war.jpg)
 
@@ -66,26 +66,18 @@ Colour shows who holds the city, the ring shows the siege, size shows its weight
 
 | Order | What | First needed by |
 |---|---|---|
-| 1 | [#522](https://github.com/ChrisKre/hannibal-studio/issues/522): an event says what it changes, and the map and the check read it | Episode 2, Saguntum |
-| 2 | Facts for the holders and for Capua's siege: collected ([#523](https://github.com/ChrisKre/hannibal-studio/issues/523)). Open: the year Saguntum came back to Rome, and Tarentum's year, on which Livy's own sources disagree | Episodes 11 to 17 |
-| 3 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): the states besieged, taken and burnt, and four general pieces | Episode 2 for the states, 5 for the pieces |
-
-**How an event says it.** The entity only says how the city stood at the beginning of the series:
-
-```json
-"changes": [{ "place": "capua", "holder": "carthage", "facts": ["capua-treaty"] }]
-```
+| 1 | Facts for the holders and for Capua's siege: collected ([#523](https://github.com/ChrisKre/hannibal-studio/issues/523)). Open: the year Saguntum came back to Rome, and Tarentum's year, on which Livy's own sources disagree | Episodes 11 to 17 |
+| 2 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): the states besieged, taken and burnt, and four general pieces | Episode 2 for the states, 5 for the pieces |
 
 What earlier episodes have shown is worked out from the scenes in the order of the episodes, never written down by hand.
 
 **What the check should find**
 
 1. **Error:** a scene shows a holder or state that is not true at its moment. A scene only names the event it plays after.
-2. **Error:** two events contradict each other, or a change has no fact.
-3. **Error:** the coloured area and the city in it have different sides, unless a fact says so.
-4. **Warning:** a city is large or named before the episode that introduces it.
-5. **Warning:** the map goes back in time without a year on screen.
-6. **Warning:** an episode recalls something about a place that no earlier episode showed.
+2. **Error:** the coloured area and the city in it have different sides, unless a fact says so.
+3. **Warning:** a city is large or named before the episode that introduces it.
+4. **Warning:** the map goes back in time without a year on screen.
+5. **Warning:** an episode recalls something about a place that no earlier episode showed.
 
 **The drawback:** a map of 212 BC cannot be drawn before Research has read about it.
 
@@ -119,7 +111,7 @@ More that would help, in this order: borders that move when land changes hands, 
 
 ## Realms through the war
 
-Today there is one state, 218 BC. A routine that keeps the realms of every year in step with the facts is story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202). It should read the same events as the cities, so that areas and cities cannot drift apart.
+Areas and cities follow the same events ([README](README.md#the-map-over-time)); what is missing are the events. A routine that keeps them in step with the facts is story [#202](https://github.com/ChrisKre/hannibal-studio/issues/202).
 
 | Years BC | What changes |
 |---|---|
@@ -134,7 +126,6 @@ Today there is one state, 218 BC. A routine that keeps the realms of every year 
 
 **Proposed way**
 
-- **A change follows an event, not a date.** "Capua goes over" is an event; the side is a fact on the city that starts there; the map recolours when the scene reaches the event. A side already can be stored so ([entities](../facts-and-library/formats.md#entities-contententitiesidjson)).
 - **It is as exact as its source:** a day only where one gives the day. For the towns after Cannae, Livy (22.61) says only that they went over after the battle.
 - **Peoples of their own** (Gauls of the Po valley, Celtiberians, the Numidian kingdoms, Macedon) stay without a colour until they matter ([#420](https://github.com/ChrisKre/hannibal-studio/issues/420)).
 - **Where readers disagree** (how far inland Carthage ruled in Africa, the inland edge of Barcid Spain), the edge has wide gaps and the script says so.

@@ -23,5 +23,14 @@
   },
   "after": [
     "hannibal-at-the-gates"
+  ],
+  "changes": [
+    {
+      "place": "capua",
+      "holder": "rome",
+      "facts": [
+        "capua-surrenders"
+      ]
+    }
   ]
 }

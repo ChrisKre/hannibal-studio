@@ -182,13 +182,13 @@ test("Block map: the army on the march is a column of three files, larger than t
   assert.ok(march!.blocks[0]!.L > 1.5 * rest!.blocks[0]!.L);
 });
 
-test("Block map: cities keep their share of the picture and carry their side's colour by year", () => {
+test("Block map: cities keep their share of the picture and carry their holder's colour", () => {
   const { g } = inventedMap();
   const places = [{ id: "saguntum", label: "Sagunt", x: 0, y: 0 }, { id: "rome", label: "Rom", x: 50000, y: 0 }, { id: "cannae", label: "Cannae", x: 0, y: 0 }];
-  const [rome, saguntum, ...more] = citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1000 }, 218);
+  const [rome, saguntum, ...more] = citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1000 }, { rome: "rome", saguntum: "carthage" });
   assert.equal(more.length, 0);
   assert.equal(rome!.wide, 1280000 * MAP.city_width);
-  assert.deepEqual([rome!.side, saguntum!.side, citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1 }, 220)[1]!.side], ["rome", "carthage", "saguntum"]);
+  assert.deepEqual([rome!.side, saguntum!.side, citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1 }, {})[1]!.side], ["rome", "carthage", null]);
 });
 
 test("Block camera: the stage's edge stays out of the picture; a view inside it is left alone", () => {
@@ -298,11 +298,12 @@ function inventedMap() {
   const projection = { kind: "transverse mercator, WGS 84", lon0: 0, lat0: 0, k0: 1, why: "test" } as unknown as Projection;
   const deg = (km: number) => km / 111.3;
   const line = (id: string, x: number) => ({ id, follows: "line" as const, points: [[deg(x), deg(-110)], [deg(x), deg(110)]] as [number, number][], why: "test" });
-  const area = (id: string, side: string, kind: "ruled" | "allied", edge: "firm" | "approximate", out: number) => ({ id, side, kind, from: "264", facts: [], why: "test", outline: [{ line: id, edge }, { sea: [[deg(out), deg(110)], [deg(out), deg(-110)]] as [number, number][] }] });
+  const area = (id: string, side: string, kind: "ruled" | "allied", edge: "firm" | "approximate", out: number) => ({ id, begins: { holder: side, kind, facts: ["test"] }, why: "test", outline: [{ line: id, edge }, { sea: [[deg(out), deg(110)], [deg(out), deg(-110)]] as [number, number][] }] });
   const r = realmsOf(g, projection, {
     borders: { lines: [line("west", -40), line("east", 40)] },
     file: { campaign: "test", sides: { carthage: "carthage", rome: "rome" }, areas: [area("west", "carthage", "ruled", "firm", -190), area("east", "rome", "allied", "approximate", 190)] },
-  }, 218);
+    world: { steps: [], places: {} },
+  }, { year: 218 });
   return { g, r };
 }
 /** A project folder with the real code, the invented stage and a scene on it. */

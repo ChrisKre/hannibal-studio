@@ -23,5 +23,14 @@
   },
   "after": [
     "new-carthage-falls"
+  ],
+  "changes": [
+    {
+      "place": "tarentum",
+      "holder": "rome",
+      "facts": [
+        "tarentum-retaken"
+      ]
+    }
   ]
 }

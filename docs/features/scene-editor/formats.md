@@ -51,6 +51,28 @@ The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and tak
 - **On the page**, a storyboard shows the takes on its scenes after the round box: the pins they answer, each second as an A/B frame (buttons switch between the scene as it is and each take, in the same place) and side by side, the clips, and a table of what each take changes, with a choice per thing: "as it is" or a take that changes it. "Keep my picks" saves a request `{ to: "take-picks", set, picks: { "SCENE:OBJECT": "A" | null }, at }` (as `notes/PAGE~req~take-picks~AT`).
 - `npm run studio -- pick PICKS.json` (`{ set, picks, note? }`) applies the picks as one batch in the journal: per scene, one `set` per top-level field that changes, so undo takes the picks back whole. Whatever is "as it is" or not named stays. The designer then keeps the session in a pull request and writes back `issues/ID` `{ picks: { AT: { pr } } }`, so the page links it.
 
+## Notes for the agent: `content/notes/`
+
+What the owner writes at a spot, for a scene or for the campaign map: one format (`src/studio/note-format.ts`), one file each (`scenes~ID.json`, `map~campaign.json`). Built for [the map over time](../campaign-map/README.md#the-map-over-time); the scene editor takes it over with [#398](https://github.com/ChrisKre/hannibal-studio/issues/398).
+
+```json
+{
+  "in": "map/campaign",
+  "notes": [{ "id": "n1", "on": "places/capua", "when": "capua-ringed", "spot": { "stage": "campaign", "at": [855001, 60036] }, "text": "…", "state": "sent", "saved": "2026-12-28T16:00:00Z" }],
+  "shows": [{ "after": "capua-falls", "show": { "capua": "large" }, "saved": "2026-12-28T16:00:00Z" }]
+}
+```
+
+| Field | Says |
+|---|---|
+| `in` | `scenes/ID` or `map/STAGE` |
+| `on` | What it is about: a target of the scene, or `places/ID`, `areas/ID`, `map` |
+| `when` | The moment: a sentence and an offset in a scene, an event's id on the map (`beginn` before the first) |
+| `state` | `draft` (the owner is still writing), `sent`, then the agent's `answered`, `kept` or `refused`, each with an `answer` (`text`, and `what` holds it: a batch, a pull request) |
+| `shows` | Only on the map: what the viewer sees of a city from an event on, in the words of `cities` in a scene. The preview uses it; a scene does not read it yet |
+
+The page saves after each step. Sending hands over all drafts at once, as a branch `edit/notes-…` with a pull request. The agent reads them with `npm run studio -- notes [--json]` or the tool `notes` over MCP, and writes its answer into the file.
+
 ## What changed in a session (#259)
 
 `npm run studio -- changes` lists every object changed since the session began (the last kept version) with who changed it: `owner` and `agent` from the journal, `outside` when no journal entry explains it (a plain edit). An object the owner locked that the agent or an outside edit changed is an error. `npm run studio -- reject SCENE:OBJECT…` puts those objects back as the session began, as one batch; accept is keeping the session.

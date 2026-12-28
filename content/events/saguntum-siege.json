@@ -22,5 +22,14 @@
   },
   "after": [
     "army-elects-hannibal-221"
+  ],
+  "changes": [
+    {
+      "place": "saguntum",
+      "besieged": true,
+      "facts": [
+        "saguntum-besieged"
+      ]
+    }
   ]
 }

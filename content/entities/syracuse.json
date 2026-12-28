@@ -6,5 +6,11 @@
       "fact": "hiero-friend-and-ally",
       "at": "hiero-joins-rome"
     }
-  ]
+  ],
+  "begins": {
+    "holder": "syracuse",
+    "facts": [
+      "hiero-friend-and-ally"
+    ]
+  }
 }

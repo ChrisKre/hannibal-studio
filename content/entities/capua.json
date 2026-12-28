@@ -1,4 +1,10 @@
 {
   "kind": "place",
-  "name": "Capua"
+  "name": "Capua",
+  "begins": {
+    "holder": "rome",
+    "facts": [
+      "livy-capua-rights-before-cannae"
+    ]
+  }
 }

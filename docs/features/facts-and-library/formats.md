@@ -90,6 +90,26 @@ Something that happened once, told by the facts of every source that tell it ([d
 | An event's id is not also a fact's | yes |
 | `topics` is a list of words. Which words is open ([#58](https://github.com/ChrisKre/hannibal-studio/issues/58)) | only that it is a list |
 
+### What an event changes
+
+An event may say what it changes about a place or an area of the campaign map (`changes`, #522). Nothing else changes who holds a thing; the state after an event is the beginning with every change up to it, in story order (`src/map/world.ts`).
+
+```json
+"changes": [
+  { "place": "capua", "holder": "carthage", "facts": ["capua-treaty"] },
+  { "area": "italy-gone-over", "holder": "carthage", "kind": "allied", "facts": ["livy-peoples-who-went-over"] }
+]
+```
+
+| Rule | Checked |
+|---|---|
+| Each change names one `place` (an entity) or one `area` (`data/map/realms/`), once per event, and says at least one of `holder`, `kind` (`ruled`, `allied`: the land of an ally) and `besieged`. What it leaves out stays; a new holder ends a siege | yes |
+| `holder` is a key of the realm file's `sides`, or a place that stands for itself (`syracuse`) | yes |
+| `facts`: the facts that say so. They exist | yes; whether they say it is the verifier's |
+| A change to what already was is a warning | yes |
+| `begins` on a place entity, or on an area, says how it stood before: `{ "holder", "kind", "facts" }`, or `assume` with the reason where no fact says it. An area without `begins` has no holder until an event gives it one | yes |
+| An event without a date stands in the story order beside what it follows or belongs to (`after`, `part_of`); by year it changes nothing, so give an event with `changes` a date | no |
+
 ### Every fact has an event: `content/unlinked.json`
 
 Built in [#122](https://github.com/ChrisKre/hannibal-studio/issues/122) ([design](../series-story/README.md)). A fact reaches the episodes only through an event, so **every fact is named by an event** (in its `facts`, or in `from` of its place or time), or by an entity (a fact about a place or a person: where it is, what it was called). The Read run links each new fact it writes to the event it tells, or writes a new event; a fact that fits none is listed here with the reason, and the run's digest repeats it.

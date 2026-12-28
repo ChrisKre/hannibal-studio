@@ -25,5 +25,21 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "colony-placentia",
+      "holder": "rome",
+      "facts": [
+        "colonies-placentia-cremona"
+      ]
+    },
+    {
+      "area": "colony-cremona",
+      "holder": "rome",
+      "facts": [
+        "colonies-placentia-cremona"
+      ]
+    }
   ]
 }

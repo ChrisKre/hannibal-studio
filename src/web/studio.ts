@@ -71,6 +71,7 @@ async function list(): Promise<void> {
       "main",
       {},
       el("h1", {}, "Hannibal studio · Szenen"),
+      el("p", {}, el("a", { href: "/?map" }, "Kampagnenkarte im Lauf des Krieges")),
       el("div", { class: "sub" }, `${scenes.length} Szenen in content/scenes/, ${scenes.filter((s) => !s.problem).length} bereit`),
       el("table", {}, el("tr", {}, ...["Titel", "Szene", "Bühne", "Länge", "Beats", "Stand"].map((h) => el("th", {}, h))), ...rows),
     ),
@@ -79,6 +80,7 @@ async function list(): Promise<void> {
 
 async function main(): Promise<void> {
   const q = new URLSearchParams(location.search);
+  if (q.has("map")) return (await import("./world.ts")).main();
   if (!q.has("scene")) return list();
   // The way back sits outside the body, which the scene page replaces once the stage is loaded.
   const look = new URLSearchParams(q);

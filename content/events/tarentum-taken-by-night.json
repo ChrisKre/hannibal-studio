@@ -28,5 +28,14 @@
   },
   "after": [
     "archimedes-holds-syracuse"
+  ],
+  "changes": [
+    {
+      "place": "tarentum",
+      "holder": "carthage",
+      "facts": [
+        "hannibal-takes-tarentum"
+      ]
+    }
   ]
 }

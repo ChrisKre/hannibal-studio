@@ -22,5 +22,14 @@
   },
   "after": [
     "saguntum-siege"
+  ],
+  "changes": [
+    {
+      "place": "saguntum",
+      "holder": "carthage",
+      "facts": [
+        "saguntum-taken-eighth-month"
+      ]
+    }
   ]
 }

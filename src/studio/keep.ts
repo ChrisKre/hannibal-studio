@@ -48,7 +48,7 @@ export function keepMessage(scenes: string[], entries: Entry[]): string {
 }
 
 /** The branch for a session: `edit/SCENE-DATE`, with -2, -3 … when that name is taken. */
-function branchName(git: Run, scenes: string[], date: string): string {
+export function branchName(git: Run, scenes: string[], date: string): string {
   const base = `edit/${scenes.length === 1 ? scenes[0] : `${scenes[0]}-and-${scenes.length - 1}`}-${date}`;
   const taken = (b: string) => {
     try {
@@ -61,6 +61,55 @@ function branchName(git: Run, scenes: string[], date: string): string {
   let name = base;
   for (let i = 2; taken(name); i++) name = `${base}-${i}`;
   return name;
+}
+
+/** Commits files as they are now on a new branch from HEAD, in an index of its own: the checkout stays as it was. */
+export function commitBeside(git: Run, root: string, branch: string, files: readonly string[], message: string): string {
+  const index = join(tmpdir(), `studio-keep-${process.pid}-${Date.now()}.index`);
+  try {
+    const env = { GIT_INDEX_FILE: index };
+    git("git", ["read-tree", "HEAD"], { env });
+    for (const f of files) {
+      const blob = git("git", ["hash-object", "-w", "--path", f, join(root, f)]);
+      git("git", ["update-index", "--add", "--cacheinfo", `100644,${blob},${f}`], { env });
+    }
+    const tree = git("git", ["write-tree"], { env });
+    const commit = git("git", ["commit-tree", tree, "-p", "HEAD", "-F", "-"], { input: message, env });
+    git("git", ["update-ref", `refs/heads/${branch}`, commit]);
+    return commit;
+  } finally {
+    rmSync(index, { force: true });
+  }
+}
+
+/** Pushes a branch and opens its pull request; what does not work is said in `problems`, and the branch is there all the same. */
+export function offer(git: Run, branch: string, title: string, body: string, opts: { push?: boolean; pr?: boolean } = {}): Pick<Kept, "pushed" | "url" | "problems"> {
+  const problems: string[] = [];
+  let pushed = false;
+  let url: string | null = null;
+  if (opts.push ?? true) {
+    try {
+      git("git", ["push", "-u", "origin", `${branch}:${branch}`]);
+      pushed = true;
+    } catch (e) {
+      problems.push(`push: ${(e as Error).message}`);
+    }
+  }
+  if (pushed && (opts.pr ?? true)) {
+    try {
+      url = git("gh", ["pr", "create", "--head", branch, "--base", "main", "--title", title, "--body", body]);
+    } catch (e) {
+      problems.push(`pull request: ${(e as Error).message}`);
+      try {
+        const remote = git("git", ["remote", "get-url", "origin"]);
+        const m = /github\.com[:/](.+?)(\.git)?$/.exec(remote);
+        if (m) url = `https://github.com/${m[1]}/compare/main...${branch}?expand=1`;
+      } catch {
+        // No remote to name: the branch is there all the same.
+      }
+    }
+  }
+  return { pushed, url, problems };
 }
 
 export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?: Run; date?: string; why?: string } = {}): Kept {
@@ -81,53 +130,11 @@ export function keep(studio: Studio, opts: { push?: boolean; pr?: boolean; git?:
   // The owner's corrections teach the scene designer (#260): recorded beside the scenes, in the same commit.
   const fixes = recordCorrections(studio.root, studio, opts.why);
   const extra = [...new Set(fixes.map((c) => `content/corrections/${c.brief}.json`))];
-  const index = join(tmpdir(), `studio-keep-${process.pid}-${Date.now()}.index`);
-  let commit: string;
-  try {
-    const env = { GIT_INDEX_FILE: index };
-    git("git", ["read-tree", "HEAD"], { env });
-    for (const [, s] of files) {
-      const blob = git("git", ["hash-object", "-w", "--path", s.file, join(studio.root, s.file)]);
-      git("git", ["update-index", "--add", "--cacheinfo", `100644,${blob},${s.file}`], { env });
-    }
-    for (const f of extra) {
-      const blob = git("git", ["hash-object", "-w", "--path", f, join(studio.root, f)]);
-      git("git", ["update-index", "--add", "--cacheinfo", `100644,${blob},${f}`], { env });
-    }
-    const tree = git("git", ["write-tree"], { env });
-    const said = fixes.length ? `\n${fixes.length} correction${fixes.length === 1 ? "" : "s"} recorded for the scene designer (${extra.join(", ")}).\n` : "";
-    commit = git("git", ["commit-tree", tree, "-p", "HEAD", "-F", "-"], { input: keepMessage(scenes, entries) + said, env });
-    git("git", ["update-ref", `refs/heads/${branch}`, commit]);
-  } finally {
-    rmSync(index, { force: true });
-  }
+  const said = fixes.length ? `\n${fixes.length} correction${fixes.length === 1 ? "" : "s"} recorded for the scene designer (${extra.join(", ")}).\n` : "";
+  const commit = commitBeside(git, studio.root, branch, [...files.map(([, s]) => s.file), ...extra], keepMessage(scenes, entries) + said);
   git("git", ["add", "--", ...files.map(([, s]) => s.file), ...extra]);
   studio.end();
-  const problems: string[] = [];
-  let pushed = false;
-  let url: string | null = null;
-  if (opts.push ?? true) {
-    try {
-      git("git", ["push", "-u", "origin", `${branch}:${branch}`]);
-      pushed = true;
-    } catch (e) {
-      problems.push(`push: ${(e as Error).message}`);
-    }
-  }
-  if (pushed && (opts.pr ?? true)) {
-    const title = keepMessage(scenes, entries).split("\n")[0]!;
-    try {
-      url = git("gh", ["pr", "create", "--head", branch, "--base", "main", "--title", title, "--body", `${keepMessage(scenes, entries)}\nMade in the editor (\`npm run studio\`).`]);
-    } catch (e) {
-      problems.push(`pull request: ${(e as Error).message}`);
-      try {
-        const remote = git("git", ["remote", "get-url", "origin"]);
-        const m = /github\.com[:/](.+?)(\.git)?$/.exec(remote);
-        if (m) url = `https://github.com/${m[1]}/compare/main...${branch}?expand=1`;
-      } catch {
-        // No remote to name: the branch is there all the same.
-      }
-    }
-  }
+  const title = keepMessage(scenes, entries).split("\n")[0]!;
+  const { pushed, url, problems } = offer(git, branch, title, `${keepMessage(scenes, entries)}\nMade in the editor (\`npm run studio\`).`, opts);
   return { branch, commit, scenes, pushed, url, corrections: fixes.length, problems };
 }

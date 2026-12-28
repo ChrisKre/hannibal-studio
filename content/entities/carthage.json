@@ -1,4 +1,8 @@
 {
   "kind": "place",
-  "name": "Carthage"
+  "name": "Carthage",
+  "begins": {
+    "holder": "carthage",
+    "assume": "Carthage itself."
+  }
 }
