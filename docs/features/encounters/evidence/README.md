@@ -27,4 +27,4 @@
 - Not tried: the Rhône's real fights rewritten as orders, a closed ring, light troops, elephants, woods, walls, sound.
 - Working out all ten encounters took about 6 seconds on this machine, once per change. A single fight of 600 blocks, about the size of Cannae, takes 5 seconds for a minute of film.
 
-**To make it again:** the code is in [`scratch/encounters/`](../../../../scratch/encounters/README.md). The clip is in the project files, `battle/encounters-trial.mp4`.
+**To make it again:** the trial code and the clip are in the project files, `battle/encounters-code/` (with a README) and `battle/encounters-trial.mp4`.
