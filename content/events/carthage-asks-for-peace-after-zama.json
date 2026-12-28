@@ -1,0 +1,27 @@
+{
+  "title": "Carthage asks Scipio for peace after Zama",
+  "facts": [
+    "livy-ship-with-olive-branches",
+    "livy-why-carthage-is-spared",
+    "hoyos-why-the-peace-was-not-worse"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-battle"
+  ],
+  "before": [
+    "peace-of-201"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

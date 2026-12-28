@@ -1,0 +1,8 @@
+{
+  "fact": "livy-ship-with-olive-branches",
+  "hash": "f8802f809682c79287d00c4b80b9a84069bd2a3ffbb74da30f161ccfecca1d9f",
+  "verdict": "supported",
+  "reason": "Livy 30.36.3-6 gives the course for Carthage's harbour, the ship with woollen bands and olive branches, ten leading men sent on Hannibal's advice, and the sole answer that they come to Tunis.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

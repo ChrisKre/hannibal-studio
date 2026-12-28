@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the size of the armies at Zama is not known: the Romans probably had fewer foot soldiers and many more horsemen; Appian gives Hannibal fifty thousand men and Scipio twenty-three thousand foot and fifteen hundred horse besides Masinissa's men, but must be used with caution",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p302"
+    }
+  ],
+  "hook": "How many men fought at Zama? The numbers are not certain",
+  "status": "compared",
+  "compared": {
+    "hash": "fe6a1dc4039b8f6a5524a2d271b6674c8012a496dd3681659c59251bb32860ea"
+  }
+}

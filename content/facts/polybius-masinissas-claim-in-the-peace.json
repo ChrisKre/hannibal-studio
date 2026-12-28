@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says the peace terms bound Carthage to give back to Masinissa all houses, land and towns that had belonged to him or his ancestors, within the borders assigned to the king",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "to restore to Massanissa all houses, territory, and cities belonging to him or his ancestors within the frontiers assigned to that king"
+    }
+  ],
+  "hook": "One clause of the peace gives Masinissa a claim on land Carthage holds",
+  "status": "compared",
+  "compared": {
+    "hash": "7fff38b1536654bc39cde69eec4ee20eb9a060155d73ed1e5d065a77c46043e2"
+  }
+}

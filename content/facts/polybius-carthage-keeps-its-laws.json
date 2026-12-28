@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Carthage was to keep the towns and land in Libya it had held before the war, live by its own laws and customs and have no Roman garrison; it had to give a hundred hostages, young men between fourteen and thirty chosen by the Roman general",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "The Carthaginians to retain the towns in Libya, of which they were possessed before they commenced the last war against Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "should enjoy their own laws and customs, and not have a Roman garrison in their city"
+    },
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "to give a hundred hostages of their good faith"
+    },
+    {
+      "source": "polybius-shuckburgh-15-18",
+      "words": "not younger than fourteen or older than thirty years"
+    }
+  ],
+  "hook": "Carthage keeps its laws, and gives up a hundred of its young men",
+  "status": "compared",
+  "compared": {
+    "hash": "791db2c28b07069f520ec0ca5de65a7b560b38dbd96079a22250543af7ec0964"
+  }
+}

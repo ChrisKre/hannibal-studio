@@ -4051,6 +4051,89 @@
       ],
       "covered": [],
       "note": "Read with the Latin."
+    },
+    "30.37": {
+      "date": "2026-12-28",
+      "hash": "4bdf529eaa18cb01620a50a6bce73c8fe59e4f5d439022c3c68d9c44b2738ecc",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.38": {
+      "date": "2026-12-28",
+      "hash": "497805fd2cf844cb1b35211e1a73496ee0c5a5523cbdcea16cce2054fc9a0f2e",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.39": {
+      "date": "2026-12-28",
+      "hash": "116ac1bd937fd8c42d9d1abd501861ff201dceadc7a0a142cb0625de171cdea6",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.40": {
+      "date": "2026-12-28",
+      "hash": "2fbf118553beaf360d97c2b5976ecfe1a34fa021ca51b7134cde11f3f8f81190",
+      "facts": [
+        "livy-a-consul-wants-the-glory"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.41": {
+      "date": "2026-12-28",
+      "hash": "697d1532fd2d5d5f6bd50830398e483b6abb3749cf1a1960054a58dbd9b64972",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.42": {
+      "date": "2026-12-28",
+      "hash": "6778f0ef7966d6b53a6469fb617cc416b28be47b0b43f9ee68c432e6da235533",
+      "facts": [
+        "livy-by-the-same-gods",
+        "macedonians-at-zama-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.43": {
+      "date": "2026-12-28",
+      "hash": "8ca686ed50938d60a7f213786ffde6b1ab5141b07d11541878a8dec9721b8880",
+      "facts": [
+        "livy-a-consul-wants-the-glory",
+        "livy-carthages-fleet-burns",
+        "livy-fate-of-the-deserters"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.44": {
+      "date": "2026-12-28",
+      "hash": "b69cca298ab8e3dd2d03c9dae16aad92e011862da7088fc4528037f6d8d269d9",
+      "facts": [
+        "livy-hannibal-laughs",
+        "livy-war-ends-in-its-seventeenth-year"
+      ],
+      "covered": [
+        "livy-masinissa-gets-cirta"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.45": {
+      "date": "2026-12-28",
+      "hash": "eefe4606919305ffa4119532a1ab22bc29a8c721fa06cef6a932bf2b06e9ac02",
+      "facts": [
+        "livy-scipios-road-to-rome",
+        "livy-syphax-in-the-triumph-disputed",
+        "livy-the-name-africanus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

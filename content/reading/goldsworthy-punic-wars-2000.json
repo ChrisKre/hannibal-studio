@@ -1479,6 +1479,91 @@
       "facts": [],
       "covered": [],
       "note": "Batch reading (#552)."
+    },
+    "p300": {
+      "date": "2026-12-28",
+      "hash": "e2c2df76cc0efaff41b7d2edc42a0d7f2a7989d56f3088efdf04ecc3726711de",
+      "facts": [
+        "spies-tour-perhaps-a-trick"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p301": {
+      "date": "2026-12-28",
+      "hash": "9ac233b8f4a1b5ef8e2c8da73cf5077ebf3f8e31daded51599967ff046231240",
+      "facts": [
+        "goldsworthy-zama-battlefield-not-found",
+        "spies-tour-perhaps-a-trick"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p302": {
+      "date": "2026-12-28",
+      "hash": "e0338ff9aa7fad03dd88b4ee45d1a134a6f9afc7487ee7838498e482b5f27650",
+      "facts": [
+        "goldsworthy-macedonians-usually-rejected",
+        "goldsworthy-size-of-the-armies-at-zama",
+        "goldsworthy-zama-battlefield-not-found"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p303": {
+      "date": "2026-12-28",
+      "hash": "1513444b22b737f256e1c8f79b21ddd5868a37b1446d9322d7cfa2c1583d883e",
+      "facts": [
+        "goldsworthy-hannibal-fights-the-roman-way",
+        "goldsworthy-three-armies-in-one"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p304": {
+      "date": "2026-12-28",
+      "hash": "abf258ce7661cbe5a75a63d0292ec32a3c038c28107e9d0e1f6e4a064d3728e2",
+      "facts": [
+        "cavalry-sacrificed-on-purpose-disputed",
+        "goldsworthy-elephants-charged-too-early"
+      ],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p305": {
+      "date": "2026-12-28",
+      "hash": "2ca5a37df453de473c7383ffe7ea2251fe82e79ef734f4f537abed0f78d9e472",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p306": {
+      "date": "2026-12-28",
+      "hash": "16fd414b1f179469d57936ba0b2214e66d9e9597ee1aac1090f89cd7a53ef392",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p307": {
+      "date": "2026-12-28",
+      "hash": "24102c6b3a326684614d2d7ec17b25f52245a64ce5702914f0b4f6f7b78b6169",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p308": {
+      "date": "2026-12-28",
+      "hash": "5a1adfa730bfbf723ba354c5356e837f55dc56460d601da3e98c5287f4afa97e",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
+    },
+    "p309": {
+      "date": "2026-12-28",
+      "hash": "bc026ac68b8ed25bf2e06cb085cb5d978c4bceaf66b601260f95654d3b4b456a",
+      "facts": [],
+      "covered": [],
+      "note": "Batch reading (#552)."
     }
   }
 }

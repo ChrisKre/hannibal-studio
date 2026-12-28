@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal makes Carthage accept the peace",
+  "facts": [
+    "hannibal-pulls-a-speaker-down"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-asks-for-peace-after-zama"
+  ],
+  "before": [
+    "rome-votes-for-the-peace"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

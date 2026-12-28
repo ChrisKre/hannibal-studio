@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says he could not find out whether Scipio's surname Africanus came first from his soldiers, from the people or from his friends' flattery; he was certainly the first general to be known by the name of a people he had defeated",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "livy-latin-30-45",
+      "words": "africani cognomen militaris prius favor an popularis aura celebraverit an"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "coeptum ab adsentatione familiari sit parum compertum habeo"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "primus certe"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "nomine victae ab se gentis est nobilitatus"
+    }
+  ],
+  "hook": "Scipio becomes Africanus, and Livy cannot say who began it",
+  "status": "compared",
+  "compared": {
+    "hash": "e06d8f20db716d423bbce01d85a28dbf0b71f55db9813e6d3042906d2873ad0e"
+  }
+}
