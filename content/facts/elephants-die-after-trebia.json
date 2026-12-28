@@ -9,6 +9,9 @@
   ],
   "status": "compared",
   "hook": "Of all the elephants, one is left alive",
+  "disputed_by": [
+    "livy-elephants-after-the-trebia"
+  ],
   "compared": {
     "hash": "f7333ef959bd0c82550481ea9020d3733ecff0ab581caab13f6a9dd158dceda1"
   }

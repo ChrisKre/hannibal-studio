@@ -6,13 +6,15 @@
  *   runs where it runs, in degrees. Any campaign may use any line: a Caesar campaign takes the Rhône as it is.
  * - `data/map/realms/CAMPAIGN.json`: the campaign's areas. Each area is an outline of pieces (a border line, forwards or
  *   backwards, with the edge kind of that stretch; or free points, which run through the sea and are cut by the coast)
- *   or a round town land; the side it belongs to, ruled or allied, a span of years, its facts and why.
+ *   or a round town land; how it stood at the beginning of the story, and why it is drawn so. Who holds it later is
+ *   what the events say (world.ts).
  *
- * `placeRealms` turns both into stage metres for one year: each area's ring and its stretches of land border, a
+ * `placeRealms` turns both into stage metres for the areas somebody holds then: each area's ring and its stretches of land border, a
  * river line snapped to the stage's own drawn river so that border and river agree. Shared by Node (tests, checks)
- * and the page (served under /geo/): plain code, no imports but the projection.
+ * and the page (served under /geo/): plain code, no imports but its neighbours.
  */
 import { forward, type Projection } from "./projection.ts";
+import type { Begins, Held } from "./world.ts";
 
 export type Edge = "firm" | "approximate" | "disputed";
 export const EDGES: readonly Edge[] = ["firm", "approximate", "disputed"];
@@ -36,36 +38,25 @@ export type Piece = { line: string; reverse?: boolean; edge: Edge; why?: string 
 
 export interface RealmArea {
   id: string;
-  /** The realm (a key of the file's `sides`). */
-  side: string;
-  kind: "ruled" | "allied";
-  /** Years BC: from the earlier (larger) year, to the later one; no `to` while it lasts. */
-  from: string;
-  to?: string;
-  facts: string[];
+  /** What the studio calls it on screen. */
+  name?: string;
+  /** Who held it at the beginning of the story, before any event changed it; absent when nobody the map colours did. */
+  begins?: Begins;
+  /** Why the shape is drawn so: no ancient writer draws a border. */
   why: string;
+  /** What no fact says yet about who held it later: the preview names it, so that no colour looks surer than it is. */
+  open?: string;
   /** The outline, in order round the area. */
   outline?: Piece[];
   /** Or a round town land: its centre, its radius in km, and the edge kind of its rim. */
   round?: { at: LonLat; km: number; edge: Edge };
 }
-/** A realm's name, written into its plates while it holds ground. */
-export interface RealmName {
-  side: string;
-  text: string;
-  at: LonLat;
-  /** Height in layout units, and the angle in degrees clockwise. */
-  size: number;
-  rotate?: number;
-  from: string;
-  to?: string;
-}
 export interface RealmFile {
   campaign: string;
   /** Each realm's side, whose colour it takes (data/block-style.json, `sides`). */
   sides: Record<string, string>;
+  /** Where two areas overlap, the later one in the list lies on top. */
   areas: RealmArea[];
-  names?: RealmName[];
 }
 
 /** A stretch of land border, in stage metres, with how sure it is. */
@@ -75,6 +66,9 @@ export interface Stretch {
 }
 export interface PlacedArea {
   area: RealmArea;
+  /** The realm that holds it (a key of the file's `sides`), and how. */
+  side: string;
+  kind: "ruled" | "allied";
   /** The closed ring, stage metres. */
   ring: Xy[];
   /** The stretches drawn as border (the outline's lines; free points through the sea are not). */
@@ -83,9 +77,6 @@ export interface PlacedArea {
 export interface RiverLines {
   lines: { points: Xy[] }[];
 }
-
-/** Whether something with a span of years BC holds in a year. */
-export const holds = (a: { from: string; to?: string }, year: number) => Number(a.from) >= year && (a.to === undefined || year >= Number(a.to));
 
 /** How far a stretch's colour fades out, in km: a fact fixes a firm one; a reading fades, a dispute fades most. */
 export const FADE_KM: Record<Edge, number> = { firm: 0, approximate: 8, disputed: 24 };
@@ -202,8 +193,8 @@ export function snapToRiver(line: Xy[], rivers: RiverLines, maxM = 15000, joinM 
   return out;
 }
 
-/** The areas of a year in stage metres. Lines that follow a river are snapped to `rivers` when it is given. */
-export function placeRealms(file: RealmFile, borders: Borders, projection: Projection, year: number, rivers?: RiverLines): PlacedArea[] {
+/** The areas held (`held`, by area id, from world.ts) in stage metres. Lines that follow a river are snapped to `rivers` when it is given. */
+export function placeRealms(file: RealmFile, borders: Borders, projection: Projection, held: Record<string, Held>, rivers?: RiverLines): PlacedArea[] {
   const byId = new Map(borders.lines.map((l) => [l.id, l]));
   const xy = (p: LonLat): Xy => forward(projection, p[0], p[1]);
   const lineXy = new Map<string, Xy[]>();
@@ -218,13 +209,17 @@ export function placeRealms(file: RealmFile, borders: Borders, projection: Proje
     return lineXy.get(id)!;
   };
   const out: PlacedArea[] = [];
-  for (const a of file.areas.filter((q) => holds(q, year))) {
+  for (const a of file.areas) {
+    const now = held[a.id];
+    // Land of a holder without a colour of its own stays bare.
+    if (!now || !file.sides[now.holder]) continue;
+    const by = { area: a, side: now.holder, kind: now.kind };
     if (a.round) {
       const [lon, lat] = a.round.at;
       const dLat = a.round.km / 111.2;
       const dLon = dLat / Math.cos((lat * Math.PI) / 180);
       const ring = Array.from({ length: 48 }, (_, i) => xy([lon + dLon * Math.cos((i / 48) * 2 * Math.PI), lat + dLat * Math.sin((i / 48) * 2 * Math.PI)]));
-      out.push({ area: a, ring, stretches: [{ points: [...ring, ring[0]!], edge: a.round.edge }] });
+      out.push({ ...by, ring, stretches: [{ points: [...ring, ring[0]!], edge: a.round.edge }] });
       continue;
     }
     const ring: Xy[] = [];
@@ -238,12 +233,12 @@ export function placeRealms(file: RealmFile, borders: Borders, projection: Proje
         stretches.push({ points: pts, edge: piece.edge });
       }
     }
-    out.push({ area: a, ring, stretches });
+    out.push({ ...by, ring, stretches });
   }
   return out;
 }
 
-/** What is wrong with a realm file against the border lines: unknown lines, sides, kinds, edges, spans. Empty if nothing. */
+/** What is wrong with a realm file against the border lines: unknown lines, sides, kinds, edges. Empty if nothing. */
 export function realmProblems(file: RealmFile, borders: Borders): string[] {
   const out: string[] = [];
   const lines = new Set(borders.lines.map((l) => l.id));
@@ -255,9 +250,11 @@ export function realmProblems(file: RealmFile, borders: Borders): string[] {
   for (const a of file.areas) {
     if (ids.has(a.id)) out.push(`${a.id}: twice`);
     ids.add(a.id);
-    if (!file.sides[a.side]) out.push(`${a.id}: side ${a.side} not in sides`);
-    if (!["ruled", "allied"].includes(a.kind)) out.push(`${a.id}: kind ${a.kind}`);
-    if (!/^\d+$/.test(a.from) || (a.to !== undefined && Number(a.to) > Number(a.from))) out.push(`${a.id}: years`);
+    if (a.begins) {
+      if (!file.sides[a.begins.holder]) out.push(`${a.id}: side ${a.begins.holder} not in sides`);
+      if (a.begins.kind && !["ruled", "allied"].includes(a.begins.kind)) out.push(`${a.id}: kind ${a.begins.kind}`);
+      if (!a.begins.facts?.length && !a.begins.assume) out.push(`${a.id}: the beginning names its facts, or says in "assume" why it is shown so`);
+    }
     if (a.why.length < 20) out.push(`${a.id}: say why the shape is drawn so`);
     if (!!a.round === !!a.outline) out.push(`${a.id}: an outline or a round, not both`);
     if (a.round && !EDGES.includes(a.round.edge)) out.push(`${a.id}: edge`);
@@ -267,6 +264,5 @@ export function realmProblems(file: RealmFile, borders: Borders): string[] {
       if (!EDGES.includes(p.edge)) out.push(`${a.id}: edge of ${p.line}`);
     }
   }
-  for (const n of file.names ?? []) if (!file.sides[n.side]) out.push(`name ${n.text}: side ${n.side}`);
   return out;
 }

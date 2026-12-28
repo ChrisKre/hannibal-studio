@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy say Hannibal's soldiers meanwhile ate in camp, rubbed themselves with oil by the fires and went out once the Romans were across the river, while the Romans came out of water that reached their breasts, cold and hungry; Livy adds that Hannibal's men had eaten at leisure and came fresh to the fight, while the Romans could hardly hold their weapons",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-72",
+      "words": "οἱ δὲ Καρχηδόνιοι κατὰ σκηνὰς βεβρωκότες καὶ πεπωκότες καὶ τοὺς ἵππους ἡτοιμακότες ἠλείφοντο καὶ καθωπλίζοντο περὶ τὰ πυρὰ πάντες"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "μόλις ἕως τῶν μασθῶν οἱ πεζοὶ βαπτιζόμενοι διέβαινον"
+    },
+    {
+      "source": "polybius-shuckburgh-3-72",
+      "words": "they were in a wretched state from the cold and want of food as the day wore on"
+    },
+    {
+      "source": "livy-latin-21-54",
+      "words": "ut vix armorum tenendorum potentia essent"
+    },
+    {
+      "source": "livy-latin-21-55",
+      "words": "ignibus ante tentoria factis oleoque per manipulos, ut mollirent artus, misso et cibo per otium capto"
+    },
+    {
+      "source": "livy-latin-21-55",
+      "words": "recentes"
+    }
+  ],
+  "hook": "On one side fire, oil and food; on the other wet, frozen, hungry men",
+  "status": "compared",
+  "compared": {
+    "hash": "3d14373faad924dcb708fb0b17ce0464e523ac1f08237791406911ef55de7a33"
+  }
+}

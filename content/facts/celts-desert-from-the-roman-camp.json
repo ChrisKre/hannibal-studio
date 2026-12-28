@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy say that in the night Celts (Gauls) serving in the Roman camp attacked the Romans and went over to Hannibal, about two thousand foot and two hundred horse (Polybius: a little under two hundred); Polybius says they fell on the Romans camped nearest them towards morning and cut off the heads of the dead, Livy that they killed the guards at the gates; Hannibal sent them home to win over their peoples",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-67",
+      "words": "περὶ τὴν ἑωθινὴν φυλακὴν ἐπιτίθενται τοῖς σύνεγγυς τῶν Ῥωμαίων παραστρατοπεδεύουσι"
+    },
+    {
+      "source": "polybius-greek-3-67",
+      "words": "τὰς κεφαλὰς ἀποτεμόντες τῶν τεθνεώτων ἀπεχώρουν πρὸς τοὺς Καρχηδονίους, ὄντες πεζοὶ μὲν εἰς δισχιλίους, ἱππεῖς δὲ μικρῷ λείποντες διακοσίων"
+    },
+    {
+      "source": "polybius-shuckburgh-3-67",
+      "words": "sent them to their several cities, to declare to their compatriots what they had done"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "ab auxiliaribus Gallis facta est"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "ad duo milia peditum et ducenti equites vigilibus ad portas trucidatis ad Hannibalem transfugiunt"
+    },
+    {
+      "source": "livy-latin-21-48",
+      "words": "in civitates quemque suas ad sollicitandos popularium animos dimisit"
+    }
+  ],
+  "hook": "Two thousand men change sides in one night, from inside the Roman camp",
+  "status": "compared",
+  "compared": {
+    "hash": "4329812599ca91a14c426d7816635869620cf8e34b4b32dbc3947c93e6111eee"
+  }
+}

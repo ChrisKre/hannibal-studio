@@ -1,0 +1,9 @@
+{
+  "fact": "livy-coelius-ligurian-slave",
+  "hash": "8dede10e2e34c2db7b788e99e36ab363ccaff242db14c61b5b78065b3133bf85",
+  "verdict": "supported",
+  "reason": "Livy 21.46 [10] gives Coelius's Ligurian slave and Livy's own preference for the son with both reasons; 21.46 [3]-[6] and 21.47 [1] make it a cavalry fight and the first battle with Hannibal.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

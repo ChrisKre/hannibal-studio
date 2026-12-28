@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Sempronius knew what had happened but wanted to hide it from Rome as far as he could, and sent word that a battle had been fought and the storm had taken the victory from them; Rome believed it at first, then learned that the Carthaginians held the Roman camp (so Shuckburgh; the Greek can also mean their own), that all the Celts had gone over to them, and that the Roman troops had gathered in the towns and were being supplied from the sea up the Padus",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-75",
+      "words": "ἔπεμψε τοὺς ἀπαγγελοῦντας ὅτι μάχης γενομένης τὴν νίκην αὐτῶν ὁ χειμὼν ἀφείλετο"
+    },
+    {
+      "source": "polybius-greek-3-75",
+      "words": "τοὺς Κελτοὺς πάντας ἀπονενευκέναι πρὸς τὴν ἐκείνων φιλίαν"
+    },
+    {
+      "source": "polybius-greek-3-75",
+      "words": "χορηγεῖσθαι δὲ τοῖς ἀναγκαίοις ἐκ θαλάττης ἀνὰ τὸν Πάδον ποταμόν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-75",
+      "words": "wishing to conceal its extent as well as he could from the people at home"
+    }
+  ],
+  "hook": "The first report to Rome: we would have won, but for the weather",
+  "status": "compared",
+  "compared": {
+    "hash": "2080181bc3b427463eb6e8bafd1ec20f0ec9e71891e8832f82afb10caee89aa8"
+  }
+}

@@ -21,6 +21,7 @@
  *   pick PICKS.json                                the owner's picks from a set, applied as one batch (#302)
  *   changes [--json]                               what changed in the session, object by object, and who (#259)
  *   reject SCENE:OBJECT…                           those objects back as the session began (#259)
+ *   notes [--json]                                 the owner's notes that wait for the agent (content/notes/)
  *   corrections [--why TEXT] [--dry]               the owner's corrections in this session, added to each brief's
  *                                                  content/corrections/BRIEF.json (on keep, #260)
  *
@@ -225,6 +226,13 @@ export async function studioCommand(root: string, given: string[]): Promise<numb
         if (!xs.length) console.log("Nothing changed in this session.");
       }
       return lockErrors(xs).length ? 1 : 0;
+    }
+    if (sub === "notes") {
+      const { allNotes, noteLines } = await import("./notes.ts");
+      const books = allNotes(root);
+      if (flag(args, "--json")) console.log(JSON.stringify(books, null, 1));
+      else print(noteLines(books));
+      return 0;
     }
     if (sub === "corrections") {
       const why = option(args, "--why");

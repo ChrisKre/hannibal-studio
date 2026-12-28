@@ -22,5 +22,14 @@
   },
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "melita",
+      "holder": "rome",
+      "facts": [
+        "melita-handed-over"
+      ]
+    }
   ]
 }

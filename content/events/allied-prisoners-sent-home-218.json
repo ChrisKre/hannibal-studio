@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal sends the allied prisoners of the Trebia home",
+  "facts": [
+    "allies-freed-in-winter-quarters"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "217-03",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "trebia-battle"
+  ],
+  "before": [
+    "through-the-marshes"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

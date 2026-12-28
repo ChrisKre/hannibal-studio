@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Boii came to Hannibal and brought him the three Romans sent out to distribute the land, whom they had seized at the start of the war; he made a sworn friendship and alliance with them and gave the three men back to them, so that they could get their own hostages returned from the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-67",
+      "words": "τῶν Βοίων παραγεγονότων καὶ τοὺς τρεῖς ἄνδρας ἐγχειριζόντων αὐτῷ τοὺς ἐπὶ τὴν διάδοσιν τῆς χώρας ὑπὸ Ῥωμαίων ἐξαπεσταλμένους"
+    },
+    {
+      "source": "polybius-greek-3-67",
+      "words": "ὑπὲρ μὲν τῆς φιλίας καὶ συμμαχίας ἔθετο πρὸς τοὺς παρόντας πίστεις"
+    },
+    {
+      "source": "polybius-shuckburgh-3-67",
+      "words": "he handed them back their prisoners, bidding them keep them safe, in order to get back their own hostages from Rome"
+    }
+  ],
+  "hook": "The Boii bring three captured Roman officials as their gift to the alliance",
+  "status": "compared",
+  "compared": {
+    "hash": "c9857f84c3c36e1013e13b3bd64c830b9a47009c46519715485a8f3d1706a18a"
+  }
+}

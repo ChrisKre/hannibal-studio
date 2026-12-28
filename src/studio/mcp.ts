@@ -10,6 +10,7 @@ import { createInterface } from "node:readline";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Studio } from "./journal.ts";
+import { allNotes, noteLines } from "./notes.ts";
 import { type Op } from "./ops.ts";
 import { applyBatch, checkScenes, clip, historyLines, inspect, listScenes, readiness, stills } from "./tools.ts";
 
@@ -32,6 +33,7 @@ export const TOOLS = [
   { name: "undo", description: "Takes the last batch back.", inputSchema: { type: "object", properties: {} } },
   { name: "ready", description: "Whether a scene may go to the owner: what to fix first (check, pace, ground, colour) and what he should know.", inputSchema: { type: "object", properties: { scene: str("Scene id") }, required: ["scene"] } },
   { name: "check", description: "The project's checks for these scenes.", inputSchema: { type: "object", properties: { scenes: { type: "array", items: { type: "string" } } }, required: ["scenes"] } },
+  { name: "notes", description: "The owner's notes that wait for the agent, on scenes and on the campaign map, and what he chose to see of cities.", inputSchema: { type: "object", properties: {} } },
   { name: "still", description: "Stills of a scene at these seconds (as the film draws them), as files in renders/studio/.", inputSchema: { type: "object", properties: { scene: str("Scene id"), seconds: { type: "array", items: { type: "number" } } }, required: ["scene", "seconds"] } },
   { name: "clip", description: "A short low-resolution clip from one second to another: frames and, where ffmpeg is, an mp4.", inputSchema: { type: "object", properties: { scene: str("Scene id"), from: num("Start, seconds"), to: num("End, seconds"), fps: num("Frames a second, 6 unless said") }, required: ["scene", "from", "to"] } },
 ];
@@ -57,6 +59,8 @@ export async function callTool(root: string, name: string, a: Args): Promise<str
     }
     case "ready":
       return JSON.stringify(readiness(root, String(a.scene)), null, 1);
+    case "notes":
+      return noteLines(allNotes(root)).join("\n");
     case "check":
       return JSON.stringify(checkScenes(root, a.scenes as string[]), null, 1);
     case "still":

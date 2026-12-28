@@ -1,0 +1,55 @@
+{
+  "claim": "Polybius and Livy say that in the cavalry fight that Livy calls the first battle with Hannibal the Roman javelin men fled back through their own horsemen almost at once (Polybius: before they had thrown their first javelin), that the horsemen then fought for a long time without a decision, many of them on foot, until the Numidians rode round and appeared behind the Romans; in Polybius the Romans then broke and fled, most of them scattered, some in a body round their commander; in Livy the consul was wounded and horsemen closed round him and brought him back to the camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-65",
+      "words": "ὥστε τοὺς ἀκοντιστὰς μὴ φθάσαι τὸ πρῶτον ἐκβαλόντας βέλος"
+    },
+    {
+      "source": "polybius-greek-3-65",
+      "words": "ἐπὶ πολὺν χρόνον ἐποίουν ἰσόρροπον τὸν κίνδυνον"
+    },
+    {
+      "source": "polybius-greek-3-65",
+      "words": "οἱ μὲν πολλοὶ σποράδες, τινὲς δὲ περὶ τὸν ἡγεμόνα συστραφέντες"
+    },
+    {
+      "source": "polybius-shuckburgh-3-65",
+      "words": "a great many men dismounting on the actual field, there was a mixed fight of horse and foot"
+    },
+    {
+      "source": "polybius-shuckburgh-3-65",
+      "words": "finding themselves charged on the rear by the Numidians, broke into flight"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "vixdum clamore sublato iaculatores fugerunt inter subsidia ad secundam aciem"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "iam magna ex parte ad pedes pugna venerat"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "circumvecti paulum ab tergo se ostenderunt"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "alius confertus equitatus consulem in medium acceptum"
+    },
+    {
+      "source": "livy-latin-21-47",
+      "words": "hoc primum cum Hannibale proelium fuit"
+    },
+    {
+      "source": "livy-latin-21-46",
+      "words": "in castra nusquam trepide neque effuse cedendo reduxit"
+    }
+  ],
+  "hook": "The Numidians decide the first battle with Hannibal: they come round behind the Romans",
+  "status": "compared",
+  "compared": {
+    "hash": "ec42788361b435136634b84bd27f86aa4bd2bacf47659e4635f08d17a62f5643"
+  }
+}

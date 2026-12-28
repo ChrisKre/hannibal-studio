@@ -60,6 +60,12 @@
       "follows": "line",
       "points": [[8.75, 36.95], [8.6, 36.3], [8.4, 35.7], [9.0, 35.2], [10.2, 34.9]],
       "why": "Where Carthage's land in Africa met the Numidian kingdoms: disputed between modern maps (the Tusca river, the Fossa Regia of later times, Theveste further west); drawn as a core."
+    },
+    {
+      "id": "italy-gone-over-edge",
+      "follows": "line",
+      "points": [[14.75, 40.62], [14.62, 40.88], [14.2, 40.98], [14.08, 41.17], [14.45, 41.33], [14.9, 41.42], [15.25, 41.3], [15.55, 41.02], [16.05, 40.82], [16.6, 40.62], [17.0, 40.45]],
+      "why": "The inland edge of the peoples who went over after Cannae (fact livy-peoples-who-went-over): Capua's land, the Hirpini and southern Samnium, Lucania down to the gulf of Tarentum. Drawn by us round the countries common modern maps give these peoples; no source draws it."
     }
   ]
 }

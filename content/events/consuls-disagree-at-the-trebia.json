@@ -1,0 +1,32 @@
+{
+  "title": "Scipio wants to wait, Sempronius wants to fight",
+  "facts": [
+    "scipio-advises-against-battle",
+    "sempronius-wants-the-glory",
+    "hannibal-wants-battle-at-the-trebia",
+    "goldsworthy-scipio-advice-doubted",
+    "goldsworthy-sempronius-reasonable"
+  ],
+  "who": [
+    "sempronius",
+    "publius-scipio",
+    "hannibal"
+  ],
+  "where": {
+    "place": "trebia",
+    "sure": "guessed"
+  },
+  "when": {
+    "date": {
+      "from": "218-12",
+      "to": "218-12",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "fight-over-the-plunder"
+  ],
+  "before": [
+    "trebia-battle"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "claim": "Livy says Sempronius at once put his army on ships and sent it by the upper sea to Ariminum, gave his legate Sextus Pomponius twenty-five warships to guard the land of Vibo and the coast of Italy, settled affairs in Sicily, and himself followed the coast of Italy with ten ships to Ariminum, from where he marched with his army to the Trebia and joined his colleague",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-51",
+      "words": "exercitum extemplo in naves impositum Ariminum mari supero misit"
+    },
+    {
+      "source": "livy-latin-21-51",
+      "words": "ipse compositis Siciliae rebus decem navibus oram Italiae legens Ariminum pervenit"
+    },
+    {
+      "source": "livy-latin-21-51",
+      "words": "inde cum exercitu suo profectus ad Trebiam flumen conlegae coniungitur"
+    },
+    {
+      "source": "livy-spillan-21-51",
+      "words": "to Sextus Pomponius, his lieutenant-general, with twenty-five ships of war"
+    }
+  ],
+  "hook": "Livy: the army travels by ship, not on foot",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-sempronius-forty-days"
+  ],
+  "compared": {
+    "hash": "e3b80cc3e2b85afc53678198830d5e6630883b0453ca07b2ad73c5e089a5f905"
+  }
+}

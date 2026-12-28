@@ -24,5 +24,15 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "hiero-syracuse",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "hiero-friend-and-ally"
+      ]
+    }
   ]
 }

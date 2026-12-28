@@ -289,6 +289,209 @@
       ],
       "covered": [],
       "note": "Read with the Latin. The variant with Numerius Decimius is a rival of Livy's main account and of Polybius 3.102 (minucius-attacks-foragers)."
+    },
+    "21.39": {
+      "date": "2026-12-28",
+      "hash": "208160ecdcd67b0c0566fad2a0f6a6c4a25bf58aa5eddbc1a8ab99684e971d4a",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.40": {
+      "date": "2026-12-28",
+      "hash": "693448d394d2604e768ac520cf8e994442307afc015b039a18f8b09772cb713d",
+      "facts": [],
+      "covered": [],
+      "note": "Scipio's speech, read with the Latin. No fact written."
+    },
+    "21.41": {
+      "date": "2026-12-28",
+      "hash": "d873c6c0179906bbc12ff928700e670d183f53b77d3746704e8393c47c371578",
+      "facts": [],
+      "covered": [],
+      "note": "Scipio's speech, read with the Latin. No fact written."
+    },
+    "21.42": {
+      "date": "2026-12-28",
+      "hash": "391a54c02095d1e73f23be55ae0a1cc30a984294d435625a430d83250b8f2204",
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.43": {
+      "date": "2026-12-28",
+      "hash": "0fe83348dd63fd8ba6bccd2732b921a54e6c00db3f32f9ecbeb9010655128ee2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.44": {
+      "date": "2026-12-28",
+      "hash": "4e1ac3e6ff693d1f3ef9b94375174b69d45062e8c9c5fa090e504c68cd4a4468",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.45": {
+      "date": "2026-12-28",
+      "hash": "8e41274cfb0bee4154b00e6bd75f6564487e28e92a539fa94fc02bc91f26ee41",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.46": {
+      "date": "2026-12-28",
+      "hash": "b7632313dacb75de260edbb8e9acb16ce9c32de99e029c73dae86e6bb3a9c468",
+      "facts": [
+        "livy-coelius-ligurian-slave",
+        "ticinus-numidians-behind"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.47": {
+      "date": "2026-12-28",
+      "hash": "80ba2cbf9a9e2e4b7993739563613b855bca809ebf50b828af1c124710ab7e81",
+      "facts": [
+        "hannibal-bridges-the-po",
+        "livy-coelius-elephants-in-the-po",
+        "livy-coelius-ligurian-slave",
+        "livy-six-hundred-at-the-po",
+        "livy-ticinus-lesson",
+        "ticinus-numidians-behind"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.48": {
+      "date": "2026-12-28",
+      "hash": "a5717915dcdc2cdce5d8a44764d73f65e3d6b5a56de9b9948be379790fda81a4",
+      "facts": [
+        "celts-desert-from-the-roman-camp",
+        "clastidium-betrayed",
+        "scipio-moves-to-the-trebia"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.49": {
+      "date": "2026-12-28",
+      "hash": "fd06f419c4e2941ba175d44a3c719320d3f2e0439c3671c571c8c8a93b7428ba",
+      "facts": [],
+      "covered": [
+        "livy-messana-and-lilybaeum-ports",
+        "sicily-a-praetors-province"
+      ],
+      "note": "The sea fight off Lilybaeum, read with the Latin."
+    },
+    "21.50": {
+      "date": "2026-12-28",
+      "hash": "10f9fd59e8813dad22eabf47ea22b8d3e6d7276ba4f46c3be5321c847247f1ee",
+      "facts": [],
+      "covered": [
+        "hiero-pledges-help-218"
+      ],
+      "note": "The sea fight off Lilybaeum, read with the Latin."
+    },
+    "21.51": {
+      "date": "2026-12-28",
+      "hash": "5f5185dc1288b554f8a345bdd36f31b7b8f393e7be5578e538ceadeb02cdbff0",
+      "facts": [
+        "livy-sempronius-by-sea",
+        "sempronius-recalled"
+      ],
+      "covered": [
+        "melita-handed-over"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.52": {
+      "date": "2026-12-28",
+      "hash": "4defe497554aaa9c56efd31088e3165f3385cc9e1da325df60e7ab5db8f36081",
+      "facts": [
+        "gauls-by-the-trebia-raided",
+        "scipio-advises-against-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.53": {
+      "date": "2026-12-28",
+      "hash": "4db999715a2046d8da794b3bcb4988b0914338ef79c168f3bee7739685746aec",
+      "facts": [
+        "hannibal-wants-battle-at-the-trebia",
+        "scipio-advises-against-battle",
+        "sempronius-wants-the-glory"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.54": {
+      "date": "2026-12-28",
+      "hash": "68863aef24afcde4ed825ad862d04580721f329162a494f42d49e852ec807cb2",
+      "facts": [
+        "carthaginians-warm-and-fed",
+        "mago-hidden-by-the-stream",
+        "numidians-lure-the-romans-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.55": {
+      "date": "2026-12-28",
+      "hash": "7710dbcf6d8b0cc8bf58aa46de6ddf636d26bcc1e5d5f919f193278c9513fb75",
+      "facts": [
+        "carthaginians-warm-and-fed",
+        "livy-trebia-roman-numbers",
+        "livy-velites-turn-the-elephants",
+        "trebia-punic-numbers"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.56": {
+      "date": "2026-12-28",
+      "hash": "8f68db61123290a5bc1f706c4f43e5c8fcabb022077cdb5aa3d89fcead25421c",
+      "facts": [
+        "livy-elephants-after-the-trebia",
+        "livy-romans-to-placentia-and-cremona",
+        "livy-velites-turn-the-elephants"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.57": {
+      "date": "2026-12-28",
+      "hash": "3fb0895dbfdfd48f82356d65adbdb86b57927cbdcae2e793f79675cbafac45af",
+      "facts": [
+        "livy-hannibal-wounded-near-placentia",
+        "livy-terror-at-rome-after-the-trebia",
+        "livy-victumulae-sacked"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.58": {
+      "date": "2026-12-28",
+      "hash": "1471084cb093ef5d6408d4057aeb7f25e96433d493c598a78258f6dd49f174e3",
+      "facts": [
+        "livy-elephants-after-the-trebia",
+        "livy-storm-on-the-apennines"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.59": {
+      "date": "2026-12-28",
+      "hash": "f3a413ab4696d6ab2ce5b6fa017bf8c3929d118863877adff98717fc75458bb1",
+      "facts": [
+        "livy-drawn-battle-near-placentia",
+        "livy-storm-on-the-apennines"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

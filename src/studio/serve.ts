@@ -23,6 +23,9 @@
  *   POST /session/discard[?force=1] every touched scene back as it began; refused (409) when one changed from outside
  *   POST /session/keep             the branch edit/SCENE-DATE, pushed, and the pull request
  *   POST /still?scene=&t=          a still, as `npm run scene -- stills`
+ *   GET  /notes?in=                the notes for the agent of "scenes/ID" or "map/campaign"; POST a step (note-format.ts),
+ *                                  {send:true} hands them in as a pull request
+ *   GET  /?map                     the campaign map over time (src/web/world.ts)
  *   GET  /sound/plan|stem?scene=   the scene's sound: plan, and a stem per track as WAV (#334, src/sound/serve.ts)
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -41,6 +44,8 @@ import { getThing } from "./inspect.ts";
 import { type Entry, NotYours, Studio } from "./journal.ts";
 import { checkScenes } from "./tools.ts";
 import { keep, type Run } from "./keep.ts";
+import { type NoteStep, noteStep } from "./note-format.ts";
+import { handIn, readNotes, writeNotes } from "./notes.ts";
 import { Refused } from "./ops.ts";
 import { openPage } from "../scene/open.ts";
 
@@ -257,6 +262,20 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
           throw e;
         }
         return send(res, 404, { refused: `no session action "${what}"` });
+      }
+      // Notes for the agent, and what the owner chose to see of cities (docs/features/scene-editor/formats.md).
+      if (url.pathname === "/notes") {
+        const where = url.searchParams.get("in") ?? "";
+        if (!/^(scenes|map)\/[\w-]+$/.test(where)) return send(res, 404, { refused: `no notes for "${where}"` });
+        if (req.method === "GET") return send(res, 200, { book: readNotes(root, where) });
+        try {
+          const step = JSON.parse((await body(req)).toString("utf8")) as NoteStep;
+          const book = noteStep(readNotes(root, where), step);
+          writeNotes(root, book);
+          return send(res, 200, { book, ...("send" in step ? { sent: handIn(root, where, opts.keep) } : {}) });
+        } catch (e) {
+          return send(res, 409, { refused: (e as Error).message });
+        }
       }
       // The scene's sound (#334): its plan and stems, rendered from the files as they are now.
       if (req.method === "GET" && soundRoute(root, url, res)) return;

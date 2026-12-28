@@ -1,0 +1,8 @@
+{
+  "event": "prisoners-duel-before-the-ticinus",
+  "hash": "8dc7d3eac70ba05c7ad9fa06344444606a7db6888f39ac49005685e35ffe74e8",
+  "verdict": "supported",
+  "reason": "Polybius 3.62 [3]-[10] and Livy 21.42 [1]-[4] tell the fight before the army; the date is marked guessed and nothing in the passages contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

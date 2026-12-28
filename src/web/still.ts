@@ -3,37 +3,19 @@
  * a scene would show it, without troops, and over it what the owner checks: the stage's marks and names with how sure
  * they are, and the derived saddle. Query: stage=ID, shots=a,b, light=day|evening|golden, realms=YEAR.
  */
-import { momentOf, type SceneFile, type Script } from "../scene/model.ts";
+import { momentOf } from "../scene/model.ts";
 import type { BlockView } from "./block-view.ts";
 import { drawFrame } from "./frame.ts";
 import { credit, type Stage, UNITS } from "./ground.ts";
-import { loadSceneFile, lookOf } from "./scene-load.ts";
+import { loadSceneFile, lookOf, quiet, type Shot } from "./scene-load.ts";
 
 type Ctx = CanvasRenderingContext2D;
-type Shot = { x: number; y: number; width: number };
 
 /** A stage names its own shots (data/map/STAGE.json); the Alps stage's are framed on the saddle derived from the heights. */
 function shotsOf(s: Stage): Record<string, Shot> {
   if (s.shots) return s.shots;
   const whole = { x: (s.box.west + s.box.east) / 2, y: (s.box.south + s.box.north) / 2, width: ((s.box.north - s.box.south) * 16) / 9 };
   return { stage: whole, ...(s.saddle ? { ascent: { x: s.saddle.x - 4500, y: s.saddle.y + 3500, width: 26000 }, pass: { x: s.saddle.x, y: s.saddle.y, width: 12000 } } : {}) };
-}
-
-/** The shot as a scene of one quiet second. */
-function sceneOf(stage: string, name: string, v: Shot, year: number | null): { file: SceneFile; script: Script } {
-  const file: SceneFile = {
-    format: 1,
-    title: `Map still ${name}`,
-    script: "still",
-    stage,
-    timing: { words_per_minute: 130, pause: 0, tail: 0, how: "a still of the map" },
-    time: [{ at: "still", light: "evening", hour: "keine", assume: "A map still shows no hour; evening is the look's own light." }],
-    camera: [{ at: "still", look: [v.x, v.y], width_km: v.width / 1000 }],
-    groups: [],
-    texts: [],
-    realms: year === null ? [] : [{ at: "still", seconds: 0, year }],
-  };
-  return { file, script: { title: file.title, beats: [{ id: "still", text: name, see: "the map" }] } };
 }
 
 const halo = "rgba(8, 8, 13, 0.75)";
@@ -111,7 +93,7 @@ async function main(): Promise<void> {
   for (const name of names) {
     const shot = shots[name];
     if (!shot) throw new Error(`no shot "${name}": ${Object.keys(shots).join(", ")}`);
-    const { file, script } = sceneOf(id, name, shot, year === null ? null : Number(year));
+    const { file, script } = quiet(id, name, shot, year === null ? null : Number(year));
     const { scene, assets } = await loadSceneFile(file, script, null, look, { still: 1 });
     drawFrame(ctx, assets, scene, momentOf(scene, 0), u);
     if (notes(ctx, assets.stage, assets.blocks, u)) credit(ctx, u, "Place positions from the Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, its contributors");

@@ -3,5 +3,11 @@
   "name": "Tarentum",
   "facts": [
     "roman-garrison-at-tarentum"
-  ]
+  ],
+  "begins": {
+    "holder": "rome",
+    "facts": [
+      "roman-garrison-at-tarentum"
+    ]
+  }
 }

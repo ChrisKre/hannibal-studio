@@ -1,8 +1,8 @@
 {
   "event": "ticinus-cavalry-fight",
-  "hash": "219d6cec709a07073feb330bcb8b711c3405f28aa92d77df4d28af6f0b9e9af1",
+  "hash": "362f1fa43a9caee1a2393b05251e67099aed9be6b5ee1cda3140838f4eb7084b",
   "verdict": "supported",
-  "reason": "Polybius 3.65 has both armies march along the Padus before the cavalry battle, and 10.3 says the father fought the cavalry engagement 'near the Padus', with the son's rescue. The guessed November–December 218 does not conflict with Goldsworthy p169, which dates the Ticinus battle to November 218.",
+  "reason": "Polybius 10.3 places the cavalry fight \"near the Padus\" with father and son present, 3.65 has both armies marching along that river and names the Numidians, Livy 21.47 [1] calls it the first battle with Hannibal, and the guessed date of November to December 218 is contradicted by no passage and fits the month given on Goldsworthy p169.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

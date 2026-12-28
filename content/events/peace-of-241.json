@@ -29,5 +29,16 @@
   "topics": [
     "allegiance",
     "treaty"
+  ],
+  "changes": [
+    {
+      "area": "sicily-province",
+      "holder": "rome",
+      "facts": [
+        "peace-of-lutatius-sicily",
+        "rome-holds-sicily-but-hieros-part",
+        "sicily-a-praetors-province"
+      ]
+    }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal, his wound hardly healed, went on to attack Victumulae, a trading post fortified by the Romans in the Gallic war and now full of country people who had fled there; a few of his men routed about thirty-five thousand people in no order; the place surrendered the next day, gave up its arms on command, and was then plundered as if taken by storm",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-57",
+      "words": "id emporium Romanis Gallico bello fuerat"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "ad triginta quinque milia hominum a paucis fusa"
+    },
+    {
+      "source": "livy-latin-21-57",
+      "words": "iussique arma tradere cum dicto paruissent, signum repente victoribus datur ut tamquam vi captam"
+    },
+    {
+      "source": "livy-spillan-21-57",
+      "words": "the terror created by the devastation of the enemy had driven together to it numbers from the country"
+    }
+  ],
+  "hook": "They give up their weapons as ordered; then the signal to plunder is given",
+  "status": "compared",
+  "compared": {
+    "hash": "defcc1ae47f8a62dbb6324202afeaabcd68988cbbf331bf909685507e249e19e"
+  }
+}

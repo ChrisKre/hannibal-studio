@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says the Carthaginian horse, far more numerous and fresh, drove back the Roman cavalry and laid the flanks of the infantry bare; the Numidians from the ambush then fell on the Roman centre from behind; at last both Roman wings, pressed by the elephants in front and by light troops all round, turned and were driven to the river behind them, while the men in the front of the centre broke through the Celts and part of the Libyans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-73",
+      "words": "ὡς ἂν τῷ πλήθει πολὺ διαφέροντες"
+    },
+    {
+      "source": "polybius-greek-3-73",
+      "words": "τῶν ἱππέων ὑποχωρησάντων καὶ ψιλωθέντων τῶν τῆς φάλαγγος κεράτων"
+    },
+    {
+      "source": "polybius-greek-3-74",
+      "words": "διαναστάντων τῶν ἐκ τῆς ἐνέδρας Νομάδων καὶ προσπεσόντων ἄφνω κατὰ νώτου τοῖς ἀγωνιζομένοις περὶ τὰ μέσα"
+    },
+    {
+      "source": "polybius-greek-3-74",
+      "words": "πιεζούμενα κατὰ πρόσωπον μὲν ὑπὸ τῶν θηρίων, πέριξ δὲ"
+    },
+    {
+      "source": "polybius-greek-3-74",
+      "words": "συνωθοῦντο κατὰ τὸν διωγμὸν πρὸς τὸν ὑποκείμενον ποταμόν"
+    },
+    {
+      "source": "polybius-greek-3-74",
+      "words": "ἐκράτησαν τῶν Κελτῶν καὶ μέρους τινὸς τῶν Λιβύων"
+    }
+  ],
+  "hook": "The wings go, the ambush opens, and the river is behind the Romans",
+  "status": "compared",
+  "compared": {
+    "hash": "23363fb1ceafa825264ecd55a52d16e8f4338187ab4943d0f1b22d5c4b41ad94"
+  }
+}

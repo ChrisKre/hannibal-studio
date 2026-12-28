@@ -23,5 +23,21 @@
   },
   "after": [
     "tarentum-taken-by-night"
+  ],
+  "changes": [
+    {
+      "place": "syracuse",
+      "holder": "rome",
+      "facts": [
+        "archimedes-killed"
+      ]
+    },
+    {
+      "area": "hiero-syracuse",
+      "holder": "rome",
+      "facts": [
+        "archimedes-killed"
+      ]
+    }
   ]
 }

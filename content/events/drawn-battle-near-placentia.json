@@ -1,0 +1,32 @@
+{
+  "title": "Livy: a drawn battle near Placentia",
+  "facts": [
+    "livy-drawn-battle-near-placentia",
+    "goldsworthy-winter-battle-invented"
+  ],
+  "who": [
+    "hannibal",
+    "sempronius"
+  ],
+  "where": {
+    "place": "placentia",
+    "sure": "stated",
+    "from": [
+      "livy-storm-on-the-apennines",
+      "livy-drawn-battle-near-placentia"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "217",
+      "to": "217",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "storm-on-the-apennines"
+  ],
+  "before": [
+    "through-the-marshes"
+  ]
+}

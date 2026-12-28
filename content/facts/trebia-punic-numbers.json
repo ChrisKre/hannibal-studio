@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hannibal had about eight thousand spearmen and Balearic slingers in front at the Trebia, then one line of about twenty thousand foot, Iberians, Celts and Libyans, more than ten thousand horse on the wings, the Celtic allies included, and the elephants divided in front of both wings; Livy also gives nearly eight thousand Balearic and light troops and ten thousand horse",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "polybius-greek-3-72",
+      "words": "προβαλόμενος ἐφεδρείαν τοὺς λογχοφόρους καὶ Βαλιαρεῖς, ὄντας εἰς ὀκτακισχιλίους"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "περὶ δισμυρίους ὄντας τὸν ἀριθμόν, Ἴβηρας καὶ Κελτοὺς καὶ Λίβυας"
+    },
+    {
+      "source": "polybius-greek-3-72",
+      "words": "πλείους ὄντας μυρίων σὺν τοῖς παρὰ τῶν Κελτῶν συμμάχοις, τὰ δὲ θηρία μερίσας πρὸ τῶν κεράτων"
+    },
+    {
+      "source": "livy-latin-21-55",
+      "words": "levem armaturam, octo ferme milia hominum"
+    },
+    {
+      "source": "livy-latin-21-55",
+      "words": "decem milia equitum"
+    }
+  ],
+  "hook": "Hannibal is far stronger on horseback than the Romans' four thousand",
+  "status": "compared",
+  "compared": {
+    "hash": "85eb7d4c2ba748de29822a3192e911861e5ed34e6b8d6b09dbb9b4b9e1cfecae"
+  }
+}

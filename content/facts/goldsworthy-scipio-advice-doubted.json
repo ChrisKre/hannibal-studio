@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy urges great caution about the story that the wounded Scipio argued against fighting at the Trebia: it may have been spread by the Scipios' own family, and Polybius, close to Scipio Aemilianus, was inclined to show that family's ancestors in a good light",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p175"
+    }
+  ],
+  "hook": "Who told us that Scipio was against it? Perhaps the Scipios",
+  "status": "compared",
+  "disputed_by": [
+    "scipio-advises-against-battle"
+  ],
+  "compared": {
+    "hash": "f02db7bbfdaf8c087f90350b4eb7b9d60fe9b778e49b11163a13acd50a5d5064"
+  }
+}

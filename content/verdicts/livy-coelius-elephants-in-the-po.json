@@ -1,0 +1,8 @@
+{
+  "fact": "livy-coelius-elephants-in-the-po",
+  "hash": "9ac52863ec71484ad302e9eb001a2211141a382347c67b5e02eb638c13b98f9c",
+  "verdict": "supported",
+  "reason": "Livy 21.47.4 reports all of this from Coelius, including Mago's immediate swim and the elephants in a row against the current; 21.47.5 says it would hardly convince those who know the river, and Livy argues against it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

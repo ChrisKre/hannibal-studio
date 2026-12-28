@@ -1,0 +1,8 @@
+{
+  "event": "storm-on-the-apennines",
+  "hash": "6e858f43fa38eb0552e56622133310c81e05f645dc9a13732bb90859848ed07f",
+  "verdict": "supported",
+  "reason": "Livy 21.58 [2]-[11] and 21.59 [1] give the storm and the return towards Placentia; the guessed 217 fits the first signs of spring.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

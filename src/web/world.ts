@@ -1,0 +1,495 @@
+/**
+ * The campaign map over time (`npm run studio`, /?map; #553): a slider over the story's events, and the map as it stands
+ * after each. Land and cities change only as the events say (src/map/world.ts); a city appears when the story first reaches
+ * it. A click says who holds a thing, since when and by which fact. The owner sets here what the viewer sees of a city, and
+ * leaves notes for the agent; who holds what stays with the facts. Rules: docs/features/campaign-map/README.md.
+ */
+import style from "../../data/block-style.json" with { type: "json" };
+import { forward, type Projection } from "../geo/projection.ts";
+import { type Held, historyOf, introducedAt, looksAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
+import type { RealmFile } from "../geo/realms.ts";
+import { held } from "../scene/block-ground.ts";
+import { CITIES, type Then } from "../scene/block-map.ts";
+import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
+import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
+import { drawFrame } from "./frame.ts";
+import { zoomed } from "./free-view.ts";
+import { type Stage, UNITS } from "./ground.ts";
+import { loadSceneFile, quiet } from "./scene-load.ts";
+import { serverStore, type Store } from "./world-store.ts";
+
+const CSS = `
+body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.45 system-ui,sans-serif;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) 370px;height:100dvh;overflow:hidden}
+#pane{display:grid;place-items:center;overflow:hidden;min-width:0;min-height:0;container-type:size}
+#map{position:relative;overflow:hidden;width:min(100cqw,100cqh*2.1);aspect-ratio:2.1}
+#map canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#map canvas.dragging{cursor:grabbing}
+#now{position:absolute;left:14px;top:12px;padding:8px 14px;background:#08080dc7;border-top:2px solid #8a6a3a;pointer-events:none;max-width:min(520px,70%)}
+#now b{display:block;font:700 24px/1.2 Cinzel,serif;color:#f1d79a}
+#tools{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+#wait{position:absolute;inset:0;display:grid;place-items:center;background:#1c140f;font:16px Georgia,serif}
+.pin{position:absolute;width:22px;height:22px;margin:-26px 0 0 -11px;padding:0;border-radius:11px 11px 11px 2px;transform:rotate(-45deg);background:#e08a2c;border:1px solid #24160c}
+.pin.done{background:#6f8f4a}
+.pin.on{outline:2px solid #fbf6e8}
+#time{grid-column:1;background:#2a1d15;border-top:1px solid #4a3426;padding:8px 14px 10px}
+#ticks{position:relative;height:42px;margin:0 8px}
+#ticks i{position:absolute;bottom:0;width:2px;height:7px;margin-left:-1px;background:#6b4c38}
+#ticks i.has{background:#a8977a;height:11px}
+#ticks button{position:absolute;bottom:0;width:10px;height:22px;margin-left:-5px;padding:0;border:0;border-radius:2px 2px 0 0;background-clip:content-box;box-shadow:inset 0 0 0 1px #eadcc0aa}
+#ticks span{position:absolute;top:0;font-size:11px;color:#a8977a;transform:translateX(-50%)}
+#slide{width:100%;margin:2px 0 6px;accent-color:#e0b070}
+#play{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#play output{color:#a8977a;font-size:13px}
+#side{grid-column:2;grid-row:1/3;overflow:auto;background:#24190f;border-left:1px solid #4a3426;padding:12px 16px 30px}
+#side h1{font:700 17px/1.3 Georgia,serif;margin:4px 0 6px;color:#f0d8a8}
+#side h2{font-size:12px;letter-spacing:.04em;margin:16px 0 4px;color:#c8a878}
+#side p{margin:4px 0}
+#side ul{margin:4px 0;padding:0;list-style:none}
+#side li{padding:5px 0;border-top:1px solid #3b2a1e}
+.dim{color:#a8977a;font-size:13px}
+.bad{color:#ff9a7a}
+.good{color:#c8e0a0}
+.dot{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px;border:1px solid #eadcc066}
+button,select,textarea{background:#4a3426;color:#eadcc0;border:1px solid #6b4c38;border-radius:3px;padding:5px 10px;font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button.main{background:#8a5a2b}
+button.link{background:none;border:0;padding:0;color:#e0b070;text-align:left;text-decoration:underline dotted}
+textarea{box-sizing:border-box;width:100%;min-height:74px;background:#1c140f;resize:vertical}
+:focus-visible{outline:2px solid #e0b070;outline-offset:1px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;align-items:center}
+a{color:#e0b070}
+@media(max-width:800px){body{grid-template:min(47.6vw,46dvh) auto minmax(0,1fr)/minmax(0,1fr)}#side{grid-column:1;grid-row:3;border-left:0;border-top:1px solid #4a3426}#now b{font-size:16px}#now{font-size:12px;left:0;top:0;padding:4px 8px;max-width:60%}#tools{top:auto;bottom:8px;right:auto;left:8px}#tools button{padding:3px 8px;font-size:12px}#ticks span.tight{display:none}#ticks i{width:1px}#ticks button{width:6px;margin-left:-3px}}
+`;
+
+type Kid = Node | string | null | false | undefined;
+const el = <K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Record<string, string> = {}, ...kids: Kid[]) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  e.append(...kids.filter((k): k is Node | string => !!k));
+  return e;
+};
+const button = (text: string, run: () => void, attrs: Record<string, string> = {}) => {
+  const b = el("button", { type: "button", ...attrs }, text);
+  b.addEventListener("click", run);
+  return b;
+};
+const json = async <T>(url: string): Promise<T> => {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return (await r.json()) as T;
+};
+
+const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+/** "216-08" as "August 216", "217" as "217". */
+const day = (d: string) => {
+  const [y, m, t] = d.split("-");
+  return `${t ? `${Number(t)}. ` : ""}${m ? `${MONTHS[Number(m) - 1]} ` : ""}${y}`;
+};
+export function when(s: Step | undefined): string {
+  if (!s) return "Vor dem Krieg";
+  if (!s.date) return "Tag unbekannt";
+  const { from, to } = s.date;
+  return `${day(from)}${to && to !== from ? ` bis ${day(to)}` : ""} v. Chr.`;
+}
+const LOOK_NAMES: Record<(typeof CITY_SHOWS)[number], string> = { hidden: "unsichtbar", visible: "sichtbar, ohne Namen", named: "mit Namen", lit: "im Licht", large: "groß und im Licht" };
+const lookOf = (how: string): CityLook => [0, 1, 2, 3].map((i) => (CITY_SHOWS.indexOf(how as "lit") > i ? 1 : 0)) as CityLook;
+const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago" };
+const KIND = { ruled: "", allied: ", als Verbündeter" };
+const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschickt", answered: "beantwortet", kept: "übernommen", refused: "verworfen" };
+const [CROSSING, STEP, HOLD] = [900, 900, 2400];
+
+export async function main(store: Store = serverStore()): Promise<void> {
+  document.head.append(el("style", {}, CSS));
+  document.title = "Karte im Lauf des Krieges";
+  const canvas = el("canvas");
+  const wait = el("div", { id: "wait" }, "Die Karte wird geladen …");
+  const nowBox = el("div", { id: "now" });
+  const pins = el("div");
+  const map = el("div", { id: "map" }, canvas, pins, nowBox, el("div", { id: "tools" }, button("Ganze Karte", () => ((view = whole()), draw())), button("+", () => near(-400), { "aria-label": "Näher heran" }), button("−", () => near(400), { "aria-label": "Weiter weg" }), button("Italien", () => ((view = { x: 1000000, y: -80000, mpu: 830 }), draw()))), wait);
+  const ticks = el("div", { id: "ticks" });
+  const slide = el("input", { id: "slide", type: "range", min: "-1", step: "1", "aria-label": "Zeit" });
+  const count = el("output");
+  const playing = button("Abspielen", () => (timer ? stop() : play()), { class: "main" });
+  const side = el("aside", { id: "side" });
+  const time = el("div", { id: "time" }, ticks, slide, el("div", { id: "play" }, button("◀◀ Änderung", () => jump(-1), { title: "Zur vorigen Änderung auf der Karte" }), button("◀", () => go(at - 1), { "aria-label": "Ein Ereignis zurück" }), playing, button("▶", () => go(at + 1), { "aria-label": "Ein Ereignis weiter" }), button("Änderung ▶▶", () => jump(1), { title: "Zur nächsten Änderung auf der Karte" }), count));
+  document.body.append(el("div", { id: "pane" }, map), side, time);
+  // Nothing answers before the map is there.
+  map.inert = time.inert = true;
+
+  const shot = { x: 0, y: 0, width: 2400000 };
+  const { file, script } = quiet("campaign", "karte", shot, 218);
+  const [{ scene, assets }, world, realms, facts, begun] = await Promise.all([
+    loadSceneFile(file, script, null, { light: "day" }, { still: 1 }),
+    json<World>("/world.json"),
+    json<RealmFile>("/data/realms/hannibal.json"),
+    json<Record<string, { claim: string; supported: boolean }>>("/facts.json"),
+    store.read(),
+  ]);
+  const { blocks } = assets;
+  const stage = assets.stage as Stage & { projection: Projection };
+  const base = momentOf(scene, 0);
+  let book: Notebook = begun;
+  const steps = world.steps;
+  const ids = CITIES.map((c) => c.id);
+  const labels = new Map((stage.places ?? []).map((p) => [p.id, p.label]));
+  const areas = new Map(realms.areas.map((a) => [a.id, a]));
+  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? id;
+  const colourOf = (holder: string) => style.sides[realms.sides[holder] as "rome"]?.top ?? style.campaign.city_free;
+  // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
+  const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
+  /** The view as the camera has it, kept inside the stage. */
+  const seen = () => held({ west: stage.box.west, north: stage.box.north, cell: stage.box.cell, w: stage.width, h: stage.height }, view, canvas.width, canvas.height);
+
+  let view = whole();
+  /** The event the map stands after; -1 before the first. */
+  let at = Math.max(-1, steps.findIndex((s) => s.id === new URLSearchParams(location.search).get("map")));
+  /** What is chosen: "places/ID", "areas/ID", a free "map" with its spot, or nothing. */
+  let chosen: { on: string; spot?: [number, number] } | null = null;
+  /** The text being written, kept while the panel is drawn anew. */
+  let writing = { id: "", text: "" };
+  let said: { text: string; bad?: boolean } | null = null;
+  let timer = 0;
+  let moving: { from: Then; looks: Record<string, CityLook>; began: number } | null = null;
+
+  /** The last event up to `i` that changes the map: the map after the events between two changes is one and the same. */
+  const mapAt = (i: number): Then => ({ after: steps.slice(0, i + 1).findLast((s) => s.changes?.length)?.id ?? null });
+  const stateNow = (): State => stateAfter(world, realms.areas, steps[at]?.id ?? null);
+  const showsNow = () => looksAt(world, ids, book.shows ?? [], at);
+  /** How each city stands on the screen now. */
+  const looksNow = () => Object.fromEntries(Object.entries(showsNow()).map(([c, how]) => [c, lookOf(how)]));
+  /** Whether an event changes the map or brings a city into it: a stop worth jumping to. */
+  const news = steps.map((s, i) => !!s.changes?.length || ids.some((c) => c !== "rome" && c !== "carthage" && introducedAt(world, c) === i));
+  const spotOf = (place: string): [number, number] | null => {
+    const p = stage.places?.find((q) => q.id === place);
+    const site = world.places[place]?.at;
+    return p ? [p.x, p.y] : site ? forward(stage.projection, ...site) : null;
+  };
+
+  // ---------- the picture
+  let looksShown = looksNow();
+  let due = false;
+  const draw = () => {
+    if (due) return;
+    due = true;
+    requestAnimationFrame(() => {
+      due = false;
+      paint();
+    });
+  };
+  function paint(): void {
+    const box = map.getBoundingClientRect();
+    const k = Math.min(devicePixelRatio, 1920 / Math.max(1, box.width));
+    const [w, h] = [Math.round(box.width * k), Math.round(box.height * k)];
+    if (w < 2 || h < 2) return;
+    if (canvas.width !== w || canvas.height !== h) [canvas.width, canvas.height] = [w, h];
+    const ctx = canvas.getContext("2d")!;
+    const u = Math.min(w, h) / UNITS;
+    const then = mapAt(at);
+    const to = looksNow();
+    const f = moving ? Math.min(1, (performance.now() - moving.began) / CROSSING) : 1;
+    const soft = f * f * (3 - 2 * f);
+    looksShown = moving ? Object.fromEntries(ids.map((c) => [c, to[c]!.map((v, i) => moving!.looks[c]![i]! + (v - moving!.looks[c]![i]!) * soft) as CityLook])) : to;
+    const from = moving && JSON.stringify(moving.from) !== JSON.stringify(then) ? { then: moving.from, u: soft } : undefined;
+    const m: Moment = { ...base, view, realms: { campaign: "hannibal", then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown };
+    drawFrame(ctx, assets, scene, m, u);
+    marks(ctx, u);
+    setPins(k);
+    if (f < 1) draw();
+    else moving = null;
+  }
+  /** Rings that are the preview's, not the film's: where the event happens, a siege (dashed), what is chosen (blue). */
+  function marks(ctx: CanvasRenderingContext2D, u: number): void {
+    const ring = (p: [number, number], r: number, colour: string, dash: number[] = []) => {
+      const [x, y] = blocks.px(p);
+      ctx.save();
+      ctx.setLineDash(dash.map((d) => d * u));
+      for (const [w, c] of [[5, "rgba(8, 8, 13, 0.75)"], [2.2, colour]] as const) {
+        ctx.lineWidth = w * u;
+        ctx.strokeStyle = c;
+        ctx.beginPath();
+        ctx.arc(x, y, r * u, 0, 7);
+        ctx.stroke();
+      }
+      ctx.restore();
+      return [x, y] as const;
+    };
+    const s = stateNow();
+    const place = steps[at]?.place;
+    for (const id of ids) {
+      if (looksShown[id]![0] < 0.5) continue;
+      if (s.places[id]?.besieged) ring(spotOf(id)!, 34, "#ff9a5a", [7, 5]);
+      else if (id === place || steps[at]?.changes?.some((c) => c.place === id)) ring(spotOf(id)!, 34, "#f1d79a");
+    }
+    const p = place && !ids.includes(place) ? spotOf(place) : null;
+    if (p) {
+      const [x, y] = ring(p, 9, "#f1d79a");
+      ctx.font = `700 ${13 * u}px Cinzel`;
+      ctx.textAlign = "center";
+      ctx.lineWidth = 3.4 * u;
+      ctx.strokeStyle = "rgba(12, 9, 10, 0.86)";
+      ctx.fillStyle = "#fbf6e8";
+      ctx.strokeText(nameOf(place!), x, y + 25 * u);
+      ctx.fillText(nameOf(place!), x, y + 25 * u);
+    }
+    const spot = chosen?.spot ?? (chosen?.on.startsWith("places/") ? spotOf(chosen.on.slice(7)) : null);
+    if (spot) ring(spot, chosen!.on === "map" ? 7 : 27, "#4aa0f0");
+  }
+  function setPins(k: number): void {
+    pins.replaceChildren(...book.notes.filter((n) => n.spot).map((n) => {
+      const [x, y] = blocks.px(n.spot!.at);
+      const b = button("", () => open(n), { class: `pin${n.state === "draft" || n.state === "sent" ? "" : " done"}${writing.id === n.id ? " on" : ""}`, title: n.text, "aria-label": `Notiz: ${n.text}` });
+      [b.style.left, b.style.top] = [`${x / k}px`, `${y / k}px`];
+      return b;
+    }));
+  }
+
+  // ---------- time
+  function go(i: number): void {
+    const to = Math.min(steps.length - 1, Math.max(-1, i));
+    if (to === at) return;
+    moving = matchMedia("(prefers-reduced-motion: reduce)").matches ? null : { from: mapAt(at), looks: looksShown, began: performance.now() };
+    at = to;
+    said = null;
+    draw();
+    show();
+  }
+  function jump(d: 1 | -1): void {
+    stop();
+    let i = at + d;
+    while (i >= 0 && i < steps.length && !news[i]) i += d;
+    if (i < steps.length) go(i);
+  }
+  function stop(): void {
+    clearTimeout(timer);
+    timer = 0;
+    playing.textContent = "Abspielen";
+  }
+  function play(): void {
+    if (at >= steps.length - 1) go(-1);
+    playing.textContent = "Anhalten";
+    const next = () => {
+      go(at + 1);
+      if (at >= steps.length - 1) return stop();
+      timer = window.setTimeout(next, news[at] ? HOLD : STEP);
+    };
+    timer = window.setTimeout(next, 300);
+  }
+  slide.max = String(steps.length - 1);
+  slide.addEventListener("input", () => (stop(), go(Number(slide.value))));
+  const share = (i: number) => `${((i + 1) / steps.length) * 100}%`;
+  let [written, roomy] = [-99, -99];
+  steps.forEach((s, i) => {
+    const year = Number.parseInt(s.date?.from ?? "");
+    if (year && !steps.slice(0, i).some((x) => Number.parseInt(x.date?.from ?? "") === year) && ((i - written) / steps.length) * 100 > 3.4) {
+      // On a narrow screen only the labels with room to spare stay.
+      const tight = ((i - roomy) / steps.length) * 100 < 11;
+      const y = el("span", tight ? { class: "tight" } : {}, String(year));
+      if (!tight) roomy = i;
+      y.style.left = share(i);
+      ticks.append(y);
+      written = i;
+    }
+    const holder = s.changes?.find((c) => c.holder)?.holder;
+    const t = news[i] ? button("", () => (stop(), go(i)), { title: `${when(s)}: ${s.title}`, "aria-label": s.title, tabindex: "-1" }) : el("i", s.episodes.length ? { class: "has" } : {});
+    if (news[i]) t.style.backgroundColor = holder ? colourOf(holder) : "#e0b070";
+    t.style.left = share(i);
+    ticks.append(t);
+  });
+
+  // ---------- the panel
+  const choose = (to: typeof chosen) => {
+    chosen = to;
+    writing = { id: "", text: "" };
+    said = null;
+    draw();
+    show();
+  };
+  const open = (n: Note) => {
+    const i = steps.findIndex((s) => s.id === n.when);
+    if (i !== at) go(i);
+    chosen = { on: n.on, ...(n.spot ? { spot: n.spot.at } : {}) };
+    writing = n.state === "draft" ? { id: n.id, text: n.text } : { id: "", text: "" };
+    draw();
+    show();
+  };
+  async function step(s: NoteStep, done?: string): Promise<void> {
+    try {
+      const r = await store.step(s);
+      book = r.book;
+      said = r.said ?? done ? { text: r.said ?? done! } : null;
+      if ("put" in s || "drop" in s) writing = { id: "", text: "" };
+    } catch (e) {
+      said = { text: `Nicht gespeichert: ${(e as Error).message}`, bad: true };
+    }
+    draw();
+    show();
+  }
+  const eventLink = (s: Step) => button(`${when(s)}: ${s.title}`, () => (stop(), go(steps.indexOf(s))), { class: "link" });
+  const holderLine = (h: Pick<Held, "holder" | "kind">) => {
+    const d = el("span", { class: "dot" });
+    d.style.background = colourOf(h.holder);
+    return el("span", {}, d, nameOf(h.holder) + KIND[h.kind]);
+  };
+  const factList = (list: readonly string[]) => el("ul", {}, ...list.map((f) => el("li", { title: f }, facts[f]?.claim ?? f, " ", facts[f]?.supported ? el("span", { class: "good" }, "✓ geprüft") : el("span", { class: "bad" }, "noch nicht geprüft"))));
+  const changeText = (c: NonNullable<Step["changes"]>[number]) => {
+    const id = (c.place ?? c.area)!;
+    return el("li", {}, button(nameOf(id), () => choose({ on: `${c.place ? "places" : "areas"}/${id}` }), { class: "link" }), ": ", c.holder ? holderLine({ holder: c.holder, kind: c.kind ?? "ruled" }) : "", c.besieged === true ? " wird belagert" : c.besieged === false ? " nicht mehr belagert" : "");
+  };
+
+  function aboutEvent(): Kid[] {
+    const s = steps[at];
+    if (!s) return [el("h1", {}, "Vor dem ersten Ereignis"), el("p", {}, "So beginnt die Geschichte. Zieh den Regler oder drück auf Abspielen. Ein Klick auf eine Stadt, ein Gebiet oder eine freie Stelle zeigt, was dahinter steht.")];
+    return [
+      el("h1", {}, s.title),
+      el("p", { class: "dim" }, `${when(s)} · ${s.episodes.length ? s.episodes.map((e) => `Folge ${e.number}, ${e.title}`).join(" · ") : "noch in keiner Folge"}`),
+      el("h2", {}, "Auf der Karte ändert sich"),
+      s.changes?.length ? el("ul", {}, ...s.changes.map(changeText)) : el("p", { class: "dim" }, "Nichts."),
+      s.place && !ids.includes(s.place) && !spotOf(s.place) && el("p", { class: "dim" }, `Ort: ${nameOf(s.place)}, seine Lage ist noch nicht eingetragen.`),
+      el("h2", {}, "Fakten"),
+      s.facts.length ? factList(s.facts) : el("p", { class: "dim" }, "Keiner."),
+    ];
+  }
+  function aboutThing(on: string): Kid[] {
+    const [kind, id] = on.split("/") as ["places" | "areas", string];
+    const h = stateNow()[kind][id];
+    const past = historyOf(world, kind === "places" ? { place: id } : { area: id });
+    const begins = kind === "places" ? world.places[id]?.begins : areas.get(id)?.begins;
+    const area = areas.get(id);
+    const since = h?.since && steps.find((s) => s.id === h.since);
+    const own = (book.shows ?? []).find((s) => s.after === steps[at]?.id && id in s.show);
+    const pick = el("select", { "aria-label": "Was der Zuschauer sieht" }, ...CITY_SHOWS.map((s) => el("option", { value: s }, LOOK_NAMES[s])));
+    pick.value = showsNow()[id] ?? "hidden";
+    pick.addEventListener("change", () => void step({ show: { after: steps[at]!.id, show: { [id]: pick.value as "lit" }, saved: new Date().toISOString() } }));
+    return [
+      el("h1", {}, nameOf(id)),
+      h ? el("p", {}, "Gehört: ", holderLine(h), h.besieged ? el("b", {}, ", belagert") : "") : el("p", { class: "dim" }, "Kein Faktum sagt bisher, wem es gehört."),
+      h && el("p", { class: "dim" }, "Seit: ", since ? eventLink(since) : "Beginn der Geschichte"),
+      kind === "places" && ids.includes(id) && el("div", {},
+        el("h2", {}, "Was der Zuschauer ab hier sieht"),
+        at < 0 ? el("p", { class: "dim" }, "Wähl zuerst ein Ereignis.") : el("div", { class: "row" }, pick, own && button("Zurück zum Vorschlag", () => void step({ unshow: { after: steps[at]!.id, city: id } }))),
+        el("p", { class: "dim" }, "Gilt ab diesem Ereignis, bis du es änderst. Wem die Stadt gehört, ändern nur Fakten.")),
+      past.length > 0 && el("div", {}, el("h2", {}, "Verlauf"), el("ul", {}, ...past.map(({ step: s, change: c }) => el("li", {}, eventLink(s), el("br"), c.holder ? holderLine({ holder: c.holder, kind: c.kind ?? "ruled" }) : "", c.besieged ? " Belagerung" : "")))),
+      el("h2", {}, "Fakten"),
+      (h?.facts.length ?? 0) > 0 ? factList(h!.facts) : el("p", { class: "dim" }, begins?.assume ? `Annahme (englisch): ${begins.assume}` : "Noch keiner."),
+      area?.open && el("div", {}, el("h2", {}, "Fehlt noch"), el("p", {}, area.open)),
+      area && el("details", {}, el("summary", {}, "Warum die Fläche so aussieht (englisch)"), el("p", { class: "dim" }, area.why)),
+    ];
+  }
+  function noteBox(): Kid[] {
+    const area = el("textarea", { placeholder: chosen ? "Was soll hier anders sein?" : "Was soll an diesem Punkt der Geschichte anders sein?", "aria-label": "Notiz an den Agenten" });
+    area.value = writing.text;
+    const save = button("Notiz speichern", () => {
+      const was = book.notes.find((n) => n.id === writing.id);
+      const saved = new Date().toISOString();
+      const spot = chosen?.spot ?? (chosen?.on.startsWith("places/") ? spotOf(chosen.on.slice(7)) : null);
+      void step({ put: { id: was?.id ?? `n${Date.now().toString(36)}`, on: chosen?.on ?? "map", when: was?.when ?? steps[at]?.id ?? "beginn", ...(spot ? { spot: { stage: "campaign", at: [Math.round(spot[0]), Math.round(spot[1])] } } : {}), text: area.value.trim(), state: "draft", saved } }, "Gespeichert als Entwurf.");
+    }, { class: "main" });
+    const ready = () => (save.disabled = !area.value.trim());
+    area.addEventListener("input", () => ((writing.text = area.value), ready()));
+    ready();
+    const h = chosen && chosen.on !== "map" ? stateNow()[chosen.on.split("/")[0] as "places"][chosen.on.split("/")[1]!] : null;
+    return [
+      el("h2", {}, chosen?.on === "map" ? "Notiz an dieser Stelle" : chosen ? `Notiz zu ${nameOf(chosen.on.split("/")[1]!)}` : "Notiz zu diesem Ereignis"),
+      area,
+      el("div", { class: "row" }, save, h && button("Das stimmt nicht", () => {
+        area.value = writing.text = `${nameOf(chosen!.on.split("/")[1]!)} gehört hier nicht ${nameOf(h.holder)}, sondern `;
+        ready();
+        area.focus();
+      }), writing.id !== "" && button("Löschen", () => void step({ drop: writing.id }))),
+      said && el("p", { class: said.bad ? "bad" : "good", role: "status" }, ...(/^(.*?)(https:\S+)$/.exec(said.text)?.slice(1).map((t) => (t.startsWith("https:") ? el("a", { href: t, target: "_blank", rel: "noopener" }, t) : t)) ?? [said.text])),
+    ];
+  }
+  function overview(): Kid[] {
+    const drafts = book.notes.filter((n) => n.state === "draft").length;
+    const looks = showsNow();
+    const shows = (book.shows ?? []).length;
+    return [
+      el("h2", {}, `Deine Notizen (${book.notes.length})`),
+      book.notes.length ? el("ul", {}, ...book.notes.map((n) => el("li", {}, button(n.text.length > 90 ? `${n.text.slice(0, 90)} …` : n.text, () => open(n), { class: "link" }), el("div", { class: "dim" }, `${STATES[n.state]} · ${steps.find((s) => s.id === n.when)?.title ?? "Beginn"}`), n.answer && el("div", {}, n.answer.text)))) : el("p", { class: "dim" }, "Noch keine."),
+      (drafts > 0 || shows > 0) && el("div", { class: "row" }, button(drafts ? `${drafts} ${drafts === 1 ? "Entwurf" : "Entwürfe"} an den Agenten schicken` : "Sichtbarkeit an den Agenten schicken", () => void step({ send: true }), { class: "main" })),
+      el("h2", {}, "Städte"),
+      el("ul", {}, ...ids.map((c) => el("li", {}, button(nameOf(c), () => choose({ on: `places/${c}` }), { class: "link" }), el("span", { class: "dim" }, ` · ${LOOK_NAMES[looks[c]!]}`)))),
+      el("details", {}, el("summary", {}, "Was die Karte noch nicht weiß"), el("ul", {}, ...realms.areas.filter((a) => a.open).map((a) => el("li", {}, button(a.name ?? a.id, () => choose({ on: `areas/${a.id}` }), { class: "link" }), el("div", { class: "dim" }, a.open!))))),
+      el("p", { class: "dim" }, "Lage der Orte: Pleiades (pleiades.stoa.org), CC BY 3.0."),
+    ];
+  }
+  function show(): void {
+    const s = steps[at];
+    slide.value = String(at);
+    slide.setAttribute("aria-valuetext", s ? `${when(s)}: ${s.title}` : "Vor dem ersten Ereignis");
+    count.textContent = `Ereignis ${at + 1} von ${steps.length}`;
+    nowBox.replaceChildren(el("b", {}, when(s)), s?.title ?? "Die Karte, bevor die Geschichte beginnt");
+    const thing = chosen && chosen.on !== "map";
+    side.replaceChildren(...[
+      chosen && button("← Zum Ereignis", () => choose(null), { class: "link" }),
+      ...(thing ? aboutThing(chosen!.on) : chosen ? [el("h1", {}, "Freie Stelle auf der Karte")] : aboutEvent()),
+      ...noteBox(),
+      ...(chosen ? [] : overview()),
+    ].filter((k): k is Node => !!k));
+  }
+
+  // ---------- pointer and keys
+  const pixel = (e: { clientX: number; clientY: number }) => {
+    const r = canvas.getBoundingClientRect();
+    const k = canvas.width / r.width;
+    return [(e.clientX - r.left) * k, (e.clientY - r.top) * k] as const;
+  };
+  function pickAt(x: number, y: number): typeof chosen {
+    const u = Math.min(canvas.width, canvas.height) / UNITS;
+    const near = (stage.places ?? []).filter((p) => (looksShown[p.id]?.[0] ?? 0) > 0.5).map((p) => ({ id: p.id, d: Math.hypot(blocks.px([p.x, p.y])[0] - x, blocks.px([p.x, p.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
+    if (near && near.d < 32 * u) return { on: `places/${near.id}` };
+    const spot = blocks.ground(x, y);
+    const area = blocks.areaAt("hannibal", mapAt(at), ...spot);
+    return { on: area ? `areas/${area}` : "map", spot };
+  }
+  let drag: { x: number; y: number; far: boolean } | null = null;
+  canvas.addEventListener("pointerdown", (e) => {
+    drag = { x: e.clientX, y: e.clientY, far: false };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!drag || (!drag.far && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 4)) return;
+    const unit = Math.min(canvas.clientWidth, canvas.clientHeight) / UNITS;
+    const now = seen();
+    view = { ...view, x: now.x - ((e.clientX - drag.x) / unit) * now.mpu, y: now.y + ((e.clientY - drag.y) / unit) * now.mpu * blocks.lean };
+    drag = { x: e.clientX, y: e.clientY, far: true };
+    canvas.classList.add("dragging");
+    draw();
+  });
+  canvas.addEventListener("pointerup", (e) => {
+    if (drag && !drag.far) choose(pickAt(...pixel(e)));
+    drag = null;
+    canvas.classList.remove("dragging");
+  });
+  canvas.addEventListener("pointercancel", () => (drag = null));
+  const near = (by: number) => {
+    view = zoomed({ ...seen(), mpu: view.mpu }, stage.box, by, 0, 0, 0);
+    draw();
+  };
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const r = canvas.getBoundingClientRect();
+    const unit = Math.min(r.width, r.height) / UNITS;
+    view = zoomed({ ...seen(), mpu: view.mpu }, stage.box, e.deltaY, e.deltaMode, (e.clientX - r.left - r.width / 2) / unit, ((e.clientY - r.top - r.height / 2) / unit) * blocks.lean);
+    draw();
+  }, { passive: false });
+  addEventListener("keydown", (e) => {
+    if ((e.target as HTMLElement).closest("input,textarea,select,button")) return;
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      stop();
+      const d = e.key === "ArrowRight" ? 1 : -1;
+      if (e.shiftKey) jump(d);
+      else go(at + d);
+    } else if (e.key === " ") {
+      e.preventDefault();
+      if (timer) stop();
+      else play();
+    } else if (e.key === "Escape") choose(null);
+  });
+  new ResizeObserver(draw).observe(map);
+  show();
+  paint();
+  wait.remove();
+  map.inert = time.inert = false;
+}

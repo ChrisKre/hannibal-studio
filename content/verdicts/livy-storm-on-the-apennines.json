@@ -1,0 +1,8 @@
+{
+  "fact": "livy-storm-on-the-apennines",
+  "hash": "728e60b6d55e6edea953f54837701ed83cbd5e32f1049b315f82ccde60720e66",
+  "verdict": "supported",
+  "reason": "Livy 21.58 [2]-[3] and [10]-[11] give the departure, the storm, the two days and the losses, and 21.59 [1] the return towards Placentia.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

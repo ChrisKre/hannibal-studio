@@ -27,5 +27,14 @@
   ],
   "before": [
     "archimedes-holds-syracuse"
+  ],
+  "changes": [
+    {
+      "place": "syracuse",
+      "besieged": true,
+      "facts": [
+        "livy-siege-of-syracuse-begins"
+      ]
+    }
   ]
 }

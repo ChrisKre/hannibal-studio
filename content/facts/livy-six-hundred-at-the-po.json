@@ -1,0 +1,26 @@
+{
+  "claim": "Livy says the Romans broke camp at the Ticinus in the night and hurried to the Padus, where the rafts of their bridge were still tied together, and were in Placentia before Hannibal was sure they had left; he caught about six hundred stragglers on the near bank of the Padus who were slow in untying the raft, but could not cross, because the whole raft drifted downstream once its ends were loosed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-47",
+      "words": "prius Placentiam pervenere quam satis sciret Hannibal ab Ticino profectos; tamen ad sescentos moratorum in citeriore ripa Padi segniter ratem solventes cepit"
+    },
+    {
+      "source": "livy-latin-21-47",
+      "words": "tota rate in secundam aquam labente"
+    },
+    {
+      "source": "livy-spillan-21-47",
+      "words": "the soldiers being ordered to prepare their baggage in silence, the camp broke up from the Ticinus, and they hastened to the Po"
+    }
+  ],
+  "hook": "In Livy the bridge floats away before Hannibal's eyes",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-six-hundred-at-the-first-river"
+  ],
+  "compared": {
+    "hash": "3cba510ff6cc4107e05dcbe092df233c67318d4ca9b9e7b2bd1723f98e7bba26"
+  }
+}

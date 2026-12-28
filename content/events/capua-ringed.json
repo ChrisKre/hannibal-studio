@@ -28,5 +28,14 @@
   ],
   "before": [
     "capua-falls"
+  ],
+  "changes": [
+    {
+      "place": "capua",
+      "besieged": true,
+      "facts": [
+        "livy-capua-ringed-by-three-armies"
+      ]
+    }
   ]
 }

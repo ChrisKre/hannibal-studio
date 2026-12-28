@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says that at the first doubtful signs of spring Hannibal set out for Etruria, but a storm on the Apennines, almost worse than the horrors of the Alps, held the army on the spot for two days; many men and animals and seven elephants died, and he went back towards Placentia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-58",
+      "words": "ad prima ac dubia signa veris profectus ex hibernis in Etruriam ducit"
+    },
+    {
+      "source": "livy-latin-21-58",
+      "words": "atrox adorta tempestas est ut Alpium prope foeditatem superaverit"
+    },
+    {
+      "source": "livy-latin-21-58",
+      "words": "biduum eo loco velut obsessi mansere"
+    },
+    {
+      "source": "livy-latin-21-58",
+      "words": "septem absumpti"
+    },
+    {
+      "source": "livy-latin-21-59",
+      "words": "degressus Appennino retro ad Placentiam castra movit"
+    }
+  ],
+  "hook": "In Livy the Apennines beat Hannibal at the first try",
+  "status": "compared",
+  "compared": {
+    "hash": "0b5d803800e49a54e475134cfb2d64a1a8c665899665bcc83372352b29aa79b7"
+  }
+}

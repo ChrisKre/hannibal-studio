@@ -49,9 +49,29 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   const blocks = await blockView(`/stages/${file.stage}`);
   await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
+  // The cities take their colours from the story too, also where no realms are shown.
+  if (blocks.map && !campaigns.length && (await fetch("/data/realms/hannibal.json")).ok) campaigns.push("hannibal");
   if (campaigns.length) {
-    const [borders, rivers] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`)]);
-    blocks.campaign(stage, Object.fromEntries(await Promise.all(campaigns.map(async (c) => [c, { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers }] as const))));
+    const [borders, rivers, world] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`), json<RealmsInput["world"]>("/world.json")]);
+    blocks.campaign(stage, Object.fromEntries(await Promise.all(campaigns.map(async (c) => [c, { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers, world }] as const))));
   } else blocks.campaign(stage, {});
   return { scene: resolve(file, script, route, seconds, stageNamed(stage)), assets: { stage, blocks, light: look.light }, script };
+}
+
+export type Shot = { x: number; y: number; width: number };
+/** A piece of a stage as a scene of one quiet second: a map still, the map over time. */
+export function quiet(stage: string, name: string, v: Shot, year: number | null): { file: SceneFile; script: Script } {
+  const file: SceneFile = {
+    format: 1,
+    title: `Map still ${name}`,
+    script: "still",
+    stage,
+    timing: { words_per_minute: 130, pause: 0, tail: 0, how: "a still of the map" },
+    time: [{ at: "still", light: "evening", hour: "keine", assume: "A map still shows no hour; evening is the look's own light." }],
+    camera: [{ at: "still", look: [v.x, v.y], width_km: v.width / 1000 }],
+    groups: [],
+    texts: [],
+    realms: year === null ? [] : [{ at: "still", seconds: 0, year }],
+  };
+  return { file, script: { title: file.title, beats: [{ id: "still", text: name, see: "the map" }] } };
 }

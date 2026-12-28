@@ -4,5 +4,11 @@
   "facts": [
     "new-carthage-the-capital",
     "new-carthage-wall-circuit"
-  ]
+  ],
+  "begins": {
+    "holder": "carthage",
+    "facts": [
+      "new-carthage-the-capital"
+    ]
+  }
 }

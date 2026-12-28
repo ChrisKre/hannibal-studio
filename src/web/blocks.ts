@@ -284,6 +284,7 @@ export class BlockRenderer {
   private readonly cities = new Map<string, T.Mesh>();
   private shownRealms: string | null = "";
   private sheets = new Map<string, T.DataTexture>();
+  private passing: T.DataTexture | null = null;
   /** The campaign map's possible trees, the first ones shown first: x, y, height, turn, size, shade. */
   private map: Float32Array = new Float32Array(0);
   private readonly post: T.ShaderMaterial;
@@ -657,6 +658,10 @@ export class BlockRenderer {
     const key = r?.key ?? null;
     if (key === this.shownRealms) return;
     this.shownRealms = key;
+    // On the way from one moment to the next every picture has its own sheet: it is not kept.
+    const passing = key?.includes(" > ") ?? false;
+    this.passing?.dispose();
+    this.passing = null;
     let t = this.sheets.get(key ?? "");
     if (!t) {
       const n = r ? r.w * r.h * 4 : 4;
@@ -665,7 +670,8 @@ export class BlockRenderer {
       t = new T.DataTexture(a, r?.w ?? 1, r?.h ?? 1, T.RGBAFormat, T.HalfFloatType);
       t.magFilter = t.minFilter = T.LinearFilter;
       t.needsUpdate = true;
-      this.sheets.set(key ?? "", t);
+      if (passing) this.passing = t;
+      else this.sheets.set(key ?? "", t);
     }
     this.U.rt!.value = t;
   }

@@ -29,7 +29,7 @@ test("Cities: each keeps what it was told last; all others go together; the chan
   assert.deepEqual([momentOf(s, 1).cities.rome, momentOf(s, 1).cities.capua], [[1, 1, 0, 0], [0, 0, 0, 0]]);
   assert.deepEqual(momentOf(s, 4.5).cities.capua, [0.5, 0.5, 0.5, 0.5]);
   assert.deepEqual([momentOf(s, 6).cities.capua, momentOf(s, 6).cities.rome, momentOf(s, 6).cities.carthage], [[1, 1, 1, 1], [1, 1, 0, 0], [0, 0, 0, 0]]);
-  const at = (t: number) => citiesOf(places, flat, view, 218, momentOf(s, t).cities);
+  const at = (t: number) => citiesOf(places, flat, view, {}, momentOf(s, t).cities);
   assert.deepEqual(at(1).map((c) => c.id), ["rome"]);
   assert.deepEqual(at(6).map((c) => c.id), ["rome", "capua"]);
   assert.ok(Math.abs(at(6)[1]!.wide - 1280 * 1000 * MAP.city_width * MAP.city_ranks[2]! * MAP.city_large) < 1);
@@ -43,7 +43,7 @@ test("Cities: a city without a model, an unknown word and an empty change are re
 });
 
 test("Cities: farmsteads stand outside the walls and on dry, level land, and go with their city", () => {
-  const rome = citiesOf(places, flat, view, 218)[0]!;
+  const rome = citiesOf(places, flat, view, {})[0]!;
   const farms = farmsteads(flat, rome);
   assert.ok(farms.length > 10);
   assert.ok(farms.every((p) => Math.hypot(p.x - rome.x, p.y - rome.y) > 1.4 * rome.reach));

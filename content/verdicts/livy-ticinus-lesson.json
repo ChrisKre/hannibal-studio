@@ -1,0 +1,8 @@
+{
+  "fact": "livy-ticinus-lesson",
+  "hash": "8331afbbab42612a586b10ecddd6f69dad9bea7bcc9c6557ee25bddf8fcd4605",
+  "verdict": "supported",
+  "reason": "Livy 21.47.1 says exactly this: the first battle with Hannibal, the Carthaginian better in cavalry, and open plains such as those between the Padus and the Alps therefore unsuited to the Romans for war.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

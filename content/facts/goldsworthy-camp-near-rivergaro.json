@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Scipio's camp on the high ground across the Trebia was probably near the modern village of Rivergaro, and that Hannibal had looked over the wide, flat plain west of the river beforehand, expecting to fight there",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p172"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p176"
+    }
+  ],
+  "hook": "A modern village may mark the Roman camp; the plain is the ground Hannibal chose to look over",
+  "status": "compared",
+  "compared": {
+    "hash": "52787752913787100cf9127a83a498a0f0ad384a7fe3ee9208d01724eaf87298"
+  }
+}

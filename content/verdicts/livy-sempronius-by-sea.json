@@ -1,0 +1,8 @@
+{
+  "fact": "livy-sempronius-by-sea",
+  "hash": "515b86d5865a90ffadcd5f9bd1359edeca3eadd38db4743c6385194086daaae7",
+  "verdict": "supported",
+  "reason": "Livy 21.51.6-7 says each step: the army shipped at once by the upper sea to Ariminum, Sextus Pomponius with twenty-five warships for the land of Vibo and the Italian coast, Sicily settled, ten ships along the coast to Ariminum, then the march to the Trebia and the junction.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
