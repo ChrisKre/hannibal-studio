@@ -1314,6 +1314,72 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.14": {
+      "date": "2026-12-28",
+      "hash": "2ebd61b6e20a1d5254e0140a14986029156e299f58a8eb627b2f194c1fc0f613",
+      "facts": [
+        "polybius-hannibal-spared-saguntum-at-first"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.15": {
+      "date": "2026-12-28",
+      "hash": "3e756e4890a7b3245a07216cf858d33a85eb6294a82649909a3a14785f7cbea4",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "new-carthage-the-capital",
+        "saguntines-wronged-carthages-subjects",
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.16": {
+      "date": "2026-12-28",
+      "hash": "040980da702345d2d0e4da575d745c36e0fa040e31035c9d0b326b64089964b0",
+      "facts": [
+        "polybius-rome-looks-to-illyria"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.17": {
+      "date": "2026-12-28",
+      "hash": "0a3a5f7be35d0c2ee69bba3f845826d98f14d7c1b8313e4999d6a5292a9f5fda",
+      "facts": [
+        "polybius-hannibal-digs-with-his-men",
+        "polybius-hannibals-reasons-for-saguntum",
+        "polybius-saguntum-booty",
+        "polybius-saguntum-place-and-soil",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "saguntum-besieged",
+        "saguntum-taken-eighth-month"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.20": {
+      "date": "2026-12-28",
+      "hash": "5e34f869e24a9b9a3dca590a89239152438d28e43fe54afff841654de99d9977",
+      "facts": [
+        "senate-debate-after-saguntum-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.21": {
+      "date": "2026-12-28",
+      "hash": "02d61c00594c8bcc087c981a499ea74a44755bce2ee02e858aa57da78b23e415",
+      "facts": [
+        "polybius-carthage-pleads-the-treaty"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-turns-envoys-away",
+  "hash": "a6631d8406b9e11d38f2467144d744435f36ef1893a7b0dc7ec1ecd04375b0c8",
+  "verdict": "supported",
+  "reason": "Livy 21.9 has Hannibal's messengers meet the envoys at the sea during the siege and refuse them; the guessed date is not contradicted, though Polybius 3.15 tells of a granted interview at New Carthage instead.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

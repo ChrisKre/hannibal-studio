@@ -1,0 +1,31 @@
+{
+  "claim": "Livy describes the falarica of the Saguntines: a throwing spear with a shaft of fir and an iron head three feet long, wrapped in tow and smeared with pitch, thrown burning; even when it only stuck in a shield, the man had to drop his arms and stood unprotected",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-8",
+      "words": "phalarica erat Saguntinis missile telum hastili abiegno"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "stuppa circumligabant linebantque pice"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "ferrum autem tres longum habebat pedes"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "etiam si haesisset in scuto nec penetrasset in corpus"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "arma omitti cogebat nudumque militem ad insequentes ictus praebebat"
+    }
+  ],
+  "hook": "A burning spear that makes men throw away their shields",
+  "status": "compared",
+  "compared": {
+    "hash": "f46e43a39a466c2dde08443c099003369d9c84b7beee68a279440a649d41a229"
+  }
+}

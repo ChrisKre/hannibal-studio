@@ -1,0 +1,41 @@
+{
+  "title": "Maharbal leads the siege while Hannibal stops a revolt",
+  "facts": [
+    "livy-hannibal-leaves-maharbal"
+  ],
+  "who": [
+    "maharbal",
+    "hannibal"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-hannibal-leaves-maharbal"
+    ]
+  },
+  "there": [
+    {
+      "who": "maharbal",
+      "from": [
+        "livy-hannibal-leaves-maharbal"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-wall-undermined"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

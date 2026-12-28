@@ -8,6 +8,7 @@
   },
   "question": "Warum marschiert Hannibal über Land nach Italien, statt Rom in Spanien zu erwarten?",
   "events": [
+    "rome-hears-of-saguntum",
     "war-declared-at-carthage",
     "roman-envoys-in-spain",
     "over-the-ebro",
@@ -40,10 +41,15 @@
       "hiero-pledges-help-218",
       "livy-bargusii-tired-of-punic-rule",
       "livy-boii-revolt-over-colonies",
+      "livy-five-old-envoys",
+      "livy-rome-hears-of-saguntum",
       "livy-three-columns",
       "livy-tribes-beyond-the-ebro",
       "melita-handed-over",
+      "polybius-carthage-pleads-the-treaty",
       "polybius-four-tribes",
+      "polybius-who-is-to-blame",
+      "senate-debate-after-saguntum-disputed",
       "sicily-a-praetors-province",
       "toga-peace-or-war",
       "volciani-turn-rome-away"

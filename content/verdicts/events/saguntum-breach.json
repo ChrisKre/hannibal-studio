@@ -1,0 +1,8 @@
+{
+  "event": "saguntum-breach",
+  "hash": "54c971b6f843629780f423ff986aa5568ddeef010ae58f3d9d3008a866f5c786",
+  "verdict": "supported",
+  "reason": "21.8.5-9 has three towers and the wall between them fall and the townsmen give no ground, and 21.9.2 has them drive the enemy off; 219 is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

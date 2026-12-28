@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hannibal's men fortified a height inside Saguntum and the townsmen built a new wall inside the old one; so the town grew smaller day by day, while want grew and the hope of help from the distant Romans shrank",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-11",
+      "words": "ut castellum in ipsa urbe velut arcem imminentem haberent, muro circumdant; et Saguntini murum interiorem ab nondum capta parte urbis ducunt"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "minorem in dies urbem Saguntini faciunt"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "crescit inopia omnium longa obsidione et minuitur exspectatio externae opis, cum tam procul Romani, unica spes"
+    }
+  ],
+  "hook": "Every day the town behind the walls gets smaller",
+  "status": "compared",
+  "compared": {
+    "hash": "28c62c08d3017cf0b6dea0717435fb35e0eb0a2a1282cb2a3b98658b6e42cc06"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Alorcus, a Spaniard who served Hannibal but was a public guest-friend of Saguntum, handed over his weapon and brought the townsmen his terms: give up all gold and silver, leave the city unarmed with two garments each, and build a new town where Hannibal told them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-12",
+      "words": "erat autem tum miles Hannibalis, ceterum publice Saguntinis amicus atque hospes"
+    },
+    {
+      "source": "livy-latin-21-12",
+      "words": "tradito palam telo custodibus hostium"
+    },
+    {
+      "source": "livy-latin-21-13",
+      "words": "locum adsignaturus in quo novum oppidum aedificetis"
+    },
+    {
+      "source": "livy-latin-21-13",
+      "words": "aurum et argentum omne, publicum privatumque, ad se iubet deferri"
+    },
+    {
+      "source": "livy-latin-21-13",
+      "words": "si inermes cum binis vestimentis velitis ab Sagunto exire"
+    }
+  ],
+  "hook": "A friend in Hannibal's service brings hard terms",
+  "status": "compared",
+  "compared": {
+    "hash": "8c9e258abf3606fb87ff9d4737ccf80d63b059ac679ff85aa257a3b76a7e4e96"
+  }
+}

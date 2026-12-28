@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the rams brought down three towers of Saguntum in a row with the wall between them; the Carthaginians thought the town taken, but the Saguntines stood in line between the ruins and the houses and did not give a step",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-8",
+      "words": "tres deinceps turres quantumque inter eas muri erat cum fragore ingenti prociderunt"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "captum oppidum ea ruina crediderant Poeni"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "inter ruinas muri tectaque urbis modico distantia intervallo constiterant"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "nec ullo pedem referente"
+    }
+  ],
+  "hook": "Three towers fall, and the town still stands its ground",
+  "status": "compared",
+  "compared": {
+    "hash": "2d884b5a809c7b2f215f32f5b358c28b73e492ae4110ce07f5c4b35870bc26ff"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that after a long, doubtful fight at the breach the townsmen of Saguntum suddenly raised a shout, pushed the enemy out onto the ruins of the wall and drove him in flight back to his camp",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-9",
+      "words": "cum diu anceps fuisset certamen"
+    },
+    {
+      "source": "livy-latin-21-9",
+      "words": "clamorem repente oppidani tollunt hostemque in ruinas muri expellunt"
+    },
+    {
+      "source": "livy-latin-21-9",
+      "words": "postremo fusum fugatumque in castra redigunt"
+    }
+  ],
+  "hook": "The townsmen chase Hannibal's men back to their camp",
+  "status": "compared",
+  "compared": {
+    "hash": "4ece1e9f4d0755d9f2cb23eee47f4b5391bd20d7f02a8f1ecfe77047434a0ddf"
+  }
+}

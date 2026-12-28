@@ -1,0 +1,22 @@
+{
+  "title": "Rome sends Aemilius to Illyria",
+  "facts": [
+    "polybius-rome-looks-to-illyria"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

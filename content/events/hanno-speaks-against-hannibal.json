@@ -1,0 +1,25 @@
+{
+  "title": "Hanno speaks against Hannibal in the senate of Carthage",
+  "facts": [
+    "livy-hanno-warns-carthage"
+  ],
+  "who": [
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-turns-envoys-away"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

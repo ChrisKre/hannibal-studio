@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hannibal came too close to the wall of Saguntum and was badly wounded in the front of the thigh by a javelin; such panic followed that the siege works were almost abandoned, and until the wound was treated there was more a blockade than an assault",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-7",
+      "words": "dum murum incautius subit, adversum femur tragula graviter ictus cecidit"
+    },
+    {
+      "source": "livy-latin-21-7",
+      "words": "ut non multum abesset quin opera ac vineae desererentur"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "obsidio deinde per paucos dies magis quam oppugnatio fuit, dum volnus ducis curaretur"
+    }
+  ],
+  "hook": "A javelin hits Hannibal in the thigh",
+  "status": "compared",
+  "compared": {
+    "hash": "20f4fb7617c594269f3bd98f85e330fafb29405addb4d685bcf26bd9091228cf"
+  }
+}

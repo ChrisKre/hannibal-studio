@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says it is believed well enough that Hannibal had 150,000 men under arms at Saguntum; the townsmen, who had to defend everything at once, were too few",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-21-8",
+      "words": "ad centum quinquaginta milia habuisse in armis satis creditur"
+    },
+    {
+      "source": "livy-latin-21-8",
+      "words": "oppidani ad omnia tuenda atque obeunda multifariam distineri coepti, non sufficiebant"
+    }
+  ],
+  "hook": "150,000 men before one town, if Livy's number is right",
+  "status": "compared",
+  "compared": {
+    "hash": "a0b16a8cf86d6dbeb62b544b27e4fee2e735f9485fa6c0e3c2df1b25f32a9c41"
+  }
+}
