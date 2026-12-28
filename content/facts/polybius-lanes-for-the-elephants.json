@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Scipio set the companies of his second line straight behind those of the first instead of behind the gaps, as was the Roman custom, because the enemy was so strong in elephants; light troops filled the gaps and had orders to draw back through them or step aside if they could not stand the charge",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-9",
+      "words": "their maniples not arranged to cover the intervals between those of the hastati as the Roman custom is, but immediately behind them at some distance, because the enemy was so strong in elephants"
+    },
+    {
+      "source": "polybius-shuckburgh-15-9",
+      "words": "The intervals between the front maniples he filled up with maniples of velites"
+    },
+    {
+      "source": "polybius-shuckburgh-15-9",
+      "words": "to retire quickly either to the rear of the whole army by the intervals between the maniples"
+    },
+    {
+      "source": "polybius-shuckburgh-15-9",
+      "words": "to step aside into the lateral spaces"
+    }
+  ],
+  "hook": "Scipio leaves open lanes for the elephants",
+  "status": "compared",
+  "compared": {
+    "hash": "5d2783e604290a2594254f468b2f3e86304b8d944b78a23bbd3ffce14633b04a"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the ground between the armies was slippery with blood and heaped with bodies and weapons; Scipio had the wounded carried back and the pursuers recalled by bugle, and set his second and third lines on either side of the first, so that all stood in one line",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "the ground slippery with gore, the corpses lying piled up in bloody heaps, and with the corpses arms flung about"
+    },
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "Scipio caused the wounded to be carried to the rear, and the hastati to be recalled from the pursuit by the sound of a bugle"
+    },
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "to deploy into line with the hastati on either flank"
+    }
+  ],
+  "hook": "In the middle of the battle Scipio puts his army in a new order",
+  "status": "compared",
+  "compared": {
+    "hash": "133180d455e5e20b54888ee50368a656dfe4e2d84630c4dc4f25688a769f6b87"
+  }
+}

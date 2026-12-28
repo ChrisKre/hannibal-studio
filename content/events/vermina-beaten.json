@@ -1,0 +1,26 @@
+{
+  "title": "Vermina comes to help Carthage and is beaten",
+  "facts": [
+    "livy-vermina-comes-too-late"
+  ],
+  "who": [
+    "romans",
+    "numidians"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-battle"
+  ],
+  "before": [
+    "peace-of-201"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says the last fight was long undecided, since the two sides were nearly equal in number, courage and arms; he and Livy both say that Laelius and Masinissa then came back from the pursuit and struck Hannibal's men from behind, which decided the battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "Being nearly equal in numbers, spirit, courage, and arms, the battle was for a long time undecided"
+    },
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "the divisions of Massanissa and Laelius, returning from the pursuit, arrived providentially in the very nick of time"
+    },
+    {
+      "source": "polybius-shuckburgh-15-14",
+      "words": "Upon their charging Hannibal’s rear, the greater part of his men were cut down in their ranks"
+    },
+    {
+      "source": "livy-latin-30-35",
+      "words": "In tempore Laelius ac Masinissa"
+    },
+    {
+      "source": "livy-latin-30-35",
+      "words": "revertentes in aversam hostium aciem incurrere. is demum equitum impetus perculit hostem"
+    }
+  ],
+  "hook": "The horsemen come back and strike Hannibal from behind",
+  "status": "compared",
+  "compared": {
+    "hash": "8985164956217ea329710fe843d16334bdcdc09881f8e62e3232c2e9acc6200c"
+  }
+}

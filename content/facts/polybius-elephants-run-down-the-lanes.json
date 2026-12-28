@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says the elephants that did not turn back charged the Roman light troops and did much damage, but suffered much themselves; some ran off down the open lanes, where the Romans let them pass as Scipio had ordered, and others fled to the right under a shower of darts from the cavalry",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "while inflicting much damage on the enemy suffered severely themselves"
+    },
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "some of them ran away down the vacant spaces, the Romans letting them pass harmlessly along, according to Scipio’s orders, while others ran away to the right under a shower of darts from the cavalry"
+    }
+  ],
+  "hook": "The Romans let the elephants run past",
+  "status": "compared",
+  "compared": {
+    "hash": "f9db71acdbbb05917cf909345d39bedcf28f07205f1a78b8a98a20bd023df95b"
+  }
+}

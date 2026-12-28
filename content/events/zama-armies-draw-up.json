@@ -1,0 +1,27 @@
+{
+  "title": "Scipio and Hannibal draw up their armies",
+  "facts": [
+    "polybius-lanes-for-the-elephants",
+    "polybius-hannibals-order-at-zama",
+    "macedonians-at-zama-disputed",
+    "men-from-italy-willing-or-not"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-meets-scipio"
+  ],
+  "topics": [
+    "battles"
+  ],
+  "part_of": "zama-battle"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal's army of many peoples is urged on",
+  "facts": [
+    "polybius-seventeen-years-together",
+    "livy-each-people-its-own-reason"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-armies-draw-up"
+  ],
+  "topics": [
+    "battles",
+    "peoples"
+  ],
+  "part_of": "zama-battle"
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that after the battle Vermina, a son of Syphax, came to help Carthage with more horsemen than foot soldiers; on the first day of the Saturnalia part of the Roman army surrounded him, fifteen thousand of his men were killed and twelve hundred taken, and he escaped with a few",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-36",
+      "words": "Verminam Syphacis filium cum equitibus pluribus quam peditibus venire Carthaginiensibus auxilio"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "Saturnalibus primis agmen adgressa Numidarum"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "quindecim milia hominum caesa, mille et ducenti vivi capti"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "regulus ipse inter tumultum cum paucis effugit"
+    }
+  ],
+  "hook": "Help for Carthage comes when the battle is already lost",
+  "status": "compared",
+  "compared": {
+    "hash": "71bf2e58198b86c4d613e2dd492e3fe73f481e7d268bbeac4ebddea5edfb6cd2"
+  }
+}
