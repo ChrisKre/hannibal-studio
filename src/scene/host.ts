@@ -92,6 +92,8 @@ const numberOf = (k: Men): string => {
   const n = (k.foot ?? 0) + (k.horse ?? 0);
   return n ? `${n.toLocaleString("de-DE")} Mann` : "";
 };
+/** How wide a leader's portrait is, as a share of the picture's width: `large` from 0 (beside others) to 1 (the story is about him). */
+export const leaderWide = (large: number): number => mix(S.leader.small, S.leader.large, large);
 export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing): LeaderStand | null {
   const who = group.leader;
   if (!who) return null;
@@ -111,7 +113,7 @@ export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: numbe
   // The new number stands there once the men are gone.
   const now = holds.findLast((h) => t >= h.t + 0.7 * h.seconds) ?? holds[0]!;
   const name = (style.portraits.people as Record<string, { name: string }>)[who.person]!.name;
-  return { of: `${n.group}/${n.index}`, person: who.person, name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z: on.height(n.x, n.y), side: mix(S.leader.small, S.leader.large, large) * wide, alpha, large };
+  return { of: `${n.group}/${n.index}`, person: who.person, name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z: on.height(n.x, n.y), side: leaderWide(large) * wide, alpha, large };
 }
 
 // ---- The men -------------------------------------------------------------------------------------------------------

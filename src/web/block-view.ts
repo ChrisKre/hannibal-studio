@@ -21,7 +21,7 @@ type Ctx = CanvasRenderingContext2D;
 const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)" };
 
 /** A leader's portrait: how tall it is for its width. */
-const LEADER = { tall: style.portraits.bust.size[1]! / style.portraits.bust.size[0]! };
+export const LEADER = { tall: style.portraits.bust.size[1]! / style.portraits.bust.size[0]! };
 
 async function letters(): Promise<void> {
   for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"]] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
@@ -72,6 +72,8 @@ export class BlockView {
   private last: Scene | null = null;
   /** The small towns in the last picture, for a page that lets them be clicked. */
   townsShown: TownStand[] = [];
+  /** The commanders' portraits of the last picture, for a click. */
+  headsShown: ReturnType<BlockView["head"]>[] = [];
   private readonly g: BlockGround;
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
@@ -227,7 +229,7 @@ export class BlockView {
       const near = cities.reduce((k, c) => Math.max(k, c.lit * Math.min(1, Math.max(0, 1.2 - Math.hypot(t.x - c.x, t.y - c.y) / (5 * c.reach)))), 0);
       t.named *= 1 - 0.8 * Math.max(0, lamp - near);
     }
-    const heads = plan.leaders.map((l) => this.head(l, view, u));
+    const heads = (this.headsShown = plan.leaders.map((l) => this.head(l, view, u)));
     if (this.r.on.map && this.named) this.names(ctx, cities, towns, u, heads.map((q) => q.box));
     for (const q of heads) this.lead(ctx, q, u);
     this.water(ctx, plan, u);

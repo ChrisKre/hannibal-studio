@@ -1,17 +1,20 @@
 /**
  * The campaign map over time (`npm run studio`, /?map; #553): a slider over the story's events, and the map as it stands
- * after each. Land and cities change only as the events say (src/map/world.ts); a city appears when the story first reaches
+ * after each. Land and cities change only as the events say (src/map/world.ts), and commanders stand where the last event
+ * has them; a city appears when the story first reaches
  * it. A click says who holds a thing, since when and by which fact. The owner sets here what the viewer sees of a city, and
  * leaves notes for the agent; who holds what stays with the facts. Rules: docs/features/campaign-map/README.md.
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { forward, type Projection } from "../geo/projection.ts";
-import { type Held, historyOf, introducedAt, looksAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
+import { type Held, historyOf, introducedAt, looksAt, seenAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
 import { CITIES, type Then } from "../scene/block-map.ts";
+import { leaderWide } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
+import { LEADER } from "./block-view.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { type Stage, UNITS } from "./ground.ts";
@@ -26,7 +29,7 @@ body{margin:0;background:#1c140f;color:#eadcc0;font:14px/1.45 system-ui,sans-ser
 #map canvas.dragging{cursor:grabbing}
 #now{position:absolute;left:14px;top:12px;padding:8px 14px;background:#08080dc7;border-top:2px solid #8a6a3a;pointer-events:none;max-width:min(520px,70%)}
 #now b{display:block;font:700 24px/1.2 Cinzel,serif;color:#f1d79a}
-#tools{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+#tools{position:absolute;left:12px;bottom:12px;display:flex;gap:6px}
 #wait{position:absolute;inset:0;display:grid;place-items:center;background:#1c140f;font:16px Georgia,serif}
 .pin{position:absolute;width:22px;height:22px;margin:-26px 0 0 -11px;padding:0;border-radius:11px 11px 11px 2px;transform:rotate(-45deg);background:#e08a2c;border:1px solid #24160c}
 .pin.done{background:#6f8f4a}
@@ -59,7 +62,7 @@ textarea{box-sizing:border-box;width:100%;min-height:74px;background:#1c140f;res
 :focus-visible{outline:2px solid #e0b070;outline-offset:1px}
 .row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;align-items:center}
 a{color:#e0b070}
-@media(max-width:800px){body{grid-template:min(47.6vw,46dvh) auto minmax(0,1fr)/minmax(0,1fr)}#side{grid-column:1;grid-row:3;border-left:0;border-top:1px solid #4a3426}#now b{font-size:16px}#now{font-size:12px;left:0;top:0;padding:4px 8px;max-width:60%}#tools{top:auto;bottom:8px;right:auto;left:8px}#tools button{padding:3px 8px;font-size:12px}#ticks span.tight{display:none}#ticks i{width:1px}#ticks button{width:6px;margin-left:-3px}}
+@media(max-width:800px){body{grid-template:min(47.6vw,46dvh) auto minmax(0,1fr)/minmax(0,1fr)}#side{grid-column:1;grid-row:3;border-left:0;border-top:1px solid #4a3426}#now b{font-size:16px}#now{font-size:12px;left:0;top:0;padding:4px 8px;max-width:60%}#tools{bottom:8px;left:8px}#tools button{padding:3px 8px;font-size:12px}#ticks span.tight{display:none}#ticks i{width:1px}#ticks button{width:6px;margin-left:-3px}}
 `;
 
 type Kid = Node | string | null | false | undefined;
@@ -94,7 +97,9 @@ export function when(s: Step | undefined): string {
 }
 const LOOK_NAMES: Record<(typeof CITY_SHOWS)[number], string> = { hidden: "unsichtbar", visible: "sichtbar, ohne Namen", named: "mit Namen", lit: "im Licht", large: "groß und im Licht" };
 const lookOf = (how: string): CityLook => [0, 1, 2, 3].map((i) => (CITY_SHOWS.indexOf(how as "lit") > i ? 1 : 0)) as CityLook;
-const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", spain: "Spanien", italy: "Italien" };
+const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", spain: "Spanien", italy: "Italien", africa: "Afrika", sicily: "Sizilien", "juno-lacinia": "Tempel der Juno Lacinia", "court-of-prusias": "Hof des Königs Prusias", "scipio-africanus": "Scipio der Jüngere (Africanus)", "hasdrubal-barca": "Hasdrubal, Hannibals Bruder" };
+/** The commanders with a portrait, by who they fight for. */
+const PEOPLE = style.portraits.people as Record<string, { name: string; side: string }>;
 const KIND = { ruled: "", allied: ", als Verbündeter" };
 const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschickt", answered: "beantwortet", kept: "übernommen", refused: "verworfen" };
 const [CROSSING, STEP, HOLD] = [900, 900, 2400];
@@ -127,6 +132,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     store.read(),
   ]);
   const { blocks } = assets;
+  await blocks.leaders(Object.keys(PEOPLE));
   const stage = assets.stage as Stage & { projection: Projection };
   const base = momentOf(scene, 0);
   let book: Notebook = begun;
@@ -135,7 +141,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const labels = new Map([...(stage.places ?? []), ...(realms.towns ?? [])].map((p) => [p.id, p.label]));
   const founding = new Set(realms.towns?.map((t) => t.after));
   const areas = new Map(realms.areas.map((a) => [a.id, a]));
-  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? id;
+  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? PEOPLE[id]?.name ?? world.people?.[id] ?? id;
   const colourOf = (holder: string) => style.sides[realms.sides[holder] as "rome"]?.top ?? style.campaign.city_free;
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
@@ -145,13 +151,13 @@ export async function main(store: Store = serverStore()): Promise<void> {
   let view = whole();
   /** The event the map stands after; -1 before the first. */
   let at = Math.max(-1, steps.findIndex((s) => s.id === new URLSearchParams(location.search).get("map")));
-  /** What is chosen: "places/ID", "areas/ID", a free "map" with its spot, or nothing. */
+  /** What is chosen: "places/ID", "areas/ID", "people/ID", a free "map" with its spot, or nothing. */
   let chosen: { on: string; spot?: [number, number] } | null = null;
   /** The text being written, kept while the panel is drawn anew. */
   let writing = { id: "", text: "" };
   let said: { text: string; bad?: boolean } | null = null;
   let timer = 0;
-  let moving: { from: Then; looks: Record<string, CityLook>; began: number } | null = null;
+  let moving: { from: Then; at: number; looks: Record<string, CityLook>; began: number } | null = null;
 
   /** The last event up to `i` that changes the map: the map after the events between two changes is one and the same. */
   const mapAt = (i: number): Then => ({ after: steps.slice(0, i + 1).findLast((s) => s.changes?.length || founding.has(s.id))?.id ?? null });
@@ -166,6 +172,61 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const site = world.places[place]?.at;
     return p ? [p.x, p.y] : site ? forward(stage.projection, ...site) : null;
   };
+
+  /** The commanders on the map after event `i`: where the last event has them that says so, large while it is that event. */
+  const standing = (i: number) => {
+    const seen = seenAt(world, i);
+    return new Map(Object.keys(PEOPLE).flatMap((who) => {
+      const s = seen[who];
+      const spot = s && spotOf(s.place);
+      return s && spot ? [[who, { spot, city: s.place in looksShown, large: s.index === i ? 1 : 0 }] as const] : [];
+    }));
+  };
+  type Leaders = NonNullable<Moment["leaders"]>;
+  /**
+   * The commanders of this moment. Nobody walks: no fact says by which way, so he is gone from one place and then there at the
+   * next. Behind a city he stands a little back, so that it stays in sight. Portraits that would cover each other step aside to the left and right.
+   */
+  function leadersNow(f: number, v: View): Leaders {
+    const wide = 1280 * v.mpu;
+    const [was, now] = [standing(moving ? moving.at : at), standing(at)];
+    const out: Leaders = [];
+    for (const who of Object.keys(PEOPLE)) {
+      const [a, b] = [was.get(who), now.get(who)];
+      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: PEOPLE[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large }));
+      if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1]) put(b, 1, a.large + (b.large - a.large) * f);
+      else {
+        if (a) put(a, Math.max(0, 1 - 2 * f), a.large);
+        if (b) put(b, Math.max(0, 2 * f - 1), b.large);
+      }
+    }
+    // Near the picture's upper edge a head would be cut off: he is drawn small there, and steps down as far as he must.
+    for (const q of out) {
+      const room = UNITS / 2 - (q.y - v.y) / (v.mpu * blocks.lean) - 46;
+      const tall = (large: number) => 1280 * leaderWide(large) * LEADER.tall;
+      if (room < -20 || room >= tall(q.large)) continue;
+      q.large = Math.min(q.large, Math.max(0, (room / (1280 * LEADER.tall) - leaderWide(0)) / (leaderWide(1) - leaderWide(0))));
+      q.y -= Math.max(0, tall(q.large) - room) * v.mpu * blocks.lean;
+    }
+    // Nor does the edge at the side cut him.
+    const edge = (q: Leaders[number]) => {
+      const half = ((UNITS / 2) * canvas.width) / canvas.height - 640 * leaderWide(q.large) - 24;
+      const off = (q.x - v.x) / v.mpu;
+      if (Math.abs(off) < half + 1280 * leaderWide(q.large)) q.x = v.x + Math.min(half, Math.max(-half, off)) * v.mpu;
+    };
+    for (const q of out) edge(q);
+    // Rome stands to the left where two share a place.
+    const row = out.sort((a, b) => a.x - b.x || (PEOPLE[a.person]!.side === "rome" ? -1 : 1));
+    for (let n = 0; n < 4; n++) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
+      if (a.person === b.person) continue;
+      const need = 0.5 * (leaderWide(a.large) + leaderWide(b.large)) * wide;
+      const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
+      if (dx >= need || dy > 1.4 * need) continue;
+      a.x -= (need - dx) / 2;
+      b.x += (need - dx) / 2;
+    }
+    return row;
+  }
 
   // ---------- the picture
   let looksShown = looksNow();
@@ -192,7 +253,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const soft = f * f * (3 - 2 * f);
     looksShown = moving ? Object.fromEntries(ids.map((c) => [c, to[c]!.map((v, i) => moving!.looks[c]![i]! + (v - moving!.looks[c]![i]!) * soft) as CityLook])) : to;
     const from = moving && JSON.stringify(moving.from) !== JSON.stringify(then) ? { then: moving.from, u: soft } : undefined;
-    const m: Moment = { ...base, view, realms: { campaign: "hannibal", then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown };
+    const m: Moment = { ...base, view, realms: { campaign: "hannibal", then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown, leaders: leadersNow(soft, seen()) };
     drawFrame(ctx, assets, scene, m, u);
     marks(ctx, u);
     setPins(k);
@@ -258,7 +319,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   function go(i: number): void {
     const to = Math.min(steps.length - 1, Math.max(-1, i));
     if (to === at) return;
-    moving = matchMedia("(prefers-reduced-motion: reduce)").matches ? null : { from: mapAt(at), looks: looksShown, began: performance.now() };
+    moving = matchMedia("(prefers-reduced-motion: reduce)").matches ? null : { from: mapAt(at), at, looks: looksShown, began: performance.now() };
     at = to;
     said = null;
     draw();
@@ -347,6 +408,30 @@ export async function main(store: Store = serverStore()): Promise<void> {
     return el("li", {}, button(nameOf(id), () => choose({ on: `${c.place ? "places" : "areas"}/${id}` }), { class: "link" }), ": ", c.holder ? holderLine({ holder: c.holder, kind: c.kind ?? "ruled" }) : "", c.besieged === true ? " wird belagert" : c.besieged === false ? " nicht mehr belagert" : "");
   };
 
+  /** One line per commander: where he was last seen, or that his spot is not known. */
+  const seenLine = (who: string, s: ReturnType<typeof seenAt>[string]) => el("li", {}, button(nameOf(who), () => choose({ on: `people/${who}` }), { class: "link" }), `: ${nameOf(s.place)}`,
+    !spotOf(s.place) ? el("span", { class: "dim" }, ", keine genaue Stelle, darum nicht auf der Karte") : world.places[s.place]?.guess ? el("span", { class: "dim", title: world.places[s.place]!.guess! }, ", Stelle ungefähr") : "",
+    s.index === at ? "" : el("span", { class: "dim" }, `, zuletzt ${when(steps[s.index])}`));
+  function whoIsWhere(): Kid[] {
+    const all = Object.entries(seenAt(world, at)).sort((a, b) => b[1].index - a[1].index);
+    const near = all.filter(([who, s]) => s.index === at || who in PEOPLE);
+    const rest = all.filter((x) => !near.includes(x));
+    return all.length ? [el("h2", {}, "Wer wo steht"), el("ul", {}, ...near.map(([who, s]) => seenLine(who, s))), rest.length > 0 && el("details", {}, el("summary", {}, `${rest.length} weitere, wo sie zuletzt waren`), el("ul", {}, ...rest.map(([who, s]) => seenLine(who, s))))] : [];
+  }
+  function aboutPerson(who: string): Kid[] {
+    const s = seenAt(world, at)[who];
+    const stops = steps.filter((e) => e.place && e.there?.some((t) => t.who === who));
+    return [
+      el("h1", {}, nameOf(who)),
+      s ? el("ul", {}, seenLine(who, s)) : el("p", { class: "dim" }, "Bis hierher sagt kein Ereignis, wo er stand."),
+      el("p", { class: "dim" }, "Er steht am Ort des letzten Ereignisses, bei dem er selbst dabei war. Den Weg dazwischen zeigt die Karte nicht."),
+      s && world.places[s.place]?.guess && el("details", {}, el("summary", {}, "Warum die Stelle ungefähr ist (englisch)"), el("p", { class: "dim" }, world.places[s.place]!.guess!)),
+      s && el("h2", {}, "Fakten"),
+      s && factList(s.facts),
+      stops.length > 0 && el("div", {}, el("h2", {}, "Verlauf"), el("ul", {}, ...stops.map((e) => el("li", {}, eventLink(e), el("div", { class: "dim" }, nameOf(e.place!)))))),
+    ];
+  }
+
   function aboutEvent(): Kid[] {
     const s = steps[at];
     if (!s) return [el("h1", {}, "Vor dem ersten Ereignis"), el("p", {}, "So beginnt die Geschichte. Zieh den Regler oder drück auf Abspielen. Ein Klick auf eine Stadt, ein Gebiet oder eine freie Stelle zeigt, was dahinter steht.")];
@@ -356,6 +441,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
       el("h2", {}, "Auf der Karte ändert sich"),
       s.changes?.length ? el("ul", {}, ...s.changes.map(changeText)) : el("p", { class: "dim" }, "Nichts."),
       s.place && !ids.includes(s.place) && !spotOf(s.place) && el("p", { class: "dim" }, `Ort: ${nameOf(s.place)}, seine Lage ist noch nicht eingetragen.`),
+      ...whoIsWhere(),
       el("h2", {}, "Fakten"),
       s.facts.length ? factList(s.facts) : el("p", { class: "dim" }, "Keiner."),
     ];
@@ -398,7 +484,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const ready = () => (save.disabled = !area.value.trim());
     area.addEventListener("input", () => ((writing.text = area.value), ready()));
     ready();
-    const h = chosen && chosen.on !== "map" ? stateNow()[chosen.on.split("/")[0] as "places"][chosen.on.split("/")[1]!] : null;
+    const h = chosen && chosen.on !== "map" && !chosen.on.startsWith("people/") ? stateNow()[chosen.on.split("/")[0] as "places"][chosen.on.split("/")[1]!] : null;
     return [
       el("h2", {}, chosen?.on === "map" ? "Notiz an dieser Stelle" : chosen ? `Notiz zu ${nameOf(chosen.on.split("/")[1]!)}` : "Notiz zu diesem Ereignis"),
       area,
@@ -433,7 +519,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const thing = chosen && chosen.on !== "map";
     side.replaceChildren(...[
       chosen && button("← Zum Ereignis", () => choose(null), { class: "link" }),
-      ...(thing ? aboutThing(chosen!.on) : chosen ? [el("h1", {}, "Freie Stelle auf der Karte")] : aboutEvent()),
+      ...(thing ? (chosen!.on.startsWith("people/") ? aboutPerson(chosen!.on.slice(7)) : aboutThing(chosen!.on)) : chosen ? [el("h1", {}, "Freie Stelle auf der Karte")] : aboutEvent()),
       ...noteBox(),
       ...(chosen ? [] : overview()),
     ].filter((k): k is Node => !!k));
@@ -447,6 +533,9 @@ export async function main(store: Store = serverStore()): Promise<void> {
   };
   function pickAt(x: number, y: number): typeof chosen {
     const u = Math.min(canvas.width, canvas.height) / UNITS;
+    // The nearest of the portraits under the pointer: they stand in front of everything.
+    const face = blocks.headsShown.filter((q) => q.l.alpha > 0.5 && Math.abs(x - q.x) < 0.42 * q.w && y < q.y && y > q.y - q.h).sort((a, b) => b.y - a.y)[0];
+    if (face) return { on: `people/${face.l.person}` };
     const near = (stage.places ?? []).filter((p) => (looksShown[p.id]?.[0] ?? 0) > 0.5).map((p) => ({ id: p.id, d: Math.hypot(blocks.px([p.x, p.y])[0] - x, blocks.px([p.x, p.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
     if (near && near.d < 32 * u) return { on: `places/${near.id}` };
     const town = blocks.townsShown.filter((t) => t.shown > 0.5).map((t) => ({ id: t.id, d: Math.hypot(blocks.px([t.x, t.y])[0] - x, blocks.px([t.x, t.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
