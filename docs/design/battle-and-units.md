@@ -112,8 +112,8 @@ A skirmish of 15 to 20 seconds has only closing in, a short holding and breaking
 | Picture | What is drawn | What moves |
 |---|---|---|
 | Campaign map | Blocks, one for 1,000 men; no weapons | The army as a whole; blocks leave it and it closes up |
-| Battle, 2.5 to 15 km wide | Units with their mark | Steps, blows, falling, gaps that are filled |
-| Close, under 2.5 km | The same blocks, larger, with shield and weapon in the front rank | The same; the blow is made by the weapon |
+| Battle, 2.5 to 15 km wide; a fight usually 3 to 4 km (28 December) | Units with their mark | Steps, blows, falling, gaps that are filled |
+| Close, under 2.5 km: the exception | The same blocks, larger, with shield and weapon in the front rank | The same; the blow is made by the weapon |
 | Very close, under 1 km | As close | True pace. Not tried |
 
 What it costs to draw, on this machine without a graphics card, 1280 × 720: a clip with 75 to 200 blocks takes 1.0 to 1.25 seconds a picture, 1.13 with shields and weapons. The ground costs most; the number of blocks hardly counts up to there. Shards for every fallen block would be the dearest detail, so they are left out.

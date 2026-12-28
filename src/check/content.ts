@@ -13,7 +13,7 @@ import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
 import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
-import { paceProblems, paceSpans } from "../scene/pace-check.ts";
+import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
 import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
@@ -575,6 +575,7 @@ export function checkProject(root: string, only?: string[]): Issue[] {
       try {
         const s = loadScene(p.root, id);
         out.push(...paceProblems(s, paceSpans(s)).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+        out.push(...nearFights(s).map((text) => ({ level: "warning" as const, where: `scenes/${id}`, text })));
         // One block for 1,000 men on the campaign map, and only there (the owner, 27 Dec 2026, #502).
         const stage = JSON.parse(readFileSync(join(p.root, "data", "map", `${s.file.stage}.json`), "utf8"));
         const cells = Math.min(...Object.values(stage.grids ?? stage).flatMap((q) => (q && typeof q === "object" && typeof (q as { cell?: number }).cell === "number" ? [(q as { cell: number }).cell] : [])));

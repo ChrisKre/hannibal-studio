@@ -7,7 +7,8 @@
  * time, and it fades in where it arrives (docs/style.md "Pace").
  */
 import { battleProblems } from "./battle.ts";
-import { type Moment, momentOf, type Scene } from "./model.ts";
+import tempo from "../../data/battle-tempo.json" with { type: "json" };
+import { type Moment, momentOf, type Scene, timeOf } from "./model.ts";
 import { shownSpans, STEP } from "./ground-check.ts";
 
 /** Layout units a second: about one and a half counters (19 to 26 units wide), or a fortieth of the picture's width. */
@@ -60,6 +61,20 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
     open.clear();
   }
   return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group));
+}
+
+/** Battles seen from nearer than usual (`nearest_km` in data/battle-tempo.json), as sentences: from how near, and when. */
+export function nearFights(s: Scene, step = 0.5): string[] {
+  return s.file.battles.flatMap((b) => {
+    const [from, until] = [timeOf(b.from, s.beats), b.until === undefined ? s.seconds : timeOf(b.until, s.beats)];
+    let near = { km: Infinity, t: from };
+    for (const [a, e] of shownSpans(s))
+      for (let t = Math.max(a, from); t < Math.min(e, until); t += step) {
+        const km = (momentOf(s, t).view.mpu * UW) / 1000;
+        if (km < near.km - 1e-6) near = { km, t };
+      }
+    return near.km < tempo.nearest_km - 0.01 ? [`battle ${b.id} is seen from too near: the picture is ${near.km.toFixed(1)} km wide at ${near.t.toFixed(1)} s, usually at least ${tempo.nearest_km} km (docs/style.md)`] : [];
+  });
 }
 
 /** The spans as sentences: which group, when, how fast, and in which beat; and what a battle promises but does not do in its time. */
