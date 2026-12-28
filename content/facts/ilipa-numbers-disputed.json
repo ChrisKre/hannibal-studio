@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius gives Hasdrubal at Ilipa seventy thousand foot, four thousand horse and thirty-two elephants; Livy says fifty thousand foot and four thousand five hundred horse, and adds that some write of seventy thousand foot",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-20",
+      "words": "His infantry amounted to seventy thousand, his cavalry to four thousand, and his elephants to thirty-two"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "ad quinquaginta milia peditum, quattuor milia et quingentos equites armavit"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "peditum septuaginta milia quidam adducta ad Silpiam urbem scribunt"
+    }
+  ],
+  "hook": "Fifty or seventy thousand men?",
+  "status": "compared",
+  "compared": {
+    "hash": "12a497476a25eaee45ef58ef1dc4ae9e96d474b063d2da5eae8f341cfee7d3de"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Whether tide or wind lowered the lagoon at New Carthage, and whether it happened daily or only now and then, is much debated; Goldsworthy thinks it will probably never be fully settled",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p276"
+    }
+  ],
+  "hook": "Tide or wind? Why the lagoon sank stays open",
+  "status": "compared",
+  "compared": {
+    "hash": "d6c64a8fefcdfd2d90d6b02385483ef522905f329571a8b9a4f4e08bc66a259f"
+  }
+}

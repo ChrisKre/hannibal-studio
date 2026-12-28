@@ -1,0 +1,9 @@
+{
+  "fact": "hoyos-battle-of-22-june",
+  "hash": "07544cce00684ca4b6b8ed8e5b81900b5efbab6e49fcf8b88360dac6e62c7882",
+  "verdict": "supported",
+  "reason": "c12.5 places the battle by the river Metaurus on exactly that day; neither claim nor hook adds a year.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

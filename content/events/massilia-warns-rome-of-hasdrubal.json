@@ -1,0 +1,28 @@
+{
+  "title": "Massilia warns Rome that Hasdrubal is coming",
+  "facts": [
+    "livy-massilia-warns-of-hasdrubal",
+    "goldsworthy-panic-of-207",
+    "goldsworthy-hasdrubal-must-choose-a-side"
+  ],
+  "who": [
+    "romans",
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "208",
+      "to": "208",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "baecula-battle"
+  ],
+  "before": [
+    "hasdrubal-over-the-alps"
+  ],
+  "topics": [
+    "gauls"
+  ]
+}

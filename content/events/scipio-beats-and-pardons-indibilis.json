@@ -1,0 +1,24 @@
+{
+  "title": "Scipio beats Indibilis and Mandonius and pardons them",
+  "facts": [
+    "livy-cattle-as-bait",
+    "livy-scipio-wants-no-hostages",
+    "goldsworthy-indibilis-later-killed"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mutiny-at-sucro"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

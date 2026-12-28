@@ -1,0 +1,23 @@
+{
+  "claim": "Livy reports a story that Fabius warned Livius, still angry with his fellow citizens, not to fight before he knew the enemy; Livius answered that he would fight as soon as he saw them, for he would win either glory from the enemy or joy from the defeat of his fellow citizens",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-40",
+      "words": "memoriae proditum est plenum adhuc irae in civis M. Livium"
+    },
+    {
+      "source": "livy-latin-27-40",
+      "words": "ubi primum hostium agmen conspexisset, pugnaturum"
+    },
+    {
+      "source": "livy-latin-27-40",
+      "words": "aut ex hoste egregiam gloriam inquit aut ex civibus victis gaudium"
+    }
+  ],
+  "hook": "Glory from the enemy, or joy in Rome's defeat",
+  "status": "compared",
+  "compared": {
+    "hash": "e5103646718f9625fe884fad6396082bd0693cc772ef861c7dd5aa1d41dc7968"
+  }
+}

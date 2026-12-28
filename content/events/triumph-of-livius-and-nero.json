@@ -1,0 +1,24 @@
+{
+  "title": "Livius and Nero celebrate one triumph",
+  "facts": [
+    "livy-nero-rides-behind-the-chariot"
+  ],
+  "who": [
+    "livius-salinator",
+    "claudius-nero"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-hears-of-the-metaurus",
+    "hasdrubals-head"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

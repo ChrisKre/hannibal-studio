@@ -1,0 +1,9 @@
+{
+  "fact": "livy-numidians-at-the-empty-camp",
+  "hash": "1e6dc85c5fab069be7465ef87c82ba310d609fdb1fb5adc8b65bd5a410940d3b",
+  "verdict": "supported",
+  "reason": "Livy 27.42 [10]-[11] gives the third-watch departure, the many fires, the tents, the few Numidians at rampart and gates, the brief show at daybreak and the gallop after the army (27.41 [1] names Grumentum); the hook's \"stand guard\" holds only as the pretence Livy describes.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

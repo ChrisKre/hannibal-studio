@@ -1,0 +1,27 @@
+{
+  "title": "Hasdrubal sees through the secret and retreats by night to the Metaurus",
+  "facts": [
+    "livy-one-trumpet-too-many",
+    "livy-hasdrubal-lost-at-the-river",
+    "goldsworthy-guides-perhaps-just-lost"
+  ],
+  "who": [
+    "hasdrubal-barca"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "nero-slips-into-livius-camp"
+  ],
+  "before": [
+    "metaurus-battle"
+  ],
+  "topics": [
+    "rivers"
+  ]
+}

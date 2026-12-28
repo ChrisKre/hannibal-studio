@@ -10,7 +10,7 @@
  * moment at that second. After a change the scene is loaded again from its file, so the page shows what is on disk.
  */
 import { filmsMissing } from "../scene/battle.ts";
-import { momentOf, type Scene, type SceneFile, type Script, type View } from "../scene/model.ts";
+import { momentOf, type Scene, type SceneFile, type Script, type Troops, TROOPS, type View } from "../scene/model.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
@@ -31,7 +31,7 @@ import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
-import { DEED, partName, SIDES } from "../studio/names.ts";
+import { DEED, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
@@ -367,7 +367,7 @@ export async function main(): Promise<void> {
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
+  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
   /** What the picture shows now, as targets; a group in a fight is there through its units. */
   const inPicture = () => {
     const m = momentOf(scene, t);
@@ -615,6 +615,28 @@ export async function main(): Promise<void> {
     const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "camera", key }, { op: "lock", scene: name, target: `camera/${index}` }], note: "Kamera hier gesetzt" });
     if (r && !r.refused) setFree(false);
   });
+  // ---- How troops look (#551) ----------------------------------------------------------------------------------------
+  // The picker only tries a look on; the button writes it into the scene from this second on.
+  if (!assets.blocks.map) {
+    const pick = el("select", { id: "troops", title: "Truppen anders ansehen. Der Film ändert sich dabei nicht" }, el("option", { value: "" }, "Truppen wie im Film"), ...TROOPS.map((k) => el("option", { value: k, ...(k === look.troops ? { selected: "" } : {}) }, `Truppen als ${TROOP_LOOKS[k]}`)));
+    const keep = el("button", { title: "Ab dieser Sekunde sehen die Truppen im Film so aus, bis zum nächsten Wechsel" }, "◆ Ab hier im Film so");
+    const shows = () => {
+      if (pick.value) look.troops = pick.value as Troops;
+      else delete look.troops;
+      assets.troops = look.troops;
+      keep.hidden = !look.troops;
+      redraw();
+    };
+    pick.addEventListener("change", shows);
+    keep.hidden = !look.troops;
+    keep.addEventListener("click", async () => {
+      const r = await act("/session/apply", { ops: [{ op: "key", scene: name, target: "troops", key: { at: beatTimeOfAt(t), look: look.troops } }], note: `Truppen als ${TROOP_LOOKS[look.troops!]}` });
+      if (!r || r.refused) return;
+      pick.value = "";
+      shows();
+    });
+    timeline.extra.append(pick, keep);
+  }
   /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
   const groupKeyHere = async (o: Obj) => {
     const id = o.target.slice(7);
@@ -1402,7 +1424,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}${look.troops ? `&troops=${look.troops}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Scipio was willing to accept the heavy losses of attacking the walls of New Carthage head on, because this drew the defenders away from the wall along the lagoon",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p276"
+    }
+  ],
+  "hook": "Scipio accepts heavy losses to draw eyes from the lagoon",
+  "status": "compared",
+  "compared": {
+    "hash": "d5674272606e81196c81c0dab8057d8a19bb1c38f4b6cc1c670ff5588071baf3"
+  }
+}

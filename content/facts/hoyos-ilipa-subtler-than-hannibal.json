@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the manoeuvre by which Scipio won at Ilipa was subtler than anything Hannibal had ever tried, and must have shown Hannibal that Rome now had a commander who was his equal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    }
+  ],
+  "hook": "Rome now has a general who can match Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "c678e87fe271b9fead5d9b7b38751b765c3a5c8284a731440ac9e446d38f7641"
+  }
+}

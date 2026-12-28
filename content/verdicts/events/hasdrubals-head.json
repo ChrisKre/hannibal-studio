@@ -1,8 +1,8 @@
 {
   "event": "hasdrubals-head",
-  "hash": "f5f6602a1744a14bfa7a71df508b1495c443bc06551051684c7af90485f2a258",
+  "hash": "8a37274ad99fb5d7500a5166817e5067fd25605aa9746a00f56a753ef3985c5f",
   "verdict": "supported",
-  "reason": "Livy 27.51 [11]-[12] names Caius Claudius the consul and Hannibal; the cognomen Nero does not appear. The date 207 is marked guessed and nothing in the passage contradicts it.",
+  "reason": "Livy 27.51 [11]-[12] has the consul Claudius order the head thrown before the enemy outposts and gives Hannibal's reaction; Hoyos c12.5 agrees, and nothing contradicts 207.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

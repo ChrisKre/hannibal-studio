@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the consuls celebrated one triumph together: Livius drove in a chariot with his soldiers behind him, Nero rode on horseback without his, but the talk of the crowd followed Nero all the way to the Capitol, and the soldiers' mocking songs, too, were aimed at him more than at Livius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-9",
+      "words": "ut M. Livium quadrigis urbem ineuntem milites sequerentur, C. Claudius equo sine militibus inveheretur"
+    },
+    {
+      "source": "livy-latin-28-9",
+      "words": "hi sermones spectantium Neronem usque in Capitolium prosecuti sunt"
+    },
+    {
+      "source": "livy-latin-28-9",
+      "words": "plura carmina militaribus iocis in C. Claudium quam in consulem suum iactata"
+    }
+  ],
+  "when": "207 BC",
+  "hook": "One consul has the chariot, the other has the crowd",
+  "status": "compared",
+  "compared": {
+    "hash": "ea017ae430534e26de0d7948bb1d35e0fa4414d2de62d3d0a74602bc3b546144"
+  }
+}

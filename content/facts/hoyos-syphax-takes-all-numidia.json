@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that after King Gaia's death in 206 his Massylian kingdom passed through several hands until his son Masinissa won it, and that Syphax then drove Masinissa out and united all Numidia under himself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    }
+  ],
+  "hook": "Syphax becomes king of all Numidia",
+  "status": "compared",
+  "compared": {
+    "hash": "e81085259b7c1623ee2e09c4ab8d6131f7a175757419c980374af3d63719a067"
+  }
+}

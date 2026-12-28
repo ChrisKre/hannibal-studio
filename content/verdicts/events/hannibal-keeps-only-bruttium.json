@@ -1,8 +1,8 @@
 {
   "event": "hannibal-keeps-only-bruttium",
-  "hash": "4b7693fdc8d08aa922ead39a845bffb3fdcb140d7eb319488ea875517ed3e771",
+  "hash": "18056419eac59756d06f985171a28db5f8537f7a870b7a203aee97285191b0ce",
   "verdict": "supported",
-  "reason": "28.11 [15] has Lucania return and 28.12 [6] has Hannibal withdrawn into the corner of Bruttium with the rest of Italy given up, and nothing contradicts the guessed 207-206.",
+  "reason": "Livy 28.11.15 has the Lucanians return to Rome and 28.12.6 has the rest of Italy given up for Bruttium; the guessed date is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Mago tried on his way to take New Carthage by night, at the stretch of wall where the Romans had got in; but the garrison was warned and waiting behind the gate, and drove his men back to the ships, where many drowned in the dark",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-36",
+      "words": "partem eam muri qua capta Carthago ab Romanis fuerat, ducit"
+    },
+    {
+      "source": "livy-latin-28-36",
+      "words": "patefacta repente porta Romani cum clamore erumpunt"
+    },
+    {
+      "source": "livy-latin-28-36",
+      "words": "multique adnantes navibus"
+    }
+  ],
+  "hook": "Mago tries Scipio's stretch of wall, and fails",
+  "status": "compared",
+  "compared": {
+    "hash": "7e1fc6e8fa39db233535891bac859692de194ddb067b030ac654963c93bd6acf"
+  }
+}

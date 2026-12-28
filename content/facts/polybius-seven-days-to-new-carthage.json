@@ -17,6 +17,9 @@
   ],
   "hook": "On the seventh day the army stands before the town",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-seven-days-too-short"
+  ],
   "compared": {
     "hash": "cc2d85e3a418ebe6a1fd2bdcc1e4afc18ab98f062cef7621f719a5c01cf0c0a7"
   }

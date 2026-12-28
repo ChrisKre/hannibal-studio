@@ -1,0 +1,8 @@
+{
+  "event": "mutiny-at-sucro",
+  "hash": "1db3e41501b61fa0782568d4fb5451675d211e1b91b3527dfef49a037331736a",
+  "verdict": "supported",
+  "reason": "Livy 28.24.1 and 28.24.5-13 give the illness and the mutiny in the camp at Sucro, as does Goldsworthy p284; the guessed 206 is uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

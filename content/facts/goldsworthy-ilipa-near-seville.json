@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says Ilipa was probably in the region of today's Seville, near Alcalá del Río; Hoyos thinks a place near Castulo more likely",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p279"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    }
+  ],
+  "hook": "Two historians, two places for the battle of Ilipa",
+  "status": "compared",
+  "compared": {
+    "hash": "c623ecc0ca737699f1cdf94ad96f3256449083138d1de7eb6d901f5f9f78e996"
+  }
+}

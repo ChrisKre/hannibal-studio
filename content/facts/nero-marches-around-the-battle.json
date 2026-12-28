@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy both say that rough or hilly ground kept Nero, on the right wing, from reaching the enemy; so he led men off, Livy says some cohorts, behind the Roman line and round the other end, and struck Hasdrubal's men in flank and rear, which decided the battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "owing to the rough ground in front of him"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "after passing the left of the Roman line, fell upon the flank of the Carthaginians"
+    },
+    {
+      "source": "polybius-shuckburgh-11-1",
+      "words": "as soon as Claudius fell upon the rear of the enemy the battle ceased to be equal"
+    },
+    {
+      "source": "livy-latin-27-48",
+      "words": "cohortes aliquot subductas e dextro cornu"
+    },
+    {
+      "source": "livy-latin-27-48",
+      "words": "post aciem circumducit"
+    }
+  ],
+  "hook": "Nero cannot reach the enemy, so he marches around the battle",
+  "status": "compared",
+  "compared": {
+    "hash": "442b588a75d929d85ef500d60105d255657d5ebc3ab43b972a22ed37bf1f836f"
+  }
+}

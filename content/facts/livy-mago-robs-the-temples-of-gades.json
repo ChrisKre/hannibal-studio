@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the senate of Carthage ordered Mago to take his fleet from Gades to Italy, hire Gauls and Ligurians and join Hannibal; besides the money sent from Carthage he took what he could from Gades, plundering the treasury and even the temples and forcing private people to hand over their gold and silver",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-36",
+      "words": "ut classem quam Gadibus haberet in Italiam traiceret"
+    },
+    {
+      "source": "livy-latin-28-36",
+      "words": "coniungeret se Hannibali"
+    },
+    {
+      "source": "livy-latin-28-36",
+      "words": "non aerario modo eorum sed etiam templis spoliatis"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "quod portae sibi socio atque amico clausae forent"
+    }
+  ],
+  "hook": "Mago plunders his own ally's temples",
+  "status": "compared",
+  "compared": {
+    "hash": "e0c81d563beee66e37ffdc8a51be8a7802ca1b77ab49d61f0367945d190f9293"
+  }
+}

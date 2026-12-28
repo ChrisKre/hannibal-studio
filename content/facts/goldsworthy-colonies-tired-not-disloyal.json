@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says the twelve Latin colonies that refused men and money in 209 seem to have acted from exhaustion more than from disloyalty",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p238"
+    }
+  ],
+  "hook": "More exhausted than disloyal, it seems: twelve colonies say no",
+  "status": "compared",
+  "compared": {
+    "hash": "49d608c2728711aacf92006ef8eceb3d060d6bdd0b98be14b6f1d70cf73a50ae"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says some of Scipio's soldiers had been in Spain for more than ten years, and that their wish to go home may be understandable; most mutinies, he adds, broke out when armies were idle, and often had complex causes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p284"
+    }
+  ],
+  "hook": "Ten years in Spain, and now nothing to do",
+  "status": "compared",
+  "compared": {
+    "hash": "d7345c6c9b9e7a5b09a080711f0a64c3105bfdbca3035f081ff5f9ddd303f1b5"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that at the games Scipio gave at New Carthage for his father and uncle two noble cousins, Corbis and Orsua, fought with swords for the rule of their town; Scipio wanted to settle it with words, but they refused, and the older, more skilled Corbis won easily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-21",
+      "words": "quod mortis causa patris patruique paraverat"
+    },
+    {
+      "source": "livy-latin-28-21",
+      "words": "Corbis et Orsua, patrueles fratres, de principatu civitatis"
+    },
+    {
+      "source": "livy-latin-28-21",
+      "words": "cum verbis disceptare Scipio vellet ac sedare iras"
+    },
+    {
+      "source": "livy-latin-28-21",
+      "words": "Maior usu armorum et astu facile stolidas vires minoris superavit"
+    }
+  ],
+  "hook": "Two cousins let the sword decide who rules",
+  "status": "compared",
+  "compared": {
+    "hash": "82b3d3d892a3086e61a1774f42b81a2ad8bc6b620bac926cae5b9b8877036627"
+  }
+}

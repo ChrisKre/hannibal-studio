@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says eight thousand soldiers in the camp at Sucro asked why they were not sent home if the war was over, and demanded their overdue pay; they drove out their tribunes and made two common soldiers, Albius and Atrius, their leaders, who even had the rods and axes of a commander carried",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-24",
+      "words": "civilis alius furor in castris ad Sucronem ortus. octo ibi milia militum erant"
+    },
+    {
+      "source": "livy-latin-28-24",
+      "words": "cur in Italiam non revehi?"
+    },
+    {
+      "source": "livy-latin-28-24",
+      "words": "gregarios milites, C. Albium Calenum et C. Atrium Umbrum"
+    },
+    {
+      "source": "livy-latin-28-24",
+      "words": "fasces securesque, attrectare ausi"
+    },
+    {
+      "source": "livy-latin-28-25",
+      "words": "stipendium non datum ad diem iactabatur"
+    }
+  ],
+  "hook": "Eight thousand Romans drive out their officers",
+  "status": "compared",
+  "compared": {
+    "hash": "9cf8cf3af2f8404d2285b2e8f3e52a45932cd4bd7cec7938782f6e690b057d5b"
+  }
+}

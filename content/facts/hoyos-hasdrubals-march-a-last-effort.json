@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the plan to send Hasdrubal to Italy was older, but its purpose had changed: in 216 and 215 he was to strengthen a victorious Hannibal, now he was to bring him help in a last effort",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.2"
+    }
+  ],
+  "hook": "An old plan returns, now as a last hope",
+  "status": "compared",
+  "compared": {
+    "hash": "50e92de297979dff30808dff6e93245f3d2d4bf5c8371693a8eeffdbbe35a3ed"
+  }
+}

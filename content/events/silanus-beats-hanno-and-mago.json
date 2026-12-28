@@ -1,0 +1,25 @@
+{
+  "title": "Silanus surprises Mago and Hanno in Celtiberia",
+  "facts": [
+    "livy-silanus-outruns-the-news"
+  ],
+  "who": [
+    "mago"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "spain-divided-207"
+  ],
+  "before": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Nero's march from one wing to the other end of the battlefield showed a tactical flexibility that would have been unthinkable in the legions of 218",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p243"
+    }
+  ],
+  "hook": "The Roman army of 218 could not have done this",
+  "status": "compared",
+  "compared": {
+    "hash": "03a430c99b0eded706acf5ed7b5b9070f50a257125ca4141b9b095a75aee3b55"
+  }
+}

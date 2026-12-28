@@ -1,0 +1,14 @@
+{
+  "claim": "Hasdrubal's captured letter said that he hoped to meet Hannibal in Umbria, but Goldsworthy points out that Livy does not say where in that large region",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p240"
+    }
+  ],
+  "hook": "The brothers were to meet in Umbria. But where?",
+  "status": "compared",
+  "compared": {
+    "hash": "fb35ecb30b9d5b388ecf4f1978f2617e4ae070a5bf1a60f30f62ec645910db06"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Polybius argued that Scipio did not himself believe the stories of divine help with which he inspired his men; Goldsworthy says that may be so, but that other sources show a man who believed in a special relationship with the gods",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p271"
+    }
+  ],
+  "hook": "Did Scipio believe his own stories of divine help?",
+  "status": "compared",
+  "compared": {
+    "hash": "140480322d08253011ce8daad688673c18387108cdce063ad19ce087760219b5"
+  }
+}

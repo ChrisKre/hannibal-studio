@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says men and women from the fields lined the whole road of Nero's march with prayers and praise and pressed on the soldiers what they needed; the soldiers took no more than they had to, marched day and night and hardly rested",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-45",
+      "words": "ordinibus virorum mulierumque undique ex agris effusorum, inter vota ac preces et laudes ibant"
+    },
+    {
+      "source": "livy-latin-27-45",
+      "words": "ne quid ultra usum necessarium sumerent"
+    },
+    {
+      "source": "livy-latin-27-45",
+      "words": "diem ac noctem ire"
+    }
+  ],
+  "hook": "Crowds line the road, and the soldiers hardly stop",
+  "status": "compared",
+  "compared": {
+    "hash": "57ce9427b81d1bf20b158ff23e9f72b99505cef1d6112e018a00e4f3977f815b"
+  }
+}

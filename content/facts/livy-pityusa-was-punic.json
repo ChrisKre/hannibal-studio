@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Carthaginians then lived on the island of Pityusa and gladly gave Mago food, young men and weapons; but on the larger Balearic island he was met with a hail of sling stones so dense that his ships did not dare enter the harbour",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-37",
+      "words": "Pityusam insulam centum milia ferme a continenti"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "commeatus modo benigne praebiti"
+    },
+    {
+      "source": "livy-latin-28-37",
+      "words": "tanta vis lapidum creberrimae grandinis modo"
+    }
+  ],
+  "hook": "A hail of stones keeps Mago's fleet out of the harbour",
+  "status": "compared",
+  "compared": {
+    "hash": "d3fcbd48257a488d9dea80ba5abd2bad16017bad8e2fdd8c304fb93af93001ec"
+  }
+}

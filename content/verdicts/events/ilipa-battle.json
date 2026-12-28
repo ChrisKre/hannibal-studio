@@ -1,8 +1,8 @@
 {
   "event": "ilipa-battle",
-  "hash": "47cf92526bfea21a596dfc43875b1757913dc7517d7b8bf8fe2370371d8ed48b",
+  "hash": "c16b50c874e82148a5752623922e17faf5afeefc3c5325b8354e7a8edbafb62d",
   "verdict": "supported",
-  "reason": "Polybius 11.20 puts the armies \"within a short distance of Ilipa\" and names Scipio. The date 206 is guessed and is not contradicted.",
+  "reason": "Polybius 11.20 places the camp near Ilipa and 11.24 describes the rout; the guessed 206 agrees with Goldsworthy p279 and Hoyos c13.1.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

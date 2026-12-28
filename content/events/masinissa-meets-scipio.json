@@ -1,0 +1,23 @@
+{
+  "title": "Masinissa meets Scipio and promises his help",
+  "facts": [
+    "livy-masinissa-meets-scipio"
+  ],
+  "who": [
+    "masinissa",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-beats-and-pardons-indibilis"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

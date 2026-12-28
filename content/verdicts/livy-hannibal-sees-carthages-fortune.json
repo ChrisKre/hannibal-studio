@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-sees-carthages-fortune",
+  "hash": "ac2fe3e3213535cf162c520a66db1a3d57c4e19949fa294f399362343bbfea3b",
+  "verdict": "supported",
+  "reason": "27.51 [11]-[12] says every part (Nero appears there as \"C. Claudius consul\"), and 27.49 [4] confirms Hasdrubal was Hannibal's brother.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

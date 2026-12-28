@@ -247,7 +247,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         if (!/^[\w-]+$/.test(name) || !existsSync(join(root, "content", "scenes", `${name}.json`))) throw new Error(`no scene "${name}"`);
         if (!Number.isFinite(t)) throw new Error("no second given");
         const light = url.searchParams.get("light");
-        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined);
+        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined, url.searchParams.get("troops") ?? undefined);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;

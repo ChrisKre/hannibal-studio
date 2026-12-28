@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hasdrubal, son of Gisco, won Syphax for Carthage in spite of Scipio's charm by offering him his daughter Sophoniba as a wife, but thinks that more than romance was needed: Syphax must have judged that in Africa Carthage still had the better prospects",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c13.1"
+    }
+  ],
+  "hook": "Scipio brings charm, Hasdrubal brings a bride",
+  "status": "compared",
+  "compared": {
+    "hash": "ed46c382cf80ed681b6504766494d7b9c688aef974275d2bfb43d98242666e5e"
+  }
+}

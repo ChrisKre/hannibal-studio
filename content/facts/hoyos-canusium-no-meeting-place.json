@@ -1,0 +1,14 @@
+{
+  "claim": "Some think Hannibal stopped at Canusium because he expected his brother there; Hoyos finds this hardly plausible and thinks it much more likely that he wanted to give Hasdrubal's messengers a chance to find him",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.4"
+    }
+  ],
+  "hook": "Why did Hannibal stop at Canusium?",
+  "status": "compared",
+  "compared": {
+    "hash": "3c44fd5bbc874babc50efa7c5f560114477b0ca46d4dccfe77e5fbf91bc9ef72"
+  }
+}

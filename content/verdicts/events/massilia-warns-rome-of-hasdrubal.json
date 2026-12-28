@@ -1,0 +1,8 @@
+{
+  "event": "massilia-warns-rome-of-hasdrubal",
+  "hash": "5df2f3df633b1c7b778bd8acc1c1c5385a7beefe8cb47e8594404008a66c2209",
+  "verdict": "supported",
+  "reason": "Livy 27.36.1 has Massiliot envoys report that Hasdrubal had crossed into Gaul, and p239 calls their messages a warning of his progress; the guessed 208 fits p239 and Livy 27.36.4 and 27.36.10.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

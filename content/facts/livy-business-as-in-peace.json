@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says the victory over Hasdrubal changed life in Rome: from then on people dared to buy and sell, to lend money and to pay their debts again, just as in peacetime",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-51",
+      "words": "iam inde haud secus quam in pace res inter se contrahere vendendo, emendo"
+    }
+  ],
+  "hook": "People in Rome lend money again",
+  "status": "compared",
+  "compared": {
+    "hash": "8a55d6f413077d0afc1b3e462103eb62f1c06f377244bac4e4a02be601636031"
+  }
+}

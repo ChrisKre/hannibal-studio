@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hasdrubal-hides-his-army-in-towns",
+  "hash": "87a70ee2ffb0dd84bca91d6c07249d9a0d2f5ef73c59b72deab9456c9aa285c3",
+  "verdict": "supported",
+  "reason": "Livy 28.2.15-16 gives the retreat, and the army spread over the towns before he crossed to Gades; 28.3.1 gives Scipio's reasoning and turning back.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

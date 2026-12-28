@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos sets the throwing of Hasdrubal's head beside what Hannibal had done: he had looked for Flaminius's body to bury it, and had buried Aemilius Paullus and Marcellus with honour; he finds Nero's act understandable, but not praiseworthy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.5"
+    }
+  ],
+  "hook": "Hannibal buried his enemies. Rome threw him his brother's head",
+  "status": "compared",
+  "compared": {
+    "hash": "6b6951d30aa21fc1a4f3628d7c0da423bd306bf57d842d57779b064263b00ca4"
+  }
+}

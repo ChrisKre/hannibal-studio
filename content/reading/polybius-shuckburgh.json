@@ -903,6 +903,93 @@
         "scipio-called-king"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.1": {
+      "date": "2026-12-28",
+      "hash": "6d846cc6313d4bc8f53bd4efcd6a27b26ae4f7dbdab8ad8be5170a75c3d247d3",
+      "facts": [
+        "metaurus-elephants-harm-both-sides",
+        "nero-marches-around-the-battle"
+      ],
+      "covered": [
+        "hasdrubal-crosses-the-alps",
+        "hasdrubal-dies-fighting"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.2": {
+      "date": "2026-12-28",
+      "hash": "e71d35ab904840d2666848cbb2f8bb2b586184c00e3652a1715c183abbc016f4",
+      "facts": [
+        "polybius-gauls-asleep-in-the-camp",
+        "polybius-hasdrubal-thought-of-defeat"
+      ],
+      "covered": [
+        "hasdrubal-dies-fighting"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.3": {
+      "date": "2026-12-28",
+      "hash": "92e54c889bcedaa0d88c0c07f01e768d53812dfaa38cfdbad664f1d8113018d1",
+      "facts": [
+        "metaurus-dead-disputed",
+        "polybius-gauls-asleep-in-the-camp",
+        "rome-cannot-believe-the-metaurus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.20": {
+      "date": "2026-12-28",
+      "hash": "06b1c9a3d59c7a05f909277f14dc59765e8c7ea0aa58ad3069d1da7e7958a116",
+      "facts": [
+        "ilipa-numbers-disputed",
+        "scipio-does-not-trust-his-spaniards",
+        "scipio-turns-his-line-inside-out"
+      ],
+      "covered": [
+        "ilipa-flight"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.21": {
+      "date": "2026-12-28",
+      "hash": "0dc8e8c1be5eb528927805c3219a094807b87629540b871b2125e8f0b9447bcf",
+      "facts": [
+        "horsemen-behind-the-hill-at-ilipa"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.22": {
+      "date": "2026-12-28",
+      "hash": "b38b27600ab8e9e161423b1d78d9973995dcacd3615c4449945ea1eccde1af8e",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.23": {
+      "date": "2026-12-28",
+      "hash": "7761dde9d9e942b8d4bee409784dc2e46061b9e9c407ded9803691dd65772ee4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "11.24": {
+      "date": "2026-12-28",
+      "hash": "0ef946cad35a6432084a077d9e0399e1310a10408a106bc92e532cb2d4bd203a",
+      "facts": [
+        "best-troops-at-ilipa-never-fight",
+        "ilipa-fought-on-an-empty-stomach"
+      ],
+      "covered": [
+        "ilipa-flight"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

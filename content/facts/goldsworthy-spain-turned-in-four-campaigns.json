@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that when Scipio came to Spain in 210 the balance was wholly on Carthage's side, and that he turned it round in only four campaigns with far smaller means than his enemies; anger at Carthage's harsh rule helped, but the main reason was his own ability",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p285"
+    }
+  ],
+  "hook": "Four campaigns, and Spain changes hands",
+  "status": "compared",
+  "compared": {
+    "hash": "3597362ad88d2a566b5093271e34416e83b6e74f71e89b2bd34bdfb95af6f8c2"
+  }
+}

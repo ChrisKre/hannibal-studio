@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Umbria as a meeting place is a clue to what Hasdrubal had in mind: the road from Ariminum to Rome, the Via Flaminia, ran there, and the joined armies were to make Rome their objective",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c12.4"
+    }
+  ],
+  "hook": "Were the brothers going to march on Rome together?",
+  "status": "compared",
+  "compared": {
+    "hash": "bf4b96567f3791bf150bd2030ae283da52b096c54db537fe81ee84a7937caf27"
+  }
+}

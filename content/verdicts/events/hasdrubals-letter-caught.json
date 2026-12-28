@@ -1,0 +1,8 @@
+{
+  "event": "hasdrubals-letter-caught",
+  "hash": "8e0335786573b00bfe34dc3b201f4c55ee4aea217ca33ed0f4b06c67ef7f30e5",
+  "verdict": "supported",
+  "reason": "Livy 27.43 [1]-[5] tells the capture of the riders and the reading of the letter, p240 and c12.4 agree, and nothing contradicts 207.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

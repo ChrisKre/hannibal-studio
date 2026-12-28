@@ -1,8 +1,8 @@
 {
   "event": "scipio-takes-command-in-spain",
-  "hash": "a81d975dbedfeb3db3f5481ccb45e369d708e67389444efa5a9ad0998349e2b8",
+  "hash": "3ac256c12af5b6232ab73209ab1aa25bb5cd476f28b56b30c1e944538adb3005",
   "verdict": "supported",
-  "reason": "Livy 26.18 [2] and [6]-[9] puts the election at Rome on the Campus Martius and nothing contradicts the guessed 211-210 BC, though Polybius 10.2, listed under told_by, does not tell of the election at all.",
+  "reason": "Livy 26.18.2-9 places the vote at Rome after Capua's recovery; Goldsworthy p269 has Scipio replace Nero at the end of 210, so the guessed 211-210 holds.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

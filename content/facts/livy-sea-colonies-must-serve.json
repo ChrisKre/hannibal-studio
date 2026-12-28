@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that for the levy against Hasdrubal and Hannibal even the colonies on the coast had to give soldiers, though they were said to be freed from it by a sacred right; only Antium and Ostia kept the exemption, and their young men had to swear not to sleep outside the walls for more than thirty days while the enemy was in Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-38",
+      "words": "colonos etiam maritimos, qui sacrosanctam vacationem dicebantur habere, dare milites cogebant"
+    },
+    {
+      "source": "livy-latin-27-38",
+      "words": "praeter Antiatem Ostiensemque vacatio observata est"
+    },
+    {
+      "source": "livy-latin-27-38",
+      "words": "supra dies triginta non pernoctaturos se extra moenia coloniae suae"
+    }
+  ],
+  "when": "207 BC",
+  "hook": "Rome drafts even men said to be free by a sacred right",
+  "status": "compared",
+  "compared": {
+    "hash": "e671ff4cc93233d1d1c07ea8222bab505fd5baabc4a4f4aa35970861d5857c03"
+  }
+}

@@ -11,9 +11,9 @@ import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
-import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES } from "./names.ts";
+import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, TROOP_LOOKS } from "./names.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -70,6 +70,7 @@ const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
   { layer: "time", label: (x) => `Licht: ${LIGHT[String(x.light)] ?? x.light}`, times: ["at"] },
   { layer: "realms", label: (x) => (x.after ? `Reiche nach ${x.after}` : x.year === null ? "Reiche aus" : `Reiche ${x.year} v. Chr.`), times: ["at"] },
   { layer: "cities", label: (x) => `Städte: ${Object.entries((x.show ?? {}) as Record<string, string>).map(([id, how]) => cityName(id, how)).join(", ")}`, times: ["at"] },
+  { layer: "troops", label: (x) => `Truppen als ${TROOP_LOOKS[String(x.look)] ?? x.look}`, times: ["at"] },
   { layer: "grows", label: (x) => `Wachsendes Gebiet ${x.area}`, times: ["at"] },
   { layer: "spotlights", label: (x) => `Scheinwerfer: ${(x.on as string[]).map((q) => SIDES[q] ?? q).join(", ")}`, times: ["from", "to"] },
   { layer: "sounds", label: (x) => (x.off ? `Ton aus: ${x.id}` : `Ton: ${x.sound}`), times: ["at", "until"] },

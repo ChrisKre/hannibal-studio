@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy both say Scipio had his men eat before they marched out, while the attack drove Hasdrubal's men out of their camp without food; Livy says Scipio dragged out the day on purpose until hunger, thirst and the midday heat had weakened them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-22",
+      "words": "without waiting for the men to get breakfast"
+    },
+    {
+      "source": "polybius-shuckburgh-11-24",
+      "words": "had prevented them from fortifying themselves with the proper food"
+    },
+    {
+      "source": "livy-latin-28-14",
+      "words": "ut ante lucem viri equique curati et pransi essent"
+    },
+    {
+      "source": "livy-latin-28-15",
+      "words": "ad id sedulo diem extraxerat Scipio ut sera pugna esset"
+    }
+  ],
+  "hook": "Scipio's men have eaten. The others have not",
+  "status": "compared",
+  "compared": {
+    "hash": "42882a3aead39874626267cfe07fc38631fad1a5121e1b93260523752ec123d7"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that at Grumentum Nero copied his enemy's cunning: by night he sent five cohorts and five maniples over the bare hills, where nobody feared an ambush, and they came down behind Hannibal's army; more than eight thousand of Hannibal's men fell, Livy says, and about five hundred on the Roman side",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-41",
+      "words": "tum consul ingenio hostis usus"
+    },
+    {
+      "source": "livy-latin-27-41",
+      "words": "quinque cohortes additis quinque manipulis nocte iugum superare"
+    },
+    {
+      "source": "livy-latin-27-42",
+      "words": "supra octo milia hominum occisa"
+    },
+    {
+      "source": "livy-latin-27-42",
+      "words": "circa quingentos Romanorum sociorumque victores ceciderunt"
+    }
+  ],
+  "hook": "A consul uses Hannibal's own kind of trick against him",
+  "status": "compared",
+  "compared": {
+    "hash": "8703a7480548e570e248721c66ea9fb232f442287a4aa43603b89a634bd887cb"
+  }
+}

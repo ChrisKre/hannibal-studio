@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says people in Rome, frightened by Nero's march, spoke of two Punic wars, two huge armies and almost two Hannibals in Italy, and said that Hasdrubal could boast more than Hannibal, for he had gathered an army in the very places where his brother had lost most of his men to hunger and cold",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-44",
+      "words": "nunc duo bella Punica facta, duos ingentes exercitus, duos prope Hannibales in Italia esse"
+    },
+    {
+      "source": "livy-latin-27-44",
+      "words": "quippe in iis locis hunc coegisse exercitum quibus ille maiorem partem militum fame ac frigore"
+    }
+  ],
+  "hook": "Almost two Hannibals in Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "790feb895c79877e11864a4740157c50b94102b88e41b051f5af4ba86c2d4127"
+  }
+}

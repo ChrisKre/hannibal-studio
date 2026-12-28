@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says Nero set out for Apulia in the night after the battle and marched faster than he had come: on the sixth day he was back in his camp facing Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-50",
+      "words": "ea nocte quae secuta est pugnam profectus in Apuliam citatiore quam inde venerat agmine die sexto ad stativa sua atque ad hostem pervenit"
+    }
+  ],
+  "hook": "On the sixth day, Nero stands before Hannibal again",
+  "status": "compared",
+  "compared": {
+    "hash": "fd0d9aa0ad2594d2d4c0310e2b13222a8ecbf6e6719a8022c7928967f4f0f673"
+  }
+}

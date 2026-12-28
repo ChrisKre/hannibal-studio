@@ -1,0 +1,25 @@
+{
+  "title": "Mago leaves Gades, fails at New Carthage and sails to the islands",
+  "facts": [
+    "livy-mago-robs-the-temples-of-gades",
+    "livy-mago-fails-at-new-carthage",
+    "livy-mago-crucifies-magistrates",
+    "livy-pityusa-was-punic"
+  ],
+  "who": [
+    "mago"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-meets-scipio"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

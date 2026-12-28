@@ -1,0 +1,14 @@
+{
+  "claim": "Livy says Hasdrubal's guides deserted him in the night; Goldsworthy says night marches have always been difficult and that the mistake may have been an accident",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p241"
+    }
+  ],
+  "hook": "Betrayed by his guides, or simply lost in the dark?",
+  "status": "compared",
+  "compared": {
+    "hash": "e026f4852172bcfaa4765ed53bba788454b934d7446bf9569d4633f236408d51"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says Hasdrubal found Scipio more astonishing face to face than in his deeds of war, and concluded that Carthage should no longer ask how Spain was lost but how Africa could be kept",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-18",
+      "words": "mirabiliorem sibi eum congresso coram visum prae se ferebat quam bello rebus gestis"
+    },
+    {
+      "source": "livy-latin-28-18",
+      "words": "non quo modo Hispaniae amissae sint quaerendum magis Carthaginiensibus esse quam quo modo Africam retineant cogitandum"
+    }
+  ],
+  "hook": "Never mind how Spain was lost. How do we keep Africa?",
+  "status": "compared",
+  "compared": {
+    "hash": "e6e1c28148fc181efd2afedd295502ebe94979d41d14af6fe4685afd88e7a632"
+  }
+}

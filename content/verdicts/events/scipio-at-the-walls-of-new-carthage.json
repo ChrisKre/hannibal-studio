@@ -1,8 +1,8 @@
 {
   "event": "scipio-at-the-walls-of-new-carthage",
-  "hash": "9bc1f90e36a9b77c1533d706d3d2fa2e7ce44809c54b318c61f9d321cd50c8d3",
+  "hash": "4eefdcf6ee2e4360a68a44c85e08a42aaeb88561c82f5b4bd9fed387be8d10bf",
   "verdict": "supported",
-  "reason": "10.9 and Livy 26.42 [6] place the camp at New Carthage, 10.11 and Livy 26.43 give the speech there, Laelius comes with the fleet, and the date 209 BC is marked guessed and not contradicted.",
+  "reason": "Polybius 10.9 and Livy 26.42 [6] state the camp on the north side of New Carthage, Polybius 10.11 and Livy 26.43 give the speech, and the guessed year fits Goldsworthy p271.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

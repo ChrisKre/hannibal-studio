@@ -1,0 +1,31 @@
+{
+  "claim": "Before the battle that Polybius sets near Ilipa, Scipio had usually drawn up the Romans in the centre and the Spaniards on the wings, Polybius and Livy both say; on the day he had chosen for battle Scipio turned his order round, with the Spaniards in the centre and the Romans on the wings, and came out early in the morning",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-22",
+      "words": "placing the Iberians in the centre and the Roman legionaries on the two wings"
+    },
+    {
+      "source": "livy-latin-28-14",
+      "words": "omnia de industria in eum diem quo pugnaturus erat mutavit"
+    },
+    {
+      "source": "livy-latin-28-14",
+      "words": "Romano milite cornibus firmatis, sociis in mediam aciem acceptis"
+    },
+    {
+      "source": "polybius-shuckburgh-11-20",
+      "words": "advanced to within a short distance of Ilipa and there encamped"
+    },
+    {
+      "source": "polybius-shuckburgh-11-22",
+      "words": "just as the sun was appearing above the horizon"
+    }
+  ],
+  "hook": "Hasdrubal knows Scipio's line. Then Scipio turns it inside out",
+  "status": "compared",
+  "compared": {
+    "hash": "2fe73d612d9e5355e1b6dc2943e302237601d6d6c7d6e7ba5654534215ff4244"
+  }
+}

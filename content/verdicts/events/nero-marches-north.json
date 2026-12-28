@@ -1,0 +1,8 @@
+{
+  "event": "nero-marches-north",
+  "hash": "6b28d457d2bcce39f900f08e3626b72bb803b59013267de23342be3aa936082b",
+  "verdict": "supported",
+  "reason": "Livy 27.43.11-12 has the false Lucanian target, the night departure and the march to his colleague, and p240 names that colleague as Salinator; the guessed 207 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

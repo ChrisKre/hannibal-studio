@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio sailed to King Syphax with only two ships and came into the harbour at the same time as Hasdrubal, who had just been driven from Spain; the king had both men to dinner, where they lay on the same couch, and Scipio charmed even his enemy with his talk",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-17",
+      "words": "duabus quinqueremibus ab Carthagine profectus"
+    },
+    {
+      "source": "livy-latin-28-17",
+      "words": "eo ipso tempore Hasdrubal pulsus Hispania"
+    },
+    {
+      "source": "livy-latin-28-18",
+      "words": "eodem etiam lecto Scipio atque Hasdrubal"
+    },
+    {
+      "source": "livy-latin-28-18",
+      "words": "sed hostem etiam infestissimum facunde adloquendo sibi conciliarit"
+    }
+  ],
+  "hook": "Two enemy generals share a couch at dinner",
+  "status": "compared",
+  "compared": {
+    "hash": "1a6a5eff7efc7b7fc4208654771e4b7e4a796c5be1c71bf9439e27a52b76b5b8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal slipped away from Grumentum by night, leaving many fires, some tents and a few Numidians who showed themselves at rampart and gates; at daybreak they kept up the show for a while, then galloped after the army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-42",
+      "words": "crebris ignibus tabernaculisque"
+    },
+    {
+      "source": "livy-latin-27-42",
+      "words": "Numidis paucis qui in vallo portisque se ostenderent relictis"
+    },
+    {
+      "source": "livy-latin-27-42",
+      "words": "frustratique aliquamdiu hostes citatis equis agmen suorum adsequuntur"
+    },
+    {
+      "source": "livy-latin-27-41",
+      "words": "in Lucanos ad Grumentum venit"
+    }
+  ],
+  "hook": "Fires burn, a few Numidians stand guard, and Hannibal is gone",
+  "status": "compared",
+  "compared": {
+    "hash": "a0b7518567476c2432fc7602734f292576727645612313b3b3fe8639121096b6"
+  }
+}

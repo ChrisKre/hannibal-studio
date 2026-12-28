@@ -1,0 +1,23 @@
+{
+  "title": "Scipio falls ill, and his soldiers at Sucro mutiny",
+  "facts": [
+    "livy-rumour-shakes-spain",
+    "livy-mutiny-at-sucro",
+    "livy-mutiny-ended-with-swords-on-shields",
+    "livy-what-shall-i-call-you",
+    "goldsworthy-idle-soldiers-mutiny"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "games-at-new-carthage"
+  ]
+}

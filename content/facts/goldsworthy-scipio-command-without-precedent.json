@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy calls Scipio's appointment for Spain utterly unprecedented: other private citizens had been given such power in the war, but they had held high office before, and Scipio had only been aedile",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p269"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p270"
+    }
+  ],
+  "hook": "A command without precedent, for a man who had only been aedile",
+  "status": "compared",
+  "compared": {
+    "hash": "0d87aef63865e9fa11c05b9188e7058fa968f2bc4b2c045c6e324ab9df6cd7cb"
+  }
+}

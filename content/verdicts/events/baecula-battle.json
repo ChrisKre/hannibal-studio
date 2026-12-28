@@ -1,8 +1,8 @@
 {
   "event": "baecula-battle",
-  "hash": "d4bd3d4268584376b474263ccc88b2c170168f73b012fdf6af3e02a8191cd8f1",
+  "hash": "652ad163034b373cc82f96a380b00aaddc3ee16087f030dad5a7f497a85ecf36",
   "verdict": "supported",
-  "reason": "Polybius 10.38-39 and Livy 27.18-19 put Scipio's win and Hasdrubal's escape at or near Baecula, and nothing in the passages contradicts the date 209-208 BC, which they do not state and the event marks as guessed.",
+  "reason": "Polybius 10.38-39 and Livy 27.18-19 give the place, Scipio's win and Hasdrubal's escape; the guessed 209-208 includes the 208 of Goldsworthy p277 and Hoyos c12.2.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

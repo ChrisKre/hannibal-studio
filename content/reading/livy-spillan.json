@@ -2559,6 +2559,466 @@
       ],
       "covered": [],
       "note": "Read (#552). Left unwritten: how Mago's sally freed Locri."
+    },
+    "27.34": {
+      "date": "2026-12-28",
+      "hash": "37d47f4de3b4f46757cd625d98983a987e80f0318afda9da096b7a6f09c889d1",
+      "facts": [
+        "livy-enemies-made-to-work-together",
+        "livy-salinator-does-not-want-to-be-consul"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.35": {
+      "date": "2026-12-28",
+      "hash": "643fe1da3c23f5b0897394f04b1dd5e02fc4deae952b81a013df63f292b2df16",
+      "facts": [
+        "livy-enemies-made-to-work-together"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.36": {
+      "date": "2026-12-28",
+      "hash": "00064ded7d9263297187627555678ab885a54fca2e4a4550cc4b02c2c7285cfe",
+      "facts": [
+        "livy-massilia-warns-of-hasdrubal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.38": {
+      "date": "2026-12-28",
+      "hash": "0e24297c4a60e8967790a71feddc8229efa08d41d9d886e8a41e36e5a6274aa7",
+      "facts": [
+        "livy-sea-colonies-must-serve"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.39": {
+      "date": "2026-12-28",
+      "hash": "2fa9a5dd606c77f9d0b9a20c0fc40814b891976a5330c7c72e5e2df48349d9dc",
+      "facts": [],
+      "covered": [
+        "hasdrubal-crosses-the-alps",
+        "livy-hasdrubal-besieges-placentia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.40": {
+      "date": "2026-12-28",
+      "hash": "1fcf535a70122222dba57d9d0ac7f538b5142d8688e522ac11bcc0828ce17560",
+      "facts": [
+        "livy-glory-or-revenge"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the clash of Hostilius with Hannibal on the march."
+    },
+    "27.41": {
+      "date": "2026-12-28",
+      "hash": "2e1f24755856331e8e95e9dc902937f2957d65160ce2b7bcc79c61dc1e2f8009",
+      "facts": [
+        "livy-nero-uses-hannibals-trick",
+        "livy-numidians-at-the-empty-camp"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.42": {
+      "date": "2026-12-28",
+      "hash": "521146f1da206df957264c136681d394dade4961a061743553b22e94c75af694",
+      "facts": [
+        "livy-nero-uses-hannibals-trick",
+        "livy-numidians-at-the-empty-camp"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.43": {
+      "date": "2026-12-28",
+      "hash": "ad41b55971eb42c90e75169150addd72c4527e608462744c7e993e4088227ee5",
+      "facts": [
+        "livy-nero-leaves-his-province",
+        "livy-six-riders-with-a-letter"
+      ],
+      "covered": [
+        "livy-hasdrubal-besieges-placentia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.44": {
+      "date": "2026-12-28",
+      "hash": "9076262fc08ffb6d9a28ac17ede60557876efc99d0c02bf171aa684786649823",
+      "facts": [
+        "livy-hasdrubal-more-than-hannibal",
+        "livy-rome-waits-to-judge-nero"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.45": {
+      "date": "2026-12-28",
+      "hash": "381abf6338aa8d212bebf0cf2ecd9f793b3a5bc7cfc3ece9fcb0717c11f7d4df",
+      "facts": [
+        "livy-crowds-line-neros-road"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.46": {
+      "date": "2026-12-28",
+      "hash": "c449d347e3d23efb4af6232e2ba0906d7f79bb26311a6db878fdd5933b5b301d",
+      "facts": [
+        "livy-camp-that-does-not-grow",
+        "livy-nero-refuses-to-rest"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.47": {
+      "date": "2026-12-28",
+      "hash": "618a04b53cbb6057c0750eb0a4bee8d439c50193668d30e0dac8d269a982dd55",
+      "facts": [
+        "livy-hasdrubal-lost-at-the-river",
+        "livy-one-trumpet-too-many"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.48": {
+      "date": "2026-12-28",
+      "hash": "ff8316070980a60154c49631d3838c4c892c9dfdd83b4128c1035619b68d9f76",
+      "facts": [
+        "metaurus-elephants-harm-both-sides",
+        "nero-marches-around-the-battle"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.49": {
+      "date": "2026-12-28",
+      "hash": "1e9312a541d69eb6c089aeaa7086fe41dd6d89411849b4e154f93a89d17a3fe9",
+      "facts": [
+        "livy-chisel-and-mallet",
+        "livy-hannibal-sees-carthages-fortune",
+        "livy-let-some-carry-the-news",
+        "metaurus-dead-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "27.50": {
+      "date": "2026-12-28",
+      "hash": "86229e52b46eae4e877e96b23502634a6d32d96449c529d6d6240daad74f62ca",
+      "facts": [
+        "livy-nero-back-in-six-days",
+        "rome-cannot-believe-the-metaurus"
+      ],
+      "covered": [],
+      "note": "Read (#552)."
+    },
+    "27.51": {
+      "date": "2026-12-28",
+      "hash": "12ce0bb610d37b80eff221e046ce6228194999a0b6abed9620c7213811533441",
+      "facts": [
+        "livy-business-as-in-peace",
+        "livy-hannibal-sees-carthages-fortune"
+      ],
+      "covered": [
+        "hasdrubal-head-thrown",
+        "livy-metapontines-moved-to-bruttium"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.9": {
+      "date": "2026-12-28",
+      "hash": "307a20c63e9f8d95b5db036506c10ebcc2b7678cf8b65f4a9d6e58b3aad6679c",
+      "facts": [
+        "livy-nero-rides-behind-the-chariot"
+      ],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the money and the soldiers' share."
+    },
+    "28.1": {
+      "date": "2026-12-28",
+      "hash": "f816790f1bad472acf2622e2cccef756b34fd1eb33c96a33ae1ea03585b67c78",
+      "facts": [
+        "livy-hasdrubal-hides-his-army-in-towns",
+        "livy-silanus-outruns-the-news"
+      ],
+      "covered": [
+        "livy-spain-divided-207"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.2": {
+      "date": "2026-12-28",
+      "hash": "eda1ef6547dd80c6c895b604ab8b05677e1e59674004db1a06dbb6577e223982",
+      "facts": [
+        "livy-hasdrubal-hides-his-army-in-towns",
+        "livy-silanus-outruns-the-news"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.3": {
+      "date": "2026-12-28",
+      "hash": "d9a8693e29f00445054081b96e074e99df52dd477d0dc2354b2f360c2f35fc25",
+      "facts": [
+        "livy-hasdrubal-hides-his-army-in-towns",
+        "livy-open-hands-at-orongis"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.4": {
+      "date": "2026-12-28",
+      "hash": "cbc9ff7d64fdbcba721e156959d8b4f62f96101f3f674ec032f9a71accbb56a7",
+      "facts": [],
+      "covered": [],
+      "note": "Read (#552). Left unwritten: the raid of Laevinus on Africa and his sea fight."
+    },
+    "28.12": {
+      "date": "2026-12-28",
+      "hash": "64c671eda0560915f60837e7d018783f56f951164168ea4421afdb4db4db414a",
+      "facts": [
+        "ilipa-numbers-disputed",
+        "livy-no-mutiny-under-hannibal"
+      ],
+      "covered": [
+        "livy-hannibal-left-with-bruttium",
+        "livy-lucanians-return-without-a-fight"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.13": {
+      "date": "2026-12-28",
+      "hash": "6b72bc06cea7455c95249906423bb35dee8d77495a7c94bd72f8905aa462e588",
+      "facts": [
+        "horsemen-behind-the-hill-at-ilipa",
+        "scipio-does-not-trust-his-spaniards"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.14": {
+      "date": "2026-12-28",
+      "hash": "e4fe4096c307106d31860aeae893c6cd750e1b3657c9b405b43c1a61dbd91367",
+      "facts": [
+        "best-troops-at-ilipa-never-fight",
+        "ilipa-fought-on-an-empty-stomach",
+        "scipio-turns-his-line-inside-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.15": {
+      "date": "2026-12-28",
+      "hash": "ad3ac1555add5a04bebf1db069d70851db86d823c531c9f22f07ff0133899623",
+      "facts": [
+        "ilipa-fought-on-an-empty-stomach"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.16": {
+      "date": "2026-12-28",
+      "hash": "2e87b6e8a277d52d34513311f523148771aa5b347e0b394d4959b4b96e651af0",
+      "facts": [
+        "livy-hasdrubal-deserts-his-army",
+        "livy-masinissa-talks-in-secret"
+      ],
+      "covered": [
+        "livy-carthage-driven-from-spain"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.17": {
+      "date": "2026-12-28",
+      "hash": "98f117c2419831fd29e44556bafa145dec1e812bed0d92edbc74a301b3646c73",
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.18": {
+      "date": "2026-12-28",
+      "hash": "be43b79779f38023e84c6e6c4cb33cd7ad200634d1ff6a305732532baec206bc",
+      "facts": [
+        "livy-enemies-on-one-couch",
+        "livy-hasdrubal-sees-africa-in-danger"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.19": {
+      "date": "2026-12-28",
+      "hash": "469bd828a9092bfa41cc43db6b1229172ed6719248a0d31e3f0a9352be7d8095",
+      "facts": [
+        "livy-iliturgi-wiped-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.20": {
+      "date": "2026-12-28",
+      "hash": "00c3106fbb9447e72bf7ffd7753c3fa8b7f52d9d4c2bf27142008e72629ad5ae",
+      "facts": [
+        "livy-iliturgi-wiped-out",
+        "livy-iron-nails-in-the-rock"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.21": {
+      "date": "2026-12-28",
+      "hash": "7e84671ba3bd27d96f38294315adc524ed329fb547f21dacde5cc1468a6719e9",
+      "facts": [
+        "livy-two-cousins-fight-for-a-town"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.22": {
+      "date": "2026-12-28",
+      "hash": "43a1a8bd88ab8aade7987048871e116bb1fef698772b603ca6f82cc242043b38",
+      "facts": [
+        "livy-astapa-chooses-the-fire"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.23": {
+      "date": "2026-12-28",
+      "hash": "ac3d5fe6ee513eb581b7ee32f57a1bc45444260b71662e93857b94bf2e160607",
+      "facts": [
+        "livy-astapa-chooses-the-fire"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.24": {
+      "date": "2026-12-28",
+      "hash": "b0776324bc25454b70b8f5b0113c80c953049196db422bd689f2652b33d5354e",
+      "facts": [
+        "livy-mutiny-at-sucro",
+        "livy-rumour-shakes-spain"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.25": {
+      "date": "2026-12-28",
+      "hash": "cf3854077d584592faf4053d1e5704b6246ee1a5e2ff8c66a732033bb0ec4a98",
+      "facts": [
+        "livy-mutiny-at-sucro",
+        "livy-mutiny-ended-with-swords-on-shields"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.26": {
+      "date": "2026-12-28",
+      "hash": "df94250e8db404781f3974954b00e881baede68546cbcc3a256c4ef860e09a2e",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.27": {
+      "date": "2026-12-28",
+      "hash": "258296462bacdf77743a15f6ef3a9b380cc9acdfb47666f6b3c5acb2c682efdf",
+      "facts": [
+        "livy-what-shall-i-call-you"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.28": {
+      "date": "2026-12-28",
+      "hash": "a3c0331248a8f34272fb35c6aedd41799091579043c7341739ae553c13b9c7b6",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.29": {
+      "date": "2026-12-28",
+      "hash": "bcbb8913cf3b9897ce2f2b3b9fd64925132615bd65acfdcacd4a5aae3ca9945a",
+      "facts": [
+        "livy-mutiny-ended-with-swords-on-shields"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.31": {
+      "date": "2026-12-28",
+      "hash": "463d7300e4f95cbf7b847deb1502b81776f758f6b06f611fd8d5e1052497921c",
+      "facts": [
+        "livy-cattle-as-bait"
+      ],
+      "covered": [],
+      "note": "Read (#552)."
+    },
+    "28.32": {
+      "date": "2026-12-28",
+      "hash": "0d7964fbe129e10a7e2bf15ebb932c5969dc53b923cea74aeffc88a550ecc3e6",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.33": {
+      "date": "2026-12-28",
+      "hash": "152bf73f4b4a3d9efed632f2cb7f07f95087f981abfe04fc56d183f35ea93173",
+      "facts": [
+        "livy-cattle-as-bait"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.34": {
+      "date": "2026-12-28",
+      "hash": "0d0dc3815bd73a812ddcfbe8401978228b7b8e3de7543b5e3542f61d13c009d0",
+      "facts": [
+        "livy-scipio-wants-no-hostages"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.35": {
+      "date": "2026-12-28",
+      "hash": "aec397d3bb4f93545079811d80f74fe28e6acd15ec6f436df1a59f53ed55f344",
+      "facts": [
+        "livy-masinissa-meets-scipio"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.36": {
+      "date": "2026-12-28",
+      "hash": "aca749e22d9116a462a00ec63ac0724e48e526ec07d043de8982f7198cef5fce",
+      "facts": [
+        "livy-mago-fails-at-new-carthage",
+        "livy-mago-robs-the-temples-of-gades"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "28.37": {
+      "date": "2026-12-28",
+      "hash": "8971e8699557acdd4e438e3bcc7dcc2fb1e6d641e8389a25f128ca999dd6f837",
+      "facts": [
+        "livy-mago-crucifies-magistrates",
+        "livy-mago-robs-the-temples-of-gades",
+        "livy-pityusa-was-punic"
+      ],
+      "covered": [
+        "livy-carthage-driven-from-spain"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

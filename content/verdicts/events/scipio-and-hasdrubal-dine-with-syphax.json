@@ -1,0 +1,8 @@
+{
+  "event": "scipio-and-hasdrubal-dine-with-syphax",
+  "hash": "40950d44c520e08295d5db07a7915f5a72d1ab35aebdc3ab5e1ac4bb6fadb459",
+  "verdict": "supported",
+  "reason": "Livy 28.18.4-5 has both dine at the king's table and share a couch; the guessed 206 is uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

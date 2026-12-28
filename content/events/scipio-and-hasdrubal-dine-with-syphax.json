@@ -1,0 +1,26 @@
+{
+  "title": "Scipio and Hasdrubal dine with King Syphax",
+  "facts": [
+    "livy-enemies-on-one-couch",
+    "livy-hasdrubal-sees-africa-in-danger",
+    "hoyos-syphax-gets-sophoniba"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hasdrubal-son-of-gisgo",
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}
