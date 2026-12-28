@@ -65,7 +65,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In battles every block carries the sign of its unit. [27 Dec][27c]
 - A position is raised ground: troops stand on ramparts and walls as on a hill. An unbroken wall is stormed only with ladders, a ram or a tower that a source names. [28 Dec][28a]
-- Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, shields overhead only at New Carthage in 209 BC. [27 Dec][27c]
+- Shields and weapons show only in the front rank and only close up. A formation needs a source for that army: tight lines at the Rhône and Cannae, a tight group with shields in front at the gate of New Carthage in 209 BC. [27 Dec][27c] [28 Dec][28d]
 - Archers and other kinds of troops stay out until a video needs them and a source is found. [26 Dec][26b]
 - A siege looks like the picture of Saguntum: a walled city on its real hill, units on the walls, a wall that breaks open, six siege pieces. [26 Dec][26b]
 - Camps close up: an uneven palisade for Carthage and the Gauls, a square with ditch and streets for Rome. [26 Dec][26h]
@@ -124,6 +124,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28d]: decisions/2026-12.md#28-december-2026-no-shields-overhead-at-new-carthage
 [28c]: decisions/2026-12.md#28-december-2026-the-graphics-card-may-draw-films
 [28b]: decisions/2026-12.md#28-december-2026-fights-from-further-away-and-the-alps
 [28a]: decisions/2026-12.md#28-december-2026-places-over-time-cities-in-the-land-troops-in-the-terrain
