@@ -130,6 +130,88 @@
       "year": 218
     }
   ],
+  "cities": [
+    {
+      "at": "was-noch-kommt",
+      "seconds": 0,
+      "show": {
+        "*": "hidden"
+      }
+    },
+    {
+      "at": "titel",
+      "seconds": 0,
+      "show": {
+        "rome": "named",
+        "carthage": "named"
+      }
+    },
+    {
+      "at": "der-schwur",
+      "seconds": 2,
+      "show": {
+        "rome": "visible"
+      }
+    },
+    {
+      "at": "sagunt",
+      "seconds": 2,
+      "show": {
+        "saguntum": "large"
+      }
+    },
+    {
+      "at": "sagunt +7",
+      "seconds": 2,
+      "show": {
+        "saguntum": "named",
+        "carthage": "lit"
+      }
+    },
+    {
+      "at": "der-aufbruch",
+      "seconds": 0,
+      "show": {
+        "carthage": "named"
+      }
+    },
+    {
+      "at": "der-aufbruch +23.6",
+      "seconds": 3,
+      "show": {
+        "massalia": "visible"
+      }
+    },
+    {
+      "at": "rom",
+      "seconds": 0,
+      "show": {
+        "rome": "named",
+        "massalia": "named"
+      }
+    },
+    {
+      "at": "zum-ersten-mal",
+      "seconds": 0,
+      "show": {
+        "massalia": "visible"
+      }
+    },
+    {
+      "at": "die-brueder",
+      "seconds": 0,
+      "show": {
+        "massalia": "named"
+      }
+    },
+    {
+      "at": "die-alpen-warten",
+      "seconds": 3,
+      "show": {
+        "*": "hidden"
+      }
+    }
+  ],
   "spotlights": [
     {
       "on": [

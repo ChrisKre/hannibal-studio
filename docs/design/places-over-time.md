@@ -1,6 +1,6 @@
 # Design topic: cities and places over the 30 episodes
 
-**Status: open, waits for the owner.** Workshop B of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503), 27 December 2026. Already decided: a city's size on the campaign map is its historical importance and changes only with a fact; the story controls whether it is hidden, visible, named, lit or enlarged. Everything below is a proposal; the pictures come from a throw-away copy of the studio.
+**Status: decided 28 December 2026, all as recommended ([log](../decisions/2026-12.md#28-december-2026-places-over-time-cities-in-the-land-troops-in-the-terrain)), except the borders that show the relation ([#528](https://github.com/ChrisKre/hannibal-studio/issues/528)), which wait for an episode about a border.** Workshop B of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503), 27 December 2026. Already decided: a city's size on the campaign map is its historical importance and changes only with a fact; the story controls whether it is hidden, visible, named, lit or enlarged. What is built stands in the table of stories. The pictures come from a throw-away copy of the studio.
 
 ## Which places the series needs
 
@@ -88,7 +88,7 @@ The owner's remark of 27 December, and he is right. The cities are 3D models, bu
 
 ![Rome and Capua, today above, a test below](places-over-time/cities-grounded.jpg)
 
-Proposal: the model about 1.75 times larger and clearly taller, walls in the land's colours, fields, farmsteads and roads around it, a smaller name without the bar, and the holder shown by the ground (question 4). Drawbacks: cities take more room next to the armies, and the size decided on 26 December changes. Fields and farmsteads are invented and belong on the list of [what no fact backs](../features/map-and-terrain/formats.md#what-no-fact-backs). In the test the fields are too bright and the roads too jagged.
+Decided and built on 28 December, with softer fields and smooth roads: the model about 1.75 times larger and clearly taller, walls in the land's colours, fields, farmsteads and roads around it, a smaller name without the bar, and the holder shown by the ground (question 4). Drawbacks: cities take more room next to the armies, and the size decided on 26 December changes. Fields and farmsteads are invented and belong on the list of [what no fact backs](../features/map-and-terrain/formats.md#what-no-fact-backs). In the test the fields are too bright and the roads too jagged.
 
 ## Borders that show the relation
 
@@ -104,7 +104,7 @@ More that would help, in this order: borders that move when land changes hands, 
 
 | Order | Story | First needed by |
 |---|---|---|
-| 1 | [#521](https://github.com/ChrisKre/hannibal-studio/issues/521) A scene says which places are hidden, visible, named, lit or large; coloured ground under a city | The Rhône film: its map names every city in view, also those the voice never mentions |
+| 1 | [#521](https://github.com/ChrisKre/hannibal-studio/issues/521) A scene says which places are hidden, visible, named, lit or large; coloured ground under a city (**built 28 December**) | The Rhône film: its map names every city in view, also those the voice never mentions |
 | 2 | [#522](https://github.com/ChrisKre/hannibal-studio/issues/522) Events say what they change; the map and the check read it | Episode 2, Saguntum |
 | 3 | [#523](https://github.com/ChrisKre/hannibal-studio/issues/523) Facts for the missing holders and Capua's siege | Episodes 11 to 17 |
 | 4 | Four general pieces and the states besieged, taken, burnt (widens [#419](https://github.com/ChrisKre/hannibal-studio/issues/419)) | Episode 2 for the states, 5 for the pieces |

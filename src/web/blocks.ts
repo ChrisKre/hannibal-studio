@@ -11,8 +11,9 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
 import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
-import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
-import { CITY_WIDE, cityShape } from "./block-cities.ts";
+import { CITY_IDS } from "../scene/model.ts";
+import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.ts";
+import { cityShape } from "./block-cities.ts";
 import type { View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
 import { boatShape, markAt, markSheet, partShape, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
@@ -120,19 +121,33 @@ A+=vec3(.26,.31,.35)*step(.86,n1(vec2(F.x/16.-tm*.55,F.y/1.5)))*step(.45,n1(F/40
 A+=vec3(.24,.27,.28)*step(.5,n1(vec2(F.x/6.-tm*.8,F.y/3.)))*smoothstep(-11.,-3.,d)*.7;
 c=mix(A,c,smoothstep(-2.,3.,d+5.*(n1(w/2.)-.5)));}diffuseColor.rgb=c*1.55;}`;
 
+/** Cities whose land the ground colours: fields and roads around them, and the holder's colour at their walls (#521). tw: place,
+ * reach, how far shown; tc: the holder's colour and the city's own number. Fields and roads are invented. */
+const TOWNS = CITY_IDS.length;
 /** The campaign map's ground, per pixel, in km. gt: km to the coast (R, 100 m a step, 128 is the edge), wood (G), km to the
  * nearest river line (B) and the river's size (A). rt: the realms (src/scene/block-map.ts). px: km of one layout unit. */
 const MAP_FS = `uniform sampler2D rt;uniform float px,ra;uniform vec3 cC,cR;
 vec3 land(vec2 w,float wood){float n=fb(w/5.),b=fb(w/16.+3.),l=fb(w/50.+9.);vec3 c=mix(vec3(.112,.104,.056),vec3(.060,.070,.036),max(smoothstep(.36,.62,l),wood*.8));
 c*=.55+.5*n+.35*b;c*=.88+.24*n1(w*.9);return mix(c,vec3(.15,.12,.08),smoothstep(.52,.72,fb(w/33.+20.))*.6);}
-float stripes(vec2 k,float p){return step(.5,fract((k.x+k.y)/p));}`;
+float stripes(vec2 k,float p){return step(.5,fract((k.x+k.y)/p));}
+uniform vec4 tw[${TOWNS}],tc[${TOWNS}];
+float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+vec3 towns(vec3 c,vec2 w,float steep){for(int i=0;i<${TOWNS};i++){vec4 o=tw[i];if(o.w<.01)continue;vec2 q=(w-o.xy)/o.z;float R=length(q);if(R>3.)continue;
+float s=tc[i].a,n=fb(q*7.+s*9.),flat_=(1.-smoothstep(.10,.22,steep))*o.w;
+vec2 g=q*1.15+s*3.7+.35*vec2(fb(q*1.3+s),fb(q*1.3+s+5.)),b=floor(g);float t=1.57*h2(b+s);vec2 f=mat2(cos(t),sin(t),-sin(t),cos(t))*q*vec2(1.,1.)*mix(4.2,5.6,h2(b+3.)),id=floor(f*vec2(1.,1.7)),e=fract(f*vec2(1.,1.7));
+float p=h2(id+b*7.+s),k=h2(id*1.7+b+s+2.),in_=step(p,.72*(1.-smoothstep(1.5,2.75,R+.6*(n-.5))))*smoothstep(1.02,1.12,R)*smoothstep(0.,.07,min(min(e.x,1.-e.x),min(e.y,1.-e.y)));
+vec3 F=k<.3?vec3(.150,.116,.052):k<.55?vec3(.082,.088,.036):k<.8?vec3(.058,.076,.034):vec3(.122,.092,.056);F*=(.72+.55*n)*(.9+.2*step(.5,fract(e.y*4.)));
+c=mix(c,F,in_*flat_*.8);
+for(int j=0;j<3;j++){float A=6.283*(float(j)+.75*h2(vec2(s*5.,float(j))))/3.+.30*sin(R*2.1+s*9.+float(j));float a=atan(q.y,q.x)-A;a=abs(atan(sin(a),cos(a)))*R;
+c=mix(c,vec3(.185,.150,.100)*(.75+.5*n),(1.-smoothstep(.022,.045,a+.02*(n-.5)))*(1.-smoothstep(2.,2.9,R))*o.w*.85);}
+float l=dot(c,vec3(.3,.59,.11));c=mix(c,tc[i].rgb*(.5+3.6*l),(1.-smoothstep(1.05,1.55,R+.45*(n-.5)))*o.w*.82);}return c;}`;
 const MAP_MAIN = `{vec2 uv=(wp.xz-gb.xy)/gb.zw;vec4 G=texture2D(gt,uv);float d=(G.r*255.-128.)*.1;vec2 k=wp.xz/1000.;float gk=grain.x;vec2 w=k/gk;
 float n=fb(w/5.);if(grain.z>0.)n=mix(n,fb(k/grain.y/5.),grain.z);vec3 c=land(w,G.g);if(grain.z>0.)c=mix(c,land(k/grain.y,G.g),grain.z);
 float sl=1.-normalize(wn).y;c=mix(c,mix(vec3(.075,.070,.078),vec3(.19,.17,.145),n1(vec2(w.x/1.6+w.y/3.,wp.y/1000.))),smoothstep(.05,.16,sl+(n-.5)*.07));
 c=mix(c,vec3(.52,.56,.62),smoothstep(19.,24.,wp.y/1000.+4.*(n-.5)));c=mix(vec3(.20,.17,.12)*(.8+.4*n),c,smoothstep(.2,2.*gk,d+(n-.5)*2.*gk));
 vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool rome=rv.y>rv.x;float lum=dot(c,vec3(.3,.59,.11));
 vec3 rl=rome?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
-float a=(rome?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);
+float a=(rome?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);c=towns(c,wp.xz,sl);
 float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
 if(half_>0.){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
@@ -309,6 +324,7 @@ export class BlockRenderer {
       nz: { value: nz }, tm: { value: 0 }, flow: { value: new T.Vector2(-0.69, 0.73) }, gt: { value: gt }, wide: { value: 0 },
       gb: { value: new T.Vector4(g.west, -g.north, g.w * g.cell, g.h * g.cell) }, grain: { value: new T.Vector3(1, 2, 0) },
       cp: { value: Array.from({ length: CAMPS }, () => new T.Vector4()) },
+      tw: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) }, tc: { value: Array.from({ length: TOWNS }, () => new T.Vector4()) },
       rt: { value: null }, px: { value: 1 }, ra: { value: 0 }, cC: { value: new T.Color(style.sides.carthage.top) }, cR: { value: new T.Color(style.sides.rome.top) },
     };
     this.groundMat = two(new T.MeshLambertMaterial({ color: 0xffffff }), (q) => {
@@ -655,7 +671,12 @@ export class BlockRenderer {
   }
   private showCities(list: CityStand[]): void {
     for (const o of this.cities.values()) o.visible = false;
+    const [land, colour] = [this.U.tw!.value as T.Vector4[], this.U.tc!.value as T.Vector4[]];
+    for (const v of land) v.w = 0;
     for (const c of list) {
+      const rgb = new T.Color(c.side ? (style.sides as Record<string, { top: string }>)[c.side]!.top : MAP.city_free);
+      land[c.seed]!.set(c.x, -c.y, c.reach * 1.12, c.shown);
+      colour[c.seed]!.set(rgb.r, rgb.g, rgb.b, c.seed / 8 + 0.07);
       const key = `${c.id} ${c.side}`;
       let o = this.cities.get(key);
       if (!o) {
@@ -668,7 +689,8 @@ export class BlockRenderer {
       o.visible = true;
       o.position.set(c.x, c.z * 0.8, -c.y);
       // The largest models fill the width of their rank; the others are smaller models as well.
-      o.scale.setScalar(c.wide / CITY_WIDE);
+      const k = (c.wide / CITY_WIDE) * (0.4 + 0.6 * c.shown);
+      o.scale.set(k, k * MAP.city_tall * c.shown, k);
     }
   }
   private candidates(): void {
@@ -684,7 +706,7 @@ export class BlockRenderer {
   }
   /** Trees keep their size on the picture: as the camera comes nearer more of them grow between the others. */
   private showMapWoods(p: Plan, cities: CityStand[], box: number[], wide: number): void {
-    const clear = [...cities.map((c) => [c.x, c.y, c.wide * 0.62]), ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
+    const clear = [...cities.map((c) => [c.x, c.y, c.reach * 1.9 * c.shown]), ...p.units.map((q) => [q[0], q[1], 0.016 * wide])] as [number, number, number][];
     // The exact view: kept trees of a view that is only nearly the same would make a picture depend on the one before.
     const key = [box, wide, clear].join();
     if (key === this.shown) return;

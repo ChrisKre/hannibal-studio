@@ -61,7 +61,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | Hiding: the blocks go dark and flat and trees or rocks cover them; a dashed line shows the viewer where they are | Decided |
 | A block stands on the real height, leans with the wide shape of the land and not with every bump, so that a unit keeps straight rows ([#531](https://github.com/ChrisKre/hannibal-studio/issues/531)); it sinks when it swims, leaves a trodden trail and shares the sun. A narrow path makes two files | Decided |
 | On the campaign map a unit stays closed and small, and one unit stands for the whole army. The kinds of troops appear when the camera is near | Decided |
-| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage 3.4 %; every block of an army 0.5 %, one for 1,000 men | Decided 26 and 27 Dec |
+| Sizes on the wide campaign map, as shares of the picture's width: Rome and Carthage about 5 %, half as tall again as true to scale; every block of an army 0.5 %, one for 1,000 men | Decided 27 and 28 Dec |
 | An army on the campaign map stands on pale trodden ground, clear of trees, so that it shows on land of its own colour | Built 27 Dec, waits for the owner |
 | A fallen block tips over and lies dark and flat until the scene ends | Decided 27 Dec (#510) |
 | Realms: the empire's colour, strongest at the border and fading inwards, behind a border of small dark blocks without a mark. How sure the border is shows in the row: closed is firm, gaps are a reading, wide gaps are disputed. An ally is striped in the colour of the empire it follows | Decided 26 Dec |
