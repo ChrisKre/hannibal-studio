@@ -6,7 +6,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { type BlockGround, held, TILT } from "../scene/block-ground.ts";
 import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks.ts";
-import { borderBlocks, citiesOf, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf } from "../scene/block-map.ts";
+import { between, borderBlocks, citiesOf, citySides, type CityStand, farmsteads, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
@@ -89,15 +89,38 @@ export class BlockView {
   load(people: readonly string[]): Promise<void> {
     return this.r.load(people);
   }
+  private input(campaign: string): RealmsInput {
+    const input = this.world?.realms[campaign];
+    if (!input) throw new Error(`realms of ${campaign} are not loaded`);
+    return input;
+  }
+  /** The realms of one moment, kept: a map goes back and forth between few of them. */
+  private realmsAt(campaign: string, then: Then): Realms {
+    const key = `${campaign}:${thenKey(then)}`;
+    let r = this.years.get(key);
+    if (!r) this.years.set(key, (r = realmsOf(this.g, this.world!.stage.projection, this.input(campaign), then)));
+    return r;
+  }
   private realms(m: Moment): Realms | null {
     if (!m.realms || !this.world) return null;
-    const { campaign, year } = m.realms;
-    const input = this.world.realms[campaign];
-    if (!input) throw new Error(`realms of ${campaign} are not loaded`);
-    const key = `${campaign}:${year}`;
-    let r = this.years.get(key);
-    if (!r) this.years.set(key, (r = realmsOf(this.g, this.world.stage.projection, input, year)));
-    return r;
+    const { campaign, then, from } = m.realms;
+    const to = this.realmsAt(campaign, then);
+    return from && from.u < 1 ? between(this.realmsAt(campaign, from.then), to, from.u) : to;
+  }
+  /** The land under a point of the map: the topmost area held then, or null at sea and on nobody's ground. */
+  areaAt(campaign: string, then: Then, x: number, y: number): string | null {
+    if (this.r.on.shore(x, y) <= 0) return null;
+    const inside = (p: readonly (readonly [number, number])[]) => p.reduce((c, a, i) => {
+      const b = p[(i || p.length) - 1]!;
+      return a[1] > y !== b[1] > y && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0] ? !c : c;
+    }, false);
+    return this.realmsAt(campaign, then).areas.findLast((a) => inside(a.ring))?.area.id ?? null;
+  }
+
+  /** Whose colours the cities carry then; a scene without realms shows them as in 218 BC, the year the series' map began with. */
+  private sides(m: Moment): Record<string, string | null> {
+    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    return input ? citySides(input, stateOf(input, m.realms?.then ?? { year: 218 })) : {};
   }
 
   /** The dark plate with its bronze line that words stand on, and their colour. */
@@ -138,7 +161,7 @@ export class BlockView {
     const realms = this.realms(m);
     let cities: CityStand[] = [];
     if (this.r.on.map) {
-      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, m.realms?.year ?? 218, m.cities);
+      cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       plan.camps.parts.push(...cities.flatMap((c) => farmsteads(this.r.on, c)));
       this.r.realms(realms, m.realms?.alpha);
       const up = m.realms?.alpha ?? 0;

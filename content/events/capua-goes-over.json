@@ -26,5 +26,22 @@
   },
   "after": [
     "after-cannae-no-march-on-rome"
+  ],
+  "changes": [
+    {
+      "place": "capua",
+      "holder": "carthage",
+      "facts": [
+        "capua-treaty"
+      ]
+    },
+    {
+      "area": "italy-gone-over",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-peoples-who-went-over"
+      ]
+    }
   ]
 }

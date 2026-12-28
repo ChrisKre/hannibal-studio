@@ -19,6 +19,7 @@ import { loadScene } from "../scene/command.ts";
 import { place, type Pos, type SceneFile, timeOf } from "../scene/model.ts";
 import { releaseProblems } from "../scene/release.ts";
 import { soundProblems } from "../sound/catalogue.ts";
+import { noteFileProblems } from "../studio/notes.ts";
 import { handEditProblems } from "../studio/evidence.ts";
 import { cueProblems } from "../sound/cues.ts";
 import { readSounds } from "../sound/catalogue.ts";
@@ -27,6 +28,7 @@ import { beatTimes, words } from "../scene/model.ts";
 import { countProblems } from "../scene/counts.ts";
 import { MAP_CELL } from "../scene/block-ground.ts";
 import { checkUnlinked } from "./outline.ts";
+import { readWorld, worldProblems } from "./world.ts";
 import { checkProposals } from "./proposals.ts";
 import { checkSeriesPlan } from "./series.ts";
 import { checkBeatSheets } from "./beatsheet.ts";
@@ -558,15 +560,19 @@ export function checkProject(root: string, only?: string[]): Issue[] {
       const f = join(p.root, "data", "map", "realms", `${c}.json`);
       return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : null;
     };
-    const events = new Set(p.ids("events"));
+    const world = readWorld(p.root);
     // One empire, one colour (the owner's rule, 8 Dec 2026): a realm's ground and border take its side's colour from the block style.
     const sides = JSON.parse(readFileSync(new URL("../../data/block-style.json", import.meta.url), "utf8")).sides as Record<string, unknown>;
     const dir = join(p.root, "data", "map", "realms");
     for (const f of existsSync(dir) ? readdirSync(dir).filter((x) => x.endsWith(".json")) : [])
       for (const [realm, side] of Object.entries((realmFile(f.slice(0, -5)).sides ?? {}) as Record<string, string>))
         if (!(side in sides)) out.push({ level: "error", where: `data/map/realms/${f}`, text: `${realm}: no side "${side}" in data/block-style.json` });
-    each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, events).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+    each<SceneFile>("scenes", (id, f) => realmTrackProblems(f, realmFile, world).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
   }
+  // Who held what follows from the events (#522): each change with its facts, no two answers.
+  if (!wanted || wanted.some((w) => /^(content\/(events|entities|facts)\/|data\/map\/realms\/)/.test(w))) out.push(...worldProblems(p));
+  // Notes for the agent (docs/features/scene-editor/formats.md).
+  if (!wanted || wanted.some((w) => /^content\/notes\//.test(w))) out.push(...noteFileProblems(p.root));
   // Hand edits keep their evidence (#254): a locked thing says what backs it.
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) each<SceneFile>("scenes", (id, f) => handEditProblems(f).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
   // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.

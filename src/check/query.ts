@@ -76,10 +76,31 @@ export class Index {
       for (let at = this.events.get(id)?.part_of; at && n < ids.length; at = this.events.get(at)?.part_of) n++;
       return n;
     };
+    // An event no source dates stands with what must follow it, or with its parts; else with what it follows or belongs to.
+    // Without this the undated Rhône came after 212 BC.
+    const parts = new Map<string, string[]>();
+    for (const [id, e] of this.events) if (e.part_of) parts.set(e.part_of, [...(parts.get(e.part_of) ?? []), id]);
+    const own = (id: string) => dateSpan(this.events.get(id)!)?.[0];
+    const later = new Map<string, number>();
+    const least = (id: string, seen: Set<string>): number => {
+      const known = own(id) ?? later.get(id);
+      if (known !== undefined || seen.has(id)) return known ?? Infinity;
+      const v = Math.min(Infinity, ...[...next.get(id)!, ...(parts.get(id) ?? [])].map((n) => least(n, new Set([...seen, id]))));
+      later.set(id, v);
+      return v;
+    };
+    const most = (id: string, seen: Set<string>): number => {
+      const v = least(id, new Set());
+      if (v !== Infinity || seen.has(id)) return v;
+      const e = this.events.get(id)!;
+      const up = [...(e.after ?? []), ...(e.part_of ? [e.part_of] : [])].filter((x) => this.events.has(x)).map((x) => most(x, new Set([...seen, id]))).filter((x) => x !== Infinity);
+      return up.length ? Math.max(...up) : Infinity;
+    };
+    const start = new Map(ids.map((id) => [id, most(id, new Set())]));
     // A whole (the march) before its parts when they start alike.
     const key = (id: string): [number, number, number, string] => {
       const e = this.events.get(id)!;
-      return [dateSpan(e)?.[0] ?? Infinity, depth(id), daySpan(e)?.[0] ?? Infinity, id];
+      return [start.get(id)!, depth(id), daySpan(e)?.[0] ?? Infinity, id];
     };
     const cmp = (a: string, b: string) => {
       const [x, y] = [key(a), key(b)];

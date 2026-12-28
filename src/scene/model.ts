@@ -13,6 +13,7 @@ import { elementOf, SIDES, type Side } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import { compileIntents, type Intent } from "./intents.ts";
+import type { Then } from "./block-map.ts";
 
 export type { Intent } from "./intents.ts";
 
@@ -294,12 +295,15 @@ export interface Smoke extends Lockable {
   facts?: string[];
 }
 /**
- * The realms the map shows (#213, docs/features/scenes/formats.md): from this change on, the realms of a year BC from the campaign's
- * realm file (data/map/realms/CAMPAIGN.json); `year: null` takes them away. A change of year fades the new one in over
- * its seconds. The areas claim what their own facts say; the year claims nothing more.
+ * The realms the map shows (#213, #522, docs/features/scenes/formats.md): from this change on, how things stood after an event
+ * of the story (`after`) or at the end of a year BC (`year`); `year: null` takes them away. Who held what follows from the
+ * events (src/map/world.ts), the shapes from the realm file (data/map/realms/CAMPAIGN.json). The new state fades in over
+ * its seconds.
  */
 export interface RealmKey extends Change {
-  year: number | null;
+  year?: number | null;
+  /** An event in content/events/: finer than a year. */
+  after?: string;
   /** The realm file; `hannibal` unless said. */
   campaign?: string;
 }
@@ -592,7 +596,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
       if (!CITY_SHOWS.includes(how)) throw new Error(`cities "${k.at}": ${id} cannot be "${how}" (${CITY_SHOWS.join(", ")})`);
     }
   }
-  for (const k of file.realms) if (k.year !== null && !(Number.isInteger(k.year) && k.year > 0)) throw new Error(`realms "${k.at}": a year BC is a whole number above 0, or null to take the realms away`);
+  for (const k of file.realms) if (k.after !== undefined ? k.year !== undefined || !k.after : k.year !== null && !(Number.isInteger(k.year) && k.year! > 0)) throw new Error(`realms "${k.at}": a year BC is a whole number above 0, or null to take the realms away; or name in "after" the event it plays after, not both`);
   for (const g of file.grows) {
     timeOf(g.at, beats);
     if (!g.area || !g.event) throw new Error(`a grow at "${g.at}" names its area and the event that drives it`);
@@ -747,7 +751,7 @@ export interface Moment {
   /** Arrows of volleys: from where, to where, how far through the flight (0 to 1), and after it how long stuck. */
   shots: { from: Pair; to: Pair; u: number; stuck: number; seed: number }[];
   /** The realms shown, and how far faded in; null without. */
-  realms: { campaign: string; year: number; alpha: number } | null;
+  realms: { campaign: string; then: Then; alpha: number; /** On the way from an earlier moment, `u` from 0 to 1. */ from?: { then: Then; u: number } } | null;
   /** How far each area with a grow has grown, 0 to 1; an area not named is drawn whole. */
   grows: Record<string, number>;
   /** The spotlight: which realms are lifted and how strongly; null without. */
@@ -1006,8 +1010,8 @@ export function momentOf(s: Scene, t: number): Moment {
   const last = shown[shown.length - 1];
   if (last && last.year !== null) {
     const before = shown[shown.length - 2];
-    const same = before && before.year === last.year && (before.campaign ?? "hannibal") === (last.campaign ?? "hannibal");
-    realms = { campaign: last.campaign ?? "hannibal", year: last.year, alpha: same ? 1 : progress(t, at(last.at), lengthOf(last, s.beats), last.ease) };
+    const same = before && before.year === last.year && before.after === last.after && (before.campaign ?? "hannibal") === (last.campaign ?? "hannibal");
+    realms = { campaign: last.campaign ?? "hannibal", then: last.after === undefined ? { year: last.year! } : { after: last.after }, alpha: same ? 1 : progress(t, at(last.at), lengthOf(last, s.beats), last.ease) };
   }
   const grows: Moment["grows"] = {};
   for (const g of f.grows) grows[g.area] = Math.min(1, Math.max(0, (t - at(g.at)) / (g.seconds ?? GROW)));

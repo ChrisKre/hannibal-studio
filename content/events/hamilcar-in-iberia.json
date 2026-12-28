@@ -26,5 +26,20 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "barcid-spain",
+      "holder": "carthage",
+      "facts": [
+        "hamilcar-made-iberians-subjects",
+        "carthage-held-most-of-iberia",
+        "livy-all-south-of-ebro-punic",
+        "livy-olcades-in-reach-not-rule",
+        "new-carthage-the-capital",
+        "ebro-treaty-polybius",
+        "livy-ebro-treaty-saguntum-free"
+      ]
+    }
   ]
 }

@@ -5,6 +5,7 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
+import { type State, stateAfter, stateInYear, type World } from "../geo/world.ts";
 import type { Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
@@ -17,8 +18,14 @@ export interface RealmsInput {
   file: RealmFile;
   borders: Borders;
   rivers?: RiverLines;
+  /** The story's events and what they change (src/map/world.ts). */
+  world: World;
 }
-/** The realms of one year on a stage. */
+/** The moment of the story a map shows: after an event, or at the end of a year BC. */
+export type Then = { after: string | null } | { year: number };
+export const stateOf = (input: RealmsInput, t: Then): State => ("after" in t ? stateAfter(input.world, input.file.areas, t.after) : stateInYear(input.world, input.file.areas, t.year));
+export const thenKey = (t: Then) => ("after" in t ? `after ${t.after}` : String(t.year));
+/** The realms of one moment on a stage. */
 export interface Realms {
   key: string;
   areas: PlacedArea[];
@@ -50,22 +57,29 @@ const landOf = (g: BlockGround, w: number) => (i: number) => g.shore[Math.min(g.
 /** The cells of the realms' grid on the land of the named areas or sides: what a spotlight leaves lit. */
 export function landUnder(g: BlockGround, r: Realms, names: readonly string[]): Uint8Array {
   const out = new Uint8Array(r.w * r.h);
-  for (const a of r.areas) if (names.includes(a.area.id) || names.includes(a.area.side)) fill(out, r.w, r.h, a.ring, (x) => (x - g.west) / (COARSE * g.cell), (y) => (g.north - y) / (COARSE * g.cell));
+  for (const a of r.areas) if (names.includes(a.area.id) || names.includes(a.side)) fill(out, r.w, r.h, a.ring, (x) => (x - g.west) / (COARSE * g.cell), (y) => (g.north - y) / (COARSE * g.cell));
   const land = landOf(g, r.w);
   return out.map((v, i) => (v && land(i) ? 1 : 0));
 }
 
-export function realmsOf(g: BlockGround, projection: Projection, input: RealmsInput, year: number): Realms {
-  const areas = placeRealms(input.file, input.borders, projection, year, input.rivers);
+export function realmsOf(g: BlockGround, projection: Projection, input: RealmsInput, then: Then): Realms {
+  const areas = placeRealms(input.file, input.borders, projection, stateOf(input, then).areas, input.rivers);
   const [w, h] = [Math.ceil(g.w / COARSE), Math.ceil(g.h / COARSE)];
   const n = w * h;
   const cell = COARSE * g.cell;
   const land = landOf(g, w);
   const held = { carthage: new Uint8Array(n), rome: new Uint8Array(n), ally: new Uint8Array(n) };
   for (const a of areas) {
-    const side = input.file.sides[a.area.side] ?? a.area.side;
+    const side = input.file.sides[a.side] ?? a.side;
     if (side !== "carthage" && side !== "rome") throw new Error(`realm ${a.area.id}: the block style has no ground colour for ${side} yet`);
-    for (const out of [held[side], ...(a.area.kind === "allied" ? [held.ally] : [])]) fill(out, w, h, a.ring, (x) => (x - g.west) / cell, (y) => (g.north - y) / cell);
+    // A later area lies on top: its ground is nobody else's.
+    const on = new Uint8Array(n);
+    fill(on, w, h, a.ring, (x) => (x - g.west) / cell, (y) => (g.north - y) / cell);
+    for (let i = 0; i < n; i++) if (on[i]) {
+      held[side === "rome" ? "carthage" : "rome"][i] = 0;
+      held[side][i] = 1;
+      held.ally[i] = a.kind === "allied" ? 1 : 0;
+    }
   }
   const field = new Float32Array(4 * n);
   [held.carthage, held.rome].forEach((on, c) => {
@@ -78,7 +92,19 @@ export function realmsOf(g: BlockGround, projection: Projection, input: RealmsIn
     for (let i = 0; i < n; i++) field[4 * i + c] = ((on[i] ? into[i]! - 0.5 : 0.5 - out[i]!) * cell) / 1000;
   });
   for (let i = 0; i < n; i++) field[4 * i + 2] = held.ally[i]!;
-  return { key: `${input.file.campaign}:${year}`, areas, field, w, h };
+  return { key: `${input.file.campaign}:${thenKey(then)}`, areas, field, w, h };
+}
+/** How far from its border land still counts while a realm grows or shrinks, in km. */
+const REACH = 90;
+/** The ground on the way from one moment to the next, `u` from 0 to 1: land that changes hands fills from its middle to its edge. */
+export function between(a: Realms, b: Realms, u: number): Realms {
+  const field = new Float32Array(a.field.length);
+  const near = (v: number) => Math.max(-REACH, Math.min(REACH, v));
+  for (let i = 0; i < field.length; i += 4) {
+    for (const c of [i, i + 1]) field[c] = a.field[c] === b.field[c] ? a.field[c]! : near(a.field[c]!) * (1 - u) + near(b.field[c]!) * u;
+    field[i + 2] = a.field[i + 2]! * (1 - u) + b.field[i + 2]! * u;
+  }
+  return { key: `${a.key} > ${b.key} ${u.toFixed(3)}`, areas: u < 0.5 ? a.areas : b.areas, field, w: a.w, h: a.h };
 }
 
 /** Metres of border from the middle of one block to the next, and how far the picture has come towards half of that. */
@@ -114,7 +140,7 @@ export function borderBlocks(r: Realms, on: Footing, v: View, sideOf: (side: str
           const [x, y] = [ax + (bx - ax) * u, ay + (by - ay) * u];
           const L = long * (k & 1 ? halfway / 2 : 1 - halfway / 2);
           if (L < 0.02 * long || Math.abs(x - v.x) > rx || Math.abs(y - v.y) > ry || on.shore(x, y) < 1000) continue;
-          out.push({ x, y, z: on.height(x, y) + 0.42 * s, h: Math.atan2(-(by - ay), bx - ax), L: L * 0.95, W: 0.62 * s, H: 0.88 * s, side: sideOf(a.area.side), mark: "none", part: [0, 0, 1, 1] });
+          out.push({ x, y, z: on.height(x, y) + 0.42 * s, h: Math.atan2(-(by - ay), bx - ax), L: L * 0.95, W: 0.62 * s, H: 0.88 * s, side: sideOf(a.side), mark: "none", part: [0, 0, 1, 1] });
         }
         from += d;
       }
@@ -129,20 +155,17 @@ export interface City {
   rank: 1 | 2 | 3;
   /** How far its walls reach from its middle, in units of its model (src/web/block-cities.ts). */
   reach: number;
-  /** Whose colour it carries; null: a side the block style has no colour for yet (docs/features/campaign-map/proposal.md). */
-  side: (year: number) => string | null;
 }
-/** The cities with a model, by the stage's gazetteer names. */
+/** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
 export const CITIES: readonly City[] = [
-  { id: "rome", rank: 1, reach: 18, side: () => "rome" },
-  { id: "carthage", rank: 1, reach: 18, side: () => "carthage" },
-  { id: "new-carthage", rank: 2, reach: 12, side: () => "carthage" },
-  // Taken in 219 BC (fact saguntum-taken-eighth-month).
-  { id: "saguntum", rank: 2, reach: 13, side: (year) => (year >= 219 ? "saguntum" : "carthage") },
-  { id: "syracuse", rank: 2, reach: 14, side: () => null },
-  { id: "massalia", rank: 3, reach: 9.5, side: () => null },
-  { id: "capua", rank: 3, reach: 10, side: () => "rome" },
-  { id: "tarentum", rank: 3, reach: 10, side: () => "rome" },
+  { id: "rome", rank: 1, reach: 18 },
+  { id: "carthage", rank: 1, reach: 18 },
+  { id: "new-carthage", rank: 2, reach: 12 },
+  { id: "saguntum", rank: 2, reach: 13 },
+  { id: "syracuse", rank: 2, reach: 14 },
+  { id: "massalia", rank: 3, reach: 9.5 },
+  { id: "capua", rank: 3, reach: 10 },
+  { id: "tarentum", rank: 3, reach: 10 },
 ];
 /** How wide the largest model is, in its own units. */
 export const CITY_WIDE = 41;
@@ -163,14 +186,16 @@ export interface CityStand {
   named: number;
   lit: number;
 }
+/** Whose colour each city carries; null: a holder the block style has no colour for yet (docs/features/campaign-map/proposal.md). */
+export const citySides = (input: RealmsInput, s: State): Record<string, string | null> => Object.fromEntries(CITIES.map((c) => [c.id, input.file.sides[s.places[c.id]?.holder ?? ""] ?? null]));
 /** The cities the viewer sees in this view, largest share first: a city keeps its share of the picture. */
-export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, year: number, looks: Record<string, CityLook> = {}): CityStand[] {
+export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, sides: Record<string, string | null>, looks: Record<string, CityLook> = {}): CityStand[] {
   return CITIES.flatMap((c, seed) => {
     const p = places.find((q) => q.id === c.id);
     const [shown, named, lit, large] = looks[c.id] ?? [1, 1, 0, 0];
     if (!p || shown < 0.02) return [];
     const wide = v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]! * (1 + (MAP.city_large - 1) * large);
-    return [{ id: c.id, label: p.label, rank: c.rank, seed, x: p.x, y: p.y, z: on.height(p.x, p.y), wide, reach: (wide * c.reach) / CITY_WIDE, side: c.side(year), shown, named, lit }];
+    return [{ id: c.id, label: p.label, rank: c.rank, seed, x: p.x, y: p.y, z: on.height(p.x, p.y), wide, reach: (wide * c.reach) / CITY_WIDE, side: sides[c.id] ?? null, shown, named, lit }];
   });
 }
 

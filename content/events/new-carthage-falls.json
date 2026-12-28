@@ -31,5 +31,14 @@
   },
   "after": [
     "scipio-takes-command-in-spain"
+  ],
+  "changes": [
+    {
+      "place": "new-carthage",
+      "holder": "rome",
+      "facts": [
+        "new-carthage-stormed"
+      ]
+    }
   ]
 }

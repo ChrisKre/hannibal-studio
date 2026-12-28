@@ -38,5 +38,17 @@
   ],
   "before": [
     "rhone-crossing"
+  ],
+  "changes": [
+    {
+      "area": "beyond-the-ebro",
+      "holder": "carthage",
+      "facts": [
+        "polybius-four-tribes",
+        "livy-tribes-beyond-the-ebro",
+        "hanno-rules-north-of-the-ebro",
+        "livy-bargusii-tired-of-punic-rule"
+      ]
+    }
   ]
 }

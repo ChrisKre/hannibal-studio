@@ -11,5 +11,11 @@
       "at": "ebro-treaty"
     },
     "saguntum-return-year-open"
-  ]
+  ],
+  "begins": {
+    "holder": "saguntum",
+    "facts": [
+      "livy-ebro-treaty-saguntum-free"
+    ]
+  }
 }

@@ -112,12 +112,12 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 |---|---|---|
 | The ground's heights, the coast, lakes | Measured today (GLO-30), not 218 BC | [What is what](#what-is-what), `data/provenance.json` |
 | Rivers | Derived from today's heights; coarse on flat land; from a threshold of land above that the stage chooses | [Honest ground](#honest-ground), each stage file |
-| Realms: the colour of an area | A claim: the area's facts (who held it, from when to when). Ebusus has none yet | `facts` in `data/map/realms/hannibal.json` |
+| Realms: the colour of an area | A claim: the facts of its beginning and of the events that change it. Ebusus has none yet | `begins` in `data/map/realms/hannibal.json`, `changes` in `content/events/` |
 | Realms: the shape of an area | **A reading**: no ancient writer draws a border. Areas are outlines of shared border lines (`data/map/borders.json`): rivers, ridges and lines of our own, each with its `why`; the sea closes them and today's coast cuts them | `why` of each line and area |
 | Realms: how sure an edge is | Chosen per stretch of border (`edge`): firm (a closed row of border blocks) only where a fact names the line (the Ebro treaty); a reading has gaps, a dispute wide gaps | `edge` of each piece in `data/map/realms/hannibal.json` |
 | Realms: borders along rivers | Snapped to **today's** drawn river of the stage, so border and river agree; where the stage draws no river (small or dammed stretches) the line runs straight between its guide points | `follows: "river"` in `data/map/borders.json` |
 | Realms: town lands (the Po colonies, Massalia) | **Invented** size: a round of 15 or 25 km stands for a town's land | `round` in `data/map/realms/hannibal.json` |
-| Realms: names (ROMA, KARTHAGO, HISPANIA PUNICA) | Chosen labels in Latin for a realm, not a quoted name. The block style does not draw them; they stay in the file | `names` in `data/map/realms/hannibal.json` |
+| The land that went over to Hannibal after Cannae | **A reading**: Livy (22.61) names peoples and no borders. It stays green to the end, because no event says yet when it came back | `italy-gone-over` in `data/map/realms/hannibal.json` |
 | Realm borders of blocks, their number and height | Decoration of the block style | [renderer](../renderer/README.md#the-campaign-map) |
 | The river's banks in close views | **Today's** river from the water body mask: dammed and straightened since antiquity; in 218 BC the lower Rhône was likely wider and braided in places, and no fact says how it looked at the crossing | [The crossing stage](#the-crossing-stage) |
 | The coast and the Rhône's delta | Today's. The delta has grown since antiquity | [The Rhône stage](#the-rhône-stage) |

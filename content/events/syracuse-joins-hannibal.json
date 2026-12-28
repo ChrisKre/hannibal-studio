@@ -23,5 +23,15 @@
   ],
   "before": [
     "hieronymus-killed"
+  ],
+  "changes": [
+    {
+      "area": "hiero-syracuse",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-hieronymus-joins-hannibal"
+      ]
+    }
   ]
 }

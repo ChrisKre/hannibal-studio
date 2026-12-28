@@ -22,5 +22,14 @@
   },
   "after": [
     "saguntum-falls"
+  ],
+  "changes": [
+    {
+      "place": "saguntum",
+      "holder": "saguntum",
+      "facts": [
+        "livy-saguntum-given-back"
+      ]
+    }
   ]
 }

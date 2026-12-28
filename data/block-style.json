@@ -23,7 +23,7 @@
     "stones": { "course": 2.9, "length": 5.2, "joint": 0.48 }
   },
   "fire": {
-    "about": "Fire and smoke: how fast they go, in lives a second of one flame and one puff of smoke, how many times its own radius a fire shines, and how light smoke is by evening. The tempo belongs to the slow fights (docs/design/battle-and-units.md)",
+    "about": "Fire and smoke: how fast they go, in lives a second of one flame and one puff of smoke, how many times its own radius a fire shines, and how light smoke is by evening. The tempo belongs to the slow fights (docs/features/encounters/formats.md, Tempo)",
     "flames_a_second": 0.9, "smoke_a_second": 0.1, "glow": 6, "smoke": 1.9
   },
   "close": {

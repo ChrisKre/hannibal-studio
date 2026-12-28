@@ -25,5 +25,21 @@
   "topics": [
     "allegiance",
     "treaty"
+  ],
+  "changes": [
+    {
+      "area": "sardinia",
+      "holder": "rome",
+      "facts": [
+        "sardinia-given-up"
+      ]
+    },
+    {
+      "area": "corsica",
+      "holder": "rome",
+      "facts": [
+        "hoyos-corsica-not-ceded-in-241"
+      ]
+    }
   ]
 }

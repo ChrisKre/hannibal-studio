@@ -5,6 +5,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { RealmFile } from "../src/map/realms.ts";
+import type { World } from "../src/map/world.ts";
 import { ELEMENTS } from "../src/scene/elements.ts";
 import { GROW, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 import { realmTrackProblems } from "../src/scene/realm-track.ts";
@@ -27,23 +28,29 @@ const toy: RealmFile = {
   campaign: "toy",
   sides: { red: "rome", purple: "carthage" },
   areas: [
-    { id: "red-home", side: "red", kind: "ruled", from: "300", facts: ["f"], why: "toy", round: { at: [0, 0], km: 50, edge: "firm" } },
-    { id: "red-colony", side: "red", kind: "ruled", from: "218", facts: ["f"], why: "toy", round: { at: [1, 0], km: 10, edge: "approximate" } },
-    { id: "purple-later", side: "purple", kind: "ruled", from: "200", facts: ["f"], why: "toy", round: { at: [2, 0], km: 10, edge: "approximate" } },
+    { id: "red-home", begins: { holder: "red", facts: ["f"] }, why: "toy", round: { at: [0, 0], km: 50, edge: "firm" } },
+    { id: "red-colony", why: "toy", round: { at: [1, 0], km: 10, edge: "approximate" } },
+    { id: "purple-later", why: "toy", round: { at: [2, 0], km: 10, edge: "approximate" } },
   ],
 } as unknown as RealmFile;
+const story: World = {
+  places: {},
+  steps: [["colony-founded", "218", "red-colony", "red"], ["purple-comes", "200", "purple-later", "purple"]].map(([id, from, area, holder]) => ({ id: id!, title: id!, date: { from: from!, sure: "guessed" }, facts: ["f"], episodes: [], changes: [{ area, holder, facts: ["f"] }] })),
+};
 
 test("Realms: the year of the last change; a new year fades in; null takes them away", () => {
   const s = resolve(base({ realms: [{ at: "eins", year: 218, campaign: "toy", seconds: 2 }, { at: "drei", year: null }] }), script, null);
   assert.equal(momentOf(s, 0).realms!.alpha, 0);
   assert.equal(momentOf(s, 1).realms!.alpha, 0.5);
-  assert.deepEqual(momentOf(s, 3).realms, { campaign: "toy", year: 218, alpha: 1 });
+  assert.deepEqual(momentOf(s, 3).realms, { campaign: "toy", then: { year: 218 }, alpha: 1 });
   assert.equal(momentOf(s, 7.5).realms, null);
   // A scene without realms has none, and no grows or spotlight.
   const plain = momentOf(resolve(base({}), script, null), 1);
   assert.equal(plain.realms, null);
   assert.deepEqual(plain.grows, {});
   assert.equal(plain.spot, null);
+  assert.deepEqual(momentOf(resolve(base({ realms: [{ at: "eins", after: "colony-founded", seconds: 0 }] }), script, null), 1).realms!.then, { after: "colony-founded" });
+  assert.throws(() => resolve(base({ realms: [{ at: "eins", year: 218, after: "colony-founded" }] }), script, null), /not both/);
   assert.throws(() => resolve(base({ realms: [{ at: "eins", year: 218.5 }] }), script, null), /whole number/);
   assert.throws(() => resolve(base({ realms: [{ at: "zwei", year: 218 }, { at: "eins", year: 217 }] }), script, null), /before the change above/);
 });
@@ -68,21 +75,21 @@ test("Spotlight: falls over its seconds from `from`, lifts before `to`; the stro
 
 test("Check: realm files, areas that hold in the year shown, events that exist, spotlights on areas or sides", () => {
   const read = (c: string) => (c === "toy" ? toy : null);
-  const events = new Set(["colony-founded"]);
   const ok = base({ realms: [{ at: "eins", year: 218, campaign: "toy" }], grows: [{ area: "red-colony", at: "zwei", event: "colony-founded" }], spotlights: [{ on: ["red", "red-home"], from: "drei", to: "drei.end" }] });
-  assert.deepEqual(realmTrackProblems(ok, read, events), []);
+  assert.deepEqual(realmTrackProblems(ok, read, story), []);
   const bad = base({
     realms: [{ at: "eins", year: 218, campaign: "toy" }, { at: "zwei", year: 218, campaign: "nowhere" }],
     grows: [{ area: "purple-later", at: "zwei", event: "colony-founded" }, { area: "red-colony", at: "zwei", event: "made-up" }, { area: "nothing", at: "zwei", event: "colony-founded" }],
     spotlights: [{ on: ["green"], from: "drei", to: "drei.end" }],
   });
-  const p = realmTrackProblems(bad, read, events).join("\n");
+  const p = realmTrackProblems(bad, read, story).join("\n");
   assert.match(p, /no realm file data\/map\/realms\/nowhere\.json/);
-  assert.match(p, /purple-later: the area does not hold in 218/);
+  assert.match(p, /purple-later: nobody holds the area at the moments shown \(218 BC/);
   assert.match(p, /no event "made-up"/);
+  assert.match(realmTrackProblems(base({ realms: [{ at: "eins", after: "never", campaign: "toy" }] }), read, story).join(), /no event "never"/);
   assert.match(p, /no area "nothing"/);
   assert.match(p, /"green" is neither an area nor a side/);
-  assert.match(realmTrackProblems(base({ spotlights: [{ on: ["red"], from: "eins", to: "zwei" }] }), read, events).join(), /need realms shown/);
+  assert.match(realmTrackProblems(base({ spotlights: [{ on: ["red"], from: "eins", to: "zwei" }] }), read, story).join(), /need realms shown/);
 });
 
 test("Catalogue: the realm elements, on the realms layer", () => {

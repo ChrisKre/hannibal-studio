@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
-| **Still open** | [proposal.md](proposal.md): signs for the story, the realms year by year, map moments in scripts; cities that change through the war; borders that show the relation |
+| **Still open** | [proposal.md](proposal.md): signs for the story, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
 ## Size
@@ -23,7 +23,7 @@ One order of size: capital, large city, army, town, village, tree. Each is clear
 - **Colour:** an empire's colour is strongest at its border and fades inwards, so the land stays visible. An ally keeps stripes in the colour of the empire it follows.
 - **The border says how sure we are:** a closed row of small blocks is firm, a row with gaps is a reading, wide gaps are disputed.
 - **What is true in it:** no ancient writer draws a border. The sources say that a place or a people belonged to a side at a time. So **the colour is a claim with its facts, and the shape is a reading of ours**, marked as such.
-- **Who holds what follows the year** a scene names. Today there is one state, 218 BC, with thirteen areas.
+- **Who holds what follows the events of the story.** A place or an area says how it stood at the beginning, with its facts; from there only an [event](../facts-and-library/formats.md#what-an-event-changes) changes it. A scene names the event, or the year, it plays after. The same events colour land and cities, so the two cannot drift apart.
 
 ## Armies on the way
 
@@ -55,9 +55,21 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 | Decided by | An **event** of the story, which names its fact | The **scene** |
 | Written by | Research, judged by the fact-verifier | The scene designer |
 
-**Not built yet:** today the code holds the sides by year, which is right for 218 BC only. They will come from the events ([#522](https://github.com/ChrisKre/hannibal-studio/issues/522)).
-
 **Eight cities have a model of their own.** All other places will share four general pieces ([proposal](proposal.md#cities-through-the-war)).
+
+## The map over time
+
+![The map in 211 BC with the slider and the panel](evidence/map-over-time.jpg)
+
+`npm run studio`, then "Kampagnenkarte im Lauf des Krieges" (`/?map`). A slider runs over all events of the story; the map shows the state after each.
+
+- **What moves:** land and cities take the colour of their new holder. A city appears at the first event that reaches it; Rome and Carthage are always there. "Änderung" jumps to the next event that changes something.
+- **A click** on a city or an area says who holds it, since which event, by which facts, and what no fact says yet. A ring marks where the event happens, a dashed one a siege; the film draws neither.
+- **What the owner may change here:** what the viewer sees of a city from an event on (hidden, visible, named, lit, large). Who holds it changes only through an event and its fact.
+- **Notes for the agent** at a city, an area, any spot, or the event itself: [one format](../scene-editor/formats.md#notes-for-the-agent-contentnotes) with the scene editor.
+- **What it cannot show yet:** armies and marches, and every change no event carries so far. The panel lists the known gaps ("Was die Karte noch nicht weiß"): among them Spain after 209 BC and when southern Italy came back to Rome.
+
+Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files.
 
 ## Everything small has a job
 
@@ -94,6 +106,8 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 |---|---|---|
 | The ground | `npm run map -- build campaign`, about 7 minutes | [The campaign stage](../map-and-terrain/formats.md#the-campaign-stage) |
 | Realms and borders | `data/map/realms/hannibal.json` over the shared lines in `data/map/borders.json` | The `about` of each file |
+| Who holds what, and when | `changes` in `content/events/`, `begins` in `content/entities/` and in the realm file; `src/map/world.ts` | [What an event changes](../facts-and-library/formats.md#what-an-event-changes) |
+| The map over time | `npm run studio`, `/?map` (`src/web/world.ts`) | [Notes](../scene-editor/formats.md#notes-for-the-agent-contentnotes) |
 | A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../scenes/formats.md#scenes-contentscenesidjson) |
 | The drawing | `src/scene/block-map.ts`, `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
 | One picture with realms | `npm run map -- stills campaign --realms 218` | |
