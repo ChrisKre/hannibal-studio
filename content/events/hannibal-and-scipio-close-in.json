@@ -33,7 +33,8 @@
     }
   },
   "after": [
-    "scipio-waits-in-the-po-valley"
+    "scipio-waits-in-the-po-valley",
+    "taurini-chief-town-falls"
   ],
   "before": [
     "ticinus-cavalry-fight"
