@@ -1,5 +1,5 @@
 {
-  "title": "First fight in Italy: the cavalry battle by the Po",
+  "title": "The first battle with Hannibal: cavalry by the Po",
   "facts": [
     "ticinus-cavalry-battle",
     "scipio-wounded-at-the-padus",
@@ -24,6 +24,27 @@
       "ticinus-cavalry-battle"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "ticinus-cavalry-battle"
+      ]
+    },
+    {
+      "who": "publius-scipio",
+      "from": [
+        "ticinus-cavalry-battle",
+        "scipio-wounded-at-the-padus"
+      ]
+    },
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "son-saves-father"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-11",

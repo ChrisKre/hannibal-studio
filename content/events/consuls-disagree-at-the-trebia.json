@@ -16,6 +16,27 @@
     "place": "trebia",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "scipio-advises-against-battle"
+      ]
+    },
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-wants-battle-at-the-trebia"
+      ]
+    },
+    {
+      "who": "sempronius",
+      "from": [
+        "scipio-advises-against-battle",
+        "sempronius-wants-the-glory"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-12",

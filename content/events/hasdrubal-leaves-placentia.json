@@ -13,6 +13,14 @@
       "livy-hasdrubal-besieges-placentia"
     ]
   },
+  "there": [
+    {
+      "who": "hasdrubal-barca",
+      "from": [
+        "livy-hasdrubal-besieges-placentia"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "207",

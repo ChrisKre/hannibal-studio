@@ -11,9 +11,18 @@
     "place": "rhone-crossing-place",
     "sure": "stated",
     "from": [
-      "scipio-three-days-late"
+      "scipio-three-days-late",
+      "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "scipio-three-days-late"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "rhone",

@@ -1,8 +1,8 @@
 {
   "event": "consuls-leave-rome-216",
-  "hash": "09fb6f20e8911a9fda5cf91167b6a3f9bcff5639335abc7940c90291a59c8675",
+  "hash": "82a023068f697096cc958868c1f7eb629a926b416df0040ed2c736493e4a10cf",
   "verdict": "supported",
-  "reason": "22.38 [6], [8] and [13] place the departure at the city with Fabius addressing Paullus, 22.40 [4] has both consuls escorted out, and nothing contradicts the guessed year.",
+  "reason": "Livy 22.38 has both consuls speaking in the city before departure and Fabius addressing Paullus as he sets out; 22.40 has both leave with their escorts.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

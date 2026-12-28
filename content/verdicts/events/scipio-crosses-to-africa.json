@@ -1,8 +1,8 @@
 {
   "event": "scipio-crosses-to-africa",
-  "hash": "e06171f6e72e663110f0b2692cf9ef5772402597cb2f466983b9eed051ef4570",
+  "hash": "c906871e4221beed3ae404faf9406668051406dd71f6ee290da30d528385e261",
   "verdict": "supported",
-  "reason": "Livy 29.27 (Latin and Spillan) states the voyage and the landing in Africa; the guessed 204 matches Hoyos ch. 13.3.",
+  "reason": "Livy 29.27 has Scipio aboard the flagship, choosing the landing place on the African coast where the army disembarks; the guessed 204 fits Hoyos c13.3.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

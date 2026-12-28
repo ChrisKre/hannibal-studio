@@ -1,8 +1,8 @@
 {
   "event": "new-carthage-falls",
-  "hash": "4c3dbcabe48374c575f025bb16eccc58f97dbb2cbbd1debfb5da1e71e8dfb5f9",
+  "hash": "f03ee2d009d0a0e6eeb4797cbed97be90dca8f3359ad0ab24feece5e674605b2",
   "verdict": "supported",
-  "reason": "Polybius 10.12-10.15 tells of Scipio's assault, the city's capture and Mago's surrender, and Appian 4 agrees; no passage gives the year, but 209 is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 10.12-15 has Scipio directing the assault along the lines and Mago commanding the defence, then giving up the citadel to him; place and the year 209 are marked guessed and nothing in the packet contradicts them, and both named persons are listed.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

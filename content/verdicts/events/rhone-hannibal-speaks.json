@@ -1,8 +1,8 @@
 {
   "event": "rhone-hannibal-speaks",
-  "hash": "1981605e5683c1be00f80a5648dba93cd35e414c010ae934dc76b26795787348",
+  "hash": "db249a940575f0608b0886ce72c99c8bc16cbf97bfb08b1528ca64ccdb6efca9",
   "verdict": "supported",
-  "reason": "Polybius 3.44 [2] has the army camped by the river itself after the crossing at the place described in 3.42 [1], and the speech follows in 3.44 [10]-[13]. Livy 21.30 gives his own version. No time is claimed.",
+  "reason": "Polybius 3.44 has Hannibal address the assembled army in the camp by the river, and Livy 21.30 gives his own version of the speech.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

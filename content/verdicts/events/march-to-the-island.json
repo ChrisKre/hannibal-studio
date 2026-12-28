@@ -1,8 +1,8 @@
 {
   "event": "march-to-the-island",
-  "hash": "f1e6d9f9893e85b914657caa4752f614bc36aebff556b7bd63cd811e0343327e",
+  "hash": "9402492a8421e8e6446c8556af3f9cc003d6c69b926267047f31693ba01f3d27",
   "verdict": "supported",
-  "reason": "Greek 3.49[5] gives both the four days' march from the crossing and the arrival at the place called the Island.",
+  "reason": "Polybius 3.49 gives four successive marching days from the crossing and Hannibal's own arrival at the Island; Livy 21.31 agrees.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

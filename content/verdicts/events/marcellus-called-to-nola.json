@@ -1,8 +1,8 @@
 {
   "event": "marcellus-called-to-nola",
-  "hash": "0ce185ec7dac9d7c0b81d9c06158c36c08b81c41df7c8bc200afa1b75af4a9af",
+  "hash": "b0318a9dd0e708754098ed50a52cfe4123714ef39118dd7084858971c224fd36",
   "verdict": "supported",
-  "reason": "23.14 [10]-[13] has Nola's senators send to Marcellus and him reach Nola; the year is marked guessed and not contradicted.",
+  "reason": "23.14 has the senators send for Marcellus and him reach Nola; 23.15 and 23.16 show him inside it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

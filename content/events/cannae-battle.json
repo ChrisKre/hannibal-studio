@@ -30,6 +30,27 @@
       "cannae-dead-polybius"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "cannae-encirclement",
+        "aemilius-falls"
+      ]
+    },
+    {
+      "who": "aemilius-paullus",
+      "from": [
+        "aemilius-falls"
+      ]
+    },
+    {
+      "who": "terentius-varro",
+      "from": [
+        "cannae-dead-polybius"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216-07",

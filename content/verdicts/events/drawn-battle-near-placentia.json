@@ -1,8 +1,8 @@
 {
   "event": "drawn-battle-near-placentia",
-  "hash": "c4bc423578c02076e915395a48d807638678e34f2dcab7da597658a141deb4e8",
+  "hash": "6b66eb4df5cbbb074bbbbe21c22aaae608488f20d6cb6dd7c597f89065ce5fd3",
   "verdict": "supported",
-  "reason": "Livy 21.59 [1]-[8] puts the drawn battle near Placentia, and the guessed year 217 is not contradicted by 21.58 [2], which has Hannibal set out at the first doubtful signs of spring.",
+  "reason": "Livy 21.59 has Hannibal and Sempronius both leading in an even fight a few miles from Placentia, after the first hints of spring in 21.58; the guessed year is not contradicted, though Goldsworthy p181 doubts the action took place.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

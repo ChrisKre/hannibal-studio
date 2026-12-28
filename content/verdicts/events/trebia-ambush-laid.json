@@ -1,8 +1,8 @@
 {
   "event": "trebia-ambush-laid",
-  "hash": "4e75c7fc999d2e9990edc9912486476e74b45955897017d46f244eec0b66afe1",
+  "hash": "17c5b4b8d0797c84e6ddaa2acaaa09d54fbc851e6b6cd113e550887d46f679e1",
   "verdict": "supported",
-  "reason": "Polybius 3.71 [9] says the thousand horse and thousand foot went out by night, Livy 21.54 [2]-[4] agrees (first watch, then dawn), and nothing contradicts the guessed place and month.",
+  "reason": "Polybius 3.71 [9] and Livy 21.54 [4] give a thousand horse plus a thousand foot under Mago, Polybius says they went by night, both writers have Hannibal in person at the camp giving orders, and nothing contradicts the guessed place or the guessed December 218 (Livy [7] has midwinter).",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

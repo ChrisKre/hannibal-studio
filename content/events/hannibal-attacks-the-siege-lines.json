@@ -19,6 +19,14 @@
       "livy-capua-clashes-bronze"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-capua-clashes-bronze"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "211",

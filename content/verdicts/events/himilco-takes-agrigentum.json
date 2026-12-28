@@ -1,8 +1,8 @@
 {
   "event": "himilco-takes-agrigentum",
-  "hash": "6026196cd638c8eb05025a531c688691456e45f179c582c6c07aacdfdc7025f0",
+  "hash": "14e7503133fe8fb38c57a765439140e456b33dc2bf5ce9246211653f82a7f80f",
   "verdict": "supported",
-  "reason": "24.35 [3], [6] has Himilco land at Heraclea Minoa and take Agrigentum within a few days, [9] has Marcellus arrive too late, and nothing contradicts the guessed 213; the stated place fits the capture, not the landing.",
+  "reason": "24.35 has Himilco land and take Agrigentum, while Marcellus hurried there too late to forestall him, so the empty list holds.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

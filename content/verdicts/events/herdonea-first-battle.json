@@ -1,8 +1,8 @@
 {
   "event": "herdonea-first-battle",
-  "hash": "81ee1d051f9a8c4a2bfdf7306ea9fb52cba0b99a39b71723d7a20fdf78a4d9c3",
+  "hash": "ce57cf0c318417ab413d6ff4ea339a2a53dc65833b931ec2d5f2386e5b255c98",
   "verdict": "supported",
-  "reason": "Livy 25.21 places the battle near Herdonea with barely 2,000 of 18,000 men escaping; Hoyos c11.1 gives 212, though only if Livy is right.",
+  "reason": "Livy 25.21 places Fulvius' legions around Herdonea and has Hannibal lead out his army and all but wipe them out; the guessed 212 fits Hoyos c11.1.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

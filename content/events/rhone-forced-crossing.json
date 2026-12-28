@@ -18,6 +18,21 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "smoke-signal",
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "who": "hanno",
+      "from": [
+        "gauls-caught-from-behind"
+      ]
+    }
+  ],
   "part_of": "rhone-crossing",
   "before": [
     "rhone-army-across",

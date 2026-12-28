@@ -1,8 +1,8 @@
 {
   "event": "alps-view-of-italy",
-  "hash": "80d3a56c63724e42d5fed4fbc5ee4bc77f9684b4c47b1b746c775eacc96efaa3",
+  "hash": "780c034774da61023e5d3112dacf58365cefc58ff723811948df485cfc6f8823",
   "verdict": "supported",
-  "reason": "3.54.2-3: Hannibal shows the men the plain of the Po while camped on the summit, and 'next day he broke up his camp' (3.54.4). The descent begins on day 11, so the speech falls on day 10.",
+  "reason": "Polybius 3.53-54 has the crest reached on day nine, a two-day halt there, and the speech before the descent, so day 10 or 11 holds and Hannibal is present; Livy 21.35 puts the scene just after camp was struck, a small difference that does not break the reckoning. The campaign total of 15 days is not in these passages, and I treated it as a clock label.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

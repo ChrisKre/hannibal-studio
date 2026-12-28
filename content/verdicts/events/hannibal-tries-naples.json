@@ -1,8 +1,8 @@
 {
   "event": "hannibal-tries-naples",
-  "hash": "d30abf464cd3b1b36c9686ae79481c3e5c7d531bb63b9b0c84036c234b3213af",
+  "hash": "9b642fa75dbf59b42abf11c5efb503a42507760609e8bbed3d403f06caaa316d",
   "verdict": "supported",
-  "reason": "23.1 [5]-[8] places the ambush in Neapolitan territory by the gates and nothing contradicts the guessed year 216; the Polybius name form cannot be checked, as the packet holds no Polybius passage.",
+  "reason": "23.1 has Hannibal enter Neapolitan land, trap the cavalry that rode out, and be put off by the sight of the walls.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -12,6 +12,20 @@
     "place": "trebia",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "sempronius-joins-scipio"
+      ]
+    },
+    {
+      "who": "sempronius",
+      "from": [
+        "sempronius-joins-scipio"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-12",

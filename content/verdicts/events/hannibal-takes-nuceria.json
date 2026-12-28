@@ -1,8 +1,8 @@
 {
   "event": "hannibal-takes-nuceria",
-  "hash": "fb9b6b08950a5ede76fe523278afb60097c2b7160bc705819d2ba540892c1d99",
+  "hash": "b1a9d46ea880b2eacff43ff5a19d6949fe9ddaf26f110ca6a1acb64e3dbb5eb2",
   "verdict": "supported",
-  "reason": "23.15 [2]-[3] and [6] give the siege, the surrender through hunger and the burning at Nuceria; the date is marked guessed and not contradicted.",
+  "reason": "23.15 has Hannibal surround Nuceria, win it by hunger, then plunder and burn it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

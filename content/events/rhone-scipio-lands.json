@@ -17,6 +17,14 @@
       "scipio-lands-at-massalia"
     ]
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "scipio-lands-at-massalia"
+      ]
+    }
+  ],
   "before": [
     "rhone-first-skirmish"
   ],

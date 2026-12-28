@@ -1,8 +1,8 @@
 {
   "event": "marcellus-over-the-wall",
-  "hash": "bf114e2b546a96383d4832d01ce989f746b16c51f2d5bf0ab221311997486f4a",
+  "hash": "e42ba063b6143f703ebfa7c3fb2ed195dc38c273ba7b47cd7214f0658cbb88e6",
   "verdict": "supported",
-  "reason": "25.23 [15]-[17] his men scale Syracuse's wall; 25.24 [7] he enters by Hexapylon; date uncontradicted.",
+  "reason": "25.23 has the picked men climb the wall by night; 25.24 has Marcellus enter at dawn and look down on the city.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

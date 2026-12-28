@@ -21,6 +21,14 @@
       "scipio-chosen-for-spain"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "scipio-chosen-for-spain"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "211",

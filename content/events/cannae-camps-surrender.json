@@ -12,6 +12,14 @@
     "place": "cannae",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-hannibal-buries-his-dead"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216",

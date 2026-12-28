@@ -1,8 +1,8 @@
 {
   "event": "archimedes-holds-syracuse",
-  "hash": "fc91f220b5c1d0765f0e305996d6c4957a0a698f9eb1abd979d2b466c40a0320",
+  "hash": "4322129cb43ee2ee7cee4a1cccbd7506fffe89eaf2ff59b151c7c17f6a78cea1",
   "verdict": "supported",
-  "reason": "Polybius 8.5 and 8.7 name the city and show Archimedes' engines defeating Marcellus' sea attack (also 8.8 and Livy 24.34); no passage gives a year, but 214-213 is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 8.5-8.8 has Marcellus lead the sea attack on Syracuse himself and fail against the machines of Archimedes; nothing contradicts the guessed 214-213, though no passage gives a year for it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,8 +1,8 @@
 {
   "event": "scipio-prepares-in-sicily",
-  "hash": "68f99c05c109bbbb747cad418923ad16060b91139ec60a35c40736491835c0ed",
+  "hash": "fd397978b5cf02e59bb015f69f7343ed9135f87d7c484707f2ea4c3cb0f4b47e",
   "verdict": "supported",
-  "reason": "Livy 29.1.1-14 puts Scipio in Sicily organising volunteers, cavalry, legions, grain and ships; the year 205 is marked guessed and nothing contradicts it, since p288 dates his arrival to 205 (though it gives the preparations about a year, so they may run into 204).",
+  "reason": "Livy 29.1 brings Scipio to Sicily, where he organises volunteers, picks veterans and repairs ships; the guessed 205 fits p288.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

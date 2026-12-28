@@ -24,6 +24,21 @@
     "place": "baecula",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "polybius-baecula-from-both-sides"
+      ]
+    },
+    {
+      "who": "hasdrubal-barca",
+      "from": [
+        "baecula-hasdrubal-escapes",
+        "polybius-baecula-from-both-sides"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "209",

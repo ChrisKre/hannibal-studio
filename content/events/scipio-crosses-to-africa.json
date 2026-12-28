@@ -16,6 +16,15 @@
       "scipio-sights-africa"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "scipio-sights-africa",
+        "livy-lands-at-the-fair-cape"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "204",

@@ -1,8 +1,8 @@
 {
   "event": "casilinum-falls",
-  "hash": "f1cb704e90793a00018eea85852028769549fd3fa7a6a2e569c8972baa8a957e",
+  "hash": "508bcddc2e4e3fc3ce56a46e3b5cceaa65ce25530abbdccd2b6cfe7c70475395",
   "verdict": "supported",
-  "reason": "23.19 [2], [13]-[17] gives the hunger and the ransom at Casilinum with Hannibal and Gracchus involved; the 216-215 date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 23.19 tells of the famine and the ransom, with Hannibal back before the town and Gracchus commanding the Roman camp close by.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

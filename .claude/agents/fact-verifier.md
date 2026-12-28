@@ -35,8 +35,8 @@ The packet may also hold `events`: something that happened, with `title`, `who`,
 - `stated`: the passages in `from_passages` must say it, as for a claim.
 - `reckoned`: check the arithmetic. Count the days or work out the date from what `from_passages` say, step by step; the result must fall inside the event's day or date span.
 - `guessed`: supported if the event marks it `guessed` and nothing in the passages contradicts it. A guess the passages contradict is `unsupported`.
-- `part` (time of day) must be said by a passage. A place a writer only describes (no name) is supported when the passages describe it so; what the studio calls it is a label, not a claim.
-- `there`, if the event has it: the people the event says stood at its place at that time. For each, the passages in their `from_passages` must put **that person themselves** there then. An order, a letter, an envoy or their troops alone do not. An empty list is supported when no passage puts any of `who` there; if one does, the event is `partly`. Say nothing about `there` when the event does not have it.
+- `part` (time of day) must be said by a passage. A place a writer only describes (no name) is supported when the passages describe it so; what the studio calls it is a label, not a claim. `called` belongs to the place, not to this event: a writer named there need not be among the event's passages.
+- `there`, if the event has it: the people the event says stood at its place at that time. For each, the passages in their `from_passages` must put **that person themselves** there then. An order, a letter, an envoy or their troops alone do not. The list must be complete for named persons (not peoples or armies): if a passage puts a person of `who` there who is not listed, the event is `partly`. So an empty list is supported when no passage puts any of them there. Say nothing about `there` when the event does not have it.
 - `supported`: every part holds. `partly`: what happened holds, but a day, date, time of day, place or somebody's presence goes further than the passages, or is marked surer than it is. `unsupported`: the passages put it elsewhere or at another time.
 
 ## Output
