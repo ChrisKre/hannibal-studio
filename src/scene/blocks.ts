@@ -97,7 +97,8 @@ export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
   const more = ((cell > MAP_CELL ? ["route", "snow", "grows", "volleys"] : ["route", "snow", "realms", "grows", "spotlights", "cities", "volleys"]) as (keyof SceneFile)[]).filter((k) => {
-    const v = (file as unknown as Record<string, unknown>)[k];
+    // A route may be named for its places; only drawing its line is still missing.
+    const v = k === "route" ? file.route?.keys : (file as unknown as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.length > 0 : !!v;
   });
   return more.length ? `blocks draw no ${more.join(", ")} yet (#435)` : null;

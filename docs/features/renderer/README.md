@@ -69,11 +69,13 @@ The camera looks down at 60 degrees, so a place's pixel depends on its height. W
 
 The camera stops at the stage's edge: looking down slanted it sees far north and south, so a scene near the edge is moved inwards a little, and one that shows a whole stage comes nearer until it fits: the campaign map shows about 1,980 of its 2,400 km (`held` in `block-ground.ts`).
 
+**Mountains** (`close.mountains` in the numbers file; a stage above 2,500 m with cells of 40 m or less): raised less than hills, or the near side of a valley hides its floor; meadows reach up steeper slopes and the rock is grey; the sky lights what lies in shadow, so that troops in a dark valley stay readable. A height looks high through the light: with `golden` the sun stands low, the valley lies in shadow and the heights in the sun ([a trial](../../design/troops-in-terrain.md#heights-that-look-high)).
+
 **A picture must not depend on the one drawn before it.** A film's workers each draw other parts, so anything left over from an earlier picture changes the film with the number of workers. Three such leftovers were found on 26 December by drawing the same seconds forwards and backwards: the order of the ground's squares, the order three.js sorts the trees in, and trees kept from a view that was only nearly the same. Whatever is kept from picture to picture needs a fixed order and an exact key.
 
 ## What no fact backs
 
-As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
+As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the woods and groves, the ground's colours, the river's course (today's). New here: heights are raised three times, on a mountain stage seen from near 1.6 times; a stream that is only a line on the stage gets a width by the land above it; the grain of rock and grass and the leaves are drawing, not measurement; the campaign map's woods, and every outline, hill and house of its cities; ships have a hull, a sail and a few blocks on deck that count nobody; the plan, size and tents of a camp, which of them burn, and the wind that carries smoke east. A portrait's face is one a picture tool drew, and nobody knows what Hannibal looked like; no source describes his guard. The evidence lens says both when the portrait is clicked.
 
 ## Known weak points
 
@@ -84,7 +86,7 @@ As on every map ([map](../map-and-terrain/formats.md#what-no-fact-backs)): the w
 - **No unit stands inside a camp yet**: the tents fill it. How troops take a place behind a rampart is workshop C of [#503](https://github.com/ChrisKre/hannibal-studio/issues/503). At most eight camps fit in one picture.
 - **Trees have fewer corners than in the kit**, so that wide pictures stay drawable: up to 100,000 of them stand in one.
 - **The day light is much brighter than evening.** Its numbers are the proposal in `data/block-style.json`; most of the crossing happens by day.
-- **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408).
+- **Heights are one byte** and about 0.6 m off on average on the crossing, 9 m at most; 16 bits: [#408](https://github.com/ChrisKre/hannibal-studio/issues/408). Only the Alps stage keeps them finer so far.
 
 ## Other features
 
