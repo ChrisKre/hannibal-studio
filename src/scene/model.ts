@@ -4,7 +4,7 @@
  * earlier frames: `momentOf(scene, t)` gives the same answer for the same scene and second, in any order.
  *
  * Positions are stage metres (east, north). Times in the file count from the script's beats: "angriff" is the start of
- * that beat, "angriff +1.5" a second and a half into it, "angriff.end -1" one second before its end. docs/content.md
+ * that beat, "angriff +1.5" a second and a half into it, "angriff.end -1" one second before its end. docs/features/scenes/formats.md
  * describes the file.
  */
 
@@ -294,7 +294,7 @@ export interface Smoke extends Lockable {
   facts?: string[];
 }
 /**
- * The realms the map shows (#213, docs/content.md): from this change on, the realms of a year BC from the campaign's
+ * The realms the map shows (#213, docs/features/scenes/formats.md): from this change on, the realms of a year BC from the campaign's
  * realm file (data/map/realms/CAMPAIGN.json); `year: null` takes them away. A change of year fades the new one in over
  * its seconds. The areas claim what their own facts say; the year claims nothing more.
  */

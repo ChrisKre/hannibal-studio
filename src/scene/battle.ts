@@ -6,7 +6,7 @@
  *
  * All speeds are in data/battle-tempo.json, counted in block lengths. No number of blocks is a number of men, and a fallen
  * block is not a counted loss. While a battle lasts, its blocks stand in for the marks of the groups that fight in it.
- * docs/content.md describes the file.
+ * docs/features/scenes/formats.md describes the file.
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import tempo from "../../data/battle-tempo.json" with { type: "json" };

@@ -55,4 +55,4 @@ flowchart LR
 ## Other features
 
 - **Needs:** the [script](../series-story/README.md), [facts](../facts-and-library/README.md), the [renderer](../renderer/README.md), the [map's stages](../map-and-terrain/README.md).
-- **Used by:** the [Episode pages](../episode-pages/README.md) and the [scenes](../../content.md#scenes-contentscenesidjson).
+- **Used by:** the [Episode pages](../episode-pages/README.md) and the [scenes](../scenes/formats.md#scenes-contentscenesidjson).
