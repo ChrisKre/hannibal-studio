@@ -1,0 +1,16 @@
+{
+  "claim": "Livy says Hannibal was so angry that someone in Rome had bought the ground he was camping on that he called for a herald and put the bankers' shops round the Roman forum up for sale",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-11",
+      "words": "vocato praecone tabernas argentarias quae circa forum Romanum essent iusserit venire"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Hannibal auctions off the banks on the Roman forum",
+  "status": "compared",
+  "compared": {
+    "hash": "570eb140a505ae035710aa367b75dba6f51e6bf148ce08dcef0d781a91f5c174"
+  }
+}

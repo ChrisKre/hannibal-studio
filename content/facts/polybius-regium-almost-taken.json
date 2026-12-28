@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says Hannibal did not go back to Capua but marched through Daunia and Bruttium to Regium, so unexpectedly that he almost took the city, and caught many of its people out in the country",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "marching through Daunia and Bruttium he appeared at Rhegium, so unexpectedly, that he was within an ace of capturing the city"
+    }
+  ],
+  "hook": "Capua waits, and Hannibal turns up at the toe of Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "494560f47e7018b828c635417409387b28d80d1d15c4c156bafcabfa7c3f0932"
+  }
+}

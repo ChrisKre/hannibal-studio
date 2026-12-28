@@ -1,0 +1,39 @@
+{
+  "title": "Hannibal attacks the Roman lines round Capua",
+  "facts": [
+    "livy-capua-clashes-bronze",
+    "livy-navius-carries-the-standard",
+    "livy-bridge-of-dead-elephants",
+    "livy-more-fright-than-fight-at-capua",
+    "polybius-no-fodder-before-capua"
+  ],
+  "who": [
+    "hannibal",
+    "romans",
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-capua-clashes-bronze"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-ringed"
+  ],
+  "before": [
+    "hannibal-at-the-gates"
+  ],
+  "topics": [
+    "battles",
+    "sieges"
+  ]
+}

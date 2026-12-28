@@ -1,0 +1,8 @@
+{
+  "fact": "livy-taurea-stabs-himself",
+  "hash": "920ee4dfad2d06b1aebc7cd9e92d4df56c197d12d0b3df02d4bf61827c3027c6",
+  "verdict": "supported",
+  "reason": "Livy 26.15 [11]-[15] gives the challenge, senate's decree, killed family and stabbing.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

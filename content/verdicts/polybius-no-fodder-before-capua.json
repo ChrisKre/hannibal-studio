@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-no-fodder-before-capua",
+  "hash": "c8461f9e9ffecbb95e39fbe5181df1bc7ef3f54ea8dee849a27c42f1085e2994",
+  "verdict": "supported",
+  "reason": "Polybius 9.4 gives destroyed pastures, no attack without cavalry, and Romans behind entrenchments.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

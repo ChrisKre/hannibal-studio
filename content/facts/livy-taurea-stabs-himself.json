@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Vibellius Taurea of Capua called on Fulvius to kill him too, so that he could boast of having killed a braver man than himself; when Fulvius said the senate's decree forbade it, Taurea, who had already killed his wife and children, stabbed himself before him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-15",
+      "words": "multo fortiorem quam ipse es virum abs te occisum esse"
+    },
+    {
+      "source": "livy-latin-26-15",
+      "words": "ipse manu mea coniugem liberosque interfecerim"
+    },
+    {
+      "source": "livy-latin-26-15",
+      "words": "gladio quem veste texerat per adversum pectus transfixus"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Kill me too, he says, and boast that you killed a braver man",
+  "status": "compared",
+  "disputed_by": [
+    "livy-taurea-executed-in-another-version"
+  ],
+  "compared": {
+    "hash": "1521ab030e33d56d4fb683edfc6a3ab99c1a2f2c16d24bbd381e34e4282b55ee"
+  }
+}

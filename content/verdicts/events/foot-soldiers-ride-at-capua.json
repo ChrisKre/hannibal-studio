@@ -1,0 +1,8 @@
+{
+  "event": "foot-soldiers-ride-at-capua",
+  "hash": "5d6661a798ae200023dcde1bb66fc408891244c821648eae7dc06a5ba87959d9",
+  "verdict": "supported",
+  "reason": "26.4 [1], [4]-[8] tells it before Capua; guessed year uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

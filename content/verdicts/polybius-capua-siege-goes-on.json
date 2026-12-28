@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-capua-siege-goes-on",
+  "hash": "ef0b6558996d5287837cc528b2cb81d5e3d9fbf123ba4da3a7150af153436d8d",
+  "verdict": "supported",
+  "reason": "Polybius 9.7 and 9.9 keep the siege going; 9.6 gives the chance troops.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

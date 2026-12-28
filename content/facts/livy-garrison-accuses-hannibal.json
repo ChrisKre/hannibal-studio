@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Bostar and Hanno, who commanded the Punic garrison in Capua, wrote to Hannibal that he had betrayed Capua to the enemy and them to every torture, that the Romans were more steadfast enemies than the Carthaginians were friends, and that they had not crossed the Alps to fight Regium and Tarentum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-12",
+      "words": "summa curae omnis in Bostarem Hannonemque, praefectos praesidii Punici, versa erat"
+    },
+    {
+      "source": "livy-latin-26-12",
+      "words": "tanto constantiorem inimicum Romanum quam amicum Poenum esse"
+    },
+    {
+      "source": "livy-latin-26-12",
+      "words": "non cum Reginis neque Tarentinis bellum gesturos transisse Alpis"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "His own officers write Hannibal an angry letter",
+  "status": "compared",
+  "compared": {
+    "hash": "9a84b506f781eb4b540218d4aa9fd0f540658fd6b390e69fcaa033b3cafd40b6"
+  }
+}

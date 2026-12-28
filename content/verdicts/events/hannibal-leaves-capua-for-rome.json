@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-leaves-capua-for-rome",
+  "hash": "ba309013d3496d2583bec15ada30d6b0f46f2b0b047e7c768096add40365bddf",
+  "verdict": "supported",
+  "reason": "Polybius 9.5-9.6 and Livy 26.9 tell it; guessed 211 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

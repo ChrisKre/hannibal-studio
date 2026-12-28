@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the consuls sent Numidian deserters, who were on the Aventine, across Rome to fight Hannibal's horsemen; people who saw them ride down from the hill thought the Aventine had been taken, fled into the houses, and threw stones and weapons at their own men in the streets",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-10",
+      "words": "consules transfugas Numidarum, qui tum in Aventino ad mille et ducenti erant"
+    },
+    {
+      "source": "livy-latin-26-10",
+      "words": "captum Aventinum conclamaverunt"
+    },
+    {
+      "source": "livy-latin-26-10",
+      "words": "vagosque in viis suos pro hostibus lapidibus telisque incessebant"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Numidians ride through Rome, on Rome's side",
+  "status": "compared",
+  "compared": {
+    "hash": "af6cdbfd11c58cac1b616b879380072ac19a5e8026a10cc0377a071dceddacd2"
+  }
+}

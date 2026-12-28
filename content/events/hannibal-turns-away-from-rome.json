@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal turns away from Rome and marches to Regium",
+  "facts": [
+    "polybius-why-hannibal-left-rome",
+    "polybius-hannibal-turns-on-his-pursuers",
+    "polybius-regium-almost-taken",
+    "livy-temple-of-feronia-plundered",
+    "polybius-admires-both-sides"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-at-the-gates"
+  ],
+  "before": [
+    "capua-falls"
+  ]
+}

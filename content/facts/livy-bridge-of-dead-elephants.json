@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the elephants were killed on the rampart itself and their bodies filled the ditch, so that the enemy could cross it as on a bridge, and terrible slaughter followed on top of the dead animals",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-6",
+      "words": "elephantosque transgredientes in ipso vallo conficiunt"
+    },
+    {
+      "source": "livy-latin-26-6",
+      "words": "velut aggere aut ponte iniecto transitum hostibus dedit"
+    },
+    {
+      "source": "livy-latin-26-6",
+      "words": "per stragem iacentium elephantorum atrox edita caedes"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Dead elephants become a bridge",
+  "status": "compared",
+  "disputed_by": [
+    "livy-more-fright-than-fight-at-capua"
+  ],
+  "compared": {
+    "hash": "6f8a5b4e991540d9861c54b11a1be567bbf28e76b5102325c6d70b6ba931b810"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-taurea-executed-in-another-version",
+  "hash": "8131997ddb2f749206ca8f9de630d77c108939beb9a44cad67b2403d749d99c8",
+  "verdict": "supported",
+  "reason": "Livy 26.16 [2]-[3] gives every part, including \"in eum primum lege age\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

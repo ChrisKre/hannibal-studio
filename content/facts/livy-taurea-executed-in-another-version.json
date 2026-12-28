@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says some writers told Taurea's end differently: he did not come to Cales of his own will or die by his own hand, but was bound to the stake with the others, said that a brave man was being killed by one who was no match for him, and was whipped and beheaded first",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-26-16",
+      "words": "neque sua sponte venisse Cales neque sua manu interfectum"
+    },
+    {
+      "source": "livy-latin-26-16",
+      "words": "viro forti adde virgas et in eum primum lege age"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Or was Taurea simply the first to be executed?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-taurea-stabs-himself"
+  ],
+  "compared": {
+    "hash": "63f6f9d169e7e7e6c92c52e53b375fe4b76a56415d29cc7da325ee4b4da42d9b"
+  }
+}

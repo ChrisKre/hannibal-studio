@@ -1,0 +1,28 @@
+{
+  "title": "Hannibal slips away from Capua, and Rome hears of it",
+  "facts": [
+    "polybius-rome-as-a-lever-for-capua",
+    "polybius-campfires-left-burning",
+    "livy-senate-debates-leaving-capua",
+    "polybius-capua-siege-goes-on",
+    "livy-routes-to-rome-disagree",
+    "livy-women-sweep-the-altars"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-attacks-the-siege-lines"
+  ],
+  "before": [
+    "hannibal-at-the-gates"
+  ]
+}

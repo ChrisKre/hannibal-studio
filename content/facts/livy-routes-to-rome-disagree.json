@@ -1,0 +1,28 @@
+{
+  "claim": "Livy has Hannibal march on Rome by the Latin Way past Cales, Casinum and Fregellae, but says Coelius took him through Samnium, the Paeligni and Amiternum; the tracks of so great an army cannot have been forgotten, he thinks, so the only question is whether that was the way there or the way back; Polybius too has him go through Samnium",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-26-9",
+      "words": "via Latina ducit"
+    },
+    {
+      "source": "livy-latin-26-11",
+      "words": "ex Campania in Samnium, inde in Paelignos pervenisse"
+    },
+    {
+      "source": "livy-latin-26-11",
+      "words": "veneritne eo itinere ad urbem an ab urbe in Campaniam redierit"
+    },
+    {
+      "source": "polybius-shuckburgh-9-5",
+      "words": "He took the road through Samnium"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Which road did Hannibal take to Rome?",
+  "status": "compared",
+  "compared": {
+    "hash": "c4ecbceacff8ea669eee95dcf3026a596f250eef5015d4d90fd37175005a7e27"
+  }
+}

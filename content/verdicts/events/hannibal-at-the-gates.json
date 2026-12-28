@@ -1,8 +1,8 @@
 {
   "event": "hannibal-at-the-gates",
-  "hash": "f3582b125ae7641304e7a5eac6db56f8c8da2da3ce4a1e5ce3090aa2bd32cc6d",
+  "hash": "785b456f38c21fa68d9838e27cd8f94cd626570dffa0d5de3d9b7c42d8d7ada0",
   "verdict": "supported",
-  "reason": "Polybius 9.6 and Livy 26.10 [3] and 26.11 [1]-[2] place Hannibal before Rome. The guessed date of 211 is not contradicted.",
+  "reason": "Livy 26.10 [3], 26.11 [1] and Polybius 9.6 place him at Rome; guessed year uncontradicted.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

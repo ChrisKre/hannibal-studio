@@ -1,0 +1,26 @@
+{
+  "claim": "Polybius says that Appius did not leave the siege of Capua, and that the Romans guarded their own city without breaking it up; in his account Rome is saved by troops who happened to be there, and he mentions no army from Capua",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "being informed that Appius had not left the siege of Capua"
+    },
+    {
+      "source": "polybius-shuckburgh-9-9",
+      "words": "The Romans guarded their own city without breaking up the siege of Capua"
+    },
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "a large number of men had been collected in Rome spontaneously in the very nick of time"
+    }
+  ],
+  "hook": "Polybius knows of no army hurrying from Capua to Rome",
+  "status": "compared",
+  "disputed_by": [
+    "livy-senate-debates-leaving-capua"
+  ],
+  "compared": {
+    "hash": "a458cf8a63155af282f28f170ffa024ad063a679df4b35b004796aed2cd4e558"
+  }
+}

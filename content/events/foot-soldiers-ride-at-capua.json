@@ -1,0 +1,23 @@
+{
+  "title": "Foot soldiers ride behind the horsemen before Capua",
+  "facts": [
+    "livy-foot-soldiers-on-horseback"
+  ],
+  "who": [
+    "romans",
+    "campanians"
+  ],
+  "when": {
+    "date": {
+      "from": "211",
+      "to": "211",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-ringed"
+  ],
+  "before": [
+    "hannibal-attacks-the-siege-lines"
+  ]
+}

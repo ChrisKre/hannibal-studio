@@ -1,0 +1,8 @@
+{
+  "event": "capuas-senators-executed",
+  "hash": "f181bfdb2b53dd0a710fa4c8d4e46ea4cea9c2acfb46568795e3262d82b977f6",
+  "verdict": "supported",
+  "reason": "26.15 [8]-[9] and 26.16 [6] tell the executions; guessed year uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

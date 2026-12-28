@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says a man of low birth, Seppius Loesius, became the chief magistrate of Capua when the nobles refused the office; when he was a child, a seer had said that Capua's highest office would come to him, and his mother had answered that this could only mean that Capua was ruined",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-6",
+      "words": "Seppius Loesius erat, loco obscuro tenuique fortuna ortus"
+    },
+    {
+      "source": "livy-latin-26-6",
+      "words": "ne tu perditas res Campanorum narras, ubi summus honos ad filium meum perveniet"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "If my son rules Capua, says his mother, the city is lost",
+  "status": "compared",
+  "compared": {
+    "hash": "d28a1a2ec1eb83de062f5e49dee438a953d280f869ec2ce62a540c0bab5b3738"
+  }
+}

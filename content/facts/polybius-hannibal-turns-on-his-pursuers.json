@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Romans attacked Hannibal as he forded the Anio, killed about three hundred men and took back most of the booty; when he heard on the fifth day that Appius was still at Capua, he stopped, attacked his pursuers' camp before daylight and killed many",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "killed about three hundred men"
+    },
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "at the end of the fifth day, being informed that Appius had not left the siege of Capua, he halted"
+    },
+    {
+      "source": "polybius-shuckburgh-9-7",
+      "words": "made an attack upon his camp before daylight"
+    }
+  ],
+  "hook": "The pursuers think he is fleeing, and he attacks their camp",
+  "status": "compared",
+  "compared": {
+    "hash": "5c5d1b493da92342606ab5d61caa7253b2e0b9210d501b544043177885cb512b"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Vibius Virrius, who had urged Capua to leave Rome, spoke against surrender and invited the senators to his table; about twenty-seven went with him, ate, drank poison, embraced each other in tears, and all were dead before the gates were opened to the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-13",
+      "words": "Vibius Virrius, qui defectionis auctor ab Romanis fuerat"
+    },
+    {
+      "source": "livy-latin-26-14",
+      "words": "septem et viginti ferme senatores domum secuti sunt"
+    },
+    {
+      "source": "livy-latin-26-14",
+      "words": "omnes tamen prius quam aperirentur hostibus portae exspirarunt"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Twenty-seven senators sit down to their last banquet",
+  "status": "compared",
+  "compared": {
+    "hash": "c1490ff9e2287003a0886cd1971b4c6ec6d0414dcc7fb999a12fdf40aa3bbc38"
+  }
+}

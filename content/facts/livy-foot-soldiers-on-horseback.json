@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the Romans before Capua, weaker in horsemen than the Campanians, picked fast young men with small shields and seven javelins each, had them ride up behind the horsemen and jump off at a signal; the surprise broke the Campanian horse, and a centurion named Quintus Navius was said to have had the idea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-4",
+      "words": "septena iacula quaternos longa pedes data"
+    },
+    {
+      "source": "livy-latin-26-4",
+      "words": "vehi post sese et desilire perniciter"
+    },
+    {
+      "source": "livy-latin-26-4",
+      "words": "auctorem peditum equiti inmiscendorum centurionem Q. Navium ferunt"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "A horseman carries a second fighter behind him",
+  "status": "compared",
+  "compared": {
+    "hash": "3b5443db43ae7e5177bb3d7ef88493feb632b66d0c25b779081ddba54df9df6b"
+  }
+}

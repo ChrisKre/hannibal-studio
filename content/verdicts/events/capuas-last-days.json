@@ -1,0 +1,8 @@
+{
+  "event": "capuas-last-days",
+  "hash": "3add2f65852f7fa38333cf5c6b39fc97109177ab6cfc5cb6905b3b6f8be85f5b",
+  "verdict": "supported",
+  "reason": "Livy 26.13-14 set the senate, suicides and surrender at Capua; guessed 211 is uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says it was a lucky coincidence for Rome that the consuls had ordered newly enrolled men to appear there in arms on that very day and were testing men for a second army; they led them out in front of the walls, and Hannibal gave up the idea of attacking the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "an extraordinary coincidence occurred which proved fortunate for the preservation of Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "to appear at Rome armed on that very day"
+    },
+    {
+      "source": "polybius-shuckburgh-9-6",
+      "words": "they abandoned the idea of attacking the city"
+    }
+  ],
+  "hook": "By chance, Rome is full of recruits that day",
+  "status": "compared",
+  "compared": {
+    "hash": "f8ffc986093b98db72e126d75e960d5a77bc1963fdcbd8c1080675e8628bc80c"
+  }
+}

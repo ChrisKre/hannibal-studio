@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says one must respect and admire a general who did what Hannibal did in this campaign, and praises the Romans, who guarded their own city and yet did not break up the siege of Capua",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-9-9",
+      "words": "who can refrain from regarding with respect and admiration a general capable of doing what he did"
+    },
+    {
+      "source": "polybius-shuckburgh-9-9",
+      "words": "they remained unshaken and firm in their purpose"
+    }
+  ],
+  "hook": "Polybius admires Hannibal, and admires Rome for not moving",
+  "status": "compared",
+  "compared": {
+    "hash": "c987d37fc3a6d685e8299f999d1f555c54bc5c0fdae2a8fc8649bdc67c204641"
+  }
+}

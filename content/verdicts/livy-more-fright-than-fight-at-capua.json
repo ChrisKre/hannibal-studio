@@ -1,0 +1,8 @@
+{
+  "fact": "livy-more-fright-than-fight-at-capua",
+  "hash": "47e1fe06b3b3799f8c5e635d1cf621e47e3de292f5bda66e77c1800c5ee20b12",
+  "verdict": "supported",
+  "reason": "26.6 [9]-[11]: more fright than fight, elephants in camp, false orders by Latin speakers.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

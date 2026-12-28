@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says other writers told of no such great battle before Capua, but of more fright than fighting: elephants trampled through the Roman camp, and men sent by Hannibal in Italian dress called out in Latin, as if from the consuls, that the camp was lost and everyone should flee to the hills",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-26-6",
+      "words": "plusque pavoris quam certaminis fuisse"
+    },
+    {
+      "source": "livy-latin-26-6",
+      "words": "elephanti per media castra vadentes"
+    },
+    {
+      "source": "livy-latin-26-6",
+      "words": "inmissis ab Hannibale qui habitu Italico gnari Latinae linguae iuberent consulum verbis"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "False orders in good Latin: everyone flee to the hills",
+  "status": "compared",
+  "disputed_by": [
+    "livy-bridge-of-dead-elephants"
+  ],
+  "compared": {
+    "hash": "1322b046a0545944877da9126565f71c94e7557b11be251368ac9d7f156b01bc"
+  }
+}

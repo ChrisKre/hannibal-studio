@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the proconsul Fulvius had Capuan senators whipped and beheaded at Teanum and rode on at once to Cales; there a horseman brought him a letter and a decree of the senate, he laid them unopened in his lap, had the executions carried out, and read only then",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-15",
+      "words": "producti omnes virgisque caesi ac securi percussi"
+    },
+    {
+      "source": "livy-latin-26-15",
+      "words": "acceptas litteras neque resolutas cum in gremio reposuisset"
+    },
+    {
+      "source": "livy-latin-26-15",
+      "words": "tum litterae lectae senatusque consultum, serum ad impediendam rem"
+    }
+  ],
+  "when": "211 BC",
+  "hook": "Fulvius guesses what the letter says, and does not open it",
+  "status": "compared",
+  "compared": {
+    "hash": "7844b6818d6ee155b2817836b2f6e225933ded1418a9b9393259bf3add6d120a"
+  }
+}
