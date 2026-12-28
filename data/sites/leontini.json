@@ -1,0 +1,14 @@
+{
+  "name": "Leontini",
+  "point": [
+    14.99812,
+    37.28548
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462279",
+    "url": "https://pleiades.stoa.org/places/462279",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

@@ -29,5 +29,14 @@
   ],
   "before": [
     "syracuse-turns-on-rome"
+  ],
+  "changes": [
+    {
+      "place": "leontini",
+      "holder": "rome",
+      "facts": [
+        "livy-false-news-from-leontini"
+      ]
+    }
   ]
 }
