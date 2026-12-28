@@ -1,0 +1,9 @@
+{
+  "fact": "livy-marcellus-sallies-from-nola",
+  "hash": "3efdd498fd8dd8c9c311a5ccdb21a5dbbda58f69a37083e0c6d47f525bbc75a1",
+  "verdict": "supported",
+  "reason": "23.16 [8]-[14] gives the troops drawn up inside three gates, no armed man on the walls, the men sent for siege gear, the advance to the walls, the sally from one gate into the centre and then from the two beside it, and the shouts of the servants.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

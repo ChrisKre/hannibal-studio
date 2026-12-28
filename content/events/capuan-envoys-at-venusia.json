@@ -1,0 +1,26 @@
+{
+  "title": "Capua's envoys see the beaten consul",
+  "facts": [
+    "livy-varro-tells-capua-how-bad-it-is",
+    "livy-virrius-hopes-to-rule-italy"
+  ],
+  "who": [
+    "campanians"
+  ],
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "after-cannae-no-march-on-rome"
+  ],
+  "before": [
+    "capua-goes-over"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy gives further terms of Capua's treaty with Hannibal: no Campanian would have to serve as a soldier against his will, Capua kept its own laws and magistrates, and Hannibal would give it three hundred Roman prisoners of its own choice to exchange for its horsemen serving in Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-7",
+      "words": "neve civis Campanus invitus militaret munusve faceret"
+    },
+    {
+      "source": "livy-latin-23-7",
+      "words": "ut suae leges, sui magistratus Capuae essent; ut trecentos ex Romanis captivis Poenus daret Campanis, quos ipsi elegissent, cum quibus equitum Campanorum, qui in Sicilia stipendia facerent, permutatio fieret"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Capua bargains to get its horsemen back from Sicily",
+  "status": "compared",
+  "compared": {
+    "hash": "49be1f24a33e00980c212e865ba5a789182043c3f9f930f7515f9484b1ed9fa4"
+  }
+}

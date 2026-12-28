@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal lures the riders of Naples into an ambush",
+  "facts": [
+    "livy-ambush-before-naples"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "neapolis",
+    "sure": "stated",
+    "from": [
+      "livy-ambush-before-naples"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "compsa-goes-over"
+  ],
+  "before": [
+    "capua-goes-over"
+  ]
+}

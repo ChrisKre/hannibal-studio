@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hanno-mocks-the-requests",
+  "hash": "07269c178b75ef9db98535246509c62f531b0da241e57442e86a5aa9e6052595",
+  "verdict": "supported",
+  "reason": "23.12 [13]-[14] gives both mocking contrasts and the question what else he would ask for if beaten.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

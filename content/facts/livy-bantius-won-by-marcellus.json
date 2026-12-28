@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Lucius Bantius of Nola, found half dead at Cannae and sent home by Hannibal with gifts, wanted to give him the town; Marcellus won him over with praise, a fine horse and five hundred silver coins, and he became one of Rome's most loyal allies",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-15",
+      "words": "seminecem eum ad Cannas in acervo caesorum corporum inventum curatumque benigne etiam cum donis Hannibal domum remiserat"
+    },
+    {
+      "source": "livy-latin-23-15",
+      "words": "rem Nolanam in ius dicionemque dare voluerat Poeno"
+    },
+    {
+      "source": "livy-latin-23-15",
+      "words": "equum eximium dono dat, bigatosque quingentos quaestorem numerare iubet"
+    },
+    {
+      "source": "livy-latin-23-16",
+      "words": "ut nemo inde sociorum rem Romanam fortius ac fidelius iuverit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal saves his life, Marcellus wins his heart with a horse",
+  "status": "compared",
+  "compared": {
+    "hash": "3dc143dce5091864439a26f503e955399ab46011a241d3d8ac1d3c0076d590ea"
+  }
+}

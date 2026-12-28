@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says the dictator Marcus Junius Pera offered release to men held for capital crimes or for debt if they would serve; he armed six thousand of them with Gallic spoils from the triumph of Gaius Flaminius and marched from Rome with twenty-five thousand men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-14",
+      "words": "qui capitalem fraudem ausi quique pecuniae iudicati in vinculis essent, qui eorum apud se milites fierent, eos noxa pecuniaque sese exsolvi iussurum"
+    },
+    {
+      "source": "livy-latin-23-14",
+      "words": "ea sex milia hominum Gallicis spoliis, quae triumpho C. Flamini tralata erant, armavit, itaque cum viginti quinque milibus armatorum ab urbe proficiscitur"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Prisoners march out of Rome in the armour of beaten Gauls",
+  "status": "compared",
+  "compared": {
+    "hash": "470b6f8bac809d540ebc1dcb27f14334dbdb8ace4f8e8ea4a4409943ade5e6cc"
+  }
+}

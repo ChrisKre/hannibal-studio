@@ -1,0 +1,23 @@
+{
+  "claim": "In Livy Hanno mocks what Mago asks for: he has destroyed the enemy's armies, yet wants soldiers; he has taken two camps full of booty and supplies, yet wants grain and money; what else would he ask for if he had been beaten?",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-12",
+      "words": "'Occidi exercitus hostium; mittite milites mihi.' quid aliud rogares, si esses victus?"
+    },
+    {
+      "source": "livy-latin-23-12",
+      "words": "Hostium cepi bina castra"
+    },
+    {
+      "source": "livy-latin-23-12",
+      "words": "frumentum et pecuniam date"
+    }
+  ],
+  "hook": "You won, so why do you need more soldiers?",
+  "status": "compared",
+  "compared": {
+    "hash": "16e40e84e65cc46b28cdb48cc3d9cbde71d20e065a2c87a1d570c95baf2ca11a"
+  }
+}

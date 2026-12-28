@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says a storm drove the ship with Decius Magius to Cyrene, where he fled to a statue of King Ptolemy; he was taken to the king in Alexandria, freed from his chains, and chose to stay in Egypt rather than go to Rome or Capua",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-10",
+      "words": "navem Cyrenas detulit tempestas"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "cum Magius ad statuam Ptolomaei regis confugisset, deportatus a custodibus Alexandream ad Ptolomaeum"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "nusquam malle quam in regno eius vivere"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A storm carries Hannibal's prisoner to the king of Egypt",
+  "status": "compared",
+  "compared": {
+    "hash": "05d0111f506f9ed5d11cde3c99377b5813c4b77344bd60be99ad9be0f00d284f"
+  }
+}

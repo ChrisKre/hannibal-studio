@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Calavius then let the people of Capua judge the senators one by one, on condition that they first name a better man for each place; they found fault with everyone proposed, and in the end had the senate set free, saying that the evil they knew best was the easiest to bear",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-3",
+      "words": "prius in eius locum virum fortem ac strenuum novum senatorem cooptabitis quam de noxio supplicium sumatur"
+    },
+    {
+      "source": "livy-latin-23-3",
+      "words": "notissimum quodque malum maxime tolerabile dicentes esse iubentesque senatum ex custodia dimitti"
+    }
+  ],
+  "when": "217 BC",
+  "hook": "Every senator is guilty, until the people must name a better one",
+  "status": "compared",
+  "compared": {
+    "hash": "0b47ed67d01905da26bf01d97f34699c9dc3332277a3fc04e33e57a00cefeef6"
+  }
+}

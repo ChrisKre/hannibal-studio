@@ -1,0 +1,27 @@
+{
+  "claim": "In Livy Hanno answers Mago's report in the senate of Carthage with questions: has any Latin people come over, has any man of the thirty-five tribes deserted to Hannibal, has Rome sent anyone to speak of peace; Mago has to say no each time",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-12",
+      "words": "ecquis Latini nominis populus defecerit ad nos, deinde, ecquis homo ex quinque et triginta tribubus ad Hannibalem transfugerit"
+    },
+    {
+      "source": "livy-latin-23-12",
+      "words": "cum utrumque Mago negasset"
+    },
+    {
+      "source": "livy-latin-23-13",
+      "words": "ecquos legatos ad Hannibalem Romani miserunt de pace"
+    },
+    {
+      "source": "livy-latin-23-13",
+      "words": "cum id quoque negasset, bellum igitur inquit tam integrum habemus quam habuimus qua die Hannibal in Italiam est transgressus"
+    }
+  ],
+  "hook": "Hanno asks and asks, and Mago has to say no",
+  "status": "compared",
+  "compared": {
+    "hash": "11b09ccfa26593cfe6c6382089be8ca764af287af09c2f25c05391b077bce4b7"
+  }
+}

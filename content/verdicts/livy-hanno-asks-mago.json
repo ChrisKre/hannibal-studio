@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hanno-asks-mago",
+  "hash": "d46e52dacb80fa6b52641a45c7c739351089f25b167613f5ef6cb2433e77d705",
+  "verdict": "supported",
+  "reason": "23.12 [16]-[17] and 23.13 [1]-[2] give the three questions, and Mago answers no to each of them.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

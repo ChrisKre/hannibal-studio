@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the senate of Nola stood by Rome while the commons were for Hannibal; the senators pretended to agree to change sides but to be unsure of the terms, and secretly sent for Marcellus, who came from Casilinum by a way through the hills",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-14",
+      "words": "plebs novarum, ut solet, rerum atque Hannibalis tota esse"
+    },
+    {
+      "source": "livy-latin-23-14",
+      "words": "placere enim sibi defectionem ad Hannibalem simulant; quibus autem condicionibus in foedus amicitiamque novam transeant, parum constare"
+    },
+    {
+      "source": "livy-latin-23-14",
+      "words": "legatos propere ad praetorem Romanum Marcellum Claudium, qui Casilini cum exercitu erat, mittunt"
+    },
+    {
+      "source": "livy-latin-23-14",
+      "words": "super Suessulam per montis Nolam pervenit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Nola's senators say yes to Hannibal, and send for a Roman",
+  "status": "compared",
+  "compared": {
+    "hash": "af63e377bb299ebfe0a96009977207ee2d73830a5e5ec76e00b03bab2f24df1d"
+  }
+}

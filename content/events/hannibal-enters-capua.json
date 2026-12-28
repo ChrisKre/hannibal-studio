@@ -1,0 +1,32 @@
+{
+  "title": "Hannibal is welcomed in Capua",
+  "facts": [
+    "livy-capua-comes-out-to-see-hannibal",
+    "livy-young-calavius-and-the-sword",
+    "livy-hannibal-promises-capua-italy"
+  ],
+  "who": [
+    "hannibal",
+    "campanians"
+  ],
+  "where": {
+    "place": "capua",
+    "sure": "stated",
+    "from": [
+      "livy-capua-comes-out-to-see-hannibal"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "capua-goes-over"
+  ],
+  "before": [
+    "hannibal-takes-nuceria"
+  ]
+}

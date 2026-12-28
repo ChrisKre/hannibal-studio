@@ -1,0 +1,30 @@
+{
+  "title": "Rome hears the answer of Delphi",
+  "facts": [
+    "livy-pictor-brings-the-oracle"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-pictor-brings-the-oracle"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-hears-of-cannae"
+  ],
+  "topics": [
+    "religion",
+    "rome"
+  ]
+}

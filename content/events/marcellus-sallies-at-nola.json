@@ -1,0 +1,33 @@
+{
+  "title": "Marcellus bursts out of the gates of Nola",
+  "facts": [
+    "livy-marcellus-sallies-from-nola",
+    "livy-nola-losses-doubted",
+    "livy-marcellus-punishes-nola"
+  ],
+  "who": [
+    "marcellus",
+    "hannibal"
+  ],
+  "where": {
+    "place": "nola",
+    "sure": "stated",
+    "from": [
+      "livy-marcellus-sallies-from-nola"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "216",
+      "to": "216",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-called-to-nola",
+    "hannibal-takes-nuceria"
+  ],
+  "topics": [
+    "battles"
+  ]
+}

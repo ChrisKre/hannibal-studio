@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the people of Capua went out with their wives and children to meet Hannibal, eager to see a general famous for so many victories; the leading men begged him to do no serious business on that day, and he spent much of it looking at the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-7",
+      "words": "cum coniugibus ac liberis obviam irent Hannibali"
+    },
+    {
+      "source": "livy-latin-23-7",
+      "words": "studio visendi tot iam victoriis clarum imperatorem"
+    },
+    {
+      "source": "livy-latin-23-7",
+      "words": "visenda urbe magnam partem diei consumpsit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Hannibal takes a day off to see the sights of Capua",
+  "status": "compared",
+  "compared": {
+    "hash": "4d309d15a59df17ea81e8e54d62a1217e95c6522d337ab0aeb9793d44673436e"
+  }
+}

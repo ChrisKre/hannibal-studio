@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Decius Magius, who had openly opposed the Carthaginian garrison in Capua, was handed over at Hannibal's demand and led off in chains, calling out to the crowd that this was the freedom they had asked for; his head was covered, and he was put on a ship for Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-7",
+      "words": "primo ne reciperetur praesidium palam vociferatus est"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "habetis libertatem, Campani, quam petistis"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "obvolutum caput est, ociusque rapi extra portam iussus"
+    },
+    {
+      "source": "livy-latin-23-10",
+      "words": "inpositus in navem et Carthaginem missus"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Capua's new freedom begins with a man in chains",
+  "status": "compared",
+  "compared": {
+    "hash": "ff8dd04dceaf3ae8e2f4d7fedb1523ae94a9cc4b07ec3a19bc902dd232f79743"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "claim": "Livy found in some annals that Capua, before it changed sides, sent envoys to Rome to demand that one of the two consuls be a Campanian; he does not dare to give it as certain, because it is too much like an old demand of the Latins and Coelius and other writers left it out",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "livy-latin-23-6",
+      "words": "Romam legatos missos a Campanis in quibusdam annalibus invenio, postulantes ut alter consul Campanus fieret"
+    },
+    {
+      "source": "livy-latin-23-6",
+      "words": "quia nimis compar Latinorum quondam postulatio erat, Coeliusque et alii id haud sine causa praetermiserant scriptores, ponere pro certo sum veritus"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A consul from Capua? Livy does not trust the story",
+  "status": "compared",
+  "compared": {
+    "hash": "92d61dab441e7c2958f63a730a016c37af0b082f82f747927f6cf7c7caf76c7a"
+  }
+}

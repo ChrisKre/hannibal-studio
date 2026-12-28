@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Acerrae refused to surrender to Hannibal, but its people did not trust the town's strength; at night they slipped through the gaps in the unfinished siege works and fled to towns of Campania still loyal to Rome, and Hannibal plundered and burnt the empty town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-17",
+      "words": "per intermissa munimenta neglectasque custodias silentio noctis dilapsi"
+    },
+    {
+      "source": "livy-latin-23-17",
+      "words": "in urbes Campaniae, quas satis certum erat non mutasse fidem, perfugerunt"
+    },
+    {
+      "source": "livy-latin-23-17",
+      "words": "Hannibal Acerris direptis atque incensis"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A whole town slips past Hannibal's guards at night",
+  "status": "compared",
+  "compared": {
+    "hash": "945dcb4c5198006784d814db5e5734f2f49bb9bd95afc90c4a56e82c9154c8f0"
+  }
+}

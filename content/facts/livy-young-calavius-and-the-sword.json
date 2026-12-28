@@ -1,0 +1,32 @@
+{
+  "claim": "Livy tells that the son of Pacuvius Calavius came to the banquet for Hannibal in Capua with a sword under his toga, and told his father in the garden that he would kill Hannibal; the father talked him out of it, and the young man threw the sword over the garden wall",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-8",
+      "words": "toga reiecta ab umero latus succinctum gladio nudat"
+    },
+    {
+      "source": "livy-latin-23-8",
+      "words": "sanguine Hannibalis sanciam Romanum foedus"
+    },
+    {
+      "source": "livy-latin-23-8",
+      "words": "hortus erat posticis aedium partibus"
+    },
+    {
+      "source": "livy-latin-23-9",
+      "words": "non ante precibus abstitit quam pervicit ut gladium poneret"
+    },
+    {
+      "source": "livy-latin-23-9",
+      "words": "gladium in publicum trans maceriam horti abiecit"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A sword at Hannibal's dinner ends up over the garden wall",
+  "status": "compared",
+  "compared": {
+    "hash": "6aa53f91c8a9c90b4afb8fbc0ba6bd3edf8fefdf5eb9cd3851b4f90940e5e03f"
+  }
+}

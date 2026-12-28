@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Hannibal hid part of his Numidians in the sunken roads near Naples and sent others riding up to the gates with their plunder; the horsemen who came out against them were lured into the ambush, some escaped by swimming to fishing boats, and the sight of the walls kept him from attacking the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-1",
+      "words": "Numidas partim in insidiis"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "alios prae se actam praedam ex agris ostentantis obequitare portis iussit"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "ab cedentibus consulto tracta in insidias circumventa est"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "naves, piscatoriae pleraeque, conspectae peritis nandi dedissent effugium"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "ab urbe oppugnanda Poenum absterruere conspecta moenia haudquaquam prompta oppugnanti"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "Riders of Naples swim for the fishing boats",
+  "status": "compared",
+  "compared": {
+    "hash": "36b6468679db738ce19d8350d5ac629a29008241b47bc8a02aea350cf6996087"
+  }
+}

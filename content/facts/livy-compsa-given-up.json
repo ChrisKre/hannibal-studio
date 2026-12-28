@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says that after Cannae Hannibal went from Apulia into Samnium, called among the Hirpini by Statius Trebius, a noble of Compsa who promised to hand over his town; the family party that stood with Rome left, the town was given up without a fight and took in a Carthaginian garrison",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-23-1",
+      "words": "confestim ex Apulia in Samnium moverat, accitus in Hirpinos a Statio Trebio pollicente se Compsam traditurum"
+    },
+    {
+      "source": "livy-latin-23-1",
+      "words": "cum Mopsiani urbe excessissent, sine certamine tradita urbs Poeno praesidiumque acceptum est"
+    }
+  ],
+  "when": "216 BC",
+  "hook": "A noble of Compsa promises Hannibal his town",
+  "status": "compared",
+  "compared": {
+    "hash": "ae0876bed234e38330206c836d099e306de6268527288054b65f61e01e8e9909"
+  }
+}
