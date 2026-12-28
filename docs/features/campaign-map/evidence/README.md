@@ -21,6 +21,19 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 
 **Not tested:** reading it on a phone, and whether a viewer takes border blocks for troops. In the pictures they are much smaller, dark and still, and carry no mark.
 
+## Who holds a city, tested over the series
+
+Tested on 27 December over all 30 episodes and five cities, 150 cases ([test](../../../../scratch/cities/truth.ts)): how should the map know who holds a city?
+
+| Way | Result |
+|---|---|
+| By year | ✘ Wrong in 10 of 150. Capua would be Hannibal's in episodes 9 and 10, before the battle of Cannae, and it goes over only after it |
+| By episode number | ✘ Breaks because the series goes back in time: episode 15 starts six years before the end of episode 14 |
+| By the events of the story | Chosen; not built. 4 of 14 holders have no fact yet: Capua and Tarentum before they change sides, Syracuse in 214 BC, Rome's return to Saguntum |
+| What the code does now, sides written in by hand | ✘ Right in 218 BC only. Capua stays Roman through its whole time with Hannibal, New Carthage stays Carthaginian after Scipio takes it, Saguntum after Rome gets it back in 212 BC |
+
+The pictures of Capua, the general places, the borders and the five steps of a city come from a throw-away copy of the studio, looked at from one distance and never in a moving film.
+
 ## Make it again
 
 ```

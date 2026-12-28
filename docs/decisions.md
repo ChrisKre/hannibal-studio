@@ -60,6 +60,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## Battles
 
 - **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
+- **Fights are seen from a distance,** not close up: the picture is at least 4 km wide. [28 Dec][28b]
 - In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In battles every block carries the sign of its unit. [27 Dec][27c]
@@ -123,6 +124,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[28b]: decisions/2026-12.md#28-december-2026-fights-from-further-away-and-the-alps
 [28a]: decisions/2026-12.md#28-december-2026-places-over-time-cities-in-the-land-troops-in-the-terrain
 [27e]: decisions/2026-12.md#27-december-2026-the-map-tells-the-story-adventure-scenes-are-the-exception
 [27d]: decisions/2026-12.md#27-december-2026-1846-one-folder-per-feature

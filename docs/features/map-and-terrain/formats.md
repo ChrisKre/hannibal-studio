@@ -19,7 +19,7 @@ How each stage's ground is made, and what in it is measured, derived, chosen or 
 2. **Reading** (`src/map/tiff.ts`): a small GeoTIFF reader on `node:zlib`. It gave the same bytes as the `geotiff` package (3.0.5) on three real files, and was quicker. Only what the tiles use is supported; anything else is refused by name.
 3. **Projection** (`src/map/projection.ts`): transverse Mercator on WGS 84, centred on the stage. Tested against the meridian arc integrated numerically, and for conformality.
 4. **Water** (`src/map/hydrology.ts`): heights resampled to a 40 m grid over the four tiles (6–8 E, 44–46 N), so each river has its whole catchment. Priority-flood fills depressions; each cell drains to its steepest lower neighbour (D8); upstream area is summed in the flood's order.
-5. **Relief** (`src/map/build.ts`): heights resampled to 20 m cells over the stage, light from the north-west by Horn's slopes, stored as the old relief tiles were: light, height, flags.
+5. **Relief** (`src/map/build.ts`): heights resampled to 20 m cells over the stage, light from the north-west by Horn's slopes, stored as the old relief tiles were: light, height, flags. With `"fine": true` under `relief` the fourth byte keeps what the height's byte rounds away ([#408](https://github.com/ChrisKre/hannibal-studio/issues/408)): high up a whole byte is a step of 20 m, which shows as stripes on every slope. Only the Alps stage asks for it.
 6. **Drawing** (`src/web/`): three.js draws the heights as a surface, with rivers, woods and troops, in the browser ([renderer](../renderer/README.md)).
 
 Single-threaded, fixed order, no clock or randomness in any output. Two builds give the same hashes; two renders give the same PNG bytes (tested on invented data in `npm test`, and checked by hand on the real stage).
@@ -39,7 +39,7 @@ Single-threaded, fixed order, no clock or randomness in any output. Two builds g
 - **Rivers on the plain.** Where the land within 1 km varies by less than 60 m, the surface model cannot tell where water runs, and rivers there have moved since 218 BC. Only rivers with at least 250 km² above them are drawn there.
 - **The river is today's.** Close views show the real banks from the water body mask, wide views a smoothed line ([decisions](../../decisions.md), 8 Dec 2026). Both are today's Rhône, dammed and straightened; no fact in the library says how it looked in 218 BC. Ideas nobody has decided: water that moves, light on the water, sand and gravel banks.
 - **No names.** No river or place is named on the map. Polybius names no river here.
-- **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](../../content.md#scenes-contentscenesidjson)), not by the map.
+- **No weather.** The map paints no snow, ice or sky. Glaciers in the heights are only height and light. Snow in a scene is a claim with its fact, painted by the scene ([content](../scenes/formats.md#scenes-contentscenesidjson)), not by the map.
 - **Modern things.** The surface model holds today's buildings and forests. At the scale of the whole stage they read as texture; close to Turin they may show.
 - **The pass.** The saddle is found in the heights, not taken from a list: the saddle nearest the search start (OpenStreetMap's Col Clapier) whose two sides both fall at least 50 m within 3 km. The route over it is one theory (decisions, 5 Dec 2026).
 
@@ -133,7 +133,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](../../style.md)) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | The light: day, evening, golden hour, the sun in the west | Chosen mood. No fact gives an hour, except where a scene's night rests on one. Open: [#146](https://github.com/ChrisKre/hannibal-studio/issues/146) | `light` in `data/block-style.json` |
 | The sea's colour, paler towards the shore | Decoration; says nothing of depth | [The Rhône stage](#the-rhône-stage) |
-| Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](../../content.md#scenes-contentscenesidjson) |
+| Snow, night, troops, fights, labels | Not the map's: each is a scene's claim with its fact | [content](../scenes/formats.md#scenes-contentscenesidjson) |
 | Units, counters, standards, colours of the sides | Signs, chosen in the style guide. The number and the unevenness of blocks, and Hannibal's guard and face, are invented. Emblems, and how portraits are drawn, are open: [#143](https://github.com/ChrisKre/hannibal-studio/issues/143) | [style guide](../../style.md) |
 | The campaign map's roads, ports, towns, mine (block style, [#463](https://github.com/ChrisKre/hannibal-studio/issues/463), not drawn by the studio yet) | Partly backed. What is backed, open or **invented**, one by one | [Roads, ports and towns of 218 BC](#roads-ports-and-towns-of-218-bc) |
 | Camps close up: plan, size, number of tents, which tents burn; the wind that carries smoke east | **Invented** in every camp; that a camp stood there needs its fact | [Style guide](../../style.md#ink-plus-depth) |

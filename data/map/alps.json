@@ -33,6 +33,7 @@
     "why": "The pass is not taken from any list: it is the saddle in the measured heights nearest the start among those whose two sides both fall at least minDepth metres within radius metres. (First tried: the most pronounced saddle within 1500 m. That picked a notch in a ridge at 2871 m on the edge of the disk, because the col's northern side, a high basin, falls only 49 m within 1500 m.)"
   },
   "relief": {
+    "fine": true,
     "azimuth": 315,
     "altitude": 45,
     "flat": 160,

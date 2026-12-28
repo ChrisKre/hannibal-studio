@@ -45,14 +45,27 @@ The owner found the units on the hill cluttered (27 December). Three things bent
 
 ![Before and after, on a hill and in a narrow way](troops-in-terrain/rows.jpg)
 
-**What does not work yet.** Seen from the high camera a hill hardly looks high. In the left picture above only the shadow and the bare rock tell it. The light should come lower for such scenes, and the camera should start farther down the valley side. Not tried.
+### Heights that look high
+
+In the first test a hill hardly looked high from the high camera. Tried on the real Alps ground ([#525](https://github.com/ChrisKre/hannibal-studio/issues/525)):
+
+| Tried | Result |
+|---|---|
+| **Low sun** (`golden`) | Works best. The valley lies in shadow, the heights stand in the sun, and the edge of the shadow shows how deep it is |
+| **Raising the mountains less** (1.6 times instead of 3) | Needed. Raised three times, the near side of a valley hides its floor |
+| **A lower camera** (47 instead of 60 degrees) | Dropped. The near slope covers the troops, and nothing is gained |
+| **Lighter shadows, green meadows, grey rock** | Needed, or the troops are lost in the dark and the Alps look like a desert |
+
+![A column in a valley of the Alps, attacked from the height](troops-in-terrain/alps.jpg)
+
+A column keeps to the valley and beside the brook, and the check names blocks on steep rock.
 
 ## Wide map and close view
 
 | | Wide campaign map | Close |
 |---|---|---|
 | Camp | The army stands inside a square bank | Bank, ditch, stakes, tents, troops on the bank |
-| Siege | A ring of the besieger's blocks round the city (Capua, [places over time](places-over-time.md)) | Wall, breach, engines |
+| Siege | A ring of the besieger's blocks round the city (Capua, [campaign map](../features/campaign-map/proposal.md#cities-through-the-war)) | Wall, breach, engines |
 | Height, bank, pass | Only by where the army stands | The real ground |
 | Troops on a wall | No: too small | Yes |
 

@@ -69,8 +69,8 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | Fights, how units move, meet and look in battle | [encounters](docs/features/encounters/README.md), the front page of the subject; [battle-and-units](docs/design/battle-and-units.md) (says what is decided and what is open) |
 | The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
 | Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
-| Scenes, camera, films | [content formats](docs/content.md#scenes-contentscenesidjson); [routes](docs/routes.md) (old build, strong starting point) |
-| Scenes made by an agent, the editor | The `scene-build` skill; [agent-scene-authoring](docs/design/agent-scene-authoring.md) (open, not decided) |
+| Scenes, camera, films | [scenes](docs/features/scenes/README.md); [routes](docs/routes.md) (old build, strong starting point) |
+| Building a scene | The `scene-build` skill |
 | Voice, sound, music, the mix | [voice and sound](docs/features/voice-and-sound/README.md) |
 | Marches | `docs/history/code/travel.rs.txt` (keep its numbers) |
 | Why the last build failed | [step-0-report](docs/step-0-report.md), [the old plan](docs/history/plan.md) |

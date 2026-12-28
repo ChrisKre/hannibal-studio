@@ -54,6 +54,7 @@ The camps are the owner's pick of 26 December. Their plan, size and number of te
 | A unit is one thing made of solid blocks. In close pictures every block carries the unit's mark; on the campaign map the mark lies once across the whole army (27 Dec). One unit is one body the sources name | Decided |
 | **On the campaign map 1 block stands for 1,000 men** ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), `src/scene/counts.ts`). **In battle scenes a block has no fixed value:** only the ratio between the two armies is right, and a fallen block is not a counted loss. Where no source tells losses, blocks are pushed and do not fall | Decided 27 Dec |
 | Fights are slow and heavy: about 30 to 90 seconds each. True walking and fighting speed only very close up ([#501](https://github.com/ChrisKre/hannibal-studio/issues/501)) | Decided 27 Dec, the numbers wait for the tempo clip |
+| **Fights are seen from a distance:** the picture is at least 4 km wide. The check refuses less (`nearest_km` in `data/battle-tempo.json`); the width itself stands in the scene file, `width_km` of each camera key | Decided 28 Dec |
 | Blocks carry weapons and shields only when the camera is close; a formation such as a shield wall needs a source for that army | Decided 27 Dec, not built |
 | A city's normal size shows its historical importance and changes only with a fact. The story hides, shows, names, highlights or enlarges it for a moment | Decided 27 Dec |
 | One empire, one colour, on every element | Decided 8 Dec, unchanged |

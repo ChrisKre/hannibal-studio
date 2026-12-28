@@ -26,6 +26,8 @@ export interface BlockGround {
   z: Float32Array;
   /** Metres to the water's edge, less than 0 on the water; right to about 6 %, and cut off at FAR. */
   shore: Float32Array;
+  /** How many times life its heights are drawn, on close ground. */
+  raise: number;
   /** 0 to 1, how much invented wood; one value for WOOD_STEP cells each way. */
   wood: Float32Array;
   /** The campaign map (cells of 500 m): heights and distances are drawn otherwise than on the close ground. */
@@ -77,8 +79,13 @@ export function distance(w: number, h: number, on: (i: number) => boolean): Floa
   return d;
 }
 
-/** Heights smoothed as far as the byte they come from allows. */
-export function heights(relief: Uint8Array, w: number, h: number, top: number): Float32Array {
+/** Heights in metres: exact where the stage keeps what the byte rounds away, else smoothed as far as the byte allows (#408). */
+export function heights(relief: Uint8Array, w: number, h: number, top: number, fine = false): Float32Array {
+  if (fine) {
+    const z = new Float32Array(w * h);
+    for (let i = 0; i < w * h; i++) z[i] = (Math.max(0, relief[4 * i + 1]! + relief[4 * i + 3]! / 250 - 0.5) / 255) ** 2 * top;
+    return boxBlur(z, w, h, 1);
+  }
   const lo = Float32Array.from({ length: 256 }, (_, v) => (Math.max(0, v - 0.5) / 255) ** 2 * top);
   const hi = Float32Array.from({ length: 256 }, (_, v) => ((v + 0.5) / 255) ** 2 * top);
   let z = new Float32Array(w * h);
@@ -99,7 +106,7 @@ export const streamHalf = (km2: number, min: number) => 7 + 3.5 * Math.log2(Math
 export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): BlockGround {
   const [w, h, cell] = [stage.width, stage.height, stage.box.cell];
   const n = w * h;
-  const z = heights(relief, w, h, stage.relief.top);
+  const z = heights(relief, w, h, stage.relief.top, stage.relief.fine);
   const map = cell > MAP_CELL;
   const far = map ? MAP_FAR : FAR;
   // A river is a line on the campaign map: a cell of 500 m is wider than it is.
@@ -137,12 +144,19 @@ export function blockGround(stage: Stage, relief: Uint8Array, rivers: Rivers): B
         }
     }
   });
-  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
+  const g: BlockGround = { west: stage.box.west, north: stage.box.north, w, h, cell, z, shore, raise: raiseOf(z, cell), wood: new Float32Array(0), ...(map ? { map: riverField(stage, rivers) } : {}) };
   const T = woodland(g, lake, sea);
   const [ww, wh] = [Math.ceil(w / WOOD_STEP), Math.ceil(h / WOOD_STEP)];
   g.wood = new Float32Array(ww * wh);
   for (let j = 0; j < wh; j++) for (let i = 0; i < ww; i++) g.wood[j * ww + i] = (map ? mapForest : forestAt)(T, g.west + (i + 0.5) * WOOD_STEP * cell, g.north - (j + 0.5) * WOOD_STEP * cell);
   return g;
+}
+
+/** Hills are raised so that they show at all; mountains seen from near less, or the near side of a valley hides its floor. */
+export function raiseOf(z: Float32Array, cell: number): number {
+  let top = 0;
+  for (const v of z) if (v > top) top = v;
+  return top > CLOSE.mountains.from_m && cell <= CLOSE.mountains.cells_to_m ? CLOSE.mountains.heights : CLOSE.heights;
 }
 
 /** Every river line as a field: how far the nearest one is and how large. Where two meet, the larger one's bed wins. */
@@ -204,8 +218,8 @@ export function between(a: Float32Array, w: number, h: number, west: number, nor
 }
 
 /** A height as the picture raises it: `heights` times life, and the banks stand over the water. */
-export const raised = (z: number, shore: number, map = false) => {
-  if (!map) return z * CLOSE.heights - 7 * (1 - clamp((shore + 8) / 36));
+export const raised = (z: number, shore: number, map = false, raise = CLOSE.heights) => {
+  if (!map) return z * raise - 7 * (1 - clamp((shore + 8) / 36));
   // The campaign map lifts low land strongly and mountains less, and the coast stands over the sea.
   const up = Math.max(0, z);
   return shore < 0 ? Math.max(-1600, shore / 2) : 350 + 160 * Math.sqrt(up) + 6.9 * up;
@@ -221,7 +235,7 @@ export interface Footing {
 }
 export const footing = (g: BlockGround): Footing => {
   const shore = (x: number, y: number) => between(g.shore, g.w, g.h, g.west, g.north, g.cell, x, y);
-  return { shore, map: !!g.map, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map) };
+  return { shore, map: !!g.map, height: (x, y) => raised(between(g.z, g.w, g.h, g.west, g.north, g.cell, x, y), shore(x, y), !!g.map, g.raise) };
 };
 
 /** The view moved as far as it takes to keep the stage's edge out of the picture; the slanted camera sees further north and
