@@ -36,7 +36,31 @@
       ]
     },
     {
-      "area": "italy-gone-over",
+      "area": "campania",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-peoples-who-went-over"
+      ]
+    },
+    {
+      "area": "samnium",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-peoples-who-went-over"
+      ]
+    },
+    {
+      "area": "lucania",
+      "holder": "carthage",
+      "kind": "allied",
+      "facts": [
+        "livy-peoples-who-went-over"
+      ]
+    },
+    {
+      "area": "bruttium",
       "holder": "carthage",
       "kind": "allied",
       "facts": [

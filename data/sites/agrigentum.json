@@ -1,0 +1,14 @@
+{
+  "name": "Akragas/Agrigentum",
+  "point": [
+    13.58548,
+    37.29059
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "462086",
+    "url": "https://pleiades.stoa.org/places/462086",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

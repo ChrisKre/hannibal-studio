@@ -1,0 +1,14 @@
+{
+  "name": "Petelia",
+  "point": [
+    17.05108,
+    39.26606
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452403",
+    "url": "https://pleiades.stoa.org/places/452403",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

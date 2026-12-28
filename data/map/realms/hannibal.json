@@ -11,11 +11,32 @@
       "outline": [{"line": "apennines-north", "edge": "approximate"}, {"sea": [[13.6, 43.6], [16, 42], [18.8, 40.3], [18.6, 39.4], [16.6, 37.6], [15.65, 37.95], [15.5, 38.3], [12, 41.2], [9.7, 43.9]]}]
     },
     {
-      "id": "italy-gone-over",
-      "name": "Abgefallenes Süditalien",
-      "why": "The peoples who went over to Hannibal after Cannae (Livy 22.61): Campanians, Hirpini, the Samnites without the Pentri, Lucanians, Bruttians. The shape is a reading: Livy names peoples and no borders. Left out: the part of the Apulians that went over, since Livy does not say which, and Tarentum, which went over later. Towns inside it that stayed with Rome are not shown.",
-      "open": "Wann Samniten, Lukaner und Bruttier zu Rom zurückkehrten. Bis dahin bleibt die Fläche grün, auch wo sie es wohl nicht mehr war.",
-      "outline": [{"line": "italy-gone-over-edge", "edge": "approximate"}, {"sea": [[17.35, 40.1], [17.6, 39.0], [16.7, 37.6], [15.62, 37.7], [15.5, 38.3], [15.7, 39.2], [14.9, 40.0]]}]
+      "id": "campania",
+      "name": "Land von Capua",
+      "why": "The Campanians who went over to Hannibal after Cannae with Atella and Calatia (Livy 22.61), and whose land became the Roman people's after Capua's fall (Livy 26.16). Not all of Campania: Nola, Naples and Nuceria did not go over. The shape is a reading.",
+      "open": "Wo das Land von Capua genau endete.",
+      "outline": [{"line": "campania-outer", "edge": "approximate"}, {"line": "campania-samnium", "edge": "approximate"}]
+    },
+    {
+      "id": "samnium",
+      "name": "Samnium und die Hirpiner",
+      "why": "The Samnites without the Pentri, and the Hirpini, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The colony of Beneventum inside it stayed with Rome and is not shown.",
+      "open": "Wann diese Völker zu Rom zurückkehrten. Bis dahin bleibt die Fläche grün.",
+      "outline": [{"line": "samnium-north", "edge": "approximate"}, {"line": "samnium-lucania", "edge": "approximate"}, {"line": "samnium-south", "edge": "approximate"}, {"line": "campania-samnium", "reverse": true, "edge": "approximate"}]
+    },
+    {
+      "id": "lucania",
+      "name": "Lukanien",
+      "why": "The Lucanians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on the gulf (Metapontum, Thurii) lie at its edge and went over at times of their own.",
+      "open": "Wann die Lukaner zu Rom zurückkehrten. Bis dahin bleibt die Fläche grün.",
+      "outline": [{"line": "lucania-north", "edge": "approximate"}, {"sea": [[17.3, 40.2], [17.1, 39.75]]}, {"line": "lucania-bruttium", "reverse": true, "edge": "approximate"}, {"sea": [[15.4, 39.8], [14.7, 40.1], [14.7, 40.4]]}, {"line": "silarus-lower", "edge": "approximate"}, {"line": "samnium-lucania", "reverse": true, "edge": "approximate"}]
+    },
+    {
+      "id": "bruttium",
+      "name": "Bruttium",
+      "why": "The Bruttians, who went over after Cannae (Livy 22.61). The shape is a reading: Livy names peoples and no borders. The Greek towns on its coast (Locri, Croton) went over at times of their own; Regium stayed with Rome and is not shown.",
+      "open": "Wann Bruttium zu Rom zurückkehrte. Bis dahin bleibt die Fläche grün.",
+      "outline": [{"line": "lucania-bruttium", "edge": "approximate"}, {"sea": [[17.3, 39.75], [17.6, 39.0], [16.7, 37.6], [15.62, 37.65], [15.6, 38.2], [15.62, 38.3], [15.5, 38.6], [15.5, 39.5]]}]
     },
     {
       "id": "colony-placentia",
@@ -69,9 +90,23 @@
       "id": "carthage-africa",
       "name": "Karthagos Afrika",
       "begins": {"holder": "carthage", "kind": "ruled", "facts": ["carthage-masters-libya-again", "hoyos-theveste-and-hinterland", "africa-inland-edge-open"]},
-      "why": "Carthage's land in Africa: master of Libya again after the Libyan war (Polybius); Hoyos puts Theveste and its hinterland under it. How far inland it ruled, and where it met the Numidian kingdoms (Hoyos: the Massyli and Syphax's Masaesyli, not filled here), is not said in the library: drawn as a core round Carthage, soft.",
+      "why": "Carthage's land in Africa: master of Libya again after the Libyan war (Polybius); Hoyos puts Theveste and its hinterland under it. How far inland it ruled, and where it met the Numidian kingdoms (Hoyos: the Massyli and Syphax's Masaesyli, areas of their own), is not said in the library: drawn as a core round Carthage, soft.",
       "open": "Was Karthago nach dem Frieden von 201 v. Chr. behielt; die Grenze zu den Numidern.",
       "outline": [{"line": "carthage-numidia", "edge": "disputed"}, {"sea": [[11.5, 35.0], [11.5, 37.5], [8.75, 37.5]]}]
+    },
+    {
+      "id": "massylii",
+      "name": "Reich der Massyler",
+      "why": "The eastern Numidian kingdom, later Masinissa's: Hoyos has the Massyli in the east (fact hoyos-two-numidian-kingdoms). Bare until an event gives it a holder. All edges are readings; to the south it runs off the picture.",
+      "open": "Wer das Reich vor Masinissa hielt und wann es die Seite wechselte.",
+      "outline": [{"line": "carthage-numidia", "edge": "disputed"}, {"sea": [[10.2, 34.3]]}, {"line": "numidia-ampsaga", "reverse": true, "edge": "disputed"}, {"sea": [[6.1, 37.4], [8.75, 37.4]]}]
+    },
+    {
+      "id": "masaesylii",
+      "name": "Reich der Masäsyler",
+      "why": "The larger western Numidian kingdom under Syphax (fact hoyos-two-numidian-kingdoms). Bare until an event gives it a holder. All edges are readings; to the south it runs off the picture.",
+      "open": "Wann Syphax zu Rom und wann zu Karthago hielt.",
+      "outline": [{"line": "numidia-ampsaga", "edge": "disputed"}, {"sea": [[5.9, 34.2], [-2.6, 34.2]]}, {"line": "numidia-west", "edge": "disputed"}, {"sea": [[-2.33, 35.7], [0, 36.6], [3, 37.4], [6.1, 37.4]]}]
     },
     {
       "id": "barcid-spain",

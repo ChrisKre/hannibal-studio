@@ -97,7 +97,7 @@ An event may say what it changes about a place or an area of the campaign map (`
 ```json
 "changes": [
   { "place": "capua", "holder": "carthage", "facts": ["capua-treaty"] },
-  { "area": "italy-gone-over", "holder": "carthage", "kind": "allied", "facts": ["livy-peoples-who-went-over"] }
+  { "area": "lucania", "holder": "carthage", "kind": "allied", "facts": ["livy-peoples-who-went-over"] }
 ]
 ```
 

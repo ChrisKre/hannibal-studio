@@ -1,0 +1,14 @@
+{
+  "name": "Lokroi Epizephyrioi",
+  "point": [
+    16.24434,
+    38.2263
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "452369",
+    "url": "https://pleiades.stoa.org/places/452369",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}
