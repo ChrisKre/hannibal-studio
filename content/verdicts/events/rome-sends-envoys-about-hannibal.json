@@ -1,0 +1,8 @@
+{
+  "event": "rome-sends-envoys-about-hannibal",
+  "hash": "d0f5904c6c051acbed5555dc868112e1f0096e300152448358635f867dc3f498",
+  "verdict": "supported",
+  "reason": "Livy 33.47 [4]-[6] gives the embassy and Scipio's part as its opponent; Hoyos c15.5 dates the envoys' arrival to 195, inside the guessed span 196-195.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy leaves open whether the Roman envoy Flamininus moved King Prusias against Hannibal by reproaching him for sheltering Rome's worst enemy, or whether Prusias himself had the idea of killing or handing over his guest to please the Romans",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "livy-spillan-39-51",
+      "words": "he reproached him with his giving protection to a person, who, of all men living, was the most inveterate enemy to the Roman nation"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "or because Prusias himself, with the design of gratifying Flamininus and the Roman people, conceived the design of killing Hannibal, or delivering him into their hands"
+    }
+  ],
+  "hook": "Who wanted Hannibal dead, the Roman envoy or the king?",
+  "status": "compared",
+  "compared": {
+    "hash": "4760c7f459780caa9a1139b9fb54290b988f32f89435deda1b0a35d272130988"
+  }
+}

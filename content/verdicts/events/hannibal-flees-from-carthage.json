@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-flees-from-carthage",
+  "hash": "9330a7d81ccaa4482c227b78de8131d9f6de2c182a835f173c3222acbd43f0e6",
+  "verdict": "supported",
+  "reason": "Livy 33.47 [8] and 33.48 [1]-[2] give the flight, and Hoyos c16.5 places the Roman embassy that set it off in 195, matching the guessed year.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

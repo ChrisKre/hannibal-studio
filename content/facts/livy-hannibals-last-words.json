@@ -1,0 +1,27 @@
+{
+  "claim": "Livy gives Hannibal last words: let us free the Romans from their long worry, since they find it too long to wait for an old man's death; he compared the Rome of his day with the fathers who had warned their enemy Pyrrhus of poison, cursed Prusias and drank",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-39-51",
+      "words": "Let us release the Romans from their long anxiety, since they think it too long to wait for the death of an old man"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "Their fathers gave warning to Pyrrhus"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "Then imprecating curses on the head of Prusias"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "he drank off the contents of the cup"
+    }
+  ],
+  "hook": "Let us free the Romans from their long worry, he says",
+  "status": "compared",
+  "compared": {
+    "hash": "734e61a889c9fa181e277e954eb5c537cc95d15b0d66fb8cc31bee25999c49b1"
+  }
+}

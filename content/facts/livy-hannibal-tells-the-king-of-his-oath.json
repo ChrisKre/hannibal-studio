@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal, shut out of the king's council, asked Antiochus why and told him of the oath his father Hamilcar had made him take at the altar as a child, never to be a friend of the Roman people; I hate the Romans and they hate me, he said, and he won the king back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-35-19",
+      "words": "Hannibal was not called to this consultation"
+    },
+    {
+      "source": "livy-spillan-35-19",
+      "words": "brought me up to the altars, and made me take an oath, that I never would be a friend to the Roman people"
+    },
+    {
+      "source": "livy-spillan-35-19",
+      "words": "I hate, and am hated by, the Romans"
+    },
+    {
+      "source": "livy-spillan-35-19",
+      "words": "but even reconciled him to Hannibal"
+    }
+  ],
+  "hook": "To win back the king's trust, Hannibal tells him of his oath",
+  "status": "compared",
+  "compared": {
+    "hash": "a70c3091da9ae861dcfeaaa0f9597862732ac4d6ef442b92d1fd0a96ecdeec62"
+  }
+}

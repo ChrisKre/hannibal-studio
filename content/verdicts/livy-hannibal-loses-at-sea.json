@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-loses-at-sea",
+  "hash": "2df8764cbe8e871b4c123341862ac9aa6f04f02ac686ead5a633a0fef937f53c",
+  "verdict": "supported",
+  "reason": "Livy 37.23 [6]-[7] puts Hannibal on the left off Sida; 37.24 [4]-[5] and [11] give the pressure on Eudamus, the help from the winning wing, the flight and his not daring to pass Lycia.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

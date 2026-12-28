@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says that in Carthage the people used to visiting Hannibal crowded at the door of his house, and when it was known that he could not be found the crowd gathered in the forum; some guessed he had fled, others that the Romans had had him killed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-48",
+      "words": "those who were accustomed to visit Hannibal met in a crowd, at the porch of his house"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "when it was publicly known that he was not to be found, the whole multitude assembled in"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "Some surmised that he had fled"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "that he had been put to death through the treachery of the Romans"
+    }
+  ],
+  "hook": "A crowd stands at Hannibal's door, and he is gone",
+  "status": "compared",
+  "compared": {
+    "hash": "b23db310d16988cfb28c40b15d5eb0cab9b6446359c7e327d069a8a070b72446"
+  }
+}

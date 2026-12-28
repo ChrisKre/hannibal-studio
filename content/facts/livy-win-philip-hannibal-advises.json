@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal, asked for his view when the king was already in Greece, advised him above all to win Philip of Macedon for the war, or else to keep him busy at home, and said that if he had been heard Rome would now be hearing that Hannibal was in Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-36-7",
+      "words": "Philip and the Macedonians should by some means or other be brought into a participation in this war"
+    },
+    {
+      "source": "livy-spillan-36-7",
+      "words": "he will effectually divert Philip from carrying aid to the Romans"
+    },
+    {
+      "source": "livy-spillan-36-7",
+      "words": "if my advice had been listened to"
+    },
+    {
+      "source": "livy-spillan-36-7",
+      "words": "that Hannibal was in Italy"
+    }
+  ],
+  "hook": "Win over Philip, Hannibal tells King Antiochus",
+  "status": "compared",
+  "compared": {
+    "hash": "0ec25c029e3ca355ff66e7c1d53c6f3426b6ba438253ba13049e3ce2d7d57bc2"
+  }
+}

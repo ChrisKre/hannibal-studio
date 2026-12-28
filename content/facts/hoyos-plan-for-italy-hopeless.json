@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks nothing of Hannibal's plan to shake Rome in Italy with eleven thousand men: he had come there in 218 with more than twice as many and had not beaten the Romans down, and by the middle of the 190s no part of Italy was ready to rise again",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c17.2"
+    }
+  ],
+  "hook": "Could Hannibal have shaken Rome with eleven thousand men? Hoyos does not think so",
+  "status": "compared",
+  "compared": {
+    "hash": "d6745684dd8a17305b8cecab96e4bef5ac14e9b5356df4613c6282ab4dfd3fdc"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says several writers count it as remarkable that three famous generals died in one year, Philopoemen, Hannibal and Publius Scipio; Polybius and Rutilius put Scipio's death in that year, but Livy does not agree and thinks Scipio died earlier",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-spillan-39-50",
+      "words": "that three illustrious commanders died in it, Philopœmen, Hannibal, and Publius Scipio"
+    },
+    {
+      "source": "livy-spillan-39-52",
+      "words": "Both Polybius and Rutilius say, that Scipio died in this year; but I do not agree either with them, or Valerius"
+    },
+    {
+      "source": "livy-spillan-39-52",
+      "words": "he died before the censorship of Lucius Valerius and Marcus Porcius"
+    }
+  ],
+  "hook": "Did Hannibal and Scipio die in the same year?",
+  "status": "compared",
+  "compared": {
+    "hash": "cf4c7fe0c64b4785c8b32be04dc91e87a7abd251b0c25b97c6c5826a04292019"
+  }
+}

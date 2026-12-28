@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos puts Hannibal's death late in 183 or early in 182, at the age of sixty-four; he was buried near his country house, and the emperor Septimius Severus, who also came from Africa, later had the tomb renewed in white marble",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c17.2"
+    }
+  ],
+  "hook": "An emperor from Africa has Hannibal's tomb redone in marble",
+  "status": "compared",
+  "compared": {
+    "hash": "c8cc1d0bb98533e3e305e38fe58556e1d0967c5585dccd0270321de6b2e9254b"
+  }
+}

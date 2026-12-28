@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos retells the story that Antiochus showed Hannibal his splendidly decked out army and asked if it would be enough for the Romans, and that Hannibal answered it would do, however greedy they were; Hoyos thinks it was probably invented later",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c17.1"
+    }
+  ],
+  "hook": "A king shows off his splendid army, and Hannibal makes a bitter joke",
+  "status": "compared",
+  "compared": {
+    "hash": "4eb8a09885ac1085456fdfc498a89270fafa18c29516fc31fb3a4e05ddc7ffba"
+  }
+}

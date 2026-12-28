@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says the Roman envoys gave out that they had come about the quarrel with Masinissa, but Hannibal knew they had come for him; he showed himself in the forum that day, went to a gate at dusk with two companions who knew nothing, rode through the night to his castle by the sea and sailed away",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-47",
+      "words": "to determine the disputes subsisting between the Carthaginians and Masinissa"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "Hannibal was not ignorant that he was the sole object aimed at by the Romans"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "he showed himself that day in the forum"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "with his two attendants, who knew nothing of his intention"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "arrived, in the morning of the following day, at a castle of his own"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "There a ship, ready fitted out"
+    }
+  ],
+  "hook": "By day he walks in the forum, by night he flees",
+  "status": "compared",
+  "compared": {
+    "hash": "eaf7be0e4219a8c0f7ca047469a7b55f9eefff9ac9cdfc81ae19efb788aff245"
+  }
+}

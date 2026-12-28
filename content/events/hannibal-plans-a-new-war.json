@@ -1,0 +1,29 @@
+{
+  "title": "Hannibal plans a new war and sends Aristo to Carthage",
+  "facts": [
+    "livy-hannibals-plan-for-antiochus",
+    "livy-aristos-notice",
+    "hoyos-plan-for-italy-hopeless"
+  ],
+  "who": [
+    "hannibal",
+    "antiochus"
+  ],
+  "when": {
+    "date": {
+      "from": "194",
+      "to": "193",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-comes-to-antiochus"
+  ],
+  "before": [
+    "hannibal-at-ephesus"
+  ],
+  "topics": [
+    "strategy",
+    "diplomacy"
+  ]
+}

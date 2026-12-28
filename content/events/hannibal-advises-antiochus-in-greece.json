@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal advises Antiochus in the war against Rome",
+  "facts": [
+    "livy-win-philip-hannibal-advises",
+    "hoyos-the-joke-about-the-rich-army"
+  ],
+  "who": [
+    "hannibal",
+    "antiochus"
+  ],
+  "when": {
+    "date": {
+      "from": "192",
+      "to": "191",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-at-ephesus"
+  ],
+  "before": [
+    "hannibal-beaten-off-side"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

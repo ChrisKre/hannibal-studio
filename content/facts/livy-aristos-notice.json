@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal sent Aristo, a Tyrian, to his friends in Carthage with secret tokens instead of a letter; when he was questioned, Aristo hung up a notice over the magistrates' seat one evening and fled by ship at night; it said he had brought a message not to any single man but to the elders, so that the suspicion fell on the state itself",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-34-61",
+      "words": "he durst not send a letter"
+    },
+    {
+      "source": "livy-spillan-34-61",
+      "words": "furnished him with secret tokens"
+    },
+    {
+      "source": "livy-spillan-34-61",
+      "words": "hung up a written tablet, in the most frequented place of the city, over the tribunal where the magistrates daily sat, he went on board his ship at the third watch, and fled"
+    },
+    {
+      "source": "livy-spillan-34-61",
+      "words": "Aristo came not with a private commission to any person, but with a public one to the elders"
+    },
+    {
+      "source": "livy-spillan-34-61",
+      "words": "The imputation being thus thrown on the state"
+    }
+  ],
+  "hook": "Hannibal's messenger hangs up a notice and is gone",
+  "status": "compared",
+  "compared": {
+    "hash": "e4da7ae17a85707cfcd80745e1690f9b1511abb86876d167653ba912ae68ea58"
+  }
+}

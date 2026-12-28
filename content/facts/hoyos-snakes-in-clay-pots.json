@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hannibal commanded ships for King Prusias of Bithynia in a short war against Eumenes of Pergamum and won a sea battle by having clay pots full of poisonous snakes thrown onto the enemy's decks",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c17.2"
+    }
+  ],
+  "hook": "Hannibal has snakes thrown onto enemy ships",
+  "status": "compared",
+  "compared": {
+    "hash": "e121de000ab8a48c83f99f0ae6dc4c8299d12a68831862b9c24bff7880408946"
+  }
+}
