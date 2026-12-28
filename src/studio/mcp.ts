@@ -25,7 +25,7 @@ export const TOOLS = [
     inputSchema: { type: "object", properties: { scene: str("Scene id"), target: str('e.g. "groups/hanno", "camera/0", "places/crossing"'), at: num("Seconds into the scene") }, required: ["scene"] },
   },
   {
-    name: "apply", description: "Applies a batch of operations (docs/content.md#operations-and-the-journal-srcstudio) as the agent, all or none, journaled; then checks pace and ground. dry: say what would change, write nothing. Locked objects are refused.",
+    name: "apply", description: "Applies a batch of operations (docs/features/scene-editor/formats.md#operations-and-the-journal-srcstudio) as the agent, all or none, journaled; then checks pace and ground. dry: say what would change, write nothing. Locked objects are refused.",
     inputSchema: { type: "object", properties: { ops: { type: "array", items: { type: "object" }, description: 'Operations, e.g. {"scene":"rhone-uebergang","op":"move","target":"groups/hanno/keys/1","by":[200,0]}' }, note: str("What the batch is for"), dry: { type: "boolean" }, skip_locked: { type: "boolean", description: "Leave out (and name) operations on what the owner locked instead of refusing the batch: for a later pass over a scene he adjusted" } }, required: ["ops"] },
   },
   { name: "history", description: "The journal, batch by batch: who, when, what.", inputSchema: { type: "object", properties: { scene: str("Only this scene"), who: { type: "string", enum: ["owner", "agent"] } } } },

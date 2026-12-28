@@ -48,7 +48,7 @@ No archers: no source in the library names them ([#421](https://github.com/Chris
 | Move the commander | Drags his square; another face is a setting |
 | Move a single square | Not possible, on purpose |
 
-**What exists:** dragging, retiming, the lock, undo and hand-in work for counters today, with the bugs listed in [editor usability](editor-usability.md). **What is new:** the unit's shape and verbs as scene elements, and a 3D ground in film and editor instead of Canvas 2D ([#439](https://github.com/ChrisKre/hannibal-studio/issues/439)). The 3D ground is the large part.
+**What exists:** dragging, retiming, the lock, undo and hand-in work for counters today, with the bugs listed in [editor usability](https://github.com/ChrisKre/hannibal-studio/blob/ddc3a3e/docs/design/editor-usability.md). **What is new:** the unit's shape and verbs as scene elements, and a 3D ground in film and editor instead of Canvas 2D ([#439](https://github.com/ChrisKre/hannibal-studio/issues/439)). The 3D ground is the large part.
 
 None of the editing has been tried. It is reasoned from how the prototype stores a unit: side, kind, place, facing, and three times (form line, clash, break).
 
