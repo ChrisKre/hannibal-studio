@@ -6,7 +6,7 @@
 import type { Footing } from "./block-ground.ts";
 import { marching } from "./blocks.ts";
 import { menAt } from "./counts.ts";
-import { leaderAt, type LeaderStand, type Walker } from "./host.ts";
+import { leaderAt, type LeaderStand, outline, type Walker } from "./host.ts";
 import type { Intent, Spot } from "./intents.ts";
 import { type Group, type GroupKey, type Moment, momentOf, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
 import { PACE } from "./pace.ts";
@@ -179,5 +179,8 @@ export function bodyOf(s: Scene, id: string, t: number, wide: number, on: Footin
   }
   return { men: mine, others: [...rest], leader };
 }
-/** Points on the commander's portrait: it stands upright, so in the slanted picture it covers the ground north of its foot. */
-export const portrait = (l: LeaderStand): Pair[] => [0.05, 0.5, 0.9].flatMap((up) => [-0.35, 0, 0.35].map((x): Pair => [l.x + x * l.side, l.y + up * l.side]));
+/** Points on the commander where he stands on the map, a little within what he covers. */
+export function portrait(l: LeaderStand): Pair[] {
+  const { x, y } = outline([], l)!;
+  return [0.05, 0.35, 0.65, 0.9].flatMap((v) => [0.15, 0.5, 0.85].map((u): Pair => [x[0] + u * (x[1] - x[0]), y[0] + v * (y[1] - y[0])]));
+}

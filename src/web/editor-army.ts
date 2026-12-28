@@ -4,6 +4,7 @@
  * yellow arrow to send them off from this second on. One pull is one step to undo.
  */
 import { armyAt, armyOf, arrival, type Body, bodyOf, type Halt, haltAfter, haltBefore, lengthOf, portrait, tooFast, type Way, waysOf } from "../scene/army-hand.ts";
+import { outline } from "../scene/host.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import { menAt } from "../scene/counts.ts";
 import type { Deed } from "../scene/deeds.ts";
@@ -130,7 +131,10 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
       const dot = ([x, y]: Pair): Pair[] => [[x - r, y], [x, y + r], [x + r, y], [x, y - r]];
       if (b) polygons(b.men.map((p) => dot(plus(p, by))));
       const l = b?.leader;
-      if (l) polygons([[[-0.4, 0], [-0.4, 0.95], [0.4, 0.95], [0.4, 0]].map(([u, v]): Pair => plus([l.x + u! * l.side, l.y + v! * l.side], by))]);
+      if (l) {
+        const { x, y } = outline([], l)!;
+        polygons([([[x[0], y[0]], [x[0], y[1]], [x[1], y[1]], [x[1], y[0]]] as Pair[]).map((q) => plus(q, by))]);
+      }
       return;
     }
     wipe();
