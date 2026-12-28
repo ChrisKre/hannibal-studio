@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-fires-among-the-tombs",
+  "hash": "d676aba9e3e47c710b958d60a9571b7314592bf934c3d876dbcbaaed76a43d54",
+  "verdict": "supported",
+  "reason": "8.30 gives both fires, the tombs inside the walls, the gate and the timed arrival.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

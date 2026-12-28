@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Philemenus, known for his passion for hunting, went out at night and shared his game with the Roman commander and the guards of the gate, until they opened the small door to him whenever he whistled; Hannibal helped to supply the game",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-27",
+      "words": "partly with what Hannibal supplied, always managed to bring in some game"
+    },
+    {
+      "source": "polybius-shuckburgh-8-27",
+      "words": "whenever he came under the wall and whistled, they should open the wicket to him"
+    }
+  ],
+  "hook": "A hunter teaches the guards to open at his whistle",
+  "status": "compared",
+  "compared": {
+    "hash": "2b8be78ef119f00aac87916881375bff6d6508b875d19cbd4a91327c771c7359"
+  }
+}

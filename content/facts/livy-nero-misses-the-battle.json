@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Marcellus sent Claudius Nero out of Nola by night with the best cavalry to fall on Hannibal's rear, but Nero did not come in time; Marcellus had the better of the fight and stopped, and when Nero returned at sunset without having seen the enemy, Marcellus told him it was his fault that Hannibal had not been paid back for Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-17",
+      "words": "C. Claudium Neronem cum robore equitum silentio noctis"
+    },
+    {
+      "source": "livy-latin-24-17",
+      "words": "quia equites non adfuere in tempore, ratio compositae rei turbata est"
+    },
+    {
+      "source": "livy-latin-24-17",
+      "words": "ut per eum stetisse diceret quo minus accepta ad Cannas redderetur hosti clades"
+    }
+  ],
+  "when": "214 BC",
+  "hook": "The cavalry rides all night and misses the battle",
+  "status": "compared",
+  "compared": {
+    "hash": "63d352e687697dec4e91a7c6aec73a39f5f9bd34d3343a6b62015afb5b7a67dc"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal told the Tarentines to write on their doors that a Tarentine lived there, threatened death to anyone who wrote it on a house where a Roman lived, and had every house without the words plundered",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-33",
+      "words": "A Tarentine’s"
+    },
+    {
+      "source": "polybius-shuckburgh-8-33",
+      "words": "he declared the penalty to be death"
+    },
+    {
+      "source": "polybius-shuckburgh-8-33",
+      "words": "to consider all houses which had no inscription as belonging to the enemy"
+    }
+  ],
+  "hook": "One word on the door saves the house",
+  "status": "compared",
+  "compared": {
+    "hash": "011a34b6648d4e5f73392c9fd7ba08c5dc3591e1b4536fe212b52209f4b4eedc"
+  }
+}

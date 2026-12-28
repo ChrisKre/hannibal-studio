@@ -1,0 +1,20 @@
+{
+  "title": "Philip is surprised at Apollonia and burns his ships",
+  "facts": [
+    "livy-philip-flees-half-dressed",
+    "livy-philip-burns-his-ships"
+  ],
+  "who": [
+    "philip-v"
+  ],
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "alliance-with-philip"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says men with Roman bugles blew the alarm in the theatre of Tarentum; the Roman soldiers ran toward the citadel in scattered groups, as they were used to, and were cut down in the streets by Carthaginians and Celts, while the townspeople thought the noise came from the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-32",
+      "words": "they stood in the theatre and sounded a call to arms"
+    },
+    {
+      "source": "polybius-shuckburgh-8-32",
+      "words": "without any order and in scattered groups"
+    },
+    {
+      "source": "polybius-shuckburgh-8-32",
+      "words": "they thought that the movement arose from the Romans themselves"
+    }
+  ],
+  "hook": "Roman bugles call Roman soldiers to their deaths",
+  "status": "compared",
+  "compared": {
+    "hash": "6c48484aeb3b209f41efe2df5edfe268d0cfccc3386b710efad2953ad2488b17"
+  }
+}

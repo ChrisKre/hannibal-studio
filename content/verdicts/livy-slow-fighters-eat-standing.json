@@ -1,0 +1,9 @@
+{
+  "fact": "livy-slow-fighters-eat-standing",
+  "hash": "e9cdd668795acb58e0461803166cf8e28a0e63597937e822fa5f22e10ee1594c",
+  "verdict": "supported",
+  "reason": "Livy 24.16 [6]-[13]: all freed, four thousand on the hill, standing oath, illness excepted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

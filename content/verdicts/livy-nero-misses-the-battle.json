@@ -1,0 +1,8 @@
+{
+  "fact": "livy-nero-misses-the-battle",
+  "hash": "6c5c5bd4743737720e30d309d58db13d0865678675bece191186d473292550c7",
+  "verdict": "supported",
+  "reason": "24.17.3-7 gives the night ride, late cavalry, halted win, sunset return and rebuke.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

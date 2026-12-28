@@ -471,6 +471,105 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.26": {
+      "date": "2026-12-28",
+      "hash": "c1aeee3e585df636098b815285380a49ea34028f48dda172f56925f67ef78899",
+      "facts": [
+        "polybius-cattle-raid-by-agreement"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.27": {
+      "date": "2026-12-28",
+      "hash": "2bd7c2e2906a0b91fae73aabf49c68e62d9334cf1799daeff078006d379ca3e9",
+      "facts": [
+        "polybius-philemenus-the-hunter"
+      ],
+      "covered": [
+        "tarentum-terms-with-hannibal"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.28": {
+      "date": "2026-12-28",
+      "hash": "4cc9afd7d0b681b5428336794eff7d1a7572f6d80c80513855f9dba3fe30bd5e",
+      "facts": [
+        "polybius-hannibal-plays-ill"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.29": {
+      "date": "2026-12-28",
+      "hash": "7d54d7293e3bb142390dc9d286439e4f2b28c65dcf5fa6b00f3a4548cb02452e",
+      "facts": [
+        "polybius-livius-goes-to-bed-drunk"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.30": {
+      "date": "2026-12-28",
+      "hash": "3e9adc89fb53457c108ca12faccd45783d530af273f499da727b94de0e6dcc66",
+      "facts": [
+        "polybius-fires-among-the-tombs"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.31": {
+      "date": "2026-12-28",
+      "hash": "7237e642468cc2bc254d5e629dd1237887a1e2303cf4f35acf4562944bc0e74a",
+      "facts": [
+        "polybius-boar-at-the-gate"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.32": {
+      "date": "2026-12-28",
+      "hash": "0879b31a0540972dcf39c0d40e624587480101fb8ce8a2e2d35ae2e962ba4d10",
+      "facts": [
+        "polybius-roman-bugles-in-the-theatre"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.33": {
+      "date": "2026-12-28",
+      "hash": "e76d400b6222c9846183d0508d0693c1527a3f6533a0de65b3fdc45e350ed80f",
+      "facts": [
+        "polybius-names-on-the-doors"
+      ],
+      "covered": [
+        "hannibal-takes-tarentum"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.34": {
+      "date": "2026-12-28",
+      "hash": "b826076deaa39f68c2a4271ee458a45ce373e6d018b912762eb6e5af652dc569",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.35": {
+      "date": "2026-12-28",
+      "hash": "5bdd839a6c219de1dcad011942ba8ca05eab31e9ea446cc5bfb2668bdafb2122",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.36": {
+      "date": "2026-12-28",
+      "hash": "9deab169908c1095c3226afaabfcc1746b31b636040a74c0f0242296bab44e98",
+      "facts": [
+        "polybius-ships-on-wheels"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

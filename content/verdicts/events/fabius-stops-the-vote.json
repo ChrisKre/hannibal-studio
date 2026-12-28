@@ -1,0 +1,8 @@
+{
+  "event": "fabius-stops-the-vote",
+  "hash": "bd4ba12e81469a93444b4bbdaac717e29a01aefe75d83d4f8498924e0762c12f",
+  "verdict": "supported",
+  "reason": "24.7.10-12, 24.8.20 and 24.9.3 tell it at year's end; year guessed, not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

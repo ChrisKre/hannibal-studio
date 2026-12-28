@@ -1,0 +1,8 @@
+{
+  "event": "casilinum-retaken",
+  "hash": "4e8eef0f92bc4fe64f56804e4ff8eba178bfde69c79920f2d3e514064fac7cf9",
+  "verdict": "supported",
+  "reason": "Livy 24.19 [1], [6]-[10]: both consuls besiege and take Casilinum; guessed date uncontradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

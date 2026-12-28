@@ -1,0 +1,8 @@
+{
+  "fact": "livy-rich-pay-the-sailors",
+  "hash": "dfc93b13c996a752a7467c5d1e1f07ea8b6a021deb1210dbd7cbc64eff62d699",
+  "verdict": "supported",
+  "reason": "24.11 [7]-[9] gives the wealth scale, the senators' eight sailors and \"tum primum\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}
