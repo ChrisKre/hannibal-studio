@@ -1,0 +1,9 @@
+{
+  "fact": "livy-etruscan-towns-equip-the-fleet",
+  "hash": "66bba0627758c92bc5799db813d70f3bf1042564d25929d14f83110854e974e9",
+  "verdict": "supported",
+  "reason": "28.45.13-16: no levy obtained, volunteers and allied gifts for new ships allowed, and the Etruscan peoples promise help by their means, with iron, sailcloth, grain, and 3,000 shields and as many helmets from the towns named.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

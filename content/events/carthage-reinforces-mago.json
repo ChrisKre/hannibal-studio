@@ -1,0 +1,20 @@
+{
+  "title": "Carthage sends Mago ships, men and money",
+  "facts": [
+    "livy-carthage-reinforces-mago",
+    "livy-gauls-help-mago-in-secret"
+  ],
+  "who": [
+    "mago"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "laelius-raids-africa"
+  ]
+}

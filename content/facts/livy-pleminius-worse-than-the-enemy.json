@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Pleminius, whom Scipio left in command at Locri, and his garrison so outdid the Carthaginians in crime and greed that the two sides seemed to compete in vices instead of weapons; they even robbed the treasure of Proserpina's temple",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-8",
+      "words": "ipse Pleminio legato praesidioque quod arcem ceperat ad tuendam urbem relicto"
+    },
+    {
+      "source": "livy-latin-29-8",
+      "words": "praesidiarii milites Romani Poenos scelere atque avaritia superaverunt ut non armis, sed vitiis videretur certari"
+    },
+    {
+      "source": "livy-latin-29-8",
+      "words": "Proserpinae etiam intacti omni aetate thensauri"
+    }
+  ],
+  "hook": "The new masters of Locri are worse than the old ones",
+  "status": "compared",
+  "compared": {
+    "hash": "cdfb87ee89f6d2ae7346891827aa3ad667ab62f2603a100936b0ae27bfb78738"
+  }
+}

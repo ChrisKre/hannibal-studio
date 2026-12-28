@@ -1,0 +1,8 @@
+{
+  "event": "rome-sells-campanian-land",
+  "hash": "9fd172ad9e43edaa1c4168e0bbccc36420fa405a1f6b13b8e09973eee21f8eaa",
+  "verdict": "supported",
+  "reason": "28.46.4 says the quaestors were ordered to sell Campanian land because war money was lacking; the guessed 205 is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

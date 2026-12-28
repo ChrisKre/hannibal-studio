@@ -1,0 +1,15 @@
+{
+  "claim": "In Livy's version of the debate Fabius says he kept Hannibal from winning so that others, whose strength is now fresh, could even defeat him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-40",
+      "words": "vincere ego prohibui Hannibalem, ut a vobis quorum vigent nunc vires etiam vinci posset"
+    }
+  ],
+  "hook": "I kept him from winning, says Fabius. Now you can beat him",
+  "status": "compared",
+  "compared": {
+    "hash": "9a3d1c2cf95c6619e990ef18b4ccf8903567deba2e4ff04634efba88a0fd3143"
+  }
+}

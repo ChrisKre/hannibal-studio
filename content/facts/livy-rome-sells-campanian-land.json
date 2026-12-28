@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says money for the war was short, so the quaestors were ordered to sell a stretch of Campanian land; whoever reported land that had belonged to a Campanian citizen got a tenth of its value",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-46",
+      "words": "quia pecunia ad bellum deerat, agri Campani regionem a Fossa Graeca ad mare versam vendere quaestores iussi"
+    },
+    {
+      "source": "livy-latin-28-46",
+      "words": "quantae pecuniae ager indicatus esset pars decuma"
+    }
+  ],
+  "hook": "Rome runs short of money and sells Capua's land",
+  "status": "compared",
+  "compared": {
+    "hash": "7f55a94da46405003c84fdd5c2324af2aa3010147f4dd0ec227838292065e786"
+  }
+}

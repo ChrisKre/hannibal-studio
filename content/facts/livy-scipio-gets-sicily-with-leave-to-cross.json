@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Senate gave Scipio Sicily and thirty warships, with leave to cross to Africa if he judged it to be in the interest of the state; it had heard him with less favour because word was about that he would go to the people if it refused him Africa",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-45",
+      "words": "si apud senatum non obtinuisset ut provincia Africa sibi decerneretur, ad populum extemplo laturum"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "Sicilia et triginta rostratae naves"
+    },
+    {
+      "source": "livy-latin-28-45",
+      "words": "permissumque ut in Africam, si id e re publica esse censeret, traiceret"
+    }
+  ],
+  "hook": "Scipio may cross to Africa, if he thinks it right",
+  "status": "compared",
+  "compared": {
+    "hash": "1ae0ea4facca75722b77bb8ef9d7ab04b80c87c90c6affa08174bd58a6c4716f"
+  }
+}

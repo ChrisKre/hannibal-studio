@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Laelius landed by night near Hippo Regius and plundered the undefended country; frightened messengers brought Carthage the false news that Scipio himself had come with the Roman fleet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-3",
+      "words": "C. Laelius nocte ad Hipponem Regium cum accessisset, luce prima ad populandum agrum"
+    },
+    {
+      "source": "livy-latin-29-3",
+      "words": "nuntiique trepidi Carthaginem terrore ingenti conplevere, classem Romanam Scipionemque imperatorem"
+    },
+    {
+      "source": "livy-latin-29-4",
+      "words": "nuntius tandem venit Laelium, non Scipionem"
+    }
+  ],
+  "hook": "A raid at dawn, and Carthage thinks Scipio has come",
+  "status": "compared",
+  "compared": {
+    "hash": "9be392f4a003ad849350b2eb89d0c12fc7bd9360287701d9b0c8462cfae2ed3a"
+  }
+}

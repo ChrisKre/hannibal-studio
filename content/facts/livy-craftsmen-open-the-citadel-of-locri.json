@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says some captured craftsmen from Locri, who had worked for pay in the citadel for the Carthaginians, offered to betray it if they were ransomed and sent home; around midnight they let down ladders to the Romans, who killed the sleeping guards",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-6",
+      "words": "adsueti forte apud Poenos mercede opus in arce Locrorum facere"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "si redempti ac remissi forent, arcem se iis tradituros"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "media ferme nocte"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "scalas ad id ipsum factas cum demisissent"
+    },
+    {
+      "source": "livy-latin-29-6",
+      "words": "in vigiles Poenorum, ut in nullo tali metu sopitos, impetus est factus"
+    }
+  ],
+  "hook": "A few workmen hand over a fortress",
+  "status": "compared",
+  "compared": {
+    "hash": "880a22511ed675767299a5a500662db42c0a6ee5a4ebf5315e34cbc96b5c83bc"
+  }
+}

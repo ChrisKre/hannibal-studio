@@ -1,0 +1,22 @@
+{
+  "title": "Eighty Carthaginian transports are captured off Sardinia",
+  "facts": [
+    "livy-eighty-ships-taken-off-sardinia"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "205",
+      "to": "205",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mago-in-liguria"
+  ],
+  "topics": [
+    "navy"
+  ]
+}

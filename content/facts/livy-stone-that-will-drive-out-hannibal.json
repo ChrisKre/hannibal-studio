@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says a verse was found in the Sibylline Books: a foreign enemy who had brought war to Italy could be driven out and beaten if the Mother of Ida were brought from Pessinus to Rome; King Attalus gave the Roman envoys the sacred stone that the people there called the Mother of the Gods",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-10",
+      "words": "quandoque hostis alienigena terrae Italiae bellum intulisset, eum pelli Italia vincique posse, si mater Idaea: a Pessinunte Romam advecta foret"
+    },
+    {
+      "source": "livy-latin-29-11",
+      "words": "sacrumque iis lapidem quam matrem deum esse incolae dicebant tradidit"
+    }
+  ],
+  "hook": "Rome fetches a stone to get rid of Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "004caa3d740c33d9bce02d127197d837ea03461a57929733914c67ec5bfd7fe1"
+  }
+}

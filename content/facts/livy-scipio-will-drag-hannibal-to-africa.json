@@ -1,0 +1,15 @@
+{
+  "claim": "Livy has Scipio answer that he would rather draw Hannibal after him than be held in Italy by him: he will force him to fight in his own country, and the prize will be Carthage instead of half-ruined forts in Bruttium",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-44",
+      "words": "sed illum ego potius traham quam ille me retineat. In sua terra cogam pugnare eum, et Carthago potius praemium victoriae erit quam semiruta Bruttiorum castella"
+    }
+  ],
+  "hook": "Scipio wants Carthage, not a few broken forts",
+  "status": "compared",
+  "compared": {
+    "hash": "ba15b665dc4ca1536dc943b1170c77d37abcfaa0ed38949efd6a3515dc79cf86"
+  }
+}

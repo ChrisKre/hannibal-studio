@@ -1,0 +1,19 @@
+{
+  "claim": "Livy has Fabius speak against Scipio's plan to cross to Africa: first defend your own country, then attack another's; there should be peace in Italy before there is war in Africa, and the treasury could not feed two armies in two countries",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-41",
+      "words": "cum defenderis, aliena ire oppugnatum. pax ante in Italia quam bellum in Africa sit"
+    },
+    {
+      "source": "livy-latin-28-41",
+      "words": "duos diversos exercitus alere aerarium non potest"
+    }
+  ],
+  "hook": "Fabius says: Italy first",
+  "status": "compared",
+  "compared": {
+    "hash": "57bb30ee25eae11cc0c19bb71ea496367bbdd63e6d7449209f5bbd06549d2015"
+  }
+}

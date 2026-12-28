@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says a stolen silver cup set the Romans in Locri fighting each other: Pleminius had two tribunes flogged, and their soldiers cut off his nose and ears; when Scipio left him in command all the same, he had the tribunes tortured to death",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-9",
+      "words": "rapto poculo argenteo ex oppidani domo Plemini miles fugiens"
+    },
+    {
+      "source": "livy-latin-29-9",
+      "words": "prope exsanguem naso auribusque mutilatis relinquunt"
+    },
+    {
+      "source": "livy-latin-29-9",
+      "words": "Pleminio noxa liberato relictoque in eiusdem loci praesidio"
+    },
+    {
+      "source": "livy-latin-29-9",
+      "words": "tribunos adtrahi ad se iussit, laceratosque omnibus quae pati corpus ullum potest suppliciis interfecit"
+    }
+  ],
+  "hook": "It begins with a stolen cup and ends in torture",
+  "status": "compared",
+  "compared": {
+    "hash": "55315d14f86bf156a302b1f0414342208f841083af039ec8ce8bb83ba8fed854"
+  }
+}
