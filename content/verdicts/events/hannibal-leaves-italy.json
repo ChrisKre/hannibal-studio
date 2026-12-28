@@ -1,8 +1,8 @@
 {
   "event": "hannibal-leaves-italy",
-  "hash": "d6e05d8cf16aed0f15993edb1c5050bb12bcab53c70d9cd182f9210d80f06354",
+  "hash": "76a8fc917f9abb61a504dbf6a116eebc26982e8d644a765cf37bd8bee8dc483a",
   "verdict": "supported",
-  "reason": "Livy 30.20 tells of Hannibal's recall and departure. The event gives no place, and the guessed date 203 is not contradicted.",
+  "reason": "30.19 [12] and 30.20 [1]-[9] tell the recall and Hannibal's departure from Italy; no passage states the year, but 203 BC is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

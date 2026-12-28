@@ -12,7 +12,8 @@
     "hasdrubal-besieges-placentia",
     "hasdrubal-leaves-placentia",
     "metaurus-battle",
-    "hasdrubals-head"
+    "hasdrubals-head",
+    "metapontum-emptied"
   ],
   "threads": [
     "the-brothers",
@@ -37,7 +38,8 @@
       "hasdrubal-crosses-the-alps",
       "hasdrubal-dies-fighting",
       "hasdrubal-head-thrown",
-      "livy-hasdrubal-besieges-placentia"
+      "livy-hasdrubal-besieges-placentia",
+      "livy-metapontines-moved-to-bruttium"
     ]
   }
 }

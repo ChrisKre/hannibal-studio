@@ -1,0 +1,9 @@
+{
+  "fact": "livy-last-towns-in-bruttium",
+  "hash": "8a1544099f74199612e72c62eeb841e3c56a45c5ca2262232fd84af000ee84d6",
+  "verdict": "supported",
+  "reason": "Livy 30.19 [10] has Consentia, Clampetia and many other obscure peoples defect to Cn. Servilius as the war aged, and 30.20 [5] has the useless soldiers sent \"praesidii specie\" to the few Bruttian towns held \"metu magis quam fide\", which also carries the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

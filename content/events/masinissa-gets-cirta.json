@@ -19,5 +19,15 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "massylii",
+      "holder": "rome",
+      "kind": "allied",
+      "facts": [
+        "livy-masinissa-gets-cirta"
+      ]
+    }
   ]
 }

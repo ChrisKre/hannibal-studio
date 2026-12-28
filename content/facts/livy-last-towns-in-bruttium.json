@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Consentia, Clampetia and many lesser peoples in Bruttium went over to the consul Gnaeus Servilius when they saw the Punic war growing old; when Hannibal sailed for Africa with the core of his army, he sent the soldiers who were of no use, as if for a garrison, to the few towns of Bruttium still held, more by fear than by loyalty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-19",
+      "words": "Ad Cn. Servilium consulem, qui in Bruttiis erat, Consentia"
+    },
+    {
+      "source": "livy-latin-30-19",
+      "words": "Clampetia multique alii ignobiles populi, senescere Punicum bellum cernentes, defecere"
+    },
+    {
+      "source": "livy-latin-30-20",
+      "words": "inutili militum turba praesidii specie in oppida Bruttii agri quae pauca metu magis quam fide continebantur dimissa, quod roboris in exercitu erat in Africam transvexit"
+    }
+  ],
+  "when": "203 BC",
+  "hook": "When Hannibal sails, his last towns are held more by fear than by loyalty",
+  "status": "compared",
+  "compared": {
+    "hash": "6ef8a568b681d1f86cb2954d604ff26390c208f59530181f2d75e7b95c2b3aaf"
+  }
+}

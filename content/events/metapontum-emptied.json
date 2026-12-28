@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal withdraws into Bruttium and takes the Metapontines along",
+  "facts": [
+    "livy-metapontines-moved-to-bruttium"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubals-head"
+  ],
+  "before": [
+    "hannibal-keeps-only-bruttium"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

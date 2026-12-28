@@ -20,5 +20,21 @@
   ],
   "topics": [
     "allegiance"
+  ],
+  "changes": [
+    {
+      "area": "lucania",
+      "holder": "rome",
+      "facts": [
+        "livy-lucanians-return-without-a-fight"
+      ]
+    },
+    {
+      "area": "samnium",
+      "holder": "rome",
+      "facts": [
+        "livy-hannibal-left-with-bruttium"
+      ]
+    }
   ]
 }
