@@ -9,7 +9,7 @@
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "highlights" | "camera" | "moods" | "time" | "realms" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -54,6 +54,7 @@ const LAYERS: { layer: Layer; label: (x: Record<string, unknown>, i: number) => 
   { layer: "moods", label: (x) => `Stimmung ${x.mood}`, times: ["at"] },
   { layer: "time", label: (x) => `Licht ${x.light}, ${x.hour}`, times: ["at"] },
   { layer: "realms", label: (x) => `Reiche ${x.year ?? "aus"}`, times: ["at"] },
+  { layer: "cities", label: (x) => `Städte ${Object.entries((x.show ?? {}) as Record<string, string>).map(([id, how]) => `${id === "*" ? "alle" : id} ${how}`).join(", ")}`, times: ["at"] },
   { layer: "grows", label: (x) => `Wachsen ${x.area}`, times: ["at"] },
   { layer: "spotlights", label: (x) => `Scheinwerfer ${(x.on as string[]).join(", ")}`, times: ["from", "to"] },
   { layer: "sounds", label: (x) => (x.off ? `Ton aus: ${x.id}` : `Ton ${x.sound}`), times: ["at", "until"] },

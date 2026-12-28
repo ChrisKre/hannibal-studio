@@ -8,13 +8,14 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 | Which areas hold follows the year | The same tests | ✔ |
 | One empire has one colour | `tests/block-style.test.ts` | ✔ |
 | Cities keep their share of the picture and carry the colour of who holds them that year | `tests/blocks.test.ts` | ✔ |
+| A scene hides, shows, names, lights and enlarges a city and cannot say who holds it; farmsteads keep off walls, water and slopes | `tests/cities.test.ts` (28 Dec) | ✔ |
 | One block is 1,000 men and 0.5 % of the picture; a number without a fact is refused | `tests/counts.test.ts` | ✔ |
 | Spotlight and a change of year run over their seconds | `tests/realm-motion.test.ts` | ✔ |
 | A realm that gains ground (`grows`) is drawn | The code refuses it: "blocks draw no grows yet" | ✘ not built |
 
 40 of 40 tests passed in 17 seconds.
 
-**The pictures are older than this page.** The one from the studio is from 27 December, 1 o'clock at night, before the counted armies. Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
+**The pictures are older than this page.** The two from the studio are from 28 December (`npm run scene -- stills rhone-uebergang-karte 54 75`). Movement, life, light and the eight cities were drawn on 26 December with the kit in `scratch/blocks/campaign/`; they show what is decided, not what the studio draws. Clips: project files, `map-depth/campaign/` and `map-depth/cities/`; the private canvas is ["Campaign map in blocks"](https://claude.ai/artifact/8SZNAjYRCdiTvXPLcHMBtu).
 
 **Measured on 26 December with the kit:** 2 to 3 seconds a picture at 1280 × 720 without a graphics card, three running at once.
 
@@ -23,7 +24,7 @@ Made on 27 December 2026 from commit `592aabe`, in the cloud container.
 ## Make it again
 
 ```
-node --test tests/realms.test.ts tests/realm-motion.test.ts tests/counts.test.ts tests/block-style.test.ts tests/blocks.test.ts    # 17 seconds
+node --test tests/realms.test.ts tests/realm-motion.test.ts tests/cities.test.ts tests/counts.test.ts tests/block-style.test.ts tests/blocks.test.ts    # 17 seconds
 npm run map -- build campaign                       # about 7 minutes, needs the height tiles
 npm run map -- stills campaign --realms 218
 ```

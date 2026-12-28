@@ -14,7 +14,7 @@
 
 One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
 
-- **Rome and Carthage are 3.4 % of the picture's width,** other cities less, by their historical importance. A city keeps its share of the picture while the camera moves, and may grow for a moment when the narrator speaks about it (not built).
+- **Rome and Carthage are about 5 % of the picture's width,** other cities less, by their historical importance, and all are drawn half as tall again as true to scale, so that the high camera sees their walls. A city keeps its share of the picture while the camera moves, and may grow by a third for a moment when the narrator speaks about it.
 - **One block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../../design/battle-and-units.md)).
 - The numbers stand in `data/block-style.json`, `campaign`.
 
@@ -39,7 +39,11 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ![Eight cities](evidence/eight-cities.jpg)
 
-Each important city is a small model with one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. These shapes come from general knowledge and have no source yet. The line under the name and the roof of the main building show who holds the city.
+Each important city is a small model with one shape that tells it apart: the round harbour of Carthage, the hills of Rome, the ridge of Saguntum, the island of Syracuse. These shapes come from general knowledge and have no source yet. The ground at its walls and the roof of the main building show who holds the city.
+
+![A city in the land, before and after 28 December](evidence/cities-in-the-land.jpg)
+
+A city sits in the land: walls in the land's colours, fields, farmsteads and roads around it, a small name. **The story decides what the viewer sees of it:** hidden, visible, named, lit or large ([`cities` in a scene](../../content.md#scenes-contentscenesidjson)). A scene cannot change who holds a city. Today that is still written into the code by year; it will come from the events of the story ([#522](https://github.com/ChrisKre/hannibal-studio/issues/522)).
 
 ## Everything small has a job
 

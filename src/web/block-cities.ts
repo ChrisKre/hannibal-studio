@@ -24,9 +24,7 @@ interface Plan {
   /** What stands out: temples, towers, a harbour. */
   more: (base: number) => T.BufferGeometry[];
 }
-/** How wide the largest model is, in its own units. */
-export const CITY_WIDE = 41;
-const [STONE, PLASTER, RED, BROWN, WOOD, WATER] = ["#8a8070", "#8f8472", "#6e4635", "#5a4232", "#5b4029", "#29506a"];
+const [STONE, PLASTER, RED, BROWN, WOOD, WATER] = ["#6f6450", "#7d705a", "#6e4635", "#5a4232", "#5b4029", "#29506a"];
 const PI = Math.PI;
 
 const inside = (P: Point[], x: number, y: number) => {

@@ -7,8 +7,9 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { type Borders, type Edge, type PlacedArea, placeRealms, type RealmFile, type RiverLines, type Xy } from "../geo/realms.ts";
 import type { Projection } from "../geo/projection.ts";
 import { type BlockGround, distance, type Footing } from "./block-ground.ts";
-import type { Block } from "./blocks.ts";
-import type { View } from "./model.ts";
+import type { Part } from "./block-camps.ts";
+import { type Block, H } from "./blocks.ts";
+import type { CityLook, View } from "./model.ts";
 
 export const MAP = style.campaign;
 
@@ -126,35 +127,77 @@ export interface City {
   id: string;
   /** 1: Rome and Carthage; 2 and 3: smaller. */
   rank: 1 | 2 | 3;
+  /** How far its walls reach from its middle, in units of its model (src/web/block-cities.ts). */
+  reach: number;
   /** Whose colour it carries; null: a side the block style has no colour for yet (docs/features/campaign-map/proposal.md). */
   side: (year: number) => string | null;
 }
 /** The cities with a model, by the stage's gazetteer names. */
 export const CITIES: readonly City[] = [
-  { id: "rome", rank: 1, side: () => "rome" },
-  { id: "carthage", rank: 1, side: () => "carthage" },
-  { id: "new-carthage", rank: 2, side: () => "carthage" },
+  { id: "rome", rank: 1, reach: 18, side: () => "rome" },
+  { id: "carthage", rank: 1, reach: 18, side: () => "carthage" },
+  { id: "new-carthage", rank: 2, reach: 12, side: () => "carthage" },
   // Taken in 219 BC (fact saguntum-taken-eighth-month).
-  { id: "saguntum", rank: 2, side: (year) => (year >= 219 ? "saguntum" : "carthage") },
-  { id: "syracuse", rank: 2, side: () => null },
-  { id: "massalia", rank: 3, side: () => null },
-  { id: "capua", rank: 3, side: () => "rome" },
-  { id: "tarentum", rank: 3, side: () => "rome" },
+  { id: "saguntum", rank: 2, reach: 13, side: (year) => (year >= 219 ? "saguntum" : "carthage") },
+  { id: "syracuse", rank: 2, reach: 14, side: () => null },
+  { id: "massalia", rank: 3, reach: 9.5, side: () => null },
+  { id: "capua", rank: 3, reach: 10, side: () => "rome" },
+  { id: "tarentum", rank: 3, reach: 10, side: () => "rome" },
 ];
+/** How wide the largest model is, in its own units. */
+export const CITY_WIDE = 41;
 export interface CityStand {
   id: string;
   label: string;
   rank: number;
+  /** Its number in the list, for what is scattered around it. */
+  seed: number;
   x: number;
   y: number;
   z: number;
-  /** How wide it is drawn, in metres. */
+  /** How wide a city of the first size is drawn at its scale, and how far its own walls reach from its middle, in metres. */
   wide: number;
+  reach: number;
   side: string | null;
+  shown: number;
+  named: number;
+  lit: number;
 }
-export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, year: number): CityStand[] {
-  return CITIES.flatMap((c) => {
+/** The cities the viewer sees in this view, largest share first: a city keeps its share of the picture. */
+export function citiesOf(places: readonly { id: string; label: string; x: number; y: number }[], on: Footing, v: View, year: number, looks: Record<string, CityLook> = {}): CityStand[] {
+  return CITIES.flatMap((c, seed) => {
     const p = places.find((q) => q.id === c.id);
-    return p ? [{ id: c.id, label: p.label, rank: c.rank, x: p.x, y: p.y, z: on.height(p.x, p.y), wide: v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]!, side: c.side(year) }] : [];
+    const [shown, named, lit, large] = looks[c.id] ?? [1, 1, 0, 0];
+    if (!p || shown < 0.02) return [];
+    const wide = v.mpu * 1280 * MAP.city_width * MAP.city_ranks[c.rank - 1]! * (1 + (MAP.city_large - 1) * large);
+    return [{ id: c.id, label: p.label, rank: c.rank, seed, x: p.x, y: p.y, z: on.height(p.x, p.y), wide, reach: (wide * c.reach) / CITY_WIDE, side: c.side(year), shown, named, lit }];
   });
+}
+
+/**
+ * The farmsteads around a city: a few houses among its fields, which the ground itself is coloured with (src/web/blocks.ts).
+ * All invented (docs/features/map-and-terrain/formats.md, "What no fact backs"). They thin out towards the water and on
+ * slopes, so that none comes or goes at once while the camera moves.
+ */
+export function farmsteads(on: Footing, c: CityStand): Part[] {
+  const out: Part[] = [];
+  const r = c.reach;
+  for (let i = 0; i < 9; i++) {
+    const a = ((i + 0.7 * H(i, c.seed + 60)) / 9) * 2 * Math.PI;
+    const d = (1.65 + 0.75 * H(i, c.seed + 61)) * r;
+    const [x, y] = [c.x + Math.cos(a) * d, c.y + Math.sin(a) * d];
+    const e = 0.25 * r;
+    const steep = Math.hypot(on.height(x + e, y) - on.height(x - e, y), on.height(x, y + e) - on.height(x, y - e)) / (2 * e);
+    const k = Math.min(1, Math.max(0, on.shore(x, y) / r - 0.15) / 0.15) * Math.min(1, Math.max(0, 0.5 - steep) / 0.2) * c.shown;
+    if (k < 0.05) continue;
+    const s = 0.2 * r * k * (0.85 + 0.4 * H(i, c.seed + 62));
+    for (const [u, v, l] of i % 3 ? [[0, 0, 1]] as const : [[0, 0, 1], [0.95, 0.5, 0.7]] as const) {
+      const [px, py] = [x + u * s, y + v * s];
+      const h = 1.4 * H(i, c.seed + 63);
+      const z = on.height(px, py);
+      out.push({ shape: "box", x: px, y: py, z: z + 0.2 * s * l, h, L: s * l, H: 0.8 * s * l, W: 0.7 * s * l, colour: "#7d705a", shade: 0.95 });
+      out.push({ shape: "tent", x: px, y: py, z: z + 0.6 * s * l, h, L: 1.12 * s * l, H: 0.42 * s * l, W: 0.86 * s * l, colour: "#6e4635", shade: 0.8 + 0.3 * H(i, c.seed + 64) });
+    }
+  }
+  return out;
 }

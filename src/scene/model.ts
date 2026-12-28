@@ -326,6 +326,21 @@ export interface Spotlight extends Lockable {
   /** How long it takes to fall and to lift; 1 second unless said. */
   seconds?: number;
 }
+/** The cities with a model on the campaign map (src/scene/block-map.ts, src/web/block-cities.ts). */
+export const CITY_IDS = ["rome", "carthage", "new-carthage", "saguntum", "syracuse", "massalia", "capua", "tarentum"] as string[];
+/** What the viewer sees of a city on the campaign map; each step has all of the one before. */
+export const CITY_SHOWS = ["hidden", "visible", "named", "lit", "large"] as const;
+/**
+ * Which cities the campaign map shows (#521): from `at` over `seconds` each city named in `show` becomes hidden, visible,
+ * named, lit or large; `*` means all others. It stays so until a later key names it. A scene without keys names all.
+ * It says what the viewer sees, never who holds a city: that comes from the story.
+ */
+export interface CityKey extends Change {
+  show: Record<string, (typeof CITY_SHOWS)[number]>;
+}
+/** How far a city is shown, named, lit and enlarged, each 0 to 1. */
+export type CityLook = [shown: number, named: number, lit: number, large: number];
+
 /** A place the scene names, in stage metres, with why it stands there. */
 /**
  * A sound cue (#324): a sound of the catalogue (content/sounds/) from `at` until `until` (or for `seconds`, or for the
@@ -383,6 +398,7 @@ export interface SceneFile extends Lockable {
   realms?: RealmKey[];
   grows?: Grow[];
   spotlights?: Spotlight[];
+  cities?: CityKey[];
   /** Sound cues pinned to beats (#324); the elements' default cues come on top (src/sound/cues.ts). */
   sounds?: Cue[];
   /**
@@ -550,7 +566,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], sounds: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], sounds: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -568,6 +584,14 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   ordered("snow", file.snow?.keys ?? []);
   ordered("time", file.time);
   ordered("realms", file.realms);
+  ordered("cities", file.cities);
+  for (const k of file.cities) {
+    if (!Object.keys(k.show ?? {}).length) throw new Error(`cities "${k.at}": name in "show" what each city becomes`);
+    for (const [id, how] of Object.entries(k.show)) {
+      if (id !== "*" && !CITY_IDS.includes(id)) throw new Error(`cities "${k.at}": no city "${id}" with a model (${CITY_IDS.join(", ")})`);
+      if (!CITY_SHOWS.includes(how)) throw new Error(`cities "${k.at}": ${id} cannot be "${how}" (${CITY_SHOWS.join(", ")})`);
+    }
+  }
   for (const k of file.realms) if (k.year !== null && !(Number.isInteger(k.year) && k.year > 0)) throw new Error(`realms "${k.at}": a year BC is a whole number above 0, or null to take the realms away`);
   for (const g of file.grows) {
     timeOf(g.at, beats);
@@ -598,7 +622,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
     file.fights = [...file.fights, ...c.fights];
   }
   // Every change's ease and end must be readable.
-  const changes: Change[] = [...file.camera, ...(file.route?.keys ?? []), ...(file.snow?.keys ?? []), ...file.time, ...file.realms, ...file.moods, ...file.groups.flatMap((g) => g.keys)];
+  const changes: Change[] = [...file.camera, ...(file.route?.keys ?? []), ...(file.snow?.keys ?? []), ...file.time, ...file.realms, ...file.cities, ...file.moods, ...file.groups.flatMap((g) => g.keys)];
   for (const k of changes) {
     if (k.ease !== undefined && !EASES.includes(k.ease)) throw new Error(`the change at "${k.at}": no ease "${k.ease}" (${EASES.join(", ")})`);
     if (k.until !== undefined && k.seconds !== undefined) throw new Error(`the change at "${k.at}": give seconds or until, not both`);
@@ -728,6 +752,8 @@ export interface Moment {
   grows: Record<string, number>;
   /** The spotlight: which realms are lifted and how strongly; null without. */
   spot: { on: string[]; strength: number } | null;
+  /** How each city with a model is shown. */
+  cities: Record<string, CityLook>;
 }
 
 export const UNITS_ACROSS = 1280;
@@ -992,7 +1018,16 @@ export function momentOf(s: Scene, t: number): Moment {
     if (k > 0.001 && (!spot || k > spot.strength)) spot = { on: x.on, strength: k };
   }
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot };
+  const cities = Object.fromEntries(CITY_IDS.map((id) => {
+    const look: CityLook = [1, 1, 0, 0];
+    fold(f.cities, s.beats, t, (k, u) => {
+      const how = k.show[id] ?? k.show["*"];
+      if (how) for (let i = 0; i < 4; i++) look[i] = lerp(look[i]!, CITY_SHOWS.indexOf(how) > i ? 1 : 0, u);
+    });
+    return [id, look];
+  }));
+
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot, cities };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

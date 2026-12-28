@@ -187,7 +187,7 @@ test("Block map: cities keep their share of the picture and carry their side's c
   const places = [{ id: "saguntum", label: "Sagunt", x: 0, y: 0 }, { id: "rome", label: "Rom", x: 50000, y: 0 }, { id: "cannae", label: "Cannae", x: 0, y: 0 }];
   const [rome, saguntum, ...more] = citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1000 }, 218);
   assert.equal(more.length, 0);
-  assert.equal(rome!.wide, 1280000 * 0.034);
+  assert.equal(rome!.wide, 1280000 * MAP.city_width);
   assert.deepEqual([rome!.side, saguntum!.side, citiesOf(places, footing(g), { x: 0, y: 0, mpu: 1 }, 220)[1]!.side], ["rome", "carthage", "saguntum"]);
 });
 
