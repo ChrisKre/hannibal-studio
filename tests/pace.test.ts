@@ -40,9 +40,9 @@ test("Pace: a jump while faded out, or a move outside the picture, is not counte
   assert.deepEqual(paceSpans(away), []);
 });
 
-test("Pace: a fight seen from nearer than 3 km is named, one from 3 km is not", () => {
+test("Pace: a fight seen from nearer than 4 km is named, one from 4 km is not", () => {
   const fight = (width_km: number) => resolve({ ...scene([{ at: "eins", line: [[0, 0], [0, 0]], alpha: 1 }]), camera: [{ at: "eins", look: [0, 0], width_km }],
     battles: [{ id: "b", from: "eins", at: [0, 0], ahead: 0, assume: "test", units: [{ id: "u", group: "heer", blocks: 4, files: 2, at: [0, 0] }], steps: [] }] } as SceneFile, script, null);
   assert.match(nearFights(fight(1.9)).join(), /battle b is seen from too near: the picture is 1.9 km wide/);
-  assert.deepEqual(nearFights(fight(3)), []);
+  assert.deepEqual(nearFights(fight(4)), []);
 });

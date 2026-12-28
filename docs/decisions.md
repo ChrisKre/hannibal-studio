@@ -60,7 +60,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 ## Battles
 
 - **Fights are slow and heavy.** The tempo is that of the test clip, in one small file. A fight that decides something gets 30 to 90 seconds, a skirmish 15 to 20, and a beat may last longer than its words. [27 Dec][27a] [27 Dec][27b]
-- **Fights are seen from a distance,** not close up: usually from a picture 3 to 4 km wide. [28 Dec][28b]
+- **Fights are seen from a distance,** not close up: the picture is at least 4 km wide. [28 Dec][28b]
 - In a battle a block has no fixed number of men. Only the ratio between the two sides is right. [27 Dec][27a]
 - A fallen block tips over and lies there, dark, until the scene ends. [27 Dec][27c]
 - In battles every block carries the sign of its unit. [27 Dec][27c]

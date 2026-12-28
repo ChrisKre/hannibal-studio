@@ -1,7 +1,7 @@
 {
   "about": "Every speed of a fight in one place (the owner's tempo, 27 Dec 2026, docs/design/battle-and-units.md). Lengths count in blocks, so a number looks the same at every zoom; times are seconds. Change a number and every fight follows; no scene is touched.",
   "unit_m": 3.3,
-  "nearest_km": 3,
+  "nearest_km": 4,
   "walk": 0.8,
   "charge": 1.25,
   "flee": 1.5,

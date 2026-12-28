@@ -63,7 +63,7 @@ export function paceSpans(s: Scene, step = STEP, max = PACE.max): PaceSpan[] {
   return out.sort((p, q) => p.from - q.from || p.group.localeCompare(q.group));
 }
 
-/** Battles seen from nearer than usual (`nearest_km` in data/battle-tempo.json), as sentences: from how near, and when. */
+/** Battles seen from nearer than allowed (`nearest_km` in data/battle-tempo.json), as sentences: from how near, and when. */
 export function nearFights(s: Scene, step = 0.5): string[] {
   return s.file.battles.flatMap((b) => {
     const [from, until] = [timeOf(b.from, s.beats), b.until === undefined ? s.seconds : timeOf(b.until, s.beats)];
@@ -73,7 +73,7 @@ export function nearFights(s: Scene, step = 0.5): string[] {
         const km = (momentOf(s, t).view.mpu * UW) / 1000;
         if (km < near.km - 1e-6) near = { km, t };
       }
-    return near.km < tempo.nearest_km - 0.01 ? [`battle ${b.id} is seen from too near: the picture is ${near.km.toFixed(1)} km wide at ${near.t.toFixed(1)} s, usually at least ${tempo.nearest_km} km (docs/style.md)`] : [];
+    return near.km < tempo.nearest_km - 0.01 ? [`battle ${b.id} is seen from too near: the picture is ${near.km.toFixed(1)} km wide at ${near.t.toFixed(1)} s, at least ${tempo.nearest_km} km (docs/style.md)`] : [];
   });
 }
 
