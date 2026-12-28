@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says the people of Astapa, who hated the Romans, piled up their goods in the forum, had women and children sit on the heap, and marched out to die fighting; the guards they had left killed the rest and threw themselves into the fire, and flames caught Roman soldiers who tried to snatch gold and silver from it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-22",
+      "words": "super eum cumulum coniuges ac liberos considere cum iussissent"
+    },
+    {
+      "source": "livy-latin-28-22",
+      "words": "in orbem pugnantes ad unum omnes occidit"
+    },
+    {
+      "source": "livy-latin-28-23",
+      "words": "cum armis medio incendio se iniecerunt"
+    },
+    {
+      "source": "livy-latin-28-23",
+      "words": "cum aurum argentumque cumulo rerum aliarum interfulgens"
+    },
+    {
+      "source": "livy-latin-28-23",
+      "words": "correpti alii flamma sunt"
+    }
+  ],
+  "hook": "A town would rather burn than fall to Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "413b0006b40212ba0c5b421265ea4a0d4476a54753e46e82fd57285aee81d162"
+  }
+}

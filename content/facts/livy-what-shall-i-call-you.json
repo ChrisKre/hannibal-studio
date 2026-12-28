@@ -1,0 +1,23 @@
+{
+  "claim": "In the speech that Livy gives him, Scipio asks the mutineers what he should call them: citizens, who had deserted their country, soldiers, who had broken their oath, or enemies, though he saw the faces and clothes of citizens",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-27",
+      "words": "quos ne quo nomine quidem appellare debeam scio"
+    },
+    {
+      "source": "livy-latin-28-27",
+      "words": "sacramenti religionem rupistis"
+    },
+    {
+      "source": "livy-latin-28-27",
+      "words": "Corpora, ora, vestitum, habitum civium adgnosco"
+    }
+  ],
+  "hook": "Citizens? Soldiers? Enemies? What shall I call you?",
+  "status": "compared",
+  "compared": {
+    "hash": "64f459039109065dde703b5b529e63f2f83ed31a564f269005cfdc189f2138e8"
+  }
+}

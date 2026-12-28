@@ -1,0 +1,8 @@
+{
+  "event": "mago-leaves-spain",
+  "hash": "cf40333ba1d486c04e3d95edc89c1100ea9493980f8ebd9ffba1b906ba902f5a",
+  "verdict": "supported",
+  "reason": "Livy 28.36.4-13 gives the failed attack on New Carthage and 28.37.1-9 the exclusion from Gades and the crossing to Pityusa and the Balearics; the date 206 BC is marked guessed and not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

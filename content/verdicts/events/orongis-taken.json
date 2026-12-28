@@ -1,0 +1,8 @@
+{
+  "event": "orongis-taken",
+  "hash": "ab82b484493cf9ccb574f9d3c8b43da188c6641a6774e6130309c2265bfd1e6c",
+  "verdict": "supported",
+  "reason": "Livy 28.3.2-16 has L. Scipio, Publius's brother, take the town; the guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

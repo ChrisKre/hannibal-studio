@@ -1,0 +1,23 @@
+{
+  "title": "Scipio takes and destroys Iliturgi",
+  "facts": [
+    "livy-iliturgi-wiped-out",
+    "livy-iron-nails-in-the-rock"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipio-and-hasdrubal-dine-with-syphax"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

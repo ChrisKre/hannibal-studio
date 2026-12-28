@@ -1,0 +1,23 @@
+{
+  "claim": "Livy wonders whether Hannibal was not more admirable in bad fortune than in good: for thirteen years, far from home, he led an army mixed from many peoples without a common law, custom or language, and it never mutinied, though money and food were often lacking",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-12",
+      "words": "ac nescio an mirabilior adversis quam secundis rebus fuerit"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "quibus non lex, non mos, non lingua communis"
+    },
+    {
+      "source": "livy-latin-28-12",
+      "words": "nulla nec inter ipsos nec adversus ducem seditio exstiterit"
+    }
+  ],
+  "hook": "Thirteen years without a common language, and no mutiny",
+  "status": "compared",
+  "compared": {
+    "hash": "8564e7e8bdcfe748f0a6aee010578b239a767139676e517e97c49ad9d82293ba"
+  }
+}

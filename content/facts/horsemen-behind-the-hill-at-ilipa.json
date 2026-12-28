@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius and Livy both say that Mago and Masinissa attacked with their horsemen while the Romans were making camp, and that Scipio had foreseen it and hidden horsemen behind a hill, who fell on them by surprise",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-21",
+      "words": "had placed some cavalry equal in number to those of the Carthaginians under cover of some hills"
+    },
+    {
+      "source": "livy-latin-28-13",
+      "words": "Mago et Masinissa cum omni equitatu adgressi sunt"
+    },
+    {
+      "source": "livy-latin-28-13",
+      "words": "abditi post tumulum opportune ad id positum ab Scipione equites"
+    }
+  ],
+  "hook": "Mago wants to surprise Scipio, and Scipio is waiting",
+  "status": "compared",
+  "compared": {
+    "hash": "955d93ee88d6f6bc78ce3fd6b9caf4afa0b355a8e320c156dc2f30547b0e1abc"
+  }
+}

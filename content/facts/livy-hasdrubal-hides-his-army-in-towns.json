@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal, son of Gisgo, fell back to Gades and first spread his whole army over the towns, so that walls and soldiers would protect each other; Scipio saw that taking town after town would be a long rather than a great task, and turned back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-1",
+      "words": "Hasdrubal Gisgonis filius"
+    },
+    {
+      "source": "livy-latin-28-2",
+      "words": "exercitum omnem passim in civitates divisit, ut et muris se ipsi et armis muros tutarentur"
+    },
+    {
+      "source": "livy-latin-28-3",
+      "words": "diutini magis quam magni esse operis, retro vertit iter"
+    }
+  ],
+  "hook": "An army dissolves into the towns, and Scipio turns back",
+  "status": "compared",
+  "compared": {
+    "hash": "7801c7496a7293f3c98350a80b30f1e5c34992fece96efeef311a098b58ac24d"
+  }
+}

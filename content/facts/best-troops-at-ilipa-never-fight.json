@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius and Livy both say the Libyans in Hasdrubal's centre, the best part of his army, could neither fight nor help the wings: if they had moved, they would have laid themselves open to the Spaniards in front of them, whom Livy has coming on slowly",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-11-24",
+      "words": "the centre occupied by the Libyans, and which was the best part of the army, was never engaged at all"
+    },
+    {
+      "source": "polybius-shuckburgh-11-24",
+      "words": "for fear of the attack of the Iberians"
+    },
+    {
+      "source": "livy-latin-28-14",
+      "words": "discurrere auderent, ne aperirent mediam aciem venienti ex adverso hosti"
+    },
+    {
+      "source": "livy-latin-28-14",
+      "words": "segnius Hispanorum signa incedebant"
+    }
+  ],
+  "hook": "Carthage's best troops stand and watch the battle being lost",
+  "status": "compared",
+  "compared": {
+    "hash": "ae51bd62377dca728e150905fe6de2b274e460c8e96c0f5bb785d93cb16567e4"
+  }
+}

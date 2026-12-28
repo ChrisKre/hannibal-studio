@@ -1,0 +1,8 @@
+{
+  "event": "hasdrubal-hides-his-army-in-towns",
+  "hash": "26d66ca96d21e30eabb761a6ca3258daebf1c80ca4451f423d25053b7cbe5785",
+  "verdict": "supported",
+  "reason": "Livy 28.2.16 and 28.3.1 say both parts; the guessed date is not contradicted.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

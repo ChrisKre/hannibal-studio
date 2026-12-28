@@ -1,0 +1,8 @@
+{
+  "fact": "ilipa-numbers-disputed",
+  "hash": "1143e8d90124724006d5a13d192d9fcf4cb3591e1ee3fbf834c32d89c0964f15",
+  "verdict": "supported",
+  "reason": "Polybius 11.20 gives 70,000, 4,000 and 32; Livy 28.12.13-14 gives about 50,000 and 4,500, and says some write 70,000 foot.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

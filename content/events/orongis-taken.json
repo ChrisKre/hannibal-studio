@@ -1,0 +1,25 @@
+{
+  "title": "The Romans take Orongis",
+  "facts": [
+    "livy-open-hands-at-orongis"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "207",
+      "to": "207",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hasdrubal-hides-his-army-in-towns"
+  ],
+  "before": [
+    "ilipa-battle"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

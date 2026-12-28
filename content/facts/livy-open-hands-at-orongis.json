@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the people of Orongis opened a gate and came out holding up their shields against missiles and showing their empty right hands; the Romans cut them down like an enemy line, and Livy says it is not known whether they did not see the sign or suspected a trick",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-3",
+      "words": "Orongin barbari appellabant"
+    },
+    {
+      "source": "livy-latin-28-3",
+      "words": "dextras nudas ostentantes, ut gladios abiecisse appareret"
+    },
+    {
+      "source": "livy-latin-28-3",
+      "words": "id utrum parum ex intervallo sit conspectum an dolus aliquis suspectus fuerit incompertum est"
+    }
+  ],
+  "hook": "They show their empty hands, and are killed all the same",
+  "status": "compared",
+  "compared": {
+    "hash": "c205c4512cd83992a8471cdef4e4fa29a51c51c0be1aad86d1b2d6d819a3ca88"
+  }
+}

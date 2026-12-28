@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Iliturgi had betrayed and killed men who fled there after the Scipios' defeat; when Scipio took the town his soldiers killed armed and unarmed, women and men, even small children, and then burned and tore down the houses to wipe out every trace of it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-19",
+      "words": "Iliturgitani prodendis qui ex illa clade ad eos perfugerant interficiendisque"
+    },
+    {
+      "source": "livy-latin-28-20",
+      "words": "trucidant inermes iuxta atque armatos, feminas pariter ac viros"
+    },
+    {
+      "source": "livy-latin-28-20",
+      "words": "vestigia quoque urbis exstinguere"
+    }
+  ],
+  "hook": "A town that Rome wants to erase, down to its traces",
+  "status": "compared",
+  "compared": {
+    "hash": "6e63132b8e4ac5809123c7c7646a66a31521ea607c3b30dc6aacc9f253daf63e"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "horsemen-behind-the-hill-at-ilipa",
+  "hash": "d521bca5c4acc614605e4864524f250d5cd3f0af0c61e5b5e708bb0fc0a34b12",
+  "verdict": "supported",
+  "reason": "Polybius 11.21 has the attack during camp-making, Scipio foreseeing it and cavalry hidden behind \"some hills\"; Livy 28.13.6 has riders hidden behind one hill, placed there by Scipio for that purpose.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

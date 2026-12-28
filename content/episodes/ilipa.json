@@ -9,7 +9,18 @@
   "question": "Wie verliert Karthago Spanien?",
   "events": [
     "spain-divided-207",
+    "silanus-beats-hanno-and-mago",
+    "hasdrubal-hides-his-army-in-towns",
+    "orongis-taken",
     "ilipa-battle",
+    "scipio-and-hasdrubal-dine-with-syphax",
+    "iliturgi-destroyed",
+    "games-at-new-carthage",
+    "astapa-burns",
+    "mutiny-at-sucro",
+    "scipio-beats-and-pardons-indibilis",
+    "masinissa-meets-scipio",
+    "mago-leaves-spain",
     "carthage-leaves-spain"
   ],
   "threads": [
@@ -27,14 +38,39 @@
       ]
     }
   ],
-  "gaps": [
-    "Masinissa's change of side (Livy 28.16, 28.35): no facts yet"
-  ],
   "seen": {
     "outline": [
+      "best-troops-at-ilipa-never-fight",
+      "horsemen-behind-the-hill-at-ilipa",
       "ilipa-flight",
+      "ilipa-fought-on-an-empty-stomach",
+      "ilipa-numbers-disputed",
+      "livy-astapa-chooses-the-fire",
       "livy-carthage-driven-from-spain",
-      "livy-spain-divided-207"
+      "livy-cattle-as-bait",
+      "livy-enemies-on-one-couch",
+      "livy-hasdrubal-deserts-his-army",
+      "livy-hasdrubal-hides-his-army-in-towns",
+      "livy-hasdrubal-sees-africa-in-danger",
+      "livy-iliturgi-wiped-out",
+      "livy-iron-nails-in-the-rock",
+      "livy-mago-crucifies-magistrates",
+      "livy-mago-fails-at-new-carthage",
+      "livy-mago-robs-the-temples-of-gades",
+      "livy-masinissa-meets-scipio",
+      "livy-masinissa-talks-in-secret",
+      "livy-mutiny-at-sucro",
+      "livy-mutiny-ended-with-swords-on-shields",
+      "livy-open-hands-at-orongis",
+      "livy-pityusa-was-punic",
+      "livy-rumour-shakes-spain",
+      "livy-scipio-wants-no-hostages",
+      "livy-silanus-outruns-the-news",
+      "livy-spain-divided-207",
+      "livy-two-cousins-fight-for-a-town",
+      "livy-what-shall-i-call-you",
+      "scipio-does-not-trust-his-spaniards",
+      "scipio-turns-his-line-inside-out"
     ]
   }
 }
