@@ -8,9 +8,21 @@
   },
   "question": "Wie schlägt man ein Heer, das hungrig durch einen Winterfluss watet?",
   "events": [
+    "sempronius-goes-north",
+    "consuls-join-at-the-trebia",
+    "fight-over-the-plunder",
+    "consuls-disagree-at-the-trebia",
+    "trebia-ambush-laid",
     "trebia-battle",
+    "trebia-wings-and-ambush",
+    "allied-prisoners-sent-home-218",
+    "romans-winter-in-placentia-and-cremona",
+    "rome-hears-of-the-trebia",
+    "hannibals-winter-raids",
     "elephants-die-in-winter",
-    "hannibal-in-disguise"
+    "hannibal-in-disguise",
+    "storm-on-the-apennines",
+    "drawn-battle-near-placentia"
   ],
   "threads": [
     "elephants",
@@ -27,15 +39,41 @@
       ]
     }
   ],
-  "gaps": [
-    "Sempronius's march from Sicily and the Roman command: no facts yet (Polybius 3.68-3.71 are in the library)"
-  ],
   "seen": {
     "outline": [
+      "allies-freed-in-winter-quarters",
+      "carthaginians-warm-and-fed",
       "elephants-die-after-trebia",
+      "gauls-by-the-trebia-raided",
+      "goldsworthy-scipio-advice-doubted",
+      "goldsworthy-sempronius-reasonable",
+      "goldsworthy-trebia-odds",
+      "goldsworthy-winter-battle-invented",
       "hannibal-disguises",
+      "hannibal-holds-his-men-back",
+      "hannibal-wants-battle-at-the-trebia",
+      "livy-drawn-battle-near-placentia",
+      "livy-elephants-after-the-trebia",
+      "livy-hannibal-wounded-near-placentia",
+      "livy-romans-to-placentia-and-cremona",
+      "livy-sempronius-by-sea",
+      "livy-storm-on-the-apennines",
+      "livy-terror-at-rome-after-the-trebia",
+      "livy-trebia-roman-numbers",
+      "livy-velites-turn-the-elephants",
+      "livy-victumulae-sacked",
+      "mago-hidden-by-the-stream",
+      "numidians-lure-the-romans-out",
+      "polybius-sempronius-forty-days",
+      "polybius-trebia-roman-numbers",
+      "scipio-advises-against-battle",
+      "sempronius-blames-the-storm",
+      "sempronius-joins-scipio",
+      "sempronius-wants-the-glory",
       "trebia-mid-winter",
-      "trebia-rout"
+      "trebia-punic-numbers",
+      "trebia-rout",
+      "trebia-wings-break"
     ]
   }
 }
