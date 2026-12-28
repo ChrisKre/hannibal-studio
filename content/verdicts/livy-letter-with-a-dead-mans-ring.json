@@ -1,0 +1,9 @@
+{
+  "fact": "livy-letter-with-a-dead-mans-ring",
+  "hash": "7315cc64e7d789ceb3d026f9e9cdc5358799d30bd03cb4f81468e8567f4b9f4f",
+  "verdict": "supported",
+  "reason": "Livy 27.28 [1], [4]-[5] and [9]-[12] give the burial, the ring, the letter, the warning, the some six hundred deserters, the portcullis and the attack.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

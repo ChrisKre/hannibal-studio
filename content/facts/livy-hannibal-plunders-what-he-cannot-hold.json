@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says many peoples of Italy turned away from Hannibal, because the Romans had besieged Capua more stubbornly than he had defended it; he could not garrison every town without splitting his army into many small parts, so he plundered what he could not protect, and that turned others away as well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-38",
+      "words": "multorum Italiae populorum animos averterat"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "in multas parvasque partis carpere exercitum"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "ad spolianda quae tueri nequibat"
+    },
+    {
+      "source": "livy-latin-26-38",
+      "words": "Capua pertinacius oppugnata ab Romanis quam defensa ab se"
+    }
+  ],
+  "hook": "What Hannibal cannot protect, he plunders",
+  "status": "compared",
+  "compared": {
+    "hash": "fe33ce5cf6b786228d4898c110563e39098680e64f2bbb790258857c9dc90380"
+  }
+}

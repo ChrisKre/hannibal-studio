@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Marcellus scolded his beaten men so harshly that his speech hurt more than the lost battle; he had barley given to the cohorts that had lost their standards, made their centurions stand with drawn swords and no belts, and ordered everyone out to fight again the day after",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-13",
+      "words": "contionem adeo saevam atque acerbam"
+    },
+    {
+      "source": "livy-latin-27-13",
+      "words": "quae signa amiserant hordeum dari iussit"
+    },
+    {
+      "source": "livy-latin-27-13",
+      "words": "destrictis gladiis discinctos destituit"
+    }
+  ],
+  "hook": "Barley for the cohorts that lost their standards",
+  "status": "compared",
+  "compared": {
+    "hash": "b4f13e7b080b9516276cf02796e31608495a902159464440c5ba5429ee381cee"
+  }
+}

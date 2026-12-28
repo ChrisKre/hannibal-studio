@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the Romans climbed the slope at Baecula under a hail of missiles and threw back the stones that lay everywhere, camp servants among the soldiers; about eight thousand of the enemy were killed",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-18",
+      "words": "telorum primo omnis generis vis ingens effusa in eos est"
+    },
+    {
+      "source": "livy-latin-27-18",
+      "words": "ipsi contra saxa quae locus strata passim"
+    },
+    {
+      "source": "livy-latin-27-18",
+      "words": "turba calonum inmixta armatis"
+    },
+    {
+      "source": "livy-latin-27-18",
+      "words": "caesa igitur ad octo milia hominum"
+    }
+  ],
+  "hook": "Even the camp servants throw stones",
+  "status": "compared",
+  "compared": {
+    "hash": "745ef61b21b920bf50141dee597dceeb658686f4d9aa3e54c79fa4d862e0977e"
+  }
+}

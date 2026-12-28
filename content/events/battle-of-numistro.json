@@ -1,0 +1,23 @@
+{
+  "title": "Marcellus and Hannibal fight at Numistro",
+  "facts": [
+    "livy-marcellus-stays-on-hannibals-heels"
+  ],
+  "who": [
+    "marcellus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-burns-herdonea"
+  ],
+  "before": [
+    "twelve-colonies-refuse"
+  ]
+}

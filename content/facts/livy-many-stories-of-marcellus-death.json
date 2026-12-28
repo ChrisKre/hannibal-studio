@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the writers differ so much on Marcellus' death that he will not tell all versions; Coelius alone gave three, one from hearsay, one from the funeral speech by the son, who had been there, and one from his own inquiry",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-27-27",
+      "words": "quae de Marcelli morte variant auctores"
+    },
+    {
+      "source": "livy-latin-27-27",
+      "words": "Coelius triplicem gestae rei commemorationem"
+    },
+    {
+      "source": "livy-latin-27-27",
+      "words": "alteram scriptam in laudatione fili"
+    }
+  ],
+  "hook": "One writer, three stories of how Marcellus died",
+  "status": "compared",
+  "compared": {
+    "hash": "c8957c5283773522896a007731a89920232656dce72418ebf056a3992603d06d"
+  }
+}

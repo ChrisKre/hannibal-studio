@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-plunders-what-he-cannot-hold",
+  "hash": "177f7b36849e5510de274668c59edf697d25e6aaca64bf83db3d7705704eaaa7",
+  "verdict": "supported",
+  "reason": "Livy 26.38 [1]-[4] says each part, including that others besides the victims were turned away.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

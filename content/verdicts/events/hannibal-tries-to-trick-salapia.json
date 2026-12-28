@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-tries-to-trick-salapia",
+  "hash": "12717dfac7204a08271eb7cf4ae06b5a3496b8ace3b495368b1fccb2f0497898",
+  "verdict": "supported",
+  "reason": "Livy 27.28 [5]-[13] names Salapia and tells the trick; 208 BC is marked guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

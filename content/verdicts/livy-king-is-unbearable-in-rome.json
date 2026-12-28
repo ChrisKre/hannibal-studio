@@ -1,0 +1,8 @@
+{
+  "fact": "livy-king-is-unbearable-in-rome",
+  "hash": "d885e3180064d22d87dff09eb0c681f3e0d1ce00378e134864499acde444257a",
+  "verdict": "supported",
+  "reason": "27.19 [3]-[5] says all of it, and the hook renders \"regium nomen ... Romae intolerabile esse\" (reported speech in Livy).",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

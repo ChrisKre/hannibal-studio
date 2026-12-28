@@ -1,0 +1,8 @@
+{
+  "fact": "livy-birds-save-fabius",
+  "hash": "2f0e44a47d17c64511bf90f46d46cbfa3e5b8e036c0ec46435a5a3a412b56a4a",
+  "verdict": "supported",
+  "reason": "27.16 [12]-[16] says every step; it places the ambush \"haud procul Metaponto\", which fits \"on the way\".",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

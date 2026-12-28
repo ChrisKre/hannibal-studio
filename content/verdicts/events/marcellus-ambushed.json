@@ -1,8 +1,8 @@
 {
   "event": "marcellus-ambushed",
-  "hash": "949de27a0d0ed9f78c62c5a22509fd22a9dbdf3bff622616b136719903e93f56",
+  "hash": "d013e64062219830adc39210ebd96b9bda241a83ec1fb031d7ece5f2f65a870a",
   "verdict": "supported",
-  "reason": "Polybius 10.32 gives the ambush and the death of Marcellus. The event names no place, and the guessed date of 208 is not contradicted.",
+  "reason": "Polybius 10.32 and Livy 27.26-27 both tell of the ambush and his death, and nothing contradicts the guessed 208.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

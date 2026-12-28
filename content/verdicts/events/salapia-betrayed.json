@@ -1,8 +1,8 @@
 {
   "event": "salapia-betrayed",
-  "hash": "ef7cf275fc037f9d5379a7c2dd23f20f262f975bc5dfbbba8e01ec971e548783",
+  "hash": "53494375abdd2aecd65e08996ee4543ed0a748b4dbfc7250afdf372c16901e10",
   "verdict": "supported",
-  "reason": "26.38 [11]-[13] gives the handing over of Salapia and its Numidians to Marcellus; the date is marked guessed and nothing contradicts it.",
+  "reason": "Livy 26.38 [6]-[13] tells of the handover of Salapia and its 500 Numidians to Marcellus; 210 BC is marked guessed and nothing in the passage contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

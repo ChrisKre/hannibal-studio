@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says both consuls rode out with only 220 horsemen to look at a wooded hill between the camps, where Hannibal had hidden Numidians; the Etruscans fled, forty men of Fregellae fought on, Marcellus was killed by a lance and Crispinus wounded; Marcellus was over sixty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-27-26",
+      "words": "tumulus erat silvestris inter Punica et Romana castra"
+    },
+    {
+      "source": "livy-latin-27-26",
+      "words": "cum equitibus ducentis viginti, ex quibus quadraginta Fregellani, ceteri Etrusci erant"
+    },
+    {
+      "source": "livy-latin-27-27",
+      "words": "deserti ab Etruscis Fregellani"
+    },
+    {
+      "source": "livy-latin-27-27",
+      "words": "Marcellum etiam transfixum lancea"
+    },
+    {
+      "source": "livy-latin-27-27",
+      "words": "maior sexaginta annis erat"
+    }
+  ],
+  "hook": "Two consuls ride to a hill with 220 horsemen",
+  "status": "compared",
+  "compared": {
+    "hash": "e37c46111d788d863c3a3e82bb51dbd617fab2c37286ffa33945df66ac3c4f92"
+  }
+}

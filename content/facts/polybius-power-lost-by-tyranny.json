@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says the Carthaginians treated the Iberians as tyrants would once the Scipio brothers were dead, and so made enemies of their subjects; he holds that those keep power best who keep to the conduct by which they gained it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-36",
+      "words": "imagining that Iberia was their own without dispute, they began treating the natives tyrannically"
+    },
+    {
+      "source": "polybius-shuckburgh-10-36",
+      "words": "they keep empire best, who best maintain the same principles in virtue of which they gained it"
+    }
+  ],
+  "hook": "Carthage wins Spain and then treats it badly",
+  "status": "compared",
+  "compared": {
+    "hash": "76ae5b954ea166643fda049670b490a87924bac5e4c13db10d4e03671e613284"
+  }
+}

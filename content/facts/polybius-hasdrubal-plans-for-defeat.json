@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hasdrubal, left by his Iberian allies and at odds with the other generals, resolved to fight Scipio; if he lost, he would go with the survivors into Gaul, gather men there and march to Italy to share his brother Hannibal's fortune",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-10-37",
+      "words": "the opposition and feud between himself and the other commanders"
+    },
+    {
+      "source": "polybius-shuckburgh-10-37",
+      "words": "he would retreat with those that survived into Gaul"
+    },
+    {
+      "source": "polybius-shuckburgh-10-37",
+      "words": "take his share in the same fortune as his brother Hannibal"
+    }
+  ],
+  "hook": "Before the battle, Hasdrubal plans what to do if he loses",
+  "status": "compared",
+  "compared": {
+    "hash": "625eda4b72211ac4a812816a6d65ee1d2a2d42a538a22cf73589b18c776a6d8a"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fact": "livy-ship-fight-near-tarentum",
+  "hash": "5bea03d4bde16b3434ce44e983ed31b147db4cf9efb226fdd185dd862b165318",
+  "verdict": "supported",
+  "reason": "Livy 26.39 [1]-[6] gives the supply for the citadel, the some twenty ships, the equal Tarentine number and the fifteen miles; [15]-[18] give Nico, the spear and the scattered flight.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}
