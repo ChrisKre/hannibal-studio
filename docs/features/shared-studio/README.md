@@ -25,13 +25,14 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 | File | What it holds |
 |---|---|
 | `NAME/index.ts` | What an entry in a scene file says, when it is refused, what shows at a given second, its place in the catalogue, its German name, its canvas |
-| `NAME/draw.ts` | Its picture |
+| `NAME/draw.ts` | Its picture, when it is drawn over the map: arrows, flashes |
+| `NAME/ground.ts` | What it puts on the ground, when it stands there: smoke. The renderer lights it and hides it behind hills |
 | `kit.ts` | The contract each folder keeps, field by field |
-| `index.ts`, `draw.ts` | The list: one line each for every effect, in the order they are drawn |
+| `index.ts`, and `draw.ts` or `ground.ts` | The list: one line each for every effect, in the order they are drawn |
 
-**To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. An effect draws in the picture's plane, over the map; what stands on the ground or is lit by it (troops, camps, fire) still belongs to the renderer.
+**To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops, camps and fire still belong to the renderer.
 
-In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`).
+In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
 
 ## Settings of a series
 
