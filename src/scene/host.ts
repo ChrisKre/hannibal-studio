@@ -856,6 +856,22 @@ const laneOf = (p: Lane["p"], wide: number): Lane => {
   for (let i = 1; i < at.length; i++) s.push(s[i - 1]! + Math.hypot(at[i]![0] - at[i - 1]![0], at[i]![1] - at[i - 1]![1]));
   return { p, s };
 };
+/** A way that would lead through a city gets a corner beside it, on the side it passes anyway. */
+const besideCities = (p: Lane["p"], halt: Halt, wide: number): Lane["p"] =>
+  p.flatMap((to, i) => {
+    if (!i) return [to];
+    const [a, b] = [p[i - 1]!, to].map(({ m, q }): Pair => [halt.at[0] + m[0] + q[0] * wide, halt.at[1] + m[1] + q[1] * wide]) as [Pair, Pair];
+    const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+    const long = Math.hypot(dx, dy);
+    const corners = halt.cities.flatMap((c) => {
+      const along = ((c.x - a[0]) * dx + (c.y - a[1]) * dy) / long;
+      const off = ((a[0] - c.x) * dy - (a[1] - c.y) * dx) / long;
+      if (!(along > 0 && along < long && Math.abs(off) < 1.3 * c.reach)) return [];
+      const side = (off < 0 ? -1.5 : 1.5) * c.reach;
+      return [{ along, m: [c.x + (side * dy) / long - halt.at[0], c.y - (side * dx) / long - halt.at[1]] as Pair, q: [0, 0] as Pair }];
+    });
+    return [...corners.sort((x, y) => x.along - y.along).map(({ m, q }) => ({ m, q })), to];
+  });
 const onLane = ({ p, s }: Lane, d: number, wide: number): Pair => {
   let i = 1;
   while (i < s.length - 1 && d > s[i]!) i++;
@@ -887,6 +903,7 @@ function filed(p: Part, k: number, step: number, on: Footing): Filed | null {
   const { leg, gaits } = l;
   const [end, wide, [near, far]] = [leg.s.at(-1)!, leg.wide, leg.ends];
   const [a, b] = [p.halts[k]!.forms.at(-1)!.slots, p.halts[k + 1]!.forms[0]!.slots];
+  const [p0, p1] = [p.halts[k]!, p.halts[k + 1]!];
   const corners = (q: Slot): Lane["p"] => [q.turn!, q.row!, [0, 0] as Pair].map(([x, y]) => ({ m: [0, 0], q: [q.x + x, q.y + y] }));
   /** The point of the road `d` metres along, in his file, seen from a halt. */
   const road = (d: number, lane: number, from: Pair): Lane["p"][number] => {
@@ -898,11 +915,12 @@ function filed(p: Part, k: number, step: number, on: Footing): Filed | null {
     const [from, gate] = [a.get(id), road(join, m.lane, p.halts[k]!.at)];
     if (!from) return laneOf([gate, gate], near);
     const [slot, row, street] = corners(from).reverse() as [Lane["p"][number], Lane["p"][number], Lane["p"][number]];
-    if (!join) return laneOf([slot, row, street, gate], near);
+    const way = (l: Lane["p"]) => laneOf(besideCities(l, p0, near), near);
+    if (!join) return way([slot, row, street, gate]);
     // Where water lies between, they go by the gate after all.
     const [x, y] = [row.q[0] * near, row.q[1] * near];
     const dry = Array.from({ length: 13 }, (_, i) => i / 12).every((u) => on.shore(p.halts[k]!.at[0] + mix(x, gate.m[0], u), p.halts[k]!.at[1] + mix(y, gate.m[1], u)) > 0);
-    return laneOf(dry ? [slot, row, gate] : [slot, row, road(0, m.lane, p.halts[k]!.at), road(join / 2, m.lane, p.halts[k]!.at), gate], near);
+    return way(dry ? [slot, row, gate] : [slot, row, road(0, m.lane, p.halts[k]!.at), road(join / 2, m.lane, p.halts[k]!.at), gate]);
   };
   const v = Math.max(leg.v, SLOW * wide);
   let until = 0;
@@ -921,7 +939,7 @@ function filed(p: Part, k: number, step: number, on: Footing): Filed | null {
     // He turns off the road where his row lies, so nobody walks to the gate and back again.
     const off = Math.max(0.5 * end, end - (to ? Math.hypot(to.x + to.turn![0], to.y + to.turn![1]) * far : 0));
     const turn = road(off, m.lane, p.halts[k + 1]!.at);
-    men.set(id, { out: leave(id, m, join), into: laneOf(to ? [turn, ...corners(to).slice(1)] : [turn, turn], far), off });
+    men.set(id, { out: leave(id, m, join), into: laneOf(to ? besideCities([turn, ...corners(to).slice(1)], p1, far) : [turn, turn], far), off });
   }
   return (l.filed = { v, until, join, lead, men });
 }
