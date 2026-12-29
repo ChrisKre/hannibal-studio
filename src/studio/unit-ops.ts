@@ -3,7 +3,7 @@
  * one pull or one choice makes, so that undo takes it back whole. The agent writes the same operations. Pure, no DOM.
  */
 import type { Battle, BattleStep } from "../scene/battle.ts";
-import type { End } from "../scene/encounter.ts";
+import type { End, Meet } from "../scene/encounter.ts";
 import type { Bends } from "../scene/lead.ts";
 import { beatTimeOf } from "../scene/keys.ts";
 import { type Pair, type Scene, timeOf } from "../scene/model.ts";
@@ -89,6 +89,21 @@ export function endOps(s: Scene, scene: string, battle: number, units: string[],
   });
   return [...ops, { op: "add", scene, target: path(battle, "ends"), value: { units, at, how, why } }];
 }
+/**
+ * They go at a foe. `way` is what is left of the march that led to him, or null for one that goes with it: its last stretch
+ * is the attack. A battle of the old kind gets its first version, because only those know who meets whom.
+ */
+export function meetOps(s: Scene, scene: string, battle: number, m: Pick<Meet, "units" | "on" | "from">, contact: number, why: string, way?: { step: number; points: Pair[] }): Op[] {
+  const b = s.file.battles[battle]!;
+  const march: Op[] = !way ? [] : way.points.length ? wayOps(s, scene, battle, way.step, way.points) : [{ op: "remove", scene, target: path(battle, "steps", way.step) }];
+  return [
+    ...(b.version === undefined ? [{ op: "set", scene, target: path(battle), field: "version", value: 1 } as Op] : []),
+    ...march,
+    { op: "add", scene, target: path(battle, "meet"), value: { units: m.units, on: m.on, ...(m.from ? { from: m.from } : {}), contact: beatTimeOf(contact, s.beats), why } },
+  ];
+}
+export const versionOps = (scene: string, battle: number, version: number): Op[] => [{ op: "set", scene, target: path(battle), field: "version", value: version }];
+
 /** It gives ground (or gains it, below 0) by so many block lengths. */
 export const giveOps = (s: Scene, scene: string, battle: number, units: string[], t: number, lengths: number, why: string): Op[] => [{ op: "add", scene, target: path(battle, "steps"), value: { at: beatTimeOf(t, s.beats), units, do: "give", lengths, until: beatTimeOf(Math.min(t + 8, endOf(s, battle)), s.beats), why } }];
 const endOf = (s: Scene, battle: number) => (s.file.battles[battle]!.until === undefined ? s.seconds : timeOf(s.file.battles[battle]!.until!, s.beats));

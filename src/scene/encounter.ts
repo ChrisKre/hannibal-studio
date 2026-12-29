@@ -21,6 +21,8 @@ export interface Meet {
   pace?: "walk" | "charge";
   /** Horse usually rides off, gathers and strikes again. True where a fact says that it stayed, as at Cannae. */
   stays?: true;
+  /** Why the owner has it so, where he made it by hand. */
+  why?: string;
   locked?: boolean;
 }
 export interface End {
@@ -297,18 +299,33 @@ export function ordered(s: Scene, b: Battle, runs: Runs = []): Film {
   const sooner = b.meet.map(() => 0);
   const end = Math.max(...b.meet.map((m) => time(m.contact))) + 3;
   let made = stepsOf(s, b, sooner);
-  for (let round = 0; round < 4; round++) {
+  // Every try: how much sooner each meeting set off, and how late it touched.
+  const tries: { sooner: number[]; late: number[]; made: typeof made }[] = [];
+  const worst = (late: number[]) => Math.max(...late.map(Math.abs));
+  for (let round = 0; round < 8; round++) {
     const film = workOut(s, { ...b, steps: made.steps }, end, runs);
     const late = b.meet.map((m) => {
       const t = touchOf(film, m);
       return t === Infinity ? 3 : t - time(m.contact);
     });
-    if (late.every((d) => Math.abs(d) < 0.3)) break;
-    late.forEach((d, i) => (sooner[i]! += d));
+    tries.push({ sooner: [...sooner], late, made });
+    if (worst(late) < 0.3 || (round >= 3 && worst(late) < 1.5)) break;
+    late.forEach((d, i) => {
+      // After a few rounds without an end: half way between who came too early and who came too late.
+      const [early, tardy] = [tries.filter((q) => q.late[i]! < 0).map((q) => q.sooner[i]!), tries.filter((q) => q.late[i]! > 0).map((q) => q.sooner[i]!)];
+      if (round < 3 || Math.abs(d) < 0.3 || !early.length || !tardy.length) sooner[i]! += d;
+      else sooner[i] = (Math.min(...early) + Math.max(...tardy)) / 2;
+    });
     const next = stepsOf(s, b, sooner);
-    // Who cannot set off any sooner stays late, and is named below.
-    if (JSON.stringify(next.steps) === JSON.stringify(made.steps)) break;
+    // Who cannot set off any sooner stays late, and is named below. Who came too early waits longer in the next round.
+    if (JSON.stringify(next.steps) === JSON.stringify(made.steps) && late.every((d) => d > -0.3)) break;
     made = next;
+  }
+  // None was near enough: the nearest counts.
+  if (worst(tries.at(-1)!.late) >= 0.3) {
+    const best = tries.reduce((p, q) => (worst(q.late) < worst(p.late) ? q : p));
+    made = best.made;
+    best.sooner.forEach((d, i) => (sooner[i] = d));
   }
   let film = workOut(s, { ...b, steps: made.steps }, Infinity, runs);
   // As many fall as the order says, whatever the version: who found no foe any more falls in the first bout.

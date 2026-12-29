@@ -29,6 +29,7 @@ import { mountDeeds } from "./editor-deeds.ts";
 import { mountArmies } from "./editor-army.ts";
 import { mountUnits, UNIT, unitAt } from "./editor-units.ts";
 import { CSS } from "./editor-style.ts";
+import { mountVersions } from "./editor-versions.ts";
 import { filmWorker } from "./films.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
@@ -37,6 +38,7 @@ import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
 import { DEED, km, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
+import { versionOps } from "../studio/unit-ops.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
 interface Checks {
@@ -187,13 +189,13 @@ export async function main(): Promise<void> {
   };
   const handHooks = {
     ...unitHooks,
-    idle: () => !playing && !other && !working && tool === "select",
+    idle: () => !playing && !other && !versions.on() && !working && tool === "select",
     px: (p: [number, number]) => assets.blocks.px(p).map((v) => v / dense()) as [number, number],
     ground: ([x, y]: [number, number]) => assets.blocks.ground(x * dense(), y * dense()),
     mpu: () => (view ?? momentOf(scene, t).view).mpu,
     say: (what: string | null) => say("change", what, "bad"),
   };
-  const units = mountUnits(wrap, { ...handHooks, picked });
+  const units = mountUnits(wrap, { ...handHooks, picked, nameOf: (target) => nameOf(target), why: (question) => askWhy(question) });
   /** An army of the campaign map by its target: its men and its commander are one thing (editor-army.ts). */
   const armyId = (target: string | null) => (assets.blocks.map && target?.startsWith("groups/") && armyOf(scene, target.slice(7)) ? target.slice(7) : null);
   /** Things the owner was asked about since the page opened: once is enough. */
@@ -211,7 +213,23 @@ export async function main(): Promise<void> {
       return extra as Op[] | null;
     },
   });
-  const deeds = mountDeeds({ ...unitHooks, why: (question) => askWhy(question), seek: (s) => seek(s) });
+  const deeds = mountDeeds({ ...unitHooks, why: (question) => askWhy(question), seek: (s) => seek(s), nameOf: (target) => nameOf(target), versions: (battle) => void versions.show(battle) });
+  const versions = mountVersions(wrap, {
+    scene: async (battle, version) => {
+      const file = (await (await fetch(`/content/scenes/${name}.json`)).json()) as SceneFile;
+      file.battles![battle]!.version = version;
+      return (await loadScene(name, look, file)).scene;
+    },
+    assets: () => assets,
+    now: () => scene,
+    time: () => t,
+    view: () => view,
+    shape: () => canvas.width / canvas.height,
+    take: (battle, version) => act("/session/apply", { ops: versionOps(name, battle, version), note: `Fassung ${version}` }),
+    seek: (s) => seek(s),
+    redraw: () => redraw(),
+    reason: (e) => reason(e),
+  });
   wrap.append(pins, el("div", { id: "view" }, pill, toFilm), hint, tip, notices);
   const stageBox = el("div", { id: "stage" }, wrap);
 
@@ -499,6 +517,7 @@ export async function main(): Promise<void> {
       if (o.fields.blocks) rows.push(["Größe", `${o.fields.blocks} Blöcke. Das ist keine Zahl von Menschen`]);
     }
     if (hand) rows.push(...hand.rows);
+    if (o.layer === "battles") rows.push(...deeds.versionRow(Number(o.target.split("/")[1])));
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
     const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };
     const often = o.times.filter((w) => TIMES[w.field]);
@@ -856,8 +875,9 @@ export async function main(): Promise<void> {
     const m = momentOf(drawn(), t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     const v = view ?? m.view;
-    drawFrame(ctx, assets, drawn(), m, scale, v);
-    if (!playing) ring(m, scale, v);
+    if (versions.on()) versions.draw();
+    else drawFrame(ctx, assets, drawn(), m, scale, v);
+    if (!playing && !versions.on()) ring(m, scale, v);
     showPins(v);
     units.draw();
     armies.draw();
@@ -1020,6 +1040,7 @@ export async function main(): Promise<void> {
     }
     if (mine !== loading) return;
     say("load", null);
+    versions.end();
     ({ scene, assets, script } = next);
     saysSlow();
     other = null;
@@ -1165,6 +1186,7 @@ export async function main(): Promise<void> {
   };
   const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
     changes.end();
+    versions.end();
     if (working && path === "/session/apply") {
       say("change", "Das Gefecht wird noch berechnet. Einen Moment, dann noch einmal.", "bad");
       return undefined;
@@ -1322,6 +1344,7 @@ export async function main(): Promise<void> {
     note: () => use("note"),
     look: () => setFree(!view),
     none: () => {
+      if (versions.on()) return versions.end();
       if (other) return changes.end();
       if (tool === "note") return use("select");
       notes.stop();

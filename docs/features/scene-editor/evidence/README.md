@@ -13,6 +13,9 @@ The tests exist for each part. **What is missing is the proof that counts: no re
 | One whole correction works: a unit in a fight found and clicked, a sentence replayed, a note sent and answered, before and after compared, the change refused, handed in with a reason | `tests/editor.test.ts`, in Chrome, on an invented scene | ✔ |
 | A unit is pulled, turned and widened, a way moved and drawn, a bar pulled, the bends chosen, a flight set with its reason; each is one step, and one undo takes it back | `tests/editor-units.test.ts`, the last one in Chrome, on an invented scene | ✔ |
 | Each deed names the line of the file it follows from; units in one another and a flight without a reason are named, in German | `tests/editor-units.test.ts` | ✔ |
+| A way that ends on a foe becomes an attack that touches within half a second of what was said when it goes straight, within 1.5 when it takes a bend; three versions are compared and one is taken; one undo each | `tests/editor-fights.test.ts`, the last one in Chrome, on an invented scene | ✔ |
+| Who marches past his foe comes back | `tests/editor-fights.test.ts` | ✔ |
+| The same on the real landing at the Rhône, 1600 × 900: its attack taken out, then made again by hand with three units | Tried by a script on 29 December. The three versions were there after about 23 seconds | ✔ without page errors |
 | A fight worked out beside the page, or on from an earlier one, is the same fight | `tests/editor-units.test.ts` | ✔ |
 | The handles on a real fight: `am-ufer` in `rhone-uebergang`, 1920 × 950 | Tried by a script on 28 December: turn, widen, a way through the river refused, a way for one unit and for three with a bend, taken back | ✔ without page errors |
 | An army on the campaign map is clicked on a man, moved, its way bent, its march retimed on the timeline, sent off with a reason, the march deleted; order and commander change | `tests/editor-army.test.ts`, the last one in Chrome, on an invented scene | ✔ |
@@ -38,7 +41,7 @@ Drawing without a graphics card adds several seconds. The page stays usable mean
 
 ## The pictures
 
-`today.jpg` and `before-after.jpg`: the studio in Chrome in the cloud, 28 December 2026, scene `rhone-uebergang`, a copy made for the trial; the note and the agent's change in them are pretended. `path.jpg`: the same scene, a trial, nothing of it is in the film. `army.jpg`: the scene `rhone-uebergang-karte`, a trial too.
+`today.jpg` and `before-after.jpg`: the studio in Chrome in the cloud, 28 December 2026, scene `rhone-uebergang`, a copy made for the trial; the note and the agent's change in them are pretended. `path.jpg`: the same scene, a trial, nothing of it is in the film. `fight.jpg` and `versions.jpg`: the same scene on 29 December, a trial too. `army.jpg`: the scene `rhone-uebergang-karte`, a trial too.
 
 **Tried in the wireframe,** by a script in Chrome and by the owner in the browser: selecting, bars, notes, a path, its manoeuvre per section, the encounter, comparing three versions, undo. **What the owner said on 28 December:** "That's the right direction!"; path movement "works good"; the change into the fight must be smoother and the curves were clunky, which led to the menu.
 
@@ -47,7 +50,7 @@ Drawing without a graphics card adds several seconds. The page stays usable mean
 ## Make it again
 
 ```
-node --test tests/editor.test.ts tests/editor-units.test.ts tests/editor-army.test.ts tests/studio.test.ts tests/studio-ops.test.ts tests/studio-takes.test.ts tests/studio-tools.test.ts tests/studio-corrections.test.ts    # needs Chrome
+node --test tests/editor.test.ts tests/editor-units.test.ts tests/editor-fights.test.ts tests/editor-army.test.ts tests/studio.test.ts tests/studio-ops.test.ts tests/studio-takes.test.ts tests/studio-tools.test.ts tests/studio-corrections.test.ts    # needs Chrome
 npm run studio                                  # the page itself; needs the built stages
 ```
 

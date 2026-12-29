@@ -248,6 +248,8 @@ interface Unit {
   end: number | null;
   /** Which side of its foe it goes at, and whether it has come round to that side. */
   edge?: Side | undefined;
+  /** It came past the front of its foe and goes round for him once more. */
+  past?: boolean;
   round?: boolean;
   /** Since when a foe is at its own side or rear. */
   sided?: number;
@@ -676,7 +678,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           flank = [s, sideAt(s)];
         }
         u.edge = foe.trail ? undefined : q.side;
-        u.round = false;
+        [u.round, u.past] = [false, false];
         // Its foe is behind it: about on the spot, not round in a wide bend.
         if (free && u.lead && !u.lead.l.joint && Math.abs(wrap(headingTo(foe.x - u.x, foe.y - u.y) - u.h)) > 1.95) [u.lead, u.settle] = [undefined, undefined];
         [u.on, u.met, u.path, u.pace] = [{ u: foe, side: !flank && same.length > 1 ? (k - (same.length - 1) / 2) * wide * 1.08 : 0, ...(flank ? { flank } : {}) }, Infinity, [], tempoOf(u)[q.pace ?? "walk"]];
@@ -878,7 +880,7 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
           const { walk, charge } = tempoOf(u);
           // Far enough off on that side it can come in square without going round.
           if (u.edge && out > 6 * L && out > 1.2 * Math.abs(beside)) u.round = true;
-          if (u.edge && !u.round) {
+          if ((u.edge || u.past) && !u.round) {
             // Not through its foe: round his corner first, to a place from which it can come in square.
             const stage: Pair = [goal[0] + f[0] * 8 * L, goal[1] + f[1] * 8 * L];
             const clear = l.half + 0.5 * Math.max(foe.files.length * foe.gap[1], Math.max(...foe.files.map((x) => x.length)) * foe.gap[0]) + 2 * L;
@@ -887,7 +889,10 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
             l.onto = undefined;
             l.way = behindHim ? [[goal[0] + f[0] * 3 * L + r[0] * corner, goal[1] + f[1] * 3 * L + r[1] * corner], stage] : [stage];
             l.pace = u.pace;
-            if (Math.hypot(stage[0] - l.x, stage[1] - l.y) < 4 * L || (Math.abs(beside) < 2 * L && out > 3 * L)) u.round = true;
+            if (Math.hypot(stage[0] - l.x, stage[1] - l.y) < 4 * L || (Math.abs(beside) < 2 * L && out > 3 * L)) {
+              u.round = true;
+              if (u.past) release(u), setOff([u], [goal], null, u.pace);
+            }
           } else {
             [l.way, l.onto] = [[goal], { to: goal, h: fh + Math.PI }];
             l.pace = u.pace > walk ? u.pace : walk + (charge - walk) * gentle((5.5 * L - out) / (2.5 * L));
@@ -901,7 +906,11 @@ export function workOut(s: Scene, b: Battle, stop = Infinity, runs: Runs = []): 
                 release(v);
               }
             // It came past him: once more round to his side.
-            else if (out < -2 * L) u.edge ? (u.round = false) : (release(u), setOff([u], [goal], null, u.pace));
+            else if (out < -2 * L) {
+              // Once more to the place in front of him: it turns about, and does not circle.
+              u.round = false;
+              if (!u.edge) (u.past = true), release(u), setOff([u], [[goal[0] + f[0] * 8 * L, goal[1] + f[1] * 8 * L]], null, u.pace);
+            }
           }
           if (foe.broke < Infinity && u.on) (u.on = null), release(u);
           continue;

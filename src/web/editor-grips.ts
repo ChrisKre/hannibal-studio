@@ -23,6 +23,7 @@ export const headingOf = (from: Pair, to: Pair) => Math.atan2(-(to[1] - from[1])
 const CSS = `
 .hand{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .hand .ghost{fill:#ffd27a55;stroke:#ffd27a;stroke-width:1}
+.hand .ghost.foe{fill:#ff6a4a66;stroke:#ff6a4a;stroke-width:2}
 .hand .way{fill:none;stroke:#1b120acc;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
 .hand .way.top{stroke:#ffd23a;stroke-width:3}
 .hand .way.top.later{stroke-dasharray:7 6}
@@ -128,8 +129,8 @@ export function mountGrips(wrap: HTMLElement, name: string, hooks: GripHooks, pa
       shape("polyline", "way", q);
       shape("polyline", `way top ${cls}`, q);
     },
-    polygons: (list: Pair[][]) => {
-      for (const p of list) shape("polygon", "ghost", p.map(hooks.px));
+    polygons: (list: Pair[][], cls = "ghost") => {
+      for (const p of list) shape("polygon", cls, p.map(hooks.px));
     },
     /** Takes the drawing away; the grips stay while one of them is pulled. */
     wipe: (keep = false) => {

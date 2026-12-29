@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | Two of three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; on the campaign map you do the same with whole armies. **No real scene has been corrected with it from start to finish yet.** Making a fight by ending a path on the enemy is not built |
+| **State** | All three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; you end a path on the enemy and get an attack, and pick among versions of a fight. On the campaign map you do the same with whole armies. **No real scene has been corrected with it from start to finish yet.** |
 | **Still open** | [proposal.md](proposal.md): what comes next, in which order, and the questions left |
 | **Decided in** | [decisions](../../decisions.md#the-scene-editor) |
 
@@ -32,6 +32,9 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Send units on a way | Pull the yellow arrow; while you pull you read how far it is and when they arrive. Shift + click takes more units along. Then drag the numbered places; the small dots between them make a bend; a double click takes a place out. Water is refused |
 | Say how they take a bend | "Kurven" at the right, for the whole way or from one of its places on: als Reihe schwenken, hintereinander, Front behalten, jede für sich |
 | Choose what a unit does in a fight, and when | Drag its bar on the timeline, or the bar's ends. At the right: weichen, vorstoßen, zurückziehen, fliehen, delete, another kind of troops, or "Nur diese Einheit für sich" when several do it together |
+| Let units attack | Pull the yellow arrow, or the last place of their way, onto an enemy. He turns red, and you read who is struck, from which side and when they touch. Several units take the enemies who stand in one line. Let go, and say in one sentence why it happened |
+| Change an attack | In the fight, at the right: from which side, when they touch, how it ends. Who loses is yours to say: choose him, go to the second and press "Fliehen" or "Zurückziehen" |
+| See the same fight in another version | "Fassung" at the right: "Andere" takes the next one; "Drei vergleichen" shows three side by side while the film plays, and "Diese nehmen" keeps one |
 | Move an army on the campaign map | Click the commander or one of his men: they are one thing. Where the army halts, drag it; the march there and the march away go along |
 | Change its march, or send it on a new one | While it marches, drag the numbered places; the small dots between them make a bend; a double click takes a place out. Where it halts, pull the yellow arrow. While you pull you read how far it is and whether that is too fast for the eye. The sea is refused, rivers are not |
 | Say when an army leaves and arrives, whether it walks loose or closed, and how large its commander stands | At the right; the march also on the timeline: drag its bar or the bar's ends |
@@ -53,6 +56,14 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 **The same handles in every look.** Whether the troops are drawn as blocks, as a living mass or as men, you pull the same unit and the same path; the yellow shape under your hand is always blocks. A pull changes the fight, never the look.
 
+**An attack.** The side you come from decides which side you strike: his front, his flank or his rear. The march runs into the fight without a halt.
+
+![Three units sent against the enemy, who turns red](evidence/fight.jpg)
+
+**A version changes looks, never the story.** Who meets whom, when they touch, who gives way and how many fall stay the same ([what differs](../encounters/formats.md#who-meets-whom)). Looking at versions changes nothing until you take one.
+
+![Three versions of one fight at the same second](evidence/versions.jpg)
+
 **An army on the campaign map** ([how it looks there](../campaign-map/README.md)).
 
 ![Hannibal's march to the Rhône, one of its places being pulled](evidence/army.jpg)
@@ -65,7 +76,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 
-**What it cannot do yet:** make a new fight or attack, let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
+**What it cannot do yet:** begin a fight between troops that are not yet units of one battle, or on the campaign map; let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
 
@@ -89,6 +100,8 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | What each unit of a fight does, and when | `src/scene/deeds.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
 | Taking hold of a unit: where it stands, its way, which line of the file a deed follows from | `src/scene/unit-hand.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
 | Its handles in the picture, and its panel | `src/web/editor-units.ts`, `editor-deeds.ts`; the steps they make: `src/studio/unit-ops.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| What a way onto an enemy means: whom it strikes, from where, when | `src/scene/foe-hand.ts` | [Units](formats.md#units-of-a-fight-and-their-deeds) |
+| Three versions side by side | `src/web/editor-versions.ts` | [Encounters](../encounters/formats.md#who-meets-whom) |
 | Taking hold of an army on the campaign map: its halts, its ways, whether it is too fast | `src/scene/army-hand.ts`, `pace.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | Its handles and its panel | `src/web/editor-army.ts`; the steps they make: `src/studio/army-ops.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | What the handles of units and armies share | `src/web/editor-grips.ts` | |
