@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { type Pair, resolve, type SceneFile } from "../src/scene/model.ts";
 import { SIGNS, signProblems } from "../src/scene/signs.ts";
-import { addOps, type Draft, idFor, KINDS, kindsFor, missing, NOT_BY_HAND, newDraft, says, spanAt } from "../src/studio/add-ops.ts";
+import { addOps, counts, type Draft, idFor, KINDS, kindsFor, missing, newDraft, says, spanAt } from "../src/studio/add-ops.ts";
 import { handEditProblems } from "../src/studio/evidence.ts";
 import { Studio } from "../src/studio/journal.ts";
 import type { Op } from "../src/studio/ops.ts";
@@ -27,7 +27,8 @@ afterEach(() => {
 const five = Array(9).fill("Wort").join(" ");
 const long = { ...script, beats: [{ ...script.beats[0]!, id: "eins", text: `${five} Ende. ${five} Schluss.`, facts: ["ein-fakt"] }, { ...script.beats[0]!, id: "zwei", text: `${five} ${five} Wort Ende.`, facts: [] }] };
 const file = {
-  ...sceneFile, stage: "campaign", title: "Karte", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "test" }, places: {}, texts: [], groups: [],
+  ...sceneFile, stage: "campaign", title: "Karte", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "test" }, places: {}, texts: [],
+  groups: ["hinten", "vorn"].map((id, i) => ({ id, element: "counter.column", side: "carthage", count: 1, basis: "invented", facts: ["ein-fakt"], keys: [{ at: "eins", line: [[i * 12000 - 6000, 0], [i * 12000 - 6000, 0]], alpha: 1 }] })),
   camera: [{ at: "eins", look: [0, 0], width_km: 60 }],
 } as unknown as SceneFile;
 const scene = (f: SceneFile = file) => resolve(f, long, null);
@@ -47,13 +48,13 @@ const full = (id: string): Draft => {
   const k = kind(id);
   return {
     ...newDraft(k), words: `Etwas ${id}`, facts: k.backing === "none" ? [] : ["ein-fakt"], why: k.place === "way" ? "gewählt" : "",
-    ...(k.place === "way" ? { way: [[0, 0], [5000, 0], [9000, 3000]] as Pair[] } : k.spot ? {} : { on: [100, 200] as Pair }),
-    ...(says(k) ? { source: "Polybios" } : {}), ...(id === "number" ? { number: 12 } : {}), ...(id === "intro" ? { lines: [{ words: "Konsul", fact: "ein-fakt" }, { words: "", fact: "" }] } : {}),
+    ...(k.place === "way" ? { way: [[0, 0], [5000, 0], [9000, 3000]] as Pair[] } : k.place === "pair" ? { between: ["hinten", "vorn"] } : k.spot ? {} : { on: [100, 200] as Pair }),
+    ...(says(k) ? { source: "Polybios" } : {}), ...(counts(k) ? { number: 12 } : {}), ...(id === "intro" ? { lines: [{ words: "Konsul", fact: "ein-fakt" }, { words: "", fact: "" }] } : {}),
   };
 };
 
-test("Every sign can be added, except those named as not by hand; what a kind still needs is said, and complete ones pass the checks", () => {
-  assert.deepEqual(kindsFor(true).filter((k) => k.list === "signs").map((k) => k.id).sort(), SIGNS.filter((s) => !NOT_BY_HAND.includes(s)).sort());
+test("Every sign can be added; what a kind still needs is said, and complete ones pass the checks", () => {
+  assert.deepEqual(kindsFor(true).filter((k) => k.list === "signs").map((k) => k.id).sort(), [...SIGNS].sort());
   assert.deepEqual(kindsFor(false).map((k) => k.id), ["label", "caption", "counter"]);
   for (const k of KINDS) {
     assert.ok(missing(newDraft(k)).length, `${k.id}: an empty one lacks something`);
@@ -64,6 +65,7 @@ test("Every sign can be added, except those named as not by hand; what a kind st
     assert.equal(x!.locked, true, `${k.id}: the agent leaves it alone`);
     assert.deepEqual([signProblems(scene(now()), () => "about 12 men"), handEditProblems(now())], [[], []], k.id);
   }
+  assert.ok(missing({ ...full("race"), between: ["hinten"] }).includes("wer vorn ist (Klick auf ihn)"));
   assert.ok(missing({ ...full("number"), number: undefined }).includes("die Zahl"));
   assert.ok(missing({ ...full("speech"), facts: [], why: "so gedacht" }).includes("ein Fakt"), "what someone said needs a source");
   assert.deepEqual(missing({ ...full("label"), facts: [], why: "der Name im Skript" }), []);
@@ -129,6 +131,17 @@ test("In Chrome: a way and a day are added, seen before they are saved, and take
     await press("Abbrechen");
     await p.until("the form is gone", () => p.value<boolean>("!document.querySelector('#add')"));
     assert.equal(now().signs!.length, 1);
+
+    // How far one is ahead: a click on each of the two.
+    await press("Dazu");
+    await press("Vorsprung");
+    for (const id of ["hinten", "vorn"]) {
+      const [u, v] = await p.value<[number, number]>(`(() => { const c = document.querySelector('#wrap canvas'), q = studio.at('groups/${id}')[0]; return [q.x / c.width, q.y / c.height]; })()`);
+      await click(u, v);
+    }
+    await says(/Hinten: .+ Vorn: /);
+    await press("Abbrechen");
+    await p.until("no form", () => p.value<boolean>("!document.querySelector('#add')"));
 
     await press("Dazu");
     await press("Tag");
