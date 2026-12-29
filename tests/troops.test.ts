@@ -100,10 +100,21 @@ test("Troops: a key begins the list where a scene has none, and the list names i
 });
 
 const inScene = (dir: string, f: SceneFile) => writeFileSync(join(dir, "content", "scenes", "f.json"), JSON.stringify(f));
+/** The invented stage with a pond under the boat: a boat on dry land is not drawn (#631). */
+function withPond(): string {
+  const dir = inventedProject(made);
+  const at = join(dir, "data", "cache", "map", "test");
+  const { box, width } = JSON.parse(readFileSync(join(at, "stage.json"), "utf8")) as { box: { west: number; north: number; cell: number }; width: number };
+  const relief = readFileSync(join(at, "relief.bin"));
+  const [c, r] = [Math.floor((-900 - box.west) / box.cell), Math.floor(box.north / box.cell)];
+  for (let y = -4; y <= 4; y++) for (let x = -5; x <= 5; x++) relief[4 * ((r + y) * width + c + x) + 2]! |= 1;
+  writeFileSync(join(at, "relief.bin"), relief);
+  return dir;
+}
 const hash = (dir: string, out: string, written: string) => createHash("sha256").update(readFileSync(join(dir, out, written.split(" ")[0]!))).digest("hex");
 
 test("Troops in Chrome: one scene goes through all looks; forwards, backwards and alone a second gives the same bytes", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const dir = inventedProject(made);
+  const dir = withPond();
   inScene(dir, file([{ at: "eins +1", look: "mass" }, { at: "eins +3", look: "men" }, { at: "zwei +2", look: "blocks" }]));
   const still = async (out: string, times: number[]) => Object.fromEntries((await sceneStills(dir, "f", times, { w: 640, h: 360 }, join(dir, out))).map((w, i) => [times[i]!, hash(dir, out, w)]));
   const [on, back, ...alone] = await Promise.all([still("on", [0.8, 2, 4.2, 6]), still("back", [6, 4.2, 2, 0.8]), still("two", [2]), still("four", [4.2])]);
@@ -183,7 +194,7 @@ function light(file: string, k: number): { w: number; v: Float64Array } {
 }
 
 test("Troops in Chrome: a small picture shows the men as a large one made smaller does, so they do not flicker while the camera moves in", { skip: !hasChrome() && "Chrome not found" }, async () => {
-  const dir = inventedProject(made);
+  const dir = withPond();
   inScene(dir, file());
   const drawn = async (look: string, k: number) => {
     const [w] = await sceneStills(dir, "f", [2], { w: 480 * k, h: 270 * k }, join(dir, `${look}${k}`), undefined, look);

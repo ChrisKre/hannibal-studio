@@ -135,9 +135,13 @@ export interface Group extends Lockable {
   leader?: Leader;
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];
+  /** Where else it stands on purpose: camped in high mountains, inside a city, among another army. Without it the ground check refuses the picture. */
+  stands?: { from: string; to: string; in: (typeof STANDS)[number]; why: string }[];
   /** Hand keys. A group its intents move needs none: keys here override the compiled motion only where they are set. */
   keys: GroupKey[];
 }
+/** What a group may stand in on its scene's word (`stands`), but for the water. */
+export const STANDS = ["mountains", "city", "others"] as const;
 /** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
 const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
 const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
@@ -621,11 +625,14 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   }
   for (const mood of ["danger", "relief", "night"]) ordered(`moods (${mood})`, file.moods.filter((m) => m.mood === mood));
   for (const g of file.groups) ordered(`group ${g.id}`, g.keys);
-  for (const g of file.groups)
-    for (const a of g.afloat ?? []) {
-      if (!a.why) throw new Error(`group ${g.id}: afloat "${a.from}" needs a why`);
-      if (timeOf(a.to, beats) <= timeOf(a.from, beats)) throw new Error(`group ${g.id}: afloat "${a.from}": "to" comes before "from"`);
-    }
+  for (const g of file.groups) {
+    for (const what of ["afloat", "stands"] as const)
+      for (const a of g[what] ?? []) {
+        if (!a.why?.trim()) throw new Error(`group ${g.id}: ${what} "${a.from}" needs a why`);
+        if (timeOf(a.to, beats) <= timeOf(a.from, beats)) throw new Error(`group ${g.id}: ${what} "${a.from}": "to" comes before "from"`);
+      }
+    for (const a of g.stands ?? []) if (!STANDS.includes(a.in)) throw new Error(`group ${g.id}: stands in "${a.in}" (${STANDS.join(", ")}; for the water say \`afloat\`)`);
+  }
   for (const x of [...file.falls, ...file.flashes, ...file.arrows, ...file.smoke]) timeOf(x.at, beats);
   for (const x of file.texts) [timeOf(x.from, beats), timeOf(x.to, beats)];
   for (const f of file.falls) if (!file.groups.some((g) => g.id === f.group)) throw new Error(`a fall names no group "${f.group}"`);

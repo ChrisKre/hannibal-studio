@@ -143,14 +143,15 @@ test("Armies: what cannot be read is refused", () => {
 test("Host: on the map over time each army stands closed beside its spot, on land, and two at one place apart", () => {
   const at: [number, number] = [0, 0];
   const two = [{ foot: 80000, horse: 6000, at, side: -1 as const }, { foot: 40000, horse: 10000, at, side: 1 as const }];
-  const [rome, carthage] = standing(two, WIDE, open);
+  const [rome, carthage] = standing(two, WIDE, open).map((q) => q.men);
   assert.deepEqual([rome!.length, rome!.filter((m) => m.horse).length, carthage!.length], [86, 6, 50], "one man for a thousand");
   assert.ok(Math.max(...rome!.map((m) => m.x)) < 0 && Math.min(...carthage!.map((m) => m.x)) > 0, "each on the side of its banner");
-  assert.deepEqual(standing(two, WIDE, open), [rome, carthage]);
+  assert.deepEqual(standing(two, WIDE, open).map((q) => q.men), [rome, carthage]);
   // Sea to the west: Rome's men go where there is land, and not into the others.
   const east: Footing = { map: true, height: () => 0, shore: (x) => Math.max(-12800, Math.min(12800, x)) };
-  const [a, b] = standing(two, WIDE, east);
-  assert.deepEqual([a!.length, b!.length], [86, 50], "nobody in the sea");
+  const [a, b] = standing(two, WIDE, east).map((q) => q.men);
+  assert.deepEqual([a!.length, b!.length], [86, 50], "nobody is left out");
+  assert.ok([...a!, ...b!].every((m) => east.shore(m.x, m.y) > 0), "nobody in the sea");
   const box = (l: typeof a) => [Math.min(...l!.map((m) => m.x)), Math.max(...l!.map((m) => m.x)), Math.min(...l!.map((m) => m.y)), Math.max(...l!.map((m) => m.y))] as const;
   const [p, q] = [box(a), box(b)];
   assert.ok(p[1] < q[0] || q[1] < p[0] || p[3] < q[2] || q[3] < p[2], "the two do not cross");
