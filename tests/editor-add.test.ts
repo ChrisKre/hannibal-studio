@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { type Pair, resolve, type SceneFile } from "../src/scene/model.ts";
 import { SIGNS, signProblems } from "../src/scene/signs.ts";
-import { addOps, type Draft, idFor, KINDS, kindsFor, missing, newDraft, says, spanAt } from "../src/studio/add-ops.ts";
+import { addOps, type Draft, idFor, KINDS, kindsFor, missing, NOT_BY_HAND, newDraft, says, spanAt } from "../src/studio/add-ops.ts";
 import { handEditProblems } from "../src/studio/evidence.ts";
 import { Studio } from "../src/studio/journal.ts";
 import type { Op } from "../src/studio/ops.ts";
@@ -52,8 +52,8 @@ const full = (id: string): Draft => {
   };
 };
 
-test("Every sign can be added; what a kind still needs is said, and complete ones pass the checks", () => {
-  assert.deepEqual(kindsFor(true).filter((k) => k.list === "signs").map((k) => k.id).sort(), [...SIGNS].sort());
+test("Every sign can be added, except those named as not by hand; what a kind still needs is said, and complete ones pass the checks", () => {
+  assert.deepEqual(kindsFor(true).filter((k) => k.list === "signs").map((k) => k.id).sort(), SIGNS.filter((s) => !NOT_BY_HAND.includes(s)).sort());
   assert.deepEqual(kindsFor(false).map((k) => k.id), ["label", "caption", "counter"]);
   for (const k of KINDS) {
     assert.ok(missing(newDraft(k)).length, `${k.id}: an empty one lacks something`);

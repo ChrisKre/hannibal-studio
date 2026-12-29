@@ -38,6 +38,8 @@ export const KINDS: readonly AddKind[] = [
   { id: "caption", list: "texts", name: "Zeile unten", what: "Ein kurzer Satz am unteren Rand", place: "spot", spot: [0.5, 0.88], words: "Wortlaut", backing: "or-why" },
   { id: "counter", list: "texts", name: "Tag", what: "„3. Nacht“, oben links", place: "spot", spot: [0.07, 0.1], words: "Wortlaut", backing: "or-why" },
 ];
+/** Signs the form cannot make yet: a race stands between two armies, and a click names only one. The agent adds them. */
+export const NOT_BY_HAND: readonly SignKind[] = ["race"];
 /** Signs belong to the campaign map; writing goes everywhere. */
 export const kindsFor = (campaign: boolean) => KINDS.filter((k) => campaign || k.list === "texts");
 

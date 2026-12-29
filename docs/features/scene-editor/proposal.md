@@ -43,6 +43,7 @@ Without a place in the order: what is left for [armies on the campaign map](#arm
 ## What adding leaves open
 
 - **An arrow in a close scene** ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)): once drawn it stays until the scene ends, because the scene file has no end for it. On the campaign map a planned way is the arrow.
+- **A race** between two armies cannot be added by hand: a click names only one army. The agent adds it.
 - **The points of a letter's or a planned way** cannot be pulled after it is added; delete it and add it again, or write a note.
 - **A fact the script does not name** is not offered. It comes into the script first.
 
