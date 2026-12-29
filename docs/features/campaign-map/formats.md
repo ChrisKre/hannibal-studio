@@ -45,13 +45,13 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 
 ## The look: `signs` in `data/block-style.json`
 
-`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "book"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
+`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "stone"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
 
 | Style | Looks like |
 |---|---|
 | `studio` | Dark plates with a bronze line, cream bubbles |
-| `stone` (the default) | Carved tuff with red letters, after the coffin of Scipio Barbatus |
-| `book` | A painted book: parchment, red titles, a gold first letter |
+| `stone` | Carved tuff with red letters, after the coffin of Scipio Barbatus |
+| `book` (the default) | A painted book: parchment, red titles, a gold first letter |
 | `stone-and-book` | A mix: facts on stone, words and sources in the book |
 | `bronze`, `papyrus`, `wax`, `floor` | The other materials of the workshop, each with the model it follows in its `what` |
 | `lava`, `codex`, `night` | The dark stone, the rich book and the dark book |
