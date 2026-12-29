@@ -1,0 +1,8 @@
+{
+  "event": "boii-trap-a-roman-army",
+  "hash": "6747037619b85a299d496c55034412b2faed99745bc017088a0714b9340808d4",
+  "verdict": "supported",
+  "reason": "Polybius 3.40.11-13 and Livy 21.25.8-13 tell of the ambush of Manlius's army, in Livy on the march to Mutina, with the survivors at Tannetum, which Livy puts near the Po. The place and the year 218 BC are both marked guessed, and nothing in the passages contradicts them.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

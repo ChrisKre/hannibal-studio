@@ -1,0 +1,8 @@
+{
+  "fact": "livy-massilia-knows-of-the-gold",
+  "hash": "570222ebec85c9ed6063102f46de507b542f3bccc7e832e035f39a45c43de839",
+  "verdict": "supported",
+  "reason": "Livy 21.20 [7]-[8]: at Massilia the envoys learn from the allies (\"ab sociis\") that the Gauls' minds were \"praeoccupatos iam ante ab Hannibale\", and that not even to him would the nation be \"satis mitem\" \"ni subinde auro ... principum animi concilientur\". The hook rests on the same words: \"iam ante\" for his being there first, and \"ni subinde auro\" for gold as the repeated condition.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

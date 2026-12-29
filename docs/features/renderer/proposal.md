@@ -6,7 +6,7 @@ The owner approved these steps on 26 December (pull request 492). Done: the old 
 
 | Step | What you see afterwards | Needs first | The owner |
 |---|---|---|---|
-| **The rest of the campaign map** ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) | Roads, towns, villages, the trail behind the army, the dashed plan, fog | | Approves |
+| **The rest of the campaign map** ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) | Roads, towns, villages | | Approves |
 | **Troops and people** ([#303](https://github.com/ChrisKre/hannibal-studio/issues/303), [#417](https://github.com/ChrisKre/hannibal-studio/issues/417), [#421](https://github.com/ChrisKre/hannibal-studio/issues/421)) | Scenes can use Numidians, light troops and single people | | Approves |
 | **Pages** | Visual elements and Episode pages show the new look; thumbnails and title cards are drawn again | Each part as it lands | Releases the elements; a release given before the switch lapses, because the picture changed |
 | **Storyboard 11 of the Rhône half** ([#375](https://github.com/ChrisKre/hannibal-studio/issues/375)) | Every shot of the refined script in the new look | Pages | **Yes to the storyboard** |

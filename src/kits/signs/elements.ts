@@ -1,7 +1,7 @@
 /** The signs in the element catalogue (`npm run elements`), and what the editor calls them. Apart from index.ts, because the engine reads the catalogue first. */
 import type { Element } from "../../scene/elements.ts";
 
-export const SIGN: Record<string, string> = { region: "Land", word: "Wort", intro: "Vorstellung", number: "Zahl", source: "Quelle", speech: "Sprechblase", thought: "Gedanke", question: "Frage", letter: "Brief", plan: "Geplanter Weg", race: "Vorsprung" };
+export const SIGN: Record<string, string> = { region: "Land", word: "Wort", intro: "Vorstellung", number: "Zahl", source: "Quelle", speech: "Sprechblase", thought: "Gedanke", question: "Frage", letter: "Brief", plan: "Geplanter Weg", race: "Vorsprung", inset: "Kleine Karte" };
 export const SIGN_ELEMENTS: readonly Element[] = [
   { id: "sign.region", family: "word", what: "The name of a land in wide, faint capitals on its ground", stands_for: "A name of the time, when the narrator first says it; where the land ends it does not say", count_means: "none", sides: "any", params: [], verbs: ["appear", "fade"], layer: "words", scale: "fixed in units", status: "draft", version: 1, look: "docs/features/campaign-map/README.md, The toolkit; the style in data/block-style.json, `signs`" },
   { id: "sign.word", family: "word", what: "A strange word on a small plate with a line to the thing, and what it means under it", stands_for: "What a word means, or whose thing it is, as its fact says", count_means: "none", sides: "any", params: [], verbs: ["appear", "fade"], layer: "words", scale: "fixed in units", status: "draft", version: 1, look: "docs/features/campaign-map/README.md, The toolkit; the style in data/block-style.json, `signs`" },

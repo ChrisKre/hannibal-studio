@@ -60,12 +60,15 @@ export function dustAt(s: Scene, on: Footing, t: number): Dust[] {
   return out;
 }
 
-/** The trodden ground is a square round a battle's middle: cells a side, and metres. */
-export const TRODDEN = { n: 768, wide: 4600 };
+/** The trodden ground of a fight is a square round its middle: cells a side, and metres. */
+const TRODDEN = { n: 768, wide: 4600 };
 export interface Trodden {
   /** How bare each cell is, 0 to 1, row after row from north to south. */
   worn: Float32Array;
+  /** The middle of the square, its cells a side, and its width in metres. */
   at: Pair;
+  n: number;
+  wide: number;
 }
 interface Wear {
   on: Footing;
@@ -107,5 +110,5 @@ export function trodden(s: Scene, on: Footing, t: number): Trodden | null {
   // Between two whole steps the ground wears evenly.
   const u = t * RATE - (last - 1);
   const { now, before } = w;
-  return { worn: now.map((v, i) => before[i]! + (v - before[i]!) * u), at };
+  return { worn: now.map((v, i) => before[i]! + (v - before[i]!) * u), at, n, wide };
 }

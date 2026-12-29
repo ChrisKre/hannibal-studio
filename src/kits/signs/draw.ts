@@ -18,6 +18,11 @@ export interface SignShown {
 }
 /** A commander's banner in the picture, and whose it is: "group/…". */
 export type Banner = Box & { of: string };
+/** The whole map for a small one: how much ink lies where (alpha), and the corners of what the picture shows, in shares of it. */
+export interface Chart {
+  ink: CanvasImageSource & { width: number; height: number };
+  shows: readonly Point[];
+}
 /** What stands at a sign's place: the box to keep clear of, such as a commander's banner. */
 export type Stands = (sign: SignNow) => Box | null;
 
@@ -25,7 +30,7 @@ const SIDE_COLOURS = style.sides as Record<string, { top: string }>;
 const LEAVE = 0.35;
 /** Sizes of the letters, and how wide a line may run. */
 const SIZE = { region: 44, word: 21, note: 18, name: 21, line: 20, number: 150, counts: 32, says: 22, small: 17, bubble: 21, question: 46 };
-const WIDE: Partial<Record<SignKind, number>> = { word: 300, letter: 300, plan: 300, race: 300, intro: 380, source: 376, speech: 290, thought: 290, question: 1000 };
+const WIDE: Partial<Record<SignKind, number>> = { word: 300, letter: 300, plan: 300, race: 300, intro: 380, source: 376, speech: 290, thought: 290, question: 1000, inset: 200 };
 /** Seconds between the lines of a card. */
 const STEP = 0.8;
 const MARGIN = 18;
@@ -97,6 +102,7 @@ function linesOf(ctx: Ctx, l: Look, n: SignNow, u: number): { rows: Line[]; firs
   else if (x.sign === "intro") say("title", x.words, SIZE.name, 0), x.lines!.forEach((q, i) => say("text", q.words, SIZE.line, i ? 4 : 10, 0.5 + i * STEP));
   else if (x.sign === "source") say("text", x.words, SIZE.says, 0), say("small", x.source, SIZE.small, 12);
   else if (x.sign === "number") say("title", x.number!.toLocaleString("de-DE"), SIZE.number * (l.number ?? 1), 0), say("title", x.words, SIZE.counts, l.plates?.includes("number") ? -14 : 4);
+  else if (x.sign === "inset") say("text", x.words, SIZE.note, 0);
   else if (x.sign === "question") say("title", x.words, SIZE.question * 0.8, 0);
   else say("text", x.words, SIZE.bubble, 0), say("small", x.source, SIZE.small, 6);
   return { rows, first };
@@ -175,7 +181,7 @@ const BESIDE: Side[] = ["right", "left", "below", "above"];
 
 /** Draws the signs of a moment; `px` puts a place of the ground into the picture; `dark`: how far a
  * spotlight darkens the map already, 0 to 1; `behind`: the banners a way runs behind. Returns where they stand. */
-export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string, kind?: string) => Look = (of, kind) => look(of, undefined, undefined, kind), behind: readonly Banner[] = []): SignShown[] {
+export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string, kind?: string) => Look = (of, kind) => look(of, undefined, undefined, kind), behind: readonly Banner[] = [], chart?: () => Chart): SignShown[] {
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
   const out: SignShown[] = [];
   const there = (n: SignNow) => Math.min(ease(n.age / LEAVE), ease(n.left / LEAVE));
@@ -201,7 +207,7 @@ export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p
     const at = n.at ? px(n.at) : undefined;
     const spot: Point | undefined = n.sign.screen ? [n.sign.screen[0] * W, n.sign.screen[1] * H] : undefined;
     const bare = n.sign.sign === "region" || (["number", "question"].includes(n.sign.sign) && !l.plates?.includes(n.sign.sign));
-    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n), px, W, H);
+    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], n.way ? goes(ctx, n, u, px, behind) : n.span ? measure(ctx, n, u, px, behind) : stands(n), px, W, H, n.sign.sign === "inset" ? chart?.() : undefined);
     ctx.restore();
     out.push({ id: n.sign.id, box, ...(at ? { at } : {}) });
   }
@@ -414,7 +420,7 @@ function come(l: Look, n: SignNow): number {
 }
 
 /** Words on a surface with a pointer to their place: labels, cards, bubbles. */
-function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, spot: Point, stand: Box | null, px: (p: readonly [number, number]) => Point, W: number, H: number): Box {
+function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, spot: Point, stand: Box | null, px: (p: readonly [number, number]) => Point, W: number, H: number, chart?: Chart): Box {
   const kind = n.sign.sign;
   const bubble = kind === "speech" || kind === "thought";
   const large = LARGE.includes(kind);
@@ -423,13 +429,15 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
   const side = n.of && n.of !== "neutral" ? (l.sides ?? {})[n.of] ?? SIDE_COLOURS[n.of]?.top : undefined;
   const { rows, first } = linesOf(ctx, l, n, u);
   const tall = (r: Line) => r.size * LEAD * l.lettering[r.role].size * u;
-  const wide = Math.max(...rows.map((r) => r.left * u + ctx.measureText(letters(ctx, l, r.role, r.text, r.size, u)).width));
+  /** The small map stands over its words. */
+  const small = chart && { w: SCRIBED.inset.width * u, h: (SCRIBED.inset.width * u * chart.ink.height) / chart.ink.width };
+  const wide = Math.max(small?.w ?? 0, ...rows.map((r) => r.left * u + ctx.measureText(letters(ctx, l, r.role, r.text, r.size, u)).width));
   const [p0, p1, p2 = p0, p3 = p1] = s.pad as [number, number, number?, number?];
   const more = (large ? l.room?.large : bubble ? l.room?.talk : undefined) ?? [0, 0, 0, 0];
   const less = LABEL.includes(kind) ? (l.room?.label ?? 1) : 1;
   const band = painter && large && side ? 10 : 0;
   const [left, top, right, bottom] = [p0 * less + more[0]! + band, p1 * less + more[1]!, p2 * less + more[2]!, p3 * less + more[3]!].map((v, i) => v * u * (kind === "thought" && !painter && i % 2 === 0 ? 1.35 : 1)) as [number, number, number, number];
-  const words = rows.reduce((k, r) => k + tall(r) + r.gap * u, 0);
+  const words = rows.reduce((k, r) => k + tall(r) + r.gap * u, small ? small.h + 6 * u : 0);
   const size = { w: wide + left + right, h: Math.max(first * u, words) + top + bottom };
   const gap = (bubble ? (l.talk?.gap ?? 30) : kind === "word" ? 44 : LABEL.includes(kind) ? 24 : 26) * u;
   const margin = (MARGIN + (painter && bubble ? 18 : 0)) * u;
@@ -498,11 +506,15 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
     const p = sheet(l.painter!, q, l.material!, u, initial);
     ctx.drawImage(p.canvas, b.x - p.left * u, b.y - p.top * u);
   } else surface(ctx, s, b, u, seed(n.sign.id), tail, kind === "thought" ? b.h / u / 2.2 : s.edge.radius);
-  const middle = bubble || LABEL.includes(kind) || kind === "number" || (kind === "question" && !first);
+  const middle = bubble || LABEL.includes(kind) || kind === "number" || kind === "inset" || (kind === "question" && !first);
   ctx.textAlign = middle ? "center" : "left";
   // A single line stands in the middle of its large first letter.
   let y = b.y + top + Math.max(0, first * u - words) / 2;
   const alpha = ctx.globalAlpha;
+  if (small) {
+    inset(ctx, chart!, { x: b.x + left + (wide - small.w) / 2, y, ...small }, s, u);
+    y += small.h + 6 * u;
+  }
   for (const r of rows) {
     y += r.gap * u + tall(r);
     ctx.globalAlpha = alpha * (r.after === undefined ? 1 : ease((n.age - r.after) / 0.4));
@@ -546,6 +558,32 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
     ctx.restore();
   }
   return b;
+}
+
+/** The whole map in the ink of the words, and on it a frame in the ink of the titles round what the picture shows. */
+function inset(ctx: Ctx, { ink, shows }: Chart, b: Box, s: Surface, u: number): void {
+  const c = document.createElement("canvas");
+  [c.width, c.height] = [Math.ceil(b.w), Math.ceil(b.h)];
+  const x = c.getContext("2d")!;
+  x.drawImage(ink, 0, 0, c.width, c.height);
+  x.globalCompositeOperation = "source-in";
+  x.fillStyle = s.text;
+  x.fillRect(0, 0, c.width, c.height);
+  ctx.save();
+  ctx.drawImage(c, b.x, b.y, b.w, b.h);
+  ctx.beginPath();
+  ctx.rect(b.x, b.y, b.w, b.h);
+  ctx.lineWidth = u;
+  ctx.strokeStyle = s.text;
+  ctx.stroke();
+  ctx.clip();
+  ctx.beginPath();
+  for (const [p, q] of shows) ctx.lineTo(b.x + p * b.w, b.y + q * b.h);
+  ctx.closePath();
+  ctx.lineWidth = SCRIBED.inset.frame * u;
+  ctx.strokeStyle = s.title;
+  ctx.stroke();
+  ctx.restore();
 }
 
 /** The point of a stand's edge that faces the box. */

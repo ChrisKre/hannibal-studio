@@ -9,15 +9,15 @@
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, TILT, WOOD_STEP } from "../scene/block-ground.ts";
-import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
-import { Banners } from "./banners.ts";
+import { Banners } from "../kits/banner/draw.ts";
+import type { Camps, Part, Puff, Soil } from "../kits/kit.ts";
 import { CITY_IDS, REALMS } from "../scene/settings.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
 import type { Troops, View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
-import { TRODDEN } from "../scene/dust.ts";
+import { TRAIL_GLSL } from "../kits/trail/ground.ts";
 import { TroopFigures } from "./troops.ts";
 import { boatShape, markAt, markSheet, partShape, PLAIN, raftShape, shipShape, sideColour, treeShape, tuskShape } from "./block-shapes.ts";
 
@@ -157,7 +157,7 @@ float sl=1.-normalize(wn).y;c=mix(c,mix(vec3(.075,.070,.078),vec3(.19,.17,.145),
 c=mix(c,vec3(.52,.56,.62),smoothstep(19.,24.,wp.y/1000.+4.*(n-.5)));c=mix(vec3(.20,.17,.12)*(.8+.4*n),c,smoothstep(.2,2.*gk,d+(n-.5)*2.*gk));
 vec4 rv=texture2D(rt,uv);float dd=max(rv.x,rv.y);bool second=rv.y>rv.x;float lum=dot(c,vec3(.3,.59,.11));
 vec3 rl=second?cR*.74+.004:cC*1.3+vec3(.0,.008,.002);float q=log2(px),pf=13.*exp2(floor(q));float str=mix(1.,mix(stripes(k,pf),stripes(k,pf*2.),fract(q)),clamp(rv.z,0.,1.));
-float a=(second?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);c=towns(c,wp.xz,sl);
+float a=(second?.34:.415)+.5*exp(-max(dd,0.)/(16.*px));c=mix(c,rl*(.42+lum*3.6)*1.2,smoothstep(-.4*px,.4*px,dd)*a*ra*str);${TRAIL_GLSL}c=towns(c,wp.xz,sl);
 float rs=G.a,lim=mix(.27,.447,smoothstep(.47,1.25,px)),half_=(.5+1.3*rs)*px*(1.+2.6*(1.-smoothstep(.10,.36,px)))*smoothstep(lim-.03,lim,rs),e=G.b*25.5;
 if(half_>0.&&inCity<.5){c=mix(c,vec3(.004,.005,.007),(1.-smoothstep(half_+.3*px,half_+1.1*px,e))*.75);c=mix(c,vec3(.050,.135,.235),1.-smoothstep(half_-.3*px,half_+.3*px,e));}
 vec2 wa=w/.55;vec3 A=mix(vec3(.022,.044,.070),vec3(.046,.088,.120),fb(vec2(wa.x/40.-tm*.03,wa.y/14.)));A+=vec3(.05,.08,.09)*.55*step(.76,n1(vec2(wa.x/7.-tm*.2,wa.y/1.2)))*step(.55,n1(wa/21.));
@@ -504,7 +504,7 @@ export class BlockRenderer {
   }
   private dusty: T.InstancedMesh | null = null;
   private trod: T.DataTexture | null = null;
-  /** Dust over the fight and the ground it has trodden bare. */
+  /** Dust over the fight, and the ground that a fight or a march has trodden bare. */
   private dust(p: Plan): void {
     if (p.dust.length > MAX_DUST) throw new Error(`too much dust: ${p.dust.length} puffs, at most ${MAX_DUST}`);
     if (p.dust.length && !this.dusty) {
@@ -525,7 +525,7 @@ export class BlockRenderer {
     this.trod = null;
     this.U.tro!.value = p.trodden ? 1 : 0;
     if (!p.trodden) return void (this.U.tr!.value = null);
-    const { n, wide } = TRODDEN;
+    const { n, wide } = p.trodden;
     this.trod = new T.DataTexture(Uint8Array.from(p.trodden.worn, (v) => Math.round(255 * v)), n, n, T.RedFormat);
     this.trod.minFilter = this.trod.magFilter = T.LinearFilter;
     this.trod.unpackAlignment = 1;

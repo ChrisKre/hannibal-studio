@@ -48,6 +48,14 @@ npm run map -- stills campaign --realms 218
 
 Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/cities/draw.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
 
+`small-map.jpg` (30 December, a trial: no film has it): `npm run scene -- stills rhone-uebergang-karte 149 --size 1920x1080`, made smaller, with `{ "id": "klein", "sign": "inset", "from": "rom-sucht +1", "to": "rom-sucht.end", "screen": [0.87, 0.22], "words": "Die Mündung der Rhône" }` among the `signs`. What the small map is made of: `node --test tests/signs.test.ts`.
+
+`fog.jpg` (30 December, a trial: no film has it): seconds 135 and 139.2 of `rhone-uebergang-karte` with `"fog": [{ "side": "rome", "points": [[-110000, 262000], [-100000, 400000], [-30000, 520000], [90000, 540000], [150000, 440000], [110000, 330000], [60000, 285000]], "from": "rom", "to": "rom.end", "closes": 2, "seconds": 4, "opens": [20000, 290000], "assume": "trial" }]`. That it covers its outline and opens from there: `node --test tests/fog.test.ts`.
+
+`wake.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 564 --size 1920x1080`, cropped. That the dashes lie still: `node --test tests/wake.test.ts`.
+
+`trail.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 122 --size 1920x1080`, cropped. Where it lies and that the same second gives the same ground: `node --test tests/trail.test.ts`.
+
 `column.jpg` (29 December, 1 figure = 500 men): `npm run scene -- stills rhone-uebergang-karte 121`, cropped. How the column goes: `node --test tests/host.test.ts`.
 
 `army-and-commander.jpg` (29 December, 1 figure = 250 men): `npm run scene -- stills rhone-uebergang-karte 92 104`, and second 105 with `"orders": [{ "at": "auf-dem-fluss", "order": "closed" }]` on the group `heer` of a copy; the last two pictures are a throw-away scene with made-up armies, seen from about 600 km. The cloths are `data/portraits/*-banner.webp`. That nobody jumps or stands in the sea: `node --test tests/host.test.ts` (4 seconds). On the real map the fastest men of the loose army go for a moment at about nine times its pace in shares of the picture (second 129, while the camera comes nearer at the Rhône); 6 of 408 men do.

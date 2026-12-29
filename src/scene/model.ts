@@ -10,11 +10,12 @@
 
 import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
-import { type KitLists, KITS } from "../kits/index.ts";
+import { groupKit, type KitLists, KITS } from "../kits/index.ts";
 import { ease, type Kit, type Told } from "../kits/kit.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
-import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
+import type { LeaderStand } from "../kits/banner/index.ts";
+import { checkHosts, type Leader, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import { CAMPAIGN, CITY_IDS, type Side, SIDES } from "./settings.ts";
 import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
@@ -146,14 +147,14 @@ export interface Group extends Lockable {
 export const STANDS = ["mountains", "city", "others"] as const;
 /** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
 const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
-const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
+const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse"]);
 
 /** A group with its element and side checked, and whom it stands for; an element not in the catalogue, or a side it may not have, is refused. */
 export function whoAndWhat(g: Group): Group {
   const { element, side, for: who } = g;
   if (!element || !side) throw new Error(`group ${g.id}: name an element and a side (npm run elements)`);
   const e = elementOf(element);
-  if (!GROUP_FAMILIES.includes(e.family) || !GROUP_ELEMENTS.has(e.id)) throw new Error(`group ${g.id}: "${element}" is not drawn as a group`);
+  if (!GROUP_FAMILIES.includes(e.family) || !(GROUP_ELEMENTS.has(e.id) || groupKit(e.id))) throw new Error(`group ${g.id}: "${element}" is not drawn as a group`);
   if (!SIDES.includes(side)) throw new Error(`group ${g.id}: no side "${side}" (${SIDES.join(", ")})`);
   if (e.sides !== "any" && !e.sides.includes(side)) throw new Error(`group ${g.id}: "${element}" cannot be on side "${side}" (${e.sides.join(", ")})`);
   if (element === "counter.hero") {

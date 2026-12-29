@@ -1,14 +1,14 @@
 /**
- * What one effect of the shared collection gives the studio (docs/features/shared-studio/README.md). An effect is a folder,
+ * What one effect of the shared collection gives the studio (docs/features/shared-studio/README.md): a `Kit`, or a `GroupKit` for
+ * what a scene places as a group. An effect is a folder,
  * `src/kits/NAME/`: `index.ts` holds its part of this contract, `draw.ts` its picture over
  * the map or `ground.ts` what it puts on the ground. The engine knows no effect by
  * name: the scene format, the checks, the moment, the canvases, the evidence lens and the editor's list all walk src/kits/index.ts.
  *
  * `index.ts` runs in Node and in the browser and draws nothing; it takes only types from the engine, so nothing goes round in circles.
  */
-import type { Camps } from "../scene/block-camps.ts";
 import type { Element } from "../scene/elements.ts";
-import type { Lockable, Pair, Pos } from "../scene/model.ts";
+import type { Lockable, Mark, Pair, Pos } from "../scene/model.ts";
 
 /** What a scene tells an effect: `at` reads a time of the script ("beat +1.5") as a second, `place` a place as stage metres. */
 export interface Told {
@@ -65,9 +65,60 @@ export interface Pen {
 /** An effect's picture at one second, over the map. The engine puts the canvas back as it was afterwards. */
 export type Draw<Now> = (ctx: CanvasRenderingContext2D, now: Now, pen: Pen) => void;
 
+/** A plain shape standing on the ground: length, height and width in metres, colour and how light it is. */
+export interface Part {
+  shape: "stake" | "pole" | "tent" | "box";
+  x: number;
+  y: number;
+  z: number;
+  /** Heading clockwise from east in radians. */
+  h: number;
+  /** What leans stands along this: east, up, south. */
+  up?: [number, number, number];
+  L: number;
+  H: number;
+  W: number;
+  colour: string;
+  shade: number;
+}
+/** The trodden ground of a camp, coloured on the land itself. */
+export interface Soil {
+  x: number;
+  y: number;
+  /** Metres of one of the camp's own units. */
+  k: number;
+  square: boolean;
+}
+/** One soft puff that faces the camera. `id` alone gives it its shape. */
+export interface Puff {
+  x: number;
+  y: number;
+  z: number;
+  s: number;
+  id: number;
+  alpha: number;
+}
+export interface Glow {
+  x: number;
+  y: number;
+  z: number;
+  /** How far it shines, in metres. */
+  r: number;
+  id: number;
+  alpha: number;
+}
+/** What effects, camps and cities put on the ground: pieces, trodden soil, flames, smoke and the glow of fires. */
+export interface Camps {
+  parts: Part[];
+  soil: Soil[];
+  flames: Puff[];
+  smoke: Puff[];
+  glows: Glow[];
+}
+
 /** Where an effect stands: `H` gives the same number for the same block, `mpu` metres per layout unit, `i` its place in the list. */
 export interface Ground {
-  H: (i: number, j: number) => number;
+  H: (i: number, j?: number) => number;
   t: number;
   mpu: number;
   height(x: number, y: number): number;
@@ -75,6 +126,31 @@ export interface Ground {
 }
 /** What an effect puts on the ground at one second: pieces, soil, flames, smoke and glow, which the renderer lights and hides behind hills. */
 export type Stand<Now> = (out: Camps, now: Now, ground: Ground) => void;
+
+/** Where a group's mark stands: `size` is how much smaller things are on wide pictures, `id` the mark's own number, `side` whose colours it has, `marks` all that stands in the picture. */
+export interface Site extends Omit<Ground, "i"> {
+  size: number;
+  /** A campaign map, not a picture close up. */
+  map: boolean;
+  id: number;
+  side: string;
+  marks: readonly Mark[];
+}
+/** Elements a scene places as a group (scene list `groups`), but that are no troops: a camp, a fire. The scene gives their place, side and time. */
+export interface GroupKit {
+  elements: readonly Element[];
+  /** In German, by element: one of it, and several. */
+  german: Record<string, [string, string]>;
+  /** How far round its place no tree stands, in metres, where it is wider than a unit. */
+  clear?: number;
+  /** It can burn: how far it reaches, in metres. A fire within sets it alight and is not drawn by itself. */
+  burns?(site: Pick<Site, "mpu" | "size">): number;
+  stand(out: Camps, mark: Mark, site: Site): void;
+}
+
+/** What the catalogue says of the size of troops and camps, and of props and fires. */
+export const COUNTER_SIZE = "keeps its size on the picture, smaller on wide pictures (data/block-style.json, `close` and `campaign`); never true to scale";
+export const PROP_SIZE = "larger than life; keeps its size on the picture, smaller on wide pictures; never a size or a count";
 
 /** Starts and stops gently: 0 to 1. */
 export const ease = (u: number) => {

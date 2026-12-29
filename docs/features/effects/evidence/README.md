@@ -21,4 +21,4 @@ Tests run on 27 December 2026 in the cloud container.
 node --test tests/blocks.test.ts tests/realm-motion.test.ts    # half a minute, needs Chrome
 ```
 
-Make it again when `src/kits/`, `src/scene/block-camps.ts` or `fire` in `data/block-style.json` changes.
+Make it again when `src/kits/` or `fire` in `data/block-style.json` changes.

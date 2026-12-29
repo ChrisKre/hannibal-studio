@@ -46,6 +46,14 @@
       "order_seconds": 4, "leave_seconds": 5, "lies": 2
     },
     "trodden": { "about": "the pale ground under an army, so that it stands out on land of its own colour: plates [width, height] in blocks", "size": [2.1, 0.12], "top": "#c9ab74", "side": "#7d6538", "mark": "#c9ab74" },
+    "trail": {
+      "about": "the ground an army has worn bare on its march: its width in shares of the picture's width; how far behind the banner it is fully worn, in shares of it; seconds until it has faded, and how much of it is left then; its colour and how strongly it covers the land",
+      "width": 0.0085, "behind": 0.1, "fade_seconds": 30, "left": 0.7, "colour": "#b39a6e", "strength": 0.85
+    },
+    "wake": {
+      "about": "the dashed wake behind a ship under way: from dash to dash in shares of the picture's width, how much of that is dash; seconds until it is gone; its width in layout units and how strong it is",
+      "dash": 0.0095, "share": 0.55, "fade_seconds": 7, "width": 1.9, "strength": 0.75
+    },
     "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: on each block close up, once over the whole unit on a campaign map (each: on each block there too); loose: how far a block may stand off its place",
@@ -93,10 +101,11 @@
   "signs": {
     "about": "How the signs over the campaign map look (src/kits/signs/look.ts, #616): `style` names the one in use; another name changes every sign and no scene file. A style: lettering of titles, text and small print (font from src/web/fonts, weight, size as a share of what the sign asks for, spacing in shares of the size, capitals); surfaces: panel (labels, cards), paper (what a source says), bubble (said or thought), bare (words without a plate): how it is filled (paint, fill), its edge (kind: none, top, full; width and radius in units), shadow, pad (room for the words, across and down) and the colours of its letters; pointer: line, tail or dots; shade: how dark the map goes behind a sign; enter: pop or fade. The colours of the sides are never part of a style",
     "ways": {
-      "about": "The signs with a way (letter, plan), the same in every style; only their label follows it. Lengths in units, 720 on the picture's short side. halo and around: the dark edge that carries a line over bright snow. letter: its dots (dash 0 with round ends), then the sheet itself; seal: its colour where the letter is nobody's, else that of its side. plan: dashes and the head of the arrow. race: a measuring line, the stroke across each end, and how far it keeps from the two, or from their banners beside it",
+      "about": "The signs with a way (letter, plan), the same in every style; only their label follows it. Lengths in units, 720 on the picture's short side. halo and around: the dark edge that carries a line over bright snow. letter: its dots (dash 0 with round ends), then the sheet itself; seal: its colour where the letter is nobody's, else that of its side. plan: dashes and the head of the arrow. race: a measuring line, the stroke across each end, and how far it keeps from the two, or from their banners beside it. inset: how wide the small map is, how strongly its sea, land and mountains are inked in the colour of the words, and the line of its frame in the colour of the titles",
       "halo": "rgba(14, 10, 8, 0.72)", "around": 4,
       "letter": { "colour": "#f4e6c0", "width": 4, "dash": 0, "room": 13, "size": 58, "papyrus": ["#f3e3b4", "#e2c98c", "#b8965a"], "fibre": "rgba(110, 78, 34, 0.4)", "edge": "#6d4c22", "cord": "#5a2f1a", "seal": "#96261a" },
       "plan": { "colour": "#ffb52e", "width": 5.5, "dash": 19, "room": 13, "head": 25 },
+      "inset": { "width": 200, "sea": 0.13, "land": 0.42, "high": 0.68, "frame": 3 },
       "race": { "colour": "#ffd98a", "width": 4, "tick": 13, "clear": 34, "beside": 20 }
     },
     "style": "book",

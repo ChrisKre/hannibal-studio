@@ -1,68 +1,16 @@
 /**
- * Camps, fire and smoke in the block style (#418, #223): which pieces a camp is made of, and where every puff of flame and
- * smoke is at a second. Pure lists like the rest of the plan (blocks.ts), worked out from the second and the ground alone.
- *
- * Rome's camp is a square with ditch, bank and streets; everyone else's an uneven palisade with tents as they came (the
- * owner's pick, docs/style.md). The plan, the size and the number of tents of a camp are invented (docs/features/map-and-terrain/formats.md).
+ * Camps (#418), an element a scene places as a group: which pieces a camp is made of. A pure list, worked out from the second and
+ * the ground alone. A side's camp is a square with ditch, bank and streets, or an uneven palisade with tents as they came
+ * (`camp` in data/series.json; the owner's pick, docs/style.md). The plan, the size and the number of tents of a camp are
+ * invented (docs/features/map-and-terrain/formats.md).
  */
-import style from "../../data/block-style.json" with { type: "json" };
-import { lookOfSide } from "./settings.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import { lookOfSide, mayOwn } from "../../scene/settings.ts";
+import { burnAt, column, flames } from "../fire/index.ts";
+import { type Camps, COUNTER_SIZE, type Ground, type GroupKit, type Part, type Site } from "../kit.ts";
 
-const FIRE = style.fire;
 /** Width of a camp in the pieces' own units; `close.camp` in data/block-style.json is this width in layout units. */
-export const CAMP_WIDE = 112;
-
-/** A plain shape of a camp, standing on the ground: length, height and width in metres, colour and how light it is. */
-export interface Part {
-  shape: "stake" | "pole" | "tent" | "box";
-  x: number;
-  y: number;
-  z: number;
-  /** Heading clockwise from east in radians. */
-  h: number;
-  /** What leans stands along this: east, up, south. */
-  up?: [number, number, number];
-  L: number;
-  H: number;
-  W: number;
-  colour: string;
-  shade: number;
-}
-/** The trodden ground of a camp, coloured on the land itself. */
-export interface Soil {
-  x: number;
-  y: number;
-  /** Metres of one of the camp's own units. */
-  k: number;
-  square: boolean;
-}
-/** One soft puff that faces the camera. `id` alone gives it its shape. */
-export interface Puff {
-  x: number;
-  y: number;
-  z: number;
-  s: number;
-  id: number;
-  alpha: number;
-}
-export interface Glow {
-  x: number;
-  y: number;
-  z: number;
-  /** How far it shines, in metres. */
-  r: number;
-  id: number;
-  alpha: number;
-}
-export interface Camps {
-  parts: Part[];
-  soil: Soil[];
-  flames: Puff[];
-  smoke: Puff[];
-  glows: Glow[];
-}
-type Height = (x: number, y: number) => number;
-type Hash = (i: number, j?: number) => number;
+const CAMP_WIDE = 112;
 
 const CLOTH = ["#a8987a", "#9a8b6e", "#b3a384", "#8c7d62"];
 const [WOOD, POLE, EARTH, DITCH] = ["#6b4a2e", "#4a3524", "#6d5c40", "#1d1812"];
@@ -77,7 +25,7 @@ interface Tent {
   s: number;
 }
 /** The plan of a camp in its own units, always the same one. */
-function palisade(H: Hash): Tent[] {
+function palisade(H: Ground["H"]): Tent[] {
   const tents: Tent[] = [];
   for (let i = 0; tents.length < 34 && i < 500; i++) {
     const [a, r] = [H(i, 11) * 6.283, 47 * Math.sqrt(H(i, 12))];
@@ -102,7 +50,7 @@ let plans: { palisade: Tent[]; rows: Tent[] } | null = null;
 /**
  * Adds a camp. `k`: metres of one of its own units. `burn`: 0 whole, 1 on fire; its tents burn and char, and smoke rises.
  */
-export function addCamp(out: Camps, H: Hash, height: Height, t: number, c: { x: number; y: number; k: number; side: string; colours: { top: string; mark: string }; burn: number; id: number }): void {
+function pitch(out: Camps, H: Ground["H"], height: Ground["height"], t: number, c: { x: number; y: number; k: number; side: string; colours: { top: string; mark: string }; burn: number; id: number }): void {
   const { k } = c;
   const square = lookOfSide(c.side).camp === "square";
   const put = (shape: Part["shape"], x: number, y: number, up: number, size: [number, number, number], colour: string, shade = 1, h = 0, lean?: Part["up"]) => {
@@ -154,27 +102,18 @@ export function addCamp(out: Camps, H: Hash, height: Height, t: number, c: { x: 
 }
 const clamp = (u: number) => Math.max(0, Math.min(1, u));
 
-/** A fire of radius r: puffs that rise and shrink towards the middle, and its glow. */
-export function flames(out: Camps, H: Hash, t: number, x: number, y: number, z: number, r: number, id: number, alpha: number): void {
-  for (let i = 0; i < 9; i++) {
-    const u = (t * FIRE.flames_a_second + H(i, id)) % 1;
-    const a = H(i, id + 1) * 6.283;
-    out.flames.push({ x: x + Math.cos(a) * r * (1 - u), y: y + Math.sin(a) * r * 0.7 * (1 - u), z: z + u * r * 2.4, s: r * (0.6 * (1 - u) + 0.04), id: i + id * 9, alpha });
-  }
-  out.glows.push({ x, y, z: z + r, r: r * FIRE.glow, id, alpha });
-}
+/** How far a camp reaches from its middle, in metres. */
+const reach = ({ mpu, size }: Pick<Site, "mpu" | "size">) => (style.close.camp / 2) * (mpu * size);
 
-/**
- * Smoke that rises `tall` metres over a fire of radius r and drifts east. `age`: seconds since it began; without it the
- * column has always stood there.
- */
-export function column(out: Puff[], H: Hash, t: number, x: number, y: number, z: number, r: number, tall: number, id: number, alpha: number, age = Infinity): void {
-  const life = 1 / FIRE.smoke_a_second;
-  const n = 13;
-  for (let i = 0; i < n; i++) {
-    const u = (((age === Infinity ? t : age) / life + (age === Infinity ? H(i, id + 5) : 1 - i / n)) % 1);
-    // A column that has just begun has no puff yet that would be older than it.
-    if (u * life > age) continue;
-    out.push({ x: x + tall * (0.84 * u + 0.07 * u * Math.sin(i + u * 6)), y: y + tall * 0.19 * u, z: z + tall * u, s: r * (0.32 + 1.1 * Math.sin(u * 2.9) ** 0.7), id: i + id * n, alpha: alpha * clamp((1 - u) * 4) });
-  }
-}
+export const camp: GroupKit = {
+  elements: [
+    { id: "camp", family: "sign", what: "By the settings of its side a square with ditch, bank, four gates and streets, or an uneven palisade with tents as they came; the commander's tent and a pennant in the side's colour. A fire or blaze standing in it sets its tents alight", stands_for: "A camp the sources name; where it stood is usually not given and is then marked invented", count_means: "exact", sides: mayOwn("camp"), params: [], verbs: ["appear", "burn", "fade"], layer: "troops", scale: COUNTER_SIZE, status: "draft", version: 3, look: "docs/style.md, Ink plus depth: the owner's pick of 26 Dec (#418)" },
+  ],
+  german: { camp: ["Lager", "Lager"] },
+  clear: 150,
+  burns: reach,
+  stand(out, n, on) {
+    const colours = style.sides[on.side as keyof typeof style.sides];
+    pitch(out, on.H, on.height, on.t, { x: n.x, y: n.y, k: (style.close.camp * (on.mpu * on.size) * n.alpha) / CAMP_WIDE, side: on.side, colours, burn: burnAt(on.marks, n.x, n.y, reach(on)), id: on.id });
+  },
+};

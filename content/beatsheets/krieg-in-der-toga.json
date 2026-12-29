@@ -1,0 +1,477 @@
+{
+  "episode": "krieg-in-der-toga",
+  "version": 1,
+  "date": "2026-12-29",
+  "language": "de",
+  "covers": "Die ganze Folge 3 in elf Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (krieg-in-der-toga-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "political-thriller",
+  "why": "Noch steht kein Karthager einem Römer gegenüber. Der Kampf geht um Verbündete: Wer hat die Kelten, wer hat Spanien, wer bekommt den Weg? Wir sehen beide Seiten werben und wissen früher als Rom, dass es zu spät kommt.",
+  "stakes": "Wo dieser Krieg geführt wird: in Spanien, vor Karthago oder in Italien.",
+  "clock": {
+    "what": "Hannibal muss noch in diesem Jahr nach Italien, und jede Woche schrumpft sein Heer, von neunzigtausend auf fünfzigtausend Mann zu Fuß",
+    "facts": [
+      "goldsworthy-month-beyond-the-ebro",
+      "army-at-the-ebro",
+      "army-over-the-pyrenees"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Hannibals Boten waren längst bei den Kelten. Roms Gesandte wissen es nicht.",
+      "facts": [
+        "pass-hard-not-impossible",
+        "livy-massilia-knows-of-the-gold"
+      ],
+      "until": "die-werber"
+    },
+    {
+      "what": "Hannibal steht schon an der Rhone. Der Konsul glaubt, er sei noch weit weg.",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "until": "der-fluss"
+    },
+    {
+      "what": "NICHT sagen: den Namen des Befehlshabers, der nördlich des Ebro bleibt. Er heißt Hanno, und Folge 4 hat einen anderen Hanno. Den Konsul stellt erst Folge 4 mit Namen vor.",
+      "facts": [
+        "hanno-rules-north-of-the-ebro",
+        "scipio-consul"
+      ]
+    }
+  ],
+  "arcs": [
+    "die-zahl-schrumpft",
+    "die-zweite-front",
+    "die-grenze-am-ebro"
+  ],
+  "blocks": [
+    {
+      "id": "die-toga",
+      "place": "Im Rat von Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünf Römer fragen, ob Karthago hinter dem Angriff auf Sagunt steht",
+          "facts": [
+            "livy-five-old-envoys"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago redet über Verträge und dreht Roms eigenes Argument um",
+          "facts": [
+            "livy-five-old-envoys",
+            "polybius-carthage-pleads-the-treaty"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Römer öffnet die Falte: Krieg",
+          "facts": [
+            "toga-peace-or-war"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Wir nehmen ihn an! Der Krieg ist da, aber noch weiß keiner, wo",
+        "facts": [
+          "toga-peace-or-war"
+        ]
+      }
+    },
+    {
+      "id": "dein-zug",
+      "place": "Hannibals Winterquartier in Neukarthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Nachricht erreicht Hannibal",
+          "facts": [
+            "gades-vows-to-hercules"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom hat mehr Schiffe und kann in Spanien oder in Afrika landen",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Beenden kann er den Krieg nur in Italien",
+          "facts": [
+            "hoyos-why-invade-italy"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Also Italien, zu Fuß. Und am Ende stehen da die Alpen",
+        "facts": [
+          "gades-vows-to-hercules",
+          "messengers-to-the-celts"
+        ]
+      }
+    },
+    {
+      "id": "der-winter",
+      "place": "Neukarthago und Gades",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Boten sind schon bei den Kelten, Hannibal wartet",
+          "facts": [
+            "messengers-to-the-celts",
+            "hoyos-agents-to-the-gauls"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Er schickt die Spanier heim und übergibt Spanien dem Bruder",
+          "facts": [
+            "gades-vows-to-hercules",
+            "hasdrubal-21-elephants"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Boten sagen: schwer, aber nicht unmöglich",
+          "facts": [
+            "pass-hard-not-impossible"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er gelobt Herkules Neues und nennt dem Heer den Tag",
+          "facts": [
+            "gades-vows-to-hercules",
+            "pass-hard-not-impossible",
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hasdrubal-21-elephants"
+        ],
+        "how": "Genannt wird die Zahl der Bronzetafel, und es wird gesagt, woher sie kommt."
+      },
+      "hook": {
+        "what": "Der Tag des Aufbruchs steht fest",
+        "facts": [
+          "pass-hard-not-impossible"
+        ]
+      }
+    },
+    {
+      "id": "die-werber",
+      "place": "Spanien und Gallien, die Gesandten mit der Toga",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Bargusier nehmen Roms Gesandte freundlich auf",
+          "facts": [
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Volkianer halten ihnen Sagunt vor",
+          "facts": [
+            "volciani-turn-rome-away"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie versuchen es in Gallien und werden ausgelacht",
+          "facts": [
+            "volciani-turn-rome-away",
+            "livy-gauls-laugh-at-the-envoys"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In Massilia hören sie, dass Hannibal ihnen zuvorgekommen ist",
+          "facts": [
+            "livy-massilia-knows-of-the-gold"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Zu Hause wartet die Nachricht: Hannibal ist über den Ebro",
+        "facts": [
+          "livy-massilia-knows-of-the-gold"
+        ]
+      }
+    },
+    {
+      "id": "der-ebro",
+      "place": "Am Ufer des Ebro",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Neunzigtausend Mann stehen an der Grenze aus dem Vertrag",
+          "facts": [
+            "ebro-treaty-polybius",
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Im Traum darf Hannibal sich nicht umdrehen, und er tut es",
+          "facts": [
+            "livy-dream-at-the-ebro"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er sieht die Verwüstung Italiens und geht über den Fluss",
+          "facts": [
+            "livy-dream-at-the-ebro",
+            "livy-three-columns"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-dream-at-the-ebro",
+          "polybius-no-divine-guide",
+          "ebro-treaty-polybius"
+        ],
+        "how": "Der Traum wird als Erzählung eingeführt. Danach widerspricht Polybius. Vom Vertrag kommt nur vor, worin sich beide Fassungen einig sind: der Fluss als Grenze."
+      },
+      "hook": {
+        "what": "Dann gehen sie über die Grenze",
+        "facts": [
+          "livy-three-columns"
+        ]
+      }
+    },
+    {
+      "id": "der-preis",
+      "place": "Zwischen Ebro und Pyrenäen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal hat es eilig, aber die Völker hier unterwerfen sich nicht von selbst",
+          "facts": [
+            "goldsworthy-month-beyond-the-ebro",
+            "army-at-the-ebro"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er kämpft schnell und verliert viele Männer",
+          "facts": [
+            "goldsworthy-month-beyond-the-ebro"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Bargusier, Roms Freunde, bekommen einen Aufpasser",
+          "facts": [
+            "hanno-rules-north-of-the-ebro",
+            "livy-bargusii-tired-of-punic-rule"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Zehntausend Mann und das Gepäck bleiben zurück",
+        "facts": [
+          "hanno-rules-north-of-the-ebro",
+          "baggage-left-with-hanno"
+        ]
+      }
+    },
+    {
+      "id": "der-pass",
+      "place": "In den Pyrenäen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Dreitausend Karpetaner machen kehrt",
+          "facts": [
+            "carpetani-turn-back"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Festhalten kann er sie nicht, ohne die anderen zu reizen",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er schickt noch mehr heim und behauptet, es sei sein Wille gewesen",
+          "facts": [
+            "livy-seven-thousand-sent-home"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "livy-seven-thousand-sent-home",
+          "polybius-sent-home-by-design"
+        ],
+        "how": "Erst Livius mit der List, dann Polybius mit dem Plan, jeder einmal genannt. Es wird nicht entschieden."
+      },
+      "hook": {
+        "what": "Zähl mit: Zwanzigtausend Mann fehlen, und die Alpen kommen erst noch",
+        "facts": [
+          "goldsworthy-twenty-thousand-lost",
+          "army-over-the-pyrenees"
+        ]
+      }
+    },
+    {
+      "id": "der-po",
+      "place": "In der Ebene am Po",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom baut zwei Städte auf gallischem Boden",
+          "facts": [
+            "colonies-placentia-cremona"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Boier warten seit Langem auf eine Gelegenheit",
+          "facts": [
+            "boii-revolt-polybius",
+            "livy-boii-revolt-over-colonies"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Siedler fliehen nach Mutina",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Die Friedensgespräche sind eine Falle",
+          "facts": [
+            "boii-seize-the-land-commissioners"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "boii-revolt-polybius",
+          "livy-boii-revolt-over-colonies"
+        ],
+        "how": "Beide Gründe stehen nebeneinander: bei Livius die Städte, bei Polybius die Nachricht von Hannibal."
+      },
+      "hook": {
+        "what": "Ihr kommt frei, wenn wir unsere Geiseln zurückhaben",
+        "facts": [
+          "boii-seize-the-land-commissioners"
+        ]
+      }
+    },
+    {
+      "id": "der-wald",
+      "place": "Auf der Straße nach Mutina, dann in Rom",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Manlius marschiert wütend los, ohne Späher",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Wald schlägt zweimal zu",
+          "facts": [
+            "manlius-ambushed-in-the-woods"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom schickt Truppen zu Hilfe, die für Spanien gedacht waren",
+          "facts": [
+            "scipios-legions-sent-to-the-rescue"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Hannibal ist schneller unterwegs, als sie alle glauben",
+        "facts": [
+          "scipio-thinks-hannibal-far"
+        ]
+      }
+    },
+    {
+      "id": "der-gast",
+      "place": "Bei Ruscino in Gallien",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gallier sammeln sich mit Waffen, aus Angst",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal kommt als Gast und mit Geschenken",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Heer zieht vorbei, und keiner hebt die Hand",
+          "facts": [
+            "livy-gifts-open-the-way-at-ruscino"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fürs Erste öffnen Geschenke den Weg",
+        "facts": [
+          "livy-gifts-open-the-way-at-ruscino"
+        ]
+      }
+    },
+    {
+      "id": "der-fluss",
+      "place": "Unterwegs zur Rhone, zu Land und zur See",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Fünfzigtausend Mann marschieren leicht und schnell",
+          "facts": [
+            "army-over-the-pyrenees",
+            "goldsworthy-living-off-the-harvest"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Der Konsul segelt nach Westen und glaubt Hannibal weit weg",
+          "facts": [
+            "scipio-lands-at-massalia",
+            "scipio-thinks-hannibal-far"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal steht schon an der Rhone",
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Am anderen Ufer sammeln sich Männer mit Waffen, und die wollen keinen Gast",
+        "facts": [
+          "volcae-hold-the-far-bank"
+        ]
+      }
+    }
+  ]
+}

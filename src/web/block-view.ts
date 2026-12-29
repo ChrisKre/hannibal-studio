@@ -11,15 +11,18 @@ import { clearings, H, sideOf, type Plan, planAt, sizeAt } from "../scene/blocks
 import { between, borderBlocks, citiesOf, citySides, type CityStand, cityStates, landUnder, MAP, type Realms, type RealmsInput, realmsOf, stateOf, type Then, thenKey, townParts, townsBetween, townsOf, type TownStand } from "../scene/block-map.ts";
 import type { Projection } from "../geo/projection.ts";
 import type { Stage } from "./ground.ts";
-import { type LeaderStand, leaderWide } from "../scene/host.ts";
+import { type LeaderStand, leaderWide } from "../kits/banner/index.ts";
+import { burnAt } from "../kits/fire/index.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
 import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
+import { drawWakes } from "../kits/wake/draw.ts";
 import { CAMPAIGN } from "../scene/settings.ts";
 import { onGroup } from "../kits/signs/index.ts";
+import { wholeMap } from "../kits/signs/whole.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -198,11 +201,10 @@ export class BlockView {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
       const states = input ? cityStates(input, m.realms?.then ?? { year: 218 }, m.realms?.from) : {};
-      const fires = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
       const top = (s: string) => (style.sides as Record<string, { top: string }>)[s]!.top;
       for (const c of cities) {
         // A fire of the scene that stands in a city sets it alight, as it does a camp.
-        Object.assign(c, states[c.id], { burn: Math.max(0, ...fires.filter((f) => Math.hypot(f.x - c.x, f.y - c.y) < c.reach).map((f) => f.alpha)) });
+        Object.assign(c, states[c.id], { burn: burnAt(m.marks, c.x, c.y, c.reach) });
         cityScene(plan.camps, c, this.r.on, m.t, c.by ? top(c.by) : null);
       }
       towns = this.towns(m, view, cities);
@@ -243,9 +245,25 @@ export class BlockView {
     this.over(ctx, m, u);
     // A sign of a group with a commander stands beside his banner.
     const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
-    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners);
+    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
+      const [x, y] = this.ground(a!, b!);
+      return [(x - this.g.west) / (this.g.w * this.g.cell), (this.g.north - y) / (this.g.h * this.g.cell)];
+    }) }));
     ctx.restore();
     credit(ctx, u);
+  }
+
+  private sheet: HTMLCanvasElement | null = null;
+  /** The whole stage as ink for a small map. */
+  private whole(): HTMLCanvasElement {
+    if (this.sheet) return this.sheet;
+    const c = (this.sheet = document.createElement("canvas"));
+    const { w, h, ink } = wholeMap(this.r.on, this.g, 640);
+    [c.width, c.height] = [w, h];
+    const im = new ImageData(w, h);
+    ink.forEach((k, i) => (im.data[4 * i + 3] = Math.round(255 * k)));
+    c.getContext("2d")!.putImageData(im, 0, 0);
+    return c;
   }
 
   /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/features/campaign-map/README.md). */
@@ -402,6 +420,7 @@ export class BlockView {
     const dim = 1 - 0.45 * p.light.night;
     // Ink does not get thinner than half on wide pictures, where the boats are smaller.
     const fine = u * sizeAt(p.view.mpu);
+    drawWakes(x, p.flat.dashes, (...q) => this.r.px(...q), u, dim, INK.water);
     x.lineCap = "round";
     for (const o of p.flat.wakes) {
       if (o.alpha < 0.3) continue;

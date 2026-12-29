@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander, their trail, fog and the spotlight are drawn; roads, ports and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | **Still open** | [proposal.md](proposal.md): how the toolkit is written, corrected and built, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
@@ -30,11 +30,15 @@ One order of size: capital, large city, army, town, village, tree. Each is clear
 
 ![The column, stations with numbers, arrows, chevrons](evidence/movement.jpg)
 
-1. **The army is the arrow.** It stretches into a column with its leader in front, a trodden trail behind it and a dashed plan ahead. It gets shorter as the army shrinks.
+1. **The army is the arrow.** It stretches into a column with its leader in front, a trodden trail behind it and a dashed plan ahead. It gets shorter as the army shrinks. The trail comes by itself with every march of small men and needs nothing in the scene file: pale ground, barer with every unit that passes, which fades a little and stays until a cut shows the army somewhere else. Woods do not grow back on it.
+
+   ![The trail from the Ebro over the Pyrenees to the last man of the column](evidence/trail.jpg)
 2. **For a look back** it stands at each station, smaller each time, with the number as text.
 3. **Large arrows** only for plans and overviews.
 
-At sea the same holds: a few ships, a dashed wake behind them.
+At sea the same holds: a few ships, a dashed wake behind them. The wake comes by itself too, lies still on the water and is gone after some seconds, so that it never looks like a plan.
+
+![Two fleets part before Massalia, each with its wake](evidence/wake.jpg)
 
 ## The army and its commander
 
@@ -59,7 +63,7 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 **The banner** is a cloth on a pole: the commander's portrait on the side's colour, and over its upper edge a plate with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a square cloth with a fringe, Carthage a disc in a crescent and a cloth with three points. It stands on the land at the head of the army and faces the camera. Its lower edge waves a little while the army stands, more while it marches, and then the pole sways a little; the portrait keeps its shape. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
 
-**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/banners.ts` (the banner).
+**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/kits/banner/draw.ts` (the banner).
 
 ## Cities
 
@@ -168,7 +172,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 |---|---|---|
 | **Where and when** | | |
 | Dive in and pull out | "Now it happens here", only [before a close stage](#the-camera-stands-still) | Partly: inside one map, not into a close stage |
-| Small map in the corner | Where this picture lies in the whole | No |
+| Small map in the corner | Where this picture lies in the whole | Yes, `inset` |
 | Name of a land | What this land is called | Yes |
 | Date plate | When we are, and that time jumps | Yes |
 | Stones for days | How long the way takes, a stone for each day | No |
@@ -180,9 +184,9 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Two commanders face each other | The balance before a battle that decides something | No |
 | Small label for a word | What a strange word means | Yes |
 | **Who goes where** | | |
-| The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
+| The army is the arrow | Who marches where, and how the army melts | Yes, with its trail |
 | Arrow for a plan | What someone means to do | Yes |
-| Fleet with a wake | An army on the sea | Partly: ships, no wake |
+| Fleet with a wake | An army on the sea | Yes |
 | Race against each other | Two want the same place, one is too late | Yes |
 | Letter or envoys on the way | News travels, and it takes time | Yes |
 | **Who holds what** | | |
@@ -200,7 +204,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Height of the way | How steep it is | No |
 | One big number | The one figure to remember | Yes |
 | **How do we know** | | |
-| Fog | What one side does not know | No |
+| Fog | What one side does not know | Yes ([formats](../scenes/formats.md#scenes-contentscenesidjson), `fog`) |
 | Card with the source | Who says so | Yes |
 | Two versions side by side | The sources disagree | No |
 | Several possible ways | Nobody knows which way he took | No |
@@ -278,7 +282,9 @@ In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sig
 ![Spotlight, fog, scars, letter](evidence/story.jpg)
 
 - **Spotlight:** the land the narrator speaks about stays lit, the rest goes dark.
-- **Fog:** the map shows what one side knows; Hannibal is somewhere in the dark.
+- **Fog:** the map shows what one side knows; Hannibal is somewhere in the dark. It covers armies, banners and names, never the signs, and tears open from the place the news comes from. That a side did not know is a claim: the scene names its facts, or says that it is assumed.
+
+  ![A trial: fog over the Rhône valley, which opens from the river's mouth](evidence/fog.jpg)
 - **Scars stay:** each battle leaves its mark, and the map fills up over the series.
 
 ## Rules

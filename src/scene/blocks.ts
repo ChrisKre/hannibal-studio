@@ -7,14 +7,17 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
-import { standKits } from "../kits/ground.ts";
-import { KITS } from "../kits/index.ts";
-import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
+import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/banner/index.ts";
+import { standGroup, standKits } from "../kits/ground.ts";
+import { groupKit, KITS } from "../kits/index.ts";
+import type { Camps } from "../kits/kit.ts";
+import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
-import { type Around, bannerFoot, leaderAt, COMMANDERS, type Marching, movedOf, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
 import { lookOfSide, OTHERS } from "./settings.ts";
@@ -107,6 +110,8 @@ export interface Flat {
   wakes: { x: number; y: number; z: number; h: number; s: number; raft: boolean; id: number; alpha: number }[];
   rings: { x: number; y: number; z: number; r: number; id: number; alpha: number }[];
   ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
+  /** The dashed wake behind the ships of a campaign map. */
+  dashes: Dash[];
 }
 export interface Plan {
   t: number;
@@ -125,7 +130,7 @@ export interface Plan {
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
   troops: Troops;
-  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men. */
+  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men; on a campaign map the trail behind an army. */
   dust: Dust[];
   trodden: Trodden | null;
 }
@@ -137,12 +142,12 @@ export const SAIL = { at: 0.06, up: 0.44, lean: 0.75 };
 const FACE = 60;
 
 /** What the plan can draw; a scene that shows anything else is not drawn in blocks yet. */
-const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "fire", "blaze", "camp", "counter.foot", "counter.horse", "counter.column", "counter.hero"]);
+const DRAWS = new Set(["boat", "raft", "ship", "elephant", "horse", "counter.foot", "counter.horse", "counter.column", "counter.hero"]);
 /** Why a scene cannot be drawn in blocks yet, or null when it can. Said on the page and in the terminal. */
 export function notInBlocks(file: SceneFile, cell: number): string | null {
   if (cell > MAP_CELL && file.troops?.some((k) => k.look === "mass")) return "on a campaign map troops are blocks or men, never a mass (#551, #417)";
   if (cell <= MAP_CELL && file.groups.some((g) => g.leader)) return "a \"leader\" stands on the campaign map only; close up a person is a counter.hero (#417)";
-  const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
+  const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e) && !groupKit(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
   const undrawn = KITS.filter((k) => k.undrawn).map((k) => k.list);
@@ -390,13 +395,13 @@ export function clearings(scene: Scene): Pair[] {
     const k = `${Math.round(p[0] / 60)},${Math.round(p[1] / 60)}`;
     if (!seen.has(k)) seen.add(k), out.push(p);
   };
-  const camps = new Set(scene.file.groups.filter((g) => g.element === "camp").map((g) => g.id));
+  const wide = new Map(scene.file.groups.map((g) => [g.id, groupKit(g.element)?.clear]));
   for (const [key, L] of tracks(scene))
     for (const p of L.p) {
       if (!p) continue;
       add(p);
-      // A camp is wider than a unit.
-      if (camps.has(key.slice(0, key.lastIndexOf("/")))) for (let i = 0; i < 8; i++) add([p[0] + 150 * Math.cos((i * Math.PI) / 4), p[1] + 150 * Math.sin((i * Math.PI) / 4)]);
+      const r = wide.get(key.slice(0, key.lastIndexOf("/")));
+      if (r) for (let i = 0; i < 8; i++) add([p[0] + r * Math.cos((i * Math.PI) / 4), p[1] + r * Math.sin((i * Math.PI) / 4)]);
     }
   return out;
 }
@@ -485,14 +490,10 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const portraits: Portrait[] = [];
   const leaders: LeaderStand[] = [];
   const walking: Pair[] = [];
+  const trods: Trod[] = [];
   const armies: Plan["armies"] = [];
-  const flat: Flat = { wakes: [], rings: [], ropes: [] };
+  const flat: Flat = { wakes: [], rings: [], ropes: [], dashes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
-  const burning = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
-  const stands = m.marks.filter((q) => q.element === "camp" && q.alpha > 0.02);
-  /** How far a camp reaches from its middle, in metres: a fire within it sets its tents alight. */
-  const reach = (CLOSE.camp / 2) * u0;
-  const within = (f: Mark, c: Mark) => Math.hypot(f.x - c.x, f.y - c.y) < reach;
   const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
   const horses: { x: number; y: number; z: number; alpha: number }[] = [];
   const rafts = m.marks.filter((q) => q.element === "raft" && q.alpha > 0.5);
@@ -628,6 +629,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         acts("crew", i, id);
       }
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
+      if (on.map) flat.dashes.push(...wakeOf((T) => (T === t ? [n.x, n.y] : was(track, T, [n.x, n.y], t)), t, 0.55 * s, 1280 * mpu, a));
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
       const k = (u0 * a * CLOSE.elephant) / e[0]!;
@@ -668,16 +670,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const own = on.height(x, y);
         blocks.push({ of, x, y, z: (on.map ? own + ((z - own) * 2) / 3 : own) + tall / 2 + Math.max(0, Math.sin(step)) * 4.2 * wild * k, h: -w, pitch: 0.09 * Math.cos(step) * wild, ...(on.map ? {} : { up: slope(x, y, Math.max(12, L)) }), L, W, H: tall, side: sideOf(n.side), mark: "none", part: [0, 0, 1, 1], guard: true });
       }
-    } else if (n.element === "fire" || n.element === "blaze") {
-      // In a camp its tents burn instead, below.
-      if (stands.some((c) => within(n, c))) continue;
-      const r = CLOSE.fire * mpu * (on.map ? 1 : sizeAt(mpu)) * a;
-      flames(camps, H, t, n.x, n.y, z + 0.3 * r, r, id, a);
-      if (n.element === "blaze") column(camps.smoke, H, t, n.x, n.y, z + r, r, 9 * r, id, a);
-    } else if (n.element === "camp") {
-      const burn = Math.max(0, ...burning.filter((f) => within(f, n)).map((f) => f.alpha));
-      const side = sideOf(n.side) as keyof typeof style.sides;
-      addCamp(camps, H, on.height, t, { x: n.x, y: n.y, k: (CLOSE.camp * u0 * a) / CAMP_WIDE, side, colours: style.sides[side], burn, id });
+    } else if (standGroup(camps, n, { H, t, mpu, size: sizeAt(mpu), height: on.height, map: !!on.map, id, side: sideOf(n.side), marks: m.marks })) {
+      // Drawn by the collection.
     } else {
       /** The army on the march is a column; it draws out and closes up again over some seconds, never at once. */
       const columnAt = (t: number, now: Pair) => {
@@ -696,6 +690,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         if (leader) leaders.push(leader);
         if (on.map && m.troops === "men") {
           const list = marching(scene, g, n, t, wide, on);
+          trods.push(...trodOf(scene, on, wayOf(scene, g, n, wide, on), t, n.alpha));
           const c = style.campaign.men;
           const tall = c.tall * wide;
           for (const w of list) {
@@ -736,6 +731,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
     }
   }
+  // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
+  const ships = props.filter((q) => q.kind === "ship");
+  flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
   standKits(camps, m.effects, { H, t, mpu, height: on.height });
   makeRoom(men);
   for (const q of men) q.stand();
@@ -771,5 +769,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

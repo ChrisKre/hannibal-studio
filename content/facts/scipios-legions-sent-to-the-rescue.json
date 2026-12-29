@@ -1,0 +1,33 @@
+{
+  "claim": "Polybius says that when Rome heard that its fourth legion was surrounded by the Boii, it hurried the legions meant for Publius to its relief under a praetor and told him to raise others from the allies; Livy has the praetor Atilius go with one legion and 5,000 allies, and Publius Cornelius leave with a newly raised legion in place of the one sent",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-3-40",
+      "words": "τὸ τέταρτον στρατόπεδον περιειλημμένον ὑπὸ τῶν Βοίων πολιορκεῖται"
+    },
+    {
+      "source": "polybius-greek-3-40",
+      "words": "τὰ μὲν τῷ Ποπλίῳ προκεχειρισμένα στρατόπεδα κατὰ σπουδὴν ἐξαπέστελλον ἐπὶ τὴν τούτων βοήθειαν"
+    },
+    {
+      "source": "polybius-shuckburgh-3-40",
+      "words": "ordered the Consul to enrol two more legions for himself from the allies"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "C. Atilium praetorem cum una legione Romana et quinque milibus sociorum"
+    },
+    {
+      "source": "livy-latin-21-26",
+      "words": "in locum eius quae missa cum praetore erat scripta legione nova"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "An army meant for Spain marches off to save another",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "ae756bb67f924e7890e17936c6f917ceaffe5bb51349904ed38db640427260ce"
+  }
+}

@@ -10,7 +10,8 @@ import { readGround } from "../src/map/ground-pack.ts";
 import { blockGround, footing, type Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { bannerFoot, clothAt, COMMANDERS, outline, sharesAt, standing } from "../src/scene/host.ts";
+import { bannerFoot, clothAt, COMMANDERS } from "../src/kits/banner/index.ts";
+import { outline, sharesAt, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const WIDE = 1e6;

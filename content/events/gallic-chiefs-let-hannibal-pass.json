@@ -1,0 +1,26 @@
+{
+  "title": "Gallic chiefs in arms at Ruscino let Hannibal's army pass",
+  "facts": [
+    "livy-gifts-open-the-way-at-ruscino"
+  ],
+  "who": [
+    "hannibal",
+    "carthaginian-army"
+  ],
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "over-the-ebro"
+  ],
+  "before": [
+    "rhone-crossing"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}
