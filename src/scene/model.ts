@@ -9,11 +9,12 @@
  */
 
 import style from "../../data/block-style.json" with { type: "json" };
-import { elementOf, SIDES, type Side } from "./elements.ts";
+import { elementOf } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
+import { CAMPAIGN, CITY_IDS, type Side, SIDES } from "./settings.ts";
 import { checkSigns, type Sign, type SignNow, signsAt } from "./signs.ts";
 import type { Then } from "./block-map.ts";
 
@@ -338,8 +339,6 @@ export interface Spotlight extends Lockable {
   /** How long it takes to fall and to lift; 1 second unless said. */
   seconds?: number;
 }
-/** The cities with a model on the campaign map (src/scene/block-map.ts, src/web/block-cities.ts). */
-export const CITY_IDS = ["rome", "carthage", "new-carthage", "saguntum", "syracuse", "massalia", "capua", "tarentum"] as string[];
 /** What the viewer sees of a city on the campaign map; each step has all of the one before. */
 export const CITY_SHOWS = ["hidden", "visible", "named", "lit", "large"] as const;
 /**
@@ -1039,8 +1038,8 @@ export function momentOf(s: Scene, t: number): Moment {
   const last = shown[shown.length - 1];
   if (last && last.year !== null) {
     const before = shown[shown.length - 2];
-    const same = before && before.year === last.year && before.after === last.after && (before.campaign ?? "hannibal") === (last.campaign ?? "hannibal");
-    realms = { campaign: last.campaign ?? "hannibal", then: last.after === undefined ? { year: last.year! } : { after: last.after }, alpha: same ? 1 : progress(t, at(last.at), lengthOf(last, s.beats), last.ease) };
+    const same = before && before.year === last.year && before.after === last.after && (before.campaign ?? CAMPAIGN) === (last.campaign ?? CAMPAIGN);
+    realms = { campaign: last.campaign ?? CAMPAIGN, then: last.after === undefined ? { year: last.year! } : { after: last.after }, alpha: same ? 1 : progress(t, at(last.at), lengthOf(last, s.beats), last.ease) };
   }
   const grows: Moment["grows"] = {};
   for (const g of f.grows) grows[g.area] = Math.min(1, Math.max(0, (t - at(g.at)) / (g.seconds ?? GROW)));

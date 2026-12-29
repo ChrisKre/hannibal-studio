@@ -62,7 +62,7 @@ export function loadScene(root: string, name: string): Scene {
 export function sceneSite(root: string, entry: string, code = root): Site {
   return {
     dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three"), portraits: join(code, "data", "portraits") },
-    files: Object.fromEntries(["block-style.json", "battle-tempo.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
+    files: Object.fromEntries(["block-style.json", "battle-tempo.json", "series.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
     // Who held what, from the events as they are now (#522).
     made: { "/world.json": () => readWorld(root), "/facts.json": () => worldFacts(root) },
     entry,

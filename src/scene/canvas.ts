@@ -14,7 +14,8 @@ import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 import { sceneSite } from "./command.ts";
-import { ELEMENTS, type Element, SIDES } from "./elements.ts";
+import { ELEMENTS, type Element } from "./elements.ts";
+import { OWNERS, SIDES } from "./settings.ts";
 import { forward, type Projection } from "../map/projection.ts";
 import { beatTimes, type Pair, type SceneFile, type Script } from "./model.ts";
 import { recordCanvases } from "./release.ts";
@@ -170,7 +171,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     const rungs = e.id === "light" ? ["day", "evening", "golden"] : ["evening", "night", "night"];
     s.time = ZOOMS.map((z, i) => ({ at: z.id, light: rungs[i], hour: rungs[i], assume: "canvas" }));
     s.camera = ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: 12 }));
-    for (const [i, side] of ["carthage", "rome", "gauls"].entries())
+    for (const [i, side] of OWNERS.entries())
       s.groups!.push({ id: `k${i}`, element: "counter.foot", side, count: 1, basis: "invented", note: "canvas", keys: [{ at: "far", line: [at(col(i, 3) - 0.02, 0.04, 12), at(col(i, 3) + 0.02, 0.04, 12)], alpha: 1 }] });
   } else return null;
   // The row and column names, so the owner can say which cell a comment is about.

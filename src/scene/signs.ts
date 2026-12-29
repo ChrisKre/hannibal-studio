@@ -3,7 +3,7 @@
  * scene file's list `signs` says what a sign is, its words, its place and its facts; how it looks is one named style
  * (`signs` in data/block-style.json), drawn by src/web/signs.ts. Exact format: docs/features/campaign-map/formats.md.
  */
-import { type Side, SIDES } from "./elements.ts";
+import { type Side, SIDES } from "./settings.ts";
 import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, groupAt, place, timeOf } from "./model.ts";
 
 /** `region` the name of a land; `word` a small label that explains something; `intro` a card for a new person; `number`
