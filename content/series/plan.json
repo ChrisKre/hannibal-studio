@@ -1,7 +1,7 @@
 {
-  "run": "2026-12-26",
-  "date": "2026-12-26",
-  "note": "First weekly run. Takes in the facts, outlines, beat sheet and Rhône scripts of 8 to 22 Dec. Blocks of episodes 1 to 3 widened; in the firm episodes 4 to 7 only what is now known, built or closed is brought up to date, and everything new for them stands under ideas. Writes no beats; every block names its facts or a gap.",
+  "run": "2026-12-29",
+  "date": "2026-12-29",
+  "note": "The first plan of the whole war: episodes 8 to 30 now have their blocks, after the whole reading list was read. Episodes 1 to 3 are widened. In the firm episodes 4 to 7 only gaps that new facts close are closed; everything else new for them stands under ideas. Writes no beats; every block names its facts or a gap.",
   "arcs": [
     {
       "id": "die-zahl-schrumpft",
@@ -39,7 +39,7 @@
       "id": "37-elefanten",
       "title": "37 Elefanten",
       "thread": "elephants",
-      "tells": "From the rafts on the Rhône to the last elephant in the marshes",
+      "tells": "From the rafts on the Rhône to the last elephant in the marshes; then other elephants, which harm their own side, until the peace takes them all",
       "steps": [
         {
           "episode": "ueber-die-alpen",
@@ -60,6 +60,30 @@
           "what": "Hannibal rides the last one through the marshes and loses an eye",
           "facts": [
             "hannibal-loses-an-eye"
+          ]
+        },
+        {
+          "episode": "hasdrubal",
+          "what": "Hasdrubal's ten at the Metaurus throw both lines into confusion",
+          "facts": [
+            "metaurus-elephants-harm-both-sides"
+          ]
+        },
+        {
+          "episode": "zama",
+          "what": "more than eighty at Zama: some turn back on Carthage's own Numidians, others run off down the lanes Scipio left open",
+          "facts": [
+            "polybius-hannibals-order-at-zama",
+            "polybius-lanes-for-the-elephants",
+            "polybius-elephants-run-down-the-lanes",
+            "zama-elephants-turn"
+          ]
+        },
+        {
+          "episode": "der-frieden",
+          "what": "payoff: Carthage is to hand over all its elephants",
+          "facts": [
+            "peace-terms-201"
           ]
         }
       ]
@@ -127,9 +151,11 @@
         },
         {
           "episode": "lacinium",
-          "what": "payoff: the altar at Lacinium",
-          "facts": [],
-          "gap": "facts on altar-at-lacinium to be read when episode 24 is planned"
+          "what": "payoff: the altar near the temple of Juno Lacinia, its inscription in Punic and Greek; Polybius takes the count of the army from Hannibal's own inscription there",
+          "facts": [
+            "lacinium-altar-livy",
+            "army-reaches-italy"
+          ]
         }
       ]
     },
@@ -137,7 +163,7 @@
       "id": "die-zweite-front",
       "title": "Die zweite Front",
       "thread": "spain",
-      "tells": "Spain stays at war behind Hannibal",
+      "tells": "Spain stays at war behind Hannibal, until Carthage has lost it",
       "steps": [
         {
           "episode": "krieg-in-der-toga",
@@ -161,6 +187,22 @@
             "abilyx-frees-the-hostages",
             "polybius-publius-scipio-twenty-ships",
             "scipio-brothers-killed"
+          ]
+        },
+        {
+          "episode": "neukarthago",
+          "what": "the city that holds Carthage's money and the hostages of Iberia falls",
+          "facts": [
+            "polybius-why-new-carthage",
+            "new-carthage-stormed"
+          ]
+        },
+        {
+          "episode": "ilipa",
+          "what": "payoff: Carthage is driven out of Spain",
+          "facts": [
+            "ilipa-flight",
+            "livy-carthage-driven-from-spain"
           ]
         }
       ]
@@ -193,6 +235,541 @@
           ]
         }
       ]
+    },
+    {
+      "id": "vom-schwur-zum-gift",
+      "title": "Vom Schwur zum Gift",
+      "thread": "the-oath",
+      "tells": "The frame of the series: a boy swears at an altar; an old man tells a king of it to win back his trust, and dies by poison",
+      "steps": [
+        {
+          "episode": "der-schwur",
+          "what": "the oath at nine",
+          "facts": [
+            "oath-at-the-altar",
+            "polybius-hamilcar-crosses-with-his-son"
+          ]
+        },
+        {
+          "episode": "der-frieden",
+          "what": "back in the city he left as a boy, he does not know its customs",
+          "facts": [
+            "hannibal-pulls-a-speaker-down"
+          ]
+        },
+        {
+          "episode": "das-gift",
+          "what": "payoff: the oath told to King Antiochus; the poison",
+          "facts": [
+            "livy-hannibal-tells-the-king-of-his-oath",
+            "oath-at-the-altar",
+            "hannibal-takes-poison"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "was-aus-sagunt-wird",
+      "title": "Was aus Sagunt wird",
+      "tells": "The city over which the war began: taken by Hannibal, given back to the survivors, and at last its envoys in Rome",
+      "steps": [
+        {
+          "episode": "sagunt",
+          "what": "the city falls",
+          "facts": [
+            "saguntum-taken-eighth-month",
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "episode": "die-scipionen-fallen",
+          "what": "Rome takes it back for those of its people who had survived. The year is open",
+          "facts": [
+            "livy-saguntum-given-back",
+            "saguntum-return-year-open"
+          ]
+        },
+        {
+          "episode": "lacinium",
+          "what": "payoff: ten envoys thank the Senate and bring a golden crown",
+          "facts": [
+            "livy-saguntum-thanks-rome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wer-die-seite-wechselt",
+      "title": "Wer die Seite wechselt",
+      "thread": "allies-change-sides",
+      "tells": "Hannibal courts Rome's allies. None comes at first, then Capua and Tarentum do; then Rome wins them back, one with harshness, others with mild terms",
+      "steps": [
+        {
+          "episode": "fabius",
+          "what": "three horsemen from Campania promise him Capua, yet not one city has gone over",
+          "facts": [
+            "livy-three-campanian-horsemen",
+            "no-city-revolted"
+          ]
+        },
+        {
+          "episode": "nach-cannae",
+          "what": "Capua makes its treaty",
+          "facts": [
+            "capua-treaty"
+          ]
+        },
+        {
+          "episode": "tarent",
+          "what": "Tarentum opens a gate, but its citadel stays Roman",
+          "facts": [
+            "hannibal-takes-tarentum",
+            "livy-tarentum-cut-off-from-its-citadel"
+          ]
+        },
+        {
+          "episode": "capua",
+          "what": "payoff: Capua surrenders and loses its self-government",
+          "facts": [
+            "capua-surrenders",
+            "livy-capua-city-without-a-state"
+          ]
+        },
+        {
+          "episode": "fabius-und-marcellus",
+          "what": "payoff: Tarentum is lost by the trick that won it; the Hirpini and Lucanians get away with a reprimand",
+          "facts": [
+            "livy-the-romans-have-their-hannibal",
+            "goldsworthy-mild-terms-bring-towns-back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rom-gibt-nicht-auf",
+      "title": "Rom gibt nicht auf",
+      "thread": "rome-does-not-break",
+      "tells": "After each blow Rome carries on, and the price rises",
+      "steps": [
+        {
+          "episode": "fabius",
+          "what": "a dictator who will not fight",
+          "facts": [
+            "fabius-made-dictator",
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "episode": "nach-cannae",
+          "what": "Rome buys and arms slaves and refuses to ransom its own prisoners",
+          "facts": [
+            "livy-slaves-armed-after-cannae",
+            "livy-senate-refuses-the-ransom"
+          ]
+        },
+        {
+          "episode": "hannibal-ante-portas",
+          "what": "payoff: while Hannibal stands before the walls, soldiers march off to Spain",
+          "facts": [
+            "livy-will-and-luck-before-rome"
+          ]
+        },
+        {
+          "episode": "fabius-und-marcellus",
+          "what": "twelve colonies say they have nothing left, eighteen stand",
+          "facts": [
+            "livy-twelve-colonies-refuse",
+            "livy-eighteen-colonies-stand"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "der-mann-der-wartete",
+      "title": "Der Mann, der wartete",
+      "tells": "Fabius from the scorned dictator to the old man who warns against Africa and dies in the year Hannibal leaves Italy",
+      "steps": [
+        {
+          "episode": "fabius",
+          "what": "he follows on the heights and does not fight",
+          "facts": [
+            "livy-fabius-keeps-to-the-heights",
+            "fabius-refuses-battle"
+          ]
+        },
+        {
+          "episode": "der-weg-nach-cannae",
+          "what": "his advice to Paullus, as Livy has it",
+          "facts": [
+            "livy-fabius-advises-paullus",
+            "goldsworthy-paullus-not-fabian"
+          ]
+        },
+        {
+          "episode": "tarent",
+          "what": "he gets off his horse for his son, the consul",
+          "facts": [
+            "livy-fabius-dismounts-for-his-son"
+          ]
+        },
+        {
+          "episode": "hannibal-ante-portas",
+          "what": "in Livy he says: Hannibal comes to free Capua, not to besiege Rome",
+          "facts": [
+            "livy-senate-debates-leaving-capua"
+          ]
+        },
+        {
+          "episode": "fabius-und-marcellus",
+          "what": "he takes Tarentum back",
+          "facts": [
+            "tarentum-retaken"
+          ]
+        },
+        {
+          "episode": "lacinium",
+          "what": "he speaks against Scipio's Africa plan",
+          "facts": [
+            "livy-fabius-against-the-africa-plan",
+            "livy-fabius-kept-hannibal-from-winning"
+          ]
+        },
+        {
+          "episode": "heimruf",
+          "what": "payoff: his death, and his warning about Hannibal at home",
+          "facts": [
+            "livy-fabius-dies",
+            "livy-fabius-warned-of-hannibal-at-home"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scipio-waechst",
+      "title": "Scipio wächst",
+      "thread": "scipio-learns",
+      "tells": "The son from the first cavalry fight becomes Hannibal's opposite. That he copied Hannibal is nobody's statement in the facts: show the likeness, and let the historians judge it",
+      "steps": [
+        {
+          "episode": "nach-cannae",
+          "what": "his sword drawn over nobles who want to leave Italy",
+          "facts": [
+            "livy-scipio-draws-his-sword"
+          ]
+        },
+        {
+          "episode": "der-junge-scipio",
+          "what": "favourite of the gods or a cool calculator?",
+          "facts": [
+            "livy-scipio-alone-on-the-capitol",
+            "polybius-scipio-calculates"
+          ]
+        },
+        {
+          "episode": "neukarthago",
+          "what": "a dream for the soldiers, a calculation in a letter",
+          "facts": [
+            "polybius-poseidon-in-a-dream",
+            "polybius-scipio-writes-to-philip"
+          ]
+        },
+        {
+          "episode": "ilipa",
+          "what": "he turns his line inside out; two historians on whether that is his Cannae",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "goldsworthy-ilipa-is-no-cannae",
+            "hoyos-ilipa-subtler-than-hannibal"
+          ]
+        },
+        {
+          "episode": "lacinium",
+          "what": "at Locri he and Hannibal are at the same town, and Hannibal withdraws by night",
+          "facts": [
+            "livy-locri-retaken"
+          ]
+        },
+        {
+          "episode": "zama",
+          "what": "payoff: the two meet, then fight",
+          "facts": [
+            "generals-meet",
+            "cavalry-returns-at-zama",
+            "polybius-does-not-blame-hannibal"
+          ]
+        },
+        {
+          "episode": "das-gift",
+          "what": "after the war he speaks against a move against Hannibal",
+          "facts": [
+            "livy-scipio-speaks-for-hannibal",
+            "livy-hannibal-names-the-greatest-generals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hannibals-brueder",
+      "title": "Hannibals Brüder",
+      "thread": "the-brothers",
+      "tells": "Two brothers are to bring Hannibal a second army. One is beaten at the Metaurus, the other lands far away and dies at sea",
+      "steps": [
+        {
+          "episode": "nach-cannae",
+          "what": "Mago pours out the rings at Carthage",
+          "facts": [
+            "mago-pours-the-rings"
+          ]
+        },
+        {
+          "episode": "die-scipionen-fallen",
+          "what": "Hasdrubal is ordered to Italy, and a lost battle keeps him in Spain",
+          "facts": [
+            "livy-hasdrubal-ordered-to-italy",
+            "livy-hibera-keeps-hasdrubal-out"
+          ]
+        },
+        {
+          "episode": "baecula",
+          "what": "beaten, he saves his money and elephants and heads for the Pyrenees",
+          "facts": [
+            "baecula-hasdrubal-escapes",
+            "hoyos-hasdrubals-march-a-last-effort"
+          ]
+        },
+        {
+          "episode": "hasdrubal",
+          "what": "payoff: Hannibal learns of it from his brother's head",
+          "facts": [
+            "hasdrubal-dies-fighting",
+            "hasdrubal-head-thrown",
+            "livy-hannibal-sees-carthages-fortune"
+          ]
+        },
+        {
+          "episode": "lacinium",
+          "what": "Mago lands in Liguria, some 550 miles from Hannibal",
+          "facts": [
+            "mago-lands-in-italy",
+            "hoyos-mago-too-far-away"
+          ]
+        },
+        {
+          "episode": "heimruf",
+          "what": "payoff: Mago dies at sea",
+          "facts": [
+            "livy-mago-falls-from-the-line",
+            "mago-dies-at-sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "karthago-zu-hause",
+      "title": "Karthago zu Hause",
+      "thread": "carthage-at-home",
+      "tells": "What Hannibal's own city wants: who warns against him, who sends help and where, and who turns on him",
+      "steps": [
+        {
+          "episode": "der-schwur",
+          "what": "in Livy, Hanno would keep the young Hannibal at home, under the laws",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        },
+        {
+          "episode": "sagunt",
+          "what": "in Livy, Hanno alone wants him handed over",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        },
+        {
+          "episode": "nach-cannae",
+          "what": "in Livy, Hanno's questions to Mago",
+          "facts": [
+            "livy-hanno-asks-mago"
+          ]
+        },
+        {
+          "episode": "philipp",
+          "what": "an army meant for Italy goes to Spain",
+          "facts": [
+            "livy-magos-army-sent-to-spain"
+          ]
+        },
+        {
+          "episode": "heimruf",
+          "what": "payoff: in Livy, Hannibal blames Carthage's senate, and Carthage's elders blame Hannibal",
+          "facts": [
+            "livy-hannibal-blames-carthages-senate",
+            "livy-carthages-elders-throw-themselves-down"
+          ]
+        },
+        {
+          "episode": "das-gift",
+          "what": "in office he breaks the judges' power, and his enemies write to Rome",
+          "facts": [
+            "livy-hannibal-breaks-the-judges",
+            "livy-hannibals-enemies-write-to-rome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "die-maenner-von-cannae",
+      "title": "Die Männer von Cannae",
+      "tells": "The survivors whom Rome punishes: sent to Sicily, refused when they ask for danger, and at last taken to Africa by Scipio",
+      "steps": [
+        {
+          "episode": "nach-cannae",
+          "what": "two legions of survivors are sent to Sicily",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ]
+        },
+        {
+          "episode": "syrakus",
+          "what": "they ask for hard and dangerous work, and the senate sees no reason to trust them",
+          "facts": [
+            "livy-cannae-men-ask-to-fight"
+          ]
+        },
+        {
+          "episode": "afrika",
+          "what": "payoff: Scipio takes them to Africa",
+          "facts": [
+            "livy-men-of-cannae-go-to-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wie-man-feinde-begraebt",
+      "title": "Wie man Feinde begräbt",
+      "tells": "Hannibal honours dead Roman generals; Rome throws him his brother's head. Hoyos sets the two side by side",
+      "steps": [
+        {
+          "episode": "nach-cannae",
+          "what": "some writers say he had the consul searched for and buried at Cannae",
+          "facts": [
+            "livy-hannibal-buries-his-dead",
+            "goldsworthy-paullus-buried"
+          ]
+        },
+        {
+          "episode": "tarent",
+          "what": "in the more common story he gives Gracchus a funeral before his own camp",
+          "facts": [
+            "livy-hannibal-buries-gracchus"
+          ]
+        },
+        {
+          "episode": "fabius-und-marcellus",
+          "what": "he buries Marcellus, and keeps his ring for a trick",
+          "facts": [
+            "livy-letter-with-a-dead-mans-ring"
+          ]
+        },
+        {
+          "episode": "hasdrubal",
+          "what": "payoff: Hasdrubal's head",
+          "facts": [
+            "hasdrubal-head-thrown",
+            "hoyos-buried-enemies-and-a-thrown-head"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nero-und-hasdrubal",
+      "title": "Nero und Hasdrubal",
+      "tells": "In Spain Hasdrubal talks his way out of Nero's trap; four years on Nero decides the battle in which Hasdrubal dies",
+      "steps": [
+        {
+          "episode": "der-junge-scipio",
+          "what": "out of the trap, by talk and fog",
+          "facts": [
+            "livy-hasdrubal-talks-his-way-out"
+          ]
+        },
+        {
+          "episode": "hasdrubal",
+          "what": "payoff: Nero marches round the battle",
+          "facts": [
+            "livy-nero-leaves-his-province",
+            "nero-marches-around-the-battle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zwei-koenige-in-numidien",
+      "title": "Zwei Könige in Numidien",
+      "tells": "Masinissa fights for Carthage and Syphax is courted by Rome; then each changes sides, and the horsemen go with them",
+      "steps": [
+        {
+          "episode": "die-scipionen-fallen",
+          "what": "Masinissa's riders hunt Publius Scipio",
+          "facts": [
+            "livy-gala-sides-with-carthage",
+            "livy-masinissa-hunts-publius"
+          ]
+        },
+        {
+          "episode": "baecula",
+          "what": "Scipio sends his nephew home with gifts",
+          "facts": [
+            "livy-massiva-sent-home"
+          ]
+        },
+        {
+          "episode": "ilipa",
+          "what": "Masinissa promises his help; Scipio and Hasdrubal dine with Syphax",
+          "facts": [
+            "livy-masinissa-meets-scipio",
+            "livy-enemies-on-one-couch"
+          ]
+        },
+        {
+          "episode": "afrika",
+          "what": "Syphax marries Hasdrubal's daughter and stands with Carthage; Masinissa joins Scipio",
+          "facts": [
+            "livy-syphax-marries-hasdrubals-daughter",
+            "livy-masinissa-joins-with-few-horsemen"
+          ]
+        },
+        {
+          "episode": "syphax-und-masinissa",
+          "what": "one is taken, the other is called king",
+          "facts": [
+            "syphax-captured",
+            "livy-masinissa-honoured-as-king"
+          ]
+        },
+        {
+          "episode": "zama",
+          "what": "payoff: Masinissa comes back with Laelius and strikes from behind",
+          "facts": [
+            "cavalry-returns-at-zama"
+          ]
+        },
+        {
+          "episode": "der-frieden",
+          "what": "a clause of the peace gives him a claim on land Carthage holds",
+          "facts": [
+            "polybius-masinissas-claim-in-the-peace",
+            "livy-masinissa-gets-cirta"
+          ]
+        },
+        {
+          "episode": "das-gift",
+          "what": "he raids Carthage's rich coast, and Rome leaves the quarrel open",
+          "facts": [
+            "livy-masinissa-takes-the-emporia"
+          ]
+        }
+      ]
     }
   ],
   "introductions": [
@@ -208,14 +785,14 @@
     },
     {
       "id": "hamilcar",
-      "name": "Hamilcar",
+      "entity": "hamilcar",
       "episode": "der-schwur",
       "keep": true,
       "facts": [
+        "polybius-hamilcar-crosses-with-his-son",
         "hamilcar-made-iberians-subjects",
         "oath-at-the-altar"
-      ],
-      "gap": "no entity, and no fact that names Hamilcar as Hannibal's father: oath-at-the-altar says only 'his father' (Livy 21.1, in the library)"
+      ]
     },
     {
       "id": "saguntum",
@@ -264,14 +841,14 @@
     },
     {
       "id": "sempronius",
-      "name": "Sempronius",
+      "entity": "sempronius",
       "episode": "trebia",
       "keep": true,
       "facts": [
         "scipio-consul",
-        "hiero-pledges-help-218"
-      ],
-      "gap": "no entity; his office is known (scipio-consul), but not his march from Sicily or who commanded at the Trebia (Polybius 3.61, 3.68-3.71, in the library)"
+        "sempronius-recalled",
+        "sempronius-joins-scipio"
+      ]
     },
     {
       "id": "flaminius",
@@ -281,6 +858,258 @@
       "facts": [
         "trasimene-ambush",
         "livy-flaminius-without-auspices"
+      ]
+    },
+    {
+      "id": "hasdrubal-the-fair",
+      "entity": "hasdrubal-the-fair",
+      "episode": "der-schwur",
+      "keep": false,
+      "facts": [
+        "ebro-treaty-polybius"
+      ]
+    },
+    {
+      "id": "hiero",
+      "entity": "hiero",
+      "episode": "krieg-in-der-toga",
+      "keep": false,
+      "facts": [
+        "hiero-pledges-help-218"
+      ]
+    },
+    {
+      "id": "fabius",
+      "entity": "fabius",
+      "episode": "fabius",
+      "keep": true,
+      "facts": [
+        "fabius-made-dictator",
+        "livy-fabius-keeps-to-the-heights"
+      ]
+    },
+    {
+      "id": "minucius",
+      "entity": "minucius",
+      "episode": "fabius",
+      "keep": true,
+      "facts": [
+        "livy-minucius-calls-fabius-slow"
+      ]
+    },
+    {
+      "id": "maharbal",
+      "entity": "maharbal",
+      "episode": "fabius",
+      "keep": true,
+      "facts": [
+        "livy-maharbal-raids-to-sinuessa"
+      ]
+    },
+    {
+      "id": "terentius-varro",
+      "entity": "terentius-varro",
+      "episode": "der-weg-nach-cannae",
+      "keep": true,
+      "facts": [
+        "varro-alone-elected",
+        "livy-varro-backs-the-bill"
+      ]
+    },
+    {
+      "id": "aemilius-paullus",
+      "entity": "aemilius-paullus",
+      "episode": "der-weg-nach-cannae",
+      "keep": true,
+      "facts": [
+        "senate-orders-battle"
+      ]
+    },
+    {
+      "id": "mago",
+      "entity": "mago",
+      "episode": "nach-cannae",
+      "keep": true,
+      "facts": [
+        "mago-pours-the-rings"
+      ]
+    },
+    {
+      "id": "marcellus",
+      "entity": "marcellus",
+      "episode": "nach-cannae",
+      "keep": true,
+      "facts": [
+        "livy-marcellus-sallies-from-nola"
+      ]
+    },
+    {
+      "id": "capua",
+      "entity": "capua",
+      "episode": "nach-cannae",
+      "keep": true,
+      "facts": [
+        "capua-treaty"
+      ]
+    },
+    {
+      "id": "philip-v",
+      "entity": "philip-v",
+      "episode": "philipp",
+      "keep": true,
+      "facts": [
+        "treaty-with-philip"
+      ]
+    },
+    {
+      "id": "archimedes",
+      "entity": "archimedes",
+      "episode": "syrakus",
+      "keep": true,
+      "facts": [
+        "archimedes-engines",
+        "polybius-only-one-old-man"
+      ]
+    },
+    {
+      "id": "hieronymus",
+      "entity": "hieronymus",
+      "episode": "syrakus",
+      "keep": false,
+      "facts": [
+        "livy-hieronymus-joins-hannibal"
+      ]
+    },
+    {
+      "id": "hippocrates",
+      "entity": "hippocrates",
+      "episode": "syrakus",
+      "keep": false,
+      "facts": [
+        "polybius-hippocrates-and-epicydes"
+      ]
+    },
+    {
+      "id": "epicydes",
+      "entity": "epicydes",
+      "episode": "syrakus",
+      "keep": false,
+      "facts": [
+        "polybius-hippocrates-and-epicydes"
+      ]
+    },
+    {
+      "id": "tarentum",
+      "entity": "tarentum",
+      "episode": "tarent",
+      "keep": true,
+      "facts": [
+        "livy-tarentum-a-port-for-philip"
+      ]
+    },
+    {
+      "id": "tiberius-gracchus",
+      "entity": "tiberius-gracchus",
+      "episode": "tarent",
+      "keep": true,
+      "facts": [
+        "livy-freedom-for-a-head"
+      ]
+    },
+    {
+      "id": "hasdrubal-barca",
+      "entity": "hasdrubal-barca",
+      "episode": "die-scipionen-fallen",
+      "keep": true,
+      "facts": [
+        "livy-hasdrubal-ordered-to-italy",
+        "livy-hibera-keeps-hasdrubal-out"
+      ]
+    },
+    {
+      "id": "masinissa",
+      "entity": "masinissa",
+      "episode": "die-scipionen-fallen",
+      "keep": true,
+      "facts": [
+        "livy-gala-sides-with-carthage",
+        "livy-masinissa-hunts-publius"
+      ]
+    },
+    {
+      "id": "claudius-nero",
+      "entity": "claudius-nero",
+      "episode": "der-junge-scipio",
+      "keep": true,
+      "facts": [
+        "livy-hasdrubal-talks-his-way-out"
+      ]
+    },
+    {
+      "id": "laelius",
+      "entity": "laelius",
+      "episode": "neukarthago",
+      "keep": true,
+      "facts": [
+        "polybius-only-laelius-knows"
+      ]
+    },
+    {
+      "id": "livius-salinator",
+      "entity": "livius-salinator",
+      "episode": "hasdrubal",
+      "keep": true,
+      "facts": [
+        "livy-salinator-does-not-want-to-be-consul"
+      ]
+    },
+    {
+      "id": "hasdrubal-son-of-gisgo",
+      "entity": "hasdrubal-son-of-gisgo",
+      "episode": "ilipa",
+      "keep": true,
+      "facts": [
+        "livy-spain-divided-207",
+        "livy-hasdrubal-deserts-his-army"
+      ]
+    },
+    {
+      "id": "syphax",
+      "entity": "syphax",
+      "episode": "ilipa",
+      "keep": true,
+      "facts": [
+        "livy-enemies-on-one-couch"
+      ]
+    },
+    {
+      "id": "sophoniba",
+      "name": "Sophoniba",
+      "episode": "syphax-und-masinissa",
+      "keep": true,
+      "facts": [
+        "livy-sophoniba-begs-masinissa",
+        "livy-syphax-marries-hasdrubals-daughter"
+      ],
+      "gap": "no entity for her yet; her facts are there"
+    },
+    {
+      "id": "antiochus",
+      "entity": "antiochus",
+      "episode": "das-gift",
+      "keep": true,
+      "facts": [
+        "livy-hannibal-reaches-antiochus"
+      ]
+    },
+    {
+      "id": "prusias",
+      "entity": "prusias",
+      "episode": "das-gift",
+      "keep": true,
+      "facts": [
+        "hannibal-takes-poison",
+        "livy-whose-idea-was-hannibals-death"
       ]
     }
   ],
@@ -306,14 +1135,27 @@
         {
           "id": "series-opening",
           "kind": "series-opening",
-          "minutes": 1.5,
-          "what": "Instead of a recap: the series question on the campaign map. Two powers, one sea: Carthage has left Sicily, wins back Libya and then gives up Sardinia to Rome",
+          "minutes": 2,
+          "what": "Instead of a recap: the series question on the campaign map. Two powers, one sea: the last fleet of the first war is caught at sea, Carthage leaves Sicily, and Rome makes the peace harder; Carthage wins back Libya and then gives up Sardinia to Rome",
           "facts": [
+            "polybius-aegates",
             "peace-of-lutatius-sicily",
+            "polybius-rome-makes-the-peace-harder",
             "rome-holds-sicily-but-hieros-part",
             "carthage-masters-libya-again",
             "sardinia-given-up"
           ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Hamilcar, the father: in the first war he held a mountain in Sicily in the midst of the enemy; in Livy the loss of Sicily and Sardinia torments him; he crosses to Iberia with his son of nine",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain",
+            "livy-hamilcar-galled-by-sicily-and-sardinia",
+            "polybius-hamilcar-crosses-with-his-son"
+          ],
+          "entity": "hamilcar"
         },
         {
           "id": "setup",
@@ -323,6 +1165,24 @@
             "ebro-treaty-polybius"
           ],
           "arc": "die-grenze-am-ebro"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "The oath itself, told so that the last episode can come back to it: a boy, an altar, one sentence; and who told it",
+          "facts": [
+            "oath-at-the-altar"
+          ],
+          "arc": "vom-schwur-zum-gift"
+        },
+        {
+          "id": "setup-3",
+          "kind": "setup",
+          "what": "Livy's Hanno at Carthage: do not send this boy to Spain, a small fire may start a great blaze. Name him as the leader of the other party; episode 4 has another Hanno",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ],
+          "arc": "karthago-zu-hause"
         },
         {
           "id": "cliffhanger",
@@ -381,6 +1241,29 @@
             "der-schwur"
           ],
           "arc": "die-grenze-am-ebro"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Hanno again, in Livy: the ruins of Saguntum will fall on our own heads",
+          "facts": [
+            "livy-hanno-warns-carthage",
+            "livy-hanno-against-the-young-hannibal"
+          ],
+          "recalls": [
+            "der-schwur"
+          ],
+          "arc": "karthago-zu-hause"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "The end of the city, and those of its people who live on: the series comes back to them",
+          "facts": [
+            "livy-saguntum-taken",
+            "livy-gold-into-the-fire"
+          ],
+          "arc": "was-aus-sagunt-wird"
         },
         {
           "id": "cliffhanger",
@@ -645,13 +1528,11 @@
           "id": "cliffhanger",
           "kind": "cliffhanger",
           "minutes": 0.5,
-          "what": "The consul is wounded and pulls back; a second Roman army is on its way",
+          "what": "The consul is wounded and pulls back; Rome has called the other consul from Sicily to his help",
           "facts": [
             "scipio-wounded-at-the-padus",
-            "scipio-consul",
-            "hiero-pledges-help-218"
-          ],
-          "gap": "that the other consul's army is on its way from Sicily (Polybius 3.61, 3.68-3.71)"
+            "sempronius-recalled"
+          ]
         }
       ]
     },
@@ -690,12 +1571,16 @@
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "Sempronius, the other consul of the year, who was in Sicily",
+          "what": "Sempronius, the other consul of the year: called back from Sicily, he joins the wounded Scipio and wants to fight before anyone can share the glory. How his army came north is told two ways: Polybius has the soldiers forty days on the march, Livy has them go by sea to Ariminum",
           "facts": [
             "scipio-consul",
-            "hiero-pledges-help-218"
+            "sempronius-recalled",
+            "sempronius-joins-scipio",
+            "polybius-sempronius-forty-days",
+            "livy-sempronius-by-sea",
+            "sempronius-wants-the-glory"
           ],
-          "gap": "his march north and the command at the Trebia (Polybius 3.61, 3.68-3.71)"
+          "entity": "sempronius"
         },
         {
           "id": "callback",
@@ -787,6 +1672,2166 @@
           ]
         }
       ]
+    },
+    "fabius": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Night on a ridge: two thousand oxen with burning faggots on their horns",
+          "facts": [
+            "oxen-with-torches"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "Two lost battles, one at a winter river, one in the mist by a lake; the praetor tells the people: we have been beaten in a great battle",
+          "facts": [
+            "trebia-rout",
+            "trasimene-ambush",
+            "praetor-great-battle"
+          ],
+          "recalls": [
+            "trebia",
+            "trasimenischer-see"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Fabius, dictator: absolute power in one hand, and he will not fight. He follows on the heights",
+          "facts": [
+            "fabius-made-dictator",
+            "fabius-refuses-battle",
+            "livy-fabius-keeps-to-the-heights"
+          ],
+          "entity": "fabius"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Minucius, his master of horse, who calls him sluggish and timid",
+          "facts": [
+            "livy-minucius-calls-fabius-slow"
+          ],
+          "entity": "minucius"
+        },
+        {
+          "id": "introduction-3",
+          "kind": "introduction",
+          "what": "Maharbal with the cavalry in the Falernian land, so that his word after Cannae has a face (or already in episode 7, see the idea maharbal)",
+          "facts": [
+            "livy-maharbal-raids-to-sinuessa"
+          ],
+          "entity": "maharbal"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "Three horsemen promise Hannibal Capua; but not one city has gone over",
+          "facts": [
+            "livy-three-campanian-horsemen",
+            "no-city-revolted"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "Why he waits, and what it costs him: Hannibal spares his land alone, to make him look bought",
+          "facts": [
+            "livy-fabius-farm-spared",
+            "fabius-refuses-battle"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Rome now wants eight legions in the field, in Polybius more than ever before",
+          "facts": [
+            "eight-legions"
+          ]
+        }
+      ]
+    },
+    "der-weg-nach-cannae": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "Hannibal takes a citadel full of Roman corn. Its name: Cannae",
+          "facts": [
+            "hannibal-seizes-cannae"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "The man who would not fight, and the rival he had to save",
+          "facts": [
+            "fabius-refuses-battle",
+            "fabius-rescues-minucius"
+          ],
+          "recalls": [
+            "fabius"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Varro: the one man who spoke for Minucius' law, now elected alone. Livy passes on the talk about his father the butcher as talk",
+          "facts": [
+            "varro-alone-elected",
+            "livy-varro-backs-the-bill"
+          ],
+          "entity": "terentius-varro"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Paullus, sent off by the Senate to seek a decisive battle at a good moment",
+          "facts": [
+            "senate-orders-battle"
+          ],
+          "entity": "aemilius-paullus"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Fabius to Paullus, as Livy reports it: some place may become more famous than Trasimene. Goldsworthy doubts that Paullus was Fabius's man",
+          "facts": [
+            "livy-fabius-advises-paullus",
+            "goldsworthy-paullus-not-fabian"
+          ],
+          "recalls": [
+            "fabius",
+            "trasimenischer-see"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Two consuls, one army, and the command changes every day. Tomorrow it is Varro's",
+          "facts": [
+            "alternate-days-command"
+          ]
+        }
+      ]
+    },
+    "cannae": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A line that bulges towards the enemy and is thin on purpose",
+          "facts": [
+            "crescent-line"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.5,
+          "what": "Eight legions, two consuls who command by turns. Short: the battle needs the time",
+          "facts": [
+            "eight-legions",
+            "alternate-days-command"
+          ],
+          "recalls": [
+            "der-weg-nach-cannae"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The Libyans stand there in Roman arms: spoils, in Livy from the Trebia and above all from Trasimene",
+          "facts": [
+            "libyans-in-roman-arms"
+          ],
+          "recalls": [
+            "trebia",
+            "trasimenischer-see"
+          ]
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Paullus on a stone, covered in blood, sends word to Fabius: Livy's scene",
+          "facts": [
+            "lentulus-offers-his-horse",
+            "livy-fabius-advises-paullus"
+          ],
+          "recalls": [
+            "fabius",
+            "der-weg-nach-cannae"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Among the dead in Livy: Minucius, who once saluted Fabius as father",
+          "facts": [
+            "livy-officers-killed-and-captured",
+            "livy-minucius-hails-father"
+          ],
+          "recalls": [
+            "fabius"
+          ]
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Polybius seventy horsemen escape with Varro to Venusia. What will Hannibal do with this victory?",
+          "facts": [
+            "cannae-dead-polybius"
+          ]
+        }
+      ]
+    },
+    "nach-cannae": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Livy's Maharbal: you know how to conquer, not how to use a victory. Then openly: Goldsworthy thinks the talk was probably made up",
+          "facts": [
+            "maharbal-know-how-to-conquer",
+            "goldsworthy-maharbal-scene-doubted"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "The ring closes at Cannae; the two counts of the dead",
+          "facts": [
+            "cannae-encirclement",
+            "cannae-dead-polybius",
+            "cannae-dead-livy"
+          ],
+          "recalls": [
+            "cannae"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The son who saved his father now holds a drawn sword over nobles who want to leave Italy",
+          "facts": [
+            "livy-scipio-draws-his-sword",
+            "son-saves-father"
+          ],
+          "recalls": [
+            "ticinus"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "The survivors go to Sicily, and may not come home before the war is over",
+          "facts": [
+            "goldsworthy-survivors-sent-to-sicily"
+          ],
+          "arc": "die-maenner-von-cannae"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "Hannibal buries his dead; some writers say the Roman consul too",
+          "facts": [
+            "livy-hannibal-buries-his-dead",
+            "goldsworthy-paullus-buried"
+          ],
+          "arc": "wie-man-feinde-begraebt"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The promise of the three horsemen comes true: Capua makes a treaty",
+          "facts": [
+            "capua-treaty",
+            "livy-three-campanian-horsemen"
+          ],
+          "recalls": [
+            "fabius"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Marcellus, behind three closed gates at Nola",
+          "facts": [
+            "livy-marcellus-sallies-from-nola"
+          ],
+          "entity": "marcellus"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Mago, Hannibal's brother, pours out the rings at Carthage",
+          "facts": [
+            "mago-pours-the-rings",
+            "hoyos-mago-too-far-away"
+          ],
+          "entity": "mago"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "In Livy Hanno has questions: has one Latin people come over? Has Rome asked for peace?",
+          "facts": [
+            "livy-hanno-asks-mago",
+            "livy-hanno-warns-carthage"
+          ],
+          "recalls": [
+            "sagunt"
+          ],
+          "arc": "karthago-zu-hause"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "A king's envoys are on their way to Hannibal, straight through the Roman outposts",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        }
+      ]
+    },
+    "philipp": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "An envoy, caught by the Romans, lies so calmly that they give him guides",
+          "facts": [
+            "livy-xenophanes-fools-the-praetor"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Cannae, and Capua on Hannibal's side",
+          "facts": [
+            "cannae-encirclement",
+            "capua-treaty"
+          ],
+          "recalls": [
+            "cannae",
+            "nach-cannae"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Philip, king of Macedon: what he swears, and what the two of them hope for, in Livy's version",
+          "facts": [
+            "treaty-with-philip",
+            "livy-philip-treaty-terms"
+          ],
+          "entity": "philip-v"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "After the rings Mago is about to bring an army to Italy. Then bad news comes from Spain, and it is sent there instead",
+          "facts": [
+            "livy-magos-army-sent-to-spain",
+            "mago-pours-the-rings"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ],
+          "arc": "karthago-zu-hause"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Across the sea a small Roman force breaks into Philip's camp by night. Hoyos: he was never asked for help",
+          "facts": [
+            "livy-philip-flees-half-dressed",
+            "hoyos-philip-never-asked"
+          ]
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Syracuse an old king dies. He begs them to keep faith with Rome, and his heir is a boy",
+          "facts": [
+            "livy-hiero-asks-for-loyalty",
+            "polybius-hieronymus-only-a-boy"
+          ]
+        }
+      ]
+    },
+    "syrakus": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "An iron hand comes over the wall and lifts a warship until it stands on its stern",
+          "facts": [
+            "polybius-iron-hand"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.5,
+          "what": "After Cannae Capua and a king have sided with Hannibal",
+          "facts": [
+            "capua-treaty",
+            "treaty-with-philip"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "philipp"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Old Hiero, who promised the consul help in 218, and his fifty years of loyalty. The boy joins Hannibal",
+          "facts": [
+            "hiero-pledges-help-218",
+            "livy-hiero-asks-for-loyalty",
+            "livy-hieronymus-joins-hannibal"
+          ],
+          "recalls": [
+            "krieg-in-der-toga"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Archimedes: the Romans reckon with five days, and not with him",
+          "facts": [
+            "polybius-five-days-for-syracuse",
+            "archimedes-engines"
+          ],
+          "entity": "archimedes"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Six hundred Cretans whom Hannibal had captured at Lake Trasimene and set free protect his two agents",
+          "facts": [
+            "livy-cretans-shelter-the-brothers",
+            "italian-captives-freed"
+          ],
+          "recalls": [
+            "trasimenischer-see"
+          ]
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "The men of Cannae ask for danger, and the senate sees no reason to trust them",
+          "facts": [
+            "livy-cannae-men-ask-to-fight",
+            "goldsworthy-survivors-sent-to-sicily"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ],
+          "arc": "die-maenner-von-cannae"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Italy five young men from Tarentum come to Hannibal with an offer",
+          "facts": [
+            "livy-five-young-tarentines"
+          ]
+        }
+      ]
+    },
+    "tarent": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A guard feels a wild boar on its litter. The gate behind him is open",
+          "facts": [
+            "polybius-boar-at-the-gate"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Since Cannae the war is about towns, and Hannibal must feed and protect his",
+          "facts": [
+            "goldsworthy-war-of-towns",
+            "capua-treaty"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The five were his prisoners once, and he sent them home kindly",
+          "facts": [
+            "livy-five-young-tarentines"
+          ],
+          "recalls": [
+            "trasimenischer-see",
+            "cannae"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Why Tarentum: a harbour that faces Philip's land",
+          "facts": [
+            "livy-tarentum-a-port-for-philip",
+            "treaty-with-philip"
+          ],
+          "recalls": [
+            "philipp"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Tiberius Gracchus and his slave soldiers: freedom for a head",
+          "facts": [
+            "livy-freedom-for-a-head",
+            "livy-hanno-loses-his-army-at-beneventum"
+          ],
+          "entity": "tiberius-gracchus"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Old Fabius gets off his horse for his son",
+          "facts": [
+            "livy-fabius-dismounts-for-his-son"
+          ],
+          "recalls": [
+            "fabius"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "The town is Hannibal's, the citadel stays Roman: a ditch between them",
+          "facts": [
+            "hannibal-takes-tarentum",
+            "livy-tarentum-cut-off-from-its-citadel"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "How Gracchus falls is told in two ways; in the more common story Hannibal honours him",
+          "facts": [
+            "livy-gracchus-ambushed-in-lucania",
+            "livy-hannibal-buries-gracchus"
+          ],
+          "arc": "wie-man-feinde-begraebt"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Three Roman armies begin to ring Capua",
+          "facts": [
+            "livy-capua-ringed-by-three-armies"
+          ]
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "And in Spain two brothers divide their army to end the war there",
+          "facts": [
+            "livy-scipios-divide-their-army"
+          ]
+        }
+      ]
+    },
+    "die-scipionen-fallen": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A bare hill, ground too hard to dig: Gnaeus Scipio's men build a wall of packsaddles",
+          "facts": [
+            "livy-wall-of-packsaddles"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "Back to the Rhône: a consul comes three days too late and sends his brother on to Spain",
+          "facts": [
+            "scipio-three-days-late",
+            "gnaeus-sent-to-iberia"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ]
+        },
+        {
+          "id": "flashback",
+          "kind": "flashback",
+          "what": "The years in Spain in one sweep on the campaign map: the ships at the Ebro, the hostages, the brother who joins him",
+          "facts": [
+            "ebro-mouth-sea-battle",
+            "abilyx-frees-the-hostages",
+            "polybius-publius-scipio-twenty-ships",
+            "livy-publius-scipio-thirty-ships"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ],
+          "arc": "die-zweite-front"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Hasdrubal, Hannibal's brother: ordered to Italy, beaten before he can go",
+          "facts": [
+            "livy-hasdrubal-ordered-to-italy",
+            "livy-hibera-keeps-hasdrubal-out",
+            "livy-three-generals-confer"
+          ],
+          "entity": "hasdrubal-barca"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "In Rome they are glad above all that he does not come. This time",
+          "facts": [
+            "livy-hibera-keeps-hasdrubal-out"
+          ],
+          "arc": "hannibals-brueder"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Saguntum again: Rome gives the town back to those who survived. In which year is open",
+          "facts": [
+            "livy-saguntum-given-back",
+            "saguntum-return-year-open"
+          ],
+          "recalls": [
+            "sagunt"
+          ],
+          "arc": "was-aus-sagunt-wird"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Masinissa, young, on the side of Carthage: his horsemen shut a Roman army in",
+          "facts": [
+            "livy-gala-sides-with-carthage",
+            "livy-masinissa-hunts-publius"
+          ],
+          "entity": "masinissa"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The consul of the Rhône falls, the brother twenty-nine days later; what they had held back",
+          "facts": [
+            "scipio-brothers-killed",
+            "goldsworthy-why-spain-mattered"
+          ],
+          "recalls": [
+            "ueber-die-alpen",
+            "ticinus"
+          ],
+          "arc": "der-konsul-der-zu-spaet-kam"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Outside Capua the fires in Hannibal's camp burn on, but the army is gone. Where is he going?",
+          "facts": [
+            "polybius-campfires-left-burning"
+          ]
+        }
+      ]
+    },
+    "hannibal-ante-portas": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A rider with two thousand horsemen at the walls of Rome: Hannibal",
+          "facts": [
+            "hannibal-near-rome"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "Capua, the great prize after Cannae, lies in a Roman ring, and Hannibal cannot break it",
+          "facts": [
+            "capua-treaty",
+            "livy-capua-ringed-by-three-armies",
+            "polybius-no-fodder-before-capua"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "tarent"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Maharbal's word returns, still Livy's scene: five years on he is there. Hoyos: five or six years too late",
+          "facts": [
+            "maharbal-know-how-to-conquer",
+            "hoyos-march-on-rome-too-late"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ],
+          "arc": "rom-gibt-nicht-auf"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Fabius keeps his nerve in Livy: he comes to free Capua. Livy lets an army hurry from Capua to Rome, Polybius knows of none",
+          "facts": [
+            "livy-senate-debates-leaving-capua",
+            "polybius-capua-siege-goes-on"
+          ],
+          "recalls": [
+            "fabius"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "While he stands before the walls, soldiers march off to Spain",
+          "facts": [
+            "livy-will-and-luck-before-rome"
+          ],
+          "arc": "rom-gibt-nicht-auf"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "He does not go back to Capua. From there his own officers write: you have betrayed the city",
+          "facts": [
+            "polybius-regium-almost-taken",
+            "livy-garrison-accuses-hannibal"
+          ]
+        }
+      ]
+    },
+    "capua": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "About twenty-seven senators sit down to one last meal. Do not say yet what they drink",
+          "facts": [
+            "livy-last-banquet-of-capua"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Capua's treaty with Hannibal; the march on Rome that was to free the city",
+          "facts": [
+            "capua-treaty",
+            "polybius-rome-as-a-lever-for-capua"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "hannibal-ante-portas"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "What Capua had bargained for and what it gets: no Carthaginian was to have power over a Campanian; now it has no senate, no assembly, no magistrates",
+          "facts": [
+            "capua-treaty",
+            "livy-capua-city-without-a-state"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Rome is to elect a commander for Spain. Nobody steps forward",
+          "facts": [
+            "livy-nobody-dares-take-spain"
+          ]
+        }
+      ]
+    },
+    "der-junge-scipio": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "The vote is over, and it falls silent: whom have we sent there?",
+          "facts": [
+            "livy-rome-worries-about-its-choice"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "Father and uncle are dead in Spain. The son is the one who saved his father and drew his sword after Cannae",
+          "facts": [
+            "scipio-brothers-killed",
+            "son-saves-father",
+            "livy-scipio-draws-his-sword"
+          ],
+          "recalls": [
+            "ticinus",
+            "nach-cannae",
+            "die-scipionen-fallen"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The son takes over his father's war",
+          "facts": [
+            "scipio-chosen-for-spain",
+            "goldsworthy-scipio-command-without-precedent"
+          ],
+          "recalls": [
+            "ueber-die-alpen",
+            "die-scipionen-fallen"
+          ],
+          "arc": "der-konsul-der-zu-spaet-kam"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "Who is he? Alone in the temple before any business, says Livy; a man who calculates, says Polybius",
+          "facts": [
+            "livy-scipio-alone-on-the-capitol",
+            "polybius-scipio-calculates"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Nero: he has Hasdrubal in a trap, and lets himself be talked out of it",
+          "facts": [
+            "livy-hasdrubal-talks-his-way-out"
+          ],
+          "entity": "claudius-nero"
+        },
+        {
+          "id": "setup-2",
+          "kind": "setup",
+          "what": "Remember both names: Nero and Hasdrubal",
+          "facts": [
+            "livy-hasdrubal-talks-his-way-out"
+          ],
+          "arc": "nero-und-hasdrubal"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Three armies against him, any one about as strong as his. He has a plan, and tells one man",
+          "facts": [
+            "goldsworthy-scipios-army-in-spain",
+            "polybius-only-laelius-knows"
+          ]
+        }
+      ]
+    },
+    "neukarthago": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Five hundred men with ladders wait beside a lagoon for the water to fall",
+          "facts": [
+            "new-carthage-lagoon-party"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "The young commander, and the fear of ending like his father and uncle: three armies, all ten days away",
+          "facts": [
+            "scipio-chosen-for-spain",
+            "scipio-brothers-killed",
+            "polybius-three-armies-ten-days-away"
+          ],
+          "recalls": [
+            "die-scipionen-fallen",
+            "der-junge-scipio"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Laelius, the only one who knows. And our witness: Polybius had the story of the rescued father from him",
+          "facts": [
+            "polybius-only-laelius-knows",
+            "son-saves-father"
+          ],
+          "entity": "laelius"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "God or calculation? A dream of Poseidon for the soldiers, fishermen for the plan, and a letter that admits it",
+          "facts": [
+            "polybius-poseidon-in-a-dream",
+            "polybius-fishermen-know-the-lagoon",
+            "polybius-scipio-writes-to-philip"
+          ],
+          "recalls": [
+            "der-junge-scipio"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Hostages of Spain once more: once a trick handed them over, now Scipio gives them presents",
+          "facts": [
+            "abilyx-frees-the-hostages",
+            "polybius-hostages-get-gifts"
+          ],
+          "recalls": [
+            "die-scipionen-fallen"
+          ],
+          "arc": "die-zweite-front"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Italy twelve of Rome's own colonies say: we have no more soldiers and no more money",
+          "facts": [
+            "livy-twelve-colonies-refuse"
+          ]
+        }
+      ]
+    },
+    "fabius-und-marcellus": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "Metapontum offers Fabius its gates, and Hannibal lies in ambush on the way. What do the birds say?",
+          "facts": [
+            "livy-birds-save-fabius"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "What Hannibal has won and lost: Tarentum without its citadel, Capua gone",
+          "facts": [
+            "hannibal-takes-tarentum",
+            "capua-surrenders"
+          ],
+          "recalls": [
+            "tarent",
+            "capua"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Twelve colonies say no, eighteen stand: Rome bends",
+          "facts": [
+            "livy-twelve-colonies-refuse",
+            "livy-eighteen-colonies-stand"
+          ],
+          "recalls": [
+            "neukarthago"
+          ],
+          "arc": "rom-gibt-nicht-auf"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The man who would not risk a battle takes a city, and Hannibal says: the Romans have their Hannibal too",
+          "facts": [
+            "tarentum-retaken",
+            "livy-the-romans-have-their-hannibal"
+          ],
+          "recalls": [
+            "fabius",
+            "tarent"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Capua was punished; those who come back in time are only scolded",
+          "facts": [
+            "goldsworthy-mild-terms-bring-towns-back",
+            "livy-capua-city-without-a-state"
+          ],
+          "recalls": [
+            "capua"
+          ],
+          "arc": "wer-die-seite-wechselt"
+        },
+        {
+          "id": "callback-4",
+          "kind": "callback",
+          "what": "Marcellus of Nola and Syracuse rides out to look at a hill. Hannibal buries him, and keeps his ring",
+          "facts": [
+            "livy-marcellus-rides-to-the-wooded-hill",
+            "livy-letter-with-a-dead-mans-ring"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "syrakus",
+            "tarent"
+          ],
+          "arc": "wie-man-feinde-begraebt"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Spain the leading men leave Hasdrubal's camp with all their people",
+          "facts": [
+            "livy-spanish-leaders-leave-hasdrubal"
+          ]
+        }
+      ]
+    },
+    "baecula": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "After the battle they call him king. He says: call me general",
+          "facts": [
+            "scipio-called-king"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "New Carthage and the hostages",
+          "facts": [
+            "new-carthage-stormed",
+            "polybius-hostages-get-gifts"
+          ],
+          "recalls": [
+            "neukarthago"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Indibilis, against whom Scipio's father marched on his last night, now leaves Hasdrubal's camp",
+          "facts": [
+            "livy-publius-falls-in-a-night-march",
+            "livy-spanish-leaders-leave-hasdrubal"
+          ],
+          "recalls": [
+            "die-scipionen-fallen"
+          ],
+          "arc": "die-zweite-front"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "A captured boy goes home with a gold ring. His uncle is Masinissa",
+          "facts": [
+            "livy-massiva-sent-home"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The old order returns: once Hasdrubal was to strengthen a victorious brother, now, in Hoyos's reading, it is a last effort",
+          "facts": [
+            "hoyos-hasdrubals-march-a-last-effort",
+            "livy-hasdrubal-ordered-to-italy",
+            "baecula-hasdrubal-escapes"
+          ],
+          "recalls": [
+            "die-scipionen-fallen"
+          ],
+          "arc": "hannibals-brueder"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Massilia warns Rome: Hasdrubal is in Gaul, it is said with much gold, and only the winter holds him",
+          "facts": [
+            "livy-massilia-warns-of-hasdrubal"
+          ]
+        }
+      ]
+    },
+    "hasdrubal": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Six riders cross almost all of Italy with one letter",
+          "facts": [
+            "livy-six-riders-with-a-letter"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "The Alps once more, passable for twelve years now, as Livy counts: 20,000 foot and 6,000 horse came down with Hannibal. Now his brother follows, who got away at Baecula",
+          "facts": [
+            "army-reaches-italy",
+            "baecula-hasdrubal-escapes"
+          ],
+          "recalls": [
+            "ueber-die-alpen",
+            "baecula"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The same mountains, and this time an easier road",
+          "facts": [
+            "hasdrubal-crosses-the-alps",
+            "goldsworthy-gold-may-have-eased-the-way"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ],
+          "arc": "hannibals-brueder"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Livius, once condemned, in ragged clothes, does not want to be consul, least of all beside his enemy Nero",
+          "facts": [
+            "livy-salinator-does-not-want-to-be-consul",
+            "livy-enemies-made-to-work-together"
+          ],
+          "entity": "livius-salinator"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Nero, whom Hasdrubal once talked out of a sure catch, now leaves Hannibal's front in secret",
+          "facts": [
+            "livy-hasdrubal-talks-his-way-out",
+            "livy-nero-leaves-his-province"
+          ],
+          "recalls": [
+            "der-junge-scipio"
+          ],
+          "arc": "nero-und-hasdrubal"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Elephants again, and again they harm their own side as well",
+          "facts": [
+            "metaurus-elephants-harm-both-sides",
+            "elephants-thirty-seven"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ],
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "callback-4",
+          "kind": "callback",
+          "what": "The head before the outposts, beside the enemies Hannibal had buried",
+          "facts": [
+            "hasdrubal-head-thrown",
+            "hoyos-buried-enemies-and-a-thrown-head",
+            "livy-hannibal-buries-gracchus"
+          ],
+          "recalls": [
+            "tarent",
+            "fabius-und-marcellus"
+          ],
+          "arc": "wie-man-feinde-begraebt"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "In Spain another Hasdrubal still stands by the Ocean, against Scipio",
+          "facts": [
+            "livy-spain-divided-207"
+          ]
+        }
+      ]
+    },
+    "ilipa": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Early morning: Scipio's men have eaten. The others are driven out of camp without food",
+          "facts": [
+            "ilipa-fought-on-an-empty-stomach"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "Spain so far: the brothers fall, New Carthage, Baecula",
+          "facts": [
+            "scipio-brothers-killed",
+            "new-carthage-stormed",
+            "baecula-hasdrubal-escapes"
+          ],
+          "recalls": [
+            "die-scipionen-fallen",
+            "neukarthago",
+            "baecula"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Hasdrubal, son of Gisgo: the other one. Give him his own label at once",
+          "facts": [
+            "livy-spain-divided-207"
+          ],
+          "entity": "hasdrubal-son-of-gisgo"
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Scipio does not trust his Spaniards: in Livy because desertion ruined his father and uncle",
+          "facts": [
+            "scipio-does-not-trust-his-spaniards",
+            "scipio-brothers-killed"
+          ],
+          "recalls": [
+            "die-scipionen-fallen"
+          ],
+          "arc": "die-zweite-front"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Best troops that never fight, wings that decide: is this Scipio's Cannae? Goldsworthy says it is a mistake to compare them, Hoyos calls the manoeuvre subtler than anything Hannibal tried",
+          "facts": [
+            "scipio-turns-his-line-inside-out",
+            "best-troops-at-ilipa-never-fight",
+            "goldsworthy-ilipa-is-no-cannae",
+            "hoyos-ilipa-subtler-than-hannibal"
+          ],
+          "recalls": [
+            "cannae"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "Syphax, king in Numidia, has the two enemies to dinner on one couch",
+          "facts": [
+            "livy-enemies-on-one-couch"
+          ],
+          "entity": "syphax"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Masinissa thanks Scipio for his nephew and changes sides",
+          "facts": [
+            "livy-masinissa-meets-scipio",
+            "livy-massiva-sent-home"
+          ],
+          "recalls": [
+            "baecula"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Rome elects Scipio consul. Hannibal still holds a corner of Italy",
+          "facts": [
+            "goldsworthy-no-triumph-for-scipio",
+            "livy-hannibal-left-with-bruttium"
+          ]
+        }
+      ]
+    },
+    "lacinium": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 0.75,
+          "what": "An altar by the sea, an inscription in two languages. Its author: Hannibal",
+          "facts": [
+            "lacinium-altar-livy"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "His brother dead, Italy given up but for one corner",
+          "facts": [
+            "hasdrubal-head-thrown",
+            "livy-hannibal-left-with-bruttium"
+          ],
+          "recalls": [
+            "hasdrubal"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The number from episode 4 comes from here: 20,000 foot and not more than 6,000 horse, as he himself had it written. What he tells of himself we know from the oath too",
+          "facts": [
+            "army-reaches-italy",
+            "lacinium-altar-livy",
+            "oath-at-the-altar"
+          ],
+          "recalls": [
+            "der-schwur",
+            "ueber-die-alpen"
+          ],
+          "arc": "hannibal-erzaehlt-selbst"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Thirteen years far from home, many peoples in one army, and no mutiny: Livy marvels",
+          "facts": [
+            "livy-no-mutiny-under-hannibal"
+          ],
+          "recalls": [
+            "ueber-die-alpen"
+          ]
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Envoys from Saguntum in Rome, with a golden crown",
+          "facts": [
+            "livy-saguntum-thanks-rome",
+            "livy-saguntum-given-back"
+          ],
+          "recalls": [
+            "sagunt",
+            "die-scipionen-fallen"
+          ],
+          "arc": "was-aus-sagunt-wird"
+        },
+        {
+          "id": "callback-4",
+          "kind": "callback",
+          "what": "Old Fabius against young Scipio: Italy first, or drag Hannibal to Africa?",
+          "facts": [
+            "livy-fabius-against-the-africa-plan",
+            "livy-fabius-kept-hannibal-from-winning",
+            "livy-scipio-will-drag-hannibal-to-africa"
+          ],
+          "recalls": [
+            "fabius"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Mago lands in Italy too, some 550 miles from his brother",
+          "facts": [
+            "mago-lands-in-italy",
+            "hoyos-mago-too-far-away"
+          ],
+          "arc": "hannibals-brueder"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "Locri: the two are at the same town. A bolt hits the man beside Hannibal, and he withdraws by night",
+          "facts": [
+            "livy-locri-retaken",
+            "livy-a-bolt-beside-hannibal"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Scipio has leave to cross to Africa, and picks men who know how to take a city",
+          "facts": [
+            "livy-scipio-gets-sicily-with-leave-to-cross",
+            "livy-scipio-picks-the-men-of-syracuse"
+          ]
+        }
+      ]
+    },
+    "afrika": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Night, huts, wine: someone runs out with the cup at his lips and thinks it is an accident",
+          "facts": [
+            "numidians-think-the-fire-an-accident"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Scipio may cross. Two men could help him in Africa: Syphax, his host at dinner, and Masinissa",
+          "facts": [
+            "livy-scipio-gets-sicily-with-leave-to-cross",
+            "livy-enemies-on-one-couch",
+            "livy-masinissa-meets-scipio"
+          ],
+          "recalls": [
+            "ilipa",
+            "lacinium"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The men of Cannae get their second chance",
+          "facts": [
+            "livy-men-of-cannae-go-to-africa",
+            "goldsworthy-survivors-sent-to-sicily"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "syrakus"
+          ],
+          "arc": "die-maenner-von-cannae"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Syphax marries Hasdrubal's daughter and warns Scipio off; Scipio tells his men the opposite",
+          "facts": [
+            "livy-syphax-marries-hasdrubals-daughter",
+            "livy-scipio-lies-to-his-army"
+          ],
+          "recalls": [
+            "ilipa"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Carthage's council after the second defeat: attack, prepare for a siege, talk of peace, and send for Hannibal, all at once",
+          "facts": [
+            "carthage-recalls-hannibal-after-the-great-plains"
+          ]
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Syphax has got away. The kingdom Masinissa lost is his, and Masinissa now rides with Scipio",
+          "facts": [
+            "celtiberians-die-where-they-stand",
+            "hoyos-syphax-takes-all-numidia",
+            "livy-masinissa-joins-with-few-horsemen"
+          ]
+        }
+      ]
+    },
+    "syphax-und-masinissa": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A wounded man rides into a great river; all Africa believes him dead",
+          "facts": [
+            "livy-masinissa-swims-for-his-life"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Who stood where: Masinissa hunted Romans and then promised Scipio his help; Syphax dined with Scipio and then married to Carthage's side",
+          "facts": [
+            "livy-masinissa-hunts-publius",
+            "livy-masinissa-meets-scipio",
+            "livy-enemies-on-one-couch",
+            "livy-syphax-marries-hasdrubals-daughter"
+          ],
+          "recalls": [
+            "die-scipionen-fallen",
+            "ilipa",
+            "afrika"
+          ]
+        },
+        {
+          "id": "flashback",
+          "kind": "flashback",
+          "what": "Three years back: Masinissa wins his father's kingdom, loses it to Syphax and lives as a robber in the mountains",
+          "facts": [
+            "livy-masinissa-wins-his-fathers-kingdom",
+            "livy-masinissa-lives-by-robbery",
+            "livy-masinissa-breaks-out-with-two-hundred"
+          ]
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "Sophoniba, Hasdrubal's daughter: the wife who begged Syphax to stay now begs Masinissa. All Livy's scene",
+          "facts": [
+            "syphax-stays-for-his-wife",
+            "livy-sophoniba-begs-masinissa"
+          ]
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "Scipio calls Masinissa king before the army, and he begins to hope for all of Numidia",
+          "facts": [
+            "livy-masinissa-honoured-as-king"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Carthage says yes to every term of peace. In Livy it is playing for time, until Hannibal can cross",
+          "facts": [
+            "livy-carthage-plays-for-time"
+          ]
+        }
+      ]
+    },
+    "heimruf": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "The order to come home. Livy says he gnashed his teeth and almost wept",
+          "facts": [
+            "hannibal-recalled"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.75,
+          "what": "Two camps burned, a battle lost, Syphax taken: Carthage has sent for him",
+          "facts": [
+            "camps-set-on-fire",
+            "great-plains-wings-break-at-once",
+            "syphax-captured",
+            "carthage-recalls-hannibal-after-the-great-plains"
+          ],
+          "recalls": [
+            "afrika",
+            "syphax-und-masinissa"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Not Rome has beaten me, says Livy's Hannibal, but Carthage's senate; and Carthage's elders say it was Hannibal",
+          "facts": [
+            "livy-hannibal-blames-carthages-senate",
+            "livy-carthages-elders-throw-themselves-down",
+            "mago-pours-the-rings"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ],
+          "arc": "karthago-zu-hause"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "The third brother: Mago is wounded and dies at sea",
+          "facts": [
+            "livy-mago-falls-from-the-line",
+            "mago-dies-at-sea"
+          ],
+          "recalls": [
+            "lacinium",
+            "nach-cannae"
+          ],
+          "arc": "hannibals-brueder"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "The temple by the altar: did he have men killed there who would not come? Livy says so, Hoyos doubts it",
+          "facts": [
+            "livy-killing-at-the-temple-of-juno-lacinia",
+            "hoyos-temple-massacre-doubtful",
+            "lacinium-altar-livy"
+          ],
+          "recalls": [
+            "lacinium"
+          ]
+        },
+        {
+          "id": "callback-4",
+          "kind": "callback",
+          "what": "He looks back at Italy and thinks of the day after Cannae. People tell it so, says Livy",
+          "facts": [
+            "livy-hannibal-looks-back-at-italy",
+            "maharbal-know-how-to-conquer"
+          ],
+          "recalls": [
+            "nach-cannae"
+          ]
+        },
+        {
+          "id": "callback-5",
+          "kind": "callback",
+          "what": "Fabius dies: one man saved the state by delaying",
+          "facts": [
+            "livy-fabius-dies"
+          ],
+          "recalls": [
+            "fabius"
+          ],
+          "arc": "der-mann-der-wartete"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Rome does not know whether to be glad. Fabius had warned: at home he will be harder",
+          "facts": [
+            "livy-fabius-warned-of-hannibal-at-home"
+          ]
+        }
+      ]
+    },
+    "zama": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Two men, each with one interpreter. For a while neither speaks",
+          "facts": [
+            "generals-silent-before-each-other",
+            "generals-meet"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1.25,
+          "what": "Two lives on one map: the boy of the oath and the victor of Cannae, called home; the son who saved his father, Ilipa, Africa",
+          "facts": [
+            "oath-at-the-altar",
+            "cannae-encirclement",
+            "hannibal-recalled",
+            "son-saves-father",
+            "ilipa-flight",
+            "scipio-sights-africa"
+          ],
+          "recalls": [
+            "der-schwur",
+            "ticinus",
+            "cannae",
+            "ilipa",
+            "afrika",
+            "heimruf"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "What the war was about, all in one offer: Sicily, Sardinia, Spain. Scipio refuses",
+          "facts": [
+            "hannibal-offers-what-the-war-was-about",
+            "polybius-scipio-submit-or-win",
+            "sardinia-given-up"
+          ],
+          "recalls": [
+            "der-schwur"
+          ]
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Elephants once more: more than eighty, and lanes to let them through",
+          "facts": [
+            "polybius-hannibals-order-at-zama",
+            "polybius-lanes-for-the-elephants",
+            "polybius-elephants-run-down-the-lanes",
+            "elephants-thirty-seven"
+          ],
+          "recalls": [
+            "ueber-die-alpen",
+            "trebia"
+          ],
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "Remember, he tells his men from Italy: the Trebia, Flaminius, Cannae",
+          "facts": [
+            "polybius-seventeen-years-together"
+          ],
+          "recalls": [
+            "trebia",
+            "trasimenischer-see",
+            "cannae"
+          ]
+        },
+        {
+          "id": "callback-4",
+          "kind": "callback",
+          "what": "Horsemen strike from behind, as at Cannae; this time they are Laelius's and Masinissa's",
+          "facts": [
+            "cavalry-returns-at-zama",
+            "hasdrubal-turns-on-the-rear"
+          ],
+          "recalls": [
+            "cannae"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "Hannibal gets away with a few horsemen. In Scipio's council they are angry enough to destroy Carthage",
+          "facts": [
+            "hannibal-escapes-to-adrumetum",
+            "livy-why-carthage-is-spared"
+          ]
+        }
+      ]
+    },
+    "der-frieden": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "Ships burn on the sea, and Carthage watches",
+          "facts": [
+            "livy-carthages-fleet-burns"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 0.5,
+          "what": "Zama, in two pictures: the elephants, the horsemen from behind",
+          "facts": [
+            "zama-elephants-turn",
+            "cavalry-returns-at-zama"
+          ],
+          "recalls": [
+            "zama"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "Two peaces side by side: what the first war cost, and what this one costs",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder",
+            "peace-of-lutatius-sicily",
+            "peace-terms-201"
+          ],
+          "recalls": [
+            "der-schwur"
+          ]
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "All elephants are to be handed over: where the 37 began",
+          "facts": [
+            "peace-terms-201",
+            "elephants-thirty-seven"
+          ],
+          "recalls": [
+            "ueber-die-alpen",
+            "zama"
+          ],
+          "arc": "37-elefanten"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "He pulls a man from the platform and excuses himself: he left the city as a boy",
+          "facts": [
+            "hannibal-pulls-a-speaker-down",
+            "polybius-hamilcar-crosses-with-his-son"
+          ],
+          "recalls": [
+            "der-schwur"
+          ],
+          "arc": "vom-schwur-zum-gift"
+        },
+        {
+          "id": "setup",
+          "kind": "setup",
+          "what": "One clause for Masinissa: Carthage must give back whatever was his or his ancestors'",
+          "facts": [
+            "polybius-masinissas-claim-in-the-peace",
+            "livy-masinissa-gets-cirta"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "cliffhanger",
+          "kind": "cliffhanger",
+          "minutes": 0.5,
+          "what": "The war is over, and Hannibal lives. In Carthage his opponents write letters to Rome",
+          "facts": [
+            "livy-war-ends-in-its-seventeenth-year",
+            "livy-hannibals-enemies-write-to-rome"
+          ]
+        }
+      ]
+    },
+    "das-gift": {
+      "blocks": [
+        {
+          "id": "cold-open",
+          "kind": "cold-open",
+          "minutes": 1,
+          "what": "A house with seven ways out, and soldiers in the porch",
+          "facts": [
+            "livy-seven-ways-out"
+          ]
+        },
+        {
+          "id": "title",
+          "kind": "title",
+          "minutes": 0.25,
+          "what": "Series name, Folge 30, the question; the same picture as in episode 1",
+          "facts": []
+        },
+        {
+          "id": "recap",
+          "kind": "recap",
+          "minutes": 1,
+          "what": "The whole way in three pictures: the altar, Cannae, Zama",
+          "facts": [
+            "oath-at-the-altar",
+            "cannae-encirclement",
+            "hannibal-escapes-to-adrumetum"
+          ],
+          "recalls": [
+            "der-schwur",
+            "cannae",
+            "zama"
+          ]
+        },
+        {
+          "id": "flashback",
+          "kind": "flashback",
+          "what": "From the peace to the flight: he takes on the judges, finds the stolen money, and sails away by night",
+          "facts": [
+            "livy-hannibal-breaks-the-judges",
+            "livy-hannibal-finds-the-stolen-money",
+            "livy-hannibal-flees-carthage"
+          ],
+          "recalls": [
+            "der-frieden"
+          ]
+        },
+        {
+          "id": "callback",
+          "kind": "callback",
+          "what": "The old quarrel at Carthage: once Hanno's questions, now letters to Rome",
+          "facts": [
+            "livy-hannibals-enemies-write-to-rome",
+            "livy-hanno-asks-mago"
+          ],
+          "recalls": [
+            "nach-cannae",
+            "der-frieden"
+          ],
+          "arc": "karthago-zu-hause"
+        },
+        {
+          "id": "callback-2",
+          "kind": "callback",
+          "what": "Scipio speaks for the man he beat; and the talk at Ephesus about the greatest generals, which Livy has only from another writer",
+          "facts": [
+            "livy-scipio-speaks-for-hannibal",
+            "livy-hannibal-names-the-greatest-generals"
+          ],
+          "recalls": [
+            "zama"
+          ],
+          "arc": "scipio-waechst"
+        },
+        {
+          "id": "introduction",
+          "kind": "introduction",
+          "what": "King Antiochus, who does not quite trust his guest",
+          "facts": [
+            "livy-hannibal-reaches-antiochus",
+            "livy-talks-with-villius"
+          ],
+          "entity": "antiochus"
+        },
+        {
+          "id": "callback-3",
+          "kind": "callback",
+          "what": "The frame closes: to win the king back, Hannibal tells him of the oath. That is how we know of it",
+          "facts": [
+            "livy-hannibal-tells-the-king-of-his-oath",
+            "oath-at-the-altar"
+          ],
+          "recalls": [
+            "der-schwur"
+          ],
+          "arc": "vom-schwur-zum-gift"
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "Masinissa takes Carthage's rich coast, and Rome decides nothing",
+          "facts": [
+            "livy-masinissa-takes-the-emporia"
+          ],
+          "arc": "zwei-koenige-in-numidien"
+        },
+        {
+          "id": "introduction-2",
+          "kind": "introduction",
+          "what": "King Prusias, his last host. Whose idea it was, his or the Roman envoy's, Livy leaves open",
+          "facts": [
+            "livy-whose-idea-was-hannibals-death"
+          ],
+          "entity": "prusias"
+        }
+      ]
     }
   },
   "ideas": [
@@ -823,7 +3868,7 @@
     },
     {
       "id": "sempronius-first-seen-in-sicily",
-      "what": "Show the other consul once in Sicily in episode 3, unnamed, so that the second Roman army at the end of episode 5 does not come from nowhere; name him in episode 6",
+      "what": "Show the other consul once in Sicily in episode 3, unnamed, so that the second Roman army at the end of episode 5 does not come from nowhere; name him in episode 6 Run 29 Dec: Hiero is now introduced in episode 3 by his offer to this consul, which makes room for it.",
       "episodes": [
         "krieg-in-der-toga",
         "ticinus",
@@ -851,7 +3896,7 @@
     },
     {
       "id": "freed-captives-to-capua",
-      "what": "A new arc on who changes sides: Hannibal sends the captured allies home without ransom (7); in Livy three Campanian horsemen among them promise him Capua, yet no city has gone over (8); after Cannae Capua does (11); and pays for it (17)",
+      "what": "A new arc on who changes sides: Hannibal sends the captured allies home without ransom (7); in Livy three Campanian horsemen among them promise him Capua, yet no city has gone over (8); after Cannae Capua does (11); and pays for it (17) Run 29 Dec: episodes 8, 11, 14, 17 and 20 now carry this as the arc wer-die-seite-wechselt; open is its start in episode 7, which is firm.",
       "episodes": [
         "trasimenischer-see",
         "fabius",
@@ -868,7 +3913,7 @@
     },
     {
       "id": "maharbal",
-      "what": "Introduce Maharbal at Trasimene, so that his word after Cannae has a face: his promise to the six thousand is not kept (7), he raids the Falernian land (8), he tells Hannibal that he does not know how to use a victory (11). At Cannae (10) only Livy gives him the right wing, Polybius names Hanno",
+      "what": "Introduce Maharbal at Trasimene, so that his word after Cannae has a face: his promise to the six thousand is not kept (7), he raids the Falernian land (8), he tells Hannibal that he does not know how to use a victory (11). At Cannae (10) only Livy gives him the right wing, Polybius names Hanno Run 29 Dec: planned with his introduction in episode 8; open is whether he comes in episode 7 already, which is firm.",
       "episodes": [
         "trasimenischer-see",
         "fabius",
@@ -887,7 +3932,7 @@
     },
     {
       "id": "flaminius-and-the-gods",
-      "what": "Setup in 7: Rome is angry that Flaminius left without the auspices. Callback in 8: Fabius begins his office by blaming the neglected rites, not only the rashness",
+      "what": "Setup in 7: Rome is angry that Flaminius left without the auspices. Callback in 8: Fabius begins his office by blaming the neglected rites, not only the rashness Run 29 Dec: still open; it needs its setup in episode 7, which is firm.",
       "episodes": [
         "trasimenischer-see",
         "fabius"
@@ -900,7 +3945,7 @@
     },
     {
       "id": "minucius-from-rival-to-cannae",
-      "what": "Minucius calls Fabius timid instead of cautious, is saved by him and greets him as father (8); Livy names him among the dead of Cannae (10)",
+      "what": "Minucius calls Fabius timid instead of cautious, is saved by him and greets him as father (8); Livy names him among the dead of Cannae (10) Run 29 Dec: now in the blocks of episodes 8 to 10.",
       "episodes": [
         "fabius",
         "cannae"
@@ -915,7 +3960,7 @@
     },
     {
       "id": "roman-arms-at-cannae",
-      "what": "Callback in 10: the Libyans stand at Cannae in Roman arms, in Livy those of the Trebia and of Trasimene",
+      "what": "Callback in 10: the Libyans stand at Cannae in Roman arms, in Livy those of the Trebia and of Trasimene Run 29 Dec: now a callback in episode 10.",
       "episodes": [
         "trebia",
         "trasimenischer-see",
@@ -928,7 +3973,7 @@
     },
     {
       "id": "paullus-and-fabius",
-      "what": "Callback in 10 to 8: in Livy the dying Paullus sends word to Fabius that he was mindful of his advice. Tell it as Livy's story: Goldsworthy sees no good reason to believe Paullus was Fabius's man",
+      "what": "Callback in 10 to 8: in Livy the dying Paullus sends word to Fabius that he was mindful of his advice. Tell it as Livy's story: Goldsworthy sees no good reason to believe Paullus was Fabius's man Run 29 Dec: now callbacks in episodes 9 and 10.",
       "episodes": [
         "fabius",
         "der-weg-nach-cannae",
@@ -942,7 +3987,7 @@
     },
     {
       "id": "karthago-hilft-kaum",
-      "what": "Hannibal reaches the sea and sends his first message home; Goldsworthy: little help ever reached him (8). Then Mago pours out the rings at Carthage (11)",
+      "what": "Hannibal reaches the sea and sends his first message home; Goldsworthy: little help ever reached him (8). Then Mago pours out the rings at Carthage (11) Run 29 Dec: the rings and what became of the help are in episodes 11 and 12; the first message home (8) is not placed.",
       "episodes": [
         "fabius",
         "nach-cannae"
@@ -953,25 +3998,132 @@
         "mago-pours-the-rings"
       ],
       "state": "open"
+    },
+    {
+      "id": "flaminius-unburied",
+      "what": "Start the arc on burying enemies already in episode 7: Hannibal has Flaminius' body searched for, to bury it, and does not find it. Hoyos names it first when he compares Hannibal with Nero",
+      "episodes": [
+        "trasimenischer-see",
+        "hasdrubal"
+      ],
+      "facts": [
+        "italian-captives-freed",
+        "goldsworthy-flaminius-body",
+        "hoyos-buried-enemies-and-a-thrown-head"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "gegenseitiges-staunen",
+      "what": "In episode 5, before the first fight: each of the two is astonished that the other is there. The picture returns at Zama, when Hannibal and the son stand silent before each other",
+      "episodes": [
+        "ticinus",
+        "zama"
+      ],
+      "facts": [
+        "hannibal-and-scipio-astonished",
+        "generals-silent-before-each-other"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "duell-der-gefangenen",
+      "what": "The prisoners who fight before Hannibal's army as a second cold open for episode 5",
+      "episodes": [
+        "ticinus"
+      ],
+      "facts": [
+        "prisoners-duel-before-the-army"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "namensvettern",
+      "what": "One fixed label for each name that returns, on the map and in the words: three Hasdrubals (the treaty with Rome, Hannibal's brother, the son of Gisgo) and a fourth who leads the horse at Cannae; several Hannos",
+      "episodes": [
+        "der-schwur",
+        "cannae",
+        "die-scipionen-fallen",
+        "ilipa"
+      ],
+      "facts": [
+        "ebro-treaty-polybius",
+        "hasdrubal-turns-on-the-rear",
+        "livy-three-generals-confer",
+        "livy-spain-divided-207"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "stimmt-das",
+      "what": "One small returning sign for famous stories that historians doubt: Maharbal's word (11), the burning mirrors, which come only from much later sources (13), the killing in the temple (27), Hannibal's laugh (29). It shows the channel's promise in the picture",
+      "episodes": [
+        "nach-cannae",
+        "syrakus",
+        "heimruf",
+        "der-frieden"
+      ],
+      "facts": [
+        "goldsworthy-maharbal-scene-doubted",
+        "goldsworthy-archimedes-mirror-late",
+        "hoyos-temple-massacre-doubtful",
+        "hoyos-the-laugh-is-probably-invented"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "koepfe-und-haende",
+      "what": "A warning on tone: heads, cut-off hands and executions pile up in episodes 14, 17 and 22. Choose one picture an episode and leave the rest to the words",
+      "episodes": [
+        "tarent",
+        "capua",
+        "hasdrubal"
+      ],
+      "facts": [
+        "livy-freedom-for-a-head",
+        "livy-letter-carriers-lose-their-hands",
+        "hasdrubal-head-thrown"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "zeitraum-1-und-30",
+      "what": "For the owner: two episodes tell more years than their span says. Episode 1 opens with the first war (span from 238), episode 30 with the years after the peace (span from 183). Proposed spans: 264 to 221, and 201 to 181",
+      "episodes": [
+        "der-schwur",
+        "das-gift"
+      ],
+      "facts": [
+        "polybius-aegates",
+        "livy-hannibal-breaks-the-judges"
+      ],
+      "state": "open"
     }
   ],
   "research": [
     {
-      "id": "hamilcar",
-      "ask": "A fact and an entity that name Hamilcar as Hannibal's father; his command in Iberia is a fact now",
+      "id": "soeldnerkrieg",
+      "ask": "The course of the mercenaries' war in Africa and Hamilcar's part in it: the plan has only its end",
       "for": [
         "der-schwur"
       ],
-      "passage": "Livy 21.1 (in the library)"
+      "passage": "Polybius 1.65-1.88 (in the library)"
     },
     {
-      "id": "sempronius",
-      "ask": "Sempronius: called back from Sicily, his march north, and who commanded at the Trebia; an entity for him",
+      "id": "schild-und-schwert",
+      "ask": "A source for the title of episode 20, shield and sword for Fabius and Marcellus. No text in the library has it",
       "for": [
-        "ticinus",
-        "trebia"
+        "fabius-und-marcellus"
       ],
-      "passage": "Polybius 3.61, 3.68-3.71 (in the library)"
+      "passage": "not known here; to be looked for"
+    },
+    {
+      "id": "sophoniba",
+      "ask": "An entity for Sophoniba, daughter of Hasdrubal, son of Gisgo; her facts exist",
+      "for": [
+        "syphax-und-masinissa"
+      ],
+      "passage": "none needed"
     }
   ],
   "replies": []
