@@ -263,7 +263,7 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     }
     const men = menAt(s, id, t).k;
     rows.push(["Männer", el("span", { title: "Eine Zahl ändert nur ein Fakt" }, `${countOf(men)}${men.facts?.length ? `. Belegt durch: ${men.facts.join(", ")}` : ". Angenommen"}`)]);
-    rows.push(["Ordnung", choice(id, ORDER, ordersOf(s, id), "loose", "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
+    rows.push(["Ordnung", choice(id, ORDER, ordersOf(s, id), NORMAL, "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
     if (g.leader) rows.push(["Feldherr", choice(id, SHOW, showsOf(s, id), "large", "Wie groß er bei seinem Heer steht", (v) => showOps(s, hooks.name, id, t, v))]);
     const words = !now
       ? "Jetzt ist das Heer nicht im Bild."

@@ -42,7 +42,7 @@ export const DEED: Record<Deed["do"], string> = { stand: "halten", land: "landen
 /** How several units take the bends of their way (src/scene/lead.ts). */
 export const BEND: Record<Bends, string> = { wheel: "als Reihe schwenken", file: "hintereinander", front: "Front behalten", each: "jede für sich" };
 /** How an army goes and camps on the campaign map, and how large its commander stands there (src/scene/host.ts). */
-export const ORDER: Record<Order, string> = { loose: "lose Scharen", closed: "geschlossen" };
+export const ORDER: Record<Order, string> = { column: "in einer Kolonne", loose: "lose Scharen", closed: "geschlossen" };
 export const SHOW: Record<LeaderKey["show"], string> = { large: "groß", small: "klein", hidden: "nicht zu sehen" };
 /** An army's number in words. */
 export function countOf(k: Men): string {

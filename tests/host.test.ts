@@ -10,7 +10,7 @@ import { readGround } from "../src/map/ground-pack.ts";
 import { blockGround, footing, type Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { bannerFoot, clothAt, closedAt, COMMANDERS, outline, standing } from "../src/scene/host.ts";
+import { bannerFoot, clothAt, COMMANDERS, outline, sharesAt, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const WIDE = 1e6;
@@ -31,23 +31,23 @@ type S = ReturnType<typeof army>;
 const men = (s: S, t: number, on = open) => marching(s, s.file.groups[0]!, momentOf(s, t).marks[0]!, t, WIDE, on);
 const MEN: Men[] = [{ at: "a", foot: 40000, horse: 6000, assume: "test" }];
 const LOSE: Men[] = [{ at: "a", foot: 40000, horse: 6000, elephants: true, assume: "test" }, { at: "a +8", seconds: 3, foot: 30000, horse: 5000, elephants: true, assume: "test", leave: [{ foot: 5000, to: "hanno", stay: true, why: "test" }] }];
-const both = (["loose", "closed"] as const).map((order) => ({ orders: [{ at: "a", order }] }));
+const all = (["column", "loose", "closed"] as const).map((order) => ({ orders: [{ at: "a", order }] }));
 
-test("Men on the map: one for 250, in both orders; a handful for few; a plain slab where nobody knows", () => {
-  for (const o of both) {
-    const m = men(army(MEN, o), 1);
+test("Men on the map: one for 250, in every order; a handful for few; a plain slab where nobody knows", () => {
+  for (const o of all) {
+    const m = men(army(MEN, o), 1).filter((q) => !q.pack);
     assert.deepEqual([m.filter((q) => !q.horse).length, m.filter((q) => q.horse).length], [160, 24]);
   }
   assert.equal(men(army([{ at: "a", few: true, assume: "test" }]), 1).length, 5);
   const slab = planAt(army([{ at: "a", unknown: true, assume: "test" }]), open, 1).blocks.filter((b) => b.side !== "trodden");
   assert.deepEqual([slab.length, slab[0]!.act], [1, undefined]);
   const p = planAt(army(MEN), open, 1);
-  assert.equal(p.blocks.filter((b) => b.act?.tall).length, 184);
+  assert.equal(p.blocks.filter((b) => b.act?.tall && b.act.kind !== "horse").length, 184);
   assert.ok(p.units.length < 200, "woods keep clear of some of them, not of all");
 });
 
 test("Men on the map: nobody jumps, and all of them walk no faster than about twice the army", () => {
-  for (const o of [...both, { orders: [{ at: "a +8", order: "closed" as const }] }]) {
+  for (const o of [...all, { orders: [{ at: "a +8", order: "closed" as const }] }]) {
     const s = army(MEN, o);
     const pace = 550000 / 20 * 1.5;
     let last = new Map(men(s, 0).map((q) => [q.id, q]));
@@ -66,7 +66,7 @@ test("Men on the map: nobody jumps, and all of them walk no faster than about tw
 });
 
 test("Men on the map: along a coast nobody walks or camps in the sea; the way itself may run close to it", () => {
-  for (const o of both) {
+  for (const o of all) {
     const s = army(MEN, o);
     for (let t = 0.5; t < 39; t += 0.5) {
       const wet = men(s, t, coast).filter((q) => coast.shore(q.x, q.y) < -1500);
@@ -86,21 +86,22 @@ test("Men on the map: some leave for their place and stay, the lost fall behind 
   const s = army(LOSE);
   const falling = men(s, 10).filter((q) => q.low > 0).length;
   assert.ok(falling > 0);
-  const late = men(s, 35);
+  const late = men(s, 35).filter((q) => !q.pack);
   assert.equal(late.filter((q) => q.id < 0).length, 1);
   assert.equal(late.filter((q) => q.low > 0).length, 0);
   assert.equal(late.filter((q) => q.id >= 0 && Math.hypot(q.x + 200000, q.y - 90000) < 60000).length, 20);
   assert.equal(late.filter((q) => q.id >= 0).length, 120 + 20 + 20);
 });
 
-test("Men on the map: an army walks loose unless said, and changes over some seconds", () => {
+test("Men on the map: an army goes as a column unless said, and changes over some seconds", () => {
   const s = army(MEN, { orders: [{ at: "a +10", order: "closed" }] });
   const g = s.file.groups[0]!;
-  assert.deepEqual([closedAt(s, g, 5), closedAt(s, g, 20)], [0, 1]);
-  assert.ok(closedAt(s, g, 12) > 0.2 && closedAt(s, g, 12) < 0.8);
-  // Closed it is a narrow column on the way, loose it is broad.
-  const broad = (t: number, o: (typeof both)[number]) => Math.max(...men(army(MEN, o), t).map((q) => Math.abs(q.y)));
-  assert.ok(broad(13, both[1]!) < 0.6 * broad(13, both[0]!));
+  assert.deepEqual([sharesAt(s, g, 5), sharesAt(s, g, 20)], [{ column: 1, loose: 0, closed: 0 }, { column: 0, loose: 0, closed: 1 }]);
+  const half = sharesAt(s, g, 12);
+  assert.ok(half.closed > 0.2 && half.closed < 0.8 && Math.abs(half.column + half.closed - 1) < 1e-9);
+  // As a column it keeps to the way, loose it is broad.
+  const broad = (t: number, o: (typeof all)[number]) => Math.max(...men(army(MEN, o), t).map((q) => Math.abs(q.y)));
+  assert.ok(broad(14, all[0]!) < 0.4 * broad(14, all[1]!));
 });
 
 test("Leaders: the banner goes with the army, large, small or not at all, with the men's number", () => {
@@ -176,4 +177,36 @@ test("Banner: the portrait keeps its shape on the march, and the foot does not h
   const on = footing(blockGround(land.stage, land.relief, land.rivers));
   const foot = Array.from({ length: 400 }, (_, i) => bannerFoot(on, -316000 + 533 * i, -26000 + 355 * i, 58000) / 58000);
   assert.ok(foot.reduce((sum, z, i) => sum + (i ? Math.abs(z - foot[i - 1]!) : 0), 0) < 0.75);
+});
+
+test("A column: riders, the banner, horse, foot, pack animals, foot, horse; one pace; the first unit goes first", () => {
+  const s = army([{ at: "a", foot: 40000, horse: 6000, elephants: true, assume: "test" }]);
+  // In the middle of the march, 14 s after the start, all of it is on the road.
+  const line = men(s, 16).sort((p, q) => q.x - p.x);
+  const banner = momentOf(s, 16).marks[0]!.x;
+  assert.ok(line.slice(0, 4).every((q) => q.horse && !q.pack && q.x > banner));
+  const kinds = line.filter((q) => q.id >= 0).map((q) => (q.pack ? "p" : q.horse ? "h" : "f")).join("");
+  assert.match(kinds, /^h+f+p+f+h+$/);
+  assert.ok(line.find((q) => q.id < 0)!.x < banner);
+  assert.ok(Math.max(...line.map((q) => Math.abs(q.y))) < 0.015 * WIDE, "nobody walks beside the road");
+  assert.ok(line[0]!.x - line.at(-1)!.x < 0.36 * WIDE);
+  // One pace: whoever walks at all in the middle of the march goes as fast as the banner.
+  const next = new Map(men(s, 16.5).map((q) => [q.id, q]));
+  const v = momentOf(s, 16.5).marks[0]!.x - banner;
+  for (const q of line) assert.ok(Math.abs(next.get(q.id)!.x - q.x - v) < 0.05 * v, `${q.id}`);
+  // The head sets off before the end, and comes in before it.
+  const gone = (t: number, id: number) => { const [a, b] = [men(s, 0), men(s, t)].map((l) => l.find((q) => q.id === id)!); return Math.hypot(a!.x - b!.x, a!.y - b!.y); };
+  assert.ok(gone(5, line[8]!.id) > 0.02 * WIDE && gone(5, line.at(-1)!.id) < 1);
+});
+
+test("A column: the places of the lost stay empty until it sets off, then the line closes up; a camp stands in plots", () => {
+  const two = [{ at: "a", line: [[-300000, 0], [-300000, 0]], alpha: 1 }, { at: "a +8", seconds: 20, line: [[250000, 0], [250000, 0]] }];
+  const s = army([{ at: "a", foot: 40000, horse: 6000, assume: "test" }, { at: "a +2", seconds: 2, foot: 20000, horse: 6000, assume: "test" }], {}, two);
+  const [a, b] = [men(s, 1), men(s, 4.4)];
+  for (const q of b) assert.ok(Math.hypot(q.x - a.find((p) => p.id === q.id)!.x, q.y - a.find((p) => p.id === q.id)!.y) < 1, "nobody moves up in the camp");
+  const line = men(s, 22).filter((q) => !q.pack).map((q) => q.x).sort((p, q) => q - p);
+  assert.equal(line.length, 104);
+  assert.ok(Math.max(...line.map((x, i) => (i ? line[i - 1]! - x : 0)).slice(1)) < 0.06 * WIDE, "no hole in the line");
+  const near = a.map((p) => Math.min(...a.filter((q) => q !== p).map((q) => Math.hypot(p.x - q.x, p.y - q.y))));
+  assert.ok(Math.min(...near) > 0.5 * style.campaign.men.gap * WIDE, "nobody stands in another");
 });

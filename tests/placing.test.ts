@@ -32,11 +32,11 @@ const scene = (km: number, groups: Group[], more: object = {}) =>
   resolve({ format: 1, title: "T", script: "t", stage: "campaign", timing: { words_per_minute: 120, pause: 0, tail: 0, how: "…" }, places: {}, camera: [{ at: "a", look: [0, 0], width_km: km }], moods: [], texts: [], falls: [], flashes: [], arrows: [], troops: [{ at: "a", look: "men" }], groups, ...more } as unknown as SceneFile, script, null);
 const men = (s: ReturnType<typeof scene>, on: Footing, id = "h", t = 2) => {
   const m = momentOf(s, t);
-  return marching(s, s.file.groups.find((g) => g.id === id)!, m.marks.find((k) => k.group === id)!, t, 1280 * m.view.mpu, on);
+  return marching(s, s.file.groups.find((g) => g.id === id)!, m.marks.find((k) => k.group === id)!, t, 1280 * m.view.mpu, on).filter((q) => !q.pack);
 };
 
 test("Placing: an army whose place slipped into the sea stands on the land beside it, all of it, not farther than a camp is wide", () => {
-  for (const order of ["loose", "closed"] as const) {
+  for (const order of ["column", "loose", "closed"] as const) {
     const s = scene(1000, [army("h", [30000, 0], { orders: [{ at: "a", order }] })]);
     const list = men(s, coast);
     assert.equal(list.length, 184);
@@ -50,7 +50,7 @@ test("Placing: on a picture wider than the ground knows distances, an army far i
   const inland = ground(() => MAP_FAR);
   const list = men(scene(2400, [army("h", [0, 0])]), inland);
   const wide = Math.max(...list.map((q) => q.x)) - Math.min(...list.map((q) => q.x));
-  assert.ok(wide > 0.15 * 2.4e6, `${Math.round(wide / 1000)} km: a heap, not a camp`);
+  assert.ok(wide > 0.1 * 2.4e6, `${Math.round(wide / 1000)} km: a heap, not a camp`);
 });
 
 test("Placing: on tight land men stand closer, then each stands for more soldiers; without land there is no place, and the check says so", () => {
@@ -64,7 +64,7 @@ test("Placing: on tight land men stand closer, then each stands for more soldier
 });
 
 test("Placing: nobody camps in high mountains, on a city or in another army, unless the scene says so with its reason", () => {
-  const alps = ground(() => MAP_FAR, (x) => x > 20000);
+  const alps = ground(() => MAP_FAR, (x) => x > -40000);
   const high = (more: Partial<Group>) => men(scene(1000, [army("h", [0, 0], more)]), alps).filter((q) => alps.high!(q.x, q.y)).length;
   assert.equal(high({}), 0);
   assert.ok(high({ stands: [{ from: "a", to: "a.end", in: "mountains", why: "the story has them there" }] }) > 0);
