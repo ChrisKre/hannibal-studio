@@ -10,6 +10,7 @@ import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { standKits } from "../kits/ground.ts";
 import { KITS } from "../kits/index.ts";
 import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
@@ -108,6 +109,8 @@ export interface Flat {
   wakes: { x: number; y: number; z: number; h: number; s: number; raft: boolean; id: number; alpha: number }[];
   rings: { x: number; y: number; z: number; r: number; id: number; alpha: number }[];
   ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
+  /** The dashed wake behind the ships of a campaign map. */
+  dashes: Dash[];
 }
 export interface Plan {
   t: number;
@@ -488,7 +491,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const walking: Pair[] = [];
   const trods: Trod[] = [];
   const armies: Plan["armies"] = [];
-  const flat: Flat = { wakes: [], rings: [], ropes: [] };
+  const flat: Flat = { wakes: [], rings: [], ropes: [], dashes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
   const burning = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
   const stands = m.marks.filter((q) => q.element === "camp" && q.alpha > 0.02);
@@ -630,6 +633,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         acts("crew", i, id);
       }
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
+      if (on.map) flat.dashes.push(...wakeOf((T) => (T === t ? [n.x, n.y] : was(track, T, [n.x, n.y], t)), t, 0.55 * s, 1280 * mpu, a));
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
       const k = (u0 * a * CLOSE.elephant) / e[0]!;
@@ -738,6 +742,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
     }
   }
+  // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
+  const ships = props.filter((q) => q.kind === "ship");
+  flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
   standKits(camps, m.effects, { H, t, mpu, height: on.height });
   makeRoom(men);
   for (const q of men) q.stand();

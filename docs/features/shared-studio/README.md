@@ -38,7 +38,7 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 
 **The cities** (scene list `cities`, folder `src/kits/cities/`) are called by name too, because a city stands in the land: the ground opens for its hill. `index.ts` works out the hill, the walls and the houses, `draw.ts` draws them. Which cities there are and what each looks like is the series' own, in `data/city-plans.json`.
 
-**The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it.
+**The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
 
 ## Settings of a series
 

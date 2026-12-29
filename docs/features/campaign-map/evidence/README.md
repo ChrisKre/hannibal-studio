@@ -48,6 +48,8 @@ npm run map -- stills campaign --realms 218
 
 Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/cities/draw.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
 
+`wake.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 564 --size 1920x1080`, cropped. That the dashes lie still: `node --test tests/wake.test.ts`.
+
 `trail.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 122 --size 1920x1080`, cropped. Where it lies and that the same second gives the same ground: `node --test tests/trail.test.ts`.
 
 `column.jpg` (29 December, 1 figure = 500 men): `npm run scene -- stills rhone-uebergang-karte 121`, cropped. How the column goes: `node --test tests/host.test.ts`.

@@ -18,6 +18,7 @@ import { drawKits } from "../kits/draw.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "../kits/signs/look.ts";
 import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
+import { drawWakes } from "../kits/wake/draw.ts";
 import { CAMPAIGN } from "../scene/settings.ts";
 import { onGroup } from "../kits/signs/index.ts";
 
@@ -402,6 +403,7 @@ export class BlockView {
     const dim = 1 - 0.45 * p.light.night;
     // Ink does not get thinner than half on wide pictures, where the boats are smaller.
     const fine = u * sizeAt(p.view.mpu);
+    drawWakes(x, p.flat.dashes, (...q) => this.r.px(...q), u, dim, INK.water);
     x.lineCap = "round";
     for (const o of p.flat.wakes) {
       if (o.alpha < 0.3) continue;

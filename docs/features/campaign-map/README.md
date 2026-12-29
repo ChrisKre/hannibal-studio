@@ -36,7 +36,9 @@ One order of size: capital, large city, army, town, village, tree. Each is clear
 2. **For a look back** it stands at each station, smaller each time, with the number as text.
 3. **Large arrows** only for plans and overviews.
 
-At sea the same holds: a few ships, a dashed wake behind them.
+At sea the same holds: a few ships, a dashed wake behind them. The wake comes by itself too, lies still on the water and is gone after some seconds, so that it never looks like a plan.
+
+![Two fleets part before Massalia, each with its wake](evidence/wake.jpg)
 
 ## The army and its commander
 
@@ -184,7 +186,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | **Who goes where** | | |
 | The army is the arrow | Who marches where, and how the army melts | Yes, with its trail |
 | Arrow for a plan | What someone means to do | Yes |
-| Fleet with a wake | An army on the sea | Partly: ships, no wake |
+| Fleet with a wake | An army on the sea | Yes |
 | Race against each other | Two want the same place, one is too late | Yes |
 | Letter or envoys on the way | News travels, and it takes time | Yes |
 | **Who holds what** | | |
