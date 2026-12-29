@@ -9,12 +9,13 @@ import { battleBlocks, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
 import { standKits } from "../kits/ground.ts";
 import { KITS } from "../kits/index.ts";
+import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
-import { type Around, bannerFoot, leaderAt, COMMANDERS, type Marching, movedOf, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { type Around, bannerFoot, leaderAt, COMMANDERS, type Marching, movedOf, standing, trodOf, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
 import { lookOfSide, OTHERS } from "./settings.ts";
@@ -125,7 +126,7 @@ export interface Plan {
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
   troops: Troops;
-  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men. */
+  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men; on a campaign map the trail behind an army. */
   dust: Dust[];
   trodden: Trodden | null;
 }
@@ -485,6 +486,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const portraits: Portrait[] = [];
   const leaders: LeaderStand[] = [];
   const walking: Pair[] = [];
+  const trods: Trod[] = [];
   const armies: Plan["armies"] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
@@ -695,6 +697,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         if (leader) leaders.push(leader);
         if (on.map && m.troops === "men" && !menAt(scene, g.id, t).k.unknown) {
           const list = marching(scene, g, n, t, wide, on);
+          trods.push(...trodOf(scene, on, wayOf(scene, g, n, wide, on), t, n.alpha));
           const c = style.campaign.men;
           const tall = c.tall * wide;
           for (const w of list) {
@@ -770,5 +773,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

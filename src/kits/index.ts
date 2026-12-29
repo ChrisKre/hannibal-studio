@@ -1,8 +1,8 @@
 /**
  * The shared collection of effects: one line for each, in the order they are drawn, a later one over an earlier one.
  * A new effect is a new folder, a line here and a line in draw.ts or ground.ts; nothing else of the engine changes for it.
- * The signs (signs/) and the cities (cities/) live here too, but are no `Kit`: the engine calls them by name. The signs are
- * checked and drawn together, the cities stand in the land and cut a hole into it.
+ * The signs (signs/), the cities (cities/) and the trail (trail/) live here too, but are no `Kit`: the engine calls them by name. The signs are
+ * checked and drawn together, the cities stand in the land and cut a hole into it, the trail comes by itself with a march.
  */
 import type { Element } from "../scene/elements.ts";
 import { type Arrow, arrow } from "./arrow/index.ts";
