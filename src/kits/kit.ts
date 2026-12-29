@@ -24,15 +24,21 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   list: string;
   /** In German, what one entry is called in the editor and the evidence lens. */
   name: string;
+  /** And what several are called. */
+  names: string;
   /** What one entry is called where its groups tell it from the next; `who` gives a group's name. */
   title?(x: Entry, who: (group: string) => string): string;
   /** Its entry in the catalogue (`npm run elements`); none for a gesture that shows no thing. */
   element?: Element;
   /** The fields of an entry that are times of the script: when it starts and, with a second one, when it ends. */
   times: [string] | [string, string];
-  /** Every place an entry names; each must be known. The editor's handle stands in their middle when `held`. */
+  /** Every place an entry names; each must be known. When `held`, the editor shows a handle in their middle that can be dragged. */
   places(x: Entry): Pos[];
   held: boolean;
+  /** Part of a fight: the timeline lists it with the fights, not with the signs. */
+  of_a_fight?: boolean;
+  /** The renderer cannot draw it yet: the issue that says so. A scene with an entry is refused until then. */
+  undrawn?: string;
   /** Every group an entry names; each must be known. */
   groups?(x: Entry): string[];
   /** Refuses an entry with an error that says what to change. Its times and places are read by the engine already. */

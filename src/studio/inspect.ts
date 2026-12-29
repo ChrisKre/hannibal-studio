@@ -12,10 +12,10 @@ import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { kitEntries, type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
-import { KITS } from "../kits/index.ts";
+import { type KitLists, KITS } from "../kits/index.ts";
 import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, SIGN, TROOP_LOOKS } from "./names.ts";
 
-export type Layer = "places" | "groups" | "texts" | "signs" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "signs" | keyof KitLists | "fights" | "battles" | "units" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {

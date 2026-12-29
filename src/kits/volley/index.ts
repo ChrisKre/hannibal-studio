@@ -34,12 +34,15 @@ const frac = (x: number) => x - Math.floor(x);
 export const volley: Kit<Volley, Shot[]> = {
   list: "volleys",
   name: "Salve",
+  names: "Salven",
   title: (x, who) => `Salve: ${who(x.shooters)}`,
   element: { id: "volley", family: "effect", what: "Arrows that arc high from one body onto another, their shadows on the ground below, and stay stuck a moment", stands_for: "Shooting with bows the sources name; a few arrows drawn for many, never a count", count_means: "nothing", sides: "any", params: [{ name: "seconds", range: [1, 3], what: "Seconds in the air" }, { name: "arrows", range: [4, 30], what: "How many are drawn" }], verbs: ["shoot", "stick", "fade"], layer: "effects", scale: "fixed in units; the arc lifts with the distance", status: "draft", version: 1, look: "The owner's fight look (8 Dec): arrows for fighting at a distance; not drawn yet (#435)" },
   times: ["at"],
   places: (x) => (x.on ? [x.on] : []),
   groups: (x) => (x.target ? [x.shooters, x.target] : [x.shooters]),
   held: false,
+  of_a_fight: true,
+  undrawn: "#435",
   check(x) {
     if (!x.target === !x.on) throw new Error(`volley "${x.at}": shoot at a group (target) or a place (on), one of them`);
     if (!x.facts?.length && !x.assume) throw new Error(`volley "${x.at}": name the facts for the volley, or say in "assume" why it is shown`);
