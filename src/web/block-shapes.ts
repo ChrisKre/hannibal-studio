@@ -131,7 +131,7 @@ export function tuskShape(): T.BufferGeometry {
   return paint(new T.TubeGeometry(c, 6, 1.8, 5), "#d8cba6");
 }
 
-/** The plain shapes a camp is put together from (src/scene/block-camps.ts), each 1 by 1 by 1 and white; a tent stands on its floor. */
+/** The plain shapes a camp is put together from (src/kits/camp/), each 1 by 1 by 1 and white; a tent stands on its floor. */
 export function partShape(kind: "stake" | "pole" | "tent" | "box"): T.BufferGeometry {
   if (kind === "box") return paint(new T.BoxGeometry(1, 1, 1), "#ffffff");
   if (kind !== "tent") return paint(new T.CylinderGeometry(kind === "stake" ? 0.12 : 0.5, 0.5, 1, 5), "#ffffff");

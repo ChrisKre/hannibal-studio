@@ -30,13 +30,17 @@ An effect is a folder in `src/kits/`. The engine knows none by name: the scene f
 | `kit.ts` | The contract each folder keeps, field by field |
 | `index.ts`, and `draw.ts` or `ground.ts` | The list: one line each for every effect, in the order they are drawn |
 
-**To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops, camps and fire still belong to the renderer.
+**To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. Troops belong to the renderer.
 
 In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`), `smoke` (`smoke`), `volley` (`volleys`; its scenes are refused until the block look draws it, #435).
+
+**What a scene places as a group** (scene list `groups`) but is no troops has a contract of its own, `GroupKit` in `kit.ts`: its entries in the catalogue, its German names, how far trees keep clear, whether it can burn, and what it puts on the ground. To add one, make the folder and add it to `GROUP_KITS` in `index.ts`. In it so far: `camp`, and `fire` (`fire`, `blaze` with smoke). A fire inside a camp or a city sets that alight.
 
 **The signs** (scene list `signs`, folder `src/kits/signs/`) are in the collection, but they are one system and not single effects: they share a style, a shade and the room round their places, and the check looks at all of them together. So the engine calls them by name. `index.ts` says what a sign is and when it is refused, `elements.ts` holds the catalogue and the German names, `draw.ts` draws, `look.ts` reads the style, `sheets.ts` paints stone, book and the other materials.
 
 **The cities** (scene list `cities`, folder `src/kits/cities/`) are called by name too, because a city stands in the land: the ground opens for its hill. `index.ts` works out the hill, the walls and the houses, `draw.ts` draws them. Which cities there are and what each looks like is the series' own, in `data/city-plans.json`.
+
+**The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how its cloth moves and where its foot stands, `draw.ts` draws it. Who has one stands in `data/block-style.json`.
 
 ## Settings of a series
 

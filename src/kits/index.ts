@@ -1,18 +1,24 @@
 /**
  * The shared collection of effects: one line for each, in the order they are drawn, a later one over an earlier one.
  * A new effect is a new folder, a line here and a line in draw.ts or ground.ts; nothing else of the engine changes for it.
- * The signs (signs/) and the cities (cities/) live here too, but are no `Kit`: the engine calls them by name. The signs are
- * checked and drawn together, the cities stand in the land and cut a hole into it.
+ * The signs (signs/), the cities (cities/) and the commanders' banners (banner/) live here too, but are no `Kit`: the engine calls
+ * them by name. The signs are checked and drawn together, the cities stand in the land and cut a hole into it, a banner belongs to its army.
  */
 import type { Element } from "../scene/elements.ts";
 import { type Arrow, arrow } from "./arrow/index.ts";
+import { camp } from "./camp/index.ts";
+import { fire } from "./fire/index.ts";
 import { type Highlight, highlight } from "./highlight/index.ts";
-import type { Kit } from "./kit.ts";
+import type { GroupKit, Kit } from "./kit.ts";
 import { type Smoke, smoke } from "./smoke/index.ts";
 import { type Flash, strike } from "./strike/index.ts";
 import { type Volley, volley } from "./volley/index.ts";
 
 export const KITS: readonly Kit[] = [smoke, strike, arrow, highlight, volley];
+/** What a scene places as a group and is no troops: one line for each folder. */
+export const GROUP_KITS: readonly GroupKit[] = [camp, fire];
+/** The one an element belongs to. */
+export const groupKit = (element: string | undefined): GroupKit | undefined => GROUP_KITS.find((k) => k.elements.some((e) => e.id === element));
 /** Their lists in a scene file. */
 export interface KitLists {
   smoke?: Smoke[];
@@ -23,4 +29,4 @@ export interface KitLists {
 }
 /** What several of each are called in German, by their list. */
 export const KIT_NAMES: Record<string, string> = Object.fromEntries(KITS.map((k) => [k.list, k.names]));
-export const KIT_ELEMENTS: readonly Element[] = KITS.flatMap((k) => k.element ?? []);
+export const KIT_ELEMENTS: readonly Element[] = [...GROUP_KITS.flatMap((k) => k.elements), ...KITS.flatMap((k) => k.element ?? [])];

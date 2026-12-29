@@ -6,7 +6,8 @@
 import type { Footing } from "./block-ground.ts";
 import { marching, movedArmy } from "./blocks.ts";
 import { menAt } from "./counts.ts";
-import { leaderAt, type LeaderStand, type Moved, outline, type Walker } from "./host.ts";
+import type { LeaderStand } from "../kits/banner/index.ts";
+import { leaderAt, type Moved, outline, type Walker } from "./host.ts";
 import type { Intent, Spot } from "./intents.ts";
 import { type Group, type GroupKey, type Moment, momentOf, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
 import { PACE, STEP_IN } from "./pace.ts";

@@ -7,6 +7,7 @@
  * Pure data, no browser; src/scene/blocks.ts says what is drawn of them.
  */
 import { KIT_ELEMENTS } from "../kits/index.ts";
+import { COUNTER_SIZE, PROP_SIZE } from "../kits/kit.ts";
 import { SIGN_ELEMENTS } from "../kits/signs/elements.ts";
 import { mayOwn, type Side, SIDES } from "./settings.ts";
 
@@ -61,8 +62,6 @@ export interface Element {
 
 
 const MOVE = ["appear", "move", "fade"];
-const COUNTER_SIZE = "keeps its size on the picture, smaller on wide pictures (data/block-style.json, `close` and `campaign`); never true to scale";
-const PROP_SIZE = "larger than life; keeps its size on the picture, smaller on wide pictures; never a size or a count";
 const UNIT_LOOK = "docs/style.md, the block style (decided 26 Dec)";
 const REALM_LOOK = "docs/features/campaign-map/README.md (decided 26 Dec)";
 const PROP_LOOK = "docs/style.md, the block style; its numbers in data/block-style.json, `close`, are a proposal";
@@ -77,9 +76,6 @@ export const ELEMENTS: readonly Element[] = [
   { id: "raft", family: "prop", what: "A raft of tied logs with what it carries", stands_for: "Rafts the sources name (Hanno's crossing)", count_means: "nothing", sides: mayOwn("raft"), params: [{ name: "size", range: [0.6, 1], what: "Drawn as a small boat until its own look exists" }, { name: "facing", range: [0, 360], what: "Degrees from north towards east" }], verbs: ["appear", "cross", "fade"], layer: "props", scale: PROP_SIZE, status: "proposal", version: 1, look: PROP_LOOK , sounds: [{ sound: "wood-creak", when: "moving", gain: -18 }] },
   { id: "elephant", family: "prop", what: "One large grey block with tusks and a cloth in the side's colour", stands_for: "Elephants the sources name; the voice gives their number", count_means: "nothing", sides: mayOwn("elephant"), params: [{ name: "facing", range: [0, 360], what: "Degrees from north towards east" }], verbs: ["appear", "move", "cross", "fade"], layer: "props", scale: PROP_SIZE, status: "draft", version: 1, look: PROP_LOOK , sounds: [{ sound: "elephant-trumpet", when: "once", seconds: 3.5 }] },
   { id: "horse", family: "prop", what: "A small dark block in the water with rings round it: a swimming horse, on a line where it is led", stands_for: "Horses the sources name as swimming or led; a few for many", count_means: "nothing", sides: mayOwn("horse"), params: [{ name: "facing", range: [0, 360], what: "Degrees from north towards east" }], verbs: ["appear", "swim", "fade"], layer: "props", scale: PROP_SIZE, status: "draft", version: 1, look: PROP_LOOK , sounds: [{ sound: "horses-swimming", when: "shown", gain: -18 }] },
-  { id: "camp", family: "sign", what: "Rome's camp is a square with ditch, bank, four gates and streets, everyone else's an uneven palisade with tents as they came; the commander's tent and a pennant in the side's colour. A fire or blaze standing in it sets its tents alight", stands_for: "A camp the sources name; where it stood is usually not given and is then marked invented", count_means: "exact", sides: mayOwn("camp"), params: [], verbs: ["appear", "burn", "fade"], layer: "troops", scale: COUNTER_SIZE, status: "draft", version: 3, look: "docs/style.md, Ink plus depth: the owner's pick of 26 Dec (#418)" },
-  { id: "fire", family: "effect", what: "Soft glowing flames without smoke, and the light they throw on the ground", stands_for: "Fire the sources name (a camp set on fire); embers only where a beat names fire (docs/style.md)", count_means: "nothing", sides: ["neutral"], params: [], verbs: ["appear", "fade"], layer: "effects", scale: PROP_SIZE, status: "draft", version: 2, look: "docs/style.md, Ink plus depth; only where a beat names fires" },
-  { id: "blaze", family: "effect", what: "Flames with a column of smoke that rises from them and drifts east", stands_for: "Something the sources say burned; the wind is chosen", count_means: "nothing", sides: ["neutral"], params: [], verbs: ["appear", "fade"], layer: "effects", scale: PROP_SIZE, status: "draft", version: 1, look: "docs/style.md, Ink plus depth (#223)" },
   // The effects of the shared collection (src/kits/).
   ...KIT_ELEMENTS,
   { id: "fight", family: "effect", what: "Two units close until their blocks touch and push slowly to and fro; the one that loses is pushed back, loosens and fades", stands_for: "A clash the sources name (or a picture of one they imply, said in `assume`); who loses is what the sources say; never a number of dead", count_means: "none", sides: "any", params: [{ name: "dies", what: "Which of the loser's counters die; the rest keep their cracks" }], verbs: ["close", "rub", "crack", "die"], layer: "troops", scale: COUNTER_SIZE, status: "draft", version: 1, look: "The owner's fight look (8 Dec, references in project files references/fighting/): slow, the voice explains while it runs" , sounds: [{ sound: "fight-clash", when: "fight" }] },
