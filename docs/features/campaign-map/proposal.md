@@ -2,31 +2,119 @@
 
 Nothing here is decided. A point that is settled moves into the [README](README.md).
 
-## Signs that tell the story
+## How the toolkit is used and built
 
-Discussion: [#243](https://github.com/ChrisKre/hannibal-studio/issues/243); the questions: [#244](https://github.com/ChrisKre/hannibal-studio/issues/244); a style sheet for arrows and signs: [#222](https://github.com/ChrisKre/hannibal-studio/issues/222). Decided is only the approach (8 December): a shared toolkit, no fixed structure, and no sign without a fact.
+The set of tools and the rule that keeps it calm are decided ([README](README.md#the-toolkit)); **everything below is a proposal, and building it waits for the owner's word**. Discussion: [#243](https://github.com/ChrisKre/hannibal-studio/issues/243), questions: [#244](https://github.com/ChrisKre/hannibal-studio/issues/244).
 
-| Sign | Tells | Needs | Moves |
+### Reusable: one tool, many scenes
+
+1. **Drawn once.** A tool is one drawing function in the studio. Its look (size, colour, how fast it comes and goes) stands once in `data/block-style.json`. When the owner wants it finer, it changes there and in every scene.
+2. **Named in a scene.** The scene file says only which tool, when, where, with which words and by which facts.
+3. **In the catalogue.** Each tool is an [element](../storyboard-and-elements/README.md) with a test picture, and the owner releases it before a film uses it, like every element.
+
+What works today is already used this way: a banner, a spotlight or a date plate is a few lines in a scene file.
+
+### What the agent writes
+
+What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All new signs share one list, `signs`,** so that the check, the timeline and the editor learn them once and not thirty times. An invented example of the form:
+
+```json
+"signs": [
+  { "id": "gesandte", "sign": "letter", "from": "rom +1", "to": "rom.end",
+    "way": ["placentia", "crossing"], "facts": ["magalus-and-the-boii"] },
+  { "id": "irrtum", "sign": "thought", "from": "rom +4", "to": "rom.end",
+    "on": { "group": "scipio" }, "words": "Hannibal ist noch weit weg.",
+    "source": "Polybios 3,41", "facts": ["scipio-thinks-hannibal-far"] }
+]
+```
+
+- **Every sign has** `id`, `sign`, `from`, `to`, and `facts` or `assume`. The `id` never changes, so that notes and corrections hold on to it. Some have `words`, a `way`, or a field of their own.
+- **Every sign hangs on one thing:** a free place, an army, a city, or a corner of the picture. That decides what a drag does.
+- **Numbers come from facts.** A sign shows a figure only if a fact it names gives it.
+- **`npm run check` would warn** when two signs begin in one sentence, when a fourth stands at the same time, and at the third sidebar of an episode. What is simply true on the map (banners, armies, cities, borders, siege rings, scars, the date plate, fog, night) does not count as a sign. *This line between sign and state is our reading.*
+
+The way through the workflow: the script marks the moment in words ([below](#how-a-script-marks-a-map-moment)), the storyboard shows it as a picture, the scene designer writes the entry, the owner corrects it in the editor.
+
+### What the owner changes in the editor
+
+| | Today | With the list `signs` |
+|---|---|---|
+| **Find it, click it, leave a note** | Texts, arrows, spotlights and every other thing of a scene | Every sign, under "Zeichen" on the timeline |
+| **Move it** | Texts, arrows, strikes, places and armies by dragging | A sign on a free place; a letter's way by its points, like a march. One that hangs on an army or a city goes with it, and the editor says so |
+| **Earlier, later** | Every thing with a time | All |
+| **Change its words, delete it** | No ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)); only an army's marches can be deleted | Yes, once #392 is built. If the words hold a number, the editor asks whether the facts still hold |
+| **Add one** | Marches, camera keys; no signs ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)) | Later, with #395; until then a note asks the agent |
+| **Numbers, the source, who holds what** | Shown, not changed: they come from facts and events | The same; so are the fields only one kind of sign has, until a tool needs a control of its own |
+
+The editor side was read against the code on 29 December. To be clickable, a sign must say where it is in the picture, with several points for a line or an area.
+
+What the owner changes is locked and the agent leaves it, as everywhere in the [editor](../scene-editor/README.md#rules).
+
+### Tool by tool
+
+"Like every sign" means: move where it stands on a free place, earlier or later, words, delete.
+
+| Tool | The agent writes | In the editor | Step |
 |---|---|---|---|
-| **Zoom to a place, and out again** ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)) | "Now it happens here"; "and meanwhile, elsewhere" | A place on the stage | The camera dives and changes over to the close stage |
-| **Arrow on land or at sea** | A plan, or an overview of several armies | Facts for start, end and stations | Grows along the route; solid where a fact fixes the way, dashed for a reading, dotted where sources disagree |
-| **Two armies meet** | A fight took place | A fact that they fought | The two units meet and push; what stays behind is the battle mark |
-| **Crossed swords** | A battle or fight happened here | A fact for the fight and its place | Drop in with a plate for name and year; large for a battle, small for a skirmish |
-| **Speech bubble** | Somebody said something | A source that reports the speech | Springs from the portrait square or round piece |
-| **Thought cloud** | Somebody believed or planned something | A source that reports the belief | The same, as a cloud |
-| **Letter or envoys** | A message, an embassy, a treaty | A fact that names it | Travels along a thin line, and shows how slowly news moved |
-| **Gold coins** | Pay, tribute, bribes | A fact that money changed hands | Stack up or travel |
+| Date plate | `texts`, `counter` (works) | Move and time (works); words with #392 | – |
+| Commander's banner | `leader` on an army (works) | Large, small, hidden (works) | – |
+| The army is the arrow | A `march` in `intents` (works); its trail comes by itself | Pull the way (works) | 2 |
+| Spotlight | `spotlights` (works) | Time (works) | – |
+| Night | `moods` (works) | Time (works) | – |
+| Name of a land | `signs`: `region`, words, place | Like every sign | 1 |
+| Small label for a word | `signs`: `word`, words, the thing it explains | Like every sign | 1 |
+| Card for a new person | `signs`: `intro`, person, up to three lines, each with its fact | Like every sign | 1 |
+| One big number | `signs`: `number`, the fact, a word for it | Like every sign, but not the number | 1 |
+| Card with the source | `signs`: `source`, words, the passage | Like every sign, but not the passage | 1 |
+| Thought cloud, speech bubble | `signs`: `thought` or `speech`, who, words, the source | Like every sign | 1 |
+| The question | `signs`: `question`, words | Time, words | 1 |
+| Fleet with a wake | A `march` of ships (works); the wake comes by itself | Time | 2 |
+| Arrow for a plan | `arrows` with `plan: true`, a way of several points | Pull its points | 2 |
+| Letter or envoys on the way | `signs`: `letter`, `way` | Pull its points | 2 |
+| Race against each other | `signs`: `race`, two armies, the fact for the gap | Time | 2 |
+| Fog | `fog`: whose view, from when, what lifts it | Time | 2 |
+| Small map in the corner | `signs`: `inset`; the frame follows the camera | Corner, time | 2 |
+| Stones for days | `signs`: `days`, the march, the fact that counts them | Time | 3 |
+| Height of the way | `signs`: `profile`, the route; heights come from the map | Corner, time | 3 |
+| Several possible ways | `signs`: `ways`, each with its facts and how sure it is | Pull points, time | 3 |
+| Snow and storm | `snow` (in the format, not drawn) | Time | 3 |
+| Crossed swords | `signs`: `battle`, the event; name and year come from it | Time | 4 |
+| Scars that stay | Nothing: they follow from the events | Hide in this scene | 4 |
+| Two commanders face each other | `signs`: `faceoff`, two armies; numbers from their facts | Time | 4 |
+| Field of losses | `signs`: `losses`, the fact | Time | 4 |
+| Two versions side by side | `signs`: `versions`, two facts that disagree | Time, words | 4 |
+| Sidebar | `signs`: `sidebar`, a title, three to five rows, each with its fact | Time, title | 4 |
+| Ribbon of the years | `signs`: `ribbon`; the year comes from the realms | Time | 4 |
+| Siege ring | Nothing: a state of the city, from events ([below](#cities-through-the-war)) | Like the city | 5 |
+| Land changes sides | `realms` with `after` (works); new: the place it spreads from | Time (works) | 5 |
+| A city wavers | `signs`: `waver`, the city, the fact, how it ends | Time | 5 |
+| Bond between allies | `signs`: `bond`, two sides, the event | Time | 5 |
+| Coins | `signs`: `coins`, from and to, the fact | Like every sign | 5 |
+| Two places at once | Two scenes and a time | Time | When needed |
+| Dive in and pull out | `camera` (works inside one map); into a close stage: [#262](https://github.com/ChrisKre/hannibal-studio/issues/262) | Camera keys (work) | With #262 |
+
+### Suggested order
+
+A step is built for a film that needs it, and only the tools its storyboard asks for.
+
+| Step | What | First needed by |
+|---|---|---|
+| **1. The list, and signs made of words** | `signs` in the scene file, the check, the editor's layer; before the first sign, change and delete in the editor ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)), as the [editor's proposal](../scene-editor/proposal.md#the-order-of-building) recommends too; then name, label, card, number, source, bubble, cloud, question. One plate drawn several ways, so the cheapest eight | The Rhône half of episode 4 |
+| **2. What moves on the map** | Trail, wake, dashed plan, letter, race, fog, small map | The Rhône half of episode 4 |
+| **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
+| **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
+| **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
+
+### Questions for the owner
+
+1. **What may a speech bubble say?** *Recommended:* only what a source reports, in German; quotation marks only for direct speech in the source; the source's name small under the bubble; a reported belief as a thought cloud.
+2. **Start step 1?** *Recommended:* yes, with the tools the Rhône storyboard asks for.
+
+Our proposals on the page, not decided: one thing moves at a time (the camera [stands still](README.md#the-camera-stands-still) already); words stand at the place, not in a sidebar, unless three or more things are compared; at most six words on a label and twenty on a card, never the narrator's sentence; panels keep fixed corners; an episode takes about eight tools.
 
 **Not wanted:** funny invented lines, arrows for movements no fact gives, swords at places no source names.
 
-**Questions for the owner**
-
-1. **What may a speech bubble say?** *Recommended:* only what a source reports, in German; quotation marks only for direct speech in the source; the source's name small under the bubble; a reported belief as a thought cloud.
-2. **One style sheet for all these signs?** *Recommended:* yes, several designs each on the campaign map, to pick from.
-
-Settled since the questions were written: an army's own blocks show its strength, and the portrait square does the work of the hero banner.
-
-**Later ideas, each decided when a video needs it:** season by snow line and light, a stone on the trail for each day, fields that turn brown behind the army, stripes that grow on a city about to change sides, the same map as Rome and as Hannibal see it, storms that close the sea.
+**Later ideas:** season by snow line and light, fields that turn brown behind the army, the same map as Rome and as Hannibal see it, storms that close the sea.
 
 ## How a script marks a map moment
 

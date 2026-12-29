@@ -159,23 +159,32 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
   const fitWidth = () => fitting(scroll.clientWidth, seconds);
   const beatAt = (s: number) => beats.find((b) => s < b.end) ?? beats.at(-1);
 
+  /** A handle is held: drawing anew would take it out of the hand and lose the pull, so that waits until it is let go. */
+  let held = false;
+  let late = false;
+  const letGo = () => {
+    held = false;
+    if (late) draw();
+  };
+
   const drag = (h: HTMLElement, onDrop: (second: number) => void, onClick: () => void) => {
     h.addEventListener("pointerdown", (e) => {
       e.preventDefault();
       e.stopPropagation();
       h.setPointerCapture(e.pointerId);
+      held = true;
       const left0 = parseFloat(h.style.left);
       const move = (ev: PointerEvent) => {
         h.style.left = `${Math.max(0, Math.min(x(seconds), left0 + ev.clientX - e.clientX))}px`;
       };
       const up = (ev: PointerEvent) => {
-        h.removeEventListener("pointermove", move);
-        h.removeEventListener("pointerup", up);
-        if (Math.abs(ev.clientX - e.clientX) > 2) onDrop(Math.max(0, Math.min(seconds, parseFloat(h.style.left) / pps)));
+        for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.removeEventListener(k, f);
+        if (ev.type === "pointercancel") late = true;
+        else if (Math.abs(ev.clientX - e.clientX) > 2) onDrop(Math.max(0, Math.min(seconds, parseFloat(h.style.left) / pps)));
         else onClick();
+        letGo();
       };
-      h.addEventListener("pointermove", move);
-      h.addEventListener("pointerup", up);
+      for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.addEventListener(k, f);
     });
   };
 
@@ -188,6 +197,7 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       if (e.button !== 0) return;
       e.stopPropagation();
       h.setPointerCapture(e.pointerId);
+      held = true;
       const [left, width] = [parseFloat(bar.style.left), parseFloat(bar.style.width)];
       let by = 0;
       const move = (ev: PointerEvent) => {
@@ -198,10 +208,12 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       };
       const up = (ev: PointerEvent) => {
         for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.removeEventListener(k, f);
-        if (!by) return;
-        wasPulled = true;
-        if (ev.type === "pointerup") onDrop(by / pps);
-        else draw();
+        if (by) {
+          wasPulled = true;
+          if (ev.type === "pointerup") onDrop(by / pps);
+          else late = true;
+        }
+        letGo();
       };
       for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.addEventListener(k, f);
     });
@@ -273,6 +285,8 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
   };
 
   const draw = () => {
+    late = held;
+    if (held) return;
     if (!opened && scroll.clientWidth && beats.length) {
       opened = true;
       if (seconds > 1.25 * WINDOW) [whole, pps] = [false, (scroll.clientWidth - LEFT - RIGHT) / WINDOW];
@@ -333,6 +347,7 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
     box.style.width = `${Math.min(100, ((scroll.clientWidth - LEFT) / x(seconds)) * 100)}%`;
   };
   const zoom = (f: number, around = t) => {
+    if (held) return;
     const before = x(around) - scroll.scrollLeft;
     pps = Math.min(400, Math.max(fitWidth(), pps * f));
     whole = pps <= fitWidth();
