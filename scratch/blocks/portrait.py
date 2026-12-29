@@ -51,34 +51,49 @@ def draw(who, view):
 
 
 def banner(who):
-    """The cloth of a commander's banner: the person, or the first letter of the name, before the side's colour."""
+    """The cloth of a commander's banner, cut to the shape of the side: the person, or the first letter of the name, before the side's colour."""
     b = style["banner"]
     p = P["people"].get(who) or b["letters"][who]
-    w, h = (2 * q for q in b["size"])
-    mark, top, dark = (rgb(style["sides"][p["side"]][k]) for k in ("mark", "top", "side"))
-    y, x = np.mgrid[0:h, 0:w]
-    u = np.clip(np.hypot(x / w - 0.5, y / h - 0.45) / 0.75, 0, 1)[..., None]
-    pic = Image.fromarray(((top * 0.55 + mark * 0.45) * (1 - u) + dark * u).astype("uint8"))
+    shape, k = b["cloth"][p["side"]], 2 * b["size"]
+    line = [(x * k, y * k) for x, y in shape["outline"]]
+    w, h = k, round(max(y for _, y in line))
+    mark, top, dark = (rgb(style["sides"][p["side"]][c]) for c in ("mark", "top", "side"))
+    left, up, n = (round(q * k) for q in b["head"])
+    y, x = np.mgrid[0:h, 0:w] / k
+    u = np.clip(np.hypot(x - 0.5, y - 0.51) / 0.69, 0, 1)[..., None]
+    pic = Image.fromarray(((top * 0.55 + mark * 0.45) * (1 - u) + (dark * 0.4 + top * 0.6) * u).astype("uint8"))
     if "from" in p:
         cut = Image.open(os.path.join(FILES, p["from"])).convert("RGBA")
-        left, up, wide = (q * cut.width for q in p.get("banner", b["box"]))
-        cut = cut.crop((round(left), round(up), round(left + wide), round(up + wide * h / w))).resize((w, h), Image.LANCZOS)
+        l, t, wide = (q * cut.width for q in p.get("banner", b["box"]))
+        cut = cut.crop((round(l), round(t), round(l + wide), round(t + wide))).resize((n, n), Image.LANCZOS)
         alpha = cut.getchannel("A")
-        pic.paste(Image.new("RGB", (w, h), P["ink"]), (0, 0), alpha.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(6)))
-        pic.paste(ImageEnhance.Contrast(ImageEnhance.Brightness(cut.convert("RGB")).enhance(b["brightness"])).enhance(1.08), (0, 0), alpha)
+        pic.paste(Image.new("RGB", (n, n), P["ink"]), (left, up), alpha.filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(6)))
+        pic.paste(ImageEnhance.Contrast(ImageEnhance.Brightness(cut.convert("RGB")).enhance(b["brightness"])).enhance(1.08), (left, up), alpha)
     else:
-        font = ImageFont.truetype(os.path.join(ROOT, "src", "web", "fonts", "Cinzel.ttf"), round(0.62 * w))
+        font = ImageFont.truetype(os.path.join(ROOT, "src", "web", "fonts", "Cinzel.ttf"), round(0.62 * n))
         font.set_variation_by_axes([800])
-        ImageDraw.Draw(pic).text((w / 2, 0.49 * h), p["name"][0], font=font, fill=b["letter"], anchor="mm", stroke_width=round(0.017 * w), stroke_fill=P["ink"])
+        ImageDraw.Draw(pic).text((left + n / 2, up + 0.53 * n), p["name"][0], font=font, fill=b["letter"], anchor="mm", stroke_width=round(0.017 * n), stroke_fill=P["ink"])
     d = ImageDraw.Draw(pic)
-    f, k = round(b["border"] * w), round(b["seam"] * w)
-    d.rectangle((0, 0, w - 1, h - 1), outline=tuple((dark * 0.55).astype(int)), width=f)
-    d.rectangle((f, f, w - 1 - f, h - 1 - f), outline=b["seam_colour"], width=k)
+    for colour, wide in ((b["seam_colour"], b["border"] + b["seam"]), (tuple((dark * 0.55).astype(int)), b["border"])):
+        d.line([*line, *line[:2]], fill=colour, width=round(2 * wide * k), joint="curve")
     # Soft folds, deeper towards the lower edge.
-    fold = np.sin(x / w * 2 * np.pi * 2.6 + 0.6) + 0.4 * np.sin(x / w * 2 * np.pi * 6.1)
-    pic = Image.fromarray(np.clip(np.asarray(pic) * (1 + b["fold"] * fold * (0.45 + 0.55 * y / h))[..., None], 0, 255).astype("uint8"))
-    path = os.path.normpath(os.path.join(ROOT, "data", "portraits", f"{who}-banner.jpg"))
-    pic.resize(b["size"], Image.LANCZOS).save(path, quality=88)
+    fold = np.sin(x * 2 * np.pi * 2.6 + 0.6) + 0.4 * np.sin(x * 2 * np.pi * 6.1)
+    pic = Image.fromarray(np.clip(np.asarray(pic) * (1 + b["fold"] * fold * (0.45 + 0.55 * y * k / h))[..., None], 0, 255).astype("uint8"))
+    tail = round(shape.get("fringe", 0) * k)
+    out, mask = Image.new("RGB", (w, h + tail)), Image.new("L", (w, h + tail), 0)
+    out.paste(pic)
+    d, m = ImageDraw.Draw(out), ImageDraw.Draw(mask)
+    m.polygon(line, fill=255)
+    if tail:
+        s = w / 17
+        for i in range(17):
+            d.rectangle((i * s, h, (i + 1) * s, h + tail), fill=b["fringe"][i % 2])
+            m.rectangle(((i + 0.1) * s, h, (i + 0.9) * s, h + tail), fill=255)
+        d.rectangle((0, h, w, h + 0.02 * k), fill=P["ink"])
+        m.rectangle((0, h, w, h + 0.02 * k), fill=255)
+    out.putalpha(mask)
+    path = os.path.normpath(os.path.join(ROOT, "data", "portraits", f"{who}-banner.webp"))
+    out.resize((out.width // 2, out.height // 2), Image.LANCZOS).save(path, quality=88, method=6)
     print(path)
 
 

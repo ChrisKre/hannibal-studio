@@ -5,6 +5,7 @@
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
+import style from "../data/block-style.json" with { type: "json" };
 import type { Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
@@ -121,9 +122,9 @@ test("Leaders: the banner moves only while the army goes, and one nobody has dra
   assert.deepEqual([at(1).go, at(28).go, at(2).name, at(2).number], [0, 0, "Fabius", ""]);
   assert.ok(at(13).go > 0.5);
   for (const [who, { side }] of Object.entries(COMMANDERS)) {
-    assert.ok(existsSync(new URL(`../data/portraits/${who}-banner.jpg`, import.meta.url)), `${who} has no cloth: python3 scratch/blocks/portrait.py ${who}`);
+    assert.ok(existsSync(new URL(`../data/portraits/${who}-banner.webp`, import.meta.url)), `${who} has no cloth: python3 scratch/blocks/portrait.py ${who}`);
     assert.ok(existsSync(new URL(`../content/entities/${who}.json`, import.meta.url)), `${who} is no entity`);
-    assert.ok(["carthage", "rome"].includes(side));
+    assert.ok(Object.hasOwn(style.banner.cloth, side), `${who}: no cloth for the side ${side}`);
   }
 });
 

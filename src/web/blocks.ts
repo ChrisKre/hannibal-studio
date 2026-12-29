@@ -336,7 +336,7 @@ export class BlockRenderer {
     this.drawer = drawerOf(gl);
     this.banners = new Banners(this.scene, {
       toon: (color) => two(new T.MeshToonMaterial({ color, gradientMap: shade })),
-      flat: (map) => two(new T.MeshBasicMaterial({ map, side: T.DoubleSide })),
+      flat: (map) => two(new T.MeshBasicMaterial({ map, side: T.DoubleSide, alphaTest: 0.5 })),
     });
     this.R.shadowMap.enabled = true;
     this.R.shadowMap.type = T.PCFShadowMap;

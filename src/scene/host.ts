@@ -35,8 +35,8 @@ export interface LeaderKey extends Change {
 const S = style.campaign.men;
 /** Everyone who can lead an army on the campaign map. */
 export const COMMANDERS: Record<string, { name: string; side: string }> = { ...style.portraits.people, ...style.banner.letters };
-/** A banner's half width at its bar and its height to the tip of the spear, in widths of its cloth. */
-export const BANNER = { half: 0.65, tall: 2.51 };
+/** A banner's half width at its bar and its height to the top of the sign on its pole, in widths of its cloth. */
+export const BANNER = { half: 0.65, tall: 2.55 };
 const g = S.gap;
 const clamp = (v: number) => Math.min(1, Math.max(0, v));
 const mix = (a: number, b: number, u: number) => a + (b - a) * u;

@@ -1,20 +1,22 @@
 /**
  * The commander's banner on the campaign map (#417, decided 29 Dec 2026): a cloth with a portrait or a letter hangs from a
- * bar on a pole, and a plate over it carries the name and the number of men. It stands at the head of the army and faces
- * the camera; the cloth waves and the pole sways as the army goes. Everything follows from the stand and the second.
+ * bar on a pole under the sign of its side, and a plate over its upper edge carries the name and the number of men. It stands
+ * at the head of the army and faces the camera; the cloth waves and the pole sways as the army goes. Everything follows from the stand and the second.
  */
 import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { TILT } from "../scene/block-ground.ts";
-import { BANNER, type LeaderStand } from "../scene/host.ts";
+import { BANNER, COMMANDERS, type LeaderStand } from "../scene/host.ts";
 
 const B = style.banner;
 /** How far the banner leans back, and how much taller it is made so that the slanted camera sees its true shape. */
 const LEAN = (B.lean_degrees * Math.PI) / 180;
 const UP = 1 / Math.cos(TILT - LEAN);
-/** Lengths in widths of the cloth, from the foot of the pole: the bar, and the lower edge of the plate. */
-const [BAR, PLATE] = [1.6, 1.7];
-const CLOTH = B.size[1]! / B.size[0]!;
+/** Lengths in widths of the cloth, from the foot of the pole: the bar, the lower edge of the plate, the upper end of the pole. */
+const [BAR, PLATE, POLE] = [1.6, 1.5, 1.85];
+/** The right wing of Rome's eagle with half its tail, from the neck down, and its head, which looks to the right; about its middle. */
+const WING: [number, number][] = [[0.07, 0.3], [0.16, 0.26], [0.3, 0.38], [0.46, 0.52], [0.62, 0.6], [0.66, 0.44], [0.58, 0.43], [0.62, 0.28], [0.52, 0.29], [0.53, 0.15], [0.42, 0.18], [0.4, 0.05], [0.3, 0.1], [0.22, -0.02], [0.14, -0.12], [0.1, -0.24], [0.22, -0.5], [0.08, -0.46]];
+const HEAD: [number, number][] = [[-0.06, 0.48], [0, 0.5], [0.08, 0.49], [0.12, 0.43], [0.21, 0.38], [0.11, 0.36]];
 /** Pixels of a plate's sheet: name, second line, height with both and with the name alone. */
 const SHEET = { name: 92, line: 46, both: 176, one: 124, side: 38 };
 
@@ -47,7 +49,7 @@ export class Banners {
     await Promise.all(people.map(async (who) => {
       let face = this.faces.get(who);
       if (!face) {
-        const file = `${who}-banner.jpg`;
+        const file = `${who}-banner.webp`;
         face = new T.TextureLoader().loadAsync(`/portraits/${file}`).catch(() => {
           this.faces.delete(who);
           throw new Error(`the banner data/portraits/${file} does not load`);
@@ -58,11 +60,11 @@ export class Banners {
       if (this.made.has(who)) return;
       map.colorSpace = T.SRGBColorSpace;
       map.anisotropy = 8;
-      this.made.set(who, this.make(map));
+      this.made.set(who, this.make(map, COMMANDERS[who]!.side));
     }));
   }
 
-  private make(map: T.Texture): Banner {
+  private make(map: T.Texture, side: string): Banner {
     const [wood, gold] = [this.paints.toon(B.wood), this.paints.toon(B.gold)];
     const o = new T.Group();
     const add = (g: T.BufferGeometry, m: T.Material | T.Material[]) => {
@@ -72,22 +74,39 @@ export class Banners {
       return e;
     };
     // Nothing here casts a shadow: at this size it would lie over a whole coast, and the pole's would read as a route.
-    // The pole with its iron foot and spear tip, the bar with its knobs, and three loops that hold the cloth.
-    add(new T.CylinderGeometry(0.028, 0.034, 2.1, 8).translate(0, 1.05, 0), wood);
+    // The pole with its iron foot and the sign of its side, the bar with its knobs, and three loops that hold the cloth.
+    add(new T.CylinderGeometry(0.028, 0.034, POLE, 8).translate(0, POLE / 2, 0), wood);
     add(new T.ConeGeometry(0.05, 0.16, 8).rotateX(Math.PI).translate(0, 0.04, 0), gold);
-    add(new T.SphereGeometry(0.05, 8, 6).translate(0, 2.2, 0), gold);
-    add(new T.ConeGeometry(0.075, 0.3, 4).scale(1, 1, 0.45).translate(0, 2.36, 0), gold);
+    add(new T.BoxGeometry(0.26, 0.05, 0.1).translate(0, POLE, 0), gold);
+    for (const g of Banners.sign(side)) add(g, gold);
     add(new T.CylinderGeometry(0.026, 0.026, 1.2, 8).rotateZ(Math.PI / 2).translate(0, BAR, 0.04), wood);
     for (const x of [-0.61, 0.61]) add(new T.SphereGeometry(0.048, 10, 8).translate(x, BAR, 0.04), gold);
     for (const x of [-0.4, 0, 0.4]) add(new T.BoxGeometry(0.08, 0.12, 0.09).translate(x, BAR, 0.05), gold);
-    const g = new T.PlaneGeometry(1, CLOTH, 14, 14).translate(0, BAR + 0.02 - CLOTH / 2, 0.08);
+    // The picture carries the shape of the cloth: its tongues or its fringe.
+    const { width, height } = map.image as HTMLImageElement;
+    const long = height / width;
+    const g = new T.PlaneGeometry(1, long, 14, 14).translate(0, BAR + 0.02 - long / 2, 0.08);
     add(g, this.paints.flat(map));
     const cloth = g.attributes.position as T.BufferAttribute;
     const plate = add(new T.BoxGeometry(1, 1, 0.06).translate(0, 0.5, 0), Array(6).fill(this.paints.toon(B.plate)));
-    plate.position.set(0, PLATE, 0.05);
+    plate.position.set(0, PLATE, 0.17);
     o.visible = false;
     this.scene.add(o);
     return { o, cloth, rest: Float32Array.from(cloth.array), plate };
+  }
+
+  /** What stands on the pole: an eagle for Rome, a disc in a crescent for Carthage. */
+  private static sign(side: string): T.BufferGeometry[] {
+    const solid = (s: T.Shape, y: number, k = 1) => new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 }).scale(k, k, 1).translate(0, y, -0.02);
+    if (side === "rome") {
+      const left = WING.map(([x, y]) => new T.Vector2(-x, y)).reverse();
+      return [solid(new T.Shape([...[...HEAD, ...WING, [0, -0.52] as const].map(([x, y]) => new T.Vector2(x, y)), ...left, new T.Vector2(-0.09, 0.4)]), POLE + 0.32, 0.6)];
+    }
+    const [crescent, disc] = [new T.Shape(), new T.Shape()];
+    crescent.absarc(0, 0, 0.27, Math.PI * 0.94, Math.PI * 2.06, false);
+    crescent.absarc(0, 0.12, 0.235, Math.PI * 1.98, Math.PI * 1.02, true);
+    disc.absarc(0, 0, 0.12, 0, 2 * Math.PI, false);
+    return [solid(crescent, POLE + 0.3), solid(disc, POLE + 0.42)];
   }
 
   /** The dark plate with its bronze edge: the name, and under it the number of men where there is one. */

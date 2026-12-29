@@ -38,7 +38,7 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ## The army and its commander
 
-![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column; below, five of the cloths](evidence/army-and-commander.jpg)
+![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
 
 **The commander is a banner on a pole**, with his portrait, his name and the number of his men. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
 
@@ -50,9 +50,9 @@ At sea the same holds: a few ships, a dashed wake behind them.
 - **Numbers no source gives** stay the plain slab, and fewer than 1,000 men are a handful of five, whose size says nothing.
 - **A scene without it** keeps its counted blocks; a commander can stand with those too. How to write it: [scenes](../scenes/formats.md#scenes-contentscenesidjson), `men`, `orders`, `leader`, `troops`.
 
-**What is a guess:** the banner and the face on it, for no source describes such a banner; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
+**What is a guess:** the banner, its signs and the face on it: no fact describes any of them; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
 
-**The banner** is a square cloth on a pole with a spear tip: the commander's portrait on the side's colour, and over it a plate with the name and the number of men. It stands on the land at the head of the army and faces the camera. The cloth waves a little while the army stands, more while it marches, and then the pole sways. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
+**The banner** is a cloth on a pole: the commander's portrait on the side's colour, and over its upper edge a plate with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a square cloth with a fringe, Carthage a disc in a crescent and a cloth with three points. It stands on the land at the head of the army and faces the camera. The cloth waves a little while the army stands, more while it marches, and then the pole sways. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
 
 **Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/banners.ts` (the banner).
 
