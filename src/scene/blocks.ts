@@ -66,7 +66,7 @@ export interface Block extends Stand {
 }
 export interface Act {
   /** `crew` sits in a boat, `horse` has no rider. */
-  kind: "man" | "rider" | "horse" | "crew";
+  kind: "man" | "rider" | "horse" | "crew" | "elephant";
   /** Its number in its unit, the rank it began in (0 in front) and a number for the unit: they give chance and rhythm, nothing else. */
   id: number;
   rank: number;
@@ -636,7 +636,8 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       const sway = swims ? 0.05 * bob : 0.07 * Math.sin(t * 2.1 + id) * Math.min(1, speed / 8 + 0.25);
       const mid = z + (raft ? 0.13 * CLOSE.raft * u0 : swims ? (1.2 * bob - 12) * k : 0) + (e[2]! / 2) * k;
       block({ x: n.x, y: n.y, z: mid, h, roll: sway, pitch: 0.03 * bob }, e.map((q) => q * k), n.side, "tusk");
-      for (const q of [-6, 6]) {
+      if (m.troops === "men") acts("elephant", 0, id, { go: Math.min(1, speed / 6), walked: 0.55 * e[0]! * k * t });
+      else for (const q of [-6, 6]) {
         const [f, g] = [20 * k, q * k];
         props.push({ kind: "tusk", x: n.x + f * cx + g * cy, y: n.y + f * cy - g * cx, z: mid - 4 * k, h, s: k, roll: sway });
       }
@@ -703,7 +704,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
               const k = (style.campaign.count.share * 2.3 * wide * w.shown) / e[0]!;
               const mid = on.height(w.x, w.y) + (e[2]! / 2) * k;
               block({ x: w.x, y: w.y, z: mid, h: w.h }, e.map((q) => q * k), n.side, "tusk");
-              for (const q of [-6, 6]) props.push({ kind: "tusk", x: w.x + (20 * Math.cos(w.h) + q * Math.sin(w.h)) * k, y: w.y - (20 * Math.sin(w.h) - q * Math.cos(w.h)) * k, z: mid - 4 * k, h: w.h, s: k });
+              acts("elephant", 0, id, { shown: w.shown, go: w.go, walked: 0.55 * e[0]! * k * t });
               continue;
             }
             const L = c.gap * wide;

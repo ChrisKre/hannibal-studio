@@ -46,6 +46,15 @@
         -12960
       ],
       "width_km": 4.5
+    },
+    {
+      "at": "elefanten-floesse",
+      "seconds": 0,
+      "look": [
+        -7163,
+        -13692
+      ],
+      "width_km": 2.4
     }
   ],
   "groups": [
@@ -224,17 +233,123 @@
       "id": "elefanten",
       "element": "elephant",
       "side": "carthage",
-      "count": 6,
+      "count": 2,
       "basis": "source",
       "facts": [
-        "elephants-thirty-seven"
+        "elephants-thirty-seven",
+        "elephant-raft-of-earth"
       ],
       "keys": [],
       "for": "elephants",
-      "note": "Thirty-seven elephants as six signs: not a count."
+      "afloat": [
+        {
+          "from": "elefanten-floesse +8",
+          "to": "elefanten-wasser +32",
+          "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
+        }
+      ],
+      "note": "Thirty-seven elephants as four, two here and two that fall into the river: not a count."
+    },
+    {
+      "id": "elefanten-zwei",
+      "element": "elephant",
+      "side": "carthage",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "elephants-thirty-seven",
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ],
+      "keys": [],
+      "for": "elephants",
+      "afloat": [
+        {
+          "from": "elefanten-floesse +8",
+          "to": "elefanten-wasser +32",
+          "why": "On the rafts, then swimming and walking on the river bed (Polybius, Livy)."
+        }
+      ],
+      "note": "The two of the four that fall into the river."
+    },
+    {
+      "id": "steg",
+      "element": "raft",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "keys": [],
+      "size": 0.57,
+      "note": "The rafts tied to the bank, covered with earth. Four beside each other are drawn; the sources tell of one long pier."
+    },
+    {
+      "id": "floesse",
+      "element": "raft",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "keys": [],
+      "size": 0.57,
+      "note": "The outer rafts, one under each elephant drawn."
+    },
+    {
+      "id": "schlepper",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "keys": [],
+      "size": 0.7,
+      "note": "The boats that tow."
+    },
+    {
+      "id": "nachhut",
+      "element": "counter.horse",
+      "side": "carthage",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ],
+      "keys": [],
+      "for": "carthaginian-cavalry",
+      "note": "The rearguard of horse with which Hannibal waits for the elephants. Where it stood is chosen."
     }
   ],
   "intents": [
+    {
+      "id": "boote-1-fern",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "falle-boote -8",
+      "at": {
+        "points": [
+          [
+            -5676,
+            -11589
+          ],
+          [
+            -5718,
+            -11735
+          ],
+          [
+            -5762,
+            -11879
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
     {
       "id": "boote-1-kommen",
       "do": "march",
@@ -520,6 +635,30 @@
       "facing": 140
     },
     {
+      "id": "boote-2-fern",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "falle-boote -8",
+      "at": {
+        "points": [
+          [
+            -5845,
+            -12061
+          ],
+          [
+            -5914,
+            -12184
+          ],
+          [
+            -5991,
+            -12302
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
       "id": "boote-2-kommen",
       "do": "march",
       "group": "boote-2",
@@ -802,6 +941,30 @@
         }
       ],
       "facing": 140
+    },
+    {
+      "id": "boote-3-fern",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "falle-boote -8",
+      "at": {
+        "points": [
+          [
+            -6114,
+            -12479
+          ],
+          [
+            -6204,
+            -12587
+          ],
+          [
+            -6295,
+            -12693
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
     },
     {
       "id": "boote-3-kommen",
@@ -1321,6 +1484,52 @@
       "fade": 0
     },
     {
+      "id": "vorn-zurueck",
+      "do": "hold",
+      "group": "vorn",
+      "from": "falle-boote -4",
+      "at": {
+        "points": [
+          [
+            -6753,
+            -12171
+          ],
+          [
+            -6992,
+            -12467
+          ],
+          [
+            -7231,
+            -12762
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "volcae-fern",
+      "do": "hold",
+      "group": "gallier",
+      "from": "falle-boote -4",
+      "at": {
+        "points": [
+          [
+            -5214,
+            -13417
+          ],
+          [
+            -5403,
+            -13650
+          ],
+          [
+            -5591,
+            -13884
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
       "id": "vorn-kommt",
       "do": "march",
       "group": "vorn",
@@ -1368,37 +1577,1204 @@
       "id": "elefanten-stehen",
       "do": "hold",
       "group": "elefanten",
-      "from": "falle-boote",
+      "from": "fluss-boote",
       "at": {
         "points": [
           [
-            -7638,
-            -13551
+            -7381,
+            -13503
           ],
           [
-            -7747,
-            -13463
-          ],
-          [
-            -7667,
-            -13682
-          ],
-          [
-            -7776,
-            -13594
-          ],
-          [
-            -7790,
-            -13738
-          ],
-          [
-            -7898,
+            -7564,
             -13650
           ]
         ]
       },
       "facing": 129,
       "fade": 0
+    },
+    {
+      "id": "elefanten-stehen-auch",
+      "do": "hold",
+      "group": "elefanten-zwei",
+      "from": "fluss-boote",
+      "at": {
+        "points": [
+          [
+            -7411,
+            -13620
+          ],
+          [
+            -7602,
+            -13761
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "heer-schaut",
+      "do": "hold",
+      "group": "heer",
+      "from": "fluss-boote",
+      "at": {
+        "points": [
+          [
+            -7375,
+            -12336
+          ],
+          [
+            -7621,
+            -12639
+          ],
+          [
+            -7866,
+            -12942
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "vorn-zum-ufer",
+      "do": "march",
+      "group": "vorn",
+      "from": "fluss-boote +0.1",
+      "to": "fluss-boote +12",
+      "start": {
+        "points": [
+          [
+            -6830,
+            -12108
+          ],
+          [
+            -7069,
+            -12404
+          ],
+          [
+            -7309,
+            -12699
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -6566,
+              -12322
+            ],
+            [
+              -6805,
+              -12618
+            ],
+            [
+              -7044,
+              -12913
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "shouting-on-both-banks"
+      ]
+    },
+    {
+      "id": "volcae-drohen",
+      "do": "march",
+      "group": "gallier",
+      "from": "fluss-boote +0.1",
+      "to": "fluss-boote +11",
+      "start": {
+        "points": [
+          [
+            -5591,
+            -13215
+          ],
+          [
+            -5779,
+            -13448
+          ],
+          [
+            -5968,
+            -13681
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -5839,
+              -13014
+            ],
+            [
+              -6028,
+              -13247
+            ],
+            [
+              -6217,
+              -13480
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "shouting-on-both-banks"
+      ]
+    },
+    {
+      "id": "boote-1-voraus",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "fluss-boote +0.1",
+      "to": "titel",
+      "via": [
+        {
+          "points": [
+            [
+              -6011,
+              -12154
+            ],
+            [
+              -6082,
+              -12276
+            ],
+            [
+              -6164,
+              -12390
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6012,
+              -12226
+            ],
+            [
+              -6085,
+              -12347
+            ],
+            [
+              -6166,
+              -12461
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6010,
+              -12299
+            ],
+            [
+              -6087,
+              -12417
+            ],
+            [
+              -6174,
+              -12527
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6012,
+              -12372
+            ],
+            [
+              -6089,
+              -12490
+            ],
+            [
+              -6183,
+              -12594
+            ]
+          ]
+        }
+      ],
+      "facing": 135,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-2-voraus",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "fluss-boote +0.1",
+      "to": "titel",
+      "via": [
+        {
+          "points": [
+            [
+              -6243,
+              -12506
+            ],
+            [
+              -6336,
+              -12611
+            ],
+            [
+              -6425,
+              -12720
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6252,
+              -12572
+            ],
+            [
+              -6345,
+              -12676
+            ],
+            [
+              -6437,
+              -12782
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6261,
+              -12637
+            ],
+            [
+              -6357,
+              -12739
+            ],
+            [
+              -6450,
+              -12843
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6271,
+              -12703
+            ],
+            [
+              -6371,
+              -12802
+            ],
+            [
+              -6463,
+              -12907
+            ]
+          ]
+        }
+      ],
+      "facing": 135,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-3-voraus",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "fluss-boote +0.1",
+      "to": "titel",
+      "via": [
+        {
+          "points": [
+            [
+              -6524,
+              -12820
+            ],
+            [
+              -6620,
+              -12922
+            ],
+            [
+              -6720,
+              -13021
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6537,
+              -12881
+            ],
+            [
+              -6632,
+              -12985
+            ],
+            [
+              -6730,
+              -13085
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6552,
+              -12942
+            ],
+            [
+              -6646,
+              -13046
+            ],
+            [
+              -6738,
+              -13151
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6564,
+              -13006
+            ],
+            [
+              -6658,
+              -13110
+            ],
+            [
+              -6745,
+              -13220
+            ]
+          ]
+        }
+      ],
+      "facing": 135,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "grosse-voraus",
+      "do": "cross",
+      "group": "grosse-boote",
+      "from": "fluss-boote +0.1",
+      "to": "titel",
+      "via": [
+        {
+          "points": [
+            [
+              -5693,
+              -11305
+            ],
+            [
+              -5723,
+              -11525
+            ],
+            [
+              -5773,
+              -11729
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5671,
+              -11490
+            ],
+            [
+              -5725,
+              -11691
+            ],
+            [
+              -5787,
+              -11885
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5675,
+              -11654
+            ],
+            [
+              -5735,
+              -11850
+            ],
+            [
+              -5812,
+              -12032
+            ]
+          ]
+        }
+      ],
+      "facing": 135,
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "vanish": {
+        "at": "titel +0.1",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "pferde-voraus",
+      "do": "cross",
+      "group": "pferde",
+      "from": "fluss-boote +0.1",
+      "to": "titel",
+      "via": [
+        {
+          "points": [
+            [
+              -6149,
+              -12312
+            ],
+            [
+              -6314,
+              -12539
+            ],
+            [
+              -6497,
+              -12752
+            ],
+            [
+              -6691,
+              -12954
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6154,
+              -12381
+            ],
+            [
+              -6326,
+              -12602
+            ],
+            [
+              -6513,
+              -12811
+            ],
+            [
+              -6710,
+              -13011
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6160,
+              -12448
+            ],
+            [
+              -6339,
+              -12664
+            ],
+            [
+              -6530,
+              -12869
+            ],
+            [
+              -6725,
+              -13071
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6172,
+              -12513
+            ],
+            [
+              -6355,
+              -12725
+            ],
+            [
+              -6549,
+              -12928
+            ],
+            [
+              -6735,
+              -13138
+            ]
+          ]
+        }
+      ],
+      "facing": 135,
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "vanish": {
+        "at": "titel +0.1",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "steg-liegt",
+      "do": "hold",
+      "group": "steg",
+      "from": "elefanten-floesse +7",
+      "at": {
+        "points": [
+          [
+            -7225,
+            -13603
+          ],
+          [
+            -7298,
+            -13698
+          ],
+          [
+            -7358,
+            -13804
+          ],
+          [
+            -7413,
+            -13914
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 2.5,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "floesse-liegen",
+      "do": "hold",
+      "group": "floesse",
+      "from": "elefanten-floesse +9",
+      "at": {
+        "points": [
+          [
+            -7133,
+            -13677
+          ],
+          [
+            -7200,
+            -13777
+          ],
+          [
+            -7258,
+            -13885
+          ],
+          [
+            -7317,
+            -13991
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 2.5,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "floesse-ziehen",
+      "do": "cross",
+      "group": "floesse",
+      "from": "elefanten-floesse +28.7",
+      "to": "elefanten-wasser +13",
+      "via": [
+        {
+          "points": [
+            [
+              -7133,
+              -13677
+            ],
+            [
+              -7200,
+              -13777
+            ],
+            [
+              -7258,
+              -13885
+            ],
+            [
+              -7317,
+              -13991
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7121,
+              -13713
+            ],
+            [
+              -7180,
+              -13820
+            ],
+            [
+              -7235,
+              -13929
+            ],
+            [
+              -7299,
+              -14032
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7106,
+              -13751
+            ],
+            [
+              -7158,
+              -13863
+            ],
+            [
+              -7215,
+              -13972
+            ],
+            [
+              -7282,
+              -14072
+            ]
+          ]
+        }
+      ],
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "schlepper-liegen",
+      "do": "hold",
+      "group": "schlepper",
+      "from": "elefanten-floesse +22",
+      "at": {
+        "points": [
+          [
+            -7139,
+            -13750
+          ],
+          [
+            -7193,
+            -13860
+          ],
+          [
+            -7251,
+            -13968
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 2
+    },
+    {
+      "id": "schlepper-ziehen",
+      "do": "cross",
+      "group": "schlepper",
+      "from": "elefanten-floesse +28.7",
+      "to": "elefanten-wasser +13",
+      "via": [
+        {
+          "points": [
+            [
+              -7139,
+              -13750
+            ],
+            [
+              -7193,
+              -13860
+            ],
+            [
+              -7251,
+              -13968
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7124,
+              -13775
+            ],
+            [
+              -7176,
+              -13887
+            ],
+            [
+              -7236,
+              -13993
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7115,
+              -13782
+            ],
+            [
+              -7166,
+              -13895
+            ],
+            [
+              -7226,
+              -14001
+            ]
+          ]
+        }
+      ],
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ],
+      "vanish": {
+        "at": "elefanten-wasser +13.5",
+        "seconds": 2
+      }
+    },
+    {
+      "id": "elefanten-warten",
+      "do": "hold",
+      "group": "elefanten",
+      "from": "elefanten-floesse",
+      "at": {
+        "points": [
+          [
+            -7381,
+            -13503
+          ],
+          [
+            -7564,
+            -13650
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "elefanten-auf-die-floesse",
+      "do": "cross",
+      "group": "elefanten",
+      "from": "elefanten-floesse +5",
+      "to": "elefanten-floesse +28.7",
+      "via": [
+        {
+          "points": [
+            [
+              -7381,
+              -13503
+            ],
+            [
+              -7564,
+              -13650
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7308,
+              -13535
+            ],
+            [
+              -7453,
+              -13727
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7225,
+              -13603
+            ],
+            [
+              -7365,
+              -13799
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7133,
+              -13677
+            ],
+            [
+              -7258,
+              -13885
+            ]
+          ]
+        }
+      ],
+      "how": "Over the rafts covered with earth, then towed across on the outer ones.",
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "elefanten-zwei-warten",
+      "do": "hold",
+      "group": "elefanten-zwei",
+      "from": "elefanten-floesse",
+      "at": {
+        "points": [
+          [
+            -7411,
+            -13620
+          ],
+          [
+            -7602,
+            -13761
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "elefanten-zwei-auf-die-floesse",
+      "do": "cross",
+      "group": "elefanten-zwei",
+      "from": "elefanten-floesse +5",
+      "to": "elefanten-floesse +28.7",
+      "via": [
+        {
+          "points": [
+            [
+              -7411,
+              -13620
+            ],
+            [
+              -7602,
+              -13761
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7384,
+              -13628
+            ],
+            [
+              -7498,
+              -13845
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7298,
+              -13698
+            ],
+            [
+              -7413,
+              -13914
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7200,
+              -13777
+            ],
+            [
+              -7317,
+              -13991
+            ]
+          ]
+        }
+      ],
+      "how": "Over the rafts covered with earth, then towed across on the outer ones.",
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "elefanten-fahren",
+      "do": "cross",
+      "group": "elefanten",
+      "from": "elefanten-floesse +28.8",
+      "to": "elefanten-wasser +13",
+      "via": [
+        {
+          "points": [
+            [
+              -7133,
+              -13677
+            ],
+            [
+              -7258,
+              -13885
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7121,
+              -13713
+            ],
+            [
+              -7235,
+              -13929
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7106,
+              -13751
+            ],
+            [
+              -7215,
+              -13972
+            ]
+          ]
+        }
+      ],
+      "how": "Over the rafts covered with earth, then towed across on the outer ones.",
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "elefanten-an-land",
+      "do": "cross",
+      "group": "elefanten",
+      "from": "elefanten-wasser +14.5",
+      "to": "elefanten-wasser +25",
+      "via": [
+        {
+          "points": [
+            [
+              -7106,
+              -13751
+            ],
+            [
+              -7215,
+              -13972
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6935,
+              -13839
+            ],
+            [
+              -7042,
+              -14061
+            ]
+          ]
+        }
+      ],
+      "how": "Off the rafts onto the bank.",
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "zwei-fahren",
+      "do": "cross",
+      "group": "elefanten-zwei",
+      "from": "elefanten-floesse +28.8",
+      "to": "elefanten-wasser +6",
+      "via": [
+        {
+          "points": [
+            [
+              -7200,
+              -13777
+            ],
+            [
+              -7317,
+              -13991
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7187,
+              -13803
+            ],
+            [
+              -7305,
+              -14017
+            ]
+          ]
+        }
+      ],
+      "how": "Over the rafts covered with earth, then towed across on the outer ones.",
+      "facing": 129,
+      "facts": [
+        "elephant-raft-of-earth"
+      ]
+    },
+    {
+      "id": "zwei-im-wasser",
+      "do": "cross",
+      "group": "elefanten-zwei",
+      "from": "elefanten-wasser +6.1",
+      "to": "elefanten-wasser +31",
+      "via": [
+        {
+          "points": [
+            [
+              -7187,
+              -13803
+            ],
+            [
+              -7305,
+              -14017
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7239,
+              -13826
+            ],
+            [
+              -7354,
+              -14041
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7243,
+              -13871
+            ],
+            [
+              -7362,
+              -14084
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7202,
+              -13907
+            ],
+            [
+              -7329,
+              -14113
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7166,
+              -13936
+            ],
+            [
+              -7300,
+              -14136
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -7076,
+              -14010
+            ],
+            [
+              -7218,
+              -14204
+            ]
+          ]
+        }
+      ],
+      "how": "Fallen off the raft, they walk through the river (Polybius) or feel their way to the shallows (Livy).",
+      "facing": 129,
+      "facts": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ]
+    },
+    {
+      "id": "nachhut-wartet",
+      "do": "hold",
+      "group": "nachhut",
+      "from": "elefanten-floesse",
+      "at": {
+        "points": [
+          [
+            -6451,
+            -13960
+          ],
+          [
+            -6295,
+            -14086
+          ]
+        ]
+      },
+      "fade": 0,
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "id": "nachhut-folgt",
+      "do": "march",
+      "group": "nachhut",
+      "from": "elefanten-wasser +25",
+      "to": "elefanten-wasser.end",
+      "start": {
+        "points": [
+          [
+            -6451,
+            -13960
+          ],
+          [
+            -6295,
+            -14086
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -6338,
+              -13820
+            ],
+            [
+              -6182,
+              -13946
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
     },
     {
       "id": "hanno-steht",
@@ -1585,7 +2961,11 @@
         -4700,
         -12700
       ],
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "entscheidung-numidier",
+        "seconds": 0
+      }
     },
     {
       "id": "feuer-im-lager",
@@ -1599,7 +2979,11 @@
       "fade": 3,
       "facts": [
         "gauls-caught-from-behind"
-      ]
+      ],
+      "vanish": {
+        "at": "entscheidung-numidier",
+        "seconds": 0
+      }
     },
     {
       "id": "vorn-wartet",
@@ -1754,13 +3138,18 @@
       "fade": 2,
       "facts": [
         "army-across-and-camped"
-      ]
+      ],
+      "vanish": {
+        "at": "entscheidung-numidier",
+        "seconds": 0
+      }
     }
   ],
   "battles": [
     {
       "id": "am-ufer",
       "from": "uebergang-geschrei",
+      "until": "entscheidung-numidier",
       "at": [
         -6370,
         -12970
@@ -1995,6 +3384,33 @@
   ],
   "texts": [
     {
+      "text": "Hannibals Heer",
+      "kind": "label",
+      "from": "fluss-elefanten +10.3",
+      "to": "fluss-elefanten.end",
+      "on": [
+        -7869,
+        -12438
+      ],
+      "facts": [
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "text": "Polybios · Livius",
+      "kind": "caption",
+      "from": "elefanten-wasser +10.2",
+      "to": "elefanten-wasser +30.6",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "elephants-overboard-polybius",
+        "elephants-overboard-livy"
+      ]
+    },
+    {
       "text": "3. Nacht",
       "kind": "counter",
       "from": "falle-hanno +0.8",
@@ -2100,13 +3516,23 @@
   "on_screen": [
     {
       "from": "fluss-boote",
+      "to": "titel",
+      "why": "Scene 1: a look ahead into the crossing."
+    },
+    {
+      "from": "falle-boote",
       "to": "umweg-insel",
-      "why": "Scene 4: the boats, the far bank, the choice, Hanno goes. Until scenes 1 to 3 are built this span also holds their time, empty."
+      "why": "Scene 4: the boats, the far bank, the choice, Hanno goes."
     },
     {
       "from": "uebergang-rauch",
-      "to": "zu-spaet-alpen.end +3",
-      "why": "Scene 6: the crossing and the fight. Until scenes 7 to 9 are built this span also holds their time."
+      "to": "entscheidung-numidier",
+      "why": "Scene 6: the crossing and the fight."
+    },
+    {
+      "from": "elefanten-floesse",
+      "to": "zu-spaet-scipio",
+      "why": "Scene 8: the elephants cross."
     }
   ],
   "sounds": [
@@ -2115,6 +3541,24 @@
       "at": "falle-boote",
       "until": "entscheidung-numidier",
       "gain": -28
+    },
+    {
+      "sound": "river-current",
+      "at": "fluss-boote",
+      "until": "titel",
+      "gain": -26
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "fluss-boote +0.5",
+      "until": "fluss-boote +6",
+      "gain": -24
+    },
+    {
+      "sound": "river-current",
+      "at": "elefanten-floesse",
+      "until": "elefanten-wasser.end",
+      "gain": -26
     },
     {
       "sound": "crowd-shout",

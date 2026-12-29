@@ -15,13 +15,13 @@ import { paint } from "./block-shapes.ts";
 
 type Many = (g: T.BufferGeometry, n: number) => T.InstancedMesh;
 /** At most so many small pieces of a kind, bodies of a kind and horses in one picture. */
-const MAX = { pieces: 24000, men: 5000, horses: 2000 };
+const MAX = { pieces: 24000, men: 5000, horses: 2000, elephants: 60 };
 /** How tall a man stands against the ground he has: far more than in life, or nobody would see him. */
 const MEN_TALL = 1.65;
 const C = style.sides as unknown as Record<string, { top: string; side: string; mark: string }>;
 const TAU = Math.PI * 2;
 
-const SKIN = "#8f6846", BRONZE = "#7d6236", IRON = "#9aa0a2", WOOD = "#7a5836", LEATHER = "#4a3524", HORSE = "#4a3021";
+const SKIN = "#8f6846", BRONZE = "#7d6236", IRON = "#9aa0a2", WOOD = "#7a5836", LEATHER = "#4a3524", HORSE = "#4a3021", HIDE = "#5d6063";
 const at = (g: T.BufferGeometry, x: number, y: number, z: number, c: string, turn?: [number, number, number]) => {
   if (turn) g.rotateX(turn[0]).rotateY(turn[1]).rotateZ(turn[2]);
   return paint(g.translate(x, y, z), c);
@@ -63,6 +63,24 @@ function horse() {
   };
 }
 
+/** An elephant one unit tall, looking along x, with a cloth in the side's colour. What the cloth looked like no source says. */
+function elephant() {
+  const ear = (side: number) => at(new T.SphereGeometry(0.17, 10, 8).scale(0.9, 1.25, 0.22), 0.4, 0.8, side * 0.25, "#4c4f52", [side * -0.5, side * -0.5, 0]);
+  const tusk = (side: number) => at(new T.ConeGeometry(0.03, 0.34, 6), 0.72, 0.46, side * 0.1, "#efe6cf", [0, 0, -1.15]);
+  return {
+    body: mergeGeometries([
+      at(new T.SphereGeometry(0.31, 14, 10).scale(1.42, 1, 0.92), -0.05, 0.66, 0, HIDE),
+      at(new T.SphereGeometry(0.2, 12, 9).scale(1.05, 1.15, 0.95), 0.48, 0.76, 0, HIDE),
+      at(new T.CylinderGeometry(0.085, 0.06, 0.34, 8), 0.68, 0.56, 0, HIDE, [0, 0, 0.32]),
+      at(new T.CylinderGeometry(0.058, 0.035, 0.34, 8), 0.75, 0.26, 0, HIDE, [0, 0, -0.08]),
+      at(new T.CylinderGeometry(0.014, 0.022, 0.36, 5), -0.5, 0.55, 0, "#4f4a45", [0, 0, -0.15]),
+      ear(1), ear(-1), tusk(1), tusk(-1),
+    ])!,
+    cloth: paint(new T.SphereGeometry(0.325, 14, 10).scale(0.95, 1.02, 0.96).translate(-0.08, 0.675, 0), "#ffffff"),
+    left: at(new T.CylinderGeometry(0.095, 0.085, 0.5, 8), 0, -0.25, 0, HIDE),
+  };
+}
+
 export class TroopFigures {
   private readonly look: "mass" | "men";
   private readonly m: Record<string, T.InstancedMesh> = {};
@@ -87,6 +105,7 @@ export class TroopFigures {
     }
     for (const [p, gaul, bare] of [["f", false, false], ["g", true, true], ["r", true, false]] as const) for (const [k, g] of Object.entries(man(gaul, bare))) add(`${p}.${k}`, g, MAX.men);
     for (const [k, g] of Object.entries(horse())) add(`h.${k}`, g, MAX.horses);
+    for (const [k, g] of Object.entries(elephant())) add(`e.${k}`, g, 4 * MAX.elephants);
   }
   /** Nothing of this look is in the picture. */
   clear(): void {
@@ -150,7 +169,23 @@ export class TroopFigures {
       this.put("foot", this.M, c.top, 0.9 * light);
     }
   }
+  /** An elephant and its driver. Its legs on one side follow each other, as an elephant's do. */
+  private elephant(q: Block, act: Act): void {
+    const c = C[q.side]!, tall = q.L * 1.05, light = (style.men_light as unknown as Record<string, number>)[q.side] ?? 1;
+    const s = (act.walked / (tall * 0.5) + H(act.unit, 8) * 2) * Math.PI;
+    const sway = (q.roll ?? 0) + 0.03 * Math.sin(s) * act.go;
+    this.M.compose(this.P.set(q.x, q.z - q.H / 2 + 0.012 * tall * Math.abs(Math.cos(s)) * act.go, -q.y), this.Q.setFromEuler(this.E.set(sway, -q.h, q.pitch ?? 0)), this.S.setScalar(tall * act.shown));
+    const base = this.M.clone();
+    this.put("e.body", base, null, 1.05);
+    this.put("e.cloth", base, c.top, 1.5 * light);
+    for (const [x, z, ph] of [[0.24, 0.15, 0], [-0.3, 0.15, 0.9], [0.24, -0.15, Math.PI], [-0.3, -0.15, Math.PI + 0.9]] as const) this.put("e.left", this.joint(base, x, 0.5, z, Math.sin(s + ph) * 0.4 * act.go), null, 1);
+    const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
+    const seat = this.joint(base, 0.24, 0.72, 0, 0).scale(this.S.setScalar(0.5)).clone();
+    this.put(`${kind}.body`, seat, null, 1);
+    this.put(`${kind}.cloth`, seat, c.top, 1.75 * light);
+  }
   private men(q: Block, act: Act, on: Footing, t: number): void {
+    if (act.kind === "elephant") return this.elephant(q, act);
     const c = C[q.side]!, id = act.id, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
     const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
