@@ -10,6 +10,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import type { Footing } from "../scene/block-ground.ts";
 import { type Act, type Block, H } from "../scene/blocks.ts";
 import { manAt, noise, smooth } from "../scene/men.ts";
+import { lookOfSide } from "../scene/settings.ts";
 import { paint } from "./block-shapes.ts";
 
 type Many = (g: T.BufferGeometry, n: number) => T.InstancedMesh;
@@ -152,7 +153,7 @@ export class TroopFigures {
   private men(q: Block, act: Act, on: Footing, t: number): void {
     const c = C[q.side]!, id = act.id, front = q.front ?? 1;
     const boat = act.kind === "crew", alone = act.kind === "horse", rides = act.kind === "rider" || alone;
-    const kind = q.side === "gauls" ? "g" : q.side === "rome" ? "r" : "f";
+    const kind = ({ swordsman: "g", legionary: "r", spearman: "f" })[lookOfSide(q.side).men];
     const N = rides || boat || act.tall ? 1 : 2;
     const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
     const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);

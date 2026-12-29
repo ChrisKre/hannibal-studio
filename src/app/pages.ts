@@ -30,7 +30,7 @@ import { readCanvases, readReleases, releaseState, type ReleaseState } from "../
 import { type BlockElement, PLANNED } from "../scene/block-elements.ts";
 import { ELEMENTS, type Element } from "../scene/elements.ts";
 import { LICENCES, readSoundReleases, readSounds, type Sound, soundPath as catalogueFile, soundReleaseState, type SoundReleaseState } from "../sound/catalogue.ts";
-import { beatTimes, type Group, KIND_ELEMENT, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
+import { beatTimes, type Group, momentOf, type SceneFile, type Script as SceneScript, type View } from "../scene/model.ts";
 
 export const REPO_URL = "https://github.com/ChrisKre/hannibal-studio";
 /** The published "Episode pages" artifact; `#ID/storyboard` opens an episode's Storyboard tab. */
@@ -504,7 +504,7 @@ export function elementsOf(root: string): ElementView[] {
     const dir = join(root, "content", kind);
     return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).sort().map((f) => ({ id: f.replace(/\.json$/, ""), v: JSON.parse(readFileSync(join(dir, f), "utf8")) })) : [];
   };
-  const scenes = read("scenes").map(({ id, v }) => ({ id, els: new Set((v.groups ?? []).map((g: Group) => g.element ?? KIND_ELEMENT[g.kind]?.element)) }));
+  const scenes = read("scenes").map(({ id, v }) => ({ id, els: new Set((v.groups ?? []).map((g: Group) => g.element)) }));
   const briefs = read("briefs").map(({ id, v }) => ({ id, els: new Set((v.beats ?? []).flatMap((b: BriefBeat) => (b.cast ?? []).map((c) => c.element))) }));
   return ELEMENTS.map((e) => ({
     ...e,

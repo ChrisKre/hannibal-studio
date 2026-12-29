@@ -207,10 +207,20 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 | Look | What it is | Name |
 |---|---|---|
-| Studio | Dark plates with a bronze line, as the captions. **Every film uses it until another is chosen** | `studio` |
-| Carved stone | Grey tuff with red letters; a favourite of the owner | `stone` |
+| **Carved stone** | Grey tuff with red letters. **The default: every film uses it unless another look is kept for it** ([decided](../../decisions.md#the-campaign-map)) | `stone` |
+| Studio | Dark plates with a bronze line, as the captions; the default until 29 December | `studio` |
 | Medieval book | Parchment, red titles, a gold first letter; a favourite of the owner | `book` |
 | Stone and book | Facts on stone, words and sources in the book | `stone-and-book` |
+| Bronze | A bronze tablet with light letters | `bronze` |
+| Papyrus | Frayed reed paper, red titles | `papyrus` |
+| Wax tablet | Dark wax in a wooden frame; what is said hangs on a cord with a seal | `wax` |
+| Punic floor | Red concrete, large words laid in white stones | `floor` |
+| Each side its own | Rome stone, Carthage bronze, everything else papyrus | `sides` |
+| Dark stone | The carved stone in black lava | `lava` |
+| Rich book | Ivy, gold and a speech scroll in the margins of the page | `codex` |
+| Dark book | The rich book on black parchment with gold letters | `night` |
+
+![The eight further looks, four signs each](evidence/more-sign-styles.jpg)
 
 **The owner decides what the finished video shows,** on the studio page (`npm run studio`), in a scene that has signs:
 

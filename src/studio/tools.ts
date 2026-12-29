@@ -58,7 +58,7 @@ function outline(f: SceneFile): string[] {
   for (const [k, v] of Object.entries(f.places ?? {})) out.push(`places/${k}: at ${JSON.stringify(v.at)}${lock(v)}`);
   f.camera.forEach((k, i) => out.push(`camera/${i}: at "${k.at}" look ${JSON.stringify(k.look)} ${k.width_km} km${lock(k)}`));
   for (const g of f.groups) {
-    out.push(`groups/${g.id}: ${g.element ?? g.kind} ${g.side ?? ""} ×${g.count} (${g.basis})${lock(g)}`.replace("  ", " "));
+    out.push(`groups/${g.id}: ${g.element} ${g.side ?? ""} ×${g.count} (${g.basis})${lock(g)}`.replace("  ", " "));
     g.keys.forEach((k, i) => out.push(`  groups/${g.id}/keys/${i}: at "${k.at}"${k.seconds ? ` over ${k.seconds} s` : ""}${k.line ? " line" : ""}${k.points ? " points" : ""}${k.along ? ` along ${JSON.stringify(k.along)}` : ""}${k.alpha !== undefined ? ` alpha ${k.alpha}` : ""}${lock(k)}`));
   }
   f.texts.forEach((x, i) => out.push(`texts/${i}: "${x.text}" ${x.kind} ${x.from}–${x.to}${lock(x)}`));

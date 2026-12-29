@@ -13,7 +13,7 @@ import { held } from "../scene/block-ground.ts";
 import { type Then } from "../scene/block-map.ts";
 import { BANNER, COMMANDERS, leaderWide, numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
-import { CAMPAIGN, CITIES } from "../scene/settings.ts";
+import { CAMPAIGN, CAPITALS, CITIES, REALMS } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -140,7 +140,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const founding = new Set(realms.towns?.map((t) => t.after));
   const areas = new Map(realms.areas.map((a) => [a.id, a]));
   const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? COMMANDERS[id]?.name ?? world.people?.[id] ?? id;
-  const colourOf = (holder: string) => style.sides[realms.sides[holder] as "rome"]?.top ?? style.campaign.city_free;
+  const colourOf = (holder: string) => (style.sides as Record<string, { top: string }>)[realms.sides[holder]!]?.top ?? style.campaign.city_free;
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
   /** The view as the camera has it, kept inside the stage. */
@@ -166,7 +166,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   /** How each city stands on the screen now. */
   const looksNow = () => Object.fromEntries(Object.entries(showsNow()).map(([c, how]) => [c, lookOf(how)]));
   /** Whether an event changes the map or brings a city into it: a stop worth jumping to. */
-  const news = steps.map((s, i) => !!s.changes?.length || ids.some((c) => c !== "rome" && c !== "carthage" && introducedAt(world, c) === i));
+  const news = steps.map((s, i) => !!s.changes?.length || ids.some((c) => !CAPITALS.includes(c) && introducedAt(world, c) === i));
   const spotOf = (place: string): [number, number] | null => {
     const p = stage.places?.find((q) => q.id === place);
     const site = world.places[place]?.at;
@@ -196,7 +196,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     /** An army stands on its commander's side, but not beyond the picture's edge. */
     const sideFor = (who: string, x: number): -1 | 1 => {
       const [off, most] = [(x - v.x) / v.mpu, ((UNITS / 2) * canvas.width) / canvas.height - 150];
-      return off > most ? -1 : off < -most ? 1 : COMMANDERS[who]!.side === "rome" ? -1 : 1;
+      return off > most ? -1 : off < -most ? 1 : COMMANDERS[who]!.side === REALMS[1] ? -1 : 1;
     };
     for (const who of Object.keys(COMMANDERS)) {
       const [a, b] = [was.get(who), now.get(who)];
@@ -227,7 +227,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     /** Banners that would cover each other step aside. Rome stands to the left where two share a place. */
     const settle = (list: Leaders): Leaders => {
       for (const q of list) q.x = home.get(q)!;
-      const row = list.sort((a, b) => a.x - b.x || +(COMMANDERS[a.person]!.side !== "rome") - +(COMMANDERS[b.person]!.side !== "rome") || (a.person < b.person ? 1 : -1));
+      const row = list.sort((a, b) => a.x - b.x || +(COMMANDERS[a.person]!.side !== REALMS[1]) - +(COMMANDERS[b.person]!.side !== REALMS[1]) || (a.person < b.person ? 1 : -1));
       row.forEach(edge);
       for (let n = 0; n < 24; n++, row.forEach(edge)) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
         if (a.person === b.person) continue;

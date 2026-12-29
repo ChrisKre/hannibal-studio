@@ -14,32 +14,23 @@ const SHARED = ["scene", "web", "studio", "map", "film", "sound", "voice", "geo"
 /** Lines of code (not of comments) that still name something of a series. Moved one? Lower its number. */
 const LEFT: Record<string, number> = {
   "src/map/stills.ts": 1,
-  "src/map/world.ts": 1,
   "src/scene/battle.ts": 2,
-  "src/scene/block-camps.ts": 1,
   "src/scene/block-elements.ts": 2,
-  "src/scene/block-map.ts": 4,
-  "src/scene/blocks.ts": 3,
-  "src/scene/canvas.ts": 3,
+  "src/scene/blocks.ts": 1,
+  "src/scene/canvas.ts": 1,
   "src/scene/elements.ts": 2,
-  "src/scene/model.ts": 15,
   "src/scene/release.ts": 1,
   "src/sound/catalogue.ts": 1,
   "src/studio/mcp.ts": 3,
   "src/studio/names.ts": 7,
-  "src/studio/takes.ts": 2,
-  "src/web/banners.ts": 1,
   "src/web/block-cities.ts": 8,
-  "src/web/block-view.ts": 1,
-  "src/web/blocks.ts": 4,
-  "src/web/troops.ts": 1,
-  "src/web/world.ts": 5,
+  "src/web/world.ts": 1,
 };
 
 function names(): RegExp {
   const series = read("data/series.json");
   const style = read("data/block-style.json");
-  const all = [series.id, series.campaign, ...series.sides, ...series.cities.map((c: { id: string }) => c.id), ...Object.keys(style.portraits.people), ...Object.keys(style.banner.letters)];
+  const all = [series.id, series.campaign, ...series.sides.map((s: { id: string }) => s.id), ...series.cities.map((c: { id: string }) => c.id), ...Object.keys(style.portraits.people), ...Object.keys(style.banner.letters)];
   return new RegExp(`\\b(${[...new Set(all)].join("|")})\\b`, "i");
 }
 /** How many lines of code name one of them; a line that is only a comment does not count, nor does the environment's HANNIBAL_…. */

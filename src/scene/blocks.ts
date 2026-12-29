@@ -15,6 +15,7 @@ import { citiesOf, type CityStand } from "./block-map.ts";
 import { type Around, bannerFoot, leaderAt, COMMANDERS, type Marching, movedOf, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
+import { lookOfSide, OTHERS } from "./settings.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -410,9 +411,9 @@ interface Piece {
 const PIECES = style.pieces as unknown as Record<string, Piece>;
 /** The kind of unit a counter of the catalogue is drawn as. Which kind of horse is not said by a scene file yet. */
 export const pieceOf = (element: string, side: string): string =>
-  element === "counter.horse" ? "block.horse" : side === "gauls" ? "block.gauls" : side === "rome" ? "block.legion" : "block.foot";
-/** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
-export const sideOf = (side: string) => (side in style.sides ? side : "gauls");
+  element === "counter.horse" ? "block.horse" : lookOfSide(side).foot;
+/** Sides the block style has no colour for stand in another's (none on the close stages today). */
+export const sideOf = (side: string) => (side in style.sides ? side : OTHERS);
 
 /** The cities a campaign map shows at a moment, for what must not stand on them. */
 export const standingCities = (scene: Scene, on: Footing, m: Pick<Moment, "cities">, v: Pick<View, "mpu">): CityStand[] =>

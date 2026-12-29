@@ -13,7 +13,7 @@ import { NO_CANVAS, ZOOMS } from "../src/scene/canvas.ts";
 import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
 import { elementOf, ELEMENTS } from "../src/scene/elements.ts";
 import { SIDES } from "../src/scene/settings.ts";
-import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
+import { type Group, whoAndWhat } from "../src/scene/model.ts";
 
 test("Catalogue: ids are unique, sides and params are well formed", () => {
   assert.equal(new Set(ELEMENTS.map((e) => e.id)).size, ELEMENTS.length);
@@ -27,17 +27,9 @@ test("Catalogue: ids are unique, sides and params are well formed", () => {
 
 const group = (g: Partial<Group>): Group => ({ id: "g", count: 1, basis: "invented", keys: [], ...g }) as Group;
 
-test("Who and what: every old kind becomes an element and a side and back; unknown elements and wrong sides are refused", () => {
-  for (const k of GROUP_KINDS) {
-    const g = whoAndWhat(group({ kind: k }));
-    assert.equal(g.element, KIND_ELEMENT[k].element);
-    assert.equal(g.side, KIND_ELEMENT[k].side);
-    // Named the new way, the drawing code gets the same kind back.
-    const again = whoAndWhat(group({ element: g.element, side: g.side, ...(g.for ? { for: g.for } : {}) }));
-    assert.equal(again.kind, k, `${k} via ${g.element}/${g.side}`);
-  }
-  assert.equal(whoAndWhat(group({ element: "counter.foot", side: "rome" })).kind, "romans");
-  assert.equal(whoAndWhat(group({ element: "raft", side: "carthage" })).kind, "boats");
+test("Who and what: a group keeps its element, its side and whom it stands for; unknown elements and wrong sides are refused", () => {
+  const g = whoAndWhat(group({ element: "counter.foot", side: "gauls", for: "allobroges" }));
+  assert.deepEqual([g.element, g.side, g.for], ["counter.foot", "gauls", "allobroges"]);
   assert.throws(() => whoAndWhat(group({ element: "dragon", side: "carthage" })), /no element "dragon"/);
   assert.throws(() => whoAndWhat(group({ element: "elephant", side: "rome" })), /cannot be on side "rome"/);
   assert.throws(() => whoAndWhat(group({ element: "caption", side: "neutral" })), /not drawn as a group/);
@@ -119,7 +111,7 @@ test("Release: an element is released while its release names its version and it
     mkdirSync(join(root, "content", "releases"), { recursive: true });
     writeFileSync(join(root, "content", "releases", "boat.json"), JSON.stringify(r));
     mkdirSync(join(root, "content", "scenes"), { recursive: true });
-    writeFileSync(join(root, "content", "scenes", "film.json"), JSON.stringify({ groups: [{ element: "boat" }, { kind: "fire" }] }));
+    writeFileSync(join(root, "content", "scenes", "film.json"), JSON.stringify({ groups: [{ element: "boat" }, { element: "fire", side: "neutral" }] }));
     writeFileSync(join(root, "content", "scenes", "draft.json"), JSON.stringify({ status: "draft", groups: [{ element: "ship" }] }));
     const texts = releaseProblems(root).map((x) => `${x.where}: ${x.text}`);
     assert.ok(texts.some((t) => /^releases\/boat: lapsed: its canvas changed/.test(t)), texts.join("\n"));

@@ -2,7 +2,13 @@
   "about": "What is Hannibal's own in the studio, named once (docs/features/shared-studio/README.md). The code in src/ names no country, no person and no city of a series; it reads them here. Colours, portraits and banners are still in data/block-style.json.",
   "id": "hannibal",
   "title": "Hannibal",
-  "sides": ["carthage", "rome", "gauls"],
+  "sides": [
+    { "id": "carthage", "foot": "block.foot", "men": "spearman", "camp": "palisade", "sign": "crescent" },
+    { "id": "rome", "foot": "block.legion", "men": "legionary", "camp": "square", "sign": "eagle" },
+    { "id": "gauls", "foot": "block.gauls", "men": "swordsman", "camp": "palisade", "sign": "crescent" }
+  ],
+  "others_look_like": "gauls",
+  "realms": ["carthage", "rome"],
   "may_own": {
     "about": "Which sides an element of the catalogue may belong to, where not every side may have it: what this war's sources name. `neutral` is nobody's.",
     "counter.column": ["carthage"],

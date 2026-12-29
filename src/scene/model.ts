@@ -112,16 +112,11 @@ export interface GroupKey extends Change {
   /** Set by the compiler, never in a file: the intent this key was made from (src/scene/intents.ts). A key without it is a hand key. */
   intent?: string;
 }
-/** What a group's marks are signs of. Boats, ships and elephants are signs too: a count of marks is never a number. */
-export type GroupKind = "allobroges" | "carthaginians" | "column" | "fire" | "gauls" | "romans" | "boats" | "ships" | "elephants" | "horses" | "hanno";
-export const GROUP_KINDS: readonly GroupKind[] = ["allobroges", "carthaginians", "column", "fire", "gauls", "romans", "boats", "ships", "elephants", "horses", "hanno"];
 export interface Group extends Lockable {
   id: string;
-  /** The old way to say who and what at once; a group now names an `element` and a `side` instead (#182). Filled in from them when left out. */
-  kind: GroupKind;
-  /** What is drawn: an element of the catalogue (src/scene/elements.ts, `npm run elements`). Filled in from `kind` when left out. */
+  /** What is drawn: an element of the catalogue (src/scene/elements.ts, `npm run elements`). */
   element?: string;
-  /** Whose it is. Filled in from `kind` when left out. */
+  /** Whose it is. */
   side?: Side;
   /** Which body it stands for: an entity (content/entities/) or a name the sources give. For `counter.hero` the person whose portrait is drawn (data/block-style.json, `portraits`). */
   for?: string;
@@ -147,36 +142,18 @@ export interface Group extends Lockable {
 }
 /** What a group may stand in on its scene's word (`stands`), but for the water. */
 export const STANDS = ["mountains", "city", "others"] as const;
-/** The old kinds as element and side: who and what were one word before the catalogue (#182). */
-export const KIND_ELEMENT: Record<GroupKind, { element: string; side: Side; for?: string }> = {
-  column: { element: "counter.column", side: "carthage" },
-  carthaginians: { element: "counter.foot", side: "carthage" },
-  hanno: { element: "counter.foot", side: "carthage", for: "hanno" },
-  allobroges: { element: "counter.foot", side: "gauls", for: "allobroges" },
-  gauls: { element: "counter.foot", side: "gauls" },
-  romans: { element: "counter.foot", side: "rome" },
-  boats: { element: "boat", side: "carthage" },
-  ships: { element: "ship", side: "rome" },
-  elephants: { element: "elephant", side: "carthage" },
-  horses: { element: "horse", side: "carthage" },
-  fire: { element: "fire", side: "neutral" },
-};
 /** Elements a group may be: the rest (arrows, flashes, smoke, light, words) have their own lists in a scene file. */
 const GROUP_FAMILIES = ["counter", "prop", "sign", "effect"];
 const GROUP_ELEMENTS = new Set(["counter.foot", "counter.horse", "counter.column", "counter.hero", "boat", "ship", "raft", "elephant", "horse", "camp", "fire", "blaze"]);
 
-/** A group with its element, side and kind all filled in; an element not in the catalogue, or a side it may not have, is refused. */
+/** A group with its element and side checked, and whom it stands for; an element not in the catalogue, or a side it may not have, is refused. */
 export function whoAndWhat(g: Group): Group {
-  if (g.kind !== undefined && !GROUP_KINDS.includes(g.kind)) throw new Error(`group ${g.id}: no kind "${g.kind}" (${GROUP_KINDS.join(", ")})`);
-  const old = g.kind ? KIND_ELEMENT[g.kind] : undefined;
-  const element = g.element ?? old?.element;
-  const side = g.side ?? old?.side;
+  const { element, side, for: who } = g;
   if (!element || !side) throw new Error(`group ${g.id}: name an element and a side (npm run elements)`);
   const e = elementOf(element);
   if (!GROUP_FAMILIES.includes(e.family) || !GROUP_ELEMENTS.has(e.id)) throw new Error(`group ${g.id}: "${element}" is not drawn as a group`);
   if (!SIDES.includes(side)) throw new Error(`group ${g.id}: no side "${side}" (${SIDES.join(", ")})`);
   if (e.sides !== "any" && !e.sides.includes(side)) throw new Error(`group ${g.id}: "${element}" cannot be on side "${side}" (${e.sides.join(", ")})`);
-  const who = g.for ?? old?.for;
   if (element === "counter.hero") {
     const people = style.portraits.people as Record<string, { side: string }>;
     const list = Object.keys(people).join(", ");
@@ -184,20 +161,7 @@ export function whoAndWhat(g: Group): Group {
     if (people[who]!.side !== side) throw new Error(`group ${g.id}: ${who} is on side "${people[who]!.side}", not "${side}"`);
     if (g.count !== 1) throw new Error(`group ${g.id}: a person is one mark, not ${g.count}`);
   }
-  const kind = g.kind ?? kindOf(element, side, who);
-  return { ...g, kind, element, side, ...(who ? { for: who } : {}) };
-}
-/** How the drawing code knew a group before the catalogue: the colour and the sign follow from the kind. */
-function kindOf(element: string, side: Side, who?: string): GroupKind {
-  if (element === "counter.column") return "column";
-  if (element === "boat" || element === "raft") return "boats";
-  if (element === "ship") return "ships";
-  if (element === "elephant") return "elephants";
-  if (element === "horse") return "horses";
-  if (element === "fire" || element === "blaze") return "fire";
-  if (side === "rome") return "romans";
-  if (side === "gauls") return who === "allobroges" ? "allobroges" : "gauls";
-  return who === "hanno" ? "hanno" : "carthaginians";
+  return { ...g };
 }
 
 export interface Fall extends Lockable {
@@ -740,7 +704,6 @@ export interface View {
 }
 export interface Mark {
   group: string;
-  kind: Group["kind"];
   /** The catalogue element and side (#182). */
   element: string;
   side: Side;
@@ -983,7 +946,7 @@ export function momentOf(s: Scene, t: number): Moment {
     now.forEach((m, i) => {
       const fall = f.falls.find((x) => x.group === g.id && x.mark === i);
       if (!fall || t < at(fall.at)) {
-        if (m.alpha > 0.001) marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
+        if (m.alpha > 0.001) marks.push({ group: g.id, element: g.element!, side: g.side!, index: i, x: m.x, y: m.y, alpha: m.alpha, falling: 0, facing: m.facing, ...(g.size ? { size: g.size } : {}), ...(g.element === "counter.hero" ? { person: g.for! } : {}) });
         return;
       }
       // Over the edge: from where it stood when it fell, down the lower side of the route, and gone.
@@ -994,7 +957,7 @@ export function momentOf(s: Scene, t: number): Moment {
       const nearest = nearestAlong(s.route, then.x, then.y);
       const q = along(s.route, nearest);
       const drop = FALL.metres * ease(u);
-      marks.push({ group: g.id, kind: g.kind, element: g.element!, side: g.side!, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y], facing: then.facing });
+      marks.push({ group: g.id, element: g.element!, side: g.side!, index: i, x: then.x - q.high[0] * drop, y: then.y - q.high[1] * drop, alpha: then.alpha * (1 - ease((u - 0.5) / 0.5)), falling: u, from: [then.x, then.y], facing: then.facing });
     });
   }
 

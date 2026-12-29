@@ -45,8 +45,10 @@ export interface Look {
   /** Paints the whole sign (sign-sheets.ts), with these colours. */
   painter?: string;
   material?: Material;
-  /** How letters lie on the surface: printed, or carved into it. */
-  finish?: "flat" | "carved";
+  /** How letters lie on the surface (`FINISHES` in signs.ts); without one, flat. */
+  finish?: string;
+  /** Other colours for the sides, where the usual ones are too dark on this surface. */
+  sides?: Record<string, string>;
   /** Points between the words of a short title, as in Roman inscriptions. */
   points?: boolean;
   /** A large first letter in a square of its own on large cards. */
@@ -67,7 +69,7 @@ export interface Look {
   pointer: Record<"label" | "speech" | "thought", string>;
   /** How dark the map goes behind a sign that wants it. */
   shade: { colour: string; intro: number; number: number; question: number };
-  enter: { how: "pop" | "fade" | "drop" | "unroll"; seconds: number };
+  enter: { how: "pop" | "fade" | "drop" | "unroll" | "gleam" | "hinge" | "tiles"; seconds: number };
 }
 
 /**

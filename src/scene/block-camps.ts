@@ -6,6 +6,7 @@
  * owner's pick, docs/style.md). The plan, the size and the number of tents of a camp are invented (docs/features/map-and-terrain/formats.md).
  */
 import style from "../../data/block-style.json" with { type: "json" };
+import { lookOfSide } from "./settings.ts";
 
 const FIRE = style.fire;
 /** Width of a camp in the pieces' own units; `close.camp` in data/block-style.json is this width in layout units. */
@@ -103,7 +104,7 @@ let plans: { palisade: Tent[]; rows: Tent[] } | null = null;
  */
 export function addCamp(out: Camps, H: Hash, height: Height, t: number, c: { x: number; y: number; k: number; side: string; colours: { top: string; mark: string }; burn: number; id: number }): void {
   const { k } = c;
-  const square = c.side === "rome";
+  const square = lookOfSide(c.side).camp === "square";
   const put = (shape: Part["shape"], x: number, y: number, up: number, size: [number, number, number], colour: string, shade = 1, h = 0, lean?: Part["up"]) => {
     const [X, Y] = [c.x + x * k, c.y + y * k];
     out.parts.push({ shape, x: X, y: Y, z: height(X, Y) + up * k, h, ...(lean ? { up: lean } : {}), L: size[0] * k, H: size[1] * k, W: size[2] * k, colour, shade });
