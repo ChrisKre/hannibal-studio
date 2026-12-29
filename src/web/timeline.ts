@@ -19,6 +19,8 @@ export type Span = readonly [number, number];
 export interface TimelineHooks {
   seek(second: number): void;
   select(target: string): void;
+  /** A second in the owner's words. */
+  clock(second: number): string;
   /** A key or a bar end dragged to another second. */
   retime(o: Obj, field: string, second: number): void;
   /** What of a bar of a fight can be pulled, and that it was: by so many seconds, the whole of it or one end. */
@@ -177,9 +179,11 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       const left0 = parseFloat(h.style.left);
       const move = (ev: PointerEvent) => {
         h.style.left = `${Math.max(0, Math.min(x(seconds), left0 + ev.clientX - e.clientX))}px`;
+        says(ev, hooks.clock(parseFloat(h.style.left) / pps));
       };
       const up = (ev: PointerEvent) => {
         for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.removeEventListener(k, f);
+        says(ev, null);
         if (ev.type === "pointercancel") late = true;
         else if (Math.abs(ev.clientX - e.clientX) > 2) onDrop(Math.max(0, Math.min(seconds, parseFloat(h.style.left) / pps)));
         else onClick();
@@ -189,12 +193,20 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
     });
   };
 
-  /** The click that follows a pull means nothing. */
+  /** The click that follows a pull means nothing. The next press ends that, wherever it is: after a pull the bars are new, and no click comes. */
   let wasPulled = false;
+  scroll.addEventListener("pointerdown", () => (wasPulled = false), true);
+  /** The new second, beside the hand that pulls. */
+  const badge = el("div", { class: "badge", hidden: "" });
+  document.body.append(badge);
+  const says = (e: PointerEvent, text: string | null) => {
+    badge.hidden = text === null;
+    badge.textContent = text ?? "";
+    [badge.style.left, badge.style.top] = [`${Math.min(e.clientX + 12, innerWidth - badge.offsetWidth - 8)}px`, `${e.clientY - 34}px`];
+  };
   /** Pulls a bar of a fight, or one of its ends; tells by how many seconds. */
-  const pull = (h: HTMLElement, bar: HTMLElement, part: "move" | "start" | "end", onDrop: (by: number) => void) => {
+  const pull = (h: HTMLElement, bar: HTMLElement, d: Deed, part: "move" | "start" | "end", onDrop: (by: number) => void) => {
     h.addEventListener("pointerdown", (e) => {
-      wasPulled = false;
       if (e.button !== 0) return;
       e.stopPropagation();
       h.setPointerCapture(e.pointerId);
@@ -206,9 +218,12 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
         if (Math.abs(by) < 3) by = 0;
         if (part !== "end") bar.style.left = `${left + by}px`;
         if (part !== "move") bar.style.width = `${Math.max(4, part === "end" ? width + by : width - by)}px`;
+        const [from, to] = [d.from + by / pps, d.to + by / pps].map(hooks.clock) as [string, string];
+        says(ev, by ? (part === "start" ? `ab ${from}` : part === "end" ? `bis ${to}` : `${from} bis ${to}`) : null);
       };
       const up = (ev: PointerEvent) => {
         for (const [k, f] of [["pointermove", move], ["pointerup", up], ["pointercancel", up]] as const) h.removeEventListener(k, f);
+        says(ev, null);
         if (by) {
           wasPulled = true;
           if (ev.type === "pointerup") onDrop(by / pps);
@@ -247,12 +262,12 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
       if (hold.move) {
         b.classList.add("free");
         b.title += ": ziehen macht es früher oder später";
-        pull(b, b, "move", (by) => hooks.pulled(tr.target, d, "move", by));
+        pull(b, b, d, "move", (by) => hooks.pulled(tr.target, d, "move", by));
       }
       for (const part of ["start", "end"] as const) {
         if (!hold[part]) continue;
         const h = el("i", { class: `grip ${part === "start" ? "first" : "last"}`, title: part === "start" ? "Anfang ziehen" : d.do === "march" ? "Ankunft ziehen: Der Marsch verschiebt sich, das Tempo bleibt" : "Ende ziehen" });
-        pull(h, b, part, (by) => hooks.pulled(tr.target, d, part, by));
+        pull(h, b, d, part, (by) => hooks.pulled(tr.target, d, part, by));
         b.append(h);
       }
       things.push(b);
@@ -380,8 +395,16 @@ export function mountTimeline(host: HTMLElement, hooks: TimelineHooks) {
     /** Room in the head for the page's own buttons (key here). */
     extra,
     update(s: { seconds: number; beats: BeatTime[] }, list: Obj[], sel: string | null, onScreen: Span[]) {
+      const other = sel !== selected;
       [seconds, beats, objs, selected, shown] = [s.seconds, s.beats, list, sel, onScreen];
       draw();
+      // What was just chosen in the picture or the list is seen here too, below the sentences.
+      const row = other ? scroll.querySelector<HTMLElement>(".line.sel") : null;
+      if (row) {
+        const [top, height] = [row.offsetTop, row.offsetHeight];
+        if (top < scroll.scrollTop + height) scroll.scrollTop = top - height;
+        else if (top + height > scroll.scrollTop + scroll.clientHeight) scroll.scrollTop = top + height - scroll.clientHeight;
+      }
     },
     setTime(second: number) {
       t = second;

@@ -17,6 +17,7 @@ import { Studio } from "../src/studio/journal.ts";
 import type { Op } from "../src/studio/ops.ts";
 import { startStudio } from "../src/studio/serve.ts";
 import { aloneOps, endOps, giveOps, marchOps, moveOps, removeOps, shiftOps, splitWay, timeOps, turnOps, unitField, wayOps } from "../src/studio/unit-ops.ts";
+import { together } from "../src/web/editor-deeds.ts";
 import { drive } from "./drive.ts";
 import { hasChrome, inventedProject, sceneFile, script } from "./invented.ts";
 
@@ -139,6 +140,12 @@ test("A meeting taken away takes its end along; a whole fight is moved and retim
   assert.deepEqual([fight().at, ...[fight().from, fight().steps[0]!.at, fight().meet![0]!.contact, fight().ends![0]!.at].map((w) => Math.round(timeOf(w, s.beats) * 10) / 10)], [[100, 50], 0.3, 1.3, 3.8, 6.8]);
   studio.apply(removeOps(fight(), "f", 0, sourceOf(s, 0, "r", battleDeeds(s, 0).get("r")!.find((d) => d.do === "fight")!)), "owner");
   assert.deepEqual([fight().meet ?? [], fight().ends], [[], undefined]);
+});
+
+test("Several units are named by their line, not one by one", () => {
+  const of = (...n: number[]) => n.map((i) => `Fußvolk der Volker, ${i}. von 3`);
+  assert.equal(together(of(2, 1, 3)), "Fußvolk der Volker, alle 3");
+  assert.equal(together([...of(3, 1), "Lager der Volker"]), "Fußvolk der Volker, 1. und 3. von 3; Lager der Volker");
 });
 
 test("Checks: who gives way or breaks by hand says why; units that stand in one another are named; the owner reads both in German", () => {
@@ -272,6 +279,12 @@ test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar
     const bar = await middle("[data-track='battles/0/units/a'] .deed.march");
     await pull(bar, 30, 0);
     await seen("the march later", () => timeOf(fight().steps[0]!.at, scene(now()).beats) > 1.05);
+    // The first click after a pull counts, also on a bar that cannot be pulled.
+    const other = await middle("[data-track='battles/0/units/s'] .deed.stand");
+    await p.mouse("mousePressed", other.x, other.y);
+    await p.mouse("mouseReleased", other.x, other.y);
+    assert.equal(await p.value("studio.selected()"), "battles/0/units/s");
+    await choose("a");
     await undone(6);
 
     // How it takes the bends, from the menu.

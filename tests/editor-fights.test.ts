@@ -172,6 +172,27 @@ test("In Chrome: the arrow pulled onto a foe makes a fight; three versions stand
     // One undo each.
     await p.key("z", "KeyZ", 90, 2);
     await seen("undo the version", () => fight().version === 1);
+
+    // Pulled farther away, he comes later than the scene says: that is said at once, with names, and one click puts it right.
+    await seek(0.5);
+    await p.value("studio.select('battles/0/units/b')");
+    await drawn();
+    const b = await block("b");
+    const [dx, dy] = [b.x - foe.x, b.y - foe.y].map((d) => (d / Math.hypot(b.x - foe.x, b.y - foe.y)) * 45) as [number, number];
+    await p.mouse("mousePressed", b.x, b.y);
+    for (const k of [0.5, 1]) await p.mouse("mouseMoved", b.x + dx * k, b.y + dy * k, { buttons: 1 });
+    await p.mouse("mouseReleased", b.x + dx, b.y + dy);
+    const says = await p.until("what does not fit", () => p.value<string>("[...document.querySelectorAll('#notices > *')].map((n) => n.innerText).find((x) => /Das passt noch nicht/.test(x)) ?? ''"));
+    assert.match(says, /Laut Szene berühren sie sich um 0:/);
+    const before = fight().meet![0]!.contact;
+    await p.value("[...document.querySelectorAll('#notices button')].find((x) => /^Berührung auf 0:.* legen$/.test(x.textContent)).click()");
+    await seen("the touch as it is", () => fight().meet![0]!.contact !== before);
+    await p.until("no word of it left", () => p.value<boolean>("!/Das passt noch nicht/.test(document.querySelector('#notices').innerText)"));
+    for (const left of ["the touch", "the place"]) {
+      const now = JSON.stringify(fight());
+      await p.key("z", "KeyZ", 90, 2);
+      await seen(`undo ${left}`, () => JSON.stringify(fight()) !== now);
+    }
     await p.key("z", "KeyZ", 90, 2);
     await seen("undo the fight", () => !fight().meet?.length);
   } finally {

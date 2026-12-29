@@ -287,6 +287,11 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
           return send(res, 409, { refused: (e as Error).message });
         }
       }
+      // What the named facts say, for the questions whether they still hold.
+      if (url.pathname === "/claims" && req.method === "GET") {
+        const ids = (url.searchParams.get("facts") ?? "").split(",").filter((id) => /^[\w-]+$/.test(id) && existsSync(join(root, "content", "facts", `${id}.json`)));
+        return send(res, 200, { claims: Object.fromEntries(ids.map((id) => [id, (JSON.parse(readFileSync(join(root, "content", "facts", `${id}.json`), "utf8")) as { claim: string }).claim])) });
+      }
       if (url.pathname === "/checks" && req.method === "GET") {
         const id = url.searchParams.get("scene") ?? "";
         if (!/^[\w-]+$/.test(id) || !existsSync(join(root, "content", "scenes", `${id}.json`))) return send(res, 404, { refused: `no scene "${id}"` });

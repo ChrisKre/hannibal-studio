@@ -42,6 +42,7 @@ a{color:#e0b070}
 #stage.compare #view .pill{background:#2d4c7a;color:#e6f0ff;font-weight:600}
 #view button{pointer-events:auto;margin-left:auto}
 #stage:not(.free):not(.compare) #view button{display:none}
+.badge{position:fixed;z-index:9;pointer-events:none;background:#17110cee;border:1px solid #e39b3d;border-radius:6px;padding:3px 9px;font-size:13px;white-space:nowrap}
 #tip{position:absolute;z-index:3;pointer-events:none;background:#17110cee;border:1px solid #e39b3d;border-radius:6px;padding:3px 9px;font-size:13px;white-space:nowrap}
 #hint{position:absolute;top:50px;left:12px;z-index:2;max-width:430px;background:#1f1610f2;border:1px solid #e39b3d;border-radius:8px;padding:9px 12px;font-size:13px;pointer-events:none}
 #hint button{pointer-events:auto}
@@ -77,6 +78,7 @@ a{color:#e0b070}
 #inspector>details{margin-top:12px;font-size:12px;color:#b7a486}
 #inspector summary{cursor:pointer}
 #words textarea{width:100%;box-sizing:border-box;margin:3px 0 8px;font:inherit;resize:vertical}
+#words ul{margin:4px 0 8px;padding-left:18px;color:#cdbb9b}
 .ask{margin:0 0 10px;padding:9px;border:1px solid #e39b3d;border-radius:7px;background:#3a2417}
 .strip{position:relative;height:30px;margin:10px 0 4px;background:#17110c;border:1px solid #4d3a2a;border-radius:4px}
 .strip .seg{position:absolute;top:0;bottom:0;border-right:1px solid #4d3a2a}

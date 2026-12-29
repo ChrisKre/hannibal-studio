@@ -158,6 +158,19 @@ test("In Chrome: words changed by a double click, a sign moved and deleted, a gr
     await press("Er behauptet nichts Neues");
     await seen("the day", (s) => s.texts[0]!.text === "Tag 10");
 
+    // Writing is taken hold of anywhere on it, not only in its middle.
+    await p.value("studio.select('texts/0')");
+    await press("Worte ändern …");
+    await write("Der zehnte Tag am großen Fluss");
+    await press("Übernehmen");
+    await press("Er behauptet nichts Neues");
+    await seen("the long writing", (s) => s.texts[0]!.text.startsWith("Der zehnte"));
+    const writing = await spot("texts/0");
+    await p.value("studio.select(null)");
+    await p.mouse("mousePressed", writing.x + 70, writing.y);
+    await p.mouse("mouseReleased", writing.x + 70, writing.y);
+    assert.equal(await p.value("studio.selected()"), "texts/0");
+
     // Freed again, by one click.
     await press("Freigeben");
     await seen("freed", (s) => !s.texts[0]!.locked);
