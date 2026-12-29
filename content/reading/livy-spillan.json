@@ -3783,6 +3783,274 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "24.1": {
+      "date": "2026-12-29",
+      "hash": "4911cc8d1990adf76bd4c91b2bcffcc5ea7173d2a2a033ec06b4cb35933654db",
+      "facts": [],
+      "covered": [
+        "livy-locri-makes-a-treaty",
+        "livy-regium-tried-in-vain"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.2": {
+      "date": "2026-12-29",
+      "hash": "533c5d41423e5a54b7e075f66227c4cd62ed5a7e2ee2f75294503b94e2b45d37",
+      "facts": [],
+      "covered": [
+        "livy-commons-and-nobles-divided",
+        "livy-croton-emptied"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.3": {
+      "date": "2026-12-29",
+      "hash": "fc46dfe4db0ecc2b173e1bf05c2bc4bc043df7af51a7dfe3904438411242f90c",
+      "facts": [],
+      "covered": [
+        "livy-croton-emptied"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.20": {
+      "date": "2026-12-29",
+      "hash": "53c802f60bdcbd94699336d52c7fd4bce4f323740fa9d5e31b4ef218609366a7",
+      "facts": [
+        "livy-hannibal-spares-the-land-of-tarentum"
+      ],
+      "covered": [
+        "livy-fabius-retakes-samnite-towns",
+        "livy-salapia-winter-quarters"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.27": {
+      "date": "2026-12-29",
+      "hash": "86a1f737e0686d4236dbed63be5f6aae9fe83a7a0dd4673d39e567436e82d6d1",
+      "facts": [],
+      "covered": [
+        "livy-syracuse-votes-for-peace"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.28": {
+      "date": "2026-12-29",
+      "hash": "1ae7ebe703e17994cce8d357eafe399764bf4bd0e4d92f9495dcb946d3edb9df",
+      "facts": [
+        "livy-apollonides-warns-syracuse"
+      ],
+      "covered": [
+        "livy-syracuse-votes-for-peace"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.32": {
+      "date": "2026-12-29",
+      "hash": "96e7bb8e3f11001e86c40f723e4d73323a572b7bcd0b5d05bba0c7683415e875",
+      "facts": [],
+      "covered": [
+        "livy-syracuse-gates-broken-open"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.33": {
+      "date": "2026-12-29",
+      "hash": "a87867b690fc843e199b78ecb06bf28e6f1ce9567a7e79384e68e9064a1fff4c",
+      "facts": [],
+      "covered": [
+        "livy-siege-of-syracuse-begins"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.35": {
+      "date": "2026-12-29",
+      "hash": "ab30209ed1d5363c1651265d9e4e57946eff4547144bdfb500583b053a882fcd",
+      "facts": [
+        "livy-marcellus-catches-hippocrates-at-acrillae",
+        "livy-marcellus-destroys-megara"
+      ],
+      "covered": [
+        "livy-himilco-takes-agrigentum"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.36": {
+      "date": "2026-12-29",
+      "hash": "05ae054e19e7539fc7e0ac4b7c30e3b695c37cb248388e773a77bfdaee45f21b",
+      "facts": [
+        "livy-bomilcar-leaves-hungry-syracuse",
+        "livy-himilco-misses-the-legion",
+        "livy-marcellus-catches-hippocrates-at-acrillae"
+      ],
+      "covered": [
+        "livy-legion-lands-at-panormus"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.45": {
+      "date": "2026-12-29",
+      "hash": "f8dc9c4ee3aa4228339fbbbfa4209c3bc07035e7b2746258510dd7a50fb6fcfd",
+      "facts": [
+        "livy-altinius-offers-to-betray-arpi",
+        "livy-hannibal-burns-altinius-family",
+        "livy-old-fabius-on-allies-who-return"
+      ],
+      "covered": [
+        "livy-arpi-drawn-over-by-dasius"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.46": {
+      "date": "2026-12-29",
+      "hash": "5903258aad3d834658535893d09dbc2f862b7edb9f835f69f177d3ed9b20cceb",
+      "facts": [
+        "livy-rain-hides-the-ladders-at-arpi"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
+    },
+    "24.47": {
+      "date": "2026-12-29",
+      "hash": "1a911231765529bc430fee946addc480d08f896afa948795ada3be534f0174cc",
+      "facts": [
+        "livy-campanian-horsemen-leave-capua",
+        "livy-fire-in-rome-213",
+        "livy-spaniards-go-over-at-arpi"
+      ],
+      "covered": [
+        "livy-arpi-turns-back-to-rome"
+      ],
+      "note": "Read with the Latin."
+    },
+    "24.48": {
+      "date": "2026-12-29",
+      "hash": "46016d9fe8d36757a85aa3133ee27afdf7d509a4a98edee100394aa7a306476a",
+      "facts": [
+        "livy-gala-sides-with-carthage",
+        "livy-numidians-in-spain-change-sides",
+        "livy-scipios-send-centurions-to-syphax",
+        "livy-statorius-trains-numidian-foot",
+        "livy-syphax-asks-for-a-drillmaster"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
+    },
+    "24.49": {
+      "date": "2026-12-29",
+      "hash": "59c02c903f17dd246d70ce7fdd7828436da59ee5556ffa7194e6085cf25f6077",
+      "facts": [
+        "livy-celtiberians-first-hired-soldiers",
+        "livy-gala-sides-with-carthage",
+        "livy-masinissa-beats-syphax"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
+    },
+    "25.1": {
+      "date": "2026-12-29",
+      "hash": "2e3f5f1f9ea6a9744c96461f6a40c8079a51768db54dadd93190daad28b04422",
+      "facts": [
+        "livy-foreign-rites-in-rome"
+      ],
+      "covered": [
+        "livy-two-bruttian-peoples-return"
+      ],
+      "note": "Read with the Latin."
+    },
+    "25.11": {
+      "date": "2026-12-29",
+      "hash": "3e84c19110499f1e58f1aa850b39da6efef21a18604b3e29d0aa14ff48086021",
+      "facts": [],
+      "covered": [
+        "livy-tarentum-cut-off-from-its-citadel",
+        "livy-tarentum-year-disputed"
+      ],
+      "note": "Read with the Latin."
+    },
+    "25.15": {
+      "date": "2026-12-29",
+      "hash": "503350840491a533482da193dd9e2210ca95e22cdf02626be266d3e55b133e27",
+      "facts": [],
+      "covered": [
+        "livy-metapontum-and-thurii-go-over"
+      ],
+      "note": "Read with the Latin."
+    },
+    "25.22": {
+      "date": "2026-12-29",
+      "hash": "89fb3f40e6af5fc4d548239b968d42c8ac2fd8b58a4edd5ba2c8ebfa4bbba129",
+      "facts": [
+        "livy-capua-scorns-the-last-offer"
+      ],
+      "covered": [
+        "livy-capua-double-ring",
+        "livy-capua-ringed-by-three-armies",
+        "livy-freed-slaves-go-home"
+      ],
+      "note": "Read with the Latin."
+    },
+    "26.33": {
+      "date": "2026-12-29",
+      "hash": "b641043ebb5b93f3056a8e6ab2213d67a57c826a86f6f93b2a10b51b5a7e5d36",
+      "facts": [
+        "livy-two-women-loyal-in-capua"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
+    },
+    "26.34": {
+      "date": "2026-12-29",
+      "hash": "f51aca57b71aabcef2f3df101d4d27510effd2da296eb08da3760328b2d98cd3",
+      "facts": [
+        "livy-two-women-loyal-in-capua"
+      ],
+      "covered": [
+        "livy-campanians-moved-away"
+      ],
+      "note": "Read with the Latin."
+    },
+    "26.40": {
+      "date": "2026-12-29",
+      "hash": "6290b9841f61dcfc19e250bb6ebbee2f73b26fd383f3f50af83184db91553e69",
+      "facts": [
+        "livy-hanno-takes-muttines-command-away",
+        "livy-laevinus-ships-robbers-to-italy"
+      ],
+      "covered": [
+        "livy-agrigentum-betrayed-sicily-roman"
+      ],
+      "note": "Read with the Latin."
+    },
+    "28.11": {
+      "date": "2026-12-29",
+      "hash": "788be256047c1bd6f8ec5d640a5e19f3a89b49e4b01a25a2118da4d5590baecd",
+      "facts": [
+        "livy-country-people-sent-back-to-the-fields"
+      ],
+      "covered": [
+        "livy-lucanians-return-without-a-fight",
+        "livy-po-colonies-half-empty"
+      ],
+      "note": "Read with the Latin."
+    },
+    "28.30": {
+      "date": "2026-12-29",
+      "hash": "cd7243f975e60001fa60dd31f4053c6a7609ada55a07649d54ef685c736d9c8e",
+      "facts": [
+        "livy-sea-fight-in-the-strait"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
+    },
+    "29.38": {
+      "date": "2026-12-29",
+      "hash": "f2ec38900f08c266a403284ee6526d94fe853091b467db763bc48e45e8ac4383",
+      "facts": [
+        "livy-clampetia-taken-by-force"
+      ],
+      "covered": [],
+      "note": "Read with the Latin."
     }
   }
 }

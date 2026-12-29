@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the consuls, before they closed the ring round Capua, had to offer the Campanians a way out: whoever left the city before the Ides of March would stay free and keep all he had, and whoever left later or stayed would be an enemy; the Campanians answered with insults and threats",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-22",
+      "words": "priusquam clauderent Capuam operibus, potestatem Campanis facerent ut qui eorum vellent exirent a Capua"
+    },
+    {
+      "source": "livy-latin-25-22",
+      "words": "liberos fore suaque omnia habituros qui ante idus Martias exissent"
+    },
+    {
+      "source": "livy-latin-25-22",
+      "words": "quique ibi mansissent, hostium futuros numero"
+    },
+    {
+      "source": "livy-latin-25-22",
+      "words": "ita spreta ut ultro contumelias dicerent minarenturque"
+    }
+  ],
+  "when": "about 212 BC",
+  "hook": "Capua is offered a way out, with a date, and mocks it",
+  "status": "compared",
+  "compared": {
+    "hash": "672029c511508912663bd779f84ed17e87ad19ef56d5e779ecf8f2806f84c55e"
+  }
+}

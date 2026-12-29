@@ -1,0 +1,19 @@
+{
+  "title": "Laelius and Adherbal fight in the strait near Carteia",
+  "facts": [
+    "livy-sea-fight-in-the-strait"
+  ],
+  "who": [
+    "laelius"
+  ],
+  "when": {
+    "date": {
+      "from": "206",
+      "to": "206",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "mago-leaves-spain"
+  ]
+}

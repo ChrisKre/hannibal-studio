@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Marcellus went with about a third of the army to win back the towns that had gone over to Carthage in the unrest; Helorus and Herbesus gave themselves up, but he took Megara by force, plundered it and tore it down to frighten the others, above all the Syracusans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-35",
+      "words": "cum tertia fere parte exercitus ad recipiendas urbes profectus"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "Helorum atque Herbesum dedentibus ipsis recipit"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "Megara vi capta diruit"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "ad reliquorum ac maxime Syracusanorum terrorem"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Marcellus makes one town in Sicily a warning to the others",
+  "status": "compared",
+  "compared": {
+    "hash": "fd0a4079032bbbd60ac1ba71975e1afd2c5cb7cc316786bceaac4abcff0a1827"
+  }
+}

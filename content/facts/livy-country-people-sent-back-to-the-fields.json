@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the senate told the consuls to bring the common people back to their fields, since the war had moved away from Rome and Latium; that was hard, because free farmers had died in the war, slaves were few, cattle had been carried off and farmhouses torn down or burned, but a large part did go back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-11",
+      "words": "ut in agros reducendae plebis curam haberent"
+    },
+    {
+      "source": "livy-latin-28-11",
+      "words": "summotum bellum ab urbe Romana et Latio esse"
+    },
+    {
+      "source": "livy-latin-28-11",
+      "words": "liberis cultoribus bello absumptis et inopia servitiorum et pecore direpto villisque dirutis aut incensis"
+    },
+    {
+      "source": "livy-latin-28-11",
+      "words": "Magna tamen pars auctoritate consulum compulsa in agros remigravit"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "The war has moved away, and the fields around Rome lie waiting",
+  "status": "compared",
+  "compared": {
+    "hash": "bdab57611fc4245373b3a7a7fcf95e19da699e5d8d5839d1f563ca03d99c8ef5"
+  }
+}

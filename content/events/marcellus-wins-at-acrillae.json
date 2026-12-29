@@ -1,0 +1,27 @@
+{
+  "title": "Marcellus surprises Hippocrates at Acrillae",
+  "facts": [
+    "livy-marcellus-catches-hippocrates-at-acrillae"
+  ],
+  "who": [
+    "marcellus",
+    "hippocrates"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "livy-marcellus-catches-hippocrates-at-acrillae"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "himilco-takes-agrigentum"
+  ]
+}

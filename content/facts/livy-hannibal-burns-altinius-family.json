@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Hannibal was not sorry that Altinius had vanished, because it gave him a reason to seize the property of a rich man; he had the wife and children brought to his camp, questioned them about the flight and about the gold and silver left at home, and then burned them alive",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-45",
+      "words": "causam nactus erat tam ditis hominis bona possidendi vendendique"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "ut irae magis quam avaritiae datum crederent homines, crudelitatem quoque aviditati addidit"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "coniugemque eius ac liberos in castra accitos"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "quantum auri argentique domi relictum esset"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "omnibus vivos combussit"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Livy tells of a cruelty that was meant to hide greed",
+  "status": "compared",
+  "compared": {
+    "hash": "9a9408afc577c911c1b81f87d3ec470a0120ce72f4e7d5e528b8974bc9d168f9"
+  }
+}

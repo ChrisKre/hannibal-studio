@@ -1,8 +1,8 @@
 {
   "event": "arpi-returns-to-rome",
-  "hash": "6eaf963fe64a33bb558e932c888bc78963b2421ca82f6cc68f7e9d19fb7eac1b",
+  "hash": "cad93851c964582732a0a2d067b688d517404b16d12487a8f863a4f4dd675a0d",
   "verdict": "supported",
-  "reason": "Livy 24.47 has the Arpini change sides in a fight that began in darkness shortly before dawn, and nothing contradicts the guessed 213.",
+  "reason": "24.47 [1]-[10] tells of the fight in the dark before daybreak and Arpi's return to the Romans; the year 213 is marked guessed and no passage contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }

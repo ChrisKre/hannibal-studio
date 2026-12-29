@@ -1,0 +1,40 @@
+{
+  "claim": "Livy says Hannibal laid waste everything on his way to Tarentum, but in the land of Tarentum his army did no harm and never left the road, in order to win over the Tarentines; Marcus Livius had come three days before him and posted guards at the gates and walls, and after some days in vain Hannibal moved on, still without touching the land",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-20",
+      "words": "cum maxima omnium quacumque ierat clade"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "nihil ibi violatum neque usquam via excessum est"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "ad conciliandos animos Tarentinorum fieri"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "triduo ante quam Hannibal ad moenia accederet"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "dispositisque ad omnes portas circaque muros"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "diebus aliquot frustra ibi absumptis"
+    },
+    {
+      "source": "livy-latin-24-20",
+      "words": "tum quoque intacto agro Tarentino"
+    }
+  ],
+  "when": "about 214 BC",
+  "hook": "An army that brought ruin wherever it went suddenly stays on the road",
+  "status": "compared",
+  "compared": {
+    "hash": "d14335299c4372203eb96f03bc44beb0a597c56f9cf4e39afdd85579018d02e0"
+  }
+}

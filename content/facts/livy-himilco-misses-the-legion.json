@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Himilco thought the Roman legion landed at Panormus would without doubt be his prey on its march to Syracuse, but he took the wrong road: he marched through the inland while the legion kept to the coast, with the fleet beside it, and reached Appius Claudius at Pachynum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-36",
+      "words": "praedae haud dubie sibi futuram Himilco ratus via decipitur"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "mediterraneo namque Poenus itinere duxit"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "legio maritimis locis classe prosequente ad Appium Claudium Pachynum"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "The prey takes a different road",
+  "status": "compared",
+  "compared": {
+    "hash": "975b877c4b1476d3e4697bc368b5a798491f5cc63ed5127807b391ba8f0ca0f3"
+  }
+}

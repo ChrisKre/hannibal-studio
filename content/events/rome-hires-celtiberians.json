@@ -1,0 +1,26 @@
+{
+  "title": "The Romans in Spain hire Celtiberians",
+  "facts": [
+    "livy-celtiberians-first-hired-soldiers"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-celtiberians-first-hired-soldiers"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "scipios-divide-their-army"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Hannibal camps before Tarentum in vain",
+  "facts": [
+    "livy-hannibal-spares-the-land-of-tarentum"
+  ],
+  "who": [
+    "hannibal",
+    "tarentines"
+  ],
+  "where": {
+    "place": "tarentum",
+    "sure": "stated",
+    "from": [
+      "livy-hannibal-spares-the-land-of-tarentum"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "214",
+      "to": "214",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-at-lake-avernus"
+  ],
+  "before": [
+    "hannibal-winters-at-salapia"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Rome acts against foreign rites",
+  "facts": [
+    "livy-foreign-rites-in-rome"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-foreign-rites-in-rome"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "212",
+      "sure": "guessed"
+    }
+  }
+}
