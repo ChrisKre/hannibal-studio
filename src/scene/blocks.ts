@@ -11,7 +11,7 @@ import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
-import { bannerFoot, type Course, leaderAt, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { bannerFoot, type Course, leaderAt, COMMANDERS, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -706,6 +706,17 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   for (const l of on.map ? m.leaders ?? [] : []) {
     const side = leaderWide(l.large) * 1280 * mpu;
     leaders.push({ ...l, z: bannerFoot(on, l.x, l.y, side), side });
+  }
+  const hosts = on.map ? (m.leaders ?? []).filter((l) => l.men) : [];
+  const [wide, c] = [1280 * mpu, style.campaign.men];
+  const [L, tall] = [c.gap * wide, c.tall * wide];
+  for (const [i, list] of standing(hosts.map((l) => l.men!), wide, on).entries()) {
+    const l = hosts[i]!;
+    for (const [k, w] of list.entries()) {
+      block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + tall / 2, h: Math.PI / 2 }, [L, L, tall], COMMANDERS[l.person]!.side, w.horse ? "slash" : "none");
+      acts(w.horse ? "rider" : "man", k, i, { shown: l.alpha, tall: w.horse ? 1.25 * tall : tall });
+    }
+    walking.push(...list.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
   return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
 }

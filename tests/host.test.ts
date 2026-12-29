@@ -9,7 +9,7 @@ import style from "../data/block-style.json" with { type: "json" };
 import type { Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { closedAt, COMMANDERS, outline } from "../src/scene/host.ts";
+import { closedAt, COMMANDERS, outline, standing } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const WIDE = 1e6;
@@ -138,4 +138,20 @@ test("Armies: what cannot be read is refused", () => {
   assert.throws(() => resolve({ ...file(MEN), groups: [{ ...file(MEN).groups[0]!, men: undefined, leader: { person: "hannibal" } }] } as unknown as SceneFile, script, null), /says its "men"/);
   assert.match(notInBlocks(file(MEN, { leader: { person: "hannibal" } }), 25)!, /campaign map only/);
   assert.equal(notInBlocks(file(MEN, { leader: { person: "hannibal" } }), 500), null);
+});
+
+test("Host: on the map over time each army stands closed beside its spot, on land, and two at one place apart", () => {
+  const at: [number, number] = [0, 0];
+  const two = [{ foot: 80000, horse: 6000, at, side: -1 as const }, { foot: 40000, horse: 10000, at, side: 1 as const }];
+  const [rome, carthage] = standing(two, WIDE, open);
+  assert.deepEqual([rome!.length, rome!.filter((m) => m.horse).length, carthage!.length], [86, 6, 50], "one man for a thousand");
+  assert.ok(Math.max(...rome!.map((m) => m.x)) < 0 && Math.min(...carthage!.map((m) => m.x)) > 0, "each on the side of its banner");
+  assert.deepEqual(standing(two, WIDE, open), [rome, carthage]);
+  // Sea to the west: Rome's men go where there is land, and not into the others.
+  const east: Footing = { map: true, height: () => 0, shore: (x) => Math.max(-12800, Math.min(12800, x)) };
+  const [a, b] = standing(two, WIDE, east);
+  assert.deepEqual([a!.length, b!.length], [86, 50], "nobody in the sea");
+  const box = (l: typeof a) => [Math.min(...l!.map((m) => m.x)), Math.max(...l!.map((m) => m.x)), Math.min(...l!.map((m) => m.y)), Math.max(...l!.map((m) => m.y))] as const;
+  const [p, q] = [box(a), box(b)];
+  assert.ok(p[1] < q[0] || q[1] < p[0] || p[3] < q[2] || q[3] < p[2], "the two do not cross");
 });

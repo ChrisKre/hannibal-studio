@@ -7,11 +7,11 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { forward, type Projection } from "../geo/projection.ts";
-import { type Held, historyOf, introducedAt, looksAt, seenAt, standsAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
+import { type Army, armiesAt, type Held, historyOf, introducedAt, looksAt, seenAt, standsAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
 import { CITIES, type Then } from "../scene/block-map.ts";
-import { BANNER, COMMANDERS, leaderWide } from "../scene/host.ts";
+import { BANNER, COMMANDERS, leaderWide, numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
@@ -143,7 +143,9 @@ export async function main(store: Store = serverStore()): Promise<void> {
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
   /** The view as the camera has it, kept inside the stage. */
-  const seen = () => held({ west: stage.box.west, north: stage.box.north, cell: stage.box.cell, w: stage.width, h: stage.height }, view, canvas.width, canvas.height);
+  const hold = (v: View) => held({ west: stage.box.west, north: stage.box.north, cell: stage.box.cell, w: stage.width, h: stage.height }, v, canvas.width, canvas.height);
+  /** What the picture really shows: the plan holds the view once and the camera again, which near the whole stage is a little nearer still. */
+  const seen = () => hold(hold(view));
 
   let view = whole();
   /** The event the map stands after; -1 before the first. */
@@ -173,10 +175,11 @@ export async function main(store: Store = serverStore()): Promise<void> {
   /** The commanders on the map after event `i`: where the last event has them that says so, large while it is that event. */
   const standing = (i: number) => {
     const seen = standsAt(world, i);
+    const men = armiesAt(world, i);
     return new Map(Object.keys(COMMANDERS).flatMap((who) => {
       const s = seen[who];
       const spot = s && spotOf(s.place);
-      return s && spot ? [[who, { spot, city: s.place in looksShown, large: s.index === i ? 1 : 0 }] as const] : [];
+      return s && spot ? [[who, { spot, city: s.place in looksShown, large: s.index === i ? 1 : 0, men: men[who] }] as const] : [];
     }));
   };
   type Leaders = NonNullable<Moment["leaders"]>;
@@ -188,10 +191,15 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const wide = 1280 * v.mpu;
     const [was, now] = [standing(moving ? moving.at : at), standing(at)];
     const out: Leaders = [];
+    /** An army stands on its commander's side, but not beyond the picture's edge. */
+    const sideFor = (who: string, x: number): -1 | 1 => {
+      const [off, most] = [(x - v.x) / v.mpu, ((UNITS / 2) * canvas.width) / canvas.height - 150];
+      return off > most ? -1 : off < -most ? 1 : COMMANDERS[who]!.side === "rome" ? -1 : 1;
+    };
     for (const who of Object.keys(COMMANDERS)) {
       const [a, b] = [was.get(who), now.get(who)];
-      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: COMMANDERS[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
-      if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1]) put(b, 1, a.large + (b.large - a.large) * f);
+      const put = (s: { spot: [number, number]; city: boolean; men?: Army | undefined }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: COMMANDERS[who]!.name, number: s.men ? numberOf(s.men) : "", ...(s.men ? { men: { ...s.men, at: s.spot, side: sideFor(who, s.spot[0]) } } : {}), x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
+      if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1] && a.men === b.men) put(b, 1, a.large + (b.large - a.large) * f);
       else {
         if (a) put(a, Math.max(0, 1 - 2 * f), a.large);
         if (b) put(b, Math.max(0, 2 * f - 1), b.large);
@@ -206,24 +214,34 @@ export async function main(store: Store = serverStore()): Promise<void> {
       q.y -= Math.max(0, tall(q.large) - room) * v.mpu * blocks.lean;
     }
     // Nor does the edge at the side cut it.
+    const half = (q: Leaders[number]) => ((UNITS / 2) * canvas.width) / canvas.height - 640 * blocks.bannerWide(q) - 24;
+    const near = new Set(out.filter((q) => Math.abs(q.x - v.x) / v.mpu < half(q) + 1280 * blocks.bannerWide(q)));
     const edge = (q: Leaders[number]) => {
-      const half = ((UNITS / 2) * canvas.width) / canvas.height - 640 * blocks.bannerWide(q) - 24;
-      const off = (q.x - v.x) / v.mpu;
-      if (Math.abs(off) < half + 1280 * blocks.bannerWide(q)) q.x = v.x + Math.min(half, Math.max(-half, off)) * v.mpu;
+      if (near.has(q)) q.x = v.x + Math.min(half(q), Math.max(-half(q), (q.x - v.x) / v.mpu)) * v.mpu;
     };
-    for (const q of out) edge(q);
-    // Rome stands to the left where two share a place.
-    const row = out.sort((a, b) => a.x - b.x || (COMMANDERS[a.person]!.side === "rome" ? -1 : 1));
-    for (let n = 0; n < 12; n++) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
-      if (a.person === b.person) continue;
-      const need = 0.5 * (blocks.bannerWide(a) + blocks.bannerWide(b)) * wide;
-      const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
-      if (dx >= need || dy > BANNER.tall * leaderWide(Math.max(a.large, b.large)) * wide * blocks.lean) continue;
-      a.x -= (need - dx) / 2;
-      b.x += (need - dx) / 2;
-    }
-    for (const q of row) edge(q);
-    return row;
+    const home = new Map(out.map((q) => [q, q.x]));
+    // Several at one place by the edge have to share what room there is.
+    for (const q of out) if (near.has(q) && Math.abs(home.get(q)! - v.x) / v.mpu > half(q) && out.some((o) => o.person !== q.person && home.get(o) === home.get(q))) q.large = 0;
+    /** Banners that would cover each other step aside. Rome stands to the left where two share a place. */
+    const settle = (list: Leaders): Leaders => {
+      for (const q of list) q.x = home.get(q)!;
+      const row = list.sort((a, b) => a.x - b.x || +(COMMANDERS[a.person]!.side !== "rome") - +(COMMANDERS[b.person]!.side !== "rome") || (a.person < b.person ? 1 : -1));
+      row.forEach(edge);
+      for (let n = 0; n < 24; n++, row.forEach(edge)) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
+        if (a.person === b.person) continue;
+        const need = 0.5 * (blocks.bannerWide(a) + blocks.bannerWide(b)) * wide;
+        const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
+        if (dx >= need || dy > BANNER.tall * leaderWide(Math.max(a.large, b.large)) * wide * blocks.lean) continue;
+        a.x -= (need - dx) / 2;
+        b.x += (need - dx) / 2;
+      }
+      return row;
+    };
+    const row = settle(out);
+    // Who is not part of the event and would be pushed off to another place waits until the picture is nearer; the panel names him.
+    const here = new Set(steps[at]?.there?.map((t) => t.who));
+    const lost = row.filter((q) => !here.has(q.person) && Math.abs(q.x - home.get(q)!) > blocks.bannerWide(q) * wide);
+    return lost.length ? settle(row.filter((q) => !lost.includes(q))) : row;
   }
 
   // ---------- the picture
@@ -407,8 +425,14 @@ export async function main(store: Store = serverStore()): Promise<void> {
   };
 
   /** One line per commander: where he was last seen, or that his spot is not known. */
+  /** The men with him, in words. */
+  const menOf = (who: string): string => {
+    const a = armiesAt(world, at)[who];
+    return [a?.foot && `${a.foot.toLocaleString("de-DE")} zu Fuß`, a?.horse && `${a.horse.toLocaleString("de-DE")} Reiter`].filter(Boolean).join(", ");
+  };
   const seenLine = (who: string, s: ReturnType<typeof seenAt>[string]) => el("li", {}, button(nameOf(who), () => choose({ on: `people/${who}` }), { class: "link" }), `: ${nameOf(s.place)}`,
     !spotOf(s.place) ? el("span", { class: "dim" }, ", keine genaue Stelle, darum nicht auf der Karte") : world.places[s.place]?.guess ? el("span", { class: "dim", title: world.places[s.place]!.guess! }, ", Stelle ungefähr") : "",
+    menOf(who) ? `, ${menOf(who)}` : "",
     s.index === at ? "" : el("span", { class: "dim" }, `, zuletzt ${when(steps[s.index])}`));
   function whoIsWhere(): Kid[] {
     const all = Object.entries(seenAt(world, at)).sort((a, b) => b[1].index - a[1].index);
@@ -419,6 +443,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   }
   function aboutPerson(who: string): Kid[] {
     const s = seenAt(world, at)[who];
+    const army = armiesAt(world, at)[who];
     const stops = steps.filter((e) => e.place && e.there?.some((t) => t.who === who));
     return [
       el("h1", {}, nameOf(who)),
@@ -427,6 +452,9 @@ export async function main(store: Store = serverStore()): Promise<void> {
       s && world.places[s.place]?.guess && el("details", {}, el("summary", {}, "Warum die Stelle ungefähr ist (englisch)"), el("p", { class: "dim" }, world.places[s.place]!.guess!)),
       s && el("h2", {}, "Fakten"),
       s && factList(s.facts),
+      army && el("h2", {}, "Seine Männer"),
+      army && el("p", {}, `Rund ${menOf(who)}. Ein Mann auf der Karte steht für 1.000. Auf welcher Seite des Ortes sie stehen, sagt nichts über ihre wirkliche Stellung.`),
+      army && factList(army.facts),
       stops.length > 0 && el("div", {}, el("h2", {}, "Verlauf"), el("ul", {}, ...stops.map((e) => el("li", {}, eventLink(e), el("div", { class: "dim" }, nameOf(e.place!)))))),
     ];
   }
