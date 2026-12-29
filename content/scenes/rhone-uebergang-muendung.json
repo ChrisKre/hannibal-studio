@@ -376,11 +376,11 @@
           "seconds": 5,
           "line": [
             [
-              -11187,
+              -9900,
               -41700
             ],
             [
-              -11187,
+              -9900,
               -41700
             ]
           ]
@@ -553,14 +553,14 @@
             {
               "place": "mouth",
               "shift": [
-                3500,
+                3550,
                 300
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                3500,
+                3550,
                 300
               ]
             }
@@ -578,14 +578,14 @@
             {
               "place": "mouth",
               "shift": [
-                3500,
+                3550,
                 300
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                3500,
+                3550,
                 300
               ]
             }
@@ -604,15 +604,15 @@
             {
               "place": "mouth",
               "shift": [
-                3000,
-                600
+                3300,
+                700
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                3000,
-                600
+                3300,
+                700
               ]
             }
           ]
@@ -624,14 +624,14 @@
             {
               "place": "mouth",
               "shift": [
-                1000,
+                2300,
                 4600
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                1000,
+                2300,
                 4600
               ]
             }
@@ -644,14 +644,14 @@
             {
               "place": "mouth",
               "shift": [
-                1000,
+                2300,
                 4600
               ]
             },
             {
               "place": "mouth",
               "shift": [
-                1000,
+                2300,
                 4600
               ]
             }
@@ -663,11 +663,11 @@
           "line": [
             [
               -10200,
-              -43200
+              -43500
             ],
             [
               -10200,
-              -43200
+              -43500
             ]
           ]
         },
@@ -2112,6 +2112,14 @@
         "scipio-thinks-hannibal-far"
       ],
       "note": "Scipio's 300 picked horsemen, sent to find Hannibal: one counter. Their way north along the river is chosen.",
+      "stands": [
+        {
+          "from": "rom-sucht +6",
+          "to": "rom-sucht +10",
+          "in": "others",
+          "why": "Scipio sends the horsemen out of his army: they ride out of it."
+        }
+      ],
       "keys": [
         {
           "at": "rom-sucht +6",

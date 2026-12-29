@@ -12,6 +12,7 @@ import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { flow, localRelief, rivers, saddles, simplify } from "./hydrology.ts";
+import { packFile, packGround } from "./ground-pack.ts";
 import { forward, inverse, type Projection } from "./projection.ts";
 import { findInput, readInput, readProvenance } from "./provenance.ts";
 import { readTiff } from "./tiff.ts";
@@ -536,6 +537,8 @@ export function buildStage(root: string, name: string): string[] {
   const out = join(root, "data", "cache", "map", name);
   mkdirSync(out, { recursive: true });
   for (const [file, data] of Object.entries(built.outputs)) writeFileSync(join(out, file), data);
+  const file = built.outputs as { "relief.bin": Uint8Array; "rivers.json": string; "stage.json": string };
+  writeFileSync(packFile(root, name), packGround(JSON.parse(file["stage.json"]), file["relief.bin"], JSON.parse(file["rivers.json"]), sha(file["relief.bin"])));
   const code = Object.fromEntries(codeFiles.map((f) => [f, sha(readFileSync(join(root, "src", "map", f)))]));
   const measured = built.record.measured as { milliseconds: Record<string, number> };
   measured.milliseconds = { "read inputs": Math.round(t1 - t0), "decode tiles": Math.round(t2 - t1), ...measured.milliseconds, total: Math.round(performance.now() - t0) };

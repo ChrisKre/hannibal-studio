@@ -52,7 +52,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **Who leads an army on the campaign map is a banner on a pole,** large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. The sign on the pole and the shape of the cloth tell the side: an eagle and a square cloth with a fringe for Rome, a disc in a crescent and a cloth with three points for Carthage. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [28 Dec][28m] [29 Dec][29a] [29 Dec][29b]
 - **His men are small, one for 250.** They go in loose bands; a scene can ask for the closed column. The army told about is shown whole, the others small and quiet. [28 Dec][28m]
 - **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
-- **Men stand beside them there only where a checked fact counts them**, one for 1,000. [29 Dec][29m]
+- **Men stand beside them there only where a checked fact counts them**, one for 1,000, or for more where land is tight. [29 Dec][29m] [29 Dec][29x]
+- **Nobody stands where nobody can stand,** in trials too: no man, block or boat in the water without something that carries him, camped in high mountains, on a city, or in another unit he does not fight. The studio moves an army to the nearest good land, at most as far as its camp is wide, or refuses the picture; an exception is written down with its reason. [29 Dec][29x]
 - An army shown as blocks carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
@@ -64,7 +65,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
 - **The camera stands still on this map:** two or three fixed views an episode, and a dive only before a battle map. [29 Dec][29c]
 - **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
-- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **Carved stone is the standard;** every other look can be kept for a single film. [29 Dec][29s] [29 Dec][29u] [29 Dec][29w]
+- **The tools are built step by step, first the signs made of words.** Their look can be switched, and it should feel like the time of the story. **Carved stone is the standard;** every other look can be kept for a single film. [29 Dec][29s] [29 Dec][29u] [29 Dec][29y]
 - **A speech bubble says only what a source reports.** [29 Dec][29v]
 - On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 
@@ -158,7 +159,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
 [29c]: decisions/2026-12.md#29-december-2026-1427-the-camera-stands-still-on-the-campaign-map
 [29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
-[29w]: decisions/2026-12.md#29-december-2026-1821-carved-stone-is-the-standard
+[29y]: decisions/2026-12.md#29-december-2026-1821-carved-stone-is-the-standard
+[29x]: decisions/2026-12.md#29-december-2026-1809-nobody-stands-where-nobody-can-stand
 [29v]: decisions/2026-12.md#29-december-2026-1734-what-a-speech-bubble-may-say
 [29u]: decisions/2026-12.md#29-december-2026-1726-carved-stone-and-the-medieval-book
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched

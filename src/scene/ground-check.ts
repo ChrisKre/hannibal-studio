@@ -8,8 +8,7 @@
  * The blocks of a battle stand on land too, off rock steeper than 45 degrees, and wade a brook only to cross it (#525).
  * Only what can be seen counts: marks inside the picture, while the scene is on screen (`on_screen`).
  */
-import { existsSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { readGround, type StageGround } from "../map/ground-pack.ts";
 import { smooth, smoothLines } from "../web/ground-shapes.ts";
 import { fighters } from "./battle.ts";
 import { GROUND_OF } from "./placement.ts";
@@ -55,12 +54,14 @@ export interface DrawnGround {
   fine: boolean;
 }
 
-/** Reads a built stage's water: its relief flags and its river lines, the lines bucketed by 2 km for a quick lookup. */
+/** A stage's water, as it is built here or from its small map in git (src/map/ground-pack.ts): its relief flags and its river lines, the lines bucketed by 2 km for a quick lookup. */
 export function drawnGround(root: string, stage: string): DrawnGround {
-  const dir = join(root, "data", "cache", "map", stage);
-  if (!existsSync(join(dir, "stage.json"))) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
-  const s = JSON.parse(readFileSync(join(dir, "stage.json"), "utf8")) as { width: number; height: number; relief?: { top: number; fine?: boolean }; box: { west: number; north: number; cell: number } };
-  const relief = readFileSync(join(dir, "relief.bin"));
+  const g = readGround(root, stage);
+  if (!g) throw new Error(`stage ${stage} is not built. Run: npm run map -- build ${stage}`);
+  return groundFrom(g);
+}
+/** The same from files already read. */
+export function groundFrom({ stage: s, relief, rivers, built }: StageGround): DrawnGround {
   const flag = (x: number, y: number) => {
     const c = Math.floor((x - s.box.west) / s.box.cell), r = Math.floor((s.box.north - y) / s.box.cell);
     if (c < 0 || r < 0 || c >= s.width || r >= s.height) return 0;
@@ -72,13 +73,10 @@ export function drawnGround(root: string, stage: string): DrawnGround {
     return ((relief[o + 1]! + (s.relief?.fine ? relief[o + 3]! / 250 - 0.5 : 0)) / 255) ** 2 * (s.relief?.top ?? 0);
   };
   const slope = (x: number, y: number) => Math.hypot(height(x + AROUND, y) - height(x - AROUND, y), height(x, y + AROUND) - height(x, y - AROUND)) / (2 * AROUND);
-  const rivers = existsSync(join(dir, "rivers.json"))
-    ? (JSON.parse(readFileSync(join(dir, "rivers.json"), "utf8")) as { km2Min: number; lines: { points: number[][]; km2: number[] }[] })
-    : { km2Min: 1, lines: [] };
   const B = 2000;
   const buckets = new Map<string, [number, number, number, number, number][]>();
   // The lines simplified and rounded (smoothLines), each point with its drainage.
-  for (const l of rivers.lines.length ? smoothLines(rivers as never) : [])
+  for (const l of rivers.lines.length ? smoothLines(rivers) : [])
     for (let i = 0; i + 1 < l.length; i++) {
       const [a, b] = [l[i]!, l[i + 1]!];
       const seg: [number, number, number, number, number] = [a[0]!, a[1]!, b[0]!, b[1]!, (a[2]! + b[2]!) / 2];
@@ -101,7 +99,7 @@ export function drawnGround(root: string, stage: string): DrawnGround {
         }
     return best;
   };
-  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, sea: (x, y) => (flag(x, y) & 4) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min, slope, fine: !!s.relief?.fine };
+  return { cell: s.box.cell, wet: (x, y) => (flag(x, y) & 5) !== 0, sea: (x, y) => (flag(x, y) & 4) !== 0, riverCell: (x, y) => (flag(x, y) & 2) !== 0, banks: s.box.cell <= BANKS_MAX_CELL, river, km2Min: rivers.km2Min, slope, fine: built && !!s.relief?.fine };
 }
 
 /** Is it water here at this camera: a wet cell, or inside the river line as wide as it is at `mpu`. */
@@ -129,8 +127,8 @@ export interface GroundSpan {
 const inPicture = (m: Moment, x: number, y: number) =>
   Math.abs((x - m.view.x) / m.view.mpu) <= UW / 2 && Math.abs((m.view.y - y) / m.view.mpu) <= UH / 2;
 
-/** Every span in which a visible mark stands on the wrong ground. */
-export function groundSpans(s: Scene, g: DrawnGround, step = STEP): GroundSpan[] {
+/** Every span in which a visible mark stands on the wrong ground, or only at these seconds. */
+export function groundSpans(s: Scene, g: DrawnGround, step = STEP, seconds?: readonly number[]): GroundSpan[] {
   const afloat = new Map(s.file.groups.map((gr) => [gr.id, (gr.afloat ?? []).map((a) => [timeOf(a.from, s.beats), timeOf(a.to, s.beats)] as Pair)]));
   const open = new Map<string, GroundSpan>();
   const out: GroundSpan[] = [];
@@ -139,7 +137,7 @@ export function groundSpans(s: Scene, g: DrawnGround, step = STEP): GroundSpan[]
     if (sp) out.push(sp);
     open.delete(key);
   };
-  for (const [a, b] of shownSpans(s)) {
+  for (const [a, b] of seconds?.map((t): Pair => [t, t]) ?? shownSpans(s)) {
     for (let i = 0; a + i * step <= b + 1e-9; i++) {
       const t = Math.round((a + i * step) * 1000) / 1000;
       const m = momentOf(s, t);

@@ -12,7 +12,8 @@ import { checkDocs } from "./docs.ts";
 import { checkEpisodes } from "./episodes.ts";
 import { type Brief, castProblems, replyProblems } from "../scene/brief.ts";
 import { realmTrackProblems } from "../scene/realm-track.ts";
-import { drawnGround, groundProblems, groundSpans } from "../scene/ground-check.ts";
+import { readStage } from "../map/ground-pack.ts";
+import { placementProblems } from "../scene/stand-check.ts";
 import { nearFights, paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { marchProblems } from "../scene/intents.ts";
 import { loadScene } from "../scene/command.ts";
@@ -644,17 +645,17 @@ export function checkProject(root: string, only?: string[]): Issue[] {
       }
     }
   }
-  // Ships on water, troops on land, along the whole of what a scene shows (8 Dec 2026). Needs the built stage, which
-  // is not in git: where it is missing (CI) the scene is named as not checked.
+  // Ships on water, troops on land and with room of their own, along the whole of what a scene shows (8 and 29 Dec 2026), on the
+  // built stage or its small map in git (data/map/STAGE.ground.br). Where both are missing the scene is named as not checked.
   if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
     for (const id of p.ids("scenes")) {
       try {
         const s = loadScene(p.root, id);
-        if (!existsSync(join(p.root, "data", "cache", "map", s.file.stage, "stage.json"))) {
+        if (!readStage(p.root, s.file.stage)) {
           out.push({ level: "warning", where: `scenes/${id}`, text: `ground not checked: stage ${s.file.stage} is not built here (npm run map -- build ${s.file.stage}, then npm run scene -- ground ${id})` });
           continue;
         }
-        out.push(...groundProblems(s, groundSpans(s, drawnGround(p.root, s.file.stage))).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+        out.push(...placementProblems(p.root, s).problems.map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
       } catch (e) {
         out.push({ level: "warning", where: `scenes/${id}`, text: `ground not checked: ${(e as Error).message}` });
       }

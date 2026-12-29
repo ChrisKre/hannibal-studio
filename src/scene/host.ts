@@ -9,6 +9,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Footing, TILT } from "./block-ground.ts";
 import { type Men, numbersOf } from "./counts.ts";
+import { around, ashore, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
 
 /** How an army on the campaign map goes from a second on; it changes over some seconds, never at once. */
@@ -194,6 +195,8 @@ interface Part {
   legs: { leg: Leg; gaits: Map<number, Gait>; narrow: (s: number) => number; dry: Map<number, number[]> }[];
 }
 interface Crowd {
+  /** How many soldiers one man stands for. */
+  per: number;
   /** How many of each kind there are ever; the lower numbers live longest. */
   many: Record<Kind, number>;
   kindOf: (id: number) => Kind;
@@ -202,18 +205,18 @@ interface Crowd {
   since: (id: number, t: number) => { from: number; until: number; to?: { at: Pair; stay: boolean; k: number } } | null;
 }
 
-const manyOf = (k: Men, kind: Kind): number => {
+const manyOf = (k: Men, kind: Kind, per: number): number => {
   if (kind === "e") return k.elephants ? 1 : 0;
   const n = (kind === "f" ? k.foot : k.horse) ?? 0;
   // Fewer than a thousand are a handful: its size says nothing.
   if (k.unknown) return 0;
   if (k.few || (k.foot ?? 0) + (k.horse ?? 0) < 1000) return kind === ((k.horse ?? 0) > (k.foot ?? 0) ? "h" : "f") ? S.few : 0;
-  return n > 0 ? Math.max(1, Math.round(n / S.per)) : 0;
+  return n > 0 ? Math.max(1, Math.round(n / per)) : 0;
 };
 
-/** The square of an army that stands closed, horse on its wings. */
-function square(foot: number, horse: number, elephant: boolean): Slot[] {
-  const [Q, out] = [1.35, [] as Slot[]];
+/** The square of an army that stands closed, horse on its wings; `close`: how close, 1 as usual. */
+function square(foot: number, horse: number, elephant: boolean, close = 1): Slot[] {
+  const [Q, out] = [1.35 * close, [] as Slot[]];
   const files = Math.max(3, Math.round(Math.sqrt(foot * 2.4)));
   const down = elephant ? 0.024 : 0;
   for (let k = 0; k < foot; k++) {
@@ -227,16 +230,37 @@ function square(foot: number, horse: number, elephant: boolean): Slot[] {
   }
   return out;
 }
+/**
+ * The same army where the land has no room for its square: rank by rank as before, but the ranks follow the land, nobody much
+ * farther from the middle than in the square. Null where that is not enough either.
+ */
+function moulded(whole: readonly Slot[], close: number, free: Room, reached: (p: Pair) => boolean): Slot[] | null {
+  const [x, y] = [g * 1.35 * close, g * 1.15 * 1.35 * close];
+  const [xs, ys] = [whole.map((q) => q.x), whole.map((q) => q.y)];
+  const [mx, my] = [(Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2];
+  const most = 0.6 * Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) + 2 * x;
+  const cells: { p: Pair; d: number }[] = [];
+  for (let j = -Math.ceil(most / y); j <= most / y; j++) for (let i = -Math.ceil(most / x); i <= most / x; i++) {
+    const p: Pair = [mx + i * x, my + j * y];
+    const d = Math.hypot(p[0] - mx, 1.4 * (p[1] - my));
+    if (d <= most) cells.push({ p, d });
+  }
+  const got: Pair[] = [];
+  for (const { p } of cells.sort((a, b) => a.d - b.d)) if (free(...p) && reached(p) && got.push(p) === whole.length) break;
+  if (got.length < whole.length) return null;
+  // The horse keeps the wings.
+  const horse = whole.filter((q) => q.kind === "h").length;
+  const out = got.sort((a, b) => Math.abs(b[0] - mx) - Math.abs(a[0] - mx) || b[1] - a[1]).map((p, i): Slot => ({ kind: i < horse ? "h" : "f", x: p[0], y: p[1], band: 0 }));
+  return out;
+}
 /** A man's place within a band of `n`. */
 const inBand = (k: number, n: number, r: number, id: number): Pair => {
   const [a, q] = [k * 2.39996 + n, r * Math.sqrt((k + 0.5) / n)];
   return [q * Math.cos(a) + (R(id, 6) - 0.5) * 0.7 * g, q * Math.sin(a) + (R(id, 7) - 0.5) * 0.7 * g];
 };
-/** Whether an army can stand at a place, in shares of the picture's width from its middle. */
-type Room = (x: number, y: number) => boolean;
-/** Places for bands round the commander: rings from the inside out, first in front of him, none behind his portrait, none in the sea. */
-function* rings(from: number, apart: number, free: Room): Generator<Pair> {
-  for (let r = from, ring = 0; ring < 16; ring++, r += apart) {
+/** Places for bands round the commander: rings from the inside out, first in front of him, none behind his portrait. */
+function* rings(from: number, apart: number, most: number): Generator<Pair> {
+  for (let r = from, ring = 0; r <= most; ring++, r += apart) {
     const n = Math.round((2 * Math.PI * r) / (apart * 1.05));
     const list: { p: Pair; far: number }[] = [];
     for (let i = 0; i < n; i++) {
@@ -245,40 +269,91 @@ function* rings(from: number, apart: number, free: Room): Generator<Pair> {
       const a = 2 * Math.PI * off - Math.PI / 2;
       const p: Pair = [r * 1.15 * Math.cos(a) + (R(i + 40 * ring, 11) - 0.5) * 0.3 * apart, r * 0.72 * Math.sin(a) - 0.012 + (R(i + 40 * ring, 12) - 0.5) * 0.3 * apart];
       if (p[1] > -0.02 && p[1] < 0.15 && Math.abs(p[0]) < 0.075) continue;
-      if (free(...p)) list.push({ p, far: Math.abs(off) });
+      list.push({ p, far: Math.abs(off) });
     }
     for (const q of list.sort((a, b) => a.far - b.far)) yield q.p;
   }
 }
-/** A loose camp: bands round the commander, riders outermost. */
-function camp(foot: number, horse: number, free: Room): Slot[] {
+const RING = { from: 0.048, apart: 0.038 };
+/** How many bands of how many men. */
+const share = (n: number, by: number) => Array.from({ length: Math.ceil(n / by) }, (_, b, all = Math.ceil(n / by)) => Math.floor(((b + 1) * n) / all) - Math.floor((b * n) / all));
+/** The ring a loose camp ends with in open land: on tight land it reaches little farther, so that it stays one camp. */
+function campReach(foot: number, horse: number): number {
+  let [left, r] = [share(foot, S.band).length + share(horse, 6).length, RING.from];
+  for (const p of rings(RING.from, RING.apart, 2)) {
+    if (left-- <= 0) break;
+    r = Math.max(r, Math.hypot(p[0] / 1.15, (p[1] + 0.012) / 0.72));
+  }
+  return r;
+}
+/**
+ * A loose camp: bands round the commander, riders outermost. Bands stand only where every man of them has room and land lies all
+ * the way to the camp's middle; null where they do not all find a place near it.
+ */
+function camp(foot: number, horse: number, close = 1, free: Room = () => true, reached: (p: Pair) => boolean = () => true): Slot[] | null {
   const out: Slot[] = [];
-  const share = (n: number, by: number) => Array.from({ length: Math.ceil(n / by) }, (_, b, all = Math.ceil(n / by)) => Math.floor(((b + 1) * n) / all) - Math.floor((b * n) / all));
   const [bands, rides] = [share(foot, S.band), share(horse, 6)];
-  const spots: Pair[] = [];
-  for (const p of rings(0.048, 0.038, free)) if (spots.push(p) === bands.length + rides.length) break;
-  // An army with no land round it stands where it is.
-  while (spots.length < bands.length + rides.length) spots.push([0.05 * (R(spots.length, 13) - 0.5), -0.03 - 0.03 * R(spots.length, 14)]);
-  [...bands, ...rides].forEach((n, b) => {
-    const [ride, [x, y]] = [b >= bands.length, spots[b]!];
+  const all = [...bands, ...rides];
+  const places = rings(RING.from * close, RING.apart * close, 1.4 * campReach(foot, horse));
+  for (const [b, n] of all.entries()) {
+    const ride = b >= bands.length;
     // No band is round: each is drawn out a little in a direction of its own.
     const [a, long] = [Math.PI * R(b, 15), 1.15 + 0.35 * R(b, 16)];
-    for (let k = 0; k < n; k++) {
+    const men = Array.from({ length: n }, (_, k): Pair => {
       const [u, v] = inBand(k, n, Math.sqrt(n) * g * (ride ? 0.95 : 0.8), b * 40 + k);
       const [p, q] = [(u * Math.cos(a) + v * Math.sin(a)) * long, (v * Math.cos(a) - u * Math.sin(a)) / long];
-      out.push({ kind: ride ? "h" : "f", x: x + p * Math.cos(a) - q * Math.sin(a), y: y + p * Math.sin(a) + q * Math.cos(a), band: b });
+      return [p * Math.cos(a) - q * Math.sin(a), p * Math.sin(a) + q * Math.cos(a)];
+    });
+    for (;;) {
+      const next = places.next();
+      if (next.done) return null;
+      const [x, y] = next.value;
+      if (!free(x, y) || !men.every(([p, q]) => free(x + p, y + q)) || !reached([x, y])) continue;
+      out.push(...men.map(([p, q]): Slot => ({ kind: ride ? "h" : "f", x: x + p, y: y + q, band: b })));
+      break;
     }
-  });
+  }
   return out;
 }
-/** The square where most of it stands on land: in front of its commander, or a little to a side. */
-function ashore(slots: Slot[], free: Room): Slot[] {
-  let best = { dx: 0, dy: 0, wet: Infinity };
-  for (const [dx, dy] of [[0, 0], ...[0.04, 0.08, 0.13].flatMap((d) => [[-d, 0], [d, 0], [-d, 0.05], [d, 0.05]]), [-0.13, 0.12], [0.13, 0.12], [0, 0.2]] as Pair[]) {
-    const wet = slots.reduce((n, q, i) => n + (i % 3 || free(q.x + dx, q.y + dy) ? 0 : 1), 0);
-    if (wet < best.wet) best = { dx, dy, wet };
-  }
-  return slots.map((q) => ({ ...q, x: q.x + best.dx, y: q.y + best.dy }));
+
+/** An army that asks for a place: its men on the picture, and how they stand. */
+export interface Asks {
+  order: Order;
+  foot: number;
+  horse: number;
+  elephant?: boolean;
+}
+const spread = (l: readonly { x: number; y: number }[]) => Math.max(0.03, Math.max(...l.map((q) => q.x)) - Math.min(...l.map((q) => q.x)));
+/** The open-land shape of an army, and how wide that is. */
+const shapeOf = ({ order, foot, horse, elephant = false }: Asks): Slot[] => {
+  const men = order === "closed" ? square(foot, horse, elephant) : camp(foot, horse)!;
+  return elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
+};
+/** The place where an army stands at a spot by the one rule of placing.ts, or null where there is none within a camp's width. */
+export function settled(on: Footing, at: Pair, sights: readonly Sight[], asks: Asks, allowed?: ReadonlySet<Hinder>, tries?: (reach: number) => Try[]): Fit<Slot> | null {
+  const { order, foot, horse, elephant = false } = asks;
+  const room = roomAt(on, at, sights, allowed);
+  const dry = (a: Pair, b: Pair) => allowed?.has("water") || landBetween(on, at, sights, a, b);
+  // From a spot on land nobody is sent over the water; from one in the water, to any shore.
+  const home = on.shore(...at) > 0;
+  const middles = new Map<string, boolean>();
+  const near = (m: Pair) => {
+    const key = m.join();
+    if (!middles.has(key)) middles.set(key, m[0] || m[1] ? room(...m) && (!home || dry([0, 0], m)) : home || !!allowed?.has("water"));
+    return middles.get(key)!;
+  };
+  const make = (close: number, free: Room, m: Pair): Slot[] | null => {
+    if (!near(m)) return null;
+    const reached = ([x, y]: Pair) => dry(m, [m[0] + x, m[1] + y]);
+    let men: Slot[] | null;
+    if (order === "closed") {
+      men = square(foot, horse, elephant, close);
+      if (!men.every((q) => free(q.x, q.y)) || !men.every((q, i) => i % 7 || reached([q.x, q.y]))) men = moulded(men, close, free, reached);
+    } else men = camp(foot, horse, close, free, reached);
+    return men && elephant ? [...men, { kind: "e", x: 0, y: -0.014, band: -1 }] : men;
+  };
+  const reach = spread(shapeOf(asks));
+  return fit(make, room, (tries ?? around)(reach));
 }
 
 /** An army on the map over time: its men and the spot it stands at, in stage metres. */
@@ -288,31 +363,48 @@ export interface Standing {
   at: readonly [number, number];
   /** Where it stands if there is room: left (-1) or right (1) of its spot, as its commander's banner does beside another. */
   side: -1 | 1;
+  /** The picture's west and east edge, in stage metres: the army stays between them where there is room. */
+  seen?: readonly [number, number];
+}
+/** The men of one army on the map over time; `per`: how many soldiers one stands for. No men and why, where it has no room. */
+export interface Stands {
+  men: { x: number; y: number; horse: boolean }[];
+  per: number;
+  why?: string;
 }
 /**
- * The men of the armies on the map over time, one for `over_time` of them, army by army. Such a picture is up to thousands of
- * kilometres wide, where a loose camp would cover half a country: each stands closed beside its spot, where most of it has land
- * and no other army stands. On which side says nothing of who stood where.
+ * The armies on the map over time. Such a picture is up to thousands of kilometres wide, where a loose camp would cover half a
+ * country: each stands closed beside its spot, by the one rule of placing.ts. Where one of them has no room, a man stands for
+ * more soldiers in all of them. On which side of its spot an army stands says nothing of who stood where.
  */
-export function standing(armies: readonly Standing[], wide: number, on: Footing): { x: number; y: number; horse: boolean }[][] {
-  const taken: { x: number; y: number; w: number; h: number }[] = [];
-  return armies.map(({ foot = 0, horse = 0, at, side: own }) => {
-    const [f, h] = [foot, horse].map((n) => (n > 0 ? Math.max(1, Math.round(n / S.over_time)) : 0));
-    const slots = square(f!, h!, false);
-    const [xs, ys] = [slots.map((q) => q.x), slots.map((q) => q.y)];
-    const [w, tall] = [Math.max(...xs) - Math.min(...xs) + 2 * g, Math.max(...ys) - Math.min(...ys) + 2 * g];
-    const mid = (Math.max(...ys) + Math.min(...ys)) / 2;
-    let best = { x: 0, y: 0, bad: Infinity };
-    for (const dy of [0, -0.02, 0.02, -0.045, 0.045, -0.07]) for (const side of [-1, 1]) for (const out of [0.024, 0.05]) {
-      const [x, y] = [at[0] / wide + side * (out + w / 2), at[1] / wide + dy];
-      const wet = slots.filter((q) => on.shore((x + q.x) * wide, (y + q.y - mid) * wide) < 0.003 * wide).length / slots.length;
-      const hit = taken.some((t) => Math.abs(t.x - x) < (t.w + w) / 2 && Math.abs(t.y - y) < (t.h + tall) / 2);
-      const bad = (hit ? 10 : 0) + 4 * wet + (side === own ? 0 : 0.7) + 6 * Math.abs(dy) + 6 * (out - 0.024);
-      if (bad < best.bad) best = { x, y, bad };
-    }
-    taken.push({ x: best.x, y: best.y, w, h: tall });
-    return slots.map((q) => ({ x: (best.x + q.x) * wide, y: (best.y + q.y - mid) * wide, horse: q.kind === "h" })).filter((q) => on.shore(q.x, q.y) > 0);
-  });
+export function standing(armies: readonly Standing[], wide: number, on: Footing, cities: Sight["cities"] = []): Stands[] {
+  let best: { out: Stands[]; cost: number } | null = null;
+  // Fewer men stand nearer to their spot: a man stands for more soldiers where that brings the farthest army a good deal nearer.
+  // Who is placed first takes the nearer land, so both ways round are tried.
+  const turns = armies.length > 1 ? [false, true] : [false];
+  for (const [k, times] of FEWER.entries()) for (const back of turns) {
+    const per = S.over_time * times;
+    let far = 0;
+    const others: Pair[] = [];
+    const out = (back ? armies.toReversed() : armies).map(({ foot = 0, horse = 0, at, side, seen }): Stands => {
+      const [f, h] = [foot, horse].map((n) => (n > 0 ? Math.max(1, Math.round(n / per)) : 0)) as [number, number];
+      const shape = square(f, h, false);
+      const [w, mid] = [spread(shape) + 2 * g, (Math.max(...shape.map((q) => q.y)) + Math.min(...shape.map((q) => q.y))) / 2];
+      const tries = (reach: number): Try[] =>
+        [side, -side].flatMap((s) => Array.from({ length: 9 }, (_, i) => (i * reach) / 8).flatMap((out) => Array.from({ length: 11 }, (_, i) => ((i % 2 ? -1 : 1) * ((i + 1) >> 1) * reach) / 8).filter((dy) => Math.hypot(out, dy) <= reach).map((dy): Try => ({ dx: s * (0.024 + w / 2 + out), dy: dy - mid, cost: Math.hypot(out, dy) / reach + (s === side ? 0 : 0.15) })))).sort((a, b) => a.cost - b.cost);
+      const inside = (q: Try) => !seen || (at[0] + (q.dx - w / 2) * wide > seen[0] && at[0] + (q.dx + w / 2) * wide < seen[1]);
+      const find = (list: (reach: number) => Try[]) => settled(on, [at[0], at[1]], [{ wide, cities, others }], { order: "closed", foot: f, horse: h }, undefined, list);
+      const place = (seen && find((reach) => tries(reach).filter(inside))) || find(tries);
+      if (!place) return { men: [], per, why: "no land beside it within the width of its camp" };
+      const men = place.slots.map((q) => ({ x: at[0] + q.x * wide, y: at[1] + q.y * wide, horse: q.kind === "h" }));
+      others.push(...men.map((m): Pair => [m.x, m.y]));
+      far = Math.max(far, Math.hypot(place.dx, place.dy + mid));
+      return { men, per };
+    });
+    const cost = far + 0.03 * k + out.filter((q) => q.why).length;
+    if (!best || cost < best.cost) best = { out: back ? out.reverse() : out, cost };
+  }
+  return best!.out;
 }
 
 const heading = (a: Pair, b: Pair) => Math.atan2(b[1] - a[1], b[0] - a[0]);
@@ -453,23 +545,24 @@ interface Host {
   on: Footing;
   crowd: Crowd;
   parts: Record<Order, Part[]>;
+  moved: Moved[];
 }
 
-function crowdOf(s: Scene, group: string, place: (p: Pos) => Pair): Crowd {
+function crowdOf(s: Scene, group: string, place: (p: Pos) => Pair, per: number): Crowd {
   const holds = numbersOf(s, group);
-  const many = Object.fromEntries((["f", "h", "e"] as const).map((k) => [k, Math.max(...holds.map((h) => manyOf(h.k, k)))])) as Record<Kind, number>;
+  const many = Object.fromEntries((["f", "h", "e"] as const).map((k) => [k, Math.max(...holds.map((h) => manyOf(h.k, k, per)))])) as Record<Kind, number>;
   const kindOf = (id: number): Kind => (id < many.f ? "f" : id < many.f + many.h ? "h" : "e");
   const total = many.f + many.h + many.e;
   const spans = Array.from({ length: total }, () => [] as { from: number; until: number; to?: { at: Pair; stay: boolean; k: number } }[]);
   for (const [kind, first] of [["f", 0], ["h", many.f], ["e", many.f + many.h]] as const) {
-    const now = holds.map((h) => manyOf(h.k, kind));
+    const now = holds.map((h) => manyOf(h.k, kind, per));
     for (let k = 0; k < now[0]!; k++) spans[first + k]!.push({ from: -Infinity, until: Infinity });
     for (let j = 1; j < holds.length; j++) {
       const [h, was, is] = [holds[j]!, now[j - 1]!, now[j]!];
       for (let k = was; k < is; k++) spans[first + k]!.push({ from: h.t + (0.6 * h.seconds * (k - was)) / (is - was), until: Infinity });
       let k = is;
       for (const q of kind === "e" ? [] : (h.k.leave ?? [])) {
-        const n = Math.min(was - k, Math.round(((kind === "f" ? q.foot : q.horse) ?? 0) / S.per));
+        const n = Math.min(was - k, Math.round(((kind === "f" ? q.foot : q.horse) ?? 0) / per));
         const at = place(q.to);
         for (let i = 0; i < n; i++, k++) Object.assign(spans[first + k]!.at(-1)!, { until: h.t + 0.4 * h.seconds * R(k, 31), to: { at, stay: !!q.stay, k: i } });
       }
@@ -477,7 +570,7 @@ function crowdOf(s: Scene, group: string, place: (p: Pos) => Pair): Crowd {
       for (const from = k; k < was; k++) spans[first + k]!.at(-1)!.until = h.t + 0.75 * h.seconds * ((k - from + R(k, 32)) / (was - from));
     }
   }
-  return { many, kindOf, since: (id, t) => spans[id]!.findLast((q) => q.from <= t) ?? null };
+  return { per, many, kindOf, since: (id, t) => spans[id]!.findLast((q) => q.from <= t) ?? null };
 }
 
 const alive = (c: Crowd, t: number): number[] => {
@@ -490,10 +583,14 @@ const alive = (c: Crowd, t: number): number[] => {
 };
 
 /** Gives men places in a halt: in the order in which they come, to the places farthest on first. */
-function settle(c: Crowd, order: Order, men: number[], h: number, room: Room): Map<number, Slot> {
+function settle(c: Crowd, order: Order, men: number[], h: number, find: (asks: Asks) => Fit<Slot> | null, tell: (f: Fit<Slot> | null) => void): Map<number, Slot> {
   const by = Map.groupBy(men, c.kindOf);
   const [f, r, e] = [by.get("f") ?? [], by.get("h") ?? [], by.get("e") ?? []];
-  const free = order === "closed" ? ashore(square(f.length, r.length, e.length > 0), room) : camp(f.length, r.length, room);
+  const asks = { order, foot: f.length, horse: r.length, elephant: e.length > 0 };
+  const found = find(asks);
+  tell(found);
+  // Without room it stands as in open land: the check refuses the picture, and the page shows what is wrong.
+  const free = found?.slots ?? shapeOf(asks);
   const far = along(h);
   const out = new Map<number, Slot>();
   for (const [kind, list] of [["f", f], ["h", r]] as const) {
@@ -503,11 +600,23 @@ function settle(c: Crowd, order: Order, men: number[], h: number, room: Room): M
     mine.sort((p, q) => mid.get(q.band)! - mid.get(p.band)! || p.band - q.band || far(q) - far(p));
     list.forEach((id, i) => out.set(id, mine[i]!));
   }
-  for (const id of e) out.set(id, { kind: "e", x: 0, y: -0.014, band: -1 });
+  for (const id of e) out.set(id, free.find((q) => q.kind === "e")!);
   return out;
 }
 
-function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order, wideAt: (t: number) => number, on: Footing): Part[] {
+/** What the studio did for an army that had no room where the scene puts it; `none`: there is no room, and the picture is refused. */
+export interface Moved {
+  t: number;
+  what: "moved" | "closer" | "fewer" | "none";
+  km: number;
+  per: number;
+}
+/** What an army's surroundings are over a halt, and what its scene allows there. */
+export interface Around {
+  sights: (from: number, to: number) => Sight[];
+  allowed: (from: number, to: number) => ReadonlySet<Hinder>;
+}
+function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order, round: Around, on: Footing, wideAt: (t: number) => number, moved: Moved[]): Part[] {
   const { step, at } = c;
   const out: Part[] = [];
   const holds = numbersOf(s, group);
@@ -525,16 +634,20 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
     let [start, spot] = [-Infinity, at[i]!];
     for (let k = 0; ; k++) {
       const next = legs[k];
-      // At sea it stands as if on land: nothing there holds its camp back.
-      const [here, sea] = [spot, on.shore(...spot) <= 0];
-      // It keeps its places while the camera comes nearer or goes back: they lie on land in all of these pictures.
+      // It keeps its places while the camera comes nearer or goes back: they are free in all of these pictures.
       const [since, until] = [Math.max(start, i * step), Math.min(next?.t0 ?? to, j * step)];
-      const wides = [0, 0.25, 0.5, 0.75, 1].map((u) => wideAt(mix(since, until, u)));
-      const room: Room = (x, y) => sea || wides.every((w) => on.shore(here[0] + x * w, here[1] + y * w) > 0.012 * w);
-      // After a short move everyone takes the place he had, unless the land there is different.
+      const [here, sights, allowed] = [spot, round.sights(since, until), round.allowed(since, until)];
+      const room = roomAt(on, here, sights, allowed);
+      const find = (asks: Asks) => settled(on, here, sights, asks, allowed);
+      const tell = (f: Fit<Slot> | null) => {
+        const km = f ? (Math.hypot(f.dx, f.dy) * wideAt(since)) / 1000 : 0;
+        const what = !f ? "none" : km > 0 ? "moved" : f.close < 1 ? "closer" : crowd.per > S.per ? "fewer" : null;
+        if (what) moved.push({ t: since, what, km, per: crowd.per });
+      };
+      // After a short move everyone takes the place he had, unless he has no room there.
       const old = k && legs[k - 1]!.long < 0.6 ? part.halts[k - 1]!.forms.at(-1)!.slots : null;
-      const same = old && men.every((id) => old.has(id)) && men.filter((id) => !room(old.get(id)!.x, old.get(id)!.y)).length < men.length / 20;
-      const halt: Halt = { at: spot, forms: [{ t: start, seconds: 0, slots: same ? new Map(men.map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, room) }] };
+      const same = old && men.every((id) => old.has(id) && room(old.get(id)!.x, old.get(id)!.y));
+      const halt: Halt = { at: spot, forms: [{ t: start, seconds: 0, slots: same ? new Map(men.map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
       // Where its number changes while it stands, the others close up.
       for (const q of holds) {
         const t = q.t + 0.4 * q.seconds;
@@ -542,7 +655,7 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
         const [was, far] = [halt.forms.at(-1)!.slots, along(h)];
         const now = new Set(alive(crowd, q.t + q.seconds + 0.01));
         const stay = [...was].filter(([id]) => now.has(id)).sort(([a, p], [b, r]) => far(r) - far(p) || a - b).map(([id]) => id);
-        halt.forms.push({ t, seconds: Math.max(1.5, q.seconds), slots: settle(crowd, order, [...stay, ...[...now].filter((id) => !was.has(id))], h, room) });
+        halt.forms.push({ t, seconds: Math.max(1.5, q.seconds), slots: settle(crowd, order, [...stay, ...[...now].filter((id) => !was.has(id))], h, find, tell) });
       }
       part.halts.push(halt);
       if (!next) break;
@@ -573,15 +686,30 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
 }
 
 const kept = new WeakMap<Scene, Map<string, Host>>();
-function hostOf(s: Scene, group: string, course: Course, wideAt: (t: number) => number, place: (p: Pos) => Pair, on: Footing): Host {
+function hostOf(s: Scene, group: Group, course: Course, wideAt: (t: number) => number, place: (p: Pos) => Pair, on: Footing, round: Around): Host {
   let all = kept.get(s);
   if (!all) kept.set(s, (all = new Map()));
-  let h = all.get(group);
-  if (h?.on !== on) {
-    const crowd = crowdOf(s, group, place);
-    h = { on, crowd, parts: Object.fromEntries(ORDERS.map((o) => [o, partsOf(s, group, course, crowd, o, wideAt, on)])) as Host["parts"] };
-    all.set(group, h);
+  let h = all.get(group.id);
+  if (h?.on === on) return h;
+  // Only the orders it ever takes: where it never stands loose, a loose camp needs no room.
+  const first = group.orders?.[0];
+  const used = new Set<Order>([...(first && timeOf(first.at, s.beats) <= 0 ? [] : ["loose" as const]), ...(group.orders ?? []).map((k) => k.order)]);
+  const make = (per: number): Host => {
+    const crowd = crowdOf(s, group.id, place, per);
+    const moved: Moved[] = [];
+    const parts = Object.fromEntries([...used].map((o) => [o, partsOf(s, group.id, course, crowd, o, round, on, wideAt, moved)]));
+    for (const o of ORDERS) parts[o] ??= parts[[...used][0]!]!;
+    return { on, crowd, parts: parts as Host["parts"], moved: moved.sort((a, b) => a.t - b.t) };
+  };
+  // Where there is no room for them all, one man stands for more soldiers, through the whole scene; where that does not help
+  // either, all are drawn as they were asked for and the check refuses the picture.
+  h = make(S.per);
+  for (const times of FEWER.slice(1)) {
+    if (!h.moved.some((m) => m.what === "none")) break;
+    const fewer = make(S.per * times);
+    if (!fewer.moved.some((m) => m.what === "none")) h = fewer;
   }
+  all.set(group.id, h);
   return h;
 }
 
@@ -681,19 +809,30 @@ export function closedAt(s: Scene, group: Group, t: number): number {
   return v;
 }
 
+/** What an army is asked with: its group, its way, the width of the picture over time and what stands around it. */
+export interface Marching {
+  group: Group;
+  course: Course;
+  wideAt: (t: number) => number;
+  place: (p: Pos) => Pair;
+  round: Around;
+}
+/** Where the studio had to help an army of a scene to its place, and where it could not. */
+export const movedOf = (s: Scene, on: Footing, m: Marching): readonly Moved[] => hostOf(s, m.group, m.course, m.wideAt, m.place, on, m.round).moved;
+
 /** The men of an army at second `t` (`wide`: the picture's width in metres), in the order of their numbers. */
-export function walkers(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, course: Course, wideAt: (t: number) => number, place: (p: Pos) => Pair): Walker[] {
-  const host = hostOf(s, group.id, course, wideAt, place, on);
+export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing, { group, course, wideAt, place, round: around }: Marching): Walker[] {
+  const host = hostOf(s, group, course, wideAt, place, on, around);
   const { crowd } = host;
   const out: Walker[] = [];
-  // An army on land keeps its feet dry: who would stand in the sea stands at the shore. One carried over the sea does not.
-  const land = ease(on.shore(n.x, n.y) / (0.01 * wide));
-  const dry = ([x, y]: Pair): Pair => {
-    const need = 0.004 * wide;
-    for (let k = 0; k < 5 && land > 0; k++) {
+  // An army keeps its feet dry, also where its way runs along the water: who would stand in it goes along the shore. One carried
+  // over the water does not (`afloat`); it goes aboard and ashore over a second.
+  const spans = (group.afloat ?? []).map((a) => [timeOf(a.from, s.beats), timeOf(a.to, s.beats)] as const);
+  const land = 1 - Math.max(0, ...spans.map(([a, b]) => ease((t - a + 1) / 1) * ease((b + 1 - t) / 1)));
+  const ashoreBy = (need: number, e: number) => ([x, y]: Pair): Pair => {
+    for (let k = 0; k < 12 && land > 0; k++) {
       const d = need - on.shore(x, y);
       if (d <= 0) break;
-      const e = 0.004 * wide;
       const [gx, gy] = [on.shore(x + e, y) - on.shore(x - e, y), on.shore(x, y + e) - on.shore(x, y - e)];
       const l = Math.hypot(gx, gy);
       if (l < 1e-6) break;
@@ -701,6 +840,9 @@ export function walkers(s: Scene, group: Group, n: Mark, t: number, wide: number
     }
     return [x, y];
   };
+  const dry = ashoreBy(Math.min(0.004 * wide, ashore(wide)), 0.004 * wide);
+  /** Evened out over a second a place at a bay may lie in the water again: he keeps to its edge. */
+  const edge = ashoreBy(0.0005 * wide, 0.0008 * wide);
   const exact = (id: number, T: number): Pair | null => {
     const one = (o: Order) => {
       const p = host.parts[o].findLast((q) => q.from <= T) ?? host.parts[o][0];
@@ -748,8 +890,9 @@ export function walkers(s: Scene, group: Group, n: Mark, t: number, wide: number
     }
     if (shown * n.alpha < 0.02) continue;
     const near = at ? [at(t - 0.6), at(t), at(t + 0.6)].flatMap((q) => (q ? [q] : [])) : round(id, t);
-    const p = at ? at(t) : middle(near);
-    if (!p) continue;
+    const mid = at ? at(t) : middle(near);
+    if (!mid) continue;
+    const p = edge(mid);
     let [h, go] = [Math.PI / 2, 0];
     if (!low) {
       const [a, b] = [near[0]!, near.at(-1)!];

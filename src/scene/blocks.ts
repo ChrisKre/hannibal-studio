@@ -11,8 +11,10 @@ import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
-import { bannerFoot, type Course, leaderAt, COMMANDERS, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
-import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
+import { citiesOf, type CityStand } from "./block-map.ts";
+import { type Around, bannerFoot, leaderAt, COMMANDERS, type Marching, movedOf, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
+import { type Hinder, HINDERS } from "./placing.ts";
+import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
 import { lookOfSide, OTHERS } from "./settings.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
@@ -113,6 +115,8 @@ export interface Plan {
   portraits: Portrait[];
   /** Who leads an army on the campaign map, drawn over the picture (block-view.ts). */
   leaders: LeaderStand[];
+  /** The armies on the map over time: for how many soldiers a man stands, and why one has no room. */
+  armies: { person: string; per: number; why?: string }[];
   /** Camps with their trodden ground, flames, smoke and glow. */
   camps: Camps;
   flat: Flat;
@@ -411,12 +415,58 @@ export const pieceOf = (element: string, side: string): string =>
 /** Sides the block style has no colour for stand in another's (none on the close stages today). */
 export const sideOf = (side: string) => (side in style.sides ? side : OTHERS);
 
+/** The cities a campaign map shows at a moment, for what must not stand on them. */
+export const standingCities = (scene: Scene, on: Footing, m: Pick<Moment, "cities">, v: Pick<View, "mpu">): CityStand[] =>
+  citiesOf(Object.entries(scene.named).map(([id, [x, y]]) => ({ id, label: id, x, y })), on, { x: 0, y: 0, mpu: v.mpu }, {}, m.cities).filter((c) => c.shown > 0.3);
+/** Whether two groups fight each other at a second, or stand in one another on the scene's word (`stands`). */
+export const meets = (scene: Scene, a: Group, b: Group, t: number): boolean =>
+  scene.file.fights.some((f) => ((f.a === a.id && f.b === b.id) || (f.a === b.id && f.b === a.id)) && t >= timeOf(f.from, scene.beats) - 2 && t <= timeOf(f.to, scene.beats) + 2) || mayStand(scene, a, "others", t) || mayStand(scene, b, "others", t);
+/** Whether the scene says that a group stands there at a second, and why (`stands`; for the water `afloat`). */
+export const mayStand = (scene: Scene, g: Group, where: Hinder, t: number): boolean =>
+  (where === "water" ? (g.afloat ?? []) : (g.stands ?? []).filter((q) => q.in === where)).some((q) => t >= timeOf(q.from, scene.beats) && t <= timeOf(q.to, scene.beats));
+
+/** What stands around an army of a campaign map over a while: how wide the picture is, its cities, the other armies there. */
+function around(scene: Scene, g: Group, on: Footing): Around {
+  const mine = scene.file.groups.indexOf(g);
+  const over = (from: number, to: number) => [0, 0.25, 0.5, 0.75, 1].map((u) => from + (to - from) * u);
+  return {
+    sights: (from, to) =>
+      over(from, to).map((t) => {
+        const m = momentOf(scene, t);
+        const wide = 1280 * m.view.mpu;
+        const others = scene.file.groups.flatMap((q, i): Pair[] => {
+          const mark = q !== g && q.men ? m.marks.find((k) => k.group === q.id && k.alpha > 0.3) : undefined;
+          if (!mark || meets(scene, g, q, t)) return [];
+          const now = menAt(scene, q.id, t).k;
+          // One slab stands for those whose number nobody gives: it has one place, so the men make room for it.
+          if (now.unknown || m.troops !== "men") {
+            const [L, W] = style.campaign.count.slab.map((v) => (v * style.campaign.count.share * wide) / 2) as [number, number];
+            return [-1, -0.5, 0, 0.5, 1].flatMap((a) => [-1, -0.5, 0, 0.5, 1].map((b): Pair => [mark.x + a * L, mark.y + b * W]));
+          }
+          // Of two armies of men the one named first in the scene has its place first.
+          return i < mine ? marching(scene, q, mark, t, wide, on).filter((w) => w.shown > 0.3 && !w.low).map((w): Pair => [w.x, w.y]) : [];
+        });
+        return { wide, cities: standingCities(scene, on, m, m.view), others };
+      }),
+    allowed: (from, to) => new Set(HINDERS.filter((h) => over(from, to).some((t) => mayStand(scene, g, h, t)))),
+  };
+}
+
 /** The men of an army where a campaign map draws them as men (host.ts), from its way through the scene. */
 export function marching(scene: Scene, g: Group, n: Mark, t: number, wide: number, on: Footing): Walker[] {
+  return walkers(scene, n, t, wide, on, wayOf(scene, g, n, wide, on));
+}
+/** Where the studio had to move an army or draw it with fewer men to find it room, and where it found none. */
+export const movedArmy = (scene: Scene, g: Group, n: Mark, wide: number, on: Footing) => movedOf(scene, on, wayOf(scene, g, n, wide, on));
+function wayOf(scene: Scene, group: Group, n: Mark, wide: number, on: Footing): Marching {
   const track = tracks(scene).get(keyOf(n))!;
-  const course: Course = { step: STEP, at: track.p, cuts: track.cuts.map((c) => c.t) };
-  const wideAt = (T: number) => 1280 * (track.was[Math.min(track.was.length - 1, Math.max(0, Math.round(T / STEP)))]?.mpu ?? wide / 1280);
-  return walkers(scene, g, n, t, wide, on, course, wideAt, (p) => place(scene.route, p, scene.named));
+  return {
+    group,
+    course: { step: STEP, at: track.p, cuts: track.cuts.map((c) => c.t) },
+    wideAt: (T) => 1280 * (track.was[Math.min(track.was.length - 1, Math.max(0, Math.round(T / STEP)))]?.mpu ?? wide / 1280),
+    place: (p) => place(scene.route, p, scene.named),
+    round: around(scene, group, on),
+  };
 }
 
 /** One second of the scene. `view` is the scene's camera unless the editor's free view replaces it. */
@@ -432,6 +482,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const portraits: Portrait[] = [];
   const leaders: LeaderStand[] = [];
   const walking: Pair[] = [];
+  const armies: Plan["armies"] = [];
   const flat: Flat = { wakes: [], rings: [], ropes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
   const burning = m.marks.filter((q) => (q.element === "fire" || q.element === "blaze") && q.alpha > 0.02);
@@ -711,13 +762,14 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const hosts = on.map ? (m.leaders ?? []).filter((l) => l.men) : [];
   const [wide, c] = [1280 * mpu, style.campaign.men];
   const [L, tall] = [c.gap * wide, c.tall * wide];
-  for (const [i, list] of standing(hosts.map((l) => l.men!), wide, on).entries()) {
+  for (const [i, list] of standing(hosts.map((l) => l.men!), wide, on, hosts.length ? standingCities(scene, on, m, v) : []).entries()) {
     const l = hosts[i]!;
-    for (const [k, w] of list.entries()) {
+    armies.push({ person: l.person, per: list.per, ...(list.why ? { why: list.why } : {}) });
+    for (const [k, w] of list.men.entries()) {
       block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + tall / 2, h: Math.PI / 2 }, [L, L, tall], COMMANDERS[l.person]!.side, w.horse ? "slash" : "none");
       acts(w.horse ? "rider" : "man", k, i, { shown: l.alpha, tall: w.horse ? 1.25 * tall : tall });
     }
-    walking.push(...list.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
+    walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
 }
