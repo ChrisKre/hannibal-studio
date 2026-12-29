@@ -98,7 +98,7 @@ const sceneFile: SceneFile = {
     { at: "zwei", seconds: 2, look: { route: 1 }, width_km: 16 },
   ],
   moods: [{ at: "eins +1", seconds: 1, mood: "danger", strength: 1, on: { route: 0.5 }, radius_km: 1 }],
-  groups: [{ id: "g", kind: "column", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.5, 0.7] }] }],
+  groups: [{ id: "g", element: "counter.column", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins", along: [0.2, 0.4], alpha: 1 }, { at: "zwei", seconds: 2, along: [0.5, 0.7] }] }],
   falls: [{ group: "g", mark: 1, at: "eins +2" }],
   flashes: [{ at: "eins +1", on: { route: 0.3 } }],
   snow: { above_m: 1500, soft_m: 100, around: { route: 1 }, radius_km: 3, keys: [{ at: "zwei +1", seconds: 1, strength: 1 }], facts: [], why: "test" },
@@ -159,7 +159,7 @@ test("A scene without a route: named places, groups on a line, the light track a
       { at: "zwei", seconds: 2, light: "night", hour: "invented night", facts: ["f"] },
     ],
     camera: [{ at: "eins", look: "ford", width_km: 10 }, { at: "zwei", seconds: 1, look: { place: "mark", shift: [100, 0] }, width_km: 10 }],
-    groups: [{ id: "boats", kind: "boats", count: 3, basis: "invented", keys: [{ at: "eins +1", line: ["ford", { place: "ford", shift: [2000, 0] }], alpha: 1 }] }],
+    groups: [{ id: "boats", element: "boat", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins +1", line: ["ford", { place: "ford", shift: [2000, 0] }], alpha: 1 }] }],
     smoke: [{ at: "zwei", on: "ford", seconds: 2 }],
     texts: [],
   };
@@ -178,10 +178,10 @@ test("A scene without a route: named places, groups on a line, the light track a
   // Smoke rises for its seconds and thins over two more.
   assert.deepEqual([momentOf(s, 3).smoke.length, momentOf(s, 5).smoke[0]!.fade, momentOf(s, 7.5).smoke.length], [0, 1, 0]);
   assert.deepEqual(JSON.stringify(momentOf(s, 5)), JSON.stringify(momentOf(resolveScene(file, script, null, {}, { mark: [-500, 0] }), 5)));
-  // Refused: a place nobody names, an hour without facts or an assumption, a group kind nobody draws.
+  // Refused: a place nobody names, an hour without facts or an assumption, an element nobody draws.
   assert.throws(() => resolveScene({ ...file, camera: [{ at: "eins", look: "nowhere", width_km: 1 }] }, script, null), /no place "nowhere"/);
   assert.throws(() => resolveScene({ ...file, time: [{ at: "eins", light: "day", hour: "noon" }] }, script, null, {}, { mark: [0, 0] }), /name the facts/);
-  assert.throws(() => resolveScene({ ...file, groups: [{ ...file.groups[0]!, kind: "dragons" as never }] }, script, null, {}, { mark: [0, 0] }), /no kind "dragons"/);
+  assert.throws(() => resolveScene({ ...file, groups: [{ ...file.groups[0]!, element: "dragons" }] }, script, null, {}, { mark: [0, 0] }), /no element "dragons"/);
 });
 
 test("Storyboard: a card knows when its beat changed, and the board finds its stills", async () => {

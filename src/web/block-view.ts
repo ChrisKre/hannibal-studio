@@ -194,7 +194,7 @@ export class BlockView {
       cities = citiesOf(this.world?.stage.places ?? [], this.r.on, view, this.sides(m), m.cities);
       plan.camps.parts.push(...cities.flatMap((c) => farmsteads(this.r.on, c)));
       towns = this.towns(m, view, cities);
-      plan.camps.parts.push(...towns.flatMap((t) => townParts(this.r.on, t, (s) => style.sides[s as "rome"].top)));
+      plan.camps.parts.push(...towns.flatMap((t) => townParts(this.r.on, t, (s) => (style.sides as Record<string, { top: string }>)[s]!.top)));
       this.r.realms(realms, m.realms?.alpha);
       const up = m.realms?.alpha ?? 0;
       if (realms && up > 0.02) plan.blocks.push(...borderBlocks(realms, this.r.on, view, sideOf).map((b) => ({ ...b, H: b.H * up })));

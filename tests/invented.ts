@@ -26,7 +26,7 @@ export const sceneFile: SceneFile = {
     { at: "eins", look: [-5000, 0], width_km: 4 },
     { at: "zwei", seconds: 2, look: [5000, 0], width_km: 16 },
   ],
-  groups: [{ id: "g", kind: "column", element: "counter.column", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-3000, 0], [-1000, 0]], alpha: 1 }, { at: "zwei", seconds: 2, line: [[-2900, 0], [-900, 0]] }] }],
+  groups: [{ id: "g", element: "counter.column", side: "carthage", count: 3, basis: "invented", keys: [{ at: "eins", line: [[-3000, 0], [-1000, 0]], alpha: 1 }, { at: "zwei", seconds: 2, line: [[-2900, 0], [-900, 0]] }] }],
   texts: [{ text: "Tag 9", kind: "counter", from: "eins +0.5", to: "zwei.end", screen: [0.1, 0.1], without_fact: "label" }],
 };
 

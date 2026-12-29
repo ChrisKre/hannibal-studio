@@ -13,6 +13,7 @@ import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { bannerFoot, type Course, leaderAt, COMMANDERS, standing, leaderWide, type LeaderStand, type Walker, walkers } from "./host.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, type View, type Troops } from "./model.ts";
+import { lookOfSide, OTHERS } from "./settings.ts";
 
 /** A number between 0 and 1 that follows from its place in the list alone. */
 export const H = (i: number, j = 0): number => {
@@ -406,9 +407,9 @@ interface Piece {
 const PIECES = style.pieces as unknown as Record<string, Piece>;
 /** The kind of unit a counter of the catalogue is drawn as. Which kind of horse is not said by a scene file yet. */
 export const pieceOf = (element: string, side: string): string =>
-  element === "counter.horse" ? "block.horse" : side === "gauls" ? "block.gauls" : side === "rome" ? "block.legion" : "block.foot";
-/** Sides the block style has no colour for stand in the Gauls' (none on the close stages today). */
-export const sideOf = (side: string) => (side in style.sides ? side : "gauls");
+  element === "counter.horse" ? "block.horse" : lookOfSide(side).foot;
+/** Sides the block style has no colour for stand in another's (none on the close stages today). */
+export const sideOf = (side: string) => (side in style.sides ? side : OTHERS);
 
 /** The men of an army where a campaign map draws them as men (host.ts), from its way through the scene. */
 export function marching(scene: Scene, g: Group, n: Mark, t: number, wide: number, on: Footing): Walker[] {
