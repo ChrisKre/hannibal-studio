@@ -1,7 +1,12 @@
-/** An arrow of a volley, in picture pixels, from the second alone. Effects of their own have folders in src/kits/. */
+import type { Draw } from "../kit.ts";
+import { type Shot, VOLLEY } from "./index.ts";
+
+export const drawVolley: Draw<Shot[]> = (ctx, shots, { px, u }) => {
+  for (const s of shots) drawShot(ctx, ...px(s.from), ...px(s.to), s.u, s.stuck, s.seed, u);
+};
 
 /** One arrow of a volley: in flight, lifted off its ground shadow by a high arc; then stuck slanting in the ground. */
-export function drawShot(ctx: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, f: number, stuck: number, seed: number, u: number): void {
+function drawShot(ctx: CanvasRenderingContext2D, x0: number, y0: number, x1: number, y1: number, f: number, stuck: number, seed: number, u: number): void {
   const len = 11 * u;
   const dist = Math.hypot(x1 - x0, y1 - y0);
   const arc = Math.min(160 * u, dist * 0.45);
@@ -39,7 +44,7 @@ export function drawShot(ctx: CanvasRenderingContext2D, x0: number, y0: number, 
       ctx.stroke();
     }
   } else {
-    const alpha = Math.max(0, 1 - stuck / 2.5);
+    const alpha = Math.max(0, 1 - stuck / VOLLEY.stuck);
     if (alpha > 0.01) {
       // Stuck: a short shaft slanting back the way it came, its shadow on the ground.
       const g = Math.atan2(y1 - y0, x1 - x0) + Math.PI + (((seed * 0.618) % 1) - 0.5) * 0.5;

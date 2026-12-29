@@ -1,18 +1,24 @@
 /**
  * The shared collection of effects: one line for each, in the order they are drawn, a later one over an earlier one.
- * A new effect is a new folder, a line here and a line in draw.ts; nothing else of the engine changes for it.
+ * A new effect is a new folder, a line here and a line in draw.ts or ground.ts; nothing else of the engine changes for it.
  */
 import type { Element } from "../scene/elements.ts";
 import { type Arrow, arrow } from "./arrow/index.ts";
 import { type Highlight, highlight } from "./highlight/index.ts";
 import type { Kit } from "./kit.ts";
+import { type Smoke, smoke } from "./smoke/index.ts";
 import { type Flash, strike } from "./strike/index.ts";
+import { type Volley, volley } from "./volley/index.ts";
 
-export const KITS: readonly Kit[] = [strike, arrow, highlight];
+export const KITS: readonly Kit[] = [smoke, strike, arrow, highlight, volley];
 /** Their lists in a scene file. */
 export interface KitLists {
+  smoke?: Smoke[];
   flashes?: Flash[];
   arrows?: Arrow[];
   highlights?: Highlight[];
+  volleys?: Volley[];
 }
+/** What several of each are called in German, by their list. */
+export const KIT_NAMES: Record<string, string> = Object.fromEntries(KITS.map((k) => [k.list, k.names]));
 export const KIT_ELEMENTS: readonly Element[] = KITS.flatMap((k) => k.element ?? []);

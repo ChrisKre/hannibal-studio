@@ -12,10 +12,10 @@ import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { kitEntries, type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
-import { KITS } from "../kits/index.ts";
+import { type KitLists, KITS } from "../kits/index.ts";
 import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, SIGN, TROOP_LOOKS } from "./names.ts";
 
-export type Layer = "places" | "groups" | "texts" | "signs" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "signs" | keyof KitLists | "fights" | "battles" | "units" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -61,10 +61,8 @@ const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
   { layer: "groups", label: (g) => groupName(g as unknown as Group), times: [] },
   { layer: "texts", label: (x) => `„${x.text}“`, times: ["from", "to"] },
   { layer: "signs", label: (x) => `${SIGN[String(x.sign)] ?? x.sign}: „${x.number !== undefined ? `${Number(x.number).toLocaleString("de-DE")} ` : ""}${x.words}“`, times: ["from", "to"] },
-  ...KITS.map((k) => ({ layer: k.list as Layer, label: ((_, i) => `${k.name} ${i + 1}`) as Name, times: k.times })),
-  { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
+  ...KITS.map((k) => ({ layer: k.list as Layer, label: ((x, i, g) => k.title?.(x, (id) => who(g, id)) ?? `${k.name} ${i + 1}`) as Name, times: k.times })),
   { layer: "fights", label: (x, _, g) => `Kampf: ${who(g, x.a)} gegen ${who(g, x.b)}`, times: ["from", "to"] },
-  { layer: "volleys", label: (x, _, g) => `Salve: ${who(g, x.shooters)}`, times: ["at"] },
   { layer: "battles", label: (x, _, g) => battleName(x as { units: { group: string }[] }, g), times: ["from", "until"] },
   { layer: "camera", label: (x, i) => `Kamera ${i + 1}: ${km(x.width_km)} breit`, times: ["at"] },
   { layer: "moods", label: (x) => `Stimmung: ${MOODS[String(x.mood)] ?? x.mood}`, times: ["at"] },
