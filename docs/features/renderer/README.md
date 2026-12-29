@@ -16,7 +16,7 @@ The look is decided in the style guide; this page says what is built, how, and w
 
 | Where | In blocks |
 |---|---|
-| `npm run studio` | All four Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang`, `rhone-uebergang-muendung` (river mouth) and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw does not open, and the list says why |
+| `npm run studio` | All three Rhône scenes: `rhone-uebergang-nah`, `rhone-uebergang` and `rhone-uebergang-karte` (campaign map). A scene with something blocks cannot draw does not open, and the list says why |
 | Stills: `npm run scene -- stills SCENE`, "Standbild speichern" in the editor, the agent's stills, clips and takes, the thumbnails | The same scenes, without the graphics card. What blocks cannot draw is refused with the reason. `--light day\|evening\|golden` holds one light |
 | Films and their cards: `npm run film` | The same ([content](../film-and-packaging/formats.md#films-npm-run-film-15-332)) |
 | The preview page with the evidence lens, the storyboards on the Episode pages with their pins, the element canvases (`npm run elements -- canvas`) | The same. A pin and a placed thing are reckoned on level ground: at most 1.4 % of the picture's width beside the true spot in four pictures measured. No canvas: volleys, realm names |
