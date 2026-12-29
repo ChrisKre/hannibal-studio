@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal, who had little trust in kings, had made seven ways out of his house in Prusias' kingdom, some of them hidden; when soldiers stood in the porch he tried the most secret back door, but that too was guarded",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-39-51",
+      "words": "placed little confidence in the faith of kings"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "he had made seven passages from his house, of which some were concealed"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "endeavoured to escape through a"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "back door, which was the most private"
+    },
+    {
+      "source": "livy-spillan-39-51",
+      "words": "perceiving that to be guarded by a body of soldiers"
+    }
+  ],
+  "hook": "Seven ways lead out of the house, and none is free",
+  "status": "compared",
+  "compared": {
+    "hash": "90570671e88ca98c56e434915a7926c1a4b7e0c754dd036b4552f5f56001569a"
+  }
+}

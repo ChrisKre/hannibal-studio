@@ -1,0 +1,9 @@
+{
+  "fact": "livy-carthage-misses-hannibal",
+  "hash": "fc642d6f84d66992066a4e5792d1afdd0bb35e07cf62b59f7ee6c64fa0d42bbe",
+  "verdict": "supported",
+  "reason": "Livy 33.48 [9]-[11] gives the crowd at the porch, the gathering in the forum and both guesses, flight or death by Roman treachery.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

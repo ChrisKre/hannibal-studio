@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibals-last-words",
+  "hash": "d576e59380eb65af99d44ef92c07617e139e1739a62bab1b9bfa45b506e84850",
+  "verdict": "supported",
+  "reason": "Livy 39.51 [8]-[12] gives the words, the comparison with the fathers who warned Pyrrhus, the curse on Prusias and the drinking of the poison.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

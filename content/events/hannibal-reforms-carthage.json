@@ -1,0 +1,40 @@
+{
+  "title": "Hannibal breaks the judges and puts Carthage's money in order",
+  "facts": [
+    "livy-hannibal-breaks-the-judges",
+    "livy-hannibal-finds-the-stolen-money",
+    "hoyos-hannibal-in-office-in-196",
+    "hoyos-carthage-offers-to-pay-at-once"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "where": {
+    "place": "carthage",
+    "sure": "stated",
+    "from": [
+      "livy-hannibal-breaks-the-judges"
+    ]
+  },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-hannibal-breaks-the-judges"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "196",
+      "to": "196",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "peace-of-201"
+  ],
+  "before": [
+    "rome-sends-envoys-about-hannibal"
+  ]
+}

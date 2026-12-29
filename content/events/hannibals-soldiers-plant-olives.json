@@ -1,0 +1,22 @@
+{
+  "title": "Hannibal keeps his soldiers busy in peacetime",
+  "facts": [
+    "hoyos-olive-trees-after-the-war"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "196",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "peace-of-201"
+  ],
+  "before": [
+    "hannibal-reforms-carthage"
+  ]
+}

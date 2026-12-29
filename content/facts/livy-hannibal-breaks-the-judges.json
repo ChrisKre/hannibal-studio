@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says the judges of Carthage held office for life and had every man's property, name and life in their hands; Hannibal, elected to high office, had a financial officer arrested who would not come when called, accused the whole order of judges before the people, and carried a law that judges be elected each year and none serve two years running",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-46",
+      "words": "The property, character, and life of every man was in their disposal"
+    },
+    {
+      "source": "livy-spillan-33-46",
+      "words": "Hannibal was elected praetor"
+    },
+    {
+      "source": "livy-spillan-33-46",
+      "words": "sent an officer to apprehend the quaestor"
+    },
+    {
+      "source": "livy-spillan-33-46",
+      "words": "that the judges should be elected annually; and that no person should hold the office two years successively"
+    }
+  ],
+  "hook": "Hannibal takes on the judges of Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "d80b4e530e54e01ff271159da13093c3733f01765c2f0256669a1988c3e97b07"
+  }
+}

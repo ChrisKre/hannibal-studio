@@ -1,0 +1,24 @@
+{
+  "title": "Hannibal in Crete and at sea for King Prusias",
+  "facts": [
+    "hoyos-lead-in-the-gold-jars",
+    "hoyos-snakes-in-clay-pots"
+  ],
+  "who": [
+    "hannibal",
+    "prusias"
+  ],
+  "when": {
+    "date": {
+      "from": "189",
+      "to": "183",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-beaten-off-side"
+  ],
+  "before": [
+    "hannibal-dies"
+  ]
+}

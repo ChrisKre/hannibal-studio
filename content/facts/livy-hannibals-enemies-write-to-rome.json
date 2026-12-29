@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hannibal's opponents in Carthage kept writing to friends among the leading men of Rome that he was exchanging letters and secret envoys with King Antiochus; those who had lived by robbing the state now stirred up the Romans against him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-45",
+      "words": "Persons of the faction which opposed Hannibal wrote continually to their several friends, among the principal men in Rome, that messages and letters were sent by Hannibal to Antiochus"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "maintained themselves by plundering the public"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "they instigated the Romans against Hannibal"
+    }
+  ],
+  "hook": "Hannibal's enemies at home write letters to Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "8644b6edc9a285f5ad165ba830875aea5a0eaf1eb321b7f132cfcc81a6e402d1"
+  }
+}

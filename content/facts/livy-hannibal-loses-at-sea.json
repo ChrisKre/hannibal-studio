@@ -1,0 +1,35 @@
+{
+  "claim": "Livy says Hannibal led the left wing of the king's fleet against the Rhodians off Side; he pressed their commander Eudamus hard, but when the Rhodian ships that had won on the other wing came to help he had to flee, and he did not dare to sail on past Lycia to the king's main fleet",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-37-23",
+      "words": "On the king's side, Hannibal had the command of the left squadron"
+    },
+    {
+      "source": "livy-spillan-37-23",
+      "words": "the promontory that stretches into the deep from Sida"
+    },
+    {
+      "source": "livy-spillan-37-24",
+      "words": "pressed hard on Eudamus"
+    },
+    {
+      "source": "livy-spillan-37-24",
+      "words": "all the ships which had conquered on the right wing came speedily to bear aid"
+    },
+    {
+      "source": "livy-spillan-37-24",
+      "words": "This made Hannibal himself, with all his division, betake themselves to flight"
+    },
+    {
+      "source": "livy-spillan-37-24",
+      "words": "did not even then dare to sail past the coast of Lycia"
+    }
+  ],
+  "hook": "Hannibal commands ships, and loses to the Rhodians",
+  "status": "compared",
+  "compared": {
+    "hash": "b1dc585d25638418bc4e311fe27d18ad4d67f87d9925a3d656091520aa63aa43"
+  }
+}

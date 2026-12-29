@@ -1,0 +1,25 @@
+{
+  "title": "Hannibal flees from Carthage",
+  "facts": [
+    "livy-hannibal-flees-carthage",
+    "livy-hannibal-borrows-the-sails",
+    "livy-carthage-misses-hannibal",
+    "hoyos-carthage-tears-down-his-house"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "195",
+      "to": "195",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-sends-envoys-about-hannibal"
+  ],
+  "before": [
+    "hannibal-comes-to-antiochus"
+  ]
+}

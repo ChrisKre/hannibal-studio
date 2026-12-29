@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal met Phoenician merchant ships at the island of Cercina and feared they would give him away; he invited the captains and merchants to a feast and had the sails of their ships brought ashore as a shade against the summer sun, and when they were asleep after much wine he sailed off, long before they could fit their ships out again",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-48",
+      "words": "to the island of Cercina, where he found in the port a number of merchant ships"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "that the sails and yards should be collected out of the ships to form a shade on shore"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "as it happened to be the middle of summer"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "The rest were fast asleep"
+    },
+    {
+      "source": "livy-spillan-33-48",
+      "words": "employed several hours"
+    }
+  ],
+  "hook": "He borrows the sails for a feast, and then he sails away",
+  "status": "compared",
+  "compared": {
+    "hash": "af8dfa5b48884f9b37794367c9567241abca86f117f322afd57dc2b60f5648f2"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Livy reports, from Claudius, who followed the Greek history of Acilius, that Scipio himself met Hannibal at Ephesus and asked who was the greatest general; Alexander, said Hannibal, then Pyrrhus, then himself; and if he had beaten Scipio? Then, he said, he would put himself before all others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-35-14",
+      "words": "Claudius, following the history written in Greek by Acilius, says, that Publius Africanus was employed in this embassy"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "Alexander, king of Macedonia"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "To Pyrrhus"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "Myself, beyond doubt"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "I would have placed Hannibal, not only before Alexander and Pyrrhus, but before all other commanders"
+    }
+  ],
+  "hook": "Who is the greatest general, asks Scipio, and Hannibal names himself third",
+  "status": "compared",
+  "compared": {
+    "hash": "eaf0ab9684e4067e5babbc8bf4874665d531cf5d5400ad3918417d3ae76fa371"
+  }
+}

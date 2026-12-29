@@ -1,0 +1,9 @@
+{
+  "fact": "livy-aristos-notice",
+  "hash": "5d6d6e131dcd9829a131e4e19487f625cc7d2dce1fd571eab38e08fbb76dde09",
+  "verdict": "supported",
+  "reason": "Livy 34.61 [1]-[3] gives the Tyrian, the tokens and the avoided letter; [10]-[15] give the questioning, the tablet hung up in the evening, the flight at the third watch, the message to the elders and the blame thrown on the state.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

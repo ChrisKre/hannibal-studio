@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says so much of Carthage's revenue was wasted or stolen by leading men that a heavy tax threatened to pay the yearly sum due to Rome; Hannibal had the income and the losses worked out, told the people that the state could pay Rome without the tax if the missing money were collected, and proved it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-46",
+      "words": "partly wasted through neglect, partly embezzled, and divided among some leading men and magistrates"
+    },
+    {
+      "source": "livy-spillan-33-46",
+      "words": "private persons seemed to be threatened with a heavy tax"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "how much was alienated by embezzlement"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "that the state would still be rich enough to pay the tribute to the Romans: which assertion he proved to be true"
+    }
+  ],
+  "hook": "Hannibal finds out where Carthage's money goes",
+  "status": "compared",
+  "compared": {
+    "hash": "7d479058fd01b16d0dba99898e5d0031e5ddb9ac02acecb0ac801cd8571e07f8"
+  }
+}

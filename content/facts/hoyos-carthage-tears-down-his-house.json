@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos, following Nepos, says that after Hannibal's flight the senate of Carthage sent ships after him, declared him an exile, took his property and even had his house torn down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c16.5"
+    }
+  ],
+  "hook": "Carthage tears down Hannibal's house",
+  "status": "compared",
+  "compared": {
+    "hash": "e83f672544fba1bc2efcc53120ba688a656e8de67b906bdc5412d996716f8284"
+  }
+}

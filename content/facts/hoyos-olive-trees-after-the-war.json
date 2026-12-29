@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos mentions the late Roman writer Aurelius Victor, who says Hannibal had his soldiers plant olive trees all over Africa to keep them busy in peacetime; Hoyos thinks there may be some truth in it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c15.2"
+    }
+  ],
+  "hook": "After the war Hannibal's soldiers plant olive trees",
+  "status": "compared",
+  "compared": {
+    "hash": "9f2db25978258a711ec7b529b0b2a88d28aea66a073c7a276d7992fe5437de6e"
+  }
+}
