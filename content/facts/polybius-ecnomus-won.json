@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the battle between the two great fleets broke up into three separate fights and ended in favour of the Romans: they lost twenty-four ships, all destroyed; of the Carthaginian ships over thirty were destroyed and sixty-four captured with their crews",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-28",
+      "words": "there were three sea-fights going on at wide intervals from each other"
+    },
+    {
+      "source": "polybius-shuckburgh-1-28",
+      "words": "the general upshot of the whole battle was in favour of the Romans"
+    },
+    {
+      "source": "polybius-shuckburgh-1-28",
+      "words": "Twenty-four of their vessels were destroyed; over thirty of the Carthaginians. Not a single Roman ship was captured with its crew; sixty-four of the Carthaginians were so taken"
+    }
+  ],
+  "hook": "Three sea fights at once, and Rome comes out ahead",
+  "status": "compared",
+  "compared": {
+    "hash": "f2a0ffa4e2b6da1f10260e7c4b99ccfbde4ca7313f3fcba941fac7e125bff684"
+  }
+}

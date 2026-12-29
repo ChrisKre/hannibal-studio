@@ -15,7 +15,7 @@
 One order of size: capital, large city, army, town, village, tree. Each is clearly smaller than the one before.
 
 - **Rome and Carthage are about 5 % of the picture's width,** other cities less, by their historical importance, and all are drawn half as tall again as true to scale, so that the high camera sees their walls. A city keeps its share of the picture while the camera moves, and may grow by a third for a moment when the narrator speaks about it.
-- **A small man of an army is 0.85 % tall and stands for 250 men,** its commander's portrait 10 % wide, or 6.2 % beside others ([below](#the-army-and-its-commander)).
+- **A small man of an army is 0.85 % tall and stands for 250 men,** the cloth of its commander's banner 5.8 % wide, or 3.4 % beside others ([below](#the-army-and-its-commander)).
 - **Shown as blocks, one block of an army is 0.5 % and stands for 1,000 men** ([how it counts](../encounters/formats.md#how-many-blocks)).
 - The numbers stand in `data/block-style.json`, `campaign`.
 
@@ -38,9 +38,9 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ## The army and its commander
 
-![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column](evidence/army-and-commander.jpg)
+![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
 
-**The commander stands on the map himself**, cut out and without a frame, with his name and the number of his men over him. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
+**The commander is a banner on a pole**, with his portrait, his name and the number of his men. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
 
 - **Loose is the normal way.** Bands of about 17 go in three columns that spread in open land and close at a sharp bend and at the end; riders range ahead and beside them and sweep out once at a longer halt. At the halt the bands camp round the commander.
 - **Closed is for a moment of the story:** a pass, or a foe nearby. The army stands in one square, leaves it rank by rank as one column and forms again. The change takes about four seconds.
@@ -50,9 +50,11 @@ At sea the same holds: a few ships, a dashed wake behind them.
 - **Numbers no source gives** stay the plain slab, and fewer than 1,000 men are a handful of five, whose size says nothing.
 - **A scene without it** keeps its counted blocks; a commander can stand with those too. How to write it: [scenes](../scenes/formats.md#scenes-contentscenesidjson), `men`, `orders`, `leader`, `troops`.
 
-**What is a guess:** the face; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
+**What is a guess:** the banner, its signs and the face on it: no fact describes any of them; the bands, how many there are, and the riders' ways. That an army spread out has a base: Livy lets Hannibal's cross the Ebro in three columns (`livy-three-columns`), and it lived largely by foraging, Goldsworthy argues (`goldsworthy-no-long-halts`). The evidence lens says so.
 
-**Portraits exist for Hannibal and Publius Scipio.** A new one is an entry in `data/block-style.json`, `portraits.people`, and one run of `scratch/blocks/portrait.py`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/block-view.ts` (the portrait).
+**The banner** is a cloth on a pole: the commander's portrait on the side's colour, and over its upper edge a plate with the name and the number of men. **The side shows in the shape too:** Rome has an eagle on the pole and a square cloth with a fringe, Carthage a disc in a crescent and a cloth with three points. It stands on the land at the head of the army and faces the camera. The cloth waves a little while the army stands, more while it marches, and then the pole sways. It casts no shadow, which would lie over a whole coast. Beside others it is small, with a plate larger for its cloth, so that the name can still be read.
+
+**Every commander has one.** Hannibal, Publius Scipio and the younger Scipio show a face; someone nobody has drawn yet shows the first letter of the name. A new one is an entry in `data/block-style.json`, `banner.letters` (with `from`, a face) or `portraits.people`, and one run of `python3 scratch/blocks/portrait.py PERSON`. The code: `src/scene/host.ts` (who is where), `src/web/troops.ts` (the men), `src/web/banners.ts` (the banner).
 
 ## Cities
 
@@ -95,10 +97,14 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 `npm run studio`, then "Kampagnenkarte im Lauf des Krieges" (`/?map`). A slider runs over all events of the story; the map shows the state after each.
 
 - **What moves:** land and cities take the colour of their new holder. A city appears at the first event that reaches it; Rome and Carthage are always there. "Änderung" jumps to the next event that changes something.
-- **A click** on a city, a town or an area says who holds it, since which event, by which facts, and what no fact says yet. A ring marks where the event happens, a dashed one a siege; the film draws neither.
+- **The commanders stand on it with their banners** (everyone in `COMMANDERS` of `src/scene/host.ts`; a letter where there is no face), at the place of the last event that has them there in person (the event's field `there`), large while it is that event, small afterwards. Nobody walks: between two events the way is not known, so he is gone from one place and there at the next. Who is not seen again within three years, or ever, leaves the map after his event: the fallen do not stand on. No men stand with them: that comes with a number and a way from the facts.
+- **A place without a known spot** (a battlefield, a pass) stands where the studio chose, with the reason, in `data/map/spots.json`; the panel says "Stelle ungefähr". A place as wide as a country, and one whose spot Research still has to judge (Zama), takes the commander off the map, and the panel says so.
+- **A click** on a commander says where he was, at which events. A click on a city, a town or an area says who holds it, since which event, and what no fact says yet. Both name the facts. A ring marks where the event happens, a dashed one a siege; the film draws neither.
 - **What the owner may change here:** what the viewer sees of a city from an event on (hidden, visible, named, lit, large). Who holds it changes only through an event and its fact.
 - **Notes for the agent** at a city, an area, any spot, or the event itself: [one format](../scene-editor/formats.md#notes-for-the-agent-contentnotes) with the scene editor.
-- **What it cannot show yet:** armies and marches, and every change no event carries so far. The panel lists the known gaps ("Was die Karte noch nicht weiß"): among them Spain from 218 to 206 BC, and when each people and town of southern Italy came back to Rome.
+- **What it cannot show yet:** men and marches, people without a banner such as Laelius (the panel names them), and every change no event carries so far. The panel lists the known gaps ("Was die Karte noch nicht weiß"): among them Spain from 218 to 206 BC, and when each people and town of southern Italy came back to Rome.
+
+![Scipio and Hannibal at Locri, 205 BC](evidence/commanders-over-time.jpg)
 
 Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files.
 

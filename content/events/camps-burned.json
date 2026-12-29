@@ -18,6 +18,20 @@
     "place": "africa",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "camps-set-on-fire"
+      ]
+    },
+    {
+      "who": "syphax",
+      "from": [
+        "numidians-think-the-fire-an-accident"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "203",

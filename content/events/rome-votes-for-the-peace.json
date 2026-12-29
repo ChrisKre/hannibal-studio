@@ -1,0 +1,28 @@
+{
+  "title": "Rome votes for the peace",
+  "facts": [
+    "livy-by-the-same-gods",
+    "livy-a-consul-wants-the-glory"
+  ],
+  "who": [
+    "romans",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-speaks-for-the-peace"
+  ],
+  "before": [
+    "carthages-fleet-burned"
+  ],
+  "topics": [
+    "diplomacy",
+    "rome"
+  ]
+}

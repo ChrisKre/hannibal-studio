@@ -1,0 +1,133 @@
+{
+  "about": "Spots for places that no gazetteer and no fact pins down, chosen by the studio so that the map over time can show who stood there: `label` is the German name on the page, `at` is [lon, lat], `why` says how it was chosen. Each is a guess and the page says so; none of them backs a sentence. Places as wide as a country, battlefields whose spot Research still has to judge (Zama, Baecula, Ilipa) and places off the map stay out.",
+  "spots": {
+    "rhone-mouth": {
+      "label": "Rhônemündung",
+      "at": [
+        4.84,
+        43.33
+      ],
+      "why": "Chosen: where today's Rhône reaches the sea, as in the scene of the crossing. The mouth of 218 BC is not drawn."
+    },
+    "rhone-crossing-place": {
+      "label": "Übergang über die Rhône",
+      "at": [
+        4.64,
+        43.7747
+      ],
+      "why": "Reckoned by the studio from 'about four days' march from the sea' (fact rhone-crossing-place): the mark `crossing` in data/map/rhone-crossing.json. No source names the place."
+    },
+    "the-island": {
+      "label": "die „Insel“",
+      "at": [
+        4.87,
+        44.97
+      ],
+      "why": "Chosen: where the Isère meets the Rhône, one of the proposals. Which rivers make the Island is disputed (fact goldsworthy-island-contested)."
+    },
+    "allobroges-heights": {
+      "label": "Höhen der Allobroger",
+      "at": [
+        6.72,
+        45.2
+      ],
+      "why": "Chosen: in the valley of the Arc below the pass, on the one route the studio draws (Col Clapier, data/map/alps.routes.json). The real place is not known and the route is disputed; all stops of the climb share this spot."
+    },
+    "narrow-path": {
+      "label": "der schmale Pfad",
+      "at": [
+        6.72,
+        45.2
+      ],
+      "why": "Chosen: in the valley of the Arc below the pass, on the one route the studio draws (Col Clapier, data/map/alps.routes.json). The real place is not known and the route is disputed; all stops of the climb share this spot."
+    },
+    "allobrogian-town": {
+      "label": "Stadt der Allobroger",
+      "at": [
+        6.72,
+        45.2
+      ],
+      "why": "Chosen: in the valley of the Arc below the pass, on the one route the studio draws (Col Clapier, data/map/alps.routes.json). The real place is not known and the route is disputed; all stops of the climb share this spot."
+    },
+    "white-rock": {
+      "label": "der weiße Fels",
+      "at": [
+        6.72,
+        45.2
+      ],
+      "why": "Chosen: in the valley of the Arc below the pass, on the one route the studio draws (Col Clapier, data/map/alps.routes.json). The real place is not known and the route is disputed; all stops of the climb share this spot."
+    },
+    "the-pass": {
+      "label": "der Pass",
+      "at": [
+        6.92,
+        45.17
+      ],
+      "why": "Chosen: the saddle of the one route the studio draws (Col Clapier, data/map/alps.routes.json). Which pass it was is disputed."
+    },
+    "livy-promontory": {
+      "label": "Vorsprung mit Blick auf Italien",
+      "at": [
+        6.92,
+        45.17
+      ],
+      "why": "Chosen: the saddle of the one route the studio draws (Col Clapier, data/map/alps.routes.json). Which pass it was is disputed."
+    },
+    "taurini-chief-town": {
+      "label": "Hauptort der Tauriner",
+      "at": [
+        7.69,
+        45.07
+      ],
+      "why": "Chosen: at today's Turin. Polybius does not name the town; that it lay there is the usual reading and no fact of the studio yet."
+    },
+    "plain-of-the-po": {
+      "label": "Poebene",
+      "at": [
+        8.7,
+        45.2
+      ],
+      "why": "Chosen: a point in the western plain, between the Taurini and the Ticino. The events only say 'the plain'."
+    },
+    "padus": {
+      "label": "Po",
+      "at": [
+        9.2,
+        45.1
+      ],
+      "why": "Chosen: on the Po near the mouth of the Ticino, west of Placentia. No fact says how far up the river it was."
+    },
+    "trebia": {
+      "label": "Trebia",
+      "at": [
+        9.55,
+        44.98
+      ],
+      "why": "Chosen: on the lower Trebia, west of Placentia. The sources do not pin the camps or the battlefield down."
+    },
+    "marshes": {
+      "label": "Sümpfe Etruriens",
+      "at": [
+        10.95,
+        43.75
+      ],
+      "why": "Chosen: in the plain of the lower Arno. Which marshes of Etruria are meant is disputed."
+    },
+    "lake-trasimene": {
+      "label": "Trasimenischer See",
+      "at": [
+        12.1,
+        43.21
+      ],
+      "why": "Chosen: on the northern shore. Which stretch of the shore saw the battle is disputed."
+    },
+    "salapia": {
+      "label": "Salapia",
+      "at": [
+        15.95,
+        41.4
+      ],
+      "why": "Chosen: on the Apulian coast south of Mount Garganus. The gazetteer has no spot under that name."
+    }
+  }
+}

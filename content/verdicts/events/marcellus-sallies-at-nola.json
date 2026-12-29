@@ -1,8 +1,8 @@
 {
   "event": "marcellus-sallies-at-nola",
-  "hash": "c6676175b3a3b63ed36ae274c88318f17603f41fe0adfe21a49e08ad50edb486",
+  "hash": "04ceca6e47c17a0a8758760d494e92a1d26aa2fe460f4fb6fb33da666c4d5ca1",
   "verdict": "supported",
-  "reason": "Livy 23.16 places the sudden sortie by Marcellus through the gates at Nola against Hannibal; nothing contradicts the guessed year 216.",
+  "reason": "Livy 23.16 has Marcellus order the sudden sortie through Nola's gates while Hannibal stands with his battle line outside; the guessed 216 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

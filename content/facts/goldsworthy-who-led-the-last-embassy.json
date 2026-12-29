@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the leader of the embassy that declared war at Carthage was more likely Marcus Fabius Buteo, a former censor, than Quintus Fabius Maximus, whom Livy's account is taken to mean",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p145"
+    }
+  ],
+  "hook": "Which Fabius carried war in the folds of his toga?",
+  "status": "compared",
+  "compared": {
+    "hash": "014d762089937b83836c9a0340ad4bcf22a81ab04eefc0a02c6b236df07aa543"
+  }
+}

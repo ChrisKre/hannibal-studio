@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the figures reported for Roman losses at sea between 255 and 249 come to 550 ships and more than two hundred thousand men, and that the census of 247 counted fifty thousand fewer male citizens than the last one before the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.2"
+    }
+  ],
+  "hook": "Rome counts its citizens, and fifty thousand are missing",
+  "status": "compared",
+  "compared": {
+    "hash": "ca6cdfc5667aeeccce33a4b70c17316f5ac2c070957d1fd16212ccdc1e07c9b7"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "publius-scipio-joins-gnaeus",
-  "hash": "8b3b8d42b7680017ce1699e95a8036093c663465dfe640a7602711414a032e22",
+  "hash": "7e993dcc9666d44f46c52114ec0a6a1781748dabdaaa11f6d59980a5b9c85d3c",
   "verdict": "supported",
-  "reason": "Livy 22.22.3 and Polybius 3.97.4 have Publius joining his brother in Spain, and nothing contradicts the guessed 217.",
+  "reason": "Livy 22.22 [1]-[3] and Polybius 3.97 [4] both have Publius himself reach Spain and unite with Gnaeus there, so both men are rightly listed as present; the year 217 is marked guessed and nothing in the passages contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-21"
+  "date": "2026-12-28"
 }

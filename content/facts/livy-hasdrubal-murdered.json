@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says a barbarian openly killed Hasdrubal out of anger because his master had been put to death; seized and torn under torture, he kept a face as if he had got away, and joy so overcame his pain that he seemed to laugh",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-2",
+      "words": "barbarus eum quidam palam ob iram interfecti ab eo domini obtruncavit"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "haud alio quam si evasisset vultu"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "superante laetitia dolores ridentis etiam speciem praebuerit"
+    }
+  ],
+  "hook": "Under torture the murderer looks as if he were laughing",
+  "status": "compared",
+  "compared": {
+    "hash": "903bfd4cdd04b17351a213b6a24314e28a9a364005415789842c77812ffa7fce"
+  }
+}

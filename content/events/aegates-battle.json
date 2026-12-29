@@ -1,0 +1,24 @@
+{
+  "title": "Rome's new fleet beats the Carthaginians off Sicily",
+  "facts": [
+    "polybius-citizens-pay-for-a-fleet",
+    "polybius-aegates"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "241",
+      "to": "241",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "roman-fleets-lost-249"
+  ],
+  "before": [
+    "peace-of-241"
+  ]
+}

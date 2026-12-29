@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal laughs while Carthage weeps over the money",
+  "facts": [
+    "livy-hannibal-laughs",
+    "hoyos-the-laugh-is-probably-invented"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthages-fleet-burned"
+  ],
+  "topics": [
+    "treaty"
+  ]
+}

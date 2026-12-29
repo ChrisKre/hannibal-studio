@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says Hannibal, set upon by the Carpesii and their neighbours on his way home, put the river Tagus between himself and them; when they tried to cross, his cavalry met them in the water and about forty elephants on the bank, and then he crossed back and routed more than a hundred thousand men",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "being set upon by the Carpesii"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "until he had put the Tagus between himself and the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "the elephants, of which he had about forty"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "marched up and down along the brink of the river"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "killed in the river itself by the cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "recrossing the river, attacked and put to flight their whole army, to the number of more than a hundred thousand men"
+    }
+  ],
+  "hook": "Hannibal lets the river fight for him",
+  "status": "compared",
+  "compared": {
+    "hash": "7ded9a11432a59b8ab3e20f723a168448059585cddd80c8a43f8c6b450ba2763"
+  }
+}

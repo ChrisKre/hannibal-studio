@@ -1,13 +1,15 @@
 /**
  * The small men of the campaign map (#417): one for 250, each on a way of his own; nobody jumps, nobody stands in the
- * sea; the same second gives the same men; a leader's portrait goes with them.
+ * sea; the same second gives the same men; a leader's banner goes with them.
  */
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import { test } from "node:test";
+import style from "../data/block-style.json" with { type: "json" };
 import type { Footing } from "../src/scene/block-ground.ts";
 import { marching, notInBlocks, planAt } from "../src/scene/blocks.ts";
 import type { Men } from "../src/scene/counts.ts";
-import { closedAt, outline } from "../src/scene/host.ts";
+import { closedAt, COMMANDERS, outline } from "../src/scene/host.ts";
 import { type Group, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const WIDE = 1e6;
@@ -100,11 +102,11 @@ test("Men on the map: an army walks loose unless said, and changes over some sec
   assert.ok(broad(13, both[1]!) < 0.6 * broad(13, both[0]!));
 });
 
-test("Leaders: the portrait goes with the army, large, small or not at all, with the men's number", () => {
+test("Leaders: the banner goes with the army, large, small or not at all, with the men's number", () => {
   const s = army(LOSE, { leader: { person: "hannibal", keys: [{ at: "a +5", show: "small" }, { at: "a +25", show: "hidden" }] } });
   const at = (t: number) => planAt(s, open, t).leaders[0];
-  assert.deepEqual([at(2)!.name, at(2)!.number, Math.round(at(2)!.side)], ["Hannibal", "46.000 Mann", 100000]);
-  assert.deepEqual([Math.round(at(10)!.side), at(15)!.number], [62000, "35.000 Mann"]);
+  assert.deepEqual([at(2)!.name, at(2)!.number, Math.round(at(2)!.side)], ["Hannibal", "46.000 Mann", 58000]);
+  assert.deepEqual([Math.round(at(10)!.side), at(15)!.number], [34000, "35.000 Mann"]);
   assert.equal(at(27), undefined);
   assert.equal(at(12)!.x, momentOf(s, 12).marks[0]!.x);
   const box = outline(men(s, 2), at(2)!)!;
@@ -114,9 +116,21 @@ test("Leaders: the portrait goes with the army, large, small or not at all, with
   assert.equal(planAt(resolve({ ...f, troops: [] }, script, null), open, 2).leaders.length, 1);
 });
 
+test("Leaders: the banner moves only while the army goes, and one nobody has drawn yet leads by a letter", () => {
+  const s = army(MEN, { element: "counter.foot", side: "rome", leader: { person: "fabius", number: false } });
+  const at = (t: number) => planAt(s, open, t).leaders[0]!;
+  assert.deepEqual([at(1).go, at(28).go, at(2).name, at(2).number], [0, 0, "Fabius", ""]);
+  assert.ok(at(13).go > 0.5);
+  for (const [who, { side }] of Object.entries(COMMANDERS)) {
+    assert.ok(existsSync(new URL(`../data/portraits/${who}-banner.webp`, import.meta.url)), `${who} has no cloth: python3 scratch/blocks/portrait.py ${who}`);
+    assert.ok(existsSync(new URL(`../content/entities/${who}.json`, import.meta.url)), `${who} is no entity`);
+    assert.ok(Object.hasOwn(style.banner.cloth, side), `${who}: no cloth for the side ${side}`);
+  }
+});
+
 test("Armies: what cannot be read is refused", () => {
   const no = (more: Partial<Group>, why: RegExp, m: Men[] = MEN) => assert.throws(() => army(m, more), why);
-  no({ leader: { person: "nobody" } }, /no portrait of "nobody"/);
+  no({ leader: { person: "nobody" } }, /no banner of "nobody"/);
   no({ leader: { person: "publius-scipio" } }, /on side "rome"/);
   no({ leader: { person: "hannibal", keys: [{ at: "a", show: "huge" as "large" }] } }, /cannot be "huge"/);
   no({ orders: [{ at: "a", order: "neat" as "loose" }] }, /no order "neat"/);

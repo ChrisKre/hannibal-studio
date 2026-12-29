@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-flees-carthage",
+  "hash": "48dcc7dbded4cf444847cb73218da766c4618a0b41e6f1457f0e079c14d33ee4",
+  "verdict": "supported",
+  "reason": "Livy 33.47 [6]-[8] gives the pretext, Hannibal's insight, the forum and the gate at dusk with two unknowing attendants; 33.48 [1] gives the night ride, the castle between Acholla and Thapsus and the waiting ship.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

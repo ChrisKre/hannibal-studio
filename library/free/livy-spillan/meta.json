@@ -1,6 +1,6 @@
 {
   "author": "Livy",
-  "title": "History of Rome, Books 21–30 and 39 (passages)",
+  "title": "History of Rome, Books 21–30, 33–37 and 39 (passages)",
   "translator": "D. Spillan and Cyrus Edmonds",
   "edition": "History of Rome by Titus Livius, Bohn's Classical Library, Henry G. Bohn, London: books 9–26 by D. Spillan and Cyrus Edmonds (vol. 2, 1849); books 27–36 by Cyrus Edmonds (vol. 3, 1850); books 37–45 by William A. McDevitte (vol. 4, 1850). Perseus Digital Library, canonical-latinLit phi0914.phi001.perseus-eng2",
   "language": "en",
@@ -560,6 +560,48 @@
         "chapters": [
           1,
           2
+        ]
+      },
+      {
+        "book": 33,
+        "chapters": [
+          45,
+          49
+        ]
+      },
+      {
+        "book": 34,
+        "chapters": [
+          60,
+          62
+        ]
+      },
+      {
+        "book": 35,
+        "chapters": [
+          14,
+          14
+        ]
+      },
+      {
+        "book": 35,
+        "chapters": [
+          19,
+          19
+        ]
+      },
+      {
+        "book": 36,
+        "chapters": [
+          7,
+          7
+        ]
+      },
+      {
+        "book": 37,
+        "chapters": [
+          23,
+          24
         ]
       }
     ]

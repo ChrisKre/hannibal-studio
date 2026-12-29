@@ -1,0 +1,20 @@
+{
+  "claim": "Goldsworthy thinks Scipio may have shown the spies his camp to make Hannibal believe Masinissa had not come yet; Hoyos calls it a stratagem in Hannibal's own style, meant to turn the king's men into an unpleasant surprise",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p301"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p300"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.6"
+    }
+  ],
+  "hook": "The tour of Scipio's camp may have been a trick",
+  "status": "compared",
+  "compared": {
+    "hash": "4c958b23f7af7c51b95f43f6511c811145a7ae8bdbf12b66580d0b520baa3be5"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hamilcar rejected one Roman demand, that his men hand over their weapons and all deserters: he was making peace, he said, not surrendering; Lutatius did not press the point",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.5"
+    }
+  ],
+  "hook": "Making peace, not surrendering: Hamilcar's men keep their weapons",
+  "status": "compared",
+  "compared": {
+    "hash": "8745fa43b4536c43d16b4fe98b51c0219096d9c4abd00d37052eb06050b5cd9d"
+  }
+}

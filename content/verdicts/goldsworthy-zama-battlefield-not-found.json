@@ -1,0 +1,8 @@
+{
+  "fact": "goldsworthy-zama-battlefield-not-found",
+  "hash": "138c58270166a6ea83656305b7ca9c71e5c97a361fe64534d895d20a731aa66d",
+  "verdict": "supported",
+  "reason": "Goldsworthy p301-302 says the site cannot be fixed securely, but that it plainly lay west of Zama.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

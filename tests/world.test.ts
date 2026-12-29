@@ -7,9 +7,9 @@ import { dirname, join, resolve } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { readFileSync } from "node:fs";
-import { readWorld } from "../src/check/world.ts";
+import { readSpots, readWorld } from "../src/check/world.ts";
 import type { RealmFile } from "../src/map/realms.ts";
-import { type Change, changeProblems, historyOf, introducedAt, looksAt, stateAfter, stateInYear, type World } from "../src/map/world.ts";
+import { type Change, changeProblems, historyOf, introducedAt, looksAt, seenAt, standsAt, stateAfter, stateInYear, type World } from "../src/map/world.ts";
 import { between, type Realms } from "../src/scene/block-map.ts";
 import { startStudio } from "../src/studio/serve.ts";
 import { noteLines, readNotes, writeNotes } from "../src/studio/notes.ts";
@@ -133,4 +133,34 @@ test("Notes: the studio saves them and hands them in on a branch of their own, t
   assert.match(git("show", `${sent!.branch}:content/notes/map~campaign.json`), /"state": "sent"/);
   assert.equal(git("rev-parse", "--abbrev-ref", "HEAD"), "main");
   assert.equal(git("diff", "--cached", "--name-only"), "");
+});
+
+test("World: a commander stands at the place of the last event that has him there; without a place or a word nothing changes", () => {
+  const seen: World = { places: {}, steps: [
+    { ...step("a", "218", undefined, "town"), there: [{ who: "one", from: ["f"] }, { who: "two", from: ["f"] }] },
+    { ...step("b", "218", undefined, "port"), there: [{ who: "one", from: ["g"] }] },
+    { ...step("c", "217", undefined, "port"), there: [] },
+    { ...step("d", "216"), there: [{ who: "two", from: ["f"] }] },
+    step("e", "215", undefined, "town"),
+  ] };
+  assert.deepEqual(seenAt(seen, -1), {});
+  assert.deepEqual(seenAt(seen, 0).one, { event: "a", index: 0, place: "town", facts: ["f"] });
+  const last = seenAt(seen, 4);
+  assert.deepEqual([last.one!.place, last.one!.facts, last.two!.event], ["port", ["g"], "a"]);
+});
+
+test("World: a chosen spot says why it is there, and gives way to a site of the gazetteer", () => {
+  const w = readWorld(ROOT);
+  for (const [id, x] of Object.entries(readSpots(ROOT))) {
+    assert.ok(w.places[id]?.guess && x.why && x.label, id);
+    assert.deepEqual(w.places[id]!.at, x.at);
+  }
+  assert.ok(w.places.cannae!.at && !w.places.cannae!.guess);
+});
+
+test("World: who is not seen again for years, or ever, leaves the map after his event", () => {
+  const at = (id: string, year: string | null, ...who: string[]) => ({ ...step(id, year, undefined, "town"), there: who.map((x) => ({ who: x, from: ["f"] })) });
+  const w: World = { places: {}, steps: [at("a", "218", "falls", "soon", "late"), at("b", null, "soon"), at("c", "215", "soon"), at("d", "214", "late")] };
+  assert.deepEqual([0, 1, 2, 3].map((i) => Object.keys(standsAt(w, i)).sort()), [["falls", "late", "soon"], ["soon"], ["soon"], ["late"]]);
+  assert.ok(seenAt(w, 3).falls, "the panel still knows him");
 });

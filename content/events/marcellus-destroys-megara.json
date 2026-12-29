@@ -1,0 +1,34 @@
+{
+  "title": "Marcellus takes and destroys Megara in Sicily",
+  "facts": [
+    "livy-marcellus-destroys-megara"
+  ],
+  "who": [
+    "marcellus"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "livy-marcellus-destroys-megara"
+    ]
+  },
+  "there": [
+    {
+      "who": "marcellus",
+      "from": [
+        "livy-marcellus-destroys-megara"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "syracuse-turns-on-rome"
+  ]
+}

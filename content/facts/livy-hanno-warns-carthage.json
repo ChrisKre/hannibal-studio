@@ -1,0 +1,35 @@
+{
+  "claim": "Livy has Hanno, an enemy of Hannibal's father, speak alone against the rest of the senate of Carthage: the ruins of Saguntum would fall on their own heads, and Hannibal should be handed over; almost the whole senate was on Hannibal's side, and it answered that Saguntum had begun the war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-21-10",
+      "words": "Hanno alone, in opposition to the rest of the senate, pleaded the cause of the treaty"
+    },
+    {
+      "source": "livy-spillan-21-10",
+      "words": "The ruins of Saguntum (oh that I may prove a false prophet!) will fall on our heads"
+    },
+    {
+      "source": "livy-spillan-21-10",
+      "words": "on ac- count of my enmity with his father"
+    },
+    {
+      "source": "livy-spillan-21-10",
+      "words": "to deliver up Hannibal himself"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "adeo prope omnis senatus Hannibalis erat"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "bellum ortum ab Saguntinis non ab Hannibale esse"
+    }
+  ],
+  "hook": "One man in Carthage speaks against Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "8dd1e95aabcd8d43e884ee49544267dd11c6c213e3cd5651f8cd0909b2812336"
+  }
+}

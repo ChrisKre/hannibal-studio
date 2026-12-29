@@ -1,0 +1,28 @@
+{
+  "title": "No help from Rome reaches Saguntum",
+  "facts": [
+    "hoyos-senate-deadlocked",
+    "goldsworthy-why-rome-was-slow",
+    "hoyos-rome-missed-a-chance",
+    "goldsworthy-carthage-had-always-backed-down"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-siege"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

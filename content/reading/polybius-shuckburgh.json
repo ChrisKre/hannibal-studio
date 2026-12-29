@@ -1256,6 +1256,533 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.3": {
+      "date": "2026-12-29",
+      "hash": "0747ee352e2edcd6d9dd7f5eb4a67f84416abdb331559f42291874b299d7d832",
+      "facts": [
+        "polybius-war-on-every-side"
+      ],
+      "covered": [],
+      "note": "In Greek editions with other numbers this is 8.1; that Greek passage is not in the library, so the fact rests on Shuckburgh alone."
+    },
+    "8.4": {
+      "date": "2026-12-29",
+      "hash": "f62a2ded057dde0520c3734f74ccab9739a33a0e6ba00c043cfe654d84173518",
+      "facts": [],
+      "covered": [],
+      "note": "On why a general history is needed; nothing about the war itself, no fact."
+    },
+    "8.24": {
+      "date": "2026-12-29",
+      "hash": "c00b219ded44eb76f150d2636bcc7acf11b469af550ad31a83d638c2f8ea11ab",
+      "facts": [],
+      "covered": [],
+      "note": "Cavarus, king of the Gauls in Thrace: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "8.25": {
+      "date": "2026-12-29",
+      "hash": "5957438f7cf1f4540146e9798f8d9b48a8ddeda1a6703a5fdec3fb079034eaa7",
+      "facts": [],
+      "covered": [],
+      "note": "Antiochus at Armosata: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "15.17": {
+      "date": "2026-12-28",
+      "hash": "e127f8b52b21ac04e7c421149fbcc9c809b4714e5b4eac96eeb3eb3756313d45",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.18": {
+      "date": "2026-12-28",
+      "hash": "140670c6a3e37dde009cd882439f69f6777d318b4e674300709f95bfbd1420a2",
+      "facts": [
+        "polybius-carthage-keeps-its-laws",
+        "polybius-masinissas-claim-in-the-peace"
+      ],
+      "covered": [
+        "peace-terms-201"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.19": {
+      "date": "2026-12-28",
+      "hash": "2696b4db64954c81dd12c6b1a22a27c1503ab0d45d832f63bfb91c1b2c68f422",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.14": {
+      "date": "2026-12-28",
+      "hash": "2ebd61b6e20a1d5254e0140a14986029156e299f58a8eb627b2f194c1fc0f613",
+      "facts": [
+        "polybius-hannibal-spared-saguntum-at-first"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.15": {
+      "date": "2026-12-28",
+      "hash": "3e756e4890a7b3245a07216cf858d33a85eb6294a82649909a3a14785f7cbea4",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "new-carthage-the-capital",
+        "saguntines-wronged-carthages-subjects",
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.16": {
+      "date": "2026-12-28",
+      "hash": "040980da702345d2d0e4da575d745c36e0fa040e31035c9d0b326b64089964b0",
+      "facts": [
+        "polybius-rome-looks-to-illyria"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.17": {
+      "date": "2026-12-28",
+      "hash": "0a3a5f7be35d0c2ee69bba3f845826d98f14d7c1b8313e4999d6a5292a9f5fda",
+      "facts": [
+        "polybius-hannibal-digs-with-his-men",
+        "polybius-hannibals-reasons-for-saguntum",
+        "polybius-saguntum-booty",
+        "polybius-saguntum-place-and-soil",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "saguntum-besieged",
+        "saguntum-taken-eighth-month"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.20": {
+      "date": "2026-12-28",
+      "hash": "5e34f869e24a9b9a3dca590a89239152438d28e43fe54afff841654de99d9977",
+      "facts": [
+        "senate-debate-after-saguntum-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.21": {
+      "date": "2026-12-28",
+      "hash": "02d61c00594c8bcc087c981a499ea74a44755bce2ee02e858aa57da78b23e415",
+      "facts": [
+        "polybius-carthage-pleads-the-treaty"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.8": {
+      "date": "2026-12-28",
+      "hash": "56fe72e35a66b0b3f055fbf8f4703d19e4e04538911aef92f2a9e0f4c39fff90",
+      "facts": [
+        "polybius-against-fabius-on-hannibals-war"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.9": {
+      "date": "2026-12-28",
+      "hash": "cc5f194dc36f002c96f24a18d24ebefca59423b3153d35b6e12a884de7479123",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.10": {
+      "date": "2026-12-28",
+      "hash": "8942fe328f9ea38d776d78c2f1f83e029a6b5d5f9acd2cfb258d52b832a2eb01",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.12": {
+      "date": "2026-12-28",
+      "hash": "6edd9a35b5882b1bdce74126027d4e0b0d0f4eb8380f8682330a20285321eba1",
+      "facts": [
+        "polybius-hamilcar-inspired-hatred"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.24": {
+      "date": "2026-12-28",
+      "hash": "3a589fe8fd0d159809fc726129ff1960364373d3d82d5ce29ad5c0f719dfd0d2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.27": {
+      "date": "2026-12-28",
+      "hash": "55c64ef344c208236157757103c40b17f72461f540d78906307378541618a365",
+      "facts": [],
+      "covered": [
+        "ebro-treaty-polybius",
+        "sardinia-given-up"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.28": {
+      "date": "2026-12-28",
+      "hash": "f335284bfa6a22680d0118a0635c9695ae2fb0b9f303b2634bcef5f9f71d16c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.29": {
+      "date": "2026-12-28",
+      "hash": "281af4c005cf4e82ae942e3b307e5b3fe15ebd308b69fbd388093aad5d2e0613",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.30": {
+      "date": "2026-12-28",
+      "hash": "2d9badf1cc12fcc4ca85fe542439d44b1a838936ed1ba6501427ef286a783eab",
+      "facts": [
+        "polybius-who-is-to-blame"
+      ],
+      "covered": [
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.1": {
+      "date": "2026-12-28",
+      "hash": "78427b753c1d3b7b9b564df84833ac56c0b0ba6b12eb37be8e8dda707e9029c7",
+      "facts": [
+        "hamilcars-death-disputed",
+        "polybius-hamilcar-crosses-with-his-son",
+        "polybius-hamilcar-dies-fighting"
+      ],
+      "covered": [
+        "hamilcar-made-iberians-subjects",
+        "rome-holds-sicily-but-hieros-part",
+        "rome-settled-italy-first"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.13": {
+      "date": "2026-12-28",
+      "hash": "8efe393d01efe2764883ab0509ab0518269e226404b7aac39c2453d755af82f5",
+      "facts": [
+        "polybius-new-carthage-worries-rome"
+      ],
+      "covered": [
+        "ebro-treaty-polybius"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.36": {
+      "date": "2026-12-28",
+      "hash": "cf89a9873607d8a8ec385387e8e3f235d855e9cf5ecf6719d0fd7b5bf5640845",
+      "facts": [
+        "hasdrubals-murder-told-two-ways"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.11": {
+      "date": "2026-12-28",
+      "hash": "04562c4bc3053e267546f57db15328ba0548b21b91f668711c82c6088b690de6",
+      "facts": [],
+      "covered": [
+        "oath-at-the-altar"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.13": {
+      "date": "2026-12-28",
+      "hash": "b87138afe7f258a29c82e64d303b06e68a467d347e450e8447fefa5a36219959",
+      "facts": [
+        "polybius-hannibal-takes-althaea"
+      ],
+      "covered": [
+        "army-elects-hannibal",
+        "carthage-held-most-of-iberia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.20": {
+      "date": "2026-12-29",
+      "hash": "f50248d5106803a296c92e43ebe1aa3ac50046dedbef942bc852b46bddc8d76f",
+      "facts": [
+        "polybius-rome-copies-a-stranded-ship",
+        "polybius-rome-wants-all-of-sicily"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.21": {
+      "date": "2026-12-29",
+      "hash": "d1a3806d95497cd15bf64c91ba586571a264b47794a1f15851c23fc30d089b31",
+      "facts": [
+        "polybius-rowers-learn-on-dry-land"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.22": {
+      "date": "2026-12-29",
+      "hash": "179e453c446571aeb3159f4aaa441b28457bbf4353159d2b99ea4b52a5f20aec",
+      "facts": [
+        "polybius-the-crow"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.23": {
+      "date": "2026-12-29",
+      "hash": "cba28e8d4dbd55717f4311e68d147affb9735f08c7def91c178fe3fff97f0933",
+      "facts": [
+        "polybius-mylae"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.25": {
+      "date": "2026-12-29",
+      "hash": "53f0caf60dbeae4d4ea070fa443ffc106e692c4784fad7b67725a476dc01d7be",
+      "facts": [
+        "polybius-ecnomus-numbers"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.26": {
+      "date": "2026-12-29",
+      "hash": "5301c6010a1691c83df3eea899e0d3e77aaaa568faf4173855e0a4429845e1f0",
+      "facts": [
+        "polybius-ecnomus-numbers"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.27": {
+      "date": "2026-12-29",
+      "hash": "9a135e366415bf8ec30404f31f937253aa76c9da402099cd2f8d0c3e29a5e564",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.28": {
+      "date": "2026-12-29",
+      "hash": "64aec34fd183544b6855ba62f7c823d4fb2b65a004f4049637a477b73670881c",
+      "facts": [
+        "polybius-ecnomus-won"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.29": {
+      "date": "2026-12-29",
+      "hash": "f5b80e314ef93b2357ee1abd9c472240158eb92764ceda0ffbb0e90eb8cd942c",
+      "facts": [
+        "polybius-regulus-at-the-gates"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.30": {
+      "date": "2026-12-29",
+      "hash": "b25eb4069dcba4c0ed90ff6e157a70011e84503c4ff6e0b93b8519e73365854b",
+      "facts": [
+        "polybius-regulus-at-the-gates"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.32": {
+      "date": "2026-12-29",
+      "hash": "83684057916ad3d429129b4ba4307b1a4f688960ee51d251d3bacb8be7147f97",
+      "facts": [
+        "polybius-regulus-captured",
+        "polybius-xanthippus-takes-over"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.33": {
+      "date": "2026-12-29",
+      "hash": "f997343148c26632b1849c4e9113b34f3c3f392f88a215f2e8652742c1372f8f",
+      "facts": [
+        "polybius-regulus-captured"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.34": {
+      "date": "2026-12-29",
+      "hash": "2119426b6411d1efb5f9a8975c7e49622464ee0615b78d4868cd19737723ea4a",
+      "facts": [
+        "polybius-regulus-captured"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.36": {
+      "date": "2026-12-29",
+      "hash": "741f6d9d8ad22c9f1eaf083dee334863dfc1621cbcd3a344e1390528ee58e15d",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.37": {
+      "date": "2026-12-29",
+      "hash": "336371fb02530ca6739a54b4c97ec1c15c4458e1d41ab4e03da63f04ca90d8ac",
+      "facts": [
+        "polybius-storm-off-camarina"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.49": {
+      "date": "2026-12-29",
+      "hash": "7e2b66cbf31da44ab6a76c1a098e0ce3733e24c0a14819ed07428ee00cd1f021",
+      "facts": [
+        "polybius-drepana"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.50": {
+      "date": "2026-12-29",
+      "hash": "a434181fd863687086851d802760f77fad7e421debb59c0144b9017bfbcd4b7f",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.51": {
+      "date": "2026-12-29",
+      "hash": "ce57a0a558575192c203e6bbd10b3a0074bac4b02fcb757acf20ec267dc917d3",
+      "facts": [
+        "polybius-drepana"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.54": {
+      "date": "2026-12-29",
+      "hash": "5c7f51f9cbc77a41e7873c259c1f8e8bebdbc57632ad0c2607aca9d765eb9d13",
+      "facts": [
+        "polybius-carthalo-sees-the-storm-coming"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.56": {
+      "date": "2026-12-29",
+      "hash": "3b75b0636932c6d8b22f01a0ddd2916c0f716209eb3bb3e1026fad0f4431a815",
+      "facts": [
+        "polybius-hamilcar-on-the-mountain"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.57": {
+      "date": "2026-12-29",
+      "hash": "d68856a43390ddbafcb60377ba8170619e7d90e00c922da5a821ecdd445f56f1",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.58": {
+      "date": "2026-12-29",
+      "hash": "1cc68b0639d9d8c5cb8cbfe87e05b2b4ab0649dc4587250abd1ef6537dba8712",
+      "facts": [
+        "polybius-hamilcar-at-eryx"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.59": {
+      "date": "2026-12-29",
+      "hash": "10b81c6f59fc5410f90ebe2745ae82966103b59c0518cccb34d1243e082ad4ad",
+      "facts": [
+        "polybius-citizens-pay-for-a-fleet"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.60": {
+      "date": "2026-12-29",
+      "hash": "c359e449216a414d5416857843676226e64194294d36a0adcda6aa66957fbbf5",
+      "facts": [
+        "polybius-aegates"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.61": {
+      "date": "2026-12-29",
+      "hash": "edf80819dcd9c95ca423cb5f8770ee8e419bd6b95a0bbf1c021ac60393526581",
+      "facts": [
+        "polybius-aegates"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.64": {
+      "date": "2026-12-29",
+      "hash": "09fbb9ae4e526705abfdb962032c61318a2e78644d1712661ab1c895b88db09a",
+      "facts": [
+        "best-general-of-the-first-war"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.10": {
+      "date": "2026-12-29",
+      "hash": "b63848146f005e748c04a8305358dc2359ee7f7b4fd1143c765cd37ccbeb6c98",
+      "facts": [
+        "polybius-mamertines-call-for-two-helpers",
+        "polybius-rome-fears-a-bridge-to-italy"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.11": {
+      "date": "2026-12-29",
+      "hash": "247428e7c53473042b1242147c0a44ab713959d071b0c41c0599128b43669351",
+      "facts": [
+        "polybius-people-vote-for-messana"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.62": {
+      "date": "2026-12-29",
+      "hash": "7bcd4327241f653f8422294eda93fd1250e93365557e64df035e09592a2cf163",
+      "facts": [
+        "polybius-hamilcar-has-to-make-peace",
+        "polybius-rome-makes-the-peace-harder"
+      ],
+      "covered": [
+        "peace-of-lutatius-sicily"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.63": {
+      "date": "2026-12-29",
+      "hash": "d554434423cf61146e6397ebb26d45b85909febbe552d72a7b73b0e514592701",
+      "facts": [
+        "polybius-rome-makes-the-peace-harder",
+        "polybius-seven-hundred-ships-lost"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

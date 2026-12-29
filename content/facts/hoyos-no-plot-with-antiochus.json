@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos holds the charge that Hannibal was plotting a war with King Antiochus while in office to be a lie: he fled to Syria without knowing that the king had already left, and nothing sound shows that Antiochus wanted a war with Rome in those years",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c15.5"
+    }
+  ],
+  "hook": "Was Hannibal really plotting with the king? Hoyos says no",
+  "status": "compared",
+  "compared": {
+    "hash": "da2aaddac031cf65677439bcccdb2496c09b7b4c3036e3605de2985a21377662"
+  }
+}

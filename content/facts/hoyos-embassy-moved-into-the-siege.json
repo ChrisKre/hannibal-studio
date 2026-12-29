@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos holds that only Polybius has the persuasive version of the Roman embassy, late in 220 at New Carthage; he thinks Roman tradition moved it into the siege of Saguntum so that Rome should not seem to have left the town alone",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.3"
+    }
+  ],
+  "hook": "Did later Romans move an embassy to look better?",
+  "status": "compared",
+  "compared": {
+    "hash": "86661be909b881de362c03d224c6979ea24053d75b6be2d73c4e96e01af4606d"
+  }
+}

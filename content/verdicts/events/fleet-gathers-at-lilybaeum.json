@@ -1,8 +1,8 @@
 {
   "event": "fleet-gathers-at-lilybaeum",
-  "hash": "db03b5462b8bc6badac2998a238d696177c548aaa62d812b182c46fafafa9794",
+  "hash": "dc6a291110125af5c2d68114424ec8a61abffbaa988b293a6da8f0554fddeb59",
   "verdict": "supported",
-  "reason": "Livy 29.24.7-10 states that the soldiers and ships gathered at Lilybaeum; the guessed 204 fits Goldsworthy p. 288, which puts the invasion in the year after 205.",
+  "reason": "Livy 29.24 has troops and ships assembled at Lilybaeum and Scipio inspecting the men one by one, and 29.25 has him overseeing the boarding; the guessed 204 fits p288.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,8 +1,8 @@
 {
   "event": "rhone-crossing",
-  "hash": "fb0a9551a4adae70400ef0a3aa2d3fe1dd2f04e717a541b6e7bb4adaf1aecbbb",
+  "hash": "332e70aaad3966dc17e7ffcfd4d40d133bb6f04930bfb1b052c00febaef985a9",
   "verdict": "supported",
-  "reason": "Greek 3.42 [1]: the crossing is κατὰ τὴν ἁπλῆν ῥύσιν, about four days' march from the sea; Shuckburgh 3.42 agrees ('where the stream was single'). No time is asserted.",
+  "reason": "Polybius 3.42-43 and Livy 21.27 put Hannibal at the single-stream stretch directing the passage, and Polybius has him fighting on the far side.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-28"
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy names the five older men Rome sent to Carthage before the war: Quintus Fabius, Marcus Livius, Lucius Aemilius, Gaius Licinius and Quintus Baebius; they were to ask whether Hannibal had attacked Saguntum by public decision, and if so to declare war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-21-18",
+      "words": "Quintus Fabius, Marcus Livius, Lucius Aemilius, Caius Licinius, and Quintus Baebius, men of advanced years"
+    },
+    {
+      "source": "livy-spillan-21-18",
+      "words": "if Hannibal had laid siege to Saguntum by public authority"
+    },
+    {
+      "source": "livy-spillan-21-18",
+      "words": "to declare war against the people of Carthage"
+    }
+  ],
+  "hook": "Five older men sail to Carthage with one question",
+  "status": "compared",
+  "compared": {
+    "hash": "0d092446c8c77e01ee6658232e7ca87f714a5c7d3d3b2b865d2205d70c11f687"
+  }
+}

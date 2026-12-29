@@ -1,8 +1,8 @@
 {
   "event": "scipio-waits-in-the-po-valley",
-  "hash": "0f89b6e7b0d1c6e3b8002b0d39d327bded049b6476cd7d96a7d6e64305445fe7",
+  "hash": "7c334572842bfa78d4f31a2fab97ab53464c952259686df0cbdf7d2eef8afa55",
   "verdict": "supported",
-  "reason": "Greek and Paton 3.56 [6] say he took over the praetors' legions and camped in the plain of the Po. No time is claimed.",
+  "reason": "Polybius 3.56 has Scipio take over the praetors' forces, reach the Po plain and camp there himself; Livy 21.32 places that army around the Po.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

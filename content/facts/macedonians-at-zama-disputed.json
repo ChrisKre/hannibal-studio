@@ -18,7 +18,8 @@
   "hook": "Did King Philip's Macedonians fight for Hannibal at Zama?",
   "status": "compared",
   "disputed_by": [
-    "polybius-hannibals-order-at-zama"
+    "polybius-hannibals-order-at-zama",
+    "goldsworthy-macedonians-usually-rejected"
   ],
   "compared": {
     "hash": "b032c93af31ca20f387a952073e114c849533a0af0bf0a3d1f30746d2a9fb6d6"

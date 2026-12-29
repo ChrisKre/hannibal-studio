@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says that Publius and Gnaeus Scipio, when things were going well in Spain, set their hopes on Africa too: they sent three centurions as envoys to Syphax, a king of the Numidians who had suddenly become an enemy of Carthage, to win him as a friend and ally",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-48",
+      "words": "in Africam quoque spem extenderunt"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "Syphax erat rex Numidarum subito Carthaginiensibus hostis factus"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "ad eum centuriones tres legatos miserunt qui cum eo amicitiam societatemque facerent"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "From Spain the Scipios already look for an ally in Africa",
+  "status": "compared",
+  "compared": {
+    "hash": "beb7170cbf8938e45d2ae24ceef8048a464474b4fb9d3e510c8749cc286ccb7c"
+  }
+}

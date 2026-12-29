@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Roman treasury was empty, so leading citizens, alone or two or three together, each paid for a fully fitted quinquereme, to be repaid if things went well; in this way two hundred ships were quickly ready under Gaius Lutatius",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-59",
+      "words": "The treasury was empty"
+    },
+    {
+      "source": "polybius-shuckburgh-1-59",
+      "words": "singly, or by two or three combining, according to their means, to supply a quinquereme fully fitted out, on the understanding that they were to be repaid if the expedition was successful"
+    },
+    {
+      "source": "polybius-shuckburgh-1-59",
+      "words": "a fleet of two hundred quinqueremes were quickly prepared"
+    },
+    {
+      "source": "polybius-shuckburgh-1-59",
+      "words": "Gaius Lutatius was then appointed to the command"
+    }
+  ],
+  "hook": "The treasury is empty, so leading Romans pay for the ships",
+  "status": "compared",
+  "compared": {
+    "hash": "cda2806f923fc7efd40d1405a178d0425752ac902db68f1deb680013e5accfb0"
+  }
+}

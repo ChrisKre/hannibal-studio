@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos sees the clearest sign that Hannibal expected war with Rome in the agents he sent after the fall of Saguntum to the Gauls of the western Alps and northern Italy, to win their consent to his march; he takes this as decisive against the idea that he first aimed only at Spain beyond the Ebro",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.2"
+    }
+  ],
+  "hook": "Before war is declared, his agents are among the Gauls",
+  "status": "compared",
+  "compared": {
+    "hash": "de3870dfb10e63f5dc1ab5f4dc51b9a7d558f51be15406d58200634dc583b604"
+  }
+}

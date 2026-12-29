@@ -1,8 +1,8 @@
 {
   "event": "nero-comes-too-late-at-nola",
-  "hash": "ae079116aa910f24635c73910a9dd538996411fcb540115a228f27b6a062ad55",
+  "hash": "7159322956ab3ae82642c2d31ce1638bbdb40a435dbdbf9a139ddfb48b61532a",
   "verdict": "supported",
-  "reason": "Livy 24.17 [1]-[7]: battle at Nola, Nero not there in time; guessed date uncontradicted.",
+  "reason": "24.17 puts both Marcellus and Hannibal at Nola and has Nero return at sunset without having met the enemy.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

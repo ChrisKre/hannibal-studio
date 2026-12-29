@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Carthage could no longer send supplies to its forces in Sicily and left the whole decision to Hamilcar; when no reasonable hope of saving his troops was left, he yielded and sent envoys to ask for peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-62",
+      "words": "they could not any longer send supplies to their forces in Sicily, because the enemy commanded the sea"
+    },
+    {
+      "source": "polybius-shuckburgh-1-62",
+      "words": "leaving the decision of the whole matter in his hands"
+    },
+    {
+      "source": "polybius-shuckburgh-1-62",
+      "words": "no reasonable expectation was left of saving his troops, he yielded to the inevitable, and sent ambassadors to treat of peace"
+    }
+  ],
+  "hook": "Carthage leaves it to Hamilcar, and Hamilcar gives in",
+  "status": "compared",
+  "compared": {
+    "hash": "835982fa3f48ed83957527a65a9fa44600dc6148494390ad094f65f587a9201b"
+  }
+}

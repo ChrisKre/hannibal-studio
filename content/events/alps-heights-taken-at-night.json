@@ -16,6 +16,14 @@
       "heights-taken-at-night"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "heights-taken-at-night"
+      ]
+    }
+  ],
   "part_of": "alps-crossing",
   "before": [
     "alps-ambush-on-the-path"

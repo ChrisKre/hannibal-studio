@@ -1,0 +1,41 @@
+{
+  "title": "Hamilcar holds out on two mountains in Sicily",
+  "facts": [
+    "polybius-hamilcar-on-the-mountain",
+    "hoyos-barca-means-lightning",
+    "polybius-hamilcar-at-eryx"
+  ],
+  "who": [
+    "hamilcar",
+    "romans"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "polybius-hamilcar-on-the-mountain"
+    ]
+  },
+  "there": [
+    {
+      "who": "hamilcar",
+      "from": [
+        "polybius-hamilcar-on-the-mountain",
+        "polybius-hamilcar-at-eryx"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "247",
+      "to": "241",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "roman-fleets-lost-249"
+  ],
+  "before": [
+    "peace-of-241"
+  ]
+}

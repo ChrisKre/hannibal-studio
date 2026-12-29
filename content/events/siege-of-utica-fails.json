@@ -14,6 +14,14 @@
       "livy-utica-holds-out"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "livy-utica-holds-out"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "204",

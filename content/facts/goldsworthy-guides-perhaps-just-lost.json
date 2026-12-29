@@ -8,6 +8,9 @@
   ],
   "hook": "Betrayed by his guides, or simply lost in the dark?",
   "status": "compared",
+  "disputed_by": [
+    "livy-hasdrubal-lost-at-the-river"
+  ],
   "compared": {
     "hash": "e026f4852172bcfaa4765ed53bba788454b934d7446bf9569d4633f236408d51"
   }

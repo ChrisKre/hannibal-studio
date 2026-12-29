@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Carthage handed over warships, elephants, deserters, runaway slaves and four thousand prisoners; of the deserters the Latins were beheaded and the Romans crucified",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-43",
+      "words": "naves longas, elephantos, perfugas"
+    },
+    {
+      "source": "livy-latin-30-43",
+      "words": "captivorum quattuor milia tradiderunt"
+    },
+    {
+      "source": "livy-latin-30-43",
+      "words": "nominis Latini qui erant securi percussi, Romani in crucem sublati"
+    }
+  ],
+  "hook": "For Romans who changed sides, the peace means the cross",
+  "status": "compared",
+  "compared": {
+    "hash": "d8a0922328fabfd1c6359ff000c04882f254f65dd09320592db48bb22af5d8fd"
+  }
+}

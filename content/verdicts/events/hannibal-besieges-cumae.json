@@ -1,8 +1,8 @@
 {
   "event": "hannibal-besieges-cumae",
-  "hash": "0aa3118795454ea15e70c09cdb636ba3d86be6f546f8db0eaf47ed7fcd72de86",
+  "hash": "bf944e38719f8405d396fb22ec3482af84196bf0afad14d1e21164079de463c0",
   "verdict": "supported",
-  "reason": "23.37 [1]-[10] gives the siege of Cumae, Gracchus's defence and Hannibal's withdrawal without success, and nothing contradicts the guessed year 215.",
+  "reason": "Livy 23.37 has Gracchus defending inside the walls and Hannibal drawing up his line outside, then leaving without success; the same section names Cumae.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -18,6 +18,9 @@
   "when": "203 BC",
   "hook": "When Hannibal sails, his last towns are held more by fear than by loyalty",
   "status": "compared",
+  "disputed_by": [
+    "livy-clampetia-taken-by-force"
+  ],
   "compared": {
     "hash": "6ef8a568b681d1f86cb2954d604ff26390c208f59530181f2d75e7b95c2b3aaf"
   }

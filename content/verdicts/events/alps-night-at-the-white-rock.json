@@ -1,8 +1,8 @@
 {
   "event": "alps-night-at-the-white-rock",
-  "hash": "66ce1b30b2406ae3a3791e5f63adbf5edf0fc73db583228ed76f5a178fb5627c",
+  "hash": "80526d5a226ca5cc6398f8f45667c2b125cf379babb580e717367757b61effc1",
   "verdict": "supported",
-  "reason": "Polybius Greek 3.53 [5] says Hannibal spent the night (νυκτερεῦσαι) at a strong white rock (λευκόπετρον ὀχυρὸν), and Shuckburgh gives 'a certain white rock'. The night is that of the gorge attack, day 8, the day before the summit on day 9 (3.53 [6], [9]).",
+  "reason": "The Greek of 3.53.5 puts Hannibal himself at the white rock overnight, and the summit reached on the ninth day, just after, makes this day 8.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

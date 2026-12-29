@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says that after the fall of Capua only two of its people were found to have deserved well of Rome, both women: Vestia Oppia, who had sacrificed every day for a Roman victory, and Pacula Cluvia, who had once sold her body and had secretly fed the prisoners; the senate gave both their property and freedom back",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-33",
+      "words": "ecqui Campanorum bene meritus de re publica nostra esset"
+    },
+    {
+      "source": "livy-latin-26-33",
+      "words": "duas mulieres conpertum est, Vestiam Oppiam Atellanam Capuae habitantem et Paculam Cluviam, quae quondam quaestum corpore fecisset"
+    },
+    {
+      "source": "livy-latin-26-33",
+      "words": "illam cotidie sacrificasse pro salute et victoria populi Romani, hanc captivis egentibus alimenta clam suppeditasse"
+    },
+    {
+      "source": "livy-latin-26-33",
+      "words": "ceterorum omnium Campanorum eundem erga nos animum quem Carthaginiensium fuisse"
+    },
+    {
+      "source": "livy-latin-26-34",
+      "words": "Oppiae Cluviaeque primum bona ac libertatem restituit"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "In all Capua Rome finds two friends, both of them women",
+  "status": "compared",
+  "compared": {
+    "hash": "1eb45586a2b41c53eabc2f70cf3dd6c895061882cd1ea971d4dc3dd674cd7f33"
+  }
+}

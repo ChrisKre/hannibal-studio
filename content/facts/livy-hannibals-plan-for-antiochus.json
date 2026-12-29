@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal always gave King Antiochus the same advice, to fight Rome in Italy, for if the Romans could use Italy's strength elsewhere no king could match them; he asked for a hundred warships, ten thousand foot and a thousand horse, to sail to Africa first and win over Carthage, or else to raise a war in Italy, while the king waited in Greece",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-34-60",
+      "words": "His opinion was always one and the same, that the war should be carried on in Italy"
+    },
+    {
+      "source": "livy-spillan-34-60",
+      "words": "no king or nation would be able to cope with them"
+    },
+    {
+      "source": "livy-spillan-34-60",
+      "words": "one hundred decked ships, ten thousand foot, and one thousand horse"
+    },
+    {
+      "source": "livy-spillan-34-60",
+      "words": "he would first repair to Africa"
+    },
+    {
+      "source": "livy-spillan-34-60",
+      "words": "keep his army in some part of Greece"
+    }
+  ],
+  "hook": "Give me a hundred ships, Hannibal tells the king",
+  "status": "compared",
+  "compared": {
+    "hash": "f689df94e19784043d8724ee479109ad4a793cee72a78c8757fc90ae41c60745"
+  }
+}

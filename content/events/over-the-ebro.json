@@ -26,6 +26,15 @@
       "army-over-the-pyrenees"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "army-over-the-pyrenees",
+        "livy-three-columns"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218",

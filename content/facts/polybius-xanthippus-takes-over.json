@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says a Spartan named Xanthippus, who had come to Carthage with recruits from Greece, said that the generals and not the Romans were to blame for the defeat and that the army must keep to flat ground; the generals gave their forces into his hands",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "a certain Lacedaemonian named Xanthippus, a man trained in the Spartan discipline"
+    },
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "one of their recruiting agents, who had some time before been despatched to Greece"
+    },
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "not to the superiority of the Romans, but to the unskilfulness of their own commanders"
+    },
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "keep to the flat parts of the country alike in marching, encamping, and giving battle"
+    },
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "put their forces at his command"
+    }
+  ],
+  "hook": "A Spartan recruit tells Carthage's generals what they did wrong",
+  "status": "compared",
+  "compared": {
+    "hash": "a731840e46e6996ae16f3065ae188b2b1295b9b6dfbb92c6d3447e2a1fe89864"
+  }
+}

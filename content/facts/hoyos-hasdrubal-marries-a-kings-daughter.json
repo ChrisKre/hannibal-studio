@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos, from Diodorus, says Hasdrubal married the daughter of an Iberian king and had himself hailed by all the Iberians as general with supreme power",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.2"
+    }
+  ],
+  "hook": "Hasdrubal marries into Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "8e5f006f856ee45745a93ec2dbc730b5a5197743dd6679173f5b6b34953e054a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius says the consul Publius Claudius sailed at midnight to surprise the Carthaginian fleet at Drepana, but Adherbal got his ships out to sea and caught the Romans against the shore; the consul fled with about thirty ships and ninety-three were captured",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-49",
+      "words": "Publius Claudius, the Consul"
+    },
+    {
+      "source": "polybius-shuckburgh-1-49",
+      "words": "sail to the attack of Drepana with the whole squadron"
+    },
+    {
+      "source": "polybius-shuckburgh-1-49",
+      "words": "he set sail about midnight"
+    },
+    {
+      "source": "polybius-shuckburgh-1-51",
+      "words": "they were hemmed in so close to the shore"
+    },
+    {
+      "source": "polybius-shuckburgh-1-51",
+      "words": "Thirty other ships which happened to be near him followed him"
+    },
+    {
+      "source": "polybius-shuckburgh-1-51",
+      "words": "amounted to ninety-three, the Carthaginians captured with their crews"
+    }
+  ],
+  "hook": "The surprise attack on Drepana goes wrong",
+  "status": "compared",
+  "compared": {
+    "hash": "c3f78a12bcd0dc258afdb436de3026cb0638f05d97d0e6eea095f0e1dc8b310f"
+  }
+}

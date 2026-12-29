@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-plans-a-new-war",
+  "hash": "29e60437d6a84a84d33ac01c83ac35fd84878c3aea765579823a9da263bd09c1",
+  "verdict": "supported",
+  "reason": "Livy 34.60-61 gives the plan and Aristo's mission; Hoyos c17.1 is not needed, since c17.2 and Livy contradict nothing in the guessed 194-193.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

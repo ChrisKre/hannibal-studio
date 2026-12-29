@@ -1,8 +1,8 @@
 {
   "event": "through-the-marshes",
-  "hash": "0dfa530712938e499ed88693cc998a442ceb494decd792af7d6bd585a61f9213",
+  "hash": "f286281c0205011a4b1ed67c661770a9d04c3d1d9173d00080cbab7e3f30d629",
   "verdict": "supported",
-  "reason": "Polybius 3.78-79 and Livy 22.2 describe the marshes on the way into Etruria and the lost eye; the guessed spring date fits Livy 22.2 [10] and p184.",
+  "reason": "Polybius 3.79 and Livy 22.2 have Hannibal himself cross the flooded Arno marsh on the one surviving elephant and lose the use of an eye; the guessed spring date fits.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

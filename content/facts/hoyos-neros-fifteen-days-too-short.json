@@ -8,6 +8,9 @@
   ],
   "hook": "There and back in fifteen days? Hardly believable",
   "status": "compared",
+  "disputed_by": [
+    "livy-nero-back-in-six-days"
+  ],
   "compared": {
     "hash": "c4273c10ddd016914bac8815ab584b49c37bd5f439ae23a3d09108889193a95d"
   }

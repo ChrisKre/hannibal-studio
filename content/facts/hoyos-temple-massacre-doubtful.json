@@ -8,6 +8,9 @@
   ],
   "hook": "Did Hannibal kill his own men, or his horses?",
   "status": "compared",
+  "disputed_by": [
+    "livy-killing-at-the-temple-of-juno-lacinia"
+  ],
   "compared": {
     "hash": "870ab39c180b12fe867552a84f9273036668b5558b4e199602d189c0a4111063"
   }

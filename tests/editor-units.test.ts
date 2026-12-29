@@ -212,8 +212,17 @@ test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar
     await look?.();
     await p.mouse("mouseReleased", from.x + dx, from.y + dy);
   };
+  /** The next picture, with its handles: until then the ones of the picture before still stand there. */
+  const drawn = () => p.value("new Promise((ok) => requestAnimationFrame(() => ok(true)))");
   /** The change is in the file, and the page shows it. */
-  const seen = (what: string, f: () => boolean) => p.until(what, async () => f() && (await p.value<boolean>(`JSON.stringify(studio.scene().file.battles) === ${JSON.stringify(JSON.stringify(now().battles))} && !document.querySelector("[data-subject=work]")`)));
+  const seen = async (what: string, f: () => boolean) => {
+    await p.until(what, async () => f() && (await p.value<boolean>(`JSON.stringify(studio.scene().file.battles) === ${JSON.stringify(JSON.stringify(now().battles))} && !document.querySelector("[data-subject=work]")`)));
+    await drawn();
+  };
+  const choose = async (unit: string) => {
+    await p.value(`studio.select("battles/0/units/${unit}")`);
+    await drawn();
+  };
   const undone = async (steps: number) => {
     await p.key("z", "KeyZ", 90, 2);
     await seen(`undo ${steps}`, () => !JSON.stringify(fight()).includes("locked"));
@@ -253,13 +262,13 @@ test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar
     await undone(4);
 
     // s has none: the arrow gives it one.
-    await p.value("studio.select('battles/0/units/s')");
+    await choose("s");
     await pull(await middle("#units-grips .go"), 60, 30, async () => assert.match(await p.value<string>("document.querySelector('#units-grips output').textContent"), /m · kommt etwa 0:/));
     await seen("the new march", () => fight().steps.length === 2 && fight().steps[0]!.units[0] === "s");
     await undone(5);
 
     // The bar of the march, pulled to the right: later, for both.
-    await p.value("studio.select('battles/0/units/a')");
+    await choose("a");
     const bar = await middle("[data-track='battles/0/units/a'] .deed.march");
     await pull(bar, 30, 0);
     await seen("the march later", () => timeOf(fight().steps[0]!.at, scene(now()).beats) > 1.05);

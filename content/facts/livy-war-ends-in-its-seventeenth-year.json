@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the war with Carthage began in the twenty-third year after the last peace and ended in its seventeenth year",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "livy-latin-30-44",
+      "words": "bellum initum annis post tribus et viginti"
+    },
+    {
+      "source": "livy-latin-30-44",
+      "words": "finitum est septimo decimo anno"
+    }
+  ],
+  "hook": "The war ends in its seventeenth year",
+  "status": "compared",
+  "compared": {
+    "hash": "e9767026bab5c6c6623c4b41fa216e9e16fda041b4becca147e853345d90d132"
+  }
+}

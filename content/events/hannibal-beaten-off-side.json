@@ -1,0 +1,26 @@
+{
+  "title": "The Rhodians beat Hannibal at sea",
+  "facts": [
+    "livy-hannibal-loses-at-sea"
+  ],
+  "who": [
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "190",
+      "to": "190",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-advises-antiochus-in-greece"
+  ],
+  "before": [
+    "hannibal-wanders"
+  ],
+  "topics": [
+    "navy",
+    "battles"
+  ]
+}

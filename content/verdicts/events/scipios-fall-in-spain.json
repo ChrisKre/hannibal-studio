@@ -1,8 +1,8 @@
 {
   "event": "scipios-fall-in-spain",
-  "hash": "232d6cac277bbf778cc84228b77f8f3021624be3206845c447494a5940bfb23a",
+  "hash": "7aced6815cbd7581e6be2ec6fc909f57bae82a8f03e96183409ddbfe0174f2e0",
   "verdict": "supported",
-  "reason": "Livy 25.34.11 and 25.36.13-14 record both deaths, 25.36 names Spain, and the guessed 212-211 covers both Livy's year and the modern correction.",
+  "reason": "Livy 25.34 has Publius killed by a lance in the battle, and 25.36 has Gnaeus killed 29 days later in Spain. The 212–211 span is marked as a guess and covers both years the modern authors discuss.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

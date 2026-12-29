@@ -16,6 +16,14 @@
       "taurini-town-taken"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "taurini-town-taken"
+      ]
+    }
+  ],
   "after": [
     "alps-what-was-left"
   ],

@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the fame of Muttines, the leader of the Numidians in Sicily, began to overshadow the commander Hanno, who in the end gave his post to his own son; but the Numidians only liked Muttines more for it, and he sent secret messengers to the consul Laevinus to hand over Agrigentum",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-40",
+      "words": "haec eius gloria quia iam imperatoris quoque famae officiebat, postremo in invidiam vertit"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "postremo praefecturam eius filio suo dedit"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "veterem favorem eius sua insuper invidia auxit"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "ad Laevinum occultos nuntios misit de tradendo Agrigento"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "Envy costs Carthage its best man in Sicily, and then Agrigentum",
+  "status": "compared",
+  "compared": {
+    "hash": "71206578ffe08776b7a96afc199179b294ee7fff1bf04b0c57c5ea824b012642"
+  }
+}

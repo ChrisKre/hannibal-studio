@@ -38,12 +38,16 @@ export interface Step {
   facts: string[];
   episodes: { number: number; title: string }[];
   changes?: Change[];
+  /** Who stood at the event's place in person, and the facts that say so. Absent: nobody has judged it yet. */
+  there?: { who: string; from: string[] }[];
 }
 export interface World {
   /** Every event in story order. */
   steps: Step[];
   /** The places an entity says the beginning of, or an event changes or happens at. */
-  places: Record<string, { name: string; begins?: Begins; at?: [number, number] }>;
+  places: Record<string, { name: string; begins?: Begins; at?: [number, number]; /** The spot is the studio's guess, and why. */ guess?: string }>;
+  /** The names of people, by the id of their entity. */
+  people?: Record<string, string>;
 }
 /** How one thing stands: who holds it, and since which event (none: since the beginning). */
 export interface Held {
@@ -107,6 +111,42 @@ export const historyOf = (world: World, what: { place?: string; area?: string })
 /** The first event that reaches a place: before it the viewer does not see the city. -1: the story never does. */
 export function introducedAt(world: World, place: string): number {
   return world.steps.findIndex((e) => e.place === place || e.changes?.some((c) => c.place === place));
+}
+
+/** Where a person was last seen: at which event, at which place, by which facts. */
+export interface Seen {
+  event: string;
+  index: number;
+  place: string;
+  facts: string[];
+}
+/**
+ * Where each person stands after event number `i`: at the place of the last event that has him there. Nothing is said of the
+ * way between two events. A person no event has reached yet is absent.
+ */
+export function seenAt(world: World, i: number): Record<string, Seen> {
+  const out: Record<string, Seen> = {};
+  for (const [index, e] of world.steps.slice(0, i + 1).entries()) if (e.place) for (const t of e.there ?? []) out[t.who] = { event: e.id, index, place: e.place, facts: t.from };
+  return out;
+}
+
+/** How many years the story may be silent about someone who still stands on the map. */
+export const SILENT_YEARS = 3;
+/**
+ * Who of them stands on the map after event number `i`. At his event everybody does. Afterwards only who is seen again within
+ * SILENT_YEARS: the fallen do not stand on, nor does anyone wait for years where he was once.
+ */
+export function standsAt(world: World, i: number): Record<string, Seen> {
+  // An event without a date takes the year of the last one before it that has one.
+  const year = (k: number): number => {
+    const d = world.steps.slice(0, k + 1).findLast((e) => e.date)?.date;
+    return d ? Number.parseInt(d.from) : Infinity;
+  };
+  return Object.fromEntries(Object.entries(seenAt(world, i)).filter(([who, s]) => {
+    if (s.index === i) return true;
+    const next = world.steps.findIndex((e, k) => k > i && !!e.place && e.there?.some((t) => t.who === who));
+    return next >= 0 && !(year(s.index) - year(next) > SILENT_YEARS);
+  }));
 }
 
 /** What is wrong with the changes the events make: things or holders nobody knows, no fact, two answers in one event, nothing new. */

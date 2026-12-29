@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos, from Diodorus, says Hamilcar surrounded the chief Indortes on a hill, had him blinded, mutilated and crucified, and set at least ten thousand ordinary prisoners free; Hoyos reads this as a warning to chiefs and a comfort to their peoples",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.2"
+    }
+  ],
+  "hook": "One chief is crucified, ten thousand men go free",
+  "status": "compared",
+  "compared": {
+    "hash": "fb2a04fb6fac0a019ff55992af29cf96f2db1148c4f6e0c42c09232197a771ec"
+  }
+}

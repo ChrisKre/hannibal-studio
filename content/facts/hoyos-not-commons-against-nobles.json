@@ -8,6 +8,9 @@
   ],
   "hook": "Did the poor open the gates to Hannibal? Mostly it was nobles",
   "status": "compared",
+  "disputed_by": [
+    "livy-commons-and-nobles-divided"
+  ],
   "compared": {
     "hash": "7bc8d3994cf1f662d40c954eeb5c1dc1c403cdf88f2e2de762bdf380fc38889a"
   }

@@ -1,0 +1,28 @@
+{
+  "title": "A Roman legion slips past Himilco, and the Punic fleet leaves Syracuse",
+  "facts": [
+    "livy-himilco-misses-the-legion",
+    "livy-legion-lands-at-panormus",
+    "livy-bomilcar-leaves-hungry-syracuse"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "livy-himilco-misses-the-legion"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "marcellus-wins-at-acrillae"
+  ]
+}

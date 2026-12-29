@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks it quite possible that the assembly in Rome had voted for war before the envoys spoke at Carthage, in case the answer there did not satisfy them",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p145"
+    }
+  ],
+  "hook": "Perhaps Rome has voted before its envoys even speak",
+  "status": "compared",
+  "compared": {
+    "hash": "6870299f30611cf6ad85d5660b28cf150ba6fd518ade62a0e0e871ca5952418d"
+  }
+}

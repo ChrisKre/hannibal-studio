@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-the-soldier",
+  "hash": "62aed1d370127e2207b957f274d84c6b7c83ba938bd7f72d74f82c29f98f9b8d",
+  "verdict": "supported",
+  "reason": "Livy 21.4 [6]-[8] gives every trait: heat and cold, food and drink, the cloak on the ground among the guards, first in and last out.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

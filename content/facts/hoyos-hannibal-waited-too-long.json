@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal may have been too cautious: had he forced a battle after Tychaeus' horsemen had come to him but before Masinissa reached Scipio, a Roman disaster would have been much more likely",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.5"
+    }
+  ],
+  "hook": "Did Hannibal wait too long?",
+  "status": "compared",
+  "compared": {
+    "hash": "ac27025b63a780689bd06d2a5da4e784e4adbaa5a8c32c5a09f5ea9830b89f33"
+  }
+}

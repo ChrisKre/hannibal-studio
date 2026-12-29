@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says news of the fall of Saguntum filled the senators of Rome with grief, shame that no help had been sent, anger and fear, as if the enemy were already at the gates",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-21-16",
+      "words": "such grief, and pity for allies so undeservingly destroyed, and shame that aid was withheld, and rage against the Carthaginians, and fear for the issue of events, as if the enemy were already at the gates"
+    }
+  ],
+  "hook": "Rome is ashamed: the help never came",
+  "status": "compared",
+  "compared": {
+    "hash": "86b9fcdb027edc6aef3610826a89f568c305045d1c675cfe547d029aa4caadf2"
+  }
+}

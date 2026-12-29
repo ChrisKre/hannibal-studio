@@ -1,8 +1,8 @@
 {
   "event": "acerrae-burnt",
-  "hash": "bffa26f33eb513605fb6aa7ac6d9c70d841e2c6ce7b85d22bfed78af059521c1",
+  "hash": "6918aae159c3bffe7d3c8cb0822f2e1d137e2a3ed2c7c5e431ed999c95ad2561",
   "verdict": "supported",
-  "reason": "23.17 [4]-[7] names Acerrae, the night flight and the burning by Hannibal; the year is marked guessed and not contradicted.",
+  "reason": "23.17 has Hannibal before Acerrae, the people slip out by night, and the town sacked and set alight.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

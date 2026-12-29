@@ -12,7 +12,7 @@ import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf, SIDES, type Side } from "./elements.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
-import { checkHosts, type Leader, type OrderKey } from "./host.ts";
+import { checkHosts, type Leader, type LeaderStand, type OrderKey } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import type { Then } from "./block-map.ts";
 
@@ -134,7 +134,7 @@ export interface Group extends Lockable {
   men?: Men[];
   /** How those men go where they are drawn as men: in loose bands unless said, or closed (src/scene/host.ts). */
   orders?: OrderKey[];
-  /** Whose portrait stands at the head of those men on the map. */
+  /** Whose banner stands at the head of those men on the map. */
   leader?: Leader;
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];
@@ -780,6 +780,8 @@ export interface Moment {
   cities: Record<string, CityLook>;
   /** How troops are drawn now. */
   troops: Troops;
+  /** Commanders who stand on the campaign map without an army of a group: the map over time sets them. */
+  leaders?: Omit<LeaderStand, "z" | "side">[];
 }
 
 export const UNITS_ACROSS = 1280;

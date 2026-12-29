@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hasdrubal Haedus, an opponent of the Barcids, spoke for Carthage in Rome and blamed the war on the greed of a few; people tell that a senator called out by which gods Carthage would swear this treaty, having deceived those of the last one, and Hasdrubal answered: by the same, since they are so hostile to treaty-breakers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-42",
+      "words": "pacis semper auctor adversusque factioni Barcinae"
+    },
+    {
+      "source": "livy-latin-30-42",
+      "words": "belli culpam in paucorum cupiditatem ab re publica transferenti"
+    },
+    {
+      "source": "livy-latin-30-42",
+      "words": "per quos deos foedus icturi essent"
+    },
+    {
+      "source": "livy-latin-30-42",
+      "words": "per eosdem inquit Hasdrubal, quoniam tam infesti sunt foedera violantibus"
+    }
+  ],
+  "hook": "By which gods will Carthage swear this time?",
+  "status": "compared",
+  "compared": {
+    "hash": "dd2b96e12cecce407d82f7ff806f8b3331d252bf2a9c56e7bd08ef9254562590"
+  }
+}

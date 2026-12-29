@@ -1,0 +1,23 @@
+{
+  "title": "Rome decides to help Messana",
+  "facts": [
+    "polybius-mamertines-call-for-two-helpers",
+    "polybius-rome-fears-a-bridge-to-italy",
+    "polybius-people-vote-for-messana",
+    "hoyos-neither-side-wanted-the-first-war"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "264",
+      "to": "264",
+      "sure": "guessed"
+    }
+  },
+  "before": [
+    "hiero-joins-rome"
+  ]
+}

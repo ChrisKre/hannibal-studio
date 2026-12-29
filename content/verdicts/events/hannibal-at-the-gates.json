@@ -1,8 +1,8 @@
 {
   "event": "hannibal-at-the-gates",
-  "hash": "6a694071afbe6d113e6563cf1b76618887ff4c3006d118627762d6ee99f65216",
+  "hash": "f5148da62c54f5509c78513aab1ab67dbd343021d2197fe117bafe10b7415ed3",
   "verdict": "supported",
-  "reason": "Polybius 9.6 and Livy 26.10-11 put Hannibal before Rome, and Hoyos c11.2 dates it to 211.",
+  "reason": "Polybius 9.6 has Hannibal encamped close to Rome and Livy 26.10 has him riding up to view its walls; the guessed 211 fits Hoyos c11.2.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

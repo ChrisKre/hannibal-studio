@@ -1,8 +1,8 @@
 {
   "event": "cannae-seized",
-  "hash": "3f0b0be10065088b509014d998ff67fc0302965699e63a9143f522bdea5bacd5",
+  "hash": "006be5168f584aee7c86eb0b80a32aa7dec95e822ea56ec132d86bcd27acabff",
   "verdict": "supported",
-  "reason": "Polybius 3.107 [2] names the citadel of the town called Cannae (Κάννης) as the place Hannibal seized. The guessed year 216 BC is not contradicted; the passage places it after the winter and spring at Geronium, at the new harvest.",
+  "reason": "Polybius 3.107 has Hannibal take the citadel of Cannae, where the Romans kept their grain.",
   "by": "fact-verifier",
-  "date": "2026-12-14"
+  "date": "2026-12-28"
 }

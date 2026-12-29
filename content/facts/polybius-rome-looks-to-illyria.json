@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Romans, expecting a long war far from home, first wanted to make Illyria safe against Demetrius of Pharos and sent Lucius Aemilius there; Hannibal was quicker and took Saguntum, and so the war came to Italy and not to Iberia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-16",
+      "words": "determined to make Illyria safe"
+    },
+    {
+      "source": "polybius-shuckburgh-3-16",
+      "words": "Demetrius of Pharos was sacking and subduing to his authority the cities of Illyria"
+    },
+    {
+      "source": "polybius-shuckburgh-3-16",
+      "words": "Hannibal anticipated their measures by the capture of Saguntum: the result of which was that the war took place not in Iberia, but close to Rome itself"
+    },
+    {
+      "source": "polybius-shuckburgh-3-16",
+      "words": "the Romans despatched Lucius Aemilius"
+    }
+  ],
+  "hook": "Rome wants to settle Illyria first, and Hannibal is quicker",
+  "status": "compared",
+  "compared": {
+    "hash": "68a34ea7454bcdaa913e1dd014593974fa0c067f4ff709345d7fc9a032fa4fb4"
+  }
+}

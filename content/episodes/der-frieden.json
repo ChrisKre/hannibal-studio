@@ -8,8 +8,14 @@
   },
   "question": "Was kostet Karthago die Niederlage?",
   "events": [
+    "carthage-asks-for-peace-after-zama",
+    "hannibal-speaks-for-the-peace",
+    "rome-votes-for-the-peace",
     "peace-of-201",
-    "masinissa-gets-cirta"
+    "carthages-fleet-burned",
+    "hannibal-laughs-at-the-tears",
+    "masinissa-gets-cirta",
+    "scipios-triumph"
   ],
   "threads": [
     "elephants",
@@ -28,8 +34,24 @@
   ],
   "seen": {
     "outline": [
+      "hannibal-pulls-a-speaker-down",
+      "hoyos-the-laugh-is-probably-invented",
+      "hoyos-why-the-peace-was-not-worse",
+      "livy-a-consul-wants-the-glory",
+      "livy-by-the-same-gods",
+      "livy-carthages-fleet-burns",
+      "livy-fate-of-the-deserters",
+      "livy-hannibal-laughs",
       "livy-masinissa-gets-cirta",
-      "peace-terms-201"
+      "livy-scipios-road-to-rome",
+      "livy-ship-with-olive-branches",
+      "livy-syphax-in-the-triumph-disputed",
+      "livy-the-name-africanus",
+      "livy-war-ends-in-its-seventeenth-year",
+      "livy-why-carthage-is-spared",
+      "peace-terms-201",
+      "polybius-carthage-keeps-its-laws",
+      "polybius-masinissas-claim-in-the-peace"
     ]
   }
 }

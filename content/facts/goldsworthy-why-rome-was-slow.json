@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy explains Rome's slowness: the Senate probably expected Carthage to give way to diplomatic pressure, and when the news of the siege came both consuls were already in Illyria with fleet and army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p150"
+    }
+  ],
+  "hook": "When the news comes, both consuls are away in Illyria",
+  "status": "compared",
+  "compared": {
+    "hash": "f9c159162d68c7110a648b05c12ebbfd0c19336e365b69a39668119af89482c7"
+  }
+}

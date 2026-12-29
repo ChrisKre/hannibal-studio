@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-spares-the-land-of-tarentum",
+  "hash": "66b025aac07fa8bcaca44426f5484ea475109c9d1f9161b2b72df3064a56c814",
+  "verdict": "supported",
+  "reason": "24.20 [9]-[15] says every part: the ruin on the way, the unharmed Tarentine land and the road never left, the motive, Livius three days earlier with his guards, and the departure after some days in vain with the land still untouched.",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}

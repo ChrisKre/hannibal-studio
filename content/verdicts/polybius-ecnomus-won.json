@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-ecnomus-won",
+  "hash": "a23d4e12324c0316f11a97771a98fe54b6624c27520586bcad42ee8dd58d18cc",
+  "verdict": "supported",
+  "reason": "Polybius 1.28 describes three simultaneous fights, a Roman success overall, and the same loss figures (24 Roman destroyed and none taken with crew; over 30 Punic destroyed, 64 taken).",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}

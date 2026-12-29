@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says a hundred and twelve noble Campanian horsemen rode out of Capua with the magistrates' leave, as if to plunder the enemy's land, and gave themselves up at the Roman camp above Suessula; all they asked was to get their property back when Capua was retaken",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-47",
+      "words": "equites centum duodecim nobiles Campani per speciem praedandi ex hostium agro permissu magistratuum ab Capua profecti"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "ad castra Romana, quae super Suessulam erant, venerunt"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "ut Capua recepta bona sibi restituerentur"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "in fidem omnes accepti"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Nobles of Capua ride out to plunder and do not come back",
+  "status": "compared",
+  "compared": {
+    "hash": "0cd10ed17822c056587cd705f57e1d7450f3f496e4bb1edf04a24bfab52f9605"
+  }
+}

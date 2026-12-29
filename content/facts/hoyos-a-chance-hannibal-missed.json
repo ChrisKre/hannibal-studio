@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos is surprised that Hannibal, once his cavalry was gone, did nothing to protect the rear and sides of his last line; he thinks Hannibal could have used the fight of the first two lines to swing his veterans out against Scipio's open flanks",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.6"
+    }
+  ],
+  "hook": "Hoyos sees a chance that Hannibal did not take",
+  "status": "compared",
+  "compared": {
+    "hash": "50de306a092625d73597b1d0ce3d37483aec51e98c59742122523b703521e55d"
+  }
+}

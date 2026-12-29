@@ -1,8 +1,8 @@
 {
   "event": "syracuse-falls",
-  "hash": "4837999239eacbd34464ee777eee47052f66493ebefb40e81311f506988a45c5",
+  "hash": "57f9b7ef752fce1f4b7f7a10da73ae8501c788489edafdd8fb91732ea34a68f6",
   "verdict": "supported",
-  "reason": "Livy 25.31 [8]-[11] tells capture and Archimedes' death; the guessed 212 is not contradicted.",
+  "reason": "25.31 has Marcellus answer the city's envoys on the spot, the city plundered and Archimedes killed by a soldier.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

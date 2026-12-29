@@ -1,0 +1,18 @@
+{
+  "claim": "Livy sets huge faults beside Hannibal's virtues: inhuman cruelty, faithlessness, no fear of the gods and no respect for an oath; Hoyos thinks this owes more to Roman tradition than to fact, and finds the charge about the gods odd just after Livy's story of the boyhood oath",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-4",
+      "words": "inhumana crudelitas perfidia plus quam Punica, nihil veri nihil sancti, nullus deum metus nullum ius iurandum nulla religio"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.1"
+    }
+  ],
+  "hook": "No respect for an oath? This is the man of the oath",
+  "status": "compared",
+  "compared": {
+    "hash": "d6dc5f907d3a37abc3fbf22f05e0c871b169ea856aa233ade73e881e2969d5f5"
+  }
+}

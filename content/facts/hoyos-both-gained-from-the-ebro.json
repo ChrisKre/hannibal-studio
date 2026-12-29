@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks both sides could be pleased with the Ebro accord: Rome was rid of a worry, and Hasdrubal was treated as the man who spoke for Carthage and had, by implication, a free hand in most of Spain",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.5"
+    }
+  ],
+  "hook": "A treaty that pleases both sides",
+  "status": "compared",
+  "compared": {
+    "hash": "04abc54e30030815d3062cf5abe73621e70d79e302b6bbbf3571bb1797f705c7"
+  }
+}

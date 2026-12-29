@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius marvels that Rome and Carthage, while still fighting for Italy and for Iberia, also began to fight over Sardinia and Sicily; Rome had two armies under the consuls in Italy, two forces under the Scipios in Iberia and a fleet off Greece to watch Philip, while Appius with a hundred quinqueremes and Marcus Claudius with an army threatened Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-8-3",
+      "words": "should yet not be content with their existing undertakings: but should raise another controversy as to the possession of Sardinia and Sicily"
+    },
+    {
+      "source": "polybius-shuckburgh-8-3",
+      "words": "two complete armies under the two Consuls on active service in Italy"
+    },
+    {
+      "source": "polybius-shuckburgh-8-3",
+      "words": "a Roman fleet was anchored off Greece, watching it and the movements of Philip"
+    },
+    {
+      "source": "polybius-shuckburgh-8-3",
+      "words": "Appius with a hundred quinqueremes, and Marcus Claudius with an army, were threatening Sicily"
+    },
+    {
+      "source": "polybius-shuckburgh-8-3",
+      "words": "two in Iberia in which Gnaeus Cornelius commanded the land, Publius Cornelius the naval forces"
+    }
+  ],
+  "when": "about 214 BC",
+  "hook": "Italy, Iberia, Greece and Sicily: Rome has forces at all of them at the same time",
+  "status": "compared",
+  "compared": {
+    "hash": "c61335e8be5a14a1ed956e4679810413e34d744d81caea8928ebbf0fb78947f4"
+  }
+}

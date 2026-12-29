@@ -1,8 +1,8 @@
 {
   "event": "hannibal-meets-scipio",
-  "hash": "da7c3eea03e28efb84aca14cdb0e9e87d0de65bbb899ae6d92329fec51497739",
+  "hash": "68d3492029cb61f16e636ebe170e6d14b8d9e4215a355ac0034914dcd9e2fe06",
   "verdict": "supported",
-  "reason": "Polybius 15.6-15.8 and Livy 30.30 tell the meeting of these two; 202 BC is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 15.6-8 and Livy 30.30 tell of the meeting and Hoyos c14.6 accepts it as real; the year 202 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

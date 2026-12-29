@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibals-enemies-write-to-rome",
+  "hash": "880d40bdbd9667d0e1fe22d938e951ea5dc74d04f36de0712e83d456a7d5e29f",
+  "verdict": "supported",
+  "reason": "Livy 33.45 [6] gives the constant letters to leading Romans about messages and secret envoys; 33.47 [3] says those who had plundered the public stirred up the Romans.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

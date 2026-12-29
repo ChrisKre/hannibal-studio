@@ -16,6 +16,20 @@
       "livy-spanish-leaders-leave-hasdrubal"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "polybius-edeco-comes-to-scipio"
+      ]
+    },
+    {
+      "who": "hasdrubal-barca",
+      "from": [
+        "livy-spanish-leaders-leave-hasdrubal"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "209",

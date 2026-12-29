@@ -1,0 +1,28 @@
+{
+  "title": "Hannibal loses the king's trust and wins it back",
+  "facts": [
+    "livy-talks-with-villius",
+    "livy-hannibal-names-the-greatest-generals",
+    "livy-hannibal-tells-the-king-of-his-oath"
+  ],
+  "who": [
+    "hannibal",
+    "antiochus"
+  ],
+  "when": {
+    "date": {
+      "from": "193",
+      "to": "193",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-plans-a-new-war"
+  ],
+  "before": [
+    "hannibal-advises-antiochus-in-greece"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

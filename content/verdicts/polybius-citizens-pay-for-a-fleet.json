@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-citizens-pay-for-a-fleet",
+  "hash": "ad31c85981fc6161db83c2f686a0269326fe05eb65765445d69a29d6b09d8a1c",
+  "verdict": "supported",
+  "reason": "Polybius 1.59 gives the empty treasury, the citizens paying singly or in small groups, the conditional repayment, the two hundred ships and Lutatius' command.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

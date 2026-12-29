@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal at first kept away from Saguntum as well as he could, on his father Hamilcar's advice: he did not want to give the Romans an open pretext for war until he had the rest of the country firmly in hand",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "From that town Hannibal tried his best to keep aloof"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "acting on the suggestions and advice of his father Hamilcar"
+    },
+    {
+      "source": "polybius-shuckburgh-3-14",
+      "words": "he did not wish to give the Romans an avowed pretext for war until he had thoroughly secured the rest of the country"
+    }
+  ],
+  "hook": "At first Hannibal leaves Saguntum alone",
+  "status": "compared",
+  "compared": {
+    "hash": "41949ad82deaa4b48138a0d784a151f8d75e1b264c2ce61cd3bcf6ae92200b75"
+  }
+}

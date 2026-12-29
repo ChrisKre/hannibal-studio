@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos thinks Hannibal seemingly sacrificed his cavalry at Zama to draw the enemy's horsemen off the field; Goldsworthy calls that idea certainly wrong, since the cavalry would have been of more use to him had it stayed and kept Scipio's busy",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.6"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p304"
+    }
+  ],
+  "hook": "Did Hannibal let his cavalry flee on purpose?",
+  "status": "compared",
+  "compared": {
+    "hash": "0aaee409613c4a6cfddb935e27139cdecda868fd073c1f418a54b82de343d77d"
+  }
+}

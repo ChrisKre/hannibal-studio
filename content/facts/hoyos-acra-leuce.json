@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hamilcar founded a city that Diodorus calls Acra Leuce, White Fort or White Cape; it is generally taken to be Alicante, which some dispute because no Punic remains have been found there",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.5"
+    }
+  ],
+  "hook": "Hamilcar's White Fort: probably Alicante, but the ground has shown no trace of it",
+  "status": "compared",
+  "compared": {
+    "hash": "a9790ca4f7206584e0e792f4c94b5b5803711a0de054f2c4064960d165785f40"
+  }
+}

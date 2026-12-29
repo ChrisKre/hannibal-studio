@@ -10,6 +10,14 @@
     "place": "plain-of-the-po",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "celts-join-after-the-first-fight"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "218-11",

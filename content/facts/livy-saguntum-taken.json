@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says a tower of the citadel of Saguntum, long battered, fell; Hannibal attacked an unguarded city with his whole force, took it at once and had ordered that all grown men be killed; some burned their houses over themselves with their wives and children, others fought until they died",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-14",
+      "words": "turris diu quassata prociderat"
+    },
+    {
+      "source": "livy-latin-21-14",
+      "words": "nudatam stationibus custodiisque solitis hostium esse urbem"
+    },
+    {
+      "source": "livy-latin-21-14",
+      "words": "totis viribus adgressus urbem momento cepit, signo dato ut omnes puberes interficerentur"
+    },
+    {
+      "source": "livy-latin-21-14",
+      "words": "inclusi cum coniugibus ac liberis domos super se ipsos concremaverunt aut armati nullum ante finem pugnae quam morientes fecerunt"
+    }
+  ],
+  "hook": "A tower falls, and the city is lost",
+  "status": "compared",
+  "compared": {
+    "hash": "f13c88a69cfa1b525803e40e7628ce31aa7dc73fa91bdb0ab3fe8562ce57d09b"
+  }
+}

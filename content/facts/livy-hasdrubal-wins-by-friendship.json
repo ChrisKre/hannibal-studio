@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Hasdrubal, Hamilcar's son-in-law, held the command for about eight years and did more by plan than by force: he strengthened Carthage's cause through guest-friendships with chiefs rather than through war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-2",
+      "words": "octo ferme annos imperium obtinuit"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "gener inde"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "plura consilio quam vi gerens hospitiis magis regulorum conciliandisque per amicitiam principum novis gentibus quam bello aut armis rem Carthaginiensem auxit"
+    }
+  ],
+  "hook": "Hasdrubal wins peoples at the table, not on the field",
+  "status": "compared",
+  "compared": {
+    "hash": "0449faaa20c13bc5fb7256f5da08d2e8a95ba003943b53b1f6d7e80811354086"
+  }
+}

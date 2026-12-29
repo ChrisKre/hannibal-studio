@@ -1,8 +1,8 @@
 {
   "event": "hannibal-attacks-the-siege-lines",
-  "hash": "8dacb098a56e602bc27687203b0cca250e2b08245ea4909ca4010dd4f646d37c",
+  "hash": "a7af82916de2097cb590f1593d0565c9166047441ea34ffbbca06c54a502f2e4",
   "verdict": "supported",
-  "reason": "26.5 [4]-[8] places the attack on the besiegers at Capua; guessed year uncontradicted.",
+  "reason": "26.5 has Hannibal attack one side of the Roman lines himself while the Campanians sally on the other.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

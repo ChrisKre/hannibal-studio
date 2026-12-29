@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy dates Hasdrubal's promise not to cross the Ebro to probably 226 and calls it no great restriction, since the heart of the Punic province then lay far from the river",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p143"
+    }
+  ],
+  "hook": "The Ebro line costs Hasdrubal little, says Goldsworthy",
+  "status": "compared",
+  "compared": {
+    "hash": "80f6121fa847c1824823f97ab6d7e5c4d50eccd8feeaf5882a99120de24ad616"
+  }
+}

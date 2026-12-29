@@ -14,6 +14,14 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "army-across-and-camped"
+      ]
+    }
+  ],
   "when": {
     "clock": {
       "campaign": "rhone",

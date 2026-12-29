@@ -1,5 +1,5 @@
 {
-  "title": "Scipio takes over the army in the Po valley",
+  "title": "Scipio takes over the praetors' legions and camps by the Po",
   "facts": [
     "scipio-waits-on-the-po",
     "livy-scipio-to-genua"
@@ -15,6 +15,14 @@
       "scipio-waits-on-the-po"
     ]
   },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "scipio-waits-on-the-po"
+      ]
+    }
+  ],
   "after": [
     "gnaeus-goes-to-spain"
   ],

@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius and Livy both say that when a man spoke against accepting the peace, Hannibal pulled him down from the platform with his own hands; when this caused anger, he excused himself: he had left the city as a boy, been away for decades and did not know its customs; then he urged them to accept",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-19",
+      "words": "Hannibal came forward and pulled the man down from the tribune"
+    },
+    {
+      "source": "polybius-shuckburgh-15-19",
+      "words": "he had left the country when he was but fourteen, and had only returned when now past forty-five"
+    },
+    {
+      "source": "polybius-shuckburgh-15-19",
+      "words": "unanimously to accept the terms offered"
+    },
+    {
+      "source": "livy-latin-30-37",
+      "words": "arreptum Gisgonem manu sua ex superiore loco detraxit"
+    },
+    {
+      "source": "livy-latin-30-37",
+      "words": "novem inquit annorum a vobis profectus post sextum et tricesimum annum redii"
+    },
+    {
+      "source": "livy-latin-30-37",
+      "words": "de pace multis verbis disseruit, quam nec iniqua et necessaria esset"
+    }
+  ],
+  "hook": "Hannibal drags a man from the platform, for the sake of peace",
+  "status": "compared",
+  "compared": {
+    "hash": "9c384c5b1d3f95fdbcde0621085651d9d0a10feddff6b7d138d556c30a0e35a4"
+  }
+}

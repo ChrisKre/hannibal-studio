@@ -1,0 +1,8 @@
+{
+  "fact": "hoyos-fifty-thousand-citizens-fewer",
+  "hash": "9e2a7c748b04669325cf8a994f023a7374268bb3ee403dd0426db3214d02002a",
+  "verdict": "supported",
+  "reason": "Hoyos c1.2 gives the ship and manpower totals for 255 to 249 and the census drop of 247 against the last prewar count.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

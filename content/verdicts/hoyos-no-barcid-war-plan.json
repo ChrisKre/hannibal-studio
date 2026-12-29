@@ -1,0 +1,9 @@
+{
+  "fact": "hoyos-no-barcid-war-plan",
+  "hash": "53c8b55842aa43375dca369479671f334fa40eefe1e0cc2dbe754cfe9fe22c22",
+  "verdict": "supported",
+  "reason": "c5.4 says all of it: no alliances under Hamilcar or Hasdrubal, Hannibal seeking the Gauls only just before the war, no matching fleet, and 105 quinqueremes against 220 at the start of 218.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

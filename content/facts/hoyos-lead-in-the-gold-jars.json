@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos retells a story from Hannibal's stay at Gortyn in Crete: to protect his wealth from greedy locals he placed jars in the temple of Artemis that seemed full of gold and silver; after he had left they found lead under a thin layer of valuables; Hoyos does not vouch for it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c17.2"
+    }
+  ],
+  "hook": "Gold on top, lead below",
+  "status": "compared",
+  "compared": {
+    "hash": "055edd488293a55777e7708101a30dfa5f2503eac67489cb04f7ab4fe9c9379d"
+  }
+}
