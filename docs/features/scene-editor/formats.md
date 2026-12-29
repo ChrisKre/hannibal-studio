@@ -110,6 +110,20 @@ A way over a river gets an `afloat` span with its reason, because at this scale 
 
 The hand locks a changed sign as a whole, not the single line.
 
+## Adding a sign or writing
+
+`src/studio/add-ops.ts` holds the kinds (`KINDS`) and makes one `add` to `signs` or `texts`, which locks what it adds. Pure; the page asks for the parts and draws the half-made thing over the moment, so nothing is written before the button.
+
+| What | How it is written |
+|---|---|
+| When | A sign: from the start to the end of the sentence spoken at this second (`sentenceTimes`), because a sentence has one sign and it leaves with it. Writing: the whole beat |
+| Where | A click on a group: `on: { "group": ID }`; on the map: `on: [x, y]`; for a number, a question, a line below and a day: `screen`, with a spot of its own until you click. `letter` and `plan`: each click one point of `way` |
+| What it rests on | `facts` out of those the script names. `number`, `source`, `speech`, `thought`, `intro`, `letter` and `plan` need one. The others take one line of why instead: `assume` for a sign, `why` for writing. A way always gets `assume` |
+| `number` | One of the numbers its facts give |
+| `id` of a sign | Out of its words, with a number behind it where it is taken |
+
+The ten signs are offered on the campaign map only.
+
 ## Takes: `content/takes/ID.json`
 
 The agent's answers to the owner's pins (#302, decided 15 Dec 2026: pins and takes on the Episode pages first). A take is a branch of a scene written as an operation batch; it never changes the scene by itself. Types and functions in `src/studio/takes.ts`.
