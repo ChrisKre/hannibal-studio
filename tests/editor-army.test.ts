@@ -225,8 +225,17 @@ test("In Chrome: a click on a man takes the army; it, its way and its order are 
     // Up in the mountains nobody camps: where the men go instead is said before the question, and "Abbrechen" changes nothing.
     const before = JSON.stringify(now());
     const notices = () => p.value<string>("document.querySelector('#notices').innerText");
-    await pull({ x: at.x, y: at.y - 25 }, 0, -155);
-    await p.until("where the men go", async () => /lagern die Männer rund \d+ km neben dem Ort/.test(await notices()));
+    // Where the land gets tight depends on the size of the window: farther and farther up, until there is no room for all.
+    const beside = async () => /lagern die Männer rund \d+ km neben dem Ort/.test(await notices());
+    const asks = () => p.value<boolean>("[...document.querySelectorAll('#inspector button')].some((b) => b.textContent === 'Abbrechen')");
+    for (let up = 80; up <= 260; up += 12) {
+      await pull({ x: at.x, y: at.y - 25 }, 0, -up);
+      await p.until("an answer", async () => (await asks()) || /nichts geändert/.test(await notices()));
+      if (await beside()) break;
+      if (await asks()) await press("Abbrechen");
+      await p.until("the question gone", async () => !(await asks()));
+    }
+    assert.ok(await beside(), "where the men go");
     await press("Abbrechen");
     await p.until("the word gone", async () => !/lagern/.test(await notices()));
     assert.equal(JSON.stringify(now()), before);
