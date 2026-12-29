@@ -39,6 +39,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Change its march, or send it on a new one | While it marches, drag the numbered places; the small dots between them make a bend; a double click takes a place out. Where it halts, pull the yellow arrow. While you pull you read how far it is and whether that is too fast for the eye. The sea is refused, rivers are not. Before anything is saved, the page tries the rule that [says where an army has room](../campaign-map/formats.md#where-an-army-stands): without room nothing changes; else you read where the men stand instead |
 | Say when an army leaves and arrives, whether it walks loose or closed, and how large its commander stands | At the right; the march also on the timeline: drag its bar or the bar's ends |
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right. While you drag, the new time stands beside the pointer |
+| Add a sign to the campaign map, or a label, a line below or a day to any scene | "Dazu" at the left (A): choose what, click where, say the words and tick the fact behind them. The picture shows it as it will be; "Hinzufügen" saves it. A sign stands for the sentence you are at, writing for the whole part; both can be dragged on the timeline. A number is taken out of its fact, never typed. For a planned way or a letter each click is one more point. Two signs in one sentence are named before you add |
 | Change the words of a label, a caption, a day sign or a sign on the campaign map | Double click it on the picture, or "Worte ändern …" at the right. Enter takes them, Esc goes back |
 | Delete something | Entf, or "Löschen" at the right. It says first what goes with it, or what still needs it. Ctrl+Z brings all of it back |
 | Keep the agent off a thing, or give it back | "Sperren" and "Freigeben" at the right. "Gesperrt" says how it is now |
@@ -117,6 +118,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Taking hold of an army on the campaign map: its halts, its ways, whether it is too fast | `src/scene/army-hand.ts`, `pace.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | Its handles and its panel | `src/web/editor-army.ts`; the steps they make: `src/studio/army-ops.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | The fixed views of the campaign map: which camera keys are one view, taking one, changing one | `src/web/editor-views.ts`, `src/scene/views.ts`; the steps they make: `src/studio/view-ops.ts` | |
+| Adding a sign or writing | `src/web/editor-add.ts`; which kinds there are, what each needs and the step it makes: `src/studio/add-ops.ts` | [Adding](formats.md#adding-a-sign-or-writing) |
 | Changing words, deleting, locking | `src/web/editor-things.ts`; the steps they make: `src/studio/thing-ops.ts` | [Things](formats.md#words-deleting-and-locks) |
 | What the handles of units and armies share | `src/web/editor-grips.ts` | |
 | Working a fight out beside the page | `src/web/films.ts`, `battle-worker.ts` | |

@@ -173,6 +173,9 @@ test("In Chrome: the arrow pulled onto a foe makes a fight; three versions stand
     await p.key("z", "KeyZ", 90, 2);
     await seen("undo the version", () => fight().version === 1);
 
+    // What is wrong anew is told from what was wrong before, so one answer of the checks has to be there; on a slow computer it comes late.
+    await p.until("the checks answered", () => p.value<boolean>("!document.querySelector('#side').textContent.includes('laufen …')"));
+
     // Pulled farther away, he comes later than the scene says: that is said at once, with names, and one click puts it right.
     await seek(0.5);
     await p.value("studio.select('battles/0/units/b')");
