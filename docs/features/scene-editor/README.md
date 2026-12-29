@@ -83,6 +83,10 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![Double click on the sign about Scipio: its words at the right](evidence/words.jpg)
 
+**When a change makes something not fit,** it says so at once.
+
+![Three units pulled back: they now touch the enemy two seconds later than the scene says, and one button puts that right](evidence/does-not-fit.jpg)
+
 **What it cannot do yet:** begin a fight between troops that are not yet units of one battle, or on the campaign map; let a unit form line, regroup or hide (the scene file has no words for them), add a thing outside a fight, delete a single unit of a fight. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
