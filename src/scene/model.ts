@@ -14,6 +14,7 @@ import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
+import { checkSigns, type Sign, type SignNow, signsAt } from "./signs.ts";
 import type { Then } from "./block-map.ts";
 
 export type { Intent } from "./intents.ts";
@@ -408,6 +409,8 @@ export interface SceneFile extends Lockable {
   smoke?: Smoke[];
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
+  /** Signs over the campaign map, one a sentence (#616, src/scene/signs.ts). */
+  signs?: Sign[];
   arrows?: Arrow[];
   fights?: Fight[];
   volleys?: Volley[];
@@ -587,7 +590,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], troops: [], sounds: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], signs: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], troops: [], sounds: [], intents: [], ...given };
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -678,6 +681,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkBattles(file.battles, file.groups, beats, (p) => place(route, p, named));
   checkMen(file.groups, beats, (p) => place(route, p, named));
   checkHosts(file.groups, beats);
+  checkSigns(scene);
   for (const x of file.highlights) {
     if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
     if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
@@ -765,6 +769,7 @@ export interface Moment {
   smoke: { x: number; y: number; age: number; fade: number }[];
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
+  signs: SignNow[];
   arrows: { from: Pair; to: Pair; grow: number }[];
   /** Highlights: the line in stage metres, how far it has run (0 to 1) and how strongly it shows. */
   highlights: { points: Pair[]; grow: number; alpha: number }[];
@@ -1055,7 +1060,7 @@ export function momentOf(s: Scene, t: number): Moment {
     return [id, look];
   }));
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, arrows, shots, highlights, realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
+  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, signs: signsAt(s, t), arrows, shots, highlights, realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

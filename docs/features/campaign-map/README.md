@@ -150,16 +150,16 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | **Where and when** | | |
 | Dive in and pull out | "Now it happens here", only [before a close stage](#the-camera-stands-still) | Partly: inside one map, not into a close stage |
 | Small map in the corner | Where this picture lies in the whole | No |
-| Name of a land | What this land is called | No |
+| Name of a land | What this land is called | Yes |
 | Date plate | When we are, and that time jumps | Yes |
 | Stones for days | How long the way takes, a stone for each day | No |
 | **Who, and what he thinks** | | |
 | Commander's banner | Who leads, on which side, with how many men | Yes |
-| Card for a new person | Who this is, once in the series | No |
-| Speech bubble | What someone said, as a source reports it | No |
-| Thought cloud | What someone believes, even wrongly | No |
+| Card for a new person | Who this is, once in the series | Yes |
+| Speech bubble | What someone said, as a source reports it | Yes |
+| Thought cloud | What someone believes, even wrongly | Yes |
 | Two commanders face each other | The balance before a battle that decides something | No |
-| Small label for a word | What a strange word means | Partly: a plain name on the ground |
+| Small label for a word | What a strange word means | Yes |
 | **Who goes where** | | |
 | The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
 | Arrow for a plan | What someone means to do | Partly: a solid arrow, not a dashed one |
@@ -179,20 +179,32 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | **How many, how high, how much** | | |
 | Coins | Money changed hands | No |
 | Height of the way | How steep it is | No |
-| One big number | The one figure to remember | Partly: a small plate |
+| One big number | The one figure to remember | Yes |
 | **How do we know** | | |
 | Fog | What one side does not know | No |
-| Card with the source | Who says so | No |
+| Card with the source | Who says so | Yes |
 | Two versions side by side | The sources disagree | No |
 | Several possible ways | Nobody knows which way he took | No |
 | **Larger panels** | | |
 | Sidebar | A comparison of three or more things | No |
 | Two places at once | "At the same hour, elsewhere" | No |
 | Ribbon of the years | Where we are in the war | No |
-| The question | What this chapter is about | No |
+| The question | What this chapter is about | Yes |
 | **Mood** | | |
 | Night | It happens in the dark | Yes |
 | Snow and storm | The weather is an enemy too | No: a scene that asks for snow does not open |
+
+### Signs made of words
+
+![Nine moments of the Rhône film with a sign each: number, source, speech, card, thought, land, two labels, question](evidence/signs.jpg)
+
+**Eight tools are made of words and can be used in every scene:** the name of a land, the small label, the card for a new person, the big number, the card with the source, the speech bubble, the thought cloud and the question. A scene lists them under `signs` ([format](formats.md#signs-the-list-signs)): what the sign is, its words, its place, its time and its facts.
+
+- **A sign goes along with its army** and stands beside the commander's banner, not over it.
+- **Every sign rests on a fact,** and a number appears only as a fact gives it. The check refuses anything else and warns when the map gets too full.
+- **How they look is one named style** for all of them ([format](formats.md#the-look-signs-in-datablock-stylejson)). Another name changes every sign at once. So far there is one style, the dark plates of the captions; the owner wants looks that feel like the time of the story, and they are tried in a workshop of their own.
+
+In the map scene of the Rhône half, ten signs use all eight. Nobody can move or change a sign in the editor yet.
 
 ## The story lights the map
 

@@ -521,7 +521,7 @@ export interface Applied {
 }
 
 /** The lists a scene file may leave out until it needs them. */
-const OPTIONAL_LISTS = ["intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "battles", "highlights", "realms", "grows", "spotlights", "cities", "troops", "on_screen", "near", "sounds"];
+const OPTIONAL_LISTS = ["signs", "intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "battles", "highlights", "realms", "grows", "spotlights", "cities", "troops", "on_screen", "near", "sounds"];
 
 /** The operation itself, on working copies. */
 function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {
