@@ -44,6 +44,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Keep the agent off a thing, or give it back | "Sperren" and "Freigeben" at the right. "Gesperrt" says how it is now |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier". The camera arrives at the picture you set at this second; its move begins as many seconds before as you say beside the button (0 is a cut, as on the campaign map) |
+| Choose which fixed view the campaign map shows | "▦ Feste Bilder" shows [the views of this map](../campaign-map/README.md#the-camera-stands-still) side by side, as they look at this second. "Ab … zeigen" cuts to one where the part of the script begins. For another picture, look around first: it stands beside them, and "Durch die freie Ansicht ersetzen" changes a view everywhere it comes. With a fourth view the page says that two or three are agreed |
 | Show a fight nearer than 4 km | Go closer, then "◆ Kamera hier". Only with real men, and it asks you once for this shot. If the next camera key leads out slowly, it becomes a cut |
 | See the troops as blocks, as a living mass or as men, and keep it for the film from this second on (close scenes) | The picker "Truppen wie im Film", "◆ Ab hier im Film so" |
 | Take a step back | Ctrl+Z, and Ctrl+Shift+Z forwards again. It asks before it takes back something the agent did |
@@ -115,6 +116,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Three versions side by side | `src/web/editor-versions.ts` | [Encounters](../encounters/formats.md#who-meets-whom) |
 | Taking hold of an army on the campaign map: its halts, its ways, whether it is too fast | `src/scene/army-hand.ts`, `pace.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | Its handles and its panel | `src/web/editor-army.ts`; the steps they make: `src/studio/army-ops.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
+| The fixed views of the campaign map: which camera keys are one view, taking one, changing one | `src/web/editor-views.ts`, `src/scene/views.ts`; the steps they make: `src/studio/view-ops.ts` | |
 | Changing words, deleting, locking | `src/web/editor-things.ts`; the steps they make: `src/studio/thing-ops.ts` | [Things](formats.md#words-deleting-and-locks) |
 | What the handles of units and armies share | `src/web/editor-grips.ts` | |
 | Working a fight out beside the page | `src/web/films.ts`, `battle-worker.ts` | |

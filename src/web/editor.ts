@@ -33,6 +33,7 @@ import { mountUnits, UNIT, unitAt } from "./editor-units.ts";
 import { CSS } from "./editor-style.ts";
 import { mountThings } from "./editor-things.ts";
 import { mountVersions } from "./editor-versions.ts";
+import { mountViews } from "./editor-views.ts";
 import { filmWorker } from "./films.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
@@ -192,7 +193,7 @@ export async function main(): Promise<void> {
   };
   const handHooks = {
     ...unitHooks,
-    idle: () => !playing && !other && !versions.on() && !working && tool === "select",
+    idle: () => !playing && !other && !covered() && !working && tool === "select",
     px: (p: [number, number]) => assets.blocks.px(p).map((v) => v / dense()) as [number, number],
     ground: ([x, y]: [number, number]) => assets.blocks.ground(x * dense(), y * dense()),
     mpu: () => (view ?? momentOf(scene, t).view).mpu,
@@ -255,6 +256,13 @@ export async function main(): Promise<void> {
     redraw: () => redraw(),
     reason: (e) => reason(e),
   });
+  // Only the campaign map has fixed views: the camera stands still there.
+  const views = assets.blocks.map
+    ? mountViews(wrap, { name, scene: () => scene, assets: () => assets, time: () => t, free: () => view, shape: () => canvas.width / canvas.height, act: (ops, note) => act("/session/apply", { ops, note }), taken: () => setFree(false), clock: (s) => stamp(s), redraw: () => redraw() })
+    : null;
+  /** Something lies over the picture: three versions of a fight, or the fixed views. */
+  const covered = () => versions.on() || !!views?.on();
+  const closeOver = () => (versions.end(), views?.end());
   wrap.append(pins, el("div", { id: "view" }, pill, toFilm), hint, tip, notices);
   const stageBox = el("div", { id: "stage" }, wrap);
 
@@ -723,6 +731,7 @@ export async function main(): Promise<void> {
   const keySeconds = el("input", { type: "number", min: "0", step: "0.5", value: assets.blocks.map ? "0" : "2", style: "width:46px", title: "So viele Sekunden fährt die Kamera auf das neue Bild zu (0: Schnitt). Sie kommt in dieser Sekunde an" }) as HTMLInputElement;
   const keyCam = el("button", { title: "Das Bild, wie es jetzt ist (frei verschoben und gezoomt), als Kamera-Schlüssel zu dieser Sekunde" }, "◆ Kamera hier");
   timeline.extra.append(keyCam, keyEase, keySeconds, el("span", {}, "s"), still);
+  if (views) timeline.extra.prepend(button("▦ Feste Bilder", () => (views.on() ? views.end() : (stop(), views.show())), { id: "still-views", title: "Die festen Bilder dieser Karte nebeneinander: eines nehmen, ein neues machen, eines überall ändern" }));
   keyCam.addEventListener("click", async () => {
     const v = view ?? momentOf(scene, t).view;
     const go = arriving(scene.file.camera, scene.beats, t, Number(keySeconds.value) || 0);
@@ -896,7 +905,7 @@ export async function main(): Promise<void> {
   };
   /** Every sign and every piece of writing in the picture as it is drawn, with its box: all of it can be clicked. */
   const boxes = (): { target: string; box: { x: number; y: number; w: number; h: number } }[] => {
-    if (other || versions.on()) return [];
+    if (other || covered()) return [];
     const px = canvas.width / (canvas.clientWidth || canvas.width);
     const u = Math.min(canvas.width, canvas.height) / UNITS;
     const m = momentOf(scene, t);
@@ -1010,9 +1019,10 @@ export async function main(): Promise<void> {
     const m = momentOf(drawn(), t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     const v = view ?? m.view;
-    if (versions.on()) versions.draw();
+    if (views?.on()) views.draw();
+    else if (versions.on()) versions.draw();
     else drawFrame(ctx, assets, drawn(), m, scale, v);
-    if (!playing && !versions.on()) ring(m, scale, v);
+    if (!playing && !covered()) ring(m, scale, v);
     showPins(v);
     units.draw();
     armies.draw();
@@ -1175,7 +1185,7 @@ export async function main(): Promise<void> {
     }
     if (mine !== loading) return;
     say("load", null);
-    versions.end();
+    closeOver();
     ({ scene, assets, script } = next);
     signNames();
     saysSlow();
@@ -1329,7 +1339,7 @@ export async function main(): Promise<void> {
   };
   const send = async (path: string, payload: unknown, retry?: string): Promise<Answer | undefined> => {
     changes.end();
-    versions.end();
+    closeOver();
     if (working && path === "/session/apply") {
       say("change", "Das Gefecht wird noch berechnet. Einen Moment, dann noch einmal.", "bad");
       return undefined;
@@ -1487,7 +1497,7 @@ export async function main(): Promise<void> {
     note: () => use("note"),
     look: () => setFree(!view),
     none: () => {
-      if (versions.on()) return versions.end();
+      if (covered()) return closeOver();
       if (other) return changes.end();
       if (tool === "note") return use("select");
       notes.stop();
@@ -1495,7 +1505,7 @@ export async function main(): Promise<void> {
     },
     remove: () => {
       const o = all.find((x) => x.target === selected);
-      if (o && !other && !versions.on()) things.remove(o);
+      if (o && !other && !covered()) things.remove(o);
     },
     undo: () => undo.click(),
     redo: () => redo.click(),
@@ -1631,7 +1641,7 @@ export async function main(): Promise<void> {
   });
   // A double click on something written changes its words (#392).
   canvas.addEventListener("dblclick", (e) => {
-    if (tool !== "select" || other || versions.on()) return;
+    if (tool !== "select" || other || covered()) return;
     const o = all.find((x) => x.target === selected);
     if (o && under(canvasAt(e)) === o.target && things.canChange(o.target)) (tip.hidden = true), things.change(o);
   });
