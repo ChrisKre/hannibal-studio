@@ -1,0 +1,444 @@
+{
+  "episode": "sagunt",
+  "version": 1,
+  "date": "2026-12-29",
+  "language": "de",
+  "covers": "Die ganze Folge 2 in zehn Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (sagunt-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "siege",
+  "why": "Folge 1 endet mit der Frage, ob Rom kommt. Diese Folge lässt sie offen, so lange es geht: Wir warten mit einer Stadt, die jeden Tag kleiner wird, und sehen dazwischen, was Rom und Karthago in derselben Zeit tun.",
+  "stakes": "Das Leben einer Stadt. Und die Frage, ob aus ihrem Untergang der große Krieg wird.",
+  "clock": {
+    "what": "Die Stadt wird kleiner, von der Mauer über die Bresche und den inneren Ring bis zur Burg, und es kommt keine Hilfe",
+    "facts": [
+      "livy-saguntum-grows-smaller",
+      "saguntum-taken-eighth-month"
+    ]
+  },
+  "viewer_knows": [
+    {
+      "what": "Rom schickt sein Heer nach Osten. In Sagunt hoffen sie weiter auf Rom.",
+      "facts": [
+        "polybius-rome-looks-to-illyria",
+        "livy-saguntum-grows-smaller"
+      ],
+      "until": "das-feuer"
+    },
+    {
+      "what": "In Rom wird sich der Senat nicht einig, so vermutet es Hoyos.",
+      "facts": [
+        "hoyos-senate-deadlocked"
+      ],
+      "until": "das-feuer"
+    },
+    {
+      "what": "NICHT sagen: dass Hannibal den Krieg mit Rom auf jeden Fall wollte. Hoyos sieht in Sagunt eine Herausforderung, die Rom annehmen oder übergehen konnte.",
+      "facts": [
+        "hoyos-challenge-rome-could-take-or-leave"
+      ]
+    }
+  ],
+  "arcs": [
+    "die-grenze-am-ebro",
+    "karthago-zu-hause",
+    "was-aus-sagunt-wird"
+  ],
+  "blocks": [
+    {
+      "id": "der-speer",
+      "place": "Unter der Mauer von Sagunt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hannibal geht zu nah an die Mauer und wird getroffen",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Panik, beinahe geben sie die Belagerung auf",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum",
+            "livy-150000-at-saguntum"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Roms Schutz ist die einzige Hoffnung der Stadt. Wo bleibt Rom?",
+        "facts": [
+          "saguntum-in-romes-faith",
+          "livy-saguntum-grows-smaller"
+        ]
+      }
+    },
+    {
+      "id": "der-tajo",
+      "place": "Im Inneren Spaniens, ein Sommer früher",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Auf dem Heimweg fallen hunderttausend Mann über Hannibal her",
+          "facts": [
+            "polybius-battle-on-the-tagus",
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Er weicht aus und geht durch den Fluss",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie glauben, er habe Angst, und rennen ins Wasser",
+          "facts": [
+            "livy-hermandica-and-arbocala"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Dort warten die Reiter, am Ufer die Elefanten",
+          "facts": [
+            "polybius-battle-on-the-tagus"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Niemand wagt sich mehr an ihn heran. Niemand außer Sagunt",
+        "facts": [
+          "polybius-hannibal-spared-saguntum-at-first",
+          "livy-all-south-of-ebro-punic"
+        ]
+      }
+    },
+    {
+      "id": "die-boten",
+      "place": "Neukarthago, im Winter",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Sagunt ruft in Rom um Hilfe, und Rom hört lange nicht hin",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Endlich kommen Gesandte und verlangen: nicht über den Ebro, nicht gegen Sagunt",
+          "facts": [
+            "polybius-saguntum-keeps-sending-envoys",
+            "saguntum-in-romes-faith"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Sagunt liegt auf Hannibals Seite der Linie",
+          "facts": [
+            "ebro-treaty-polybius",
+            "livy-ebro-treaty-saguntum-free"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal wird laut und wirft Rom die Hinrichtungen vor",
+          "facts": [
+            "hoyos-romans-execute-saguntines",
+            "hoyos-anger-with-a-purpose"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "ebro-treaty-polybius",
+          "livy-ebro-treaty-saguntum-free"
+        ],
+        "how": "Beide Fassungen des Vertrags stehen nebeneinander, jeder Schreiber einmal genannt. Es wird nicht entschieden."
+      },
+      "hook": {
+        "what": "Die Römer sind sicher: Es gibt Krieg, und zwar in Spanien",
+        "facts": [
+          "polybius-saguntum-keeps-sending-envoys"
+        ]
+      }
+    },
+    {
+      "id": "die-falsche-richtung",
+      "place": "Adria und Spaniens Küste, zur selben Zeit",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Rom schickt ein Heer los, nach Osten",
+          "facts": [
+            "polybius-rome-looks-to-illyria"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hannibal marschiert geradewegs nach Sagunt",
+          "facts": [
+            "saguntum-besieged"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er hat gerechnet, was ihm die Stadt bringt",
+          "facts": [
+            "polybius-hannibals-reasons-for-saguntum"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Kein Feind im Rücken, wenn er weiterzieht. Wohin?",
+        "facts": [
+          "polybius-hannibals-reasons-for-saguntum"
+        ]
+      }
+    },
+    {
+      "id": "die-mauer",
+      "place": "Vor der Mauer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Rammbock soll an die flache Ecke",
+          "facts": [
+            "livy-saguntum-rich-city"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Genau dort sind Turm, Mauer und Männer am stärksten",
+          "facts": [
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal geht selbst nach vorn, und der Speer trifft ihn",
+          "facts": [
+            "polybius-hannibal-digs-with-his-men",
+            "livy-hannibal-wounded-at-saguntum"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Ein paar Tage Stille, aber hinter den Schutzdächern bauen sie weiter",
+        "facts": [
+          "livy-hannibal-wounded-at-saguntum"
+        ]
+      }
+    },
+    {
+      "id": "die-bresche",
+      "place": "In der Lücke zwischen Trümmern und Häusern",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Drei Türme stürzen ein",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "In der Lücke steht eine Reihe Männer",
+          "facts": [
+            "livy-three-towers-fall"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der brennende Speer kostet die Angreifer ihre Schilde",
+          "facts": [
+            "livy-falarica"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Die Verteidiger treiben sie bis ins Lager zurück",
+          "facts": [
+            "livy-saguntines-drive-them-back"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Die Stadt hat ein Loch in der Mauer, und sie hält",
+        "facts": [
+          "livy-saguntines-drive-them-back"
+        ]
+      }
+    },
+    {
+      "id": "der-rat",
+      "place": "Am Strand, dann in Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Römer landen, aber es sind nur Gesandte, und Hannibal hat keine Zeit",
+          "facts": [
+            "livy-hannibal-turns-envoys-away"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Vielleicht gab es diese Landung nie",
+          "facts": [
+            "roman-envoys-before-or-in-the-siege",
+            "hoyos-embassy-moved-into-the-siege"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hanno warnt wieder: Die Trümmer fallen auf unsere Köpfe",
+          "facts": [
+            "livy-hanno-warns-carthage",
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Keiner gibt ihm recht",
+          "facts": [
+            "livy-hanno-warns-carthage"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "roman-envoys-before-or-in-the-siege"
+        ],
+        "how": "Die Szene wird erst mit Livius erzählt, dann stellt Polybius sie infrage, und Hoyos sagt, warum sie erfunden sein könnte."
+      },
+      "hook": {
+        "what": "Karthago gibt Sagunt die Schuld. Die Gesandten gehen mit leeren Händen",
+        "facts": [
+          "livy-hanno-warns-carthage"
+        ]
+      }
+    },
+    {
+      "id": "die-stadt-wird-kleiner",
+      "place": "In der Stadt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die Belagerer ruhen, die Stadt baut Tag und Nacht",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Der fahrende Turm und die Spitzhacken bringen die Mauer zu Fall",
+          "facts": [
+            "livy-tower-and-pickaxes"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Mauer hinter Mauer, und Sagunt wird jeden Tag kleiner",
+          "facts": [
+            "livy-saguntum-grows-smaller"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Rom ist in Illyrien und mit sich selbst uneins",
+          "facts": [
+            "goldsworthy-why-rome-was-slow",
+            "hoyos-senate-deadlocked",
+            "hoyos-rome-missed-a-chance"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hannibal ist fort, doch Maharbal macht weiter",
+          "facts": [
+            "livy-hannibal-leaves-maharbal"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Maharbal zeigt Hannibal die frischen Trümmer",
+        "facts": [
+          "livy-hannibal-leaves-maharbal"
+        ]
+      }
+    },
+    {
+      "id": "das-angebot",
+      "place": "In Hannibals Lager und im Rat von Sagunt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Alkon bittet heimlich um Gnade und kommt nicht zurück",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Alorcus geht hinein und sagt, was keiner sagen will",
+          "facts": [
+            "livy-alorcus-brings-terms"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Leben und alles verlieren, Nein sagen, oder noch einen Tag warten: Was tust du?",
+        "without_fact": "question"
+      }
+    },
+    {
+      "id": "das-feuer",
+      "place": "Marktplatz und Burg, dann Rom und Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die ersten Männer geben keine Antwort und werfen Gold und sich selbst ins Feuer",
+          "facts": [
+            "livy-gold-into-the-fire"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "An der Burg stürzt ein Turm ein, und niemand hält Wache",
+          "facts": [
+            "livy-saguntum-taken"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hannibal nimmt die Stadt",
+          "facts": [
+            "livy-saguntum-taken",
+            "saguntum-taken-eighth-month"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er teilt die Beute und behält das Geld für einen Feldzug",
+          "facts": [
+            "polybius-saguntum-booty"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Erst jetzt schickt Rom fünf Männer nach Karthago",
+          "facts": [
+            "livy-rome-hears-of-saguntum",
+            "livy-five-old-envoys"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: In der Falte der Toga stecken Frieden und Krieg. Was soll ich euch dalassen?",
+        "facts": [
+          "toga-peace-or-war"
+        ]
+      }
+    }
+  ]
+}
