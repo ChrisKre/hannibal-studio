@@ -34,6 +34,7 @@
     {
       "place": "capua",
       "besieged": true,
+      "by": "rome",
       "facts": [
         "livy-capua-ringed-by-three-armies"
       ]

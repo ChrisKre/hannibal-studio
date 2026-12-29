@@ -65,7 +65,7 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 | Two versions side by side | `signs`: `versions`, two facts that disagree | Time, words | 4 |
 | Sidebar | `signs`: `sidebar`, a title, three to five rows, each with its fact | Time, title | 4 |
 | Ribbon of the years | `signs`: `ribbon`; the year comes from the realms | Time | 4 |
-| Siege ring | Nothing: a state of the city, from events ([below](#cities-through-the-war)) | Like the city | 5 |
+| Siege ring | Nothing: a state of the city, from events (works) | Like the city | 5 |
 | Land changes sides | `realms` with `after` (works); new: the place it spreads from | Time (works) | 5 |
 | A city wavers | `signs`: `waver`, the city, the fact, how it ends | Time | 5 |
 | Bond between allies | `signs`: `bond`, two sides, the event | Time | 5 |
@@ -83,7 +83,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | **2. What moves on the map** | Dashed plan, letter and race: built ([README](README.md#signs-with-a-way)). Left: trail (waits for how armies march), wake, fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
-| **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
+| **5. The cities change sides** | Siege ring: built. Left: spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
 
 ### Smaller proposals
 
@@ -132,7 +132,7 @@ Colour shows who holds the city, the ring shows the siege, size shows its weight
 | Order | What | First needed by |
 |---|---|---|
 | 1 | Facts for the holders and for Capua's siege: collected ([#523](https://github.com/ChrisKre/hannibal-studio/issues/523)). Open: the year Saguntum came back to Rome, and Tarentum's year, on which Livy's own sources disagree | Episodes 11 to 17 |
-| 2 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): the states besieged, taken and burnt, and four general pieces | Episode 2 for the states, 5 for the pieces |
+| 2 | [#419](https://github.com/ChrisKre/hannibal-studio/issues/419): besieged and burning are built ([README](README.md#cities)); left: a city that stays burnt, and four general pieces | Episode 2 for the state, 5 for the pieces |
 
 What earlier episodes have shown is worked out from the scenes in the order of the episodes, never written down by hand.
 

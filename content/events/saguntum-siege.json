@@ -44,6 +44,7 @@
     {
       "place": "saguntum",
       "besieged": true,
+      "by": "carthage",
       "facts": [
         "saguntum-besieged"
       ]
