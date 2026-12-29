@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks the likeliest reason why Rome did nothing for Saguntum was that the Senate could not agree; he finds Polybius' reason, the war in Illyria, true only up to a point, since that war was over by late summer",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.1"
+    }
+  ],
+  "hook": "Why does nobody come? Perhaps Rome cannot agree",
+  "status": "compared",
+  "compared": {
+    "hash": "4c097aba690fca11f93ec10af28d0fd377cb968ece950407f1ddf7adeeb2cc09"
+  }
+}

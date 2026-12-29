@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks the shouting and the trumpets startled Hannibal's elephants into charging too early, and that most of them had probably been caught only recently and were poorly trained",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p304"
+    }
+  ],
+  "hook": "Hannibal's elephants may have charged before he wanted them to",
+  "status": "compared",
+  "compared": {
+    "hash": "bea66d367d58ff2468c132cac81a9cea2b19fd3d78566a7e0ff5e45c653ba52b"
+  }
+}

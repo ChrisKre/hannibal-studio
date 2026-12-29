@@ -1,0 +1,9 @@
+{
+  "fact": "goldsworthy-size-of-the-armies-at-zama",
+  "hash": "89b8d8d8c94087c8e2d771b95c1e204d2d1f31372d31b25dd1cc25c9f1df3fba",
+  "verdict": "supported",
+  "reason": "Goldsworthy p302 calls the army sizes unknown, thinks Rome likely weaker in foot and clearly stronger in horse, reports the same Appian figures (Masinissa's men extra), and warns against relying on Appian.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

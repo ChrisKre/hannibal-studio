@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos thinks the story of Hannibal's laugh is probably invented: it is built like the story of the man he pulled from the platform, its moral is laid on thick, and Livy himself later puts the first payment in 199, not 201",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c15.1"
+    }
+  ],
+  "hook": "Did Hannibal really laugh?",
+  "status": "compared",
+  "disputed_by": [
+    "livy-hannibal-laughs"
+  ],
+  "compared": {
+    "hash": "ef4d08c28f99a5fb95301d271f1741621a3d6b6110f2e5ba833ddd9157bd5a37"
+  }
+}

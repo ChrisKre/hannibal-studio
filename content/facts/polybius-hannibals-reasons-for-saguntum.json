@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius gives Hannibal's reasons for taking Saguntum: it would end the Romans' hope of fighting the war in Iberia, frighten the tribes, leave no enemy behind him on the march, bring supplies and booty for his soldiers, and win goodwill at Carthage through the spoils sent home",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "disappoint the Romans in their expectation of making Iberia the seat of war"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "strike a general terror"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "without leaving an enemy on his rear"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "secure him abundant supplies for his expedition"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "conciliate the goodwill of those who remained at Carthage by the spoils which would be sent home"
+    }
+  ],
+  "hook": "Why Hannibal wants Saguntum: Polybius makes a list",
+  "status": "compared",
+  "compared": {
+    "hash": "dd25451450b6b1717a56f752a4c47b4e170d5a2bb1fe0cffbe8b9f4c2afd022e"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-scipio-speaks-for-hannibal",
+  "hash": "ec5b925b322ee828e8cea78ed27b2dc4183d6024f2d7f0bd3558095467ab841e",
+  "verdict": "supported",
+  "reason": "Livy 33.47 [4]-[6] gives Scipio's long opposition, both of his reasons and the three envoys sent in the end.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

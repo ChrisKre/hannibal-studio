@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the people of Saguntum kept sending envoys to Rome, in fear for themselves and to report the growing power of Carthage in Iberia; the Romans long paid no heed, and then sent men to see for themselves",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "the people of Saguntum kept sending ambassadors to Rome"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "trembled for their own existence"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "For a long time the Romans disregarded their words: but now they sent out some commissioners to see what was going on"
+    }
+  ],
+  "hook": "Saguntum keeps warning Rome, and for a long time Rome does not listen",
+  "status": "compared",
+  "compared": {
+    "hash": "66349cf3b72587a321d864d89203f95bbd235a552b29a4d188f6d87418175de8"
+  }
+}

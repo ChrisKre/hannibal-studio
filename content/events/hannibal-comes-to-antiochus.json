@@ -1,0 +1,23 @@
+{
+  "title": "Hannibal comes to King Antiochus",
+  "facts": [
+    "livy-hannibal-reaches-antiochus"
+  ],
+  "who": [
+    "hannibal",
+    "antiochus"
+  ],
+  "when": {
+    "date": {
+      "from": "195",
+      "to": "195",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-flees-from-carthage"
+  ],
+  "before": [
+    "hannibal-plans-a-new-war"
+  ]
+}

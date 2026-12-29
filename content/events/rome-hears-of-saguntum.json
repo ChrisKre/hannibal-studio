@@ -1,0 +1,23 @@
+{
+  "title": "Rome hears that Saguntum has fallen",
+  "facts": [
+    "livy-rome-hears-of-saguntum",
+    "senate-debate-after-saguntum-disputed"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-falls"
+  ],
+  "before": [
+    "war-declared-at-carthage"
+  ]
+}

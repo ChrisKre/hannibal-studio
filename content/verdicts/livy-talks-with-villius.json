@@ -1,0 +1,8 @@
+{
+  "fact": "livy-talks-with-villius",
+  "hash": "dd7e9ada661cc6d36702e7599f79e4bd2645949c04da50bf97bf375adf263217",
+  "verdict": "supported",
+  "reason": "Livy 35.14 [2]-[4] gives the frequent talks at Ephesus, both aims, and the king's lowered trust as if it had been intended.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

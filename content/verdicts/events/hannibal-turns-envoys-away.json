@@ -1,0 +1,8 @@
+{
+  "event": "hannibal-turns-envoys-away",
+  "hash": "6199d5b07e04c14b3c58cb5527673dc95dcaa681ec29f2056d5478b92a7e06b1",
+  "verdict": "supported",
+  "reason": "Livy 21.9 [3] has men sent by Hannibal to meet the envoys at the sea (\"obviam ad mare missi\") and refuse them; the guessed 219 fits Hoyos c7.3, which puts the siege in the year after 220. Hoyos c7.3 and Goldsworthy p145 both reject the episode, but the title credits it to Livy only.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

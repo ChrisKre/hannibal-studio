@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal took the sudden Roman interest in Saguntum for the start of a new Roman move against Carthage, like those of 264 and 237, and so concluded that Rome meant to unsettle Punic Spain or even provoke a war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.4"
+    }
+  ],
+  "hook": "Hannibal thinks he has seen this before",
+  "status": "compared",
+  "compared": {
+    "hash": "33e35ce3bae2a1569cd76ee4053fb13005ae8f54a8717bd4a08195f0d7aa8d31"
+  }
+}

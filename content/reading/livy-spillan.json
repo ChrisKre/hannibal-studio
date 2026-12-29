@@ -4051,6 +4051,425 @@
       ],
       "covered": [],
       "note": "Read with the Latin."
+    },
+    "30.37": {
+      "date": "2026-12-28",
+      "hash": "4bdf529eaa18cb01620a50a6bce73c8fe59e4f5d439022c3c68d9c44b2738ecc",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.38": {
+      "date": "2026-12-28",
+      "hash": "497805fd2cf844cb1b35211e1a73496ee0c5a5523cbdcea16cce2054fc9a0f2e",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.39": {
+      "date": "2026-12-28",
+      "hash": "116ac1bd937fd8c42d9d1abd501861ff201dceadc7a0a142cb0625de171cdea6",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.40": {
+      "date": "2026-12-28",
+      "hash": "2fbf118553beaf360d97c2b5976ecfe1a34fa021ca51b7134cde11f3f8f81190",
+      "facts": [
+        "livy-a-consul-wants-the-glory"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.41": {
+      "date": "2026-12-28",
+      "hash": "697d1532fd2d5d5f6bd50830398e483b6abb3749cf1a1960054a58dbd9b64972",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.42": {
+      "date": "2026-12-28",
+      "hash": "6778f0ef7966d6b53a6469fb617cc416b28be47b0b43f9ee68c432e6da235533",
+      "facts": [
+        "livy-by-the-same-gods",
+        "macedonians-at-zama-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.43": {
+      "date": "2026-12-28",
+      "hash": "8ca686ed50938d60a7f213786ffde6b1ab5141b07d11541878a8dec9721b8880",
+      "facts": [
+        "livy-a-consul-wants-the-glory",
+        "livy-carthages-fleet-burns",
+        "livy-fate-of-the-deserters"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.44": {
+      "date": "2026-12-28",
+      "hash": "b69cca298ab8e3dd2d03c9dae16aad92e011862da7088fc4528037f6d8d269d9",
+      "facts": [
+        "livy-hannibal-laughs",
+        "livy-war-ends-in-its-seventeenth-year"
+      ],
+      "covered": [
+        "livy-masinissa-gets-cirta"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "30.45": {
+      "date": "2026-12-28",
+      "hash": "eefe4606919305ffa4119532a1ab22bc29a8c721fa06cef6a932bf2b06e9ac02",
+      "facts": [
+        "livy-scipios-road-to-rome",
+        "livy-syphax-in-the-triumph-disputed",
+        "livy-the-name-africanus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "33.45": {
+      "date": "2026-12-28",
+      "hash": "4c8f0725d7ebbb8cf14efac4a1ede09e758f71d75a3003a89039429a18bb3f1d",
+      "facts": [
+        "livy-hannibals-enemies-write-to-rome"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "33.46": {
+      "date": "2026-12-28",
+      "hash": "10cc97fadbb2cf03adc84f7896fe44efcb204ac784e36bcaa65b6bf6d9707794",
+      "facts": [
+        "livy-hannibal-breaks-the-judges",
+        "livy-hannibal-finds-the-stolen-money"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "33.47": {
+      "date": "2026-12-28",
+      "hash": "704690a6eac2b70cf9aa2eb9f17297826154f812eef651f7f7b429cbaa9c1afc",
+      "facts": [
+        "livy-hannibal-finds-the-stolen-money",
+        "livy-hannibal-flees-carthage",
+        "livy-hannibals-enemies-write-to-rome",
+        "livy-scipio-speaks-for-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "33.48": {
+      "date": "2026-12-28",
+      "hash": "2a24f668c8191f0b6c24c94c0263838df2572152cfb42929f27f97a302137217",
+      "facts": [
+        "livy-carthage-misses-hannibal",
+        "livy-hannibal-borrows-the-sails",
+        "livy-hannibal-flees-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "33.49": {
+      "date": "2026-12-28",
+      "hash": "efed1a1b6807f78132c7a2040a3464b10e15e7901860f08fff6dbf1ed9324565",
+      "facts": [
+        "livy-hannibal-reaches-antiochus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "34.60": {
+      "date": "2026-12-28",
+      "hash": "a4c970b7a8fb9a4b5e3cbc601b5caa2dda0a0fe3cb1f5be430757474eb0e1af8",
+      "facts": [
+        "livy-hannibals-plan-for-antiochus"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "34.61": {
+      "date": "2026-12-28",
+      "hash": "b0260ce2aa5c69bf3386a0b39c0f4b4f69cba138aa9aec0d03dcf04ac08c5c9d",
+      "facts": [
+        "livy-aristos-notice"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "34.62": {
+      "date": "2026-12-28",
+      "hash": "b8e40a71c2c4fca8a09d09b9ecd509d381c984116b329aaf4f3c27c9fb666858",
+      "facts": [
+        "livy-masinissa-takes-the-emporia"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "35.14": {
+      "date": "2026-12-28",
+      "hash": "86336ee232b8c80e33849ba46fb321a57d727c5a9bf33e5245c95a2cc0c5f1ed",
+      "facts": [
+        "livy-hannibal-names-the-greatest-generals",
+        "livy-talks-with-villius"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "35.19": {
+      "date": "2026-12-28",
+      "hash": "5d92f25587fac2ab67f4d946038de45f3d464b2195c7dea47a7b4fa96db5b69c",
+      "facts": [
+        "livy-hannibal-tells-the-king-of-his-oath"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "36.7": {
+      "date": "2026-12-28",
+      "hash": "78b442b2b10930dd372d57000f4a296dbd46d8e4e69096ab958e4b7102dd51f3",
+      "facts": [
+        "livy-win-philip-hannibal-advises"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "37.23": {
+      "date": "2026-12-28",
+      "hash": "552bc72e582940a349f0d1608905bf64e773aeca36eafed070741601b94cc3ba",
+      "facts": [
+        "livy-hannibal-loses-at-sea"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "37.24": {
+      "date": "2026-12-28",
+      "hash": "70dbe10840d678dfc860997c51cc689c55e8dcfae3595d1c73d3b7990b409ed4",
+      "facts": [
+        "livy-hannibal-loses-at-sea"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "39.50": {
+      "date": "2026-12-28",
+      "hash": "9dcd1c41e644b366f4e43784eb7ccc7b9d7017945c94c397c7ba406bd3d78844",
+      "facts": [
+        "livy-hannibal-and-scipio-same-year-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "39.52": {
+      "date": "2026-12-28",
+      "hash": "c244a2ec1c753221103f28ec89e5de650297cf0c57a80d6e9e0182965962c13b",
+      "facts": [
+        "livy-hannibal-and-scipio-same-year-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "39.51": {
+      "date": "2026-12-28",
+      "hash": "9c90437f22f11188fecb1706fc9a508ca890fbfe182a5dc272e75a988deb917e",
+      "facts": [
+        "livy-hannibals-last-words",
+        "livy-seven-ways-out",
+        "livy-whose-idea-was-hannibals-death"
+      ],
+      "covered": [
+        "hannibal-takes-poison"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.7": {
+      "date": "2026-12-28",
+      "hash": "b8f6948b02c5c4847d33c72ba2e13892296dfd18c96a080ca97d4c7bed2fec4f",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum",
+        "livy-saguntum-rich-city"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.8": {
+      "date": "2026-12-28",
+      "hash": "b0b000cc90ae56be61c6a4ae2047eb709471557bfdf6d8d379b6280393674dab",
+      "facts": [
+        "livy-150000-at-saguntum",
+        "livy-falarica",
+        "livy-hannibal-wounded-at-saguntum",
+        "livy-three-towers-fall"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.9": {
+      "date": "2026-12-28",
+      "hash": "b90bc9f7b333f8868454c4de04b1fb9b4d95055c52070b58ba1a14ee57485893",
+      "facts": [
+        "livy-hannibal-turns-envoys-away",
+        "livy-saguntines-drive-them-back",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.10": {
+      "date": "2026-12-28",
+      "hash": "2f7f46bfebef4a1fffbbf315eba376f80bb107f79893583e4382a32dda82c5f1",
+      "facts": [
+        "livy-hanno-warns-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.11": {
+      "date": "2026-12-28",
+      "hash": "dc1e50fe203a69d7981505934d18eff320ac1a65faa83379b21e9062afc86366",
+      "facts": [
+        "livy-hannibal-leaves-maharbal",
+        "livy-hanno-warns-carthage",
+        "livy-saguntum-grows-smaller",
+        "livy-tower-and-pickaxes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.12": {
+      "date": "2026-12-28",
+      "hash": "e2e88e2e518522458e240ca27bfe72b62e9df08550f1980d02e6aa6c405c9e47",
+      "facts": [
+        "livy-alorcus-brings-terms",
+        "livy-hannibal-leaves-maharbal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.13": {
+      "date": "2026-12-28",
+      "hash": "3ec19ee4121af6d1ce444e5fb9fcb062be83b500c94a02ffe770949818f95421",
+      "facts": [
+        "livy-alorcus-brings-terms"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.14": {
+      "date": "2026-12-28",
+      "hash": "2b1b67c34c20218c75e3c97055154591d091d9d8903cfe2d4da1a832512047e9",
+      "facts": [
+        "livy-gold-into-the-fire",
+        "livy-saguntum-taken"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.15": {
+      "date": "2026-12-28",
+      "hash": "a7901427d64fec87dd8be4070f89e0ed95dbc385ef137d87444753d7e1f0563a",
+      "facts": [
+        "livy-doubts-the-eighth-month"
+      ],
+      "covered": [
+        "scipio-consul"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.16": {
+      "date": "2026-12-28",
+      "hash": "0bbef8df329010a0c9dc3d574cd8a09078839a591181f97a42de31c699d66ba6",
+      "facts": [
+        "livy-rome-hears-of-saguntum",
+        "senate-debate-after-saguntum-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.18": {
+      "date": "2026-12-28",
+      "hash": "4f5ab2786fe8f174dfa838f66e309c7c5c6d1a98498b8046f0afbc9960955bda",
+      "facts": [
+        "livy-five-old-envoys"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.1": {
+      "date": "2026-12-28",
+      "hash": "39b403e929088b7ab80c5062599befa87e1f73039d6879269e62ba89ca820bf3",
+      "facts": [
+        "livy-hamilcar-galled-by-sicily-and-sardinia"
+      ],
+      "covered": [
+        "livy-oath-story"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.2": {
+      "date": "2026-12-28",
+      "hash": "9197d42633eed961689509f1fffe9011aa974a7117e86f32fb48741963e4fb24",
+      "facts": [
+        "hasdrubals-murder-told-two-ways",
+        "livy-hamilcar-would-have-gone-to-italy",
+        "livy-hasdrubal-murdered",
+        "livy-hasdrubal-wins-by-friendship"
+      ],
+      "covered": [
+        "livy-ebro-treaty-saguntum-free"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.3": {
+      "date": "2026-12-28",
+      "hash": "066a7b3f3533f9acbadb68b24d1362e7df6d00496ce02c8a48ed0a9a01fde42a",
+      "facts": [
+        "livy-hanno-against-the-young-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.4": {
+      "date": "2026-12-28",
+      "hash": "919d93656b741c3e40622df01321af9911b112d310c8f4be4ab0711733905de7",
+      "facts": [
+        "livy-hamilcar-given-back",
+        "livy-hannibal-the-soldier",
+        "livy-hannibals-vices-doubted",
+        "livy-hanno-against-the-young-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.5": {
+      "date": "2026-12-28",
+      "hash": "62feadcb693b9c2522bfb37cdad0b0493bf19aff565a69f459e7f12cc989237c",
+      "facts": [
+        "livy-hannibal-first-day-of-command"
+      ],
+      "covered": [
+        "livy-all-south-of-ebro-punic",
+        "livy-hermandica-and-arbocala",
+        "livy-olcades-in-reach-not-rule"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.6": {
+      "date": "2026-12-28",
+      "hash": "3776f41ab3e77fedfbfd7853aaac3aa400062912a76d1fead4716c2922368cd9",
+      "facts": [],
+      "covered": [
+        "scipio-consul"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

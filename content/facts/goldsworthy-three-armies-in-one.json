@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says Hannibal's force at Zama was made of three different armies that there had been no time to join into one; his own veterans were less than half of it, and he left it to other officers to speak to the first two lines",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p303"
+    }
+  ],
+  "hook": "Hannibal leads three armies that have not become one",
+  "status": "compared",
+  "compared": {
+    "hash": "ea85fcd90f7f881a1be86a38a34225405cec178684e52fc16c19d6d379115df5"
+  }
+}

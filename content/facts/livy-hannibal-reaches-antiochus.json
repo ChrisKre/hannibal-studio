@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Tyre, the city that had founded Carthage, received Hannibal as if he had come to a second home; he sailed on to Antioch, where the king had already left, and caught up with Antiochus at Ephesus, who was still undecided about a war with Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-49",
+      "words": "he was received by those founders of Carthage, as if in a se- cond native country"
+    },
+    {
+      "source": "livy-spillan-33-49",
+      "words": "He then sailed to Antioch; where, hearing that the king had already left the place"
+    },
+    {
+      "source": "livy-spillan-33-49",
+      "words": "At Ephesus, he overtook the king, who was still hesitating in his mind"
+    }
+  ],
+  "hook": "In Tyre he is received as if he had come home",
+  "status": "compared",
+  "compared": {
+    "hash": "a9cd03177aa6d692ac0f9bfceab097247ddc6ea5a336dd4b973d296998724b53"
+  }
+}

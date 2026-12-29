@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-names-the-greatest-generals",
+  "hash": "b1e25243e1268f94226ede82c7bb12d85f2b849421f8ebdef39f82a55f6d0295",
+  "verdict": "supported",
+  "reason": "Livy 35.14 [5]-[11] gives the source chain (Claudius after Acilius), Ephesus, the ranking and the answer about beating Scipio.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

@@ -1,8 +1,8 @@
 {
   "event": "saguntum-falls",
-  "hash": "e3f09a623514d47d3531e2af54262bab2d9b07f32c971509cdbbd6d391dee435",
+  "hash": "6cb9489a4c8c937cf8fdcd08d69a83971034ce24d19fe8e4cd7232cf20352bcc",
   "verdict": "supported",
-  "reason": "Polybius 3.17 says the town was taken 'After a siege extending to the eighth month'. The year 219 is marked guessed and is not contradicted.",
+  "reason": "Polybius 3.17 gives the place and the eighth month, Livy 21.14 has Hannibal himself storm the town, and nothing contradicts the guessed year 219.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

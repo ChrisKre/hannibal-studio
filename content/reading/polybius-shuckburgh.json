@@ -1286,6 +1286,234 @@
       "facts": [],
       "covered": [],
       "note": "Antiochus at Armosata: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "15.17": {
+      "date": "2026-12-28",
+      "hash": "e127f8b52b21ac04e7c421149fbcc9c809b4714e5b4eac96eeb3eb3756313d45",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.18": {
+      "date": "2026-12-28",
+      "hash": "140670c6a3e37dde009cd882439f69f6777d318b4e674300709f95bfbd1420a2",
+      "facts": [
+        "polybius-carthage-keeps-its-laws",
+        "polybius-masinissas-claim-in-the-peace"
+      ],
+      "covered": [
+        "peace-terms-201"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.19": {
+      "date": "2026-12-28",
+      "hash": "2696b4db64954c81dd12c6b1a22a27c1503ab0d45d832f63bfb91c1b2c68f422",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.14": {
+      "date": "2026-12-28",
+      "hash": "2ebd61b6e20a1d5254e0140a14986029156e299f58a8eb627b2f194c1fc0f613",
+      "facts": [
+        "polybius-hannibal-spared-saguntum-at-first"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.15": {
+      "date": "2026-12-28",
+      "hash": "3e756e4890a7b3245a07216cf858d33a85eb6294a82649909a3a14785f7cbea4",
+      "facts": [
+        "polybius-saguntum-keeps-sending-envoys",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "new-carthage-the-capital",
+        "saguntines-wronged-carthages-subjects",
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.16": {
+      "date": "2026-12-28",
+      "hash": "040980da702345d2d0e4da575d745c36e0fa040e31035c9d0b326b64089964b0",
+      "facts": [
+        "polybius-rome-looks-to-illyria"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.17": {
+      "date": "2026-12-28",
+      "hash": "0a3a5f7be35d0c2ee69bba3f845826d98f14d7c1b8313e4999d6a5292a9f5fda",
+      "facts": [
+        "polybius-hannibal-digs-with-his-men",
+        "polybius-hannibals-reasons-for-saguntum",
+        "polybius-saguntum-booty",
+        "polybius-saguntum-place-and-soil",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [
+        "saguntum-besieged",
+        "saguntum-taken-eighth-month"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.20": {
+      "date": "2026-12-28",
+      "hash": "5e34f869e24a9b9a3dca590a89239152438d28e43fe54afff841654de99d9977",
+      "facts": [
+        "senate-debate-after-saguntum-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.21": {
+      "date": "2026-12-28",
+      "hash": "02d61c00594c8bcc087c981a499ea74a44755bce2ee02e858aa57da78b23e415",
+      "facts": [
+        "polybius-carthage-pleads-the-treaty"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.8": {
+      "date": "2026-12-28",
+      "hash": "56fe72e35a66b0b3f055fbf8f4703d19e4e04538911aef92f2a9e0f4c39fff90",
+      "facts": [
+        "polybius-against-fabius-on-hannibals-war"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.9": {
+      "date": "2026-12-28",
+      "hash": "cc5f194dc36f002c96f24a18d24ebefca59423b3153d35b6e12a884de7479123",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.10": {
+      "date": "2026-12-28",
+      "hash": "8942fe328f9ea38d776d78c2f1f83e029a6b5d5f9acd2cfb258d52b832a2eb01",
+      "facts": [
+        "polybius-three-causes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.12": {
+      "date": "2026-12-28",
+      "hash": "6edd9a35b5882b1bdce74126027d4e0b0d0f4eb8380f8682330a20285321eba1",
+      "facts": [
+        "polybius-hamilcar-inspired-hatred"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.24": {
+      "date": "2026-12-28",
+      "hash": "3a589fe8fd0d159809fc726129ff1960364373d3d82d5ce29ad5c0f719dfd0d2",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.27": {
+      "date": "2026-12-28",
+      "hash": "55c64ef344c208236157757103c40b17f72461f540d78906307378541618a365",
+      "facts": [],
+      "covered": [
+        "ebro-treaty-polybius",
+        "sardinia-given-up"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.28": {
+      "date": "2026-12-28",
+      "hash": "f335284bfa6a22680d0118a0635c9695ae2fb0b9f303b2634bcef5f9f71d16c4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.29": {
+      "date": "2026-12-28",
+      "hash": "281af4c005cf4e82ae942e3b307e5b3fe15ebd308b69fbd388093aad5d2e0613",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.30": {
+      "date": "2026-12-28",
+      "hash": "2d9badf1cc12fcc4ca85fe542439d44b1a838936ed1ba6501427ef286a783eab",
+      "facts": [
+        "polybius-who-is-to-blame"
+      ],
+      "covered": [
+        "saguntum-in-romes-faith"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.1": {
+      "date": "2026-12-28",
+      "hash": "78427b753c1d3b7b9b564df84833ac56c0b0ba6b12eb37be8e8dda707e9029c7",
+      "facts": [
+        "hamilcars-death-disputed",
+        "polybius-hamilcar-crosses-with-his-son",
+        "polybius-hamilcar-dies-fighting"
+      ],
+      "covered": [
+        "hamilcar-made-iberians-subjects",
+        "rome-holds-sicily-but-hieros-part",
+        "rome-settled-italy-first"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.13": {
+      "date": "2026-12-28",
+      "hash": "8efe393d01efe2764883ab0509ab0518269e226404b7aac39c2453d755af82f5",
+      "facts": [
+        "polybius-new-carthage-worries-rome"
+      ],
+      "covered": [
+        "ebro-treaty-polybius"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.36": {
+      "date": "2026-12-28",
+      "hash": "cf89a9873607d8a8ec385387e8e3f235d855e9cf5ecf6719d0fd7b5bf5640845",
+      "facts": [
+        "hasdrubals-murder-told-two-ways"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.11": {
+      "date": "2026-12-28",
+      "hash": "04562c4bc3053e267546f57db15328ba0548b21b91f668711c82c6088b690de6",
+      "facts": [],
+      "covered": [
+        "oath-at-the-altar"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.13": {
+      "date": "2026-12-28",
+      "hash": "b87138afe7f258a29c82e64d303b06e68a467d347e450e8447fefa5a36219959",
+      "facts": [
+        "polybius-hannibal-takes-althaea"
+      ],
+      "covered": [
+        "army-elects-hannibal",
+        "carthage-held-most-of-iberia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says anger drove everyone in Scipio's council to want Carthage destroyed; but they thought of how long the siege of so strong a city would take, and Scipio himself was troubled that a successor might come and take the glory of a war he had finished, so all turned to peace",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-36",
+      "words": "iusta ira omnes ad delendam stimulabat Carthaginem"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "quam longi temporis obsidio tam munitae et tam validae urbis"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "ipsum Scipionem exspectatio successoris venturi ad paratam alterius labore ac periculo finiti belli famam sollicitaret, ad pacem omnium animi versi sunt"
+    }
+  ],
+  "hook": "They would like to destroy Carthage, and make peace instead",
+  "status": "compared",
+  "compared": {
+    "hash": "1dadb7fbe4d3bc9605f873747fe221ff18ae994763bc0018c0eca26f34c3577f"
+  }
+}

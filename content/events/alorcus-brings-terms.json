@@ -1,0 +1,33 @@
+{
+  "title": "Alorcus brings Hannibal's terms into Saguntum",
+  "facts": [
+    "livy-alorcus-brings-terms",
+    "livy-gold-into-the-fire"
+  ],
+  "who": [
+    "saguntum"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-alorcus-brings-terms"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "maharbal-leads-the-siege"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

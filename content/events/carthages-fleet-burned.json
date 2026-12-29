@@ -1,0 +1,24 @@
+{
+  "title": "Scipio burns Carthage's fleet and punishes the deserters",
+  "facts": [
+    "livy-carthages-fleet-burns",
+    "livy-fate-of-the-deserters"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-votes-for-the-peace"
+  ],
+  "topics": [
+    "navy",
+    "prisoners"
+  ]
+}

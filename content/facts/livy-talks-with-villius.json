@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the Roman envoy Villius often sought talks with Hannibal at Ephesus, to learn his plans and to calm his fear of Rome; nothing else came of them than that the king trusted Hannibal less, as surely as if that had been the purpose",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-35-14",
+      "words": "to procure frequent interviews with Hannibal"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "to sound his intentions, if possible, and to remove his apprehensions of danger"
+    },
+    {
+      "source": "livy-spillan-35-14",
+      "words": "as effectually as if it had been intentionally sought; the lowering Hannibal in the esteem of the king"
+    }
+  ],
+  "hook": "Talks with a Roman cost Hannibal the king's trust",
+  "status": "compared",
+  "compared": {
+    "hash": "d068e4e1457a1fdee853606a0653a96e5458b332b5a8725a22e01dc70495c85d"
+  }
+}

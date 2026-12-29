@@ -1,0 +1,39 @@
+{
+  "title": "Scipio comes home and triumphs",
+  "facts": [
+    "livy-scipios-road-to-rome",
+    "livy-syphax-in-the-triumph-disputed",
+    "livy-the-name-africanus"
+  ],
+  "who": [
+    "scipio-africanus"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-scipios-road-to-rome"
+    ]
+  },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "livy-scipios-road-to-rome"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "201",
+      "to": "201",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "masinissa-gets-cirta"
+  ],
+  "topics": [
+    "rome"
+  ]
+}

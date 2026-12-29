@@ -1,0 +1,9 @@
+{
+  "fact": "livy-hannibal-leaves-maharbal",
+  "hash": "67951d3b83533ba0b294a990c1dd40794e5f099b64f6fb45b53c5c50107c613d",
+  "verdict": "supported",
+  "reason": "Livy 21.11 [13] gives the departure, the two peoples, the harsh levy, the seized recruiters and the townsmen's brief relief; 21.12 [1]-[2] gives Maharbal son of Himilco, the absence nobody felt, and the three rams behind the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-28",
+  "doubted": true
+}

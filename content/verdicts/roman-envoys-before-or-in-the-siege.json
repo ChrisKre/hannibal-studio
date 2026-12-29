@@ -1,0 +1,8 @@
+{
+  "fact": "roman-envoys-before-or-in-the-siege",
+  "hash": "b4497d9463c101429155de0d447cfbce894a4b357a261b5f3ddb668e223449a3",
+  "verdict": "supported",
+  "reason": "Polybius 3.15 has the hearing at New Carthage, with the march on Saguntum following in 3.17; Livy 21.9 has envoys arrive during the siege and be met at the sea and refused.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

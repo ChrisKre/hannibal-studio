@@ -1,0 +1,23 @@
+{
+  "claim": "Livy reports from other writers that Saguntum fell in the eighth month and that Hannibal reached Italy in the fifth month after leaving New Carthage; he objects that this cannot fit the consuls of the year, so either everything went faster or the city fell, and was not first attacked, at the start of that year",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-15",
+      "words": "octavo mense quam coeptum oppugnari captum Saguntum quidam scripsere"
+    },
+    {
+      "source": "livy-latin-21-15",
+      "words": "fieri non potuit ut P. Cornelius Ti. Sempronius consules fuerint"
+    },
+    {
+      "source": "livy-latin-21-15",
+      "words": "aut omnia breviora aliquanto fuere, aut Saguntum principio anni quo P. Cornelius Ti. Sempronius consules fuerunt non coeptum oppugnari est sed captum"
+    }
+  ],
+  "hook": "Livy does the sums, and the months do not fit",
+  "status": "compared",
+  "compared": {
+    "hash": "8fbe76d59bf850b1b36494327bfa76e311f6bdd3d8ab54a8880b8ea1f5c4c6f4"
+  }
+}

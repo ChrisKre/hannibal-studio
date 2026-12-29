@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says a Celt murdered Hasdrubal by night in his own house over a private wrong; Livy says a barbarian killed him openly to avenge his master",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-2-36",
+      "words": "After eight years command in that country, he was assassinated in his own house at night by a certain Celt in revenge for some private wrong"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "barbarus eum quidam palam ob iram interfecti ab eo domini obtruncavit"
+    }
+  ],
+  "hook": "By night at home, or in the open? Two stories of one murder",
+  "status": "compared",
+  "compared": {
+    "hash": "80861327eb03c535aa8c11e878b5bc6c32264985a9fde95048e482a1764f64a8"
+  }
+}

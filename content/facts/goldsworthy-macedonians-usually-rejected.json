@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says the Macedonians in Hannibal's army at Zama are usually not believed in, because it would be very unusual for Polybius to leave out Greek troops",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p302"
+    }
+  ],
+  "hook": "Polybius is silent about the Macedonians, and that counts against them",
+  "status": "compared",
+  "disputed_by": [
+    "macedonians-at-zama-disputed"
+  ],
+  "compared": {
+    "hash": "b4fb201bd800b56b5b89610403c79f3c6bf0af7ca79d19dbe6cbf020cafaee2f"
+  }
+}

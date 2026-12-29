@@ -5,7 +5,10 @@
     "zama-losses",
     "hannibal-escapes-to-adrumetum",
     "polybius-does-not-blame-hannibal",
-    "livy-booty-of-zama"
+    "livy-booty-of-zama",
+    "goldsworthy-zama-battlefield-not-found",
+    "hoyos-a-chance-hannibal-missed",
+    "hoyos-zama-in-autumn-202"
   ],
   "who": [
     "hannibal",
@@ -17,6 +20,27 @@
     "place": "zama",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "hannibal-escapes-to-adrumetum"
+      ]
+    },
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "zama-losses"
+      ]
+    },
+    {
+      "who": "masinissa",
+      "from": [
+        "zama-elephants-turn",
+        "livy-booty-of-zama"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "202",

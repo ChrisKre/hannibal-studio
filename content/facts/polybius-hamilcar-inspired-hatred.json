@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius takes the story of Hannibal's oath as proof of Hamilcar's hatred of Rome and of the aim of his policy, and says Hamilcar filled his son-in-law Hasdrubal and his son Hannibal with a bitter resentment of Rome",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-12",
+      "words": "regard this as an unquestionable proof of the animosity of Hamilcar and of the aim of his general policy"
+    },
+    {
+      "source": "polybius-shuckburgh-3-12",
+      "words": "he inspired his son-in-law Hasdrubal and his son Hannibal with a bitterness of resentment against Rome which nothing could surpass"
+    }
+  ],
+  "hook": "For Polybius the oath proves a plan",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-no-barcid-war-plan"
+  ],
+  "compared": {
+    "hash": "9bd7d517fab0eec2d13399e633af552c8b54291c40be8321103a477628ea741f"
+  }
+}

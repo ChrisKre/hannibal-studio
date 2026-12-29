@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos reckons from Polybius that the siege of Saguntum ran from about May 219 to the end of the year or the start of 218",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.1"
+    }
+  ],
+  "hook": "From about May until winter: eight months before one town",
+  "status": "compared",
+  "compared": {
+    "hash": "ffce88b279212d550faef4d2d19608f67016e758f628282a844d1c747a6f696d"
+  }
+}

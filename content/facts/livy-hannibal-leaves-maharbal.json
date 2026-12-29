@@ -1,0 +1,31 @@
+{
+  "claim": "Livy says Hannibal left the siege of Saguntum for a time to stop a revolt brewing among the Oretani and Carpetani, who were angry at his harsh levy and had seized the recruiting officers; Maharbal, son of Himilco, pressed the siege so hard that neither side felt that the general was away, though the townsmen had taken heart for a while when he left",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-11",
+      "words": "repentina profectio Hannibalis in Oretanos Carpetanosque, qui duo populi, dilectus acerbitate consternati, retentis conquisitoribus metum defectionis cum praebuissent"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "paulisper tamen adfectos animos recreavit"
+    },
+    {
+      "source": "livy-latin-21-12",
+      "words": "Maharbale, Himilconis filio"
+    },
+    {
+      "source": "livy-latin-21-12",
+      "words": "ut ducem abesse nec cives nec hostes sentirent"
+    },
+    {
+      "source": "livy-latin-21-12",
+      "words": "tribus arietibus aliquantum muri discussit"
+    }
+  ],
+  "hook": "Hannibal rides off, and Maharbal keeps the rams going",
+  "status": "compared",
+  "compared": {
+    "hash": "b78ea2548380f86a46dcfd0a0e70587d1828644a0a61efbc2e0104c87a07406a"
+  }
+}

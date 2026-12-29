@@ -1,8 +1,8 @@
 {
   "event": "zama-elephants-and-cavalry-gone",
-  "hash": "306f4a26e7ac256368f97ef3204604f46ae74b4336672b94a57bee618d11848d",
+  "hash": "d8649d5717dda9b8b4a01b835dacdd6b95a0b4b974a358655eb95a975d8aa4b2",
   "verdict": "supported",
-  "reason": "Polybius 15.12 tells of elephants running down the gaps and of both cavalry wings lost to Masinissa and Laelius; 202 BC is marked guessed and not contradicted.",
+  "reason": "Polybius 15.12 and Goldsworthy p304 have elephants passing down the lanes and Masinissa and Laelius routing both cavalry wings; the guessed year 202 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

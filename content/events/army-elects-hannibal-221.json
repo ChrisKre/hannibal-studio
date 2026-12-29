@@ -1,7 +1,9 @@
 {
   "title": "The army in Iberia elects Hannibal",
   "facts": [
-    "army-elects-hannibal"
+    "army-elects-hannibal",
+    "livy-hannibal-first-day-of-command",
+    "hoyos-hannibals-spanish-wife"
   ],
   "who": [
     "hannibal",
@@ -14,6 +16,14 @@
       "army-elects-hannibal"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "army-elects-hannibal"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "221",

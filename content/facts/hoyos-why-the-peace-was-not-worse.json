@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the peace was about the best Carthage could hope for; he explains it by Scipio's fear of being replaced, by Carthage's strong walls, and perhaps by Hannibal's presence inside them, as the man who would have led a last resistance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c15.1"
+    }
+  ],
+  "hook": "Hannibal's presence may still have helped Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "3e6dc309d51855818946a84a37e932fcc8b6d83a8af293c89a61fbf0259675c0"
+  }
+}

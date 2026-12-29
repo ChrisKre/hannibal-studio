@@ -1,7 +1,15 @@
 {
   "title": "Hannibal besieges Saguntum",
   "facts": [
-    "saguntum-besieged"
+    "saguntum-besieged",
+    "livy-saguntum-rich-city",
+    "polybius-saguntum-place-and-soil",
+    "polybius-hannibals-reasons-for-saguntum",
+    "polybius-hannibal-digs-with-his-men",
+    "livy-150000-at-saguntum",
+    "hoyos-siege-may-to-winter",
+    "hoyos-siege-not-his-best",
+    "goldsworthy-storm-not-starve"
   ],
   "who": [
     "hannibal"
@@ -13,6 +21,15 @@
       "saguntum-besieged"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "saguntum-besieged",
+        "polybius-hannibal-digs-with-his-men"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "219",

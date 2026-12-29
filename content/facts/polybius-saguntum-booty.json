@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal took a vast booty at Saguntum and divided it as he had planned: the money he kept for his expedition, the slaves went to his men by merit, and the goods were sent to Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "An immense booty in money, slaves, and property fell into his hands"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "The money he reserved for the needs of his projected expedition; the slaves were distributed according to merit among his men; while the property was at once sent entire to Carthage"
+    }
+  ],
+  "hook": "Money for the march, slaves for the men, goods for Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "da08ee3bc886ffc58d671fa2097011a9f505335b7846160f22c8bdff28ea1d9b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the loss of Sicily and Sardinia tormented Hamilcar, a man of great spirit: Sicily had been given up too quickly, and Rome had taken Sardinia by fraud during the revolt in Africa and laid a further payment on Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-1",
+      "words": "angebant ingentis spiritus virum Sicilia Sardiniaque amissae"
+    },
+    {
+      "source": "livy-latin-21-1",
+      "words": "Siciliam nimis celeri desperatione rerum concessam et Sardiniam inter motum Africae fraude Romanorum stipendio etiam insuper imposito interceptam"
+    }
+  ],
+  "hook": "Two lost islands leave Hamilcar no peace",
+  "status": "compared",
+  "compared": {
+    "hash": "08d536e177464dbba9e73a9ed75858334b9559aa289d5970005e967d5dc6c5a7"
+  }
+}

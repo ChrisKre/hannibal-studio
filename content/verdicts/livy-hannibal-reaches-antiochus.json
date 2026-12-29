@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hannibal-reaches-antiochus",
+  "hash": "de079bd4820e1a793407aec4e222c932c67b28ca0814537200a563d6cfa5b41e",
+  "verdict": "supported",
+  "reason": "Livy 33.49 [5]-[7] gives the welcome at Tyre by Carthage's founders, the king already gone from Antioch, and the meeting at Ephesus with a king still undecided.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

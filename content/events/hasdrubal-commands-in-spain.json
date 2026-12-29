@@ -1,0 +1,29 @@
+{
+  "title": "Hasdrubal commands in Spain and founds New Carthage",
+  "facts": [
+    "livy-hasdrubal-wins-by-friendship",
+    "hoyos-hasdrubal-avenges-hamilcar",
+    "hoyos-hasdrubal-marries-a-kings-daughter",
+    "hoyos-new-carthage-founded",
+    "polybius-new-carthage-worries-rome"
+  ],
+  "who": [
+    "hasdrubal-the-fair"
+  ],
+  "when": {
+    "date": {
+      "from": "228",
+      "to": "221",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hamilcar-dies"
+  ],
+  "before": [
+    "hasdrubal-murdered"
+  ],
+  "topics": [
+    "spain"
+  ]
+}

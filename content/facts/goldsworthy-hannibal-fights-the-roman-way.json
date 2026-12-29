@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy says that at Zama Hannibal for the first time kept most of his foot soldiers in reserve, as the Romans did; without better cavalry he had little chance of surrounding Scipio and had to break through the middle, first with elephants, then with line after line of foot",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p303"
+    }
+  ],
+  "hook": "At Zama Hannibal borrows from the Romans",
+  "status": "compared",
+  "compared": {
+    "hash": "58aeb2d161ae3b8865ecba1acab82d2c329cc59d2f696eeadfb2cddda98967da"
+  }
+}

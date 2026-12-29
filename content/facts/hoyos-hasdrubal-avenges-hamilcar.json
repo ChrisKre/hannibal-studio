@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos, from Diodorus, says Hasdrubal marched against the Orissi with two hundred elephants and part or all of an army of fifty thousand foot and six thousand horse, killed those to blame for Hamilcar's rout and took their twelve towns",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.1"
+    }
+  ],
+  "hook": "Two hundred elephants for a dead father-in-law",
+  "status": "compared",
+  "compared": {
+    "hash": "05d4a938dc62fd37415c7edb6c89623fded7b366a024b4c4f0b98f395ecc26e9"
+  }
+}

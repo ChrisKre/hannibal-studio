@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says Scipio had the ships Carthage handed over taken out to sea and burned; some writers give five hundred oared ships of every kind, and the sudden sight of the fire was as mournful for the Carthaginians as if Carthage itself were burning",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-43",
+      "words": "naves provectas in altum incendi iussit. quingentas fuisse omnis generis quae remis agerentur quidam tradunt; quarum conspectum repente incendium tam lugubre fuisse Poenis quam si ipsa Carthago arderet"
+    }
+  ],
+  "hook": "Carthage watches its ships burn on the sea",
+  "status": "compared",
+  "compared": {
+    "hash": "e350c60ede908aad1c13e99ba539491c9da1fafe9d36311e578e3e98d391c591"
+  }
+}

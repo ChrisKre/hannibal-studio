@@ -1,0 +1,24 @@
+{
+  "title": "Hasdrubal is murdered",
+  "facts": [
+    "livy-hasdrubal-murdered",
+    "hasdrubals-murder-told-two-ways",
+    "hoyos-hasdrubal-dies-autumn-221"
+  ],
+  "who": [
+    "hasdrubal-the-fair"
+  ],
+  "when": {
+    "date": {
+      "from": "221",
+      "to": "221",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ebro-treaty"
+  ],
+  "before": [
+    "army-elects-hannibal-221"
+  ]
+}

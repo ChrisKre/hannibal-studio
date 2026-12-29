@@ -3,7 +3,9 @@
   "facts": [
     "livy-all-south-of-ebro-punic",
     "livy-olcades-in-reach-not-rule",
-    "carthage-held-most-of-iberia"
+    "carthage-held-most-of-iberia",
+    "polybius-hannibal-takes-althaea",
+    "polybius-battle-on-the-tagus"
   ],
   "who": [
     "hannibal",
@@ -13,6 +15,15 @@
     "place": "spain",
     "sure": "guessed"
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "polybius-hannibal-takes-althaea",
+        "polybius-battle-on-the-tagus"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "221",

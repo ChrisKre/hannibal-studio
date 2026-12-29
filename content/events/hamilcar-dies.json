@@ -1,0 +1,25 @@
+{
+  "title": "Hamilcar dies in Spain",
+  "facts": [
+    "polybius-hamilcar-dies-fighting",
+    "hoyos-hamilcar-drowns-saving-his-sons",
+    "hamilcars-death-disputed",
+    "hoyos-hamilcar-died-in-winter"
+  ],
+  "who": [
+    "hamilcar"
+  ],
+  "when": {
+    "date": {
+      "from": "229",
+      "to": "228",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hamilcar-in-iberia"
+  ],
+  "before": [
+    "hasdrubal-commands-in-spain"
+  ]
+}

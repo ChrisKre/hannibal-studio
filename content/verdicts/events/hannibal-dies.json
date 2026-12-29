@@ -1,8 +1,8 @@
 {
   "event": "hannibal-dies",
-  "hash": "54648136b2cc449c134150fe4134928c871dee3e6bce50ae9b8d96f784fc1681",
+  "hash": "80cfdff2a3fb6eaef5547fe49022e9d68afc76d640fe913480a2a36cd2d8b2e1",
   "verdict": "supported",
-  "reason": "Livy 39.51 [1]-[12] sets Hannibal's death at his house while he was Prusias's guest, with Prusias's soldiers surrounding it, which supports the court of Prusias. The guessed dates 183-181 are not contradicted.",
+  "reason": "Livy 39.51 [3]-[12] tells how Prusias' soldiers surrounded the house and Hannibal drank the poison; the 183-181 BC span is marked guessed and nothing contradicts it: Hoyos c17.2 puts the Roman envoys' arrival, which led to the death, at the end of 183 or the opening of 182, and Livy 39.50 [10] gives no BC date.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

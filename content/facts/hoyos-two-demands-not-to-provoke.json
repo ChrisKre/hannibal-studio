@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks the two Roman demands of 220, keep off Saguntum and keep to the Ebro, were not meant to provoke a war but to put the new general in his place; Rome did nothing when he attacked the town",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.4"
+    }
+  ],
+  "hook": "Rome wants to put a young general in his place",
+  "status": "compared",
+  "compared": {
+    "hash": "459621c19c137404f5c87ab74eb4923b5060c4912f7c57f25c690c2e6d8d874b"
+  }
+}

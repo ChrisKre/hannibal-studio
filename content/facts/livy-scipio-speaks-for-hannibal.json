@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Scipio Africanus long opposed a move against Hannibal: he thought it beneath the Roman people to mix in Carthage's party quarrels and, having beaten the man in the field, to act as his accusers in court; in the end three envoys were sent all the same",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-33-47",
+      "words": "A strenuous opposition was, however, for a long time made to this by Scipio Africanus"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "highly unbecoming the dignity of the Roman people"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "not deeming it sufficient to have conquered that commander in the field, but to become as it were his prosecutors"
+    },
+    {
+      "source": "livy-spillan-33-47",
+      "words": "ambassadors were sent"
+    }
+  ],
+  "hook": "Scipio speaks up for the man he defeated",
+  "status": "compared",
+  "compared": {
+    "hash": "ff07ddc87bae4f41e1e7e20f74f313c137dfda15e71d59709b445835ba543184"
+  }
+}

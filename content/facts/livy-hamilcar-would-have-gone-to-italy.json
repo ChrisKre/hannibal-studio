@@ -1,0 +1,22 @@
+{
+  "claim": "Livy says Hamilcar's conduct showed that he had a greater war in mind than the one he was fighting in Spain, and that, had he lived longer, he would have carried the war to Italy that Hannibal later did",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-2",
+      "words": "appareret maius eum quam quod gereret agitare in animo bellum"
+    },
+    {
+      "source": "livy-latin-21-2",
+      "words": "si diutius vixisset, Hamilcare duce Poenos arma Italiae inlaturos fuisse, quae Hannibalis ductu intulerunt"
+    }
+  ],
+  "hook": "Livy: had the father lived, he would have marched on Italy",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-no-barcid-war-plan"
+  ],
+  "compared": {
+    "hash": "096d463b57d2272165b9beecb9c53801c46bc9cedd44a3c4e75e6bfeac1c00bc"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "event": "army-elects-hannibal-221",
-  "hash": "7f31bd901e88ddd5c8270e53ef1691a11ae9d06ccc6abec96f1a4824a7ef7468",
+  "hash": "41739e00d8ccaddd03f78e951ad43472cbc06167e05d9a541a0fce6467fb753e",
   "verdict": "supported",
-  "reason": "Polybius 3.13 puts the election with the army whose command lay 'in Iberia'. The date of 221 is marked guessed and nothing in the passage contradicts it.",
+  "reason": "Polybius 3.13 has the troops in Iberia choose him and has him campaign there straight after taking command; 221 is marked as a guess and Hoyos c7.1 agrees with it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

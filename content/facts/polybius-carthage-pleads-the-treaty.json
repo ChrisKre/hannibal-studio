@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Carthaginians passed over the treaty with Hasdrubal as never made, or made without their consent, and pointed to the treaty after the war for Sicily: it said nothing of Iberia, and Saguntum had not then been an ally of Rome",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-21",
+      "words": "Passing over the treaty made with Hasdrubal, as not having ever been made, and, if it had, as not being binding on them because made without their consent"
+    },
+    {
+      "source": "polybius-shuckburgh-3-21",
+      "words": "there was no clause relating to Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-3-21",
+      "words": "the Saguntines at that time were not allies of Rome"
+    }
+  ],
+  "hook": "Carthage answers with the wording of a treaty",
+  "status": "compared",
+  "compared": {
+    "hash": "c8b5c6783601a6b69bf3a849523059f985e4a842e7cc1206bfe818a5359451fc"
+  }
+}

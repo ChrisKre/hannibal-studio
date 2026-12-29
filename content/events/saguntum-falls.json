@@ -1,7 +1,11 @@
 {
   "title": "Saguntum falls in the eighth month",
   "facts": [
-    "saguntum-taken-eighth-month"
+    "saguntum-taken-eighth-month",
+    "livy-saguntum-taken",
+    "polybius-saguntum-booty",
+    "livy-doubts-the-eighth-month",
+    "hoyos-challenge-rome-could-take-or-leave"
   ],
   "who": [
     "hannibal"
@@ -13,6 +17,14 @@
       "saguntum-taken-eighth-month"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-saguntum-taken"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "219",

@@ -1,8 +1,8 @@
 {
   "event": "spies-in-scipios-camp",
-  "hash": "6e5e8b86ffca22089ed67bcd391fa57ffacb7bb6cd3f93ba28c24fa8e341e672",
+  "hash": "44bf42449e7de3a15cbd9781a4cd73f1d8769cf33f76cb5e82530a66b906c486",
   "verdict": "supported",
-  "reason": "Polybius 15.5 and Livy 30.29 [2]-[3] both have Hannibal's captured spies shown the camp on Scipio's orders and sent back; 202 BC is marked guessed and not contradicted.",
+  "reason": "Polybius 15.5, Livy 30.29.2-3 and Goldsworthy p300 all have Hannibal's captured spies shown round the camp on Scipio's orders; 202 is marked guessed and fits the date Goldsworthy p300 gives for Zama.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

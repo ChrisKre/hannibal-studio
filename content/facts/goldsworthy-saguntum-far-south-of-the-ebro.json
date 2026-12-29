@@ -1,0 +1,14 @@
+{
+  "claim": "Goldsworthy thinks Rome's link with Saguntum came at some point after 226: the city lay far south of the Ebro and would plausibly have been named in the treaty if the link had existed; whether there was a formal alliance is debated",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p144"
+    }
+  ],
+  "hook": "Rome's friend lies on Hannibal's side of the river",
+  "status": "compared",
+  "compared": {
+    "hash": "acae901a3184b7d0183a7b666c470bd77dabba14a2846abedfed06f5a1551885"
+  }
+}

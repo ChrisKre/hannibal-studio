@@ -1,0 +1,17 @@
+{
+  "claim": "Goldsworthy says the battlefield of Zama cannot be located with any certainty, only that it clearly lay somewhere west of Zama",
+  "kind": "open question",
+  "sources": [
+    {
+      "source": "goldsworthy-punic-wars-2000-p302"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p301"
+    }
+  ],
+  "hook": "The battlefield of Zama cannot be located with certainty",
+  "status": "compared",
+  "compared": {
+    "hash": "de35700ed121e707fef111c154cb9242cb8d8072f4f4b6febfc141eb917b61bb"
+  }
+}

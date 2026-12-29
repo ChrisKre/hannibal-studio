@@ -1,19 +1,17 @@
 {
   "title": "Hannibal takes poison",
   "facts": [
-    "hannibal-takes-poison"
+    "hannibal-takes-poison",
+    "livy-seven-ways-out",
+    "livy-hannibals-last-words",
+    "livy-whose-idea-was-hannibals-death",
+    "livy-hannibal-and-scipio-same-year-disputed",
+    "hoyos-hannibal-dies-at-sixty-four"
   ],
   "who": [
     "hannibal",
     "prusias"
   ],
-  "where": {
-    "place": "court-of-prusias",
-    "sure": "stated",
-    "from": [
-      "hannibal-takes-poison"
-    ]
-  },
   "when": {
     "date": {
       "from": "183",

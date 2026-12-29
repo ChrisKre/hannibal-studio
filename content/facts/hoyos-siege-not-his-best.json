@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks the siege of Saguntum did not show Hannibal at his best: eight months was longer than Alexander needed for Tyre, a city on an island",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.1"
+    }
+  ],
+  "hook": "Alexander took an island city in less time",
+  "status": "compared",
+  "compared": {
+    "hash": "252f20b84ef55e38b7a3ad4db69ceed8c2d5d03c7e4e735ba99cc2ce3d87fdbb"
+  }
+}

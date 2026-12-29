@@ -1,0 +1,8 @@
+{
+  "fact": "livy-whose-idea-was-hannibals-death",
+  "hash": "7d2e692d981c5d776ae25da2bc4e2e0d445cb7911d5d7e8490b14d4c81957865",
+  "verdict": "supported",
+  "reason": "Livy 39.51 [2]-[3] sets the two explanations side by side with \"either because ... or because\" and does not choose.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

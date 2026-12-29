@@ -1,0 +1,28 @@
+{
+  "title": "Rome sends envoys to Carthage against Hannibal",
+  "facts": [
+    "livy-hannibals-enemies-write-to-rome",
+    "livy-scipio-speaks-for-hannibal",
+    "hoyos-no-plot-with-antiochus"
+  ],
+  "who": [
+    "romans",
+    "scipio-africanus"
+  ],
+  "when": {
+    "date": {
+      "from": "196",
+      "to": "195",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-reforms-carthage"
+  ],
+  "before": [
+    "hannibal-flees-from-carthage"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "livy-fate-of-the-deserters",
+  "hash": "d999d7a9dc47da87f362b11cd91d5fd08199ff2c9e8f3e0494061476753f9430",
+  "verdict": "supported",
+  "reason": "Livy 30.43.11 lists warships, elephants, deserters, runaway slaves and four thousand prisoners; 30.43.13 has the Latin deserters beheaded and the Romans crucified.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

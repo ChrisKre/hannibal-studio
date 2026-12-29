@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Rome missed a serious chance at Saguntum: a Roman army could have caught Hannibal's army tied to the siege, or have landed somewhere else in Spain while he was busy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.1"
+    }
+  ],
+  "hook": "Tied down before Saguntum, Hannibal could have been caught",
+  "status": "compared",
+  "compared": {
+    "hash": "6e18598d3a139ac5cd3b9758fbff07d92c8c1d550ea611f9e4a0f8d9e8486b98"
+  }
+}

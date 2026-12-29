@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Masinissa used the discord in Carthage to raid the rich coast called Emporia, where the town of Leptis alone paid Carthage a talent a day; Rome sent Scipio and two others to judge, and they left the quarrel open, though a nod from Scipio, Livy says, could have ended it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-spillan-34-62",
+      "words": "This tract they call Emporiae"
+    },
+    {
+      "source": "livy-spillan-34-62",
+      "words": "Leptis, which paid a tribute to the Carthaginians of a talent a day"
+    },
+    {
+      "source": "livy-spillan-34-62",
+      "words": "left every thing in suspense"
+    },
+    {
+      "source": "livy-spillan-34-62",
+      "words": "with a nod, have ended the controversy"
+    }
+  ],
+  "hook": "Masinissa raids Carthage's rich coast, and Rome's judges decide nothing",
+  "status": "compared",
+  "compared": {
+    "hash": "d858cdf419725832446d4776f2ea8bafcbc273ed30a958a7ac432378738bfe59"
+  }
+}

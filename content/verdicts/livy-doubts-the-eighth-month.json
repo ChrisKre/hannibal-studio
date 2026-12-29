@@ -1,0 +1,8 @@
+{
+  "fact": "livy-doubts-the-eighth-month",
+  "hash": "ec5f734ae79edc41ce60a92f391e4ba76d697afbc70ca560409b1eef0ebca6c3",
+  "verdict": "supported",
+  "reason": "21.15.3-5 gives the eighth and fifth months from \"quidam\", the objection from the consuls, and both alternatives.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

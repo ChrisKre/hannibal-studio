@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the final peace contained in essence what Hannibal had offered before the battle; if Hannibal was also ready to talk about money and the fleet, Scipio might have had his peace without the more than twenty thousand dead of Zama",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c14.6"
+    }
+  ],
+  "hook": "Could the battle of Zama have been avoided?",
+  "status": "compared",
+  "compared": {
+    "hash": "ab5627f5d10e25594c1c489394f3824937a7684e2e30c3e39b9310b4172758ee"
+  }
+}

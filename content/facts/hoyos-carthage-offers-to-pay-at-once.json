@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says that five years after Hannibal's year in office Carthage offered Rome the whole rest of its war debt at once, eight thousand talents due over forty years; in 197 and 196 it could not have paid two hundred without a special tax",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c16.3"
+    }
+  ],
+  "hook": "Carthage offers to pay forty years of its debt at once",
+  "status": "compared",
+  "compared": {
+    "hash": "1508129d0e55bc42b25b8b5f07617272cf60557fc1eaa0ab0267aaef356fc606"
+  }
+}

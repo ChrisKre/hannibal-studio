@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos puts Hannibal's year as sufete, one of Carthage's highest officials, probably in 196 and his flight in 195",
+  "kind": "date",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c16.1"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c15.5"
+    }
+  ],
+  "hook": "Hannibal probably held office in 196 and fled in 195",
+  "status": "compared",
+  "compared": {
+    "hash": "bff5e963e68fc8b76872bf46f9d5bf3a3f743d143ef0c1e1b3202f0cfdedd50c"
+  }
+}

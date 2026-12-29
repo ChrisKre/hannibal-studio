@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Hannibal meant the sack of Saguntum as a challenge that Rome could take up or ignore; he did nothing further to provoke Rome, but expected war and prepared for it over the winter",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c8.2"
+    }
+  ],
+  "hook": "Saguntum is a challenge, and Rome may choose",
+  "status": "compared",
+  "compared": {
+    "hash": "38fbbf301f3ba1309508636ee2c323ddee25fc03730ffa2a76b26d07c5a45d99"
+  }
+}

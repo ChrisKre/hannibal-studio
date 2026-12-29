@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that when the young Hannibal came to the army in Spain the old soldiers thought Hamilcar had been given back to them as a young man: the same life in his face, the same fire in his eyes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-4",
+      "words": "Hamilcarem iuvenem redditum sibi veteres milites credere; eundem vigorem in vultu"
+    },
+    {
+      "source": "livy-latin-21-4",
+      "words": "vimque in oculis"
+    }
+  ],
+  "hook": "The old soldiers look at the son and see the father",
+  "status": "compared",
+  "compared": {
+    "hash": "e3ecdf079417b2ac5ff7cbbf0d56aa0eeffef45e0e72237a2e61762d89667d58"
+  }
+}

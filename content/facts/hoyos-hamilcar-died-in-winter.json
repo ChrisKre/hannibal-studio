@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos puts Hamilcar's death in December 229 or January 228, in the uplands of what is now the province of Albacete, probably in the river Segura; he was 50 or 51",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.7"
+    }
+  ],
+  "hook": "A winter river in the hills: Hoyos looks for the place",
+  "status": "compared",
+  "compared": {
+    "hash": "596e5069a0cbdecadd95ad4206c602259e79a7260c845c8e357ae4dad8e1f293"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos does not follow Polybius' picture of a Hannibal in mindless rage: he left the Ebro unmentioned, accused the Romans only of abusing their trust as arbiters, and may have shown his anger on purpose, hoping that Rome would back down",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.4"
+    }
+  ],
+  "hook": "Hannibal's anger may be partly theatre",
+  "status": "compared",
+  "compared": {
+    "hash": "4bad4fcbf5cdeef648dd6bda9b59641fb1d17024780733698da2746dfdc14c2e"
+  }
+}
