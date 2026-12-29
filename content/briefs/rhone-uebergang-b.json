@@ -4044,13 +4044,13 @@
       "made_from": "6700195ae73d",
       "stage": "rhone",
       "scene": "rhone-uebergang-muendung",
-      "still": 554,
+      "still": 552,
       "camera": {
-        "start": "Crossing to sea, 90 km",
+        "start": "The lower Rhône to the Alps, 200 km",
         "end": "Held",
-        "why": "Why he stops: the ships far behind him"
+        "why": "Both armies in one picture: the gap is the point"
       },
-      "happens": "The Roman army stands in the empty valley and turns back south.",
+      "happens": "The Roman army stands at the empty crossing, Hannibal's far up the river; the sign between them says '3 Tage Vorsprung'. Then Scipio turns back south.",
       "layers": [
         "ground",
         "land",
@@ -4071,8 +4071,20 @@
           ],
           "where": "At the crossing",
           "facts": [
-            "goldsworthy-scipio-could-not-follow"
+            "scipio-three-days-late"
           ]
+        },
+        {
+          "id": "heer",
+          "element": "counter.column",
+          "side": "carthage",
+          "do": [
+            "move"
+          ],
+          "where": "Far up the river, marching on",
+          "for": "carthaginian-army",
+          "tag": "invented",
+          "why": "No source says how far the army had come by then"
         }
       ],
       "time": {
@@ -4081,14 +4093,21 @@
         "sure": "assumed"
       },
       "effects": [],
-      "words": [],
+      "words": [
+        "Sign: '3 Tage Vorsprung'"
+      ],
       "sources": [
         {
-          "element": "Why he could not follow",
+          "element": "Three days ahead",
           "tag": "fact",
           "facts": [
-            "goldsworthy-scipio-could-not-follow"
+            "scipio-three-days-late"
           ]
+        },
+        {
+          "element": "How far Hannibal's army had come",
+          "tag": "invented",
+          "why": "No source says it for this day"
         }
       ],
       "changed_in": 11

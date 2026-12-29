@@ -173,10 +173,10 @@
       "at": "nicht-folgen",
       "seconds": 0,
       "look": [
-        -7000,
-        -60000
+        40000,
+        -45000
       ],
-      "width_km": 90
+      "width_km": 200
     }
   ],
   "groups": [
@@ -310,6 +310,35 @@
           "at": "leeres-ufer",
           "seconds": 0,
           "alpha": 0
+        },
+        {
+          "at": "nicht-folgen",
+          "seconds": 0,
+          "line": [
+            [
+              2000,
+              -3000
+            ],
+            [
+              2000,
+              -3000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "nicht-folgen +0.1",
+          "seconds": 5.4,
+          "line": [
+            [
+              3000,
+              2000
+            ],
+            [
+              3000,
+              2000
+            ]
+          ]
         }
       ],
       "afloat": [
@@ -649,26 +678,26 @@
           "seconds": 0,
           "line": [
             [
-              -10200,
+              -8500,
               -43200
             ],
             [
-              -10200,
+              -8500,
               -43200
             ]
           ]
         },
         {
-          "at": "nicht-folgen +0.6",
-          "seconds": 3.54,
+          "at": "nicht-folgen +3.5",
+          "seconds": 2.7,
           "line": [
             [
-              -10000,
-              -45000
+              -8300,
+              -45300
             ],
             [
-              -10000,
-              -45000
+              -8300,
+              -45300
             ]
           ]
         }
@@ -1995,6 +2024,23 @@
         "scipio-thinks-hannibal-far"
       ],
       "assume": "Polybius says only that Scipio was told. Who told him, whether in writing, and by which way is chosen: down the river from the crossing."
+    },
+    {
+      "id": "vorsprung",
+      "sign": "race",
+      "from": "nicht-folgen +0.25",
+      "to": "nicht-folgen +3.4",
+      "between": [
+        "rom",
+        "heer"
+      ],
+      "beside": "right",
+      "number": 3,
+      "words": "Tage Vorsprung",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "assume": "The gap in days is Polybius's; how far Hannibal had come by then, and so the length of the line, is chosen."
     }
   ]
 }
