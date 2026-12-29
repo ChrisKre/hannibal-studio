@@ -30,7 +30,7 @@ The way through the workflow: the script marks the moment in words ([below](#how
 | **Move it** | Texts, arrows, strikes, places and armies by dragging | A sign on a free place; a letter's way by its points, like a march. One that hangs on an army or a city goes with it, and the editor says so |
 | **Earlier, later** | Every thing with a time | All |
 | **Change its words, delete it** | Works for texts and signs; it asks whether the facts say the new words too | The same for signs of later steps |
-| **Add one** | Marches, camera keys; no signs ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)) | Later, with #395; until then a note asks the agent |
+| **Add one** | Marches, camera keys, and every sign of the list ([how](../scene-editor/README.md#what-you-can-do-today)) | The same for signs of later steps |
 | **Numbers, the source, who holds what** | Shown, not changed: they come from facts and events | The same; so are the fields only one kind of sign has, until a tool needs a control of its own |
 
 The editor side was read against the code on 29 December. To be clickable, a sign must say where it is in the picture, with several points for a line or an area.
