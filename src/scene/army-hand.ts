@@ -4,9 +4,9 @@
  * are in the picture. The editor makes operations of it (src/studio/army-ops.ts); nothing here changes a scene. No DOM.
  */
 import type { Footing } from "./block-ground.ts";
-import { marching } from "./blocks.ts";
+import { marching, movedArmy } from "./blocks.ts";
 import { menAt } from "./counts.ts";
-import { leaderAt, type LeaderStand, outline, type Walker } from "./host.ts";
+import { leaderAt, type LeaderStand, type Moved, outline, type Walker } from "./host.ts";
 import type { Intent, Spot } from "./intents.ts";
 import { type Group, type GroupKey, type Moment, momentOf, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
 import { PACE } from "./pace.ts";
@@ -149,6 +149,24 @@ export function arrival(s: Scene, id: string, t: number, points: readonly Pair[]
   if (calm <= end) return calm;
   return end - t > 0.5 && !tooFast(points, end - t, mpu) ? end : null;
 }
+
+// ---- Room to stand ---------------------------------------------------------------------------------------------------
+
+/** What the one rule of placing.ts did for an army that has no room where the scene puts it, over the whole scene; empty where it stands as asked, or shows no men. `spans`: the seconds that are shown. */
+export function helped(s: Scene, id: string, on: Footing, spans: readonly (readonly [number, number])[] = [[0, s.seconds]]): readonly Moved[] {
+  const g = armyOf(s, id);
+  if (!on.map || !g || g.men!.every((k) => k.unknown || k.few)) return [];
+  // The army's own first second with men: what the rule did for it holds for the whole scene.
+  for (const [a, b] of spans)
+    for (let t = a; t <= b; t += 0.5) {
+      const m = momentOf(s, t);
+      const mark = m.marks.find((k) => k.group === id && k.alpha > 0.05);
+      if (mark && m.troops === "men") return movedArmy(s, g, mark, 1280 * m.view.mpu, on);
+    }
+  return [];
+}
+/** What is new in it after a change. A halt that only comes at another second is not. */
+export const newHelp = (now: readonly Moved[], then: readonly Moved[]): Moved[] => then.filter((q) => !now.some((p) => p.what === q.what && p.per === q.per && Math.abs(p.km - q.km) < 1));
 
 // ---- What the picture shows of it ------------------------------------------------------------------------------------
 

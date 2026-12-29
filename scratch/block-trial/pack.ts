@@ -28,7 +28,7 @@ for (const f of readdirSync(join(root, "data/cache/block-trial"))) {
   writeFileSync(join(out, "bake", f.replace(/bin$/, "json")), f.endsWith(".bin") ? JSON.stringify({ base64: b.toString("base64") }) : b);
 }
 for (const f of ["AlegreyaSans-Medium.ttf", "Cinzel.ttf"]) cpSync(join(root, "src/web/fonts", f), join(out, "fonts", f));
-for (const f of ["scenes/rhone-uebergang-nah.json", "scripts/rhone-uebergang.json"]) cpSync(join(root, "content", f), join(out, "content", f));
+for (const f of ["scenes/rhone-uebergang-nah.json", "scripts/rhone-uebergang-b.json"]) cpSync(join(root, "content", f), join(out, "content", f));
 const three = process.env.THREE_DIR ?? join(import.meta.dirname, "node_modules", "three");
 for (const f of ["build/three.module.js", "examples/jsm/utils/BufferGeometryUtils.js"]) cpSync(join(three, f), join(out, "three", f.split("/").pop()!));
 console.log([...seen].map((f) => relative(root, f)).join("\n"));

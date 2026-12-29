@@ -4,7 +4,7 @@ import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { numbersIn, type Sign, sentenceTimes, signProblems, SIGNS } from "../src/scene/signs.ts";
+import { curve, numbersIn, partOf, type Sign, sentenceTimes, signProblems, SIGNS } from "../src/scene/signs.ts";
 import { applyOp } from "../src/studio/ops.ts";
 import { look, painterOf, SIGN_FONTS, SIGN_STYLE, SIGN_STYLES } from "../src/web/sign-look.ts";
 import { boxBeside } from "../src/web/signs.ts";
@@ -56,6 +56,17 @@ test("Signs: a sign that cannot be read is refused, and says why", () => {
     [{ sign: "speech" }, /who says so/],
     [{ sign: "thought", on: undefined, screen: [0.5, 0.5], source: "x" }, /whoever says it/],
     [{ sign: "intro" }, /one to 3 lines/],
+    [{ sign: "letter" }, /has a "way", not a place/],
+    [{ sign: "plan", on: undefined }, /two points/],
+    [{ sign: "plan", on: undefined, way: [[0, 0]] }, /two points/],
+    [{ sign: "plan", on: undefined, way: [[0, 0], [0, 0]] }, /are the same/],
+    [{ sign: "letter", on: undefined, way: [[0, 0], "nirgends"] }, /nirgends/],
+    [{ way: [[0, 0], [1, 1]] }, /belongs to letter and plan/],
+    [{ between: ["heer", "heer"] }, /belongs to race/],
+    [{ sign: "race", number: 3 }, /not at a place/],
+    [{ sign: "race", on: undefined, number: 3 }, /two groups/],
+    [{ sign: "race", on: undefined, number: 3, between: ["heer", "heer"] }, /two groups/],
+    [{ sign: "race", on: undefined, number: 3, between: ["heer", "niemand"] }, /no group "niemand"/],
   ] as [object, RegExp][]) assert.throws(() => scene([{ ...ok, ...bad } as Sign]), why, JSON.stringify(bad));
   assert.throws(() => scene([ok, ok]), /twice/);
 });
@@ -68,11 +79,47 @@ test("Signs: they come and go with their time, go along with their group and kno
   assert.deepEqual([now.at, now.first, now.of, now.age], [[10500, 0], [500, 0], "rome", 2]);
 });
 
+test("Signs: a letter goes through its points and rests at the end, a plan grows to its goal, and each point can be moved", () => {
+  const way = [[0, 0], [10000, 0], [10000, 20000]] as [number, number][];
+  const s = scene([{ ...ok, sign: "letter", on: undefined, way, from: "eins", to: "eins +2" }, { ...ok, id: "b", sign: "plan", on: undefined, way, from: "zwei", to: "zwei +2" }]);
+  const line = curve(way);
+  for (const p of way) assert.ok(line.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 1e-6), String(p));
+  assert.ok(line.every((p) => p[0] > -2000 && p[0] < 13000 && p[1] > -2000 && p[1] < 21000), "stays by its points");
+  const now = (t: number) => momentOf(s, t).signs[0]!;
+  assert.deepEqual([now(0).at, now(0).gone], [[0, 0], 0]);
+  assert.ok(now(0.6).at![0] > 1000 && now(0.6).gone! < now(0.9).gone!);
+  assert.deepEqual([now(1.41).at, now(1.9).at, now(1.9).gone], [way[2], way[2], 1]);
+  assert.deepEqual(now(0.2).first, now(1.9).first, "the words keep their side");
+  assert.deepEqual([now(3.6).at, now(4.8).gone], [way[2], 1]);
+  assert.deepEqual(partOf([[0, 0], [10, 0], [10, 10]], 0.75), [[0, 0], [10, 0], [10, 5]]);
+  const file = { ...s.file, signs: [{ ...ok, sign: "letter", on: undefined, way }] } as SceneFile;
+  const files = { t: structuredClone(file) };
+  applyOp(files, { op: "move", scene: "t", target: "signs/a/way/1", by: [5, 7] }, "agent", { script: () => script });
+  assert.deepEqual(files.t.signs![0]!.way, [[0, 0], [10005, 7], [10000, 20000]]);
+});
+
+test("Signs: a race stands between two groups, goes with both and needs a number a fact gives", () => {
+  const groups = [scene([]).file.groups[0]!, { ...scene([]).file.groups[0]!, id: "voraus", keys: [{ at: "eins", points: [[0, 8000]], alpha: 1 }], count: 1 }] as SceneFile["groups"];
+  const race: Partial<Sign> = { ...ok, sign: "race", on: undefined, between: ["heer", "voraus"], number: 37, from: "zwei", to: "zwei.end" };
+  const s = scene([race], { groups });
+  const now = (t: number) => momentOf(s, t).signs[0]!;
+  assert.deepEqual([now(3.5).span, now(3.5).at, now(3.5).gone], [[[500, 0], [0, 8000]], [250, 4000], 0]);
+  assert.deepEqual([now(5.5).span, now(5.5).first, now(5.5).gone], [[[10500, 0], [0, 8000]], [250, 4000], 1]);
+  const problems = (n: number) => signProblems(scene([{ ...race, number: n }], { groups }), (id) => facts[id] ?? null).map((x) => x.text);
+  assert.deepEqual(problems(37), []);
+  assert.match(problems(3)[0]!, /gives the number/);
+  assert.throws(() => scene([{ ...race, number: undefined }], { groups }), /"number" belongs/);
+});
+
 test("Signs: the check wants facts, and a number its fact gives", () => {
   assert.deepEqual(says([ok]), []);
   assert.match(says([{ ...ok, facts: [] }])[0]!, /^error: sign a: rests on nothing/);
   assert.match(says([{ ...ok, facts: ["g"] }])[0]!, /^error: .*no fact "g"/);
   assert.match(says([{ ...ok, sign: "source", source: "Polybios", facts: undefined, assume: "so" }])[0]!, /^error: .*needs a fact/);
+  const plan = { ...ok, sign: "plan" as const, on: undefined, way: [[0, 0], [9, 9]] as [number, number][] };
+  assert.match(says([plan])[0]!, /^error: .*of its way no source gives/);
+  assert.deepEqual(says([{ ...plan, assume: "chosen" }]), []);
+  assert.match(says([{ ...plan, facts: undefined, assume: "chosen" }])[0]!, /^error: .*needs a fact/);
   const number = { ...ok, sign: "number" as const };
   for (const n of [37, 38000, 218]) assert.deepEqual(says([{ ...number, number: n }]), [], String(n));
   for (const n of [38, 7, 40000]) assert.match(says([{ ...number, number: n }])[0]!, /gives the number/, String(n));

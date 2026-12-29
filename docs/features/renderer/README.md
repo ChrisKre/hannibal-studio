@@ -66,7 +66,7 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | Every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`), on pale trodden ground, clear of trees, so that a green army shows on green land (`campaign.trodden`) | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
 | The army stretches into a column | Yes, on the way it marches: three files, half the horse before the foot and half behind |
-| A trail behind the army, a dashed plan ahead, Hannibal in front | **No.** A look back shows the way as a glowing line; in `der-aufbruch` the army alone does |
+| A trail behind the army, a dashed plan ahead, Hannibal in front | **The dashed plan and Hannibal, yes** ([signs with a way](../campaign-map/README.md#signs-with-a-way)). **The trail, no.** A look back shows the way as a glowing line; in `der-aufbruch` the army alone does |
 | Roads, villages, ports; ships by themselves; a mine | **No.** Ships a scene names are drawn |
 | Fog of not knowing, scars of battles, a realm that gains ground | **No.** A scene file has no word for the first two yet |
 | Change to a close stage without a jump | **No** ([#262](https://github.com/ChrisKre/hannibal-studio/issues/262)) |

@@ -18,11 +18,13 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | Field | Meaning |
 |---|---|
 | `id` | Letters, digits and dashes, once in the scene. Never changes: notes and corrections hold on to it |
-| `sign` | One of the eight below |
+| `sign` | One of the eleven below |
 | `from`, `to` | Times of the script, as everywhere in a scene |
 | `words` | What stands there, in German |
 | `on` | What it hangs on: a place, as for a text, or `{ "group": ID }`. With a group it goes along; if a commander leads the group, it stands beside his banner |
 | `screen` | Instead of `on`: a spot in the picture, `[0, 0]` top left to `[1, 1]` bottom right |
+| `way` | Only `letter` and `plan`, instead of `on` and `screen`: two or more places, first to last. A curve runs through all of them |
+| `between` | Only `race`, instead of `on`: two groups, first the one behind, then the one ahead |
 | `beside` | On which side of its place: `left`, `right`, `above`, `below`. Without it the first side with room when it comes; it never changes sides after that |
 | `of` | Whose it is (`carthage`, `rome`, `gauls`, `neutral`), for the side's colour on a card and a style that gives each side its own. Without it, the side of its group |
 | `facts`, `assume`, `without_fact` | What it rests on |
@@ -37,22 +39,27 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | `speech`: what someone said | `source` | Whoever says it |
 | `thought`: what someone believed | `source` | Whoever thinks it |
 | `question`: the question now | – | The middle, or a spot |
+| `letter`: news on its way | `way` | Goes along its way for 70 % of its time, then rests at the end; the label goes with it |
+| `plan`: a way somebody means to go | `way` | Grows along its way for 60 % of its time; the label stands at the goal |
+| `race`: how far one is ahead of another | `between`, `number`; `words` says what it counts ("Tage Vorsprung") | The line stretches in 0.9 seconds; the label stands at its middle |
 
-**Refused:** a sign that cannot be read, that hangs on nothing or on two things, or on a group or place that is not there. **`npm run check`, an error:** a sign without facts that does not say why (only a question needs none); a number, source, speech or thought without a fact; a line of a card without one; a number none of its facts gives. **A warning:** two signs begin in one sentence; a sign stays more than a second and a half after its sentence; a fourth sign at once; quotation marks, which are for direct speech. When a sentence begins is reckoned from its words, or read from the beat's own pace.
+**Refused:** a sign that cannot be read, that hangs on nothing or on two things, or on a group or place that is not there; a way with fewer than two points. **`npm run check`, an error:** a sign without facts that does not say why (only a question needs none); a number, source, speech, thought, letter, plan or race without a fact; a way without `assume`, which says what of it no source gives; a line of a card without one; a number none of its facts gives. **A warning:** two signs begin in one sentence; a sign stays more than a second and a half after its sentence; a fourth sign at once; quotation marks, which are for direct speech. When a sentence begins is reckoned from its words, or read from the beat's own pace.
 
 ## The look: `signs` in `data/block-style.json`
 
-`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "book"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
+`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "stone"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
 
 | Style | Looks like |
 |---|---|
 | `studio` | Dark plates with a bronze line, cream bubbles |
-| `stone` (the default) | Carved tuff with red letters, after the coffin of Scipio Barbatus |
-| `book` | A painted book: parchment, red titles, a gold first letter |
+| `stone` | Carved tuff with red letters, after the coffin of Scipio Barbatus |
+| `book` (the default) | A painted book: parchment, red titles, a gold first letter |
 | `stone-and-book` | A mix: facts on stone, words and sources in the book |
 | `bronze`, `papyrus`, `wax`, `floor` | The other materials of the workshop, each with the model it follows in its `what` |
 | `lava`, `codex`, `night` | The dark stone, the rich book and the dark book |
 | `sides` | A mix: Rome stone, Carthage bronze, everything else papyrus |
+
+The letter, the dots, the dashes and the line of a race stand under `ways` and are the same in every style.
 
 **To try one on without changing the film:** the picker on the studio page ([how](README.md#signs-made-of-words)), `signs=NAME` in the address of any page that draws a scene, or `npm run scene -- stills SCENE S --signs NAME`.
 
@@ -95,4 +102,4 @@ One rule for scenes, trials and the map over time (`src/scene/placing.ts`, used 
 
 On the map over time an army also stays inside the picture where there is room.
 
-`settled` in `host.ts` answers for one army without drawing, in 1 to 50 ms, in the browser too. What a scene allows on purpose: `afloat` and `stands` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)).
+`settled` in `host.ts` answers for one army without drawing, in 1 to 50 ms, in the browser too. What a scene allows on purpose: `afloat` and `stands` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). `afloat` carries an army of men only while its middle is out on the water: over a river, in a bay or in a halt on land its men keep to the shore.

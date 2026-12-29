@@ -1,14 +1,15 @@
 {
   "format": 1,
-  "title": "Über die Rhône (Pilot): der Fluss und Hanno — Animatic zum Storyboard v3 (storyboard v8: on the 20 m crossing stage, real banks)",
-  "script": "rhone-uebergang",
+  "title": "Über die Rhône: der Fluss, Hanno, der Kampf am Ufer (20-m-Karte)",
+  "script": "rhone-uebergang-b",
   "stage": "rhone-crossing",
   "status": "draft",
   "timing": {
     "words_per_minute": 130,
     "pause": 0.6,
     "tail": 1.5,
-    "how": "No voice yet (step 2). Each beat lasts its spoken words at 130 a minute (docs/storytelling.md) plus a pause of 0.6 s; the last beat is held 1.5 s more. Real speech lengths replace these per beat when they exist."
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-b.json) plus a pause of 0.6 s; the beats with a `pace` in the script keep that length. All four Rhône scenes share this clock."
   },
   "places": {
     "crossing": {
@@ -72,48 +73,6 @@
     ],
     "gallic-camp"
   ],
-  "time": [
-    {
-      "at": "der-fluss",
-      "light": "evening",
-      "hour": "Ankunft, Stunde unbekannt",
-      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
-    },
-    {
-      "at": "hanno",
-      "seconds": 1.5,
-      "light": "night",
-      "hour": "3. Nacht",
-      "facts": [
-        "hanno-sent-on-the-third-night",
-        "livy-hanno-orders"
-      ]
-    },
-    {
-      "at": "die-insel +2.5",
-      "seconds": 2,
-      "light": "day",
-      "hour": "der Tag danach (Rast)",
-      "assume": "Hanno's men rest 'that day' after crossing (fact hanno-sent-on-the-third-night); the hour of the crossing itself is not given. Day is shown once they are over."
-    },
-    {
-      "at": "rauch",
-      "seconds": 1.2,
-      "light": "night",
-      "hour": "5. Nacht, gegen Morgen",
-      "facts": [
-        "crossing-on-the-fifth-night",
-        "smoke-signal"
-      ]
-    },
-    {
-      "at": "ueberfahrt",
-      "seconds": 3,
-      "light": "day",
-      "hour": "Morgen",
-      "assume": "Polybius has Hanno set out toward dawn and the crossing follow the smoke (facts crossing-on-the-fifth-night, smoke-signal): morning is inferred. The day rung stands for it until the light follows the hour with a morning sun in the east (#146)."
-    }
-  ],
   "camera": [
     {
       "at": "wer-da-uebersetzt",
@@ -132,13 +91,13 @@
       "width_km": 50
     },
     {
-      "at": "der-fluss +5",
-      "seconds": 7,
+      "at": "der-fluss +4.14",
+      "seconds": 4.38,
       "look": "crossing",
       "width_km": 40
     },
     {
-      "at": "rom +6.5",
+      "at": "rom +9.29",
       "seconds": 0,
       "look": [
         8467,
@@ -147,14 +106,14 @@
       "width_km": 100
     },
     {
-      "at": "boote +0.2",
+      "at": "boote +0.31",
       "seconds": 2.5,
       "look": "crossing",
       "width_km": 22
     },
     {
-      "at": "das-andere-ufer +0.3",
-      "seconds": 2,
+      "at": "das-andere-ufer +0.35",
+      "seconds": 1.76,
       "look": [
         -4696,
         -12418
@@ -162,14 +121,14 @@
       "width_km": 20
     },
     {
-      "at": "die-frage",
+      "at": "das-dilemma",
       "seconds": 5,
       "look": "crossing",
       "width_km": 16
     },
     {
-      "at": "hanno +1",
-      "seconds": 4,
+      "at": "hanno +0.76",
+      "seconds": 1.9,
       "look": [
         429,
         -313
@@ -177,14 +136,14 @@
       "width_km": 52
     },
     {
-      "at": "die-insel +0.3",
-      "seconds": 3,
+      "at": "die-insel +0.4",
+      "seconds": 2.65,
       "look": "hanno-crossing",
       "width_km": 20
     },
     {
       "at": "auf-der-anderen-seite",
-      "seconds": 3,
+      "seconds": 2.06,
       "look": [
         2000,
         -700
@@ -193,7 +152,7 @@
     },
     {
       "at": "rauch",
-      "seconds": 3.5,
+      "seconds": 2.26,
       "look": [
         -2365,
         -6616
@@ -311,7 +270,7 @@
     },
     {
       "at": "die-elefanten",
-      "seconds": 3,
+      "seconds": 2.81,
       "look": {
         "place": "crossing",
         "shift": [
@@ -332,7 +291,7 @@
     },
     {
       "at": "gesandte",
-      "seconds": 2.5,
+      "seconds": 1.9,
       "look": [
         -3600,
         -12300
@@ -581,8 +540,8 @@
       "keys": [],
       "stands": [
         {
-          "from": "hanno +9.5",
-          "to": "hanno +14.5",
+          "from": "hanno +7.2",
+          "to": "hanno +10.99",
           "in": "others",
           "why": "Hanno's men set out from among the army at the river: they step out of it."
         }
@@ -709,12 +668,307 @@
       ]
     }
   ],
+  "texts": [
+    {
+      "text": "gerechnet: etwa 4 Tagesmärsche vom Meer",
+      "kind": "caption",
+      "from": "der-fluss +4.97",
+      "to": "der-fluss.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "text": "Übergang · gerechnet, kein Ort überliefert",
+      "kind": "label",
+      "from": "der-fluss +5.38",
+      "to": "rom +1.43",
+      "on": {
+        "place": "crossing",
+        "shift": [
+          6500,
+          2200
+        ]
+      },
+      "without_fact": "label"
+    },
+    {
+      "text": "Rhônemündung heute",
+      "kind": "label",
+      "from": "rom +10",
+      "to": "rom.end",
+      "on": {
+        "place": "mouth",
+        "shift": [
+          -9000,
+          2500
+        ]
+      },
+      "without_fact": "label"
+    },
+    {
+      "text": "1. Tag",
+      "kind": "counter",
+      "from": "boote +1.53",
+      "to": "boote +6.9",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "text": "2. Tag",
+      "kind": "counter",
+      "from": "boote +6.9",
+      "to": "boote.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "text": "Livius: Volcae · Polybius: eine Menge Barbaren",
+      "kind": "caption",
+      "from": "das-andere-ufer +1.77",
+      "to": "das-andere-ufer.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "text": "3. Nacht",
+      "kind": "counter",
+      "from": "hanno +0.76",
+      "to": "die-insel +3.3",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "text": "Hannos Übergang · gerechnet",
+      "kind": "label",
+      "from": "die-insel +1.06",
+      "to": "die-insel.end",
+      "on": {
+        "place": "hanno-crossing",
+        "shift": [
+          2500,
+          1800
+        ]
+      },
+      "without_fact": "label"
+    },
+    {
+      "text": "Polybius: 200 Stadien · Livius: etwa 25 Meilen",
+      "kind": "caption",
+      "from": "die-insel +1.98",
+      "to": "die-insel.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ]
+    },
+    {
+      "text": "5. Nacht",
+      "kind": "counter",
+      "from": "rauch +0.32",
+      "to": "ueberfahrt +2",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "crossing-on-the-fifth-night"
+      ]
+    },
+    {
+      "text": "Polybius: Lager in Brand · Livius: Lager erobert",
+      "kind": "caption",
+      "from": "von-hinten +2",
+      "to": "von-hinten +13",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "text": "Am Tag danach",
+      "kind": "counter",
+      "from": "numidier +0.2",
+      "to": "numidier.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Gesandte aus der Poebene",
+      "kind": "label",
+      "from": "gesandte +1.45",
+      "to": "gesandte.end",
+      "on": [
+        -3000,
+        -11200
+      ],
+      "facts": [
+        "magalus-and-the-boii"
+      ]
+    },
+    {
+      "text": "Polybius · Livius: zwei Reden",
+      "kind": "caption",
+      "from": "die-rede +1.1",
+      "to": "die-rede.end",
+      "screen": [
+        0.5,
+        0.88
+      ],
+      "facts": [
+        "polybius-speech-at-the-rhone",
+        "livy-speech-at-the-rhone"
+      ]
+    },
+    {
+      "text": "Reiterei zum Meer hin",
+      "kind": "label",
+      "from": "die-wahl +4",
+      "to": "die-wahl.end",
+      "on": [
+        -3800,
+        -15200
+      ],
+      "facts": [
+        "cavalry-screen-toward-the-sea"
+      ]
+    },
+    {
+      "text": "etwa 3 Tage später",
+      "kind": "counter",
+      "from": "leeres-lager +0.53",
+      "to": "leeres-lager.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "text": "leeres Lager",
+      "kind": "label",
+      "from": "leeres-lager +3.54",
+      "to": "leeres-lager.end",
+      "on": [
+        -3227,
+        -11400
+      ],
+      "facts": [
+        "scipio-three-days-late"
+      ]
+    },
+    {
+      "text": "~140 Römer und Gallier",
+      "kind": "label",
+      "from": "gefecht +12.8",
+      "to": "zweifel.end",
+      "on": [
+        -2080,
+        -20650
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    },
+    {
+      "text": "200+ Numidier",
+      "kind": "label",
+      "from": "gefecht +12.8",
+      "to": "zweifel.end",
+      "on": [
+        -3050,
+        -20050
+      ],
+      "facts": [
+        "first-skirmish-at-the-rhone"
+      ]
+    }
+  ],
+  "time": [
+    {
+      "at": "der-fluss",
+      "light": "evening",
+      "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    },
+    {
+      "at": "hanno",
+      "seconds": 0.71,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "die-insel +3.3",
+      "seconds": 1.76,
+      "light": "day",
+      "hour": "der Tag danach (Rast)",
+      "assume": "Hanno's men rest 'that day' after crossing (fact hanno-sent-on-the-third-night); the hour of the crossing itself is not given. Day is shown once they are over."
+    },
+    {
+      "at": "rauch",
+      "seconds": 0.78,
+      "light": "night",
+      "hour": "5. Nacht, gegen Morgen",
+      "facts": [
+        "crossing-on-the-fifth-night",
+        "smoke-signal"
+      ]
+    },
+    {
+      "at": "ueberfahrt",
+      "seconds": 3,
+      "light": "day",
+      "hour": "Morgen",
+      "assume": "Polybius has Hanno set out toward dawn and the crossing follow the smoke (facts crossing-on-the-fifth-night, smoke-signal): morning is inferred. The day rung stands for it until the light follows the hour with a morning sun in the east (#146)."
+    }
+  ],
   "intents": [
     {
       "id": "heer-erscheint",
       "do": "hold",
       "group": "heer",
-      "from": "wer-da-uebersetzt +0.2",
+      "from": "wer-da-uebersetzt +0.21",
       "at": {
         "place": "crossing",
         "shift": [
@@ -728,8 +982,8 @@
       "id": "heer-zum-ufer",
       "do": "march",
       "group": "heer",
-      "from": "wer-da-uebersetzt +0.3",
-      "to": "wer-da-uebersetzt +4.5",
+      "from": "wer-da-uebersetzt +0.53",
+      "to": "wer-da-uebersetzt +7.92",
       "via": [
         {
           "place": "crossing",
@@ -744,8 +998,8 @@
       "id": "heer-wartet",
       "do": "march",
       "group": "heer",
-      "from": "rauch +5",
-      "to": "rauch +11",
+      "from": "rauch +5.29",
+      "to": "rauch +11.64",
       "via": [
         [
           -8146,
@@ -829,7 +1083,7 @@
       "id": "boote-1-bereit",
       "do": "hold",
       "group": "boote-1",
-      "from": "boote +1.5",
+      "from": "boote +2.3",
       "at": {
         "points": [
           [
@@ -980,15 +1234,19 @@
       "id": "boote-1-zurueck",
       "do": "hold",
       "group": "boote-1",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "boote-2-bereit",
       "do": "hold",
       "group": "boote-2",
-      "from": "boote +3",
+      "from": "boote +4.6",
       "at": {
         "points": [
           [
@@ -1139,15 +1397,19 @@
       "id": "boote-2-zurueck",
       "do": "hold",
       "group": "boote-2",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "boote-3-bereit",
       "do": "hold",
       "group": "boote-3",
-      "from": "boote +4.5",
+      "from": "boote +6.9",
       "at": {
         "points": [
           [
@@ -1298,15 +1560,19 @@
       "id": "boote-3-zurueck",
       "do": "hold",
       "group": "boote-3",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "boote-4-bereit",
       "do": "hold",
       "group": "boote-4",
-      "from": "boote +6",
+      "from": "boote +9.19",
       "at": {
         "points": [
           [
@@ -1415,15 +1681,19 @@
       "id": "boote-4-zurueck",
       "do": "hold",
       "group": "boote-4",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "boote-5-bereit",
       "do": "hold",
       "group": "boote-5",
-      "from": "boote +7.5",
+      "from": "boote +11.49",
       "at": {
         "points": [
           [
@@ -1532,15 +1802,19 @@
       "id": "boote-5-zurueck",
       "do": "hold",
       "group": "boote-5",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "boote-6-bereit",
       "do": "hold",
       "group": "boote-6",
-      "from": "boote +9",
+      "from": "boote +13.79",
       "at": {
         "points": [
           [
@@ -1691,15 +1965,19 @@
       "id": "boote-6-zurueck",
       "do": "hold",
       "group": "boote-6",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "grosse-boote-bereit",
       "do": "hold",
       "group": "grosse-boote",
-      "from": "rauch +6",
+      "from": "rauch +6.35",
       "at": {
         "points": [
           [
@@ -1724,7 +2002,7 @@
       "do": "cross",
       "group": "grosse-boote",
       "from": "ueberfahrt +1",
-      "to": "ueberfahrt +14.0",
+      "to": "ueberfahrt +14",
       "via": [
         {
           "points": [
@@ -1808,9 +2086,13 @@
       "id": "grosse-boote-zurueck",
       "do": "hold",
       "group": "grosse-boote",
-      "from": "die-elefanten +1",
+      "from": "die-elefanten +1.46",
       "alpha": 0.6,
-      "fade": 2
+      "fade": 2,
+      "vanish": {
+        "at": "leeres-lager",
+        "seconds": 0
+      }
     },
     {
       "id": "pferde-schwimmen",
@@ -1848,7 +2130,7 @@
       "id": "gallier-am-ufer",
       "do": "hold",
       "group": "gallier",
-      "from": "das-andere-ufer +0.6",
+      "from": "das-andere-ufer +0.71",
       "at": {
         "line": [
           [
@@ -1913,7 +2195,7 @@
       "fade": 0.5,
       "vanish": {
         "at": "numidier",
-        "seconds": 1
+        "seconds": 0.56
       }
     },
     {
@@ -1934,19 +2216,19 @@
       "id": "feuer-glimmt",
       "do": "hold",
       "group": "feuer",
-      "from": "die-elefanten +2",
+      "from": "die-elefanten +2.92",
       "alpha": 0.4,
       "fade": 2,
       "vanish": {
         "at": "numidier",
-        "seconds": 1
+        "seconds": 0.56
       }
     },
     {
       "id": "hanno-bricht-auf",
       "do": "hold",
       "group": "hanno",
-      "from": "hanno +9.5",
+      "from": "hanno +7.2",
       "at": {
         "place": "crossing",
         "shift": [
@@ -1960,8 +2242,8 @@
       "id": "hanno-flussauf",
       "do": "march",
       "group": "hanno",
-      "from": "hanno +10",
-      "to": "hanno +18",
+      "from": "hanno +7.58",
+      "to": "hanno +13.64",
       "via": [
         [
           -10000,
@@ -1977,26 +2259,26 @@
       "do": "march",
       "group": "hanno",
       "from": "der-auftrag",
-      "to": "der-auftrag +7",
+      "to": "der-auftrag.end",
       "via": [
         [
-          -10567,
-          -5124
+          -10450,
+          -6300
         ]
       ],
       "facts": [
         "hanno-sent-on-the-third-night"
       ],
       "vanish": {
-        "at": "der-auftrag +6.8",
-        "seconds": 1
+        "at": "der-auftrag.end -1",
+        "seconds": 0.6
       }
     },
     {
       "id": "hanno-an-der-insel",
       "do": "hold",
       "group": "hanno",
-      "from": "die-insel +0.3",
+      "from": "die-insel +0.4",
       "at": {
         "place": "hanno-crossing",
         "shift": [
@@ -2010,8 +2292,8 @@
       "id": "hanno-setzt-ueber",
       "do": "cross",
       "group": "hanno",
-      "from": "die-insel +1",
-      "to": "die-insel +13",
+      "from": "die-insel +1.32",
+      "to": "die-insel +17.15",
       "via": [
         {
           "place": "hanno-crossing",
@@ -2034,7 +2316,7 @@
       ],
       "vanish": {
         "at": "auf-der-anderen-seite +8",
-        "seconds": 1
+        "seconds": 0.69
       },
       "how": "On the two rafts (hanno-crosses-at-an-island), and the Spaniards swam lying on their shields (livy-hanno-orders)."
     },
@@ -2042,8 +2324,8 @@
       "id": "floesse-setzen-ueber",
       "do": "cross",
       "group": "floesse",
-      "from": "die-insel +1",
-      "to": "die-insel +4",
+      "from": "die-insel +1.32",
+      "to": "die-insel +5.28",
       "via": [
         {
           "points": [
@@ -2073,8 +2355,8 @@
       "facing": 100,
       "fade": 0.5,
       "vanish": {
-        "at": "die-insel +4.5",
-        "seconds": 1
+        "at": "die-insel +5.94",
+        "seconds": 0.88
       },
       "facts": [
         "hanno-crosses-at-an-island"
@@ -2084,7 +2366,7 @@
       "id": "hanno-am-rauch",
       "do": "hold",
       "group": "hanno",
-      "from": "rauch +0.3",
+      "from": "rauch +0.32",
       "at": [
         -2000,
         -8600
@@ -2098,8 +2380,8 @@
       "id": "hanno-hinab",
       "do": "march",
       "group": "hanno",
-      "from": "rauch +0.3",
-      "to": "rauch +3.8",
+      "from": "rauch +0.32",
+      "to": "rauch +4.26",
       "via": [
         [
           -2400,
@@ -2114,8 +2396,8 @@
       "id": "hanno-weiter-hinab",
       "do": "march",
       "group": "hanno",
-      "from": "rauch +6",
-      "to": "rauch +13",
+      "from": "rauch +5.56",
+      "to": "rauch +15.71",
       "via": [
         [
           -3400,
@@ -2147,7 +2429,7 @@
       "id": "elefanten-am-ufer",
       "do": "hold",
       "group": "elefanten",
-      "from": "wer-da-uebersetzt +1",
+      "from": "wer-da-uebersetzt +1.06",
       "at": {
         "line": [
           [
@@ -2163,7 +2445,7 @@
       "facing": 110,
       "fade": 1,
       "vanish": {
-        "at": "der-fluss +4.9",
+        "at": "der-fluss +4.06",
         "seconds": 0
       }
     },
@@ -2171,7 +2453,7 @@
       "id": "elefanten-warten",
       "do": "hold",
       "group": "elefanten",
-      "from": "die-elefanten +0.3",
+      "from": "die-elefanten +0.44",
       "fade": 1,
       "vanish": {
         "at": "die-floesse",
@@ -2182,7 +2464,7 @@
       "id": "numidier-reiten-aus",
       "do": "hold",
       "group": "numidier",
-      "from": "numidier +0.5",
+      "from": "numidier +0.33",
       "at": [
         -3300,
         -12300
@@ -2192,21 +2474,21 @@
       "id": "numidier-nach-sueden",
       "do": "march",
       "group": "numidier",
-      "from": "numidier +1",
-      "to": "numidier +7",
+      "from": "numidier +0.47",
+      "to": "numidier +4.93",
       "via": [
         [
-          -3500,
-          -13900
+          -3420,
+          -13150
         ]
       ],
-      "vanish": 0.8
+      "vanish": 0.5
     },
     {
       "id": "gesandte-kommen",
       "do": "hold",
       "group": "gesandte",
-      "from": "gesandte +0.5",
+      "from": "gesandte +0.61",
       "at": [
         -2500,
         -11500
@@ -2216,8 +2498,8 @@
       "id": "gesandte-zum-heer",
       "do": "march",
       "group": "gesandte",
-      "from": "gesandte +1",
-      "to": "gesandte +9",
+      "from": "gesandte +1.21",
+      "to": "gesandte +10.91",
       "via": [
         [
           -3000,
@@ -2226,7 +2508,7 @@
       ],
       "vanish": {
         "at": "die-rede.end",
-        "seconds": 0.5
+        "seconds": 0.35
       }
     },
     {
@@ -2259,8 +2541,8 @@
       "id": "reiterei-folgt",
       "do": "march",
       "group": "reiterei",
-      "from": "elefanten-drueben +3",
-      "to": "elefanten-drueben +8",
+      "from": "elefanten-drueben +3.62",
+      "to": "elefanten-drueben +9.66",
       "via": [
         [
           -3700,
@@ -2276,7 +2558,7 @@
       "id": "scipio-erscheint",
       "do": "hold",
       "group": "rom-heer",
-      "from": "leeres-lager +0.3",
+      "from": "leeres-lager +0.53",
       "at": [
         -4600,
         -15600
@@ -2286,8 +2568,8 @@
       "id": "scipio-am-lager",
       "do": "march",
       "group": "rom-heer",
-      "from": "leeres-lager +0.5",
-      "to": "leeres-lager +8",
+      "from": "leeres-lager +0.88",
+      "to": "leeres-lager +14.15",
       "via": [
         [
           -4300,
@@ -2316,336 +2598,72 @@
   ],
   "smoke": [
     {
-      "at": "rauch +3",
+      "at": "rauch +3.17",
       "on": [
         -2400,
         -9600
       ],
-      "seconds": 5,
+      "seconds": 3.23,
       "facts": [
         "smoke-signal"
-      ]
-    }
-  ],
-  "texts": [
-    {
-      "text": "gerechnet: etwa 4 Tagesmärsche vom Meer",
-      "kind": "caption",
-      "from": "der-fluss +6",
-      "to": "der-fluss.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "rhone-crossing-place"
-      ]
-    },
-    {
-      "text": "Übergang · gerechnet, kein Ort überliefert",
-      "kind": "label",
-      "from": "der-fluss +6.5",
-      "to": "rom +1",
-      "on": {
-        "place": "crossing",
-        "shift": [
-          6500,
-          2200
-        ]
-      },
-      "without_fact": "label"
-    },
-    {
-      "text": "Rhônemündung heute",
-      "kind": "label",
-      "from": "rom +7",
-      "to": "rom.end",
-      "on": {
-        "place": "mouth",
-        "shift": [
-          -9000,
-          2500
-        ]
-      },
-      "without_fact": "label"
-    },
-    {
-      "text": "1. Tag",
-      "kind": "counter",
-      "from": "boote +1",
-      "to": "boote +4.5",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "dugout-canoes"
-      ]
-    },
-    {
-      "text": "2. Tag",
-      "kind": "counter",
-      "from": "boote +4.5",
-      "to": "boote.end",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "dugout-canoes"
-      ]
-    },
-    {
-      "text": "Livius: Volcae · Polybius: eine Menge Barbaren",
-      "kind": "caption",
-      "from": "das-andere-ufer +1.5",
-      "to": "das-andere-ufer.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "volcae-hold-the-far-bank"
-      ]
-    },
-    {
-      "text": "3. Nacht",
-      "kind": "counter",
-      "from": "hanno +1",
-      "to": "die-insel +2.5",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "hanno-sent-on-the-third-night"
-      ]
-    },
-    {
-      "text": "Hannos Übergang · gerechnet",
-      "kind": "label",
-      "from": "die-insel +0.8",
-      "to": "die-insel.end",
-      "on": {
-        "place": "hanno-crossing",
-        "shift": [
-          2500,
-          1800
-        ]
-      },
-      "without_fact": "label"
-    },
-    {
-      "text": "Polybius: 200 Stadien · Livius: etwa 25 Meilen",
-      "kind": "caption",
-      "from": "die-insel +1.5",
-      "to": "die-insel.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "hanno-crosses-at-an-island"
-      ]
-    },
-    {
-      "text": "5. Nacht",
-      "kind": "counter",
-      "from": "rauch +0.3",
-      "to": "ueberfahrt +2",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "crossing-on-the-fifth-night"
-      ]
-    },
-    {
-      "text": "Polybius: Lager in Brand · Livius: Lager erobert",
-      "kind": "caption",
-      "from": "von-hinten +2",
-      "to": "von-hinten +13",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "gauls-caught-from-behind"
-      ]
-    },
-    {
-      "text": "Am Tag danach",
-      "kind": "counter",
-      "from": "numidier +0.3",
-      "to": "numidier.end",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "first-skirmish-at-the-rhone"
-      ]
-    },
-    {
-      "text": "Gesandte aus der Poebene",
-      "kind": "label",
-      "from": "gesandte +1.2",
-      "to": "gesandte.end",
-      "on": [
-        -3000,
-        -11200
-      ],
-      "facts": [
-        "magalus-and-the-boii"
-      ]
-    },
-    {
-      "text": "Livius: sie fürchten den Marsch und die Alpen",
-      "kind": "caption",
-      "from": "angst +1",
-      "to": "angst.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "soldiers-fear-the-alps"
-      ]
-    },
-    {
-      "text": "Polybius · Livius: zwei Reden",
-      "kind": "caption",
-      "from": "die-rede +1",
-      "to": "die-rede.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "polybius-speech-at-the-rhone",
-        "livy-speech-at-the-rhone"
-      ]
-    },
-    {
-      "text": "Reiterei zum Meer hin",
-      "kind": "label",
-      "from": "die-wahl +4",
-      "to": "die-wahl.end",
-      "on": [
-        -3800,
-        -15200
-      ],
-      "facts": [
-        "cavalry-screen-toward-the-sea"
-      ]
-    },
-    {
-      "text": "etwa 3 Tage später",
-      "kind": "counter",
-      "from": "leeres-lager +0.3",
-      "to": "leeres-lager.end",
-      "screen": [
-        0.07,
-        0.1
-      ],
-      "facts": [
-        "scipio-three-days-late"
-      ]
-    },
-    {
-      "text": "leeres Lager",
-      "kind": "label",
-      "from": "leeres-lager +2",
-      "to": "leeres-lager.end",
-      "on": [
-        -3227,
-        -11400
-      ],
-      "facts": [
-        "scipio-three-days-late"
-      ]
-    },
-    {
-      "text": "~140 Römer und Gallier",
-      "kind": "label",
-      "from": "gefecht +12.8",
-      "to": "zweifel.end",
-      "on": [
-        -2080,
-        -20650
-      ],
-      "facts": [
-        "first-skirmish-at-the-rhone"
-      ]
-    },
-    {
-      "text": "200+ Numidier",
-      "kind": "label",
-      "from": "gefecht +12.8",
-      "to": "zweifel.end",
-      "on": [
-        -3050,
-        -20050
-      ],
-      "facts": [
-        "first-skirmish-at-the-rhone"
-      ]
-    },
-    {
-      "text": "Goldsworthy: übertrieben?",
-      "kind": "caption",
-      "from": "zweifel +1",
-      "to": "zweifel.end",
-      "screen": [
-        0.5,
-        0.88
-      ],
-      "facts": [
-        "goldsworthy-skirmish-claims"
       ]
     }
   ],
   "on_screen": [
     {
       "from": "wer-da-uebersetzt",
-      "to": "was-noch-kommt",
-      "why": "The cold open pulls back from the boats to the army and its elephants on the west bank (20 m crossing stage)."
+      "to": "die-berge",
+      "why": "The cold open pulls back from the boats to the army and its elephants on the west bank."
     },
     {
-      "from": "der-fluss +5",
+      "from": "der-fluss +4.14",
       "to": "rom",
-      "why": "From the campaign map's cut to the end of der-fluss: the Rhône with its real banks."
+      "why": "From the campaign map's dive to the end of der-fluss: the Rhône with its real banks."
     },
     {
       "from": "boote",
       "to": "zum-ersten-mal",
-      "why": "After rom and rom-sucht (campaign map, then the river mouth on the wide stage), until the campaign map's route."
+      "why": "The boats gathered and built, and the Gauls opposite, until the campaign map shows the way through Gaul."
     },
     {
-      "from": "zum-ersten-mal.end",
+      "from": "das-dilemma",
+      "to": "die-reiter",
+      "why": "Back at the river: attack or wait."
+    },
+    {
+      "from": "hanno",
+      "to": "geteilt",
+      "why": "The third way: Hanno goes upstream by night."
+    },
+    {
+      "from": "die-insel",
       "to": "ueberfahrt +2.5",
-      "why": "Back at the river until the close-up of the crossing (rhone-uebergang-nah)."
+      "why": "Hanno crosses, rests and comes down the far bank, until the close-up of the crossing (rhone-uebergang-nah)."
     },
     {
-      "from": "geschrei.end",
+      "from": "von-hinten",
       "to": "die-rede.end",
-      "why": "After the crossing close up: Hanno's attack, the army over, the camp, the Numidians sent out, the envoys, the speech."
+      "why": "Hanno's attack, the army over, the camp, the Numidians sent out, the envoys, the speech."
     },
     {
       "from": "gefecht",
       "to": "zweifel.end",
-      "why": "The skirmish close up, block by block, on the 20 m stage south of the camp; the numbers stay over it while Goldsworthy doubts them."
+      "why": "The skirmish close up, block by block; the numbers stay over it while Goldsworthy doubts them."
     },
     {
       "from": "die-wahl",
-      "to": "die-floesse",
-      "why": "Hannibal's choice: the cavalry screen, the foot marching north; then the elephants' rafts close up (rhone-uebergang-nah)."
+      "to": "zwei-uhren",
+      "why": "Hannibal's choice: the cavalry screen, the foot marching north."
     },
     {
-      "from": "elefanten-drueben +3",
+      "from": "elefanten-drueben +3.62",
+      "to": "leeres-ufer",
+      "why": "The cavalry and the elephants follow the army north."
+    },
+    {
+      "from": "leeres-lager",
       "to": "nicht-folgen",
-      "why": "The cavalry follows the army north; then Scipio at the empty camp, three days late."
+      "why": "Scipio at the empty camp, three days late."
     }
   ],
   "highlights": [
@@ -3024,16 +3042,92 @@
           -26811
         ]
       ],
-      "from": "der-fluss +6",
+      "from": "der-fluss +4.97",
       "to": "der-fluss.end",
-      "seconds": 3,
+      "seconds": 1.88,
       "why": "The Rhône as the 20 m stage draws it with its real banks (the middle of the river cells, read every 1-2 km), from above Hanno's crossing to below the reckoned crossing: the river the voice names, 'here it flows in a single stream' (Polybius). Where it starts and ends is the picture's."
+    },
+    {
+      "points": [
+        [
+          -8700,
+          -13350
+        ],
+        [
+          -6800,
+          -13000
+        ],
+        [
+          -5000,
+          -12750
+        ]
+      ],
+      "from": "das-dilemma +2.52",
+      "to": "das-dilemma +7.24",
+      "seconds": 1.2,
+      "why": "One way open to Hannibal: straight across into the Gauls. A line for a choice, not a move."
+    },
+    {
+      "points": [
+        [
+          -9660,
+          -12520
+        ],
+        [
+          -10160,
+          -12654
+        ],
+        [
+          -10526,
+          -13020
+        ],
+        [
+          -10660,
+          -13520
+        ],
+        [
+          -10526,
+          -14020
+        ],
+        [
+          -10160,
+          -14386
+        ],
+        [
+          -9660,
+          -14520
+        ],
+        [
+          -9160,
+          -14386
+        ],
+        [
+          -8794,
+          -14020
+        ],
+        [
+          -8660,
+          -13520
+        ],
+        [
+          -8794,
+          -13020
+        ],
+        [
+          -9160,
+          -12654
+        ]
+      ],
+      "from": "das-dilemma +7.71",
+      "to": "das-dilemma.end",
+      "seconds": 1.6,
+      "why": "The other way: to wait where he is. A line for a choice, not a move."
     }
   ],
   "moods": [
     {
-      "at": "angst +0.5",
-      "seconds": 3,
+      "at": "angst +0.48",
+      "seconds": 1.63,
       "mood": "danger",
       "strength": 0.6,
       "on": [
@@ -3043,8 +3137,8 @@
       "radius_km": 9
     },
     {
-      "at": "die-rede +2",
-      "seconds": 2.5,
+      "at": "die-rede +2.2",
+      "seconds": 1.73,
       "mood": "danger",
       "strength": 0,
       "on": [

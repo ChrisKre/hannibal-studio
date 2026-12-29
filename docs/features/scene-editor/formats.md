@@ -99,6 +99,7 @@ A way over a river gets an `afloat` span with its reason, because at this scale 
 | Words of a text | `set text` on `texts/N` |
 | Words of a sign | `set words` on `signs/ID` and `signs/ID/lines/N`, for a `word` also `note` (empty removes it). `number` and `source` are read only |
 | … and the facts do not say so | also `set why` on the text or the sign |
+| A point of a letter's or a plan's way | `move` on `signs/ID/way/N`, `by` metres or `to` a place; the page has no handle for it yet |
 | Delete | `remove` on what goes with it, then on the thing itself; in each list the later first, so that the numbers of the others still hold |
 | Lock | `lock` on the thing; for a group also on its intentions. A text, intention or sign that would be locked without a fact, `why` or `assume` gets `why` first |
 | Give back | `unlock` on every locked line of the thing: itself, its keys, its intentions; of a unit also the steps, meetings and ends it takes part in |
@@ -108,6 +109,20 @@ A way over a river gets an `afloat` span with its reason, because at this scale 
 **What hangs on what** (`hangsOn`). A group takes along: intentions in which it acts, is the target or the loser; `fights`; `volleys`; `falls`; signs on it; sounds made for it. A group in a battle, or whose boats land troops in one, cannot go before the battle does. A place cannot go while anything names it. A single unit of a battle and a scene's last camera key cannot be deleted. Something without anything on it goes at once; else the page asks, also when it was locked.
 
 The hand locks a changed sign as a whole, not the single line.
+
+## Adding a sign or writing
+
+`src/studio/add-ops.ts` holds the kinds (`KINDS`) and makes one `add` to `signs` or `texts`, which locks what it adds. Pure; the page asks for the parts and draws the half-made thing over the moment, so nothing is written before the button.
+
+| What | How it is written |
+|---|---|
+| When | A sign: from the start to the end of the sentence spoken at this second (`sentenceTimes`), because a sentence has one sign and it leaves with it. Writing: the whole beat |
+| Where | A click on a group: `on: { "group": ID }`; on the map: `on: [x, y]`; for a number, a question, a line below and a day: `screen`, with a spot of its own until you click. `letter` and `plan`: each click one point of `way` |
+| What it rests on | `facts` out of those the script names. `number`, `source`, `speech`, `thought`, `intro`, `letter` and `plan` need one. The others take one line of why instead: `assume` for a sign, `why` for writing. A way always gets `assume` |
+| `number` | One of the numbers its facts give |
+| `id` of a sign | Out of its words, with a number behind it where it is taken |
+
+The ten signs are offered on the campaign map only.
 
 ## Takes: `content/takes/ID.json`
 

@@ -14,7 +14,7 @@ Decided on 28 December. The film in production says when a step is needed.
 | **2. Move units and draw their paths** | Built. **Not done** until you have corrected one real fight with it. Left out: form line, regroup, hide | [#456](https://github.com/ChrisKre/hannibal-studio/issues/456), [#457](https://github.com/ChrisKre/hannibal-studio/issues/457) |
 | **3. Encounters** | Built. **Not done** until you have made one real fight with it. Left: [what step 3 leaves open](#what-step-3-leaves-open) | [#539](https://github.com/ChrisKre/hannibal-studio/issues/539) |
 
-Without a place in the order: what is left for [armies on the campaign map](#armies-on-the-campaign-map); light and mood ([#393](https://github.com/ChrisKre/hannibal-studio/issues/393)); add signs and troops ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395), [#396](https://github.com/ChrisKre/hannibal-studio/issues/396)); the camera's path ([#397](https://github.com/ChrisKre/hannibal-studio/issues/397)); the whole film ([#401](https://github.com/ChrisKre/hannibal-studio/issues/401)); sound on the timeline ([#402](https://github.com/ChrisKre/hannibal-studio/issues/402)). *Recommended:* next what the [campaign map toolkit](../campaign-map/proposal.md) needs (picking a fixed view, adding signs, #395); then troops, the camera's path, sound, the whole film.
+Without a place in the order: what is left for [armies on the campaign map](#armies-on-the-campaign-map); light and mood ([#393](https://github.com/ChrisKre/hannibal-studio/issues/393)); add troops ([#396](https://github.com/ChrisKre/hannibal-studio/issues/396)); the camera's path ([#397](https://github.com/ChrisKre/hannibal-studio/issues/397)); the whole film ([#401](https://github.com/ChrisKre/hannibal-studio/issues/401)); sound on the timeline ([#402](https://github.com/ChrisKre/hannibal-studio/issues/402)). *Recommended:* next the points of a letter's or a planned way, pulled by hand; then troops, the camera's path, sound, the whole film.
 
 **A step is done** when you have corrected one real scene with it, without help, and said what stopped you. A test in Chrome walks the same way.
 
@@ -39,6 +39,12 @@ Without a place in the order: what is left for [armies on the campaign map](#arm
 - **Deleting a single unit of a fight.** Its marches, meetings and ends name it; what the others then do has to be asked.
 - **Notes on a text hang on its number in the list.** After an earlier text is deleted, such a note points to the next one. Texts would need names of their own.
 - **On which side of its army a sign stands** (`beside`): not on the page yet.
+
+## What adding leaves open
+
+- **An arrow in a close scene** ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)): once drawn it stays until the scene ends, because the scene file has no end for it. On the campaign map a planned way is the arrow.
+- **The points of a letter's or a planned way** cannot be pulled after it is added; delete it and add it again, or write a note.
+- **A fact the script does not name** is not offered. It comes into the script first.
 
 ## What the first real scene leaves open
 

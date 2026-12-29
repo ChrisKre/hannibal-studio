@@ -706,7 +706,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
             const L = c.gap * wide;
             block({ x: w.x, y: w.y, z: on.height(w.x, w.y) + tall / 2, h: w.h }, [L, L, tall], n.side, w.horse ? "slash" : "none");
             // At his size steps in true to his speed would be a blur: he walks at a steady beat.
-            acts(w.id >= 5000 ? "horse" : w.horse ? "rider" : "man", w.id, id, { shown: w.shown, go: w.go, walked: (g.orders?.[0]?.order === "road" ? 0.95 : 1.3) * tall * t, tall: w.horse ? 1.25 * tall : tall });
+            acts(w.horse ? "rider" : "man", w.id, id, { shown: w.shown, go: w.go, walked: 1.3 * tall * t, tall: w.horse ? 1.25 * tall : tall });
             if (w.low) blocks[blocks.length - 1]!.fallen = w.low;
           }
           // Woods keep clear of some of them; of all of them would cost a second a picture.

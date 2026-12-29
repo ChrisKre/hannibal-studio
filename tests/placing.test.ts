@@ -17,6 +17,7 @@ import { roomAt } from "../src/scene/placing.ts";
 import { faultsAt, flatFooting, movedProblems, standFaults, standProblems } from "../src/scene/stand-check.ts";
 import { readWorld } from "../src/check/world.ts";
 import { forward } from "../src/map/projection.ts";
+import { loadScene, needsRoom } from "../src/scene/command.ts";
 import { armiesAt, seenAt } from "../src/map/world.ts";
 import { known } from "../src/studio/german.ts";
 
@@ -170,4 +171,23 @@ test("Small map of a stage: the same flags, names and high land as the built one
     const { from } = unpackGround(readFileSync(`${data}.ground.br`));
     assert.equal(from, (JSON.parse(readFileSync(`${data}.build.json`, "utf8")) as { outputs: Record<string, string> }).outputs["relief.bin"], `${id}: run npm run map -- build ${id}`);
   }
+});
+
+test("Stand check: a second the check forgives can be drawn: a man passing a ditch does not stop a film", () => {
+  const root = join(import.meta.dirname, "..");
+  const s = loadScene(root, "rhone-uebergang-muendung");
+  // Rome's army leaves the mouth past an arm of the river; one of these seconds catches men in the ditch.
+  const from = s.beats.find((b) => b.id === "scipio-kommt")!;
+  const seconds = Array.from({ length: Math.floor((from.end - from.start) * 4) }, (_, i) => from.start + i / 4);
+  assert.doesNotThrow(() => needsRoom(root, "rhone-uebergang-muendung", s, seconds));
+});
+
+test("Placing: `afloat` carries an army only while its middle is out on the water; where it halts on land all its men are ashore", () => {
+  // The whole time is said to be afloat, as for a march over rivers: one second on land, one out at sea.
+  const at = (x: number, more: Partial<Group> = {}) => scene(1000, [army("h", [x, 0], { afloat: [{ from: "a", to: "a.end", why: "it passes over rivers" }], ...more })]);
+  const land = at(-15000);
+  assert.deepEqual(men(land, coast).filter((q) => coast.shore(q.x, q.y) <= 0), []);
+  assert.ok(men(at(200000), coast).every((q) => coast.shore(q.x, q.y) < 0), "out at sea they are carried");
+  const g = { drawn: drawn((x) => x > 0), on: coast };
+  assert.deepEqual([standFaults(land, g), standFaults(at(200000), g)], [[], []]);
 });

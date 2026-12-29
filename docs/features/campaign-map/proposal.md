@@ -16,12 +16,7 @@ What works today is already used this way: a banner, a spotlight or a date plate
 
 ### What the agent writes
 
-What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All signs share one list, `signs`** ([format](formats.md#signs-the-list-signs)), so that the check, the timeline and the editor learn them once and not thirty times. Signs of later steps join it with fields of their own. An invented example:
-
-```json
-{ "id": "gesandte", "sign": "letter", "from": "rom +1", "to": "rom.end",
-  "way": ["placentia", "crossing"], "facts": ["magalus-and-the-boii"] }
-```
+What exists keeps its own words: `texts`, `arrows`, `cities`, `spotlights`, `realms`, `moods`, and `groups` with `men` and `leader` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). **All signs share one list, `signs`** ([format](formats.md#signs-the-list-signs)), so that the check, the timeline and the editor learn them once and not thirty times. Signs of later steps join it with fields of their own, as the letter did with its `way`.
 
 The check would also warn at the third sidebar of an episode. What is simply true on the map (banners, armies, cities, borders, siege rings, scars, the date plate, fog, night) does not count as a sign. *This line between sign and state is our reading.*
 
@@ -35,7 +30,7 @@ The way through the workflow: the script marks the moment in words ([below](#how
 | **Move it** | Texts, arrows, strikes, places and armies by dragging | A sign on a free place; a letter's way by its points, like a march. One that hangs on an army or a city goes with it, and the editor says so |
 | **Earlier, later** | Every thing with a time | All |
 | **Change its words, delete it** | Works for texts and signs; it asks whether the facts say the new words too | The same for signs of later steps |
-| **Add one** | Marches, camera keys; no signs ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)) | Later, with #395; until then a note asks the agent |
+| **Add one** | Marches, camera keys, and every sign of the list ([how](../scene-editor/README.md#what-you-can-do-today)) | The same for signs of later steps |
 | **Numbers, the source, who holds what** | Shown, not changed: they come from facts and events | The same; so are the fields only one kind of sign has, until a tool needs a control of its own |
 
 The editor side was read against the code on 29 December. To be clickable, a sign must say where it is in the picture, with several points for a line or an area.
@@ -54,9 +49,9 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 | Spotlight | `spotlights` (works) | Time (works) | – |
 | Night | `moods` (works) | Time (works) | – |
 | Fleet with a wake | A `march` of ships (works); the wake comes by itself | Time | 2 |
-| Arrow for a plan | `arrows` with `plan: true`, a way of several points | Pull its points | 2 |
-| Letter or envoys on the way | `signs`: `letter`, `way` | Pull its points | 2 |
-| Race against each other | `signs`: `race`, two armies, the fact for the gap | Time | 2 |
+| Arrow for a plan | `signs`: `plan`, `way` (works) | Time, words, delete (work); its points | 2 |
+| Letter or envoys on the way | `signs`: `letter`, `way` (works) | Time, words, delete (work); its points | 2 |
+| Race against each other | `signs`: `race`, two armies, the fact for the gap (works) | Time, words, delete (work) | 2 |
 | Fog | `fog`: whose view, from when, what lifts it | Time | 2 |
 | Small map in the corner | `signs`: `inset`; the frame follows the camera | Corner, time | 2 |
 | Stones for days | `signs`: `days`, the march, the fact that counts them | Time | 3 |
@@ -85,7 +80,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | Step | What | First needed by |
 |---|---|---|
 | 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); in the editor a sign is moved, timed, reworded and deleted; on which side of its army it stands (`beside`) is open there | The Rhône half of episode 4 |
-| **2. What moves on the map** | Trail, wake, dashed plan, letter, race, fog, small map | The Rhône half of episode 4 |
+| **2. What moves on the map** | Dashed plan, letter and race: built ([README](README.md#signs-with-a-way)). Left: trail (waits for how armies march), wake, fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |

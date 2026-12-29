@@ -12,7 +12,8 @@ import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../scene/host.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
-import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
+import { drawKits } from "../kits/draw.ts";
+import { drawShot } from "./effects.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "./sign-look.ts";
 import { drawSigns, type SignShown } from "./signs.ts";
@@ -230,10 +231,8 @@ export class BlockView {
     this.water(ctx, plan, u);
     this.over(ctx, m, u);
     // A sign of a group with a commander stands beside his banner.
-    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => {
-      const q = heads.find((h) => h.l.alpha > 0.3 && h.l.of.startsWith(`${onGroup(sign.on)}/`));
-      return q ? { x: q.box[0], y: q.box[1], w: q.box[2] - q.box[0], h: q.box[3] - q.box[1] } : null;
-    }, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind));
+    const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
+    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners);
     ctx.restore();
     credit(ctx, u);
   }
@@ -448,10 +447,7 @@ export class BlockView {
   /** Effects and words. */
   private over(ctx: Ctx, m: Moment, u: number): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
-    for (const f of m.flashes) drawStrike(ctx, ...this.px([f.x, f.y]), f.age, u);
-    ctx.globalAlpha = 1;
-    for (const a of m.arrows) drawArrow(ctx, this.px(a.from), this.px(a.to), a.grow, u, INK.halo, INK.name);
-    for (const l of m.highlights ?? []) drawHighlight(ctx, l.points.map((p) => this.px(p)), l.grow, l.alpha, m.t, u);
+    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
     for (const s of m.shots ?? []) drawShot(ctx, ...this.px(s.from), ...this.px(s.to), s.u, s.stuck, s.seed, u);
     for (const s of m.texts) {
       if (s.alpha <= 0) continue;

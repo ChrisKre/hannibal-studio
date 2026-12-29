@@ -78,7 +78,7 @@ export function loadScene(root: string, name: string): Scene {
  */
 export function sceneSite(root: string, entry: string, code = root): Site {
   return {
-    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three"), portraits: join(code, "data", "portraits") },
+    dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), kits: join(code, "src", "kits"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three"), portraits: join(code, "data", "portraits") },
     files: Object.fromEntries(["block-style.json", "battle-tempo.json", "series.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
     // Who held what, from the events as they are now (#522).
     made: { "/world.json": () => readWorld(root), "/facts.json": () => worldFacts(root) },
@@ -93,7 +93,9 @@ export function needsThree(site: Site): void {
 
 /** Draws nothing where somebody stands wrong (#631), in a film, a still or a trial: it is repaired first, or the scene says why. */
 export function needsRoom(root: string, name: string, s: Scene, seconds: readonly number[]): void {
-  const { problems } = placementProblems(root, s, seconds);
+  if (!placementProblems(root, s, seconds).problems.length) return;
+  // A single second cannot tell a man who passes a ditch from one who stands in it: the whole scene decides, by the rule of the check.
+  const { problems } = placementProblems(root, s);
   if (problems.length) throw new Error(`scene ${name} is not drawn, somebody stands where nobody can stand: ${problems.join("; ")}`);
 }
 
