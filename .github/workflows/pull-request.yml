@@ -1,0 +1,146 @@
+# What happens to a pull request besides its tests (check.yml).
+# Every pull request is sized by the size rule (src/check/size.ts, run from the base branch so a pull request cannot
+# change the rule that judges it) and labelled "small" or "owner-review".
+# A small pull request merges itself when the check passes, unless it carries "contradiction", "owner-review",
+# "needs-owner" or "hold". Everything else waits for the owner. "owner-review" is never removed by CI: the owner
+# removes it to let a pull request merge itself. A pull request that names no issue is refused (src/check/names-issue.ts,
+# also from the base branch), unless a routine opened it. See docs/lanes.md.
+#
+# It runs at once on every change to the pull request, a label or its description included, and again from check.yml
+# when the check has passed. Whichever comes last merges. No concurrency group: a run GitHub cancels before it has any
+# job can block the merge (check.yml), and these are short.
+name: pull request
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+  workflow_call:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  checks: read
+
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    outputs:
+      size: ${{ steps.size.outputs.size }}
+    steps:
+      - name: Check out the base branch, not the pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - name: Size the pull request
+        id: size
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          echo "[" > files.json
+          page=1
+          while :; do
+            batch=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page")
+            [ "$(echo "$batch" | jq length)" -eq 0 ] && break
+            [ "$page" -gt 1 ] && echo "," >> files.json
+            echo "$batch" >> files.json
+            page=$((page + 1))
+          done
+          echo "]" >> files.json
+          # The pull request's commit, so the rule can read changed episodes in both versions (outline-only, #124).
+          # Only read with git show, never checked out: the rule and its code stay the base branch's.
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          git fetch --no-tags --depth=1 origin "$HEAD_SHA" || true
+          # Until the base branch knows the size rule, every pull request counts as big.
+          node src/cli/studio.ts size --base "$BASE_SHA" --head "$HEAD_SHA" < files.json > size.txt || printf 'big\n- the base branch has no size rule yet\n' > size.txt
+          size=$(head -n1 size.txt)
+          echo "size=$size" >> "$GITHUB_OUTPUT"
+          { echo "### Size: $size"; tail -n +2 size.txt; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$size" = "small" ]; then
+            gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=small" > /dev/null
+          else
+            gh api "repos/$REPO/issues/$PR/labels" -f "labels[]=owner-review" > /dev/null
+            gh api -X DELETE "repos/$REPO/issues/$PR/labels/small" > /dev/null 2>&1 || true
+          fi
+
+  issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the base branch, not the pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - name: The pull request names its issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # Until the base branch knows the rule, there is nothing to ask.
+          [ -f src/check/names-issue.ts ] || exit 0
+          # Read now, not from the event: the text may have been corrected since.
+          gh api "repos/$REPO/pulls/$PR" > pull.json
+          node src/cli/studio.ts names-issue < pull.json | tee -a "$GITHUB_STEP_SUMMARY"
+
+  automerge:
+    needs: [size, issue]
+    if: needs.size.outputs.size == 'small'
+    runs-on: ubuntu-latest
+    steps:
+      # Everything is read now, not from the event: labels and commits may have changed since.
+      - name: May it merge itself?
+        id: may
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$REPO/pulls/$PR" > pull.json
+          gh api "repos/$REPO/commits/$HEAD_SHA/check-runs?check_name=check&per_page=100" > checks.json
+          why=$(jq -r --arg sha "$HEAD_SHA" --slurpfile checks checks.json '
+            ([.labels[].name] | map(select(IN("contradiction", "owner-review", "needs-owner", "hold")))) as $stop
+            | ([$checks[0].check_runs[] | select(.app.slug == "github-actions")] | sort_by(.id) | last | .conclusion) as $check
+            | if .state != "open" then "it is closed"
+              elif .draft then "it is a draft"
+              elif .head.sha != $sha then "there is a newer push"
+              elif ($stop | length) > 0 then "label " + ($stop | join(", "))
+              elif $check != "success" then "check has not passed (yet)"
+              else "" end' pull.json)
+          echo "${why:+Not merged: $why}" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ -n "$why" ] || echo "yes=true" >> "$GITHUB_OUTPUT"
+      - name: Merge the small pull request
+        if: steps.may.outputs.yes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge "${{ github.event.pull_request.number }}" --repo "${{ github.repository }}" --squash --delete-branch --match-head-commit "${{ github.event.pull_request.head.sha }}"
+      # GitHub ignores "Closes #N" when the merge is made with the workflow's own token, so the issues a
+      # self-merged pull request names are closed here. Only open issues of this repository, never pull requests.
+      - name: Close the issues the pull request names
+        if: steps.may.outputs.yes == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          body=$(gh api "repos/$REPO/pulls/$PR" --jq '.body // ""')
+          nums=$(printf '%s\n' "$body" | grep -oiE '\b(close[sd]?|fix(e[sd])?|resolve[sd]?):? +#[0-9]+' | grep -oE '[0-9]+$' | sort -un || true)
+          for n in $nums; do
+            issue=$(gh api "repos/$REPO/issues/$n" --jq '[.state, (.pull_request != null)] | @tsv' 2>/dev/null) || continue
+            [ "$issue" = "$(printf 'open\tfalse')" ] || continue
+            gh api -X PATCH "repos/$REPO/issues/$n" -f state=closed -f state_reason=completed > /dev/null
+            echo "closed #$n (named in #$PR)" >> "$GITHUB_STEP_SUMMARY"
+          done
