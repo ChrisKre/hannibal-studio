@@ -1,0 +1,23 @@
+{
+  "title": "Roman envoys ask the Gauls to stop Hannibal and are laughed at",
+  "facts": [
+    "livy-gauls-laugh-at-the-envoys",
+    "livy-massilia-knows-of-the-gold"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "218",
+      "to": "218",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "roman-envoys-in-spain"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "claim": "Livy says the Gauls came to the council in arms, as was their custom; when the Roman envoys asked them to refuse Hannibal passage, such laughter is said to have broken out that the magistrates and elders could hardly quiet the young men; they answered that Rome had done them no good and Carthage no wrong",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-20",
+      "words": "armati—ita mos gentis erat—in concilium venerunt"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "ne Poeno bellum Italiae inferenti per agros urbesque suas transitum darent"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "tantus cum fremitu risus dicitur ortus ut vix a magistratibus maioribusque natu iuventus sedaretur"
+    },
+    {
+      "source": "livy-latin-21-20",
+      "words": "neque Romanorum in se meritum esse neque Carthaginiensium iniuriam"
+    },
+    {
+      "source": "livy-spillan-21-20",
+      "words": "that they had neither experienced good from the Romans, nor wrong from the Carthaginians"
+    }
+  ],
+  "when": "218 BC",
+  "hook": "Rome asks the Gauls to stop Hannibal, and they burst out laughing",
+  "status": "compared",
+  "disputed_by": [],
+  "compared": {
+    "hash": "e75be81c6cd6985d62deed9c455f0e5ee92ccae9a82f4be5cbbad99b4cec4b87"
+  }
+}
