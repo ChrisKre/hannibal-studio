@@ -70,6 +70,7 @@ A change is done when `npm run check` and `npm test` pass. A step is done when i
 | The campaign map, sieges, adventure scenes | [campaign map](docs/features/campaign-map/README.md), [sieges](docs/features/sieges/README.md), [adventure scenes](docs/features/adventure-scenes/README.md) |
 | Map, terrain, rivers | [map and terrain](docs/features/map-and-terrain/README.md); `data/map/*.json`, `data/provenance.json` |
 | Scenes, camera, films | [scenes](docs/features/scenes/README.md); [routes](docs/routes.md) (old build, strong starting point) |
+| The engine, the editor, effects: what every series shares, and what belongs to one | [shared studio](docs/features/shared-studio/README.md) |
 | Building a scene | The `scene-build` skill |
 | The scene editor, operations, takes, corrections | [scene editor](docs/features/scene-editor/README.md), exactly in its [formats](docs/features/scene-editor/formats.md) |
 | Voice, sound, music, the mix | [voice and sound](docs/features/voice-and-sound/README.md) |

@@ -125,6 +125,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 ## The studio's code
 
+- **One repository for several series:** a shared engine, editor and collection of effects, and a folder per series. Each series has a Claude project of its own. Being tried, step by step. [29 Dec][29r]
 - One language: TypeScript on Node. Rust or another language only after a measurement. [5 Dec][5c] [26 Dec][26g]
 - One renderer (three.js 0.170.0) draws the editor, the stills and the film. [26 Dec][26g]
 - No feature without a video that needs it now. New editor features come from use in a film. [26 Dec][26f]
@@ -149,6 +150,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[29r]: decisions/2026-12.md#29-december-2026-1800-one-shared-studio-a-folder-per-series
 [29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
 [29c]: decisions/2026-12.md#29-december-2026-1427-the-camera-stands-still-on-the-campaign-map
