@@ -24,6 +24,7 @@ export interface HighlightNow {
 export const highlight: Kit<Highlight, HighlightNow> = {
   list: "highlights",
   name: "Hervorhebung",
+  names: "Hervorhebungen",
   times: ["from", "to"],
   places: (x) => x.points,
   held: false,

@@ -7,6 +7,8 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { battleBlocks, battlePlaces } from "./battle.ts";
 import { type Dust, dustAt, type Trodden, trodden } from "./dust.ts";
+import { standKits } from "../kits/ground.ts";
+import { KITS } from "../kits/index.ts";
 import { addCamp, CAMP_WIDE, type Camps, column, flames } from "./block-camps.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
@@ -143,7 +145,8 @@ export function notInBlocks(file: SceneFile, cell: number): string | null {
   const missing = [...new Set(file.groups.map((g) => g.element).filter((e): e is string => !!e && !DRAWS.has(e)))];
   if (missing.length) return `blocks draw no ${missing.join(", ")} yet (#435)`;
   if (file.groups.some((g) => !g.element)) return "a group names no element of the catalogue";
-  const more = ((cell > MAP_CELL ? ["route", "snow", "grows", "volleys"] : ["route", "snow", "realms", "grows", "spotlights", "cities", "volleys"]) as (keyof SceneFile)[]).filter((k) => {
+  const undrawn = KITS.filter((k) => k.undrawn).map((k) => k.list);
+  const more = ([...(cell > MAP_CELL ? ["route", "snow", "grows"] : ["route", "snow", "realms", "grows", "spotlights", "cities"]), ...undrawn] as (keyof SceneFile)[]).filter((k) => {
     // A route may be named for its places; only drawing its line is still missing.
     const v = k === "route" ? file.route?.keys : (file as unknown as Record<string, unknown>)[k];
     return Array.isArray(v) ? v.length > 0 : !!v;
@@ -732,11 +735,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
     }
   }
-  m.smoke.forEach((q, i) => {
-    // A signal keeps its height on the picture, however wide it is.
-    const r = 1.5 * CLOSE.fire * mpu;
-    column(camps.smoke, H, t, q.x, q.y, on.height(q.x, q.y), r, 12 * r, 900 + i, q.fade, 1.7 * q.age);
-  });
+  standKits(camps, m.effects, { H, t, mpu, height: on.height });
   makeRoom(men);
   for (const q of men) q.stand();
   const counted = on.map ? men.map((q) => q.b) : [];

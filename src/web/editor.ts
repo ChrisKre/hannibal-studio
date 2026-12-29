@@ -41,9 +41,10 @@ import { mountTimeline } from "./timeline.ts";
 import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
-import { DEED, km, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
+import { DEED, km, partName, problemTarget, SIDES, TROOP_LOOKS } from "../studio/names.ts";
 import { applyAll, type Op } from "../studio/ops.ts";
 import { versionOps } from "../studio/unit-ops.ts";
+import { KIT_NAMES, KITS } from "../kits/index.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
 interface Checks {
@@ -51,18 +52,11 @@ interface Checks {
   warnings: string[];
   objects: Record<string, string[]>;
 }
-/** The object a problem names (as src/studio/serve.ts `problemTarget`). */
-const problemTarget = (text: string): string | null => {
-  const path = /^(places|groups|texts|arrows|flashes|signs|smoke|fights|volleys|battles)\/([\w-]+)/.exec(text);
-  if (path) return `${path[1]}/${path[2]}`;
-  const named = /^(group|sign) ([\w-]+)/.exec(text);
-  return named ? `${named[1]}s/${named[2]}` : null;
-};
-
-/** What a drag can move: a place, a group, a word, an arrow, a flash. */
-const MOVABLE = /^(places|groups|texts|signs|arrows|flashes)\//;
+const HELD = KITS.filter((k) => k.held).map((k) => k.list).join("|");
+/** What a drag can move: a place, a group, a word, a sign, an effect with a handle. */
+const MOVABLE = new RegExp(`^(places|groups|texts|signs|${HELD})/`);
 /** What stands somewhere in the picture, so that it can be found there. */
-const STANDS = /^(places|groups|texts|signs|arrows|flashes|battles\/\d+\/units)\//;
+const STANDS = new RegExp(`^(places|groups|texts|signs|${HELD}|battles/\\d+/units)/`);
 /** What the owner has read and does not want to read again. A cookie, because the studio's port is another one each time. */
 const read = {
   has: (id: string) => document.cookie.split("; ").some((c) => c.startsWith("gelesen=") && c.slice(8).split(".").includes(id)),
@@ -505,7 +499,7 @@ export async function main(): Promise<void> {
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", signs: "Zeichen auf der Karte", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
+  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", signs: "Zeichen auf der Karte", places: "Orte", ...KIT_NAMES, fights: "Kämpfe", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
   /** What the picture shows now, as targets; a group in a fight is there through its units. */
   const inPicture = () => {
     const m = momentOf(scene, t);

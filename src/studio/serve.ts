@@ -60,6 +60,7 @@ import { type NoteStep, noteStep } from "./note-format.ts";
 import { handIn, readNotes, writeNotes } from "./notes.ts";
 import { Refused } from "./ops.ts";
 import { openPage } from "../scene/open.ts";
+import { problemTarget } from "./names.ts";
 
 /** One line of the scene list: what the scene is, and whether it can be shown now (and if not, why). */
 export interface SceneEntry {
@@ -141,14 +142,6 @@ export interface Checks {
   warnings: string[];
   /** By target (`groups/ID`, `places/ID`, `texts/2` …): the problems that name it. */
   objects: Record<string, string[]>;
-}
-
-/** The object a problem names: `groups/ID: …`, `group ID …` (pace, ground), or none. */
-export function problemTarget(text: string): string | null {
-  const path = /^(places|groups|texts|arrows|flashes|signs|smoke|fights|volleys)\/([\w-]+)/.exec(text);
-  if (path) return `${path[1]}/${path[2]}`;
-  const named = /^(group|sign) ([\w-]+)/.exec(text);
-  return named ? `${named[1]}s/${named[2]}` : null;
 }
 
 /** The agent's takes that change a scene, by set: what the page needs to show them in place and take them over (#399). */

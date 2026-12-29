@@ -379,7 +379,7 @@ test("Evidence: a thing changed by hand says what backs it; the check names it, 
     "places/a: placed by hand; say why it stands there in one line (why), or name its facts",
     "groups/g: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)",
   ]);
-  const { problemTarget } = await import("../src/studio/serve.ts");
+  const { problemTarget } = await import("../src/studio/names.ts");
   assert.deepEqual([problemTarget("groups/g: changed by hand"), problemTarget("group hanno moves too fast"), problemTarget("a film uses x")], ["groups/g", "groups/hanno", null]);
   const dir = inventedRepo();
   const { server, url } = await startStudio(dir, { keep: { push: false } });
