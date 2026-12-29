@@ -11,7 +11,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - An episode lasts 20 to 25 minutes. The Alps video is one 20-minute episode, from the Rhône to the plain of the Po. [7 Dec][7e] [27 Dec][27a]
 - The series has 30 episodes as a working draft, not as a final list. [7 Dec][7c] [7 Dec][7e]
 - Each episode is its own story with its own shape, never the same shape twice in a row. It has a title card and ends on a cliffhanger, without a preview. [8 Dec][8g] [17 Dec][17a]
-- The narrator is dramatic and tense, with a few explaining lines where the sources disagree. [5 Dec][5e]
+- **The narrator is a storyteller, close to the people.** Fights get a thriller's pace, and once per episode the viewer is asked "Was tust du?". [29 Dec][29w] [5 Dec][5e]
 - Rival theories may appear when they make the story better, always said as theories. [15 Dec][15a]
 
 ## Truth
@@ -20,6 +20,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The owner is asked about contradictions between sources, about every questionable fact before release, and about a random sample of about 10 facts per video. [5 Dec][5d] [6 Dec][6f] [6 Dec][6g]
 - Questionable is a fact with a rival, one that rests on a single modern book, one the verifier ever doubted, one read by text recognition, and an interpretation. [6 Dec][6g]
 - A modern historian's view is told as his reading. [6 Dec][6g]
+- Ancient writers are named aloud only where they disagree; all sources stand on the page of sources. [29 Dec][29w]
 - Drafts may use facts that are not approved, and invented test content, marked everywhere. A published film may not. [6 Dec][6a] [6 Dec][6f]
 - Events stand above facts and carry who, where and when. An ancient place on today's map is a claim of its own, with how sure it is. [7 Dec][7a]
 - Facts are small files in git; the index for questions is rebuilt from them. [7 Dec][7a] [5 Dec][5a]
@@ -151,6 +152,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[29w]: decisions/2026-12.md#29-december-2026-1752-the-narrator-is-a-storyteller
 [29r]: decisions/2026-12.md#29-december-2026-1800-one-shared-studio-a-folder-per-series
 [29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner

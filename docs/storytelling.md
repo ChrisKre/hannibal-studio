@@ -46,6 +46,23 @@ The videos will have a voice, so write for the ear, although for now captions sh
 
 The files are described in [content.md](content.md). A script is a file in `content/scripts/`.
 
+## The storyteller
+
+The voice of the series (owner, 29 Dec 2026, [decision](decisions/2026-12.md#29-december-2026-1752-the-narrator-is-a-storyteller)). Someone tells this at a fire; nobody reads it from a desk.
+
+| Do | Instead of | Like this |
+|---|---|---|
+| **Stand among the people** and let them see, hear and do things | Reporting a result from outside | "Dann hören sie Geschrei. Hinter sich." |
+| **Learn it when they do** | Giving the outcome away | "Hat sie jemand gesehen?" |
+| **Take the vivid detail from the passage.** Read the whole passage before writing: a fact's claim leaves the best out | Adding adjectives | "Schön werden die nicht. Hauptsache, sie schwimmen." (Livy 21.26) |
+| **Say reported speech as people talk**, never more than the source reports | "Er erklärte, dass …" | "Hier drin, sagt er, trage ich Frieden und Krieg." |
+| **Name an ancient writer only where two of them disagree** | "…, sagt Polybius" | "Polybius erzählt: … Livius erzählt: …" |
+
+- **In a fight, a thriller's pace:** short sentences and a clock, with a longer one now and then, or it only stutters.
+- **Once per episode, "Was tust du?"**, at the hardest choice: the options first, then what was done.
+- **Tricks wear out.** Watch for questions, sentences of one word, and beats that begin with "Und" or "Da".
+- **The map signs speak the same way**, in fewer words. A speech bubble holds only what a source reports.
+
 ## Tones
 
 The tone changes words, rhythm and what is left out. It never changes a fact, a number or how sure we are.
@@ -70,7 +87,8 @@ Pictures claim things too.
 
 | How sure we are | Say something like |
 |---|---|
-| One writer says so | "Polybius says…" |
+| One ancient writer says so, and no other contradicts him | Tell it; the page of sources names him |
+| A modern historian reads it so | Name him: "…, meint der Historiker Adrian Goldsworthy" |
 | Writers disagree | Give both, inside the story: "Bei Polybius ertrinken die Treiber. Bei Livius werfen die Tiere ihre Reiter ab." Never a sentence about "the sources" or "the video" |
 | It is our reconstruction | "He probably…", "The easiest way leads…" |
 | Nobody knows | "Nobody knows…" |

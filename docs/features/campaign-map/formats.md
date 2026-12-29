@@ -10,7 +10,7 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 "signs": [
   { "id": "irrtum", "sign": "thought", "from": "rom +7", "to": "rom.end",
     "on": { "group": "scipio" }, "beside": "right",
-    "words": "Hannibal ist noch weit weg.", "source": "Polybios 3,41",
+    "words": "Hannibal? Der ist noch weit.", "source": "Scipio",
     "facts": ["scipio-thinks-hannibal-far"] }
 ]
 ```
