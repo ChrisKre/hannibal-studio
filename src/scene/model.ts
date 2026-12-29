@@ -10,6 +10,8 @@
 
 import style from "../../data/block-style.json" with { type: "json" };
 import { elementOf } from "./elements.ts";
+import { type KitLists, KITS } from "../kits/index.ts";
+import { ease, type Kit, type Told } from "../kits/kit.ts";
 import { type Battle, checkBattles, inBattle } from "./battle.ts";
 import { checkMen, type Men } from "./counts.ts";
 import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
@@ -170,12 +172,6 @@ export interface Fall extends Lockable {
   mark: number;
   at: string;
 }
-export interface Flash extends Lockable {
-  at: string;
-  on: Pos;
-  seconds?: number;
-  facts?: string[];
-}
 export interface Text extends Lockable {
   text: string;
   from: string;
@@ -189,13 +185,6 @@ export interface Text extends Lockable {
   /** Seconds it takes to fade in at `from` and out at `to` (#257); half a second unless said, 0 for a cut. */
   fade_in?: number;
   fade_out?: number;
-}
-export interface Arrow extends Lockable {
-  from: Pos;
-  to: Pos;
-  at: string;
-  grow: number;
-  facts?: string[];
 }
 /**
  * A contact fight (storyboard v5, the owner's look of 8 Dec): the marks of two groups close until they touch and rub
@@ -234,19 +223,6 @@ export interface Volley extends Lockable {
   arrows?: number;
   facts?: string[];
   assume?: string;
-}
-/**
- * A highlight (storyboard v7): a glow that runs along a line of places (a river as drawn, a road) from its first place
- * to its last over `seconds`, breathes while the voice names it, and fades by `to`. A gesture that points: it claims no
- * more than the line it follows, which says `why` it runs where it does.
- */
-export interface Highlight extends Lockable {
-  points: Pos[];
-  from: string;
-  to: string;
-  /** Seconds to run its length; 3 unless said. */
-  seconds?: number;
-  why: string;
 }
 export interface SnowKey extends Change {
   strength: number;
@@ -352,7 +328,8 @@ export interface NamedPlace extends Lockable {
   at: Pair;
   why: string;
 }
-export interface SceneFile extends Lockable {
+/** Its effects of the shared collection have lists of their own (`KitLists`, src/kits/index.ts). */
+export interface SceneFile extends Lockable, KitLists {
   format: 1;
   title: string;
   script: string;
@@ -372,7 +349,6 @@ export interface SceneFile extends Lockable {
   moods?: MoodKey[];
   groups: Group[];
   falls?: Fall[];
-  flashes?: Flash[];
   smoke?: Smoke[];
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
@@ -380,12 +356,10 @@ export interface SceneFile extends Lockable {
   sign_style?: string;
   /** Signs over the campaign map, one a sentence (#616, src/scene/signs.ts). */
   signs?: Sign[];
-  arrows?: Arrow[];
   fights?: Fight[];
   volleys?: Volley[];
   /** Fights worked out block by block (#510, src/scene/battle.ts); while one lasts, its blocks stand in for the marks of the groups in it. */
   battles?: Battle[];
-  highlights?: Highlight[];
   realms?: RealmKey[];
   grows?: Grow[];
   spotlights?: Spotlight[];
@@ -495,10 +469,7 @@ export function place(route: RouteFile | null, p: Pos, named: Record<string, Pai
 // ---- Changes over time ---------------------------------------------------------------------------------------------
 
 /** Starts and stops gently. */
-export const ease = (u: number) => {
-  const c = Math.min(1, Math.max(0, u));
-  return c * c * (3 - 2 * c);
-};
+export { ease };
 
 /** How far along a change is, 0 to 1, for a share `u` of its time gone, by its ease (#258). */
 export function eased(name: Ease | undefined, u: number): number {
@@ -559,7 +530,7 @@ export const stageNamed = (stage: { marks?: { id: string; x: number; y: number }
 export function resolve(given: SceneFile, script: Script, route: RouteFile | null, seconds: Record<string, number> = {}, stage: Record<string, Pair> = {}): Scene {
   if (given.route && route?.id !== given.route.id) throw new Error(`the scene wants route ${given.route.id}, not ${route?.id ?? "none"}`);
   if (!given.route) route = null;
-  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], flashes: [], smoke: [], signs: [], arrows: [], fights: [], volleys: [], battles: [], highlights: [], realms: [], grows: [], spotlights: [], cities: [], troops: [], sounds: [], intents: [], ...given };
+  const file: Scene["file"] = { places: {}, near: [], time: [], moods: [], falls: [], smoke: [], signs: [], fights: [], volleys: [], battles: [], realms: [], grows: [], spotlights: [], cities: [], troops: [], sounds: [], intents: [], ...Object.fromEntries(KITS.map((k) => [k.list, []])), ...given } as Scene["file"];
   const named = { ...stage, ...Object.fromEntries(Object.entries(file.places).map(([k, v]) => [k, v.at])) };
   const beats = beatTimes(script, file.timing, seconds);
   const scene: Scene = { file, route, named, beats, seconds: round(beats[beats.length - 1]!.end + file.timing.tail) };
@@ -633,7 +604,7 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
       }
     for (const a of g.stands ?? []) if (!STANDS.includes(a.in)) throw new Error(`group ${g.id}: stands in "${a.in}" (${STANDS.join(", ")}; for the water say \`afloat\`)`);
   }
-  for (const x of [...file.falls, ...file.flashes, ...file.arrows, ...file.smoke]) timeOf(x.at, beats);
+  for (const x of [...file.falls, ...file.smoke]) timeOf(x.at, beats);
   for (const x of file.texts) [timeOf(x.from, beats), timeOf(x.to, beats)];
   for (const f of file.falls) if (!file.groups.some((g) => g.id === f.group)) throw new Error(`a fall names no group "${f.group}"`);
   const group = (id: string | undefined, what: string) => {
@@ -654,10 +625,11 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   checkMen(file.groups, beats, (p) => place(route, p, named));
   checkHosts(file.groups, beats);
   checkSigns(scene);
-  for (const x of file.highlights) {
-    if (timeOf(x.to, beats) <= timeOf(x.from, beats)) throw new Error(`highlight "${x.from}": "to" comes before "from"`);
-    if (!x.points || x.points.length < 2) throw new Error(`highlight "${x.from}": a line of at least two places`);
-    if (!x.why?.trim()) throw new Error(`highlight "${x.from}": say why the line runs where it does`);
+  for (const { list, x, told, kit } of kitEntries(scene)) {
+    const [from, to] = kit.times.map((k) => told.at(x[k]));
+    if (to !== undefined && to <= from!) throw new Error(`${list} "${x[kit.times[0]]}": "${kit.times[1]}" comes before "${kit.times[0]}"`);
+    kit.check?.(x, told);
+    kit.places(x).forEach(told.place);
   }
   for (const [i, x] of file.sounds.entries()) {
     const what = `sound cue ${x.id ?? i}`;
@@ -686,10 +658,8 @@ export function resolve(given: SceneFile, script: Script, route: RouteFile | nul
   for (const g of file.groups) for (const k of g.keys) for (const p of [...(k.line ?? []), ...(k.points ?? [])]) at(p);
   for (const g of file.groups)
     for (const k of g.keys) if (k.points && k.points.length !== g.count) throw new Error(`group ${g.id} at "${k.at}": ${k.points.length} points for ${g.count} marks`);
-  for (const x of [...file.flashes, ...file.smoke]) at(x.on);
-  for (const x of file.arrows) [at(x.from), at(x.to)];
+  for (const x of file.smoke) at(x.on);
   for (const x of file.volleys) if (x.on) at(x.on);
-  for (const x of file.highlights) x.points.forEach(at);
   for (const x of file.texts) if (x.on) at(x.on);
   for (const x of file.moods) if (x.on) at(x.on);
   for (const p of file.near) at(p);
@@ -736,14 +706,12 @@ export interface Moment {
   route: { to: number };
   moods: { mood: MoodKey["mood"]; strength: number; x: number; y: number; radius: number }[];
   marks: Mark[];
-  flashes: { x: number; y: number; age: number }[];
+  /** What the effects of the shared collection show, by their list (src/kits/index.ts). */
+  effects: Record<string, unknown[]>;
   smoke: { x: number; y: number; age: number; fade: number }[];
   snow: number;
   texts: { text: string; kind: Text["kind"]; alpha: number; screen?: Pair; at?: Pair }[];
   signs: SignNow[];
-  arrows: { from: Pair; to: Pair; grow: number }[];
-  /** Highlights: the line in stage metres, how far it has run (0 to 1) and how strongly it shows. */
-  highlights: { points: Pair[]; grow: number; alpha: number }[];
   /** Arrows of volleys: from where, to where, how far through the flight (0 to 1), and after it how long stuck. */
   shots: { from: Pair; to: Pair; u: number; stuck: number; seed: number }[];
   /** The realms shown, and how far faded in; null without. */
@@ -765,12 +733,16 @@ export const UNITS_ACROSS = 1280;
 export const FALL = { seconds: 1.6, metres: 900 };
 /** A fight: how long the two sides take to close, how long a dying mark takes to fade, how long arrows stay stuck. */
 export const FIGHT = { close: 1.5, fade: 0.9, stuck: 2.5, flight: 1.8, arrows: 14, launch: 0.7 };
-/** How long a flash lasts unless it says. */
-const FLASH = 1.1;
 /** How long a realm takes to gain ground unless its grow says. */
 export const GROW = 4;
 /** Texts fade in and out over this long. */
 const FADE = 0.5;
+
+/** Every entry of the shared collection's effects in a scene, with its place in its list and what the scene tells it. */
+export function kitEntries(s: Scene): { kit: Kit; list: string; i: number; x: any; told: Told }[] {
+  const told: Told = { at: (w) => timeOf(w, s.beats), place: (p) => place(s.route, p, s.named) };
+  return KITS.flatMap((kit) => ((s.file as unknown as Record<string, unknown[]>)[kit.list] ?? []).map((x, i) => ({ kit, list: kit.list, i, x, told })));
+}
 
 /** Where each mark of a group stands at `t`, before any falls. */
 export function groupAt(s: Scene, g: Group, t: number): { x: number; y: number; alpha: number; facing: number }[] {
@@ -963,20 +935,11 @@ export function momentOf(s: Scene, t: number): Moment {
 
   fightMarks(s, t, marks);
   const shots = volleyShots(s, t);
-  const highlights = f.highlights
-    .map((x) => {
-      const [a, b] = [at(x.from), at(x.to)];
-      return { points: x.points.map((p) => place(s.route, p, s.named)), grow: ease((t - a) / (x.seconds ?? 3)), alpha: Math.min(ease((t - a) / 0.4), ease((b - t) / 0.8)) };
-    })
-    .filter((x) => x.alpha > 0.001);
-
-  const flashes = f.flashes
-    .map((x) => ({ x, age: (t - at(x.at)) / (x.seconds ?? FLASH) }))
-    .filter((x) => x.age >= 0 && x.age < 1)
-    .map(({ x, age }) => {
-      const [px, py] = place(s.route, x.on, s.named);
-      return { x: px, y: py, age };
-    });
+  const effects: Moment["effects"] = Object.fromEntries(KITS.map((k) => [k.list, []]));
+  for (const { list, x, told, kit } of kitEntries(s)) {
+    const now = kit.now(x, t, told);
+    if (now) effects[list]!.push(now);
+  }
 
   // Smoke: rises for its seconds, then thins away over two more.
   const smoke = f.smoke
@@ -999,10 +962,6 @@ export function momentOf(s: Scene, t: number): Moment {
     if (alpha <= 0.001) continue;
     texts.push({ text: x.text, kind: x.kind, alpha, ...(x.screen ? { screen: x.screen } : {}), ...(x.on ? { at: place(s.route, x.on, s.named) } : {}) });
   }
-
-  const arrows = f.arrows
-    .map((a) => ({ from: place(s.route, a.from, s.named), to: place(s.route, a.to, s.named), grow: ease((t - at(a.at)) / a.grow) }))
-    .filter((a) => a.grow > 0);
 
   // Realms: the year of the last change begun; a new year fades in over its seconds.
   let realms: Moment["realms"] = null;
@@ -1031,7 +990,7 @@ export function momentOf(s: Scene, t: number): Moment {
     return [id, look];
   }));
 
-  return { t, beat, view, light, route, moods, marks, flashes, smoke, snow, texts, signs: signsAt(s, t), arrows, shots, highlights, realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
+  return { t, beat, view, light, route, moods, marks, effects, smoke, snow, texts, signs: signsAt(s, t), shots, realms, grows, spot, cities, troops: f.troops.filter((k) => at(k.at) <= t).at(-1)?.look ?? "blocks" };
 }
 
 /** The fraction of the route nearest a point (to the nearest vertex: enough to tell the lower side). */

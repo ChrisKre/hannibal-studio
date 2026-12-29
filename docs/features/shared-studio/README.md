@@ -18,6 +18,21 @@ Three layers, and each may use only what is below it:
 
 **An effect starts in the series that needs it.** When the owner accepts it in a film, or a second series asks for it, a small pull request moves it into the shared collection, with settings in place of names. What nobody else needs stays where it is.
 
+## The collection of effects
+
+An effect is a folder in `src/kits/`. The engine knows none by name: the scene format, the checks, the evidence lens, the canvases and the editor's list all walk one list.
+
+| File | What it holds |
+|---|---|
+| `NAME/index.ts` | What an entry in a scene file says, when it is refused, what shows at a given second, its place in the catalogue, its German name, its canvas |
+| `NAME/draw.ts` | Its picture |
+| `kit.ts` | The contract each folder keeps, field by field |
+| `index.ts`, `draw.ts` | The list: one line each for every effect, in the order they are drawn |
+
+**To add one:** make the folder, add its line to both lists, and an example entry to `tests/kits.test.ts`. So two series that add effects at the same time meet in those lines only. An effect draws in the picture's plane, over the map; what stands on the ground or is lit by it (troops, camps, fire) still belongs to the renderer.
+
+In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (`highlights`).
+
 ## Settings of a series
 
 `data/series.json` names what is Hannibal's own. The code asks for it through `src/scene/settings.ts`, in Node and in the browser.

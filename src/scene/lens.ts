@@ -8,7 +8,7 @@
  * frame.ts and render.ts do not import it (tests/lens.test.ts).
  */
 
-import { momentOf, place, routeUpTo, timeOf, type Pair, type Scene } from "./model.ts";
+import { kitEntries, momentOf, place, routeUpTo, timeOf, type Pair, type Scene } from "./model.ts";
 import { middles } from "./battle.ts";
 import { menAt } from "./counts.ts";
 
@@ -93,10 +93,11 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     out.push({ id: `signs/${x.id}`, what: `Zeichen „${x.words}“`, sure: sureOf(facts, "assumed"), facts, ...(why ? { why } : {}), shape: on ? { ground: [on] } : { screen: x.screen ?? [0.5, 0.47] } });
   }
 
-  f.arrows.forEach((a, i) => {
-    if (t < at(a.at)) return;
-    out.push({ id: `arrows/${i}`, what: "Pfeil", sure: sureOf(a.facts, "assumed"), facts: a.facts ?? [], shape: { ground: [pos(a.from), pos(a.to)], line: true } });
-  });
+  for (const { kit, list, i, x, told } of kitEntries(s)) {
+    if (!kit.now(x, t, told)) continue;
+    const why = x.assume ?? x.why;
+    out.push({ id: `${list}/${i}`, what: kit.name, sure: sureOf(x.facts, kit.without_facts), facts: x.facts ?? [], ...(why ? { why } : {}), shape: { ground: kit.places(x).map(told.place), ...(kit.line ? { line: true } : {}) } });
+  }
 
   f.battles.forEach((x, i) => {
     if (t < at(x.from) || (x.until !== undefined && t >= at(x.until))) return;
@@ -116,21 +117,10 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     out.push({ id: `volleys/${i}`, what: `Pfeilhagel von ${x.shooters}`, sure: sureOf(x.facts, "assumed"), facts: x.facts ?? [], ...(x.assume ? { why: x.assume } : {}), ...(pts.length ? { shape: { ground: pts } } : {}) });
   });
 
-  f.flashes.forEach((x, i) => {
-    const age = t - at(x.at);
-    if (age < 0 || age > (x.seconds ?? 1.1)) return;
-    out.push({ id: `flashes/${i}`, what: "Blitz", sure: sureOf(x.facts, "invented"), facts: x.facts ?? [], shape: { ground: [pos(x.on)] } });
-  });
-
   f.smoke.forEach((x, i) => {
     const age = t - at(x.at);
     if (age < 0 || age > x.seconds + 2) return;
     out.push({ id: `smoke/${i}`, what: "Rauch", sure: sureOf(x.facts, "invented"), facts: x.facts ?? [], shape: { ground: [pos(x.on)] } });
-  });
-
-  f.highlights.forEach((x, i) => {
-    if (t < at(x.from) || t > at(x.to)) return;
-    out.push({ id: `highlights/${i}`, what: "Hervorhebung", sure: "reckoned", facts: [], why: x.why, shape: { ground: x.points.map(pos), line: true } });
   });
 
   if (f.snow && m.snow > 0.01) out.push({ id: "snow", what: `Schnee über ${f.snow.above_m} m`, sure: sureOf(f.snow.facts, "assumed"), facts: f.snow.facts ?? [], why: f.snow.why });

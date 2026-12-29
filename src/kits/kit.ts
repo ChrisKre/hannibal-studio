@@ -1,0 +1,58 @@
+/**
+ * What one effect of the shared collection gives the studio (docs/features/shared-studio/README.md). An effect is a folder,
+ * `src/kits/NAME/`: `index.ts` holds its part of this contract, `draw.ts` its picture. The engine knows no effect by
+ * name: the scene format, the checks, the moment, the canvases, the evidence lens and the editor's list all walk src/kits/index.ts.
+ *
+ * `index.ts` runs in Node and in the browser and draws nothing; it takes only types from the engine, so nothing goes round in circles.
+ */
+import type { Element } from "../scene/elements.ts";
+import type { Lockable, Pair, Pos } from "../scene/model.ts";
+
+/** What a scene tells an effect: `at` reads a time of the script ("beat +1.5") as a second, `place` a place as stage metres. */
+export interface Told {
+  at(when: string): number;
+  place(p: Pos): Pair;
+}
+
+/** One effect. `Entry` is what stands in the scene file, `Now` what there is to draw at one second. */
+export interface Kit<Entry extends Lockable = any, Now = any> {
+  /** The scene file's list of its entries; `Moment.effects` holds what shows under the same name. */
+  list: string;
+  /** In German, what one entry is called in the editor and the evidence lens. */
+  name: string;
+  /** Its entry in the catalogue (`npm run elements`); none for a gesture that shows no thing. */
+  element?: Element;
+  /** The fields of an entry that are times of the script: when it starts and, with a second one, when it ends. */
+  times: [string] | [string, string];
+  /** Every place an entry names; each must be known. The editor's handle stands in their middle when `held`. */
+  places(x: Entry): Pos[];
+  held: boolean;
+  /** Refuses an entry with an error that says what to change. Its times and places are read by the engine already. */
+  check?(x: Entry, told: Told): void;
+  /** What shows at second `t`, from the entry and the second alone; null when nothing does. */
+  now(x: Entry, t: number, told: Told): Now | null;
+  /** What an entry without facts is: a guess (`assumed`), worked out (`reckoned`), or for the picture only (`invented`). */
+  without_facts: "assumed" | "reckoned" | "invented";
+  /** Whether its places are a line, for the lens. */
+  line?: boolean;
+  /** Its canvas for the owner: `cuts` hold still, each for a picture `km` wide taken `held` seconds in; `on` is a point in shares of a width. */
+  canvas?(cuts: { id: string; km: number; held: number }[], on: (dx: number, dy: number, km: number) => Pair): Entry[];
+}
+
+/** What an effect draws with: the ground's metres to picture pixels, pixels per layout unit, the second. */
+export interface Pen {
+  px(p: readonly [number, number]): [number, number];
+  u: number;
+  t: number;
+  /** The look's own ink over the map: light, and the dark edge that lets it read on light ground. */
+  ink: string;
+  halo: string;
+}
+/** An effect's picture at one second, over the map. The engine puts the canvas back as it was afterwards. */
+export type Draw<Now> = (ctx: CanvasRenderingContext2D, now: Now, pen: Pen) => void;
+
+/** Starts and stops gently: 0 to 1. */
+export const ease = (u: number) => {
+  const c = Math.min(1, Math.max(0, u));
+  return c * c * (3 - 2 * c);
+};
