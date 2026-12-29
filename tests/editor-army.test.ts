@@ -218,7 +218,18 @@ test("In Chrome: a click on a man takes the army; it, its way and its order are 
     await seen("the bend, without another question", () => via().length === 3);
     await press("+0,5");
     await seen("off later", () => timeOf(now().intents![0]!.from, scene(now()).beats) === 3.5);
-    await pull(await middle("[data-track='groups/heer'] .deed .grip.last"), 12, 0);
+    // The checks answer while the bar is held, as they do on a slow computer: the pull is not lost.
+    await p.value("(() => { const f = window.fetch; window.fetch = (u, o) => (String(u).startsWith('/checks') ? new Promise((ok) => { window.answer = () => ((window.fetch = f), ok(f(u, o))); }) : f(u, o)); })()");
+    await press("+0,5");
+    await seen("off later still", () => timeOf(now().intents![0]!.from, scene(now()).beats) === 4);
+    await p.until("the checks asked", () => p.value<boolean>("!!window.answer"));
+    const last = await middle("[data-track='groups/heer'] .deed .grip.last");
+    await p.mouse("mousePressed", last.x, last.y);
+    await p.mouse("mouseMoved", last.x + 6, last.y);
+    await p.value("window.answer()");
+    await p.until("the checks answered", () => p.value<boolean>("!document.querySelector('#side').textContent.includes('laufen …')"));
+    await p.mouse("mouseMoved", last.x + 12, last.y);
+    await p.mouse("mouseReleased", last.x + 12, last.y);
     await seen("there later", () => waysOf(scene(now()), "heer").at(-1)!.to > 16.02);
 
     await choose("Wie es geht und lagert", "closed");
