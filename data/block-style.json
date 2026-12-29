@@ -39,7 +39,7 @@
   "campaign": { "city_width": 0.06, "city_tall": 1.5, "city_large": 1.35, "city_ranks": [1, 0.8, 0.62], "city_free": "#6d6250", "town": { "about": "a small town: its share of the picture's width, how tall against true to scale, metres a layout unit from which its name shows and where it is fully there, the colours of its ground without a holder, walls and roofs", "width": 0.019, "tall": 1.3, "name_from": 1050, "name_full": 850, "ground": "#7d6b49", "wall": "#7d6e55", "roofs": ["#74452f", "#7d5236", "#5f4130", "#6b5138"] }, "tree": 0.0066, "count": { "about": "one block for 1,000 men, every block the same size: share of the picture's width; gap from middle to middle, small piece, slab [length, width, height] in blocks; seconds the others need to close up, seconds those who leave walk", "share": 0.005, "gap": 1.13, "small": 1.25, "slab": [4.6, 5.2, 0.9], "going": 2.4, "going_away": 4 },
     "men": {
       "about": "an army of small men with its leader: men one of them stands for, how many show a handful, men in a band; shares of the picture's width: from man to man, how tall a man, how wide the cloth of the leader's banner while the story is about him and beside others; how light men are against troops close up; seconds a change of order takes, those who leave walk at least, the lost lie; over_time: men one of them stands for on the map over time",
-      "per": 250, "over_time": 1000, "few": 5, "band": 17, "gap": 0.0036, "tall": 0.0085,
+      "per": 500, "over_time": 1000, "few": 5, "band": 17, "gap": 0.0036, "tall": 0.0085,
       "leader": { "large": 0.058, "small": 0.034 },
       "light": 2.3,
       "order_seconds": 4, "leave_seconds": 5, "lies": 2

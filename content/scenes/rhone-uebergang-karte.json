@@ -1247,8 +1247,8 @@
           "alpha": 1
         },
         {
-          "at": "scipio-kommt +8.66",
-          "seconds": 5.4,
+          "at": "scipio-kommt +7.2",
+          "seconds": 6.9,
           "line": [
             [
               75000,
@@ -2130,8 +2130,8 @@
       "id": "zu-den-pyrenaeen",
       "do": "march",
       "group": "heer",
-      "from": "der-aufbruch +3.8",
-      "to": "der-aufbruch +18.4",
+      "from": "der-aufbruch +0.6",
+      "to": "die-zahl +3",
       "start": [
         -316000,
         -26000
@@ -2166,8 +2166,8 @@
       "id": "zur-rhone",
       "do": "march",
       "group": "heer",
-      "from": "die-zahl +4.5",
-      "to": "der-fluss +2.8",
+      "from": "die-zahl +3.6",
+      "to": "der-fluss +2.1",
       "start": [
         -103000,
         116000
