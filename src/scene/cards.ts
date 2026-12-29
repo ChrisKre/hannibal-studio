@@ -10,6 +10,7 @@
  * scene), and the words are the episode's own title, number and part titles.
  */
 import type { Pair, SceneFile, Script } from "./model.ts";
+import { TITLE as SERIES } from "./settings.ts";
 
 export type CardKind = "intro" | "title" | "chapter" | "end";
 /** A box of the 1280 × 720 layout (x, y, w, h): where nothing is drawn, so YouTube's end-screen elements can sit there. */
@@ -44,8 +45,6 @@ export interface EpisodeLike {
   parts: { id: string; title: string; block?: string; half?: string }[];
 }
 
-/** The series' name on the intro and the end screen. */
-export const SERIES = "Hannibal";
 /** The campaign stage and its two views the cards move between: the western Mediterranean, and Italy with Spain. */
 export const CARD_STAGE = "campaign";
 /** Inside the stage (2,400 × 1,350 km, centred on 0, 0): the wide view leaves 15 km of map at its east edge. */

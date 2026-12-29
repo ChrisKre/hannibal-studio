@@ -60,6 +60,16 @@ Taste (the look, the tone, the final wording) stays with the owner. How the role
 | Open design topics and `discussion` issues | `docs/features/NAME/proposal.md`; without a feature, a page in `docs/design/` marked open | Any PR that learns something about them |
 | What is next | GitHub issues and milestones | The owner |
 
+## Several projects
+
+Each series has a Claude project of its own on this repository ([shared studio](features/shared-studio/README.md)). Projects share the repository and nothing else: not the chat, the memory, the instructions or the uploaded files.
+
+- **What every series must know stands in the repository**, never only in a chat or a project's memory.
+- **Before changing shared code** (engine, editor, effects), look at the open pull requests, whichever project they come from. Label your own `shared`.
+- **To ask another project for something**, open an issue labelled `shared` that says which series needs what, and for which video.
+- **A new shared effect announces itself** in its pull request: what it shows, its settings, and a picture.
+- **A message from one project's main chat to another's** is an extra, for "a new effect is ready" or "the engine changes this week". It is information there: work starts on the owner's word, as always.
+
 ## Shared files
 
 Each shared file has one writer, so parallel work does not collide.

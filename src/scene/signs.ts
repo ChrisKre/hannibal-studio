@@ -4,7 +4,7 @@
  * (`signs` in data/block-style.json), drawn by src/web/signs.ts. Exact format: docs/features/campaign-map/formats.md.
  */
 import style from "../../data/block-style.json" with { type: "json" };
-import { type Side, SIDES } from "./elements.ts";
+import { type Side, SIDES } from "./settings.ts";
 import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, groupAt, place, timeOf } from "./model.ts";
 
 /** `region` the name of a land; `word` a small label that explains something; `intro` a card for a new person; `number`

@@ -11,7 +11,8 @@ import { blockElementsOf, canvasPath, elementsOf, legacyOf } from "../src/app/pa
 import { BLOCK_ELEMENTS } from "../src/scene/block-elements.ts";
 import { NO_CANVAS, ZOOMS } from "../src/scene/canvas.ts";
 import { type Brief, castHash, castProblems, type CastEntry } from "../src/scene/brief.ts";
-import { elementOf, ELEMENTS, SIDES } from "../src/scene/elements.ts";
+import { elementOf, ELEMENTS } from "../src/scene/elements.ts";
+import { SIDES } from "../src/scene/settings.ts";
 import { GROUP_KINDS, KIND_ELEMENT, type Group, whoAndWhat } from "../src/scene/model.ts";
 
 test("Catalogue: ids are unique, sides and params are well formed", () => {

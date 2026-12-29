@@ -12,7 +12,7 @@ import { between, type BlockGround, CLOSE, type Footing, footing, held, raised, 
 import type { Camps, Part, Puff, Soil } from "../scene/block-camps.ts";
 import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blocks.ts";
 import { Banners } from "./banners.ts";
-import { CITY_IDS } from "../scene/model.ts";
+import { CITY_IDS } from "../scene/settings.ts";
 import { CITY_WIDE, type CityStand, MAP, type Realms } from "../scene/block-map.ts";
 import { cityShape } from "./block-cities.ts";
 import type { Troops, View } from "../scene/model.ts";

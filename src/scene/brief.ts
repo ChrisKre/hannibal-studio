@@ -4,7 +4,8 @@
  * say when the script moved on.
  */
 import { createHash } from "node:crypto";
-import { ELEMENTS, SIDES } from "./elements.ts";
+import { ELEMENTS } from "./elements.ts";
+import { SIDES } from "./settings.ts";
 import type { Placement } from "./placement.ts";
 
 export interface BriefSource {
