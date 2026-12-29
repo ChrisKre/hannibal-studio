@@ -4,6 +4,7 @@
  */
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { type Shot, VOLLEY } from "../src/kits/volley/index.ts";
 import { FIGHT, deathsOf, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
 
 const script: Script = {
@@ -58,13 +59,14 @@ test("Fight and volley: refused without facts or assume, or with unknown groups"
 
 test("Volley: arrows fly from the shooters to the target, then stick", () => {
   const s = resolve(scene({ fights: [], volleys: [{ at: "eins +1", shooters: "punier", target: "gallier", arrows: 6, assume: "test" }] }), script, null);
-  assert.equal(momentOf(s, 0.9).shots.length, 0);
-  const air = momentOf(s, 1 + FIGHT.launch + 0.5).shots;
+  const shots = (t: number) => momentOf(s, t).effects.volleys!.flat() as Shot[];
+  assert.equal(shots(0.9).length, 0);
+  const air = shots(1 + VOLLEY.launch + 0.5);
   assert.equal(air.length, 6);
   assert.ok(air.every((a) => a.u > 0 && a.u < 1 && a.from[0] < 0 && a.to[0] > 0));
-  const stuck = momentOf(s, 1 + FIGHT.launch + FIGHT.flight + 0.5).shots;
+  const stuck = shots(1 + VOLLEY.launch + VOLLEY.flight + 0.5);
   assert.ok(stuck.every((a) => a.u === 1 && a.stuck > 0));
-  assert.equal(momentOf(s, 1 + FIGHT.launch + FIGHT.flight + FIGHT.stuck + 0.1).shots.length, 0);
+  assert.equal(shots(1 + VOLLEY.launch + VOLLEY.flight + VOLLEY.stuck + 0.1).length, 0);
 });
 
 test("Highlight: runs along its line, breathes, fades by its end; needs a why", () => {

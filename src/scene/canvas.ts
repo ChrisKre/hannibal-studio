@@ -92,7 +92,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
         const [lon, lat, km] = realm[z.id];
         return { at: z.id, look: forward(realmProjection(), lon, lat).map(Math.round) as Pair, width_km: km };
       }),
-      groups: [], smoke: [], texts: [], moods: [], falls: [],
+      groups: [], texts: [], moods: [], falls: [],
       realms: [{ at: "far", year: REALM_YEAR }],
       ...(sign ? { signs: ZOOMS.map((z) => ({ id: `${sign}-${z.id}`, sign, from: z.id, to: `${z.id}.end`, assume: "canvas", ...(["number", "question"].includes(sign) ? {} : { on: SIGN_AT }), ...SIGN_WORDS[sign] })) } : {}),
       spotlights: (realm.on ?? []).map((on, i) => ({ on, from: `${ZOOMS[i]!.id} +0.3`, to: `${ZOOMS[i]!.id}.end`, seconds: 0.8 })),
@@ -107,7 +107,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     places: {},
     time: [{ at: "far", light: "evening", hour: "canvas", assume: "The look's own light, which claims nothing" }],
     camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
-    groups: [], smoke: [], texts: [], moods: [], falls: [], fights: [], volleys: [],
+    groups: [], texts: [], moods: [], falls: [], fights: [],
   } as unknown as SceneFile;
   const s = scene as unknown as Record<string, unknown[]>;
   const at = (dx: number, dy: number, km: number): Pair => [Math.round(CANVAS_AT[0] + dx * km * 1000), Math.round(CANVAS_AT[1] + dy * km * 1000)];
@@ -137,17 +137,11 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     const kit = KITS.find((k) => k.element?.id === e.id)!;
     const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
     s[kit.list] = kit.canvas!(ZOOMS.map((z, i) => ({ ...z, held: held[i]! })), at);
-  } else if (e.id === "smoke") {
-    // The picture is taken three quarters into each cut; smoke rises from the start.
-    for (const z of ZOOMS) s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
-  } else if (e.id === "fight" || e.id === "volley") {
+  } else if (e.id === "fight") {
     // Two bodies face each other in every cut, sized for it. A fight runs through each cut, so the still (three
-    // quarters in) shows the loser well cracked; a volley is in the air then, and an earlier one is stuck in the ground.
-    const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
-    const pairs = e.id === "fight"
-      ? [{ a: [OWNERS[0]!, "counter.foot"], b: [OWNERS[2]!, "counter.foot"], y: 0.08, loser: "b" }, { a: [OWNERS[1]!, "counter.horse"], b: [OWNERS[0]!, "counter.horse"], y: -0.12, loser: "a" }]
-      : [{ a: [OWNERS[0]!, "counter.foot"], b: [OWNERS[2]!, "counter.foot"], y: 0.02, loser: "" }];
-    const gap = e.id === "fight" ? 0.1 : 0.42;
+    // quarters in) shows the loser well cracked.
+    const pairs = [{ a: [OWNERS[0]!, "counter.foot"], b: [OWNERS[2]!, "counter.foot"], y: 0.08, loser: "b" }, { a: [OWNERS[1]!, "counter.horse"], b: [OWNERS[0]!, "counter.horse"], y: -0.12, loser: "a" }];
+    const gap = 0.1;
     // A dead counter stays gone, so each cut has counters of its own, shown only in that cut.
     pairs.forEach((p, r) => {
       ZOOMS.forEach((z, i) => {
@@ -158,8 +152,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
           if (ZOOMS[i + 1]) keys.push({ at: ZOOMS[i + 1]!.id, alpha: 0 });
           s.groups!.push({ id: id(k), element, side, count: 2, basis: "invented", note: "canvas", keys });
         }
-        if (e.id === "fight") s.fights!.push({ a: id("a"), b: id("b"), from: `${z.id} +0.2`, to: `${z.id}.end`, loser: id(p.loser), dies: [0], assume: "canvas" });
-        else for (const back of [3.4, 0.9]) s.volleys!.push({ at: `${z.id} +${(held[i]! - back).toFixed(2)}`, shooters: id("a"), target: id("b"), assume: "canvas" });
+        s.fights!.push({ a: id("a"), b: id("b"), from: `${z.id} +0.2`, to: `${z.id}.end`, loser: id(p.loser), dies: [0], assume: "canvas" });
       });
     });
   } else if (e.id === "label" || e.id === "caption") {

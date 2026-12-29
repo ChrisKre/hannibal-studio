@@ -94,9 +94,11 @@ export function lensOf(s: Scene, t: number): LensItem[] {
   }
 
   for (const { kit, list, i, x, told } of kitEntries(s)) {
-    if (!kit.now(x, t, told)) continue;
+    if (!kit.now(x, t, told, i)) continue;
     const why = x.assume ?? x.why;
-    out.push({ id: `${list}/${i}`, what: kit.name, sure: sureOf(x.facts, kit.without_facts), facts: x.facts ?? [], ...(why ? { why } : {}), shape: { ground: kit.places(x).map(told.place), ...(kit.line ? { line: true } : {}) } });
+    const groups = kit.groups?.(x) ?? [];
+    const ground = [...m.marks.filter((k) => groups.includes(k.group)).map((k) => [k.x, k.y] as Pair), ...kit.places(x).map(told.place)];
+    out.push({ id: `${list}/${i}`, what: kit.title?.(x, (id) => id) ?? kit.name, sure: sureOf(x.facts, kit.without_facts), facts: x.facts ?? [], ...(why ? { why } : {}), ...(ground.length ? { shape: { ground, ...(kit.line ? { line: true } : {}) } } : {}) });
   }
 
   f.battles.forEach((x, i) => {
@@ -107,20 +109,6 @@ export function lensOf(s: Scene, t: number): LensItem[] {
     if (t < at(x.from) || t > at(x.to)) return;
     const pts = m.marks.filter((k) => k.group === x.a || k.group === x.b).map((k) => [k.x, k.y] as Pair);
     out.push({ id: `fights/${i}`, what: `Kampf ${x.a} gegen ${x.b}`, sure: sureOf(x.facts, "assumed"), facts: x.facts ?? [], ...(x.assume ? { why: x.assume } : {}), ...(pts.length ? { shape: { ground: pts } } : {}) });
-  });
-
-  f.volleys.forEach((x, i) => {
-    const a = at(x.at);
-    if (t < a || t > a + (x.seconds ?? 1.8) + 2.5) return;
-    const pts = m.marks.filter((k) => k.group === x.shooters || k.group === x.target).map((k) => [k.x, k.y] as Pair);
-    if (x.on) pts.push(pos(x.on));
-    out.push({ id: `volleys/${i}`, what: `Pfeilhagel von ${x.shooters}`, sure: sureOf(x.facts, "assumed"), facts: x.facts ?? [], ...(x.assume ? { why: x.assume } : {}), ...(pts.length ? { shape: { ground: pts } } : {}) });
-  });
-
-  f.smoke.forEach((x, i) => {
-    const age = t - at(x.at);
-    if (age < 0 || age > x.seconds + 2) return;
-    out.push({ id: `smoke/${i}`, what: "Rauch", sure: sureOf(x.facts, "invented"), facts: x.facts ?? [], shape: { ground: [pos(x.on)] } });
   });
 
   if (f.snow && m.snow > 0.01) out.push({ id: "snow", what: `Schnee über ${f.snow.above_m} m`, sure: sureOf(f.snow.facts, "assumed"), facts: f.snow.facts ?? [], why: f.snow.why });

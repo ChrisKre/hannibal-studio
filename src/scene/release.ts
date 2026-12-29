@@ -41,7 +41,7 @@ export interface Release {
 const KIT_FOLDER = join(import.meta.dirname, "..", "kits");
 const kitFiles = readdirSync(KIT_FOLDER, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".ts")).map((f) => `src/kits/${f.replaceAll("\\", "/")}`).sort();
 /** The files whose change can change a canvas picture. */
-export const DRAWING_CODE = ["src/web/blocks.ts", "src/web/block-shapes.ts", "src/web/block-view.ts", "src/web/block-cities.ts", "src/web/effects.ts", ...kitFiles, "src/web/ground-shapes.ts", "src/scene/block-ground.ts", "src/scene/block-map.ts", "src/scene/blocks.ts", "data/block-style.json", "data/series.json", "src/scene/settings.ts", "data/portraits/hannibal-near.jpg", "data/portraits/hannibal-far.jpg", "src/scene/model.ts", "src/scene/canvas.ts", "src/scene/elements.ts"];
+export const DRAWING_CODE = ["src/web/blocks.ts", "src/web/block-shapes.ts", "src/web/block-view.ts", "src/web/block-cities.ts", ...kitFiles, "src/web/ground-shapes.ts", "src/scene/block-ground.ts", "src/scene/block-map.ts", "src/scene/blocks.ts", "data/block-style.json", "data/series.json", "src/scene/settings.ts", "data/portraits/hannibal-near.jpg", "data/portraits/hannibal-far.jpg", "src/scene/model.ts", "src/scene/canvas.ts", "src/scene/elements.ts"];
 
 export const canvasesFile = (root: string) => join(root, "content", "elements", "canvases.json");
 export const releaseFile = (root: string, id: string) => join(root, "content", "releases", `${id}.json`);
