@@ -1,8 +1,8 @@
 {
   "event": "rhone-boats-gathered",
-  "hash": "509afc51664d24988885be88f6fae278714ee20307ac0ad3b0962177a368f337",
+  "hash": "8f6a9436562be756e9d58754c1adaa014a02d0fad7d207684b34b3217709bac7",
   "verdict": "supported",
-  "reason": "Greek 3.42[1]-[3]: at the single stream, about four days' march from the sea, Hannibal bought all the canoes and boats from the people living by the river and had more built. Livy 21.26[7]-[9] agrees.",
+  "reason": "Polybius 3.42 and Livy 21.26 both have Hannibal at the river, buying or collecting boats and canoes and having new ones made.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

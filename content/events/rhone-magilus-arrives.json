@@ -18,6 +18,20 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "celts-speak-to-the-army"
+      ]
+    },
+    {
+      "who": "magilus",
+      "from": [
+        "celts-speak-to-the-army"
+      ]
+    }
+  ],
   "part_of": "rhone-crossing",
   "before": [
     "rhone-first-skirmish"

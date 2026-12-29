@@ -109,6 +109,20 @@ test("when.from and where.from name facts, and a stated or reckoned time needs t
   assert.equal(errors(root), "");
 });
 
+test("there names people of the event, at its place, by facts of the event; an empty list is an answer too", () => {
+  const { root, put, read } = project();
+  const e = read("content/events/town-taken.json");
+  const there = (list: unknown, more: object = {}) => (put("content/events/town-taken.json", { ...e, ...more, there: list }), errors(root));
+  assert.equal(there([{ who: "fictus", from: ["third-day"] }]), "");
+  assert.equal(there([]), "");
+  assert.match(there([{ who: "reed-town", from: ["third-day"] }]), /there\/1 names "reed-town", who is not in the event's "who"/);
+  assert.match(there([{ who: "fictus", from: ["ridge-five-days"] }]), /there\/1\.from names "ridge-five-days", which is not among the event's facts/);
+  assert.match(there([{ who: "fictus" }]), /there\/1 needs "from"/);
+  assert.match(there([{ who: "fictus", from: ["third-day"] }, { who: "fictus", from: ["town-falls"] }]), /there\/2 names "fictus" twice/);
+  assert.match(there("fictus"), /"there" must be a list/);
+  assert.match(there([], { where: undefined }), /"there" says who stood at the event's place, so it needs "where"/);
+});
+
 test("sure is stated, reckoned or guessed for times; certain, likely, guessed or disputed for identifications", () => {
   const { root, put, read } = project();
   const e = read("content/events/town-taken.json");
@@ -237,6 +251,13 @@ test("the verifier's packet gives an event's place and time with its facts' pass
   assert.equal(read("content/verdicts/events/town-taken.json").verdict, "supported");
   assert.equal(errors(root), "");
   assert.ok(!JSON.parse(studio(root, "packet", "--unverified").stdout).events.some((e: { event: string }) => e.event === "town-taken"));
+  // Who stood there is judged with the rest: naming somebody lapses the verdict, and the packet gives the passages for it.
+  assert.ok(!("there" in ev));
+  put("content/events/town-taken.json", { ...read("content/events/town-taken.json"), there: [{ who: "fictus", from: ["third-day"] }] });
+  assert.match(warnings(root), /verdicts\/events\/town-taken: verdict has lapsed/);
+  assert.deepEqual(JSON.parse(studio(root, "packet", "town-taken").stdout).events[0].there, [{ who: "Fictus", from_passages: ["fictus-1-1"] }]);
+  put("content/events/town-taken.json", { ...read("content/events/town-taken.json"), there: undefined });
+  assert.equal(warnings(root).includes("lapsed"), false);
   // The place is now said to be reckoned: the verdict lapses, and a report for the old event is refused.
   put("content/events/town-taken.json", { ...read("content/events/town-taken.json"), where: { place: "reed-town", sure: "reckoned", from: ["third-day"] } });
   assert.match(warnings(root), /verdicts\/events\/town-taken: verdict has lapsed/);

@@ -1,8 +1,8 @@
 {
   "event": "siege-of-utica-fails",
-  "hash": "4c9b8729860a28e11f88ebb397ed02bc02171d454f1cd193d04568c35415060d",
+  "hash": "4ccc24f912d7ce502d355a317c19803b44360e10c878bba17d25428e33baaaad",
   "verdict": "supported",
-  "reason": "29.35 [6]-[13] names Utica as the place of the failed siege and then tells of the winter camp; 204 is marked guessed and not contradicted.",
+  "reason": "29.35 has Scipio besiege Utica for about forty days, give up, and fortify a winter camp on the headland.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

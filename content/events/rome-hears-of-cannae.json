@@ -19,6 +19,14 @@
       "livy-fabius-calms-rome-after-cannae"
     ]
   },
+  "there": [
+    {
+      "who": "fabius",
+      "from": [
+        "livy-fabius-calms-rome-after-cannae"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "216",

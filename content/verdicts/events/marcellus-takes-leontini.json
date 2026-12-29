@@ -1,8 +1,8 @@
 {
   "event": "marcellus-takes-leontini",
-  "hash": "f50cd6a1b090429eedfca532d42b96f5ccee1ab07f6e749aa4946499e99b5f68",
+  "hash": "003b0858b0e29ad7236b56ce2a01201d61fff314c08158cb6159428fbb29c705",
   "verdict": "supported",
-  "reason": "Livy 24.30.1-4 gives capture and false report; no passage shows Polybius's place name.",
+  "reason": "Livy 24.30 [1]-[2] has Marcellus storm the town in person while Hippocrates and Epicydes are inside and withdraw to its citadel before escaping, [3]-[7] tells of the false massacre report reaching the Syracusan column, and nothing contradicts the guessed year 214.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

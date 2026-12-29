@@ -27,6 +27,21 @@
       "trasimene-ambush"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-trasimene-dispositions"
+      ]
+    },
+    {
+      "who": "flaminius",
+      "from": [
+        "trasimene-ambush",
+        "livy-ducarius-kills-flaminius"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "217-04",

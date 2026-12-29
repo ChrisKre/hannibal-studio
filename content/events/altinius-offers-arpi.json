@@ -1,0 +1,28 @@
+{
+  "title": "Dasius Altinius offers Arpi to the Romans",
+  "facts": [
+    "livy-altinius-offers-to-betray-arpi",
+    "livy-old-fabius-on-allies-who-return",
+    "livy-hannibal-burns-altinius-family"
+  ],
+  "who": [
+    "fabius",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "apulian-towns-go-over"
+  ],
+  "before": [
+    "arpi-returns-to-rome"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

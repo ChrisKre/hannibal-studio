@@ -1,0 +1,27 @@
+{
+  "title": "The elephants run through, and Hannibal's cavalry flees",
+  "facts": [
+    "polybius-elephants-run-down-the-lanes",
+    "polybius-hannibal-loses-his-cavalry"
+  ],
+  "who": [
+    "laelius",
+    "masinissa",
+    "elephants"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "zama-hannibal-speaks-to-his-army"
+  ],
+  "topics": [
+    "battles",
+    "elephants"
+  ],
+  "part_of": "zama-battle"
+}

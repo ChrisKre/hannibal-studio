@@ -1,0 +1,40 @@
+{
+  "claim": "Livy says Adherbal was taking the men who had plotted to hand Gades to the Romans to Carthage when Laelius came out of Carteia against his eight triremes in the strait; the current threw the ships about, against friend and foe alike, until the Roman quinquereme sank two triremes and stripped the oars from one side of a third, and Adherbal escaped to Africa with the other five",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-28-30",
+      "words": "Gades sine certamine per proditionem recipiendi"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "conprensosque omnes Mago Adherbali praetori Carthaginem devehendos tradit"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "cum octo triremibus"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "ex portu Carteiae"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "una natura freti aestusque totius certaminis potens suis, alienis navibus"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "duas triremes suppressit, unius praelata impetu lateris alterius remos detersit"
+    },
+    {
+      "source": "livy-latin-28-30",
+      "words": "cum reliquis quinque navibus Adherbal velis in Africam transmisisset"
+    }
+  ],
+  "when": "about 206 BC",
+  "hook": "A sea fight in which the current steers",
+  "status": "compared",
+  "compared": {
+    "hash": "388d41f16cfdf042ba55694f548672f03facff548b22e4320fbfd269fa17f946"
+  }
+}

@@ -15,6 +15,15 @@
       "rhone-crossing-place"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "polybius-speech-at-the-rhone",
+        "livy-speech-at-the-rhone"
+      ]
+    }
+  ],
   "after": [
     "rhone-magilus-arrives"
   ],

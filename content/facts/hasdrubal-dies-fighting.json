@@ -16,6 +16,9 @@
     }
   ],
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-hasdrubal-another-end"
+  ],
   "hook": "Polybius praises Hasdrubal as a brave man all his life",
   "compared": {
     "hash": "19660c05f6dfd154104c6dc58f402ca5a14074d70a6553522413bf49f5dd0ca6"

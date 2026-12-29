@@ -1,8 +1,8 @@
 {
   "event": "ilipa-battle",
-  "hash": "c16b50c874e82148a5752623922e17faf5afeefc3c5325b8354e7a8edbafb62d",
+  "hash": "17bd27751dfc684731faa1f0c09e986c3cb9309745e20b308564e5ff50737939",
   "verdict": "supported",
-  "reason": "Polybius 11.20 places the camp near Ilipa and 11.24 describes the rout; the guessed 206 agrees with Goldsworthy p279 and Hoyos c13.1.",
+  "reason": "Polybius 11.20-24 has Scipio camp opposite the enemy near Ilipa and win; Livy 28.16 and Hoyos c13.1 tie the victory to the loss of Spain, and the guessed year 206 agrees with Goldsworthy p279.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

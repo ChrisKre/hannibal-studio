@@ -584,7 +584,8 @@ test("Editor in Chrome: a click never frees the camera and Play shows the film; 
     // Shift and space play in the free view; space alone goes back to the film's camera and stays in it.
     await p.key(" ", "Space", 32, 8);
     assert.equal(await free(), true);
-    await p.key(" ", "Space", 32);
+    // On a slow machine one picture can take longer than the 8.5 seconds of the scene; then it has stopped by itself.
+    if (await p.value<boolean>("/Anhalten/.test(document.querySelector('#play').textContent)")) await p.key(" ", "Space", 32);
     await p.key(" ", "Space", 32);
     assert.equal(await free(), false, "Play shows the film");
     await p.until("the film to run", () => p.value<boolean>("studio.time() > 0.3"));

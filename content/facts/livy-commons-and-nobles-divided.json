@@ -9,6 +9,9 @@
   ],
   "hook": "Inside the towns of Italy, nobles and commons choose different sides",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-not-commons-against-nobles"
+  ],
   "compared": {
     "hash": "9edee2553d5435254b0f793b561b8ba134ab48ff0f48483244fdbeb69ee8dec9"
   }

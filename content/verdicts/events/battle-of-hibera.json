@@ -1,8 +1,8 @@
 {
   "event": "battle-of-hibera",
-  "hash": "9214157123fad627b8a0189e23746bec6cfc43823b9c10e56f32ea5c40400d27",
+  "hash": "25efb316628bf747e1990769da92e1b8aaa10c049168a3e6404bc553f0e091cb",
   "verdict": "supported",
-  "reason": "Livy 23.29 has the Scipios win in Spain and end Hasdrubal's march to Italy, and Goldsworthy p250 and Hoyos c11.3 fit the guessed 216-215.",
+  "reason": "Livy 23.28-29 has the two Roman commanders, identified as the Scipios by the dispatch at the end of 23.29, beating Hasdrubal in person in Spain and ending his march to Italy; the guessed years agree with Goldsworthy p250.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

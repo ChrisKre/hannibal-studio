@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says the Roman generals in Spain won over the young men of the Celtiberians for the same pay that these had agreed with Carthage, and that these were the first hired soldiers the Romans ever had in their camp; the generals also sent more than three hundred noble Spaniards to Italy to win over their countrymen in the army of Hannibal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-49",
+      "words": "Celtiberum iuventutem eadem mercede qua pacta cum Carthaginiensibus erat imperatores Romani ad se perduxerunt"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "nobilissimos Hispanos supra trecentos in Italiam ad sollicitandos populares qui inter auxilia Hannibalis erant miserunt"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "mercennarium militem in castris neminem ante quam tum Celtiberos Romani habuerunt"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Rome takes hired soldiers into its camp, at the price Carthage had agreed",
+  "status": "compared",
+  "compared": {
+    "hash": "c9db02c6c588741c089ed391da4d5b2a4d98ed17ce227946b5362f6a5462a19b"
+  }
+}

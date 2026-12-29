@@ -6,7 +6,7 @@
  *
  * Publish DIR's files as an artifact that may use `db`, readable for viewers and writable for the owner alone.
  */
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { stripTypeScriptTypes } from "node:module";
 import { dirname, join, relative } from "node:path";
 import { constants, gzipSync } from "node:zlib";
@@ -54,6 +54,7 @@ take("web/block-worker.ts");
 take("three/build/three.module.js");
 for (const f of ["Cinzel.ttf", "AlegreyaSans-Medium.ttf", "Cinzel-OFL.txt", "AlegreyaSans-OFL.txt"]) take(`web/fonts/${f}`);
 for (const f of ["data/realms/hannibal.json", "data/borders.json", "stages/campaign/stage.json", "stages/campaign/rivers.json"]) take(f);
+for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-banner.jpg"))) take(`portraits/${f}`);
 for (const [path, make] of Object.entries(site.made!)) put(path.slice(1), JSON.stringify(make()));
 
 // The heights: the first byte of four is the old look's shading, which nothing here reads.

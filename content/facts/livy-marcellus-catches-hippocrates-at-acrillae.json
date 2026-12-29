@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says Hippocrates slipped out of besieged Syracuse by night with ten thousand foot and five hundred horse; Marcellus, coming back too late from Agrigentum with his army in battle order for fear of Himilco, met him by chance at Acrillae while he was building a camp, surrounded the mostly unarmed foot soldiers, and only the horsemen escaped with Hippocrates",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-35",
+      "words": "cum decem milibus peditum, quingentis equitibus nocte per intermissa custodiis loca profectus castra circa Acrillas urbem ponebat"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "metu Himilconis Poenorumque"
+    },
+    {
+      "source": "livy-latin-24-35",
+      "words": "atque agmine ad omnes casus composito ibat"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "plerosque inermes quod peditum fuit circumvenit"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "cum Hippocrate Acras perfugit"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Ready for Himilco, Marcellus runs into a different enemy",
+  "status": "compared",
+  "compared": {
+    "hash": "c00f9ab6384ccbbb170bb0aa1b5ff7f92ebd96e933be4eff5130bf4cccc90aea"
+  }
+}

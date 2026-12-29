@@ -1,0 +1,8 @@
+{
+  "fact": "livy-numidians-in-spain-change-sides",
+  "hash": "d7b538076776b7771397c2b0f46282af18636ce3b9feaa30e74c1a11fe6c472d",
+  "verdict": "supported",
+  "reason": "24.48 [10] gives the order to the envoys and [13] the frequent desertions at the news of their arrival; [5] calls the Numidians a people skilled only with horses, which carries the hook's \"riders\".",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

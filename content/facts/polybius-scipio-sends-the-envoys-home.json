@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Carthage's envoys, on their way back from Rome, reached the Roman naval camp and feared they would pay for their countrymen's attack on the Roman envoys; Scipio had them sent home with every courtesy, since he asked not what the Carthaginians deserved but what was fitting for Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-4",
+      "words": "they thought there could be no doubt that the vengeance for it would be wreaked upon themselves"
+    },
+    {
+      "source": "polybius-shuckburgh-15-4",
+      "words": "ordered Baebius to send the envoys home with all imaginable courtesy"
+    },
+    {
+      "source": "polybius-shuckburgh-15-4",
+      "words": "not what the Carthaginians deserved to have done to them, but what it was becoming in Romans to inflict"
+    }
+  ],
+  "hook": "Carthage's envoys fear revenge, and Scipio sends them home with courtesy",
+  "status": "compared",
+  "compared": {
+    "hash": "eb2f01f4db20ad6a8b35e2075ed19b27195596ee74b00cb6058e8ea897fe9d18"
+  }
+}

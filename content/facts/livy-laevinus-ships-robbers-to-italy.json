@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says the consul Laevinus made the Sicilians lay down their arms and go back to farming, so that the island could feed not only itself but Rome and Italy too; and he took four thousand exiles, debtors and criminals who lived by robbery at Agathyrna over to Italy, where Regium wanted such men to plunder the land of the Bruttians",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-26-40",
+      "words": "coegissetque Siculos positis tandem armis ad agrum colendum animos convertere"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "urbis Romae atque Italiae"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "quattuor milia hominum erant, mixti ex omni conluvione, exsules, obaerati, capitalia ausi plerique"
+    },
+    {
+      "source": "livy-latin-26-40",
+      "words": "Reginis usui futuri erant ad populandum Bruttium agrum"
+    }
+  ],
+  "when": "about 210 BC",
+  "hook": "Rome finds a use for four thousand robbers",
+  "status": "compared",
+  "compared": {
+    "hash": "0f5e940feb87ff5abe291896e0aa704e803b72eae7d9d3221b72b3d18b794a49"
+  }
+}

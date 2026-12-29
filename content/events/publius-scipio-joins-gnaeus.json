@@ -8,6 +8,30 @@
     "publius-scipio",
     "gnaeus-scipio"
   ],
+  "where": {
+    "place": "spain",
+    "sure": "stated",
+    "from": [
+      "livy-publius-scipio-thirty-ships",
+      "polybius-publius-scipio-twenty-ships"
+    ]
+  },
+  "there": [
+    {
+      "who": "publius-scipio",
+      "from": [
+        "livy-publius-scipio-thirty-ships",
+        "polybius-publius-scipio-twenty-ships"
+      ]
+    },
+    {
+      "who": "gnaeus-scipio",
+      "from": [
+        "livy-publius-scipio-thirty-ships",
+        "polybius-publius-scipio-twenty-ships"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "217",

@@ -16,6 +16,20 @@
       "livy-drawn-battle-near-placentia"
     ]
   },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-drawn-battle-near-placentia"
+      ]
+    },
+    {
+      "who": "sempronius",
+      "from": [
+        "livy-drawn-battle-near-placentia"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "217",

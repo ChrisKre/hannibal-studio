@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the consul Fabius chose the part of the wall of Arpi that was strongest, because he saw that it was guarded most carelessly, and sent six hundred soldiers there with ladders before dawn; a downpour that had begun at midnight drove the sentries under roofs and drowned the noise of the gate being broken, and its steady fall then lulled many to sleep",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-46",
+      "words": "quae pars tutissima moenibus erat, quia maxime neglectam custodia vidit"
+    },
+    {
+      "source": "livy-latin-24-46",
+      "words": "milites sescentos"
+    },
+    {
+      "source": "livy-latin-24-46",
+      "words": "imber ab note media coortus custodes vigilesque dilapsos e stationibus subfugere in tecta coegit"
+    },
+    {
+      "source": "livy-latin-24-46",
+      "words": "strepitum molientium portam exaudiri prohibuit"
+    },
+    {
+      "source": "livy-latin-24-46",
+      "words": "magnam partem hominum sopivit"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Rain opens the way into Arpi",
+  "status": "compared",
+  "compared": {
+    "hash": "ba865150d371b2f470d83bd818e0ef63c2c3eed9c3f5a799b020a215b3e905dd"
+  }
+}

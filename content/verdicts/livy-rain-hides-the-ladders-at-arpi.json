@@ -1,0 +1,9 @@
+{
+  "fact": "livy-rain-hides-the-ladders-at-arpi",
+  "hash": "f9ab65fef383e6901edffc0d764c5d66239ae7abe668fd3310eee7e12c344add",
+  "verdict": "supported",
+  "reason": "24.46 [1]: the part 'tutissima moenibus' was chosen 'quia maxime neglectam custodia vidit'. [2]: six hundred soldiers were to bring ladders at the signal of the fourth watch, the last of the night. [4]-[5]: rain from midnight drove the guards under roofs, its noise covered the forcing of the gate, and its slower, steadier fall lulled a great part to sleep. [6] calls Fabius consul, and [4] says the rain helped most in escaping notice, which carries the hook.",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}

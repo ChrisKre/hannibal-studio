@@ -1,8 +1,8 @@
 {
   "event": "carthage-leaves-spain",
-  "hash": "a14152b3e92c3bb6c159b7e8cdf5586dcda651d452b1f86be724d843b1c6b1ea",
+  "hash": "05391a37731d9657385dfb6a8f229ffce50b5d23e42962855b6c1a086ac123f9",
   "verdict": "supported",
-  "reason": "Livy 28.16.14 says the Carthaginians were driven from Spain under Scipio, and 28.37.10 has Gades surrender after Mago left; 206 is marked guessed and nothing listed contradicts it.",
+  "reason": "Livy 28.16 credits the expulsion to Scipio and has him in Spain (pursuit, then Tarraco), and 28.37 reports the surrender of Gades once Mago had sailed; 206 is marked guessed and fits p285. Note: 28.37 does not mention Scipio, so only 28.16 carries his presence, and both chapters put the unlisted Mago at or near Gades shortly before.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

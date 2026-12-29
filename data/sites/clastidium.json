@@ -1,0 +1,14 @@
+{
+  "name": "Clastidium",
+  "point": [
+    9.12346,
+    45.01111
+  ],
+  "from": {
+    "gazetteer": "pleiades",
+    "id": "383618",
+    "url": "https://pleiades.stoa.org/places/383618",
+    "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+    "precision": "precise"
+  }
+}

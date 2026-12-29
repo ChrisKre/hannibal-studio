@@ -1,8 +1,8 @@
 {
   "event": "scipio-takes-command-in-spain",
-  "hash": "3ac256c12af5b6232ab73209ab1aa25bb5cd476f28b56b30c1e944538adb3005",
+  "hash": "301bd266488487ea1948ba39a7fd5cf33996ba7bf5be92f51c28f7db0ae9c888",
   "verdict": "supported",
-  "reason": "Livy 26.18.2-9 places the vote at Rome after Capua's recovery; Goldsworthy p269 has Scipio replace Nero at the end of 210, so the guessed 211-210 holds.",
+  "reason": "Livy 26.18 has the young Scipio step forward at the assembly in Rome and win every vote; the guessed 211-210 fits Goldsworthy p269.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says Scipio went round the towns and, to show his anger at the broken truce, no longer spared those that surrendered of their own accord, but took them all by force and enslaved the people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-4",
+      "words": "This time he did not admit to mercy those who voluntarily surrendered, but carried all the towns by force, and enslaved the inhabitants, to show his anger at the treachery of the Carthaginians"
+    }
+  ],
+  "hook": "Scipio no longer spares the towns that surrender",
+  "status": "compared",
+  "compared": {
+    "hash": "cd841d502c51408e86ffc56fcc997235a4aeb6ab10e3369b139e12db07a220fe"
+  }
+}

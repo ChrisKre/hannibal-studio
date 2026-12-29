@@ -50,6 +50,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
 - **Who leads an army on the campaign map is a banner on a pole,** large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [28 Dec][28m] [29 Dec][29a]
 - **His men are small, one for 250.** They go in loose bands; a scene can ask for the closed column. The army told about is shown whole, the others small and quiet. [28 Dec][28m]
+- **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
 - An army shown as blocks carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
 - A realm's colour is strongest at the border and fades inwards. The border is a row of small blocks: closed is firm, gaps are a reading, wide gaps are disputed. Allies are striped. [26 Dec][26c]
 - A city's size shows its historical importance and changes only when a fact says so. The story decides whether it is hidden, visible, named, lit or large, and can never change who holds it. [27 Dec][27a] [28 Dec][28a]
@@ -145,6 +146,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
 [29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
+[28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what
 [28k]: decisions/2026-12.md#28-december-2026-2128-three-looks-for-troops

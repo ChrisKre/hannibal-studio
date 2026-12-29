@@ -1,8 +1,8 @@
 {
   "event": "scipio-retakes-locri",
-  "hash": "82750e3588f6089d461991f4fe4859ddf46d62ee73aab76ad4fcdd543303dc5d",
+  "hash": "a73b681b87b7ee64d4497a0002dfab2cc09995ac3c00f94434583221b982ebed",
   "verdict": "supported",
-  "reason": "Livy 29.6-7 states the recovery of Locri, with Scipio's sortie and Hannibal's departure; the guessed 205 fits Hoyos ch. 13.3.",
+  "reason": "Livy 29.7 has Hannibal at the walls of Locri and withdrawing once he learns the consul is present, and Hoyos c13.3 puts Scipio himself in the city; the guessed 205 fits the same page.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

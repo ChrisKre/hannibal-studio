@@ -1,8 +1,8 @@
 {
   "event": "scipio-behind-the-trebia",
-  "hash": "3b40dd161d0d4a682d31fe8c351e0ffaf32f83cdb0e98da75df824a86a81db48",
+  "hash": "41d236766f1f1aba1883abb52183a197d74a23f8bab95f60488d4bae8e7da31d",
   "verdict": "supported",
-  "reason": "Polybius 3.67 [9] and 3.68 [1]-[5] and Livy 21.48 [4]-[6] give the night departure before dawn, the hills by the Trebia and the Numidian pursuit; the date is marked guessed and nothing in the passages contradicts it.",
+  "reason": "Polybius 3.67-68 and Livy 21.48 have Scipio himself leave before dawn, cross the Trebia and camp on the hills, with the Numidians in pursuit; nothing contradicts the guessed date.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

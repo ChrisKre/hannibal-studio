@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says that as the war dragged on, foreign worship spread through Rome until it filled the Forum and the Capitol with women who prayed in other ways than their fathers; officials who tried to clear the Forum were nearly attacked, and the city praetor then ordered everyone to hand in books of prophecy, prayer and sacrifice before the first of April",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-25-1",
+      "words": "quo diutius trahebatur bellum"
+    },
+    {
+      "source": "livy-latin-25-1",
+      "words": "tanta religio, et ea magna ex parte externa, civitatem incessit"
+    },
+    {
+      "source": "livy-latin-25-1",
+      "words": "in publico etiam ac foro Capitolioque mulierum turba erat nec sacrificantium nec precantium deos patrio more"
+    },
+    {
+      "source": "livy-latin-25-1",
+      "words": "afuit quin violarentur"
+    },
+    {
+      "source": "livy-latin-25-1",
+      "words": "quicumque libros vaticinos precationesve aut artem sacrificandi conscriptam haberet, eos libros omnis litterasque ad se ante kal. apriles deferret"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "The longer the war lasts, the more Rome turns to foreign gods",
+  "status": "compared",
+  "compared": {
+    "hash": "368feb3f379b5e4bca72e8d68e7842d875fa8708152e87795cd07f9a6077518c"
+  }
+}

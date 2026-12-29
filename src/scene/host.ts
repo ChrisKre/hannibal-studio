@@ -96,6 +96,13 @@ const numberOf = (k: Men): string => {
   const n = (k.foot ?? 0) + (k.horse ?? 0);
   return n ? `${n.toLocaleString("de-DE")} Mann` : "";
 };
+/** How wide the cloth of a leader's banner is, as a share of the picture's width: `large` from 0 (beside others) to 1 (the story is about him). */
+export const leaderWide = (large: number): number => mix(S.leader.small, S.leader.large, large);
+/** The foot of a banner: among mountains it stands nearly as high as the land round it, so that no ridge cuts the cloth. */
+export function bannerFoot(on: Footing, x: number, y: number, side: number): number {
+  const round = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, 0.7], [0.7, -0.7], [-0.7, -0.7]].map(([p, q]) => on.height(x + 0.6 * side * p!, y + 0.6 * side * q!));
+  return mix(round.reduce((a, b) => a + b, 0) / round.length, Math.max(...round), 0.6);
+}
 export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: number, on: Footing, speed = 0): LeaderStand | null {
   const who = group.leader;
   if (!who) return null;
@@ -114,11 +121,8 @@ export function leaderAt(s: Scene, group: Group, n: Mark, t: number, wide: numbe
   const holds = numbersOf(s, group.id);
   // The new number stands there once the men are gone.
   const now = holds.findLast((h) => t >= h.t + 0.7 * h.seconds) ?? holds[0]!;
-  const side = mix(S.leader.small, S.leader.large, large) * wide;
-  // Among mountains it stands nearly as high as the land round it, so that no ridge cuts the cloth.
-  const round = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, 0.7], [0.7, -0.7], [-0.7, -0.7]].map(([p, q]) => on.height(n.x + 0.6 * side * p!, n.y + 0.6 * side * q!));
-  const z = mix(round.reduce((a, b) => a + b, 0) / round.length, Math.max(...round), 0.6);
-  return { of: `${n.group}/${n.index}`, person: who.person, name: COMMANDERS[who.person]!.name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z, side, alpha, large, go: ease(speed / (0.025 * wide)) };
+  const side = leaderWide(large) * wide;
+  return { of: `${n.group}/${n.index}`, person: who.person, name: COMMANDERS[who.person]!.name, number: who.number === false ? "" : numberOf(now.k), x: n.x, y: n.y, z: bannerFoot(on, n.x, n.y, side), side, alpha, large, go: ease(speed / (0.025 * wide)) };
 }
 
 // ---- The men -------------------------------------------------------------------------------------------------------

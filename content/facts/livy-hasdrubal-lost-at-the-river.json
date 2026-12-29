@@ -21,6 +21,9 @@
   ],
   "hook": "No guides, no ford: an army lost along a river",
   "status": "compared",
+  "disputed_by": [
+    "goldsworthy-guides-perhaps-just-lost"
+  ],
   "compared": {
     "hash": "c91338c9a9155e2dcecc943292105372bfba20e95cc00d0a04f2bc50cf7ffdfe"
   }

@@ -1,8 +1,8 @@
 {
   "event": "clastidium-falls",
-  "hash": "9d7e3f2d94ace19a3463c8be21bdd97dfa5fd88053633977b493c21c04988a88",
+  "hash": "c61757c2be14a16f53ddcde9576a41753a00fd58532cad5e2fa43a52f5d98347",
   "verdict": "supported",
-  "reason": "Polybius 3.69.1-2 and Livy 21.48.9 name Clastidium and tell its betrayal with the corn. The date is marked guessed and nothing contradicts it.",
+  "reason": "Polybius 3.69.1-2 and Livy 21.48.9 give the betrayal and the grain; Livy has Hannibal send men there from his camp and Polybius does not clearly place him in the town, so the empty list holds.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

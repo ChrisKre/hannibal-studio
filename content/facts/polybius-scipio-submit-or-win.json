@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius has Scipio answer that Carthage had broken the treaty it had begged for and must not be rewarded with softer terms; Hannibal must put himself and his country into Rome's hands without conditions, or beat the Romans in battle",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-8",
+      "words": "after obtaining what they begged for as suppliants"
+    },
+    {
+      "source": "polybius-shuckburgh-15-8",
+      "words": "To withdraw the severest clauses of the treaty?"
+    },
+    {
+      "source": "polybius-shuckburgh-15-8",
+      "words": "you must submit yourselves and your country to us unconditionally, or conquer us in the field"
+    }
+  ],
+  "hook": "Submit without conditions, or beat us, Scipio answers",
+  "status": "compared",
+  "compared": {
+    "hash": "025d4fdf1bee5fbe3dcb4257d61cd7c1ef2dd443ba67e1a4fea5362595f4ada5"
+  }
+}

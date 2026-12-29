@@ -1,0 +1,8 @@
+{
+  "event": "country-people-return-to-the-fields",
+  "hash": "4e6b5378634aded48c8f36e8ed1f7664f054f6ec33090e72d27047ae3a17715f",
+  "verdict": "supported",
+  "reason": "28.11 [8]-[9] tells the return to the fields; the year is marked guessed and nothing contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

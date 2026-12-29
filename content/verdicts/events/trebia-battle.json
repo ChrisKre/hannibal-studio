@@ -1,8 +1,8 @@
 {
   "event": "trebia-battle",
-  "hash": "304210fd06121cbfd2b9fdae0e1ef0cb4757b67ffbeb8accc25083f54af0bc7a",
+  "hash": "d6662792f7371c63859356a5a9c5eb9b36e23cc601cec436e36333de2a36838e",
   "verdict": "supported",
-  "reason": "Polybius 3.72 and 3.74 place the battle, with the elephants, at the Trebia; the December date is marked guessed and fits the winter solstice season in Polybius 3.72 [3] and Livy 21.54 [7].",
+  "reason": "Polybius 3.72 and 3.74 fix the fight at the river, with the elephants on the wings, and Polybius 3.72 and Livy 21.54-55 have Hannibal leading in person; midwinter fits the guessed December.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

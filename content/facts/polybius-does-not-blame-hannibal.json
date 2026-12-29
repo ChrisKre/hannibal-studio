@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius judges that Hannibal did everything at Zama that a good and experienced general could do; he says chance sometimes thwarts the brave, and sometimes a great man meets a greater one, and that the second could be said of Hannibal here",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-15",
+      "words": "He had done in the battle all that was to be expected of a good and experienced general"
+    },
+    {
+      "source": "polybius-shuckburgh-15-16",
+      "words": "there are times when chance thwarts the plans of the brave; and there are others again, when a man Though great and brave has met a greater still. And this we might say was the case with Hannibal on this occasion"
+    }
+  ],
+  "hook": "Polybius finds no fault with Hannibal's battle",
+  "status": "compared",
+  "compared": {
+    "hash": "99145c3225a4b183a8156a9e6581e8b0dd2736c9cd29363823d58c3c4235d10d"
+  }
+}

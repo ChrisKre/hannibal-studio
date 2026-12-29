@@ -17,6 +17,9 @@
   ],
   "hook": "From the wreck of Cannae comes an army that can at least hold a wall",
   "status": "compared",
+  "disputed_by": [
+    "cannae-dead-polybius"
+  ],
   "compared": {
     "hash": "163949d178b749c3be7ac522a3e1224ce07ed7c668e96204fcd2311e35646797"
   }

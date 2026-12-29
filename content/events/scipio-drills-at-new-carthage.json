@@ -14,6 +14,14 @@
       "polybius-scipios-five-day-drill"
     ]
   },
+  "there": [
+    {
+      "who": "scipio-africanus",
+      "from": [
+        "polybius-scipios-five-day-drill"
+      ]
+    }
+  ],
   "when": {
     "date": {
       "from": "209",

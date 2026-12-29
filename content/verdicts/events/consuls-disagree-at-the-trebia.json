@@ -1,8 +1,8 @@
 {
   "event": "consuls-disagree-at-the-trebia",
-  "hash": "59bfedfc1f78dab60b1f7f6ea2b5b698203516caa46df370cbbd0f28492e026b",
+  "hash": "84e3e0d3448d0b1db5210749f184564e75e1e048f2569fa6b494af27af3242af",
   "verdict": "supported",
-  "reason": "Polybius 3.70 [1]-[7] and Livy 21.52 [2] and 21.53 [1]-[7] give the dispute; place and date are marked guessed and not contradicted.",
+  "reason": "Polybius 3.70 and Livy 21.52-53 give the quarrel face to face between the consuls, with Hannibal close by scouting for an ambush site; the Trebia is marked as a guess and fits Livy 21.52, and December fits Goldsworthy p176.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

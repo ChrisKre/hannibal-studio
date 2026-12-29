@@ -1,0 +1,24 @@
+{
+  "title": "Gala sides with Carthage, and his son Masinissa beats Syphax",
+  "facts": [
+    "livy-gala-sides-with-carthage",
+    "livy-masinissa-beats-syphax"
+  ],
+  "who": [
+    "masinissa",
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "scipios-win-over-syphax"
+  ],
+  "before": [
+    "scipios-fall-in-spain"
+  ]
+}

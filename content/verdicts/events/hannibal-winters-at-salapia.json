@@ -1,8 +1,8 @@
 {
   "event": "hannibal-winters-at-salapia",
-  "hash": "1b0a84f08d9a939c67680b1e25dc5992f6dcf7c174ab3d74df548a0cd45d6113",
+  "hash": "d00c379762cf6ef61eaa01939ee11a3bdc7323aa39a1f1cd3ba2398e8768c71e",
   "verdict": "supported",
-  "reason": "24.20 [15] has him come to Salapia, store grain there and choose it for winter quarters, and nothing contradicts the guessed 214.",
+  "reason": "24.20 has Hannibal arrive at Salapia at summer's end, choose it for the winter and store grain.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

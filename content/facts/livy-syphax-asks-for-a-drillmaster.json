@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Syphax asked the three Roman envoys to leave one of them behind to teach him war: his people had always fought on horseback, his kingdom was full of men, but his foot soldiers were like a crowd that had run together by chance",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-48",
+      "words": "unus apud sese magister rei militaris remaneret"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "rudem ad pedestria bella Numidarum gentem esse, equis tantum habilem"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "multitudine hominum regnum abundare"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "velut forte congregata turba"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "A king who rules over riders asks a Roman centurion for lessons",
+  "status": "compared",
+  "compared": {
+    "hash": "ae0dad328eda330b4dec0c557f1294d9b23334f2ce4f67430deb861d5260d94a"
+  }
+}
