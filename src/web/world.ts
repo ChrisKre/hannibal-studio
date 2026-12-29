@@ -11,10 +11,9 @@ import { type Held, historyOf, introducedAt, looksAt, seenAt, type State, stateA
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
 import { CITIES, type Then } from "../scene/block-map.ts";
-import { leaderWide } from "../scene/host.ts";
+import { BANNER, leaderWide } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
-import { LEADER } from "./block-view.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { type Stage, UNITS } from "./ground.ts";
@@ -184,8 +183,8 @@ export async function main(store: Store = serverStore()): Promise<void> {
   };
   type Leaders = NonNullable<Moment["leaders"]>;
   /**
-   * The commanders of this moment. Nobody walks: no fact says by which way, so he is gone from one place and then there at the
-   * next. Behind a city he stands a little back, so that it stays in sight. Portraits that would cover each other step aside to the left and right.
+   * The commanders of this moment. Nobody walks: no fact says by which way, so the banner is gone from one place and then there at the
+   * next. Behind a city it stands a little back, so that the city stays in sight. Banners that would cover each other step aside to the left and right.
    */
   function leadersNow(f: number, v: View): Leaders {
     const wide = 1280 * v.mpu;
@@ -193,35 +192,35 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const out: Leaders = [];
     for (const who of Object.keys(PEOPLE)) {
       const [a, b] = [was.get(who), now.get(who)];
-      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: PEOPLE[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large }));
+      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: PEOPLE[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
       if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1]) put(b, 1, a.large + (b.large - a.large) * f);
       else {
         if (a) put(a, Math.max(0, 1 - 2 * f), a.large);
         if (b) put(b, Math.max(0, 2 * f - 1), b.large);
       }
     }
-    // Near the picture's upper edge a head would be cut off: he is drawn small there, and steps down as far as he must.
+    // Near the picture's upper edge a banner would be cut off: it is drawn small there, and steps down as far as it must.
     for (const q of out) {
-      const room = UNITS / 2 - (q.y - v.y) / (v.mpu * blocks.lean) - 46;
-      const tall = (large: number) => 1280 * leaderWide(large) * LEADER.tall;
+      const room = UNITS / 2 - (q.y - v.y) / (v.mpu * blocks.lean) - 40;
+      const tall = (large: number) => 1280 * leaderWide(large) * BANNER.tall;
       if (room < -20 || room >= tall(q.large)) continue;
-      q.large = Math.min(q.large, Math.max(0, (room / (1280 * LEADER.tall) - leaderWide(0)) / (leaderWide(1) - leaderWide(0))));
+      q.large = Math.min(q.large, Math.max(0, (room / (1280 * BANNER.tall) - leaderWide(0)) / (leaderWide(1) - leaderWide(0))));
       q.y -= Math.max(0, tall(q.large) - room) * v.mpu * blocks.lean;
     }
-    // Nor does the edge at the side cut him.
+    // Nor does the edge at the side cut it.
     const edge = (q: Leaders[number]) => {
-      const half = ((UNITS / 2) * canvas.width) / canvas.height - 640 * leaderWide(q.large) - 24;
+      const half = ((UNITS / 2) * canvas.width) / canvas.height - 640 * blocks.bannerWide(q) - 24;
       const off = (q.x - v.x) / v.mpu;
-      if (Math.abs(off) < half + 1280 * leaderWide(q.large)) q.x = v.x + Math.min(half, Math.max(-half, off)) * v.mpu;
+      if (Math.abs(off) < half + 1280 * blocks.bannerWide(q)) q.x = v.x + Math.min(half, Math.max(-half, off)) * v.mpu;
     };
     for (const q of out) edge(q);
     // Rome stands to the left where two share a place.
     const row = out.sort((a, b) => a.x - b.x || (PEOPLE[a.person]!.side === "rome" ? -1 : 1));
     for (let n = 0; n < 4; n++) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
       if (a.person === b.person) continue;
-      const need = 0.5 * (leaderWide(a.large) + leaderWide(b.large)) * wide;
+      const need = 0.5 * (blocks.bannerWide(a) + blocks.bannerWide(b)) * wide;
       const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
-      if (dx >= need || dy > 1.4 * need) continue;
+      if (dx >= need || dy > BANNER.tall * leaderWide(Math.max(a.large, b.large)) * wide * blocks.lean) continue;
       a.x -= (need - dx) / 2;
       b.x += (need - dx) / 2;
     }
@@ -533,7 +532,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   };
   function pickAt(x: number, y: number): typeof chosen {
     const u = Math.min(canvas.width, canvas.height) / UNITS;
-    // The nearest of the portraits under the pointer: they stand in front of everything.
+    // The nearest of the banners under the pointer: they stand in front of everything.
     const face = blocks.headsShown.filter((q) => q.l.alpha > 0.5 && Math.abs(x - q.x) < 0.42 * q.w && y < q.y && y > q.y - q.h).sort((a, b) => b.y - a.y)[0];
     if (face) return { on: `people/${face.l.person}` };
     const near = (stage.places ?? []).filter((p) => (looksShown[p.id]?.[0] ?? 0) > 0.5).map((p) => ({ id: p.id, d: Math.hypot(blocks.px([p.x, p.y])[0] - x, blocks.px([p.x, p.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];

@@ -41,14 +41,14 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - **There is one look, the block style:** a dark, serious 3D ground seen from high above, without a tilted camera, finished with thin ink lines and soft depth. Rules and numbers: [style guide](style.md), `data/block-style.json`. [26 Dec][26b] [26 Dec][26h] [25 Dec][25b]
 - Every picture is drawn with the kit in `scratch/blocks/`. Pages about looks that are out are deleted; the one exception is the page of old elements, which nobody takes as a model. [26 Dec][26e] [27 Dec][27a]
 - **One empire has one colour everywhere:** Carthage dark green, Rome red, Saguntum violet. [8 Dec][8j] [26 Dec][26b]
-- A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards. [26 Dec][26b] [27 Dec][27b]
+- A block means troops, a round piece means one person, a portrait square means a main character. Hannibal rides with eight small guards, four on wide maps; the guard is a guess and marked as one. There are no standards, but for the commander's banner on the campaign map. [26 Dec][26b] [27 Dec][27b] [29 Dec][29a]
 - The light follows the hour that the story names; without a source for the hour it is marked as a guess. [7 Dec][7f]
 - The lettering is Cinzel. [7 Dec][7f]
 
 ## The campaign map
 
 - **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
-- **Who leads an army stands on the map himself:** his portrait, cut out and without a frame, large while the story is about him. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal; others get a round piece with a name. [28 Dec][28m]
+- **Who leads an army on the campaign map is a banner on a pole,** large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. The sign on the pole and the shape of the cloth tell the side: an eagle and a square cloth with a fringe for Rome, a disc in a crescent and a cloth with three points for Carthage. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [28 Dec][28m] [29 Dec][29a] [29 Dec][29b]
 - **His men are small, one for 250.** They go in loose bands; a scene can ask for the closed column. The army told about is shown whole, the others small and quiet. [28 Dec][28m]
 - **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
 - An army shown as blocks carries one big sign, and the army itself is the arrow: a column with its leader in front, a trail behind, a dashed plan ahead. [27 Dec][27c] [26 Dec][26c]
@@ -145,6 +145,8 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - Each feature gets one folder in `docs/features/`: what is true, the formats, what is open, and the evidence. [27 Dec][27d]
 - The owner has about 8 hours a week. His time goes to taste and truth. [5 Dec][5c] [15 Dec][15c]
 
+[29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
+[29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what

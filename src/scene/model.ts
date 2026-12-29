@@ -134,7 +134,7 @@ export interface Group extends Lockable {
   men?: Men[];
   /** How those men go where they are drawn as men: in loose bands unless said, or closed (src/scene/host.ts). */
   orders?: OrderKey[];
-  /** Whose portrait stands at the head of those men on the map. */
+  /** Whose banner stands at the head of those men on the map. */
   leader?: Leader;
   /** When a land element may be on the water: carried in boats, swimming, on rafts. The ground check lets it be wet then. */
   afloat?: { from: string; to: string; why: string }[];

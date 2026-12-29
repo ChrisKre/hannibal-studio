@@ -38,6 +38,6 @@ Heights and realm areas are too large for git: `/mnt/project-files/blocks/` (ano
 
 A picture of 1920 x 1080 takes 2.7 s (siege) and 3.4 s (mountains) in the cloud without a graphics card, against 1.5 s and 1.9 s in the first finish. Two browsers gave the same bytes for nine pictures.
 
-**Portraits of main characters** are in the repo, `data/portraits/`. `python3 scratch/blocks/portrait.py PERSON` cuts two from the character sheet, one for close ground and one for the campaign map; the crops, the side and the frame stand in `data/block-style.json` under `portraits`. A new person is a new entry there and one run. Hannibal's face is one the picture tool drew: nobody knows what he looked like.
+**Portraits of main characters** are in the repo, `data/portraits/`. `python3 scratch/blocks/portrait.py PERSON` cuts two from the character sheet, one for close ground and one for the campaign map, and makes the cloth of the person's banner ([who leads an army](../../docs/features/campaign-map/README.md#the-army-and-its-commander)); the crops, the side and the frame stand in `data/block-style.json` under `portraits`. A new person is a new entry there and one run. Hannibal's face is one the picture tool drew: nobody knows what he looked like.
 
 **What the pictures invent:** villages, fields, ships, trees, the exact line of the track along the coast, the outline of Saguntum's wall and houses, the shapes of the cities, and every place of a unit.

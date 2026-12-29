@@ -54,7 +54,7 @@ take("web/block-worker.ts");
 take("three/build/three.module.js");
 for (const f of ["Cinzel.ttf", "AlegreyaSans-Medium.ttf", "Cinzel-OFL.txt", "AlegreyaSans-OFL.txt"]) take(`web/fonts/${f}`);
 for (const f of ["data/realms/hannibal.json", "data/borders.json", "stages/campaign/stage.json", "stages/campaign/rivers.json"]) take(f);
-for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-bust.png"))) take(`portraits/${f}`);
+for (const f of readdirSync(site.dirs.portraits!).filter((x) => x.endsWith("-banner.webp"))) take(`portraits/${f}`);
 for (const [path, make] of Object.entries(site.made!)) put(path.slice(1), JSON.stringify(make()));
 
 // The heights: the first byte of four is the old look's shading, which nothing here reads.
