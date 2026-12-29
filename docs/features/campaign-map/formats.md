@@ -4,7 +4,7 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 
 ## Signs: the list `signs`
 
-`src/scene/signs.ts` reads and checks it, `src/web/signs.ts` draws it.
+`src/kits/signs/index.ts` reads and checks it, `src/kits/signs/draw.ts` draws it.
 
 ```json
 "signs": [
@@ -76,7 +76,7 @@ A style made of a material adds:
 
 | Part | Holds |
 |---|---|
-| `painter` | Who paints the whole sign: `stone`, `book`, `bronze`, `papyrus`, `wax`, `floor` or `codex` (`PAINTERS` in `src/web/sign-sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
+| `painter` | Who paints the whole sign: `stone`, `book`, `bronze`, `papyrus`, `wax`, `floor` or `codex` (`PAINTERS` in `src/kits/signs/sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
 | `material` | The painter's colours: `grain` (`GRAINS` in the same file), `base`, `lit` and `cut` edges, and what else it asks for |
 | `finish` | How letters lie on it: `carved` (into light stone), `cut` (into something dark), `scratched`, `gold` (titles in gold leaf), `stones` (large titles laid in small stones) |
 | `sides` | Other colours for the sides, where the usual ones are too dark on this surface |
@@ -87,7 +87,7 @@ A style made of a material adds:
 
 **A mix** names other styles, by side or by kind of sign: `{ "name": "…", "what": "…", "by": { "rome": "NAME", "none": "NAME" } }` or `"by_sign": { "speech": "NAME", "none": "NAME" }`. `none` is for everything else and must be there. A mix may name another mix.
 
-What colours and letters cannot do is a new function: in `PAINTS` or `EDGES` of `src/web/sign-look.ts`, or a painter for the whole sign in `src/web/sign-sheets.ts`. It follows from the box, the pointer and a seed alone, and is painted once and then only moved. The colours of the sides are never part of a style. A new typeface goes into `src/web/fonts/` with its licence and into `signs.fonts`.
+What colours and letters cannot do is a new function: in `PAINTS` or `EDGES` of `src/kits/signs/look.ts`, or a painter for the whole sign in `src/kits/signs/sheets.ts`. It follows from the box, the pointer and a seed alone, and is painted once and then only moved. The colours of the sides are never part of a style. A new typeface goes into `src/web/fonts/` with its licence and into `signs.fonts`.
 
 ## Where an army stands
 

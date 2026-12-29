@@ -9,6 +9,7 @@ import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 import { GERMAN } from "../scene/settings.ts";
 import { KIT_NAMES } from "../kits/index.ts";
+export { SIGN } from "../kits/signs/elements.ts";
 
 /** One of it, and several. */
 const WHAT: Record<string, [string, string]> = {
@@ -60,8 +61,6 @@ export const MOODS: Record<string, string> = { danger: "Gefahr", relief: "Aufatm
 export const LIGHT: Record<string, string> = { day: "Tag", evening: "Abend", golden: "goldene Stunde", night: "Nacht" };
 /** How troops are drawn close up. */
 export const TROOP_LOOKS: Record<string, string> = { blocks: "Blöcke", mass: "lebende Masse", men: "echte Männer" };
-/** The signs of the campaign map (src/scene/signs.ts). */
-export const SIGN: Record<string, string> = { region: "Land", word: "Wort", intro: "Vorstellung", number: "Zahl", source: "Quelle", speech: "Sprechblase", thought: "Gedanke", question: "Frage", letter: "Brief", plan: "Geplanter Weg", race: "Vorsprung" };
 /** What a group is told to do (src/scene/intents.ts). */
 export const TOLD: Record<string, string> = { march: "Marsch", cross: "Übersetzen", attack: "Angriff", retreat: "Rückzug", hold: "Halt", camp: "Lagern" };
 export const placeName = words;

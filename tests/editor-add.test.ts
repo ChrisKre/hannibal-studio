@@ -7,7 +7,7 @@ import { cpSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
 import { type Pair, resolve, type SceneFile } from "../src/scene/model.ts";
-import { SIGNS, signProblems } from "../src/scene/signs.ts";
+import { SIGNS, signProblems } from "../src/kits/signs/index.ts";
 import { addOps, counts, type Draft, idFor, KINDS, kindsFor, missing, newDraft, says, spanAt } from "../src/studio/add-ops.ts";
 import { handEditProblems } from "../src/studio/evidence.ts";
 import { Studio } from "../src/studio/journal.ts";

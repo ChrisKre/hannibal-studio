@@ -17,7 +17,7 @@ import { checkMen, type Men } from "./counts.ts";
 import { checkHosts, type Leader, type LeaderStand, type OrderKey, type Standing } from "./host.ts";
 import { compileIntents, type Intent } from "./intents.ts";
 import { CAMPAIGN, CITY_IDS, type Side, SIDES } from "./settings.ts";
-import { checkSigns, type Sign, type SignNow, signsAt } from "./signs.ts";
+import { checkSigns, type Sign, type SignNow, signsAt } from "../kits/signs/index.ts";
 import type { Then } from "./block-map.ts";
 
 export type { Intent } from "./intents.ts";
@@ -328,7 +328,7 @@ export interface SceneFile extends Lockable, KitLists {
   texts: Text[];
   /** The style of its signs, by its name under `signs.styles` in data/block-style.json; without it, the one in use there. */
   sign_style?: string;
-  /** Signs over the campaign map, one a sentence (#616, src/scene/signs.ts). */
+  /** Signs over the campaign map, one a sentence (#616, src/kits/signs/index.ts). */
   signs?: Sign[];
   fights?: Fight[];
   /** Fights worked out block by block (#510, src/scene/battle.ts); while one lasts, its blocks stand in for the marks of the groups in it. */

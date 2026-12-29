@@ -10,7 +10,7 @@ import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { blockView } from "./block-view.ts";
 import type { Assets } from "./frame.ts";
 import type { Stage } from "./ground.ts";
-import { SIGN_STYLES } from "./sign-look.ts";
+import { SIGN_STYLES } from "../kits/signs/look.ts";
 
 /** What a page asks for in its address besides the scene: `light=day|evening|golden` draws that rung
  * all through, `troops=blocks|mass|men` every unit in that look (#551), `signs=NAME` the signs
