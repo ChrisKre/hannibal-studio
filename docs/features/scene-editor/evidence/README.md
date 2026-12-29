@@ -1,6 +1,6 @@
 # Scene editor: evidence
 
-The tests exist for each part. **What is missing is the proof that counts: no real scene has been corrected with it from start to finish.** No session has reached the repository, and `content/corrections/` holds no correction made by hand.
+The tests exist for each part. **What is missing is the proof that counts: the owner has not corrected a real scene with it.** An agent has, [on a copy](#one-real-scene-corrected-by-an-agent). No session has reached the repository, and `content/corrections/` holds no correction made by hand.
 
 | What must hold | Shown by | Result |
 |---|---|---|
@@ -23,10 +23,34 @@ The tests exist for each part. **What is missing is the proof that counts: no re
 | Words of a text and of a sign change, a statement is asked for what backs it, a comma is not; a group goes with what hangs on it and one undo brings all of it back; a click locks and unlocks | `tests/editor-things.test.ts`, the last one in Chrome, on an invented scene | ✔ |
 | The same on the two real Rhône scenes, 1600 × 900: a sign and a caption reworded, the sign moved and given back, Scipio's army deleted with his thought and brought back, a battle deleted | Tried by a script on 29 December | ✔ without page errors |
 | Everything on those scenes that can be deleted leaves a scene that can be read | Tried by a script on 29 December, on all three Rhône scenes | ✔ |
+| After a pull the next click counts; writing is clicked anywhere on it; Enter keeps a note; an attack that now touches later is named at once and put right by one click | `tests/editor-units.test.ts`, `editor-things.test.ts`, `editor.test.ts`, `editor-fights.test.ts`, in Chrome, on invented scenes | ✔ |
+| The camera arrives at the picture at the second it was set in | `tests/intents.test.ts` | ✔ |
 | The help page lists every key that is bound, and no key twice | `tests/editor.test.ts` | ✔ |
 | The same on a real scene: `rhone-uebergang`, 645 seconds, 44 sentences, at 2560 × 1330 and 1920 × 950 | Tried by a script on 28 December: click a unit in the fight, note, list, help, before and after | ✔ without page errors |
 | It is clear to the owner | Needs a try by the owner | open ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) |
 | It is quick enough on the owner's PC | The trial page of 26 December: [renderer](../../renderer/evidence/README.md#speed) | ✔ for the drawing. The editor itself is not measured there |
+
+## One real scene, corrected by an agent
+
+29 December 2026, a copy of `rhone-uebergang` and of `rhone-uebergang-karte`, 1920 × 950, in the cloud without a graphics card, with mouse and keyboard only: the flight of the Gauls earlier with a reason, three units moved together, the touch retimed, a caption reworded, the camera set, a note, the hand-in on a branch of the copy. Everything could be done. These things got in the way:
+
+| What stopped it | Now |
+|---|---|
+| After a bar was pulled, clicks on other bars did nothing | repaired |
+| Writing could be clicked only near its middle | anywhere on it |
+| "◆ Kamera hier" jumped back to the old picture: the move only began there | the camera arrives there |
+| Three units moved, and an error stood unseen under "Offen", with ids and seconds | said at once, with names and times, and one button puts it right |
+| After "abgeben" nothing seemed to happen for over 4 seconds | "Wird abgegeben …" |
+| The hint said "ziehen verschiebt es" while the fight decided | says what is true, also for several units |
+| "Fliehen" and "Fassung" were missing while a unit pushes or gives way, and the buttons stood below the edge | there, and on top |
+| The timeline did not go to the chosen unit | it does |
+| No time was shown while a bar was pulled, and the list of steps said only "Neue Zeit" | the time stands at the pointer; the step says who does what from when |
+| Enter did not keep a note; the search in "Liste" had to be clicked first | both work |
+| The words question showed neither the new words nor what the facts say | shows both |
+| On the campaign map a click on a city takes nothing | open |
+| All fights of a scene count as one thing when a change is refused | open |
+
+What this does not show: whether it is clear to the owner, and how fast it is on the owner's PC.
 
 Without a graphics card the editor is too slow to work with; the page says so. There the Rhône scene opens after about 14 seconds.
 

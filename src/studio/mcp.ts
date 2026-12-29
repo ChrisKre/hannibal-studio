@@ -23,11 +23,11 @@ export const TOOLS = [
   { name: "list_scenes", description: "Every scene: id, stage, script, seconds, groups, locked objects, when it is on screen.", inputSchema: { type: "object", properties: {} } },
   {
     name: "inspect", description: "A scene's beats and every thing in it with the target that names it in an operation; with a target, that thing as written; with at (seconds) and a group target, where its marks stand then.",
-    inputSchema: { type: "object", properties: { scene: str("Scene id"), target: str('e.g. "groups/hanno", "camera/0", "places/crossing"'), at: num("Seconds into the scene") }, required: ["scene"] },
+    inputSchema: { type: "object", properties: { scene: str("Scene id"), target: str('e.g. "groups/riders", "camera/0", "places/crossing"'), at: num("Seconds into the scene") }, required: ["scene"] },
   },
   {
     name: "apply", description: "Applies a batch of operations (docs/features/scene-editor/formats.md#operations-and-the-journal-srcstudio) as the agent, all or none, journaled; then checks pace and ground. dry: say what would change, write nothing. Locked objects are refused.",
-    inputSchema: { type: "object", properties: { ops: { type: "array", items: { type: "object" }, description: 'Operations, e.g. {"scene":"rhone-uebergang","op":"move","target":"groups/hanno/keys/1","by":[200,0]}' }, note: str("What the batch is for"), dry: { type: "boolean" }, skip_locked: { type: "boolean", description: "Leave out (and name) operations on what the owner locked instead of refusing the batch: for a later pass over a scene he adjusted" } }, required: ["ops"] },
+    inputSchema: { type: "object", properties: { ops: { type: "array", items: { type: "object" }, description: 'Operations, e.g. {"scene":"crossing","op":"move","target":"groups/riders/keys/1","by":[200,0]}' }, note: str("What the batch is for"), dry: { type: "boolean" }, skip_locked: { type: "boolean", description: "Leave out (and name) operations on what the owner locked instead of refusing the batch: for a later pass over a scene he adjusted" } }, required: ["ops"] },
   },
   { name: "history", description: "The journal, batch by batch: who, when, what.", inputSchema: { type: "object", properties: { scene: str("Only this scene"), who: { type: "string", enum: ["owner", "agent"] } } } },
   { name: "undo", description: "Takes the last batch back.", inputSchema: { type: "object", properties: {} } },
@@ -88,7 +88,7 @@ interface Request {
 export async function answer(root: string, m: Request): Promise<object | undefined> {
   const ok = (result: object) => ({ jsonrpc: "2.0", id: m.id, result });
   if (m.id === undefined) return undefined;
-  if (m.method === "initialize") return ok({ protocolVersion: m.params?.protocolVersion ?? "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "hannibal-studio", version: "1" } });
+  if (m.method === "initialize") return ok({ protocolVersion: m.params?.protocolVersion ?? "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "map-studio", version: "1" } });
   if (m.method === "ping") return ok({});
   if (m.method === "tools/list") return ok({ tools: TOOLS });
   if (m.method === "tools/call") {

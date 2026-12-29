@@ -40,6 +40,13 @@ Without a place in the order: what is left for [armies on the campaign map](#arm
 - **Notes on a text hang on its number in the list.** After an earlier text is deleted, such a note points to the next one. Texts would need names of their own.
 - **On which side of its army a sign stands** (`beside`): not on the page yet.
 
+## What the first real scene leaves open
+
+Found by an agent on 29 December ([the list](evidence/README.md#one-real-scene-corrected-by-an-agent)):
+
+- **A city on the campaign map cannot be clicked.** All cities are one thing in the list.
+- **Many boats of one side fill the timeline** with rows of the same name, and push the other side below the edge.
+
 ## Armies on the campaign map
 
 Armies are pulled and sent on marches ([README](README.md#what-you-can-do-today)). Left:

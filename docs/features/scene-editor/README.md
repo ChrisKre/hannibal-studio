@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | All three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; you end a path on the enemy and get an attack, and pick among versions of a fight. On the campaign map you do the same with whole armies. Everywhere you change words, delete, lock and unlock. **No real scene has been corrected with it from start to finish yet.** |
+| **State** | All three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; you end a path on the enemy and get an attack, and pick among versions of a fight. On the campaign map you do the same with whole armies. Everywhere you change words, delete, lock and unlock. An agent has corrected one real scene with mouse and keyboard, from opening to handing in ([what stopped it](evidence/README.md#one-real-scene-corrected-by-an-agent)). **You have not yet.** |
 | **Still open** | [proposal.md](proposal.md): what comes next, in which order, and the questions left |
 | **Decided in** | [decisions](../../decisions.md#the-scene-editor) |
 
@@ -25,7 +25,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Look around freely | Drag the map or turn the wheel. An orange frame says that this is not the film. C or Play goes back |
 | See what a thing is, what it does now and what backs it | Click it. **In a fight you click the whole unit.** Under the pointer stands what a click would take |
 | Find a thing by its name | "Liste", with a search and "nur, was jetzt im Bild ist". A click goes to the first second the thing can be seen |
-| Tell the agent what is wrong | N, then click the spot and write a sentence. "Notizen" sends all notes together and shows the answers; you say "Passt" or "Passt nicht" |
+| Tell the agent what is wrong | N, then click the spot, write a sentence and press Enter (Shift+Enter begins a new line). "Notizen" sends all notes together and shows the answers; you say "Passt" or "Passt nicht" |
 | See what the agent changed | "Offen": each changed thing before and after, at the same second, and "Ablehnen". Several proposals of the agent are compared the same way |
 | Move something that is not in a fight | Drag it. A group moves as a whole; with Alt only at this second. A sign that hangs on an army goes where the army goes |
 | Move, turn or widen a unit in a fight | Click it, then drag it. The round handle behind it turns it, the two blue ones make its front wider or narrower |
@@ -38,12 +38,12 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Move an army on the campaign map | Click the commander or one of his men: they are one thing. Where the army halts, drag it; the march there and the march away go along |
 | Change its march, or send it on a new one | While it marches, drag the numbered places; the small dots between them make a bend; a double click takes a place out. Where it halts, pull the yellow arrow. While you pull you read how far it is and whether that is too fast for the eye. The sea is refused, rivers are not |
 | Say when an army leaves and arrives, whether it walks loose or closed, and how large its commander stands | At the right; the march also on the timeline: drag its bar or the bar's ends |
-| Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
+| Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right. While you drag, the new time stands beside the pointer |
 | Change the words of a label, a caption, a day sign or a sign on the campaign map | Double click it on the picture, or "Worte ändern …" at the right. Enter takes them, Esc goes back |
 | Delete something | Entf, or "Löschen" at the right. It says first what goes with it, or what still needs it. Ctrl+Z brings all of it back |
 | Keep the agent off a thing, or give it back | "Sperren" and "Freigeben" at the right. "Gesperrt" says how it is now |
 | Swap an element for another | "Ersetzen" at the right |
-| Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
+| Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier". The camera arrives at the picture you set at this second; its move begins as many seconds before as you say beside the button (0 is a cut, as on the campaign map) |
 | Show a fight nearer than 4 km | Go closer, then "◆ Kamera hier". Only with real men, and it asks you once for this shot. If the next camera key leads out slowly, it becomes a cut |
 | See the troops as blocks, as a living mass or as men, and keep it for the film from this second on (close scenes) | The picker "Truppen wie im Film", "◆ Ab hier im Film so" |
 | Take a step back | Ctrl+Z, and Ctrl+Shift+Z forwards again. It asks before it takes back something the agent did |
@@ -79,9 +79,13 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 
-**Words, and what backs them.** When you change what a text says, it asks whether its facts say the new words too; if not, you say in one sentence what it rests on. Commas and capitals ask nothing. The number and the source on a sign belong to its fact, so you cannot type over them.
+**Words, and what backs them.** When you change what a text says, it shows the new words and what its facts say, and asks whether they carry them; if not, you say in one sentence what it rests on. Commas and capitals ask nothing. The number and the source on a sign belong to its fact, so you cannot type over them.
 
 ![Double click on the sign about Scipio: its words at the right](evidence/words.jpg)
+
+**When a change makes something not fit,** it says so at once.
+
+![Three units pulled back: they now touch the enemy two seconds later than the scene says, and one button puts that right](evidence/does-not-fit.jpg)
 
 **What it cannot do yet:** begin a fight between troops that are not yet units of one battle, or on the campaign map; let a unit form line, regroup or hide (the scene file has no words for them), add a thing outside a fight, delete a single unit of a fight. All fights of a scene count as one thing when you refuse a change.
 
@@ -91,7 +95,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 - **What you change is locked,** and the agent leaves it alone.
 - **Nothing says something new by accident.** When you change a thing by hand that nothing backs, it asks for a reason; when a fact backs it, it asks whether that still holds. Who gives way or breaks in a fight always needs a reason or a fact.
 - **A shot of a fight nearer than 4 km needs your yes.** It is written into the camera key with the date (`nearer`); an agent's change that adds one is refused.
-- **Every change is checked at once.** With an error, for example a ship on land, you cannot hand in.
+- **Every change is checked at once.** A new error is said right away, with names and times; when a unit now touches its enemy at another second than the scene says, one button puts the touch where it happens. With an error, for example a ship on land, you cannot hand in.
 - **Nothing reaches `main` without a pull request.**
 - **Your corrections are kept as rules** for the next version of the scene.
 - **Times hang on the sentences.** When the voice is longer or shorter, everything moves along.

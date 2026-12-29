@@ -28,6 +28,21 @@ export function keyHere(t: number, beats: BeatTime[], view: { x: number; y: numb
 }
 
 /**
+ * When the camera sets off so that a picture is reached at second `t` (what the owner sees when he sets it is what the
+ * film shows there): `seconds` earlier, but not before the move before it has arrived. At a key's own second, or where its
+ * move arrives, that key is meant, with its own time.
+ */
+export function arriving(camera: readonly CameraKey[], beats: BeatTime[], t: number, seconds: number): { at: number; seconds: number } {
+  const end = (k: CameraKey) => (k.until !== undefined ? timeOf(k.until, beats) : timeOf(k.at, beats) + (k.seconds ?? 0));
+  const same = camera.find((k) => Math.abs(timeOf(k.at, beats) - t) < 0.02) ?? camera.find((k) => Math.abs(end(k) - t) < 0.06);
+  if (same) return { at: timeOf(same.at, beats), seconds: end(same) - timeOf(same.at, beats) };
+  const before = camera.findLast((k) => timeOf(k.at, beats) < t);
+  const free = before ? Math.max(end(before), timeOf(before.at, beats) + 0.1) : t;
+  const at = Math.min(t, Math.max(free, t - seconds));
+  return t - at < 0.1 ? { at: t, seconds: 0 } : { at, seconds: t - at };
+}
+
+/**
  * A list of keys with one more, in time order; a key at the same time as one already there replaces it. The lists
  * of a scene must come in order (the model refuses them otherwise), so the editor never appends at the end.
  */

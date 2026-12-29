@@ -266,7 +266,8 @@ test("Editor in Chrome: one whole correction, from finding a unit in a fight to 
     await p.key("n", "KeyN", 78);
     await click(await place("battles/0/units/s"));
     await write("#note textarea", "Sie stehen zu nah.");
-    await press("Notiz speichern");
+    await p.value("document.querySelector('#note textarea').focus()");
+    await p.key("Enter", "Enter", 13);
     await p.until("the draft", () => readNotes(dir, "scenes/f").notes.length === 1);
     await press("1 Notiz an den Agenten schicken");
     await p.until("the sent note", () => readNotes(dir, "scenes/f").notes[0]!.state === "sent");

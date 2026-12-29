@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **State** | Begun. The sides, cities and name of the series stand in a settings file; the folders are still Hannibal's |
+| **State** | Begun. The sides, cities and names of the series stand in a settings file; the folders are still Hannibal's |
 | **Still open** | [proposal.md](proposal.md): the steps to the first second series |
 | **Decided in** | [decisions](../../decisions.md#the-studios-code) ([#627](https://github.com/ChrisKre/hannibal-studio/issues/627)) |
 
@@ -30,9 +30,10 @@ Three layers, and each may use only what is below it:
 | `realms` | The two sides whose land the campaign map colours |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
+| `german` | What the editor and the map over time say instead of ids: sides, people, whose a unit is, troops, places |
 | `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |
 
-Colours, portraits and banners still stand in `data/block-style.json`, German names in `src/studio/names.ts`.
+Colours, portraits and banners still stand in `data/block-style.json`.
 
 **New names stay out.** `tests/series-names.test.ts` counts the lines of shared code that name a side, a person or a city of the series. Its list may only get shorter: whoever moves a name lowers the number, and whoever adds one fails the test.
 
