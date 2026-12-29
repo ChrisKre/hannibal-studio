@@ -130,6 +130,25 @@ export function seenAt(world: World, i: number): Record<string, Seen> {
   return out;
 }
 
+/** How many years the story may be silent about someone who still stands on the map. */
+export const SILENT_YEARS = 3;
+/**
+ * Who of them stands on the map after event number `i`. At his event everybody does. Afterwards only who is seen again within
+ * SILENT_YEARS: the fallen do not stand on, nor does anyone wait for years where he was once.
+ */
+export function standsAt(world: World, i: number): Record<string, Seen> {
+  // An event without a date takes the year of the last one before it that has one.
+  const year = (k: number): number => {
+    const d = world.steps.slice(0, k + 1).findLast((e) => e.date)?.date;
+    return d ? Number.parseInt(d.from) : Infinity;
+  };
+  return Object.fromEntries(Object.entries(seenAt(world, i)).filter(([who, s]) => {
+    if (s.index === i) return true;
+    const next = world.steps.findIndex((e, k) => k > i && !!e.place && e.there?.some((t) => t.who === who));
+    return next >= 0 && !(year(s.index) - year(next) > SILENT_YEARS);
+  }));
+}
+
 /** What is wrong with the changes the events make: things or holders nobody knows, no fact, two answers in one event, nothing new. */
 export function changeProblems(world: World, areas: BeginningAreas, sides: readonly string[], factExists: (id: string) => boolean): { event: string; level: "error" | "warning"; text: string }[] {
   const out: { event: string; level: "error" | "warning"; text: string }[] = [];
