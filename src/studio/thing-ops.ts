@@ -2,11 +2,12 @@
  * What the owner does to a whole thing of a scene (#392): change its words, delete it with what cannot be without it,
  * lock it and give it back. Pure: it reads the scene file and makes operations (ops.ts); the page asks the questions.
  */
-import type { SceneFile } from "../scene/model.ts";
+import type { Lockable, SceneFile } from "../scene/model.ts";
 import { groupsOf, type Sign } from "../scene/signs.ts";
 import { backing, STATING } from "./evidence.ts";
 import { getThing } from "./inspect.ts";
 import type { Op } from "./ops.ts";
+import { type KitLists, KITS } from "../kits/index.ts";
 
 // ---- Words ---------------------------------------------------------------------------------------------------------
 
@@ -71,7 +72,7 @@ export function hangsOn(f: SceneFile, target: string): Hangs {
       goes: [
         ...at("intents", f.intents, (x) => x.group === id || x.target === id || x.loser === id, (x) => x.id),
         ...at("fights", f.fights, (x) => x.a === id || x.b === id),
-        ...at("volleys", f.volleys, (x) => x.shooters === id || x.target === id),
+        ...KITS.flatMap((k) => at(k.list, f[k.list as keyof KitLists] as Lockable[] | undefined, (x) => !!k.groups?.(x).includes(id))),
         ...at("falls", f.falls, (x) => x.group === id),
         ...at("signs", f.signs, (x) => groupsOf(x).includes(id), (x) => x.id),
         ...at("sounds", f.sounds, (x) => !!x.id?.startsWith("auto:") && x.id.endsWith(`:${id}`)),

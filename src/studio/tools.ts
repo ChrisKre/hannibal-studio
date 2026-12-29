@@ -16,6 +16,7 @@ import { paceProblems, paceSpans } from "../scene/pace-check.ts";
 import { type Entry, type Outcome, Studio } from "./journal.ts";
 import { noteLines, readNotes } from "./notes.ts";
 import { describe, getAt, type Op, pathOf, Refused, type Who } from "./ops.ts";
+import { KITS } from "../kits/index.ts";
 
 export interface SceneSummary {
   id: string;
@@ -62,7 +63,7 @@ function outline(f: SceneFile): string[] {
     g.keys.forEach((k, i) => out.push(`  groups/${g.id}/keys/${i}: at "${k.at}"${k.seconds ? ` over ${k.seconds} s` : ""}${k.line ? " line" : ""}${k.points ? " points" : ""}${k.along ? ` along ${JSON.stringify(k.along)}` : ""}${k.alpha !== undefined ? ` alpha ${k.alpha}` : ""}${lock(k)}`));
   }
   f.texts.forEach((x, i) => out.push(`texts/${i}: "${x.text}" ${x.kind} ${x.from}–${x.to}${lock(x)}`));
-  for (const [list, what] of [["fights", (x: { a: string; b: string; from: string }) => `${x.a} against ${x.b} from "${x.from}"`], ["battles", (x: { id: string; from: string; until?: string }) => `${x.id} from "${x.from}"${x.until ? ` until "${x.until}"` : ""}`], ["volleys", (x: { shooters: string; at: string }) => `${x.shooters} shoot at "${x.at}"`], ["arrows", (x: { at: string }) => `at "${x.at}"`], ["flashes", (x: { at: string }) => `at "${x.at}"`], ["smoke", (x: { at: string }) => `at "${x.at}"`], ["highlights", (x: { from: string }) => `from "${x.from}"`], ["time", (x: { at: string; light: string }) => `at "${x.at}" ${x.light}`], ["moods", (x: { at: string; mood: string }) => `at "${x.at}" ${x.mood}`], ["troops", (x: { at: string; look: string }) => `at "${x.at}" ${x.look}`], ["realms", (x: { at: string; year: number | null }) => `at "${x.at}" ${x.year}`], ["sounds", (x: { id?: string; sound?: string; at?: string; until?: string; off?: boolean }) => (x.off ? `${x.id} off` : `${x.sound} at "${x.at}"${x.until ? ` until "${x.until}"` : ""}${x.id ? ` (${x.id})` : ""}`)]] as const)
+  for (const [list, what] of [["fights", (x: { a: string; b: string; from: string }) => `${x.a} against ${x.b} from "${x.from}"`], ["battles", (x: { id: string; from: string; until?: string }) => `${x.id} from "${x.from}"${x.until ? ` until "${x.until}"` : ""}`], ...KITS.map((k) => [k.list, (x: Record<string, string>) => `${(k.groups?.(x) ?? []).map((g) => `${g} `).join("at ")}${k.times[0]} "${x[k.times[0]]}"`] as const), ["time", (x: { at: string; light: string }) => `at "${x.at}" ${x.light}`], ["moods", (x: { at: string; mood: string }) => `at "${x.at}" ${x.mood}`], ["troops", (x: { at: string; look: string }) => `at "${x.at}" ${x.look}`], ["realms", (x: { at: string; year: number | null }) => `at "${x.at}" ${x.year}`], ["sounds", (x: { id?: string; sound?: string; at?: string; until?: string; off?: boolean }) => (x.off ? `${x.id} off` : `${x.sound} at "${x.at}"${x.until ? ` until "${x.until}"` : ""}${x.id ? ` (${x.id})` : ""}`)]] as const)
     ((f as unknown as Record<string, Record<string, unknown>[]>)[list] ?? []).forEach((x, i) => out.push(`${list}/${i}: ${(what as (x: never) => string)(x as never)}${lock(x)}`));
   (f.on_screen ?? []).forEach((x, i) => out.push(`on_screen/${i}: ${x.from}–${x.to}${lock(x as { locked?: boolean })}`));
   return out;
