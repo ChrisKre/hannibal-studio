@@ -8,6 +8,9 @@
   ],
   "hook": "In another version, the officer loves a former mistress of Fabius",
   "status": "compared",
+  "disputed_by": [
+    "livy-a-love-affair-opens-tarentum"
+  ],
   "compared": {
     "hash": "c16136093c34911f40c4cbf4392a587501767902bd6e6e5360ba88ee19696c77"
   }

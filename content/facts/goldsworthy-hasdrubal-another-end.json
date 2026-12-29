@@ -8,6 +8,9 @@
   ],
   "hook": "Did Hasdrubal fall in the fight, or by his own hand?",
   "status": "compared",
+  "disputed_by": [
+    "hasdrubal-dies-fighting"
+  ],
   "compared": {
     "hash": "ec92f25f0fe49544dcd7327b37b30a9967e7c172ab10d72a7f732a103542e77a"
   }

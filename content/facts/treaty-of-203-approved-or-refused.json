@@ -13,6 +13,9 @@
   ],
   "hook": "Was there a peace in 203, or not?",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-senate-did-approve-the-peace"
+  ],
   "compared": {
     "hash": "0b1be8bea3c1de393ac62f2670caa4b453fefc260f479bbb848a99cc02534fbe"
   }

@@ -1,8 +1,8 @@
 {
   "event": "arpi-returns-to-rome",
-  "hash": "cad93851c964582732a0a2d067b688d517404b16d12487a8f863a4f4dd675a0d",
+  "hash": "b9943a9332a78463dac97897b3519f699f810317559f4f21e8b5f281f511064b",
   "verdict": "supported",
-  "reason": "24.47 [1]-[10] tells of the fight in the dark before daybreak and Arpi's return to the Romans; the year 213 is marked guessed and no passage contradicts it.",
+  "reason": "24.47 [7] and [10]: the Arpini turned their arms against the Carthaginians and Arpi was 'restituti ad Romanos', so the place is stated. The night fight rests on 24.46 [7] (entry 'paulo ante lucem') and 24.47 [3] ('pugnatum primo in tenebris'); Livy says only that the fighting began in the dark, with daylight near ([1]), and does not say it was still dark when the Arpini changed sides. The year 213 BC is marked guessed and no passage contradicts it.",
   "by": "fact-verifier",
   "date": "2026-12-29"
 }

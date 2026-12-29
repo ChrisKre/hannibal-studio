@@ -9,6 +9,9 @@
   ],
   "hook": "On the sixth day, Nero stands before Hannibal again",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-neros-fifteen-days-too-short"
+  ],
   "compared": {
     "hash": "fd0d9aa0ad2594d2d4c0310e2b13222a8ecbf6e6719a8022c7928967f4f0f673"
   }

@@ -9,6 +9,9 @@
   ],
   "hook": "They will not leave Italy, and die in the temple",
   "status": "compared",
+  "disputed_by": [
+    "hoyos-temple-massacre-doubtful"
+  ],
   "compared": {
     "hash": "dfbc7abeb0c01a34eb2877c3425a0bc2ceb9a83aa48f85123d2548eca9491f3f"
   }

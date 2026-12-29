@@ -8,6 +8,9 @@
   ],
   "hook": "A scrap of papyrus against Livy",
   "status": "compared",
+  "disputed_by": [
+    "treaty-of-203-approved-or-refused"
+  ],
   "compared": {
     "hash": "42415196f4ec3a56dffcbfc477eed36756ffbc7e59b2cb4222374772a323415a"
   }
