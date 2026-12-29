@@ -18,97 +18,108 @@ permissions:
   pull-requests: write
   issues: write
 
+# A new push to a pull request stops the run of the old one: its result no longer matters. A label or a changed
+# description tests the same files, so it stops nothing and waits its turn.
 concurrency:
   group: check-${{ github.event.pull_request.number || github.sha }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event.action == 'synchronize' }}
 
 jobs:
-  # Has this very content passed before? A label or a changed description starts a new run on the same files, and the
-  # tests would only say the same again. The key is the hash of the whole tree (the pull request merged into its base),
-  # so one changed letter, here or in main, runs every test again.
-  before:
-    runs-on: ubuntu-latest
-    outputs:
-      tree: ${{ steps.tree.outputs.tree }}
-      passed: ${{ steps.passed.outputs.cache-hit }}
-    steps:
-      - uses: actions/checkout@v4
-      - id: tree
-        run: echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
-      - id: passed
-        uses: actions/cache/restore@v4
-        with:
-          path: tested.txt
-          key: tested-${{ steps.tree.outputs.tree }}
-          lookup-only: true
-
-  # Every test, in groups side by side. The slow test files are named; "rest" is every other file, so a new test file
-  # is never left out.
+  # Every test, in groups side by side. The groups that open Chrome are slow, and their files are named; "rest" is every
+  # other file, so a new test file is never left out.
+  #
+  # A group that has passed on the same files does not run again. For "rest" that is the whole tree (the pull request
+  # merged into its base). A named group is tested without the folders in APART, so nothing in them can change its result,
+  # and a change to facts, scripts, scenes or docs alone does not run it. A test that needs one of those folders fails in
+  # a named group: leave it in "rest".
   tests:
-    needs: before
-    if: needs.before.outputs.passed != 'true'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        group: [units, studio, drawing, editor, rest]
+        include:
+          - { group: things, files: editor-things }
+          - { group: fights, files: editor-fights editor-add }
+          - { group: units, files: editor-units }
+          - { group: troops, files: troops }
+          - { group: studio, files: studio editor-views signs }
+          - { group: editor, files: editor studio-tools }
+          - { group: drawing, files: blocks map editor-army encounter }
+          - { group: rest, files: "" }
+    name: tests (${{ matrix.group }})
+    env:
+      GROUP: ${{ matrix.group }}
+      FILES: ${{ matrix.files }}
+      APART: content docs library scratch .claude .githooks AGENTS.md CLAUDE.md
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22.20"
-      - run: npm ci
-      - name: Test the group
-        env:
-          GROUP: ${{ matrix.group }}
+      - name: What this group is tested on
+        id: on
         run: |
           set -euo pipefail
-          units="editor-units"
-          studio="studio"
-          drawing="troops blocks"
-          editor="editor studio-tools"
+          if [ "$GROUP" != rest ]; then rm -rf $APART; git add -A; fi
+          echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
+      - id: passed
+        uses: actions/cache/restore@v4
+        with:
+          path: passed.txt
+          key: passed-${{ matrix.group }}-${{ steps.on.outputs.tree }}
+          lookup-only: true
+      - if: steps.passed.outputs.cache-hit != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - if: steps.passed.outputs.cache-hit != 'true'
+        run: npm ci
+      - name: Test the group
+        if: steps.passed.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
           if [ "$GROUP" = rest ]; then
-            find tests -name '*.test.ts' | sort > files.txt
-            for f in $units $studio $drawing $editor; do
-              grep -vx "tests/$f.test.ts" files.txt > left.txt
-              mv left.txt files.txt
-            done
+            # Every file that no group in this workflow names.
+            named=$(grep -oE '\{ group: [a-z]+, files: [a-z -]+ \}' .github/workflows/check.yml | sed -E 's/.*files: (.*) \}/\1/')
+            [ -n "$named" ]
+            for f in $named; do echo "tests/$f.test.ts"; done | sort > named.txt
+            find tests -name '*.test.ts' | sort > all.txt
+            [ -z "$(comm -13 all.txt named.txt)" ] || { echo "named above, but not there: $(comm -13 all.txt named.txt)"; exit 1; }
+            comm -23 all.txt named.txt > files.txt
           else
-            for f in ${!GROUP}; do echo "tests/$f.test.ts"; done > files.txt
+            for f in $FILES; do echo "tests/$f.test.ts"; done > files.txt
           fi
           cat files.txt
           xargs node --test < files.txt
+          echo "$GROUP" > passed.txt
+      - if: steps.passed.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: passed.txt
+          key: passed-${{ matrix.group }}-${{ steps.on.outputs.tree }}
 
-  # The one check main asks for: the rules, and the word of every group. It never passes when a group failed, was
-  # cancelled or was left out without an earlier pass of the same content.
-  check:
-    needs: [before, tests]
-    if: always()
+  # The evidence rules, the links and tables of the docs.
+  rules:
     runs-on: ubuntu-latest
     steps:
-      - name: Every test group passed, now or before on the same content
-        env:
-          BEFORE: ${{ needs.before.result }}
-          PASSED: ${{ needs.before.outputs.passed }}
-          TESTS: ${{ needs.tests.result }}
-        run: |
-          echo "before: $BEFORE, passed already: ${PASSED:-no}, tests: $TESTS" | tee -a "$GITHUB_STEP_SUMMARY"
-          [ "$BEFORE" = success ]
-          [ "$TESTS" = success ] || { [ "$TESTS" = skipped ] && [ "$PASSED" = true ]; }
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "22.20"
       - run: npm ci
       - run: npm run check
-      - name: Remember that this content passed
-        if: needs.before.outputs.passed != 'true'
-        run: echo "${{ needs.before.outputs.tree }}" > tested.txt
-      - if: needs.before.outputs.passed != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: tested.txt
-          key: tested-${{ needs.before.outputs.tree }}
+
+  # The one check main asks for: the word of the rules and of every test group. It runs even when they were stopped,
+  # because GitHub lets a skipped check through; it passes only when both succeeded.
+  check:
+    needs: [tests, rules]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every test group and the rules passed
+        env:
+          TESTS: ${{ needs.tests.result }}
+          RULES: ${{ needs.rules.result }}
+        run: |
+          echo "tests: $TESTS, rules: $RULES" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$TESTS" = success ] && [ "$RULES" = success ]
 
   size:
     if: github.event_name == 'pull_request'
@@ -184,7 +195,6 @@ jobs:
 
   automerge:
     needs: [check, size, issue]
-    # Asked by name: GitHub skips a job when any job before it was skipped, and the test groups may be.
     if: >-
       !cancelled() &&
       needs.check.result == 'success' &&
