@@ -7,6 +7,7 @@ import { el } from "./dom.ts";
 export const TOOLS = [
   { id: "select", name: "Auswahl", key: "V", icon: "M5 3l13 8-6 1.5L9 19z", hint: "Klick auf eine Einheit, ein Boot oder ein Wort im Bild: rechts steht dann, was es ist und was es belegt." },
   { id: "note", name: "Notiz", key: "N", icon: "M4 5h16v11H11l-4 4v-4H4z", hint: "Klick auf die Stelle, die nicht stimmt, und schreib dem Agenten in einem Satz, was anders sein soll." },
+  { id: "add", name: "Dazu", key: "A", icon: "M12 4v16M4 12h16", hint: "Wähl rechts, was dazukommt, und klick ins Bild, wo es stehen soll. Gespeichert wird erst mit „Hinzufügen“." },
   { id: "look", name: "Umsehen", key: "C", icon: "M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3", hint: "Zieh die Karte, oder dreh das Mausrad. Der Film ändert sich dabei nicht; C bringt dich zurück." },
 ] as const;
 export type Tool = (typeof TOOLS)[number]["id"];
@@ -31,6 +32,7 @@ export const KEYS = [
   { id: "onFar", key: "arrowright", shift: true, label: "Umschalt + →", what: "1 Sekunde vor" },
   { id: "select", key: "v", shift: false, label: "V", what: "Auswählen" },
   { id: "note", key: "n", shift: false, label: "N", what: "Eine Notiz an den Agenten: danach die Stelle anklicken" },
+  { id: "add", key: "a", shift: false, label: "A", what: "Ein Zeichen oder eine Schrift dazusetzen" },
   { id: "look", key: "c", shift: false, label: "C", what: "Frei umsehen, und zurück zur Filmkamera" },
   { id: "none", key: "escape", label: "Esc", what: "Nichts auswählen, die Notiz oder den Vergleich verlassen" },
   { id: "remove", key: "delete", shift: false, label: "Entf", what: "Das Ausgewählte löschen. Hängt noch etwas daran, fragt es vorher" },

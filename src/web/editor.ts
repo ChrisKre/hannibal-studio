@@ -34,6 +34,7 @@ import { CSS } from "./editor-style.ts";
 import { mountThings } from "./editor-things.ts";
 import { mountVersions } from "./editor-versions.ts";
 import { mountViews } from "./editor-views.ts";
+import { mountAdd } from "./editor-add.ts";
 import { filmWorker } from "./films.ts";
 import { soundPlayer } from "./sound.ts";
 import { mountTimeline } from "./timeline.ts";
@@ -240,6 +241,30 @@ export async function main(): Promise<void> {
       inspector.prepend(box);
     },
   });
+  const adding = mountAdd({
+    name,
+    scene: () => scene,
+    facts: () => script.beats.map((b) => b.facts ?? []),
+    campaign: assets.blocks.map,
+    time: () => t,
+    setTime: (s) => setTime(s),
+    playing: () => playing,
+    box: (box) => {
+      show("props");
+      for (const old of inspector.querySelectorAll(".ask")) old.remove();
+      inspector.prepend(box);
+    },
+    act: (ops, note) => act("/session/apply", { ops, note }),
+    nameOf: (target) => nameOf(target),
+    chosen: () => (hint.hidden = true),
+    ended: (added) => {
+      if (tool === "add") tool = "select";
+      showTool();
+      if (added) select(added);
+    },
+    redraw: () => redraw(),
+    clock: (s) => stamp(s),
+  });
   const versions = mountVersions(wrap, {
     scene: async (battle, version) => {
       const file = (await (await fetch(`/content/scenes/${name}.json`)).json()) as SceneFile;
@@ -343,19 +368,27 @@ export async function main(): Promise<void> {
   }
   const closed = new Set<Tool>();
   const showTool = () => {
-    const now: Tool = tool === "note" ? "note" : view ? "look" : "select";
+    const now: Tool = tool !== "select" ? tool : view ? "look" : "select";
     for (const b of rail.children) {
       b.classList.toggle("on", (b as HTMLElement).dataset.tool === now);
       b.setAttribute("aria-pressed", String((b as HTMLElement).dataset.tool === now));
     }
-    stageBox.classList.toggle("noting", now === "note");
+    stageBox.classList.toggle("noting", now === "note" || now === "add");
     const x = TOOLS.find((q) => q.id === now)!;
     hint.hidden = read.has(x.id) || closed.has(x.id);
     if (!hint.hidden) hint.replaceChildren(el("b", {}, `${x.name}: `), x.hint, el("div", { class: "row" }, button("Verstanden", () => (closed.add(x.id), showTool())), button("Nicht mehr zeigen", () => (read.add(x.id), showTool()))));
   };
   const use = (to: Tool) => {
     if (to === "look") return setFree(!view);
+    if (to !== "add") adding.end();
     tool = to;
+    if (to === "add") {
+      stop();
+      changes.end();
+      closeOver();
+      select(null);
+      adding.open();
+    }
     if (to === "select" && view) setFree(false);
     showTool();
   };
@@ -1016,12 +1049,14 @@ export async function main(): Promise<void> {
   let panelBeat = -1;
   const render = () => {
     pending = false;
+    // Something else took the panel: nothing is being added any more.
+    if (tool === "add" && !adding.on()) use("select");
     const m = momentOf(drawn(), t);
     const scale = Math.min(canvas.width, canvas.height) / UNITS;
     const v = view ?? m.view;
     if (views?.on()) views.draw();
     else if (versions.on()) versions.draw();
-    else drawFrame(ctx, assets, drawn(), m, scale, v);
+    else drawFrame(ctx, assets, drawn(), adding.over(m), scale, v);
     if (!playing && !covered()) ring(m, scale, v);
     showPins(v);
     units.draw();
@@ -1495,11 +1530,12 @@ export async function main(): Promise<void> {
     onFar: () => seek(t + 1),
     select: () => use("select"),
     note: () => use("note"),
+    add: () => use("add"),
     look: () => setFree(!view),
     none: () => {
       if (covered()) return closeOver();
       if (other) return changes.end();
-      if (tool === "note") return use("select");
+      if (tool !== "select") return use("select");
       notes.stop();
       select(null);
     },
@@ -1555,7 +1591,7 @@ export async function main(): Promise<void> {
       tip.hidden = !target;
       canvas.classList.toggle("thing", !!target);
       if (!target) return;
-      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected || picked().includes(target) ? ((armyId(target) ? armies.free() : canMove(target)) || (UNIT.test(target) && units.free()) ? (also.length ? "ausgewählt, ziehen verschiebt alle zusammen" : "ausgewählt, ziehen verschiebt es") : "ausgewählt") : "Klick wählt es aus"}`;
+      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : tool === "add" ? "Klick: hier" : target === selected || picked().includes(target) ? ((armyId(target) ? armies.free() : canMove(target)) || (UNIT.test(target) && units.free()) ? (also.length ? "ausgewählt, ziehen verschiebt alle zusammen" : "ausgewählt, ziehen verschiebt es") : "ausgewählt") : "Klick wählt es aus"}`;
       const [x, y] = [p.x / p.k, p.y / p.k];
       tip.style.left = `${Math.min(x + 14, canvas.width / p.k - tip.offsetWidth - 6)}px`;
       tip.style.top = `${y > 60 ? y - 34 : y + 20}px`;
@@ -1625,6 +1661,7 @@ export async function main(): Promise<void> {
       const p = canvasAt(e);
       const target = under(p);
       if (tool === "note") writeNote(target ?? "map", p);
+      else if (tool === "add") adding.click(target, assets.blocks.ground(p.x, p.y), [p.x / canvas.width, p.y / canvas.height]);
       else {
         if (playing) stop();
         const mine = picked();
