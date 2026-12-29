@@ -4085,19 +4085,6 @@
         "hasdrubal-head-thrown"
       ],
       "state": "open"
-    },
-    {
-      "id": "zeitraum-1-und-30",
-      "what": "For the owner: two episodes tell more years than their span says. Episode 1 opens with the first war (span from 238), episode 30 with the years after the peace (span from 183). Proposed spans: 264 to 221, and 201 to 181",
-      "episodes": [
-        "der-schwur",
-        "das-gift"
-      ],
-      "facts": [
-        "polybius-aegates",
-        "livy-hannibal-breaks-the-judges"
-      ],
-      "state": "open"
     }
   ],
   "research": [
