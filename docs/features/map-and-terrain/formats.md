@@ -134,7 +134,7 @@ The owner's rule (7 December 2026): whatever the map shows that no fact backs is
 | The campaign stage's sea where the dataset has no tile | Taken as sea at height 0, as the dataset's readme says | [The campaign stage](#the-campaign-stage), `sea` in the stage file |
 | The crossing of the Rhône and Hanno's crossing | Reckoned by the studio from Polybius's distances; no source names a place | [The crossing stage](#the-crossing-stage), `marks` |
 | The ground's colours (meadow, rock, the tint by height) | Chosen. They claim nothing about what grew there | [Style guide](../../style.md), `data/block-style.json` |
-| Cities: hill, walls, houses, temples, harbour, the posts of a siege | **Invented.** The city stands far larger than life, so its middle may lie inland of its true spot | `data/city-plans.json`, `src/scene/city-land.ts` |
+| Cities: hill, walls, houses, temples, harbour, the posts of a siege | **Invented.** The city stands far larger than life, so its middle may lie inland of its true spot | `data/city-plans.json`, `src/kits/cities/index.ts` |
 | Fields and roads close around a city | **Invented**, scattered by each city's number. The roads are no known roads | [campaign map](../campaign-map/README.md#cities) |
 | Woods and groves | **Invented**, placed by noise. Open: [#145](https://github.com/ChrisKre/hannibal-studio/issues/145) | [renderer](../renderer/README.md#what-no-fact-backs) |
 | Ink edges, the grain of rock and grass, leaves, dark hollows, heights raised | Decoration; the heights are raised so that hills read ([style guide](../../style.md)) | [renderer](../renderer/README.md#what-no-fact-backs) |

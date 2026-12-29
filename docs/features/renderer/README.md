@@ -56,12 +56,12 @@ There is no other look of the map in the code: the painted and the fresco drawin
 
 ![The campaign map from its scene file: realms, border blocks, cities](evidence/campaign.jpg)
 
-A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](../campaign-map/README.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/web/block-cities.ts` holds the city models.
+A stage with cells above 100 m is a campaign map and is drawn by the [decided rules](../campaign-map/README.md) ([#463](https://github.com/ChrisKre/hannibal-studio/issues/463)). `src/scene/block-map.ts` works out what lies on it, `src/kits/cities/draw.ts` holds the city models.
 
 | Decided | Built |
 |---|---|
 | Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
-| Cities on their hill, hidden, visible, named, lit or large as the scene says. The hill is a sheet of its own in the ground's material, and the ground below is cut out; fields, roads and the holder's colour are colours of the ground. Night lights, siege, fire and change of hands too (`src/scene/city-land.ts`, `src/web/block-cities.ts`) | Yes, eight |
+| Cities on their hill, hidden, visible, named, lit or large as the scene says. The hill is a sheet of its own in the ground's material, and the ground below is cut out; fields, roads and the holder's colour are colours of the ground. Night lights, siege, fire and change of hands too (`src/kits/cities/index.ts`, `src/kits/cities/draw.ts`) | Yes, eight |
 | Small towns: a few houses on the land, the soil in the holder's colour, plain earth without a fact (`townsOf`, `townParts` in `src/scene/block-map.ts`) | Yes, 45 |
 | Every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`), on pale trodden ground, clear of trees, so that a green army shows on green land (`campaign.trodden`) | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |

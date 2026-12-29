@@ -291,7 +291,7 @@ In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sig
 | Who holds what, and when | `changes` in `content/events/`, `begins` in `content/entities/` and in the realm file; `src/map/world.ts` | [What an event changes](../facts-and-library/formats.md#what-an-event-changes) |
 | The map over time | `npm run studio`, `/?map` (`src/web/world.ts`) | [Notes](../scene-editor/formats.md#notes-for-the-agent-contentnotes) |
 | A scene with realms, their growth and the spotlight | `content/scenes/` | [Scenes](../scenes/formats.md#scenes-contentscenesidjson) |
-| The drawing | `src/scene/block-map.ts`; cities: `data/city-plans.json` (their plans), `src/scene/city-land.ts` (hill, walls, houses), `src/web/block-cities.ts` | [renderer](../renderer/README.md#the-campaign-map) |
+| The drawing | `src/scene/block-map.ts`; cities: `data/city-plans.json` (their plans), `src/kits/cities/index.ts` (hill, walls, houses), `src/kits/cities/draw.ts` | [renderer](../renderer/README.md#the-campaign-map) |
 | One picture with realms | `npm run map -- stills campaign --realms 218` | |
 
 ## Other features

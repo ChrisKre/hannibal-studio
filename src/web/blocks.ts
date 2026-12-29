@@ -14,7 +14,7 @@ import { type Block, H, type Plan, type Portrait, type Prop } from "../scene/blo
 import { Banners } from "./banners.ts";
 import { CITY_IDS, REALMS } from "../scene/settings.ts";
 import { type CityStand, MAP, type Realms } from "../scene/block-map.ts";
-import { CityModels, HOLES, holeUniforms } from "./block-cities.ts";
+import { CityModels, HOLES, holeUniforms } from "../kits/cities/draw.ts";
 import type { Troops, View } from "../scene/model.ts";
 import { fbm, hash } from "./ground-shapes.ts";
 import { TRODDEN } from "../scene/dust.ts";

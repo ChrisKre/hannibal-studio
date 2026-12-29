@@ -1,13 +1,13 @@
 /**
  * Draws the cities of the campaign map (#657): the land that rises under each, in the ground's own material, so that it is
- * the same rock and grass, and the pieces on it. What stands where is worked out in src/scene/city-land.ts.
+ * the same rock and grass, and the pieces on it. What stands where is worked out in src/kits/cities/index.ts.
  */
 import * as T from "three";
-import style from "../../data/block-style.json" with { type: "json" };
-import type { Footing } from "../scene/block-ground.ts";
-import { CITY_WIDE, type CityStand, MAP } from "../scene/block-map.ts";
-import { cityLand, type CityLand, cityPieces, growing, type Piece, standsUp } from "../scene/city-land.ts";
-import { partShape } from "./block-shapes.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import type { Footing } from "../../scene/block-ground.ts";
+import { CITY_WIDE, type CityStand, MAP } from "../../scene/block-map.ts";
+import { cityLand, type CityLand, cityPieces, growing, type Piece, standsUp } from "./index.ts";
+import { partShape } from "../../web/block-shapes.ts";
 
 type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
 type Uniforms = Record<string, { value: any }>;
