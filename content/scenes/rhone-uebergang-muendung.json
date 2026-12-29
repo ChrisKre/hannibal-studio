@@ -2721,5 +2721,44 @@
       "until": "rom-sucht.end",
       "gain": -22
     }
+  ],
+  "signs": [
+    {
+      "id": "meldung",
+      "sign": "letter",
+      "from": "rom-sucht +0.3",
+      "to": "rom-sucht +4.4",
+      "way": [
+        {
+          "place": "crossing",
+          "shift": [
+            900,
+            -1400
+          ]
+        },
+        [
+          -5500,
+          -52000
+        ],
+        [
+          -5000,
+          -64000
+        ],
+        {
+          "place": "mouth",
+          "shift": [
+            3000,
+            5500
+          ]
+        }
+      ],
+      "beside": "right",
+      "of": "rome",
+      "words": "Hannibal steht am Fluss!",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "assume": "Polybius says only that Scipio was told. Who told him, whether in writing, and by which way is chosen: down the river from the crossing."
+    }
   ]
 }

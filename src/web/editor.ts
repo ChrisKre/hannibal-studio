@@ -521,8 +521,12 @@ export async function main(): Promise<void> {
     ].slice(0, 3);
     return el("div", { class: "next" }, el("h2", {}, "Nichts ausgewählt"), el("p", { class: "dim" }, "Das hilft jetzt am meisten:"), ...three);
   };
-  /** A sign of a group goes where the group goes. */
-  const canMove = (target: string) => MOVABLE.test(target) && !(target.startsWith("signs/") && onGroup(scene.file.signs.find((x) => `signs/${x.id}` === target)?.on));
+  /** A sign of a group goes where the group goes, one with a way by its points. */
+  const canMove = (target: string) => {
+    if (!MOVABLE.test(target)) return false;
+    const sign = target.startsWith("signs/") ? scene.file.signs.find((x) => `signs/${x.id}` === target) : undefined;
+    return !(onGroup(sign?.on) || sign?.way);
+  };
   const showInspector = () => {
     const o = all.find((x) => x.target === selected);
     if (!o) return inspector.replaceChildren(nextThings());
@@ -545,6 +549,7 @@ export async function main(): Promise<void> {
       if (x.source) rows.push(["Wer es sagt", x.source]);
       const g = onGroup(x.on);
       if (g) rows.push(["Hängt an", nameOf(`groups/${g}`)]);
+      if (x.way) rows.push(["Weg", `über ${x.way.length} Punkte. Willst du ihn anders, schreib dem Agenten eine Notiz`]);
     }
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
     const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };

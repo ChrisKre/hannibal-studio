@@ -1416,6 +1416,40 @@
       "beside": "below"
     },
     {
+      "id": "weg-ueber-die-berge",
+      "sign": "plan",
+      "from": "die-alpen-warten +5.2",
+      "to": "die-alpen-warten +12.2",
+      "way": [
+        [
+          50114,
+          385000
+        ],
+        [
+          88000,
+          420000
+        ],
+        [
+          150000,
+          440000
+        ],
+        [
+          196000,
+          452000
+        ],
+        [
+          250000,
+          447000
+        ]
+      ],
+      "of": "carthage",
+      "words": "Schwer, aber nicht unmöglich",
+      "facts": [
+        "pass-hard-not-impossible"
+      ],
+      "assume": "Which pass is disputed; the way is the one the army takes in the look ahead (was-noch-kommt), chosen."
+    },
+    {
       "id": "die-frage",
       "sign": "question",
       "from": "die-alpen-warten +12.4",
