@@ -1,10 +1,12 @@
 /**
  * What one effect of the shared collection gives the studio (docs/features/shared-studio/README.md). An effect is a folder,
- * `src/kits/NAME/`: `index.ts` holds its part of this contract, `draw.ts` its picture. The engine knows no effect by
+ * `src/kits/NAME/`: `index.ts` holds its part of this contract, `draw.ts` its picture over
+ * the map or `ground.ts` what it puts on the ground. The engine knows no effect by
  * name: the scene format, the checks, the moment, the canvases, the evidence lens and the editor's list all walk src/kits/index.ts.
  *
  * `index.ts` runs in Node and in the browser and draws nothing; it takes only types from the engine, so nothing goes round in circles.
  */
+import type { Camps } from "../scene/block-camps.ts";
 import type { Element } from "../scene/elements.ts";
 import type { Lockable, Pair, Pos } from "../scene/model.ts";
 
@@ -12,6 +14,8 @@ import type { Lockable, Pair, Pos } from "../scene/model.ts";
 export interface Told {
   at(when: string): number;
   place(p: Pos): Pair;
+  /** Where the marks of a group stand at a second. */
+  marks(group: string, t: number): Pair[];
 }
 
 /** One effect. `Entry` is what stands in the scene file, `Now` what there is to draw at one second. */
@@ -20,6 +24,8 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   list: string;
   /** In German, what one entry is called in the editor and the evidence lens. */
   name: string;
+  /** What one entry is called where its groups tell it from the next; `who` gives a group's name. */
+  title?(x: Entry, who: (group: string) => string): string;
   /** Its entry in the catalogue (`npm run elements`); none for a gesture that shows no thing. */
   element?: Element;
   /** The fields of an entry that are times of the script: when it starts and, with a second one, when it ends. */
@@ -27,10 +33,12 @@ export interface Kit<Entry extends Lockable = any, Now = any> {
   /** Every place an entry names; each must be known. The editor's handle stands in their middle when `held`. */
   places(x: Entry): Pos[];
   held: boolean;
+  /** Every group an entry names; each must be known. */
+  groups?(x: Entry): string[];
   /** Refuses an entry with an error that says what to change. Its times and places are read by the engine already. */
   check?(x: Entry, told: Told): void;
-  /** What shows at second `t`, from the entry and the second alone; null when nothing does. */
-  now(x: Entry, t: number, told: Told): Now | null;
+  /** What shows at second `t`, from the entry, its place `i` in the list and the second alone; null when nothing does. */
+  now(x: Entry, t: number, told: Told, i: number): Now | null;
   /** What an entry without facts is: a guess (`assumed`), worked out (`reckoned`), or for the picture only (`invented`). */
   without_facts: "assumed" | "reckoned" | "invented";
   /** Whether its places are a line, for the lens. */
@@ -50,6 +58,17 @@ export interface Pen {
 }
 /** An effect's picture at one second, over the map. The engine puts the canvas back as it was afterwards. */
 export type Draw<Now> = (ctx: CanvasRenderingContext2D, now: Now, pen: Pen) => void;
+
+/** Where an effect stands: `H` gives the same number for the same block, `mpu` metres per layout unit, `i` its place in the list. */
+export interface Ground {
+  H: (i: number, j: number) => number;
+  t: number;
+  mpu: number;
+  height(x: number, y: number): number;
+  i: number;
+}
+/** What an effect puts on the ground at one second: pieces, soil, flames, smoke and glow, which the renderer lights and hides behind hills. */
+export type Stand<Now> = (out: Camps, now: Now, ground: Ground) => void;
 
 /** Starts and stops gently: 0 to 1. */
 export const ease = (u: number) => {

@@ -9,6 +9,7 @@ import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import { Grid } from "../src/map/build.ts";
 import { leastCost, lineOf, tobler } from "../src/map/route.ts";
+import type { SmokeNow } from "../src/kits/smoke/index.ts";
 import { along, beatTimes, FALL, momentOf, resolve as resolveScene, type RouteFile, type SceneFile, type Script, timeOf, words } from "../src/scene/model.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -176,7 +177,8 @@ test("A scene without a route: named places, groups on a line, the light track a
   assert.equal(momentOf(s, 6).light.hour, "invented night");
   assert.equal(momentOf(s, 1).moods.length, 0);
   // Smoke rises for its seconds and thins over two more.
-  assert.deepEqual([momentOf(s, 3).smoke.length, momentOf(s, 5).smoke[0]!.fade, momentOf(s, 7.5).smoke.length], [0, 1, 0]);
+  const smoke = (t: number) => momentOf(s, t).effects.smoke as SmokeNow[];
+  assert.deepEqual([smoke(3).length, smoke(5)[0]!.fade, smoke(7.5).length], [0, 1, 0]);
   assert.deepEqual(JSON.stringify(momentOf(s, 5)), JSON.stringify(momentOf(resolveScene(file, script, null, {}, { mark: [-500, 0] }), 5)));
   // Refused: a place nobody names, an hour without facts or an assumption, an element nobody draws.
   assert.throws(() => resolveScene({ ...file, camera: [{ at: "eins", look: "nowhere", width_km: 1 }] }, script, null), /no place "nowhere"/);
