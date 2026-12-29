@@ -95,6 +95,15 @@
       "width_km": 800
     },
     {
+      "at": "die-frage-der-folge",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
       "at": "titel",
       "seconds": 0,
       "look": [
@@ -130,12 +139,75 @@
       "width_km": 800
     },
     {
+      "at": "rom-sucht",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
       "at": "zum-ersten-mal",
       "look": [
         170000,
         350000
       ],
       "width_km": 800
+    },
+    {
+      "at": "die-reiter",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
+      "at": "geteilt",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
+      "at": "scipio-kommt",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
+      "at": "zwei-uhren",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
+      "at": "leeres-ufer",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
+    },
+    {
+      "at": "nicht-folgen",
+      "seconds": 0,
+      "look": [
+        90000,
+        315000
+      ],
+      "width_km": 300
     },
     {
       "at": "die-brueder",
@@ -167,12 +239,52 @@
         "person": "hannibal",
         "keys": [
           {
+            "at": "die-frage-der-folge",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
             "at": "rom",
             "seconds": 0,
             "show": "small"
           },
           {
             "at": "zum-ersten-mal",
+            "seconds": 0,
+            "show": "large"
+          },
+          {
+            "at": "die-reiter",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "geteilt",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "scipio-kommt",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "zwei-uhren",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "leeres-ufer",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "nicht-folgen",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "die-brueder",
             "seconds": 0,
             "show": "large"
           }
@@ -199,6 +311,21 @@
           "alpha": 1
         },
         {
+          "at": "die-frage-der-folge",
+          "seconds": 0,
+          "line": [
+            [
+              41000,
+              304500
+            ],
+            [
+              41000,
+              304500
+            ]
+          ],
+          "alpha": 1
+        },
+        {
           "at": "titel",
           "seconds": 0,
           "alpha": 0
@@ -221,6 +348,153 @@
           "at": "der-aufbruch +0.4",
           "seconds": 0.8,
           "alpha": 1
+        },
+        {
+          "at": "rom-sucht",
+          "seconds": 0,
+          "line": [
+            [
+              41000,
+              304500
+            ],
+            [
+              41000,
+              304500
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "die-reiter",
+          "seconds": 0,
+          "line": [
+            [
+              41000,
+              304500
+            ],
+            [
+              41000,
+              304500
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "geteilt",
+          "seconds": 0,
+          "line": [
+            [
+              41000,
+              304500
+            ],
+            [
+              41000,
+              304500
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "scipio-kommt",
+          "seconds": 0,
+          "line": [
+            [
+              66000,
+              309000
+            ],
+            [
+              66000,
+              309000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "zwei-uhren",
+          "seconds": 0,
+          "line": [
+            [
+              61000,
+              322000
+            ],
+            [
+              61000,
+              322000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "zwei-uhren +0.13",
+          "seconds": 6,
+          "line": [
+            [
+              63000,
+              334000
+            ],
+            [
+              63000,
+              334000
+            ]
+          ]
+        },
+        {
+          "at": "leeres-ufer",
+          "seconds": 0,
+          "line": [
+            [
+              66000,
+              350000
+            ],
+            [
+              66000,
+              350000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "leeres-ufer +0.15",
+          "seconds": 3.4,
+          "line": [
+            [
+              67000,
+              357000
+            ],
+            [
+              67000,
+              357000
+            ]
+          ]
+        },
+        {
+          "at": "nicht-folgen",
+          "seconds": 0,
+          "line": [
+            [
+              68000,
+              362000
+            ],
+            [
+              68000,
+              362000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "nicht-folgen +0.1",
+          "seconds": 5.4,
+          "line": [
+            [
+              69000,
+              368000
+            ],
+            [
+              69000,
+              368000
+            ]
+          ]
         },
         {
           "at": "die-brueder",
@@ -471,6 +745,46 @@
       "note": "The Volcae on the far bank of the Rhône: one counter, east of the army's.",
       "keys": [
         {
+          "at": "die-frage-der-folge",
+          "seconds": 0,
+          "line": [
+            [
+              67100,
+              305900
+            ],
+            [
+              67100,
+              305900
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "rom-sucht",
+          "seconds": 0,
+          "line": [
+            [
+              67100,
+              305900
+            ],
+            [
+              67100,
+              305900
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "rom-sucht.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
           "at": "zum-ersten-mal",
           "line": [
             {
@@ -499,6 +813,26 @@
           "at": "zum-ersten-mal.end",
           "seconds": 0,
           "alpha": 0
+        },
+        {
+          "at": "die-reiter",
+          "seconds": 0,
+          "line": [
+            [
+              67100,
+              305900
+            ],
+            [
+              67100,
+              305900
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "hanno",
+          "seconds": 0,
+          "alpha": 0
         }
       ],
       "men": [
@@ -508,7 +842,15 @@
           "facts": [
             "volcae-hold-the-far-bank"
           ],
-          "assume": "Nobody gives their number."
+          "assume": "Nobody gives their number.",
+          "undefined": {
+            "at": "die-frage-der-folge",
+            "unknown": true,
+            "facts": [
+              "volcae-hold-the-far-bank"
+            ],
+            "assume": "Nobody gives their number."
+          }
         }
       ]
     },
@@ -758,13 +1100,25 @@
           "unknown": true,
           "facts": [
             "scipio-lands-at-massalia"
-          ]
+          ],
+          "undefined": {
+            "at": "die-frage-der-folge",
+            "unknown": true,
+            "facts": [
+              "scipio-lands-at-massalia"
+            ]
+          }
         }
       ],
       "leader": {
         "person": "publius-scipio",
         "number": false,
         "keys": [
+          {
+            "at": "die-frage-der-folge",
+            "seconds": 0,
+            "show": "small"
+          },
           {
             "at": "rom",
             "seconds": 0,
@@ -773,6 +1127,26 @@
         ]
       },
       "keys": [
+        {
+          "at": "die-frage-der-folge",
+          "seconds": 0,
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "titel",
+          "seconds": 0,
+          "alpha": 0
+        },
         {
           "at": "rom",
           "line": [
@@ -794,6 +1168,192 @@
         },
         {
           "at": "rom.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "rom-sucht",
+          "seconds": 0,
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "rom-sucht.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "die-reiter",
+          "seconds": 0,
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "hanno",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "geteilt",
+          "seconds": 0,
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "geteilt.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "scipio-kommt",
+          "seconds": 0,
+          "line": [
+            [
+              92000,
+              262000
+            ],
+            [
+              92000,
+              262000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "scipio-kommt +8.66",
+          "seconds": 5.4,
+          "line": [
+            [
+              75000,
+              270000
+            ],
+            [
+              75000,
+              270000
+            ]
+          ]
+        },
+        {
+          "at": "die-wahl",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "zwei-uhren",
+          "seconds": 0,
+          "line": [
+            [
+              74000,
+              278000
+            ],
+            [
+              74000,
+              278000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "zwei-uhren +0.13",
+          "seconds": 6,
+          "line": [
+            [
+              72000,
+              284000
+            ],
+            [
+              72000,
+              284000
+            ]
+          ]
+        },
+        {
+          "at": "leeres-ufer",
+          "seconds": 0,
+          "line": [
+            [
+              68000,
+              292000
+            ],
+            [
+              68000,
+              292000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "leeres-ufer +0.15",
+          "seconds": 3.4,
+          "line": [
+            [
+              60000,
+              288000
+            ],
+            [
+              60000,
+              288000
+            ]
+          ]
+        },
+        {
+          "at": "nicht-folgen",
+          "seconds": 0,
+          "line": [
+            [
+              60000,
+              300000
+            ],
+            [
+              60000,
+              300000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "nicht-folgen +3.5",
+          "seconds": 2.7,
+          "line": [
+            [
+              64000,
+              295000
+            ],
+            [
+              64000,
+              295000
+            ]
+          ]
+        },
+        {
+          "at": "die-brueder",
           "seconds": 0,
           "alpha": 0
         }
@@ -842,6 +1402,255 @@
         {
           "at": "sagunt +0.32",
           "seconds": 0.6,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "for": "publius-scipio",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "scipio-thinks-hannibal-far",
+        "first-skirmish-at-the-rhone"
+      ],
+      "note": "Scipio's 300 picked horsemen, sent to find Hannibal. Their way north along the river is chosen.",
+      "keys": [
+        {
+          "at": "rom-sucht +6.99",
+          "line": [
+            [
+              80000,
+              280000
+            ],
+            [
+              80000,
+              280000
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "rom-sucht +6.99",
+          "seconds": 0.68,
+          "alpha": 1
+        },
+        {
+          "at": "rom-sucht +7.57",
+          "seconds": 6.34,
+          "line": [
+            [
+              66000,
+              277000
+            ],
+            [
+              66000,
+              277000
+            ]
+          ]
+        },
+        {
+          "at": "rom-sucht.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "die-reiter",
+          "seconds": 0,
+          "line": [
+            [
+              64000,
+              278000
+            ],
+            [
+              64000,
+              278000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "die-reiter +0.28",
+          "seconds": 4.2,
+          "line": [
+            [
+              61000,
+              281500
+            ],
+            [
+              61000,
+              281500
+            ]
+          ]
+        },
+        {
+          "at": "hanno",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "geteilt",
+          "seconds": 0,
+          "line": [
+            [
+              61000,
+              282000
+            ],
+            [
+              61000,
+              282000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "geteilt +0.28",
+          "seconds": 7.4,
+          "line": [
+            [
+              60000,
+              287000
+            ],
+            [
+              60000,
+              287000
+            ]
+          ]
+        },
+        {
+          "at": "geteilt.end",
+          "seconds": 0,
+          "alpha": 0
+        },
+        {
+          "at": "scipio-kommt",
+          "seconds": 0,
+          "line": [
+            [
+              60000,
+              288000
+            ],
+            [
+              60000,
+              288000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "scipio-kommt +2",
+          "seconds": 5.5,
+          "line": [
+            [
+              66000,
+              277000
+            ],
+            [
+              66000,
+              277000
+            ]
+          ]
+        },
+        {
+          "at": "scipio-kommt +8.66",
+          "seconds": 0.6,
+          "alpha": 0
+        }
+      ],
+      "men": [
+        {
+          "at": "rom-sucht +6.99",
+          "few": true,
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ],
+      "stands": [
+        {
+          "from": "rom-sucht +6.99",
+          "to": "rom-sucht.end",
+          "in": "others",
+          "why": "Scipio sends the horsemen out of his army: they ride out of it."
+        }
+      ]
+    },
+    {
+      "id": "hanno",
+      "element": "counter.foot",
+      "side": "carthage",
+      "for": "hanno",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "hanno-sent-on-the-third-night"
+      ],
+      "note": "Hanno's part of the army, a day's march up the river. Where exactly is reckoned; the number of his men is not handed down.",
+      "keys": [
+        {
+          "at": "geteilt",
+          "line": [
+            [
+              66500,
+              331000
+            ],
+            [
+              66500,
+              331000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "geteilt.end",
+          "seconds": 0,
+          "alpha": 0
+        }
+      ],
+      "men": [
+        {
+          "at": "geteilt",
+          "unknown": true,
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elefanten",
+      "element": "elephant",
+      "side": "carthage",
+      "for": "elephants",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "elephants-thirty-seven"
+      ],
+      "note": "Thirty-seven elephants as three on the near bank: not a count; the sign gives the number.",
+      "keys": [
+        {
+          "at": "zwei-uhren",
+          "line": [
+            [
+              24000,
+              297000
+            ],
+            [
+              34000,
+              300000
+            ]
+          ],
+          "alpha": 1,
+          "facing": 110
+        },
+        {
+          "at": "zwei-uhren.end",
+          "seconds": 0,
           "alpha": 0
         }
       ]
@@ -966,6 +1775,11 @@
       "why": "A look ahead from the cold open: the Alps beyond the river, on the campaign map."
     },
     {
+      "from": "die-frage-der-folge",
+      "to": "titel",
+      "why": "The question of the episode: both armies on the campaign map, the river between them and the Alps beyond. On the campaign map (owner, 29 December)."
+    },
+    {
       "from": "titel",
       "to": "der-fluss +4.14",
       "why": "The title, then how Hannibal came to the Rhône (oath, command, Saguntum, the march), diving to the river."
@@ -976,9 +1790,44 @@
       "why": "Scipio's fleet along the coast from Pisa and his landing: he thinks Hannibal far away while Hannibal's army stands in the same picture."
     },
     {
+      "from": "rom-sucht",
+      "to": "rom-sucht.end",
+      "why": "The news travels down the river to Scipio, and his three hundred ride out. On the campaign map (owner, 29 December)."
+    },
+    {
       "from": "zum-ersten-mal",
       "to": "zum-ersten-mal.end",
       "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône: gifts and fear opened it until this river."
+    },
+    {
+      "from": "die-reiter",
+      "to": "hanno",
+      "why": "The Roman horsemen coming up the river towards the army that waits there. On the campaign map (owner, 29 December)."
+    },
+    {
+      "from": "geteilt",
+      "to": "geteilt.end",
+      "why": "The army in two parts, a day's march apart, and the Roman horsemen on their way. On the campaign map (owner, 29 December)."
+    },
+    {
+      "from": "scipio-kommt",
+      "to": "die-wahl",
+      "why": "Scipio coming up the river, and the choice between fighting and going on over the Alps. On the campaign map (owner, 29 December)."
+    },
+    {
+      "from": "zwei-uhren",
+      "to": "die-floesse",
+      "why": "Scipio's army on the march, the elephants still on the wrong bank. On the campaign map (owner, 29 December)."
+    },
+    {
+      "from": "leeres-ufer",
+      "to": "leeres-lager",
+      "why": "The crossing place is empty, and Scipio still marches towards it. On the campaign map (owner, 29 December)."
+    },
+    {
+      "from": "nicht-folgen",
+      "to": "die-brueder",
+      "why": "Scipio three days behind Hannibal, both in one picture; then he turns back. On the campaign map (owner, 29 December)."
     },
     {
       "from": "die-brueder",
@@ -991,6 +1840,30 @@
       "at": "der-fluss",
       "light": "evening",
       "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    },
+    {
+      "at": "geteilt",
+      "seconds": 0,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "scipio-kommt",
+      "seconds": 0,
+      "light": "day",
+      "hour": "die Tage nach dem Übergang",
+      "assume": "No source gives the hour. Day stands for the days after the crossing, as in the scenes at the river."
+    },
+    {
+      "at": "die-brueder",
+      "seconds": 0,
+      "light": "evening",
+      "hour": "Stunde unbekannt",
       "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
     }
   ],
@@ -1216,6 +2089,18 @@
       "at": "der-schwur +1.87",
       "until": "der-schwur.end",
       "gain": -26
+    },
+    {
+      "sound": "sea-shore",
+      "at": "rom +9.29",
+      "until": "rom-sucht.end",
+      "gain": -26
+    },
+    {
+      "sound": "horses-gallop",
+      "at": "rom-sucht +9.32",
+      "until": "rom-sucht.end",
+      "gain": -22
     }
   ],
   "intents": [
@@ -1537,6 +2422,162 @@
         0.5,
         0.72
       ]
+    },
+    {
+      "id": "meldung",
+      "sign": "letter",
+      "from": "rom-sucht +0.28",
+      "to": "rom-sucht +4.96",
+      "way": [
+        [
+          46000,
+          300000
+        ],
+        [
+          56000,
+          288000
+        ],
+        [
+          66000,
+          274000
+        ],
+        [
+          88000,
+          265000
+        ]
+      ],
+      "beside": "left",
+      "of": "rome",
+      "words": "Er ist schon da!",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "assume": "Polybius says only that Scipio was told. Who told him, whether in writing, and by which way is chosen: down the river from the crossing."
+    },
+    {
+      "id": "dreihundert",
+      "sign": "word",
+      "from": "rom-sucht +8.27",
+      "to": "rom-sucht +14.06",
+      "on": [
+        58500,
+        271500
+      ],
+      "beside": "below",
+      "words": "300 Reiter",
+      "note": "Scipios beste",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "reiter-kommen",
+      "sign": "word",
+      "from": "die-reiter +0.70",
+      "to": "die-reiter +5.07",
+      "on": [
+        58500,
+        271500
+      ],
+      "beside": "below",
+      "words": "Scipios Reiter",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ]
+    },
+    {
+      "id": "tagesmarsch",
+      "sign": "race",
+      "from": "geteilt +3.32",
+      "to": "geteilt +8.02",
+      "between": [
+        "heer",
+        "hanno"
+      ],
+      "beside": "right",
+      "number": 1,
+      "words": "Tagesmarsch",
+      "facts": [
+        "livy-hanno-orders"
+      ],
+      "assume": "Livy gives the day's march; where on the river both stood, and so the length of the line, is reckoned."
+    },
+    {
+      "id": "italien",
+      "sign": "plan",
+      "from": "kaempfen-oder-gehen +4.88",
+      "to": "kaempfen-oder-gehen.end",
+      "way": [
+        [
+          68000,
+          326000
+        ],
+        [
+          80000,
+          362000
+        ],
+        [
+          130000,
+          366000
+        ],
+        [
+          200000,
+          356000
+        ]
+      ],
+      "of": "carthage",
+      "words": "Erst Italien?",
+      "facts": [
+        "boii-urge-no-battle"
+      ],
+      "assume": "The envoys urge him on to Italy. Which way he would take is disputed; the line only points over the mountains."
+    },
+    {
+      "id": "keine-schlacht",
+      "sign": "word",
+      "from": "warum-nicht-hier +0.49",
+      "to": "warum-nicht-hier.end",
+      "on": {
+        "group": "heer"
+      },
+      "beside": "right",
+      "words": "Keine Schlacht",
+      "note": "Nicht vor Italien",
+      "facts": [
+        "boii-urge-no-battle"
+      ]
+    },
+    {
+      "id": "elefanten",
+      "sign": "word",
+      "from": "zwei-uhren +3.32",
+      "to": "zwei-uhren.end",
+      "on": {
+        "group": "elefanten"
+      },
+      "beside": "left",
+      "words": "37 Elefanten",
+      "note": "Noch auf der falschen Seite",
+      "facts": [
+        "elephants-thirty-seven"
+      ]
+    },
+    {
+      "id": "vorsprung",
+      "sign": "race",
+      "from": "nicht-folgen +0.40",
+      "to": "nicht-folgen +4.05",
+      "between": [
+        "scipio",
+        "heer"
+      ],
+      "beside": "right",
+      "number": 3,
+      "words": "Tage Vorsprung",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "assume": "The gap in days is Polybius's; how far Hannibal had come by then, and so the length of the line, is chosen."
     }
   ]
 }
