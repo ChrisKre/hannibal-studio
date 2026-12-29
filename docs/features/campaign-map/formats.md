@@ -41,7 +41,7 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | `question`: the question now | – | The middle, or a spot |
 | `letter`: news on its way | `way` | Goes along its way for 70 % of its time, then rests at the end; the label goes with it |
 | `plan`: a way somebody means to go | `way` | Grows along its way for 60 % of its time; the label stands at the goal |
-| `race`: how far one is ahead of another | `between`, `number`; `words` says what it counts ("Tage Vorsprung") | The line stretches in 0.9 seconds; the label stands at its middle |
+| `race`: how far one is ahead of another | `between`, `number`; `words` says what it counts ("Tage Vorsprung") | The line stretches in 0.9 seconds, beside the commanders' banners where there are any; the label stands at its middle |
 
 **Refused:** a sign that cannot be read, that hangs on nothing or on two things, or on a group or place that is not there; a way with fewer than two points. **`npm run check`, an error:** a sign without facts that does not say why (only a question needs none); a number, source, speech, thought, letter, plan or race without a fact; a way without `assume`, which says what of it no source gives; a line of a card without one; a number none of its facts gives. **A warning:** two signs begin in one sentence; a sign stays more than a second and a half after its sentence; a fourth sign at once; quotation marks, which are for direct speech. When a sentence begins is reckoned from its words, or read from the beat's own pace.
 

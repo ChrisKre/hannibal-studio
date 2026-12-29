@@ -32,6 +32,11 @@
       "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône, on the campaign map: the first armed Gallic people stands at the river."
     },
     {
+      "from": "nicht-folgen",
+      "to": "nicht-folgen.end",
+      "why": "Scipio three days behind Hannibal, both in one picture on the campaign map (owner, 29 Dec: not the Rhône map)."
+    },
+    {
       "from": "die-brueder",
       "to": "die-alpen-warten +30",
       "why": "The brothers part at the mouth; then Hannibal marches up the Rhône towards the Alps: the episode ends on the campaign map."
@@ -291,6 +296,15 @@
       "width_km": 800
     },
     {
+      "at": "nicht-folgen",
+      "seconds": 0,
+      "look": [
+        95000,
+        330000
+      ],
+      "width_km": 420
+    },
+    {
       "at": "die-brueder",
       "seconds": 0,
       "look": [
@@ -326,6 +340,16 @@
           },
           {
             "at": "zum-ersten-mal",
+            "seconds": 0,
+            "show": "large"
+          },
+          {
+            "at": "nicht-folgen",
+            "seconds": 0,
+            "show": "small"
+          },
+          {
+            "at": "die-brueder",
             "seconds": 0,
             "show": "large"
           }
@@ -374,6 +398,35 @@
           "at": "der-aufbruch +0.4",
           "seconds": 0.8,
           "alpha": 1
+        },
+        {
+          "at": "nicht-folgen",
+          "seconds": 0,
+          "line": [
+            [
+              68000,
+              362000
+            ],
+            [
+              68000,
+              362000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "nicht-folgen +0.1",
+          "seconds": 12.4,
+          "line": [
+            [
+              70000,
+              374000
+            ],
+            [
+              70000,
+              374000
+            ]
+          ]
         },
         {
           "at": "die-brueder",
@@ -961,6 +1014,26 @@
           "at": "rom.end",
           "seconds": 0,
           "alpha": 0
+        },
+        {
+          "at": "nicht-folgen",
+          "seconds": 0,
+          "line": [
+            [
+              60000,
+              300000
+            ],
+            [
+              60000,
+              300000
+            ]
+          ],
+          "alpha": 1
+        },
+        {
+          "at": "nicht-folgen.end",
+          "seconds": 0,
+          "alpha": 0
         }
       ]
     }
@@ -1459,6 +1532,23 @@
         0.5,
         0.72
       ]
+    },
+    {
+      "id": "vorsprung",
+      "sign": "race",
+      "from": "nicht-folgen +0.4",
+      "to": "nicht-folgen +5",
+      "between": [
+        "scipio",
+        "heer"
+      ],
+      "beside": "right",
+      "number": 3,
+      "words": "Tage Vorsprung",
+      "facts": [
+        "scipio-three-days-late"
+      ],
+      "assume": "The gap in days is Polybius's; how far Hannibal had come by then, and so the length of the line, is chosen."
     }
   ]
 }

@@ -280,10 +280,10 @@
       "at": "nicht-folgen",
       "seconds": 0,
       "look": [
-        40000,
-        -45000
+        -7000,
+        -60000
       ],
-      "width_km": 200
+      "width_km": 90
     }
   ],
   "groups": [
@@ -382,35 +382,6 @@
             [
               -9900,
               -41700
-            ]
-          ]
-        },
-        {
-          "at": "nicht-folgen",
-          "seconds": 0,
-          "line": [
-            [
-              2000,
-              -3000
-            ],
-            [
-              2000,
-              -3000
-            ]
-          ],
-          "alpha": 1
-        },
-        {
-          "at": "nicht-folgen +0.1",
-          "seconds": 12.4,
-          "line": [
-            [
-              3500,
-              7000
-            ],
-            [
-              3500,
-              7000
             ]
           ]
         }
@@ -691,12 +662,12 @@
           "seconds": 0,
           "line": [
             [
-              -8500,
-              -43200
+              -10200,
+              -43500
             ],
             [
-              -8500,
-              -43200
+              -10200,
+              -43500
             ]
           ]
         },
@@ -705,12 +676,12 @@
           "seconds": 8,
           "line": [
             [
-              -8300,
-              -44500
+              -10000,
+              -45000
             ],
             [
-              -8300,
-              -44500
+              -10000,
+              -45000
             ]
           ]
         }
@@ -2504,7 +2475,7 @@
     {
       "text": "Gepäck auf den Schiffen · wenig Vorräte",
       "kind": "caption",
-      "from": "nicht-folgen +5.2",
+      "from": "nicht-folgen +1",
       "to": "nicht-folgen.end",
       "screen": [
         0.5,
@@ -2530,11 +2501,6 @@
       "from": "scipio-kommt",
       "to": "die-wahl",
       "why": "Scipio coming up the river, and the choice between fighting and going: on the wide stage, which reaches from the sea to the Alps."
-    },
-    {
-      "from": "nicht-folgen",
-      "to": "die-brueder",
-      "why": "Scipio cannot follow: the empty valley north of him, his ships at the mouth."
     }
   ],
   "fights": [
@@ -2788,23 +2754,6 @@
         "scipio-thinks-hannibal-far"
       ],
       "assume": "Polybius says only that Scipio was told. Who told him, whether in writing, and by which way is chosen: down the river from the crossing."
-    },
-    {
-      "id": "vorsprung",
-      "sign": "race",
-      "from": "nicht-folgen +0.4",
-      "to": "nicht-folgen +5",
-      "between": [
-        "rom",
-        "heer"
-      ],
-      "beside": "right",
-      "number": 3,
-      "words": "Tage Vorsprung",
-      "facts": [
-        "scipio-three-days-late"
-      ],
-      "assume": "The gap in days is Polybius's; how far Hannibal had come by then, and so the length of the line, is chosen."
     }
   ]
 }
