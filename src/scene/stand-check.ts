@@ -6,9 +6,10 @@
  * water, `stands` for the rest. The ground comes from the stage as it is built or from its small map in git, with the same
  * answer: heights are left out of it, but for what is high mountain.
  */
+import { helped } from "./army-hand.ts";
 import { readGround, type StageGround } from "../map/ground-pack.ts";
 import { raised, between, cellAt, CLOSE, type Footing, HIGH, MAP_CELL, shoreOf } from "./block-ground.ts";
-import { type Block, meets, mayStand, movedArmy, type Plan, planAt, sizeAt, standingCities } from "./blocks.ts";
+import { type Block, meets, mayStand, type Plan, planAt, sizeAt, standingCities } from "./blocks.ts";
 import { drawnGround, type DrawnGround, groundFrom, groundProblems, groundSpans, waterAt } from "./ground-check.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
 import { shownSpans } from "./shown.ts";
@@ -205,17 +206,7 @@ export function movedProblems(s: Scene, on: Footing): { problems: string[]; note
   if (!on.map) return { problems, notes };
   const shown = shownSpans(s);
   for (const g of s.file.groups) {
-    if (!g.men || g.men.every((k) => k.unknown || k.few)) continue;
-    // The army's own first second with men: what the rule did for it holds for the whole scene.
-    let n: { mark: Mark; wide: number } | undefined;
-    for (const [a, b] of shown)
-      for (let t = a; !n && t <= b; t += 0.5) {
-        const m = momentOf(s, t);
-        const mark = m.marks.find((k) => k.group === g.id && k.alpha > 0.05);
-        if (mark && m.troops === "men") n = { mark, wide: 1280 * m.view.mpu };
-      }
-    if (!n) continue;
-    for (const q of movedArmy(s, g, n.mark, n.wide, on)) {
+    for (const q of helped(s, g.id, on, shown)) {
       const when = `at ${q.t.toFixed(1)} s`;
       if (q.what === "none") problems.push(`group ${g.id}: no room for the army ${when} within the width of its camp: water, mountains, a city or another army is in the way. Move its place, or say \`afloat\` or \`stands\` with why`);
       else notes.push(`group ${g.id}: ${q.what === "moved" ? `the men stand ${Math.round(q.km)} km beside their place` : q.what === "closer" ? "the men stand closer together" : `one man stands for ${q.per} soldiers`} ${when}, for want of room`);

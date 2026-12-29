@@ -3,12 +3,12 @@
  * thing: pull them to move the halt they stand in, pull the numbered places of their way, the small dots for a bend, the
  * yellow arrow to send them off from this second on. One pull is one step to undo.
  */
-import { armyAt, armyOf, arrival, type Body, bodyOf, type Halt, haltAfter, haltBefore, lengthOf, portrait, tooFast, type Way, waysOf } from "../scene/army-hand.ts";
+import { armyAt, armyOf, arrival, type Body, bodyOf, type Halt, haltAfter, haltBefore, helped, lengthOf, newHelp, portrait, tooFast, type Way, waysOf } from "../scene/army-hand.ts";
 import { outline } from "../scene/host.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import { menAt } from "../scene/counts.ts";
 import type { Deed } from "../scene/deeds.ts";
-import { type Moment, momentOf, type Pair } from "../scene/model.ts";
+import { type Moment, momentOf, type Pair, type Scene } from "../scene/model.ts";
 import { bendOps, canDrop, dropOps, haltOps, orderOps, ordersOf, placeOps, riverOps, sendOps, showOps, showsOf, straightOps, type Turn, whenOps } from "../studio/army-ops.ts";
 import { countOf, ORDER, SHOW } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
@@ -28,6 +28,12 @@ export interface ArmyHooks extends GripHooks {
   /** Asks for a reason in one line; null when the owner cancels. */
   why(question: string): Promise<string | null>;
   clock(s: number): string;
+  /** The scene as it would be with these operations; nothing is written. */
+  trial(ops: Op[]): Promise<Scene>;
+  /** Shows the panel and the timeline as they are, after a choice that was not taken. */
+  redraw(): void;
+  /** Tells what the studio did beside what was asked. */
+  tell(what: string | null): void;
 }
 const km = (m: number) => `${Math.round(m / 1000).toLocaleString("de-DE")} km`;
 const plus = (p: Pair, by: Pair): Pair => [p[0] + by[0], p[1] + by[1]];
@@ -67,10 +73,42 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     for (const w of ways) if (await wet(along(w.points), null)) out.push(...riverOps(hooks.scene(), hooks.name, id, w.from, w.to));
     return out;
   };
-  const change = async (target: string, label: string, ops: Op[], note: string) => {
+  /**
+   * Tries a change before anything is asked or written: has the army room wherever it then stands, by the rule every
+   * picture follows (placing.ts)? Null where it has none and nothing may change; else what the studio does to give it room.
+   */
+  const fits = async (id: string, ops: Op[]): Promise<string | null> => {
+    hooks.say(null);
+    hooks.tell(null);
+    let then: Scene;
+    try {
+      then = await hooks.trial(ops);
+    } catch {
+      return ""; // What does not hold at all is refused, and said, by the studio itself.
+    }
+    const more = newHelp(helped(hooks.scene(), id, hooks.on()), helped(then, id, hooks.on()));
+    const none = more.find((q) => q.what === "none");
+    if (none) {
+      hooks.say(`Um ${hooks.clock(none.t)} hätte das Heer dort keinen Platz, auch nicht im Umkreis eines Lagers: Wasser, Gebirge, eine Stadt oder ein anderes Heer ist im Weg. Deshalb ist nichts geändert.`);
+      return null;
+    }
+    const said = more.map((q) => `Ab ${hooks.clock(q.t)} ${q.what === "moved" ? `lagern die Männer rund ${Math.max(1, Math.round(q.km))} km neben dem Ort` : q.what === "closer" ? "stehen die Männer enger" : `steht ein Mann für ${q.per.toLocaleString("de-DE")} Soldaten`}, weil dort nicht für alle Platz ist.`);
+    const room = [...new Set(said)].join(" ");
+    // Told before the question what backs it: it may change the answer.
+    if (room) hooks.tell(room);
+    return room;
+  };
+  const act = async (ops: Op[], note: string, room: string) => {
+    await hooks.act(ops, note);
+    if (room) hooks.tell(room);
+  };
+  const change = async (id: string, target: string, label: string, ops: Op[], note: string) => {
     if (!ops.length) return;
+    const room = await fits(id, ops);
+    if (room === null) return;
     const backed = await hooks.backed(target, label);
-    if (backed) await hooks.act([...ops, ...backed], note);
+    if (backed) await act([...ops, ...backed], note, room);
+    else hooks.tell(null);
   };
   const near = (w: Way) => `Der Marsch von ${hooks.clock(w.from)} bis ${hooks.clock(w.to)}`;
   const long = (points: Pair[], w: Way) => `${km(lengthOf(points))} in ${Math.round(w.to - w.from)} s${tooFast(points, w.to - w.from, film((w.from + w.to) / 2)) ? " · zu schnell, gib ihm rechts mehr Zeit" : ""}`;
@@ -88,7 +126,7 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     }, async (to) => {
       const by: Pair = [to[0] - start[0], to[1] - start[1]];
       const more = await passable(id, round(id, h, plus(h.at, by)), [plus(h.at, by)]);
-      if (more) await change(`groups/${id}`, "Das Heer", [...haltOps(hooks.name, h, by), ...more], "Heer verschoben");
+      if (more) await change(id, `groups/${id}`, "Das Heer", [...haltOps(hooks.name, h, by), ...more], "Heer verschoben");
     });
 
   /** Begins to pull the army to another place; false when the hand cannot move it now. */
@@ -114,11 +152,14 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
       const more = await passable(id, halt ? round(id, halt, to) : [{ ...w, points: way(to) }], last ? [to] : []);
       if (!more) return;
       if (add && w.target.startsWith("groups/")) {
+        const room = await fits(id, [...bendOps(s, hooks.name, w, i, to, "?"), ...more]);
+        if (room === null) return;
         const why = await hooks.why("Bisher ging das Heer geradeaus. Sag in einem Satz, warum es diesen Weg nimmt, oder nenne den Fakt.");
-        if (why !== null) await hooks.act([...bendOps(s, hooks.name, w, i, to, why), ...more], "Bogen im Marsch");
+        if (why !== null) await act([...bendOps(s, hooks.name, w, i, to, why), ...more], "Bogen im Marsch", room);
+        else hooks.tell(null);
         return;
       }
-      await change(w.target.startsWith("groups/") ? `groups/${id}` : w.target, near(w), [...(add ? bendOps(s, hooks.name, w, i, to, "") : placeOps(s, hooks.name, id, w, i, to)), ...more], "Marsch geändert");
+      await change(id, w.target.startsWith("groups/") ? `groups/${id}` : w.target, near(w), [...(add ? bendOps(s, hooks.name, w, i, to, "") : placeOps(s, hooks.name, id, w, i, to)), ...more], "Marsch geändert");
     });
   };
 
@@ -150,7 +191,7 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
         if (!i) return;
         const last = i === w.points.length - 1;
         const b = grip(last ? "end" : "", String(i), last ? `Ziel des Marsches, an um ${hooks.clock(w.to)}. Ziehen verschiebt es` : "Ziehen verschiebt den Ort, Doppelklick nimmt ihn weg", p, (e) => pullPlace(e, id, w, i, false));
-        if (!last) b.addEventListener("dblclick", () => void change(w.target, near(w), straightOps(s, hooks.name, w, i), "Ort aus dem Marsch genommen"));
+        if (!last) b.addEventListener("dblclick", () => void change(id, w.target, near(w), straightOps(s, hooks.name, w, i), "Ort aus dem Marsch genommen"));
         const q = w.points[i - 1]!;
         const [a, z] = [hooks.px(q), hooks.px(p)];
         if (Math.hypot(a[0] - z[0], a[1] - z[1]) > 44) grip("more", "", "Ziehen macht hier einen Bogen", [(q[0] + p[0]) / 2, (q[1] + p[1]) / 2], (e) => pullPlace(e, id, w, i, true));
@@ -171,16 +212,24 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
         if (end === null) return hooks.say("So weit kommt das Heer nicht, bevor es wieder aufbricht oder die Szene endet. Es ist nichts geändert.");
         const more = await passable(id, [{ points: [h.at, to], from: t, to: end }], [to]);
         if (!more) return;
+        const room = await fits(id, [...sendOps(s, hooks.name, id, h, t, end, to, "?"), ...more]);
+        if (room === null) return;
         const why = await hooks.why(`Ein neuer Marsch von ${hooks.clock(t)} bis ${hooks.clock(end)}. Sag in einem Satz, warum das Heer dorthin geht, oder nenne den Fakt.`);
-        if (why !== null) await hooks.act([...sendOps(s, hooks.name, id, h, t, end, to, why), ...more], "Heer auf den Marsch geschickt");
+        if (why !== null) await act([...sendOps(s, hooks.name, id, h, t, end, to, why), ...more], "Heer auf den Marsch geschickt", room);
+        else hooks.tell(null);
       }));
   };
 
   // ---- The panel -------------------------------------------------------------------------------------------------------
+  const onlyWithRoom = async (id: string, ops: Op[], note: string) => {
+    const room = await fits(id, ops);
+    if (room !== null) await act(ops, note, room);
+    else hooks.redraw();
+  };
   const retime = (id: string, w: Way, from: number, to: number) => {
     const ops = whenOps(hooks.scene(), hooks.name, id, w, from, to);
     if (!ops.length) return hooks.say("Davor oder danach steht schon etwas anderes, deshalb bleibt die Zeit, wie sie ist.");
-    void hooks.act(ops, "Neue Zeit");
+    void onlyWithRoom(id, ops, `Marsch von ${hooks.clock(from)} bis ${hooks.clock(to)}`);
   };
   const timeRow = (id: string, w: Way, which: "from" | "to") => {
     const set = (to: number) => retime(id, w, which === "from" ? to : w.from, which === "to" ? to : w.to);
@@ -188,11 +237,11 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     return el("span", {}, `${hooks.clock(w[which])} `, b("−0,5", "eine halbe Sekunde früher", () => w[which] - 0.5), b("+0,5", "eine halbe Sekunde später", () => w[which] + 0.5), b("jetzt", "auf die Sekunde des Schiebers", () => hooks.time()));
   };
   /** A choice that holds from this second on, and below it when it changes. */
-  const choice = <T extends string>(names: Record<T, string>, all: Turn<T>[], first: T, title: string, ops: (v: T) => Op[]) => {
+  const choice = <T extends string>(id: string, names: Record<T, string>, all: Turn<T>[], first: T, title: string, ops: (v: T) => Op[]) => {
     const t = hooks.time();
     const now = all.findLast((x) => x.second <= t + 0.05)?.value ?? first;
     const pick = el("select", { title, "aria-label": title }, ...(Object.entries(names) as [T, string][]).map(([k, v]) => el("option", { value: k, ...(k === now ? { selected: "" } : {}) }, v)));
-    pick.addEventListener("change", () => void hooks.act(ops(pick.value as T), `${names[pick.value as T]} ab ${hooks.clock(t)}`));
+    pick.addEventListener("change", () => void onlyWithRoom(id, ops(pick.value as T), `${names[pick.value as T]} ab ${hooks.clock(t)}`));
     const list = all.map((x) => el("div", { class: "dim" }, `ab ${hooks.clock(x.second)} ${names[x.value]} `, button("×", () => void hooks.act([{ op: "remove", scene: hooks.name, target: x.target }], "Wechsel gelöscht"), { class: "mini", title: "Diesen Wechsel löschen" })));
     return el("div", {}, pick, ` ab ${hooks.clock(t)}`, ...list);
   };
@@ -214,8 +263,8 @@ export function mountArmies(wrap: HTMLElement, hooks: ArmyHooks) {
     }
     const men = menAt(s, id, t).k;
     rows.push(["Männer", el("span", { title: "Eine Zahl ändert nur ein Fakt" }, `${countOf(men)}${men.facts?.length ? `. Belegt durch: ${men.facts.join(", ")}` : ". Angenommen"}`)]);
-    rows.push(["Ordnung", choice(ORDER, ordersOf(s, id), "loose", "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
-    if (g.leader) rows.push(["Feldherr", choice(SHOW, showsOf(s, id), "large", "Wie groß er bei seinem Heer steht", (v) => showOps(s, hooks.name, id, t, v))]);
+    rows.push(["Ordnung", choice(id, ORDER, ordersOf(s, id), "loose", "Wie es geht und lagert", (v) => orderOps(s, hooks.name, id, t, v))]);
+    if (g.leader) rows.push(["Feldherr", choice(id, SHOW, showsOf(s, id), "large", "Wie groß er bei seinem Heer steht", (v) => showOps(s, hooks.name, id, t, v))]);
     const words = !now
       ? "Jetzt ist das Heer nicht im Bild."
       : now.way
