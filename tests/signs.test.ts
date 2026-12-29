@@ -8,6 +8,8 @@ import { curve, numbersIn, partOf, type Sign, sentenceTimes, signProblems, SIGNS
 import { applyOp } from "../src/studio/ops.ts";
 import { look, painterOf, SIGN_FONTS, SIGN_STYLE, SIGN_STYLES } from "../src/kits/signs/look.ts";
 import { boxBeside } from "../src/kits/signs/draw.ts";
+import { wholeMap } from "../src/kits/signs/whole.ts";
+import type { Footing } from "../src/scene/block-ground.ts";
 import { startStudio } from "../src/studio/serve.ts";
 import { drive } from "./drive.ts";
 import { hasChrome, inventedProject, sceneFile } from "./invented.ts";
@@ -67,6 +69,8 @@ test("Signs: a sign that cannot be read is refused, and says why", () => {
     [{ sign: "race", on: undefined, number: 3 }, /two groups/],
     [{ sign: "race", on: undefined, number: 3, between: ["heer", "heer"] }, /two groups/],
     [{ sign: "race", on: undefined, number: 3, between: ["heer", "niemand"] }, /no group "niemand"/],
+    [{ sign: "inset", on: undefined }, /what it hangs on|corner/],
+    [{ sign: "inset" }, /corner/],
   ] as [object, RegExp][]) assert.throws(() => scene([{ ...ok, ...bad } as Sign]), why, JSON.stringify(bad));
   assert.throws(() => scene([ok, ok]), /twice/);
 });
@@ -126,7 +130,18 @@ test("Signs: the check wants facts, and a number its fact gives", () => {
   assert.match(says([{ ...ok, sign: "intro", lines: [{ words: "x", facts: [] }] }])[0]!, /names no fact/);
   assert.match(says([{ ...ok, words: "„Wort“" }])[0]!, /^warning: .*direct speech/);
   assert.deepEqual(says([{ id: "q", sign: "question", from: "eins", to: "eins +1.4", words: "Was nun?" }]), []);
+  assert.deepEqual(says([{ id: "k", sign: "inset", from: "eins", to: "eins +1.4", words: "Die Mündung", screen: [0.87, 0.2] }]), [], "where we are claims nothing");
   assert.deepEqual([...numbersIn("fifteen days, 12,000 men and 300 horse")].sort((a, b) => a - b), [15, 300, 12000]);
+});
+
+test("Signs: a small map shows sea, land, mountains and the coast of the whole stage, and no ponds", () => {
+  const { sea, land, high } = style.signs.ways.inset;
+  // Sea in the west, land in the east with a mountain and a pond.
+  const on: Footing = { map: true, height: () => 0, shore: (x, y) => (Math.hypot(x - 60, y + 20) < 2 ? -1 : x - 30), high: (x) => x > 80 };
+  const m = wholeMap(on, { west: 0, north: 0, w: 100, h: 50, cell: 1 }, 100);
+  const at = (x: number, y: number) => m.ink[y * m.w + x]!;
+  assert.deepEqual([m.w, m.h], [100, 50]);
+  for (const [x, y, k] of [[10, 10, sea], [30, 10, 1], [45, 10, land], [60, 20, land], [90, 10, high]] as const) assert.ok(Math.abs(at(x, y) - k) < 1e-6, `${x}, ${y}: ${at(x, y)}`);
 });
 
 test("Signs: one a sentence, gone with it, never a fourth at once", () => {

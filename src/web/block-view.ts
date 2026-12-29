@@ -22,6 +22,7 @@ import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
 import { drawWakes } from "../kits/wake/draw.ts";
 import { CAMPAIGN } from "../scene/settings.ts";
 import { onGroup } from "../kits/signs/index.ts";
+import { wholeMap } from "../kits/signs/whole.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -244,9 +245,25 @@ export class BlockView {
     this.over(ctx, m, u);
     // A sign of a group with a commander stands beside his banner.
     const banners = heads.filter((h) => h.l.alpha > 0.3).map((h) => ({ of: h.l.of, x: h.box[0], y: h.box[1], w: h.box[2] - h.box[0], h: h.box[3] - h.box[1] }));
-    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners);
+    this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => banners.find((h) => h.of.startsWith(`${onGroup(sign.on)}/`)) ?? null, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind), banners, () => ({ ink: this.whole(), shows: [[0, 0], [w, 0], [w, h], [0, h]].map(([a, b]) => {
+      const [x, y] = this.ground(a!, b!);
+      return [(x - this.g.west) / (this.g.w * this.g.cell), (this.g.north - y) / (this.g.h * this.g.cell)];
+    }) }));
     ctx.restore();
     credit(ctx, u);
+  }
+
+  private sheet: HTMLCanvasElement | null = null;
+  /** The whole stage as ink for a small map. */
+  private whole(): HTMLCanvasElement {
+    if (this.sheet) return this.sheet;
+    const c = (this.sheet = document.createElement("canvas"));
+    const { w, h, ink } = wholeMap(this.r.on, this.g, 640);
+    [c.width, c.height] = [w, h];
+    const im = new ImageData(w, h);
+    ink.forEach((k, i) => (im.data[4 * i + 3] = Math.round(255 * k)));
+    c.getContext("2d")!.putImageData(im, 0, 0);
+    return c;
   }
 
   /** The land of the realms the narrator speaks about stays lit, the rest goes dark and grey (docs/features/campaign-map/README.md). */

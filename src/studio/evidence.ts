@@ -5,6 +5,7 @@
  */
 import type { SceneFile } from "../scene/model.ts";
 import { KITS } from "../kits/index.ts";
+import { STATES_NOTHING, type SignKind } from "../kits/signs/index.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
 export const STATING = ["groups", "texts", "signs", "fights", "battles", "intents", ...KITS.map((k) => k.list)] as const;
@@ -16,8 +17,8 @@ export function backing(x: Thing): "facts" | "assume" | "why" | "without_fact" |
   if (x.facts?.length) return "facts";
   if (x.assume?.trim()) return "assume";
   if (x.why?.trim()) return "why";
-  // A question on the map claims nothing.
-  if (x.without_fact?.trim() || x.sign === "question") return "without_fact";
+  // A question on the map or a small map in the corner claims nothing.
+  if (x.without_fact?.trim() || STATES_NOTHING.includes(x.sign as SignKind)) return "without_fact";
   return null;
 }
 

@@ -35,6 +35,7 @@ export const KINDS: readonly AddKind[] = [
   { id: "letter", list: "signs", name: "Brief", what: "Eine Nachricht unterwegs", place: "way", words: "Was darin steht", backing: "must" },
   { id: "plan", list: "signs", name: "Geplanter Weg", what: "Ein Pfeil: wohin jemand will", place: "way", words: "Was er vorhat", backing: "must" },
   { id: "race", list: "signs", name: "Vorsprung", what: "Wie weit einer vor dem anderen ist", place: "pair", words: "Was gezählt wird", backing: "must" },
+  { id: "inset", list: "signs", name: "Kleine Karte", what: "Die ganze Karte klein in der Ecke, ein Rahmen zeigt, wo das Bild liegt", place: "spot", spot: [0.87, 0.2], words: "Was das Bild zeigt", backing: "none" },
   { id: "label", list: "texts", name: "Beschriftung", what: "Ein Name an einer Stelle der Karte", place: "ground", words: "Wortlaut", backing: "or-why" },
   { id: "caption", list: "texts", name: "Zeile unten", what: "Ein kurzer Satz am unteren Rand", place: "spot", spot: [0.5, 0.88], words: "Wortlaut", backing: "or-why" },
   { id: "counter", list: "texts", name: "Tag", what: "„3. Nacht“, oben links", place: "spot", spot: [0.07, 0.1], words: "Wortlaut", backing: "or-why" },

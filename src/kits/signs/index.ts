@@ -10,8 +10,8 @@ import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, ease, gr
 /** `region` the name of a land; `word` a small label that explains something; `intro` a card for a new person; `number`
  * one large number; `source` a card with who says so; `speech` what someone said; `thought` what someone believed;
  * `question` the question the story now asks; `letter` a message on its way; `plan` a way somebody means to go;
- * `race` how far one is ahead of another. */
-export const SIGNS = ["region", "word", "intro", "number", "source", "speech", "thought", "question", "letter", "plan", "race"] as const;
+ * `race` how far one is ahead of another; `inset` the whole map in small, with a frame round the land the picture shows. */
+export const SIGNS = ["region", "word", "intro", "number", "source", "speech", "thought", "question", "letter", "plan", "race", "inset"] as const;
 export type SignKind = (typeof SIGNS)[number];
 /** Which side of its place a sign stands on; the drawing picks the one with room unless said. */
 export const BESIDE = ["left", "right", "above", "below"] as const;
@@ -64,6 +64,8 @@ export interface SignNow {
 }
 
 const BARE: readonly SignKind[] = ["number", "question"];
+/** They ask, or show where on the map we are: they need no fact. */
+export const STATES_NOTHING: readonly SignKind[] = ["question", "inset"];
 const SAYS: readonly SignKind[] = ["source", "speech", "thought"];
 /** The signs with a way, and the share of its time each needs to the end of it; then it rests there. */
 export const GOES: Partial<Record<SignKind, number>> = { letter: 0.7, plan: 0.6 };
@@ -102,6 +104,7 @@ export function checkSigns(s: Scene): void {
       if (p.some((q, k) => k > 0 && q[0] === p[k - 1]![0] && q[1] === p[k - 1]![1])) throw new Error(`${what}: two points of its "way" are the same`);
     } else if (x.way) throw new Error(`${what}: a "way" belongs to ${Object.keys(GOES).join(" and ")}`);
     else if (!x.on && !x.screen && x.sign !== "race" && !BARE.includes(x.sign)) throw new Error(`${what}: say what it hangs on: "on" a place or a group, or a spot of the "screen"`);
+    if (x.sign === "inset" && !x.screen) throw new Error(`${what}: a small map stands in a corner: say where on the "screen"`);
     if (x.beside !== undefined && !BESIDE.includes(x.beside)) throw new Error(`${what}: no side "${x.beside}" (${BESIDE.join(", ")})`);
     if (x.of !== undefined && !SIDES.includes(x.of)) throw new Error(`${what}: no side "${x.of}" it could be of (${SIDES.join(", ")})`);
     if (x.screen && !(x.screen.length === 2 && x.screen.every((v) => v >= 0 && v <= 1))) throw new Error(`${what}: "screen" is two numbers from 0 to 1`);
@@ -224,7 +227,7 @@ export function signProblems(s: Scene, claim: (fact: string) => string | null): 
   const taken = new Map<unknown, string>();
   const spans = s.file.signs.map((x) => ({ x, a: timeOf(x.from, s.beats), b: timeOf(x.to, s.beats) }));
   for (const { x, a, b } of spans) {
-    if (x.sign !== "question" && !x.facts?.length && !(x.assume ?? x.without_fact)?.trim()) say("error", x, `rests on nothing: name its "facts", or say in "assume" what is taken for granted`);
+    if (!STATES_NOTHING.includes(x.sign) && !x.facts?.length && !(x.assume ?? x.without_fact)?.trim()) say("error", x, `rests on nothing: name its "facts", or say in "assume" what is taken for granted`);
     if (["number", "source", "speech", "thought", "letter", "plan", "race"].includes(x.sign) && !x.facts?.length) say("error", x, `a ${x.sign} needs a fact`);
     if (x.way && !x.assume?.trim()) say("error", x, `say in "assume" what of its way no source gives`);
     for (const l of x.lines ?? []) if (!l.facts?.length) say("error", x, `the line "${l.words}" names no fact`);
