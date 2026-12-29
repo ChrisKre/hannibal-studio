@@ -31,7 +31,7 @@ The episode's visual reference, chosen only from style.md: stages and extents, t
 
 ### Then each beat
 
-For each beat in script order, as the brief's format says: stage and extent, camera from where to where and **why** (follow, reveal, compare; a move alone is never the beat), what happens in one sentence, layers on, units and people, time and weather with how sure, effects from the catalogue only, words on screen (never what the voice says at that moment), a **source tag for every element**, an optional sound cue, and `made_from`.
+For each beat in script order, as the brief's format says: stage and extent, camera from where to where and **why** (follow, reveal, compare; a move alone is never the beat; on the campaign map it [stands still](../../features/campaign-map/README.md#the-camera-stands-still)), what happens in one sentence, layers on, units and people, time and weather with how sure, effects from the catalogue only, words on screen (never what the voice says at that moment), a **source tag for every element**, an optional sound cue, and `made_from`.
 
 - An element that states something names facts, or is a `guess` or `reconstruction` said on screen, or `TEST` when invented for a draft. Fighting detail no source gives (arrows, who pushed whom) is an open question ([#145](https://github.com/ChrisKre/hannibal-studio/issues/145)): mark it red and name it in the pull request.
 - In a battle scene a count of blocks is never a number of men, only the ratio between the armies is right, and a fallen block is not a loss. On the campaign map 1 block is 1,000 men ([#502](https://github.com/ChrisKre/hannibal-studio/issues/502), not built). A falling number looks like deaths: say when men left or were sent home.

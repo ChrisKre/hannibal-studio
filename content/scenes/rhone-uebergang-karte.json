@@ -242,19 +242,10 @@
       "at": "was-noch-kommt",
       "seconds": 0,
       "look": [
-        150000,
-        410000
+        170000,
+        350000
       ],
       "width_km": 800
-    },
-    {
-      "at": "was-noch-kommt +1",
-      "seconds": 12,
-      "look": [
-        170000,
-        415000
-      ],
-      "width_km": 780
     },
     {
       "at": "titel",
@@ -266,58 +257,13 @@
       "width_km": 2400
     },
     {
-      "at": "der-schwur",
-      "seconds": 3,
-      "look": [
-        300000,
-        -360000
-      ],
-      "width_km": 1500
-    },
-    {
-      "at": "sagunt",
-      "seconds": 3,
-      "look": [
-        -363460,
-        -136745
-      ],
-      "width_km": 600
-    },
-    {
-      "at": "sagunt +7",
-      "seconds": 3,
-      "look": [
-        559468,
-        -420000
-      ],
-      "width_km": 600
-    },
-    {
       "at": "der-aufbruch",
       "seconds": 0,
       "look": [
-        -240000,
-        30000
+        -130000,
+        140000
       ],
       "width_km": 1000
-    },
-    {
-      "at": "der-aufbruch +8",
-      "seconds": 11,
-      "look": [
-        -150000,
-        90000
-      ],
-      "width_km": 1000
-    },
-    {
-      "at": "der-aufbruch +23.6",
-      "seconds": 13,
-      "look": [
-        -30000,
-        235000
-      ],
-      "width_km": 900
     },
     {
       "at": "der-fluss +2",
@@ -331,54 +277,27 @@
     {
       "at": "rom",
       "look": [
-        288400,
-        292700
+        170000,
+        350000
       ],
-      "width_km": 760
+      "width_km": 800
     },
     {
       "at": "zum-ersten-mal",
       "look": [
-        -20000,
-        235000
+        170000,
+        350000
       ],
-      "width_km": 420
-    },
-    {
-      "at": "zum-ersten-mal +0.5",
-      "seconds": 13,
-      "look": [
-        10000,
-        265000
-      ],
-      "width_km": 340
+      "width_km": 800
     },
     {
       "at": "die-brueder",
       "seconds": 0,
       "look": [
-        50000,
-        230000
+        170000,
+        350000
       ],
-      "width_km": 700
-    },
-    {
-      "at": "die-alpen-warten",
-      "seconds": 4,
-      "look": [
-        140000,
-        400000
-      ],
-      "width_km": 520
-    },
-    {
-      "at": "die-alpen-warten +5",
-      "seconds": 12,
-      "look": [
-        190000,
-        440000
-      ],
-      "width_km": 380
+      "width_km": 800
     }
   ],
   "groups": [
@@ -994,8 +913,8 @@
       "from": "was-noch-kommt +3",
       "to": "die-frage-der-folge",
       "on": [
-        200000,
-        500000
+        338000,
+        470000
       ],
       "facts": [
         "fifteen-days-over-the-alps"
@@ -1007,8 +926,8 @@
       "from": "was-noch-kommt +7",
       "to": "die-frage-der-folge",
       "on": [
-        300000,
-        430000
+        338000,
+        420000
       ],
       "facts": [
         "army-at-the-rhone"
@@ -1034,7 +953,7 @@
         "place": "carthage",
         "shift": [
           0,
-          70000
+          150000
         ]
       },
       "facts": [
@@ -1050,7 +969,7 @@
         "place": "saguntum",
         "shift": [
           0,
-          50000
+          130000
         ]
       },
       "facts": [
@@ -1066,7 +985,7 @@
         "place": "carthage",
         "shift": [
           0,
-          90000
+          170000
         ]
       },
       "facts": [

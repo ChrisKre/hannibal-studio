@@ -111,6 +111,17 @@ A city sits in the land: walls in the land's colours, fields, farmsteads and roa
 
 Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page as plain files.
 
+## The camera stands still
+
+![The three views of the Rhône film's map, and the one dive](evidence/still-camera.jpg)
+
+- **Two or three fixed views an episode.** Each is wide enough for everything that happens in it, and the same view comes back whenever the story does. The camera changes between them with a cut, at the start of a new part.
+- **One movement is left: the dive,** just before a close stage such as a battle or a crossing, to show where it lies.
+- **No slow push in, no flying to the place just named.** Light, a sign or a city that grows leads the eye there.
+- It costs little: men, banners and cities keep their share of the picture at any width. What gets smaller is the land itself.
+
+In the Rhône film the views are the whole west (2,400 km), Spain to the Alps (1,000 km) and the Rhône with the Alps and Italy (800 km). Before, its camera moved in 73 of 159 seconds; now in 3.
+
 ## Everything small has a job
 
 ![Gaul, Italy, New Carthage, Italy at night](evidence/life.jpg)
@@ -137,7 +148,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Tool | Tells | Today |
 |---|---|---|
 | **Where and when** | | |
-| Dive in and pull out | "Now it happens here"; "and meanwhile, elsewhere" | Partly: inside one map, not into a close stage |
+| Dive in and pull out | "Now it happens here", only [before a close stage](#the-camera-stands-still) | Partly: inside one map, not into a close stage |
 | Small map in the corner | Where this picture lies in the whole | No |
 | Name of a land | What this land is called | No |
 | Date plate | When we are, and that time jumps | Yes |

@@ -6,7 +6,7 @@ How a video is told. These are guidelines, to be corrected after each video.
 
 - Open with a question or a danger, not with a map of everything.
 - Show one new thing at a time, and let something change every few seconds.
-- Move the camera for a reason: to follow, to reveal, to compare.
+- Move the camera for a reason: to follow, to reveal, to compare. On the campaign map it [stands still](features/campaign-map/README.md#the-camera-stands-still).
 - Give numbers a picture. "One man in three" says more than a figure.
 - Let light and weather say what words need not. [The plan](history/plan.md#36-moods) lists the moods. Use one at a time, and let most of a video do without, or they wear out.
 - Say openly what nobody knows. The argument about the pass is a story in itself.
