@@ -164,7 +164,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
 | Arrow for a plan | What someone means to do | Yes |
 | Fleet with a wake | An army on the sea | Partly: ships, no wake |
-| Race against each other | Two want the same place, one is too late | No |
+| Race against each other | Two want the same place, one is too late | Yes |
 | Letter or envoys on the way | News travels, and it takes time | Yes |
 | **Who holds what** | | |
 | Spotlight | "Look at this power" | Yes |
@@ -243,6 +243,12 @@ In the map scene of the Rhône half, ten signs use all eight.
 - **The planned march:** a dashed line grows from the army to its goal, where a label waits. **Dashes are what somebody means to do, never what happened.** A march that happens is the army itself. In the Rhône film the line leads over the Alps while the narrator tells what the messengers said.
 - **Both need a fact, and must say what of their way is chosen,** because the sources rarely give the way itself. Their lines run behind the banners and look the same in every style; only the label follows the style.
 - **What is a guess:** the papyrus and its seal. Nobody says that this report was written.
+
+### The race
+
+![Scipio at the empty camp, Hannibal far up the Rhône, a line between them: 3 Tage Vorsprung](evidence/race.jpg)
+
+**A line stretches from the army behind to the one ahead, and a label says how far ahead it is in time.** It hangs on both armies and goes with them, however they march. The number must stand in a fact; how long the line is on the map is chosen, and the sign says so. In the Rhône film it shows why Scipio cannot follow.
 
 ### In the editor
 

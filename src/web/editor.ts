@@ -22,7 +22,7 @@ import { armyOf } from "../scene/army-hand.ts";
 import { arriving, beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
 import { shownFrom, shownSpans } from "../scene/shown.ts";
-import { onGroup } from "../scene/signs.ts";
+import { groupsOf } from "../scene/signs.ts";
 import { button, el, minutes } from "./dom.ts";
 import { mountChanges } from "./editor-changes.ts";
 import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
@@ -572,7 +572,7 @@ export async function main(): Promise<void> {
   const canMove = (target: string) => {
     if (!MOVABLE.test(target)) return false;
     const sign = target.startsWith("signs/") ? scene.file.signs.find((x) => `signs/${x.id}` === target) : undefined;
-    return !(onGroup(sign?.on) || sign?.way);
+    return !(sign && (groupsOf(sign).length || sign.way));
   };
   const showInspector = () => {
     const o = all.find((x) => x.target === selected);
@@ -594,8 +594,8 @@ export async function main(): Promise<void> {
       const x = scene.file.signs.find((q) => q.id === o.id)!;
       if (x.number !== undefined) rows.push(["Zahl, aus dem Fakt", x.number.toLocaleString("de-DE")]);
       if (x.source) rows.push(["Wer es sagt", x.source]);
-      const g = onGroup(x.on);
-      if (g) rows.push(["Hängt an", nameOf(`groups/${g}`)]);
+      const on = groupsOf(x);
+      if (on.length) rows.push([x.between ? "Zwischen" : "Hängt an", on.map((g) => nameOf(`groups/${g}`)).join(" und ")]);
       if (x.way) rows.push(["Weg", `über ${x.way.length} Punkte. Willst du ihn anders, schreib dem Agenten eine Notiz`]);
     }
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);

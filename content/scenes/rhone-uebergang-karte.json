@@ -1,42 +1,16 @@
 {
   "format": 1,
-  "title": "Über die Rhône (Pilot): die Karte des Feldzugs — Animatic zum Storyboard v3",
-  "script": "rhone-uebergang",
+  "title": "Über die Rhône: die Karte des Feldzugs",
+  "script": "rhone-uebergang-b",
   "stage": "campaign",
   "status": "draft",
   "timing": {
     "words_per_minute": 130,
     "pause": 0.6,
     "tail": 1.5,
-    "how": "The same timing as the scene rhone-uebergang, so both share the script's clock; this one is on screen only in its `on_screen` spans and rhone-uebergang the rest."
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-b.json) plus a pause of 0.6 s; the beats with a `pace` in the script keep that length. All four Rhône scenes share this clock."
   },
-  "on_screen": [
-    {
-      "from": "was-noch-kommt",
-      "to": "die-frage-der-folge",
-      "why": "A look ahead from the cold open: the Alps beyond the river, on the campaign map."
-    },
-    {
-      "from": "titel",
-      "to": "der-fluss +5",
-      "why": "The title, then the recap of how Hannibal came to the Rhône (oath, Saguntum, the march), on the campaign map, diving to the river."
-    },
-    {
-      "from": "rom",
-      "to": "rom.end",
-      "why": "Scipio's fleet along the coast from Pisa and his landing, on the campaign map: he thinks Hannibal far away while Hannibal's army stands in the same picture."
-    },
-    {
-      "from": "zum-ersten-mal",
-      "to": "zum-ersten-mal.end",
-      "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône, on the campaign map: the first armed Gallic people stands at the river."
-    },
-    {
-      "from": "die-brueder",
-      "to": "die-alpen-warten +30",
-      "why": "The brothers part at the mouth; then Hannibal marches up the Rhône towards the Alps: the episode ends on the campaign map."
-    }
-  ],
   "places": {
     "crossing": {
       "at": [
@@ -110,136 +84,9 @@
     }
   },
   "near": [],
-  "time": [
-    {
-      "at": "der-fluss",
-      "light": "evening",
-      "hour": "Ankunft, Stunde unbekannt",
-      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
-    }
-  ],
-  "realms": [
-    {
-      "at": "titel",
-      "seconds": 1.5,
-      "year": 218
-    },
-    {
-      "at": "der-fluss",
-      "seconds": 1.2,
-      "year": 218
-    }
-  ],
-  "cities": [
-    {
-      "at": "was-noch-kommt",
-      "seconds": 0,
-      "show": {
-        "*": "hidden"
-      }
-    },
-    {
-      "at": "titel",
-      "seconds": 0,
-      "show": {
-        "rome": "named",
-        "carthage": "named"
-      }
-    },
-    {
-      "at": "der-schwur",
-      "seconds": 2,
-      "show": {
-        "rome": "visible"
-      }
-    },
-    {
-      "at": "sagunt",
-      "seconds": 2,
-      "show": {
-        "saguntum": "large"
-      }
-    },
-    {
-      "at": "sagunt +7",
-      "seconds": 2,
-      "show": {
-        "saguntum": "named",
-        "carthage": "lit"
-      }
-    },
-    {
-      "at": "der-aufbruch",
-      "seconds": 0,
-      "show": {
-        "carthage": "named"
-      }
-    },
-    {
-      "at": "der-aufbruch +23.6",
-      "seconds": 3,
-      "show": {
-        "massalia": "visible"
-      }
-    },
-    {
-      "at": "rom",
-      "seconds": 0,
-      "show": {
-        "rome": "named",
-        "massalia": "named"
-      }
-    },
-    {
-      "at": "zum-ersten-mal",
-      "seconds": 0,
-      "show": {
-        "massalia": "visible"
-      }
-    },
-    {
-      "at": "die-brueder",
-      "seconds": 0,
-      "show": {
-        "massalia": "named"
-      }
-    },
-    {
-      "at": "die-alpen-warten",
-      "seconds": 3,
-      "show": {
-        "*": "hidden"
-      }
-    }
-  ],
-  "troops": [
-    {
-      "at": "auf-dem-fluss",
-      "look": "men"
-    }
-  ],
-  "spotlights": [
-    {
-      "on": [
-        "rome"
-      ],
-      "from": "rom",
-      "to": "rom +3",
-      "seconds": 0.8
-    },
-    {
-      "on": [
-        "rome",
-        "carthage"
-      ],
-      "from": "sagunt +9",
-      "to": "der-aufbruch",
-      "seconds": 1
-    }
-  ],
   "camera": [
     {
-      "at": "was-noch-kommt",
+      "at": "die-berge",
       "seconds": 0,
       "look": [
         170000,
@@ -266,8 +113,8 @@
       "width_km": 1000
     },
     {
-      "at": "der-fluss +2",
-      "seconds": 3,
+      "at": "der-fluss +1.66",
+      "seconds": 1.88,
       "look": [
         60000,
         300000
@@ -333,7 +180,7 @@
       },
       "keys": [
         {
-          "at": "was-noch-kommt",
+          "at": "die-berge",
           "line": [
             [
               50114,
@@ -347,8 +194,8 @@
           "alpha": 0
         },
         {
-          "at": "was-noch-kommt +0.3",
-          "seconds": 0.8,
+          "at": "die-berge +0.13",
+          "seconds": 0.27,
           "alpha": 1
         },
         {
@@ -395,13 +242,13 @@
           ]
         },
         {
-          "at": "die-alpen-warten +0.3",
-          "seconds": 0.8,
+          "at": "die-alpen-warten +0.31",
+          "seconds": 0.55,
           "alpha": 1
         },
         {
-          "at": "die-alpen-warten +1",
-          "seconds": 13,
+          "at": "die-alpen-warten +1.03",
+          "seconds": 8.95,
           "line": [
             [
               50114,
@@ -416,7 +263,7 @@
       ],
       "men": [
         {
-          "at": "was-noch-kommt",
+          "at": "die-berge",
           "foot": 38000,
           "horse": 8000,
           "elephants": true,
@@ -426,19 +273,7 @@
           ]
         },
         {
-          "at": "was-noch-kommt +4",
-          "seconds": 10,
-          "foot": 20000,
-          "horse": 6000,
-          "elephants": true,
-          "facts": [
-            "army-reaches-italy",
-            "army-at-the-rhone"
-          ],
-          "assume": "The blocks fall behind one after another on the way through the mountains; Polybius gives only the numbers at the river and in Italy."
-        },
-        {
-          "at": "titel",
+          "at": "der-aufbruch",
           "foot": 90000,
           "horse": 12000,
           "facts": [
@@ -446,7 +281,7 @@
           ]
         },
         {
-          "at": "der-aufbruch +18.9",
+          "at": "die-zahl +0.5",
           "seconds": 3,
           "foot": 50000,
           "horse": 9000,
@@ -480,7 +315,7 @@
         },
         {
           "at": "der-fluss +3",
-          "seconds": 2,
+          "seconds": 1.25,
           "foot": 38000,
           "horse": 8000,
           "elephants": true,
@@ -493,13 +328,13 @@
       ],
       "afloat": [
         {
-          "from": "was-noch-kommt",
-          "to": "was-noch-kommt.end",
+          "from": "die-berge",
+          "to": "die-berge.end",
           "why": "On its way over the mountains the middle of the army passes over rivers; at this scale a river is no obstacle."
         },
         {
           "from": "der-aufbruch +4.8",
-          "to": "der-fluss +2.8",
+          "to": "der-fluss +2.32",
           "why": "On the march the middle of the army passes over the Ebro and smaller rivers; how it crossed them is not shown."
         }
       ]
@@ -539,13 +374,13 @@
           "facing": 290
         },
         {
-          "at": "rom +0.6",
-          "seconds": 0.6,
+          "at": "rom +0.86",
+          "seconds": 0.58,
           "alpha": 1
         },
         {
-          "at": "rom +0.8",
-          "seconds": 3,
+          "at": "rom +1.14",
+          "seconds": 2.92,
           "line": [
             {
               "place": "pisae",
@@ -565,12 +400,12 @@
           "facing": 260
         },
         {
-          "at": "rom +3.2",
-          "seconds": 0.6,
+          "at": "rom +4.57",
+          "seconds": 0.58,
           "alpha": 0
         },
         {
-          "at": "rom +3.9",
+          "at": "rom +5.57",
           "seconds": 0,
           "line": [
             {
@@ -591,13 +426,13 @@
           "facing": 280
         },
         {
-          "at": "rom +4",
-          "seconds": 0.6,
+          "at": "rom +5.72",
+          "seconds": 0.58,
           "alpha": 1
         },
         {
-          "at": "rom +4",
-          "seconds": 2.5,
+          "at": "rom +5.72",
+          "seconds": 2.43,
           "line": [
             {
               "place": "mouth",
@@ -656,8 +491,8 @@
           "alpha": 0
         },
         {
-          "at": "zum-ersten-mal +7",
-          "seconds": 0.8,
+          "at": "zum-ersten-mal +3.78",
+          "seconds": 0.33,
           "alpha": 1
         },
         {
@@ -703,7 +538,7 @@
           "alpha": 0
         },
         {
-          "at": "der-schwur +1",
+          "at": "der-schwur +1.87",
           "seconds": 1,
           "alpha": 1
         },
@@ -741,13 +576,13 @@
           "alpha": 0
         },
         {
-          "at": "sagunt +7",
-          "seconds": 0.8,
+          "at": "sagunt +11.04",
+          "seconds": 0.78,
           "alpha": 1
         },
         {
-          "at": "sagunt +8",
-          "seconds": 6,
+          "at": "sagunt +12.62",
+          "seconds": 5.83,
           "line": [
             [
               541000,
@@ -809,13 +644,13 @@
           "facing": 250
         },
         {
-          "at": "die-brueder +4",
-          "seconds": 0.8,
+          "at": "die-brueder +4.79",
+          "seconds": 0.64,
           "alpha": 1
         },
         {
-          "at": "die-brueder +4.5",
-          "seconds": 9,
+          "at": "die-brueder +5.39",
+          "seconds": 7.19,
           "line": [
             {
               "place": "mouth",
@@ -835,7 +670,7 @@
         },
         {
           "at": "die-alpen-warten",
-          "seconds": 0.8,
+          "seconds": 0.55,
           "alpha": 0
         }
       ]
@@ -874,13 +709,13 @@
           "facing": 100
         },
         {
-          "at": "die-brueder +7.5",
-          "seconds": 0.8,
+          "at": "die-brueder +8.99",
+          "seconds": 0.64,
           "alpha": 1
         },
         {
-          "at": "die-brueder +8",
-          "seconds": 6,
+          "at": "die-brueder +9.58",
+          "seconds": 5.36,
           "line": [
             {
               "place": "mouth",
@@ -900,7 +735,7 @@
         },
         {
           "at": "die-alpen-warten",
-          "seconds": 0.8,
+          "seconds": 0.55,
           "alpha": 0
         }
       ]
@@ -953,13 +788,60 @@
           "alpha": 0
         },
         {
-          "at": "rom +6",
-          "seconds": 0.6,
+          "at": "rom +8.58",
+          "seconds": 0.58,
           "alpha": 1
         },
         {
           "at": "rom.end",
           "seconds": 0,
+          "alpha": 0
+        }
+      ]
+    },
+    {
+      "id": "heer-spanien",
+      "element": "counter.foot",
+      "side": "carthage",
+      "for": "carthaginian-army",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-elects-hannibal"
+      ],
+      "note": "The army in Iberia that elects Hannibal. Where it stood then is not handed down; drawn inland from New Carthage.",
+      "men": [
+        {
+          "at": "der-feldherr",
+          "unknown": true,
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "at": "der-feldherr",
+          "line": [
+            [
+              -440000,
+              -250000
+            ],
+            [
+              -440000,
+              -250000
+            ]
+          ],
+          "alpha": 0
+        },
+        {
+          "at": "der-feldherr +0.44",
+          "seconds": 0.8,
+          "alpha": 1
+        },
+        {
+          "at": "sagunt +0.32",
+          "seconds": 0.6,
           "alpha": 0
         }
       ]
@@ -980,8 +862,8 @@
     {
       "text": "8 Monate Belagerung",
       "kind": "label",
-      "from": "sagunt +2",
-      "to": "sagunt +7",
+      "from": "sagunt +3.15",
+      "to": "sagunt +11.04",
       "on": {
         "place": "saguntum",
         "shift": [
@@ -996,7 +878,7 @@
     {
       "text": "Frieden oder Krieg",
       "kind": "label",
-      "from": "sagunt +9",
+      "from": "sagunt +14.2",
       "to": "sagunt.end",
       "on": {
         "place": "carthage",
@@ -1036,8 +918,8 @@
     {
       "text": "50.000 zu Fuß · 9.000 Reiter",
       "kind": "label",
-      "from": "der-aufbruch +21",
-      "to": "der-aufbruch +28",
+      "from": "die-zahl +2.5",
+      "to": "die-zahl +19",
       "on": [
         40000,
         20000
@@ -1049,8 +931,8 @@
     {
       "text": "Rhodanus",
       "kind": "label",
-      "from": "der-fluss +2",
-      "to": "der-fluss +5",
+      "from": "der-fluss +1.66",
+      "to": "der-fluss +4.14",
       "on": {
         "place": "crossing",
         "shift": [
@@ -1063,8 +945,8 @@
     {
       "text": "Pisae",
       "kind": "label",
-      "from": "rom +0.3",
-      "to": "rom +6.5",
+      "from": "rom +0.43",
+      "to": "rom +9.29",
       "on": {
         "place": "pisae",
         "shift": [
@@ -1077,7 +959,197 @@
       ]
     }
   ],
+  "on_screen": [
+    {
+      "from": "die-berge",
+      "to": "die-frage-der-folge",
+      "why": "A look ahead from the cold open: the Alps beyond the river, on the campaign map."
+    },
+    {
+      "from": "titel",
+      "to": "der-fluss +4.14",
+      "why": "The title, then how Hannibal came to the Rhône (oath, command, Saguntum, the march), diving to the river."
+    },
+    {
+      "from": "rom",
+      "to": "rom.end",
+      "why": "Scipio's fleet along the coast from Pisa and his landing: he thinks Hannibal far away while Hannibal's army stands in the same picture."
+    },
+    {
+      "from": "zum-ersten-mal",
+      "to": "zum-ersten-mal.end",
+      "why": "Hannibal's way through Gaul from the Pyrenees to the Rhône: gifts and fear opened it until this river."
+    },
+    {
+      "from": "die-brueder",
+      "to": "die-alpen-warten +30",
+      "why": "The brothers part at the mouth; then Hannibal marches up the Rhône towards the Alps: the half ends on the campaign map."
+    }
+  ],
+  "time": [
+    {
+      "at": "der-fluss",
+      "light": "evening",
+      "hour": "Ankunft, Stunde unbekannt",
+      "assume": "No source gives the hour. Evening is the theme's default rung, which claims nothing (docs/style.md#light)."
+    }
+  ],
+  "realms": [
+    {
+      "at": "titel",
+      "seconds": 1.28,
+      "year": 218
+    },
+    {
+      "at": "der-fluss",
+      "seconds": 0.75,
+      "year": 218
+    }
+  ],
+  "cities": [
+    {
+      "at": "die-berge",
+      "seconds": 0,
+      "show": {
+        "*": "hidden"
+      }
+    },
+    {
+      "at": "titel",
+      "seconds": 0,
+      "show": {
+        "rome": "named",
+        "carthage": "named"
+      }
+    },
+    {
+      "at": "der-schwur",
+      "seconds": 2,
+      "show": {
+        "rome": "visible"
+      }
+    },
+    {
+      "at": "sagunt",
+      "seconds": 1.94,
+      "show": {
+        "saguntum": "large"
+      }
+    },
+    {
+      "at": "sagunt +11.04",
+      "seconds": 1.94,
+      "show": {
+        "saguntum": "named",
+        "carthage": "lit"
+      }
+    },
+    {
+      "at": "der-aufbruch",
+      "seconds": 0,
+      "show": {
+        "carthage": "named"
+      }
+    },
+    {
+      "at": "die-zahl +11.5",
+      "seconds": 3,
+      "show": {
+        "massalia": "visible"
+      }
+    },
+    {
+      "at": "rom",
+      "seconds": 0,
+      "show": {
+        "rome": "named",
+        "massalia": "named"
+      }
+    },
+    {
+      "at": "zum-ersten-mal",
+      "seconds": 0,
+      "show": {
+        "massalia": "visible"
+      }
+    },
+    {
+      "at": "die-brueder",
+      "seconds": 0,
+      "show": {
+        "massalia": "named"
+      }
+    },
+    {
+      "at": "die-alpen-warten",
+      "seconds": 2.07,
+      "show": {
+        "*": "hidden"
+      }
+    }
+  ],
+  "troops": [
+    {
+      "at": "auf-dem-fluss",
+      "look": "men"
+    }
+  ],
+  "spotlights": [
+    {
+      "on": [
+        "carthage"
+      ],
+      "from": "der-feldherr +6.67",
+      "to": "der-feldherr.end",
+      "seconds": 0.6
+    },
+    {
+      "on": [
+        "rome",
+        "carthage"
+      ],
+      "from": "sagunt +14.2",
+      "to": "der-aufbruch",
+      "seconds": 0.97
+    },
+    {
+      "on": [
+        "rome"
+      ],
+      "from": "rom",
+      "to": "rom +4.29",
+      "seconds": 0.78
+    }
+  ],
   "highlights": [
+    {
+      "points": [
+        [
+          50114,
+          372000
+        ],
+        [
+          88000,
+          420000
+        ],
+        [
+          150000,
+          440000
+        ],
+        [
+          196000,
+          452000
+        ],
+        [
+          236000,
+          460000
+        ]
+      ],
+      "from": "die-berge +0.4",
+      "to": "die-berge.end",
+      "seconds": 3.6,
+      "why": "The way over the Alps, drawn by the studio: which pass is disputed. It claims only: over the mountains (fact fifteen-days-over-the-alps)."
+    },
     {
       "points": [
         [
@@ -1109,19 +1181,19 @@
           305948
         ]
       ],
-      "from": "zum-ersten-mal +0.5",
+      "from": "zum-ersten-mal +0.27",
       "to": "zum-ersten-mal.end",
-      "seconds": 6,
+      "seconds": 2.51,
       "why": "Hannibal's way from the Pyrenees to the Rhône, drawn by the studio along today's coast past Ruscino, Narbo and Nemausus to the reckoned crossing (fact rhone-crossing-place). No source in the library gives the road; the line only says 'from there to here'."
     }
   ],
   "flashes": [
     {
-      "at": "sagunt +1.5",
+      "at": "sagunt +2.37",
       "on": {
         "place": "saguntum"
       },
-      "seconds": 2.5,
+      "seconds": 2.43,
       "facts": [
         "saguntum-taken-eighth-month"
       ]
@@ -1130,18 +1202,18 @@
   "sounds": [
     {
       "sound": "wind-open",
-      "at": "was-noch-kommt",
+      "at": "die-berge",
       "until": "die-alpen-warten.end",
       "gain": -30
     },
     {
       "sound": "impact-low",
-      "at": "sagunt +1.5",
+      "at": "sagunt +2.37",
       "gain": -14
     },
     {
       "sound": "fire-crackle",
-      "at": "der-schwur +1",
+      "at": "der-schwur +1.87",
       "until": "der-schwur.end",
       "gain": -26
     }
@@ -1151,28 +1223,20 @@
       "id": "ueber-die-alpen",
       "do": "march",
       "group": "heer",
-      "from": "was-noch-kommt +1",
-      "to": "was-noch-kommt.end",
+      "from": "die-berge +0.27",
+      "to": "die-berge.end",
       "start": [
         50114,
         372000
       ],
       "via": [
         [
-          88000,
-          420000
+          66000,
+          392000
         ],
         [
-          150000,
-          440000
-        ],
-        [
-          196000,
-          452000
-        ],
-        [
-          236000,
-          460000
+          84000,
+          415000
         ]
       ],
       "assume": "Which pass is disputed; the way is chosen, as in the line drawn over it."
@@ -1217,7 +1281,7 @@
       "id": "zur-rhone",
       "do": "march",
       "group": "heer",
-      "from": "der-aufbruch +23.6",
+      "from": "die-zahl +4.5",
       "to": "der-fluss +2.8",
       "start": [
         -103000,
@@ -1266,8 +1330,8 @@
     {
       "id": "tage-in-den-alpen",
       "sign": "number",
-      "from": "was-noch-kommt +2.9",
-      "to": "was-noch-kommt +6.4",
+      "from": "die-berge +3.19",
+      "to": "die-berge.end",
       "number": 15,
       "words": "Tage, bis die Alpen ihn freigeben",
       "screen": [
@@ -1279,24 +1343,9 @@
       ]
     },
     {
-      "id": "verluste",
-      "sign": "source",
-      "from": "was-noch-kommt +6.6",
-      "to": "was-noch-kommt +11.8",
-      "on": [
-        236000,
-        460000
-      ],
-      "words": "Fast jeder Zweite übersteht die Pässe nicht.",
-      "source": "Polybios",
-      "facts": [
-        "army-at-the-rhone"
-      ]
-    },
-    {
       "id": "schwur",
       "sign": "speech",
-      "from": "der-schwur +5",
+      "from": "der-schwur +17.42",
       "to": "der-schwur.end",
       "on": {
         "group": "flamme"
@@ -1308,10 +1357,39 @@
       ]
     },
     {
+      "id": "feldherr",
+      "sign": "intro",
+      "from": "der-feldherr +4.21",
+      "to": "der-feldherr +7.84",
+      "screen": [
+        0.2,
+        0.3
+      ],
+      "words": "Hannibal",
+      "lines": [
+        {
+          "words": "Nachfolger Hasdrubals",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        },
+        {
+          "words": "Feldherr in Spanien",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        }
+      ],
+      "facts": [
+        "army-elects-hannibal"
+      ],
+      "of": "carthage"
+    },
+    {
       "id": "scipio",
       "sign": "intro",
-      "from": "rom +0.9",
-      "to": "rom +6.4",
+      "from": "rom +6.46",
+      "to": "rom +11.16",
       "screen": [
         0.8,
         0.22
@@ -1345,7 +1423,7 @@
     {
       "id": "irrtum",
       "sign": "thought",
-      "from": "rom +7",
+      "from": "rom +11.31",
       "to": "rom.end",
       "on": {
         "group": "scipio"
@@ -1360,8 +1438,8 @@
     {
       "id": "gallien",
       "sign": "region",
-      "from": "zum-ersten-mal +0.4",
-      "to": "zum-ersten-mal +6.6",
+      "from": "zum-ersten-mal +0.22",
+      "to": "zum-ersten-mal +3.57",
       "on": [
         -10000,
         470000
@@ -1372,7 +1450,7 @@
     {
       "id": "volcae",
       "sign": "word",
-      "from": "zum-ersten-mal +7.4",
+      "from": "zum-ersten-mal +4",
       "to": "zum-ersten-mal.end",
       "on": {
         "group": "volcae"
@@ -1387,8 +1465,8 @@
     {
       "id": "gnaeus",
       "sign": "word",
-      "from": "die-brueder +7",
-      "to": "die-brueder +10.5",
+      "from": "die-brueder +8.39",
+      "to": "die-brueder +12.58",
       "on": {
         "group": "schiffe-west"
       },
@@ -1402,7 +1480,7 @@
     {
       "id": "publius",
       "sign": "word",
-      "from": "die-brueder +10.8",
+      "from": "die-brueder +12.94",
       "to": "die-brueder.end",
       "on": {
         "group": "schiffe-ost"
@@ -1418,8 +1496,8 @@
     {
       "id": "weg-ueber-die-berge",
       "sign": "plan",
-      "from": "die-alpen-warten +5.2",
-      "to": "die-alpen-warten +12.2",
+      "from": "die-alpen-warten +6.3",
+      "to": "die-alpen-warten +10.35",
       "way": [
         [
           50114,
@@ -1443,17 +1521,17 @@
         ]
       ],
       "of": "carthage",
-      "words": "Schwer, aber nicht unmöglich",
+      "words": "Hier hinüber?",
       "facts": [
         "pass-hard-not-impossible"
       ],
-      "assume": "Which pass is disputed; the way is the one the army takes in the look ahead (was-noch-kommt), chosen."
+      "assume": "Which pass is disputed; the way is the one the army takes in the look ahead (die-berge), chosen."
     },
     {
       "id": "die-frage",
       "sign": "question",
-      "from": "die-alpen-warten +12.4",
-      "to": "die-alpen-warten.end +1.4",
+      "from": "die-alpen-warten +12.8",
+      "to": "die-alpen-warten.end +2.1",
       "words": "Halten ihn die Alpen auf?",
       "screen": [
         0.5,
