@@ -20,7 +20,7 @@ Three layers, and each may use only what is below it:
 
 ## The collection of effects
 
-An effect is a folder in `src/kits/`. The engine knows none by name: the scene format, the checks, the evidence lens, the canvases and the editor's list all walk one list.
+An effect is a folder in `src/kits/`. The engine knows none by name: the scene format, the checks, the evidence lens, the canvases and the editor's lists, timeline and names all walk one list.
 
 | File | What it holds |
 |---|---|

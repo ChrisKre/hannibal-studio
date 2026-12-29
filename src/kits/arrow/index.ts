@@ -19,6 +19,7 @@ export interface ArrowNow {
 export const arrow: Kit<Arrow, ArrowNow> = {
   list: "arrows",
   name: "Pfeil",
+  names: "Pfeile",
   element: { id: "arrow.move", family: "line", what: "An arched arrow that grows from a start to an end: where a body goes", stands_for: "A movement the sources give; the path drawn is a gesture, not a road", count_means: "none", sides: "any", params: [{ name: "grow", range: [0.5, 5], what: "Seconds to grow" }], verbs: ["grow"], layer: "effects", scale: "fixed width in units", status: "draft", version: 1, look: "docs/style.md" },
   times: ["at"],
   places: (x) => [x.from, x.to],

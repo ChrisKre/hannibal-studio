@@ -15,6 +15,7 @@
 
 import type { Battle, BattleStep, BattleUnit } from "../scene/battle.ts";
 import { place, resolve, type RouteFile, type SceneFile, type Script, timeOf, whoAndWhat, type BeatTime, beatTimes, type Pair, type Pos } from "../scene/model.ts";
+import { KITS } from "../kits/index.ts";
 
 export type Who = "owner" | "agent";
 export const WHO: readonly Who[] = ["owner", "agent"];
@@ -522,7 +523,7 @@ export interface Applied {
 }
 
 /** The lists a scene file may leave out until it needs them. */
-const OPTIONAL_LISTS = ["signs", "intents", "time", "moods", "falls", "flashes", "smoke", "arrows", "fights", "volleys", "battles", "highlights", "realms", "grows", "spotlights", "cities", "troops", "on_screen", "near", "sounds"];
+const OPTIONAL_LISTS = ["signs", "intents", "time", "moods", "falls", "fights", "battles", ...KITS.map((k) => k.list), "realms", "grows", "spotlights", "cities", "troops", "on_screen", "near", "sounds"];
 
 /** The operation itself, on working copies. */
 function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: Context, beats: BeatTime[], notes: string[]): void {

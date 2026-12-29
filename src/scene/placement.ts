@@ -22,6 +22,7 @@ import { mainStem } from "../map/upriver.ts";
 import { held, TILT } from "./block-ground.ts";
 import { loadScene } from "./command.ts";
 import { momentOf, type Pair, type View } from "./model.ts";
+import { KIT_ELEMENTS } from "../kits/index.ts";
 
 export interface Placement {
   at: string;
@@ -311,7 +312,7 @@ export function placeBrief(root: string, brief: BriefLike): { beat: string; view
     // Two entries on one spot: closer than a counter's footprint at this camera. Smoke, flashes and fire mark a
     // place on purpose, so they may sit on what they mark.
     if (view) {
-      const solid = entries.filter((e) => !["smoke", "flash", "fire", "blaze", "camp"].includes(e.element));
+      const solid = entries.filter((e) => !["fire", "blaze", "camp"].includes(e.element) && !KIT_ELEMENTS.some((k) => k.id === e.element));
       for (let i = 0; i < solid.length; i++)
         for (let j = i + 1; j < solid.length; j++) {
           const d = Math.min(...solid[i]!.points.flatMap((p) => solid[j]!.points.map((q) => Math.hypot(p[0] - q[0], p[1] - q[1]))));

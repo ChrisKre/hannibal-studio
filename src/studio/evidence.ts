@@ -4,9 +4,10 @@
  * for the why; it never writes a citation itself. Pure: the check (src/check/content.ts) and the editor page share it.
  */
 import type { SceneFile } from "../scene/model.ts";
+import { KITS } from "../kits/index.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
-export const STATING = ["groups", "texts", "signs", "arrows", "flashes", "smoke", "fights", "volleys", "battles", "intents"] as const;
+export const STATING = ["groups", "texts", "signs", "fights", "battles", "intents", ...KITS.map((k) => k.list)] as const;
 
 type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string; sign?: string };
 
