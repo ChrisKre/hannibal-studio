@@ -654,9 +654,11 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lo
   const notes: string[] = [];
   // What the owner's hand touches, found before the operation moves it in its list.
   const touched: unknown = who === "owner" && opts.lockOwner !== false && ["move", "retime", "set"].includes(op.op) ? getAt(g, thingOf(pathOf(g, (op as MoveOp).target))) : undefined;
+  // A field of the scene itself (its style of signs) locks nothing: a lock there would be one on everything.
+  const whole = touched === g;
   try {
     run(work, g, op, who, ctx, beats, notes);
-    if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, touched);
+    if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, whole ? undefined : touched);
   } catch (e) {
     throw e instanceof Refused ? e : new Refused(`${op.op}: ${(e as Error).message}`);
   }

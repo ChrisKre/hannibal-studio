@@ -3,6 +3,7 @@
  * scene file's list `signs` says what a sign is, its words, its place and its facts; how it looks is one named style
  * (`signs` in data/block-style.json), drawn by src/web/signs.ts. Exact format: docs/features/campaign-map/formats.md.
  */
+import style from "../../data/block-style.json" with { type: "json" };
 import { type Side, SIDES } from "./elements.ts";
 import { type BeatTime, type Lockable, type Pair, type Pos, type Scene, groupAt, place, timeOf } from "./model.ts";
 
@@ -60,6 +61,8 @@ export const onGroup = (on: Sign["on"]): string | null => (on && typeof on === "
 
 /** Refuses a sign that cannot be read. */
 export function checkSigns(s: Scene): void {
+  const own = s.file.sign_style;
+  if (own !== undefined && !Object.hasOwn(style.signs.styles, own)) throw new Error(`"sign_style": no style "${own}" for signs (${Object.keys(style.signs.styles).join(", ")})`);
   const seen = new Set<string>();
   for (const [i, x] of s.file.signs.entries()) {
     if (!/^[\w-]+$/.test(x.id ?? "")) throw new Error(`sign ${i}: needs an "id" of letters, digits and dashes`);

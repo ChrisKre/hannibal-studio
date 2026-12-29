@@ -90,11 +90,9 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring, spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
 
-### Question for the owner
+### Smaller proposals
 
-**What may a speech bubble say?** *Recommended:* only what a source reports, in German; quotation marks only for direct speech in the source; the source's name small under the bubble; a reported belief as a thought cloud. The signs in the Rhône film follow this until he decides.
-
-Our proposals on the page, not decided: one thing moves at a time (the camera [stands still](README.md#the-camera-stands-still) already); words stand at the place, not in a sidebar, unless three or more things are compared; at most six words on a label and twenty on a card, never the narrator's sentence; panels keep fixed corners; an episode takes about eight tools.
+Not decided: one thing moves at a time (the camera [stands still](README.md#the-camera-stands-still) already); words stand at the place, not in a sidebar, unless three or more things are compared; at most six words on a label and twenty on a card, never the narrator's sentence; panels keep fixed corners; an episode takes about eight tools.
 
 **Not wanted:** funny invented lines, arrows for movements no fact gives, swords at places no source names.
 
