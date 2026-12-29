@@ -1,0 +1,23 @@
+{
+  "title": "A great fire burns in Rome",
+  "facts": [
+    "livy-fire-in-rome-213"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "rome",
+    "sure": "stated",
+    "from": [
+      "livy-fire-in-rome-213"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  }
+}

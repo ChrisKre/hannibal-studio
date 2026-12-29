@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says that in one summer the consul in Bruttium took Clampetia by force, while Consentia, Pandosia and other lesser towns came under Roman rule of their own will",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-29-38",
+      "words": "eadem aestate in Bruttiis Clampetia a consule vi capta"
+    },
+    {
+      "source": "livy-latin-29-38",
+      "words": "Consentia et Pandosia et ignobiles aliae civitates voluntate in dicionem venerunt"
+    }
+  ],
+  "when": "about 204 BC",
+  "hook": "One town in Bruttium has to be stormed, others give themselves up",
+  "status": "compared",
+  "disputed_by": [
+    "livy-last-towns-in-bruttium"
+  ],
+  "compared": {
+    "hash": "15229c27fb3750aef359c1963e4d845850b2fbff35557fcaaa67492df30cb7fe"
+  }
+}

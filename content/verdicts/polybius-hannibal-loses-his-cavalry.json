@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-hannibal-loses-his-cavalry",
+  "hash": "303e2748537d33a593557483a4cded28e7be00cfd15a9d7ee0fe31376c743465",
+  "verdict": "supported",
+  "reason": "Polybius 15.12 has Laelius rout the Carthaginian cavalry at the moment of the elephants' stampede and pursue it together with Masinissa.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

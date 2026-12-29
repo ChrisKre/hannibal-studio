@@ -8,6 +8,9 @@
   ],
   "hook": "Marcellus may not have won at Nola, but neither did Hannibal",
   "status": "compared",
+  "disputed_by": [
+    "livy-nola-second-year"
+  ],
   "compared": {
     "hash": "a116a1604aa9d96d195ff6ce5689030077e492a7ccc8451ff0082fef2a21b4ec"
   }

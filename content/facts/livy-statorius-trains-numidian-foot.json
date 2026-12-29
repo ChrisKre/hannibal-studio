@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the centurion Quintus Statorius stayed with Syphax, enrolled young Numidians as foot soldiers and taught them almost in the Roman manner to follow standards and keep their ranks; before long the king trusted his foot as much as his horse and beat the Carthaginians in a regular battle on level ground",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-48",
+      "words": "Q. Statorio nomen fuit, qui ad regem remansit"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "Statorius ex multa iuventute regi pedites conscripsit"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "proxime morem Romanum instruendo et decurrendo signa sequi et servare ordines docuit"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "ut brevi rex non equiti magis fideret quam pediti"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "iusto proelio Carthaginiensem hostem superaret"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "A Roman centurion builds an African king an infantry",
+  "status": "compared",
+  "compared": {
+    "hash": "52754de9319282f8c3d72e685bfbdbaef9b973d0b1842c4a4df5e5544b1d8a6f"
+  }
+}

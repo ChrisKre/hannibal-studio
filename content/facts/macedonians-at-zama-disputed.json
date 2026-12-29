@@ -1,0 +1,26 @@
+{
+  "claim": "Livy puts a legion of Macedonians into Hannibal's second line, and says a Roman later told the Senate that King Philip had sent four thousand Macedonians and money to Africa; Polybius names only Libyans and Carthaginians in that line",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-30-33",
+      "words": "in secunda acie Carthaginienses Afrosque et Macedonum legionem"
+    },
+    {
+      "source": "livy-latin-30-42",
+      "words": "cum quattuor milibus Macedonum et pecunia missum nuper in Africam esse Hannibali et Carthaginiensibus auxilio"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "behind them the native Libyans and Carthaginians"
+    }
+  ],
+  "hook": "Did King Philip's Macedonians fight for Hannibal at Zama?",
+  "status": "compared",
+  "disputed_by": [
+    "polybius-hannibals-order-at-zama"
+  ],
+  "compared": {
+    "hash": "b032c93af31ca20f387a952073e114c849533a0af0bf0a3d1f30746d2a9fb6d6"
+  }
+}

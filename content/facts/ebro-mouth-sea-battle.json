@@ -1,5 +1,5 @@
 {
-  "claim": "Gnaeus Scipio, with thirty-five ships carrying picked soldiers, surprised the Carthaginian fleet of forty ships at the mouth of the Ebro; the Carthaginians soon fled and ran their ships ashore, and the Romans towed off twenty-five of them",
+  "claim": "Gnaeus Scipio, with thirty-five ships carrying picked soldiers, beat the Carthaginian fleet of forty ships at the mouth of the Ebro; the Carthaginians soon fled and ran their ships ashore, and the Romans took twenty-five of them (Livy: about twenty-five)",
   "kind": "number",
   "sources": [
     {
@@ -28,10 +28,10 @@
     }
   ],
   "when": "217 BC",
-  "hook": "One short fight wins Rome the sea off Spain; Polybius and Livy agree on thirty-five ships against forty and twenty-five taken",
+  "hook": "One short fight wins Rome the sea off Spain: thirty-five ships against forty",
   "status": "compared",
   "disputed_by": [],
   "compared": {
-    "hash": "4ae1e64dcceaa8fc9359305c03b978f2b3cf2ecea7aaf287a1dc43b9be3a2b6e"
+    "hash": "2dec4f0ed8f8cb4e0ff8c3eed7635ad4c92de55937ea618e60465ca1b6627945"
   }
 }

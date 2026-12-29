@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hannibal would not let the survivors of the first lines into the ranks of his last: he had his men lower their spears against them, and they had to escape to the wings or into the open country",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "Those who survived and fled Hannibal would not allow to enter the ranks of his army, but ordered his men to lower their spears and keep them back as they approached"
+    },
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "take refuge on the wings or make for the open country"
+    }
+  ],
+  "hook": "Hannibal's men lower their spears against their own side",
+  "status": "compared",
+  "compared": {
+    "hash": "37aac53a49119e344cc0deacb84bd5f2508632971e062f4cbde38d13d8b20c0d"
+  }
+}

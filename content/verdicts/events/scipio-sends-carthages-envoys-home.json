@@ -1,0 +1,8 @@
+{
+  "event": "scipio-sends-carthages-envoys-home",
+  "hash": "c7660bca277f3bdd5f95e6db04754b19e7a0b924d78dc2de43d54aeab2678b93",
+  "verdict": "supported",
+  "reason": "Polybius 15.4 tells the event with Scipio giving the order; the year 202 BC is marked guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

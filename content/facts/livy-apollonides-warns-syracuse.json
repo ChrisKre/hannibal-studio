@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says that when Syracuse was close to an uprising, Apollonides, one of its leading men, told the assembly that which ally they chose mattered less than that all chose the same one: if they split, there would be a war inside the same walls, worse than the one between Rome and Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-28",
+      "words": "nec procul seditione res esset, Apollonides, principum unus"
+    },
+    {
+      "source": "livy-latin-24-28",
+      "words": "non inter Poenos Romanosque bellum atrocius fore quam inter ipsos Syracusanos"
+    },
+    {
+      "source": "livy-latin-24-28",
+      "words": "intra eosdem muros pars utraque suos exercitus, sua arma"
+    },
+    {
+      "source": "livy-latin-24-28",
+      "words": "utra societas sit utilior, eam longe minorem ac levioris momenti consultationem esse"
+    }
+  ],
+  "when": "about 214 BC",
+  "hook": "One speaker warns Syracuse of a war inside its own walls",
+  "status": "compared",
+  "compared": {
+    "hash": "5372f00e5278e6fd2e3524f3090a7e090faac7980c2a73ec16c78fbdd8ba1a7c"
+  }
+}

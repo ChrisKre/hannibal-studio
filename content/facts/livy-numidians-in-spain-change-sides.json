@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Syphax told his envoys to Spain to draw over the Numidians who served there with the Carthaginians, and that at the news of the envoys' arrival many of them began to go over to the Romans",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-48",
+      "words": "ut protinus Numidas qui intra praesidia Carthaginiensium auxiliares essent ad transitionem perlicerent"
+    },
+    {
+      "source": "livy-latin-24-48",
+      "words": "ad famam eorum transitiones crebrae ab Numidis coeptae fieri"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "An alliance made in Africa draws riders out of Carthage's army in Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "fb1123fcf5012517db0977b866f427139e534694e14e96466e7f0ea1f3c01ac7"
+  }
+}

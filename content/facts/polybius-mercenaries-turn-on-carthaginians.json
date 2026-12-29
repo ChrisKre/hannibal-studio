@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hannibal's mercenaries at first had the better of the fight, but the Carthaginians behind them did not come to their aid; believing themselves betrayed they fell back and began to kill the men in their rear, so that many Carthaginians had to fight their own side and the Romans at once",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "the superiority was at first on the side of the dexterity and daring of the mercenaries"
+    },
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "did not keep up with their mercenaries nor support them"
+    },
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "believing that they had been shamelessly abandoned by their own side, fell upon the men on their rear as they were retreating, and began killing them"
+    },
+    {
+      "source": "polybius-shuckburgh-15-13",
+      "words": "to fight with their own men and the Romans at the same time"
+    }
+  ],
+  "hook": "Hannibal's first line turns on his second",
+  "status": "compared",
+  "compared": {
+    "hash": "479825db7060ff72c8171faa02a13f030b8cfaca3ac118d1e958942589303d78"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says the Romans took a hundred and thirty-two standards and eleven of Hannibal's eighty elephants at Zama",
+  "kind": "number",
+  "sources": [
+    {
+      "source": "livy-latin-30-33",
+      "words": "octoginta autem erant"
+    },
+    {
+      "source": "livy-latin-30-35",
+      "words": "cum signis militaribus centum triginta duobus, elephantis undecim"
+    }
+  ],
+  "hook": "Of eighty elephants the Romans capture eleven",
+  "status": "compared",
+  "compared": {
+    "hash": "43711da6f4803bb30717665ee289eea8b39cc2c0317e0026d50edb21058e701a"
+  }
+}

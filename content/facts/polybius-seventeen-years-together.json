@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hannibal went along the lines of his army from Italy and told the men to remember their seventeen years as brothers-in-arms and the battles of the Trebia, in Etruria against Flaminius and at Cannae",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "Hannibal himself went along the lines of his Italian army and urged them to remember the seventeen years during which they had been brothers-inarms"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "the battle of the River Trebia"
+    },
+    {
+      "source": "polybius-shuckburgh-15-11",
+      "words": "the battle in Etruria against Flaminius; and lastly that at Cannae"
+    }
+  ],
+  "hook": "Remember Cannae, Hannibal tells his men from Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "df516a0c46d6a7fa554d35839e7eb1e4517249cf35525b214d27665365bf2da3"
+  }
+}

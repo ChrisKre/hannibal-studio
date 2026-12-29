@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius and Livy both say that Hannibal's spies were caught and brought to Scipio, who had an officer show them everything in his camp, asked whether they had seen it all, and sent them back to Hannibal with an escort",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "These spies were caught and brought to Scipio"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "appointed a tribune to show them everything in the camp thoroughly and without reserve"
+    },
+    {
+      "source": "polybius-shuckburgh-15-5",
+      "words": "he gave them provisions and an escort"
+    },
+    {
+      "source": "livy-latin-30-29",
+      "words": "traditos eos tribuno militum, iussosque omisso metu visere omnia"
+    },
+    {
+      "source": "livy-latin-30-29",
+      "words": "percunctatusque satin per commodum omnia explorassent, datis qui prosequerentur, retro ad Hannibalem dimisit"
+    }
+  ],
+  "hook": "Scipio gives Hannibal's spies a tour of his camp",
+  "status": "compared",
+  "compared": {
+    "hash": "1f00f23ce9eb9cff844d9ccaa82467a7e733bdf0d66cabb457722bfc97451e93"
+  }
+}

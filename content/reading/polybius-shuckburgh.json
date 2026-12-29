@@ -1114,6 +1114,178 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.3": {
+      "date": "2026-12-28",
+      "hash": "4599c821c2999361c2ea59c9a77e4c8b273cfc3e1b7bf8171f27795dd920daf6",
+      "facts": [
+        "polybius-tychaeus-joins-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.4": {
+      "date": "2026-12-28",
+      "hash": "54c29256dfdbfb55e354c24f62cc7a55538a996c8ecb32a616535b918c1b616f",
+      "facts": [
+        "polybius-scipio-sends-the-envoys-home",
+        "polybius-scipio-takes-no-more-surrenders"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.5": {
+      "date": "2026-12-28",
+      "hash": "90332910233ab9e248eb0978ea5631130891aa828c9816628bed60cd3cc0dbe6",
+      "facts": [
+        "masinissa-arrival-disputed",
+        "polybius-hannibal-will-choose-the-time",
+        "spies-shown-round-scipios-camp"
+      ],
+      "covered": [
+        "hannibal-asks-to-parley",
+        "hannibal-camps-near-zama"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.6": {
+      "date": "2026-12-28",
+      "hash": "620792da773141f186d492fe35eb7e128a487dbc3c409f89fd63d8ba81a56e10",
+      "facts": [],
+      "covered": [
+        "generals-meet"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.7": {
+      "date": "2026-12-28",
+      "hash": "c61e180fab26f7370c9ed492c74c23c80dcad381208aacaf57f0074df3ea569c",
+      "facts": [
+        "hannibal-offers-what-the-war-was-about"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.8": {
+      "date": "2026-12-28",
+      "hash": "c7ab54097e11450b9f036638c9d83c5e5d7de470797a1ef33a956aa79261392f",
+      "facts": [
+        "polybius-scipio-submit-or-win"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.9": {
+      "date": "2026-12-28",
+      "hash": "6d25db19ef9a613c84f70736aeeb4e7a819175d4837c94b74f8ae5ee3e47336e",
+      "facts": [
+        "polybius-lanes-for-the-elephants"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.10": {
+      "date": "2026-12-28",
+      "hash": "72ca88c39f8b16337e759ce3ff6b9e21b106034ec773a5229ca35a83c996699f",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.11": {
+      "date": "2026-12-28",
+      "hash": "885df282ccf6692efc1afa02bf11ddd272d334335753d55e34f8f3cd63b7028c",
+      "facts": [
+        "macedonians-at-zama-disputed",
+        "polybius-hannibals-order-at-zama",
+        "polybius-seventeen-years-together"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.12": {
+      "date": "2026-12-28",
+      "hash": "3274dec8dd8f07bce6c35140829688fe099504cb108b6a386a6caada8c77ba49",
+      "facts": [
+        "polybius-elephants-run-down-the-lanes",
+        "polybius-hannibal-loses-his-cavalry"
+      ],
+      "covered": [
+        "zama-elephants-turn"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.13": {
+      "date": "2026-12-28",
+      "hash": "7a10ad04ad62b9d6059002fb4c6eac0d17f2dd478c1c3e9fbde34811b9163bdf",
+      "facts": [
+        "polybius-mercenaries-turn-on-carthaginians",
+        "polybius-spears-against-their-own"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.14": {
+      "date": "2026-12-28",
+      "hash": "d67b0cb8a1333c2c8a6df7e915d9124555b124f0c518afa1e56c5fbce8805a10",
+      "facts": [
+        "cavalry-returns-at-zama",
+        "polybius-scipio-reforms-in-the-battle"
+      ],
+      "covered": [
+        "zama-losses"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.15": {
+      "date": "2026-12-28",
+      "hash": "330a3c5701d1bcaca223e26423298caaf0c9a3166414f727d99f1323f5ed5b40",
+      "facts": [
+        "polybius-does-not-blame-hannibal"
+      ],
+      "covered": [
+        "hannibal-escapes-to-adrumetum"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.16": {
+      "date": "2026-12-28",
+      "hash": "024d09fef3bfe53cf94d2d6735d37d757b07019e86460d5c6f3e079fd4ee1d11",
+      "facts": [
+        "men-from-italy-willing-or-not",
+        "polybius-does-not-blame-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.3": {
+      "date": "2026-12-29",
+      "hash": "0747ee352e2edcd6d9dd7f5eb4a67f84416abdb331559f42291874b299d7d832",
+      "facts": [
+        "polybius-war-on-every-side"
+      ],
+      "covered": [],
+      "note": "In Greek editions with other numbers this is 8.1; that Greek passage is not in the library, so the fact rests on Shuckburgh alone."
+    },
+    "8.4": {
+      "date": "2026-12-29",
+      "hash": "f62a2ded057dde0520c3734f74ccab9739a33a0e6ba00c043cfe654d84173518",
+      "facts": [],
+      "covered": [],
+      "note": "On why a general history is needed; nothing about the war itself, no fact."
+    },
+    "8.24": {
+      "date": "2026-12-29",
+      "hash": "c00b219ded44eb76f150d2636bcc7acf11b469af550ad31a83d638c2f8ea11ab",
+      "facts": [],
+      "covered": [],
+      "note": "Cavarus, king of the Gauls in Thrace: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "8.25": {
+      "date": "2026-12-29",
+      "hash": "5957438f7cf1f4540146e9798f8d9b48a8ddeda1a6703a5fdec3fb079034eaa7",
+      "facts": [],
+      "covered": [],
+      "note": "Antiochus at Armosata: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
     }
   }
 }

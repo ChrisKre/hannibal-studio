@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says nearly a thousand Spaniards in the garrison of Arpi went over to the consul and asked for only one thing, that the Carthaginian garrison be let out unharmed; they were given double rations, and Rome often used their brave and loyal service afterwards",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-47",
+      "words": "Hispani quoque, paulo minus mille homines, nihil praeterea cum consule pacti quam ut sine fraude Punicum emitteretur praesidium"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "Hispanis duplicia cibaria dari iussa"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "operaque eorum forti ac fideli persaepe res publica usa est"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "They change sides, but first bargain for the lives of the men they leave",
+  "status": "compared",
+  "compared": {
+    "hash": "4e497c147bb508a540cd77b07564aeb0871b0e00b96f93c53aa905cf5f94d172"
+  }
+}

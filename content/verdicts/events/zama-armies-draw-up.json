@@ -1,0 +1,8 @@
+{
+  "event": "zama-armies-draw-up",
+  "hash": "505b35c639361586aad9910d4b3e027a3f141136ff54fbbf043743c76b24622e",
+  "verdict": "supported",
+  "reason": "Polybius 15.9 and 15.11 and Livy 30.33 describe Scipio and Hannibal each setting out his battle line; the year 202 BC is stated in none of the passages, but it is marked as guessed and nothing in them contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

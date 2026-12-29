@@ -1,0 +1,32 @@
+{
+  "claim": "Livy says the army of Gala, joined with the Carthaginians, beat Syphax in a great battle in which thirty thousand men are said to have been killed; Syphax fled with a few horsemen to the far west of Africa, gathered a new army to cross to Spain, and there Masinissa fought him again, without any Carthaginian help and with great glory",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-49",
+      "words": "Carthaginiensibus legionibus coniunctus magno proelio Syphacem devicit"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "triginta milia eo proelio hominum caesa dicuntur"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "Syphax cum paucis equitibus in Maurusios ex acie Numidas"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "cum quibus in Hispaniam angusto diremptam freto traiceret"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "per se sine ullis Carthaginiensium opibus gessit bellum"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Young Masinissa follows Syphax to the far end of Africa",
+  "status": "compared",
+  "compared": {
+    "hash": "d03d63ba42d4ff3a37b655cbf8e6fa8b4968e915c7b185f47a5425d977b6b2b4"
+  }
+}

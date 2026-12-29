@@ -1,0 +1,27 @@
+{
+  "title": "Scipio storms the towns, and Carthage calls for a battle",
+  "facts": [
+    "polybius-scipio-takes-no-more-surrenders",
+    "polybius-hannibal-will-choose-the-time"
+  ],
+  "who": [
+    "scipio-africanus",
+    "hannibal"
+  ],
+  "when": {
+    "date": {
+      "from": "202",
+      "to": "202",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "truce-broken"
+  ],
+  "before": [
+    "camp-near-zama"
+  ],
+  "topics": [
+    "strategy"
+  ]
+}

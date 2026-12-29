@@ -1,0 +1,15 @@
+{
+  "claim": "Polybius says that while the elephants stampeded Laelius forced the Carthaginian cavalry into flight, and he and Masinissa rode after the beaten horsemen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-15-12",
+      "words": "It was just at the moment of this stampede of the elephants, that Laelius forced the Carthaginian cavalry into headlong flight, and along with Massanissa pressed them with a vigorous pursuit"
+    }
+  ],
+  "hook": "Hannibal's cavalry flees, and the Roman horsemen ride after it",
+  "status": "compared",
+  "compared": {
+    "hash": "62ab8beeca42a38cf7bacd68ebb3bae9b19d359e512265164cf50576cec618fe"
+  }
+}
