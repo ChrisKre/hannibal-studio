@@ -7,11 +7,11 @@
  */
 import style from "../../data/block-style.json" with { type: "json" };
 import { forward, type Projection } from "../geo/projection.ts";
-import { type Held, historyOf, introducedAt, looksAt, seenAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
+import { type Held, historyOf, introducedAt, looksAt, seenAt, standsAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
 import { CITIES, type Then } from "../scene/block-map.ts";
-import { BANNER, leaderWide } from "../scene/host.ts";
+import { BANNER, COMMANDERS, leaderWide } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
@@ -96,9 +96,7 @@ export function when(s: Step | undefined): string {
 }
 const LOOK_NAMES: Record<(typeof CITY_SHOWS)[number], string> = { hidden: "unsichtbar", visible: "sichtbar, ohne Namen", named: "mit Namen", lit: "im Licht", large: "groß und im Licht" };
 const lookOf = (how: string): CityLook => [0, 1, 2, 3].map((i) => (CITY_SHOWS.indexOf(how as "lit") > i ? 1 : 0)) as CityLook;
-const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", spain: "Spanien", italy: "Italien", africa: "Afrika", sicily: "Sizilien", "juno-lacinia": "Tempel der Juno Lacinia", "court-of-prusias": "Hof des Königs Prusias", "scipio-africanus": "Scipio der Jüngere (Africanus)", "hasdrubal-barca": "Hasdrubal, Hannibals Bruder" };
-/** The commanders with a portrait, by who they fight for. */
-const PEOPLE = style.portraits.people as Record<string, { name: string; side: string }>;
+const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", spain: "Spanien", italy: "Italien", africa: "Afrika", sicily: "Sizilien", "juno-lacinia": "Tempel der Juno Lacinia", "court-of-prusias": "Hof des Königs Prusias", "publius-scipio": "Scipio der Ältere (Publius)", "scipio-africanus": "Scipio der Jüngere (Africanus)", "hasdrubal-barca": "Hasdrubal, Hannibals Bruder" };
 const KIND = { ruled: "", allied: ", als Verbündeter" };
 const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschickt", answered: "beantwortet", kept: "übernommen", refused: "verworfen" };
 const [CROSSING, STEP, HOLD] = [900, 900, 2400];
@@ -131,7 +129,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     store.read(),
   ]);
   const { blocks } = assets;
-  await blocks.leaders(Object.keys(PEOPLE));
+  await blocks.leaders(Object.keys(COMMANDERS));
   const stage = assets.stage as Stage & { projection: Projection };
   const base = momentOf(scene, 0);
   let book: Notebook = begun;
@@ -140,7 +138,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const labels = new Map([...(stage.places ?? []), ...(realms.towns ?? [])].map((p) => [p.id, p.label]));
   const founding = new Set(realms.towns?.map((t) => t.after));
   const areas = new Map(realms.areas.map((a) => [a.id, a]));
-  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? PEOPLE[id]?.name ?? world.people?.[id] ?? id;
+  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? COMMANDERS[id]?.name ?? world.people?.[id] ?? id;
   const colourOf = (holder: string) => style.sides[realms.sides[holder] as "rome"]?.top ?? style.campaign.city_free;
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
@@ -174,8 +172,8 @@ export async function main(store: Store = serverStore()): Promise<void> {
 
   /** The commanders on the map after event `i`: where the last event has them that says so, large while it is that event. */
   const standing = (i: number) => {
-    const seen = seenAt(world, i);
-    return new Map(Object.keys(PEOPLE).flatMap((who) => {
+    const seen = standsAt(world, i);
+    return new Map(Object.keys(COMMANDERS).flatMap((who) => {
       const s = seen[who];
       const spot = s && spotOf(s.place);
       return s && spot ? [[who, { spot, city: s.place in looksShown, large: s.index === i ? 1 : 0 }] as const] : [];
@@ -190,9 +188,9 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const wide = 1280 * v.mpu;
     const [was, now] = [standing(moving ? moving.at : at), standing(at)];
     const out: Leaders = [];
-    for (const who of Object.keys(PEOPLE)) {
+    for (const who of Object.keys(COMMANDERS)) {
       const [a, b] = [was.get(who), now.get(who)];
-      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: PEOPLE[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
+      const put = (s: { spot: [number, number]; city: boolean }, alpha: number, large: number) => void (alpha > 0.02 && out.push({ of: who, person: who, name: COMMANDERS[who]!.name, number: "", x: s.spot[0], y: s.spot[1] + (s.city ? 24 * v.mpu * blocks.lean : 0), alpha, large, go: 0 }));
       if (a && b && a.spot[0] === b.spot[0] && a.spot[1] === b.spot[1]) put(b, 1, a.large + (b.large - a.large) * f);
       else {
         if (a) put(a, Math.max(0, 1 - 2 * f), a.large);
@@ -215,8 +213,8 @@ export async function main(store: Store = serverStore()): Promise<void> {
     };
     for (const q of out) edge(q);
     // Rome stands to the left where two share a place.
-    const row = out.sort((a, b) => a.x - b.x || (PEOPLE[a.person]!.side === "rome" ? -1 : 1));
-    for (let n = 0; n < 4; n++) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
+    const row = out.sort((a, b) => a.x - b.x || (COMMANDERS[a.person]!.side === "rome" ? -1 : 1));
+    for (let n = 0; n < 12; n++) for (const [i, a] of row.entries()) for (const b of row.slice(i + 1)) {
       if (a.person === b.person) continue;
       const need = 0.5 * (blocks.bannerWide(a) + blocks.bannerWide(b)) * wide;
       const [dx, dy] = [b.x - a.x, Math.abs(b.y - a.y)];
@@ -224,6 +222,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
       a.x -= (need - dx) / 2;
       b.x += (need - dx) / 2;
     }
+    for (const q of row) edge(q);
     return row;
   }
 
@@ -413,7 +412,8 @@ export async function main(store: Store = serverStore()): Promise<void> {
     s.index === at ? "" : el("span", { class: "dim" }, `, zuletzt ${when(steps[s.index])}`));
   function whoIsWhere(): Kid[] {
     const all = Object.entries(seenAt(world, at)).sort((a, b) => b[1].index - a[1].index);
-    const near = all.filter(([who, s]) => s.index === at || who in PEOPLE);
+    const on = standing(at);
+    const near = all.filter(([who, s]) => s.index === at || on.has(who));
     const rest = all.filter((x) => !near.includes(x));
     return all.length ? [el("h2", {}, "Wer wo steht"), el("ul", {}, ...near.map(([who, s]) => seenLine(who, s))), rest.length > 0 && el("details", {}, el("summary", {}, `${rest.length} weitere, wo sie zuletzt waren`), el("ul", {}, ...rest.map(([who, s]) => seenLine(who, s))))] : [];
   }
@@ -423,7 +423,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     return [
       el("h1", {}, nameOf(who)),
       s ? el("ul", {}, seenLine(who, s)) : el("p", { class: "dim" }, "Bis hierher sagt kein Ereignis, wo er stand."),
-      el("p", { class: "dim" }, "Er steht am Ort des letzten Ereignisses, bei dem er selbst dabei war. Den Weg dazwischen zeigt die Karte nicht."),
+      el("p", { class: "dim" }, "Er steht am Ort des letzten Ereignisses, bei dem er selbst dabei war. Den Weg dazwischen zeigt die Karte nicht. Schweigt die Geschichte länger als drei Jahre über ihn oder ganz, verschwindet er."),
       s && world.places[s.place]?.guess && el("details", {}, el("summary", {}, "Warum die Stelle ungefähr ist (englisch)"), el("p", { class: "dim" }, world.places[s.place]!.guess!)),
       s && el("h2", {}, "Fakten"),
       s && factList(s.facts),
