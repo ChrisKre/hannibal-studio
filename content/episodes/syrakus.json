@@ -16,7 +16,10 @@
     "marcellus-takes-leontini",
     "syracuse-turns-on-rome",
     "archimedes-holds-syracuse",
+    "marcellus-destroys-megara",
     "himilco-takes-agrigentum",
+    "marcellus-wins-at-acrillae",
+    "himilco-misses-the-legion",
     "henna-massacre",
     "cannae-men-refused",
     "marcellus-over-the-wall",
@@ -36,7 +39,9 @@
       "goldsworthy-syracuse-factions",
       "hoyos-great-fleet-achieves-nothing",
       "livy-adranodorus-killed-at-the-senate-house",
+      "livy-apollonides-warns-syracuse",
       "livy-bloody-robe-in-syracuse",
+      "livy-bomilcar-leaves-hungry-syracuse",
       "livy-bomilcar-sails-past-syracuse",
       "livy-cannae-men-ask-to-fight",
       "livy-counting-the-stones-of-syracuse",
@@ -56,8 +61,12 @@
       "livy-hieronymus-joins-hannibal",
       "livy-hieronymus-killed",
       "livy-hieros-family-wiped-out",
+      "livy-himilco-misses-the-legion",
       "livy-himilco-takes-agrigentum",
       "livy-jealous-hanno-loses-in-sicily",
+      "livy-legion-lands-at-panormus",
+      "livy-marcellus-catches-hippocrates-at-acrillae",
+      "livy-marcellus-destroys-megara",
       "livy-marcellus-honours-archimedes",
       "livy-marcellus-weeps-over-syracuse",
       "livy-moericus-opens-the-gate",
@@ -82,7 +91,8 @@
       "polybius-hippocrates-and-epicydes",
       "polybius-iron-hand",
       "polybius-marcellus-jokes",
-      "polybius-only-one-old-man"
+      "polybius-only-one-old-man",
+      "polybius-war-on-every-side"
     ]
   }
 }
