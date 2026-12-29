@@ -33,10 +33,10 @@
       "at": "uebergang-kampf +6",
       "seconds": 18,
       "look": [
-        -6088,
-        -13147
+        -6095,
+        -13154
       ],
-      "width_km": 3
+      "width_km": 4
     },
     {
       "at": "uebergang-kampf +44",
