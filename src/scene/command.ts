@@ -93,7 +93,9 @@ export function needsThree(site: Site): void {
 
 /** Draws nothing where somebody stands wrong (#631), in a film, a still or a trial: it is repaired first, or the scene says why. */
 export function needsRoom(root: string, name: string, s: Scene, seconds: readonly number[]): void {
-  const { problems } = placementProblems(root, s, seconds);
+  if (!placementProblems(root, s, seconds).problems.length) return;
+  // A single second cannot tell a man who passes a ditch from one who stands in it: the whole scene decides, by the rule of the check.
+  const { problems } = placementProblems(root, s);
   if (problems.length) throw new Error(`scene ${name} is not drawn, somebody stands where nobody can stand: ${problems.join("; ")}`);
 }
 
