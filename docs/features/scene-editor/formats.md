@@ -117,12 +117,12 @@ The hand locks a changed sign as a whole, not the single line.
 | What | How it is written |
 |---|---|
 | When | A sign: from the start to the end of the sentence spoken at this second (`sentenceTimes`), because a sentence has one sign and it leaves with it. Writing: the whole beat |
-| Where | A click on a group: `on: { "group": ID }`; on the map: `on: [x, y]`; for a number, a question, a line below and a day: `screen`, with a spot of its own until you click. `letter` and `plan`: each click one point of `way` |
-| What it rests on | `facts` out of those the script names. `number`, `source`, `speech`, `thought`, `intro`, `letter` and `plan` need one. The others take one line of why instead: `assume` for a sign, `why` for writing. A way always gets `assume` |
-| `number` | One of the numbers its facts give |
+| Where | A click on a group: `on: { "group": ID }`; on the map: `on: [x, y]`; for a number, a question, a line below and a day: `screen`, with a spot of its own until you click. `letter` and `plan`: each click one point of `way`. `race`: two clicks on troops, `between` the one behind and the one ahead |
+| What it rests on | `facts` out of those the script names. `number`, `source`, `speech`, `thought`, `intro`, `letter`, `plan` and `race` need one. The others take one line of why instead: `assume` for a sign, `why` for writing. A way and a race always get `assume` |
+| `number`, for `number` and `race` | One of the numbers its facts give |
 | `id` of a sign | Out of its words, with a number behind it where it is taken |
 
-The ten signs are offered on the campaign map only.
+The eleven signs are offered on the campaign map only.
 
 ## Takes: `content/takes/ID.json`
 

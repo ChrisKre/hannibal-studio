@@ -4,7 +4,7 @@
  */
 import { type Moment, momentOf, type Pair, type Scene } from "../scene/model.ts";
 import { LINES, numbersIn, type Sign, signProblems, signsAt } from "../scene/signs.ts";
-import { type AddKind, addOps, type Draft, kindsFor, missing, newDraft, says, spanAt, thingOf } from "../studio/add-ops.ts";
+import { type AddKind, addOps, chosen, counts, type Draft, kindsFor, missing, newDraft, says, spanAt, thingOf } from "../studio/add-ops.ts";
 import { german } from "../studio/german.ts";
 import type { Op } from "../studio/ops.ts";
 import { button, el } from "./dom.ts";
@@ -35,6 +35,7 @@ const CLICK: Record<AddKind["place"], string> = {
   "thing-or-spot": "Klick auf ein Heer, dann steht es daneben; oder auf eine Stelle im Bild. Ohne Klick steht es oben rechts.",
   spot: "Ein Klick ins Bild setzt es an eine andere Stelle.",
   way: "Klick, wo der Weg beginnt, dann, wo er endet. Jeder weitere Klick führt ihn weiter.",
+  pair: "Klick auf das Heer, das zurückliegt, dann auf das Heer, das voraus ist.",
 };
 
 const CSS = `
@@ -153,14 +154,15 @@ export function mountAdd(hooks: AddHooks) {
       else ok.disabled = false;
     };
     const way = kind.place === "way";
+    const ahead = ["Zurück liegt", "Voraus ist"];
     update = () => {
       const s = hooks.scene();
       const span = spanAt(s, kind, hooks.time());
       if (span.start !== start) showFacts();
       start = span.start;
-      where.textContent = `${CLICK[kind.place]}${d.on && "group" in d.on ? ` Hängt an: ${hooks.nameOf(`groups/${d.on.group}`)}.` : ""}${way && d.way.length ? ` ${d.way.length} ${d.way.length === 1 ? "Punkt" : "Punkte"} gesetzt.` : ""}`;
+      where.textContent = `${CLICK[kind.place]}${d.on && "group" in d.on ? ` Hängt an: ${hooks.nameOf(`groups/${d.on.group}`)}.` : ""}${way && d.way.length ? ` ${d.way.length} ${d.way.length === 1 ? "Punkt" : "Punkte"} gesetzt.` : ""}${d.between.map((g, i) => ` ${ahead[i]}: ${hooks.nameOf(`groups/${g}`)}.`).join("")}`;
       when.textContent = `Steht von ${hooks.clock(span.start)} bis ${hooks.clock(span.end)}, solange ${kind.list === "signs" ? "dieser Satz" : "dieser Teil"} gesprochen wird. Auf der Zeitleiste kannst du es danach ziehen.`;
-      if (kind.id === "number") {
+      if (counts(kind)) {
         const found = [...new Set(d.facts.flatMap((id) => [...numbersIn(claims[id] ?? "")]))];
         if (d.number !== undefined && !found.includes(d.number)) d.number = undefined;
         if (d.number === undefined && found.length === 1) d.number = found[0]!;
@@ -191,11 +193,11 @@ export function mountAdd(hooks: AddHooks) {
       when,
       ...text(kind.words, (v) => (d.words = v)),
       ...(kind.id === "word" ? text("Erklärung, ein paar Worte, wenn du willst", (v) => (d.note = v)) : []),
-      ...(kind.id === "number" ? [el("label", { class: "dim" }, "Zahl, aus dem Fakt"), number] : []),
+      ...(counts(kind) ? [el("label", { class: "dim" }, "Zahl, aus dem Fakt"), number] : []),
       ...(says(kind) ? text(kind.id === "source" ? "Wer es sagt, mit Stelle: Polybios 3,41" : "Wer es sagt", (v) => (d.source = v)) : []),
       ...lines,
       ...(kind.backing === "none" ? [] : [el("label", { class: "dim" }, kind.backing === "must" ? "Worauf es sich stützt: mindestens ein Fakt" : "Worauf es sich stützt: ein Fakt, oder unten ein Warum"), search, list]),
-      ...(way ? text("Was an diesem Weg keine Quelle sagt", (v) => (d.why = v)) : kind.backing === "or-why" ? text("Ohne Fakt: warum, in einem Satz", (v) => (d.why = v)) : []),
+      ...(chosen(kind) ? text(way ? "Was an diesem Weg keine Quelle sagt" : "Was an diesem Abstand keine Quelle sagt", (v) => (d.why = v)) : kind.backing === "or-why" ? text("Ohne Fakt: warum, in einem Satz", (v) => (d.why = v)) : []),
       el("div", { class: "foot" }, warns, needs, el("div", { class: "row" }, ok, button("Anderes", palette), button("Abbrechen (Esc)", () => end()))),
     ]);
     hooks.chosen();
@@ -221,7 +223,10 @@ export function mountAdd(hooks: AddHooks) {
       const group = target?.startsWith("groups/") ? { group: target.slice(7) } : null;
       const here: Pair = [Math.round(ground[0]), Math.round(ground[1])];
       if (place === "way") d.way = [...d.way, here];
-      else if (place === "ground") d.on = here;
+      else if (place === "pair") {
+        // A third click begins again; the ground and the same troop twice mean nothing.
+        if (group && !(d.between.length === 1 && d.between[0] === group.group)) d.between = [...(d.between.length < 2 ? d.between : []), group.group];
+      } else if (place === "ground") d.on = here;
       else if (place === "thing") d.on = group ?? here;
       else [d.on, d.spot] = place === "thing-or-spot" && group ? [group, undefined] : [undefined, spot.map((v) => Math.round(v * 1000) / 1000) as Pair];
       update();
@@ -234,8 +239,8 @@ export function mountAdd(hooks: AddHooks) {
       if (!hooks.playing() && spanAt(s, k, t).start !== start) queueMicrotask(update);
       const x = thingOf(s, { ...draft, words: draft.words.trim() || k.name }, t);
       if ("sign" in x) {
-        if (k.place === "way" ? x.way!.length < 2 || same(x.way as Pair[]) : !x.on && !x.screen) return m;
-        const whole = { ...x, ...(x.sign === "number" ? { number: x.number ?? 0 } : {}), ...(x.lines && !x.lines.length ? { lines: [{ words: "…", facts: [] }] } : {}) };
+        if (k.place === "way" ? x.way!.length < 2 || same(x.way as Pair[]) : k.place === "pair" ? x.between!.length < 2 : !x.on && !x.screen) return m;
+        const whole = { ...x, ...(counts(k) ? { number: x.number ?? 0 } : {}), ...(x.lines && !x.lines.length ? { lines: [{ words: "…", facts: [] }] } : {}) };
         return { ...m, signs: [...m.signs, ...signsAt({ ...s, file: { ...s.file, signs: [whole] } }, t)] };
       }
       if (!x.on && !x.screen) return m;

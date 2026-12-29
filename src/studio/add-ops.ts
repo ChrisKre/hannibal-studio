@@ -7,13 +7,13 @@ import type { Pair, Scene, Text } from "../scene/model.ts";
 import { sentenceTimes, type Sign, type SignKind } from "../scene/signs.ts";
 import type { Op } from "./ops.ts";
 
-export type Place = "ground" | "thing" | "thing-or-spot" | "spot" | "way";
+export type Place = "ground" | "thing" | "thing-or-spot" | "spot" | "way" | "pair";
 export interface AddKind {
   id: SignKind | Text["kind"];
   list: "signs" | "texts";
   name: string;
   what: string;
-  /** What a click means: a place on the ground, a troop or a place, a troop or a spot of the picture, a spot, or one point more of a way. */
+  /** What a click means: a place on the ground, a troop or a place, a troop or a spot of the picture, a spot, one point more of a way, or one of two troops. */
   place: Place;
   /** Where it stands without a click. */
   spot?: Pair;
@@ -34,6 +34,7 @@ export const KINDS: readonly AddKind[] = [
   { id: "question", list: "signs", name: "Frage", what: "Die Frage, die jetzt offen ist", place: "spot", spot: MIDDLE, words: "Frage", backing: "none" },
   { id: "letter", list: "signs", name: "Brief", what: "Eine Nachricht unterwegs", place: "way", words: "Was darin steht", backing: "must" },
   { id: "plan", list: "signs", name: "Geplanter Weg", what: "Ein Pfeil: wohin jemand will", place: "way", words: "Was er vorhat", backing: "must" },
+  { id: "race", list: "signs", name: "Vorsprung", what: "Eine Linie zwischen zwei Heeren: wie weit eines voraus ist", place: "pair", words: "Was gezählt wird: Tage Vorsprung", backing: "must" },
   { id: "label", list: "texts", name: "Beschriftung", what: "Ein Name an einer Stelle der Karte", place: "ground", words: "Wortlaut", backing: "or-why" },
   { id: "caption", list: "texts", name: "Zeile unten", what: "Ein kurzer Satz am unteren Rand", place: "spot", spot: [0.5, 0.88], words: "Wortlaut", backing: "or-why" },
   { id: "counter", list: "texts", name: "Tag", what: "„3. Nacht“, oben links", place: "spot", spot: [0.07, 0.1], words: "Wortlaut", backing: "or-why" },
@@ -55,24 +56,30 @@ export interface Draft {
   on?: Pair | { group: string };
   spot?: Pair;
   way: Pair[];
+  /** Two troops: first the one behind, then the one ahead. */
+  between: string[];
 }
-export const newDraft = (kind: AddKind): Draft => ({ kind, words: "", facts: [], why: "", way: [], ...(kind.id === "intro" ? { lines: [{ words: "", fact: "" }] } : {}) });
+export const newDraft = (kind: AddKind): Draft => ({ kind, words: "", facts: [], why: "", way: [], between: [], ...(kind.id === "intro" ? { lines: [{ words: "", fact: "" }] } : {}) });
 
 const SAYS = new Set<AddKind["id"]>(["speech", "thought", "source"]);
 export const says = (k: AddKind) => SAYS.has(k.id);
+/** These stand on a number, which one of its facts gives. */
+export const counts = (k: AddKind) => k.id === "number" || k.id === "race";
+/** Of these the owner says what no source gives: the way of a letter, how long the line of a race is. */
+export const chosen = (k: AddKind) => k.place === "way" || k.place === "pair";
 /** What is still missing before it can be added, in the order the form asks for it. */
 export function missing(d: Draft): string[] {
   const k = d.kind;
   const lines = (d.lines ?? []).filter((l) => l.words.trim());
   return [
-    ...(k.place === "way" ? (d.way.length < 2 ? [d.way.length ? "wo der Weg endet (Klick ins Bild)" : "wo der Weg beginnt (Klick ins Bild)"] : []) : k.spot || d.on ? [] : ["die Stelle (Klick ins Bild)"]),
+    ...(k.place === "way" ? (d.way.length < 2 ? [d.way.length ? "wo der Weg endet (Klick ins Bild)" : "wo der Weg beginnt (Klick ins Bild)"] : []) : k.place === "pair" ? (d.between.length < 2 ? [d.between.length ? "das Heer, das voraus ist (Klick ins Bild)" : "das Heer, das zurückliegt (Klick ins Bild)"] : []) : k.spot || d.on ? [] : ["die Stelle (Klick ins Bild)"]),
     ...(d.words.trim() ? [] : [k.words]),
     ...(says(k) && !d.source?.trim() ? ["wer es sagt"] : []),
     ...(k.id === "intro" && !lines.length ? ["eine Zeile über ihn"] : []),
     ...(k.backing === "none" || d.facts.length ? [] : k.backing === "must" ? ["ein Fakt"] : d.why.trim() ? [] : ["ein Fakt oder ein Warum"]),
     ...(k.id === "intro" && d.facts.length && lines.some((l) => !d.facts.includes(l.fact)) ? ["der Fakt zu jeder Zeile"] : []),
-    ...(k.id === "number" && d.facts.length && d.number === undefined ? ["die Zahl"] : []),
-    ...(k.place === "way" && !d.why.trim() ? ["was an dem Weg keine Quelle sagt"] : []),
+    ...(counts(k) && d.facts.length && d.number === undefined ? ["die Zahl"] : []),
+    ...(chosen(k) && !d.why.trim() ? [k.place === "way" ? "was an dem Weg keine Quelle sagt" : "was an dem Abstand keine Quelle sagt"] : []),
   ];
 }
 
@@ -104,7 +111,7 @@ export function thingOf(s: Scene, d: Draft, t: number): Sign | Text {
   const why = d.why.trim();
   const backing = { ...(d.facts.length ? { facts: d.facts } : {}) };
   const spot = d.spot ?? k.spot;
-  const at = k.place === "way" ? { way: d.way } : d.on ? { on: d.on } : spot ? { screen: spot } : {};
+  const at = k.place === "way" ? { way: d.way } : k.place === "pair" ? { between: d.between } : d.on ? { on: d.on } : spot ? { screen: spot } : {};
   const words = d.words.replace(/\s+/g, " ").trim();
   if (k.list === "texts") return { text: words, kind: k.id as Text["kind"], from, to, ...(at as { on?: Pair; screen?: Pair }), ...backing, ...(why && !d.facts.length ? { why } : {}) } as Text;
   const lines = (d.lines ?? []).filter((l) => l.words.trim()).map((l) => ({ words: l.words.trim(), facts: l.fact ? [l.fact] : [] }));
@@ -112,10 +119,10 @@ export function thingOf(s: Scene, d: Draft, t: number): Sign | Text {
     id: idFor(s, words), sign: k.id as SignKind, from, to, ...at, words,
     ...(k.id === "word" && d.note?.trim() ? { note: d.note.trim() } : {}),
     ...(k.id === "intro" ? { lines } : {}),
-    ...(k.id === "number" && d.number !== undefined ? { number: d.number } : {}),
+    ...(counts(k) && d.number !== undefined ? { number: d.number } : {}),
     ...(says(k) ? { source: (d.source ?? "").trim() } : {}),
     ...backing,
-    ...(why && (k.place === "way" || !d.facts.length) ? { assume: why } : {}),
+    ...(why && (chosen(k) || !d.facts.length) ? { assume: why } : {}),
   } as Sign;
 }
 /** Adds it; what the owner adds is locked by itself (ops.ts). */
