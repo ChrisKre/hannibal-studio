@@ -442,7 +442,7 @@ function around(scene: Scene, g: Group, on: Footing): Around {
           if (!mark || meets(scene, g, q, t)) return [];
           const now = menAt(scene, q.id, t).k;
           // One slab stands for those whose number nobody gives: it has one place, so the men make room for it.
-          if (now.unknown || m.troops !== "men") {
+          if (m.troops !== "men") {
             const [L, W] = style.campaign.count.slab.map((v) => (v * style.campaign.count.share * wide) / 2) as [number, number];
             return [-1, -0.5, 0, 0.5, 1].flatMap((a) => [-1, -0.5, 0, 0.5, 1].map((b): Pair => [mark.x + a * L, mark.y + b * W]));
           }
@@ -693,7 +693,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         const wide = 1280 * mpu;
         const leader = on.map ? leaderAt(scene, g, n, t, wide, on, speed) : null;
         if (leader) leaders.push(leader);
-        if (on.map && m.troops === "men" && !menAt(scene, g.id, t).k.unknown) {
+        if (on.map && m.troops === "men") {
           const list = marching(scene, g, n, t, wide, on);
           const c = style.campaign.men;
           const tall = c.tall * wide;

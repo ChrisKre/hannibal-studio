@@ -231,7 +231,8 @@ const manyOf = (k: Men, kind: Kind, per: number): number => {
   if (kind === "e") return k.elephants ? 1 : 0;
   const n = (kind === "f" ? k.foot : k.horse) ?? 0;
   // Fewer than a thousand are a handful: its size says nothing.
-  if (k.unknown) return 0;
+  // An army whose number nobody gives is one band of men: its size says nothing either.
+  if (k.unknown) return kind === "f" ? S.unknown : 0;
   if (k.few || (k.foot ?? 0) + (k.horse ?? 0) < 1000) return kind === ((k.horse ?? 0) > (k.foot ?? 0) ? "h" : "f") ? S.few : 0;
   return n > 0 ? Math.max(1, Math.round(n / per)) : 0;
 };

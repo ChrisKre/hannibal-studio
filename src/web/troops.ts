@@ -158,7 +158,8 @@ export class TroopFigures {
     const step = (rides ? q.L * 1.05 : q.L * 1.17) / N;
     const tall = act.tall ?? (boat ? q.L * 1.35 : rides ? q.L * 0.72 : step * MEN_TALL);
     // The small men of the campaign map are lighter, or they are lost on land of their own colour.
-    const light = act.tall ? style.campaign.men.light : 1;
+    // Dark green is lost on grass at any distance.
+    const light = (act.tall ? style.campaign.men.light : 1) * ((style.men_light as unknown as Record<string, number>)[q.side] ?? 1);
     const { go, war, walked, lunge, flee } = act;
     for (let a = 0; a < N; a++) for (let b = 0; b < N; b++) {
       const k = id * 4 + a * 2 + b;

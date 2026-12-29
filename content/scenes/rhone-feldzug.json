@@ -1,0 +1,278 @@
+{
+  "format": 1,
+  "title": "Auf der Feldzugskarte: Hannos Umweg",
+  "script": "rhone-uebergang-c",
+  "stage": "campaign",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-c.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
+  },
+  "places": {
+    "crossing": {
+      "at": [
+        51100,
+        305900
+      ],
+      "why": "As on the river stage: reckoned from Polybius's 'about four days' march from the sea'; no source names the place."
+    }
+  },
+  "camera": [
+    {
+      "at": "umweg-insel",
+      "look": [
+        62000,
+        303000
+      ],
+      "width_km": 170
+    }
+  ],
+  "groups": [
+    {
+      "id": "heer",
+      "element": "counter.column",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "rhone-crossing-place"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "leader": {
+        "person": "hannibal",
+        "number": false,
+        "keys": [
+          {
+            "at": "umweg-insel",
+            "seconds": 0,
+            "show": "small"
+          }
+        ]
+      },
+      "men": [
+        {
+          "at": "umweg-insel",
+          "unknown": true,
+          "assume": "How many stayed with Hannibal is not handed down."
+        }
+      ]
+    },
+    {
+      "id": "hanno",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "hanno-crosses-at-an-island",
+        "hanno-sent-on-the-third-night"
+      ],
+      "keys": [],
+      "for": "hanno",
+      "leader": {
+        "person": "hanno",
+        "number": false,
+        "keys": [
+          {
+            "at": "umweg-insel",
+            "seconds": 0,
+            "show": "large"
+          },
+          {
+            "at": "umweg-geteilt",
+            "seconds": 1,
+            "show": "small"
+          }
+        ]
+      },
+      "note": "Hanno's part of the army, a day's march up the river; the number is not handed down.",
+      "men": [
+        {
+          "at": "umweg-insel",
+          "unknown": true,
+          "facts": [
+            "hanno-crosses-at-an-island"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volcae",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "men": [
+        {
+          "at": "umweg-insel",
+          "unknown": true,
+          "facts": [
+            "volcae-hold-the-far-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reiter",
+      "element": "counter.horse",
+      "side": "rome",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ],
+      "keys": [],
+      "for": "publius-scipio",
+      "note": "Scipio's three hundred horsemen.",
+      "men": [
+        {
+          "at": "umweg-insel",
+          "few": true,
+          "facts": [
+            "scipio-thinks-hannibal-far"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "floesse",
+      "element": "raft",
+      "side": "carthage",
+      "count": 2,
+      "basis": "source",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ],
+      "keys": [],
+      "for": "hanno"
+    }
+  ],
+  "intents": [
+    {
+      "id": "heer-steht",
+      "do": "hold",
+      "group": "heer",
+      "from": "umweg-insel",
+      "at": [
+        36100,
+        303400
+      ],
+      "fade": 0
+    },
+    {
+      "id": "volcae-stehen",
+      "do": "hold",
+      "group": "volcae",
+      "from": "umweg-insel",
+      "at": [
+        66600,
+        304400
+      ],
+      "fade": 0
+    },
+    {
+      "id": "hanno-hinauf",
+      "do": "march",
+      "group": "hanno",
+      "from": "umweg-insel +0.1",
+      "to": "umweg-insel +10",
+      "start": [
+        43100,
+        319900
+      ],
+      "via": [
+        [
+          45100,
+          327900
+        ],
+        [
+          52600,
+          334900
+        ]
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "hanno-hinueber",
+      "do": "cross",
+      "group": "hanno",
+      "from": "umweg-insel +11",
+      "to": "umweg-insel +18.5",
+      "via": [
+        [
+          52600,
+          334900
+        ],
+        [
+          76100,
+          336400
+        ]
+      ],
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ]
+    },
+    {
+      "id": "reiter-kommen",
+      "do": "march",
+      "group": "reiter",
+      "from": "umweg-geteilt +1",
+      "to": "umweg-geteilt.end",
+      "start": [
+        75100,
+        269900
+      ],
+      "via": [
+        [
+          70100,
+          281900
+        ]
+      ],
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ]
+    }
+  ],
+  "texts": [],
+  "troops": [
+    {
+      "at": 0,
+      "look": "men"
+    }
+  ],
+  "cities": [
+    {
+      "at": "umweg-insel",
+      "seconds": 0,
+      "show": {
+        "*": "hidden",
+        "massalia": "visible"
+      }
+    }
+  ],
+  "realms": [
+    {
+      "at": "umweg-insel",
+      "seconds": 0,
+      "year": 218
+    }
+  ],
+  "on_screen": [
+    {
+      "from": "umweg-insel",
+      "to": "uebergang-rauch",
+      "why": "Scene 5: Hanno's way round, and Scipio's riders."
+    }
+  ]
+}

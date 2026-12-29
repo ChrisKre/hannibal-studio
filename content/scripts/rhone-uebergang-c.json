@@ -176,7 +176,15 @@
         "gauls-caught-from-behind",
         "shouting-on-both-banks",
         "volcae-hold-the-far-bank"
-      ]
+      ],
+      "pace": {
+        "seconds": 58,
+        "sentences": [
+          0.4,
+          22,
+          30
+        ]
+      }
     },
     {
       "id": "uebergang-flucht",

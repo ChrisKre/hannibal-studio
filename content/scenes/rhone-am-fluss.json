@@ -1,0 +1,2128 @@
+{
+  "format": 1,
+  "title": "Am Fluss, nah: Falle und Übergang",
+  "script": "rhone-uebergang-c",
+  "stage": "rhone-crossing",
+  "status": "draft",
+  "timing": {
+    "words_per_minute": 130,
+    "pause": 0.6,
+    "tail": 1.5,
+    "voice": true,
+    "how": "Each beat lasts its speech (content/voice/rhone-uebergang-c.json) plus a pause of 0.6 s; the fight keeps the length its `pace` in the script gives."
+  },
+  "places": {
+    "crossing": {
+      "at": [
+        -6459,
+        -12820
+      ],
+      "why": "The crossing stage's mark `crossing`: reckoned by the studio from Polybius's 'about four days' march from the sea'; no source names the place."
+    }
+  },
+  "camera": [
+    {
+      "at": "falle-boote",
+      "look": [
+        -6185,
+        -13043
+      ],
+      "width_km": 5.2
+    },
+    {
+      "at": "uebergang-kampf +6",
+      "seconds": 18,
+      "look": [
+        -6088,
+        -13147
+      ],
+      "width_km": 3.4
+    },
+    {
+      "at": "uebergang-kampf +44",
+      "seconds": 16,
+      "look": [
+        -6185,
+        -13043
+      ],
+      "width_km": 5.2
+    }
+  ],
+  "groups": [
+    {
+      "id": "heer",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "rhone-crossing-place",
+        "army-across-and-camped"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "Hannibal's army on the west bank, three units for the one body the sources name."
+    },
+    {
+      "id": "heer-an-land",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "The rest of the army as it steps off the boats: one unit in the battle am-ufer."
+    },
+    {
+      "id": "vorn",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "carthaginians",
+      "note": "The armed men who go over first and step ashore in front of the Volcae."
+    },
+    {
+      "id": "hanno",
+      "element": "counter.foot",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "smoke-signal",
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "hanno",
+      "note": "Hanno's part of the army. It leaves up the near bank and comes back on the far one, behind the Volcae; the roads are drawn, not handed down."
+    },
+    {
+      "id": "gallier",
+      "element": "counter.foot",
+      "side": "gauls",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "volcae-hold-the-far-bank",
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "The Volcae on the far bank, three units for one people."
+    },
+    {
+      "id": "lager",
+      "element": "camp",
+      "side": "gauls",
+      "count": 1,
+      "basis": "invented",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "for": "volcae",
+      "note": "That there was a camp is the fact's; where it stood is invented."
+    },
+    {
+      "id": "lager-karthago",
+      "element": "camp",
+      "side": "carthage",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "army-across-and-camped"
+      ],
+      "keys": [],
+      "for": "carthaginian-army",
+      "note": "Hannibal's camp by the river, on the far bank."
+    },
+    {
+      "id": "feuer",
+      "element": "blaze",
+      "side": "neutral",
+      "count": 1,
+      "basis": "source",
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "keys": [],
+      "note": "Polybius: the camp set on fire."
+    },
+    {
+      "id": "boote-1",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "boote-2",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "boote-3",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "dugout-canoes",
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Boats bought and hollowed out: signs, not a count."
+    },
+    {
+      "id": "grosse-boote",
+      "element": "boat",
+      "side": "carthage",
+      "count": 3,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "size": 1.5,
+      "note": "The larger boats, upstream, to break the current."
+    },
+    {
+      "id": "pferde",
+      "element": "horse",
+      "side": "carthage",
+      "count": 4,
+      "basis": "source",
+      "facts": [
+        "boats-break-the-current"
+      ],
+      "keys": [],
+      "note": "Horses swimming behind the boats."
+    },
+    {
+      "id": "elefanten",
+      "element": "elephant",
+      "side": "carthage",
+      "count": 6,
+      "basis": "source",
+      "facts": [
+        "elephants-thirty-seven"
+      ],
+      "keys": [],
+      "for": "elephants",
+      "note": "Thirty-seven elephants as six signs: not a count."
+    }
+  ],
+  "intents": [
+    {
+      "id": "boote-1-kommen",
+      "do": "march",
+      "group": "boote-1",
+      "from": "falle-boote +1",
+      "to": "falle-boote +21",
+      "start": {
+        "points": [
+          [
+            -5608,
+            -11129
+          ],
+          [
+            -5615,
+            -11304
+          ],
+          [
+            -5641,
+            -11463
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -5630,
+              -11401
+            ],
+            [
+              -5665,
+              -11553
+            ],
+            [
+              -5708,
+              -11698
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5691,
+              -11642
+            ],
+            [
+              -5734,
+              -11787
+            ],
+            [
+              -5784,
+              -11926
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5761,
+              -11874
+            ],
+            [
+              -5821,
+              -12006
+            ],
+            [
+              -5882,
+              -12136
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5897,
+              -12054
+            ],
+            [
+              -5974,
+              -12171
+            ],
+            [
+              -6052,
+              -12288
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "boote-1-liegen",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "falle-hanno",
+      "facing": 129
+    },
+    {
+      "id": "boote-1-warten",
+      "do": "hold",
+      "group": "boote-1",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -5897,
+            -12054
+          ],
+          [
+            -5974,
+            -12171
+          ],
+          [
+            -6052,
+            -12288
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "boote-1-ueberfahrt",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "uebergang-rauch +5.0",
+      "to": "uebergang-geschrei +2.0",
+      "via": [
+        {
+          "points": [
+            [
+              -5897,
+              -12054
+            ],
+            [
+              -5974,
+              -12171
+            ],
+            [
+              -6052,
+              -12288
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5949,
+              -12203
+            ],
+            [
+              -6026,
+              -12320
+            ],
+            [
+              -6105,
+              -12436
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5999,
+              -12353
+            ],
+            [
+              -6081,
+              -12467
+            ],
+            [
+              -6167,
+              -12577
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6059,
+              -12501
+            ],
+            [
+              -6149,
+              -12609
+            ],
+            [
+              -6239,
+              -12716
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-1-holen",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "uebergang-kampf +34.0",
+      "to": "uebergang-kampf +44.0",
+      "via": [
+        {
+          "points": [
+            [
+              -6059,
+              -12501
+            ],
+            [
+              -6149,
+              -12609
+            ],
+            [
+              -6239,
+              -12716
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6112,
+              -12381
+            ],
+            [
+              -6194,
+              -12495
+            ],
+            [
+              -6284,
+              -12602
+            ]
+          ]
+        }
+      ],
+      "facing": 309
+    },
+    {
+      "id": "boote-1-wieder",
+      "do": "cross",
+      "group": "boote-1",
+      "from": "uebergang-kampf +51.0",
+      "to": "uebergang-lager +0.2",
+      "via": [
+        {
+          "points": [
+            [
+              -6112,
+              -12381
+            ],
+            [
+              -6194,
+              -12495
+            ],
+            [
+              -6284,
+              -12602
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6059,
+              -12501
+            ],
+            [
+              -6149,
+              -12609
+            ],
+            [
+              -6239,
+              -12716
+            ]
+          ]
+        }
+      ],
+      "facing": 140
+    },
+    {
+      "id": "boote-2-kommen",
+      "do": "march",
+      "group": "boote-2",
+      "from": "falle-boote +0.1",
+      "to": "falle-boote +18",
+      "start": {
+        "points": [
+          [
+            -5711,
+            -11708
+          ],
+          [
+            -5752,
+            -11855
+          ],
+          [
+            -5813,
+            -11986
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -5779,
+              -11912
+            ],
+            [
+              -5837,
+              -12045
+            ],
+            [
+              -5907,
+              -12169
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5863,
+              -12103
+            ],
+            [
+              -5941,
+              -12220
+            ],
+            [
+              -6016,
+              -12339
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5973,
+              -12273
+            ],
+            [
+              -6052,
+              -12390
+            ],
+            [
+              -6134,
+              -12503
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6129,
+              -12406
+            ],
+            [
+              -6213,
+              -12518
+            ],
+            [
+              -6303,
+              -12626
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "boote-2-liegen",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "falle-hanno",
+      "facing": 129
+    },
+    {
+      "id": "boote-2-warten",
+      "do": "hold",
+      "group": "boote-2",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -6129,
+            -12406
+          ],
+          [
+            -6213,
+            -12518
+          ],
+          [
+            -6303,
+            -12626
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "boote-2-ueberfahrt",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "uebergang-rauch +5.25",
+      "to": "uebergang-geschrei +2.3",
+      "via": [
+        {
+          "points": [
+            [
+              -6129,
+              -12406
+            ],
+            [
+              -6213,
+              -12518
+            ],
+            [
+              -6303,
+              -12626
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6190,
+              -12548
+            ],
+            [
+              -6281,
+              -12654
+            ],
+            [
+              -6375,
+              -12758
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6259,
+              -12683
+            ],
+            [
+              -6354,
+              -12786
+            ],
+            [
+              -6452,
+              -12887
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6335,
+              -12818
+            ],
+            [
+              -6434,
+              -12918
+            ],
+            [
+              -6532,
+              -13019
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-2-holen",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "uebergang-kampf +34.4",
+      "to": "uebergang-kampf +44.4",
+      "via": [
+        {
+          "points": [
+            [
+              -6335,
+              -12818
+            ],
+            [
+              -6434,
+              -12918
+            ],
+            [
+              -6532,
+              -13019
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6376,
+              -12708
+            ],
+            [
+              -6471,
+              -12811
+            ],
+            [
+              -6570,
+              -12911
+            ]
+          ]
+        }
+      ],
+      "facing": 309
+    },
+    {
+      "id": "boote-2-wieder",
+      "do": "cross",
+      "group": "boote-2",
+      "from": "uebergang-kampf +51.4",
+      "to": "uebergang-lager +0.4",
+      "via": [
+        {
+          "points": [
+            [
+              -6376,
+              -12708
+            ],
+            [
+              -6471,
+              -12811
+            ],
+            [
+              -6570,
+              -12911
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6335,
+              -12818
+            ],
+            [
+              -6434,
+              -12918
+            ],
+            [
+              -6532,
+              -13019
+            ]
+          ]
+        }
+      ],
+      "facing": 140
+    },
+    {
+      "id": "boote-3-kommen",
+      "do": "march",
+      "group": "boote-3",
+      "from": "falle-boote +0.1",
+      "to": "falle-boote +15",
+      "start": {
+        "points": [
+          [
+            -5945,
+            -12232
+          ],
+          [
+            -6024,
+            -12349
+          ],
+          [
+            -6104,
+            -12464
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -6040,
+              -12372
+            ],
+            [
+              -6120,
+              -12487
+            ],
+            [
+              -6210,
+              -12594
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6138,
+              -12508
+            ],
+            [
+              -6227,
+              -12616
+            ],
+            [
+              -6318,
+              -12722
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6246,
+              -12636
+            ],
+            [
+              -6339,
+              -12741
+            ],
+            [
+              -6436,
+              -12842
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6396,
+              -12730
+            ],
+            [
+              -6491,
+              -12833
+            ],
+            [
+              -6588,
+              -12935
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "dugout-canoes"
+      ]
+    },
+    {
+      "id": "boote-3-liegen",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "falle-hanno",
+      "facing": 129
+    },
+    {
+      "id": "boote-3-warten",
+      "do": "hold",
+      "group": "boote-3",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -6396,
+            -12730
+          ],
+          [
+            -6491,
+            -12833
+          ],
+          [
+            -6588,
+            -12935
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "boote-3-ueberfahrt",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "uebergang-rauch +5.5",
+      "to": "uebergang-geschrei +2.6",
+      "via": [
+        {
+          "points": [
+            [
+              -6396,
+              -12730
+            ],
+            [
+              -6491,
+              -12833
+            ],
+            [
+              -6588,
+              -12935
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6471,
+              -12861
+            ],
+            [
+              -6570,
+              -12961
+            ],
+            [
+              -6666,
+              -13063
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6549,
+              -12989
+            ],
+            [
+              -6646,
+              -13090
+            ],
+            [
+              -6732,
+              -13200
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6626,
+              -13123
+            ],
+            [
+              -6711,
+              -13234
+            ],
+            [
+              -6795,
+              -13347
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "boote-3-holen",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "uebergang-kampf +34.8",
+      "to": "uebergang-kampf +44.8",
+      "via": [
+        {
+          "points": [
+            [
+              -6626,
+              -13123
+            ],
+            [
+              -6711,
+              -13234
+            ],
+            [
+              -6795,
+              -13347
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6666,
+              -13013
+            ],
+            [
+              -6756,
+              -13120
+            ],
+            [
+              -6843,
+              -13231
+            ]
+          ]
+        }
+      ],
+      "facing": 309
+    },
+    {
+      "id": "boote-3-wieder",
+      "do": "cross",
+      "group": "boote-3",
+      "from": "uebergang-kampf +51.8",
+      "to": "uebergang-lager +0.6",
+      "via": [
+        {
+          "points": [
+            [
+              -6666,
+              -13013
+            ],
+            [
+              -6756,
+              -13120
+            ],
+            [
+              -6843,
+              -13231
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6626,
+              -13123
+            ],
+            [
+              -6711,
+              -13234
+            ],
+            [
+              -6795,
+              -13347
+            ]
+          ]
+        }
+      ],
+      "facing": 140
+    },
+    {
+      "id": "grosse-boote-warten",
+      "do": "hold",
+      "group": "grosse-boote",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -5671,
+            -11322
+          ],
+          [
+            -5706,
+            -11539
+          ],
+          [
+            -5759,
+            -11740
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "grosse-boote-fahren",
+      "do": "cross",
+      "group": "grosse-boote",
+      "from": "uebergang-rauch +4.5",
+      "to": "uebergang-geschrei +1.5",
+      "via": [
+        {
+          "points": [
+            [
+              -5671,
+              -11322
+            ],
+            [
+              -5706,
+              -11539
+            ],
+            [
+              -5759,
+              -11740
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5657,
+              -11527
+            ],
+            [
+              -5716,
+              -11724
+            ],
+            [
+              -5781,
+              -11916
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5669,
+              -11711
+            ],
+            [
+              -5733,
+              -11903
+            ],
+            [
+              -5807,
+              -12088
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "pferde-im-wasser",
+      "do": "hold",
+      "group": "pferde",
+      "from": "uebergang-rauch +5.5",
+      "at": {
+        "points": [
+          [
+            -6042,
+            -12181
+          ],
+          [
+            -6192,
+            -12419
+          ],
+          [
+            -6370,
+            -12636
+          ],
+          [
+            -6560,
+            -12842
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 1
+    },
+    {
+      "id": "pferde-schwimmen",
+      "do": "cross",
+      "group": "pferde",
+      "from": "uebergang-rauch +6",
+      "to": "uebergang-geschrei +3",
+      "via": [
+        {
+          "points": [
+            [
+              -6042,
+              -12181
+            ],
+            [
+              -6192,
+              -12419
+            ],
+            [
+              -6370,
+              -12636
+            ],
+            [
+              -6560,
+              -12842
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6098,
+              -12327
+            ],
+            [
+              -6263,
+              -12553
+            ],
+            [
+              -6447,
+              -12764
+            ],
+            [
+              -6642,
+              -12966
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6155,
+              -12471
+            ],
+            [
+              -6335,
+              -12686
+            ],
+            [
+              -6527,
+              -12891
+            ],
+            [
+              -6719,
+              -13095
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -6228,
+              -12609
+            ],
+            [
+              -6417,
+              -12816
+            ],
+            [
+              -6610,
+              -13020
+            ],
+            [
+              -6788,
+              -13236
+            ]
+          ]
+        }
+      ],
+      "facing": 140,
+      "vanish": {
+        "at": "uebergang-kampf +1",
+        "seconds": 2
+      },
+      "facts": [
+        "boats-break-the-current"
+      ]
+    },
+    {
+      "id": "heer-steht",
+      "do": "hold",
+      "group": "heer",
+      "from": "falle-boote",
+      "at": {
+        "points": [
+          [
+            -7457,
+            -12167
+          ],
+          [
+            -7721,
+            -12493
+          ],
+          [
+            -7986,
+            -12820
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "vorn-kommt",
+      "do": "march",
+      "group": "vorn",
+      "from": "falle-boote +0.1",
+      "to": "falle-boote +12",
+      "start": {
+        "points": [
+          [
+            -6877,
+            -12071
+          ],
+          [
+            -7116,
+            -12366
+          ],
+          [
+            -7355,
+            -12661
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -6535,
+              -12347
+            ],
+            [
+              -6774,
+              -12643
+            ],
+            [
+              -7013,
+              -12938
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "rhone-crossing-place"
+      ]
+    },
+    {
+      "id": "elefanten-stehen",
+      "do": "hold",
+      "group": "elefanten",
+      "from": "falle-boote",
+      "at": {
+        "points": [
+          [
+            -7638,
+            -13551
+          ],
+          [
+            -7747,
+            -13463
+          ],
+          [
+            -7667,
+            -13682
+          ],
+          [
+            -7776,
+            -13594
+          ],
+          [
+            -7790,
+            -13738
+          ],
+          [
+            -7898,
+            -13650
+          ]
+        ]
+      },
+      "facing": 129,
+      "fade": 0
+    },
+    {
+      "id": "hanno-steht",
+      "do": "hold",
+      "group": "hanno",
+      "from": "falle-boote",
+      "at": {
+        "points": [
+          [
+            -6990,
+            -11670
+          ],
+          [
+            -7239,
+            -11469
+          ],
+          [
+            -7487,
+            -11267
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "hanno-geht",
+      "do": "march",
+      "group": "hanno",
+      "from": "falle-hanno +1.5",
+      "to": "falle-hanno.end",
+      "via": [
+        {
+          "points": [
+            [
+              -6203,
+              -11175
+            ],
+            [
+              -6494,
+              -11248
+            ],
+            [
+              -6782,
+              -11350
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "id": "volcae-kommen",
+      "do": "march",
+      "group": "gallier",
+      "from": "falle-boote +3",
+      "to": "falle-frage +2",
+      "start": {
+        "points": [
+          [
+            -4726,
+            -13658
+          ],
+          [
+            -4915,
+            -13891
+          ],
+          [
+            -5104,
+            -14124
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -5397,
+              -13294
+            ],
+            [
+              -5586,
+              -13528
+            ],
+            [
+              -5775,
+              -13761
+            ]
+          ]
+        },
+        {
+          "points": [
+            [
+              -5746,
+              -13089
+            ],
+            [
+              -5935,
+              -13322
+            ],
+            [
+              -6124,
+              -13556
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    },
+    {
+      "id": "volcae-im-lager",
+      "do": "hold",
+      "group": "gallier",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -5404,
+            -13366
+          ],
+          [
+            -5593,
+            -13599
+          ],
+          [
+            -5782,
+            -13832
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "volcae-ans-wasser",
+      "do": "march",
+      "group": "gallier",
+      "from": "uebergang-boote +2",
+      "to": "uebergang-geschrei",
+      "via": [
+        {
+          "points": [
+            [
+              -5847,
+              -13007
+            ],
+            [
+              -6036,
+              -13241
+            ],
+            [
+              -6225,
+              -13474
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "volcae-weg",
+      "do": "hold",
+      "group": "gallier",
+      "from": "uebergang-geschrei +0.05",
+      "vanish": {
+        "at": "uebergang-geschrei +0.05",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "lager-steht",
+      "do": "camp",
+      "group": "lager",
+      "from": "falle-frage",
+      "at": [
+        -4700,
+        -12700
+      ],
+      "fade": 2
+    },
+    {
+      "id": "feuer-im-lager",
+      "do": "hold",
+      "group": "feuer",
+      "from": "uebergang-geschrei +0.5",
+      "at": [
+        -4700,
+        -12700
+      ],
+      "fade": 3,
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "vorn-wartet",
+      "do": "hold",
+      "group": "vorn",
+      "from": "uebergang-rauch",
+      "at": {
+        "points": [
+          [
+            -6535,
+            -12347
+          ],
+          [
+            -6774,
+            -12643
+          ],
+          [
+            -7013,
+            -12938
+          ]
+        ]
+      },
+      "fade": 0
+    },
+    {
+      "id": "vorn-steigt-ein",
+      "do": "march",
+      "group": "vorn",
+      "from": "uebergang-rauch +2",
+      "to": "uebergang-rauch +6",
+      "via": [
+        {
+          "points": [
+            [
+              -6430,
+              -12432
+            ],
+            [
+              -6669,
+              -12728
+            ],
+            [
+              -6908,
+              -13023
+            ]
+          ]
+        }
+      ],
+      "vanish": {
+        "at": "uebergang-rauch +3.5",
+        "seconds": 2.5
+      },
+      "facts": [
+        "smoke-signal"
+      ]
+    },
+    {
+      "id": "heer-steigt-ein",
+      "do": "march",
+      "group": "heer",
+      "from": "uebergang-kampf +36",
+      "to": "uebergang-kampf +50",
+      "via": [
+        {
+          "points": [
+            [
+              -6843,
+              -12664
+            ],
+            [
+              -7107,
+              -12991
+            ],
+            [
+              -7372,
+              -13317
+            ]
+          ]
+        }
+      ],
+      "vanish": {
+        "at": "uebergang-kampf +48",
+        "seconds": 3
+      },
+      "facts": [
+        "army-across-and-camped"
+      ]
+    },
+    {
+      "id": "hanno-kommt",
+      "do": "march",
+      "group": "hanno",
+      "from": "uebergang-rauch +0.1",
+      "to": "uebergang-geschrei",
+      "start": {
+        "points": [
+          [
+            -3567,
+            -13052
+          ],
+          [
+            -3494,
+            -13343
+          ],
+          [
+            -3421,
+            -13634
+          ]
+        ]
+      },
+      "via": [
+        {
+          "points": [
+            [
+              -4833,
+              -13185
+            ],
+            [
+              -4760,
+              -13476
+            ],
+            [
+              -4686,
+              -13767
+            ]
+          ]
+        }
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    },
+    {
+      "id": "hanno-weg",
+      "do": "hold",
+      "group": "hanno",
+      "from": "uebergang-geschrei +0.05",
+      "vanish": {
+        "at": "uebergang-geschrei +0.05",
+        "seconds": 0
+      }
+    },
+    {
+      "id": "lager-karthago",
+      "do": "camp",
+      "group": "lager-karthago",
+      "from": "uebergang-lager +2",
+      "at": [
+        -6143,
+        -14119
+      ],
+      "fade": 2,
+      "facts": [
+        "army-across-and-camped"
+      ]
+    }
+  ],
+  "battles": [
+    {
+      "id": "am-ufer",
+      "from": "uebergang-geschrei",
+      "at": [
+        -6370,
+        -12970
+      ],
+      "ahead": 129,
+      "version": 1,
+      "facts": [
+        "gauls-caught-from-behind"
+      ],
+      "assume": "The sources say that Hanno's men fell on the Gauls from behind while others stepped off the boats, that they tried both ways, were thrown back and fled (Livy 21.28, Polybius 3.43). Everything finer is the picture's: three units on each side, where they stand, how long it lasts, who falls and which way they run. No number of blocks is a number of men.",
+      "units": [
+        {
+          "id": "g1",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g2",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            0,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "g3",
+          "group": "gallier",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            300,
+            430
+          ],
+          "facing": 180
+        },
+        {
+          "id": "h1",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -800,
+            1330
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h2",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -620,
+            1570
+          ],
+          "facing": 127
+        },
+        {
+          "id": "h3",
+          "group": "hanno",
+          "blocks": 25,
+          "files": 5,
+          "at": [
+            -440,
+            1810
+          ],
+          "facing": 127
+        },
+        {
+          "id": "v1",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v2",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "v3",
+          "group": "vorn",
+          "blocks": 25,
+          "files": 5
+        },
+        {
+          "id": "k1",
+          "group": "heer-an-land",
+          "blocks": 25,
+          "files": 5
+        }
+      ],
+      "steps": [
+        {
+          "at": "uebergang-geschrei +3",
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "do": "land",
+          "from": [
+            "boote-1",
+            "boote-2",
+            "boote-3"
+          ],
+          "form": [
+            [
+              -300,
+              350
+            ],
+            [
+              0,
+              340
+            ],
+            [
+              300,
+              340
+            ]
+          ]
+        },
+        {
+          "at": "uebergang-lager +1.5",
+          "units": [
+            "k1"
+          ],
+          "do": "land",
+          "from": [
+            "boote-3"
+          ],
+          "form": [
+            [
+              640,
+              340
+            ]
+          ]
+        }
+      ],
+      "meet": [
+        {
+          "units": [
+            "h1",
+            "h2",
+            "h3"
+          ],
+          "on": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "from": "rear",
+          "pace": "charge",
+          "contact": "uebergang-kampf +17"
+        },
+        {
+          "units": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "on": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "contact": "uebergang-kampf +21"
+        }
+      ],
+      "ends": [
+        {
+          "units": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "at": "uebergang-flucht +0.3",
+          "how": "flee",
+          "ways": [
+            [
+              [
+                650,
+                570
+              ],
+              [
+                950,
+                1500
+              ],
+              [
+                1200,
+                3200
+              ]
+            ],
+            [
+              [
+                -650,
+                570
+              ],
+              [
+                -850,
+                1400
+              ],
+              [
+                -500,
+                3200
+              ]
+            ]
+          ]
+        }
+      ],
+      "losses": {
+        "g1": 11,
+        "g2": 10,
+        "g3": 10,
+        "v1": 3,
+        "v2": 3,
+        "v3": 2,
+        "h1": 2,
+        "h2": 2,
+        "h3": 1
+      }
+    }
+  ],
+  "texts": [
+    {
+      "text": "3. Nacht",
+      "kind": "counter",
+      "from": "falle-hanno +0.8",
+      "to": "falle-hanno.end",
+      "screen": [
+        0.07,
+        0.1
+      ],
+      "facts": [
+        "hanno-sent-on-the-third-night"
+      ]
+    },
+    {
+      "text": "Hanno",
+      "kind": "label",
+      "from": "falle-hanno +4",
+      "to": "falle-hanno +10",
+      "on": [
+        -7284,
+        -11715
+      ],
+      "facts": [
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "text": "Volcae",
+      "kind": "label",
+      "from": "falle-volcae +2",
+      "to": "falle-volcae.end",
+      "on": [
+        -5765,
+        -13653
+      ],
+      "facts": [
+        "volcae-hold-the-far-bank"
+      ]
+    }
+  ],
+  "time": [
+    {
+      "at": "falle-boote",
+      "light": "day",
+      "hour": "Stunde unbekannt",
+      "assume": "No source gives the hour; day claims nothing here."
+    },
+    {
+      "at": "falle-hanno",
+      "seconds": 2.5,
+      "light": "night",
+      "hour": "3. Nacht",
+      "facts": [
+        "hanno-sent-on-the-third-night",
+        "livy-hanno-orders"
+      ]
+    },
+    {
+      "at": "uebergang-rauch",
+      "seconds": 0,
+      "light": "golden",
+      "hour": "nach der 5. Nacht",
+      "assume": "The crossing follows the fifth night (crossing-on-the-fifth-night); early light is inferred."
+    },
+    {
+      "at": "uebergang-geschrei",
+      "seconds": 10,
+      "light": "day",
+      "hour": "Morgen",
+      "assume": "As above."
+    }
+  ],
+  "smoke": [
+    {
+      "at": "uebergang-rauch +0.8",
+      "on": [
+        -3950,
+        -12150
+      ],
+      "seconds": 14,
+      "facts": [
+        "smoke-signal"
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "at": "uebergang-geschrei +0.5",
+      "on": [
+        -4700,
+        -12700
+      ],
+      "facts": [
+        "gauls-caught-from-behind"
+      ]
+    }
+  ],
+  "troops": [
+    {
+      "at": 0,
+      "look": "men"
+    }
+  ],
+  "on_screen": [
+    {
+      "from": "falle-boote",
+      "to": "umweg-insel",
+      "why": "Scene 4: the boats, the far bank, the choice, Hanno goes."
+    },
+    {
+      "from": "uebergang-rauch",
+      "to": "entscheidung-numidier",
+      "why": "Scene 6: the crossing and the fight."
+    }
+  ],
+  "sounds": [
+    {
+      "sound": "river-current",
+      "at": "falle-boote",
+      "until": "entscheidung-numidier",
+      "gain": -28
+    },
+    {
+      "sound": "crowd-shout",
+      "at": "uebergang-geschrei",
+      "until": "uebergang-geschrei +4",
+      "gain": -18
+    },
+    {
+      "sound": "fire-crackle",
+      "at": "uebergang-geschrei +1",
+      "until": "uebergang-kampf +30",
+      "gain": -22
+    }
+  ]
+}
