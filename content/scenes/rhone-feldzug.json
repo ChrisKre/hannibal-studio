@@ -24,8 +24,8 @@
     {
       "at": "umweg-insel",
       "look": [
-        62000,
-        303000
+        58000,
+        311000
       ],
       "width_km": 170
     }
@@ -93,10 +93,8 @@
       "men": [
         {
           "at": "umweg-insel",
-          "unknown": true,
-          "facts": [
-            "hanno-crosses-at-an-island"
-          ]
+          "foot": 4000,
+          "assume": "How many men Hanno had is not handed down; one small band stands for them, and no number is shown."
         }
       ]
     },
@@ -153,6 +151,7 @@
         "hanno-crosses-at-an-island"
       ],
       "keys": [],
+      "size": 0.7,
       "for": "hanno"
     }
   ],
@@ -174,8 +173,8 @@
       "group": "volcae",
       "from": "umweg-insel",
       "at": [
-        66600,
-        304400
+        64500,
+        304500
       ],
       "fade": 0
     },
@@ -184,19 +183,15 @@
       "do": "march",
       "group": "hanno",
       "from": "umweg-insel +0.1",
-      "to": "umweg-insel +10",
+      "to": "umweg-insel +11",
       "start": [
-        43100,
-        319900
+        51300,
+        325200
       ],
       "via": [
         [
-          45100,
-          327900
-        ],
-        [
-          52600,
-          334900
+          57000,
+          335000
         ]
       ],
       "facts": [
@@ -207,18 +202,46 @@
       "id": "hanno-hinueber",
       "do": "cross",
       "group": "hanno",
-      "from": "umweg-insel +11",
-      "to": "umweg-insel +18.5",
+      "from": "umweg-insel +11.2",
+      "to": "umweg-geteilt +1.5",
       "via": [
         [
-          52600,
-          334900
+          57000,
+          335000
         ],
         [
-          76100,
-          336400
+          72500,
+          334500
         ]
       ],
+      "how": "On rafts; the Spaniards swim on their shields (Livy).",
+      "facts": [
+        "hanno-crosses-at-an-island"
+      ]
+    },
+    {
+      "id": "floesse-liegen",
+      "do": "hold",
+      "group": "floesse",
+      "from": "umweg-insel +8",
+      "at": {
+        "points": [
+          [
+            63000,
+            336000
+          ],
+          [
+            65000,
+            333000
+          ]
+        ]
+      },
+      "facing": 80,
+      "fade": 1.5,
+      "vanish": {
+        "at": "umweg-geteilt +1",
+        "seconds": 1
+      },
       "facts": [
         "hanno-crosses-at-an-island"
       ]
@@ -230,13 +253,13 @@
       "from": "umweg-geteilt +1",
       "to": "umweg-geteilt.end",
       "start": [
-        75100,
-        269900
+        62800,
+        272000
       ],
       "via": [
         [
-          70100,
-          281900
+          61000,
+          285000
         ]
       ],
       "facts": [
@@ -244,7 +267,21 @@
       ]
     }
   ],
-  "texts": [],
+  "texts": [
+    {
+      "text": "Scipios Reiter",
+      "kind": "label",
+      "from": "umweg-geteilt +2",
+      "to": "umweg-geteilt.end",
+      "on": [
+        77000,
+        279000
+      ],
+      "facts": [
+        "scipio-thinks-hannibal-far"
+      ]
+    }
+  ],
   "troops": [
     {
       "at": 0,
