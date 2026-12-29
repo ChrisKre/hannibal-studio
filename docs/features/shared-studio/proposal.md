@@ -12,10 +12,10 @@ The setup is decided, the steps are the proposal the owner said yes to on 29 Dec
 
 ## Left of step 1, and when it is done
 
-Each of these needs a second series, or a move that a later step makes anyway. The last names stand in 7 files, 17 lines.
+Each of these needs a second series, or a move that a later step makes anyway. The last names stand in 6 files, 9 lines.
 
 - **Step 2 goes on with** fire, camps and banners. They wait until the marching column is merged, which changes the same code.
-- **With step 2:** the pieces, the element catalogue and the city models (`src/web/block-cities.ts`) still know Gauls, Rome and eight cities. They leave with the folders of the effects.
+- **With step 2:** the pieces and the element catalogue still know Gauls and Rome (the city models no longer name a city: their plans are in `data/city-plans.json`). They leave with the folders of the effects.
 - **With step 3:** the settings are read from this repository's `data/`, not from the folder named by `HANNIBAL_ROOT`. Each series gets its own once it has a folder.
 - **With step 4:** years count before Christ only, in the events and on the map over time. The first explainer has years after Christ and shows what is needed.
 - **With step 5:** the campaign map colours the land of two sides. The settings say which two; a third needs a change in the drawing.

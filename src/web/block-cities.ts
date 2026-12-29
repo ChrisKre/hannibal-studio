@@ -1,162 +1,220 @@
 /**
- * The cities of the campaign map: models far larger than life, each with the shape that tells it apart, simplified for a
- * wide picture (few large houses, thick walls). One unit is one part of 41 across Rome or Carthage. Every outline, hill,
- * temple and house is invented (docs/features/map-and-terrain/formats.md, "What no fact backs").
+ * Draws the cities of the campaign map (#657): the land that rises under each, in the ground's own material, so that it is
+ * the same rock and grass, and the pieces on it. What stands where is worked out in src/scene/city-land.ts.
  */
 import * as T from "three";
-import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
-import { H } from "../scene/blocks.ts";
-import { box, cylinder, paint, roof, shade } from "./block-shapes.ts";
+import style from "../../data/block-style.json" with { type: "json" };
+import type { Footing } from "../scene/block-ground.ts";
+import { CITY_WIDE, type CityStand, MAP } from "../scene/block-map.ts";
+import { cityLand, type CityLand, cityPieces, growing, type Piece, standsUp } from "../scene/city-land.ts";
+import { partShape } from "./block-shapes.ts";
 
-type Point = [number, number];
-interface Plan {
-  outline: Point[];
-  /** x, y, radius, height. */
-  hills?: [number, number, number, number][];
-  /** Kept free of houses: x, y, radius. */
-  free?: [number, number, number][];
-  seed: number;
-  /** The share of red roofs. */
-  red: number;
-  tall?: number;
-  wall: number;
-  step?: number;
-  /** What stands out: temples, towers, a harbour. */
-  more: (base: number) => T.BufferGeometry[];
-}
-const [STONE, PLASTER, RED, BROWN, WOOD, WATER] = ["#6f6450", "#7d705a", "#6e4635", "#5a4232", "#5b4029", "#29506a"];
-const PI = Math.PI;
+type Shader = { uniforms: Record<string, { value: unknown }>; vertexShader: string; fragmentShader: string };
+type Uniforms = Record<string, { value: any }>;
+const clamp = (v: number) => Math.min(1, Math.max(0, v));
+const ss = (a: number, b: number, v: number) => ((u) => u * u * (3 - 2 * u))(clamp((v - a) / (b - a)));
+const topOf = (side: string | null | undefined) => new T.Color(side ? (style.sides as Record<string, { top: string }>)[side]!.top : MAP.city_free);
 
-const inside = (P: Point[], x: number, y: number) => {
-  let c = false;
-  for (let i = 0, j = P.length - 1; i < P.length; j = i++) if (P[i]![1] > y !== P[j]![1] > y && x < ((P[j]![0] - P[i]![0]) * (y - P[i]![1])) / (P[j]![1] - P[i]![1]) + P[i]![0]) c = !c;
-  return c;
+/** Directions for which the ground's shader knows how far a city's land reaches. */
+const AROUND = 128;
+/** The raised land is a sheet of so many cells, so many units from its middle to its edge. */
+const [CELLS, HALF] = [150, 31];
+
+/** GLSL for the ground and its shadow: the stage's own land is left out where a city's risen land lies in its place. */
+export const HOLES = (n: number) => `uniform sampler2D rr;uniform vec4 rc[${n}];void hole(vec2 w){for(int i=0;i<${n};i++){vec4 o=rc[i];if(o.w<.5)continue;vec2 q=(w-o.xy)/o.z;float R=length(q);if(R>40.)continue;float r=texture2D(rr,vec2(atan(-q.y,q.x)/6.28318530718,(float(i)+.5)/${n}.)).r;if(R<r*1.38)discard;}}`;
+export const holeUniforms = (n: number): Uniforms => {
+  const reaches = new T.DataTexture(new Float32Array(AROUND * n), AROUND, n, T.RedFormat, T.FloatType);
+  reaches.wrapS = T.RepeatWrapping;
+  return { rr: { value: reaches }, rc: { value: Array.from({ length: n }, () => new T.Vector4()) } };
 };
-const oval = (rx: number, ry: number, n: number): Point[] =>
-  Array.from({ length: n }, (_, i) => {
-    const a = (i / n) * 2 * PI;
-    const k = 1 + 0.07 * Math.sin(a * 3 + 2) + 0.042 * Math.sin(a * 5 + 4);
-    return [Math.cos(a) * rx * k, Math.sin(a) * ry * k];
-  });
-const placed = (L: T.BufferGeometry[], x: number, y: number, z: number, turn: number) => {
-  const g = mergeGeometries(L);
-  g.rotateY(turn);
-  g.translate(x, z, -y);
+
+/** One of each shape, 1 by 1 by 1, its foot at 0. */
+function shapeOf(kind: Piece["shape"]): T.BufferGeometry {
+  if (kind === "roof") return partShape("tent");
+  const g = kind === "box" ? new T.BoxGeometry(1, 1, 1) : kind === "cone" ? new T.ConeGeometry(0.5, 1, 6) : new T.CylinderGeometry(0.5, 0.5, 1, kind === "pole" ? 6 : 30);
+  g.translate(0, 0.5, 0);
   return g;
-};
-const tower = (x: number, y: number, z: number, w: number, h: number, turn = 0) =>
-  placed([box(w, h + 3, w, 0, h / 2 - 1.5, 0, shade(STONE, 1.15)), box(w * 1.2, 1.1, w * 1.2, 0, h + 0.3, 0, shade(STONE, 1.3))], x, y, z, turn);
-const temple = (x: number, y: number, z: number, long: number, deep: number, high: number, turn: number, colour = "#6d6250") => {
-  const [l, w, h] = [long * 1.75, deep * 1.75, high * 1.6];
-  return placed([box(l, h, w, 0, h / 2, 0, shade(PLASTER, 1.5)), roof(l * 1.12, w * 0.45, w * 1.2, 0, h, 0, colour)], x, y, z, turn);
-};
-const ring = (r0: number, r1: number, h: number, x: number, z: number, y: number, c: T.Color) => {
-  const s = new T.Shape();
-  s.absarc(0, 0, r1, 0, 2 * PI);
-  const q = new T.Path();
-  q.absarc(0, 0, r0, 0, 2 * PI, true);
-  s.holes.push(q);
-  const g = new T.ExtrudeGeometry(s, { depth: h, bevelEnabled: false, curveSegments: 24 });
-  g.rotateX(-PI / 2);
-  g.translate(x, z, -y);
-  return paint(g, c);
+}
+/** Weathered like the land, by the same noise; darker at the foot; lit windows; and only what is far larger than a city casts a shadow on it. */
+const patch = (U: Uniforms, noise: string) => (q: Shader) => {
+  Object.assign(q.uniforms, U);
+  q.vertexShader = q.vertexShader
+    .replace("#include <common>", "#include <common>\nattribute vec4 tell;uniform vec3 sunward;varying vec2 lit;varying vec3 wq;")
+    .replace("#include <begin_vertex>", "#include <begin_vertex>\nlit=vec2(tell.x,mix(1.,.55+.45*position.y,tell.y));wq=vec3(tell.z,0.,tell.w)+position;")
+    .replace("#include <worldpos_vertex>", "#include <worldpos_vertex>\n#ifdef USE_SHADOWMAP\nworldPosition.xyz+=sunward;\n#endif");
+  q.fragmentShader = q.fragmentShader
+    .replace("#include <common>", `#include <common>\nvarying vec2 lit;varying vec3 wq;${noise}`)
+    .replace("#include <color_fragment>", "#include <color_fragment>\ndiffuseColor.rgb*=lit.y*(.74+.3*fb(wq.xz*1.7+wq.y*.8)+.26*fb(wq.xz*.35+9.));")
+    .replace("#include <normal_fragment_maps>", "#include <normal_fragment_maps>\nnormal=normalize(normal+.5*(vec3(fb(wq.xz*2.3+wq.y),fb(wq.zx*2.3+wq.y+7.),fb(wq.xz*2.1+19.))-.5));")
+    .replace("#include <emissivemap_fragment>", "totalEmissiveRadiance+=vec3(.95,.5,.15)*lit.x;");
 };
 
-function build(o: Plan): T.BufferGeometry {
-  const L: T.BufferGeometry[] = [];
-  const { outline: P, hills = [], free = [], seed, wall } = o;
-  const [cx, cy] = [0, 1].map((k) => P.reduce((a, p) => a + p[k]!, 0) / P.length) as Point;
-  const hill = (x: number, y: number) => hills.reduce((a, [X, Y, r, h]) => Math.max(a, h * Math.max(0, 1 - (Math.hypot(x - X, y - Y) / r) ** 2)), 0);
-  const base = 1.6;
-  // The ground under the city, so that it stands clear on the map.
-  const foot = new T.ExtrudeGeometry(new T.Shape(P.map((p) => new T.Vector2(cx + (p[0] - cx) * 1.13, cy + (p[1] - cy) * 1.13))), { depth: 9, bevelEnabled: true, bevelThickness: 0.8, bevelSize: 0.9, bevelSegments: 1 });
-  foot.rotateX(-PI / 2);
-  foot.translate(0, -8.4 + base - 0.8, 0);
-  L.push(paint(foot, (x, y, z) => shade("#6f6350", y > 0 ? 0.92 + 0.16 * H(Math.round(x), Math.round(z)) : 0.62)));
-  for (const [X, Y, r, h] of hills) {
-    const g = new T.ConeGeometry(r * 1.15, h, 16, 4, true);
-    const p = g.attributes.position;
-    for (let i = 0; i < p.count; i++) p.setY(i, h * Math.max(0, 1 - (Math.hypot(p.getX(i), p.getZ(i)) / (r * 1.15)) ** 2));
-    g.deleteAttribute("normal");
-    g.translate(X, base, -Y);
-    L.push(paint(g, (x, _y, z) => shade("#655a48", 0.8 + 0.3 * H(Math.round(x * 2), Math.round(z * 2)))));
+export interface CityTools {
+  scene: T.Scene;
+  on: Footing;
+  /** The ground's own material without its holes. */
+  sheet: T.Material;
+  /** A material of the studio with this change, without ink: houses this small would be nothing but lines. */
+  toon: (more: (q: Shader) => void) => T.Material;
+  noise: string;
+  /** The ground's uniforms: noise, holes, and the towns' ground and light (src/web/blocks.ts). */
+  U: Uniforms;
+}
+interface Standing {
+  land: CityLand;
+  pieces: Piece[];
+  sheet: T.Mesh;
+  key: string;
+}
+
+export class CityModels {
+  private readonly o: CityTools;
+  private readonly material: T.Material;
+  private readonly sunward = { value: new T.Vector3() };
+  private readonly shapes = new Map<Piece["shape"], T.InstancedMesh>();
+  private readonly known = new Map<string, Standing>();
+  private readonly index: T.BufferAttribute;
+  private drawn = "";
+
+  constructor(o: CityTools) {
+    this.o = o;
+    this.material = o.toon(patch({ nz: o.U.nz!, sunward: this.sunward }, o.noise));
+    const ix = new Uint32Array(CELLS * CELLS * 6);
+    for (let j = 0, n = 0; j < CELLS; j++) for (let i = 0; i < CELLS; i++, n += 6) {
+      const a = j * (CELLS + 1) + i;
+      ix.set([a, a + CELLS + 1, a + 1, a + CELLS + 1, a + CELLS + 2, a + 1], n);
+    }
+    this.index = new T.BufferAttribute(ix, 1);
   }
-  let since = 0;
-  for (let i = 1; i <= P.length; i++) {
-    const [a, b] = [P[i - 1]!, P[i % P.length]!];
-    const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    const turn = Math.atan2(b[1] - a[1], b[0] - a[0]);
-    L.push(box(l + 1.2, wall + 3.6, 2.3, (a[0] + b[0]) / 2, base + wall / 2 - 1.2, -(a[1] + b[1]) / 2, shade(STONE, 1.12 + 0.1 * H(i, seed)), turn));
-    since += l;
-    if (since > 13) {
-      since = 0;
-      L.push(tower(b[0], b[1], base, 4.4, wall + 4.5, turn));
+
+  /** `sun`: towards the sun, `night`: how dark it is, `box`: what of the stage the picture may show (west, south, east, north). */
+  draw(list: CityStand[], sun: T.Vector3, night: number, box: number[]): void {
+    const { U } = this.o;
+    const [ground, colour, glow, holes] = [U.tw!.value as T.Vector4[], U.tc!.value as T.Vector4[], U.tl!.value as number[], U.rc!.value as T.Vector4[]];
+    for (const v of [...ground, ...holes]) v.w = 0;
+    for (const s of this.known.values()) s.sheet.visible = false;
+    const seen = list.filter((c) => ((far) => c.x + far > box[0]! && c.x - far < box[2]! && c.y + far > box[1]! && c.y - far < box[3]!)((3 * HALF * c.wide) / CITY_WIDE));
+    this.sunward.value.copy(sun).multiplyScalar((6 * MAP.city_tall * Math.max(0, ...seen.map((c) => c.wide))) / CITY_WIDE);
+    const reaches = U.rr!.value as T.DataTexture;
+    for (const c of seen) {
+      const s = this.standing(c);
+      const b = s.land;
+      const { rise, built } = growing(c.shown);
+      const [was, now] = [topOf(c.turn === undefined ? c.side : c.was), topOf(c.side)];
+      const rgb = was.lerp(now, c.turn ?? 1);
+      ground[c.seed]!.set(b.x, -b.y, c.reach * 1.02, c.shown * Math.min(1, 2 * Math.max(0.3 * rise, built)));
+      colour[c.seed]!.set(rgb.r, rgb.g, rgb.b, c.seed / 8 + 0.07);
+      glow[c.seed] = night * built * (1 - (c.burn ?? 0));
+      for (let i = 0; i < AROUND; i++) (reaches.image.data as Float32Array)[c.seed * AROUND + i] = b.radius(((i + 0.5) / AROUND) * 2 * Math.PI);
+      holes[c.seed]!.set(b.x, -b.y, b.k, rise > 0.001 ? 1 : 0);
+      this.raise(s, rise);
+      s.sheet.visible = rise > 0.001;
+    }
+    reaches.needsUpdate = true;
+    const key = seen.map((c) => [c.id, c.x, c.y, c.wide, c.shown, c.side, c.was, c.turn, c.burn].join()).join(" ") + ` ${night}`;
+    if (key !== this.drawn) this.place(seen, night);
+    this.drawn = key;
+  }
+
+  /** The city at this size: its pieces are worked out again only when that changes. */
+  private standing(c: CityStand): Standing {
+    let s = this.known.get(c.id);
+    const key = `${c.spot} ${c.wide}`;
+    if (s?.key.startsWith(`${key} `)) return s;
+    const land = cityLand(c, this.o.on);
+    if (!s) {
+      const g = new T.BufferGeometry();
+      g.setAttribute("position", new T.BufferAttribute(new Float32Array((CELLS + 1) ** 2 * 3), 3));
+      g.setIndex(this.index);
+      const sheet = new T.Mesh(g, this.o.sheet);
+      sheet.castShadow = sheet.receiveShadow = true;
+      sheet.frustumCulled = false;
+      this.o.scene.add(sheet);
+      this.known.set(c.id, (s = { land, pieces: [], sheet, key: "" }));
+    }
+    s.land = land;
+    s.pieces = cityPieces(land);
+    s.key = `${key} `;
+    return s;
+  }
+
+  /** Sets the sheet of land under a city to its height. */
+  private raise(s: Standing, rise: number): void {
+    const size = s.key.slice(0, s.key.lastIndexOf(" ") + 1);
+    if (s.key === size + rise) return;
+    s.key = size + rise;
+    const b = s.land;
+    const g = s.sheet.geometry;
+    const p = g.attributes.position.array as Float32Array;
+    for (let j = 0, o = 0; j <= CELLS; j++) for (let i = 0; i <= CELLS; i++, o += 3) {
+      const [x, y] = [(i / CELLS - 0.5) * 2 * HALF, (0.5 - j / CELLS) * 2 * HALF];
+      // Where nothing is raised the sheet dives under the land it would only repeat.
+      const low = ss(1.42, 1.6, b.out(x, y)) * 0.35 * b.up;
+      p[o] = b.x + x * b.k;
+      p[o + 1] = b.height(x, y, rise) - low;
+      p[o + 2] = -(b.y + y * b.k);
+    }
+    g.attributes.position.needsUpdate = true;
+    g.computeVertexNormals();
+  }
+
+  private place(list: CityStand[], night: number): void {
+    const of = new Map<Piece["shape"], { p: Piece; c: CityStand; b: CityLand; e: number; rise: number }[]>();
+    for (const c of list) {
+      const { land: b, pieces } = this.known.get(c.id)!;
+      const { rise, built } = growing(c.shown);
+      for (const p of pieces) {
+        const e = standsUp(p.order, built);
+        if (e < 0.001) continue;
+        if (!of.has(p.shape)) of.set(p.shape, []);
+        of.get(p.shape)!.push({ p, c, b, e, rise });
+      }
+    }
+    for (const o of this.shapes.values()) o.count = 0;
+    const [M, P, S, Y, Q, col, char] = [new T.Matrix4(), new T.Vector3(), new T.Vector3(), new T.Vector3(0, 1, 0), new T.Quaternion(), new T.Color(), new T.Color(0.018, 0.015, 0.014)];
+    for (const [shape, those] of of) {
+      const o = this.room(shape, those.length);
+      const tell = o.geometry.attributes.tell as T.InstancedBufferAttribute;
+      those.forEach(({ p, c, b, e, rise }, i) => {
+        const burn = c.burn ?? 0;
+        // Fire brings down two thirds of what stands, by nearly half.
+        const up = b.up * e * (1 - (((p.order * 57) % 1) > 0.3 ? 0.45 * burn : 0));
+        const foot = p.level === undefined ? b.height(p.x, p.y, rise) : p.level;
+        o.setMatrixAt(i, M.compose(P.set(b.x + p.x * b.k, foot + (p.z - p.deep) * up, -(b.y + p.y * b.k)), Q.setFromAxisAngle(Y, p.h), S.set(p.L * b.k, (p.H + p.deep) * up, p.W * b.k)));
+        if (p.own) {
+          // A new holder's colour runs through the city from its middle.
+          const u = c.turn === undefined ? 1 : ss(p.order - 0.1, p.order + 0.1, c.turn * 1.2 - 0.1);
+          col.copy(topOf(c.turn === undefined ? c.side : c.was)).lerp(topOf(c.side), u).multiplyScalar(1.5);
+        } else col.set(p.colour).multiplyScalar(p.shade);
+        if ((p.order * 91) % 1 > 0.12) col.lerp(char, 0.86 * burn);
+        o.setColorAt(i, col);
+        tell.setXYZW(i, p.lamp * night * (1 - burn), p.body ? 1 : 0, p.x, -p.y);
+      });
+      o.count = those.length;
+      o.instanceMatrix.needsUpdate = o.instanceColor!.needsUpdate = tell.needsUpdate = true;
     }
   }
-  const step = (o.step ?? 2.6) * 2.05;
-  for (let y = -60; y < 60; y += step) for (let x = -60; x < 60; x += step * 1.08) {
-    const k = x * 13 + y * 7 + seed;
-    const [X, Y] = [x + (H(k) - 0.5) * 0.9, y + (H(k, 1) - 0.5) * 0.8];
-    if (!inside(P, cx + (X - cx) * 1.17, cy + (Y - cy) * 1.17) || free.some(([a, b, r]) => Math.hypot(X - a, Y - b) < r) || H(k, 4) < 0.09) continue;
-    const [l, w, h] = [(2 + 0.6 * H(k, 5)) * 2.1, (1.45 + 0.5 * H(k, 6)) * 2.1, (1.5 + 1.2 * H(k, 7) + (o.tall ?? 0) * H(k, 9)) * 1.4];
-    const z = base + hill(X, Y) - 0.3;
-    const turn = (H(k, 8) < 0.5 ? 0 : PI / 2) + (H(k, 10) - 0.5) * 0.35;
-    L.push(box(l, h + 1, w, X, z + h / 2 - 0.5, -Y, shade(PLASTER, 0.8 + 0.35 * H(k, 2)), turn));
-    if (H(k, 3) < o.red) L.push(roof(l * 1.14, 2, w * 1.2, X, z + h, -Y, shade(H(k, 11) < 0.6 ? RED : BROWN, 0.85 + 0.35 * H(k, 12)), turn));
-    else L.push(box(l * 0.8, 0.12, w * 0.74, X, z + h + 0.05, -Y, shade(PLASTER, 0.62), turn), box(l * 0.98, 0.1, w * 0.98, X, z + h, -Y, shade(PLASTER, 0.86), turn));
+
+  /** The drawn pieces of one shape, with room for so many. */
+  private room(shape: Piece["shape"], n: number): T.InstancedMesh {
+    let o = this.shapes.get(shape);
+    if (o && o.instanceMatrix.count >= n) return o;
+    if (o) {
+      this.o.scene.remove(o);
+      o.geometry.dispose();
+      o.dispose();
+    }
+    const most = Math.ceil(n * 1.3);
+    const g = shapeOf(shape);
+    g.setAttribute("tell", new T.InstancedBufferAttribute(new Float32Array(most * 4), 4));
+    o = new T.InstancedMesh(g, this.material, most);
+    o.setColorAt(0, new T.Color());
+    o.castShadow = o.receiveShadow = true;
+    o.frustumCulled = false;
+    // A fixed sphere keeps the order in which three.js draws (see `many` in src/web/blocks.ts).
+    o.boundingSphere = new T.Sphere();
+    this.o.scene.add(o);
+    this.shapes.set(shape, o);
+    return o;
   }
-  L.push(...o.more(base));
-  return mergeGeometries(L);
-}
-
-/** Each city's plan; `top` is the colour of its chief temple's roof, its side's. */
-const PLANS: Record<string, (top: string) => Plan> = {
-  carthage: (top) => ({
-    seed: 3, step: 2.25, red: 0.34, tall: 1.6, wall: 4.2,
-    outline: [[-17, 12], [-9, 17], [2, 16], [12, 11], [19, 3], [17, -6], [10, -13], [1, -17], [-6, -14], [-13, -6], [-18, 2]],
-    hills: [[-1, 4, 8, 6]], free: [[-1, 4, 3.9], [7, -6.5, 6.8], [2.4, -13, 3.4]],
-    // The round harbour with its island, the long one before it.
-    more: (b) => [
-      temple(-1, 4.2, b + 5.6, 6.4, 4, 3.4, 0.25, top), ring(4.6, 6.2, 2.2, 7, b - 0.2, -6.5, shade(STONE, 1.1)), cylinder(4.7, 4.7, 0.5, 7, b + 0.75, 6.5, WATER, 30),
-      cylinder(1.9, 1.9, 1.8, 7, b + 0.9, 6.5, shade(STONE, 1.15), 20), cylinder(1.1, 0.9, 3, 7, b + 2.4, 6.5, RED, 12),
-      ...Array.from({ length: 14 }, (_, i) => ((a) => box(1.5, 0.3, 0.7, 7 + Math.cos(a) * 5.4, b + 2.15, 6.5 + Math.sin(a) * 5.4, shade(RED, 0.9), -a))((i / 14) * 2 * PI)),
-      box(9, 0.5, 3.2, 1.6, b + 0.75, 13, WATER, -0.3),
-    ],
-  }),
-  rome: (top) => ({
-    seed: 11, step: 2.25, red: 0.86, tall: 1, wall: 3.8, outline: oval(17, 15, 22),
-    hills: [[-6, -1, 4.6, 4.6], [-1, -6, 5, 3.8], [4, -1, 5, 3.4], [8, 5, 5.6, 3.6], [2, 8, 5.4, 3.4], [7, -7, 5, 3.2], [-4, 6, 4.8, 3]], free: [[-6, -1, 2.7], [-1.7, 0, 2.2]],
-    more: (b) => [temple(-6, -1, b + 4.2, 5, 3.8, 3.2, -0.35, top), temple(-1, 8, b + 3, 3.6, 2.4, 2.2, 0.4), temple(-1, -6, b + 3.6, 3.4, 2.4, 2.2, 0.1), box(4.6, 0.14, 2.2, -1.7, b + 0.2, 0, shade(PLASTER, 1.25), -0.5)],
-  }),
-  "new-carthage": (top) => ({
-    seed: 21, red: 0.4, wall: 3.4, outline: [[-11, 5], [-5, 9], [3, 9], [10, 5], [12, -1], [8, -7], [1, -9], [-6, -8], [-11, -3]],
-    hills: [[5, -2, 4.4, 5], [-5, -3, 3.8, 3.6], [-3, 5, 3.6, 3], [3, 5, 3.4, 2.8]], free: [[5, -2, 2.6]],
-    more: (b) => [temple(5, -2, b + 4.6, 4.4, 2.8, 2.6, 0.3, top), tower(-5, -3, b + 3.2, 2.2, 4)],
-  }),
-  saguntum: (top) => ({
-    seed: 31, red: 0.45, wall: 3.8, outline: [[-14, -3], [-14, 3], [-8, 5.5], [2, 5], [10, 4.6], [14, 1.5], [11, -4], [2, -6], [-7, -5]],
-    hills: [[-5, 0, 7, 7.5], [4, 0, 7, 5.5], [10, 0, 4, 3]], free: [[-5, 0, 4]],
-    more: (b) => [tower(-14, -3, b, 4, 9), temple(-5, 0.4, b + 7, 4.2, 2.8, 2.6, 0.2, top), ...([[-8.6, -1.8], [-8, 2.6], [-2, 3], [-1.4, -2.2]] as Point[]).map(([x, y]) => tower(x, y, b + 4.6, 1.7, 3.6))],
-  }),
-  syracuse: (top) => ({
-    seed: 41, red: 0.7, wall: 3.4, outline: [[-14, 1], [-10, 9], [0, 11], [7, 6], [7, 1], [12, -3], [14, -9], [10, -11], [6, -6], [0, -2], [-7, -4]],
-    hills: [[-5, 5, 8, 4.4]], free: [[-4, 5.4, 2.8], [10.4, -7, 1.8]],
-    more: (b) => [temple(10.4, -7, b, 4.6, 2.8, 2.8, 1, top), temple(-4, 5.4, b + 3.9, 4, 2.6, 2.4, 0.1, top)],
-  }),
-  massalia: (top) => ({
-    seed: 51, red: 0.7, wall: 3, outline: [[-9, -1], [-7, 6], [1, 8], [8, 5], [9, -1], [4, -3.5], [-3, -3.5]],
-    hills: [[-3, 3, 4.6, 3.6], [4, 3, 3.6, 2.6]], free: [[-3, 3, 2.3]],
-    more: (b) => [temple(-3, 3, b + 3.3, 3.8, 2.4, 2.4, 0.1, top)],
-  }),
-  capua: (top) => ({ seed: 61, red: 0.85, wall: 3, outline: [[-8.5, -6], [-8.5, 6], [0, 6.6], [8.5, 6], [8.5, -6], [0, -6.4]], free: [[0, 0, 2.6]], more: (b) => [temple(0, 0, b, 4, 2.6, 2.4, 0, top)] }),
-  tarentum: (top) => ({
-    seed: 71, red: 0.75, wall: 3, outline: [[-10, 2], [-5, 5.6], [4, 5], [10, 1], [7, -3.6], [-2, -4.6], [-8, -2.6]],
-    hills: [[-7, 1, 3.4, 2.4]], free: [[-6.4, 1, 1.9]], more: (b) => [temple(-6.4, 1, b + 2.2, 3.4, 2.2, 2.2, 0.2, top)],
-  }),
-};
-
-export function cityShape(id: string, top: string): T.BufferGeometry {
-  const plan = PLANS[id];
-  if (!plan) throw new Error(`no model of the city ${id}`);
-  return build(plan(top));
 }

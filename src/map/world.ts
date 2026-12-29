@@ -19,6 +19,8 @@ export interface Change {
   /** Areas: held outright, or the land of an ally. */
   kind?: "ruled" | "allied";
   besieged?: boolean;
+  /** With `besieged`: whose siege it is, as `holder` names them. */
+  by?: string;
   facts: string[];
 }
 /** How a place or an area stood before the first event that changes it. */
@@ -66,6 +68,8 @@ export interface Held {
   holder: string;
   kind: "ruled" | "allied";
   besieged: boolean;
+  /** Whose siege it is, where an event says so. */
+  by?: string;
   since?: string;
   facts: string[];
 }
@@ -90,7 +94,9 @@ function state(world: World, areas: BeginningAreas, steps: readonly Step[]): Sta
     if (!holder) continue;
     const taken = c.holder !== undefined && c.holder !== was?.holder;
     // A new holder ends a siege, unless the event says otherwise.
-    list[id] = { holder, kind: c.kind ?? (taken ? "ruled" : was?.kind ?? "ruled"), besieged: c.besieged ?? (taken ? false : was?.besieged ?? false), since: e.id, facts: c.facts };
+    const besieged = c.besieged ?? (taken ? false : was?.besieged ?? false);
+    const by = c.by ?? was?.by;
+    list[id] = { holder, kind: c.kind ?? (taken ? "ruled" : was?.kind ?? "ruled"), besieged, ...(besieged && by ? { by } : {}), since: e.id, facts: c.facts };
   }
   return s;
 }
@@ -213,6 +219,7 @@ export function changeProblems(world: World, areas: BeginningAreas, sides: reado
       seen.add(id);
       if (c.holder === undefined && c.besieged === undefined && c.kind === undefined) err(`${at}: says nothing that changes ("holder", "kind" or "besieged")`);
       if (c.holder !== undefined && !holders.has(c.holder)) err(`${at}: nobody called "${c.holder}" can hold a place`);
+      if (c.by !== undefined && !(c.besieged && holders.has(c.by) && c.by !== (c.holder ?? before.places[id]?.holder))) err(`${at}: "by" says who besieges the place: another side than its holder, with "besieged": true`);
       if (c.kind !== undefined && !["ruled", "allied"].includes(c.kind)) err(`${at}: "kind" is ruled or allied`);
       if (!Array.isArray(c.facts) || !c.facts.length) err(`${at}: name the facts that say so`);
       else for (const f of c.facts) if (!factExists(f)) err(`${at}: "${f}" is not a fact`);
