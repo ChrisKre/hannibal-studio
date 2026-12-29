@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that after the news from Agrigentum the Romans were no longer content with having saved the Mamertines and set their minds on driving the Carthaginians out of Sicily altogether; but Carthage ruled the sea, and so they became eager to meet it there",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "They were not content with having saved the Mamertines"
+    },
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "it was possible to expel the Carthaginians entirely from the island"
+    },
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "so long as the Carthaginians were in undisturbed command of the sea"
+    },
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "they became eager to get upon the sea and meet the Carthaginians there"
+    }
+  ],
+  "hook": "Rome came to help one town and now wants the whole island",
+  "status": "compared",
+  "compared": {
+    "hash": "b86176db2a6d2460db373ac61e5656170b2a7e4f4664c899bf5c3b141ebab496"
+  }
+}

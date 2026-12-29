@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks that in 264 the Carthaginians did not want to fight the Romans and that the Romans did not have a war with Carthage in mind either; they meant to step in against Syracuse and hoped for easy plunder in the east of Sicily",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.2"
+    }
+  ],
+  "hook": "Hoyos: two powers stumble into a war neither had planned",
+  "status": "compared",
+  "compared": {
+    "hash": "041f2052f8353110a88598fd52da57ac9e0022335c585ccc66e02998536d823f"
+  }
+}

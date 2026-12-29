@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks Carthage did so little after its victories of 249 probably because it lacked money: it asked the king of Egypt in vain for a loan of 2,000 talents, its troops in Sicily mutinied for pay, and most of its fleet was laid up",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.2"
+    }
+  ],
+  "hook": "Carthage wins at sea and cannot pay its soldiers",
+  "status": "compared",
+  "compared": {
+    "hash": "72551e09af55a506d9a265e39b9527bc500a1d3c4395f04e3b4eaa525ee827d0"
+  }
+}

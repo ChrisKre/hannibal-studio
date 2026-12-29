@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says the Romans landed in Africa, plundered the country and carried off more than twenty thousand slaves; one consul stayed behind with forty ships, fifteen thousand foot and five hundred horse, beat the Carthaginians at Adys and took Tunes as his base against the capital",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-29",
+      "words": "captured more than twenty thousand slaves whom they took to their ships"
+    },
+    {
+      "source": "polybius-shuckburgh-1-29",
+      "words": "Marcus was left behind with forty ships, fifteen thousand infantry, and five hundred cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-1-30",
+      "words": "the considerable town of Adys"
+    },
+    {
+      "source": "polybius-shuckburgh-1-30",
+      "words": "they seized the town called Tunes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-30",
+      "words": "form a convenient base of operations against the capital and its immediate neighbourhood"
+    }
+  ],
+  "hook": "A Roman army camps within reach of Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "c3c9ad02c9d7ea65c5258fa763bc0735d87284d1c6803bbdc134b530ad49b035"
+  }
+}

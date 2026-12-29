@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says the Romans feared Carthage as a dangerous neighbour on every side if it took Sicily too, and felt they must not let Messana slip and give the Carthaginians something like a bridge for crossing into Italy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-10",
+      "words": "if the Carthaginians became masters of Sicily also, they should find them very dangerous and formidable neighbours, surrounding them as they would on every side"
+    },
+    {
+      "source": "polybius-shuckburgh-1-10",
+      "words": "absolutely necessary not to let Messene slip, or allow the Carthaginians to secure what would be like a bridge to enable them to cross into Italy"
+    }
+  ],
+  "hook": "Rome looks at Messana and sees a bridge to Italy",
+  "status": "compared",
+  "compared": {
+    "hash": "2ecd2bcde5c650e50399daf233bdd4a0c670cdbebdd066b9a56f20368638d91b"
+  }
+}

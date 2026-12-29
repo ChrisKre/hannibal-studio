@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says the Mamertines of Messana, after a heavy defeat, split over whom to turn to: some wanted to put themselves and their citadel into Carthage's hands, others sent envoys to Rome to offer the city and ask for help as kinsmen",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-10",
+      "words": "to a complete defeat on their own account"
+    },
+    {
+      "source": "polybius-shuckburgh-1-10",
+      "words": "some of them betook themselves to the protection of the Carthaginians, and were for putting themselves and their citadel into their hands"
+    },
+    {
+      "source": "polybius-shuckburgh-1-10",
+      "words": "others set about sending an embassy to Rome to offer a surrender of their city, and to beg assistance on the ground of the ties of race which united them"
+    }
+  ],
+  "hook": "One town in trouble calls Carthage and Rome at once",
+  "status": "compared",
+  "compared": {
+    "hash": "47a0cd1de469ca079ad20b88811b5be6217130b9c41a568d3d9a406bcfe7fe66"
+  }
+}

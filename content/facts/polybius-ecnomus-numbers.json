@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Rome put to sea with three hundred and thirty decked warships and Carthage with three hundred and fifty, and reckons nearly a hundred and forty thousand men on the Roman side and over a hundred and fifty thousand on the other; Rome meant to carry the war to Africa",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-25",
+      "words": "three hundred and thirty decked ships of war"
+    },
+    {
+      "source": "polybius-shuckburgh-1-25",
+      "words": "three hundred and fifty decked ships"
+    },
+    {
+      "source": "polybius-shuckburgh-1-26",
+      "words": "it was the purpose of the Romans to sail across to Libya and transfer the war there"
+    },
+    {
+      "source": "polybius-shuckburgh-1-26",
+      "words": "amounted to nearly one hundred and forty thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-1-26",
+      "words": "were over one hundred and fifty thousand men"
+    }
+  ],
+  "hook": "Nearly three hundred thousand men at sea, by Polybius's count",
+  "status": "compared",
+  "compared": {
+    "hash": "49af7b25df00134b99965f65a7adee4e457b7ab601cac239d2842fe987112917"
+  }
+}

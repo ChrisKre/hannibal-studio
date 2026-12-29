@@ -1,0 +1,24 @@
+{
+  "title": "Great sea battle before the crossing to Africa",
+  "facts": [
+    "polybius-ecnomus-numbers",
+    "polybius-ecnomus-won"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "256",
+      "to": "256",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mylae-battle"
+  ],
+  "before": [
+    "regulus-in-africa"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos thinks the byname Barca most likely comes from a Punic word for lightning, that it fits Hamilcar's swift raids by land and sea, and that his countrymen probably gave it to him in his years at Heircte",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.3"
+    }
+  ],
+  "hook": "Barca, the lightning: a name won on a mountain",
+  "status": "compared",
+  "compared": {
+    "hash": "36515d05b5ddb9e36775ed92e8055fd66604777cdab1a9f5801f5bf2fd348915"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Hamilcar then seized the town of Eryx, which lay between the Romans on the summit and those at the foot of the mountain; supplied by a single road from the sea, he held out there for two more years, and neither side beat the other",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-58",
+      "words": "The Romans, as we have said, were in occupation of the summit of Eryx, and had a guard stationed at its foot. But Hamilcar managed to seize the town which lay between these two spots"
+    },
+    {
+      "source": "polybius-shuckburgh-1-58",
+      "words": "in communication with the sea at only one point and by one road"
+    },
+    {
+      "source": "polybius-shuckburgh-1-58",
+      "words": "before either party had got completely the better of the other, though they had maintained the conflict for another two years"
+    }
+  ],
+  "hook": "Romans above him, Romans below him, and Hamilcar stays",
+  "status": "compared",
+  "compared": {
+    "hash": "d470b278b6f1028b0ccf268adbeb85754472a6058d692ee0356dcbc9e725d109"
+  }
+}

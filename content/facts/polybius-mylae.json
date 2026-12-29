@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Gaius Duilius met a hundred and thirty Carthaginian ships off Mylae, which came on in no order out of contempt for the Romans; the crows gripped them, the fight became like one on land, and the Carthaginians fled with a loss of fifty ships",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-23",
+      "words": "put to sea with a hundred and thirty sail, feeling supreme contempt for the Roman ignorance of seamanship"
+    },
+    {
+      "source": "polybius-shuckburgh-1-23",
+      "words": "the enemy was plundering the territory of Mylae"
+    },
+    {
+      "source": "polybius-shuckburgh-1-23",
+      "words": "became exactly like a land fight"
+    },
+    {
+      "source": "polybius-shuckburgh-1-23",
+      "words": "Eventually the Carthaginians turned and fled, bewildered at the novelty of the occurrence, and with a loss of fifty ships"
+    }
+  ],
+  "hook": "The Carthaginians despise the Roman ships, then the crows come down",
+  "status": "compared",
+  "compared": {
+    "hash": "b5e9156b916bc9da93d9ad858252a8a3e5ef6bdccc094703ab77eac25c9f579e"
+  }
+}

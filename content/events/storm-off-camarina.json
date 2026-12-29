@@ -1,0 +1,22 @@
+{
+  "title": "A storm destroys a Roman fleet off Camarina",
+  "facts": [
+    "polybius-storm-off-camarina"
+  ],
+  "who": [
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "255",
+      "to": "255",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "regulus-in-africa"
+  ],
+  "before": [
+    "roman-fleets-lost-249"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "fact": "polybius-ecnomus-numbers",
+  "hash": "262d32e646f285c286274bf2d7c5e2f1f3113e1638913cd48d3e09feb7f34598",
+  "verdict": "supported",
+  "reason": "Polybius 1.25 gives both ship totals; 1.26 gives both manpower totals and the Roman aim of moving the war to Libya; the hook's sum fits.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

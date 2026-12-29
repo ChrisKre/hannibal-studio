@@ -1,0 +1,22 @@
+{
+  "claim": "Polybius says the war lasted twenty-four years without a break and cost Rome about seven hundred quinqueremes, counting shipwrecks, and Carthage about five hundred; Goldsworthy notes that the accuracy of these figures has been doubted",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-63",
+      "words": "after lasting twenty-four years continuously"
+    },
+    {
+      "source": "polybius-shuckburgh-1-63",
+      "words": "counting what were destroyed by shipwreck, the Romans lost seven hundred quinqueremes, the Carthaginians five hundred"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p126"
+    }
+  ],
+  "hook": "By Polybius's count the winner lost more ships than the loser",
+  "status": "compared",
+  "compared": {
+    "hash": "563445f9927dc14031ca97ba68d486d48765f0e08f5a77ddc36ae3057cffa655"
+  }
+}
