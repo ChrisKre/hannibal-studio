@@ -18,6 +18,7 @@ export interface FlashNow {
 export const strike: Kit<Flash, FlashNow> = {
   list: "flashes",
   name: "Blitz",
+  names: "Blitze",
   element: { id: "flash", family: "effect", what: "A burst of light with short rays, then a ring with a dark edge that widens and fades: a strike", stands_for: "A blow the sources name, at a place they give or a place marked invented", count_means: "none", sides: "any", params: [{ name: "seconds", range: [0.5, 2], what: "How long it lasts" }], verbs: ["strike"], layer: "effects", scale: "fixed in units", status: "draft", version: 2, look: "Burst and dark-edged ring since element v2 (#220)" },
   times: ["at"],
   places: (x) => [x.on],

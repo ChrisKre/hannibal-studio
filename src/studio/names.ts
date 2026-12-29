@@ -8,6 +8,7 @@ import type { LeaderKey, Order } from "../scene/host.ts";
 import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 import { GERMAN } from "../scene/settings.ts";
+import { KIT_NAMES } from "../kits/index.ts";
 
 /** One of it, and several. */
 const WHAT: Record<string, [string, string]> = {
@@ -68,11 +69,20 @@ export const placeName = words;
 export const km = (v: unknown) => `${String(v).replace(".", ",")} km`;
 
 /** The things of a scene the owner keeps or refuses one by one (takes.ts), where they are no single thing of the list. */
-const PARTS: Record<string, string> = { camera: "Kamera", texts: "Schrift", signs: "Zeichen auf der Karte", falls: "Gefallene", near: "Nahe Karten", snow: "Schnee", route: "Weg", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", battles: "Gefechte", volleys: "Salven", highlights: "Hervorhebungen", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne", intents: "Absichten", on_screen: "Wann die Szene zu sehen ist", timing: "Sprechtempo", title: "Titel" };
+const PARTS: Record<string, string> = { camera: "Kamera", texts: "Schrift", signs: "Zeichen auf der Karte", falls: "Gefallene", near: "Nahe Karten", snow: "Schnee", route: "Weg", ...KIT_NAMES, fights: "Kämpfe", battles: "Gefechte", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne", intents: "Absichten", on_screen: "Wann die Szene zu sehen ist", timing: "Sprechtempo", title: "Titel" };
 export function partName(object: string, groups: readonly Group[] = []): string {
   const [kind, id] = object.split("/") as [string, string?];
   if (kind === "places" && id) return `Ort ${placeName(id)}`;
   const g = kind === "groups" ? groups.find((q) => q.id === id) : undefined;
   if (g) return groupName(g);
   return PARTS[kind] ?? object;
+}
+
+const LISTS = new RegExp(`^(places|groups|texts|signs|fights|battles|${Object.keys(KIT_NAMES).join("|")})/([\\w-]+)`);
+/** The object a problem names: `groups/ID: …`, `group ID …` (pace, ground), or none. */
+export function problemTarget(text: string): string | null {
+  const path = LISTS.exec(text);
+  if (path) return `${path[1]}/${path[2]}`;
+  const named = /^(group|sign) ([\w-]+)/.exec(text);
+  return named ? `${named[1]}s/${named[2]}` : null;
 }

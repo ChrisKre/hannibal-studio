@@ -19,4 +19,6 @@ export interface KitLists {
   highlights?: Highlight[];
   volleys?: Volley[];
 }
+/** What several of each are called in German, by their list. */
+export const KIT_NAMES: Record<string, string> = Object.fromEntries(KITS.map((k) => [k.list, k.names]));
 export const KIT_ELEMENTS: readonly Element[] = KITS.flatMap((k) => k.element ?? []);

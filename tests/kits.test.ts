@@ -5,7 +5,10 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { KITS } from "../src/kits/index.ts";
 import { ELEMENTS } from "../src/scene/elements.ts";
+import type { SceneFile } from "../src/scene/model.ts";
 import { DRAWING_CODE } from "../src/scene/release.ts";
+import { partName, problemTarget } from "../src/studio/names.ts";
+import { hangsOn } from "../src/studio/thing-ops.ts";
 
 const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number], marks: (g: string): [number, number][] => [[g.length, 0]] };
@@ -45,4 +48,13 @@ test("Collection: an effect shows nothing before it starts, something after, and
 test("Collection: its elements stand in the catalogue, and a change of its files asks for new canvases", () => {
   for (const k of KITS) if (k.element) assert.ok(ELEMENTS.includes(k.element), k.element.id);
   for (const f of ["src/kits/draw.ts", "src/kits/strike/draw.ts", "src/kits/strike/index.ts"]) assert.ok(DRAWING_CODE.includes(f), f);
+});
+
+test("Collection: the editor names every effect, finds the one a problem means, and takes it away with its group", () => {
+  for (const k of KITS) {
+    assert.equal(partName(k.list), k.names);
+    assert.equal(problemTarget(`${k.list}/2: changed by hand`), `${k.list}/2`);
+    const [group] = k.groups?.(ENTRY[k.list]) ?? [];
+    if (group) assert.deepEqual(hangsOn({ [k.list]: [ENTRY[k.list]] } as unknown as SceneFile, `groups/${group}`).goes, [`${k.list}/0`]);
+  }
 });

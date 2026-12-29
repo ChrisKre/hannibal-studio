@@ -21,6 +21,7 @@ const THINS = 2;
 export const smoke: Kit<Smoke, SmokeNow> = {
   list: "smoke",
   name: "Rauch",
+  names: "Rauch",
   element: { id: "smoke", family: "effect", what: "A column of smoke that rises and thins", stands_for: "Smoke the sources name (a signal, a fire)", count_means: "none", sides: ["neutral"], params: [{ name: "seconds", range: [1, 10], what: "How long it rises" }], verbs: ["rise", "fade"], layer: "effects", scale: "fixed in units", status: "draft", version: 2, look: "docs/style.md, Ink plus depth" },
   times: ["at"],
   places: (x) => [x.on],
