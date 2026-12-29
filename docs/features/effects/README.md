@@ -27,6 +27,8 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 
 ![Camps whole and burning](../renderer/evidence/camps.jpg)
 
+Strike, movement and highlight stand in the [shared collection](../shared-studio/README.md#the-collection-of-effects), one folder each; a new effect goes there too.
+
 How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
 
 **In the scene format, but not drawn in blocks:** arrow volleys (`volleys`), falls beside a mountain path (`falls`, they need a `route`), snow (`snow`), realms that gain ground (`grows`). A scene that uses one does not open, and the studio says why.

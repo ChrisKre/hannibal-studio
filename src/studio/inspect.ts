@@ -11,7 +11,8 @@ import { pieceOf } from "../scene/blocks.ts";
 import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
-import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
+import { kitEntries, type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
+import { KITS } from "../kits/index.ts";
 import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, SIGN, TROOP_LOOKS } from "./names.ts";
 
 export type Layer = "places" | "groups" | "texts" | "signs" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
@@ -60,13 +61,11 @@ const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
   { layer: "groups", label: (g) => groupName(g as unknown as Group), times: [] },
   { layer: "texts", label: (x) => `„${x.text}“`, times: ["from", "to"] },
   { layer: "signs", label: (x) => `${SIGN[String(x.sign)] ?? x.sign}: „${x.number !== undefined ? `${Number(x.number).toLocaleString("de-DE")} ` : ""}${x.words}“`, times: ["from", "to"] },
-  { layer: "arrows", label: (_, i) => `Pfeil ${i + 1}`, times: ["at"] },
-  { layer: "flashes", label: (_, i) => `Blitz ${i + 1}`, times: ["at"] },
+  ...KITS.map((k) => ({ layer: k.list as Layer, label: ((_, i) => `${k.name} ${i + 1}`) as Name, times: k.times })),
   { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
   { layer: "fights", label: (x, _, g) => `Kampf: ${who(g, x.a)} gegen ${who(g, x.b)}`, times: ["from", "to"] },
   { layer: "volleys", label: (x, _, g) => `Salve: ${who(g, x.shooters)}`, times: ["at"] },
   { layer: "battles", label: (x, _, g) => battleName(x as { units: { group: string }[] }, g), times: ["from", "until"] },
-  { layer: "highlights", label: (_, i) => `Hervorhebung ${i + 1}`, times: ["from", "to"] },
   { layer: "camera", label: (x, i) => `Kamera ${i + 1}: ${km(x.width_km)} breit`, times: ["at"] },
   { layer: "moods", label: (x) => `Stimmung: ${MOODS[String(x.mood)] ?? x.mood}`, times: ["at"] },
   { layer: "time", label: (x) => `Licht: ${LIGHT[String(x.light)] ?? x.light}`, times: ["at"] },
@@ -219,14 +218,11 @@ export function spots(scene: Scene, m: Moment, W: number, H: number, px: (p: Pai
   // A sign is where its place is; the page knows the box it is drawn in (block-view.ts `signsShown`).
   for (const { sign: x, at: on } of m.signs) out.push({ target: `signs/${x.id}`, ...(on ? xy(px(on)) : { x: (x.screen?.[0] ?? 0.5) * W, y: (x.screen?.[1] ?? 0.47) * H }) });
   for (const [id, p] of Object.entries(scene.file.places)) out.push({ target: `places/${id}`, ...xy(px(p.at)) });
-  scene.file.flashes.forEach((f, i) => {
-    const p = at(scene, f.on);
-    if (p && live(f.at, undefined)) out.push({ target: `flashes/${i}`, ...xy(px(p)) });
-  });
-  scene.file.arrows.forEach((a, i) => {
-    const [p, q] = [at(scene, a.from), at(scene, a.to)];
-    if (p && q && live(a.at, undefined)) out.push({ target: `arrows/${i}`, ...xy(px([(p[0] + q[0]) / 2, (p[1] + q[1]) / 2])) });
-  });
+  for (const { kit, list, i, x, told } of kitEntries(scene)) {
+    if (!kit.held || !live(x[kit.times[0]], kit.times[1] && x[kit.times[1]])) continue;
+    const ps = kit.places(x).map(told.place);
+    out.push({ target: `${list}/${i}`, ...xy(px([ps.reduce((n, p) => n + p[0], 0) / ps.length, ps.reduce((n, p) => n + p[1], 0) / ps.length])) });
+  }
   return out;
 }
 const xy = ([x, y]: [number, number]) => ({ x, y });

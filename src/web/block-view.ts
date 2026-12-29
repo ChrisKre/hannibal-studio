@@ -12,7 +12,8 @@ import type { Stage } from "./ground.ts";
 import { type LeaderStand, leaderWide } from "../scene/host.ts";
 import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
-import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
+import { drawKits } from "../kits/draw.ts";
+import { drawShot } from "./effects.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "./sign-look.ts";
 import { drawSigns, type SignShown } from "./signs.ts";
@@ -446,10 +447,7 @@ export class BlockView {
   /** Effects and words. */
   private over(ctx: Ctx, m: Moment, u: number): void {
     const [w, h] = [ctx.canvas.width, ctx.canvas.height];
-    for (const f of m.flashes) drawStrike(ctx, ...this.px([f.x, f.y]), f.age, u);
-    ctx.globalAlpha = 1;
-    for (const a of m.arrows) drawArrow(ctx, this.px(a.from), this.px(a.to), a.grow, u, INK.halo, INK.name);
-    for (const l of m.highlights ?? []) drawHighlight(ctx, l.points.map((p) => this.px(p)), l.grow, l.alpha, m.t, u);
+    drawKits(ctx, m.effects, { px: (p) => this.px(p), u, t: m.t, ink: INK.name, halo: INK.halo });
     for (const s of m.shots ?? []) drawShot(ctx, ...this.px(s.from), ...this.px(s.to), s.u, s.stuck, s.seed, u);
     for (const s of m.texts) {
       if (s.alpha <= 0) continue;

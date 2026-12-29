@@ -102,4 +102,4 @@ One rule for scenes, trials and the map over time (`src/scene/placing.ts`, used 
 
 On the map over time an army also stays inside the picture where there is room.
 
-`settled` in `host.ts` answers for one army without drawing, in 1 to 50 ms, in the browser too. What a scene allows on purpose: `afloat` and `stands` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)).
+`settled` in `host.ts` answers for one army without drawing, in 1 to 50 ms, in the browser too. What a scene allows on purpose: `afloat` and `stands` ([scenes](../scenes/formats.md#scenes-contentscenesidjson)). `afloat` carries an army of men only while its middle is out on the water: over a river, in a bay or in a halt on land its men keep to the shore.

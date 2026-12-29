@@ -1,0 +1,45 @@
+/** The shared collection of effects (src/kits/): each keeps the contract, so the engine can take a new one without knowing it. */
+import assert from "node:assert/strict";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { test } from "node:test";
+import { KITS } from "../src/kits/index.ts";
+import { ELEMENTS } from "../src/scene/elements.ts";
+import { DRAWING_CODE } from "../src/scene/release.ts";
+
+const DIR = join(import.meta.dirname, "..", "src", "kits");
+const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number] };
+/** One entry of each, from second 1; whoever adds an effect adds its entry here. */
+const ENTRY: Record<string, object> = {
+  flashes: { at: "1", on: [10, 20] },
+  arrows: { at: "1", from: [0, 0], to: [10, 20], grow: 2 },
+  highlights: { from: "1", to: "5", points: [[0, 0], [10, 20]], why: "test" },
+};
+
+test("Collection: every folder is in the list, with a picture, and no two share a list", () => {
+  const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.equal(folders.length, KITS.length);
+  for (const f of folders) assert.ok(existsSync(join(DIR, f, "index.ts")) && existsSync(join(DIR, f, "draw.ts")), f);
+  assert.equal(new Set(KITS.map((k) => k.list)).size, KITS.length);
+  const draw = readFileSync(join(DIR, "draw.ts"), "utf8");
+  for (const k of KITS) assert.match(draw, new RegExp(`^  ${k.list}: \\w+,$`, "m"), `${k.list} has no line in src/kits/draw.ts`);
+});
+
+test("Collection: an effect shows nothing before it starts, something after, and the same second gives the same picture", () => {
+  for (const k of KITS) {
+    const x = ENTRY[k.list];
+    assert.ok(x, `${k.list}: no entry in this test`);
+    k.check?.(x, told);
+    assert.equal(k.now(x, 0.9, told), null, k.list);
+    const now = k.now(x, 1.5, told);
+    assert.ok(now, k.list);
+    k.now(x, 3, told);
+    assert.deepEqual(k.now(x, 1.5, told), now, k.list);
+    assert.ok(k.places(x).length > 0, k.list);
+  }
+});
+
+test("Collection: its elements stand in the catalogue, and a change of its files asks for new canvases", () => {
+  for (const k of KITS) if (k.element) assert.ok(ELEMENTS.includes(k.element), k.element.id);
+  for (const f of ["src/kits/draw.ts", "src/kits/strike/draw.ts", "src/kits/strike/index.ts"]) assert.ok(DRAWING_CODE.includes(f), f);
+});
