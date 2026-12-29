@@ -3,7 +3,7 @@
  * the form is open the picture shows it as it will be; nothing is saved before "Hinzufügen".
  */
 import { type Moment, momentOf, type Pair, type Scene } from "../scene/model.ts";
-import { LINES, numbersIn, type Sign, signProblems, signsAt } from "../scene/signs.ts";
+import { LINES, numbersIn, type Sign, signProblems, signsAt } from "../kits/signs/index.ts";
 import { type AddKind, addOps, counts, type Draft, kindsFor, missing, newDraft, says, spanAt, thingOf } from "../studio/add-ops.ts";
 import { german } from "../studio/german.ts";
 import type { Op } from "../studio/ops.ts";

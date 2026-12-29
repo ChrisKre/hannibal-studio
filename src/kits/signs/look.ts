@@ -2,11 +2,11 @@
  * How signs look (#616): one named style of `signs` in data/block-style.json gives the letters, the surfaces, the
  * pointers and how a sign comes in. A new look is a new entry there, and here a new way to fill a surface (`PAINTS`)
  * or to run round it (`EDGES`) when colours and letters are not enough, or a painter of its own for the whole sign
- * (sign-sheets.ts: stone, book). Every paint follows from its box, the unit
+ * (sheets.ts: stone, book). Every paint follows from its box, the unit
  * and a seed alone, so the same film comes out the same.
  */
-import style from "../../data/block-style.json" with { type: "json" };
-import { type Material, type Painter, PAINTERS } from "./sign-sheets.ts";
+import style from "../../../data/block-style.json" with { type: "json" };
+import { type Material, type Painter, PAINTERS } from "./sheets.ts";
 
 export type Ctx = CanvasRenderingContext2D;
 export interface Box {
@@ -42,10 +42,10 @@ export interface Look {
   what: string;
   /** Its name in the studio's picker. */
   name: string;
-  /** Paints the whole sign (sign-sheets.ts), with these colours. */
+  /** Paints the whole sign (sheets.ts), with these colours. */
   painter?: string;
   material?: Material;
-  /** How letters lie on the surface (`FINISHES` in signs.ts); without one, flat. */
+  /** How letters lie on the surface (`FINISHES` in draw.ts); without one, flat. */
   finish?: string;
   /** Other colours for the sides, where the usual ones are too dark on this surface. */
   sides?: Record<string, string>;

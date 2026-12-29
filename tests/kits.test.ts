@@ -22,7 +22,7 @@ const ENTRY: Record<string, object> = {
 };
 
 test("Collection: every folder is in the list, with a picture, and no two share a list", () => {
-  const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+  const folders = readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory() && d.name !== "signs").map((d) => d.name);
   assert.equal(folders.length, KITS.length);
   const pictures = ["draw.ts", "ground.ts"];
   for (const f of folders) assert.ok(existsSync(join(DIR, f, "index.ts")) && pictures.some((p) => existsSync(join(DIR, f, p))), f);

@@ -16,10 +16,10 @@ import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawKits } from "../kits/draw.ts";
 import { credit } from "./ground.ts";
-import { look, SIGN_FONTS } from "./sign-look.ts";
-import { drawSigns, type SignShown } from "./signs.ts";
+import { look, SIGN_FONTS } from "../kits/signs/look.ts";
+import { drawSigns, type SignShown } from "../kits/signs/draw.ts";
 import { CAMPAIGN } from "../scene/settings.ts";
-import { onGroup } from "../scene/signs.ts";
+import { onGroup } from "../kits/signs/index.ts";
 
 type Ctx = CanvasRenderingContext2D;
 
