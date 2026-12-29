@@ -20,6 +20,9 @@ The tests exist for each part. **What is missing is the proof that counts: no re
 | The handles on a real fight: `am-ufer` in `rhone-uebergang`, 1920 × 950 | Tried by a script on 28 December: turn, widen, a way through the river refused, a way for one unit and for three with a bend, taken back | ✔ without page errors |
 | An army on the campaign map is clicked on a man, moved, its way bent, its march retimed on the timeline, sent off with a reason, the march deleted; order and commander change | `tests/editor-army.test.ts`, the last one in Chrome, on an invented scene | ✔ |
 | The same on the real map: `rhone-uebergang-karte`, 1600 × 900 | Tried by a script on 28 December: Hannibal's march to the Rhône moved, bent, sent on, taken back | ✔ without page errors |
+| Words of a text and of a sign change, a statement is asked for what backs it, a comma is not; a group goes with what hangs on it and one undo brings all of it back; a click locks and unlocks | `tests/editor-things.test.ts`, the last one in Chrome, on an invented scene | ✔ |
+| The same on the two real Rhône scenes, 1600 × 900: a sign and a caption reworded, the sign moved and given back, Scipio's army deleted with his thought and brought back, a battle deleted | Tried by a script on 29 December | ✔ without page errors |
+| Everything on those scenes that can be deleted leaves a scene that can be read | Tried by a script on 29 December, on all three Rhône scenes | ✔ |
 | The help page lists every key that is bound, and no key twice | `tests/editor.test.ts` | ✔ |
 | The same on a real scene: `rhone-uebergang`, 645 seconds, 44 sentences, at 2560 × 1330 and 1920 × 950 | Tried by a script on 28 December: click a unit in the fight, note, list, help, before and after | ✔ without page errors |
 | It is clear to the owner | Needs a try by the owner | open ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) |
@@ -41,7 +44,7 @@ Drawing without a graphics card adds several seconds. The page stays usable mean
 
 ## The pictures
 
-`today.jpg` and `before-after.jpg`: the studio in Chrome in the cloud, 28 December 2026, scene `rhone-uebergang`, a copy made for the trial; the note and the agent's change in them are pretended. `path.jpg`: the same scene, a trial, nothing of it is in the film. `fight.jpg` and `versions.jpg`: the same scene on 29 December, a trial too. `army.jpg`: the scene `rhone-uebergang-karte`, a trial too.
+`today.jpg` and `before-after.jpg`: the studio in Chrome in the cloud, 28 December 2026, scene `rhone-uebergang`, a copy made for the trial; the note and the agent's change in them are pretended. `path.jpg`: the same scene, a trial, nothing of it is in the film. `fight.jpg` and `versions.jpg`: the same scene on 29 December, a trial too. `army.jpg` and `words.jpg`: the scene `rhone-uebergang-karte`, a trial too.
 
 **Tried in the wireframe,** by a script in Chrome and by the owner in the browser: selecting, bars, notes, a path, its manoeuvre per section, the encounter, comparing three versions, undo. **What the owner said on 28 December:** "That's the right direction!"; path movement "works good"; the change into the fight must be smoother and the curves were clunky, which led to the menu.
 
@@ -50,7 +53,7 @@ Drawing without a graphics card adds several seconds. The page stays usable mean
 ## Make it again
 
 ```
-node --test tests/editor.test.ts tests/editor-units.test.ts tests/editor-fights.test.ts tests/editor-army.test.ts tests/studio.test.ts tests/studio-ops.test.ts tests/studio-takes.test.ts tests/studio-tools.test.ts tests/studio-corrections.test.ts    # needs Chrome
+node --test tests/editor.test.ts tests/editor-units.test.ts tests/editor-fights.test.ts tests/editor-army.test.ts tests/editor-things.test.ts tests/studio.test.ts tests/studio-ops.test.ts tests/studio-takes.test.ts tests/studio-tools.test.ts tests/studio-corrections.test.ts    # needs Chrome
 npm run studio                                  # the page itself; needs the built stages
 ```
 

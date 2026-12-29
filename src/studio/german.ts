@@ -23,6 +23,13 @@ const TABLE: [RegExp, Say][] = [
   [/^a film uses "(.+?)", which the owner has not released$/, (m) => `Ein Film benutzt „${m[1]}“, das du noch nicht freigegeben hast.`],
   [/^intent ([\w-]+): (\d+) km in (\S+) days is (\d+) km a day; no army marches (\d+) km a day$/, (m) => `Absicht ${m[1]}: ${m[2]} km in ${m[3]} Tagen sind ${m[4]} km am Tag; kein Heer marschiert ${m[5]} km am Tag.`],
   [/^the elements' default sound "(.+?)" is (wanted, not taken yet|not in the catalogue): a placeholder plays there$/, (m) => `Der übliche Klang „${m[1]}“ ${m[2]!.startsWith("wanted") ? "fehlt noch" : "steht nicht im Katalog"}; dort läuft ein Platzhalter.`],
+  // Signs on the campaign map.
+  [/^sign ([\w-]+): begins in the same sentence as ([\w-]+) /, (m) => `Zeichen ${m[1]}: Es beginnt im selben Satz wie ${m[2]}. Ein Zeichen je Satz.`],
+  [/^sign ([\w-]+): stays ([\d.]+) s after its sentence/, (m) => `Zeichen ${m[1]}: Es bleibt ${comma(m[2]!)} s nach seinem Satz stehen. Es soll mit dem Satz gehen.`],
+  [/^sign ([\w-]+): more than (\d+) signs at once$/, (m) => `Zeichen ${m[1]}: Mehr als ${m[2]} Zeichen auf einmal.`],
+  [/^sign ([\w-]+): quotation marks are for words a source gives/, (m) => `Zeichen ${m[1]}: Anführungszeichen stehen nur für Worte, die eine Quelle wörtlich angibt. Ist das so?`],
+  [/^sign ([\w-]+): "to" comes before "from"$/, (m) => `Zeichen ${m[1]}: Das Ende läge vor dem Anfang.`],
+  [/^sign ([\w-]+): has no "words"$/, (m) => `Zeichen ${m[1]}: Es hat keine Worte.`],
   // Battles.
   [/^battle ([\w-]+) is seen from too near: the picture is ([\d.]+) km wide at ([\d.]+) s, at least ([\d.]+) km/, (m) => `Gefecht ${m[1]}: Bei ${comma(m[3]!)} s ist das Bild nur ${comma(m[2]!)} km breit, mindestens ${comma(m[4]!)} km sollen es sein. Näher geht nur mit echten Männern und deinem Ja: Stell das Bild dort ein und drück „◆ Kamera hier“.`],
   [/^(.+): only the owner allows a shot nearer than usual/, (m) => `${m[1]}: Näher heran als üblich darf eine Einstellung nur mit deinem Ja.`],
