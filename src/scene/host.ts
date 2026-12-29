@@ -11,6 +11,7 @@ import { BANNER, bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "..
 import { type Footing, TILT } from "./block-ground.ts";
 import { ELEPHANT, type Kind, march, packOf, quarters } from "./column.ts";
 import { type Men, numbersOf } from "./counts.ts";
+import type { Trod } from "../kits/trail/index.ts";
 import { around, ashore, atSea, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
 
@@ -995,6 +996,31 @@ export interface Marching {
   wideAt: (t: number) => number;
   place: (p: Pos) => Pair;
   round: Around;
+}
+/** The ways an army has walked until a second, for the trail behind it. A cut ends them only where the army stands elsewhere after it. */
+export function trodOf(s: Scene, on: Footing, m: Marching, t: number, alpha: number): Trod[] {
+  const parts = hostOf(s, m.group, m.course, m.wideAt, m.place, on, m.round).parts.column;
+  const out: Trod[] = [];
+  for (let i = parts.findLastIndex((q) => q.from <= t); i >= 0; i--) {
+    const part = parts[i]!;
+    const [here, before] = [part.halts[0]?.at, parts[i - 1]?.halts.at(-1)?.at];
+    const joined = !!here && !!before && Math.hypot(here[0] - before[0], here[1] - before[1]) <= 0.02 * m.wideAt(Math.max(0, part.from));
+    for (const [k, { leg, together }] of part.legs.entries()) {
+      const w = clockAt(leg, t, m.course.step);
+      if (together || w <= 0) continue;
+      const [end, last] = [leg.s.at(-1)!, leg.clock.at(-1)!];
+      // Those behind keep the pace of the march when the banner has halted, until they are in.
+      const banner = w <= last ? goneAt(leg, w) : end + leg.v * (w - last);
+      // The line begins as far behind its banner as its men do (`fileOf`): the ground is not worn before they come. The other orders have no line.
+      const lead = [...part.halts[k]!.forms.at(-1)!.slots.values()].some((q) => q.turn) ? (filed(part, k, m.course.step, on)?.lead ?? 0) : 0;
+      const head = banner - lead + Math.min(lead, 0.3 * end) * ease(banner / end);
+      const n = Math.max(2, Math.ceil(end / (0.006 * leg.wide)));
+      const d = Array.from({ length: n + 1 }, (_, j) => (j / n) * end);
+      out.push({ p: d.map((q) => { const { x, y } = pointAt(leg, q); return [x, y]; }), since: d.map((q) => head - q), v: leg.v, wide: leg.wide, alpha, on: k > 0 || joined });
+    }
+    if (!joined) break;
+  }
+  return out;
 }
 /** Where the studio had to help an army of a scene to its place, and where it could not. */
 export const movedOf = (s: Scene, on: Footing, m: Marching): readonly Moved[] => hostOf(s, m.group, m.course, m.wideAt, m.place, on, m.round).moved;

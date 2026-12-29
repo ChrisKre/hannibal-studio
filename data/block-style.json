@@ -45,6 +45,14 @@
       "order_seconds": 4, "leave_seconds": 5, "lies": 2
     },
     "trodden": { "about": "the pale ground under an army, so that it stands out on land of its own colour: plates [width, height] in blocks", "size": [2.1, 0.12], "top": "#c9ab74", "side": "#7d6538", "mark": "#c9ab74" },
+    "trail": {
+      "about": "the ground an army has worn bare on its march: its width in shares of the picture's width; how far behind the banner it is fully worn, in shares of it; seconds until it has faded, and how much of it is left then; its colour and how strongly it covers the land",
+      "width": 0.0085, "behind": 0.1, "fade_seconds": 30, "left": 0.7, "colour": "#b39a6e", "strength": 0.85
+    },
+    "wake": {
+      "about": "the dashed wake behind a ship under way: from dash to dash in shares of the picture's width, how much of that is dash; seconds until it is gone; its width in layout units and how strong it is",
+      "dash": 0.0095, "share": 0.55, "fade_seconds": 7, "width": 1.9, "strength": 0.75
+    },
     "unit_width": 0.02, "column": { "files": 3, "larger": 1.75 }, "border_block": 0.0052, "border_gap": { "firm": 1.06, "approximate": 1.75, "disputed": 3.2 }, "guard": 4 },
   "pieces": {
     "about": "files side by side, ranks one behind the other; gap: from middle to middle, [along the march, across]; block: [length, width, height]; mark: on each block close up, once over the whole unit on a campaign map (each: on each block there too); loose: how far a block may stand off its place",

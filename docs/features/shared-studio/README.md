@@ -42,6 +42,8 @@ In it so far: `strike` (scene list `flashes`), `arrow` (`arrows`), `highlight` (
 
 **The commanders' banners** (`leader` of an army, folder `src/kits/banner/`) are called by name, because a banner goes with its army: `index.ts` says how large it is, how its cloth moves and where its foot stands, `draw.ts` draws it. Who has one stands in `data/block-style.json`.
 
+**The trail** (folder `src/kits/trail/`) has no list in a scene file: it comes with every army that marches. `index.ts` works out how bare the ground is from the ways walked, `ground.ts` colours the map's ground with it. **The wake** behind ships (`src/kits/wake/`) comes by itself in the same way: `index.ts` lays the dashes, `draw.ts` draws them.
+
 ## Settings of a series
 
 `data/series.json` names what is Hannibal's own. The code asks for it through `src/scene/settings.ts`, in Node and in the browser.

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander, their trail and the spotlight are drawn; roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | **Still open** | [proposal.md](proposal.md): how the toolkit is written, corrected and built, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
@@ -30,11 +30,15 @@ One order of size: capital, large city, army, town, village, tree. Each is clear
 
 ![The column, stations with numbers, arrows, chevrons](evidence/movement.jpg)
 
-1. **The army is the arrow.** It stretches into a column with its leader in front, a trodden trail behind it and a dashed plan ahead. It gets shorter as the army shrinks.
+1. **The army is the arrow.** It stretches into a column with its leader in front, a trodden trail behind it and a dashed plan ahead. It gets shorter as the army shrinks. The trail comes by itself with every march of small men and needs nothing in the scene file: pale ground, barer with every unit that passes, which fades a little and stays until a cut shows the army somewhere else. Woods do not grow back on it.
+
+   ![The trail from the Ebro over the Pyrenees to the last man of the column](evidence/trail.jpg)
 2. **For a look back** it stands at each station, smaller each time, with the number as text.
 3. **Large arrows** only for plans and overviews.
 
-At sea the same holds: a few ships, a dashed wake behind them.
+At sea the same holds: a few ships, a dashed wake behind them. The wake comes by itself too, lies still on the water and is gone after some seconds, so that it never looks like a plan.
+
+![Two fleets part before Massalia, each with its wake](evidence/wake.jpg)
 
 ## The army and its commander
 
@@ -180,9 +184,9 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Two commanders face each other | The balance before a battle that decides something | No |
 | Small label for a word | What a strange word means | Yes |
 | **Who goes where** | | |
-| The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
+| The army is the arrow | Who marches where, and how the army melts | Yes, with its trail |
 | Arrow for a plan | What someone means to do | Yes |
-| Fleet with a wake | An army on the sea | Partly: ships, no wake |
+| Fleet with a wake | An army on the sea | Yes |
 | Race against each other | Two want the same place, one is too late | Yes |
 | Letter or envoys on the way | News travels, and it takes time | Yes |
 | **Who holds what** | | |

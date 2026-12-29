@@ -11,11 +11,13 @@ import { bannerFoot, COMMANDERS, type LeaderStand, leaderWide } from "../kits/ba
 import { standGroup, standKits } from "../kits/ground.ts";
 import { groupKit, KITS } from "../kits/index.ts";
 import type { Camps } from "../kits/kit.ts";
+import { clearOf, type Trod, trailGround } from "../kits/trail/index.ts";
+import { type Dash, wakeOf } from "../kits/wake/index.ts";
 import { CLOSE, type Footing, MAP_CELL } from "./block-ground.ts";
 import { inRow, level } from "./block-rows.ts";
 import { army, lengthOf, menAt, type Pose, staying } from "./counts.ts";
 import { citiesOf, type CityStand } from "./block-map.ts";
-import { type Around, leaderAt, type Marching, movedOf, standing, type Walker, walkers } from "./host.ts";
+import { type Around, leaderAt, type Marching, movedOf, standing, trodOf, type Walker, walkers } from "./host.ts";
 import { type Hinder, HINDERS } from "./placing.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, place, type Scene, type SceneFile, timeOf, type View, type Troops } from "./model.ts";
 import { lookOfSide, OTHERS } from "./settings.ts";
@@ -108,6 +110,8 @@ export interface Flat {
   wakes: { x: number; y: number; z: number; h: number; s: number; raft: boolean; id: number; alpha: number }[];
   rings: { x: number; y: number; z: number; r: number; id: number; alpha: number }[];
   ropes: { from: [number, number, number]; to: [number, number, number]; alpha: number }[];
+  /** The dashed wake behind the ships of a campaign map. */
+  dashes: Dash[];
 }
 export interface Plan {
   t: number;
@@ -126,7 +130,7 @@ export interface Plan {
   /** Where units stand: woods keep clear of them on the campaign map. */
   units: Pair[];
   troops: Troops;
-  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men. */
+  /** What fights leave in the air and on the ground, where a scene draws its troops as a mass or as men; on a campaign map the trail behind an army. */
   dust: Dust[];
   trodden: Trodden | null;
 }
@@ -486,8 +490,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
   const portraits: Portrait[] = [];
   const leaders: LeaderStand[] = [];
   const walking: Pair[] = [];
+  const trods: Trod[] = [];
   const armies: Plan["armies"] = [];
-  const flat: Flat = { wakes: [], rings: [], ropes: [] };
+  const flat: Flat = { wakes: [], rings: [], ropes: [], dashes: [] };
   const camps: Camps = { parts: [], soil: [], flames: [], smoke: [], glows: [] };
   const canoes: { x: number; y: number; z: number; h: number; s: number; alpha: number }[] = [];
   const horses: { x: number; y: number; z: number; alpha: number }[] = [];
@@ -624,6 +629,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         acts("crew", i, id);
       }
       flat.wakes.push({ x: n.x, y: n.y, z, h, s, raft: false, id, alpha: a });
+      if (on.map) flat.dashes.push(...wakeOf((T) => (T === t ? [n.x, n.y] : was(track, T, [n.x, n.y], t)), t, 0.55 * s, 1280 * mpu, a));
     } else if (n.element === "elephant") {
       const e = PIECES["block.elephants"]!.block;
       const k = (u0 * a * CLOSE.elephant) / e[0]!;
@@ -683,6 +689,7 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
         if (leader) leaders.push(leader);
         if (on.map && m.troops === "men" && !menAt(scene, g.id, t).k.unknown) {
           const list = marching(scene, g, n, t, wide, on);
+          trods.push(...trodOf(scene, on, wayOf(scene, g, n, wide, on), t, n.alpha));
           const c = style.campaign.men;
           const tall = c.tall * wide;
           for (const w of list) {
@@ -723,6 +730,9 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
       unit(n, id, hd, speed, columnAt(t, [n.x, n.y]), way);
     }
   }
+  // The wake lies under the ships that follow in it; it is ink over the picture, so it is left out there.
+  const ships = props.filter((q) => q.kind === "ship");
+  flat.dashes = flat.dashes.filter(({ p }) => ships.every((q) => p.every(([x, y]) => Math.hypot(x - q.x, y - q.y) > 0.5 * q.s)));
   standKits(camps, m.effects, { H, t, mpu, height: on.height });
   makeRoom(men);
   for (const q of men) q.stand();
@@ -758,5 +768,5 @@ export function planAt(scene: Scene, on: Footing, t: number, view?: View, m: Mom
     }
     walking.push(...list.men.filter((_, n) => n % 3 === 0).map((w): Pair => [w.x, w.y]));
   }
-  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking] };
+  return { t, view: v, troops: m.troops, dust: alive ? dustAt(scene, on, t) : [], trodden: alive ? trodden(scene, on, t) : trods.length ? trailGround(trods, [v.x, v.y], 1280 * mpu) : null, light: { rung: m.light.rung, next: m.light.next, mix: m.light.mix, night }, blocks, props, portraits, leaders, armies, camps, flat, units: [...m.marks.filter((q) => q.alpha > 0.02 && q.element !== "ship").map((q): Pair => [q.x, q.y]), ...staying(scene, t, (p) => place(scene.route, p, scene.named)), ...counted.map((q): Pair => [q.x, q.y]), ...walking, ...clearOf(trods)] };
 }

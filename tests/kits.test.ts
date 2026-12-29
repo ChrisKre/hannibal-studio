@@ -18,7 +18,7 @@ import { hangsOn } from "../src/studio/thing-ops.ts";
 const DIR = join(import.meta.dirname, "..", "src", "kits");
 const told = { at: (w: string) => Number(w), place: (p: unknown) => p as [number, number], marks: (g: string): [number, number][] => [[g.length, 0]] };
 /** Folders the engine calls by name, and those of what a scene places as a group. */
-const BY_NAME = ["signs", "cities", "banner"];
+const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
 const GROUPS = ["camp", "fire"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {

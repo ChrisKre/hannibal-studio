@@ -45,10 +45,10 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 |---|---|---|---|
 | Date plate | `texts`, `counter` (works) | Move and time (works); words too | – |
 | Commander's banner | `leader` on an army (works) | Large, small, hidden (works) | – |
-| The army is the arrow | A `march` in `intents` (works); its trail comes by itself | Pull the way (works) | 2 |
+| The army is the arrow | A `march` in `intents` (works); its trail comes by itself (works) | Pull the way (works) | 2 |
 | Spotlight | `spotlights` (works) | Time (works) | – |
 | Night | `moods` (works) | Time (works) | – |
-| Fleet with a wake | A `march` of ships (works); the wake comes by itself | Time | 2 |
+| Fleet with a wake | A `march` of ships (works); the wake comes by itself (works) | Time | 2 |
 | Arrow for a plan | `signs`: `plan`, `way` (works) | Time, words, delete (work); its points | 2 |
 | Letter or envoys on the way | `signs`: `letter`, `way` (works) | Time, words, delete (work); its points | 2 |
 | Race against each other | `signs`: `race`, two armies, the fact for the gap (works) | Time, words, delete (work) | 2 |
@@ -80,7 +80,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 | Step | What | First needed by |
 |---|---|---|
 | 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); in the editor a sign is moved, timed, reworded and deleted; on which side of its army it stands (`beside`) is open there | The Rhône half of episode 4 |
-| **2. What moves on the map** | Dashed plan, letter and race: built ([README](README.md#signs-with-a-way)). Left: trail (waits for how armies march), wake, fog, small map | The Rhône half of episode 4 |
+| **2. What moves on the map** | Dashed plan, letter, race, trail and wake: built ([README](README.md#signs-with-a-way)). Left: fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |
 | **5. The cities change sides** | Siege ring: built. Left: spreading colour, wavering city, bond, coins | Capua, episodes 11 to 17 |
