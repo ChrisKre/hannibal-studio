@@ -1256,6 +1256,36 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "8.3": {
+      "date": "2026-12-29",
+      "hash": "0747ee352e2edcd6d9dd7f5eb4a67f84416abdb331559f42291874b299d7d832",
+      "facts": [
+        "polybius-war-on-every-side"
+      ],
+      "covered": [],
+      "note": "In Greek editions with other numbers this is 8.1; that Greek passage is not in the library, so the fact rests on Shuckburgh alone."
+    },
+    "8.4": {
+      "date": "2026-12-29",
+      "hash": "f62a2ded057dde0520c3734f74ccab9739a33a0e6ba00c043cfe654d84173518",
+      "facts": [],
+      "covered": [],
+      "note": "On why a general history is needed; nothing about the war itself, no fact."
+    },
+    "8.24": {
+      "date": "2026-12-29",
+      "hash": "c00b219ded44eb76f150d2636bcc7acf11b469af550ad31a83d638c2f8ea11ab",
+      "facts": [],
+      "covered": [],
+      "note": "Cavarus, king of the Gauls in Thrace: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "8.25": {
+      "date": "2026-12-29",
+      "hash": "5957438f7cf1f4540146e9798f8d9b48a8ddeda1a6703a5fdec3fb079034eaa7",
+      "facts": [],
+      "covered": [],
+      "note": "Antiochus at Armosata: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
     }
   }
 }

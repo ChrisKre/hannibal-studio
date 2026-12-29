@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says old Fabius, the consul's father, objected in the war council: if allies were free to leave Rome but not to come back, all Italy would soon be joined to Carthage by treaties; he did not trust Altinius either, and had him kept in light custody in a loyal town until the war was over",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-45",
+      "words": "consulis pater Fabius"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "si abire ab Romanis liceat, redire ad eos non liceat"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "foederibus Punicis omnia in Italia iuncta visura sit"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "libera custodia haud procul a castris placere in aliqua fida civitate eum servari per belli tempus"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Fabius asks who will come back to Rome if coming back means death",
+  "status": "compared",
+  "compared": {
+    "hash": "e4c13d2b181646a8a8ae81883353e1d6706047ff93e8335d7181999edc4ec967"
+  }
+}

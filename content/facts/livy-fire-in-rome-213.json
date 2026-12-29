@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says a terrible fire burned in Rome for two nights and a day; everything between the Salinae and the Carmental gate was levelled to the ground, and it spread widely outside the gate as well and destroyed much, both sacred and profane",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-47",
+      "words": "Romae foedum incendium per duas noctes ac diem unum tenuit"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "solo aequata omnia inter Salinas ac portam Carmentalem"
+    },
+    {
+      "source": "livy-latin-24-47",
+      "words": "extra portam late vagatus ignis sacra profanaque multa absumpsit"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Two nights and a day of fire in Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "2f6ff947599253a0850b1bf2b4e28e8c48a1a6232834f58d30f8ff248b770f6c"
+  }
+}

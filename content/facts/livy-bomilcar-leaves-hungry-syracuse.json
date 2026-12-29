@@ -1,0 +1,24 @@
+{
+  "claim": "Livy says Bomilcar soon sailed from Syracuse back to Africa: he did not trust his ships, since the Romans easily had twice as many, and saw that by staying to no purpose he only made his allies' shortage of food worse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-36",
+      "words": "parum fidens navibus suis duplici facile numero classem habentibus Romanis"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "inutili mora cernens nihil aliud ab suis quam inopiam adgravari sociorum"
+    },
+    {
+      "source": "livy-latin-24-36",
+      "words": "in Africam transmisit"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Carthage's fleet leaves, because its help eats up the food",
+  "status": "compared",
+  "compared": {
+    "hash": "997de8f9a92f0226512c181dfa9acef13d992d04c3469ed3bdb32ef0c8023209"
+  }
+}

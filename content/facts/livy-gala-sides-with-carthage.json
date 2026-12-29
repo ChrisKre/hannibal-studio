@@ -1,0 +1,28 @@
+{
+  "claim": "Livy says Carthage answered the friendship between Syphax and Rome by sending envoys to Gala, who ruled the Maesuli in another part of Numidia; his son Masinissa, seventeen years old, asked for the command in this war, and Gala sent an army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-48",
+      "words": "ad Galam in parte altera Numidiae"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "filium Gala Masinissam habebat septem decem annos natum"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "facile persuasum Galae"
+    },
+    {
+      "source": "livy-latin-24-49",
+      "words": "filio deposcente id bellum, ut mitteret exercitum"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "Masinissa enters the war at seventeen, on the side of Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "7c7160f849e7fb4d048284f2f21cfe26582f8268844826fb5e67f832d574aa00"
+  }
+}

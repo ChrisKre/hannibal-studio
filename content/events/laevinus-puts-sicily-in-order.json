@@ -1,0 +1,26 @@
+{
+  "title": "Laevinus puts Sicily back to the plough and ships its robbers to Italy",
+  "facts": [
+    "livy-laevinus-ships-robbers-to-italy"
+  ],
+  "who": [
+    "romans"
+  ],
+  "where": {
+    "place": "sicily",
+    "sure": "stated",
+    "from": [
+      "livy-laevinus-ships-robbers-to-italy"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "210",
+      "to": "210",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "sicily-wholly-roman"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "event": "syracuse-turns-on-rome",
-  "hash": "4209ce67ae6437ca7bb7d41195d40b0ac4936441c501d684c482bb51750e505c",
+  "hash": "1aac65fa93cd9c5b22c88c6e87ba73dd3bd0eba6a815d3326e5b4dc576c04468",
   "verdict": "supported",
-  "reason": "Livy 24.28 [9] gives the decision for peace; 24.32 [4]-[9] then tells how Hippocrates and Epicydes were let in at the Hexapylon and made praetors, naming Syracuse as the place, and 24.33 [2]-[8] has a Roman quadrireme captured and the gates shut on the envoys. The date is marked guessed and nothing in the passages contradicts it.",
+  "reason": "24.28 [9] gives the decision for peace, 24.32 [4]-[9] the takeover of Syracuse and 24.33 [7]-[9] the break with Rome; the date is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }

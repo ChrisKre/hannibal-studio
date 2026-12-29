@@ -1,0 +1,24 @@
+{
+  "title": "The Scipios win King Syphax as an ally",
+  "facts": [
+    "livy-scipios-send-centurions-to-syphax",
+    "livy-syphax-asks-for-a-drillmaster",
+    "livy-statorius-trains-numidian-foot",
+    "livy-numidians-in-spain-change-sides"
+  ],
+  "who": [
+    "gnaeus-scipio",
+    "publius-scipio",
+    "syphax"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "topics": [
+    "allegiance"
+  ]
+}

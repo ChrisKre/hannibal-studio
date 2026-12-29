@@ -1,0 +1,20 @@
+{
+  "claim": "Livy says Dasius Altinius of Arpi came secretly by night with three slaves to the Roman camp and promised to betray Arpi if he were rewarded; some in the war council wanted him flogged and killed as an enemy of both sides",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-24-45",
+      "words": "clam nocte cum tribus servis venit promittens, si sibi praemio foret, se Arpos proditurum esse"
+    },
+    {
+      "source": "livy-latin-24-45",
+      "words": "aliis pro transfuga verberandus necandusque videri ancipitis animi communis hostis"
+    }
+  ],
+  "when": "about 213 BC",
+  "hook": "The man who took his town over to Hannibal now offers it to Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "5ef48f3cb06a5fd7075e6f9190373e1e39bc296b91c35a17018f2c147e9cd9d7"
+  }
+}

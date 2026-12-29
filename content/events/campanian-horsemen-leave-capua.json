@@ -1,0 +1,26 @@
+{
+  "title": "Noble horsemen of Capua go over to the Romans",
+  "facts": [
+    "livy-campanian-horsemen-leave-capua"
+  ],
+  "who": [
+    "campanians",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "213",
+      "to": "213",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "arpi-returns-to-rome"
+  ],
+  "before": [
+    "capua-ringed"
+  ],
+  "topics": [
+    "allegiance"
+  ]
+}

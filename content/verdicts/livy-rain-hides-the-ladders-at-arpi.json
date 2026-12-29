@@ -1,0 +1,9 @@
+{
+  "fact": "livy-rain-hides-the-ladders-at-arpi",
+  "hash": "0b876f2b8964cf53bcd08b988b93258f218ee901404708e847f2c548d57a153d",
+  "verdict": "partly",
+  "reason": "24.46 [1]-[5] supports the rest, but not that the downpour was \"sudden\": [4] says only that rain had arisen from midnight (\"imber ab note media coortus\").",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}
