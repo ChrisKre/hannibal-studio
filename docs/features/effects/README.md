@@ -22,12 +22,13 @@ An effect follows from its second and a few numbers (where, when, how strong) al
 | Fight | `fights` | Two units close up and push; the losing one is driven back and loosens |
 | Movement | `arrows` | An arched arrow that grows |
 | Highlight | `highlights` | A warm glow runs along a line, such as a river |
+| Fog | `fog` | Dark banks close over the land one side knows nothing of, drift, and tear open again |
 | Spotlight | `spotlights`, campaign map only | One realm's land stays lit, the rest goes dark |
 | Night, danger, relief | `moods` | Moonlight; the edges darken; a warm light |
 
 ![Camps whole and burning](../renderer/evidence/camps.jpg)
 
-Strike, movement and highlight stand in the [shared collection](../shared-studio/README.md#the-collection-of-effects), one folder each; a new effect goes there too.
+Strike, movement, highlight and fog stand in the [shared collection](../shared-studio/README.md#the-collection-of-effects), one folder each; a new effect goes there too.
 
 How fast flames and smoke go stands once, under `fire` in `data/block-style.json`.
 

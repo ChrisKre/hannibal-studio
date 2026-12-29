@@ -22,6 +22,7 @@ const BY_NAME = ["signs", "cities", "banner", "trail", "wake"];
 const GROUPS = ["camp", "fire"];
 /** One entry of each, from second 1; whoever adds an effect adds its entry here. */
 const ENTRY: Record<string, object> = {
+  fog: { side: "rome", points: [[0, 0], [0, 90], [90, 90], [90, 0]], from: "1", to: "9", opens: [0, 0], assume: "test" },
   flashes: { at: "1", on: [10, 20] },
   arrows: { at: "1", from: [0, 0], to: [10, 20], grow: 2 },
   smoke: { at: "1", on: [10, 20], seconds: 2 },

@@ -9,13 +9,14 @@ import type { Element } from "../scene/elements.ts";
 import { type Arrow, arrow } from "./arrow/index.ts";
 import { camp } from "./camp/index.ts";
 import { fire } from "./fire/index.ts";
+import { type Fog, fog } from "./fog/index.ts";
 import { type Highlight, highlight } from "./highlight/index.ts";
 import type { GroupKit, Kit } from "./kit.ts";
 import { type Smoke, smoke } from "./smoke/index.ts";
 import { type Flash, strike } from "./strike/index.ts";
 import { type Volley, volley } from "./volley/index.ts";
 
-export const KITS: readonly Kit[] = [smoke, strike, arrow, highlight, volley];
+export const KITS: readonly Kit[] = [smoke, fog, strike, arrow, highlight, volley];
 /** What a scene places as a group and is no troops: one line for each folder. */
 export const GROUP_KITS: readonly GroupKit[] = [camp, fire];
 /** The one an element belongs to. */
@@ -23,6 +24,7 @@ export const groupKit = (element: string | undefined): GroupKit | undefined => G
 /** Their lists in a scene file. */
 export interface KitLists {
   smoke?: Smoke[];
+  fog?: Fog[];
   flashes?: Flash[];
   arrows?: Arrow[];
   highlights?: Highlight[];

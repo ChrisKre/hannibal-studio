@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander, their trail and the spotlight are drawn; roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
+| **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander, their trail, fog and the spotlight are drawn; roads, ports and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
 | **Still open** | [proposal.md](proposal.md): how the toolkit is written, corrected and built, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
@@ -204,7 +204,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 | Height of the way | How steep it is | No |
 | One big number | The one figure to remember | Yes |
 | **How do we know** | | |
-| Fog | What one side does not know | No |
+| Fog | What one side does not know | Yes ([formats](../scenes/formats.md#scenes-contentscenesidjson), `fog`) |
 | Card with the source | Who says so | Yes |
 | Two versions side by side | The sources disagree | No |
 | Several possible ways | Nobody knows which way he took | No |
@@ -282,7 +282,9 @@ In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sig
 ![Spotlight, fog, scars, letter](evidence/story.jpg)
 
 - **Spotlight:** the land the narrator speaks about stays lit, the rest goes dark.
-- **Fog:** the map shows what one side knows; Hannibal is somewhere in the dark.
+- **Fog:** the map shows what one side knows; Hannibal is somewhere in the dark. It covers armies, banners and names, never the signs, and tears open from the place the news comes from. That a side did not know is a claim: the scene names its facts, or says that it is assumed.
+
+  ![A trial: fog over the Rhône valley, which opens from the river's mouth](evidence/fog.jpg)
 - **Scars stay:** each battle leaves its mark, and the map fills up over the series.
 
 ## Rules
