@@ -14,6 +14,7 @@ import { join } from "node:path";
 import { drawInChrome, type Site } from "../map/stills.ts";
 import style from "../../data/block-style.json" with { type: "json" };
 import { sceneSite } from "./command.ts";
+import { KITS } from "../kits/index.ts";
 import { ELEMENTS, type Element } from "./elements.ts";
 import { OWNERS, SIDES } from "./settings.ts";
 import { forward, type Projection } from "../map/projection.ts";
@@ -91,7 +92,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
         const [lon, lat, km] = realm[z.id];
         return { at: z.id, look: forward(realmProjection(), lon, lat).map(Math.round) as Pair, width_km: km };
       }),
-      groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [],
+      groups: [], smoke: [], texts: [], moods: [], falls: [],
       realms: [{ at: "far", year: REALM_YEAR }],
       ...(sign ? { signs: ZOOMS.map((z) => ({ id: `${sign}-${z.id}`, sign, from: z.id, to: `${z.id}.end`, assume: "canvas", ...(["number", "question"].includes(sign) ? {} : { on: SIGN_AT }), ...SIGN_WORDS[sign] })) } : {}),
       spotlights: (realm.on ?? []).map((on, i) => ({ on, from: `${ZOOMS[i]!.id} +0.3`, to: `${ZOOMS[i]!.id}.end`, seconds: 0.8 })),
@@ -106,7 +107,7 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     places: {},
     time: [{ at: "far", light: "evening", hour: "canvas", assume: "The look's own light, which claims nothing" }],
     camera: ZOOMS.map((z) => ({ at: z.id, look: CANVAS_AT, width_km: z.km })),
-    groups: [], flashes: [], smoke: [], arrows: [], texts: [], moods: [], falls: [], fights: [], volleys: [],
+    groups: [], smoke: [], texts: [], moods: [], falls: [], fights: [], volleys: [],
   } as unknown as SceneFile;
   const s = scene as unknown as Record<string, unknown[]>;
   const at = (dx: number, dy: number, km: number): Pair => [Math.round(CANVAS_AT[0] + dx * km * 1000), Math.round(CANVAS_AT[1] + dy * km * 1000)];
@@ -132,15 +133,13 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
         s.groups!.push({ id: `r${r}-${i}`, element: e.id, side: c.side, ...(people ? { for: people[i]![0] } : {}), count, basis: "invented", note: "canvas", ...(row.size ? { size: row.size } : {}), keys });
       });
     });
-  } else if (e.id === "flash" || e.id === "smoke" || e.id === "arrow.move") {
-    // The picture is taken three quarters into each cut: a flash is struck just before, smoke rises from the start.
-    // An arrow stays once grown, so there is one, sized for the middle cut: small far off, cut by the edges close up.
+  } else if (KITS.some((k) => k.element?.id === e.id && k.canvas)) {
+    const kit = KITS.find((k) => k.element?.id === e.id)!;
     const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
-    ZOOMS.forEach((z, i) => {
-      if (e.id === "flash") s.flashes!.push({ at: `${z.id} +${(held[i]! - 0.15).toFixed(2)}`, on: at(0, 0.05, z.km), seconds: 1 });
-      if (e.id === "smoke") s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
-    });
-    if (e.id === "arrow.move") s.arrows!.push({ at: "far +0.2", from: at(-0.25, 0, 12), to: at(0.25, 0.08, 12), grow: 2 });
+    s[kit.list] = kit.canvas!(ZOOMS.map((z, i) => ({ ...z, held: held[i]! })), at);
+  } else if (e.id === "smoke") {
+    // The picture is taken three quarters into each cut; smoke rises from the start.
+    for (const z of ZOOMS) s.smoke!.push({ at: `${z.id} +0.5`, on: at(0, 0.05, z.km), seconds: 6 });
   } else if (e.id === "fight" || e.id === "volley") {
     // Two bodies face each other in every cut, sized for it. A fight runs through each cut, so the still (three
     // quarters in) shows the loser well cracked; a volley is in the air then, and an earlier one is stuck in the ground.

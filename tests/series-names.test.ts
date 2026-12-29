@@ -10,7 +10,7 @@ import { test } from "node:test";
 const ROOT = join(import.meta.dirname, "..");
 const read = (f: string) => JSON.parse(readFileSync(join(ROOT, f), "utf8"));
 /** The folders every series shares. src/check, src/library, src/app and src/cli follow in a later step. */
-const SHARED = ["scene", "web", "studio", "map", "film", "sound", "voice", "geo"];
+const SHARED = ["kits", "scene", "web", "studio", "map", "film", "sound", "voice", "geo"];
 /** Lines of code (not of comments) that still name something of a series. Moved one? Lower its number. */
 const LEFT: Record<string, number> = {
   "src/map/stills.ts": 1,
