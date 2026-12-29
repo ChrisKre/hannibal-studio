@@ -6,11 +6,12 @@
 import type { RealmFile } from "../map/realms.ts";
 import { stateAfter, stateInYear, type World } from "../map/world.ts";
 import type { SceneFile } from "./model.ts";
+import { CAMPAIGN } from "./settings.ts";
 
 export function realmTrackProblems(file: SceneFile, realmFile: (campaign: string) => RealmFile | null, world: World): string[] {
   const out: string[] = [];
   const eventIds = new Set(world.steps.map((e) => e.id));
-  const shown = (file.realms ?? []).filter((k) => k.year !== null).map((k) => ({ campaign: k.campaign ?? "hannibal", year: k.year, after: k.after }));
+  const shown = (file.realms ?? []).filter((k) => k.year !== null).map((k) => ({ campaign: k.campaign ?? CAMPAIGN, year: k.year, after: k.after }));
   for (const s of shown) if (s.after !== undefined && !eventIds.has(s.after)) out.push(`realms: no event "${s.after}" in content/events`);
   const files = new Map<string, RealmFile | null>();
   for (const s of shown) {

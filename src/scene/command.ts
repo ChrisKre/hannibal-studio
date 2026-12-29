@@ -2,9 +2,11 @@
  * `npm run scene -- stills SCENE [T…]`       stills at those seconds (or three in every beat) into renders/scenes/SCENE
  *                                            as the film draws them
  *      `--light day|evening|golden`          one rung of the light ladder all through, whatever the time track says
+ *      `--signs studio|stone|book`           the signs in that style, whichever is in use (#616)
  *      `--size 1280x720`                     a picture size other than 1920x1080
  * `npm run scene -- times SCENE`             the beats and their times
  */
+import style from "../../data/block-style.json" with { type: "json" };
 import { placementProblems } from "./stand-check.ts";
 import { STEP } from "./ground-check.ts";
 import { PACE, paceProblems, paceSpans } from "./pace-check.ts";
@@ -25,7 +27,7 @@ export const LIGHTS = ["day", "evening", "golden"];
 export function lightArg(given: string[], env: Record<string, string | undefined> = process.env): { light?: string; rest: string[] } {
   const rest = [...given];
   // The painted and fresco looks went on 26 Dec 2026 (#458); an old command line hears it instead of getting another picture.
-  if (["look", "layer", "counters", "signs"].some((k) => rest.includes(`--${k}`) || env[`npm_config_${k}`] !== undefined)) throw new Error("there is one look, the block style: --look, --layer, --counters and --signs are gone");
+  if (["look", "layer", "counters"].some((k) => rest.includes(`--${k}`) || env[`npm_config_${k}`] !== undefined)) throw new Error("there is one look, the block style: --look, --layer and --counters are gone");
   const i = rest.indexOf("--light");
   if (i < 0 && env.npm_config_light !== "true") return { rest };
   const at = i < 0 ? rest.findIndex((a) => LIGHTS.includes(a)) : i + 1;
@@ -36,6 +38,19 @@ export function lightArg(given: string[], env: Record<string, string | undefined
 }
 /** Troops in one look all through (#551); the scene file stays as it is. */
 export const troopsQuery = (troops?: string | null) => (troops && (TROOPS as readonly string[]).includes(troops) ? `&troops=${troops}` : "");
+/** Signs in one style (#616): the names stand under `signs.styles` in data/block-style.json. */
+export const SIGN_STYLES = Object.keys(style.signs.styles);
+export const signsQuery = (signs?: string | null) => (signs && SIGN_STYLES.includes(signs) ? `&signs=${signs}` : "");
+/** Takes `--signs NAME` out of a command line; where npm took the `--signs` for itself, the name is a bare word. */
+export function signsArg(rest: string[], env: Record<string, string | undefined> = process.env): string | undefined {
+  const i = rest.indexOf("--signs");
+  if (i < 0 && env.npm_config_signs !== "true") return undefined;
+  const at = i < 0 ? rest.findIndex((a) => SIGN_STYLES.includes(a)) : i + 1;
+  const signs = rest[at];
+  if (!signs || !SIGN_STYLES.includes(signs)) throw new Error(`--signs takes one of: ${SIGN_STYLES.join(", ")}`);
+  rest.splice(i < 0 ? at : i, i < 0 ? 1 : 2);
+  return signs;
+}
 export const lightQuery = (light?: string | null) => (light && LIGHTS.includes(light) ? `&light=${light}` : "");
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(file, "utf8")) as T;
@@ -64,7 +79,7 @@ export function loadScene(root: string, name: string): Scene {
 export function sceneSite(root: string, entry: string, code = root): Site {
   return {
     dirs: { web: join(code, "src", "web"), scene: join(code, "src", "scene"), voice: join(code, "src", "voice"), geo: join(code, "src", "map"), stages: join(root, "data", "cache", "map"), data: join(root, "data", "map"), content: join(root, "content"), three: join(code, "node_modules", "three"), portraits: join(code, "data", "portraits") },
-    files: Object.fromEntries(["block-style.json", "battle-tempo.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
+    files: Object.fromEntries(["block-style.json", "battle-tempo.json", "series.json"].map((f) => [`/data/${f}`, join(code, "data", f)])),
     // Who held what, from the events as they are now (#522).
     made: { "/world.json": () => readWorld(root), "/facts.json": () => worldFacts(root) },
     entry,
@@ -85,19 +100,20 @@ export function needsRoom(root: string, name: string, s: Scene, seconds: readonl
 /** Three moments in every beat: early, middle, late. */
 export const beatStills = (s: Scene) => s.beats.flatMap((b) => [0.3, 0.65, 0.95].map((f) => Math.round((b.start + f * (b.end - b.start)) * 10) / 10));
 
-export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name), light?: string, troops?: string): Promise<string[]> {
+export async function sceneStills(root: string, name: string, times: number[], size = { w: 1920, h: 1080 }, out = join(root, "renders", "scenes", name), light?: string, troops?: string, signs?: string): Promise<string[]> {
   const s = loadScene(root, name);
   if (!existsSync(join(root, "data", "cache", "map", s.file.stage, "stage.json"))) throw new Error(`stage ${s.file.stage} is not built. Run: npm run map -- build ${s.file.stage}`);
   const site = sceneSite(root, "/web/render.ts");
   needsThree(site);
   needsRoom(root, name, s, times);
-  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lightQuery(light)}${troopsQuery(troops)}`;
+  const query = `scene=${encodeURIComponent(name)}&t=${times.join(",")}&w=${size.w}&h=${size.h}${lightQuery(light)}${troopsQuery(troops)}${signsQuery(signs)}`;
   return drawInChrome(site, out, query);
 }
 
 export async function scene(root: string, args: string[]): Promise<number> {
   try {
     const { light, rest } = lightArg(args);
+    const signs = signsArg(rest);
     const [sub, name, ...more] = rest;
     if (sub === "times" && name) {
       const s = loadScene(root, name);
@@ -128,14 +144,14 @@ export async function scene(root: string, args: string[]): Promise<number> {
       const size = at >= 0 ? /^(\d+)x(\d+)$/.exec(more.splice(at, 2)[1] ?? "") : null;
       if (at >= 0 && !size) throw new Error("--size takes WIDTHxHEIGHT, e.g. 1280x720");
       const times = more.length ? more.map(Number) : beatStills(s);
-      for (const line of await sceneStills(root, name, times, size ? { w: Number(size[1]), h: Number(size[2]) } : undefined, undefined, light)) console.log(`renders/scenes/${name}/${line}`);
+      for (const line of await sceneStills(root, name, times, size ? { w: Number(size[1]), h: Number(size[2]) } : undefined, undefined, light, undefined, signs)) console.log(`renders/scenes/${name}/${line}`);
       return 0;
     }
   } catch (e) {
     console.error((e as Error).message);
     return 1;
   }
-  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--size WxH]");
+  console.error("Usage: scene times SCENE | scene ground SCENE | scene pace SCENE | scene stills SCENE [SECONDS…] [--light day|evening|golden] [--signs STYLE] [--size WxH]");
   return 1;
 }
 

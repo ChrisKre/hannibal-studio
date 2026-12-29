@@ -5,16 +5,20 @@
 import type { RealmsInput } from "../scene/block-map.ts";
 import { notInBlocks } from "../scene/blocks.ts";
 import { type Moment, resolve, type RouteFile, type Scene, type SceneFile, type Script, stageNamed, type Troops, TROOPS } from "../scene/model.ts";
+import { CAMPAIGN } from "../scene/settings.ts";
 import { type VoiceFile, voiceSeconds } from "../voice/lengths.ts";
 import { blockView } from "./block-view.ts";
 import type { Assets } from "./frame.ts";
 import type { Stage } from "./ground.ts";
+import { SIGN_STYLES } from "./sign-look.ts";
 
 /** What a page asks for in its address besides the scene: `light=day|evening|golden` draws that rung
- * all through, `troops=blocks|mass|men` every unit in that look (#551); the scene file stays as it is. */
+ * all through, `troops=blocks|mass|men` every unit in that look (#551), `signs=NAME` the signs
+ * in that style (#616); the scene file stays as it is. */
 export interface Look {
   light?: Moment["light"]["rung"];
   troops?: Troops;
+  signs?: string;
 }
 const RUNGS = ["day", "evening", "golden"];
 export function lookOf(q: URLSearchParams): Look {
@@ -22,7 +26,9 @@ export function lookOf(q: URLSearchParams): Look {
   if (light !== null && !RUNGS.includes(light)) throw new Error(`no light "${light}": ${RUNGS.join(", ")}`);
   const troops = q.get("troops");
   if (troops !== null && !(TROOPS as readonly string[]).includes(troops)) throw new Error(`no look of troops "${troops}": ${TROOPS.join(", ")}`);
-  return { ...(light === null ? {} : { light: light as Look["light"] }), ...(troops === null ? {} : { troops: troops as Troops }) };
+  const signs = q.get("signs");
+  if (signs !== null && !Object.hasOwn(SIGN_STYLES, signs)) throw new Error(`no style of signs "${signs}": ${Object.keys(SIGN_STYLES).join(", ")}`);
+  return { ...(signs === null ? {} : { signs }), ...(light === null ? {} : { light: light as Look["light"] }), ...(troops === null ? {} : { troops: troops as Troops }) };
 }
 
 const json = async <T>(url: string): Promise<T> => {
@@ -52,11 +58,12 @@ export async function loadSceneFile(file: SceneFile, script: Script, route: Rout
   const why = notInBlocks(file, stage.box.cell);
   if (why) throw new Error(why);
   const blocks = await blockView(`/stages/${file.stage}`);
+  blocks.signs = look.signs;
   await blocks.load([...new Set(file.groups.filter((g) => g.element === "counter.hero" && g.for).map((g) => g.for!))]);
   await blocks.leaders(file.groups.flatMap((g) => (g.leader ? [g.leader.person] : [])));
-  const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? "hannibal"))];
+  const campaigns = [...new Set((file.realms ?? []).filter((k) => k.year !== null).map((k) => k.campaign ?? CAMPAIGN))];
   // The cities take their colours from the story too, also where no realms are shown.
-  if (blocks.map && !campaigns.length && (await fetch("/data/realms/hannibal.json")).ok) campaigns.push("hannibal");
+  if (blocks.map && !campaigns.length && (await fetch(`/data/realms/${CAMPAIGN}.json`)).ok) campaigns.push(CAMPAIGN);
   if (campaigns.length) {
     const [borders, rivers, world] = await Promise.all([json<RealmsInput["borders"]>("/data/borders.json"), json<RealmsInput["rivers"]>(`/stages/${file.stage}/rivers.json`), json<RealmsInput["world"]>("/world.json")]);
     blocks.campaign(stage, Object.fromEntries(await Promise.all(campaigns.map(async (c) => [c, { file: await json<RealmsInput["file"]>(`/data/realms/${c}.json`), borders, rivers, world }] as const))));

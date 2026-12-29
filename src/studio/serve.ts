@@ -145,10 +145,10 @@ export interface Checks {
 
 /** The object a problem names: `groups/ID: …`, `group ID …` (pace, ground), or none. */
 export function problemTarget(text: string): string | null {
-  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys)\/([\w-]+)/.exec(text);
+  const path = /^(places|groups|texts|arrows|flashes|signs|smoke|fights|volleys)\/([\w-]+)/.exec(text);
   if (path) return `${path[1]}/${path[2]}`;
-  const group = /^group ([\w-]+)/.exec(text);
-  return group ? `groups/${group[1]}` : null;
+  const named = /^(group|sign) ([\w-]+)/.exec(text);
+  return named ? `${named[1]}s/${named[2]}` : null;
 }
 
 /** The agent's takes that change a scene, by set: what the page needs to show them in place and take them over (#399). */
@@ -247,7 +247,7 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
         if (!/^[\w-]+$/.test(name) || !existsSync(join(root, "content", "scenes", `${name}.json`))) throw new Error(`no scene "${name}"`);
         if (!Number.isFinite(t)) throw new Error("no second given");
         const light = url.searchParams.get("light");
-        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined, url.searchParams.get("troops") ?? undefined);
+        const written = await sceneStills(root, name, [Math.round(t * 1000) / 1000], undefined, undefined, light && LIGHTS.includes(light) ? light : undefined, url.searchParams.get("troops") ?? undefined, url.searchParams.get("signs") ?? undefined);
         res.setHeader("Content-Type", "application/json");
         res.end(JSON.stringify({ written: written.map((w) => `renders/scenes/${name}/${w}`) }));
         return;

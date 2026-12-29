@@ -597,8 +597,8 @@ function run(work: Files, g: SceneFile, op: Exclude<Op, NewOp>, who: Who, ctx: C
   }
 }
 
-/** What is locked when something at a path is touched: a place of an intention is no thing of its own. */
-const thingOf = (path: Seg[]): Seg[] => (path[0] === "intents" ? path.slice(0, 2) : path);
+/** What is locked when something at a path is touched: a place of an intention or a line of a sign is no thing of its own. */
+const thingOf = (path: Seg[]): Seg[] => (path[0] === "intents" || path[0] === "signs" ? path.slice(0, 2) : path);
 
 /**
  * The owner's hand wins (#299, scene-editor principle 5): what the owner moves, retimes, replaces, keys, sets or adds
@@ -654,9 +654,11 @@ export function applyOp(files: Files, op: Op, who: Who, ctx: Context, opts: { lo
   const notes: string[] = [];
   // What the owner's hand touches, found before the operation moves it in its list.
   const touched: unknown = who === "owner" && opts.lockOwner !== false && ["move", "retime", "set"].includes(op.op) ? getAt(g, thingOf(pathOf(g, (op as MoveOp).target))) : undefined;
+  // A field of the scene itself (its style of signs) locks nothing: a lock there would be one on everything.
+  const whole = touched === g;
   try {
     run(work, g, op, who, ctx, beats, notes);
-    if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, touched);
+    if (who === "owner" && opts.lockOwner !== false) lockHand(g, op, whole ? undefined : touched);
   } catch (e) {
     throw e instanceof Refused ? e : new Refused(`${op.op}: ${(e as Error).message}`);
   }

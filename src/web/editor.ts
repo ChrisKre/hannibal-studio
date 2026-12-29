@@ -17,10 +17,12 @@ import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { SIGN_STYLE, SIGN_STYLES } from "./sign-look.ts";
 import { armyOf } from "../scene/army-hand.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
 import { shownFrom, shownSpans } from "../scene/shown.ts";
+import { onGroup } from "../scene/signs.ts";
 import { button, el, minutes } from "./dom.ts";
 import { mountChanges } from "./editor-changes.ts";
 import { helpPage, type KeyId, keyOf, type Tool, TOOLS } from "./editor-keys.ts";
@@ -29,6 +31,7 @@ import { mountDeeds } from "./editor-deeds.ts";
 import { mountArmies } from "./editor-army.ts";
 import { mountUnits, UNIT, unitAt } from "./editor-units.ts";
 import { CSS } from "./editor-style.ts";
+import { mountThings } from "./editor-things.ts";
 import { mountVersions } from "./editor-versions.ts";
 import { filmWorker } from "./films.ts";
 import { soundPlayer } from "./sound.ts";
@@ -48,16 +51,16 @@ interface Checks {
 }
 /** The object a problem names (as src/studio/serve.ts `problemTarget`). */
 const problemTarget = (text: string): string | null => {
-  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys|battles)\/([\w-]+)/.exec(text);
+  const path = /^(places|groups|texts|arrows|flashes|signs|smoke|fights|volleys|battles)\/([\w-]+)/.exec(text);
   if (path) return `${path[1]}/${path[2]}`;
-  const group = /^group ([\w-]+)/.exec(text);
-  return group ? `groups/${group[1]}` : null;
+  const named = /^(group|sign) ([\w-]+)/.exec(text);
+  return named ? `${named[1]}s/${named[2]}` : null;
 };
 
 /** What a drag can move: a place, a group, a word, an arrow, a flash. */
-const MOVABLE = /^(places|groups|texts|arrows|flashes)\//;
+const MOVABLE = /^(places|groups|texts|signs|arrows|flashes)\//;
 /** What stands somewhere in the picture, so that it can be found there. */
-const STANDS = /^(places|groups|texts|arrows|flashes|battles\/\d+\/units)\//;
+const STANDS = /^(places|groups|texts|signs|arrows|flashes|battles\/\d+\/units)\//;
 /** What the owner has read and does not want to read again. A cookie, because the studio's port is another one each time. */
 const read = {
   has: (id: string) => document.cookie.split("; ").some((c) => c.startsWith("gelesen=") && c.slice(8).split(".").includes(id)),
@@ -214,6 +217,20 @@ export async function main(): Promise<void> {
     },
   });
   const deeds = mountDeeds({ ...unitHooks, why: (question) => askWhy(question), seek: (s) => seek(s), nameOf: (target) => nameOf(target), versions: (battle) => void versions.show(battle) });
+  const things = mountThings({
+    name,
+    file: () => scene.file,
+    nameOf: (target) => nameOf(target),
+    act: (ops, note) => act("/session/apply", { ops, note }),
+    ask: (question, yes, then) => ask(question, yes, then),
+    say: (what) => say("change", what, "bad"),
+    letGo: () => select(null),
+    box: (box) => {
+      show("props");
+      for (const old of inspector.querySelectorAll(".ask")) old.remove();
+      inspector.prepend(box);
+    },
+  });
   const versions = mountVersions(wrap, {
     scene: async (battle, version) => {
       const file = (await (await fetch(`/content/scenes/${name}.json`)).json()) as SceneFile;
@@ -408,7 +425,7 @@ export async function main(): Promise<void> {
   };
   /** A drag of the selected thing under way, in canvas pixels. */
   let moving: { dx: number; dy: number; alt: boolean } | null = null;
-  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
+  const LAYER_NAMES: Partial<Record<Obj["layer"], string>> = { groups: "Truppen, Boote, Lager", battles: "Gefechte", texts: "Schrift", signs: "Zeichen auf der Karte", places: "Orte", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", volleys: "Salven", highlights: "Hervorhebungen", camera: "Kamera", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne" };
   /** What the picture shows now, as targets; a group in a fight is there through its units. */
   const inPicture = () => {
     const m = momentOf(scene, t);
@@ -504,6 +521,8 @@ export async function main(): Promise<void> {
     ].slice(0, 3);
     return el("div", { class: "next" }, el("h2", {}, "Nichts ausgewählt"), el("p", { class: "dim" }, "Das hilft jetzt am meisten:"), ...three);
   };
+  /** A sign of a group goes where the group goes. */
+  const canMove = (target: string) => MOVABLE.test(target) && !(target.startsWith("signs/") && onGroup(scene.file.signs.find((x) => `signs/${x.id}` === target)?.on));
   const showInspector = () => {
     const o = all.find((x) => x.target === selected);
     if (!o) return inspector.replaceChildren(nextThings());
@@ -518,6 +537,15 @@ export async function main(): Promise<void> {
     }
     if (hand) rows.push(...hand.rows);
     if (o.layer === "battles") rows.push(...deeds.versionRow(Number(o.target.split("/")[1])));
+    const thing = things.panel(o);
+    rows.push(...thing.words);
+    if (o.layer === "signs") {
+      const x = scene.file.signs.find((q) => q.id === o.id)!;
+      if (x.number !== undefined) rows.push(["Zahl, aus dem Fakt", x.number.toLocaleString("de-DE")]);
+      if (x.source) rows.push(["Wer es sagt", x.source]);
+      const g = onGroup(x.on);
+      if (g) rows.push(["Hängt an", nameOf(`groups/${g}`)]);
+    }
     if (o.side) rows.push(["Seite", SIDES[o.side] ?? o.side]);
     const TIMES: Record<string, string> = { at: "Beginnt", from: "Von", to: "Bis", until: "Bis" };
     const often = o.times.filter((w) => TIMES[w.field]);
@@ -537,7 +565,7 @@ export async function main(): Promise<void> {
     if (o.assume) rows.push(["Angenommen", long(o.assume)]);
     if (o.why) rows.push(["Warum", long(o.why)]);
     if (o.note) rows.push(["Bemerkung", long(o.note)]);
-    rows.push(["Gesperrt", el("span", { class: o.locked ? "lock" : "" }, o.locked === "file" ? "ja, die ganze Szene" : o.locked ? "ja, der Agent lässt es so" : "nein")]);
+    rows.push(...thing.lock);
     for (const c of checks.objects[o.target] ?? []) rows.push(["⚠ Prüfung", el("span", { class: "bad", title: c }, german(c))]);
     if (o.layer === "camera" || o.layer === "groups") {
       const raw = getThing(scene.file, o.target);
@@ -545,11 +573,11 @@ export async function main(): Promise<void> {
     }
     const actions: HTMLElement[] = [...(hand?.actions ?? [])];
     if (o.layer === "groups") actions.push(button("◆ Hier festhalten", () => void groupKeyHere(o), { title: "Die Gruppe ab dieser Sekunde genau da festhalten, wo sie jetzt steht, auch gegen ihren Marsch" }), button("Ersetzen …", () => void replaceList(o), { title: "Als ein anderes Element des Katalogs zeichnen; Ort, Zeiten, Seite und Belege bleiben" }));
-    actions.push(button("Notiz an den Agenten", () => writeNote(o.target)));
+    actions.push(...thing.actions, button("Notiz an den Agenten", () => writeNote(o.target)));
     const element = o.element ? `${o.element.id} (${o.element.family}, ${o.element.status}): ${o.element.what}. Steht für: ${o.element.stands_for}` : null;
     const technical: [string, string | Node][] = [["Pfad", o.target], ...(element ? [["Element", element] as [string, string]] : []), ...o.times.filter((w) => !TIMES[w.field]).map((w) => [w.field, timeRow(o, w)] as [string, Node]), ...Object.entries(o.fields).filter(([, v]) => typeof v !== "object" || v === null || JSON.stringify(v).length < 80).map(([k, v]) => [k, JSON.stringify(v)] as [string, string])];
     const dl = (list: [string, string | Node][]) => el("dl", {}, ...list.flatMap(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]));
-    const drag = !army && MOVABLE.test(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : (hand?.words ?? "");
+    const drag = !army && canMove(o.target) ? "Zieh es im Bild an eine andere Stelle. Was du änderst, lässt der Agent so." : (hand?.words ?? "");
     inspector.replaceChildren(el("h2", {}, also.length ? `${also.length + 1} Einheiten, zuerst: ${o.label}` : o.label), el("div", { class: "dim" }, /^\d+$/.test(o.id) ? (LAYER_NAMES[o.layer] ?? "") : o.id), ...(often.length && !unit ? [strip(o)] : []), dl(rows), el("div", { class: "row" }, ...actions), ...(drag ? [el("p", { class: "dim" }, drag)] : []), el("details", {}, el("summary", {}, "Technisches"), dl(technical)));
   };
   /** Asks for a reason in one line, at the top of the panel; null when the owner cancels. */
@@ -692,6 +720,37 @@ export async function main(): Promise<void> {
     });
     timeline.extra.append(pick, keep);
   }
+  // ---- How signs look (#616) -----------------------------------------------------------------------------------------
+  // The picker only tries a style on; the button keeps it for the film: for every scene of this script.
+  let signNames = () => {};
+  if (scene.file.signs?.length) {
+    const film = el("option", { value: "" });
+    const pick = el("select", { id: "signs", title: "Zeichen in einem anderen Stil ansehen. Der Film ändert sich dabei nicht" }, film, ...Object.entries(SIGN_STYLES).map(([id, label]) => el("option", { value: id, ...(id === look.signs ? { selected: "" } : {}) }, `Zeichen: ${label}`)));
+    const keep = el("button", { title: "Alle Szenen dieses Films zeigen ihre Zeichen in diesem Stil. Andere Filme bleiben, wie sie sind" }, "◆ Im ganzen Film so");
+    const shows = () => {
+      if (pick.value) look.signs = pick.value;
+      else delete look.signs;
+      assets.blocks.signs = look.signs;
+      signNames();
+      redraw();
+    };
+    signNames = () => {
+      film.textContent = `Zeichen wie im Film (${SIGN_STYLES[scene.file.sign_style ?? SIGN_STYLE]})`;
+      keep.hidden = !look.signs;
+    };
+    pick.addEventListener("change", shows);
+    keep.addEventListener("click", async () => {
+      const value = pick.value;
+      const { scenes } = (await (await fetch("/scenes.json")).json()) as { scenes: { id: string; script: string }[] };
+      const ops: Op[] = scenes.filter((s) => s.script === scene.file.script).map((s) => ({ op: "set", scene: s.id, target: "", field: "sign_style", value }));
+      const r = await act("/session/apply", { ops, note: `Zeichen im Film: ${SIGN_STYLES[value]}` });
+      if (!r || r.refused) return;
+      pick.value = "";
+      shows();
+    });
+    signNames();
+    timeline.extra.append(pick, keep);
+  }
   /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
   const groupKeyHere = async (o: Obj) => {
     const id = o.target.slice(7);
@@ -733,7 +792,7 @@ export async function main(): Promise<void> {
   /** The scene's beats as a bar, with a handle for each of the object's times; dragging a handle retimes it. */
   const strip = (o: Obj) => {
     const bar = el("div", { class: "strip" });
-    for (const b of scene.beats) bar.append(el("div", { class: "seg", style: `left:${(b.start / scene.seconds) * 100}%;width:${((b.end - b.start) / scene.seconds) * 100}%`, title: b.id }, b.id));
+    for (const b of scene.beats) bar.append(el("div", { class: "seg", style: `left:${(b.start / scene.seconds) * 100}%;width:${((b.end - b.start) / scene.seconds) * 100}%`, title: b.id }));
     bar.append(el("div", { class: "now", style: `left:${(t / scene.seconds) * 100}%` }));
     for (const w of o.times) {
       if (w.second === null || !movable(w.field)) continue;
@@ -785,6 +844,8 @@ export async function main(): Promise<void> {
     }
     return out;
   };
+  /** The signs of the picture as it is drawn, with their boxes. */
+  const signBoxes = () => (other || versions.on() ? [] : assets.blocks.signsShown);
   /** A line round a unit's blocks, `out` pixels away from them. */
   const outline = (points: Spot[], out: number) => {
     const cross = (o: Spot, a: Spot, b: Spot) => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
@@ -831,7 +892,13 @@ export async function main(): Promise<void> {
       line("#1b120aaa", 5);
       line("#ffd27a", 2.5);
     }
-    for (const p of selected ? shown.filter((x) => x.target === selected && !units.has(x.target)) : []) {
+    const sign = signBoxes().find((x) => `signs/${x.id}` === selected);
+    if (sign) {
+      const [pad, { x, y, w, h }] = [5 * scale, sign.box];
+      ctx.strokeStyle = moving ? "#fff2c0" : "#ffd27a";
+      ctx.strokeRect(x - pad + (moving?.dx ?? 0), y - pad + (moving?.dy ?? 0), w + 2 * pad, h + 2 * pad);
+    }
+    for (const p of selected && !sign ? shown.filter((x) => x.target === selected && !units.has(x.target)) : []) {
       const [dx, dy] = moving ? [moving.dx, moving.dy] : [0, 0];
       ctx.strokeStyle = moving ? "#fff2c0" : "#ffd27a";
       ctx.lineWidth = 2 * dpr;
@@ -1042,6 +1109,7 @@ export async function main(): Promise<void> {
     say("load", null);
     versions.end();
     ({ scene, assets, script } = next);
+    signNames();
     saysSlow();
     other = null;
     spans = shownSpans(scene);
@@ -1077,15 +1145,19 @@ export async function main(): Promise<void> {
     const o = all.find((x) => x.target === target)!;
     const ops: Record<string, unknown>[] = [];
     const text = /^texts\/(\d+)$/.exec(target);
-    const screen = text ? scene.file.texts[Number(text[1])]?.screen : undefined;
-    if (screen) ops.push({ op: "move", scene: name, target, to: [Math.round((screen[0] + dx / canvas.width) * 1000) / 1000, Math.round((screen[1] + dy / canvas.height) * 1000) / 1000] });
+    const sign = target.startsWith("signs/") ? scene.file.signs.find((x) => `signs/${x.id}` === target)! : undefined;
+    const screen = text ? scene.file.texts[Number(text[1])]?.screen : sign && !sign.on ? (sign.screen ?? [0.5, 0.47]) : undefined;
+    // A number or a question without a place stands in the middle until it is given a spot.
+    if (sign && screen && !sign.screen) ops.push({ op: "set", scene: name, target, field: "screen", value: [Math.round((screen[0]! + dx / canvas.width) * 1000) / 1000, Math.round((screen[1]! + dy / canvas.height) * 1000) / 1000] });
+    else if (screen) ops.push({ op: "move", scene: name, target, to: [Math.round((screen[0] + dx / canvas.width) * 1000) / 1000, Math.round((screen[1] + dy / canvas.height) * 1000) / 1000] });
     else if (alt && target.startsWith("groups/")) {
       // Only the key in effect at this second.
       const times = o.times.filter((w) => w.field.startsWith("keys/"));
       const k = times.filter((w) => w.second !== null && w.second <= t + 1e-6).at(-1) ?? times[0]!;
       ops.push({ op: "move", scene: name, target: `${target}/${k.field}`, by });
     } else ops.push({ op: "move", scene: name, target, by });
-    const extra = await evidenceFor(o, "move");
+    // Where a sign lies in the picture says nothing; where it stands on the ground does.
+    const extra = await evidenceFor(o, sign && screen ? "screen" : "move");
     if (!extra) return redraw();
     ops.push(...extra);
     if (!o.locked) ops.push({ op: "lock", scene: name, target });
@@ -1350,6 +1422,10 @@ export async function main(): Promise<void> {
       notes.stop();
       select(null);
     },
+    remove: () => {
+      const o = all.find((x) => x.target === selected);
+      if (o && !other && !versions.on()) things.remove(o);
+    },
     undo: () => undo.click(),
     redo: () => redo.click(),
     redoToo: () => redo.click(),
@@ -1375,12 +1451,15 @@ export async function main(): Promise<void> {
   /** Ground metres up the picture for one across: more than one where the camera looks down slanted. */
   const lean = () => assets.blocks.lean;
   /** Canvas pixels of a pointer event. */
-  const canvasAt = (e: PointerEvent) => {
+  const canvasAt = (e: MouseEvent) => {
     const r = canvas.getBoundingClientRect();
     const k = canvas.width / r.width;
     return { x: (e.clientX - r.left) * k, y: (e.clientY - r.top) * k, k };
   };
   const under = (p: { x: number; y: number }) => {
+    // A sign lies over everything else, and all of it can be clicked.
+    const sign = signBoxes().findLast(({ box: b }) => p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h);
+    if (sign) return `signs/${sign.id}`;
     const m = momentOf(scene, t);
     return hit(spotsNow(m, view ?? m.view, scene, true), p.x, p.y, (22 * Math.min(canvas.width, canvas.height)) / UNITS);
   };
@@ -1388,14 +1467,14 @@ export async function main(): Promise<void> {
   let hovering = 0;
   const hover = (e: PointerEvent) => {
     cancelAnimationFrame(hovering);
-    if (playing || other || units.pulling() || armies.pulling()) return void (tip.hidden = true);
+    if (playing || other || units.pulling() || armies.pulling() || document.getElementById("words")) return void (tip.hidden = true);
     hovering = requestAnimationFrame(() => {
       const p = canvasAt(e);
       const target = under(p);
       tip.hidden = !target;
       canvas.classList.toggle("thing", !!target);
       if (!target) return;
-      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? ((armyId(target) ? armies.free() : MOVABLE.test(target)) || (UNIT.test(target) && units.free()) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
+      tip.textContent = `${nameOf(target)} · ${tool === "note" ? "Klick: Notiz dazu" : target === selected ? ((armyId(target) ? armies.free() : canMove(target)) || (UNIT.test(target) && units.free()) ? "ausgewählt, ziehen verschiebt es" : "ausgewählt") : "Klick wählt es aus"}`;
       const [x, y] = [p.x / p.k, p.y / p.k];
       tip.style.left = `${Math.min(x + 14, canvas.width / p.k - tip.offsetWidth - 6)}px`;
       tip.style.top = `${y > 60 ? y - 34 : y + 20}px`;
@@ -1410,11 +1489,11 @@ export async function main(): Promise<void> {
     down = { x: e.clientX, y: e.clientY };
     // On the selected thing, a drag moves it (#250); anywhere else it pans.
     if (e.button !== 0 || other) return;
-    if (tool === "select" && selected && MOVABLE.test(selected) && !armyId(selected)) {
+    if (tool === "select" && selected && canMove(selected) && !armyId(selected)) {
       const m = momentOf(scene, t);
       const scale = Math.min(canvas.width, canvas.height) / UNITS;
       const p = canvasAt(e);
-      if (hit(spotsNow(m, view ?? m.view).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
+      if (selected.startsWith("signs/") ? under(p) === selected : hit(spotsNow(m, view ?? m.view).filter((x) => x.target === selected), p.x, p.y, 22 * scale)) {
         moving = { dx: 0, dy: 0, alt: e.altKey };
         canvas.setPointerCapture(e.pointerId);
         return;
@@ -1479,6 +1558,12 @@ export async function main(): Promise<void> {
     drag = null;
     canvas.classList.remove("dragging");
   });
+  // A double click on something written changes its words (#392).
+  canvas.addEventListener("dblclick", (e) => {
+    if (tool !== "select" || other || versions.on()) return;
+    const o = all.find((x) => x.target === selected);
+    if (o && under(canvasAt(e)) === o.target && things.canChange(o.target)) things.change(o);
+  });
   // On everything that lies over the picture too: a hint under the pointer does not stop the zoom.
   wrap.addEventListener(
     "wheel",
@@ -1498,7 +1583,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}${look.troops ? `&troops=${look.troops}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}${look.troops ? `&troops=${look.troops}` : ""}${look.signs ? `&signs=${look.signs}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");

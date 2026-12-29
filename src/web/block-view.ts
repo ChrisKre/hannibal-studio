@@ -14,7 +14,9 @@ import type { Moment, Scene, View } from "../scene/model.ts";
 import { BlockRenderer } from "./blocks.ts";
 import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
+import { look, SIGN_FONTS } from "./sign-look.ts";
 import { drawSigns, type SignShown } from "./signs.ts";
+import { CAMPAIGN } from "../scene/settings.ts";
 import { onGroup } from "../scene/signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -23,7 +25,7 @@ type Ctx = CanvasRenderingContext2D;
 const INK = { plate: "rgba(8, 8, 13, 0.78)", line: "#8a6a3a", text: "#e6d6ac", name: "#fbf6e8", water: "205, 220, 228", rope: "216, 190, 140", halo: "rgba(12, 9, 14, 0.7)" };
 
 async function letters(): Promise<void> {
-  for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"]] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
+  for (const [family, file, weight] of [["Cinzel", "Cinzel.ttf", "400 900"], ["Alegreya Sans", "AlegreyaSans-Medium.ttf", "500"], ...Object.entries(SIGN_FONTS).map(([family, f]) => [family, f.file, f.weight] as const)] as const) document.fonts.add(await new FontFace(family, `url(/web/fonts/${file})`, { weight }).load());
 }
 let fonts: Promise<void> | null = null;
 
@@ -77,6 +79,8 @@ export class BlockView {
   headsShown: ReturnType<BlockView["head"]>[] = [];
   /** The signs of the last picture and their boxes, for a click. */
   signsShown: SignShown[] = [];
+  /** The style signs are drawn in instead of the scene's own, to try it on. */
+  signs: string | undefined;
   private readonly g: BlockGround;
   private world: { stage: Stage & { projection: Projection }; realms: Record<string, RealmsInput> } | null = null;
   private readonly years = new Map<string, Realms>();
@@ -136,13 +140,13 @@ export class BlockView {
 
   /** Whose colours the cities carry then; a scene without realms shows them as in 218 BC, the year the series' map began with. */
   private sides(m: Moment): Record<string, string | null> {
-    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
     return input ? citySides(input, stateOf(input, m.realms?.then ?? { year: 218 })) : {};
   }
 
   /** The small towns as this moment has them, their ground in the holder's colour as far as the realms show. */
   private towns(m: Moment, view: View, cities: CityStand[]): TownStand[] {
-    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
     if (!input) return [];
     const at = (then: Then) => townsOf(input, this.world!.stage.projection, this.r.on, view, then, cities, m.realms?.alpha ?? 1);
     const now = at(m.realms?.then ?? { year: 218 });
@@ -229,7 +233,7 @@ export class BlockView {
     this.signsShown = drawSigns(ctx, m.signs ?? [], u, (p) => this.px(p), ({ sign }) => {
       const q = heads.find((h) => h.l.alpha > 0.3 && h.l.of.startsWith(`${onGroup(sign.on)}/`));
       return q ? { x: q.box[0], y: q.box[1], w: q.box[2] - q.box[0], h: q.box[3] - q.box[1] } : null;
-    }, m.spot?.strength);
+    }, m.spot?.strength, (of, kind) => look(of, this.signs ?? scene.file.sign_style, undefined, kind));
     ctx.restore();
     credit(ctx, u);
   }

@@ -10,9 +10,10 @@ import { forward, type Projection } from "../geo/projection.ts";
 import { type Army, armiesAt, type Held, historyOf, introducedAt, looksAt, seenAt, standsAt, type State, stateAfter, type Step, type World } from "../geo/world.ts";
 import type { RealmFile } from "../geo/realms.ts";
 import { held } from "../scene/block-ground.ts";
-import { CITIES, type Then } from "../scene/block-map.ts";
+import { type Then } from "../scene/block-map.ts";
 import { BANNER, COMMANDERS, leaderWide, numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
+import { CAMPAIGN, CITIES } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -124,7 +125,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const [{ scene, assets }, world, realms, facts, begun] = await Promise.all([
     loadSceneFile(file, script, null, { light: "day" }, { still: 1 }),
     json<World>("/world.json"),
-    json<RealmFile>("/data/realms/hannibal.json"),
+    json<RealmFile>(`/data/realms/${CAMPAIGN}.json`),
     json<Record<string, { claim: string; supported: boolean }>>("/facts.json"),
     store.read(),
   ]);
@@ -269,7 +270,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const soft = f * f * (3 - 2 * f);
     looksShown = moving ? Object.fromEntries(ids.map((c) => [c, to[c]!.map((v, i) => moving!.looks[c]![i]! + (v - moving!.looks[c]![i]!) * soft) as CityLook])) : to;
     const from = moving && JSON.stringify(moving.from) !== JSON.stringify(then) ? { then: moving.from, u: soft } : undefined;
-    const m: Moment = { ...base, view, realms: { campaign: "hannibal", then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown, leaders: leadersNow(soft, seen()) };
+    const m: Moment = { ...base, view, realms: { campaign: CAMPAIGN, then, alpha: 1, ...(from ? { from } : {}) }, cities: looksShown, leaders: leadersNow(soft, seen()) };
     drawFrame(ctx, assets, scene, m, u);
     for (const q of document.querySelectorAll<HTMLElement>("[data-stands]")) q.textContent = manFor(q.dataset.stands!);
     marks(ctx, u);
@@ -575,7 +576,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
     const town = blocks.townsShown.filter((t) => t.shown > 0.5).map((t) => ({ id: t.id, d: Math.hypot(blocks.px([t.x, t.y])[0] - x, blocks.px([t.x, t.y])[1] - y) })).sort((a, b) => a.d - b.d)[0];
     if (town && town.d < 13 * u) return { on: `places/${town.id}` };
     const spot = blocks.ground(x, y);
-    const area = blocks.areaAt("hannibal", mapAt(at), ...spot);
+    const area = blocks.areaAt(CAMPAIGN, mapAt(at), ...spot);
     return { on: area ? `areas/${area}` : "map", spot };
   }
   let drag: { x: number; y: number; far: boolean } | null = null;

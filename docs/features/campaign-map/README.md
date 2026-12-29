@@ -201,10 +201,29 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 **Eight tools are made of words and can be used in every scene:** the name of a land, the small label, the card for a new person, the big number, the card with the source, the speech bubble, the thought cloud and the question. A scene lists them under `signs` ([format](formats.md#signs-the-list-signs)): what the sign is, its words, its place, its time and its facts.
 
 - **A sign goes along with its army** and stands beside the commander's banner, not over it.
+- **A speech bubble says only what a source reports** ([decided](../../decisions.md#the-campaign-map)), in our own lively German: the rule is about what is said, not how. Quotation marks stand only round words a source gives as direct speech, the source's name stands small below, and a reported belief is a thought cloud.
 - **Every sign rests on a fact,** and a number appears only as a fact gives it. The check refuses anything else and warns when the map gets too full.
-- **How they look is one named style** for all of them ([format](formats.md#the-look-signs-in-datablock-stylejson)). Another name changes every sign at once. So far there is one style, the dark plates of the captions; the owner wants looks that feel like the time of the story, and they are tried in a workshop of their own.
+- **How they look is one named style** for all of them ([format](formats.md#the-look-signs-in-datablock-stylejson)).
 
-In the map scene of the Rhône half, ten signs use all eight. Nobody can move or change a sign in the editor yet.
+| Look | What it is | Name |
+|---|---|---|
+| Studio | Dark plates with a bronze line, as the captions. **Every film uses it until another is chosen** | `studio` |
+| Carved stone | Grey tuff with red letters; a favourite of the owner | `stone` |
+| Medieval book | Parchment, red titles, a gold first letter; a favourite of the owner | `book` |
+| Stone and book | Facts on stone, words and sources in the book | `stone-and-book` |
+
+**The owner decides what the finished video shows,** on the studio page (`npm run studio`), in a scene that has signs:
+
+1. "Zeichen wie im Film" names the look the film has now. **Another choice there only tries it on;** the film stays as it is.
+2. **"Im ganzen Film so" keeps it,** for all scenes of this film and no other. It can be undone like every change, and it reaches the repo when the session is handed in.
+
+The default for all films without a choice of their own is one name, `signs.style` in `data/block-style.json`.
+
+![Four signs of the Rhône film in three styles: carved stone, medieval book, and stone for facts with the book for words](evidence/sign-styles.jpg)
+
+- **What is a guess in them:** the stone follows the coffin of Scipio Barbatus, but nobody carved speech bubbles. The book is more than 1,300 years younger than the story.
+
+In the map scene of the Rhône half, ten signs use all eight. In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sign, move it, change its time and its words, and delete it.
 
 ## The story lights the map
 
