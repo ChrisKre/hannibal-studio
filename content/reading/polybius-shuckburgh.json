@@ -1458,6 +1458,62 @@
         "saguntum-in-romes-faith"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.1": {
+      "date": "2026-12-28",
+      "hash": "78427b753c1d3b7b9b564df84833ac56c0b0ba6b12eb37be8e8dda707e9029c7",
+      "facts": [
+        "hamilcars-death-disputed",
+        "polybius-hamilcar-crosses-with-his-son",
+        "polybius-hamilcar-dies-fighting"
+      ],
+      "covered": [
+        "hamilcar-made-iberians-subjects",
+        "rome-holds-sicily-but-hieros-part",
+        "rome-settled-italy-first"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.13": {
+      "date": "2026-12-28",
+      "hash": "8efe393d01efe2764883ab0509ab0518269e226404b7aac39c2453d755af82f5",
+      "facts": [
+        "polybius-new-carthage-worries-rome"
+      ],
+      "covered": [
+        "ebro-treaty-polybius"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "2.36": {
+      "date": "2026-12-28",
+      "hash": "cf89a9873607d8a8ec385387e8e3f235d855e9cf5ecf6719d0fd7b5bf5640845",
+      "facts": [
+        "hasdrubals-murder-told-two-ways"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.11": {
+      "date": "2026-12-28",
+      "hash": "04562c4bc3053e267546f57db15328ba0548b21b91f668711c82c6088b690de6",
+      "facts": [],
+      "covered": [
+        "oath-at-the-altar"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "3.13": {
+      "date": "2026-12-28",
+      "hash": "b87138afe7f258a29c82e64d303b06e68a467d347e450e8447fefa5a36219959",
+      "facts": [
+        "polybius-hannibal-takes-althaea"
+      ],
+      "covered": [
+        "army-elects-hannibal",
+        "carthage-held-most-of-iberia"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

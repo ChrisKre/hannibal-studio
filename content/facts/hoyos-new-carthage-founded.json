@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos dates the founding of New Carthage to after spring or summer 227, on the site of an older Iberian town called Mastia, on four hills above a safe harbour with silver in the hills nearby; its Punic name, Qart-hadasht, New City, was the same as that of Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.4"
+    }
+  ],
+  "hook": "A second Carthage rises on the coast of Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "2650681c53494f8d61209e2992debc16acd15dd46623097c0418b8ca6168441a"
+  }
+}

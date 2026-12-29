@@ -4402,6 +4402,74 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.1": {
+      "date": "2026-12-28",
+      "hash": "39b403e929088b7ab80c5062599befa87e1f73039d6879269e62ba89ca820bf3",
+      "facts": [
+        "livy-hamilcar-galled-by-sicily-and-sardinia"
+      ],
+      "covered": [
+        "livy-oath-story"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.2": {
+      "date": "2026-12-28",
+      "hash": "9197d42633eed961689509f1fffe9011aa974a7117e86f32fb48741963e4fb24",
+      "facts": [
+        "hasdrubals-murder-told-two-ways",
+        "livy-hamilcar-would-have-gone-to-italy",
+        "livy-hasdrubal-murdered",
+        "livy-hasdrubal-wins-by-friendship"
+      ],
+      "covered": [
+        "livy-ebro-treaty-saguntum-free"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.3": {
+      "date": "2026-12-28",
+      "hash": "066a7b3f3533f9acbadb68b24d1362e7df6d00496ce02c8a48ed0a9a01fde42a",
+      "facts": [
+        "livy-hanno-against-the-young-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.4": {
+      "date": "2026-12-28",
+      "hash": "919d93656b741c3e40622df01321af9911b112d310c8f4be4ab0711733905de7",
+      "facts": [
+        "livy-hamilcar-given-back",
+        "livy-hannibal-the-soldier",
+        "livy-hannibals-vices-doubted",
+        "livy-hanno-against-the-young-hannibal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.5": {
+      "date": "2026-12-28",
+      "hash": "62feadcb693b9c2522bfb37cdad0b0493bf19aff565a69f459e7f12cc989237c",
+      "facts": [
+        "livy-hannibal-first-day-of-command"
+      ],
+      "covered": [
+        "livy-all-south-of-ebro-punic",
+        "livy-hermandica-and-arbocala",
+        "livy-olcades-in-reach-not-rule"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.6": {
+      "date": "2026-12-28",
+      "hash": "3776f41ab3e77fedfbfd7853aaac3aa400062912a76d1fead4716c2922368cd9",
+      "facts": [],
+      "covered": [
+        "scipio-consul"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

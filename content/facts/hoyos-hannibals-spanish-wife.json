@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says Hannibal by 221 had a Spanish wife from Castulo, a silver town in the Sierra Morena; the later poet Silius names her Imilce and gives the pair a son, and when Hannibal marched for Italy she did not go with him",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.1"
+    }
+  ],
+  "hook": "Hannibal has a wife from the silver town",
+  "status": "compared",
+  "compared": {
+    "hash": "f1dcc138055c0215af82196ae2567d3fb38f017f2bd560d099eda7d1948b7e47"
+  }
+}

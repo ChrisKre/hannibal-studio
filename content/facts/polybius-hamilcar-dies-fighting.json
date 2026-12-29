@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says Hamilcar, after nearly nine years in Iberia, fell in battle against very strong and warlike tribes there, fighting with daring and reckless courage; Carthage gave the command to his son-in-law Hasdrubal",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-greek-2-1",
+      "words": "[7] διατρίψας δʼ ἐν τοῖς τόποις τούτοις ἔτη σχεδὸν ἐννέα καὶ πολλοὺς μὲν πολέμῳ"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "He spent nine years in Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "he lost his life in a battle against the most warlike and powerful tribes, in which he showed a conspicuous and even reckless personal gallantry"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "The Carthaginians appointed his son-in-law Hasdrubal to succeed him"
+    }
+  ],
+  "hook": "Hamilcar falls in battle, brave to the point of recklessness",
+  "status": "compared",
+  "compared": {
+    "hash": "827b135f40fcd819f0d964f8246fa9cabcf2d722070dd5884bbe9f8a9ace8e2f"
+  }
+}

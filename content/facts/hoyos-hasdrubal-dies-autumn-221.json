@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos puts Hasdrubal's murder in September or October 221, since Hannibal still had time for a first campaign that year, and thinks Hasdrubal was probably still in his forties",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c6.7"
+    }
+  ],
+  "hook": "Autumn 221: a murder makes room for Hannibal",
+  "status": "compared",
+  "compared": {
+    "hash": "8a9fa172a6a20366a717972dc3abf279db04164f850415bb7b63a387b34628cc"
+  }
+}

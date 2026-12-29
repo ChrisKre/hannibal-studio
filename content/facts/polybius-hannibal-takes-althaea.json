@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hannibal's first act as general was to march on the Olcades; he took Althaea, their strongest city, by storm, the rest gave in; he raised money from the towns, went into winter quarters, paid his soldiers part of their wages at once and promised the rest",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "Hannibal set out to subdue the tribe of the Olcades"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "their most formidable city Althaea"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "the rest of the tribe were overawed into submission"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "Having imposed a contribution upon the towns, and thus become possessed of a large sum of money, he went to the New Town to winter"
+    },
+    {
+      "source": "polybius-shuckburgh-3-13",
+      "words": "giving them an instalment of their pay at once and promising the rest"
+    }
+  ],
+  "hook": "His first campaign brings him a tribe's towns and a large sum of money",
+  "status": "compared",
+  "compared": {
+    "hash": "e508feb11e305093d75528091948cd8bf26f662483441b68c9ce25196199ff65"
+  }
+}

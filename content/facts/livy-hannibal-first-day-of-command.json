@@ -1,0 +1,18 @@
+{
+  "claim": "Livy says that from the day he became general Hannibal acted as if Italy had been given him as his province and war with Rome as his task; Hoyos thinks his expectations in 221 were probably different and that such ideas were formed in hindsight",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-21-5",
+      "words": "ex quo die dux est declaratus, velut Italia ei provincia decreta bellumque Romanum mandatum esset"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c7.1"
+    }
+  ],
+  "hook": "Did he want this war from the first day?",
+  "status": "compared",
+  "compared": {
+    "hash": "2d95356c064499206b73427180608e98a2ae2711422041fba84ed841ce63809b"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos does not believe Dio's story that Roman envoys came to Hamilcar in Spain in 231 and were told he was making war to earn the money he owed Rome; Goldsworthy repeats the reply without doubting it",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.4"
+    },
+    {
+      "source": "goldsworthy-punic-wars-2000-p148"
+    }
+  ],
+  "hook": "A witty answer to Rome that Hamilcar may never have given",
+  "status": "compared",
+  "compared": {
+    "hash": "c44b5c8fcd1d60479417ee94eecce367f50193e0c059f32560f33548fc3c1c15"
+  }
+}

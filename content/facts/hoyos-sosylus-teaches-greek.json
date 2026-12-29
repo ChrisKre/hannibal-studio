@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos says the Spartan Sosylus taught Hannibal Greek, stayed with him in the war and wrote its history, as did the Sicilian Silenus; both works are lost, though one fragment of Sosylus survives",
+  "kind": "person",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.6"
+    }
+  ],
+  "hook": "A Spartan teaches Hannibal Greek, and later writes his story",
+  "status": "compared",
+  "compared": {
+    "hash": "9a8fdf924da604996e9ad8a606e68f47f92c443378085a2c02d48243b570012c"
+  }
+}

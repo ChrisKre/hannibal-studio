@@ -1,8 +1,8 @@
 {
   "event": "hannibal-waits-before-tarentum",
-  "hash": "3c9321f6558a86513161eb7380a6cf2aa8738840d1bb0c2c05d3247567b872d8",
+  "hash": "add34e96ba0d6da3d8da0793f2c132a7cf32456eb159204abf5b85d76eaf1bb2",
   "verdict": "supported",
-  "reason": "24.20 [11] and [14] give the camp about a mile from Tarentum and the days spent in vain; the year is marked guessed and nothing contradicts it.",
+  "reason": "Livy 24.20 [11]-[14] has Hannibal himself pitch camp about a mile from Tarentum, spend several days there for nothing and move off when nobody from the city came or wrote; nothing in the passage contradicts the date 214 BC, which is marked as guessed.",
   "by": "fact-verifier",
   "date": "2026-12-29"
 }

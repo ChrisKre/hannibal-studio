@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Hasdrubal greatly strengthened Carthage's position by fortifying the city called Carthage or New Town, well placed for Libya and Iberia; the Romans found they had been asleep and wished to step in, but dreaded an attack by the Celts and so chose gentle measures and a treaty",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "the fortification of the town, variously called Carthage, and New Town"
+    },
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "exceedingly convenient for operations in Libya as well as in Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "allowed their suspicions to be lulled to sleep"
+    },
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "almost daily dread of an attack from the Celts"
+    },
+    {
+      "source": "polybius-shuckburgh-2-13",
+      "words": "mollify Hasdrubal by gentle measures"
+    }
+  ],
+  "hook": "Rome wakes up, but the Celts are at the door",
+  "status": "compared",
+  "compared": {
+    "hash": "d2ed7f81189539586296a5034d19ec63ea15b2ee8ca352b4d9de0f3c51e733cf"
+  }
+}

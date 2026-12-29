@@ -1,0 +1,23 @@
+{
+  "claim": "Livy describes the young Hannibal as a soldier: he bore heat and cold alike, ate and drank only what nature asked for, was often seen lying on the ground under a soldier's cloak among the guards, was first into battle and last out",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-4",
+      "words": "caloris ac frigoris patientia par; cibi potionisque desiderio naturali non voluptate modus finitus"
+    },
+    {
+      "source": "livy-latin-21-4",
+      "words": "multi saepe militari sagulo opertum humi iacentem inter custodias stationesque militum conspexerunt"
+    },
+    {
+      "source": "livy-latin-21-4",
+      "words": "princeps in proelium ibat, ultimus conserto proelio excedebat"
+    }
+  ],
+  "hook": "Hannibal sleeps on the ground among the guards",
+  "status": "compared",
+  "compared": {
+    "hash": "2ec750b29a2083527ad39699bf52a6cf40d7ef65465b868de5b007c1dbb0fa7e"
+  }
+}
