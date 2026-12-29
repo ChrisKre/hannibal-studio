@@ -1,0 +1,30 @@
+{
+  "title": "Carthage's garrison in Sardinia mutinies",
+  "facts": [
+    "polybius-sardinia-lost-to-its-garrison"
+  ],
+  "who": [
+    "carthage"
+  ],
+  "where": {
+    "place": "sardinia",
+    "sure": "stated",
+    "from": [
+      "polybius-sardinia-lost-to-its-garrison"
+    ]
+  },
+  "there": [],
+  "when": {
+    "date": {
+      "from": "240",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mercenaries-revolt"
+  ],
+  "before": [
+    "sardinia-ceded"
+  ]
+}

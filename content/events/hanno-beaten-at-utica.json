@@ -1,0 +1,38 @@
+{
+  "title": "Hanno loses his camp before Utica",
+  "facts": [
+    "polybius-hanno-celebrates-too-early"
+  ],
+  "who": [
+    "hanno-general-in-libya",
+    "carthage"
+  ],
+  "where": {
+    "place": "utica",
+    "sure": "stated",
+    "from": [
+      "polybius-hanno-celebrates-too-early"
+    ]
+  },
+  "there": [
+    {
+      "who": "hanno-general-in-libya",
+      "from": [
+        "polybius-hanno-celebrates-too-early"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "240",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mercenaries-revolt"
+  ],
+  "before": [
+    "hamilcar-crosses-the-macaras"
+  ]
+}

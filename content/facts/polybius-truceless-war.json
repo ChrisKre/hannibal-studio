@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says that after the peace with Rome the Carthaginians faced three enemies together, their own mercenaries, the Numidians and the Libyans who joined the revolt, and that this war, in which their very existence was at stake, was generally called the truceless war",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-65",
+      "words": "three enemies at once, their own mercenaries, the Numidians, and such Libyans as joined the former in their revolt"
+    },
+    {
+      "source": "polybius-shuckburgh-1-65",
+      "words": "but of their own bare existence"
+    },
+    {
+      "source": "polybius-shuckburgh-1-65",
+      "words": "generally called the truceless war"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "Carthage has peace with Rome, and its own soldiers turn on it",
+  "status": "compared",
+  "compared": {
+    "hash": "ad2d75519c3ae045149d8f52609e5f1c88bbbca97dcfbd7ee2c684a02c1dcdeb"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Hamilcar destroys Spendius' army at the Saw",
+  "facts": [
+    "polybius-hamilcar-starves-them-out",
+    "polybius-ten-men-at-the-saw",
+    "hoyos-the-saw-hardly-shines"
+  ],
+  "who": [
+    "hamilcar",
+    "spendius"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-ten-men-at-the-saw"
+    ]
+  },
+  "there": [
+    {
+      "who": "hamilcar",
+      "from": [
+        "polybius-ten-men-at-the-saw"
+      ]
+    },
+    {
+      "who": "spendius",
+      "from": [
+        "polybius-ten-men-at-the-saw"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "238",
+      "to": "238",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "carthage-besieged-by-the-rebels"
+  ],
+  "before": [
+    "hannibal-crucified-at-tunes"
+  ]
+}

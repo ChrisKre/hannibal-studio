@@ -1,0 +1,16 @@
+{
+  "claim": "Polybius says the war of the mercenaries lasted three years and about four months and surpassed in cruelty and inhumanity every war he had heard of",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "For three years and about four months did the mercenaries maintain a war against the Carthaginians which far surpassed any that I ever heard of for cruelty and inhumanity"
+    }
+  ],
+  "when": "241 to 238 BC",
+  "hook": "Three years and four months: Polybius knows of no crueller war",
+  "status": "compared",
+  "compared": {
+    "hash": "dd083baad3f13e1a6030c276e8f2228418a320f4e363e47e98aadf3dac9addfd"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says the rebels led out Gesco and about seven hundred other prisoners, cut off their hands, maimed them and threw them alive into a trench; from then on they resolved to kill every Carthaginian they caught, and Hamilcar had his prisoners trampled by elephants",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-80",
+      "words": "seized Gesco and his fellow prisoners, numbering about seven hundred"
+    },
+    {
+      "source": "polybius-shuckburgh-1-80",
+      "words": "first cut off their hands, beginning with Gesco"
+    },
+    {
+      "source": "polybius-shuckburgh-1-80",
+      "words": "they threw them still alive into a trench"
+    },
+    {
+      "source": "polybius-shuckburgh-1-81",
+      "words": "to put every Carthaginian whom they caught to death with torture"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "he threw to the elephants to be trampled to death"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "After the murder of Gesco both sides put their captives to death",
+  "status": "compared",
+  "compared": {
+    "hash": "b0364cc623c23be84ef69dab5c2bad1996f12c12a5361700c4b38cad1f6a2047"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "claim": "Hoyos notes that for the end of the rebels at the Saw we have only Polybius, whose account is friendly to Hamilcar, and that even in it Hamilcar's conduct hardly shines: he did not tell the leaderless men what had been agreed",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c3.5"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Even a friendly source does not make Hamilcar look good here",
+  "status": "compared",
+  "compared": {
+    "hash": "76821a757430eb9f54f93d2e6f0b73e8969910c407ab999bc8ccc0af1bc63e37"
+  }
+}

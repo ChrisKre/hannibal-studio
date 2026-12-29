@@ -1,0 +1,25 @@
+{
+  "title": "Naravas joins Hamilcar, and they beat Spendius",
+  "facts": [
+    "polybius-naravas-comes-unarmed",
+    "polybius-hamilcar-lets-prisoners-go"
+  ],
+  "who": [
+    "hamilcar",
+    "naravas",
+    "spendius"
+  ],
+  "when": {
+    "date": {
+      "from": "240",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hamilcar-crosses-the-macaras"
+  ],
+  "before": [
+    "gesco-killed"
+  ]
+}

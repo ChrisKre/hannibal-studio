@@ -1,0 +1,42 @@
+{
+  "title": "Carthage cannot pay its soldiers, and they camp at Tunes",
+  "facts": [
+    "polybius-gesco-ships-them-in-parts",
+    "polybius-sicca-and-the-sums",
+    "polybius-hanno-asks-for-a-discount",
+    "polybius-mercenaries-blame-hamilcar"
+  ],
+  "who": [
+    "carthage",
+    "hanno-general-in-libya",
+    "gesco"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-gesco-ships-them-in-parts"
+    ]
+  },
+  "there": [
+    {
+      "who": "hanno-general-in-libya",
+      "from": [
+        "polybius-hanno-asks-for-a-discount"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "241",
+      "to": "241",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "peace-of-241"
+  ],
+  "before": [
+    "mercenaries-revolt"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says Naravas brought two thousand Numidians and Hamilcar beat Spendius, with ten thousand killed and four thousand taken; he let the prisoners join his army or go free, but warned them that whoever fought Carthage again would find no mercy",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "Narávas came with his division of Numidians, numbering two thousand"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "as many as ten thousand were killed and four thousand taken prisoners"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "gave permission to those of the prisoners who chose to enlist in his army"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "they were permitted to go their several ways"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "if any one of them were ever caught so doing, he warned them distinctly that he would meet with no mercy"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Hamilcar opens the door for his prisoners, once",
+  "status": "compared",
+  "compared": {
+    "hash": "5f8292a14df778d25a35d11defff6d922691301c09da1cfdaffc9f10ae3fc109"
+  }
+}

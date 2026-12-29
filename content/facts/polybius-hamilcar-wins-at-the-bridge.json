@@ -1,0 +1,36 @@
+{
+  "claim": "Polybius says two rebel forces of ten thousand and more than fifteen thousand men came at Hamilcar together; he had his front turn back as if in retreat while the rear formed a line, they rushed on in disorder, turned to flee when they saw the line standing, and many were trampled by his horse and elephants; about six thousand were killed and two thousand taken",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "The force from the city at the bridge amounted to ten thousand men; that from before Utica to more than fifteen thousand men"
+    },
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "he passed the word to his men to turn to the rear"
+    },
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "got them into line successively so as to face the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "imagined that the Carthaginians were panic-stricken and in full retreat"
+    },
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "trampled to death by the cavalry and elephants"
+    },
+    {
+      "source": "polybius-shuckburgh-1-76",
+      "words": "As many as six thousand of the Libyans and foreign troops were killed, and about two thousand taken prisoners"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Hamilcar seems to run away, and the enemy runs into his line",
+  "status": "compared",
+  "compared": {
+    "hash": "042ced0854330ab7e8c6fa19083ad1b73078900ea5a8848b26ab77902f79d1a4"
+  }
+}

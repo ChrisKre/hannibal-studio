@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says the rebel leaders feared that Hamilcar's mercy would win over their men; so they had letters read out that were said to come from Sardinia and Tunes and to warn of a plot to free Gesco, and the Gaul Autaritus demanded the death of all the prisoners",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "They were afraid that conciliatory treatment of this sort would induce the Libyans, and the main body of the mercenaries, to embrace with eagerness the impunity"
+    },
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "they introduced a bearer of a despatch which they represented to have been sent by their fellow conspirators in Sardinia"
+    },
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "another courier arrived, pretending to have been sent by the garrison at Tunes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-80",
+      "words": "put to death with torture both Gesco and those who had been seized with him, as well as the Carthaginian prisoners of war"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Mercy is dangerous, for the men who lead the revolt",
+  "status": "compared",
+  "compared": {
+    "hash": "1a7b239569427011c09705fb7e7acd5dbebbef178a79b5f7a7648b23cef85e46"
+  }
+}

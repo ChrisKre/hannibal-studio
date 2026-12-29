@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says Gesco sent the soldiers from Sicily to Libya in detachments, so that each could be paid and leave before the next landed; but the government, short of money and hoping to talk them down, kept them all in the city",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "he very prudently embarked them in detachments"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "receive the pay due to them, and depart from Carthage to their own country, before the next detachment was brought across"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "the recent expenses had reduced their finances to a low ebb"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "persuade the mercenaries to accept something less than the whole pay due to them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "kept them massed in the city"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "One careful officer sends the soldiers home in parts. Carthage lets them pile up",
+  "status": "compared",
+  "compared": {
+    "hash": "343641044ed89f1198353731963ee55cea889c5aedba4a64ccca7bc6acec8f30"
+  }
+}

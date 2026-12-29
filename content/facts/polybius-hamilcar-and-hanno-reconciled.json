@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says thirty senators brought Hamilcar and Hanno to put their quarrel aside; working together they beat Mathos in a last great battle and took him prisoner, and at Carthage the young men led him through the city and tortured him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-87",
+      "words": "They selected thirty members of the Senate"
+    },
+    {
+      "source": "polybius-shuckburgh-1-87",
+      "words": "Hanno and Barcas were compelled to give in and yield to their representations"
+    },
+    {
+      "source": "polybius-shuckburgh-1-87",
+      "words": "ever afterwards co-operated with each other so cordially"
+    },
+    {
+      "source": "polybius-shuckburgh-1-87",
+      "words": "Mathōs himself was taken prisoner by his enemies"
+    },
+    {
+      "source": "polybius-shuckburgh-1-88",
+      "words": "the young men conducting a triumphal procession through the town, and finally inflicting every kind of torture upon Mathōs"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Two rivals make peace with each other and end the war",
+  "status": "compared",
+  "compared": {
+    "hash": "21207bc02669ea8117bb99295330cd5ab003a13713a9d7e4730b126b0452c805"
+  }
+}

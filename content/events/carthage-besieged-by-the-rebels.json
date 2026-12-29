@@ -1,0 +1,25 @@
+{
+  "title": "Utica and Hippo change sides, and the rebels turn on Carthage; Hiero and Rome help it",
+  "facts": [
+    "polybius-utica-and-hippo-turn",
+    "polybius-hiero-and-rome-help-carthage"
+  ],
+  "who": [
+    "carthage",
+    "hiero",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "239",
+      "to": "239",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "army-chooses-hamilcar"
+  ],
+  "before": [
+    "the-saw"
+  ]
+}

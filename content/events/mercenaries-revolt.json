@@ -1,0 +1,57 @@
+{
+  "title": "The mercenaries seize Gesco, and Libya rises against Carthage",
+  "facts": [
+    "polybius-truceless-war",
+    "polybius-spendius-and-mathos",
+    "polybius-the-word-throw",
+    "polybius-gesco-in-chains",
+    "polybius-libya-rises",
+    "polybius-carthage-cut-off"
+  ],
+  "who": [
+    "mathos",
+    "spendius",
+    "gesco",
+    "carthage"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-libya-rises"
+    ]
+  },
+  "there": [
+    {
+      "who": "mathos",
+      "from": [
+        "polybius-spendius-and-mathos"
+      ]
+    },
+    {
+      "who": "spendius",
+      "from": [
+        "polybius-spendius-and-mathos"
+      ]
+    },
+    {
+      "who": "gesco",
+      "from": [
+        "polybius-gesco-in-chains"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "241",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "mercenaries-camp-at-tunes"
+  ],
+  "before": [
+    "hanno-beaten-at-utica"
+  ]
+}
