@@ -50,7 +50,7 @@ The fight is worked out once and is the same in every look: the plan says what e
 
 **Camps, fire, smoke and everything else that happens over the ground:** [effects](../effects/README.md).
 
-There is no other look of the map in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer`, `--counters` and `--signs` are refused.
+There is no other look of the map in the code: the painted and the fresco drawing were deleted on 26 December ([#458](https://github.com/ChrisKre/hannibal-studio/issues/458)). `--look`, `--layer` and `--counters` are refused.
 
 ## The campaign map
 

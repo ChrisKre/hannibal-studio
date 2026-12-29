@@ -1,10 +1,12 @@
 /**
  * How signs look (#616): one named style of `signs` in data/block-style.json gives the letters, the surfaces, the
  * pointers and how a sign comes in. A new look is a new entry there, and here a new way to fill a surface (`PAINTS`)
- * or to run round it (`EDGES`) when colours and letters are not enough. Every paint follows from its box, the unit
+ * or to run round it (`EDGES`) when colours and letters are not enough, or a painter of its own for the whole sign
+ * (sign-sheets.ts: stone, book). Every paint follows from its box, the unit
  * and a seed alone, so the same film comes out the same.
  */
 import style from "../../data/block-style.json" with { type: "json" };
+import { type Material, type Painter, PAINTERS } from "./sign-sheets.ts";
 
 export type Ctx = CanvasRenderingContext2D;
 export interface Box {
@@ -24,12 +26,12 @@ export interface Lettering {
 }
 export type Role = "title" | "text" | "small";
 export interface Surface {
-  /** How the box is filled (`PAINTS`), and the colour it starts from. */
+  /** How the box is filled (`PAINTS`), and the colour it starts from. With a painter for the whole sign neither counts. */
   paint: string;
   fill: string;
   edge: { kind: string; colour: string; width: number; radius: number };
   shadow: { colour: string; blur: number };
-  /** Room between the edge and the words, across and down. */
+  /** Room between the edge and the words: across and down, or left, top, right, bottom. */
   pad: number[];
   /** The colours of the letters on it. */
   title: string;
@@ -38,24 +40,60 @@ export interface Surface {
 }
 export interface Look {
   what: string;
+  /** Its name in the studio's picker. */
+  name: string;
+  /** Paints the whole sign (sign-sheets.ts), with these colours. */
+  painter?: string;
+  material?: Material;
+  /** How letters lie on the surface: printed, or carved into it. */
+  finish?: "flat" | "carved";
+  /** Points between the words of a short title, as in Roman inscriptions. */
+  points?: boolean;
+  /** A large first letter in a square of its own on large cards. */
+  initial?: boolean;
+  /** Extra room on large cards and round what is said (left, top, right, bottom), and how much of the room a label keeps. */
+  room?: { large: number[]; talk: number[]; label: number };
+  /** Signs that stand on a card of their own, not free on the map. */
+  plates?: string[];
+  /** The name of a land: its colour and the room between its letters. */
+  land?: { colour: string; spacing: number };
+  /** How large a number is, as a share. */
+  number?: number;
+  /** How far a bubble stands from its speaker, and how far aside (a share of its width). */
+  talk?: { gap: number; aside: number };
   lettering: Record<Role, Lettering>;
   surfaces: Record<"panel" | "paper" | "bubble" | "bare", Surface>;
   /** How a sign points at its place: a line with a dot, a tail, dots that grow. */
   pointer: Record<"label" | "speech" | "thought", string>;
   /** How dark the map goes behind a sign that wants it. */
   shade: { colour: string; intro: number; number: number; question: number };
-  enter: { how: string; seconds: number };
+  enter: { how: "pop" | "fade" | "drop" | "unroll"; seconds: number };
 }
 
-/** One look for every sign, or one for each side: `by` names the style of a side, `none` that of everyone else. */
-type Style = Look | { what: string; by: Record<string, string> };
-const signs = style.signs as { style: string; styles: Record<string, Style> };
+/**
+ * One look for every sign, or a mix: `by` names the style of a side, `by_sign` that of a kind of sign, `none` that of
+ * all others. A mix may name another mix.
+ */
+type Style = Look | { what: string; name: string; by: Record<string, string> } | { what: string; name: string; by_sign: Record<string, string> };
+const signs = style.signs as unknown as { style: string; fonts: Record<string, { file: string; weight: string }>; styles: Record<string, Style> };
+/** The styles by id, for a picker. */
+export const SIGN_STYLES: Record<string, string> = Object.fromEntries(Object.entries(signs.styles).map(([id, l]) => [id, l.name]));
+/** The style in use where a scene names none. */
+export const SIGN_STYLE = signs.style;
+export const SIGN_FONTS = signs.fonts;
 /** The style a sign is drawn in: `signs.style` in data/block-style.json. */
-export function look(of?: string, name = signs.style, styles = signs.styles): Look {
+export function look(of?: string, name = signs.style, styles = signs.styles, kind?: string): Look {
   const l = styles[name];
-  if (l && "by" in l) return look(undefined, l.by[of ?? "none"] ?? l.by.none, styles);
+  if (l && "by" in l) return look(of, l.by[of ?? "none"] ?? l.by.none, styles, kind);
+  if (l && "by_sign" in l) return look(of, l.by_sign[kind ?? "none"] ?? l.by_sign.none, styles, kind);
   if (!l) throw new Error(`no style "${name}" for signs in data/block-style.json (${Object.keys(styles).join(", ")})`);
   return l;
+}
+export function painterOf(l: Look): Painter | null {
+  if (!l.painter) return null;
+  const p = PAINTERS[l.painter];
+  if (!p) throw new Error(`signs: no painter "${l.painter}" (${Object.keys(PAINTERS).join(", ")})`);
+  return p;
 }
 
 /** The outline of a box, to be filled or drawn. */

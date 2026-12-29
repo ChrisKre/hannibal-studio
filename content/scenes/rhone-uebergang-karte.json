@@ -1339,7 +1339,8 @@
       ],
       "facts": [
         "scipio-consul"
-      ]
+      ],
+      "of": "rome"
     },
     {
       "id": "irrtum",

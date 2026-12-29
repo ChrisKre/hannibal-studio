@@ -3,8 +3,10 @@
  * and pointers come from the style (sign-look.ts). Lengths are layout units, 720 on the picture's short side. A sign
  * keeps the side of its place it came on, so nothing jumps while its army walks.
  */
+import style from "../../data/block-style.json" with { type: "json" };
 import type { SignKind, SignNow } from "../scene/signs.ts";
-import { type Box, type Ctx, letters, look, type Look, type Role, type Surface, surface } from "./sign-look.ts";
+import { type Box, type Ctx, letters, look, type Look, painterOf, type Role, type Surface, surface } from "./sign-look.ts";
+import { dust, sheet, type Sheet } from "./sign-sheets.ts";
 
 type Side = "left" | "right" | "above" | "below";
 type Point = [number, number];
@@ -17,6 +19,7 @@ export interface SignShown {
 /** What stands at a sign's place: the box to keep clear of, such as a commander's banner. */
 export type Stands = (sign: SignNow) => Box | null;
 
+const SIDE_COLOURS = style.sides as Record<string, { top: string }>;
 const LEAVE = 0.35;
 /** Sizes of the letters, and how wide a line may run. */
 const SIZE = { region: 44, word: 21, note: 18, name: 21, line: 20, number: 150, counts: 32, says: 22, small: 17, bubble: 21, question: 46 };
@@ -33,42 +36,91 @@ interface Line {
   size: number;
   /** Room above it. */
   gap: number;
+  /** Room before it, for the large first letter. */
+  left: number;
   /** Seconds after the sign when it comes. */
   after?: number;
 }
 const LEAD = 1.28;
 
-/** The words of a text in lines no wider than `wide` units. */
+/** The words of a text in lines no wider than `wide` units and of about the same length, so that no word stands alone. */
 function wrap(ctx: Ctx, l: Look, role: Role, text: string, size: number, wide: number, u: number): string[] {
-  const out: string[] = [];
-  let line = "";
-  for (const word of letters(ctx, l, role, text, size, u).split(/\s+/)) {
-    const next = line ? `${line} ${word}` : word;
-    if (line && ctx.measureText(next).width > wide * u) out.push(line), (line = word);
-    else line = next;
+  const words = letters(ctx, l, role, text, size, u).split(/\s+/);
+  const fill = (w: number) => {
+    const out: string[] = [];
+    let line = "";
+    for (const word of words) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > w * u) out.push(line), (line = word);
+      else line = next;
+    }
+    return line ? [...out, line] : out;
+  };
+  let out = fill(wide);
+  const n = out.length;
+  for (let w = wide - 6; n > 1 && w > wide * 0.5; w -= 6) {
+    const next = fill(w);
+    if (next.length > n) break;
+    out = next;
   }
-  return line ? [...out, line] : out;
+  return out;
 }
 
-function linesOf(ctx: Ctx, l: Look, n: SignNow, u: number): Line[] {
+const LARGE: readonly SignKind[] = ["intro", "question"];
+/** The words of a sign on a card, and the width of its large first letter (0 without one). */
+function linesOf(ctx: Ctx, l: Look, n: SignNow, u: number): { rows: Line[]; first: number } {
   const x = n.sign;
-  const wide = WIDE[x.sign] ?? 400;
-  const say = (role: Role, text: string | undefined, size: number, gap: number, after?: number): Line[] =>
-    text ? wrap(ctx, l, role, text, size, wide, u).map((t, i) => ({ role, text: t, size, gap: i ? 0 : gap, ...(after === undefined ? {} : { after }) })) : [];
-  if (x.sign === "word") return [...say("title", x.words, SIZE.word, 0), ...say("text", x.note, SIZE.note, 2)];
-  if (x.sign === "intro") return [...say("title", x.words, SIZE.name, 0), ...x.lines!.flatMap((q, i) => say("text", q.words, SIZE.line, i ? 4 : 10, 0.5 + i * STEP))];
-  if (x.sign === "source") return [...say("text", x.words, SIZE.says, 0), ...say("small", x.source, SIZE.small, 12)];
-  return [...say("text", x.words, SIZE.bubble, 0), ...say("small", x.source, SIZE.small, 6)];
+  const wide = x.sign === "question" ? 600 : (WIDE[x.sign] ?? 400);
+  const first = l.initial && LARGE.includes(x.sign) ? 2.5 * (x.sign === "question" ? SIZE.question * 0.8 : SIZE.name + 4) : 0;
+  const rows: Line[] = [];
+  let down = 0;
+  const say = (role: Role, given: string | undefined, size: number, gap: number, after?: number) => {
+    if (!given) return;
+    let text = given;
+    if (l.points && role === "title" && !/\d/.test(text) && text.split(/\s+/).length < 4) text = text.split(/\s+/).join(" · ");
+    const start = !rows.length && first > 0;
+    if (start) text = text.slice(1).trimStart();
+    const left = down < first ? first + 12 : 0;
+    for (const [i, t] of wrap(ctx, l, role, text, size, wide - left, u).entries()) {
+      const q: Line = { role, text: t, size, gap: i ? 0 : gap, left: down < first ? first + 12 : 0, ...(after === undefined ? {} : { after }) };
+      down += q.gap + size * LEAD * l.lettering[role].size;
+      rows.push(q);
+    }
+  };
+  if (x.sign === "word") say("title", x.words, SIZE.word, 0), say("text", x.note, SIZE.note, 2);
+  else if (x.sign === "intro") say("title", x.words, SIZE.name, 0), x.lines!.forEach((q, i) => say("text", q.words, SIZE.line, i ? 4 : 10, 0.5 + i * STEP));
+  else if (x.sign === "source") say("text", x.words, SIZE.says, 0), say("small", x.source, SIZE.small, 12);
+  else if (x.sign === "number") say("title", x.number!.toLocaleString("de-DE"), SIZE.number * (l.number ?? 1), 0), say("title", x.words, SIZE.counts, l.plates?.includes("number") ? -14 : 4);
+  else if (x.sign === "question") say("title", x.words, SIZE.question * 0.8, 0);
+  else say("text", x.words, SIZE.bubble, 0), say("small", x.source, SIZE.small, 6);
+  return { rows, first };
+}
+/** Letters as the style lays them on its surface: flat, or carved, with light on their lower right edges. */
+function write(ctx: Ctx, l: Look, text: string, x: number, y: number, size: number, colour: string, u: number): void {
+  if (l.finish === "carved") {
+    const d = Math.max(0.7, Math.min(2.2, size * 0.035)) * u;
+    ctx.fillStyle = "rgba(255, 250, 232, 0.75)";
+    ctx.fillText(text, x + d, y + 1.2 * d);
+    ctx.fillStyle = "rgba(30, 16, 8, 0.55)";
+    ctx.fillText(text, x - 0.6 * d, y - 0.7 * d);
+    ctx.lineJoin = "round";
+    ctx.lineWidth = Math.min(1.6, size * 0.022) * u;
+    ctx.strokeStyle = colour;
+    ctx.strokeText(text, x, y);
+  }
+  ctx.fillStyle = colour;
+  ctx.fillText(text, x, y);
 }
 
-/** Where a box stands beside its place: the wanted side, else the first with room, and always inside the picture. */
-export function boxBeside(size: { w: number; h: number }, stand: Box, order: readonly Side[], gap: number, W: number, H: number, margin: number): Box & { side: Side } {
+/** Where a box stands beside its place: the wanted side, else the first with room, and always inside the
+ * picture. `aside`: how far a box above or below stands to the right, as a share of its width. */
+export function boxBeside(size: { w: number; h: number }, stand: Box, order: readonly Side[], gap: number, W: number, H: number, margin: number, aside = 0): Box & { side: Side } {
   const at = (side: Side): Box => {
     const [mx, my] = [stand.x + stand.w / 2, stand.y + stand.h / 2];
     if (side === "left") return { ...size, x: stand.x - gap - size.w, y: my - size.h / 2 };
     if (side === "right") return { ...size, x: stand.x + stand.w + gap, y: my - size.h / 2 };
-    if (side === "above") return { ...size, x: mx - size.w / 2, y: stand.y - gap - size.h };
-    return { ...size, x: mx - size.w / 2, y: stand.y + stand.h + gap };
+    if (side === "above") return { ...size, x: mx - (0.5 - aside) * size.w, y: stand.y - gap - size.h };
+    return { ...size, x: mx - (0.5 - aside) * size.w, y: stand.y + stand.h + gap };
   };
   /** Across the way it stands off it may slide, so only the other way needs room. */
   const room = (side: Side, b: Box) => (side === "left" ? b.x >= margin : side === "right" ? b.x + b.w <= W - margin : side === "above" ? b.y >= margin : b.y + b.h <= H - margin);
@@ -82,31 +134,32 @@ const BESIDE: Side[] = ["right", "left", "below", "above"];
 
 /** Draws the signs of a moment; `px` puts a place of the ground into the picture; `dark`: how far a
  * spotlight darkens the map already, 0 to 1. Returns where they stand. */
-export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string) => Look = look): SignShown[] {
+export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string, kind?: string) => Look = (of, kind) => look(of, undefined, undefined, kind)): SignShown[] {
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
   const out: SignShown[] = [];
   const there = (n: SignNow) => Math.min(ease(n.age / LEAVE), ease(n.left / LEAVE));
   // One shade under all of them: two signs do not make the map twice as dark.
-  const shades = signs.map((n) => (1 - dark) * there(n) * (lookOf(n.of).shade[n.sign.sign as "intro"] ?? 0));
+  const shades = signs.map((n) => (1 - dark) * there(n) * (lookOf(n.of, n.sign.sign).shade[n.sign.sign as "intro"] ?? 0));
   const shade = Math.max(0, ...shades);
   if (shade > 0.003) {
     ctx.save();
     ctx.globalAlpha *= shade;
-    ctx.fillStyle = `rgb(${lookOf(signs[shades.indexOf(shade)]!.of).shade.colour})`;
+    const n = signs[shades.indexOf(shade)]!;
+    ctx.fillStyle = `rgb(${lookOf(n.of, n.sign.sign).shade.colour})`;
     ctx.fillRect(0, 0, W, H);
     ctx.restore();
   }
   for (const n of signs) {
     const alpha = there(n);
     if (alpha < 0.004) continue;
-    const l = lookOf(n.of);
+    const l = lookOf(n.of, n.sign.sign);
     ctx.save();
     ctx.globalAlpha *= alpha;
     ctx.textBaseline = "alphabetic";
     const at = n.at ? px(n.at) : undefined;
     const spot: Point | undefined = n.sign.screen ? [n.sign.screen[0] * W, n.sign.screen[1] * H] : undefined;
-    const bare = ["region", "number", "question"].includes(n.sign.sign);
-    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot, stands(n), px, W, H);
+    const bare = n.sign.sign === "region" || (["number", "question"].includes(n.sign.sign) && !l.plates?.includes(n.sign.sign));
+    const box = bare ? free(ctx, l, n, u, at ?? spot ?? [W / 2, 0.47 * H], W) : card(ctx, l, n, u, at, spot ?? [W / 2, 0.47 * H], stands(n), px, W, H);
     ctx.restore();
     out.push({ id: n.sign.id, box, ...(at ? { at } : {}) });
   }
@@ -118,7 +171,7 @@ function free(ctx: Ctx, l: Look, n: SignNow, u: number, [x, y]: Point, W: number
   const s = l.surfaces.bare;
   const kind = n.sign.sign;
   const rows: { role: Role; text: string; size: number; more: number; colour: string }[] = [];
-  if (kind === "region") rows.push({ role: "title", text: n.sign.words, size: SIZE.region, more: 0.38, colour: s.text });
+  if (kind === "region") rows.push({ role: "title", text: n.sign.words, size: SIZE.region, more: l.land?.spacing ?? 0.38, colour: l.land?.colour ?? s.text });
   else if (kind === "number") rows.push({ role: "title", text: n.sign.number!.toLocaleString("de-DE"), size: SIZE.number, more: 0, colour: s.title }, { role: "title", text: n.sign.words, size: SIZE.counts, more: 0.04, colour: s.text });
   else for (const text of wrap(ctx, l, "title", n.sign.words, SIZE.question, Math.min(WIDE.question!, W / u - 120), u)) rows.push({ role: "title", text, size: SIZE.question, more: 0, colour: s.text });
   const tall = (r: (typeof rows)[number]) => r.size * (kind === "number" ? 1.05 : LEAD) * l.lettering[r.role].size * u;
@@ -149,50 +202,60 @@ function free(ctx: Ctx, l: Look, n: SignNow, u: number, [x, y]: Point, W: number
 
 /** How large a sign is while it comes in. */
 function come(l: Look, n: SignNow): number {
+  if (l.enter.how === "drop") return 1 + 0.16 * (1 - ease((1.5 * n.age) / l.enter.seconds));
   if (l.enter.how !== "pop") return 1;
   const v = Math.min(1, n.age / l.enter.seconds) - 1;
   return 1 + 2.2 * v ** 3 + 1.2 * v ** 2;
 }
 
 /** Words on a surface with a pointer to their place: labels, cards, bubbles. */
-function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, spot: Point | undefined, stand: Box | null, px: (p: readonly [number, number]) => Point, W: number, H: number): Box {
+function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, spot: Point, stand: Box | null, px: (p: readonly [number, number]) => Point, W: number, H: number): Box {
   const kind = n.sign.sign;
   const bubble = kind === "speech" || kind === "thought";
+  const large = LARGE.includes(kind);
   const s: Surface = l.surfaces[bubble ? "bubble" : kind === "source" ? "paper" : "panel"];
-  const rows = linesOf(ctx, l, n, u);
+  const painter = painterOf(l);
+  const side = n.of && n.of !== "neutral" ? SIDE_COLOURS[n.of]?.top : undefined;
+  const { rows, first } = linesOf(ctx, l, n, u);
   const tall = (r: Line) => r.size * LEAD * l.lettering[r.role].size * u;
-  const wide = Math.max(...rows.map((r) => ctx.measureText(letters(ctx, l, r.role, r.text, r.size, u)).width));
-  const [px0, py0] = [s.pad[0]! * u * (kind === "thought" ? 1.35 : 1), s.pad[1]! * u];
-  const size = { w: wide + 2 * px0, h: rows.reduce((k, r) => k + tall(r) + r.gap * u, 0) + 2 * py0 };
-  const gap = (bubble ? 30 : kind === "word" ? 44 : 26) * u;
+  const wide = Math.max(...rows.map((r) => r.left * u + ctx.measureText(letters(ctx, l, r.role, r.text, r.size, u)).width));
+  const [p0, p1, p2 = p0, p3 = p1] = s.pad as [number, number, number?, number?];
+  const more = (large ? l.room?.large : bubble ? l.room?.talk : undefined) ?? [0, 0, 0, 0];
+  const less = kind === "word" ? (l.room?.label ?? 1) : 1;
+  const band = painter && large && side ? 10 : 0;
+  const [left, top, right, bottom] = [p0 * less + more[0]! + band, p1 * less + more[1]!, p2 * less + more[2]!, p3 * less + more[3]!].map((v, i) => v * u * (kind === "thought" && !painter && i % 2 === 0 ? 1.35 : 1)) as [number, number, number, number];
+  const words = rows.reduce((k, r) => k + tall(r) + r.gap * u, 0);
+  const size = { w: wide + left + right, h: Math.max(first * u, words) + top + bottom };
+  const gap = (bubble ? (l.talk?.gap ?? 30) : kind === "word" ? 44 : 26) * u;
+  const margin = (MARGIN + (painter && bubble ? 18 : 0)) * u;
   let b: Box;
-  let side: Side = "above";
+  let on: Side = "above";
   if (at) {
     // Its side and place follow from where it came; from then on it goes with its army.
-    const first = px(n.first ?? n.at!);
+    const came = px(n.first ?? n.at!);
     const by = stand ?? { x: at[0], y: at[1], w: 0, h: 0 };
-    const start = { ...by, x: by.x + first[0] - at[0], y: by.y + first[1] - at[1] };
-    const order = ORDER[kind] ?? BESIDE;
-    const q = boxBeside(size, start, n.sign.beside ? [n.sign.beside] : order, gap, W, H, MARGIN * u);
-    side = q.side;
-    b = { ...size, x: q.x + at[0] - first[0], y: q.y + at[1] - first[1] };
-  } else b = { ...size, x: Math.max(MARGIN * u, Math.min(W - MARGIN * u - size.w, spot![0] - size.w / 2)), y: Math.max(MARGIN * u, Math.min(H - MARGIN * u - size.h, spot![1] - size.h / 2)) };
+    const start = { ...by, x: by.x + came[0] - at[0], y: by.y + came[1] - at[1] };
+    const q = boxBeside(size, start, n.sign.beside ? [n.sign.beside] : (ORDER[kind] ?? BESIDE), gap, W, H, margin, bubble ? (l.talk?.aside ?? 0) : 0);
+    on = q.side;
+    b = { ...size, x: q.x + at[0] - came[0], y: q.y + at[1] - came[1] };
+  } else b = { ...size, x: Math.max(margin, Math.min(W - margin - size.w, spot[0] - size.w / 2)), y: Math.max(margin, Math.min(H - margin - size.h, spot[1] - size.h / 2)) };
 
   // Where the pointer ends: at the banner's edge, or on the place itself.
-  const tip: Point | null = at ? (stand ? edge(stand, b, side) : at) : null;
+  const tip: Point | null = at ? (stand ? edge(stand, b, on) : at) : null;
   const grow = come(l, n);
-  if (tip) {
-    ctx.translate(...tip);
+  if (grow !== 1) {
+    const [x, y] = l.enter.how === "drop" || !tip ? [b.x + b.w / 2, b.y + b.h / 2] : tip;
+    ctx.translate(x, y);
     ctx.scale(grow, grow);
-    ctx.translate(-tip[0], -tip[1]);
+    ctx.translate(-x, -y);
   }
+  const root = tip && foot(b, tip, on);
+  const how = bubble ? l.pointer[kind] : l.pointer.label;
   let tail: ((c: Ctx) => void) | undefined;
-  const how = bubble ? l.pointer[kind as "speech" | "thought"] : l.pointer.label;
-  if (tip && (kind !== "intro" || !stand)) {
-    const root = foot(b, tip, side);
+  if (tip && root && (kind !== "intro" || !stand) && !(painter && bubble)) {
     if (how === "line") lead(ctx, s, root, tip, u);
     else if (how === "tail") tail = (c) => {
-      const [dx, dy] = side === "left" || side === "right" ? [0, 13 * u] : [13 * u, 0];
+      const [dx, dy] = on === "left" || on === "right" ? [0, 13 * u] : [13 * u, 0];
       c.moveTo(root[0] - dx, root[1] - dy);
       c.lineTo(...tip);
       c.lineTo(root[0] + dx, root[1] + dy);
@@ -200,16 +263,60 @@ function card(ctx: Ctx, l: Look, n: SignNow, u: number, at: Point | undefined, s
     else if (how === "dots") dots(ctx, s, root, tip, u);
     else throw new Error(`signs: no pointer "${how}" (line, tail, dots)`);
   }
-  surface(ctx, s, b, u, seed(n.sign.id), tail, kind === "thought" ? b.h / u / 2.2 : s.edge.radius);
-  const middle = bubble || kind === "word";
+
+  // A page unrolls from the end that is nearer to its speaker.
+  const k = Math.min(1, n.age / l.enter.seconds);
+  const rolls = l.enter.how === "unroll" && k < 1;
+  const reach = (painter?.reach ?? 0) * u + 0.3 * b.h;
+  const back = !!tip && tip[0] > b.x + b.w / 2;
+  const open = (b.w + 2 * reach) * ease(k);
+  if (rolls) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(back ? b.x + b.w + reach - open : b.x - reach, -H, open, 3 * H);
+    ctx.clip();
+  }
+  if (painter) {
+    const q: Sheet = {
+      w: Math.round(b.w / u), h: Math.round(b.h / u), shape: bubble ? kind : kind === "word" ? "label" : large ? "large" : "card", seed: seed(n.sign.id), ...(side ? { side } : {}),
+      ...(bubble && tip && root ? { root: [(root[0] - b.x) / u, (root[1] - b.y) / u], tip: [(tip[0] - b.x) / u, (tip[1] - b.y) / u] } : {}),
+    };
+    const initial = first && painter.letter ? { key: n.sign.words[0]!, paint: (x: Ctx) => painter.letter!(x, n.sign.words[0]!, left / u, top / u, first, l.material!, side, `${l.lettering.title.weight} ${first * 0.98}px "${l.lettering.title.font}"`) } : undefined;
+    const p = sheet(l.painter!, q, l.material!, u, initial);
+    ctx.drawImage(p.canvas, b.x - p.left * u, b.y - p.top * u);
+  } else surface(ctx, s, b, u, seed(n.sign.id), tail, kind === "thought" ? b.h / u / 2.2 : s.edge.radius);
+  const middle = bubble || kind === "word" || kind === "number" || (kind === "question" && !first);
   ctx.textAlign = middle ? "center" : "left";
-  let y = b.y + py0;
+  // A single line stands in the middle of its large first letter.
+  let y = b.y + top + Math.max(0, first * u - words) / 2;
   const alpha = ctx.globalAlpha;
   for (const r of rows) {
     y += r.gap * u + tall(r);
     ctx.globalAlpha = alpha * (r.after === undefined ? 1 : ease((n.age - r.after) / 0.4));
-    ctx.fillStyle = s[r.role];
-    ctx.fillText(letters(ctx, l, r.role, r.text, r.size, u), middle ? b.x + b.w / 2 : b.x + px0, y - 0.3 * tall(r));
+    const text = letters(ctx, l, r.role, r.text, r.size, u);
+    write(ctx, l, text, middle ? b.x + left + wide / 2 : b.x + left + r.left * u, y - 0.3 * tall(r), r.size * l.lettering[r.role].size, s[r.role], u);
+  }
+  ctx.globalAlpha = alpha;
+  if (rolls) {
+    ctx.restore();
+    // The part still rolled up.
+    const x = back ? b.x + b.w + reach - open : b.x - reach + open;
+    if (x > b.x && x < b.x + b.w) {
+      const g = ctx.createLinearGradient(x - 13 * u, 0, x + 13 * u, 0);
+      const roll = (l.material?.roll as string[] | undefined) ?? [s.edge.colour, s.fill, s.edge.colour];
+      roll.forEach((c, i) => g.addColorStop(i / (roll.length - 1), c));
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.roundRect(x - 13 * u, b.y - 5 * u, 26 * u, b.h + 10 * u, 6 * u);
+      ctx.fill();
+    }
+  }
+  if (l.enter.how === "drop" && l.material?.dust && k > 0.5) {
+    ctx.save();
+    ctx.translate(b.x, b.y);
+    ctx.scale(u, u);
+    dust(ctx, b.w / u, b.h / u, (k - 0.5) * 2, l.material.dust as string);
+    ctx.restore();
   }
   return b;
 }

@@ -408,6 +408,8 @@ export interface SceneFile extends Lockable {
   smoke?: Smoke[];
   snow?: { above_m: number; soft_m: number; around: Pos; radius_km: number; keys: SnowKey[]; facts: string[]; why: string };
   texts: Text[];
+  /** The style of its signs, by its name under `signs.styles` in data/block-style.json; without it, the one in use there. */
+  sign_style?: string;
   /** Signs over the campaign map, one a sentence (#616, src/scene/signs.ts). */
   signs?: Sign[];
   arrows?: Arrow[];
