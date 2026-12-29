@@ -39,7 +39,7 @@ test("Placing: an army whose place slipped into the sea stands on the land besid
   for (const order of ["column", "loose", "closed"] as const) {
     const s = scene(1000, [army("h", [30000, 0], { orders: [{ at: "a", order }] })]);
     const list = men(s, coast);
-    assert.equal(list.length, 184);
+    assert.equal(list.length, 92);
     assert.deepEqual(list.filter((q) => coast.shore(q.x, q.y) <= 0), [], order);
     assert.ok(list.every((q) => q.x > -500000), "it stays near its place");
     assert.match(movedProblems(s, coast).notes.join(), /^group h: the men stand \d+ km beside their place at/);
@@ -50,14 +50,14 @@ test("Placing: on a picture wider than the ground knows distances, an army far i
   const inland = ground(() => MAP_FAR);
   const list = men(scene(2400, [army("h", [0, 0])]), inland);
   const wide = Math.max(...list.map((q) => q.x)) - Math.min(...list.map((q) => q.x));
-  assert.ok(wide > 0.1 * 2.4e6, `${Math.round(wide / 1000)} km: a heap, not a camp`);
+  assert.ok(wide > 0.07 * 2.4e6, `${Math.round(wide / 1000)} km: a heap, not a camp`);
 });
 
 test("Placing: on tight land men stand closer, then each stands for more soldiers; without land there is no place, and the check says so", () => {
   const island = (r: number) => ground((x, y) => r - Math.hypot(x, y));
-  const small = men(scene(1000, [army("h", [0, 0])]), island(48000));
-  assert.ok(small.length === 92 || small.length === 46, `${small.length} men`);
-  assert.ok(small.every((q) => Math.hypot(q.x, q.y) < 48000));
+  const small = men(scene(1000, [army("h", [0, 0])]), island(34000));
+  assert.ok(small.length === 46 || small.length === 23, `${small.length} men`);
+  assert.ok(small.every((q) => Math.hypot(q.x, q.y) < 34000));
   const none = movedProblems(scene(1000, [army("h", [0, 0])]), ground(() => -5000));
   assert.match(none.problems.join(), /^group h: no room for the army at 0\.0 s within the width of its camp/);
   assert.match(known(none.problems[0]!)!, /kein Platz für das Heer/);

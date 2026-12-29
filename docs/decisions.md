@@ -50,7 +50,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 - **Shown as blocks, one stands for 1,000 men,** and every block is 0.5 % of the picture's width. Horse are longer blocks, elephants one block with tusks, fewer than 1,000 men one small piece with the number in words, an unknown number a plain slab. [27 Dec][27a] [27 Dec][27c]
 - **Who leads an army on the campaign map is a banner on a pole,** large while the story is about him: every commander has one, with a portrait or, until one is drawn, a letter. The sign on the pole and the shape of the cloth tell the side: an eagle and a square cloth with a fringe for Rome, a disc in a crescent and a cloth with three points for Carthage. Portraits are for Hannibal, both Scipios, Fabius, Marcellus and Hasdrubal. [28 Dec][28m] [29 Dec][29a] [29 Dec][29b]
-- **His men are small, one for 250.** They march as one column, unit behind unit, at a calm pace; a scene can ask for loose bands or a closed square. The army told about is shown whole, the others small and quiet. [28 Dec][28m], [29 Dec][29march]
+- **His men are small, one for 500.** They march as one column, unit behind unit, at a calm pace, and arrive with him; a scene can ask for loose bands or a closed square. The army told about is shown whole, the others small and quiet. [28 Dec][28m], [29 Dec][29march], [22:18][29size]
 - **The map over time shows the commanders** at the place of the last event that has them there in person. [28 Dec][28n]
 - **Men stand beside them there only where a checked fact counts them**, one for 1,000, or for more where land is tight. [29 Dec][29m] [29 Dec][29x]
 - **Nobody stands where nobody can stand,** in trials too: no man, block or boat in the water without something that carries him, camped in high mountains, on a city, or in another unit he does not fight. The studio moves an army to the nearest good land, at most as far as its camp is wide, or refuses the picture; an exception is written down with its reason. [29 Dec][29x]
@@ -168,6 +168,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 [29s]: decisions/2026-12.md#29-december-2026-1654-build-the-map-tools-in-a-look-that-can-be-switched
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
+[29size]: decisions/2026-12.md#29-december-2026-2218-one-man-stands-for-500
 [29march]: decisions/2026-12.md#29-december-2026-2018-armies-march-as-one-column
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
 [28l]: decisions/2026-12.md#28-december-2026-2131-how-single-men-move-and-which-look-does-what

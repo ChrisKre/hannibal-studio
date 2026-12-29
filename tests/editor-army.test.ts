@@ -75,7 +75,7 @@ test("An army in the picture: its men with their commander, without those who le
   f.groups[0]!.men!.push({ at: "eins +0.5", seconds: 0.5, foot: 10000, horse: 4000, assume: "invented", leave: [{ foot: 10000, to: [-250000, 100000], stay: true, why: "invented" }] } as never);
   const b = bodyOf(scene(f), "heer", 11, 1e6, flat)!;
   assert.equal(b.leader?.person, "hannibal");
-  assert.deepEqual([b.men.length > 50, b.others.length > 20], [true, true]);
+  assert.deepEqual([b.men.length > 25, b.others.length > 15], [true, true]);
   assert.ok(b.men.every((p) => p[0] < 60000));
 });
 

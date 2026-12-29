@@ -1,5 +1,5 @@
 /**
- * An army of small men on the campaign map (#417, decided 28 Dec 2026): one man for every 250, each with a way of his own.
+ * An army of small men on the campaign map (#417, decided 28 Dec 2026): one man for every 500, each with a way of his own.
  * He walks the way of his army with his own delay, from his place in the last halt to his place in the next, so nobody
  * jumps into a rank. `column`, the normal way (#649): one line on the way, unit behind unit (column.ts). `loose`: bands in three columns that spread in open land, riders ranging ahead and beside them.
  * `closed`: one square that leaves rank by rank as one column and forms again. Everything follows from the scene file
@@ -500,8 +500,8 @@ function goneAt(l: Leg, w: number): number {
 
 /** The part of the picture's width a full column takes, for how long its last men need. */
 const REACH = 0.26;
-/** A column of men on foot in one line is longer, and its first units are on the way before the banner. */
-const LINE = 0.34;
+/** The same for a column of men on foot in one line; its first units are on the way before the banner. */
+const LINE = 0.14;
 
 /** The ways of an army between two cuts. Two of them become one while the last men of the first have not come in yet: then the column halts as it is. */
 function legsOf(c: Course, a: number, b: number, wideAt: (t: number) => number, line = false): Leg[] {
@@ -948,7 +948,9 @@ function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: 
     const first = out.s.at(-1)!;
     // Those behind keep the pace of the march when the banner has halted, until they are in.
     const head = w < 0 ? f.v * w : w <= f.until ? goneAt(leg, w) : goneAt(leg, f.until) + f.v * (w - f.until);
-    const d = head - m.back * leg.wide - f.lead - f.join + first;
+    // What the first unit lost while the camp broke up, the line makes up again on the way; on a short one only a part, or it would run.
+    const end = leg.s.at(-1)!;
+    const d = head - m.back * leg.wide - f.lead + Math.min(f.lead, 0.3 * end) * ease(head / end) - f.join + first;
     if (d <= 0) continue;
     if (d < first) {
       const [h, [x, y]] = [p.halts[k]!, onLane(out, d, wide)];

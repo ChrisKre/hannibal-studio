@@ -1,5 +1,5 @@
 /**
- * The small men of the campaign map (#417): one for 250, each on a way of his own; nobody jumps, nobody stands in the
+ * The small men of the campaign map (#417): one for 500, each on a way of his own; nobody jumps, nobody stands in the
  * sea; the same second gives the same men; a leader's banner goes with them.
  */
 import assert from "node:assert/strict";
@@ -33,16 +33,16 @@ const MEN: Men[] = [{ at: "a", foot: 40000, horse: 6000, assume: "test" }];
 const LOSE: Men[] = [{ at: "a", foot: 40000, horse: 6000, elephants: true, assume: "test" }, { at: "a +8", seconds: 3, foot: 30000, horse: 5000, elephants: true, assume: "test", leave: [{ foot: 5000, to: "hanno", stay: true, why: "test" }] }];
 const all = (["column", "loose", "closed"] as const).map((order) => ({ orders: [{ at: "a", order }] }));
 
-test("Men on the map: one for 250, in every order; a handful for few; a plain slab where nobody knows", () => {
+test("Men on the map: one for 500, in every order; a handful for few; a plain slab where nobody knows", () => {
   for (const o of all) {
     const m = men(army(MEN, o), 1).filter((q) => !q.pack);
-    assert.deepEqual([m.filter((q) => !q.horse).length, m.filter((q) => q.horse).length], [160, 24]);
+    assert.deepEqual([m.filter((q) => !q.horse).length, m.filter((q) => q.horse).length], [80, 12]);
   }
   assert.equal(men(army([{ at: "a", few: true, assume: "test" }]), 1).length, 5);
   const slab = planAt(army([{ at: "a", unknown: true, assume: "test" }]), open, 1).blocks.filter((b) => b.side !== "trodden");
   assert.deepEqual([slab.length, slab[0]!.act], [1, undefined]);
   const p = planAt(army(MEN), open, 1);
-  assert.equal(p.blocks.filter((b) => b.act?.tall && b.act.kind !== "horse").length, 184);
+  assert.equal(p.blocks.filter((b) => b.act?.tall && b.act.kind !== "horse").length, 92);
   assert.ok(p.units.length < 200, "woods keep clear of some of them, not of all");
 });
 
@@ -89,8 +89,8 @@ test("Men on the map: some leave for their place and stay, the lost fall behind 
   const late = men(s, 35).filter((q) => !q.pack);
   assert.equal(late.filter((q) => q.id < 0).length, 1);
   assert.equal(late.filter((q) => q.low > 0).length, 0);
-  assert.equal(late.filter((q) => q.id >= 0 && Math.hypot(q.x + 200000, q.y - 90000) < 60000).length, 20);
-  assert.equal(late.filter((q) => q.id >= 0).length, 120 + 20 + 20);
+  assert.equal(late.filter((q) => q.id >= 0 && Math.hypot(q.x + 200000, q.y - 90000) < 60000).length, 10);
+  assert.equal(late.filter((q) => q.id >= 0).length, 60 + 10 + 10);
 });
 
 test("Men on the map: an army goes as a column unless said, and changes over some seconds", () => {
@@ -188,16 +188,18 @@ test("A column: riders, the banner, horse, foot, pack animals, foot, horse; one 
   const kinds = line.filter((q) => q.id >= 0).map((q) => (q.pack ? "p" : q.horse ? "h" : "f")).join("");
   assert.match(kinds, /^h+f+p+f+h+$/);
   assert.ok(line.find((q) => q.id < 0)!.x < banner);
-  assert.ok(Math.max(...line.map((q) => Math.abs(q.y))) < 0.015 * WIDE, "nobody walks beside the road");
-  assert.ok(line[0]!.x - line.at(-1)!.x < 0.36 * WIDE);
-  // One pace: whoever walks at all in the middle of the march goes as fast as the banner.
+  assert.ok(Math.max(...line.map((q) => Math.abs(q.y))) < 0.02 * WIDE, "nobody walks beside the road");
+  // It is short against its way, so that it arrives with its banner: from the first to the last a sixth of the picture.
+  for (const t of [16, 20]) assert.ok(momentOf(s, t).marks[0]!.x - Math.min(...men(s, t).map((q) => q.x)) < 0.17 * WIDE, `the end of the line at ${t}`);
+  // One pace: whoever walks at all in the middle of the march goes as fast as the banner, or a little faster to catch up with it.
   const next = new Map(men(s, 16.5).map((q) => [q.id, q]));
   const v = momentOf(s, 16.5).marks[0]!.x - banner;
-  for (const q of line) assert.ok(Math.abs(next.get(q.id)!.x - q.x - v) < 0.05 * v, `${q.id}`);
+  const paces = line.map((q) => (next.get(q.id)!.x - q.x) / v);
+  assert.ok(Math.min(...paces) > 0.95 && Math.max(...paces) < 1.5 && Math.max(...paces) - Math.min(...paces) < 0.05, `${Math.min(...paces)} to ${Math.max(...paces)}`);
   // The head sets off before the end, and comes in before it.
   const gone = (t: number, id: number) => { const [a, b] = [men(s, 0), men(s, t)].map((l) => l.find((q) => q.id === id)!); return Math.hypot(a!.x - b!.x, a!.y - b!.y); };
-  const [van, rear] = [gone(9, line[8]!.id), gone(9, line.at(-1)!.id)];
-  assert.ok(van > 0.02 * WIDE && rear < 0.5 * van, `${van} and ${rear}`);
+  const [van, rear] = [gone(7, line[8]!.id), gone(7, line.at(-1)!.id)];
+  assert.ok(van > 0.02 * WIDE && rear < 0.8 * van, `${van} and ${rear}`);
 });
 
 test("A column: the places of the lost stay empty until it sets off, then the line closes up; a camp stands in plots", () => {
@@ -206,7 +208,7 @@ test("A column: the places of the lost stay empty until it sets off, then the li
   const [a, b] = [men(s, 1), men(s, 4.4)];
   for (const q of b) assert.ok(Math.hypot(q.x - a.find((p) => p.id === q.id)!.x, q.y - a.find((p) => p.id === q.id)!.y) < 1, "nobody moves up in the camp");
   const line = men(s, 22).filter((q) => !q.pack).map((q) => q.x).sort((p, q) => q - p);
-  assert.equal(line.length, 104);
+  assert.equal(line.length, 52);
   assert.ok(Math.max(...line.map((x, i) => (i ? line[i - 1]! - x : 0)).slice(1)) < 0.06 * WIDE, "no hole in the line");
   const near = a.map((p) => Math.min(...a.filter((q) => q !== p).map((q) => Math.hypot(p.x - q.x, p.y - q.y))));
   assert.ok(Math.min(...near) > 0.5 * style.campaign.men.gap * WIDE, "nobody stands in another");

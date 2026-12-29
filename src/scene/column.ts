@@ -35,8 +35,8 @@ export interface Quarter {
 }
 
 const g = style.campaign.men.gap;
-/** The longest a column gets: a larger army goes broader, so that it stays on the picture. */
-const LONG = 0.3;
+/** The longest a column gets: a larger army goes broader, so that it is short against its march. */
+const LONG = 0.1;
 const GAP = 1.6 * g;
 const EACH = { f: [g, 1.15 * g], h: [1.5 * g, 2.1 * g], p: [1.5 * g, 2.1 * g] } as const;
 const R = (i: number, j: number) => {
