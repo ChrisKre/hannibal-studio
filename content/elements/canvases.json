@@ -1,5 +1,5 @@
 {
- "code": "d089db9dddb3779c",
+ "code": "73e6a158341e9f44",
  "elements": {
   "arrow.move": {
    "version": 1,
@@ -184,32 +184,32 @@
   "realm.ally": {
    "version": 2,
    "pictures": {
-    "far": "7eb3be5eda231ea1401df619657df1676864b12a546f05135c78fced23a1af4d",
+    "far": "19eef5c395463468b9601076f131f5c2e7f56fbf6be5bfbba89a1ba3bc52b874",
     "middle": "1f46875e7ce408cdd6b1946282fd3619fc7653c24e678ffb089943f77ba5cefc",
-    "close": "599778fe763638e34cb4b029c266a8fa62b4ea21c315a61ad73cbf38bf4842e8"
+    "close": "27749a9efa9d3f4405939e562d7c2874855becc09b788d5c47e6ed1397c4731c"
    },
-   "hash": "04fca643c7c59a3c",
-   "drawn": "2026-12-28T19:23:46.609Z"
+   "hash": "81b8d72374f9f6f7",
+   "drawn": "2026-12-29T10:31:47.101Z"
   },
   "realm.plate": {
    "version": 2,
    "pictures": {
-    "far": "7eb3be5eda231ea1401df619657df1676864b12a546f05135c78fced23a1af4d",
+    "far": "19eef5c395463468b9601076f131f5c2e7f56fbf6be5bfbba89a1ba3bc52b874",
     "middle": "1f46875e7ce408cdd6b1946282fd3619fc7653c24e678ffb089943f77ba5cefc",
     "close": "c8f8aba56d8b79ba9fb9d1608562c1f52438967e9ed3c671e5fab1c0567f6608"
    },
-   "hash": "9256844c11a9194c",
-   "drawn": "2026-12-28T19:23:46.609Z"
+   "hash": "ad25576e7ac5448f",
+   "drawn": "2026-12-29T10:31:47.101Z"
   },
   "realm.spotlight": {
    "version": 2,
    "pictures": {
-    "far": "3b12620a573e9184a5e8ef5c0a084c5db58d5ba511f47b1708c931663c9f1202",
-    "middle": "b9a52717a1f4bf9506866546ac774e729d9da4c44efffeb7eebff2e378bdbe9f",
+    "far": "ecbd3066df90517c231f561cc3dec1bc7ea8446021f36986c5505a887c39d100",
+    "middle": "fc2e19f30e0fc90040d12907d1f4817fdfe3cc6b042c1ef00d33a507ffde9479",
     "close": "75d3400935e94f1bc40e1dddacd54b6bf2efee158f3c852061498b9bf4206ce0"
    },
-   "hash": "f85fc4425aaa5dd9",
-   "drawn": "2026-12-28T19:23:46.609Z"
+   "hash": "aae1cfce7ea91206",
+   "drawn": "2026-12-29T10:31:47.101Z"
   },
   "ship": {
    "version": 1,
