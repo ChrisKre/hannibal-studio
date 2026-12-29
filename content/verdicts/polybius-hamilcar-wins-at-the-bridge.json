@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-hamilcar-wins-at-the-bridge",
+  "hash": "a08513c03b83b4b054ac072698107c53af12961365fe570f16bec457cf7db5b6",
+  "verdict": "supported",
+  "reason": "Polybius 1.76 gives both force sizes, the turn mistaken for retreat, the disorderly rush, the panic, the trampling and both casualty figures.",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}

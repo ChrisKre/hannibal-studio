@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says the mercenaries would not have Hamilcar Barca as arbiter: they blamed him most for their position, because he never came to them as an envoy and was believed to have laid down his command of his own will; they chose Gesco",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-68",
+      "words": "Now they were displeased with Hamilcar Barcas"
+    },
+    {
+      "source": "polybius-shuckburgh-1-68",
+      "words": "they thought that their present unfavourable position was attributable chiefly to him"
+    },
+    {
+      "source": "polybius-shuckburgh-1-68",
+      "words": "he never came to them as an ambassador, and had, as was believed, voluntarily resigned his command"
+    },
+    {
+      "source": "polybius-shuckburgh-1-68",
+      "words": "they referred the dispute to the arbitration of the latter"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "Hamilcar's own soldiers from Sicily are angry with him",
+  "status": "compared",
+  "compared": {
+    "hash": "4963ef582a8d363d6e1632eeb37b092b32fbeffe2a5b1de971e9987a24a1318d"
+  }
+}

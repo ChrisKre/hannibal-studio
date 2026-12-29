@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Carthage sent the mercenaries with all their baggage to the town of Sicca, against their will; with nothing to do there, some began to reckon up their pay to their own advantage and came to many times what was really due",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "to withdraw with all their men to a certain town called Sicca"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "they forced them to take their baggage with them: but it was sorely against the will of the men"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "For lack of something better to do, some of them began calculating, always to their own advantage"
+    },
+    {
+      "source": "polybius-shuckburgh-1-66",
+      "words": "making out the total to be many times more than was really due"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "Soldiers with nothing to do begin to count what they are owed",
+  "status": "compared",
+  "compared": {
+    "hash": "363d6c27f8b1c547268890c1ed6477c5e53744b0c5389cbd85b7a95c01c036f6"
+  }
+}

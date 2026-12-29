@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says the rebels held the hills and the one bridge over the river Macaras; Hamilcar had noticed that when the wind stood a certain way the river mouth silted up and could be crossed, told nobody of his plan, and led his army over by night",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-75",
+      "words": "of these hills Mathōs had occupied all the available points"
+    },
+    {
+      "source": "polybius-shuckburgh-1-75",
+      "words": "is only crossed by one bridge"
+    },
+    {
+      "source": "polybius-shuckburgh-1-75",
+      "words": "its mouth got silted up in certain positions of the wind"
+    },
+    {
+      "source": "polybius-shuckburgh-1-75",
+      "words": "without telling any one what he was going to do"
+    },
+    {
+      "source": "polybius-shuckburgh-1-75",
+      "words": "he started under cover of night; and by daybreak had, without being observed by any one, got his army across this place"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Hamilcar waits for the wind, and then walks through a river mouth",
+  "status": "compared",
+  "compared": {
+    "hash": "ef601c9e3cd84f2af5fcdd702a84c56ef8882dee6b5f721ca132e92800676413"
+  }
+}

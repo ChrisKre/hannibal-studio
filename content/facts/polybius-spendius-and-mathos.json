@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says two men broke up the settlement while Gesco was paying the troops: Spendius, a runaway Roman slave from Campania who feared to be given back to his master and tortured to death, and Mathos, a free Libyan who feared punishment for his part in the unrest; the army made them its commanders",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "a certain Campanian in the army, a runaway Roman slave named Spendius"
+    },
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "Alarmed lest his master should recover possession of him, and he should be put to death with torture"
+    },
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "a Libyan called Mathōs, who was not a slave but free"
+    },
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "being in terror of punishment for the past"
+    },
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "they accordingly appointed Mathōs and Spendius as their commanders"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "A runaway slave and a Libyan have the most to fear from peace",
+  "status": "compared",
+  "compared": {
+    "hash": "6cfb71640a9a95cb59f092d41cef8ba29a9ce4fdba2d0e4f4bb5e967c630e28e"
+  }
+}

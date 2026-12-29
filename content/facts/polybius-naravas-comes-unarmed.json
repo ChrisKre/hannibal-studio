@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Hamilcar was shut in on a plain between three enemy camps when Naravas, a Numidian of high rank, left his horse and javelins with his men and came unarmed into his camp to offer friendship; Hamilcar swore to give him his daughter if he stayed loyal to Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-77",
+      "words": "a Libyan encampment right on their front, another of Numidians on their rear, and that of Spendius on their flank"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "a certain Narávas, a Numidian of high rank"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "committed his horse and javelins to the care of his guards, and boldly came into the camp unarmed"
+    },
+    {
+      "source": "polybius-shuckburgh-1-78",
+      "words": "promised also with an oath that he would give him his daughter in marriage if he kept faith with Carthage to the end"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Hamilcar is surrounded, and a young Numidian walks in unarmed",
+  "status": "compared",
+  "compared": {
+    "hash": "836320b7d0ef6627850a848f5a7e4558163499e3f7a1a1f9620251d93ac1a180"
+  }
+}

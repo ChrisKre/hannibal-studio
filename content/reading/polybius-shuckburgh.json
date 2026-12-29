@@ -1783,6 +1783,235 @@
       ],
       "covered": [],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.65": {
+      "date": "2026-12-29",
+      "hash": "01a56bea405222a25f1f0a413868a8fc9ed27d6a32eb39443759a797e8c8c52f",
+      "facts": [
+        "polybius-truceless-war"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.66": {
+      "date": "2026-12-29",
+      "hash": "f3a6949a6a37ee3a4abe5c9dfcc1b1f40f4b29da0a1f59a41b60600229c230a8",
+      "facts": [
+        "polybius-gesco-ships-them-in-parts",
+        "polybius-sicca-and-the-sums"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.67": {
+      "date": "2026-12-29",
+      "hash": "b71defb616482744bf915c8aecd5df3ca86a75b7b6ea64142bf32e68d5b9b65a",
+      "facts": [
+        "polybius-hanno-asks-for-a-discount"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.68": {
+      "date": "2026-12-29",
+      "hash": "a2f9e762df8e26eae213441397f885dce051a64aeb145822ccdfe3c094aace21",
+      "facts": [
+        "polybius-mercenaries-blame-hamilcar"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.69": {
+      "date": "2026-12-29",
+      "hash": "3481a57a73f8ecc19fc07c4564fbc6da7091b3053b005b351aa7cca81916c027",
+      "facts": [
+        "polybius-spendius-and-mathos",
+        "polybius-the-word-throw"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.70": {
+      "date": "2026-12-29",
+      "hash": "e50093bebad589ae7ca10726ec368c3e71a09503fc246232189131be6fcc56da",
+      "facts": [
+        "polybius-carthage-cut-off",
+        "polybius-gesco-in-chains",
+        "polybius-libya-rises"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.71": {
+      "date": "2026-12-29",
+      "hash": "bd9a371832de5cab44aeb0a7e20ca98e9c3d728fb366ea8c780a496e18d819e4",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.72": {
+      "date": "2026-12-29",
+      "hash": "ba59867e4d60d0adc557c6ed290bc985c44328b587f8361ba42d83b691f8fedd",
+      "facts": [
+        "polybius-libya-rises"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.73": {
+      "date": "2026-12-29",
+      "hash": "2cf5e1b3ec2fe92ed6c1b319a7032358ac59456274305bd628ed1c96a13220b7",
+      "facts": [
+        "polybius-carthage-cut-off"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.74": {
+      "date": "2026-12-29",
+      "hash": "8e4dcdd1e2f93efef616732c86a46bd00d5716c04397d1518c9dfb0ee00405db",
+      "facts": [
+        "polybius-hanno-celebrates-too-early"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.75": {
+      "date": "2026-12-29",
+      "hash": "3a9ee6b85319bb130f8737823f63294cfaaa965279f557d489ae95fa5b31983e",
+      "facts": [
+        "polybius-hamilcar-through-the-river-mouth"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.76": {
+      "date": "2026-12-29",
+      "hash": "02ee65446c1ae4a9fcc9d89947cde54b6ff1bea8df9bdedd098298ff1c4d5281",
+      "facts": [
+        "polybius-hamilcar-wins-at-the-bridge"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.77": {
+      "date": "2026-12-29",
+      "hash": "a430a770de9a0f5f50869a2563a8f29b48fd3568ce6ddc7ab19d0b56c1a232a2",
+      "facts": [
+        "polybius-naravas-comes-unarmed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.78": {
+      "date": "2026-12-29",
+      "hash": "e040d31ba93c237908a62cba8892e69a73c69b69cbca9325e6e9988ffa8acb8e",
+      "facts": [
+        "polybius-hamilcar-lets-prisoners-go",
+        "polybius-naravas-comes-unarmed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.79": {
+      "date": "2026-12-29",
+      "hash": "ff7c30ab827dd3c5cf769d8d0c147d8257e637552ec077d8f4625651e9d86072",
+      "facts": [
+        "polybius-mercy-frightens-the-leaders",
+        "polybius-sardinia-lost-to-its-garrison"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.80": {
+      "date": "2026-12-29",
+      "hash": "865f275a31eef202d89342d600fb48b6381ce1ba32f6659ffbb4ee287e95c4db",
+      "facts": [
+        "polybius-gesco-killed",
+        "polybius-mercy-frightens-the-leaders"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.81": {
+      "date": "2026-12-29",
+      "hash": "136758cc4c8f1904c4793a0b35953e69d8526b2be9e2b9039e0537181d72de77",
+      "facts": [
+        "polybius-gesco-killed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.82": {
+      "date": "2026-12-29",
+      "hash": "e7c08760492bbd9a3050afc0148068de761f0076c424b23bd45a8fc41ca3d85c",
+      "facts": [
+        "polybius-army-chooses-hamilcar",
+        "polybius-gesco-killed",
+        "polybius-utica-and-hippo-turn"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.83": {
+      "date": "2026-12-29",
+      "hash": "913d249407c9fceb5e252b7fe49ae7ea6d72e45fa250a1638013f501b69a9914",
+      "facts": [
+        "polybius-hiero-and-rome-help-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.84": {
+      "date": "2026-12-29",
+      "hash": "75ca870e13b9358bb92c857eb386b08a4df8fb8581216047447075fcfe87cab3",
+      "facts": [
+        "polybius-hamilcar-starves-them-out"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.85": {
+      "date": "2026-12-29",
+      "hash": "765404ac4fa6331019a77afa54d48722d657c6657d48523f4b9901350ffd1775",
+      "facts": [
+        "polybius-ten-men-at-the-saw"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.86": {
+      "date": "2026-12-29",
+      "hash": "f55057c2d97e1aa6210330b2436a0e39d9533edc397911c70e3e5441109c23b3",
+      "facts": [
+        "polybius-two-on-one-cross"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.87": {
+      "date": "2026-12-29",
+      "hash": "57074284c8f53ab60d3177c086cdd5d27ec2fb62d5c9337af9400b43a70d431d",
+      "facts": [
+        "polybius-hamilcar-and-hanno-reconciled"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "1.88": {
+      "date": "2026-12-29",
+      "hash": "259b919c2bed88c5c927c9a24e041b7087cf0fbf8db1567e25941128db7fcd7a",
+      "facts": [
+        "polybius-hamilcar-and-hanno-reconciled",
+        "polybius-most-cruel-war"
+      ],
+      "covered": [
+        "africa-inland-edge-open",
+        "carthage-masters-libya-again",
+        "sardinia-given-up",
+        "utica-and-hippo-reduced"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

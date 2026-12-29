@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Carthage's mercenaries in Sardinia also mutinied and killed their commander; the troops sent against them went over to the mutineers, who crucified their general Hanno; later the islanders drove the mutineers out to Italy, and this was how Carthage lost Sardinia",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "the mercenaries who were in garrison in Sardinia, inspired by their example, attacked the Carthaginians in the island"
+    },
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "the men deserted to the mutineers; who then seized Hanno and crucified him"
+    },
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "until they quarrelled with the natives and were driven by them into Italy"
+    },
+    {
+      "source": "polybius-shuckburgh-1-79",
+      "words": "This was the way in which Carthage lost Sardinia"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Carthage loses Sardinia to its own garrison",
+  "status": "compared",
+  "compared": {
+    "hash": "c380da8ba57492bf8416a5a96187261f13861eedbb27418216a39a829c56b429"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "sardinia-garrison-mutinies",
+  "hash": "ee4c954474253b9b66748a71eae12612297f211731785d6792e794fb1da81096",
+  "verdict": "supported",
+  "reason": "Polybius 1.79 places the garrison's mutiny in Sardinia, no listed person needs to be there, and nothing contradicts the guessed year.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

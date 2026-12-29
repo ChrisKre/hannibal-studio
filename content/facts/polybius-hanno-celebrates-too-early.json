@@ -1,0 +1,36 @@
+{
+  "claim": "Polybius says Hanno's elephants broke into the rebels' camp before Utica and drove them out; he took the war for won and went into the town to look after his comfort, while the rebels, trained under Hamilcar to fall back and attack again, returned, killed many men and took the baggage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "The elephants forced their way into the camp, and the enemy, unable to withstand their weight and the fury of their attack, entirely evacuated the position"
+    },
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "imagined that he had already put an end to the war and had gained a complete victory"
+    },
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "went inside the town and occupied himself with his own personal comfort"
+    },
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "had been trained in the daring tactics of Barcas, and accustomed from their experience in the Sicilian warfare to retreat and return again to the attack"
+    },
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "killed a large number of the men"
+    },
+    {
+      "source": "polybius-shuckburgh-1-74",
+      "words": "possessed themselves of all the baggage"
+    }
+  ],
+  "when": "about 240 BC",
+  "hook": "Hanno takes the enemy camp and rests too soon",
+  "status": "compared",
+  "compared": {
+    "hash": "b1805be87ab493e65bacc969227d3f6625a2af1fe99459c599a3858e589ecd2a"
+  }
+}

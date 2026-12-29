@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Hamilcar called Hanno to join him, but the two generals quarrelled so bitterly that they missed their chances; Carthage ordered one of them to go and let the army decide which, and it was Hanno who was recalled",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "Hamilcar summoned Hanno to join him"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "quarrelled so bitterly with each other, that they not only omitted to take advantage of chances against the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "one of the generals was to retire, the other to remain, and that the army itself was to decide which of them it should be"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "recalled in accordance with the sentence of the army"
+    }
+  ],
+  "when": "about 239 BC",
+  "hook": "Two generals quarrel, and the soldiers choose between them",
+  "status": "compared",
+  "compared": {
+    "hash": "62f7b8f0d621ef5d4332c33a720c25588b75f864607ffae438eb8ef3dc42d72a"
+  }
+}
