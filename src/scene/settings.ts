@@ -40,5 +40,7 @@ export const CITIES = series.cities as readonly City[];
 /** The cities the map over time always names. */
 export const CAPITALS: readonly string[] = CITIES.filter((c) => c.rank === 1).map((c) => c.id);
 export const CITY_IDS: readonly string[] = CITIES.map((c) => c.id);
+/** The series' names in German, by id, for who reads the editor and the map over time. */
+export const GERMAN = series.german as Record<"sides" | "whose" | "people" | "pieces" | "on_the_map", Record<string, string>>;
 /** The series' name on the intro, the end screen and the studio's page. */
 export const TITLE: string = series.title;
