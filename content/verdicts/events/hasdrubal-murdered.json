@@ -1,0 +1,8 @@
+{
+  "event": "hasdrubal-murdered",
+  "hash": "a6c4e9a450270736f3b21ee01c92d63ba6a51c4bddf483445d1c2642478beb18",
+  "verdict": "supported",
+  "reason": "Livy 21.2.6 and Polybius 2.36 tell the killing, and Hoyos c6.7 places it in autumn 221, inside the guessed date.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

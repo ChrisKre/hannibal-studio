@@ -1,8 +1,8 @@
 {
   "event": "oath-at-the-altar-237",
-  "hash": "784633e409788ee5d4482ab57205c5e320bfccd1d420dd7dc9a460627c380515",
+  "hash": "869b1ac9e684205871d2920a6ec154500e00425c50217d73ade98153a8e57578",
   "verdict": "supported",
-  "reason": "Polybius 3.11 gives the age of nine and the oath at the altar, and Livy 21.1 [4] says \"about nine\" and places it after the African war, before the crossing to Spain; nothing contradicts the guessed 238-237.",
+  "reason": "Polybius 3.11 and Livy 21.1 [4] give the oath at the altar at nine (Livy: about nine) before the crossing to Spain; the guessed 238-237 is not contradicted.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

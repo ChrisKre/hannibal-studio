@@ -1,0 +1,17 @@
+{
+  "claim": "Hoyos follows Diodorus on Hamilcar's death: at the siege of a town called Helice the king of the Orissi came as a friend and attacked; Hamilcar sent his sons Hannibal and Hasdrubal away by one road, drew the pursuers after him on another and perished when he rode into a swollen river",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.7"
+    }
+  ],
+  "hook": "Hamilcar draws the enemy away from his sons and rides into the river",
+  "status": "compared",
+  "disputed_by": [
+    "hamilcars-death-disputed"
+  ],
+  "compared": {
+    "hash": "82547ae5c1221e414e2b74e24bfeaaaefd5466aea1b109e1190e067be7b9d099"
+  }
+}

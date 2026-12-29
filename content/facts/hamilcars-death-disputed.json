@@ -1,0 +1,21 @@
+{
+  "claim": "The stories of Hamilcar's death differ: Polybius has him fall in battle, fighting recklessly; Diodorus, as Hoyos reports him, has him drown in a river after a treacherous attack; Hoyos does not believe the later tale of burning wagons drawn by oxen",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "he lost his life in a battle against the most warlike and powerful tribes"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.7"
+    }
+  ],
+  "hook": "In battle or in a river? How Hamilcar died is told in different ways",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-hamilcar-drowns-saving-his-sons"
+  ],
+  "compared": {
+    "hash": "7434d2bd2d67c2769a5736fc8a45afde66588f1c7e4e2982fcac3c588c5a3ff1"
+  }
+}

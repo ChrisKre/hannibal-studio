@@ -1,0 +1,14 @@
+{
+  "claim": "Hoyos, from Diodorus, says Hamilcar first met a coalition of Iberians and Tartessians together with the Celtic chief Istolatius and his brother; he beat them, both chiefs fell, and he took three thousand of the defeated into his own army",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c5.2"
+    }
+  ],
+  "hook": "Hamilcar beats an army, and three thousand of the beaten join his own",
+  "status": "compared",
+  "compared": {
+    "hash": "14bf7d7ba803652d4d96e8efddcf9e89c80ac387a3a1258d0f26edc7a6789014"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "event": "hamilcar-dies",
+  "hash": "b4f7624ac696ee7a0a6960b0c54fdfd9be13f40c3ef8e5cb14e478397b2258e8",
+  "verdict": "supported",
+  "reason": "Polybius 2.1.6-8 has Hamilcar, father of Hannibal, die in Iberia, so the title holds; the 229-228 BC date is marked guessed, and nothing contradicts it, since Hoyos c5.7 puts the death in the winter spanning those two years.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

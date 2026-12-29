@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says Hamilcar crossed to Iberia at the Pillars of Hercules with an army and with his son Hannibal, then nine years old",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "despatched it under the command of Hamilcar to Iberia"
+    },
+    {
+      "source": "polybius-shuckburgh-2-1",
+      "words": "with his son Hannibal, then nine years old, crossing by the Pillars of Hercules"
+    }
+  ],
+  "hook": "A nine-year-old goes with the army to Spain",
+  "status": "compared",
+  "compared": {
+    "hash": "98826db107714703b3df928f2c266c3fe339f9ed7e0869da24856ab550bdbe83"
+  }
+}

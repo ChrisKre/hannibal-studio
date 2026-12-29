@@ -1,0 +1,26 @@
+{
+  "title": "The young Hannibal joins Hasdrubal's army",
+  "facts": [
+    "livy-hanno-against-the-young-hannibal",
+    "livy-hamilcar-given-back",
+    "livy-hannibal-the-soldier",
+    "livy-hannibals-vices-doubted"
+  ],
+  "who": [
+    "hannibal",
+    "hasdrubal-the-fair"
+  ],
+  "when": {
+    "date": {
+      "from": "228",
+      "to": "224",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hamilcar-dies"
+  ],
+  "before": [
+    "hasdrubal-murdered"
+  ]
+}

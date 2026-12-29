@@ -1,0 +1,8 @@
+{
+  "fact": "livy-hamilcar-given-back",
+  "hash": "174a0a420f37284e0ecbbb58b47d26701408448e0f0b634e7ce6f1f0608a5787",
+  "verdict": "supported",
+  "reason": "Livy 21.4 [1]-[2] says this of the old soldiers on Hannibal's arrival in Spain, including the vigour in the face and the force in the eyes.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

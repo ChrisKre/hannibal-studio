@@ -12,7 +12,11 @@
     "sardinia-ceded",
     "oath-at-the-altar-237",
     "hamilcar-in-iberia",
+    "hamilcar-dies",
+    "hasdrubal-commands-in-spain",
+    "hannibal-joins-the-army",
     "ebro-treaty",
+    "hasdrubal-murdered",
     "army-elects-hannibal-221"
   ],
   "threads": [
@@ -41,7 +45,7 @@
     }
   ],
   "gaps": [
-    "The First Punic War and Hasdrubal's death: no facts yet (the peace of 241, peace-of-241, has facts but lies before the span: see the Propose pull request of 9 Dec)"
+    "The First Punic War: no facts yet (the peace of 241, peace-of-241, has facts but lies before the span: see the Propose pull request of 9 Dec)"
   ],
   "seen": {
     "outline": [
@@ -50,15 +54,41 @@
       "ebro-treaty-polybius",
       "goldsworthy-ebro-no-great-restriction",
       "hamilcar-made-iberians-subjects",
+      "hamilcars-death-disputed",
+      "hasdrubals-murder-told-two-ways",
+      "hoyos-acra-leuce",
       "hoyos-both-gained-from-the-ebro",
       "hoyos-corsica-not-ceded-in-241",
       "hoyos-ebro-accord-and-the-gauls",
+      "hoyos-hamilcar-died-in-winter",
+      "hoyos-hamilcar-drowns-saving-his-sons",
+      "hoyos-hamilcar-embassy-a-tale",
+      "hoyos-hamilcar-indortes",
+      "hoyos-hamilcar-istolatius",
+      "hoyos-hannibals-spanish-wife",
+      "hoyos-hasdrubal-avenges-hamilcar",
+      "hoyos-hasdrubal-dies-autumn-221",
+      "hoyos-hasdrubal-marries-a-kings-daughter",
+      "hoyos-new-carthage-founded",
       "hoyos-no-barcid-war-plan",
+      "hoyos-sosylus-teaches-greek",
       "hoyos-theveste-and-hinterland",
       "livy-ebro-treaty-saguntum-free",
+      "livy-hamilcar-galled-by-sicily-and-sardinia",
+      "livy-hamilcar-given-back",
+      "livy-hamilcar-would-have-gone-to-italy",
+      "livy-hannibal-first-day-of-command",
+      "livy-hannibal-the-soldier",
+      "livy-hannibals-vices-doubted",
+      "livy-hanno-against-the-young-hannibal",
+      "livy-hasdrubal-murdered",
+      "livy-hasdrubal-wins-by-friendship",
       "livy-oath-story",
       "oath-at-the-altar",
+      "polybius-hamilcar-crosses-with-his-son",
+      "polybius-hamilcar-dies-fighting",
       "polybius-hamilcar-inspired-hatred",
+      "polybius-new-carthage-worries-rome",
       "sardinia-given-up"
     ]
   }

@@ -1,0 +1,23 @@
+{
+  "claim": "Livy has Hanno, leader of the other party at Carthage, speak in the senate against sending the young Hannibal to Hasdrubal in Spain: he should stay at home and learn to live under laws and magistrates on equal terms, lest this small fire one day start a great blaze; the majority sent him",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-3",
+      "words": "Hanno , alterius factionis princeps"
+    },
+    {
+      "source": "livy-latin-21-3",
+      "words": "ego istum iuvenem domi tenendum, sub legibus sub magistratibus docendum vivere aequo iure cum ceteris censeo, ne quandoque parvus hic ignis incendium ingens exsuscitet"
+    },
+    {
+      "source": "livy-latin-21-4",
+      "words": "maior pars meliorem vicit. missus Hannibal in Hispaniam"
+    }
+  ],
+  "hook": "Keep the boy at home, warns Hanno: a small fire can grow",
+  "status": "compared",
+  "compared": {
+    "hash": "6545179096291c8b2968a03bce7b4342fcb4b3979edcd65aa640c87d2f7d0107"
+  }
+}

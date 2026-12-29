@@ -8,6 +8,7 @@
   },
   "question": "Warum beginnt ein Krieg zwischen Rom und Karthago mit einer Belagerung in Spanien?",
   "events": [
+    "hannibal-subdues-the-interior",
     "roman-envoys-at-new-carthage",
     "aemilius-sent-to-illyria",
     "saguntum-siege",
@@ -35,6 +36,7 @@
   ],
   "seen": {
     "outline": [
+      "carthage-held-most-of-iberia",
       "goldsworthy-carthage-had-always-backed-down",
       "goldsworthy-saguntum-far-south-of-the-ebro",
       "goldsworthy-second-embassy-rejected",
@@ -51,6 +53,7 @@
       "hoyos-siege-not-his-best",
       "hoyos-two-demands-not-to-provoke",
       "livy-150000-at-saguntum",
+      "livy-all-south-of-ebro-punic",
       "livy-alorcus-brings-terms",
       "livy-doubts-the-eighth-month",
       "livy-falarica",
@@ -59,6 +62,7 @@
       "livy-hannibal-turns-envoys-away",
       "livy-hannibal-wounded-at-saguntum",
       "livy-hanno-warns-carthage",
+      "livy-olcades-in-reach-not-rule",
       "livy-saguntines-drive-them-back",
       "livy-saguntum-grows-smaller",
       "livy-saguntum-rich-city",
@@ -66,8 +70,10 @@
       "livy-three-towers-fall",
       "livy-tower-and-pickaxes",
       "new-carthage-the-capital",
+      "polybius-battle-on-the-tagus",
       "polybius-hannibal-digs-with-his-men",
       "polybius-hannibal-spared-saguntum-at-first",
+      "polybius-hannibal-takes-althaea",
       "polybius-hannibals-reasons-for-saguntum",
       "polybius-rome-looks-to-illyria",
       "polybius-saguntum-booty",
