@@ -207,9 +207,9 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 
 | Look | What it is | Name |
 |---|---|---|
-| **Carved stone** | Grey tuff with red letters. **The default: every film uses it unless another look is kept for it** ([decided](../../decisions.md#the-campaign-map)) | `stone` |
+| **Medieval book** | Parchment, red titles, a gold first letter. **The default: every film uses it unless another look is kept for it** ([decided](../../decisions.md#the-campaign-map)) | `book` |
+| Carved stone | Grey tuff with red letters; the default for an hour on 29 December | `stone` |
 | Studio | Dark plates with a bronze line, as the captions; the default until 29 December | `studio` |
-| Medieval book | Parchment, red titles, a gold first letter; a favourite of the owner | `book` |
 | Stone and book | Facts on stone, words and sources in the book | `stone-and-book` |
 | Bronze | A bronze tablet with light letters | `bronze` |
 | Papyrus | Frayed reed paper, red titles | `papyrus` |

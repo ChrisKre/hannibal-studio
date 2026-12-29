@@ -97,7 +97,7 @@
       "letter": { "colour": "#f4e6c0", "width": 4, "dash": 0, "room": 13, "size": 58, "papyrus": ["#f3e3b4", "#e2c98c", "#b8965a"], "fibre": "rgba(110, 78, 34, 0.4)", "edge": "#6d4c22", "cord": "#5a2f1a", "seal": "#96261a" },
       "plan": { "colour": "#ffb52e", "width": 5.5, "dash": 19, "room": 13, "head": 25 }
     },
-    "style": "stone",
+    "style": "book",
     "fonts": {
       "Marcellus": { "file": "Marcellus.ttf", "weight": "400" },
       "Marcellus SC": { "file": "MarcellusSC.ttf", "weight": "400" },
