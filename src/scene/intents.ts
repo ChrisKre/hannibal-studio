@@ -38,6 +38,8 @@ export interface Intent {
   dies?: number[];
   /** Cross: how many times over the water, back and forth (1 unless said); the first time from `via`'s first place to its last. */
   trips?: number;
+  /** Cross: how troops go over where no boat or raft of the scene carries them (they swim, they wade a ford). Without it the ground check refuses men on the water beside the boats. */
+  how?: string;
   /** Props with a bow (boats, rafts, ships, horses): the way they point on the first leg, degrees from north towards east; the way back is turned round. */
   facing?: number;
   /** Fades to `alpha` (1 unless said) over this many seconds from `from`; 0 is a cut. A group seen for the first time fades in over 0.8 s unless said. */

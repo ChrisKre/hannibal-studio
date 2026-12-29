@@ -35,11 +35,11 @@ Give every batch a `note` saying which beat it is for, and use `--dry` first whe
 
 ## 3. Check until it is ready
 
-After every batch, read what it reports (pace, and ground where the stage is built), then fix it with the next batch, or `undo` and try again.
+After every batch, read what it reports (pace, and who stands where nobody can stand), then fix it with the next batch, or `undo` and try again.
 
 - `npm run studio -- still SCENE S…` at each card's `still`. Compare it with the card. A difference from the approved brief goes back to the owner as a new brief version, never silently into the scene.
 - `npm run studio -- clip SCENE FROM TO` around every fast move and every fight. Look at its frames.
-- `npm run studio -- ready SCENE` is the gate. **Ask the owner only when it says "ready for the owner"**: the check, pace, ground (on the built stage) and one empire in one colour all hold. Where the stage cannot be built (the cloud), say plainly that ground was not checked.
+- `npm run studio -- ready SCENE` is the gate. **Ask the owner only when it says "ready for the owner"**: the check, pace, ground (every man, block and boat) and one empire in one colour all hold. Ground needs no built stage. Write `afloat`, `stands` or `how` only where the story has it so, never to silence the check.
 
 ## 4. Hand over
 

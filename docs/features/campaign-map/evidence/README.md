@@ -55,3 +55,5 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/web/blo
 `sign-styles.jpg` (29 December): the same scene at 140.7, 66.6, 29.5 and 194.6 s, cut out of the stills; from left to right `--signs stone`, `--signs book`, `--signs stone-and-book`.
 
 `more-sign-styles.jpg` (29 December): the same scene and seconds, one row a look: `bronze`, `papyrus`, `wax`, `floor`, `sides`, `lava`, `codex`, `night`.
+
+`where-armies-stand.jpg` (29 December): `npm run studio`, then `/?map=cannae-battle` in a window of 1720 by 1000, once before and once after the placing rule ([#631](https://github.com/ChrisKre/hannibal-studio/issues/631)). The rule itself: `node --test tests/placing.test.ts` (3 seconds).

@@ -11,6 +11,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { readStage } from "../map/ground-pack.ts";
 import { type RouteFile, type SceneFile, type Script, stageNamed } from "../scene/model.ts";
 import { applyOp, type Change, type Context, type Files, fileText, Locked, type Op, Refused, replay, type Who } from "./ops.ts";
 
@@ -61,8 +62,8 @@ export function projectContext(root: string): Context {
       return read<Script>(f);
     },
     stage: (id: string) => {
-      const f = join(root, "data", "cache", "map", id, "stage.json");
-      return existsSync(f) ? stageNamed(read(f)) : {};
+      const s = readStage(root, id);
+      return s ? stageNamed(s) : {};
     },
     route: (stage: string, id: string) => {
       const f = join(root, "data", "map", `${stage}.route.${id}.json`);

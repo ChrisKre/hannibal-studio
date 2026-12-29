@@ -26,7 +26,7 @@ import { cpus, tmpdir, totalmem } from "node:os";
 import { basename, join } from "node:path";
 import { once } from "node:events";
 import { cardsOf, type Card, type EpisodeLike, nextEpisode } from "../scene/cards.ts";
-import { lightArg, lightQuery, loadScene, needsThree, sceneSite } from "../scene/command.ts";
+import { lightArg, lightQuery, loadScene, needsRoom, needsThree, sceneSite } from "../scene/command.ts";
 import { shownSpans } from "../scene/shown.ts";
 import type { SceneFile } from "../scene/model.ts";
 import { body, CARD_FLAGS, CHROME_FLAGS, chromePath, serveSite } from "../map/stills.ts";
@@ -309,6 +309,10 @@ export async function film(root: string, args: string[]): Promise<number> {
     const chunks: Chunk[] = chunksOf(shots, fps, chunk, first, last);
     const used = new Set(chunks.map((c) => c.scene));
     for (const s of new Set(scenes.filter((_, i) => used.has(ids[i]!)).map((x) => x.stage))) if (!existsSync(join(root, "data", "cache", "map", s, "stage.json"))) throw new Error(`stage ${s} is not built. Run: npm run map -- build ${s}`);
+    for (const id of used) {
+      const spans = chunks.filter((c) => c.scene === id).map((c) => [c.first / fps, (c.first + c.count) / fps] as const);
+      needsRoom(root, id, loadScene(root, id), spans.flatMap(([a, b]) => Array.from({ length: Math.max(1, Math.ceil(b - a)) }, (_, i) => a + i)));
+    }
     // A film made of draft scenes says so on every frame (#15); the release check (#327) adds the facts.
     o.mark = scenes.some((s) => s.status === "draft") ? "DRAFT" : undefined;
     const tag = from !== undefined || to !== undefined ? `-${(first / fps).toFixed(1)}-${(last / fps).toFixed(1)}` : "";
