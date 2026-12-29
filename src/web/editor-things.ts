@@ -4,6 +4,7 @@
  */
 import { TOLD } from "../studio/names.ts";
 import type { SceneFile } from "../scene/model.ts";
+import { STATES_NOTHING, type SignKind } from "../kits/signs/index.ts";
 import type { Obj } from "../studio/inspect.ts";
 import type { Op } from "../studio/ops.ts";
 import { backing } from "../studio/evidence.ts";
@@ -43,7 +44,7 @@ export function mountThings(hooks: ThingHooks) {
   const carried = (box: HTMLElement, o: Obj, changed: Wording[]): Promise<Op[] | null> => {
     const raw = getThing(file(), o.target)!;
     const facts = [...new Set(changed.flatMap((w) => w.facts ?? o.facts))];
-    if ((raw.sign as string) === "question") return Promise.resolve([]);
+    if (STATES_NOTHING.includes(raw.sign as SignKind)) return Promise.resolve([]);
     return new Promise((done) => {
       const input = el("input", { type: "text", placeholder: "worauf er sich stützt, in einem Satz", style: "width:100%;margin-top:5px" });
       const finish = (v: Op[] | null) => done(v);

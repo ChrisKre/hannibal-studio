@@ -172,7 +172,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 |---|---|---|
 | **Where and when** | | |
 | Dive in and pull out | "Now it happens here", only [before a close stage](#the-camera-stands-still) | Partly: inside one map, not into a close stage |
-| Small map in the corner | Where this picture lies in the whole | No |
+| Small map in the corner | Where this picture lies in the whole | Yes, `inset` |
 | Name of a land | What this land is called | Yes |
 | Date plate | When we are, and that time jumps | Yes |
 | Stones for days | How long the way takes, a stone for each day | No |
