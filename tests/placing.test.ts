@@ -171,3 +171,13 @@ test("Small map of a stage: the same flags, names and high land as the built one
     assert.equal(from, (JSON.parse(readFileSync(`${data}.build.json`, "utf8")) as { outputs: Record<string, string> }).outputs["relief.bin"], `${id}: run npm run map -- build ${id}`);
   }
 });
+
+test("Placing: `afloat` carries an army only while its middle is out on the water; where it halts on land all its men are ashore", () => {
+  // The whole time is said to be afloat, as for a march over rivers: one second on land, one out at sea.
+  const at = (x: number, more: Partial<Group> = {}) => scene(1000, [army("h", [x, 0], { afloat: [{ from: "a", to: "a.end", why: "it passes over rivers" }], ...more })]);
+  const land = at(-15000);
+  assert.deepEqual(men(land, coast).filter((q) => coast.shore(q.x, q.y) <= 0), []);
+  assert.ok(men(at(200000), coast).every((q) => coast.shore(q.x, q.y) < 0), "out at sea they are carried");
+  const g = { drawn: drawn((x) => x > 0), on: coast };
+  assert.deepEqual([standFaults(land, g), standFaults(at(200000), g)], [[], []]);
+});

@@ -12,6 +12,7 @@ import { raised, between, cellAt, CLOSE, type Footing, HIGH, MAP_CELL, shoreOf }
 import { type Block, meets, mayStand, type Plan, planAt, sizeAt, standingCities } from "./blocks.ts";
 import { drawnGround, type DrawnGround, groundFrom, groundProblems, groundSpans, waterAt } from "./ground-check.ts";
 import { type Group, type Mark, type Moment, momentOf, type Pair, type Scene, timeOf } from "./model.ts";
+import { atSea } from "./placing.ts";
 import { shownSpans } from "./shown.ts";
 
 export const FAULTS = ["water", "mountains", "city", "others"] as const;
@@ -124,7 +125,7 @@ export function faultsAt(s: Scene, { drawn, on }: CheckGround, t: number, m: Mom
   for (const [i, [of, list]] of stand.entries()) {
     const g = groups.get(groupOf(of))!;
     // Its own words excuse it; a crossing the studio wrote itself (intents.ts) only with something that carries the men.
-    const carried = (g.afloat ?? []).length > 0 && mayStand(s, g, "water", t);
+    const carried = (g.afloat ?? []).length > 0 && mayStand(s, g, "water", t) && (!g.men || !on.map || atSea(on, [marks.get(of)!.x, marks.get(of)!.y], 1280 * mpu) > 0);
     const only = carried && !on.map && mayCross(s, g, t);
     if (!carried || only) add("water", of, "", list.filter((b) => (on.map ? on.shore(b.x, b.y) < 0 : inWater(b)) && !(only && aboard(b))), list.length);
     if (on.map) {

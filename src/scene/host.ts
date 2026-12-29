@@ -9,7 +9,7 @@
 import style from "../../data/block-style.json" with { type: "json" };
 import { type Footing, TILT } from "./block-ground.ts";
 import { type Men, numbersOf } from "./counts.ts";
-import { around, ashore, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
+import { around, ashore, atSea, type Fit, fit, FEWER, type Hinder, landBetween, type Room, roomAt, type Sight, type Try } from "./placing.ts";
 import { type BeatTime, type Change, ease, type Group, type Mark, type Pair, type Pos, type Scene, timeOf } from "./model.ts";
 
 /** How an army on the campaign map goes from a second on; it changes over some seconds, never at once. */
@@ -636,7 +636,9 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
       const next = legs[k];
       // It keeps its places while the camera comes nearer or goes back: they are free in all of these pictures.
       const [since, until] = [Math.max(start, i * step), Math.min(next?.t0 ?? to, j * step)];
-      const [here, sights, allowed] = [spot, round.sights(since, until), round.allowed(since, until)];
+      const [here, sights, allowed] = [spot, round.sights(since, until), new Set(round.allowed(since, until))];
+      // Whoever is carried and halts on land has gone ashore, all of him.
+      if (atSea(on, here, wideAt(since)) < 0.5) allowed.delete("water");
       const room = roomAt(on, here, sights, allowed);
       const find = (asks: Asks) => settled(on, here, sights, asks, allowed);
       const tell = (f: Fit<Slot> | null) => {
@@ -826,9 +828,9 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
   const { crowd } = host;
   const out: Walker[] = [];
   // An army keeps its feet dry, also where its way runs along the water: who would stand in it goes along the shore. One carried
-  // over the water does not (`afloat`); it goes aboard and ashore over a second.
+  // over the water does not (`afloat`), while its middle is out there; it goes aboard and ashore over a second.
   const spans = (group.afloat ?? []).map((a) => [timeOf(a.from, s.beats), timeOf(a.to, s.beats)] as const);
-  const land = 1 - Math.max(0, ...spans.map(([a, b]) => ease((t - a + 1) / 1) * ease((b + 1 - t) / 1)));
+  const land = 1 - ease(atSea(on, [n.x, n.y], wide)) * Math.max(0, ...spans.map(([a, b]) => ease((t - a + 1) / 1) * ease((b + 1 - t) / 1)));
   const ashoreBy = (need: number, e: number) => ([x, y]: Pair): Pair => {
     for (let k = 0; k < 12 && land > 0; k++) {
       const d = need - on.shore(x, y);
