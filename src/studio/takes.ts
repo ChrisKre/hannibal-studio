@@ -315,7 +315,7 @@ export function rejectBatch(st: Studio, keys: string[]): { note: string; ops: Op
  * the scene's stage, routes and code are the project's own. The renderer reads the take as if it were the scene.
  */
 export function takeRoot(root: string, files: Files): { dir: string; done: () => void } {
-  const dir = mkdtempSync(join(tmpdir(), "hannibal-take-"));
+  const dir = mkdtempSync(join(tmpdir(), "studio-take-"));
   for (const e of readdirSync(root)) if (e !== "content" && e !== "renders") symlinkSync(join(root, e), join(dir, e));
   mkdirSync(join(dir, "content"));
   for (const e of readdirSync(join(root, "content"))) if (e !== "scenes") symlinkSync(join(root, "content", e), join(dir, "content", e));
@@ -344,7 +344,7 @@ export async function takeStills(root: string, set: string, size = { w: 1280, h:
   const seconds = [...new Set(takes.flatMap((t) => t.seconds))].sort((a, b) => a - b);
   const lines: string[] = [];
   const draw = async (r: string, scene: string, label: string) => {
-    const tmp = mkdtempSync(join(tmpdir(), "hannibal-take-stills-"));
+    const tmp = mkdtempSync(join(tmpdir(), "studio-take-stills-"));
     try {
       if (clips) {
         // A short low clip around the seconds compared: a second before the first to a second after the last.

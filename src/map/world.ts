@@ -6,8 +6,9 @@
  * The state after an event is the beginning with every change up to that event, in story order. The same events give the
  * same state for cities and areas, so the two cannot drift apart.
  *
- * Shared by Node (checks, tests) and the page (served under /geo/): plain code, no imports.
+ * Shared by Node (checks, tests) and the page (served under /geo/): plain code that imports the settings alone.
  */
+import { CAPITALS } from "../scene/settings.ts";
 
 /** What an event changes about one place or one area. What it does not say stays as it was. */
 export interface Change {
@@ -235,6 +236,6 @@ export function looksAt(world: World, cities: readonly string[], shows: readonly
     const own = chosen.findLast((s) => id in s.show)?.show[id];
     if (own) return [id, own as (typeof SHOWS)[number]];
     const first = introducedAt(world, id);
-    return [id, id === "rome" || id === "carthage" || (first >= 0 && first <= i) ? "named" : "hidden"];
+    return [id, CAPITALS.includes(id) || (first >= 0 && first <= i) ? "named" : "hidden"];
   }));
 }

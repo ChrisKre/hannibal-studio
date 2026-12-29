@@ -11,7 +11,7 @@ import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
 import { type Block, H } from "./blocks.ts";
 import type { CityLook, View } from "./model.ts";
-import { CITIES } from "./settings.ts";
+import { CITIES, REALMS } from "./settings.ts";
 
 export const MAP = style.campaign;
 
@@ -69,21 +69,23 @@ export function realmsOf(g: BlockGround, projection: Projection, input: RealmsIn
   const n = w * h;
   const cell = COARSE * g.cell;
   const land = landOf(g, w);
-  const held = { carthage: new Uint8Array(n), rome: new Uint8Array(n), ally: new Uint8Array(n) };
+  const held = [new Uint8Array(n), new Uint8Array(n)] as const;
+  const ally = new Uint8Array(n);
   for (const a of areas) {
     const side = input.file.sides[a.side] ?? a.side;
-    if (side !== "carthage" && side !== "rome") throw new Error(`realm ${a.area.id}: the block style has no ground colour for ${side} yet`);
+    const which = REALMS.indexOf(side);
+    if (which < 0) throw new Error(`realm ${a.area.id}: the block style has no ground colour for ${side} yet`);
     // A later area lies on top: its ground is nobody else's.
     const on = new Uint8Array(n);
     fill(on, w, h, a.ring, (x) => (x - g.west) / cell, (y) => (g.north - y) / cell);
     for (let i = 0; i < n; i++) if (on[i]) {
-      held[side === "rome" ? "carthage" : "rome"][i] = 0;
-      held[side][i] = 1;
-      held.ally[i] = a.kind === "allied" ? 1 : 0;
+      held[1 - which]![i] = 0;
+      held[which]![i] = 1;
+      ally[i] = a.kind === "allied" ? 1 : 0;
     }
   }
   const field = new Float32Array(4 * n);
-  [held.carthage, held.rome].forEach((on, c) => {
+  held.forEach((on, c) => {
     for (let i = 0; i < n; i++) if (on[i] && !land(i)) on[i] = 0;
     if (!on.some((v) => v)) {
       for (let i = 0; i < n; i++) field[4 * i + c] = -1000;
@@ -92,7 +94,7 @@ export function realmsOf(g: BlockGround, projection: Projection, input: RealmsIn
     const [out, into] = [distance(w, h, (i) => on[i] === 1), distance(w, h, (i) => on[i] !== 1)];
     for (let i = 0; i < n; i++) field[4 * i + c] = ((on[i] ? into[i]! - 0.5 : 0.5 - out[i]!) * cell) / 1000;
   });
-  for (let i = 0; i < n; i++) field[4 * i + 2] = held.ally[i]!;
+  for (let i = 0; i < n; i++) field[4 * i + 2] = ally[i]!;
   return { key: `${input.file.campaign}:${thenKey(then)}`, areas, field, w, h };
 }
 /** How far from its border land still counts while a realm grows or shrinks, in km. */

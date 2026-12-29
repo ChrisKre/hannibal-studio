@@ -62,13 +62,13 @@ test("Ground: a boat on land and a counter in the sea are named with their secon
     const file = base({
       groups: [
         // On land until zwei, then out to sea.
-        { id: "boote", kind: "boats", element: "boat", side: "carthage", count: 2, basis: "invented", keys: [{ at: "eins", line: [[1000, 1000], [2000, 1000]], alpha: 1 }, { at: "zwei", seconds: 1, points: [[8000, 1000], [9000, 1500]] }] },
+        { id: "boote", element: "boat", side: "carthage", count: 2, basis: "invented", keys: [{ at: "eins", line: [[1000, 1000], [2000, 1000]], alpha: 1 }, { at: "zwei", seconds: 1, points: [[8000, 1000], [9000, 1500]] }] },
         // On the river line the whole time: fine.
-        { id: "floss", kind: "boats", element: "raft", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", line: [[2500, 2500], [2500, 2500]], alpha: 1 }] },
+        { id: "floss", element: "raft", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", line: [[2500, 2500], [2500, 2500]], alpha: 1 }] },
         // Troops standing in the sea from zwei.
-        { id: "heer", kind: "carthaginians", count: 1, basis: "invented", keys: [{ at: "eins", line: [[3000, 1000], [3000, 1000]], alpha: 1 }, { at: "zwei", seconds: 0, line: [[7000, 1000], [7000, 1000]] }] },
+        { id: "heer", element: "counter.foot", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", line: [[3000, 1000], [3000, 1000]], alpha: 1 }, { at: "zwei", seconds: 0, line: [[7000, 1000], [7000, 1000]] }] },
         // Out of the picture: not judged.
-        { id: "fern", kind: "boats", element: "boat", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", line: [[-5000, 4900], [-5000, 4900]], alpha: 1 }] },
+        { id: "fern", element: "boat", side: "carthage", count: 1, basis: "invented", keys: [{ at: "eins", line: [[-5000, 4900], [-5000, 4900]], alpha: 1 }] },
       ],
       camera: [{ at: "eins", look: [5000, 2500], width_km: 12 }],
     } as Partial<SceneFile>);

@@ -13,7 +13,6 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ELEMENTS } from "./elements.ts";
-import { type GroupKind, KIND_ELEMENT } from "./model.ts";
 import { releaseSound } from "../sound/catalogue.ts";
 
 export interface CanvasRecord {
@@ -118,7 +117,7 @@ export function releaseProblems(root: string): { level: "error" | "warning"; whe
         continue; // A scene that is not JSON is named by the scene checks; it must not stop the others.
       }
       if (s.status === "draft") continue;
-      const used = new Set((s.groups ?? []).map((g) => g.element ?? KIND_ELEMENT[g.kind as GroupKind]?.element).filter((x): x is string => !!x));
+      const used = new Set((s.groups ?? []).map((g) => g.element).filter((x): x is string => !!x));
       for (const id of used) if (releaseState(id, canvases, releases).state !== "released") out.push({ level: "warning", where: `scenes/${f.replace(/\.json$/, "")}`, text: `a film uses "${id}", which the owner has not released` });
     }
   return out;

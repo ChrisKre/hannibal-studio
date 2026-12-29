@@ -27,7 +27,7 @@ afterEach(() => {
 });
 
 const script: Script = { title: "Invented", beats: [{ id: "eins", text: "Ein zwei drei vier fünf sechs sieben acht neun zehn.", see: "A march" }, { id: "zwei", text: "Elf zwölf dreizehn vierzehn fünfzehn sechzehn.", see: "A halt" }] };
-const group = (id: string, element: string, side: string, keys: object[], more: object = {}) => ({ id, kind: "column", element, side, count: 1, basis: "invented", keys, ...more });
+const group = (id: string, element: string, side: string, keys: object[], more: object = {}) => ({ id, element, side, count: 1, basis: "invented", keys, ...more });
 const file = (groups: object[]): SceneFile =>
   ({
     format: 1, title: "Erfunden", script: "s", stage: "test",

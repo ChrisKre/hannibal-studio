@@ -452,7 +452,7 @@ function replace(f: SceneFile, op: ReplaceOp): string[] {
   const side = (op.side ?? was.side) as typeof was.side;
   let now;
   try {
-    now = whoAndWhat({ ...g, kind: undefined as never, element: op.element, side, ...(was.for ? { for: was.for } : {}) });
+    now = whoAndWhat({ ...g, element: op.element, side, ...(was.for ? { for: was.for } : {}) });
   } catch (e) {
     throw new Refused(`replace ${op.target}: ${(e as Error).message}`);
   }
@@ -462,8 +462,7 @@ function replace(f: SceneFile, op: ReplaceOp): string[] {
   const out: Record<string, unknown> = {};
   for (const [k, v] of Object.entries(g)) {
     if (dropped.includes(k)) continue;
-    if (k === "kind") out.kind = now.kind;
-    else if (k === "element") out.element = now.element;
+    if (k === "element") out.element = now.element;
     else if (k === "side") out.side = now.side;
     else out[k] = v;
   }
