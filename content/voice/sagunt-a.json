@@ -1,0 +1,271 @@
+{
+  "script": "sagunt-a",
+  "voice": "thorsten-high",
+  "stage": "draft",
+  "settings": {
+    "speed": 0.8,
+    "noise": 0.000001,
+    "noise_w": 0.000001
+  },
+  "how": "Made by npm run voice -- beats sagunt-a, sherpa-onnx-node@1.13.8 (Piper VITS). Each beat's seconds are its speech alone; the scene adds its pause. The audio is in renders/voice/sagunt-a/ (outside git).",
+  "beats": [
+    {
+      "id": "speer-wurf",
+      "text": "Ein Feldherr geht zu nah an eine Mauer heran. Neben ihm schieben seine Männer Schutzdächer vorwärts, unter denen der Rammbock an die Mauer soll. Von oben fliegen Wurfspieße. Einer trifft den Feldherrn vorn in den Oberschenkel. Schwer verwundet stürzt er zu Boden. Es ist Hannibal.",
+      "spoken": "Ein Feldherr geht zu nah an eine Mauer heran. Neben ihm schieben seine Männer Schutzdächer vorwärts, unter denen der Rammbock an die Mauer soll. Von oben fliegen Wurfspieße. Einer trifft den Feldherrn vorn in den Oberschenkel. Schwer verwundet stürzt er zu Boden. Es ist Hannibal.",
+      "seconds": 13.908
+    },
+    {
+      "id": "speer-panik",
+      "text": "Um ihn herum bricht Panik aus. Seine Männer laufen, und beinahe geben sie alles auf, was sie vor dieser Mauer gebaut haben. Hundertfünfzigtausend Mann sollen hier stehen, so erzählt man es sich. Vor ihnen liegt eine einzige Stadt, und sie kommen nicht hinein.",
+      "spoken": "Um ihn herum bricht Panik aus. Seine Männer laufen, und beinahe geben sie alles auf, was sie vor dieser Mauer gebaut haben. Hundertfünfzigtausend Mann sollen hier stehen, so erzählt man es sich. Vor ihnen liegt eine einzige Stadt, und sie kommen nicht hinein.",
+      "seconds": 12.88
+    },
+    {
+      "id": "speer-frage",
+      "text": "Diese Stadt heißt Sagunt. Sie steht unter dem Schutz Roms, und Rom ist ihre einzige Hoffnung. Wo bleibt Rom?",
+      "spoken": "Diese Stadt heißt Sagunt. Sie steht unter dem Schutz Roms, und Rom ist ihre einzige Hoffnung. Wo bleibt Rom?",
+      "seconds": 5.852
+    },
+    {
+      "id": "titel",
+      "text": "Folge zwei: Sagunt.",
+      "spoken": "Folge zwei: Sagunt.",
+      "seconds": 1.73
+    },
+    {
+      "id": "tajo-beute",
+      "text": "Ein Sommer früher. Um Sagunt macht Hannibal noch einen Bogen. Er war einmal der Junge, der am Altar geschworen hat: niemals ein Freund der Römer. Jetzt führt er Karthagos Heer in Spanien. Er hat Städte gestürmt, und auf dem Heimweg ist sein Heer schwer beladen mit Beute. Da fallen hunderttausend Mann über ihn her, nicht weit vom Fluss Tajo: Leute aus der Gegend und Vertriebene aus den Ländern, die er schon unterworfen hat.",
+      "spoken": "Ein Sommer früher. Um Sagunt macht Hannibal noch einen Bogen. Er war einmal der Junge, der am Altar geschworen hat: niemals ein Freund der Römer. Jetzt führt er Karthagos Heer in Spanien. Er hat Städte gestürmt, und auf dem Heimweg ist sein Heer schwer beladen mit Beute. Da fallen hunderttausend Mann über ihn her, nicht weit vom Fluss Tajo: Leute aus der Gegend und Vertriebene aus den Ländern, die er schon unterworfen hat.",
+      "seconds": 19.928
+    },
+    {
+      "id": "tajo-falle",
+      "text": "Auf freiem Feld kann er diese Schlacht nicht gewinnen. Also weicht er aus und schlägt sein Lager am Ufer auf. Er wartet, bis es bei den Feinden still wird. Dann führt er sein Heer durch eine Furt auf die andere Seite. Dort lässt er am Ufer Platz, mit Absicht, damit sie ihm nachkommen können. Den Reitern sagt er: Greift an, sobald ihr sie im Wasser seht. Und ans Ufer stellt er vierzig Elefanten.",
+      "spoken": "Auf freiem Feld kann er diese Schlacht nicht gewinnen. Also weicht er aus und schlägt sein Lager am Ufer auf. Er wartet, bis es bei den Feinden still wird. Dann führt er sein Heer durch eine Furt auf die andere Seite. Dort lässt er am Ufer Platz, mit Absicht, damit sie ihm nachkommen können. Den Reitern sagt er: Greift an, sobald ihr sie im Wasser seht. Und ans Ufer stellt er vierzig Elefanten.",
+      "seconds": 20.508
+    },
+    {
+      "id": "tajo-wasser",
+      "text": "Die Feinde sehen nur, dass er weg ist. Er hat Angst, denken sie. Zwischen uns und dem Sieg liegt nur noch dieser Fluss. Sie brüllen und rennen hinein, ohne Befehl, jeder dort, wo er gerade steht. Mitten in der Strömung treffen sie auf die Reiter. Wer im Wasser kaum Halt findet, den wirft schon ein Pferd um, das ihn anrempelt. Viele reißt der Fluss mit. Manche spült er an das Ufer, an dem Hannibals Heer steht. Dort gehen die Elefanten auf und ab.",
+      "spoken": "Die Feinde sehen nur, dass er weg ist. Er hat Angst, denken sie. Zwischen uns und dem Sieg liegt nur noch dieser Fluss. Sie brüllen und rennen hinein, ohne Befehl, jeder dort, wo er gerade steht. Mitten in der Strömung treffen sie auf die Reiter. Wer im Wasser kaum Halt findet, den wirft schon ein Pferd um, das ihn anrempelt. Viele reißt der Fluss mit. Manche spült er an das Ufer, an dem Hannibals Heer steht. Dort gehen die Elefanten auf und ab.",
+      "seconds": 23.084
+    },
+    {
+      "id": "tajo-ende",
+      "text": "Jetzt geht Hannibal selbst zurück durch den Fluss und jagt die Übrigen davon. Sein Vater ist einmal mit einem ganzen Heer durch eine Flussmündung gegangen, und keiner hat es gemerkt. Der Sohn lässt den Fluss für sich kämpfen. Südlich des Ebro wagt sich danach niemand mehr an ihn heran. Niemand außer Sagunt.",
+      "spoken": "Jetzt geht Hannibal selbst zurück durch den Fluss und jagt die Übrigen davon. Sein Vater ist einmal mit einem ganzen Heer durch eine Flussmündung gegangen, und keiner hat es gemerkt. Der Sohn lässt den Fluss für sich kämpfen. Südlich des Ebro wagt sich danach niemand mehr an ihn heran. Niemand außer Sagunt.",
+      "seconds": 15.009
+    },
+    {
+      "id": "boten-rom",
+      "text": "In Sagunt sehen sie, was auf sie zukommt, und sie haben Angst. Einen Boten nach dem anderen schicken sie nach Rom. Karthago wird in Spanien immer stärker, melden sie. Rom hört nicht hin, immer wieder. Endlich schickt es doch Gesandte los, die sollen nachsehen. Hannibal kommt gerade ins Winterquartier nach Neukarthago zurück, als Sieger, und da warten sie schon auf ihn.",
+      "spoken": "In Sagunt sehen sie, was auf sie zukommt, und sie haben Angst. Einen Boten nach dem anderen schicken sie nach Rom. Karthago wird in Spanien immer stärker, melden sie. Rom hört nicht hin, immer wieder. Endlich schickt es doch Gesandte los, die sollen nachsehen. Hannibal kommt gerade ins Winterquartier nach Neukarthago zurück, als Sieger, und da warten sie schon auf ihn.",
+      "seconds": 17.597
+    },
+    {
+      "id": "boten-forderung",
+      "text": "Zwei Dinge verlangen die Römer. Geh nicht über den Ebro, dieser Fluss ist die abgemachte Grenze. Und lass Sagunt in Ruhe, denn Sagunt steht unter unserem Schutz. Nur liegt Sagunt weit südlich des Ebro, auf Hannibals Seite der Linie. Polybius erzählt: Über Sagunt steht im Vertrag kein Wort. Livius erzählt: Doch, Sagunt soll frei bleiben.",
+      "spoken": "Zwei Dinge verlangen die Römer. Geh nicht über den Ebro, dieser Fluss ist die abgemachte Grenze. Und lass Sagunt in Ruhe, denn Sagunt steht unter unserem Schutz. Nur liegt Sagunt weit südlich des Ebro, auf Hannibals Seite der Linie. Polybius erzählt: Über Sagunt steht im Vertrag kein Wort. Livius erzählt: Doch, Sagunt soll frei bleiben.",
+      "seconds": 17.814
+    },
+    {
+      "id": "boten-antwort",
+      "text": "Hannibal wird laut. Ihr Römer!, sagt er. Vor Kurzem gab es Streit in Sagunt, und die Stadt hat euch als Schiedsrichter geholt. Ihr habt die Gelegenheit genutzt und führende Bürger hinrichten lassen. Das nehmen wir Karthager nicht hin. Wem Unrecht geschieht, dem helfen wir. So haben wir es immer gehalten.",
+      "spoken": "Hannibal wird laut. Ihr Römer!, sagt er. Vor Kurzem gab es Streit in Sagunt, und die Stadt hat euch als Schiedsrichter geholt. Ihr habt die Gelegenheit genutzt und führende Bürger hinrichten lassen. Das nehmen wir Karthager nicht hin. Wem Unrecht geschieht, dem helfen wir. So haben wir es immer gehalten.",
+      "seconds": 15.462
+    },
+    {
+      "id": "boten-zorn",
+      "text": "Für Polybius spricht hier ein junger Mann, dem die Wut den Verstand nimmt. Der Historiker Dexter Hoyos glaubt eher, dass Hannibal diese Wut mit Absicht zeigt. Vielleicht gibt Rom ja nach. Und Hoyos meint, dass Hannibal eine Falle sieht, wie damals auf Sizilien und Sardinien: Rom entdeckt auf einmal Freunde, die seine Hilfe brauchen.",
+      "spoken": "Für Polybius spricht hier ein junger Mann, dem die Wut den Verstand nimmt. Der Historiker Dexter Hoyos glaubt eher, dass Hannibal diese Wut mit Absicht zeigt. Vielleicht gibt Rom ja nach. Und Hoyos meint, dass Hannibal eine Falle sieht, wie damals auf Sizilien und Sardinien: Rom entdeckt auf einmal Freunde, die seine Hilfe brauchen.",
+      "seconds": 16.848
+    },
+    {
+      "id": "boten-abfahrt",
+      "text": "Die Gesandten fahren weiter nach Karthago, mit derselben Warnung. Sie glauben, dass sie in Spanien kämpfen werden, mit Sagunt als Stützpunkt. An einem zweifeln sie nicht mehr: Es gibt Krieg.",
+      "spoken": "Die Gesandten fahren weiter nach Karthago, mit derselben Warnung. Sie glauben, dass sie in Spanien kämpfen werden, mit Sagunt als Stützpunkt. An einem zweifeln sie nicht mehr: Es gibt Krieg.",
+      "seconds": 9.594
+    },
+    {
+      "id": "aufbruch-rom",
+      "text": "Rom schickt ein Heer los. Der Winter ist vorbei, bald ist Sommer, und das Heer fährt nach Osten. Drüben in Illyrien plündert ein Mann namens Demetrios die Städte, die Rom unterstehen, und das soll zuerst aufhören. Die Zeit dafür reicht, glaubt der Senat.",
+      "spoken": "Rom schickt ein Heer los. Der Winter ist vorbei, bald ist Sommer, und das Heer fährt nach Osten. Drüben in Illyrien plündert ein Mann namens Demetrios die Städte, die Rom unterstehen, und das soll zuerst aufhören. Die Zeit dafür reicht, glaubt der Senat.",
+      "seconds": 13.296
+    },
+    {
+      "id": "aufbruch-hannibal",
+      "text": "Sie reicht nicht. Hannibal marschiert von Neukarthago geradewegs nach Sagunt. Dort, vor dieser Mauer, wird ihn der Speer treffen. Die Stadt liegt am Fuß der Berge, das Meer ist nur gut einen Kilometer entfernt, und ringsum ist der beste Boden von ganz Spanien. Keine andere Stadt in der Gegend ist so reich. Jetzt verwüstet er ihre Felder.",
+      "spoken": "Sie reicht nicht. Hannibal marschiert von Neukarthago geradewegs nach Sagunt. Dort, vor dieser Mauer, wird ihn der Speer treffen. Die Stadt liegt am Fuß der Berge, das Meer ist nur gut einen Kilometer entfernt, und ringsum ist der beste Boden von ganz Spanien. Keine andere Stadt in der Gegend ist so reich. Jetzt verwüstet er ihre Felder.",
+      "seconds": 17.155
+    },
+    {
+      "id": "aufbruch-gruende",
+      "text": "Hannibal hat gerechnet. Wenn Sagunt fällt, können die Römer ihren Krieg nicht mehr in Spanien führen. Wer ihm hier noch nicht gehorcht, wird vorsichtig. Von der Beute hat jeder etwas, die Soldaten und auch Karthago. Vor allem aber bleibt kein Feind in seinem Rücken, wenn er weiterzieht. Weiter? Wohin?",
+      "spoken": "Hannibal hat gerechnet. Wenn Sagunt fällt, können die Römer ihren Krieg nicht mehr in Spanien führen. Wer ihm hier noch nicht gehorcht, wird vorsichtig. Von der Beute hat jeder etwas, die Soldaten und auch Karthago. Vor allem aber bleibt kein Feind in seinem Rücken, wenn er weiterzieht. Weiter? Wohin?",
+      "seconds": 15.246
+    },
+    {
+      "id": "mauer-ecke",
+      "text": "An drei Stellen greift er zugleich an. An einer Ecke der Mauer ist der Boden flacher als sonst, dort soll der Rammbock heran. Doch die Leute von Sagunt kennen ihre schwache Stelle. Genau hier steht ein gewaltiger Turm. Genau hier ist die Mauer am höchsten, und oben warten ihre besten jungen Männer.",
+      "spoken": "An drei Stellen greift er zugleich an. An einer Ecke der Mauer ist der Boden flacher als sonst, dort soll der Rammbock heran. Doch die Leute von Sagunt kennen ihre schwache Stelle. Genau hier steht ein gewaltiger Turm. Genau hier ist die Mauer am höchsten, und oben warten ihre besten jungen Männer.",
+      "seconds": 15.319
+    },
+    {
+      "id": "mauer-ausfall",
+      "text": "Sie werfen Speere hinunter, bis unten keiner mehr sicher arbeiten kann. Dann kommen sie sogar heraus und gehen auf die Posten und die Baustellen los. Bei diesen Kämpfen sterben fast so viele Karthager wie Saguntiner. Hannibal packt selbst mit an, wo gebaut wird, er feuert seine Männer an, und er bringt sich leichtsinnig in Gefahr. Bis ihn der Speer trifft.",
+      "spoken": "Sie werfen Speere hinunter, bis unten keiner mehr sicher arbeiten kann. Dann kommen sie sogar heraus und gehen auf die Posten und die Baustellen los. Bei diesen Kämpfen sterben fast so viele Karthager wie Saguntiner. Hannibal packt selbst mit an, wo gebaut wird, er feuert seine Männer an, und er bringt sich leichtsinnig in Gefahr. Bis ihn der Speer trifft.",
+      "seconds": 18.508
+    },
+    {
+      "id": "mauer-stille",
+      "text": "Ein paar Tage lang, bis die Wunde versorgt ist, greift niemand an. Ruhig wird es trotzdem nicht, denn die Belagerer bauen weiter, ohne Pause. Noch steht die Mauer, und Sagunt ist ganz.",
+      "spoken": "Ein paar Tage lang, bis die Wunde versorgt ist, greift niemand an. Ruhig wird es trotzdem nicht, denn die Belagerer bauen weiter, ohne Pause. Noch steht die Mauer, und Sagunt ist ganz.",
+      "seconds": 9.498
+    },
+    {
+      "id": "bresche-tuerme",
+      "text": "Die Karthager schlagen wieder los, wilder als vorher und an noch mehr Stellen. Zu viele für diese Stadt. Ihre Männer können nicht überall zugleich sein. Die Rammböcke treffen, und die Mauer reißt auf. Drei Türme stürzen ein, einer neben dem anderen, und mit ihnen alles, was dazwischen stand. Das Krachen ist gewaltig.",
+      "spoken": "Die Karthager schlagen wieder los, wilder als vorher und an noch mehr Stellen. Zu viele für diese Stadt. Ihre Männer können nicht überall zugleich sein. Die Rammböcke treffen, und die Mauer reißt auf. Drei Türme stürzen ein, einer neben dem anderen, und mit ihnen alles, was dazwischen stand. Das Krachen ist gewaltig.",
+      "seconds": 16.457
+    },
+    {
+      "id": "bresche-reihe",
+      "text": "Gewonnen, denken die Karthager, und stürmen in die Lücke. Aber zwischen den Trümmern und den ersten Häusern stehen Männer, in einer Reihe, wie auf offenem Feld. Eine Mauer haben sie nicht mehr. Sie stellen sich selbst dorthin. Keiner geht einen Schritt zurück, denn wo einer weicht, kommt der Feind herein.",
+      "spoken": "Gewonnen, denken die Karthager, und stürmen in die Lücke. Aber zwischen den Trümmern und den ersten Häusern stehen Männer, in einer Reihe, wie auf offenem Feld. Eine Mauer haben sie nicht mehr. Sie stellen sich selbst dorthin. Keiner geht einen Schritt zurück, denn wo einer weicht, kommt der Feind herein.",
+      "seconds": 13.98
+    },
+    {
+      "id": "bresche-feuer",
+      "text": "Und sie haben eine Waffe, die den Angreifern Angst macht: einen Speer aus Tannenholz, die Eisenspitze fast einen Meter lang, darum gewickelt Werg und Pech. Den zünden sie an und werfen ihn. Im Flug wird die Flamme immer größer. Trifft er einen Mann, kann er durch die Rüstung hindurchgehen. Bleibt er nur im Schild stecken, dann brennt er dort weiter. Der Mann muss den Schild wegwerfen. Und schon kommt der nächste Speer.",
+      "spoken": "Und sie haben eine Waffe, die den Angreifern Angst macht: einen Speer aus Tannenholz, die Eisenspitze fast einen Meter lang, darum gewickelt Werg und Pech. Den zünden sie an und werfen ihn. Im Flug wird die Flamme immer größer. Trifft er einen Mann, kann er durch die Rüstung hindurchgehen. Bleibt er nur im Schild stecken, dann brennt er dort weiter. Der Mann muss den Schild wegwerfen. Und schon kommt der nächste Speer.",
+      "seconds": 19.87
+    },
+    {
+      "id": "bresche-schrei",
+      "text": "So geht es lange, und keiner weiß, wer gewinnt. Plötzlich schreien die Verteidiger auf und stoßen vor. Sie treiben die Karthager zurück auf die Trümmer, und über die Trümmer hinaus, und dann rennen die Karthager, bis in ihr Lager. In der Mauer von Sagunt klafft ein Loch, und die Stadt hält.",
+      "spoken": "So geht es lange, und keiner weiß, wer gewinnt. Plötzlich schreien die Verteidiger auf und stoßen vor. Sie treiben die Karthager zurück auf die Trümmer, und über die Trümmer hinaus, und dann rennen die Karthager, bis in ihr Lager. In der Mauer von Sagunt klafft ein Loch, und die Stadt hält.",
+      "seconds": 14.806
+    },
+    {
+      "id": "rat-strand",
+      "text": "Und jetzt landen Römer am Strand! Es ist kein Heer. Es sind Gesandte. Hannibal schickt ihnen Leute entgegen und lässt ausrichten: Hier laufen zu viele wilde Völker mit Waffen herum, zu mir kommt ihr nicht sicher durch. Und Zeit für Gesandte habe ich gerade auch nicht.",
+      "spoken": "Und jetzt landen Römer am Strand! Es ist kein Heer. Es sind Gesandte. Hannibal schickt ihnen Leute entgegen und lässt ausrichten: Hier laufen zu viele wilde Völker mit Waffen herum, zu mir kommt ihr nicht sicher durch. Und Zeit für Gesandte habe ich gerade auch nicht.",
+      "seconds": 13.052
+    },
+    {
+      "id": "rat-zweifel",
+      "text": "So erzählt es Livius. Bei Polybius waren die Gesandten schon vor der Belagerung bei Hannibal, in Neukarthago, und von einer Landung am Strand erzählt er nichts. Dexter Hoyos hat einen Verdacht: Diese Szene haben Römer später dazuerfunden. Es sollte nicht so aussehen, als hätte Rom die Stadt im Stich gelassen.",
+      "spoken": "So erzählt es Livius. Bei Polybius waren die Gesandten schon vor der Belagerung bei Hannibal, in Neukarthago, und von einer Landung am Strand erzählt er nichts. Dexter Hoyos hat einen Verdacht: Diese Szene haben Römer später dazuerfunden. Es sollte nicht so aussehen, als hätte Rom die Stadt im Stich gelassen.",
+      "seconds": 15.688
+    },
+    {
+      "id": "rat-hanno",
+      "text": "Bei Livius fahren die Gesandten weiter nach Karthago, und dort steht im Rat ein alter Bekannter auf: Hanno. Als der junge Hannibal zum Heer sollte, hat er davor gewarnt. Aus einem kleinen Feuer wird ein großer Brand, hat er damals gesagt. Ihr habt noch Holz nachgelegt, sagt er jetzt, und nun brennt ihr selbst. Ihr glaubt, Hannibal rammt die Mauern von Sagunt? Es sind die Mauern von Karthago! Die Trümmer von Sagunt werden auf unsere Köpfe fallen. Holt das Heer zurück. Und liefert Hannibal aus.",
+      "spoken": "Bei Livius fahren die Gesandten weiter nach Karthago, und dort steht im Rat ein alter Bekannter auf: Hanno. Als der junge Hannibal zum Heer sollte, hat er davor gewarnt. Aus einem kleinen Feuer wird ein großer Brand, hat er damals gesagt. Ihr habt noch Holz nachgelegt, sagt er jetzt, und nun brennt ihr selbst. Ihr glaubt, Hannibal rammt die Mauern von Sagunt? Es sind die Mauern von Karthago! Die Trümmer von Sagunt werden auf unsere Köpfe fallen. Holt das Heer zurück. Und liefert Hannibal aus.",
+      "seconds": 25.837
+    },
+    {
+      "id": "rat-antwort",
+      "text": "Solange er redet, ist es ganz still. Sie achten ihn. Aber recht gibt ihm keiner. Er gibt ja selbst zu, dass er schon mit Hannibals Vater verfeindet war. Der Rat antwortet den Römern: Angefangen hat Sagunt, nicht Hannibal.",
+      "spoken": "Solange er redet, ist es ganz still. Sie achten ihn. Aber recht gibt ihm keiner. Er gibt ja selbst zu, dass er schon mit Hannibals Vater verfeindet war. Der Rat antwortet den Römern: Angefangen hat Sagunt, nicht Hannibal.",
+      "seconds": 11.348
+    },
+    {
+      "id": "kleiner-pause",
+      "text": "In Sagunt arbeiten sie Tag und Nacht, um das Loch in der Mauer wieder zu schließen. Draußen dürfen sich die Belagerer ein paar Tage ausruhen, und Hannibal verspricht ihnen die Beute, alles, was in der Stadt ist. Am liebsten würden sie sofort losstürmen.",
+      "spoken": "In Sagunt arbeiten sie Tag und Nacht, um das Loch in der Mauer wieder zu schließen. Draußen dürfen sich die Belagerer ein paar Tage ausruhen, und Hannibal verspricht ihnen die Beute, alles, was in der Stadt ist. Am liebsten würden sie sofort losstürmen.",
+      "seconds": 12.757
+    },
+    {
+      "id": "kleiner-turm",
+      "text": "Dann rollt etwas heran, das höher ist als jede Mauer der Stadt. Es ist ein Turm, der fährt, und auf jedem Stockwerk stehen Geschütze. Sie fegen die Verteidiger von der Mauer. Unten laufen etwa fünfhundert Afrikaner mit Spitzhacken los. Die Mauer ist nach alter Art gebaut, zwischen den Steinen steckt kein Kalk, nur Lehm. Bei jedem Hieb stürzt mehr herunter, als die Hacke trifft.",
+      "spoken": "Dann rollt etwas heran, das höher ist als jede Mauer der Stadt. Es ist ein Turm, der fährt, und auf jedem Stockwerk stehen Geschütze. Sie fegen die Verteidiger von der Mauer. Unten laufen etwa fünfhundert Afrikaner mit Spitzhacken los. Die Mauer ist nach alter Art gebaut, zwischen den Steinen steckt kein Kalk, nur Lehm. Bei jedem Hieb stürzt mehr herunter, als die Hacke trifft.",
+      "seconds": 19.593
+    },
+    {
+      "id": "kleiner-ring",
+      "text": "Jetzt sind die Karthager drin. Sie besetzen eine Anhöhe und machen daraus eine Festung, mitten in der Stadt. Weiter innen ziehen die Saguntiner eine neue Mauer hoch. Beide bauen, beide kämpfen, und jeden Tag wird Sagunt ein Stück kleiner. Es fehlt an allem. Ringsum gehört alles dem Feind, und bis nach Rom ist es weit.",
+      "spoken": "Jetzt sind die Karthager drin. Sie besetzen eine Anhöhe und machen daraus eine Festung, mitten in der Stadt. Weiter innen ziehen die Saguntiner eine neue Mauer hoch. Beide bauen, beide kämpfen, und jeden Tag wird Sagunt ein Stück kleiner. Es fehlt an allem. Ringsum gehört alles dem Feind, und bis nach Rom ist es weit.",
+      "seconds": 17.019
+    },
+    {
+      "id": "kleiner-rom",
+      "text": "Als in Rom die Nachricht von der Belagerung ankommt, sind beide Konsuln in Illyrien, mit Flotte und Heer. Zu Hause wird sich der Senat nicht einig, so vermutet es Hoyos. Dabei hängt Hannibal jetzt mit seinem Heer an dieser einen Stadt fest. Rom, meint Hoyos, hätte ihn hier packen können. Es kommt kein Heer.",
+      "spoken": "Als in Rom die Nachricht von der Belagerung ankommt, sind beide Konsuln in Illyrien, mit Flotte und Heer. Zu Hause wird sich der Senat nicht einig, so vermutet es Hoyos. Dabei hängt Hannibal jetzt mit seinem Heer an dieser einen Stadt fest. Rom, meint Hoyos, hätte ihn hier packen können. Es kommt kein Heer.",
+      "seconds": 16.227
+    },
+    {
+      "id": "kleiner-maharbal",
+      "text": "Dafür ist Hannibal eines Tages plötzlich fort. Zwei Völker in Spanien haben genug davon, wie hart er bei ihnen Soldaten eintreibt, und halten seine Werber fest. Das kann ein Aufstand werden, also bricht er auf. In Sagunt atmen sie auf, für kurze Zeit. Denn das Kommando hat jetzt ein Mann namens Maharbal. Merk dir den Namen. Mit drei Rammböcken reißt er das nächste Stück Mauer ein, und keine Seite spürt, dass der Feldherr fehlt. Als Hannibal zurückkommt, zeigt ihm Maharbal frische Trümmer.",
+      "spoken": "Dafür ist Hannibal eines Tages plötzlich fort. Zwei Völker in Spanien haben genug davon, wie hart er bei ihnen Soldaten eintreibt, und halten seine Werber fest. Das kann ein Aufstand werden, also bricht er auf. In Sagunt atmen sie auf, für kurze Zeit. Denn das Kommando hat jetzt ein Mann namens Maharbal. Merk dir den Namen. Mit drei Rammböcken reißt er das nächste Stück Mauer ein, und keine Seite spürt, dass der Feldherr fehlt. Als Hannibal zurückkommt, zeigt ihm Maharbal frische Trümmer.",
+      "seconds": 25.05
+    },
+    {
+      "id": "angebot-alkon",
+      "text": "Hannibal greift jetzt die Burg an. Viele sterben, auf beiden Seiten, und ein Teil der Burg geht verloren. In der Nacht verlässt ein Mann heimlich die Stadt, er heißt Alkon. Vielleicht helfen Bitten. Er steht vor Hannibal und weint, und Hannibal bleibt hart. Als Alkon die Bedingungen hört, geht er nicht mehr zurück. Wer mit so etwas kommt, sagt er, den bringen sie um.",
+      "spoken": "Hannibal greift jetzt die Burg an. Viele sterben, auf beiden Seiten, und ein Teil der Burg geht verloren. In der Nacht verlässt ein Mann heimlich die Stadt, er heißt Alkon. Vielleicht helfen Bitten. Er steht vor Hannibal und weint, und Hannibal bleibt hart. Als Alkon die Bedingungen hört, geht er nicht mehr zurück. Wer mit so etwas kommt, sagt er, den bringen sie um.",
+      "seconds": 18.431
+    },
+    {
+      "id": "angebot-alorcus",
+      "text": "Ein anderer traut sich. Er ist Spanier und Soldat in Hannibals Heer, aber in Sagunt ist er seit Langem Gast und Freund. Sein Name ist Alorcus. Vor aller Augen gibt er den Wachen seine Waffe und lässt sich hineinführen. Sofort laufen die Menschen zusammen. Man schickt sie weg. Dann hört ihn der Rat.",
+      "spoken": "Ein anderer traut sich. Er ist Spanier und Soldat in Hannibals Heer, aber in Sagunt ist er seit Langem Gast und Freund. Sein Name ist Alorcus. Vor aller Augen gibt er den Wachen seine Waffe und lässt sich hineinführen. Sofort laufen die Menschen zusammen. Man schickt sie weg. Dann hört ihn der Rat.",
+      "seconds": 15.676
+    },
+    {
+      "id": "angebot-bedingungen",
+      "text": "Solange ihr euch wehren konntet, sagt er, und solange ihr auf Rom gehofft habt, habe ich nichts von Frieden gesagt. Jetzt helfen euch weder die Römer noch eure Mauern. Hannibal lässt euch am Leben, euch, eure Frauen und eure Kinder. Dafür gebt ihr ihm alles Gold und Silber. Ihr geht hinaus ohne Waffen, jeder mit zwei Gewändern. Diese Stadt nimmt er euch. Eine neue dürft ihr bauen, dort, wo er es euch erlaubt.",
+      "spoken": "Solange ihr euch wehren konntet, sagt er, und solange ihr auf Rom gehofft habt, habe ich nichts von Frieden gesagt. Jetzt helfen euch weder die Römer noch eure Mauern. Hannibal lässt euch am Leben, euch, eure Frauen und eure Kinder. Dafür gebt ihr ihm alles Gold und Silber. Ihr geht hinaus ohne Waffen, jeder mit zwei Gewändern. Diese Stadt nimmt er euch. Eine neue dürft ihr bauen, dort, wo er es euch erlaubt.",
+      "seconds": 21.277
+    },
+    {
+      "id": "angebot-frage",
+      "text": "Stell dir vor, du sitzt in diesem Rat. Sagst du Ja? Dann gibst du deine Stadt und dein Geld her, und du lebst. Sagst du Nein und kämpfst weiter? Oder wartest du noch einen Tag, vielleicht kommt Rom ja doch? Was tust du?",
+      "spoken": "Stell dir vor, du sitzt in diesem Rat. Sagst du Ja? Dann gibst du deine Stadt und dein Geld her, und du lebst. Sagst du Nein und kämpfst weiter? Oder wartest du noch einen Tag, vielleicht kommt Rom ja doch? Was tust du?",
+      "seconds": 10.362
+    },
+    {
+      "id": "feuer-gold",
+      "text": "Immer mehr Menschen drängen herein und hören mit. Plötzlich gehen die ersten Männer der Stadt hinaus. Eine Antwort geben sie nicht. Auf dem Marktplatz lassen sie Gold und Silber zusammentragen, alles, was die Stadt besitzt, und alles, was ihren Bürgern gehört. In aller Eile machen sie ein Feuer und werfen den ganzen Schatz in die Flammen. Dann springen die meisten von ihnen hinterher.",
+      "spoken": "Immer mehr Menschen drängen herein und hören mit. Plötzlich gehen die ersten Männer der Stadt hinaus. Eine Antwort geben sie nicht. Auf dem Marktplatz lassen sie Gold und Silber zusammentragen, alles, was die Stadt besitzt, und alles, was ihren Bürgern gehört. In aller Eile machen sie ein Feuer und werfen den ganzen Schatz in die Flammen. Dann springen die meisten von ihnen hinterher.",
+      "seconds": 19.783
+    },
+    {
+      "id": "feuer-turm",
+      "text": "Die ganze Stadt ist außer sich. Da kracht es oben an der Burg. Ein Turm, der schon lange unter den Schlägen gewankt hat, ist eingestürzt. Ein Trupp Karthager stürmt über die Trümmer und findet dort niemanden, der Wache hält. Sie geben Hannibal ein Zeichen.",
+      "spoken": "Die ganze Stadt ist außer sich. Da kracht es oben an der Burg. Ein Turm, der schon lange unter den Schlägen gewankt hat, ist eingestürzt. Ein Trupp Karthager stürmt über die Trümmer und findet dort niemanden, der Wache hält. Sie geben Hannibal ein Zeichen.",
+      "seconds": 12.958
+    },
+    {
+      "id": "feuer-ende",
+      "text": "Er greift an mit allem, was er hat, und auf einen Schlag gehört ihm die Stadt. Alle erwachsenen Männer werden getötet, so lautet sein Befehl. Manche schließen sich mit Frau und Kindern ein und zünden das Haus über sich an. Andere kämpfen, und sie hören erst auf, als sie sterben.",
+      "spoken": "Er greift an mit allem, was er hat, und auf einen Schlag gehört ihm die Stadt. Alle erwachsenen Männer werden getötet, so lautet sein Befehl. Manche schließen sich mit Frau und Kindern ein und zünden das Haus über sich an. Andere kämpfen, und sie hören erst auf, als sie sterben.",
+      "seconds": 13.902
+    },
+    {
+      "id": "feuer-rest",
+      "text": "Bis in den achten Monat hat Sagunt durchgehalten. Aus Rom ist in all der Zeit kein Heer gekommen. Überlebende gibt es trotzdem. Viele Jahre später wird Rom sich schämen und ihnen die Stadt zurückgeben.",
+      "spoken": "Bis in den achten Monat hat Sagunt durchgehalten. Aus Rom ist in all der Zeit kein Heer gekommen. Überlebende gibt es trotzdem. Viele Jahre später wird Rom sich schämen und ihnen die Stadt zurückgeben.",
+      "seconds": 10.623
+    },
+    {
+      "id": "toga-beute",
+      "text": "Zurück zu Hannibal. Er verteilt die Beute, wie er es geplant hat. Seine Soldaten bekommen Menschen, als Sklaven. Das erbeutete Hab und Gut geht nach Karthago, und dort geben sie ihm nun umso lieber, was er haben will. Das Geld behält er. Er braucht es für einen Feldzug.",
+      "spoken": "Zurück zu Hannibal. Er verteilt die Beute, wie er es geplant hat. Seine Soldaten bekommen Menschen, als Sklaven. Das erbeutete Hab und Gut geht nach Karthago, und dort geben sie ihm nun umso lieber, was er haben will. Das Geld behält er. Er braucht es für einen Feldzug.",
+      "seconds": 14.497
+    },
+    {
+      "id": "toga-rom",
+      "text": "In Rom hören sie, dass Sagunt gefallen ist. Livius erzählt von Mitleid, von Scham, weil man nicht geholfen hat, und von Angst, als stünde der Feind schon vor den Toren. Und jetzt schickt Rom noch einmal Gesandte los, fünf ältere Männer. Sie sollen in Karthago eine Frage stellen: War das Hannibal allein? Oder wart ihr es?",
+      "spoken": "In Rom hören sie, dass Sagunt gefallen ist. Livius erzählt von Mitleid, von Scham, weil man nicht geholfen hat, und von Angst, als stünde der Feind schon vor den Toren. Und jetzt schickt Rom noch einmal Gesandte los, fünf ältere Männer. Sie sollen in Karthago eine Frage stellen: War das Hannibal allein? Oder wart ihr es?",
+      "seconds": 15.839
+    },
+    {
+      "id": "toga-falte",
+      "text": "Im Rat von Karthago reden sie über Verträge und darüber, wer im Recht ist. Die Römer gehen gar nicht darauf ein. Ihr Ältester zeigt nur auf eine Falte seiner Toga. Hier drin, sagt er, trage ich den Frieden und den Krieg. Was soll ich euch dalassen?",
+      "spoken": "Im Rat von Karthago reden sie über Verträge und darüber, wer im Recht ist. Die Römer gehen gar nicht darauf ein. Ihr Ältester zeigt nur auf eine Falte seiner Toga. Hier drin, sagt er, trage ich den Frieden und den Krieg. Was soll ich euch dalassen?",
+      "seconds": 13.167
+    }
+  ]
+}
