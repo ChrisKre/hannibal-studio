@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says Utica and Hippo Zarytus, until then the only towns in Libya loyal to Carthage, went over to the rebels, killed the men sent to help them and threw them from the wall; about the same time a storm destroyed the supplies on their way to Carthage by sea",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "overtaken by a storm at sea and entirely destroyed"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "the revolt of the cities of Hippo Zarytus and Utica, the only cities in all Libya that had been faithful to them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "They killed every man of the force which had come from Carthage to their aid"
+    },
+    {
+      "source": "polybius-shuckburgh-1-82",
+      "words": "threw the bodies from the wall"
+    }
+  ],
+  "when": "about 239 BC",
+  "hook": "Carthage's last two friends in Libya change sides",
+  "status": "compared",
+  "compared": {
+    "hash": "79772568286d8ac271474996672017afc2ae255049b956f91b1ea93dd7b6744f"
+  }
+}

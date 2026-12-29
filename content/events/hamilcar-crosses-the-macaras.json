@@ -1,0 +1,46 @@
+{
+  "title": "Hamilcar crosses the river mouth by night and beats the rebels",
+  "facts": [
+    "polybius-hamilcar-through-the-river-mouth",
+    "polybius-hamilcar-wins-at-the-bridge"
+  ],
+  "who": [
+    "hamilcar",
+    "spendius",
+    "carthage"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-hamilcar-wins-at-the-bridge"
+    ]
+  },
+  "there": [
+    {
+      "who": "hamilcar",
+      "from": [
+        "polybius-hamilcar-through-the-river-mouth"
+      ]
+    },
+    {
+      "who": "spendius",
+      "from": [
+        "polybius-hamilcar-wins-at-the-bridge"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "240",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hanno-beaten-at-utica"
+  ],
+  "before": [
+    "naravas-joins-hamilcar"
+  ]
+}

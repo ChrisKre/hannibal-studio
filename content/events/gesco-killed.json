@@ -1,0 +1,46 @@
+{
+  "title": "The rebels kill Gesco and the prisoners",
+  "facts": [
+    "polybius-mercy-frightens-the-leaders",
+    "polybius-gesco-killed"
+  ],
+  "who": [
+    "gesco",
+    "spendius",
+    "hamilcar"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-mercy-frightens-the-leaders"
+    ]
+  },
+  "there": [
+    {
+      "who": "gesco",
+      "from": [
+        "polybius-gesco-killed"
+      ]
+    },
+    {
+      "who": "spendius",
+      "from": [
+        "polybius-mercy-frightens-the-leaders"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "240",
+      "to": "240",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "naravas-joins-hamilcar"
+  ],
+  "before": [
+    "army-chooses-hamilcar"
+  ]
+}

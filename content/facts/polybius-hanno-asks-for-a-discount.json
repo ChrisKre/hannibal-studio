@@ -1,0 +1,32 @@
+{
+  "claim": "Polybius says Hanno, general in Libya, spoke to the army at Sicca of heavy taxes and empty funds and tried to get them to give up part of the pay admitted to be due; they had no common language, he had to speak through their officers, and more than twenty thousand men marched on Carthage and camped at Tunes",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-67",
+      "words": "talked on the contrary of the burden of the taxes and the embarrassment of the public finances"
+    },
+    {
+      "source": "polybius-shuckburgh-1-67",
+      "words": "obtain from them an abatement even from the amount of pay acknowledged to be due to them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-67",
+      "words": "there being no unity of race or language among them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-67",
+      "words": "address his entreaties and exhortations to the soldiers through their officers"
+    },
+    {
+      "source": "polybius-shuckburgh-1-67",
+      "words": "started towards the city, and pitched their camp about a hundred and twenty stades from Carthage, at the town of Tunes, to the number of over twenty thousand"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "A general asks unpaid soldiers for a discount",
+  "status": "compared",
+  "compared": {
+    "hash": "e0a7bbffaa3a032aabb5246119a96dbce87bf5134350cd51c548d8ed61c0a633"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says nearly all the towns of Libya joined the revolt; in the war with Rome Carthage had taken half of their harvest and doubled the towns' tribute, and now the women gave their jewellery to pay the soldiers",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "nearly all the cities in Libya readily listened to the proposal that they should revolt against Carthage"
+    },
+    {
+      "source": "polybius-shuckburgh-1-72",
+      "words": "They had exacted half of all agricultural produce; had doubled the tribute of the towns"
+    },
+    {
+      "source": "polybius-shuckburgh-1-72",
+      "words": "stripping off their ornaments, unreservedly contributed them to furnish pay for the soldiers"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "The women of Libya give their jewels for the war against Carthage",
+  "status": "compared",
+  "compared": {
+    "hash": "bdcc9a8140035a65917bfa8e27363ad5fb970eea4e98c5b7223ec383dc58640e"
+  }
+}

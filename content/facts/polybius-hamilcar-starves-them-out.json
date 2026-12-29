@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says Hamilcar cut off the supplies of the rebels before Carthage until they gave up the siege; then he wore down the army of Spendius like a good player on the board, shut it in with a trench and a stockade, and hunger drove the trapped men to eat each other",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-84",
+      "words": "reduced them to such distress for provisions that they were at last compelled to raise the siege"
+    },
+    {
+      "source": "polybius-shuckburgh-1-84",
+      "words": "Like a good draught-player, by isolating and surrounding them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-84",
+      "words": "they were entirely surrounded by a trench and stockade, they were at last compelled by starvation to feed on each other"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Hamilcar plays the war like a board game, and the enemy starves",
+  "status": "compared",
+  "compared": {
+    "hash": "e026653d0c4f8a6bab2bab4237da9f9f042f68207b08de348eebfbd28933d93f"
+  }
+}

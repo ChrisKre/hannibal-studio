@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says ten rebel envoys, Spendius among them, agreed with Hamilcar that he might pick ten men and the rest could leave with one tunic each; he picked the ten envoys; their men, who did not know the terms, reached for their arms, and more than forty thousand were killed near a place called the Saw",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-85",
+      "words": "The Carthaginians may select any ten men they choose from the enemy, and allow the rest to depart with one tunic apiece"
+    },
+    {
+      "source": "polybius-shuckburgh-1-85",
+      "words": "he selected, according to the terms of the agreement, the ten ambassadors themselves"
+    },
+    {
+      "source": "polybius-shuckburgh-1-85",
+      "words": "not knowing the terms of the treaty, believed that some perfidy was being practised against them"
+    },
+    {
+      "source": "polybius-shuckburgh-1-85",
+      "words": "more than forty thousand perished, took place near a place called the Saw"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Ten men make a deal, and Hamilcar picks exactly those ten",
+  "status": "compared",
+  "compared": {
+    "hash": "e7c64f1d548affec103063ffe7d85603380ed8398c8cc27fdd086eb960b4129f"
+  }
+}

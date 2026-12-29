@@ -1,0 +1,9 @@
+{
+  "fact": "polybius-the-word-throw",
+  "hash": "c1b8d9030fd476b3170f6bd9a85e7a4622a3f1274d02df9e5f138b206feeb71f",
+  "verdict": "supported",
+  "reason": "Polybius 1.69 says only the two leaders got a hearing, others were stoned before anyone checked their side, and \"throw\" was the one word all knew.",
+  "by": "fact-verifier",
+  "date": "2026-12-29",
+  "doubted": true
+}

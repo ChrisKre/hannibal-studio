@@ -96,14 +96,7 @@
       {
         "book": 1,
         "chapters": [
-          72,
-          72
-        ]
-      },
-      {
-        "book": 1,
-        "chapters": [
-          88,
+          65,
           88
         ]
       },
@@ -265,6 +258,7 @@
     "2.24 added on 8 Dec 2026: the list of Rome's Italian allies and their manpower in 225 (#201 follow-up). Same pinned download.",
     "2.11, 2.27, 2.34 added on 26 Dec 2026 for the roads, ports and towns of 218 BC on the campaign map (#466). Same pinned download; only `more` widened.",
     "2.34 breaks off in the Perseus file itself, in the middle of the word Mediolanum in section 15: the capture and the submission of the Insubres stand here only in Shuckburgh.",
-    "6.27–42 added on 28 Dec 2026 for the Roman camp: ditch, bank, stakes, gates and plan (#527). Same pinned download; only `more` widened."
+    "6.27–42 added on 28 Dec 2026 for the Roman camp: ditch, bank, stakes, gates and plan (#527). Same pinned download; only `more` widened.",
+    "1.65–88 completed on 29 Dec 2026 for the mercenaries' war before Hannibal's oath (#552). Same pinned download; only `more` widened."
   ]
 }

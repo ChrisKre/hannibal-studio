@@ -1,0 +1,24 @@
+{
+  "title": "The army chooses between Hamilcar and Hanno",
+  "facts": [
+    "polybius-army-chooses-hamilcar"
+  ],
+  "who": [
+    "hamilcar",
+    "hanno-general-in-libya",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "239",
+      "to": "239",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "gesco-killed"
+  ],
+  "before": [
+    "carthage-besieged-by-the-rebels"
+  ]
+}

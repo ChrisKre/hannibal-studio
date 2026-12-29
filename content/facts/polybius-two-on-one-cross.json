@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says the Carthaginians crucified the captives from Spendius' army in sight of Mathos at Tunes; Mathos stormed the camp of the careless general Hannibal, a colleague of Hamilcar, took Spendius' body down and nailed Hannibal alive to the same cross",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-86",
+      "words": "they brought the captives taken from the army of Spendius and crucified them in the sight of the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-1-86",
+      "words": "Hannibal was conducting his command with negligence and over-confidence"
+    },
+    {
+      "source": "polybius-shuckburgh-1-86",
+      "words": "took down the latter’s body and fastened Hannibal, still living, to his cross"
+    }
+  ],
+  "when": "about 238 BC",
+  "hook": "Another Hannibal dies on the cross of his enemy",
+  "status": "compared",
+  "compared": {
+    "hash": "3d65c109ceb7ac8ce613a4b88fea1ae9dfadbf81bbff93c813dde362356a55a4"
+  }
+}

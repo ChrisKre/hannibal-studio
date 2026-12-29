@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says that when some Libyans demanded their pay Gesco told them to ask their general Mathos for it; they seized the money, put Gesco and the Carthaginians with him in chains, and from then on were openly at war with Carthage",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "he refused to produce the pay, and bade them go and ask their general Mathōs for it"
+    },
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "they first made a raid upon the money that was kept in readiness, and then arrested Gesco and the Carthaginians with him"
+    },
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "manacled Gesco and his staff"
+    },
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "Thenceforth they were at open war with Carthage"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "One sharp answer, and the paymaster is in chains",
+  "status": "compared",
+  "compared": {
+    "hash": "d534f899b58267986aae485663006e64cb0d738a75b27841489c4a6699635249"
+  }
+}

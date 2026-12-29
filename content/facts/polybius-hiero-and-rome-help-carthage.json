@@ -1,0 +1,24 @@
+{
+  "claim": "Polybius says Hiero of Syracuse helped Carthage because it suited him that it should not perish and leave Rome without a rival; Rome let its merchants supply Carthage and not the rebels, and refused at that time both Sardinia, when the mutineers called it in, and Utica",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-83",
+      "words": "it was for his interest, with a view alike to his own sovereignty and to his friendship with Rome, that Carthage should not perish, and so leave the superior power to work its own will without resistance"
+    },
+    {
+      "source": "polybius-shuckburgh-1-83",
+      "words": "They allowed their merchants to export to Carthage whatever from time to time was wanted, and prohibited those who were exporting to the mutineers"
+    },
+    {
+      "source": "polybius-shuckburgh-1-83",
+      "words": "invited their interference on the island, they did not respond to the invitation; nor when the people of Utica offered them their submission did they accept it"
+    }
+  ],
+  "when": "about 239 BC",
+  "hook": "Rome helps Carthage and turns Sardinia down",
+  "status": "compared",
+  "compared": {
+    "hash": "6febb007e7d8a2804a970fa199d17eeaf285a091128b2096fc5892d61d76812f"
+  }
+}

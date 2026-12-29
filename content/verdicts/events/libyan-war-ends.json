@@ -1,8 +1,8 @@
 {
   "event": "libyan-war-ends",
-  "hash": "445f2a2c8ddc93b6cd119317c56860c8d694a96b68a724895f6c6599b1b1c1d6",
+  "hash": "e0327f1095eab6feae3d168462444f872d193424b07b8fca5207a36d4bbf7e57",
   "verdict": "supported",
-  "reason": "Greek 1.88 [1]-[5] places the end of the war in Libya, with Carthage master of Libya again. The guessed 238-237 agrees with Hoyos c3.6, which puts the last stage around autumn 238 and peace early in 237.",
+  "reason": "Polybius 1.88 (Greek and English) says Carthage regained its rule over Libya, and Hoyos c3.6 puts the last stage around autumn 238 and peace in early 237, which fits the guessed span.",
   "by": "fact-verifier",
-  "date": "2026-12-08"
+  "date": "2026-12-29"
 }

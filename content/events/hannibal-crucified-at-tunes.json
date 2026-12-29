@@ -1,0 +1,45 @@
+{
+  "title": "Mathos breaks out at Tunes and crucifies the general Hannibal",
+  "facts": [
+    "polybius-two-on-one-cross"
+  ],
+  "who": [
+    "mathos",
+    "hamilcar",
+    "carthage"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-two-on-one-cross"
+    ]
+  },
+  "there": [
+    {
+      "who": "mathos",
+      "from": [
+        "polybius-two-on-one-cross"
+      ]
+    },
+    {
+      "who": "hamilcar",
+      "from": [
+        "polybius-two-on-one-cross"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "238",
+      "to": "238",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "the-saw"
+  ],
+  "before": [
+    "libyan-war-ends"
+  ]
+}

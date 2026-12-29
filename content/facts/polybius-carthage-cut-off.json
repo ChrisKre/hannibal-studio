@@ -1,0 +1,28 @@
+{
+  "claim": "Polybius says as many as seventy thousand Libyans joined Mathos; his men besieged Utica and Hippo Zarytus, which had refused to revolt, and held Tunes, and so cut Carthage off from the open country",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-70",
+      "words": "one of which laid siege to Utica, the other to Hippo Zarytus, because these two cities refused to participate in the revolt"
+    },
+    {
+      "source": "polybius-shuckburgh-1-73",
+      "words": "being joined by as many as seventy thousand Libyans"
+    },
+    {
+      "source": "polybius-shuckburgh-1-73",
+      "words": "they kept firm possession of the encampment at Tunes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-73",
+      "words": "having thus cut off the Carthaginians from the open country"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "Carthage is shut off from its own land",
+  "status": "compared",
+  "compared": {
+    "hash": "819256158697e3315b989de0b9a1f35a3ea3a88627218cc5460d581ae8c8023d"
+  }
+}

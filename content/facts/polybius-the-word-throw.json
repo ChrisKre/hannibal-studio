@@ -1,0 +1,20 @@
+{
+  "claim": "Polybius says that at the meetings of the mercenaries only Spendius and Mathos were heard and anyone else who tried to speak was stoned, whichever side he was on; so the whole army came to understand one word, 'throw', though it had no other word in common",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "whoever did attempt to speak was promptly stoned to death"
+    },
+    {
+      "source": "polybius-shuckburgh-1-69",
+      "words": "the whole army learnt the meaning of the word throw, although there was not another word which was intelligible to them all in common"
+    }
+  ],
+  "when": "after the peace of 241 BC",
+  "hook": "An army of many languages shares one word: throw",
+  "status": "compared",
+  "compared": {
+    "hash": "d1e680b3c1b27f80e7a33832afbadc503a2627a121d268c83b135f03b83bcad8"
+  }
+}
