@@ -9,7 +9,7 @@ import { breaksAt, meetingsOf } from "../scene/foe-hand.ts";
 import type { Bends } from "../scene/lead.ts";
 import { type Scene, timeOf } from "../scene/model.ts";
 import { type March, marchOf, passes, pieceOfUnit, type Ref, type Source, sourceOf, standing, unitOf } from "../scene/unit-hand.ts";
-import { BEND, PIECE } from "../studio/names.ts";
+import { BEND, DEED, PIECE } from "../studio/names.ts";
 import type { Op } from "../studio/ops.ts";
 import { aloneOps, endOps, giveOps, removeOps, shiftOps, splitWay, timeOps, unitField, versionOps } from "../studio/unit-ops.ts";
 import { button, el } from "./dom.ts";
@@ -35,6 +35,17 @@ export interface Hold {
   end: boolean;
 }
 
+/** "Fußvolk der Volker, 1. und 2. von 3" as one name, whatever the order. */
+export function together(names: string[]): string {
+  const lines = new Map<string, { of: string; places: number[] }>();
+  for (const name of names) {
+    const [, line, place, of] = /^(.*), (\d+)\. von (\d+)$/.exec(name) ?? [];
+    if (line) lines.set(line, { of: of!, places: [...(lines.get(line)?.places ?? []), Number(place)].sort((p, q) => p - q) });
+    else lines.set(name, { of: "", places: [] });
+  }
+  return [...lines].map(([line, { of, places }]) => (!of ? line : places.length === Number(of) ? `${line}, alle ${of}` : `${line}, ${places.map((p) => `${p}.`).join(" und ")} von ${of}`)).join("; ");
+}
+
 export function mountDeeds(hooks: DeedHooks) {
   const at = (target: string) => {
     const u = unitAt(target)!;
@@ -43,7 +54,7 @@ export function mountDeeds(hooks: DeedHooks) {
   const from = (target: string, d: Deed): Source => sourceOf(hooks.scene(), at(target).battle, at(target).id, d);
   const things = (n: number) => (n > 1 ? ` (${n} Einheiten zusammen)` : "");
   /** Who gives way or breaks is an event: set by hand it needs a fact or a reason. Null when the owner cancels. */
-  const reasoned = async (target: string, thing: string | null, ops: Op[]): Promise<Op[] | null> => {
+  const reasoned = async (target: string, thing: string | null, ops: Op[], what: string): Promise<Op[] | null> => {
     const [, battle, list, i] = (thing ?? "").split("/") as [string, string, "steps" | "ends" | "meet" | undefined, string | undefined];
     // From which side they came may be what a source says.
     if (list === "meet" && ops.some((o) => o.op === "set" && o.field === "from") && !hooks.scene().file.battles[Number(battle)]!.meet![Number(i)]!.why) {
@@ -52,14 +63,15 @@ export function mountDeeds(hooks: DeedHooks) {
     }
     const x = list === "steps" || list === "ends" ? (at(target).b[list]?.[Number(i)] as (BattleStep | End) | undefined) : undefined;
     if (!x || x.why || !("how" in x || x.do === "give" || x.do === "flee")) return ops;
-    const why = await hooks.why("Wann jemand weicht oder flieht, ist ein Ereignis. Sag in einem Satz, warum es so ist, oder nenne den Fakt.");
+    const why = await hooks.why(`${what}. Wann jemand weicht oder flieht, ist ein Ereignis. Sag in einem Satz, warum es so ist, oder nenne den Fakt.`);
     return why === null ? null : [{ op: "set", scene: hooks.name, target: thing!, field: "why", value: why }, ...ops];
   };
   const change = async (target: string, thing: string | null, ops: Op[], note: string) => {
-    const all = await reasoned(target, thing, ops);
+    const all = await reasoned(target, thing, ops, note);
     if (all?.length) await hooks.act(all, note);
   };
 
+  const who = (target: string, units: string[]) => together((units.length ? units : [at(target).id]).map((u) => hooks.nameOf(`battles/${at(target).battle}/units/${u}`)));
   const holdOf = (target: string, d: Deed): Hold => {
     const s = from(target, d);
     const thing = s.list === "steps" || s.list === "ends" || (s.list === "meet" && !!s.start);
@@ -69,9 +81,11 @@ export function mountDeeds(hooks: DeedHooks) {
   const pulled = (target: string, d: Deed, part: keyof Hold, by: number): Promise<unknown> => {
     const [s, scene] = [from(target, d), hooks.scene()];
     const ref = part === "start" ? s.start : part === "end" ? s.end : null;
-    if (ref && !(part === "start" && s.list === "steps" && s.end === null)) return change(target, ref.target, timeOps(scene, hooks.name, ref, ref.second + by), "Neue Zeit");
+    // Who else does it goes along, and is named.
+    const said = `${who(target, s.units)}: ${DEED[d.do]} ${part === "end" ? `bis ${hooks.clock(d.to + by)}` : `ab ${hooks.clock(d.from + by)}`}`;
+    if (ref && !(part === "start" && s.list === "steps" && s.end === null)) return change(target, ref.target, timeOps(scene, hooks.name, ref, ref.second + by), said);
     // The pace is fixed: who is to arrive later sets off later.
-    return change(target, s.target, shiftOps(hooks.name, s, by), "Neue Zeit");
+    return change(target, s.target, shiftOps(hooks.name, s, by), said);
   };
 
   const pick = <T extends string>(now: T, names: Record<T, string>, title: string, then: (v: T) => void) => {
@@ -79,8 +93,8 @@ export function mountDeeds(hooks: DeedHooks) {
     p.addEventListener("change", () => then(p.value as T));
     return p;
   };
-  const timeRow = (target: string, ref: Ref) => {
-    const set = (to: number) => change(target, ref.target, timeOps(hooks.scene(), hooks.name, ref, to), "Neue Zeit");
+  const timeRow = (target: string, ref: Ref, what: string, units: string[]) => {
+    const set = (to: number) => change(target, ref.target, timeOps(hooks.scene(), hooks.name, ref, to), `${who(target, units)}: ${what} ${hooks.clock(to)}`);
     const b = (text: string, title: string, to: () => number) => button(text, () => void set(to()), { class: "mini", title });
     return el("span", {}, `${hooks.clock(ref.second)} `, b("−0,5", "eine halbe Sekunde früher", () => ref.second - 0.5), b("+0,5", "eine halbe Sekunde später", () => ref.second + 0.5), b("jetzt", "auf die Sekunde des Schiebers", () => hooks.time()));
   };
@@ -114,16 +128,7 @@ export function mountDeeds(hooks: DeedHooks) {
   const meetingRows = (battle: number, id: string, d: Deed): [string, string | Node][] => {
     const [scene, name] = [hooks.scene(), (u: string) => hooks.nameOf(`battles/${battle}/units/${u}`)];
     const b = scene.file.battles[battle]!;
-    /** "Fußvolk der Volker, 1. bis 3. von 3" as one name, whatever the order. */
-    const list = (ids: string[]) => {
-      const lines = new Map<string, { of: string; places: number[] }>();
-      for (const id of ids) {
-        const [, line, place, of] = /^(.*), (\d+)\. von (\d+)$/.exec(name(id)) ?? [];
-        if (line) lines.set(line, { of: of!, places: [...(lines.get(line)?.places ?? []), Number(place)].sort((p, q) => p - q) });
-        else lines.set(name(id), { of: "", places: [] });
-      }
-      return [...lines].map(([line, { of, places }]) => (!of ? line : places.length === Number(of) ? `${line}, alle ${of}` : `${line}, ${places.map((p) => `${p}.`).join(" und ")} von ${of}`)).join("; ");
-    };
+    const list = (ids: string[]) => together(ids.map(name));
     const rows: [string, string | Node][] = meetingsOf(b, id).filter(({ m }) => timeOf(m.contact, scene.beats) < d.to + 0.5).flatMap(({ m, i }): [string, string | Node][] => {
       const mine = m.units.includes(id);
       const target = `battles/${battle}/meet/${i}`;
@@ -158,13 +163,15 @@ export function mountDeeds(hooks: DeedHooks) {
     }
     if (d) {
       const s = sourceOf(scene, battle, id, d);
-      if (s.start) rows.push([d.do === "fight" ? "Berührung" : "Beginnt", timeRow(target, s.start)]);
-      if (s.end) rows.push([d.do === "fight" ? "Bis einer geht" : "Endet", timeRow(target, s.end)]);
+      if (s.start) rows.push([s.list === "meet" ? "Berührung" : "Beginnt", timeRow(target, s.start, s.list === "meet" ? "Berührung" : `${DEED[d.do]} ab`, s.units)]);
+      if (s.end) rows.push([d.do === "fight" ? "Bis einer geht" : "Endet", timeRow(target, s.end, `${DEED[d.do]} bis`, s.units)]);
       if (s.list === "steps" && d.do === "march") {
         const w = marchOf(scene, battle, s.index);
         if (w) rows.push(...marchRows(battle, s.index, w));
       }
-      if (d.do === "attack" || d.do === "fight") rows.push(...meetingRows(battle, id, d), ...versionRow(battle));
+      // Pushed or giving way because the version plays it so, they are still in the fight.
+      const inFight = d.do === "fight" || (!s.target && (d.do === "push" || d.do === "give"));
+      if (d.do === "attack" || inFight) rows.push(...meetingRows(battle, id, d), ...versionRow(battle));
       if (s.list === "ends") rows.push(["Wie", pick(b.ends![s.index]!.how, { withdraw: "geordnet zurück", flee: "in alle Richtungen" }, "Wie sie den Kampf verlassen", (v) => void change(target, s.target, [{ op: "set", scene: hooks.name, target: s.target!, field: "how", value: v }], v === "flee" ? "Fliehen" : "Ziehen sich zurück"))]);
       const give = s.list === "steps" ? b.steps[s.index] : undefined;
       if (give?.do === "give")
@@ -174,7 +181,7 @@ export function mountDeeds(hooks: DeedHooks) {
       if (alone.length) actions.push(button("Nur diese Einheit für sich", () => void change(target, s.target, alone, "Einheit für sich genommen"), { title: "Danach änderst du nur noch, was diese eine tut" }));
       if (s.target && d.do !== "land") actions.push(button("Das hier löschen", () => void hooks.act(removeOps(b, hooks.name, battle, s), `Gelöscht${things(s.units.length)}`), { title: `Nimmt weg, was sie jetzt tut${things(s.units.length)}` }));
       if (!s.target && !["stand", "fight"].includes(d.do)) rows.push(["Woher", "Das macht die Fassung des Gefechts. Es hat keinen eigenen Balken zum Ziehen"]);
-      if (d.do === "fight" && b.version !== undefined) {
+      if (inFight && b.version !== undefined) {
         const doing = (text: string, title: string, make: (why: string) => Op[]) =>
           button(text, async () => {
             const why = await hooks.why(`${text}, ab ${hooks.clock(t)}: Das ist ein Ereignis. Sag in einem Satz, warum es so ist, oder nenne den Fakt.`);
@@ -184,7 +191,9 @@ export function mountDeeds(hooks: DeedHooks) {
         if (b.meet?.length) actions.push(doing("Zurückziehen", "Geordnet aus dem Kampf", (w) => endOps(scene, hooks.name, battle, [id], t, "withdraw", w)), doing("Fliehen", "Sie laufen davon", (w) => endOps(scene, hooks.name, battle, [id], t, "flee", w)));
       }
     }
-    if (on && !on.anchor && on.last !== null) actions.push(button(`Zu ${hooks.clock(on.last)} gehen`, () => hooks.seek(on.last!), { title: "Dort lässt sie sich verschieben und drehen" }));
+    // Who never marched is held by the place it began at; the last second it stood there is where a pull can be seen.
+    const stood = on && !on.anchor ? on.last : d && ["fight", "push", "give", "flee"].includes(d.do) ? (battleDeeds(scene, battle).get(id)?.findLast((q) => q.to <= d.from + 0.01 && ["stand", "land"].includes(q.do))?.to ?? null) : null;
+    if (stood !== null) actions.push(button(`Zu ${hooks.clock(stood - 0.1)} gehen`, () => hooks.seek(stood - 0.1), { title: "Dort lässt sie sich verschieben und drehen" }));
     const words = !on
       ? "Jetzt ist sie nicht da."
       : on.anchor && d && ["stand", "land"].includes(d.do)

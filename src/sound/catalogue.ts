@@ -266,7 +266,7 @@ export function licenceOfUrl(url: string): string | undefined {
   return undefined;
 }
 
-const UA = { "user-agent": "hannibal-studio-sounds/1 (sound catalogue; low volume)" };
+const UA = { "user-agent": "map-studio-sounds/1 (sound catalogue; low volume)" };
 
 /** What a Freesound sound page says about the sound: author, title, licence and its best preview. */
 export function readFreesoundPage(html: string): { author: string; title: string; licenceUrl: string; preview: string } {

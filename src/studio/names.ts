@@ -7,6 +7,7 @@ import type { Men } from "../scene/counts.ts";
 import type { LeaderKey, Order } from "../scene/host.ts";
 import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
+import { GERMAN } from "../scene/settings.ts";
 
 /** One of it, and several. */
 const WHAT: Record<string, [string, string]> = {
@@ -23,33 +24,16 @@ const WHAT: Record<string, [string, string]> = {
   fire: ["Feuer", "Feuer"],
   blaze: ["Brand", "Brände"],
 };
-export const SIDES: Record<string, string> = { carthage: "Karthager", rome: "Römer", gauls: "Gallier", neutral: "ohne Seite" };
-/** Whose it is, where the scene names somebody (`for`, an id of content/entities). */
-const WHOSE: Record<string, string> = {
-  hannibal: "Hannibals",
-  hanno: "Hannos",
-  "publius-scipio": "Scipios",
-  "gnaeus-scipio": "Gnaeus Scipios",
-  volcae: "der Volker",
-  boii: "der Boier",
-  allobroges: "der Allobroger",
-  "numidian-horse": "der Numider",
-  numidians: "der Numider",
-  "numidian-cavalry": "der Numider",
-  "carthaginian-army": "Hannibals",
-  "carthaginian-cavalry": "der Karthager",
-  "roman-cavalry": "der Römer",
-};
-const PEOPLE: Record<string, string> = { hannibal: "Hannibal", hanno: "Hanno", "publius-scipio": "Publius Scipio", "gnaeus-scipio": "Gnaeus Scipio" };
+export const SIDES: Record<string, string> = { ...GERMAN.sides, neutral: "ohne Seite" };
 /** An id as words, for who has no name here. */
 const words = (id: string) => id.replaceAll("-", " ").replace(/^./, (c) => c.toUpperCase());
 
 export function groupName(g: Pick<Group, "element" | "side" | "for" | "count">): string {
-  if (g.element === "counter.hero") return PEOPLE[g.for ?? ""] ?? words(g.for ?? "Porträt");
+  if (g.element === "counter.hero") return GERMAN.people[g.for ?? ""] ?? words(g.for ?? "Porträt");
   const [one, many] = WHAT[g.element ?? ""] ?? [g.element ?? "Gruppe", g.element ?? "Gruppe"];
   // A unit stands for a body of men, so its number of marks says nothing; boats and animals can be counted.
   const what = g.count === 1 || one === many ? one : g.element?.startsWith("counter.") ? many : `${g.count} ${many}`;
-  const whose = WHOSE[g.for ?? ""] ?? (g.side && g.side !== "neutral" && SIDES[g.side] ? `der ${SIDES[g.side]}` : "");
+  const whose = GERMAN.whose[g.for ?? ""] ?? (g.side && g.side !== "neutral" && SIDES[g.side] ? `der ${SIDES[g.side]}` : "");
   return whose ? `${what} ${whose}` : what;
 }
 
@@ -67,7 +51,7 @@ export function countOf(k: Men): string {
   return parts.join(", ") || (k.few ? "wenige" : "unbekannt");
 }
 /** The kinds of troops a unit of a fight can be drawn as. */
-export const PIECE: Record<string, string> = { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.numidians": "Numidische Reiter", "block.elephants": "Elefanten", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" };
+export const PIECE: Record<string, string> = GERMAN.pieces;
 
 const SHOWN: Record<string, string> = { hidden: "verborgen", visible: "sichtbar", named: "mit Namen", lit: "hervorgehoben", large: "groß" };
 export const cityName = (id: string, how: string) => `${id === "*" ? "alle" : words(id)} ${SHOWN[how] ?? how}`;

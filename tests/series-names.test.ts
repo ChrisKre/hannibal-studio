@@ -13,18 +13,13 @@ const read = (f: string) => JSON.parse(readFileSync(join(ROOT, f), "utf8"));
 const SHARED = ["scene", "web", "studio", "map", "film", "sound", "voice", "geo"];
 /** Lines of code (not of comments) that still name something of a series. Moved one? Lower its number. */
 const LEFT: Record<string, number> = {
-  "src/map/stills.ts": 1,
   "src/scene/battle.ts": 2,
   "src/scene/block-elements.ts": 2,
   "src/scene/blocks.ts": 1,
   "src/scene/canvas.ts": 1,
   "src/scene/elements.ts": 2,
   "src/scene/release.ts": 1,
-  "src/sound/catalogue.ts": 1,
-  "src/studio/mcp.ts": 3,
-  "src/studio/names.ts": 7,
   "src/web/block-cities.ts": 8,
-  "src/web/world.ts": 1,
 };
 
 function names(): RegExp {

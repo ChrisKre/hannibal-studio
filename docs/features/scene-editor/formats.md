@@ -37,6 +37,7 @@ Every operation leaves a scene the renderer can read (`resolve` in `src/scene/mo
 | `GET /session/changes` | What changed since the session began, thing by thing, as `studio -- changes` |
 | `GET /session/before?scene=ID&object=OBJECT` | The scene as it is, with that one thing as it was at the start |
 | `POST /session/reject` `{ keys: ["SCENE:OBJECT"] }` | Puts those things back, as `studio -- reject` |
+| `GET /claims?facts=a,b` | What these facts say, by id; the words question shows it |
 | `GET /takes?scene=ID`, `GET /takes/scene?scene=ID&set=SET&label=A` | The agent's takes of a scene, and the scene as one take leaves it |
 | `POST /session/pick` `{ set, picks }` | Applies the owner's picks, as `studio -- pick` |
 | `POST /session/keep` `{ why? }` | Hands in; `why` goes on each correction |

@@ -13,7 +13,7 @@ import { held } from "../scene/block-ground.ts";
 import { type Then } from "../scene/block-map.ts";
 import { BANNER, COMMANDERS, leaderWide, numberOf } from "../scene/host.ts";
 import { CITY_SHOWS, type CityLook, type Moment, momentOf, type View } from "../scene/model.ts";
-import { CAMPAIGN, CAPITALS, CITIES, REALMS } from "../scene/settings.ts";
+import { CAMPAIGN, CAPITALS, CITIES, GERMAN, REALMS } from "../scene/settings.ts";
 import type { Note, Notebook, NoteStep } from "../studio/note-format.ts";
 import { drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -97,7 +97,6 @@ export function when(s: Step | undefined): string {
 }
 const LOOK_NAMES: Record<(typeof CITY_SHOWS)[number], string> = { hidden: "unsichtbar", visible: "sichtbar, ohne Namen", named: "mit Namen", lit: "im Licht", large: "groß und im Licht" };
 const lookOf = (how: string): CityLook => [0, 1, 2, 3].map((i) => (CITY_SHOWS.indexOf(how as "lit") > i ? 1 : 0)) as CityLook;
-const NAMES: Record<string, string> = { rome: "Rom", carthage: "Karthago", spain: "Spanien", italy: "Italien", africa: "Afrika", sicily: "Sizilien", "juno-lacinia": "Tempel der Juno Lacinia", "court-of-prusias": "Hof des Königs Prusias", "publius-scipio": "Scipio der Ältere (Publius)", "scipio-africanus": "Scipio der Jüngere (Africanus)", "hasdrubal-barca": "Hasdrubal, Hannibals Bruder" };
 const KIND = { ruled: "", allied: ", als Verbündeter" };
 const STATES: Record<Note["state"], string> = { draft: "Entwurf", sent: "geschickt", answered: "beantwortet", kept: "übernommen", refused: "verworfen" };
 const [CROSSING, STEP, HOLD] = [900, 900, 2400];
@@ -139,7 +138,7 @@ export async function main(store: Store = serverStore()): Promise<void> {
   const labels = new Map([...(stage.places ?? []), ...(realms.towns ?? [])].map((p) => [p.id, p.label]));
   const founding = new Set(realms.towns?.map((t) => t.after));
   const areas = new Map(realms.areas.map((a) => [a.id, a]));
-  const nameOf = (id: string) => NAMES[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? COMMANDERS[id]?.name ?? world.people?.[id] ?? id;
+  const nameOf = (id: string) => GERMAN.on_the_map[id] ?? labels.get(id) ?? areas.get(id)?.name ?? world.places[id]?.name ?? COMMANDERS[id]?.name ?? world.people?.[id] ?? id;
   const colourOf = (holder: string) => (style.sides as Record<string, { top: string }>)[realms.sides[holder]!]?.top ?? style.campaign.city_free;
   // A little more than fits, so that the camera's own limit (`held`) shows the stage from edge to edge.
   const whole = (): View => ({ x: shot.x, y: shot.y, mpu: 1990 });
