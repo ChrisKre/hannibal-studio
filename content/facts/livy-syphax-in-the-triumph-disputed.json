@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says King Syphax died at Tibur shortly before the triumph, so that the crowd did not see him, and was given a public funeral; but he adds that Polybius, a writer not to be despised, says the king was led in the triumph",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "livy-latin-30-45",
+      "words": "morte subtractus spectaculo magis hominum quam triumphantis gloriae Syphax est, Tiburi haud ita multo ante mortuus"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "publico funere est elatus"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "hunc regem in triumpho ductum Polybius, haudquaquam spernendus auctor, tradit"
+    }
+  ],
+  "hook": "Was the captive king led through Rome, or was he already dead?",
+  "status": "compared",
+  "compared": {
+    "hash": "079f69c4a8052ff8a6577e3fe42681ab52a13d5f2339f939bf5e6b6e6b6e8667"
+  }
+}

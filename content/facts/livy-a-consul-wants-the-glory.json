@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says the consul Gnaeus Lentulus burned to have Africa as his province, for an easy victory or the glory of ending so great a war, and blocked the Senate's vote on the peace; the people were asked instead, and all the tribes voted for peace, with Publius Scipio to make it and to bring the army home",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-40",
+      "words": "Lentulus consul cupiditate flagrabat provinciae Africae, seu bellum foret, facilem victoriam, seu iam finiretur, finiti tanti belli se consule gloriam petens"
+    },
+    {
+      "source": "livy-latin-30-43",
+      "words": "senatus consulto intercessit"
+    },
+    {
+      "source": "livy-latin-30-43",
+      "words": "omnes tribus iusserunt; pacem dare P. Scipionem, eundem exercitum deportare"
+    }
+  ],
+  "hook": "A consul wants the glory of ending Scipio's war",
+  "status": "compared",
+  "compared": {
+    "hash": "a0b22ae315880306ffcf158ae2a3bf21a6ccbbb87f0b40fd363c1fbd6e6247b2"
+  }
+}

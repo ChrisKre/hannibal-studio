@@ -1,0 +1,8 @@
+{
+  "event": "carthages-fleet-burned",
+  "hash": "812b54e9932da5e0bd59e4849df6642090b4f5c59459f440a1f7d8c43eda3ad1",
+  "verdict": "supported",
+  "reason": "Livy 30.43.12-13 gives the burning on Scipio's order and the punishment of the deserters; 201 is marked guessed and nothing in the passage contradicts it.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

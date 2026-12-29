@@ -1,0 +1,23 @@
+{
+  "claim": "Livy says Scipio travelled through an Italy glad of peace as much as of victory; townspeople and crowds of country folk lined the roads, and he entered Rome in the most brilliant of all triumphs; he brought a hundred and twenty-three thousand pounds of silver into the treasury and gave each soldier four hundred bronze asses",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-45",
+      "words": "per laetam pace non minus quam victoria Italiam"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "agrestium etiam turba obsidente vias, Romam pervenit triumphoque omnium clarissimo urbem est invectus"
+    },
+    {
+      "source": "livy-latin-30-45",
+      "words": "pondo centum viginti tria milia. militibus ex praeda quadringenos aeris divisit"
+    }
+  ],
+  "hook": "Country people line the roads to see Scipio come home",
+  "status": "compared",
+  "compared": {
+    "hash": "2fbf9fcd5e63f1fcd7be0b77e2275d9f5669206dbc7f100641576e1bfaf1d334"
+  }
+}

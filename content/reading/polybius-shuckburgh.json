@@ -1286,6 +1286,34 @@
       "facts": [],
       "covered": [],
       "note": "Antiochus at Armosata: outside the war. Shuckburgh's numbers in book 8 differ from the Greek edition's."
+    },
+    "15.17": {
+      "date": "2026-12-28",
+      "hash": "e127f8b52b21ac04e7c421149fbcc9c809b4714e5b4eac96eeb3eb3756313d45",
+      "facts": [],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.18": {
+      "date": "2026-12-28",
+      "hash": "140670c6a3e37dde009cd882439f69f6777d318b4e674300709f95bfbd1420a2",
+      "facts": [
+        "polybius-carthage-keeps-its-laws",
+        "polybius-masinissas-claim-in-the-peace"
+      ],
+      "covered": [
+        "peace-terms-201"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "15.19": {
+      "date": "2026-12-28",
+      "hash": "2696b4db64954c81dd12c6b1a22a27c1503ab0d45d832f63bfb91c1b2c68f422",
+      "facts": [
+        "hannibal-pulls-a-speaker-down"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

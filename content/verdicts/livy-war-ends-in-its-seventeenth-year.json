@@ -1,0 +1,8 @@
+{
+  "fact": "livy-war-ends-in-its-seventeenth-year",
+  "hash": "3cc2b2f5a6f2391d95d592cf241536aab3800f21adbdaad7481ff7cccf305bce",
+  "verdict": "supported",
+  "reason": "Livy 30.44.1-2 puts the start twenty-three years after the peace of Lutatius and Manlius, which amounts to the twenty-third year after it, and the end in the seventeenth year.",
+  "by": "fact-verifier",
+  "date": "2026-12-28"
+}

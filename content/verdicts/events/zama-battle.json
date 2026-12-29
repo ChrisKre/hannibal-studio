@@ -1,8 +1,8 @@
 {
   "event": "zama-battle",
-  "hash": "1c73bc5f287d760a994c7a36f61e20bccb5cbe50d71e4b32ba486f528a609e38",
+  "hash": "0c6d362c5b14d4c66f10ae41bdf5131c32dc1bdf05fe5a33e35855600c6386f1",
   "verdict": "supported",
-  "reason": "Polybius 15.12-15.16 and Livy 30.33 and 30.35 tell the battle with these people; Zama and 202 BC are marked guessed and the event's own passages do not contradict them (but Polybius 15.5-15.6 and Livy 30.29 [8]-[10], elsewhere in the packet, move the camps to near Naragara before the battle).",
+  "reason": "Polybius 15.12, 15.14 and 15.15 and Livy 30.33 and 30.35 put Hannibal, Scipio and Masinissa on the field in person, with the elephants in front. Place and year are marked as guesses, and the modern pages agree with the Zama region and 202.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

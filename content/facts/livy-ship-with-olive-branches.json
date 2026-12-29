@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that when Scipio sailed towards the harbour of Carthage after the battle, a ship decked with woollen bands and olive branches came to meet him; on board were ten leading men of the city, sent on Hannibal's advice to ask for peace, and Scipio told them only to come to Tunis",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-36",
+      "words": "velata infulis ramisque oleae Carthaginiensium occurrit navis. decem legati erant, principes civitatis, auctore Hannibale missi ad petendam pacem"
+    },
+    {
+      "source": "livy-latin-30-36",
+      "words": "nullum iis aliud responsum datum quam ut Tynetem venirent"
+    }
+  ],
+  "hook": "A ship hung with olive branches comes out to meet Scipio",
+  "status": "compared",
+  "compared": {
+    "hash": "dcf4c8fe271b2b15a58578b24f1e50fa8b26cb05613ebf9ab49404480e1cb70a"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "claim": "Livy says people tell that when the first payment was due and Carthage's senators wept, Hannibal was seen laughing; it was the laugh of a man almost out of his mind with grief, he said: the time to weep had been when their weapons were taken and their ships burned, but now they cried because each had to pay from his own purse",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-30-44",
+      "words": "ridentem Hannibalem ferunt conspectum"
+    },
+    {
+      "source": "livy-latin-30-44",
+      "words": "non laeti, sed prope amentis malis cordis hunc quem increpatis risum esse"
+    },
+    {
+      "source": "livy-latin-30-44",
+      "words": "tunc flesse decuit cum adempta sunt nobis arma, incensae naves, interdictum externis bellis"
+    },
+    {
+      "source": "livy-latin-30-44",
+      "words": "nunc, quia tributum ex privato conferendum est, tamquam in publico funere comploratis"
+    }
+  ],
+  "hook": "The senators weep over the money, and Hannibal laughs",
+  "status": "compared",
+  "disputed_by": [
+    "hoyos-the-laugh-is-probably-invented"
+  ],
+  "compared": {
+    "hash": "e9f616e272d19665ae5d865c180db0c7e6de708db94ee08f48889b4551f088de"
+  }
+}

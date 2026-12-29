@@ -1,8 +1,8 @@
 {
   "event": "masinissa-reaches-scipio-before-zama",
-  "hash": "6dd4f764c11bc0279a3321b39b521e371bdd4098e4a75ed6781b038eb138bdb4",
+  "hash": "09cb72b547d3359412442cd6b9a904ab148a71133408ae661ec8a16c917b6a69",
   "verdict": "supported",
-  "reason": "Polybius 15.5 tells the arrival and welcome, and Livy 30.29 [4] reports the arrival; 202 BC is marked guessed and not contradicted.",
+  "reason": "Polybius 15.5 and Livy 30.29.4 bring Masinissa to Scipio before the battle (they differ on the exact day), and Hoyos c14.5 puts his arrival in autumn 202, which fits the guessed year.",
   "by": "fact-verifier",
   "date": "2026-12-28"
 }

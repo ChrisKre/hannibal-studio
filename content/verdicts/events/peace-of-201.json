@@ -1,8 +1,8 @@
 {
   "event": "peace-of-201",
-  "hash": "4930a032b8567c532fa63869d8f80a4d821f710dc370bf112b2f2782526207bc",
+  "hash": "09e7b1efa69109f279d7f7a724d7283a3c35ccf0c996f1e12a1b68418fb1217b",
   "verdict": "supported",
-  "reason": "Polybius 15.18 gives the Roman terms, including the surrender of warships and elephants. No place is given, and the guessed 202-201 BC is not contradicted.",
+  "reason": "Polybius 15.18 has the terms handing over the elephants and all warships except ten triremes (so not quite the whole fleet), and Livy 30.44 has the ships burned and the war ended under the consuls Cornelius and Aelius; the 202-201 date is marked guessed and no passage contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }
