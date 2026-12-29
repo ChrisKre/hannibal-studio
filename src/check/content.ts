@@ -576,6 +576,16 @@ export function checkProject(root: string, only?: string[]): Issue[] {
   if (!wanted || wanted.some((w) => /^content\/notes\//.test(w))) out.push(...noteFileProblems(p.root));
   // Hand edits keep their evidence (#254): a locked thing says what backs it.
   if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) each<SceneFile>("scenes", (id, f) => handEditProblems(f).map((text) => ({ level: "error" as const, where: `scenes/${id}`, text })));
+  // The signs of one film are in one style (#616).
+  if (!wanted || wanted.some((w) => /^content\/scenes\//.test(w))) {
+    const styles = new Map<string, Map<string, string>>();
+    each<SceneFile>("scenes", (id, f) => {
+      const of = styles.get(f.script) ?? styles.set(f.script, new Map()).get(f.script)!;
+      of.set(f.sign_style ?? "", id);
+      return [];
+    });
+    for (const [script, of] of styles) if (of.size > 1) out.push({ level: "warning", where: `scripts/${script}`, text: `its scenes show their signs in different styles: ${[...of].map(([s, id]) => `${s || "the usual one"} (${id})`).join(", ")}` });
+  }
   // Troops at a pace the eye can follow (the owner's feedback on film cut 1, 9 Dec 2026): needs no built stage.
   if (!wanted || wanted.some((w) => /^content\/(scenes|scripts)\//.test(w))) {
     for (const id of p.ids("scenes")) {

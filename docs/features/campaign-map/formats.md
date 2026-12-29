@@ -24,7 +24,7 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 | `on` | What it hangs on: a place, as for a text, or `{ "group": ID }`. With a group it goes along; if a commander leads the group, it stands beside his banner |
 | `screen` | Instead of `on`: a spot in the picture, `[0, 0]` top left to `[1, 1]` bottom right |
 | `beside` | On which side of its place: `left`, `right`, `above`, `below`. Without it the first side with room when it comes; it never changes sides after that |
-| `of` | Whose it is (`carthage`, `rome`, `gauls`, `neutral`), for a style that gives each side its own. Without it, the side of its group |
+| `of` | Whose it is (`carthage`, `rome`, `gauls`, `neutral`), for the side's colour on a card and a style that gives each side its own. Without it, the side of its group |
 | `facts`, `assume`, `without_fact` | What it rests on |
 
 | `sign` | Its own fields | Hangs on |
@@ -42,16 +42,38 @@ The signs of [the toolkit](README.md#the-toolkit) in a scene file, and how their
 
 ## The look: `signs` in `data/block-style.json`
 
-`style` names the look in use. **Another name there changes every sign in every scene, and no scene file.** `src/web/sign-look.ts` reads it.
+`style` names the look films use by default. **A film that wants another names it in its scenes: `"sign_style": "stone"`**, in each scene of the script (`npm run check` warns when they differ). Such a film keeps its look when the default changes. The button "Im ganzen Film so" on the studio page writes it into all of them at once; an agent does it with the operation `set`, target `""`, and only on the owner's word.
+
+| Style | Looks like |
+|---|---|
+| `studio` (the default) | Dark plates with a bronze line, cream bubbles |
+| `stone` | Carved tuff with red letters, after the coffin of Scipio Barbatus |
+| `book` | A painted book: parchment, red titles, a gold first letter |
+| `stone-and-book` | A mix: facts on stone, words and sources in the book |
+
+**To try one on without changing the film:** the picker on the studio page ([how](README.md#signs-made-of-words)), `signs=NAME` in the address of any page that draws a scene, or `npm run scene -- stills SCENE S --signs NAME`.
 
 | Part of a style | Holds |
 |---|---|
 | `lettering` | `title`, `text`, `small`: font (in `src/web/fonts`), weight, size as a share of what the sign asks for, spacing in shares of the size, capitals |
-| `surfaces` | `panel` (labels, cards), `paper` (what a source says), `bubble` (said or thought), `bare` (words without a plate). Each: `paint` and `fill`, `edge` (`kind`: `none`, `top`, `full`; colour, width, radius), `shadow`, `pad` (room for the words, across and down), the colours of the three letterings |
+| `surfaces` | `panel` (labels, cards), `paper` (what a source says), `bubble` (said or thought), `bare` (words without a plate). Each: `paint` and `fill`, `edge` (`kind`: `none`, `top`, `full`; colour, width, radius), `shadow`, `pad` (room for the words: across and down, or left, top, right, bottom), the colours of the three letterings |
 | `pointer` | `line`, `tail` or `dots`, for a label, for speech and for a thought |
 | `shade` | How dark the map goes behind a card for a person, a number and the question |
-| `enter` | `pop` or `fade`, and for how long |
+| `enter` | `pop`, `fade`, `drop` (falls into place) or `unroll`, and for how long |
+| `name`, `what` | Its name in the picker (German), and what it is |
 
-A style may also give each side its own: `{ "what": "…", "by": { "rome": "NAME", "carthage": "NAME", "none": "NAME" } }`; `none` is for everything else and must be there.
+A style made of a material adds:
 
-What colours and letters cannot do (stone, papyrus, a torn edge) is a new function in `PAINTS` or `EDGES` of `src/web/sign-look.ts`. It follows from the box, the unit and a seed alone. The colours of the sides are never part of a style.
+| Part | Holds |
+|---|---|
+| `painter` | Who paints the whole sign: `stone` or `book` (`PAINTERS` in `src/web/sign-sheets.ts`). `paint`, `fill`, `edge` and `shadow` then count only for the name of a land |
+| `material` | The painter's colours: `grain` (`tuff`, `skin`), `base`, `lit` and `cut` edges, and what else it asks for |
+| `finish` | `carved`: the letters are cut into the surface |
+| `points`, `initial` | Points between the words of a short title; a large first letter on cards for a person and the question |
+| `plates` | The signs that get a plate where the studio's style writes on the map: `number`, `question` |
+| `room` | Extra room on large cards and round speech (left, top, right, bottom); the share of the room a label keeps |
+| `land`, `number`, `talk` | Colour and spacing of a land's name; the size of a number; how far a bubble stands from its speaker, and how far aside |
+
+**A mix** names other styles, by side or by kind of sign: `{ "name": "…", "what": "…", "by": { "rome": "NAME", "none": "NAME" } }` or `"by_sign": { "speech": "NAME", "none": "NAME" }`. `none` is for everything else and must be there. A mix may name another mix.
+
+What colours and letters cannot do is a new function: in `PAINTS` or `EDGES` of `src/web/sign-look.ts`, or a painter for the whole sign in `src/web/sign-sheets.ts`. It follows from the box, the pointer and a seed alone, and is painted once and then only moved. The colours of the sides are never part of a style. A new typeface goes into `src/web/fonts/` with its licence and into `signs.fonts`.

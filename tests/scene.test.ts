@@ -134,7 +134,7 @@ test("Options: a light is one of three; npm may have kept its name; the old look
   // Without the `--` (PowerShell drops it) npm keeps the option: the value arrives as a bare word, the name in the environment.
   assert.deepEqual(lightArg(["stills", "s", "2", "day"], { npm_config_light: "true" }), { light: "day", rest: ["stills", "s", "2"] });
   assert.throws(() => lightArg(["s"], { npm_config_light: "true" }), /--light takes one of/);
-  for (const old of ["--look", "--layer", "--counters", "--signs"]) assert.throws(() => lightArg(["s", old, "painted"], {}), /one look, the block style/);
+  for (const old of ["--look", "--layer", "--counters"]) assert.throws(() => lightArg(["s", old, "painted"], {}), /one look, the block style/);
   assert.throws(() => lightArg(["s", "painted"], { npm_config_look: "true" }), /one look, the block style/);
   assert.deepEqual([lightQuery(), lightQuery("golden"), lightQuery("noon")], ["", "&light=golden", ""]);
 });

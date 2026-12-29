@@ -1,11 +1,24 @@
 /** Signs over the campaign map (#616): what is refused, what is warned of, where they stand, and the look that can be switched. Invented scenes. */
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { afterEach, test } from "node:test";
 import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
-import { numbersIn, type Sign, sentenceTimes, signProblems } from "../src/scene/signs.ts";
-import { look } from "../src/web/sign-look.ts";
+import { numbersIn, type Sign, sentenceTimes, signProblems, SIGNS } from "../src/scene/signs.ts";
+import { applyOp } from "../src/studio/ops.ts";
+import { look, painterOf, SIGN_FONTS, SIGN_STYLES } from "../src/web/sign-look.ts";
 import { boxBeside } from "../src/web/signs.ts";
+import { startStudio } from "../src/studio/serve.ts";
+import { drive } from "./drive.ts";
+import { hasChrome, inventedProject, sceneFile } from "./invented.ts";
 import style from "../data/block-style.json" with { type: "json" };
+
+const made: string[] = [];
+const servers: { close(): void }[] = [];
+afterEach(() => {
+  while (servers.length) servers.pop()!.close();
+  while (made.length) rmSync(made.pop()!, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+});
 
 const script: Script = {
   title: "Invented",
@@ -95,5 +108,58 @@ test("Signs: the look is one name; a style may give each side its own, and every
   assert.equal(look("carthage", "sides", styles).what, own.what);
   assert.equal(look(undefined, "sides", styles).what, own.what);
   assert.throws(() => look(undefined, "marble", styles), /no style "marble"/);
-  for (const who of ["rome", "carthage", "gauls", undefined]) assert.ok(look(who).surfaces.bubble.fill);
+  const mix = { ...styles, mix: { what: "m", by_sign: { speech: "sides", none: "studio" } } } as unknown as typeof styles;
+  assert.equal(look("rome", "mix", mix, "speech").what, "other");
+  assert.equal(look("rome", "mix", mix, "number").what, own.what);
+  for (const id of Object.keys(SIGN_STYLES)) for (const who of ["rome", "carthage", "gauls", undefined]) for (const kind of SIGNS) {
+    const l = look(who, id, undefined, kind);
+    assert.ok(l.surfaces.bubble.fill && l.name, id);
+    if (l.painter) assert.ok(painterOf(l) && l.material!.base, id);
+    // Every typeface a style asks for lies in the repo with its licence.
+    for (const t of Object.values(l.lettering)) assert.ok(["Cinzel", "Alegreya Sans"].includes(t.font) || SIGN_FONTS[t.font], t.font);
+  }
+  for (const f of Object.values(SIGN_FONTS)) for (const n of [f.file, f.file.replace(".ttf", "-OFL.txt")]) assert.ok(existsSync(join("src/web/fonts", n)), n);
+});
+
+test("Signs: a command line and a page's address try a style on", async () => {
+  const { signsArg, signsQuery } = await import("../src/scene/command.ts");
+  const { lookOf } = await import("../src/web/scene-load.ts");
+  const line = ["stills", "s", "2", "--signs", "stone"];
+  assert.equal(signsArg(line, {}), "stone");
+  assert.deepEqual(line, ["stills", "s", "2"]);
+  assert.equal(signsArg(["stills", "s", "book"], { npm_config_signs: "true" }), "book");
+  assert.throws(() => signsArg(["--signs", "marble"], {}), /--signs takes one of: studio, stone, book/);
+  assert.deepEqual([signsQuery(), signsQuery("book"), signsQuery("marble")], ["", "&signs=book", ""]);
+  assert.equal(lookOf(new URLSearchParams("signs=stone")).signs, "stone");
+  assert.throws(() => lookOf(new URLSearchParams("signs=marble")), /no style of signs "marble"/);
+});
+
+test("Signs: a film keeps a style of its own; the owner's choice locks nothing", () => {
+  const f = scene([]).file as SceneFile;
+  assert.throws(() => resolve({ ...f, sign_style: "marble" }, script, null), /no style "marble"/);
+  const files = { a: { ...f }, b: { ...f } };
+  for (const id of ["a", "b"]) applyOp(files, { op: "set", scene: id, target: "", field: "sign_style", value: "stone" }, "owner", { script: () => script });
+  assert.deepEqual([files.a.sign_style, files.b.sign_style, files.a.locked], ["stone", "stone", undefined]);
+});
+
+test("Editor in Chrome: a style of signs is tried on without touching a file, then kept for every scene of the film", { skip: !hasChrome() && "Chrome not found" }, async () => {
+  const dir = inventedProject(made);
+  const file = (id: string) => join(dir, "content", "scenes", `${id}.json`);
+  const sign = { id: "frage", sign: "question", from: "eins", to: "eins +2", words: "Und nun?" };
+  for (const id of ["f", "g"]) writeFileSync(file(id), JSON.stringify({ ...sceneFile, ...(id === "f" ? { signs: [sign] } : {}) }));
+  const kept = () => ["f", "g"].map((id) => (JSON.parse(readFileSync(file(id), "utf8")) as SceneFile).sign_style);
+  const { server, url } = await startStudio(dir);
+  servers.push(server);
+  const p = await drive(`${url}?scene=f`, { made, servers });
+  const button = `[...document.querySelectorAll("button")].find((b) => b.textContent.includes("Im ganzen Film so"))`;
+  const first = `document.querySelector("#signs").options[0].textContent`;
+  assert.equal(await p.value(first), "Zeichen wie im Film (Studio)");
+  assert.equal(await p.value(`${button}.hidden`), true);
+  await p.value(`(() => { const s = document.querySelector("#signs"); s.value = "stone"; s.dispatchEvent(new Event("change")); })()`);
+  assert.equal(await p.value(`${button}.hidden`), false);
+  assert.deepEqual(kept(), [undefined, undefined]);
+  await p.value(`${button}.click()`);
+  await p.until("the style in both scenes", () => kept().join() === "stone,stone");
+  await p.until("the picker back on the film", () => p.value<boolean>(`document.querySelector("#signs").value === "" && ${button}.hidden && ${first} === "Zeichen wie im Film (Stein)"`));
+  p.close();
 });

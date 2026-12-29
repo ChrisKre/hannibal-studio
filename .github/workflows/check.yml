@@ -23,16 +23,92 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check:
+  # Has this very content passed before? A label or a changed description starts a new run on the same files, and the
+  # tests would only say the same again. The key is the hash of the whole tree (the pull request merged into its base),
+  # so one changed letter, here or in main, runs every test again.
+  before:
     runs-on: ubuntu-latest
+    outputs:
+      tree: ${{ steps.tree.outputs.tree }}
+      passed: ${{ steps.passed.outputs.cache-hit }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: tree
+        run: echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+      - id: passed
+        uses: actions/cache/restore@v4
+        with:
+          path: tested.txt
+          key: tested-${{ steps.tree.outputs.tree }}
+          lookup-only: true
+
+  # Every test, in groups side by side. The slow test files are named; "rest" is every other file, so a new test file
+  # is never left out.
+  tests:
+    needs: before
+    if: needs.before.outputs.passed != 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [units, studio, drawing, editor, rest]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "22.20"
       - run: npm ci
-      - run: npm test
+      - name: Test the group
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          set -euo pipefail
+          units="editor-units"
+          studio="studio"
+          drawing="troops blocks"
+          editor="editor studio-tools"
+          if [ "$GROUP" = rest ]; then
+            find tests -name '*.test.ts' | sort > files.txt
+            for f in $units $studio $drawing $editor; do
+              grep -vx "tests/$f.test.ts" files.txt > left.txt
+              mv left.txt files.txt
+            done
+          else
+            for f in ${!GROUP}; do echo "tests/$f.test.ts"; done > files.txt
+          fi
+          cat files.txt
+          xargs node --test < files.txt
+
+  # The one check main asks for: the rules, and the word of every group. It never passes when a group failed, was
+  # cancelled or was left out without an earlier pass of the same content.
+  check:
+    needs: [before, tests]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every test group passed, now or before on the same content
+        env:
+          BEFORE: ${{ needs.before.result }}
+          PASSED: ${{ needs.before.outputs.passed }}
+          TESTS: ${{ needs.tests.result }}
+        run: |
+          echo "before: $BEFORE, passed already: ${PASSED:-no}, tests: $TESTS" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$BEFORE" = success ]
+          [ "$TESTS" = success ] || { [ "$TESTS" = skipped ] && [ "$PASSED" = true ]; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.20"
+      - run: npm ci
       - run: npm run check
+      - name: Remember that this content passed
+        if: needs.before.outputs.passed != 'true'
+        run: echo "${{ needs.before.outputs.tree }}" > tested.txt
+      - if: needs.before.outputs.passed != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: tested.txt
+          key: tested-${{ needs.before.outputs.tree }}
 
   size:
     if: github.event_name == 'pull_request'
@@ -108,7 +184,12 @@ jobs:
 
   automerge:
     needs: [check, size, issue]
+    # Asked by name: GitHub skips a job when any job before it was skipped, and the test groups may be.
     if: >-
+      !cancelled() &&
+      needs.check.result == 'success' &&
+      needs.size.result == 'success' &&
+      needs.issue.result == 'success' &&
       github.event_name == 'pull_request' &&
       needs.size.outputs.size == 'small' &&
       !contains(github.event.pull_request.labels.*.name, 'contradiction') &&

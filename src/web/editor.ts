@@ -17,6 +17,7 @@ import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
 import { UNITS } from "./ground.ts";
 import { loadScene, lookOf } from "./scene-load.ts";
+import { SIGN_STYLE, SIGN_STYLES } from "./sign-look.ts";
 import { armyOf } from "../scene/army-hand.ts";
 import { beatTimeOf, keyHere, whatMoves, withKey } from "../scene/keys.ts";
 import { EASES, type Ease, timeOf } from "../scene/model.ts";
@@ -692,6 +693,37 @@ export async function main(): Promise<void> {
     });
     timeline.extra.append(pick, keep);
   }
+  // ---- How signs look (#616) -----------------------------------------------------------------------------------------
+  // The picker only tries a style on; the button keeps it for the film: for every scene of this script.
+  let signNames = () => {};
+  if (scene.file.signs?.length) {
+    const film = el("option", { value: "" });
+    const pick = el("select", { id: "signs", title: "Zeichen in einem anderen Stil ansehen. Der Film ändert sich dabei nicht" }, film, ...Object.entries(SIGN_STYLES).map(([id, label]) => el("option", { value: id, ...(id === look.signs ? { selected: "" } : {}) }, `Zeichen: ${label}`)));
+    const keep = el("button", { title: "Alle Szenen dieses Films zeigen ihre Zeichen in diesem Stil. Andere Filme bleiben, wie sie sind" }, "◆ Im ganzen Film so");
+    const shows = () => {
+      if (pick.value) look.signs = pick.value;
+      else delete look.signs;
+      assets.blocks.signs = look.signs;
+      signNames();
+      redraw();
+    };
+    signNames = () => {
+      film.textContent = `Zeichen wie im Film (${SIGN_STYLES[scene.file.sign_style ?? SIGN_STYLE]})`;
+      keep.hidden = !look.signs;
+    };
+    pick.addEventListener("change", shows);
+    keep.addEventListener("click", async () => {
+      const value = pick.value;
+      const { scenes } = (await (await fetch("/scenes.json")).json()) as { scenes: { id: string; script: string }[] };
+      const ops: Op[] = scenes.filter((s) => s.script === scene.file.script).map((s) => ({ op: "set", scene: s.id, target: "", field: "sign_style", value }));
+      const r = await act("/session/apply", { ops, note: `Zeichen im Film: ${SIGN_STYLES[value]}` });
+      if (!r || r.refused) return;
+      pick.value = "";
+      shows();
+    });
+    signNames();
+    timeline.extra.append(pick, keep);
+  }
   /** A group's key at this second where its marks stand now (#257): overrides the rule from here, locked by hand. */
   const groupKeyHere = async (o: Obj) => {
     const id = o.target.slice(7);
@@ -1042,6 +1074,7 @@ export async function main(): Promise<void> {
     say("load", null);
     versions.end();
     ({ scene, assets, script } = next);
+    signNames();
     saysSlow();
     other = null;
     spans = shownSpans(scene);
@@ -1498,7 +1531,7 @@ export async function main(): Promise<void> {
   still.addEventListener("click", async () => {
     say("still", `Standbild bei ${t.toFixed(2)} s wird in Chrome (ohne Grafikkarte) gezeichnet …`);
     try {
-      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}${look.troops ? `&troops=${look.troops}` : ""}`, { method: "POST" });
+      const r = await fetch(`/still?scene=${encodeURIComponent(name)}&t=${t.toFixed(3)}${look.light ? `&light=${look.light}` : ""}${look.troops ? `&troops=${look.troops}` : ""}${look.signs ? `&signs=${look.signs}` : ""}`, { method: "POST" });
       if (!r.ok) throw new Error(await r.text());
       const { written } = (await r.json()) as { written: string[] };
       say("still", `Standbild gespeichert: ${written.join(", ")} (Filmkamera, 1920 × 1080)`, "good");
