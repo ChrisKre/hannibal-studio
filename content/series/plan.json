@@ -572,8 +572,10 @@
       "steps": [
         {
           "episode": "der-schwur",
-          "what": "in Livy, Hanno would keep the young Hannibal at home, under the laws",
+          "what": "the city saves on its own soldiers and is nearly lost to them; later, in Livy, Hanno would keep the young Hannibal at home, under the laws",
           "facts": [
+            "polybius-hanno-asks-for-a-discount",
+            "polybius-carthage-cut-off",
             "livy-hanno-against-the-young-hannibal"
           ]
         },
@@ -789,6 +791,7 @@
       "episode": "der-schwur",
       "keep": true,
       "facts": [
+        "polybius-hamilcar-on-the-mountain",
         "polybius-hamilcar-crosses-with-his-son",
         "hamilcar-made-iberians-subjects",
         "oath-at-the-altar"
@@ -1136,26 +1139,60 @@
           "id": "series-opening",
           "kind": "series-opening",
           "minutes": 2,
-          "what": "Instead of a recap: the series question on the campaign map. Two powers, one sea: the last fleet of the first war is caught at sea, Carthage leaves Sicily, and Rome makes the peace harder; Carthage wins back Libya and then gives up Sardinia to Rome",
+          "what": "Instead of a recap: the series question on the campaign map. Two powers, one sea: the last fleet of the first war is caught at sea, Carthage leaves Sicily, and Rome makes the peace harder",
           "facts": [
             "polybius-aegates",
             "peace-of-lutatius-sicily",
             "polybius-rome-makes-the-peace-harder",
-            "rome-holds-sicily-but-hieros-part",
-            "carthage-masters-libya-again",
-            "sardinia-given-up"
+            "rome-holds-sicily-but-hieros-part"
           ]
+        },
+        {
+          "id": "meanwhile",
+          "kind": "meanwhile",
+          "what": "The peace comes home: Carthage is short of money and asks its own soldiers for a discount. Some of them seize the pay and put Gesco, who was handing it out, in chains; nearly all the towns of Libya rise with them, and Carthage is cut off from the open country",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts",
+            "polybius-hanno-asks-for-a-discount",
+            "polybius-gesco-in-chains",
+            "polybius-libya-rises",
+            "polybius-carthage-cut-off"
+          ],
+          "arc": "karthago-zu-hause"
         },
         {
           "id": "introduction",
           "kind": "introduction",
-          "what": "Hamilcar, the father: in the first war he held a mountain in Sicily in the midst of the enemy; in Livy the loss of Sicily and Sardinia torments him; he crosses to Iberia with his son of nine",
+          "what": "Hamilcar, the father: in the first war he held a mountain in Sicily in the midst of the enemy. Now he leads an army by night through a river mouth that only the right wind makes passable, and beats two rebel forces that think he is retreating",
           "facts": [
             "polybius-hamilcar-on-the-mountain",
-            "livy-hamilcar-galled-by-sicily-and-sardinia",
-            "polybius-hamilcar-crosses-with-his-son"
+            "polybius-hamilcar-through-the-river-mouth",
+            "polybius-hamilcar-wins-at-the-bridge"
           ],
           "entity": "hamilcar"
+        },
+        {
+          "id": "meanwhile-2",
+          "kind": "meanwhile",
+          "what": "Mercy and its end: Hamilcar lets his prisoners choose, to join him or go free. In Polybius the rebel leaders fear just that and kill Gesco and about seven hundred others; from then on Hamilcar has prisoners trampled by elephants. At the Saw more than forty thousand die. We have it only from Polybius, who is friendly to Hamilcar, and even so, Hoyos says, Hamilcar hardly shines there",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go",
+            "polybius-mercy-frightens-the-leaders",
+            "polybius-gesco-killed",
+            "polybius-ten-men-at-the-saw",
+            "hoyos-the-saw-hardly-shines"
+          ]
+        },
+        {
+          "id": "meanwhile-3",
+          "kind": "meanwhile",
+          "what": "The price: Carthage is master of Libya again, but Rome votes for war over Sardinia, and Carthage gives the island up and pays. In Livy the loss of Sicily and Sardinia torments Hamilcar; he crosses to Iberia with his son of nine",
+          "facts": [
+            "carthage-masters-libya-again",
+            "sardinia-given-up",
+            "livy-hamilcar-galled-by-sicily-and-sardinia",
+            "polybius-hamilcar-crosses-with-his-son"
+          ]
         },
         {
           "id": "setup",
@@ -1178,7 +1215,7 @@
         {
           "id": "setup-3",
           "kind": "setup",
-          "what": "Livy's Hanno at Carthage: do not send this boy to Spain, a small fire may start a great blaze. Name him as the leader of the other party; episode 4 has another Hanno",
+          "what": "Livy's Hanno at Carthage: do not send this boy to Spain, a small fire may start a great blaze. Name him as the leader of the other party; the general Hanno of the mercenaries' war is not to be taken for him unless a source says so, and episode 4 has another Hanno",
           "facts": [
             "livy-hanno-against-the-young-hannibal"
           ],
@@ -4039,7 +4076,7 @@
     },
     {
       "id": "namensvettern",
-      "what": "One fixed label for each name that returns, on the map and in the words: three Hasdrubals (the treaty with Rome, Hannibal's brother, the son of Gisgo) and a fourth who leads the horse at Cannae; several Hannos",
+      "what": "One fixed label for each name that returns, on the map and in the words: three Hasdrubals (the treaty with Rome, Hannibal's brother, the son of Gisgo) and a fourth who leads the horse at Cannae; several Hannos. Episode 1 alone has another Hannibal, crucified at Tunes, and a Hanno crucified in Sardinia",
       "episodes": [
         "der-schwur",
         "cannae",
@@ -4050,7 +4087,9 @@
         "ebro-treaty-polybius",
         "hasdrubal-turns-on-the-rear",
         "livy-three-generals-confer",
-        "livy-spain-divided-207"
+        "livy-spain-divided-207",
+        "polybius-two-on-one-cross",
+        "polybius-sardinia-lost-to-its-garrison"
       ],
       "state": "open"
     },
@@ -4085,17 +4124,22 @@
         "hasdrubal-head-thrown"
       ],
       "state": "open"
+    },
+    {
+      "id": "gefangene-freilassen",
+      "what": "Father and son: Hamilcar lets prisoners go in episode 1, Hannibal sends the captive Italians home in episode 7. A picture that could return. No source read here links the two, so the words must not say that Hannibal learned it from his father. Episode 7 is firm",
+      "episodes": [
+        "der-schwur",
+        "trasimenischer-see"
+      ],
+      "facts": [
+        "polybius-hamilcar-lets-prisoners-go",
+        "italian-captives-freed"
+      ],
+      "state": "open"
     }
   ],
   "research": [
-    {
-      "id": "soeldnerkrieg",
-      "ask": "The course of the mercenaries' war in Africa and Hamilcar's part in it: the plan has only its end",
-      "for": [
-        "der-schwur"
-      ],
-      "passage": "Polybius 1.65-1.88 (in the library)"
-    },
     {
       "id": "schild-und-schwert",
       "ask": "A source for the title of episode 20, shield and sword for Fabius and Marcellus. No text in the library has it",
