@@ -11,7 +11,7 @@
  */
 import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { filmsMissing } from "../scene/battle.ts";
-import { momentOf, type Scene, type SceneFile, type Script, type Troops, TROOPS, type View } from "../scene/model.ts";
+import { momentOf, resolve, type Scene, type SceneFile, type Script, type Troops, TROOPS, type View } from "../scene/model.ts";
 import { nearShot } from "../scene/near-shot.ts";
 import { type Assets, drawFrame } from "./frame.ts";
 import { zoomed } from "./free-view.ts";
@@ -40,7 +40,7 @@ import { backing } from "../studio/evidence.ts";
 import { german } from "../studio/german.ts";
 import { firstSecond, getThing, hit, movable, type Obj, objects, retimeOp, type Spot, spots } from "../studio/inspect.ts";
 import { DEED, km, partName, SIDES, TROOP_LOOKS } from "../studio/names.ts";
-import type { Op } from "../studio/ops.ts";
+import { applyAll, type Op } from "../studio/ops.ts";
 import { versionOps } from "../studio/unit-ops.ts";
 
 /** The scene's checks as the server sends them (src/studio/serve.ts `Checks`). */
@@ -209,6 +209,14 @@ export async function main(): Promise<void> {
     on: () => assets.blocks["r"].on,
     picked: () => armyId(selected),
     why: (question) => askWhy(question),
+    // The file as it is written, not the scene: there the intentions have become keys.
+    trial: async (ops) => {
+      const files = { [name]: (await (await fetch(`/content/scenes/${name}.json`)).json()) as SceneFile };
+      applyAll(files, ops, "owner", { script: () => script, stage: () => scene.named, route: () => scene.route });
+      return resolve(files[name]!, script, scene.route, Object.fromEntries(scene.beats.map((b) => [b.id, b.end - b.start])), scene.named);
+    },
+    tell: (what) => say("room", what),
+    redraw: () => (showInspector(), showLayers()),
     backed: async (target, label) => {
       if (answered.has(target)) return [];
       const extra = await evidenceFor({ target, label }, "move");
@@ -416,7 +424,8 @@ export async function main(): Promise<void> {
   const named = (text: string): string => {
     const i = scene.file.battles.findIndex((b) => text.startsWith(`battle ${b.id}: `));
     const b = scene.file.battles[i];
-    if (!b) return german(text);
+    // An army or a unit stands in its sentence by its id, and its first second as a number.
+    if (!b) return german(text).replace(/Gruppe ([\w-]+)/g, (as, id: string) => (scene.file.groups.some((g) => g.id === id) ? nameOf(`groups/${id}`) : as)).replace(/: Bei (\d+(?:,\d+)?) s ist/, (_, x: string) => `: Um ${stamp(Number(x.replace(",", ".")) + 0.001)} ist`);
     const units = b.units.map((u) => u.id).sort((p, q) => q.length - p.length).map((id) => id.replace(/[^\w-]/g, "\\$&"));
     // "12,8 s" is a second, also where a unit is called "s".
     const one = `(?<![\\w-]|\\d )(?:${units.join("|")})(?![\\w-])`;

@@ -25,6 +25,7 @@ The tests exist for each part. **What is missing is the proof that counts: the o
 | Everything on those scenes that can be deleted leaves a scene that can be read | Tried by a script on 29 December, on all three Rhône scenes | ✔ |
 | After a pull the next click counts; writing is clicked anywhere on it; Enter keeps a note; an attack that now touches later is named at once and put right by one click | `tests/editor-units.test.ts`, `editor-things.test.ts`, `editor.test.ts`, `editor-fights.test.ts`, in Chrome, on invented scenes | ✔ |
 | The camera arrives at the picture at the second it was set in | `tests/intents.test.ts` | ✔ |
+| An army is pulled where it has no room: that is known before anything is written, and it says where the men stand instead | `tests/editor-army.test.ts`, in Chrome, on an invented scene; tried by hand on `rhone-uebergang-karte` on 29 December (Hannibal into the Alps: the men camp 116 km beside) | ✔ |
 | The help page lists every key that is bound, and no key twice | `tests/editor.test.ts` | ✔ |
 | The same on a real scene: `rhone-uebergang`, 645 seconds, 44 sentences, at 2560 × 1330 and 1920 × 950 | Tried by a script on 28 December: click a unit in the fight, note, list, help, before and after | ✔ without page errors |
 | It is clear to the owner | Needs a try by the owner | open ([#391](https://github.com/ChrisKre/hannibal-studio/issues/391)) |
