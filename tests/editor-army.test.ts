@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { cpSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, test } from "node:test";
-import { armyAt, arrival, bodyOf, haltsOf, tooFast, type Way, waysOf } from "../src/scene/army-hand.ts";
+import { armyAt, arrival, bodyOf, haltsOf, helped, newHelp, tooFast, type Way, waysOf } from "../src/scene/army-hand.ts";
 import type { Footing } from "../src/scene/block-ground.ts";
 import { momentOf, type Pair, resolve, type SceneFile, timeOf } from "../src/scene/model.ts";
 import { bendOps, canDrop, dropOps, haltOps, orderOps, placeOps, riverOps, sendOps, showOps, straightOps, whenOps } from "../src/studio/army-ops.ts";
@@ -124,6 +124,19 @@ test("A new march sends what sets off later from its end; it is taken out again 
   assert.deepEqual(p.now().intents!.map((x) => [x.id, x.start]), [["hin", [-200000, 0]]]);
 });
 
+test("Room: what the placing rule does for an army is known before a change is written; a second alone is nothing new", () => {
+  const p = project();
+  const coast: Footing = { ...flat, shore: (x) => Math.max(-12800, Math.min(12800, 60000 - x)) };
+  const was = helped(scene(p.now()), "heer", coast);
+  assert.deepEqual(was.map((q) => q.what), ["moved"], "its last halt lies in the sea");
+  p.apply(haltOps("h", haltsOf(scene(p.now()), "heer")[2]!, [60000, 0]));
+  assert.deepEqual(newHelp(was, helped(scene(p.now()), "heer", coast)).map((q) => [q.what, q.t]), [["moved", 16]]);
+  p.apply(haltOps("h", haltsOf(scene(p.now()), "heer")[2]!, [700000, 0]));
+  assert.equal(newHelp(was, helped(scene(p.now()), "heer", coast))[0]!.what, "none");
+  assert.deepEqual(newHelp(was, was.map((q) => ({ ...q, t: q.t + 1 }))), []);
+  assert.deepEqual(helped(scene(), "heer", { ...coast, map: false }), [], "only on the campaign map");
+});
+
 test("Times stay between what comes before and after; rivers on the way are written down once", () => {
   const p = project();
   const s = () => scene(p.now());
@@ -172,6 +185,11 @@ test("In Chrome: a click on a man takes the army; it, its way and its order are 
   const larger = (name: string, change: (x: Record<string, never>) => object) => writeFileSync(join(map, name), JSON.stringify(change(JSON.parse(readFileSync(join(map, name), "utf8")))));
   larger("stage.json", (x) => ({ ...x, box: Object.fromEntries(Object.entries(x.box!).map(([side, v]) => [side, 10 * (v as number)])) }));
   larger("rivers.json", (x) => ({ ...x, lines: [] }));
+  // High mountains in the north: nobody camps there.
+  const { width, height } = JSON.parse(readFileSync(join(map, "stage.json"), "utf8")) as { width: number; height: number };
+  const relief = readFileSync(join(map, "relief.bin"));
+  for (let i = 0; i < width * Math.floor(0.3 * height); i++) relief[4 * i + 1] = 255;
+  writeFileSync(join(map, "relief.bin"), relief);
   cpSync(join(import.meta.dirname, "..", "data", "portraits"), join(dir, "data", "portraits"), { recursive: true });
   const site = await startStudio(dir);
   servers.push(site.server);
@@ -203,6 +221,15 @@ test("In Chrome: a click on a man takes the army; it, its way and its order are 
     await p.mouse("mouseReleased", at.x, at.y - 25);
     assert.equal(await p.value("studio.selected()"), "groups/heer");
     await middle("#army-grips .end");
+
+    // Up in the mountains nobody camps: where the men go instead is said before the question, and "Abbrechen" changes nothing.
+    const before = JSON.stringify(now());
+    const notices = () => p.value<string>("document.querySelector('#notices').innerText");
+    await pull({ x: at.x, y: at.y - 25 }, 0, -230);
+    await p.until("where the men go", async () => /lagern die Männer rund \d+ km neben dem Ort/.test(await notices()));
+    await press("Abbrechen");
+    await p.until("the word gone", async () => !/lagern/.test(await notices()));
+    assert.equal(JSON.stringify(now()), before);
 
     await pull({ x: at.x, y: at.y - 25 }, 30, 0);
     await press("Die Fakten gelten noch");
