@@ -3,7 +3,7 @@
  * lock it and give it back. Pure: it reads the scene file and makes operations (ops.ts); the page asks the questions.
  */
 import type { SceneFile } from "../scene/model.ts";
-import type { Sign } from "../scene/signs.ts";
+import { groupsOf, type Sign } from "../scene/signs.ts";
 import { backing, STATING } from "./evidence.ts";
 import { getThing } from "./inspect.ts";
 import type { Op } from "./ops.ts";
@@ -73,7 +73,7 @@ export function hangsOn(f: SceneFile, target: string): Hangs {
         ...at("fights", f.fights, (x) => x.a === id || x.b === id),
         ...at("volleys", f.volleys, (x) => x.shooters === id || x.target === id),
         ...at("falls", f.falls, (x) => x.group === id),
-        ...at("signs", f.signs, (x) => typeof x.on === "object" && "group" in x.on && x.on.group === id, (x) => x.id),
+        ...at("signs", f.signs, (x) => groupsOf(x).includes(id), (x) => x.id),
         ...at("sounds", f.sounds, (x) => !!x.id?.startsWith("auto:") && x.id.endsWith(`:${id}`)),
       ],
       holds: at("battles", f.battles, (b) => b.units.some((u) => u.group === id) || b.steps.some((q) => q.do === "land" && q.from.includes(id))),
