@@ -9,7 +9,7 @@ import { menAt } from "./counts.ts";
 import { leaderAt, type LeaderStand, type Moved, outline, type Walker } from "./host.ts";
 import type { Intent, Spot } from "./intents.ts";
 import { type Group, type GroupKey, type Moment, momentOf, type Pair, place, type Pos, type Scene, timeOf } from "./model.ts";
-import { PACE } from "./pace.ts";
+import { PACE, STEP_IN } from "./pace.ts";
 
 /** One way of an army: a march of the file, or a hand key that takes its time. */
 export interface Way {
@@ -135,17 +135,16 @@ function nextAfter(s: Scene, id: string, t: number, halt: Halt | undefined): num
 }
 
 export const lengthOf = (points: readonly Pair[]): number => points.slice(1).reduce((a, p, i) => a + far(p, points[i]!), 0);
-/** The fastest an army goes on a way of so many seconds, in layout units a second: it sets off and arrives gently (intents.ts, `legs`). */
+/** The fastest an army goes on a way of so many seconds, in layout units a second: it is in step after a short stretch (intents.ts, `legs`). */
 export function paceOf(points: readonly Pair[], seconds: number, mpu: number): number {
   const d = points.slice(1).map((p, i) => far(p, points[i]!));
-  const weighed = d.length === 1 ? 1.5 * d[0]! : d.reduce((a, m, i) => a + (i === 0 || i === d.length - 1 ? 2 * m : m), 0);
-  return weighed / mpu / Math.max(0.01, seconds);
+  return ((1 + 2 * STEP_IN) * d.reduce((a, m) => a + m, 0)) / mpu / Math.max(0.01, seconds);
 }
-export const tooFast = (points: readonly Pair[], seconds: number, mpu: number) => paceOf(points, seconds, mpu) > PACE.max;
+export const tooFast = (points: readonly Pair[], seconds: number, mpu: number) => paceOf(points, seconds, mpu) > PACE.army;
 /** When an army sent off at `t` arrives: at a calm pace, or faster where the next thing waits; null when it cannot be there in time. */
 export function arrival(s: Scene, id: string, t: number, points: readonly Pair[], mpu: number): number | null {
   const end = nextAfter(s, id, t, undefined);
-  const calm = t + Math.max(2, (paceOf(points, 1, mpu) / PACE.max) * 1.4);
+  const calm = t + Math.max(2, (paceOf(points, 1, mpu) / PACE.army) * 1.4);
   if (calm <= end) return calm;
   return end - t > 0.5 && !tooFast(points, end - t, mpu) ? end : null;
 }

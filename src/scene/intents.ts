@@ -9,6 +9,7 @@
  * not load each other.
  */
 import type { Ease, Fight, Group, GroupKey, Pair, Pos } from "./model.ts";
+import { STEP_IN } from "./pace.ts";
 
 /** What a group does. */
 export type Verb = "march" | "cross" | "attack" | "retreat" | "hold" | "camp";
@@ -250,6 +251,16 @@ export function compileIntents(intents: Intent[], groups: Group[], ctx: IntentCo
       st.pts = stops.shift()!;
       key({ at: at(t0), points: pts(st.pts) });
       if (!stops.length) return;
+    }
+    // An army of men walks at one pace: it is in step after a short stretch and keeps on until shortly before its halt.
+    if (g.men && stops.length) {
+      const ways = stops.map((p, i) => dist(centre(i === 0 ? st.pts! : stops[i - 1]!), centre(p)));
+      const short = STEP_IN * ways.reduce((q, m) => q + m, 0);
+      const between = (p: Pair[], q: Pair[], u: number) => p.map((v, i): Pair => [v[0] + (q[i]![0] - v[0]) * u, v[1] + (q[i]![1] - v[1]) * u]);
+      const last = stops.length - 1;
+      const [first, end] = [ways[0]!, ways[last]!];
+      if (end > 2 * short) stops.splice(last, 0, between(last ? stops[last - 1]! : st.pts!, stops[last]!, 1 - short / end));
+      if (first > 2 * short) stops.unshift(between(st.pts!, last ? stops[0]! : stops.at(-1)!, short / first));
     }
     const d = stops.map((p, i) => dist(centre(i === 0 ? st.pts! : stops[i - 1]!), centre(p)));
     // With "in" and "out" at the ends, the first and last legs need twice the time per metre to keep one speed where they meet the rest.

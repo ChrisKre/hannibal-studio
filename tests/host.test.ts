@@ -196,7 +196,8 @@ test("A column: riders, the banner, horse, foot, pack animals, foot, horse; one 
   for (const q of line) assert.ok(Math.abs(next.get(q.id)!.x - q.x - v) < 0.05 * v, `${q.id}`);
   // The head sets off before the end, and comes in before it.
   const gone = (t: number, id: number) => { const [a, b] = [men(s, 0), men(s, t)].map((l) => l.find((q) => q.id === id)!); return Math.hypot(a!.x - b!.x, a!.y - b!.y); };
-  assert.ok(gone(5, line[8]!.id) > 0.02 * WIDE && gone(5, line.at(-1)!.id) < 1);
+  const [van, rear] = [gone(9, line[8]!.id), gone(9, line.at(-1)!.id)];
+  assert.ok(van > 0.02 * WIDE && rear < 0.5 * van, `${van} and ${rear}`);
 });
 
 test("A column: the places of the lost stay empty until it sets off, then the line closes up; a camp stands in plots", () => {

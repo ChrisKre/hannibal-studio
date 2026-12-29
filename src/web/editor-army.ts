@@ -4,7 +4,7 @@
  * yellow arrow to send them off from this second on. One pull is one step to undo.
  */
 import { armyAt, armyOf, arrival, type Body, bodyOf, type Halt, haltAfter, haltBefore, helped, lengthOf, newHelp, portrait, tooFast, type Way, waysOf } from "../scene/army-hand.ts";
-import { outline } from "../scene/host.ts";
+import { NORMAL, outline } from "../scene/host.ts";
 import type { Footing } from "../scene/block-ground.ts";
 import { menAt } from "../scene/counts.ts";
 import type { Deed } from "../scene/deeds.ts";

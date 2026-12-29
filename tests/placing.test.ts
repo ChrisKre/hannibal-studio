@@ -55,9 +55,9 @@ test("Placing: on a picture wider than the ground knows distances, an army far i
 
 test("Placing: on tight land men stand closer, then each stands for more soldiers; without land there is no place, and the check says so", () => {
   const island = (r: number) => ground((x, y) => r - Math.hypot(x, y));
-  const small = men(scene(1000, [army("h", [0, 0])]), island(70000));
+  const small = men(scene(1000, [army("h", [0, 0])]), island(48000));
   assert.ok(small.length === 92 || small.length === 46, `${small.length} men`);
-  assert.ok(small.every((q) => Math.hypot(q.x, q.y) < 70000));
+  assert.ok(small.every((q) => Math.hypot(q.x, q.y) < 48000));
   const none = movedProblems(scene(1000, [army("h", [0, 0])]), ground(() => -5000));
   assert.match(none.problems.join(), /^group h: no room for the army at 0\.0 s within the width of its camp/);
   assert.match(known(none.problems[0]!)!, /kein Platz für das Heer/);

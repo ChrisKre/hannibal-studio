@@ -214,8 +214,9 @@ interface Gait {
   own: number;
 }
 interface Halt {
-  /** Where the army stands. */
+  /** Where the army stands, and the cities near it, which its men go round. */
   at: Pair;
+  cities: readonly { x: number; y: number; reach: number }[];
   /** From when on each arrangement is taken up, and over how long. */
   forms: { t: number; seconds: number; slots: Map<number, Slot> }[];
 }
@@ -693,7 +694,7 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
     let j = i;
     const cut = (k: number) => c.cuts.some((t) => t > k * step && t <= (k + 1) * step);
     while (at[j + 1] && !cut(j)) j++;
-    const [from, to] = [i ? (c.cuts.find((t) => t > (i - 1) * step && t <= i * step) ?? i * step) : -Infinity, c.cuts.find((t) => t > j * step && t <= (j + 1) * step) ?? (j + 1) * step];
+    const [from, to] = [i ? (c.cuts.find((t) => t > (i - 1) * step && t <= i * step) ?? i * step) : -Infinity, c.cuts.find((t) => t > j * step && t <= (j + 1) * step) ?? (j === at.length - 1 ? Infinity : (j + 1) * step)];
     const legs = legsOf(c, i, j, wideAt, order === "column");
     const part: Part = { from, to, halts: [], legs: [] };
     // Standing, it looks where it will go; first of all a mixed crowd, so that who falls first says nothing.
@@ -718,7 +719,7 @@ function partsOf(s: Scene, group: string, c: Course, crowd: Crowd, order: Order,
       const old = k && legs[k - 1]!.long < 0.6 ? part.halts[k - 1]!.forms.at(-1)!.slots : null;
       const same = old && men.every((id) => (order !== "column" && crowd.kindOf(id) === "p") || (old.has(id) && room(old.get(id)!.x, old.get(id)!.y)));
       if (k) part.legs[k - 1]!.together = !!same;
-      const halt: Halt = { at: spot, forms: [{ t: start, seconds: 0, slots: same ? new Map(men.filter((id) => old.has(id)).map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
+      const halt: Halt = { at: spot, cities: sights.at(-1)?.cities ?? [], forms: [{ t: start, seconds: 0, slots: same ? new Map(men.filter((id) => old.has(id)).map((id) => [id, old.get(id)!])) : settle(crowd, order, men, h, find, tell) }] };
       // Where its number changes while it stands, the others close up.
       for (const q of holds) {
         const t = q.t + 0.4 * q.seconds;
@@ -879,7 +880,7 @@ interface Filed {
 }
 /** The slowest a column goes, in widths of the picture a second: about half a man's height. */
 const SLOW = 0.005;
-function filed(p: Part, k: number, step: number): Filed | null {
+function filed(p: Part, k: number, step: number, on: Footing): Filed | null {
   const l = p.legs[k]!;
   if (l.together) return null;
   if (l.filed) return l.filed;
@@ -895,7 +896,13 @@ function filed(p: Part, k: number, step: number): Filed | null {
   // Out of the camp they go down its street, or straight to a point of the road farther on where that is the shorter way.
   const leave = (id: number, m: Gait, join: number): Lane => {
     const [from, gate] = [a.get(id), road(join, m.lane, p.halts[k]!.at)];
-    return laneOf(from ? [...corners(from).reverse().slice(0, join ? 2 : 3), gate] : [gate, gate], near);
+    if (!from) return laneOf([gate, gate], near);
+    const [slot, row, street] = corners(from).reverse() as [Lane["p"][number], Lane["p"][number], Lane["p"][number]];
+    if (!join) return laneOf([slot, row, street, gate], near);
+    // Where water lies between, they go by the gate after all.
+    const [x, y] = [row.q[0] * near, row.q[1] * near];
+    const dry = Array.from({ length: 13 }, (_, i) => i / 12).every((u) => on.shore(p.halts[k]!.at[0] + mix(x, gate.m[0], u), p.halts[k]!.at[1] + mix(y, gate.m[1], u)) > 0);
+    return laneOf(dry ? [slot, row, gate] : [slot, row, road(0, m.lane, p.halts[k]!.at), road(join / 2, m.lane, p.halts[k]!.at), gate], near);
   };
   const v = Math.max(leg.v, SLOW * wide);
   let until = 0;
@@ -918,12 +925,20 @@ function filed(p: Part, k: number, step: number): Filed | null {
   }
   return (l.filed = { v, until, join, lead, men });
 }
+/** Nobody walks over a city on his way out of a camp or into it: he goes round its walls. */
+function aroundCities([x, y]: Pair, cities: Halt["cities"]): Pair {
+  for (const c of cities) {
+    const [d, r] = [Math.hypot(x - c.x, y - c.y), 1.3 * c.reach];
+    if (d < r && d > 0) return [c.x + ((x - c.x) / d) * r, c.y + ((y - c.y) / d) * r];
+  }
+  return [x, y];
+}
 /** Where a man of a column is at a second, in stage metres. */
 function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: Footing): Pair {
   for (let k = p.legs.length - 1; k >= 0; k--) {
     const { leg, gaits } = p.legs[k]!;
     const w = clockAt(leg, t, step);
-    const f = filed(p, k, step);
+    const f = filed(p, k, step, on);
     const m = gaits.get(id);
     if (!f || !m) {
       if (w >= ((m?.back ?? 0.03) * leg.long * leg.wide) / leg.v) return spotOf(p, id, t, wide, step, on);
@@ -936,8 +951,8 @@ function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: 
     const d = head - m.back * leg.wide - f.lead - f.join + first;
     if (d <= 0) continue;
     if (d < first) {
-      const [x, y] = onLane(out, d, wide);
-      return [p.halts[k]!.at[0] + x, p.halts[k]!.at[1] + y];
+      const [h, [x, y]] = [p.halts[k]!, onLane(out, d, wide)];
+      return aroundCities([h.at[0] + x, h.at[1] + y], h.cities);
     }
     const r = f.join + d - first;
     if (r < off) {
@@ -949,7 +964,7 @@ function fileOf(p: Part, id: number, t: number, wide: number, step: number, on: 
       const [x, y] = onLane(into, r - off, wide);
       // Newcomers may have changed the camp since he turned off for it.
       const [first, now, u] = [h.forms[0]!.slots.get(id), slotAt(h, id, t, wide), (r - off) / into.s.at(-1)!];
-      return [h.at[0] + x + (first ? (now[0] - first.x * wide) * u : 0), h.at[1] + y + (first ? (now[1] - first.y * wide) * u : 0)];
+      return aroundCities([h.at[0] + x + (first ? (now[0] - first.x * wide) * u : 0), h.at[1] + y + (first ? (now[1] - first.y * wide) * u : 0)], h.cities);
     }
     const [x, y] = slotAt(h, id, t, wide);
     return [h.at[0] + x, h.at[1] + y];
@@ -1052,7 +1067,8 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
   const part = host.parts.column.findLast((q) => q.from <= t) ?? host.parts.column[0];
   if (!part) return out;
   /** His places round a second, evenly spread over 1.2 s and never over a cut: there he is put elsewhere, he does not go there. */
-  const round = (id: number, T: number): Pair[] => [-0.6, -0.3, 0, 0.3, 0.6].map((d) => exact(id, Math.min(part.to - 1e-3, Math.max(part.from, T + d)))).filter((q) => q !== null);
+  const partAt = (T: number) => host.parts.column.findLast((q) => q.from <= T) ?? part;
+  const round = (id: number, T: number, { from, to } = partAt(T)): Pair[] => [-0.6, -0.3, 0, 0.3, 0.6].map((d) => exact(id, Math.min(to - 1e-3, Math.max(from, T + d)))).filter((q) => q !== null);
   /** The middle of them, so that nobody darts where a coast or a bend changes his way at once. */
   const middle = (l: readonly Pair[]): Pair | null => (l.length ? [l.reduce((n, q) => n + q[0], 0) / l.length, l.reduce((n, q) => n + q[1], 0) / l.length] : null);
   const where = (id: number, T: number): Pair | null => middle(round(id, T));
@@ -1079,10 +1095,10 @@ export function walkers(s: Scene, n: Mark, t: number, wide: number, on: Footing,
       if (!p) continue;
       const [dx, dy] = inBand(q.to!.k, 40, Math.sqrt(40) * g * (kind === "h" ? 1.2 : 0.9), id);
       const to: Pair = [q.to!.at[0] + (dx + (kind === "h" ? 0.03 : 0)) * wide, q.to!.at[1] + dy * wide];
-      const long = Math.max(S.leave_seconds, Math.hypot(to[0] - p[0], to[1] - p[1]) / (0.03 * wide));
+      const long = Math.max(S.leave_seconds, Math.hypot(to[0] - p[0], to[1] - p[1]) / (0.012 * wide));
       at = (T) => {
         const u = ease((T - q.until) / long);
-        return dry([mix(p[0], to[0], u), mix(p[1], to[1], u)]);
+        return aroundCities(dry([mix(p[0], to[0], u), mix(p[1], to[1], u)]), partAt(q.until).halts.flatMap((h) => h.cities));
       };
       if (!q.to!.stay) shown *= 1 - ease((gone - 0.75 * long) / (0.25 * long));
     }

@@ -72,8 +72,8 @@ test("An army's halts and ways: from an intention and from a hand key, each with
 
 test("An army in the picture: its men with their commander, without those who left", () => {
   const f = structuredClone(file) as SceneFile;
-  f.groups[0]!.men!.push({ at: "eins +0.5", seconds: 0.5, foot: 10000, horse: 4000, assume: "invented", leave: [{ foot: 10000, to: [-250000, 200000], stay: true, why: "invented" }] } as never);
-  const b = bodyOf(scene(f), "heer", 8, 1e6, flat)!;
+  f.groups[0]!.men!.push({ at: "eins +0.5", seconds: 0.5, foot: 10000, horse: 4000, assume: "invented", leave: [{ foot: 10000, to: [-250000, 100000], stay: true, why: "invented" }] } as never);
+  const b = bodyOf(scene(f), "heer", 11, 1e6, flat)!;
   assert.equal(b.leader?.person, "hannibal");
   assert.deepEqual([b.men.length > 50, b.others.length > 20], [true, true]);
   assert.ok(b.men.every((p) => p[0] < 60000));
@@ -114,7 +114,7 @@ test("A new march sends what sets off later from its end; it is taken out again 
   const end = arrival(s(), "heer", 0.5, [h.at, to], mpu)!;
   assert.ok(end > 2 && end <= 3 && !tooFast([h.at, to], end - 0.5, mpu));
   p.apply(sendOps(s(), "h", "heer", h, 0.5, end, to, "erfunden"));
-  near(mark(p.now(), 2.9), to);
+  near(mark(p.now(), 2.999), to);
   assert.deepEqual(p.now().intents!.find((x) => x.id === "hin")!.start, to);
   assert.equal(waysOf(s(), "heer").length, 3);
   const w = waysOf(s(), "heer")[0]!;

@@ -38,12 +38,15 @@ At sea the same holds: a few ships, a dashed wake behind them.
 
 ## The army and its commander
 
-![Hannibal's army in loose bands at the Ebro, on the march, and in the closed column; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
+![Hannibal's army before the column: loose bands at the Ebro, on the march, and closed; below, made up to show the banners: Scipio beside him, and two commanders without a face](evidence/army-and-commander.jpg)
 
 **The commander is a banner on a pole**, with his portrait, his name and the number of his men. His men are small, one for 250 ([#417](https://github.com/ChrisKre/hannibal-studio/issues/417)).
 
-- **Loose is the normal way.** Bands of about 17 go in three columns that spread in open land and close at a sharp bend and at the end; riders range ahead and beside them and sweep out once at a longer halt. At the halt the bands camp round the commander.
-- **Closed is for a moment of the story:** a pass, or a foe nearby. The army stands in one square, leaves it rank by rank as one column and forms again. The change takes about four seconds.
+- **A column is the normal way:** riders ahead, the banner, horse, foot in units with a gap between them, pack animals in the middle, foot, and horse last. Livy (21.34) has the horse in front, Polybius (3.79) at the rear; the mix is ours, and so are the numbers of units and pack animals. A larger army goes broader, so that its line is never longer than about a third of the picture.
+- **Its camp has a street** along the way it came, with the units in blocks on both sides. Between lakes, coast and hills each unit takes the nearest dry plot. The first unit sets off first and the others follow in their turn; coming in, each turns off the road where its place is.
+- **Everybody walks at one calm pace,** the banner too: a quarter of the picture's width takes about 20 seconds. The check refuses a faster march.
+- **Losses leave gaps** in the camp; the line closes up when it next sets off. Who leaves walks off on his own way.
+- **Loose bands are for men who fetch food or scatter,** and **closed is for a moment of the story:** a pass, or a foe nearby. A scene asks for them; the change takes about four seconds. Closed, the army stands in one square, leaves it rank by rank and forms again.
 - **Nobody jumps.** Every man walks the way of the army with a delay of his own, from his place in the last halt to his place in the next.
 - **Nobody stands where nobody can stand:** not in the water, not on a city, not in another army, and in high mountains only on the march. Where the place does not work the men stand on the nearest good land, at most as far as their camp is wide; the banner stays at the true place. On tight land they stand closer, then one man stands for more soldiers. Where even that fails, the studio draws nothing and says why ([the rule](formats.md#where-an-army-stands)).
 - **When the number falls,** the lost fall behind one after another, tip over and are gone after two seconds; those who leave walk to their place.
