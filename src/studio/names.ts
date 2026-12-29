@@ -75,12 +75,16 @@ export const MOODS: Record<string, string> = { danger: "Gefahr", relief: "Aufatm
 export const LIGHT: Record<string, string> = { day: "Tag", evening: "Abend", golden: "goldene Stunde", night: "Nacht" };
 /** How troops are drawn close up. */
 export const TROOP_LOOKS: Record<string, string> = { blocks: "Blöcke", mass: "lebende Masse", men: "echte Männer" };
+/** The signs of the campaign map (src/scene/signs.ts). */
+export const SIGN: Record<string, string> = { region: "Land", word: "Wort", intro: "Vorstellung", number: "Zahl", source: "Quelle", speech: "Sprechblase", thought: "Gedanke", question: "Frage" };
+/** What a group is told to do (src/scene/intents.ts). */
+export const TOLD: Record<string, string> = { march: "Marsch", cross: "Übersetzen", attack: "Angriff", retreat: "Rückzug", hold: "Halt", camp: "Lagern" };
 export const placeName = words;
 /** A number of kilometres as it is written in German. */
 export const km = (v: unknown) => `${String(v).replace(".", ",")} km`;
 
 /** The things of a scene the owner keeps or refuses one by one (takes.ts), where they are no single thing of the list. */
-const PARTS: Record<string, string> = { camera: "Kamera", texts: "Schrift", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", battles: "Gefechte", volleys: "Salven", highlights: "Hervorhebungen", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne", intents: "Absichten", on_screen: "Wann die Szene zu sehen ist", timing: "Sprechtempo", title: "Titel" };
+const PARTS: Record<string, string> = { camera: "Kamera", texts: "Schrift", signs: "Zeichen auf der Karte", falls: "Gefallene", near: "Nahe Karten", snow: "Schnee", route: "Weg", arrows: "Pfeile", flashes: "Blitze", smoke: "Rauch", fights: "Kämpfe", battles: "Gefechte", volleys: "Salven", highlights: "Hervorhebungen", moods: "Stimmungen", time: "Licht", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", grows: "Wachsende Gebiete", spotlights: "Scheinwerfer", sounds: "Töne", intents: "Absichten", on_screen: "Wann die Szene zu sehen ist", timing: "Sprechtempo", title: "Titel" };
 export function partName(object: string, groups: readonly Group[] = []): string {
   const [kind, id] = object.split("/") as [string, string?];
   if (kind === "places" && id) return `Ort ${placeName(id)}`;

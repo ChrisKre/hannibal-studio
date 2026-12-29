@@ -12,9 +12,9 @@ import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
 import { elementOf } from "../scene/elements.ts";
 import { type Group, type Moment, type Pair, place, type Pos, type Scene, timeOf, whoAndWhat } from "../scene/model.ts";
-import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, TROOP_LOOKS } from "./names.ts";
+import { cityName, groupName, km, LIGHT, MOODS, placeName, SIDES, SIGN, TROOP_LOOKS } from "./names.ts";
 
-export type Layer = "places" | "groups" | "texts" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
+export type Layer = "places" | "groups" | "texts" | "signs" | "arrows" | "flashes" | "smoke" | "fights" | "volleys" | "battles" | "units" | "highlights" | "camera" | "moods" | "time" | "realms" | "cities" | "troops" | "grows" | "spotlights" | "sounds";
 
 /** One field of time as written in the file, and the second it resolves to. */
 export interface When {
@@ -59,6 +59,7 @@ const who = (groups: readonly Group[], id: unknown) => {
 const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
   { layer: "groups", label: (g) => groupName(g as unknown as Group), times: [] },
   { layer: "texts", label: (x) => `„${x.text}“`, times: ["from", "to"] },
+  { layer: "signs", label: (x) => `${SIGN[String(x.sign)] ?? x.sign}: „${x.sign === "number" ? `${Number(x.number).toLocaleString("de-DE")} ` : ""}${x.words}“`, times: ["from", "to"] },
   { layer: "arrows", label: (_, i) => `Pfeil ${i + 1}`, times: ["at"] },
   { layer: "flashes", label: (_, i) => `Blitz ${i + 1}`, times: ["at"] },
   { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
@@ -154,7 +155,7 @@ export function objects(scene: Scene): Obj[] {
     const list = (f as unknown as Record<string, unknown>)[L.layer];
     if (!Array.isArray(list)) continue;
     list.forEach((x: Record<string, unknown>, i: number) => {
-      const target = `${L.layer}/${L.layer === "groups" ? (x.id as string) : i}`;
+      const target = `${L.layer}/${L.layer === "groups" || L.layer === "signs" ? (x.id as string) : i}`;
       const times = L.times.map((k) => when(scene, k, x[k])).filter((w): w is When => w !== null);
       if (L.layer === "groups") {
         const g = x as unknown as Group;
@@ -215,6 +216,8 @@ export function spots(scene: Scene, m: Moment, W: number, H: number, px: (p: Pai
       if (p) out.push({ target: `texts/${i}`, ...xy(px(p)) });
     }
   });
+  // A sign is where its place is; the page knows the box it is drawn in (block-view.ts `signsShown`).
+  for (const { sign: x, at: on } of m.signs) out.push({ target: `signs/${x.id}`, ...(on ? xy(px(on)) : { x: (x.screen?.[0] ?? 0.5) * W, y: (x.screen?.[1] ?? 0.47) * H }) });
   for (const [id, p] of Object.entries(scene.file.places)) out.push({ target: `places/${id}`, ...xy(px(p.at)) });
   scene.file.flashes.forEach((f, i) => {
     const p = at(scene, f.on);

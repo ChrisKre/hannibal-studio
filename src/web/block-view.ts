@@ -16,6 +16,7 @@ import { drawArrow, drawHighlight, drawShot, drawStrike } from "./effects.ts";
 import { credit } from "./ground.ts";
 import { look, SIGN_FONTS } from "./sign-look.ts";
 import { drawSigns, type SignShown } from "./signs.ts";
+import { CAMPAIGN } from "../scene/settings.ts";
 import { onGroup } from "../scene/signs.ts";
 
 type Ctx = CanvasRenderingContext2D;
@@ -137,13 +138,13 @@ export class BlockView {
 
   /** Whose colours the cities carry then; a scene without realms shows them as in 218 BC, the year the series' map began with. */
   private sides(m: Moment): Record<string, string | null> {
-    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
     return input ? citySides(input, stateOf(input, m.realms?.then ?? { year: 218 })) : {};
   }
 
   /** The small towns as this moment has them, their ground in the holder's colour as far as the realms show. */
   private towns(m: Moment, view: View, cities: CityStand[]): TownStand[] {
-    const input = this.world?.realms[m.realms?.campaign ?? "hannibal"];
+    const input = this.world?.realms[m.realms?.campaign ?? CAMPAIGN];
     if (!input) return [];
     const at = (then: Then) => townsOf(input, this.world!.stage.projection, this.r.on, view, then, cities, m.realms?.alpha ?? 1);
     const now = at(m.realms?.then ?? { year: 218 });

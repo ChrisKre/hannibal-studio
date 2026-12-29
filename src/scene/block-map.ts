@@ -11,6 +11,7 @@ import { type BlockGround, distance, type Footing } from "./block-ground.ts";
 import type { Part } from "./block-camps.ts";
 import { type Block, H } from "./blocks.ts";
 import type { CityLook, View } from "./model.ts";
+import { CITIES } from "./settings.ts";
 
 export const MAP = style.campaign;
 
@@ -149,24 +150,6 @@ export function borderBlocks(r: Realms, on: Footing, v: View, sideOf: (side: str
   return out;
 }
 
-export interface City {
-  id: string;
-  /** 1: Rome and Carthage; 2 and 3: smaller. */
-  rank: 1 | 2 | 3;
-  /** How far its walls reach from its middle, in units of its model (src/web/block-cities.ts). */
-  reach: number;
-}
-/** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
-export const CITIES: readonly City[] = [
-  { id: "rome", rank: 1, reach: 18 },
-  { id: "carthage", rank: 1, reach: 18 },
-  { id: "new-carthage", rank: 2, reach: 12 },
-  { id: "saguntum", rank: 2, reach: 13 },
-  { id: "syracuse", rank: 2, reach: 14 },
-  { id: "massalia", rank: 3, reach: 9.5 },
-  { id: "capua", rank: 3, reach: 10 },
-  { id: "tarentum", rank: 3, reach: 10 },
-];
 /** How wide the largest model is, in its own units. */
 export const CITY_WIDE = 41;
 export interface CityStand {

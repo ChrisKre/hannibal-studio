@@ -2,8 +2,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Footing } from "../src/scene/block-ground.ts";
-import { CITIES, citiesOf, farmsteads, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
-import { CITY_IDS, momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
+import { citiesOf, farmsteads, MAP, type RealmsInput, townParts, townsBetween, townsOf } from "../src/scene/block-map.ts";
+import { momentOf, resolve, type SceneFile, type Script } from "../src/scene/model.ts";
+import { CITIES, CITY_IDS } from "../src/scene/settings.ts";
 
 const script: Script = { title: "Invented", beats: [
   { id: "eins", text: "Ein zwei drei vier fünf sechs.", see: "The map" },

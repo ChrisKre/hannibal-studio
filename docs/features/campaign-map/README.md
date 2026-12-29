@@ -223,7 +223,7 @@ The default for all films without a choice of their own is one name, `signs.styl
 
 - **What is a guess in them:** the stone follows the coffin of Scipio Barbatus, but nobody carved speech bubbles. The book is more than 1,300 years younger than the story.
 
-In the map scene of the Rhône half, ten signs use all eight. Nobody can move or change a sign in the editor yet.
+In the map scene of the Rhône half, ten signs use all eight. In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sign, move it, change its time and its words, and delete it.
 
 ## The story lights the map
 

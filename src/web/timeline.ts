@@ -10,6 +10,7 @@
  */
 import type { Deed } from "../scene/deeds.ts";
 import type { BeatTime } from "../scene/model.ts";
+import { OWNERS } from "../scene/settings.ts";
 import { movable, type Obj } from "../studio/inspect.ts";
 import { DEED, SIDES } from "../studio/names.ts";
 import { button, el } from "./dom.ts";
@@ -70,7 +71,7 @@ const CSS = `
 const ONE_TRACK: Record<string, string> = { camera: "Kamera", time: "Licht", moods: "Stimmungen", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", places: "Orte" };
 /** The folds that are not somebody's troops, in their order. */
 const FOLDS: Record<string, string> = { battles: "Gefechte", texts: "Schrift", signs: "Zeichen", look: "Karte und Licht", sounds: "Töne" };
-const FOLD_OF: Record<string, string> = { battles: "battles", fights: "battles", volleys: "battles", texts: "texts", arrows: "signs", flashes: "signs", smoke: "signs", highlights: "signs", time: "look", moods: "look", realms: "look", cities: "look", troops: "look", grows: "look", spotlights: "look", sounds: "sounds" };
+const FOLD_OF: Record<string, string> = { battles: "battles", fights: "battles", volleys: "battles", texts: "texts", signs: "signs", arrows: "signs", flashes: "signs", smoke: "signs", highlights: "signs", time: "look", moods: "look", realms: "look", cities: "look", troops: "look", grows: "look", spotlights: "look", sounds: "sounds" };
 const foldName = (fold: string) => FOLDS[fold] ?? (fold === "neutral" ? "Ohne Seite" : (SIDES[fold] ?? fold));
 
 export interface Track {
@@ -108,7 +109,7 @@ export function tracks(objs: Obj[]): Track[] {
     if (from != null && to != null) tr.bars.push({ o, from, to, locked: !!o.locked });
     for (const w of o.times) if (w.second !== null && !(from != null && to != null && (w.field === "from" || w.second === to))) tr.marks.push({ o, field: w.field, second: w.second, locked: !!o.locked });
   }
-  const order = ["", "carthage", "gauls", "rome", ...new Set(out.map((x) => x.fold)), "neutral"].filter((x) => !(x in FOLDS)).concat(Object.keys(FOLDS));
+  const order = ["", ...[...OWNERS].sort(), ...new Set(out.map((x) => x.fold)), "neutral"].filter((x) => !(x in FOLDS)).concat(Object.keys(FOLDS));
   return out.map((x, i) => [x, order.indexOf(x.fold), i] as const).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(([x]) => x);
 }
 
