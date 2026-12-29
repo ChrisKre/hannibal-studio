@@ -48,6 +48,8 @@ npm run map -- stills campaign --realms 218
 
 Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/kits/cities/draw.ts`, `src/map/realms.ts` or the files in `data/map/realms/` change.
 
+`fog.jpg` (30 December, a trial: no film has it): seconds 135 and 139.2 of `rhone-uebergang-karte` with `"fog": [{ "side": "rome", "points": [[-110000, 262000], [-100000, 400000], [-30000, 520000], [90000, 540000], [150000, 440000], [110000, 330000], [60000, 285000]], "from": "rom", "to": "rom.end", "closes": 2, "seconds": 4, "opens": [20000, 290000], "assume": "trial" }]`. That it covers its outline and opens from there: `node --test tests/fog.test.ts`.
+
 `wake.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 564 --size 1920x1080`, cropped. That the dashes lie still: `node --test tests/wake.test.ts`.
 
 `trail.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 122 --size 1920x1080`, cropped. Where it lies and that the same second gives the same ground: `node --test tests/trail.test.ts`.
