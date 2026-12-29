@@ -145,10 +145,10 @@ export interface Checks {
 
 /** The object a problem names: `groups/ID: …`, `group ID …` (pace, ground), or none. */
 export function problemTarget(text: string): string | null {
-  const path = /^(places|groups|texts|arrows|flashes|smoke|fights|volleys)\/([\w-]+)/.exec(text);
+  const path = /^(places|groups|texts|arrows|flashes|signs|smoke|fights|volleys)\/([\w-]+)/.exec(text);
   if (path) return `${path[1]}/${path[2]}`;
-  const group = /^group ([\w-]+)/.exec(text);
-  return group ? `groups/${group[1]}` : null;
+  const named = /^(group|sign) ([\w-]+)/.exec(text);
+  return named ? `${named[1]}s/${named[2]}` : null;
 }
 
 /** The agent's takes that change a scene, by set: what the page needs to show them in place and take them over (#399). */

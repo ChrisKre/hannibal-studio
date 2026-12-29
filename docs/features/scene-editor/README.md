@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **State** | All three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; you end a path on the enemy and get an attack, and pick among versions of a fight. On the campaign map you do the same with whole armies. **No real scene has been corrected with it from start to finish yet.** |
+| **State** | All three steps are built: you find things and leave notes for the agent; you move, turn and widen units in a fight, draw their paths and choose what they do; you end a path on the enemy and get an attack, and pick among versions of a fight. On the campaign map you do the same with whole armies. Everywhere you change words, delete, lock and unlock. **No real scene has been corrected with it from start to finish yet.** |
 | **Still open** | [proposal.md](proposal.md): what comes next, in which order, and the questions left |
 | **Decided in** | [decisions](../../decisions.md#the-scene-editor) |
 
@@ -27,7 +27,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Find a thing by its name | "Liste", with a search and "nur, was jetzt im Bild ist". A click goes to the first second the thing can be seen |
 | Tell the agent what is wrong | N, then click the spot and write a sentence. "Notizen" sends all notes together and shows the answers; you say "Passt" or "Passt nicht" |
 | See what the agent changed | "Offen": each changed thing before and after, at the same second, and "Ablehnen". Several proposals of the agent are compared the same way |
-| Move something that is not in a fight | Drag it. A group moves as a whole; with Alt only at this second |
+| Move something that is not in a fight | Drag it. A group moves as a whole; with Alt only at this second. A sign that hangs on an army goes where the army goes |
 | Move, turn or widen a unit in a fight | Click it, then drag it. The round handle behind it turns it, the two blue ones make its front wider or narrower |
 | Send units on a way | Pull the yellow arrow; while you pull you read how far it is and when they arrive. Shift + click takes more units along. Then drag the numbered places; the small dots between them make a bend; a double click takes a place out. Water is refused |
 | Say how they take a bend | "Kurven" at the right, for the whole way or from one of its places on: als Reihe schwenken, hintereinander, Front behalten, jede für sich |
@@ -39,6 +39,9 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Change its march, or send it on a new one | While it marches, drag the numbered places; the small dots between them make a bend; a double click takes a place out. Where it halts, pull the yellow arrow. While you pull you read how far it is and whether that is too fast for the eye. The sea is refused, rivers are not |
 | Say when an army leaves and arrives, whether it walks loose or closed, and how large its commander stands | At the right; the march also on the timeline: drag its bar or the bar's ends |
 | Make it earlier or later | Drag its mark on the timeline, or −0,5 / +0,5 / jetzt at the right |
+| Change the words of a label, a caption, a day sign or a sign on the campaign map | Double click it on the picture, or "Worte ändern …" at the right. Enter takes them, Esc goes back |
+| Delete something | Entf, or "Löschen" at the right. It says first what goes with it, or what still needs it. Ctrl+Z brings all of it back |
+| Keep the agent off a thing, or give it back | "Sperren" and "Freigeben" at the right. "Gesperrt" says how it is now |
 | Swap an element for another | "Ersetzen" at the right |
 | Set the camera, or where a group stands, at this second | "◆ Kamera hier", "◆ Schlüssel hier" |
 | Show a fight nearer than 4 km | Go closer, then "◆ Kamera hier". Only with real men, and it asks you once for this shot. If the next camera key leads out slowly, it becomes a cut |
@@ -76,7 +79,11 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 
 ![The version before the agent's change, in a blue frame, at the same second](evidence/before-after.jpg)
 
-**What it cannot do yet:** begin a fight between troops that are not yet units of one battle, or on the campaign map; let a unit form line, regroup or hide (the scene file has no words for them), add or delete a thing outside a fight, change a text, unlock something. All fights of a scene count as one thing when you refuse a change.
+**Words, and what backs them.** When you change what a text says, it asks whether its facts say the new words too; if not, you say in one sentence what it rests on. Commas and capitals ask nothing. The number and the source on a sign belong to its fact, so you cannot type over them.
+
+![Double click on the sign about Scipio: its words at the right](evidence/words.jpg)
+
+**What it cannot do yet:** begin a fight between troops that are not yet units of one battle, or on the campaign map; let a unit form line, regroup or hide (the scene file has no words for them), add a thing outside a fight, delete a single unit of a fight. All fights of a scene count as one thing when you refuse a change.
 
 ## Rules
 
@@ -104,6 +111,7 @@ Start it with `npm run studio` and pick a scene. The start page puts scenes that
 | Three versions side by side | `src/web/editor-versions.ts` | [Encounters](../encounters/formats.md#who-meets-whom) |
 | Taking hold of an army on the campaign map: its halts, its ways, whether it is too fast | `src/scene/army-hand.ts`, `pace.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
 | Its handles and its panel | `src/web/editor-army.ts`; the steps they make: `src/studio/army-ops.ts` | [Armies](formats.md#armies-on-the-campaign-map) |
+| Changing words, deleting, locking | `src/web/editor-things.ts`; the steps they make: `src/studio/thing-ops.ts` | [Things](formats.md#words-deleting-and-locks) |
 | What the handles of units and armies share | `src/web/editor-grips.ts` | |
 | Working a fight out beside the page | `src/web/films.ts`, `battle-worker.ts` | |
 | When the film shows a scene | `src/scene/shown.ts` | |

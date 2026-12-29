@@ -204,7 +204,7 @@ What has no job stays off the map. [Which roads, ports and towns of 218 BC a sou
 - **Every sign rests on a fact,** and a number appears only as a fact gives it. The check refuses anything else and warns when the map gets too full.
 - **How they look is one named style** for all of them ([format](formats.md#the-look-signs-in-datablock-stylejson)). Another name changes every sign at once. So far there is one style, the dark plates of the captions; the owner wants looks that feel like the time of the story, and they are tried in a workshop of their own.
 
-In the map scene of the Rhône half, ten signs use all eight. Nobody can move or change a sign in the editor yet.
+In the map scene of the Rhône half, ten signs use all eight. In the [editor](../scene-editor/README.md#what-you-can-do-today) you click a sign, move it, change its time and its words, and delete it.
 
 ## The story lights the map
 

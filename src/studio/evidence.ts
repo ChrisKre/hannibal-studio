@@ -6,16 +6,17 @@
 import type { SceneFile } from "../scene/model.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
-const STATING = ["groups", "texts", "signs", "arrows", "flashes", "smoke", "fights", "volleys", "battles", "intents"] as const;
+export const STATING = ["groups", "texts", "signs", "arrows", "flashes", "smoke", "fights", "volleys", "battles", "intents"] as const;
 
-type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string };
+type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string; sign?: string };
 
 /** What backs a thing, or null when nothing does. */
 export function backing(x: Thing): "facts" | "assume" | "why" | "without_fact" | null {
   if (x.facts?.length) return "facts";
   if (x.assume?.trim()) return "assume";
   if (x.why?.trim()) return "why";
-  if (x.without_fact?.trim()) return "without_fact";
+  // A question on the map claims nothing.
+  if (x.without_fact?.trim() || x.sign === "question") return "without_fact";
   return null;
 }
 

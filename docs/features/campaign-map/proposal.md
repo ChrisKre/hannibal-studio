@@ -34,7 +34,7 @@ The way through the workflow: the script marks the moment in words ([below](#how
 | **Find it, click it, leave a note** | Texts, arrows, spotlights and every other thing of a scene | Every sign, under "Zeichen" on the timeline |
 | **Move it** | Texts, arrows, strikes, places and armies by dragging | A sign on a free place; a letter's way by its points, like a march. One that hangs on an army or a city goes with it, and the editor says so |
 | **Earlier, later** | Every thing with a time | All |
-| **Change its words, delete it** | No ([#392](https://github.com/ChrisKre/hannibal-studio/issues/392)); only an army's marches can be deleted | Yes, once #392 is built. If the words hold a number, the editor asks whether the facts still hold |
+| **Change its words, delete it** | Works for texts and signs; it asks whether the facts say the new words too | The same for signs of later steps |
 | **Add one** | Marches, camera keys; no signs ([#395](https://github.com/ChrisKre/hannibal-studio/issues/395)) | Later, with #395; until then a note asks the agent |
 | **Numbers, the source, who holds what** | Shown, not changed: they come from facts and events | The same; so are the fields only one kind of sign has, until a tool needs a control of its own |
 
@@ -48,7 +48,7 @@ What the owner changes is locked and the agent leaves it, as everywhere in the [
 
 | Tool | The agent writes | In the editor | Step |
 |---|---|---|---|
-| Date plate | `texts`, `counter` (works) | Move and time (works); words with #392 | – |
+| Date plate | `texts`, `counter` (works) | Move and time (works); words too | – |
 | Commander's banner | `leader` on an army (works) | Large, small, hidden (works) | – |
 | The army is the arrow | A `march` in `intents` (works); its trail comes by itself | Pull the way (works) | 2 |
 | Spotlight | `spotlights` (works) | Time (works) | – |
@@ -84,7 +84,7 @@ A step is built for a film that needs it, and only the tools its storyboard asks
 
 | Step | What | First needed by |
 |---|---|---|
-| 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); the editor's side is open | The Rhône half of episode 4 |
+| 1. The list, and signs made of words | Built ([README](README.md#signs-made-of-words)); in the editor a sign is moved, timed, reworded and deleted; on which side of its army it stands (`beside`) is open there | The Rhône half of episode 4 |
 | **2. What moves on the map** | Trail, wake, dashed plan, letter, race, fog, small map | The Rhône half of episode 4 |
 | **3. The mountains** | Stones for days, height, possible ways, snow | The Alps, episode 4 |
 | **4. The great battles** | Swords, scars, face-off, losses, two versions, sidebar, ribbon | Cannae, episode 10 |

@@ -70,7 +70,7 @@ const CSS = `
 const ONE_TRACK: Record<string, string> = { camera: "Kamera", time: "Licht", moods: "Stimmungen", realms: "Reiche", cities: "Städte", troops: "Aussehen der Truppen", places: "Orte" };
 /** The folds that are not somebody's troops, in their order. */
 const FOLDS: Record<string, string> = { battles: "Gefechte", texts: "Schrift", signs: "Zeichen", look: "Karte und Licht", sounds: "Töne" };
-const FOLD_OF: Record<string, string> = { battles: "battles", fights: "battles", volleys: "battles", texts: "texts", arrows: "signs", flashes: "signs", smoke: "signs", highlights: "signs", time: "look", moods: "look", realms: "look", cities: "look", troops: "look", grows: "look", spotlights: "look", sounds: "sounds" };
+const FOLD_OF: Record<string, string> = { battles: "battles", fights: "battles", volleys: "battles", texts: "texts", signs: "signs", arrows: "signs", flashes: "signs", smoke: "signs", highlights: "signs", time: "look", moods: "look", realms: "look", cities: "look", troops: "look", grows: "look", spotlights: "look", sounds: "sounds" };
 const foldName = (fold: string) => FOLDS[fold] ?? (fold === "neutral" ? "Ohne Seite" : (SIDES[fold] ?? fold));
 
 export interface Track {
