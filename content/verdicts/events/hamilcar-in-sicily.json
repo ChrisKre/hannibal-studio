@@ -1,0 +1,8 @@
+{
+  "event": "hamilcar-in-sicily",
+  "hash": "d1af22115a6b079a716de5e9e7f5007763958b4e5b576e94155b59fb95eba064",
+  "verdict": "supported",
+  "reason": "Polybius 1.56 puts Hamilcar himself at Hercte and 1.58 at Eryx, both in Sicily; Hoyos c1.1 gives 247 for the start, and nothing contradicts the guessed end in 241.",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

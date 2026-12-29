@@ -1,0 +1,18 @@
+{
+  "claim": "Polybius calls Hamilcar Barca the best general of his time in genius and daring; Hoyos finds this praise excessive: Hamilcar was never defeated in six years, but in the end he only fought a holding action, and Polybius was swayed at least partly by what he did later",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-64",
+      "words": "the best general of the day both for genius and daring. I mean Hamilcar Barcas"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.5"
+    }
+  ],
+  "hook": "Was Hannibal's father the best general of the war?",
+  "status": "compared",
+  "compared": {
+    "hash": "1e439bf3b63ac7c411662ed436c8775e8f40294dc139e9cab1669f22ae63cbba"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says a Carthaginian fleet under Hanno, heavy with grain for the troops at Eryx, meant to unload and take Hamilcar's men on board before it fought; Lutatius caught it on the way in rough seas, sank fifty ships, took seventy and made nearly ten thousand prisoners",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-60",
+      "words": "loaded them with corn and other provisions"
+    },
+    {
+      "source": "polybius-shuckburgh-1-60",
+      "words": "take on board as marines those of the mercenary troops who were suitable to the service, and Barcas with them; and not to engage the enemy until he had thus reinforced himself"
+    },
+    {
+      "source": "polybius-shuckburgh-1-60",
+      "words": "The sea too was rough and boisterous"
+    },
+    {
+      "source": "polybius-shuckburgh-1-61",
+      "words": "They had fifty ships sunk, and seventy taken with their crews"
+    },
+    {
+      "source": "polybius-shuckburgh-1-61",
+      "words": "amounted to little short of ten thousand"
+    }
+  ],
+  "hook": "Ships full of grain meet a trained Roman fleet",
+  "status": "compared",
+  "compared": {
+    "hash": "8ce75245b4bafb82ad0c4c64406e1956fe576d03a1351596bb109a29132178c5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Lutatius had agreed on 2,200 talents of silver in twenty years, but the Roman people refused the treaty; ten commissioners added a thousand talents, halved the time to pay and made Carthage leave the islands between Sicily and Italy as well",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-62",
+      "words": "in twenty years 2200 Euboic talents of silver"
+    },
+    {
+      "source": "polybius-shuckburgh-1-63",
+      "words": "the people refused to accept it, but sent ten commissioners"
+    },
+    {
+      "source": "polybius-shuckburgh-1-63",
+      "words": "reduced the time allowed for the payment of the indemnity by one half; they added a thousand talents to the sum demanded; and extended the evacuation of Sicily to all islands lying between Sicily and Italy"
+    }
+  ],
+  "hook": "The Roman people say no, and the price goes up",
+  "status": "compared",
+  "compared": {
+    "hash": "8b9a318cbf33e5cefd32de8b18577d9bd69aef9e97b7dc96ebed4e7f569fc0e4"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "claim": "Polybius says Hamilcar Barca, made general in the eighteenth year of the war, raided the coast of Italy and then seized Hercte, a steep mountain near Panormus with a harbour below it; from there, in the midst of the enemy, he fought the Romans for nearly three years; Hoyos dates the command in Sicily to 247",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-56",
+      "words": "the eighteenth of the war, the Carthaginians appointed Hamilcar Barcas general"
+    },
+    {
+      "source": "polybius-shuckburgh-1-56",
+      "words": "started to ravage the Italian coast"
+    },
+    {
+      "source": "polybius-shuckburgh-1-56",
+      "words": "a mountain rising sheer on every side"
+    },
+    {
+      "source": "polybius-shuckburgh-1-56",
+      "words": "he placed himself in the very midst of the enemy"
+    },
+    {
+      "source": "polybius-shuckburgh-1-56",
+      "words": "for the space of nearly three years"
+    },
+    {
+      "source": "hoyos-hannibals-dynasty-2003-c1.1"
+    }
+  ],
+  "hook": "Hamilcar settles on a mountain in the middle of his enemies",
+  "status": "compared",
+  "compared": {
+    "hash": "52fc336e0542a17bda1d584136c4b97f242b8bbfec13fd54218fc2193757a4b4"
+  }
+}

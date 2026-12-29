@@ -1,0 +1,48 @@
+{
+  "title": "Regulus lands in Africa and is captured",
+  "facts": [
+    "polybius-regulus-at-the-gates",
+    "polybius-xanthippus-takes-over",
+    "polybius-regulus-captured"
+  ],
+  "who": [
+    "regulus",
+    "xanthippus",
+    "romans",
+    "carthage"
+  ],
+  "where": {
+    "place": "africa",
+    "sure": "stated",
+    "from": [
+      "polybius-regulus-at-the-gates"
+    ]
+  },
+  "there": [
+    {
+      "who": "regulus",
+      "from": [
+        "polybius-regulus-captured"
+      ]
+    },
+    {
+      "who": "xanthippus",
+      "from": [
+        "polybius-regulus-captured"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "256",
+      "to": "255",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "ecnomus-battle"
+  ],
+  "before": [
+    "storm-off-camarina"
+  ]
+}

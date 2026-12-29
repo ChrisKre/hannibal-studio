@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says the Roman consul Junius anchored on a dangerous shore rather than fight; Carthalo's pilots saw a storm coming and he sailed round Cape Pachynus to safety, while the Roman ships were so completely smashed that not even a wreck could be used",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-54",
+      "words": "Junius saw the Carthaginian fleet from a considerable distance"
+    },
+    {
+      "source": "polybius-shuckburgh-1-54",
+      "words": "anchored under a rocky and altogether dangerous part of the shore"
+    },
+    {
+      "source": "polybius-shuckburgh-1-54",
+      "words": "persuaded Carthalo to avoid the storm and round the promontory of Pachynus"
+    },
+    {
+      "source": "polybius-shuckburgh-1-54",
+      "words": "suffered such complete destruction, that not one of the wrecks even was left in a state available for use"
+    }
+  ],
+  "hook": "Carthage's pilots read the sky, and the Romans lose their ships",
+  "status": "compared",
+  "compared": {
+    "hash": "14eeb8d438046dcd1e0dadc3dede0edc7cc18c90126fc9f0b98d3155c5c5bf3b"
+  }
+}

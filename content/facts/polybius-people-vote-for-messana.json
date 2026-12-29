@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says the Roman senate came to no decision on Messana; the people, worn by earlier wars and told by the commanders that each man would gain from this one, voted to help and sent the consul Appius Claudius across",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-11",
+      "words": "the conflict of motives proved too strong, after all, to allow of the Senate coming to any decision"
+    },
+    {
+      "source": "polybius-shuckburgh-1-11",
+      "words": "The people, however, had suffered much from the previous wars"
+    },
+    {
+      "source": "polybius-shuckburgh-1-11",
+      "words": "the military commanders suggested that individually they would get manifest and important benefits from it"
+    },
+    {
+      "source": "polybius-shuckburgh-1-11",
+      "words": "They accordingly voted in favour of giving the aid"
+    },
+    {
+      "source": "polybius-shuckburgh-1-11",
+      "words": "Appius Claudius, to the command, and sent him out with instructions to cross to Messene"
+    }
+  ],
+  "hook": "The senate cannot decide, so the people vote for war gains",
+  "status": "compared",
+  "compared": {
+    "hash": "7f070814e27d49b670fc5df5de71a969f4a101772aaf37b031a67a345e0d1aa6"
+  }
+}

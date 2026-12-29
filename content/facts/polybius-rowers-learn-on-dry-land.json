@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says that while the ships were being built the Roman crews learned to row on dry land: they sat on benches in the same order as on board, with the man who gave the time in their midst, and practised swinging back and forward together",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-21",
+      "words": "teaching them to row on dry land"
+    },
+    {
+      "source": "polybius-shuckburgh-1-21",
+      "words": "in the same order as they would sit on the benches in actual vessels: in the midst of them they stationed the Celeustes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-21",
+      "words": "trained them to get back and draw in their hands all together in time, and then to swing forward"
+    }
+  ],
+  "hook": "Roman sailors row on dry land",
+  "status": "compared",
+  "compared": {
+    "hash": "327d93dd87018b8b66f306c58742825cac355b70ae15959892bb5a3c05285b4e"
+  }
+}

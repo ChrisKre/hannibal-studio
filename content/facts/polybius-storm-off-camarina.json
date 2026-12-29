@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says a storm off Camarina in Sicily left only eighty of a Roman fleet of three hundred and sixty-four ships, and that history knows no greater disaster at sea at one time; the commanders had ignored the warnings of their pilots",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-37",
+      "words": "the coast of Camarina was reached"
+    },
+    {
+      "source": "polybius-shuckburgh-1-37",
+      "words": "out of their three hundred and sixty-four vessels eighty only remained"
+    },
+    {
+      "source": "polybius-shuckburgh-1-37",
+      "words": "No greater catastrophe is to be found in all history as befalling a fleet at one time"
+    },
+    {
+      "source": "polybius-shuckburgh-1-37",
+      "words": "They had been warned again and again by the pilots not to steer along the southern coast of Sicily"
+    }
+  ],
+  "hook": "The pilots warned them: a storm swallows a Roman fleet",
+  "status": "compared",
+  "compared": {
+    "hash": "de6522716a45cd5dfe7360c7b18b2e5d46343e9498f668706fa538280c6fe08c"
+  }
+}

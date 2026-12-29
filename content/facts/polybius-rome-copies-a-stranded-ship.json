@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius says Rome set out to build a hundred quinqueremes and twenty triremes although its shipbuilders had no experience of quinqueremes; the model for the whole fleet was a Carthaginian warship that had run aground and been captured",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "consisting of a hundred quinqueremes and twenty triremes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "Their shipbuilders were entirely unacquainted with the construction of quinqueremes"
+    },
+    {
+      "source": "polybius-shuckburgh-1-20",
+      "words": "a decked vessel of theirs charged so furiously that it ran aground, and falling into the hands of the Romans served them as a model on which they constructed their whole fleet"
+    }
+  ],
+  "hook": "Rome builds its fleet from a stranded enemy ship",
+  "status": "compared",
+  "compared": {
+    "hash": "dd0225af345be39a088298007666eadc722c79692cc49409b5b867aea530390b"
+  }
+}

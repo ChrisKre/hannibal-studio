@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius says Xanthippus put nearly a hundred elephants in one line in front of his army and beat the Romans with them and with his far stronger cavalry: about two thousand Romans got away, and Regulus was captured with some five hundred others",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-32",
+      "words": "four thousand cavalry, and nearly a hundred elephants"
+    },
+    {
+      "source": "polybius-shuckburgh-1-33",
+      "words": "He ordered out the elephants, and placed them in a single line in front of the whole army"
+    },
+    {
+      "source": "polybius-shuckburgh-1-33",
+      "words": "far out-numbered in cavalry"
+    },
+    {
+      "source": "polybius-shuckburgh-1-34",
+      "words": "only those who fled with the general Regulus, amounting perhaps to five hundred, were after a short pursuit made prisoners with him to a man"
+    },
+    {
+      "source": "polybius-shuckburgh-1-34",
+      "words": "On the part of the Romans about two thousand survived"
+    }
+  ],
+  "hook": "Elephants roll over the Roman army, and Regulus is a prisoner",
+  "status": "compared",
+  "compared": {
+    "hash": "a5118f3bc8ccb0f7c3e02cf70a4f49e42746c04c4ef73258652c3a91c1283e56"
+  }
+}

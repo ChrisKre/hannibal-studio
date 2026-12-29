@@ -1,0 +1,8 @@
+{
+  "event": "roman-fleets-lost-249",
+  "hash": "62e497433ba71753f6e50bd2b2d5355a66185504b0105c144fa61ddbb3441aed",
+  "verdict": "supported",
+  "reason": "Polybius 1.49 and 1.51 tell the defeat at Drepana and 1.54 the storm; Hoyos c1.2 puts both in 249, after two earlier fleets lost to storms, which bears out \"two more\".",
+  "by": "fact-verifier",
+  "date": "2026-12-29"
+}

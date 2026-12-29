@@ -1,0 +1,35 @@
+{
+  "claim": "Polybius describes the crow, which someone suggested because the Roman ships were badly fitted out and hard to handle: a gangway four feet wide and thirty-six feet long, swinging round a pole in the bow, with an iron spike at its end; it was dropped on the enemy's deck, held the ships together and let the soldiers cross two abreast",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "their ships were badly fitted out and not easy to manage"
+    },
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "four feet wide and thirty-six feet long, was made to swing round it"
+    },
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "A round pole was placed in the prow"
+    },
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "an iron spike like a miller’s pestle"
+    },
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "dropped them down upon the deck of the enemy’s ship"
+    },
+    {
+      "source": "polybius-shuckburgh-1-22",
+      "words": "advanced over it two abreast"
+    }
+  ],
+  "hook": "A bridge with a spike lets Roman soldiers walk onto the enemy ship",
+  "status": "compared",
+  "compared": {
+    "hash": "c88daadb451f0a7eebf47aed77dd3067666ca5dcbbb4f9b7078bd42d01d80ac4"
+  }
+}

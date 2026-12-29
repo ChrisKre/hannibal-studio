@@ -33,8 +33,64 @@
       {
         "book": 1,
         "chapters": [
+          20,
+          23
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          25,
+          30
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          32,
+          34
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          36,
+          37
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          49,
+          51
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          54,
+          54
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          56,
+          61
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
           62,
           63
+        ]
+      },
+      {
+        "book": 1,
+        "chapters": [
+          64,
+          64
         ]
       },
       {

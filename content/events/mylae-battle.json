@@ -1,0 +1,23 @@
+{
+  "title": "Sea battle off Mylae",
+  "facts": [
+    "polybius-mylae"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "260",
+      "to": "260",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "rome-builds-a-fleet"
+  ],
+  "before": [
+    "ecnomus-battle"
+  ]
+}

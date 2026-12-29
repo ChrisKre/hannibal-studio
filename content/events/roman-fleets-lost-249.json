@@ -1,0 +1,26 @@
+{
+  "title": "Rome loses two more fleets, at Drepana and in a storm",
+  "facts": [
+    "polybius-drepana",
+    "polybius-carthalo-sees-the-storm-coming",
+    "hoyos-fifty-thousand-citizens-fewer",
+    "hoyos-carthage-runs-out-of-money"
+  ],
+  "who": [
+    "romans",
+    "carthage"
+  ],
+  "when": {
+    "date": {
+      "from": "249",
+      "to": "249",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "storm-off-camarina"
+  ],
+  "before": [
+    "hamilcar-in-sicily"
+  ]
+}
