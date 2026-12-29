@@ -61,8 +61,8 @@ A stage with cells above 100 m is a campaign map and is drawn by the [decided ru
 | Decided | Built |
 |---|---|
 | Realms strongest at the border, allies striped, borders of small blocks: closed, with gaps, with wide gaps | Yes, for Carthage and Rome |
-| Cities set into the land, hidden, visible, named, lit or large as the scene says; the fields, the roads and the holder's ground are colours of the ground itself (`towns` in `src/web/blocks.ts`), the farmsteads small pieces | Yes |
-| Small towns: a few houses on a round ground in the holder's colour, plain earth without a fact (`townsOf`, `townParts` in `src/scene/block-map.ts`) | Yes, 45 |
+| Cities on their hill, hidden, visible, named, lit or large as the scene says. The hill is a sheet of its own in the ground's material, and the ground below is cut out; fields, roads and the holder's colour are colours of the ground. Night lights, siege, fire and change of hands too (`src/scene/city-land.ts`, `src/web/block-cities.ts`) | Yes, eight |
+| Small towns: a few houses on the land, the soil in the holder's colour, plain earth without a fact (`townsOf`, `townParts` in `src/scene/block-map.ts`) | Yes, 45 |
 | Every block of an army 0.5 % and one for 1,000 men (`src/scene/counts.ts`), on pale trodden ground, clear of trees, so that a green army shows on green land (`campaign.trodden`) | Yes. Eight cities have a model, always the simplified one |
 | Spotlight on the land the narrator speaks about | Yes; cities and units of the lit side stay lit too |
 | The army stretches into a column | Yes, on the way it marches: three files, half the horse before the foot and half behind |

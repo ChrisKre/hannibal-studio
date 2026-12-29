@@ -37,6 +37,15 @@ test("World: the state follows the events in story order, and a new holder ends 
   assert.throws(() => stateAfter(world, areas, "never"), /no event "never"/);
 });
 
+test("World: a siege says who besieges, and only another side than the holder can", () => {
+  const siege = (by?: string, more: Partial<Change> = {}): World => ({ ...world, steps: [step("a", "220", [{ place: "town", besieged: true, ...(by ? { by } : {}), ...more, facts: ["f"] }]), step("b", "219", [{ place: "town", holder: "blue", facts: ["f"] }])] });
+  assert.equal(stateAfter(siege("blue"), areas, "a").places.town!.by, "blue");
+  assert.equal(stateAfter(siege("blue"), areas, "b").places.town!.by, undefined);
+  const said = (w: World) => changeProblems(w, areas, ["red", "blue"], () => true).map((x) => x.text).join("\n");
+  assert.equal(said(siege("blue")), "");
+  for (const w of [siege("red"), siege("green"), siege("blue", { besieged: false })]) assert.match(said(w), /who besieges the place/);
+});
+
 test("World: a year holds what was over by its end; an event told as 214 to 212 counts from 212", () => {
   assert.equal(stateInYear(world, areas, 220).places.town!.holder, "red");
   assert.equal(stateInYear(world, areas, 219).places.town!.holder, "blue");

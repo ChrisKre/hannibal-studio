@@ -19,7 +19,6 @@ const LEFT: Record<string, number> = {
   "src/scene/canvas.ts": 1,
   "src/scene/elements.ts": 2,
   "src/scene/release.ts": 1,
-  "src/web/block-cities.ts": 8,
 };
 
 function names(): RegExp {

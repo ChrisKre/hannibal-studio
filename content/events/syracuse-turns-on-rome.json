@@ -34,6 +34,7 @@
     {
       "place": "syracuse",
       "besieged": true,
+      "by": "rome",
       "facts": [
         "livy-siege-of-syracuse-begins"
       ]

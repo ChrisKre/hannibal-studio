@@ -1,4 +1,4 @@
-/** node scratch/city-workshop/draw.ts JOBS.json OUT [WORKERS] : draws the workshop's pictures with the studio's renderer. */
+/** node scratch/city-pictures/draw.ts JOBS.json OUT [WORKERS] : draws the workshop's pictures with the studio's renderer. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { createRequire } from "node:module";
@@ -7,10 +7,10 @@ import { join } from "node:path";
 import { body, CHROME_FLAGS, serveSite } from "../../src/map/stills.ts";
 import { sceneSite } from "../../src/scene/command.ts";
 const { chromium } = createRequire("/")("playwright");
-const root = join(import.meta.dirname, "..", "..");
+const root = new URL("../..", import.meta.url).pathname.replace(/\/$/, "");
 const [jobs, out, n = "1"] = process.argv.slice(2);
 mkdirSync(out!, { recursive: true });
-const site = sceneSite(root, "/web/city-still.ts");
+const site = sceneSite(root, "/web/zz-still.ts");
 site.files = { ...site.files, "/jobs.json": jobs! };
 const t = Date.now();
 await Promise.all(Array.from({ length: Number(n) }, (_, i) => new Promise<void>((ok) => {
@@ -28,7 +28,7 @@ await Promise.all(Array.from({ length: Number(n) }, (_, i) => new Promise<void>(
   }).listen(0, "127.0.0.1", async () => {
     b = await chromium.launch({ args: CHROME_FLAGS.slice(1) });
     const p = await b.newPage();
-    p.on("pageerror", (e: Error) => console.log("ERR", e.stack));
+    p.on("console", (m: any) => console.log(m.text().slice(0, 1500))); p.on("pageerror", (e: Error) => console.log("ERR", e.stack));
     await p.goto(`http://localhost:${(s.address() as AddressInfo).port}/?me=${i}&of=${n}`);
   });
 })));
