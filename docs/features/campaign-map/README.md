@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **State** | The look is decided, partly built: ground, realms, borders, cities, counted armies, small men with their commander and the spotlight are drawn; trails, roads, ports, fog and scars are not ([the list](../renderer/README.md#the-campaign-map), [#463](https://github.com/ChrisKre/hannibal-studio/issues/463)) |
-| **Still open** | [proposal.md](proposal.md): signs for the story, map moments in scripts; besieged and burnt cities; borders that show the relation |
+| **Still open** | [proposal.md](proposal.md): how the toolkit is written, corrected and built, map moments in scripts; besieged and burnt cities; borders that show the relation |
 | **Decided in** | [decisions](../../decisions.md#the-campaign-map) |
 
 ## Size
@@ -125,6 +125,63 @@ Without a checkout: `node scratch/world-page/export.ts DIR` writes the same page
 | Town lights at night | Life; one that goes dark has fallen |
 
 What has no job stays off the map. [Which roads, ports and towns of 218 BC a source backs](../map-and-terrain/formats.md#roads-ports-and-towns-of-218-bc).
+
+## The toolkit
+
+![Nine of the tools, drawn for the workshop: only the banner is in the studio](evidence/toolkit.jpg)
+
+**37 tools tell the story on this map. An episode takes the few it needs.** The owner accepted the set on 29 December 2026 "for now", to be refined. All of them play on the [workshop page](https://claude.ai/artifact/3uFeQ3dMWgZ1qsv6o8yjHt) (private). There they are sketches with code of their own; the column "Today" says what the studio can draw.
+
+**So that it stays calm** ([decided](../../decisions.md#the-campaign-map)): each sentence brings at most one new sign, the sign leaves with its sentence, there are never more than three at once, and a sidebar comes at most twice an episode.
+
+| Tool | Tells | Today |
+|---|---|---|
+| **Where and when** | | |
+| Dive in and pull out | "Now it happens here"; "and meanwhile, elsewhere" | Partly: inside one map, not into a close stage |
+| Small map in the corner | Where this picture lies in the whole | No |
+| Name of a land | What this land is called | No |
+| Date plate | When we are, and that time jumps | Yes |
+| Stones for days | How long the way takes, a stone for each day | No |
+| **Who, and what he thinks** | | |
+| Commander's banner | Who leads, on which side, with how many men | Yes |
+| Card for a new person | Who this is, once in the series | No |
+| Speech bubble | What someone said, as a source reports it | No |
+| Thought cloud | What someone believes, even wrongly | No |
+| Two commanders face each other | The balance before a battle that decides something | No |
+| Small label for a word | What a strange word means | Partly: a plain name on the ground |
+| **Who goes where** | | |
+| The army is the arrow | Who marches where, and how the army melts | Yes; its trail not |
+| Arrow for a plan | What someone means to do | Partly: a solid arrow, not a dashed one |
+| Fleet with a wake | An army on the sea | Partly: ships, no wake |
+| Race against each other | Two want the same place, one is too late | No |
+| Letter or envoys on the way | News travels, and it takes time | No |
+| **Who holds what** | | |
+| Spotlight | "Look at this power" | Yes |
+| Land changes sides | A region goes over | Partly: it fades, it does not spread from a place |
+| A city wavers | Loyalty is running out | No |
+| Siege ring | Who is shut in, and by whom | No |
+| Bond between allies | Two powers join, or the bond breaks | No |
+| **What a battle did** | | |
+| Crossed swords | A battle was fought here, with name and year | No |
+| Scars that stay | The map remembers | No |
+| Field of losses | What a number means, a figure for 1,000 men | No |
+| **How many, how high, how much** | | |
+| Coins | Money changed hands | No |
+| Height of the way | How steep it is | No |
+| One big number | The one figure to remember | Partly: a small plate |
+| **How do we know** | | |
+| Fog | What one side does not know | No |
+| Card with the source | Who says so | No |
+| Two versions side by side | The sources disagree | No |
+| Several possible ways | Nobody knows which way he took | No |
+| **Larger panels** | | |
+| Sidebar | A comparison of three or more things | No |
+| Two places at once | "At the same hour, elsewhere" | No |
+| Ribbon of the years | Where we are in the war | No |
+| The question | What this chapter is about | No |
+| **Mood** | | |
+| Night | It happens in the dark | Yes |
+| Snow and storm | The weather is an enemy too | No: a scene that asks for snow does not open |
 
 ## The story lights the map
 

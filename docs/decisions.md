@@ -61,6 +61,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 - A camp is a bank round its army. [28 Dec][28a]
 - The map shows roads, towns, ports, ships and a mine when the story needs them. What no fact backs is marked as invented. [26 Dec][26c]
 - The story lights the map: a spotlight, fog, and battle scars that stay. [26 Dec][26c]
+- **37 tools tell the story on this map,** a first set to be refined. Each sentence brings at most one new sign, which leaves with it; never more than three at once, a sidebar at most twice an episode. [29 Dec][29t]
 - On the map the owner changes directly what the viewer sees of a city. Who holds a city or an area, and where a border runs, changes only through an event and its fact; he leaves a note for the agent. [28 Dec][28g]
 
 ## Battles
@@ -148,6 +149,7 @@ What the owner has settled and what is true today, by subject. **Binding.** Each
 
 [29a]: decisions/2026-12.md#29-december-2026-0009-a-banner-for-every-commander
 [29b]: decisions/2026-12.md#29-december-2026-0846-each-side-has-its-own-banner
+[29t]: decisions/2026-12.md#29-december-2026-1211-one-sign-per-sentence
 [29m]: decisions/2026-12.md#29-december-2026-midday-men-beside-their-commander-on-the-map-over-time
 [28n]: decisions/2026-12.md#28-december-2026-2334-commanders-on-the-map-over-time
 [28m]: decisions/2026-12.md#28-december-2026-2319-the-commander-stands-on-the-map-his-men-are-small-and-go-loose
