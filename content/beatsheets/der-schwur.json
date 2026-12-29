@@ -1,0 +1,556 @@
+{
+  "episode": "der-schwur",
+  "version": 1,
+  "date": "2026-12-29",
+  "language": "de",
+  "covers": "Die ganze Folge 1 in zehn langen Szenen. Entstanden zusammen mit dem ersten Skriptentwurf (der-schwur-a), weil der Owner am 29. Dezember gebeten hat, die Folgen der Reihe nach zu schreiben und sie danach gemeinsam zu verfeinern.",
+  "archetype": "origin",
+  "why": "Der Anfang liegt am Ende: Ein besiegter Hannibal erzählt einem misstrauischen König von dem Schwur. Alles danach beantwortet nur eine Frage: Was muss einem Vater passiert sein, dass er sein Kind so etwas schwören lässt? Der Schwur kommt zweimal, und beim zweiten Mal weiß der Zuschauer, was Hamilkar verloren hat.",
+  "stakes": "Zuerst Sizilien, dann das nackte Überleben Karthagos, das seine eigenen Soldaten belagern. Danach die Frage, ob aus dem Schwur eines Kindes ein Krieg wird.",
+  "viewer_knows": [
+    {
+      "what": "Rom baut noch einmal eine Flotte, während in Karthago niemand damit rechnet und Hamilkar auf seinem Berg auf Getreide wartet.",
+      "facts": [
+        "polybius-citizens-pay-for-a-fleet",
+        "polybius-aegates"
+      ],
+      "until": "der-berg"
+    },
+    {
+      "what": "Die zehn Unterhändler haben sich selbst verkauft; ihre Leute im Lager wissen nichts davon.",
+      "facts": [
+        "polybius-ten-men-at-the-saw"
+      ],
+      "until": "die-saege"
+    },
+    {
+      "what": "NICHT sagen: dass Hamilkar mit dem Schwur einen Krieg plant. Polybius und Livius glauben es, Hoyos nicht.",
+      "facts": [
+        "polybius-hamilcar-inspired-hatred",
+        "livy-hamilcar-would-have-gone-to-italy",
+        "hoyos-no-barcid-war-plan"
+      ]
+    },
+    {
+      "what": "NICHT sagen: dass der General, der vor Utica verliert, derselbe Hanno ist wie der Redner im Rat. Der General bleibt ohne Namen.",
+      "facts": [
+        "polybius-hanno-celebrates-too-early",
+        "livy-hanno-against-the-young-hannibal"
+      ]
+    }
+  ],
+  "arcs": [
+    "vom-schwur-zum-gift",
+    "hannibal-erzaehlt-selbst",
+    "karthago-zu-hause",
+    "die-grenze-am-ebro"
+  ],
+  "blocks": [
+    {
+      "id": "der-koenig",
+      "place": "Der Hof des Königs Antiochos, weit im Osten",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein König traut dem Mann nicht, der ihm gegen Rom helfen will",
+          "facts": [
+            "oath-at-the-altar",
+            "livy-hannibal-tells-the-king-of-his-oath"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Alles Reden hilft nichts",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er erzählt von dem Altar und dem Schwur. Erst jetzt fällt sein Name: Hannibal",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Was muss einem Vater passiert sein, dass er sein Kind so etwas schwören lässt?",
+        "without_fact": "question"
+      }
+    },
+    {
+      "id": "der-berg",
+      "place": "Hamilkars Berge auf Sizilien, dazwischen ein Blick auf das ganze westliche Mittelmeer",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Vater sitzt auf einem Berg mitten unter Feinden",
+          "facts": [
+            "polybius-hamilcar-on-the-mountain"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Rückblick: Eine Stadt ruft Karthago und Rom, und Rom fürchtet eine Brücke nach Italien",
+          "facts": [
+            "polybius-mamertines-call-for-two-helpers",
+            "polybius-rome-fears-a-bridge-to-italy",
+            "polybius-people-vote-for-messana"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das Meer gehört Karthago",
+          "facts": [
+            "polybius-rome-wants-all-of-sicily"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Rom baut ein gestrandetes Schiff nach, rudert an Land und macht auch nach dem Sturm weiter",
+          "facts": [
+            "polybius-rome-copies-a-stranded-ship",
+            "polybius-rowers-learn-on-dry-land",
+            "polybius-storm-off-camarina"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Hamilkar nimmt die Stadt zwischen zwei römischen Lagern, versorgt über eine einzige Straße",
+          "facts": [
+            "polybius-hamilcar-at-eryx"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "In Rom zahlen Bürger eine neue Flotte, und Karthago rechnet nicht damit",
+          "facts": [
+            "polybius-citizens-pay-for-a-fleet",
+            "polybius-aegates"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Nachschub ist abgeschnitten, Hamilkar muss Frieden schließen",
+          "facts": [
+            "polybius-hamilcar-has-to-make-peace"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Das römische Volk sagt Nein und verlangt mehr",
+          "facts": [
+            "polybius-rome-makes-the-peace-harder"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Unbesiegt geht er. Aber seinen Soldaten schuldet Karthago den Sold",
+        "facts": [
+          "polybius-gesco-ships-them-in-parts"
+        ]
+      }
+    },
+    {
+      "id": "der-sold",
+      "place": "Karthago, Sicca, das Lager bei Tunes",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Gesko schickt die Söldner klug in kleinen Gruppen",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Karthago will sparen und behält alle da",
+          "facts": [
+            "polybius-gesco-ships-them-in-parts"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Sie rechnen, sie werden wütend, sie marschieren auf die Stadt",
+          "facts": [
+            "polybius-sicca-and-the-sums",
+            "polybius-hanno-asks-for-a-discount"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago gibt nach, Gesko zahlt aus",
+          "facts": [
+            "polybius-mercenaries-blame-hamilcar",
+            "polybius-spendius-and-mathos"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zwei Männer fürchten den Frieden mehr als den Krieg",
+          "facts": [
+            "polybius-spendius-and-mathos",
+            "polybius-the-word-throw"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein falscher Satz, und Gesko liegt in Ketten",
+          "facts": [
+            "polybius-gesco-in-chains"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Fast ganz Libyen steht auf: der nächste Krieg vor der eigenen Tür",
+        "facts": [
+          "polybius-libya-rises",
+          "polybius-carthage-cut-off",
+          "polybius-truceless-war"
+        ]
+      }
+    },
+    {
+      "id": "der-fluss",
+      "place": "Karthagos Landenge, die Mündung des Makaras, die Brücke",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Ein General gewinnt und ruht sich zu früh aus",
+          "facts": [
+            "polybius-hanno-celebrates-too-early"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Karthago holt Hamilkar",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hügel, Brücke und Fluss sind versperrt. Was tust du?",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er wartet auf den Wind und geht nachts durch die Mündung",
+          "facts": [
+            "polybius-hamilcar-through-the-river-mouth"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Zwei Heere nehmen ihn in die Mitte",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er scheint zu fliehen, und sie rennen in seine Schlachtreihe",
+          "facts": [
+            "polybius-hamilcar-wins-at-the-bridge"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Karthago fasst wieder Mut, doch die Rebellen lernen daraus",
+        "facts": [
+          "polybius-hamilcar-wins-at-the-bridge",
+          "polybius-naravas-comes-unarmed"
+        ]
+      }
+    },
+    {
+      "id": "die-gnade",
+      "place": "Eine Ebene zwischen Bergen, dann das Lager der Rebellen",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hamilkar sitzt zwischen drei Lagern fest",
+          "facts": [
+            "polybius-naravas-comes-unarmed"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein junger Numider kommt unbewaffnet zu ihm, und sie siegen",
+          "facts": [
+            "polybius-naravas-comes-unarmed",
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Er lässt die Gefangenen frei, einmal",
+          "facts": [
+            "polybius-hamilcar-lets-prisoners-go"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gerade das macht den Anführern Angst",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Falsche Briefe, und Gesko stirbt",
+          "facts": [
+            "polybius-mercy-frightens-the-leaders",
+            "polybius-gesco-killed"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Für keine Seite gibt es mehr ein Zurück",
+        "facts": [
+          "polybius-gesco-killed"
+        ]
+      }
+    },
+    {
+      "id": "die-saege",
+      "place": "Vor den Mauern Karthagos, dann ein Ort namens Säge",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago verliert die letzten beiden Städte",
+          "facts": [
+            "polybius-utica-and-hippo-turn"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ausgerechnet Rom hilft und lehnt Sardinien ab",
+          "facts": [
+            "polybius-hiero-and-rome-help-carthage"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "Hamilkar hungert die Belagerer aus und schließt sie ein",
+          "facts": [
+            "polybius-hamilcar-starves-them-out"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Zehn Männer verhandeln",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Hamilkar nimmt genau diese zehn, und ihre Leute wissen von nichts",
+          "facts": [
+            "polybius-ten-men-at-the-saw"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Karthago lebt. Nur Sardinien fehlt noch",
+        "facts": [
+          "carthage-masters-libya-again",
+          "polybius-sardinia-lost-to-its-garrison"
+        ]
+      }
+    },
+    {
+      "id": "der-schwur",
+      "place": "Sardinien, dann der Altar in Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Karthago will Sardinien zurück",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom stimmt für den Krieg und nimmt sich die Insel",
+          "facts": [
+            "sardinia-given-up"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Hamilkar findet keine Ruhe und geht nach Spanien",
+          "facts": [
+            "livy-hamilcar-galled-by-sicily-and-sardinia",
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Schwur, jetzt von nah: der Vater, die Hand, die Bitte des Jungen",
+          "facts": [
+            "oath-at-the-altar"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Alle anderen mussten zurücktreten. Sagt Hannibal die Wahrheit?",
+        "facts": [
+          "oath-at-the-altar"
+        ]
+      }
+    },
+    {
+      "id": "spanien",
+      "place": "Der Süden Spaniens, ein Fluss im Winter",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Der Junge darf mit, der Vater gewinnt Volk um Volk",
+          "facts": [
+            "polybius-hamilcar-crosses-with-his-son",
+            "hamilcar-made-iberians-subjects"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Will er einen Krieg gegen Rom? Livius sagt ja, Hoyos nein",
+          "facts": [
+            "livy-hamilcar-would-have-gone-to-italy",
+            "hoyos-no-barcid-war-plan"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Ein falscher Freund greift an, und Hamilkar lockt die Verfolger von seinen Söhnen weg",
+          "facts": [
+            "hoyos-hamilcar-drowns-saving-his-sons"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "hamilcars-death-disputed",
+          "hoyos-hamilcar-drowns-saving-his-sons",
+          "livy-hamilcar-would-have-gone-to-italy",
+          "hoyos-no-barcid-war-plan"
+        ],
+        "how": "Der Tod wird erst ganz erzählt, wie Diodor ihn hat, dann in einem Satz, wie Polybius ihn hat. Beim Kriegsplan steht Livius gegen Hoyos."
+      },
+      "hook": {
+        "what": "Der Junge hat keinen Vater mehr. Was wird aus seinem Schwur?",
+        "facts": [
+          "polybius-hamilcar-dies-fighting",
+          "oath-at-the-altar"
+        ]
+      }
+    },
+    {
+      "id": "die-linie",
+      "place": "Neukarthago, der Ebro, der Rat von Karthago",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Hasdrubal erobert am Tisch und gründet ein zweites Karthago",
+          "facts": [
+            "livy-hasdrubal-wins-by-friendship",
+            "hoyos-new-carthage-founded"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Gerade das macht Rom Angst",
+          "facts": [
+            "polybius-new-carthage-worries-rome"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Rom fürchtet die Kelten",
+          "facts": [
+            "polybius-new-carthage-worries-rome"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Ein Vertrag, und in ihm ein Fluss: der Ebro",
+          "facts": [
+            "ebro-treaty-polybius"
+          ]
+        },
+        {
+          "link": "meanwhile",
+          "what": "In Karthago warnt Hanno vor dem kleinen Feuer",
+          "facts": [
+            "livy-hanno-against-the-young-hannibal"
+          ]
+        }
+      ],
+      "disputed": {
+        "facts": [
+          "ebro-treaty-polybius",
+          "hoyos-hamilcar-drowns-saving-his-sons"
+        ],
+        "how": "Wo Hannibal war: Bei Diodor flieht er mit in Spanien, bei Livius sitzt er noch in Karthago; der Erzähler sagt den Wechsel offen. Beim Vertrag: Nur der Teil, in dem Polybius und Livius sich einig sind: der Ebro als Grenze. Ob der Vertrag Sagunt schützt, ist das Rätsel von Folge 2."
+      },
+      "hook": {
+        "what": "Die Mehrheit hört nicht auf Hanno. Hannibal fährt",
+        "facts": [
+          "livy-hanno-against-the-young-hannibal"
+        ]
+      }
+    },
+    {
+      "id": "der-feldherr",
+      "place": "Das Lager in Spanien, dann Sagunt",
+      "chain": [
+        {
+          "link": "start",
+          "what": "Die alten Soldaten sehen im Sohn den Vater",
+          "facts": [
+            "livy-hamilcar-given-back",
+            "livy-hannibal-the-soldier"
+          ]
+        },
+        {
+          "link": "then",
+          "what": "Hasdrubal wird ermordet",
+          "facts": [
+            "hasdrubals-murder-told-two-ways"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Das Heer ruft Hannibal aus, Karthago stimmt zu",
+          "facts": [
+            "army-elects-hannibal"
+          ]
+        },
+        {
+          "link": "but",
+          "what": "Eine Stadt fehlt, und sie steht unter Roms Schutz: Meidet er sie, wie der Vater riet, oder will er sie von Anfang an?",
+          "facts": [
+            "polybius-hannibal-spared-saguntum-at-first",
+            "livy-hannibal-first-day-of-command",
+            "saguntum-in-romes-faith"
+          ]
+        },
+        {
+          "link": "therefore",
+          "what": "Der Rest ist sicher. Er marschiert",
+          "facts": [
+            "livy-all-south-of-ebro-punic",
+            "saguntum-besieged"
+          ]
+        }
+      ],
+      "hook": {
+        "what": "Cliffhanger: Der Junge vom Altar steht vor der Stadt, die Rom beschützt. Wird Rom kommen?",
+        "without_fact": "question"
+      }
+    }
+  ]
+}
