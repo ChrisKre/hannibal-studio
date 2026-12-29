@@ -71,6 +71,12 @@ export function mountNotes(scene: string, panel: HTMLElement, hooks: NoteHooks) 
       w.text = area.value;
       ready();
     });
+    // As in every other box here; Shift+Enter begins a new line.
+    area.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" || e.shiftKey || e.isComposing) return;
+      e.preventDefault();
+      void store();
+    });
     ready();
     return el(
       "div",

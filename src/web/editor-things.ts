@@ -53,8 +53,16 @@ export function mountThings(hooks: ThingHooks) {
         if (e.key === "Enter") why.click();
         e.stopPropagation();
       });
+      const said = el("ul", {});
+      if (facts.length)
+        void fetch(`/claims?facts=${facts.join(",")}`)
+          .then(async (r) => ((await r.json()) as { claims: Record<string, string> }).claims)
+          .then((claims) => said.replaceChildren(...Object.values(claims).map((c) => el("li", {}, c))))
+          .catch(() => {});
       box.replaceChildren(
+        el("div", {}, "Neu: ", el("b", {}, `„${changed.map((w) => w.text).filter(Boolean).join("“, „")}“`)),
         el("div", {}, facts.length ? `Das stützt sich auf ${facts.join(", ")}. Sagen die Fakten auch den neuen Wortlaut? Sonst sag in einem Satz, worauf er sich stützt.` : "Hinter dieser Schrift steht kein Fakt. Behauptet der neue Wortlaut etwas? Dann sag in einem Satz, worauf er sich stützt."),
+        said,
         input,
         el("div", { class: "row" }, ...(still ? [button(still, () => finish([]), { class: "go" })] : []), why, button("Abbrechen", () => finish(null))),
       );

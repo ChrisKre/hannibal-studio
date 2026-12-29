@@ -43,6 +43,10 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
   const { pull: follow, wet, grip, line, polygons, wipe, pulling } = mountGrips(wrap, "units", hooks, () => paint());
   const pull = (e: PointerEvent, on: (to: Pair) => string, drop: (to: Pair) => Promise<void>) => follow(e, on, drop, () => (preview = null));
 
+  const deedNow = (id: string) => {
+    const t = hooks.time();
+    return battleDeeds(hooks.scene(), unitAt(hooks.picked()[0]!)!.battle).get(id)?.find((d) => t >= d.from && t < d.to)?.do ?? "";
+  };
   let known: { key: string; scene: Scene; look: Look } | null = null;
   const look = (): Look => {
     const scene = hooks.scene();
@@ -101,10 +105,12 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
   const label = (n: number, one: string) => (n > 1 ? `${n} Einheiten` : one);
 
   /** Begins to pull the chosen units to another place; false when the hand cannot move them now. */
+  /** Once the fight moves them, a pull would only change where they stood before it. */
+  const fighting = () => look().poses.some(({ id }) => ["fight", "push", "give", "flee"].includes(deedNow(id)));
   const grab = (e: PointerEvent): boolean => {
     const { poses } = look();
     const [first] = poses;
-    if (!first || poses.some((p) => !p.on.anchor)) return false;
+    if (!first || poses.some((p) => !p.on.anchor) || fighting()) return false;
     const battle = unitAt(hooks.picked()[0]!)!.battle;
     const r = wrap.getBoundingClientRect();
     const start = hooks.ground([e.clientX - r.left, e.clientY - r.top]);
@@ -273,7 +279,7 @@ export function mountUnits(wrap: HTMLElement, hooks: UnitHooks) {
     /** Can the chosen units be moved where they stand now? */
     free: () => {
       const { poses } = look();
-      return poses.length > 0 && poses.every((p) => p.on.anchor);
+      return poses.length > 0 && poses.every((p) => p.on.anchor) && !fighting();
     },
     pulling,
   };

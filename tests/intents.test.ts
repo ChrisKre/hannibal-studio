@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { marchProblems, type Intent } from "../src/scene/intents.ts";
 import { opener } from "../src/scene/open.ts";
-import { beatTimeOf, keyHere, whatMoves, withKey } from "../src/scene/keys.ts";
+import { arriving, beatTimeOf, keyHere, whatMoves, withKey } from "../src/scene/keys.ts";
 import { beatTimes, ease, eased, type Group, momentOf, type Pair, resolve, type SceneFile, type Script, timeOf } from "../src/scene/model.ts";
 
 // Three beats of 10 s each: 18 words at 120 a minute is 9 s, plus a pause of 1 s.
@@ -236,4 +236,16 @@ test("A page opens with its whole address, also on Windows (#156)", () => {
     assert.notEqual(cmd, "cmd");
     assert.equal(args.at(-1), url);
   }
+});
+
+test("A picture set by hand is reached at the second it was set in: the move there begins before it, never inside another move", () => {
+  const beats = [{ id: "a", start: 0, end: 20, length: 20 }] as never;
+  const key = (at: string, seconds?: number) => ({ at, look: [0, 0] as [number, number], width_km: 8, ...(seconds ? { seconds } : {}) });
+  const camera = [key("a"), key("a +5", 3)];
+  assert.deepEqual(arriving(camera, beats, 12, 2), { at: 10, seconds: 2 });
+  assert.deepEqual(arriving(camera, beats, 12, 0), { at: 12, seconds: 0 }, "a cut");
+  assert.deepEqual(arriving(camera, beats, 9, 2), { at: 8, seconds: 1 }, "the move before it arrives at 8");
+  assert.deepEqual(arriving(camera, beats, 8, 2), { at: 5, seconds: 3 }, "where a move arrives, that move is meant");
+  assert.deepEqual(arriving(camera, beats, 5, 2), { at: 5, seconds: 3 });
+  assert.deepEqual(arriving([], beats, 4, 2), { at: 4, seconds: 0 }, "nothing to come from");
 });
