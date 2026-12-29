@@ -62,6 +62,11 @@ test("Signs: a sign that cannot be read is refused, and says why", () => {
     [{ sign: "plan", on: undefined, way: [[0, 0], [0, 0]] }, /are the same/],
     [{ sign: "letter", on: undefined, way: [[0, 0], "nirgends"] }, /nirgends/],
     [{ way: [[0, 0], [1, 1]] }, /belongs to letter and plan/],
+    [{ between: ["heer", "heer"] }, /belongs to race/],
+    [{ sign: "race", number: 3 }, /not at a place/],
+    [{ sign: "race", on: undefined, number: 3 }, /two groups/],
+    [{ sign: "race", on: undefined, number: 3, between: ["heer", "heer"] }, /two groups/],
+    [{ sign: "race", on: undefined, number: 3, between: ["heer", "niemand"] }, /no group "niemand"/],
   ] as [object, RegExp][]) assert.throws(() => scene([{ ...ok, ...bad } as Sign]), why, JSON.stringify(bad));
   assert.throws(() => scene([ok, ok]), /twice/);
 });
@@ -91,6 +96,19 @@ test("Signs: a letter goes through its points and rests at the end, a plan grows
   const files = { t: structuredClone(file) };
   applyOp(files, { op: "move", scene: "t", target: "signs/a/way/1", by: [5, 7] }, "agent", { script: () => script });
   assert.deepEqual(files.t.signs![0]!.way, [[0, 0], [10005, 7], [10000, 20000]]);
+});
+
+test("Signs: a race stands between two groups, goes with both and needs a number a fact gives", () => {
+  const groups = [scene([]).file.groups[0]!, { ...scene([]).file.groups[0]!, id: "voraus", keys: [{ at: "eins", points: [[0, 8000]], alpha: 1 }], count: 1 }] as SceneFile["groups"];
+  const race: Partial<Sign> = { ...ok, sign: "race", on: undefined, between: ["heer", "voraus"], number: 37, from: "zwei", to: "zwei.end" };
+  const s = scene([race], { groups });
+  const now = (t: number) => momentOf(s, t).signs[0]!;
+  assert.deepEqual([now(3.5).span, now(3.5).at, now(3.5).gone], [[[500, 0], [0, 8000]], [250, 4000], 0]);
+  assert.deepEqual([now(5.5).span, now(5.5).first, now(5.5).gone], [[[10500, 0], [0, 8000]], [250, 4000], 1]);
+  const problems = (n: number) => signProblems(scene([{ ...race, number: n }], { groups }), (id) => facts[id] ?? null).map((x) => x.text);
+  assert.deepEqual(problems(37), []);
+  assert.match(problems(3)[0]!, /gives the number/);
+  assert.throws(() => scene([{ ...race, number: undefined }], { groups }), /"number" belongs/);
 });
 
 test("Signs: the check wants facts, and a number its fact gives", () => {

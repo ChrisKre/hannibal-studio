@@ -60,7 +60,7 @@ const who = (groups: readonly Group[], id: unknown) => {
 const LAYERS: { layer: Layer; label: Name; times: string[] }[] = [
   { layer: "groups", label: (g) => groupName(g as unknown as Group), times: [] },
   { layer: "texts", label: (x) => `„${x.text}“`, times: ["from", "to"] },
-  { layer: "signs", label: (x) => `${SIGN[String(x.sign)] ?? x.sign}: „${x.sign === "number" ? `${Number(x.number).toLocaleString("de-DE")} ` : ""}${x.words}“`, times: ["from", "to"] },
+  { layer: "signs", label: (x) => `${SIGN[String(x.sign)] ?? x.sign}: „${x.number !== undefined ? `${Number(x.number).toLocaleString("de-DE")} ` : ""}${x.words}“`, times: ["from", "to"] },
   ...KITS.map((k) => ({ layer: k.list as Layer, label: ((_, i) => `${k.name} ${i + 1}`) as Name, times: k.times })),
   { layer: "smoke", label: (_, i) => `Rauch ${i + 1}`, times: ["at"] },
   { layer: "fights", label: (x, _, g) => `Kampf: ${who(g, x.a)} gegen ${who(g, x.b)}`, times: ["from", "to"] },
