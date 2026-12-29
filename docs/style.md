@@ -116,7 +116,7 @@ Not decided by the owner. The recommendations are the agent's; nothing here is a
 
 | Question | Recommendation |
 |---|---|
-| How do elephants look on a raft? | On land, blocks with tusks. The trial shows one large block with tusks on the raft too; a modelled animal is the other way |
+| How do elephants look among small men? | As small animals with a driver, on land, on a raft and in the river: drawn so in the nine-scene Rhône film (29 December), because troops there are small men throughout. Blocks with tusks stay in films drawn with blocks |
 | Does the [ladder of four lights](#light) stay? | Keep it: the trial already draws day, evening, golden hour and night |
 | Do the hatched fields stay? | Drop them: they are flat paint and compete with the ink edges |
 | How much do units grow when the camera comes near? | The renderer draws a unit 4 % of the picture's width up to 6 km across and 2 % from 18 km, evenly in between: a proposal (`close` in `data/block-style.json`) |
