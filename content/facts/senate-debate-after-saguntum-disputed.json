@@ -1,0 +1,27 @@
+{
+  "claim": "Polybius says that when news of Saguntum's fall came there was no debate in Rome about whether to go to war, and calls writers who tell of one ridiculous, naming Chaereas and Sosilus; Livy describes senators so shaken that they trembled rather than deliberated",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-20",
+      "words": "there was indeed no debate on the question of war, as some historians assert"
+    },
+    {
+      "source": "polybius-shuckburgh-3-20",
+      "words": "nothing could be more ridiculous"
+    },
+    {
+      "source": "polybius-shuckburgh-3-20",
+      "words": "such compositions as those of Chaereas and Sosilus"
+    },
+    {
+      "source": "livy-spillan-21-16",
+      "words": "trembled with fear rather than deliberated"
+    }
+  ],
+  "hook": "Polybius scoffs at the tale of a great debate in Rome",
+  "status": "compared",
+  "compared": {
+    "hash": "61480c665a0f7fd0516fe0d229e29ca951a30b0a89292f4cdbe969d1db6ed19f"
+  }
+}

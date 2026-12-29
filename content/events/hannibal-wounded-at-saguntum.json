@@ -1,0 +1,41 @@
+{
+  "title": "A javelin wounds Hannibal under the wall of Saguntum",
+  "facts": [
+    "livy-hannibal-wounded-at-saguntum"
+  ],
+  "who": [
+    "hannibal",
+    "saguntum"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-hannibal-wounded-at-saguntum"
+    ]
+  },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-hannibal-wounded-at-saguntum"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-siege"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

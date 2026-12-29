@@ -1,8 +1,8 @@
 {
   "event": "saguntum-siege",
-  "hash": "fef8df33074df2b454c76dbf346ea9c366c1a4190170b612369ac4c62e482bd2",
+  "hash": "bec89ae27431142f20008d4fdc7ceb2260fc64a69fc5264fe7336a7c1c5e3c73",
   "verdict": "supported",
-  "reason": "Polybius 3.17 places the camp 'Under the walls' of Saguntum. The year 219 is marked guessed and is not contradicted.",
+  "reason": "Polybius 3.17 has Hannibal camp under the walls and besiege the town, and Livy 21.7 agrees; 219 is marked guessed and nothing contradicts it.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

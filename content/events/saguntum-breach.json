@@ -1,0 +1,34 @@
+{
+  "title": "Three towers fall and the townsmen hold the breach",
+  "facts": [
+    "livy-three-towers-fall",
+    "livy-falarica",
+    "livy-saguntines-drive-them-back"
+  ],
+  "who": [
+    "saguntum"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-three-towers-fall"
+    ]
+  },
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "hannibal-wounded-at-saguntum"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

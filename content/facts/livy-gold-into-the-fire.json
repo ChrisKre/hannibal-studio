@@ -1,0 +1,15 @@
+{
+  "claim": "Livy says that before an answer was given the leading men of Saguntum had all the gold and silver brought together in the forum and thrown into a hastily made fire, and most of them threw themselves in after it",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-14",
+      "words": "repente primores secessione facta priusquam responsum daretur, argentum aurumque omne ex publico privatoque in forum conlatum in ignem ad id raptim factum conicientes eodem plerique semet ipsi praecipitaverunt"
+    }
+  ],
+  "hook": "The leading men throw their gold into the fire, and most of them follow it",
+  "status": "compared",
+  "compared": {
+    "hash": "4050fe1c6675dd3001f2360a67e2efe3f09a0b75cb550eb4b1a1d606e323d210"
+  }
+}

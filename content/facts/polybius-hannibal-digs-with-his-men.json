@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius says that at Saguntum Hannibal shared the toil of the siege works to set his soldiers an example, cheered them on and recklessly exposed himself to danger",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "setting an example to his soldiers by personally sharing in the fatigues of throwing up the siege works"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "recklessly exposing himself to danger"
+    }
+  ],
+  "hook": "The general works on the siege works himself",
+  "status": "compared",
+  "compared": {
+    "hash": "222ae1524280f4f1260cea7514450de27f9bb0e9c3728c9c323ea424d9d88868"
+  }
+}

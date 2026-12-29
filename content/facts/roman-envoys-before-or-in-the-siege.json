@@ -1,0 +1,31 @@
+{
+  "claim": "Polybius has the Roman envoys meet Hannibal at New Carthage before he marched on Saguntum and get a hearing; Livy has them arrive while the siege was going on and be turned away at the shore",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "going into winter quarters at the New Town again"
+    },
+    {
+      "source": "polybius-shuckburgh-3-15",
+      "words": "He found there the embassy from Rome, granted them an interview"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "Hannibal had started from New Carthage and was leading his army straight against Saguntum"
+    },
+    {
+      "source": "livy-latin-21-9",
+      "words": "interim ab Roma legatos venisse nuntiatum est"
+    },
+    {
+      "source": "livy-latin-21-9",
+      "words": "nec Hannibali in tanto discrimine rerum operae esse legationes audire"
+    }
+  ],
+  "hook": "Did Hannibal hear Rome's envoys or not? Two writers, two stories",
+  "status": "compared",
+  "compared": {
+    "hash": "0e1a13e6d7889dcd64e572cb074a835b005bc885388a7bf14cb606f071cd2efd"
+  }
+}

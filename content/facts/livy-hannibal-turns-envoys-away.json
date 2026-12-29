@@ -1,0 +1,19 @@
+{
+  "claim": "Livy says that when Roman envoys came during the siege, Hannibal sent men to the shore to tell them that it was not safe for them to come and that he had no time to hear embassies; he wrote ahead to the leaders of the Barcid party in Carthage to prepare their people",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-9",
+      "words": "nec tuto eos adituros inter tot tam effrenatarum gentium arma nec Hannibali in tanto discrimine rerum operae esse legationes audire"
+    },
+    {
+      "source": "livy-latin-21-9",
+      "words": "Litteras igitur nuntiosque ad principes factionis Barcinae praemittit"
+    }
+  ],
+  "hook": "Rome's envoys land, and Hannibal has no time for them",
+  "status": "compared",
+  "compared": {
+    "hash": "48c0302cd58aaf89a0479b6085e52dbdb464992108095731873ae89ca62d0e0d"
+  }
+}

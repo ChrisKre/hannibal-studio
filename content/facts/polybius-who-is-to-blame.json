@@ -1,0 +1,23 @@
+{
+  "claim": "Polybius weighs who was to blame: if the destruction of Saguntum is taken as the cause, Carthage was in the wrong; if it is the taking of Sardinia and the money demanded with it, Carthage had good reason for the war",
+  "kind": "disagreement",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-30",
+      "words": "if the destruction of Saguntum is to be regarded as the cause of this war, the Carthaginians must be acknowledged to be in the wrong"
+    },
+    {
+      "source": "polybius-shuckburgh-3-30",
+      "words": "If on the other hand the taking Sardinia from them, and imposing the heavy money fine which accompanied it"
+    },
+    {
+      "source": "polybius-shuckburgh-3-30",
+      "words": "the Carthaginians had good reason for undertaking the Hannibalian war"
+    }
+  ],
+  "hook": "Whose fault is the war? Polybius says it depends on the cause",
+  "status": "compared",
+  "compared": {
+    "hash": "a8faf2ab2e80b9e49ffa99089013eed88e077e4a12b3599b07ab126395aa4a77"
+  }
+}

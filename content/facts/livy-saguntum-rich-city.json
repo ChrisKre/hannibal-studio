@@ -1,0 +1,19 @@
+{
+  "claim": "Livy calls Saguntum by far the richest city beyond the Iberus, about a mile from the sea; its people were said to have come from the island of Zacynthus, with some Rutulians from Ardea mixed in",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "livy-latin-21-7",
+      "words": "civitas ea longe opulentissima ultra Hiberum fuit, sita passus mille ferme a mari"
+    },
+    {
+      "source": "livy-latin-21-7",
+      "words": "oriundi a Zacyntho insula dicuntur, mixtique etiam ab Ardea Rutulorum quidam generis"
+    }
+  ],
+  "hook": "A rich city a mile from the sea",
+  "status": "compared",
+  "compared": {
+    "hash": "e00da31de4a9f567e287a98f9b31c09ebc8434d18f0bde2e8f0d3691866665ab"
+  }
+}

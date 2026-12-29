@@ -1,0 +1,27 @@
+{
+  "title": "Hannibal turns Roman envoys away at the shore",
+  "facts": [
+    "livy-hannibal-turns-envoys-away",
+    "roman-envoys-before-or-in-the-siege"
+  ],
+  "who": [
+    "hannibal",
+    "romans"
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-siege"
+  ],
+  "before": [
+    "hanno-speaks-against-hannibal"
+  ],
+  "topics": [
+    "diplomacy"
+  ]
+}

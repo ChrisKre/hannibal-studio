@@ -1,0 +1,42 @@
+{
+  "title": "The wall of Saguntum is undermined and the town shrinks",
+  "facts": [
+    "livy-tower-and-pickaxes",
+    "livy-saguntum-grows-smaller"
+  ],
+  "who": [
+    "hannibal",
+    "saguntum"
+  ],
+  "where": {
+    "place": "saguntum",
+    "sure": "stated",
+    "from": [
+      "livy-tower-and-pickaxes"
+    ]
+  },
+  "there": [
+    {
+      "who": "hannibal",
+      "from": [
+        "livy-tower-and-pickaxes"
+      ]
+    }
+  ],
+  "when": {
+    "date": {
+      "from": "219",
+      "to": "219",
+      "sure": "guessed"
+    }
+  },
+  "after": [
+    "saguntum-breach"
+  ],
+  "before": [
+    "saguntum-falls"
+  ],
+  "topics": [
+    "sieges"
+  ]
+}

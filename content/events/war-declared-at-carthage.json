@@ -1,7 +1,10 @@
 {
   "title": "Rome declares war in the Carthaginian senate",
   "facts": [
-    "toga-peace-or-war"
+    "toga-peace-or-war",
+    "livy-five-old-envoys",
+    "polybius-carthage-pleads-the-treaty",
+    "polybius-who-is-to-blame"
   ],
   "who": [
     "romans"
@@ -10,7 +13,7 @@
     "place": "carthage",
     "sure": "stated",
     "from": [
-      "toga-peace-or-war"
+      "livy-five-old-envoys"
     ]
   },
   "when": {

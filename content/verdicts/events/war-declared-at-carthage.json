@@ -1,8 +1,8 @@
 {
   "event": "war-declared-at-carthage",
-  "hash": "a0550327b84914bb39fec1d400c4ae5226a067bfaec2fbbd0a874126b3863385",
+  "hash": "d3c2e2ccb4232915edf536e0398fb50efd70e847ce4901f7233fdd61c7816de5",
   "verdict": "supported",
-  "reason": "Polybius 3.33 sets the scene before the Carthaginian senate and its Suffete, where the Roman envoy chose war. The year 218 is marked guessed and is not contradicted.",
+  "reason": "Livy 21.18 [3] and [13]-[14] put the declaration before the senate at Carthage, Polybius 3.33 agrees on the scene, and no passage contradicts the guessed 218 BC.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

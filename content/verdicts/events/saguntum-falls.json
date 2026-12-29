@@ -1,8 +1,8 @@
 {
   "event": "saguntum-falls",
-  "hash": "e3f09a623514d47d3531e2af54262bab2d9b07f32c971509cdbbd6d391dee435",
+  "hash": "6bc878d88b601b9ac48ebda1ad8d8f28823bf1fac4ac62ef8a586f9829124e50",
   "verdict": "supported",
-  "reason": "Polybius 3.17 says the town was taken 'After a siege extending to the eighth month'. The year 219 is marked guessed and is not contradicted.",
+  "reason": "Polybius 3.17 puts the capture at Saguntum after a siege reaching the eighth month; 219 is marked guessed, and Livy 21.15 doubts the timing but does not settle on another date.",
   "by": "fact-verifier",
-  "date": "2026-12-07"
+  "date": "2026-12-28"
 }

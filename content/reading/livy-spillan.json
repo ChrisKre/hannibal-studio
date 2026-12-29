@@ -4289,6 +4289,119 @@
         "hannibal-takes-poison"
       ],
       "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.7": {
+      "date": "2026-12-28",
+      "hash": "b8f6948b02c5c4847d33c72ba2e13892296dfd18c96a080ca97d4c7bed2fec4f",
+      "facts": [
+        "livy-hannibal-wounded-at-saguntum",
+        "livy-saguntum-rich-city"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.8": {
+      "date": "2026-12-28",
+      "hash": "b0b000cc90ae56be61c6a4ae2047eb709471557bfdf6d8d379b6280393674dab",
+      "facts": [
+        "livy-150000-at-saguntum",
+        "livy-falarica",
+        "livy-hannibal-wounded-at-saguntum",
+        "livy-three-towers-fall"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.9": {
+      "date": "2026-12-28",
+      "hash": "b90bc9f7b333f8868454c4de04b1fb9b4d95055c52070b58ba1a14ee57485893",
+      "facts": [
+        "livy-hannibal-turns-envoys-away",
+        "livy-saguntines-drive-them-back",
+        "roman-envoys-before-or-in-the-siege"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.10": {
+      "date": "2026-12-28",
+      "hash": "2f7f46bfebef4a1fffbbf315eba376f80bb107f79893583e4382a32dda82c5f1",
+      "facts": [
+        "livy-hanno-warns-carthage"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.11": {
+      "date": "2026-12-28",
+      "hash": "dc1e50fe203a69d7981505934d18eff320ac1a65faa83379b21e9062afc86366",
+      "facts": [
+        "livy-hannibal-leaves-maharbal",
+        "livy-hanno-warns-carthage",
+        "livy-saguntum-grows-smaller",
+        "livy-tower-and-pickaxes"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.12": {
+      "date": "2026-12-28",
+      "hash": "e2e88e2e518522458e240ca27bfe72b62e9df08550f1980d02e6aa6c405c9e47",
+      "facts": [
+        "livy-alorcus-brings-terms",
+        "livy-hannibal-leaves-maharbal"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.13": {
+      "date": "2026-12-28",
+      "hash": "3ec19ee4121af6d1ce444e5fb9fcb062be83b500c94a02ffe770949818f95421",
+      "facts": [
+        "livy-alorcus-brings-terms"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.14": {
+      "date": "2026-12-28",
+      "hash": "2b1b67c34c20218c75e3c97055154591d091d9d8903cfe2d4da1a832512047e9",
+      "facts": [
+        "livy-gold-into-the-fire",
+        "livy-saguntum-taken"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.15": {
+      "date": "2026-12-28",
+      "hash": "a7901427d64fec87dd8be4070f89e0ed95dbc385ef137d87444753d7e1f0563a",
+      "facts": [
+        "livy-doubts-the-eighth-month"
+      ],
+      "covered": [
+        "scipio-consul"
+      ],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.16": {
+      "date": "2026-12-28",
+      "hash": "0bbef8df329010a0c9dc3d574cd8a09078839a591181f97a42de31c699d66ba6",
+      "facts": [
+        "livy-rome-hears-of-saguntum",
+        "senate-debate-after-saguntum-disputed"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
+    },
+    "21.18": {
+      "date": "2026-12-28",
+      "hash": "4f5ab2786fe8f174dfa838f66e309c7c5c6d1a98498b8046f0afbc9960955bda",
+      "facts": [
+        "livy-five-old-envoys"
+      ],
+      "covered": [],
+      "note": "Read with the original and the parallel account (#552)."
     }
   }
 }

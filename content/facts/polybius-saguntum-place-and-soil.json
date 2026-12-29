@@ -1,0 +1,19 @@
+{
+  "claim": "Polybius puts Saguntum at the seaward foot of the mountains where Iberia and Celtiberia meet, about seven stades from the sea, with the most fertile land in Iberia",
+  "kind": "place",
+  "sources": [
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "situated on the sea-ward foot of the mountain chain on which the frontiers of Iberia and Celtiberia converge, and is about seven stades from the sea"
+    },
+    {
+      "source": "polybius-shuckburgh-3-17",
+      "words": "has a soil superior to any in all Iberia"
+    }
+  ],
+  "hook": "Saguntum's fields have the best soil in Iberia, says Polybius",
+  "status": "compared",
+  "compared": {
+    "hash": "cadcff6cc361dae67dd5129f4b5e57edb6eeaeae577d03f6ea1a78f7f10510f7"
+  }
+}

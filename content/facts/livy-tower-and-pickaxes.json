@@ -1,0 +1,27 @@
+{
+  "claim": "Livy says Hannibal had a movable tower higher than all the walls of Saguntum pushed up; its catapults and ballistae cleared the wall of defenders, and about five hundred Africans with pickaxes dug away its foot, which was easy because the stones were set in clay, not mortar",
+  "kind": "event",
+  "sources": [
+    {
+      "source": "livy-latin-21-11",
+      "words": "turris mobilis omnia munimenta urbis superans altitudine"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "catapultis ballistisque per omnia tabulata dispositis muros defensoribus nudasset"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "quingentos ferme Afros cum dolabris ad subruendum ab imo murum mittit"
+    },
+    {
+      "source": "livy-latin-21-11",
+      "words": "caementa non calce durata erant sed interlita luto"
+    }
+  ],
+  "hook": "Five hundred men with pickaxes bring down the wall",
+  "status": "compared",
+  "compared": {
+    "hash": "348ddd1966a6486d02d47603407dccd2753cf88d9a028310c9311f94989d7608"
+  }
+}
