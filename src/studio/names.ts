@@ -3,6 +3,8 @@
  * The id stays beside it, because the agent and the files use it.
  */
 import type { Deed } from "../scene/deeds.ts";
+import type { Men } from "../scene/counts.ts";
+import type { LeaderKey, Order } from "../scene/host.ts";
 import type { Bends } from "../scene/lead.ts";
 import type { Group } from "../scene/model.ts";
 
@@ -55,6 +57,15 @@ export const DEED: Record<Deed["do"], string> = { stand: "halten", land: "landen
 
 /** How several units take the bends of their way (src/scene/lead.ts). */
 export const BEND: Record<Bends, string> = { wheel: "als Reihe schwenken", file: "hintereinander", front: "Front behalten", each: "jede für sich" };
+/** How an army goes and camps on the campaign map, and how large its commander stands there (src/scene/host.ts). */
+export const ORDER: Record<Order, string> = { loose: "lose Scharen", closed: "geschlossen" };
+export const SHOW: Record<LeaderKey["show"], string> = { large: "groß", small: "klein", hidden: "nicht zu sehen" };
+/** An army's number in words. */
+export function countOf(k: Men): string {
+  const n = (v: number | undefined, what: string) => (v ? [`${v.toLocaleString("de-DE")} ${what}`] : []);
+  const parts = [...n(k.foot, "zu Fuß"), ...n(k.horse, "Reiter"), ...(k.elephants ? ["Elefanten"] : [])];
+  return parts.join(", ") || (k.few ? "wenige" : "unbekannt");
+}
 /** The kinds of troops a unit of a fight can be drawn as. */
 export const PIECE: Record<string, string> = { "block.foot": "Fußvolk", "block.light": "Leichtes Fußvolk", "block.slingers": "Schleuderer", "block.horse": "Reiter", "block.numidians": "Numidische Reiter", "block.elephants": "Elefanten", "block.legion": "Legionäre", "block.gauls": "Gallisches Fußvolk" };
 

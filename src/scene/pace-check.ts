@@ -12,10 +12,10 @@ import tempo from "../../data/battle-tempo.json" with { type: "json" };
 import { type Moment, momentOf, type Scene } from "./model.ts";
 import { type NearSpot, nearSpots } from "./near-shot.ts";
 import { STEP } from "./ground-check.ts";
+import { PACE } from "./pace.ts";
 import { shownSpans } from "./shown.ts";
 
-/** Layout units a second: about one and a half counters (19 to 26 units wide), or a fortieth of the picture's width. */
-export const PACE = { max: 32 };
+export { PACE };
 const [UW, UH] = [1280, 720];
 const inPicture = (m: Moment, x: number, y: number) =>
   Math.abs((x - m.view.x) / m.view.mpu) <= UW / 2 && Math.abs((m.view.y - y) / m.view.mpu) <= UH / 2;

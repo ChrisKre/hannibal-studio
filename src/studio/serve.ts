@@ -277,12 +277,12 @@ export async function startStudio(root: string, opts: StudioServerOptions = {}):
       }
       // The first of these places that is water on the built stage, as the ground check sees it (#456).
       if (url.pathname === "/water" && req.method === "POST") {
-        const { stage, points, mpu } = JSON.parse((await body(req)).toString("utf8")) as { stage: string; points: Pair[]; mpu: number };
+        const { stage, points, mpu, sea } = JSON.parse((await body(req)).toString("utf8")) as { stage: string; points: Pair[]; mpu: number; sea?: boolean };
         if (!/^[\w-]+$/.test(stage)) return send(res, 404, { refused: `no stage "${stage}"` });
         try {
           const g = grounds.get(stage) ?? drawnGround(root, stage);
           grounds.set(stage, g);
-          return send(res, 200, { at: points.find(([x, y]) => waterAt(g, x, y, mpu)) ?? null });
+          return send(res, 200, { at: points.find(([x, y]) => (sea ? g.sea(x, y) : waterAt(g, x, y, mpu))) ?? null });
         } catch (e) {
           return send(res, 409, { refused: (e as Error).message });
         }

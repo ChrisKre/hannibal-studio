@@ -233,17 +233,17 @@ test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar
     await p.mouse("mousePressed", a.x, a.y);
     await p.mouse("mouseReleased", a.x, a.y);
     assert.equal(await p.value("studio.selected()"), "battles/0/units/a");
-    await middle("#grips .turn");
+    await middle("#units-grips .turn");
 
     await pull(a, 40, 0, async () => {
-      assert.match(await p.value<string>("document.querySelector('#grips output').textContent"), /m nach Osten/);
+      assert.match(await p.value<string>("document.querySelector('#units-grips output').textContent"), /m nach Osten/);
       assert.equal(await p.value("document.querySelectorAll('#units .ghost').length"), 9);
     });
     await seen("the unit moved", () => fight().units[0]!.locked === true);
     assert.ok((fight().units[0]!.at as number[])[1]! > 100, JSON.stringify(fight().units[0]!.at));
     await undone(1);
 
-    const turn = await middle("#grips .turn");
+    const turn = await middle("#units-grips .turn");
     const at = await block("a");
     // The handle behind it goes to its right: it looks north then.
     await pull(turn, at.x - turn.x, 60);
@@ -251,19 +251,19 @@ test("Units in Chrome: pulled, turned, widened, sent on a way with a bend, a bar
     assert.ok(Math.abs(fight().units[0]!.facing! - 270) < 25, String(fight().units[0]!.facing));
     await undone(2);
 
-    await pull(await middle("#grips .wide"), 0, -40);
+    await pull(await middle("#units-grips .wide"), 0, -40);
     await seen("the front wider", () => fight().units[0]!.files > 3);
     await undone(3);
 
     // Its march with the other one is there to be pulled: a place between two others makes a bend.
-    await pull(await middle("#grips .end"), 60, 0);
+    await pull(await middle("#units-grips .end"), 60, 0);
     await seen("the end of the way moved", () => (fight().steps[0] as { to: number[][] }).to[1]![1]! > 150);
     assert.equal((fight().steps[0] as { to: number[][] }).to.length, 2);
     await undone(4);
 
     // s has none: the arrow gives it one.
     await choose("s");
-    await pull(await middle("#grips .go"), 60, 30, async () => assert.match(await p.value<string>("document.querySelector('#grips output').textContent"), /m · kommt etwa 0:/));
+    await pull(await middle("#units-grips .go"), 60, 30, async () => assert.match(await p.value<string>("document.querySelector('#units-grips output').textContent"), /m · kommt etwa 0:/));
     await seen("the new march", () => fight().steps.length === 2 && fight().steps[0]!.units[0] === "s");
     await undone(5);
 

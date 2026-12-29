@@ -50,6 +50,10 @@ export interface Intent {
   facts?: string[];
   /** Why the picture shows it, where no fact says so (an attack needs facts or this). */
   assume?: string;
+  /** Changed by hand: why the owner has it so. */
+  why?: string;
+  /** The owner's hand; the agent leaves it. */
+  locked?: boolean;
 }
 
 /** The old march numbers (travel.rs and the old model's judgeMarch): a land march needing 50 km a day or more could not have happened. */

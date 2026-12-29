@@ -6,7 +6,7 @@
 import type { SceneFile } from "../scene/model.ts";
 
 /** The lists whose things state something: where a thing is, what happens. */
-const STATING = ["groups", "texts", "arrows", "flashes", "smoke", "fights", "volleys", "battles"] as const;
+const STATING = ["groups", "texts", "arrows", "flashes", "smoke", "fights", "volleys", "battles", "intents"] as const;
 
 type Thing = { locked?: boolean; facts?: string[]; assume?: string; why?: string; without_fact?: string; id?: string };
 
@@ -26,7 +26,7 @@ export function handEditProblems(f: SceneFile): string[] {
   for (const list of STATING) {
     const xs = (f as unknown as Record<string, Thing[] | undefined>)[list] ?? [];
     xs.forEach((x, i) => {
-      if (x.locked && !backing(x)) out.push(`${list}/${list === "groups" ? x.id : i}: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)`);
+      if (x.locked && !backing(x)) out.push(`${list}/${list === "groups" || list === "intents" ? x.id : i}: changed by hand; name its facts, say what is assumed (assume), or why in one line (why)`);
     });
   }
   // Who gives way and who breaks is an event: set by hand, it says why, or the battle's facts would seem to say it.

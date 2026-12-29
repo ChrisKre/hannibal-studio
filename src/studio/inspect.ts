@@ -6,6 +6,7 @@
  * layer's paths (src/studio/ops.ts): "groups/hanno", "texts/2", "places/crossing", so a selection can be changed by an
  * operation as it is.
  */
+import { waysOf } from "../scene/army-hand.ts";
 import { pieceOf } from "../scene/blocks.ts";
 import { fighters } from "../scene/battle.ts";
 import { battleDeeds, type Deed } from "../scene/deeds.ts";
@@ -32,7 +33,7 @@ export interface Obj {
   id: string;
   /** The group a unit of a battle belongs to, as a target. */
   of?: string;
-  /** What a unit of a battle does, from when to when. */
+  /** What a unit of a battle does, from when to when; the marches of an army. */
   deeds?: Deed[];
   /** The catalogue element, where it has one. */
   element: { id: string; family: string; what: string; stands_for: string; status: string } | null;
@@ -163,9 +164,10 @@ export function objects(scene: Scene): Obj[] {
         } catch {
           // Shown as written; the check names what is wrong with it.
         }
-        const keyTimes = g.keys.map((k, n) => when(scene, `keys/${n}`, k.at)).filter((w): w is When => w !== null);
+        // Only the keys written by hand have a line in the file; the ones an intention makes are its own.
+        const keyTimes = g.keys.filter((k) => !k.intent).map((k, n) => when(scene, `keys/${n}`, k.at)).filter((w): w is When => w !== null);
         const afloat = (g.afloat ?? []).flatMap((s, n) => [when(scene, `afloat/${n}/from`, s.from), when(scene, `afloat/${n}/to`, s.to)]).filter((w): w is When => w !== null);
-        out.push(obj(scene, target, "groups", groupName(full), x, [...keyTimes, ...afloat], { element: element(full.element), side: full.side ?? null }));
+        out.push(obj(scene, target, "groups", groupName(full), x, [...keyTimes, ...afloat], { element: element(full.element), side: full.side ?? null, ...(g.men ? { deeds: waysOf(scene, g.id).map((w) => ({ do: "march" as const, from: w.from, to: w.to })) } : {}) }));
       } else out.push(obj(scene, target, L.layer, L.label(x, i, f.groups), x, times));
       if (L.layer === "battles") out.push(...units(scene, i, target));
     });
@@ -188,6 +190,8 @@ export interface Spot {
   target: string;
   x: number;
   y: number;
+  /** One of many points of an army: of its commander and his men, or of men who stand elsewhere. */
+  part?: "body" | "apart";
 }
 
 /** What the picture shows at this moment, with a point each, in pixels of a W × H picture at `scale` pixels a unit. */
