@@ -26,7 +26,7 @@ const scene = (more: Partial<SceneFile> = {}): SceneFile => ({
   camera: [{ at: "eins", look: [5000, 2500], width_km: 12 }, { at: "drei", seconds: 2, look: "ford", width_km: 6 }],
   groups: [
     { id: "hanno", element: "counter.foot", side: "carthage", count: 3, basis: "source", keys: [{ at: "eins", line: [[1000, 1000], [1000, 2000]], alpha: 1 }, { at: "zwei", seconds: 2, line: ["ford", { place: "ford", shift: [0, 900] }] }] },
-    { id: "boote", kind: "boats", count: 2, basis: "invented", size: 1.5, keys: [{ at: "eins", points: [[3000, 3000], [3100, 3000]], alpha: 1 }] },
+    { id: "boote", element: "boat", side: "carthage", count: 2, basis: "invented", size: 1.5, keys: [{ at: "eins", points: [[3000, 3000], [3100, 3000]], alpha: 1 }] },
     { id: "gallier", element: "counter.foot", side: "gauls", count: 2, basis: "invented", keys: [{ at: "eins", line: [[4000, 1000], [4000, 1500]], alpha: 1 }] },
   ],
   texts: [{ text: "Rhône", from: "eins", to: "zwei", kind: "label", on: [2500, 2500] }],
@@ -66,7 +66,6 @@ test("Ops: each operation does what it says", () => {
   assert.deepEqual(a.places!.ford!.at, [2100, 2050], "a named place moved");
   assert.deepEqual(hanno.keys.map((k) => k.at), ["eins +1.5", "zwei +1.5"], "the group's keys moved later");
   assert.equal(a.groups[1]!.element, "raft");
-  assert.equal(a.groups[1]!.kind, "boats", "the old kind follows the new element");
   assert.deepEqual(a.camera.map((k) => k.at), ["eins", "zwei +1", "drei"], "a new key goes in time order");
   assert.equal(a.fights!.length, 1);
   assert.equal(a.volleys!.length, 1);

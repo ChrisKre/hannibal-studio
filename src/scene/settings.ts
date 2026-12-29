@@ -8,10 +8,24 @@ import series from "../../data/series.json" with { type: "json" };
 /** Whose something can be: a side of the series, or `neutral`, which is nobody's. */
 export type Side = string;
 /** The sides of the series, in the order pictures and lists show them. */
-export const OWNERS: readonly Side[] = series.sides;
+export const OWNERS: readonly Side[] = series.sides.map((s) => s.id);
 export const SIDES: readonly Side[] = [...OWNERS, "neutral"];
 /** The sides that may own an element: every side of the series, unless its settings name fewer or `neutral` too. */
 export const mayOwn = (element: string): Side[] => [...((series.may_own as Record<string, string | string[]>)[element] ?? OWNERS)];
+/** What is drawn for a side: its foot soldiers as blocks (data/block-style.json, `pieces`) and as men, its camp, and the sign on its commanders' poles. */
+export interface SideLook {
+  foot: string;
+  men: "spearman" | "legionary" | "swordsman";
+  camp: "palisade" | "square";
+  sign: "crescent" | "eagle";
+}
+const PLAIN: SideLook = { foot: "block.foot", men: "spearman", camp: "palisade", sign: "crescent" };
+const LOOKS = new Map(series.sides.map((s) => [s.id, s as unknown as SideLook]));
+export const lookOfSide = (side: Side): SideLook => LOOKS.get(side) ?? PLAIN;
+/** The side whose colours a side without its own takes. */
+export const OTHERS: Side = series.others_look_like;
+/** The two sides whose realms the campaign map colours, in the order of the ground's drawing (src/web/blocks.ts). */
+export const REALMS = series.realms as [Side, Side];
 /** The realm file a scene means when it names none (data/map/realms/ID.json). */
 export const CAMPAIGN: string = series.campaign;
 export interface City {
@@ -23,6 +37,8 @@ export interface City {
 }
 /** The cities with a model, by the stage's gazetteer names. Who holds one is what the story's events say (src/map/world.ts). */
 export const CITIES = series.cities as readonly City[];
+/** The cities the map over time always names. */
+export const CAPITALS: readonly string[] = CITIES.filter((c) => c.rank === 1).map((c) => c.id);
 export const CITY_IDS: readonly string[] = CITIES.map((c) => c.id);
 /** The series' name on the intro, the end screen and the studio's page. */
 export const TITLE: string = series.title;

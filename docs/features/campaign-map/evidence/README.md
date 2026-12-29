@@ -50,6 +50,8 @@ Make it again when `src/scene/block-map.ts`, `src/scene/counts.ts`, `src/web/blo
 
 `still-camera.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 64 104 38 129`, two and two.
 
-`signs.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 29.5 33 61 140.5 144 186 192 624.5 642.8 --size 1280x720`, three and three. The rules behind them: `node --test tests/signs.test.ts` (1 second).
+`signs.jpg` (29 December): `npm run scene -- stills rhone-uebergang-karte 29.5 33 61.9 140.5 144 186 192 624.5 642.8 --size 1280x720`, three and three. The rules behind them: `node --test tests/signs.test.ts` (1 second).
 
 `sign-styles.jpg` (29 December): the same scene at 140.7, 66.6, 29.5 and 194.6 s, cut out of the stills; from left to right `--signs stone`, `--signs book`, `--signs stone-and-book`.
+
+`more-sign-styles.jpg` (29 December): the same scene and seconds, one row a look: `bronze`, `papyrus`, `wax`, `floor`, `sides`, `lava`, `codex`, `night`.

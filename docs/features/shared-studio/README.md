@@ -25,10 +25,12 @@ Three layers, and each may use only what is below it:
 | Field | What it says |
 |---|---|
 | `id`, `title` | The series, and its name on the intro, the end screen and the studio's page |
-| `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's |
+| `sides` | Whose things can be, in the order pictures and lists show them. `neutral` belongs to the engine and is nobody's. For each side: `foot`, its foot soldiers as blocks (a piece of `data/block-style.json`); `men`, how they look close up (`spearman`, `legionary`, `swordsman`); `camp` (`palisade`, `square`); `sign`, on its commanders' poles (`crescent`, `eagle`) |
+| `others_look_like` | The side whose colours a side without its own takes |
+| `realms` | The two sides whose land the campaign map colours |
 | `may_own` | Which sides an element may belong to, where not every side may have it |
 | `campaign` | The realm file a scene means when it names none |
-| `cities` | The cities with a model, their rank and how far their walls reach |
+| `cities` | The cities with a model, their rank (1: always named on the map over time) and how far their walls reach |
 
 Colours, portraits and banners still stand in `data/block-style.json`, German names in `src/studio/names.ts`.
 

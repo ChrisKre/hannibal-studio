@@ -4,7 +4,7 @@ Counted on 27 December 2026 from commit `26f8296`, with the private library visi
 
 | What must hold | Shown by | Result |
 |---|---|---|
-| Every sentence of the new Rhône script rests on its passages | The fact-checker's review of `rhone-uebergang-b`: 132 supported, 0 partly, 0 unsupported | ✔ |
+| Every sentence of the new Rhône script rests on its passages | The fact-checker's review of `rhone-uebergang-b`: 186 supported, 0 partly, 0 unsupported | ✔ |
 | The same for the script the scenes still play | `rhone-uebergang`: 118 supported, 0 partly, 0 unsupported | ✔ |
 | The fact-checker finds errors | Tested on 5 December with three planted ones ([tests/planted](../../../../tests/planted/README.md)): all three flagged, one of them only as "partly" | ✔ then, not repeated |
 | The script follows an approved beat sheet | Episode 4, version 2, approved on 26 December | ✔ for episode 4 |

@@ -146,8 +146,8 @@ export function canvasOf(e: Element): { scene: SceneFile; script: Script; stills
     // quarters in) shows the loser well cracked; a volley is in the air then, and an earlier one is stuck in the ground.
     const held = beatTimes(script, scene.timing).map((b) => 0.75 * (b.end - b.start));
     const pairs = e.id === "fight"
-      ? [{ a: ["carthage", "counter.foot"], b: ["gauls", "counter.foot"], y: 0.08, loser: "b" }, { a: ["rome", "counter.horse"], b: ["carthage", "counter.horse"], y: -0.12, loser: "a" }]
-      : [{ a: ["carthage", "counter.foot"], b: ["gauls", "counter.foot"], y: 0.02, loser: "" }];
+      ? [{ a: [OWNERS[0]!, "counter.foot"], b: [OWNERS[2]!, "counter.foot"], y: 0.08, loser: "b" }, { a: [OWNERS[1]!, "counter.horse"], b: [OWNERS[0]!, "counter.horse"], y: -0.12, loser: "a" }]
+      : [{ a: [OWNERS[0]!, "counter.foot"], b: [OWNERS[2]!, "counter.foot"], y: 0.02, loser: "" }];
     const gap = e.id === "fight" ? 0.1 : 0.42;
     // A dead counter stays gone, so each cut has counters of its own, shown only in that cut.
     pairs.forEach((p, r) => {

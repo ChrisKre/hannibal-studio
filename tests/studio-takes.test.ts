@@ -27,7 +27,7 @@ const scene = (more: Partial<SceneFile> = {}): SceneFile => ({
   camera: [{ at: "eins", look: [5000, 2500], width_km: 12 }],
   groups: [
     { id: "hanno", element: "counter.foot", side: "carthage", count: 3, basis: "source", keys: [{ at: "eins", line: [[1000, 1000], [1000, 2000]], alpha: 1 }] },
-    { id: "boote", kind: "boats", count: 2, basis: "invented", size: 1.5, keys: [{ at: "eins", points: [[3000, 3000], [3100, 3000]], alpha: 1 }] },
+    { id: "boote", element: "boat", side: "carthage", count: 2, basis: "invented", size: 1.5, keys: [{ at: "eins", points: [[3000, 3000], [3100, 3000]], alpha: 1 }] },
   ],
   texts: [{ text: "Rhône", from: "eins", to: "zwei", kind: "label", on: [2500, 2500] }],
   ...more,

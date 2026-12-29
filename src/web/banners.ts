@@ -7,6 +7,7 @@ import * as T from "three";
 import style from "../../data/block-style.json" with { type: "json" };
 import { TILT } from "../scene/block-ground.ts";
 import { BANNER, COMMANDERS, type LeaderStand } from "../scene/host.ts";
+import { lookOfSide } from "../scene/settings.ts";
 
 const B = style.banner;
 /** How far the banner leans back, and how much taller it is made so that the slanted camera sees its true shape. */
@@ -95,10 +96,10 @@ export class Banners {
     return { o, cloth, rest: Float32Array.from(cloth.array), plate };
   }
 
-  /** What stands on the pole: an eagle for Rome, a disc in a crescent for Carthage. */
+  /** What stands on the pole: an eagle, or a disc in a crescent, as the settings give the side. */
   private static sign(side: string): T.BufferGeometry[] {
     const solid = (s: T.Shape, y: number, k = 1) => new T.ExtrudeGeometry(s, { depth: 0.05, bevelThickness: 0.02, bevelSize: 0.015, bevelSegments: 2, curveSegments: 20 }).scale(k, k, 1).translate(0, y, -0.02);
-    if (side === "rome") {
+    if (lookOfSide(side).sign === "eagle") {
       const left = WING.map(([x, y]) => new T.Vector2(-x, y)).reverse();
       return [solid(new T.Shape([...[...HEAD, ...WING, [0, -0.52] as const].map(([x, y]) => new T.Vector2(x, y)), ...left, new T.Vector2(-0.09, 0.4)]), POLE + 0.32, 0.6)];
     }
