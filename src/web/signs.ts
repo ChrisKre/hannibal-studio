@@ -16,6 +16,8 @@ export interface SignShown {
   box: Box;
   at?: Point;
 }
+/** A commander's banner in the picture, and whose it is: "group/…". */
+export type Banner = Box & { of: string };
 /** What stands at a sign's place: the box to keep clear of, such as a commander's banner. */
 export type Stands = (sign: SignNow) => Box | null;
 
@@ -173,7 +175,7 @@ const BESIDE: Side[] = ["right", "left", "below", "above"];
 
 /** Draws the signs of a moment; `px` puts a place of the ground into the picture; `dark`: how far a
  * spotlight darkens the map already, 0 to 1; `behind`: the banners a way runs behind. Returns where they stand. */
-export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string, kind?: string) => Look = (of, kind) => look(of, undefined, undefined, kind), behind: readonly Box[] = []): SignShown[] {
+export function drawSigns(ctx: Ctx, signs: readonly SignNow[], u: number, px: (p: readonly [number, number]) => Point, stands: Stands = () => null, dark = 0, lookOf: (of?: string, kind?: string) => Look = (of, kind) => look(of, undefined, undefined, kind), behind: readonly Banner[] = []): SignShown[] {
   const [W, H] = [ctx.canvas.width, ctx.canvas.height];
   const out: SignShown[] = [];
   const there = (n: SignNow) => Math.min(ease(n.age / LEAVE), ease(n.left / LEAVE));
@@ -254,13 +256,23 @@ function goes(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]
   return { x: x - w2 / 2, y: y - h2 / 2, w: w2, h: h2 };
 }
 /** The lead of one group over another: a measuring line from the one behind to the one ahead, with a stroke across each end. Returns its middle, for the words. */
-function measure(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]) => Point, behind: readonly Box[]): Box {
+function measure(ctx: Ctx, n: SignNow, u: number, px: (p: readonly [number, number]) => Point, behind: readonly Banner[]): Box {
   const q = SCRIBED.race;
   const [a, b] = n.span!.map(px) as [Point, Point];
   const long = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
   const [dx, dy] = [(b[0] - a[0]) / long, (b[1] - a[1]) / long];
+  // Their banners would cover it: then it stands beside them, on the side of its words.
+  const theirs = behind.filter((k) => n.sign.between!.some((g) => k.of.startsWith(`${g}/`)));
+  if (theirs.length) {
+    const side = n.sign.beside ?? "right";
+    const [wx, wy] = { left: [-1, 0], right: [1, 0], above: [0, -1], below: [0, 1] }[side] as Point;
+    const turn = -dy * wx + dx * wy < 0 ? -1 : 1;
+    const [nx, ny] = [-dy * turn, dx * turn];
+    const far = Math.max(...theirs.flatMap((k) => [[k.x, k.y], [k.x + k.w, k.y], [k.x, k.y + k.h], [k.x + k.w, k.y + k.h]]).map(([x, y]) => (x! - a[0]) * nx + (y! - a[1]) * ny));
+    for (const p of [a, b]) (p[0] += nx * (far + q.beside * u)), (p[1] += ny * (far + q.beside * u));
+  }
   // It keeps clear of both, and never more than a third of the way each.
-  const off = Math.min(q.clear * u, long / 3);
+  const off = theirs.length ? 0 : Math.min(q.clear * u, long / 3);
   const from: Point = [a[0] + dx * off, a[1] + dy * off];
   const reach = (long - 2 * off) * n.gone!;
   const to: Point = [from[0] + dx * reach, from[1] + dy * reach];

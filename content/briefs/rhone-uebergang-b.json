@@ -2,7 +2,7 @@
   "format": 1,
   "script": "rhone-uebergang-b",
   "episode": "ueber-die-alpen",
-  "version": 11,
+  "version": 12,
   "fidelity": "animatic",
   "scene": "rhone-uebergang",
   "changes": [
@@ -64,6 +64,11 @@
       "answers": [
         375
       ]
+    },
+    {
+      "version": 12,
+      "what": "The ten cards on the wide Rhône map play on the campaign map (the owner, 29 Dec: 'Why does the map look so bad? SUper noisy. Is it not using the campaign map?', then 'Yes, move all of them'), in one more fixed view, the lower Rhône, 300 km wide. Both commanders stand there with their banners. Signs replace the labels and the two lines of the choice: '300 Reiter', '1 Tagesmarsch', 'Erst Italien?', 'Keine Schlacht', '37 Elefanten'. The scene rhone-uebergang-muendung is gone.",
+      "answers": []
     }
   ],
   "approved": null,
@@ -71,13 +76,8 @@
     "stages": [
       {
         "stage": "campaign",
-        "beats": "die-berge, titel to rom (der-fluss until the cut to the river), zum-ersten-mal, die-brueder, die-alpen-warten",
-        "why": "Every episode gets time on the campaign map (owner, 8 Dec): the recap, Scipio's way, the march through Gaul, the brothers, the Alps ahead"
-      },
-      {
-        "stage": "rhone",
-        "beats": "die-frage-der-folge, rom-sucht, die-reiter, geteilt, scipio-kommt to warum-nicht-hier, zwei-uhren, leeres-ufer, nicht-folgen",
-        "why": "Everything between the crossing and the sea (and east to the Alps), outside the 20 m crossing stage (scene rhone-uebergang-muendung)"
+        "beats": "die-berge to rom-sucht (der-fluss until the cut to the river), zum-ersten-mal, die-reiter, geteilt, scipio-kommt to warum-nicht-hier, zwei-uhren, leeres-ufer, nicht-folgen to die-alpen-warten",
+        "why": "Every episode gets time on the campaign map (owner, 8 Dec): the recap, Scipio's way, the march through Gaul, the brothers, the Alps ahead; everything between the crossing and the sea (owner, 29 Dec)"
       },
       {
         "stage": "rhone-crossing",
@@ -393,20 +393,20 @@
     {
       "id": "die-frage-der-folge",
       "made_from": "03393ef3639e",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 33.6,
       "camera": {
-        "start": "Crossing to the sea, 110 km",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "All three sides in one picture: the army, the Gauls, Rome"
       },
-      "happens": "The army on the west bank, the Gauls on the east bank, and far to the south the Roman counter at the river mouth, all at once.",
+      "happens": "The army on the west bank under Hannibal's banner, the Gauls on the east bank, and far to the south Scipio's army under his, all at once.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters"
@@ -426,7 +426,7 @@
           ]
         },
         {
-          "id": "gallier",
+          "id": "volcae",
           "element": "counter.foot",
           "side": "gauls",
           "for": "volcae",
@@ -439,7 +439,7 @@
           ]
         },
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
@@ -466,7 +466,7 @@
           "why": "A question, without a fact (script)"
         }
       ],
-      "changed_in": 10
+      "changed_in": 12
     },
     {
       "id": "titel",
@@ -1126,23 +1126,24 @@
     {
       "id": "rom-sucht",
       "made_from": "68043152fead",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 143.2,
       "camera": {
-        "start": "The river mouth, 100 km",
-        "end": "The same, held",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
+        "end": "Held",
         "why": "Rome's first move towards Hannibal, small in a wide land: they are still far apart"
       },
       "happens": "A letter runs from the crossing down to the mouth: 'Er ist schon da!' Then one Roman body of horse sets off north along the river, and is still far from the crossing at the end.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
-        "counters"
+        "counters",
+        "words"
       ],
       "cast": [
         {
@@ -1155,51 +1156,18 @@
             "move"
           ],
           "where": "From Scipio's landing at the mouth, about 10 km north along the east bank",
-          "place": {
-            "at": "mouth",
-            "side": "east-bank",
-            "inland_m": 1500,
-            "up_km": 8
-          },
           "facts": [
             "first-skirmish-at-the-rhone",
             "scipio-thinks-hannibal-far"
           ]
         },
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
           "do": [],
           "where": "Ashore at the drawn mouth",
-          "place": {
-            "at": "mouth",
-            "side": "east-bank",
-            "inland_m": 1500
-          },
-          "facts": [
-            "scipio-lands-at-massalia"
-          ]
-        },
-        {
-          "id": "schiffe",
-          "element": "ship",
-          "side": "rome",
-          "count": 5,
-          "for": "publius-scipio",
-          "do": [],
-          "where": "Off the mouth",
-          "place": {
-            "at": "river:0",
-            "side": "at-sea",
-            "inland_m": 3000,
-            "line": {
-              "n": 5,
-              "along": "river",
-              "spacing_m": 500
-            }
-          },
           "facts": [
             "scipio-lands-at-massalia"
           ]
@@ -1212,7 +1180,8 @@
       },
       "effects": [],
       "words": [
-        "Sign: 'Er ist schon da!'"
+        "Sign: 'Er ist schon da!'",
+        "Sign: '300 Reiter, Scipios beste'"
       ],
       "sources": [
         {
@@ -1229,7 +1198,7 @@
           "why": "No source gives the riders' road; the counter only shows the direction"
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "boote",
@@ -1572,20 +1541,20 @@
     {
       "id": "die-reiter",
       "made_from": "226a9f0d6513",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 192.3,
       "camera": {
-        "start": "The lower Rhône, from the crossing to the sea",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "The clock: Rome is on its way while Hannibal waits"
       },
       "happens": "Scipio's horsemen ride north along the river; the crossing place lies far above them in the same picture.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters",
@@ -1617,7 +1586,7 @@
           ]
         },
         {
-          "id": "gallier",
+          "id": "volcae",
           "element": "counter.foot",
           "side": "gauls",
           "for": "volcae",
@@ -1635,7 +1604,7 @@
       },
       "effects": [],
       "words": [
-        "Label: 'Scipios Reiter'"
+        "Sign: 'Scipios Reiter'"
       ],
       "sources": [
         {
@@ -1651,7 +1620,7 @@
           "why": "No source gives their stages"
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "hanno",
@@ -1851,20 +1820,20 @@
     {
       "id": "geteilt",
       "made_from": "c8d6ca29a9f6",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 214,
       "camera": {
-        "start": "The Rhône from Hanno to the horsemen, night",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "The gap between the two halves of the army is the picture"
       },
-      "happens": "Hanno's men stand far up the river, Hannibal's camp below; a line between them says 'ein Tagesmarsch'. At the lower edge the Roman horsemen come on.",
+      "happens": "Hanno's men stand far up the river, Hannibal's army below; a line between them says '1 Tagesmarsch'. Near the coast the Roman horsemen come on.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters",
@@ -1894,17 +1863,6 @@
           ]
         },
         {
-          "id": "gallier",
-          "element": "counter.foot",
-          "side": "gauls",
-          "for": "volcae",
-          "do": [],
-          "where": "East bank at the crossing",
-          "facts": [
-            "volcae-hold-the-far-bank"
-          ]
-        },
-        {
           "id": "reiter",
           "element": "counter.horse",
           "side": "rome",
@@ -1927,13 +1885,10 @@
         ]
       },
       "effects": [
-        "Highlight: the distance between the two"
+        "Race line: the distance between the two"
       ],
       "words": [
-        "Date scroll: '3. Nacht'",
-        "Label: 'Hanno'",
-        "Label: 'Hannibal'",
-        "Label: 'ein Tagesmarsch'"
+        "Sign: '1 Tagesmarsch'"
       ],
       "sources": [
         {
@@ -1949,7 +1904,7 @@
           "why": "No source sets the two side by side by the hour"
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "die-insel",
@@ -3232,20 +3187,20 @@
     {
       "id": "scipio-kommt",
       "made_from": "de58ec08b646",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 440.5,
       "camera": {
-        "start": "Camp to sea, 80 km",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "Rome closes in"
       },
-      "happens": "The Roman horse counter rides north towards the camp and back; at the mouth the Roman counter sets out north up the river.",
+      "happens": "The Roman horsemen ride back from the camp; then Scipio's army sets out north, up the river.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters"
@@ -3266,7 +3221,7 @@
           ]
         },
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
@@ -3295,42 +3250,33 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 12
     },
     {
       "id": "kaempfen-oder-gehen",
       "made_from": "db3719d2110a",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 449.8,
       "camera": {
-        "start": "The Rhône to the Alps, 200 km",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "The choice as two ways out of the camp"
       },
-      "happens": "Two gold lines draw out of the camp: one south towards the Romans ('kämpfen'), one east towards the Alps ('weiterziehen').",
+      "happens": "Scipio's army stands close below Hannibal's. A dashed line grows from Hannibal towards the Alps: 'Erst Italien?'",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
-        "counters"
+        "counters",
+        "words"
       ],
       "cast": [
         {
-          "id": "lager",
-          "element": "camp",
-          "side": "carthage",
-          "do": [],
-          "where": "At the crossing",
-          "facts": [
-            "army-across-and-camped"
-          ]
-        },
-        {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
@@ -3349,11 +3295,10 @@
         "sure": "assumed"
       },
       "effects": [
-        "Highlights: two lines for the two choices (not roads)"
+        "Plan: a dashed line to the Alps (not a road)"
       ],
       "words": [
-        "Label: 'kämpfen'",
-        "Label: 'weiterziehen'"
+        "Sign: 'Erst Italien?'"
       ],
       "sources": [
         {
@@ -3364,32 +3309,33 @@
           ]
         }
       ],
-      "changed_in": 10
+      "changed_in": 12
     },
     {
       "id": "warum-nicht-hier",
       "made_from": "8d7ee904198c",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 455.3,
       "camera": {
-        "start": "Held",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "One way goes out"
       },
-      "happens": "The line south fades; the line east towards the Alps stays.",
+      "happens": "The line is gone; beside Hannibal's banner stands his decision.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
-        "counters"
+        "counters",
+        "words"
       ],
       "cast": [
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
@@ -3407,12 +3353,9 @@
         "hour": "the days after the crossing",
         "sure": "assumed"
       },
-      "effects": [
-        "Highlight: the east line stays"
-      ],
+      "effects": [],
       "words": [
-        "Label: 'kämpfen'",
-        "Label: 'weiterziehen'"
+        "Sign: 'Keine Schlacht, nicht vor Italien'"
       ],
       "sources": [
         {
@@ -3423,7 +3366,7 @@
           ]
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "die-wahl",
@@ -3498,20 +3441,20 @@
     {
       "id": "zwei-uhren",
       "made_from": "780dfd62714f",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 476.8,
       "camera": {
-        "start": "The lower Rhône, from the crossing to the sea",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "Two clocks in one picture"
       },
       "happens": "Scipio's army comes up from the sea; at the crossing the elephants still stand on the near bank while the foot is already leaving.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters",
@@ -3519,7 +3462,7 @@
       ],
       "cast": [
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "romans",
@@ -3535,7 +3478,7 @@
           "id": "elefanten",
           "element": "elephant",
           "side": "carthage",
-          "count": 6,
+          "count": 3,
           "do": [],
           "where": "West bank at the crossing",
           "facts": [
@@ -3563,8 +3506,7 @@
       },
       "effects": [],
       "words": [
-        "Label: 'Scipio'",
-        "Label: '37 Elefanten'"
+        "Sign: '37 Elefanten, noch auf der falschen Seite'"
       ],
       "sources": [
         {
@@ -3587,7 +3529,7 @@
           "why": "The sources give only that he came three days late"
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "die-floesse",
@@ -3919,27 +3861,27 @@
     {
       "id": "leeres-ufer",
       "made_from": "3f282ba34a62",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 540.8,
       "camera": {
-        "start": "The lower Rhône, from the crossing to the sea",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "Nobody is left at the crossing, and Scipio does not know it"
       },
-      "happens": "The crossing place stands empty, no boats and no men; far down the river Scipio's army still comes on.",
+      "happens": "The crossing place stands empty; Scipio's army still comes on, and Hannibal's is already far up the river.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
         "counters"
       ],
       "cast": [
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "romans",
@@ -3968,7 +3910,7 @@
           ]
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "leeres-lager",
@@ -4042,27 +3984,28 @@
     {
       "id": "nicht-folgen",
       "made_from": "6700195ae73d",
-      "stage": "rhone",
-      "scene": "rhone-uebergang-muendung",
+      "stage": "campaign",
+      "scene": "rhone-uebergang-karte",
       "still": 552,
       "camera": {
-        "start": "The lower Rhône to the Alps, 200 km",
+        "start": "The lower Rhône on the campaign map, 300 km, a fixed view",
         "end": "Held",
         "why": "Both armies in one picture: the gap is the point"
       },
       "happens": "The Roman army stands at the empty crossing, Hannibal's far up the river; the sign between them says '3 Tage Vorsprung'. Then Scipio turns back south.",
       "layers": [
         "ground",
-        "land",
         "rivers",
         "woods",
+        "realms",
         "light",
         "paper",
-        "counters"
+        "counters",
+        "words"
       ],
       "cast": [
         {
-          "id": "rom",
+          "id": "scipio",
           "element": "counter.foot",
           "side": "rome",
           "for": "publius-scipio",
@@ -4110,7 +4053,7 @@
           "why": "No source says it for this day"
         }
       ],
-      "changed_in": 11
+      "changed_in": 12
     },
     {
       "id": "die-brueder",
